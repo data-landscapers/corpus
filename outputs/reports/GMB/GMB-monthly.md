@@ -1,11 +1,11 @@
 ---
 title: Gambia — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: GMB
-ledger_rows: 32
+ledger_rows: 34
 not_held: 2
-record: fe169e59fa5b
+record: 56dcd61404b2
 ---
 
 # News, Nov – Dec 2026
@@ -416,6 +416,20 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fuel Integrity Solution (Gambia Revenue Authority)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[GRA’s Commissioner Of Customs Speaks To The Standard](https://standard.gm/gras-commissioner-of-customs-speaks-to-the-standard/)** — The Standard, 24 December 2026
+
+ASYCUDA World, Single Window, transit tracking; Integrated Tax Administration System still being prepared.
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -600,6 +614,8 @@ Summarised under [Innovation ecosystem](#innovation-ecosystem).
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
 <a href="#national-statistics">National statistics</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geospatial-data">Geospatial data</a>
 </nav>
 
 ### National statistics
@@ -627,6 +643,22 @@ The Gambia Bureau of Statistics issued a request for expressions of interest on 
 **[Recruitment of a firm to conduct GBoS’ IT Needs Assessment, Data Architecture Design, GIS Modernisation, and Data Science Strategy](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484295)** — World Bank (procurement notice; issuer Gambia Bureau of Statistics), 27 November 2026
 
 Summarised under [National statistics](#national-statistics).
+
+</div>
+
+</div>
+
+### Geospatial data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online weather alerts and satellite imagery (meteogambia.gm)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Alerts](https://meteogambia.gm/alerts/)** — Department of Water Resources - The Gambia, 15 December 2026
+
+Gambian met alert page lists past CAP-style warnings, the latest issued 15 December 2026.
 
 </div>
 

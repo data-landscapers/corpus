@@ -1,12 +1,12 @@
 ---
 title: Gambia: status report
-compiled: 2026-12-23
+compiled: 2026-12-25
 place: GMB
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 23
-sources_cited: 325
+sources_cited: 328
 sections_written: 39
 not_established: 0
 acquire_lines: 39
@@ -409,6 +409,8 @@ The [Access to Information Act 2021](https://web.archive.org/web/20220630160005/
 The [2026 budget speech reports satellite internet installed in health facilities to improve birth registration rates](https://mofea.gov.gm/wp-content/uploads/2025/12/2026-Budget-Speech_Dec_2.pdf). [The national Early Warnings for All roadmap, endorsed in October 2025, sets the country's multi-hazard coverage ambition](https://crews-initiative.org/news/ew4all-roadmap-validation-kick-off-for-gcf-crews-scale-up-project-proposal-development/).
 
 On 30 August 2024 the national meteorological service [took delivery of Meteosat Third Generation PUMA and ClimSA satellite reception stations](https://meteogambia.gm/news/department-of-water-resources-of-the-gambia-receives-advanced-meteosat-third-generation-puma-and-climsa-stations/). [They allow continued reception of Meteosat Third Generation model data and satellite imagery](https://meteogambia.gm/news/department-of-water-resources-of-the-gambia-receives-advanced-meteosat-third-generation-puma-and-climsa-stations/). [The stations were supplied under the EU-funded ClimSA programme, contracted by the African Union to the Swiss firm Tecnavia](https://meteogambia.gm/news/department-of-water-resources-of-the-gambia-receives-advanced-meteosat-third-generation-puma-and-climsa-stations/).
+
+In October 2025 [the country reported ten synoptic weather stations and seven automatic ones, four of the automatic stations operational](https://etrp.wmo.int/pluginfile.php/97222/mod_page/content/17/Observation-Network.pdf). [Two upper-air stations were under construction](https://etrp.wmo.int/pluginfile.php/97222/mod_page/content/17/Observation-Network.pdf). The meteorological service publishes weather alerts online, [most recently for rough seas on 15 December 2026](https://meteogambia.gm/alerts/). [It also shows Meteosat imagery for monitoring dust, fires and thunderstorms](https://meteogambia.gm/satellite-imagery/) (2026).
 
 [FAO's 2024 monitoring framework for the ROOTS project documents a platform tracking rice, vegetable gardens, mangroves, forestry, agroforestry and infrastructure](https://openknowledge.fao.org/items/f3175f42-56ff-4b85-892b-528dd124b73a). [It works through a National Land Cover Reference System for agricultural and natural-resource planning](https://openknowledge.fao.org/items/f3175f42-56ff-4b85-892b-528dd124b73a). In 2025 [FAO presented the Gambia GeoLab, a national geospatial platform on Google Earth Engine built under ROOTS](https://www.fao.org/geospatial/news/news-detail/fao-presents-the-gambia-geolab-at-geo-for-good-summit-in-singapore/en). [A first Least Developed Countries Fund grant of US$930,000 for an early-warning mechanism is recorded as completed](https://www.thegef.org/projects-operations/projects/3728) (2011). [A second phase of US$8 million through UNEP and UNDP was approved to strengthen climate monitoring and early warning](https://www.thegef.org/projects-operations/projects/5071) (2014); no output of it has been found. The Global Center on Adaptation [funded a Google Earth Engine platform for weather and climate advisories, with training for 30 participants including meteorology staff](https://gca.org/gca-project/afdb-programme-for-the-reinforcement-of-resilience-to-food-and-nutrition-insecurity-in-the-sahel-p2-p2rs/).
 
