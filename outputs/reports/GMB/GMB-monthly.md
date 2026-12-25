@@ -3,9 +3,9 @@ title: Gambia — News, Nov – Dec 2026
 compiled: 2026-12-25
 period: 2026-11-01 to 2026-12-25
 place: GMB
-ledger_rows: 34
+ledger_rows: 35
 not_held: 2
-record: e53d33e44e37
+record: 5d816dc6f080
 ---
 
 # News, Nov – Dec 2026
@@ -659,6 +659,20 @@ Summarised under [National statistics](#national-statistics).
 **[Alerts](https://meteogambia.gm/alerts/)** — Department of Water Resources - The Gambia, 15 December 2026
 
 The Gambia's meteorological service lists past weather warnings on a public web page. The latest, on rough seas and high waves, was issued on 15 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Coastal Observatory</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NEA holds workshop on proposed national coastal observatory](https://standard.gm/nea-holds-workshop-on-proposed-national-coastal-observatory/)** — The Standard, 23 December 2026
+
+Feasibility study for a national platform to collect and share coastal data, with WACA Project funding.
 
 </div>
 

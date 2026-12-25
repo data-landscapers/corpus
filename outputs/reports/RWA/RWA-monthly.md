@@ -3,9 +3,9 @@ title: Rwanda — News, Nov – Dec 2026
 compiled: 2026-12-25
 period: 2026-11-01 to 2026-12-25
 place: RWA
-ledger_rows: 69
+ledger_rows: 70
 not_held: 7
-record: 9ad4b6dbc209
+record: 3c8e78d43cb6
 ---
 
 # News, Nov – Dec 2026
@@ -572,6 +572,14 @@ Equity Bank Rwanda launched EMMA on 3 December 2026, a mobile banking platform b
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Teknolojia, imani vilivyochochea ukuaji wa benki](https://www.mwananchi.co.tz/mw/habari/biashara/teknolojia-imani-vilivyochochea-ukuaji-wa-benki-11259588)** — Mwananchi, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Equity passes 25 million customers on 14 December 2026; Tanzania 522,409 accounts, Rwanda EMMA adds 81,000.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -833,6 +841,20 @@ One year into a partnership between ALX, Anthropic and Rwanda's Ministry of Educ
 **[Rwanda AI Agency - Request for Quotations: Cloud and AI Model Services](https://cdn.igihe.com/rw/2026/12/Cloud-and-AI-Model-Services.pdf)** — Rwanda Artificial Intelligence Agency, 2 December 2026
 
 The Rwanda Artificial Intelligence Agency invited quotations on 2 December 2026 for consumption-based access to commercial large language models and cloud services, from contract signature to 31 December 2027. The work is for non-sensitive workloads, development and testing, and is financed by a World Bank project-preparation grant. Quotations are due by 23 December 2026, and foreign firms may bid.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GPU compute servers for the Rwanda AI Agency</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Specific Procurement Notice: Supply, Installation and Commissioning of GPU Compute and Related Infrastructure](https://raia.rw/opportunities/specific-procurement-notice-supply-installation-and-commissioning-of-gpu-compute-and-related-infrastructure/)** — Rwanda AI Agency, 2 December 2026
+
+Rwanda AI Agency tenders five GPU servers, storage and networking under World Bank preparation grant.
 
 </div>
 
