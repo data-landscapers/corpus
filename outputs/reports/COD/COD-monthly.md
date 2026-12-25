@@ -1,11 +1,11 @@
 ---
 title: DR Congo — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: COD
-ledger_rows: 71
+ledger_rows: 75
 not_held: 5
-record: 91cc5148656c
+record: bcbd1b5a5322
 ---
 
 # News, Nov – Dec 2026
@@ -143,6 +143,14 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[L’ARPTC laisse place à l’ARPTIC: Félix Tshisekedi nomme Sandra Tshibonge Mbiya et Damien Kayindo Wa Katsuva, PCA et DG](https://actualite.cd/2026/12/05/larptc-laisse-place-larptic-felix-tshisekedi-nomme-sandra-tshibonge-mbiya-et-damien)** — ACTUALITE.CD, 5 December 2026
 
 A presidential ordinance read on 4 December 2026 named the board of ARPTIC, which replaces DR Congo's telecoms regulator ARPTC. Sandra Tshibonge Mbiya is chair and Damien Kayindo Wa Katsuva is director general. The new authority sits under the minister for posts and telecommunications.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : la Cour constitutionnelle tranche sur la gestion institutionnelle d’une autorité de régulation](https://acp.cd/nation/rdc-la-cour-constitutionnelle-tranche-sur-la-gestion-institutionnelle-dune-autorite-de-regulation/)** — Agence congolaise de presse, 23 December 2026
+
+R.Const.2769: president holds security and cybersecurity side of ARPTIC; government holds management and policy.
 
 </div>
 
@@ -413,6 +421,20 @@ Fizi territory in South Kivu has been without phone and internet for more than f
 **[Les perturbations des réseaux de téléphonie mobile compliquent le quotidien des habitants de Bunia](https://www.radiookapi.net/2026/12/20/actualite/societe/les-perturbations-des-reseaux-de-telephonie-mobile-compliquent-le)** — Radio Okapi, 20 December 2026
 
 Residents of Bunia, in the Democratic Republic of the Congo, have faced serious mobile network disruption since early December 2026, Radio Okapi reported. Calls drop, internet is unstable and mobile money transfers are hampered.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">BCS East-West and East-South fibre corridors</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Think, Believe, Connect: Building an Africa Where “Geography No Longer Determines Connectivity”](https://www.telecomreviewafrica.com/articles/exclusive-interviews/29628-think-believe-connect-building-an-africa-where-geography-no-longer-determines-connectivity/)** — Africa Telecom Review, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+BCS says it plans 3,000 km more fibre in DRC in 2027 as it builds east-west corridors.
 
 </div>
 
@@ -924,6 +946,20 @@ DR Congo's non-tax revenue agency reported provisional 2026 collections of CDF 5
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central platform for gambling-sector money flows (PAYMETRUST partnership)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RD Congo : un dispositif technologique innovant pour mieux gérer les flux des jeux de hasard](https://www.linfodrome.com/societe/129197-rd-congo-un-dispositif-technologique-innovant-pour-mieux-gerer-les-flux-des-jeux-de-hasard)** — L'Infodrome, 24 December 2026
+
+PPP worth over USD 7.7m (reported Dec 2026) to design, finance and run a central gambling transaction platform.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -1029,6 +1065,20 @@ The National Assembly of the DR Congo launched a digitisation programme on 15 De
 **[Guylain Nyembo réceptionne des équipements avec l’UNICEF pour lancer le MeSAG](https://www.journaldekinshasa.com/guylain-nyembo-receptionne-des-equipements-avec-lunicef-pour-lancer-le-mesag/)** — Journal de Kinshasa, 18 December 2026
 
 The Democratic Republic of the Congo's Planning Ministry received IT equipment from UNICEF on 18 December 2026 to start the MeSAG mechanism for monitoring government action. MeSAG draws on the SISAG information system.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">State news agency digital newswire (ACP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : le lancement officiel du fil d’actualités de l’ACP annoncé au 30 décembre](https://acp.cd/nation/rdc-le-lancement-officiel-du-fil-dactualites-de-lacp-annonce-au-30-decembre/)** — Agence congolaise de presse, 23 December 2026
+
+State news agency moves production and dispatch to digital from 30 Dec 2026 after four-year trial.
 
 </div>
 
@@ -1291,6 +1341,20 @@ The World Bank's Global Findex 2025 found that 39.2% of adults in the Democratic
 **[RDC : lancement du Réseau national des femmes pour l'inclusion numérique](https://acp.cd/business/rdc-lancement-du-reseau-national-des-femmes-pour-linclusion-numerique/)** — Agence Congolaise de Presse, 14 December 2026
 
 A National Network of Women for Digital Inclusion was launched in Kinshasa in December 2026. A representative of the digital minister set out four priorities, including connecting all 145 territories and producing data broken down by sex.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Universal service fund pilot sites</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : 3 000 sites de connectivité rurale visés d’ici 2030, annonce Judith Suminwa](https://www.radiookapi.net/2026/12/23/actualite/societe/rdc-3-000-sites-de-connectivite-rurale-vises-dici-2030-annonce-judith)** — Radio Okapi, 23 December 2026
+
+First of 40 pilot sites opened 22 Dec 2026; several hundred more due from 2027; 100 community digital centres by 2030.
 
 </div>
 
