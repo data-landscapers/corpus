@@ -1,11 +1,11 @@
 ---
 title: Egypt — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: EGY
-ledger_rows: 152
+ledger_rows: 163
 not_held: 27
-record: dfb36be68346
+record: 3da537d9ba56
 ---
 
 # News, Nov – Dec 2026
@@ -102,6 +102,22 @@ Egypt's ICT minister reported about 5.5 million fibre lines and 38,000 mobile to
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[$12 billion in digital exports, 215,000 jobs: telecoms targets under the economic transformation programme to 2030](https://ictbusiness.org/en/telecoms-targets-to-2030-12-billion-digital-exports-215000-jobs/)** — ICT Business, 24 December 2026
+
+Egypt's 2027-2030 transformation programme sets targets for digital exports, data centres, AI compute and e-services.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الاتصالات: نستهدف زيادة عدد خدمات «مصر الرقمية» إلى 500 خدمة](https://www.almasryalyoum.com/news/details/4447499)** — Al-Masry Al-Youm, 24 December 2026
+
+Egypt's ICT minister targets 500 Digital Egypt services, from 256, and 5-7 data centres of up to 300 MW.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -127,6 +143,20 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 **[Egypt launches smart cities accreditation system in partnership with ITU](https://egyptian-gazette.com/egypt/egypt-launches-smart-cities-accreditation-system-in-partnership-with-itu/)** — Egyptian Gazette, 21 December 2026
 
 Egypt's telecoms regulator and the International Telecommunication Union launched an accreditation system for smart cities on 21 December 2026. It awards silver, gold and platinum levels, and a New Capital tower received the first platinum certificate.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Economic Transformation Programme 2027-2030</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[$12 billion in digital exports, 215,000 jobs: telecoms targets under the economic transformation programme to 2030](https://ictbusiness.org/en/telecoms-targets-to-2030-12-billion-digital-exports-215000-jobs/)** — ICT Business, 24 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -744,6 +774,34 @@ Germany's development agency GIZ and Egypt's chambers of commerce federation sig
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Egypt-Libya finance ministries' cooperation on digital transformation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ليبيا تستفيد من التجربة المصرية في «التحول الرقمي»](https://www.eanlibya.com/%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D8%AA%D8%B3%D8%AA%D9%81%D9%8A%D8%AF-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84/)** — عين ليبيا, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
+
+Team formed under Decision 504 to turn 25 November minutes with Egypt into digitisation steps and timetables.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sovereign fund memorandum with Benya Towers on shared mobile towers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[توقيع مذكرة تفاهم بين صندوق مصر السيادي وشركة «بنية تاورز»](https://www.youm7.com/story/2026/12/23/%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%AA%D9%81%D8%A7%D9%87%D9%85-%D8%A8%D9%8A%D9%86-%D8%B5%D9%86%D8%AF%D9%88%D9%82-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B3%D9%8A%D8%A7%D8%AF%D9%8A-%D9%88%D8%B4%D8%B1%D9%83%D8%A9-%C2%AB%D8%A8%D9%86%D9%8A%D8%A9-%D8%AA%D8%A7%D9%88%D8%B1%D8%B2%C2%BB/7665699)** — Youm7, 23 December 2026
+
+Egypt's sovereign fund signs an MoU with Benya Towers to study investing in shared mobile towers.
+
+</div>
+
+</div>
+
 ### New investments
 
 <div class="monthly-story" markdown="1">
@@ -874,6 +932,20 @@ Egypt's telecoms regulator NTRA plans to upgrade 6 million more fixed internet l
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Telecom Egypt Q3 2026 Earnings Call Transcript](https://ir.te.eg/IRMedia/Financial_Information/Conference_Call_Transcript/2026/Conference_Call_Transcript79acd8a3-669a-4c11-8c70-50cdceee9245.pdf)** — Telecom Egypt, 12 November 2026
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Corporate Presentation telecomegypt December 2026](https://ir.te.eg/IRMedia/Financial_Information/2026/Financial_Information87db3465-46bc-48ab-bce5-4a6b9c4657dc.pdf)** — Telecom Egypt, 3 December 2026
+
+Telecom Egypt presents FTTH plan of about USD 500m over five years, targeting 48.1% penetration by 2030.
+
+</div>
+
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[وزير الاتصالات: تنفيذ 5.5 مليون خط ألياف ضوئية](https://www.youm7.com/story/2026/12/22/وزير-الاتصالات-تنفيذ-5-5-مليون-خط-ألياف-ضوئية/7664954)** — Youm7, 22 December 2026
@@ -977,6 +1049,34 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 </div>
 
 ### Data Storage
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telecom Egypt commercial data centres</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Telecom Egypt Q3 2026 Earnings Call Transcript](https://ir.te.eg/IRMedia/Financial_Information/Conference_Call_Transcript/2026/Conference_Call_Transcript79acd8a3-669a-4c11-8c70-50cdceee9245.pdf)** — Telecom Egypt, 12 November 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telecom Egypt Regional Data Hub 2</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Telecom Egypt Q3 2026 Earnings Call Transcript](https://ir.te.eg/IRMedia/Financial_Information/Conference_Call_Transcript/2026/Conference_Call_Transcript79acd8a3-669a-4c11-8c70-50cdceee9245.pdf)** — Telecom Egypt, 12 November 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1137,6 +1237,20 @@ The Central Bank of Egypt launched version 2.0 of its cybersecurity framework fo
 **[ESET ME and e-finance sign MoU at Cairo ICT to advance secure digital transformation](https://www.midisgroup.com/eset-me-and-e-finance-sign-mou-at-cairo-ict-to-advance-secure-digital-transformation/)** — Midis Group, 17 December 2026
 
 ESET Middle East and e-finance Egypt signed a memorandum of understanding at Cairo ICT, held on 7-10 November 2026. ESET's security tools are to protect e-finance's infrastructure, cloud platforms and data centres.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">University security operations portal (MOHE Sec Portal)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير التعليم العالي: تحويل 8 جامعات حكومية إلى الفئة الأولى عالميًا خلال 3 سنوات](https://www.almasryalyoum.com/news/details/4445460)** — Al-Masry Al-Youm, 22 December 2026
+
+Free HPC cloud for researchers, MOHE Sec Portal, and up to EGP 80bn to lift 8 universities to Tier 1.
 
 </div>
 
@@ -1425,6 +1539,20 @@ A committee of Egypt's House of Representatives asked why post office customers 
 **[وزارة العمل تحدد 5 مسارات لتنظيم عمل المنصات الرقمية ودمج عمال التوصيل بمنظومة التأمين الاجتماعي.. القيد بالتطبيقات الذكية في سجل رقمي موحد بالمديريات.. وربط قاعدة البيانات بـ"مصر الرقمية" والتأمينات الاجتماعية](https://www.youm7.com/story/2026/12/23/وزارة-العمل-تحدد-5-مسارات-لتنظيم-عمل-المنصات-الرقمية-ودمج/7663591)** — Youm7, 23 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Commercial register size and digitisation state</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cooperation protocol to develop commercial register system and boost digital transformation](https://ictbusiness.org/en/cooperation-protocol-to-develop-commercial-register-system-and-boost-digital/)** — ICT Business, 24 December 2026
+
+Protocol to put Egypt's commercial register on the Digital Egypt portal, linked to other government bodies.
 
 </div>
 
@@ -1856,6 +1984,20 @@ Egypt's Central Agency for Organization and Administration launched careers.gov.
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Nursery licensing online system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Egypt launches nationwide online system for nursery licensing](https://sis.gov.eg/en/media-center/news/egypt-launches-nationwide-online-system-for-nursery-licensing/)** — State Information Service, 23 December 2026
+
+Egypt opens nationwide online nursery licensing with a unified national nursery database.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Work in Egypt platform (labour ministry)</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -2265,6 +2407,64 @@ IT services provider Noventiq has opened a Cairo office, according to a report o
 **[Cubic and Link Datacenter Launch Egypt’s First Sovereign AI Ecosystem for Financial Services](https://techafricanews.com/2026/12/07/cubic-link-datacenter-egypt-sovereign-ai-financial-services/)** — Tech Africa News, 7 December 2026
 
 Cubic Information Systems and Link Datacenter have launched an AI offering for banks and insurers in Egypt. Their announcement calls it the country's first sovereign system of its kind. Institutions can run it in their own data centres or on Link's infrastructure in Egypt.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronics and handset localisation programme</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[$12 billion in digital exports, 215,000 jobs: telecoms targets under the economic transformation programme to 2030](https://ictbusiness.org/en/telecoms-targets-to-2030-12-billion-digital-exports-215000-jobs/)** — ICT Business, 24 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[وزير الاتصالات: نستهدف زيادة عدد خدمات «مصر الرقمية» إلى 500 خدمة](https://www.almasryalyoum.com/news/details/4447499)** — Al-Masry Al-Youm, 24 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ICT sector growth and share of GDP</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[وزير الاتصالات: نستهدف زيادة عدد خدمات «مصر الرقمية» إلى 500 خدمة](https://www.almasryalyoum.com/news/details/4447499)** — Al-Masry Al-Youm, 24 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Outsourcing and digital-services exports</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[$12 billion in digital exports, 215,000 jobs: telecoms targets under the economic transformation programme to 2030](https://ictbusiness.org/en/telecoms-targets-to-2030-12-billion-digital-exports-215000-jobs/)** — ICT Business, 24 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[وزير الاتصالات: نستهدف زيادة عدد خدمات «مصر الرقمية» إلى 500 خدمة](https://www.almasryalyoum.com/news/details/4447499)** — Al-Masry Al-Youm, 24 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
