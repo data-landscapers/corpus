@@ -1,11 +1,11 @@
 ---
 title: Libya — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: LBY
-ledger_rows: 61
+ledger_rows: 62
 not_held: 3
-record: 6f333c09ca49
+record: 552839745259
 ---
 
 # News, Nov – Dec 2026
@@ -169,6 +169,20 @@ Libya acceded on 3 December 2026 to the UN Convention on Negotiable Cargo Docume
 **[ديوان المحاسبة يبحث مع محكمة الحسابات التركية تطوير العمل الرقابي والتحول الرقمي](https://lana.gov.ly/post.php?id=372681&lang=ar)** — Libyan News Agency (LANA), 21 December 2026
 
 Libya's Audit Bureau and Turkey's Court of Accounts discussed data analysis and artificial intelligence in auditing on 21 December 2026, including checks on procurement data. They also discussed their cooperation roadmap.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Libya-Egypt finance ministries cooperation on digital transformation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ليبيا تستفيد من التجربة المصرية في «التحول الرقمي»](https://www.eanlibya.com/%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D8%AA%D8%B3%D8%AA%D9%81%D9%8A%D8%AF-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84/)** — عين ليبيا, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
+
+Team formed under Decision 504 to turn 25 November minutes with Egypt into digitisation steps and timetables.
 
 </div>
 
@@ -667,6 +681,14 @@ Libya's health ministry in Tripoli has signed a cooperation agreement with the A
 **[وزير العمل والتأهيل يتفقد مركز المعلومات والتوثيق ويطّلع على تحديثات المنظومة الرقمية ومشروعات التحول الإلكتروني](https://labour.gov.ly/media/news/44)** — Ministry of Labour and Rehabilitation, Libya, 17 December 2026
 
 Libya's labour minister reviewed the ministry's digital systems, according to a ministry report of 17 December 2026. Plans include links to the civil, commercial and tax registries and the Dawlati platform.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[منظومة جديدة لتنظيم سوق العمل.. العابد يكشف موعد إطلاقها](https://www.eanlibya.com/%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A9-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%A7%D9%84%D8%B9%D8%A7%D8%A8%D8%AF-%D9%8A/)** — عين ليبيا, 24 December 2026
+
+Private-sector registration system for firms and workers due early 2027, with links to other bodies.
 
 </div>
 
