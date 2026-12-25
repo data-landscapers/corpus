@@ -21,3 +21,4 @@
 {"n": 100, "slug": "2026-12-21-techcabal-money-exits-rules-african-tech-2027", "facts": [], "systems": [], "note": "Nothing on government IT staff."}
 {"n": 101, "slug": "2026-10-01-2026-iiag-scorecard-tunisia", "facts": [], "systems": [], "note": "No government technical staff or systems mentioned."}
 {"n": 102, "slug": "2026-12-23-odi-are-chang-and-hauge-selling-services-short", "facts": [], "systems": [], "note": "Nothing on government staff running or building systems."}
+{"n": 103, "slug": "2026-12-23-tun-ftusa-cni-douane-convention-interoperabilite", "facts": [{"sub_indicator": "inhouse", "aspect": "agency", "value": "operating", "fact": "FTUSA says the insurance data exchange with Customs agreed on 23 December 2026 will pass through the interoperability platform of the National IT Centre (CNI).", "as_of": "2026-12-23", "date_precision": "day", "system": "Plateforme d'interopérabilité du CNI", "class": "staff"}], "systems": [], "note": ""}

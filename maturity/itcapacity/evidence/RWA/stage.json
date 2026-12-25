@@ -7,13 +7,13 @@
       "inhouse": "yes",
       "agency": "operating",
       "built": "",
-      "own": "",
+      "own": "entire",
       "cap": "",
       "flags": "",
-      "stage_sources": "RWA-001;RWA-002",
+      "stage_sources": "RWA-012;RWA-011",
       "gaps": "No source found says a system built by government staff went live since November 2023.",
       "note": "Counted from the four questions by study-ladder-itcapacity.py.",
-      "as_at": "2026-12-16"
+      "as_at": "2026-12-25"
     }
   ]
 }

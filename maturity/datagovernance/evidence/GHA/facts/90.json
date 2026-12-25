@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-24-gha-epa-air-quality-data-hub",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Ghana Air Quality Data Hub",
+   "country_label": "Ghana",
+   "class": "other",
+   "platform": "aqdatahub.epa.gov.gh",
+   "owner": "Environmental Protection Authority",
+   "tiers": ""
+  }
+ ],
+ "note": "A one-sector data platform and regulations on air quality; no national data policy."
+}

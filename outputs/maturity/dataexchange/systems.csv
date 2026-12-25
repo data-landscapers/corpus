@@ -10,6 +10,7 @@ AGO,interoperabilidade da Administração Pública,Public administration interop
 AGO,API.GOV.AO WSO2,Angola,exchange,WSO2,,,2025-12-18-worldbank-govtech-dataset-dec2025
 AGO,SEPE,Angola,exchange,ESB,Public,,2026-11-06-dpi-map-2026-11-12
 AGO,Plataforma de Interoperabilidade da Administração Pública,Angola,exchange,,,,2024-07-31-decreto-presidencial-178-24-agenda-de-transicao-digital-governo-ao-27
+AGO,Plataforma de Interoperabilidade da Administração Pública,Angola,exchange,,,,2026-12-24-ago-estado-nao-deve-pedir-ao-cidadao
 BDI,National data exchange layer,Burundi,exchange,,"Government of Burundi, financed by World Bank Digital Foundations Project",,2022-05-31-world-bank-burundi-digital-foundations-project-pad
 BDI,Interoperability platform,Burundi,exchange,,"Government of Burundi, financed by World Bank Digital Foundations Project",,2022-05-31-world-bank-burundi-digital-foundations-project-pad
 BDI,Isoko platform,Burundi,other,,,,2022-05-31-world-bank-burundi-digital-foundations-project-pad
@@ -106,6 +107,7 @@ COG,Portail e-Citizen,Congo,other,,MPTEN,,2026-09-02-mpten-architecture-numeriqu
 COG,plateforme d'échange de données entre les administrations,Congo,exchange,,Ministry of digital economy,,2026-07-28-cg-feuille-de-route-numerique-tribune
 COG,SIVL (Système informatisé de vérification de la légalité de bois),Congo,other,,Ministry of Forest Economy; Ministry of Finance IT directorate,,2025-12-05-cog-module-fiscalite-sivl-mfbpp
 COG,DGTT digital hub,Congo,other,data exchange between the applications of the land transport directorate,Direction générale des transports terrestres,,2026-12-19-cog-dgtt-hub-fichier-national-immatriculations
+COG,Système intégré des faits d'état civil (Sifec),Congo,other,,ministère de l'Intérieur et de la Décentralisation,,2026-09-23-cog-adiac-sifec-etat-civil-operationnalisation
 COM,plateforme d'interopérabilité et d'échange de données,Comoros,exchange,,ANADEN,,2026-03-12-com-bid-avis-general-passation-marches-e-gouvernement-anaden
 COM,plateforme d'administration numérique (portail gouvernemental),Comoros,other,,ANADEN,,2026-03-12-com-bid-avis-general-passation-marches-e-gouvernement-anaden
 COM,système de paiement numérique de l'administration,Comoros,other,,ANADEN,,2026-03-12-com-bid-avis-general-passation-marches-e-gouvernement-anaden
@@ -406,6 +408,7 @@ NGA,NGEA (Nigeria Government Enterprise Architecture),Nigeria,exchange,API Gatew
 NGA,Centralised Interior Management and Authentication System (CIMAS),Nigeria,other,home-grown,Ministry of Interior,,2026-12-01-nga-fg-deploys-digital-security-net-links-interior-agencies-in-historic
 NGA,Lagos State Smart Health Information Platform (SHIP),Nigeria,other,SHIP,Lagos State government,state,2026-12-08-nga-lagos-ai-digital-health-records-ship
 NGA,National Single Window,National Single Window,other,,,,2026-12-15-nga-national-single-window-export-phase-launch
+NGA,National Poverty Intelligence Lab (NPIL),Nigeria,other,"central poverty intelligence platform, prototype dashboard",Federal Ministry of Humanitarian Affairs and Poverty Reduction,,2026-12-23-nga-national-poverty-intelligence-lab
 RWA,National Data Sharing Platform (DSP),Rwanda,exchange,"to be built on APIs, metadata structures and standard data formats; cloud or hybrid infrastructure",Ministry of ICT and Innovation; implemented by RISA,,2025-09-27-data-sharing-platform-2026-newtimes
 RWA,Data Sharing Platform,Rwanda,exchange,,RISA oversees infrastructure and platforms used for data sharing,,2026-10-02-africa-needs-to-take-charge-of-its-digital-health-systems-says-minister
 RWA,Shared Government Data Hub,Rwanda,exchange,,RISA,,2026-10-02-africa-needs-to-take-charge-of-its-digital-health-systems-says-minister
@@ -463,6 +466,7 @@ SEN,BESC,Bordereau électronique de suivi des cargaisons,other,,,,2026-12-07-sen
 SEN,National Interoperability Platform (PINS),National Interoperability Platform (PINS),exchange,,,,2026-12-10-sen-pins-coordination-committee-phase-two
 SEN,Connect-AMO,Sénégal,other,"Sector data exchange platform for compulsory health insurance (IPM, care providers, regulators), launched 7 December 2026",ICAMO,,2026-12-08-sen-connect-amo-l-icamo-num-rise-les-changes-de-l-amo
 SEN,PINS,Senegal,exchange,X-Road,,,2026-12-17-senegal-integrated-digital-public-services-2027
+SEN,PINS,Senegal,exchange,,,,2026-12-23-sen-mctn-dpi-use-case-workshop
 SLE,national Data Exchange Layer (X-Road based),Sierra Leone,exchange,X-Road,Ministry of Finance,,2026-08-07-ncra-chief-urges-identity-first-approach-to-sierra-leones-digital-public-infrastructure
 SLE,Government Service Bus prototype,Sierra Leone,exchange,X-Road or another open-source platform,Ministry of Finance,,2025-01-01 Sierra Leone Government Service Bus prototype - Terms of Reference (World Bank)
 SLE,Government Service Bus,Sierra Leone,exchange,,,,2026-05-20-sierra-leone-mof-reoi-municipal-property-tax-system-bo-koidu
@@ -544,6 +548,7 @@ TUN,national interoperability platform,Tunisia,exchange,,Ministry of Communicati
 TUN,INNORPI-GOEIC electronic link,Tunisia,other,,INNORPI,,2026-12-01-tunisia-egypt-electronic-link-conformity-certificates-exchange
 TUN,National interoperability platform (phase 1),Tunisia,exchange,,Ministry of Communication Technologies,,2026-12-11-tun-conseil-ministeriel-transformation-numerique-administration
 TUN,National electronic single window for foreign trade,Tunisia,other,,Ministry of Trade and Export Development,,2026-11-17-tun-foreign-trade-ministry-simplifies-procedures-via-electronic-single-win
+TUN,Plateforme d'interopérabilité du CNI,CNI interoperability platform,exchange,,Centre National de l'Informatique,,2026-12-23-tun-ftusa-cni-douane-convention-interoperabilite
 TZA,GovESB (Government Enterprise Service Bus),Tanzania,exchange,,e-Government Authority,,2026-01-26 Tanzania's GovTech success raises bar for East Africa's digital states
 TZA,GePG,Tanzania,other,,,,2026-01-26 Tanzania's GovTech success raises bar for East Africa's digital states
 TZA,GovESB (e-GA),TZA,exchange,,e-Government Authority (e-GA),,2025-06-23-majaliwa-taasisi-umma-kujiunga-govesb

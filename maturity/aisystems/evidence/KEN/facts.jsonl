@@ -297,3 +297,7 @@
 {"n": 1079, "slug": "2026-12-23-ken-opinion-senate-rejecting-ai-bill", "facts": [], "systems": [], "note": "Says only that Kenya does not develop frontier models; names no model, dataset or AI computing, built or absent."}
 {"n": 1080, "slug": "2026-12-23-xaf-fpa-mbz-foundation-us135m-health-nine-countries", "facts": [], "systems": [], "note": "No AI model, dataset or computing is mentioned."}
 {"n": 1081, "slug": "2026-12-23-xea-gnet-igad-cyber-pillar-pcve-strategy", "facts": [], "systems": [], "note": "No AI model, dataset or computing built in Kenya is stated."}
+{"n": 1084, "slug": "2026-12-24-2026-regulators-african-tech-fine-print", "facts": [], "systems": [], "note": "No AI model, dataset or computing stated."}
+{"n": 1085, "slug": "2026-12-24-upu-postal-networks-igf2026-connect-post-tanzania", "facts": [], "systems": [], "note": "No AI model, dataset or computing stated."}
+{"n": 1086, "slug": "2026-12-23-nga-undp-ai-infrastructure-lessons-lagos", "facts": [{"sub_indicator": "localai", "aspect": "build", "value": "inservice", "fact": "UNDP states that it published lessons in September from six country-hosted AI infrastructure deployments, Kenya's among them.", "as_of": "2026-09", "date_precision": "month", "system": "UNDP country-hosted AI infrastructure deployment", "class": "localai"}], "systems": [], "note": ""}
+{"n": 1087, "slug": "2026-10-08-gab-puma-2025-delivered", "facts": [], "systems": [], "note": "No AI model, dataset or computing stated."}

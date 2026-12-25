@@ -1,2 +1,5 @@
 iso3,system,country_label,class,platform,owner,tiers,sources
 DZA,"Satellite image reception systems (Oran, Constantine)",Algeria,metsat,,Office national de la Meteorologie,,2018-03-23-dza-algerieeco-meteorologie-service-economie
+DZA,MESSIR,MESSIR,metsat,MESSIR,Office national de la meteorologie,,2025-11-19-dza-portrait-dun-meteorologue-le-protocole-previsionnel
+DZA,ASAL satellite data for CLCPRO locust surveillance,cooperation agreement 2025-2030,other,,Agence spatiale algérienne,,2025-02-02-dza-asal-clcpro-satellite-locust-surveillance-accord
+DZA,Water Use Tool (WUT) on FAO WaPOR data,irrigation water-use monitoring for the agriculture ministry,other,WaPOR,Ministry of Agriculture and Rural Development,,2025-01-01-dza-cgiar-wapor-water-use-tool

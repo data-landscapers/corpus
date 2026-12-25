@@ -12,6 +12,7 @@ AGO,Observa+ Comercial,Angola,other,,MINTTICS / INFOSI,,2026-12-14-ago-angola-cl
 AGO,Observa+,Angola,other,,MINTTICS,,2026-12-14-ago-minttics-observa-comercial-angola-cloud
 AGO,TECH-AGRO,TECH-AGRO,agrisat,,GGPEN,,2026-12-15-angola-space-programme-spotlight
 AGO,Observa+ Comercial,Observa+ Comercial,other,satellite imagery and geospatial analysis platform with marketplace,GGPEN,,2026-12-16-ago-ggpen-apresenta-observa-comercial-e-novas-oportunidades-de-n
+AGO,Observa+ Comercial,Angola,other,,GGPEN,,2026-12-20-ago-minttics-infosidrive-observa-ping
 BDI,IGEBU Service de Cartographie,Burundi,agrisat,"ArcGIS, QGIS, remote sensing, drones",Institut Géographique du Burundi (IGEBU),national,2026-08-28-igebu-service-de-cartographie
 BDI,RGPHAE census cartography database,Burundi,other,ArcGIS Pro,Bureau Central du Recensement with IGEBU,national,2026-02-09-aco-burundi-cartographie-censitaire-apurement-base-rgphae
 BDI,EOSDA Crop Monitoring,Burundi,agrisat,EOSDA Crop Monitoring,Enabel (PAIOSA programme),,2023-11-16-bdi-enabel-integrates-sat-and-drone-data-to-boost-agriculture
@@ -93,6 +94,7 @@ ETH,National Rangeland Health Monitoring System (NRMS),Ethiopia,agrisat,digital 
 ETH,"water and pasture monitoring, forecasting, and early warning system",Ethiopia,agrisat,,,,2025-04-24-eth-from-satellites-to-soil-turning-drought-warnings-into-action-in-ethiop
 ETH,ET-RSS2,Ethiopia,other,Earth-observation satellite,Ethiopian Space Science and Geospatial Institute,,2026-12-09-ethiopia-et-rss2-satellite-assembly-china
 ETH,CroME OS (Crop Monitoring Earth Observation System),CroME OS,agrisat,,,,2025-12-01-crs-1601-2025014660-01-2025-crome-os-crop-monitoring-earth-observation-system
+ETH,dekadal Agroclimate Monitoring Reports,Agroclimate Monitoring Reports,agrisat,ENACTS / CHIRPS,Ethiopian Meteorological Institute with Climate Hazards Center,,2025-06-23-eth-enhancing-climate-services-together-ethiopias-progressive-climate-serv
 GAB,AGEOS,Gabon,other,,AGEOS,,2026-01-30-arcep-ga-ageos-partenariat-donnees-satellitaires
 GAB,AGEOS,Gabon,other,,AGEOS,,2025-10-28-ageos-lasac-memorandum-cooperation-spatiale
 GAB,AGEOS,Gabon,agrisat,satellite reception station and geoportal,AGEOS,,2017-10-24-gab-ageos-comifac-observation-spatiale
@@ -107,6 +109,7 @@ GHA,Germination Index Insurance,GAIP Germination Index Insurance,other,TAMSAT sa
 GHA,GMet Climate Bulletin (dekadal),Ghana,agrisat,TAMSAT satellite rainfall estimates,Ghana Meteorological Agency,,2025-10-01-gha-climate-bulletin-october-2025-dekad-2-11-20
 GIN,Atlas du Zonage Agro-Ecologique de la Guinee,Guinea,agrisat,atlas,"ANASA, Cirad, IGN FI",,2023-04-01-gin-anasa-atlas-zonage-agro-ecologique
 GIN,EKAP Guinée / AgriEdge precision agriculture,EKAP Guinée - AgriEdge,other,,EKAP Guinée and AgriEdge (companies),,2026-02-17-gin-developpement-agricole-ekap-guinee-et-agriedge-scellent-un-partenariat
+GIN,Bulletin Agrometeorologique Mensuel,Bulletin Agrométéorologique Mensuel,agrisat,,Agence Nationale de la Meteorologie,,2026-01-01-gin-agrometeorologie
 GMB,ROOTS geospatial platform,The Gambia,agrisat,geospatial monitoring platform,"Government of The Gambia (ROOTS project, IFAD-supported, FAO technical support)",national,2024-01-01-fao-roots-geospatial-indicators-monitoring-framework-gambia
 GMB,National Land Cover Reference System (NLCRS),The Gambia,agrisat,land cover classification and map,FAO with Gambian partners,national,2024-01-01-fao-roots-geospatial-indicators-monitoring-framework-gambia
 GMB,Gambia GeoLab,Gambia,agrisat,Google Earth Engine,"FAO, ROOTS project",,2025-12-09-gmb-fao-gambia-geolab-geo-for-good
@@ -129,6 +132,7 @@ KEN,KSA county land use land cover map pilot,Kenya,agrisat,,Kenya Space Agency,c
 KEN,Kenya Agricultural Observatory Platform (KAOP),Kenya Agricultural Observatory Platform,agrisat,KAOP,"Kenya Space Agency, KALRO and Ministry of Agriculture",,2025-12-14-ken-open-source-platform-boosting-farmers-resilience-to-climate-change
 KEN,Agrails,Kenya,other,embedded climate insurance using weather and satellite data,Agrails (private start-up),,2026-12-10-ken-agrails-leve-3-2-millions-pour-l-assurance-climatique
 KEN,CroME OS (Crop Monitoring Earth Observation System),CroME OS,agrisat,,,,2025-12-01-crs-1601-2025014660-02-2025-crome-os-crop-monitoring-earth-observation-system
+KEN,Holmes,Kenya,other,,Agrails,,2026-12-22-wearetech-mwenda-mugendi-agrails
 LBR,Automated Decision Management System (ADMS),Liberia,agrisat,centralized platform,Environmental Protection Agency (Liberia CIS Project),,2026-04-06-liberia-epa-reoi-automated-decision-management-system-climate-services
 LBR,Agrometeorological Dekadal Bulletin,Agrometeorological Dekadal Bulletin,agrisat,meteoliberia.com,Liberia Meteorological Service,,2026-05-01-lbr-agrometeorological-dekadal-bulletin-1st-dekad-may-2026
 LBR,EPA early warning system,early warning system,agrisat,satellite technology provided by the United States; dedicated website,Environmental Protection Agency,,2026-11-27-lbr-liberia-agriculture-minister-epa-boss-warn-of-food-production-decline

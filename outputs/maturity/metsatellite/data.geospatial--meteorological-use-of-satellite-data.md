@@ -21,9 +21,9 @@ The Integrated African Strategy on Meteorology asks for sustained access to geos
 | Stage | Countries |
 |---|---|
 | 5 Mature | 2 |
-| 4 Operating | 11 |
+| 4 Operating | 14 |
 | 3 Established | 30 |
-| 2 Nascent | 11 |
+| 2 Nascent | 8 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
 | No evidence | 0 |
@@ -43,6 +43,13 @@ The weather service used satellite data in warnings in 2026 and holds a quality 
 
 - Meteo Rwanda says its severe thunderstorm warning lead time rose from 15 minutes in 2021 to a projected 60 minutes in 2026, with a significant jump since MTG start, and describes impact-based flash flood and storm warnings ([source, 2026-05](https://www-cdn.eumetsat.int/files/2026-05/9%20-RWANDA_MTG_and_Radar_Synergy_PDF.pdf)).
 - The Rwanda Standards Board's directory lists the Rwanda Meteorology Agency's quality management certificate as valid to 2028, with a scope that takes in daily to seasonal forecasts to the public ([source, 2025-09](https://www.rsb.gov.rw/certifications/directories/qms-certified-companies)).
+
+### Algeria: 4 Operating
+
+In 2025 a chief forecaster said satellite imagery feeds forecasting and warnings; the certificate covers aeronautical services only.
+
+- A chief forecaster at Algeria's Office national de la meteorologie says that forecasting with satellite images and models leads to decisions to issue special weather bulletins and weather warnings ([source, 2025-11-19](https://www.horizons.dz/2025/11/horizons-dz-societe-portrait-dun-meteorologue-le-protocole-previsionnel/)).
+- A chief forecaster at Algeria's Office national de la meteorologie says its forecasters use satellite imagery from EUMETSAT, NOAA and JMA satellites, which plays an essential role in forecast bulletins ([source, 2025-11-19](https://www.horizons.dz/2025/11/horizons-dz-societe-portrait-dun-meteorologue-le-protocole-previsionnel/)).
 
 ### Burkina Faso: 4 Operating
 
@@ -71,6 +78,13 @@ The weather service issued flood warnings drawing on satellite rainfall estimate
 - Malawi's Department of Climate Change and Meteorological Services says it uses the Flash Flood Guidance System, which integrates satellite rainfall estimates with ground observations and hydrological models, to produce real-time flash flood risk maps ([source, 2025-04-17](https://www.metmalawi.gov.mw/news/flash-flood-warnings-what-you-need-to-know-before-its-too-late/)).
 - Malawi's Department of Climate Change and Meteorological Services says it issues flash flood warnings generated with tools including the Flash Flood Guidance System, which uses satellite rainfall estimates ([source, 2025-04-17](https://www.metmalawi.gov.mw/news/flash-flood-warnings-what-you-need-to-know-before-its-too-late/)).
 
+### Mauritius: 4 Operating
+
+The weather service issued a cyclone warning in 2025 alongside satellite image analysis; ISO 9001 certification is not on record.
+
+- News Moris reports that the Mauritius Meteorological Services issued a Class III cyclone warning on 26 February 2025 for Severe Tropical Storm Garance, which analysis of satellite images showed gaining strength ([source, 2025-02-26](https://newsmoris.com/cyclone-warning-class-3-issued-in-mauritius-as-severe-tropical-storm-garance-intensifies/)).
+- News Moris reports, alongside the Mauritius Meteorological Services cyclone bulletin of 26 February 2025, that analysis of satellite images showed Severe Tropical Storm Garance gaining strength ([source, 2025-02-26](https://newsmoris.com/cyclone-warning-class-3-issued-in-mauritius-as-severe-tropical-storm-garance-intensifies/)).
+
 ### Morocco: 4 Operating
 
 The weather service used satellite data in forecasts and warnings in 2025; whether its ISO 9001 certificate covers public forecasts is not stated.
@@ -84,6 +98,13 @@ The weather service used satellite data in forecasts and warnings in 2025; wheth
 The national weather service issued warnings drawing on satellite data in 2023; ISO 9001 certification is not on record.
 
 - WMO says meteorological warnings based on satellite-aided forecasts were disseminated through community radio and volunteers, and ahead of Cyclone Freddy in 2023 ([source, 2023](https://wmo.int/site/science-action/weather-forecasts-and-early-warnings/mozambiques-life-saving-early-warning-systems)).
+
+### Nigeria: 4 Operating
+
+NiMet showed in 2025 a weather alert analysed with Meteosat imagery; ISO 9001 certification is not on record.
+
+- A NiMet presentation gives as a case study a weather alert issued for the 29 May 2025 flash flooding at Mokwa, Niger State, analysed with Meteosat satellite imagery ([source, 2025-05-29](https://nsmc.org.cn/conference/fysuc/assets/ppt/session7_10_Ezedigboh_Ugochukwu.pdf)).
+- A NiMet assistant chief meteorologist presents the agency's transition from its PUMA 2015 station to PUMA 2025, which lets forecasters visualise and process Meteosat Third Generation satellite data ([source, 2025-10-30](https://nsmc.org.cn/conference/fysuc/assets/ppt/session7_10_Ezedigboh_Ugochukwu.pdf)).
 
 ### Senegal: 4 Operating
 
@@ -119,12 +140,6 @@ The weather service used satellite imagery in its forecasts and severe weather a
 
 - The Meteorological Services Department's newsletter says meteorologists in its forecast office blend satellite imagery, global models and local observations into daily forecasts ([source, 2026-05](https://www.weatherzw.org.zw/documents/884/MSD_Newsletter_May_2026.pdf)).
 - The same newsletter says the blend of satellite imagery, models and observations goes into the department's severe weather alerts, including flash flood warnings ([source, 2026-05](https://www.weatherzw.org.zw/documents/884/MSD_Newsletter_May_2026.pdf)).
-
-### Algeria: 3 Established
-
-In 2026 the weather office used satellite data in its forecast models; no source ties its warnings to satellite data.
-
-- An ONM official said Algeria daily exchanges millions of data with the WMO network, including from new-generation satellites, which help track clouds and storm zones and make its numerical models finer ([source, 2026-03-23](https://algeriezoom.com/algerie-l-onm-muscle-ses-moyens-pour-des-previsions-meteo-plus-precises/)).
 
 ### Benin: 3 Established
 
@@ -170,6 +185,12 @@ The weather service showed Meteosat satellite products on its own site in 2026; 
 - Météo Comores's Imagerie satellite page shows EUMETSAT Meteosat-9 IODC products (cloud mask, cloud top height, SEVIRI, rain rate) ([source, 2026](https://meteocomores.km/imagerie-satellite/)).
 - The national civil aviation and meteorology agency (ANACM) shows an EUMETSAT satellite image of 11 January 2025 in its January 2025 climate bulletin ([source, 2025-01](http://meteocomores.km/documents/14/Bulletin_clim_janvier_25.pdf)).
 
+### Congo: 3 Established
+
+The weather service showed satellite products on its website in 2026; no source found says its warnings draw on them.
+
+- Congo's Direction de la Meteorologie Nationale shows Meteosat Second Generation products, including cloud top height, rapidly developing thunderstorm and dust RGB, on its website ([source, 2026](https://dirmet.cg/imagerie-satellite/)).
+
 ### DR Congo: 3 Established
 
 The weather agency showed Meteosat satellite products on its own site in 2026; no source found says its warnings draw on satellite data.
@@ -197,6 +218,12 @@ The weather institute showed satellite products on its website in 2026; no sourc
 
 - The Ethiopian Meteorological Institute's satellite imagery page publishes Meteosat SEVIRI products including precipitation rate, dust RGB and a nowcasting product for rapidly developing thunderstorms ([source, 2026-08-28](https://web.archive.org/web/20260916030843/https://www.ethiomet.gov.et/satellite-imagery/)).
 
+### Gambia: 3 Established
+
+The meteorology unit showed Meteosat satellite products on its website in 2026; warnings drawing on them are not known.
+
+- The Gambia's Department of Water Resources shows Meteosat SEVIRI products, including dust, active fire and rapidly developing thunderstorm products, on its meteorology website ([source, 2026](https://meteogambia.gm/satellite-imagery/)).
+
 ### Ghana: 3 Established
 
 The weather agency pointed the public to satellite imagery on its website in 2025; no source found says its warnings draw on satellite data.
@@ -209,6 +236,7 @@ The weather agency pointed the public to satellite imagery on its website in 202
 The national weather service used satellite data in its nowcasting in 2026; warnings drawing on it are not on record.
 
 - Guinea's national meteorological agency publishes on its site Meteosat Second Generation products, including dust RGB, a thunderstorm nowcasting product and precipitation maps, from Meteosat SEVIRI image data ([source, 2026](https://anmeteo.gov.gn/imagerie-satellitaire/)).
+- Guinea's Agence Nationale de la Meteorologie says its forecasting service draws on satellite data and a growing network of observation stations ([source, 2026](https://anmeteo.gov.gn/services/service-pr%C3%A9vision-m%C3%A9t%C3%A9o/)).
 
 ### Guinea-Bissau: 3 Established
 
@@ -216,6 +244,12 @@ The weather institute showed Meteosat satellite imagery on its own site in 2026;
 
 - The Instituto Nacional de Meteorologia da Guiné-Bissau's Imagens de satélite page shows Meteosat SEVIRI RGB composites, blended precipitation and thunderstorm nowcast products ([source, 2026-05](https://meteoguinebissau.gw/imagens-de-satelite/)).
 - INM-GB states it completed installation of a CLIMSA/PUMA2025 station on 21-25 August 2026, tested and accepted, receiving EUMETSAT Meteosat Third Generation data in near real time at up to 10-minute intervals ([source, 2026-08-25](https://meteoguinebissau.gw/noticias/nova-esta%C3%A7%C3%A3o-climsa-e-puma2025/)).
+
+### Lesotho: 3 Established
+
+The weather service showed satellite products on its website in 2026; warnings drawing on them are not known.
+
+- Lesotho Meteorological Services shows satellite products, including airmass, precipitation rate, snow and day microphysics images, on its website ([source, 2026](https://lesmet.gov.ls/satelite-images/)).
 
 ### Liberia: 3 Established
 
@@ -237,12 +271,6 @@ The national weather service used satellite data in its forecasts in 2026; warni
 
 - APAnews reports Mali-Meteo commissioned PUMA 2025 and ClimSA equipment on 10 March 2026 and can now receive Meteosat Third Generation data in real time for its analysis and forecasts ([source, 2026-03-10](https://fr.apanews.net/disasters/mali-meteo-dotee-dun-systeme-satellitaire-de-nouvelle-generation/)).
 
-### Mauritius: 3 Established
-
-The weather service used satellite imagery in its work in 2026; warnings drawing on it since 2023 are not known.
-
-- The Mauritius Meteorological Services acting director's deck lists satellite imagery (MSG and MTG) among the tools of its operations, and notes a first satellite image reception system in 1968 ([source, 2026-09-25](https://archive.uneca.org/archive2/eca-events/sites/default/files/resources/documents/CFND/RESIsland/Mauritius/mms_resisland.pdf)).
-
 ### Namibia: 3 Established
 
 The weather service showed satellite images on its own site in 2026; no source found says its warnings draw on satellite data.
@@ -255,13 +283,6 @@ The weather service showed satellite images on its own site in 2026; no source f
 The national weather service displayed live Meteosat imagery in 2026; warnings drawing on satellite data are not on record.
 
 - Niger's national meteorological directorate (DMN) runs a live satellite imagery page serving EUMETView/Meteosat products (Natural Colour Enhanced RGB, GEO/LEO-blended precipitation rate, Dust RGB for dust-storm monitoring) ([source, 2026-03](https://www.niger-meteo.ne/image-satelitaire/)).
-
-### Nigeria: 3 Established
-
-NiMet installed a new satellite receiving station in May 2025 and says its forecasting relies on satellite systems; no warning is said to use them.
-
-- NiMet's Director General says the agency relies on satellite systems to fulfil its forecasting mandate, the Meteosat Third Generation station unveiled days earlier giving higher-resolution data for its weather forecasts ([source, 2025-05-13](https://www.nimet.gov.ng/news?id=124)).
-- NiMet says it completed installation of the PUMA 2025 / ClimSA Meteosat Third Generation satellite receiving station at its headquarters on 9 May 2025, replacing the earlier MSG 2015 station ([source, 2025-05-09](https://nimet.gov.ng/news?id=123)).
 
 ### Sao Tome and Principe: 3 Established
 
@@ -328,12 +349,6 @@ A satellite receiving station was listed as installed in Botswana by May 2026; n
 - The African Union Commission's ClimSA deck lists Botswana among 41 of 49 member states with a PUMA station installed as at 12 May 2026; the station carries satellite imagery ([source, 2026-05-12](https://www-cdn.eumetsat.int/files/2026-05/7-%20Infrastructure%20and%20Capacity%20Building_AUC_PDF.pdf)).
 - At COP28 China, through the China Academy of Space, donated a P31 million multi-satellite meteorological transportable ground application system to the Department of Meteorological Services; a memorandum between the two governments was yet to be signed ([source, 2023-12-12](https://dailynews.gov.bw/news-detail/76992)).
 
-### Congo: 2 Nascent
-
-A satellite receiving station was installed at the weather service by May 2026; its use in forecasts is not known.
-
-- The African Union Commission's ClimSA deck lists Congo among 41 of 49 member states with a PUMA station installed as at 12 May 2026; the station carries satellite imagery ([source, 2026-05-12](https://www-cdn.eumetsat.int/files/2026-05/7-%20Infrastructure%20and%20Capacity%20Building_AUC_PDF.pdf)).
-
 ### Equatorial Guinea: 2 Nascent
 
 A satellite receiving station was installed at the weather service by May 2026; its use in forecasts is not known.
@@ -352,24 +367,12 @@ A satellite receiving station was contracted for Gabon and still pending in May 
 
 - The African Union Commission's ClimSA deck lists Gabon among eight member states still pending a PUMA station as at 12 May 2026, under a Tecnavia service contract for all 49 member states ([source, 2026-05-12](https://www-cdn.eumetsat.int/files/2026-05/7-%20Infrastructure%20and%20Capacity%20Building_AUC_PDF.pdf)).
 
-### Gambia: 2 Nascent
-
-The national weather service was receiving or installing a satellite data stream in 2024; its use in forecasts is not on record.
-
-- The meteorology unit of the Department of Water Resources received and had installed Meteosat Third Generation PUMA and ClimSA stations at a handover on 30 August 2024, enabling continued reception of MTG data and satellite imagery, funded by the EU through the African Union Commission ([source, 2024-08-30](https://meteogambia.gm/news/department-of-water-resources-of-the-gambia-receives-advanced-meteosat-third-generation-puma-and-climsa-stations/)).
-
 ### Kenya: 2 Nascent
 
 Satellite receiving stations were installed at the weather department in 2024; their use in forecasts is not known.
 
 - The Kenya Meteorological Department says the African Union Commission, under ClimSA, installed and upgraded PUMA 2025 and ClimSA stations at KMD in August 2024, able to capture Meteosat Third Generation data ([source, 2024-08](https://meteo.go.ke/news/puma-and-climsa-stations-tot-workshop/)).
 - EUMETSAT installed the first PUMA-2025 receiving station for Meteosat Third Generation data in Nairobi, Kenya, under the 2022 African Union-EUMETSAT agreement ([source, 2024-08](https://www.meteorologicaltechnologyinternational.com/news/satellites/eumetsat-installs-receiving-stations-for-kenyas-meteosat-third-generation-geostationary-satellites.html)).
-
-### Lesotho: 2 Nascent
-
-A satellite receiving station was installed at the weather service by May 2026; its use in forecasts is not known.
-
-- The African Union Commission's ClimSA deck lists Lesotho among 41 of 49 member states with a PUMA station installed as at 12 May 2026; the station carries satellite imagery ([source, 2026-05-12](https://www-cdn.eumetsat.int/files/2026-05/7-%20Infrastructure%20and%20Capacity%20Building_AUC_PDF.pdf)).
 
 ### Mauritania: 2 Nascent
 

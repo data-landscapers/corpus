@@ -9,10 +9,10 @@
       "rules": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MAR-002;MAR-007",
+      "stage_sources": "MAR-007;MAR-026",
       "gaps": "No source found says the government has issued rules or a register for its own use of AI.",
-      "note": "Two government bodies have AI in service in different sectors. The DGSSI's December 2026 guide sets good practice for secure use of AI, not rules from the authority for cross-government digital governance, so not stage 5.",
-      "as_at": "2026-12-14"
+      "note": "The tax directorate's chatbot and the police's facial recognition put AI in service in two bodies. The minister said on 22 December 2026 that the Idarati assistant is still a prototype under testing, and no rules or register have been found, so not stage 5.",
+      "as_at": "2026-12-25"
     }
   ]
 }

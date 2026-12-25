@@ -201,6 +201,7 @@ EGY,2026-08-22-egy-social-registry-13m-households-law-12-unified-source,,2026-11
 EGY,2026-10-29-egy-eta-core-tax-system-goes-live-giza-first-and-nine-offices,,2026-12-05
 EGY,2026-11-10-egy-cairo-ict-digital-records-medical-ai-panel,,2026-11-15
 EGY,2026-12-22-egy-idsc-health-information-exchange-unified-records,,2026-12-23
+EGY,2026-12-23-lby-finance-egypt-digital-transformation,,2026-12-25
 ERI,2002-07-08-worldbank-eritrea-education-training-sector-note,,2026-10-19
 ERI,2016-07-04-afdb-eri-001-eritrea-pfm-statistics-capacity-building,,2026-10-19
 ERI,2017-03-28-eritrea-achpr-initial-national-report,,2026-10-19
@@ -427,6 +428,7 @@ KEN,2026-12-09-ssd-eac-ai-strategy-south-sudan-digital-readiness,,2026-12-09
 KEN,2026-12-13-ken-kra-etims-mobile-money-merchant-link,,2026-12-16
 KEN,2026-12-14-ken-digital-occurrence-book-reporting-january-2027,,2026-12-16
 KEN,2026-12-21-ken-sha-hospitals-without-new-contracts-stop-admitting-patients,,2026-12-23
+KEN,2026-12-24-ken-kra-ushuru-mashinani,,2026-12-25
 LBR,2019-07-16-wb-lbr-001-liberia-public-financial-management-reforms-for,,2026-10-19
 LBR,2023-10-24-lbr-lastmile-ecbis-pilot,,2026-10-19
 LBR,2024-02-05-lbr-newspublictrust-nir-mobile-teams,,2026-10-19
@@ -474,6 +476,7 @@ LBR,2026-12-15-lbr-gambia-revenue-chief-digital-collection-lra-visit,,2026-12-16
 LBR,2026-12-15-lbr-gra-delegation-revenue-assurance-benchmark,,2026-12-18
 LBR,2026-12-17-lbr-lra-revenue-iips-onboarding,,2026-12-18
 LBR,2026-12-21-lbr-liberia-never-built-its-promised-sex-offender-registry-few-rapists-hav,,2026-12-23
+LBR,2026-12-23-lbr-moj-gbarpolu-gender-data,,2026-12-25
 LBY,2024-04-02-lby-afdb-gpn-si-ifmis,,2026-10-19
 LBY,2025-08-10-lby-customs-asycuda-project-foreign-technical-support,,2026-12-23
 LBY,2025-08-25-lby-libyaherald-asycuda-full-launch,,2026-10-19
@@ -489,6 +492,7 @@ LBY,2026-10-01-2026-iiag-scorecard-libya,,2026-12-23
 LBY,2026-10-27-lby-health-minister-chairs-consultative-meeting-on-2026-2030-health-digital-tr,,2026-11-03
 LBY,2026-11-04-lby-vetogate-attorney-general-1-2m-cases-digital-system,,2026-11-13
 LBY,2026-12-20-lby-alwasat-489151,,2026-12-23
+LBY,2026-12-23-lby-finance-egypt-digital-transformation,,2026-12-25
 LSO,2018-05-24-lesotho-mohales-hoek-data-centre,,2026-10-19
 LSO,2021-10-04-lso-afdb-contract-award-mohales-hoek-data-centre-integration,,2026-10-19
 LSO,2023-03-06-worldbank-lesotho-public-sector-foundations-pid,,2026-10-19
@@ -714,11 +718,13 @@ RWA,2026-12-21-risa-rwa-pki-upgrade-procurement,,2026-12-23
 SDN,2024-08-19-sdn-nic-network-link-six-institutions,,2026-10-19
 SDN,2024-08-29-sdn-mof-ifmis-implementation-plan,,2026-10-27
 SDN,2025-04-03-sdn-wmo-advancing-early-warnings-sudan,,2026-10-19
+SDN,2025-09-25-sdn-new-daily-weekly-weather-bulletin-templates,,2026-12-25
 SDN,2026-04-16-sudan-esali-ifmis-undp-briefing,,2026-10-19
 SDN,2026-07-29-sdn-suna-health-recovery-plan-endorsed-130-baladna-e-services,,2026-11-21
 SDN,2026-08-04-signing-of-contract-to-implement-digital-transformation-project-judiciary-national-technical-company,,2026-10-19
 SDN,2026-08-05-minister-of-digital-transformation-bayan-platform-creates-clarity-in-state-administrative-structure,,2026-10-19
 SDN,2026-08-06-bayan-digital-civil-service-platform-tears-up-the-paper-files,,2026-10-19
+SDN,2026-08-21-sdn-heavy-rain-warning-red-sea-gedaref-darfur,,2026-12-25
 SDN,2026-08-23-sdn-accounts-chamber-ipsas-gifims-isali-states,,2026-10-27
 SDN,2026-09-06-sudan-bayan-civil-service-digital-platform-commentary,,2026-10-19
 SDN,2026-09-30-sdn-customs-expands-advance-cargo-declaration-to-all-ports,,2026-10-27
@@ -863,6 +869,7 @@ SSD,2026-11-24-ssd-central-bank-launches-electronic-payment-system-to-replace-ma
 SSD,2026-11-24-ssd-opinion-south-sudan-leaps-away-from-the-cheque-book,,2026-11-26
 SSD,2026-12-02-ssd-finance-ministry-urges-public-to-use-authorized-payment-channels-follo,,2026-12-02
 SSD,2026-12-09-ssd-eac-ai-strategy-south-sudan-digital-readiness,,2026-12-09
+SSD,2026-12-23-ssd-central-bank-digital-banking-mandatory,,2026-12-25
 STP,2022-05-24-world-bank-pad4839-digital-sao-tome-and-principe-project,,2026-10-19
 STP,2025-09-03-stp-mef-ifmis-request-for-proposal,,2026-10-19
 SWZ,2020-01-01-wb-swz-002-eswatini-ifmis-and-pfm-capacity-building,,2026-10-19
@@ -1031,6 +1038,8 @@ ZMB,2026-11-04-zmb-ict-sector-key-to-grow-zambia-agenda-mutati,,2026-11-06
 ZMB,2026-12-11-zmb-nhima-openimis-integrated-health-insurance-mis,,2026-12-13
 ZMB,2026-12-18-zmb-psmd-ict-equipment-giz,,2026-12-23
 ZMB,2026-12-20-zmb-home-grown-digital-solutions,,2026-12-23
+ZMB,2026-12-22-zmb-giz-ict-equipment-psmd-hr-system,,2026-12-25
+ZMB,2026-12-24-zmb-ministry-of-justice-paperless,,2026-12-25
 ZWE,2021-10-05-zwe-digital-transformation-of-zimbabwe-local-government,,2026-10-19
 ZWE,2024-01-01-enterprise-architecture-modelling-zimbabwe,,2026-10-19
 ZWE,2024-03-01-zwe-zimra-tarms-release-2-live,,2026-10-19
@@ -1058,3 +1067,4 @@ ZWE,2026-11-11-zwe-data-systems-transform-zimbabwe-s-schools,,2026-11-15
 ZWE,2026-11-12-zwe-transforming-public-services-through-one-digital-ecosystem,,2026-11-13
 ZWE,2026-11-23-zwe-praz-to-rebrand-egp-system-as-zepps-in-2027,,2026-12-05
 ZWE,2026-12-12-zwe-bulawayo-courts-electronic-case-system,,2026-12-13
+ZWE,2026-12-24-zwe-thirteen-local-courts-iecms,,2026-12-25

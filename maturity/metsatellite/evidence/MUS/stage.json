@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "metsat",
-      "stage": "3",
+      "stage": "4",
       "stream": "inservice",
-      "warnings": "",
+      "warnings": "issued",
       "certified": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MUS-005",
-      "gaps": "No source found since October 2023 says the weather service issues warnings drawing on satellite data. The 2007 account of cyclone warnings from satellite imagery is older than three years; ISO certification is stated without naming ISO 9001.",
-      "note": "The acting director lists MSG and MTG satellite imagery among the service's working tools (September 2026): displaying satellite products is using them (Bill, message 125). No source in the window ties its warnings to them.",
-      "as_at": "2026-12-24"
+      "stage_sources": "MUS-008;MUS-007",
+      "gaps": "No source found since October 2023 says the weather service holds ISO 9001 certification. The service states an ISO certification without naming the standard.",
+      "note": "The February 2025 Class III cyclone warning was reported with satellite image analysis of the storm (MUS-008). ISO 9001 is not named, so not 5.",
+      "as_at": "2026-12-25"
     }
   ]
 }

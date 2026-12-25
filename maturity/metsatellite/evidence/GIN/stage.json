@@ -9,10 +9,10 @@
       "certified": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "GIN-001",
-      "gaps": "No source found since November 2023 says the weather service issues warnings drawing on satellite data.",
-      "note": "The agency publishes Meteosat products on its site, a thunderstorm nowcasting product among them (2026), so it uses satellite data in nowcasting. Nothing says its warnings draw on it.",
-      "as_at": "2026-12-24"
+      "stage_sources": "GIN-001;GIN-004",
+      "gaps": "No source found since October 2023 shows which warnings draw on satellite data.",
+      "note": "The agency uses satellite data in forecasting and issues alerts. Its service page names both in general terms without saying alerts draw on satellite data, so 3.",
+      "as_at": "2026-12-25"
     }
   ]
 }

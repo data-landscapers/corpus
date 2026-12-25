@@ -72,3 +72,5 @@ ZMB,008,service,inservice,revalued: service:underway,"a met office agro-meteorol
 ZMB,009,published,scheduled,removed,"the schedule is of the met office bulletin (as ZMB-008); staged on the lower reading, 4c 2026-12-09"
 LBR,006,published,scheduled,removed,"a platform updated daily is access to maps, not outputs issued on a schedule; 4c 2026-12-09"
 STP,001,service,underway,removed,"satellite checking of carbon stored by agroforestry, not a farming use the questions ask about; 4c 2026-12-09"
+GIN,003,published,scheduled,removed,"2026-12-25: an undated services page names a monthly bulletin; no issue is held, so publication on a schedule is not shown"
+STP,002,service,underway,removed,2026-12-25: the source does not mention satellite data

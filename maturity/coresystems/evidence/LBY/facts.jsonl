@@ -13,3 +13,4 @@
 {"n": 44, "slug": "2025-08-10-lby-customs-asycuda-project-foreign-technical-support", "facts": [], "systems": [{"system": "ASYCUDA", "country_label": "منظومة الأسيكودا", "class": "other", "platform": "ASYCUDA", "owner": "Libyan Customs Authority", "tiers": ""}], "note": "Only a customs system is described; customs is outside the core government systems class."}
 {"n": 45, "slug": "2026-12-20-lby-alwasat-489151", "facts": [], "systems": [], "note": "Health insurance registration platform; no finance, tax or payroll system."}
 {"n": 46, "slug": "2026-10-01-2026-iiag-scorecard-libya", "facts": [], "systems": [], "note": "Index scorecard: scores and ranks only, not recorded."}
+{"n": 47, "slug": "2026-12-23-lby-finance-egypt-digital-transformation", "facts": [], "systems": [], "note": "A team is studying steps and timetables to update financial systems; nothing stated about what runs."}

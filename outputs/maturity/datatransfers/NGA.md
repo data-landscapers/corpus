@@ -2,7 +2,7 @@
 
 ## Rule on sending data abroad
 
-**Protected when sent abroad.** Nigeria's [Data Protection Act 2023](<https://cert.gov.ng/ngcert/resources/Nigeria_Data_Protection_Act_2023.pdf>) has a Part VIII on cross-border transfers, in sections 41 to 43. [The Commissioner says](<https://www.vanguardngr.com/2025/04/nigeria-joins-global-cross-border-privacy-forum/>) the Commission decides the adequacy of other countries' protection as a basis for transfer.
+**Protected when sent abroad.** Nigeria's [Data Protection Act 2023](<https://cert.gov.ng/ngcert/resources/Nigeria_Data_Protection_Act_2023.pdf>) has a Part VIII on cross-border transfers, in sections 41 to 43. [The Commissioner says](<https://www.vanguardngr.com/2025/04/nigeria-joins-global-cross-border-privacy-forum/>) the Commission decides the adequacy of other countries' protection as a basis for transfer. On 25 September 2026 a Lagos High Court [held that those sections apply to Meta's movement of Nigerians' data out of the country](<https://innovation-village.com/in-2026-nigerians-sued-for-their-data-rights-and-won-seven-of-ten-cases/>); Meta has appealed.
 
 **Open without permission each time.** Yes. The Commission also approves binding corporate rules, codes and certification mechanisms for transfers, so data may go on those bases. The [central bank circular of 15 June 2026](<https://complyan.com/nigerias-cbn-data-localisation-directive-what-banks-and-fintechs-must-do-before-2027/>) keeps payment data in Nigeria, and covers payment operators only.
 

@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-24-gha-nca-795-network-incidents",
+ "facts": [],
+ "systems": [
+  {
+   "system": "NCA telecom network incidents (795, January to November 2026)",
+   "country_label": "Ghana: 795 telecom incidents, 85% from power problems and fibre cuts",
+   "class": "other",
+   "platform": "",
+   "owner": "National Communications Authority",
+   "tiers": ""
+  }
+ ],
+ "note": "Counts telecom network incidents, not grid interruption frequency."
+}

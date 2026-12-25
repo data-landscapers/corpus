@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-23-gha-road-crashes-traffictech",
+ "facts": [],
+ "systems": [
+  {
+   "system": "TrafficTech-GH",
+   "country_label": "Ghana",
+   "class": "single-function",
+   "platform": "",
+   "owner": "Ghana Police Service",
+   "tiers": ""
+  }
+ ],
+ "note": "A traffic enforcement system only; nothing on stations recording reports or cases."
+}

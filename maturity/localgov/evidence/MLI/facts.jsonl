@@ -142,3 +142,8 @@
 {"n": 237, "slug": "2025-02-14-mli-ordonnance-n2025-009-pt-rm-du-14-fevrier-2025-portant-creation-de-l-ag", "facts": [], "systems": [], "note": "Nothing on connections at local government offices."}
 {"n": 239, "slug": "2026-12-11-mli-administration-territoriale-digitalisation-etat-civil-nina", "facts": [], "systems": [], "note": "Nothing on local government office connection."}
 {"n": 246, "slug": "2026-12-14-mli-mali-kura-taasira-government-review", "facts": [], "systems": [], "note": "Commune counts and reconciliation committees only; no office connection."}
+{"n": 253, "slug": "2026-12-18-mli-info360-paiement-digital-mairies-yirimadjo", "facts": [], "systems": [{"system": "TresorPay", "country_label": "Mali", "class": "application", "platform": "TresorPay", "owner": "", "tiers": "commune"}], "note": "Electronic fee payment through TresorPay is described, but not a connection at the town hall or staff entering transactions over it."}
+{"n": 258, "slug": "2025-02-01-mli-validation-du-rapport-devaluation-finale-du-troisieme-schema-directeur", "facts": [], "systems": [], "note": "No local government office connection stated."}
+{"n": 260, "slug": "2026-12-22-mli-guichet-unique-du-foncier-en-ligne", "facts": [], "systems": [], "note": "Nothing on local government office connections."}
+{"n": 262, "slug": "2026-12-23-mli-aes-espace-integre-douanes-regulateurs-sahel", "facts": [], "systems": [], "note": "Nothing on local government offices or their connection."}
+{"n": 263, "slug": "2026-12-21-mli-cncr-enregistrement-biometrique-refugies", "facts": [], "systems": [], "note": "Nothing on a data connection at local government offices."}

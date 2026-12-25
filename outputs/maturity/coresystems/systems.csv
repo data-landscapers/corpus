@@ -359,6 +359,7 @@ KEN,IFMIS,Kenya,core,,,,2026-06-17-ken-treasury-cs-defends-e-gp-rollout-citing-i
 KEN,KRA iTax,Kenya,core,,Kenya Revenue Authority,,2026-06-17-ken-treasury-cs-defends-e-gp-rollout-citing-improved-transparency-efficien
 KEN,iTax,iTax,other,,Kenya Revenue Authority,,2025-06-12-ken-kenyans-now-ditch-itax-for-ecitizen-in-filing-nil-returns
 KEN,eCitizen,eCitizen,other,,,,2025-06-12-ken-kenyans-now-ditch-itax-for-ecitizen-in-filing-nil-returns
+KEN,iTax,"iTax, with a Partner Portal",core,iTax,Kenya Revenue Authority,,2026-12-24-ken-kra-ushuru-mashinani
 LBR,IFMIS,IFMIS,core,,Ministry of Finance and Development Planning,,2019-07-16-wb-lbr-001-liberia-public-financial-management-reforms-for
 LBR,integrated tax administration system,integrated tax administration system components (revenue administration systems),other,,,,2019-07-16-wb-lbr-001-liberia-public-financial-management-reforms-for
 LBR,customs management information system,customs management information system,other,,,,2019-07-16-wb-lbr-001-liberia-public-financial-management-reforms-for
@@ -674,6 +675,7 @@ SSD,IFMIS,South Sudan,core,,Ministry of Finance and Planning,,2026-11-24-ssd-opi
 SSD,IFMIS,Integrated Financial Management Information System,core,,Ministry of Finance and Planning,,2026-12-02-ssd-finance-ministry-urges-public-to-use-authorized-payment-channels-follo
 SSD,e-Tax,e-Tax system,core,,South Sudan Revenue Authority,,2026-03-14-ssd-revenue-authority-orders-e-tax-use-warns-against-manual-payments
 SSD,IFMIS,Integrated Financial Management Information System,other,,Ministry of Finance,,2026-12-09-ssd-eac-ai-strategy-south-sudan-digital-readiness
+SSD,Integrated Financial Management Information System (IFMIS),IFMIS,core,,,,2026-12-23-ssd-central-bank-digital-banking-mandatory
 STP,Integrated Financial Management Information System (IFMIS),IFMIS,other,,Ministry of Economy and Finance (ISP-CAPEM management unit),,2025-09-03-stp-mef-ifmis-request-for-proposal
 SWZ,Integrated Financial Management Information System (IFMIS),Integrated Financial Management Information System (IFMIS),core,,Ministry of Finance,,2026-10-05-swz-system-glitch-stalls-civil-servants-loans
 SWZ,Performance Management System,Performance Management System,other,,Ministry of Public Service,,2026-10-05-swz-system-glitch-stalls-civil-servants-loans
@@ -790,6 +792,8 @@ ZMB,IFMIS,Zambia: e-GP being integrated with it,other,,,,2025-06-24-zmb-zppa-enh
 ZMB,SmartCare Pro,SmartCare Pro,other,,Government of Zambia with IHM Southern Africa,,2026-01-15 How Digital Public Infrastructure Is Transforming Health and Identity in Rural Zambia
 ZMB,Human Resource Management Information System,HRMIS,other,,Public Service Management Division,,2026-12-18-zmb-psmd-ict-equipment-giz
 ZMB,TaxOnline 2,TaxOnline 2,core,,Zambia Revenue Authority,,2026-12-20-zmb-home-grown-digital-solutions
+ZMB,Human Resource Management System (HRMS),ZMB: rollout training workshop at the Ministry of Justice,core,,,,2026-12-24-zmb-ministry-of-justice-paperless
+ZMB,Human Resource Management System (HRMS),"ZMB: newly introduced, not yet fully implemented",core,,Public Service Management Division,,2026-12-22-zmb-giz-ict-equipment-psmd-hr-system
 ZWE,Tax and Revenue Management System (TaRMS),TaRMS,core,,Zimbabwe Revenue Authority,,2024-09-13-zimra-public-notice-69-tarms-release-3
 ZWE,ASYCUDA,ASYCUDA,other,,,,2024-09-13-zimra-public-notice-69-tarms-release-3
 ZWE,FDMS,FDMS,other,,,,2024-09-13-zimra-public-notice-69-tarms-release-3

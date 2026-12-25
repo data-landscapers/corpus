@@ -62,3 +62,4 @@
 {"n": 140, "slug": "2026-06-25-cod-bukavu-mobile-networks-return-kivuavenir", "facts": [], "systems": [], "note": "Nothing on international fibre routes."}
 {"n": 141, "slug": "2026-01-27-kivu-morning-post-goma-vodacom-signale-une-intrusion-et-une-perte-de-controle", "facts": [], "systems": [], "note": "Nothing on international fibre routes."}
 {"n": 143, "slug": "2026-12-10-cod-comite-pilotage-reseau-diffusion-contenus-publics", "facts": [], "systems": [], "note": "Mentions international transit costs, foreign-infrastructure dependence and exchange points, but states no international fibre route or capacity sale."}
+{"n": 144, "slug": "2026-12-24-bcs-yonas-maru-east-west-fibre-corridors", "facts": [], "systems": [{"system": "BCS fibre network in the DRC", "country_label": "DRC", "class": "other", "platform": "", "owner": "BCS", "tiers": ""}], "note": "The 4,700 km is inland fibre; no international route is stated in service."}

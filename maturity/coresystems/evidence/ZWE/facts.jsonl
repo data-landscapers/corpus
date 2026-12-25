@@ -25,3 +25,4 @@
 {"n": 101, "slug": "2026-12-12-zwe-bulawayo-courts-electronic-case-system", "facts": [], "systems": [{"system": "Integrated Electronic Case Management System", "country_label": "IECMS", "class": "other", "platform": "", "owner": "Judicial Service Commission", "tiers": ""}], "note": "A court system, not a finance, tax or payroll system."}
 {"n": 102, "slug": "2026-02-19-zwe-treasury-freezes-payments-outside-e-gp-system", "facts": [], "systems": [], "note": "Treasury's payment processing is mentioned with no financial system named."}
 {"n": 108, "slug": "2026-10-01-2026-iiag-scorecard-zimbabwe", "facts": [], "systems": [], "note": "Budget and tax scores only; no system named."}
+{"n": 110, "slug": "2026-12-24-zwe-thirteen-local-courts-iecms", "facts": [], "systems": [], "note": "Court system only; nothing on finance, tax or payroll systems."}

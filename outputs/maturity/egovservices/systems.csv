@@ -97,6 +97,7 @@ CMR,servicepublic.gov.cm,servicepublic.gov.cm,eservices,,MINFOPRA,,2026-11-11-cm
 CMR,SIGIT,Cameroon,other,,Direction Générale des Impôts,,2025-02-24-cmr-avis-d-appel-d-offres-n00005-aoir-minfi-cipm-minfi-cccm-spi-relatif-a
 CMR,COLEPS,COLEPS,other,,,,2026-12-08-cmr-connect-three-procurement-platforms
 CMR,Coleps,electronic public procurement platform,other,,Ministry of Public Contracts,,2026-12-22-cmr-tribune-commande-publique-tout-digital
+CMR,SMART CAMPUS,Cameroun,other,e-governance project,,,2026-12-22-cmr-minepat-korea-ambassador-cooperation-smart-campus
 COD,DRCPass,DRC,other,blockchain digital ID,government with Trident,,2026-05-06-drc-seeks-consultant-digital-transformation-dpi-biometricupdate
 COD,DRCPass,DRC,other,blockchain digital ID,"Ministry of Posts, Telecommunications and Digital Affairs",,2025-05-06 DRC e-government initiative makes bold blockchain bet
 COD,eCitizen,Kenya,other,,Pesaflow (cited),,2026-08-12-drc-digital-registries-pesaflow-recommendation
@@ -241,6 +242,9 @@ EGY,Etamen,اطمن,other,,National Telecom Regulatory Authority,,2026-12-20-egy
 EGY,Integrated Digital Environmental Impact Assessment (IDEIA),Egypt,eservices,,Egyptian Environmental Affairs Agency,,2026-12-20-egy-environment-digital-services-pollution-map
 EGY,digital protected areas portal,Egypt,eservices,,Ministry of Local Development and Environment,,2026-12-20-egy-environment-digital-services-pollution-map
 EGY,منصة العمل في مصر (Labour in Egypt platform),EGY,eservices,,Ministry of Labour,,2026-12-23-egy-labour-ministry-platform-worker-register
+EGY,Digital Egypt platform,Egypt,eservices,Digital Egypt,,,2026-12-24-egy-telecoms-targets-2030-economic-transformation
+EGY,Online nursery licensing system,Egypt,eservices,digital.moss.gov.eg,Ministry of Social Solidarity,national,2026-12-23-egy-nursery-licensing-online-system
+EGY,Digital Egypt platform,Egypt,eservices,,,national,2026-12-23-egy-nursery-licensing-online-system
 ERI,Consular Affairs Processing System (CAPS),Eritrea,eservices,,Ministry of Foreign Affairs,,2024-09-24-eri-embassy-us-launch-caps-online-consular
 ERI,Consular Affairs Processing System (CAPS) online portal,Eritrea,eservices,CAPS,"Consulate General of Eritrea, Frankfurt",consular,2026-12-07-eri-consulate-frankfurt-caps-notices-passport-id-card
 ETH,National Rural Land Administration Information System (NRLAIS),ETH,other,,Ministry of Agriculture,,2024-05-30-moa-e-services-nrlais
@@ -368,6 +372,7 @@ KEN,eCitizen portal,Kenya,eservices,,,,2026-12-19-ken-court-orders-ntsa-portals-
 KEN,Taifa One,Kenya,other,,ICTA shared service for the Ministry of ICT and the Digital Economy,"announced, not launched",2026-12-18-ken-taifa-one-unified-government-platform
 KEN,"KDEAP marriage, divorce and adoption platform",KDEAP integrated platform,eservices,integrated digital platform,Office of the Attorney General,,2026-12-20-ken-digitise-marriage-divorce-adoption-world-bank-project
 KEN,e-Citizen,e-Citizen,eservices,,,,2026-12-20-ken-murkomen-cyber-attacks-interview
+KEN,e-Citizen,platform used to disburse HSNP cash transfers,other,e-Citizen,Government of Kenya,,2026-12-22-ken-hsnp-cash-transfers-ecitizen
 LBR,LRA eServices,Liberia,other,,Liberia Revenue Authority,,2026-04-07-liberia-lra-adjustment-goods-and-services-tax-rates
 LBR,LITAS,Liberia,other,,,,2025-11-06-liberia-great-project-implementation-status-results-report-seq3
 LBR,e-GP,Liberia,other,,PPCC,,2025-11-06-liberia-great-project-implementation-status-results-report-seq3
@@ -443,6 +448,10 @@ MAR,Cnie.ma,"Morocco; remote ID card renewal developed, not yet launched",eservi
 MAR,E-Police,Morocco,eservices,,DGSN,,2026-12-22-mar-map-dgsn-bilan-annuel-2026
 MAR,Cnie.ma,"Morocco; remote ID card renewal developed, not yet launched",eservices,,DGSN,,2026-12-22-mar-map-dgsn-bilan-annuel-2026
 MAR,E-Police,Morocco,eservices,,DGSN,,2026-12-22-mar-dgsn-2026-annual-report
+MAR,Mawiidi,Morocco,other,,,,2026-12-24-mar-add-experience-administration-electronique
+MAR,Bureau d'ordre numérique,Morocco,other,,,,2026-12-24-mar-add-experience-administration-electronique
+MAR,guichet électronique du casier judiciaire,Morocco,eservices,,,,2026-12-23-mar-numerique-epreuve-du-citoyen
+MAR,Chikaya (portail national des réclamations),Morocco,other,,,,2026-12-23-mar-numerique-epreuve-du-citoyen
 MDG,Torolalana,Madagascar,eservices,portal,Unite de Gouvernance Digitale,,2024-05-15-mdg-ugd-torolalana-portal-releases
 MDG,Torolalana,Torolalana,eservices,"multi-channel portal (digital, telephone, post-office counter)","Digital Governance Unit, Ministry of Digital Development","digital channel, telephone channel, physical channel (Mahatoky)",2024-02-16-mdg-publicdigital-mahatoky-one-stop-counter
 MDG,Mahatoky,Mahatoky,eservices,agent-operated helpdesk in post offices,Digital Governance Unit with Paositra Malagasy,pilot in 4 post offices,2024-02-16-mdg-publicdigital-mahatoky-one-stop-counter
@@ -457,6 +466,8 @@ MDG,BASY EKY,BASY EKY,other,mobile app,Association TAVANDRA; adopted by the Mini
 MDG,SAFI,Madagascar,other,,Direction Générale des Impôts,,2025-09-24-mdg-direction-generale-des-impots-de-madagascar-accueil
 MDG,e-Lazao,e-Lazao,other,e-Lazao,Customs administration,,2026-12-18-mdg-lexpress-douane-toamasina-controles-numeriques
 MDG,e-Courrier,e-Courrier,other,document platform,MESUPRES,,2026-12-18-mdg-e-courrier-eto-aminny-mesupres-mitohy-ny-fampiofanana
+MDG,diplome-technique.mg,MDG,eservices,web,Ministry of Technical Education and Vocational Training,,2026-12-24-mdg-diplomes-enseignement-technique-en-ligne
+MDG,Orinasa,Madagascar,eservices,online company creation and amendment,Economic Development Board of Madagascar,,2026-12-24-mdg-outil-orinasa-demarches-entreprises
 MLI,Sigtas / E-Impot,Mali,other,DGI tax management system with teleservices module,Direction generale des impots,,2025-11-26-mali-dgi-recettes-electroniques
 MLI,SIF/GUF,Mali,eservices,,Primature,,2025-05-27-mli-apanews-quatre-plateformes-numeriques
 MLI,SYGOCE,Mali,other,,,,2025-05-27-mli-apanews-quatre-plateformes-numeriques
@@ -649,6 +660,7 @@ SLE,Electronic Government Procurement System (e-GP),e-GP,other,,National Public 
 SLE,eVisa platform,SLE,eservices,,Securiport,,2026-12-09-sle-securiport-immigration-control-final-audit-findings
 SLE,Immigration Department online system,Sierra Leone,eservices,,Sierra Leone Immigration Department,,2026-12-16-sle-sierra-leone-immigration-to-fully-digitalise-passport-applic
 SLE,Immigration Department online services,Sierra Leone,eservices,,Immigration Department,,2026-12-16-sle-africell-immigration-department-partner-to-decentralise-pass
+SLE,info.gov.sl,Sierra Leone,other,government information portal,DSTI with the Ministry of Information and Civic Education,,2026-12-24-sle-dsti-public-digital-info-gov-sl
 SOM,Content Management System (CMS),Somalia,eservices,Typo3,Ministry of Communication and Technology,,2024-09-29-som-govstack-digital-leaders-spotlight-somalia
 SOM,High School Records (HSR),Somalia,eservices,Joget,Ministry of Education,,2024-09-29-som-govstack-digital-leaders-spotlight-somalia
 SOM,Halmeel unified digital government services platform,Halmeel,other,,Unified Public Service Delivery Center (Halmeel),,2026-10-19-som-biometricupdate-halmeel-unified-platform-national-id
@@ -662,6 +674,8 @@ SOM,E-Parliament,Somalia,other,,House of the People,,2026-10-29-som-somalia-parl
 SOM,Halmeel Unified Services Center,Somalia,other,,Office of the Prime Minister,,2026-04-24-som-somalia-digitizes-public-service-delivery
 SOM,SOBS Integrated Management Information System,Somalia,eservices,,Somali Bureau of Standards,,2026-09-27-som-from-paper-to-digital-somalia-s-standards-services-move-online
 SOM,SOFIA,Somalia,eservices,,Somali Civil Aviation Authority,,2026-11-27-som-somalia-moves-aviation-licensing-online-in-step-towards-eac-safety-sta
+SOM,Halmeel (National Centre for Integrated Service Delivery),SOM,other,,,,2026-12-23-som-halmeel-online-services-plan
+SOM,Halmeel (National Centre for Integrated Service Delivery),SOM,other,,Office of the Prime Minister,,2026-12-23-som-halmeel-78-services-single-centre
 SSD,NCA e-Services Platform,South Sudan,eservices,,National Communication Authority,,2026-02-13-nca-eservices-platform-revenue-onecitizendaily
 SSD,Business Registration Service (BRS),South Sudan,eservices,,Ministry of Justice and Constitutional Affairs,,2025-01-01-business-registration-service-south-sudan
 SSD,eServices.gov.ss,South Sudan,eservices,,,,2025-01-01-business-registration-service-south-sudan
@@ -737,6 +751,10 @@ TGO,Togocham,Togocham,other,online platform,CCI-Togo,,2026-11-27-tgo-commerce-ex
 TGO,www.service-public.gouv.tg,Togo,other,www.service-public.gouv.tg,,,2024-11-01-tgo-unesco-sdg-16-10-2-survey-response-2024
 TGO,CNSS online platform (service.cnss.tg),Togo,eservices,Lick Soft,Caisse nationale de sécurité sociale,,2026-12-09-tgo-togo-a-la-fil-la-cnss-linam-et-la-crt-presentent-leurs-plateformes-numeriqu
 TGO,CRT proof-of-life portal,Togo,eservices,Lick Soft,Caisse de retraites du Togo,,2026-12-09-tgo-togo-a-la-fil-la-cnss-linam-et-la-crt-presentent-leurs-plateformes-numeriqu
+TGO,Guichet national des services publics,Togo,eservices,,,,2026-12-23-tgo-virage-numerique-egdi-2026
+TGO,GouvPay,Togo,other,,,,2026-12-23-tgo-virage-numerique-egdi-2026
+TGO,TOGOCHAM,Togo,eservices,online foreign-trade formalities platform,Chambre de commerce et d'industrie du Togo,,2026-12-03-tgo-techs-togocham-dematerialise-formalites-exportation
+TGO,BIOSECU-CRT,Togo,eservices,online facial-recognition proof-of-life,Caisse de Retraites du Togo,,2026-11-17-tgo-biosecu-crt-le-contr-le-de-vie-des-retrait-s-entre-dans-l-re-du-num-ri
 TUN,E-Bawaba,Tunisia,eservices,,,,2026-03-09-telecomreviewafrica-north-africa-digital-generation
 TUN,Madrassati,Tunisia,other,,Ministry of Education,primary,2023-12-01-tun-cnte-strategie-ministere-education-transformation-numerique
 TUN,EduservPlus,Tunisia,other,,Ministry of Education,preparatory and secondary,2023-12-01-tun-cnte-strategie-ministere-education-transformation-numerique

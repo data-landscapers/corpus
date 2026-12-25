@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "2",
-      "standing": "draft",
+      "stage": "3",
+      "standing": "in-force",
       "reach": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "GNQ-001;GNQ-002",
-      "gaps": "No source found says an access to information law is in force.",
-      "note": "Counted from the four questions by study-ladder-accesstoinformationlaw.py.",
-      "as_at": "2026-12-07"
+      "stage_sources": "GNQ-003",
+      "gaps": "No source found says rules have been made under Law No. 14/2026 or an oversight body set up.",
+      "note": "Stage 4c 2026-12-25: Law No. 14/2026 on the press, sanctioned on 23 December 2026, gives in article 13 a right to request information held by public bodies (GNQ-003), a wider law doing the job, so 3; nothing shows it put to work.",
+      "as_at": "2026-12-25"
     }
   ]
 }

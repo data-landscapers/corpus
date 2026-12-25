@@ -41,3 +41,4 @@
 {"n": 160, "slug": "2026-05-01-som-somali-creators-innovators-have-now-access-to-the-services-of-anthropi", "facts": [], "systems": [], "note": "No AI tool in a public sector system is named."}
 {"n": 161, "slug": "2025-06-28-som-soomaaliya-oo-ka-qayb-gashay-shirweynaha-3-aad-ee-anshaxa-garaadka-mac", "facts": [], "systems": [], "note": "No AI tool in any sector's public system is mentioned."}
 {"n": 162, "slug": "2026-12-23-xea-gnet-igad-cyber-pillar-pcve-strategy", "facts": [], "systems": [], "note": "AI tools are IGAD proposals; none stated in a Somali public sector system."}
+{"n": 164, "slug": "2026-12-23-som-somaliland-ai-fisheries", "facts": [], "systems": [{"system": "Fisheries Data Management System", "country_label": "Somaliland", "class": "other", "platform": "", "owner": "Ministry of Fisheries and Marine Resources", "tiers": ""}], "note": "The fisheries data system is not stated to use AI; AI uses are only proposed."}

@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-24-nga-kasi-cloud-host-financial-data",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Kasi Cloud Data Centre",
+   "country_label": "NGA",
+   "class": "datacentre",
+   "platform": "Kasi Cloud",
+   "owner": "Kasi Cloud",
+   "tiers": ""
+  }
+ ],
+ "note": "Kasi Cloud facility is due to open to customers in Q1 2027, so not yet in service."
+}

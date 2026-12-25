@@ -75,3 +75,5 @@
 {"n": 240, "slug": "2026-12-14-tgo-information-geospatiale-un-igif", "facts": [], "systems": [], "note": "AI is mentioned only in general terms; no government AI system is named."}
 {"n": 241, "slug": "2026-12-15-africa-data-centre-talent-gap", "facts": [], "systems": [], "note": "No government AI use stated."}
 {"n": 243, "slug": "2026-12-16-gestion-publique-moscou-21-fonctionnaires-togolais-s-impr-gnent-de-l-exp-rience", "facts": [], "systems": [], "note": "No government AI system stated."}
+{"n": 252, "slug": "2026-12-24-tgo-cif-hackathon-inclusion-financiere", "facts": [], "systems": [], "note": "No government use of AI stated; the AI tool is a private team's product for microfinance."}
+{"n": 253, "slug": "2026-12-23-nga-undp-ai-infrastructure-lessons-lagos", "facts": [{"sub_indicator": "govai", "aspect": "use", "value": "inservice", "fact": "UNDP states that a chatbot running on a single GPU has reportedly received more than 50,000 requests to review case files at Togo's public procurement authority.", "as_of": "2026-12-23", "date_precision": "day", "system": "public procurement authority chatbot", "class": "govai"}], "systems": [], "note": ""}

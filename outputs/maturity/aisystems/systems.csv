@@ -124,6 +124,7 @@ DZA,Arabic-language AI programming model (Kasdi-Merbah University of Ouargla),DZ
 DZA,GPU as a Service,GPU as a Service,localai,NVIDIA GPUs,Icosnet,,2026-04-27-dza-icosnet-lance-gpu-as-a-service-l-algerie-entre-dans-l-ere-du-calcul-ha
 DZA,"AI data centre, El Akid Lotfi, Oran",Algeria,localai,GPU clusters,,,2026-12-14-dza-echo-souverainete-numerique-centres-de-donnees
 DZA,data centre dedicated to artificial intelligence,Algeria,localai,,,,2026-12-22-dza-zerrouki-apn-couverture-3000-zones
+DZA,CERIST AI infrastructure (16 GPUs),DZA,localai,,CERIST,,2026-12-24-dza-cerist-plateforme-ia-16-gpu
 EGY,Egypt sovereign AI data centre,Egypt,localai,GPU-as-a-Service,Vodafone Business and Cassava Technologies,,2026-09-08-maspero-vodafone-elsewedy-cassava-egypt-data-centre
 EGY,Karnak,Egypt,localai,Arabic large language model,"Applied Innovation Center, Ministry of Communications and Information Technology",national,2026-08-24-ahram-egypt-mcit-minister-ai-regional-global-position
 EGY,Karnak,Egypt,localai,Arabic large language model,"Applied Innovation Center, Ministry of Communications and Information Technology",national,2026-08-24-ahram-gate-egypt-karnak-chat-llm-digital-sovereignty
@@ -160,6 +161,7 @@ EGY,Ericsson RAN Processor 6672,"AI-capable radio access network processor deplo
 EGY,Karnak,Karnak,localai,,"Applied Innovation Center, MCIT",,2026-12-14-egy-mcit-national-ai-ecosystem
 EGY,AI Factory,Egypt,localai,NVIDIA,Cassava Technologies,,2026-12-18-xaf-orf-ai-diffusion-india-africa
 EGY,DevisionX,Egypt,localai,"AI platform for computer vision, document intelligence and workflow automation",Mahmoud AbdelAziz,,2026-12-17-xaf-eca-innovation-cafe-afigf
+EGY,High-performance cloud computing platform for AI research,Egypt,localai,,Ministry of Higher Education and Scientific Research,,2026-12-22-egy-universites-intelligentes-forum-huawei
 ERI,Dahlak LMs,Eritrea,localai,research.geezlab.com,GeezLab (GLaRe),,2026-01-01-eri-geezlab-glare-eritrean-language-ai-research
 ERI,Tigrigna speech to text,Eritrea,localai,speech recognition model,EIT Mai-Nefhi graduates,,2021-11-06-eri-shabait-tigrigna-speech-to-text-ai
 ERI,DESTA-1B,DESTA-1B,localai,Hugging Face,mewaeltsegay,,2026-01-01-eri-desta-1b-dedicated-eritrean-semitic-text-autoregressor
@@ -222,6 +224,7 @@ GHA,Small Models Lab,offline lesson-planning app,localai,Google Gemma,Fab AI,,20
 GHA,Amaneɛbɔ,Amaneɛbɔ,localai,,KNUST,,2026-12-21-gha-knust-amanebo-parliamentary-records-ai
 GHA,Speak GA,Ghana,localai,www.speakga.org,Codetrain Africa,,2026-12-21-gha-codetrain-speak-ga-ai-platform
 GHA,AI Compute Centre,AI Compute Centre,localai,,Government of Ghana,,2026-09-09-gha-ministers-speech-at-the-us-embassy-ai-programme
+GHA,CADI AI,Ghana,localai,,KaraAgro AI,,2026-12-24-computer-vision-african-agriculture
 GIN,projet de supercalculateur,Guinea,localai,,Cite des sciences et de l'innovation de Guinee,,2025-05-01-gin-lelynx-dounia-supercalculateur-ia
 GIN,Nma Xui,Guinée,localai,,,,2024-03-16-gin-le360-nma-xui-ia-langues-locales
 GIN,224 N'Lambé API,Guinea,localai,translation API,224 N'Lambé,,2026-09-10-gin-224-n-lambe-api-l-infrastructure-linguistique-pour-les-technologies-gu
@@ -345,6 +348,8 @@ MAR,معهد جزري النواة,MAR,other,,,,2026-08-13-mar-bulletin-officiel
 MAR,GemMaroc,Morocco,localai,,,,2026-11-05-mar-moroccos-2027-finance-bill-ai-moves-from-strategy-to-government-action
 MAR,IsMa,Morocco,localai,,,,2026-11-05-mar-moroccos-2027-finance-bill-ai-moves-from-strategy-to-government-action
 MAR,AI Factory,Morocco,localai,,,,2026-11-05-mar-moroccos-2027-finance-bill-ai-moves-from-strategy-to-government-action
+MAR,Idarati,Morocco,localai,,Ministry of Digital Transition,,2026-12-23-mar-programme-national-metiers-ia
+MAR,Jazari institutes network,MAR,localai,,,,2026-12-22-mar-rahhou-startups-ia-administration-numerique
 MDG,Technopole Madagascar,Madagascar,other,,Technopole Madagascar,,2026-01-01-mdg-technopole-madagascar-entrepreneuriat-numerique
 MDG,NVIDIA DGX Spark,MDG,localai,NVIDIA GB10 Grace Blackwell,Ingedata,,2025-11-06-mdg-ingedata-revolutionne-l-ia-a-madagascar-et-dans-l-ocean-indien
 MDG,ABIDI v1,MDG,localai,text-to-speech model,Artifisialy,,2025-11-04-mdg-lancement-dabidi-v1-alpha-publique
@@ -453,6 +458,7 @@ NGA,National Data Park and Compute Infrastructure,National Data Park and Compute
 NGA,Kasi Cloud LOS1,Nigeria,other,,Kasi Cloud,,2026-12-18-nga-kasi-cloud-los1-initial-capacity
 NGA,CI Tracker,Nigeria,other,AI-powered application,Convexity Technologies,,2026-12-17-nga-nigerias-pioneer-naira-backed-stablecoin-hits-n980bn
 NGA,Kasi Cloud Lekki data centre campus,Nigeria,localai,,Kasi Cloud,,2026-12-22-nga-punch-kasi-cloud-lekki-ai-redesign
+NGA,Integrated Aerial Precision,Nigeria,localai,,Integrated Aerial Precision,,2026-12-24-computer-vision-african-agriculture
 RWA,NISR survey coding model,Rwanda,localai,machine learning model trained on NISR coded survey data since 2017; Android app for enumerators exists,National Institute of Statistics of Rwanda (NISR),national,2026-10-01-cenfri-award-winner-ngirinshuti-ai-model-rwanda-statistical-analysis
 RWA,UNDP country-hosted AI compute,Rwanda,localai,GPU,UNDP programme,,2026-09-17-xaf-undp-local-ai-compute-infrastructure-africa-six-countries
 RWA,Kinyarwanda voice dataset on Common Voice,Rwanda,localai,Mozilla Common Voice,Digital Umuganda; Mozilla Foundation,,2024-05-24-rwa-voice-technology-infrastructure-for-artificial-intelligence-engine-in
@@ -500,6 +506,7 @@ SEN,Assessing multimodal generative AI models for health form digitization,Seneg
 SEN,Immo IA,Immo IA,localai,,Niani Tech,,2026-12-15-sen-village-genie-digital-fidak
 SEN,Santé IA,Santé IA,localai,,Niani Tech,,2026-12-15-sen-village-genie-digital-fidak
 SEN,SENEGAL-AI,Senegal,localai,CINERI Taouey supercomputer,"LITA, ESP-UCAD",,2026-08-12-sen-governance-sovereign-infrastructure-and-skills-development-an-integrat
+SEN,Senegal AI Transformation Center,Senegal,other,,KOICA / MESRI,,2026-12-23-sen-yonhap-koica-ai-transformation-center
 SLE,"Krio language model, Darli AI and Krio AI Agronomist",Sierra Leone,other,IVR and WhatsApp,Farmerline Group,,2024-07-01-sle-farmerline-mocti-mou-krio-language-model
 SLE,AI-EVA,Sierra Leone,localai,voice assistant,Africell,,2025-06-01-sle-africell-unveils-ai-eva-and-afrogpt-at-summit
 SLE,AfroGPT,Sierra Leone,localai,offline language model,Africell,,2025-06-01-sle-africell-unveils-ai-eva-and-afrogpt-at-summit
@@ -553,6 +560,7 @@ TGO,Togo Data Lab,Togo,other,,,,2025-10-29-tgo-grit-lome-fait-vibrer-la-tech-afr
 TGO,Voix du Togo,Togo,localai,online contribution platform,Ministry of Public Service Efficiency and Digital Transformation,,2026-10-13-tgo-intelligence-artificielle-le-togo-prepare-des-modeles-adaptes-aux-lang
 TGO,Tɔ'nam,Togo,other,Service Public,,,2026-12-08-tgo-demarches-administratives-tnam-un-assistant-intelligent-au-service-des-usag
 TGO,Africa GPU Hub (AGHCloud.ai),Togo,localai,AGHCloud.ai,Udu Technologies,,2026-09-25-zmb-nigerian-startup-challenges-expensive-foreign-ai-compute-with-gpus-bel
+TGO,Yodi Score,Togo,localai,,Team Umbaji,,2026-12-24-tgo-cif-hackathon-inclusion-financiere
 TUN,"Supercalculateur HPC, Centre de Calcul El Khawarizmi",Tunisia,localai,"SOHO/ZTE/DSHELL installation, Chinese donation",Centre de Calcul El Khawarizmi,national,2026-07-23-inauguration-premier-supercalculateur-hpc-cck-el-khawarizmi
 TUN,Centre de calcul El Khawarizmi (CCK) HPC system,Tunisia,localai,,"Centre de calcul El Khawarizmi, hosted at the university",,2026-07-24-tun-tunisie-le-centre-de-calcul-el-khawarizmi-se-dote-d-un-supercalculateu
 TUN,DataXion Cloud GPU NVIDIA L40S,Tunisia,localai,"NVIDIA L40S, Tier IV datacentre",DataXion,Tier IV (stated),2026-04-01-tun-le-premier-cloud-gpu-nvidia-l40s-en-tunisie-dedie-a-l-ia
@@ -600,6 +608,7 @@ UGA,Airtel AI-powered spam alert service,Uganda,other,,Airtel Africa,,2026-11-19
 UGA,Mak Ocular,Mak Ocular,localai,AI-powered mobile microscopy,Makerere University,,2025-11-08-uga-government-pushes-for-indigenous-ai-solutions-in-health-at-2nd-ai-in-h
 UGA,Crane AI Labs offline AI tools,Uganda,other,phones,Crane AI Labs (company),,2026-12-09-google-accra-ai-community-centre-first-year
 UGA,Crane AI Labs offline AI tools,Uganda,localai,"affordable phones, offline",Crane AI Labs,,2026-12-09-gha-google-blog-accra-ai-centre-applied-ai-lab-demo-day
+UGA,local-language model covering 68 African languages,Uganda,localai,Qwen,nonprofit organization,,2026-12-23-xgl-xinhua-china-open-source-ai-developing-countries
 ZAF,UNDP country-hosted AI compute,South Africa,localai,GPU,UNDP programme,,2026-09-17-xaf-undp-local-ai-compute-infrastructure-africa-six-countries
 ZAF,MzansiLM / MzansiText,South Africa,localai,,University of Cape Town,,2026-05-04-zaf-uct-researchers-develop-ai-model-for-11-south-african-languages
 ZAF,African Compute Initiative (ACI),South Africa,localai,"GPU servers, multi-petabyte storage, OpenStack and Ceph",University of Cape Town,,2026-03-26-zaf-uct-to-lead-africa-s-first-higher-education-dedicated-ai-compute-initi
@@ -634,6 +643,10 @@ ZAF,Cassava AI Factory (Cape Town),South Africa,localai,"GPU-as-a-Service, bare 
 ZAF,Mufungi supercomputer,South Africa,localai,NVIDIA GPUs,Cassava AI,,2026-12-14-zwe-masiyiwa-yamurai-ai-maths-science
 ZAF,AI Factory,South Africa,localai,NVIDIA,Cassava Technologies,,2026-12-18-xaf-orf-ai-diffusion-india-africa
 ZAF,MzansiLM,South Africa,localai,,,,2026-12-23-xaf-wef-small-language-models-african-ai-language-gap
+ZAF,CA Assistant,South Africa,other,,CA Assistant,,2026-12-24-ca-assistant-south-african-ai-canada
+ZAF,Aerobotics,South Africa,localai,,Aerobotics,,2026-12-24-computer-vision-african-agriculture
+ZAF,Lekker AI visualiser,South Africa,other,,Lekker AI,,2026-12-24-lekker-ai-zach-hobden-brown-decor-try-on
+ZAF,AI-powered TCM diagnostic tool,South Africa,localai,,African Center of Chinese Medicine and Acupuncture,,2026-12-23-xgl-xinhua-china-open-source-ai-developing-countries
 ZMB,UNDP country-hosted AI compute,Zambia,localai,GPU,UNDP programme,,2026-09-17-xaf-undp-local-ai-compute-infrastructure-africa-six-countries
 ZMB,AI/ML GPU-accelerated server platform,Zambia,localai,GPU-accelerated servers with 150TB storage engines,INFRATEL Corporation Limited,national,2026-06-01-infratel-150tb-storage-aiml-tender
 ZMB,"timbuktoo EDGE node, University of Zambia AI UniPod",Zambia,localai,sovereign AI compute node,"UNDP timbuktoo EDGE, University of Zambia",,2026-10-14-zmb-undp-lusaka-water-ai-non-revenue-water-pilot

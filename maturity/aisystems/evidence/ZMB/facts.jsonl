@@ -102,3 +102,6 @@
 {"n": 333, "slug": "2026-12-21-meatechwatch-waico-council-african-founders", "facts": [], "systems": [], "note": "No AI model, dataset or computing stated."}
 {"n": 334, "slug": "2026-12-21-zmb-lusakatimes-jacaranda-hub-academy", "facts": [], "systems": [], "note": "Jacaranda Hub only intends to use AI; no model, dataset or computing built."}
 {"n": 337, "slug": "2024-05-29-zmb-govt-completes-drafting-artificial-intelligence-strategy", "facts": [], "systems": [], "note": "No AI model, dataset or computing is stated."}
+{"n": 338, "slug": "2026-12-23-zmb-cabinet-digitalisation-programme-waico-ratification", "facts": [], "systems": [], "note": "No AI model, dataset or computing built in the country is stated."}
+{"n": 339, "slug": "2026-12-24-bcs-yonas-maru-east-west-fibre-corridors", "facts": [], "systems": [], "note": "No AI model, dataset or compute mentioned."}
+{"n": 340, "slug": "2026-12-23-nga-undp-ai-infrastructure-lessons-lagos", "facts": [{"sub_indicator": "localai", "aspect": "build", "value": "inservice", "fact": "UNDP states that it published lessons in September from six country-hosted AI infrastructure deployments, Zambia's among them.", "as_of": "2026-09", "date_precision": "month", "system": "UNDP country-hosted AI infrastructure deployment", "class": "localai"}], "systems": [], "note": ""}

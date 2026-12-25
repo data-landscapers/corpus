@@ -70,6 +70,7 @@ CAF,ODP 2.0,ODP 2.0 (planned migration),other,ODP 2.0,African Development Bank,,
 CAF,ODP 2.0 portal,icasees.opendataforafrica.org,open,Open Data for Africa (AfDB),ICASEES,national,2026-12-12-caf-icasees-odp2-premieres-donnees
 CAF,Portail de Données Ouvertes de la RCA,car.opendataforafrica.org,open,Open Data for Africa,ICASEES,,2026-12-10-caf-odin-2026-4e-afrique
 CAF,Portail Open Data RCA,Portail Open Data RCA,open,,,,2026-12-18-caf-icasees-atelier-de-formation-sur-lextension-de-la-base-de-lihpc-et-le
+CAF,Portail Open Data (ODP RCA),"ODP 1.0, with a country action plan to move to ODP 2.0",open,,ICASEES,,2026-12-23-caf-icasees-atelier-collecte-donnees-prefectures
 CIV,Géoportail d'urbanisme du Grand Abidjan,Géoportail du Grand Abidjan (no address given),other,geoportal,"Ministère de l'Urbanisme, du Logement et du Cadre de vie (with JICA)",,2026-06-11-geoportail-grand-abidjan-ville-intelligente-fratmat
 CIV,portail Open Data de la Côte d'Ivoire,portail open data,other,,,national,2025-01-01-cote-divoire-plan-daction-national-gouvernement-ouvert-2024-2026-pan5
 CIV,"Engagement 6 : promotion de l'open data (hackathons, renforcement de capacités, campagne digitale)",Engagement 6 du PAN 2024-2026,other,,"CICG (responsible), June 2026 end",national,2025-01-01-cote-divoire-plan-daction-national-gouvernement-ouvert-2024-2026-pan5
@@ -162,6 +163,7 @@ GHA,StatsBank,StatsBank (statsbank.statsghana.gov.gh),open,,Ghana Statistical Se
 GHA,Bank of Ghana Database Portal,Ghana Bank of Ghana https://app.datawarehousepro.com/go/bog/,open,,Bank of Ghana,,2024-02-05-gha-press-release-launch-of-a-beta-version-of-bank-of-ghana-s-macroeconomi
 GHA,MoFA SRID datasets,srid.mofa.gov.gh/datasets,open,,Ministry of Food and Agriculture,,2025-12-17-gha-mofa-srid-datasets
 GHA,Ghana Air Quality Data Hub,national air quality data hub (online platform),other,online platform,Environmental Protection Authority,,2026-12-19-gha-national-air-quality-data-hub
+GHA,Ghana Air Quality Data Hub,Ghana (aqdatahub.epa.gov.gh),other,aqdatahub.epa.gov.gh,Environmental Protection Authority,,2026-12-24-gha-epa-air-quality-data-hub
 GIN,"Government sites of the Ministry of Mines, CPDM, SOGUIPAMI, Chambre des Mines and BCRG",www.mines.gov.gn; www.cpdm.org; www.soguipami-gn.com; www.chambredesmines.gn.org,open,,"Ministry of Mines, CPDM, SOGUIPAMI, Chambre des Mines, BCRG",,2017-01-01-itie-guinee-politique-gmp-donnees-ouvertes
 GIN,Contrats miniers Guinee,www.contratsminiersguinee.com,open,,,,2017-01-01-itie-guinee-politique-gmp-donnees-ouvertes
 GIN,ITIE-Guinee website (Excel and PDF publication),ITIE-Guinee website,other,,ITIE-Guinee steering committee,,2017-01-01-itie-guinee-politique-gmp-donnees-ouvertes
@@ -241,6 +243,7 @@ MAR,data.gov.ma,Portail Open Data - Donnees ouvertes du Maroc (data.gov.ma),open
 MAR,Portail Open Data - Donnees ouvertes du Maroc,data.gov.ma,open,,,,2026-06-23-mar-indicateurs-sectoriels-portail-open-data-donnees-ouvertes-du-maroc
 MAR,Bank Al-Maghrib open data portal,Morocco,other,,Bank Al-Maghrib,,2026-12-16-mar-lematin-data-territoires-regions-finer-data
 MAR,Portail national Open Data,data.gov.ma,open,,Agence de Développement du Digital,,2026-12-21-mar-rabat-3eme-hackathon-open-data
+MAR,portail national,Morocco,open,,,,2026-12-24-mar-add-experience-administration-electronique
 MDG,Open Data Parlementaire,parlement.mg/opendata,open,REST API with JSON and CSV,Assemblée nationale de Madagascar,,2026-08-09-madagascar-assemblee-nationale-open-data-api
 MDG,OpenData Madagascar,opendata.mg,other,web portal landing page,,,2026-08-09-madagascar-opendata-mg-portal
 MDG,INSTAT microdata sharing platform,microdata.instat.mg,other,login-gated microdata platform,Institut National de la Statistique (INSTAT),,2026-08-09-madagascar-instat-microdata-platform
@@ -422,6 +425,7 @@ TUN,Portail National des Données Ouvertes,data.gov.tn,open,,"Unité de l'admini
 TUN,registre.data.gov.tn,Registre National des Donnees Publiques (registre.data.gov.tn),other,web inventory site,Unite de l'Administration Electronique,,2024-07-01-tun-ogptunisie-registre-national-donnees-publiques
 TUN,data.gov.tn,Tunisia (data.gov.tn),open,,"E-Government Unit, Presidency of the Government",,2025-03-19-tun-lancement-de-l-enquete-publique-en-ligne-sur-l-elaboration-de-la-strat
 TUN,Portail sectoriel des données ouvertes du transport,https://catalogue-data.transport.tn/,open,,Ministère du Transport,,2026-03-01-tun-jeu-de-donnees-portail-sectoriel-des-donnees-ouvertes-du-transport-en
+TUN,national open data platform,Tunisia,open,,,,2026-12-24-tun-iace-environmental-data-register-study
 TZA,Tanzania Integrated Statistical Portal (TISP),Tanzania Integrated Statistical Portal (tisp.nbs.go.tz),open,,National Bureau of Statistics / Office of the Chief Government Statistician,,2026-08-28-tanzania-integrated-statistical-portal-tisp
 TZA,NeST Open Contracting Data Portal,NeST Open Contracting Data Portal (data.nest.go.tz),open,Open Contracting Data Standard,Public Procurement Regulatory Authority,,2025-01-01-ppra-ocds-publication-policy
 TZA,TEITI Data dashboard,TEITI Data dashboard (teiti.go.tz/dashboard),open,,"Tanzania Extractive Industries Transparency Initiative, Ministry of Minerals",,2023-03-01-tza-teiti-open-data-policy

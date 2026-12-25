@@ -8,10 +8,10 @@
       "effect": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "LBY-001",
-      "gaps": "No source found dates an agreement signed, a meeting hosted or chaired, or a seat won, in the last three years.",
-      "note": "Counted from the four questions by study-ladder-regionalpolicy.py.",
-      "as_at": "2026-11-28"
+      "stage_sources": "LBY-001;LBY-003",
+      "gaps": "No source found dates a signed digital agreement, a meeting hosted or chaired, or a seat won, in the last three years. The minutes of the 25 November 2026 ministerial meeting with Egypt are not reported as signed.",
+      "note": "Stage 4c 2026-12-25: Libya is following up agreed minutes of a finance ministers' meeting with Egypt that include digital transformation (LBY-003); no signed digital agreement is reported, so 2 holds.",
+      "as_at": "2026-12-25"
     }
   ]
 }

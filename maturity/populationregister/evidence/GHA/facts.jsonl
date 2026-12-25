@@ -5,3 +5,4 @@
 {"n": 53, "slug": "2026-11-11-xaf-gpsdd-statcom-10-nso-leadership", "facts": [], "systems": [], "note": "Nothing stated."}
 {"n": 59, "slug": "2026-11-26-mwi-malawi-just-relaunched-its-power-of-data", "facts": [], "systems": [], "note": "The document states nothing on this study's questions for this country."}
 {"n": 65, "slug": "2026-12-08-cod-margins-id-group-15-year-identity-contract", "facts": [], "systems": [], "note": "No population register named for Ghana."}
+{"n": 67, "slug": "2026-12-19-gha-nia-prepares-to-register-children-aged-05-for-ghana-card-pins-in-2027", "facts": [], "systems": [{"system": "GHS E-Tracker Population Register", "country_label": "Ghana", "class": "other", "platform": "E-Tracker", "owner": "Ghana Health Service", "tiers": ""}], "note": "The Population Register named is a module of a health service platform, not a government register of the whole population."}

@@ -249,10 +249,12 @@ A programme to bring internet to rural areas was under way in 2026; sites connec
 
 ### DR Congo: 2 Nascent
 
-A programme to bring internet to rural areas was under way in 2026; sites connected are not counted.
+A rural internet programme opened its first pilot site in December 2026; no wider count of connected sites is known.
 
 - The universal service fund (FDSU) signed subsidy agreements in August 2026 with Vodacom, Airtel, Africell and Orange for at least 40 towers in peri-urban and rural areas, per a ministry communique ([source, 2026-08](https://acp.cd/economie/telecoms-une-entreprise-beneficie-de-328-millions-usd-pour-implanter-728-pylones-en-rdc/)).
 - The FDSU signed its first subsidy agreements with Airtel, Vodacom, Orange and Africell for a first phase of 40 sites under the Universal Connectivity Project in rural and peri-urban areas, with about 300 sites next and 3,000 settlements by 2030 ([source, 2026-08](https://the-port-brief.co.tz/article/fdsu-is-stepping-up-its-efforts-to-bridge-the-digital-divide)).
+- Prime Minister Judith Suminwa announced a universal service development fund programme of 40 pilot rural connectivity sites, several hundred more from 2027 and a target of 3,000 sites by 2030 ([source, 2026-12-22](https://www.radiookapi.net/2026/12/23/actualite/societe/rdc-3-000-sites-de-connectivite-rurale-vises-dici-2030-annonce-judith)).
+- The government inaugurated the universal service development fund's first rural connectivity site at Nkamba, Kongo Central, the first of a 40-site pilot, according to Radio Okapi ([source, 2026-12-22](https://www.radiookapi.net/2026/12/23/actualite/societe/rdc-3-000-sites-de-connectivite-rurale-vises-dici-2030-annonce-judith)).
 
 ### Djibouti: 2 Nascent
 

@@ -4,6 +4,7 @@ AGO,NASA Harvest model,Angola,other,remote-sensing based crop yield estimates,NA
 BDI,Images satellitaires,IGEBU Images satellitaires,metsat,Meteosat Second Generation,Institut Geographique du Burundi,,2026-08-28-igebu-images-satellitaires-calques-dynamiques
 BEN,PUMA station,Benin,metsat,Meteosat Third Generation,,,2024-09-17-ben-gouvbj-meteo-benin-systeme-satellitaire-eumetsat
 BEN,Météo-Bénin satellite imagery page,Benin,metsat,Meteosat SEVIRI (MSG),Météo-Bénin,,2026-12-04-ben-meteo-benin-image-satellitaire
+BEN,PUMA station,station PUMA,metsat,PUMA,METEO-BENIN,,2024-09-11-ben-16-eme-forum-des-usagers-d-eumetsat-en-afrique-interview
 BFA,PUMA 2025,Burkina Faso,metsat,MTG satellite reception station,ANAM,national,2025-08-30-meteoburkina-anam-modernisation-infrastructures-puma-climsa
 BFA,CLIMSA station,Burkina Faso,other,climate data analysis station,ANAM,national,2025-08-30-meteoburkina-anam-modernisation-infrastructures-puma-climsa
 BFA,EUMETCast / Meteosat-8,Burkina Faso,metsat,EUMETCast,ANAM,,2024-04-01-bfa-national-report-of-the-burkina-faso-12th-wmo-unep-ozone-research-manag
@@ -14,6 +15,8 @@ CIV,Multi-sectoral risk management platform,Côte d'Ivoire,metsat,early warning 
 CMR,AMSAF,African Meteorological Satellite Applications Facility,other,,African Union Commission / SEWA,,2026-05-23-meteocameroon-sewa-amsaf-launch-addis-abeba
 CMR,NWCSAF via ADAguc,Cameroon,metsat,ADAguc,EUMETSAT (provider); DMN (access page),,2026-01-20-meteocameroon-nwcsaf-eumetsat
 CMR,PUMA-2025 satellite data reception station,Cameroon,metsat,EUMETSAT PUMA-2025 (Meteosat Third Generation),National Meteorological Directorate,,2025-07-24-cmr-cameroon-takes-major-leap-in-weather-forecasting-with-puma-2025-statio
+CMR,"ONACC data, modelling and geomatics platform","climate observatory's satellite product chains, largely target architecture",other,PostgreSQL/PostGIS,Observatoire National sur les Changements Climatiques,,2026-10-20-cmr-donnees-modelisation-geomatique-onacc
+CMR,PUMA and CLIMSA 2025 system,PUMA 2025,metsat,PUMA 2025,Department of National Meteorology,,2025-07-27-cmr-last-week-from-the-22nd-to-the-25th-i-actively-participated-in-the-ins
 COD,SOFF RDC,RDC,other,,METTELSAT,,2026-06-04-meteordcongo-lancement-soff-rdc
 COD,PUMA,METTELSAT,metsat,EUMETCast,METTELSAT,,2024-07-01-cod-meteoswiss-mettelsat-country-hydromet-diagnostics
 COD,index-based agricultural insurance scheme (PNDA),DR Congo,other,satellite-derived rainfall data triggering payouts,Ministry of Agriculture,,2026-10-22-cod-dr-congo-compensates-17-180-farmers-under-climate-insurance-scheme
@@ -28,6 +31,9 @@ CPV,PUMA,Cabo Verde,metsat,EUMETSAT data reception,INMG,,2023-12-01-cpv-knmi-inm
 DJI,PUMA 2005 workstation,Djibouti,metsat,PUMA,ANM Djibouti,,2025-03-01-dji-geosphere-anm-country-hydromet-diagnostics
 DJI,MSG receiving station / PUMA workstation,Djibouti,metsat,"Meteosat Second Generation, EUMETSAT PUMA",ANM,,2022-01-01-dji-worldbank-feuille-de-route-hydromet-alerte-precoce
 DZA,"Satellite image reception systems (Oran, Constantine)",Algeria,metsat,,Office national de la Meteorologie,,2018-03-23-dza-algerieeco-meteorologie-service-economie
+DZA,MESSIR,MESSIR,metsat,MESSIR,Office national de la meteorologie,,2025-11-19-dza-portrait-dun-meteorologue-le-protocole-previsionnel
+DZA,ASAL satellite data for CLCPRO locust surveillance,cooperation agreement 2025-2030,other,,Agence spatiale algérienne,,2025-02-02-dza-asal-clcpro-satellite-locust-surveillance-accord
+DZA,Water Use Tool (WUT) on FAO WaPOR data,irrigation water-use monitoring for the agriculture ministry,other,WaPOR,Ministry of Agriculture and Rural Development,,2025-01-01-dza-cgiar-wapor-water-use-tool
 EGY,MSG and HRPT units,Egypt,metsat,MSG; HRPT,Egyptian Meteorological Authority,,2014-12-01-egy-ema-wmo-rtc-cairo-training-book
 EGY,NARSS winter crop map,Egypt,other,remote sensing and AI,National Authority for Remote Sensing and Space Sciences with Ministry of Agriculture,,2024-11-05-egy-narss-agriculture-ministry-launch-map-of-winter-crops
 EGY,Early warning system,Egypt,metsat,"120 stations, 3 radars, satellites, 8 global models",Egyptian Meteorological Authority,,2026-09-24-egy-ema-early-warning-120-stations-3-radars
@@ -41,12 +47,14 @@ GHA,GEOMAIZE,GEOMAIZE,other,,GSSTI with VITO,,2026-03-17-gha-geoglam-geomaize-yi
 GHA,PUMA-2025 and ClimSA stations,PUMA-2025 / ClimSA stations,metsat,Meteosat Third Generation data,Ghana Meteorological Agency,,2025-11-21-gha-ghana-meteorological-agency-enhances-forecasting-capabilities-with-new
 GHA,PUMA satellite receiving stations,Ghana,metsat,PUMA,Ghana Meteorological Agency,,2026-11-26-gha-gmet-commissions-modern-operational-block-to-improve-weather-forecasti
 GHA,TAMSAT satellite rainfall estimates,Ghana,metsat,TAMSAT,,,2025-10-01-gha-climate-bulletin-october-2025-dekad-2-11-20
+GHA,Flood Early Warning System (FEWS) Accra,FEWS Accra,other,pySTEPS,,,2026-06-18-gha-limiting-the-impact-of-urban-flash-flooding-in-a-subtropical-climate
 GIN,WIS2box website with CAP composer,Guinea,other,WIS2box,ANM,,2026-02-05-crews-project-improves-meteorological-service-guinea
 GMB,MTG PUMA station,The Gambia,metsat,Meteosat Third Generation,"Department of Water Resources, meteorology unit",national,2024-08-30-dwr-gambia-receives-meteosat-third-generation-puma-climsa-stations
 GMB,ClimSA station,The Gambia,metsat,ClimSA,"Department of Water Resources, meteorology unit",national,2024-08-30-dwr-gambia-receives-meteosat-third-generation-puma-climsa-stations
 GNB,Common Alerting Protocol (CAP),Guiné-Bissau,other,CAP / Google Public Alerts,INM-GB,,2026-05-07-inm-gb-operacionalizacao-do-cap-sistemas-de-alerta
 GNB,CLIMSA/PUMA2025,Guinea-Bissau,metsat,Meteosat Third Generation,INM-GB,,2026-09-08-gnb-inm-nova-estacao-climsa-puma2025
 GNB,RFE satellite rainfall estimates,Guinea-Bissau,metsat,satellite rainfall estimates,,,2026-09-01-gnb-boletim-climatologico-mes-de-agosto-de-2026
+GNB,PUMA,PUMA,metsat,,INM-GB,,2026-07-22-gnb-projeto-de-alerta-rapida-para-instalacao-de-novas-estacoes-meteorologi
 KEN,Regional ATOVS Retransmission Services (RARS),Kenya,metsat,polar-orbiting satellite data reception ground station,EUMETSAT,,2025-10-24-sewa-strengthening-early-warning-africa
 KEN,PUMA 2025 and ClimSA stations,Kenya,metsat,satellite data reception,Kenya Meteorological Department with the AUC and EUMETSAT,,2024-11-04-ken-puma-and-climsa-stations-tot-workshop
 KEN,PUMA-2025,Kenya,metsat,MTG receiving station,EUMETSAT with the African Union Commission,,2024-08-28-ken-eumetsat-installs-receiving-stations-for-kenya-s-meteosat-third-genera
@@ -89,6 +97,7 @@ NER,EUMETView,Image Satelitaire,metsat,EUMETSAT EUMETView (Meteosat SEVIRI),Dire
 NER,CREWS Niger,Niger,other,early-warning bulletins and services,Direction de la Météorologie Nationale du Niger (DMN),national,2024-08-01-crews-niger-2-0
 NGA,PUMA 2025-MTG satellite receiving system,NGA,metsat,Meteosat Third Generation (PUMA 2025 / ClimSA),Nigerian Meteorological Agency (NiMet),"headquarters station, internet access for airport forecast offices nationwide",2025-05-09-nimet-mtg-satellite-installation
 NGA,MSG 2015 station,NGA,metsat,Meteosat Second Generation,Nigerian Meteorological Agency (NiMet),separate deployment per location,2025-05-09-nimet-mtg-satellite-installation
+NGA,PUMA 2025,PUMA 2025,metsat,PUMA 2025,Nigerian Meteorological Agency,,2025-10-30-nga-satellite-based-weather-analysis-using-meteosat-series-enhancing-forec
 RWA,EUMETCast (MSG/MTG),Rwanda,metsat,EUMETCast,METEO Rwanda,,2026-07-13-rwa-undp-ai-ml-weather-feasibility-study
 RWA,EUMETSAT ground-based satellite receiver,Rwanda,metsat,EUMETSAT,Meteo Rwanda,,2023-10-21-rwa-fmi-country-hydromet-diagnostics
 RWA,PUMA system (ECMWF products),Rwanda,other,PUMA,Meteo Rwanda,,2023-10-21-rwa-fmi-country-hydromet-diagnostics
@@ -98,6 +107,7 @@ SDN,myDewetra.world,myDewetra decision support platform,other,,CIMA Research Fou
 SEN,Meteosat Third Generation data,ANACIM (Senegal),metsat,,ANACIM,,2026-05-18-eumetsat-amsaf-anacim-nowcasting-afrique-ouest
 SEN,AgData Hub,Senegal,other,,ANACIM,,2026-02-25-sen-information-to-action-nationally-integrated-agdata-hub-is-a-turning-po
 SEN,RIICE,Senegal,other,"Sentinel-1A, Landsat 8/9, Sentinel-2 with ORYZA model","IRRI, ISRA and sarmap",,2025-10-06-irri-isra-riice-senegal-rice-satellite-monitoring
+SEN,PUMA-2025,PUMA-2025 system,metsat,PUMA-2025,ANACIM,,2024-10-17-sen-presentation-of-new-puma-2025-system-as-it-was-installed-at-the-senega
 SLE,Multi-Hazard Impact-based Forecasting and Early Warning and Early Action System,Sierra Leone,other,,"Government of Sierra Leone (GCF-funded, AfDB Accredited Entity)",,2023-10-25-gcf-sle-sap033-2023-climate-information-systems
 SLE,CAP Composer on the SLMet website,Sierra Leone,other,open source,Sierra Leone Meteorological Agency,,2026-03-05-sle-sierra-leone-publishes-first-cap-warning-advancing-early-warning-syste
 SLE,Weather Index Insurance,Weather Index Insurance scheme,other,,Ministry of Agriculture and Food Security,,2025-05-16-sle-sierra-leone-launches-first-weather-index-insurance-for-farmers
@@ -108,6 +118,7 @@ SOM,ARC drought insurance parametric indices,Somalia,other,satellite data and ag
 SSD,Joint Food Security Monitor,World Bank monthly food-security alerts using satellite NDVI and rainfall for 78 admin-2 areas,other,,World Bank,sub-national,2025-10-20-south-sudan-joint-food-security-monitor
 SSD,HUSIKA,HUSIKA early-warning dissemination platform (South Sudan Meteorological Service access),other,,ICPAC,,2026-11-09-govstack-built-to-evolve-what-husika-shows-about-modular-digital-infrastructure
 SSD,EumetCast Satellite Ground Station,South Sudan,metsat,"EumetCast ground station, Juba",Ministry of Water Resources and Irrigation,,2025-12-01-ssd-specific-procurement-notice-supply-installation-commissioning-and-afte
+STP,PUMA and ClimSA stations,PUMA and ClimSA,metsat,PUMA,National Meteorological Service of Sao Tome and Principe,,2026-03-04-stp-from-02-to-03-march-2026-the-african-union-commission-conducted-an-ons
 SYC,EUMETSAT satellite products,Seychelles,metsat,internet access,Seychelles Meteorological Authority,,2025-06-12-syc-saws-country-hydromet-diagnostics
 SYC,GCF FP161 regional early warning project,Seychelles,other,multi-hazard early warning system (in development),Indian Ocean Commission; AFD,regional,2021-03-19-gcf-building-regional-resilience-through-strengthened-meteorological-hydrologica
 TCD,NWCSAF RDT nowcasting,Chad,metsat,EUMETSAT / AEMET,ANAM,,2026-02-03-tcd-wmo-strengthening-early-warning-chad
@@ -115,6 +126,7 @@ TCD,European satellite data supply,Chad,metsat,,ANAM,,2026-06-08-tcd-lameliorati
 TGO,Togo Data Lab MOSAIKS,Togo,other,MOSAIKS satellite imagery models,Ministry of Digital Economy with CEGA,,2025-07-25-tgo-togo-and-uc-berkeley-a-data-science-alliance-to-build-a-dynamic-west-a
 TGO,ANAMET CAP rain alert,Togo,metsat,meteotogo.tg,ANAMET,,2026-09-02-tgo-message-dalerte-de-pluie
 TGO,ANAMET CAP rain alert,Togo,metsat,meteotogo.tg,ANAMET,,2026-07-03-tgo-activites-pluvio-orageuses-moderees-a-fortes-sur-la-zone-nord
+TGO,PUMA 2025,PUMA 2025 et ClimSA,metsat,PUMA 2025,ANAMET,,2025-05-29-tgo-mission-de-l-union-africaine-ua-pour-la-verification-de-la-prestation
 TUN,Meteosat receiving and exploitation systems,Tunisia,metsat,Meteosat,Institut National de la Meteorologie,national,2024-09-16-eumetsat-user-forum-africa-tunisie-inm-meteosat
 TUN,Third-generation satellite image receiving station (planned),Tunisie,other,,Institut national de la meteorologie,,2025-03-09-tun-cinq-radars-des-satellites-et-des-systemes-connectes-la-tunisie-muscle
 TZA,Data Processing and Forecasting System (DPFS),Tanzania,other,"statistical and NWP techniques, SYNERGIE, WRF and HRM models",Tanzania Meteorological Authority,,2025-03-01-tza-nao-performance-audit-meteorological-services
@@ -126,6 +138,7 @@ UGA,KijaniSpace Space-IoT Box pilot,Greater Hope Farm,other,,KijaniSpace,,2026-0
 UGA,Flood detection application,Uganda,metsat,"browser-based; Meteosat Third Generation, nowcasting, NWP, SFINCS",Ministry of Water and Environment,,2026-04-08-uga-govt-rolls-out-flood-detection-app
 ZAF,EUMETSAT Meteosat Second Generation (MSG),South Africa,metsat,MSG satellite,EUMETSAT,,2024-11-06-zaf-saws-early-warning-systems-webinar
 ZMB,advanced satellite receiving systems,Zambia,metsat,,Zambia Meteorological Department,,2025-10-02-zmb-parliament-seasonal-forecast-statement
+ZMB,EWSA nowcasting testbed in Lusaka,project testbed with the Zambian Meteorological Department using satellite observations,other,UKCEH Nowcasting portal,WISER-EWSA project,,2025-03-04-zmb-ukceh-participation-in-testbed-for-weather-forecasting-in-zambia
 ZWE,PUMA 2025,Zimbabwe,metsat,METEOSAT Third Generation receiving station,Meteorological Services Department,,2026-03-01-zwe-msd-newsletter-puma-2025-installation
 ZWE,third satellite,Zimbabwe,other,,"Ministry of Higher and Tertiary Education, Innovation, Science and Technology Development",,2026-10-28-zim-to-launch-a-third-satellite-newsday
 ZWE,PUMA 2025 / Meteosat-12 imagery (training),Zimbabwe,other,EUMETSAT PUMA 2025,Meteorological Services Department,,2025-05-01-zwe-empowering-african-forecasters-with-meteosat-third-generation-for-enha

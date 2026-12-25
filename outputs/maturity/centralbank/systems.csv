@@ -165,6 +165,8 @@ CPV,SISP (Sociedade Interbancária e Sistemas de Pagamento),Cabo Verde,other,,,,
 CPV,STII (Sistema de Transferencias Imediatas e Inclusivas),Cabo Verde,other,instant payment infrastructure,Banco de Cabo Verde,,2026-12-04-cpv-bcv-xiii-encontro-governadores-bcplp
 CPV,vinti4,Cabo Verde,other,,SISP,,2026-12-05-cpv-comunicado-do-banco-de-cabo-verde-sobre-incidente-de-segurana-na-rede
 CPV,Sistema de Transferências Imediatas e Inclusivas (STII),Cabo Verde,other,Mojaloop,Banco de Cabo Verde,,2026-02-16-cpv-sistema-de-transferencias-imediatas-e-inclusivas
+CPV,Sistema interbancário e de compensação de cheques e transferências,Cabo Verde,oversight,,,national,2026-12-21-cpv-sistema-interbancario-novembro
+CPV,Vinti4,Cabo Verde,other,"ATM, POS, Televinti4",,national,2026-12-21-cpv-sistema-interbancario-novembro
 DJI,PAPSS,Djibouti,other,,,,2024-01-01-siips-2024-djibouti-excerpt
 DJI,Système de Règlement Automatisé de Djibouti (SYRAD),Djibouti,other,,,,2024-01-01-siips-2024-djibouti-excerpt
 DJI,PAPSS,Djibouti,other,Pan-African Payment and Settlement System,PAPSS,"Participant, send and receive",2026-06-01-papss-payments-network-coverage-june-2026
@@ -239,6 +241,7 @@ ETH,EthSwitch IPS,Ethiopia,other,,EthSwitch,,2025-12-03-crs-1601-2025014692-01-2
 ETH,EthSwitch,Ethiopia,other,national payment network,,,2026-12-17-xaf-digital-ids-mean-little-without-better-services
 ETH,PAPSS,PAPSS,other,,,,2026-12-21-xaf-businessday-papss-struggles-displace-foreign-banks
 ETH,EthSwitch,Ethiopia,other,,"banks, the central bank and other institutions (shareholders)",,2026-12-22-eth-ethswitch-deloitte-organisational-review
+ETH,EthSwitch,Ethiopia,other,,,,2026-12-25-eth-digital-id-access-to-services-opinion
 GAB,GIMACPAY,Gabon,oversight,,GIMAC,,2026-07-30-cemac-gimac-norme-qr-code-interoperable
 GAB,MaDigiPaie,Gabon,other,,,,2026-07-30-cemac-gimac-norme-qr-code-interoperable
 GAB,CEMAC interoperable QR code,CEMAC,other,EMVCo,BEAC,,2026-07-30-gabonreview-beac-qr-code-interoperable-cemac
@@ -356,6 +359,7 @@ KEN,Payaza,Kenya,other,payment gateway,Payaza Africa Limited,,2026-11-30-ken-pay
 KEN,Pesalink,Kenya,other,instant bank transfer,Kenya Bankers Association (run by IPSL),,2025-10-02-ken-pesalink-wants-to-be-kenyas-digital-payments-rail-can-it-pull-it-off
 KEN,TandaPay,Kenya,other,mobile wallet,Tanda,,2024-03-14-ken-tanda-obtains-emoney-issuer-license-from-cbk
 KEN,East African Payment System,Kenya,oversight,,,,2026-12-21-eac-south-sudan-prepares-east-african-payment-system
+KEN,Central Bank of Kenya,Kenya,oversight,,,,2026-12-23-ken-cbk-ai-mobile-money-account-rules
 LBR,IIPS (Pay Na-Na),Liberia,other,Mojaloop,Central Bank of Liberia,,2025-12-17-cbl-eg-saamoi-special-remark-iips-launch-december-2025
 LBR,National Electronic Payment Switch (NEPS),Liberia,other,,Central Bank of Liberia,,2025-12-17-cbl-eg-saamoi-special-remark-iips-launch-december-2025
 LBR,NEPS/IIPS (National Electronic Payment Switch / Inclusive Instant Payment System),LBR,oversight,,Central Bank of Liberia,,2025-09-23-cbl-directive-002-2025-routing-government-payments-neps-iips
@@ -678,6 +682,8 @@ SSD,SSIPSS,South Sudan,oversight,RTGS and ACH,Bank of South Sudan,,2026-11-24-ss
 SSD,National Payment System (Bank of South Sudan),South Sudan,other,,Bank of South Sudan,,2026-02-27-ssd-boss-engages-mtn-on-strengthening-digital-payments
 SSD,SSIPS (Inter-Bank Payment and Settlement System),South Sudan,oversight,RTGS and ACH,Bank of South Sudan,banks,2025-10-10-ssd-south-sudan-launches-inter-bank-payment-system-in-push-for-digital-pub
 SSD,Interbank Payment and Settlement System,Interbank Payment and Settlement System,other,,Bank of South Sudan,,2026-12-09-ssd-eac-ai-strategy-south-sudan-digital-readiness
+SSD,Automated Clearing House (ACH),Automated Clearing House,oversight,,,,2026-12-23-ssd-central-bank-digital-banking-mandatory
+SSD,Real-Time Gross Settlement (RTGS),RTGS,other,,Bank of South Sudan,,2026-12-23-ssd-central-bank-digital-banking-mandatory
 STP,Dobra24,São Tomé and Príncipe,oversight,domestic interoperable retail payment infrastructure,,,2026-09-23-stp-financial-inclusion-in-sao-tome-and-principe
 SWZ,MTN Fintech Limited,Eswatini,other,,,,2025-01-01-central-bank-eswatini-national-payment-systems
 SWZ,E-Mali (Pty) Ltd,Eswatini,other,,,,2025-01-01-central-bank-eswatini-national-payment-systems

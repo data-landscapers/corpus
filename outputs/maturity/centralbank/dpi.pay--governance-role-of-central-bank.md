@@ -353,8 +353,9 @@ The central bank oversaw a national payment switch in 2025; live participation i
 
 ### South Sudan: 4 Operating
 
-The central bank licenses payment providers and launched an interbank clearing and settlement system in November 2026; no PAPSS participation has been found.
+The central bank licenses payment providers and launched an interbank clearing and settlement system in October 2025; no PAPSS participation has been found.
 
+- The Bank of South Sudan launched SSIPS, an automated platform it developed that integrates RTGS and an Automated Clearing House for bulk low-value payments such as salaries and utility bills, per Sudans Post ([source, 2025-10-10](https://www.sudanspost.com/south-sudan-launches-inter-bank-payment-system-in-push-for-digital-public-infrastructure/)).
 - The Bank of South Sudan and the Ministry of Finance and Planning launched the South Sudan Interbank Payment and Settlement System on 24 November 2026, combining RTGS for high-value payments and an ACH for low-value and bulk payments ([source, 2026-11-24](https://eyeradio.org/central-bank-launches-electronic-payment-system-to-replace-manual-cheques/)).
 - The Bank of South Sudan and the Ministry of Finance and Planning launched the South Sudan Interbank Payment and Settlement System on 24 November 2026, linking RTGS and ACH rails to IFMIS, per University of Juba economist Bec George Anyak ([source, 2026-11-24](https://www.radiotamazuj.org/en/news/article/opinion-south-sudan-leaps-away-from-the-cheque-book)).
 - The Bank of South Sudan requires non-bank electronic money issuers to obtain its regulatory approval under the amended Electronic Money Regulation, and must assess applications within 60 days ([source, 2026-09-01](https://radioyei.org/news/technology/boss-sets-strict-usd-caps-on-mobile-money/)).

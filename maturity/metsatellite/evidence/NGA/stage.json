@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "metsat",
-      "stage": "3",
+      "stage": "4",
       "stream": "inservice",
-      "warnings": "",
+      "warnings": "issued",
       "certified": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "NGA-002;NGA-001",
-      "gaps": "No source found since October 2023 says the weather service issues warnings drawing on satellite data.",
-      "note": "NiMet's Director General says the agency relies on satellite systems for its forecasting, the PUMA 2025 station installed in May 2025 among them. NiMet issues warnings, but no source says they draw on satellite data.",
-      "as_at": "2026-12-24"
+      "stage_sources": "NGA-004;NGA-003",
+      "gaps": "No source found since October 2023 says the weather service holds ISO 9001 certification.",
+      "note": "NiMet's own presentation gives a May 2025 flash flood weather alert, analysed with Meteosat imagery, as a case study. No certification is reported, so not 5.",
+      "as_at": "2026-12-25"
     }
   ]
 }

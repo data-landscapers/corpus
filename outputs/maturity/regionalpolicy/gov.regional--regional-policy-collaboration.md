@@ -394,6 +394,7 @@ Guinea-Bissau joined a Lusophone data workshop in 2025 and endorsed African prop
 Libya sent a delegation to the African telecommunications union's conference in July 2026; no digital agreement, meeting hosted or seat won is known.
 
 - Libya's General Authority for Communications and Informatics sent a delegation to the 7th Plenipotentiary Conference of the African Telecommunications Union in Abuja, Nigeria, where bilateral meetings were held; the document gives no event date, so its published date is used ([source, 2026-07-26](https://lana.gov.ly/post.php?id=362348&lang=en)).
+- Libya's finance ministry is following up what was agreed with Egypt in the minutes of a ministerial meeting of 25 November 2026, including a digital transformation track, through a team formed under Decision 504 of 2026, the report says ([source, 2026-11-25](https://www.eanlibya.com/%D9%84%D9%8A%D8%A8%D9%8A%D8%A7-%D8%AA%D8%B3%D8%AA%D9%81%D9%8A%D8%AF-%D9%85%D9%86-%D8%A7%D9%84%D8%AA%D8%AC%D8%B1%D8%A8%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-%D9%81%D9%8A-%D8%A7%D9%84/)).
 
 ### Madagascar: 2 Nascent
 

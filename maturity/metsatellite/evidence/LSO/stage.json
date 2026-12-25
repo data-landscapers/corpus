@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "metsat",
-      "stage": "2",
-      "stream": "underway",
+      "stage": "3",
+      "stream": "inservice",
       "warnings": "",
       "certified": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "LSO-002",
-      "gaps": "No source found since October 2023 says the weather service uses satellite data in its forecasts. The 2023 nowcasting system (LSO-001) has no later source saying it still works.",
-      "note": "The African Union Commission lists a PUMA station installed in Lesotho as at May 2026, so question 1 is answered. The 2023 consultancy nowcasting system has no later source, so not 3 (Bill, message 125).",
-      "as_at": "2026-12-24"
+      "stage_sources": "LSO-003",
+      "gaps": "No source found since October 2023 says the weather service issues warnings drawing on satellite data.",
+      "note": "Lesotho Meteorological Services shows satellite products on its own site (2026), which is use. No warning is said to draw on them.",
+      "as_at": "2026-12-25"
     }
   ]
 }

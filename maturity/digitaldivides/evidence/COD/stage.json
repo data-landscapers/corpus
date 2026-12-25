@@ -9,10 +9,10 @@
       "narrow": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "COD-002;COD-003",
-      "gaps": "No source found since October 2023 says: is one delivering, with sites counted.",
-      "note": "The FDSU signed subsidy agreements for 40 sites in August 2026 and began pilot construction in May 2026, so a programme is under way. No site is counted as connected, so not 3.",
-      "as_at": "2026-10-30"
+      "stage_sources": "COD-002;COD-003;COD-017;COD-018",
+      "gaps": "Only one connected site has been found, the first of a 40-site pilot, opened at Nkamba in December 2026.",
+      "note": "The universal service fund has a programme with 40 pilot sites and opened the first in December 2026, so a programme is under way. One site does not carry the country to delivering, so not 3.",
+      "as_at": "2026-12-25"
     }
   ]
 }

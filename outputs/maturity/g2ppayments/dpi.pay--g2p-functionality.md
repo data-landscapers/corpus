@@ -302,7 +302,7 @@ A government programme paid people digitally in 2025; no source found reports a 
 
 ### Sudan: 3 Established
 
-Public workers' pay was moved onto bank accounts in 2026; no source found says whether transfers or pensions are paid digitally.
+Public pay went through banks in 2026, with cash pay to end in 2027; whether transfers or pensions are paid digitally is not known.
 
 - Sudan's finance ministry says Council of Ministers decisions 149 and 150 require workers' entitlements to be paid through bank accounts, and that this has been put into effect ([source, 2026-04-11](https://spokesperson-sd.com/ar/archives/39743)).
 

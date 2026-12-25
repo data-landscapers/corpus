@@ -6,13 +6,13 @@
       "stage": "3",
       "registration": "inservice",
       "shared": "",
-      "owners": "",
+      "owners": "partial",
       "cap": "",
       "flags": "",
       "stage_sources": "AGO-003",
-      "gaps": "No source found since October 2023 says registration gives one number shared with tax or social security, or that the register collects beneficial owners.",
-      "note": "Reassessed on a December 2025 executive decree stating the one-stop company counter runs online incorporation nationally; nothing found reaches question 3, so stage 3.",
-      "as_at": "2026-10-24"
+      "gaps": "No source found since October 2023 says registration gives one number shared with tax or social security, or that the register holds the beneficial owners of every company.",
+      "note": "Online incorporation runs nationally; a separate beneficial-owner registry approved in December 2026 is partial, and nothing found shows a shared number, so stage 3.",
+      "as_at": "2026-12-25"
     }
   ]
 }

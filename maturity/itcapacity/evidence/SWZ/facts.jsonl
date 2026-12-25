@@ -22,3 +22,4 @@
 {"n": 71, "slug": "2026-02-09-swz-public-notice", "facts": [], "systems": [], "note": "Nothing on who builds or runs the platform."}
 {"n": 74, "slug": "2026-12-17-xsa-sadc-hazard-watch-early-warning-data", "facts": [], "systems": [], "note": "Nothing is stated about government staff running or building systems."}
 {"n": 77, "slug": "2026-10-01-2026-iiag-scorecard-eswatini", "facts": [], "systems": [], "note": "Index scores only; nothing on government IT capacity."}
+{"n": 78, "slug": "2026-12-23-swz-ebc-voter-data-hosting-letter", "facts": [], "systems": [{"system": "Elections Management System (2023)", "country_label": "Eswatini", "class": "other", "platform": "", "owner": "Elections and Boundaries Commission", "tiers": ""}], "note": "The letter alleges a replacement election system was ordered built in-house by a person without an IT background; no government technical staff are said to run or have built a named system."}

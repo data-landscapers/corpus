@@ -12,3 +12,6 @@
 {"n": 32, "slug": "2026-10-31-lby-national-meteorological-center-satellite-thunderstorm-monitoring", "facts": [], "systems": [], "note": "Satellite weather monitoring with no farming product."}
 {"n": 33, "slug": "2024-06-30-lby-lcrss-oss-regional-earth-observation-workshop-tunis", "facts": [], "systems": [{"system": "منصة المسبار", "country_label": "ليبيا", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "Workshop participation and presentations only; the document does not state that satellite or remote-sensing data was used in a Libyan farming study or service, nor what the Mesbar platform does."}
 {"n": 35, "slug": "2026-12-07-lby-wmo-weather-stations-early-warning-china-funding", "facts": [], "systems": [], "note": "Ground stations and rain gauges project; no satellite data use for farming stated."}
+{"n": 38, "slug": "2026-10-30-lby-low-cloud-mass-western-coast", "facts": [], "systems": [], "note": "Met centre tracks a cloud mass by satellite for a weather alert; no farming use."}
+{"n": 39, "slug": "2026-05-01-lby-satellite-images-thunderstorm-cells", "facts": [], "systems": [], "note": "Met centre satellite images and rain warning; no farming use."}
+{"n": 40, "slug": "2025-12-04-lby-met-centre-rain-flood-warning", "facts": [], "systems": [], "note": "Met centre rain and flood warning with satellite imagery; no farming use."}

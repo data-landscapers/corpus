@@ -6,3 +6,6 @@
 {"n": 19, "slug": "2026-01-01-nam-satellite-1200", "facts": [{"sub_indicator": "metsat", "aspect": "stream", "value": "inservice", "fact": "The Namibia Meteorological Service's website carries a satellite-image page for viewing the satellite image at 14:00 local time.", "as_of": "2026-08", "date_precision": "month", "system": "Satellite images page", "class": "metsat"}], "systems": [], "note": ""}
 {"n": 20, "slug": "2026-11-25-nam-sasscal-agriwatch-prototype-verification-workshop", "facts": [], "systems": [], "note": "Nothing on the national meteorological service."}
 {"n": 21, "slug": "2026-09-04-nam-nust-sismat-eo-maize-irrigation-yield-forecasting", "facts": [], "systems": [], "note": "The national meteorological service is not mentioned."}
+{"n": 24, "slug": "2026-12-17-xsa-sadc-hazard-watch-early-warning-data", "facts": [], "systems": [], "note": "Nothing is stated about the national weather service's satellite data."}
+{"n": 25, "slug": "2026-12-23-nam-strong-winds-expected-in-southern-namibia", "facts": [], "systems": [], "note": "Strong wind warning with no satellite data stated."}
+{"n": 26, "slug": "2025-02-05-nam-govt-cautions-public-on-widespread-thunderstorms-floods", "facts": [], "systems": [], "note": "Thunderstorm warning with no satellite data stated."}

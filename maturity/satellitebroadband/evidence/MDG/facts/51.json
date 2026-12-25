@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-24-mdg-kit-starlink-120-distrika",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Starlink kits for districts",
+   "country_label": "satellite links serving government offices",
+   "class": "other",
+   "platform": "Starlink",
+   "owner": "Ministry of Interior and Decentralisation",
+   "tiers": ""
+  }
+ ],
+ "note": "Government-only use; nothing on a licence or sale to households or businesses."
+}

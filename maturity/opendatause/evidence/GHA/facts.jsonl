@@ -21,3 +21,4 @@
 {"n": 126, "slug": "2026-12-20-gha-imani-telecom-sector-performance-governance-diagnostic", "facts": [], "systems": [], "note": "Mentions only static PDF reports, no downloadable datasets."}
 {"n": 127, "slug": "2026-12-18-gha-nrs-afrinic-election-ghana-holders", "facts": [], "systems": [], "note": "The data set is published by a non-profit society, not by a public body."}
 {"n": 128, "slug": "2026-10-01-2026-iiag-scorecard-ghana", "facts": [], "systems": [], "note": "Index scores only; no published datasets mentioned."}
+{"n": 129, "slug": "2026-12-24-gha-epa-air-quality-data-hub", "facts": [], "systems": [{"system": "Ghana Air Quality Data Hub", "country_label": "Ghana (aqdatahub.epa.gov.gh)", "class": "other", "platform": "aqdatahub.epa.gov.gh", "owner": "Environmental Protection Authority", "tiers": ""}], "note": "The hub is said to make data more accessible, but not to offer datasets for download."}

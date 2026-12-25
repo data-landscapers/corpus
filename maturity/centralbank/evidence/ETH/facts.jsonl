@@ -134,3 +134,4 @@
 {"n": 600, "slug": "2026-12-22-eth-mpesa-interoperable-qr-ethswitch", "facts": [], "systems": [], "note": "The central bank is not mentioned."}
 {"n": 601, "slug": "2026-12-22-dji-meras-santimpay-terminaux-paiement", "facts": [], "systems": [], "note": "Nothing on Ethiopia's central bank."}
 {"n": 602, "slug": "2026-01-01-eth-public-notice", "facts": [], "systems": [], "note": "The National Bank of Ethiopia instructs payment instrument issuers, but licensing, a switch and PAPSS are not stated."}
+{"n": 605, "slug": "2026-12-25-eth-digital-id-access-to-services-opinion", "facts": [], "systems": [{"system": "EthSwitch", "country_label": "Ethiopia", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "EthSwitch is named with no central bank role."}

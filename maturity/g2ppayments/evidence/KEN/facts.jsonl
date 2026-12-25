@@ -192,3 +192,11 @@
 {"n": 1177, "slug": "2026-12-22-civ-aip-fiscalite-mobile-money-kakpo", "facts": [], "systems": [], "note": "Nothing on government payments to people."}
 {"n": 1178, "slug": "2026-12-22-kcb-group-completes-minority-stake-acquisition-in-pesapal", "facts": [], "systems": [], "note": "Nothing on government payments to people."}
 {"n": 1179, "slug": "2026-12-22-wearetech-mwenda-mugendi-agrails", "facts": [], "systems": [], "note": "No government payment to people is mentioned."}
+{"n": 1181, "slug": "2026-12-21-xwa-ecofin-mobile-money-taxe-change-adresse", "facts": [], "systems": [], "note": "No government payments to people."}
+{"n": 1182, "slug": "2026-12-23-ken-techcabal-kcb-completes-pesapal-stake", "facts": [], "systems": [], "note": "No government payment to people stated."}
+{"n": 1183, "slug": "2026-12-21-ken-mpesa-cross-border-merchant-payments-eac", "facts": [], "systems": [], "note": "No government payment to people is mentioned."}
+{"n": 1184, "slug": "2026-12-23-xea-gnet-igad-cyber-pillar-pcve-strategy", "facts": [], "systems": [], "note": "Nothing on government payments to people."}
+{"n": 1185, "slug": "2026-12-21-xaf-paymentexpert-remittance-corridors-papss", "facts": [], "systems": [], "note": "Nothing on government payments to people."}
+{"n": 1187, "slug": "2026-12-23-ken-cbk-ai-mobile-money-account-rules", "facts": [], "systems": [], "note": "Nothing on government payments to people."}
+{"n": 1188, "slug": "2026-12-22-ken-hsnp-cash-transfers-ecitizen", "facts": [{"sub_indicator": "g2p", "aspect": "payment", "value": "inservice", "fact": "Kenya News Agency reports that the government launched Hunger Safety Net Programme cash transfers through e-Citizen to mobile money, moved from commercial banks, with Sh722.52 million being disbursed to 133,800 households and 103,177 having activated eWallets and started receiving payments.", "as_of": "2026-12-21", "date_precision": "day", "system": "Hunger Safety Net Programme (HSNP) payments through e-Citizen", "class": "g2p"}], "systems": [], "note": ""}
+{"n": 1189, "slug": "2026-12-24-2026-regulators-african-tech-fine-print", "facts": [], "systems": [], "note": "No government payments to people stated."}

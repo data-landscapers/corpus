@@ -13,3 +13,4 @@
 {"n": 98, "slug": "2026-11-11-xaf-gpsdd-statcom-10-nso-leadership", "facts": [], "systems": [], "note": "Nothing stated."}
 {"n": 105, "slug": "2026-12-04-ken-vellum-kenya-digital-health-push-hinges-on-data-trust", "facts": [], "systems": [], "note": "The document states nothing this study asks for Kenya."}
 {"n": 107, "slug": "2026-12-17-ken-psc-knec-iprs-integration", "facts": [], "systems": [{"system": "Integrated Population Registration System (IPRS)", "country_label": "Kenya", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "Document names IPRS only as a system PSC is integrating with, not as a population register in service or updated from vital events."}
+{"n": 109, "slug": "2026-12-22-ken-kdeap-ksh26bn-tenders-courts-marriage-prisons", "facts": [], "systems": [], "note": "No population register is mentioned."}

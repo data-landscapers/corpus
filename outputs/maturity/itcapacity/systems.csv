@@ -59,6 +59,7 @@ BFA,e-agréments,e-agréments,staff,web platform,Ministry of Construction,,2026-
 BFA,e-acte construction,e-acte construction,staff,web platform,Ministry of Construction,,2026-12-10-bfa-burkina-trois-nouvelles-plateformes-numeriques-pour-simplifier-les-procedures-dans-le-secteur-de-la-construction
 BFA,plaintes-dénonciations,plaintes-dénonciations,staff,web platform,Ministry of Construction,,2026-12-10-bfa-burkina-trois-nouvelles-plateformes-numeriques-pour-simplifier-les-procedures-dans-le-secteur-de-la-construction
 BFA,RESINA,Burkina Faso,other,,MDTPCE/ANPTIC,,2026-12-14-bfa-resina-retransmission-souverainete-numerique
+BFA,Mining local content supplier platform,launched 22 December 2026,other,,"Ministère de l'Energie, des Mines et des Carrières",,2026-12-24-burkina-faso-numerique-contenu-local-minier
 BWA,Digital Delta Data Centre,Botswana,other,,Bofinet,,2025-11-25-govt-moves-to-in-house-local-data
 BWA,Digital Delta Data Centre,Digital Delta Data Centre,other,data centre,,,2026-05-06-digital-delta-data-centre-improve-public-service-delivery
 BWA,1Gov-1Citizen,1Gov-1Citizen,other,e-service portal,Ministry of Communications and Innovation,,2026-03-18-botswana-1gov-1citizen-digital-services-act-techafricanews
@@ -474,6 +475,7 @@ RWA,KUBAKA,KUBAKA (kubaka.gov.rw),staff,,Ministry of Infrastructure with RISA,,2
 RWA,Joget-based low-code platform,Rwanda,other,Joget,government,,2026-12-11-rwa-kfw-tender-low-code-egovernment-platform
 RWA,Data Sharing Platform,Data Sharing Platform,staff,,RISA,,2026-12-15-good-startup-data-starts-with-clear-rules
 RWA,Umucyo,Umucyo,staff,,Rwanda Public Procurement Authority,,2024-06-03-rwa-strengthening-public-procurement-in-africa-a-conversation-with-joyeuse
+RWA,policy navigation application,Rwanda Information Society Authority policy navigation application,staff,,Rwanda Information Society Authority,,2026-12-23-nga-undp-ai-infrastructure-lessons-lagos
 SDN,Electronic container tracking system,Sudan,staff,GPS and SIM-based tracking,Customs Authority,,2025-09-01-sdn-customs-launches-electronic-container-tracking-system-at-southern-port
 SDN,electronic customs valuation database,Sudan,staff,Oracle APEX / Oracle 19c,Sudan Customs,,2025-01-07-sdn-sagiapress-customs-valuation-database-launched
 SDN,ASYCUDA World,ASYCUDA World,staff,ASYCUDA World,Sudan Customs,,2025-09-02-sdn-customs-restores-asycuda-khartoum-stations
@@ -538,6 +540,7 @@ SWZ,Digital Eswatini Project,Digital Eswatini Project,other,,Ministry of ICT wit
 SWZ,Digital Eswatini Project,Digital Eswatini Project,other,,Ministry of ICT with World Bank loan,,2026-06-24-ict-trains-change-agents-e1-2bn-digitization
 SWZ,Ministries' ICT systems supported by RSTP,Ministries' ICT systems,staff,,Ministries; RSTP,,2026-05-21-critical-state-information-at-risk-in-9-govt-ministries
 SWZ,Retail Bond Programme platform,Eswatini,staff,,Central Bank of Eswatini,,2026-11-28-swz-cbe-opens-investment-door-to-nation-from-e500
+SWZ,Elections Management System (2023),Eswatini,other,,Elections and Boundaries Commission,,2026-12-23-swz-ebc-voter-data-hosting-letter
 SYC,Ease of Doing Business Portal,Seychelles,other,,"Ministry of Investment, Entrepreneurship & Industry",,2025-12-01-ntb-ease-of-doing-business-portal-award
 SYC,Human Resource Management System (HRMS),Seychelles,other,,Department of Information Communications Technology,,2025-12-01-ntb-ease-of-doing-business-portal-award
 SYC,Integrated Financial Management Information System (IFMIS),Seychelles,other,,"Ministry of Finance, Economic Planning Trade & Investment",,2025-12-01-ntb-ease-of-doing-business-portal-award
@@ -549,6 +552,8 @@ SYC,Ease of Doing Business Portal,Seychelles,other,GxP,"Ministry of Investment, 
 SYC,ASYCUDA ePayment,Seychelles,other,ASYCUDA,Seychelles Revenue Commission,,2024-06-05-src-customs-epayment-launch
 SYC,monServis,Seychelles,other,web portal,,,2024-01-01-monservis-government-services-portal
 SYC,CCBISS,Child Care Benefit Information System Seychelles,other,,Institute of Early Childhood Development; built by contractor SPACE95 for DICT,,2024-06-05-syc-launch-of-the-child-care-benefit-information-system-seychelles-cbiss
+SYC,Disaster Risk Information Management System (DRMIS),in development under the China-funded TIAEWS project,other,,Department of Risk and Disaster Management,,2026-12-24-syc-disaster-early-warning-project-extended-2027
+SYC,WRF numerical weather prediction,in-house WRF,staff,WRF,Seychelles Meteorological Authority,,2026-12-16-syc-sma-capacity-report-2019-2026
 TCD,SIGPTS,Chad,staff,IDEMIA,,,2023-01-01-worldbank-digital-economy-chad-country-diagnostic-report
 TCD,RNBP identity verification mobile application,Chad,staff,,ANATS,,2023-01-01-worldbank-digital-economy-chad-country-diagnostic-report
 TCD,SONEMIC integrated operations management system,SONEMIC system,staff,,SONEMIC,,2026-04-20-tcd-tchad-la-sonemic-devoile-son-nouveau-systeme-numerique
@@ -741,6 +746,7 @@ ZMB,Government Service Bus,Government Service Bus,staff,,,,2026-12-11-zmb-zema-f
 ZMB,eZEMA,eZEMA,other,Government Service Bus,Zambia Environmental Management Agency,,2026-12-13-zmb-zema-ezema-revenue-target-2027
 ZMB,Zambia Immigration Management System,Zambia Immigration Management System (ZIMS),other,,,,2026-12-12-zmb-zcsa-statement-immigration-system-security
 ZMB,TaxOnline 2,TaxOnline 2 (locally developed; developer not named),other,,Zambia Revenue Authority,,2026-12-20-zmb-home-grown-digital-solutions
+ZMB,Electronic Auction Platform (EAP),Zambia,other,reverse-auction platform to be built and supported by CSM Tech,Smart Zambia Institute,,2026-12-24-zmb-csm-tech-electronic-auction-platform-broadband
 ZWE,ZRP ICT infrastructure,ZRP ICT infrastructure,staff,,Zimbabwe Republic Police ICT Directorate,,2024-03-14-zwe-zrp-support-sections-ict-directorate
 ZWE,Citizen Engagement and Scoring Platform,Citizen Engagement and Scoring Platform,other,,Ministry of Local Government and Public Works (launched by the President),,2026-06-19-hit-lads-africa-citizen-engagement-platform
 ZWE,Government Internet Service Provider (GISP),GISP,staff,,Government of Zimbabwe,,2026-01-01-zwe-gisp-about

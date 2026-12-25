@@ -132,3 +132,4 @@
 {"n": 608, "slug": "2026-12-22-eth-mpesa-interoperable-qr-ethswitch", "facts": [], "systems": [], "note": "Nothing on government payments to people."}
 {"n": 609, "slug": "2026-12-22-dji-meras-santimpay-terminaux-paiement", "facts": [], "systems": [], "note": "Nothing on government payments to people."}
 {"n": 610, "slug": "2026-01-01-eth-public-notice", "facts": [], "systems": [], "note": "Nothing on government payments to people."}
+{"n": 613, "slug": "2026-12-25-eth-digital-id-access-to-services-opinion", "facts": [{"sub_indicator": "g2p", "aspect": "payment", "value": "inservice", "fact": "A TNX Africa opinion says the World Bank's G2Px programme has supported the move to digital government-to-person payments for 1.3 million households in Ethiopia, citing a May 2026 World Bank report.", "as_of": "2026-05", "date_precision": "month", "system": "government-to-person payments", "class": "g2p"}], "systems": [], "note": ""}

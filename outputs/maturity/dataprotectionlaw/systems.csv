@@ -31,6 +31,7 @@ AGO,Law 11/20 Identification or Mobile Phone Traceability,Angola,sectoral,,,,202
 AGO,Law 2/20 Video Surveillance,Angola,sectoral,,,,2026-11-10-africa-technology-policy-tracker-2026-11-10
 AGO,Lei No. 22/11 da Protecção de Dados Pessoais,Angola,general,,,,2026-11-10-global-cyberlaw-tracker-2026-11-10
 AGO,Law on Civil and Criminal Identification,Angola,sectoral,,National Assembly,,2026-11-27-ago-la-nouvelle-loi-sur-l-identification-civile-et-criminelle-consacre-la
+AGO,Lei n.º 22/11 sobre a Protecção de Dados Pessoais,Angola,general,,,,2026-12-24-ago-estado-nao-deve-pedir-ao-cidadao
 BDI,Burundi personal data protection law,personal data protection law (bill adopted 15 Jan 2026),general,,"Ministry of Interior, Community Development and Public Security (sponsor); National Assembly",public and private sectors,2026-01-16 Burundi adopts data protection law
 BDI,Independent data-protection authority,independent administrative data-protection authority,authority,,,,2026-01-16 Burundi adopts data protection law
 BDI,Burundi personal data protection law,new bill on personal data protection,general,,Ministry of Interior (sponsor); National Assembly,,2026-01-16-burundi-personal-data-protection-law-techafricanews
@@ -129,6 +130,7 @@ CMR,Loi n°2010/012 relative à la cybersécurité et à la cybercriminalité,Ca
 CMR,Loi n°2010/013 régissant les communications électroniques,Cameroon,sectoral,,,,2010-12-21-cmr-loi-2010-013-communications-electroniques
 CMR,Law No. 2024/017 of 23 December 2024,Cameroon,general,,,,2026-12-14-cmr-unhcr-irhis-data-breach
 CMR,Law No. 2024/017 on personal data protection,Law No. 2024/017,general,,,,2026-12-13-cmr-cash-tax-payment-sovereignty
+CMR,Loi n° 2024/017,CMR,general,,,,2026-12-24-cmr-camer-ficoba-fisc-comptes-2027
 COD,Autorité de protection des données,Autorité de protection des données,authority,,,,2026-07-30-rdc-chaine-responsabilite-visible-cybersecurite
 COD,"Digital Code, Book III","Code du numérique, Livre III",general,,,,2026-04-21-ouvrage-protection-donnees-personnelles-actualite
 COD,Code du numérique (Ordonnance-loi n° 23/010),Digital Code,general,,Ministère de l'Économie Numérique,,2026-03-17-drc-launches-data-protection-officers-network-techafricanews
@@ -359,6 +361,8 @@ KEN,"Data Protection Act, 2019",Kenya,general,,,,2026-12-11-ken-kenya-airways-ev
 KEN,Office of the Data Protection Commissioner,Kenya,authority,,,,2026-12-11-xaf-africa-law-tech-festival-2026-nairobi-ai-governance
 KEN,Data Protection Act,Data Protection Act,general,,,,2026-12-12-ken-parliament-approves-budapest-convention
 KEN,Data Protection Act,Data Protection Act,general,,,,2026-12-18-ken-kictanet-cross-platform-online-scams
+KEN,Data Protection Act,Data Protection Act,general,,,,2026-12-24-ken-kra-ushuru-mashinani
+KEN,Data Protection Act,Kenya,general,,,,2026-12-23-ken-cbk-ai-mobile-money-account-rules
 LBR,Independent Information Commission,Independent Information Commission,authority,,Government of Liberia,"national; its executive director, Lorpu Page, sat on the ID4Africa 2026 panel","2026-05-16 World Bank, African DPAs outline formula for trusted digital identity, DPI"
 LBR,"Constitution of Liberia, Article 16",Constitution Article 16,constitutional,,Republic of Liberia,national,2025-02-27 Liberia struggles to enforce privacy and data protection laws
 LBR,Policy to implement the ECOWAS Data Protection Act,,policy,,Ministry of Posts and Telecommunications with the LTA,national; being drafted,2025-02-27 Liberia struggles to enforce privacy and data protection laws
@@ -635,6 +639,7 @@ SEN,CDP,Senegal,authority,,,,2026-02-12-sen-collecte-et-traitement-des-donnees-p
 SEN,Commission de Protection des Donnees Personnelles (CDP),Senegal,authority,,,,2025-05-08-sen-paradigm-initiative-senegal-s-cdp-sign-mou-to-strengthen-data-protecti
 SEN,Commission de protection des donnees personnelles (CDP),Senegal,authority,,,,2026-10-29-sen-senegal-joj-videosurveillance-conforme-loi-cdp
 SEN,Commission de Protection des Donnees Personnelles (CDP),CDP,authority,,,,2026-11-05-sen-escroqueries-par-intelligence-artificielle-la-cdp-appelle-a-la-vigilance
+SEN,Loi n° 2008-12,SEN,general,,,,2026-12-22-sen-cyberattaques-vos-donnees
 SLE,Right to Access Information Commission (RAIC),Right to Access Information Commission,authority,,Government of Sierra Leone,national,2026-04-22-cabinet-data-protection-policy
 SLE,National Data Protection Policy,National Data Protection Policy,policy,,"Ministry of Information and Civic Education; Ministry of Communication, Technology and Innovation",national,2026-04-22-cabinet-data-protection-policy
 SLE,"Data Protection and Right to Access Information Bill, 2026",Sierra Leone,general,,Ministry of Information and Civic Education,,2026-11-10-sle-data-protection-records-bills
@@ -700,6 +705,7 @@ SWZ,EDPA (Eswatini Communications Commission),Eswatini,authority,,,,2025-01-01-s
 SWZ,data protection office,Eswatini,authority,,government,,2026-04-09-swz-untouchables-legal-bottlenecks-cripple-corruption-fight-acc-advisor
 SWZ,Data Protection Act of 2022,Eswatini,general,,,,2026-12-06-swz-dpm-reports-child-online-safety-summit
 SWZ,Eswatini Data Protection Authority (EDPA),Eswatini Data Protection Authority,authority,,,,2025-11-01-swz-call-for-public-participation-in-national-data-protection-strategy-dev
+SWZ,Data Protection Act,Eswatini,general,,,,2026-12-23-swz-ebc-voter-data-hosting-letter
 SYC,"Data Protection Act, 2023","Data Protection Act, 2023",general,,National Assembly of Seychelles (enacting); Information Commission (oversight),all organisations and public bodies,2026-02-06-infocom-seychelles-data-protection-page
 SYC,"Data Protection Act, 2023","Data Protection Act, 2023",general,,National Assembly of Seychelles (enacting); Information Commission (oversight),all organisations and public bodies,2026-01-28-infocom-data-protection-day-2026
 SYC,"Data Protection Act, 2023","Data Protection Act, 2023",general,,National Assembly of Seychelles (enacting); Information Commission (oversight),all organisations and public bodies,2025-11-10-infocom-atia-reform-whitepaper

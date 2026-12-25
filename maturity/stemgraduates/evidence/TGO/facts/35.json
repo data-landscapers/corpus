@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-23-wacren-bonafid-shared-identity-service",
+ "facts": [],
+ "systems": [
+  {
+   "system": "TogoRER",
+   "country_label": "TGO",
+   "class": "other",
+   "platform": "research and education network",
+   "owner": "",
+   "tiers": ""
+  }
+ ],
+ "note": "TogoRER is named for a planned pilot; not said to connect the public universities."
+}

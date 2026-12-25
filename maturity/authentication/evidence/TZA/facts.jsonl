@@ -90,3 +90,4 @@
 {"n": 501, "slug": "2026-12-21-xaf-ishengoma-right-to-explanation-digital-government", "facts": [], "systems": [], "note": "Nothing on identity authentication."}
 {"n": 502, "slug": "2026-12-20-xaf-africabusiness-dpi-competitive-advantage", "facts": [], "systems": [], "note": "Nothing stated on Tanzania's systems."}
 {"n": 504, "slug": "2026-12-21-tza-citizen-katambi-religious-oversight-sim-fraud-nida", "facts": [], "systems": [], "note": "Calls for stronger SIM registration and use of identification systems against fraud; no authentication service stated."}
+{"n": 505, "slug": "2026-12-23-tza-sikonge-nida-village-registration", "facts": [], "systems": [{"system": "NIDA Wallet application", "country_label": "Tanzania", "class": "other", "platform": "", "owner": "National Identification Authority (NIDA)", "tiers": ""}], "note": "NIDA Wallet is named as launched but the document does not say what it does; no authentication service is described."}

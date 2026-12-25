@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
 KEN,socialmis,system,coverage,inservice,2026-02,KEN-001;KEN-005,,
-KEN,socialmis,payments,coverage,electronic,2026-02,KEN-002;KEN-004;KEN-006,,
+KEN,socialmis,payments,coverage,electronic,2026-12-21,KEN-002;KEN-004;KEN-006;KEN-008,,
 KEN,socialmis,integrated,coverage,several,2026-02,KEN-003;KEN-007,,

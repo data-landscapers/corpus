@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-GMB,metsat,stream,coverage,underway,2026-05-12,GMB-001;GMB-002,,
+GMB,metsat,stream,coverage,inservice,2026,GMB-003,GMB-002=underway;GMB-001=underway,
 GMB,metsat,warnings,coverage,,,,,nothing found
 GMB,metsat,certified,coverage,,,,,nothing found

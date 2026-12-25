@@ -20,6 +20,7 @@ GHA,460,2026-12-11-gha-digital-custody-alert-system-opinion,general,standing,in-
 GHA,461,2026-12-14-bog-tightens-rules-on-inward-remittances,general,standing,in-force,2026-12-14,"Data Protection Act, 2012 (Act 843)",GHA-083,system,2026-12-16
 GHA,466,2026-12-16-gha-journalist-data-protection-complaint-meta,general,standing,in-force,2026-12-16,"Data Protection Act, 2012 (Act 843)",GHA-083,system,2026-12-17
 GHA,480,2026-12-21-gha-data-protection-commission-128-growth-registrations,general,authority,constituted,2026-12-21,Data Protection Commission,GHA-091,unrecovered,2026-12-21
+GHA,491,2026-12-23-gha-speeding-ticket-hospital-door,general,standing,in-force,2026-12-23,"Data Protection Act, 2012 (Act 843)",GHA-083,system,2026-12-25
 KEN,365,2024-05-09-ken-digital-identity-id-roll-out-on-course-ps,general,application,activity,2024-05-09,Office of the Data Protection Commissioner,,"ruled: classed `authority`, not `general` (housekeeping 29); restates application `activity`, held as KEN-003",2026-10-23
 KEN,365,2024-05-09-ken-digital-identity-id-roll-out-on-course-ps,general,authority,constituted,2024-05-09,Office of the Data Protection Commissioner,,"ruled: classed `authority`, not `general` (housekeeping 29); restates authority `constituted`, held as KEN-001",2026-10-23
 KEN,534,2026-11-16-kictanet-whatsapp-usernames-privacy-kenya,general,standing,in-force,2026-11-16,"Data Protection Act, 2019",KEN-054,system,2026-11-21
@@ -46,6 +47,8 @@ KEN,717,2026-12-15-ken-kictanet-toto-tech-festival-childrens-declaration-ai,gene
 KEN,744,2026-12-18-ken-vellum-2026-unpacked-digital-policies,general,authority,constituted,2026,Office of the Data Protection Commissioner,KEN-086,system,2026-12-19
 KEN,747,2026-12-18-ken-kictanet-cross-platform-online-scams,general,authority,constituted,2026-12-16,Office of the Data Protection Commissioner,KEN-086,system,2026-12-19
 KEN,787,2026-12-19-ken-ruto-appoints-sitieinei-data-commissioner,general,standing,in-force,2026-12-18,"Data Protection Act, 2019",KEN-054,system,2026-12-20
+KEN,805,2026-12-25-ken-court-cancels-odpc-cctv-award,general,regulations,issued,2026-11-12,Data protection regulations of 2021,KEN-091,unrecovered,2026-12-25
+KEN,809,2026-12-23-ken-cbk-ai-mobile-money-account-rules,general,regulations,issued,2026-12-23,Regulations under the Data Protection Act,KEN-091,unrecovered,2026-12-25
 LBR,142,2026-11-02-lbr-concerns-mount-over-nir-us-52m-biometric-id-concession-jeopardizing-jo,general,standing,enacted,2026-03,Personal Data Protection and Privacy Act,LBR-139,source,2026-11-08
 MAR,139,2026-07-28-mar-morocco-s-answer-on-ai-election-content-the-prohibition-is-the-rule-th,general,application,activity,2026-07-28,CNDP communique on AI and personal data,,"ruled: classed `authority`, not `general` (housekeeping 29); restates application `activity`, held as MAR-006",2026-10-23
 MAR,139,2026-07-28-mar-morocco-s-answer-on-ai-election-content-the-prohibition-is-the-rule-th,general,authority,constituted,2026-07-28,CNDP,,"ruled: classed `authority`, not `general` (housekeeping 29); restates authority `constituted`, held as MAR-005",2026-10-23
@@ -128,6 +131,10 @@ NGA,783,2026-12-23-nga-lagos-court-awards-n10m-damages-over-cctv-surveillance-of
 NGA,783,2026-12-23-nga-lagos-court-awards-n10m-damages-over-cctv-surveillance-of-private-offi,general,authority,constituted,2025,Nigeria Data Protection Commission,NGA-120,system,2026-12-24
 NGA,783,2026-12-23-nga-lagos-court-awards-n10m-damages-over-cctv-surveillance-of-private-offi,general,regulations,issued,2025,General Application and Implementation Directive 2025,NGA-143,unrecovered,2026-12-24
 NGA,783,2026-12-23-nga-lagos-court-awards-n10m-damages-over-cctv-surveillance-of-private-offi,general,standing,in-force,2026-12-03,Nigeria Data Protection Act 2023,NGA-142,unrecovered,2026-12-24
+NGA,786,2026-12-24-nga-innovation-village-data-rights-suits-2026,general,application,applied,2025-02,Nigeria Data Protection Act 2023,NGA-153,system,2026-12-25
+NGA,786,2026-12-24-nga-innovation-village-data-rights-suits-2026,general,application,applied,2026-09-25,Nigeria Data Protection Act 2023,NGA-153,system,2026-12-25
+NGA,786,2026-12-24-nga-innovation-village-data-rights-suits-2026,general,authority,constituted,2026-11,Nigeria Data Protection Commission (NDPC),NGA-151,system,2026-12-25
+NGA,786,2026-12-24-nga-innovation-village-data-rights-suits-2026,general,standing,in-force,2026-12-24,Nigeria Data Protection Act 2023,NGA-142,unrecovered,2026-12-25
 SEN,332,2026-11-30-sen-cdp-senegal-atelier-plan-strategique-2026-2028,general,authority,constituted,2026-11-30,CDP,SEN-030,system,2026-12-02
 TGO,239,2026-12-01-tgo-ipdcp-rendez-vous-du-droit-et-de-la-tech-cotonou-sector-guides,general,authority,constituted,2026-12-01,IPDCP,TGO-053,"ruled: restates the IPDCP acting, already held (4c 2026-12-02)",2026-12-02
 TGO,240,2026-12-01-tgo-ipdcp-tgo-ecommerce-strategy,general,authority,constituted,2026-12-01,Instance de Protection des Donnees a Caractere Personnel (IPDCP),TGO-055,"ruled: restates the IPDCP acting, already held (4c 2026-12-02)",2026-12-02
@@ -172,6 +179,7 @@ ZAF,599,2026-04-17-itweb-polmed-probes-potential-data-breach,general,standing,in
 ZAF,604,2026-12-22-chikunga-safer-digital-platforms,general,standing,in-force,2026-12,Protection of Personal Information Act,ZAF-116,system,2026-12-23
 ZAF,610,2026-12-23-zaf-citizen-data-breaches-top-3000-2026,general,authority,constituted,2026-12-23,Information Regulator,ZAF-114,system,2026-12-24
 ZAF,610,2026-12-23-zaf-citizen-data-breaches-top-3000-2026,general,standing,in-force,2026-12-23,Protection of Personal Information Act,ZAF-116,system,2026-12-24
+ZAF,613,2026-12-23-zaf-proportionate-ai-governance-bowmans,general,standing,in-force,2026-12-23,Protection of Personal Information Act,ZAF-116,system,2026-12-25
 ZWE,285,2026-12-01-zwe-ictworks-zwe-health-records,general,authority,constituted,2026-12-01,POTRAZ,ZWE-078,system,2026-12-02
 ZWE,285,2026-12-01-zwe-ictworks-zwe-health-records,general,standing,in-force,2022-03,Cyber and Data Protection Act,ZWE-086,system,2026-12-02
 ZWE,294,2026-12-07-zwe-starlink-point-of-presence-data-sovereignty,general,standing,in-force,2026-12-07,Cyber and Data Protection Act,ZWE-086,system,2026-12-08

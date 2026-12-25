@@ -96,3 +96,4 @@
 {"n": 244, "slug": "2026-12-20-xaf-businessday-africa-in-the-cloud-ownership", "facts": [], "systems": [], "note": "Document states nothing on international fibre routes."}
 {"n": 245, "slug": "2026-12-18-xaf-data-landscapers-africa-data-centres-update", "facts": [], "systems": [], "note": "Document states nothing on fibre routes."}
 {"n": 247, "slug": "2026-12-19-zaf-memento-cable-reunion-afrique-du-sud-etape-technique", "facts": [], "systems": [{"system": "ReuNION cable", "country_label": "Planned submarine cable from Reunion to South Africa", "class": "other", "platform": "", "owner": "Consortium of La Reunion Connectee, Orange, ZEOP and Free", "tiers": ""}], "note": "A planned cable not yet in service."}
+{"n": 249, "slug": "2026-12-24-bcs-yonas-maru-east-west-fibre-corridors", "facts": [], "systems": [], "note": "South Africa is not discussed by name as having a route."}

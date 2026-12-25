@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-22-som-unified-budget-system-fms-audit-plan",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Unified budget management system for Federal Member States",
+   "country_label": "to be launched 23 December 2026",
+   "class": "accounts",
+   "platform": "",
+   "owner": "Office of the Accountant General",
+   "tiers": "federal member states"
+  }
+ ],
+ "note": "A budget system for Federal Member States; no local government revenue record."
+}

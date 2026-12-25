@@ -6,8 +6,8 @@
 
 **Shared number.** No source found since October 2023 says registration gives a firm one number shared with tax or social security. The nearest fact found is [the December 2025 decree on the counter's online incorporation](<https://lex.ao/docs/ministerio-da-justica-e-dos-direitos-humanos/2025/decreto-executivo-n-o-734-25-de-04-de-dezembro/>), which says nothing of tax numbers.
 
-**Beneficial owners.** No source found since October 2023 says the register collects beneficial owners. The nearest fact found is [the same decree](<https://lex.ao/docs/ministerio-da-justica-e-dos-direitos-humanos/2025/decreto-executivo-n-o-734-25-de-04-de-dezembro/>), which concerns which registry office handles commercial registration.
+**Beneficial owners.** [On 22 December 2026 the Council of Ministers approved rules for a Beneficial Owner Registry Centre](<https://www.fetrans.ao/artigo/governo-avanca-com-registo-dos-verdadeiros-donos-das-empresas-e-aperta-exigencias-ao-sector-empresarial>) under the Justice Ministry. [Existing entities have 180 days from 19 August 2026 to register](<https://www.fetrans.ao/artigo/governo-avanca-com-registo-dos-verdadeiros-donos-das-empresas-e-aperta-exigencias-ao-sector-empresarial>), to about 15 February 2027. No source found says the business register itself holds the beneficial owners of every company.
 
 ***Also on file***. None found.
 
-***Not found***. Nothing found since October 2023 says registration gives one number shared with tax or social security. Nothing found says the register collects beneficial owners.
+***Not found***. Nothing found since October 2023 says registration gives one number shared with tax or social security. Nothing found says the business register holds the beneficial owners of every company.

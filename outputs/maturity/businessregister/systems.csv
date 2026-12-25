@@ -5,6 +5,7 @@ AGO,CRBE (beneficial owner register),Angola,other,electronic portal,,,2026-09-01
 AGO,CRBE,Central de Registo do Beneficiário Efectivo,other,public autonomous database with web portal,,,2026-08-25-ago-regime-juridico-do-beneficiario-efectivo-em-angola
 AGO,Guiche Unico da Empresa (GUE),Angola,business,,Ministry of Justice and Human Rights,,2025-12-04-ago-decreto-executivo-n-o-734-25-de-04-de-dezembro
 AGO,SILAC 2.0 (Sistema Integrado de Licenciamento da Actividade Comercial),Angola,other,,,,2026-12-13-ago-diario-republica-gratis-alvara-digital
+AGO,Central de Registo do Beneficiário Efectivo,Angola,business,,Ministry of Justice and Human Rights,national,2026-12-24-ago-central-registo-beneficiario-efectivo
 BDI,Easybusiness.bi,Burundi,business,,Burundi Development Agency (ADB),,2026-01-01-burundi-business-facilitation-project
 BDI,easybusiness.bi,Burundi,business,,Agence de Développement du Burundi,,2024-07-15-bdi-adb-procedure-creation-easybusiness
 BEN,monentreprise.bj,Benin,business,,APIEx,,2020-03-04-ben-gouv-bj-facilites-creation-entreprise
@@ -61,6 +62,7 @@ EGY,GAFI Company e-Incorporation Service,Egypt,business,GAFI e-Services Portal,G
 EGY,Commercial Registry,Egypt,business,Digital Egypt platform,Internal Trade Development Authority,,2025-07-12-egy-businessmen-itda-tax-number-commercial-registry
 EGY,GAFI electronic portal,Egypt,business,GAFI portal,General Authority for Investment and Free Zones,,2025-08-03-egy-ahram-tasis-sharikat-mansa-electroniya
 EGY,Unified digital platform for economic entities,Egypt,other,single system for approvals and licences,Ministry of Investment and Foreign Trade,,2026-11-26-egy-egypt-to-launch-unified-digital-platform-for-economic-entities-in-2027
+EGY,commercial register system,Egypt,business,Digital Egypt portal,Internal Trade Development Authority,,2026-12-24-egy-commercial-register-digital-protocol
 ETH,Integrated Company Creation Journey,Ethiopia,business,online business registration and licensing platform,Ministry of Trade and Regional Integration,,2025-09-08-motri-online-business-registration-licensing-platform
 ETH,Online Trade Registration and Licensing System (OTRLS),Ethiopia,business,,Ministry of Trade and Regional Integration,federal,2026-06-18-eth-import-export-licensing-centralized-as-government-targets-regional-loo
 ETH,Ministry of Trade and Regional Integration online services,Ethiopia,business,,Ministry of Trade and Regional Integration,,2026-10-26-eth-ethiopia-delivers-over-1-million-digital-business-registration-licensi
@@ -94,6 +96,7 @@ KEN,eCitizen,Kenya,other,,State Department for Immigration and Citizen Services,
 KEN,Business Registration Service company registration systems,Kenya,business,,Business Registration Service,,2026-11-17-ken-inside-the-regulatory-decision-that-spared-brs-a-financial-penalty-after-its-massive-data-breach
 KEN,eCitizen,Kenya,business,,State Department for Immigration and Citizen Services,,2026-11-25-ken-kenya-investigates-740gb-breach-claim
 KEN,Business Registration Service,Kenya,business,,,,2026-06-17-ken-treasury-cs-defends-e-gp-rollout-citing-improved-transparency-efficien
+KEN,Business Registration Service,Kenya,business,,Government of Kenya,national,2026-12-25-ken-court-cancels-odpc-cctv-award
 LBR,Liberia Business Registry,Liberia,business,,,,2026-08-27-liberianinvestigator-liberia-launches-digital-collateral-registry-to-curb-duplicate
 LBR,Enhanced Collateral Registry System,Liberia,other,,Central Bank of Liberia,,2026-08-27-liberianinvestigator-liberia-launches-digital-collateral-registry-to-curb-duplicate
 LBR,Liberia Business Registry,Liberia,business,,Ministry of Commerce and Industry,,2026-08-14-lbr-liberia-business-registry-launches-digitalization-and-decentralization
@@ -112,6 +115,7 @@ LBY,Wafid platform company registration,Libya,other,Wafid,Ministry of Labour and
 LBY,Commercial Registry electronic system (المنظومة الإلكترونية),السجل التجاري,business,,Commercial Registry Authority; Ministry of Economy and Trade,22 registry offices,2026-12-09-lby-commercial-registry-48598-electronic-transactions
 LBY,Dawlati,Dawlati portal (temporary economic numbers),other,,Government of National Unity,,2026-12-16-lby-dawlati-302000-services-48-hours
 LBY,Economic Registration Number,Libya,other,Dawlati,Ministry of Economy and Trade,,2026-12-16-lby-dawlati-831-economic-registration-numbers
+LBY,Private sector data registration system (منظومة تسجيل بيانات القطاع الخاص),Libya,other,,Ministry of Labour and Rehabilitation,national,2026-12-24-lby-labour-private-sector-platform
 LSO,Business Facilitation Single Window,Lesotho,business,,"One Stop Business Facilitation Centre (OBFC), under CAFI / Ministry of Trade, Industry and Business Development",,2025-11-20-lesotho-cafi-project-trade-growth-obfc-single-window
 LSO,Trade Facilitation Single Window,Lesotho,other,,CAFI,,2025-11-20-lesotho-cafi-project-trade-growth-obfc-single-window
 LSO,One Stop Business Facilitation Centre (OBFC),Lesotho,business,,"Ministry of Trade, Industry and Small Business",,2025-06-01-lso-rsl-guide-on-tax-registration

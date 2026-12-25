@@ -32,3 +32,4 @@
 {"n": 79, "slug": "2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08", "facts": [], "systems": [], "note": "The claim restates the RTI Act already held.", "claims": {"unegov-342a58dea0": "nothing: held as GHA-001"}}
 {"n": 83, "slug": "2026-12-16-gha-government-website-update-timelines", "facts": [{"sub_indicator": "law", "aspect": "standing", "value": "in-force", "fact": "Minister Sam George said on 16 December 2026 that the Right to Information Act gives every Ghanaian the right to know.", "as_of": "2026-12-16", "date_precision": "day", "system": "Right to Information Act", "class": "law"}], "systems": [], "note": ""}
 {"n": 85, "slug": "2026-10-01-2026-iiag-scorecard-ghana", "facts": [], "systems": [], "note": "Public records measures are index scores; no law stated."}
+{"n": 86, "slug": "2026-12-24-gha-epa-air-quality-data-hub", "facts": [], "systems": [], "note": "An air quality data hub; nothing on a right to request information."}

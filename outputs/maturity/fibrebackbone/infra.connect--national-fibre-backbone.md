@@ -24,9 +24,9 @@ The African Union's Digital Transformation Strategy 2020–2030 and the Programm
 | 4 Operating | 6 |
 | 3 Established | 28 |
 | 2 Nascent | 3 |
-| 1 Absent | 1 |
+| 1 Absent | 2 |
 | Unplaced | 1 |
-| No evidence | 9 |
+| No evidence | 8 |
 
 ## Countries
 
@@ -313,6 +313,12 @@ A national fibre backbone was being built in 2026; none is known to be in servic
 
 - Tech Review Africa reports NCT South Sudan and Bayobab moved into the execution phase, with official kickoff of the National Backbone Fiber Network Project about one month before the 2026-03-04 article, including the Juba to Nadapal eastern segment at the Kenya border ([source, 2026-02](https://techreviewafrica.com/news/4204/nct-south-sudan-and-bayobab-collaborate-to-roll-out-national-backbone-fiber-network-project)).
 
+### Eritrea: 1 Absent
+
+A 2026 analysis of African fibre routes says there is no national fibre backbone; none is known to be under construction.
+
+- Salience Consulting states that, according to its analysis of its database of African fibre routes, Eritrea has no fibre backbone ([source, 2026-12-24](https://www.telecomreviewafrica.com/articles/reports-and-coverage/29642-what-241000-km-of-fiber-reveals-about-africas-backbone/)).
+
 ### Guinea-Bissau: 1 Absent
 
 A 2025 source says the country has no national fibre backbone.
@@ -332,12 +338,6 @@ Nothing found says a national fibre backbone is being built or in service, so no
 Not established: Nothing found names a national fibre backbone, or says there is none.
 
 ### Comoros: No evidence
-
-Nothing found says a national fibre backbone is being built or in service, so no stage is set.
-
-Not established: Nothing found names a national fibre backbone, or says there is none.
-
-### Eritrea: No evidence
 
 Nothing found says a national fibre backbone is being built or in service, so no stage is set.
 

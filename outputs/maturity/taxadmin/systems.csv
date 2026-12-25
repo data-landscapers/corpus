@@ -123,6 +123,7 @@ GIN,e Tax,e Tax,taxsystem,,Direction Nationale des Impots,large and medium firms
 GIN,eTax,Guinea,taxsystem,online tax platform,government,,2026-05-18-gin-la-guinee-lance-neuf-chantiers-numeriques-pour-moderniser-l-administra
 GIN,eTax Guinée,Guinea,taxsystem,"eTax-SAFIG2 (new version deployed from 2024, also to decentralised services)",Direction Générale des Impôts,"large enterprises from September 2020, medium enterprises from January 2021",2025-06-01-gin-dgi-etax-guide-adhesion-connexion
 GIN,SAFIG / e-Tax,Guinea,taxsystem,,Direction Générale des Impôts,,2026-12-14-gin-journees-fiscales-dgi-digitalisation
+GIN,E-tax,Guinea,other,,,,2026-12-22-gin-100-communes-recettes-locales-digitalisation
 GMB,Integrated Tax Administration System (ITAS),GMB,taxsystem,,Gambia Revenue Authority,,2026-06-17-gra-itas-tax-administration
 GMB,Integrated Tax Administration System (ITAS),GMB,taxsystem,,Gambia Revenue Authority,,2025-10-01-gra-arabsoft-tmi-itas
 GMB,Integrated Tax Administration System (ITAS),GMB,taxsystem,,Gambia Revenue Authority,,2025-10-23-gra-mofea-press-release-itas-arabsoft-tmi-consortium
@@ -154,6 +155,7 @@ KEN,iTax,KEN,taxsystem,,Kenya Revenue Authority,,2025-11-08-ken-explainer-how-kr
 KEN,KRA iTax,Kenya,taxsystem,,Kenya Revenue Authority,,2026-06-17-ken-treasury-cs-defends-e-gp-rollout-citing-improved-transparency-efficien
 KEN,iTax,iTax,other,,Kenya Revenue Authority,,2025-06-12-ken-kenyans-now-ditch-itax-for-ecitizen-in-filing-nil-returns
 KEN,eCitizen,eCitizen,other,,,,2025-06-12-ken-kenyans-now-ditch-itax-for-ecitizen-in-filing-nil-returns
+KEN,iTax,"iTax, with a Partner Portal",taxsystem,iTax,Kenya Revenue Authority,,2026-12-24-ken-kra-ushuru-mashinani
 LBR,LITAS,Liberia Integrated Tax Administration System,taxsystem,,Liberia Revenue Authority,one Tax Business Office,2026-08-20-lra-corporate-strategic-plan-2025-2029
 LBR,LITAS,Liberia Integrated Tax Administration System,taxsystem,,Liberia Revenue Authority,regional tax offices,2026-05-20-mfdp-lra-cbl-joint-press-conference-gac-revenue-collection-audit
 LBR,SIGTAS,Standard Integrated Government Tax Administration System,taxsystem,,Liberia Revenue Authority,,2026-05-20-mfdp-lra-cbl-joint-press-conference-gac-revenue-collection-audit
@@ -340,6 +342,7 @@ ZMB,TaxOnline,Zambia,taxsystem,TCS tax framework,Zambia Revenue Authority,,2013-
 ZMB,TaxOnline,Zambia,taxsystem,Tata Consultancy Services system adapted from Uganda's,Zambia Revenue Authority,,2019-04-01-zmb-gdi-case-study-taxonline
 ZMB,Smart Invoicing System,ZMB,other,,Zambia Revenue Authority,,2026-10-27-zmb-393-taxpayers-owe-zra-k26m-in-smart-invoicing-fines-ag
 ZMB,e-Tax Portal,Zambia,taxsystem,,ZRA,,2025-12-18-worldbank-govtech-dataset-dec2025
+ZMB,TaxOnline 2,TaxOnline 2,taxsystem,,Zambia Revenue Authority,,2026-12-20-zmb-home-grown-digital-solutions
 ZWE,E-Taxes,Zimbabwe,taxsystem,,Zimbabwe Revenue Authority,,2025-01-01-zimra-etaxes-online-platform
 ZWE,E-Services,Zimbabwe,taxsystem,,Zimbabwe Revenue Authority,,2025-01-01-zimra-etaxes-online-platform
 ZWE,IECMS,Zimbabwe,other,,Judicial Service Commission,,2026-10-06-paperless-courts-spread-to-midlands-mashonaland-west

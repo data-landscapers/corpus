@@ -111,3 +111,6 @@
 {"n": 178, "slug": "2026-12-05-gin-acces-aux-marches-publics-et-utilisation-de-telemo-larmp-forme-les-adh", "facts": [], "systems": [], "note": "Nothing on local government office connection."}
 {"n": 179, "slug": "2026-06-20-gin-journee-mondiale-des-refugies-tant-que-chacun-ne-sera-pas-en-securite", "facts": [], "systems": [], "note": "Nothing on local government office connections."}
 {"n": 183, "slug": "2026-12-16-gin-kankan-loneci-mobilise-les-acteurs-locaux-pour-la-modernisation-de-letat-civil-e", "facts": [], "systems": [], "note": "No local government connection stated."}
+{"n": 187, "slug": "2026-12-18-ben-benin-guinee-cooperation-etat-civil-identification", "facts": [], "systems": [], "note": "Nothing on connection of local government offices."}
+{"n": 190, "slug": "2026-12-22-gin-100-communes-recettes-locales-digitalisation", "facts": [], "systems": [{"system": "Labé motorcycle-taxi tax collection system", "country_label": "Guinea", "class": "application", "platform": "", "owner": "Labé urban commune", "tiers": "commune"}], "note": "No data connection at commune offices is stated."}
+{"n": 191, "slug": "2026-12-20-gin-passeports-biometriques-plateforme-cloture-maferinyah", "facts": [], "systems": [], "note": "Nothing on local government offices."}

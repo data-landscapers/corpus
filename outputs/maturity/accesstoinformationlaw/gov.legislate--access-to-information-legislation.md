@@ -22,8 +22,8 @@ The African Commission's Declaration of Principles on Freedom of Expression and 
 |---|---|
 | 5 Mature | 11 |
 | 4 Operating | 13 |
-| 3 Established | 8 |
-| 2 Nascent | 14 |
+| 3 Established | 9 |
+| 2 Nascent | 13 |
 | 1 Absent | 6 |
 | Unplaced | 0 |
 | No evidence | 2 |
@@ -232,6 +232,12 @@ Cabo Verde's 2022 law on access to administrative documents is in force; no sour
 
 - This document is the text of Lei n.º 10/X/2022 on access to and reuse of administrative documents, approved 8 April 2022, promulgated 9 May 2022 and published 16 May 2022, which gives everyone a right to consult, copy and be informed of administrative documents held by public bodies and takes effect 180 days after publication ([source, 2022-05-09](https://boe.incv.cv/Bulletins/Download/4230)).
 
+### Equatorial Guinea: 3 Established
+
+A press law sanctioned in December 2026 gives a right to request public information; no rules under it or oversight body have been found.
+
+- AhoraEG reports that the Head of State sanctioned Law No. 14/2026 on the press and journalism on 23 December 2026, article 13 of which gives every person the right to request and receive information held by the Government, the public administration and public entities without having to justify the request ([source, 2026-12-23](https://ahoraeg.com/politica/2026/12/24/__trashed-35/)).
+
 ### Guinea: 3 Established
 
 Guinea's 2020 law on access to public information is in force; no source found says whether its commission has been appointed.
@@ -303,13 +309,6 @@ A freedom of information bill signed by 60 members was submitted to Egypt's parl
 
 - A Journalists Syndicate-backed freedom of information bill was submitted to the House of Representatives with the signatures of 60 lawmakers, sponsored by MP Maha Abdel Nasser, and would create an Authority for the Protection of Freedom of Information ([source, 2026-08-09](https://manassa.news/en/news/33330)).
 - MP Maha Abdel Nasser announced submitting a freedom of information bill to the House of Representatives, with its explanatory memorandum saying the constitutional entitlement under Article 68 has had no law for years ([source, 2026-08-09](https://www.masrawy.com/news/news_egypt/details/2026/8/9/3030353/)).
-
-### Equatorial Guinea: 2 Nascent
-
-Equatorial Guinea's Senate passed a transparency and access to public information bill in May 2026; no source found reports promulgation.
-
-- The Senate plenary approved unanimously on 8 May 2026 the bill on Transparency, Access to Public Information and Good Governance in Public Finance Management, which passes to promulgation by the Head of State if appropriate; the document gives no promulgation ([source, 2026-05-08](https://www.guineaecuatorialpress.com/noticias/pleno_de_aprobacion_de_los_proyectos_de_ley_de_transparencia_y_zonas_economicas)).
-- The Prime Minister presented to the Chamber of Deputies on 5 February 2026 the bill approving the Code of Transparency, Access to Public Information and Good Governance in Public Finance Management, and the plenary admitted it to processing ([source, 2026-02-05](https://www.guineaecuatorialpress.com/noticias/comparecencia_de_osa_nsue_ante_el_pleno_de_la_camara_de_los_diputados)).
 
 ### Guinea-Bissau: 2 Nascent
 

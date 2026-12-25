@@ -210,3 +210,5 @@
 {"n": 674, "slug": "2026-12-22-gha-ai-fraud-shared-phones-opinion", "facts": [], "systems": [], "note": "No government use of AI or rules for it is stated."}
 {"n": 675, "slug": "2026-12-21-gha-codetrain-speak-ga-ai-platform", "facts": [], "systems": [{"system": "Speak GA", "country_label": "Ghana", "class": "other", "platform": "www.speakga.org", "owner": "Codetrain Africa", "tiers": ""}], "note": "A company product with no government user."}
 {"n": 676, "slug": "2026-09-12-gha-ai-strategy-implementation-begins-240-civil-servants-trained", "facts": [], "systems": [], "note": "AI literacy training for civil servants; no AI system tendered, piloted or used by a government body."}
+{"n": 677, "slug": "2026-12-23-gha-road-crashes-traffictech", "facts": [], "systems": [{"system": "TrafficTech-GH", "country_label": "Ghana", "class": "other", "platform": "", "owner": "Ghana Police Service", "tiers": ""}], "note": "TrafficTech-GH is described as automated traffic enforcement; AI is not mentioned."}
+{"n": 678, "slug": "2026-12-24-computer-vision-african-agriculture", "facts": [], "systems": [], "note": "No government body's AI use is described."}

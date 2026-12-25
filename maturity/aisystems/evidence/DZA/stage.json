@@ -4,15 +4,15 @@
     {
       "sub_indicator": "localai",
       "stage": "4",
-      "build": "underway",
-      "compute": "",
+      "build": "inservice",
+      "compute": "compute",
       "shared": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "DZA-019;DZA-017",
+      "stage_sources": "DZA-024;DZA-023;DZA-019;DZA-017",
       "gaps": "No source found since October 2023 says national AI computing, models or datasets are open to named users.",
-      "note": "A University of Ouargla researcher's Arabic model has been taken up by an outside platform (DZA-017), and Icosnet launched dedicated NVIDIA GPUs for rent from data centres in Algiers and Oran (DZA-019). No user of that computing is named or counted, so not 5.",
-      "as_at": "2026-12-11"
+      "note": "A University of Ouargla researcher's Arabic model has been taken up by an outside platform (DZA-017). Icosnet rents dedicated NVIDIA GPUs from data centres in Algiers and Oran (DZA-019), and AI computing with 16 GPUs was opened at CERIST (DZA-023, DZA-024). No user of that computing is named or counted, so not 5.",
+      "as_at": "2026-12-25"
     }
   ]
 }

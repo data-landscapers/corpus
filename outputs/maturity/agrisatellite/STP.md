@@ -4,4 +4,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. Nothing found says whether satellite data is used in farming.
+***Not found***. A March 2026 post says climate-service stations in the country help advise farmers. It does not say that satellite data is used for this.

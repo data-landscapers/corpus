@@ -229,7 +229,7 @@ The national ID system was issuing unique numbers in 2026; no source found repor
 
 ### Ghana: 3 Established
 
-The national ID system was issuing unique numbers in 2026; no source found reports biometric checks.
+The national ID system was issuing unique numbers in 2026; no source found shows biometrics stopping double enrolment.
 
 - NIA Executive Secretary Wisdom Kwaku Deku said the NIA has started registering children between six and 14 years for the Ghana Card and would soon extend registration to the North East Region ([source, 2026-09-17](https://www.modernghana.com/news/1528541/ghana-card-to-become-e-wallet-for-electronic-trans.html)).
 - The NIA issues the Ghana Card as the country's national identification card and runs registration at its Labone centre round the clock in three shifts (NIA Executive Secretary, media tour 2026-08-12) ([source, 2026-08](https://thehighstreetjournal.com/nia-adopts-three-shift-system-for-24-hour-ghana-card-registration/)).

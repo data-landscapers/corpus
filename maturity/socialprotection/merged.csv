@@ -80,6 +80,7 @@ COM,2026-09-21-com-pfss-tms-55000-menages-mobile-banking,,2026-10-19
 COM,2026-09-23-com-programme-de-transferts-monetaires-sociaux-msaanda-23-483-menages-vuln,,2026-11-15
 COM,2026-11-09-com-le-gouvernement-comorien-et-la-banque-mondiale-renforcent-leur-partena,,2026-11-15
 COM,2026-12-01-com-projet-e-administration-80-des-activites-prevues-ont-ete-realisees-ou-sont,,2026-12-05
+COM,2026-12-24-com-registre-social-unique-ngazidja,,2026-12-25
 CPV,2024-02-20-cpv-governo-csu-mecanismo-reclamacoes-16-programas,,2026-10-19
 CPV,2025-02-03-cpv-bo-decreto-lei-3-2025-rede-seguranca-csu,,2026-10-19
 CPV,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
@@ -145,6 +146,7 @@ GIN,2023-01-01-gin-anies-rapport-guichet-choc-alimentaire,,2026-10-19
 GIN,2024-11-01-gin-tdr-pour-le-recrutement-d-un-consultant-international-pour-l-evaluatio,,2026-11-15
 GIN,2025-01-01-gin-termes-de-reference-pour-l-analyse-du-profil-socio-demographique-et-so,,2026-11-15
 GIN,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
+GIN,2026-12-23-gin-fdsi-registre-social-unifie-evaluation,,2026-12-25
 GMB,2021-01-01-gmb-openimis-nafa-quick-cash-transfer,,2026-10-19
 GMB,2023-12-07-gmb-nsps-gamsr-implementation-handbook,,2026-10-19
 GMB,2023-12-18-crs-301-20230103130004-2023-empowering-districts-and-schools-with-data-a-digit,,2026-11-06
@@ -169,10 +171,12 @@ KEN,2026-04-07-som-no-one-filed-a-claim-71-290-pastoralist-families-got-paid-any
 KEN,2026-09-10-ken-primeafrica-kwale-identity-documents-gaps,,2026-10-19
 KEN,2026-10-22-xaf-african-governments-customers-for-local-ai,,2026-11-06
 KEN,2026-11-29-africas-digital-id-revolution-mass-surveillance,,2026-12-05
+KEN,2026-12-22-ken-hsnp-cash-transfers-ecitizen,,2026-12-25
 LBR,2025-02-01-lbr-president-boakai-issues-executive-order-no-144-to-enhance-support-for,,2026-11-15
 LBR,2025-02-24-lbr-worldbank-icr-inclusive-growth-dpo,,2026-10-19
 LBR,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 LBR,2026-05-18-liberia-realise-crisis-response-plan-household-social-registry,,2026-10-19
+LBR,2026-12-21-lbr-liberia-never-built-its-promised-sex-offender-registry-few-rapists-hav,,2026-12-25
 LBY,2022-01-01-lby-reach-blueprint-social-protection-policy-brief,,2026-10-19
 LBY,2025-07-10-lby-lana-wife-children-grant-civil-registry-link,,2026-10-19
 LBY,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
@@ -204,6 +208,7 @@ MDG,2026-10-15-mdg-recrutement-d-un-cabinet-pour-la-conception-le-developpement-
 MLI,2023-12-12-mli-worldbank-jigisemejiri-mobile-money-pilot,,2026-10-19
 MLI,2025-06-05-mli-acquisition-et-dotation-en-materiels-informatique-ainsi-que-le-recrute,,2026-11-06
 MLI,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
+MLI,2026-12-23-mli-canam-biometrie-couverture-maladie-universelle,,2026-12-25
 MOZ,2023-12-18-crs-301-20230103130001-2023-empowering-districts-and-schools-with-data-a-digit,,2026-11-06
 MOZ,2024-01-01-moz-multi-hazard-early-warning-systems-in-mozambique,,2026-11-12
 MOZ,2024-07-24-moz-fmi-sugere-a-mocambique-pagar-apoios-traves-de-carteiras-digitais,,2026-11-06
@@ -240,6 +245,7 @@ MRT,2026-11-13-mauritanie-691-millions-d-euros-de-financements-de-la-banque-mond
 MRT,2026-12-12-mrt-systeme-information-rh-sante-11000-agents,,2026-12-16
 MRT,2026-12-14-mrt-enabel-sigrh-health-workforce-system,,2026-12-16
 MRT,2026-12-14-mrt-sigar-platform-tablets-inland-fisheries-undp,,2026-12-16
+MRT,2026-12-18-mrt-sonader-mou-digital-ministry,,2026-12-25
 MUS,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 MUS,2026-12-13-mus-subron-social-security-digitisation,,2026-12-16
 MWI,2023-12-04-mwi-social-cash-transfers-spur-financial-inclusion,,2026-11-06
@@ -300,6 +306,7 @@ RWA,2025-06-20-rwa-new-report-99-percent-refugees-in-rwanda-are-financially-incl
 RWA,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 RWA,2026-10-22-xaf-african-governments-customers-for-local-ai,,2026-11-06
 RWA,2026-11-29-africas-digital-id-revolution-mass-surveillance,,2026-12-05
+RWA,2026-12-20-givedirectly-rwa-cash-transfers-national-scale,,2026-12-25
 SDN,2021-04-25-sdn-altaghyeer-sfsp-electronic-registration,,2026-10-19
 SDN,2025-01-01-sudan-wfp-annual-country-report-2024,,2026-10-19
 SDN,2025-02-05-sdn-social-solidarity-council-approves-unified-social-registry,,2026-11-15
@@ -333,6 +340,7 @@ SOM,2025-01-01-som-unconditional-cash-transfer,,2026-11-06
 SOM,2025-04-01-som-somalia-drought-insurance-payout-bulletin-2024-25-deyr-season,,2026-10-23
 SOM,2025-08-10-som-unicef-legal-identity-birth-registration,,2026-10-19
 SOM,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
+SOM,2026-01-20-arlaadi-media-somalia-telecom-firm-hormuud-accuses-kenyan-forces-of-destro,,2026-12-25
 SOM,2026-03-10-som-mobile-money-service-providers-play-an-important-role-in-facilitating,,2026-12-13
 SOM,2026-04-07-som-no-one-filed-a-claim-71-290-pastoralist-families-got-paid-anyway,,2026-10-23
 SOM,2026-05-13-somalia-boost-you-additional-financing-project-paper,,2026-10-19

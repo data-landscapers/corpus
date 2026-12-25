@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "metsat",
-      "stage": "3",
+      "stage": "4",
       "stream": "inservice",
-      "warnings": "",
+      "warnings": "issued",
       "certified": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "DZA-004",
-      "gaps": "No source found since November 2023 says ONM's warnings draw on satellite data; the official spoke of better observation improving early warnings in general.",
-      "note": "In March 2026 an ONM official said data from new-generation satellites reach it daily through the WMO network and refine its numerical models (DZA-004): satellite data used in forecasts. No source ties its warnings to satellite data, so 3; the ISO 9001 certificate renewed in April 2026 covers aeronautical services only.",
-      "as_at": "2026-12-24"
+      "stage_sources": "DZA-006;DZA-005",
+      "gaps": "The ISO 9001 certificate renewed in April 2026 covers aeronautical services only.",
+      "note": "An ONM chief forecaster describes forecasting with satellite imagery and models leading to special bulletins and warnings (November 2025). The certificate covers aeronautical services only, so not 5.",
+      "as_at": "2026-12-25"
     }
   ]
 }

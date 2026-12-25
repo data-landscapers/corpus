@@ -40,6 +40,7 @@ CAF,car.opendataforafrica.org,CAF,other,AfDB Open Data Platform 1.0,ICASEES,,202
 CAF,ODP 2.0,"ODP 2.0 (SDMX-native open data platform, African Development Bank)",other,ODP 2.0,African Development Bank,,2026-12-10-caf-icasees-equipe-noyau-odp2-sdmx-formation-burkina-faso
 CAF,Portail de Données Ouvertes de la RCA (car.opendataforafrica.org),Central African Republic,other,Open Data for Africa,ICASEES,,2026-12-10-caf-odin-2026-4e-afrique
 CAF,Portail Open Data RCA,Portail Open Data RCA,other,,,,2026-12-18-caf-icasees-atelier-de-formation-sur-lextension-de-la-base-de-lihpc-et-le
+CAF,Portail Open Data (ODP RCA),"ODP 1.0, with a country action plan to move to ODP 2.0",other,,ICASEES,,2026-12-23-caf-icasees-atelier-collecte-donnees-prefectures
 CIV,portail Open Data de la Côte d'Ivoire,portail open data,policy,,,national,2025-01-01-cote-divoire-plan-daction-national-gouvernement-ouvert-2024-2026-pan5
 CIV,"Engagement 6 : promotion de l'open data (hackathons, renforcement de capacités, campagne digitale)",Engagement 6 du PAN 2024-2026,other,,"CICG (responsible), June 2026 end",national,2025-01-01-cote-divoire-plan-daction-national-gouvernement-ouvert-2024-2026-pan5
 CIV,e-mining cadastre portal,e-mining cadastre,other,Landfolio,"Ministry of Mines, Petroleum and Energy",national,2025-09-23-e-mining-cadastre-portal-wearetech
@@ -136,6 +137,7 @@ MAR,National action plan for open data development,Morocco,other,,Digital Develo
 MAR,data.gov.ma,Portail Open Data - Donnees ouvertes du Maroc (data.gov.ma),other,data.gov.ma,,,2026-11-13-mar-parc-de-l-internet-portail-open-data-donnees-ouvertes-du-maroc
 MAR,Bank Al-Maghrib open data portal,Morocco,other,,Bank Al-Maghrib,,2026-12-16-mar-lematin-data-territoires-regions-finer-data
 MAR,Portail national Open Data,data.gov.ma,other,,Agence de Développement du Digital,,2026-12-21-mar-rabat-3eme-hackathon-open-data
+MAR,portail national,Morocco,other,,,,2026-12-24-mar-add-experience-administration-electronique
 MDG,Open Data Parlementaire (parlement.mg/opendata),Open Data - Assemblée Nationale de Madagascar,other,read-only REST API with JSON and CSV exports,Assemblée nationale de Madagascar (supported by EISA),national (parliament),2026-08-09-madagascar-assemblee-nationale-open-data-api
 MDG,INSTAT Madagascar microdata sharing platform (microdata.instat.mg),Microdonnees INSTAT Madagascar,other,,Institut National de la Statistique (INSTAT),national,2026-08-09-madagascar-instat-microdata-platform
 MDG,OpenData Madagascar (opendata.mg),MADA OPENDATA,other,Radias|IT (footer credit),not named; the page names no ministry or agency,,2026-08-09-madagascar-opendata-mg-portal
@@ -226,6 +228,7 @@ TUN,National Open Data Registry,National Open Data Registry (registre.data.gov.t
 TUN,Portail national des données ouvertes,البوابة الوطنية للبيانات المفتوحة,policy,,e-Government Unit (Presidency of the Government),national; public bodies under art. 2 of organic law 2016-22,2021-01-06-tunisie-decret-gouvernemental-2021-3-donnees-publiques-ouvertes
 TUN,Portail National des Données Ouvertes,data.gov.tn,other,,"Unité de l'administration électronique, Présidence du gouvernement",,2024-07-01-tun-ogp-tn0053-ouverture-donnees-publiques-irm
 TUN,registre.data.gov.tn,Registre National des Donnees Publiques,other,"web inventory site, companion to the PDIMS inventory system","Unite de l'Administration Electronique, Presidence du Gouvernement, with PAGOF",,2024-07-01-tun-ogptunisie-registre-national-donnees-publiques
+TUN,national open data platform,Tunisia,other,,,,2026-12-24-tun-iace-environmental-data-register-study
 TZA,Tanzania Integrated Statistical Portal (TISP),TISP,other,,National Bureau of Statistics / Office of the Chief Government Statistician,,2026-08-28-tanzania-integrated-statistical-portal-tisp
 TZA,NeST Open Contracting Data Portal,NeST Open Contracting Data Portal,other,OCDS,Public Procurement Regulatory Authority (PPRA),,2025-01-01-ppra-ocds-publication-policy
 TZA,National e-Procurement System of Tanzania (NeST),NeST,other,,Public Procurement Regulatory Authority (PPRA),,2025-01-01-ppra-ocds-publication-policy

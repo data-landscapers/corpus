@@ -187,6 +187,7 @@ CAF,2026-07-01-caf-menpt-pgnsp-composante-2,,2026-10-19
 CAF,2026-07-30-caf-implementation-status-results-report-car-public-sector-digital-governa,,2026-12-16
 CAF,2026-10-12-caf-wearetech-russie-former-fonctionnaires,,2026-10-19
 CAF,2026-10-15-caf-africabusinessinsight-digital-public-services-connectivity-barriers,,2026-10-19
+CAF,2026-12-24-caf-centres-numeriques-communautaires,,2026-12-25
 CIV,2024-01-01-civ-appel-a-contribution-pour-l-elaboration-de-la-strategie-nationale-de-l,,2026-12-23
 CIV,2024-06-13-civ-systeme-statistique-national-l-institut-national-de-la-statistique-ins,,2026-12-20
 CIV,2024-08-02-civ-mtnd-psndea-175-localites-rurales-connectees,,2026-11-01
@@ -262,6 +263,7 @@ CMR,2026-12-04-cmr-e-gov-le-cameroun-leader-en-afrique-centrale,,2026-12-07
 CMR,2026-12-08-cmr-connect-three-procurement-platforms,,2026-12-09
 CMR,2026-12-17-cmr-minfopra-korea-ambassador-smart-campus,,2026-12-19
 CMR,2026-12-18-cmr-campus-numerique-10-000-jeunes-a-former-au-digital,,2026-12-20
+CMR,2026-12-22-cmr-minepat-korea-ambassador-cooperation-smart-campus,,2026-12-25
 CMR,2026-12-22-cmr-tribune-commande-publique-tout-digital,,2026-12-23
 COD,2024-02-26-cod-nicolas-kazadi-lance-une-plateforme-numerique-de-demande-de-plaques-et,,2026-11-03
 COD,2024-11-18-cod-public-finance-dr-congo-launches-online-portal-to-track-payments,,2026-11-03
@@ -529,6 +531,8 @@ EGY,2026-12-21-egy-caoa-national-government-recruitment-platform,,2026-12-21
 EGY,2026-12-22-egy-minister-fibre-towers-digital-services-targets,,2026-12-24
 EGY,2026-12-23-egy-government-responsible-ai-use-policy,,2026-12-24
 EGY,2026-12-23-egy-labour-ministry-platform-worker-register,,2026-12-24
+EGY,2026-12-23-egy-nursery-licensing-online-system,,2026-12-25
+EGY,2026-12-24-egy-telecoms-targets-2030-economic-transformation,,2026-12-25
 ERI,"2024-09-23 South Africa, Mauritius and Tunisia Lead E-Government Progress in Africa (UN EGDI 2024)",,2026-10-19
 ERI,2024-09-24-eri-embassy-us-launch-caps-online-consular,,2026-10-19
 ERI,2024-10-30-un-egovernment-survey-2024-technical-appendix,,2026-10-19
@@ -836,6 +840,8 @@ KEN,2026-12-20-ken-digitise-marriage-divorce-adoption-world-bank-project,,2026-1
 KEN,2026-12-20-ken-iebc-miru-defend-sh14-3bn-election-technology-tender-cite-sh1-57bn-cos,,2026-12-21
 KEN,2026-12-20-ken-murkomen-cyber-attacks-interview,,2026-12-21
 KEN,2026-12-20-ken-tehrantimes-iran-kenya-ict-committee,,2026-12-21
+KEN,2026-12-22-ken-hsnp-cash-transfers-ecitizen,,2026-12-25
+KEN,2026-12-24-upu-postal-networks-igf2026-connect-post-tanzania,,2026-12-25
 LBR,2018-08-17-lbr-frontpageafrica-eliberia-national-eportal,,2026-10-19
 LBR,2024-02-23-lbr-data-protection-laws-of-the-world-liberia,,2026-12-02
 LBR,2024-07-07-lbr-lra-real-estate-expansion-project-nets-over-20-000-registered-properti,,2026-11-12
@@ -1000,6 +1006,9 @@ MAR,2026-12-22-mar-dgsn-2026-annual-report,,2026-12-24
 MAR,2026-12-22-mar-dgsn-renouvellement-a-distance-cnie,,2026-12-23
 MAR,2026-12-22-mar-map-dgsn-bilan-annuel-2026,,2026-12-23
 MAR,2026-12-23-mar-ledesk-rahhou-coupole-securite-donnees,,2026-12-24
+MAR,2026-12-23-mar-numerique-epreuve-du-citoyen,,2026-12-25
+MAR,2026-12-24-mar-add-experience-administration-electronique,,2026-12-25
+MAR,2026-12-24-mar-fes-meknes-societe-developpement-numerique,,2026-12-25
 MDG,2024-01-01-un-egov-survey-2024-chapter2-burundi-excerpt,,2026-10-19
 MDG,2024-02-01-mdg-ugd-tdr-firme-developpement-services,,2026-10-19
 MDG,2024-02-16-mdg-publicdigital-mahatoky-one-stop-counter,,2026-10-19
@@ -1024,6 +1033,8 @@ MDG,2026-12-12-mdg-cyberattacks-platforms-offline-passport-services,,2026-12-13
 MDG,2026-12-16-mdg-lexpress-institutions-shield-cyberattacks,,2026-12-17
 MDG,2026-12-18-mdg-e-courrier-eto-aminny-mesupres-mitohy-ny-fampiofanana,,2026-12-20
 MDG,2026-12-18-mdg-lexpress-douane-toamasina-controles-numeriques,,2026-12-19
+MDG,2026-12-24-mdg-diplomes-enseignement-technique-en-ligne,,2026-12-25
+MDG,2026-12-24-mdg-outil-orinasa-demarches-entreprises,,2026-12-25
 MLI,2024-07-19-mli-bamada-lancement-digitalisation-services-publics,,2026-10-19
 MLI,2024-07-25-mli-securite-gouv-digitalisation-paiements-services,,2026-10-19
 MLI,2024-09-30-mli-afdb-pasg-ami-digitalisation-dgi,,2026-10-19
@@ -1524,6 +1535,7 @@ SLE,2026-12-10-sle-sierra-leone-s-chief-minister-david-moinina-sengeh-launches-e
 SLE,2026-12-16-sle-africell-immigration-department-partner-to-decentralise-pass,,2026-12-17
 SLE,2026-12-16-sle-sierra-leone-immigration-to-fully-digitalise-passport-applic,,2026-12-17
 SLE,2026-12-17-sle-africell-partners-sierra-leone-immigration-department-to-expand-passport-access,,2026-12-18
+SLE,2026-12-24-sle-dsti-public-digital-info-gov-sl,,2026-12-25
 SOM,2022-06-16-som-worldbank-going-digital-business-owners,,2026-10-19
 SOM,2022-12-15-som-worldbank-scaled-up-isr-seq8,,2026-10-19
 SOM,"2024-09-23 South Africa, Mauritius and Tunisia Lead E-Government Progress in Africa (UN EGDI 2024)",,2026-10-19
@@ -1550,6 +1562,8 @@ SOM,2026-11-30-som-somalie-vers-la-premiere-loi-nationale-de-cybersecurite,,2026
 SOM,2026-12-03-xaf-undp-sdg-blockchain-accelerator-third-cohort,,2026-12-05
 SOM,2026-12-18-som-parliament-electronic-voting,,2026-12-19
 SOM,2026-12-22-trt-som-minister-reviews-egov-ntti-erdip,,2026-12-23
+SOM,2026-12-23-som-halmeel-78-services-single-centre,,2026-12-25
+SOM,2026-12-23-som-halmeel-online-services-plan,,2026-12-25
 SSD,2023-11-09-uga-ministerial-meeting-for-the-ict-infrastructure-development-9th-novembe,,2026-11-09
 SSD,2024-01-01-eservices-account-government-services-south-sudan,,2026-10-19
 SSD,"2024-09-23 South Africa, Mauritius and Tunisia Lead E-Government Progress in Africa (UN EGDI 2024)",,2026-10-19
@@ -1707,13 +1721,16 @@ TGO,2026-10-23-tgo-togo-adds-building-material-and-geospatial-map-requests-to-na
 TGO,2026-10-26-tgo-togo-4-consultants-recherches-pour-preparer-la-passation-electronique,,2026-10-31
 TGO,2026-11-07-tgo-conseil-des-ministres-du-06-novembre-2026,,2026-11-09
 TGO,2026-11-10-tgo-togo-harc-content-creators-register,,2026-11-11
+TGO,2026-11-17-tgo-biosecu-crt-le-contr-le-de-vie-des-retrait-s-entre-dans-l-re-du-num-ri,,2026-12-25
 TGO,2026-11-20-tgo-cybersecurite-le-togo-organise-son-premier-grand-rendez-vous,,2026-11-22
 TGO,2026-11-26-tgo-urbanisme-deux-nouvelles-demarches-accessibles-en-ligne,,2026-11-28
 TGO,2026-11-27-tgo-commerce-exterieur-les-demandes-d-attestation-et-de-certificat-d-origi,,2026-11-29
+TGO,2026-12-03-tgo-techs-togocham-dematerialise-formalites-exportation,,2026-12-25
 TGO,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 TGO,2026-12-09-tgo-togo-a-la-fil-la-cnss-linam-et-la-crt-presentent-leurs-plateformes-numeriqu,,2026-12-11
 TGO,2026-12-10-tgo-lome-data-center-occupe-a-45-pour-cent,,2026-12-13
 TGO,2026-12-18-tgo-conseil-des-ministres-du-17-decembre-2026,,2026-12-19
+TGO,2026-12-23-tgo-virage-numerique-egdi-2026,,2026-12-25
 TUN,2023-11-03-tun-arp-commission-administration-audition-e-administration,,2026-10-24
 TUN,2023-11-14-tun-immobilier-vers-la-mise-en-oeuvre-du-projet-tlis-pour-ameliorer-la-ges,,2026-11-12
 TUN,2023-11-14-tun-la-tunisie-va-enfin-se-doter-d-un-systeme-foncier-digitalise,,2026-11-12
@@ -1834,6 +1851,7 @@ TZA,2026-12-17-tza-digital4tanzania-twinning-and-the-governments-of-tanzania-and
 TZA,2026-12-18-tza-citizen-misuse-phone-numbers-guest-books,,2026-12-19
 TZA,2026-12-20-xaf-africabusiness-dpi-competitive-advantage,,2026-12-21
 TZA,2026-12-21-xaf-ishengoma-right-to-explanation-digital-government,,2026-12-21
+TZA,2026-12-24-upu-postal-networks-igf2026-connect-post-tanzania,,2026-12-25
 UGA,2023-01-24-uga-moict-national-cybersecurity-strategy-page,,2026-11-11
 UGA,2023-11-09-uga-ministerial-meeting-for-the-ict-infrastructure-development-9th-novembe,,2026-11-09
 UGA,2024-04-11-uga-trusted-data-exchange-is-key-to-driving-africa-s-digital-future-uganda,,2026-10-28
@@ -2046,3 +2064,4 @@ ZWE,2026-11-25-zwe-government-launches-system-to-improve-labour-market-planning,
 ZWE,2026-11-26-zwe-zimbabwe-sets-digital-transformation-targets-for-zimpost-including-ai-powered-ro,,2026-11-28
 ZWE,2026-11-26-zwe-zmc-pilots-online-media-accreditation-system-seeks-stakeholder-input,,2026-11-29
 ZWE,2026-12-20-zwe-village-elders-free-starlink,,2026-12-23
+ZWE,2026-12-24-upu-postal-networks-igf2026-connect-post-tanzania,,2026-12-25

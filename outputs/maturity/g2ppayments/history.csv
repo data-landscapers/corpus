@@ -116,3 +116,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-16,GMB,dpi.pay--g2p-functionality,fact,3,3,GMB-001,"A December 2026 verification of the public payroll and pensions requires identity cards. No second main payment stream is shown paid digitally, so the stage stays at One programme."
 2026-12-19,MDG,dpi.pay--g2p-functionality,fact,2,4,MDG-005;MDG-006,"The Treasury said in December 2026 that pension and salary transfers were being paid, two main streams paid digitally."
 2026-12-19,MOZ,dpi.pay--g2p-functionality,fact,unplaced,3,MOZ-003,The World Bank said in December 2026 that a government social programme pays beneficiaries to mobile wallets.
+2026-12-25,SDN,dpi.pay--g2p-functionality,fact,3,3,SDN-002,"A December 2026 circular ordered public bodies to pay salaries into bank accounts, not in cash, from January 2027. Pay through banks is already in service for some workers, and only salaries are shown, so the stage is unchanged."

@@ -291,8 +291,8 @@ A government technology body runs systems for the rest of government by 2026; no
 
 A government technology body runs systems for the rest of government by 2024; no in-house build is known since 2023.
 
-- The TYPO3 Association's FOSDEM 2024 slides state that a national functional and technical support center for the over 300 Rwandan government websites on the shared TYPO3 platform is operated by RISA ([source, 2024-02](https://archive.fosdem.org/2024/events/attachments/fosdem-2024-3730-collaborative-government-websites-standardization-for-digital-sovereignty-using-open-source-the-model-of-rwanda-and-the-govstack-global-initiative/slides/22785/Collaborative_Gov_Websites_-_FOSDEM_2024_1_EY4bKnz.pdf)).
-- The TYPO3 Association's FOSDEM 2024 slides say RISA operates the national functional and technical support centre for the more than 300 government websites on the shared TYPO3 platform ([source, 2024-02](https://archive.fosdem.org/2024/events/attachments/fosdem-2024-3730-collaborative-government-websites-standardization-for-digital-sovereignty-using-open-source-the-model-of-rwanda-and-the-govstack-global-initiative/slides/22785/Collaborative_Gov_Websites_-_FOSDEM_2024_1_EY4bKnz.pdf)).
+- UNDP states that the Rwanda Information Society Authority developed an application that is already helping government navigate policies, regulations and standard operating procedures ([source, 2026-12-23](https://www.undp.org/africa/blog/building-africas-ai-infrastructure-lessons-lagos)).
+- UNDP states that the Rwanda Information Society Authority developed an application that is already helping government navigate policies, regulations and standard operating procedures ([source, 2026-12-23](https://www.undp.org/africa/blog/building-africas-ai-infrastructure-lessons-lagos)).
 
 ### Seychelles: 3 Established
 

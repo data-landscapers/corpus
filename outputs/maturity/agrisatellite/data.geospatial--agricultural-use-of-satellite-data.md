@@ -22,10 +22,10 @@ The African Space Strategy asks that space-derived products be used for decision
 |---|---|
 | 5 Mature | 0 |
 | 4 Operating | 11 |
-| 3 Established | 17 |
+| 3 Established | 18 |
 | 2 Nascent | 20 |
 | 1 Absent | 0 |
-| Unplaced | 3 |
+| Unplaced | 2 |
 | No evidence | 3 |
 
 ## Countries
@@ -155,6 +155,12 @@ A national platform built under a government project turned satellite data into 
 
 - FAO says the Gambia GeoLab, a national geospatial platform on Google Earth Engine developed under the ROOTS project, translates satellite data into indicators for monitoring land cover, rice production, mangroves and forests ([source, 2025-09](https://www.fao.org/geospatial/news/news-detail/fao-presents-the-gambia-geolab-at-geo-for-good-summit-in-singapore/en)).
 - FAO's 2024 publication says the Gambian government's IFAD-supported ROOTS project developed a geospatial monitoring platform covering rice production, vegetable gardening, mangroves, forestry, agroforestry and infrastructure, with FAO generating project indicators starting from an updated land cover map under a new National Land Cover Reference System ([source, 2024](https://openknowledge.fao.org/items/f3175f42-56ff-4b85-892b-528dd124b73a)).
+
+### Guinea: 3 Established
+
+In 2026 the meteorology agency described farming services that use satellite observations; no dated bulletin issue is known.
+
+- Guinea's Agence Nationale de la Meteorologie says it provides agrometeorological services that combine real-time weather data, climate trends and satellite observations, including drought early warnings ([source, 2026](https://anmeteo.gov.gn/services/services/)).
 
 ### Liberia: 3 Established
 
@@ -358,12 +364,6 @@ A 2026 regional notice names no farming use of satellite data in Djibouti, so no
 
 Not established: Nothing found since October 2023 names satellite data put to use in farming in Djibouti.
 
-### Guinea: Unplaced
-
-Nothing found since 2023 names satellite data put to use in farming, so no stage is set.
-
-Not established: Nothing found since October 2023 says whether satellite data is used in farming.
-
 ### Lesotho: Unplaced
 
 Nothing found since 2023 names satellite data put to use in farming, so no stage is set.
@@ -378,7 +378,7 @@ Not established: Nothing found says whether satellite data is used in farming.
 
 ### Sao Tome and Principe: No evidence
 
-Nothing found names satellite data put to use in farming or says there is none, so no stage is set.
+No source found says whether satellite data is used in farming.
 
 Not established: Nothing found says whether satellite data is used in farming.
 

@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-23-wacren-bonafid-shared-identity-service",
+ "facts": [],
+ "systems": [
+  {
+   "system": "eduID.ng",
+   "country_label": "NGA",
+   "class": "other",
+   "platform": "identity federation",
+   "owner": "Eko-Konnect",
+   "tiers": ""
+  }
+ ],
+ "note": "No STEM figure; no statement that a national research network connects the public universities."
+}

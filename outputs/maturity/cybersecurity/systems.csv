@@ -235,6 +235,7 @@ CPV,DGTED,Direcção-Geral das Telecomunicações e Economia Digital,other,,Gove
 CPV,SISP,SISP,other,,,,2026-12-04-cpv-sisp-incidente-seguranca-informatica
 CPV,SOC/CSIRT-RTPE,NOSi SOC/CSIRT-RTPE,other,,NOSi,,2026-12-03-cpv-nosi-campanha-nacional-ciberseguranca
 CPV,vinti4,rede vinti4,other,,Sociedade Interbancária e Sistemas de Pagamentos (SISP),,2026-12-05-cpv-comunicado-do-banco-de-cabo-verde-sobre-incidente-de-segurana-na-rede
+CPV,Estratégia Nacional de Cibersegurança,Cabo Verde,response,,,,2026-12-23-cpv-helio-varela-verba-sector-digital-oe2027
 DJI,ANC Djibouti (DJ-CERT),Autorité Nationale de Cybersécurité,response,,,,2026-07-09-anc-dj-cert-igad-cyber-exercise-lanation
 DJI,Autorite Nationale de Cybersecurite (ANC),Autorite Nationale de Cybersecurite (ANC),response,,"Presidency of the Republic, supervised by the Direction Generale de la Securite Nationale",,"2025-12-15 Loi n 195-AN-25 portant creation de l'Autorite Nationale de Cybersecurite (Djibouti, JO)"
 DJI,DJ-CERT,DJ-CERT,response,,ANC,,"2025-12-15 Loi n 195-AN-25 portant creation de l'Autorite Nationale de Cybersecurite (Djibouti, JO)"
@@ -659,6 +660,8 @@ MUS,Computer Emergency Response Team,Computer Emergency Response Team,response,,
 MUS,Cybercrime Unit,Cybercrime Unit,other,,Mauritius police,,2025-07-24-mus-plus-de-3-300-cas-rapportes-depuis-2014
 MUS,Computer Emergency Response Team of Mauritius (CERT-MU),Computer Emergency Response Team of Mauritius (CERT-MU),response,Cyber@86999,"Ministry of Information Technology, Communication and Innovation",,2026-12-17-mus-cert-mu-festive-scams-warning
 MUS,CERT-MU,CERT-MU,response,,,,2026-12-18-mus-deenoo-digital-evidence-child-protection
+MUS,CERT-MU,CERT-MU,response,,"Ministry of Information Technology, Communication and Innovation",,2026-12-23-mus-communique-preparedness-cyber-threats
+MUS,National Cybersecurity Committee,National Cybersecurity Committee,response,,"Ministry of Information Technology, Communication and Innovation",,2026-12-23-mus-communique-preparedness-cyber-threats
 MWI,Malawi Computer Emergency Response Team (MwCERT),MwCERT,response,,MACRA,,2026-03-26-world-bank-cybersecurity-data-protection-support-techafricanews
 MWI,Malawi CERT (MCERT),Malawi CERT,response,,Malawi Communications Regulatory Authority,,2016-11-04-malawi-electronic-transactions-and-cyber-security-act
 MWI,Malawi national CIRT,Malawi national CIRT,response,,,,2018-09-13-sadc-media-statement-cybersecurity-workshop-cyber-drill
@@ -699,6 +702,7 @@ NAM,NAM-CSIRT,NAM-CSIRT,response,,Government of Namibia,,2026-12-04-nam-great-th
 NAM,Nam-CSIRT,Namibia Cybersecurity Incident Response Team (Nam-CSIRT),response,,,,2026-12-17-nam-expert-warns-undetected-cyberattacks-nam-csirt
 NAM,NAM-CSIRT,NAM-CSIRT,response,,Communications Regulatory Authority of Namibia,,2026-12-17-nam-financial-fraud-n503m-2026
 NAM,Namibia Cyber Security Incident Response Team (NAM-CSIRT),Namibia Cyber Security Incident Response Team (NAM-CSIRT),response,,Communications Regulatory Authority of Namibia (CRAN),,2026-12-23-nam-namwater-cyberattack-nam-csirt
+NAM,NAM-CSIRT,Namibia Cyber Security Incident Response Team,response,,,,2026-12-24-nam-csirt-festive-season-cybersecurity
 NER,"centre national de cyber-sécurité (CNAC), with a Security Operations Centre and a CERT",Centre national de cyber-sécurité (CNAC),response,,Ministry of Communication and New Information Technologies,,2025-07-24-national-committee-critical-digital-infrastructure-lesahel
 NER,Agence Nigérienne pour la Société de l'Information (ANSI),NER,other,,State,,2025-07-25-africacert-handshake-symposium-niamey-lesahel
 NER,Centre National de Cybersécurité (CNAC),NER,response,,State (public administrative establishment),,2025-10-11-gouv-conseil-ministres-cnac-ance
@@ -919,6 +923,7 @@ TGO,Agence Nationale de la Cybersécurité (ANCy),ANCy,response,,,,2026-12-14-tg
 TGO,mFIN-CERT.tg,mFIN-CERT.tg,other,,ANCy with Cyber Defense Africa,,2026-12-14-tgo-ancy-mfin-cert-microfinance
 TGO,National Cybersecurity Agency (ANCy),ANCy,response,,,,2026-12-15-tgo-mfin-cert-cybersecurity-center-microfinance
 TGO,mFIN-CERT.tg,mFIN-CERT.tg,other,,ANCy and Cyber Defense Africa,,2026-12-15-tgo-mfin-cert-cybersecurity-center-microfinance
+TGO,CERT.tg,Centre national de réponse aux incidents de cybersécurité (CERT.tg),response,,,,2026-12-24-tgo-cert-tg-faux-sms-infraction-routiere
 TUN,ANSI,ANSI,response,,,,2026-08-07-tunisia-cyberattacks-ransomware-surge-economiste-maghrebin
 TUN,ANCS,ANCS,response,,,,2026-09-29-tun-challenges-cybersecurite-deux-circulaires
 TUN,ANCS,ANCS,response,,,,2026-09-22-tun-cybersecurite-circulaire-entreprises-publiques
@@ -937,6 +942,7 @@ TUN,ANCS,Agence nationale de la cybersécurité,response,,,,2026-10-24-tun-tunis
 TUN,ANCS,Agence nationale de la cybersecurite,response,,,,2026-11-16-tun-kapitalis-ben-moussa-plateformes-publiques-resilience-numerique
 TUN,Agence nationale de la cyber-sécurité (ANCS) / tunCERT,Tunisia,response,,state,,2026-11-19-tun-billet-une-alerte-de-cybers-curit-d-clench-e-la-presse-de-tunisie
 TUN,tunCERT,Centre tunisien de reponse aux urgences informatiques (tunCERT),response,,ANCS,,2026-12-22-tun-cybersecurite-budget-gestion-risques
+TUN,tunCERT,Agence nationale de la cybersécurité (ANCS),response,,ANCS,,2026-12-23-tun-cyberattaques-chiffres-ancs-s1-2026
 TZA,TZ-CERT,Tanzania Computer Emergency Response Team (TZ-CERT),response,,,,2025-04-10-experts-back-tanzania-cyber-security-push
 TZA,National Cybersecurity Strategy (2023-2028),National Cybersecurity Strategy,response,,,,2025-04-10-experts-back-tanzania-cyber-security-push
 TZA,TZ-CERT,Tanzania Computer Emergency Response Team (TZ-CERT),response,,TCRA,,2026-05-13-tz-minister-statement-wtisd-2026
@@ -972,6 +978,7 @@ ZAF,Cybersecurity Response Committee,JCPS Cybersecurity Response Committee,other
 ZAF,Cybersecurity Hub,Cybersecurity Hub,response,,,a CSIRT pooling public and private threat information,2021-04-01-zaf-dcdt-draft-national-policy-on-data-and-cloud
 ZAF,Navis terminal operating system,Navis,other,Navis,Transnet Port Terminals,,2026-12-07-zaf-transnet-begins-restoring-port-operations
 ZAF,Transnet cybersecurity capabilities,South Africa,other,,Transnet,,2026-12-10-zaf-transnet-port-terminals-fully-resumes-operations-after-cyber-threat
+ZAF,National Cybersecurity Policy Framework,South Africa,response,,Government of South Africa,,2026-12-24-zaf-sanews-government-cybersecurity-preparedness
 ZMB,Zambia Cyber Security Agency,Zambia Cyber Security Agency (ZCSA),response,,,,2026-08-22-zambiamonitor-zcsa-hate-speech-cyberbullying-warning
 ZMB,Zambia Cyber Security Agency,Zambia Cyber Security Agency (ZCSA),response,,,,2026-08-20-lusakatimes-zcsa-new-offices-cyber-incident-response
 ZMB,Zambia Cyber Security Agency,Zambia Cyber Security Agency (ZCSA),response,,,,2026-07-30-zambia-ai-driven-human-trafficking-cyber-agency

@@ -126,10 +126,10 @@ Two Mauritanian government bodies have had AI in service since 2025, an assistan
 
 ### Morocco: 4 Operating
 
-Morocco's digital ministry and tax directorate both have AI assistants in service as of 2025-26; no source found reports rules for government AI use.
+Morocco's tax directorate chatbot and police facial recognition were in service in 2025-26; no source found reports rules for government AI use.
 
-- LesEco says Idarati AI, an agentic assistant on the sovereign marketplace, guides users through administrative procedures and is among the first operational components ([source, 2026-09](https://leseco.ma/maroc/maroc-ia-2030-le-royaume-passe-de-lambition-a-laction.html)).
 - Le360, citing expert Marouane Harmach, reports that the Direction generale des impots uses a chatbot to assist taxpayers ([source, 2025-09-17](https://fr.le360.ma/economie/lia-encore-embryonnaire-dans-les-services-publics-selon-lexpert-marouane-harmach_G3KDUQCTCNCY5B6TUYNLU2LPVE/)).
+- The DGSN annual report, as reported by Assabah, says facial recognition technology used with the 'Aman' and 'Madar' smart police patrols identified 17 people in 2026 ([source, 2026](https://assabah.ma/972810.html)).
 
 ### Nigeria: 4 Operating
 

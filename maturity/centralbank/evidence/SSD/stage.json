@@ -9,9 +9,9 @@
       "regional": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "SSD-004;SSD-005;SSD-002",
+      "stage_sources": "SSD-007;SSD-004;SSD-005;SSD-002",
       "gaps": "No source found since October 2023 says the country takes part in PAPSS.",
-      "note": "On 24 November 2026 the Bank of South Sudan launched an interbank system whose automated clearing house carries low-value payments, a retail clearing system that answers question 3: stage 4. No PAPSS participation has been found, so not 5.",
+      "note": "In October 2025 the Bank of South Sudan launched an interbank system whose automated clearing house carries low-value payments, a retail clearing system that answers question 3: stage 4. No PAPSS participation has been found, so not 5.",
       "as_at": "2026-11-29"
     }
   ]

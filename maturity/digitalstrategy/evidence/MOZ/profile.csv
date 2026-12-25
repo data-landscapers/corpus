@@ -2,7 +2,7 @@ iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
 MOZ,national,governance,qualifier,body:mandated;finance:donor,2026-12,MOZ-103;MOZ-104,MOZ-005=finance:donor;MOZ-027=body:mandated;MOZ-026=body:mandated;MOZ-010=body:mandated;MOZ-030=body:mandated;MOZ-024=body:none,
 MOZ,national,standing,coverage,adopted,2026-12-15,MOZ-003;MOZ-021;MOZ-095;MOZ-097;MOZ-101;MOZ-106,MOZ-093=validated;MOZ-091=drafting;MOZ-090=drafting;MOZ-006=drafting;MOZ-001=drafting;MOZ-081=drafting;MOZ-007=drafting;MOZ-084=drafting;MOZ-085=drafting;MOZ-087=validated;MOZ-089=drafting;MOZ-008=drafting;MOZ-082=drafting;MOZ-080=drafting;MOZ-009=drafting;MOZ-083=drafting;MOZ-028=drafting;MOZ-011=drafting;MOZ-014=drafting;MOZ-086=drafting;MOZ-016=drafting;MOZ-017=drafting;MOZ-029=none;MOZ-013=announced;MOZ-018=announced;MOZ-019=drafting;MOZ-032=announced;MOZ-092=announced,
 MOZ,national,text,coverage,public,2019-10-16,MOZ-022,MOZ-105=unpublished,
-MOZ,national,period,coverage,to:2036,2026-12,MOZ-088;MOZ-094;MOZ-096;MOZ-098;MOZ-102;MOZ-107;MOZ-109,MOZ-004=to:2028;MOZ-031=to:2023;MOZ-023=to:2028,
+MOZ,national,period,coverage,to:2036,2026-12,MOZ-088;MOZ-094;MOZ-096;MOZ-098;MOZ-102;MOZ-109,MOZ-004=to:2028;MOZ-031=to:2023;MOZ-023=to:2028,
 MOZ,national,plan,coverage,actions,2026-12-15,MOZ-025;MOZ-099,MOZ-002=none,
 MOZ,national,reporting,coverage,,,,,nothing found
 MOZ,national,last12,qualifier,advancing,2026-12-15,MOZ-012;MOZ-100;MOZ-108,MOZ-015=regressing;MOZ-020=regressing,
