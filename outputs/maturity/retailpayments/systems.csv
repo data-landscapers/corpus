@@ -284,6 +284,7 @@ CMR,Toupesu,Cameroon,other,tontine savings-group app connected to existing payme
 CMR,Orange Money,Cameroon,retail,,Orange,,2026-12-23-smobilpay-performance-degradation-of-orange-cashin-depot-services-h80qzs
 CMR,Orange Cameroon remittance gateway,Cameroon,retail,,,,2026-12-22-pawapay-performance-degradation-affecting-cameroon-orange-remit-xs3z8c
 CMR,Orange money,CMR,retail,mobile money,Orange,,2026-12-22-smobilpay-perfomance-degradataion-of-orange-money-services-33l74b
+CMR,MTN mobile money,Cameroon,retail,,MTN,,2026-12-24-pawapay-performance-degradation-affecting-mtn-openapi-services-x9fh9q
 COD,FlashApp,DRC,retail,,Flash,,2026-07-14-mastercard-flash-digital-financial-inclusion-drc-techafricanews
 COD,MainMoney,COD,retail,Keyo palm biometrics,AI.Tech,,2026-05-11-mainmoney-palm-biometrics-financial-inclusion-drc-biometricupdate
 COD,MainMoney,DR Congo,retail,palm-vein payment terminal,MainMoney,,2026-04-30-mainmoney-palm-vein-lancement-actualite
@@ -330,6 +331,7 @@ COD,Mobile Money,RDC,retail,,,,2026-06-25-cod-bukavu-mobile-networks-return-kivu
 COD,Airtel Money,RDC,retail,,Airtel,,2026-06-23-la-prunelle-rdc-sud-kivu-les-perturbations-des-reseaux-de-telecommunication
 COD,services de paiement mobile,RDC,retail,,,,2026-02-17-radio-okapi-reprise-des-services-de-telephonie-mobile-apres-un-mois-de
 COD,M-Pesa,RDC,retail,,Vodacom Congo,,2026-01-27-kivu-morning-post-goma-vodacom-signale-une-intrusion-et-une-perte-de-controle
+COD,M-Pesa,RDC,retail,,Vodacom RDC,,2026-12-23-lepoint-cd-m-pesa-argent-debite-services-absents
 COG,Yano,Congo,retail,payment aggregation gateway,"Yano (Regis Dilou, Elwin Gomo)",,2026-09-29-cog-aci-yano-fintech-mobile-payments
 COG,Airtel Money,COG,retail,,Airtel Congo,,2026-04-23-airtel-money-education-digitalisation-techreviewafrica
 COG,Mobile Money Congo (MMC),Congo,retail,,MTN with Ecobank,,2025-02-24-inclusion-financiere-mobile-money-tribune-okamba-ldb
@@ -665,6 +667,9 @@ GHA,Ladder,Ghana,other,personal finance app,private fintech,,2026-12-22-wearetec
 GHA,AT mobile money,Ghana,retail,AT,AT,,2026-12-23-flutterwave-ghs-service-restored-processing-delays-on-mobile-money-c1s82x
 GHA,mobile money,Ghana,retail,,,,2026-12-22-gha-ai-fraud-shared-phones-opinion
 GHA,MTN MoMo,Ghana,retail,,MTN,,2026-12-21-xwa-coomson-bawumia-papss-eco-opinion
+GHA,AT mobile money,Ghana,retail,,AT,,2026-12-24-flutterwave-ghs-service-restored-processing-delays-on-mobile-money-fmjdg3
+GHA,MoMo,Ghana,retail,,MobileMoney Fintech Ltd,,2026-12-24-gha-mobilemoney-fintech-agents-expand-services
+GHA,MTN mobile money,Ghana,retail,,MTN,,2026-12-24-pawapay-performance-degradation-affecting-mtn-openapi-services-x9fh9q
 GIN,NimbaPay,Guinea,retail,Mojaloop,BCRG,,2026-07-28-guinea-ecofin-nimbapay-national-instant-payment-system
 GIN,NimbaPay,Guinea,retail,Mojaloop,"BCRG, implemented by Guineenne de Monetique","banks, e-money institutions, microfinance institutions",2026-07-24-guinee-nimbapay-inclusion-financiere-infrastructure-numerique
 GIN,NimbaPay,Guinea,retail,Mojaloop,"BCRG, implemented by Guineenne de Monetique","banks, e-money institutions, microfinance institutions",2026-07-23-guinea-nimbapay-instant-payment-system-launch
@@ -985,6 +990,7 @@ MLI,PI-SPI,Mali,retail,,BCEAO,,2026-12-21-xwa-pi-spi-52-api-business
 MLI,PI-SPI,Mali,retail,,BCEAO,,2026-12-15-xwa-bceao-liste-api-business-pi-spi-homologuees-15-dec-2026
 MLI,PI-SPI,Mali,retail,,BCEAO,,2026-11-09-xwa-bceao-liste-api-business-pi-spi-homologuees-nov2026
 MLI,Orange Money,Mali,retail,,,,2026-12-23-mli-ndc-energies-orange-money-sarali
+MLI,SARALI,Mali,retail,Orange Money,Orange Finances Mobiles Mali,,2026-12-24-mli-orange-money-ndc-energies-paiement-digital
 MOZ,Metix,Mozambique,retail,,SIMO,,2026-07-30-mozambique-metix-instant-payments-11000-daily-transfers
 MOZ,SIMOrede,Mozambique,retail,,SIMO,,2026-07-30-mozambique-metix-instant-payments-11000-daily-transfers
 MOZ,M-Pesa,Mozambique,retail,,,,2026-07-30-mozambique-metix-instant-payments-11000-daily-transfers
@@ -1250,6 +1256,7 @@ RWA,MTN MoMo,Rwanda,retail,MTN MoMo,MTN,,2026-12-21-safaricom-expands-m-pesa-cro
 RWA,MTN payment network,Rwanda,retail,,MTN,,2026-12-19-xea-safaricom-airtel-merchant-payments-six-markets
 RWA,Pesapal,Rwanda,retail,,Pesapal Limited,,2026-12-22-kcb-group-completes-minority-stake-acquisition-in-pesapal
 RWA,MTN Mobile Money,RWA,retail,MTN Mobile Money,MTN,,2026-12-21-ken-mpesa-cross-border-merchant-payments-eac
+RWA,Equity Mobile Money Africa (EMMA),Rwanda,retail,,Equity Group Holdings,,2026-12-24-tza-teknolojia-imani-vilivyochochea-ukuaji-wa-benki
 SDN,Baladna Bibasata,Sudan,other,USSD via MTN Sudan,Albalad Bank,,2026-10-06-sdn-alwijha24-albalad-bank-mtn-ussd-baladna-bibasata
 SDN,Bankak,Sudan,retail,banking app,,,2026-09-15-sdn-sudantimes-dagalo-unified-cash-digital-prices-darfur
 SDN,Future Bank application,Sudan,retail,banking app,Future Bank,,2026-09-15-sdn-sudantimes-dagalo-unified-cash-digital-prices-darfur
@@ -1396,6 +1403,7 @@ SOM,Premier Wallet,Somalia,retail,,,,2026-09-02-puntland-post-evc-outage-disrupt
 SOM,EVC Plus,Somalia,retail,,Hormuud Telecom,,2026-01-20-the-kenya-times-kenyan-forces-shut-down-mobile-money-and-phone-service-for-3
 SOM,private mobile wallets,Somalia,retail,,private operators,,2026-12-20-som-central-bank-without-a-currency
 SOM,mobile money services,Somalia,retail,,Hormuud Telecom,,2026-01-20-arlaadi-media-somalia-telecom-firm-hormuud-accuses-kenyan-forces-of-destro
+SOM,EVC Plus,Somalia,retail,Mobile money,Hormuud Telecom,,2025-04-14-som-hormuuds-caaqil-ai-breaks-barriers-smart-knowledge-without-smartphones
 SSD,Sarafa,South Sudan,other,iOS app,Sarafa,,2026-03-30-sarafa-is-now-live-on-the-app-store
 SSD,National Payment System,South Sudan,other,,Bank of South Sudan,,2026-08-26-uk-south-sudan-fintech-cooperation-itweb
 SSD,MTN MoMo,South Sudan,retail,mobile money,MTN,,2026-08-24-mtn-momo-south-sudan-digital-finance-skills
@@ -1716,6 +1724,7 @@ ZMB,Zamtel mobile money services,Zambia,retail,,Zamtel,,2026-12-20-pawapay-perfo
 ZMB,NFS payout gateway,Zambia,other,,,,2026-12-20-pawapay-performance-degradation-affecting-zambia-nfs-services-bjwdyh
 ZMB,Zambia MTN services,Zambia,retail,,MTN Zambia,,2026-12-19-pawapay-performance-degradation-affecting-zambia-mtn-services-5076sk
 ZMB,Pesapal,Zambia,retail,,Pesapal Limited,,2026-12-22-kcb-group-completes-minority-stake-acquisition-in-pesapal
+ZMB,MTN mobile money,Zambia,retail,,MTN,,2026-12-24-pawapay-performance-degradation-affecting-mtn-openapi-services-x9fh9q
 ZWE,UPI-based real-time payments system,Zimbabwe,other,NPCI International UPI technology,Reserve Bank of Zimbabwe,,2026-10-06-zimbabwe-eyes-indias-upi-tech-for-national-payments-network
 ZWE,mobile money,Zimbabwe,retail,,,,2026-07-24-zimbabwe-digital-payments-surge-but-adoption-lags-topline-survey
 ZWE,Zimswitch,Zimbabwe,other,,,,2026-07-24-zimbabwe-digital-payments-surge-but-adoption-lags-topline-survey
