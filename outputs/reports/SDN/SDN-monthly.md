@@ -3,9 +3,9 @@ title: Sudan — News, Nov – Dec 2026
 compiled: 2026-12-25
 period: 2026-11-01 to 2026-12-25
 place: SDN
-ledger_rows: 66
+ledger_rows: 68
 not_held: 5
-record: ba75a37bf511
+record: f41db4c15e85
 ---
 
 # News, Nov – Dec 2026
@@ -171,6 +171,20 @@ The Association for Progressive Communications published a special edition of Gl
 **[«من الأزمة إلى الحل» بروح الفريق الواحد.. والحياة سنتها الاختلاف: من يملك مفاتيح بياناتنا المصرفية؟](https://www.altaghyeer.info/ar/2026/12/20/%d9%85%d9%86-%d8%a7%d9%84%d8%a3%d8%b2%d9%85%d8%a9-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%ad%d9%84-%d8%a8%d8%b1%d9%88%d8%ad-%d8%a7%d9%84%d9%81%d8%b1%d9%8a%d9%82-%d8%a7%d9%84%d9%88%d8%a7%d8%ad/)** — صحيفة التغيير, 20 December 2026
 
 A Sudanese analyst asked who controls payment data under the national instant payment system contract, signed on 19 November 2026. The author called for publication of the contract and of who operates the system.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bank customer data-update directive</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[بنك السودان المركزي يمدد فترة تحديث بيانات عملاء المصارف حتى 31 يناير 2027](https://www.suna.sd/posts/bnk-alsodan-almrkzy-ymdd-ftr-thdyth-byanat-aamlaaa-almsarf-ht-31-ynayr-2027)** — Sudan News Agency (SUNA), 25 December 2026
+
+Deadline moves from end-2026 to 31 January 2027; banks still to verify completeness.
 
 </div>
 
@@ -1127,6 +1141,20 @@ The governor of Sudan's Kassala state laid foundation stones on 17 December 2026
 **[بنية تحتية لتعزيز تطوير قدرات الذكاء الاصطناعي السودانية](https://www.suna.sd/posts/bny-thty-ltaazyz-lttoyr-kdrat-althkaaa-alastnaaay-alsodany)** — Sudan News Agency (SUNA), 19 November 2026
 
 Sudan's Data and Artificial Intelligence Authority is building a shared AI laboratory for students and researchers, SUNA reported on 19 November 2026. It will run offline on infrastructure hosted in Sudan and serve about 100 users at once. Operation is expected in about three months.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Dialectal AI Sudanese Arabic voice assistant</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Dialectal AI Now Open to Public for Sudanese Arabic Conversations](https://www.linkedin.com/posts/amdmakki_dialectal-conversational-ai-starting-with-activity-7538663581693939712-Aw0J)** — Ahmed Makki (LinkedIn), 15 December 2026
+
+Dialectal opens first public MVP of real-time voice AI in Sudanese Arabic.
 
 </div>
 
