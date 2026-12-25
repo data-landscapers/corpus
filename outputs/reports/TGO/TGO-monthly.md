@@ -3,9 +3,9 @@ title: Togo — News, Nov – Dec 2026
 compiled: 2026-12-25
 period: 2026-11-01 to 2026-12-25
 place: TGO
-ledger_rows: 70
+ledger_rows: 76
 not_held: 12
-record: c9a1c2f0bde7
+record: fb183a83afbb
 ---
 
 # News, Nov – Dec 2026
@@ -47,6 +47,20 @@ record: c9a1c2f0bde7
 </nav>
 
 ### Strategies, plans and policies
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital and AI Compact 2026-2031</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[À Lomé, le réseau Afric’innov repense l’accompagnement des entrepreneurs à l’ère de l’IA](https://www.togofirst.com/fr/formation/0711-20576-a-lome-le-reseau-afric-innov-repense-l-accompagnement-des-entrepreneurs-a-l-ere-de-l-ia)** — Togo First, 7 November 2026
+
+Togo expects a national supercomputer in H1 2027 and a compute window for about 30 firms from 2028.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -313,8 +327,26 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 ## Finance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
+<a href="#domestic-budget-appropriations-and-expenditure">Domestic budget appropriations and expenditure</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#new-investments">New investments</a>
 </nav>
+
+### Domestic budget appropriations and expenditure
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Concessional loans for digital technology adoption in the revised 2026 budget</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo Passes CFAF 2,684 Billion Budget for 2027, 2.2% Below 2026 Level](https://www.togofirst.com/en/public-finance/2312-21044-togo-passes-cfaf-2-684-billion-budget-for-2027-2-2-below-2026-level)** — Togo First, 23 December 2026
+
+CFAF 2,684.1bn budget for 2027 passed; revised 2026 adds concessional loans for farm and digital technology.
+
+</div>
+
+</div>
 
 ### New investments
 
@@ -529,6 +561,20 @@ Togo's cybersecurity agency and Cyber Defense Africa launched mFIN-CERT.tg in Lo
 **[Africa Cyber Hub recrute son futur Directeur Général](http://www.numerique.gouv.tg/actualites/african-cyber-hub-recrute-son-futur-directeur-general)** — République Togolaise (numerique.gouv.tg), 24 December 2026
 
 The Africa Cyber Hub in Lomé is recruiting a director general, according to a December 2026 notice. The pan-African centre has divisions for operations, training and certification, and research.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Claimed ransomware breach of the West African Development Bank (BOAD), Lome</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le groupe de cybercriminels LockBit revendique une attaque contre la BOAD](https://techs.tg/2026/12/25/le-groupe-de-cybercriminels-lockbit-revendique-une-attaque-contre-la-boad/)** — Techs.tg, 25 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+LockBit 5.0 listed BOAD on its leak site, claiming 257 GB; the intrusion is unconfirmed.
 
 </div>
 
@@ -770,6 +816,20 @@ Togo's Ministry of Finance issued a call for expressions of interest, reported o
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Customs database to prevent the diversion of chemicals</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Prévention et lutte contre les risques chimiques : L’ANIAC-Togo juge son bilan 2026 satisfaisant](https://togopresse.tg/prevention-et-lutte-contre-les-risques-chimiques-laniac-togo-juge-son-bilan-2026-satisfaisant/)** — Togo-Presse, 23 December 2026
+
+Chemical weapons authority reports 20 customs staff helped configure a database against chemical diversion.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -943,6 +1003,34 @@ UNDP says Togo has had a GPU server at the Lomé Data Centre since July 2026, ru
 **[IA : jusqu’à 262 millions de dollars de gain potentiel pour le Togo](https://www.republicoftogo.com/toutes-les-rubriques/eco-finance/ia-jusqu-a-262-millions-de-dollars-de-gain-potentiel-pour-le-togo)** — République Togolaise (republicoftogo.com), 5 November 2026
 
 The Ayre Think Tank published an AI readiness index at the Commonwealth summit in Antigua and Barbuda, reported on 5 November 2026. Togo scored 42.6 out of 100, against a readiness threshold of 53, and ranked 37th of 56 countries. The study puts the ten-year economic gain from AI at 83 to 262 million dollars, using IMF scenarios.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National supercomputer</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[À Lomé, le réseau Afric’innov repense l’accompagnement des entrepreneurs à l’ère de l’IA](https://www.togofirst.com/fr/formation/0711-20576-a-lome-le-reseau-afric-innov-repense-l-accompagnement-des-entrepreneurs-a-l-ere-de-l-ia)** — Togo First, 7 November 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Voix du Togo national-languages speech and translation platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo Launches National Effort to Build AI Data in Local Languages](https://cega.berkeley.edu/feature/togo-launches-national-effort-to-build-ai-data-in-local-languages/)** — CEGA, 15 December 2026
+
+Voix du Togo: Ewe and Kabiyè speech targets met, Moba at 12%; 50 hours per language sought.
 
 </div>
 
