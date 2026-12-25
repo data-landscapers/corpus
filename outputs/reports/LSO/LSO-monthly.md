@@ -3,9 +3,9 @@ title: Lesotho — News, Nov – Dec 2026
 compiled: 2026-12-25
 period: 2026-11-01 to 2026-12-25
 place: LSO
-ledger_rows: 25
+ledger_rows: 26
 not_held: 4
-record: 3d2923ad992a
+record: eba76b362930
 ---
 
 # News, Nov – Dec 2026
@@ -171,6 +171,20 @@ A Maseru Declaration on child online protection, dated 5 December 2026, lists ni
 **[Children call on Southern African leaders to make the digital world safer at regional children's rights gathering](https://www.unicef.org/esa/press-releases/children-call-southern-african-leaders-make-digital-world-safer-regional-childrens)** — UNICEF Eastern and Southern Africa, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
 UNICEF said children from seven Southern African countries presented recommendations in the Maseru Declaration at a regional gathering in Lesotho on 4 and 5 December 2026. They called for stronger safeguards against online harm, ways to report abuse without blame, and a say in policies and technologies that affect them. They also raised the possible misuse of AI.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">South African passport-stamp waiver on the Lesotho border (Immigration Directive 35 of 2026)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Major reprieve for cross-border travellers](https://lestimes.com/?p=92290)** — Lesotho Times, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+Directive 35 of 2026 swaps stamps for scanning for frequent Lesotho crossers; eMCS still logs every movement.
 
 </div>
 
@@ -345,6 +359,14 @@ A Harare company director has been charged with laundering US$1,366,700 from an 
 **[Performance degradation affecting Lesotho M-Pesa services](https://status.pawapay.io/incidents/sgg7ygkp2tpt)** — pawaPay (status page), 23 December 2026
 
 The payment gateway pawaPay reported an outage of M-Pesa services in Lesotho on 23 December 2026. It began at 04:47 UTC and was resolved at 07:40.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Lesotho M-Pesa services](https://status.pawapay.io/incidents/hy11g1h6hd5m)** — pawaPay (status page), 25 December 2026
+
+Lesotho M-Pesa outage on pawaPay on 25 December 2026, 04:49 to 06:45 UTC; resolved.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Ethiopia — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: ETH
-ledger_rows: 79
+ledger_rows: 81
 not_held: 5
-record: ceea65a2922f
+record: 04f15e12a074
 ---
 
 # News, Nov – Dec 2026
@@ -207,6 +207,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[Ethiopia suspends The Reporter indefinitely in escalating assault on independent media](https://cpj.org/2026/11/ethiopia-suspends-the-reporter-indefinitely-in-escalating-assault-on-independent-media/)** — Committee to Protect Journalists, 5 November 2026
 
 Ethiopia's Media Authority suspended the publisher of The Reporter indefinitely on 2 November 2026, covering its print editions and digital platforms. The regulator cited reports harming national interests but named no specific article, CPJ reported on 5 November. CPJ called for the suspension to be lifted.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Communications disruption in Tigray</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Safaricom Restores 250 Ethiopia Network Sites After Tigray Conflict Disruption](https://sableafrica.com/safaricom-restores-250-ethiopia-network-sites-after-tigray-conflict-disruption/)** — Sable, 6 November 2026
+
+About 250 sites forced offline for a week in late September amid Tigray fighting are restored.
 
 </div>
 
@@ -1091,6 +1105,20 @@ Summarised under [AI](#ai).
 **[Avec Addis AI, l’Ethiopien Biniyam Daniel transcrit et vocalise sept langues africaines](https://www.wearetech.africa/fr/fils/tech-stars/avec-addis-ai-l-ethiopien-biniyam-daniel-transcrit-et-vocalise-sept-langues-africaines)** — wearetech.africa, 24 November 2026
 
 Ethiopia's Addis AI, founded in 2023, builds speech and text models for seven African languages. They include Amharic, Afaan Oromo, Tigrinya, Swahili, Hausa, Sidama and Wolaytta. Its tools transcribe speech, voice text with 56 synthetic voices and generate Amharic and Afaan Oromo text.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Dataset.ET open speech data and Hohe models</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Impact and results · Dataset.ET](https://dataset.et/impact)** — Dataset.ET, 1 December 2026
+
+Self-reported: 16.1% Amharic word error, six models in production, 17,186 downloads.
 
 </div>
 

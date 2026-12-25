@@ -3,9 +3,9 @@ title: Comoros — News, Nov – Dec 2026
 compiled: 2026-12-25
 period: 2026-11-01 to 2026-12-25
 place: COM
-ledger_rows: 22
+ledger_rows: 25
 not_held: 21
-record: b69095790578
+record: d1fd1b5ac4c7
 ---
 
 # News, Nov – Dec 2026
@@ -35,6 +35,8 @@ record: b69095790578
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
 <a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#regional-collaboration">Regional collaboration</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#standards">Standards</a>
 </nav>
 
@@ -49,6 +51,22 @@ record: b69095790578
 **[Transformation numérique I L’Anaden et le Pnud lancent l’évaluation de l’état de préparation des Comores](https://alwatwan.net/societe/transformation-num%C3%A9rique-i-l%E2%80%99anaden-et-le-pnud-lancent-l%E2%80%99%C3%A9valuation-de-l%E2%80%99%C3%A9tat-de-pr%C3%A9paration-des-comores.html)** — Al-Watwan, 23 November 2026
 
 Comoros' national digital development agency, Anaden, and UNDP launched a Digital Readiness Assessment in Moroni on 19 November 2026. The assessment covers five pillars: population, connectivity, government, regulatory framework and the economy. Its stated purpose is to identify gaps and priorities so that the government, development partners and the private sector can direct digital investment.
+
+</div>
+
+</div>
+
+### Regional collaboration
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regulators' memorandum with Senegal (ANRTIC and ARTP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Comoros’ ANRTIC and Senegal’s ARTP sign MoU to deepen digital and telecommunications cooperation](https://techreviewafrica.com/news/9015/comoros-anrtic-and-senegals-artp-sign-mou-to-deepen-digital-and-telecommunications)** — Tech Review Africa, 25 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+Regulators agree in Dakar, 24 Dec 2026, to exchange telecom and digital expertise.
 
 </div>
 
@@ -234,7 +252,7 @@ On 9 November 2026 the Comorian health and social protection minister met a Worl
 
 **[Registre social unique : Les autorités locales de Ngazidja sensibilisées](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/registre-social-unique-les-autorit%C3%A9s-locales-de-ngazidja-sensibilis%C3%A9es-.html)** — La Gazette des Comores, 24 December 2026
 
-Comoros has opened a digital enrolment phase for its single social registry, aiming for 100,000 households. More than 80,000 are already registered. Local authorities on Ngazidja were consulted on 23 December 2026.
+Comoros has opened a digital enrolment phase for its single social registry, aiming for 100,000 households. More than 80,000 are already registered. Local authorities on Ngazidja were briefed on it on 23 December 2026.
 
 </div>
 
@@ -347,8 +365,26 @@ Summarised under [Data Storage](#data-storage).
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
+<a href="#ai">AI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
+
+### AI
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Rifai Comorian language models</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nous avons le plaisir de vous annoncer la publication de nos premiers modèles pour le comorien.](https://fr.linkedin.com/posts/rif-ai_ia-nlp-comores-activity-7538213139532648448-ODZY)** — Rifai, 14 December 2026
+
+Rifai opens translation, speech recognition and speech synthesis for Comorian for testing, with an API.
+
+</div>
+
+</div>
 
 ### Innovation ecosystem
 
@@ -375,6 +411,20 @@ UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerato
 **[Solutions numériques I Massiwakom, «le pari de services numériques à la comorienne»](https://alwatwan.net/societe/solutions-numériques-i-massiwakom,-«le-pari-de-services-numériques-à-la-comorienne».html)** — Al-Watwan, 15 December 2026
 
 Comorian entrepreneur Tourki Mohamed Ali is building digital services through Massiwakom, including home delivery, medical appointment booking and online tourism services. He estimates that more than 1,000 people use the platform. Adapting to local conditions remains a challenge, he said.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Hachiri remote-assistance centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Téléassistance I Hachiri, un centre d’assistance à distance au service des personnes vulnérables](https://alwatwan.net/societe/t%C3%A9l%C3%A9assistance-i-hachiri%2C-un-centre-d%E2%80%99assistance-%C3%A0-distance-au-service-des-personnes-vuln%C3%A9rables.html)** — Al-Watwan, 24 December 2026
+
+Comorian start-up plans camera units, alert bracelets and location tracking for elderly and ill people.
 
 </div>
 
