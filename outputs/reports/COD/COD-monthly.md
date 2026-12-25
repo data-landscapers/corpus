@@ -3,9 +3,9 @@ title: DR Congo — News, Nov – Dec 2026
 compiled: 2026-12-25
 period: 2026-11-01 to 2026-12-25
 place: COD
-ledger_rows: 75
-not_held: 5
-record: 3b2d7cf5fb19
+ledger_rows: 79
+not_held: 4
+record: de16c7342f9e
 ---
 
 # News, Nov – Dec 2026
@@ -212,6 +212,20 @@ The Agence Congolaise de Presse reported on 17 December 2026 that a member of th
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Revision of the telecommunications law (Law 20-017 of 2020)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC-ARPTIC : face aux divergences entre la Présidence et la Primature, les mouvements citoyens sollicitent l'arbitrage de Félix Tshisekedi](https://actualite.cd/2026/12/25/rdc-arptic-face-aux-divergences-entre-la-presidence-et-la-primature-les-mouvements)** — ACTUALITE.CD, 25 December 2026
+
+Citizen collective wants presidential arbitration and revision of the 2020 telecoms law after R.Const.2769.
+
+</div>
+
+</div>
+
 ### Data protection
 
 <div class="monthly-story" markdown="1">
@@ -407,6 +421,28 @@ Deutsche Welle reported on 15 December 2026 that residents of Fizi territory in 
 **[Sud-Kivu: le territoire de Fizi privé de téléphone et d'internet depuis plus de cinq mois](https://kivumedia.com/sud-kivu-le-territoire-de-fizi-prive-de-telephone-et-d-internet-depuis-plus-de-cinq-mois/)** — KivuMedia, 16 December 2026
 
 Fizi territory in South Kivu has been without phone and internet for more than five months, according to KivuMedia on 16 December 2026. Reporters Without Borders dates the cut to 3 July 2026 and attributes it to the Congolese army. The local administrator ties restoration to security.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : Aimé Boji demande à la Première Ministre d'instruire ses ministres concernés de rétablir les réseaux à Baraka et Fizi](https://rtr-beni.net/rdc-aime-boji-demande-a-la-premiere-ministre-dinstruire-ses-ministres-concernes-de-retablir-les-reseaux-a-baraka-et-fizi/)** — RTR 93.5 MHz, 25 December 2026
+
+Speaker asks Prime Minister to have ministers end six-month network cut and report back.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Vodacom outage at Mubi and other sites, Walikale territory</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nord-Kivu : Une semaine sans réseau Vodacom, une population coupée du monde](https://www.lifeinfos.net/nord-kivu-une-semaine-sans-reseau-vodacom-une-population-coupee-du-monde-dans-un-pays-aussi-riche/)** — Life Infos Media, 15 December 2026
+
+Civil society says Mubi trading centre has had no Vodacom for a week; mobile money blocked, no cause given.
 
 </div>
 
@@ -773,6 +809,20 @@ The governor of the Banque centrale du Congo, André Wameso, said on 25 November
 **[Exclusive: Africell plans financial services push across Africa](https://www.semafor.com/article/11/30/2026/africell-plans-financial-services-push-across-africa)** — Semafor, 30 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
 
 Africell's chief executive told Semafor on 30 November 2026 that the company plans a financial services business called Wazzam. It would be a digital wallet in The Gambia, Sierra Leone, Angola and DR Congo by end-2027. Lending and credit scoring are planned later.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">M-Pesa debits without service delivered (Vodacom Congo)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[M-Pesa : l’argent débité, les services absents, les abonnés de Vodacom réclament des comptes](https://lepoint.cd/m-pesa-largent-debite-les-services-absents-les-abonnes-de-vodacom-reclament-des-comptes/)** — LePoint.cd, 23 December 2026
+
+Subscribers report debits without bundles or transfers; rights group seeks inquiry and refunds.
 
 </div>
 
@@ -1153,6 +1203,20 @@ Kinshasa's provincial government is introducing electronic payment of city taxes
 </nav>
 
 ### AI
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SautiLM offline mobile language models (Bbadha and Congolese Swahili)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SautiLM-Forge](https://github.com/sautilm/SautiLM-Forge)** — SautiLM Research, 1 November 2026
+
+Bunia team's pipeline for offline mobile models under 150 MB in Bbadha and Congolese Swahili; Apache-2.0 code.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
