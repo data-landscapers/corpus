@@ -1,11 +1,11 @@
 ---
 title: Kenya — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: KEN
-ledger_rows: 221
+ledger_rows: 225
 not_held: 5
-record: 5dbd0a64c4f3
+record: 78ee05f74256
 ---
 
 # News, Nov – Dec 2026
@@ -304,6 +304,20 @@ Kenya's Employment and Labour Relations Court held that employers must prove a w
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Draft crypto-asset tax reporting regulations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Death by a thousand rules](https://techcabal.com/2026/12/24/2026-regulators-african-tech-fine-print/)** — TechCabal, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+Stablecoin capital floors, NRS crypto portal deadline and digital VAT in 32 countries; no enacted AI law yet.
+
+</div>
+
+</div>
+
 ### Data protection
 
 <div class="monthly-story" markdown="1">
@@ -397,6 +411,14 @@ Outgoing Kenyan Data Commissioner Immaculate Kassait says the Data Protection Ac
 **[High Court questions ODPC's authority to award compensation for data privacy violations](https://techtrendske.co.ke/2026/11/15/odpc-compensation-powers/)** — TechTrendsKE, 15 November 2026
 
 Kenya's High Court set aside a KSh1.25 million compensation award made by the Data Protection Commissioner. Justice Francis Andayi found that the Data Protection Act does not expressly empower the Commissioner to award damages. The complaint, about CCTV in a clinic examination room, was returned to the Office of the Data Protection Commissioner, and Regulation 14(3)(e) stands.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Judge cancels KES 1.25m award to woman who found CCTV facing ultrasound table](https://tech-ish.com/2026/12/25/new-data-commissioner-kenya-data-leak-complaint/)** — tech-ish, 25 December 2026
+
+Rehearing of clinic CCTV complaint due for directions on 21 January 2027; camera removal order stands.
 
 </div>
 
@@ -514,6 +536,14 @@ Kenya's government has asked the Court of Appeal to suspend a High Court ruling 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Court rejects govt bid to suspend ruling nullifying Sh325bn US health deal](https://www.capitalfm.africa/court-rejects-govt-bid-to-suspend-ruling-nullifying-sh325bn-us-health-deal/)** — Capital FM, 24 December 2026
+
+Appeal judges refuse interim orders; US health and data deals stay nullified until a March 2027 appeal hearing.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -539,6 +569,14 @@ Kenya's High Court nullified the health cooperation framework and the data shari
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[Ruto seeks court intervention to revive Sh208 billion US health deal](https://www.standardmedia.co.ke/health/health-science/article/2001564715/ruto-seeks-court-intervention-to-revive-sh208-billion-us-health-deal)** — The Standard, 22 December 2026
+
+Summarised under [Data protection](#data-protection).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Court rejects govt bid to suspend ruling nullifying Sh325bn US health deal](https://www.capitalfm.africa/court-rejects-govt-bid-to-suspend-ruling-nullifying-sh325bn-us-health-deal/)** — Capital FM, 24 December 2026
 
 Summarised under [Data protection](#data-protection).
 
@@ -2076,6 +2114,36 @@ Safaricom reported over 3.7 million customer opt-ins for M-PESA Shiriki Pay as a
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Central bank directive on payment service providers' customer and merchant verification</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Regulatory Directive to Payment Service Providers (PSPs) on Customer and Merchant Onboarding](https://centralbank.go.ke/wp-content/uploads/page/Regulatory-Directive-to-Payment-Service-Providers-on-Customer-and-Merchant-Onboarding.pdf)** — Central Bank of Kenya, 1 December 2026
+
+Four identity-assurance levels for payment firms; no onboarding on an AI decision alone.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[CBK Tightens Digital Payment and AI Verification Rules](https://kenyanwallstreet.com/cbk-ai-only-approvals-payments-onboarding-rules)** — The Kenyan Wall Street, 14 December 2026
+
+A December 2026 directive from the Central Bank of Kenya applies to payment service providers. It bars them from taking on customers or merchants on an AI decision alone. It also sets four levels of identity verification. Incidents must be reported within 24 hours.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[CBK says AI alone can't decide who gets an M-PESA account](https://tech-ish.com/2026/12/23/cbk-ai-mobile-money-account/)** — tech-ish, 23 December 2026
+
+Directive gives no start date; people must review serious automated alerts before action against till traders.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Diaspora remittance inflows</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2174,20 +2242,6 @@ A lawyer has asked Kenya's Competition Authority to freeze Kenya Power's plan to
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Central bank directive on payment service providers' customer and merchant verification</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[CBK Tightens Digital Payment and AI Verification Rules](https://kenyanwallstreet.com/cbk-ai-only-approvals-payments-onboarding-rules)** — The Kenyan Wall Street, 14 December 2026
-
-A December 2026 directive from the Central Bank of Kenya applies to payment service providers. It bars them from taking on customers or merchants on an AI decision alone. It also sets four levels of identity verification. Incidents must be reported within 24 hours.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Airtel Money cross-border wallet transfers through TerraPay's Xend network</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2267,6 +2321,20 @@ KCB M-PESA told customers on 18 December 2026 of a temporary service disruption.
 **[Performance degradation affecting Kenya M-Pesa services](https://status.pawapay.io/incidents/qr9q73bqh47d)** — pawaPay (status page), 21 December 2026
 
 pawaPay reported degraded M-Pesa services in Kenya from 13 December 2026, with USSD deposits still affected on 15 December. It posted the incident as resolved on 21 December.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Hunger Safety Net Programme payments through eCitizen</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government launches HSNP cash transfers through e-Citizen](https://www.kenyanews.go.ke/government-launches-hsnp-cash-transfers-through-e-citizen/)** — Kenya News Agency, 22 December 2026
+
+Sh722.52m to 133,800 households in eight arid counties; 77.1% have activated eWallets.
 
 </div>
 
@@ -3030,6 +3098,20 @@ Kenya's Technopolis Development Authority and Makueni County signed a memorandum
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nairobi electronic construction permitting system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[World Bank Flags Governance Flaws in Nairobi’s E-Permitting Building Approval System](https://nairobiwire.com/2026/12/world-bank-nairobi-e-permitting-governance-flaws.html)** — Nairobi Wire, 24 December 2026
+
+World Bank finds Nairobi's online building permits still beset by outages, delays and room for discretion.
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -3757,6 +3839,20 @@ Safaricom said Fuliza, its M-PESA overdraft service, earned KES 4.9 billion in t
 **[Early-Stage Capital Alone Will Not Build a Commercial Assistive Technology Market in Africa](https://techafricanews.com/2026/12/09/momentous-pilot-fund-assistive-technology-africa/)** — Tech Africa News, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 The Assistive Technologies for Disability Trust and the Judith Neilson Foundation have launched a US$500,000 pilot fund. It will invest in up to five early-stage African startups building digital solutions for disabled people, with technical assistance alongside the money.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ushuru Mashinani tax help partners</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ushuru Mashinani: KRA Takes Tax Help to the Neighbourhood Business](https://techweez.com/2026/12/24/kra-ushuru-mashinani-service-partners/)** — Techweez, 24 December 2026
+
+2,165 accredited help points against a 20,000 target by June 2028; data safeguards and fee limits unexplained.
 
 </div>
 
