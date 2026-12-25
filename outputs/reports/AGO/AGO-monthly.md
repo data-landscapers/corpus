@@ -3,9 +3,9 @@ title: Angola — News, Nov – Dec 2026
 compiled: 2026-12-25
 period: 2026-11-01 to 2026-12-25
 place: AGO
-ledger_rows: 53
+ledger_rows: 55
 not_held: 6
-record: f8a1fdcf2f9f
+record: 9a60100b099c
 ---
 
 # News, Nov – Dec 2026
@@ -231,6 +231,34 @@ Angola's draft 2027 budget cuts the broadband network allocation by 27 per cent.
 **[Conecta Angola: Governo projecta aumentar para 146 o número de sites activos até 2027](https://pti.ao/conecta-angola-governo-projecta-aumentar-para-146-o-numero-de-sites-activos-ate-2027/)** — Portal de T.I., 10 December 2026
 
 Angola plans to raise the number of active Conecta Angola satellite sites from 46 to 146 by 2027, according to a finance ministry report of October 2026. The sites would reach an estimated 795,760 people.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Africell Angola subscribers and market share</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Africell exceeds 10 mln subscribers in Angola after network expansion in 2026](https://www.telecompaper.com/news/africell-exceeds-10-mln-subscribers-in-angola-after-network-expansion-in-2026--1592689)** — Telecompaper, 23 December 2026
+
+More than 10 million subscribers and about 35% of Angola's mobile market, reported December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Africell network in Cabinda</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Africell exceeds 10 mln subscribers in Angola after network expansion in 2026](https://www.telecompaper.com/news/africell-exceeds-10-mln-subscribers-in-angola-after-network-expansion-in-2026--1592689)** — Telecompaper, 23 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 

@@ -3,9 +3,9 @@ title: Chad — News, Nov – Dec 2026
 compiled: 2026-12-25
 period: 2026-11-01 to 2026-12-25
 place: TCD
-ledger_rows: 44
+ledger_rows: 46
 not_held: 23
-record: 3d1729a3c7f7
+record: 31ca0d9d4cdc
 ---
 
 # News, Nov – Dec 2026
@@ -314,6 +314,14 @@ GeoCables measurements show internet connectivity in Chad falling by 75% for abo
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Chad: internet down for 70 min](https://geocables.com/cable-news/chad-connectivity-drop-20261224)** — GeoCables, 24 December 2026
+
+Share of answering networks fell 80% from 14:20 UTC on 24 December; cause not given.
+
+</div>
+
 </div>
 
 ### Technical Capacity
@@ -599,6 +607,34 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 **[Tchad : le guichet unique digital pour la création d’entreprise officiellement lancé - Portail de la Renaissance du Tchad](https://portail.td/tchad-le-guichet-unique-digital-pour-la-creation-dentreprise-officiellement-lance/)** — Portail de la Renaissance du Tchad, 18 December 2026
 
 Chad started setting up a digital one-stop shop for company creation on 17 December 2026. Registration will be wholly online and the steps fall from 19 to four. The investment agency ANIE presented it during the Tchad Connexion 2030 plan week.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-Conseil electronic Council of Ministers system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Les Tchadiens qui ont fait 2026 : Dr Ramatou Mahamat Houtouin, le pari de la transparence](https://lendjampost.com/les-tchadiens-qui-ont-fait-2026-dr-ramatou-mahamat-houtouin-le-pari-de-la-transparence/)** — Le N'Djam Post, 23 December 2026
+
+Year-end profile: the Official Journal portal, launched May 2026, publishes approved contracts with sums and deadlines.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Journal Officiel online platform and legal-texts electronic archive</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Les Tchadiens qui ont fait 2026 : Dr Ramatou Mahamat Houtouin, le pari de la transparence](https://lendjampost.com/les-tchadiens-qui-ont-fait-2026-dr-ramatou-mahamat-houtouin-le-pari-de-la-transparence/)** — Le N'Djam Post, 23 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 </div>
 
