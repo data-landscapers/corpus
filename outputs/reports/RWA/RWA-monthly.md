@@ -1,11 +1,11 @@
 ---
 title: Rwanda — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: RWA
-ledger_rows: 65
+ledger_rows: 69
 not_held: 7
-record: 15e28756ed78
+record: 088a2cb1c026
 ---
 
 # News, Nov – Dec 2026
@@ -145,6 +145,20 @@ Rwanda Biomedical Centre and Chad's National Institute of Public Health signed a
 **[COMMUNIQUÉ: Smart Africa Trust Alliance (SATA) Supervisory Committee — Ministerial Meeting](https://smartafrica.org/communique-smart-africa-trust-alliance-sata-supervisory-committee-ministerial-meeting/)** — Smart Africa, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Ministers of the Smart Africa Trust Alliance agreed four priorities for cross-border digital ID at a meeting in Accra. They include consolidating the Benin, Ghana and Rwanda pilot and preparing legal and data protection arrangements. Nineteen states have signed the alliance's declaration.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Memorandum between the Rwanda Stock Exchange and the regional exchange BRVM</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La BRVM et la Bourse du Rwanda s’allient pour développer la finance durable](https://www.aip.ci/cote-divoire-aip-la-brvm-et-la-bourse-du-rwanda-sallient-pour-developper-la-finance-durable/)** — Agence Ivoirienne de Presse, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+
+Abidjan MoU of 22 December covers trading platforms, market surveillance, data management and interoperability.
 
 </div>
 
@@ -413,6 +427,20 @@ A KfW-financed request for expressions of interest seeks a firm to upgrade and s
 **[Specific Procurement Notice – PKI Upgrade](https://www.risa.gov.rw/publications/tenders/tender-details/specific-procurement-notice-pki-upgrade)** — Rwanda Information Society Authority, 21 December 2026
 
 Rwanda's information society authority issued a World Bank-funded tender to upgrade the public key infrastructure for the national digital identity system. Proposals are due on 26 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sovereign AI compute</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Building Africa’s AI Infrastructure: Lessons from Lagos](https://www.undp.org/africa/blog/building-africas-ai-infrastructure-lessons-lagos)** — UNDP Regional Bureau for Africa, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Togo procurement chatbot and Rwanda legal apps; power, cooling and staff matter as much as GPU counts.
 
 </div>
 
@@ -819,6 +847,34 @@ The Rwanda Artificial Intelligence Agency invited quotations on 2 December 2026 
 **[Urubyiruko rwo mu Rwanda ku isonga muri Afurika mu gukoresha AI](https://igihe.com/ikoranabuhanga/article/urubyiruko-rwo-mu-rwanda-ku-isonga-muri-afurika-mu-gukoresha-ai)** — IGIHE, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 The African Youth Survey 2026 found that 57 per cent of young Rwandans use AI daily, the highest of 16 countries polled. Some 75 per cent of those asked in Rwanda think AI will make jobs harder to find.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI legal information application for Rwanda's laws</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Building Africa’s AI Infrastructure: Lessons from Lagos](https://www.undp.org/africa/blog/building-africas-ai-infrastructure-lessons-lagos)** — UNDP Regional Bureau for Africa, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Summarised under [Technical Capacity](#technical-capacity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Information society authority AI application for policies and procedures</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Building Africa’s AI Infrastructure: Lessons from Lagos](https://www.undp.org/africa/blog/building-africas-ai-infrastructure-lessons-lagos)** — UNDP Regional Bureau for Africa, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Summarised under [Technical Capacity](#technical-capacity).
 
 </div>
 

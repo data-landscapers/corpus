@@ -1,11 +1,11 @@
 ---
 title: Niger — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: NER
-ledger_rows: 27
+ledger_rows: 28
 not_held: 1
-record: 2635cf22625b
+record: f8ec4499d41f
 ---
 
 # News, Nov – Dec 2026
@@ -434,6 +434,14 @@ Niger's tourism and crafts minister launched a 72-hour digital skills course on 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Région de Niamey : Quelques 250 jeunes filles artisanes à l’école de l'usage du numérique](https://anp.ne/region-de-niamey-quelques-250-jeunes-filles-artisanes-a-lecole-de-lusage-du-numerique/)** — Agence Nigérienne de Presse, 23 December 2026
+
+Training for 250 young women artisans pairs an online sales platform, three months' support and UNDP computers.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -459,6 +467,20 @@ The third Niger Digital Day, organised by the Digital Niger association, closed 
 **[Niger : l’intelligence artificielle fait son entrée dans la formation professionnelle](https://www.journalduniger.com/niger-ia-digitalisation-formation-professionnelle-dhy-technologie/)** — Journal du Niger, 14 December 2026
 
 Niger's vocational training ministry signed a three-year, renewable agreement with DHY Technologie on 11 December 2026. It covers bringing digital tools and AI into courses, training instructors and adding internships.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CoNIA training for small firms on AI in digital marketing</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Marketing digital et Intelligence Artificielle : Le MCNTI accompagne les PME nigériennes dans leur transformation numérique](https://mcnti.gouv.ne/marketing-digital-et-intelligence-artificielle-le-mcnti-accompagne-les-pme-nigeriennes-dans-leur-transformation-numerique/)** — MCNTI (Niger), 22 December 2026
+
+AI-in-digital-marketing training for Niger's SMEs, run by CoNIA with FONAP support, opens in Niamey.
 
 </div>
 

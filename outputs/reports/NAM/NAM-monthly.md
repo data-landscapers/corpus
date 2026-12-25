@@ -1,11 +1,11 @@
 ---
 title: Namibia — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: NAM
-ledger_rows: 64
+ledger_rows: 65
 not_held: 8
-record: 539db26f301d
+record: cc5a1ad648d3
 ---
 
 # News, Nov – Dec 2026
@@ -531,6 +531,14 @@ An ICT consultant warned on 17 December 2026 that Namibian organisations may hav
 **[NAM-CSIRT investigates cyberattack on NamWater](https://www.nampa.org/text/23097253)** — Namibia Press Agency (NAMPA), 23 December 2026
 
 Namibia's cyber incident response team is investigating a cyberattack on the IT systems of the water utility NamWater. The attack was detected on 19 December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[NAM-CSIRT URGES FESTIVE SEASON CYBERSECURITY](https://nbcnews.na/node/120639)** — Namibian Broadcasting Corporation, 24 December 2026
+
+NAM-CSIRT ties NamWater attack to the RansomHouse group and urges festive-season vigilance.
 
 </div>
 
@@ -1085,6 +1093,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[SASSCAL Hosts AgriWatch Prototype Verification Workshop in Windhoek](https://www.linkedin.com/posts/southern-african-science-service-centre-for-climate-change-and-adaptive-land-management-sasscal_sasscal-agriwatch-climateservices-activity-7531335654312595456-Ak-G)** — SASSCAL, 25 November 2026
 
 SASSCAL held a workshop in Windhoek on 25 November 2026 for about 60 participants to test its AgriWatch prototype. The online service uses satellite data on rainfall, vegetation and temperature to monitor crops and rangeland, down to individual farms.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Meteorological service severe weather warnings</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Strong winds expected in southern Namibia](https://www.namibian.com.na/strong-winds-expected-in-southern-namibia/)** — The Namibian, 23 December 2026
+
+Namibia Meteorological Service warns southern towns of 80km/h gusts on 23-24 December 2026.
 
 </div>
 
