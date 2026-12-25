@@ -3,9 +3,9 @@ title: Somalia — News, Nov – Dec 2026
 compiled: 2026-12-25
 period: 2026-11-01 to 2026-12-25
 place: SOM
-ledger_rows: 43
+ledger_rows: 45
 not_held: 1
-record: 41a2abd70bfd
+record: a847f7f46b09
 ---
 
 # News, Nov – Dec 2026
@@ -682,6 +682,20 @@ The leader of Somalia's Galmudug State launched an electronic business registrat
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">MAAN AI SMS chat service (Telesom, Somaliland)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Launching Innovation. Sharing Insights. Inspiring Tomorrow’s Leaders. Somaliland Tech Expo 2026](https://www.linkedin.com/posts/eng-cabdirisaaq-xuseen-guled_somalilandtechexpo2026-maanai-telesom-activity-7523280845084954625-FGOy)** — Abdirizak Hussein (LinkedIn), 3 November 2026
+
+Telesom launches MAAN AI, offline SMS chat, at Somaliland Tech Expo 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">National AI Hub at the SIMAD AI Institute</p>
 
 <div class="bulletin-item" markdown="1">
@@ -703,6 +717,20 @@ SIMAD University laid the foundation stone on 5 November 2026 for a building to 
 **[Can AI data centres help power underserved African communities?](https://www.climatechangenews.com/2026/11/16/can-ai-data-centres-help-power-underserved-african-communities/)** — Climate Home News, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Somalia, Uganda and Sierra Leone endorsed the COP31 presidency's voluntary pledge on AI and climate at the UN climate summit in Antalya on 16 November 2026. Nine countries and more than 40 companies had signed it. Signatories commit to powering AI infrastructure sustainably, and the pledge calls for computing access for developing countries.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">OGAAL SIMAD Chat university assistant</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Official Launch of OGAAL SIMAD Chat](https://ai.simad.edu.so/official-launch-of-ogaal-simad-chat/)** — SIMAD AI Institute, 16 November 2026
+
+University support assistant launched in Mogadishu on 3 September 2026.
 
 </div>
 
