@@ -1,11 +1,11 @@
 ---
 title: Nigeria — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: NGA
-ledger_rows: 235
+ledger_rows: 245
 not_held: 7
-record: f7a4ad63edc3
+record: 84c7247e3199
 ---
 
 # News, Nov – Dec 2026
@@ -414,6 +414,14 @@ Nigeria's telecoms regulator has published a draft framework on protecting fibre
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Maida: We're cleaning up spectrum, betting on fibre for 2027](https://guardian.ng/technology/maida-were-cleaning-up-spectrum-betting-on-fibre-for-2027/)** — The Guardian (Nigeria), 23 December 2026
+
+NCC chief sets out spectrum clean-up, a price-regulated wholesale fibre regime and fibre-cut penalties.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -425,6 +433,20 @@ Nigeria's telecoms regulator has published a draft framework on protecting fibre
 **[AZU ISHIEKWENE: Big Tech Took Our Content, Audiences, Now NPO Is Seeking Redress](https://www.thisdaylive.com/2026/12/21/azu-ishiekwene-big-tech-took-our-content-audiences-now-npo-is-seeking-redress/)** — ThisDay, 21 December 2026
 
 The competition commission is running a market inquiry on the Nigerian Press Organisation's complaint against big technology platforms. Publisher Azu Ishiekwene gave an interview published on 21 December 2026. He said advertising revenue had fallen by 60 to 70 per cent in some cases.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Private enforcement of data-protection rights</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[In 2026, Nigerians sued for their data rights and won seven of ten cases](https://innovation-village.com/in-2026-nigerians-sued-for-their-data-rights-and-won-seven-of-ten-cases/)** — Innovation Village, 24 December 2026
+
+Ten rulings tallied with awards; Meta consent judgment blunted NDPC findings; immigration breach unaddressed.
 
 </div>
 
@@ -860,6 +882,20 @@ Nigeria's communications regulator denied telling phone dealers to charge buyers
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Know Your Phone, Know The Owner device-ownership framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[FG approves new measures to tackle phone theft, fake govt websites](https://punchng.com/fg-approves-new-measures-to-tackle-phone-theft-fake-govt-websites/)** — Punch, 24 December 2026
+
+AMCODET says council cleared NIN-IMEI ownership checks and verify.gov.ng; implementation plan due in 60 days.
+
+</div>
+
+</div>
+
 ### Public debate and participation in policymaking
 
 <div class="monthly-story" markdown="1">
@@ -988,6 +1024,8 @@ Seventeen of Nigeria's 26 largest internet address holders could not vote in AFR
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
 <a href="#mous-and-other-agreements">MoUs and other agreements</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#new-investments">New investments</a>
 </nav>
 
 ### MoUs and other agreements
@@ -1001,6 +1039,30 @@ Seventeen of Nigeria's 26 largest internet address holders could not vote in AFR
 **[FG, Mastercard partner to accelerate digital transformation of SMEs](https://www.vanguardngr.com/2026/11/fg-mastercard-partner-to-accelerate-digital-transformation-of-smes/)** — Vanguard, 18 November 2026
 
 Mastercard and Nigeria's small business agency SMEDAN signed an MoU, announced at the SMEDAN MSME Growth Forum in Lagos and reported on 18 November 2026. It sets a framework to explore digital tools, skills and payment support for small firms. No funding is stated.
+
+</div>
+
+</div>
+
+### New investments
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">IFC investment in ThriveAgric</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[IFC — ThriveAgric investment and advisory partnership, 2026](https://ebs.publicnow.com/view/70E8D232230DE30D216B642CB9A2EDAC2FF84D52)** — IFC, 21 December 2026
+
+USD 2m IFC investment in ThriveAgric, Nigeria, signed 21 December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[ThriveAgric Partners with IFC to Accelerate Agricultural Transformation Across Africa](https://ebs.publicnow.com/view/70E8D232230DE30D216B642CB9A2EDAC2FF84D52)** — International Finance Corporation, 21 December 2026
+
+IFC signs $2m investment plus advisory with ThriveAgric in Lagos; aims to finance 600,000 farmers.
 
 </div>
 
@@ -1153,6 +1215,14 @@ The Nigerian Communications Commission said on 12 November 2026 that it is devel
 **[NCC plans spectrum incentives to push telecom operators into more network investment](https://nationaldailyng.com/ncc-plans-spectrum-incentives-to-push-telecom-operators-into-more-network-investment/)** — National Daily Newspaper, 15 November 2026
 
 The Nigerian Communications Commission is considering an Incentive-Based Spectrum Investment Framework. Operators would receive spectrum incentives for measurable commitments on coverage, capacity and quality. Monthly data use rose from about 518,000 terabytes in January 2023 to 1.73 million in September 2026.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Maida: We're cleaning up spectrum, betting on fibre for 2027](https://guardian.ng/technology/maida-were-cleaning-up-spectrum-betting-on-fibre-for-2027/)** — The Guardian (Nigeria), 23 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -1684,6 +1754,34 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Centralised Government Website Protection, Monitoring and Compliance Framework</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[FG approves new measures to tackle phone theft, fake govt websites](https://punchng.com/fg-approves-new-measures-to-tackle-phone-theft-fake-govt-websites/)** — Punch, 24 December 2026
+
+Summarised under [Standards](#standards).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Spam calls identified in Nigeria by Truecaller</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Truecaller Blocks 48.9 Billion Spam Calls, Protects Nigerians Against Scammers](https://radionigerialagos.gov.ng/truecaller-blocks-48-9-billion-spam-calls-protects-nigerians-against-scammers/)** — Radio Nigeria Lagos, 24 December 2026
+
+48.9bn spam calls blocked, 71% rate; 630m fraud warnings to Nigerians to mid-December 2026.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -1783,6 +1881,20 @@ Lagos State's health commissioner said its Smart Health Information Platform has
 **[NCDC Launches Digital Public Health Intelligence Platform to Strengthen Disease Surveillance](https://healthandscienceafrica.org/ncdc-launches-digital-public-health-intelligence-platform-to-strengthen-disease-surveillance/)** — Health & Science Africa, 13 December 2026
 
 Nigeria's disease control centre set up a community of practice for digital public health intelligence. It aims to make surveillance systems work together and keep them under national ownership. An assessment had found fragmented systems, dependence on vendors and undocumented software code.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Poverty Intelligence Lab</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tinubu’s Govt Set To Roll Out National Poverty Intelligence Lab In January](https://independent.ng/tinubus-govt-set-to-roll-out-national-poverty-intelligence-lab-in-january/)** — Independent (Nigeria), 23 December 2026
+
+LGA-level poverty dashboard due January 2027; agencies share data but keep ownership of their databases.
 
 </div>
 
@@ -1961,6 +2073,20 @@ Nigeria's National Identity Management Commission says it has gained certificati
 **[Beyond the fix: Nigeria’s immigration breach leaves unanswered questions](https://techcabal.com/2026/12/16/nigeria-immigration-breach-accountability/)** — TechCabal, 16 December 2026
 
 A researcher presented flaws in the passport, visa and border systems of six countries at Black Hat Europe on 10 December 2026. Nigeria had the largest exposure. This article asks whether anyone viewed or altered the records. It asks whether affected people were told and whether the data protection regulator was notified. The interior ministry had not replied to the publisher.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">BonafID shared identity service for universities</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Work begins on BonafID, a shared identity service for research and education institutions across Africa](https://wacren.net/en/news/work-begins-on-bonafid-a-shared-identity-service-for-research-and-education-institutions-across-africa/)** — WACREN, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+Federated login for universities, anchored at Nigeria's NOUN with a Togo pilot planned; EU co-funded.
 
 </div>
 
@@ -2888,6 +3014,14 @@ Nigeria's Financial Reporting Council plans to launch Project OMNI on 23 Decembe
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[FRC launches digital platform to strengthen regulatory enforcement](https://www.vanguardngr.com/2026/12/frc-launches-digital-platform-to-strengthen-regulatory-enforcement/)** — Vanguard, 24 December 2026
+
+Phased rollout in Lagos; data migration done, enforcement to rest on traceable records.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -3308,6 +3442,20 @@ Omni, a business-to-business commerce company in Nigeria, Ghana and Côte d'Ivoi
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Blaaiz acquisition of Knit</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Blaaiz acquires Canada’s Knit to bring its stablecoin payments in-house](https://www.wearetech.africa/fr/fils/breves/breves-simple/blaaiz-rachete-le-canadien-knit-pour-internaliser-ses-paiements-en-stablecoins)** — wearetech.africa, 24 December 2026
+
+Deal closed July 2026, sum undisclosed; brings wallets, custody and multi-network settlement in-house.
+
+</div>
+
+</div>
+
 ### Innovation ecosystem
 
 <div class="monthly-story" markdown="1">
@@ -3515,6 +3663,20 @@ A World Bank–Mastercard Foundation partnership is supporting digital skills wo
 **[NDSTEP: Tinubu Targets 95% Digital Literacy Among Students by 2030 as FG Distributes 3,000 Digital Devices to Ondo Students](https://statehouse.gov.ng/ndstep-tinubu-targets-95-digital-literacy-among-students-by-2030-as-fg-distributes-3000-digital-devices-to-ondo-students/)** — The State House, Abuja, 11 December 2026
 
 Nigeria's presidency pledged digital literacy for 95% of students by 2030, as the NDSTEP programme handed out 3,000 devices in Ondo. The programme is designed to equip one million students.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Jigawa State digital literacy programmes</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Jigawa Ranks First Nationwide in Digital Literacy](https://von.gov.ng/jigawa-ranks-first-nationwide-in-digital-literacy/)** — Voice of Nigeria, 22 December 2026
+
+NITDA recognises Jigawa's IT agency after 20 digital literacy programmes reaching 52,814 people.
 
 </div>
 
@@ -3795,6 +3957,20 @@ Kano's World Bank-assisted AGILE project began five days of digital literacy tra
 **[NITDA Trains 5,000 Women Across Five Nigerian States in Digital Skills](https://techafricanews.com/2026/12/22/nitda-trains-5000-women-digital-skills-five-nigerian-states/)** — Tech Africa News, 22 December 2026
 
 Nigeria's IT agency says it has trained 5,000 women in digital skills in Katsina, Jigawa, Adamawa, Zamfara and Bauchi. The two-week programme was run with the TechBridge Foundation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kasi Cloud Academy internship programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Coy Set to Host Data Locally, Opens to Customers in January](https://www.thisdaylive.com/2026/12/24/coy-set-to-host-data-locally-opens-to-customers-in-january/)** — THISDAY, 24 December 2026
+
+Pitched for CBN-mandated local financial data; Academy's third internship cohort drew over 1,000 applications.
 
 </div>
 
