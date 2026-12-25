@@ -1,11 +1,11 @@
 ---
 title: North Africa — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: XNA
-ledger_rows: 15
+ledger_rows: 16
 not_held: 0
-record: 0855742e063f
+record: 237a660ebc70
 ---
 
 # News, Nov – Dec 2026
@@ -169,8 +169,26 @@ Saudi Arabia hosted the 12th meeting of Arab digital government directors online
 ## Instruments and harmonisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Instruments and harmonisation">
+<a href="#legislation-and-regulation">Legislation and regulation</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#standards">Standards</a>
 </nav>
+
+### Legislation and regulation
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Arab model law on digital justice and remote litigation (Arab Parliament)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Al Ashiri urges Arab rights report to go beyond monitoring](https://www.newsofbahrain.com/en/article/al-ashiri-urges-arab-rights-report-to-go-beyond-monitoring)** — News of Bahrain, 24 December 2026
+
+Arab Parliament committee takes up a draft Arab model law on digital justice and remote litigation, 24 December 2026.
+
+</div>
+
+</div>
 
 ### Standards
 
