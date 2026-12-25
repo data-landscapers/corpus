@@ -3,9 +3,9 @@ title: Egypt — News, Nov – Dec 2026
 compiled: 2026-12-25
 period: 2026-11-01 to 2026-12-25
 place: EGY
-ledger_rows: 163
+ledger_rows: 169
 not_held: 27
-record: 01e5af201f06
+record: 0f3766ee1083
 ---
 
 # News, Nov – Dec 2026
@@ -77,6 +77,14 @@ Youm7 published an interview on 7 November 2026 with Egypt's ICT minister, Raafa
 **[Egypt allocates $440,000 consultancy budget to draft national data centre strategy](https://itmagazineme.com/egypt-allocates-440000-consultancy-budget-to-draft-national-data-centre-strategy/)** — IT Magazine ME, 21 November 2026
 
 Egypt's ICT ministry has set aside USD 440,000 for a consultant to draft a national data-centre strategy in three months. IT Magazine ME reported it on 21 November 2026, citing Masrawy. Drafting starts in December 2026, with launch planned for early 2027. In September the minister had aimed for late 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الاتصالات: زيادة الصادرات الرقمية إلى 12 مليار دولار بحلول 2030](https://www.youm7.com/story/2026/12/24/وزير-الاتصالات-زيادة-الصادرات-الرقمية-إلى-12-مليار-دولار-بحلول/7667452)** — Youm7, 24 December 2026
+
+National data-centre strategy in preparation, with up to 1GW of power sought for 5-7 large centres by 2030.
 
 </div>
 
@@ -162,6 +170,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Second National Human Rights Strategy 2027-2031</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[قانون تداول المعلومات.. أبرز تعهدات الاستراتيجية الوطنية الثانية لحقوق الإنسان](https://www.youm7.com/story/2026/12/25/قانون-تداول-المعلومات-أبرز-تعهدات-الاستراتيجية-الوطنية-الثانية-لحقوق-الإنسان/7666207)** — Youm7, 25 December 2026
+
+Rights strategy 2027-2031 pledges only to keep studying a freedom of information law.
+
+</div>
+
+</div>
+
 ### Legislation and regulation
 
 <div class="monthly-story" markdown="1">
@@ -201,6 +223,14 @@ On 3 November 2026 the speaker of Egypt's House of Representatives referred a bi
 **[Cairo ICT 2026: FRA Chairman Highlights Digital Transformation in Non-Banking Finance](https://fra.gov.eg/en/fra_news/%d8%ae%d9%84%d8%a7%d9%84-%d9%85%d8%b4%d8%a7%d8%b1%d9%83%d8%a9-%d8%A7%d9%84%d9%87%d9%8A%d8%A6%d8%A9-%d8%A7%d9%84%d8%b9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D8%B1%D9%82%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D9%85/)** — Financial Regulatory Authority (Egypt), 7 November 2026
 
 Egypt's Financial Regulatory Authority reported over 1.727 million e-KYC verifications in non-bank finance by late October 2026, against 354,000 at the end of 2025. It put registered digital contracts at 862,000, against 190,000. Presenting at Cairo ICT 2026 on 7 November 2026, it said its sandbox had taken 67 applications and moved two to live testing.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[الرقابة المالية تطلق الشورت سيلينج وتستعد لصانع السوق.. خطة لإنقاذ سيولة البورصة](https://www.youm7.com/story/2026/12/23/الرقابة-المالية-تطلق-الشورت-سيلينج-وتستعد-لصانع-السوق-خطة-لإنقاذ/7665649)** — Youm7, 23 December 2026
+
+Robo-advisor rules near; e-KYC and OTP controls widened across non-banking finance.
 
 </div>
 
@@ -447,6 +477,20 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[النائبة نيفين إسكندر تكشف تفاصيل مشروع قانون لتنظيم الرعاية الصحية الرقمية](https://www.youm7.com/story/2026/12/17/%D8%A7%D9%84%D9%86%D8%A7%D8%A6%D8%A8%D8%A9-%D9%86%D9%8A%D9%81%D9%8A%D9%86-%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1-%D8%AA%D9%83%D8%B4%D9%81-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9/7658546)** — Youm7, 17 December 2026
 
 An Egyptian MP filed a draft law on digital healthcare and telehealth, the MP said in December 2026. It proposes one health ministry platform to license providers. It also covers digital identities and limits on electronic prescribing.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Financial Regulatory Authority rules on robo-advisors</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[الرقابة المالية تطلق الشورت سيلينج وتستعد لصانع السوق.. خطة لإنقاذ سيولة البورصة](https://www.youm7.com/story/2026/12/23/الرقابة-المالية-تطلق-الشورت-سيلينج-وتستعد-لصانع-السوق-خطة-لإنقاذ/7665649)** — Youm7, 23 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -1258,6 +1302,20 @@ Egypt's higher education ministry launched a free high-performance computing clo
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Claimed leak of records attributed to six public universities</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[تسريب 7.7 مليون سجل.. تفاصيل أخطر اختراق إلكتروني يضرب 6 جامعات حكومية](https://www.safha1.com/18679)** — الصفحة الأولى, 24 December 2026
+
+Unverified 7.76m-record leak attributed to six public universities prompts MP's briefing request.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -1451,6 +1509,20 @@ Fintechgate reported on 7 November 2026 that the head of Egypt's Financial Regul
 **[Egypt's FRA Grants 3-Month Extension for Lumin Soft and Azimut's ePassport Verification Trial](https://www.businesstec.news/25588)** — Business Tech News, 4 December 2026
 
 Egypt's Financial Regulatory Authority sandbox extended by three months the live test of an NFC ePassport identity-verification solution from Lumin Soft and Azimut Egypt, reported on 4 December 2026. Some 33% of the test sample is complete. The sandbox exit is set for 28 February 2027, and commercial rollout needs further clearance.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Financial Regulatory Authority decrees on digital identification in non-bank finance</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[4 موافقات جديدة دفعة واحدة.. الرقابة المالية توسع خريطة الفينتك فى مصر](https://www.youm7.com/story/2026/12/24/4-موافقات-جديدة-دفعة-واحدة-الرقابة-المالية-توسع-خريطة-الفينتك/7667191)** — Youm7, 24 December 2026
+
+FRA lets four non-bank finance firms use fintech and outsourced electronic identity verification.
 
 </div>
 
@@ -2705,6 +2777,34 @@ Summarised under [Literacy](#literacy).
 **[Egypt’s NTI Trains 558 Citizens in Digital Skills and AI Programmes](https://techafricanews.com/2026/12/21/egypts-nti-trains-558-citizens-in-digital-skills-and-ai-programmes/)** — Tech Africa News, 21 December 2026
 
 Egypt's National Telecommunication Institute has trained 558 people in New Valley Governorate in digital skills and AI awareness, Tech Africa News reported on 21 December 2026. It also signed cooperation protocols with two local universities.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National initiative for the safe and responsible use of artificial intelligence</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزارة الاتصالات تدرب العاملين بالرعاية الصحية على الاستخدام الآمن للذكاء الاصطناعي](https://www.youm7.com/story/2026/12/23/وزارة-الاتصالات-تدرب-العاملين-بالرعاية-الصحية-على-الاستخدام-الآمن-للذكاء/7666153)** — Youm7, 23 December 2026
+
+108 Healthcare Authority staff trained on safe AI use, including health data protection.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ICT trainees under ministry programmes</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[وزير الاتصالات: زيادة الصادرات الرقمية إلى 12 مليار دولار بحلول 2030](https://www.youm7.com/story/2026/12/24/وزير-الاتصالات-زيادة-الصادرات-الرقمية-إلى-12-مليار-دولار-بحلول/7667452)** — Youm7, 24 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
