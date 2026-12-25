@@ -1,11 +1,11 @@
 ---
 title: Somalia — News, Nov – Dec 2026
-compiled: 2026-12-22
-period: 2026-11-01 to 2026-12-22
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: SOM
-ledger_rows: 39
+ledger_rows: 43
 not_held: 1
-record: b16b1de18929
+record: e78c54cdc0f5
 ---
 
 # News, Nov – Dec 2026
@@ -528,6 +528,20 @@ Somalia's Council of Ministers appointed Feisal Mohamed Hashi on 12 November 202
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Somaliland Fisheries Data Management System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[What AI could do for Somaliland’s fisheries](https://www.geeska.com/en/what-ai-could-do-somalilands-fisheries)** — Geeska, 23 December 2026
+
+Argues Somaliland's fisheries need better data before AI can help manage stocks, with Taiwan as a partner.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -586,6 +600,34 @@ On 20 December 2026 President Hassan Sheikh Mohamud called for digital systems l
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Halmeel one-stop public service centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Somalia plans single centre for all 78 government services by end-2027](https://www.dawan.africa/news/somalia-plans-single-centre-for-all-78-government-services-by-end-2027)** — Dawan Africa, 23 December 2026
+
+Somalia aims to offer all 78 federal services at the Halmeel centre by end-2027; 11 agencies piloting.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Halmeel unified digital government services platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Somalia Plans to Move Government Services Online](https://www.dawan.africa/news/somalia-plans-to-move-government-services-online)** — Dawan Africa, 23 December 2026
+
+Somalia's Halmeel director wants services applied for, paid and delivered online; agency systems still unconnected.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -603,6 +645,14 @@ On 20 December 2026 President Hassan Sheikh Mohamud called for digital systems l
 **[Somalia Parliament Approves 2025 Accounts With First-Ever Clean Audit Opinion](https://www.dawan.africa/news/somalia-parliament-approves-2025-accounts-with-first-ever-clean-audit-opinion)** — Dawan Africa, 2 December 2026
 
 Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Auditor General Ahmed Isse Gutale signs 2027 Annual Overall Audit Plan](https://sonna.so/en/article/auditor-general-ahmed-isse-gutale-signs-2027-annual-overall-audit-plan)** — Somali National News Agency (SONNA), 22 December 2026
+
+Somalia signs 2027 audit plan; unified budget system for Federal Member States to launch on 23 December.
 
 </div>
 
@@ -715,6 +765,20 @@ The Federal Government of Somalia's Ministry of Finance website, captured on 12 
 **[Somalia Deploys Digital Platform for Anticipatory Action](https://somaliprobe.com/somalia-digital-platform-anticipatory-action/)** — Somali Probe, 29 November 2026
 
 Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Somaliland geodetic control-point programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Breaking the Conflation Bottleneck in Data-Sparse Regions: A Persistent Entity Identifier Framework for Somaliland](https://isprs-archives.copernicus.org/articles/L-M-2-2026/163/2026/isprs-archives-L-M-2-2026-163-2026.html)** — ISPRS Archives, 23 December 2026
+
+Proposes persistent entity identifiers for conflating building data where, as in Somaliland, no reference dataset exists.
 
 </div>
 
