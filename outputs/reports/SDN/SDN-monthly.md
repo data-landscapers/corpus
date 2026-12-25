@@ -1,11 +1,11 @@
 ---
 title: Sudan — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: SDN
-ledger_rows: 64
+ledger_rows: 66
 not_held: 5
-record: 0f9d793e70f3
+record: 005f8cb774a9
 ---
 
 # News, Nov – Dec 2026
@@ -735,6 +735,42 @@ MTN Sudan's financial technology arm relaunched its MoMo mobile money service in
 **[Finance Ministry Connects Gulf Bank to “E-Sadad” Electronic Payment System](https://sudanhorizon.com/finance-ministry-connects-gulf-bank-to-e-sadad-electronic-payment-system/)** — Sudan Horizon, 20 December 2026
 
 Sudan's Ministry of Finance connected Gulf Bank to the state's E-Sadad electronic payment system on 20 December 2026. The banks and telecoms signed to the platform now number 39.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Financial Circular 12 of 2026 on paying state salaries into bank accounts</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Accounts Bureau orders state employees’ salaries to be paid into their bank accounts](https://elhasel.com/en/news/story/518)** — Elhasel, 22 December 2026
+
+Circular No. 12: cash and money-changer payment banned from January 2027; six months to arrange.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Transferring Salaries into Bank Accounts: A Financial Reform that Tests the Readiness of the Banking System](https://sudanhorizon.com/transferring-salaries-into-bank-accounts-a-financial-reform-that-tests-the-readiness-of-the-banking-system/)** — Sudan Horizon, 22 December 2026
+
+Ex-banker: closed branches, power and telecom gaps argue for phasing, exemptions, fee-free accounts.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Egyptian offer of electronic-payments support through Sahl</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[تعاون مصري سوداني في التخطيط الاستراتيجي والمدفوعات الرقمية](https://sis.gov.eg/ar/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1/%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D9%85%D8%B5%D8%B1%D9%8A-%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D8%AE%D8%B7%D9%8A%D8%B7-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A-%D9%88%D8%A7%D9%84%D9%85%D8%AF%D9%81%D9%88%D8%B9%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9/)** — Egyptian State Information Service, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
+
+Cairo offers planning training and Sahl e-payments expertise; Sudanese delegation expected early January.
 
 </div>
 
