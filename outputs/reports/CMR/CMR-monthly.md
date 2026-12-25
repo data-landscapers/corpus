@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: CMR
 ledger_rows: 68
 not_held: 4
-record: 3ce8291b9d59
+record: 8bccdb044e3e
 ---
 
 # News, Nov – Dec 2026
@@ -1171,6 +1171,14 @@ Smobilpay reported unstable Orange cash-in and deposit services in Cameroon on 2
 **[Performance degradation of Orange Money Disbursement](https://smobilpay.statuspage.io/incidents/k9hrkfl620jx)** — Smobilpay (status page), 23 December 2026
 
 Payment gateway Smobilpay reported unstable Orange Money disbursements in Cameroon on 23 December 2026. It logged the fault at 09:03 UTC and marked it resolved at 09:46.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting MTN OpenAPI services](https://status.pawapay.io/incidents/jnlr6sx9fh9q)** — pawaPay (status page), 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+Degraded MTN mobile money on pawaPay in Cameroon, Ghana and Zambia on 24 December 2026; resolved.
 
 </div>
 

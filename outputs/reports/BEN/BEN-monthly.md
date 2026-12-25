@@ -3,9 +3,9 @@ title: Benin — News, Nov – Dec 2026
 compiled: 2026-12-25
 period: 2026-11-01 to 2026-12-25
 place: BEN
-ledger_rows: 88
+ledger_rows: 89
 not_held: 4
-record: daae8008cd55
+record: 1f3da81a2c8d
 ---
 
 # News, Nov – Dec 2026
@@ -1045,6 +1045,20 @@ Summarised under [Digitalisation of sub-national government](#digitalisation-of-
 </nav>
 
 ### AI
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">esacode Fon speech-recognition model (reco-fon)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fon (Fongbe) speech recognition (esacode)](https://huggingface.co/esacodeorg/reco-fon)** — esacode, 1 November 2026
+
+Tone-aware Fon speech-to-text model; self-reported 16.0% word error rate; access by request.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 

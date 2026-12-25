@@ -3,9 +3,9 @@ title: West Africa — News, Nov – Dec 2026
 compiled: 2026-12-25
 period: 2026-11-01 to 2026-12-25
 place: XWA
-ledger_rows: 60
+ledger_rows: 62
 not_held: 1
-record: 3600d3775c91
+record: 52cb52bb5b72
 ---
 
 # News, Nov – Dec 2026
@@ -147,6 +147,20 @@ GIZ's project on the reliability of information in Senegal and Côte d'Ivoire is
 **[Lutte contre la désinformation en Afrique de l’Ouest : à Dakar, les partenaires européens prolongent leur programme pour quatre ans avec le Sénégal comme hub régional](https://www.impact.sn/Lutte-contre-la-desinformation-en-Afrique-de-l-Ouest-a-Dakar-les-partenaires-europeens-prolongent-leur-programme-pour_a60138.html)** — Impact.sn, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
 
 The German agency GIZ launched a four-year regional programme on reliable information in West Africa in Dakar on 8 December 2026. Germany, the Netherlands and the EU co-finance it, with Senegal as the hub. Its work includes fact-checking, media literacy and tracking disinformation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">DAHI-Sentinelle youth mediation and anti-disinformation project (UNDP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tech4Peace : Le PNUD forme 80 jeunes à la lutte contre la désinformation en Afrique de l’Ouest](https://www.linfodrome.com/societe/129184-tech4peace-le-pnud-forme-80-jeunes-a-la-lutte-contre-la-desinformation-en-afrique-de-l-ouest)** — Linfodrome, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+
+About 80 youths from 11 countries trained at Grand-Bassam, 1-4 December; Dutch-funded network to 2030.
 
 </div>
 
@@ -461,6 +475,20 @@ West and Central African port officials drafted port cybersecurity roadmaps at a
 **[SIPEN 2026 : l’UEMOA engagera en 2027 la rédaction d’une stratégie régionale de cybersécurité](https://www.socialnetlink.org/2026/12/21/sipen-2026-uemoa-strategie-cybersecurite-competences/)** — Socialnetlink, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
 
 The West African Economic and Monetary Union Commission will begin drafting a regional cybersecurity strategy in 2027, Commissioner Paul Koffi Koffi said in Dakar on 19 December 2026. A tender for its AI strategy has already been launched.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Claimed ransomware breach of the West African Development Bank (BOAD)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le groupe de cybercriminels LockBit revendique une attaque contre la BOAD](https://techs.tg/2026/12/25/le-groupe-de-cybercriminels-lockbit-revendique-une-attaque-contre-la-boad/)** — Techs.tg, 25 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a>
+
+LockBit 5.0 listed BOAD on its leak site, claiming 257 GB; the intrusion is unconfirmed.
 
 </div>
 
