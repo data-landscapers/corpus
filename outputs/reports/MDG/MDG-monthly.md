@@ -1,11 +1,11 @@
 ---
 title: Madagascar — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: MDG
-ledger_rows: 47
+ledger_rows: 50
 not_held: 4
-record: b442aef5166e
+record: a57fcc88227b
 ---
 
 # News, Nov – Dec 2026
@@ -18,6 +18,8 @@ record: b442aef5166e
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digitalisation">Digitalisation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -289,6 +291,20 @@ Madagascar has asked the World Bank for an additional USD 100 million IBRD credi
 **[Digital and Energy Connectivity for Inclusion in Madagascar Project (P178701): Additional Financing Appraisal Environmental and Social Review Summary](https://documents1.worldbank.org/curated/en/099121726084540473/txt/P178701-0ac01abe-ccb6-4c32-875a-311291baa0dc.txt)** — World Bank, 17 December 2026
 
 A World Bank appraisal review printed on 17 December 2026 covers extra financing for Madagascar's DECIM connectivity project. It would add biometric ID cards, public-finance digitalisation and support for the incident response team. It gives a total project cost of 475 million, with no currency printed, and shows no approval.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Starlink equipment for the public universities</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fanolorana fitaovana Starlink ho an’ireo Oniversite 19 manerana ny Nosy](https://www.mesupres.gov.mg/actualites/detail/663)** — Ministère de l’Enseignement Supérieur et de la Recherche Scientifique (MESUPRES), 23 December 2026
+
+Digital ministry hands kits for public universities at Vakinankaratra.
 
 </div>
 
@@ -663,6 +679,42 @@ Madagascar's Ministry of Population has adopted BASY EKY, a mobile app for repor
 **[MODERNISATION - La Douane renforce la sécurisation des échanges commerciaux](https://www.lexpress.mg/2026/12/modernisation-la-douane-renforce-la.html)** — L'Express de Madagascar, 18 December 2026
 
 Madagascar's customs service inaugurated a mobile export scanner at Toamasina port on 16 December 2026. It also officially launched e-Lazao, a platform for anonymous corruption reports and complaints that has run since 26 November.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Technical education diploma platform (diplome-technique.mg)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ÉDUCATION – Les procédures de demande, ainsi que le suivi et le retrait des diplômes de l’enseignement technique passent au numérique](https://www.2424.mg/education-les-procedures-de-demande-ainsi-que-le-suivi-et-le-retrait-des-diplomes-de-lenseignement-technique-passent-au-numerique)** — 2424.mg, 24 December 2026
+
+diplome-technique.mg takes 2026 requests; rejection notices, tracking, optional home delivery.
+
+</div>
+
+</div>
+
+## Digitalisation
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
+<a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
+</nav>
+
+### Digitalisation of sub-national government
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Starlink kits for the 120 districts</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fahazoana fitaovana « Kit Starlink »: Ho haingana kokoa ny asa eny anivon’ny distrika](https://newsmada.com/2026/12/24/fahazoana-fitaovana-kit-starlink-ho-haingana-kokoa-ny-asa-eny-anivonny-distrika/)** — Newsmada, 24 December 2026
+
+120 kits to Interior ministry to link districts with central government.
 
 </div>
 
