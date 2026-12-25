@@ -1,11 +1,11 @@
 ---
 title: Liberia — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: LBR
-ledger_rows: 58
+ledger_rows: 59
 not_held: 6
-record: 1b162c0b88c1
+record: ea22477e46ef
 ---
 
 # News, Nov – Dec 2026
@@ -687,6 +687,20 @@ Liberia's medicines regulator has set out plans for integrated regulatory and la
 **[Liberia Never Built Its Promised Sex Offender Registry. Few Rapists Have Been Convicted to Put On It](https://frontpageafricaonline.com/liberia-never-built-its-promised-sex-offender-registry-few-rapists-have-been-convicted-to-put-on-it/)** — FrontPage Africa, 21 December 2026
 
 Summarised under [Registries](#registries).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Justice ministry tablet reporting of gender-responsive corrections data</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Justice Ministry Trains Corrections Officers in Gbarpolu, Targets Three More Counties](https://liberianinvestigator.com/moj-gbarpolu-corrections-gender-data-training/)** — The Liberian Investigator, 23 December 2026
+
+Corrections officers trained to send daily prison data by tablet to the Justice Ministry in Monrovia.
 
 </div>
 

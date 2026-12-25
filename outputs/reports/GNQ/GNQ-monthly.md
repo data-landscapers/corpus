@@ -1,11 +1,11 @@
 ---
 title: Equatorial Guinea — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: GNQ
 ledger_rows: 27
 not_held: 6
-record: 31911beff5bf
+record: cded3847bfcb
 ---
 
 # News, Nov – Dec 2026
@@ -129,6 +129,14 @@ The Senate president of Equatorial Guinea closed the parliamentary session in a 
 **[El presidente de la República sanciona cinco leyes y siete decretos en materias económicas, instituciones y energéticas](https://ahoraeg.com/politica/2026/12/23/el-presidente-de-la-republica-sanciona-cinco-leyes-y-siete-decretos-en-materias-economicas-instituciones-y-energeticas/)** — AHORAEG, 23 December 2026
 
 Equatorial Guinea's President has sanctioned Decree 151/2026, part of a package of laws and decrees. It governs access to and shared use of public and private electronic communications infrastructure.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[La nueva Ley de Prensa y del Ejercicio del Periodismo en Guinea Ecuatorial figura entre las leyes sancionadas por el Jefe de Estado](https://ahoraeg.com/politica/2026/12/24/__trashed-35/)** — AhoraEG, 24 December 2026
+
+Law 14/2026 sanctioned 23 December: digital-era journalism, access-to-information right, no admin penalty for criticism.
 
 </div>
 

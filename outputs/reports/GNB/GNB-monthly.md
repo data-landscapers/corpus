@@ -1,11 +1,11 @@
 ---
 title: Guinea-Bissau — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: GNB
-ledger_rows: 13
+ledger_rows: 14
 not_held: 2
-record: 19a820184cc2
+record: d54a13f2d010
 ---
 
 # News, Nov – Dec 2026
@@ -30,6 +30,8 @@ record: 19a820184cc2
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#standards">Standards</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
@@ -113,6 +115,22 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[Governo adopta Convenção sobre Combate à Fraude nas Telecomunicações](https://ang.gw/governo-adopta-convencao-sobre-combate-a-fraude-nas-telecomunicacoes/)** — Agencia de Noticias da Guine (ANG), 23 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+### Standards
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Common Alerting Protocol</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Alertas](https://meteoguinebissau.gw/alertas/)** — Instituto Nacional de Meteorologia da Guiné-Bissau, 15 December 2026
+
+Guinea-Bissau met institute alert archive lists dated warnings up to 15 December 2026.
 
 </div>
 
