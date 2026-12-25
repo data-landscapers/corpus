@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-25
 place: GIN
 ledger_rows: 46
 not_held: 2
-record: c3ec2ec38467
+record: 6ec49f5727c6
 ---
 
 # News, Nov – Dec 2026
@@ -337,6 +337,22 @@ Guinea opened talks with Maroc Telecom in Conakry on 11 November 2026 on relaunc
 **[Télécoms : la Guinée se tourne vers Maroc Telecom pour relancer ses opérateurs nationaux](https://www.agenceecofin.com/actualites-numerique/1311-143418-telecoms-la-guinee-se-tourne-vers-maroc-telecom-pour-relancer-ses-operateurs-nationaux)** — Agence Ecofin, 13 November 2026
 
 Summarised under [Connectivity](#connectivity).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinée Télécom : « Vous allez entendre de très bonnes nouvelles dans les jours à venir », promet Aly Badra Condé](https://mediaguinee.com/2026/12/guinee-telecom-vous-allez-entendre-de-tres-bonnes-nouvelles-dans-les-jours-a-venir-promet-aly-badra-conde/)** — Mediaguinee, 24 December 2026
+
+National Assembly committee takes up Guinée Télécom's four-year stall; coordinator says relaunch hinges on investment.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Télécommunications/Devant les députés, Mamy Diaby affiche ses ambitions : « Nous voulons d’abord être un très bon deuxième »](https://mediaguinee.com/2026/12/telecommunications-devant-les-deputes-mamy-diaby-affiche-ses-ambitions-nous-voulons-dabord-etre-un-tres-bon-deuxieme/)** — Mediaguinee, 24 December 2026
+
+DG cites 2,700-site gap with dominant operator and asks deputies for a telecom line in the finance law.
 
 </div>
 

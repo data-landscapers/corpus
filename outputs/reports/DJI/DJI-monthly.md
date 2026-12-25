@@ -3,9 +3,9 @@ title: Djibouti — News, Nov – Dec 2026
 compiled: 2026-12-25
 period: 2026-11-01 to 2026-12-25
 place: DJI
-ledger_rows: 42
+ledger_rows: 50
 not_held: 9
-record: a1447ce4e3db
+record: 56e7df738e1c
 ---
 
 # News, Nov – Dec 2026
@@ -340,6 +340,20 @@ Summarised under [Cybersecurity](#cybersecurity).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Prosecution of online offences under the Digital Code</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[2.150 vidéos pédocriminelles saisies, des nouveau-nés parmi les victimes](https://www.adi.dj/article/139238)** — Agence Djiboutienne d'Information (ADI), 24 December 2026
+
+2,150 videos seized, suspect jailed, content reported to platforms for removal.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -594,6 +608,14 @@ Djibouti will host the second African Forum of Official Gazettes on 16 and 17 De
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Les citoyens africains doivent avoir accès à leur droit](https://magazinedelafrique.com/politique/les-citoyens-africains-doivent-avoir-acces-a-leur-droit/)** — New African - le Magazine de L'Afrique, 21 December 2026
+
+30 countries at gazette forum; Djibouti plans legal-notices platform in Q1 2027.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -613,8 +635,110 @@ Djibouti's state daily La Nation is testing eNation, a digital platform for the 
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
+<a href="#ai">AI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-industry">ICT Industry</a>
 </nav>
+
+### AI
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Amiin AI assistant for legal, administrative and health questions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[FAJO 2026 : Le stand du CLE, une vitrine des ambitions de la jeunesse djiboutienne](https://www.lanation.dj/fajo-2026-le-stand-du-cle-une-vitrine-des-ambitions-de-la-jeunesse-djiboutienne/)** — La Nation, 21 December 2026
+
+Five Djiboutian AI projects shown: maintenance, port queues, legal Q&A, school guidance, email security.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">First national artificial-intelligence forum</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[FAJO 2026 : Le stand du CLE, une vitrine des ambitions de la jeunesse djiboutienne](https://www.lanation.dj/fajo-2026-le-stand-du-cle-une-vitrine-des-ambitions-de-la-jeunesse-djiboutienne/)** — La Nation, 21 December 2026
+
+Summarised under [AI](#ai).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Journal officiel AI applications for legal texts</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Les citoyens africains doivent avoir accès à leur droit](https://magazinedelafrique.com/politique/les-citoyens-africains-doivent-avoir-acces-a-leur-droit/)** — New African - le Magazine de L'Afrique, 21 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Orientation Djibouti school-guidance platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[FAJO 2026 : Le stand du CLE, une vitrine des ambitions de la jeunesse djiboutienne](https://www.lanation.dj/fajo-2026-le-stand-du-cle-une-vitrine-des-ambitions-de-la-jeunesse-djiboutienne/)** — La Nation, 21 December 2026
+
+Summarised under [AI](#ai).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">PortFlow AI truck-congestion forecasting</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[FAJO 2026 : Le stand du CLE, une vitrine des ambitions de la jeunesse djiboutienne](https://www.lanation.dj/fajo-2026-le-stand-du-cle-une-vitrine-des-ambitions-de-la-jeunesse-djiboutienne/)** — La Nation, 21 December 2026
+
+Summarised under [AI](#ai).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SafeInbox email-security tool (TechGenius)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[FAJO 2026 : Le stand du CLE, une vitrine des ambitions de la jeunesse djiboutienne](https://www.lanation.dj/fajo-2026-le-stand-du-cle-une-vitrine-des-ambitions-de-la-jeunesse-djiboutienne/)** — La Nation, 21 December 2026
+
+Summarised under [AI](#ai).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sentinelle predictive-maintenance system (Artefact Systems)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[FAJO 2026 : Le stand du CLE, une vitrine des ambitions de la jeunesse djiboutienne](https://www.lanation.dj/fajo-2026-le-stand-du-cle-une-vitrine-des-ambitions-de-la-jeunesse-djiboutienne/)** — La Nation, 21 December 2026
+
+Summarised under [AI](#ai).
+
+</div>
+
+</div>
 
 ### ICT Industry
 

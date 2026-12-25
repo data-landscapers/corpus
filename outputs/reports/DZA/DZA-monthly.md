@@ -3,9 +3,9 @@ title: Algeria — News, Nov – Dec 2026
 compiled: 2026-12-25
 period: 2026-11-01 to 2026-12-25
 place: DZA
-ledger_rows: 83
+ledger_rows: 86
 not_held: 6
-record: 0e0c336b00ac
+record: ef5debb3099a
 ---
 
 # News, Nov – Dec 2026
@@ -173,6 +173,20 @@ Algeria's post and telecommunications minister set out 17 workstreams for 2027 t
 **[Protection des données personnelles : L’ANPDP encadre le traitement des informations contenues dans les CV](https://www.lesoirdalgerie.com/actualites/l-anpdp-encadre-le-traitement-des-informations-contenues-dans-les-cv-160122)** — Le Soir d’Algérie, 12 November 2026
 
 Algeria's data protection authority, the ANPDP, announced its deliberation number 05 on 11 November 2026, adopted under Law 18-07. It covers the processing of personal data in CVs. Sensitive data may not be required without a legal basis, and unnecessary data must be deleted or masked. CVs may be kept for one year after recruitment closes.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Algiers doctors' council rules on social media and patient privacy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[عمادة الأطباء تحذّر من الإشهار عبر مواقع التواصل](https://www.echoroukonline.com/عمادة-الأطباء-تحذّر-من-الإشهار-عبر-موا)** — Echorouk El Yawmi, 25 December 2026
+
+Ban on identifiable patient content, even with consent; accounts to be cleaned by 15 Jan 2027.
 
 </div>
 
@@ -926,6 +940,20 @@ Algeria's commercial register now lets companies confirm their beneficial owner 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Census of available economic land</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[11 ولاية معنية بإحصاء العقار الاقتصادي.. الداخلية تتابع تقدم العملية](https://www.echoroukonline.com/11-ولاية-معنية-بإحصاء-العقار-الاقتصادي)** — Echorouk El Yawmi, 24 December 2026
+
+Walis of 11 wilayas review land data held on the national property directorate's platform.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -1171,6 +1199,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[وزير العمل يكشف حصيلة القطاع.. 434 ألف عملية تنصيب و256 خدمة رقمية](https://www.echoroukonline.com/%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d9%8a%d9%83%d8%b4%d9%81-%d8%ad%d8%b5%d9%8a%d9%84%d8%a9-%d8%a7%d9%84%d9%82%d8%b7%d8%a7%d8%b9-434-%d8%a3%d9%84%d9%81-%d8%b9%d9%85%d9%84)** — Echorouk El Yawmi, 14 December 2026
 
 Algeria's labour minister told a parliamentary committee that the sector now offers 256 digital services. He said work is under way to add artificial intelligence to its applications and platforms. He also reported 434,000 job placements.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Religious affairs ministry recruitment portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزارة الشؤون الدينية تُطلق بوابة إلكترونية للتوظيف والمسابقات](https://www.echoroukonline.com/وزارة-الشؤون-الدينية-تُطلق-بوابة-إلكت)** — Echorouk El Yawmi, 23 December 2026
+
+tawdif.marw.dz takes online registration for the ministry's recruitment competitions.
 
 </div>
 
