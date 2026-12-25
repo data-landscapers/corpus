@@ -1,11 +1,11 @@
 ---
 title: Mauritius — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: MUS
-ledger_rows: 61
+ledger_rows: 62
 not_held: 6
-record: def7d71ce5f1
+record: 901bc1e0ebad
 ---
 
 # News, Nov – Dec 2026
@@ -603,6 +603,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[Cybersécurité à Maurice : une task force face aux menaces](https://www.inside.news/maurice-task-force-cybersecurite-ia-infrastructures/)** — Inside News, 21 December 2026
 
 Mauritius is setting up an advisory task force on cyber threats to critical infrastructure, following a cabinet meeting on 18 December 2026. It will also consider safeguards for artificial intelligence.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Cybersecurity Committee</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Strengthening Preparedness and Response Against Cyber Threats](https://gis.govmu.org/gis/?page_id=4022&id=3442)** — Government Information Service (Mauritius), 23 December 2026
+
+National Cybersecurity Committee asks sector regulators to issue or reinforce cybersecurity guidelines.
 
 </div>
 

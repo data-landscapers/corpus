@@ -1,11 +1,11 @@
 ---
 title: Mauritania — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: MRT
-ledger_rows: 46
+ledger_rows: 49
 not_held: 2
-record: c63736c9801d
+record: bc96a980421d
 ---
 
 # News, Nov – Dec 2026
@@ -103,6 +103,14 @@ Mauritania's national police chief announced that all gambling and betting platf
 **[Mauritanie : 311 plateformes bloquées, la chasse aux paris en ligne s’intensifie](https://www.linfodrome.com/international/129079-mauritanie-311-plateformes-bloquees-la-chasse-aux-paris-en-ligne-s-intensifie)** — Linfodrome, 21 December 2026
 
 Mauritania ordered 311 online gambling platforms closed and more than 4,500 subdomains blocked from 18 December 2026. The Interior Ministry cites youth protection and the 1983 penal code. It says new platforms will be closed as they are found.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le gouvernement justifie le blocage des plateformes de paris en ligne et renforce la surveillance numérique](https://lequotidien.mr/le-gouvernement-justifie-le-blocage-des-plateformes-de-paris-en-ligne-et-renforce-la-surveillance-numerique/)** — Le Quotidien, 24 December 2026
+
+Spokesperson cites presidential instruction; Interior and Digital Transformation ministries to block mirror links.
 
 </div>
 
@@ -676,6 +684,20 @@ Mauritania's embassy in Abidjan announced two platforms on the Khadamati app on 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Medical order's online voting platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[سلك الأطباء يطلق منصة إلكترونية للتصويت في انتخاباته](https://www.alakhbar.info/6b2ce9e51d94e10001351292/)** — Alakhbar, 24 December 2026
+
+Doctors activate voting accounts linked to the national Houwiyeti app before 3 January 2027 elections.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -818,6 +840,20 @@ Mauritania's electoral commission held a workshop in Nouakchott to train journal
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Joint technical committee on digital tools and AI in vocational training</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الذكاء الاصطناعي يقتحم التكوين المهني بشراكة حكومية جديدة](http://mauriactu.info/ar/articles/8248)** — MauriActu, 24 December 2026
+
+Two ministries set up joint technical committee to bring digital tools and AI into vocational training.
+
+</div>
+
+</div>
+
 ### Research institutions
 
 <div class="monthly-story" markdown="1">
@@ -860,6 +896,8 @@ Mauritania's digital transformation ministry opened a GIZ-supported digital spac
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
 <a href="#national-statistics">National statistics</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geospatial-data">Geospatial data</a>
 </nav>
 
 ### National statistics
@@ -887,6 +925,22 @@ Mauritania's statistics agency released results of its seventh Multiple Indicato
 **[لعيون: الأمين العام لوزارة التحول الرقمي وعصرنة الإدارة يفتتح ورشة تكوينية حول الأدوات المبتكرة والذكية لجمع البيانات](https://mtnima.gov.mr/%d9%84%d8%b9%d9%8a%d9%88%d9%86-%d8%a7%d9%84%d8%a3%d9%85%d9%8a%d9%86-%d8%a7%d9%84%d8%b9%d8%a7%d9%85-%d9%84%d9%88%d8%b2%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%aa%d8%ad%d9%88%d9%84-%d8%a7%d9%84%d8%b1%d9%82/)** — Ministère de la Transformation Numérique et de la Modernisation de l'Administration, 10 December 2026
 
 Mauritania's digital transformation ministry and UNDP opened a regional training on digital data collection in Aioun on 10 December 2026. It supports monitoring of the national growth strategy and the Sustainable Development Goals. A national platform for that monitoring is planned.
+
+</div>
+
+</div>
+
+### Geospatial data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National meteorological alert notices (Common Alerting Protocol)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Avis d'alerte 020 du 10.12.2026](https://meteomauritanie.mr/alertes/avis-dalerte-020-du-10122026/)** — Office National de la Météorologie, 10 December 2026
+
+CAP alert of 10 December 2026: sandstorm cutting visibility across southern and central Mauritania.
 
 </div>
 

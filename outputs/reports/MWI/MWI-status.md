@@ -1,12 +1,12 @@
 ---
 title: Malawi: status report
-compiled: 2026-12-22
+compiled: 2026-12-25
 place: MWI
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 8
-sources_cited: 303
+sources_cited: 306
 sections_written: 39
 not_established: 0
 acquire_lines: 44
@@ -358,7 +358,11 @@ On Open Data Watch's 2024 inventory, Malawi's [economic and financial statistics
 ### Geospatial data
 <!-- data.geospatial -->
 
-In August 2025 the climate change and meteorological services department [installed the 2025 generation of the regional satellite reception system](https://www.metmalawi.gov.mw/news/dccms-enhances-weather-monitoring-capabilities-with-climsa-satellite-system-upgrade/). [It gives the department access to third-generation geostationary products](https://www.metmalawi.gov.mw/news/dccms-enhances-weather-monitoring-capabilities-with-climsa-satellite-system-upgrade/), and its staff took operational training on it that October. Its earlier Green Climate Fund project, M-CLIMES, had [built a data integration system at the department merging numerical products with satellite information](https://erc.undp.org/evaluation/documents/download/18379) (November 2020). [The system sits beside 33 automatic weather stations](https://erc.undp.org/evaluation/documents/download/18379) (November 2020). Separately the agriculture ministry [uses a satellite-based in-season yield model](https://eohandbook.com/2026casestudies/malawi.html). [The national committee on crop estimates has recommended incorporating it into the national crop-estimate survey](https://eohandbook.com/2026casestudies/malawi.html). The meteorological department [piloted the WFP-supported PRISM drought tool in five drought-prone districts](https://www.maravipost.com/malawi-pilots-prism-drought-monitoring-tool-to-strengthen-climate-resilience/) (August 2025). [The tool combines satellite imagery and vegetation indices with socioeconomic data](https://www.maravipost.com/malawi-pilots-prism-drought-monitoring-tool-to-strengthen-climate-resilience/). No national earth-observation strategy or budget line has been published. Nothing connects the meteorological capability to the agricultural use that would be its most obvious domestic customer.
+In August 2025 the climate change and meteorological services department [installed the 2025 generation of the regional satellite reception system](https://www.metmalawi.gov.mw/news/dccms-enhances-weather-monitoring-capabilities-with-climsa-satellite-system-upgrade/). [It gives the department access to third-generation geostationary products](https://www.metmalawi.gov.mw/news/dccms-enhances-weather-monitoring-capabilities-with-climsa-satellite-system-upgrade/), and its staff took operational training on it that October. Its earlier Green Climate Fund project, M-CLIMES, had [built a data integration system at the department merging numerical products with satellite information](https://erc.undp.org/evaluation/documents/download/18379) (November 2020). [In October 2025 the department reported 20 conventional stations, 80 automatic weather stations and no upper-air network](https://etrp.wmo.int/pluginfile.php/97222/mod_page/content/17/Observation-Network.pdf). [In June 2026 its director made the case for a weather radar, the department relying heavily on satellite products](https://www.metmalawi.gov.mw/documents/1131/6th_Edition_DCCMS_ZANYENGO_E-Newsletter_June_2026.pdf).
+
+The agriculture ministry [uses a satellite-based in-season yield model](https://eohandbook.com/2026casestudies/malawi.html) (2026). [The national committee on crop estimates has recommended incorporating it into the national crop-estimate survey](https://eohandbook.com/2026casestudies/malawi.html). 
+
+The meteorological department [piloted the WFP-supported PRISM drought tool in five drought-prone districts](https://www.maravipost.com/malawi-pilots-prism-drought-monitoring-tool-to-strengthen-climate-resilience/) (August 2025). [The tool combines satellite imagery and vegetation indices with socioeconomic data](https://www.maravipost.com/malawi-pilots-prism-drought-monitoring-tool-to-strengthen-climate-resilience/). [In the 2025/26 season it tracked below-normal rainfall in Phalombe](https://www.metmalawi.gov.mw/documents/1131/6th_Edition_DCCMS_ZANYENGO_E-Newsletter_June_2026.pdf) (June 2026). [Warnings are issued in the Common Alerting Protocol, beside daily and weekly impact-based forecasts](https://www.metmalawi.gov.mw/documents/1144/The_State_of_Malawi_Climate_in_2025__FINAL_DOC_02072026_PRINT.pdf) (March 2026). [A National Impact-Based Forecasting Framework had been drawn up by June 2026, and a dashboard was planned](https://www.metmalawi.gov.mw/documents/1131/6th_Edition_DCCMS_ZANYENGO_E-Newsletter_June_2026.pdf). [The department is to host the server of a health early-warning system for climate-sensitive diseases, to be integrated with DHIS2](https://www.metmalawi.gov.mw/documents/1131/6th_Edition_DCCMS_ZANYENGO_E-Newsletter_June_2026.pdf). No national earth-observation strategy or budget line has been published.
 
 ## Geopolitics
 
