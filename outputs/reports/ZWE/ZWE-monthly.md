@@ -1,11 +1,11 @@
 ---
 title: Zimbabwe — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: ZWE
 ledger_rows: 79
 not_held: 5
-record: 36d3dd29574c
+record: 8c32dcf58c94
 ---
 
 # News, Nov – Dec 2026
@@ -835,6 +835,14 @@ UNDP Zimbabwe opened a request for proposals on 25 November 2026, closing 30 Nov
 **[Bulawayo courts go digital as JSC rolls out electronic case system](https://www.heraldonline.co.zw/bulawayo-courts-go-digital-as-jsc-rolls-out-electronic-case-system/)** — The Herald (Zimbabwe), 12 December 2026
 
 Zimbabwe's Judicial Service Commission said on 11 December 2026 that five courts in Bulawayo province will move to electronic case management by 31 December. The phase completes the rollout in magistrates' courts.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Thirteen local courts to go digital from January next year](https://www.heraldonline.co.zw/thirteen-local-courts-to-go-digital-from-january-next-year/)** — The Herald (Zimbabwe), 24 December 2026
+
+From 1 January 2027 filing and correspondence at eight Harare and five Bulawayo province courts go electronic.
 
 </div>
 
