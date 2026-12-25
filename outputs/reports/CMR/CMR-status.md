@@ -1,12 +1,12 @@
 ---
 title: Cameroon: status report
-compiled: 2026-12-23
+compiled: 2026-12-25
 place: CMR
 region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 8
-sources_cited: 312
+sources_cited: 314
 sections_written: 39
 not_established: 1
 acquire_lines: 59
@@ -362,7 +362,7 @@ In 2024 Open Data Watch's inventory scored [balance of payments and government f
 ### Geospatial data
 <!-- data.geospatial -->
 
-In October and November 2025 the fourth general census [field-tested a hybrid method combining satellite imagery, remote sensing of cultivated areas and survey sampling in four crisis-zone localities](https://www.fao.org/cameroun/news/detail/cameroon-tests-an-innovative-census-strategy-in-crisis-zones/en). It [deployed satellite imagery alongside smartphone enumeration for hard-to-reach areas](https://leconomie.info/recensement-2026-le-cameroun-deploie-des-outils-numeriques-et-satellitaires-pour-la-collecte-des-donnees/) (March 2026). The climate observatory ONACC [sets out a target architecture for a national climate and geospatial database with Sentinel radar and optical processing chains](https://www.onacc.cm/fr/data) (October 2026). [In December 2026 customs trained northern officers in satellite imagery and QGIS for GEOCONTROL II, a joint operation with Nigeria against border smuggling](https://www.businessincameroon.com/cooperation/1812-17427-cameroon-nigeria-to-use-satellite-data-to-combat-cross-border-trade-fraud). No national space or geospatial data policy had been adopted as at August 2026. No national Earth observation programme was in operation at that date.
+In October and November 2025 the fourth general census [field-tested a hybrid method combining satellite imagery, remote sensing of cultivated areas and survey sampling in four crisis-zone localities](https://www.fao.org/cameroun/news/detail/cameroon-tests-an-innovative-census-strategy-in-crisis-zones/en). It [deployed satellite imagery alongside smartphone enumeration for hard-to-reach areas](https://leconomie.info/recensement-2026-le-cameroun-deploie-des-outils-numeriques-et-satellitaires-pour-la-collecte-des-donnees/) (March 2026). The climate observatory ONACC [sets out a target architecture for a national climate and geospatial database with Sentinel radar and optical processing chains](https://www.onacc.cm/fr/data) (October 2026). [In July 2025 the national meteorology directorate began installing a PUMA-2025 station to receive Meteosat Third Generation imagery every 10 minutes](https://www.techreviewafrica.com/news/2530/cameroon-takes-major-leap-in-weather-forecasting-with-puma-2025-station-installation). [One of its forecasters reported the installation done on 25 July](https://www.linkedin.com/posts/molou-emmanuel-1078bb1a6_tecnavia-activity-7355253186267357186-TCgw). [In December 2026 customs trained northern officers in satellite imagery and QGIS for GEOCONTROL II, a joint operation with Nigeria against border smuggling](https://www.businessincameroon.com/cooperation/1812-17427-cameroon-nigeria-to-use-satellite-data-to-combat-cross-border-trade-fraud). No national space or geospatial data policy had been adopted as at August 2026. No national Earth observation programme was in operation at that date.
 
 ## Geopolitics
 

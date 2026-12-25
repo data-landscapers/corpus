@@ -1,11 +1,11 @@
 ---
 title: Cameroon — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: CMR
-ledger_rows: 67
+ledger_rows: 68
 not_held: 4
-record: 343859130439
+record: 7a78b67f1395
 ---
 
 # News, Nov – Dec 2026
@@ -42,6 +42,8 @@ record: 343859130439
 <a href="#regional-collaboration">Regional collaboration</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#standards">Standards</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
 ### Strategies, plans and policies
@@ -447,6 +449,22 @@ Cameroon won a new three-year term in October 2026 on the board of ICAO's Public
 **[TRB Board Approves 2027 Budget at Sangmelima Meeting](https://art.cm/en/node/247083)** — Telecommunications Regulatory Board (ART), Cameroon, 22 December 2026
 
 Cameroon's telecoms regulator approved a budget of CFAF 80.6 billion for 2027 in December 2026. It reported 93 breaches by CAMTEL, MTN and Orange, and compliance notices that carry possible penalties of CFAF 18.6 billion.
+
+</div>
+
+</div>
+
+### Public debate and participation in policymaking
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MyDataCheck verification tools (DataCheck, ADISI-Cameroun)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Prévenir le public des manipulations attendues avant qu’elles ne circulent](https://www.camer.be/actualites/societe/cameroun-prevenir-le-public-des-manipulations-attendues-avant-quelles-ne-circulent)** — Camer.be, 22 December 2026
+
+ADISI's Kamtchang sets out five disinformation trends and proposals ahead of the 7 February 2027 double vote.
 
 </div>
 
