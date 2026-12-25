@@ -1,11 +1,11 @@
 ---
 title: Africa — News, Nov – Dec 2026
-compiled: 2026-12-24
-period: 2026-11-01 to 2026-12-24
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: XAF
-ledger_rows: 215
+ledger_rows: 220
 not_held: 3
-record: 93f267c2bf8e
+record: 12c6d509ac56
 ---
 
 # News, Nov – Dec 2026
@@ -1246,6 +1246,34 @@ Dataphyte Foundation launched KolaBit, a tool that records automated crawler vis
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kwetchi registry of philanthropic funding for African AI</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Registry 03, record by record: Philanthropic capital flows into the African AI ecosystem](https://kwetchi.com/registry/02/)** — Kwetchi Intelligence, 24 December 2026
+
+Third-party registry lists 295 philanthropic flows into African AI since 2020.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">PlantVillage Nuru crop-disease app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Computer Vision in African Agriculture: How AI Eyes Are Watching the Farm](https://techtrends.africa/computer-vision-in-african-agriculture/)** — TechTrends Africa, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+Explainer: crop-disease computer vision in Africa mostly reaches larger farms, not smallholders.
+
+</div>
+
+</div>
+
 ### Open data
 
 <div class="monthly-story" markdown="1">
@@ -1280,6 +1308,8 @@ The African Development Bank and the International Aid Transparency Initiative h
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Shared systems and infrastructure">
 <a href="#connectivity">Connectivity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data-storage">Data Storage</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#energy">Energy</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -1591,6 +1621,50 @@ BTW Media found AFRINIC's dashboard showing 569,856 free IPv4 addresses, while i
 **[AFRINIC 2025 Transfer Count: 8 and 1 vs 7 and 2](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-2025-transfer-split-8-1-7-2)** — BTW Media, 20 December 2026
 
 AFRINIC's annual report and transfer file both record nine resource transfers in 2025. They split them differently, BTW Media reported on 20 December 2026. The report shows eight mergers or acquisitions and one policy transfer. The file shows seven and two.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">BCS East-West and East-South fibre corridors</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Think, Believe, Connect: Building an Africa Where “Geography No Longer Determines Connectivity”](https://www.telecomreviewafrica.com/articles/exclusive-interviews/29628-think-believe-connect-building-an-africa-where-geography-no-longer-determines-connectivity/)** — Africa Telecom Review, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
+
+BCS says it plans 3,000 km more fibre in DRC in 2027 as it builds east-west corridors.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Operational fibre backbone on the Salience Consulting map</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[What 241,000 km of Fiber Reveals About Africa’s Backbone](https://www.telecomreviewafrica.com/articles/reports-and-coverage/29642-what-241000-km-of-fiber-reveals-about-africas-backbone/)** — Africa Telecom Review, 24 December 2026
+
+Salience maps 241,000 km of operational fibre backbone in Africa and about 18,000 km of missing links.
+
+</div>
+
+</div>
+
+### Data Storage
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UNDP AI Infrastructure Activation programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Building Africa’s AI Infrastructure: Lessons from Lagos](https://www.undp.org/africa/blog/building-africas-ai-infrastructure-lessons-lagos)** — UNDP Regional Bureau for Africa, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a>
+
+Togo procurement chatbot and Rwanda legal apps; power, cooling and staff matter as much as GPU counts.
 
 </div>
 
