@@ -3,9 +3,9 @@ title: Ghana — News, Nov – Dec 2026
 compiled: 2026-12-25
 period: 2026-11-01 to 2026-12-25
 place: GHA
-ledger_rows: 162
+ledger_rows: 167
 not_held: 9
-record: dbb7a6b35784
+record: 7382eb50a66e
 ---
 
 # News, Nov – Dec 2026
@@ -1384,6 +1384,28 @@ Ghana's TraffiTech-GH system will cover drink-driving, parking, roadworthiness a
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic number plate system (DVLA)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[DVLA has no record of exact registered vehicles in Ghana; the data is missing - DVLA boss Kotey discloses why new registration, plates is necessary](https://www.graphic.com.gh/news/general-news/dvla-has-no-record-of-exact-registered-vehicles-in-ghana-the-data-is-missing-dvla-boss-kotey-discloses-why-new-registration-plates-is-necessary.html)** — Graphic Online, 25 December 2026
+
+DVLA chief says records are missing and vehicle count unknown, motivating full re-registration.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[DVLA to charge GH¢400 for new RFID smart vehicle number plates from February 1, 2027, current plates cost average GH¢200](https://www.graphic.com.gh/news/general-news/dvla-to-charge-ghc400-for-new-smart-number-plates-from-february-2027.html)** — Graphic Online, 25 December 2026
+
+GH¢400 smart plate from February 2027; RFID, NFC and UV features; DVLA to make plates itself.
+
+</div>
+
+</div>
+
 ### Digital Payments and Fintech
 
 <div class="monthly-story" markdown="1">
@@ -1744,6 +1766,28 @@ The payments platform Pesa said on 18 December 2026 that the Bank of Ghana had a
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Authorised FX brokers and cross-border payment providers on the interbank market</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Notice No. BG/FMD/2026/63: Authorised FX Brokers and Cross-Border Payment and Financial Service Providers by Bank of Ghana](https://www.myjoyonline.com/wp-content/uploads/2026/12/Notice-No.63-BG-FMD-2026-NOTICE-AUTHORISED-FX-BROKERS-AND-CROSS-BORDER-PAYMENT-AND-FINANCIAL-SERVICE-PROVIDERS-BY-BANK-OF-GHANA.pdf)** — Bank of Ghana, 22 December 2026
+
+Signed list and post-authorisation conditions; brokers may not trade own account.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Full List: Bank of Ghana names 16 FX brokers, four cross-border payment firms for 2027](https://www.graphic.com.gh/business/business-news/full-list-bank-of-ghana-names-16-fx-brokers-four-cross-border-payment-firms-for-2027.html)** — Graphic Online, 25 December 2026
+
+16 brokers and four cross-border providers named for 2027; midday and end-of-day reporting.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Ecobank Ghana tokenised contactless payment with Visa and Swoo Pay</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1795,6 +1839,28 @@ About 61% of Ghanaian children hold a birth certificate, UNICEF's representative
 **[Beyond Flood Prevention: How Decentralisation & Spatial Planning Strengthen Local Governance in Ghana](https://www.giz.de/en/regions/africa/ghana/news/beyond-flood-prevention-how-decentralisation-spatial-planning-strengthen-local-governance-ghana)** — GIZ, 19 November 2026
 
 GIZ reported on 19 November 2026 on its PAIReD local-governance programme, which works with 60 district assemblies in Ghana. The planning authority has revised the national zoning guidelines and planning standards, with 1,589 participants in working sessions. The land-use information system LUPMIS is being rebuilt as a web platform; a prototype was shown in November 2025.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Vehicle register (DVLA)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[DVLA has no record of exact registered vehicles in Ghana; the data is missing - DVLA boss Kotey discloses why new registration, plates is necessary](https://www.graphic.com.gh/news/general-news/dvla-has-no-record-of-exact-registered-vehicles-in-ghana-the-data-is-missing-dvla-boss-kotey-discloses-why-new-registration-plates-is-necessary.html)** — Graphic Online, 25 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[DVLA to charge GH¢400 for new RFID smart vehicle number plates from February 1, 2027, current plates cost average GH¢200](https://www.graphic.com.gh/news/general-news/dvla-to-charge-ghc400-for-new-smart-number-plates-from-february-2027.html)** — Graphic Online, 25 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 </div>
 
@@ -2002,6 +2068,52 @@ Ghana Immigration Service said in December 2026 that evisa.immigration.gov.gh is
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">National Lottery Authority digital lottery contract with KGL Technology</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government renegotiates NLA-KGL deal to secure improved financial returns for the State](https://channelonenewsonline.com/wp-content/uploads/2026/12/NLA-KGL-RENEGOTIATED-DEAL-PRESS-STATEMENT.pdf)** — Office of the Attorney-General and Ministry of Justice, Ghana, 23 December 2026
+
+Attorney-General states a renegotiated term sheet: half of 5/90 gross gaming revenue to the NLA, 2026 to 2030.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government renegotiates NLA-KGL contract, secures half of lotto revenue for Ghana](https://www.graphic.com.gh/news/general-news/government-renegotiates-nla-kgl-contract-secures-half-of-lotto-revenue-for-ghana.html)** — Graphic Online, 24 December 2026
+
+Announced, not yet signed: half of 5/90 gross gaming revenue to NLA, up from about 5.2%.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[KGL rejects Government’s claims of new NLA Deal, insists renegotiations are ongoing](https://www.myjoyonline.com/kgl-rejects-governments-claims-of-new-nla-deal-insists-renegotiations-are-ongoing/)** — MyJoyOnline, 24 December 2026
+
+Company says no new agreement or term sheet executed; current NLA arrangement continues.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[KGL says it has not signed the new lotto deal the government announced](https://3news.com/business/economy/kgl-not-signed-nla-lotto-deal)** — 3News, 24 December 2026
+
+NLA Director-General puts the renegotiation at about 90% complete, with signature outstanding.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[No new five-year agreement signed with NLA – KGL Consultant counters AG](https://www.citinewsroom.com/2026/12/no-new-five-year-agreement-signed-with-nla-kgl-consultant-counters-ag/)** — Citi Newsroom, 25 December 2026
+
+Attorney-General letter of 22 December, as quoted, called the term sheet and agreement drafts, not binding until executed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Police drone monitoring of crowded markets</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2081,6 +2193,20 @@ Ghana's police say road crashes fell 29.6% year on year in November 2026, from 1
 **[Traffitech to start arresting drink driving, wrong parking, road worthiness, no insurance and other offences from 2027 after successful over-speeding, red light arrests - Muntaka](https://www.graphic.com.gh/news/general-news/traffitech-to-start-arresting-drink-driving-wrong-parking-road-worthiness-no-insurance-and-other-offences-from-2027-after-successful-over-speeding-red-light-arrests-muntaka.html)** — Graphic Online, 23 December 2026
 
 Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">FEF-AI4SD project (French Embassy, KNUST, Ghana Atomic Energy Commission)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[FEF-AI4SD Project Closes After Two Years of Transformative Impact](https://rail.knust.edu.gh/fef-ai4sd-project-closes-after-two-years-of-transformative-impact/)** — Responsible Artificial Intelligence Lab, KNUST, 17 November 2026
+
+Two-year French-backed AI project at KNUST ends; assistive, crop-disease and power-forecasting tools built.
 
 </div>
 

@@ -3,9 +3,9 @@ title: Morocco — News, Nov – Dec 2026
 compiled: 2026-12-25
 period: 2026-11-01 to 2026-12-25
 place: MAR
-ledger_rows: 137
+ledger_rows: 143
 not_held: 11
-record: 0d6e500992f6
+record: d3f33981fb59
 ---
 
 # News, Nov – Dec 2026
@@ -394,6 +394,14 @@ Morocco's national police reported 17,835 cybercrime and online blackmail cases 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[ولاية أمن أكادير تطلق العمل الميداني بدوريتي الشرطة الذكيتين “أمان” و”مدار”](https://assabah.ma/973443.html)** — Assabah, 25 December 2026
+
+Agadir patrol cars bring facial recognition, plate reading and live database checks to the street.
+
+</div>
+
 </div>
 
 ### Regional collaboration
@@ -475,6 +483,14 @@ A video showed taxi drivers in Casablanca assaulting a ride-hailing driver in hi
 **[مهنيون وبرلمانيون يطالبون بتقنين "نقل التطبيقات" استعدادا لمونديال 2030](https://www.hespress.com/%d8%a7%d9%84%d8%a7%d8%b9%d8%aa%d8%af%d8%a7%d8%a1%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d8%b3%d8%a7%d8%a6%d9%82%d9%8a-%d8%a7%d9%84%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d8%a7%d8%aa-%d8%aa%d8%b5%d9%84-%d8%a7%d9%84-1854073.html)** — Hespress, 12 December 2026
 
 A Moroccan MP has asked the Interior Minister in writing for a legal framework for transport booked through apps. She cited passenger safety, attacks on drivers and the 2030 World Cup.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[بين القضاء والشارع .. مواجهة جديدة تجمع الطاكسيات والنقل عبر التطبيقات](https://www.hespress.com/%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d8%a1-%d9%88%d8%a7%d9%84%d8%b4%d8%a7%d8%b1%d8%b9-%d9%85%d9%88%d8%a7%d8%ac%d9%87%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d8%aa%d8%ac%d9%85%d8%b9-1860853.html)** — Hespress, 24 December 2026
+
+Taxi-side body takes ride apps to the chief prosecutor; rival union calls for a legal framework.
 
 </div>
 
@@ -786,6 +802,20 @@ Morocco's strategic committee for the Igoudar Numérique programme met on 15 Dec
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Central bank directive on digital operational resilience (Directive 1/W/2026)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Directive n° 1/W/2026 fixant les règles minimales en matière de résilience opérationnelle numérique](https://www.bkam.ma/content/download/854882/9212653/Directive%20n%C2%B01%20W%202026%20-%20R%C3%A8gles%20minimales%20en%20mati%C3%A8re%20de%20r%C3%A9silience%20op%C3%A9rationnelle%20num%C3%A9rique%20des%20ECOA.pdf)** — Bank Al-Maghrib, 5 November 2026
+
+Minimum digital resilience rules for Moroccan credit institutions: incidents, testing, providers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Security audits and sector cyber-maturity assessments by the security directorate</p>
 
 <div class="bulletin-item" markdown="1">
@@ -953,6 +983,20 @@ Morocco's digital minister wants a shared security shield for national data, bui
 **[Protection sociale : la CMR et trois mutuelles s’allient pour simplifier les démarches des bénéficiaires](https://lenew.ma/protection-sociale-cmr-mutuelles-simplification-demarches/)** — LeNew.ma, 26 November 2026
 
 Morocco's civil pension fund CMR signed agreements with three mutual insurers under ACAPS supervision. Beneficiary data will pass directly between them, so members no longer need to supply a pension certificate. Services start in March 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cross-matching of declared income against administrative data</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الضرائب تدقق في معاملات بيع السيارات وتطالب ملزمين بتسوية الوضعيات](https://www.hespress.com/%d8%a7%d9%84%d8%b6%d8%b1%d8%a7%d8%a6%d8%a8-%d8%aa%d8%af%d9%82%d9%82-%d9%81%d9%8a-%d9%85%d8%b9%d8%a7%d9%85%d9%84%d8%a7%d8%aa-%d8%a8%d9%8a%d8%b9-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d9%88-1859467.html)** — Hespress, 23 December 2026
+
+Vehicle registration cross-checks flag 137 taxpayers over 620 car transfers worth MAD 87.4 million.
 
 </div>
 
@@ -1574,6 +1618,28 @@ Morocco's Interior Minister, in a written parliamentary reply reported on 16 Dec
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">IT equipment for the new Ibn Sina university hospital, Rabat</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[صفقة لتعزيز رقمنة مستشفى ابن سينا](https://www.hespress.com/%d8%b5%d9%81%d9%82%d8%a9-%d9%84%d8%aa%d8%b9%d8%b2%d9%8a%d8%b2-%d8%b1%d9%82%d9%85%d9%86%d8%a9-%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%89-%d8%a7%d8%a8%d9%86-%d8%b3%d9%8a%d9%86%d8%a7-1858017.html)** — Hespress, 18 December 2026
+
+INFRALUM wins MAD 1,210,500 lot to link health group sites by fibre to the new Ibn Sina hospital.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[صفقات بأكثر من 113 مليون درهم لتجهيز وتسيير مستشفى ابن سينا بالرباط](https://www.hespress.com/%d8%b5%d9%81%d9%82%d8%a7%d8%aa-%d8%a8%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-113-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d8%b1%d9%87%d9%85-%d9%84%d8%aa%d8%ac%d9%87%d9%8a%d8%b2-%d9%88%d8%aa%d8%b3%d9%8a-1860835.html)** — Hespress, 24 December 2026
+
+MAD 43.5 million of computer equipment among tenders for Rabat's new Ibn Sina university hospital.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Khadamat public prosecution online services platform</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1647,6 +1713,42 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 **[محامون متوجسون من التصويت الإلكتروني](https://assabah.ma/972883.html)** — Assabah, 23 December 2026
 
 Some Casablanca lawyers have objected to a company running electronic voting in the bar council elections on 25 December 2026. They cite hacking risk, doubts over legality and the handling of members' personal data under Law 09-08.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GID Fournisseurs supplier service (treasury)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[قبل انتهاء الآجال الضريبية .. تدابير احترازية لمواجهة الهجمات السيبرانية](https://www.hespress.com/%d9%82%d8%a8%d9%84-%d8%a7%d9%86%d8%aa%d9%87%d8%a7%d8%a1-%d8%a7%d9%84%d8%a2%d8%ac%d8%a7%d9%84-%d8%a7%d9%84%d8%b6%d8%b1%d9%8a%d8%a8%d9%8a%d8%a9-%d8%aa%d8%af%d8%a7%d8%a8%d9%8a%d8%b1-%d8%a3%d9%85%d9%86-1860735.html)** — Hespress, 23 December 2026
+
+Treasury supplier portal paused overnight as tax platforms tighten security before year-end deadlines.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[هجمات سيبرانية تدفع لتعزيز التدابير الإحترازية للخدمات الرقمية بالخزينة العامة للمملكة ومديرية الضرائب](https://rue20.com/1054732.html)** — Rue20, 23 December 2026
+
+Ministry source links night-time suspension of Treasury and tax services to detected cyberattacks.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public procurement portal (e-procurement)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[قبل انتهاء الآجال الضريبية .. تدابير احترازية لمواجهة الهجمات السيبرانية](https://www.hespress.com/%d9%82%d8%a8%d9%84-%d8%a7%d9%86%d8%aa%d9%87%d8%a7%d8%a1-%d8%a7%d9%84%d8%a2%d8%ac%d8%a7%d9%84-%d8%a7%d9%84%d8%b6%d8%b1%d9%8a%d8%a8%d9%8a%d8%a9-%d8%aa%d8%af%d8%a7%d8%a8%d9%8a%d8%b1-%d8%a3%d9%85%d9%86-1860735.html)** — Hespress, 23 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 </div>
 
@@ -2121,6 +2223,20 @@ Morocco's digital transition ministry signed a partnership agreement with the Al
 **[M. Ahmed Rahhou a exposé les principales actions dans les domaines des startups, de l'IA et de la digitalisation](https://www.mmsp.gov.ma/fr/actualites/m-ahmed-rahhou-expos%C3%A9-les-principales-actions-et-mesures-mises-en-%C5%93uvre-dans-les-domaines-de-l%E2%80%99accompagnement-des-startups-du-d%C3%A9veloppement-de-l%E2%80%99intelligence-artificielle-de-la-digitalisation-des-services-publics-et-des-entreprises)** — Ministère de la Transition numérique et de la Réforme de l'administration (Maroc), 22 December 2026
 
 Summarised under [AI](#ai).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Technopark strategy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Morocco’s Technopark Board tasks management to develop new strategy to boost startup growth](https://techreviewafrica.com/news/9012/moroccos-technopark-board-tasks-management-to-develop-new-strategy-to-boost-startup)** — Tech Review Africa, 25 December 2026
+
+Technopark board orders new strategy focused on startups' access to customers and investors.
 
 </div>
 

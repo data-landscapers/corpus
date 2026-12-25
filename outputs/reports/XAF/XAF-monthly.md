@@ -3,9 +3,9 @@ title: Africa — News, Nov – Dec 2026
 compiled: 2026-12-25
 period: 2026-11-01 to 2026-12-25
 place: XAF
-ledger_rows: 220
+ledger_rows: 229
 not_held: 3
-record: fb8ba9858049
+record: 711266847c08
 ---
 
 # News, Nov – Dec 2026
@@ -125,6 +125,30 @@ AFRINIC said on 16 December 2026 that Cloud Innovation Ltd had appealed the Supr
 **[AFRINIC Interim Management Committee: Who can appoint a CEO?](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-2025-interim-management-committee-three-heads)** — BTW Media, 21 December 2026
 
 BTW Media reported on 21 December 2026 that AFRINIC's 2025 governance report names Nirmal Manic, Mukom Tamon and Arthur N'Guessan as interim leaders. Their joint mandate lasts until a chief executive is appointed. BTW Media argues that no body currently has authority to make that appointment.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC announces appointments to the NRO NC / ASO AC and the Appeal Committee](https://www.afrinic.net/appointments-to-the-nro-nc-aso-ac-and-the-appeal-committee)** — AFRINIC, 24 December 2026
+
+Board names Darwin Costa to NRO NC for 2027 and keeps the five-member Appeal Committee in place.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC Communiqué: Chairman’s End-of-Year Message 2026](https://www.afrinic.net/chairmans-end-of-year-message-2026)** — AFRINIC, 24 December 2026
+
+Chairman says receiver stays while appeal of 14 December ruling is pending; audited accounts 2021–2025 filed.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC Mike Silber CEO Appointment Has No Lawful Authority](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-board-announces-chief-executive-2027-tm421)** — BTW Media, 25 December 2026
+
+Cloud Innovation rejects the 24 December announcement of Mike Silber as AFRINIC chief executive from 1 January 2027.
 
 </div>
 
@@ -562,6 +586,50 @@ BTW Media reports that AFRINIC's accounts for the third quarter of 2026 record U
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Statute of the African Minerals Development Centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[African Union Advances Continental Digital Platform to Unlock Africa’s Mineral Wealth and Industrial Future](https://au.int/en/pressreleases/20261223/au-advances-continental-digital-platform-unlock-africas-mineral-wealth)** — African Union, 23 December 2026
+
+Accra co-creation marathon, 18–21 December 2026, shapes AU platform for mineral mapping and harmonised data.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Minerais : l’Union africaine veut mettre les données en commun, mais où en est le projet ?](https://afriquematin.info/politique/union-africaine-amdc-plateforme-donnees-minerais-artisanat/)** — Afrique Matin, 25 December 2026
+
+Accra-tested minerals platform rests on a centre whose 2016 statute had 4 of the 15 ratifications needed in May 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AFRINIC audited accounts for 2025</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[AFRINIC Communiqué: Chairman’s End-of-Year Message 2026](https://www.afrinic.net/chairmans-end-of-year-message-2026)** — AFRINIC, 24 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC Accounts: Approval Claim, But No Final AGMM Minutes](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-accounts-approved-no-agmm-minutes-tm436)** — BTW Media, 25 December 2026
+
+BTW: AFRINIC says 2021–2025 accounts were approved, but no final June 2026 meeting minutes are published.
+
+</div>
+
+</div>
+
 ### Public debate and participation in policymaking
 
 <div class="monthly-story" markdown="1">
@@ -660,6 +728,42 @@ The Datasphere Initiative had mapped 11 data protection sandboxes by July 2026, 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African Children's Committee (ACERWC) General Comment on children's rights in the digital environment</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Don’t copy West, build Africa’s child safety rules around shared phones, data — Uzuegbunam](https://www.vanguardngr.com/2026/12/dont-copy-west-build-africas-child-safety-rules-around-shared-phones-data-uzuegbunam/)** — Vanguard, 23 December 2026
+
+Addis keynote warns age checks miss shared phones; ACERWC approves General Comment on digital child rights.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African states with a data protection law and an operating authority</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Africa’s AI Governance at the Close of 2026](https://www.aispi.org/publications/ai-governance-barometer-working-paper-1)** — Institute for Adaptive Intelligence and Strategic Policy Implementation (AISPI), 24 December 2026
+
+Scores all 55 AU states: 19 have adopted AI strategies, none an AI law; Ghana, Nigeria, Morocco lead.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Licences, laws and long waits – the 2026 African tech policy wrap, and what it means for 2027](https://disruptafrica.com/2026/12/24/licences-laws-and-long-waits-the-2026-african-tech-policy-wrap-and-what-it-means-for-2027/)** — Disrupt Africa, 24 December 2026
+
+Year-end review: Kenya and Nigeria license virtual assets, no comprehensive AI law anywhere, startup acts stall.
+
+</div>
+
+</div>
+
 ### Standards
 
 <div class="monthly-story" markdown="1">
@@ -737,6 +841,14 @@ AFRINIC's IPv6 soft-landing policy draft, AFPUB-2026-v6-001-DRAFT04, closed its 
 **[AFRINIC-38: Two PDP Rewrites Collide Over One Rulebook](https://btw.media/en/afrinic-two-rule-reforms-back-list-2030)** — BTW Media, 22 December 2026
 
 AFRINIC's policy co-chairs advised the Board to ratify compliance dashboard and IPv6 soft-landing texts, although objectors far outnumbered supporters at Last Call. BTW Media reports that two rival rewrites of the policy process remained unmerged at 23 December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC Consensus: 28 Objected, 2 Supported, Advice to Ratify](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-co-chairs-28-objected-2-supported-called-it-consensus)** — BTW Media, 24 December 2026
+
+Co-chairs advise ratifying compliance dashboard over 28 objectors to 2 supporters, counting part-answers.
 
 </div>
 
@@ -1241,6 +1353,20 @@ CIPESA said it is drafting an AI governance framework, a risk assessment tool an
 **[Dataphyte debuts KolaBit to help African publishers track AI crawlers](https://www.vanguardngr.com/2026/12/dataphyte-debuts-kolabit-to-help-african-publishers-track-ai-crawlers/)** — Vanguard, 20 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
 Dataphyte Foundation launched KolaBit, a tool that records automated crawler visits to African publishers' websites, Vanguard reported on 20 December 2026. The records are intended to support copyright claims and licensing talks with AI developers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African states with a national AI strategy, law or lead body</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Africa’s AI Governance at the Close of 2026](https://www.aispi.org/publications/ai-governance-barometer-working-paper-1)** — Institute for Adaptive Intelligence and Strategic Policy Implementation (AISPI), 24 December 2026
+
+Summarised under [Data protection](#data-protection).
 
 </div>
 
@@ -1781,6 +1907,20 @@ The Bank of Ghana has been selected to host an African cybersecurity centre for 
 **[AFRINIC RPKI Uptake: 33.7% With No Prior-Year Baseline](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-2025-rpki-uptake-33-7)** — BTW Media, 19 December 2026
 
 AFRINIC's 2025 annual report puts member uptake of RPKI at 33.7% in the fourth quarter. RPKI is a routing security system. BTW Media noted on 19 December 2026 that the report gives no 2024 figure. It also gives no underlying numbers, so no trend can be read.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Unauthorised routing of AFRINIC's reserved block 102.224.0.0/12</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC 102.224.0.0/12: Reserved IPv4 Block in Global Routing](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-reserved-ipv4-announced-record-reserved-tm401)** — BTW Media, 25 December 2026
+
+Parts of AFRINIC's reserved 102.224.0.0/12 block were announced in global routing, its 9 March 2026 notice said.
 
 </div>
 
@@ -2556,6 +2696,20 @@ STATAFRIC posted the 2024 edition of KeyStats on African Integration on 21 Decem
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African Governance Index (APRM)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The APRM and STATAFRIC Formalise Partnership to Strengthen Governance Statistics in Africa](https://aprm.au.int/en/news/press-releases/2026-12-24/aprm-and-statafric-formalise-partnership-strengthen-governance-sta)** — African Peer Review Mechanism, 24 December 2026
+
+MoU on governance statistics; African Governance Index rolling out in 21 countries, APRM joins ASCC.
+
+</div>
+
+</div>
+
 ### Geospatial data
 
 <div class="monthly-story" markdown="1">
@@ -2609,6 +2763,28 @@ TechTrends Africa examined gaps in Africa's weather and environmental monitoring
 **[Les programmes spatiaux africains se développent, en mettant l’accent sur le partage et la souveraineté](https://adf-magazine.com/fr/2026/12/les-programmes-spatiaux-africains-se-developpent-en-mettant-laccent-sur-le-partage-et-la-souverainete/)** — Africa Defense Forum, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 A feature in Africa Defense Forum cites Space in Africa figures putting government space budgets at US$828.37 million in 2026, up 32% on 2025. Of 69 African satellites launched since 1998, African teams built 22. It also reports calls for shared infrastructure and more control over data.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African Minerals Development Centre continental minerals data platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[African Union Advances Continental Digital Platform to Unlock Africa’s Mineral Wealth and Industrial Future](https://au.int/en/pressreleases/20261223/au-advances-continental-digital-platform-unlock-africas-mineral-wealth)** — African Union, 23 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Minerais : l’Union africaine veut mettre les données en commun, mais où en est le projet ?](https://afriquematin.info/politique/union-africaine-amdc-plateforme-donnees-minerais-artisanat/)** — Afrique Matin, 25 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
@@ -3537,6 +3713,20 @@ Two US firms, Cybastion and Endeavor Energy, have signed an agreement to plan po
 **[U.S. Power Producer Endeavor, Cybastion Explore Plants for Africa's Data Centers](https://www.ecofinagency.com/news-industry/2312-62080-u-s-power-producer-endeavor-cybastion-explore-plants-for-africas-data-centers)** — Ecofin Agency, 23 December 2026
 
 Endeavor Energy and Cybastion signed a preliminary agreement in early December 2026 to explore power supply for planned African data centres. No sites, generating capacity or costs have been disclosed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">APRM-STATAFRIC memorandum on governance statistics</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[The APRM and STATAFRIC Formalise Partnership to Strengthen Governance Statistics in Africa](https://aprm.au.int/en/news/press-releases/2026-12-24/aprm-and-statafric-formalise-partnership-strengthen-governance-sta)** — African Peer Review Mechanism, 24 December 2026
+
+Summarised under [National statistics](#national-statistics).
 
 </div>
 

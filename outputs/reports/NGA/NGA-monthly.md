@@ -3,9 +3,9 @@ title: Nigeria — News, Nov – Dec 2026
 compiled: 2026-12-25
 period: 2026-11-01 to 2026-12-25
 place: NGA
-ledger_rows: 245
+ledger_rows: 252
 not_held: 7
-record: 9c8f65e66aca
+record: 2f8c608e1659
 ---
 
 # News, Nov – Dec 2026
@@ -730,6 +730,20 @@ Cameroon Customs announced on 17 December 2026 a joint operation with Nigeria, G
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">United Nations Convention against Cybercrime</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[TIGHTEN THE NET ON CYBERCRIME](https://www.thisdaylive.com/2026/12/24/tighten-the-net-on-cybercrime/)** — ThisDay, 24 December 2026
+
+ThisDay editorial: ratify UN cybercrime convention, but stop using the Cybercrimes Act against journalists.
+
+</div>
+
+</div>
+
 ### Standards
 
 <div class="monthly-story" markdown="1">
@@ -866,6 +880,14 @@ NITDA is consulting on licensing guidelines for Compliance Assurance Firms to as
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[NITDA Reviews IT Clearance Guidelines to Enhance Digital Economy](https://www.thisdaylive.com/2026/12/24/nitda-reviews-it-clearance-guidelines-to-enhance-digital-economy/)** — ThisDay, 24 December 2026
+
+NITDA reviews IT project clearance guidelines and plans a role for compliance assurance firms.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -877,6 +899,20 @@ NITDA is consulting on licensing guidelines for Compliance Assurance Firms to as
 **[No new tax on mobile phones, NCC tells Nigerians](https://www.vanguardngr.com/2026/12/no-new-tax-on-mobile-phones-ncc-tells-nigerians/)** — Vanguard, 21 December 2026
 
 Nigeria's communications regulator denied telling phone dealers to charge buyers for verifying device identity (IMEI) numbers. Vanguard reported the denial on 21 December 2026. The regulator said manufacturers, importers and suppliers pay before sale.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">IT Project Clearance Framework</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[NITDA Reviews IT Clearance Guidelines to Enhance Digital Economy](https://www.thisdaylive.com/2026/12/24/nitda-reviews-it-clearance-guidelines-to-enhance-digital-economy/)** — ThisDay, 24 December 2026
+
+Summarised under [Standards](#standards).
 
 </div>
 
@@ -2408,6 +2444,20 @@ Ledig Technologies has closed a pre-seed funding round, with neither the amount 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central bank circular on restricting accounts after fraud complaints</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Court caps complaint-only Account Blocks at 72 Hours: what it Means for Nigerians who sell crypto](https://www.thisdaylive.com/2026/12/25/court-caps-complaint-only-account-blocks-at-72-hours-what-it-means-for-nigerians-who-sell-acrypto/)** — ThisDay, 25 December 2026
+
+Abuja ruling of 15 December; crypto sellers' steps when a complaint freezes a bank account.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -3244,6 +3294,20 @@ A Nigerian index of digital governance in the 36 states, launched on 21 December
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Osun State electronic registration of commercial transport operators and vehicles</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Osun: Adeleke orders electronic registration of commercial vehicles](https://www.vanguardngr.com/2026/12/osun-adeleke-orders-electronic-registration-of-commercial-vehicles/)** — Vanguard, 24 December 2026
+
+Park managers to enrol operators and vehicles; e-payment of daily levies to follow.
+
+</div>
+
+</div>
+
 ### Rural digital data capture
 
 <div class="monthly-story" markdown="1">
@@ -3992,6 +4056,20 @@ Sierra Leone's President Julius Maada Bio visited Baze University in Abuja on 12
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Academic Publications and Indexing Database (NAPiD)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[FG launches academic database to reduce reliance on foreign journal indexes](https://www.vanguardngr.com/2026/12/fg-launches-academic-database-to-reduce-reliance-on-foreign-journal-indexes/)** — Vanguard, 24 December 2026
+
+National journal index launched; publications in admitted journals to count for promotion and grants.
+
+</div>
+
+</div>
+
 ## Inclusion
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
@@ -4170,6 +4248,20 @@ Nigeria's IT agency and National Library agreed in December 2026 to work togethe
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cocoa Research Institute monthly cocoa price publication</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria publishes the cocoa price, puts it on the farmer’s receipt](https://www.vanguardngr.com/2026/12/nigeria-publishes-the-cocoa-price-puts-it-on-the-farmers-receipt/)** — Vanguard, 25 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
+
+Op-ed: farm-gate receipt with CRIN prices; about half of 350,000 Nigerian cocoa plots mapped by October.
+
+</div>
+
+</div>
+
 ### Geospatial data
 
 <div class="monthly-story" markdown="1">
@@ -4267,6 +4359,20 @@ The Nigerian Meteorological Agency and GeoSphere Austria signed a cooperation me
 **[EOI - Nigeria - Expression of Interest to establish a GIS lab for NEDC - IBSDLEIP](https://www.afdb.org/fr/documents/eoi-nigeria-expression-interest-establish-gis-lab-99389)** — African Development Bank Group, 14 December 2026
 
 Nigeria's North East Development Commission is seeking consultants to establish a GIS laboratory under an AfDB-listed programme. The lab would help target and monitor projects in the North-East. The notice of 14 December 2026 states no amount.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Satellite farm-plot traceability framework for EU deforestation rules</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Nigeria publishes the cocoa price, puts it on the farmer’s receipt](https://www.vanguardngr.com/2026/12/nigeria-publishes-the-cocoa-price-puts-it-on-the-farmers-receipt/)** — Vanguard, 25 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
+
+Summarised under [Open data](#open-data).
 
 </div>
 

@@ -6,7 +6,7 @@ region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-30
 intersections_read: 15
-sources_cited: 400
+sources_cited: 401
 sections_written: 39
 not_established: 0
 acquire_lines: 60
@@ -223,7 +223,7 @@ Under the [Companies Act 2019 the Office of the Registrar of Companies was separ
 
 The [Electoral Commission's certified 2024 register held 18,774,159 voters, nearly all with biometric data](https://gna.org.gh/2024/11/ec-releases-summary-2024-certified-voters-register/). In 2023 Parliament [rejected the Commission's plan to make the Ghana Card the sole proof of identity for registration](https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Election-2024-EC-shelves-use-of-Ghana-Card-as-sole-identity-document-1920499). No technical link joins the two databases.
 
-In September 2026 [the national household registry profiled 11.24 million people in 2,906,288 households](https://www.myjoyonline.com/ghanas-household-registry-now-profiles-11-24-million-people-for-social-protection-targeting/). It is the [single targeting database behind LEAP, school feeding and health insurance](https://gnhr.mogcsp.gov.gh/registry.php). On 29 September 2026 the driver and vehicle licensing authority [said it had begun piloting electronic number plates ahead of a 2027 rollout](https://www.myjoyonline.com/dvla-begins-pilot-of-rfid-enabled-number-plates-ahead-of-2027-rollout/).
+In September 2026 [the national household registry profiled 11.24 million people in 2,906,288 households](https://www.myjoyonline.com/ghanas-household-registry-now-profiles-11-24-million-people-for-social-protection-targeting/). It is the [single targeting database behind LEAP, school feeding and health insurance](https://gnhr.mogcsp.gov.gh/registry.php). On 24 December 2026 the head of the driver and vehicle licensing authority said [it could not say how many vehicles were registered, because some records were missing](https://www.graphic.com.gh/news/general-news/dvla-has-no-record-of-exact-registered-vehicles-in-ghana-the-data-is-missing-dvla-boss-kotey-discloses-why-new-registration-plates-is-necessary.html). [Electronic number plates are due for newly registered vehicles from 1 February 2027, and for existing vehicles by December 2028](https://www.graphic.com.gh/news/general-news/dvla-to-charge-ghc400-for-new-smart-number-plates-from-february-2027.html).
 
 ### Sectoral management information systems
 <!-- dpi.mis -->
