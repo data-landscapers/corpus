@@ -1,11 +1,11 @@
 ---
 title: Congo — News, Nov – Dec 2026
-compiled: 2026-12-21
-period: 2026-11-01 to 2026-12-21
+compiled: 2026-12-25
+period: 2026-11-01 to 2026-12-25
 place: COG
-ledger_rows: 32
+ledger_rows: 34
 not_held: 6
-record: 794515b7aab9
+record: 9a1dde1fc47c
 ---
 
 # News, Nov – Dec 2026
@@ -406,6 +406,20 @@ On 19 December 2026 the outgoing head of the Republic of the Congo's road transp
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National register of movable securities (RNSM, Decree 2024-88)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lancement officiel du Répertoire national des sûretés mobilières (RNSM)](https://www.finances.gouv.cg/fr/articles/lancement-officiel-du-r%C3%A9pertoire-national-des-s%C3%BBret%C3%A9s-mobili%C3%A8res-rnsm)** — Ministère des finances, du budget et du portefeuille public (Congo), 22 December 2026
+
+CNEF-run online collateral register under Decree 2024-88; lenders have six months to enter existing securities.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -609,6 +623,20 @@ Congo's statistics institute and MTN Congo agreed to form a joint working group,
 **[Compte rendu du Conseil des ministres du mercredi 25 novembre 2026](https://sgg.cg/ccm/compte-rendu-cm-25-novembre-2026.pdf)** — Secrétariat général du Gouvernement (République du Congo), 25 November 2026
 
 Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Statistics harmonisation and improvement project (HISWACA)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Congo/Statistiques : Le PTBA 2027 du projet HISWACA adopté à 14 milliards de FCFA](https://www.aci.cg/congo-statistiques-le-ptba-2027-du-projet-hiswaca-adopte-a-14-milliards-de-fcfa/)** — Agence Congolaise d'information, 24 December 2026
+
+CFAF 14bn 2027 programme for World Bank-funded statistics project; nearly 8bn for surveys and census preparation.
 
 </div>
 
