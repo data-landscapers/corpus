@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-MLI,land,register,coverage,inservice,2026-12-22,MLI-001;MLI-006,MLI-004=underway;MLI-002=underway;MLI-003=underway,
+MLI,land,register,coverage,inservice,2026-12-22,MLI-001;MLI-006,MLI-008=underway;MLI-004=underway;MLI-002=underway;MLI-003=underway,
 MLI,land,national,coverage,,,,,nothing found
 MLI,land,online,coverage,online,2026-12-22,MLI-005;MLI-007,,

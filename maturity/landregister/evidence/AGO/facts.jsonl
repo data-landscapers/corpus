@@ -22,3 +22,4 @@
 {"n": 105, "slug": "2026-12-07-ago-cadastro-mineiro-digital", "facts": [], "systems": [{"system": "Cadastro Mineiro Digital Angolano", "country_label": "mining rights cadastre, not yet available", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "A mining cadastre for mining rights, not a register of land rights and parcels."}
 {"n": 110, "slug": "2026-12-14-angola-silac-2-online-licensing", "facts": [], "systems": [], "note": "A commercial licensing platform and commercial register; nothing on land."}
 {"n": 117, "slug": "2026-12-21-ago-emprestimo-bad-governacao-economica-registo-digital-agricultores", "facts": [], "systems": [], "note": "AfDB loan; no land register."}
+{"n": 119, "slug": "2026-12-24-ago-central-registo-beneficiario-efectivo", "facts": [], "systems": [], "note": "Company beneficial ownership only; no land register."}
