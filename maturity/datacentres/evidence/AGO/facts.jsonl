@@ -85,3 +85,4 @@
 {"n": 202, "slug": "2026-12-14-xaf-ustda-commitments-kenya-data-centre", "facts": [], "systems": [], "note": "The only data centre project mentioned is in Kenya."}
 {"n": 205, "slug": "2026-12-18-angola-cloud-offre-nationale", "facts": [], "systems": [{"system": "Data Center and Cloud do Governo", "country_label": "government Data Center and Cloud, Camama", "class": "other", "platform": "", "owner": "government", "tiers": ""}], "note": "The government data centre is only said to be intended to offer services to private firms; no renting to outside customers in service is stated."}
 {"n": 206, "slug": "2026-12-17-xaf-ustda-dfc-briefing-aid-to-trade-pipeline", "facts": [], "systems": [], "note": "No data centre is named for Angola."}
+{"n": 209, "slug": "2026-12-24-bcs-yonas-maru-east-west-fibre-corridors", "facts": [], "systems": [], "note": "Data centres raised only as a prospect for spare hydro power; none named in service."}

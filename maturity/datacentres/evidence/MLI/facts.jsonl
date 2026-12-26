@@ -19,3 +19,4 @@
 {"n": 96, "slug": "2026-12-07-xwa-pi-spi-securite-fraude-critique", "facts": [], "systems": [], "note": "No data centre for hire."}
 {"n": 100, "slug": "2026-12-14-sahel-new-internet-routes-to-the-sea", "facts": [], "systems": [], "note": "No data centre is mentioned."}
 {"n": 102, "slug": "2026-12-16-mli-kura-taasira-digital-sovereignty-data-centre", "facts": [], "systems": [{"system": "Bamako data centre (Tier III)", "country_label": "data center de Bamako", "class": "datacentre", "platform": "", "owner": "State", "tiers": "Tier III"}], "note": "The Bamako Tier III centre is described as for public data and state services; renting to other organisations is not stated."}
+{"n": 104, "slug": "2026-12-23-mli-canam-biometrie-couverture-maladie-universelle", "facts": [], "systems": [], "note": "Only an envisaged data centre at Canam's new headquarters; a plan, and none for hire."}

@@ -431,6 +431,7 @@ COD,OADC Texaf - Kinshasa,"2 MW open-access, carrier-neutral data centre, Uptime
 COD,"Raxio data centre, Limete",COD,datacentre,"colocation, operator-neutral",Raxio,Tier III,2026-12-11-cod-conomie-numrique-augustin-kibassa-maliba-visite-le-centre-de-donnes-ra
 COD,Data Center Cloud souverain,RDC,other,,Government,,2026-12-12-cod-kibassa-formation-cloud-souverain
 COD,ONIP data centre,DR Congo; used for the ID system,other,,ONIP,,2026-12-21-biometricupdate-drc-resumes-national-id-enrolment
+COD,Centre de Donnees et Supercalculateur Lofoyi,COD,other,,Universite Nouveaux Horizons,,2026-07-01-cod-j-ai-eu-le-plaisir-de-presenter-lugayetu-notre-plateforme-de-collecte
 COG,Data center national (planned sovereign tier 3/4 data centres),data center national,other,,State,planned,2026-07-28-cg-feuille-de-route-numerique-tribune
 COG,"Regional data centre at Cote-Matheve gas plant, Pointe-Noire (feasibility study)",,other,,CEO / Pratic,,2026-06-02-ceo-ong-pratic-souverainete-numerique-ldb
 COG,ST DIGITAL,ST DIGITAL,datacentre,,ST DIGITAL,Tier 3 / TIA-942 (operator statement),2026-03-03-st-digital-iso-27001-certification
@@ -498,6 +499,7 @@ COM,PADEC main data centre,Comoros,other,,ANADEN,to be built,2025-06-18-com-avis
 COM,Data center de l'administration publique,Comoros,other,,ANADEN and Comores Cables,,2025-05-20-com-journee-mondiale-des-telecommunications-i-une-journee-pour-une-double
 COM,Technopole Numerique des Comores data center,Comoros,other,,"Ministry of Posts, Telecommunications, Digital Economy and Transparency",,2026-04-04-com-technopole-numerique-des-comores-note-de-synthese
 COM,Datacenter de l'Administration,Comoros,other,,State (ANADEN),,2026-12-18-com-anaden-ecosysteme-souverainete-numerique
+COM,Datacenter de l'Administration,Datacenter de l'Administration,other,,State (ANADEN),,2026-12-23-com-anaden-said-mouniou-datacenter-messagerie
 CPV,Praia state data centre (Data Center do Estado de Cabo Verde),Data Center do Estado,datacentre,,"NOSi, E.P.E.",,2024-12-31-nosi-relatorio-de-gestao-e-contas-2024
 CPV,Praia state data centre (Data Center do Estado de Cabo Verde),Data Center do Estado,datacentre,,"NOSi, E.P.E.",,2026-02-17-cpv-nosi-sistema-fotovoltaico-data-center
 CPV,Technology Park Data Center (DC3),DC3,other,,UGPE / Cabo Verde Technology Park Phase II,,2024-09-09-cabo-verde-technology-park-phase-ii-ifb-011-dc3-datacom
@@ -812,6 +814,7 @@ ETH,ZERGAW Cloud,Ethiopia,datacentre,cloud servers,ZERGAW Cloud Service Provider
 ETH,National Data Center,Ethiopia,other,,,,2026-12-13-eth-ai-institute-language-data-sovereignty
 ETH,"Raxio data centre, Addis Ababa",ETH,datacentre,,Raxio,,2026-12-18-eth-local-cloud-safaricom-wingu-analysis
 ETH,Wingu Africa Ethiopia data centre,ETH,datacentre,,Wingu Africa,,2026-12-17-wingu-safaricom-ethiopia-cloud-mou
+ETH,Tier-3 Cloud Modular Datacenter,Ethiopia,datacentre,,Ethiopian Artificial Intelligence Institute,Tier 3,2024-05-10-eth-visit-to-the-ethiopian-artificial-intelligence-institute
 GAB,ACE Gabon Carrier Hotel Tier III datacenter,Carrier Hôtel neutre Datacenter Tier III,other,,ACE Gabon SA (state-owned),,2026-07-31-gabon-datacenter-tier-iii-avancement-chantier
 GAB,ST Digital Nkok data center,"first national data center, Nkok",datacentre,,ST Digital,Tier III,2026-07-07-gabon-datacenter-inauguration-figures
 GAB,La Poste SA Charbonnages data site,site de La Poste SA,other,,La Poste SA,,2026-09-16-gab-gabonreview-data-center-ia-administration-publique-chine
@@ -906,6 +909,7 @@ GHA,NITA Data Centre Facility,Ghana,other,data centre and network operations cen
 GHA,NITA data centre,Ghana,datacentre,,NITA,Tier III,2024-08-31-gha-nita-gets-three-iso-certifications-at-a-go
 GHA,MTN Ghana data centres,Ghana,other,,MTN Ghana,,2026-12-11-gha-mtn-outage-compensation-package-ussd-anomaly
 GHA,"MTN Ghana Data Centre, Tetteh Quarshie",GHA,other,,MTN Ghana,,2026-12-16-gha-nca-tower-company-requirements
+GHA,PAIX Accra,GHA,datacentre,,PAIX Data Centres,,2025-07-16-gha-bluenode-ai-cloud-launches-at-paix-accra
 GIN,Guinea national data centre (Koloma),Data Center National,other,,"Government of Guinea, Ministry of Communication, Digital Economy and Innovation",,2026-09-15-guinee-amadou-oury-bah-exige-lacceleration-de-la-mise-en-service-du-data-center
 GIN,Guinea national data centre (Koloma),Data Center National,other,,"Government of Guinea, Ministry of Communication, Digital Economy and Innovation",,2026-09-14-gin-guineenews-data-center-national-koloma-operationnalisation
 GIN,Guinea national data centre (Koloma),Data Center National,other,,"Government of Guinea, Ministry of Communication, Digital Economy and Innovation",,2026-09-10-gin-visionguinee-data-center-souverainete-numerique
@@ -1175,6 +1179,7 @@ LBY,"O3 Group Tier III data centre, Benghazi",O3 Benghazi data centre,other,,O3 
 LBY,LITC data centres,Libya,datacentre,,Libyan International Telecommunications Company,Tier III certified,2024-08-09-lby-litc-data-centres-awarded-uptime-tier-iii-certification
 LBY,O3 data centre in Benghazi,Libya,other,,O3 Group,,2026-12-10-lby-o3-980m-medusa-benghazi-data-centre
 LBY,O3 data centre at Benghazi,Libya,other,,O3,,2026-12-14-sahel-new-internet-routes-to-the-sea
+LBY,Ben Salem Technology & AI data centre,Libya,datacentre,,Ben Salem Technology & AI,,2026-06-18-lby-ben-salem-sovereign-data-centre-gpu
 LSO,Project Kobong AI data centre,Project Kobong,other,,Convalt Energy,,2026-08-03-lesotho-approves-kobong-hydropower-ai-data-centre
 LSO,Project Kobong AI data centre,Project Kobong,other,,Convalt Energy,,2026-06-30-lesotho-first-ai-data-center-connectingafrica
 LSO,Project Kobong AI data centre,Project Kobong,other,,Convalt Energy,,2026-06-14-lesotho-tribune-m98bn-kobong-hydropower-ai-data-centre
@@ -1285,6 +1290,7 @@ MAR,"Nexus Core Systems AI factory, Nouaceur",Morocco,other,,Nexus Core Systems,
 MAR,N+ONE Datacenters,Maroc,datacentre,OneCloud managed services,N+ONE Datacenters,,2026-01-07-mar-n-one-et-onecloud-annoncent-la-mise-en-service-dinfrastructures-gpu-au
 MAR,Igoudar Numerique de Dakhla,"Dakhla green data-centre campus, target 500 MW",other,,,,2026-12-15-mar-igoudar-dakhla-data-centre-committee
 MAR,Oracle Cloud Infrastructure Casablanca region,Morocco,datacentre,public cloud region,Oracle,,2026-12-20-xaf-businessday-africa-in-the-cloud-ownership
+MAR,Toubkal,MAR,other,supercomputer,UM6P,,2026-10-31-mar-hicham-el-habti-sept-fonctions-a-l-ocp-et-a-l-um6p
 MDG,PRODIGY Tsimbazaza primary data centre,Data Center principal Tsimbazaza,other,,UGD / PRODIGY (state),,2026-04-21-publication-documents-gres-prodigy-datacenters
 MDG,PRODIGY Iavoloha secondary data centre,Data Center secondaire Iavoloha,other,,UGD / PRODIGY (state),,2026-04-21-publication-documents-gres-prodigy-datacenters
 MDG,STELLARIX data centres (Galaxy Andraharo; Analakely),Nos Datacenters,datacentre,,STELLARIX,"described as Tier III ready, not certified",2025-12-11-stellarix-colocation-housing-antananarivo
@@ -1466,6 +1472,7 @@ MWI,National Data Centre,"National Data Centre, Lilongwe",datacentre,,Government
 MWI,TNM data centres,existing data centres,other,,TNM,,2026-12-09-mwi-namalomba-forex-power-constraints-ai
 MWI,TNM data centres,Malawi,other,,TNM,,2026-12-09-mwi-tnm-ai-credit-scoring-mobile-loans
 MWI,TNM data centres (Lilongwe and Blantyre),two major data centres in Lilongwe and Blantyre,other,,TNM,,2026-12-09-mwi-ai-summit-growth-policy
+MWI,National Data Centre,Malawi,other,,,,2026-08-30-mwi-malawi-advances-digital-transformation-and-national-ai-strategy
 NAM,Armada,Armada datacentre,datacentre,,Paratus,,2026-06-15 Namibia encouraged by Angola on datacentre establishment
 NAM,Virtual Space Data Centre,Virtual Space Data Centre,datacentre,,Airbus and Namibia University of Science & Technology,,2026-06-15 Namibia encouraged by Angola on datacentre establishment
 NAM,National Data Centre (planned),national datacentre,other,,Government of Namibia,,2026-06-15 Namibia encouraged by Angola on datacentre establishment
@@ -1788,6 +1795,9 @@ NGA,MTN Dabengwa,Nigeria,datacentre,,MTN,,2026-12-18-nga-kasi-cloud-los1-initial
 NGA,Ntra by Airtel,Nigeria,datacentre,,Airtel,,2026-12-18-nga-kasi-cloud-los1-initial-capacity
 NGA,21CTL Ikeja Data Centre,Nigeria,datacentre,,21CTL,,2026-12-18-nga-kasi-cloud-los1-initial-capacity
 NGA,AWS Lagos Local Zone,Nigeria,other,local zone of AWS Cape Town region,Amazon Web Services,,2026-12-20-xaf-businessday-africa-in-the-cloud-ownership
+NGA,Kasi Cloud Lekki data centre campus,Nigeria,other,,Kasi Cloud,,2026-12-22-nga-punch-kasi-cloud-lekki-ai-redesign
+NGA,Kasi Cloud Data Centre,NGA,datacentre,Kasi Cloud,Kasi Cloud,,2026-12-24-nga-kasi-cloud-host-financial-data
+NGA,Galaxy Backbone Kano data centre,Nigeria,datacentre,,Galaxy Backbone Limited,IV,2026-12-25-nga-galaxy-backbone-hosts-nitda-director-general-to-assess-data-localisation-readiness-in
 RWA,"AOS data centre, Kigali","AOS data centre, Kigali",other,,AOS,,2026-03-19-water-policy-data-centres-newtimes
 RWA,"Africa Data Centres Kigali (2MW, planned)","Africa Data Centres Kigali (2MW, planned)",other,,Africa Data Centres (Cassava Technologies),,2022-11-28-africa-data-centres-kigali-2mw-data-centre
 RWA,Strettch Cloud,Strettch Cloud,other,,Strettch,,2026-08-26-four-african-cloud-startups-to-watch-2026
@@ -1946,6 +1956,7 @@ STP,Backup data centre for the national digital-identity system,data center e re
 STP,Government data centre (GoSTP),data centre do governo,other,,INIC / Government of STP,,2025-09-17-world-bank-ajuda-memoria-stp-digital-setembro-2025
 STP,Proposed new Tier III government data centre,novo data centre TIER III,other,,Government of STP,"Tier III (option only, est. 4.6m EUR, not built)",2025-09-17-world-bank-ajuda-memoria-stp-digital-setembro-2025
 STP,Centro Nacional de Dados (NDC),STP,other,,INIC,,2025-03-12-stp-bragatv-grupo-erre-resilient-data-centre
+STP,Modular Data Center,STP,other,,,,2025-10-01-stp-sao-tome-and-principe-s-dubai-based-ciu-partners-with-atlas-sovereign
 SWZ,National Data Centre,National Data Centre (NDC),datacentre,,Royal Science and Technology Park (RSTP),,2026-09-28-swz-times-interpol-rstp-incident
 SWZ,National Data Centre,National Data Centre (NDC),datacentre,,Royal Science and Technology Park (RSTP),,2026-09-24-swz-times-national-data-centre-incident
 SWZ,National Data Centre,National Data Centre (NDC),datacentre,,Royal Science and Technology Park (RSTP),,2026-09-23-swz-independentnews-govt-systems-crippled-digital-outages
@@ -1996,6 +2007,7 @@ TCD,Data Center,Chad,other,,government,,2025-12-29-tcd-suivi-du-secteur-des-tele
 TCD,Data center national,Tchad,other,,ADETIC,,2026-02-06-tcd-tchad-un-accord-tripartite-pour-l-audit-du-data-center-signe
 TCD,"Data Center principal and secondaire, N'Djamena",Tchad,other,,state,,2026-08-07-tcd-le-ministre-presente-le-secteur-des-telecommunications-et-du-numerique
 TCD,Datacenter national,TCD,other,,,,2026-11-17-tcd-intelligence-artificielle-le-tchad-sollicite-lappui-de-luit-pour-se-do
+TCD,Datacenter national,Tchad,datacentre,,,,2026-11-18-tcd-le-tchad-sollicite-lappui-de-luit-pour-accelerer-le-developpement-de-l
 TGO,Lomé Data Centre,Lomé Data Centre (LDC),datacentre,,"Société d'Infrastructures Numériques (SIN), state-owned",,"2026-06-02 SIN, ST Digital to deploy cloud services at Lomé data center"
 TGO,Government data centre (Lomé),,datacentre,,Government of Togo,,2024-10-29-togo-top-news-st-digital-launches-its-100-african-cloud-offering
 TGO,cloudstore.africa,Cloud 100% africain,other,VPS,ST Digital,,2024-10-29-togo-top-news-st-digital-launches-its-100-african-cloud-offering
@@ -2067,6 +2079,7 @@ TUN,Tunisie Telecom,Tunisia,datacentre,,,,2025-11-20-tun-liste-des-fournisseurs-
 TUN,Dataxion,Tunisia,datacentre,,,,2025-11-20-tun-liste-des-fournisseurs-cloud-labelises
 TUN,Ooredoo Tunisie,Tunisia,datacentre,,,,2025-11-20-tun-liste-des-fournisseurs-cloud-labelises
 TUN,data center of the Tunisian ministry of higher education,Tunisia,other,,Ministry of higher education,,2024-06-04-tun-we-have-just-completed-the-installation-of-the-new-digital-library-enh
+TUN,Octantis AI/HPC campus,TUN,other,,Octantis,,2026-01-01-tun-grid-ready-ai-capacity-one-subsea-hop-from-marseille
 TZA,National Internet Data Center (Mikocheni),National Internet Data Center,other,,"TTCL, on behalf of the government",,2026-08-05-world-bank-tanzania-digital-dividend
 TZA,Tanzania Internet Exchange (TIX),TIX,other,,hosted at Wingu Africa facility,,2026-04-30-wingu-africa-targets-tanzania-regional-digital-hub
 TZA,Wingu Cloud Exchange (WCX),WCX,datacentre,"Wingu Compute, Kubernetes",Wingu Africa,,2026-04-23-wingu-cloud-exchange-tanzania-lodge-interview
@@ -2516,6 +2529,7 @@ ZAF,Microsoft Azure Johannesburg and Cape Town regions,South Africa,datacentre,p
 ZAF,AWS Cape Town region,South Africa,datacentre,public cloud region,Amazon Web Services,,2026-12-20-xaf-businessday-africa-in-the-cloud-ownership
 ZAF,Oracle Cloud Johannesburg region,South Africa,datacentre,public cloud region,Oracle,,2026-12-20-xaf-businessday-africa-in-the-cloud-ownership
 ZAF,Google Cloud Johannesburg region,South Africa,datacentre,public cloud region,Google,,2026-12-20-xaf-businessday-africa-in-the-cloud-ownership
+ZAF,FirstNet data centre,South Africa,datacentre,,FirstNet,,2026-08-01-zaf-firstcoreai-launches-a-sovereign-ai-factory-in-south-africa
 ZMB,Planned national data center (Huawei co-investment),national data center,other,,Government of Zambia / Huawei,,2026-06-08-zambia-huawei-ai-sovereignty-partnership
 ZMB,National Data Centre,National Data Centre,other,,Infratel,,2025-07-01-data-centre-market-brief-zambia
 ZMB,Liquid/ADC facility,Liquid/ADC facility,other,,Liquid Intelligent Technologies,,2025-07-01-data-centre-market-brief-zambia

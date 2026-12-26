@@ -73,3 +73,5 @@
 {"n": 267, "slug": "2026-12-10-xea-eu-eac-single-digital-market-op-ed", "facts": [], "systems": [], "note": "No data centre in the country named."}
 {"n": 275, "slug": "2026-12-18-xaf-orf-ai-diffusion-india-africa", "facts": [], "systems": [], "note": "No data centre stated."}
 {"n": 285, "slug": "2026-12-21-rwa-satellite-data-strategic-partnerships-drive-rwandas-space-sector-growt", "facts": [], "systems": [{"system": "Mwulire teleport", "country_label": "Mwulire satellite ground station", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "The Tier III certification is for a satellite teleport, not a data centre."}
+{"n": 288, "slug": "2026-06-10-rwa-hinda-ruton-post-on-rwanda-s-national-artificial-intelligence-agency", "facts": [], "systems": [], "note": "The AQS data centre is still being brought online and is not said to serve others."}
+{"n": 289, "slug": "2026-12-02-rwa-specific-procurement-notice-supply-installation-and-commissioning-of-g", "facts": [], "systems": [], "note": "An unnamed co-location facility is only expected as the installation site; no data centre in service is stated."}
