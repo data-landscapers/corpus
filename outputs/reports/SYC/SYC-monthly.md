@@ -1,11 +1,11 @@
 ---
 title: Seychelles — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: SYC
-ledger_rows: 45
+ledger_rows: 46
 not_held: 6
-record: ffd045860746
+record: 39da354d2b58
 ---
 
 # News, Nov – Dec 2026
@@ -57,6 +57,20 @@ Seychelles' 2027 budget estimates propose SCR 186.4 million for the Department o
 **[Seychelles launches five-year roadmap to drive ‘Smart Island Nation’ vision](https://www.nation.sc/articles/33668/seychelles-launches-five-year-roadmap-to-drive-smart-island-nation-vision)** — Seychelles Nation, 19 December 2026
 
 Seychelles launched its Digital and Artificial Intelligence Strategy 2026-2031 in the week to 19 December 2026. The five-year roadmap was prepared with the World Bank Group.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Commission of Inquiry into the border management service agreement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Inquiry examines Travizory contract oversight](https://www.nation.sc/articles/33277/inquiry-examines-travizory-contract-oversight)** — Seychelles Nation, 21 November 2026
+
+Seychelles' Commission of Inquiry into the Travizory border management agreement heard two former officials on 20 November 2026. Alan Renaud, a former principal secretary, said he was unaware that the project's accounting officer had not seen the financial contract signed on 18 March 2021.
 
 </div>
 
