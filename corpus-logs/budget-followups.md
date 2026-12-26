@@ -27,3 +27,4 @@ One line per country, worst first, written on 2026-10-02 from checks A to C of t
 ## Queued by the budget poll
 
 One BUDGET-EXTRACT sitting a line (R106). `budget-watch.py followups` writes them; delete a line in the commit that settles it.
+- **MOZ FY2026** — implementation-report adds released or actual: [[2026-11-01-moz-boletim-iii-divida-publica-trimestre-2026-companion]] (queued 2026-12-25).
