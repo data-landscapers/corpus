@@ -1,10 +1,10 @@
 ---
 title: Sectoral management information systems — News, November – December 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 subject: dpi.mis
 places: DZA; BEN; BWA; BFA; BDI; CMR; CPV; TCD; COM; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 54fef474d7c5
+record: b3d7f91f653d
 ---
 
 # News, Nov – Dec 2026
@@ -2226,6 +2226,20 @@ Zanzibar has launched an information system that records blue economy projects, 
 **[Togo : le gouvernement prépare une refonte de son système de gestion budgétaire et comptable](https://www.togofirst.com/fr/finance/1311-20643-togo-le-gouvernement-prepare-une-refonte-de-son-systeme-de-gestion-budgetaire-et-comptable)** — Togo First, 13 November 2026
 
 Togo's Ministry of Finance issued a call for expressions of interest, reported on 13 November 2026. It seeks a firm to diagnose the state's budget and accounting information system. The firm is to propose a modernisation strategy and roadmap. It is also to propose a prioritised and costed action plan.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Customs database to prevent the diversion of chemicals</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Prévention et lutte contre les risques chimiques : L’ANIAC-Togo juge son bilan 2026 satisfaisant](https://togopresse.tg/prevention-et-lutte-contre-les-risques-chimiques-laniac-togo-juge-son-bilan-2026-satisfaisant/)** — Togo-Presse, 23 December 2026
+
+Togo's chemical weapons authority, ANIAC, reported on 22 December 2026 on its year. It had completed 13 of 15 planned activities. They included work by 20 customs staff on a database. It is meant to stop chemicals being diverted.
 
 </div>
 

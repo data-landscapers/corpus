@@ -1,10 +1,10 @@
 ---
 title: Connectivity — News, November – December 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 subject: infra.connect
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 8b5b914f6e95
+record: adf522544fa5
 ---
 
 # News, Nov – Dec 2026
@@ -266,6 +266,8 @@ Angola plans to raise the number of active Conecta Angola satellite sites from 4
 </div>
 
 </div>
+
+
 
 <div class="monthly-story" markdown="1">
 
@@ -680,6 +682,14 @@ GeoCables measurements show internet connectivity in Chad falling by 75% for abo
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Chad: internet down for 70 min](https://geocables.com/cable-news/chad-connectivity-drop-20261224)** — GeoCables, 24 December 2026
+
+Internet connectivity in Chad fell from 14:20 UTC on 24 December 2026, according to GeoCables measurements. The share of networks answering dropped by 80%, and service returned after 70 minutes. No cause was given.
+
+</div>
+
 </div>
 
 ## Comoros
@@ -963,6 +973,28 @@ Fizi territory in South Kivu has been without phone and internet for more than f
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[RDC : Aimé Boji demande à la Première Ministre d'instruire ses ministres concernés de rétablir les réseaux à Baraka et Fizi](https://rtr-beni.net/rdc-aime-boji-demande-a-la-premiere-ministre-dinstruire-ses-ministres-concernes-de-retablir-les-reseaux-a-baraka-et-fizi/)** — RTR 93.5 MHz, 25 December 2026
+
+The President of DR Congo's National Assembly asked the Prime Minister on 24 December 2026 to have mobile and internet networks restored in Fizi, Baraka and Itombwe. The networks have been cut since 3 July 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Vodacom outage at Mubi and other sites, Walikale territory</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nord-Kivu : Une semaine sans réseau Vodacom, une population coupée du monde](https://www.lifeinfos.net/nord-kivu-une-semaine-sans-reseau-vodacom-une-population-coupee-du-monde-dans-un-pays-aussi-riche/)** — Life Infos Media, 15 December 2026
+
+Mubi, in Walikale territory, North Kivu, had been without Vodacom service for a week. A civil society coordinator said so on 14 December 2026. Other sites were also hit and mobile money transfers were blocked. No official explanation had been given.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1105,6 +1137,20 @@ Vodafone Egypt's sustainability report puts infrastructure investment at EGP 18.
 </div>
 
 ## Equatorial Guinea
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Internet and communications blackout on Annobón</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Internet Society records 838 days of a blackout that keeps Annobón isolated](https://ambolegadu.com/en/annobon-internet-society-registra-838-dias-de-un-apagon-que-mantiene-aislada-a-la-isla/)** — Ambô Legadu, 5 November 2026
+
+On 5 November 2026, Ambô Legadu reported 838 days on the Internet Society's count of the Annobón internet outage, which began on 20 July 2024. That record says the authorities had published no document explaining the cut.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1492,6 +1538,28 @@ The 24th FRATEL annual meeting met in Conakry from 28 to 30 October 2026 on the 
 </div>
 
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Relaunch of Guinée Télécom and restructuring of Areeba</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinée Télécom : « Vous allez entendre de très bonnes nouvelles dans les jours à venir », promet Aly Badra Condé](https://mediaguinee.com/2026/12/guinee-telecom-vous-allez-entendre-de-tres-bonnes-nouvelles-dans-les-jours-a-venir-promet-aly-badra-conde/)** — Mediaguinee, 24 December 2026
+
+Guinea's National Assembly ICT committee asked on 24 December 2026 why the national operator, Guinée Télécom, is still not running after four years of announcements. It heard Guinée Télécom and Areeba. Guinée Télécom's general coordinator said a relaunch depends on investment and institutional support.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Télécommunications/Devant les députés, Mamy Diaby affiche ses ambitions : « Nous voulons d’abord être un très bon deuxième »](https://mediaguinee.com/2026/12/telecommunications-devant-les-deputes-mamy-diaby-affiche-ses-ambitions-nous-voulons-dabord-etre-un-tres-bon-deuxieme/)** — Mediaguinee, 24 December 2026
+
+Areeba Guinée's director general asked a National Assembly committee on 24 December 2026 for a state budget line to restart investment. He said the state-owned operator trails the dominant operator by more than 2,700 sites. He also said it had had no structural investment for over ten years.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 

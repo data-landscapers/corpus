@@ -1,10 +1,10 @@
 ---
 title: Legislation and regulation — News, November – December 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 subject: gov.legislate
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: a071ce483b21
+record: aed11b41486a
 ---
 
 # News, Nov – Dec 2026
@@ -632,6 +632,20 @@ The Agence Congolaise de Presse reported on 17 December 2026 that a member of th
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Revision of the telecommunications law (Law 20-017 of 2020)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC-ARPTIC : face aux divergences entre la Présidence et la Primature, les mouvements citoyens sollicitent l'arbitrage de Félix Tshisekedi](https://actualite.cd/2026/12/25/rdc-arptic-face-aux-divergences-entre-la-presidence-et-la-primature-les-mouvements)** — ACTUALITE.CD, 25 December 2026
+
+A coalition of citizen movements asked President Tshisekedi on 25 December 2026 to settle differences between Presidency and Prime Minister over the telecoms regulator, ARPTIC. It also wants the 2020 telecoms law revised in the National Assembly.
+
+</div>
+
+</div>
+
 ## Egypt
 
 <div class="monthly-story" markdown="1">
@@ -673,6 +687,7 @@ On 3 November 2026 the speaker of Egypt's House of Representatives referred a bi
 Egypt's Financial Regulatory Authority reported over 1.727 million e-KYC verifications in non-bank finance by late October 2026, against 354,000 at the end of 2025. It put registered digital contracts at 862,000, against 190,000. Presenting at Cairo ICT 2026 on 7 November 2026, it said its sandbox had taken 67 applications and moved two to live testing.
 
 </div>
+
 
 </div>
 
@@ -1376,6 +1391,28 @@ Kenya now requires publishers to deposit digital copies of books, under an amend
 **[Court makes it harder to fire workers over social media posts](https://nation.africa/kenya/news/court-makes-it-harder-to-fire-workers-over-social-media-posts-11258710)** — Daily Nation, 23 December 2026
 
 Kenya's Employment and Labour Relations Court held that employers must prove a worker wrote disputed social media posts before dismissal. It awarded a former Central Bank of Kenya employee, sacked in 2018, Sh1.6 million.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Payroll Obligation Bill</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Inside government's new plan to rein in payroll fraud](https://nation.africa/kenya/news/inside-government-s-new-plan-to-rein-in-payroll-fraud--11259416)** — Daily Nation, 23 December 2026
+
+Kenya's Public Service ministry has drafted a Payroll Obligation Bill, Daily Nation reported on 23 December 2026. Officials who withhold statutory deductions would be personally liable; the draft still has to go to Cabinet and Parliament. The minister said most agencies are on the central Human Resources Integrated System.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[How State agencies hired minors, faked birth dates in Sh6.2bn payroll scandal](https://nation.africa/kenya/news/state-agencies-hired-minors-faked-birth-dates-payroll-scandal-11260258)** — Daily Nation, 25 December 2026
+
+Kenya's criminal investigators have sent prosecutors 92 files from a government payroll audit. Fifteen recommend closure, Daily Nation reported on 25 December 2026. The audit flagged Sh6.2 billion in suspected irregular payments. The cases include altered birth dates and shared bank accounts.
 
 </div>
 
@@ -2498,6 +2535,14 @@ Senegalese deputies asked how Meta, Google and TikTok can be made to pay without
 
 </div>
 
+
+<div class="bulletin-item" markdown="1">
+
+**[Code de la publicité : Le texte renvoyé en commission](https://lesoleil.sn/actualites/code-de-la-publicite-le-texte-renvoye-en-commission/)** — Le Soleil, 25 December 2026
+
+Senegal's National Assembly sent the draft Advertising Code back to committee for a second reading on 23 December 2026, at the government's request. Deputies had raised concerns including how to control advertising on Meta, Google and TikTok.
+
+</div>
 
 </div>
 

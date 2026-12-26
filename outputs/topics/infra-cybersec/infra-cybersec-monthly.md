@@ -1,10 +1,10 @@
 ---
 title: Cybersecurity — News, November – December 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 subject: infra.cybersec
 places: DZA; AGO; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GMB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 4671e8a95785
+record: a7b349f46ef4
 ---
 
 # News, Nov – Dec 2026
@@ -565,6 +565,22 @@ Djibouti's communications and telecoms minister, Mohamed Abdoulkader Moussa, spo
 
 </div>
 
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Prosecution of online offences under the Digital Code</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[2.150 vidéos pédocriminelles saisies, des nouveau-nés parmi les victimes](https://www.adi.dj/article/139238)** — Agence Djiboutienne d'Information (ADI), 24 December 2026
+
+Djibouti's gendarmerie said it seized 2,150 child sexual abuse videos from a suspect who was jailed on 24 December 2026. It reported the content to the platforms concerned for removal. A first suspect had been brought before prosecutors two days earlier.
+
+</div>
+
+</div>
+
 ## DR Congo
 
 <div class="monthly-story" markdown="1">
@@ -628,6 +644,20 @@ ESET Middle East and e-finance Egypt signed a memorandum of understanding at Cai
 **[وزير التعليم العالي: تحويل 8 جامعات حكومية إلى الفئة الأولى عالميًا خلال 3 سنوات](https://www.almasryalyoum.com/news/details/4445460)** — Al-Masry Al-Youm, 22 December 2026
 
 Egypt's higher education ministry launched a free high-performance computing cloud for AI research and a university security portal. It is also working on an initiative worth up to EGP 80 billion. The aim is to lift eight public universities to Tier 1 within three years.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Claimed leak of records attributed to six public universities</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[تسريب 7.7 مليون سجل.. تفاصيل أخطر اختراق إلكتروني يضرب 6 جامعات حكومية](https://www.safha1.com/18679)** — الصفحة الأولى, 24 December 2026
+
+About 7.76 million records attributed to six Egyptian public universities circulated on social media, including national ID and passport numbers. The leak has not been independently verified. MP Marwa Borayes filed a briefing request to the communications and higher education ministers, according to a 24 December 2026 report.
 
 </div>
 
@@ -1296,6 +1326,14 @@ Madagascar's electoral commission suspended access to its website as a precautio
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Processus électoral-CENI : Plus de 10 millions d’électeurs inscrits](https://midi-madagasikara.mg/plus-de-10-millions-delecteurs-inscrits/)** — Midi Madagasikara, 24 December 2026
+
+Madagascar's electoral commission reported 10,036,156 registered voters on 23 December 2026, 78% of its target. Its president said cyberattacks had hit the online registration platform, and protective measures were being taken to restart it. The voter list is due to be finalised on 25 April 2027.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1467,6 +1505,20 @@ Mauritius's National Cybersecurity Committee and CERT-MU have urged organisation
 </div>
 
 ## Morocco
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central bank directive on digital operational resilience (Directive 1/W/2026)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Directive n° 1/W/2026 fixant les règles minimales en matière de résilience opérationnelle numérique](https://www.bkam.ma/content/download/854882/9212653/Directive%20n%C2%B01%20W%202026%20-%20R%C3%A8gles%20minimales%20en%20mati%C3%A8re%20de%20r%C3%A9silience%20op%C3%A9rationnelle%20num%C3%A9rique%20des%20ECOA.pdf)** — Bank Al-Maghrib, 5 November 2026
+
+Bank Al-Maghrib issued Directive 1/W/2026 on 5 November 2026, setting minimum digital resilience rules for credit institutions. A major ICT incident must be first notified within four hours of classification, and within 24 hours of detection. The rules take effect 18 months after signature.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1676,6 +1728,14 @@ Namibia's cyber incident response team is investigating a cyberattack on the IT 
 **[NAM-CSIRT URGES FESTIVE SEASON CYBERSECURITY](https://nbcnews.na/node/120639)** — Namibian Broadcasting Corporation, 24 December 2026
 
 Namibia's cyber incident response team detected an attack on the IT systems of the Namibia Water Corporation. Investigators linked it to the ransomware group RansomHouse. The team urged organisations to use multi-factor authentication and update software over the festive season.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[NamWater confirms cyberattack](https://www.namibian.com.na/namwater-confirms-cyberattack/)** — The Namibian, 25 December 2026
+
+Namibia's bulk water supplier, NamWater, has confirmed a cyberattack on its IT systems, identified on 19 December 2026. It says water supply continues and that the national incident response team is helping to investigate.
 
 </div>
 
@@ -2292,6 +2352,34 @@ Truecaller reported on 14 December 2026 that South Africans received an average 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Rain delivery-system security incident</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rain hacked and customer data exposed](https://mybroadband.co.za/news/security/684192-rain-hacked-and-customer-data-exposed.html)** — MyBroadband, 23 December 2026
+
+South African mobile operator Rain told customers that an intruder accessed its delivery-management system on 21 December 2026. Email addresses, physical addresses and ID numbers may have been exposed, but no banking details. Rain took the system offline and reported the incident to the Information Regulator.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Pepkor +MORE loyalty platform breach</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Pepkor security breach exposes data of 1.57 million customers](https://www.citizen.co.za/news/pepkor-security-breach-exposes-data-of-1-57-million-customers/)** — The Citizen, 24 December 2026
+
+An attacker breached Pepkor's +MORE loyalty platform in South Africa on 17 December 2026. The retailer says limited data on 1.57 million customers may be compromised, and 105,187 may have had further details accessed. It says it is engaging with the Information Regulator.
+
+</div>
+
+</div>
+
 ## South Sudan
 
 <div class="monthly-story" markdown="1">
@@ -2453,6 +2541,20 @@ Tanzania's government said numbers used for fraud will be traced back to the age
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bank accounts closed by police over online fraud</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Polisi wafunga akaunti 107 za matapeli, watuhumiwa wakamatwa](https://www.mwananchi.co.tz/mw/habari/kitaifa/polisi-wafunga-akaunti-107-za-matapeli-watuhumiwa-wakamatwa-11260384)** — Mwananchi, 24 December 2026
+
+Tanzania's police said on 24 December 2026 that they had closed 107 bank accounts used by suspected online fraudsters. Suspects, including three foreign nationals, have been arrested and taken to court.
+
+</div>
+
+</div>
+
 ## Togo
 
 <div class="monthly-story" markdown="1">
@@ -2508,6 +2610,20 @@ Togo's cybersecurity agency and Cyber Defense Africa launched mFIN-CERT.tg in Lo
 **[Africa Cyber Hub recrute son futur Directeur Général](http://www.numerique.gouv.tg/actualites/african-cyber-hub-recrute-son-futur-directeur-general)** — République Togolaise (numerique.gouv.tg), 24 December 2026
 
 The Africa Cyber Hub in Lomé is recruiting a director general, according to a December 2026 notice. The pan-African centre has divisions for operations, training and certification, and research.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Claimed ransomware breach of the West African Development Bank (BOAD), Lome</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le groupe de cybercriminels LockBit revendique une attaque contre la BOAD](https://techs.tg/2026/12/25/le-groupe-de-cybercriminels-lockbit-revendique-une-attaque-contre-la-boad/)** — Techs.tg, 25 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+The ransomware group LockBit listed the West African Development Bank on its leak site on 24 December 2026, claiming 257 GB of data. Techs.tg reports that the intrusion has not been independently confirmed.
 
 </div>
 
@@ -2600,6 +2716,20 @@ Zambia's Cyber Security Agency said on 11 December 2026 that it was investigatin
 **[Zambia detects high-risk malware infection](https://cajnewsafrica.com/2026/12/14/zambia-detects-high-risk-malware-infection/)** — cajnewsafrica.com, 14 December 2026
 
 Zambia's Cyber Security Agency warned in December 2026 of CastleRAT malware infections in public and private organisations, including schools. It said some user accounts and login details may have been accessed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Labour ministry website compromise</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Labour ministry website hacked](https://diggers.news/local/2026/12/25/labour-ministry-website-hacked/)** — News Diggers, 25 December 2026
+
+Zambia's Ministry of Labour and Social Security says its official website has been hacked, News Diggers reported on 25 December 2026. It has told the public to disregard content published there.
 
 </div>
 

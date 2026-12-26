@@ -1,10 +1,10 @@
 ---
 title: Registries — News, November – December 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 subject: dpi.registry
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; EGY; SWZ; ETH; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SDN; TGO; TUN; UGA; ZWE
-record: f2a47022a87b
+record: 51c717bb26ad
 ---
 
 # News, Nov – Dec 2026
@@ -110,6 +110,20 @@ Algeria's national property directorate, DGDN, launched a new version of the Fad
 **[CNRC : nouvelle fonctionnalité numérique pour la confirmation de l’authenticité des informations des bénéficiaires effectifs](https://news.radioalgerie.dz/fr/node/102109)** — Radio Algérienne, 22 December 2026
 
 Algeria's commercial register now lets companies confirm their beneficial owner information online through the SIDJILCOM portal. The deadline has been extended to 31 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Census of available economic land</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[11 ولاية معنية بإحصاء العقار الاقتصادي.. الداخلية تتابع تقدم العملية](https://www.echoroukonline.com/11-ولاية-معنية-بإحصاء-العقار-الاقتصادي)** — Echorouk El Yawmi, 24 December 2026
+
+Algeria's interior ministry held a meeting on the census of available economic land in 11 wilayas. Echorouk reported it on 24 December 2026. The review covers data on the national property directorate's platform. The aim is to steer land to investment projects.
 
 </div>
 
@@ -365,7 +379,7 @@ On 9 November 2026 the Comorian health and social protection minister met a Worl
 
 **[Registre social unique : Les autorités locales de Ngazidja sensibilisées](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/registre-social-unique-les-autorit%C3%A9s-locales-de-ngazidja-sensibilis%C3%A9es-.html)** — La Gazette des Comores, 24 December 2026
 
-Comoros has opened a digital enrolment phase for its single social registry, aiming for 100,000 households. More than 80,000 are already registered. Local authorities on Ngazidja were consulted on 23 December 2026.
+Comoros has opened a digital enrolment phase for its single social registry, aiming for 100,000 households. More than 80,000 are already registered. Local authorities on Ngazidja were briefed on it on 23 December 2026.
 
 </div>
 
@@ -1436,6 +1450,23 @@ Tunisia's business register will run its 2027 regularisation amnesty wholly onli
 
 </div>
 
+
+</div>
+
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Warehouse electronic declaration system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزارة التجارة: أكثر من 1000 مخزن ينخرط في منظومة التصريح الإلكتروني](https://www.alchourouk.com/article/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-1000-%D9%85%D8%AE%D8%B2%D9%86-%D9%8A%D9%86%D8%AE%D8%B1%D8%B7-%D9%81%D9%8A-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D8%B5%D8%B1%D9%8A%D8%AD-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A)** — Al Chourouk, 24 December 2026
+
+More than 1,000 warehouses have joined Tunisia's electronic declaration system, according to an Al Chourouk headline of 24 December 2026. At a ministry information day that day, the trade minister called for clear rules and more transparency in storage.
+
+</div>
 
 </div>
 

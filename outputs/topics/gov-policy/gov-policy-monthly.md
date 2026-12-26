@@ -1,10 +1,10 @@
 ---
 title: Strategies, plans and policies — News, November – December 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 subject: gov.policy
 places: DZA; AGO; BEN; BWA; CMR; COM; COG; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 936b96279843
+record: 98b60753c11d
 ---
 
 # News, Nov – Dec 2026
@@ -499,6 +499,14 @@ Egypt's ICT ministry has set aside USD 440,000 for a consultant to draft a natio
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[وزير الاتصالات: زيادة الصادرات الرقمية إلى 12 مليار دولار بحلول 2030](https://www.youm7.com/story/2026/12/24/وزير-الاتصالات-زيادة-الصادرات-الرقمية-إلى-12-مليار-دولار-بحلول/7667452)** — Youm7, 24 December 2026
+
+Egypt's communications minister set out targets to raise digital exports from USD 7.4 billion to USD 12 billion by 2030. A national data-centre strategy in preparation aims for five to seven large centres. The ministry is also working to make up to 1 gigawatt of power available for them.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -555,6 +563,21 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 **[Egypt launches smart cities accreditation system in partnership with ITU](https://egyptian-gazette.com/egypt/egypt-launches-smart-cities-accreditation-system-in-partnership-with-itu/)** — Egyptian Gazette, 21 December 2026
 
 Egypt's telecoms regulator and the International Telecommunication Union launched an accreditation system for smart cities on 21 December 2026. It awards silver, gold and platinum levels, and a New Capital tower received the first platinum certificate.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Second National Human Rights Strategy 2027-2031</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[قانون تداول المعلومات.. أبرز تعهدات الاستراتيجية الوطنية الثانية لحقوق الإنسان](https://www.youm7.com/story/2026/12/25/قانون-تداول-المعلومات-أبرز-تعهدات-الاستراتيجية-الوطنية-الثانية-لحقوق-الإنسان/7666207)** — Youm7, 25 December 2026
+
+Egypt's second National Human Rights Strategy, for 2027 to 2031, pledges to continue studying a law on the circulation of information, Youm7 reported on 25 December 2026. The strategy also adds artificial intelligence and digital privacy to its agenda.
 
 </div>
 
@@ -1665,6 +1688,20 @@ Tanzania's education ministry said it has drawn up separate guidelines on using 
 </div>
 
 ## Togo
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital and AI Compact 2026-2031</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[À Lomé, le réseau Afric’innov repense l’accompagnement des entrepreneurs à l’ère de l’IA](https://www.togofirst.com/fr/formation/0711-20576-a-lome-le-reseau-afric-innov-repense-l-accompagnement-des-entrepreneurs-a-l-ere-de-l-ia)** — Togo First, 7 November 2026
+
+The Afric'innov network of business support bodies met in Lomé from 5 to 7 November 2026 to reconsider its role as AI spreads. Togo First also reports that Togo expects a national supercomputer in the first half of 2027. A computing window for about 30 firms is expected from 2028.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 

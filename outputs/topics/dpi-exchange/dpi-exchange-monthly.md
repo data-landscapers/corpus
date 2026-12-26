@@ -1,10 +1,10 @@
 ---
 title: Data Exchange — News, November – December 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 subject: dpi.exchange
 places: DZA; BEN; BDI; CMR; CPV; TCD; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; NAM; NER; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; ZMB; ZWE
-record: 50b1184303e4
+record: 4392a8e9efb5
 ---
 
 # News, Nov – Dec 2026
@@ -896,6 +896,20 @@ The Higher Education Commission of Mauritius issued Addendum No 2 on 19 November
 **[Protection sociale : la CMR et trois mutuelles s’allient pour simplifier les démarches des bénéficiaires](https://lenew.ma/protection-sociale-cmr-mutuelles-simplification-demarches/)** — LeNew.ma, 26 November 2026
 
 Morocco's civil pension fund CMR signed agreements with three mutual insurers under ACAPS supervision. Beneficiary data will pass directly between them, so members no longer need to supply a pension certificate. Services start in March 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cross-matching of declared income against administrative data</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الضرائب تدقق في معاملات بيع السيارات وتطالب ملزمين بتسوية الوضعيات](https://www.hespress.com/%d8%a7%d9%84%d8%b6%d8%b1%d8%a7%d8%a6%d8%a8-%d8%aa%d8%af%d9%82%d9%82-%d9%81%d9%8a-%d9%85%d8%b9%d8%a7%d9%85%d9%84%d8%a7%d8%aa-%d8%a8%d9%8a%d8%b9-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d9%88-1859467.html)** — Hespress, 23 December 2026
+
+Morocco's tax administration cross-checked vehicle registration and transfer data to find undeclared car trading, Hespress reported on 23 December 2026. It sent notices to 137 taxpayers over more than 620 transfers since 2023, worth about MAD 87.4 million.
 
 </div>
 

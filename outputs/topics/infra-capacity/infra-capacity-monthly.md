@@ -1,10 +1,10 @@
 ---
 title: Technical Capacity — News, November – December 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 subject: infra.capacity
 places: DZA; BFA; BDI; TCD; CIV; GNQ; GHA; KEN; RWA; ZAF
-record: 55bbad9cd4be
+record: 4799010d7f4b
 ---
 
 # News, Nov – Dec 2026
@@ -96,6 +96,20 @@ Chad's finance law authorises the recruitment of 95 technology specialists by co
 </div>
 
 ## Cote d'Ivoire
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National mini-supercomputer</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire : l’accès au calcul, nouveau chantier de la stratégie nationale sur l’IA](https://www.wearetech.africa/fr/fils/actualites/tech/cote-d-ivoire-l-acces-au-calcul-nouveau-chantier-de-la-strategie-nationale-sur-l-ia)** — We are Tech, 17 November 2026
+
+Côte d'Ivoire's digital transition ministry announced an agreement on 16 November 2026 with the AI Skills and Compute Africa foundation. It provides for access to computing capacity for researchers and innovators, with terms and beneficiaries still to be discussed.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 

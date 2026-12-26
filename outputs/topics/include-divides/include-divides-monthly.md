@@ -1,10 +1,10 @@
 ---
 title: Digital divides — News, November – December 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 subject: include.divides
 places: AGO; BFA; CPV; CAF; CIV; COD; ERI; ETH; GHA; KEN; LBR; MLI; MUS; NAM; NGA; SEN; ZAF; SSD; SDN; TZA; ZWE
-record: dad84a1d078f
+record: fd3998100445
 ---
 
 # News, Nov – Dec 2026

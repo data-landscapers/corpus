@@ -1,10 +1,10 @@
 ---
 title: Innovation ecosystem — News, November – December 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 subject: tech.innovate
 places: DZA; BEN; BFA; BDI; CMR; CPV; CAF; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; GMB; GHA; KEN; MWI; MRT; MUS; MAR; NAM; NER; NGA; RWA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 1e026c60790b
+record: 478cffc6977e
 ---
 
 # News, Nov – Dec 2026
@@ -326,6 +326,20 @@ UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerato
 **[Solutions numériques I Massiwakom, «le pari de services numériques à la comorienne»](https://alwatwan.net/societe/solutions-numériques-i-massiwakom,-«le-pari-de-services-numériques-à-la-comorienne».html)** — Al-Watwan, 15 December 2026
 
 Comorian entrepreneur Tourki Mohamed Ali is building digital services through Massiwakom, including home delivery, medical appointment booking and online tourism services. He estimates that more than 1,000 people use the platform. Adapting to local conditions remains a challenge, he said.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Hachiri remote-assistance centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Téléassistance I Hachiri, un centre d’assistance à distance au service des personnes vulnérables](https://alwatwan.net/societe/t%C3%A9l%C3%A9assistance-i-hachiri%2C-un-centre-d%E2%80%99assistance-%C3%A0-distance-au-service-des-personnes-vuln%C3%A9rables.html)** — Al-Watwan, 24 December 2026
+
+Hachiri, a remote-assistance centre in Comoros, plans to support elderly, ill and less mobile people and children, Al-Watwan reported on 24 December 2026. Its plans include home camera units, alert bracelets and location tracking.
 
 </div>
 
@@ -931,6 +945,21 @@ La Turbine, the incubator of ER Group in Mauritius, ran its 2026 Innovation Chal
 **[Monsieur Ahmed Rahhou a pris part à l’inauguration d’IMPACT M by Fondation Al Mada](https://mmsp.gov.ma/fr/actualites/monsieur-ahmed-rahhou-pris-part-%C3%A0-l%E2%80%99inauguration-d%E2%80%99impact-m-fondation-al-mada-une-nouvelle-plateforme-d%C3%A9di%C3%A9e-%C3%A0-l%E2%80%99accompagnement-et-%C3%A0-l%E2%80%99acc%C3%A9l%C3%A9ration-des-startups-marocaines)** — Ministère de la Transition numérique (mmsp.gov.ma), 15 December 2026
 
 Morocco's digital transition ministry signed a partnership agreement with the Al Mada Foundation on 15 December 2026. It was signed at the Casablanca launch of the IMPACT M startup platform and aims to widen startups' access to markets.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Technopark strategy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Morocco’s Technopark Board tasks management to develop new strategy to boost startup growth](https://techreviewafrica.com/news/9012/moroccos-technopark-board-tasks-management-to-develop-new-strategy-to-boost-startup)** — Tech Review Africa, 25 December 2026
+
+The board of Technopark Morocco has asked its chief executive to draft a new strategy. The report is dated 25 December 2026. The strategy is to improve startups' access to markets and finance. It returns to the board for approval.
 
 </div>
 

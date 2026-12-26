@@ -1,10 +1,10 @@
 ---
 title: Digital Identity and CRVS — News, November – December 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 subject: dpi.id
 places: AGO; BEN; BWA; BFA; CPV; COM; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: b631adca54c8
+record: cff28f7b9ddc
 ---
 
 # News, Nov – Dec 2026
@@ -443,6 +443,20 @@ Egypt's Financial Regulatory Authority sandbox extended by three months the live
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Financial Regulatory Authority decrees on digital identification in non-bank finance</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[4 موافقات جديدة دفعة واحدة.. الرقابة المالية توسع خريطة الفينتك فى مصر](https://www.youm7.com/story/2026/12/24/4-موافقات-جديدة-دفعة-واحدة-الرقابة-المالية-توسع-خريطة-الفينتك/7667191)** — Youm7, 24 December 2026
+
+Egypt's Financial Regulatory Authority approved four companies to use financial technology in non-bank finance, Youm7 reported on 24 December 2026. The approvals cover custody, securities and bond brokerage and consumer finance. The firms will use outside providers for electronic or digital identity verification.
+
+</div>
+
+</div>
+
 ## Equatorial Guinea
 
 <div class="monthly-story" markdown="1">
@@ -691,6 +705,28 @@ Ghana's TraffiTech-GH system will cover drink-driving, parking, roadworthiness a
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic number plate system (DVLA)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[DVLA has no record of exact registered vehicles in Ghana; the data is missing - DVLA boss Kotey discloses why new registration, plates is necessary](https://www.graphic.com.gh/news/general-news/dvla-has-no-record-of-exact-registered-vehicles-in-ghana-the-data-is-missing-dvla-boss-kotey-discloses-why-new-registration-plates-is-necessary.html)** — Graphic Online, 25 December 2026
+
+The head of Ghana's Driver and Vehicle Licensing Authority said on 24 December 2026 that some vehicle records are missing. He said he does not know how many vehicles are on the roads. The authority plans to re-register existing vehicles by the end of 2028.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[DVLA to charge GH¢400 for new RFID smart vehicle number plates from February 1, 2027, current plates cost average GH¢200](https://www.graphic.com.gh/news/general-news/dvla-to-charge-ghc400-for-new-smart-number-plates-from-february-2027.html)** — Graphic Online, 25 December 2026
+
+Ghana's new radio-tagged number plates will cost GH¢400 from 1 February 2027, the vehicle licensing authority's chief said on 24 December 2026. New registrations come first. Replacement for existing vehicles is expected to finish by December 2028.
+
+</div>
+
+</div>
+
 ## Guinea
 
 <div class="monthly-story" markdown="1">
@@ -910,6 +946,20 @@ Liberia's House of Representatives imposed contempt sanctions on Contec Global o
 </div>
 
 ## Libya
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Birth and death registration coverage</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[تقرير الإحصاءات الحيوية 2026 م النصف سنوي](https://seha.ly/media/statistics_reports/vital-statistics-report_2026lhaZ3H1.pdf)** — Health Information and Documentation Centre, Ministry of Health (Libya), 16 December 2026
+
+Libya's health ministry, working with the Civil Registry Authority, published its vital statistics report for the first half of 2026. The report, posted on 16 December 2026, covers births, deaths and population by municipality.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 

@@ -1,10 +1,10 @@
 ---
 title: National statistics — News, November – December 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 subject: data.statistics
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; GNQ; SWZ; ETH; GAB; GHA; GIN; LSO; LBY; MDG; MWI; MLI; MRT; MOZ; NAM; NER; NGA; STP; SEN; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
-record: 1410a787fdf8
+record: 78373b25d31c
 ---
 
 # News, Nov – Dec 2026
@@ -669,6 +669,21 @@ Libya's Supreme Technical Committee of the National Information System held its 
 **[ليبيا تخطو نحو اعتماد التصنيف الدولي الموحد للأنشطة الاقتصادية](https://alwasat.ly/news/488545)** — Alwasat (Bawabat Al-Wasat), 14 December 2026
 
 Libya began training on 14 December 2026 to adopt the fifth revision of the international classification of economic activities. The Economic Commission for Africa is supporting it. The course includes a trial artificial intelligence tool for classifying activities.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Vital statistics report from civil registration records</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[«التوثيق الصحي»: عدد سكان ليبيا يتجاوز 9.3 مليون نسمة](https://alwasat.ly/news/489681)** — Alwasat (Bawabat Al-Wasat), 25 December 2026
+
+A Libyan health ministry report published in December 2026 puts the population at 9,328,631 in the first half of 2026. The figure for 2025 was 9,249,609. The report was prepared with the Civil Registry Authority.
 
 </div>
 

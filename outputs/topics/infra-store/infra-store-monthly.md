@@ -1,10 +1,10 @@
 ---
 title: Data Storage — News, November – December 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 subject: infra.store
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; COM; COD; EGY; SWZ; ETH; GHA; KEN; LSO; MUS; MAR; MOZ; NGA; SEN; SYC; ZAF; SDN; TZA; TGO
-record: bc8e47b63742
+record: 153180b37c63
 ---
 
 # News, Nov – Dec 2026
@@ -415,7 +415,7 @@ Eswatini's government switched off 16 systems hosted at the Royal Science and Te
 
 **[NO DATA COMPROMISED IN RSTP CYBERATTACK – SAVANNAH](https://eswatinipositivenews.online/no-data-compromised-in-rstp-cyberattack-savannah/)** — Eswatini Positive News, 1 December 2026
 
-Eswatini's ICT minister told the Senate on 30 November 2026 that no data was compromised in the recent cyberattack on the Royal Science and Technology Park data centre. He said government is procuring a replacement for its ageing system. He cited budget limits.
+Eswatini's ICT minister told the Senate on 30 November 2026 that no data was compromised in the recent cyberattack on the Royal Science and Technology Park data centre. She said government is procuring a replacement for its ageing system. She cited budget limits.
 
 </div>
 

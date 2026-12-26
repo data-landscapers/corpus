@@ -1,10 +1,10 @@
 ---
 title: AI — News, November – December 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 subject: tech.ai
-places: DZA; BEN; BWA; BFA; CMR; CPV; TCD; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 8f5c8a65dd9b
+places: DZA; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 17a3467f2001
 ---
 
 # News, Nov – Dec 2026
@@ -22,7 +22,11 @@ record: 8f5c8a65dd9b
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cape-verde">Cape Verde</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#central-african-republic">Central African Republic</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#chad">Chad</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#comoros">Comoros</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -120,6 +124,20 @@ Algeria's health minister installed a National Commission on Artificial Intellig
 </div>
 
 ## Benin
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">esacode Fon speech-recognition model (reco-fon)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fon (Fongbe) speech recognition (esacode)](https://huggingface.co/esacodeorg/reco-fon)** — esacode, 1 November 2026
+
+In November 2026, esacode listed a tone-aware speech-to-text model for Fon, spoken in Benin, on Hugging Face. The developer reports a 16.0% word error rate, and access is granted on request.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -276,6 +294,14 @@ Sahal Tech Innovation Labs of Burkina Faso signed an agreement with Old Rock Gro
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Pour que l’IA parle mooré et dioula, Sahal Tech Innovation Labs lance SALDP](https://saldp.com/)** — Sahal Tech Innovation Labs, 3 December 2026
+
+Sahal Tech Innovation Labs launched SALDP in Ouagadougou on 3 December 2026 to build language data for AI. Its first phase collects consented, paid speech in Mooré and Dioula, with the data hosted in Burkina Faso.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -416,6 +442,22 @@ The council overseeing Cabo Verde's public broadcaster RTC adopted guidelines fo
 
 </div>
 
+## Central African Republic
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Umuganda Sango speech-data collection</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RCA AI Pioneers : collecte de données en sango pour l'inclusion numérique](https://www.linkedin.com/feed/update/urn:li:activity:7528074036770336769)** — RCA AI Pioneers, 16 November 2026
+
+In November 2026, RCA AI Pioneers invited Central African speakers of Sango to record, check and transcribe speech for a project run with Digital Umuganda. The contributions are paid, and participants need only a smartphone and an internet connection.
+
+</div>
+
+</div>
+
 ## Chad
 
 <div class="monthly-story" markdown="1">
@@ -441,6 +483,22 @@ Chad began drafting a National Digital Transformation Strategy on 4 November 202
 **[Chad Eyes ITU-Backed AI Lab to Build Local Capacity](https://www.ecofinagency.com/news-digital/2411-61140-chad-eyes-itu-backed-ai-lab-to-build-local-capacity)** — Ecofin Agency, 24 November 2026
 
 Chad's telecoms minister, Haliki Choua Mahamat, sought ITU support under its GENIE.AI initiative to set up an AI for Good Lab-Tchad. The plan includes a developer sandbox, public-sector AI computing and a backup at the national data centre. He raised it with incoming BDT director Nele Leosk at PP-26 in Doha, in the week before 24 November 2026.
+
+</div>
+
+</div>
+
+## Comoros
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Rifai Comorian language models</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nous avons le plaisir de vous annoncer la publication de nos premiers modèles pour le comorien.](https://fr.linkedin.com/posts/rif-ai_ia-nlp-comores-activity-7538213139532648448-ODZY)** — Rifai, 14 December 2026
+
+On 14 December 2026, Rifai opened its first Comorian language models for testing, with an API. They cover translation between French and Comorian, speech recognition and speech synthesis.
 
 </div>
 
@@ -499,6 +557,20 @@ Côte d'Ivoire's agricultural research and advisory fund, FIRCA, signed a partne
 </div>
 
 ## DR Congo
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SautiLM offline mobile language models (Bbadha and Congolese Swahili)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SautiLM-Forge](https://github.com/sautilm/SautiLM-Forge)** — SautiLM Research, 1 November 2026
+
+SautiLM Research, based in Bunia, has published the code it uses to build small offline language models for mobile phones, dated November 2026. The work starts with Bbadha and Congolese Swahili, and the code carries an Apache-2.0 licence.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -763,6 +835,20 @@ Ethiopia's Addis AI, founded in 2023, builds speech and text models for seven Af
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Dataset.ET open speech data and Hohe models</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Impact and results · Dataset.ET](https://dataset.et/impact)** — Dataset.ET, 1 December 2026
+
+Dataset.ET, an Ethiopian community project, reports six Amharic AI models in production as of December 2026. It gives a 16.1% word error rate for its speech recognition on unseen speakers. It also lists open speech datasets in Amharic and Afaan Oromoo.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Mella Agent AI assistant</p>
 
 <div class="bulletin-item" markdown="1">
@@ -882,6 +968,20 @@ Ghana's police say road crashes fell 29.6% year on year in November 2026, from 1
 
 </div>
 
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">FEF-AI4SD project (French Embassy, KNUST, Ghana Atomic Energy Commission)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[FEF-AI4SD Project Closes After Two Years of Transformative Impact](https://rail.knust.edu.gh/fef-ai4sd-project-closes-after-two-years-of-transformative-impact/)** — Responsible Artificial Intelligence Lab, KNUST, 17 November 2026
+
+KNUST's Responsible AI Lab reported in November 2026 that a two-year AI project backed by France had ended. It produced assistive technologies for people with disabilities, as well as tools for crop disease detection and electricity demand forecasting.
+
+</div>
 
 </div>
 
@@ -1396,6 +1496,42 @@ Madagascar told the World Artificial Intelligence Cooperation Organization counc
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">luso-mt Chichewa and Tumbuka translation models (Rexplore Research Labs)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[luso-mt: Technical Report](https://rexplore.ai/reports/luso-mt-technical-report.pdf)** — Rexplore Research Labs, 25 November 2026
+
+Rexplore Research Labs of Lilongwe published a technical report on 25 November 2026 on its luso-mt translation models for Chichewa and Tumbuka. It sets out the compact models' sizes and test scores, built for use on devices.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[luso-mt-3b: 2.9B-Parameter Model for Chichewa and Tumbuka Translation](https://www.linkedin.com/posts/rexplore-ai_luso-mt-technical-report-activity-7532162821758021633-4VGW)** — Rexplore Labs, 27 November 2026
+
+Rexplore Labs released luso-mt-3b, a 2.9B-parameter model translating between English, Chichewa and Tumbuka, in November 2026. It is free under Apache-2.0, including for commercial use. The company reports better scores than Meta's NLLB-200 600M in three of four directions.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mawu 1.0 Chichewa speech recognition model (AI Malawi)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Today we launched Mawu 1.0, a Chichewa speech recognition model](https://www.linkedin.com/posts/joseph-kapalamula-45b8bb245_today-we-launched-mawu-10-a-chichewa-speech-activity-7534589630541889537-fK4m)** — Joseph Kapalamula (LinkedIn), 4 December 2026
+
+Joseph Kapalamula announced Mawu 1.0, a Chichewa speech recognition model, in December 2026. The 300-million-parameter model was trained on 256 hours of speech. It records a 53.2% word error rate on real Malawian conversation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">AI Collaborative: Health (AIC:H)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1741,6 +1877,20 @@ The 2026 Ayre Index, reported on 6 November 2026, ranks Mozambique 44th of 56 Co
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">CATfrica platform for Mozambican languages in AI</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Investigador moçambicano Felermino Ali cria CATfrica para levar línguas nacionais à inteligência artificial](https://vozdoindico.com/noticia/investigador-mocambicano-felermino-ali-cria-catfrica-para-levar-linguas-nacionais-a-inteligencia-art)** — Voz do Índico, 1 December 2026
+
+Felermino Ali, a lecturer at Universidade Lúrio, has launched the CATfrica platform to bring Mozambican languages into AI, Voz do Índico reported in December 2026. The pilot work is on Emakhuwa.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">World Artificial Intelligence Cooperation Organization membership</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1916,6 +2066,20 @@ The Rwanda Artificial Intelligence Agency invited quotations on 2 December 2026 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">GPU compute servers for the Rwanda AI Agency</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Specific Procurement Notice: Supply, Installation and Commissioning of GPU Compute and Related Infrastructure](https://raia.rw/opportunities/specific-procurement-notice-supply-installation-and-commissioning-of-gpu-compute-and-related-infrastructure/)** — Rwanda AI Agency, 2 December 2026
+
+The Rwanda AI Agency invited bids on 2 December 2026 for five GPU servers. The order covers shared storage, networking and three years of warranty support. A World Bank project preparation grant funds it. The equipment is expected to be hosted in Kigali.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">AI use among young Rwandans (African Youth Survey)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2082,6 +2246,20 @@ The cooperative finance confederation CIF gave its regional hackathon prize to Y
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">MAAN AI SMS chat service (Telesom, Somaliland)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Launching Innovation. Sharing Insights. Inspiring Tomorrow’s Leaders. Somaliland Tech Expo 2026](https://www.linkedin.com/posts/eng-cabdirisaaq-xuseen-guled_somalilandtechexpo2026-maanai-telesom-activity-7523280845084954625-FGOy)** — Abdirizak Hussein (LinkedIn), 3 November 2026
+
+Telesom launched MAAN AI at the Somaliland Tech Expo 2026, according to a participant's post of 3 November 2026. The service offers AI chat by SMS without an internet connection, and the post calls it Somaliland's first.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">National AI Hub at the SIMAD AI Institute</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2103,6 +2281,20 @@ SIMAD University laid the foundation stone on 5 November 2026 for a building to 
 **[Can AI data centres help power underserved African communities?](https://www.climatechangenews.com/2026/11/16/can-ai-data-centres-help-power-underserved-african-communities/)** — Climate Home News, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Somalia, Uganda and Sierra Leone endorsed the COP31 presidency's voluntary pledge on AI and climate at the UN climate summit in Antalya on 16 November 2026. Nine countries and more than 40 companies had signed it. Signatories commit to powering AI infrastructure sustainably, and the pledge calls for computing access for developing countries.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">OGAAL SIMAD Chat university assistant</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Official Launch of OGAAL SIMAD Chat](https://ai.simad.edu.so/official-launch-of-ogaal-simad-chat/)** — SIMAD AI Institute, 16 November 2026
+
+SIMAD AI Institute in Mogadishu announced OGAAL SIMAD Chat, an AI assistant that answers questions about university services. The assistant was launched on 3 September 2026 for students and other members of SIMAD University.
 
 </div>
 
@@ -2394,6 +2586,20 @@ Sudan's Data and Artificial Intelligence Authority is building a shared AI labor
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Dialectal AI Sudanese Arabic voice assistant</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Dialectal AI Now Open to Public for Sudanese Arabic Conversations](https://www.linkedin.com/posts/amdmakki_dialectal-conversational-ai-starting-with-activity-7538663581693939712-Aw0J)** — Ahmed Makki (LinkedIn), 15 December 2026
+
+Ahmed Makki opened the first public trial version of Dialectal AI on 15 December 2026. Users can hold real-time spoken conversations with it in Sudanese Arabic.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">World Artificial Intelligence Cooperation Organization membership</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2417,6 +2623,22 @@ Sudan took part in the first council meeting of the World AI Cooperation Organis
 
 
 
+
+<div class="bulletin-item" markdown="1">
+
+**[Jamii LLM: Breaking language barriers, unlocking opportunities](https://dailynews.co.tz/jamii-llm-breaking-language-barriers-unlocking-opportunities/)** — Daily News, 14 December 2026
+
+A Daily News column of 14 December 2026 discusses Jamii LLM, a language model. It was launched at Tanzania's second AI Forum, held from 7 to 9 December. The column argues that it can make AI more relevant locally. It also considers the safeguards needed.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[IGF 2026 Day 1 CR 3 OF #10 Lost in Translation? Advancing African Language Integration](https://intgovforum.org/en/content/igf-2026-day-1-cr-3-of-10-lost-in-translation-advancing-african-language-integration)** — Internet Governance Forum, 15 December 2026
+
+An Internet Governance Forum session in December 2026 discussed bringing African languages, including Swahili, onto digital platforms. Speakers included Tanzanian officials and media companies. The session heard that Tanzania had launched the Kiswahili model Jamii LLM and was building an AI institution in Dodoma.
+
+</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -2500,6 +2722,21 @@ The Ayre Think Tank published an AI readiness index at the Commonwealth summit i
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Voix du Togo national-languages speech and translation platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo Launches National Effort to Build AI Data in Local Languages](https://cega.berkeley.edu/feature/togo-launches-national-effort-to-build-ai-data-in-local-languages/)** — CEGA, 15 December 2026
+
+Togo's digital ministry launched Voix du Togo in October 2026 to collect speech and text data in Ewe, Kabiyè and Moba. CEGA reported on 15 December that targets for validated speech and translated sentences had been met for Ewe and Kabiyè. Moba stood at 12%.
+
+</div>
+
+</div>
+
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Yodi Score AI credit scoring for microfinance</p>
@@ -2556,6 +2793,20 @@ Tunisia's agriculture ministry reviewed the Aqua Min 360 app at a working sessio
 **[محكمة المحاسبات: المصادقة على استراتيجية لتوظيف الذكاء الاصطناعي و ورقمنة الأرشيف](https://www.alchourouk.com/article/%D9%85%D8%AD%D9%83%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%AF%D9%82%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D9%84%D8%AA%D9%88%D8%B8%D9%8A%D9%81-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%88-%D9%88%D8%B1%D9%82%D9%85%D9%86%D8%A9-%D8%A7%D9%84%D8%A3%D8%B1%D8%B4%D9%8A%D9%81)** — Al Chourouk, 24 November 2026
 
 Tunisia's Court of Audit has approved a strategy for using AI that covers 46 possible use cases, its deputy first president Fadhila Gargouri told a joint plenary of both chambers on 24 November 2026. The strategy sits alongside an integrated information system, archive digitisation and risk-management teams. The plenary was debating the court's 2027 budget.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Dalanda Tunisian-dialect AI assistant</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Dalanda is finally live!](https://www.linkedin.com/posts/seneca-innovation-center_dalanda-is-finally-live-an-ai-that-activity-7532001588253753345-Q-5D)** — Seneca Innovation Center, 27 November 2026
+
+Tunisia's Seneca Innovation Center announced in November 2026 that Dalanda, an open-source AI chatbot for Derja, is live. It reads the dialect in Arabic script or Arabizi, with French words mixed in.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: MoUs and other agreements — News, November – December 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 subject: finance.mou
 places: BEN; BWA; BDI; CAF; CIV; COD; EGY; KEN; MUS; MOZ; NGA; SEN; ZAF; TZA; TUN; ZWE
-record: 9ba1c03a55fe
+record: c6cbc2460aeb
 ---
 
 # News, Nov – Dec 2026

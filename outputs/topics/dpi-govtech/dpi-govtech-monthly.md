@@ -1,10 +1,10 @@
 ---
 title: Other GovTech and e-Gov — News, November – December 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 subject: dpi.govtech
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: fda2ffd2bc2a
+record: 308e3b2c792f
 ---
 
 # News, Nov – Dec 2026
@@ -261,6 +261,20 @@ Algeria's public equipment fund, CNED, has issued an international tender for an
 **[وزير العمل يكشف حصيلة القطاع.. 434 ألف عملية تنصيب و256 خدمة رقمية](https://www.echoroukonline.com/%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d9%8a%d9%83%d8%b4%d9%81-%d8%ad%d8%b5%d9%8a%d9%84%d8%a9-%d8%a7%d9%84%d9%82%d8%b7%d8%a7%d8%b9-434-%d8%a3%d9%84%d9%81-%d8%b9%d9%85%d9%84)** — Echorouk El Yawmi, 14 December 2026
 
 Algeria's labour minister told a parliamentary committee that the sector now offers 256 digital services. He said work is under way to add artificial intelligence to its applications and platforms. He also reported 434,000 job placements.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Religious affairs ministry recruitment portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزارة الشؤون الدينية تُطلق بوابة إلكترونية للتوظيف والمسابقات](https://www.echoroukonline.com/وزارة-الشؤون-الدينية-تُطلق-بوابة-إلكت)** — Echorouk El Yawmi, 23 December 2026
+
+Algeria's Ministry of Religious Affairs and Endowments has launched a portal for its recruitment competitions at tawdif.marw.dz, according to a report of 23 December 2026. Candidates can read competition notices and register online.
 
 </div>
 
@@ -1177,6 +1191,14 @@ Djibouti will host the second African Forum of Official Gazettes on 16 and 17 De
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Les citoyens africains doivent avoir accès à leur droit](https://magazinedelafrique.com/politique/les-citoyens-africains-doivent-avoir-acces-a-leur-droit/)** — New African - le Magazine de L'Afrique, 21 December 2026
+
+Thirty countries attended the second African forum of official gazettes on 16 and 17 December 2026, hosted by Djibouti. In an interview, Djibouti's government secretary general discusses a proposed common charter and the role of AI. A Djiboutian platform for legal notices is planned for early 2027.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2059,6 +2081,52 @@ Ghana Immigration Service said in December 2026 that evisa.immigration.gov.gh is
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">National Lottery Authority digital lottery contract with KGL Technology</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government renegotiates NLA-KGL deal to secure improved financial returns for the State](https://channelonenewsonline.com/wp-content/uploads/2026/12/NLA-KGL-RENEGOTIATED-DEAL-PRESS-STATEMENT.pdf)** — Office of the Attorney-General and Ministry of Justice, Ghana, 23 December 2026
+
+Ghana's Attorney-General said on 23 December 2026 that the digital lottery agreement between the National Lottery Authority and KGL Technology had been renegotiated. The authority is to receive half of gross gaming revenue from the 5/90 games KGL operates. It also gains real-time access to every transaction.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government renegotiates NLA-KGL contract, secures half of lotto revenue for Ghana](https://www.graphic.com.gh/news/general-news/government-renegotiates-nla-kgl-contract-secures-half-of-lotto-revenue-for-ghana.html)** — Graphic Online, 24 December 2026
+
+Ghana's Attorney-General announced renegotiated digital lottery terms between the National Lottery Authority and KGL Technology on 23 December 2026. The terms give the Authority half of gross gaming revenue from the 5/90 games KGL runs, against about 5.2% under the 2024 agreement. They also give it real-time access to every transaction.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[KGL rejects Government’s claims of new NLA Deal, insists renegotiations are ongoing](https://www.myjoyonline.com/kgl-rejects-governments-claims-of-new-nla-deal-insists-renegotiations-are-ongoing/)** — MyJoyOnline, 24 December 2026
+
+KGL Technology said on 24 December 2026 that it had signed no new agreement or term sheet with Ghana's National Lottery Authority. The Attorney-General had announced renegotiated digital lottery terms the day before. KGL said talks continue and its existing contract still applies.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[KGL says it has not signed the new lotto deal the government announced](https://3news.com/business/economy/kgl-not-signed-nla-lotto-deal)** — 3News, 24 December 2026
+
+The Director-General of Ghana's National Lottery Authority put the renegotiation with KGL Technology at about 90% complete, 3News reported on 24 December 2026. He said an agreement still had to be signed before the Authority receives its larger share. KGL says it has signed nothing new.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[No new five-year agreement signed with NLA – KGL Consultant counters AG](https://www.citinewsroom.com/2026/12/no-new-five-year-agreement-signed-with-nla-kgl-consultant-counters-ag/)** — Citi Newsroom, 25 December 2026
+
+A senior consultant to KGL Technology denies that it has signed a new five-year agreement with Ghana's National Lottery Authority. He cites an Attorney-General letter of 22 December 2026. As reported, it called the enclosed documents drafts until executed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Police drone monitoring of crowded markets</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2288,6 +2356,7 @@ Smartmatic has asked Kenya's procurement review board to suspend the award of a 
 Kenya's electoral commission and Miru Systems defended a KSh14.3 billion election technology award against complaints by Smartmatic and Laxton, Daily Nation reported on 20 December 2026. They cite a lower evaluated cost. The procurement review board set a hearing for 22 December.
 
 </div>
+
 
 </div>
 
@@ -2784,6 +2853,14 @@ Madagascar's Ministry of Higher Education and Scientific Research has put its e-
 **[E-COURRIER eto amin’ny MESUPRES : Mitohy ny fampiofanana](https://www.mesupres.gov.mg/actualites/detail/659)** — Ministère de l'Enseignement Supérieur et de la Recherche Scientifique (MESUPRES), 18 December 2026
 
 Madagascar's higher-education ministry trained university staff on its e-Courrier document platform from 11 to 18 December 2026. Anosy University is next.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Oniversiten’Anôsy : Mitohy ny fampahafantarana sy fampiofanana momba ny sehatra e-Courrier](https://mesupres.gov.mg/actualites/detail/662)** — MESUPRES (Ministry of Higher Education and Scientific Research, Madagascar), 22 December 2026
+
+Madagascar's higher education ministry completed training for Anosy University staff on its e-Courrier document platform on 22 December 2026. The platform is meant to make official correspondence easier to handle and track.
 
 </div>
 
@@ -3336,6 +3413,28 @@ Morocco's Interior Minister, in a written parliamentary reply reported on 16 Dec
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">IT equipment for the new Ibn Sina university hospital, Rabat</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[صفقة لتعزيز رقمنة مستشفى ابن سينا](https://www.hespress.com/%d8%b5%d9%81%d9%82%d8%a9-%d9%84%d8%aa%d8%b9%d8%b2%d9%8a%d8%b2-%d8%b1%d9%82%d9%85%d9%86%d8%a9-%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%89-%d8%a7%d8%a8%d9%86-%d8%b3%d9%8a%d9%86%d8%a7-1858017.html)** — Hespress, 18 December 2026
+
+The Rabat-Salé-Kénitra territorial health group awarded INFRALUM a lot worth MAD 1,210,500, Hespress reported on 18 December 2026. The work will link the group's facilities by optical fibre to the new Ibn Sina hospital.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[صفقات بأكثر من 113 مليون درهم لتجهيز وتسيير مستشفى ابن سينا بالرباط](https://www.hespress.com/%d8%b5%d9%81%d9%82%d8%a7%d8%aa-%d8%a8%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-113-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d8%b1%d9%87%d9%85-%d9%84%d8%aa%d8%ac%d9%87%d9%8a%d8%b2-%d9%88%d8%aa%d8%b3%d9%8a-1860835.html)** — Hespress, 24 December 2026
+
+The Rabat-Salé-Kénitra territorial health group has put out tenders estimated at MAD 113.3 million for the new Ibn Sina university hospital, Hespress reported on 24 December 2026. They include MAD 43.5 million of computer equipment.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Khadamat public prosecution online services platform</p>
 
 <div class="bulletin-item" markdown="1">
@@ -3380,6 +3479,21 @@ Morocco's administrative reform minister told the House of Councillors on 15 Dec
 **[محامون متوجسون من التصويت الإلكتروني](https://assabah.ma/972883.html)** — Assabah, 23 December 2026
 
 Some Casablanca lawyers have objected to a company running electronic voting in the bar council elections on 25 December 2026. They cite hacking risk, doubts over legality and the handling of members' personal data under Law 09-08.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GID Fournisseurs supplier service (treasury)</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[هجمات سيبرانية تدفع لتعزيز التدابير الإحترازية للخدمات الرقمية بالخزينة العامة للمملكة ومديرية الضرائب](https://rue20.com/1054732.html)** — Rue20, 23 December 2026
+
+Morocco suspended some Treasury and tax platforms for a few hours at night after detecting cyberattacks, Rue20 reported on 23 December 2026. It cited a source at the economy and finance ministry. The services returned to normal ahead of tax deadlines on 31 December.
 
 </div>
 
@@ -5033,6 +5147,34 @@ Tunisia's order of pharmacists is to launch APOTHICARE, its official free app, o
 **[الرئيس المدير العام للوكالة العقارية الصناعية لـ"الصباح نيوز ": نعمل على أن تكون المناطق الصناعية ذكية ومستدامة](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d8%ac%d9%87%d8%a7%d8%aa/1130022-%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d9%85%d8%af%d9%8a%d8%b1-%d8%a7%d9%84%d8%b9%d8%a7%d9%85-%d9%84%d9%84%d9%88%d9%83%d8%a7%d9%84%d8%a9-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d9%8a%d8%a9-4/)** — Assabah News, 22 December 2026
 
 Tunisia's Industrial Land Agency says new industrial zones are to have fibre, smart lighting and surveillance cameras. An online platform for acquiring plots is due to follow from the start of 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National service status platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الدّفاع: الخدمة الوطنية إحدى الآليات الأساسية لترسيخ روح المواطنة](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1130425-%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%af%d9%91%d9%81%d8%a7%d8%b9-%d8%a7%d9%84%d8%ae%d8%af%d9%85%d8%a9-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a%d8%a9-%d8%a5%d8%ad%d8%af%d9%89-%d8%a7%d9%84%d8%a2%d9%84/)** — Assabah News, 24 December 2026
+
+Tunisia's defence minister called on 23 December 2026 for faster work on a digital platform to settle military-service status remotely. It would use interoperability to simplify procedures for citizens at home and abroad. A new national service law is also in draft.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Action plan to digitise medical-expense reimbursement and retirement procedures</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الارتقاء بالخدمات في مجالات الضمان الاجتماعي والتغطية الصحية محور مجلس وزاري مضيّق](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1130669-%d8%a7%d9%84%d8%a7%d8%b1%d8%aa%d9%82%d8%a7%d8%a1-%d8%a8%d8%a7%d9%84%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d9%81%d9%8a-%d9%85%d8%ac%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b6%d9%85%d8%a7%d9%86-%d8%a7%d9%84/)** — Assabah News, 25 December 2026
+
+A Tunisian ministerial council on 25 December 2026 approved an action plan to simplify and digitise two procedures: medical expense reimbursement and retirement. It also approved a unified numbering of medicines.
 
 </div>
 

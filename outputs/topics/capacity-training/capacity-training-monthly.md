@@ -1,10 +1,10 @@
 ---
 title: Training and skills — News, November – December 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 subject: capacity.training
 places: DZA; AGO; BEN; BFA; BDI; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; SWZ; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 10804ad5785a
+record: 74bec045688c
 ---
 
 # News, Nov – Dec 2026
@@ -576,6 +576,20 @@ Egypt's National Telecommunication Institute has trained 558 people in New Valle
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National initiative for the safe and responsible use of artificial intelligence</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزارة الاتصالات تدرب العاملين بالرعاية الصحية على الاستخدام الآمن للذكاء الاصطناعي](https://www.youm7.com/story/2026/12/23/وزارة-الاتصالات-تدرب-العاملين-بالرعاية-الصحية-على-الاستخدام-الآمن-للذكاء/7666153)** — Youm7, 23 December 2026
+
+Egypt's communications ministry and Healthcare Authority trained 108 authority leaders and staff on safe and responsible AI use, Youm7 reported on 23 December 2026. The course covered protection of personal and health data.
+
+</div>
+
+</div>
+
 ## Eswatini
 
 <div class="monthly-story" markdown="1">
@@ -661,6 +675,21 @@ Gabon's posts and ICT institute, INPTIC, held its first board meeting in Librevi
 **[Gabon/Formation en IA : l'incubateur Ogooué Labs lance le projet « École 241 Kids »](https://agpgabon.ga/gabon-formation-en-ia-lincubateur-ogooue-labs-lance-le-projet-ecole-241-kids/)** — Agence Gabonaise de Presse, 22 December 2026
 
 Gabon's Ogooué Labs incubator launched a four-month AI, robotics and web programme for 90 secondary pupils in Greater Libreville. AFG Bank Gabon and Fondation Canal+ fund it. Applications close on 15 January 2027.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">D-CLIC digital training programme (Francophonie)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Numérique : des parchemins pour 300 jeunes formés du programme D-Clic](https://union.sonapresse.com/fr/numerique-des-parchemins-pour-300-jeunes-formes-du-programme-d-clic)** — L'Union - Sonapresse, 24 December 2026
+
+In Gabon, 300 young people from Libreville and Port-Gentil completed the D-Clic digital skills programme, L'Union reported on 24 December 2026. The francophone organisation OIF funded it and École 241 delivered it. Nearly 54% of the group were women.
 
 </div>
 
@@ -2143,6 +2172,20 @@ A Mwananchi article argues that girls in Tanzania may not benefit equally from t
 **[Sustainability Plan and 2030 Vision](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=XM-DAC-7-PPR-260002019)** — Ministry of Foreign Affairs of the Netherlands, 12 November 2026
 
 The Dutch foreign ministry reports a EUR 20,000 grant to train IT professionals through Tech Knowledge Hub Tanzania. It runs from 2026 to 2027. The hub aims to graduate 75 professionals a year without needing further grants.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government ICT training programme for pre-primary and primary teachers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Walimu 1,600 kuimarisha ufundishaji kwa TEHAMA](https://www.mwananchi.co.tz/mw/uchaguzi/walimu-1-600-kuimarisha-ufundishaji-kwa-tehama-11260058)** — Mwananchi, 24 December 2026
+
+Four days of ICT training, including on artificial intelligence, opened in Kibaha, Tanzania, on 23 December 2026 for 1,600 pre-primary and primary teachers. The programme began on 30 November and has reached 800 schools in 18 regions.
 
 </div>
 

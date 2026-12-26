@@ -1,10 +1,10 @@
 ---
 title: Geospatial data — News, November – December 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 subject: data.geospatial
 places: DZA; AGO; BEN; BDI; CMR; CIV; COD; EGY; ETH; GMB; GHA; KEN; LBR; LBY; MDG; MLI; MRT; MUS; MAR; NAM; NGA; RWA; STP; SEN; SYC; SOM; SSD; TGO; TUN
-record: 08fde7b07574
+record: 5abb33e0c420
 ---
 
 # News, Nov – Dec 2026
@@ -254,6 +254,20 @@ Ethiopia's third Earth observation satellite, ET-RSS2, is being assembled and te
 **[Alerts](https://meteogambia.gm/alerts/)** — Department of Water Resources - The Gambia, 15 December 2026
 
 The Gambia's meteorological service lists past weather warnings on a public web page. The latest, on rough seas and high waves, was issued on 15 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Coastal Observatory</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NEA holds workshop on proposed national coastal observatory](https://standard.gm/nea-holds-workshop-on-proposed-national-coastal-observatory/)** — The Standard, 23 December 2026
+
+The Gambia's National Environment Agency held a stakeholder workshop on a proposed National Coastal Observatory, The Standard reported on 23 December 2026. The observatory would collect and share coastal data. CEREMA is studying its feasibility, with support from the West Africa Coastal Areas Project.
 
 </div>
 

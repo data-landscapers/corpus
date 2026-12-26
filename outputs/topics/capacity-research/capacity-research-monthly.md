@@ -1,10 +1,10 @@
 ---
 title: Research institutions — News, November – December 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 subject: capacity.research
 places: BFA; CAF; SWZ; ETH; GHA; GNB; KEN; MWI; MRT; NER; NGA; RWA; SLE; ZAF; SSD; TZA; UGA
-record: aeb253533ef9
+record: 0a35b223833a
 ---
 
 # News, Nov – Dec 2026
@@ -216,6 +216,20 @@ Niger's Université Abdou Moumouni launched Edu Niger on 5 December 2026, a nati
 **[Bio pledges digital research centre, endowment fund for Baze University](https://www.vanguardngr.com/2026/12/bio-pledges-digital-research-centre-endowment-fund-for-baze-university/)** — Vanguard, 12 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a>
 
 Sierra Leone's President Julius Maada Bio visited Baze University in Abuja on 12 December 2026. He pledged a digital research centre and an endowment fund. He also proposed one company registration valid across West African countries.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Academic Publications and Indexing Database (NAPiD)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[FG launches academic database to reduce reliance on foreign journal indexes](https://www.vanguardngr.com/2026/12/fg-launches-academic-database-to-reduce-reliance-on-foreign-journal-indexes/)** — Vanguard, 24 December 2026
+
+Nigeria's Federal Ministry of Education announced the National Academic Publications and Indexing Database on 24 December 2026. Publications in admitted journals will count towards promotion and research grants, subject to set standards. The host repository had indexed 516,306 student works by 23 December.
 
 </div>
 

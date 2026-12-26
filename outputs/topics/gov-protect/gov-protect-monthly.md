@@ -1,10 +1,10 @@
 ---
 title: Data protection — News, November – December 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 subject: gov.protect
 places: DZA; BEN; BWA; BFA; BDI; CMR; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MAR; MOZ; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 9749c014943e
+record: b8dd2e190bbc
 ---
 
 # News, Nov – Dec 2026
@@ -96,6 +96,20 @@ record: 9749c014943e
 **[Protection des données personnelles : L’ANPDP encadre le traitement des informations contenues dans les CV](https://www.lesoirdalgerie.com/actualites/l-anpdp-encadre-le-traitement-des-informations-contenues-dans-les-cv-160122)** — Le Soir d’Algérie, 12 November 2026
 
 Algeria's data protection authority, the ANPDP, announced its deliberation number 05 on 11 November 2026, adopted under Law 18-07. It covers the processing of personal data in CVs. Sensitive data may not be required without a legal basis, and unnecessary data must be deleted or masked. CVs may be kept for one year after recruitment closes.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Algiers doctors' council rules on social media and patient privacy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[عمادة الأطباء تحذّر من الإشهار عبر مواقع التواصل](https://www.echoroukonline.com/عمادة-الأطباء-تحذّر-من-الإشهار-عبر-موا)** — Echorouk El Yawmi, 25 December 2026
+
+The Algiers regional council of the Order of Doctors has told doctors to stop advertising on social media, Echorouk reported on 25 December 2026. They may publish nothing that identifies a patient, even with consent. Professional accounts must be brought into line by 15 January 2027.
 
 </div>
 
@@ -1062,6 +1076,14 @@ Morocco's national police reported 17,835 cybercrime and online blackmail cases 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[ولاية أمن أكادير تطلق العمل الميداني بدوريتي الشرطة الذكيتين “أمان” و”مدار”](https://assabah.ma/973443.html)** — Assabah, 25 December 2026
+
+Police in Agadir are putting two AI-equipped patrol vehicles, Amane and Madar, into service, Assabah reported on 25 December 2026. Amane reads number plates and recognises faces. Both have direct access to central databases.
+
+</div>
+
 </div>
 
 ## Mozambique
@@ -1554,6 +1576,20 @@ The Association for Progressive Communications published a special edition of Gl
 **[«من الأزمة إلى الحل» بروح الفريق الواحد.. والحياة سنتها الاختلاف: من يملك مفاتيح بياناتنا المصرفية؟](https://www.altaghyeer.info/ar/2026/12/20/%d9%85%d9%86-%d8%a7%d9%84%d8%a3%d8%b2%d9%85%d8%a9-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d8%ad%d9%84-%d8%a8%d8%b1%d9%88%d8%ad-%d8%a7%d9%84%d9%81%d8%b1%d9%8a%d9%82-%d8%a7%d9%84%d9%88%d8%a7%d8%ad/)** — صحيفة التغيير, 20 December 2026
 
 A Sudanese analyst asked who controls payment data under the national instant payment system contract, signed on 19 November 2026. The author called for publication of the contract and of who operates the system.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bank customer data-update directive</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[بنك السودان المركزي يمدد فترة تحديث بيانات عملاء المصارف حتى 31 يناير 2027](https://www.suna.sd/posts/bnk-alsodan-almrkzy-ymdd-ftr-thdyth-byanat-aamlaaa-almsarf-ht-31-ynayr-2027)** — Sudan News Agency (SUNA), 25 December 2026
+
+The Central Bank of Sudan has extended the deadline for updating bank customer data to 31 January 2027, the state news agency reported on 25 December 2026. It cited the conditions citizens face.
 
 </div>
 

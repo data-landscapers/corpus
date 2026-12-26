@@ -1,10 +1,10 @@
 ---
 title: Open data — News, November – December 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 subject: data.open
-places: AGO; BWA; BFA; CAF; TCD; COD; GHA; GNB; KEN; LBR; LBY; MDG; MWI; MUS; MAR; NGA; SEN; SLE; SOM; ZAF; SSD; TGO; UGA
-record: 49a2439b958c
+places: AGO; BWA; BFA; CAF; TCD; COD; GAB; GHA; GNB; KEN; LBR; LBY; MDG; MWI; MUS; MAR; NGA; SEN; SLE; SOM; ZAF; SSD; TGO; UGA
+record: 01793f0a29ee
 ---
 
 # News, Nov – Dec 2026
@@ -21,6 +21,8 @@ record: 49a2439b958c
 <a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dr-congo">DR Congo</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#gabon">Gabon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -216,6 +218,22 @@ The Chad Public Finance Observatory's open data page, last synchronised on 29 No
 **[Données Ouvertes — Émissions GES de la RDC | MNV RDC](https://mnv.medd.gouv.cd/rapports/donnees-ouvertes)** — Ministère de l'Environnement et Développement durable, République démocratique du Congo, 1 November 2026
 
 The Democratic Republic of the Congo's environment ministry runs an open data page for its greenhouse gas inventory. The data covers 2000-2016, under a CC-BY 4.0 licence. It is offered as CSV and through a REST API that needs no key. It holds 1,027 records across 26 provinces, with the NDC 3.0 series.
+
+</div>
+
+</div>
+
+## Gabon
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">OCTET open research-data platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Pourquoi un étudiant gabonais doit-il télécharger les données d'un autre pays pour étudier le sien ?](https://fr.linkedin.com/posts/chantry-olanda-eyiba-53828a275_gabon-opendata-openscience-activity-7529220938840694784-b--A)** — Chantry Olanda-Eyiba (LinkedIn), 19 November 2026
+
+AI engineer Chantry Olanda-Eyiba presented OCTET, an open platform for research data produced in Gabon, on 19 November 2026. A corpus of 10,000 Mbede numerals is already online under a CC-BY 4.0 licence.
 
 </div>
 
@@ -464,6 +482,20 @@ The African Development Bank and the International Aid Transparency Initiative m
 **[Nigeria Moves to Digitise National Heritage for AI Development](https://techafricanews.com/2026/12/22/nigeria-national-library-digitise-heritage-ai-development/)** — Tech Africa News, 22 December 2026
 
 Nigeria's IT agency and National Library agreed in December 2026 to work together on digitising heritage collections. The work also covers AI-ready datasets and restoring e-library services.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cocoa Research Institute monthly cocoa price publication</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria publishes the cocoa price, puts it on the farmer’s receipt](https://www.vanguardngr.com/2026/12/nigeria-publishes-the-cocoa-price-puts-it-on-the-farmers-receipt/)** — Vanguard, 25 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
+
+A Vanguard column of 25 December 2026 proposes printing the local price range and a farm number on cocoa receipts. It cites the national cocoa committee's count of small plots. About half of some 350,000 were mapped by October.
 
 </div>
 

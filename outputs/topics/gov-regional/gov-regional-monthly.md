@@ -1,10 +1,10 @@
 ---
 title: Regional collaboration — News, November – December 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 subject: gov.regional
-places: DZA; BEN; BWA; BFA; BDI; CMR; CAF; TCD; COG; CIV; DJI; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TUN; UGA; ZMB; ZWE
-record: f28424ba33e4
+places: DZA; BEN; BWA; BFA; BDI; CMR; CAF; TCD; COM; COG; CIV; DJI; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TUN; UGA; ZMB; ZWE
+record: b66e3b74c3b1
 ---
 
 # News, Nov – Dec 2026
@@ -25,6 +25,8 @@ record: f28424ba33e4
 <a href="#central-african-republic">Central African Republic</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#chad">Chad</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#comoros">Comoros</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#congo">Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -424,6 +426,22 @@ Chad's telecoms minister, Haliki Choua Mahamat, met Rwanda's ICT minister at ITU
 **[Rwanda and Chad sign health cooperation agreement following exchanges in digital health and disease surveillance](https://radiotv10.rw/en/rwanda-and-chad-sign-health-cooperation-agreement-following-exchanges-in-digital-health-and-disease-surveillance/)** — RADIOTV10, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
 Rwanda Biomedical Centre and Chad's National Institute of Public Health signed a memorandum by videoconference on 17 December 2026. It covers digital health, disease surveillance, research and capacity building.
+
+</div>
+
+</div>
+
+## Comoros
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regulators' memorandum with Senegal (ANRTIC and ARTP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Comoros’ ANRTIC and Senegal’s ARTP sign MoU to deepen digital and telecommunications cooperation](https://techreviewafrica.com/news/9015/comoros-anrtic-and-senegals-artp-sign-mou-to-deepen-digital-and-telecommunications)** — Tech Review Africa, 25 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+The Comoros regulator ANRTIC and Senegal's ARTP signed a memorandum of understanding in Dakar on 24 December 2026. It covers exchanges of expertise in electronic communications and digital technology.
 
 </div>
 
@@ -1203,6 +1221,20 @@ UNICEF said children from seven Southern African countries presented recommendat
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">South African passport-stamp waiver on the Lesotho border (Immigration Directive 35 of 2026)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Major reprieve for cross-border travellers](https://lestimes.com/?p=92290)** — Lesotho Times, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+South Africa has widened its passport-stamp waiver for frequent crossers of the Lesotho border to include workers, students, drivers, patients and traders. Immigration Directive No. 35, signed on 7 December 2026, requires an online application. Passports are scanned, and the movement control system still logs every crossing.
+
+</div>
+
+</div>
+
 ## Liberia
 
 <div class="monthly-story" markdown="1">
@@ -1933,6 +1965,20 @@ Cameroon Customs announced on 17 December 2026 a joint operation with Nigeria, G
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">United Nations Convention against Cybercrime</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[TIGHTEN THE NET ON CYBERCRIME](https://www.thisdaylive.com/2026/12/24/tighten-the-net-on-cybercrime/)** — ThisDay, 24 December 2026
+
+A ThisDay editorial of 24 December 2026 urges Nigeria to complete ratification of the UN cybercrime convention, which it signed in October 2025. It also says the Cybercrimes Act is being used against journalists, activists and critics.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -2054,6 +2100,20 @@ Ten African states are founding members of the World Artificial Intelligence Coo
 **[WAICO : le Sénégal contribue activement à l’installation de l’Organisation mondiale de coopération en intelligence artificielle](https://www.mctn.sn/actualite/publication-1798022958?category_slug=actualit%C3%A9s)** — Ministère des Télécommunications et du Numérique, 22 December 2026
 
 Senegal's ministry says it helped negotiate the founding rules of WAICO, a world body for AI cooperation. The Executive Council adopted them in Shanghai on 19 December 2026. Dakar pressed for financial rules that reflect developing countries' circumstances.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telecoms regulators' cooperation memorandum with the Comoros</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Comoros’ ANRTIC and Senegal’s ARTP sign MoU to deepen digital and telecommunications cooperation](https://techreviewafrica.com/news/9015/comoros-anrtic-and-senegals-artp-sign-mou-to-deepen-digital-and-telecommunications)** — Tech Review Africa, 25 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a>
+
+The Comoros regulator ANRTIC and Senegal's ARTP signed a memorandum of understanding in Dakar on 24 December 2026. It covers exchanges of expertise in electronic communications and digital technology.
 
 </div>
 
@@ -2228,6 +2288,20 @@ Nine southern African countries signed the Maseru Declaration on protecting chil
 **[WAICO AI council: Kenya and nine African states are founders](https://meatechwatch.com/ten-african-states-among-waico-founders-as-ai-council-meets-in-shanghai/)** — MEA Tech Watch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 Ten African states are founding members of the World Artificial Intelligence Cooperation Organisation, whose first council plenary closed in Shanghai on 19 December 2026. Kenya listed skills, digital infrastructure, responsible governance and public-service uses as its areas for cooperation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Immigration Directive No. 35 of 2026, Lesotho border passport-stamp exemption</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Major reprieve for cross-border travellers](https://lestimes.com/?p=92290)** — Lesotho Times, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a>
+
+South Africa has widened its passport-stamp waiver for frequent crossers of the Lesotho border to include workers, students, drivers, patients and traders. Immigration Directive No. 35, signed on 7 December 2026, requires an online application. Passports are scanned, and the movement control system still logs every crossing.
 
 </div>
 

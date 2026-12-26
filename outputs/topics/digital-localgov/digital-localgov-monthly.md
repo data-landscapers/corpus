@@ -1,10 +1,10 @@
 ---
 title: Digitalisation of sub-national government — News, November – December 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 subject: digital.localgov
 places: AGO; BEN; BFA; BDI; CMR; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; GIN; KEN; MDG; MWI; MLI; MRT; MAR; MOZ; NAM; NGA; SOM; ZAF; SDN; UGA
-record: d9e6396a0360
+record: 219fd14cc0e6
 ---
 
 # News, Nov – Dec 2026
@@ -837,6 +837,20 @@ Nigeria's Cross River State attended a World Bank GovTech AI bootcamp in Seoul f
 **[Lagos, Oyo, Abia lead 2026 digital governance index](https://www.thecable.ng/lagos-oyo-abia-lead-2026-digital-governance-index/)** — TheCable, 21 December 2026
 
 A Nigerian index of digital governance in the 36 states, launched on 21 December 2026, ranked Lagos, Oyo and Abia first. It scores infrastructure, social media, service delivery and transparency.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Osun State electronic registration of commercial transport operators and vehicles</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Osun: Adeleke orders electronic registration of commercial vehicles](https://www.vanguardngr.com/2026/12/osun-adeleke-orders-electronic-registration-of-commercial-vehicles/)** — Vanguard, 24 December 2026
+
+Osun State's governor has ordered electronic registration of all commercial transport operators and vehicles, in a statement issued on 24 December 2026. Electronic payment of daily operating levies will be enforced once enrolment is complete.
 
 </div>
 

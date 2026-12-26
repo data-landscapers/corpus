@@ -1,10 +1,10 @@
 ---
 title: Standards — News, November – December 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 subject: gov.standards
 places: DZA; BEN; BWA; CMR; TCD; COM; CIV; DJI; EGY; SWZ; GHA; GNB; KEN; LBR; MRT; MAR; NGA; RWA; SEN; ZAF; SDN; TGO; TUN; UGA; ZMB
-record: b2c6facffbc3
+record: eaf2de174b99
 ---
 
 # News, Nov – Dec 2026
@@ -329,7 +329,7 @@ On 19 November 2026 the Egyptian Exchange announced board approval of its first 
 
 **[ISO - ESWASA - Eswatini Standards Authority](https://www.iso.org/member/304927.html)** — International Organization for Standardization, 9 November 2026
 
-The ISO membership page, on file under 9 November 2026, lists the Eswatini Standards Authority as a correspondent member of ISO. It describes a body that opened on 2 April 2007, has sixteen staff and is governed by a ten-member Council. Its technical department holds an information centre, a standards development unit and a testing unit.
+The ISO membership page, on file under 9 November 2026, lists the Eswatini Standards Authority as a member body. It participates in two technical committees and observes 15. The body opened on 2 April 2007. It has sixteen staff and a ten-member Council. Its technical department holds an information centre and two units, for standards development and testing.
 
 </div>
 
@@ -655,6 +655,7 @@ NITDA is consulting on licensing guidelines for Compliance Assurance Firms to as
 
 </div>
 
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -670,6 +671,7 @@ Nigeria's communications regulator denied telling phone dealers to charge buyers
 </div>
 
 </div>
+
 
 <div class="monthly-story" markdown="1">
 

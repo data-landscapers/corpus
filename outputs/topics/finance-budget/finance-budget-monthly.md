@@ -1,10 +1,10 @@
 ---
 title: Domestic budget appropriations and expenditure — News, November – December 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 subject: finance.budget
-places: BEN; CPV; CIV; GIN; LBR; MLI; MRT; MAR; MOZ; NAM; SEN; SYC; SOM; SDN; TUN; ZMB; ZWE
-record: 9691ebdb7b54
+places: BEN; CPV; CIV; GIN; LBR; MLI; MRT; MAR; MOZ; NAM; SEN; SYC; SOM; SDN; TGO; TUN; ZMB; ZWE
+record: 4e48f8c180fb
 ---
 
 # News, Nov – Dec 2026
@@ -37,6 +37,8 @@ record: 9691ebdb7b54
 <a href="#somalia">Somalia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sudan">Sudan</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#togo">Togo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tunisia">Tunisia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -369,6 +371,22 @@ Sudan's state finance minister met the AfDB regional director to seek support fo
 **[وزارة المالية وبرنامج UNDP يبحثان دعم الخدمات الصحية والزراعة وبرامج اصلاح المالية العامة](https://www.suna.sd/posts/ozar-almaly-obrnamg-undp-ybhthan-daam-alkhdmat-alshy-oalzraaa-obramg-aslah-almaly-alaaam)** — Sudan News Agency (SUNA), 15 December 2026
 
 Sudan's finance ministry wants a Treasury Single Account at federal level, later extended to the states. On 15 December 2026, UNDP said it could co-finance the work in 2027 with the African and Islamic development banks, subject to resources.
+
+</div>
+
+</div>
+
+## Togo
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Concessional loans for digital technology adoption in the revised 2026 budget</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo Passes CFAF 2,684 Billion Budget for 2027, 2.2% Below 2026 Level](https://www.togofirst.com/en/public-finance/2312-21044-togo-passes-cfaf-2-684-billion-budget-for-2027-2-2-below-2026-level)** — Togo First, 23 December 2026
+
+Togo's National Assembly gave final approval on 22 December 2026 to a 2027 budget of CFAF 2,684.1 billion. Lawmakers also revised the 2026 budget, which includes extra concessional loans for farm mechanisation and digital technology adoption.
 
 </div>
 

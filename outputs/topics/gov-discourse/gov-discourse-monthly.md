@@ -1,10 +1,10 @@
 ---
 title: Public debate and participation in policymaking — News, November – December 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 subject: gov.discourse
 places: DZA; AGO; BWA; BFA; CMR; CAF; TCD; CIV; EGY; ETH; GAB; GMB; GHA; GIN; GNB; KEN; MWI; MAR; NGA; RWA; SEN; SYC; SSD; TZA; TUN; ZMB; ZWE
-record: 144db1fc3487
+record: 2c3477321c9f
 ---
 
 # News, Nov – Dec 2026
@@ -271,6 +271,20 @@ Ten Ivorian civil society organisations launched a two-month digital rights and 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">DAHI-Sentinelle youth mediation and anti-disinformation project (UNDP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tech4Peace : Le PNUD forme 80 jeunes à la lutte contre la désinformation en Afrique de l’Ouest](https://www.linfodrome.com/societe/129184-tech4peace-le-pnud-forme-80-jeunes-a-la-lutte-contre-la-desinformation-en-afrique-de-l-ouest)** — Linfodrome, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+The UN Development Programme trained about 80 young people from eleven Sahel and Gulf of Guinea countries at Grand-Bassam, on 1 to 4 December 2026. The training covered fact-checking, answering hate speech and mediation. It forms part of the Dutch-funded DAHI-Sentinelle project, which runs to 2030.
+
+</div>
+
+</div>
+
 ## Egypt
 
 <div class="monthly-story" markdown="1">
@@ -369,6 +383,20 @@ Egypt's Minister of Local Development said on 20 December 2026 that a single pla
 **[Ethiopia suspends The Reporter indefinitely in escalating assault on independent media](https://cpj.org/2026/11/ethiopia-suspends-the-reporter-indefinitely-in-escalating-assault-on-independent-media/)** — Committee to Protect Journalists, 5 November 2026
 
 Ethiopia's Media Authority suspended the publisher of The Reporter indefinitely on 2 November 2026, covering its print editions and digital platforms. The regulator cited reports harming national interests but named no specific article, CPJ reported on 5 November. CPJ called for the suspension to be lifted.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Communications disruption in Tigray</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Safaricom Restores 250 Ethiopia Network Sites After Tigray Conflict Disruption](https://sableafrica.com/safaricom-restores-250-ethiopia-network-sites-after-tigray-conflict-disruption/)** — Sable, 6 November 2026
+
+Safaricom Ethiopia has restored about 250 network sites in Tigray. They were shut for about a week in late September 2026 during fighting. Its chief executive told investors on 5 November that the impact was now very limited. The situation remained somewhat volatile.
 
 </div>
 
@@ -598,6 +626,14 @@ Rigathi Gachagua, leader of Kenya's Democracy for the Citizens Party, vowed on 6
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Gachagua ultimatum to IEBC: Protests are coming if MIRU isn't dropped](https://nation.africa/kenya/news/politics/gachagua-ultimatum-to-iebc-protests-are-coming-if-miru-isn-t-dropped-11260722)** — Daily Nation, 25 December 2026
+
+Kenya's United Opposition will call protests and a general strike if a review board upholds Miru's election technology award. Rigathi Gachagua said so on 25 December 2026. It would also drop a meeting with the electoral commission planned for 12 January 2027.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -663,6 +699,14 @@ A video showed taxi drivers in Casablanca assaulting a ride-hailing driver in hi
 **[مهنيون وبرلمانيون يطالبون بتقنين "نقل التطبيقات" استعدادا لمونديال 2030](https://www.hespress.com/%d8%a7%d9%84%d8%a7%d8%b9%d8%aa%d8%af%d8%a7%d8%a1%d8%a7%d8%aa-%d8%b9%d9%84%d9%89-%d8%b3%d8%a7%d8%a6%d9%82%d9%8a-%d8%a7%d9%84%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d8%a7%d8%aa-%d8%aa%d8%b5%d9%84-%d8%a7%d9%84-1854073.html)** — Hespress, 12 December 2026
 
 A Moroccan MP has asked the Interior Minister in writing for a legal framework for transport booked through apps. She cited passenger safety, attacks on drivers and the 2030 World Cup.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[بين القضاء والشارع .. مواجهة جديدة تجمع الطاكسيات والنقل عبر التطبيقات](https://www.hespress.com/%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d8%a1-%d9%88%d8%a7%d9%84%d8%b4%d8%a7%d8%b1%d8%b9-%d9%85%d9%88%d8%a7%d8%ac%d9%87%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d8%aa%d8%ac%d9%85%d8%b9-1860853.html)** — Hespress, 24 December 2026
+
+A Moroccan transport organisation said it had complained to the chief public prosecutor on 23 December 2026. It objects to unlicensed transport through ride-hailing apps. A rival union's leader argued that the real problem is the lack of a legal framework.
 
 </div>
 
