@@ -1,11 +1,11 @@
 ---
 title: Ethiopia — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: ETH
 ledger_rows: 81
 not_held: 5
-record: 04f15e12a074
+record: 670b368acf4e
 ---
 
 # News, Nov – Dec 2026
@@ -220,7 +220,7 @@ Ethiopia's Media Authority suspended the publisher of The Reporter indefinitely 
 
 **[Safaricom Restores 250 Ethiopia Network Sites After Tigray Conflict Disruption](https://sableafrica.com/safaricom-restores-250-ethiopia-network-sites-after-tigray-conflict-disruption/)** — Sable, 6 November 2026
 
-About 250 sites forced offline for a week in late September amid Tigray fighting are restored.
+Safaricom Ethiopia has restored about 250 network sites in Tigray. They were shut for about a week in late September 2026 during fighting. Its chief executive told investors on 5 November that the impact was now very limited. The situation remained somewhat volatile.
 
 </div>
 
@@ -1118,7 +1118,7 @@ Ethiopia's Addis AI, founded in 2023, builds speech and text models for seven Af
 
 **[Impact and results · Dataset.ET](https://dataset.et/impact)** — Dataset.ET, 1 December 2026
 
-Self-reported: 16.1% Amharic word error, six models in production, 17,186 downloads.
+Dataset.ET, an Ethiopian community project, reports six Amharic AI models in production as of December 2026. It gives a 16.1% word error rate for its speech recognition on unseen speakers. It also lists open speech datasets in Amharic and Afaan Oromoo.
 
 </div>
 

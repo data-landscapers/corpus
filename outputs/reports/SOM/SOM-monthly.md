@@ -1,11 +1,11 @@
 ---
 title: Somalia — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: SOM
 ledger_rows: 45
 not_held: 1
-record: a847f7f46b09
+record: 9ad8bd0267ff
 ---
 
 # News, Nov – Dec 2026
@@ -688,7 +688,7 @@ The leader of Somalia's Galmudug State launched an electronic business registrat
 
 **[Launching Innovation. Sharing Insights. Inspiring Tomorrow’s Leaders. Somaliland Tech Expo 2026](https://www.linkedin.com/posts/eng-cabdirisaaq-xuseen-guled_somalilandtechexpo2026-maanai-telesom-activity-7523280845084954625-FGOy)** — Abdirizak Hussein (LinkedIn), 3 November 2026
 
-Telesom launches MAAN AI, offline SMS chat, at Somaliland Tech Expo 2026.
+Telesom launched MAAN AI at the Somaliland Tech Expo 2026, according to a participant's post of 3 November 2026. The service offers AI chat by SMS without an internet connection, and the post calls it Somaliland's first.
 
 </div>
 
@@ -730,7 +730,7 @@ Somalia, Uganda and Sierra Leone endorsed the COP31 presidency's voluntary pledg
 
 **[Official Launch of OGAAL SIMAD Chat](https://ai.simad.edu.so/official-launch-of-ogaal-simad-chat/)** — SIMAD AI Institute, 16 November 2026
 
-University support assistant launched in Mogadishu on 3 September 2026.
+SIMAD AI Institute in Mogadishu announced OGAAL SIMAD Chat, an AI assistant that answers questions about university services. The assistant was launched on 3 September 2026 for students and other members of SIMAD University.
 
 </div>
 

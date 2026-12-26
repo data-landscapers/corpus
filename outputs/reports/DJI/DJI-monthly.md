@@ -1,11 +1,11 @@
 ---
 title: Djibouti — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: DJI
 ledger_rows: 50
 not_held: 9
-record: 56e7df738e1c
+record: 9d26146f2998
 ---
 
 # News, Nov – Dec 2026
@@ -348,7 +348,7 @@ Summarised under [Cybersecurity](#cybersecurity).
 
 **[2.150 vidéos pédocriminelles saisies, des nouveau-nés parmi les victimes](https://www.adi.dj/article/139238)** — Agence Djiboutienne d'Information (ADI), 24 December 2026
 
-2,150 videos seized, suspect jailed, content reported to platforms for removal.
+Djibouti's gendarmerie said it seized 2,150 child sexual abuse videos from a suspect who was jailed on 24 December 2026. It reported the content to the platforms concerned for removal. A first suspect had been brought before prosecutors two days earlier.
 
 </div>
 
@@ -612,7 +612,7 @@ Djibouti will host the second African Forum of Official Gazettes on 16 and 17 De
 
 **[Les citoyens africains doivent avoir accès à leur droit](https://magazinedelafrique.com/politique/les-citoyens-africains-doivent-avoir-acces-a-leur-droit/)** — New African - le Magazine de L'Afrique, 21 December 2026
 
-30 countries at gazette forum; Djibouti plans legal-notices platform in Q1 2027.
+Thirty countries attended the second African forum of official gazettes on 16 and 17 December 2026, hosted by Djibouti. In an interview, Djibouti's government secretary general discusses a proposed common charter and the role of AI. A Djiboutian platform for legal notices is planned for early 2027.
 
 </div>
 
@@ -650,7 +650,7 @@ Djibouti's state daily La Nation is testing eNation, a digital platform for the 
 
 **[FAJO 2026 : Le stand du CLE, une vitrine des ambitions de la jeunesse djiboutienne](https://www.lanation.dj/fajo-2026-le-stand-du-cle-une-vitrine-des-ambitions-de-la-jeunesse-djiboutienne/)** — La Nation, 21 December 2026
 
-Five Djiboutian AI projects shown: maintenance, port queues, legal Q&A, school guidance, email security.
+Djibouti's Centre for Leadership and Entrepreneurship showed five local AI projects at an African official gazettes forum. La Nation reported this on 21 December 2026. The projects cover equipment maintenance and port queues. They also address legal questions, school guidance and email security.
 
 </div>
 

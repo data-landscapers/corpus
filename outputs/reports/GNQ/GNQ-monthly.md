@@ -1,11 +1,11 @@
 ---
 title: Equatorial Guinea — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: GNQ
 ledger_rows: 28
 not_held: 6
-record: 01387bb5abda
+record: f32d3ddf4808
 ---
 
 # News, Nov – Dec 2026
@@ -160,7 +160,7 @@ Equatorial Guinea's Head of State sanctioned Law 14/2026 on press freedom and jo
 
 **[The Internet Society records 838 days of a blackout that keeps Annobón isolated](https://ambolegadu.com/en/annobon-internet-society-registra-838-dias-de-un-apagon-que-mantiene-aislada-a-la-isla/)** — Ambô Legadu, 5 November 2026
 
-Pulse still lists the July 2024 cut as open; authorities published no document explaining it.
+On 5 November 2026, Ambô Legadu reported 838 days on the Internet Society's count of the Annobón internet outage, which began on 20 July 2024. That record says the authorities had published no document explaining the cut.
 
 </div>
 

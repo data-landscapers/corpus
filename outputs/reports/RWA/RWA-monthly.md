@@ -1,11 +1,11 @@
 ---
 title: Rwanda — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: RWA
 ledger_rows: 70
 not_held: 7
-record: 3c8e78d43cb6
+record: 30cfb994f7bd
 ---
 
 # News, Nov – Dec 2026
@@ -576,7 +576,7 @@ Equity Bank Rwanda launched EMMA on 3 December 2026, a mobile banking platform b
 
 **[Teknolojia, imani vilivyochochea ukuaji wa benki](https://www.mwananchi.co.tz/mw/habari/biashara/teknolojia-imani-vilivyochochea-ukuaji-wa-benki-11259588)** — Mwananchi, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-Equity passes 25 million customers on 14 December 2026; Tanzania 522,409 accounts, Rwanda EMMA adds 81,000.
+Equity Group had 25,008,232 customers on 14 December 2026, passing its year-end target early. Tanzania accounted for 522,409 accounts. The group's mobile money service in Rwanda drew 81,000 new accounts in its first two weeks.
 
 </div>
 
@@ -854,7 +854,7 @@ The Rwanda Artificial Intelligence Agency invited quotations on 2 December 2026 
 
 **[Specific Procurement Notice: Supply, Installation and Commissioning of GPU Compute and Related Infrastructure](https://raia.rw/opportunities/specific-procurement-notice-supply-installation-and-commissioning-of-gpu-compute-and-related-infrastructure/)** — Rwanda AI Agency, 2 December 2026
 
-Rwanda AI Agency tenders five GPU servers, storage and networking under World Bank preparation grant.
+The Rwanda AI Agency invited bids on 2 December 2026 for five GPU servers. The order covers shared storage, networking and three years of warranty support. A World Bank project preparation grant funds it. The equipment is expected to be hosted in Kigali.
 
 </div>
 

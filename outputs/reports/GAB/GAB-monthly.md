@@ -1,11 +1,11 @@
 ---
 title: Gabon — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: GAB
 ledger_rows: 58
 not_held: 9
-record: e8a1fcf6629e
+record: 40453614cb19
 ---
 
 # News, Nov – Dec 2026
@@ -944,7 +944,7 @@ Summarised under [Innovation ecosystem](#innovation-ecosystem).
 
 **[Numérique : des parchemins pour 300 jeunes formés du programme D-Clic](https://union.sonapresse.com/fr/numerique-des-parchemins-pour-300-jeunes-formes-du-programme-d-clic)** — L'Union - Sonapresse, 24 December 2026
 
-300 trained in web, content and digital marketing in Libreville and Port-Gentil, 54% women.
+In Gabon, 300 young people from Libreville and Port-Gentil completed the D-Clic digital skills programme, L'Union reported on 24 December 2026. The francophone organisation OIF funded it and École 241 delivered it. Nearly 54% of the group were women.
 
 </div>
 
@@ -1042,7 +1042,7 @@ Gabon's water and energy ministry held a workshop towards an integrated informat
 
 **[Pourquoi un étudiant gabonais doit-il télécharger les données d'un autre pays pour étudier le sien ?](https://fr.linkedin.com/posts/chantry-olanda-eyiba-53828a275_gabon-opendata-openscience-activity-7529220938840694784-b--A)** — Chantry Olanda-Eyiba (LinkedIn), 19 November 2026
 
-OCTET open research-data platform for Gabon; 10,000-entry Mbede numeral corpus online under CC-BY 4.0.
+AI engineer Chantry Olanda-Eyiba presented OCTET, an open platform for research data produced in Gabon, on 19 November 2026. A corpus of 10,000 Mbede numerals is already online under a CC-BY 4.0 licence.
 
 </div>
 

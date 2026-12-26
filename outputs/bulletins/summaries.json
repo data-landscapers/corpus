@@ -2119,6 +2119,11 @@
     "written": "2026-11-27",
     "summary": "This 152-page guide for chief information security officers was written for Benin's digital agency. It covers the role's mandate, its place in an organisation, risk and reporting. It also sets out Benin's legal framework for cybersecurity."
   },
+  "2026-11-01-ben-fon-fongbe-speech-recognition-esacode": {
+    "published": "2026-11-01",
+    "written": "2026-12-25",
+    "summary": "In November 2026, esacode listed a tone-aware speech-to-text model for Fon, spoken in Benin, on Hugging Face. The developer reports a 16.0% word error rate, and access is granted on request."
+  },
   "2026-11-01-ben-j-aime-ma-langue-batir-les-infrastructures-vocales-bilan-novembre-2026": {
     "published": "2026-11-01",
     "written": "2026-11-27",
@@ -2168,6 +2173,11 @@
     "published": "2026-11-01",
     "written": "2026-11-30",
     "summary": "The Democratic Republic of the Congo's environment ministry runs an open data page for its greenhouse gas inventory. The data covers 2000-2016, under a CC-BY 4.0 licence. It is offered as CSV and through a REST API that needs no key. It holds 1,027 records across 26 provinces, with the NDC 3.0 series."
+  },
+  "2026-11-01-cod-sautilm-forge": {
+    "published": "2026-11-01",
+    "written": "2026-12-25",
+    "summary": "SautiLM Research, based in Bunia, has published the code it uses to build small offline language models for mobile phones, dated November 2026. The work starts with Bbadha and Congolese Swahili, and the code carries an Apache-2.0 licence."
   },
   "2026-11-01-cog-ixp-tracker-congo": {
     "published": "2026-11-01",
@@ -2894,6 +2904,11 @@
     "written": "2026-11-03",
     "summary": "In an opinion piece, lawyer Joseph Fitzgerald Kamara argued that Sierra Leone's new spectrum monitoring system can locate transmitters and so could serve surveillance. Sierra Leone has no data protection law in force and no independent privacy regulator, he noted. He called for that law, judicial warrants, parliamentary oversight and donor conditions."
   },
+  "2026-11-03-som-launching-innovation-sharing-insights-inspiring-tomorrows-leaders-soma": {
+    "published": "2026-11-03",
+    "written": "2026-12-25",
+    "summary": "Telesom launched MAAN AI at the Somaliland Tech Expo 2026, according to a participant's post of 3 November 2026. The service offers AI chat by SMS without an internet connection, and the post calls it Somaliland's first."
+  },
   "2026-11-03-stp-tribunal-de-contas-vai-lancar-em-2027-o-sistema-digital-de-prestacao-de-contas-s": {
     "published": "2026-11-03",
     "written": "2026-11-05",
@@ -3424,6 +3439,11 @@
     "written": "2026-11-06",
     "summary": "Ghana's Data Protection Commission proposed on 28 October 2026 that a copy of health, financial, energy and natural-resource data be kept in Ghana. Its executive director said Ghana has eight data centres and Africa fewer than 200, against more than 5,000 in the United States. He spoke at a lecture at GIMPA."
   },
+  "2026-11-05-gnq-annobon-838-days-blackout": {
+    "published": "2026-11-05",
+    "written": "2026-12-25",
+    "summary": "On 5 November 2026, Ambô Legadu reported 838 days on the Internet Society's count of the Annobón internet outage, which began on 20 July 2024. That record says the authorities had published no document explaining the cut."
+  },
   "2026-11-05-gnq-gobierno-avanza-negociaciones-securiport-control-fronterizo": {
     "published": "2026-11-05",
     "written": "2026-11-07",
@@ -3473,6 +3493,11 @@
     "published": "2026-11-05",
     "written": "2026-11-07",
     "summary": "Libya's Wahda Bank selected Backbase to build its digital banking platform, reported on 5 November 2026. Business banking goes live first in 2027, with online account opening by electronic identity verification. Retail banking for more than 500,000 customers follows, with links to the LYPay and OnePay instant payment systems."
+  },
+  "2026-11-05-mar-bank-al-maghrib-directive-1-w-2026-digital-operational-resilience": {
+    "published": "2026-11-05",
+    "written": "2026-12-25",
+    "summary": "Bank Al-Maghrib issued Directive 1/W/2026 on 5 November 2026, setting minimum digital resilience rules for credit institutions. A major ICT incident must be first notified within four hours of classification, and within 24 hours of detection. The rules take effect 18 months after signature."
   },
   "2026-11-05-mar-moroccos-2027-finance-bill-ai-moves-from-strategy-to-government-action": {
     "published": "2026-11-05",
@@ -3773,6 +3798,11 @@
     "published": "2026-11-06",
     "written": "2026-11-07",
     "summary": "Ethiopia's Information Network Security Administration held a National Cyber Drill Competition, reported on 6 November 2026, during the country's 7th National Cyber Security Month. Seventeen institutions each fielded a team of four. They used a drill platform the agency says its own experts developed."
+  },
+  "2026-11-06-eth-safaricom-restores-250-network-sites-tigray": {
+    "published": "2026-11-06",
+    "written": "2026-12-26",
+    "summary": "Safaricom Ethiopia has restored about 250 network sites in Tigray. They were shut for about a week in late September 2026 during fighting. Its chief executive told investors on 5 November that the impact was now very limited. The situation remained somewhat volatile."
   },
   "2026-11-06-gab-allocation-de-rentree-scolaire-2027-2028-la-cppf-accelere-sa-revolutio": {
     "published": "2026-11-06",
@@ -4188,6 +4218,11 @@
     "published": "2026-11-07",
     "written": "2026-12-01",
     "summary": "A progress report on the Global Compact for Migration, dated April 2026, puts the cost of sending money to Eswatini at 16.4%. That is over five times the 3% target set in the Sustainable Development Goals. Times of Eswatini reported the figure on 7 November 2026."
+  },
+  "2026-11-07-tgo-a-lome-le-reseau-africinnov-repense-laccompagnement-des-entrepreneurs": {
+    "published": "2026-11-07",
+    "written": "2026-12-25",
+    "summary": "The Afric'innov network of business support bodies met in Lomé from 5 to 7 November 2026 to reconsider its role as AI spreads. Togo First also reports that Togo expects a national supercomputer in the first half of 2027. A computing window for about 30 firms is expected from 2028."
   },
   "2026-11-07-tgo-conseil-des-ministres-du-06-novembre-2026": {
     "published": "2026-11-07",
@@ -4661,8 +4696,8 @@
   },
   "2026-11-09-swz-iso-member-eswasa": {
     "published": "2026-11-09",
-    "written": "2026-11-10",
-    "summary": "The ISO membership page, on file under 9 November 2026, lists the Eswatini Standards Authority as a member body of ISO, participating in two technical committees and observing 15. It describes a body that opened on 2 April 2007, has sixteen staff and is governed by a ten-member Council. Its technical department holds an information centre, a standards development unit and a testing unit."
+    "written": "2026-12-26",
+    "summary": "The ISO membership page, on file under 9 November 2026, lists the Eswatini Standards Authority as a member body. It participates in two technical committees and observes 15. The body opened on 2 April 2007. It has sixteen staff and a ten-member Council. Its technical department holds an information centre and two units, for standards development and testing."
   },
   "2026-11-09-tcd-chad-health-digital-committee-reorganised": {
     "published": "2026-11-09",
@@ -6904,6 +6939,11 @@
     "written": "2026-11-17",
     "summary": "Bank of Botswana Governor Lesego Moseki spoke at a trade finance forum in Gaborone on 16 November 2026. He called on African central banks to work more closely with the Pan-African Payment and Settlement System (PAPSS). He said reliance on correspondent banks outside Africa causes delays and foreign exchange pressure."
   },
+  "2026-11-16-caf-rca-ai-pioneers-collecte-de-donnees-en-sango-pour-l-inclusion-numeriqu": {
+    "published": "2026-11-16",
+    "written": "2026-12-25",
+    "summary": "In November 2026, RCA AI Pioneers invited Central African speakers of Sango to record, check and transcribe speech for a project run with Digital Umuganda. The contributions are paid, and participants need only a smartphone and an internet connection."
+  },
   "2026-11-16-cipesa-responsible-ai-use-civil-society": {
     "published": "2026-11-16",
     "written": "2026-11-17",
@@ -7189,6 +7229,11 @@
     "written": "2026-12-11",
     "summary": "Sudan's Civil Registry says it has restored its whole database, Sudanow reported in November 2026. War had damaged the registry's facilities in Khartoum, Al Jazirah and Sennar. Electronic applications to register young children have begun, both in Sudan and abroad."
   },
+  "2026-11-16-som-official-launch-of-ogaal-simad-chat": {
+    "published": "2026-11-16",
+    "written": "2026-12-25",
+    "summary": "SIMAD AI Institute in Mogadishu announced OGAAL SIMAD Chat, an AI assistant that answers questions about university services. The assistant was launched on 3 September 2026 for students and other members of SIMAD University."
+  },
   "2026-11-16-tcd-wearetech-telecoms-2027-budget-hearing-patn": {
     "published": "2026-11-16",
     "written": "2026-11-16",
@@ -7349,6 +7394,11 @@
     "written": "2026-11-19",
     "summary": "The CEMAC Commission held a technical meeting in Djibloho, Equatorial Guinea, from 16 to 18 November 2026 to review the STAT-CEMAC programme and the HISWACA project. The Commission put the funding gap of statistics programmes at 45.7% for 2021 to 2025, possibly rising to 66.1% by 2030. A subregional statistics fund and national funding mechanisms are under consideration."
   },
+  "2026-11-17-civ-cote-divoire-lacces-au-calcul-nouveau-chantier-de-la-strategie-nationa": {
+    "published": "2026-11-17",
+    "written": "2026-12-25",
+    "summary": "Côte d'Ivoire's digital transition ministry announced an agreement on 16 November 2026 with the AI Skills and Compute Africa foundation. It provides for access to computing capacity for researchers and innovators, with terms and beneficiaries still to be discussed."
+  },
   "2026-11-17-cmr-camtel-cfa148bn-fibre-backbone-phase-4": {
     "published": "2026-11-17",
     "written": "2026-11-17",
@@ -7443,6 +7493,11 @@
     "published": "2026-11-17",
     "written": "2026-11-21",
     "summary": "On 17 November 2026 the Bank of Ghana named 19 more unlicensed mobile loan apps, among them Cedi Trust, SikaPadi and SoarCredit. The notice was issued with the Cyber Security Authority. It says the apps breach the September 2025 digital credit directive. It cautions banks and payment providers against processing their transactions."
+  },
+  "2026-11-17-gha-fef-ai4sd-project-closes-after-two-years-of-transformative-impact": {
+    "published": "2026-11-17",
+    "written": "2026-12-25",
+    "summary": "KNUST's Responsible AI Lab reported in November 2026 that a two-year AI project backed by France had ended. It produced assistive technologies for people with disabilities, as well as tools for crop disease detection and electricity demand forecasting."
   },
   "2026-11-17-gha-ghanaweb-civil-service-head-five-steps-data-systems": {
     "published": "2026-11-17",
@@ -8288,6 +8343,11 @@
     "published": "2026-11-19",
     "written": "2026-11-22",
     "summary": "Gabon's civil-service minister, Laurence Ndong, met the World Bank's representative in Libreville on 19 November 2026, during its mid-term review of Gabon Digital. She asked to start building the integrated HR system SIGRH in December 2026. She wants a pilot from March 2027 and operation by the end of 2027."
+  },
+  "2026-11-19-gab-pourquoi-un-etudiant-gabonais-doit-il-telecharger-les-donnees-d-un-aut": {
+    "published": "2026-11-19",
+    "written": "2026-12-25",
+    "summary": "AI engineer Chantry Olanda-Eyiba presented OCTET, an open platform for research data produced in Gabon, on 19 November 2026. A corpus of 10,000 Mbede numerals is already online under a CC-BY 4.0 licence."
   },
   "2026-11-19-gha-giz-paired-decentralisation-spatial-planning-governance": {
     "published": "2026-11-19",
@@ -10219,6 +10279,11 @@
     "written": "2026-11-26",
     "summary": "The Reserve Bank of Malawi said on 25 November 2026 that rules on fraud, mobile money charges and failed transactions are in preparation. Some are due soon, it told a payments conference in Lilongwe. Airtel Money described a fraud task force it runs with the central bank and the regulator MACRA."
   },
+  "2026-11-25-mwi-rexplore-luso-mt-technical-report": {
+    "published": "2026-11-25",
+    "written": "2026-12-25",
+    "summary": "Rexplore Research Labs of Lilongwe published a technical report on 25 November 2026 on its luso-mt translation models for Chichewa and Tumbuka. It sets out the compact models' sizes and test scores, built for use on devices."
+  },
   "2026-11-25-nam-bank-of-namibia-n-50-3-million-lost-to-fraud": {
     "published": "2026-11-25",
     "written": "2026-11-28",
@@ -11009,6 +11074,11 @@
     "written": "2026-11-30",
     "summary": "Mauritius's Cabinet noted on 27 November 2026 the launch of a free AI Learning Portal under the AI for All Inclusive initiative. The portal offers AI and digital courses in English, French and Kreol Morisien on Springboard. It includes a foundation course for people with no prior AI knowledge, and some courses carry certification."
   },
+  "2026-11-27-mwi-luso-mt-3b-2-9b-parameter-model-for-chichewa-and-tumbuka-translation": {
+    "published": "2026-11-27",
+    "written": "2026-12-25",
+    "summary": "Rexplore Labs released luso-mt-3b, a 2.9B-parameter model translating between English, Chichewa and Tumbuka, in November 2026. It is free under Apache-2.0, including for commercial use. The company reports better scores than Meta's NLLB-200 600M in three of four directions."
+  },
   "2026-11-27-mwi-malawi-network-outage-disrupts-electronic-visa-e-visa-services": {
     "published": "2026-11-27",
     "written": "2026-11-28",
@@ -11128,6 +11198,11 @@
     "published": "2026-11-27",
     "written": "2026-11-28",
     "summary": "KOICA, working through UNICEF, funded equipment worth more than CFA 80m for seven schools in Togo's Kara region. The schools serve over 7,300 students. The package includes computers, scientific equipment, projectors and 96 tablets for primary-school teachers."
+  },
+  "2026-11-27-tun-dalanda-is-finally-live": {
+    "published": "2026-11-27",
+    "written": "2026-12-25",
+    "summary": "Tunisia's Seneca Innovation Center announced in November 2026 that Dalanda, an open-source AI chatbot for Derja, is live. It reads the dialect in Arabic script or Arabizi, with French words mixed in."
   },
   "2026-11-27-tun-rne-cnfcpp-un-accord-pour-renforcer-la-formation-continue-en-tunisie": {
     "published": "2026-11-27",
@@ -12144,6 +12219,11 @@
     "written": "2026-12-02",
     "summary": "Equality Now published a brief on 1 December 2026 urging Kenya to use two bills to prevent technology-facilitated gender-based violence. They are the Sexual Offences (Amendment) Bill 2026 and the Artificial Intelligence Bill 2026. It calls for binding platform duties, gender-responsive AI risk assessments and safety-by-design requirements."
   },
+  "2026-12-01-eth-impact-and-results-dataset-et": {
+    "published": "2026-12-01",
+    "written": "2026-12-25",
+    "summary": "Dataset.ET, an Ethiopian community project, reports six Amharic AI models in production as of December 2026. It gives a 16.1% word error rate for its speech recognition on unseen speakers. It also lists open speech datasets in Amharic and Afaan Oromoo."
+  },
   "2026-12-01-ethio-telecom-extends-4g-lte-advanced-coverage-to-17-towns": {
     "published": "2026-12-01",
     "written": "2026-12-02",
@@ -12323,6 +12403,11 @@
     "published": "2026-12-01",
     "written": "2026-12-02",
     "summary": "Mozambique's Council of Ministers approved the terms of a public-private partnership concession for the Integrated System for Tax Administration. It did so at its 35th ordinary session on 1 December 2026. It also approved regulations for the e-government interoperability framework. It also approved a Data Governance Policy with an implementation strategy."
+  },
+  "2026-12-01-moz-investigador-mocambicano-felermino-ali-cria-catfrica-para-levar-lingua": {
+    "published": "2026-12-01",
+    "written": "2026-12-25",
+    "summary": "Felermino Ali, a lecturer at Universidade Lúrio, has launched the CATfrica platform to bring Mozambican languages into AI, Voz do Índico reported in December 2026. The pilot work is on Emakhuwa."
   },
   "2026-12-01-mozambique-regulator-and-fsdmo-sign-three-year-agreement-to-promote-di": {
     "published": "2026-12-01",
@@ -12954,6 +13039,11 @@
     "written": "2026-12-05",
     "summary": "The Rwanda Artificial Intelligence Agency invited quotations on 2 December 2026 for consumption-based access to commercial large language models and cloud services, from contract signature to 31 December 2027. The work is for non-sensitive workloads, development and testing, and is financed by a World Bank project-preparation grant. Quotations are due by 23 December 2026, and foreign firms may bid."
   },
+  "2026-12-02-rwa-specific-procurement-notice-supply-installation-and-commissioning-of-g": {
+    "published": "2026-12-02",
+    "written": "2026-12-26",
+    "summary": "The Rwanda AI Agency invited bids on 2 December 2026 for five GPU servers. The order covers shared storage, networking and three years of warranty support. A World Bank project preparation grant funds it. The equipment is expected to be hosted in Kigali."
+  },
   "2026-12-02-sle-statistician-general-outlines-measures-to-ensure-transparency-in-sierr": {
     "published": "2026-12-02",
     "written": "2026-12-03",
@@ -13148,6 +13238,11 @@
     "published": "2026-12-03",
     "written": "2026-12-03",
     "summary": "Orange Burkina Faso told journalists on 1 December 2026 that fraud against its subscribers is rising. The fraud uses social engineering and malware. Orange set up a cell to handle attacks and a free reporting line on 128. It updated its Maxi 2.0 platform with a randomised PIN keypad. It said 121 is its only secure calling number."
+  },
+  "2026-12-03-bfa-pour-que-lia-parle-moore-et-dioula-sahal-tech-innovation-labs-lance-sa": {
+    "published": "2026-12-03",
+    "written": "2026-12-25",
+    "summary": "Sahal Tech Innovation Labs launched SALDP in Ouagadougou on 3 December 2026 to build language data for AI. Its first phase collects consented, paid speech in Mooré and Dioula, with the data hosted in Burkina Faso."
   },
   "2026-12-03-bwa-digital-delta-data-centre-strengthens-digital-infrastructure": {
     "published": "2026-12-03",
@@ -13918,6 +14013,11 @@
     "published": "2026-12-04",
     "written": "2026-12-07",
     "summary": "The Mauritius Cabinet agreed on 4 December 2026 to endorse a non-binding Joint Statement on Data and AI Sovereignty at the US-Africa Business Summit, 6 to 9 December 2026. The statement covers trusted cross-border hosting and cooperation between data protection authorities. Cabinet also approved an ICT ministry agreement with Google for 5,000 Google Career Certificates."
+  },
+  "2026-12-04-mwi-today-we-launched-mawu-1-0-a-chichewa-speech-recognition-model": {
+    "published": "2026-12-04",
+    "written": "2026-12-25",
+    "summary": "Joseph Kapalamula announced Mawu 1.0, a Chichewa speech recognition model, in December 2026. The 300-million-parameter model was trained on 256 hours of speech. It records a 53.2% word error rate on real Malawian conversation."
   },
   "2026-12-04-nam-great-things-come-from-tight-constraints": {
     "published": "2026-12-04",
@@ -20149,6 +20249,11 @@
     "written": "2026-12-14",
     "summary": "Comoros' statistics institute is training staff for the pilot of its fifth population and housing census, as reported in December 2026. Controllers and enumerators on the islands will train into January 2027, using tablets and data collection applications."
   },
+  "2026-12-14-com-nous-avons-le-plaisir-de-vous-annoncer-la-publication-de-nos-premiers": {
+    "published": "2026-12-14",
+    "written": "2026-12-25",
+    "summary": "On 14 December 2026, Rifai opened its first Comorian language models for testing, with an API. They cover translation between French and Comorian, speech recognition and speech synthesis."
+  },
   "2026-12-14-comesa-innovative-financing-digital-connectivity": {
     "published": "2026-12-14",
     "written": "2026-12-14",
@@ -20909,6 +21014,11 @@
     "written": "2026-12-14",
     "summary": "Tanzania's Fair Competition Commission has proposed a national e-commerce policy, as reported in December 2026. Its research found several bodies regulating online trade, without a policy, operating guidance or adequate coordination."
   },
+  "2026-12-14-tza-jamii-llm-breaking-language-barriers-unlocking-opportunities": {
+    "published": "2026-12-14",
+    "written": "2026-12-26",
+    "summary": "A Daily News column of 14 December 2026 discusses Jamii LLM, a language model. It was launched at Tanzania's second AI Forum, held from 7 to 9 December. The column argues that it can make AI more relevant locally. It also considers the safeguards needed."
+  },
   "2026-12-14-tza-wauza-wifi-mtaani-tcra-leseni": {
     "published": "2026-12-14",
     "written": "2026-12-14",
@@ -21238,6 +21348,11 @@
     "published": "2026-12-15",
     "written": "2026-12-16",
     "summary": "DR Congo's National Assembly authorised the government to legislate by ordinance on 16 of 19 proposed matters. It left out cyber defence and reforms of the migration and intelligence agencies. Members deferred those to the March 2027 session."
+  },
+  "2026-12-15-cod-walikale-mubi-semaine-sans-reseau-vodacom": {
+    "published": "2026-12-15",
+    "written": "2026-12-26",
+    "summary": "Mubi, in Walikale territory, North Kivu, had been without Vodacom service for a week. A civil society coordinator said so on 14 December 2026. Other sites were also hit and mobile money transfers were blocked. No official explanation had been given."
   },
   "2026-12-15-com-comores-telecom-bilan-investissement": {
     "published": "2026-12-15",
@@ -21869,6 +21984,11 @@
     "written": "2026-12-16",
     "summary": "Sudan plans to offer Humanitarian Aid Commission services on its Baldna government platform within days. The services are for national and foreign organisations. The digital transformation ministry announced the plan on 15 December 2026."
   },
+  "2026-12-15-sdn-dialectal-ai-now-open-to-public-for-sudanese-arabic-conversations": {
+    "published": "2026-12-15",
+    "written": "2026-12-25",
+    "summary": "Ahmed Makki opened the first public trial version of Dialectal AI on 15 December 2026. Users can hold real-time spoken conversations with it in Sudanese Arabic."
+  },
   "2026-12-15-sdn-finance-undp-treasury-single-account-digital": {
     "published": "2026-12-15",
     "written": "2026-12-16",
@@ -21984,6 +22104,11 @@
     "written": "2026-12-16",
     "summary": "Togo's cybersecurity agency and Cyber Defense Africa launched mFIN-CERT.tg in Lomé on 10 December 2026, a response team for microfinance institutions. It will issue alerts, help with incidents and train staff. Each institution stays responsible for its own systems."
   },
+  "2026-12-15-tgo-togo-launches-national-effort-to-build-ai-data-in-local-languages": {
+    "published": "2026-12-15",
+    "written": "2026-12-25",
+    "summary": "Togo's digital ministry launched Voix du Togo in October 2026 to collect speech and text data in Ewe, Kabiyè and Moba. CEGA reported on 15 December that targets for validated speech and translated sentences had been met for Ewe and Kabiyè. Moba stood at 12%."
+  },
   "2026-12-15-tiktok-boosts-teen-safety-tools": {
     "published": "2026-12-15",
     "written": "2026-12-16",
@@ -22033,6 +22158,11 @@
     "published": "2026-12-15",
     "written": "2026-12-16",
     "summary": "A Mwananchi article argues that girls in Tanzania may not benefit equally from technology in schools. It cites shared devices and the cost of equipment, power and data. It calls for fair access to computers, practical training and online safety support."
+  },
+  "2026-12-15-tza-igf-2026-day-1-cr-3-of-10-lost-in-translation-advancing-african-langua": {
+    "published": "2026-12-15",
+    "written": "2026-12-25",
+    "summary": "An Internet Governance Forum session in December 2026 discussed bringing African languages, including Swahili, onto digital platforms. Speakers included Tanzanian officials and media companies. The session heard that Tanzania had launched the Kiswahili model Jamii LLM and was building an AI institution in Dodoma."
   },
   "2026-12-15-tza-mandatory-electronic-payments-order-readiness": {
     "published": "2026-12-15",
@@ -22703,6 +22833,11 @@
     "published": "2026-12-16",
     "written": "2026-12-17",
     "summary": "Moamalat held its second fintech forum of 2026 in Benghazi on 16 December. Banks, entrepreneurs and experts discussed e-commerce, bank cards and secure data centres. The company's chief executive said the aim was to raise awareness of its services."
+  },
+  "2026-12-16-lby-moh-vital-statistics-report-h1-2026": {
+    "published": "2026-12-16",
+    "written": "2026-12-25",
+    "summary": "Libya's health ministry, working with the Civil Registry Authority, published its vital statistics report for the first half of 2026. The report, posted on 16 December 2026, covers births, deaths and population by municipality."
   },
   "2026-12-16-mar-ebrd-attawfiq-microfinance-40m": {
     "published": "2026-12-16",
@@ -24454,6 +24589,11 @@
     "written": "2026-12-19",
     "summary": "Morocco's justice minister has won support for a full new penal code, according to unnamed sources cited by Assabah in December 2026. It would cover faked images and video, online defamation and internet use by under-16s."
   },
+  "2026-12-18-mar-hespress-ibn-sina-hospital-fibre-contract": {
+    "published": "2026-12-18",
+    "written": "2026-12-25",
+    "summary": "The Rabat-Salé-Kénitra territorial health group awarded INFRALUM a lot worth MAD 1,210,500, Hespress reported on 18 December 2026. The work will link the group's facilities by optical fibre to the new Ibn Sina hospital."
+  },
   "2026-12-18-mar-leseco-audit-registres-administratifs": {
     "published": "2026-12-18",
     "written": "2026-12-19",
@@ -25914,10 +26054,20 @@
     "written": "2026-12-21",
     "summary": "The SIPEN 2026 Declaration of Dakar was read on 19 December 2026. It asks each organisation to run at least one cyber crisis exercise a year. It seeks closer work between WAEMU incident response teams. It also wants staff trained before any AI-related job cuts."
   },
+  "2026-12-21-dji-fajo-2026-le-stand-du-cle-une-vitrine-des-ambitions-de-la-jeunesse-dji": {
+    "published": "2026-12-21",
+    "written": "2026-12-26",
+    "summary": "Djibouti's Centre for Leadership and Entrepreneurship showed five local AI projects at an African official gazettes forum. La Nation reported this on 21 December 2026. The projects cover equipment maintenance and port queues. They also address legal questions, school guidance and email security."
+  },
   "2026-12-21-dji-japon-expertise-numerique-administration": {
     "published": "2026-12-21",
     "written": "2026-12-21",
     "summary": "Officials in Djibouti heard about Japan's experience of digital public administration at a JICA conference on 20 December 2026. Topics included interoperability, data security and training."
+  },
+  "2026-12-21-dji-les-citoyens-africains-doivent-avoir-acces-a-leur-droit": {
+    "published": "2026-12-21",
+    "written": "2026-12-25",
+    "summary": "Thirty countries attended the second African forum of official gazettes on 16 and 17 December 2026, hosted by Djibouti. In an interview, Djibouti's government secretary general discusses a proposed common charter and the role of AI. A Djiboutian platform for legal notices is planned for early 2027."
   },
   "2026-12-21-dza-premiere-promotion-techniciens-cybersecurite": {
     "published": "2026-12-21",
@@ -27219,6 +27369,11 @@
     "written": "2026-12-23",
     "summary": "Bank of Ghana Governor Johnson Asiama said measures taken after November's cyberattacks on banks were working. He reported no major incident for two weeks. A presidential task force is extending protection beyond the financial sector."
   },
+  "2026-12-22-gha-bog-notice-63-authorised-fx-brokers-2027": {
+    "published": "2026-12-22",
+    "written": "2026-12-25",
+    "summary": "The Bank of Ghana authorised 16 foreign-exchange brokers and four cross-border payment providers for the interbank market in Notice 63 of 22 December 2026. The approvals run from 1 January to 31 December 2027. Conditions include daily reporting, cyber-security duties and annual renewal."
+  },
   "2026-12-22-gha-ecobank-visa-tokenised-contactless-payment": {
     "published": "2026-12-22",
     "written": "2026-12-23",
@@ -27413,6 +27568,11 @@
     "published": "2026-12-22",
     "written": "2026-12-25",
     "summary": "Morocco's digital transition minister told the Chamber of Councillors about a three-year programme for 840 start-ups. Total investment is about MAD 758 million. He said the Idarati portal carries 874 digital services."
+  },
+  "2026-12-22-mesupres-universite-anosy-e-courrier": {
+    "published": "2026-12-22",
+    "written": "2026-12-25",
+    "summary": "Madagascar's higher education ministry completed training for Anosy University staff on its e-Courrier document platform on 22 December 2026. The platform is meant to make official correspondence easier to handle and track."
   },
   "2026-12-22-meta-announces-us-700-000-in-ai-grants-and-programmes-for-africa-middle-east-and": {
     "published": "2026-12-22",
@@ -27779,6 +27939,11 @@
     "written": "2026-12-24",
     "summary": "Nigeria and Kenya have both set 1 January 2027 for tracking medicines by individual pack, TechTrends Africa reported. Nigeria begins with narcotics and controlled medicines, while Kenya's High Court has suspended two notices governing its rollout."
   },
+  "2026-12-23-africell-angola-10m-subscribers": {
+    "published": "2026-12-23",
+    "written": "2026-12-25",
+    "summary": "Africell Angola has passed 10 million subscribers, about 35% of the mobile market, Telecompaper reported on 23 December 2026. It had passed 7 million in July. During 2026 it extended its network to Zaire, Cabinda and Bié."
+  },
   "2026-12-23-ago-bna-alerta-32-aplicacoes-ilegais-de-credito": {
     "published": "2026-12-23",
     "written": "2026-12-24",
@@ -27919,6 +28084,16 @@
     "written": "2026-12-24",
     "summary": "Algeria's post and telecommunications minister set out 17 workstreams for 2027 to a parliamentary committee on 22 December 2026. They include completing the move to fibre to the home and raising international capacity from 13.2 to 20.72 Tbps."
   },
+  "2026-12-23-dza-religious-affairs-recruitment-e-portal": {
+    "published": "2026-12-23",
+    "written": "2026-12-25",
+    "summary": "Algeria's Ministry of Religious Affairs and Endowments has launched a portal for its recruitment competitions at tawdif.marw.dz, according to a report of 23 December 2026. Candidates can read competition notices and register online."
+  },
+  "2026-12-23-egy-fra-market-maker-robo-advisor-ekyc": {
+    "published": "2026-12-23",
+    "written": "2026-12-25",
+    "summary": "Youm7 reported on 23 December 2026 that Egypt's Financial Regulatory Authority is close to regulating robo-advisor investment services. The authority is also widening electronic identity checks in non-banking finance."
+  },
   "2026-12-23-egy-government-responsible-ai-use-policy": {
     "published": "2026-12-23",
     "written": "2026-12-24",
@@ -27928,6 +28103,11 @@
     "published": "2026-12-23",
     "written": "2026-12-24",
     "summary": "Egypt's labour ministry is working on five tracks to regulate platform work, Youm7 reported on 23 December 2026. They include a single digital register of platform workers and bringing delivery and transport workers into social insurance."
+  },
+  "2026-12-23-egy-mcit-ai-safety-training-healthcare-authority": {
+    "published": "2026-12-23",
+    "written": "2026-12-25",
+    "summary": "Egypt's communications ministry and Healthcare Authority trained 108 authority leaders and staff on safe and responsible AI use, Youm7 reported on 23 December 2026. The course covered protection of personal and health data."
   },
   "2026-12-23-egy-mcit-gafi-egypt-post-bareedi-protocol": {
     "published": "2026-12-23",
@@ -27963,6 +28143,11 @@
     "published": "2026-12-23",
     "written": "2026-12-24",
     "summary": "A University of Ghana professor wants AI labs in colleges of education. Professor Samuel Kwofie made the case at a Mount Mary College graduation. He offered his institute's technical support."
+  },
+  "2026-12-23-gha-attorney-general-statement-nla-kgl-deal-renegotiated": {
+    "published": "2026-12-23",
+    "written": "2026-12-25",
+    "summary": "Ghana's Attorney-General said on 23 December 2026 that the digital lottery agreement between the National Lottery Authority and KGL Technology had been renegotiated. The authority is to receive half of gross gaming revenue from the 5/90 games KGL operates. It also gains real-time access to every transaction."
   },
   "2026-12-23-gha-police-drones-makola-kantamanto": {
     "published": "2026-12-23",
@@ -28004,6 +28189,11 @@
     "written": "2026-12-25",
     "summary": "Guinea's communication authority has asked deputies for more money in the 2027 budget. Its plans include stronger regulation of digital media and social networks. It also announced a responsible-use campaign for 11 to 18 January 2027."
   },
+  "2026-12-23-gmb-nea-coastal-observatory-data-sharing": {
+    "published": "2026-12-23",
+    "written": "2026-12-25",
+    "summary": "The Gambia's National Environment Agency held a stakeholder workshop on a proposed National Coastal Observatory, The Standard reported on 23 December 2026. The observatory would collect and share coastal data. CEREMA is studying its feasibility, with support from the West Africa Coastal Areas Project."
+  },
   "2026-12-23-gnb-conselho-ministros-adopta-malabo-fraude-telecom": {
     "published": "2026-12-23",
     "written": "2026-12-24",
@@ -28039,6 +28229,11 @@
     "written": "2026-12-24",
     "summary": "Kenya's Employment and Labour Relations Court held that employers must prove a worker wrote disputed social media posts before dismissal. It awarded a former Central Bank of Kenya employee, sacked in 2018, Sh1.6 million."
   },
+  "2026-12-23-ken-im-bank-trade-finance-digital-platform": {
+    "published": "2026-12-23",
+    "written": "2026-12-25",
+    "summary": "I&M Bank is moving its trade finance operations onto a digital platform with Trade Com, a partnership announced in September 2026. Kenya comes first, followed by planned expansion to Tanzania, Rwanda, Uganda and Mauritius."
+  },
   "2026-12-23-ken-kiambu-jitume-digital-hub": {
     "published": "2026-12-23",
     "written": "2026-12-24",
@@ -28058,6 +28253,11 @@
     "published": "2026-12-23",
     "written": "2026-12-24",
     "summary": "A Stanford student argues in The Standard that senators were right to reject Kenya's AI bill, for the wrong reasons. The writer says penalties and protections sit in the wrong places. A cabinet secretary would define high-risk systems."
+  },
+  "2026-12-23-ken-payroll-obligation-bill-hris": {
+    "published": "2026-12-23",
+    "written": "2026-12-25",
+    "summary": "Kenya's Public Service ministry has drafted a Payroll Obligation Bill, Daily Nation reported on 23 December 2026. Officials who withhold statutory deductions would be personally liable; the draft still has to go to Cabinet and Parliament. The minister said most agencies are on the central Human Resources Integrated System."
   },
   "2026-12-23-ken-sasra-sacco-festive-cybersecurity-directive": {
     "published": "2026-12-23",
@@ -28089,6 +28289,11 @@
     "written": "2026-12-24",
     "summary": "Masarat FinTech says more than 2.5 million Libyan bank customers can now use its contactless palm payment. The announcement was made on 23 December 2026."
   },
+  "2026-12-23-lepoint-cd-m-pesa-argent-debite-services-absents": {
+    "published": "2026-12-23",
+    "written": "2026-12-25",
+    "summary": "Vodacom DRC subscribers report M-Pesa debits for bundles, transfers and card payments that did not go through, LePoint.cd reported on 23 December 2026. The Forum des droits humains asked the telecoms minister on 18 December to investigate. Vodacom had not responded officially."
+  },
   "2026-12-23-mar-bank-al-maghrib-defense-cybersecurite": {
     "published": "2026-12-23",
     "written": "2026-12-25",
@@ -28114,10 +28319,25 @@
     "written": "2026-12-25",
     "summary": "Morocco's government plans a national programme of AI-assisted professions, including health, education and justice. The responsible minister said it includes training 5,000 trainers. An assistant called Idarati is being tested."
   },
+  "2026-12-23-mar-rue20-night-cyberattacks-treasury-tax-portals": {
+    "published": "2026-12-23",
+    "written": "2026-12-25",
+    "summary": "Morocco suspended some Treasury and tax platforms for a few hours at night after detecting cyberattacks, Rue20 reported on 23 December 2026. It cited a source at the economy and finance ministry. The services returned to normal ahead of tax deadlines on 31 December."
+  },
   "2026-12-23-mar-systemic-risk-committee-cyber-framework": {
     "published": "2026-12-23",
     "written": "2026-12-24",
     "summary": "Morocco's systemic risk committee says a framework for monitoring cyber risk to finance is advancing. A stock exchange platform incident led to an action plan. The committee is following it closely."
+  },
+  "2026-12-23-mar-tax-data-matching-car-dealers": {
+    "published": "2026-12-23",
+    "written": "2026-12-25",
+    "summary": "Morocco's tax administration cross-checked vehicle registration and transfer data to find undeclared car trading, Hespress reported on 23 December 2026. It sent notices to 137 taxpayers over more than 620 transfers since 2023, worth about MAD 87.4 million."
+  },
+  "2026-12-23-mar-tax-platforms-cyber-precautions": {
+    "published": "2026-12-23",
+    "written": "2026-12-25",
+    "summary": "Morocco's tax and treasury services took precautions against cyber threats, including night-time suspensions of some online services, Hespress reported on 23 December 2026. The Treasury's GID Fournisseurs supplier service stopped temporarily and then resumed. Several tax obligations fall due on 31 December."
   },
   "2026-12-23-mdg-apmf-accords-donnees-meteo-securite-maritime": {
     "published": "2026-12-23",
@@ -28344,10 +28564,20 @@
     "written": "2026-12-24",
     "summary": "Payment firm pawaPay reported an outage of Yas and Vodacom services in Tanzania at 15:18 UTC on 23 December 2026. Its notice said the fault was under investigation."
   },
+  "2026-12-23-pawapay-performance-degradation-affecting-zambia-airtel-service-nndn3v": {
+    "published": "2026-12-23",
+    "written": "2026-12-25",
+    "summary": "Payment company pawaPay reported degraded Airtel services in Zambia from 22:42 UTC on 23 December 2026. It marked the incident resolved at 00:41 the next day and gave no cause."
+  },
   "2026-12-23-pawapay-performance-degradation-affecting-zambia-mtn-services-wbc2rm": {
     "published": "2026-12-23",
     "written": "2026-12-24",
     "summary": "The payment gateway pawaPay reported an outage of MTN Zambia mobile money services from 07:02 UTC on 23 December 2026. It marked the incident resolved at 09:37."
+  },
+  "2026-12-23-pawapay-performance-degradation-affecting-zambia-nfs-services-fmjhtg": {
+    "published": "2026-12-23",
+    "written": "2026-12-25",
+    "summary": "pawaPay reported degraded performance in Zambia's NFS payment services from 22:21 UTC on 23 December 2026. The company marked it resolved at 09:21 on 24 December, without giving a cause."
   },
   "2026-12-23-sdn-cbos-draft-2027-monetary-policy-digital-cybersecurity": {
     "published": "2026-12-23",
@@ -28449,6 +28679,21 @@
     "written": "2026-12-25",
     "summary": "Chad's communication ministry held a day on disinformation on 22 December 2026, with French embassy funding. Workshops covered response, online moderation and artificial intelligence. Participants recommended a fact-checker in every newsroom and a public journalism school."
   },
+  "2026-12-23-tcd-portail-journal-officiel-ramatou-houtouin-transparence": {
+    "published": "2026-12-23",
+    "written": "2026-12-25",
+    "summary": "A year-end profile in Le N'Djam Post credits Chad's secretary general of government, Dr Ramatou Mahamat Houtouin, with the Official Journal portal. Launched on 14 May 2026, it offers free access to gazette issues, tenders, approved contracts and appeal rulings. The paper also notes her work on e-government tools for tracking draft laws."
+  },
+  "2026-12-23-tgo-aniac-bilan-2026-base-de-donnees-douanes-produits-chimiques": {
+    "published": "2026-12-23",
+    "written": "2026-12-26",
+    "summary": "Togo's chemical weapons authority, ANIAC, reported on 22 December 2026 on its year. It had completed 13 of 15 planned activities. They included work by 20 customs staff on a database. It is meant to stop chemicals being diverted."
+  },
+  "2026-12-23-tgo-budget-2027-cfaf-2684-billion-digital-loans": {
+    "published": "2026-12-23",
+    "written": "2026-12-25",
+    "summary": "Togo's National Assembly gave final approval on 22 December 2026 to a 2027 budget of CFAF 2,684.1 billion. Lawmakers also revised the 2026 budget, which includes extra concessional loans for farm mechanisation and digital technology adoption."
+  },
   "2026-12-23-tgo-virage-numerique-egdi-2026": {
     "published": "2026-12-23",
     "written": "2026-12-25",
@@ -28504,6 +28749,11 @@
     "written": "2026-12-24",
     "summary": "In an opinion article, Telecel Ghana's data chief argues that data is becoming a major economic resource for Africa. The advantage, the author says, depends on institutions able to govern it and use it."
   },
+  "2026-12-23-xaf-au-continental-minerals-data-platform": {
+    "published": "2026-12-23",
+    "written": "2026-12-25",
+    "summary": "The African Minerals Development Centre held a four-day design session in Accra from 18 to 21 December 2026 on an African-owned digital minerals platform. About 50 experts took part. The platform is meant to support mineral intelligence, digital mapping and harmonised data management."
+  },
   "2026-12-23-xaf-btw-africa-keeps-the-deepest-ipv4-reserve": {
     "published": "2026-12-23",
     "written": "2026-12-24",
@@ -28548,6 +28798,11 @@
     "published": "2026-12-23",
     "written": "2026-12-24",
     "summary": "In a CircleID opinion piece, Amin Dayekh questions ICANN's role in Smart Africa's internet governance blueprint. ICANN's chief executive had disclaimed ownership of its content in 2025. An ICANN vice-president said in Nairobi in December 2026 that ICANN helped produce it."
+  },
+  "2026-12-23-xaf-dont-copy-west-build-africas-child-safety-rules-around-share": {
+    "published": "2026-12-23",
+    "written": "2026-12-26",
+    "summary": "A keynote speaker told an Addis Ababa roundtable that age checks miss children who share phones. The roundtable met on 7 and 8 December 2026. The African child rights committee confirmed there that it will develop a General Comment on children's digital rights."
   },
   "2026-12-23-xaf-ecofin-endeavor-cybastion-data-centre-power": {
     "published": "2026-12-23",
@@ -28603,6 +28858,11 @@
     "published": "2026-12-23",
     "written": "2026-12-24",
     "summary": "Soweto community station Jozi FM appealed to Icasa on 22 December 2026 after the regulator seized its transmission equipment. The station says its licence is valid. Icasa says the seizure enforced a court order and did not revoke the licence, and it will hold the equipment until the station complies."
+  },
+  "2026-12-23-zaf-rain-delivery-system-breach-customer-data": {
+    "published": "2026-12-23",
+    "written": "2026-12-25",
+    "summary": "South African mobile operator Rain told customers that an intruder accessed its delivery-management system on 21 December 2026. Email addresses, physical addresses and ID numbers may have been exposed, but no banking details. Rain took the system offline and reported the incident to the Information Regulator."
   },
   "2026-12-23-zmb-cabinet-digitalisation-programme-waico-ratification": {
     "published": "2026-12-23",
@@ -28679,6 +28939,11 @@
     "written": "2026-12-25",
     "summary": "West Africa's regional exchange, BRVM, and the Rwanda Stock Exchange signed a memorandum in Abidjan on 22 December 2026. It covers sustainable finance, trading platforms, market surveillance and data management. The two will also study interoperability."
   },
+  "2026-12-24-civ-pnud-tech4peace-jeunes-desinformation": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "The UN Development Programme trained about 80 young people from eleven Sahel and Gulf of Guinea countries at Grand-Bassam, on 1 to 4 December 2026. The training covered fact-checking, answering hate speech and mediation. It forms part of the Dutch-funded DAHI-Sentinelle project, which runs to 2030."
+  },
   "2026-12-24-cmr-camer-ficoba-fisc-comptes-2027": {
     "published": "2026-12-24",
     "written": "2026-12-25",
@@ -28694,6 +28959,11 @@
     "written": "2026-12-25",
     "summary": "Congo approved a 2027 budget of CFAF 14 billion for its HISWACA statistics project on 23 December 2026. Nearly CFAF 8 billion is for major statistical operations."
   },
+  "2026-12-24-com-hachiri-teleassistance-personnes-vulnerables": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "Hachiri, a remote-assistance centre in Comoros, plans to support elderly, ill and less mobile people and children, Al-Watwan reported on 24 December 2026. Its plans include home camera units, alert bracelets and location tracking."
+  },
   "2026-12-24-com-registre-social-unique-ngazidja": {
     "published": "2026-12-24",
     "written": "2026-12-25",
@@ -28703,6 +28973,11 @@
     "published": "2026-12-24",
     "written": "2026-12-25",
     "summary": "A TechTrends Africa explainer reviews AI image tools that spot crop disease from phones and drones. It finds the technology useful but unfinished and unevenly shared. In one East African test, a phone app beat extension officers at recognising cassava symptoms."
+  },
+  "2026-12-24-dji-gendarmerie-videos-pedocriminelles-plateformes": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "Djibouti's gendarmerie said it seized 2,150 child sexual abuse videos from a suspect who was jailed on 24 December 2026. It reported the content to the platforms concerned for removal. A first suspect had been brought before prosecutors two days earlier."
   },
   "2026-12-24-dji-mobile-money-comptes-actifs-fintech-forum": {
     "published": "2026-12-24",
@@ -28724,6 +28999,11 @@
     "written": "2026-12-25",
     "summary": "Djezzy and Banque Nationale d'Algérie agreed to put payment terminals in Djezzy's sales outlets. Merchants will be able to enrol online with electronic identity checks."
   },
+  "2026-12-24-dza-interior-economic-land-census-platform": {
+    "published": "2026-12-24",
+    "written": "2026-12-26",
+    "summary": "Algeria's interior ministry held a meeting on the census of available economic land in 11 wilayas. Echorouk reported it on 24 December 2026. The review covers data on the national property directorate's platform. The aim is to steer land to investment projects."
+  },
   "2026-12-24-egy-commercial-register-digital-protocol": {
     "published": "2026-12-24",
     "written": "2026-12-25",
@@ -28733,6 +29013,21 @@
     "published": "2026-12-24",
     "written": "2026-12-25",
     "summary": "Egypt's ICT minister said the government aims to raise Digital Egypt services from 256 to 500. He also set a 2030 goal of US$12 billion in digital exports, up from US$7.4 billion."
+  },
+  "2026-12-24-egy-fra-four-fintech-approvals-ekyc": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "Egypt's Financial Regulatory Authority approved four companies to use financial technology in non-bank finance, Youm7 reported on 24 December 2026. The approvals cover custody, securities and bond brokerage and consumer finance. The firms will use outside providers for electronic or digital identity verification."
+  },
+  "2026-12-24-egy-mcit-digital-exports-data-centre-targets-2030": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "Egypt's communications minister set out targets to raise digital exports from USD 7.4 billion to USD 12 billion by 2030. A national data-centre strategy in preparation aims for five to seven large centres. The ministry is also working to make up to 1 gigawatt of power available for them."
+  },
+  "2026-12-24-egy-six-public-universities-7-7-million-records-leak-claim": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "About 7.76 million records attributed to six Egyptian public universities circulated on social media, including national ID and passport numbers. The leak has not been independently verified. MP Marwa Borayes filed a briefing request to the communications and higher education ministers, according to a 24 December 2026 report."
   },
   "2026-12-24-egy-telecoms-targets-2030-economic-transformation": {
     "published": "2026-12-24",
@@ -28744,6 +29039,16 @@
     "written": "2026-12-25",
     "summary": "Finland's development financier, Finnfund, is seeking consultants for its emerging market investments, with digital one of three sectors. The framework is capped at EUR 25 million and carries no obligation to buy. Tenders close on 1 February 2027."
   },
+  "2026-12-24-gab-d-clic-300-jeunes-formes-ecole-241": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "In Gabon, 300 young people from Libreville and Port-Gentil completed the D-Clic digital skills programme, L'Union reported on 24 December 2026. The francophone organisation OIF funded it and École 241 delivered it. Nearly 54% of the group were women."
+  },
+  "2026-12-24-geocables-chad-internet-down-70-min": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "Internet connectivity in Chad fell from 14:20 UTC on 24 December 2026, according to GeoCables measurements. The share of networks answering dropped by 80%, and service returned after 70 minutes. No cause was given."
+  },
   "2026-12-24-gha-csa-orc-cybersecurity-licensing-dispute-resolved": {
     "published": "2026-12-24",
     "written": "2026-12-25",
@@ -28754,15 +29059,40 @@
     "written": "2026-12-25",
     "summary": "Ghana's Environmental Protection Authority launched a national air quality data hub on 18 December. It pools readings from monitoring networks in real time and takes pollution reports from the public."
   },
+  "2026-12-24-gha-kgl-rejects-government-claim-new-nla-deal": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "KGL Technology said on 24 December 2026 that it had signed no new agreement or term sheet with Ghana's National Lottery Authority. The Attorney-General had announced renegotiated digital lottery terms the day before. KGL said talks continue and its existing contract still applies."
+  },
   "2026-12-24-gha-nca-795-network-incidents": {
     "published": "2026-12-24",
     "written": "2026-12-25",
     "summary": "Ghana's communications regulator recorded 795 telecom network incidents from January to November 2026. Power problems and fibre cuts caused 85%. The regulator plans tighter backup power and maintenance conditions for tower firms."
   },
+  "2026-12-24-gha-nla-director-general-says-kgl-agreement-still-to-be-signed": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "The Director-General of Ghana's National Lottery Authority put the renegotiation with KGL Technology at about 90% complete, 3News reported on 24 December 2026. He said an agreement still had to be signed before the Authority receives its larger share. KGL says it has signed nothing new."
+  },
+  "2026-12-24-gha-nla-kgl-digital-lottery-contract-renegotiated": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "Ghana's Attorney-General announced renegotiated digital lottery terms between the National Lottery Authority and KGL Technology on 23 December 2026. The terms give the Authority half of gross gaming revenue from the 5/90 games KGL runs, against about 5.2% under the 2024 agreement. They also give it real-time access to every transaction."
+  },
+  "2026-12-24-gin-areeba-mamy-diaby-financement-etat": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "Areeba Guinée's director general asked a National Assembly committee on 24 December 2026 for a state budget line to restart investment. He said the state-owned operator trails the dominant operator by more than 2,700 sites. He also said it had had no structural investment for over ten years."
+  },
   "2026-12-24-gin-gfo-bpifrance-fibre": {
     "published": "2026-12-24",
     "written": "2026-12-25",
     "summary": "Guinea's fibre company, GFO, reported more than 4,750 km of fibre and 43 technical sites at the end of November 2026. A Bpifrance delegation visited Conakry on 17 December to review the network project it helps finance."
+  },
+  "2026-12-24-gin-guinee-telecom-commission-parlementaire": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "Guinea's National Assembly ICT committee asked on 24 December 2026 why the national operator, Guinée Télécom, is still not running after four years of announcements. It heard Guinée Télécom and Areeba. Guinée Télécom's general coordinator said a relaunch depends on investment and institutional support."
   },
   "2026-12-24-gin-huawei-investissements-numeriques": {
     "published": "2026-12-24",
@@ -28824,6 +29154,11 @@
     "written": "2026-12-25",
     "summary": "Econet Telecom Lesotho launched EcoAI Tokens in December 2026. Customers pay with airtime, from M1, to use ChatGPT, Claude, Gemini and Mistral."
   },
+  "2026-12-24-lso-zaf-passport-stamp-exemption-emcs": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "South Africa has widened its passport-stamp waiver for frequent crossers of the Lesotho border to include workers, students, drivers, patients and traders. Immigration Directive No. 35, signed on 7 December 2026, requires an online application. Passports are scanned, and the movement control system still logs every crossing."
+  },
   "2026-12-24-mar-add-experience-administration-electronique": {
     "published": "2026-12-24",
     "written": "2026-12-25",
@@ -28834,10 +29169,30 @@
     "written": "2026-12-25",
     "summary": "The Fès-Meknès regional council approved a regional company for digital development on 24 December 2026. The region will hold a majority of its MAD 10 million starting capital. Communes under 10,000 people are to get basic services free."
   },
+  "2026-12-24-mar-ibn-sina-hospital-it-tenders": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "The Rabat-Salé-Kénitra territorial health group has put out tenders estimated at MAD 113.3 million for the new Ibn Sina university hospital, Hespress reported on 24 December 2026. They include MAD 43.5 million of computer equipment."
+  },
+  "2026-12-24-mar-ride-app-transport-complaint": {
+    "published": "2026-12-24",
+    "written": "2026-12-26",
+    "summary": "A Moroccan transport organisation said it had complained to the chief public prosecutor on 23 December 2026. It objects to unlicensed transport through ride-hailing apps. A rival union's leader argued that the real problem is the lack of a legal framework."
+  },
+  "2026-12-24-mdg-ceni-liste-electorale-inscription-en-ligne-cyberattaques": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "Madagascar's electoral commission reported 10,036,156 registered voters on 23 December 2026, 78% of its target. Its president said cyberattacks had hit the online registration platform, and protective measures were being taken to restart it. The voter list is due to be finalised on 25 April 2027."
+  },
   "2026-12-24-mdg-diplomes-enseignement-technique-en-ligne": {
     "published": "2026-12-24",
     "written": "2026-12-25",
     "summary": "Madagascar's technical education ministry has put diploma requests online for the 2026 session, at diplome-technique.mg. Applicants get tracking notifications. The first diplomas are due in early 2027."
+  },
+  "2026-12-24-mdg-e-hetra-retablie-echeances-reportees": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "Madagascar's e-Hetra platform for online tax filing and payment is working again after an outage, Midi Madagasikara reported on 24 December 2026. Taxes originally due on 15 December can now be declared and paid by 30 December without penalties."
   },
   "2026-12-24-mdg-kit-starlink-120-distrika": {
     "published": "2026-12-24",
@@ -28874,6 +29229,11 @@
     "written": "2026-12-25",
     "summary": "Namibia's cyber incident response team detected an attack on the IT systems of the Namibia Water Corporation. Investigators linked it to the ransomware group RansomHouse. The team urged organisations to use multi-factor authentication and update software over the festive season."
   },
+  "2026-12-24-nga-fg-launches-academic-database-to-reduce-reliance-on-foreign": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "Nigeria's Federal Ministry of Education announced the National Academic Publications and Indexing Database on 24 December 2026. Publications in admitted journals will count towards promotion and research grants, subject to set standards. The host repository had indexed 516,306 student works by 23 December."
+  },
   "2026-12-24-nga-frc-project-omni-launch": {
     "published": "2026-12-24",
     "written": "2026-12-25",
@@ -28899,15 +29259,45 @@
     "written": "2026-12-25",
     "summary": "Nigeria's digital economy council approved frameworks on verifying mobile phone ownership and protecting government websites, according to their proposer, AMCODET. An inter-agency committee is to plan the website protection within 60 days."
   },
+  "2026-12-24-nga-nitda-reviews-it-clearance-guidelines-to-enhance-digital-eco": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "Nigeria's information technology agency, NITDA, is reviewing its guidelines for clearing public IT projects, ThisDay reported on 24 December 2026. The proposals give compliance assurance firms a role in project design and quality checks for federal institutions."
+  },
   "2026-12-24-nga-nitda-shecan-5000-women-survey": {
     "published": "2026-12-24",
     "written": "2026-12-25",
     "summary": "NITDA's SheCan programme has trained at least 5,000 women in digital skills across five Nigerian states. A partner foundation's survey in 19 states found 93.5% of respondents saw training and equipment costs as major barriers."
   },
+  "2026-12-24-nga-osun-adeleke-orders-electronic-registration-of-commercial-ve": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "Osun State's governor has ordered electronic registration of all commercial transport operators and vehicles, in a statement issued on 24 December 2026. Electronic payment of daily operating levies will be enforced once enrolment is complete."
+  },
+  "2026-12-24-nga-tighten-the-net-on-cybercrime": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "A ThisDay editorial of 24 December 2026 urges Nigeria to complete ratification of the UN cybercrime convention, which it signed in October 2025. It also says the Cybercrimes Act is being used against journalists, activists and critics."
+  },
   "2026-12-24-nga-truecaller-spam-calls-2026": {
     "published": "2026-12-24",
     "written": "2026-12-25",
     "summary": "Truecaller says it identified 69.2 billion spam calls in Nigeria from January to mid-December 2026. The company says it blocked 48.9 billion and issued 630 million fraud warnings."
+  },
+  "2026-12-24-pawapay-performance-degradation-affecting-mtn-openapi-services-x9fh9q": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "pawaPay reported degraded MTN mobile money services in Cameroon, Ghana and Zambia on 24 December 2026, from 09:06 UTC. It marked the incident resolved at 16:23 the same day."
+  },
+  "2026-12-24-pawapay-performance-degradation-affecting-senegal-orange-servic-c50qhb": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "pawaPay reported an outage of Orange services in Senegal from 02:29 UTC on 24 December 2026. It said Orange deployed a fix, and marked the incident resolved at 07:10."
+  },
+  "2026-12-24-pawapay-performance-degradation-affecting-tanzania-yas-vodacom-xf0qqb": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "pawaPay reported an outage of Yas and Vodacom services in Tanzania from 13:38 UTC on 24 December 2026. The incident was marked resolved at 02:47 on 25 December, with no cause given."
   },
   "2026-12-24-salience-241000-km-fibre-africa-backbone": {
     "published": "2026-12-24",
@@ -28964,6 +29354,16 @@
     "written": "2026-12-25",
     "summary": "The cooperative finance confederation CIF gave its regional hackathon prize to Yodi Score, a Togolese AI credit-scoring tool for microfinance. It is due a six-month pilot in Togo, Benin and Mali. Burkina Faso and Senegal would follow."
   },
+  "2026-12-24-tun-1000-warehouses-electronic-declaration-system": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "More than 1,000 warehouses have joined Tunisia's electronic declaration system, according to an Al Chourouk headline of 24 December 2026. At a ministry information day that day, the trade minister called for clear rules and more transparency in storage."
+  },
+  "2026-12-24-tun-defence-minister-remote-military-status-platform": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "Tunisia's defence minister called on 23 December 2026 for faster work on a digital platform to settle military-service status remotely. It would use interoperability to simplify procedures for citizens at home and abroad. A new national service law is also in draft."
+  },
   "2026-12-24-tun-gouvernance-environnementale-donnees": {
     "published": "2026-12-24",
     "written": "2026-12-25",
@@ -28989,10 +29389,55 @@
     "written": "2026-12-25",
     "summary": "Tanzania's education ministry said it has drawn up separate guidelines on using AI and ICT in teaching and learning. Permanent Secretary Carolyne Nombo spoke in Mwanza in December 2026."
   },
+  "2026-12-24-tza-polisi-wafunga-akaunti-107-za-matapeli": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "Tanzania's police said on 24 December 2026 that they had closed 107 bank accounts used by suspected online fraudsters. Suspects, including three foreign nationals, have been arrested and taken to court."
+  },
+  "2026-12-24-tza-teknolojia-imani-vilivyochochea-ukuaji-wa-benki": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "Equity Group had 25,008,232 customers on 14 December 2026, passing its year-end target early. Tanzania accounted for 522,409 accounts. The group's mobile money service in Rwanda drew 81,000 new accounts in its first two weeks."
+  },
+  "2026-12-24-tza-walimu-1600-kuimarisha-ufundishaji-kwa-tehama": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "Four days of ICT training, including on artificial intelligence, opened in Kibaha, Tanzania, on 23 December 2026 for 1,600 pre-primary and primary teachers. The programme began on 30 November and has reached 800 schools in 18 regions."
+  },
   "2026-12-24-upu-postal-networks-igf2026-connect-post-tanzania": {
     "published": "2026-12-24",
     "written": "2026-12-25",
     "summary": "The Universal Postal Union and Tanzania Posts Corporation launched a Connect.Post project at the Internet Governance Forum in Nairobi in December 2026. It aims to help expand the Huduma Pamoja initiative."
+  },
+  "2026-12-24-xaf-african-tech-policy-wrap-2026": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "Disrupt Africa's review of 2026, published on 24 December, records new virtual asset rules in Kenya and Nigeria. It found no comprehensive AI law passed in any African country. Kenya's Startup Bill had still not become law."
+  },
+  "2026-12-24-xaf-afrinic-appointments-nro-nc-appeal-committee": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "AFRINIC's board announced on 24 December 2026 that it had appointed Darwin Costa to the Number Resource Organisation's Number Council for 2027, with the Receiver's consent. It also reappointed the five-member Appeal Committee."
+  },
+  "2026-12-24-xaf-afrinic-chairmans-end-of-year-message-2026": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "AFRINIC's chairman said on 24 December 2026 that members had approved the 2021 to 2025 audited accounts. A 14 December ruling of Mauritius's Supreme Court ordering the Receiver's discharge is under appeal. The Receiver therefore remains in place."
+  },
+  "2026-12-24-xaf-aispi-africa-ai-governance-close-of-2026": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "A working paper from the policy institute AISPI, dated 24 December 2026, counts 19 of 55 African Union states with an adopted AI strategy or policy. It found no AI law in force. Ghana, Nigeria and Morocco lead its governance scores."
+  },
+  "2026-12-24-xaf-aprm-statafric-governance-statistics-mou": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "The African Peer Review Mechanism and the African Union's statistics institute, STATAFRIC, completed signing an agreement on governance statistics. The signing took place at the Abuja session of 14 to 16 December 2026. The Mechanism says its African Governance Index is being rolled out in 21 countries."
+  },
+  "2026-12-24-xaf-btw-afrinic-co-chairs-ratification-advice-objections": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "BTW Media, a party-aligned outlet in the AFRINIC dispute, reports that policy co-chairs advised ratifying two drafts on 21 December 2026. Their reports recorded 28 objectors to 2 supporters on a compliance dashboard, and 14 to 1 on IPv6 conditions. BTW argues that this was not consensus."
   },
   "2026-12-24-xaf-mofcom-wto-africa-digital-trade-seminar-caict": {
     "published": "2026-12-24",
@@ -29009,6 +29454,11 @@
     "written": "2026-12-25",
     "summary": "President Trump says he will sign a bill tightening controls on advanced AI chip exports, which both houses of Congress passed unanimously. It would extend licensing to remote access through cloud services. China has warned of countermeasures."
   },
+  "2026-12-24-xna-arab-parliament-digital-justice-model-law": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "An Arab Parliament committee meeting in Cairo on 24 December 2026 discussed a draft Arab model law on digital justice and remote litigation. No adoption was reported."
+  },
   "2026-12-24-zaf-cape-town-cashless-customer-offices": {
     "published": "2026-12-24",
     "written": "2026-12-25",
@@ -29018,6 +29468,11 @@
     "published": "2026-12-24",
     "written": "2026-12-25",
     "summary": "South Africa's Information Regulator has four investigators and a budget of R140.32 million for 2026/27. Its new chair, Lebogang Stroom, says it needs double that. It is on track for nearly 3,000 breach notifications in the year to March 2027."
+  },
+  "2026-12-24-zaf-pepkor-security-breach-exposes-data-of-1-57-million-customers": {
+    "published": "2026-12-24",
+    "written": "2026-12-25",
+    "summary": "An attacker breached Pepkor's +MORE loyalty platform in South Africa on 17 December 2026. The retailer says limited data on 1.57 million customers may be compromised, and 105,187 may have had further details accessed. It says it is engaging with the Information Regulator."
   },
   "2026-12-24-zaf-sanews-government-cybersecurity-preparedness": {
     "published": "2026-12-24",
@@ -29059,14 +29514,164 @@
     "written": "2026-12-25",
     "summary": "Thirteen magistrates' courts in Harare and Bulawayo provinces will move to electronic case management from 1 January 2027. Filing and correspondence will be electronic, and court users must register on the system."
   },
+  "2026-12-25-cod-arptic-collectif-arbitrage-tshisekedi": {
+    "published": "2026-12-25",
+    "written": "2026-12-25",
+    "summary": "A coalition of citizen movements asked President Tshisekedi on 25 December 2026 to settle differences between Presidency and Prime Minister over the telecoms regulator, ARPTIC. It also wants the 2020 telecoms law revised in the National Assembly."
+  },
+  "2026-12-25-com-comoros-anrtic-and-senegals-artp-sign-mou-to-deepen-digital-and-telecommunications": {
+    "published": "2026-12-25",
+    "written": "2026-12-25",
+    "summary": "The Comoros regulator ANRTIC and Senegal's ARTP signed a memorandum of understanding in Dakar on 24 December 2026. It covers exchanges of expertise in electronic communications and digital technology."
+  },
+  "2026-12-25-dza-doctors-order-social-media-advertising-patient-privacy": {
+    "published": "2026-12-25",
+    "written": "2026-12-25",
+    "summary": "The Algiers regional council of the Order of Doctors has told doctors to stop advertising on social media, Echorouk reported on 25 December 2026. They may publish nothing that identifies a patient, even with consent. Professional accounts must be brought into line by 15 January 2027."
+  },
+  "2026-12-25-egy-human-rights-strategy-information-circulation-law": {
+    "published": "2026-12-25",
+    "written": "2026-12-25",
+    "summary": "Egypt's second National Human Rights Strategy, for 2027 to 2031, pledges to continue studying a law on the circulation of information, Youm7 reported on 25 December 2026. The strategy also adds artificial intelligence and digital privacy to its agenda."
+  },
   "2026-12-25-eth-digital-id-access-to-services-opinion": {
     "published": "2026-12-25",
     "written": "2026-12-25",
     "summary": "An opinion piece argues that digital ID should be judged by the services people actually receive. Its authors draw on Ethiopia and Zambia. They say departments must be able to share and check information."
   },
+  "2026-12-25-gha-bog-fx-brokers-cross-border-payment-firms-2027": {
+    "published": "2026-12-25",
+    "written": "2026-12-25",
+    "summary": "The Bank of Ghana has authorised 16 foreign exchange brokers and four cross-border payment providers for 2027, in a notice dated 22 December 2026. Both groups must report to the Bank each trading day and keep cybersecurity safeguards."
+  },
+  "2026-12-25-gha-dvla-missing-vehicle-registration-data": {
+    "published": "2026-12-25",
+    "written": "2026-12-25",
+    "summary": "The head of Ghana's Driver and Vehicle Licensing Authority said on 24 December 2026 that some vehicle records are missing. He said he does not know how many vehicles are on the roads. The authority plans to re-register existing vehicles by the end of 2028."
+  },
+  "2026-12-25-gha-dvla-rfid-number-plates-ghc400": {
+    "published": "2026-12-25",
+    "written": "2026-12-25",
+    "summary": "Ghana's new radio-tagged number plates will cost GH¢400 from 1 February 2027, the vehicle licensing authority's chief said on 24 December 2026. New registrations come first. Replacement for existing vehicles is expected to finish by December 2028."
+  },
+  "2026-12-25-gha-kgl-consultant-cites-ag-letter-calling-nla-documents-drafts": {
+    "published": "2026-12-25",
+    "written": "2026-12-26",
+    "summary": "A senior consultant to KGL Technology denies that it has signed a new five-year agreement with Ghana's National Lottery Authority. He cites an Attorney-General letter of 22 December 2026. As reported, it called the enclosed documents drafts until executed."
+  },
   "2026-12-25-ken-court-cancels-odpc-cctv-award": {
     "published": "2026-12-25",
     "written": "2026-12-25",
     "summary": "Kenya's High Court has set aside a KES 1.25 million award to a woman who found a CCTV camera facing a clinic's examination table. The judge sent the complaint back for a hearing and questioned the Data Commissioner's power to order compensation. The order to remove the camera stands."
+  },
+  "2026-12-25-ken-gachagua-iebc-miru-ultimatum": {
+    "published": "2026-12-25",
+    "written": "2026-12-26",
+    "summary": "Kenya's United Opposition will call protests and a general strike if a review board upholds Miru's election technology award. Rigathi Gachagua said so on 25 December 2026. It would also drop a meeting with the electoral commission planned for 12 January 2027."
+  },
+  "2026-12-25-ken-payroll-audit-fraud-minors-birth-dates": {
+    "published": "2026-12-25",
+    "written": "2026-12-26",
+    "summary": "Kenya's criminal investigators have sent prosecutors 92 files from a government payroll audit. Fifteen recommend closure, Daily Nation reported on 25 December 2026. The audit flagged Sh6.2 billion in suspected irregular payments. The cases include altered birth dates and shared bank accounts."
+  },
+  "2026-12-25-lby-vital-statistics-population-9-3-million": {
+    "published": "2026-12-25",
+    "written": "2026-12-25",
+    "summary": "A Libyan health ministry report published in December 2026 puts the population at 9,328,631 in the first half of 2026. The figure for 2025 was 9,249,609. The report was prepared with the Civil Registry Authority."
+  },
+  "2026-12-25-mar-agadir-smart-police-patrols": {
+    "published": "2026-12-25",
+    "written": "2026-12-25",
+    "summary": "Police in Agadir are putting two AI-equipped patrol vehicles, Amane and Madar, into service, Assabah reported on 25 December 2026. Amane reads number plates and recognises faces. Both have direct access to central databases."
+  },
+  "2026-12-25-mar-moroccos-technopark-board-tasks-management-to-develop-new-strategy-to-boost-startup": {
+    "published": "2026-12-25",
+    "written": "2026-12-26",
+    "summary": "The board of Technopark Morocco has asked its chief executive to draft a new strategy. The report is dated 25 December 2026. The strategy is to improve startups' access to markets and finance. It returns to the board for approval."
+  },
+  "2026-12-25-nam-namwater-confirms-cyberattack": {
+    "published": "2026-12-25",
+    "written": "2026-12-25",
+    "summary": "Namibia's bulk water supplier, NamWater, has confirmed a cyberattack on its IT systems, identified on 19 December 2026. It says water supply continues and that the national incident response team is helping to investigate."
+  },
+  "2026-12-25-nga-court-caps-complaint-only-account-blocks-at-72-hours-what-it": {
+    "published": "2026-12-25",
+    "written": "2026-12-26",
+    "summary": "A Federal High Court in Abuja ruled on 15 December 2026 on bank restrictions after fraud complaints. Without a court order, they may not exceed 72 hours. ThisDay reports that the central bank must reissue its 2015 circular. It also sets out steps for crypto sellers."
+  },
+  "2026-12-25-nga-nigeria-publishes-the-cocoa-price-puts-it-on-the-farmers-rec": {
+    "published": "2026-12-25",
+    "written": "2026-12-26",
+    "summary": "A Vanguard column of 25 December 2026 proposes printing the local price range and a farm number on cocoa receipts. It cites the national cocoa committee's count of small plots. About half of some 350,000 were mapped by October."
+  },
+  "2026-12-25-pawapay-performance-degradation-affecting-lesotho-m-pesa-servic-h6hd5m": {
+    "published": "2026-12-25",
+    "written": "2026-12-25",
+    "summary": "The payment company pawaPay reported an outage of Lesotho M-Pesa services at 04:49 UTC on 25 December 2026. It marked the incident resolved at 06:45 UTC."
+  },
+  "2026-12-25-pawapay-performance-degradation-affecting-tanzania-airtel-yas-v-svrd5h": {
+    "published": "2026-12-25",
+    "written": "2026-12-25",
+    "summary": "The payment company pawaPay reported instability in Airtel, Yas and Vodacom services in Tanzania on 25 December 2026. It said it had escalated the problem to the mobile money operator."
+  },
+  "2026-12-25-rtr-beni-boji-retablir-reseaux-baraka-fizi": {
+    "published": "2026-12-25",
+    "written": "2026-12-25",
+    "summary": "The President of DR Congo's National Assembly asked the Prime Minister on 24 December 2026 to have mobile and internet networks restored in Fizi, Baraka and Itombwe. The networks have been cut since 3 July 2026."
+  },
+  "2026-12-25-sdn-cbos-extends-bank-customer-data-update-to-31-january-2027": {
+    "published": "2026-12-25",
+    "written": "2026-12-25",
+    "summary": "The Central Bank of Sudan has extended the deadline for updating bank customer data to 31 January 2027, the state news agency reported on 25 December 2026. It cited the conditions citizens face."
+  },
+  "2026-12-25-sen-code-de-la-publicite-texte-renvoye-en-commission": {
+    "published": "2026-12-25",
+    "written": "2026-12-25",
+    "summary": "Senegal's National Assembly sent the draft Advertising Code back to committee for a second reading on 23 December 2026, at the government's request. Deputies had raised concerns including how to control advertising on Meta, Google and TikTok."
+  },
+  "2026-12-25-sen-lonasepay-plateforme-paiement-des-gains-lonase": {
+    "published": "2026-12-25",
+    "written": "2026-12-25",
+    "summary": "Senegal's national lottery, LONASE, launched LONASEPAY in Thiès on 24 December 2026. The digital platform pays players their winnings, and the lottery says it will make payments faster and easier to trace."
+  },
+  "2026-12-25-tgo-lockbit-claims-attack-on-boad": {
+    "published": "2026-12-25",
+    "written": "2026-12-25",
+    "summary": "The ransomware group LockBit listed the West African Development Bank on its leak site on 24 December 2026, claiming 257 GB of data. Techs.tg reports that the intrusion has not been independently confirmed."
+  },
+  "2026-12-25-tun-ministerial-council-social-security-health-digitisation": {
+    "published": "2026-12-25",
+    "written": "2026-12-25",
+    "summary": "A Tunisian ministerial council on 25 December 2026 approved an action plan to simplify and digitise two procedures: medical expense reimbursement and retirement. It also approved a unified numbering of medicines."
+  },
+  "2026-12-25-xaf-afriquematin-amdc-mineral-data-platform-status": {
+    "published": "2026-12-25",
+    "written": "2026-12-25",
+    "summary": "Experts tested an African Union minerals data platform in Accra from 18 to 21 December 2026. Afrique Matin notes that the statute of the centre behind it needs 15 ratifications. An AU table dated 22 May 2026 showed four."
+  },
+  "2026-12-25-xaf-btw-afrinic-accounts-no-agmm-minutes": {
+    "published": "2026-12-25",
+    "written": "2026-12-25",
+    "summary": "BTW Media reports that it found no final minutes or vote count for AFRINIC's members' meeting of 25 June 2026. AFRINIC's chairman said on 24 December that members had approved the 2022 to 2025 accounts there."
+  },
+  "2026-12-25-xaf-btw-afrinic-reserved-ipv4-routing": {
+    "published": "2026-12-25",
+    "written": "2026-12-25",
+    "summary": "BTW Media revisits AFRINIC's notice of 9 March 2026 that parts of the reserved block 102.224.0.0/12 had been announced in global routing. It says AFRINIC's file of 24 December still lists the block as reserved."
+  },
+  "2026-12-25-xaf-btw-afrinic-silber-ceo-appointment-authority": {
+    "published": "2026-12-25",
+    "written": "2026-12-26",
+    "summary": "BTW Media argues that AFRINIC's board lacked lawful power to appoint Mike Silber as chief executive. The appointment runs from 1 January 2027. The article relies on Cloud Innovation's position. That company does not recognise the board elected in September 2025."
+  },
+  "2026-12-25-xca-pairiac-closing-regional-knowledge-platform": {
+    "published": "2026-12-25",
+    "written": "2026-12-25",
+    "summary": "The EU-funded regional integration programme for Central Africa, PAIRIAC, held its closing workshop in Yaoundé on 22 December 2026. Its recommendations include a shared digital knowledge platform for the two regional communities, ECCAS and CEMAC."
+  },
+  "2026-12-25-zmb-labour-ministry-website-hacked": {
+    "published": "2026-12-25",
+    "written": "2026-12-25",
+    "summary": "Zambia's Ministry of Labour and Social Security says its official website has been hacked, News Diggers reported on 25 December 2026. It has told the public to disregard content published there."
   }
 }

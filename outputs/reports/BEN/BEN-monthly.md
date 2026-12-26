@@ -1,11 +1,11 @@
 ---
 title: Benin — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: BEN
 ledger_rows: 89
 not_held: 4
-record: 1f3da81a2c8d
+record: f0e0ba60c673
 ---
 
 # News, Nov – Dec 2026
@@ -1054,7 +1054,7 @@ Summarised under [Digitalisation of sub-national government](#digitalisation-of-
 
 **[Fon (Fongbe) speech recognition (esacode)](https://huggingface.co/esacodeorg/reco-fon)** — esacode, 1 November 2026
 
-Tone-aware Fon speech-to-text model; self-reported 16.0% word error rate; access by request.
+In November 2026, esacode listed a tone-aware speech-to-text model for Fon, spoken in Benin, on Hugging Face. The developer reports a 16.0% word error rate, and access is granted on request.
 
 </div>
 

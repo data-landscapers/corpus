@@ -1,11 +1,11 @@
 ---
 title: Gambia — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: GMB
 ledger_rows: 35
 not_held: 2
-record: 5d816dc6f080
+record: a4cb61f4eefc
 ---
 
 # News, Nov – Dec 2026
@@ -672,7 +672,7 @@ The Gambia's meteorological service lists past weather warnings on a public web 
 
 **[NEA holds workshop on proposed national coastal observatory](https://standard.gm/nea-holds-workshop-on-proposed-national-coastal-observatory/)** — The Standard, 23 December 2026
 
-Feasibility study for a national platform to collect and share coastal data, with WACA Project funding.
+The Gambia's National Environment Agency held a stakeholder workshop on a proposed National Coastal Observatory, The Standard reported on 23 December 2026. The observatory would collect and share coastal data. CEREMA is studying its feasibility, with support from the West Africa Coastal Areas Project.
 
 </div>
 

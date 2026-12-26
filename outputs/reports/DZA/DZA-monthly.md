@@ -1,11 +1,11 @@
 ---
 title: Algeria — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: DZA
 ledger_rows: 86
 not_held: 6
-record: ef5debb3099a
+record: fcb0b1a71f4e
 ---
 
 # News, Nov – Dec 2026
@@ -186,7 +186,7 @@ Algeria's data protection authority, the ANPDP, announced its deliberation numbe
 
 **[عمادة الأطباء تحذّر من الإشهار عبر مواقع التواصل](https://www.echoroukonline.com/عمادة-الأطباء-تحذّر-من-الإشهار-عبر-موا)** — Echorouk El Yawmi, 25 December 2026
 
-Ban on identifiable patient content, even with consent; accounts to be cleaned by 15 Jan 2027.
+The Algiers regional council of the Order of Doctors has told doctors to stop advertising on social media, Echorouk reported on 25 December 2026. They may publish nothing that identifies a patient, even with consent. Professional accounts must be brought into line by 15 January 2027.
 
 </div>
 
@@ -948,7 +948,7 @@ Algeria's commercial register now lets companies confirm their beneficial owner 
 
 **[11 ولاية معنية بإحصاء العقار الاقتصادي.. الداخلية تتابع تقدم العملية](https://www.echoroukonline.com/11-ولاية-معنية-بإحصاء-العقار-الاقتصادي)** — Echorouk El Yawmi, 24 December 2026
 
-Walis of 11 wilayas review land data held on the national property directorate's platform.
+Algeria's interior ministry held a meeting on the census of available economic land in 11 wilayas. Echorouk reported it on 24 December 2026. The review covers data on the national property directorate's platform. The aim is to steer land to investment projects.
 
 </div>
 
@@ -1212,7 +1212,7 @@ Algeria's labour minister told a parliamentary committee that the sector now off
 
 **[وزارة الشؤون الدينية تُطلق بوابة إلكترونية للتوظيف والمسابقات](https://www.echoroukonline.com/وزارة-الشؤون-الدينية-تُطلق-بوابة-إلكت)** — Echorouk El Yawmi, 23 December 2026
 
-tawdif.marw.dz takes online registration for the ministry's recruitment competitions.
+Algeria's Ministry of Religious Affairs and Endowments has launched a portal for its recruitment competitions at tawdif.marw.dz, according to a report of 23 December 2026. Candidates can read competition notices and register online.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Chad — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: TCD
 ledger_rows: 46
 not_held: 23
-record: 31ca0d9d4cdc
+record: 115850297b11
 ---
 
 # News, Nov – Dec 2026
@@ -318,7 +318,7 @@ GeoCables measurements show internet connectivity in Chad falling by 75% for abo
 
 **[Chad: internet down for 70 min](https://geocables.com/cable-news/chad-connectivity-drop-20261224)** — GeoCables, 24 December 2026
 
-Share of answering networks fell 80% from 14:20 UTC on 24 December; cause not given.
+Internet connectivity in Chad fell from 14:20 UTC on 24 December 2026, according to GeoCables measurements. The share of networks answering dropped by 80%, and service returned after 70 minutes. No cause was given.
 
 </div>
 
@@ -620,7 +620,7 @@ Chad started setting up a digital one-stop shop for company creation on 17 Decem
 
 **[Les Tchadiens qui ont fait 2026 : Dr Ramatou Mahamat Houtouin, le pari de la transparence](https://lendjampost.com/les-tchadiens-qui-ont-fait-2026-dr-ramatou-mahamat-houtouin-le-pari-de-la-transparence/)** — Le N'Djam Post, 23 December 2026
 
-Year-end profile: the Official Journal portal, launched May 2026, publishes approved contracts with sums and deadlines.
+A year-end profile in Le N'Djam Post credits Chad's secretary general of government, Dr Ramatou Mahamat Houtouin, with the Official Journal portal. Launched on 14 May 2026, it offers free access to gazette issues, tenders, approved contracts and appeal rulings. The paper also notes her work on e-government tools for tracking draft laws.
 
 </div>
 

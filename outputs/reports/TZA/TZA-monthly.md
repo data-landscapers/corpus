@@ -1,11 +1,11 @@
 ---
 title: Tanzania — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: TZA
 ledger_rows: 101
 not_held: 4
-record: fb7b5a678516
+record: 142b93d07598
 ---
 
 # News, Nov – Dec 2026
@@ -742,7 +742,7 @@ Tanzania's government said numbers used for fraud will be traced back to the age
 
 **[Polisi wafunga akaunti 107 za matapeli, watuhumiwa wakamatwa](https://www.mwananchi.co.tz/mw/habari/kitaifa/polisi-wafunga-akaunti-107-za-matapeli-watuhumiwa-wakamatwa-11260384)** — Mwananchi, 24 December 2026
 
-Police year-end statement: 107 fraud-linked bank accounts closed; suspects, three foreigners among them, charged.
+Tanzania's police said on 24 December 2026 that they had closed 107 bank accounts used by suspected online fraudsters. Suspects, including three foreign nationals, have been arrested and taken to court.
 
 </div>
 
@@ -1126,7 +1126,7 @@ pawaPay reported instability on Tanzania's Yas and Vodacom mobile money services
 
 **[Performance degradation affecting Tanzania Yas & Vodacom services](https://status.pawapay.io/incidents/mj48n1xf0qqb)** — pawaPay (status page), 24 December 2026
 
-Yas and Vodacom Tanzania outage on pawaPay from 13:38 UTC on 24 December 2026; resolved 02:47 next day.
+pawaPay reported an outage of Yas and Vodacom services in Tanzania from 13:38 UTC on 24 December 2026. The incident was marked resolved at 02:47 on 25 December, with no cause given.
 
 </div>
 
@@ -1134,7 +1134,7 @@ Yas and Vodacom Tanzania outage on pawaPay from 13:38 UTC on 24 December 2026; r
 
 **[Performance degradation affecting Tanzania Airtel/Yas/Vodacom services](https://status.pawapay.io/incidents/vbd9lrsvrd5h)** — pawaPay (status page), 25 December 2026
 
-pawaPay flags instability in Tanzania Airtel, Yas and Vodacom services on 25 December 2026.
+The payment company pawaPay reported instability in Airtel, Yas and Vodacom services in Tanzania on 25 December 2026. It said it had escalated the problem to the mobile money operator.
 
 </div>
 
@@ -1610,7 +1610,7 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 **[Jamii LLM: Breaking language barriers, unlocking opportunities](https://dailynews.co.tz/jamii-llm-breaking-language-barriers-unlocking-opportunities/)** — Daily News, 14 December 2026
 
-Columnist on the Kiswahili model launched at Tanzania's second AI Forum, and the safeguards it needs.
+A Daily News column of 14 December 2026 discusses Jamii LLM, a language model. It was launched at Tanzania's second AI Forum, held from 7 to 9 December. The column argues that it can make AI more relevant locally. It also considers the safeguards needed.
 
 </div>
 
@@ -1618,7 +1618,7 @@ Columnist on the Kiswahili model launched at Tanzania's second AI Forum, and the
 
 **[IGF 2026 Day 1 CR 3 OF #10 Lost in Translation? Advancing African Language Integration](https://intgovforum.org/en/content/igf-2026-day-1-cr-3-of-10-lost-in-translation-advancing-african-language-integration)** — Internet Governance Forum, 15 December 2026
 
-IGF session hears Tanzania has launched Jamii LLM in Kiswahili and is building an AI institution in Dodoma.
+An Internet Governance Forum session in December 2026 discussed bringing African languages, including Swahili, onto digital platforms. Speakers included Tanzanian officials and media companies. The session heard that Tanzania had launched the Kiswahili model Jamii LLM and was building an AI institution in Dodoma.
 
 </div>
 
@@ -1806,7 +1806,7 @@ The Dutch foreign ministry reports a EUR 20,000 grant to train IT professionals 
 
 **[Walimu 1,600 kuimarisha ufundishaji kwa TEHAMA](https://www.mwananchi.co.tz/mw/uchaguzi/walimu-1-600-kuimarisha-ufundishaji-kwa-tehama-11260058)** — Mwananchi, 24 December 2026
 
-1,600 primary teachers trained in ICT and AI use at Kibaha; programme has reached 800 schools in 18 regions.
+Four days of ICT training, including on artificial intelligence, opened in Kibaha, Tanzania, on 23 December 2026 for 1,600 pre-primary and primary teachers. The programme began on 30 November and has reached 800 schools in 18 regions.
 
 </div>
 

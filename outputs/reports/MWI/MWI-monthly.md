@@ -1,11 +1,11 @@
 ---
 title: Malawi — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: MWI
 ledger_rows: 67
 not_held: 28
-record: fbe392d377fc
+record: b8d25bb0369c
 ---
 
 # News, Nov – Dec 2026
@@ -814,7 +814,7 @@ Lilongwe City Council submitted proposals to the Japanese government, reported o
 
 **[luso-mt: Technical Report](https://rexplore.ai/reports/luso-mt-technical-report.pdf)** — Rexplore Research Labs, 25 November 2026
 
-Chichewa and Tumbuka translation models: training data, chrF++ scores and licence terms.
+Rexplore Research Labs of Lilongwe published a technical report on 25 November 2026 on its luso-mt translation models for Chichewa and Tumbuka. It sets out the compact models' sizes and test scores, built for use on devices.
 
 </div>
 
@@ -822,7 +822,7 @@ Chichewa and Tumbuka translation models: training data, chrF++ scores and licenc
 
 **[luso-mt-3b: 2.9B-Parameter Model for Chichewa and Tumbuka Translation](https://www.linkedin.com/posts/rexplore-ai_luso-mt-technical-report-activity-7532162821758021633-4VGW)** — Rexplore Labs, 27 November 2026
 
-2.9B-parameter English-Chichewa and Tumbuka model, Apache-2.0; beats NLLB-200 600M in three of four directions.
+Rexplore Labs released luso-mt-3b, a 2.9B-parameter model translating between English, Chichewa and Tumbuka, in November 2026. It is free under Apache-2.0, including for commercial use. The company reports better scores than Meta's NLLB-200 600M in three of four directions.
 
 </div>
 
@@ -836,7 +836,7 @@ Chichewa and Tumbuka translation models: training data, chrF++ scores and licenc
 
 **[Today we launched Mawu 1.0, a Chichewa speech recognition model](https://www.linkedin.com/posts/joseph-kapalamula-45b8bb245_today-we-launched-mawu-10-a-chichewa-speech-activity-7534589630541889537-fK4m)** — Joseph Kapalamula (LinkedIn), 4 December 2026
 
-300M-parameter model trained on 256 hours; 53.2% word error rate on real Malawian conversation.
+Joseph Kapalamula announced Mawu 1.0, a Chichewa speech recognition model, in December 2026. The 300-million-parameter model was trained on 256 hours of speech. It records a 53.2% word error rate on real Malawian conversation.
 
 </div>
 

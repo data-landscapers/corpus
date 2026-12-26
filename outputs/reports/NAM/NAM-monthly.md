@@ -1,11 +1,11 @@
 ---
 title: Namibia — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: NAM
 ledger_rows: 65
 not_held: 8
-record: 87aa9b85ccf1
+record: 314a3067c9f0
 ---
 
 # News, Nov – Dec 2026
@@ -546,7 +546,7 @@ Namibia's cyber incident response team detected an attack on the IT systems of t
 
 **[NamWater confirms cyberattack](https://www.namibian.com.na/namwater-confirms-cyberattack/)** — The Namibian, 25 December 2026
 
-NamWater says water supply is uninterrupted; incident found 19 December, Nam-CSIRT assisting.
+Namibia's bulk water supplier, NamWater, has confirmed a cyberattack on its IT systems, identified on 19 December 2026. It says water supply continues and that the national incident response team is helping to investigate.
 
 </div>
 

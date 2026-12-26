@@ -1,11 +1,11 @@
 ---
 title: Ghana — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: GHA
 ledger_rows: 167
 not_held: 9
-record: 7382eb50a66e
+record: c37a466c30e3
 ---
 
 # News, Nov – Dec 2026
@@ -1392,7 +1392,7 @@ Ghana's TraffiTech-GH system will cover drink-driving, parking, roadworthiness a
 
 **[DVLA has no record of exact registered vehicles in Ghana; the data is missing - DVLA boss Kotey discloses why new registration, plates is necessary](https://www.graphic.com.gh/news/general-news/dvla-has-no-record-of-exact-registered-vehicles-in-ghana-the-data-is-missing-dvla-boss-kotey-discloses-why-new-registration-plates-is-necessary.html)** — Graphic Online, 25 December 2026
 
-DVLA chief says records are missing and vehicle count unknown, motivating full re-registration.
+The head of Ghana's Driver and Vehicle Licensing Authority said on 24 December 2026 that some vehicle records are missing. He said he does not know how many vehicles are on the roads. The authority plans to re-register existing vehicles by the end of 2028.
 
 </div>
 
@@ -1400,7 +1400,7 @@ DVLA chief says records are missing and vehicle count unknown, motivating full r
 
 **[DVLA to charge GH¢400 for new RFID smart vehicle number plates from February 1, 2027, current plates cost average GH¢200](https://www.graphic.com.gh/news/general-news/dvla-to-charge-ghc400-for-new-smart-number-plates-from-february-2027.html)** — Graphic Online, 25 December 2026
 
-GH¢400 smart plate from February 2027; RFID, NFC and UV features; DVLA to make plates itself.
+Ghana's new radio-tagged number plates will cost GH¢400 from 1 February 2027, the vehicle licensing authority's chief said on 24 December 2026. New registrations come first. Replacement for existing vehicles is expected to finish by December 2028.
 
 </div>
 
@@ -1772,7 +1772,7 @@ The payments platform Pesa said on 18 December 2026 that the Bank of Ghana had a
 
 **[Notice No. BG/FMD/2026/63: Authorised FX Brokers and Cross-Border Payment and Financial Service Providers by Bank of Ghana](https://www.myjoyonline.com/wp-content/uploads/2026/12/Notice-No.63-BG-FMD-2026-NOTICE-AUTHORISED-FX-BROKERS-AND-CROSS-BORDER-PAYMENT-AND-FINANCIAL-SERVICE-PROVIDERS-BY-BANK-OF-GHANA.pdf)** — Bank of Ghana, 22 December 2026
 
-Signed list and post-authorisation conditions; brokers may not trade own account.
+The Bank of Ghana authorised 16 foreign-exchange brokers and four cross-border payment providers for the interbank market in Notice 63 of 22 December 2026. The approvals run from 1 January to 31 December 2027. Conditions include daily reporting, cyber-security duties and annual renewal.
 
 </div>
 
@@ -1780,7 +1780,7 @@ Signed list and post-authorisation conditions; brokers may not trade own account
 
 **[Full List: Bank of Ghana names 16 FX brokers, four cross-border payment firms for 2027](https://www.graphic.com.gh/business/business-news/full-list-bank-of-ghana-names-16-fx-brokers-four-cross-border-payment-firms-for-2027.html)** — Graphic Online, 25 December 2026
 
-16 brokers and four cross-border providers named for 2027; midday and end-of-day reporting.
+The Bank of Ghana has authorised 16 foreign exchange brokers and four cross-border payment providers for 2027, in a notice dated 22 December 2026. Both groups must report to the Bank each trading day and keep cybersecurity safeguards.
 
 </div>
 
@@ -2074,7 +2074,7 @@ Ghana Immigration Service said in December 2026 that evisa.immigration.gov.gh is
 
 **[Government renegotiates NLA-KGL deal to secure improved financial returns for the State](https://channelonenewsonline.com/wp-content/uploads/2026/12/NLA-KGL-RENEGOTIATED-DEAL-PRESS-STATEMENT.pdf)** — Office of the Attorney-General and Ministry of Justice, Ghana, 23 December 2026
 
-Attorney-General states a renegotiated term sheet: half of 5/90 gross gaming revenue to the NLA, 2026 to 2030.
+Ghana's Attorney-General said on 23 December 2026 that the digital lottery agreement between the National Lottery Authority and KGL Technology had been renegotiated. The authority is to receive half of gross gaming revenue from the 5/90 games KGL operates. It also gains real-time access to every transaction.
 
 </div>
 
@@ -2082,7 +2082,7 @@ Attorney-General states a renegotiated term sheet: half of 5/90 gross gaming rev
 
 **[Government renegotiates NLA-KGL contract, secures half of lotto revenue for Ghana](https://www.graphic.com.gh/news/general-news/government-renegotiates-nla-kgl-contract-secures-half-of-lotto-revenue-for-ghana.html)** — Graphic Online, 24 December 2026
 
-Announced, not yet signed: half of 5/90 gross gaming revenue to NLA, up from about 5.2%.
+Ghana's Attorney-General announced renegotiated digital lottery terms between the National Lottery Authority and KGL Technology on 23 December 2026. The terms give the Authority half of gross gaming revenue from the 5/90 games KGL runs, against about 5.2% under the 2024 agreement. They also give it real-time access to every transaction.
 
 </div>
 
@@ -2090,7 +2090,7 @@ Announced, not yet signed: half of 5/90 gross gaming revenue to NLA, up from abo
 
 **[KGL rejects Government’s claims of new NLA Deal, insists renegotiations are ongoing](https://www.myjoyonline.com/kgl-rejects-governments-claims-of-new-nla-deal-insists-renegotiations-are-ongoing/)** — MyJoyOnline, 24 December 2026
 
-Company says no new agreement or term sheet executed; current NLA arrangement continues.
+KGL Technology said on 24 December 2026 that it had signed no new agreement or term sheet with Ghana's National Lottery Authority. The Attorney-General had announced renegotiated digital lottery terms the day before. KGL said talks continue and its existing contract still applies.
 
 </div>
 
@@ -2098,7 +2098,7 @@ Company says no new agreement or term sheet executed; current NLA arrangement co
 
 **[KGL says it has not signed the new lotto deal the government announced](https://3news.com/business/economy/kgl-not-signed-nla-lotto-deal)** — 3News, 24 December 2026
 
-NLA Director-General puts the renegotiation at about 90% complete, with signature outstanding.
+The Director-General of Ghana's National Lottery Authority put the renegotiation with KGL Technology at about 90% complete, 3News reported on 24 December 2026. He said an agreement still had to be signed before the Authority receives its larger share. KGL says it has signed nothing new.
 
 </div>
 
@@ -2106,7 +2106,7 @@ NLA Director-General puts the renegotiation at about 90% complete, with signatur
 
 **[No new five-year agreement signed with NLA – KGL Consultant counters AG](https://www.citinewsroom.com/2026/12/no-new-five-year-agreement-signed-with-nla-kgl-consultant-counters-ag/)** — Citi Newsroom, 25 December 2026
 
-Attorney-General letter of 22 December, as quoted, called the term sheet and agreement drafts, not binding until executed.
+A senior consultant to KGL Technology denies that it has signed a new five-year agreement with Ghana's National Lottery Authority. He cites an Attorney-General letter of 22 December 2026. As reported, it called the enclosed documents drafts until executed.
 
 </div>
 
@@ -2206,7 +2206,7 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 **[FEF-AI4SD Project Closes After Two Years of Transformative Impact](https://rail.knust.edu.gh/fef-ai4sd-project-closes-after-two-years-of-transformative-impact/)** — Responsible Artificial Intelligence Lab, KNUST, 17 November 2026
 
-Two-year French-backed AI project at KNUST ends; assistive, crop-disease and power-forecasting tools built.
+KNUST's Responsible AI Lab reported in November 2026 that a two-year AI project backed by France had ended. It produced assistive technologies for people with disabilities, as well as tools for crop disease detection and electricity demand forecasting.
 
 </div>
 

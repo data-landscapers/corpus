@@ -1,11 +1,11 @@
 ---
 title: Central African Republic — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: CAF
 ledger_rows: 25
 not_held: 5
-record: c76d59c7ed49
+record: 25e88b93abf4
 ---
 
 # News, Nov – Dec 2026
@@ -292,7 +292,7 @@ The Central African Republic's statistics institute is training its prefectural 
 
 **[RCA AI Pioneers : collecte de données en sango pour l'inclusion numérique](https://www.linkedin.com/feed/update/urn:li:activity:7528074036770336769)** — RCA AI Pioneers, 16 November 2026
 
-Paid Sango voice and transcription contributions sought in CAR for a project run with Digital Umuganda.
+In November 2026, RCA AI Pioneers invited Central African speakers of Sango to record, check and transcribe speech for a project run with Digital Umuganda. The contributions are paid, and participants need only a smartphone and an internet connection.
 
 </div>
 

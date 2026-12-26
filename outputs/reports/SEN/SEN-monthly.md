@@ -1,11 +1,11 @@
 ---
 title: Senegal — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: SEN
 ledger_rows: 126
 not_held: 2
-record: 00da71a600ae
+record: 4905d25b481a
 ---
 
 # News, Nov – Dec 2026
@@ -228,7 +228,7 @@ A joint committee of Senegal's National Assembly rejected the advertising code b
 
 **[Code de la publicité : Le texte renvoyé en commission](https://lesoleil.sn/actualites/code-de-la-publicite-le-texte-renvoye-en-commission/)** — Le Soleil, 25 December 2026
 
-At government request the plenary sent bill 22/2026 back to committee for a second reading.
+Senegal's National Assembly sent the draft Advertising Code back to committee for a second reading on 23 December 2026, at the government's request. Deputies had raised concerns including how to control advertising on Meta, Google and TikTok.
 
 </div>
 
@@ -410,7 +410,7 @@ Senegal's ministry says it helped negotiate the founding rules of WAICO, a world
 
 **[Comoros’ ANRTIC and Senegal’s ARTP sign MoU to deepen digital and telecommunications cooperation](https://techreviewafrica.com/news/9015/comoros-anrtic-and-senegals-artp-sign-mou-to-deepen-digital-and-telecommunications)** — Tech Review Africa, 25 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a>
 
-Regulators agree in Dakar, 24 Dec 2026, to exchange telecom and digital expertise.
+The Comoros regulator ANRTIC and Senegal's ARTP signed a memorandum of understanding in Dakar on 24 December 2026. It covers exchanges of expertise in electronic communications and digital technology.
 
 </div>
 
@@ -1256,7 +1256,7 @@ pawaPay reported an outage of Wave services in Senegal from 12:09 UTC on 21 Dece
 
 **[Performance degradation affecting Senegal Orange services](https://status.pawapay.io/incidents/stybwtc50qhb)** — pawaPay (status page), 24 December 2026
 
-pawaPay logs a Senegal Orange outage on 24 December 2026, 02:29 to 07:10 UTC; resolved.
+pawaPay reported an outage of Orange services in Senegal from 02:29 UTC on 24 December 2026. It said Orange deployed a fix, and marked the incident resolved at 07:10.
 
 </div>
 
@@ -1284,7 +1284,7 @@ A Senegalese panel on mobile money fraud heard that police receive thousands of 
 
 **[Jeux de grattage : « Wurus » et « Xeweul » arrivent avec LONASEPAY, la nouvelle plateforme de la LONASE](https://www.seneweb.com/fr/news/Societe/jeux-de-grattage-wurus-et-xeweul-arrivent-avec-lonasepay-la-nouvelle-plateforme-de-la-lonase_n_999007391.html)** — Seneweb, 25 December 2026
 
-LONASE launches a digital platform for paying lottery winnings, unveiled at Thiès on 24 December 2026.
+Senegal's national lottery, LONASE, launched LONASEPAY in Thiès on 24 December 2026. The digital platform pays players their winnings, and the lottery says it will make payments faster and easier to trace.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Burkina Faso — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: BFA
 ledger_rows: 57
 not_held: 6
-record: 20ff690857e2
+record: 67d701fde9b2
 ---
 
 # News, Nov – Dec 2026
@@ -818,7 +818,7 @@ Sahal Tech Innovation Labs of Burkina Faso signed an agreement with Old Rock Gro
 
 **[Pour que l’IA parle mooré et dioula, Sahal Tech Innovation Labs lance SALDP](https://saldp.com/)** — Sahal Tech Innovation Labs, 3 December 2026
 
-Collection of consented, paid Mooré and Dioula speech began 3 December 2026; data hosted in Burkina Faso.
+Sahal Tech Innovation Labs launched SALDP in Ouagadougou on 3 December 2026 to build language data for AI. Its first phase collects consented, paid speech in Mooré and Dioula, with the data hosted in Burkina Faso.
 
 </div>
 

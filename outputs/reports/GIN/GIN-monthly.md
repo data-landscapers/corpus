@@ -1,11 +1,11 @@
 ---
 title: Guinea — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: GIN
 ledger_rows: 46
 not_held: 2
-record: 6ec49f5727c6
+record: 59f86a941fe8
 ---
 
 # News, Nov – Dec 2026
@@ -344,7 +344,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[Guinée Télécom : « Vous allez entendre de très bonnes nouvelles dans les jours à venir », promet Aly Badra Condé](https://mediaguinee.com/2026/12/guinee-telecom-vous-allez-entendre-de-tres-bonnes-nouvelles-dans-les-jours-a-venir-promet-aly-badra-conde/)** — Mediaguinee, 24 December 2026
 
-National Assembly committee takes up Guinée Télécom's four-year stall; coordinator says relaunch hinges on investment.
+Guinea's National Assembly ICT committee asked on 24 December 2026 why the national operator, Guinée Télécom, is still not running after four years of announcements. It heard Guinée Télécom and Areeba. Guinée Télécom's general coordinator said a relaunch depends on investment and institutional support.
 
 </div>
 
@@ -352,7 +352,7 @@ National Assembly committee takes up Guinée Télécom's four-year stall; coordi
 
 **[Télécommunications/Devant les députés, Mamy Diaby affiche ses ambitions : « Nous voulons d’abord être un très bon deuxième »](https://mediaguinee.com/2026/12/telecommunications-devant-les-deputes-mamy-diaby-affiche-ses-ambitions-nous-voulons-dabord-etre-un-tres-bon-deuxieme/)** — Mediaguinee, 24 December 2026
 
-DG cites 2,700-site gap with dominant operator and asks deputies for a telecom line in the finance law.
+Areeba Guinée's director general asked a National Assembly committee on 24 December 2026 for a state budget line to restart investment. He said the state-owned operator trails the dominant operator by more than 2,700 sites. He also said it had had no structural investment for over ten years.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Togo — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: TGO
 ledger_rows: 76
 not_held: 12
-record: fb183a83afbb
+record: f1d1d8ecd1fa
 ---
 
 # News, Nov – Dec 2026
@@ -56,7 +56,7 @@ record: fb183a83afbb
 
 **[À Lomé, le réseau Afric’innov repense l’accompagnement des entrepreneurs à l’ère de l’IA](https://www.togofirst.com/fr/formation/0711-20576-a-lome-le-reseau-afric-innov-repense-l-accompagnement-des-entrepreneurs-a-l-ere-de-l-ia)** — Togo First, 7 November 2026
 
-Togo expects a national supercomputer in H1 2027 and a compute window for about 30 firms from 2028.
+The Afric'innov network of business support bodies met in Lomé from 5 to 7 November 2026 to reconsider its role as AI spreads. Togo First also reports that Togo expects a national supercomputer in the first half of 2027. A computing window for about 30 firms is expected from 2028.
 
 </div>
 
@@ -342,7 +342,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Togo Passes CFAF 2,684 Billion Budget for 2027, 2.2% Below 2026 Level](https://www.togofirst.com/en/public-finance/2312-21044-togo-passes-cfaf-2-684-billion-budget-for-2027-2-2-below-2026-level)** — Togo First, 23 December 2026
 
-CFAF 2,684.1bn budget for 2027 passed; revised 2026 adds concessional loans for farm and digital technology.
+Togo's National Assembly gave final approval on 22 December 2026 to a 2027 budget of CFAF 2,684.1 billion. Lawmakers also revised the 2026 budget, which includes extra concessional loans for farm mechanisation and digital technology adoption.
 
 </div>
 
@@ -574,7 +574,7 @@ The Africa Cyber Hub in Lomé is recruiting a director general, according to a D
 
 **[Le groupe de cybercriminels LockBit revendique une attaque contre la BOAD](https://techs.tg/2026/12/25/le-groupe-de-cybercriminels-lockbit-revendique-une-attaque-contre-la-boad/)** — Techs.tg, 25 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-LockBit 5.0 listed BOAD on its leak site, claiming 257 GB; the intrusion is unconfirmed.
+The ransomware group LockBit listed the West African Development Bank on its leak site on 24 December 2026, claiming 257 GB of data. Techs.tg reports that the intrusion has not been independently confirmed.
 
 </div>
 
@@ -824,7 +824,7 @@ Togo's Ministry of Finance issued a call for expressions of interest, reported o
 
 **[Prévention et lutte contre les risques chimiques : L’ANIAC-Togo juge son bilan 2026 satisfaisant](https://togopresse.tg/prevention-et-lutte-contre-les-risques-chimiques-laniac-togo-juge-son-bilan-2026-satisfaisant/)** — Togo-Presse, 23 December 2026
 
-Chemical weapons authority reports 20 customs staff helped configure a database against chemical diversion.
+Togo's chemical weapons authority, ANIAC, reported on 22 December 2026 on its year. It had completed 13 of 15 planned activities. They included work by 20 customs staff on a database. It is meant to stop chemicals being diverted.
 
 </div>
 
@@ -1030,7 +1030,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Togo Launches National Effort to Build AI Data in Local Languages](https://cega.berkeley.edu/feature/togo-launches-national-effort-to-build-ai-data-in-local-languages/)** — CEGA, 15 December 2026
 
-Voix du Togo: Ewe and Kabiyè speech targets met, Moba at 12%; 50 hours per language sought.
+Togo's digital ministry launched Voix du Togo in October 2026 to collect speech and text data in Ewe, Kabiyè and Moba. CEGA reported on 15 December that targets for validated speech and translated sentences had been met for Ewe and Kabiyè. Moba stood at 12%.
 
 </div>
 

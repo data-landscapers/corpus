@@ -1,11 +1,11 @@
 ---
 title: Madagascar — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: MDG
 ledger_rows: 51
 not_held: 4
-record: 26a43412058a
+record: 29e4fa5c6980
 ---
 
 # News, Nov – Dec 2026
@@ -410,7 +410,7 @@ Madagascar's electoral commission suspended access to its website as a precautio
 
 **[Processus électoral-CENI : Plus de 10 millions d’électeurs inscrits](https://midi-madagasikara.mg/plus-de-10-millions-delecteurs-inscrits/)** — Midi Madagasikara, 24 December 2026
 
-10,036,156 voters on the rebuilt roll; online sign-up hit by cyberattacks; final list due 25 April 2027.
+Madagascar's electoral commission reported 10,036,156 registered voters on 23 December 2026, 78% of its target. Its president said cyberattacks had hit the online registration platform, and protective measures were being taken to restart it. The voter list is due to be finalised on 25 April 2027.
 
 </div>
 
@@ -532,7 +532,7 @@ Madagascar's tax directorate postponed all deadlines due on 15 December 2026. It
 
 **[Fiscalité : La plateforme e-Hetra rétablie, échéances reportées au 30 décembre](https://midi-madagasikara.mg/la-plateforme-e-hetra-retablie-echeances-reportees-au-30-decembre/)** — Midi Madagasikara, 24 December 2026
 
-Online filing and payment back after outage; deadline of 30 December 2026 with no late penalties.
+Madagascar's e-Hetra platform for online tax filing and payment is working again after an outage, Midi Madagasikara reported on 24 December 2026. Taxes originally due on 15 December can now be declared and paid by 30 December without penalties.
 
 </div>
 
@@ -646,7 +646,7 @@ Madagascar's higher-education ministry trained university staff on its e-Courrie
 
 **[Oniversiten’Anôsy : Mitohy ny fampahafantarana sy fampiofanana momba ny sehatra e-Courrier](https://mesupres.gov.mg/actualites/detail/662)** — MESUPRES (Ministry of Higher Education and Scientific Research, Madagascar), 22 December 2026
 
-Anosy University staff trained on the ministry's e-Courrier document platform, completed 22 December.
+Madagascar's higher education ministry completed training for Anosy University staff on its e-Courrier document platform on 22 December 2026. The platform is meant to make official correspondence easier to handle and track.
 
 </div>
 

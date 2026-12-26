@@ -1,11 +1,11 @@
 ---
 title: Kenya — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: KEN
 ledger_rows: 229
 not_held: 5
-record: 60a8e89c7533
+record: 654ce2134a73
 ---
 
 # News, Nov – Dec 2026
@@ -312,7 +312,7 @@ Kenya's Employment and Labour Relations Court held that employers must prove a w
 
 **[Inside government's new plan to rein in payroll fraud](https://nation.africa/kenya/news/inside-government-s-new-plan-to-rein-in-payroll-fraud--11259416)** — Daily Nation, 23 December 2026
 
-Draft bill, awaiting Cabinet, would make officials personally liable for unremitted payroll deductions.
+Kenya's Public Service ministry has drafted a Payroll Obligation Bill, Daily Nation reported on 23 December 2026. Officials who withhold statutory deductions would be personally liable; the draft still has to go to Cabinet and Parliament. The minister said most agencies are on the central Human Resources Integrated System.
 
 </div>
 
@@ -320,7 +320,7 @@ Draft bill, awaiting Cabinet, would make officials personally liable for unremit
 
 **[How State agencies hired minors, faked birth dates in Sh6.2bn payroll scandal](https://nation.africa/kenya/news/state-agencies-hired-minors-faked-birth-dates-payroll-scandal-11260258)** — Daily Nation, 25 December 2026
 
-92 files sent to prosecutors; audit found altered birth dates, shared bank accounts and staff posted before hiring.
+Kenya's criminal investigators have sent prosecutors 92 files from a government payroll audit. Fifteen recommend closure, Daily Nation reported on 25 December 2026. The audit flagged Sh6.2 billion in suspected irregular payments. The cases include altered birth dates and shared bank accounts.
 
 </div>
 
@@ -938,7 +938,7 @@ Rigathi Gachagua, leader of Kenya's Democracy for the Citizens Party, vowed on 6
 
 **[Gachagua ultimatum to IEBC: Protests are coming if MIRU isn't dropped](https://nation.africa/kenya/news/politics/gachagua-ultimatum-to-iebc-protests-are-coming-if-miru-isn-t-dropped-11260722)** — Daily Nation, 25 December 2026
 
-United Opposition threatens protests and general strike if review board upholds the Miru election technology award.
+Kenya's United Opposition will call protests and a general strike if a review board upholds Miru's election technology award. Rigathi Gachagua said so on 25 December 2026. It would also drop a meeting with the electoral commission planned for 12 January 2027.
 
 </div>
 
@@ -2406,7 +2406,7 @@ Economics journalist Fiacre Kakpo argues that removing mobile money taxes does n
 
 **[I&M Bank expands digital trade finance as Kenyan banks compete for business](https://techtrendske.co.ke/2026/12/23/im-bank-trade-finance/)** — TechTrendsKE, 23 December 2026
 
-I&M moves trade finance to a Trade Com digital platform, Kenya first, then Tanzania, Rwanda, Uganda and Mauritius.
+I&M Bank is moving its trade finance operations onto a digital platform with Trade Com, a partnership announced in September 2026. Kenya comes first, followed by planned expansion to Tanzania, Rwanda, Uganda and Mauritius.
 
 </div>
 

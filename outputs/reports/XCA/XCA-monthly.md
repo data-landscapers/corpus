@@ -1,11 +1,11 @@
 ---
 title: Central Africa — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: XCA
 ledger_rows: 19
 not_held: 0
-record: 5aab09778d62
+record: 77afdc6ba5b4
 ---
 
 # News, Nov – Dec 2026
@@ -64,7 +64,7 @@ The Bank of Central African States (BEAC) is holding the second CEMAC Fintech Fo
 
 **[Intégration régionale, facilitation des échanges, etc.: Le dispositif renforcé](http://www.cameroon-tribune.cm/article.html/83924/fr.html/integration-regionale-facilitation-echanges-etc.-le-dispositif-renforce)** — Cameroon Tribune, 25 December 2026
 
-Closing workshop in Yaoundé asks for a joint ECCAS–CEMAC knowledge platform to keep the programme's databases in use.
+The EU-funded regional integration programme for Central Africa, PAIRIAC, held its closing workshop in Yaoundé on 22 December 2026. Its recommendations include a shared digital knowledge platform for the two regional communities, ECCAS and CEMAC.
 
 </div>
 

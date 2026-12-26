@@ -1,11 +1,11 @@
 ---
 title: Tunisia — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: TUN
 ledger_rows: 88
 not_held: 4
-record: 4caae19480cf
+record: f418daba43e7
 ---
 
 # News, Nov – Dec 2026
@@ -660,7 +660,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[وزارة التجارة: أكثر من 1000 مخزن ينخرط في منظومة التصريح الإلكتروني](https://www.alchourouk.com/article/%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-1000-%D9%85%D8%AE%D8%B2%D9%86-%D9%8A%D9%86%D8%AE%D8%B1%D8%B7-%D9%81%D9%8A-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D8%B5%D8%B1%D9%8A%D8%AD-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A)** — Al Chourouk, 24 December 2026
 
-Over 1,000 warehouses on electronic declaration, per headline; minister calls for clear storage rules.
+More than 1,000 warehouses have joined Tunisia's electronic declaration system, according to an Al Chourouk headline of 24 December 2026. At a ministry information day that day, the trade minister called for clear rules and more transparency in storage.
 
 </div>
 
@@ -1002,7 +1002,7 @@ Tunisia's Industrial Land Agency says new industrial zones are to have fibre, sm
 
 **[وزير الدّفاع: الخدمة الوطنية إحدى الآليات الأساسية لترسيخ روح المواطنة](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1130425-%d9%88%d8%b2%d9%8a%d8%b1-%d8%a7%d9%84%d8%af%d9%91%d9%81%d8%a7%d8%b9-%d8%a7%d9%84%d8%ae%d8%af%d9%85%d8%a9-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a%d8%a9-%d8%a5%d8%ad%d8%af%d9%89-%d8%a7%d9%84%d8%a2%d9%84/)** — Assabah News, 24 December 2026
 
-Remote military-status platform to be expedited for residents and diaspora; new national service law in draft.
+Tunisia's defence minister called on 23 December 2026 for faster work on a digital platform to settle military-service status remotely. It would use interoperability to simplify procedures for citizens at home and abroad. A new national service law is also in draft.
 
 </div>
 
@@ -1016,7 +1016,7 @@ Remote military-status platform to be expedited for residents and diaspora; new 
 
 **[الارتقاء بالخدمات في مجالات الضمان الاجتماعي والتغطية الصحية محور مجلس وزاري مضيّق](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1130669-%d8%a7%d9%84%d8%a7%d8%b1%d8%aa%d9%82%d8%a7%d8%a1-%d8%a8%d8%a7%d9%84%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d9%81%d9%8a-%d9%85%d8%ac%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b6%d9%85%d8%a7%d9%86-%d8%a7%d9%84/)** — Assabah News, 25 December 2026
 
-Council approves digitising medical reimbursement and retirement processes, plus unified drug coding.
+A Tunisian ministerial council on 25 December 2026 approved an action plan to simplify and digitise two procedures: medical expense reimbursement and retirement. It also approved a unified numbering of medicines.
 
 </div>
 
@@ -1126,7 +1126,7 @@ Tunisia's Court of Audit has approved a strategy for using AI that covers 46 pos
 
 **[Dalanda is finally live!](https://www.linkedin.com/posts/seneca-innovation-center_dalanda-is-finally-live-an-ai-that-activity-7532001588253753345-Q-5D)** — Seneca Innovation Center, 27 November 2026
 
-Seneca Innovation Center opens an open-source chatbot reading Derja in Arabic script, Arabizi and French mix.
+Tunisia's Seneca Innovation Center announced in November 2026 that Dalanda, an open-source AI chatbot for Derja, is live. It reads the dialect in Arabic script or Arabizi, with French words mixed in.
 
 </div>
 

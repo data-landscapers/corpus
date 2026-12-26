@@ -1,11 +1,11 @@
 ---
 title: Africa — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: XAF
 ledger_rows: 229
 not_held: 3
-record: 711266847c08
+record: 32d577312a30
 ---
 
 # News, Nov – Dec 2026
@@ -132,7 +132,7 @@ BTW Media reported on 21 December 2026 that AFRINIC's 2025 governance report nam
 
 **[AFRINIC announces appointments to the NRO NC / ASO AC and the Appeal Committee](https://www.afrinic.net/appointments-to-the-nro-nc-aso-ac-and-the-appeal-committee)** — AFRINIC, 24 December 2026
 
-Board names Darwin Costa to NRO NC for 2027 and keeps the five-member Appeal Committee in place.
+AFRINIC's board announced on 24 December 2026 that it had appointed Darwin Costa to the Number Resource Organisation's Number Council for 2027, with the Receiver's consent. It also reappointed the five-member Appeal Committee.
 
 </div>
 
@@ -140,7 +140,7 @@ Board names Darwin Costa to NRO NC for 2027 and keeps the five-member Appeal Com
 
 **[AFRINIC Communiqué: Chairman’s End-of-Year Message 2026](https://www.afrinic.net/chairmans-end-of-year-message-2026)** — AFRINIC, 24 December 2026
 
-Chairman says receiver stays while appeal of 14 December ruling is pending; audited accounts 2021–2025 filed.
+AFRINIC's chairman said on 24 December 2026 that members had approved the 2021 to 2025 audited accounts. A 14 December ruling of Mauritius's Supreme Court ordering the Receiver's discharge is under appeal. The Receiver therefore remains in place.
 
 </div>
 
@@ -148,7 +148,7 @@ Chairman says receiver stays while appeal of 14 December ruling is pending; audi
 
 **[AFRINIC Mike Silber CEO Appointment Has No Lawful Authority](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-board-announces-chief-executive-2027-tm421)** — BTW Media, 25 December 2026
 
-Cloud Innovation rejects the 24 December announcement of Mike Silber as AFRINIC chief executive from 1 January 2027.
+BTW Media argues that AFRINIC's board lacked lawful power to appoint Mike Silber as chief executive. The appointment runs from 1 January 2027. The article relies on Cloud Innovation's position. That company does not recognise the board elected in September 2025.
 
 </div>
 
@@ -594,7 +594,7 @@ BTW Media reports that AFRINIC's accounts for the third quarter of 2026 record U
 
 **[African Union Advances Continental Digital Platform to Unlock Africa’s Mineral Wealth and Industrial Future](https://au.int/en/pressreleases/20261223/au-advances-continental-digital-platform-unlock-africas-mineral-wealth)** — African Union, 23 December 2026
 
-Accra co-creation marathon, 18–21 December 2026, shapes AU platform for mineral mapping and harmonised data.
+The African Minerals Development Centre held a four-day design session in Accra from 18 to 21 December 2026 on an African-owned digital minerals platform. About 50 experts took part. The platform is meant to support mineral intelligence, digital mapping and harmonised data management.
 
 </div>
 
@@ -602,7 +602,7 @@ Accra co-creation marathon, 18–21 December 2026, shapes AU platform for minera
 
 **[Minerais : l’Union africaine veut mettre les données en commun, mais où en est le projet ?](https://afriquematin.info/politique/union-africaine-amdc-plateforme-donnees-minerais-artisanat/)** — Afrique Matin, 25 December 2026
 
-Accra-tested minerals platform rests on a centre whose 2016 statute had 4 of the 15 ratifications needed in May 2026.
+Experts tested an African Union minerals data platform in Accra from 18 to 21 December 2026. Afrique Matin notes that the statute of the centre behind it needs 15 ratifications. An AU table dated 22 May 2026 showed four.
 
 </div>
 
@@ -624,7 +624,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[AFRINIC Accounts: Approval Claim, But No Final AGMM Minutes](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-accounts-approved-no-agmm-minutes-tm436)** — BTW Media, 25 December 2026
 
-BTW: AFRINIC says 2021–2025 accounts were approved, but no final June 2026 meeting minutes are published.
+BTW Media reports that it found no final minutes or vote count for AFRINIC's members' meeting of 25 June 2026. AFRINIC's chairman said on 24 December that members had approved the 2022 to 2025 accounts there.
 
 </div>
 
@@ -736,7 +736,7 @@ The Datasphere Initiative had mapped 11 data protection sandboxes by July 2026, 
 
 **[Don’t copy West, build Africa’s child safety rules around shared phones, data — Uzuegbunam](https://www.vanguardngr.com/2026/12/dont-copy-west-build-africas-child-safety-rules-around-shared-phones-data-uzuegbunam/)** — Vanguard, 23 December 2026
 
-Addis keynote warns age checks miss shared phones; ACERWC approves General Comment on digital child rights.
+A keynote speaker told an Addis Ababa roundtable that age checks miss children who share phones. The roundtable met on 7 and 8 December 2026. The African child rights committee confirmed there that it will develop a General Comment on children's digital rights.
 
 </div>
 
@@ -750,7 +750,7 @@ Addis keynote warns age checks miss shared phones; ACERWC approves General Comme
 
 **[Africa’s AI Governance at the Close of 2026](https://www.aispi.org/publications/ai-governance-barometer-working-paper-1)** — Institute for Adaptive Intelligence and Strategic Policy Implementation (AISPI), 24 December 2026
 
-Scores all 55 AU states: 19 have adopted AI strategies, none an AI law; Ghana, Nigeria, Morocco lead.
+A working paper from the policy institute AISPI, dated 24 December 2026, counts 19 of 55 African Union states with an adopted AI strategy or policy. It found no AI law in force. Ghana, Nigeria and Morocco lead its governance scores.
 
 </div>
 
@@ -758,7 +758,7 @@ Scores all 55 AU states: 19 have adopted AI strategies, none an AI law; Ghana, N
 
 **[Licences, laws and long waits – the 2026 African tech policy wrap, and what it means for 2027](https://disruptafrica.com/2026/12/24/licences-laws-and-long-waits-the-2026-african-tech-policy-wrap-and-what-it-means-for-2027/)** — Disrupt Africa, 24 December 2026
 
-Year-end review: Kenya and Nigeria license virtual assets, no comprehensive AI law anywhere, startup acts stall.
+Disrupt Africa's review of 2026, published on 24 December, records new virtual asset rules in Kenya and Nigeria. It found no comprehensive AI law passed in any African country. Kenya's Startup Bill had still not become law.
 
 </div>
 
@@ -848,7 +848,7 @@ AFRINIC's policy co-chairs advised the Board to ratify compliance dashboard and 
 
 **[AFRINIC Consensus: 28 Objected, 2 Supported, Advice to Ratify](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-co-chairs-28-objected-2-supported-called-it-consensus)** — BTW Media, 24 December 2026
 
-Co-chairs advise ratifying compliance dashboard over 28 objectors to 2 supporters, counting part-answers.
+BTW Media, a party-aligned outlet in the AFRINIC dispute, reports that policy co-chairs advised ratifying two drafts on 21 December 2026. Their reports recorded 28 objectors to 2 supporters on a compliance dashboard, and 14 to 1 on IPv6 conditions. BTW argues that this was not consensus.
 
 </div>
 
@@ -1920,7 +1920,7 @@ AFRINIC's 2025 annual report puts member uptake of RPKI at 33.7% in the fourth q
 
 **[AFRINIC 102.224.0.0/12: Reserved IPv4 Block in Global Routing](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-reserved-ipv4-announced-record-reserved-tm401)** — BTW Media, 25 December 2026
 
-Parts of AFRINIC's reserved 102.224.0.0/12 block were announced in global routing, its 9 March 2026 notice said.
+BTW Media revisits AFRINIC's notice of 9 March 2026 that parts of the reserved block 102.224.0.0/12 had been announced in global routing. It says AFRINIC's file of 24 December still lists the block as reserved.
 
 </div>
 
@@ -2704,7 +2704,7 @@ STATAFRIC posted the 2024 edition of KeyStats on African Integration on 21 Decem
 
 **[The APRM and STATAFRIC Formalise Partnership to Strengthen Governance Statistics in Africa](https://aprm.au.int/en/news/press-releases/2026-12-24/aprm-and-statafric-formalise-partnership-strengthen-governance-sta)** — African Peer Review Mechanism, 24 December 2026
 
-MoU on governance statistics; African Governance Index rolling out in 21 countries, APRM joins ASCC.
+The African Peer Review Mechanism and the African Union's statistics institute, STATAFRIC, completed signing an agreement on governance statistics. The signing took place at the Abuja session of 14 to 16 December 2026. The Mechanism says its African Governance Index is being rolled out in 21 countries.
 
 </div>
 

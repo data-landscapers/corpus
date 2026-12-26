@@ -1,11 +1,11 @@
 ---
 title: Egypt — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: EGY
 ledger_rows: 169
 not_held: 27
-record: 0f3766ee1083
+record: d359f8adb033
 ---
 
 # News, Nov – Dec 2026
@@ -84,7 +84,7 @@ Egypt's ICT ministry has set aside USD 440,000 for a consultant to draft a natio
 
 **[وزير الاتصالات: زيادة الصادرات الرقمية إلى 12 مليار دولار بحلول 2030](https://www.youm7.com/story/2026/12/24/وزير-الاتصالات-زيادة-الصادرات-الرقمية-إلى-12-مليار-دولار-بحلول/7667452)** — Youm7, 24 December 2026
 
-National data-centre strategy in preparation, with up to 1GW of power sought for 5-7 large centres by 2030.
+Egypt's communications minister set out targets to raise digital exports from USD 7.4 billion to USD 12 billion by 2030. A national data-centre strategy in preparation aims for five to seven large centres. The ministry is also working to make up to 1 gigawatt of power available for them.
 
 </div>
 
@@ -178,7 +178,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[قانون تداول المعلومات.. أبرز تعهدات الاستراتيجية الوطنية الثانية لحقوق الإنسان](https://www.youm7.com/story/2026/12/25/قانون-تداول-المعلومات-أبرز-تعهدات-الاستراتيجية-الوطنية-الثانية-لحقوق-الإنسان/7666207)** — Youm7, 25 December 2026
 
-Rights strategy 2027-2031 pledges only to keep studying a freedom of information law.
+Egypt's second National Human Rights Strategy, for 2027 to 2031, pledges to continue studying a law on the circulation of information, Youm7 reported on 25 December 2026. The strategy also adds artificial intelligence and digital privacy to its agenda.
 
 </div>
 
@@ -230,7 +230,7 @@ Egypt's Financial Regulatory Authority reported over 1.727 million e-KYC verific
 
 **[الرقابة المالية تطلق الشورت سيلينج وتستعد لصانع السوق.. خطة لإنقاذ سيولة البورصة](https://www.youm7.com/story/2026/12/23/الرقابة-المالية-تطلق-الشورت-سيلينج-وتستعد-لصانع-السوق-خطة-لإنقاذ/7665649)** — Youm7, 23 December 2026
 
-Robo-advisor rules near; e-KYC and OTP controls widened across non-banking finance.
+Youm7 reported on 23 December 2026 that Egypt's Financial Regulatory Authority is close to regulating robo-advisor investment services. The authority is also widening electronic identity checks in non-banking finance.
 
 </div>
 
@@ -1310,7 +1310,7 @@ Egypt's higher education ministry launched a free high-performance computing clo
 
 **[تسريب 7.7 مليون سجل.. تفاصيل أخطر اختراق إلكتروني يضرب 6 جامعات حكومية](https://www.safha1.com/18679)** — الصفحة الأولى, 24 December 2026
 
-Unverified 7.76m-record leak attributed to six public universities prompts MP's briefing request.
+About 7.76 million records attributed to six Egyptian public universities circulated on social media, including national ID and passport numbers. The leak has not been independently verified. MP Marwa Borayes filed a briefing request to the communications and higher education ministers, according to a 24 December 2026 report.
 
 </div>
 
@@ -1522,7 +1522,7 @@ Egypt's Financial Regulatory Authority sandbox extended by three months the live
 
 **[4 موافقات جديدة دفعة واحدة.. الرقابة المالية توسع خريطة الفينتك فى مصر](https://www.youm7.com/story/2026/12/24/4-موافقات-جديدة-دفعة-واحدة-الرقابة-المالية-توسع-خريطة-الفينتك/7667191)** — Youm7, 24 December 2026
 
-FRA lets four non-bank finance firms use fintech and outsourced electronic identity verification.
+Egypt's Financial Regulatory Authority approved four companies to use financial technology in non-bank finance, Youm7 reported on 24 December 2026. The approvals cover custody, securities and bond brokerage and consumer finance. The firms will use outside providers for electronic or digital identity verification.
 
 </div>
 
@@ -2790,7 +2790,7 @@ Egypt's National Telecommunication Institute has trained 558 people in New Valle
 
 **[وزارة الاتصالات تدرب العاملين بالرعاية الصحية على الاستخدام الآمن للذكاء الاصطناعي](https://www.youm7.com/story/2026/12/23/وزارة-الاتصالات-تدرب-العاملين-بالرعاية-الصحية-على-الاستخدام-الآمن-للذكاء/7666153)** — Youm7, 23 December 2026
 
-108 Healthcare Authority staff trained on safe AI use, including health data protection.
+Egypt's communications ministry and Healthcare Authority trained 108 authority leaders and staff on safe and responsible AI use, Youm7 reported on 23 December 2026. The course covered protection of personal and health data.
 
 </div>
 

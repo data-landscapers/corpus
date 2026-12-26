@@ -1,11 +1,11 @@
 ---
 title: West Africa — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: XWA
 ledger_rows: 62
 not_held: 1
-record: 52cb52bb5b72
+record: 594ff0f28dca
 ---
 
 # News, Nov – Dec 2026
@@ -160,7 +160,7 @@ The German agency GIZ launched a four-year regional programme on reliable inform
 
 **[Tech4Peace : Le PNUD forme 80 jeunes à la lutte contre la désinformation en Afrique de l’Ouest](https://www.linfodrome.com/societe/129184-tech4peace-le-pnud-forme-80-jeunes-a-la-lutte-contre-la-desinformation-en-afrique-de-l-ouest)** — Linfodrome, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
 
-About 80 youths from 11 countries trained at Grand-Bassam, 1-4 December; Dutch-funded network to 2030.
+The UN Development Programme trained about 80 young people from eleven Sahel and Gulf of Guinea countries at Grand-Bassam, on 1 to 4 December 2026. The training covered fact-checking, answering hate speech and mediation. It forms part of the Dutch-funded DAHI-Sentinelle project, which runs to 2030.
 
 </div>
 
@@ -488,7 +488,7 @@ The West African Economic and Monetary Union Commission will begin drafting a re
 
 **[Le groupe de cybercriminels LockBit revendique une attaque contre la BOAD](https://techs.tg/2026/12/25/le-groupe-de-cybercriminels-lockbit-revendique-une-attaque-contre-la-boad/)** — Techs.tg, 25 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a>
 
-LockBit 5.0 listed BOAD on its leak site, claiming 257 GB; the intrusion is unconfirmed.
+The ransomware group LockBit listed the West African Development Bank on its leak site on 24 December 2026, claiming 257 GB of data. Techs.tg reports that the intrusion has not been independently confirmed.
 
 </div>
 

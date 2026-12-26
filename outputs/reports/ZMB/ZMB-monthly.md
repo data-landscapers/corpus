@@ -1,11 +1,11 @@
 ---
 title: Zambia — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: ZMB
 ledger_rows: 86
 not_held: 26
-record: dc6230faa9c8
+record: 287ea7615bd9
 ---
 
 # News, Nov – Dec 2026
@@ -514,7 +514,7 @@ Zambia's Cyber Security Agency warned in December 2026 of CastleRAT malware infe
 
 **[Labour ministry website hacked](https://diggers.news/local/2026/12/25/labour-ministry-website-hacked/)** — News Diggers, 25 December 2026
 
-Zambia's labour ministry says its website was hacked and tells the public to disregard its content.
+Zambia's Ministry of Labour and Social Security says its official website has been hacked, News Diggers reported on 25 December 2026. It has told the public to disregard content published there.
 
 </div>
 
@@ -852,7 +852,7 @@ Payment firm pawaPay reported instability in MTN Zambia's services on the mornin
 
 **[Performance degradation affecting Zambia Airtel services](https://status.pawapay.io/incidents/6yzccrnndn3v)** — pawaPay (status page), 23 December 2026
 
-Zambia Airtel degraded from 22:42 UTC on 23 December to 00:41 on 24 December 2026; no cause given.
+Payment company pawaPay reported degraded Airtel services in Zambia from 22:42 UTC on 23 December 2026. It marked the incident resolved at 00:41 the next day and gave no cause.
 
 </div>
 
@@ -868,7 +868,7 @@ The payment gateway pawaPay reported an outage of MTN Zambia mobile money servic
 
 **[Performance degradation affecting Zambia NFS services](https://status.pawapay.io/incidents/zqc7wyfmjhtg)** — pawaPay (status page), 23 December 2026
 
-Zambia NFS degraded from 22:21 UTC on 23 December to 09:21 on 24 December 2026; no cause given.
+pawaPay reported degraded performance in Zambia's NFS payment services from 22:21 UTC on 23 December 2026. The company marked it resolved at 09:21 on 24 December, without giving a cause.
 
 </div>
 
@@ -876,7 +876,7 @@ Zambia NFS degraded from 22:21 UTC on 23 December to 09:21 on 24 December 2026; 
 
 **[Performance degradation affecting MTN OpenAPI services](https://status.pawapay.io/incidents/jnlr6sx9fh9q)** — pawaPay (status page), 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
-Degraded MTN mobile money on pawaPay in Cameroon, Ghana and Zambia on 24 December 2026; resolved.
+pawaPay reported degraded MTN mobile money services in Cameroon, Ghana and Zambia on 24 December 2026, from 09:06 UTC. It marked the incident resolved at 16:23 the same day.
 
 </div>
 

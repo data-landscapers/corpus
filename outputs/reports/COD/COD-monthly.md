@@ -1,11 +1,11 @@
 ---
 title: DR Congo — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: COD
 ledger_rows: 79
 not_held: 4
-record: de16c7342f9e
+record: 9c1d8ad2a80b
 ---
 
 # News, Nov – Dec 2026
@@ -220,7 +220,7 @@ The Agence Congolaise de Presse reported on 17 December 2026 that a member of th
 
 **[RDC-ARPTIC : face aux divergences entre la Présidence et la Primature, les mouvements citoyens sollicitent l'arbitrage de Félix Tshisekedi](https://actualite.cd/2026/12/25/rdc-arptic-face-aux-divergences-entre-la-presidence-et-la-primature-les-mouvements)** — ACTUALITE.CD, 25 December 2026
 
-Citizen collective wants presidential arbitration and revision of the 2020 telecoms law after R.Const.2769.
+A coalition of citizen movements asked President Tshisekedi on 25 December 2026 to settle differences between Presidency and Prime Minister over the telecoms regulator, ARPTIC. It also wants the 2020 telecoms law revised in the National Assembly.
 
 </div>
 
@@ -428,7 +428,7 @@ Fizi territory in South Kivu has been without phone and internet for more than f
 
 **[RDC : Aimé Boji demande à la Première Ministre d'instruire ses ministres concernés de rétablir les réseaux à Baraka et Fizi](https://rtr-beni.net/rdc-aime-boji-demande-a-la-premiere-ministre-dinstruire-ses-ministres-concernes-de-retablir-les-reseaux-a-baraka-et-fizi/)** — RTR 93.5 MHz, 25 December 2026
 
-Speaker asks Prime Minister to have ministers end six-month network cut and report back.
+The President of DR Congo's National Assembly asked the Prime Minister on 24 December 2026 to have mobile and internet networks restored in Fizi, Baraka and Itombwe. The networks have been cut since 3 July 2026.
 
 </div>
 
@@ -442,7 +442,7 @@ Speaker asks Prime Minister to have ministers end six-month network cut and repo
 
 **[Nord-Kivu : Une semaine sans réseau Vodacom, une population coupée du monde](https://www.lifeinfos.net/nord-kivu-une-semaine-sans-reseau-vodacom-une-population-coupee-du-monde-dans-un-pays-aussi-riche/)** — Life Infos Media, 15 December 2026
 
-Civil society says Mubi trading centre has had no Vodacom for a week; mobile money blocked, no cause given.
+Mubi, in Walikale territory, North Kivu, had been without Vodacom service for a week. A civil society coordinator said so on 14 December 2026. Other sites were also hit and mobile money transfers were blocked. No official explanation had been given.
 
 </div>
 
@@ -822,7 +822,7 @@ Africell's chief executive told Semafor on 30 November 2026 that the company pla
 
 **[M-Pesa : l’argent débité, les services absents, les abonnés de Vodacom réclament des comptes](https://lepoint.cd/m-pesa-largent-debite-les-services-absents-les-abonnes-de-vodacom-reclament-des-comptes/)** — LePoint.cd, 23 December 2026
 
-Subscribers report debits without bundles or transfers; rights group seeks inquiry and refunds.
+Vodacom DRC subscribers report M-Pesa debits for bundles, transfers and card payments that did not go through, LePoint.cd reported on 23 December 2026. The Forum des droits humains asked the telecoms minister on 18 December to investigate. Vodacom had not responded officially.
 
 </div>
 
@@ -1212,7 +1212,7 @@ Kinshasa's provincial government is introducing electronic payment of city taxes
 
 **[SautiLM-Forge](https://github.com/sautilm/SautiLM-Forge)** — SautiLM Research, 1 November 2026
 
-Bunia team's pipeline for offline mobile models under 150 MB in Bbadha and Congolese Swahili; Apache-2.0 code.
+SautiLM Research, based in Bunia, has published the code it uses to build small offline language models for mobile phones, dated November 2026. The work starts with Bbadha and Congolese Swahili, and the code carries an Apache-2.0 licence.
 
 </div>
 

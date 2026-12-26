@@ -1,11 +1,11 @@
 ---
 title: Eswatini — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: SWZ
 ledger_rows: 41
 not_held: 2
-record: 1b0c6f7a1b64
+record: e1a22828783b
 ---
 
 # News, Nov – Dec 2026
@@ -166,7 +166,7 @@ UNICEF said children from seven Southern African countries presented recommendat
 
 **[ISO - ESWASA - Eswatini Standards Authority](https://www.iso.org/member/304927.html)** — International Organization for Standardization, 9 November 2026
 
-The ISO membership page, on file under 9 November 2026, lists the Eswatini Standards Authority as a member body of ISO, participating in two technical committees and observing 15. It describes a body that opened on 2 April 2007, has sixteen staff and is governed by a ten-member Council. Its technical department holds an information centre, a standards development unit and a testing unit.
+The ISO membership page, on file under 9 November 2026, lists the Eswatini Standards Authority as a member body. It participates in two technical committees and observes 15. The body opened on 2 April 2007. It has sixteen staff and a ten-member Council. Its technical department holds an information centre and two units, for standards development and testing.
 
 </div>
 

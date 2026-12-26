@@ -1,11 +1,11 @@
 ---
 title: South Africa — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: ZAF
 ledger_rows: 198
 not_held: 14
-record: 86bcbc653f44
+record: b04c3cafd39d
 ---
 
 # News, Nov – Dec 2026
@@ -614,7 +614,7 @@ Ten African states are founding members of the World Artificial Intelligence Coo
 
 **[Major reprieve for cross-border travellers](https://lestimes.com/?p=92290)** — Lesotho Times, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a>
 
-Directive 35 of 2026 swaps stamps for scanning for frequent Lesotho crossers; eMCS still logs every movement.
+South Africa has widened its passport-stamp waiver for frequent crossers of the Lesotho border to include workers, students, drivers, patients and traders. Immigration Directive No. 35, signed on 7 December 2026, requires an online application. Passports are scanned, and the movement control system still logs every crossing.
 
 </div>
 
@@ -1782,7 +1782,7 @@ Truecaller reported on 14 December 2026 that South Africans received an average 
 
 **[Rain hacked and customer data exposed](https://mybroadband.co.za/news/security/684192-rain-hacked-and-customer-data-exposed.html)** — MyBroadband, 23 December 2026
 
-Rain says an intruder reached its delivery system on 21 December 2026, possibly exposing addresses and ID numbers.
+South African mobile operator Rain told customers that an intruder accessed its delivery-management system on 21 December 2026. Email addresses, physical addresses and ID numbers may have been exposed, but no banking details. Rain took the system offline and reported the incident to the Information Regulator.
 
 </div>
 
@@ -1796,7 +1796,7 @@ Rain says an intruder reached its delivery system on 21 December 2026, possibly 
 
 **[Pepkor security breach exposes data of 1.57 million customers](https://www.citizen.co.za/news/pepkor-security-breach-exposes-data-of-1-57-million-customers/)** — The Citizen, 24 December 2026
 
-Pepkor +MORE loyalty breach of 17 December 2026 may have exposed data of 1.57 million customers.
+An attacker breached Pepkor's +MORE loyalty platform in South Africa on 17 December 2026. The retailer says limited data on 1.57 million customers may be compromised, and 105,187 may have had further details accessed. It says it is engaging with the Information Regulator.
 
 </div>
 

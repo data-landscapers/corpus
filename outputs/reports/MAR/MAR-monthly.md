@@ -1,11 +1,11 @@
 ---
 title: Morocco — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: MAR
 ledger_rows: 143
 not_held: 11
-record: d3f33981fb59
+record: 8f006354e03c
 ---
 
 # News, Nov – Dec 2026
@@ -398,7 +398,7 @@ Morocco's national police reported 17,835 cybercrime and online blackmail cases 
 
 **[ولاية أمن أكادير تطلق العمل الميداني بدوريتي الشرطة الذكيتين “أمان” و”مدار”](https://assabah.ma/973443.html)** — Assabah, 25 December 2026
 
-Agadir patrol cars bring facial recognition, plate reading and live database checks to the street.
+Police in Agadir are putting two AI-equipped patrol vehicles, Amane and Madar, into service, Assabah reported on 25 December 2026. Amane reads number plates and recognises faces. Both have direct access to central databases.
 
 </div>
 
@@ -490,7 +490,7 @@ A Moroccan MP has asked the Interior Minister in writing for a legal framework f
 
 **[بين القضاء والشارع .. مواجهة جديدة تجمع الطاكسيات والنقل عبر التطبيقات](https://www.hespress.com/%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d8%a1-%d9%88%d8%a7%d9%84%d8%b4%d8%a7%d8%b1%d8%b9-%d9%85%d9%88%d8%a7%d8%ac%d9%87%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d8%aa%d8%ac%d9%85%d8%b9-1860853.html)** — Hespress, 24 December 2026
 
-Taxi-side body takes ride apps to the chief prosecutor; rival union calls for a legal framework.
+A Moroccan transport organisation said it had complained to the chief public prosecutor on 23 December 2026. It objects to unlicensed transport through ride-hailing apps. A rival union's leader argued that the real problem is the lack of a legal framework.
 
 </div>
 
@@ -808,7 +808,7 @@ Morocco's strategic committee for the Igoudar Numérique programme met on 15 Dec
 
 **[Directive n° 1/W/2026 fixant les règles minimales en matière de résilience opérationnelle numérique](https://www.bkam.ma/content/download/854882/9212653/Directive%20n%C2%B01%20W%202026%20-%20R%C3%A8gles%20minimales%20en%20mati%C3%A8re%20de%20r%C3%A9silience%20op%C3%A9rationnelle%20num%C3%A9rique%20des%20ECOA.pdf)** — Bank Al-Maghrib, 5 November 2026
 
-Minimum digital resilience rules for Moroccan credit institutions: incidents, testing, providers.
+Bank Al-Maghrib issued Directive 1/W/2026 on 5 November 2026, setting minimum digital resilience rules for credit institutions. A major ICT incident must be first notified within four hours of classification, and within 24 hours of detection. The rules take effect 18 months after signature.
 
 </div>
 
@@ -996,7 +996,7 @@ Morocco's civil pension fund CMR signed agreements with three mutual insurers un
 
 **[الضرائب تدقق في معاملات بيع السيارات وتطالب ملزمين بتسوية الوضعيات](https://www.hespress.com/%d8%a7%d9%84%d8%b6%d8%b1%d8%a7%d8%a6%d8%a8-%d8%aa%d8%af%d9%82%d9%82-%d9%81%d9%8a-%d9%85%d8%b9%d8%a7%d9%85%d9%84%d8%a7%d8%aa-%d8%a8%d9%8a%d8%b9-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d9%88-1859467.html)** — Hespress, 23 December 2026
 
-Vehicle registration cross-checks flag 137 taxpayers over 620 car transfers worth MAD 87.4 million.
+Morocco's tax administration cross-checked vehicle registration and transfer data to find undeclared car trading, Hespress reported on 23 December 2026. It sent notices to 137 taxpayers over more than 620 transfers since 2023, worth about MAD 87.4 million.
 
 </div>
 
@@ -1624,7 +1624,7 @@ Morocco's Interior Minister, in a written parliamentary reply reported on 16 Dec
 
 **[صفقة لتعزيز رقمنة مستشفى ابن سينا](https://www.hespress.com/%d8%b5%d9%81%d9%82%d8%a9-%d9%84%d8%aa%d8%b9%d8%b2%d9%8a%d8%b2-%d8%b1%d9%82%d9%85%d9%86%d8%a9-%d9%85%d8%b3%d8%aa%d8%b4%d9%81%d9%89-%d8%a7%d8%a8%d9%86-%d8%b3%d9%8a%d9%86%d8%a7-1858017.html)** — Hespress, 18 December 2026
 
-INFRALUM wins MAD 1,210,500 lot to link health group sites by fibre to the new Ibn Sina hospital.
+The Rabat-Salé-Kénitra territorial health group awarded INFRALUM a lot worth MAD 1,210,500, Hespress reported on 18 December 2026. The work will link the group's facilities by optical fibre to the new Ibn Sina hospital.
 
 </div>
 
@@ -1632,7 +1632,7 @@ INFRALUM wins MAD 1,210,500 lot to link health group sites by fibre to the new I
 
 **[صفقات بأكثر من 113 مليون درهم لتجهيز وتسيير مستشفى ابن سينا بالرباط](https://www.hespress.com/%d8%b5%d9%81%d9%82%d8%a7%d8%aa-%d8%a8%d8%a3%d9%83%d8%ab%d8%b1-%d9%85%d9%86-113-%d9%85%d9%84%d9%8a%d9%88%d9%86-%d8%af%d8%b1%d9%87%d9%85-%d9%84%d8%aa%d8%ac%d9%87%d9%8a%d8%b2-%d9%88%d8%aa%d8%b3%d9%8a-1860835.html)** — Hespress, 24 December 2026
 
-MAD 43.5 million of computer equipment among tenders for Rabat's new Ibn Sina university hospital.
+The Rabat-Salé-Kénitra territorial health group has put out tenders estimated at MAD 113.3 million for the new Ibn Sina university hospital, Hespress reported on 24 December 2026. They include MAD 43.5 million of computer equipment.
 
 </div>
 
@@ -1726,7 +1726,7 @@ Some Casablanca lawyers have objected to a company running electronic voting in 
 
 **[قبل انتهاء الآجال الضريبية .. تدابير احترازية لمواجهة الهجمات السيبرانية](https://www.hespress.com/%d9%82%d8%a8%d9%84-%d8%a7%d9%86%d8%aa%d9%87%d8%a7%d8%a1-%d8%a7%d9%84%d8%a2%d8%ac%d8%a7%d9%84-%d8%a7%d9%84%d8%b6%d8%b1%d9%8a%d8%a8%d9%8a%d8%a9-%d8%aa%d8%af%d8%a7%d8%a8%d9%8a%d8%b1-%d8%a3%d9%85%d9%86-1860735.html)** — Hespress, 23 December 2026
 
-Treasury supplier portal paused overnight as tax platforms tighten security before year-end deadlines.
+Morocco's tax and treasury services took precautions against cyber threats, including night-time suspensions of some online services, Hespress reported on 23 December 2026. The Treasury's GID Fournisseurs supplier service stopped temporarily and then resumed. Several tax obligations fall due on 31 December.
 
 </div>
 
@@ -1734,7 +1734,7 @@ Treasury supplier portal paused overnight as tax platforms tighten security befo
 
 **[هجمات سيبرانية تدفع لتعزيز التدابير الإحترازية للخدمات الرقمية بالخزينة العامة للمملكة ومديرية الضرائب](https://rue20.com/1054732.html)** — Rue20, 23 December 2026
 
-Ministry source links night-time suspension of Treasury and tax services to detected cyberattacks.
+Morocco suspended some Treasury and tax platforms for a few hours at night after detecting cyberattacks, Rue20 reported on 23 December 2026. It cited a source at the economy and finance ministry. The services returned to normal ahead of tax deadlines on 31 December.
 
 </div>
 
@@ -2236,7 +2236,7 @@ Summarised under [AI](#ai).
 
 **[Morocco’s Technopark Board tasks management to develop new strategy to boost startup growth](https://techreviewafrica.com/news/9012/moroccos-technopark-board-tasks-management-to-develop-new-strategy-to-boost-startup)** — Tech Review Africa, 25 December 2026
 
-Technopark board orders new strategy focused on startups' access to customers and investors.
+The board of Technopark Morocco has asked its chief executive to draft a new strategy. The report is dated 25 December 2026. The strategy is to improve startups' access to markets and finance. It returns to the board for approval.
 
 </div>
 

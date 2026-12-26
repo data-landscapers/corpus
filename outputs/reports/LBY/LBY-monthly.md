@@ -1,11 +1,11 @@
 ---
 title: Libya — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: LBY
 ledger_rows: 64
 not_held: 3
-record: b2c3bdb87686
+record: 70d3374fd77b
 ---
 
 # News, Nov – Dec 2026
@@ -412,7 +412,7 @@ The head of Libya's Administrative Control Authority asked the House of Represen
 
 **[تقرير الإحصاءات الحيوية 2026 م النصف سنوي](https://seha.ly/media/statistics_reports/vital-statistics-report_2026lhaZ3H1.pdf)** — Health Information and Documentation Centre, Ministry of Health (Libya), 16 December 2026
 
-Libya vital statistics for the first half of 2026: births, deaths, population by municipality.
+Libya's health ministry, working with the Civil Registry Authority, published its vital statistics report for the first half of 2026. The report, posted on 16 December 2026, covers births, deaths and population by municipality.
 
 </div>
 
@@ -1110,7 +1110,7 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 **[«التوثيق الصحي»: عدد سكان ليبيا يتجاوز 9.3 مليون نسمة](https://alwasat.ly/news/489681)** — Alwasat (Bawabat Al-Wasat), 25 December 2026
 
-9,328,631 people in H1 2026 against 9,249,609 in 2025, compiled with the Civil Registry Authority.
+A Libyan health ministry report published in December 2026 puts the population at 9,328,631 in the first half of 2026. The figure for 2025 was 9,249,609. The report was prepared with the Civil Registry Authority.
 
 </div>
 

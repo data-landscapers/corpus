@@ -1,11 +1,11 @@
 ---
 title: Comoros — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: COM
 ledger_rows: 25
 not_held: 21
-record: d1fd1b5ac4c7
+record: 19b431ad22ee
 ---
 
 # News, Nov – Dec 2026
@@ -66,7 +66,7 @@ Comoros' national digital development agency, Anaden, and UNDP launched a Digita
 
 **[Comoros’ ANRTIC and Senegal’s ARTP sign MoU to deepen digital and telecommunications cooperation](https://techreviewafrica.com/news/9015/comoros-anrtic-and-senegals-artp-sign-mou-to-deepen-digital-and-telecommunications)** — Tech Review Africa, 25 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
 
-Regulators agree in Dakar, 24 Dec 2026, to exchange telecom and digital expertise.
+The Comoros regulator ANRTIC and Senegal's ARTP signed a memorandum of understanding in Dakar on 24 December 2026. It covers exchanges of expertise in electronic communications and digital technology.
 
 </div>
 
@@ -380,7 +380,7 @@ Summarised under [Data Storage](#data-storage).
 
 **[Nous avons le plaisir de vous annoncer la publication de nos premiers modèles pour le comorien.](https://fr.linkedin.com/posts/rif-ai_ia-nlp-comores-activity-7538213139532648448-ODZY)** — Rifai, 14 December 2026
 
-Rifai opens translation, speech recognition and speech synthesis for Comorian for testing, with an API.
+On 14 December 2026, Rifai opened its first Comorian language models for testing, with an API. They cover translation between French and Comorian, speech recognition and speech synthesis.
 
 </div>
 
@@ -424,7 +424,7 @@ Comorian entrepreneur Tourki Mohamed Ali is building digital services through Ma
 
 **[Téléassistance I Hachiri, un centre d’assistance à distance au service des personnes vulnérables](https://alwatwan.net/societe/t%C3%A9l%C3%A9assistance-i-hachiri%2C-un-centre-d%E2%80%99assistance-%C3%A0-distance-au-service-des-personnes-vuln%C3%A9rables.html)** — Al-Watwan, 24 December 2026
 
-Comorian start-up plans camera units, alert bracelets and location tracking for elderly and ill people.
+Hachiri, a remote-assistance centre in Comoros, plans to support elderly, ill and less mobile people and children, Al-Watwan reported on 24 December 2026. Its plans include home camera units, alert bracelets and location tracking.
 
 </div>
 

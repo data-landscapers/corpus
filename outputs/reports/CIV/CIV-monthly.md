@@ -1,11 +1,11 @@
 ---
 title: Cote d'Ivoire — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: CIV
 ledger_rows: 111
 not_held: 9
-record: 6d73e52acba2
+record: 38e177b277b2
 ---
 
 # News, Nov – Dec 2026
@@ -370,7 +370,7 @@ Ten Ivorian civil society organisations launched a two-month digital rights and 
 
 **[Tech4Peace : Le PNUD forme 80 jeunes à la lutte contre la désinformation en Afrique de l’Ouest](https://www.linfodrome.com/societe/129184-tech4peace-le-pnud-forme-80-jeunes-a-la-lutte-contre-la-desinformation-en-afrique-de-l-ouest)** — Linfodrome, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-About 80 youths from 11 countries trained at Grand-Bassam, 1-4 December; Dutch-funded network to 2030.
+The UN Development Programme trained about 80 young people from eleven Sahel and Gulf of Guinea countries at Grand-Bassam, on 1 to 4 December 2026. The training covered fact-checking, answering hate speech and mediation. It forms part of the Dutch-funded DAHI-Sentinelle project, which runs to 2030.
 
 </div>
 
@@ -578,7 +578,7 @@ MTN Côte d'Ivoire launched 5G officially on 11 December 2026, the first operato
 
 **[Côte d’Ivoire : l’accès au calcul, nouveau chantier de la stratégie nationale sur l’IA](https://www.wearetech.africa/fr/fils/actualites/tech/cote-d-ivoire-l-acces-au-calcul-nouveau-chantier-de-la-strategie-nationale-sur-l-ia)** — We are Tech, 17 November 2026
 
-AISCA pact as route to compute the 2030 AI strategy wants: supercomputer access, a national mini-supercomputer.
+Côte d'Ivoire's digital transition ministry announced an agreement on 16 November 2026 with the AI Skills and Compute Africa foundation. It provides for access to computing capacity for researchers and innovators, with terms and beneficiaries still to be discussed.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Lesotho — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: LSO
 ledger_rows: 26
 not_held: 4
-record: eba76b362930
+record: 024d0633a067
 ---
 
 # News, Nov – Dec 2026
@@ -184,7 +184,7 @@ UNICEF said children from seven Southern African countries presented recommendat
 
 **[Major reprieve for cross-border travellers](https://lestimes.com/?p=92290)** — Lesotho Times, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
-Directive 35 of 2026 swaps stamps for scanning for frequent Lesotho crossers; eMCS still logs every movement.
+South Africa has widened its passport-stamp waiver for frequent crossers of the Lesotho border to include workers, students, drivers, patients and traders. Immigration Directive No. 35, signed on 7 December 2026, requires an online application. Passports are scanned, and the movement control system still logs every crossing.
 
 </div>
 
@@ -366,7 +366,7 @@ The payment gateway pawaPay reported an outage of M-Pesa services in Lesotho on 
 
 **[Performance degradation affecting Lesotho M-Pesa services](https://status.pawapay.io/incidents/hy11g1h6hd5m)** — pawaPay (status page), 25 December 2026
 
-Lesotho M-Pesa outage on pawaPay on 25 December 2026, 04:49 to 06:45 UTC; resolved.
+The payment company pawaPay reported an outage of Lesotho M-Pesa services at 04:49 UTC on 25 December 2026. It marked the incident resolved at 06:45 UTC.
 
 </div>
 

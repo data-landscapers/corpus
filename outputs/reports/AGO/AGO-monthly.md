@@ -1,11 +1,11 @@
 ---
 title: Angola — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: AGO
 ledger_rows: 55
 not_held: 6
-record: 9a60100b099c
+record: 393044d61ce7
 ---
 
 # News, Nov – Dec 2026
@@ -244,7 +244,7 @@ Angola plans to raise the number of active Conecta Angola satellite sites from 4
 
 **[Africell exceeds 10 mln subscribers in Angola after network expansion in 2026](https://www.telecompaper.com/news/africell-exceeds-10-mln-subscribers-in-angola-after-network-expansion-in-2026--1592689)** — Telecompaper, 23 December 2026
 
-More than 10 million subscribers and about 35% of Angola's mobile market, reported December 2026.
+Africell Angola has passed 10 million subscribers, about 35% of the mobile market, Telecompaper reported on 23 December 2026. It had passed 7 million in July. During 2026 it extended its network to Zaire, Cabinda and Bié.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Sudan — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: SDN
 ledger_rows: 68
 not_held: 5
-record: f41db4c15e85
+record: d6ef5a46ffc5
 ---
 
 # News, Nov – Dec 2026
@@ -184,7 +184,7 @@ A Sudanese analyst asked who controls payment data under the national instant pa
 
 **[بنك السودان المركزي يمدد فترة تحديث بيانات عملاء المصارف حتى 31 يناير 2027](https://www.suna.sd/posts/bnk-alsodan-almrkzy-ymdd-ftr-thdyth-byanat-aamlaaa-almsarf-ht-31-ynayr-2027)** — Sudan News Agency (SUNA), 25 December 2026
 
-Deadline moves from end-2026 to 31 January 2027; banks still to verify completeness.
+The Central Bank of Sudan has extended the deadline for updating bank customer data to 31 January 2027, the state news agency reported on 25 December 2026. It cited the conditions citizens face.
 
 </div>
 
@@ -1154,7 +1154,7 @@ Sudan's Data and Artificial Intelligence Authority is building a shared AI labor
 
 **[Dialectal AI Now Open to Public for Sudanese Arabic Conversations](https://www.linkedin.com/posts/amdmakki_dialectal-conversational-ai-starting-with-activity-7538663581693939712-Aw0J)** — Ahmed Makki (LinkedIn), 15 December 2026
 
-Dialectal opens first public MVP of real-time voice AI in Sudanese Arabic.
+Ahmed Makki opened the first public trial version of Dialectal AI on 15 December 2026. Users can hold real-time spoken conversations with it in Sudanese Arabic.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Mozambique — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: MOZ
 ledger_rows: 91
 not_held: 13
-record: 2d7d699e7900
+record: e3c8d44c121e
 ---
 
 # News, Nov – Dec 2026
@@ -1354,7 +1354,7 @@ Summarised under [Rural digital data capture](#rural-digital-data-capture).
 
 **[Investigador moçambicano Felermino Ali cria CATfrica para levar línguas nacionais à inteligência artificial](https://vozdoindico.com/noticia/investigador-mocambicano-felermino-ali-cria-catfrica-para-levar-linguas-nacionais-a-inteligencia-art)** — Voz do Índico, 1 December 2026
 
-UniLúrio researcher launches CATfrica to bring Mozambican languages into AI, starting with Emakhuwa.
+Felermino Ali, a lecturer at Universidade Lúrio, has launched the CATfrica platform to bring Mozambican languages into AI, Voz do Índico reported in December 2026. The pilot work is on Emakhuwa.
 
 </div>
 

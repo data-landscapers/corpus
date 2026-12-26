@@ -1,11 +1,11 @@
 ---
 title: Nigeria — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-26
+period: 2026-11-01 to 2026-12-26
 place: NGA
 ledger_rows: 252
 not_held: 7
-record: 2f8c608e1659
+record: a0048dca2372
 ---
 
 # News, Nov – Dec 2026
@@ -738,7 +738,7 @@ Cameroon Customs announced on 17 December 2026 a joint operation with Nigeria, G
 
 **[TIGHTEN THE NET ON CYBERCRIME](https://www.thisdaylive.com/2026/12/24/tighten-the-net-on-cybercrime/)** — ThisDay, 24 December 2026
 
-ThisDay editorial: ratify UN cybercrime convention, but stop using the Cybercrimes Act against journalists.
+A ThisDay editorial of 24 December 2026 urges Nigeria to complete ratification of the UN cybercrime convention, which it signed in October 2025. It also says the Cybercrimes Act is being used against journalists, activists and critics.
 
 </div>
 
@@ -884,7 +884,7 @@ NITDA is consulting on licensing guidelines for Compliance Assurance Firms to as
 
 **[NITDA Reviews IT Clearance Guidelines to Enhance Digital Economy](https://www.thisdaylive.com/2026/12/24/nitda-reviews-it-clearance-guidelines-to-enhance-digital-economy/)** — ThisDay, 24 December 2026
 
-NITDA reviews IT project clearance guidelines and plans a role for compliance assurance firms.
+Nigeria's information technology agency, NITDA, is reviewing its guidelines for clearing public IT projects, ThisDay reported on 24 December 2026. The proposals give compliance assurance firms a role in project design and quality checks for federal institutions.
 
 </div>
 
@@ -2452,7 +2452,7 @@ Ledig Technologies has closed a pre-seed funding round, with neither the amount 
 
 **[Court caps complaint-only Account Blocks at 72 Hours: what it Means for Nigerians who sell crypto](https://www.thisdaylive.com/2026/12/25/court-caps-complaint-only-account-blocks-at-72-hours-what-it-means-for-nigerians-who-sell-acrypto/)** — ThisDay, 25 December 2026
 
-Abuja ruling of 15 December; crypto sellers' steps when a complaint freezes a bank account.
+A Federal High Court in Abuja ruled on 15 December 2026 on bank restrictions after fraud complaints. Without a court order, they may not exceed 72 hours. ThisDay reports that the central bank must reissue its 2015 circular. It also sets out steps for crypto sellers.
 
 </div>
 
@@ -3302,7 +3302,7 @@ A Nigerian index of digital governance in the 36 states, launched on 21 December
 
 **[Osun: Adeleke orders electronic registration of commercial vehicles](https://www.vanguardngr.com/2026/12/osun-adeleke-orders-electronic-registration-of-commercial-vehicles/)** — Vanguard, 24 December 2026
 
-Park managers to enrol operators and vehicles; e-payment of daily levies to follow.
+Osun State's governor has ordered electronic registration of all commercial transport operators and vehicles, in a statement issued on 24 December 2026. Electronic payment of daily operating levies will be enforced once enrolment is complete.
 
 </div>
 
@@ -4064,7 +4064,7 @@ Sierra Leone's President Julius Maada Bio visited Baze University in Abuja on 12
 
 **[FG launches academic database to reduce reliance on foreign journal indexes](https://www.vanguardngr.com/2026/12/fg-launches-academic-database-to-reduce-reliance-on-foreign-journal-indexes/)** — Vanguard, 24 December 2026
 
-National journal index launched; publications in admitted journals to count for promotion and grants.
+Nigeria's Federal Ministry of Education announced the National Academic Publications and Indexing Database on 24 December 2026. Publications in admitted journals will count towards promotion and research grants, subject to set standards. The host repository had indexed 516,306 student works by 23 December.
 
 </div>
 
@@ -4256,7 +4256,7 @@ Nigeria's IT agency and National Library agreed in December 2026 to work togethe
 
 **[Nigeria publishes the cocoa price, puts it on the farmer’s receipt](https://www.vanguardngr.com/2026/12/nigeria-publishes-the-cocoa-price-puts-it-on-the-farmers-receipt/)** — Vanguard, 25 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
 
-Op-ed: farm-gate receipt with CRIN prices; about half of 350,000 Nigerian cocoa plots mapped by October.
+A Vanguard column of 25 December 2026 proposes printing the local price range and a farm number on cocoa receipts. It cites the national cocoa committee's count of small plots. About half of some 350,000 were mapped by October.
 
 </div>
 
