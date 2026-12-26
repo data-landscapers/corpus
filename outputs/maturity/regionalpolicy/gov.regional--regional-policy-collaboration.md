@@ -283,9 +283,10 @@ Angola signed a communications agreement with Mozambique and hosted southern Afr
 
 ### Comoros: 3 Established
 
-The regulator reported cooperation agreements with four African regulators in 2025; nothing agreed is known to be in effect.
+The regulator signed a cooperation memorandum with Senegal's in December 2026; nothing agreed is known to be in effect.
 
 - ANRTIC says it has signed cooperation agreements with the regulators of Madagascar, Senegal, Morocco and Mauritius for technical collaboration and skills exchange; signing dates not given ([source, 2025-07](https://www.itu.int/itu-d/meetings/gsr-25/wp-content/uploads/sites/33/2025/07/GSR-25_Contribution_Best-practice-Guidelines_ANRTIC-Comoros2_E.pdf)).
+- Tech Review Africa reports that Comoros's regulator ANRTIC and Senegal's ARTP signed a memorandum of understanding in Dakar on 24 December 2026 to exchange expertise in electronic communications and digital technology ([source, 2026-12-24](https://techreviewafrica.com/news/9015/comoros-anrtic-and-senegals-artp-sign-mou-to-deepen-digital-and-telecommunications)).
 
 ### DR Congo: 3 Established
 

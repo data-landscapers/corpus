@@ -8,10 +8,10 @@
       "effect": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "COM-007",
-      "gaps": "No source found says a thing the country agreed has been put into effect; the regulator agreements are reported in July 2025 without signing dates.",
-      "note": "The regulator ANRTIC reported in July 2025 cooperation agreements signed with the regulators of Madagascar, Senegal, Morocco and Mauritius, so an agreement is on record. Nothing agreed is reported in effect, so not 4.",
-      "as_at": "2026-11-28"
+      "stage_sources": "COM-007;COM-010",
+      "gaps": "No source found says a thing the country agreed has been put into effect.",
+      "note": "The regulator ANRTIC reported cooperation agreements with four regulators in July 2025 and signed a memorandum with Senegal's regulator on 24 December 2026. Nothing agreed is reported in effect.",
+      "as_at": "2026-12-26"
     }
   ]
 }
