@@ -1,0 +1,15 @@
+{
+ "slug": "2026-01-01-tun-grid-ready-ai-capacity-one-subsea-hop-from-marseille",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Octantis AI/HPC campus",
+   "country_label": "TUN",
+   "class": "other",
+   "platform": "",
+   "owner": "Octantis",
+   "tiers": ""
+  }
+ ],
+ "note": "The campus is still being developed, so its secured 40 MW and waterless cooling are not facts of a centre in service."
+}

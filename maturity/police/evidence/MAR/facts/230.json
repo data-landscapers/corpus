@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-25-mar-agadir-smart-police-patrols",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Amane and Madar smart patrols",
+   "country_label": "Morocco",
+   "class": "surveillance",
+   "platform": "AI-equipped police vehicles with database access",
+   "owner": "Direction Generale de la Surete Nationale",
+   "tiers": ""
+  }
+ ],
+ "note": "Patrol surveillance and database checks; no station recording of reports or cases."
+}

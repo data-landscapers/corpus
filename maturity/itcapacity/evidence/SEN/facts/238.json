@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-25-senegal-bootcamp-dematerialisation-services-publics",
+ "facts": [],
+ "systems": [
+  {
+   "system": "e-Sénégal",
+   "country_label": "Sénégal",
+   "class": "other",
+   "platform": "single service platform (planned)",
+   "owner": "",
+   "tiers": ""
+  }
+ ],
+ "note": "Workshop and planned bootcamp with SENUM; no system built or run by government staff stated."
+}

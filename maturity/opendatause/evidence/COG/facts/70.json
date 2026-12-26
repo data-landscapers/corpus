@@ -1,0 +1,15 @@
+{
+ "slug": "2026-10-15-cog-maloba-llm-alpaca-harmonise",
+ "facts": [],
+ "systems": [
+  {
+   "system": "maloba-llm-alpaca-harmonise",
+   "country_label": "COG",
+   "class": "other",
+   "platform": "Hugging Face",
+   "owner": "Congo Digital Services",
+   "tiers": ""
+  }
+ ],
+ "note": "The publisher is a private company, not a public body."
+}

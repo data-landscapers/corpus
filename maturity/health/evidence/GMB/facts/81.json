@@ -1,0 +1,15 @@
+{
+ "slug": "2026-07-24-gmb-dundal-intelligent-systems-for-institutions-that-matter",
+ "facts": [],
+ "systems": [
+  {
+   "system": "HaddyCare",
+   "country_label": "GMB",
+   "class": "emr",
+   "platform": "",
+   "owner": "a women's-health NGO",
+   "tiers": ""
+  }
+ ],
+ "note": "A company's clinic and hospital EMR for an NGO; no tier, point of entry or public system is stated."
+}

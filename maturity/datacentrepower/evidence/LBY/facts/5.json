@@ -1,0 +1,15 @@
+{
+ "slug": "2026-06-18-lby-ben-salem-sovereign-data-centre-gpu",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Ben Salem Technology & AI data centre",
+   "country_label": "Libya",
+   "class": "datacentre",
+   "platform": "",
+   "owner": "Ben Salem Technology & AI",
+   "tiers": ""
+  }
+ ],
+ "note": "Independent multi-path power and liquid cooling are claimed, but no two grid feeds, substation, own plant, PUE or water figure."
+}

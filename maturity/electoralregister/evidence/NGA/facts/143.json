@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-24-nga-2027-misinformation-could-trigger-electoral-violence-inec",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Bimodal Voter Accreditation System (BVAS)",
+   "country_label": "Nigeria",
+   "class": "other",
+   "platform": "",
+   "owner": "INEC",
+   "tiers": ""
+  }
+ ],
+ "note": "Voter registration, voter cards and BVAS are mentioned, but nothing states how the register is held, checked or linked."
+}

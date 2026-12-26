@@ -1,0 +1,15 @@
+{
+ "slug": "2026-07-22-mchumanisi-data-exchange-platform",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Mchumanisi (proposed National Data Exchange Platform)",
+   "country_label": "SWZ",
+   "class": "other",
+   "platform": "",
+   "owner": "Government of Eswatini",
+   "tiers": ""
+  }
+ ],
+ "note": "A proposed government-wide data exchange; no exchange between health information systems is stated."
+}

@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-24-mdg-ceni-liste-electorale-inscription-en-ligne-cyberattaques",
+ "facts": [],
+ "systems": [
+  {
+   "system": "plateforme d'inscription en ligne (CENI)",
+   "country_label": "Madagascar",
+   "class": "electoral",
+   "platform": "",
+   "owner": "CENI",
+   "tiers": ""
+  }
+ ],
+ "note": "Gives 10,036,156 registered voters and an online registration platform hit by cyberattacks, but does not state that the roll itself is digital or biometric, open to checking, or linked to ID."
+}

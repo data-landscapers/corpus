@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-23-tgo-aniac-bilan-2026-base-de-donnees-douanes-produits-chimiques",
+ "facts": [],
+ "systems": [
+  {
+   "system": "database to prevent diversion of chemicals",
+   "country_label": "TGO",
+   "class": "other",
+   "platform": "",
+   "owner": "ANIAC-Togo / customs administration",
+   "tiers": ""
+  }
+ ],
+ "note": "Customs staff took part in configuring the database within capacity-building; it does not say government staff run, maintain or built it."
+}
