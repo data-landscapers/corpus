@@ -22,8 +22,8 @@ The Continental AI Strategy asks for AI adopted in the public sector under a gov
 |---|---|
 | 5 Mature | 1 |
 | 4 Operating | 21 |
-| 3 Established | 17 |
-| 2 Nascent | 5 |
+| 3 Established | 18 |
+| 2 Nascent | 4 |
 | 1 Absent | 1 |
 | Unplaced | 1 |
 | No evidence | 8 |
@@ -216,6 +216,12 @@ A digital agency's platform used AI in 2026; no second government body is known 
 
 - The Agency for Digital Development (ADN) says its national platform RDC Connect gives users AI-based personalised recommendations of mentors and opportunities ([source, 2026-12-11](https://acp.cd/business/rdc-les-garanties-et-avantages-dune-plateforme-numerique-presentes-par-une-structure/)).
 
+### Djibouti: 3 Established
+
+The government secretariat's AI tools were open for use in December 2026; no second body with AI in service is known.
+
+- Djibouti's Secretary General of the Government says in an interview that anyone can now freely use his office's own AI applications, which summarise legal texts and translate them into local languages ([source, 2026-12-21](https://magazinedelafrique.com/politique/les-citoyens-africains-doivent-avoir-acces-a-leur-droit/)).
+
 ### Equatorial Guinea: 3 Established
 
 A government body used an AI system in service in 2025; AI in several bodies is not on record.
@@ -302,12 +308,6 @@ Zambia's revenue authority has run an AI chatbot since 2026; no other body is kn
 Botswana's intellectual property office joined an AI tools programme in 2026; no AI system in service in government is known.
 
 - WIPO's Juneho Jang said Botswana's IP office joined Phase One of the Global AI Access Group in July, enabling its examiners to use commercial AI-powered search and analytical tools ([source, 2026-07](https://dailynews.co.tz/how-africa-moves-towards-a-single-intellectual-property-register-as-zanzibar-hosts-landmark-meeting/)).
-
-### Djibouti: 2 Nascent
-
-AI for public administration was under way in 2025; none in service is on record.
-
-- ANSIE presented a virtual assistant for the public procurement platform at a UNDP-backed AI meeting; no service date or users are given ([source, 2025-06-30](https://djibouti.un.org/fr/300071-djibouti-s%E2%80%99engage-sur-la-voie-d%E2%80%99une-intelligence-artificielle-inclusive-et-tourn%C3%A9e-vers-le)).
 
 ### Eswatini: 2 Nascent
 

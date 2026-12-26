@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "govai",
-      "stage": "2",
-      "use": "underway",
+      "stage": "3",
+      "use": "inservice",
       "bodies": "",
       "rules": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "DJI-001",
-      "gaps": "No source found since October 2023 says: is an ai system in service in administration.",
-      "note": "Reassessed 2026-11-24: ANSIE presented a virtual assistant for the procurement platform, with no service date or users given, so under way and not in service: stage 2.",
-      "as_at": "2026-11-24"
+      "stage_sources": "DJI-002",
+      "gaps": "No source says AI is in service in a second government body, or that the government has rules or a register for its own use of AI.",
+      "note": "The Secretary General of the Government said in December 2026 that anyone can now use his office's own AI applications, so one body has AI in service. No second body is shown in service, so not stage 4.",
+      "as_at": "2026-12-25"
     }
   ]
 }

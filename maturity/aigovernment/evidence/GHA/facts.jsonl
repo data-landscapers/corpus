@@ -212,3 +212,5 @@
 {"n": 676, "slug": "2026-09-12-gha-ai-strategy-implementation-begins-240-civil-servants-trained", "facts": [], "systems": [], "note": "AI literacy training for civil servants; no AI system tendered, piloted or used by a government body."}
 {"n": 677, "slug": "2026-12-23-gha-road-crashes-traffictech", "facts": [], "systems": [{"system": "TrafficTech-GH", "country_label": "Ghana", "class": "other", "platform": "", "owner": "Ghana Police Service", "tiers": ""}], "note": "TrafficTech-GH is described as automated traffic enforcement; AI is not mentioned."}
 {"n": 678, "slug": "2026-12-24-computer-vision-african-agriculture", "facts": [], "systems": [], "note": "No government body's AI use is described."}
+{"n": 682, "slug": "2026-11-17-gha-fef-ai4sd-project-closes-after-two-years-of-transformative-impact", "facts": [], "systems": [], "note": "No government body using AI for its administration is stated."}
+{"n": 683, "slug": "2026-12-24-xaf-african-tech-policy-wrap-2026", "facts": [], "systems": [], "note": "No government use of AI stated."}
