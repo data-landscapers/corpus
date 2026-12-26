@@ -115,3 +115,5 @@
 {"n": 650, "slug": "2026-12-18-zaf-curro-parents-banking-details-exposed-in-amplifin-cyber-attack", "facts": [], "systems": [], "note": "Only advice to enable multi-factor authentication; no identity authentication service."}
 {"n": 661, "slug": "2026-04-17-itweb-polmed-probes-potential-data-breach", "facts": [], "systems": [], "note": "Advice to use multi-factor authentication states no authentication service."}
 {"n": 662, "slug": "2026-12-21-xaf-ishengoma-right-to-explanation-digital-government", "facts": [], "systems": [], "note": "Nothing on identity authentication."}
+{"n": 666, "slug": "2026-12-24-lso-zaf-passport-stamp-exemption-emcs", "facts": [], "systems": [], "note": "Border scanning and an application portal; no identity authentication service."}
+{"n": 667, "slug": "2025-06-20-zaf-a-new-era-of-accessible-high-performance-computing-at-uct", "facts": [], "systems": [], "note": "Only a university's own login to its cluster."}

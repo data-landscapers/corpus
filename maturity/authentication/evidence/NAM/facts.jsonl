@@ -59,3 +59,4 @@
 {"n": 267, "slug": "2026-12-17-nam-financial-fraud-n503m-2026", "facts": [], "systems": [], "note": "Only advice to enable multi-factor authentication; no identity authentication service."}
 {"n": 270, "slug": "2026-10-01-2026-iiag-scorecard-namibia", "facts": [], "systems": [], "note": "No authentication service stated."}
 {"n": 271, "slug": "2026-12-24-nam-csirt-festive-season-cybersecurity", "facts": [], "systems": [], "note": "Multi-factor authentication is only advised to organisations; no authentication service is described."}
+{"n": 272, "slug": "2026-12-23-nam-kunene-residents-face-hundreds-of-kilometres-for-ids", "facts": [], "systems": [], "note": "Verification described is a manual documentation check, not an electronic authentication service."}
