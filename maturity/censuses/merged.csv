@@ -144,6 +144,8 @@ CAF,2026-12-12-caf-rgph4-resultats-6-millions-icasees,,2026-12-14
 CAF,2026-12-16-caf-icasees-pre-validation-du-plan-daction-des-peuples-autochton,,2026-12-17
 CAF,2026-12-16-caf-republique-centrafricaine-communique-de-l-ambassade-relatif-a-la-prolo,,2026-12-19
 CAF,2026-12-18-caf-icasees-atelier-de-formation-sur-lextension-de-la-base-de-lihpc-et-le,,2026-12-19
+CAF,2026-12-23-caf-icasees-atelier-collecte-donnees-prefectures,,2026-12-25
+CAF,2026-12-24-caf-icasees-administrateur-donnees-sectorielles,,2026-12-25
 CIV,2024-05-17-civ-institut-national-de-la-statistique-une-enquete-demontre-une-forte-ame,,2026-11-01
 CIV,2024-06-13-civ-systeme-statistique-national-l-institut-national-de-la-statistique-ins,,2026-12-20
 CIV,2024-09-25-civ-enquete-de-la-mesure-de-la-societe-de-l-information-cas-de-la-cote-d-i,,2026-11-01
@@ -253,6 +255,7 @@ COG,2026-10-01-cog-calendrier-de-publication-des-statistiques-officielles-2026,,
 COG,2026-10-06-cog-brazzavillois-ins-commerce-transfrontalier-informel,,2026-10-19
 COG,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 COG,2026-11-08-congo-ins-mtn-digitalise-national-statistics,,2026-11-12
+COG,2026-12-24-cog-hiswaca-ptba-2027-14-milliards,,2026-12-25
 COM,2025-07-21-open-data-inventory-odin-2026-11-10,,2026-11-11
 COM,2025-08-05-com-e-shiyo-et-e-msomo-deux-plateformes-pour-transformer-l-education-grace,,2026-11-15
 COM,2025-10-01-com-plan-de-mobilisation-des-parties-prenantes-pmpp-version-mise-a-jour-oc,,2026-12-20
@@ -275,6 +278,7 @@ COM,2026-12-04-com-alwatwan-rgph5-phase-pilote-denombrement-2027,,2026-12-05
 COM,2026-12-07-com-codes-postaux-moheli-adressage,,2026-12-08
 COM,2026-12-14-com-inseed-rgph5-formation-recensement-pilote,,2026-12-14
 COM,2026-12-18-com-recensement-general-de-la-population-et-de-l-habitat-rgph-i-dix-jours,,2026-12-19
+COM,2026-12-25-com-statcap-km-journalistes-donnees-statistiques,,2026-12-25
 CPV,2025-07-21-open-data-inventory-odin-2026-11-10,,2026-11-11
 CPV,2025-07-25-lancado-vi-recenseamento-geral-agricultura,,2026-10-19
 CPV,2025-12-09-statistical-performance-indicators-2026-11-10,,2026-11-11
@@ -286,6 +290,7 @@ CPV,2026-10-05-cpv-aiddata-partners-with-un-agency-ifad-to-evaluate-irrigation-p
 CPV,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 CPV,2026-10-15-can-africas-new-crvs-decade-close-the-death-registration-gap,,2026-10-19
 CPV,2026-12-11-cpv-inforpress-ine-microdados-master-data,,2026-12-13
+CPV,2026-12-11-cpv-inforpress-observatorio-direitos-humanos-plataforma-dados,,2026-12-25
 DJI,2023-12-25-dji-instad-formation-et-denombrement-pilote-avant-le-rgh-3,,2026-10-25
 DJI,2024-04-08-dji-decret-n-2024-070-pr-mefi-fixant-la-date-de-lancement-et-la-duree-du-d,,2026-10-25
 DJI,2024-09-25-dji-instad-evaluation-du-ssn-une-etape-cle-pour-le-renforcement-des-capaci,,2026-11-15
@@ -317,6 +322,7 @@ DZA,2026-10-01-2026-iiag-scorecard-algeria,,2026-12-23
 DZA,2026-10-06-dza-ons-office-national-des-statistiques,,2026-11-30
 DZA,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 DZA,2026-11-08-algeria-council-ministers-ministerial-statistics-digital-platform,,2026-11-12
+DZA,2026-12-24-dza-interior-economic-land-census-platform,,2026-12-25
 EGY,2024-01-01-egypt-unsd-vital-statistics-questionnaire-2024,,2026-10-19
 EGY,2024-06-10-minister-of-planning-discusses-national-statistics-strategy,,2026-10-19
 EGY,2025-01-27-egy-ahram-capmas-statistical-yearbook-2024,,2026-10-19
@@ -337,6 +343,7 @@ EGY,2026-10-04-egy-sis-planning-minister-2028-census,,2026-10-25
 EGY,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 EGY,2026-10-20-btw-media-afrinic-country-export-counts-prefixes-not-operators,,2026-10-23
 EGY,2026-12-21-xna-escwa-demographic-social-statistics-workshop,,2026-12-21
+EGY,2026-12-23-egy-nursery-licensing-online-system,,2026-12-25
 ERI,2002-10-21-eritrea-demographic-profile-birth-registration,,2026-10-19
 ERI,2010-11-05-eri-shabait-public-registration-office-central-region,,2026-10-19
 ERI,2025-01-01-eri-united-nations-statistics-division-demographic-yearbook-questionnaire,,2026-10-25
@@ -430,6 +437,7 @@ GHA,2026-12-01-iati-xm-dac-7-ppr-260001709-ken-business-climate-digital-regulato
 GHA,2026-12-02-xgl-paris21-press-2026-investing-in-data-systems-under-pressure,,2026-12-07
 GHA,2026-12-11-gha-gss-gdp-rebasing,,2026-12-14
 GHA,2026-12-15-iati-de-1-202649218-118275-ethekwini-hamburg-ai-sdg-tool,,2026-12-19
+GHA,2026-12-17-iati-xm-dac-7-ppr-250002225-adpme-benin-epme-online-platform,,2026-12-25
 GHA,2026-12-21-ken-kictanet-disabilities-ai-right-track,,2026-12-21
 GIN,2019-07-01-gin-republique-de-guinee-enquete-demographique-et-de-sante-eds-v-2018,,2026-11-11
 GIN,2024-01-01-crs-302-2024021840-2024-demographic-and-health-surveys-dhs-8,,2026-11-06
@@ -700,6 +708,7 @@ MLI,2026-11-03-mli-mali-releases-202324-agricultural-data-under-the-50x2030-init
 MLI,2026-11-11-iati-gb-gov-1-400199-413-ai-institute-and-hubs-support-south-africa,,2026-11-30
 MLI,2026-12-01-iati-xm-dac-7-ppr-260001709-ken-business-climate-digital-regulatory-services,,2026-12-11
 MLI,2026-12-15-iati-de-1-202649218-118275-ethekwini-hamburg-ai-sdg-tool,,2026-12-19
+MLI,2026-12-17-iati-xm-dac-7-ppr-250002225-adpme-benin-epme-online-platform,,2026-12-25
 MOZ,2015-12-01-sida-moz-ine-census-2015-ine-census-2015-2017,,2026-10-19
 MOZ,2017-01-01-fcdo-reg-012-geo-referenced-infrastructure-and-demographic-data-for,,2026-10-19
 MOZ,2018-07-03-iati-se-0-se-6-12296-12296a0101-unfpa-statistics-trust-fund-ine-mozambique,,2026-10-19
@@ -1016,6 +1025,7 @@ SOM,2026-10-31-iati-xm-dac-41301-766203-rwanda-fruit-tree-digital-monitoring,,20
 SOM,2026-11-11-iati-gb-gov-1-400199-413-ai-institute-and-hubs-support-south-africa,,2026-11-30
 SOM,2026-12-01-iati-xm-dac-7-ppr-260001709-ken-business-climate-digital-regulatory-services,,2026-12-11
 SOM,2026-12-15-iati-de-1-202649218-118275-ethekwini-hamburg-ai-sdg-tool,,2026-12-19
+SOM,2026-12-17-iati-xm-dac-7-ppr-250002225-adpme-benin-epme-online-platform,,2026-12-25
 SSD,2014-01-01-south-sudan-nsds-strategic-plan,,2026-10-19
 SSD,2017-01-01-fcdo-reg-012-geo-referenced-infrastructure-and-demographic-data-for,,2026-10-19
 SSD,2020-01-01-south-sudan-national-disability-action-plan,,2026-10-19
