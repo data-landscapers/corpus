@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "MDG-001",
-      "gaps": "No source found since October 2023 says: is one in service.",
-      "note": "First pass: counted from the four questions by study-ladder-authentication.py.",
-      "as_at": "2026-11-11"
+      "gaps": "No source found since October 2023 says an authentication service is in use.",
+      "note": "Rebuild: the only fact is the government's 2025 survey answer that a signature rule and a PKI are in place but not yet used (MDG-001): under way, not in service.",
+      "as_at": "2026-12-26"
     }
   ]
 }
