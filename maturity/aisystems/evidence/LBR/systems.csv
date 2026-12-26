@@ -1,3 +1,4 @@
 iso3,system,country_label,class,platform,owner,tiers,sources
 LBR,CJ Lewis,Liberia,localai,Liblaw,Liblaw,,2026-08-03-liblaw-cj-lewis-legal-ai-liberia
 LBR,Palava Innovations platform,Liberia,localai,"mobile app, SMS/USSD","Palava Innovations, Inc",,2026-04-27-lbr-ai-powered-digital-health-education-civic-empowerment-platform-for-lib
+LBR,English-Kpelle machine translation dataset,Liberian Language Institute dataset,localai,,Liberian Language Institute,,2025-01-01-lbr-liberian-language-institute

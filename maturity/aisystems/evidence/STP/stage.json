@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "localai",
-      "stage": "no evidence",
-      "build": "",
+      "stage": "2",
+      "build": "underway",
       "compute": "",
       "shared": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found says whether AI is built or hosted in the country.",
-      "note": "No evidence row has been found on AI built or hosted in the country.",
-      "as_at": "2026-12-25"
+      "stage_sources": "STP-002",
+      "gaps": "No source found since October 2023 shows an AI model or dataset built in the country, or AI computing there, in service.",
+      "note": "An October 2025 memorandum names an AI Factory that Atlas Sovereign Smart Solutions is to help finance and execute (STP-002): planned with a named funder. Nothing is in service, so not 3.",
+      "as_at": "2026-12-26"
     }
   ]
 }

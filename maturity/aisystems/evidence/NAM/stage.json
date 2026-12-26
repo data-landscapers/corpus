@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "localai",
-      "stage": "2",
-      "build": "underway",
-      "compute": "",
+      "stage": "4",
+      "build": "inservice",
+      "compute": "compute",
       "shared": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "NAM-001;NAM-003",
-      "gaps": "No source found since October 2023 says an AI model built in the country is released, a dataset made for AI is published, or AI computing is in service.",
-      "note": "The National AI Institute is to build Namibian datasets and a C-DAC PARAM cluster with a V100 GPU is to be deployed at NUST. Neither is stated in service.",
-      "as_at": "2026-12-25"
+      "stage_sources": "NAM-247;NAM-246",
+      "gaps": "No source found since October 2023 names users of the computing. The centre's undated web page still says the PARAM cluster will be deployed.",
+      "note": "A 2024 presentation by the centre at NUST specifies PARAM !ARUB with a Tesla V100 GPU node and offers it as a service (NAM-246, NAM-247): AI computing in service. No user is named or counted, so not 5.",
+      "as_at": "2026-12-26"
     }
   ]
 }

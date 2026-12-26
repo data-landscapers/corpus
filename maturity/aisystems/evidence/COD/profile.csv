@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-COD,localai,build,coverage,inservice,2026-10-20,COD-002;COD-003;COD-007,COD-006=underway;COD-001=underway;COD-008=underway;COD-005=underway,
-COD,localai,compute,coverage,,,,,nothing found
+COD,localai,build,coverage,inservice,2026-11,COD-002;COD-003;COD-007;COD-009;COD-010;COD-012,COD-006=underway;COD-001=underway;COD-011=underway;COD-008=underway;COD-005=underway,
+COD,localai,compute,coverage,compute,2026-09-26,COD-013,,
 COD,localai,shared,coverage,,,,,nothing found

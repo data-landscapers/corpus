@@ -21,12 +21,12 @@ The Continental AI Strategy asks that a country can manage its own data and AI, 
 | Stage | Countries |
 |---|---|
 | 5 Mature | 6 |
-| 4 Operating | 12 |
-| 3 Established | 24 |
+| 4 Operating | 16 |
+| 3 Established | 21 |
 | 2 Nascent | 10 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
-| No evidence | 2 |
+| No evidence | 1 |
 
 ## Countries
 
@@ -84,6 +84,13 @@ A company rented out GPUs from data centres in Algiers and Oran in 2026; no user
 - IT Mag reports that Icosnet offers dedicated NVIDIA GPUs with Tensor Cores for AI training and inference as a rented cloud service from its data centres in Algiers and Oran ([source, 2026-04-27](https://www.itmag.dz/2026/04/27/icosnet-lance-gpu-as-a-service-br-lalgerie-entre-dans-lere-du-calcul-haute-performance/)).
 - Algérie Presse Service reports that an Arabic-language AI programming model designed by Mouissat Rabah Abderrahmane, a researcher at Kasdi-Merbah University of Ouargla, has been adopted by the Featherless-AI platform ([source, 2026-06-09](https://www.aps.dz/fr/algerie/education-et-technologie/mq6rlb9x-un-modele-d-ia-produit-de-l-universite-d-ouargla-adopte-par-une-plateforme-mondiale)).
 
+### Angola: 4 Operating
+
+A locally hosted GPU service was offered in 2026; no user of it is named.
+
+- Angola Cables says in a July 2026 post that its locally hosted GO4AI marketplace offers high-performance GPUs on demand ([source, 2026-07-10](https://www.linkedin.com/feed/update/urn:li:activity:7481367837253619712)).
+- Angola Cables says in a July 2026 post that its GO4AI GPU-as-a-Service marketplace is hosted locally and offers high-performance GPUs on demand and LLM inference ([source, 2026-07-10](https://www.linkedin.com/feed/update/urn:li:activity:7481367837253619712)).
+
 ### Cameroon: 4 Operating
 
 GPU hosting for AI was available from a Douala data centre in 2025; no user of it is named.
@@ -97,12 +104,26 @@ A national supercomputer with GPU nodes was in place in 2026, little used when l
 - The CNCCI director says Côte d'Ivoire's supercomputer, in the country since June 2018, has 300 nodes including 12 hybrid GPU nodes and 288 CPU nodes, 8,064 cores and 1.6 petabytes of storage ([source, 2025-07-18](https://web.archive.org/web/20250719093904/https://enseignement.gouv.ci/actualite/190)).
 - Connection Ivoirienne reports that the CNCCI supercomputer in Bingerville, in place since June 2018, has 300 nodes, 12 of them with GPUs, and a theoretical 322.56 teraflops, the figure still given in September 2026 ([source, 2026-09](https://connectionivoirienne.net/2026/11/27/intelligence-artificielle-sous-exploite-depuis-2018-le-supercalculateur-ivoirien-a-7-milliards-de-fcfa-est-il-deja-depasse/)).
 
+### DR Congo: 4 Operating
+
+A university supercomputer with GPUs was inaugurated in 2026; no outside user of it is named.
+
+- Henock Kabongo, after visiting Université Nouveaux Horizons and speaking with its head of data centre, reports that the Lofoi facility has announced capacities of 1,000 CPU cores, 61,500 GPU cores and 150 TFLOPS peak, intended for AI and machine learning among other uses ([source, 2026-09-26](https://fr.linkedin.com/posts/henock-kabongo-950478296_rdc-lubumbashi-intelligenceartificielle-activity-7509636705604317185-4mgX)).
+- Universite Nouveaux Horizons says it inaugurated the Lofoyi supercomputer in Lubumbashi on 27 June 2026, described as optimised for scientific computing, artificial intelligence and big data ([source, 2026-06-27](https://www.unhorizons.org/inauguration-lofoyi-premier-supercalculateur-academique-rdc/)).
+
 ### Egypt: 4 Operating
 
 A ministry platform offered researchers free GPU time in 2026; how many were given access is not known.
 
 - An MCIT adviser's slides state that the Applied Innovation Center has a set of 68 GPUs, a high-performance computer of 0.1 PFLOP established in 2021 ([source, 2024-08](https://www.ctc-n.org/sites/default/files/2024-09/Session%204_1_Egypt%20National%20AI%20Strategy%20%28Updated%29.pdf)).
 - The MCIT Applied Innovation Center built homegrown AI applications including the Karnak LLM, Loghat and Bel Masry, the minister said ([source, 2026-09](https://techafricanews.com/2026/09/25/egypt-ai-council-national-ai-strategy-quantum-computing/)).
+
+### Libya: 4 Operating
+
+A Libyan firm reported NVIDIA GPUs at its data centre in 2026; no user of them is named.
+
+- Ben Salem Technology & AI says its centre inside Libya runs Dell servers and has been reinforced with dense NVIDIA GPUs for high-performance computing and AI workloads ([source, 2026-06-18](https://ae.linkedin.com/posts/ben-salem-technology-ai_%D8%A8%D9%86%D9%8A%D8%A9%D8%AA%D8%AD%D8%AA%D9%8A%D8%A9-%D9%85%D8%B1%D8%A7%D9%83%D8%B2%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1%D9%8A%D8%A9%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-activity-7473298465075240960-1Rbz)).
+- Ben Salem Technology & AI says it has set up infrastructure at a site inside Libya, reinforced with NVIDIA GPUs that can host complex AI models ([source, 2026-06-18](https://ae.linkedin.com/posts/ben-salem-technology-ai_%D8%A8%D9%86%D9%8A%D8%A9%D8%AA%D8%AD%D8%AA%D9%8A%D8%A9-%D9%85%D8%B1%D8%A7%D9%83%D8%B2%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D8%B3%D8%AA%D9%85%D8%B1%D8%A7%D8%B1%D9%8A%D8%A9%D8%A7%D9%84%D8%A3%D8%B9%D9%85%D8%A7%D9%84-activity-7473298465075240960-1Rbz)).
 
 ### Malawi: 4 Operating
 
@@ -121,6 +142,13 @@ AI computing was in service in the country in 2026; no source found reports its 
 AI computing was in service in the country in 2026; no source found reports its use by others.
 
 - LesEco says the Sovereign Meeting Assistant was trained on Moroccan GPUs ([source, 2026-09-08](https://leseco.ma/maroc/maroc-ia-2030-le-royaume-passe-de-lambition-a-laction.html)).
+
+### Namibia: 4 Operating
+
+A university computer with an NVIDIA GPU was offered as a service in 2024; no user of it is named.
+
+- The NUST presentation specifies PARAM !ARUB with a Dell PowerEdge R-740 node carrying one NVIDIA Tesla V100 GPU accelerator, offered as a service from NUST ([source, 2024](https://inceit.nust.na/sites/default/files/2024-12/High-performance-computing-ICT-SUMMIT.pdf)).
+- A presentation by the India-Namibia Centre of Excellence in IT at NUST describes its PARAM !ARUB high-performance computer, with an NVIDIA Tesla V100 GPU node, and says it offers HPC as a service to industry, research institutions and government bodies ([source, 2024](https://inceit.nust.na/sites/default/files/2024-12/High-performance-computing-ICT-SUMMIT.pdf)).
 
 ### Rwanda: 4 Operating
 
@@ -153,12 +181,6 @@ AI computing was in service in the country in 2026; no source found reports its 
 AI computing was in service in the country in 2026; no source found reports its use by others.
 
 - The Herald reports the National Information Access Centre at Zimbabwe Open University, Hatcliffe, opened with an Nvidia GPU-powered AI server that Minister Shava says enables practical AI training and advanced analytics ([source, 2026-03-20](https://www.heraldonline.co.zw/minister-shava-launches-ai-hub-at-zimbabwe-open-university/)).
-
-### Angola: 3 Established
-
-A music AI model built in Angola was in use in 2026; no source found reports AI computing in the country.
-
-- Tech By Tech says it developed its own AI model, customised in Angola and trained on traits of Angolan music, and used it to make the four-track EP "Humanos & Digitais", which it has released ([source, 2026-05](https://pti.ao/tech-by-tech-lanca-ep-humanos-digitais-e-demonstra-aplicacao-real-de-ia-na-industria-musical-angolana/)).
 
 ### Benin: 3 Established
 
@@ -211,13 +233,6 @@ An AI model or dataset built in the country was in service in 2026; AI computing
 - Congo Digital Services published an 884-pair Lingala OCR image-text dataset for training a vision-language model, created in August 2026 with UNDP Congo and the Ministry of Posts, Telecommunications and the Digital Economy, under the NOODL-1.0 licence with gated access ([source, 2026-08](https://huggingface.co/datasets/Congo-digital-service/dataset-qwen-vl-lingala-qlora-vf)).
 - Congo Digital Services published the weights of a Lingala-tuned Llama 3.1 8B model on 27 July 2026, developed for the MALOBA project with UNDP Republic of Congo, with its end-to-end endpoint still to be validated ([source, 2026-07-27](https://huggingface.co/Congo-digital-service/Llama-3.1-8B-Instruct-Lingala-QLoRA-merged-v2)).
 
-### DR Congo: 3 Established
-
-AI software built by the education ministry was in service in 2025; no GPUs or AI accelerators have been found in the country.
-
-- Universite Nouveaux Horizons says it inaugurated the Lofoyi supercomputer in Lubumbashi on 27 June 2026, described as optimised for scientific computing, artificial intelligence and big data ([source, 2026-06-27](https://www.unhorizons.org/inauguration-lofoyi-premier-supercalculateur-academique-rdc/)).
-- The document says Snote Manager, AI-using grading software, was developed by the Ministry of National Education and New Citizenship and is in use at its grading centre ([source, 2025-04-10](https://edu-nc.gouv.cd/news/artificial-intelligence-at-the-heart-of-state-exam-correction)).
-
 ### Djibouti: 3 Established
 
 An AI model or dataset built in the country was in service in 2026; AI computing is not on record.
@@ -249,12 +264,6 @@ An AI model or dataset built in the country was in service in 2026; AI computing
 
 - Liblaw, Liberia's largest digital law library, launched on 31 July 2026 the AI legal assistant CJ Lewis, which it calls the country's first legal-learning AI, built on its platform of Supreme Court opinions from 1861 to 2026, statutes and regulations ([source, 2026-07-31](https://fpa.news/liberia-launches-first-legal-learning-artificial-intelligence-cj-lewis-to-expand-public-access-to-the-law/)).
 - FrontPage Africa reports that a Central Bank of Liberia employee invented the 'First Sovereign AI Infrastructure for Predicting Macroeconomic Forecasting and Financial Intelligence in the Region' banking system, which the bank is currently using ([source, 2026-07-22](https://fpa.news/undp-reaffirms-commitment-to-liberias-digital-transformation-at-tech-summit/)).
-
-### Libya: 3 Established
-
-An AI model or dataset built in the country was in service in 2025; AI computing is not on record.
-
-- Libya Herald reports the LIBIGPT project, the first generative AI model in Libya, implemented by Smart Co for Technology Projects and Artificial Intelligence, was announced in Tripoli ([source, 2025-10-27](https://libyaherald.com/2025/10/libyas-first-ai-system-libigpt-launched-in-presence-of-minister-of-economy-and-trade)).
 
 ### Madagascar: 3 Established
 
@@ -304,6 +313,7 @@ An AI model or dataset built in the country was in service in 2025; AI computing
 An AI model or dataset built in the country was in service in 2026; AI computing is not on record.
 
 - The article says Ugandan developer Ernest Mwebaze built the Sunflower language model, supporting 31 Ugandan indigenous languages on Alibaba's Qwen 3, and that it provides Ugandan farmers with weather information and crop guidance in local languages ([source, 2026-08-07](https://www.asiae.co.kr/en/article/2026080708231865765)).
+- AI Impact Commons reports that Sunbird AI of Kampala has built the open-source SALT datasets, translation and speech recognition models, supporting 31 African languages and in use ([source, 2025](https://www.aiimpactcommons.global/impact-stories/6a94961e-d150-4e82-a817-ce852430c744)).
 
 ### Central African Republic: 2 Nascent
 
@@ -345,12 +355,11 @@ Work on AI built in the country was under way in 2026; no model, dataset or AI c
 - The National University of Lesotho is compiling a Sesotho word bank to train AI systems, in a follow-up meeting with UNDP and the Ministry of Information, Communications, Science, Technology and Innovation ([source, 2026-02-18](https://www.gov.ls/ict/sesotho-word-bank-being-compiled-to-train-artificial-intelligence-systems-in-lesotho/)).
 - A conference paper by authors at the National University of Lesotho and Botho University develops an AI diagnostic model for TB, HIV/AIDS and non-communicable diseases specific to Lesotho, reporting preliminary findings ([source, 2025-12-12](https://www.atlantis-press.com/proceedings/buirc-25/126018805)).
 
-### Namibia: 2 Nascent
+### Sao Tome and Principe: 2 Nascent
 
-A national AI model, dataset or computing facility was under way in 2026; none in service is on record.
+A 2025 agreement named a planned AI Factory; no model, dataset or AI computing in service is on record.
 
-- The Namibian reports that the National Artificial Intelligence Institute, launched in Windhoek on 23 September 2026 under NCRST, comprises a software development centre, datasets centre, AI innovation centre and R&D centre, and will develop and manage Namibian datasets ([source, 2026-09-23](https://www.namibian.com.na/national-ai-institute-launched/)).
-- New Era reports NCRST launched the National AI Institute in Windhoek, with research, software, datasets and AI innovation centres, and that it is working towards developing high-quality Namibian datasets ([source, 2026-09-23](https://neweralive.na/ncrst-opens-national-ai-institute/)).
+- Sao Tome and Principe's Citizenship and Investment Unit signed an MoU with Atlas Sovereign Smart Solutions that names an AI Factory among projects the company is to help finance and execute ([source, 2025-10](https://mid-east.info/sao-tome-and-principes-dubai-based-ciu-partners-with-atlas-sovereign-smart-solutions-led-by-iopn-to-drive-national-digital-transformation/)).
 
 ### Seychelles: 2 Nascent
 
@@ -377,9 +386,3 @@ A national AI model, dataset or computing facility was under way in 2025; none i
 Nothing found shows AI built in the country, or says none is, so no stage is set.
 
 Not established: Nothing found says AI is built in the country, or says none is.
-
-### Sao Tome and Principe: No evidence
-
-Nothing found names an AI model, dataset or computing facility or says there is none, so no stage is set.
-
-Not established: Nothing found says whether AI is built or hosted in the country.

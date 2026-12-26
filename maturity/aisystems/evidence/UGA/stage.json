@@ -6,13 +6,13 @@
       "stage": "3",
       "build": "inservice",
       "compute": "",
-      "shared": "",
+      "shared": "shared",
       "cap": "",
       "flags": "",
-      "stage_sources": "UGA-002",
+      "stage_sources": "UGA-002;UGA-012",
       "gaps": "No source found since October 2023 says a facility with GPUs or AI accelerators is in service in the country.",
-      "note": "Sunflower, a language model for 31 Ugandan languages built by a Ugandan developer, gives farmers crop guidance. No AI computing in the country has been found.",
-      "as_at": "2026-12-25"
+      "note": "Sunbird AI's open SALT models are in use, and it reports more than 3,500 users (UGA-012, UGA-013). No AI computing in the country has been found, and each step must be met, so it stays at 3.",
+      "as_at": "2026-12-26"
     }
   ]
 }

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "localai",
-      "stage": "3",
+      "stage": "4",
       "build": "inservice",
-      "compute": "",
+      "compute": "compute",
       "shared": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "LBY-001",
-      "gaps": "No source found since October 2023 says a facility with GPUs or AI accelerators is in service in the country.",
-      "note": "Libya Herald reports LIBIGPT, a generative AI model built by a Libyan company, launched in October 2025. No AI computing in the country has been found.",
-      "as_at": "2026-12-25"
+      "stage_sources": "LBY-009;LBY-008",
+      "gaps": "No source found since October 2023 says national AI computing, models or datasets are open to named or counted users.",
+      "note": "Ben Salem Technology & AI says its centre inside Libya has been reinforced with NVIDIA GPUs for AI workloads (LBY-009): AI computing in service. No user of it is named or counted, so not 5.",
+      "as_at": "2026-12-26"
     }
   ]
 }

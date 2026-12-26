@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "localai",
-      "stage": "3",
+      "stage": "4",
       "build": "inservice",
-      "compute": "",
+      "compute": "compute",
       "shared": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "COD-003;COD-002",
-      "gaps": "No source found since October 2023 names GPUs or other AI accelerators in service in the country; Lofoyi (COD-003) is described only as 150 TFLOPS of interconnected servers optimised for AI.",
-      "note": "The Lofoyi supercomputer, inaugurated in June 2026 and optimised for AI, names no GPU or AI accelerator, so it does not show AI computing in service and the cell stays at 3. Snote Manager is also in service (COD-002).",
-      "as_at": "2026-12-25"
+      "stage_sources": "COD-013;COD-003",
+      "gaps": "No source found since October 2023 names an outside user of Lofoyi or of a national model or dataset.",
+      "note": "The Lofoyi supercomputer, inaugurated in June 2026 (COD-003), has 61,500 announced GPU cores as stated after a visit to its head of data centre (COD-013): AI computing in service. Access is by request and no user is named, so not 5.",
+      "as_at": "2026-12-26"
     }
   ]
 }

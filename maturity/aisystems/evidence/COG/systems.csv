@@ -7,3 +7,5 @@ COG,Brazzaville data center,Congo,localai,,Congolese state; financed largely by 
 COG,African Centre for Research in Artificial Intelligence,CARIA,localai,,Government of Congo,,2026-01-17-cog-congo-mps-review-aden-and-caria-viability
 COG,MALOBA Lingala speech corpus (audios-lingala-annotatees-v3.2),Republic of Congo,localai,Hugging Face; Mozilla Data Collective,Congo Digital Services (CDS SARL),,2026-09-30-cog-audios-lingala-annotatees-v3-2
 COG,"MALOBA models, presented in LoBAI",,localai,LibreChat-derived interface and OpenAI-compatible gateway; public weights on Hugging Face,Congo Digital Services,,2026-09-30-cog-maloba-in-lobai
+COG,maloba-llm-alpaca-harmonise,COG,localai,Hugging Face,Congo Digital Services,,2026-10-15-cog-maloba-llm-alpaca-harmonise
+COG,NLLB-Maloba-h1,COG,localai,NLLB-200,Congo Digital Services,,2026-10-15-cog-maloba-llm-alpaca-harmonise

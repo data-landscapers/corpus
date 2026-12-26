@@ -237,3 +237,9 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-25,ZAF,tech.ai--development-of-national-regional-ai-systems,ladder,5,5,ZAF-012;ZAF-013,Ladder rewritten: question 3 now says what counts as AI computing in service. Reread on the new wording; stage unchanged.
 2026-12-25,ZMB,tech.ai--development-of-national-regional-ai-systems,ladder,4,4,ZMB-002,Ladder rewritten: question 3 now says what counts as AI computing in service. Reread on the new wording; stage unchanged.
 2026-12-25,ZWE,tech.ai--development-of-national-regional-ai-systems,ladder,4,4,ZWE-005,Ladder rewritten: question 3 now says what counts as AI computing in service. Reread on the new wording; stage unchanged.
+2026-12-26,AGO,tech.ai--development-of-national-regional-ai-systems,fact,3,4,AGO-011;AGO-010,GO4AI is stated to be hosted locally with high-performance GPUs on demand; computing in service now placed in Angola.
+2026-12-26,LBY,tech.ai--development-of-national-regional-ai-systems,fact,3,4,LBY-009;LBY-008,Ben Salem Technology & AI says its data centre in Libya has NVIDIA GPUs for AI workloads.
+2026-12-26,COD,tech.ai--development-of-national-regional-ai-systems,fact,3,4,COD-013;COD-003,"A visit account gives the Lofoyi supercomputer 61,500 GPU cores, so computing with accelerators is now on record."
+2026-12-26,NAM,tech.ai--development-of-national-regional-ai-systems,fact,2,4,NAM-247;NAM-246,"A 2024 presentation at NUST describes PARAM !ARUB with a Tesla V100 GPU, offered as a service."
+2026-12-26,STP,tech.ai--development-of-national-regional-ai-systems,fact,no evidence,2,STP-002,"A 2025 memorandum names a planned AI Factory, the first source found on AI built in the country."
+2026-12-26,UGA,tech.ai--development-of-national-regional-ai-systems,fact,3,3,UGA-002;UGA-012,"Sunbird AI reports more than 3,500 users of its open SALT tools; without AI computing in the country the stage holds."

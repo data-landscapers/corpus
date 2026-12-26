@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "localai",
-      "stage": "3",
-      "build": "underway",
-      "compute": "",
+      "stage": "4",
+      "build": "inservice",
+      "compute": "compute",
       "shared": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "AGO-006",
-      "gaps": "No source found since October 2023 says a facility with GPUs or AI accelerators is in service in the country.",
-      "note": "Tech By Tech built its own model in Angola and has used it for a released record (AGO-006): a model built in the country and in use. GO4AI's source places no hardware in Angola, so not 4.",
-      "as_at": "2026-12-25"
+      "stage_sources": "AGO-011;AGO-010",
+      "gaps": "No source found since October 2023 says national AI computing, models or datasets are open to named or counted users.",
+      "note": "Angola Cables says its GO4AI marketplace is hosted locally and offers high-performance GPUs on demand (AGO-011): AI computing in service. No user of it is named or counted, so not 5.",
+      "as_at": "2026-12-26"
     }
   ]
 }
