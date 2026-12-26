@@ -43,3 +43,4 @@
 {"n": 133, "slug": "2026-12-16-zaf-could-south-africas-ai-regulation-stifle-innovation", "facts": [], "systems": [], "note": "The government is said only to consider future legislation; no draft stated."}
 {"n": 143, "slug": "2026-12-21-techcabal-money-exits-rules-african-tech-2027", "facts": [{"sub_indicator": "law", "aspect": "standing", "value": "draft", "fact": "TechCabal reports that the South African government is developing AI regulations.", "as_of": "2026-12-21", "date_precision": "day", "system": "AI regulations", "class": "law"}], "systems": [], "note": ""}
 {"n": 144, "slug": "2026-12-24-2026-regulators-african-tech-fine-print", "facts": [], "systems": [], "note": "Only says no comprehensive AI law is enacted and existing rules apply to AI; not a statement of no law and no draft."}
+{"n": 146, "slug": "2026-12-24-xaf-african-tech-policy-wrap-2026", "facts": [], "systems": [], "note": "A draft AI policy only, not a law or binding rule."}

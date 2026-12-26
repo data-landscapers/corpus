@@ -17,3 +17,5 @@
 {"n": 29, "slug": "2025-07-17-gab-wearetech-missamou-chatbot-gouvernemental", "facts": [], "systems": [], "note": "A government chatbot launch; no AI law, binding rule or draft is mentioned."}
 {"n": 30, "slug": "2025-01-01-ung-universite-numerique-du-gabon-homepage", "facts": [], "systems": [], "note": "A university homepage; no AI law or draft is mentioned."}
 {"n": 33, "slug": "2026-12-21-gab-strategie-nationale-ia-restitution", "facts": [{"sub_indicator": "law", "aspect": "standing", "value": "draft", "fact": "L'Union reports that a draft framework law regulating artificial intelligence was unveiled at a ceremony chaired by the Minister of Digital Economy on 18 December 2026.", "as_of": "2026-12-18", "date_precision": "day", "system": "Projet de loi-cadre on artificial intelligence", "class": "law"}], "systems": [], "note": ""}
+{"n": 35, "slug": "2026-06-01-gab-bantuvoice-mvp", "facts": [], "systems": [], "note": "No AI law or draft stated."}
+{"n": 36, "slug": "2025-12-12-gab-aujourd-hui-je-peux-enfin-le-dire-officiellement-orwell-est-pret", "facts": [], "systems": [], "note": "No AI law or draft stated."}
