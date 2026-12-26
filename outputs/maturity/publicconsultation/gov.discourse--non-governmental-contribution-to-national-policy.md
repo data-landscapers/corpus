@@ -227,7 +227,7 @@ A ministry held a validation workshop on a draft data strategy in November 2026 
 
 The ministry sent the draft Cybersecurity Bill out for review in August 2026 and held workshops on it; no source found says what was said.
 
-- The Ministry of Information, Communications, Science, Technology and Innovation circulated the draft Cybersecurity Bill 2026 for stakeholder review in August 2026, and opened a second two-day consultation workshop on it in Maseru on 2026-09-23 with the Lesotho Communications Authority and UNDP, as the Department of Information reports ([source, 2026-08](https://www.gov.ls/development/stakeholders-engage-on-cybersecurity-bill-2026/)).
+- The draft Cybersecurity Bill 2026 was circulated for stakeholder review in August 2026, and the Ministry of Information, Communications, Science, Technology and Innovation opened a second two-day consultation workshop on it in Maseru on 2026-09-23 with the Lesotho Communications Authority and UNDP, as the Department of Information reports ([source, 2026-08](https://www.gov.ls/development/stakeholders-engage-on-cybersecurity-bill-2026/)).
 - The Lesotho Communications Authority published a public consultation document on proposed amendment rules to its licensing classification and fees rules, 2024 ([source, 2024-10-01](https://lca.org.ls/wp-content/uploads/2024/10/PROPOSED-AMENDMENT-TO-LICENSING-FRAMEWORK_public-consultation-document.pdf)).
 
 ### Libya: 2 Nascent
