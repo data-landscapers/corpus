@@ -91,3 +91,8 @@
 {"n": 302, "slug": "2026-12-20-mar-maroc-inde-omar-hejira-invite-les-industriels-indiens-a-produire-au-ma", "facts": [], "systems": [], "note": "No data centre stated in service."}
 {"n": 303, "slug": "2026-12-20-xaf-businessday-africa-in-the-cloud-ownership", "facts": [], "systems": [], "note": "No nationally owned data centre stated."}
 {"n": 306, "slug": "2026-12-21-innovation-village-ai-chip-controls-africa", "facts": [], "systems": [], "note": "No nationally owned data centre for hire in service is stated."}
+{"n": 307, "slug": "2026-12-23-mar-ledesk-rahhou-coupole-securite-donnees", "facts": [], "systems": [], "note": "Only the ministry's wish to develop a national data centre and cloud offer; no facility in service or state hosting stated."}
+{"n": 308, "slug": "2026-11-05-mar-moroccos-2027-finance-bill-ai-moves-from-strategy-to-government-action", "facts": [], "systems": [], "note": "Only planned or agreed data centres; no nationally owned centre for hire stated in service."}
+{"n": 309, "slug": "2026-08-13-mar-bulletin-officiel-7534-jazari-root-decision-1535-26", "facts": [], "systems": [], "note": "No data centre for hire or government hosting is stated."}
+{"n": 310, "slug": "2026-12-22-mar-rahhou-startups-ia-administration-numerique", "facts": [], "systems": [], "note": "No data centre in service is named, nor its owner, nor any state hosting with a national provider."}
+{"n": 311, "slug": "2026-10-31-mar-hicham-el-habti-sept-fonctions-a-l-ocp-et-a-l-um6p", "facts": [], "systems": [{"system": "Toubkal", "country_label": "MAR", "class": "other", "platform": "supercomputer", "owner": "UM6P", "tiers": ""}], "note": "No data centre for hire is described."}

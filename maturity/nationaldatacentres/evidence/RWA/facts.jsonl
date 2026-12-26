@@ -30,3 +30,6 @@
 {"n": 269, "slug": "2026-12-10-xea-eu-eac-single-digital-market-op-ed", "facts": [], "systems": [], "note": "No data centre in the country named."}
 {"n": 277, "slug": "2026-12-18-xaf-orf-ai-diffusion-india-africa", "facts": [], "systems": [], "note": "No nationally owned data centre stated."}
 {"n": 287, "slug": "2026-12-21-rwa-satellite-data-strategic-partnerships-drive-rwandas-space-sector-growt", "facts": [], "systems": [{"system": "Mwulire teleport", "country_label": "Mwulire satellite ground station", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "The Tier III certification is for a satellite teleport, not a data centre."}
+{"n": 289, "slug": "2026-12-23-nga-undp-ai-infrastructure-lessons-lagos", "facts": [], "systems": [], "note": "No nationally owned data centre for hire or government hosting stated."}
+{"n": 291, "slug": "2026-06-10-rwa-hinda-ruton-post-on-rwanda-s-national-artificial-intelligence-agency", "facts": [], "systems": [], "note": "No nationally owned data centre for hire is stated to be in service."}
+{"n": 292, "slug": "2026-12-02-rwa-specific-procurement-notice-supply-installation-and-commissioning-of-g", "facts": [], "systems": [], "note": "No data centre or its ownership is named."}

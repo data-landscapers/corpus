@@ -43,3 +43,4 @@
 {"n": 198, "slug": "2026-12-10-zwe-national-ai-institute-project-pangolin", "facts": [], "systems": [], "note": "No nationally owned data centre for hire is stated."}
 {"n": 200, "slug": "2026-12-15-the-data-protection-gaps-hiding-in-your-ai-hosting-agreement", "facts": [], "systems": [], "note": "No Zimbabwean data centre named."}
 {"n": 201, "slug": "2025-01-01-zwe-analysis-of-the-2024-fourth-quarter-q4-statutory-report-for-the-minist", "facts": [], "systems": [{"system": "National Data Centre", "country_label": "1 National Data Centre maintained against a target of 1", "class": "other", "platform": "", "owner": "Ministry of ICT, Postal and Courier Services", "tiers": ""}], "note": "The document does not say the national data centre is for hire or give its tier."}
+{"n": 209, "slug": "2026-12-23-zwe-zimbabwe-2027-digital-id-rollout", "facts": [], "systems": [], "note": "No data centre for hire is stated."}

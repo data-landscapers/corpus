@@ -63,3 +63,6 @@
 {"n": 254, "slug": "2026-12-14-xaf-ustda-commitments-kenya-data-centre", "facts": [], "systems": [], "note": "The only data centre project mentioned is in Kenya."}
 {"n": 256, "slug": "2026-12-17-xaf-ustda-dfc-briefing-aid-to-trade-pipeline", "facts": [], "systems": [], "note": "No data centre is named."}
 {"n": 265, "slug": "2026-12-21-biometricupdate-drc-resumes-national-id-enrolment", "facts": [], "systems": [], "note": "Only ONIP's own data centre, not for hire."}
+{"n": 267, "slug": "2026-12-24-bcs-yonas-maru-east-west-fibre-corridors", "facts": [], "systems": [], "note": "No data centre mentioned."}
+{"n": 269, "slug": "2026-09-26-cod-et-si-certaines-des-ressources-technologiques-dont-nous-etudiants-cher", "facts": [], "systems": [], "note": "No data centre for hire is stated."}
+{"n": 270, "slug": "2026-07-01-cod-j-ai-eu-le-plaisir-de-presenter-lugayetu-notre-plateforme-de-collecte", "facts": [], "systems": [{"system": "Centre de Donnees et Supercalculateur Lofoyi", "country_label": "COD", "class": "other", "platform": "", "owner": "Universite Nouveaux Horizons", "tiers": ""}], "note": "Nothing says the university data centre is for hire or hosts state data."}
