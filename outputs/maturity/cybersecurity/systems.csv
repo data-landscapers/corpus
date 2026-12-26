@@ -292,6 +292,8 @@ EGY,Sector CERTs and CSIRTs,Computer Emergency Readiness and Response Teams in c
 EGY,Egyptian Comprehensive Cybersecurity Framework for the Financial and Banking Sector (EG-FinCSF v2.0),الإطار المصري الشامل للأمن السيبراني للقطاع المالي والمصرفي,other,,Central Bank of Egypt,,2026-12-06-egy-youm7-cbe-financial-sector-cybersecurity-framework-v2
 EGY,Egyptian Financial Cybersecurity Framework (EG-FinCSF v2.0),EG-FinCSF v2.0,other,,Central Bank of Egypt,,2026-12-06-egy-cbe-eg-fincsf-v2
 EGY,EG CERT,EG CERT,response,,,,2026-06-21-egy-egypts-cyber-system-lofty-ambitions-but-capabilities-yet-to-be-built
+EGY,EG-CERT,Egypt,response,,,,2026-12-24-egy-six-public-universities-7-7-million-records-leak-claim
+EGY,Supreme Cybersecurity Council,Egypt,other,,,,2026-12-24-egy-six-public-universities-7-7-million-records-leak-claim
 ETH,Information Network Security Administration (INSA),Information Network Security Administration (INSA),response,,Government of Ethiopia,,2026-09-30-ethiopia-establishes-financial-sector-cybersecurity-forum-to-improve-digital-res
 ETH,Information Network Security Administration (INSA),Information Network Security Administration (INSA),response,,Government of Ethiopia,,2026-08-07-ethiopia-critical-infrastructure-cybersecurity-proclamation-insa
 ETH,National Computer Emergency Response Team (CERT),National CERT,response,,Government of Ethiopia,,2026-08-07-ethiopia-cybersecurity-proclamation-1426-insa
@@ -703,6 +705,7 @@ NAM,Nam-CSIRT,Namibia Cybersecurity Incident Response Team (Nam-CSIRT),response,
 NAM,NAM-CSIRT,NAM-CSIRT,response,,Communications Regulatory Authority of Namibia,,2026-12-17-nam-financial-fraud-n503m-2026
 NAM,Namibia Cyber Security Incident Response Team (NAM-CSIRT),Namibia Cyber Security Incident Response Team (NAM-CSIRT),response,,Communications Regulatory Authority of Namibia (CRAN),,2026-12-23-nam-namwater-cyberattack-nam-csirt
 NAM,NAM-CSIRT,Namibia Cyber Security Incident Response Team,response,,,,2026-12-24-nam-csirt-festive-season-cybersecurity
+NAM,Namibia Cybersecurity Incident Response Team,Nam-CSIRT,response,,,national,2026-12-25-nam-namwater-confirms-cyberattack
 NER,"centre national de cyber-sécurité (CNAC), with a Security Operations Centre and a CERT",Centre national de cyber-sécurité (CNAC),response,,Ministry of Communication and New Information Technologies,,2025-07-24-national-committee-critical-digital-infrastructure-lesahel
 NER,Agence Nigérienne pour la Société de l'Information (ANSI),NER,other,,State,,2025-07-25-africacert-handshake-symposium-niamey-lesahel
 NER,Centre National de Cybersécurité (CNAC),NER,response,,State (public administrative establishment),,2025-10-11-gouv-conseil-ministres-cnac-ance
