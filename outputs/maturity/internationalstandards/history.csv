@@ -103,3 +103,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-11-10,CIV,gov.standards--adoption-of-international-standards,fact,2,2,CIV-001,"CODINORM is a participating member of ISO/IEC JTC 1 (May 2026), answering question 4; question 2 is open, so the stage holds"
 2026-11-10,GHA,gov.standards--adoption-of-international-standards,fact,2,2,GHA-001,"The Ghana Standards Authority is a participating member of ISO/IEC JTC 1 (May 2026), answering question 4; question 2 is open, so the stage holds"
 2026-11-10,NGA,gov.standards--adoption-of-international-standards,fact,2,2,NGA-001,"SON is a participating member of ISO/IEC JTC 1 (November 2025 plenary, May 2026), answering question 4; question 2 is open, so the stage holds"
+2026-12-26,NGA,gov.standards--adoption-of-international-standards,fact,2,2,NGA-001,April 2026 clearance guidelines require federal IT projects to meet named ISO standards; no standard is yet shown adopted as a national one.

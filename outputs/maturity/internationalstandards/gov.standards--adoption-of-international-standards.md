@@ -237,7 +237,7 @@ Niger's standards agency was a correspondent member of ISO in 2026; no internati
 
 ### Nigeria: 2 Nascent
 
-Nigeria's standards body is an ISO member body, with 109 technical committees in 2026; no source found says which standards it has adopted.
+Federal IT projects must meet named ISO standards from 2026; no source found says Nigeria has adopted any as national standards.
 
 - ISO's member page lists the Standards Organisation of Nigeria as Nigeria's ISO member body, participating in 109 technical committees ([source, 2026](https://www.iso.org/member/1982.html)).
 

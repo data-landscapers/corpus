@@ -5,13 +5,13 @@
       "sub_indicator": "international",
       "stage": "2",
       "standing": "member",
-      "use": "",
+      "use": "writes",
       "cap": "",
       "flags": "",
       "stage_sources": "NGA-001",
-      "gaps": "No source found names an international standard on information technology or data adopted as a national standard. The participating seat on ISO/IEC JTC 1 (NGA-002, NGA-003) would answer question 4.",
-      "note": "ISO lists SON as a member body, which answers question 1, and its participating seat on ISO/IEC JTC 1 in 2025 and 2026 answers question 4. No row names an international standard on information technology or data adopted as a national one, so question 2 is unanswered and the seat cannot lift it past 2.",
-      "as_at": "2026-11-10"
+      "gaps": "No source found names an international standard on information technology or data adopted by the Standards Organisation of Nigeria as a national standard. The participating seat on ISO/IEC JTC 1 (NGA-002, NGA-003) would answer question 4, and the April 2026 clearance guidelines (NGA-004, NGA-005) question 3.",
+      "note": "ISO lists the Standards Organisation of Nigeria as a member body. Federal IT projects must meet named ISO standards under 2026 guidelines, and the body sits on the ISO/IEC information technology committee, but no source shows such a standard adopted as a national one.",
+      "as_at": "2026-12-26"
     }
   ]
 }
