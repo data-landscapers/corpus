@@ -76,3 +76,7 @@
 {"n": 211, "slug": "2026-12-19-gab-ia-huit-projets-prioritaires-2030", "facts": [], "systems": [], "note": "Health diagnosis and forest monitoring are planned projects from 2027-2028; no tool under way or in service stated."}
 {"n": 212, "slug": "2026-12-21-gab-strategie-nationale-ia-restitution", "facts": [], "systems": [], "note": "No public sector AI tool stated."}
 {"n": 215, "slug": "2026-12-22-gab-ogooue-labs-ecole-241-kids", "facts": [], "systems": [], "note": "A training programme for pupils, not an AI tool in a public sector system."}
+{"n": 217, "slug": "2026-06-01-gab-bantuvoice-mvp", "facts": [], "systems": [], "note": "No public sector tool stated."}
+{"n": 218, "slug": "2025-12-12-gab-aujourd-hui-je-peux-enfin-le-dire-officiellement-orwell-est-pret", "facts": [], "systems": [{"system": "ORWELL", "country_label": "GAB", "class": "other", "platform": "AI work assistant", "owner": "Chamberlin Dior Ebaley", "tiers": ""}], "note": "No public body is named as using or testing the tool."}
+{"n": 219, "slug": "2026-11-19-gab-pourquoi-un-etudiant-gabonais-doit-il-telecharger-les-donnees-d-un-aut", "facts": [], "systems": [], "note": "No public sector AI tool is named."}
+{"n": 220, "slug": "2026-10-28-gab-une-ia-qui-parle-fang-myene-et-punu-c-est-deja-une-realite-au-gabon", "facts": [], "systems": [], "note": "A company prototype with no public body using it; health monitoring appears only as a sales offer."}

@@ -23,10 +23,10 @@ The Continental AI Strategy asks for AI adopted in the core sectors, with nation
 | 5 Mature | 10 |
 | 4 Operating | 10 |
 | 3 Established | 20 |
-| 2 Nascent | 8 |
+| 2 Nascent | 9 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
-| No evidence | 6 |
+| No evidence | 5 |
 
 ## Countries
 
@@ -347,6 +347,12 @@ An AI tool for a public sector's system was under way in 2025; none in service i
 - The health ministry officially launched on 6 June 2025 'Guinea Salud', an AI chatbot answering the public on vaccines, medical evacuation, clinic licensing and HIV, in a pilot phase ([source, 2025-06-06](https://realequatorialguinea.com/salud/sanidad-lanza-el-asistente-digital-guinea-salud-primer-chatbot-sanitario-con-ia-de-guinea-ecuatorial/)).
 - Africanian reports that the transport and AI ministry has funded a pilot in which UNGE and INSTTIC students build and operate the country's first AI-integrated meteorological station, training starting 21 July 2025 for five months, with a nationwide network the stated goal ([source, 2025-07-21](https://africanian.com/livenews/equatorial-guinea-launches-climate-innovation-project-students-to-build-first-ai-powered-weather-station/)).
 
+### Guinea: 2 Nascent
+
+Guinea's science city was piloting AI for farm water management in 2026; no tool in service is known.
+
+- Guinea's Cite des Sciences et de l'Innovation says it is running, with the agronomy and veterinary institute of Faranah, a precision agriculture pilot using digital tools and AI to optimise water management ([source, 2026-05-25](https://www.csig.edu.gn/actualites/intelligence-artificielle-la-csig-accelere-sa-revolution-avec-le-recrutement-du-dr-djibril-diarra/)).
+
 ### Libya: 2 Nascent
 
 AI tools for education, in 2024, and economic classification, in 2026, were being developed or trialled; none in service is known.
@@ -394,12 +400,6 @@ Nothing found names AI in a sector's public system or says there is none, so no 
 Not established: Nothing found says whether a public sector's system uses AI.
 
 ### Gabon: No evidence
-
-Nothing found names AI in a sector's public system or says there is none, so no stage is set.
-
-Not established: Nothing found says whether a public sector's system uses AI.
-
-### Guinea: No evidence
 
 Nothing found names AI in a sector's public system or says there is none, so no stage is set.
 

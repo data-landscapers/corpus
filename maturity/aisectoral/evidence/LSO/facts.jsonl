@@ -53,3 +53,6 @@
 {"n": 188, "slug": "2026-12-21-the-children-southern-africa-must-listen-to", "facts": [], "systems": [], "note": "No public sector AI tool stated."}
 {"n": 189, "slug": "2026-12-21-world-bank-reviews-lesothos-digital-transformation-progress-prioritise", "facts": [], "systems": [], "note": "No sectoral AI tool is stated."}
 {"n": 191, "slug": "2026-12-24-lso-econet-ecoai-tokens", "facts": [], "systems": [], "note": "A company's product with no public body using it."}
+{"n": 193, "slug": "2026-09-08-lso-lesotho-becomes-first-to-pilot-un-blueprint-for-national-ai-and-data-s", "facts": [], "systems": [], "note": "No AI tool in a sector's system stated."}
+{"n": 194, "slug": "2025-05-03-lso-motsoalle-guiding-young-basotho-into-the-future-of-work", "facts": [], "systems": [{"system": "Motsoalle", "country_label": "LSO", "class": "other", "platform": "WhatsApp", "owner": "", "tiers": ""}], "note": "No public body is said to use Motsoalle in its work."}
+{"n": 195, "slug": "2024-11-15-lso-empowering-basotho-farmers-how-tsepang-nkoe-phali-khotso-s-ai-language", "facts": [], "systems": [], "note": "A student-built farming assistant with no public body using it."}
