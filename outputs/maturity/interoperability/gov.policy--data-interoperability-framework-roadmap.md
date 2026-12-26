@@ -21,8 +21,8 @@ The African Union's Digital Transformation Strategy asks for a framework, with i
 | Stage | Countries |
 |---|---|
 | 5 Mature | 1 |
-| 4 Operating | 3 |
-| 3 Established | 18 |
+| 4 Operating | 4 |
+| 3 Established | 17 |
 | 2 Nascent | 19 |
 | 1 Absent | 1 |
 | Unplaced | 4 |
@@ -60,6 +60,13 @@ Mozambique's 2017 decree binds all public bodies to its interoperability framewo
 - The decree applies to all public administration bodies (central, local, autarquias), obliges them to use a single interoperability platform and integrate their systems, and charges INTIC with inspecting compliance and sanctioning breaches; as_of is the publication date ([source, 2017-12-01](https://web.archive.org/web/20211209034307/https://www.intic.gov.mz/wp-content/uploads/2021/04/BR_188_I_SERIE_2017.pdf)).
 - INTIC chairman Lourino Chemane said Mozambique has completed a thorough review of the Electronic Government Systems Interoperability Regulation, which sets standards for integrating and managing public information systems; the report is dated 2025-12-05 and gives no other date ([source, 2025-12-05](https://techafricanews.com/2025/12/05/mozambique-prioritizes-data-governance-as-cornerstone-of-digital-sovereignty/)).
 - Mozambique's Council of Ministers approved the regulations on the e-government interoperability framework, which the spokesperson said apply to the entire public administration ([source, 2026-12-01](https://clubofmozambique.com/news/mozambique-cabinet-approves-ppp-concession-for-the-integrated-system-for-tax-administration/)).
+
+### Nigeria: 4 Operating
+
+From April 2026 federal IT projects are cleared against the interoperability framework; no bodies exchanging data under it are named.
+
+- NITDA issued the Nigeria e-Government Interoperability Framework (Ne-GIF), release v1.2 of August 2019 (v1.0 May 2018), under section 6(a) and (c) of the NITDA Act 2007, as the baseline framework for how MDAs' systems exchange data ([source, 2019-08](https://nitda.gov.ng/wp-content/uploads/2020/11/Ne-GIFFinal1.pdf)).
+- NITDA's 2026 guidelines require federal public institutions to obtain NITDA clearance for IT projects, assessed against instruments including the Ne-GIF ([source, 2026-04-10](https://nitda.gov.ng/documents/guidelines-for-clearance-of-information-technology-projects-by)).
 
 ### Burkina Faso: 3 Established
 
@@ -123,12 +130,6 @@ Madagascar published its interoperability framework in 2022 and made a decree on
 Mauritius issued an e-government interoperability framework in 2002; no source found says whether public bodies must follow it.
 
 - The Government of Mauritius issued version 1.0 of the Mauritius e-Government Interoperability Framework in November 2002, setting technical standards and specifications for interoperability across government information systems and data exchange between public agencies ([source, 2002-11](https://cib.govmu.org/Documents/Maintenance%20Agreement/egiframework.pdf)).
-
-### Nigeria: 3 Established
-
-Nigeria's IT agency took over a government enterprise architecture framework in March 2026; no source found says whether agencies must follow it.
-
-- TechAfrica News reports that on the handover from KOICA in March 2026 NITDA took over the Nigeria Government Enterprise Architecture (NGEA) framework, built over two and a half years with reference models and described as now operational and enabling data exchange across government agencies; the event is dated by the article's publication date, 2026-03-27 ([source, 2026-03-27](https://techafricanews.com/2026/03/27/nitda-takes-over-nigeria-government-enterprise-architecture-in-major-digital-governance-milestone/)).
 
 ### Rwanda: 3 Established
 

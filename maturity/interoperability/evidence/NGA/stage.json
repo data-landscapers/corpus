@@ -1,16 +1,17 @@
 {
- "iso3": "NGA",
- "cells": [
-  {
-   "sub_indicator": "framework",
-   "stage": "3",
-   "standing": "adopted",
-   "use": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "NGA-001",
-   "gaps": "No source found says public bodies are required to follow the framework: a decree, law, regulation or circular that makes it compulsory and names the body that enforces it.",
-   "note": "Counted from the four questions by study-ladder-interoperability.py."
-  }
- ]
+  "iso3": "NGA",
+  "cells": [
+    {
+      "sub_indicator": "framework",
+      "stage": "4",
+      "standing": "adopted",
+      "use": "required",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "NGA-004;NGA-011",
+      "gaps": "No source found since October 2023 names or counts public bodies that exchange data under the framework or are certified as meeting it.",
+      "note": "The national IT agency's April 2026 clearance guidelines require it to approve every federal IT project, assessed against instruments that include the interoperability framework, and make non-compliance a violation. No body is named as exchanging data under the framework.",
+      "as_at": "2026-12-26"
+    }
+  ]
 }
