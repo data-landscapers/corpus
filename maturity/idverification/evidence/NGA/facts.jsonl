@@ -104,3 +104,4 @@
 {"n": 349, "slug": "2026-10-01-2026-iiag-scorecard-nigeria", "facts": [], "systems": [], "note": "Index scores only; nothing on identity verification."}
 {"n": 353, "slug": "2026-12-23-wacren-bonafid-shared-identity-service", "facts": [], "systems": [], "note": "No check against the national ID stated."}
 {"n": 354, "slug": "2026-12-24-nga-nccide-phone-theft-fake-websites", "facts": [], "systems": [{"system": "Know Your Phone, Know The Owner", "country_label": "proposed NIN, IMEI and SIM ownership verification framework", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "The framework is reported approved by its proposer but not contracted, being built or piloted, and the passing mention of NIN-SIM linkage states no check in use."}
+{"n": 355, "slug": "2026-12-24-nga-tighten-the-net-on-cybercrime", "facts": [], "systems": [], "note": "Only a call to strengthen identity verification; no national ID check in service is stated."}
