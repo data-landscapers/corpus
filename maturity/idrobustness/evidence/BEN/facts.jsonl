@@ -75,3 +75,4 @@
 {"n": 374, "slug": "2026-12-18-xaf-btw-afrinic-election-36-countries-no-vote", "facts": [], "systems": [], "note": "Nothing on a national ID system."}
 {"n": 379, "slug": "2026-12-16-ben-unhcr-inclusion-numerique-refugies", "facts": [], "systems": [{"system": "public digital identification systems", "country_label": "Benin", "class": "idsystem", "platform": "", "owner": "government", "tiers": ""}], "note": "Public identification systems are mentioned without saying what they issue or check."}
 {"n": 380, "slug": "2026-12-22-gha-smart-africa-trust-alliance-ministerial-communique", "facts": [], "systems": [], "note": "National systems are mentioned only as connected to SADX; nothing on issuance, biometrics or certification."}
+{"n": 382, "slug": "2026-12-23-xwa-ghanaweb-ecowas-biometric-card-implementation", "facts": [], "systems": [], "note": "A regional card decision; nothing on Benin's ID system."}
