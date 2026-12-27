@@ -1,11 +1,11 @@
 ---
 title: Cote d'Ivoire — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: CIV
-ledger_rows: 111
+ledger_rows: 114
 not_held: 9
-record: 38e177b277b2
+record: 68828d8dee8c
 ---
 
 # News, Nov – Dec 2026
@@ -1002,6 +1002,20 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National register of digital startups (INSN-CI)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire : Les startups numériques ont désormais leur portail](https://cadreco.media/numerique/2026/cote-divoire-les-startups-numeriques-ont-desormais-leur-portail)** — CADRECO, 26 December 2026
+
+Single window for startup label and national register goes online under Law 2023-901 of November 2023.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -1521,6 +1535,42 @@ UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerato
 **[Avec Bantoo World, l’Ivoirien Inoussa Ouedraogo unifie finance, médias et services pro](https://www.wearetech.africa/fr/fils/tech-stars/avec-bantoo-world-l-ivoirien-inoussa-ouedraogo-unifie-finance-medias-et-services-pro)** — wearetech.africa, 16 December 2026
 
 A profile of the Ivorian company Bantoo World and its founder, Inoussa Ouedraogo, describes a suite of services spanning a wallet, chat, commerce and government tools. It says airtime top-up works across 900 operators.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Startup Act and digital startup label</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire : le gouvernement ouvre les candidatures au Label Startup Numérique pour accompagner les jeunes entreprises](https://afritechub.com/articles/cote-d-ivoire-le-gouvernement-ouvre-les-candidatures-au-label-startup-numerique-pour-accom-p8us7)** — Afritechub, 24 December 2026
+
+Applications open for the digital startup label and pre-label under the 2023 law.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Côte d’Ivoire : Les startups numériques ont désormais leur portail](https://cadreco.media/numerique/2026/cote-divoire-les-startups-numeriques-ont-desormais-leur-portail)** — CADRECO, 26 December 2026
+
+Summarised under [Registries](#registries).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Startup labelling platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Côte d’Ivoire : Les startups numériques ont désormais leur portail](https://cadreco.media/numerique/2026/cote-divoire-les-startups-numeriques-ont-desormais-leur-portail)** — CADRECO, 26 December 2026
+
+Summarised under [Registries](#registries).
 
 </div>
 

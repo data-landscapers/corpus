@@ -1,11 +1,11 @@
 ---
 title: Algeria — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: DZA
-ledger_rows: 86
+ledger_rows: 89
 not_held: 6
-record: fcb0b1a71f4e
+record: 59ad9e19bb42
 ---
 
 # News, Nov – Dec 2026
@@ -87,6 +87,28 @@ Algeria's communication minister briefed a committee of the National People's As
 **[مشروع وطني لتوحيد العناوين و ترقيم مداخل العمارات](https://www.aljazairalyoum.dz/%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d9%88%d8%b7%d9%86%d9%8a-%d9%84%d8%aa%d9%88%d8%ad%d9%8a%d8%af-%d8%a7%d9%84%d8%b9%d9%86%d8%a7%d9%88%d9%8a%d9%86-%d9%88-%d8%aa%d8%b1%d9%82%d9%8a%d9%85-%d9%85%d8%af%d8%a7/)** — الجزائر اليوم, 5 November 2026
 
 Al Jazair Al Youm reported, citing sources, that Algerian authorities have drafted a joint ministerial order on address signs. It would standardise street name plates, building entrance numbering and municipal addressing plans. The draft follows a government meeting on the national addressing strategy to 2030.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Prime Minister’s decision No. 482 on accepting portal documents</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Dzair Digital Services : Plus de 900 000 documents délivrés en quatre mois](https://www.jeune-independant.net/dzair-digital-services-plus-de-900-000-documents-delivres-en-quatre-mois/)** — Le Jeune Indépendant, 10 November 2026
+
+Reports 900,000+ signed documents (APS: 800,000+); 68 services, over 2m registered users.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Portail national des services numériques : les documents délivrés sont acceptés et reconnus dans les démarches administratives](https://news.radioalgerie.dz/fr/node/98725)** — Radio Algérienne, 11 November 2026
+
+APS account: e-documents accepted by administrations; over 800,000 signed documents, 68 services.
 
 </div>
 
@@ -570,6 +592,20 @@ Summarised under [Data Storage](#data-storage).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Health ministry data centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[أيت مسعودان: قطاع الصحة يولي أهمية بالغة لتحديث ورقمنة مسار تحويل المرضى](https://news.radioalgerie.dz/ar/node/102281)** — Radio Algérienne, 24 December 2026
+
+Health minister cites 45-plus digital platforms, a ministry data centre and patient-transfer digitisation.
+
+</div>
+
+</div>
+
 ### Technical Capacity
 
 <div class="monthly-story" markdown="1">
@@ -924,6 +960,14 @@ Algeria's national property directorate, DGDN, launched a new version of the Fad
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Foncier en Algérie : les documents téléchargés en ligne certifiés électroniquement](https://www.tsa-algerie.com/foncier-en-algerie-les-documents-telecharges-en-ligne-certifies-electroniquement/)** — TSA, 15 November 2026
+
+Domain directorate e-signs downloaded land documents, giving them legal value without printing.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1035,6 +1079,28 @@ Algeria's health minister told health establishments in December 2026 to put the
 **[Environment: Launch of Digital Platform to Strengthen Local Authorities' Household Waste Management Capacities](https://news.radioalgerie.dz/fr/node/102123)** — Radio Algérienne, 22 December 2026
 
 Algeria's environment ministry gave local authorities a national platform to monitor household waste treatment sites in real time, in December 2026. It was developed with the High Commission for Digitalisation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National SCADA remote supervision of water infrastructure</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Hydraulique : Bouzegza plaide pour la valorisation des compétences algériennes](https://capdz.dz/archives/27295)** — CapDZ, 26 December 2026
+
+Ministry casts its Algerian-developed SCADA system as a gain for national digital sovereignty.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Les fuites d'eau sous surveillance numérique](https://new.horizons.dz/nationale/les-fuites-deau-sous-surveillance-numerique)** — Horizons, 26 December 2026
+
+SCADA to spread across water networks from 2027, with interoperability and cybersecurity requirements.
 
 </div>
 

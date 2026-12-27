@@ -1,11 +1,11 @@
 ---
 title: Malawi — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: MWI
-ledger_rows: 67
-not_held: 28
-record: b8d25bb0369c
+ledger_rows: 70
+not_held: 27
+record: cfdbdccea792
 ---
 
 # News, Nov – Dec 2026
@@ -158,6 +158,14 @@ UNICEF said children from seven Southern African countries presented recommendat
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Maseru Declaration: nine SADC countries pledge to protect children online](https://lesothotribune.co.ls/maseru-declaration-sadc-child-online-protection/)** — Lesotho Tribune, 13 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Nine southern African countries signed the Maseru Declaration on protecting children online, at a meeting on 4 and 5 December 2026. It calls for stronger laws, accountable technology companies and easier ways for children to report abuse.
+
+</div>
+
 </div>
 
 ### Public debate and participation in policymaking
@@ -193,6 +201,20 @@ Malawi launched its 2026-2029 Open Government Partnership National Action Plan i
 **[From Ethiopia to Malawi: CSM Tech Takes Its E-Commerce Model into Southern Africa](https://nsearchives.nseindia.com/corporate/CSMTECH_01122026201755_CSM_Press_Release_Malawi.pdf)** — CSM Technologies Limited, 1 December 2026
 
 CSM Technologies announced on 1 December 2026 two Malawi government contracts worth US$810,000. They cover a national e-commerce platform and ICT infrastructure for Malawi Posts Corporation. The African Development Fund finances them under the DFIC Project. Award and signing dates are not stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SPARK PHC Africa regional health programme, Malawi participation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa](https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa)** — World Bank Group, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+US$2.1bn regional programme for ten first states; Uganda first with US$410m incl. digital supply chains.
 
 </div>
 
@@ -336,6 +358,20 @@ Regulators, operators and police discussed mobile cybersecurity in Africa in Nai
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Attacks on the banking sector</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Malawi banks warn of cyber attacks and urge customers to protect PINs and OTPs](https://www.nyasatimes.com/malawi-banks-warn-of-cyber-attacks-and-urge-customers-to-protect-pins-and-otps/)** — Nyasa Times, 26 December 2026
+
+Bankers' association confirms attacks on the sector, says impact within banks' risk-bearing capacity.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -379,6 +415,20 @@ The World Food Programme advertised a consultancy on 14 December 2026 to link Ma
 **[Malawi’s Nzika digital ID bounced at the bank](https://malawi24.com/2026/11/09/malawis-nzika-digital-id-bounced-at-the-bank/)** — Malawi24, 9 November 2026
 
 Some Malawian banks are refusing the Nzika digital ID wallet, Zodiak Online reported on 9 November 2026. The wallet launched on 16 September 2026. The Bankers Association of Malawi says it is still a pilot with one bank. The National Registration Bureau promised it the card's validity but set no compliance deadline.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Elephant Bet identity and age verification against the national register</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Elephant Bet turns to NRB over bettors](https://malawi24.com/2026/12/26/elephant-bet-turns-to-nrb-over-bettors/)** — Malawi24, 26 December 2026
+
+Betting firm seeks automatic age checks against national ID records; bureau yet to respond.
 
 </div>
 

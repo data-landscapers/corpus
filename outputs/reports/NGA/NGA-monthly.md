@@ -1,11 +1,11 @@
 ---
 title: Nigeria — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: NGA
-ledger_rows: 252
+ledger_rows: 261
 not_held: 7
-record: a0048dca2372
+record: b44877635707
 ---
 
 # News, Nov – Dec 2026
@@ -1596,6 +1596,34 @@ Nigeria's electoral commission asked the communications regulator on 21 December
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">FlexMobile virtual mobile network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[FlexMobile Unveiled in Lagos as Government and Industry Stakeholders Champion Greater Competition in Nigeria’s Telecoms Sector](https://techtrends.africa/flexmobile-unveiled-in-lagos-as-government-and-industry-stakeholders-champion-greater-competition-in-nigerias-telecoms-sector/)** — TechTrends Africa, 25 December 2026
+
+Hazon-built virtual operator unveiled in Lagos on 23 December 2026; no launch date given.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN and Airtel network-sharing agreement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Network Sharing Between African Telecoms: A Win for Coverage or a Competition Risk?](https://techtrends.africa/network-sharing-between-african-telecoms/)** — TechTrends Africa, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Analyst: sharing can widen rural coverage but needs wholesale access and coverage conditions.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -1702,6 +1730,14 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[The rooms where Nigeria's digital economy lives](https://techcabal.com/2026/12/26/inside-nigerias-data-centres/)** — TechCabal, 26 December 2026
+
+On tour before the 1 January localisation date, spare Lagos data centre capacity and concentration risk.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1713,6 +1749,90 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[CBN, NITDA, NIBSS assess local data centres ahead of January 1 deadline](https://thesun.ng/cbn-nitda-nibss-assess-local-data-centres-ahead-of-january-1-deadline/)** — The Sun (Nigeria), 22 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">21st Century Technologies Tier IV data centre</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[The rooms where Nigeria's digital economy lives](https://techcabal.com/2026/12/26/inside-nigerias-data-centres/)** — TechCabal, 26 December 2026
+
+Summarised under [Data Storage](#data-storage).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Africa Data Centres LOS1 Lagos</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[The rooms where Nigeria's digital economy lives](https://techcabal.com/2026/12/26/inside-nigerias-data-centres/)** — TechCabal, 26 December 2026
+
+Summarised under [Data Storage](#data-storage).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Realty LKK2 Lagos data centre</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[The rooms where Nigeria's digital economy lives](https://techcabal.com/2026/12/26/inside-nigerias-data-centres/)** — TechCabal, 26 December 2026
+
+Summarised under [Data Storage](#data-storage).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Equinix LG4 Lagos data centre</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[The rooms where Nigeria's digital economy lives](https://techcabal.com/2026/12/26/inside-nigerias-data-centres/)** — TechCabal, 26 December 2026
+
+Summarised under [Data Storage](#data-storage).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Equinix LG5 Lagos data centre</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[The rooms where Nigeria's digital economy lives](https://techcabal.com/2026/12/26/inside-nigerias-data-centres/)** — TechCabal, 26 December 2026
+
+Summarised under [Data Storage](#data-storage).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Open Access Data Centres Lagos expansion</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[The rooms where Nigeria's digital economy lives](https://techcabal.com/2026/12/26/inside-nigerias-data-centres/)** — TechCabal, 26 December 2026
+
+Summarised under [Data Storage](#data-storage).
 
 </div>
 
@@ -4373,6 +4493,20 @@ Nigeria's North East Development Commission is seeking consultants to establish 
 **[Nigeria publishes the cocoa price, puts it on the farmer’s receipt](https://www.vanguardngr.com/2026/12/nigeria-publishes-the-cocoa-price-puts-it-on-the-farmers-receipt/)** — Vanguard, 25 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
 
 Summarised under [Open data](#open-data).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NiMet-TAHMO regional weather-intelligence sharing framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NiMet and TAHMO develop framework to strengthen weather intelligence sharing across West Africa](https://techreviewafrica.com/news/9028/nimet-and-tahmo-develop-framework-to-strengthen-weather-intelligence-sharing-across-west-africa)** — Tech Review Africa, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+Discussions on a regional upper-air data and early-warning framework, ECOWAS advocacy proposed.
 
 </div>
 

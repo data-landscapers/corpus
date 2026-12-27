@@ -1,11 +1,11 @@
 ---
 title: Egypt — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: EGY
-ledger_rows: 169
+ledger_rows: 172
 not_held: 27
-record: d359f8adb033
+record: 59944fb6cad9
 ---
 
 # News, Nov – Dec 2026
@@ -1198,6 +1198,20 @@ GPX Global Systems agreed to sell its Egyptian data centre business to Raya Data
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Unawarded digital and AI infrastructure projects, HSBC count</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Global businesses and investors identify Egypt as a growing infrastructure opportunity](https://www.zawya.com/en/press-release/research-studies/global-businesses-and-investors-identify-egypt-as-a-growing-infrastructure-opportunity-3085737)** — HSBC, 21 December 2026
+
+96% of US investors surveyed rate Egypt attractive; US$109.5bn in unawarded infrastructure projects.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Central bank classification of bank data for cloud use</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1523,6 +1537,14 @@ Egypt's Financial Regulatory Authority sandbox extended by three months the live
 **[4 موافقات جديدة دفعة واحدة.. الرقابة المالية توسع خريطة الفينتك فى مصر](https://www.youm7.com/story/2026/12/24/4-موافقات-جديدة-دفعة-واحدة-الرقابة-المالية-توسع-خريطة-الفينتك/7667191)** — Youm7, 24 December 2026
 
 Egypt's Financial Regulatory Authority approved four companies to use financial technology in non-bank finance, Youm7 reported on 24 December 2026. The approvals cover custody, securities and bond brokerage and consumer finance. The firms will use outside providers for electronic or digital identity verification.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[الرقابة المالية توافق لأربع شركات على مزاولة أنشطتها باستخدام التكنولوجيا المالية](https://fra.gov.eg/fra_news/%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d9%85%d8%a7%d9%84%d9%8a%d8%a9-%d8%aa%d9%88%d8%a7%d9%81%d9%82-%d9%84%d8%a3%d8%b1%d8%a8%d8%b9-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%b9%d9%84%d9%89/)** — Financial Regulatory Authority (Egypt), 24 December 2026
+
+Regulator names firms: Astoul units and Aman verify through V-Lens, Lime through Valify, under Law 5 of 2022.
 
 </div>
 
@@ -2512,6 +2534,14 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 <p class="monthly-story__name">ICT sector growth and share of GDP</p>
 
+<div class="bulletin-item" markdown="1">
+
+**[وزير الاتصالات: مستهدفات القطاع في مؤتمر إطلاق البرنامج الوطني للتحول الاقتصادي](https://mcit.gov.eg/ar/Media_Center/Press_Room/Press_Releases/121743)** — Ministry of Communications and Information Technology (Egypt), 24 December 2026
+
+Ministry primary: digital exports US$7.4bn to US$12bn and 5-7 large data centres targeted by 2030.
+
+</div>
+
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[وزير الاتصالات: نستهدف زيادة عدد خدمات «مصر الرقمية» إلى 500 خدمة](https://www.almasryalyoum.com/news/details/4447499)** — Al-Masry Al-Youm, 24 December 2026
@@ -2639,6 +2669,20 @@ Aqar Exit, an Egyptian property resale platform founded in July 2026, has launch
 **[L’Égyptien Abdallah Elshabrawy adapte le quotidien arabe en jeux de simulation et puzzle](https://www.wearetech.africa/fr/fils/tech-stars/l-egyptien-abdallah-elshabrawy-adapte-le-quotidien-arabe-en-jeux-de-simulation-et-puzzle)** — wearetech.africa, 18 December 2026
 
 A profile published on 18 December 2026 covers Egyptian developer Abdallah Elshabrawy, who founded FitNot Games in 2019. The studio makes mobile games drawing on Arab daily life, including a puzzle about administrative errands.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Creativa digital innovation centres</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[وزير الاتصالات: مستهدفات القطاع في مؤتمر إطلاق البرنامج الوطني للتحول الاقتصادي](https://mcit.gov.eg/ar/Media_Center/Press_Room/Press_Releases/121743)** — Ministry of Communications and Information Technology (Egypt), 24 December 2026
+
+Summarised under [ICT Industry](#ict-industry).
 
 </div>
 
@@ -2805,6 +2849,20 @@ Egypt's communications ministry and Healthcare Authority trained 108 authority l
 **[وزير الاتصالات: زيادة الصادرات الرقمية إلى 12 مليار دولار بحلول 2030](https://www.youm7.com/story/2026/12/24/وزير-الاتصالات-زيادة-الصادرات-الرقمية-إلى-12-مليار-دولار-بحلول/7667452)** — Youm7, 24 December 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI Ambassadors programme (National Telecommunication Institute)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[المعهد القومي للاتصالات يطلق مستوى جديدا من برنامج "سفراء الذكاء الاصطناعي"](https://www.maspero.eg/economy/2026/12/26/1017411/%D8%A7%D9%84%D9%85%D8%B9%D9%87%D8%AF-%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A-%D9%84%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%8A%D8%B7%D9%84%D9%82-%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A7-%D9%85%D9%86-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%B3%D9%81%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A)** — National Media Authority (Maspero), 26 December 2026
+
+New AI Ambassadors level teaches data protection, ethics and verification; registration to 9 January 2027.
 
 </div>
 

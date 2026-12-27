@@ -1,11 +1,11 @@
 ---
 title: South Africa — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: ZAF
-ledger_rows: 198
+ledger_rows: 202
 not_held: 14
-record: b04c3cafd39d
+record: 4877b8b1c404
 ---
 
 # News, Nov – Dec 2026
@@ -415,6 +415,20 @@ South Africa's regulator ICASA seized Jozi FM's broadcasting equipment under a c
 **[Icasa seizes Jozi FM equipment in compliance crackdown](https://www.timeslive.co.za/tshisa-live/2026-12-21-icasa-seizes-jozi-fm-equipment-in-compliance-crackdown/)** — TimesLIVE (Sunday Times), 21 December 2026
 
 ICASA seized Jozi FM's equipment on 21 December 2026, using a court order obtained on 18 December. The regulator had announced on 12 December that it would act over continuing compliance failures. The station keeps its licence.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Operator association exemption to share infrastructure planning data</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Network Sharing Between African Telecoms: A Win for Coverage or a Competition Risk?](https://techtrends.africa/network-sharing-between-african-telecoms/)** — TechTrends Africa, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Analyst: sharing can widen rural coverage but needs wholesale access and coverage conditions.
 
 </div>
 
@@ -2336,6 +2350,14 @@ South Africa's Home Affairs said on 2 December 2026 that Smart ID replacement po
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[919 SA bank branches now offer walk-in Smart IDs as green ID book phase-out looms](https://iol.co.za/technology/2026-12-24-919-sa-bank-branches-now-offer-walk-in-smart-ids-as-green-id-book-phase-out-looms/)** — IOL, 24 December 2026
+
+Passports at 561 branches; over 1m Smart ID applications in eight months; green ID book ends 2027-28.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2824,6 +2846,34 @@ Lekker AI, a South African firm founded in 2025, offers retailers a tool that sh
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Shoprite Pixie shopping assistant</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Cart To Growth: South Africa's E-Commerce Market Picks Up Speed](https://www.forbesafrica.com/focus/upfront/2026/12/25/the-cart-to-growth-south-africas-e-commerce-market-picks-up-speed)** — Forbes Africa, 25 December 2026
+
+Online retail forecast near R159bn for 2026; Takealot's first record trading profit; grocers adopt AI.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Woolworths W.CHEF food assistant</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[The Cart To Growth: South Africa's E-Commerce Market Picks Up Speed](https://www.forbesafrica.com/focus/upfront/2026/12/25/the-cart-to-growth-south-africas-e-commerce-market-picks-up-speed)** — Forbes Africa, 25 December 2026
+
+Summarised under [AI](#ai).
+
+</div>
+
+</div>
+
 ### ICT Industry
 
 <div class="monthly-story" markdown="1">
@@ -2995,6 +3045,20 @@ TechCabal profiled Matthew Rolls, founder of PocketCare, a South African platfor
 **[Celebrating South Africa's AI founders to close 2026](https://blog.google/intl/en-africa/company-news/outreach-and-initiatives/celebrating-south-africas-ai-founders-to-close-2026/)** — Google Africa, 21 December 2026
 
 Google said in December 2026 that 15 South African AI start-ups had completed the third cohort of its accelerator. They were chosen from more than 1,000 applicants, with up to R1 million each in equity-free funding.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Grindstone Ventures seed-to-Series-A fund</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Second Cheque Problem: Getting Follow-On Funding in Africa](https://techtrends.africa/getting-follow-on-funding-in-africa/)** — TechTrends Africa, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Only 10 of 105 African startups seeded in 2022 had raised a Series A 34 months later, per Condia.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Cameroon — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: CMR
-ledger_rows: 68
+ledger_rows: 71
 not_held: 4
-record: 699e55673305
+record: 089ca98591f5
 ---
 
 # News, Nov – Dec 2026
@@ -1385,6 +1385,48 @@ A notice dated 14 December 2026 shows Cameroon's transport ministry has awarded 
 **[Cameroon Awards CFA 142 Million Contract for New Road Transport Licensing System](https://www.businessincameroon.com/public-management/1812-17422-cameroon-awards-cfa-142-million-contract-for-new-road-transport-licensing-system)** — Business in Cameroon, 18 December 2026
 
 Cameroon awarded Douala firm SERVOO a CFA 142.4 million contract to build a licensing system for road transport operators and vehicles. The award notice, dated 14 December 2026, allows 12 months. The work falls under the Douala–N'Djamena corridor project.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">fneconnect job-matching platform (National Employment Fund)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fneconnect : le PADESCE dote le FNE d’une vitrine numérique pour booster l’emploi](https://laminute.info/2026/12/24/fneconnect-le-padesce-dote-le-fne-dune-vitrine-numerique-pour-booster-lemploi/)** — Laminute.info, 24 December 2026
+
+Job-matching platform with employer identity checks and offline mode; code and databases handed to the state.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CISOP professional information and guidance platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Access To Employment Opportunities: Vocational Councillors Acquire Digital Skills](https://www.cameroon-tribune.cm/article.html/83936/en.html/access-employment-opportunities-vocational-councillors-acquire-digital-skills)** — Cameroon Tribune, 25 December 2026
+
+Guidance counsellors trained on CISOP platform in Yaoundé, 23 December 2026; free lede only.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Third phase of the COLEPS electronic procurement project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cameroun-Corée du Sud: Sur la même lancée](https://www.cameroon-tribune.cm/article.html/83918/en.html/cameroun-coree-du-sud-sur-la-meme-lancee)** — Cameroon Tribune, 25 December 2026
+
+COLEPS phase III raised with Korea's ambassador on 21 December 2026; no amount stated.
 
 </div>
 
