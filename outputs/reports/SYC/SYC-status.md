@@ -98,7 +98,7 @@ The digital lines the state finances itself come to SCR 215.4 million proposed f
 
 [Hytera and Cable & Wireless Seychelles signed a memorandum of understanding at Mobile World Congress on 4 March 2025](https://www.developingtelecoms.com/telecom-technology/wireless-networks/18097-hytera-and-cws-aim-to-drive-digital-transformation-in-seychelles.html). [It covers a resilient, redundant emergency-communications network able to keep working through a disaster](https://www.developingtelecoms.com/telecom-technology/wireless-networks/18097-hytera-and-cws-aim-to-drive-digital-transformation-in-seychelles.html). No value, timetable or build commitment has been published, and no deployment has been found.
 
-[In June 2026 Seychelles announced it would bring India's Unified Payments Interface into service by the end of the year](https://africabusinessinsight.com/seychelles-upi-launch-2026/). [The Central Bank, local financial institutions and NPCI International are to implement it](https://africabusinessinsight.com/seychelles-upi-launch-2026/). [The target date is not an obligation](https://africabusinessinsight.com/seychelles-upi-launch-2026/). Neither agreement binds either side to spend, build or deliver.
+[In June 2026 Seychelles announced it would bring India's Unified Payments Interface into service by the end of the year](https://africabusinessinsight.com/seychelles-upi-launch-2026/). [The Central Bank, local financial institutions and NPCI International are to implement it](https://africabusinessinsight.com/seychelles-upi-launch-2026/). Neither agreement binds either side to spend, build or deliver.
 
 ### New investments
 <!-- finance.new -->
