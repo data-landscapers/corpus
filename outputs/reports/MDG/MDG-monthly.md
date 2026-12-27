@@ -1,11 +1,11 @@
 ---
 title: Madagascar — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: MDG
-ledger_rows: 51
+ledger_rows: 54
 not_held: 4
-record: 29e4fa5c6980
+record: 3ed926848fc0
 ---
 
 # News, Nov – Dec 2026
@@ -14,6 +14,8 @@ record: 29e4fa5c6980
 
 <nav class="article-toc monthly-toc" aria-label="Sections in this report">
 <a href="#governance">Governance</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#finance">Finance</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -229,6 +231,28 @@ A Public Citizen review examines the data sharing agreements 17 countries signed
 **[Lutte contre la cybercriminalité : les députés adoptent la Convention de Hanoï](https://www.assemblee-nationale.mg/fr/article/lutte-contre-la-cybercriminalite-les-deputes-adoptent-la-convention-de-hanoi/)** — Assemblée nationale de Madagascar, 8 December 2026
 
 Madagascar's National Assembly passed a bill on 8 December 2026 authorising ratification of the UN Convention against Cybercrime. The convention was signed in Hanoi in October 2025.
+
+</div>
+
+</div>
+
+## Finance
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
+<a href="#new-investments">New investments</a>
+</nav>
+
+### New investments
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SPARK PHC Africa regional health programme, Madagascar participation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa](https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa)** — World Bank Group, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+US$2.1bn regional programme for ten first states; Uganda first with US$410m incl. digital supply chains.
 
 </div>
 
@@ -450,6 +474,20 @@ Madagascar's central bank and financial institutions warned on 14 December 2026 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Katalaogy catalogue of interoperable state services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Après RAHAKA, place à KATALAOGY](https://fr.linkedin.com/posts/ugd-mg_interop%C3%A9rabilit%C3%A9-govtech-dpi-activity-7536859358177947648-Q_Pj)** — Unité de Gouvernance Digitale, 10 December 2026
+
+Catalogue of interoperable state services launched 10 December 2026; exchanges run over RAHAKA on X-Road.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Toamasina port community system (SPAT)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -473,6 +511,20 @@ Madagascar's Toamasina port authority has hired Atsatel for about three months t
 **[IDENTITÉ NUMÉRIQUE – Près de sept millions de personnes enrôlées dans le cadre du projet “Izaho Tokana”](https://www.2424.mg/identite-numerique-pres-de-sept-millions-de-personnes-enrolees-dans-le-cadre-du-projet-izaho-tokana)** — 2424.mg, 4 November 2026
 
 Madagascar's interior minister said on national television on 1 November 2026 that just under seven million adults have completed biometric enrolment under Izaho Tokana, the unique digital identifier project. Phase 2.0 resumed in September 2026 under the DECIM project, after PRODIGY closed in June. It begins in 16 districts and aims for 10 million enrolled by July 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Digital Trust Authority (ANCN) and accreditation of trust service providers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Webinaire Officiel ANCN | La signature électronique à Madagascar](https://fr.linkedin.com/posts/ugd-mg_confiancenum%C3%A9rique-esignature-pkimg-activity-7530955892696158208-uWTF)** — Unité de Gouvernance Digitale, 24 November 2026
+
+UGD, as national digital trust authority, briefs would-be trust service providers on 1 December 2026.
 
 </div>
 

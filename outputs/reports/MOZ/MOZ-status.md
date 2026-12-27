@@ -1,12 +1,12 @@
 ---
 title: Mozambique: status report
-compiled: 2026-12-25
+compiled: 2026-12-27
 place: MOZ
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-28
 intersections_read: 8
-sources_cited: 315
+sources_cited: 317
 sections_written: 39
 not_established: 1
 acquire_lines: 48
@@ -285,6 +285,8 @@ In 2025 [the startups a commercial tracker lists for Mozambique](https://dealroo
 
 [MSource laid the first stone of a US$3 million phone and laptop assembly plant on 22 December 2025, with an initial capacity of 80,000 units a month](https://www.diarioeconomico.co.mz/2025/12/22/negocios/industria/msource-lanca-primeira-fabrica-de-equipamentos-electronicos-avaliada-em-3-m-em-mocambique/). [In 2024 telecommunications, computer and information services ran a deficit of US$118.4 million, on credits of US$9.1 million](https://www.bancomoc.mz/media/d0vj54g1/relat%C3%B3rio-anual-bop-pii%5F2024%5Fv01.pdf).
 
+[On 23 November 2026 the French software group Cegid opened a new Maputo office, joining the teams of its Primavera and PHC brands, with a training centre](https://maputoagora.com/article/cegid-abre-escritorio-em-maputo-e-aposta-na-formacao-para-acelerar-digitalizacao). [About 50 partners in the country install its business-management software](https://maputoagora.com/article/cegid-abre-escritorio-em-maputo-e-aposta-na-formacao-para-acelerar-digitalizacao).
+
 ### Innovation ecosystem
 <!-- tech.innovate -->
 
@@ -437,4 +439,4 @@ In September 2026 [ATDI set a government data centre and a sovereign cloud among
 
 [In July 2026 CEDSIF, the finance ministry's systems centre, tendered for backup power at its secondary data centre for critical financial systems](https://360mozambique.com/tenders/construction-of-a-facility-to-supply-ups-batteries-installed-at-the-secondary-data-center-for-cedsif-ip/). [The e-government institute INAGE built CloudGov, a file-storage and sharing system for public institutions, in 2020](https://web.archive.org/web/20250421095033/https://www.inage.gov.mz/?p=2697). The identity and travel-document system runs under [an eight-year concession awarded to Muhlbauer in 2018](https://www.muehlbauer.de/company/press/press-releases/2020/mozambique-id-secure-document-news/). Whether the state holds its source code, or can exit the concession, had not been found as at September 2026. The data jurisdiction, portability and exit terms of that concession had not been published as at September 2026. Nor had those of the December 2025 data-sharing agreement with the United States.
 
-[In February 2026 INTIC signed a memorandum with Brazil's National Institute of Information Technology on accreditation, audit and training for operating a Mozambican root certification authority](https://intic.gov.mz/intic-e-iti-brasil-assinam-memorando-de-entendimento-para-cooperar-na-area-de-certificacao-digital-em-mocambique/).
+[In February 2026 INTIC signed a memorandum with Brazil's National Institute of Information Technology on accreditation, audit and training for operating a Mozambican root certification authority](https://intic.gov.mz/intic-e-iti-brasil-assinam-memorando-de-entendimento-para-cooperar-na-area-de-certificacao-digital-em-mocambique/). [From 5 to 16 October 2026 a team from INTIC and ATDI trained with that institute in Brasília](https://intic.gov.mz/formacao-no-brasil-reforca-competencias-de-mocambique-em-infra-estruturas-de-chaves-publicas/).
