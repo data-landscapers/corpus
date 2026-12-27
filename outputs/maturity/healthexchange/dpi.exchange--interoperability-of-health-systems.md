@@ -168,6 +168,7 @@ Tunisia's health identifier programme exchanged data between medical institution
 The national health record and laboratory system exchanged requests and results in 2024; no third system exchanging data is reported.
 
 - The SmartCare electronic health record and the DISA Labs laboratory information system exchange lab requests and results electronically, the integration having been deployed to all SmartCare Plus and Pro sites, says Resource.SmartCare ([source, 2024-06-25](https://smartcarezambia.io/smartcare-disa-integration-is-now-live/)).
+- A job advertisement says S4D Consulting, supported by the Gates Foundation, is helping Zambia's Ministry of Health operationalise the National Health Intelligence Center platform, with Year 1 integrations to be designed for eLMIS, the ZAMMSA warehouse system, SmartCare, DHIS2 and ZNPHI data ([source, 2026-12-24](https://bmpublishers.org/news/s4d-consulting-seeks-architecture-and-integration-engineer-for-zambias-national-health-intelligence-center/)).
 
 ### Zimbabwe: 3 Established
 

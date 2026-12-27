@@ -24,3 +24,7 @@ MOZ,Autoridade Certificadora Raiz de Moçambique,Root Certification Authority of
 MOZ,Sistema de Certificação Digital de Moçambique (SCDM),SCDM,authentication,,,,2026-12-23-moz-intic-conselho-consultivo-balanco-2026
 MOZ,Sistema de Certificação Digital de Moçambique (SCDM),Sistema de Certificação Digital de Moçambique,authentication,,INTIC,,2026-12-23-moz-intic-sistema-certificacao-digital-assinaturas
 MOZ,Serviço de Assinaturas Electrónicas,Serviço de Assinaturas Electrónicas,authentication,,INTIC,,2026-12-23-moz-intic-sistema-certificacao-digital-assinaturas
+MOZ,Sistema de Certificação Digital de Moçambique (SCDM),MOZ,authentication,,INTIC,State Root Certification Authority; second-tier certification bodies to be accredited,2026-12-25-moz-ceadigilaw-digital-certification-system
+MOZ,Serviço de Assinaturas Electrónicas,MOZ,authentication,,,,2026-12-25-moz-ceadigilaw-digital-certification-system
+MOZ,Sistema de Certificação Digital de Moçambique (SCDM),MOZ,authentication,,INTIC,,2026-10-08-moz-formacao-no-brasil-reforca-competencias-de-mocambique-em-infra-estrutu
+MOZ,Assinador Digital,MOZ,authentication,,INTIC,,2026-10-08-moz-formacao-no-brasil-reforca-competencias-de-mocambique-em-infra-estrutu

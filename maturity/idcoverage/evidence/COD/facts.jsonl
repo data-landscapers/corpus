@@ -57,3 +57,9 @@
 {"n": 287, "slug": "2026-12-10-cod-rdc-pass-enrolement-medd", "facts": [], "systems": [], "note": "No count or share of people enrolled."}
 {"n": 289, "slug": "2026-12-14-cod-carte-identite-ppp-15-ans-margins", "facts": [], "systems": [], "note": "No count or share of Congolese enrolled is given."}
 {"n": 290, "slug": "2026-12-14-drc-awards-15-year-national-id-card-production-contract-to-margins-id-group", "facts": [], "systems": [], "note": "No count or share of people enrolled."}
+{"n": 296, "slug": "2026-12-18-cod-rdc-les-operations-didentification-de-la-population-lancees-dans-quatr", "facts": [], "systems": [], "note": "Pilot enrolment has started; no count or share of people enrolled."}
+{"n": 297, "slug": "2026-12-18-cod-identification-de-la-population-jacquemain-shabani-mise-sur-la-synergi", "facts": [], "systems": [{"system": "Fichier général de la population", "country_label": "RDC", "class": "idsystem", "platform": "", "owner": "ONIP", "tiers": ""}], "note": "An intended ONIP and CENI cooperation; no count or share of people enrolled."}
+{"n": 299, "slug": "2026-12-17-cod-rdc-le-nord-kivu-sans-acte-de-naissance-depuis-plus-d-une-annee-enfant", "facts": [], "systems": [], "note": "No count or share of national ID holders or of births and deaths registered."}
+{"n": 300, "slug": "2026-01-01-cod-the-operating-company-for-the-integrated-single-window-for-foreign-tra", "facts": [], "systems": [], "note": "No count or share of people holding a national ID is given."}
+{"n": 304, "slug": "2026-12-21-biometricupdate-drc-resumes-national-id-enrolment", "facts": [], "systems": [], "note": "Enrolment has just begun; no count or share is given."}
+{"n": 306, "slug": "2026-01-01-cod-rdcpass", "facts": [], "systems": [], "note": "Gives no count or share of people enrolled."}

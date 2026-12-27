@@ -298,6 +298,7 @@ DZA,Icosnet data centres (Algiers and Oran),datacenters à Alger et Oran,datacen
 DZA,"Centre de données dédié à l'intelligence artificielle, Oran",Algeria,datacentre,,,,2026-12-14-dza-echo-souverainete-numerique-centres-de-donnees
 DZA,Algerian National Center for Digital Services,Algeria,other,,government,,2026-12-15-dza-benmouloud-apn-digital-transformation
 DZA,Ayrad,Algeria,other,sovereign cloud,Ayrad,,2026-12-17-xaf-agis-algiers-ai-sovereignty-cloud-cost
+DZA,Ministry of Health data centre,data centre at Ministry of Health level,other,,Ministry of Health,,2026-12-24-dza-sante-numerisation-transfert-des-malades
 EGY,Telecom Egypt Regional Data Hub (RDH1),RDH1,datacentre,,Telecom Egypt,,2026-08-28-fintechgate-telecom-egypt-rdh2-data-centre
 EGY,Telecom Egypt Regional Data Hub (RDH2),RDH2,other,,Telecom Egypt,"Uptime Tier III design certificate, Nov 2024; not yet in service",2026-08-28-fintechgate-telecom-egypt-rdh2-data-centre
 EGY,Telecom Egypt Regional Data Center Hub (RDH),RDH,datacentre,,Telecom Egypt,,2026-07-17-telecom-egypt-cancels-helios-data-center-stake-sale
@@ -549,6 +550,7 @@ KEN,Konza Data Centre,KEN,other,,,,2026-09-10-ken-today-undp-kenya-and-the-techn
 KEN,Konza Technopolis national data centre,Kenya,other,,,,2026-12-11-ken-le-kenya-renforce-la-cooperation-avec-seoul-pour-developper-ses-villes
 KEN,"National Data Centre, Konza Technopolis",Kenya,datacentre,,government,Tier III,2026-12-15-kenya-un-african-role-global-ai-rules
 KEN,Konza National Data Centre,KEN,datacentre,,,,2026-12-18-ken-konza-power-water-ppp-data-centre
+KEN,Tivaterra Kilifi data-centre park (planned),Kenya,other,,Tivaterra Limited,,2026-12-26-kilifi-data-centre-ndii-defends-water-power-land
 LBR,LIBTELCO data centre,LIBTELCO data centre,datacentre,,LIBTELCO,,2013-11-20-fahnbulleh-engineering-failure-of-libtelco
 LBR,CBL data centre (Virginia),,other,,Central Bank of Liberia,,2013-11-20-fahnbulleh-engineering-failure-of-libtelco
 LBR,NASSCorp data centre,,other,,NASSCorp,,2013-11-20-fahnbulleh-engineering-failure-of-libtelco
@@ -703,6 +705,7 @@ MWI,TNM data centres,existing data centres,other,,TNM,,2026-12-09-mwi-namalomba-
 MWI,TNM data centres,Malawi,other,,TNM,,2026-12-09-mwi-tnm-ai-credit-scoring-mobile-loans
 MWI,TNM data centres (Lilongwe and Blantyre),two major data centres in Lilongwe and Blantyre,other,,TNM,,2026-12-09-mwi-ai-summit-growth-policy
 MWI,National Data Centre,Malawi,other,,,,2026-08-30-mwi-malawi-advances-digital-transformation-and-national-ai-strategy
+MWI,"National Data Center, Lilongwe",national data center,other,,government,,2026-03-24-mwi-digital-malawi-acceleration-project-dmap-stakeholder-engagement-worksh
 NAM,Armada,Armada datacentre,datacentre,,Paratus,,2026-06-15 Namibia encouraged by Angola on datacentre establishment
 NAM,Virtual Space Data Centre,Virtual Space Data Centre,datacentre,,Airbus and Namibia University of Science & Technology,,2026-06-15 Namibia encouraged by Angola on datacentre establishment
 NAM,National Data Centre (planned),national datacentre,other,,Government of Namibia,,2026-06-15 Namibia encouraged by Angola on datacentre establishment
@@ -965,6 +968,8 @@ SEN,Public data centres (three),SEN,datacentre,,Sénégal numérique,,2026-12-09
 SLE,ECOWAS Data Embassy,ECOWAS Data Embassy,other,data centre (planned),"Ministry of Communication, Technology and Innovation",,2026-11-18-sle-afdb-750000-ecowas-data-embassy
 SOM,Dalkom Somalia colocation and web hosting service,SOM,other,,,,2026-08-29-dalkom-somalia-disaster-recovery
 SOM,"Hormuud Telecom data centres (11, 10 MW combined)",Somalia,other,,Hormuud Telecom,,2025-11-27-som-garowe-hormuud-oped-solar-data-centres
+SOM,Dalkom Somalia data centre,Somalia,datacentre,,Dalkom Somalia,,2026-12-26-somalia-begins-licensing-companies-holding-personal-data
+SOM,Dalkom Somalia data centre in Mogadishu,Somalia,datacentre,,Dalkom Somalia,,2026-12-26-somalia-dpa-first-private-sector-registration-dalkom
 SSD,"Trinity Technologies Tier 2 Datacenter, Hai Malakal, Juba",Datacenter,datacentre,,Trinity Technologies Limited,,2026-08-29-trinity-technologies-datacentre-about
 SSD,Digitel South Sudan local hosting and data centre services,South Sudan,datacentre,,Digitel South Sudan,,2026-12-09-ssd-one-nation-one-digital-classroom-south-sudan-expands-access-to-educati
 STP,INIC hosting service (Alojamento Web),STP,other,,"INIC (Instituto de Inovação e Conhecimento), state",,2026-01-01-inic-sao-tome-alojamento-web-soberania-territorio-nacional

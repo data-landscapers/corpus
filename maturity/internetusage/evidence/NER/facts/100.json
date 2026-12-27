@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-07-ner-niger-telecoms-turnaround",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Niger Telecoms mobile internet subscribers",
+   "country_label": "256,221 mobile internet subscribers, 3% of the market, end 2025",
+   "class": "other",
+   "platform": "",
+   "owner": "Niger Telecoms",
+   "tiers": ""
+  }
+ ],
+ "note": "Only operator subscription counts and market shares; no share of people using the internet."
+}

@@ -1,6 +1,6 @@
 # E-commerce legislation: e-commerce law
 
-*As at 2026-09-30.*
+*As at 2026-12-27.*
 
 ## The norm
 
@@ -20,15 +20,23 @@ Chapter I of the Malabo Convention sets rules for electronic commerce, contracts
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 3 |
+| 5 Mature | 4 |
 | 4 Operating | 18 |
-| 3 Established | 26 |
+| 3 Established | 25 |
 | 2 Nascent | 5 |
 | 1 Absent | 0 |
 | Unplaced | 1 |
 | No evidence | 1 |
 
 ## Countries
+
+### Cape Verde: 5 Mature
+
+Cape Verde's regulator made rules for qualified signature providers in 2025 and accredited SISP under them in 2026; other providers are not known.
+
+- ARME's deliberation applies Decree-Law 27/2023 of 20 October, which governs qualified trust services for electronic signatures and makes ARME the accrediting authority ([source, 2023-10-20](https://boe.incv.cv/Bulletins/DownloadAct?id=114931)).
+- ARME states that Deliberations 21, 22 and 23/CA/2025 of 26 February approved regulations on conformity assessment, physical security and requirements for qualified trust service providers, giving effect to the legal regime ([source, 2025-02-26](https://boe.incv.cv/Bulletins/DownloadAct?id=114931)).
+- Under Decree-Law 27/2023, ARME's board granted SISP qualified status for its remote qualified electronic signature service, valid for three years ([source, 2026-10-07](https://boe.incv.cv/Bulletins/DownloadAct?id=114931)).
 
 ### Morocco: 5 Mature
 
@@ -192,8 +200,9 @@ Uganda's 2011 Electronic Transactions Act and its 2013 regulations are in force;
 
 ### Angola: 3 Established
 
-Angola's 2011 presidential decree on information society services covers e-signatures and contracts; no rules made under it are known, and a 2026 regime awaits enactment.
+Angola brought an electronic signature law into force in 2026, adding to a 2011 decree; no rules made under either are known.
 
+- Expansão reports that Presidential Legislative Decree 14/26 of 29 October, setting the legal regime for electronic signature and digital certification with legal recognition of remote transactions, is already in force ([source, 2026-10-29](https://www.expansao.co.ao/angola/detalhe/assinatura-electronica-ja-tem-lei-mas-ainda-falta-criar-condicoes-para-funcionar-75895.html)).
 - Presidential Decree 202/11, published in Diario da Republica I Serie no. 139 on 22 July 2011, approves Angola's Regulation on Information Society Technologies and Services, which covers information society services, electronic documents and legal acts (qualified electronic signature, certification, electronic contracts) and electronic advertising, and enters into force 30 days after publication; the excerpt held is truncated before the signature and contract articles ([source, 2011-08](https://lex.ao/docs/presidente-da-republica/2011/decreto-presidencial-n-o-202-11-de-22-de-julho/)).
 
 ### Botswana: 3 Established
@@ -202,14 +211,6 @@ Botswana's 2014 electronic communications and transactions act has been in force
 
 - The document's capture note records the Act as in force since 1 April 2016, citing BOCRA; the Act's own text says only that commencement is on notice ([source, 2016-04-01](https://www.bocra.org.bw/sites/default/files/documents/Electronic-Communications-and-Transactions-Act-2014.pdf)).
 - Parliament of Botswana enacted the Electronic Communications and Transactions Act, 2014 (Act No. 14), assented 14 May 2014, giving electronic communications, contracts and signatures legal effect and covering online consumer protection; commencement was by ministerial Order in the Gazette ([source, 2014-05-14](https://www.bocra.org.bw/sites/default/files/documents/Electronic-Communications-and-Transactions-Act-2014.pdf)).
-
-### Cape Verde: 3 Established
-
-Cape Verde's 2023 electronic documents law is in force; in December 2026 its regulator authorised SISP for remote signatures; no rules under it are known.
-
-- The Secretary of State for the Digital Economy, Pedro Lopes, cited Cape Verde's modern laws on data protection and digital transactions among its regulatory progress; the document gives no law name or date, so the date used is its publication date, 2025-07-31 ([source, 2025-07-31](https://www.wearetech.africa/en/fils-uk/news/public-management/cape-verde-ramps-up-digital-start-up-ecosystem-to-boost-economy)).
-- Cabo Verde's 2023 law regulating the validity, effect and evidentiary value of electronic documents, and recognising electronic identification, is the basis under which SISP was granted remote electronic signature status ([source, 2026-12-01](https://www.asemana.cv/index.php/atualidade/103188-sisp-autorizada-a-gerir-assinaturas-eletronicas-remotas-em-cabo-verde)).
-- Cabo Verde's regulator granted SISP a three-year status to manage remote electronic signatures under the 2023 electronic documents law, published in the Boletim Oficial ([source, 2026-12-01](https://www.asemana.cv/index.php/atualidade/103188-sisp-autorizada-a-gerir-assinaturas-eletronicas-remotas-em-cabo-verde)).
 
 ### Central African Republic: 3 Established
 

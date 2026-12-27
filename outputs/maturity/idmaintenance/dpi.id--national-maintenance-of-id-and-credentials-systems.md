@@ -163,7 +163,7 @@ The national authority ran the ID system day to day in 2026; no source found say
 
 ### Djibouti: 3 Established
 
-The national authority ran the ID system day to day in 2026; no source found says who maintains it.
+The national authority ran the ID system in 2026; a supplier maintains the Mobile ID software, and who maintains the register is not known.
 
 - The DGPF's own agents run enrolment, checks and duplicate resolution on the national register, according to the head of its central NNI service ([source, 2026-07-23](https://www.lanation.dj/carte-nationale-didentite-biometrique-dans-les-coulisses-de-la-nouvelle-identite-nationale/)).
 - The DGPF, through its director, says it issues the biometric national ID card across the territory since 2025 and runs the enrolment centres and mobile biometric teams itself ([source, 2025](https://www.lanation.dj/notre-vision-est-de-faire-de-la-direction-generale-de-la-population-et-de-la-famille-une-administration-entierement-modernisee-interconnectee-et-proche-des-citoyens-abdi-abdillahi-obsie/)).
@@ -282,11 +282,12 @@ The national authority ran the ID system day to day in 2024; no source found say
 
 ### Sierra Leone: 3 Established
 
-Sierra Leone's registration authority ran the ID system in 2026; national staff maintaining and upgrading it is not known.
+Sierra Leone's registration authority ran the ID system in 2026 and sought to leave vendor-dependent systems; who maintains it is not known.
 
 - NCRA's Director-General says the integrated registration and identity management system is managed in its entirety by the NCRA under the 2016 Act ([source, 2026-08-17](https://sierraleoneconcordtimes.com/93-of-sierra-leone-registered-with-unique-nins-2/)).
 - Biometric Update reports that Sierra Leone's identity system is managed by the National Civil Registration Authority, which is responsible for civil registration and ID services ([source, 2024-04-11](https://www.biometricupdate.com/202404/sierra-leone-putting-digital-id-at-the-center-of-its-digital-transformation-agenda)).
 - The NCRA has developed the National Biometric Identity Management System and a Tier III data centre and operates an eKYC platform, per its Director-General ([source, 2026-08-05](https://sierraloaded.sl/news/ncra-urges-identity-approach-sierra-leones/)).
+- The NCRA Director-General said the Authority manages the national identity system under the 2016 Act and employs nearly 700 permanent professional staff, while seeking resources to move from vendor-dependent systems to MOSIP ([source, 2026-08-05](https://thecalabashnewspaper.com/archives/63084)).
 
 ### South Africa: 3 Established
 

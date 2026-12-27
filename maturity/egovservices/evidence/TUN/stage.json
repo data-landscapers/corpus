@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "eservices",
-      "stage": "4",
+      "stage": "5",
       "services": "inservice",
       "gateway": "single",
-      "usage": "",
+      "usage": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "TUN-004;TUN-003",
-      "gaps": "No source found gives users, applications or transactions through a national portal.",
-      "note": "The national playbook presents e-bawaba.tn as the citizen's access point, signed in through E-Houwiya across many ministries (TUN-004). The 2023/24 online school registration figure is the education system's, not the portal's, so not 5.",
-      "as_at": "2026-11-03"
+      "stage_sources": "TUN-004;TUN-003;TUN-030",
+      "gaps": "No count of users or transactions through the citizen portal later than June 2024 is found.",
+      "note": "The citizen portal e-bawaba reaches services of many ministries with one digital identity. A communication technologies ministry spokeswoman said in June 2024 that more than 100,000 civil-status extracts had been obtained online through it, which publishes its use.",
+      "as_at": "2026-12-27"
     }
   ]
 }

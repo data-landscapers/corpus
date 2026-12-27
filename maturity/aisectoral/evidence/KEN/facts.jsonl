@@ -302,3 +302,5 @@
 {"n": 1080, "slug": "2026-03-31-ken-kenyan-ai-startup-bets-on-local-dialects-as-proof-gap-remains", "facts": [], "systems": [], "note": "The only deployment is at a savings and credit cooperative, not a public body."}
 {"n": 1081, "slug": "2026-03-04-ken-bridging-the-digital-language-divide-through-research-and-innovation", "facts": [], "systems": [], "note": "University datasets; no AI tool in a public body's work."}
 {"n": 1082, "slug": "2026-12-24-xaf-african-tech-policy-wrap-2026", "facts": [], "systems": [], "note": "No sectoral AI tool stated."}
+{"n": 1085, "slug": "2026-12-26-kenya-and-finland-strengthen-cooperation-on-global-internet-and-artifi", "facts": [], "systems": [], "note": "No AI tool in any public sector system is mentioned."}
+{"n": 1086, "slug": "2026-12-26-kenya-reviews-future-ready-education-initiative-to-prepare-schools-for", "facts": [], "systems": [{"system": "Future Ready Education Initiative", "country_label": "Kenya", "class": "other", "platform": "", "owner": "Ministry of Education", "tiers": ""}], "note": "An initiative under review to prepare schools for AI; no AI tool being built, piloted or in use in a public sector system."}

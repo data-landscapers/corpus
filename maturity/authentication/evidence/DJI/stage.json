@@ -9,10 +9,10 @@
       "remote": "wallet",
       "cap": "",
       "flags": "",
-      "stage_sources": "DJI-004;DJI-003",
-      "gaps": "",
-      "note": "Rebuild: Mobile ID, launched in February 2026, lets citizens authenticate and do procedures remotely (DJI-004), and partner administrations use its authentication (DJI-003). Top rung.",
-      "as_at": "2026-10-22"
+      "stage_sources": "DJI-004;DJI-003;DJI-014",
+      "gaps": "The supplier describes Mobile ID as still in a pilot phase ahead of full rollout (DJI-016), against the Interior Ministry's and ANSIE's accounts of it in service. No figure for users is held.",
+      "note": "The Interior Ministry and the national information systems agency describe Mobile ID in service for online authentication, which outweighs the supplier's undated statement that it is still a pilot.",
+      "as_at": "2026-12-27"
     }
   ]
 }

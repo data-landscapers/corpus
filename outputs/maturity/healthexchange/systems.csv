@@ -335,6 +335,7 @@ SWZ,Client Management Information System (CMIS),Eswatini,other,open-source elect
 SWZ,DHIS2,Eswatini,other,,,,2026-05-01-eswatini-annual-results-report-2025-who
 SWZ,CMIS,Eswatini,other,,Ministry of Health,,2025-02-01-eswatini-annual-report-health-2025
 SWZ,National Health Intelligence Platform,NHIP,exchange,,Ministry of Health,,2026-11-16-new-health-platform-to-help-govt-anticipate-medicine-stockouts-eswatin
+SWZ,Mchumanisi (proposed National Data Exchange Platform),SWZ,other,,Government of Eswatini,,2026-07-22-mchumanisi-data-exchange-platform
 SYC,eHIS (electronic health information system),Seychelles,other,,Ministry of Health,,2022-01-01-seychelles-nhsp-strategic-direction-six-data
 SYC,eHIS,Seychelles,other,,Ministry of Health,,2023-07-01-moh-annual-performance-report-2022
 TCD,Dossier Médical Électronique (DME),Chad,exchange,,Ministère de la Santé Publique et de la Prévention,,2026-04-17-hisp-rwanda-tchad-dossier-medical-electronique
@@ -407,6 +408,7 @@ ZMB,eLMIS,Zambia,other,,,,2025-11-21-zambia-zm-core-fhir-implementation-guide
 ZMB,iHRIS,Zambia,other,,,,2025-11-21-zambia-zm-core-fhir-implementation-guide
 ZMB,SmartCare,Zambia,other,SmartCare Plus and SmartCare Pro,Ministry of Health with IHM Southern Africa,,2024-06-25-zmb-smartcare-disa-integration-live
 ZMB,DISA Labs,Zambia,other,laboratory information system,,,2024-06-25-zmb-smartcare-disa-integration-live
+ZMB,National Health Intelligence Center (NHIC),National Health Intelligence Center,exchange,,Ministry of Health,,2026-12-24-zmb-s4d-national-health-intelligence-center-interoperability
 ZWE,Zimbabwe Core IG (ZWCore),Zimbabwe,other,HL7 FHIR 4.0.1,Ministry of Health and Child Care,,2026-06-15-zimbabwe-core-fhir-implementation-guide
 ZWE,Impilo EMR (Patient Health ID namespace),Zimbabwe,other,,Ministry of Health and Child Care,,2026-06-15-zimbabwe-core-fhir-implementation-guide
 ZWE,national health information exchange platform,Zimbabwe,exchange,,Ministry of Health and Child Care,,2025-08-01-global-fund-zimbabwe-digital-health-case-study

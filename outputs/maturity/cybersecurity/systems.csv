@@ -177,6 +177,7 @@ CMR,ANTIC,national cybersecurity agency ANTIC,other,,,,2026-09-25-cmr-laws-befor
 CMR,ANTIC,National Agency for Information and Communication Technologies,response,,,,2026-11-02-cmr-cameroon-finds-3-914-fintech-security-vulnerabilities-after-earlier-au
 CMR,ANTIC,ANTIC,response,,Government of Cameroon,,2025-11-13-cmr-agence-de-regulation-des-marches-publics-projet-d-acceleration-de-la-t
 CMR,CIRT-CM,CIRT-CM (ANTIC),response,,ANTIC,,2026-12-13-cmr-hyflock-claim-ministry-of-defence
+CMR,ANTIC,ANTIC,response,,State,,2024-10-01-cmr-antic-showcases-doc-uthantic-a-solution-for-preventing-document-forger
 COD,Agence nationale de cybersécurité,Agence nationale de cybersécurité,response,,,,2026-07-30-rdc-chaine-responsabilite-visible-cybersecurite
 COD,Conseil national de cybersécurité,Conseil national de cybersécurité,other,,,,2026-07-30-rdc-chaine-responsabilite-visible-cybersecurite
 COD,Agence nationale de cybersécurité,Agence nationale de cybersécurité,response,,,,2026-09-29-cod-depeche-kibassa-bilan-un-an-transformation-numerique
@@ -562,6 +563,7 @@ MAR,DGSSI,DGSSI,response,,Government of Morocco,,2026-12-16-mar-telquel-kettani-
 MAR,Directorate General of Information Systems Security (DGSSI),Directorate General of Information Systems Security (DGSSI),response,,,,2026-12-17-mar-mwn-kabir-cybersecurity-opinion
 MAR,Direction générale de la sécurité des systèmes d'information (DGSSI),Direction générale de la sécurité des systèmes d'information (DGSSI),other,,,,2026-12-23-mar-ledesk-rahhou-coupole-securite-donnees
 MAR,DataProtect security operations centre (SOC),Morocco,other,,DataProtect (Maroc Telecom acquiring),,2026-12-23-mar-maroc-telecom-acquires-dataprotect
+MAR,DGSSI,General Directorate of Information Systems Security (DGSSI),response,,National Defence Administration,,2026-04-01-mar-barid-al-maghrib-wins-approval-for-national-digital-time-stamping
 MDG,CIRT (national Computer Incident Response Team),Madagascar,response,,,,2025-12-19-ecofin-madagascar-cybersecurity-strategy-groundwork
 MDG,CIRT (Computer Incident Response Team),Madagascar,response,,,,2025-12-16-madagascar-launches-drafting-national-cybersecurity-strategy
 MDG,CIRT,Madagascar,response,,,,2025-12-15-cybersecurite-strategie-nationale-midi
@@ -673,6 +675,7 @@ MWI,Computer Emergency Response Team,Malawi CERT,response,,,,2026-06-08-mwi-mala
 MWI,Malawi Computer Emergency Response Team (mwCERT),Malawi,other,,MACRA,,2026-10-27-mwi-national-cyber-drill-and-conference-2026-day-2-conference
 MWI,Malawi Computer Emergency Response Team (MwCERT),Malawi Computer Emergency Response Team (MwCERT),response,,MACRA,,2026-03-24-mwi-mps-trained-on-data-protection-and-cyber-laws
 MWI,Computer Emergence Response Team,Macra's Computer Emergence Response Team,response,,Malawi Communications Regulatory Authority,,2025-12-08-mwi-harassers-silence-women-online
+MWI,MCERT,Malawi Computer Emergency Response Team,response,,,,2026-03-24-mwi-digital-malawi-acceleration-project-dmap-stakeholder-engagement-worksh
 NAM,NAM-CSIRT,Namibia,response,,Communications Regulatory Authority of Namibia (CRAN),national,2026-10-03-nam-technews-cran-appoints-nam-csirt-executive
 NAM,NAM-CSIRT,Namibia,response,,Communications Regulatory Authority of Namibia (CRAN),national,2026-09-20-nam-namibian-ransomhouse-ndf-hack-cybercrime-bill
 NAM,NAM-CSIRT,Namibia,response,,Communications Regulatory Authority of Namibia (CRAN),national,2026-09-20-nam-technews-defence-ministry-ransomware
@@ -896,6 +899,7 @@ TCD,ANSICE,ANSICE (National Agency for Computer Security and eCertification),res
 TCD,ANSICE,Agence nationale de sécurité informatique et de certification électronique,response,,Government of Chad,,2026-02-16-tcd-l-assemblee-nationale-approuve-la-reforme-de-l-ansice-un-pas-vers-le-n
 TCD,ANSICE,Chad,response,,Ministry of Public Security and Immigration,,2025-12-15-tcd-securite-informatique-gal-hissein-gueillet-hemchi-nomme-dg-de-l-ansice
 TCD,ANSICE,National Agency for Information Security and Electronic Certification,other,,Government of Chad,,2026-10-27-tcd-digital-rights-chad
+TCD,ANSICE,Agence Nationale pour la Sécurité Informatique et la Certification Électronique (ANSICE),response,,,,2026-06-01-tcd-ansice
 TGO,ANCy (National Cybersecurity Agency),Togo,response,,Government of Togo,,2026-09-03-tgo-ancy-cybersecurity-talent-pool
 TGO,CERT.tg (Centre national de reponse aux incidents de cybersecurite),Togo,response,,,,2026-08-20-savoirnews-togo-cert-tg-piratage-comptes-en-ligne
 TGO,CERT.tg,Togo,response,,Cyber Defense Africa,,2026-07-29-palakiyem-assih-chairman-cyber-defense-africa
@@ -927,6 +931,7 @@ TGO,mFIN-CERT.tg,mFIN-CERT.tg,other,,ANCy with Cyber Defense Africa,,2026-12-14-
 TGO,National Cybersecurity Agency (ANCy),ANCy,response,,,,2026-12-15-tgo-mfin-cert-cybersecurity-center-microfinance
 TGO,mFIN-CERT.tg,mFIN-CERT.tg,other,,ANCy and Cyber Defense Africa,,2026-12-15-tgo-mfin-cert-cybersecurity-center-microfinance
 TGO,CERT.tg,Centre national de réponse aux incidents de cybersécurité (CERT.tg),response,,,,2026-12-24-tgo-cert-tg-faux-sms-infraction-routiere
+TGO,Africa Cyber Hub,Africa Cyber Hub (ACH),other,,,,2026-12-24-tgo-africa-cyber-hub-recrute-directeur-general
 TUN,ANSI,ANSI,response,,,,2026-08-07-tunisia-cyberattacks-ransomware-surge-economiste-maghrebin
 TUN,ANCS,ANCS,response,,,,2026-09-29-tun-challenges-cybersecurite-deux-circulaires
 TUN,ANCS,ANCS,response,,,,2026-09-22-tun-cybersecurite-circulaire-entreprises-publiques
@@ -997,6 +1002,8 @@ ZMB,Cyber Security Agency,Zambia Cyber Security Agency,response,,Office of the P
 ZMB,Zambia Cyber Security Agency,Zambia Cyber Security Agency,response,,government,,2025-10-07-zmb-zambia-new-laws-to-strengthen-cybersecurity-and-cybercrime-capacities
 ZMB,Zambia Cyber Security Agency,Zambia Cyber Security Agency (ZCSA),response,,,,2026-12-14-zmb-zcsa-castlerat-malware-alert
 ZMB,Zambia Cyber Security Agency,Zambia Cyber Security Agency (ZCSA),response,,,,2026-12-12-zmb-zcsa-statement-immigration-system-security
+ZMB,Zambia Cyber Security Agency,Zambia Cyber Security Agency (ZCSA),response,,,,2026-12-26-zmb-hackers-hijack-govt-websites
+ZMB,Zambia Cyber Security Agency,Zambia Cyber Security Agency (ZCSA),response,,,,2026-12-26-zmb-hackers-target-govt-websites-term-limits-protest
 ZWE,National CIRT (ITU project 9ZIM17008),Zimbabwe national CIRT at POTRAZ,response,,POTRAZ,,2026-08-08-itu-project-9zim17008-zimbabwe-national-cirt-establishment
 ZWE,National Cybersecurity Authority of Zimbabwe (proposed),National Cybersecurity Authority,response,,Ministry of ICT,,2026-07-02-zimbabwe-cybersecurity-authority-strategy-finalising
 ZWE,"National Cyber Incident Response Team (CIRT), to be operationalised within 12 months",National CIRT,response,,,,2026-07-02-zimbabwe-cybersecurity-authority-strategy-finalising

@@ -167,3 +167,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-12,BEN,dpi.id--robustness-of-system,review,3,4,BEN-026;BEN-027;BEN-002,"WURI-Bénin's held enrolment procedures, never read, say the register's ABIS checks every new record's fingerprints and portrait for uniqueness."
 2026-12-19,COD,dpi.id--robustness-of-system,fact,2,2,COD-032;COD-012;COD-005;COD-010;COD-004,Identification for the population file began on 17 December 2026 in four pilot communes of Kinshasa.
 2026-12-19,LBR,dpi.id--robustness-of-system,fact,3,3,LBR-029;LBR-008;LBR-005,The Senate passed the OeSD identification concession by 18 December 2026; nothing says it is yet implemented.
+2026-12-27,COD,dpi.id--robustness-of-system,fact,2,2,COD-032;COD-012;COD-005;COD-010;COD-004,"The RDCPASS app listing calls it an official digital identity. It shows no identities issued beyond the first phase, so the stage stays at 2."

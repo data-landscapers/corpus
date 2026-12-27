@@ -53,3 +53,6 @@
 {"n": 176, "slug": "2026-12-21-sdn-national-number-accepted-as-entry-document", "facts": [], "systems": [], "note": "Nothing on who operates, maintains or owns the ID system."}
 {"n": 177, "slug": "2026-10-01-2026-iiag-scorecard-sudan", "facts": [], "systems": [], "note": "Nothing on who runs the ID system."}
 {"n": 179, "slug": "2026-12-21-sdn-identity-card-foreign-nationals-of-sudanese-origin", "facts": [], "systems": [{"system": "Passports and Civil Registry Authority systems and databases", "country_label": "SDN", "class": "other", "platform": "", "owner": "Passports and Civil Registry Authority", "tiers": ""}], "note": "Restored systems and databases are not identified as the national ID system, and nothing is said on who maintains or owns them."}
+{"n": 180, "slug": "2026-12-24-xaf-independentng-young-entrepreneurs-afcfta-digital", "facts": [], "systems": [], "note": "Nothing on the ID system."}
+{"n": 181, "slug": "2026-04-28-sdn-sudapass-apps-on-google-play", "facts": [], "systems": [], "note": "The listing names the app's developer but says nothing about who operates, maintains or owns the national ID system or its platform."}
+{"n": 182, "slug": "2026-12-25-sdn-egovernment-ranking-digital-recovery-opinion", "facts": [], "systems": [], "note": "Nothing on who operates, maintains or owns the national ID system."}

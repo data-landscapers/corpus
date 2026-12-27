@@ -1,16 +1,17 @@
 {
- "iso3": "AGO",
- "cells": [
-  {
-   "sub_indicator": "law",
-   "stage": "3",
-   "standing": "in-force",
-   "reach": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "AGO-004",
-   "gaps": "No source found names a decree, regulation or order made under the law.",
-   "note": "Counted from the four questions by study-ladder-ecommercelaw.py."
-  }
- ]
+  "iso3": "AGO",
+  "cells": [
+    {
+      "sub_indicator": "law",
+      "stage": "3",
+      "standing": "in-force",
+      "reach": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "AGO-007;AGO-004",
+      "gaps": "No source found names a decree, regulation or order made under the 2011 decree or the 2026 legislative decree.",
+      "note": "Presidential Legislative Decree 14/26 of 29 October 2026, on electronic signatures and digital certification, is in force alongside the 2011 decree. No decree, regulation or order made under either has been found, so the stage does not rise.",
+      "as_at": "2026-12-27"
+    }
+  ]
 }

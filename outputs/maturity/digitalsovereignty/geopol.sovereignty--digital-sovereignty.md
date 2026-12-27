@@ -214,6 +214,7 @@ Keeping state data under national control was a stated goal in 2026; a rule in f
 
 Malawi hosts ministries' systems in its national data centre; no rule on state data is in force.
 
+- The workshop deck says the project is to support migration of government data from deteriorated ministry and agency server rooms to the national data centre in Lilongwe, to ensure safe hosting ([source, 2026-03-24](https://api.pppc.mw/api/download/801)).
 - The Department of e-Government, through the PPPC with World Bank DIGMAP funding, reported the Government Data Centre in Lilongwe 77 percent complete, to consolidate government-wide systems under one roof with Blantyre as backup, due December 2024 ([source, 2024-10-31](https://digmap.pppc.mw/government-data-centre-project-completion-at-77/)).
 
 ### Mali: 2 Nascent

@@ -9,10 +9,10 @@
       "linked": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "LBY-001",
+      "stage_sources": "LBY-001;LBY-002",
       "gaps": "No source found since October 2023 says a registry or programme exchanges data in use.",
-      "note": "Rebuild: in July 2025 the ministry followed up activation of the grant's electronic link with the Civil Status Authority (LBY-001). The link is not stated to be in use, so not 3.",
-      "as_at": "2026-11-13"
+      "note": "In February 2025 the ministry said its link with the Civil Status Authority was complete and would help in paying the grant, and in July 2025 it was following up activation. No source says the link is in use, so stage 3 is not met.",
+      "as_at": "2026-12-27"
     }
   ]
 }

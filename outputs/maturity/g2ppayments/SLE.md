@@ -6,7 +6,7 @@
 
 **Main streams.** These [NaCSA payments](<https://web.archive.org/web/20260719023846/https://www.nacsa.gov.sl/post/economic-inclusion-grants-empower-falaba-sle-3-7-million-worth-of-businesses-created-and-recalibrat>) are social transfers, one main stream. No source found since October 2023 shows civil service salaries or pensions paid digitally.
 
-**Linked to ID.** No source found since October 2023 says government payments are checked against the national ID or a social registry. The nearest fact found is [NaCSA's July 2026 grants paid through Afrimoney](<https://web.archive.org/web/20260719023846/https://www.nacsa.gov.sl/post/economic-inclusion-grants-empower-falaba-sle-3-7-million-worth-of-businesses-created-and-recalibrat>).
+**Linked to ID.** In August 2026 the Director-General of the civil registration authority said [the Ministry of Finance already uses the National Identification Number to verify the payroll](<https://thecalabashnewspaper.com/archives/63084>).
 
 ***Also on file***. None found.
 

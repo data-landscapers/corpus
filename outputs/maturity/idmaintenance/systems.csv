@@ -19,6 +19,7 @@ BFA,Registre de l'identifiant unique,Burkina Faso,idsystem,,Ministry of Digital 
 BFA,Identifiant unique électronique de la personne physique,Burkina Faso,idsystem,,,,2026-11-13-bfa-identifiant-unique-electronique-la-primature-dans-la-dynamique
 BFA,Carte d'Identité Biométrique de l'AES (CIB-AES),BFA,idsystem,,Office National d'Identification (ONI),,2026-04-17-bfa-les-references-de-la-cib-aes
 BFA,Carte Nationale d'Identité Burkinabè (CNIB),Burkina Faso,idsystem,,Office national d'identification (ONI),,2025-01-02-bfa-bilan-2024-de-loni-plus-de-1-4-million-de-cnib-et-96-000-passeports-de
+BFA,Carte d'identité biométrique de l'Alliance des États du Sahel (CIB-AES),Burkina Faso,idsystem,,Office national d'identification (ONI),,2026-12-26-tuy-les-populations-de-bereba-fortement-mobilisees-pour-lenrolement-a
 BWA,Omang,Botswana,idsystem,,Ministry of Labour and Home Affairs,,2026-07-29-botswana-national-id-replacement-delays
 BWA,Public Key Infrastructure,Botswana,other,,Directorate of Intelligence and Security,,2026-07-30-botswana-p423m-pki-project-collapse
 BWA,Omang,BWA,idsystem,,Ministry of Labour and Home Affairs,,2026-03-02 Botswana - Minister envisions reforms to boost service delivery (digital Omang)
@@ -74,6 +75,7 @@ CPV,Autentika,Cabo Verde,other,,Estado de Cabo Verde,email and password; CMDCV; 
 CPV,Cartão Nacional de Identificação (CNI),Cabo Verde,idsystem,,,,2026-01-01-cabo-verde-autentika-plataforma-identidade-electronica-autenticacao
 CPV,Chave Móvel Digital de Cabo Verde (CMDCV),Cabo Verde,other,,,,2026-01-01-cabo-verde-autentika-plataforma-identidade-electronica-autenticacao
 CPV,Cartao Nacional de Identificacao Eletronico,Cabo Verde,idsystem,,INCV (Imprensa Nacional de Cabo Verde),,2025-09-26-cpv-incv-inicia-producao-de-documentos-eletronicos-de-identificacao
+DJI,Mobile ID,Djibouti,idsystem,Digital Partners,State of Djibouti,,2026-01-01-dji-national-identity-credential
 EGY,National ID System (national number project),EGY,idsystem,,Civil Status Organization,,2024-01-01-egypt-national-id-system-citc
 EGY,national ID,Egypt,other,,,,2026-08-13-egypt-expands-biometric-sim-registration-after-identity-misuse-case
 EGY,EMIS portal online application (emis.gov.eg),Egypt,other,emis.gov.eg,Ministry of Education and Technical Education,,2025-05-17-egy-moe-online-registration-kindergarten-primary-2025
@@ -237,6 +239,7 @@ SLE,national ID system,Sierra Leone,idsystem,MOSIP,,,2026-08-06-sierra-leone-con
 SLE,Sierra Leone digital identity platform,Sierra Leone,idsystem,Sign / Bhutan NDI open-source framework,"Ministry of Communication, Technology and Innovation",,"2026-07-08 Sierra Leone partners with Bhutan, Sign on digital identity platform"
 SLE,National Identification Number and National ID card,SLE,idsystem,,NCRA,,2026-09-18-sle-calabash-ncra-identity-day-inmates
 SLE,National Identification Management System (IDMS),SLE,idsystem,,NCRA,,2024-10-24-sle-ncra-restores-national-automated-biometric-identification-system-servi
+SLE,National Biometric Identity Management System,Sierra Leone,idsystem,,National Civil Registration Authority,,2026-08-07-sle-sierra-leone-must-build-dpi-on-legal-identity-and-institutional-collab
 SOM,eAqoonsi,Somalia,idsystem,,NIRA,,2026-09-20-som-hiiraan-national-id-1-5-million
 SOM,National ID (NIRA),Somalia,idsystem,,National Identification and Registration Authority,,2026-09-19-som-sonna-national-identification-week-2026
 SOM,National Identification and Registration Authority identity number,Somalia,idsystem,,National Identification and Registration Authority,,2026-09-09-som-somalidigest-nira-id-behind-every-social-media-account
@@ -247,6 +250,7 @@ SOM,National Identification System,Somalia,idsystem,,NIRA,,2026-02-26-som-direct
 SOM,Somali National ID system,Somalia,idsystem,,NIRA,,2026-01-15-som-from-exclusion-to-identity
 SOM,National ID system (NIRA),SOM,idsystem,,NIRA,,2026-09-01-som-somalia-to-link-government-payroll-to-national-id-system-in-bid-to-tig
 SOM,Hubiye,Somalia,idsystem,,National Identification and Registration Authority,,2026-12-21-som-dawan-somalia-payment-rails-papss
+SOM,National Identification System,SOM,idsystem,,NIRA,,2026-10-07-som-nira-participates-in-world-bank-scaled-up-project-closing-ceremony
 SSD,Personal identity card (Butaka Shakhsia),South Sudan,idsystem,,"Directorate of Civil Registry, Nationality, Passport and Immigration (DNPI)",,"2026-01-16 Juba - Passport, ID card issuance resumes"
 SSD,National ID,South Sudan,idsystem,,"Directorate of Civil Registry, Nationality, Passports and Immigration",,2026-08-04-immigration-directorate-launches-school-based-national-id-registration
 SSD,National ID,South Sudan,idsystem,,"Directorate of Civil Registry, Nationality, Passport and Immigration",,2026-08-04-school-based-national-id-registration-launched
@@ -307,6 +311,7 @@ ZAF,Smart ID card,South Africa,idsystem,,Department of Home Affairs,,2026-08-05-
 ZAF,Home Affairs National Identification System (HANIS),ZAF,idsystem,,Department of Home Affairs,,2026-07-21-zaf-question-nw3745-to-the-minister-of-home-affairs
 ZAF,National Population Register,ZAF,idsystem,,Department of Home Affairs,,2026-08-06-zaf-question-nw3221-to-the-minister-of-home-affairs
 ZAF,Smart ID Card,South Africa,idsystem,,Department of Home Affairs,,2026-12-10-zaf-home-affairs-extends-smart-id-card-hours-this-festive-season
+ZAF,Smart ID Card,South Africa,idsystem,,Department of Home Affairs,,2026-04-02-zaf-question-nw1208-to-the-minister-of-home-affairs
 ZMB,MOSIP-based digital ID,Zambia,idsystem,MOSIP,Smart Zambia Institute,,2026-03-24 Zambia looking for MOSIP system integrator to support digital ID project
 ZMB,national digital identification system,Zambia,idsystem,,Smart Zambia Institute,,2026-03-22-znbc-zambia-moves-ahead-digital-id-system
 ZMB,Foundational Digital ID and CRVS core modules,Zambia,idsystem,,Smart Zambia Institute,,2025-09-09-zambia-dzap-early-market-engagement

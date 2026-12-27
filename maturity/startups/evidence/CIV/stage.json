@@ -9,10 +9,10 @@
       "funded": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "CIV-006;CIV-002",
+      "stage_sources": "CIV-006;CIV-015",
       "gaps": "No source found since October 2023 says a public fund under the startup law or strategy has financed startups.",
-      "note": "Rebuild 2026-11-13: Law 2023-901 of November 2023 is the Startup Act, and in November 2026 the state named 14 startups for support under it (CIV-006); no public fund is shown financing startups under it, so 4 holds.",
-      "as_at": "2026-11-13"
+      "note": "The state named 14 startups for support under the 2023 Startup Act in November 2026, and in December 2026 opened applications for the official startup label. No public fund under the law is shown to have financed startups, so the stage does not rise.",
+      "as_at": "2026-12-27"
     }
   ]
 }

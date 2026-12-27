@@ -9,10 +9,10 @@
       "identifier": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZMB-001",
+      "stage_sources": "ZMB-001;ZMB-002",
       "gaps": "No source found says three or more health systems exchange data, or a national exchange is in service. No identifier linking records is reported.",
-      "note": "SmartCare and DISA Labs exchange laboratory requests and results at every SmartCare Plus and Pro site (ZMB-001): two systems, 3. No third system or national exchange is named, so not 4.",
-      "as_at": "2026-11-05"
+      "note": "SmartCare and the laboratory system exchange requests and results, which is two systems in routine use. A national health intelligence platform linking more systems was still being set up in December 2026, so the stage does not rise.",
+      "as_at": "2026-12-27"
     }
   ]
 }

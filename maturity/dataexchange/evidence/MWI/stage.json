@@ -9,10 +9,10 @@
       "usage": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MWI-001;MWI-003",
-      "gaps": "No source found since October 2023 says the platform is in service. A 2025 OGP page says the Digital Malawi Project introduced a service bus, without saying it is live.",
-      "note": "Rebuild 2026-10-28: Boma Lathu is described as under implementation in June 2026, and the Enterprise Service Bus was not operational in 2025. Nothing says either is in service. A 2025 OGP page that the project introduced a service bus does not say it is live, and the Times reported it not operational in 2025.",
-      "as_at": "2026-12-03"
+      "stage_sources": "MWI-001;MWI-003;MWI-006",
+      "gaps": "No source found since October 2023 says the platform is in service beyond a pilot. A March 2026 project deck says seven agencies are onboarded and it serves a pilot e-services portal.",
+      "note": "A March 2026 project deck says seven government agencies have joined the Bomalathu platform, which serves a pilot online services portal. A June 2026 report still describes the platform as being implemented, so it is not counted as in service.",
+      "as_at": "2026-12-27"
     }
   ]
 }

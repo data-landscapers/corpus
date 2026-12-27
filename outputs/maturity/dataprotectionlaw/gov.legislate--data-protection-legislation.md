@@ -477,13 +477,13 @@ São Tomé and Príncipe enacted a data protection law in 2016; no source found 
 
 ### Somalia: 3 Established
 
-Somalia's 2023 data protection law is in force and its authority opened registration in 2026; no source found says whether any decision or sanction followed.
+Somalia's 2023 data protection law is in force and licensing of data holders began in December 2026; no decision or sanction is known.
 
 *Advancing.*
 
 - The Authority's notice requires registration under Article 32 of the Data Protection Act, applied to all entities that collect, store, process or share personal data in Somalia (date is the article's published date) ([source, 2026-06-02](https://techafricanews.com/2026/06/02/somalia-data-protection-authority-enforces-nationwide-data-compliance-rules/)).
 - TechHive Advisory states the Data Protection Act was enacted on 23 March 2023 and became effective immediately throughout Somalia, as the country's first comprehensive data protection law ([source, 2023-03-23](https://www.techhiveadvisory.africa/insights/review-of-somalias-data-protection-act-and-implementing-regulations)).
-- The Authority began accepting registration applications and said it will issue certificates only to those meeting the conditions; no count of registrations or decision is given (date is the article's published date) ([source, 2026-06-02](https://techafricanews.com/2026/06/02/somalia-data-protection-authority-enforces-nationwide-data-compliance-rules/)).
+- SONNA reports that the Data Protection Authority has begun issuing registration certificates and licences, gave its first private-sector certificate to Dalkom Somalia and urged others to register by the end of December ([source, 2026-12-26](https://sonna.so/en/article/somalia-data-protection-authority-issues-first-private-sector-registration-certificate-to-dalkom)).
 
 ### Togo: 3 Established
 

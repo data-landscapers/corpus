@@ -6,7 +6,7 @@
 
 **Many systems connected.** The nearest fact found is [the chairman's statement that the Distributor links banks, government agencies and service sectors](<https://lana.gov.ly/post.php?id=358533&lang=en>). No source found since October 2023 counts ten or more institutions or systems connected.
 
-**Use reported.** The chairman said [the National Data Distributor recorded over 300 million data transactions in 2025](<https://lana.gov.ly/post.php?id=358533&lang=en>).
+**Use reported.** The chairman said [the National Data Distributor recorded over 300 million data transactions in 2025](<https://lana.gov.ly/post.php?id=358533&lang=en>). [In June 2026 the General Information Authority reported that LY-NDEX had passed 300 million transactions within one year](<https://www.gia.gov.ly/en/2026/07/01/%d8%a7%d9%84%d9%87%d9%8a%d8%a6%d8%a9-%d8%a7%d9%84%d8%b9%d8%a7%d9%85%d8%a9-%d9%84%d9%84%d9%85%d8%b9%d9%84%d9%88%d9%85%d8%a7%d8%aa-%d8%aa%d8%b3%d8%aa%d8%b9%d8%b1%d8%b6-%d8%b1%d8%a4%d9%8a%d8%aa%d9%87-3/>).
 
 ***Also on file***. [Libyan Digital National Identity (LY-DNID)](<https://www.gia.gov.ly/en/2026/07/09/the-general-information-authority-participates-in-a-national-workshop-to-enhance-information-exchange-in-combating-money-laundering-and-terrorism-financing/>); [Electronic system of the Union of Chambers](<https://www.gia.gov.ly/en/2026/04/23/enhancing-digital-transformation-in-the-business-sector-joint-meeting-to-launch-the-electronic-system-of-the-chambers-union-and-align-it-with-national-frameworks/>).
 

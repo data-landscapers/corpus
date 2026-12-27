@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "COD-032;COD-012;COD-005;COD-010;COD-004",
       "gaps": "No source found since October 2023 says the national ID card or number is issued beyond pilot communes, or that the system checks people by biometrics.",
-      "note": "Stage 2: identification for the population file began on 17 December 2026 in four pilot Kinshasa communes and ONIP's card has not reached the provinces. No source shows cards or numbers issued beyond pilots, so stage 3 is not met.",
-      "as_at": "2026-12-19"
+      "note": "Stage 2: identification for the population file began on 17 December 2026 in four pilot Kinshasa communes and ONIP's card has not reached the provinces. No source shows cards or numbers issued beyond pilots, so stage 3 is not met. The RDCPASS app listing calls it an official digital identity but does not show identities issued beyond the first phase.",
+      "as_at": "2026-12-27"
     }
   ]
 }

@@ -9,10 +9,10 @@
       "half": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "SYC-001",
+      "stage_sources": "SYC-001;SYC-002",
       "gaps": "No programme teaching the public digital skills has been found in service; the strategy's digital literacy programmes are to start in 2027. No survey share of people with basic digital skills has been found.",
-      "note": "The approved Seychelles Digital and AI Strategy includes digital literacy programmes, with first initiatives expected in 2027 and early 2028, a programme in preparation, so stage 2. None is reported in service with a count of people trained, so not stage 3.",
-      "as_at": "2026-12-02"
+      "note": "The digital strategy plans literacy programmes from 2027, and a World Bank loan approved in December 2026 sets aside US$4 million for digital skills. No programme is reported in service with a count of people trained.",
+      "as_at": "2026-12-27"
     }
   ]
 }

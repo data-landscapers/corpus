@@ -7,3 +7,4 @@
 {"n": 43, "slug": "2025-09-30-mus-monthly-statistical-report-unhcr-samco-south-africa-representation-mul", "facts": [], "systems": [], "note": "No population register mentioned."}
 {"n": 44, "slug": "2025-07-14-syc-nation-ecs-encourages-online-registration", "facts": [], "systems": [{"system": "Online Voter Registration system", "country_label": "Seychelles", "class": "other", "platform": "www.ecs.sc", "owner": "Electoral Commission of Seychelles", "tiers": ""}], "note": "Document is about online voter registration (electoral roll) only; no address, business, civil, land, population or tax register stated."}
 {"n": 46, "slug": "2026-10-01-2026-iiag-scorecard-seychelles", "facts": [], "systems": [], "note": "Civil registration index score only; no population register stated."}
+{"n": 48, "slug": "2026-04-01-nation-sc-ecs-certifies-2026-voters-register", "facts": [], "systems": [], "note": "A voter roll is not a population register; no other register is named."}

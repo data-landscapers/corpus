@@ -236,6 +236,7 @@ GAB,SIGFiP,Gabon,core,,Ministry of Economy and Finance,,2026-12-16-gab-tresorpay
 GAB,Tresorpay,Gabon,other,,Ministry of Economy and Finance,,2026-12-16-gab-tresorpay-gadiwa-decret-portail-unique
 GAB,Fichier Unique de Référence (FUR),FUR (civil service file),other,,Ministère de la Fonction publique,,2026-12-21-gab-fonction-publique-fichier-unique-reference-optimisation
 GAB,integrated human resources management system,Single Master File migration to an integrated HR management system (in progress),other,,,,2026-09-09-techafricanews-gabon-four-digital-projects
+GAB,Gestion Électronique des Documents (GED),document management project,other,,Secrétariat Général du Gouvernement,,2026-05-11-gab-projets-ged-et-pgs-le-secretariat-general-du-gouvernement-et-gabon-dig
 GHA,Integrated Tax Administration System (ITAS),Integrated Tax Administration System (ITAS),core,,Ghana Revenue Authority,,2026-08-20-ghana-news-gra-working-resolve-intermittent-tax-payment
 GHA,Ghana Integrated Tax Management and Information System (GITMIS),Ghana Integrated Tax Management and Information System (GITMIS),core,,Ghana Revenue Authority,,2026-08-20-ghana-news-gra-working-resolve-intermittent-tax-payment
 GHA,Integrated Customs Management System (ICUMS),Integrated Customs Management System (ICUMS),other,,Ghana Revenue Authority,,2026-08-20-ghana-news-gra-working-resolve-intermittent-tax-payment
@@ -362,6 +363,16 @@ KEN,eCitizen,eCitizen,other,,,,2025-06-12-ken-kenyans-now-ditch-itax-for-ecitize
 KEN,iTax,"iTax, with a Partner Portal",core,iTax,Kenya Revenue Authority,,2026-12-24-ken-kra-ushuru-mashinani
 KEN,government payroll system,payroll system,core,,Government of Kenya,national,2026-12-25-ken-payroll-audit-fraud-minors-birth-dates
 KEN,Human Resources Integrated System (HRIS),HRIS,core,,Government of Kenya,national,2026-12-23-ken-payroll-obligation-bill-hris
+KEN,Integrated Financial Management Information System (IFMIS),IFMIS,core,,Government of Kenya,,2026-12-26-etims-fuel-station-system
+KEN,iTax,iTax,core,,Kenya Revenue Authority,,2026-12-26-etims-fuel-station-system
+KEN,electronic procurement system,e-procurement platform,other,,National Treasury,,2026-11-15-ken-alarm-as-95pc-state-entities-shun-e-procurement-system
+KEN,eCitizen,eCitizen,other,,National Treasury,,2026-10-28-ken-national-treasury-pushes-new-regulations-plan-to-run-e-citizen
+KEN,Electronic Tax Invoice Management System (eTIMS),eTIMS,other,,Kenya Revenue Authority,,2026-08-31-nation-kra-etims-invoice-outage
+KEN,eCitizen,eCitizen,other,,,,2026-08-26-swalanyeti-ntsa-ecitizen-payment-outage
+KEN,e-Citizen,e-Citizen platform,other,,Government of Kenya,,2026-06-23-agencies-defy-ecitizen-order-1695-services-nation
+KEN,Electronic Government Procurement (e-GP) system,e-GP,other,,,,2026-06-11-ken-thestar-all-procurement-through-egp-july-1
+KEN,e-Citizen System,e-Citizen System,other,,National Treasury,"national, county",2026-05-04-kenya-draft-pfm-ecitizen-system-management-regulations-2026
+KEN,WhatsApp-based tax filing chatbot,Kenya Revenue Authority,core,WhatsApp,Kenya Revenue Authority,,2026-04-02 WhatsApp tax filing set to pull millions into Kenya's tax net
 LBR,IFMIS,IFMIS,core,,Ministry of Finance and Development Planning,,2019-07-16-wb-lbr-001-liberia-public-financial-management-reforms-for
 LBR,integrated tax administration system,integrated tax administration system components (revenue administration systems),other,,,,2019-07-16-wb-lbr-001-liberia-public-financial-management-reforms-for
 LBR,customs management information system,customs management information system,other,,,,2019-07-16-wb-lbr-001-liberia-public-financial-management-reforms-for

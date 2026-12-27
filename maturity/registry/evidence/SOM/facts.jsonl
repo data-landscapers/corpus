@@ -87,3 +87,5 @@
 {"n": 120, "slug": "2026-11-30-som-interior-minister-visits-halmeel-centre-integrated-service", "facts": [], "systems": [], "note": "Civil registration is listed as a one-roof service; nothing says events are entered digitally."}
 {"n": 123, "slug": "2026-12-05-som-galmudug-launches-ebusiness-system-to-streamline-business-registration-and-licen", "facts": [], "systems": [{"system": "eBusiness", "country_label": "Galmudug electronic business registration and licensing system", "class": "land", "platform": "", "owner": "Galmudug State government", "tiers": "state"}], "note": "A business register is out of scope; nothing on civil registration."}
 {"n": 137, "slug": "2026-10-01-2026-iiag-scorecard-somalia", "facts": [], "systems": [], "note": "Index scorecard: scores and ranks only, not recorded."}
+{"n": 139, "slug": "2026-12-23-som-halmeel-78-services-single-centre", "facts": [], "systems": [], "note": "Nothing on how local offices register births or deaths."}
+{"n": 140, "slug": "2026-01-01-som-eaqoonsi", "facts": [], "systems": [], "note": "Nothing on civil registration offices."}

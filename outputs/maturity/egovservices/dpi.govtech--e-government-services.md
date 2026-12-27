@@ -20,8 +20,8 @@ The Digital Transformation Strategy asks for a single digital gateway carrying g
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 7 |
-| 4 Operating | 5 |
+| 5 Mature | 8 |
+| 4 Operating | 4 |
 | 3 Established | 9 |
 | 2 Nascent | 31 |
 | 1 Absent | 0 |
@@ -79,6 +79,14 @@ Sudan's national platform carried 141 services from 48 bodies in 2026, with nati
 - Baldna, the national unified platform for government transactions, serves 48+ government institutions and signs users in with the national number or the Sudapass digital ID ([source, 2026-11-11](https://baldna.gov.sd/)).
 - The Baldna portal shows 265,785+ completed transactions ([source, 2026-11-11](https://baldna.gov.sd/)).
 
+### Tunisia: 5 Mature
+
+Tunisia's citizen portal offered services with one digital identity, and more than 100,000 civil-status extracts had been obtained through it by 2024.
+
+- The playbook presents the citizen portal e-bawaba.tn as the access point to services and to the national citizen register, with sign-in through E-Houwiya used by services of many ministries and bodies ([source, 2026-05](https://id4africa.com/2026/files/T1-3-2-Tunisia-FINAL.pdf)).
+- The playbook lists online services across citizen, business, transport, education, university, social, civil servant, justice and finance categories, and citizen portal functions including birth acts, driving licence and vehicle data, electronic signature, notifications and complaints ([source, 2026-05](https://id4africa.com/2026/files/T1-3-2-Tunisia-FINAL.pdf)).
+- More than 100,000 civil-status extracts had been obtained online through the citizen portal, according to a spokeswoman for the Ministry of Communication Technologies ([source, 2024-06-29](https://www.assabahnews.tn/ar/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD/99741-%D8%A8%D8%B9%D8%AF-%D8%AA%D9%81%D8%B9%D9%8A%D9%84-90-%D8%A3%D9%84%D9%81-%D9%87%D9%88%D9%8A%D8%A9-%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D8%A7%D8%B3%D8%AA%D8%AE%D8%B1%D8%A7%D8%AC-100-%D8%A3%D9%84%D9%81-%D9%85/)).
+
 ### Zambia: 5 Mature
 
 Zambia's ZamPortal hosts 322 services with sign-in through the national digital identity, and publishes its transaction count.
@@ -117,13 +125,6 @@ A national portal for public services with national ID sign-in ran in 2026; no s
 - The deck describes a fully integrated one-stop portal for public services with secure access through the unique identification number; the deck is undated and is dated to May 2026, the ID4Africa 2026 meeting it was given at ([source, 2026-05](https://id4africa.com/2026/files/T1-2-4-Togo-FINAL.pdf)).
 - Togo First reports that the ministry's two procedures, five services of state broadcaster TVT and five of Radio Lomé, twelve in all, became available through the national public services portal from early the week of 28 September 2026 ([source, 2026-09](https://www.togofirst.com/en/public-services/2909-20205-togo-adds-more-administrative-procedures-to-online-public-services-portal)).
 - Togo's justice ministry launched on 2 July 2026 an online portal through which litigants, lawyers and bailiffs pay fees for nearly forty services of the Tribunal de Grande Instance de Lomé ([source, 2026-07-02](https://justice.gouv.tg/les-services-du-tribunal-de-grande-instance-de-lome-passent-en-mode-paiement-numerique/)).
-
-### Tunisia: 4 Operating
-
-A single government gateway with shared sign-in was in service in 2026; its use is not published.
-
-- The playbook presents the citizen portal e-bawaba.tn as the access point to services and to the national citizen register, with sign-in through E-Houwiya used by services of many ministries and bodies ([source, 2026-05](https://id4africa.com/2026/files/T1-3-2-Tunisia-FINAL.pdf)).
-- The playbook lists online services across citizen, business, transport, education, university, social, civil servant, justice and finance categories, and citizen portal functions including birth acts, driving licence and vehicle data, electronic signature, notifications and complaints ([source, 2026-05](https://id4africa.com/2026/files/T1-3-2-Tunisia-FINAL.pdf)).
 
 ### Botswana: 3 Established
 
@@ -207,11 +208,11 @@ Government services were going online in 2026; ten or more online are not on rec
 
 ### Cape Verde: 2 Nascent
 
-Government services were going online in 2024; ten or more online are not on record.
+Government services were going online in 2026; no source found counts ten or more that can be completed online.
 
 - The Government of Cabo Verde launched the Portal de Justica on 18 December 2024, offering online land, commercial, vehicle and criminal-record certificates, civil-registry certificates and national ID card renewal, with sign-in through the state Autentika platform ([source, 2024-12-18](https://www.governo.cv/primeiro-ministro-preside-acto-de-lancamento-oficial-do-portal-de-justica/)).
-- The Consular Portal, funded by the World Bank Digital Cabo Verde project, digitized consular services for the diaspora and cut processing times for electronic documents by 85% ([source, 2024](https://www.caboverdeexpert.com/cabo-verde-digital-operational-nucleus-for-the-information-society-nosi/)).
 - The DNRE user portal lists seven tax services (including online certificate requests, DUC payment, electronic tax declarations, current-account payment and taxpayer complaints) and five customs services (including online payment of customs dispatch) ([source, 2026](https://www.mf.gov.cv/documents/54571/0/Manual-de-Utilizador_Portal+DNRE.pdf/50d44b0e-c510-2147-919e-eab005116302?t=1779962154655&version=1.0)).
+- GOV.CV says citizens can request a first tax number (NIF) or a copy of its declaration, and apply for permanent return from abroad, through the GOV.CV portal or app ([source, 2026-11-17](https://www.gov.cv/web/guest/w/not%C3%ADcia-nova-vers%C3%A3o-da-id.gov.cv)).
 
 ### Central African Republic: 2 Nascent
 
@@ -221,10 +222,11 @@ A national portal for public services opened in 2026; no source found says wheth
 
 ### Chad: 2 Nascent
 
-Government services were going online in 2024; ten or more online are not on record.
+A few government services could be applied for online in 2026; ten or more online are not on record.
 
 - The Finance Minister officially launched the e-Notaire online platform for notarial services on 3 December 2024, with demonstrations; no usage figures given ([source, 2024-12-03](https://portail.td/lancement-de-notaire-une-plateforme-numerique-pour-moderniser-les-services-notariaux-au-tchad/)).
 - Vendor Liber Technologies says the finance minister launched the e-Visa.td portal on 11 December 2024, making visa applications digital ([source, 2024-12-11](https://libertechnologies.lu/lancement-officiel-de-e-visa-au-tchad/)).
+- Tchadinfos reports that web platforms for six ministries, handed over at an ADETIC ceremony on 24 December 2026, include the possibility of applying online for driving licences and vehicle registration cards ([source, 2026-12-24](https://tchadinfos.com/2026/12/25/tchad-six-ministeres-beneficient-de-nouvelles-plateformes-numeriques/)).
 
 ### Comoros: 2 Nascent
 

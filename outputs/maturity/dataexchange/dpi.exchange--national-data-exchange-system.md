@@ -254,10 +254,11 @@ A government data exchange platform was under way in 2026; none in service is on
 
 ### Malawi: 2 Nascent
 
-A government data exchange platform was under way in 2026; none in service is on record.
+A government data exchange platform had seven agencies onboarded in 2026 and was still being implemented; how much data it carries is not known.
 
 - ITWeb Africa reports that Malawi's Ministry of ICT proposed a Government Data Sharing Regulation for the National Data Exchange Platform (Boma Lathu), which it describes as currently under implementation ([source, 2026-06-11](https://itweb.africa/article/malawi-devises-operational-rules-for-national-data-exchange-platform/xnklOvz1R2bq4Ymz)).
 - An ICT expert (former ICTAM president) said in January 2026 that the Department of e-Government would be under pressure in 2026 to onboard all major ministries, departments and agencies onto the Enterprise Service Bus for interoperability of government systems, with no count of connected bodies ([source, 2026-01-27](https://times.mw/ict-sector-eyes-policy-enforcement/)).
+- The workshop deck says the government data exchange platform, now known as Bomalathu, has onboarded seven government agencies so far and serves a pilot e-services portal ([source, 2026-03-24](https://api.pppc.mw/api/download/801)).
 
 ### Niger: 2 Nascent
 
@@ -308,10 +309,10 @@ A government data exchange platform was under way in 2026; none in service is on
 
 ### Togo: 2 Nascent
 
-A government data exchange platform was under way in 2024; none in service is on record.
+A government data exchange platform was still being set up in 2026; none in service is on record.
 
-- Togo's presentation says the RSIA federated inter-administration exchange network was in a pilot phase launched in Q4 2024, with the pilot to finish in Q2 2025 ([source, 2024-10](https://www.id4africa.com/2025/files/T1-P2-S1-3_TOGO-final.pdf)).
-- The deck describes an API and data-sharing platform with the RSIA secure inter-administration network based on X-Road, linking ANID to ministries, banks and hospitals, with consent, audit logs and e-ID authentication; the deck sets out the design and partners and does not say the network is live. It is undated and is dated to May 2026, the ID4Africa 2026 meeting it was given at ([source, 2026-05](https://id4africa.com/2026/files/T1-2-4-Togo-FINAL.pdf)).
+- République Togolaise reports that before launching the Réseau sécurisé inter-administrations (RSIA), an X-Road-based network for public services to exchange information directly, the ministry of public service efficiency and digital transformation is consulting the administrations concerned and cybersecurity and data protection specialists to define its operating rules ([source, 2026-12-26](https://www.republicoftogo.com/toutes-les-rubriques/societe/bientot-la-fin-des-photocopies-a-repetition)).
+- La Nouvelle République reports that Togo is working to set up the Réseau Sécurisé Inter-Administrations (RSIA), an X-Road-based national platform for data exchange between administrations, with no go-live date given ([source, 2026-12-25](https://lanouvellerepublique.net/economie/numerique/togo-rsia-simplification-demarches-administratives/)).
 
 ### Zimbabwe: 2 Nascent
 

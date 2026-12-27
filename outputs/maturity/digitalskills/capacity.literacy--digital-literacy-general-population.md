@@ -327,9 +327,10 @@ Principe's regional government and partners began preparing adult digital traini
 
 ### Seychelles: 2 Nascent
 
-Seychelles' digital strategy, approved by October 2026, plans digital literacy programmes from 2027; no programme in service is known.
+Seychelles planned digital literacy programmes, with World Bank funding approved in 2026; no programme in service is known.
 
 - The approved strategy includes digital literacy programmes, with initial initiatives expected during 2027 and early 2028, says Principal Secretary Choppy ([source, 2026-10-30](https://www.seychellesnewsagency.com/articles/22623/ai-to-support-permits-healthcare-and-fraud-detection-under-seychelles-50-million-digital-plan)).
+- The World Bank project record says a US$25 million IBRD loan to Seychelles, approved on 15 December 2026, includes a US$4 million component to build digital skills, from digital literacy and awareness to advanced capabilities, so that citizens and firms can take part in the digital economy ([source, 2026-12-15](https://projects.worldbank.org/en/projects-operations/project-detail/P519389)).
 
 ### Sierra Leone: 2 Nascent
 

@@ -6,13 +6,13 @@
       "stage": "3",
       "payment": "inservice",
       "streams": "",
-      "linked": "",
+      "linked": "linked",
       "cap": "",
       "flags": "",
       "stage_sources": "ZAF-002;ZAF-001",
       "gaps": "No source found since October 2023 shows two or more main government payment streams paid digitally.",
-      "note": "SASSA pays social grants into bank accounts by EFT (2025, 2026), so stage 3. No second main stream is shown, and the biometric FICA check is the bank's, not a stated check against the ID.",
-      "as_at": "2026-11-05"
+      "note": "SASSA pays social grants digitally, so stage 3. It checks new grant applications and reviews against Home Affairs systems, but no second main payment stream is shown, so not stage 4.",
+      "as_at": "2026-12-27"
     }
   ]
 }

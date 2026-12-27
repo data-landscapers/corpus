@@ -1,18 +1,18 @@
 {
-  "iso3": "LBY",
-  "cells": [
-    {
-      "sub_indicator": "registers",
-      "stage": "3",
-      "register": "inservice",
-      "several": "",
-      "matching": "reported",
-      "cap": "",
-      "flags": "",
-      "stage_sources": "LBY-006;LBY-008",
-      "gaps": "No source found since October 2023 shows a third main public register using the national ID number.",
-      "note": "The electoral roll (2025) and public payroll (December 2025 audit) use the national number, two main registers. The matching figure cannot lift the cell while rung 4 is unmet.",
-      "as_at": "2026-11-07"
-    }
-  ]
+ "iso3": "LBY",
+ "cells": [
+  {
+   "sub_indicator": "registers",
+   "stage": "3",
+   "register": "inservice",
+   "several": "",
+   "matching": "reported",
+   "cap": "",
+   "flags": "",
+   "stage_sources": "LBY-006;LBY-008",
+   "gaps": "No source found since October 2023 shows a third main public register using the national ID number.",
+   "note": "The electoral roll (2025) and public payroll (December 2025 audit) use the national number, two main registers. The grant data link of February 2025 does not show grant records keyed on the number, so no third register is counted.",
+   "as_at": "2026-12-27"
+  }
+ ]
 }

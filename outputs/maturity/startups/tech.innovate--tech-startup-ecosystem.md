@@ -57,7 +57,7 @@ A 2023 decree sets a startup label with tax exemptions and fifteen firms were la
 Startups were labelled under the startup law or strategy in 2025; no source found reports a public fund under it.
 
 - On 4 November 2026 the government named 14 start-ups under Ivoire Tech Next 15 and 18 SMEs under Ivoire Tech Scale Up for 24 months of state support, as a step in implementing the Startup Act ([source, 2026-11-04](https://www.aip.ci/cote-divoire-aip-le-ministre-djibril-ouattara-annonce-24-mois-daccompagnement-de-letat-pour-32-entreprises-du-secteur-du-numerique/)).
-- Diallo says a 'levelisation' process grants certified startups access to public markets ([source, 2025-07-01](https://techcabal.com/2025/07/01/cote-divoire-cyber-africa-forum/)).
+- Afritechub reports that Côte d'Ivoire has a November 2023 law on the promotion of startups, under which the Ministry of Digital Transition has now opened applications for the official startup label and a one-year pre-label ([source, 2023-11](https://afritechub.com/articles/cote-d-ivoire-le-gouvernement-ouvre-les-candidatures-au-label-startup-numerique-pour-accom-p8us7)).
 
 ### Egypt: 4 Operating
 

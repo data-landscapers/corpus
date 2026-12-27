@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-24-zmb-s4d-national-health-intelligence-center-interoperability",
+ "facts": [],
+ "systems": [
+  {
+   "system": "DHIS2",
+   "country_label": "DHIS2",
+   "class": "other",
+   "platform": "DHIS2",
+   "owner": "",
+   "tiers": ""
+  }
+ ],
+ "note": "DHIS2 is named only as a source to be integrated; no statement on national routine reporting, links in service or completeness."
+}

@@ -105,6 +105,7 @@ COD,Plenum,DR Congo,other,,National Assembly,,2026-12-16-cod-assemblee-nationale
 COD,Plenum,DR Congo,other,,National Assembly,,2026-12-16-cod-assemblee-nationale-aime-boji-engage-lassemblee-nationale-su
 COD,Logirad,Logirad integrated revenue management platform (DGRAD),other,,DGRAD,,2026-12-22-cod-dgrad-logirad-recettes-2026
 COD,Logirad,Logirad (DGRAD non-tax revenue software),other,,DGRAD,,2026-12-21-cod-acp-dgrad-lualaba-logirad-centre
+COD,Lofoyi supercomputer,COD,other,,Universite Nouveaux Horizons,,2026-06-27-cod-unh-inaugure-son-supercalculateur
 COG,portail e-douanes,e-douanes,other,,Direction générale des douanes et des droits indirects,,2019-02-08-dsi-douaniers-operateurs-sensibilises-e-douanes-dpi
 COG,Déclaration préalable à l'importation (DPI),DPI,other,,Direction générale des douanes et des droits indirects,,2019-02-08-dsi-douaniers-operateurs-sensibilises-e-douanes-dpi
 COG,gouvernement.cg,Congo,other,,Aden,,2024-12-30-cog-adiac-aden-documents-cadres
@@ -187,6 +188,7 @@ DZA,Chifa card / E-Chifa,Chifa card / E-Chifa,other,,"Ministry of Labour, Employ
 DZA,dossier medical electronique,Algeria,staff,,Ministry of Health (DSII),,2026-07-26-dza-reveildalgerie-dossier-medical-electronique-deploiement-formation
 DZA,Amlak,Amlak,staff,,Direction Générale du Domaine National,,2026-01-11-dza-algeriezoom-amlak-livret-foncier-electronique
 DZA,Police services digital platform (QR code),Algeria,staff,,Sûreté nationale,,2025-03-22-dza-lactualgerie-plateforme-numerique-services-police-qr
+DZA,SCADA,SCADA,staff,,SOGERHWIT,,2026-12-26-dza-hydraulique-bouzegza-numerisation-scada
 EGY,NOSI digital transformation system (pensions),NOSI digital transformation system,staff,,National Organization for Social Insurance,,2026-04-22-nosi-bayan-mandhumat-al-tahawwul-al-raqmi
 EGY,e-Finance government payments network,e-Finance,staff,,e-Finance (state-owned enterprise),,2021-06-23-worldbank-g2p-payment-arrangements-in-egypt-and-covid-19
 EGY,Unified National Registry,Unified National Registry,staff,,Administrative Control Authority,,2021-06-23-worldbank-g2p-payment-arrangements-in-egypt-and-covid-19
@@ -526,6 +528,7 @@ SEN,système d'information de l'État,système d'information de l'État,other,,�
 SEN,Société Sénégal Numérique SA,Sénégal,other,,,,2026-12-16-sen-conseil-des-ministres-senegal-numerique-dg
 SEN,Sénégal Numérique S.A.,Sénégal Numérique S.A. (formerly ADIE),other,,,,2026-12-21-senegal-shares-cybersecurity-experience-with-namibian-parliamentary-de
 SEN,SIGIF,Système intégré de gestion de l'information financière (SIGIF),staff,,Government of Senegal,,2026-12-21-wearetech-cheikh-tidiane-gueye-katalysis
+SEN,e-Sénégal,Sénégal,other,single service platform (planned),,,2026-12-25-senegal-bootcamp-dematerialisation-services-publics
 SLE,e-Cabinet,Sierra Leone,other,,MoCTI Directorate of Technology,,2024-04-17-sierra-leone-mocti-directorate-of-technology
 SLE,e-Parliament,Sierra Leone,other,,MoCTI Directorate of Technology,,2024-04-17-sierra-leone-mocti-directorate-of-technology
 SLE,IFMIS,IFMIS,other,,Ministry of Finance DFMST,,2026-10-16-sle-mof-dfmst-tier-iii-data-centre-co-location
@@ -564,10 +567,12 @@ TCD,Td-connect,Td-connect,other,,SONEMIC and ADETIC,,2026-11-17-tcd-la-sonemic-o
 TCD,E-Santé,E-Santé,other,,SONEMIC and ADETIC,,2026-11-17-tcd-la-sonemic-offre-du-materiel-informatique
 TCD,Td-scolar,Td-scolar,other,,SONEMIC and ADETIC,,2026-11-17-tcd-la-sonemic-offre-du-materiel-informatique
 TCD,E-Taxe,E-Taxe (Chad Ministry of Finance),other,,"Ministry of Finance, Chad",,2026-11-10-tcd-tchad-rwanda-renforcer-le-partenariat-pour-la-transformation-numerique
+TCD,plateformes web institutionnelles,plateformes web institutionnelles de six ministères,staff,,ADETIC,,2026-12-25-tcd-six-ministeres-nouvelles-plateformes-numeriques
 TGO,ATD low-code/no-code integration platforms,ATD low-code/no-code platforms,staff,low-code/no-code,Agence Togo Digital,,2026-09-04-togo-atd-cadre-digitalisation-services-publics-gouvernance
 TGO,Alfresco,Alfresco electronic document management,other,Alfresco,Ministère des Finances et du Budget,,2026-04-29-togofirst-ministere-finances-numerisation-archives-ged-alfresco
 TGO,BoD-TPME,Togo,other,bodtpme.gouv.tg,SN-TPME and Agence Togo Digital,,2026-11-21-tgo-bod-tpme-les-start-up-togolaises-peuvent-deposer-leur-logici
 TGO,BoD-TPME,"Boite a outils digitaux des TPME (developed under Agence Togo Digital leadership, GIZ-supported)",other,,Agence Togo Digital,,2026-11-23-tgo-togo-opens-software-platform-to-local-developers
+TGO,database to prevent diversion of chemicals,TGO,other,,ANIAC-Togo / customs administration,,2026-12-23-tgo-aniac-bilan-2026-base-de-donnees-douanes-produits-chimiques
 TUN,Cloud privé du Centre National de l'Informatique,Cloud privé pour le CNI,other,private cloud,Centre National de l'Informatique,national,2026-01-05-tunisie-afdb-cni-cloud-prive-attribution
 TUN,E-Houwiya,E-Houwiya,other,mobile digital ID,Ministry of Communication Technologies,national,2025-03-01 Tunisia drives digitization agenda forward while navigating risks
 TUN,Subsidies Compensation Platform,Subsidies Compensation Platform,other,,,national,2025-03-01 Tunisia drives digitization agenda forward while navigating risks
@@ -747,6 +752,7 @@ ZMB,eZEMA,eZEMA,other,Government Service Bus,Zambia Environmental Management Age
 ZMB,Zambia Immigration Management System,Zambia Immigration Management System (ZIMS),other,,,,2026-12-12-zmb-zcsa-statement-immigration-system-security
 ZMB,TaxOnline 2,TaxOnline 2 (locally developed; developer not named),other,,Zambia Revenue Authority,,2026-12-20-zmb-home-grown-digital-solutions
 ZMB,Electronic Auction Platform (EAP),Zambia,other,reverse-auction platform to be built and supported by CSM Tech,Smart Zambia Institute,,2026-12-24-zmb-csm-tech-electronic-auction-platform-broadband
+ZMB,Government Service Bus,Government Service Bus,staff,government service bus,SMART Zambia,,2025-05-20-zmb-zamportal-transforming-service-delivery-boosting-revenue
 ZWE,ZRP ICT infrastructure,ZRP ICT infrastructure,staff,,Zimbabwe Republic Police ICT Directorate,,2024-03-14-zwe-zrp-support-sections-ict-directorate
 ZWE,Citizen Engagement and Scoring Platform,Citizen Engagement and Scoring Platform,other,,Ministry of Local Government and Public Works (launched by the President),,2026-06-19-hit-lads-africa-citizen-engagement-platform
 ZWE,Government Internet Service Provider (GISP),GISP,staff,,Government of Zimbabwe,,2026-01-01-zwe-gisp-about

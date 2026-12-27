@@ -1,16 +1,17 @@
 {
- "iso3": "LBY",
- "cells": [
-  {
-   "sub_indicator": "policy",
-   "stage": "3",
-   "standing": "adopted",
-   "use": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "LBY-001",
-   "gaps": "No source found names a body set up or named to carry out the policy: a council, office, agency, committee, chief data officer or ministry unit.",
-   "note": "Counted from the four questions by study-ladder-datagovernance.py."
-  }
- ]
+  "iso3": "LBY",
+  "cells": [
+    {
+      "sub_indicator": "policy",
+      "stage": "3",
+      "standing": "adopted",
+      "use": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "LBY-001;LBY-003",
+      "gaps": "No source found names a body set up or named to carry out the policy: a council, office, agency, committee, chief data officer or ministry unit.",
+      "note": "The General Information Authority issued the government data governance policy, dated December 2022, and reported applying its guide in April 2026. No source found names a body set up or named to carry it out, so the cell stays at stage 3.",
+      "as_at": "2026-12-27"
+    }
+  ]
 }

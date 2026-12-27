@@ -87,9 +87,10 @@ Lesotho's minister signed the government's Data Management Policy in June 2026; 
 
 ### Libya: 3 Established
 
-Libya's General Information Authority applies a national guide for government data governance, reported in April 2026; no source found says when it was issued.
+Libya's General Information Authority issued a government data governance policy, dated December 2022; no body named to carry it out is found.
 
 - The General Information Authority reported on 2026-04-23 that it applies the National Guide for Government Data Governance as the reference framework for data management, quality and the responsibilities of entities, and pressed the Libyan Zakat Fund to align its platforms with it ([source, 2026-04-23](https://www.gia.gov.ly/en/2026/04/23/the-general-information-authority-strengthens-data-governance-at-the-libyan-zakat-fund-according-to-the-national-guide-for-government-data-governance/)).
+- The General Information Authority issued version 1.1 of the National Policy for Government Data Governance in December 2022, covering the government data lifecycle, classification, sharing and ownership across all government bodies; the document gives no separate approval date, so its imprint month is used ([source, 2022-12](https://www.gia.gov.ly/wp-content/uploads/2023/03/National-policy-for-government-data-governance-1.1-2022.pdf)).
 
 ### Mauritius: 3 Established
 

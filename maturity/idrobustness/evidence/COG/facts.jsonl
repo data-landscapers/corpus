@@ -28,3 +28,5 @@
 {"n": 206, "slug": "2026-12-18-cog-senat-recettes-digitalisation-desinformation", "facts": [], "systems": [], "note": "Passports are not a national ID system."}
 {"n": 207, "slug": "2026-12-18-xaf-btw-afrinic-election-36-countries-no-vote", "facts": [], "systems": [], "note": "Nothing on a national ID system."}
 {"n": 209, "slug": "2026-12-22-gha-smart-africa-trust-alliance-ministerial-communique", "facts": [], "systems": [], "note": "Nothing on the national ID system."}
+{"n": 211, "slug": "2026-12-24-cog-note-circulaire-usage-du-niu", "facts": [], "systems": [{"system": "Numéro d'Identification Unique (NIU)", "country_label": "COG", "class": "other", "platform": "", "owner": "Ministère des Finances, du Budget et du Portefeuille public", "tiers": ""}], "note": "The NIU covers legal persons too and is not described as the national identity system."}
+{"n": 212, "slug": "2026-08-14-cog-numerique-les-tuyaux-ont-gagne-du-terrain-l-usage-cherche-encore-le-si", "facts": [], "systems": [], "note": "No national ID system is mentioned; the root certification authority is for electronic signatures, not identity."}

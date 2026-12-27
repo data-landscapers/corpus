@@ -229,6 +229,7 @@ CIV,PI-SPI,Côte d'Ivoire,retail,,BCEAO,,2026-09-16-bceao-liste-api-business-pi-
 CIV,PI-SPI,Côte d'Ivoire,retail,,BCEAO,,2026-12-15-xwa-bceao-liste-api-business-pi-spi-homologuees-15-dec-2026
 CIV,PI-SPI,Côte d'Ivoire,retail,,BCEAO,,2026-11-09-xwa-bceao-liste-api-business-pi-spi-homologuees-nov2026
 CIV,Green-Pay,Côte d'Ivoire,retail,payment terminals and consumer mobile app,Green-Pay,,2026-12-23-civ-green-pay-traboulsi
+CIV,PI-SPI,Côte d'Ivoire,retail,,BCEAO,,2026-12-24-pi-spi-adoption-lente-des-usagers-dans-lespace-umoa
 CMR,Orange Money Cameroun,Cameroun,retail,mobile money,Orange,,2026-09-17-cmr-agenceecofin-konoom-agrement-paiement-mobile
 CMR,MTN Mobile Money,Cameroun,retail,mobile money,Mobile Money Corporation,,2026-09-17-cmr-agenceecofin-konoom-agrement-paiement-mobile
 CMR,Konoom Mobile Money,Cameroun,retail,mobile money,Konoom Cameroun,,2026-09-17-cmr-agenceecofin-konoom-agrement-paiement-mobile
@@ -445,6 +446,7 @@ DZA,GIE Monetique / Satim bank cards,20 to 22 million cards in circulation,other
 DZA,CIB interbank card,Algeria,other,bank card,,,2026-12-16-dza-plafonds-paiements-cib-terminaux
 DZA,Mobi Pay,Algeria,retail,Mobi Pay,CNEP Banque,,2026-12-19-dza-banques-generalisation-paiement-electronique
 DZA,CIB / Dahabia,Algérie,other,,,,2026-12-22-dza-bank-abc-inclusion-financiere-sini
+DZA,Edahabia,DZA,retail,,Algérie Poste,,2026-12-26-dza-edahabia-activer-paiement-en-ligne-dab
 EGY,Instant Payment Network (IPN),Egypt,retail,InstaPay,Central Bank of Egypt,,2026-10-01-egypts-ipn-records-147-bln-transactions-in-2q-2026-cbe-governor
 EGY,InstaPay,Egypt,retail,,,,2026-09-23-enterpriseam-instapay-papss-egypt-integration
 EGY,InstaPay,Egypt,other,,Egyptian Banks Company,,2026-09-20-papss-meeza-card-integration-waya
@@ -562,6 +564,7 @@ ETH,EthSwitch,Ethiopia,retail,,"banks, the central bank and other institutions (
 ETH,M-PESA Ethiopia,Ethiopia,retail,,M-PESA Ethiopia,,2026-12-22-eth-mpesa-interoperable-qr-ethswitch
 ETH,EthSwitch,Ethiopia,retail,,,,2026-12-22-eth-mpesa-interoperable-qr-ethswitch
 ETH,EthSwitch,Ethiopia,other,,,,2026-12-25-eth-digital-id-access-to-services-opinion
+ETH,telebirr SuperApp,Ethiopia,retail,teleEV Charging,Ethio telecom,,2026-12-26-ethio-telecom-expands-ev-charging-network-as-ethiopia-prepares-for-cop
 GAB,MADIGIPAIE,Gabon,retail,QR code,,,2026-10-12-gab-biometricupdate-gabon-digital-payment-bill-beac-interoperability
 GAB,Madigipaie,Gabon,retail,QR code,Ministry of Digital Economy,,2026-07-07-gabon-lunion-madigipaie-libreville
 GAB,Madigipaie,GAB,retail,GIMAC QR code,Ministry of Digital Economy,,2026-03-01-gabon-madigipaie-taxigab
@@ -670,6 +673,7 @@ GHA,MTN MoMo,Ghana,retail,,MTN,,2026-12-21-xwa-coomson-bawumia-papss-eco-opinion
 GHA,AT mobile money,Ghana,retail,,AT,,2026-12-24-flutterwave-ghs-service-restored-processing-delays-on-mobile-money-fmjdg3
 GHA,MoMo,Ghana,retail,,MobileMoney Fintech Ltd,,2026-12-24-gha-mobilemoney-fintech-agents-expand-services
 GHA,MTN mobile money,Ghana,retail,,MTN,,2026-12-24-pawapay-performance-degradation-affecting-mtn-openapi-services-x9fh9q
+GHA,mobile money,Ghana,retail,,,,2026-12-25-gtbank-ghana-mobile-money-down-christmas
 GIN,NimbaPay,Guinea,retail,Mojaloop,BCRG,,2026-07-28-guinea-ecofin-nimbapay-national-instant-payment-system
 GIN,NimbaPay,Guinea,retail,Mojaloop,"BCRG, implemented by Guineenne de Monetique","banks, e-money institutions, microfinance institutions",2026-07-24-guinee-nimbapay-inclusion-financiere-infrastructure-numerique
 GIN,NimbaPay,Guinea,retail,Mojaloop,"BCRG, implemented by Guineenne de Monetique","banks, e-money institutions, microfinance institutions",2026-07-23-guinea-nimbapay-instant-payment-system-launch
@@ -1540,6 +1544,7 @@ TGO,PI-SPI,Togo,retail,PI-SPI,BCEAO,,2026-12-21-licences-arrived-venture-dried-u
 TGO,PI-SPI,Togo,retail,,BCEAO,,2026-12-21-xwa-pi-spi-52-api-business
 TGO,PI-SPI,Togo,retail,,BCEAO,,2026-12-15-xwa-bceao-liste-api-business-pi-spi-homologuees-15-dec-2026
 TGO,PI-SPI,Togo,retail,,BCEAO,,2026-11-09-xwa-bceao-liste-api-business-pi-spi-homologuees-nov2026
+TGO,Moov Money,TGO,retail,USSD mobile money,Moov Africa Togo,,2026-12-25-tgo-moov-money-nsia-invest-fonds-mobile
 TUN,walletii by Ooredoo,Tunisia,retail,digital wallet,Ooredoo Fintech,,2026-03-07-menastartupdigest-ooredoo-walletii-license
 TUN,Paysmart,Tunisia,retail,,,,2026-02-23 Central Bank Of Tunisia Reports 81% Surge In Mobile Payments As Tunisia Accelerates Its Digital Transformation In 2025
 TUN,e-Dinar wallets,Tunisia,retail,La Poste Tunisienne,La Poste Tunisienne,,2026-10-09-tun-lapresse-poste-inscriptions-en-ligne-e-dinar
@@ -1555,6 +1560,9 @@ TUN,walletii by Ooredoo,Tunisia,retail,,Ooredoo Fintech Tunisie,,2026-02-17-tun-
 TUN,Domestic IPS,Tunisia,retail,,,planned/piloted per DPI Map,2026-11-06-dpi-map-2026-11-12
 TUN,Mobile money,Tunisia,retail,,,implemented per DPI Map,2026-11-06-dpi-map-2026-11-12
 TUN,Paiement Mobile switch,Tunisia,retail,,Banque Centrale de Tunisie,,2025-01-01-tun-paiements-en-chiffres-en-tunisie-au-30-09-2025-bulletin-n14
+TUN,TUNPAY,national mobile payment label,retail,,,,2026-01-01-tun-tunisia-s-20-year-digital-transformation-journey
+TUN,Citizen digital wallet,Tunisia,retail,web,Tunisia Post,,2024-11-11-tun-national-services-portal-ict-digital-identity-services
+TUN,e-wallet,TUN,retail,citizen portal,,,2024-06-29-tun-90-100
 TZA,Zed360,Tanzania,other,Zed360,KCB Bank Tanzania,,2026-09-18-tza-thecitizen-kcb-zed360-school-fees-platform-nationwide
 TZA,Airtel Money School Pay,Tanzania,retail,,Airtel Tanzania,,2026-08-21-tan-airtel-money-school-pay-tanzania
 TZA,M-Pesa,Tanzania,retail,mobile money,Vodacom Tanzania,,2026-07-31-vodacom-lesotho-brings-micro-investing-to-m-pesa

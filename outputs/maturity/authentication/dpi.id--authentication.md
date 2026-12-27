@@ -21,8 +21,8 @@ The African Union's interoperability framework and the AfCFTA Digital Trade Prot
 | Stage | Countries |
 |---|---|
 | 5 Mature | 14 |
-| 4 Operating | 13 |
-| 3 Established | 10 |
+| 4 Operating | 15 |
+| 3 Established | 8 |
 | 2 Nascent | 11 |
 | 1 Absent | 0 |
 | Unplaced | 1 |
@@ -43,6 +43,7 @@ People could prove who they are online with a digital ID in 2026.
 
 - The Interior Ministry says Mobile ID, a smartphone digital identity, lets citizens carry out administrative procedures remotely ([source, 2026-02-10](https://interieur.gouv.dj/forum-sur-lidentite-numerique-et-lancement-du-projet-mobile-id/)).
 - The Interior Ministry says partner administrations use Mobile ID's authentication services, without direct access to the databases ([source, 2026-02-10](https://interieur.gouv.dj/forum-sur-lidentite-numerique-et-lancement-du-projet-mobile-id/)).
+- ANSIE's help page says residents holding a national ID can use the Djibouti Mobile ID app, activated at a registration office, to authenticate to online services ([source, 2026](https://mobileid.dj/help)).
 
 ### Egypt: 5 Mature
 
@@ -141,6 +142,7 @@ A government app verifies users of e-services, with over 10 million subscribers 
 - NITA-U's slides describe UgPass services in use: passwordless strong authentication for e-services, digital signature with PKI certificates, APIs and e-seal ([source, 2025-05](https://www.id4africa.com/2025/files/PS3-5-NITA-DigitalTrust-FINAL.pdf)).
 - NITA-U reports UgPass has 10M+ subscribers, 35+ MDAs and hundreds of service providers, including NITA eDOC, electronic government procurement and I&M Bank ([source, 2025-05](https://www.id4africa.com/2025/files/PS3-5-NITA-DigitalTrust-FINAL.pdf)).
 - NITA-U said UGHub connects NIRA's registry to more than 150 ministries, departments and agencies, plus banks and telecommunications companies, for identity verification ([source, 2026-10-01](https://www.newvision.co.ug/category/news/nira-to-register-learners-correct-identity-er-NV_241639_102026)).
+- The National Information Technology Authority's listing says UGPass is a smartphone digital ID app, with self-enrolment by national ID card or passport, online authentication and a vault for identity credentials ([source, 2026](https://apps.apple.com/ug/app/ugpass/id1577071940)).
 
 ### Algeria: 4 Operating
 
@@ -175,12 +177,13 @@ In 2026 secure e-signature was live in 37 of 40 administrations; no source found
 
 ### Cote d'Ivoire: 4 Operating
 
-Authentication was used across services in 2026; the ID app released in 2025 is not recognised by the authorities.
+Authentication was used across services in 2026; state ID apps exist, but no source shows how many people prove identity with them.
 
 - The DMOA says it is expanding electronic signature use across public administration, now reaching municipal officials in Marcory with support from the DGDDL and ANSSI ([source, 2026-09-15](https://techafricanews.com/2026/09/18/cote-divoire-expands-electronic-signature-paperless-administration/)).
 - The Directorate for the Modernisation of Administrative Organisation (DMOA) enrolled the mayor of Marcory and the municipality's secretary-general into the public administration electronic signature system on 15 September 2026, with ANSSI present to validate the enrolments ([source, 2026-09-15](https://techafricanews.com/2026/09/18/cote-divoire-expands-electronic-signature-paperless-administration/)).
 - ANSSI CI announced on 24 July 2026 that the national public key infrastructure (PKI) is in service, at the top of the issuing tree for electronic certificates ([source, 2026-07-24](https://www.anssi.ci/)).
 - ANSSI CI states the national PKI is the trust base for all certification authorities operating in Cote d'Ivoire and supports the national electronic trust service providers ([source, 2026-07-24](https://www.anssi.ci/)).
+- ONECI says MyONECI+ allows secure sharing of information with administrations and public services (police, town halls) and lets businesses and service providers verify customers' identity ([source, 2025-04-23](https://www.oneci.ci/actualites/1745532937)).
 
 ### Kenya: 4 Operating
 
@@ -189,6 +192,13 @@ Authentication was used across services in 2026; no mobile ID or ID wallet in us
 - IPRS Secretary Judith Kilobi said over 800 organisations, including banks, insurers, SACCOs, telecoms and employment agencies, are integrated for citizen verification ([source, 2026-06-26](https://www.kenyanews.go.ke/govt-enhances-registration-of-persons-through-new-technology/)).
 - The presentation says the Maisha Integrated Database has an eKYC layer through which relying agencies request validation, answered only with Boolean yes/no values, and that data goes only to whitelisted relying agencies ([source, 2024](https://id4africa.com/2024/ps1/PS1-2-Kenya-Final.pdf)).
 - The government told the World Bank's GovTech survey (2025 round, questions I-26 to I-26.2) that Kenya has a digital ID based on the unique national ID that enables remote authentication for online services and is actively used in online services and government systems, rating its functionality basic, and linked eCitizen's digital ID page, did.ecitizen.go.ke; the round's year stands for as_of ([source, 2025](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset)).
+
+### Liberia: 4 Operating
+
+In 2025 financial institutions and the civil service used the national ID verification service; no digital ID for proving identity online was found.
+
+- The Civil Service Agency uses the NIR's e-verification portal under a May 2024 MOU, per NIR media relations head Sargbe ([source, 2024-05](https://frontpageafricaonline.com/news/liberia-national-identification-registry-drives-digital-transformation-with-strategic-partnerships-and-enrollment-growth/)).
+- National Identification Registry head Andrew Peters says financial institutions are now fully integrated with the Know Your Customer verification system, as the registry deploys secure APIs for authorised institutions to verify data in real time through a national e-verification platform ([source, 2025-07-09](https://frontpageafricaonline.com/liberia-president-boakai-appoints-kofi-woods-to-lead-biometric-id-rollout-committee-sets-april-2026-as-new-deadline/)).
 
 ### Mozambique: 4 Operating
 
@@ -246,6 +256,14 @@ In 2026 one-time-code login on the ID number served public services and banks; n
 - The deck says ANID serves as identity service provider to banks and financial institutions for e-KYC and to public services, with verification by QR code, remote API, mobile app and USSD ([source, 2026](https://id4africa.com/2026/files/T1-2-4-Togo-FINAL.pdf)).
 - The government told the World Bank's GovTech survey (2025 round, questions I-26 to I-26.2) that Togo has a digital ID based on the unique national ID that enables remote authentication for online services and is actively used in online services and government systems, rating its functionality basic, and linked ANID's e-ID Togo page; the round's year stands for as_of ([source, 2025](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset)).
 
+### Zambia: 4 Operating
+
+A government app signs people in across public services, with over 50,000 downloads; proving identity online with a digital ID is not known.
+
+- SMART Zambia says citizens can access their digital identities through its government mobile application ([source, 2025-05-20](https://www.linkedin.com/posts/smart-zambia_zamportal-digitalzambia-efficientservices-activity-7330503899402993664-nByS)).
+- The Google Play listing for the ZamGov app (developer DOTGOV SOLUTIONS, 50K+ downloads) offers secured password-less authentication and unlimited sign-requests for access to Zambian public services ([source, 2026-03-26](https://play.google.com/store/apps/details?hl=en&id=net.dotgov.zammobile)).
+- The Presidential Delivery Unit says the FISP e-Voucher system, a farm-input subsidy programme, uses electronic Know-Your-Customer verification to cut duplication and ghost beneficiaries, rolled out to all 116 districts with redemption closing on 15 January 2026, though the document does not name the national ID register as the thing checked ([source, 2026-01-15](https://www.pdu.gov.zm/blog/how-fisp-e-voucher-is-delivering-support-where-it-matters-most)).
+
 ### Angola: 3 Established
 
 Angola checks IDs against its database for passports and certified a digital ID wallet in 2026; no use across several services has been found.
@@ -280,13 +298,6 @@ An authentication service was in use in 2026; no source found reports use across
 
 - Digital identity cards in Lesotho are listed among domestic eKYC frameworks that have financial services use cases (FinMark Trust, June 2026; no date for the use, published date used) ([source, 2026-06](https://finmark.org.za/knowledge-hub/blog/building-a-cross-border-dpi-for-financial-inclusion-in-sadc)).
 
-### Liberia: 3 Established
-
-An authentication service was in use in 2024; no source found reports use across services.
-
-- The Civil Service Agency uses the NIR's e-verification portal under a May 2024 MOU, per NIR media relations head Sargbe ([source, 2024-05](https://frontpageafricaonline.com/news/liberia-national-identification-registry-drives-digital-transformation-with-strategic-partnerships-and-enrollment-growth/)).
-- NIR says the NBIS includes a verification platform to authenticate card holders and an API linking other institutions' systems, which the Civil Service Agency is using for its employee headcount ([source, 2024-05-28](https://www.thenewdawnliberia.com/csa-and-nir-sign-mou-for-service-delivery/)).
-
 ### Namibia: 3 Established
 
 An authentication service was in use in 2026; no source found reports use across services.
@@ -302,12 +313,6 @@ An authentication service was in use in 2026; no source found reports use across
 
 - The e-Sénégal single-window app, launched 24 March 2026 and built by SENUM SA, gives access through authentication on the NIN carried on the biometric identity card, with judicial-record, nationality-certificate and similar procedures live at launch ([source, 2026-03-24](https://www.ndarinfo.com/Comment-obtenir-ses-documents-administratifs-en-ligne-avec-la-nouvelle-appli-e-Senegal_a43744.html)).
 - ARCOP says the APPEL e-procurement platform, inaugurated on 14 October 2025, combines strong authentication, data encryption and electronic signature and timestamping ([source, 2025-10-14](https://arcop.sn/2025/10/17/appel-le-clic-de-la-transparence-le-senegal-entre-dans-lere-numerique-de-la-commande-publique/)).
-
-### Zambia: 3 Established
-
-An authentication service was in use in 2026; no source found reports use across services.
-
-- The Presidential Delivery Unit says the FISP e-Voucher system, a farm-input subsidy programme, uses electronic Know-Your-Customer verification to cut duplication and ghost beneficiaries, rolled out to all 116 districts with redemption closing on 15 January 2026, though the document does not name the national ID register as the thing checked ([source, 2026-01-15](https://www.pdu.gov.zm/blog/how-fisp-e-voucher-is-delivering-support-where-it-matters-most)).
 
 ### Zimbabwe: 3 Established
 
@@ -336,10 +341,11 @@ A platform to check ID numbers online was being built in 2025; whether it is in 
 
 ### DR Congo: 2 Nascent
 
-An authentication or e-signature service was under way in 2026; none in service is on record.
+A state digital ID app appeared in 2026; no source shows anyone yet authenticated with it.
 
+- RDCPASS's app store listing says it is the official digital identity of DRC citizens, a service of the Ministry of Digital Economy, with face recognition login verified by its servers and Face ID or fingerprint approval of sign-ins to online services ([source, 2026](https://apps.apple.com/us/app/rdcpass/id6812831990)).
 - The environment ministry states that RDC-Pass, the official digital identifier, is enrolling ministry staff, and quotes the minister saying the project is now operational ([source, 2026-12-10](https://medd.gouv.cd/identification-numerique-la-ministre-marie-nyange-ndambo-recoit-des-agents-de-rdc-pass/)).
-- Agence Ecofin reports Minister Kibassa Maliba said on 28 September 2026 that RDC-PASS, launched in June to identify and authenticate Congolese for digital services, entered a first operational phase in September with 50 enrolment agents trained ([source, 2026-09-28](https://www.agenceecofin.com/actualites-numerique/3009-142019-rdc-strategies-identite-numerique-et-cybersecurite-au-bilan-d-un-an-de-reformes)).
+- ANCE, the national electronic certification authority, signed an MoU on 3 December 2026 making Tridentity-RDC, operator of the RDC-PASS platform launched 13 June 2026, the principal registration authority and a subordinate certification authority in the national digital trust chain, with audits and service levels; ANCE says the next phase is operation, audits and scale-up ([source, 2026-12-03](https://acp.cd/economie/numerique-signature-dun-protocole-daccord-entre-une-agence-nationale-et-la-societe-tridentity-rdc/)).
 
 ### Gabon: 2 Nascent
 
@@ -347,6 +353,7 @@ An authentication or e-signature service was under way in 2026; none in service 
 
 - The Gabon Digital programme, World Bank financed and run by the digital economy ministry, includes a national digital identity system meant to modernise identification and access to public services ([source, 2026-09](https://www.gabonreview.com/etat-civil-des-experts-reunis-a-ntoum-pour-preparer-la-reforme-numerique/)).
 - GabonReview says the SNID will give every resident a digital identity with the same legal value as physical identity, with signatures, payments and validations authenticated ([source, 2025-09-16](https://www.gabonreview.com/identite-digitale-le-gabon-franchit-un-cap-vers-une-gouvernance-inclusive-et-securisee/)).
+- ANINF says its Director General signed a contract with Thales on 1 March 2024 to upgrade the national PKI solution, which produces the certificates on the chip of the electronic national identity card ([source, 2024-03-01](https://aninf.ga/signature-de-contrat-pour-la-mise-a-niveau-de-la-solution-pki-nationale-et-passeport-entre-laninf-et-le-groupe-thales/)).
 
 ### Guinea: 2 Nascent
 
@@ -362,8 +369,10 @@ An authentication or e-signature service was under way in 2026; none in service 
 
 ### Madagascar: 2 Nascent
 
-A digital signature rule and a key infrastructure were in place but unused in 2025; whether any service now uses them is not known.
+In 2026 certificates signed messages between government systems; no service for proving a person's identity online has been found.
 
+- The Unité de Gouvernance Digitale says every message exchanged over the RAHAKA national interoperability platform is encrypted, signed with a PKI-MG certificate and time-stamped ([source, 2026-12-10](https://fr.linkedin.com/posts/ugd-mg_interop%C3%A9rabilit%C3%A9-govtech-dpi-activity-7536859358177947648-Q_Pj)).
+- The Unité de Gouvernance Digitale, acting as National Digital Trust Authority (ANCN), invited future trust service providers to a 1 December 2026 webinar on the electronic signature regulatory framework, the implementation roadmap and the conditions for becoming a provider ([source, 2026-11-24](https://fr.linkedin.com/posts/ugd-mg_confiancenum%C3%A9rique-esignature-pkimg-activity-7530955892696158208-uWTF)).
 - The government told the World Bank's GovTech survey (2025) that a digital signature regulation and a PKI are in place but not yet used; the line gives no earlier year, so as_of is the survey round's 2025 ([source, 2025](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset)).
 
 ### Mali: 2 Nascent

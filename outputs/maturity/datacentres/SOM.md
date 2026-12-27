@@ -2,7 +2,7 @@
 
 ## Data centres for hire in service
 
-**In service, Tier III, and two of them.** [Dalkom Somalia says it offers colocation hosting to business customers from its own data centres in Mogadishu and Nairobi](<https://web.archive.org/web/20260812153834/http://www.dalkomsomalia.com/managed-national.php?id=187>). These place a data centre for hire in service. No source found states one at Tier III or above. Tier III, as the Uptime Institute defines it, means power and cooling can be maintained without shutting the data centre down.
+**In service, Tier III, and two of them.** [Dalkom Somalia says it offers colocation hosting to business customers from its own data centres in Mogadishu and Nairobi](<https://web.archive.org/web/20260812153834/http://www.dalkomsomalia.com/managed-national.php?id=187>). In December 2026 its chief executive [described the Mogadishu site as an open-access data centre](<https://www.dawan.africa/news/somalia-begins-licensing-companies-that-hold-citizens-personal-data>) where companies and institutions can store their data. No source found states a data centre at Tier III or above. Tier III, as the Uptime Institute defines it, means power and cooling can be maintained without shutting the data centre down.
 
 **A global cloud region.** Nothing found says a global cloud provider runs a region beside [the data centres](<https://web.archive.org/web/20260812153834/http://www.dalkomsomalia.com/managed-national.php?id=187>). Only a live region of a public cloud provider answers this question; an announced region, a content cache or an edge site does not.
 

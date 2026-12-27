@@ -9,10 +9,10 @@
       "remote": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "COD-026;COD-011",
-      "gaps": "No source found since October 2023 says an authentication service is in use.",
-      "note": "RDC-PASS agents were enrolling ministry staff on 10 December 2026 and the ministry called the project operational (COD-026). No source shows an authentication in use, so the cell stays at 2.",
-      "as_at": "2026-12-13"
+      "stage_sources": "COD-030;COD-026;COD-022",
+      "gaps": "No source shows an authentication through RDC-PASS actually made, which services accept it or how many people hold it.",
+      "note": "The RDCPASS app listing describes face login, partner sign-in and identity proof, but the certification authority said on 3 December 2026 that operation was the next phase and enrolment of ministry staff had only begun, so it stays at 2.",
+      "as_at": "2026-12-27"
     }
   ]
 }

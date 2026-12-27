@@ -625,6 +625,7 @@ DZA,Icosnet data centres (Algiers and Oran),datacenters à Alger et Oran,datacen
 DZA,"Centre de données dédié à l'intelligence artificielle, Oran",Algeria,datacentre,,,,2026-12-14-dza-echo-souverainete-numerique-centres-de-donnees
 DZA,Ayrad,Algeria,other,sovereign cloud,Ayrad,,2026-12-17-xaf-agis-algiers-ai-sovereignty-cloud-cost
 DZA,data centre dedicated to artificial intelligence (inauguration being prepared),Algeria,other,,,,2026-12-22-dza-zerrouki-apn-couverture-3000-zones
+DZA,Ministry of Health data centre,data centre at Ministry of Health level,other,,Ministry of Health,,2026-12-24-dza-sante-numerisation-transfert-des-malades
 EGY,Hassan Allam Digital Infrastructure data center,,other,,Hassan Allam Holding and A15,,2026-10-07-egy-enterpriseam-data-center-equity-consortium
 EGY,Kemet data centre (Sokhna),,other,,INTRO Investment Holding,planned Tier 3,2026-09-23-egy-ahramonline-kemet-data-centre-intro-holding
 EGY,"National data hub, Ain Sokhna",,other,,State,,2026-09-23-egy-ahramonline-kemet-data-centre-intro-holding
@@ -733,6 +734,7 @@ EGY,Africa Data Centers Egypt,Egypt,other,,"Vodafone Business, Elsewedy Electric
 EGY,Africa Data Centres Egypt,"announced project, 20 MW initial, Vodafone Business with Elsewedy Electric and Cassava Technologies",other,,,,2026-12-15-vodafone-egypt-egp18bn-technotime
 EGY,GPX Egypt data centre,EGY,datacentre,,GPX Global Systems,,2026-12-17-gpx-egypt-data-centre-sale-to-raya
 EGY,e-finance data centres,Egypt,datacentre,data centres and cloud platforms,e-finance,,2026-12-17-egy-eset-efinance-mou-cairo-ict
+EGY,Government Electronic Certification Authority data centre,EGY,other,,Ministry of Finance,,2026-06-16-egy-upgraded-government-e-signature-data-centre
 ERI,National Statistics Office data centre,National Statistics Office data centre,other,,Eritrea National Statistics Office,,2016-07-04-afdb-eri-001-eritrea-pfm-statistics-capacity-building
 ERI,Eritel Datacenters,Eritel's Datacenters,datacentre,,Eritel Telecom Corporation,,2026-08-31-eritel-private-cloud-services
 ERI,Eritel Nextcloud,Eritel Private Cloud Services,other,Nextcloud,Eritel Telecom Corporation,Platinum; Gold; Silver,2026-08-31-eritel-private-cloud-services
@@ -1151,6 +1153,7 @@ KEN,Microsoft-G42 Olkaria data-centre project,Kenya,other,,Microsoft and G42,,20
 KEN,Konza Data Centre,KEN,other,,,,2026-09-10-ken-today-undp-kenya-and-the-technopolis-development-authority-signed-a-le
 KEN,"National Data Centre, Konza Technopolis",Kenya,datacentre,,government,Tier III,2026-12-15-kenya-un-african-role-global-ai-rules
 KEN,Konza National Data Centre,KEN,datacentre,,,,2026-12-18-ken-konza-power-water-ppp-data-centre
+KEN,Tivaterra Kilifi data-centre park (planned),Kenya,other,,Tivaterra Limited,,2026-12-26-kilifi-data-centre-ndii-defends-water-power-land
 LBR,Cable Consortium of Liberia Monrovia landing facility,Co-location services,datacentre,,Cable Consortium of Liberia,,2025-04-29-cable-consortium-of-liberia-co-location-services
 LBR,National data center (planned),national data center,other,,Government of Liberia (Ministry of Posts and Telecommunications),,2026-09-30-liberia-national-data-center-investors-power
 LBR,National data center (planned),national data center,other,,Government of Liberia,,2026-07-23-liberia-lta-commissioner-honnah-expanding-digital-access
@@ -1473,6 +1476,7 @@ MWI,TNM data centres,existing data centres,other,,TNM,,2026-12-09-mwi-namalomba-
 MWI,TNM data centres,Malawi,other,,TNM,,2026-12-09-mwi-tnm-ai-credit-scoring-mobile-loans
 MWI,TNM data centres (Lilongwe and Blantyre),two major data centres in Lilongwe and Blantyre,other,,TNM,,2026-12-09-mwi-ai-summit-growth-policy
 MWI,National Data Centre,Malawi,other,,,,2026-08-30-mwi-malawi-advances-digital-transformation-and-national-ai-strategy
+MWI,"National Data Center, Lilongwe",national data center,other,,government,,2026-03-24-mwi-digital-malawi-acceleration-project-dmap-stakeholder-engagement-worksh
 NAM,Armada,Armada datacentre,datacentre,,Paratus,,2026-06-15 Namibia encouraged by Angola on datacentre establishment
 NAM,Virtual Space Data Centre,Virtual Space Data Centre,datacentre,,Airbus and Namibia University of Science & Technology,,2026-06-15 Namibia encouraged by Angola on datacentre establishment
 NAM,National Data Centre (planned),national datacentre,other,,Government of Namibia,,2026-06-15 Namibia encouraged by Angola on datacentre establishment
@@ -1945,6 +1949,8 @@ SOM,Hormuud local data centres,Hormuud Telecom data centres,other,,Hormuud Telec
 SOM,"Dalkom Somalia datacentre, Mogadishu",Somalia,datacentre,,Dalkom Somalia,,2026-10-16-som-dalkom-colocation-web-hosting-services
 SOM,"Hormuud Telecom data centres (11, 10 MW combined)",Somalia,other,,Hormuud Telecom,,2025-11-27-som-garowe-hormuud-oped-solar-data-centres
 SOM,Government National Data Center,Somalia,other,,Government of Somalia,,2026-10-16-som-wb-op00475480-api-gateway-sso-portal-reoi
+SOM,Dalkom Somalia data centre,Somalia,datacentre,,Dalkom Somalia,,2026-12-26-somalia-begins-licensing-companies-holding-personal-data
+SOM,Dalkom Somalia data centre in Mogadishu,Somalia,datacentre,,Dalkom Somalia,,2026-12-26-somalia-dpa-first-private-sector-registration-dalkom
 SSD,National data centre (under construction),national data center,other,,Government of South Sudan,,2026-04-30-ateny-digital-transformation-nairobi-summit-eyeradio
 SSD,National data center infrastructure,national data center,other,,Managed by mgi communications ag for the NCA,,2026-01-17 South Sudan NCA establishes gateway services and data centre oversight committee
 SSD,"Trinity Technologies Tier 2 Datacenter, Hai Malakal, Juba",Datacenter,datacentre,,Trinity Technologies Limited,,2026-08-29-trinity-technologies-datacentre-about

@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-COD,use,use,coverage,underway,2026-08-13,COD-001;COD-002;COD-003;COD-004;COD-005;COD-006;COD-007;COD-008;COD-009;COD-010;COD-011,,
-COD,use,sectors,coverage,,,,,nothing found
+COD,use,use,coverage,inservice,2026,COD-016,COD-007=underway;COD-001=underway;COD-002=underway;COD-012=underway;COD-005=underway;COD-015=underway;COD-008=underway;COD-009=underway;COD-003=underway;COD-006=underway;COD-010=underway;COD-013=underway;COD-014=underway;COD-004=underway;COD-011=underway,
+COD,use,sectors,coverage,several,2026,COD-017,,
 COD,use,usage,coverage,,,,,nothing found

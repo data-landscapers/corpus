@@ -1,0 +1,15 @@
+{
+ "slug": "2026-10-30-syc-ai-to-support-permits-healthcare-and-fraud-detection-under-seychelles-50-million-digital-plan",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Government Cloud & Government Data Centre",
+   "country_label": "Seychelles",
+   "class": "other",
+   "platform": "",
+   "owner": "Government of Seychelles",
+   "tiers": ""
+  }
+ ],
+ "note": "Only an in-country government cloud is planned, with a remark on sovereignty; no rule that data must be kept in the country is stated."
+}

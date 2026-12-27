@@ -147,6 +147,7 @@ DZA,"AI data centre, El Akid Lotfi, Oran",Algeria,localai,GPU clusters,,,2026-12
 DZA,data centre dedicated to artificial intelligence,Algeria,localai,,,,2026-12-22-dza-zerrouki-apn-couverture-3000-zones
 DZA,CERIST AI infrastructure (16 GPUs),DZA,localai,,CERIST,,2026-12-24-dza-cerist-plateforme-ia-16-gpu
 DZA,Hadretna,Algeria,localai,www.hadretna.ai,Fentech (Tamatech),,2024-07-15-dza-research-project-taps-crowdsourced-data-to-build-algerian-llm
+DZA,infrastructure de calcul dédiée à l'intelligence artificielle,DZA,localai,16 GPU,CERIST,,2026-12-24-dza-cerist-inaugure-infrastructure-calcul-ia
 EGY,Egypt sovereign AI data centre,Egypt,localai,GPU-as-a-Service,Vodafone Business and Cassava Technologies,,2026-09-08-maspero-vodafone-elsewedy-cassava-egypt-data-centre
 EGY,Karnak,Egypt,localai,Arabic large language model,"Applied Innovation Center, Ministry of Communications and Information Technology",national,2026-08-24-ahram-egypt-mcit-minister-ai-regional-global-position
 EGY,Karnak,Egypt,localai,Arabic large language model,"Applied Innovation Center, Ministry of Communications and Information Technology",national,2026-08-24-ahram-gate-egypt-karnak-chat-llm-digital-sovereignty
@@ -729,6 +730,8 @@ ZAF,Lekker AI visualiser,South Africa,other,,Lekker AI,,2026-12-24-lekker-ai-zac
 ZAF,AI-powered TCM diagnostic tool,South Africa,localai,,African Center of Chinese Medicine and Acupuncture,,2026-12-23-xgl-xinhua-china-open-source-ai-developing-countries
 ZAF,FirstCoreAI Factory,South Africa,localai,GPU inference platform,FirstNet,,2026-08-01-zaf-firstcoreai-launches-a-sovereign-ai-factory-in-south-africa
 ZAF,UCT HPC,ZAF,localai,NVIDIA A-100 GPU cluster,University of Cape Town,,2025-06-20-zaf-a-new-era-of-accessible-high-performance-computing-at-uct
+ZAF,Pixie,South Africa,localai,Sixty60 app,Shoprite Group,,2026-12-25-zaf-e-commerce-market-picks-up-speed
+ZAF,W.CHEF,South Africa,localai,,Woolworths,,2026-12-25-zaf-e-commerce-market-picks-up-speed
 ZMB,UNDP country-hosted AI compute,Zambia,localai,GPU,UNDP programme,,2026-09-17-xaf-undp-local-ai-compute-infrastructure-africa-six-countries
 ZMB,AI/ML GPU-accelerated server platform,Zambia,localai,GPU-accelerated servers with 150TB storage engines,INFRATEL Corporation Limited,national,2026-06-01-infratel-150tb-storage-aiml-tender
 ZMB,"timbuktoo EDGE node, University of Zambia AI UniPod",Zambia,localai,sovereign AI compute node,"UNDP timbuktoo EDGE, University of Zambia",,2026-10-14-zmb-undp-lusaka-water-ai-non-revenue-water-pilot

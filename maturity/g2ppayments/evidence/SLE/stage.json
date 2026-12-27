@@ -6,13 +6,13 @@
       "stage": "3",
       "payment": "inservice",
       "streams": "",
-      "linked": "",
+      "linked": "linked",
       "cap": "",
       "flags": "",
       "stage_sources": "SLE-001;SLE-002",
       "gaps": "No source found since October 2023 shows two or more main government payment streams paid digitally.",
-      "note": "NaCSA disbursed social safety net grants through Afrimoney in July 2026, so stage 3. No second main stream is shown.",
-      "as_at": "2026-11-05"
+      "note": "Social safety net grants were paid by mobile money in July 2026, so stage 3. The Ministry of Finance uses the National Identification Number to verify the payroll, but no second main stream is shown to be paid digitally, so not stage 4.",
+      "as_at": "2026-12-27"
     }
   ]
 }

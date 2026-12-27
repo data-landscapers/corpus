@@ -123,3 +123,6 @@
 {"n": 496, "slug": "2026-12-24-2026-regulators-african-tech-fine-print", "facts": [], "systems": [], "note": "The central bank localisation rule is not stated to cover government or state data."}
 {"n": 497, "slug": "2026-12-24-nga-gazette-mauldin-security-and-openness", "facts": [], "systems": [], "note": "Opinion on technological sovereignty; no state data goal, rule, hosting or contract term."}
 {"n": 498, "slug": "2026-12-24-nga-kasi-cloud-host-financial-data", "facts": [], "systems": [], "note": "The CBN rule covers financial transaction data, not government or state data."}
+{"n": 499, "slug": "2026-12-25-nga-galaxy-backbone-hosts-nitda-director-general-to-assess-data-localisation-readiness-in", "facts": [], "systems": [], "note": "The localisation deadline covers payment transaction data, not state data, and Galaxy Backbone's hosting for government is stated as capacity and commitment, with no government data or system said to be hosted."}
+{"n": 500, "slug": "2026-04-10-nga-nitda-it-project-clearance-guidelines-2026", "facts": [], "systems": [], "note": "Indigenous content preference is not a rule on state data."}
+{"n": 501, "slug": "2026-04-01-nga-nitda-licensing-guidelines-it-clearance-assurance-firms", "facts": [], "systems": [], "note": "No rule or goal on keeping government data or systems under national control is stated."}

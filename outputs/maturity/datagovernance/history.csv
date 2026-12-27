@@ -26,3 +26,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-09,EGY,gov.policy--data-governance-policy,fact,no evidence,2,EGY-001,"External claims (unegov unegov-8d0cb3c771): Egypt told the UN E-Government Survey (answered 2025) that a data law creating a Data Authority is in final draft before Cabinet, a policy being written; no evidence to 2"
 2026-12-16,CAF,gov.policy--data-governance-policy,fact,no evidence,2,CAF-001,A July 2026 World Bank report says a national data governance strategy has been drafted and is being validated.
 2026-12-16,ETH,gov.policy--data-governance-policy,fact,2,2,ETH-004,"December 2026 reports mention a framework but name no approval or launch of the strategy, which was still being designed."
+2026-12-27,LBY,gov.policy--data-governance-policy,fact,3,3,LBY-001;LBY-003,"The government data governance policy is now dated to December 2022. No body named to carry it out has been found, so the stage holds."

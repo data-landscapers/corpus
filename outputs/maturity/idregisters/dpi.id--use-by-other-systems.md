@@ -21,8 +21,8 @@ The African Union's interoperability framework and Data Policy Framework ask tha
 | Stage | Countries |
 |---|---|
 | 5 Mature | 1 |
-| 4 Operating | 6 |
-| 3 Established | 16 |
+| 4 Operating | 7 |
+| 3 Established | 15 |
 | 2 Nascent | 9 |
 | 1 Absent | 0 |
 | Unplaced | 2 |
@@ -72,6 +72,14 @@ The social register, voter registration and tax filing used the national ID numb
 - Olaniwun Ajayi LP says the NIMC Act 2026 gives statutory basis to requirements, many already in practice, that registering to vote and filing tax returns need a NIN ([source, 2026-06-26](https://oal.law/the-nimc-act-2026-explained-what-nigerias-new-identity-law-means-for-you/)).
 - The Federal Inland Revenue Service said that under the Nigeria Tax Administration Act, due to take effect in January 2026, the National Identification Number automatically serves as the Tax ID for individuals ([source, 2026-01](https://guardian.ng/news/nin-cac-number-to-serve-as-tax-id-firs/)).
 - President Tinubu said NIMC had linked data with 125 partner agencies, including the Federal Inland Revenue Service for tax records ([source, 2025-09-16](https://guardian.ng/featured/126m-nigerians-secure-nin-database-capacity-hits-250m-fg/)).
+
+### Sierra Leone: 4 Operating
+
+Tax, payroll and social security used the national number in 2026; no figure from checking a register against it is known.
+
+- The NCRA Director-General said the National Revenue Authority already uses the National Identification Number for tax administration ([source, 2026-08-05](https://thecalabashnewspaper.com/archives/63084)).
+- The NCRA Director-General said the NIN is already used for tax administration, Ministry of Finance payroll verification, NASSIT social security services, business registration by the National Investment Board, and driver and vehicle licensing ([source, 2026-08-05](https://thecalabashnewspaper.com/archives/63084)).
+- Vibbie says the NIN is linked to government payroll, among other government services, under the parliament's ratification and directives ([source, 2024-04-11](https://www.biometricupdate.com/202404/sierra-leone-putting-digital-id-at-the-center-of-its-digital-transformation-agenda)).
 
 ### Tanzania: 4 Operating
 
@@ -173,13 +181,6 @@ The voters' roll and public-service payroll used the national ID by 2026; a thir
 - The High Commission of Rwanda in Nigeria says everyone aged 18 or over with a Rwandan national ID card is automatically registered on the voters' list ([source, 2024-05-18](https://www.rwandainnigeria.gov.rw/index.php?eID=dumpFile&f=101349&t=f&token=beb4565a7b4f20efef3e58d831d4f6d89bc46150)).
 - The National Electoral Commission chair said all Rwandans aged 18 and over with national identification cards appear on the final voters' list released on 30 June 2024, and voters must show the national ID to vote ([source, 2024-06-30](https://web.archive.org/web/20240704050457/https://english.news.cn/africa/20240630/d53b82a4596a423cb1b5a72c86614444/c.html)).
 - The IPPIS Rwanda developer page says its API gives partner systems public-servant identity profiles including NID verification ([source, 2026-10-16](https://www.api.ippis.rw/)).
-
-### Sierra Leone: 3 Established
-
-Government payroll was linked to the national ID number by 2024; no source found reports use by other main registers.
-
-- Vibbie says the NIN is linked to government payroll, among other government services, under the parliament's ratification and directives ([source, 2024-04-11](https://www.biometricupdate.com/202404/sierra-leone-putting-digital-id-at-the-center-of-its-digital-transformation-agenda)).
-- The Electoral Commission said on 10 August 2026 that linking its voter registration with the NCRA identity system would help verify eligible voters and reduce duplication ahead of the 2028 elections ([source, 2026-08-10](https://sierraloaded.sl/news/ncra-calls-stronger-investment-in-digital/)).
 
 ### Sudan: 3 Established
 

@@ -7,3 +7,4 @@
 {"n": 51, "slug": "2026-11-05-xaf-ipinfo-afrinic-addresses-used-outside-africa-whereis", "facts": [], "systems": [], "note": "No data centre stated."}
 {"n": 53, "slug": "2026-11-13-syc-2027-budget-book-part-2-assumptions-objectives-companion", "facts": [], "systems": [{"system": "Cloud and Data Centre project", "country_label": "Seychelles", "class": "other", "platform": "", "owner": "Government of Seychelles (World Bank-financed)", "tiers": ""}], "note": "A funded project only; the page states no nationally owned data centre for hire in service."}
 {"n": 58, "slug": "2026-11-19-xaf-cio-africa-landed-not-delivered-terrestrial-fibre", "facts": [], "systems": [], "note": "Nothing on data centres."}
+{"n": 76, "slug": "2026-12-15-world-bank-syc-2026-transformative-resilient-inclusive-digital-economy", "facts": [], "systems": [], "note": "A government data centre is funded, but nothing says it is for hire or hosts state data now."}

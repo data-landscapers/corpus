@@ -180,6 +180,7 @@ EGY,Comprehensive National Data System,Egypt,exchange,six platforms,"Prime Minis
 EGY,Government digital switch (G2G),المحول الرقمي الحكومي (G2G),exchange,G2G,,,2026-06-27-egy-mohesr-digital-transformation-fy-2025-2026
 EGY,CAPMAS unified data exchange platform,CAPMAS unified data exchange platform,exchange,,CAPMAS,,2026-12-20-egy-capmas-unified-data-exchange-platform
 EGY,منصة موحدة لتبادل البيانات مع الجهات الحكومية,unified data exchange platform with government bodies,exchange,,CAPMAS,,2026-12-21-xna-capmas-arab-statistical-work-regional-workshop
+EGY,interconnection of the Internal Trade Development Authority with government bodies,Egypt,other,,Internal Trade Development Authority,,2026-12-24-egy-commercial-registry-digital-protocol-mcit
 ERI,ASYCUDA World,Eritrea,other,UNCTAD ASYCUDA World,Government of Eritrea (customs),,2026-01-08 Eritrea launches ASYCUDA World digital customs system
 ETH,national data exchange platform,Ethiopia,exchange,,Government of Ethiopia,,2026-07-25-birrmetrics-mesob-meets-the-monster-it-was-built-to-kill
 ETH,MESOB,Ethiopia,other,,Federal MESOB service,,2026-07-25-birrmetrics-mesob-meets-the-monster-it-was-built-to-kill
@@ -197,6 +198,7 @@ GAB,Interoperability Platform (IoP),Gabon,exchange,,Gabonese Republic,,2026-07-1
 GAB,NEXUS,Gabon,other,INTERPOL,INTERPOL,,2026-12-02-gab-moukoumbi-interpol-audience-nexus-platform
 GAB,plateforme d'interopérabilité,plateforme d'interopérabilité (with portail unique des services publics),exchange,,Government of Gabon; contractor consortium Tahaluf and National Pulse,,2026-12-16-gab-tribune-conseil-des-ministres-aveu-echec
 GAB,"interoperability platform (planned, Tahaluf and National Pulse PPP)",Gabon,other,,,,2026-12-16-gab-tresorpay-gadiwa-decret-portail-unique
+GAB,Interopérabilité des données (Gabon Digital),Interopérabilité des données,exchange,,ANINF,,2025-02-23-gab-gabon-digital-vers-une-acceleration-du-programme
 GHA,eGIF national data-exchange hub,Ghana,exchange,,Ministry of Communications and Digitalisation,,2024-01-01 Ghana national data exchange case study (Digital Impact Alliance)
 GHA,Ghana.gov,Ghana,other,,,,2024-01-01 Ghana national data exchange case study (Digital Impact Alliance)
 GHA,Smart Africa Data Exchange (SADX),Ghana,other,,Smart Africa,,2025-12-19-smart-africa-ascend-sadx-pilot
@@ -212,6 +214,7 @@ GHA,CitizenApp Data Interoperability System,Ghana,exchange,,,,2026-11-03-gha-ref
 GHA,Data Exchange System,Ghana,exchange,,Public,,2026-11-06-dpi-map-2026-11-12
 GHA,National Data Exchange,Ghana,exchange,,"Ministry of Communication, Digital Technology and Innovations",,2026-12-01-sam-george-calls-for-stronger-african-control-over-data-and-digital-in
 GHA,National Data Exchange,National Data Exchange,exchange,,"Ministry of Communication, Digital Technology and Innovations",,2026-12-01-gha-moc-ghana-must-capture-value-from-its-data
+GHA,National Data Exchange,National Data Exchange,exchange,,NITA,,2026-08-22-gha-nita-gearing-up-for-national-cross-border-data-sharing
 GIN,X-Road,Guinea,exchange,X-Road,ANDE,,2026-08-21-vision-guinee-transformation-numerique-le-ministre-francois-bourouno
 GIN,Portail national e-service,Guinea,other,,Ministry of Administrative Modernisation,,2026-08-21-vision-guinee-transformation-numerique-le-ministre-francois-bourouno
 GIN,X-Road,Guinea,exchange,X-Road,ANDE,,2026-08-20-africa-guinee-acceleration-de-la-modernisation-de-l
@@ -264,6 +267,8 @@ LBY,national data exchange network,national data exchange network,exchange,,Gene
 LBY,Libya-Egypt labour ministries electronic link,Libya,other,,Ministry of Labour and Rehabilitation,,2026-11-19-lby-libya-egypt-labour-ministries-electronic-link
 LBY,government connection project (الربط الحكومي),Libya,other,unified secure government network,New Generation Technology,,2026-12-17-lby-libyan-innovations-telecom-expo-government-network
 LBY,LY-NDEX,National data distributor LY-NDEX,exchange,,General Information Authority,,2026-12-20-lby-gia-dawlati-ly-ndex-integration
+LBY,National Data Exchange Platform (LY-NDEX),Libya,exchange,,,,2026-07-01-lby-the-general-authority-for-information-reviews-its-national-vision-for
+LBY,الربط الالكتروني (Social Affairs - Civil Status Authority electronic link),Libya,other,,Ministry of Social Affairs; Civil Status Authority,,2025-02-10-lby-social-affairs-ministry-civil-status-data-linkage
 LSO,X-Road,Lesotho,exchange,X-Road,MICSTI,,2026-02-20 MICSTI AND NUL ADVANCED LESOTHO DIGITAL PUBLIC INFRASTRUCTURE
 LSO,MOSIP,Lesotho,other,MOSIP,MICSTI,,2026-02-20 MICSTI AND NUL ADVANCED LESOTHO DIGITAL PUBLIC INFRASTRUCTURE
 LSO,National Data Exchange,National Data Exchange,exchange,X-Road,MICSTI,,2026-10-21-lso-the-government-of-lesotho-remains-committed-to-strengthening-secure-da
@@ -287,6 +292,7 @@ MAR,plateforme nationale de facturation électronique,Morocco,other,national e-i
 MAR,platform for data exchange between administrations,Morocco,exchange,interconnection platform,,,2026-12-17-mar-maroc-diplomatique-documents-administratifs
 MAR,health insurance bodies' electronic data interchange (EDI) platforms and portals,Morocco,other,EDI portals,compulsory health insurance bodies,,2026-12-16-mar-nichan-labs-manual-entry-health-insurance
 MAR,Fibre interconnection of Rabat-Salé-Kénitra health group facilities with the new Ibn Sina hospital,Morocco,other,,Groupement sanitaire territorial Rabat-Salé-Kénitra,,2026-12-18-mar-hespress-ibn-sina-hospital-fibre-contract
+MAR,Plateforme nationale API/PNR,MAR,other,,DGSN,,2026-12-24-mar-dgsn-plateforme-api-pnr-royal-air-maroc
 MDG,Rahaka,Madagascar,exchange,X-Road,UGD (Unite de gouvernance digitale),,2026-04-29-newsmada-rahaka-interoperability-platform-launch
 MDG,national interoperability platform,Madagascar,exchange,X-Road (or equivalent) required of bidders,"Digital Governance Unit (UGD), PRODIGY project",,2025-08-28 Madagascar seeks firm to expand digital interoperability platform
 MDG,Orinasa interoperable ecosystem,Madagascar,exchange,,Digital Governance Unit (UGD),,2022-11-14-ugd-cadre-interoperabilite
@@ -301,6 +307,7 @@ MDG,DGU interoperability platform,Madagascar,exchange,,DGU,,2023-12-21-mdg-imple
 MDG,Rahaka,Madagascar,exchange,X-Road,,,2026-11-06-dpi-map-2026-11-12
 MDG,RAHAKA,Madagascar,exchange,,UGD (Unite de gouvernance digitale),,2026-11-23-mdg-andry-rabarisoa-et-johanna-randrianasolo-conseil-detat-simplifier-pour
 MDG,"Port community system (PCS), port of Toamasina",MDG,other,,SPAT,,2026-12-13-mdg-spat-toamasina-port-community-system
+MDG,RAHAKA,Madagascar,exchange,X-Road,Unité de Gouvernance Digitale,,2026-12-10-mdg-apres-rahaka-place-a-katalaogy
 MLI,PKI nationale,Mali,other,,,,2026-08-03-mali-semaine-du-numerique-recommandations-souverainete
 MLI,Intranet gouvernemental,Mali,other,private secured government network,AGETIC,,2025-12-30-lessor-agetic-intranet-point-ml
 MLI,Single-window portal of digitalised public services,Mali,other,,AGETIC,,2025-12-30-lessor-agetic-intranet-point-ml
@@ -361,6 +368,7 @@ MWI,Data Sharing App for the Malawi Social Registry,Malawi,other,app,Ministry of
 MWI,Enterprise Service Bus (ESB),Malawi,exchange,Digital Malawi Project,,,2025-01-01-mwi-promotion-of-digital-literacy-rights-and-inclusion-mw0018
 MWI,Government Service Bus,Government Service Bus,other,,Government of Malawi,,2026-12-14-mwi-wfp-early-warning-social-protection-interoperability
 MWI,SADC electronic Certificate of Origin (e-CoO),Malawi,other,,SADC,,2025-03-06-mwi-sadc-strengthen-the-implementation-of-e-certificate-of-origin-to-facil
+MWI,Bomalathu,government data exchange platform,exchange,,government,,2026-03-24-mwi-digital-malawi-acceleration-project-dmap-stakeholder-engagement-worksh
 NAM,Nam-X,Namibia,exchange,Cybernetica Unified eXchange Platform (UXP),"Office of the Prime Minister, Department of Public Service e-Government Management",,2024-01-01-namibia-governmental-interoperability-framework-nam-x
 NAM,National Data Exchange Service Bus,Namibia,exchange,,,,2020-01-24 Namibia Case Study Highlights Importance of Data Policy Alignment for SDG 16.9
 NAM,National Population Registration System (NPRS),Namibia,other,,,,2020-01-24 Namibia Case Study Highlights Importance of Data Policy Alignment for SDG 16.9
@@ -479,6 +487,7 @@ SLE,ASYCUDA World,Sierra Leone,other,ASYCUDA World,National Revenue Authority,,2
 SLE,Sierra Leone National Single Window (SLNSW),Sierra Leone,other,BOT single window,Government / Blueribbon Solutions SL,,2026-06-15-sle-parliament-ratifies-passes-merchant-shipping-act-2026
 SLE,farmer registry,Sierra Leone,other,,,,2026-12-03-sle-rfp-firm-for-agriculture-digital-public-infrastructure-dpi
 SLE,Online Business Registration System (OBRS),Sierra Leone,other,,,,2026-12-07-sle-fy2027-business-registration-system-integration
+SLE,Data Exchange Layer,Sierra Leone,exchange,X-Road,Ministry of Finance,,2026-08-07-sle-sierra-leone-must-build-dpi-on-legal-identity-and-institutional-collab
 SOM,Central data exchange platform (PFM),Somalia,exchange,,Ministry of Finance,,2026-03-31-somalia-pfm-reform-strategy-2026-2030-interoperability
 SOM,SFMIS,Somalia,other,,Ministry of Finance,,2026-03-31-somalia-pfm-reform-strategy-2026-2030-interoperability
 SOM,SFMIS,Somalia,other,,Federal Government of Somalia,,2026-08-10-somalia-auditor-general-fmis-systems-fragmentation
@@ -528,6 +537,13 @@ TGO,Single platform of internet resources for public agencies,Togo,other,Kazakhs
 TGO,Smart Data Ukimet,Togo,other,Kazakhstan NITEC eGov,Agence Togo Digital (licensee); NITEC (licensor),,2024-06-20-kazakhstan-nitec-togo-atd-egov-licensing
 TGO,RSIA (Réseau Sécurisé Inter Administration),Togo,exchange,"federated, local security servers",Agence Togo Digital,,2025-04-07-tgo-id4africa-rsia-inter-administration-data-exchange
 TGO,RSIA,Togo,exchange,X-Road,ANID,,2026-05-01-tgo-a-gateway-to-social-and-economic-inclusion-and-public-sector-moderniza
+TGO,Réseau sécurisé inter-administrations (RSIA),TGO,exchange,X-Road,ministère de l'Efficacité du service public et de la Transformation numérique,,2026-12-26-tgo-rsia-fin-des-photocopies-a-repetition
+TGO,Réseau Sécurisé Inter-Administrations (RSIA),Togo,exchange,X-Road,ministère de l’Efficacité du Service public et de la Transformation numérique,,2026-12-25-tgo-rsia-echange-de-donnees-administrations
+TGO,GUCE (Guichet unique du commerce extérieur),Togo,other,,,,2026-10-28-tgo-arrete-011-pcs-guce-guford-port-lome
+TGO,GUFORD,Togo,other,,Port Autonome de Lomé,,2026-10-28-tgo-arrete-011-pcs-guce-guford-port-lome
+TGO,Port Community System (PCS),Togo,other,,,,2026-10-28-tgo-arrete-011-pcs-guce-guford-port-lome
+TGO,Togo-Mali customs systems interconnection (SYDONIA World),Togo,other,SYDONIA World,Office Togolais des Recettes,,2025-03-06-tgo-avis-aux-operateurs-economiques-n-004-2025-relatif-a-l-interconnexion
+TGO,SIGMAT (Système Interconnecté de Gestion des Marchandises en Transit),Togo,other,,ECOWAS,,2024-01-01-tgo-presentation-sur-le-cadre-de-partenariat-privilegie-cpp-systeme-interc
 TUN,National interoperability platform (UXP),Tunisia,exchange,Cybernetica Unified eXchange Platform (UXP),Ministry of Communication Technologies,,2026-05-22-tunisie-lequotidien-interoperabilite-phase-2-192-projets
 TUN,National interoperability platform (UXP),Tunisia,exchange,Cybernetica Unified eXchange Platform (UXP),Ministry of Communication Technologies,,2026-05-14-cybernetica-national-interoperability-platform-phase2
 TUN,National interoperability platform (xROAD),Tunisia,exchange,X-Road,Centre National de l'Informatique,,2025-01-01-tunisie-cni-interoperability-solutions
@@ -640,6 +656,8 @@ ZMB,Government Service Bus,Government Service Bus,exchange,,,,2026-12-11-zmb-zem
 ZMB,Government Service Bus,Government Service Bus,exchange,,,,2026-12-13-zmb-zema-ezema-revenue-target-2027
 ZMB,Government Service Bus,Zambia: e-GP being integrated with it,other,,,,2025-06-24-zmb-zppa-enhances-e-gp-system-to-boost-efficiency-and-transparency
 ZMB,Government Service Bus,Zambia,exchange,,Government of Zambia,,2026-12-14-zema-goes-100-percent-digital-ahead-of-minister-s-deadline
+ZMB,Government Service Bus,Government Service Bus,exchange,,,,2026-03-26-zmb-zamgov-apps-on-google-play
+ZMB,Government Service Bus,Government Service Bus,exchange,government service bus,SMART Zambia,,2025-05-20-zmb-zamportal-transforming-service-delivery-boosting-revenue
 ZWE,Government Service Bus,Zimbabwe,exchange,,"Ministry of ICT, Postal and Courier Services",,2026-05-08-zwe-mavetera-enterprise-architecture-linkedin
 ZWE,Ndarama Enterprise Resource Planning system,Zimbabwe,other,,"Ministry of ICT, Postal and Courier Services",,2026-07-30-zimbabwe-ndarama-launch-ai-sovereignty-digital-gold
 ZWE,Government Service Bus,Government Service Bus,other,,"Ministry of ICT, Postal and Courier Services",,2026-05-11-zwe-government-orders-ministries-to-integrate-ict-systems

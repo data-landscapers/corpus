@@ -30,3 +30,4 @@
 {"n": 166, "slug": "2026-12-11-mwi-innovation-ranking-public-sector-assessment", "facts": [], "systems": [], "note": "No technology hub, incubator or park is mentioned."}
 {"n": 168, "slug": "2026-12-15-xaf-accountability-lab-eight-lessons", "facts": [], "systems": [], "note": "Nothing stated."}
 {"n": 169, "slug": "2026-12-18-mwi-times-ai-special-needs-education", "facts": [], "systems": [], "note": "No hub, incubator or park is described."}
+{"n": 177, "slug": "2026-03-24-mwi-digital-malawi-acceleration-project-dmap-stakeholder-engagement-worksh", "facts": [{"sub_indicator": "hub", "aspect": "hubs", "value": "underway", "fact": "The workshop deck says the project plans to expand support to tech hubs through a further round of competitive performance-based grants.", "as_of": "2026-03-24", "date_precision": "day", "system": "tech hubs", "class": "hub"}], "systems": [], "note": ""}

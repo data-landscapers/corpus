@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "registers",
-      "stage": "3",
+      "stage": "4",
       "register": "inservice",
-      "several": "",
+      "several": "several",
       "matching": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "SLE-003;SLE-002",
-      "gaps": "No source found since October 2023 shows three or more main public registers using the national ID number.",
-      "note": "The NIN is linked to government payroll (2024), one main register. The electoral roll, farmer registry and business registration links are still planned (2025, 2026), so not stage 4.",
-      "as_at": "2026-11-07"
+      "stage_sources": "SLE-006;SLE-007;SLE-003",
+      "gaps": "No source found since October 2023 gives a figure from checking a register against the ID.",
+      "note": "The head of the civil registration authority said in August 2026 that the national ID number is already used for tax, payroll verification and social security, three main registers. No figure from checking a register against the ID is reported, so not stage 5.",
+      "as_at": "2026-12-27"
     }
   ]
 }

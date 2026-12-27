@@ -6,7 +6,7 @@
 
 **Nationwide.** [The director general said in March 2025 that the database covers 217 land conservations across the country](<https://www.lnr-dz.com/2025/03/11/un-livret-foncier-electronique-sous-forme-de-carte-electronique-en-2025/>). [Amlak reached every local directorate of cadastre, land conservation and state domains in January 2026](<https://algeriezoom.com/algerie-vers-le-livret-foncier-electronique-avec-amlak/>).
 
-**Online services.** [The Fada El Djazair portal gives access to cadastral and land information](<https://www.lnr-dz.com/2025/03/11/un-livret-foncier-electronique-sous-forme-de-carte-electronique-en-2025/>). It takes fees electronically. Users [request the land booklet and cadastral extracts online and pay by card](<https://www.algerie360.com/fadaeldjazair-livret-foncier-cadastre-en-ligne/>). Some steps still need an office visit.
+**Online services.** [The Fada El Djazair portal gives access to cadastral and land information](<https://www.lnr-dz.com/2025/03/11/un-livret-foncier-electronique-sous-forme-de-carte-electronique-en-2025/>). It takes fees electronically. Users [request the land booklet and cadastral extracts online and pay by card](<https://www.algerie360.com/fadaeldjazair-livret-foncier-cadastre-en-ligne/>). Some steps still need an office visit. A version launched on 1 November 2026 [delivers cadastral extracts and copies of deeds as electronically signed PDFs](<https://www.tsa-algerie.com/foncier-en-algerie-les-documents-telecharges-en-ligne-certifies-electroniquement/>).
 
 ***Also on file***. [Système national d'information agricole](<https://www.elmoudjahid.dz/fr/actualite/le-secteur-se-dote-d-un-systeme-national-d-information-integre-l-agriculture-fait-sa-mue-numerique-254754>).
 

@@ -282,7 +282,7 @@ Another system's use of the national ID was under way in 2026; none in service i
 
 ### DR Congo: 2 Nascent
 
-Another system's use of the national ID was under way in 2026; none in service is on record.
+Another system's use of the national ID was under way in 2026; no named service is shown checking people against it.
 
 - The press release says Trident signed the definitive PPP on 25 June 2025 as exclusive e-KYC provider for 80 million+ mobile subscribers, with DRCPass use cases including biometric SIM registration and identity verification for digital payments and credit assessment ([source, 2025-06-25](https://www.globenewswire.com/news-release/2025/06/25/3105136/0/en/Trident-and-Democratic-Republic-of-Congo-Sign-Final-Digital-Identity-Partnership-and-Launch-Nationwide-DRCPass-Deployment.html)).
 - Biometric Update reports RDC-Pass, launched in Kinshasa on 13 June 2026, includes biometric SIM card registration and automated identity verification for financial institutions, with rollout in phases starting with technical audits and pilot testing ([source, 2026-06-13](https://www.biometricupdate.com/202606/drc-launches-rdc-pass-digital-id-platform-under-20-year-ppp-with-trident)).

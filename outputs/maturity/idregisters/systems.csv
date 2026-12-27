@@ -32,6 +32,7 @@ COG,CNI (carte nationale d'identite),Congo,other,,,,2025-09-09-campagne-distribu
 COG,identité numérique,Congo,other,,Ministry of digital economy,,2026-07-28-cg-feuille-de-route-numerique-tribune
 COG,Carte nationale d'identite informatisee et securisee,COG,other,,Ministry of Interior,,2024-11-21-decret-2024-2692-carte-nationale-identite-informatisee
 COG,Système intégré des faits d'état civil (SIFEC),SIFEC,other,,ACSI,,2026-02-22-cog-le-congo-deploie-une-reforme-digitale-pour-assainir-le-fichier-solde-d
+COG,Numéro d'Identification Unique (NIU),COG,other,,"Ministère des Finances, du Budget et du Portefeuille public",,2026-12-24-cog-note-circulaire-usage-du-niu
 CPV,Autentika,Cabo Verde,other,electronic identity management and authentication platform,State of Cabo Verde,email and password; CMDCV; CNI smart card,2026-01-01-cabo-verde-autentika-plataforma-identidade-electronica-autenticacao
 CPV,Cartao Nacional de Identificacao (CNI),Cabo Verde,other,smart card,,,2026-01-01-cabo-verde-autentika-plataforma-identidade-electronica-autenticacao
 CPV,Chave Movel Digital de Cabo Verde (CMDCV),Cabo Verde,other,mobile digital key,,,2026-01-01-cabo-verde-autentika-plataforma-identidade-electronica-autenticacao
@@ -88,6 +89,8 @@ LBY,Voter lists,Libya,register,SMS to 17017,HNEC,,2025-04-14-lby-560-896-registe
 LBY,Voter register (HNEC),Libya,register,SMS to 17017,HNEC,,2025-02-25-lby-hnec-sms-voter-registration-check
 LBY,National number system,Libya,register,,Civil Registry Authority,,2025-12-01-lby-labour-ministry-civil-registry-national-number-link-renewal
 LBY,Civil Status Authority link for wife-and-children grant,Libya,other,,Ministry of Social Affairs,,2025-02-10-lby-lana-social-affairs-civil-registry-data-link
+LBY,Salaries project,مشروع خاص بالمرتبات,register,,"Central Bank of Libya, Ministry of Finance, General Information Authority",,2025-08-02-lby-gia-policies-strategies-overview-workshop
+LBY,منظومة الرقم الوطني (national number system),Libya,other,,Civil Status Authority,,2025-02-10-lby-social-affairs-ministry-civil-status-data-linkage
 LSO,Digital/service identification system,Lesotho,other,,MICSTI,,2026-03-25-lesotho-digital-service-id-pilot-govls
 LSO,MOSIP-based national digital identity ecosystem,LSO,other,MOSIP,MICSTI,,2026-02-26-lesotho-micsti-unicef-digital-id-work-plan
 LSO,modernised voter registration system,Lesotho,other,,Independent Electoral Commission,,2026-07-05-lso-au-hails-iec-over-election-reforms

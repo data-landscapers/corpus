@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "COD-004;COD-001",
-      "gaps": "No source found since October 2023 says a service in use checks people against the ID.",
-      "note": "RDC-Pass, launched in June 2026 under a 2025 PPP, is to carry biometric SIM registration and e-KYC for financial institutions in a phased rollout. No check is shown in service, so not 3.",
-      "as_at": "2026-11-08"
+      "gaps": "No source found since October 2023 shows a named service checking people against the ID. The RDCPASS app listing speaks of partner banks and names none.",
+      "note": "The RDCPASS app listing says users can open accounts with partner banks on their verified identity, but no bank is named and no check is reported. The use stays under way, so not stage 3.",
+      "as_at": "2026-12-27"
     }
   ]
 }

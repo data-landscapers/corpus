@@ -280,6 +280,7 @@ The social registry fed two cash-transfer programmes in 2024 and linking work wa
 A link between social protection systems was under way in 2025; none in service is on record.
 
 - On 10 July 2025 Libya's Ministry of Social Affairs (Minister Wafaa al-Kilani) followed up activation of the electronic link of the wife-and-children grant project, built with the Civil Status Authority, to keep data accurate and stop delays and duplicate payments ([source, 2025-07-10](https://lana.gov.ly/post.php?id=336411&lang=ar)).
+- Libya's Ministry of Social Affairs completed an electronic link of its data with the Civil Status Authority, which the minister said will help ensure accurate data, prevent duplication and speed audits in paying the wife-and-children grant ([source, 2025-02-10](https://www.eanlibya.com/%D8%A7%D8%B3%D8%AA%D9%83%D9%85%D8%A7%D9%84-%D8%B9%D9%85%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D8%A8%D8%B7-%D8%A7%D9%84%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D8%A8%D9%8A%D9%86/)).
 
 ### Madagascar: 2 Nascent
 
