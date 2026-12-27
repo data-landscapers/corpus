@@ -1,11 +1,11 @@
 ---
 title: Sierra Leone — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: SLE
 ledger_rows: 56
-not_held: 4
-record: 875493f51ac4
+not_held: 3
+record: c84e8fa1ff30
 ---
 
 # News, Nov – Dec 2026
@@ -1039,6 +1039,14 @@ Sierra Leone's opposition APC has asked Statistics Sierra Leone for a funded pla
 **[Statistics SL Chief Reports 97% Listing and 89% Enumeration Coverage as 2026 Census Enters Final Stretch](https://moice.gov.sl/statistics-sl-chief-reports-97-listing-and-89-enumeration-coverage-as-2026-census-enters-final-stretch/)** — Ministry of Information and Civic Education, 16 December 2026
 
 Statistics Sierra Leone said its digital census had reached 97% of structure and household listing and 89% of person enumeration by 15 December 2026. It reported a funding gap of US$19 million. Preliminary results are due in March 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Statistics Urges Uncounted Citizens to Call 881 Ahead of Census Deadline](https://sierraloaded.sl/news/statistics-urges-uncounted-residents/)** — Sierraloaded, 24 December 2026
+
+Counting stays open to 20 January 2027; missed households and whole communities can call 881.
 
 </div>
 

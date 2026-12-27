@@ -1,11 +1,11 @@
 ---
 title: Ethiopia — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: ETH
-ledger_rows: 81
+ledger_rows: 83
 not_held: 5
-record: 670b368acf4e
+record: 42d82dd410a4
 ---
 
 # News, Nov – Dec 2026
@@ -306,12 +306,28 @@ AfriqueMatin sets out the European Investment Bank's country loans within the EU
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SPARK PHC Africa regional health programme, Ethiopia participation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa](https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa)** — World Bank Group, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+US$2.1bn regional programme for ten first states; Uganda first with US$410m incl. digital supply chains.
+
+</div>
+
+</div>
+
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-storage">Data Storage</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#energy">Energy</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
@@ -425,6 +441,22 @@ Wingu Africa and Safaricom Ethiopia announced an agreement on 17 December 2026 t
 **[Can Local Cloud Win Over Ethiopian Businesses?](https://cioafrica.co/can-local-cloud-win-over-ethiopian-businesses/)** — CIO Africa, 18 December 2026
 
 A CIO Africa analysis on 18 December 2026 says Ethiopia's data storage rules favour locally hosted cloud. It notes that the Safaricom Ethiopia and Wingu Africa agreement, which it dates to 16 December, gives no prices or launch date.
+
+</div>
+
+</div>
+
+### Energy
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">teleEV charging platform (Ethio Telecom)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethio telecom expands EV charging network as Ethiopia prepares for COP32](https://techreviewafrica.com/news/9039/ethio-telecom-expands-ev-charging-network-as-ethiopia-prepares-for-cop32)** — Tech Review Africa, 26 December 2026
+
+Fifth ultra-fast station in Addis; charging paid through teleEV inside the telebirr SuperApp.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Libya — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: LBY
-ledger_rows: 64
+ledger_rows: 65
 not_held: 3
-record: 70d3374fd77b
+record: ac80f7359e0c
 ---
 
 # News, Nov – Dec 2026
@@ -905,6 +905,20 @@ Libya's Julyana Free Zone has introduced the NAVIS N4 terminal operating system,
 **[Libya Ministry of Labour Signs MoU for Single Window Service System](https://libyaherald.com/2026/12/ministry-of-labour-rehabilitation-and-libya-post-company-sign-mou-to-implement-single-window-system/)** — Libya Herald, 22 December 2026
 
 Libya's Labour Ministry and Libya Post have signed an agreement to offer a single service window through post offices. It covers labour, health, tax and passport procedures.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Aman platform of the Tripoli Security Directorate</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[أمن طرابلس تناقش الاستعدادات لإطلاق منصة آمن قريباً](https://lana.gov.ly/post.php?id=372970&lang=ar)** — Libyan News Agency (LANA), 26 December 2026
+
+Tripoli police directorate reviews preparations for the 'Aman' digital services platform; no launch date.
 
 </div>
 

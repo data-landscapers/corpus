@@ -1,11 +1,11 @@
 ---
 title: Congo — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: COG
-ledger_rows: 34
+ledger_rows: 37
 not_held: 6
-record: eb9436a6559e
+record: dac48b6d59fb
 ---
 
 # News, Nov – Dec 2026
@@ -95,6 +95,20 @@ The Congolese group RPDH presented a report with Transparency International in B
 **[Questions orales avec débat au Sénat : le gouvernement rassure face aux interpellations](https://www.adiac-congo.com/content/questions-orales-avec-debat-au-senat-le-gouvernement-rassure-face-aux-interpellations-172853)** — Les Dépêches de Brazzaville, 18 December 2026
 
 Congo's finance minister told the Senate that a platform to digitise local authority revenue collection is being developed (reported 18 December 2026). Automatic allocation of receipts is proposed by 2027. The communication minister also set out a four-part approach to online disinformation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Law on the entry, stay and exit of foreigners (visa-free entry for African nationals)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Exemption de visas d'entrée au Congo : la loi attend les textes d'application après son adoption au Parlement](https://www.adiac-congo.com/content/exemption-de-visas-dentree-au-congo-la-loi-attend-les-textes-dapplication-apres-son-adoption)** — Les Dépêches de Brazzaville (ADIAC), 26 December 2026
+
+Parliament passed visa-free entry law for Africans from 1 Jan 2027; online declaration required, decrees pending.
 
 </div>
 
@@ -324,6 +338,20 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Unique identification number biometric card</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Note circulaire n° 1700/MFBPP-CAB relative à l'usage du NIU](https://www.finances.gouv.cg/fr/note-circulaire-n%C2%B0-1700mfbpp-cab-relative-%C3%A0-lusage-du-niu)** — Ministère des Finances, du Budget et du Portefeuille public (Congo), 24 December 2026
+
+Circular 1700 voids the old NIU; only the new number is valid for tax and administrative procedures.
+
+</div>
+
+</div>
+
 ### Digital Payments and Fintech
 
 <div class="monthly-story" markdown="1">
@@ -475,6 +503,28 @@ A task force steering committee in Congo met on 8 December 2026 to prepare the f
 **[Digitalisation de l’administration : le e-visa annoncé pour début 2027](https://www.adiac-congo.com/node/172733)** — Les Dépêches de Brazzaville, 9 December 2026
 
 Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-visa and electronic travel authorisation system</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Digitalisation de l’administration : le e-visa annoncé pour début 2027](https://www.adiac-congo.com/node/172733)** — Les Dépêches de Brazzaville, 9 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Exemption de visas d'entrée au Congo : la loi attend les textes d'application après son adoption au Parlement](https://www.adiac-congo.com/content/exemption-de-visas-dentree-au-congo-la-loi-attend-les-textes-dapplication-apres-son-adoption)** — Les Dépêches de Brazzaville (ADIAC), 26 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 

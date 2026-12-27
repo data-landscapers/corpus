@@ -1,11 +1,11 @@
 ---
 title: Ghana — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: GHA
-ledger_rows: 167
+ledger_rows: 169
 not_held: 9
-record: c37a466c30e3
+record: 4a2158178457
 ---
 
 # News, Nov – Dec 2026
@@ -1800,6 +1800,20 @@ Ecobank Ghana launched contactless phone payments with Visa and Swoo Pay on 21 D
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GTBank Ghana mobile money service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[GTBank Ghana's mobile money service is still down, with branches shut until Tuesday](https://3news.com/business/banking/gtbank-ghana-mobile-money-down-christmas)** — 3News, 25 December 2026
+
+Christmas Day outage on app and USSD; customers sent to ATMs, branches shut until 29 December.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -2321,6 +2335,20 @@ Ghanaian firm Codetrain Africa has developed Speak GA, an AI platform for learni
 **[Computer Vision in African Agriculture: How AI Eyes Are Watching the Farm](https://techtrends.africa/computer-vision-in-african-agriculture/)** — TechTrends Africa, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 A TechTrends Africa explainer reviews AI image tools that spot crop disease from phones and drones. It finds the technology useful but unfinished and unevenly shared. In one East African test, a phone app beat extension officers at recognising cassava symptoms.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Peace Council AI tool against online hate speech</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Peace Council seeks AI tool against hate speech before 2028 polls](https://newsghana.com.gh/peace-council-ai-hate-speech-2028/)** — NewsGhana, 24 December 2026
+
+Talks with unnamed US university on AI detection tool; parties urged to disown vigilantes.
 
 </div>
 

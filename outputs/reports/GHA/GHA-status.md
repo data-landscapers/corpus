@@ -1,12 +1,12 @@
 ---
 title: Ghana: status report
-compiled: 2026-12-25
+compiled: 2026-12-27
 place: GHA
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-30
 intersections_read: 15
-sources_cited: 401
+sources_cited: 402
 sections_written: 39
 not_established: 0
 acquire_lines: 60
@@ -183,7 +183,7 @@ In November 2026 the minister told Parliament [the Authority had imposed GH¢1.0
 
 The [Data Harmonisation Bill 2025](https://web.archive.org/web/20251024014706/https://nita.gov.gh/publicconsultation-3-2-2/), which would create a National Data Exchange Platform, went to public consultation in November 2025 and has not passed. A separate [Data Exchange Act was still only proposed in July 2026](https://thechronicle.com.gh/government-rolls-out-10-year-ai-implementation-roadmap-to-drive-jobs-economic-growth/). On 15 October 2026 the communications minister said his ministry is [developing a national data exchange hub to connect 48 government data registries](https://www.myjoyonline.com/ghana-targets-5bn-in-annual-economic-gains-from-ai-sam-george/). On 21 October he said [the registries will keep their own databases, and developers will query them through one backbone](https://www.myjoyonline.com/sam-george-announces-national-data-exchange-hub-to-connect-48-public-registries/). On 26 November he said [the National Data Exchange should be fully operational within nine months](https://www.adomonline.com/sam-george-calls-for-stronger-african-control-over-data-and-digital-infrastructure/).
 
-In 2025 the World Bank found [no government service bus, and an interoperability framework that agencies use only in part](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). Ghana's [customs, tax, financial management, pension and public investment systems exchange data with other government systems](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). The [eGovernment Interoperability Framework of 2009 stalled on funding shortfalls and unclear mandates](https://dial.global/research/national-data-exchange-ghana-case-study/). Procurement for an exchange was [re-issued in 2019 and again in 2022 without a clear outcome](https://dial.global/wp-content/uploads/2024/08/Ghana-final.pdf).
+In 2025 the World Bank found [no government service bus, and an interoperability framework that agencies use only in part](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). Ghana's [customs, tax, financial management, pension and public investment systems exchange data with other government systems](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). The [eGovernment Interoperability Framework of 2009 stalled on funding shortfalls and unclear mandates](https://dial.global/research/national-data-exchange-ghana-case-study/). Procurement for an exchange was [re-issued in 2019 and again in 2022 without a clear outcome](https://dial.global/wp-content/uploads/2024/08/Ghana-final.pdf). In August 2026 [the technology agency was evaluating vendors' proposals to build a new exchange, with a contract expected by the end of October](https://techfocus24.com/nita-gearing-up-for-national-cross-border-data-sharing/). No award has been found. The agency said [the core of a national public key infrastructure was deployed, and that the Ghana Card, visas and new passports used its certificates](https://techfocus24.com/nita-gearing-up-for-national-cross-border-data-sharing/).
 
 In 2025 the [Ghana Card had largely replaced the health insurance card and the taxpayer number](https://dpi.africa/national-id-system-yet-to-realize-full-potential/). Full integration with hospital records had not been achieved. A newborn's identity number comes through a [point-to-point link between the Births and Deaths Registry and the National Identification Authority](https://www.openfn.org/digital-public-infrastructure) (2025). In 2024 [holders still carried voter, health insurance, passport and driving-licence credentials alongside the card](https://www.hsrcgh.org/wp-content/uploads/2024/09/Integration-and-Interoperability-of-National-Identification-Systems.pdf). The [national household registry presents itself as the hub for social protection data](http://www.gnhr.mogcsp.gov.gh/data_sharing.php), keyed on its own identifiers.
 
