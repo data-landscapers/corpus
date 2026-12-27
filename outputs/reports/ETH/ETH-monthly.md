@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: ETH
 ledger_rows: 83
 not_held: 5
-record: 42d82dd410a4
+record: 8d88796f9ff1
 ---
 
 # News, Nov – Dec 2026
@@ -314,7 +314,7 @@ AfriqueMatin sets out the European Investment Bank's country loans within the EU
 
 **[World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa](https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa)** — World Bank Group, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
-US$2.1bn regional programme for ten first states; Uganda first with US$410m incl. digital supply chains.
+The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health care programme starting in ten states. Uganda's first phase of US$410 million includes digitising medical supply chains.
 
 </div>
 
@@ -456,7 +456,7 @@ A CIO Africa analysis on 18 December 2026 says Ethiopia's data storage rules fav
 
 **[Ethio telecom expands EV charging network as Ethiopia prepares for COP32](https://techreviewafrica.com/news/9039/ethio-telecom-expands-ev-charging-network-as-ethiopia-prepares-for-cop32)** — Tech Review Africa, 26 December 2026
 
-Fifth ultra-fast station in Addis; charging paid through teleEV inside the telebirr SuperApp.
+Ethio telecom said in December 2026 that it runs five electric-vehicle charging stations in Addis Ababa and Adama. Drivers find and pay for charging through teleEV inside the telebirr app.
 
 </div>
 

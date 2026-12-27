@@ -1,10 +1,10 @@
 ---
 title: ICT Industry — News, November – December 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 subject: tech.industry
 places: DZA; BEN; BWA; CMR; CPV; CIV; COD; EGY; GNQ; SWZ; ETH; GMB; GIN; KEN; MDG; MAR; NAM; NGA; RWA; SEN; SLE; ZAF; TGO; TUN; ZMB; ZWE
-record: 0c9d26aa9ad0
+record: 9ea5edda0153
 ---
 
 # News, Nov – Dec 2026
@@ -324,6 +324,22 @@ IT services provider Noventiq has opened a Cairo office, according to a report o
 Cubic Information Systems and Link Datacenter have launched an AI offering for banks and insurers in Egypt. Their announcement calls it the country's first sovereign system of its kind. Institutions can run it in their own data centres or on Link's infrastructure in Egypt.
 
 </div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ICT sector growth and share of GDP</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الاتصالات: مستهدفات القطاع في مؤتمر إطلاق البرنامج الوطني للتحول الاقتصادي](https://mcit.gov.eg/ar/Media_Center/Press_Room/Press_Releases/121743)** — Ministry of Communications and Information Technology (Egypt), 24 December 2026
+
+Egypt's communications minister set out sector targets for 2030 at the launch of a national economic transformation programme. They include raising digital exports from US$7.4 billion to US$12 billion and having five to seven large data centres.
+
+</div>
+
 
 </div>
 

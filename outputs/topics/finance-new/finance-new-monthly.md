@@ -1,10 +1,10 @@
 ---
 title: New investments — News, November – December 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 subject: finance.new
-places: DZA; AGO; BEN; BFA; CPV; TCD; COG; CIV; DJI; COD; EGY; SWZ; ETH; GMB; KEN; MWI; MLI; MRT; MAR; MOZ; NGA; RWA; SEN; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA
-record: 757fce434e0f
+places: DZA; AGO; BEN; BFA; BDI; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; SWZ; ETH; GMB; KEN; LSO; MDG; MWI; MLI; MRT; MAR; MOZ; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA
+record: 8c7156ba49a4
 ---
 
 # News, Nov – Dec 2026
@@ -18,9 +18,13 @@ record: 757fce434e0f
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#burundi">Burundi</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cape-verde">Cape Verde</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#chad">Chad</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#comoros">Comoros</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#congo">Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -40,6 +44,10 @@ record: 757fce434e0f
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#lesotho">Lesotho</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#madagascar">Madagascar</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mali">Mali</a>
@@ -55,6 +63,8 @@ record: 757fce434e0f
 <a href="#rwanda">Rwanda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#seychelles">Seychelles</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sierra-leone">Sierra Leone</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -108,6 +118,20 @@ The African Development Bank announced on 11 December 2026 that its board had ap
 **[Angola assina empréstimo de 273,8 milhões USD do BAD para governação económica e agricultura](https://www.novojornal.co.ao/economia/detalhe/angola-assina-emprestimo-de-2738-milhoes-usd-do-bad-para-governacao-economica-e-agricultura-76807.html)** — Novo Jornal, 21 December 2026
 
 Angola's president approved a USD 273.7 million financing agreement with the African Development Bank. He delegated signature to the finance minister, Novo Jornal reported on 21 December 2026. Part of the agriculture tranche is for a digital farmer registration system.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SPARK PHC Africa regional health programme, Angola participation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa](https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa)** — World Bank Group, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health care programme starting in ten states. Uganda's first phase of US$410 million includes digitising medical supply chains.
 
 </div>
 
@@ -167,6 +191,22 @@ The World Bank and Burkina Faso are trying to speed up a US$150 million digital 
 
 </div>
 
+## Burundi
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SPARK PHC Africa regional health programme, Burundi participation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa](https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa)** — World Bank Group, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health care programme starting in ten states. Uganda's first phase of US$410 million includes digitising medical supply chains.
+
+</div>
+
+</div>
+
 ## Cape Verde
 
 <div class="monthly-story" markdown="1">
@@ -197,6 +237,14 @@ Portugal said in Praia on 17 December 2026 that it could enlarge its €100 mill
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Linha de crédito de 100 milhões de euros já tem primeiros projectos em análise](https://expressodasilhas.cv/economia/2026/12/26/linha-de-credito-de-100-milhoes-de-euros-ja-tem-primeiros-projectos-em-analise/106119)** — Expresso das Ilhas, 26 December 2026
+
+CGD Cabo Verde said in December 2026 that first projects under Portugal's €100 million credit line for Cape Verde were being assessed. One had gone to Banco de Fomento, and another was expected to win approval in January 2027.
+
+</div>
+
 </div>
 
 ## Chad
@@ -224,6 +272,22 @@ Chad and the World Bank launched a 2026–2031 partnership framework on 17 Decem
 **[Tchad : la Banque mondiale finance deux projets de 250 millions de dollars pour l’agriculture et les entreprises](https://www.lepaystchad.com/tchad-la-banque-mondiale-finance-deux-projets-de-250-millions-de-dollars-pour-lagriculture-et-les-entreprises/)** — Le Pays Tchad, 18 December 2026
 
 The World Bank is financing two projects worth US$250 million in Chad, officially launched on 17 December 2026. The US$100 million enterprise project includes digitising business registration. A US$150 million agriculture project was approved in April 2024.
+
+</div>
+
+</div>
+
+## Comoros
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SPARK PHC Africa regional health programme, Comoros participation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa](https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa)** — World Bank Group, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health care programme starting in ten states. Uganda's first phase of US$410 million includes digitising medical supply chains.
 
 </div>
 
@@ -340,6 +404,20 @@ The African Development Bank Group approved US$90 million for a census and econo
 **[RDC : la BAD approuve un financement de 90 millions USD pour le recensement et la gouvernance économique](https://actualite.cd/2026/12/14/rdc-la-bad-approuve-un-financement-de-90-millions-usd-pour-le-recensement-et-la)** — ACTUALITE.CD, 14 December 2026
 
 The African Development Bank Group approved US$90 million for a census and economic governance project in the Democratic Republic of the Congo. The Congolese government is to contribute US$30 million. The World Bank and United Nations agencies are financing the project in parallel.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SPARK PHC Africa regional health programme, DR Congo participation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa](https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa)** — World Bank Group, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health care programme starting in ten states. Uganda's first phase of US$410 million includes digitising medical supply chains.
 
 </div>
 
@@ -545,6 +623,20 @@ AfriqueMatin sets out the European Investment Bank's country loans within the EU
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SPARK PHC Africa regional health programme, Ethiopia participation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa](https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa)** — World Bank Group, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health care programme starting in ten states. Uganda's first phase of US$410 million includes digitising medical supply chains.
+
+</div>
+
+</div>
+
 ## Gambia
 
 <div class="monthly-story" markdown="1">
@@ -641,6 +733,38 @@ Kenya's World Bank-backed Digital Economy Acceleration Project has issued more t
 
 </div>
 
+## Lesotho
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SPARK PHC Africa regional health programme, Lesotho participation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa](https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa)** — World Bank Group, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health care programme starting in ten states. Uganda's first phase of US$410 million includes digitising medical supply chains.
+
+</div>
+
+</div>
+
+## Madagascar
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SPARK PHC Africa regional health programme, Madagascar participation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa](https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa)** — World Bank Group, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health care programme starting in ten states. Uganda's first phase of US$410 million includes digitising medical supply chains.
+
+</div>
+
+</div>
+
 ## Malawi
 
 <div class="monthly-story" markdown="1">
@@ -652,6 +776,20 @@ Kenya's World Bank-backed Digital Economy Acceleration Project has issued more t
 **[From Ethiopia to Malawi: CSM Tech Takes Its E-Commerce Model into Southern Africa](https://nsearchives.nseindia.com/corporate/CSMTECH_01122026201755_CSM_Press_Release_Malawi.pdf)** — CSM Technologies Limited, 1 December 2026
 
 CSM Technologies announced on 1 December 2026 two Malawi government contracts worth US$810,000. They cover a national e-commerce platform and ICT infrastructure for Malawi Posts Corporation. The African Development Fund finances them under the DFIC Project. Award and signing dates are not stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SPARK PHC Africa regional health programme, Malawi participation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa](https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa)** — World Bank Group, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health care programme starting in ten states. Uganda's first phase of US$410 million includes digitising medical supply chains.
 
 </div>
 
@@ -919,6 +1057,20 @@ Rwanda's Chamber of Deputies approved loan agreements on 3 December 2026. Two fu
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SPARK PHC Africa regional health programme, Rwanda participation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa](https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa)** — World Bank Group, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a>
+
+The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health care programme starting in ten states. Uganda's first phase of US$410 million includes digitising medical supply chains.
+
+</div>
+
+</div>
+
 ## Senegal
 
 <div class="monthly-story" markdown="1">
@@ -938,6 +1090,22 @@ Senegal's telecoms and digital ministry presented 16 New Deal technologique proj
 **[New Deal technologique : le Senegal doit encore trouver 664 milliards de FCFA](https://startupmedias.africa/articles/senegal-new-deal-technologique-664-milliards-fcfa-a-mobiliser)** — Startup Medias, 4 December 2026
 
 Startup Medias analysed on 4 December 2026 the financing still needed for Senegal's New Deal Technologique. By its own calculation the remaining 664 billion FCFA is about 60 per cent of a 1,105 billion FCFA envelope. The list and unit cost of the 16 projects have not been published.
+
+</div>
+
+</div>
+
+## Seychelles
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">World Bank Transformative and Resilient Inclusive Digital Economy project (P519389)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[World Bank — Seychelles Transformative and Resilient Inclusive Digital Economy (STRIDE), 2026](https://projects.worldbank.org/en/projects-operations/project-detail/P519389)** — World Bank, 15 December 2026
+
+The World Bank approved a US$25 million loan to Seychelles on 15 December 2026. It funds inter-island fibre, shared digital government services and digital skills, with US$12 million of the total for government systems.
 
 </div>
 
@@ -1188,6 +1356,28 @@ The African Development Bank approved a US$500,000 technical assistance grant to
 **[Buy-in for Land Facility - Uganda 26/27](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=GB-GOV-1-300555-425)** — UK Foreign, Commonwealth & Development Office (FCDO), 12 November 2026
 
 The UK Foreign, Commonwealth and Development Office has committed GBP 50,000 to Uganda's Ministry of Water and Environment. The money funds scoping work on spatial data for land boundaries, to support planning and natural-resource management.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SPARK PHC Africa primary health care programme, Uganda phase (World Bank)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa](https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa)** — World Bank Group, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health care programme starting in ten states. Uganda's first phase of US$410 million includes digitising medical supply chains.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Uganda to receive $410m as World Bank launches $2.1b regional health programme](https://www.monitor.co.ug/uganda/news/national/uganda-to-receive-410m-as-world-bank-launches-2-1b-regional-health-programme-11259980)** — Monitor, 24 December 2026
+
+Uganda is due US$410 million in the first phase of the World Bank-backed SPARK PHC Africa health programme. The money is for frontline health centres, digital medical supply chains and ending drug stockouts.
 
 </div>
 

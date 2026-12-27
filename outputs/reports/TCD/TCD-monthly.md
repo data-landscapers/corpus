@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: TCD
 ledger_rows: 47
 not_held: 18
-record: 895f746d715d
+record: 616047ddc889
 ---
 
 # News, Nov – Dec 2026
@@ -648,7 +648,7 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 **[Tchad : six ministères bénéficient de nouvelles plateformes numériques](https://tchadinfos.com/2026/12/25/tchad-six-ministeres-beneficient-de-nouvelles-plateformes-numeriques/)** — Tchadinfos, 25 December 2026
 
-ADETIC hands over web platforms; driving licence and vehicle card requests go online; ministries not named.
+Chad's ICT agency ADETIC handed over web platforms built for six ministries on 24 December 2026. They include online requests for driving licences and vehicle registration cards, and access to school courses.
 
 </div>
 

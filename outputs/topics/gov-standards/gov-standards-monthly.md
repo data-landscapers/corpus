@@ -1,10 +1,10 @@
 ---
 title: Standards — News, November – December 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 subject: gov.standards
 places: DZA; BEN; BWA; CMR; TCD; COM; CIV; DJI; EGY; SWZ; GHA; GNB; KEN; LBR; MRT; MAR; NGA; RWA; SEN; ZAF; SDN; TGO; TUN; UGA; ZMB
-record: eaf2de174b99
+record: e0068b709b3c
 ---
 
 # News, Nov – Dec 2026

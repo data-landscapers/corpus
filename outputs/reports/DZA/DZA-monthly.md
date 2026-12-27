@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: DZA
 ledger_rows: 89
 not_held: 6
-record: 59ad9e19bb42
+record: 42dfb6479222
 ---
 
 # News, Nov – Dec 2026
@@ -100,7 +100,7 @@ Al Jazair Al Youm reported, citing sources, that Algerian authorities have draft
 
 **[Dzair Digital Services : Plus de 900 000 documents délivrés en quatre mois](https://www.jeune-independant.net/dzair-digital-services-plus-de-900-000-documents-delivres-en-quatre-mois/)** — Le Jeune Indépendant, 10 November 2026
 
-Reports 900,000+ signed documents (APS: 800,000+); 68 services, over 2m registered users.
+Algeria's High Commissioner for Digitalisation said in November 2026 that users had downloaded over 900,000 electronically signed documents in four months. The documents came from the Dzair Digital Services portal, launched on 5 July 2026, which offers 68 services.
 
 </div>
 
@@ -108,7 +108,7 @@ Reports 900,000+ signed documents (APS: 800,000+); 68 services, over 2m register
 
 **[Portail national des services numériques : les documents délivrés sont acceptés et reconnus dans les démarches administratives](https://news.radioalgerie.dz/fr/node/98725)** — Radio Algérienne, 11 November 2026
 
-APS account: e-documents accepted by administrations; over 800,000 signed documents, 68 services.
+Algeria's digitalisation high commissioner said administrations accept documents issued through the national digital services portal. She put the services on offer at 68, up from 21 at the July 2026 launch, with more than two million registered users.
 
 </div>
 
@@ -600,7 +600,7 @@ Summarised under [Data Storage](#data-storage).
 
 **[أيت مسعودان: قطاع الصحة يولي أهمية بالغة لتحديث ورقمنة مسار تحويل المرضى](https://news.radioalgerie.dz/ar/node/102281)** — Radio Algérienne, 24 December 2026
 
-Health minister cites 45-plus digital platforms, a ministry data centre and patient-transfer digitisation.
+Algeria's health minister told parliament the sector runs more than 45 digital platforms and has built a ministry data centre. The ministry is also digitising patient transfers between hospitals.
 
 </div>
 
@@ -964,7 +964,7 @@ Algeria's national property directorate, DGDN, launched a new version of the Fad
 
 **[Foncier en Algérie : les documents téléchargés en ligne certifiés électroniquement](https://www.tsa-algerie.com/foncier-en-algerie-les-documents-telecharges-en-ligne-certifies-electroniquement/)** — TSA, 15 November 2026
 
-Domain directorate e-signs downloaded land documents, giving them legal value without printing.
+Algeria's national domain directorate now signs electronically the land and cadastral documents downloaded from its Fada El Djazair portal. It said in November 2026 that they carry the same legal value and need not be printed.
 
 </div>
 
@@ -1092,7 +1092,7 @@ Algeria's environment ministry gave local authorities a national platform to mon
 
 **[Hydraulique : Bouzegza plaide pour la valorisation des compétences algériennes](https://capdz.dz/archives/27295)** — CapDZ, 26 December 2026
 
-Ministry casts its Algerian-developed SCADA system as a gain for national digital sovereignty.
+Algeria's water minister reviewed plans in December 2026 to digitise water infrastructure and extend remote monitoring. A state company presented its SCADA control system, which the minister tied to national digital sovereignty.
 
 </div>
 
@@ -1100,7 +1100,7 @@ Ministry casts its Algerian-developed SCADA system as a gain for national digita
 
 **[Les fuites d'eau sous surveillance numérique](https://new.horizons.dz/nationale/les-fuites-deau-sous-surveillance-numerique)** — Horizons, 26 December 2026
 
-SCADA to spread across water networks from 2027, with interoperability and cybersecurity requirements.
+Algeria's water ministry plans to extend SCADA remote supervision across hydraulic infrastructure from 2027. New projects are to include remote control, common technical standards and stronger cybersecurity.
 
 </div>
 

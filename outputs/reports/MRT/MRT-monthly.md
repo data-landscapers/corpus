@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: MRT
 ledger_rows: 51
 not_held: 2
-record: 8f706f1d8f4b
+record: c4aa20d08355
 ---
 
 # News, Nov – Dec 2026
@@ -128,7 +128,7 @@ Mauritania's government said in December 2026 that the President ordered its blo
 
 **[مجلس سلطة تنظيم الإشهار يناقش آفاق 2027 ويصادق على مشروع اتفاقية مع سلطة حماية البيانات](https://tawari.info/article/21669)** — Tawari.info (Al Wiam), 25 December 2026
 
-Draft pact with data authority covers ad targeting, direct marketing and coordinated inspections.
+Mauritania's advertising regulator approved a draft agreement with the personal data protection authority on 24 December 2026. It covers data collection, direct marketing, ad targeting and coordinated inspections.
 
 </div>
 
@@ -408,7 +408,7 @@ The African Development Bank Group approved the first phase of a rural electrifi
 
 **[حصيلة 2026: 18 قرضا خارجيا بنحو 212 مليار أوقية قديمة في بيانات مجلس الوزراء](https://tawari.info/article/21914)** — Tawari.info (Madar), 26 December 2026
 
-News-agency tally: 18 external loans, about 212bn old ouguiya in 2026; 11bn for digital transformation.
+A news agency tally counted 18 external loans to Mauritania in cabinet statements during 2026, worth about 212 billion old ouguiya. Digital transformation accounted for 11 billion.
 
 </div>
 

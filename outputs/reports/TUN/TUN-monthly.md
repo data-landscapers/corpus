@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: TUN
 ledger_rows: 89
 not_held: 4
-record: 75b7d8201448
+record: a08ce372b75c
 ---
 
 # News, Nov – Dec 2026
@@ -388,7 +388,7 @@ Tunisia's electricity and gas company announced temporary power cuts in El Kram 
 
 **[STEG : 400 000 compteurs intelligents prévus à l’horizon 2027](https://www.lapresse.tn/2026/12/26/steg-400-000-compteurs-intelligents-prevus-a-lhorizon-2027/)** — La Presse de Tunisie, 26 December 2026
 
-STEG reports nearly 200,000 smart meters, targets 400,000 and a customer platform in 2027.
+Tunisia's power utility STEG said on 21 December 2026 that it had installed nearly 200,000 smart meters and expects 400,000 by 2027. It also plans a 2027 customer platform for bills, consumption data and complaints.
 
 </div>
 

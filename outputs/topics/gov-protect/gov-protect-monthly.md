@@ -1,10 +1,10 @@
 ---
 title: Data protection — News, November – December 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 subject: gov.protect
-places: DZA; BEN; BWA; BFA; BDI; CMR; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MAR; MOZ; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: b8dd2e190bbc
+places: DZA; BEN; BWA; BFA; BDI; CMR; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MAR; MOZ; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 3625b28c3458
 ---
 
 # News, Nov – Dec 2026
@@ -51,6 +51,8 @@ record: b8dd2e190bbc
 <a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mali">Mali</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mauritania">Mauritania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -991,6 +993,22 @@ Mali's justice ministry held a digital day during Justice Week on 16 December 20
 
 </div>
 
+## Mauritania
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Framework agreement between the advertising regulator and the data protection authority</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مجلس سلطة تنظيم الإشهار يناقش آفاق 2027 ويصادق على مشروع اتفاقية مع سلطة حماية البيانات](https://tawari.info/article/21669)** — Tawari.info (Al Wiam), 25 December 2026
+
+Mauritania's advertising regulator approved a draft agreement with the personal data protection authority on 24 December 2026. It covers data collection, direct marketing, ad targeting and coordinated inspections.
+
+</div>
+
+</div>
+
 ## Morocco
 
 <div class="monthly-story" markdown="1">
@@ -1471,6 +1489,28 @@ A Public Citizen review examines the data sharing agreements 17 countries signed
 **[Somalia moves to protect women journalists from workplace harassment and online violence](https://www.hiiraan.com/news4/2026/Dec/207037/somalia_moves_to_protect_women_journalists_from_workplace_harassment_and_online_violence_.aspx)** — Hiiraan Online, 19 December 2026
 
 Somali journalists, media executives and government representatives agreed a joint action framework on online violence against women journalists in December 2026. Its priorities include confidential reporting, survivor referral and engagement with technology companies.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data Protection Authority</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Somalia Begins Licensing Companies That Hold Citizens' Personal Data](https://www.dawan.africa/news/somalia-begins-licensing-companies-that-hold-citizens-personal-data)** — Dawan Africa, 26 December 2026
+
+Somalia's Data Protection Authority has issued its first registration licence to a private company, Dalkom Somalia, which runs a data centre in Mogadishu. The authority says it will assess the company for compliance.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Somalia's Data Protection Authority issues first private-sector registration certificate to Dalkom](https://sonna.so/en/article/somalia-data-protection-authority-issues-first-private-sector-registration-certificate-to-dalkom)** — Somali National News Agency (SONNA), 26 December 2026
+
+Somalia's Data Protection Authority issued its first private-sector registration certificate and licence to Dalkom Somalia, a data-centre operator, as reported in December 2026. It urged other data handlers to register by the end of that month.
 
 </div>
 

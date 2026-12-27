@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: MWI
 ledger_rows: 70
 not_held: 27
-record: cfdbdccea792
+record: cb77db8db02f
 ---
 
 # News, Nov – Dec 2026
@@ -214,7 +214,7 @@ CSM Technologies announced on 1 December 2026 two Malawi government contracts wo
 
 **[World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa](https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa)** — World Bank Group, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
-US$2.1bn regional programme for ten first states; Uganda first with US$410m incl. digital supply chains.
+The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health care programme starting in ten states. Uganda's first phase of US$410 million includes digitising medical supply chains.
 
 </div>
 
@@ -366,7 +366,7 @@ Regulators, operators and police discussed mobile cybersecurity in Africa in Nai
 
 **[Malawi banks warn of cyber attacks and urge customers to protect PINs and OTPs](https://www.nyasatimes.com/malawi-banks-warn-of-cyber-attacks-and-urge-customers-to-protect-pins-and-otps/)** — Nyasa Times, 26 December 2026
 
-Bankers' association confirms attacks on the sector, says impact within banks' risk-bearing capacity.
+The Bankers Association of Malawi confirmed some malicious attacks on banks on 26 December 2026. It said banks can bear the consequences and urged customers to protect their PINs and one-time passwords.
 
 </div>
 
@@ -428,7 +428,7 @@ Some Malawian banks are refusing the Nzika digital ID wallet, Zodiak Online repo
 
 **[Elephant Bet turns to NRB over bettors](https://malawi24.com/2026/12/26/elephant-bet-turns-to-nrb-over-bettors/)** — Malawi24, 26 December 2026
 
-Betting firm seeks automatic age checks against national ID records; bureau yet to respond.
+Malawi betting firm Elephant Bet is in talks with the National Registration Bureau to check bettors' identity and age against national ID records. The bureau had not yet replied.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: TGO
 ledger_rows: 78
 not_held: 12
-record: eaac10ca249b
+record: 4992638b5ff5
 ---
 
 # News, Nov – Dec 2026
@@ -634,7 +634,7 @@ Togo's territorial administration and health ministries met in Lomé on 4 Decemb
 
 **[Le Togo prépare un système d’échange de données entre administrations, vers moins de documents à fournir pour les citoyens](https://lanouvellerepublique.net/economie/numerique/togo-rsia-simplification-demarches-administratives/)** — La Nouvelle République, 25 December 2026
 
-Lomé workshop, 22-23 December, on RSIA governance framework; X-Road basis; no launch calendar given.
+Togo's digital transformation ministry met administrations in Lomé on 22 and 23 December 2026 on governance rules for a data exchange network. The network will use X-Road; no start date has been given.
 
 </div>
 
@@ -642,7 +642,7 @@ Lomé workshop, 22-23 December, on RSIA governance framework; X-Road basis; no l
 
 **[Bientôt la fin des photocopies à répétition](https://www.republicoftogo.com/toutes-les-rubriques/societe/bientot-la-fin-des-photocopies-a-repetition)** — République Togolaise, 26 December 2026
 
-Togo plans an X-Road network so agencies share records instead of asking citizens again.
+Togo plans a secure X-Road network so that public bodies can share records instead of asking citizens for them again. The government said in December 2026 that it was consulting administrations on operating rules before launch.
 
 </div>
 
@@ -800,7 +800,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[Un nouveau marché pour les opérateurs téléphoniques](https://www.republicoftogo.com/toutes-les-rubriques/eco-finance/un-nouveau-marche-pour-les-operateurs-telephoniques)** — République Togolaise, 25 December 2026
 
-NSIA Invest via Moov Money: four mutual funds by USSD from 1,000 FCFA, up to 10 million a day.
+Togolese Moov Money subscribers can now invest by phone in four mutual funds managed by NSIA Asset Management. Investments start at 1,000 FCFA, with a daily ceiling of 10 million FCFA.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Data Storage — News, November – December 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 subject: infra.store
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; COM; COD; EGY; SWZ; ETH; GHA; KEN; LSO; MUS; MAR; MOZ; NGA; SEN; SYC; ZAF; SDN; TZA; TGO
-record: 153180b37c63
+record: e5e905a1b664
 ---
 
 # News, Nov – Dec 2026
@@ -101,6 +101,21 @@ DZ Watch reported on 19 November 2026 that a consortium led by China Railway Con
 **[Décrets présidentiels n° 26-359, 26-362 et 26-363 : autorité nationale de certification électronique, agence nationale de développement des centres de données, agence nationale de développement des systèmes d'information et des solutions numériques](https://www.joradp.dz/FTP/jo-francais/2026/F2026081.pdf)** — Journal officiel de la République algérienne (Secrétariat général du Gouvernement), 22 November 2026
 
 Algeria published three presidential decrees in Journal officiel no. 81. They create agencies for data centres and for information systems and digital solutions under the digitalisation commission, and reorganise the national electronic certification authority.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Health ministry data centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[أيت مسعودان: قطاع الصحة يولي أهمية بالغة لتحديث ورقمنة مسار تحويل المرضى](https://news.radioalgerie.dz/ar/node/102281)** — Radio Algérienne, 24 December 2026
+
+Algeria's health minister told parliament the sector runs more than 45 digital platforms and has built a ministry data centre. The ministry is also digitising patient transfers between hospitals.
 
 </div>
 
@@ -370,6 +385,20 @@ National Bank of Egypt signed an MoU with Moro Hub, a subsidiary of Digital DEWA
 **[GPX Global Systems agrees US$145m sale of its Egyptian data centre business to Raya Data Center](https://datacentresafrica.com/gpx-global-systems-agrees-us145m-sale-of-its-egyptian-data-centre-business-to-raya-data-center/)** — Data Centres Africa, 17 December 2026
 
 GPX Global Systems agreed to sell its Egyptian data centre business to Raya Data Center. The price is US$145 million, plus up to US$7 million on performance. The sale needs regulatory approval. It is expected to close in the first half of 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Unawarded digital and AI infrastructure projects, HSBC count</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Global businesses and investors identify Egypt as a growing infrastructure opportunity](https://www.zawya.com/en/press-release/research-studies/global-businesses-and-investors-identify-egypt-as-a-growing-infrastructure-opportunity-3085737)** — HSBC, 21 December 2026
+
+HSBC reported on 21 December 2026 that Egypt has US$3.1 billion in digital and AI infrastructure projects not yet awarded. They form part of US$109.5 billion in individual infrastructure projects still awaiting contracts.
 
 </div>
 

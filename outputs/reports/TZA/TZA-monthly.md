@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: TZA
 ledger_rows: 102
 not_held: 4
-record: 2041a1c34998
+record: 7e4d91a4e059
 ---
 
 # News, Nov – Dec 2026
@@ -646,7 +646,7 @@ Zanzibar's communications ministry inspected four of the 21 towers being built u
 
 **[TTCL extends national fibre network to Ukerewe in digital inclusion drive](https://www.therespondents.co.tz/2026/12/ttcl-extends-national-fibre-network-to.html)** — The Respondent, 26 December 2026
 
-TTCL lays fibre to Ukerewe island; national backbone said to reach 134 of 139 districts.
+Tanzania's TTCL is laying fibre to connect Ukerewe island to the national broadband backbone. The company says the backbone has reached 134 of 139 districts.
 
 </div>
 

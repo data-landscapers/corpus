@@ -1,10 +1,10 @@
 ---
 title: Digital Payments and Fintech — News, November – December 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 subject: dpi.pay
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; CAF; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 402715edac77
+record: 34d97bb8dec0
 ---
 
 # News, Nov – Dec 2026
@@ -1988,6 +1988,20 @@ The Bank of Ghana has authorised 16 foreign exchange brokers and four cross-bord
 **[Ecobank, Visa roll out new digital payment solution in Ghana](https://www.ghanaweb.com/GhanaHomePage/business/Ecobank-Visa-roll-out-new-digital-payment-solution-in-Ghana-2067161)** — GhanaWeb, 22 December 2026
 
 Ecobank Ghana launched contactless phone payments with Visa and Swoo Pay on 21 December 2026. Holders of eligible Visa debit and prepaid cards can use them at contactless terminals.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GTBank Ghana mobile money service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[GTBank Ghana's mobile money service is still down, with branches shut until Tuesday](https://3news.com/business/banking/gtbank-ghana-mobile-money-down-christmas)** — 3News, 25 December 2026
+
+GTBank Ghana's mobile money service remained down on its app and short code on 25 December 2026. The bank pointed customers to ATMs and cards and gave no time for restoration.
 
 </div>
 
@@ -4814,6 +4828,21 @@ BCEAO said on 5 November 2026 that its PI-SPI instant payment platform had proce
 **[Catherine Savery (DG de Mixx Togo) : « Dans cinq ans, Mixx sera une super-app, la référence des services financiers au Togo »](https://www.togofirst.com/fr/finance/0911-20585-catherine-savery-dg-de-mixx-togo-dans-cinq-ans-mixx-sera-une-super-app-la-reference-des-services-financiers-au-togo)** — Togo First, 9 November 2026
 
 Mixx Togo had 3.12 million accounts at the end of June 2026, 56% of the mobile money market. Since 2 November 2026 interoperable transfers in Togo run through the BCEAO's PI-SPI. They are free to senders up to CFAF 8,000 a day. Mixx is now a licensed e-money issuer.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NSIA Invest via Moov Money</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Un nouveau marché pour les opérateurs téléphoniques](https://www.republicoftogo.com/toutes-les-rubriques/eco-finance/un-nouveau-marche-pour-les-operateurs-telephoniques)** — République Togolaise, 25 December 2026
+
+Togolese Moov Money subscribers can now invest by phone in four mutual funds managed by NSIA Asset Management. Investments start at 1,000 FCFA, with a daily ceiling of 10 million FCFA.
 
 </div>
 

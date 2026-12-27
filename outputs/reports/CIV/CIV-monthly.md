@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: CIV
 ledger_rows: 114
 not_held: 9
-record: 68828d8dee8c
+record: 23c029b3e64d
 ---
 
 # News, Nov – Dec 2026
@@ -1010,7 +1010,7 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 **[Côte d’Ivoire : Les startups numériques ont désormais leur portail](https://cadreco.media/numerique/2026/cote-divoire-les-startups-numeriques-ont-desormais-leur-portail)** — CADRECO, 26 December 2026
 
-Single window for startup label and national register goes online under Law 2023-901 of November 2023.
+Côte d'Ivoire's digital startup portal is online. It gives a single window for the startup label and for registration on the national register set up under a November 2023 law.
 
 </div>
 
@@ -1548,7 +1548,7 @@ A profile of the Ivorian company Bantoo World and its founder, Inoussa Ouedraogo
 
 **[Côte d’Ivoire : le gouvernement ouvre les candidatures au Label Startup Numérique pour accompagner les jeunes entreprises](https://afritechub.com/articles/cote-d-ivoire-le-gouvernement-ouvre-les-candidatures-au-label-startup-numerique-pour-accom-p8us7)** — Afritechub, 24 December 2026
 
-Applications open for the digital startup label and pre-label under the 2023 law.
+Côte d'Ivoire has opened applications for its official digital startup label, created under a November 2023 law. Holders can obtain financing, tax and customs benefits and access to public procurement.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Energy — News, November – December 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 subject: infra.energy
-places: AGO; BDI; COD; KEN; MDG; MRT; MOZ; SLE; ZAF; TUN
-record: 50978e71729e
+places: AGO; BDI; COD; ETH; KEN; MDG; MRT; MOZ; SLE; ZAF; TUN
+record: 1788a4d8969c
 ---
 
 # News, Nov – Dec 2026
@@ -15,6 +15,8 @@ record: 50978e71729e
 <a href="#burundi">Burundi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dr-congo">DR Congo</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -79,6 +81,22 @@ The Democratic Republic of the Congo's FOREC and rural electrification agency AN
 
 </div>
 
+## Ethiopia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">teleEV charging platform (Ethio Telecom)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethio telecom expands EV charging network as Ethiopia prepares for COP32](https://techreviewafrica.com/news/9039/ethio-telecom-expands-ev-charging-network-as-ethiopia-prepares-for-cop32)** — Tech Review Africa, 26 December 2026
+
+Ethio telecom said in December 2026 that it runs five electric-vehicle charging stations in Addis Ababa and Adama. Drivers find and pay for charging through teleEV inside the telebirr app.
+
+</div>
+
+</div>
+
 ## Kenya
 
 <div class="monthly-story" markdown="1">
@@ -122,6 +140,20 @@ Madagascar's government and UNDP opened a workshop to assess the digital readine
 **[Mauritania: African Development Bank Group approves financing to connect 154,500 rural residents to electricity](https://www.afdb.org/en/news-and-events/press-releases/mauritania-african-development-bank-group-approves-98987)** — African Development Bank, 27 November 2026
 
 The African Development Bank Group approved the first phase of a rural electrification programme in Mauritania on 25 November 2026. It aims to connect about 154,500 people in 55 localities, with SOMELEC carrying out the work.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nouakchott-Néma high-voltage transmission line</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[حصيلة 2026: 18 قرضا خارجيا بنحو 212 مليار أوقية قديمة في بيانات مجلس الوزراء](https://tawari.info/article/21914)** — Tawari.info (Madar), 26 December 2026
+
+A news agency tally counted 18 external loans to Mauritania in cabinet statements during 2026, worth about 212 billion old ouguiya. Digital transformation accounted for 11 billion.
 
 </div>
 
@@ -186,6 +218,14 @@ South Africa's electricity minister, Kgosientsho Ramokgopa, pitched the country'
 **[انقطاعات ظرفية للتيار الكهربائي بعدد من مناطق الكرم من 14 إلى 19 ديسمبر لتركيز عدادات ذكية](https://www.alchourouk.com/article/%D8%A7%D9%86%D9%82%D8%B7%D8%A7%D8%B9%D8%A7%D8%AA-%D8%B8%D8%B1%D9%81%D9%8A%D8%A9-%D9%84%D9%84%D8%AA%D9%8A%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A-%D8%A8%D8%B9%D8%AF%D8%AF-%D9%85%D9%86-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%A7%D9%84%D9%83%D8%B1%D9%85-%D9%85%D9%86-14-%D8%A5%D9%84%D9%89-19-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%B2-%D8%B9%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D8%B0%D9%83%D9%8A%D8%A9)** — Al Chourouk, 13 December 2026
 
 Tunisia's electricity and gas company announced temporary power cuts in El Kram districts. They run from 14 to 19 December 2026 while smart meters are installed.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[STEG : 400 000 compteurs intelligents prévus à l’horizon 2027](https://www.lapresse.tn/2026/12/26/steg-400-000-compteurs-intelligents-prevus-a-lhorizon-2027/)** — La Presse de Tunisie, 26 December 2026
+
+Tunisia's power utility STEG said on 21 December 2026 that it had installed nearly 200,000 smart meters and expects 400,000 by 2027. It also plans a 2027 customer platform for bills, consumption data and complaints.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: EGY
 ledger_rows: 172
 not_held: 27
-record: 59944fb6cad9
+record: 208795274ebc
 ---
 
 # News, Nov – Dec 2026
@@ -1204,7 +1204,7 @@ GPX Global Systems agreed to sell its Egyptian data centre business to Raya Data
 
 **[Global businesses and investors identify Egypt as a growing infrastructure opportunity](https://www.zawya.com/en/press-release/research-studies/global-businesses-and-investors-identify-egypt-as-a-growing-infrastructure-opportunity-3085737)** — HSBC, 21 December 2026
 
-96% of US investors surveyed rate Egypt attractive; US$109.5bn in unawarded infrastructure projects.
+HSBC reported on 21 December 2026 that Egypt has US$3.1 billion in digital and AI infrastructure projects not yet awarded. They form part of US$109.5 billion in individual infrastructure projects still awaiting contracts.
 
 </div>
 
@@ -1544,7 +1544,7 @@ Egypt's Financial Regulatory Authority approved four companies to use financial 
 
 **[الرقابة المالية توافق لأربع شركات على مزاولة أنشطتها باستخدام التكنولوجيا المالية](https://fra.gov.eg/fra_news/%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d9%85%d8%a7%d9%84%d9%8a%d8%a9-%d8%aa%d9%88%d8%a7%d9%81%d9%82-%d9%84%d8%a3%d8%b1%d8%a8%d8%b9-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%b9%d9%84%d9%89/)** — Financial Regulatory Authority (Egypt), 24 December 2026
 
-Regulator names firms: Astoul units and Aman verify through V-Lens, Lime through Valify, under Law 5 of 2022.
+Egypt's Financial Regulatory Authority approved four companies in December 2026 to use financial technology in non-bank financial services. The firms will verify customers through V-Lens or Valify Solutions.
 
 </div>
 
@@ -2538,7 +2538,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[وزير الاتصالات: مستهدفات القطاع في مؤتمر إطلاق البرنامج الوطني للتحول الاقتصادي](https://mcit.gov.eg/ar/Media_Center/Press_Room/Press_Releases/121743)** — Ministry of Communications and Information Technology (Egypt), 24 December 2026
 
-Ministry primary: digital exports US$7.4bn to US$12bn and 5-7 large data centres targeted by 2030.
+Egypt's communications minister set out sector targets for 2030 at the launch of a national economic transformation programme. They include raising digital exports from US$7.4 billion to US$12 billion and having five to seven large data centres.
 
 </div>
 
@@ -2862,7 +2862,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[المعهد القومي للاتصالات يطلق مستوى جديدا من برنامج "سفراء الذكاء الاصطناعي"](https://www.maspero.eg/economy/2026/12/26/1017411/%D8%A7%D9%84%D9%85%D8%B9%D9%87%D8%AF-%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A-%D9%84%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%8A%D8%B7%D9%84%D9%82-%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A7-%D9%85%D9%86-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%B3%D9%81%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A)** — National Media Authority (Maspero), 26 December 2026
 
-New AI Ambassadors level teaches data protection, ethics and verification; registration to 9 January 2027.
+Egypt's National Telecommunication Institute added a safe and responsible AI level to its AI Ambassadors programme. It covers data protection, privacy, ethics and checking AI output, and registration closes on 9 January 2027.
 
 </div>
 

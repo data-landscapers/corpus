@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: SYC
 ledger_rows: 47
 not_held: 6
-record: 5151a5fb06ed
+record: 5dd087a2e1ec
 ---
 
 # News, Nov – Dec 2026
@@ -258,7 +258,7 @@ Seychelles Nation reported on 27 November 2026 that the National Assembly approv
 
 **[World Bank — Seychelles Transformative and Resilient Inclusive Digital Economy (STRIDE), 2026](https://projects.worldbank.org/en/projects-operations/project-detail/P519389)** — World Bank, 15 December 2026
 
-US$25m IBRD loan to Seychelles for inter-island fibre, shared digital government and skills, approved 15 Dec 2026.
+The World Bank approved a US$25 million loan to Seychelles on 15 December 2026. It funds inter-island fibre, shared digital government services and digital skills, with US$12 million of the total for government systems.
 
 </div>
 

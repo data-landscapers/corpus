@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: COG
 ledger_rows: 37
 not_held: 6
-record: dac48b6d59fb
+record: bc9a5e58346b
 ---
 
 # News, Nov – Dec 2026
@@ -108,7 +108,7 @@ Congo's finance minister told the Senate that a platform to digitise local autho
 
 **[Exemption de visas d'entrée au Congo : la loi attend les textes d'application après son adoption au Parlement](https://www.adiac-congo.com/content/exemption-de-visas-dentree-au-congo-la-loi-attend-les-textes-dapplication-apres-son-adoption)** — Les Dépêches de Brazzaville (ADIAC), 26 December 2026
 
-Parliament passed visa-free entry law for Africans from 1 Jan 2027; online declaration required, decrees pending.
+Congo's parliament has passed a law ending entry visas for African nationals from 1 January 2027, with compulsory online declaration before travel. The interior minister said the system was built, while implementing decrees awaited the law's promulgation.
 
 </div>
 
@@ -346,7 +346,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Note circulaire n° 1700/MFBPP-CAB relative à l'usage du NIU](https://www.finances.gouv.cg/fr/note-circulaire-n%C2%B0-1700mfbpp-cab-relative-%C3%A0-lusage-du-niu)** — Ministère des Finances, du Budget et du Portefeuille public (Congo), 24 December 2026
 
-Circular 1700 voids the old NIU; only the new number is valid for tax and administrative procedures.
+Congo's finance ministry issued a circular on 24 December 2026 that voids the old unique identification number. Tax, administrative and other operations requiring a number now accept only the new one.
 
 </div>
 

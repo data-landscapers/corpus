@@ -1,10 +1,10 @@
 ---
 title: Sectoral management information systems — News, November – December 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 subject: dpi.mis
 places: DZA; BEN; BWA; BFA; BDI; CMR; CPV; TCD; COM; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: b3d7f91f653d
+record: fcf34bbca4f1
 ---
 
 # News, Nov – Dec 2026
@@ -164,6 +164,28 @@ Algeria's health minister told health establishments in December 2026 to put the
 **[Environment: Launch of Digital Platform to Strengthen Local Authorities' Household Waste Management Capacities](https://news.radioalgerie.dz/fr/node/102123)** — Radio Algérienne, 22 December 2026
 
 Algeria's environment ministry gave local authorities a national platform to monitor household waste treatment sites in real time, in December 2026. It was developed with the High Commission for Digitalisation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National SCADA remote supervision of water infrastructure</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Hydraulique : Bouzegza plaide pour la valorisation des compétences algériennes](https://capdz.dz/archives/27295)** — CapDZ, 26 December 2026
+
+Algeria's water minister reviewed plans in December 2026 to digitise water infrastructure and extend remote monitoring. A state company presented its SCADA control system, which the minister tied to national digital sovereignty.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Les fuites d'eau sous surveillance numérique](https://new.horizons.dz/nationale/les-fuites-deau-sous-surveillance-numerique)** — Horizons, 26 December 2026
+
+Algeria's water ministry plans to extend SCADA remote supervision across hydraulic infrastructure from 2027. New projects are to include remote control, common technical standards and stronger cybersecurity.
 
 </div>
 

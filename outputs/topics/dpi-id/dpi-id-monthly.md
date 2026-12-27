@@ -1,10 +1,10 @@
 ---
 title: Digital Identity and CRVS — News, November – December 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 subject: dpi.id
-places: AGO; BEN; BWA; BFA; CPV; COM; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: cff28f7b9ddc
+places: AGO; BEN; BWA; BFA; CPV; COM; COG; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 961cc3161004
 ---
 
 # News, Nov – Dec 2026
@@ -21,6 +21,8 @@ record: cff28f7b9ddc
 <a href="#cape-verde">Cape Verde</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#comoros">Comoros</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#congo">Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -233,6 +235,14 @@ The Norwegian Refugee Council published a briefing note on legal identity for di
 
 <div class="bulletin-item" markdown="1">
 
+**[Deliberação n.º 46/CA/2026](https://boe.incv.cv/Bulletins/DownloadAct?id=114931)** — Agência Reguladora Multissetorial da Economia (ARME), 26 November 2026
+
+Cabo Verde's regulator ARME granted qualified status to SISP's remote electronic signature service. The status is valid for three years.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[SISP autorizada a gerir assinaturas eletrónicas remotas em Cabo Verde](https://www.asemana.cv/index.php/atualidade/103188-sisp-autorizada-a-gerir-assinaturas-eletronicas-remotas-em-cabo-verde)** — A Semana, 1 December 2026
 
 Cabo Verde's regulator authorised SISP to manage remote electronic signatures, according to a report of 1 December 2026. The authorisation runs for three years and was published in the Boletim Oficial. It falls under the 2023 law on the validity of electronic documents and electronic identification.
@@ -266,6 +276,22 @@ Telco Money, the operator of the MVola mobile money service in the Comoros, publ
 **[Permis de conduire : Les règles du jeu vont changer](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/permis-de-conduire-les-r%C3%A8gles-du-jeu-vont-changer-.html)** — La Gazette des Comores, 23 December 2026
 
 Comoros has issued no biometric driving licences since August 2024. The roads directorate says production will resume once the office that makes them is authorised, and gave no date.
+
+</div>
+
+</div>
+
+## Congo
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Unique identification number biometric card</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Note circulaire n° 1700/MFBPP-CAB relative à l'usage du NIU](https://www.finances.gouv.cg/fr/note-circulaire-n%C2%B0-1700mfbpp-cab-relative-%C3%A0-lusage-du-niu)** — Ministère des Finances, du Budget et du Portefeuille public (Congo), 24 December 2026
+
+Congo's finance ministry issued a circular on 24 December 2026 that voids the old unique identification number. Tax, administrative and other operations requiring a number now accept only the new one.
 
 </div>
 
@@ -452,6 +478,14 @@ Egypt's Financial Regulatory Authority sandbox extended by three months the live
 **[4 موافقات جديدة دفعة واحدة.. الرقابة المالية توسع خريطة الفينتك فى مصر](https://www.youm7.com/story/2026/12/24/4-موافقات-جديدة-دفعة-واحدة-الرقابة-المالية-توسع-خريطة-الفينتك/7667191)** — Youm7, 24 December 2026
 
 Egypt's Financial Regulatory Authority approved four companies to use financial technology in non-bank finance, Youm7 reported on 24 December 2026. The approvals cover custody, securities and bond brokerage and consumer finance. The firms will use outside providers for electronic or digital identity verification.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[الرقابة المالية توافق لأربع شركات على مزاولة أنشطتها باستخدام التكنولوجيا المالية](https://fra.gov.eg/fra_news/%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d9%85%d8%a7%d9%84%d9%8a%d8%a9-%d8%aa%d9%88%d8%a7%d9%81%d9%82-%d9%84%d8%a3%d8%b1%d8%a8%d8%b9-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d8%b9%d9%84%d9%89/)** — Financial Regulatory Authority (Egypt), 24 December 2026
+
+Egypt's Financial Regulatory Authority approved four companies in December 2026 to use financial technology in non-bank financial services. The firms will verify customers through V-Lens or Valify Solutions.
 
 </div>
 
@@ -991,6 +1025,20 @@ Madagascar's interior minister said on national television on 1 November 2026 th
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Digital Trust Authority (ANCN) and accreditation of trust service providers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Webinaire Officiel ANCN | La signature électronique à Madagascar](https://fr.linkedin.com/posts/ugd-mg_confiancenum%C3%A9rique-esignature-pkimg-activity-7530955892696158208-uWTF)** — Unité de Gouvernance Digitale, 24 November 2026
+
+Madagascar's Digital Governance Unit, the national trust authority, announced a webinar for 1 December 2026 on electronic signatures. It invited institutions and would-be providers to hear the rules, the roadmap and the conditions for becoming a provider.
+
+</div>
+
+</div>
+
 ## Malawi
 
 <div class="monthly-story" markdown="1">
@@ -1007,6 +1055,20 @@ Some Malawian banks are refusing the Nzika digital ID wallet, Zodiak Online repo
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Elephant Bet identity and age verification against the national register</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Elephant Bet turns to NRB over bettors](https://malawi24.com/2026/12/26/elephant-bet-turns-to-nrb-over-bettors/)** — Malawi24, 26 December 2026
+
+Malawi betting firm Elephant Bet is in talks with the National Registration Bureau to check bettors' identity and age against national ID records. The bureau had not yet replied.
+
+</div>
+
+</div>
+
 ## Mali
 
 <div class="monthly-story" markdown="1">
@@ -1018,6 +1080,20 @@ Some Malawian banks are refusing the Nzika digital ID wallet, Zodiak Online repo
 **[Protection des Données à Caractère Personnel : Le MATD et l’APDP envisagent de renforcer leur collaboration](https://gouvernement.ml/protection-des-donnees-a-caractere-personnel-le-matd-et-lapdp-envisagent-de-renforcer-leur-collaboration/)** — Gouvernement du Mali, 17 December 2026
 
 Mali's data protection authority proposed a formal working arrangement with the Ministry of Territorial Administration, which oversees civil registration data (reported 17 December 2026). The minister also said a special enrolment drive for pupils is being prepared.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Securiport contract at Bamako airport</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Securiport au Mali : protection des données à Bamako](https://bamada.net/securiport-mali-protection-donnees-passagers-bamako)** — Bamada.net, 24 December 2026
+
+Securiport said on 16 December 2026 that Mali had extended its contract for aviation security and immigration control at Bamako airport. The company committed to protect passenger data, but the reported announcement gives no retention period.
 
 </div>
 

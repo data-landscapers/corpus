@@ -1,10 +1,10 @@
 ---
 title: Cybersecurity — News, November – December 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 subject: infra.cybersec
 places: DZA; AGO; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GMB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: a7b349f46ef4
+record: 5e1d37b70eca
 ---
 
 # News, Nov – Dec 2026
@@ -1366,6 +1366,20 @@ Regulators, operators and police discussed mobile cybersecurity in Africa in Nai
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Attacks on the banking sector</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Malawi banks warn of cyber attacks and urge customers to protect PINs and OTPs](https://www.nyasatimes.com/malawi-banks-warn-of-cyber-attacks-and-urge-customers-to-protect-pins-and-otps/)** — Nyasa Times, 26 December 2026
+
+The Bankers Association of Malawi confirmed some malicious attacks on banks on 26 December 2026. It said banks can bear the consequences and urged customers to protect their PINs and one-time passwords.
+
+</div>
+
+</div>
+
 ## Mali
 
 <div class="monthly-story" markdown="1">
@@ -1499,6 +1513,20 @@ Mauritius is setting up an advisory task force on cyber threats to critical infr
 **[Strengthening Preparedness and Response Against Cyber Threats](https://gis.govmu.org/gis/?page_id=4022&id=3442)** — Government Information Service (Mauritius), 23 December 2026
 
 Mauritius's National Cybersecurity Committee and CERT-MU have urged organisations and the public to stay alert to cyber threats. They also asked sector regulators to issue or reinforce cybersecurity guidelines.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Financial Services Commission circular on cybersecurity threats</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cybersécurité : la FSC appelle les institutions financières à renforcer leurs dispositifs de protection](https://defimedia.info/cybersecurite-la-fsc-appelle-les-institutions-financieres-renforcer-leurs-dispositifs-de-protection)** — Defimedia.info, 26 December 2026
+
+Mauritius's Financial Services Commission told licensees on 24 December 2026 to strengthen cyber defences without delay, citing AI-assisted attacks and impersonation. Boards are responsible, and client data must stay out of unapproved AI tools.
 
 </div>
 

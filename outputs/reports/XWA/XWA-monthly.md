@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: XWA
 ledger_rows: 63
 not_held: 1
-record: 298630bc4021
+record: 689811915a0d
 ---
 
 # News, Nov – Dec 2026
@@ -1150,7 +1150,7 @@ Nigeria's space agency NASRDA said it would support ECOSAT-1, a planned ECOWAS E
 
 **[NiMet and TAHMO develop framework to strengthen weather intelligence sharing across West Africa](https://techreviewafrica.com/news/9028/nimet-and-tahmo-develop-framework-to-strengthen-weather-intelligence-sharing-across-west-africa)** — Tech Review Africa, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-Discussions on a regional upper-air data and early-warning framework, ECOWAS advocacy proposed.
+Nigeria's Meteorological Agency and TAHMO discussed in December 2026 a West African framework for sharing weather observations, forecasts and early warnings. Data-sharing terms and a timeline have yet to be agreed.
 
 </div>
 

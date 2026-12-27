@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: KEN
 ledger_rows: 233
 not_held: 5
-record: 1ae16b6c8ec4
+record: fa9f971c00a3
 ---
 
 # News, Nov – Dec 2026
@@ -2728,7 +2728,7 @@ Kenya's Social Health Authority told health facilities on 21 December 2026 to si
 
 **[High Court clears way for KRA to continue eTIMS rollout as petrol stations challenge tax system](https://techtrendske.co.ke/2026/12/26/etims-fuel-station-system/)** — TechTrendsKE, 26 December 2026
 
-Court refuses to halt fuel station tax integration; substantive petition still to be decided.
+Kenya's High Court refused on 21 December 2026 to suspend the revenue authority's eTIMS system for fuel stations. The tax authority can keep connecting stations while the petition is decided.
 
 </div>
 
@@ -3908,7 +3908,7 @@ A December 2026 article argues that African employers' demand for staff training
 
 **[Kenya reviews Future Ready Education Initiative to prepare schools for artificial intelligence era](https://techreviewafrica.com/news/9027/kenya-reviews-future-ready-education-initiative-to-prepare-schools-for-artificial-intelligence-era)** — Tech Review Africa, 26 December 2026
 
-Ministry and partners review AI readiness in schools under a presidential directive on AI risks and skills.
+Kenya's Education Ministry and the Special Envoy on Technology reviewed the Future Ready Education Initiative with partners in December 2026. The work covers readiness for AI, education data, digital infrastructure, curriculum and child safety.
 
 </div>
 

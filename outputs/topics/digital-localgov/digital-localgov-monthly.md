@@ -1,10 +1,10 @@
 ---
 title: Digitalisation of sub-national government — News, November – December 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 subject: digital.localgov
 places: AGO; BEN; BFA; BDI; CMR; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; GIN; KEN; MDG; MWI; MLI; MRT; MAR; MOZ; NAM; NGA; SOM; ZAF; SDN; UGA
-record: 219fd14cc0e6
+record: c80c6a34d11c
 ---
 
 # News, Nov – Dec 2026
@@ -649,6 +649,20 @@ Speakers at a Tangier data forum on 15 December 2026 called for more detailed lo
 **[رقمنة بـ10 ملايير سنتيم في الدار البيضاء](https://www.hespress.com/%d8%b1%d9%82%d9%85%d9%86%d8%a9-%d8%a8%d9%8010-%d9%85%d9%84%d8%a7%d9%8a%d9%8a%d8%b1-%d8%b3%d9%86%d8%aa%d9%8a%d9%85-%d9%81%d9%8a-%d8%a7%d9%84%d8%af%d8%a7%d8%b1-%d8%a7%d9%84%d8%a8%d9%8a%d8%b6%d8%a7%d8%a1-1859045.html)** — Hespress, 21 December 2026
 
 Casablanca's council was due to vote on about Dh100 million for digital transformation over three years. Hespress reported this on 21 December 2026. The local development company Casablanca Services would run the projects. They include cybersecurity for municipal platforms.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Casablanca-Settat regional company for digital development and territorial intelligence</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Casablanca-Settat : le Conseil régional approuve la création de deux sociétés et du Fonds régional d’investissement](https://2m.ma/fr/news/Casablanca-Settat-le-Conseil-r%C3%A9gional-approuve-la-cr%C3%A9ation-de-20261224)** — 2M.ma, 24 December 2026
+
+The Casablanca-Settat Regional Council approved a regional company for digital development and territorial intelligence on 24 December 2026. The same session approved a project execution company and a regional investment fund.
 
 </div>
 

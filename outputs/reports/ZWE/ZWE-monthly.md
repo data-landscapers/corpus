@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: ZWE
 ledger_rows: 79
 not_held: 5
-record: ba9aaabc2c0a
+record: e45931db12b1
 ---
 
 # News, Nov – Dec 2026
@@ -1336,7 +1336,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[Government takes 24 cents of every dollar spent on data](https://cite.org.zw/government-takes-24-cents-of-every-dollar-spent-on-data/)** — CITE, 24 December 2026
 
-15.5% VAT, 10% excise and operator levies itemised; CITE argues the excise duty should be scrapped.
+A CITE analysis of December 2026 found that taxes and regulatory charges take about US$2.16 of Econet's US$9 data bundle in Zimbabwe. They include VAT and excise duty, and CITE argues for scrapping the excise.
 
 </div>
 

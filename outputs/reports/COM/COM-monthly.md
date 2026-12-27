@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: COM
 ledger_rows: 27
 not_held: 21
-record: 9bba382d500a
+record: 9660a470be05
 ---
 
 # News, Nov – Dec 2026
@@ -66,7 +66,7 @@ Comoros' national digital development agency, Anaden, and UNDP launched a Digita
 
 **[Appel à candidatures : recrutement du Directeur général des Postes, Télécommunications et TIC](https://mptent.technopole.km/actualite?slug=appel-a-candidatures-recrutement-du-directeur-general-des-postes-telecommunications-et-tic)** — Ministère des Postes, des Télécommunications, de l’Économie du Numérique (Comores), 24 December 2026
 
-Comoros opens applications for its director-general of posts, telecoms and ICT; closes 15 January 2027.
+The Comoros ministry responsible for posts, telecoms and the digital economy is recruiting a director-general of posts, telecoms and ICT. Applications close on 15 January 2027.
 
 </div>
 
@@ -120,7 +120,7 @@ Comoros' government datacentre now holds more than half of the administration's 
 
 **[World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa](https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa)** — World Bank Group, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
-US$2.1bn regional programme for ten first states; Uganda first with US$410m incl. digital supply chains.
+The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health care programme starting in ten states. Uganda's first phase of US$410 million includes digitising medical supply chains.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Registries — News, November – December 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 subject: dpi.registry
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; EGY; SWZ; ETH; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SDN; TGO; TUN; UGA; ZWE
-record: 51c717bb26ad
+record: 969d5a9a4e1d
 ---
 
 # News, Nov – Dec 2026
@@ -96,6 +96,14 @@ record: 51c717bb26ad
 **[Fadaeldjazair : livret foncier, cadastre et actes, ce que change la nouvelle version du portail](https://www.algerie360.com/fadaeldjazair-livret-foncier-cadastre-en-ligne/)** — Algérie360, 2 November 2026
 
 Algeria's national property directorate, DGDN, launched a new version of the Fadaeldjazair land geoportal on 1 November 2026. Users can request land booklets, negative certificates, copies of deeds and cadastral extracts remotely and follow requests online. The portal has existed since March 2024.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Foncier en Algérie : les documents téléchargés en ligne certifiés électroniquement](https://www.tsa-algerie.com/foncier-en-algerie-les-documents-telecharges-en-ligne-certifies-electroniquement/)** — TSA, 15 November 2026
+
+Algeria's national domain directorate now signs electronically the land and cadastral documents downloaded from its Fada El Djazair portal. It said in November 2026 that they carry the same legal value and need not be printed.
 
 </div>
 
@@ -476,6 +484,22 @@ Congo launched an online national register of movable securities on 22 December 
 **[Côte d’Ivoire : 25 millions d’actes d’état civil à numériser d’ici 2028](https://www.wearetech.africa/fr/fils/actualites/tech/cote-d-ivoire-25-millions-d-actes-d-etat-civil-a-numeriser-d-ici-2028)** — wearetech.africa, 11 December 2026
 
 Côte d'Ivoire's ONECI announced a target of digitising 25 million civil-registry acts by 2028. They are held in about 500,000 registers across 692 centres. A pilot has digitised 54,887 registers, about 3.8 million acts, and the data will feed the national register of natural persons.
+
+</div>
+
+</div>
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National register of digital startups (INSN-CI)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire : Les startups numériques ont désormais leur portail](https://cadreco.media/numerique/2026/cote-divoire-les-startups-numeriques-ont-desormais-leur-portail)** — CADRECO, 26 December 2026
+
+Côte d'Ivoire's digital startup portal is online. It gives a single window for the startup label and for registration on the national register set up under a November 2023 law.
 
 </div>
 

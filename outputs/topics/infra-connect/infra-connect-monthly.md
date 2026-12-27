@@ -1,10 +1,10 @@
 ---
 title: Connectivity — News, November – December 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 subject: infra.connect
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: adf522544fa5
+record: 55158894861e
 ---
 
 # News, Nov – Dec 2026
@@ -1611,6 +1611,20 @@ Guinea's fibre company, GFO, reported more than 4,750 km of fibre and 43 technic
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Relaunch of the Cellcom Guinée network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Télécommunications en Guinée : Abdoulaye Barry (FESATEL) regrette l'absence d'organisation patronale et interpelle l'ARPT](https://guistat.com/telecommunications-en-guinee-abdoulaye-barry-fesatel-regrette-labsence-dorganisation-patronale-et-interpelle-larpt/)** — GUISTAT, 25 December 2026
+
+Guinea's telecoms union FESATEL reported in December 2026 a signed protocol to resolve the Cellcom Guinée workers' crisis. Cellcom committed to relaunch its network nationwide from 2027, and the union criticised the regulator over residential fibre.
+
+</div>
+
+</div>
+
 ## Guinea-Bissau
 
 <div class="monthly-story" markdown="1">
@@ -3148,6 +3162,34 @@ Nigeria's electoral commission asked the communications regulator on 21 December
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">FlexMobile virtual mobile network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[FlexMobile Unveiled in Lagos as Government and Industry Stakeholders Champion Greater Competition in Nigeria’s Telecoms Sector](https://techtrends.africa/flexmobile-unveiled-in-lagos-as-government-and-industry-stakeholders-champion-greater-competition-in-nigerias-telecoms-sector/)** — TechTrends Africa, 25 December 2026
+
+Hazon Technologies unveiled FlexMobile, a virtual mobile network, in Lagos on 23 December 2026. No commercial launch date was given.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN and Airtel network-sharing agreement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Network Sharing Between African Telecoms: A Win for Coverage or a Competition Risk?](https://techtrends.africa/network-sharing-between-african-telecoms/)** — TechTrends Africa, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+A TechTrends Africa analysis says shared networks between African operators can widen rural coverage but may concentrate market power. It argues for conditions on wholesale access and coverage.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -3206,6 +3248,14 @@ GeoCables measurements show part of Companhia Santomense de Telecomunicações' 
 **[São Tomé & Príncipe: connectivity down 36% for 2 h](https://geocables.com/cable-news/sao-tome-principe-connectivity-drop-20261221)** — GeoCables, 21 December 2026
 
 GeoCables measured a 36% fall in answering networks in São Tomé and Príncipe from 07:50 UTC on 21 December 2026. Connectivity returned after about two hours.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[São Tomé & Príncipe: connectivity down 32% for 78 min](https://geocables.com/cable-news/sao-tome-principe-connectivity-drop-20261226)** — GeoCables, 26 December 2026
+
+São Tomé and Príncipe's internet connectivity fell by 32% for 78 minutes on 26 December 2026, according to GeoCables measurements. No cause was stated.
 
 </div>
 
@@ -4142,6 +4192,20 @@ Yas Group has signed Whale Cloud to modernise its operations and business suppor
 **[Wizara ya Mawasiliano, Teknolojia ya Habari na Ubunifu yatembelea utekelezaji wa Mradi wa Mawasiliano Vijijini Awamu ya Kumi](https://www.zanzinews.co.tz/2026/12/wizara-ya-mawasiliano-teknolojia-ya.html)** — Zanzinews, 16 December 2026
 
 Zanzibar's communications ministry inspected four of the 21 towers being built under Phase 10 of its rural communications project. The towers are on Unguja and Pemba and are meant to bring mobile coverage to areas without it.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National ICT Broadband Backbone</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[TTCL extends national fibre network to Ukerewe in digital inclusion drive](https://www.therespondents.co.tz/2026/12/ttcl-extends-national-fibre-network-to.html)** — The Respondent, 26 December 2026
+
+Tanzania's TTCL is laying fibre to connect Ukerewe island to the national broadband backbone. The company says the backbone has reached 134 of 139 districts.
 
 </div>
 

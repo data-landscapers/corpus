@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: ZAF
 ledger_rows: 202
 not_held: 14
-record: 4877b8b1c404
+record: 9afa24c6d852
 ---
 
 # News, Nov – Dec 2026
@@ -428,7 +428,7 @@ ICASA seized Jozi FM's equipment on 21 December 2026, using a court order obtain
 
 **[Network Sharing Between African Telecoms: A Win for Coverage or a Competition Risk?](https://techtrends.africa/network-sharing-between-african-telecoms/)** — TechTrends Africa, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Analyst: sharing can widen rural coverage but needs wholesale access and coverage conditions.
+A TechTrends Africa analysis says shared networks between African operators can widen rural coverage but may concentrate market power. It argues for conditions on wholesale access and coverage.
 
 </div>
 
@@ -2354,7 +2354,7 @@ South Africa's Home Affairs said on 2 December 2026 that Smart ID replacement po
 
 **[919 SA bank branches now offer walk-in Smart IDs as green ID book phase-out looms](https://iol.co.za/technology/2026-12-24-919-sa-bank-branches-now-offer-walk-in-smart-ids-as-green-id-book-phase-out-looms/)** — IOL, 24 December 2026
 
-Passports at 561 branches; over 1m Smart ID applications in eight months; green ID book ends 2027-28.
+South Africans can apply for Smart ID cards without an appointment at 919 bank branches, IOL reported in December 2026. Banks had processed more than one million Smart ID applications in eight months.
 
 </div>
 
@@ -2854,7 +2854,7 @@ Lekker AI, a South African firm founded in 2025, offers retailers a tool that sh
 
 **[The Cart To Growth: South Africa's E-Commerce Market Picks Up Speed](https://www.forbesafrica.com/focus/upfront/2026/12/25/the-cart-to-growth-south-africas-e-commerce-market-picks-up-speed)** — Forbes Africa, 25 December 2026
 
-Online retail forecast near R159bn for 2026; Takealot's first record trading profit; grocers adopt AI.
+South African online retail spending is forecast at about R159 billion for 2026, according to a World Wide Worx study released in August 2026. The study put online sales at 10% of retail spending by mid-year.
 
 </div>
 
@@ -3058,7 +3058,7 @@ Google said in December 2026 that 15 South African AI start-ups had completed th
 
 **[The Second Cheque Problem: Getting Follow-On Funding in Africa](https://techtrends.africa/getting-follow-on-funding-in-africa/)** — TechTrends Africa, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Only 10 of 105 African startups seeded in 2022 had raised a Series A 34 months later, per Condia.
+TechTrends Africa examined the shortage of follow-on funding for African startups in December 2026. It cited Condia research showing that only 10 of 105 firms seeded in 2022 had raised a Series A after 34 months.
 
 </div>
 

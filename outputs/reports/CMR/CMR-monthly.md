@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: CMR
 ledger_rows: 71
 not_held: 4
-record: 089ca98591f5
+record: a1bedad97271
 ---
 
 # News, Nov – Dec 2026
@@ -1398,7 +1398,7 @@ Cameroon awarded Douala firm SERVOO a CFA 142.4 million contract to build a lice
 
 **[Fneconnect : le PADESCE dote le FNE d’une vitrine numérique pour booster l’emploi](https://laminute.info/2026/12/24/fneconnect-le-padesce-dote-le-fne-dune-vitrine-numerique-pour-booster-lemploi/)** — Laminute.info, 24 December 2026
 
-Job-matching platform with employer identity checks and offline mode; code and databases handed to the state.
+Cameroon's National Employment Fund launched fneconnect, a web and mobile job-matching platform, in Yaoundé on 22 December 2026. It checks employers' identities and uses AI to suggest jobs, and the state receives the source code and databases.
 
 </div>
 
@@ -1412,7 +1412,7 @@ Job-matching platform with employer identity checks and offline mode; code and d
 
 **[Access To Employment Opportunities: Vocational Councillors Acquire Digital Skills](https://www.cameroon-tribune.cm/article.html/83936/en.html/access-employment-opportunities-vocational-councillors-acquire-digital-skills)** — Cameroon Tribune, 25 December 2026
 
-Guidance counsellors trained on CISOP platform in Yaoundé, 23 December 2026; free lede only.
+Cameroon trained vocational guidance counsellors in Yaoundé on CISOP, its new digital platform for careers information and guidance.
 
 </div>
 
@@ -1426,7 +1426,7 @@ Guidance counsellors trained on CISOP platform in Yaoundé, 23 December 2026; fr
 
 **[Cameroun-Corée du Sud: Sur la même lancée](https://www.cameroon-tribune.cm/article.html/83918/en.html/cameroun-coree-du-sud-sur-la-meme-lancee)** — Cameroon Tribune, 25 December 2026
 
-COLEPS phase III raised with Korea's ambassador on 21 December 2026; no amount stated.
+Cameroon's economy minister discussed a third phase of the COLEPS electronic procurement system with South Korea's new ambassador on 21 December 2026. The available account states no amount for it.
 
 </div>
 

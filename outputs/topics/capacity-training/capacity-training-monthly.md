@@ -1,10 +1,10 @@
 ---
 title: Training and skills — News, November – December 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 subject: capacity.training
 places: DZA; AGO; BEN; BFA; BDI; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; SWZ; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 74bec045688c
+record: 9dbd96ebe7e1
 ---
 
 # News, Nov – Dec 2026
@@ -220,6 +220,20 @@ Benin's president said in December 2026 that the country now has a ministry for 
 **[Bénin: Cent agents de l’État formés à l’intelligence artificielle](https://www.portailinfo.bj/2026/12/16/benin-cent-agents-de-letat-formes-a-lintelligence-artificielle/)** — PortailInfo, 16 December 2026
 
 Benin's digital ministry began a five-day pilot training in generative AI for 100 public servants in Cotonou on 14 December 2026. UNDP supports it under the SprintAI programme, and a wider rollout is to follow a review.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ASIN cybersecurity programme for secondary pupils</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Initiation de 48 élèves du Ceg Goho à la cybersécurité : Asin prépare une génération de jeunes internautes responsables](https://lematinal.bj/initiation-de-48-eleves-du-ceg-goho-a-la-cybersecurite-asin-prepare-une-generation-de-jeunes-internautes-responsables/)** — Le Matinal, 24 December 2026
+
+Benin's digital agency ASIN trained 48 pupils in cybersecurity at a secondary school in Abomey over three days. The national programme aims to reach 300 secondary pupils.
 
 </div>
 
@@ -475,6 +489,20 @@ DR Congo's higher education ministry signed a memorandum with Huawei on 15 Decem
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National digital training programme for 250,000 young people</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Maï-Ndombe : un plaidoyer demande le financement du programme de formation aux métiers du numérique](https://nzadinews.net/nzadi-20261224-inongo/)** — Nzadi News, 24 December 2026
+
+DR Congo's digital-skills programme with Cisco and Cybastion had not started training young people by 23 December 2026. The Congolese Press Agency reported that the 2,500-person pilot still awaited budget approval and partner funds.
+
+</div>
+
+</div>
+
 ## Egypt
 
 <div class="monthly-story" markdown="1">
@@ -585,6 +613,21 @@ Egypt's National Telecommunication Institute has trained 558 people in New Valle
 **[وزارة الاتصالات تدرب العاملين بالرعاية الصحية على الاستخدام الآمن للذكاء الاصطناعي](https://www.youm7.com/story/2026/12/23/وزارة-الاتصالات-تدرب-العاملين-بالرعاية-الصحية-على-الاستخدام-الآمن-للذكاء/7666153)** — Youm7, 23 December 2026
 
 Egypt's communications ministry and Healthcare Authority trained 108 authority leaders and staff on safe and responsible AI use, Youm7 reported on 23 December 2026. The course covered protection of personal and health data.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI Ambassadors programme (National Telecommunication Institute)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[المعهد القومي للاتصالات يطلق مستوى جديدا من برنامج "سفراء الذكاء الاصطناعي"](https://www.maspero.eg/economy/2026/12/26/1017411/%D8%A7%D9%84%D9%85%D8%B9%D9%87%D8%AF-%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A-%D9%84%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%8A%D8%B7%D9%84%D9%82-%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A7-%D9%85%D9%86-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%B3%D9%81%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A)** — National Media Authority (Maspero), 26 December 2026
+
+Egypt's National Telecommunication Institute added a safe and responsible AI level to its AI Ambassadors programme. It covers data protection, privacy, ethics and checking AI output, and registration closes on 9 January 2027.
 
 </div>
 
@@ -1026,6 +1069,20 @@ A consortium led by the African Telecommunications Union won a UK Foreign, Commo
 **[Corporate Learning Platforms in Africa: Demand Is Outpacing Supply](https://techtrends.africa/corporate-learning-platforms-in-africa/)** — TechTrends Africa, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 A December 2026 article argues that African employers' demand for staff training is outrunning suitable supply. It points to cost, patchy connectivity and the need for local content as limits on course platforms.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Future Ready Education Initiative</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya reviews Future Ready Education Initiative to prepare schools for artificial intelligence era](https://techreviewafrica.com/news/9027/kenya-reviews-future-ready-education-initiative-to-prepare-schools-for-artificial-intelligence-era)** — Tech Review Africa, 26 December 2026
+
+Kenya's Education Ministry and the Special Envoy on Technology reviewed the Future Ready Education Initiative with partners in December 2026. The work covers readiness for AI, education data, digital infrastructure, curriculum and child safety.
 
 </div>
 
@@ -1788,6 +1845,20 @@ The Rwanda TVET Board graduated 200 technical and vocational teachers in AI-assi
 **[Consulting, Virtual Lab and Simulation Platform (Education Sector)](https://www.gtai.de/en/trade/rwanda/tenders/consulting-virtual-lab-and-simulation-platform-education-sector--2050176)** — Germany Trade & Invest, 11 December 2026
 
 A KfW-financed request for expressions of interest seeks a firm to build a virtual laboratory platform for Rwandan schools. It covers science lessons in general and technical education. It calls for at least 120 interactive simulations and teacher training. Submissions are due by 14 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Skills4Girls TVET project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rwanda Moves to Narrow Tech Skills Gender Gap With €16 Million Project](https://www.ecofinagency.com/news-services/2412-62097-rwanda-moves-to-narrow-tech-skills-gender-gap-with-16-million-project)** — Ecofin Agency, 24 December 2026
+
+Rwanda's vocational training board sought consultants on 23 December 2026 for Skills4Girls, a €16 million German-funded project. It is to give 2,000 more girls scholarships from 2027.
 
 </div>
 

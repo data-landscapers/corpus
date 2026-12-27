@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: SLE
 ledger_rows: 56
 not_held: 3
-record: c84e8fa1ff30
+record: 85badd081969
 ---
 
 # News, Nov – Dec 2026
@@ -1046,7 +1046,7 @@ Statistics Sierra Leone said its digital census had reached 97% of structure and
 
 **[Statistics Urges Uncounted Citizens to Call 881 Ahead of Census Deadline](https://sierraloaded.sl/news/statistics-urges-uncounted-residents/)** — Sierraloaded, 24 December 2026
 
-Counting stays open to 20 January 2027; missed households and whole communities can call 881.
+Statistics Sierra Leone said in December 2026 that census counting continues until 20 January 2027. It asked anyone not yet counted to call 881.
 
 </div>
 

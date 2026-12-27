@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: MDG
 ledger_rows: 54
 not_held: 4
-record: 3ed926848fc0
+record: c6b27eb94f07
 ---
 
 # News, Nov – Dec 2026
@@ -252,7 +252,7 @@ Madagascar's National Assembly passed a bill on 8 December 2026 authorising rati
 
 **[World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa](https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa)** — World Bank Group, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
-US$2.1bn regional programme for ten first states; Uganda first with US$410m incl. digital supply chains.
+The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health care programme starting in ten states. Uganda's first phase of US$410 million includes digitising medical supply chains.
 
 </div>
 
@@ -480,7 +480,7 @@ Madagascar's central bank and financial institutions warned on 14 December 2026 
 
 **[Après RAHAKA, place à KATALAOGY](https://fr.linkedin.com/posts/ugd-mg_interop%C3%A9rabilit%C3%A9-govtech-dpi-activity-7536859358177947648-Q_Pj)** — Unité de Gouvernance Digitale, 10 December 2026
 
-Catalogue of interoperable state services launched 10 December 2026; exchanges run over RAHAKA on X-Road.
+Madagascar's Digital Governance Unit launched KATALAOGY, a catalogue of interoperable state services, on 10 December 2026. Institutions find registries there and query them through RAHAKA, the X-Road exchange platform launched in April.
 
 </div>
 
@@ -524,7 +524,7 @@ Madagascar's interior minister said on national television on 1 November 2026 th
 
 **[Webinaire Officiel ANCN | La signature électronique à Madagascar](https://fr.linkedin.com/posts/ugd-mg_confiancenum%C3%A9rique-esignature-pkimg-activity-7530955892696158208-uWTF)** — Unité de Gouvernance Digitale, 24 November 2026
 
-UGD, as national digital trust authority, briefs would-be trust service providers on 1 December 2026.
+Madagascar's Digital Governance Unit, the national trust authority, announced a webinar for 1 December 2026 on electronic signatures. It invited institutions and would-be providers to hear the rules, the roadmap and the conditions for becoming a provider.
 
 </div>
 

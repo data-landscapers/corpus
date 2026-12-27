@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: MAR
 ledger_rows: 145
 not_held: 11
-record: 644c70a203f3
+record: 568ad20d8715
 ---
 
 # News, Nov – Dec 2026
@@ -1010,7 +1010,7 @@ Morocco's tax administration cross-checked vehicle registration and transfer dat
 
 **[Données des passagers : la DGSN lance sa plateforme API/PNR](https://medias24.com/2026/12/24/royal-air-maroc-transmet-ses-premieres-donnees-passagers-a-la-dgsn-1807113/)** — Médias24, 24 December 2026
 
-Police platform receives first Royal Air Maroc data flows; rollout to other airlines undated.
+Morocco's police directorate said in its 2026 review that the national passenger-data platform is running in its new data centre. It receives first data from Royal Air Maroc on a trial basis, with no timetable for other airlines.
 
 </div>
 
@@ -1756,7 +1756,7 @@ Morocco suspended some Treasury and tax platforms for a few hours at night after
 
 **[أعطاب منصة GID.. حين تتحول الرقمنة من جسر للثقة إلى عائق أمام تنافسية المقاولات](https://kafapress.ma/230348.html)** — Kafapress, 24 December 2026
 
-Procurement expert: GID and tender portal near paralysis at year-end; nightly suspension cuts bid windows.
+A Moroccan procurement expert wrote of failures near the year-end. He said the procurement portal and the GID expenditure system were at times close to paralysis. Some firms could not file bids, and he criticised the daily suspension of the portal.
 
 </div>
 
@@ -1764,7 +1764,7 @@ Procurement expert: GID and tender portal near paralysis at year-end; nightly su
 
 **[توقف “GID-Fournisseurs” لأكثر من 5 أيام يهدد مستحقات المقاولات المغربية قبل نهاية 2026](https://al3omk.com/1221913.html)** — Al3omk, 24 December 2026
 
-Suppliers say Treasury invoicing platform down over five days, threatening year-end payments; no official word.
+Moroccan firms said in December 2026 that they could not file through GID-Fournisseurs for several days. The platform is the Treasury's supplier portal. A finance ministry source had spoken of overnight suspensions lasting some hours. No official statement was found.
 
 </div>
 
@@ -1772,7 +1772,7 @@ Suppliers say Treasury invoicing platform down over five days, threatening year-
 
 **[منصة «GID-Fournisseurs» تربك المقاولات.. وأسئلة معلّقة أمام الخزينة العامة](https://www.alalam.ma/%D9%85%D9%86%D8%B5%D8%A9-GID-Fournisseurs-%D8%AA%D8%B1%D8%A8%D9%83-%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA-%D9%88%D8%A3%D8%B3%D8%A6%D9%84%D8%A9-%D9%85%D8%B9%D9%84%D9%91%D9%82%D8%A9-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%AE%D8%B2%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9_a36778.html)** — Al Alam, 24 December 2026
 
-Weighs conflicting accounts: five-day halt, two weeks of slowness, or a brief night suspension; no official statement.
+Al Alam reported conflicting accounts in December 2026 of trouble on GID-Fournisseurs, the Moroccan Treasury's supplier platform. Firms described days without access to file invoices near year-end, and no official explanation had been found.
 
 </div>
 
@@ -1780,7 +1780,7 @@ Weighs conflicting accounts: five-day halt, two weeks of slowness, or a brief ni
 
 **[رابطة المقاولين الشباب تدعو وزارة المالية إلى حل إشكالية الولوج إلى منصة "GID-Fournisseurs"](https://24saa.com/%d8%b1%d8%a7%d8%a8%d8%b7%d8%a9-%d8%a7%d9%84%d9%85%d9%82%d8%a7%d9%88%d9%84%d9%8a%d9%86-%d8%a7%d9%84%d8%b4%d8%a8%d8%a7%d8%a8-%d8%aa%d8%af%d8%b9%d9%88-%d9%88%d8%b2%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d9%85/)** — 24 ساعة, 26 December 2026
 
-Young entrepreneurs' league asks finance ministry to fix GID-Fournisseurs access and protect late filers.
+Morocco's National League of Young Entrepreneurs asked the finance ministry in December 2026 to fix access to the GID-Fournisseurs supplier platform. It also sought flexibility for firms unable to file invoices during the disruption.
 
 </div>
 
@@ -1936,7 +1936,7 @@ Casablanca's council was due to vote on about Dh100 million for digital transfor
 
 **[Casablanca-Settat : le Conseil régional approuve la création de deux sociétés et du Fonds régional d’investissement](https://2m.ma/fr/news/Casablanca-Settat-le-Conseil-r%C3%A9gional-approuve-la-cr%C3%A9ation-de-20261224)** — 2M.ma, 24 December 2026
 
-Extraordinary session also creates project company, 51% region-held, and SME investment fund.
+The Casablanca-Settat Regional Council approved a regional company for digital development and territorial intelligence on 24 December 2026. The same session approved a project execution company and a regional investment fund.
 
 </div>
 

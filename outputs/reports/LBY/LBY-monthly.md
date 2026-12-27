@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: LBY
 ledger_rows: 65
 not_held: 3
-record: ac80f7359e0c
+record: b2cb72d3313e
 ---
 
 # News, Nov – Dec 2026
@@ -918,7 +918,7 @@ Libya's Labour Ministry and Libya Post have signed an agreement to offer a singl
 
 **[أمن طرابلس تناقش الاستعدادات لإطلاق منصة آمن قريباً](https://lana.gov.ly/post.php?id=372970&lang=ar)** — Libyan News Agency (LANA), 26 December 2026
 
-Tripoli police directorate reviews preparations for the 'Aman' digital services platform; no launch date.
+Tripoli's security directorate reviewed preparations for Aman, a platform for access to police services that it says will launch soon. No date was given.
 
 </div>
 

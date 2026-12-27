@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: XAF
 ledger_rows: 232
 not_held: 3
-record: 88d23e8e7dd3
+record: 8db352f8a025
 ---
 
 # News, Nov – Dec 2026
@@ -1788,7 +1788,7 @@ Salience Consulting says it has mapped more than 241,000 km of working fibre bac
 
 **[Network Sharing Between African Telecoms: A Win for Coverage or a Competition Risk?](https://techtrends.africa/network-sharing-between-african-telecoms/)** — TechTrends Africa, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
-Analyst: sharing can widen rural coverage but needs wholesale access and coverage conditions.
+A TechTrends Africa analysis says shared networks between African operators can widen rural coverage but may concentrate market power. It argues for conditions on wholesale access and coverage.
 
 </div>
 
@@ -2992,7 +2992,7 @@ MEST Africa announced US$300,000 in seed investment for three AI start-ups on 14
 
 **[The Second Cheque Problem: Getting Follow-On Funding in Africa](https://techtrends.africa/getting-follow-on-funding-in-africa/)** — TechTrends Africa, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-Only 10 of 105 African startups seeded in 2022 had raised a Series A 34 months later, per Condia.
+TechTrends Africa examined the shortage of follow-on funding for African startups in December 2026. It cited Condia research showing that only 10 of 105 firms seeded in 2022 had raised a Series A after 34 months.
 
 </div>
 

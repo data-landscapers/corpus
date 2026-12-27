@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: CPV
 ledger_rows: 41
 not_held: 19
-record: 276313a90a0f
+record: 1e9bd7629f77
 ---
 
 # News, Nov – Dec 2026
@@ -126,7 +126,7 @@ Portugal said in Praia on 17 December 2026 that it could enlarge its €100 mill
 
 **[Linha de crédito de 100 milhões de euros já tem primeiros projectos em análise](https://expressodasilhas.cv/economia/2026/12/26/linha-de-credito-de-100-milhoes-de-euros-ja-tem-primeiros-projectos-em-analise/106119)** — Expresso das Ilhas, 26 December 2026
 
-Two projects in the pipeline for Portugal's EUR 100m line; one sent to BPF, a second expected approved in January.
+CGD Cabo Verde said in December 2026 that first projects under Portugal's €100 million credit line for Cape Verde were being assessed. One had gone to Banco de Fomento, and another was expected to win approval in January 2027.
 
 </div>
 
@@ -314,7 +314,7 @@ Cabo Verde and Frontex signed an updated working arrangement on 17 December 2026
 
 **[Nova versão da ID.GOV.CV simplifica o acesso e a assinatura de documentos digitais](https://www.gov.cv/web/guest/w/not%C3%ADcia-nova-vers%C3%A3o-da-id.gov.cv)** — GOV.CV, 17 November 2026
 
-New app version signs PDFs on the phone with Chave Móvel Digital and holds ID, licence and vehicle papers.
+Cabo Verde released a new version of its ID.GOV.CV app, which holds the identity card, driving licence and vehicle papers on a phone. Users can now sign documents inside the app with the national mobile digital key.
 
 </div>
 
@@ -342,7 +342,7 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 **[Deliberação n.º 46/CA/2026](https://boe.incv.cv/Bulletins/DownloadAct?id=114931)** — Agência Reguladora Multissetorial da Economia (ARME), 26 November 2026
 
-ARME grants SISP qualified status for remote signature service, valid three years.
+Cabo Verde's regulator ARME granted qualified status to SISP's remote electronic signature service. The status is valid for three years.
 
 </div>
 

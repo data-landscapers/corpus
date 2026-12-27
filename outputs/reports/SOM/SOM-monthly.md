@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: SOM
 ledger_rows: 46
 not_held: 1
-record: 18f91099119c
+record: 2023a2bea0a5
 ---
 
 # News, Nov – Dec 2026
@@ -170,7 +170,7 @@ Somali journalists, media executives and government representatives agreed a joi
 
 **[Somalia Begins Licensing Companies That Hold Citizens' Personal Data](https://www.dawan.africa/news/somalia-begins-licensing-companies-that-hold-citizens-personal-data)** — Dawan Africa, 26 December 2026
 
-Director general says data law is strong on keeping data in-country; Dalkom to be assessed.
+Somalia's Data Protection Authority has issued its first registration licence to a private company, Dalkom Somalia, which runs a data centre in Mogadishu. The authority says it will assess the company for compliance.
 
 </div>
 
@@ -178,7 +178,7 @@ Director general says data law is strong on keeping data in-country; Dalkom to b
 
 **[Somalia's Data Protection Authority issues first private-sector registration certificate to Dalkom](https://sonna.so/en/article/somalia-data-protection-authority-issues-first-private-sector-registration-certificate-to-dalkom)** — Somali National News Agency (SONNA), 26 December 2026
 
-First private-sector certificate goes to Dalkom; registration deadline end December 2026.
+Somalia's Data Protection Authority issued its first private-sector registration certificate and licence to Dalkom Somalia, a data-centre operator, as reported in December 2026. It urged other data handlers to register by the end of that month.
 
 </div>
 

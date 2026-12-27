@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: GHA
 ledger_rows: 169
 not_held: 9
-record: 4a2158178457
+record: 70c394d660aa
 ---
 
 # News, Nov – Dec 2026
@@ -1808,7 +1808,7 @@ Ecobank Ghana launched contactless phone payments with Visa and Swoo Pay on 21 D
 
 **[GTBank Ghana's mobile money service is still down, with branches shut until Tuesday](https://3news.com/business/banking/gtbank-ghana-mobile-money-down-christmas)** — 3News, 25 December 2026
 
-Christmas Day outage on app and USSD; customers sent to ATMs, branches shut until 29 December.
+GTBank Ghana's mobile money service remained down on its app and short code on 25 December 2026. The bank pointed customers to ATMs and cards and gave no time for restoration.
 
 </div>
 
@@ -2348,7 +2348,7 @@ A TechTrends Africa explainer reviews AI image tools that spot crop disease from
 
 **[Peace Council seeks AI tool against hate speech before 2028 polls](https://newsghana.com.gh/peace-council-ai-hate-speech-2028/)** — NewsGhana, 24 December 2026
 
-Talks with unnamed US university on AI detection tool; parties urged to disown vigilantes.
+Ghana's National Peace Council said it is talking to an unnamed US university about an AI tool against hate speech on social media. It wants the tool before the 2028 elections.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Legislation and regulation — News, November – December 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 subject: gov.legislate
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: aed11b41486a
+record: 1cfc4b5155cf
 ---
 
 # News, Nov – Dec 2026
@@ -121,6 +121,28 @@ Al Jazair Al Youm reported, citing sources, that Algerian authorities have draft
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Prime Minister’s decision No. 482 on accepting portal documents</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Dzair Digital Services : Plus de 900 000 documents délivrés en quatre mois](https://www.jeune-independant.net/dzair-digital-services-plus-de-900-000-documents-delivres-en-quatre-mois/)** — Le Jeune Indépendant, 10 November 2026
+
+Algeria's High Commissioner for Digitalisation said in November 2026 that users had downloaded over 900,000 electronically signed documents in four months. The documents came from the Dzair Digital Services portal, launched on 5 July 2026, which offers 68 services.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Portail national des services numériques : les documents délivrés sont acceptés et reconnus dans les démarches administratives](https://news.radioalgerie.dz/fr/node/98725)** — Radio Algérienne, 11 November 2026
+
+Algeria's digitalisation high commissioner said administrations accept documents issued through the national digital services portal. She put the services on offer at 68, up from 21 at the July 2026 launch, with more than two million registered users.
+
+</div>
+
+</div>
+
 
 
 
@@ -153,6 +175,20 @@ Algeria's post and telecommunications minister set out 17 workstreams for 2027 t
 </div>
 
 ## Angola
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic signature and certification regime</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Assinatura electrónica já tem lei, mas ainda falta criar condições para funcionar](https://www.expansao.co.ao/angola/detalhe/assinatura-electronica-ja-tem-lei-mas-ainda-falta-criar-condicoes-para-funcionar-75895.html)** — Expansão, 9 November 2026
+
+Angola's Presidential Legislative Decree 14/26 of 29 October 2026 sets rules for electronic signatures and digital certification. Expansão reports that operators, prices and a start date are still unset, and that certification requires minimum capital of 150 million kwanzas.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -464,6 +500,20 @@ The Congolese group RPDH presented a report with Transparency International in B
 **[Questions orales avec débat au Sénat : le gouvernement rassure face aux interpellations](https://www.adiac-congo.com/content/questions-orales-avec-debat-au-senat-le-gouvernement-rassure-face-aux-interpellations-172853)** — Les Dépêches de Brazzaville, 18 December 2026
 
 Congo's finance minister told the Senate that a platform to digitise local authority revenue collection is being developed (reported 18 December 2026). Automatic allocation of receipts is proposed by 2027. The communication minister also set out a four-part approach to online disinformation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Law on the entry, stay and exit of foreigners (visa-free entry for African nationals)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Exemption de visas d'entrée au Congo : la loi attend les textes d'application après son adoption au Parlement](https://www.adiac-congo.com/content/exemption-de-visas-dentree-au-congo-la-loi-attend-les-textes-dapplication-apres-son-adoption)** — Les Dépêches de Brazzaville (ADIAC), 26 December 2026
+
+Congo's parliament has passed a law ending entry visas for African nationals from 1 January 2027, with compulsory online declaration before travel. The interior minister said the system was built, while implementing decrees awaited the law's promulgation.
 
 </div>
 
@@ -2546,6 +2596,21 @@ Senegal's National Assembly sent the draft Advertising Code back to committee fo
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Social protection framework bill (35/2026)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rapport sur le projet de loi d’orientation n° 35/2026 relatif à la protection sociale](https://www.vie-publique.sn/documents/14626/rapport-projet-de-loi-35-2026-protection-sociale)** — Vie-Publique.sn (rapport de l’Assemblée nationale), 24 December 2026
+
+A Senegalese National Assembly committee unanimously adopted the social protection framework bill on 22 December 2026. The minister said the single registry identifies 1,645,000 vulnerable households, and members asked for safeguards for beneficiaries' data.
+
+</div>
+
+</div>
+
 ## Seychelles
 
 <div class="monthly-story" markdown="1">
@@ -2924,6 +2989,20 @@ South Africa's regulator ICASA seized Jozi FM's broadcasting equipment under a c
 **[Icasa seizes Jozi FM equipment in compliance crackdown](https://www.timeslive.co.za/tshisa-live/2026-12-21-icasa-seizes-jozi-fm-equipment-in-compliance-crackdown/)** — TimesLIVE (Sunday Times), 21 December 2026
 
 ICASA seized Jozi FM's equipment on 21 December 2026, using a court order obtained on 18 December. The regulator had announced on 12 December that it would act over continuing compliance failures. The station keeps its licence.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Operator association exemption to share infrastructure planning data</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Network Sharing Between African Telecoms: A Win for Coverage or a Competition Risk?](https://techtrends.africa/network-sharing-between-african-telecoms/)** — TechTrends Africa, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+A TechTrends Africa analysis says shared networks between African operators can widen rural coverage but may concentrate market power. It argues for conditions on wholesale access and coverage.
 
 </div>
 

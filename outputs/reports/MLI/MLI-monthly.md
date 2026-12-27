@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: MLI
 ledger_rows: 55
 not_held: 1
-record: f7fc664f0418
+record: 3686d8a395bb
 ---
 
 # News, Nov – Dec 2026
@@ -460,7 +460,7 @@ Mali's data protection authority proposed a formal working arrangement with the 
 
 **[Securiport au Mali : protection des données à Bamako](https://bamada.net/securiport-mali-protection-donnees-passagers-bamako)** — Bamada.net, 24 December 2026
 
-Extension announced 16 December; retention period unstated; Mali's 2013 data law grants correction rights.
+Securiport said on 16 December 2026 that Mali had extended its contract for aviation security and immigration control at Bamako airport. The company committed to protect passenger data, but the reported announcement gives no retention period.
 
 </div>
 

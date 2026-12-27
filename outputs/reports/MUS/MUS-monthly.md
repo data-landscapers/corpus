@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: MUS
 ledger_rows: 63
 not_held: 6
-record: 8ce0ba837d39
+record: b1911181f9c2
 ---
 
 # News, Nov – Dec 2026
@@ -630,7 +630,7 @@ Mauritius's National Cybersecurity Committee and CERT-MU have urged organisation
 
 **[Cybersécurité : la FSC appelle les institutions financières à renforcer leurs dispositifs de protection](https://defimedia.info/cybersecurite-la-fsc-appelle-les-institutions-financieres-renforcer-leurs-dispositifs-de-protection)** — Defimedia.info, 26 December 2026
 
-Circular of 24 December: licensees must tighten defences; no client data in unapproved AI tools.
+Mauritius's Financial Services Commission told licensees on 24 December 2026 to strengthen cyber defences without delay, citing AI-assisted attacks and impersonation. Boards are responsible, and client data must stay out of unapproved AI tools.
 
 </div>
 

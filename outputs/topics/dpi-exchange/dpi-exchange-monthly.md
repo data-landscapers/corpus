@@ -1,16 +1,18 @@
 ---
 title: Data Exchange — News, November – December 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 subject: dpi.exchange
-places: DZA; BEN; BDI; CMR; CPV; TCD; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; NAM; NER; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; ZMB; ZWE
-record: 4392a8e9efb5
+places: DZA; AGO; BEN; BDI; CMR; CPV; TCD; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; NAM; NER; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 201e6793f9f1
 ---
 
 # News, Nov – Dec 2026
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#algeria">Algeria</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#angola">Angola</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -84,6 +86,8 @@ record: 4392a8e9efb5
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tunisia">Tunisia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#uganda">Uganda</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zambia">Zambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zimbabwe">Zimbabwe</a>
@@ -114,6 +118,22 @@ Prime Minister Sifi Ghrieb launched a digital platform on 5 November 2026 to tra
 **[Air Algérie prend 50 % dans le capital de la filiale numérique de Serport](https://www.tsa-algerie.com/air-algerie-prend-50-dans-le-capital-de-la-filiale-numerique-de-serport/)** — TSA Algérie, 22 December 2026
 
 Air Algérie agreed to take half of Algeria Port Community System, the Serport company that runs the port data exchange platform. The aim is to extend the platform to air transport and freight.
+
+</div>
+
+</div>
+
+## Angola
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Freight-document recognition and data exchange with the DRC</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Angola–RDC : Luanda et Kinshasa harmonisent leurs procédures de fret pour doper leurs échanges](https://www.agenceecofin.com/actualites-infrastructures/2412-144674-angola-rdc-luanda-et-kinshasa-harmonisent-leurs-procedures-de-fret-pour-doper-leurs-echanges)** — Agence Ecofin, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
+
+Freight agencies from Angola and DR Congo signed two memorandums in Luanda on 22 December 2026. They provide for recognising each other's freight documents, aligning procedures, exchanging traffic statistics monthly and tracing cargo better.
 
 </div>
 
@@ -440,6 +460,20 @@ The DRC began work on a National Trade Hub at a Kinshasa workshop on 18 December
 **[RDC-Tunisie : signature d’un mémorandum d’entente portant sur l’instauration du Hub national du commerce](https://acp.cd/economie/rdc-tunisie-signature-dun-memorandum-dentente-portant-sur-linstauration-du-hub-national-du-commerce/)** — Agence Congolaise de Presse, 19 December 2026
 
 The Democratic Republic of the Congo's foreign trade minister signed a memorandum with Tunisia's Addinn Group on 19 December 2026. It sets up a National Trade Hub and a National Trade Observatory. They connect existing digital trade platforms. The arrangement is to be written into the Commercial Code.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Freight-document recognition and data exchange with Angola</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Angola–RDC : Luanda et Kinshasa harmonisent leurs procédures de fret pour doper leurs échanges](https://www.agenceecofin.com/actualites-infrastructures/2412-144674-angola-rdc-luanda-et-kinshasa-harmonisent-leurs-procedures-de-fret-pour-doper-leurs-echanges)** — Agence Ecofin, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
+
+Freight agencies from Angola and DR Congo signed two memorandums in Luanda on 22 December 2026. They provide for recognising each other's freight documents, aligning procedures, exchanging traffic statistics monthly and tracing cargo better.
 
 </div>
 
@@ -825,6 +859,20 @@ The head of Libya's Administrative Control Authority asked the House of Represen
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Katalaogy catalogue of interoperable state services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Après RAHAKA, place à KATALAOGY](https://fr.linkedin.com/posts/ugd-mg_interop%C3%A9rabilit%C3%A9-govtech-dpi-activity-7536859358177947648-Q_Pj)** — Unité de Gouvernance Digitale, 10 December 2026
+
+Madagascar's Digital Governance Unit launched KATALAOGY, a catalogue of interoperable state services, on 10 December 2026. Institutions find registries there and query them through RAHAKA, the X-Road exchange platform launched in April.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Toamasina port community system (SPAT)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -864,6 +912,20 @@ The World Food Programme advertised a consultancy on 14 December 2026 to link Ma
 **[Interopérabilité DHIS2–OSPSANTE : la DPM a réuni les administrateurs des deux plateformes à Koulikoro](https://www.dirpharma.ml/index.php/fr/blog/interoperabilite-dhis2-ospsante-atelier-koulikoro-2026)** — Direction de la Pharmacie et du Médicament (Mali), 19 November 2026
 
 Mali's Directorate of Pharmacy and Medicines held a workshop in Koulikoro on 17 and 18 November 2026, with UNICEF support. It restored automatic data migration between DHIS2, the national health information platform, and OSPSANTE, the health-logistics system. Corrections covered the HIV and laboratory form, organisation-unit groups and the facility list. Batch transfer of facility data was due to start on 19 November 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National public key infrastructure and e-signature services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Certification et signature électroniques : Le comité tient sa première session ordinaire](https://www.lessor.ml/posts/certification-et-signature-electroniques-le-comite-tient-sa-premiere-session-ordinaire-6b2514cf2dc8e)** — L’Essor, 18 December 2026
+
+Mali's electronic certification and signature committee validated e-Vérif, a tool built by the state ICT agency AGETIC, on 17 December 2026. The certification service's duties are due to pass to the new information systems security agency, ANSSI.
 
 </div>
 
@@ -910,6 +972,20 @@ Morocco's civil pension fund CMR signed agreements with three mutual insurers un
 **[الضرائب تدقق في معاملات بيع السيارات وتطالب ملزمين بتسوية الوضعيات](https://www.hespress.com/%d8%a7%d9%84%d8%b6%d8%b1%d8%a7%d8%a6%d8%a8-%d8%aa%d8%af%d9%82%d9%82-%d9%81%d9%8a-%d9%85%d8%b9%d8%a7%d9%85%d9%84%d8%a7%d8%aa-%d8%a8%d9%8a%d8%b9-%d8%a7%d9%84%d8%b3%d9%8a%d8%a7%d8%b1%d8%a7%d8%aa-%d9%88-1859467.html)** — Hespress, 23 December 2026
 
 Morocco's tax administration cross-checked vehicle registration and transfer data to find undeclared car trading, Hespress reported on 23 December 2026. It sent notices to 137 taxpayers over more than 620 transfers since 2023, worth about MAD 87.4 million.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National API/PNR passenger-data platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Données des passagers : la DGSN lance sa plateforme API/PNR](https://medias24.com/2026/12/24/royal-air-maroc-transmet-ses-premieres-donnees-passagers-a-la-dgsn-1807113/)** — Médias24, 24 December 2026
+
+Morocco's police directorate said in its 2026 review that the national passenger-data platform is running in its new data centre. It receives first data from Royal Air Maroc on a trial basis, with no timetable for other airlines.
 
 </div>
 
@@ -1420,6 +1496,28 @@ Togo's territorial administration and health ministries met in Lomé on 4 Decemb
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Réseau Sécurisé Inter Administration (RSIA)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le Togo prépare un système d’échange de données entre administrations, vers moins de documents à fournir pour les citoyens](https://lanouvellerepublique.net/economie/numerique/togo-rsia-simplification-demarches-administratives/)** — La Nouvelle République, 25 December 2026
+
+Togo's digital transformation ministry met administrations in Lomé on 22 and 23 December 2026 on governance rules for a data exchange network. The network will use X-Road; no start date has been given.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bientôt la fin des photocopies à répétition](https://www.republicoftogo.com/toutes-les-rubriques/societe/bientot-la-fin-des-photocopies-a-repetition)** — République Togolaise, 26 December 2026
+
+Togo plans a secure X-Road network so that public bodies can share records instead of asking citizens for them again. The government said in December 2026 that it was consulting administrations on operating rules before launch.
+
+</div>
+
+</div>
+
 ## Tunisia
 
 <div class="monthly-story" markdown="1">
@@ -1459,6 +1557,22 @@ Tunisia's national business registry signed a cooperation agreement with the nat
 **[Attestation d’assurance transport : la FTUSA, la Douane et le CNI signent la convention d’interopérabilité](https://www.ftusanet.org/en/attestation-dassurance-transport-la-ftusa-la-douane-et-le-cni-signent-la-convention-dinteroperabilite-23-decembre-2026/)** — FTUSA, 23 December 2026
 
 Tunisia's insurers' federation, Customs and the National IT Centre signed an agreement on 23 December 2026. It provides for real-time checks of goods-transport insurance certificates through the centre's exchange platform. The service is not yet live.
+
+</div>
+
+</div>
+
+## Uganda
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Borrowers on credit reference bureau records</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Why won’t lenders share data that justifies pricing of loans?](https://www.monitor.co.ug/uganda/news/national/why-won-t-lenders-share-data-that-justifies-pricing-of-loans--11261290)** — Monitor, 26 December 2026
+
+Bank of Uganda figures show about 4.1 million borrowers on credit bureau records in 2025, up from 2.9 million a year earlier. Monitor reports that borrower data stays split between bureaus, banks, co-operatives and phone companies.
 
 </div>
 

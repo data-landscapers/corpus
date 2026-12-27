@@ -1,10 +1,10 @@
 ---
 title: Geospatial data — News, November – December 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 subject: data.geospatial
 places: DZA; AGO; BEN; BDI; CMR; CIV; COD; EGY; ETH; GMB; GHA; KEN; LBR; LBY; MDG; MLI; MRT; MUS; MAR; NAM; NGA; RWA; STP; SEN; SYC; SOM; SSD; TGO; TUN
-record: 5abb33e0c420
+record: 2ce53a96484f
 ---
 
 # News, Nov – Dec 2026
@@ -206,6 +206,20 @@ Côte d'Ivoire's rural land agency has opened a public geoportal at geoportail.a
 **[Agriculture : lancement d’un atelier consacré aux outils numériques développés par une entreprise nipponne](https://acp.cd/economie/agriculture-lancement-dun-atelier-consacre-aux-outils-numeriques-developpes-par-une-entreprise-nipponne/)** — ACP, 1 December 2026
 
 A workshop opened in Kinshasa on 1 December 2026 on two tools from Japan's NEC. One is the CropScope satellite crop-monitoring platform. The other is an e-voucher system for farm inputs. They serve a Japan-backed FAO project that supports 200 farming households in Kwamouth.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National forest monitoring, foresight and early-warning platform (Mbokolo project)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Maï-Ndombe : présentation d’un projet de plateforme numérique de surveillance forestière en RDC](https://acp.cd/province/mai-ndombe-presentation-dun-projet-de-plateforme-numerique-de-surveillance-forestiere-en-rdc/)** — Agence Congolaise de Presse (ACP), 26 December 2026
+
+A developer in the Democratic Republic of Congo presented a web platform for forest monitoring that covers all 26 provinces. The project uses satellite radar alerts with field checks by GPS.
 
 </div>
 
@@ -566,6 +580,21 @@ The Nigerian Meteorological Agency and GeoSphere Austria signed a cooperation me
 **[EOI - Nigeria - Expression of Interest to establish a GIS lab for NEDC - IBSDLEIP](https://www.afdb.org/fr/documents/eoi-nigeria-expression-interest-establish-gis-lab-99389)** — African Development Bank Group, 14 December 2026
 
 Nigeria's North East Development Commission is seeking consultants to establish a GIS laboratory under an AfDB-listed programme. The lab would help target and monitor projects in the North-East. The notice of 14 December 2026 states no amount.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NiMet-TAHMO regional weather-intelligence sharing framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NiMet and TAHMO develop framework to strengthen weather intelligence sharing across West Africa](https://techreviewafrica.com/news/9028/nimet-and-tahmo-develop-framework-to-strengthen-weather-intelligence-sharing-across-west-africa)** — Tech Review Africa, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+Nigeria's Meteorological Agency and TAHMO discussed in December 2026 a West African framework for sharing weather observations, forecasts and early warnings. Data-sharing terms and a timeline have yet to be agreed.
 
 </div>
 

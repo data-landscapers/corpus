@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: UGA
 ledger_rows: 127
 not_held: 10
-record: 1d947a33d405
+record: a5a6a373a64e
 ---
 
 # News, Nov – Dec 2026
@@ -408,7 +408,7 @@ The UK Foreign, Commonwealth and Development Office has committed GBP 50,000 to 
 
 **[World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa](https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa)** — World Bank Group, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
-US$2.1bn regional programme for ten first states; Uganda first with US$410m incl. digital supply chains.
+The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health care programme starting in ten states. Uganda's first phase of US$410 million includes digitising medical supply chains.
 
 </div>
 
@@ -416,7 +416,7 @@ US$2.1bn regional programme for ten first states; Uganda first with US$410m incl
 
 **[Uganda to receive $410m as World Bank launches $2.1b regional health programme](https://www.monitor.co.ug/uganda/news/national/uganda-to-receive-410m-as-world-bank-launches-2-1b-regional-health-programme-11259980)** — Monitor, 24 December 2026
 
-First phase of $2.1bn SPARK PHC Africa; funds health centres and digitised medical supply chains.
+Uganda is due US$410 million in the first phase of the World Bank-backed SPARK PHC Africa health programme. The money is for frontline health centres, digital medical supply chains and ending drug stockouts.
 
 </div>
 
@@ -800,7 +800,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Why won’t lenders share data that justifies pricing of loans?](https://www.monitor.co.ug/uganda/news/national/why-won-t-lenders-share-data-that-justifies-pricing-of-loans--11261290)** — Monitor, 26 December 2026
 
-Uganda's borrowers on credit bureau records rose to about 4.1 million in 2025, data still split.
+Bank of Uganda figures show about 4.1 million borrowers on credit bureau records in 2025, up from 2.9 million a year earlier. Monitor reports that borrower data stays split between bureaus, banks, co-operatives and phone companies.
 
 </div>
 
@@ -1508,7 +1508,7 @@ Makerere University will issue transcripts electronically from its 77th graduati
 
 **[Makerere rolls out digital transcripts for over 13,000 graduands](https://www.monitor.co.ug/uganda/news/national/makerere-rolls-out-digital-transcripts-for-over-13-000-graduands-11260134)** — Monitor, 24 December 2026
 
-Over 13,000 graduands expected in February 2027, the first cohort to get e-transcripts on clearing.
+Makerere University began issuing digital transcripts in December 2026 to students due to graduate in February 2027. More than 13,000 are expected to graduate, the first cohort to get e-transcripts as soon as they clear.
 
 </div>
 

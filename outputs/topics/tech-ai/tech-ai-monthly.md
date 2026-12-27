@@ -1,10 +1,10 @@
 ---
 title: AI — News, November – December 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 subject: tech.ai
 places: DZA; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 17a3467f2001
+record: 532f5ade8d87
 ---
 
 # News, Nov – Dec 2026
@@ -1094,6 +1094,20 @@ Ghanaian firm Codetrain Africa has developed Speak GA, an AI platform for learni
 **[Computer Vision in African Agriculture: How AI Eyes Are Watching the Farm](https://techtrends.africa/computer-vision-in-african-agriculture/)** — TechTrends Africa, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 A TechTrends Africa explainer reviews AI image tools that spot crop disease from phones and drones. It finds the technology useful but unfinished and unevenly shared. In one East African test, a phone app beat extension officers at recognising cassava symptoms.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Peace Council AI tool against online hate speech</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Peace Council seeks AI tool against hate speech before 2028 polls](https://newsghana.com.gh/peace-council-ai-hate-speech-2028/)** — NewsGhana, 24 December 2026
+
+Ghana's National Peace Council said it is talking to an unnamed US university about an AI tool against hate speech on social media. It wants the tool before the 2028 elections.
 
 </div>
 

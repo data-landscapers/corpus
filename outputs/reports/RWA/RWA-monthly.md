@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: RWA
 ledger_rows: 72
 not_held: 7
-record: 7abe3e8b2e34
+record: b84424468954
 ---
 
 # News, Nov – Dec 2026
@@ -286,7 +286,7 @@ Rwanda's Chamber of Deputies approved loan agreements on 3 December 2026. Two fu
 
 **[World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa](https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa)** — World Bank Group, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a>
 
-US$2.1bn regional programme for ten first states; Uganda first with US$410m incl. digital supply chains.
+The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health care programme starting in ten states. Uganda's first phase of US$410 million includes digitising medical supply chains.
 
 </div>
 
@@ -1066,7 +1066,7 @@ A KfW-financed request for expressions of interest seeks a firm to build a virtu
 
 **[Rwanda Moves to Narrow Tech Skills Gender Gap With €16 Million Project](https://www.ecofinagency.com/news-services/2412-62097-rwanda-moves-to-narrow-tech-skills-gender-gap-with-16-million-project)** — Ecofin Agency, 24 December 2026
 
-EUR 16m German-funded TVET project for young women; consultancy call closes 1 February 2027.
+Rwanda's vocational training board sought consultants on 23 December 2026 for Skills4Girls, a €16 million German-funded project. It is to give 2,000 more girls scholarships from 2027.
 
 </div>
 

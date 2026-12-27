@@ -1,10 +1,10 @@
 ---
 title: National statistics — News, November – December 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 subject: data.statistics
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; GNQ; SWZ; ETH; GAB; GHA; GIN; LSO; LBY; MDG; MWI; MLI; MRT; MOZ; NAM; NER; NGA; STP; SEN; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
-record: 78373b25d31c
+record: 3cadfbda4378
 ---
 
 # News, Nov – Dec 2026
@@ -1052,6 +1052,14 @@ Sierra Leone's opposition APC has asked Statistics Sierra Leone for a funded pla
 **[Statistics SL Chief Reports 97% Listing and 89% Enumeration Coverage as 2026 Census Enters Final Stretch](https://moice.gov.sl/statistics-sl-chief-reports-97-listing-and-89-enumeration-coverage-as-2026-census-enters-final-stretch/)** — Ministry of Information and Civic Education, 16 December 2026
 
 Statistics Sierra Leone said its digital census had reached 97% of structure and household listing and 89% of person enumeration by 15 December 2026. It reported a funding gap of US$19 million. Preliminary results are due in March 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Statistics Urges Uncounted Citizens to Call 881 Ahead of Census Deadline](https://sierraloaded.sl/news/statistics-urges-uncounted-residents/)** — Sierraloaded, 24 December 2026
+
+Statistics Sierra Leone said in December 2026 that census counting continues until 20 January 2027. It asked anyone not yet counted to call 881.
 
 </div>
 

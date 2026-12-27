@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: SDN
 ledger_rows: 69
 not_held: 5
-record: baeecf5ca083
+record: dbf5800ac3c1
 ---
 
 # News, Nov – Dec 2026
@@ -996,7 +996,7 @@ Sudan plans to offer Humanitarian Aid Commission services on its Baldna governme
 
 **[السودان.. ١١ مرتبة إلى الخلف، فهل نعيد حساباتنا الرقمية؟](https://hawasmagazine.com/?p=24688)** — مجلة حواس, 25 December 2026
 
-Columnist: Sudan fell from 178th to 189th on UN e-government survey; proposes national digital recovery programme.
+A columnist noted in December 2026 that Sudan fell from 178th to 189th in the UN e-government survey between 2024 and 2026. He proposed a national digital recovery programme with set priorities, responsibilities and stages.
 
 </div>
 

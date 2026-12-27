@@ -1,10 +1,10 @@
 ---
 title: Innovation ecosystem — News, November – December 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 subject: tech.innovate
 places: DZA; BEN; BFA; BDI; CMR; CPV; CAF; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; GMB; GHA; KEN; MWI; MRT; MUS; MAR; NAM; NER; NGA; RWA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 478cffc6977e
+record: 367b3911c0ff
 ---
 
 # News, Nov – Dec 2026
@@ -466,6 +466,21 @@ UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerato
 A profile of the Ivorian company Bantoo World and its founder, Inoussa Ouedraogo, describes a suite of services spanning a wallet, chat, commerce and government tools. It says airtime top-up works across 900 operators.
 
 </div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Startup Act and digital startup label</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire : le gouvernement ouvre les candidatures au Label Startup Numérique pour accompagner les jeunes entreprises](https://afritechub.com/articles/cote-d-ivoire-le-gouvernement-ouvre-les-candidatures-au-label-startup-numerique-pour-accom-p8us7)** — Afritechub, 24 December 2026
+
+Côte d'Ivoire has opened applications for its official digital startup label, created under a November 2023 law. Holders can obtain financing, tax and customs benefits and access to public procurement.
+
+</div>
+
 
 </div>
 
@@ -1384,6 +1399,20 @@ TechCabal profiled Matthew Rolls, founder of PocketCare, a South African platfor
 **[Celebrating South Africa's AI founders to close 2026](https://blog.google/intl/en-africa/company-news/outreach-and-initiatives/celebrating-south-africas-ai-founders-to-close-2026/)** — Google Africa, 21 December 2026
 
 Google said in December 2026 that 15 South African AI start-ups had completed the third cohort of its accelerator. They were chosen from more than 1,000 applicants, with up to R1 million each in equity-free funding.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Grindstone Ventures seed-to-Series-A fund</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Second Cheque Problem: Getting Follow-On Funding in Africa](https://techtrends.africa/getting-follow-on-funding-in-africa/)** — TechTrends Africa, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+TechTrends Africa examined the shortage of follow-on funding for African startups in December 2026. It cited Condia research showing that only 10 of 105 firms seeded in 2022 had raised a Series A after 34 months.
 
 </div>
 

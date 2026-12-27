@@ -1,10 +1,10 @@
 ---
 title: Access to services — News, November – December 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 subject: include.access
 places: DZA; AGO; BEN; BFA; CPV; CAF; TCD; COM; CIV; DJI; COD; EGY; SWZ; ETH; GAB; GHA; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NGA; RWA; SYC; SLE; ZAF; SSD; TZA; TUN; UGA; ZMB; ZWE
-record: 51dbf8004591
+record: 16c07e62e1b6
 ---
 
 # News, Nov – Dec 2026
@@ -1328,6 +1328,21 @@ Zimbabwe's ICT minister said mobile data use reached a record in the second quar
 **[Southern Africa’s digital expansion collides with high mobile data costs](https://techcabal.com/2026/12/15/zimbabwe-data-price-africa-internet-gap/)** — TechCabal, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
 Zimbabwe's government is investigating why 1GB of mobile data costs $5.10, against a $0.99 average in Africa's ten cheapest markets. A cross-ministerial committee will examine taxes, power and infrastructure charges. Operators cite a 35% tax burden.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Special excise duty on airtime and mobile data</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Government takes 24 cents of every dollar spent on data](https://cite.org.zw/government-takes-24-cents-of-every-dollar-spent-on-data/)** — CITE, 24 December 2026
+
+A CITE analysis of December 2026 found that taxes and regulatory charges take about US$2.16 of Econet's US$9 data bundle in Zimbabwe. They include VAT and excise duty, and CITE argues for scrapping the excise.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Other GovTech and e-Gov — News, November – December 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 subject: dpi.govtech
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 308e3b2c792f
+record: ad26a7578974
 ---
 
 # News, Nov – Dec 2026
@@ -311,6 +311,7 @@ Angola's tax administration had received about 184 million electronic invoices b
 </div>
 
 </div>
+
 
 <div class="monthly-story" markdown="1">
 
@@ -649,6 +650,20 @@ Benin's budget ministry began updating MPRO-Finance, its platform for cash advan
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital fuel procurement for public administrations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bénin: le gouvernement annonce la digitalisation de l’approvisionnement en carburant des administrations publiques dès 2027](https://beninwebtv.bj/benin-le-gouvernement-annonce-la-digitalisation-de-lapprovisionnement-en-carburant-des-administrations-publiques-des-2027/)** — Bénin Web TV, 24 December 2026
+
+Benin plans to digitise fuel procurement for public administrations from 2027 to track spending more closely. The minister delegate for the budget announced it at a budget seminar.
+
+</div>
+
+</div>
+
 ## Botswana
 
 <div class="monthly-story" markdown="1">
@@ -870,6 +885,48 @@ Cameroon awarded Douala firm SERVOO a CFA 142.4 million contract to build a lice
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">fneconnect job-matching platform (National Employment Fund)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fneconnect : le PADESCE dote le FNE d’une vitrine numérique pour booster l’emploi](https://laminute.info/2026/12/24/fneconnect-le-padesce-dote-le-fne-dune-vitrine-numerique-pour-booster-lemploi/)** — Laminute.info, 24 December 2026
+
+Cameroon's National Employment Fund launched fneconnect, a web and mobile job-matching platform, in Yaoundé on 22 December 2026. It checks employers' identities and uses AI to suggest jobs, and the state receives the source code and databases.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CISOP professional information and guidance platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Access To Employment Opportunities: Vocational Councillors Acquire Digital Skills](https://www.cameroon-tribune.cm/article.html/83936/en.html/access-employment-opportunities-vocational-councillors-acquire-digital-skills)** — Cameroon Tribune, 25 December 2026
+
+Cameroon trained vocational guidance counsellors in Yaoundé on CISOP, its new digital platform for careers information and guidance.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Third phase of the COLEPS electronic procurement project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cameroun-Corée du Sud: Sur la même lancée](https://www.cameroon-tribune.cm/article.html/83918/en.html/cameroun-coree-du-sud-sur-la-meme-lancee)** — Cameroon Tribune, 25 December 2026
+
+Cameroon's economy minister discussed a third phase of the COLEPS electronic procurement system with South Korea's new ambassador on 21 December 2026. The available account states no amount for it.
+
+</div>
+
+</div>
+
 ## Cape Verde
 
 <div class="monthly-story" markdown="1">
@@ -962,6 +1019,22 @@ Chad started setting up a digital one-stop shop for company creation on 17 Decem
 
 </div>
 
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Web platforms built by ADETIC for six ministries</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tchad : six ministères bénéficient de nouvelles plateformes numériques](https://tchadinfos.com/2026/12/25/tchad-six-ministeres-beneficient-de-nouvelles-plateformes-numeriques/)** — Tchadinfos, 25 December 2026
+
+Chad's ICT agency ADETIC handed over web platforms built for six ministries on 24 December 2026. They include online requests for driving licences and vehicle registration cards, and access to school courses.
+
+</div>
+
+</div>
+
 ## Comoros
 
 <div class="monthly-story" markdown="1">
@@ -1009,6 +1082,7 @@ Congo's Council of Ministers met on 25 November 2026. It heard that about 100 pu
 
 
 </div>
+
 
 
 
@@ -2820,6 +2894,20 @@ Libya's Labour Ministry and Libya Post have signed an agreement to offer a singl
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Aman platform of the Tripoli Security Directorate</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[أمن طرابلس تناقش الاستعدادات لإطلاق منصة آمن قريباً](https://lana.gov.ly/post.php?id=372970&lang=ar)** — Libyan News Agency (LANA), 26 December 2026
+
+Tripoli's security directorate reviewed preparations for Aman, a platform for access to police services that it says will launch soon. No date was given.
+
+</div>
+
+</div>
+
 ## Madagascar
 
 <div class="monthly-story" markdown="1">
@@ -3102,13 +3190,6 @@ Mali's e-Vérif platform, validated on 17 December 2026, is meant to check wheth
 
 </div>
 
-<div class="bulletin-item" markdown="1">
-
-**[Certification et signature électroniques : Le comité tient sa première session ordinaire](https://www.lessor.ml/posts/certification-et-signature-electroniques-le-comite-tient-sa-premiere-session-ordinaire-6b2514cf2dc8e)** — L’Essor, 18 December 2026
-
-Mali's electronic certification and signature committee validated e-Vérif, a tool built by the state ICT agency AGETIC, on 17 December 2026. The certification service's duties are due to pass to the new information systems security agency, ANSSI.
-
-</div>
 
 </div>
 
@@ -3494,6 +3575,31 @@ Some Casablanca lawyers have objected to a company running electronic voting in 
 **[هجمات سيبرانية تدفع لتعزيز التدابير الإحترازية للخدمات الرقمية بالخزينة العامة للمملكة ومديرية الضرائب](https://rue20.com/1054732.html)** — Rue20, 23 December 2026
 
 Morocco suspended some Treasury and tax platforms for a few hours at night after detecting cyberattacks, Rue20 reported on 23 December 2026. It cited a source at the economy and finance ministry. The services returned to normal ahead of tax deadlines on 31 December.
+
+</div>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[توقف “GID-Fournisseurs” لأكثر من 5 أيام يهدد مستحقات المقاولات المغربية قبل نهاية 2026](https://al3omk.com/1221913.html)** — Al3omk, 24 December 2026
+
+Moroccan firms said in December 2026 that they could not file through GID-Fournisseurs for several days. The platform is the Treasury's supplier portal. A finance ministry source had spoken of overnight suspensions lasting some hours. No official statement was found.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[منصة «GID-Fournisseurs» تربك المقاولات.. وأسئلة معلّقة أمام الخزينة العامة](https://www.alalam.ma/%D9%85%D9%86%D8%B5%D8%A9-GID-Fournisseurs-%D8%AA%D8%B1%D8%A8%D9%83-%D8%A7%D9%84%D9%85%D9%82%D8%A7%D9%88%D9%84%D8%A7%D8%AA-%D9%88%D8%A3%D8%B3%D8%A6%D9%84%D8%A9-%D9%85%D8%B9%D9%84%D9%91%D9%82%D8%A9-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D8%AE%D8%B2%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9_a36778.html)** — Al Alam, 24 December 2026
+
+Al Alam reported conflicting accounts in December 2026 of trouble on GID-Fournisseurs, the Moroccan Treasury's supplier platform. Firms described days without access to file invoices near year-end, and no official explanation had been found.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[رابطة المقاولين الشباب تدعو وزارة المالية إلى حل إشكالية الولوج إلى منصة "GID-Fournisseurs"](https://24saa.com/%d8%b1%d8%a7%d8%a8%d8%b7%d8%a9-%d8%a7%d9%84%d9%85%d9%82%d8%a7%d9%88%d9%84%d9%8a%d9%86-%d8%a7%d9%84%d8%b4%d8%a8%d8%a7%d8%a8-%d8%aa%d8%af%d8%b9%d9%88-%d9%88%d8%b2%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d9%85/)** — 24 ساعة, 26 December 2026
+
+Morocco's National League of Young Entrepreneurs asked the finance ministry in December 2026 to fix access to the GID-Fournisseurs supplier platform. It also sought flexibility for firms unable to file invoices during the disruption.
 
 </div>
 
@@ -4511,6 +4617,14 @@ South Africa's Home Affairs said on 2 December 2026 that Smart ID replacement po
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[919 SA bank branches now offer walk-in Smart IDs as green ID book phase-out looms](https://iol.co.za/technology/2026-12-24-919-sa-bank-branches-now-offer-walk-in-smart-ids-as-green-id-book-phase-out-looms/)** — IOL, 24 December 2026
+
+South Africans can apply for Smart ID cards without an appointment at 919 bank branches, IOL reported in December 2026. Banks had processed more than one million Smart ID applications in eight months.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -4704,6 +4818,20 @@ Sudan's state minister of finance briefed finance departments, the tax chamber a
 **[د. نوارة تؤكد دعم الدولة لإطلاق خدمات مفوضية العون الإنساني عبر منصة «بلدنا»](https://www.suna.sd/posts/aado-mgls-alsyad-d-noar-abo-mhmd-tokd-daam-aldol-latlak-khdmat-mfody-alaaon-alansany-aabr-mns-bldna)** — Sudan News Agency (SUNA), 15 December 2026
 
 Sudan plans to offer Humanitarian Aid Commission services on its Baldna government platform within days. The services are for national and foreign organisations. The digital transformation ministry announced the plan on 15 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-Government Development Index position</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[السودان.. ١١ مرتبة إلى الخلف، فهل نعيد حساباتنا الرقمية؟](https://hawasmagazine.com/?p=24688)** — مجلة حواس, 25 December 2026
+
+A columnist noted in December 2026 that Sudan fell from 178th to 189th in the UN e-government survey between 2024 and 2026. He proposed a national digital recovery programme with set priorities, responsibilities and stages.
 
 </div>
 
@@ -5314,6 +5442,14 @@ Uganda's IT authority, NITA-U, has introduced UgMeet, a locally hosted video con
 **[Makerere to issue academic transcripts electronically](https://nilepost.co.ug/news/396503/makerere-to-issue-academic-transcripts-electronically)** — Nile Post, 23 December 2026
 
 Makerere University will issue transcripts electronically from its 77th graduation. Graduates will be told by SMS or email to download them. Employers and universities will be able to verify them.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Makerere rolls out digital transcripts for over 13,000 graduands](https://www.monitor.co.ug/uganda/news/national/makerere-rolls-out-digital-transcripts-for-over-13-000-graduands-11260134)** — Monitor, 24 December 2026
+
+Makerere University began issuing digital transcripts in December 2026 to students due to graduate in February 2027. More than 13,000 are expected to graduate, the first cohort to get e-transcripts as soon as they clear.
 
 </div>
 

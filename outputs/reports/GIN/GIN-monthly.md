@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: GIN
 ledger_rows: 47
 not_held: 2
-record: 13290d99c3b1
+record: fbb05ddc348b
 ---
 
 # News, Nov – Dec 2026
@@ -416,7 +416,7 @@ Guinea's fibre company, GFO, reported more than 4,750 km of fibre and 43 technic
 
 **[Télécommunications en Guinée : Abdoulaye Barry (FESATEL) regrette l'absence d'organisation patronale et interpelle l'ARPT](https://guistat.com/telecommunications-en-guinee-abdoulaye-barry-fesatel-regrette-labsence-dorganisation-patronale-et-interpelle-larpt/)** — GUISTAT, 25 December 2026
 
-Union: Cellcom exit protocol signed, network relaunch from 2027; ARPT faulted on fibre rights and 2021 accord.
+Guinea's telecoms union FESATEL reported in December 2026 a signed protocol to resolve the Cellcom Guinée workers' crisis. Cellcom committed to relaunch its network nationwide from 2027, and the union criticised the regulator over residential fibre.
 
 </div>
 

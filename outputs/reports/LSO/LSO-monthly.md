@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: LSO
 ledger_rows: 28
 not_held: 4
-record: c9f048d0851f
+record: 5ac1c62938e6
 ---
 
 # News, Nov – Dec 2026
@@ -60,7 +60,7 @@ Lesotho's ICT minister, Nthati Moorosi, asked the ITU to prioritise affordable c
 
 **[US$209m investment programme for Lesotho](https://www.thereporter.co.ls/2026/12/26/us209m-investment-programme-for-lesotho/)** — The Reporter (Lesotho), 26 December 2026
 
-AfDB 2025-2030 Lesotho strategy: indicative US$209m across energy, ICT, water and institutions.
+A December 2026 report in Lesotho described an African Development Bank strategy for 2025 to 2030, approved in September 2025. Its indicative US$209 million programme covers energy, ICT, water and institutions, with no separate ICT sum stated.
 
 </div>
 
@@ -230,7 +230,7 @@ South Africa has widened its passport-stamp waiver for frequent crossers of the 
 
 **[World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa](https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa)** — World Bank Group, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
-US$2.1bn regional programme for ten first states; Uganda first with US$410m incl. digital supply chains.
+The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health care programme starting in ten states. Uganda's first phase of US$410 million includes digitising medical supply chains.
 
 </div>
 

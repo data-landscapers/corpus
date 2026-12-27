@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: SEN
 ledger_rows: 127
 not_held: 2
-record: c985b59e7252
+record: e17207ad64ec
 ---
 
 # News, Nov – Dec 2026
@@ -256,7 +256,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Rapport sur le projet de loi d’orientation n° 35/2026 relatif à la protection sociale](https://www.vie-publique.sn/documents/14626/rapport-projet-de-loi-35-2026-protection-sociale)** — Vie-Publique.sn (rapport de l’Assemblée nationale), 24 December 2026
 
-Committee adopts social protection bill; single registry holds 1,645,000 households, data safeguards raised.
+A Senegalese National Assembly committee unanimously adopted the social protection framework bill on 22 December 2026. The minister said the single registry identifies 1,645,000 vulnerable households, and members asked for safeguards for beneficiaries' data.
 
 </div>
 

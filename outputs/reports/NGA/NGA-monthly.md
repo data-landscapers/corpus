@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: NGA
 ledger_rows: 261
 not_held: 7
-record: b44877635707
+record: 8b92768efc14
 ---
 
 # News, Nov – Dec 2026
@@ -1604,7 +1604,7 @@ Nigeria's electoral commission asked the communications regulator on 21 December
 
 **[FlexMobile Unveiled in Lagos as Government and Industry Stakeholders Champion Greater Competition in Nigeria’s Telecoms Sector](https://techtrends.africa/flexmobile-unveiled-in-lagos-as-government-and-industry-stakeholders-champion-greater-competition-in-nigerias-telecoms-sector/)** — TechTrends Africa, 25 December 2026
 
-Hazon-built virtual operator unveiled in Lagos on 23 December 2026; no launch date given.
+Hazon Technologies unveiled FlexMobile, a virtual mobile network, in Lagos on 23 December 2026. No commercial launch date was given.
 
 </div>
 
@@ -1618,7 +1618,7 @@ Hazon-built virtual operator unveiled in Lagos on 23 December 2026; no launch da
 
 **[Network Sharing Between African Telecoms: A Win for Coverage or a Competition Risk?](https://techtrends.africa/network-sharing-between-african-telecoms/)** — TechTrends Africa, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Analyst: sharing can widen rural coverage but needs wholesale access and coverage conditions.
+A TechTrends Africa analysis says shared networks between African operators can widen rural coverage but may concentrate market power. It argues for conditions on wholesale access and coverage.
 
 </div>
 
@@ -1734,7 +1734,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[The rooms where Nigeria's digital economy lives](https://techcabal.com/2026/12/26/inside-nigerias-data-centres/)** — TechCabal, 26 December 2026
 
-On tour before the 1 January localisation date, spare Lagos data centre capacity and concentration risk.
+TechCabal toured Lagos data centres with Nigerian officials before the 1 January 2027 deadline for keeping financial data in the country. Its report weighs spare capacity against the risk of concentration.
 
 </div>
 
@@ -4506,7 +4506,7 @@ Summarised under [Open data](#open-data).
 
 **[NiMet and TAHMO develop framework to strengthen weather intelligence sharing across West Africa](https://techreviewafrica.com/news/9028/nimet-and-tahmo-develop-framework-to-strengthen-weather-intelligence-sharing-across-west-africa)** — Tech Review Africa, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-Discussions on a regional upper-air data and early-warning framework, ECOWAS advocacy proposed.
+Nigeria's Meteorological Agency and TAHMO discussed in December 2026 a West African framework for sharing weather observations, forecasts and early warnings. Data-sharing terms and a timeline have yet to be agreed.
 
 </div>
 

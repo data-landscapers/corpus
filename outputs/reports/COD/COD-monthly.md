@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: COD
 ledger_rows: 83
 not_held: 4
-record: 5ef280362f2c
+record: 712563eb46f0
 ---
 
 # News, Nov – Dec 2026
@@ -326,7 +326,7 @@ The African Development Bank Group approved US$90 million for a census and econo
 
 **[World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa](https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa)** — World Bank Group, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
-US$2.1bn regional programme for ten first states; Uganda first with US$410m incl. digital supply chains.
+The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health care programme starting in ten states. Uganda's first phase of US$410 million includes digitising medical supply chains.
 
 </div>
 
@@ -658,7 +658,7 @@ The Democratic Republic of the Congo's foreign trade minister signed a memorandu
 
 **[Angola–RDC : Luanda et Kinshasa harmonisent leurs procédures de fret pour doper leurs échanges](https://www.agenceecofin.com/actualites-infrastructures/2412-144674-angola-rdc-luanda-et-kinshasa-harmonisent-leurs-procedures-de-fret-pour-doper-leurs-echanges)** — Agence Ecofin, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
 
-Two 22 Dec 2026 MoUs: mutual recognition of freight documents and monthly exchange of traffic data.
+Freight agencies from Angola and DR Congo signed two memorandums in Luanda on 22 December 2026. They provide for recognising each other's freight documents, aligning procedures, exchanging traffic statistics monthly and tracing cargo better.
 
 </div>
 
@@ -1406,7 +1406,7 @@ DR Congo's higher education ministry signed a memorandum with Huawei on 15 Decem
 
 **[Maï-Ndombe : un plaidoyer demande le financement du programme de formation aux métiers du numérique](https://nzadinews.net/nzadi-20261224-inongo/)** — Nzadi News, 24 December 2026
 
-No youth training has started; the 2,500-person pilot awaits Cisco and Cybastion funding, not Treasury money.
+DR Congo's digital-skills programme with Cisco and Cybastion had not started training young people by 23 December 2026. The Congolese Press Agency reported that the 2,500-person pilot still awaited budget approval and partner funds.
 
 </div>
 
@@ -1532,7 +1532,7 @@ A workshop opened in Kinshasa on 1 December 2026 on two tools from Japan's NEC. 
 
 **[Maï-Ndombe : présentation d’un projet de plateforme numérique de surveillance forestière en RDC](https://acp.cd/province/mai-ndombe-presentation-dun-projet-de-plateforme-numerique-de-surveillance-forestiere-en-rdc/)** — Agence Congolaise de Presse (ACP), 26 December 2026
 
-Developer pitches web forest-surveillance platform for all 26 DRC provinces; 14th in national science forum.
+A developer in the Democratic Republic of Congo presented a web platform for forest monitoring that covers all 26 provinces. The project uses satellite radar alerts with field checks by GPS.
 
 </div>
 

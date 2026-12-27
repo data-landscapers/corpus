@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: AGO
 ledger_rows: 59
 not_held: 6
-record: 24b96936ed73
+record: 6fa90ec92316
 ---
 
 # News, Nov – Dec 2026
@@ -84,7 +84,7 @@ Space in Africa traces Angola's space programme since the loss of its first sate
 
 **[Assinatura electrónica já tem lei, mas ainda falta criar condições para funcionar](https://www.expansao.co.ao/angola/detalhe/assinatura-electronica-ja-tem-lei-mas-ainda-falta-criar-condicoes-para-funcionar-75895.html)** — Expansão, 9 November 2026
 
-Decree 14/26 sets signature regime; operators, prices and start date still unset; 150m Kz minimum capital.
+Angola's Presidential Legislative Decree 14/26 of 29 October 2026 sets rules for electronic signatures and digital certification. Expansão reports that operators, prices and a start date are still unset, and that certification requires minimum capital of 150 million kwanzas.
 
 </div>
 
@@ -202,7 +202,7 @@ Angola's president approved a USD 273.7 million financing agreement with the Afr
 
 **[World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa](https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa)** — World Bank Group, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
-US$2.1bn regional programme for ten first states; Uganda first with US$410m incl. digital supply chains.
+The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health care programme starting in ten states. Uganda's first phase of US$410 million includes digitising medical supply chains.
 
 </div>
 
@@ -406,7 +406,7 @@ An academic at Agostinho Neto University says Angola is not ready to respond to 
 
 **[Angola–RDC : Luanda et Kinshasa harmonisent leurs procédures de fret pour doper leurs échanges](https://www.agenceecofin.com/actualites-infrastructures/2412-144674-angola-rdc-luanda-et-kinshasa-harmonisent-leurs-procedures-de-fret-pour-doper-leurs-echanges)** — Agence Ecofin, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
 
-Two 22 Dec 2026 MoUs: mutual recognition of freight documents and monthly exchange of traffic data.
+Freight agencies from Angola and DR Congo signed two memorandums in Luanda on 22 December 2026. They provide for recognising each other's freight documents, aligning procedures, exchanging traffic statistics monthly and tracing cargo better.
 
 </div>
 

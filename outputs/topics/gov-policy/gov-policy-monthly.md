@@ -1,10 +1,10 @@
 ---
 title: Strategies, plans and policies — News, November – December 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 subject: gov.policy
 places: DZA; AGO; BEN; BWA; CMR; COM; COG; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 98b60753c11d
+record: 9c4fd0b9f29e
 ---
 
 # News, Nov – Dec 2026
@@ -360,6 +360,20 @@ Cameroon's telecoms regulator ART adopted a 2026-2030 strategic performance plan
 **[Transformation numérique I L’Anaden et le Pnud lancent l’évaluation de l’état de préparation des Comores](https://alwatwan.net/societe/transformation-num%C3%A9rique-i-l%E2%80%99anaden-et-le-pnud-lancent-l%E2%80%99%C3%A9valuation-de-l%E2%80%99%C3%A9tat-de-pr%C3%A9paration-des-comores.html)** — Al-Watwan, 23 November 2026
 
 Comoros' national digital development agency, Anaden, and UNDP launched a Digital Readiness Assessment in Moroni on 19 November 2026. The assessment covers five pillars: population, connectivity, government, regulatory framework and the economy. Its stated purpose is to identify gaps and priorities so that the government, development partners and the private sector can direct digital investment.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Director General of Posts, Telecommunications and ICT</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Appel à candidatures : recrutement du Directeur général des Postes, Télécommunications et TIC](https://mptent.technopole.km/actualite?slug=appel-a-candidatures-recrutement-du-directeur-general-des-postes-telecommunications-et-tic)** — Ministère des Postes, des Télécommunications, de l’Économie du Numérique (Comores), 24 December 2026
+
+The Comoros ministry responsible for posts, telecoms and the digital economy is recruiting a director-general of posts, telecoms and ICT. Applications close on 15 January 2027.
 
 </div>
 
@@ -848,6 +862,20 @@ Kenya's High Court refused to abolish manual voting in December 2026. It ordered
 **[Lesotho Calls for Affordable International Connectivity for Landlocked Countries to Ensure They Are Not Left Behind in the Digital Transformation Agenda](https://www.gov.ls/development/lesotho-calls-for-affordable-international-connectivity-for-landlocked-countries-to-ensure-they-are-not-left-behind-in-the-digital-transformation-agenda/)** — Government of Lesotho, 12 November 2026
 
 Lesotho's ICT minister, Nthati Moorosi, asked the ITU to prioritise affordable connectivity for landlocked states, the government reported on 12 November 2026. The minister spoke at the ITU conference in Doha. Lesotho has approved a digital transformation strategy, an AI policy and a data policy. With ITU support, it is building an emergency telecoms plan and a farmers' registry.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African Development Bank Country Strategy 2025-2030</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[US$209m investment programme for Lesotho](https://www.thereporter.co.ls/2026/12/26/us209m-investment-programme-for-lesotho/)** — The Reporter (Lesotho), 26 December 2026
+
+A December 2026 report in Lesotho described an African Development Bank strategy for 2025 to 2030, approved in September 2025. Its indicative US$209 million programme covers energy, ICT, water and institutions, with no separate ICT sum stated.
 
 </div>
 
@@ -1434,6 +1462,20 @@ Seychelles' 2027 budget estimates propose SCR 186.4 million for the Department o
 **[Seychelles launches five-year roadmap to drive ‘Smart Island Nation’ vision](https://www.nation.sc/articles/33668/seychelles-launches-five-year-roadmap-to-drive-smart-island-nation-vision)** — Seychelles Nation, 19 December 2026
 
 Seychelles launched its Digital and Artificial Intelligence Strategy 2026-2031 in the week to 19 December 2026. The five-year roadmap was prepared with the World Bank Group.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Commission of Inquiry into the border management service agreement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Inquiry examines Travizory contract oversight](https://www.nation.sc/articles/33277/inquiry-examines-travizory-contract-oversight)** — Seychelles Nation, 21 November 2026
+
+Seychelles' inquiry into the Travizory border management agreement heard two former officials on 20 November 2026. Alan Renaud, a former principal secretary, gave evidence on the contract signed on 18 March 2021. He said he did not know that the project's accounting officer had not seen it.
 
 </div>
 
