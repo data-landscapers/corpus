@@ -1,12 +1,12 @@
 ---
 title: Mali: status report
-compiled: 2026-12-25
+compiled: 2026-12-27
 place: MLI
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 7
-sources_cited: 264
+sources_cited: 266
 sections_written: 39
 not_established: 0
 acquire_lines: 46
@@ -48,7 +48,7 @@ In September 2026 an AI provider's misuse report [described Lakana 360, a platfo
 
 In 2023 [no mechanism let a Malian view the data held on them in the national identity database or see an access log](https://thedocs.worldbank.org/en/doc/61714f214ed04bcd6e9623ad0e215897-0400012021/related/Mali-Country-Diagnostic.pdf). In 2025 [redress over the NINA and the biometric card ran through the ordinary courts, with no identification-specific mechanism](https://www.iijd.org/mali/). [Mali's digital freedom score in the Ibrahim Index fell 12.8 points over 2016-2025 to 42.7 out of 100, 35th of 54 African states](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-ml_EN.pdf).
 
-[The justice ministry's July 2026 communiqué calls on parents, educators, building owners, landlords, managers of furnished flats, and bar and hotel keepers to watch for and denounce the conduct it targets](https://bamada.net/communique-officiel-tolerance-zero-contre-les-reseaux-de-depravation-de-pedopornographie-et-de-traite-de-mineurs). [It gives that duty to no telecommunications or content regulator](https://bamada.net/communique-officiel-tolerance-zero-contre-les-reseaux-de-depravation-de-pedopornographie-et-de-traite-de-mineurs). [On 28 August 2026 the health insurance fund CANAM closed a staff session on personal-data protection](https://malijet.com/la_sante_au_mali/311528-protection-des-donnees-la-canam-cloture-une-formation-dedi.html).
+On 16 December 2026 [the contractor Securiport announced an extension of its Mali contract, undertaking to protect travellers' data at Bamako airport](https://bamada.net/securiport-mali-protection-donnees-passagers-bamako). [The announcement does not say how long the data are kept](https://bamada.net/securiport-mali-protection-donnees-passagers-bamako). [On 28 August 2026 the health insurance fund CANAM closed a staff session on personal-data protection](https://malijet.com/la_sante_au_mali/311528-protection-des-donnees-la-canam-cloture-une-formation-dedi.html).
 
 ### Regional collaboration
 <!-- gov.regional -->
@@ -70,7 +70,7 @@ In January 2026 [the board of the standards agency AMANORM was submitted a draft
 
 In 2025 [Mali had no dedicated data exchange or interoperability strategy and no published implementation roadmap](https://dig.watch/resource/national-strategy-for-the-development-of-the-digital-economy-in-mali-draft). In 2023 [none of its core registers — commercial, civil registration, land, tax, address and electoral — connected to a national data exchange platform](https://www.digitaldevelopment.org/countries/mali/).
 
-[Règlement n° 15/2002/CM/UEMOA recognises electronic signatures for payment-system purposes](https://downloads.bceao.int/sites/default/files/2017-11/8-%20Reglement_n_15_2002_CM_UEMOA_relatif_aux_systemes_de_paiement_dans_les_Etats_membres_de_l_UEMOA.pdf), and provides for netting and settlement finality. [On 26–27 March 2024 an ECOWAS and EU expert meeting formulated guidelines for a certified electronic signature and left a roadmap being defined](https://www.ecowas.int/towards-a-certified-electronic-signature-in-west-africa/). On 17 December 2026 [Mali's electronic certification and signature committee reported work since 2021 to prepare a national public key infrastructure](https://www.lessor.ml/posts/certification-et-signature-electroniques-le-comite-tient-sa-premiere-session-ordinaire-6b2514cf2dc8e). [The certification service's missions are to pass to the new information-systems security agency](https://www.lessor.ml/posts/certification-et-signature-electroniques-le-comite-tient-sa-premiere-session-ordinaire-6b2514cf2dc8e).
+[Règlement n° 15/2002/CM/UEMOA recognises electronic signatures for payment-system purposes](https://downloads.bceao.int/sites/default/files/2017-11/8-%20Reglement_n_15_2002_CM_UEMOA_relatif_aux_systemes_de_paiement_dans_les_Etats_membres_de_l_UEMOA.pdf), and provides for netting and settlement finality. [On 26–27 March 2024 an ECOWAS and EU expert meeting formulated guidelines for a certified electronic signature and left a roadmap being defined](https://www.ecowas.int/towards-a-certified-electronic-signature-in-west-africa/). In December 2025 [the president of Mali's electronic certification and signature committee called for 2026 to bring a national public key infrastructure and the first secure electronic signatures](https://www.maliweb.net/technologie/6eme-session-ordinaire-du-comite-de-certification-et-de-signature-electronique-3112414.html). On 17 December 2026 [the committee reported work since 2021 to prepare that infrastructure](https://www.lessor.ml/posts/certification-et-signature-electroniques-le-comite-tient-sa-premiere-session-ordinaire-6b2514cf2dc8e). No acquisition has been found. [The certification service's missions are to pass to the new information-systems security agency](https://www.lessor.ml/posts/certification-et-signature-electroniques-le-comite-tient-sa-premiere-session-ordinaire-6b2514cf2dc8e).
 
 ### Public debate and participation in policymaking
 <!-- gov.discourse -->

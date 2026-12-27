@@ -1,11 +1,11 @@
 ---
 title: Mali — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: MLI
-ledger_rows: 53
+ledger_rows: 55
 not_held: 1
-record: 9df79607bba3
+record: f7fc664f0418
 ---
 
 # News, Nov – Dec 2026
@@ -422,6 +422,20 @@ Mali's Directorate of Pharmacy and Medicines held a workshop in Koulikoro on 17 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National public key infrastructure and e-signature services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Certification et signature électroniques : Le comité tient sa première session ordinaire](https://www.lessor.ml/posts/certification-et-signature-electroniques-le-comite-tient-sa-premiere-session-ordinaire-6b2514cf2dc8e)** — L’Essor, 18 December 2026
+
+Mali's electronic certification and signature committee validated e-Vérif, a tool built by the state ICT agency AGETIC, on 17 December 2026. The certification service's duties are due to pass to the new information systems security agency, ANSSI.
+
+</div>
+
+</div>
+
 ### Digital Identity and CRVS
 
 <div class="monthly-story" markdown="1">
@@ -433,6 +447,20 @@ Mali's Directorate of Pharmacy and Medicines held a workshop in Koulikoro on 17 
 **[Protection des Données à Caractère Personnel : Le MATD et l’APDP envisagent de renforcer leur collaboration](https://gouvernement.ml/protection-des-donnees-a-caractere-personnel-le-matd-et-lapdp-envisagent-de-renforcer-leur-collaboration/)** — Gouvernement du Mali, 17 December 2026
 
 Mali's data protection authority proposed a formal working arrangement with the Ministry of Territorial Administration, which oversees civil registration data (reported 17 December 2026). The minister also said a special enrolment drive for pupils is being prepared.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Securiport contract at Bamako airport</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Securiport au Mali : protection des données à Bamako](https://bamada.net/securiport-mali-protection-donnees-passagers-bamako)** — Bamada.net, 24 December 2026
+
+Extension announced 16 December; retention period unstated; Mali's 2013 data law grants correction rights.
 
 </div>
 
@@ -734,11 +762,11 @@ Mali's e-Vérif platform, validated on 17 December 2026, is meant to check wheth
 
 </div>
 
-<div class="bulletin-item" markdown="1">
+<div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[Certification et signature électroniques : Le comité tient sa première session ordinaire](https://www.lessor.ml/posts/certification-et-signature-electroniques-le-comite-tient-sa-premiere-session-ordinaire-6b2514cf2dc8e)** — L’Essor, 18 December 2026
 
-Mali's electronic certification and signature committee validated e-Vérif, a tool built by the state ICT agency AGETIC, on 17 December 2026. The certification service's duties are due to pass to the new information systems security agency, ANSSI.
+Summarised under [Data Exchange](#data-exchange).
 
 </div>
 

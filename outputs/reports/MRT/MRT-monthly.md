@@ -1,11 +1,11 @@
 ---
 title: Mauritania — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: MRT
-ledger_rows: 49
+ledger_rows: 51
 not_held: 2
-record: e78d99841309
+record: 8f706f1d8f4b
 ---
 
 # News, Nov – Dec 2026
@@ -36,6 +36,8 @@ record: e78d99841309
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
 <a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -111,6 +113,22 @@ Mauritania ordered 311 online gambling platforms closed and more than 4,500 subd
 **[Le gouvernement justifie le blocage des plateformes de paris en ligne et renforce la surveillance numérique](https://lequotidien.mr/le-gouvernement-justifie-le-blocage-des-plateformes-de-paris-en-ligne-et-renforce-la-surveillance-numerique/)** — Le Quotidien, 24 December 2026
 
 Mauritania's government said in December 2026 that the President ordered its block on online betting sites. The Interior and Digital Transformation ministries are working together to find and block alternative links.
+
+</div>
+
+</div>
+
+### Data protection
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Framework agreement between the advertising regulator and the data protection authority</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مجلس سلطة تنظيم الإشهار يناقش آفاق 2027 ويصادق على مشروع اتفاقية مع سلطة حماية البيانات](https://tawari.info/article/21669)** — Tawari.info (Al Wiam), 25 December 2026
+
+Draft pact with data authority covers ad targeting, direct marketing and coordinated inspections.
 
 </div>
 
@@ -377,6 +395,20 @@ Summarised under [Connectivity](#connectivity).
 **[Mauritania: African Development Bank Group approves financing to connect 154,500 rural residents to electricity](https://www.afdb.org/en/news-and-events/press-releases/mauritania-african-development-bank-group-approves-98987)** — African Development Bank, 27 November 2026
 
 The African Development Bank Group approved the first phase of a rural electrification programme in Mauritania on 25 November 2026. It aims to connect about 154,500 people in 55 localities, with SOMELEC carrying out the work.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nouakchott-Néma high-voltage transmission line</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[حصيلة 2026: 18 قرضا خارجيا بنحو 212 مليار أوقية قديمة في بيانات مجلس الوزراء](https://tawari.info/article/21914)** — Tawari.info (Madar), 26 December 2026
+
+News-agency tally: 18 external loans, about 212bn old ouguiya in 2026; 11bn for digital transformation.
 
 </div>
 

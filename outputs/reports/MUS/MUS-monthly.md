@@ -1,11 +1,11 @@
 ---
 title: Mauritius — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: MUS
-ledger_rows: 62
+ledger_rows: 63
 not_held: 6
-record: 6a73989a18e9
+record: 8ce0ba837d39
 ---
 
 # News, Nov – Dec 2026
@@ -617,6 +617,20 @@ Mauritius is setting up an advisory task force on cyber threats to critical infr
 **[Strengthening Preparedness and Response Against Cyber Threats](https://gis.govmu.org/gis/?page_id=4022&id=3442)** — Government Information Service (Mauritius), 23 December 2026
 
 Mauritius's National Cybersecurity Committee and CERT-MU have urged organisations and the public to stay alert to cyber threats. They also asked sector regulators to issue or reinforce cybersecurity guidelines.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Financial Services Commission circular on cybersecurity threats</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cybersécurité : la FSC appelle les institutions financières à renforcer leurs dispositifs de protection](https://defimedia.info/cybersecurite-la-fsc-appelle-les-institutions-financieres-renforcer-leurs-dispositifs-de-protection)** — Defimedia.info, 26 December 2026
+
+Circular of 24 December: licensees must tighten defences; no client data in unapproved AI tools.
 
 </div>
 
