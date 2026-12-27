@@ -1,11 +1,11 @@
 ---
 title: North Africa — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: XNA
-ledger_rows: 16
+ledger_rows: 17
 not_held: 0
-record: 601e92806c71
+record: a89823afb9db
 ---
 
 # News, Nov – Dec 2026
@@ -161,6 +161,20 @@ Summarised under [Regional collaboration](#regional-collaboration).
 **[Saudi Arabia Hosts 12th Meeting of Arab Digital Government Leaders to Boost Integration](https://spa.gov.sa/en/N2763008)** — Saudi Press Agency, 23 December 2026
 
 Saudi Arabia hosted the 12th meeting of Arab digital government directors online on 22 December 2026, with the UN commission for Western Asia. Delegates discussed joint projects, artificial intelligence, training and possible shared digital services.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Algeria-Tunisia-Libya summit on smart security and risk management (Hammamet)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[بداية من الاثنين المقبل.. مدينة الحمامات تحتضن قمّة إقليمية جزائرية تونسية ليبية حول الأمن الذكي وإدارة المخاطر والأزمات](https://www.alchourouk.com/article/%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D8%AB%D9%86%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%85%D8%A7%D8%AA-%D8%AA%D8%AD%D8%AA%D8%B6%D9%86-%D9%82%D9%85%D9%91%D8%A9-%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A%D8%A9-%D8%AA%D9%88%D9%86%D8%B3%D9%8A%D8%A9-%D9%84%D9%8A%D8%A8%D9%8A%D8%A9-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%B0%D9%83%D9%8A-%D9%88%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D8%AE%D8%A7%D8%B7%D8%B1-%D9%88%D8%A7%D9%84%D8%A3%D8%B2%D9%85%D8%A7%D8%AA)** — Al Chourouk, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
+
+Algeria-Tunisia-Libya summit on smart security, AI and crisis management, Hammamet, 28-30 December 2026.
 
 </div>
 

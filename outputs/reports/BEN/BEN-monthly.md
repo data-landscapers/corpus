@@ -3,9 +3,9 @@ title: Benin — News, Nov – Dec 2026
 compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 place: BEN
-ledger_rows: 91
+ledger_rows: 92
 not_held: 4
-record: ea651e8bbb8d
+record: 8f8b331f94d2
 ---
 
 # News, Nov – Dec 2026
@@ -525,6 +525,20 @@ NuRAN Wireless reported in a Form 6-K of 12 November 2026 that rural 2G-to-4G up
 **[Télécom Bénin : vers une fusion entre Moov Africa et l’opérateur télécoms national](https://www.agenceecofin.com/actualites-numerique/2312-144662-telecom-benin-vers-une-fusion-entre-moov-africa-et-l-operateur-telecoms-national)** — Agence Ecofin, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
 
 Maroc Telecom announced an agreement with Benin for Moov Africa Benin to buy and absorb SBIN, the state operator behind the Celtiis brand. The Moroccan group would hold 61% of the combined company.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Roaming agreement with Côte d'Ivoire</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire and Benin sign free roaming agreement to improve cross-border mobile communications](https://techreviewafrica.com/news/9053/cote-divoire-and-benin-sign-free-roaming-agreement-to-improve-cross-border-mobile-communications)** — Tech Review Africa, 27 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+
+ARTCI and ARCEP Benin sign ECOWAS roaming MoU; cheaper cross-border tariffs due 1 March 2027.
 
 </div>
 

@@ -3,9 +3,9 @@ title: Morocco — News, Nov – Dec 2026
 compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 place: MAR
-ledger_rows: 145
+ledger_rows: 153
 not_held: 11
-record: 568ad20d8715
+record: c88b77ab867d
 ---
 
 # News, Nov – Dec 2026
@@ -1382,6 +1382,20 @@ Summarised under [Data protection](#data-protection).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fès school staff attendance platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[حرب على “السلايتية” في المدارس](https://assabah.ma/?p=972985)** — Assabah, 25 December 2026
+
+Fès attendance platform to add named lists of strike and sit-in participants in second phase.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -1836,6 +1850,20 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Redal online customer portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Morocco’s Treasury and Redal face suspected cyberattacks](https://hnews.ma/en/120337/)** — HNEWS, 26 December 2026
+
+Redal customer portal refuses connections; neither utility nor Treasury has explained; no breach established.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -1951,6 +1979,34 @@ The Casablanca-Settat Regional Council approved a regional company for digital d
 **[فاس-مكناس .. إحداث شركة للتنمية الجهوية مخصصة للتنمية الرقمية والذكاء الترابي](https://2m.ma/ar/news/%D9%81%D8%A7%D8%B3-%D9%85%D9%83%D9%86%D8%A7%D8%B3-%D8%A5%D8%AD%D8%AF%D8%A7%D8%AB-%D8%B4%D8%B1%D9%83%D8%A9-%D9%84%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D9%87%D9%88%D9%8A%D8%A9-%D9%85%D8%AE%D8%B5%D8%B5%D8%A9-%D9%84%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-20261224)** — 2M.ma, 24 December 2026
 
 The Fès-Meknès regional council approved a regional company for digital development on 24 December 2026. The region will hold a majority of its MAD 10 million starting capital. Communes under 10,000 people are to get basic services free.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Interior Ministry model statute for regional digital companies</p>
+
+<div class="bulletin-item" markdown="1">
+
+**["الداخلية" تتجه إلى إحداث شركات للرقمنة والذكاء الترابي في جهات المملكة](https://www.hespress.com/%d8%a7%d9%84%d8%af%d8%a7%d8%ae%d9%84%d9%8a%d8%a9-%d8%aa%d8%aa%d8%ac%d9%87-%d8%a5%d9%84%d9%89-%d8%a5%d8%ad%d8%af%d8%a7%d8%ab-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d9%84%d9%84%d8%b1%d9%82%d9%85%d9%86%d8%a9-1861356.html)** — Hespress, 26 December 2026
+
+Interior ministry model statute gives regional digital companies e-services, AI, data platforms and data centres.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Marrakech-Safi regional company for digital development and territorial intelligence</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**["الداخلية" تتجه إلى إحداث شركات للرقمنة والذكاء الترابي في جهات المملكة](https://www.hespress.com/%d8%a7%d9%84%d8%af%d8%a7%d8%ae%d9%84%d9%8a%d8%a9-%d8%aa%d8%aa%d8%ac%d9%87-%d8%a5%d9%84%d9%89-%d8%a5%d8%ad%d8%af%d8%a7%d8%ab-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d9%84%d9%84%d8%b1%d9%82%d9%85%d9%86%d8%a9-1861356.html)** — Hespress, 26 December 2026
+
+Summarised under [Digitalisation of sub-national government](#digitalisation-of-sub-national-government).
 
 </div>
 
@@ -2170,6 +2226,20 @@ Summarised under [AI](#ai).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Customs artificial-intelligence risk-analysis project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[تلاعبات في قيم واردات بـ 200 مليار](https://assabah.ma/973464.html)** — Assabah, 26 December 2026
+
+Over 4,000 import declarations flagged for undervaluation; MAD 2bn in extra duties, press sources say.
+
+</div>
+
+</div>
+
 ### ICT Industry
 
 <div class="monthly-story" markdown="1">
@@ -2225,6 +2295,34 @@ Maroc Telecom has signed to acquire Dataprotect, a Moroccan cybersecurity firm, 
 **[اتصالات المغرب تستحوذ على "داتابروتيكت" المتخصصة في الأمن السيبراني](https://www.hespress.com/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d8%aa%d8%b3%d8%aa%d8%ad%d9%88%d8%b0-%d8%b9%d9%84%d9%89-%d8%af%d8%a7%d8%aa%d8%a7%d8%a8%d8%b1%d9%88%d8%aa%d9%8a%d9%83-1860263.html)** — Hespress, 23 December 2026
 
 Maroc Telecom signed to buy all of Dataprotect, a Moroccan cybersecurity firm, taking 75% at completion and the rest over five years. No price was disclosed. The deal still needs approval, including from the Competition Council.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Import duty on finished smartphones (Finance Law 60.26)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ضعف التجميع المحلي يختبر جدوى رفع رسوم استيراد الهواتف الذكية بالمغرب](https://www.hespress.com/%d8%b6%d8%b9%d9%81-%d8%a7%d9%84%d8%aa%d8%ac%d9%85%d9%8a%d8%b9-%d8%a7%d9%84%d9%85%d8%ad%d9%84%d9%8a-%d9%8a%d8%ae%d8%aa%d8%a8%d8%b1-%d8%ac%d8%af%d9%88%d9%89-%d8%b1%d9%81%d8%b9-%d8%b1%d8%b3%d9%88%d9%85-1861082.html)** — Hespress, 26 December 2026
+
+Duty on finished handsets goes to 10% in January; assembly-kit imports only MAD 287,222 in H1 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Renewed offshoring offer and specialised territorial hubs</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Morocco engages offshoring industry on competitiveness, AI and job creation](https://techreviewafrica.com/news/9050/morocco-engages-offshoring-industry-on-competitiveness-ai-and-job-creation)** — Tech Review Africa, 27 December 2026
+
+Ministry and outsourcing federation discuss offshoring offer in force since July 2025 and AI's effect on skills.
 
 </div>
 
@@ -2489,6 +2587,20 @@ Summarised under [AI](#ai).
 **[Réfugiés au Maroc : Analyse des derniers chiffres du HCR Maroc](https://enass.ma/refugies-au-maroc-analyse-des-derniers-chiffres-du-hcr-maroc/)** — ENASS, 25 November 2026
 
 UNHCR had 21,580 people registered in Morocco at 30 September 2026, down from 22,370 in December 2025, ENASS reported. The agency said the total had risen again to 21,934 by 23 November.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Smartphone ownership (regulator's survey)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[ضعف التجميع المحلي يختبر جدوى رفع رسوم استيراد الهواتف الذكية بالمغرب](https://www.hespress.com/%d8%b6%d8%b9%d9%81-%d8%a7%d9%84%d8%aa%d8%ac%d9%85%d9%8a%d8%b9-%d8%a7%d9%84%d9%85%d8%ad%d9%84%d9%8a-%d9%8a%d8%ae%d8%aa%d8%a8%d8%b1-%d8%ac%d8%af%d9%88%d9%89-%d8%b1%d9%81%d8%b9-%d8%b1%d8%b3%d9%88%d9%85-1861082.html)** — Hespress, 26 December 2026
+
+Summarised under [ICT Industry](#ict-industry).
 
 </div>
 

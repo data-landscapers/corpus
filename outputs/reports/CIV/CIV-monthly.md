@@ -3,9 +3,9 @@ title: Cote d'Ivoire — News, Nov – Dec 2026
 compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 place: CIV
-ledger_rows: 114
+ledger_rows: 117
 not_held: 9
-record: 23c029b3e64d
+record: 2457b76174c0
 ---
 
 # News, Nov – Dec 2026
@@ -152,6 +152,20 @@ A Public Citizen review examines the data sharing agreements 17 countries signed
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public concern about personal data and online fraud (Afrobarometer)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Afrobaromètre Round 11 : Ce que pensent les Ivoiriens de l'information, du numérique et du modèle de développement](https://www.fratmat.info/article/2647474/economie/afrobarometre-round-11-ce-que-pensent-les-ivoiriens-de-linformation-du-numerique-et-du-modele-de-developpement)** — Fraternite Matin, 25 December 2026
+
+Afrobarometer: 46% of Ivorians worry about data protection and online fraud; 74% use phones to get online.
+
+</div>
+
+</div>
+
 ### Regional collaboration
 
 <div class="monthly-story" markdown="1">
@@ -269,6 +283,20 @@ SIIN launched in Abidjan on 22 December 2026 as a technical service provider for
 **[La BRVM et la Bourse du Rwanda s’allient pour développer la finance durable](https://www.aip.ci/cote-divoire-aip-la-brvm-et-la-bourse-du-rwanda-sallient-pour-developper-la-finance-durable/)** — Agence Ivoirienne de Presse, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
 West Africa's regional exchange, BRVM, and the Rwanda Stock Exchange signed a memorandum in Abidjan on 22 December 2026. It covers sustainable finance, trading platforms, market surveillance and data management. The two will also study interoperability.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bilateral roaming agreement with Benin</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire and Benin sign free roaming agreement to improve cross-border mobile communications](https://techreviewafrica.com/news/9053/cote-divoire-and-benin-sign-free-roaming-agreement-to-improve-cross-border-mobile-communications)** — Tech Review Africa, 27 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
+
+ARTCI and ARCEP Benin sign ECOWAS roaming MoU; cheaper cross-border tariffs due 1 March 2027.
 
 </div>
 
@@ -1865,6 +1893,20 @@ Côte d'Ivoire and the GSMA signed a memorandum of understanding on smartphone a
 **[Abengourou : L'ONECI licencie des agents pour avoir humilié une vieille dame à la recherche de sa CNI](https://www.linfodrome.com/societe/128647-abengourou-l-oneci-licencie-des-agents-pour-avoir-humilie-une-vieille-dame-a-la-recherche-de-sa-cni)** — Linfodrome, 11 December 2026
 
 Côte d'Ivoire's identification office ONECI dismissed agents in Abengourou who twice turned away an elderly woman collecting her ID card. The director-general disclosed this on 9 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Phone ownership and phone internet use (Afrobarometer)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Afrobaromètre Round 11 : Ce que pensent les Ivoiriens de l'information, du numérique et du modèle de développement](https://www.fratmat.info/article/2647474/economie/afrobarometre-round-11-ce-que-pensent-les-ivoiriens-de-linformation-du-numerique-et-du-modele-de-developpement)** — Fraternite Matin, 25 December 2026
+
+Summarised under [Data protection](#data-protection).
 
 </div>
 

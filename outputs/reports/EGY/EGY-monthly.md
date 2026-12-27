@@ -3,9 +3,9 @@ title: Egypt — News, Nov – Dec 2026
 compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 place: EGY
-ledger_rows: 172
+ledger_rows: 182
 not_held: 27
-record: 208795274ebc
+record: a5e5437daf84
 ---
 
 # News, Nov – Dec 2026
@@ -1094,6 +1094,34 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regulator's quarterly count of areas with poor mobile call quality</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[تعرف على شبكات المحمول الأكثر تأثرًا بانقطاع المكالمات](https://www.youm7.com/story/2026/12/27/تعرف-على-شبكات-المحمول-الأكثر-تأثرًا-بانقطاع-المكالمات/7670379)** — Youm7, 27 December 2026
+
+Call-quality trouble areas in Q3 2026: WE 10, Etisalat 9, Orange 4, Vodafone 2; districts not named.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regulator's quarterly mobile data speed measurements</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وي وفودافون واتصالات وأورنج.. مقارنة سرعة الإنترنت بين شركات المحمول الأربع](https://www.youm7.com/story/2026/12/27/وي-وفودافون-واتصالات-وأورنج-مقارنة-سرعة-الإنترنت-بين-شركات-المحمول/7670339)** — Youm7, 27 December 2026
+
+NTRA Q3 2026 download averages: WE 82 Mbps, Vodafone 70, Etisalat 67, Orange 52; data trouble areas by operator.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -1762,6 +1790,48 @@ Summarised under [Public debate and participation in policymaking](#public-debat
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Egyptian Health Council Trainee Information System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[«الصحى المصرى» يطلق تطبيقا إلكترونيا لمتابعة تدريب أطباء البورد وإجراء الاختبارات](https://www.youm7.com/story/2026/12/26/«الصحى-المصرى»-يطلق-تطبيقا-إلكترونيا-لمتابعة-تدريب-أطباء-البورد-وإجراء/7669284)** — Youm7, 26 December 2026
+
+Egyptian Board doctors get an app-based logbook, assessment and e-learning system.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Supply ministry strategic commodity stock monitoring system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[حصاد التموين 2026.. منظومة رقمية لمتابعة مخزون السلع الاستراتيجية](https://www.youm7.com/story/2026/12/26/حصاد-التموين-2026-منظومة-رقمية-لمتابعة-مخزون-السلع-الاستراتيجية/7668988)** — Youm7, 26 December 2026
+
+Unified system maps strategic commodity stocks across supply-ministry companies and warehouses.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Unified Procurement Authority medical needs forecasting system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[هشام ستيت: منظومة إلكترونية للتنبؤ بالاحتياجات الطبية لضمان استدامة سلاسل الإمداد](https://www.youm7.com/story/2026/12/26/هشام-ستيت-منظومة-إلكترونية-للتنبؤ-بالاحتياجات-الطبية-لضمان-استدامة-سلاسل/7669132)** — Youm7, 26 December 2026
+
+Health bodies to log future medical needs in a forecasting system the buyer is preparing.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -2106,6 +2176,20 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic traffic clearance certificates through Bareedi</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ودعاً للمحررات الورقية.. منظومة جديدة للتحول الرقمي في نيابات المرور](https://www.youm7.com/story/2026/12/27/ودعاً-للمحررات-الورقية-منظومة-جديدة-للتحول-الرقمي-في-نيابات-المرور/7670569)** — Youm7, 27 December 2026
+
+Bareedi delivers traffic clearance certificates from 1 January 2027; police units verify fine payment online.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -2423,6 +2507,20 @@ Egypt published its National Quantum Technology Strategy for 2027 to 2030, with 
 **[Egypt considers AI system for responding to online risks to children](https://techacrossafrica.com/2026/12/07/egypt-considers-ai-system-for-responding-to-online-risks-to-children/)** — Tech Across Africa, 7 December 2026
 
 An Egyptian parliamentary committee has approved a proposal to study an AI platform that identifies online risks to children, Tech Across Africa reported on 7 December 2026. MP Zeinab Bashier's proposal includes human review and excludes private and encrypted communications. A feasibility study and pilot would come before any general rollout.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Foreign ministry working group on artificial intelligence</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الخارجية يعقد الاجتماع الأول لمجموعة العمل المعنية بملف الذكاء الاصطناعي](https://www.youm7.com/story/2026/12/27/وزير-الخارجية-يعقد-الاجتماع-الأول-لمجموعة-العمل-المعنية-بملف-الذكاء/7670927)** — Youm7, 27 December 2026
+
+First meeting on 27 December 2026; Abdelatty wants trained diplomats and a voice in global AI rule-making.
 
 </div>
 
@@ -2868,6 +2966,20 @@ Egypt's National Telecommunication Institute added a safe and responsible AI lev
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Artificial Intelligence Programme for Judicial Leaders</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[محكمة النقض ووزارة الاتصالات والأكاديمية الوطنية للتدريب تطلق «برنامج الذكاء الاصطناعي للقيادات القضائية»](https://www.youm7.com/story/2026/12/27/محكمة-النقض-ووزارة-الاتصالات-والأكاديمية-الوطنية-للتدريب-تطلق-«برنامج-الذكاء/7670712)** — Youm7, 27 December 2026
+
+Cassation judges start an AI programme covering governance, bias, privacy and human oversight.
+
+</div>
+
+</div>
+
 ## Inclusion
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
@@ -2960,6 +3072,20 @@ Summarised under [Data Exchange](#data-exchange).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online rail booking for passengers with disabilities</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[السكة الحديد تتيح حجز تذاكر السفر لذوي الهمم ومرافقيهم إلكترونيًا](https://www.youm7.com/story/2026/12/26/السكة-الحديد-تتيح-حجز-تذاكر-السفر-لذوي-الهمم-ومرافقيهم-إلكترونيًا/7664599)** — Youm7, 26 December 2026
+
+Disabled rail passengers can book online, with tickets checked against ID and services card.
+
+</div>
+
+</div>
+
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
@@ -2991,6 +3117,20 @@ An Egyptian Space Agency official said the agency runs four satellites and uses 
 **[Egypt accelerates digital environmental services, plans nationwide pollution map](https://dailynewsegypt.com/2026/12/20/egypt-accelerates-digital-environmental-services-plans-nationwide-pollution-map/)** — Daily News Egypt, 20 December 2026
 
 Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Irrigation ministry satellite and AI monitoring of Nile and canal encroachments</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الرى: تطبيقات رقمية حديثة لرصد التعديات على نهر النيل والترع](https://www.youm7.com/story/2026/12/27/وزير-الرى-تطبيقات-رقمية-حديثة-لرصد-التعديات-على-نهر-النيل/7669929)** — Youm7, 27 December 2026
+
+Machine learning on satellite imagery flags encroachments on the Nile and canals; engineers to be trained.
 
 </div>
 

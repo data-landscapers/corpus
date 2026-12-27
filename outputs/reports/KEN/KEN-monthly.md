@@ -3,9 +3,9 @@ title: Kenya — News, Nov – Dec 2026
 compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 place: KEN
-ledger_rows: 233
+ledger_rows: 237
 not_held: 5
-record: fa9f971c00a3
+record: c96df3069611
 ---
 
 # News, Nov – Dec 2026
@@ -942,6 +942,22 @@ Kenya's United Opposition will call protests and a general strike if a review bo
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[IEBC, Opposition standoff over election tech provider persists](https://www.tnx.africa/politics/article/2001564919/iebc-opposition-standoff-over-election-tech-provider-persists)** — The Standard, 27 December 2026
+
+IEBC says it will abide by the review board, welcomes source code escrow and open technology, declines a joint committee.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Miru tender: Opposition split over January protests](https://nation.africa/kenya/news/politics/miru-tender-opposition-split-over-january-protests--11261716)** — Daily Nation, 27 December 2026
+
+Opposition divides over January protests; IEBC cannot sign with Miru until the review board rules.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1854,6 +1870,20 @@ Standard Chartered Kenya paused access to its SC Shilingi money market fund plat
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Theft from a money transfer company through its M-PESA short codes</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Two Chinese nationals arrested over suspected Sh91.8 million M-Pesa fraud](https://www.the-star.co.ke/news/2026-12-25-two-chinese-nationals-arrested-over-suspected-sh918m-m-pesa-fraud)** — The Star, 25 December 2026
+
+M-Pesa short codes of a money transfer firm accessed 26-28 November 2026; funds sent to more than 200 numbers.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -2412,6 +2442,20 @@ I&M Bank is moving its trade finance operations onto a digital platform with Tra
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Equity Bank Kenya digital banking channels</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Equity Bank digital outage: How to withdraw money as online services face disruption](https://k24.digital/lifehacks/equity-bank-digital-outage-how-to-withdraw-money-as-online-services-face-disruption)** — K24 Digital, 26 December 2026
+
+Boxing Day failure of online channels sent customers to ATMs and agents; no cause or restoration time given.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -2503,6 +2547,34 @@ Kenya's electoral commission defended its register of 25,442,749 voters on 17 De
 **[State targets fake certificates, strips 32 teacher training colleges of autonomy](https://nation.africa/kenya/news/state-targets-fake-certificates-strips-32-teacher-training-colleges-of-autonomy-11248676)** — Daily Nation, 14 December 2026
 
 Kenya has enacted a law creating a National Qualifications Database to help verify academic and professional credentials. Awarding institutions must notify the national qualifications authority of what they award. A second law removes the autonomy of 32 teacher training colleges.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Land Commission process automation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The land bill hanging over Ruto’s mega projects](https://nation.africa/kenya/news/the-land-bill-hanging-over-ruto-s-mega-projects-11261358)** — Daily Nation, 26 December 2026
+
+Commission chair says it is automating processes, integrating with Ardhisasa and building a public land inventory.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Public Land Inventory</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[The land bill hanging over Ruto’s mega projects](https://nation.africa/kenya/news/the-land-bill-hanging-over-ruto-s-mega-projects-11261358)** — Daily Nation, 26 December 2026
+
+Summarised under [Registries](#registries).
 
 </div>
 

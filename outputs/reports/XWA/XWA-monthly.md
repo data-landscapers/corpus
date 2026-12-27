@@ -3,9 +3,9 @@ title: West Africa — News, Nov – Dec 2026
 compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 place: XWA
-ledger_rows: 63
+ledger_rows: 64
 not_held: 1
-record: 689811915a0d
+record: a4c503be1668
 ---
 
 # News, Nov – Dec 2026
@@ -482,13 +482,21 @@ The West African Economic and Monetary Union Commission will begin drafting a re
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Claimed ransomware breach of the West African Development Bank (BOAD)</p>
+<p class="monthly-story__name">Ransomware breach of the West African Development Bank (BOAD)</p>
 
 <div class="bulletin-item" markdown="1">
 
 **[Le groupe de cybercriminels LockBit revendique une attaque contre la BOAD](https://techs.tg/2026/12/25/le-groupe-de-cybercriminels-lockbit-revendique-une-attaque-contre-la-boad/)** — Techs.tg, 25 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a>
 
 The ransomware group LockBit listed the West African Development Bank on its leak site on 24 December 2026, claiming 257 GB of data. Techs.tg reports that the intrusion has not been independently confirmed.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Communiqué officiel de la BOAD relatif à un incident de cybersécurité](https://www.boad.org/fr/notre-actualite/salle-de-presse/boad-communique-incident-cybersecurite-decembre-2026/)** — Banque Ouest Africaine de Développement (BOAD), 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a>
+
+BOAD's own communiqué: ransomware plus data disclosure seen on external sources; scope and origin under investigation.
 
 </div>
 
@@ -1113,6 +1121,20 @@ ECOWAS opened six regional workshops in Cotonou on 15 December 2026 to validate 
 **[Elevage de ruminants en Afrique de l’Ouest et au Sahel: Vers une collecte harmonisée des données sur les performances du cheptel](https://lanation.bj/economie/elevage-de-ruminants-en-afrique-de-louest-et-au-sahel-vers-une-collecte-harmonisee-des-donnees-sur-les-performances-du-cheptel)** — La Nation, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
 
 Livestock services from West Africa and the Sahel met at Grand-Popo in Benin on 15 December 2026. They met to validate a common FAO protocol for collecting herd performance data. The protocol was piloted in Borgou and Mono across nearly 6,000 households.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UEMOA regional statistical data platform (ODP 2.0)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Avis à manifestations d’intérêt N°002-QC/2026 : accompagnement de la Commission de l’UEMOA pour la plateforme régionale ODP 2.0 et les standards SDMX](https://www.uemoa.int/sites/default/files/opportunite_affaire/ami-recrutement-cabinet-mise-en-oeuvre-sdmx.pdf)** — Commission de l’UEMOA, 18 December 2026
+
+UEMOA seeks a firm for eight months to make its regional ODP 2.0 platform and SDMX exchange operational.
 
 </div>
 

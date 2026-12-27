@@ -3,9 +3,9 @@ title: Sierra Leone — News, Nov – Dec 2026
 compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 place: SLE
-ledger_rows: 56
+ledger_rows: 57
 not_held: 3
-record: 85badd081969
+record: 1c81ce4c00af
 ---
 
 # News, Nov – Dec 2026
@@ -873,6 +873,20 @@ Statistics Sierra Leone published snapshots of its 2025-26 household survey, run
 **[Google and Elba Hope Foundation Launch $1 Million AI Initiative for African Creators](https://www.techinafrica.com/google-and-elba-hope-foundation-launch-1-million-ai-initiative-for-african-creators/)** — Tech In Africa, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
 Google and the Elba Hope Foundation launched a USD 1 million initiative, Tech In Africa reported on 27 November 2026. About 1,000 creative professionals get access to the Gemini assistant and other AI tools. They are in Nigeria, Ghana, Kenya, South Africa and Sierra Leone. It was announced at Google's Africa Cloud Summit in Johannesburg, on a date not stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Learn2Earn digital freelancing programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[120 university students graduate from Sierra Leone’s Learn2Earn Programme to pursue online work](https://techreviewafrica.com/news/9046/120-university-students-graduate-from-sierra-leones-learn2earn-programme-to-pursue-online-work)** — Tech Review Africa, 27 December 2026
+
+Two cohorts of 60, four weeks each, mostly provincial; MCTI programme with UNICEF, ITC and KOICA-funded project.
 
 </div>
 

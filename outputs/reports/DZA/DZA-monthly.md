@@ -3,9 +3,9 @@ title: Algeria — News, Nov – Dec 2026
 compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 place: DZA
-ledger_rows: 89
+ledger_rows: 91
 not_held: 6
-record: 42dfb6479222
+record: 733d5e49a9fb
 ---
 
 # News, Nov – Dec 2026
@@ -1106,6 +1106,20 @@ Algeria's water ministry plans to extend SCADA remote supervision across hydraul
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National pregnancy follow-up record and Hamli DZ app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[إطلاق الدفتر الوطني لمتابعة الحمل وتطبيق "حملي DZ"](https://www.echoroukonline.com/%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d8%a7%d9%84%d8%af%d9%81%d8%aa%d8%b1-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a-%d9%84%d9%85%d8%aa%d8%a7%d8%a8%d8%b9%d8%a9-%d8%a7%d9%84%d8%ad%d9%85%d9%84-%d9%88%d8%aa%d8%b7)** — Echorouk El Yawmi, 27 December 2026
+
+National pregnancy record and Hamli DZ app give women a digital medical file and reminders.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -1443,6 +1457,20 @@ Algeria aims to train 50,000 AI specialists by 2030, a higher-education ministry
 **[الجامعة الجزائرية... 5 آلاف منتج قابل للتسويق ينتظر استثمارات القطاع الخاص](https://www.echoroukonline.com/الجامعة-الجزائرية-5-آلاف-منتج-قابل-للت)** — Echorouk El Yawmi, 22 December 2026
 
 Summarised under [Innovation ecosystem](#innovation-ecosystem).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Hussein Dey innovation centre (ASEC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مركز ابتكار "بمعايير عالمية" في الجزائر](https://www.echoroukonline.com/%d9%85%d8%b1%d9%83%d8%b2-%d8%a7%d8%a8%d8%aa%d9%83%d8%a7%d8%b1-%d8%a8%d9%85%d8%b9%d8%a7%d9%8a%d9%8a%d8%b1-%d8%b9%d8%a7%d9%84%d9%85%d9%8a%d8%a9-%d9%81%d9%8a-%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%a6)** — Echorouk El Yawmi, 27 December 2026
+
+Algiers innovation centre at Hussein Dey under way: fab lab, prototyping and co-working for start-ups.
 
 </div>
 

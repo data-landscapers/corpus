@@ -3,9 +3,9 @@ title: Africa — News, Nov – Dec 2026
 compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 place: XAF
-ledger_rows: 232
+ledger_rows: 239
 not_held: 3
-record: 8db352f8a025
+record: 6effe9d1551c
 ---
 
 # News, Nov – Dec 2026
@@ -630,6 +630,20 @@ BTW Media reports that it found no final minutes or vote count for AFRINIC's mem
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Court cases on AFRINIC's public register</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC Court Tracker: 102 Cases, 95 on the Page](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-court-tracker-102-cases-95-page-tm416)** — BTW Media, 25 December 2026
+
+AFRINIC's court tracker data holds 102 cases while its static page text says 95.
+
+</div>
+
+</div>
+
 ### Public debate and participation in policymaking
 
 <div class="monthly-story" markdown="1">
@@ -1063,6 +1077,62 @@ BTW Media calculates that five countries hold 65.5% of IPv4 addresses in AFRINIC
 **[AFRINIC IPv4 transfer policy: why Regional blocks can’t leave](https://btw.media/en/afrinic-transfer-policy-ratified-no-start-date)** — BTW Media, 23 December 2026
 
 AFRINIC ratified a policy on moving IPv4 addresses to other regions in February 2026. BTW Media reports it still had no start date in November. Some address blocks could move to North America's registry.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AFRINIC IPv4 policy proposal AFPUB-2026-IPv4-002 (waiver of the 90% utilisation threshold)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC Ratified Policies: Deadlines, No Implementation Dates](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-ratified-policies-awaiting-implementation-tm476)** — BTW Media, 26 December 2026
+
+All six ratified AFRINIC policies still awaiting implementation on 26 December 2026; some deadlines long passed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AFRINIC policy AFPUB-2018-GEN-001 (Abuse Contact Policy Update)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[AFRINIC Ratified Policies: Deadlines, No Implementation Dates](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-ratified-policies-awaiting-implementation-tm476)** — BTW Media, 26 December 2026
+
+Summarised under [Standards](#standards).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AFRINIC policy AFPUB-2019-GEN-006 (RPKI ROAs for unallocated and unassigned address space)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[AFRINIC Ratified Policies: Deadlines, No Implementation Dates](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-ratified-policies-awaiting-implementation-tm476)** — BTW Media, 26 December 2026
+
+Summarised under [Standards](#standards).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AFRINIC policy AFPUB-2026-ASN-001 (hierarchical names for new AS-SETs)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[AFRINIC Ratified Policies: Deadlines, No Implementation Dates](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-ratified-policies-awaiting-implementation-tm476)** — BTW Media, 26 December 2026
+
+Summarised under [Standards](#standards).
 
 </div>
 
@@ -2400,6 +2470,20 @@ AfricaNenda's second bulletin, dated 21 December 2026, reports five private sect
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">COMESA Regional Payment and Settlement System (REPSS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Quand l’argent devient une frontière — Le Comesa face au défi des paiements africains](https://www.lapresse.tn/2026/12/27/quand-largent-devient-une-frontiere-le-comesa-face-au-defi-des-paiements-africains/)** — La Presse, 27 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
+
+Intra-COMESA exports 14.6bn USD in 2025; Tunisia's sales to the bloc 958.54m; Malawi-Zambia retail payment pilot.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -2499,6 +2583,18 @@ A paper in Frontiers in Public Health, published on 11 December 2026, describes 
 **[Beyond the AI Race- Part II: Who Pays for Africa’s AI Ambition? Why Finance Ministries Belong at the Governance Table](https://www.linkedin.com/pulse/part-ii-beyond-ai-race-who-pays-africas-ambition-why-kariuki-mppa-rcxlf/)** — LinkedIn, 17 December 2026
 
 In a LinkedIn essay of mid-December 2026, analyst Magdalene Kariuki argues that African health AI pilots fail when no recurrent financing is provided after donor projects end. She proposes that finance ministries join AI governance. She also proposes that health technology assessment be applied to AI tools. She cites Africa CDC's 2026 primary health care digitalisation framework and Kenya's proposed Health AI Sandbox.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Health Intelligence Centres for Africa (HICA)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Who Holds Africa's Health Data? | Dr Jean Kaseya At The @ForeignPolicy Health Forum](https://youtube.com/watch?v=LR6OxKGqEtc)** — Africa Centres for Disease Control and Prevention, 26 December 2026
 
 </div>
 
@@ -3034,7 +3130,7 @@ A Public Citizen review examines the data sharing agreements 17 countries signed
 
 <div class="bulletin-item" markdown="1">
 
-**[S. 6088: Export Controls Modernization Act of 2026 (Passed the Senate version)](https://www.govtrack.us/congress/bills/119/s6088/text/es)** — GovTrack.us (Government Publishing Office text), 20 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+**[S. 6088: Export Controls Modernization Act of 2026](https://www.govtrack.us/congress/bills/119/s6088/text/es)** — GovTrack.us (Government Publishing Office text), 20 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 The US Senate passed the Export Controls Modernization Act on 20 December 2026. The bill requires a licence to export advanced AI chips to countries of concern.
 

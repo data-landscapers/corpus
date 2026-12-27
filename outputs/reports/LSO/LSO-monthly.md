@@ -3,9 +3,9 @@ title: Lesotho — News, Nov – Dec 2026
 compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 place: LSO
-ledger_rows: 28
+ledger_rows: 29
 not_held: 4
-record: c7634cd0f156
+record: 253a27d0bb1a
 ---
 
 # News, Nov – Dec 2026
@@ -285,6 +285,28 @@ Data Matrix reported on 6 November 2026 that one gigabyte of mobile data in Leso
 **[Lesotho: 20% of the Econet Telecom Lesotho network is not responding](https://geocables.com/cable-news/lesotho-operator-outage-20261222)** — GeoCables, 22 December 2026
 
 Part of Econet Telecom Lesotho's network stopped responding on 22 December 2026, GeoCables measurements show. At worst, 20 of 41 usually reachable addresses were affected, and eight were still down after 19 hours.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lesotho: 54% of the Econet Telecom Lesotho network went silent for 24 h](https://geocables.com/cable-news/lesotho-operator-outage-20261225)** — GeoCables, 25 December 2026
+
+21 of 39 normally online Econet Telecom Lesotho addresses unreachable; network back after 24 hours.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National connectivity drops (GeoCables measurement)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lesotho: connectivity down 59% for 2 h](https://geocables.com/cable-news/lesotho-connectivity-drop-20261227)** — GeoCables, 27 December 2026
+
+Answering networks down 59% for two hours from 15:50 UTC; cause not established.
 
 </div>
 

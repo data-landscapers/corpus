@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: ZWE
 ledger_rows: 79
 not_held: 5
-record: 79ef7de7199b
+record: 39d6964c1e8d
 ---
 
 # News, Nov – Dec 2026
@@ -1051,6 +1051,14 @@ Opposition MP Zivai Mhetu asked Parliament to waive fines issued by Harare's AI-
 **[Zimbabwe introduces electronic traffic management system to save lives](https://www.connectingafrica.com/regulation/zimbabwe-introduces-electronic-traffic-management-system-to-save-lives)** — Connecting Africa, 15 December 2026
 
 Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Harare traffic cameras record nearly 7 million traffic offences since introduction – police](https://www.newzimbabwe.com/harare-traffic-cameras-record-nearly-7-million-traffic-offences-since-introduction-police/)** — NewZimbabwe, 27 December 2026
+
+Close to 7m offences logged by 22 Dec 2026; some drivers hold 200 tickets; appeals go to police.
 
 </div>
 

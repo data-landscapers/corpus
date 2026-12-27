@@ -3,9 +3,9 @@ title: Nigeria — News, Nov – Dec 2026
 compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 place: NGA
-ledger_rows: 261
+ledger_rows: 266
 not_held: 7
-record: 8b92768efc14
+record: 4c3296c4e0bb
 ---
 
 # News, Nov – Dec 2026
@@ -2248,6 +2248,20 @@ WACREN, Eko-Konnect and DAASI International have started work on BonafID. It is 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Federal Capital Territory police order on hotel CCTV and guest identification</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Police Order Hotels, Hospitality Establishments to Install Functional CCTV Systems to Strengthen Security at Their Facilities](https://www.thisdaylive.com/2026/12/27/police-order-hotels-hospitality-establishments-to-install-functional-cctv-systems-to-strengthen-security-at-their-facilities/)** — ThisDay, 27 December 2026
+
+Abuja hotels told to run CCTV, verify guests' government ID and keep accurate records.
+
+</div>
+
+</div>
+
 ### Digital Payments and Fintech
 
 <div class="monthly-story" markdown="1">
@@ -2573,6 +2587,20 @@ Ledig Technologies has closed a pre-seed funding round, with neither the amount 
 **[Court caps complaint-only Account Blocks at 72 Hours: what it Means for Nigerians who sell crypto](https://www.thisdaylive.com/2026/12/25/court-caps-complaint-only-account-blocks-at-72-hours-what-it-means-for-nigerians-who-sell-acrypto/)** — ThisDay, 25 December 2026
 
 A Federal High Court in Abuja ruled on 15 December 2026 on bank restrictions after fraud complaints. Without a court order, they may not exceed 72 hours. ThisDay reports that the central bank must reissue its 2015 circular. It also sets out steps for crypto sellers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Oneremit outbound cross-border payments</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Oneremit processes over $200m in cross-border payments in 18 months](https://www.vanguardngr.com/2026/12/oneremit-processes-over-200m-in-cross-border-payments-in-18-months/)** — Vanguard, 25 December 2026
+
+Company reports over $200m in outbound cross-border payments in 18 months and 1,000-plus customers.
 
 </div>
 
@@ -3170,6 +3198,14 @@ Cadrell Advocacy Centre has served Nigeria's electoral commission with a pre-act
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[As Pressure Mounts on INEC over Credible Voter Register](https://www.thisdaylive.com/2026/12/27/as-pressure-mounts-on-inec-over-credible-voter-register/)** — ThisDay, 27 December 2026
+
+INEC concedes EEC8A is not explicitly in the Electoral Act 2026; Yiaga presses for register audit.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -3428,6 +3464,20 @@ Osun State's governor has ordered electronic registration of all commercial tran
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Gombe State Judiciary e-affidavit platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gombe judiciary introduces E-affidavit platform to end queues, curb fraud](https://www.vanguardngr.com/2026/12/gombe-judiciary-introduces-e-affidavit-platform-to-end-queues-curb-fraud/)** — Vanguard, 25 December 2026
+
+Online affidavits with remote approval and QR verification, through accredited law firms and business centres.
+
+</div>
+
+</div>
+
 ### Rural digital data capture
 
 <div class="monthly-story" markdown="1">
@@ -3563,6 +3613,34 @@ A UNESCO-backed project will map the risks AI poses to 13- to 17-year-olds in Ni
 **[Dataphyte debuts KolaBit to help African publishers track AI crawlers](https://www.vanguardngr.com/2026/12/dataphyte-debuts-kolabit-to-help-african-publishers-track-ai-crawlers/)** — Vanguard, 20 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Dataphyte Foundation launched KolaBit, a tool that records automated crawler visits to African publishers' websites, Vanguard reported on 20 December 2026. The records are intended to support copyright claims and licensing talks with AI developers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Crowwe Inna SI business assistant</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Crowwe unveils multilingual AI assistant to support small businesses](https://www.vanguardngr.com/2026/12/crowwe-unveils-multilingual-ai-assistant-to-support-small-businesses/)** — Vanguard, 25 December 2026
+
+AI assistant for small businesses in six Nigerian languages; payments need the user's PIN.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ValueMart and Sorveo AI video surveillance</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ValueMart Deploys AI to Combat Retail Theft](https://www.thisdaylive.com/2026/12/26/valuemart-deploys-ai-to-combat-retail-theft/)** — ThisDay, 26 December 2026
+
+AI watchlist and intrusion alerts piloted on CCTV in two Abuja supermarkets.
 
 </div>
 

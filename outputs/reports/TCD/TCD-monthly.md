@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: TCD
 ledger_rows: 47
 not_held: 18
-record: 616047ddc889
+record: 51858f054c20
 ---
 
 # News, Nov – Dec 2026
@@ -319,6 +319,14 @@ GeoCables measurements show internet connectivity in Chad falling by 75% for abo
 **[Chad: internet down for 70 min](https://geocables.com/cable-news/chad-connectivity-drop-20261224)** — GeoCables, 24 December 2026
 
 Internet connectivity in Chad fell from 14:20 UTC on 24 December 2026, according to GeoCables measurements. The share of networks answering dropped by 80%, and service returned after 70 minutes. No cause was given.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Chad: internet down for 48 min](https://geocables.com/cable-news/chad-connectivity-drop-20261226)** — GeoCables, 26 December 2026
+
+Share of answering networks fell 81% from 22:20 UTC on 26 December; cause not given.
 
 </div>
 

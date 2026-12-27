@@ -1,11 +1,11 @@
 ---
 title: Liberia — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: LBR
-ledger_rows: 59
+ledger_rows: 60
 not_held: 6
-record: bf57112e41db
+record: 24d8ae7a437b
 ---
 
 # News, Nov – Dec 2026
@@ -591,6 +591,20 @@ The Liberia Revenue Authority joined the central bank's instant payment system o
 **[UNDP expands partnerships with SCCEI and NIA to fuel digital, AI and innovation opportunities for MSMEs in developing countries](https://www.undp.org/policy-centre/seoul/news/undp-expands-partnerships-sccei-and-nia-fuel-digital-ai-and-innovation-opportunities-msmes-developing-countries)** — UNDP, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 The UNDP Seoul Policy Centre said on 17 December 2026 that it has new Korean partners for its small-business programme from 2027. In Liberia, a 2027–2029 project will help market traders and suppliers, particularly women, use digital payments. The amount of seed funding was not disclosed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Orange Money service disruptions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Liberia Orange services](https://status.pawapay.io/incidents/3k91wkgtnq8g)** — pawaPay (status page), 27 December 2026
+
+pawaPay reports an outage in Orange Liberia deposit and payout gateways on 27 December 2026; open at capture.
 
 </div>
 

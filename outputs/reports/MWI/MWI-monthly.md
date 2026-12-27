@@ -3,9 +3,9 @@ title: Malawi — News, Nov – Dec 2026
 compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 place: MWI
-ledger_rows: 70
+ledger_rows: 71
 not_held: 27
-record: 93aadf12fdeb
+record: 65eaf937ab99
 ---
 
 # News, Nov – Dec 2026
@@ -367,6 +367,20 @@ Regulators, operators and police discussed mobile cybersecurity in Africa in Nai
 **[Malawi banks warn of cyber attacks and urge customers to protect PINs and OTPs](https://www.nyasatimes.com/malawi-banks-warn-of-cyber-attacks-and-urge-customers-to-protect-pins-and-otps/)** — Nyasa Times, 26 December 2026
 
 The Bankers Association of Malawi confirmed some malicious attacks on banks on 26 December 2026. It said banks can bear the consequences and urged customers to protect their PINs and one-time passwords.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cyberattack on NBS Bank, December 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NBS Bank hit by cyberattack](https://malawi24.com/2026/12/27/nbs-bank-hit-by-cyberattack/)** — Malawi24, 27 December 2026
+
+NBS Bank paused digital services 22 to 26 December 2026; one corporate account breached, inquiry continuing.
 
 </div>
 

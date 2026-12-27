@@ -3,9 +3,9 @@ title: Somalia — News, Nov – Dec 2026
 compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 place: SOM
-ledger_rows: 46
+ledger_rows: 49
 not_held: 1
-record: 2023a2bea0a5
+record: 07c5be61b84d
 ---
 
 # News, Nov – Dec 2026
@@ -238,6 +238,50 @@ The director general of the Mogadishu Port Authority argued in December 2026 tha
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">IGAD regional digital-integration instruments</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Communiqué of the IGAD ministers responsible for telecommunications and ICT on the first set of deliverables under EARDIP](https://igad.int/communique-of-the-igad-ministers-responsible-for-telecommunications-and-information-and-communication-technology-ict-on-the-endorsement-of-the-first-set-of-deliverables-under-the-eastern-africa-re/)** — Intergovernmental Authority on Development (IGAD), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+IGAD telecommunications and ICT ministers met in Djibouti in December 2026 to consider the first regional deliverables of a World Bank-financed digital integration project. They asked the secretariat to propose regional cooperation on responsible AI, including shared computing. They also encouraged joint pilots and regional data centres.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Somalia joins IGAD member states in endorsing four regional digital integration frameworks](https://techreviewafrica.com/news/9044/somalia-joins-igad-member-states-in-endorsing-four-regional-digital-integration-frameworks)** — Tech Review Africa, 27 December 2026
+
+Somalia commits to finishing cybersecurity regulations and offers to host the next IGAD technical meeting.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regional harmonisation of cybersecurity legal frameworks</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Communiqué of the IGAD ministers responsible for telecommunications and ICT on the first set of deliverables under EARDIP](https://igad.int/communique-of-the-igad-ministers-responsible-for-telecommunications-and-information-and-communication-technology-ict-on-the-endorsement-of-the-first-set-of-deliverables-under-the-eastern-africa-re/)** — Intergovernmental Authority on Development (IGAD), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Somalia joins IGAD member states in endorsing four regional digital integration frameworks](https://techreviewafrica.com/news/9044/somalia-joins-igad-member-states-in-endorsing-four-regional-digital-integration-frameworks)** — Tech Review Africa, 27 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Connection to the East African Payment System</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -366,6 +410,8 @@ Somalia's upper house approved the national cybersecurity bill on 28 November 20
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#registries">Registries</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -515,6 +561,22 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[Somalia Connects Its Payment Systems and Joins Africa's Continental Payment Network](https://www.garoweonline.com/en/business/somalia-connects-its-payment-systems-and-joins-africas-continental-payment-network)** — Garowe Online, 17 December 2026
 
 Somalia's National Payment System processed US$2.79 billion in January to November 2026. Its Somalia Instant Payment System processed US$276.42 million. Garowe Online reported this on 17 December 2026. The article, from the central bank governor, dates Somalia's entry to PAPSS to March 2026.
+
+</div>
+
+</div>
+
+### Registries
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Somali Business Registration System (ebusiness.gov.so)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Wasaaradda Ganacsiga Soomaaliya oo fududeysay diiwaangelinta ganacsiyada yaryar](https://www.hiiraan.com/news/2026/Dec/wararka_maanta26-195951.htm)** — Hiiraan Online, 26 December 2026
+
+Notarised document dropped for sole traders from 26 Dec 2026; applications go through ebusiness.gov.so.
 
 </div>
 

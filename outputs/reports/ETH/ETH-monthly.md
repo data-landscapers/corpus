@@ -3,9 +3,9 @@ title: Ethiopia — News, Nov – Dec 2026
 compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 place: ETH
-ledger_rows: 83
+ledger_rows: 85
 not_held: 5
-record: 8d88796f9ff1
+record: 984a4581d1a3
 ---
 
 # News, Nov – Dec 2026
@@ -389,6 +389,20 @@ Ethio telecom announced 4G LTE-Advanced service in 12 more southern and south-we
 **[Safaricom H1 profit jumps 36% to $448m](https://www.itweb.africa/article/safaricom-h1-profit-jumps-36-to-448m/wbrpO7g2eJOvDLZn)** — ITWeb Africa, 5 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
 Safaricom's net income rose 35.9% to KES 58.2 billion in the six months to 30 September 2026. M-PESA revenue grew 13.6% to KES 100.1 billion. Safaricom Ethiopia raised service revenue 71.6% and narrowed its EBITDA loss to KES 434.4 million.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National connectivity drops (GeoCables measurement)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopia: connectivity down 30%](https://geocables.com/cable-news/ethiopia-connectivity-drop-20261227)** — GeoCables, 27 December 2026
+
+Network measurements show 30% below normal after a drop from 09:30 UTC, still unrestored at seven hours; no cause given.
 
 </div>
 
@@ -1275,6 +1289,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[Ethiopia Opens Startup Designation to Foreign Players Under Tighter Rules](https://www.thereporterethiopia.com/54146/)** — The Reporter, 19 December 2026
 
 Ethiopia's innovation minister signed a directive in October 2026 on how startups and ecosystem builders are designated. Foreign applicants may apply. The directive sets 100-point scoring, time-limited growth tracks and performance reporting.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ethio-Startup Special Competition</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopia targets stronger startup ecosystem to turn innovation into economic growth](https://techreviewafrica.com/news/9051/ethiopia-targets-stronger-startup-ecosystem-to-turn-innovation-into-economic-growth)** — Tech Review Africa, 27 December 2026
+
+Five-year startup priorities: Proclamation, finance, regional hubs, IP, procurement; 500 startups competed.
 
 </div>
 

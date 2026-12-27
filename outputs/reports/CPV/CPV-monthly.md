@@ -3,9 +3,9 @@ title: Cape Verde — News, Nov – Dec 2026
 compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 place: CPV
-ledger_rows: 41
+ledger_rows: 42
 not_held: 19
-record: 1e9bd7629f77
+record: 463f9a505142
 ---
 
 # News, Nov – Dec 2026
@@ -36,6 +36,8 @@ record: 1e9bd7629f77
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
 <a href="#legislation-and-regulation">Legislation and regulation</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
 ### Legislation and regulation
@@ -63,6 +65,22 @@ Cabo Verde's interim President promulgated the third amendment to the decree-law
 **[ARME coloca em Consulta Pública proposta de regulamento de identificação e sinalização de estações fixas de radiocomunicações](https://www.arme.cv/index.php/noticia-geral/1442-arme-coloca-em-consulta-publica-proposta-de-regulamento-de-identificacao-e-sinalizacao-de-estacoes-fixas-de-radiocomunicacoes)** — ARME (Cabo Verde), 9 December 2026
 
 Cabo Verde's regulator, ARME, has opened a consultation on identifying and signposting fixed radio stations. The draft sets rules on site identification, safety signs and access control. Comments run from 9 December 2026 to 9 January 2027.
+
+</div>
+
+</div>
+
+### Public debate and participation in policymaking
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CV Fact fact-checking centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Eleições expõem desafios de Cabo Verde no combate à desinformação](https://expressodasilhas.cv/pais/2026/12/26/eleicoes-expoem-desafios-de-cabo-verde-no-combate-a-desinformacao/106116)** — Expresso das Ilhas, 26 December 2026
+
+CV-Fact logged 50+ suspect narratives in the 2026 legislative campaign; national response strategy urged.
 
 </div>
 

@@ -3,9 +3,9 @@ title: DR Congo — News, Nov – Dec 2026
 compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 place: COD
-ledger_rows: 83
+ledger_rows: 84
 not_held: 4
-record: 712563eb46f0
+record: eed1befd0aeb
 ---
 
 # News, Nov – Dec 2026
@@ -221,6 +221,26 @@ The Agence Congolaise de Presse reported on 17 December 2026 that a member of th
 **[RDC-ARPTIC : face aux divergences entre la Présidence et la Primature, les mouvements citoyens sollicitent l'arbitrage de Félix Tshisekedi](https://actualite.cd/2026/12/25/rdc-arptic-face-aux-divergences-entre-la-presidence-et-la-primature-les-mouvements)** — ACTUALITE.CD, 25 December 2026
 
 A coalition of citizen movements asked President Tshisekedi on 25 December 2026 to settle differences between Presidency and Prime Minister over the telecoms regulator, ARPTIC. It also wants the 2020 telecoms law revised in the National Assembly.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[ARPTIC: la Cour constitutionnelle lève les obstacles à l’application de la réforme](https://actualite.cd/2026/12/27/arptic-la-cour-constitutionnelle-leve-les-obstacles-lapplication-de-la-reforme)** — ACTUALITE.CD, 27 December 2026
+
+Ruling R.Const.2769 clears ARPTC-to-ARPTIC changeover; history of Katende challenge and ordinance 26/182.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Constitutional challenge to article 356 of the Digital Code (R.Const 2050)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Audiences — Baromètre constitutionnel](https://barometre-constitutionnel.com/audiences/)** — Baromètre constitutionnel, 27 December 2026
 
 </div>
 

@@ -3,9 +3,9 @@ title: Tunisia — News, Nov – Dec 2026
 compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 place: TUN
-ledger_rows: 89
+ledger_rows: 93
 not_held: 4
-record: a08ce372b75c
+record: a3d1425d5595
 ---
 
 # News, Nov – Dec 2026
@@ -177,6 +177,20 @@ Libya's communications authority joined senior officials' talks in Tunis before 
 **[م.ع المنظّمة العربيّة لتكنولوجيّات الاتصال والمعلومات: ضرورة اعتماد إطار لحماية البيانات العربية](https://www.radionationale.tn/article/6b2265eeda2f5e5f98c4f6be/%D9%85%D8%B9-%D8%A7%D9%84%D9%85%D9%86%D8%B8%D9%85%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84-%D9%88%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D8%B6%D8%B1%D9%88%D8%B1%D8%A9-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D8%A5%D8%B7%D8%A7%D8%B1-%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%88%D9%82%D9%85%D8%A9-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D9%81%D9%8A_%D9%85%D8%A7%D8%B1%D8%B3_%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84)** — Radio Nationale Tunisienne, 16 December 2026
 
 The head of the Arab ICT Organisation said on Tunisian radio on 16 December 2026 that the Arab states need a data protection framework. He said Tunis will host a digital health summit in March 2027. A Carthage charter on digital health is to be announced there.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">COMESA membership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Quand l’argent devient une frontière — Le Comesa face au défi des paiements africains](https://www.lapresse.tn/2026/12/27/quand-largent-devient-une-frontiere-le-comesa-face-au-defi-des-paiements-africains/)** — La Presse, 27 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Intra-COMESA exports 14.6bn USD in 2025; Tunisia's sales to the bloc 958.54m; Malawi-Zambia retail payment pilot.
 
 </div>
 
@@ -782,6 +796,20 @@ Tunisia's health ministry is launching RABET, reported on 21 December 2026. The 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital hospital Sfax branch remote consultations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[أطلقها فرع صفاقس الرقمي لفائدة مستشفيي قابس وقبلي: لأوّل مرّة... عيادات دوائية عن بعد](https://www.alchourouk.com/article/%D8%A3%D8%B7%D9%84%D9%82%D9%87%D8%A7-%D9%81%D8%B1%D8%B9-%D8%B5%D9%81%D8%A7%D9%82%D8%B3-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A-%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%8A%D9%8A-%D9%82%D8%A7%D8%A8%D8%B3-%D9%88%D9%82%D8%A8%D9%84%D9%8A-%D9%84%D8%A3%D9%88%D9%91%D9%84-%D9%85%D8%B1%D9%91%D8%A9-%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA-%D8%AF%D9%88%D8%A7%D8%A6%D9%8A%D8%A9-%D8%B9%D9%86-%D8%A8%D8%B9%D8%AF)** — Al Chourouk, 27 December 2026
+
+Sfax digital hospital branch starts remote drug-safety consultations for Gabès and neurology for Kébili.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -1039,6 +1067,34 @@ A Tunisian ministerial council on 25 December 2026 approved an action plan to si
 **[STEG : 400 000 compteurs intelligents prévus à l’horizon 2027](https://www.lapresse.tn/2026/12/26/steg-400-000-compteurs-intelligents-prevus-a-lhorizon-2027/)** — La Presse de Tunisie, 26 December 2026
 
 Summarised under [Energy](#energy).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital platform for tour operators and travel agencies</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[قريبا منصة رقمية لمتعهدي الرحلات ووكالات الأسفار](https://www.alchourouk.com/article/%D9%82%D8%B1%D9%8A%D8%A8%D8%A7-%D9%85%D9%86%D8%B5%D8%A9-%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D9%84%D9%85%D8%AA%D8%B9%D9%87%D8%AF%D9%8A-%D8%A7%D9%84%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D9%88%D9%88%D9%83%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%B3%D9%81%D8%A7%D8%B1)** — Al Chourouk, 27 December 2026
+
+Tourism minister flags a 2027 digital platform for tour operators and travel agencies.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Financial market authority (CMF) digital regulatory filings</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[هيئة السوق المالية تتجه نحو رقمنة الإيداعات الترتيبية](https://www.assabahnews.tn/ar/%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af-%d9%88-%d8%a7%d8%b9%d9%85%d8%a7%d9%84/1130977-%d9%87%d9%8a%d8%a6%d8%a9-%d8%a7%d9%84%d8%b3%d9%88%d9%82-%d8%a7%d9%84%d9%85%d8%a7%d9%84%d9%8a%d8%a9-%d8%aa%d8%aa%d8%ac%d9%87-%d9%86%d8%ad%d9%88-%d8%b1%d9%82%d9%85%d9%86%d8%a9-%d8%a7%d9%84%d8%a5%d9%8a/)** — Assabah News, 27 December 2026
+
+Tunisia's market regulator plans paperless regulatory filings, citing 748 reams of paper used in 2025.
 
 </div>
 

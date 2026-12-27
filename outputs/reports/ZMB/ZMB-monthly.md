@@ -3,9 +3,9 @@ title: Zambia — News, Nov – Dec 2026
 compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 place: ZMB
-ledger_rows: 86
+ledger_rows: 88
 not_held: 26
-record: 243475637f58
+record: 56649e5b06d5
 ---
 
 # News, Nov – Dec 2026
@@ -508,13 +508,45 @@ Zambia's Cyber Security Agency warned in December 2026 of CastleRAT malware infe
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Labour ministry website compromise</p>
+<p class="monthly-story__name">Government website compromises, December 2026</p>
 
 <div class="bulletin-item" markdown="1">
 
 **[Labour ministry website hacked](https://diggers.news/local/2026/12/25/labour-ministry-website-hacked/)** — News Diggers, 25 December 2026
 
 Zambia's Ministry of Labour and Social Security says its official website has been hacked, News Diggers reported on 25 December 2026. It has told the public to disregard content published there.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government Websites Hacked: ZCSA Confirms Breaches, Mwamba Alleges Staged Attacks](https://www.zambianeye.com/zambia-government-websites-hacked-zcsa-mwamba/)** — Zambian Eye, 26 December 2026
+
+Mwamba alleges, without evidence offered, that Zambia's government-website hacks were staged from within.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Hackers hijack govt websites in term-limit protest](https://diggers.news/local/2026/12/26/hackers-hijack-govt-websites-in-term-limit-protest/)** — News Diggers, 26 December 2026
+
+Zambia's Cyber Security Agency confirmed that several government websites carried unauthorised protest messages. It urged institutions using WordPress to fix weaknesses and add multifactor sign-in.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[‘This is not vandalism. This is a protest,’ Hackers target Zambian govt websites in protest over presidential term limits](https://www.zambiamonitor.com/this-is-not-vandalism-this-is-a-protest-hackers-target-zambian-govt-websites-in-protest-over-presidential-term-limits/)** — Zambia Monitor, 26 December 2026
+
+Zambia's cybersecurity agency is investigating a Christmas hack of government websites, State House among them. The intruders posted protests against moves to remove presidential term limits.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Hacked auditor had warned government on cyber security](https://www.lusakatimes.com/2026/12/27/hacked-auditor-had-warned-government-on-cyber-security/)** — Lusaka Times, 27 December 2026
+
+Auditors flagged unpatched payroll database and missing IFMIS logs before Christmas defacement of six state sites.
 
 </div>
 
@@ -880,6 +912,14 @@ pawaPay reported degraded MTN mobile money services in Cameroon, Ghana and Zambi
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Zambia MTN services](https://status.pawapay.io/incidents/yqfxz2f7s70g)** — pawaPay (status page), 26 December 2026
+
+pawaPay logs Zambia MTN instability on 26 December 2026, resolved in under two hours.
+
+</div>
+
 </div>
 
 ### Sectoral management information systems
@@ -1007,6 +1047,20 @@ Zambia's National Public Health Institute launched a collaborative surveillance 
 **[Zambia pushes for home-grown digital solutions](https://www.zambiamonitor.com/zambia-pushes-for-home-grown-digital-solutions/)** — Zambia Monitor, 20 December 2026
 
 The head of Zambia's SMART Zambia Institute urged young people to build technology rather than only use it. The revenue authority said its locally built TaxOnline 2 system collected K135.3 billion in 2025.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Health Intelligence Center (NHIC) platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[S4D Consulting seeks Architecture and Integration Engineer for Zambia's National Health Intelligence Center](https://bmpublishers.org/news/s4d-consulting-seeks-architecture-and-integration-engineer-for-zambias-national-health-intelligence-center/)** — BM Publishers News, 24 December 2026
+
+Job notice sets out Gates-backed platform design: eLMIS, SmartCare, DHIS2, NHIMA claims over HL7 FHIR R4.
 
 </div>
 
@@ -1151,6 +1205,20 @@ Zambia's government launched an Investment Attractiveness Dashboard, reported on
 **[Government Digitalises Public Protector Services](https://www.lusakatimes.com/2026/12/14/government-digitalises-public-protector-services/)** — lusakatimes.com, 14 December 2026
 
 Zambia's Public Protector has received ICT equipment and opened a toll-free complaints line, which so far only Zamtel subscribers can use. The office had resolved 2,560 of 5,020 maladministration complaints by 30 September 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Medicines regulator online services (ZAMRA)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Power outage disrupts ZAMRA online services](https://diggers.news/local/2026/12/27/power-outage-disrupts-zamra-online-services/)** — News Diggers, 27 December 2026
+
+Zambia's medicines regulator loses online services to a power outage from Christmas Day.
 
 </div>
 

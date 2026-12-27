@@ -3,9 +3,9 @@ title: Mauritius — News, Nov – Dec 2026
 compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 place: MUS
-ledger_rows: 63
+ledger_rows: 69
 not_held: 6
-record: b1911181f9c2
+record: a4bcfc5aaf67
 ---
 
 # News, Nov – Dec 2026
@@ -238,6 +238,20 @@ Mauritius's health minister told the National Assembly on 18 December 2026 that 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic Identity Management Bill</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bilan des ministères : De la digitalisation des services publics aux défis de l’intelligence artificielle](https://lexpress.mu/s/de-la-digitalisation-des-services-publics-aux-defis-de-lintelligence-artificielle-566219)** — L'Express (Maurice), 27 December 2026
+
+Ministry's 2026 review: KOREK! app, AI strategy and laws passed; identity bill and AI law still pending.
+
+</div>
+
+</div>
+
 ### Regional collaboration
 
 <div class="monthly-story" markdown="1">
@@ -329,6 +343,20 @@ AFRINIC said on 16 December 2026 that Cloud Innovation Ltd had appealed the Supr
 **[Afrinic receivership suspension put on hold for now](https://www.heise.de/en/news/Afrinic-receivership-suspension-put-on-hold-for-now-11569354.html)** — heise online, 22 December 2026
 
 Cloud Innovation says it has sued over AFRINIC's appointment of a chief executive, besides appealing the 14 December 2026 receivership judgment. This leaves Mike Silber's January start in doubt.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">International Telecommunication Union Council membership</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Bilan des ministères : De la digitalisation des services publics aux défis de l’intelligence artificielle](https://lexpress.mu/s/de-la-digitalisation-des-services-publics-aux-defis-de-lintelligence-artificielle-566219)** — L'Express (Maurice), 27 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -624,6 +652,20 @@ Mauritius's National Cybersecurity Committee and CERT-MU have urged organisation
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">CIM Financial Services client-data incident</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CIM Financial Services victime d’un incident de cybersécurité – Des données de clients compromises](https://www.lemauricien.com/actualites/societe/cim-financial-services-victime-dun-incident-de-cybersecurite-des-donnees-de-clients-compromises/726681/)** — Le Mauricien, 26 December 2026
+
+Client data extracted from a system run by a technology provider; authorities informed, scale not stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Financial Services Commission circular on cybersecurity threats</p>
 
 <div class="bulletin-item" markdown="1">
@@ -664,6 +706,20 @@ The Higher Education Commission of Mauritius issued Addendum No 2 on 19 November
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SuperApp on verifiable digital credentials</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Bilan des ministères : De la digitalisation des services publics aux défis de l’intelligence artificielle](https://lexpress.mu/s/de-la-digitalisation-des-services-publics-aux-defis-de-lintelligence-artificielle-566219)** — L'Express (Maurice), 27 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
 ### Digital Payments and Fintech
 
 <div class="monthly-story" markdown="1">
@@ -689,6 +745,20 @@ In an interview, Emtel chief executive Marcelo Aleman argued that Mauritius can 
 **[Osman Mahomed : Des réformes engagées, du chemin à parcourir aussi](https://lexpress.mu/s/osman-mahomed-des-reformes-engagees-du-chemin-a-parcourir-aussi-565884)** — L'Express (Maurice), 16 December 2026
 
 L'Express interviewed Mauritius's land transport minister on 16 December 2026, two years into his term. It reports 209,436 online transactions at the National Land Transport Authority between December 2024 and December 2026, against 28,713 over 2018 to 2024.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online payment of fines through the Supreme Court website</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Bilan des ministères : De la digitalisation des services publics aux défis de l’intelligence artificielle](https://lexpress.mu/s/de-la-digitalisation-des-services-publics-aux-defis-de-lintelligence-artificielle-566219)** — L'Express (Maurice), 27 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -965,6 +1035,20 @@ A survey of 73 Mauritian firms, reported on 11 December 2026, found that 85% use
 **[Mauritius’ SIL Partners Link2Grow to Advance AI Transformation](https://techafricanews.com/2026/12/15/mauritius-sil-partners-link2grow-ai-transformation/)** — Tech Africa News, 15 December 2026
 
 State Informatics Limited of Mauritius has signed an agreement with Link2Grow to help public and private organisations move from AI strategy to implementation. The work includes AI governance and capacity building.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Generative AI use and task automation, Human Resource Development Council survey</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Emploi : Ces métiers que l’intelligence artificielle pourrait rendre obsolètes](https://lexpress.mu/s/ces-metiers-que-lintelligence-artificielle-pourrait-rendre-obsoletes-566222)** — L'Express (Maurice), 27 December 2026
+
+HRDC survey: 48% of firms see tasks automated; about 41% of tasks potentially automatable within three years.
 
 </div>
 

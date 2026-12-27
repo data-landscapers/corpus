@@ -3,9 +3,9 @@ title: Senegal — News, Nov – Dec 2026
 compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 place: SEN
-ledger_rows: 127
+ledger_rows: 133
 not_held: 2
-record: e17207ad64ec
+record: 66e6840380a6
 ---
 
 # News, Nov – Dec 2026
@@ -257,6 +257,34 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[Rapport sur le projet de loi d’orientation n° 35/2026 relatif à la protection sociale](https://www.vie-publique.sn/documents/14626/rapport-projet-de-loi-35-2026-protection-sociale)** — Vie-Publique.sn (rapport de l’Assemblée nationale), 24 December 2026
 
 A Senegalese National Assembly committee unanimously adopted the social protection framework bill on 22 December 2026. The minister said the single registry identifies 1,645,000 vulnerable households, and members asked for safeguards for beneficiaries' data.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telecoms regulator penalty on Sonatel over an unapproved promotion</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[L’ARTP inflige une lourde sanction à Sonatel Orange : Les principaux motifs de la pénalité de 3,7 milliards de FCFA](https://www.seneweb.com/fr/news/Telecommunication/lartp-inflige-une-lourde-sanction-a-sonatel-orange-les-principaux-motifs-de-la-penalite-de-37-milliards-de-fcfa_n_999007497.html)** — Seneweb, 26 December 2026
+
+ARTP fines Sonatel 3.7bn FCFA, 0.63% of 2025 Senegal turnover, for an unapproved 24 GB data promotion.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Customs Code reform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[DOUANES : La digitalisation, un levier de mobilisation des recettes](https://lesoleil.sn/actualites/douanes-la-digitalisation-un-levier-de-mobilisation-des-recettes/)** — Le Soleil, 27 December 2026
+
+Customs chief cites home-built Gaindé, links to tax, Treasury and BCEAO, and a code reform to back paperless steps.
 
 </div>
 
@@ -613,6 +641,20 @@ Senegal's telecoms and digital ministry presented 16 New Deal technologique proj
 **[New Deal technologique : le Senegal doit encore trouver 664 milliards de FCFA](https://startupmedias.africa/articles/senegal-new-deal-technologique-664-milliards-fcfa-a-mobiliser)** — Startup Medias, 4 December 2026
 
 Startup Medias analysed on 4 December 2026 the financing still needed for Senegal's New Deal Technologique. By its own calculation the remaining 664 billion FCFA is about 60 per cent of a 1,105 billion FCFA envelope. The list and unit cost of the 16 projects have not been published.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African Development Bank energy and fertiliser crisis response loan</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Appui à l’énergie et à l’agriculture : La Bad débloque 196,7 milliards de FCFA en faveur du Sénégal](https://lesoleil.sn/actualites/appui-a-lenergie-et-a-lagriculture-la-bad-debloque-1967-milliards-de-fcfa-en-faveur-du-senegal/)** — Le Soleil, 25 December 2026
+
+AfDB's EUR 300m budget loan is conditional on reforms including adjusted e-money taxation and fiscal marking.
 
 </div>
 
@@ -1304,6 +1346,20 @@ Senegal's national lottery, LONASE, launched LONASEPAY in Thiès on 24 December 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SenTrésor state payments platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Finances publiques : Vers le basculement d’un Système intégré de gestion financière (Sigif)](https://lesoleil.sn/actualites/finances-publiques-vers-le-basculement-dun-systeme-integre-de-gestion-financiere-sigif/)** — Le Soleil, 27 December 2026
+
+Treasury sets 4 January 2027 switch to integrated financial system; Sen Trésor to reach Thiès by end of Q1 2027.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -1488,6 +1544,20 @@ Senegal's farm advisory agency ANCAR launched the Disso ak ANCAR platform on 21 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SIGIF integrated financial information management system</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Finances publiques : Vers le basculement d’un Système intégré de gestion financière (Sigif)](https://lesoleil.sn/actualites/finances-publiques-vers-le-basculement-dun-systeme-integre-de-gestion-financiere-sigif/)** — Le Soleil, 27 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -1583,6 +1653,20 @@ Summarised under [Registries](#registries).
 **[Lancement de la plateforme ”Sunu CSU” pour faciliter l’enrôlement à la couverture maladie universelle - APS](https://aps.sn/lancement-de-la-plateforme-sunu-csu-pour-faciliter-lenrolement-a-la-couverture-maladie-universelle/)** — Agence de Presse Sénégalaise, 20 December 2026
 
 Senegal's universal health coverage agency, SNCSU, launched the Sunu CSU app on 19 December 2026. People can enrol themselves by phone, pay contributions and receive a virtual card.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public investment project appraisal platform (DGPPE)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[INVESTISSEMENT PUBLIC : Le numérique pour renforcer l’efficacité des projets](https://lesoleil.sn/actualites/investissement-public-le-numerique-pour-renforcer-lefficacite-des-projets/)** — Le Soleil, 27 December 2026
+
+DGPPE platform has ministries file investment projects online for appraisal before budgeting; built in-house.
 
 </div>
 

@@ -3,9 +3,9 @@ title: South Africa — News, Nov – Dec 2026
 compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 place: ZAF
-ledger_rows: 202
+ledger_rows: 203
 not_held: 14
-record: bbd9f46f1836
+record: 9c78c4bbbb41
 ---
 
 # News, Nov – Dec 2026
@@ -475,6 +475,28 @@ South Africa's National Assembly recommended Lebogang Stroom to chair the Inform
 **[Ramaphosa appoints Stroom to chair Information Regulator](https://techcentral.co.za/ramaphosa-appoints-stroom-information-regulator-chair/)** — TechCentral, 22 December 2026
 
 President Ramaphosa appointed Lebogang Stroom to chair South Africa's Information Regulator, the regulator said on 22 December 2026. Siya Seer Hlongwa joins full time and Keletso Lefothane part time.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">High Court interdict on disclosure of patient information on social media (Chetty v Duze)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Chetty v Duze (2026-139986) \[2026\] ZAKZDHC 94 (8 December 2026)](https://www3.saflii.org/za/cases/ZAKZDHC/2026/94.html)** — SAFLII (High Court of South Africa, KwaZulu-Natal Local Division, Durban), 8 December 2026
+
+Final interdict: patient's consent to share records with a TV show did not cover his doctor's TikTok videos.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cardiologist ordered to remove TikTok videos about ex-patient amid medical negligence dispute](https://www.citizen.co.za/news/cardiologist-tiktok-videos-interdict-medical-negligence/)** — The Citizen, 27 December 2026
+
+KZN High Court bars a cardiologist from disclosing a former patient's medical data in TikTok videos.
 
 </div>
 

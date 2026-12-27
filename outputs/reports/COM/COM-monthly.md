@@ -3,9 +3,9 @@ title: Comoros — News, Nov – Dec 2026
 compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 place: COM
-ledger_rows: 27
+ledger_rows: 28
 not_held: 21
-record: 9660a470be05
+record: 84a0af9aeeca
 ---
 
 # News, Nov – Dec 2026
@@ -40,6 +40,8 @@ record: 9660a470be05
 <a href="#regional-collaboration">Regional collaboration</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#standards">Standards</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
 ### Strategies, plans and policies
@@ -99,6 +101,22 @@ The Comoros regulator ANRTIC and Senegal's ARTP signed a memorandum of understan
 **[Développement numérique: Said Mouniou Ahamada : « Nous avons fait le choix de faire confiance à l’expertise comorienne »](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/d%C3%A9veloppement-num%C3%A9rique-said-mouniou-ahamada-%C2%AB-nous-avons-fait-le-choix-de-faire-confiance-%C3%A0-l%E2%80%99expertise-comorienne-%C2%BB-.html)** — La Gazette des Comores, 23 December 2026
 
 Comoros' government datacentre now holds more than half of the administration's data, says the head of the digital agency. Local engineers also built a new state email service. The .km registry has been modernised.
+
+</div>
+
+</div>
+
+### Public debate and participation in policymaking
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Prosecution of online speech</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tavel Le Mzé retrouve la liberté, mais l’affaire reste ouverte](https://lagazettedescomores.com/sport/tavel-le-mzé-retrouve-la-liberté,-mais-l’affaire-reste-ouverte-.html)** — La Gazette des Comores, 25 December 2026
+
+Fomboni court frees Facebook page administrator after two days; defamation case sent back over procedure.
 
 </div>
 

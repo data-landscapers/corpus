@@ -3,9 +3,9 @@ title: Sudan — News, Nov – Dec 2026
 compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 place: SDN
-ledger_rows: 69
+ledger_rows: 70
 not_held: 5
-record: dbf5800ac3c1
+record: c7264b065878
 ---
 
 # News, Nov – Dec 2026
@@ -955,6 +955,20 @@ Sudan's Digital Transformation Authority told the UN Governance Innovation Summi
 **[منصة بلدنا - الرئيسية وصفحة تسجيل الدخول (Baldna platform home and login pages)](https://baldna.gov.sd/)** — وزارة التحول الرقمي والاتصالات (Ministry of Digital Transformation and Communications, Sudan), 11 November 2026
 
 Sudan's Baldna portal is run by the Ministry of Digital Transformation and Communications. Users log in with the national digital identity, SudaPass. On 11 November 2026 its home page showed 48 government institutions and 141 digital services. It reported more than 265,000 completed transactions.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Police public service complexes for identity and civil documents</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[السجل المدني يطلق حملة لتسجيل المواليد وحماية حقوق الأطفال](https://almasarnews.com/47048-2/)** — المسار نيوز, 26 November 2026
+
+Omdurman registry resumes birth certificates and national numbers, with records reaching back to 1929.
 
 </div>
 

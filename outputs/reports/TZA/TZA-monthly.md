@@ -3,9 +3,9 @@ title: Tanzania — News, Nov – Dec 2026
 compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 place: TZA
-ledger_rows: 102
+ledger_rows: 103
 not_held: 4
-record: 7e4d91a4e059
+record: c4cd842b9a1e
 ---
 
 # News, Nov – Dec 2026
@@ -1152,6 +1152,22 @@ The payment company pawaPay reported instability in Airtel, Yas and Vodacom serv
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Tanzania Yas and Vodacom services](https://status.pawapay.io/incidents/8099n852h7yk)** — pawaPay (status page), 27 December 2026
+
+Yas and Vodacom instability in Tanzania flagged and marked resolved within minutes on 27 December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Tanzania Yas/Vodacom services](https://status.pawapay.io/incidents/3bdbk4l3xprb)** — pawaPay (status page), 27 December 2026
+
+Tanzania Yas and Vodacom remittance gateways out on 27 December 2026; still open at capture.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1529,6 +1545,20 @@ The Universal Postal Union and Tanzania Posts Corporation launched a Connect.Pos
 **[Aweso aagiza mita za maji zinazolalamikiwa Tanga kuondolewa](https://www.mwananchi.co.tz/mw/habari/kitaifa/aweso-aagiza-mita-za-maji-zinazolalamikiwa-tanga-kuondolewa-11257324)** — Mwananchi, 21 December 2026
 
 Tanzania's water minister ordered the Tanga water authority to remove faulty prepaid meters that had left bills not matching use. About 2,000 meters that rely on mobile network links had been installed. The order was reported on 21 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Vehicle Tracking and Monitoring System (VTMS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mfumo mpya kunasa madereva wanaosinzia, waliochoka](https://www.mwananchi.co.tz/mw/habari/kitaifa/mfumo-mpya-kunasa-madereva-wanaosinzia-waliochoka-11261590)** — Mwananchi, 26 December 2026
+
+New vehicle monitoring system live from 25 December, with driver-facing cameras and a police speed link.
 
 </div>
 

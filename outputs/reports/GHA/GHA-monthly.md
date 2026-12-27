@@ -3,9 +3,9 @@ title: Ghana — News, Nov – Dec 2026
 compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 place: GHA
-ledger_rows: 169
+ledger_rows: 173
 not_held: 9
-record: 70c394d660aa
+record: 047f53385ea3
 ---
 
 # News, Nov – Dec 2026
@@ -1814,6 +1814,34 @@ GTBank Ghana's mobile money service remained down on its app and short code on 2
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Adopt-a-Market merchant programme (MobileMoney Fintech)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mobile money transactions hit nearly GH¢5 trillion as MMFL rewards 107 agents and merchants](https://www.myjoyonline.com/mobile-money-transactions-hit-nearly-gh%c2%a25-trillion-as-mmfl-rewards-107-agents-and-merchants/)** — MyJoyOnline, 26 December 2026
+
+GH¢4.54tn moved in 2025 and about GH¢5tn in January to October 2026, with 583,000 agents and 27.1m active accounts.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ride with MoMo transport fare payments</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Mobile money transactions hit nearly GH¢5 trillion as MMFL rewards 107 agents and merchants](https://www.myjoyonline.com/mobile-money-transactions-hit-nearly-gh%c2%a25-trillion-as-mmfl-rewards-107-agents-and-merchants/)** — MyJoyOnline, 26 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -2135,6 +2163,20 @@ A senior consultant to KGL Technology denies that it has signed a new five-year 
 **[Police deploys drones to monitor pickpockets at Makola, Kantamanto markets](https://www.myjoyonline.com/police-deploys-drones-to-monitor-pickpockets-at-makola-kantamanto-markets/)** — MyJoyOnline, 23 December 2026
 
 Ghana's police have begun testing drones to watch crowded markets in Accra, including Makola and Kantamanto, the Interior Minister said. The aim is to deter pickpockets over the Christmas season.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ghana Tourism Information System (GTIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghana records over 1.1m international arrivals, 1.25m domestic visits in nine months](https://www.myjoyonline.com/ghana-records-over-1-1m-international-arrivals-1-25m-domestic-visits-in-nine-months/)** — MyJoyOnline, 27 December 2026
+
+Operators urged onto GTIS licensing platform and e-payment of the 1% levy; 1.12m arrivals to September.
 
 </div>
 
@@ -2797,6 +2839,20 @@ GIFEC's chief executive, Rashid Tanko Computer, said GH¢45 million in the 2027 
 **[Policy Network on Digital Inclusion Session (IGF 2026 session report)](https://dig.watch/event/igf-2026/policy-network-on-digital-inclusion-session)** — Digital Watch Observatory, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 The internet governance forum's Policy Network on Digital Inclusion met in Nairobi on 17 December 2026, Diplo's AI-assisted report says. Speakers said current measures rely too heavily on network coverage and national averages. One case study was a digital learning project in Ghana's public libraries.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kpembe community Wi-Fi</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Free Wi-Fi for Kpembe as SLTF Deputy CEO boosts digital access for residents](https://www.myjoyonline.com/free-wi-fi-for-kpembe-as-sltf-deputy-ceo-boosts-digital-access-for-residents/)** — MyJoyOnline, 26 December 2026
+
+Four Wi-Fi poles in a Savannah Region community, paid for personally by the Student Loan Trust Fund's deputy CEO.
 
 </div>
 

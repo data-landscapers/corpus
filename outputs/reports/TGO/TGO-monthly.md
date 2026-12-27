@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: TGO
 ledger_rows: 78
 not_held: 12
-record: 4992638b5ff5
+record: 8fedcd5b8ff6
 ---
 
 # News, Nov – Dec 2026
@@ -568,13 +568,21 @@ The Africa Cyber Hub in Lomé is recruiting a director general, according to a D
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Claimed ransomware breach of the West African Development Bank (BOAD), Lome</p>
+<p class="monthly-story__name">Ransomware incident at the West African Development Bank (BOAD), Lome</p>
 
 <div class="bulletin-item" markdown="1">
 
 **[Le groupe de cybercriminels LockBit revendique une attaque contre la BOAD](https://techs.tg/2026/12/25/le-groupe-de-cybercriminels-lockbit-revendique-une-attaque-contre-la-boad/)** — Techs.tg, 25 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 The ransomware group LockBit listed the West African Development Bank on its leak site on 24 December 2026, claiming 257 GB of data. Techs.tg reports that the intrusion has not been independently confirmed.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Communiqué officiel de la BOAD relatif à un incident de cybersécurité](https://www.boad.org/fr/notre-actualite/salle-de-presse/boad-communique-incident-cybersecurite-decembre-2026/)** — Banque Ouest Africaine de Développement (BOAD), 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+BOAD's own communiqué: ransomware plus data disclosure seen on external sources; scope and origin under investigation.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Gambia — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: GMB
-ledger_rows: 35
+ledger_rows: 36
 not_held: 2
-record: a4cb61f4eefc
+record: e7e264ad9aa2
 ---
 
 # News, Nov – Dec 2026
@@ -129,8 +129,26 @@ The African Development Bank posted an expression of interest on 6 November 2026
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
+<a href="#connectivity">Connectivity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
+
+### Connectivity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Outages on the Netpage network (GeoCables measurement)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gambia: 58% of the Netpage Company network went silent for 63 min](https://geocables.com/cable-news/gambia-operator-outage-20261226)** — GeoCables, 26 December 2026
+
+14 of 24 normally online addresses stopped responding on 26 December 2026; all back after 63 minutes.
+
+</div>
+
+</div>
 
 ### Cybersecurity
 
