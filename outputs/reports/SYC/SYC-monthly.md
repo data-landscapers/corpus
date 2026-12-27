@@ -1,11 +1,11 @@
 ---
 title: Seychelles — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: SYC
-ledger_rows: 46
+ledger_rows: 47
 not_held: 6
-record: 39da354d2b58
+record: 5151a5fb06ed
 ---
 
 # News, Nov – Dec 2026
@@ -70,7 +70,7 @@ Seychelles launched its Digital and Artificial Intelligence Strategy 2026-2031 i
 
 **[Inquiry examines Travizory contract oversight](https://www.nation.sc/articles/33277/inquiry-examines-travizory-contract-oversight)** — Seychelles Nation, 21 November 2026
 
-Seychelles' Commission of Inquiry into the Travizory border management agreement heard two former officials on 20 November 2026. Alan Renaud, a former principal secretary, said he was unaware that the project's accounting officer had not seen the financial contract signed on 18 March 2021.
+Seychelles' inquiry into the Travizory border management agreement heard two former officials on 20 November 2026. Alan Renaud, a former principal secretary, gave evidence on the contract signed on 18 March 2021. He said he did not know that the project's accounting officer had not seen it.
 
 </div>
 
@@ -220,6 +220,8 @@ Seychelles has a new digital volunteering platform, Zenerasyon, launched in Dece
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
 <a href="#domestic-budget-appropriations-and-expenditure">Domestic budget appropriations and expenditure</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#new-investments">New investments</a>
 </nav>
 
 ### Domestic budget appropriations and expenditure
@@ -241,6 +243,22 @@ Seychelles' Ministry of Finance published Part 1 of its 2027 budget book. It con
 **[National Assembly](https://nation.sc/articles/33378/national-assembly)** — Seychelles Nation, 27 November 2026
 
 Seychelles Nation reported on 27 November 2026 that the National Assembly approved the Department of ICT's 2027 budget of R186.4 million. Eighteen members voted in favour and 13 abstained.
+
+</div>
+
+</div>
+
+### New investments
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">World Bank Transformative and Resilient Inclusive Digital Economy project (P519389)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[World Bank — Seychelles Transformative and Resilient Inclusive Digital Economy (STRIDE), 2026](https://projects.worldbank.org/en/projects-operations/project-detail/P519389)** — World Bank, 15 December 2026
+
+US$25m IBRD loan to Seychelles for inter-island fibre, shared digital government and skills, approved 15 Dec 2026.
 
 </div>
 

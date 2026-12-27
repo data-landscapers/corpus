@@ -1,11 +1,11 @@
 ---
 title: Tanzania — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: TZA
-ledger_rows: 101
+ledger_rows: 102
 not_held: 4
-record: 142b93d07598
+record: 2041a1c34998
 ---
 
 # News, Nov – Dec 2026
@@ -633,6 +633,20 @@ Yas Group has signed Whale Cloud to modernise its operations and business suppor
 **[Wizara ya Mawasiliano, Teknolojia ya Habari na Ubunifu yatembelea utekelezaji wa Mradi wa Mawasiliano Vijijini Awamu ya Kumi](https://www.zanzinews.co.tz/2026/12/wizara-ya-mawasiliano-teknolojia-ya.html)** — Zanzinews, 16 December 2026
 
 Zanzibar's communications ministry inspected four of the 21 towers being built under Phase 10 of its rural communications project. The towers are on Unguja and Pemba and are meant to bring mobile coverage to areas without it.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National ICT Broadband Backbone</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[TTCL extends national fibre network to Ukerewe in digital inclusion drive](https://www.therespondents.co.tz/2026/12/ttcl-extends-national-fibre-network-to.html)** — The Respondent, 26 December 2026
+
+TTCL lays fibre to Ukerewe island; national backbone said to reach 134 of 139 districts.
 
 </div>
 
