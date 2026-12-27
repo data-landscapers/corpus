@@ -1,11 +1,11 @@
 ---
 title: Togo — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: TGO
-ledger_rows: 76
+ledger_rows: 78
 not_held: 12
-record: f1d1d8ecd1fa
+record: eaac10ca249b
 ---
 
 # News, Nov – Dec 2026
@@ -626,6 +626,28 @@ Togo's territorial administration and health ministries met in Lomé on 4 Decemb
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Réseau Sécurisé Inter Administration (RSIA)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le Togo prépare un système d’échange de données entre administrations, vers moins de documents à fournir pour les citoyens](https://lanouvellerepublique.net/economie/numerique/togo-rsia-simplification-demarches-administratives/)** — La Nouvelle République, 25 December 2026
+
+Lomé workshop, 22-23 December, on RSIA governance framework; X-Road basis; no launch calendar given.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bientôt la fin des photocopies à répétition](https://www.republicoftogo.com/toutes-les-rubriques/societe/bientot-la-fin-des-photocopies-a-repetition)** — République Togolaise, 26 December 2026
+
+Togo plans an X-Road network so agencies share records instead of asking citizens again.
+
+</div>
+
+</div>
+
 ### Digital Identity and CRVS
 
 <div class="monthly-story" markdown="1">
@@ -765,6 +787,20 @@ Mixx Togo had 3.12 million accounts at the end of June 2026, 56% of the mobile m
 **[Observatoire du marché des communications électroniques, tableau de bord au 3eme trimestre 2026](https://arcep.tg/wp-content/uploads/2026/12/Obs-marches_T3-2026.pdf)** — ARCEP Togo, 7 December 2026
 
 Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NSIA Invest via Moov Money</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Un nouveau marché pour les opérateurs téléphoniques](https://www.republicoftogo.com/toutes-les-rubriques/eco-finance/un-nouveau-marche-pour-les-operateurs-telephoniques)** — République Togolaise, 25 December 2026
+
+NSIA Invest via Moov Money: four mutual funds by USSD from 1,000 FCFA, up to 10 million a day.
 
 </div>
 

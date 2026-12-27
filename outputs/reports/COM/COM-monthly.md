@@ -1,11 +1,11 @@
 ---
 title: Comoros — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: COM
-ledger_rows: 25
+ledger_rows: 27
 not_held: 21
-record: 19b431ad22ee
+record: 9bba382d500a
 ---
 
 # News, Nov – Dec 2026
@@ -14,6 +14,8 @@ record: 19b431ad22ee
 
 <nav class="article-toc monthly-toc" aria-label="Sections in this report">
 <a href="#governance">Governance</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#finance">Finance</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -56,6 +58,20 @@ Comoros' national digital development agency, Anaden, and UNDP launched a Digita
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Director General of Posts, Telecommunications and ICT</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Appel à candidatures : recrutement du Directeur général des Postes, Télécommunications et TIC](https://mptent.technopole.km/actualite?slug=appel-a-candidatures-recrutement-du-directeur-general-des-postes-telecommunications-et-tic)** — Ministère des Postes, des Télécommunications, de l’Économie du Numérique (Comores), 24 December 2026
+
+Comoros opens applications for its director-general of posts, telecoms and ICT; closes 15 January 2027.
+
+</div>
+
+</div>
+
 ### Regional collaboration
 
 <div class="monthly-story" markdown="1">
@@ -83,6 +99,28 @@ The Comoros regulator ANRTIC and Senegal's ARTP signed a memorandum of understan
 **[Développement numérique: Said Mouniou Ahamada : « Nous avons fait le choix de faire confiance à l’expertise comorienne »](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/d%C3%A9veloppement-num%C3%A9rique-said-mouniou-ahamada-%C2%AB-nous-avons-fait-le-choix-de-faire-confiance-%C3%A0-l%E2%80%99expertise-comorienne-%C2%BB-.html)** — La Gazette des Comores, 23 December 2026
 
 Comoros' government datacentre now holds more than half of the administration's data, says the head of the digital agency. Local engineers also built a new state email service. The .km registry has been modernised.
+
+</div>
+
+</div>
+
+## Finance
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
+<a href="#new-investments">New investments</a>
+</nav>
+
+### New investments
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SPARK PHC Africa regional health programme, Comoros participation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa](https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa)** — World Bank Group, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+US$2.1bn regional programme for ten first states; Uganda first with US$410m incl. digital supply chains.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Africa — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: XAF
-ledger_rows: 229
+ledger_rows: 232
 not_held: 3
-record: 32d577312a30
+record: 88d23e8e7dd3
 ---
 
 # News, Nov – Dec 2026
@@ -1780,6 +1780,34 @@ Salience Consulting says it has mapped more than 241,000 km of working fibre bac
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel Africa and Vodacom infrastructure-sharing agreement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Network Sharing Between African Telecoms: A Win for Coverage or a Competition Risk?](https://techtrends.africa/network-sharing-between-african-telecoms/)** — TechTrends Africa, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+Analyst: sharing can widen rural coverage but needs wholesale access and coverage conditions.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN Group and Airtel Africa network-sharing agreements</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Network Sharing Between African Telecoms: A Win for Coverage or a Competition Risk?](https://techtrends.africa/network-sharing-between-african-telecoms/)** — TechTrends Africa, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -2951,6 +2979,20 @@ An opinion piece argues that African states take part in global decisions on AI,
 **[MEST Africa investit 300 000 $ dans Omaya Care, Rodium AI et Afriklang](https://www.wearetech.africa/fr/fils/breves/breves-simple/mest-africa-investit-300-000-dans-omaya-care-rodium-ai-et-afriklang)** — wearetech.africa, 18 December 2026
 
 MEST Africa announced US$300,000 in seed investment for three AI start-ups on 14 December 2026. They are Omaya Care, Rodium AI and Afriklang, from the first cohort of its AI Startup Program.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Seed to Series A progress of African start-ups funded in 2022</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Second Cheque Problem: Getting Follow-On Funding in Africa](https://techtrends.africa/getting-follow-on-funding-in-africa/)** — TechTrends Africa, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Only 10 of 105 African startups seeded in 2022 had raised a Series A 34 months later, per Condia.
 
 </div>
 
