@@ -4,7 +4,7 @@ compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 subject: dpi.pay
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; CAF; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 34d97bb8dec0
+record: d10be7f9891d
 ---
 
 # News, Nov – Dec 2026
@@ -2498,6 +2498,20 @@ I&M Bank is moving its trade finance operations onto a digital platform with Tra
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Equity Bank Kenya digital banking channels</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Equity Bank digital outage: How to withdraw money as online services face disruption](https://k24.digital/lifehacks/equity-bank-digital-outage-how-to-withdraw-money-as-online-services-face-disruption)** — K24 Digital, 26 December 2026
+
+Equity Bank Kenya acknowledged disruption to its digital banking services on 26 December 2026 and pointed customers to cash and card options. It did not give a cause or say when services would return.
+
+</div>
+
+</div>
+
 ## Lesotho
 
 <div class="monthly-story" markdown="1">
@@ -2661,6 +2675,20 @@ The Liberia Revenue Authority joined the central bank's instant payment system o
 **[UNDP expands partnerships with SCCEI and NIA to fuel digital, AI and innovation opportunities for MSMEs in developing countries](https://www.undp.org/policy-centre/seoul/news/undp-expands-partnerships-sccei-and-nia-fuel-digital-ai-and-innovation-opportunities-msmes-developing-countries)** — UNDP, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 The UNDP Seoul Policy Centre said on 17 December 2026 that it has new Korean partners for its small-business programme from 2027. In Liberia, a 2027–2029 project will help market traders and suppliers, particularly women, use digital payments. The amount of seed funding was not disclosed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Orange Money service disruptions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Liberia Orange services](https://status.pawapay.io/incidents/3k91wkgtnq8g)** — pawaPay (status page), 27 December 2026
+
+Payments company pawaPay reported an outage in its Orange Liberia deposit and payout gateways on 27 December 2026. The incident was still open when captured.
 
 </div>
 
@@ -3701,6 +3729,20 @@ A Federal High Court in Abuja ruled on 15 December 2026 on bank restrictions aft
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Oneremit outbound cross-border payments</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Oneremit processes over $200m in cross-border payments in 18 months](https://www.vanguardngr.com/2026/12/oneremit-processes-over-200m-in-cross-border-payments-in-18-months/)** — Vanguard, 25 December 2026
+
+Nigerian payments company Oneremit said it processed more than $200 million in outbound cross-border transactions in the 18 months to December 2026. It reported over 1,000 registered customers and businesses, with payouts to 41 countries and territories in 2026.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -4054,6 +4096,20 @@ A Senegalese panel on mobile money fraud heard that police receive thousands of 
 **[Jeux de grattage : « Wurus » et « Xeweul » arrivent avec LONASEPAY, la nouvelle plateforme de la LONASE](https://www.seneweb.com/fr/news/Societe/jeux-de-grattage-wurus-et-xeweul-arrivent-avec-lonasepay-la-nouvelle-plateforme-de-la-lonase_n_999007391.html)** — Seneweb, 25 December 2026
 
 Senegal's national lottery, LONASE, launched LONASEPAY in Thiès on 24 December 2026. The digital platform pays players their winnings, and the lottery says it will make payments faster and easier to trace.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SenTrésor state payments platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Finances publiques : Vers le basculement d’un Système intégré de gestion financière (Sigif)](https://lesoleil.sn/actualites/finances-publiques-vers-le-basculement-dun-systeme-integre-de-gestion-financiere-sigif/)** — Le Soleil, 27 December 2026
+
+Senegal's Treasury announced on 23 December 2026 a switch to the Sigif integrated financial management system on 4 January 2027. The Sen Trésor collection application is due in Thiès before the end of March 2027.
 
 </div>
 
@@ -4751,6 +4807,22 @@ The payment company pawaPay reported instability in Airtel, Yas and Vodacom serv
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Tanzania Yas and Vodacom services](https://status.pawapay.io/incidents/8099n852h7yk)** — pawaPay (status page), 27 December 2026
+
+Payments company pawaPay reported instability in Yas and Vodacom Tanzania services on 27 December 2026. It marked the incident resolved within minutes.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Tanzania Yas/Vodacom services](https://status.pawapay.io/incidents/3bdbk4l3xprb)** — pawaPay (status page), 27 December 2026
+
+Payments company pawaPay reported an outage in its Yas and Vodacom remittance gateways in Tanzania on 27 December 2026. The incident was still open when captured.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -5369,6 +5441,14 @@ pawaPay reported degraded performance in Zambia's NFS payment services from 22:2
 **[Performance degradation affecting MTN OpenAPI services](https://status.pawapay.io/incidents/jnlr6sx9fh9q)** — pawaPay (status page), 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
 pawaPay reported degraded MTN mobile money services in Cameroon, Ghana and Zambia on 24 December 2026, from 09:06 UTC. It marked the incident resolved at 16:23 the same day.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Zambia MTN services](https://status.pawapay.io/incidents/yqfxz2f7s70g)** — pawaPay (status page), 26 December 2026
+
+Payments company pawaPay reported instability in MTN Zambia services on 26 December 2026. It marked the incident resolved in under two hours.
 
 </div>
 

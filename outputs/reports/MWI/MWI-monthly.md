@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: MWI
 ledger_rows: 71
 not_held: 27
-record: 65eaf937ab99
+record: 89387283a9fe
 ---
 
 # News, Nov – Dec 2026
@@ -380,7 +380,7 @@ The Bankers Association of Malawi confirmed some malicious attacks on banks on 2
 
 **[NBS Bank hit by cyberattack](https://malawi24.com/2026/12/27/nbs-bank-hit-by-cyberattack/)** — Malawi24, 27 December 2026
 
-NBS Bank paused digital services 22 to 26 December 2026; one corporate account breached, inquiry continuing.
+Malawi's NBS Bank suspended some digital banking services from 22 to 26 December 2026 after detecting suspicious activity. Its preliminary investigation found one corporate account breached and no evidence that personal data was exposed.
 
 </div>
 

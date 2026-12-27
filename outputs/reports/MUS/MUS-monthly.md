@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: MUS
 ledger_rows: 69
 not_held: 6
-record: a4bcfc5aaf67
+record: 5efb02157176
 ---
 
 # News, Nov – Dec 2026
@@ -246,7 +246,7 @@ Mauritius's health minister told the National Assembly on 18 December 2026 that 
 
 **[Bilan des ministères : De la digitalisation des services publics aux défis de l’intelligence artificielle](https://lexpress.mu/s/de-la-digitalisation-des-services-publics-aux-defis-de-lintelligence-artificielle-566219)** — L'Express (Maurice), 27 December 2026
 
-Ministry's 2026 review: KOREK! app, AI strategy and laws passed; identity bill and AI law still pending.
+A year-end review says Mauritius's ICT ministry moved from strategy to delivery in 2026, citing the KOREK! app and digital driving licence. An identity management bill, AI legislation, cybercrime amendments and a forensic lab remain outstanding.
 
 </div>
 
@@ -658,7 +658,7 @@ Mauritius's National Cybersecurity Committee and CERT-MU have urged organisation
 
 **[CIM Financial Services victime d’un incident de cybersécurité – Des données de clients compromises](https://www.lemauricien.com/actualites/societe/cim-financial-services-victime-dun-incident-de-cybersecurite-des-donnees-de-clients-compromises/726681/)** — Le Mauricien, 26 December 2026
 
-Client data extracted from a system run by a technology provider; authorities informed, scale not stated.
+CIM Financial Services in Mauritius disclosed in December 2026 that client data was extracted. It came from a system run by a technology provider. The company says the incident is contained; it gave no client numbers.
 
 </div>
 
@@ -1048,7 +1048,7 @@ State Informatics Limited of Mauritius has signed an agreement with Link2Grow to
 
 **[Emploi : Ces métiers que l’intelligence artificielle pourrait rendre obsolètes](https://lexpress.mu/s/ces-metiers-que-lintelligence-artificielle-pourrait-rendre-obsoletes-566222)** — L'Express (Maurice), 27 December 2026
 
-HRDC survey: 48% of firms see tasks automated; about 41% of tasks potentially automatable within three years.
+Mauritius's Human Resource Development Council found 48% of surveyed firms already see simple tasks automated. Among 65 firms, about 41% of tasks could be automated within three years. Full studies are due in January 2027.
 
 </div>
 

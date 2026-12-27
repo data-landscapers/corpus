@@ -4,7 +4,7 @@ compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 subject: gov.legislate
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 1cfc4b5155cf
+record: 998a2199bbe6
 ---
 
 # News, Nov – Dec 2026
@@ -497,7 +497,7 @@ The Congolese group RPDH presented a report with Transparency International in B
 
 <div class="bulletin-item" markdown="1">
 
-**[Questions orales avec débat au Sénat : le gouvernement rassure face aux interpellations](https://www.adiac-congo.com/content/questions-orales-avec-debat-au-senat-le-gouvernement-rassure-face-aux-interpellations-172853)** — Les Dépêches de Brazzaville, 18 December 2026
+**[Questions orales avec débat au Sénat : le gouvernement rassure face aux interpellations](https://web.archive.org/web/20261219044327/https://www.adiac-congo.com/content/questions-orales-avec-debat-au-senat-le-gouvernement-rassure-face-aux-interpellations-172853)** — Les Dépêches de Brazzaville, 18 December 2026
 
 Congo's finance minister told the Senate that a platform to digitise local authority revenue collection is being developed (reported 18 December 2026). Automatic allocation of receipts is proposed by 2027. The communication minister also set out a four-part approach to online disinformation.
 
@@ -691,6 +691,28 @@ The Agence Congolaise de Presse reported on 17 December 2026 that a member of th
 **[RDC-ARPTIC : face aux divergences entre la Présidence et la Primature, les mouvements citoyens sollicitent l'arbitrage de Félix Tshisekedi](https://actualite.cd/2026/12/25/rdc-arptic-face-aux-divergences-entre-la-presidence-et-la-primature-les-mouvements)** — ACTUALITE.CD, 25 December 2026
 
 A coalition of citizen movements asked President Tshisekedi on 25 December 2026 to settle differences between Presidency and Prime Minister over the telecoms regulator, ARPTIC. It also wants the 2020 telecoms law revised in the National Assembly.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[ARPTIC: la Cour constitutionnelle lève les obstacles à l’application de la réforme](https://actualite.cd/2026/12/27/arptic-la-cour-constitutionnelle-leve-les-obstacles-lapplication-de-la-reforme)** — ACTUALITE.CD, 27 December 2026
+
+DR Congo's Constitutional Court ruled on 23 December 2026 that its May 2025 judgment does not affect the telecoms law or the creation of the ARPTIC regulator. The ruling clears the way for the authority to replace ARPTC.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Constitutional challenge to article 356 of the Digital Code (R.Const 2050)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Audiences — Baromètre constitutionnel](https://barometre-constitutionnel.com/audiences/)** — Baromètre constitutionnel, 27 December 2026
+
+Baromètre constitutionnel tracks the case lists of DR Congo's Constitutional Court, recording 24 hearings and 469 cases called. They include a challenge brought by the ARPTIC regulator against articles of the 2020 telecommunications law.
 
 </div>
 
@@ -1775,6 +1797,20 @@ Mauritius's health minister told the National Assembly on 18 December 2026 that 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic Identity Management Bill</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bilan des ministères : De la digitalisation des services publics aux défis de l’intelligence artificielle](https://lexpress.mu/s/de-la-digitalisation-des-services-publics-aux-defis-de-lintelligence-artificielle-566219)** — L'Express (Maurice), 27 December 2026
+
+A year-end review says Mauritius's ICT ministry moved from strategy to delivery in 2026, citing the KOREK! app and digital driving licence. An identity management bill, AI legislation, cybercrime amendments and a forensic lab remain outstanding.
+
+</div>
+
+</div>
+
 ## Morocco
 
 <div class="monthly-story" markdown="1">
@@ -2606,6 +2642,34 @@ Senegal's National Assembly sent the draft Advertising Code back to committee fo
 **[Rapport sur le projet de loi d’orientation n° 35/2026 relatif à la protection sociale](https://www.vie-publique.sn/documents/14626/rapport-projet-de-loi-35-2026-protection-sociale)** — Vie-Publique.sn (rapport de l’Assemblée nationale), 24 December 2026
 
 A Senegalese National Assembly committee unanimously adopted the social protection framework bill on 22 December 2026. The minister said the single registry identifies 1,645,000 vulnerable households, and members asked for safeguards for beneficiaries' data.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telecoms regulator penalty on Sonatel over an unapproved promotion</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[L’ARTP inflige une lourde sanction à Sonatel Orange : Les principaux motifs de la pénalité de 3,7 milliards de FCFA](https://www.seneweb.com/fr/news/Telecommunication/lartp-inflige-une-lourde-sanction-a-sonatel-orange-les-principaux-motifs-de-la-penalite-de-37-milliards-de-fcfa_n_999007497.html)** — Seneweb, 26 December 2026
+
+Senegal's telecoms regulator ARTP fined Sonatel 3.7 billion CFA francs, 0.63% of its 2025 turnover in the country. Seneweb reported in December 2026 that Sonatel sold an Orange data promotion without prior approval.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Customs Code reform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[DOUANES : La digitalisation, un levier de mobilisation des recettes](https://lesoleil.sn/actualites/douanes-la-digitalisation-un-levier-de-mobilisation-des-recettes/)** — Le Soleil, 27 December 2026
+
+Senegal's customs director general said on 23 December 2026 that its Gaindé system exchanges data with tax, land, Treasury and central bank systems. A customs code reform is to give paperless procedures a legal basis.
 
 </div>
 

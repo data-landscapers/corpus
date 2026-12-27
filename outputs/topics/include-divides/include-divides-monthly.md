@@ -4,7 +4,7 @@ compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 subject: include.divides
 places: AGO; BFA; CPV; CAF; CIV; COD; ERI; ETH; GHA; KEN; LBR; MLI; MUS; NAM; NGA; SEN; ZAF; SSD; SDN; TZA; ZWE
-record: a12418cb89b9
+record: 80e26984dff6
 ---
 
 # News, Nov – Dec 2026
@@ -301,6 +301,20 @@ GIFEC's chief executive, Rashid Tanko Computer, said GH¢45 million in the 2027 
 **[Policy Network on Digital Inclusion Session (IGF 2026 session report)](https://dig.watch/event/igf-2026/policy-network-on-digital-inclusion-session)** — Digital Watch Observatory, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 The internet governance forum's Policy Network on Digital Inclusion met in Nairobi on 17 December 2026, Diplo's AI-assisted report says. Speakers said current measures rely too heavily on network coverage and national averages. One case study was a digital learning project in Ghana's public libraries.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kpembe community Wi-Fi</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Free Wi-Fi for Kpembe as SLTF Deputy CEO boosts digital access for residents](https://www.myjoyonline.com/free-wi-fi-for-kpembe-as-sltf-deputy-ceo-boosts-digital-access-for-residents/)** — MyJoyOnline, 26 December 2026
+
+Four community Wi-Fi poles have been installed in Kpembe, in Ghana's Savannah Region, giving residents free internet access. The Deputy CEO of the Student Loan Trust Fund, Dr Salifu Hamid-Kanyiti, sponsored them.
 
 </div>
 

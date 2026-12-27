@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: ZMB
 ledger_rows: 88
 not_held: 26
-record: 56649e5b06d5
+record: 3d0e3cc6bfce
 ---
 
 # News, Nov – Dec 2026
@@ -522,7 +522,7 @@ Zambia's Ministry of Labour and Social Security says its official website has be
 
 **[Government Websites Hacked: ZCSA Confirms Breaches, Mwamba Alleges Staged Attacks](https://www.zambianeye.com/zambia-government-websites-hacked-zcsa-mwamba/)** — Zambian Eye, 26 December 2026
 
-Mwamba alleges, without evidence offered, that Zambia's government-website hacks were staged from within.
+The Zambia Cyber Security Agency confirmed on 25 December 2026 that several government websites were accessed and defaced without authorisation. Former diplomat Emmanuel Mwamba alleges the incidents were staged; no evidence for that has been offered.
 
 </div>
 
@@ -546,7 +546,7 @@ Zambia's cybersecurity agency is investigating a Christmas hack of government we
 
 **[Hacked auditor had warned government on cyber security](https://www.lusakatimes.com/2026/12/27/hacked-auditor-had-warned-government-on-cyber-security/)** — Lusaka Times, 27 December 2026
 
-Auditors flagged unpatched payroll database and missing IFMIS logs before Christmas defacement of six state sites.
+Zambia's Auditor General reported in October 2026 that the civil service payroll ran on an unsupported database no longer receiving security patches. Hackers defaced the office's website on Christmas Day; the audit finding did not concern the public websites.
 
 </div>
 
@@ -916,7 +916,7 @@ pawaPay reported degraded MTN mobile money services in Cameroon, Ghana and Zambi
 
 **[Performance degradation affecting Zambia MTN services](https://status.pawapay.io/incidents/yqfxz2f7s70g)** — pawaPay (status page), 26 December 2026
 
-pawaPay logs Zambia MTN instability on 26 December 2026, resolved in under two hours.
+Payments company pawaPay reported instability in MTN Zambia services on 26 December 2026. It marked the incident resolved in under two hours.
 
 </div>
 
@@ -1060,7 +1060,7 @@ The head of Zambia's SMART Zambia Institute urged young people to build technolo
 
 **[S4D Consulting seeks Architecture and Integration Engineer for Zambia's National Health Intelligence Center](https://bmpublishers.org/news/s4d-consulting-seeks-architecture-and-integration-engineer-for-zambias-national-health-intelligence-center/)** — BM Publishers News, 24 December 2026
 
-Job notice sets out Gates-backed platform design: eLMIS, SmartCare, DHIS2, NHIMA claims over HL7 FHIR R4.
+S4D Consulting is hiring an engineer in Lusaka to design Zambia's National Health Intelligence Center platform. The Gates Foundation supports the work. The platform will link logistics, patient, statistics and insurance claims systems using HL7 FHIR.
 
 </div>
 
@@ -1218,7 +1218,7 @@ Zambia's Public Protector has received ICT equipment and opened a toll-free comp
 
 **[Power outage disrupts ZAMRA online services](https://diggers.news/local/2026/12/27/power-outage-disrupts-zamra-online-services/)** — News Diggers, 27 December 2026
 
-Zambia's medicines regulator loses online services to a power outage from Christmas Day.
+The Zambia Medicines Regulatory Authority said a power outage disrupted its online services from 25 December 2026. It said its technical team was working to restore them on 26 December.
 
 </div>
 

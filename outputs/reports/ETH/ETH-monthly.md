@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: ETH
 ledger_rows: 85
 not_held: 5
-record: 984a4581d1a3
+record: 982104360855
 ---
 
 # News, Nov – Dec 2026
@@ -402,7 +402,7 @@ Safaricom's net income rose 35.9% to KES 58.2 billion in the six months to 30 Se
 
 **[Ethiopia: connectivity down 30%](https://geocables.com/cable-news/ethiopia-connectivity-drop-20261227)** — GeoCables, 27 December 2026
 
-Network measurements show 30% below normal after a drop from 09:30 UTC, still unrestored at seven hours; no cause given.
+GeoCables measured a drop of about 30% in Ethiopia's connectivity from 09:30 UTC on 27 December 2026. The fall had lasted seven hours at the time of capture, with some networks unreachable from outside.
 
 </div>
 
@@ -1302,7 +1302,7 @@ Ethiopia's innovation minister signed a directive in October 2026 on how startup
 
 **[Ethiopia targets stronger startup ecosystem to turn innovation into economic growth](https://techreviewafrica.com/news/9051/ethiopia-targets-stronger-startup-ecosystem-to-turn-innovation-into-economic-growth)** — Tech Review Africa, 27 December 2026
 
-Five-year startup priorities: Proclamation, finance, regional hubs, IP, procurement; 500 startups competed.
+Ethiopia's innovation minister set out five startup priorities for the next five years in December 2026. They include applying the Startup Proclamation, new financing instruments, regional innovation centres, intellectual property protection and access to public procurement.
 
 </div>
 

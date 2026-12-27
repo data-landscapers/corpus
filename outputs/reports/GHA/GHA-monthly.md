@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: GHA
 ledger_rows: 173
 not_held: 9
-record: 047f53385ea3
+record: 254cbe3fa5b7
 ---
 
 # News, Nov – Dec 2026
@@ -1822,7 +1822,7 @@ GTBank Ghana's mobile money service remained down on its app and short code on 2
 
 **[Mobile money transactions hit nearly GH¢5 trillion as MMFL rewards 107 agents and merchants](https://www.myjoyonline.com/mobile-money-transactions-hit-nearly-gh%c2%a25-trillion-as-mmfl-rewards-107-agents-and-merchants/)** — MyJoyOnline, 26 December 2026
 
-GH¢4.54tn moved in 2025 and about GH¢5tn in January to October 2026, with 583,000 agents and 27.1m active accounts.
+Ghana's mobile money transactions reached about GH¢5 trillion from January to October 2026, against GH¢4.54 trillion in the whole of 2025. MobileMoney Fintech Limited, citing Bank of Ghana data, reported 583,000 agents and 27.1 million active accounts.
 
 </div>
 
@@ -2176,7 +2176,7 @@ Ghana's police have begun testing drones to watch crowded markets in Accra, incl
 
 **[Ghana records over 1.1m international arrivals, 1.25m domestic visits in nine months](https://www.myjoyonline.com/ghana-records-over-1-1m-international-arrivals-1-25m-domestic-visits-in-nine-months/)** — MyJoyOnline, 27 December 2026
 
-Operators urged onto GTIS licensing platform and e-payment of the 1% levy; 1.12m arrivals to September.
+Ghana had 1.12 million international arrivals from January to September 2026, up 19% year on year. The tourism authority urged operators to register and license through its online information system.
 
 </div>
 
@@ -2852,7 +2852,7 @@ The internet governance forum's Policy Network on Digital Inclusion met in Nairo
 
 **[Free Wi-Fi for Kpembe as SLTF Deputy CEO boosts digital access for residents](https://www.myjoyonline.com/free-wi-fi-for-kpembe-as-sltf-deputy-ceo-boosts-digital-access-for-residents/)** — MyJoyOnline, 26 December 2026
 
-Four Wi-Fi poles in a Savannah Region community, paid for personally by the Student Loan Trust Fund's deputy CEO.
+Four community Wi-Fi poles have been installed in Kpembe, in Ghana's Savannah Region, giving residents free internet access. The Deputy CEO of the Student Loan Trust Fund, Dr Salifu Hamid-Kanyiti, sponsored them.
 
 </div>
 

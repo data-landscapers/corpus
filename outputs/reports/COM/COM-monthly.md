@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: COM
 ledger_rows: 28
 not_held: 21
-record: 84a0af9aeeca
+record: 93f3ffbb0333
 ---
 
 # News, Nov – Dec 2026
@@ -116,7 +116,7 @@ Comoros' government datacentre now holds more than half of the administration's 
 
 **[Tavel Le Mzé retrouve la liberté, mais l’affaire reste ouverte](https://lagazettedescomores.com/sport/tavel-le-mzé-retrouve-la-liberté,-mais-l’affaire-reste-ouverte-.html)** — La Gazette des Comores, 25 December 2026
 
-Fomboni court frees Facebook page administrator after two days; defamation case sent back over procedure.
+A court in Comoros freed Facebook page administrator Tavel Le Mzé on 23 December 2026, after two days in custody. It returned the defamation case to the prosecutor, ruling that it should have been brought as a press offence.
 
 </div>
 

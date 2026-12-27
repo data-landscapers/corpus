@@ -4,7 +4,7 @@ compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 subject: infra.cybersec
 places: DZA; AGO; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GMB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 5e1d37b70eca
+record: d9d83064f520
 ---
 
 # News, Nov – Dec 2026
@@ -1156,6 +1156,20 @@ Standard Chartered Kenya paused access to its SC Shilingi money market fund plat
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Theft from a money transfer company through its M-PESA short codes</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Two Chinese nationals arrested over suspected Sh91.8 million M-Pesa fraud](https://www.the-star.co.ke/news/2026-12-25-two-chinese-nationals-arrested-over-suspected-sh918m-m-pesa-fraud)** — The Star, 25 December 2026
+
+Kenyan detectives arrested two Chinese nationals over Sh91.8 million lost from a company's M-Pesa accounts. The money transfer firm's short codes were accessed without authorisation in November 2026.
+
+</div>
+
+</div>
+
 ## Lesotho
 
 <div class="monthly-story" markdown="1">
@@ -1380,6 +1394,20 @@ The Bankers Association of Malawi confirmed some malicious attacks on banks on 2
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cyberattack on NBS Bank, December 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NBS Bank hit by cyberattack](https://malawi24.com/2026/12/27/nbs-bank-hit-by-cyberattack/)** — Malawi24, 27 December 2026
+
+Malawi's NBS Bank suspended some digital banking services from 22 to 26 December 2026 after detecting suspicious activity. Its preliminary investigation found one corporate account breached and no evidence that personal data was exposed.
+
+</div>
+
+</div>
+
 ## Mali
 
 <div class="monthly-story" markdown="1">
@@ -1513,6 +1541,20 @@ Mauritius is setting up an advisory task force on cyber threats to critical infr
 **[Strengthening Preparedness and Response Against Cyber Threats](https://gis.govmu.org/gis/?page_id=4022&id=3442)** — Government Information Service (Mauritius), 23 December 2026
 
 Mauritius's National Cybersecurity Committee and CERT-MU have urged organisations and the public to stay alert to cyber threats. They also asked sector regulators to issue or reinforce cybersecurity guidelines.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CIM Financial Services client-data incident</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CIM Financial Services victime d’un incident de cybersécurité – Des données de clients compromises](https://www.lemauricien.com/actualites/societe/cim-financial-services-victime-dun-incident-de-cybersecurite-des-donnees-de-clients-compromises/726681/)** — Le Mauricien, 26 December 2026
+
+CIM Financial Services in Mauritius disclosed in December 2026 that client data was extracted. It came from a system run by a technology provider. The company says the incident is contained; it gave no client numbers.
 
 </div>
 
@@ -2645,13 +2687,21 @@ The Africa Cyber Hub in Lomé is recruiting a director general, according to a D
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Claimed ransomware breach of the West African Development Bank (BOAD), Lome</p>
+<p class="monthly-story__name">Ransomware incident at the West African Development Bank (BOAD), Lome</p>
 
 <div class="bulletin-item" markdown="1">
 
 **[Le groupe de cybercriminels LockBit revendique une attaque contre la BOAD](https://techs.tg/2026/12/25/le-groupe-de-cybercriminels-lockbit-revendique-une-attaque-contre-la-boad/)** — Techs.tg, 25 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 The ransomware group LockBit listed the West African Development Bank on its leak site on 24 December 2026, claiming 257 GB of data. Techs.tg reports that the intrusion has not been independently confirmed.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Communiqué officiel de la BOAD relatif à un incident de cybersécurité](https://www.boad.org/fr/notre-actualite/salle-de-presse/boad-communique-incident-cybersecurite-decembre-2026/)** — Banque Ouest Africaine de Développement (BOAD), 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+The West African Development Bank (BOAD) confirmed on 26 December 2026 a ransomware incident with unauthorised disclosure of data. It said critical systems were under closer monitoring while it investigated the scope and origin.
 
 </div>
 
@@ -2751,13 +2801,45 @@ Zambia's Cyber Security Agency warned in December 2026 of CastleRAT malware infe
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Labour ministry website compromise</p>
+<p class="monthly-story__name">Government website compromises, December 2026</p>
 
 <div class="bulletin-item" markdown="1">
 
 **[Labour ministry website hacked](https://diggers.news/local/2026/12/25/labour-ministry-website-hacked/)** — News Diggers, 25 December 2026
 
 Zambia's Ministry of Labour and Social Security says its official website has been hacked, News Diggers reported on 25 December 2026. It has told the public to disregard content published there.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government Websites Hacked: ZCSA Confirms Breaches, Mwamba Alleges Staged Attacks](https://www.zambianeye.com/zambia-government-websites-hacked-zcsa-mwamba/)** — Zambian Eye, 26 December 2026
+
+The Zambia Cyber Security Agency confirmed on 25 December 2026 that several government websites were accessed and defaced without authorisation. Former diplomat Emmanuel Mwamba alleges the incidents were staged; no evidence for that has been offered.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Hackers hijack govt websites in term-limit protest](https://diggers.news/local/2026/12/26/hackers-hijack-govt-websites-in-term-limit-protest/)** — News Diggers, 26 December 2026
+
+Zambia's Cyber Security Agency confirmed that several government websites carried unauthorised protest messages. It urged institutions using WordPress to fix weaknesses and add multifactor sign-in.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[‘This is not vandalism. This is a protest,’ Hackers target Zambian govt websites in protest over presidential term limits](https://www.zambiamonitor.com/this-is-not-vandalism-this-is-a-protest-hackers-target-zambian-govt-websites-in-protest-over-presidential-term-limits/)** — Zambia Monitor, 26 December 2026
+
+Zambia's cybersecurity agency is investigating a Christmas hack of government websites, State House among them. The intruders posted protests against moves to remove presidential term limits.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Hacked auditor had warned government on cyber security](https://www.lusakatimes.com/2026/12/27/hacked-auditor-had-warned-government-on-cyber-security/)** — Lusaka Times, 27 December 2026
+
+Zambia's Auditor General reported in October 2026 that the civil service payroll ran on an unsupported database no longer receiving security patches. Hackers defaced the office's website on Christmas Day; the audit finding did not concern the public websites.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: MAR
 ledger_rows: 153
 not_held: 11
-record: c88b77ab867d
+record: 3915196cf103
 ---
 
 # News, Nov – Dec 2026
@@ -1390,7 +1390,7 @@ Summarised under [Data protection](#data-protection).
 
 **[حرب على “السلايتية” في المدارس](https://assabah.ma/?p=972985)** — Assabah, 25 December 2026
 
-Fès attendance platform to add named lists of strike and sit-in participants in second phase.
+Fès's provincial education directorate is moving to a digital platform to record attendance and absence among teachers and staff, Assabah reported in December 2026. A second phase would add named lists of people taking part in strikes and sit-ins.
 
 </div>
 
@@ -1858,7 +1858,7 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 **[Morocco’s Treasury and Redal face suspected cyberattacks](https://hnews.ma/en/120337/)** — HNEWS, 26 December 2026
 
-Redal customer portal refuses connections; neither utility nor Treasury has explained; no breach established.
+The customer portal of Redal, the Rabat-area water and electricity utility, was unavailable on 26 December 2026. Cyberattacks on Redal and the General Treasury had been reported the day before, but neither had commented and no intrusion was established.
 
 </div>
 
@@ -1992,7 +1992,7 @@ The Fès-Meknès regional council approved a regional company for digital develo
 
 **["الداخلية" تتجه إلى إحداث شركات للرقمنة والذكاء الترابي في جهات المملكة](https://www.hespress.com/%d8%a7%d9%84%d8%af%d8%a7%d8%ae%d9%84%d9%8a%d8%a9-%d8%aa%d8%aa%d8%ac%d9%87-%d8%a5%d9%84%d9%89-%d8%a5%d8%ad%d8%af%d8%a7%d8%ab-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d9%84%d9%84%d8%b1%d9%82%d9%85%d9%86%d8%a9-1861356.html)** — Hespress, 26 December 2026
 
-Interior ministry model statute gives regional digital companies e-services, AI, data platforms and data centres.
+Morocco's interior ministry has sent regional councils a model statute for a digital development company in each region, Hespress reported in December 2026. The companies' remit covers e-services, AI, data platforms, 5G support and data centres.
 
 </div>
 
@@ -2234,7 +2234,7 @@ Summarised under [AI](#ai).
 
 **[تلاعبات في قيم واردات بـ 200 مليار](https://assabah.ma/973464.html)** — Assabah, 26 December 2026
 
-Over 4,000 import declarations flagged for undervaluation; MAD 2bn in extra duties, press sources say.
+Morocco's customs administration uses AI risk analysis to select import declarations for review, Assabah reported in December 2026. Over 4,000 went for value checks. MAD 2 billion in extra duties has been claimed.
 
 </div>
 
@@ -2308,7 +2308,7 @@ Maroc Telecom signed to buy all of Dataprotect, a Moroccan cybersecurity firm, t
 
 **[ضعف التجميع المحلي يختبر جدوى رفع رسوم استيراد الهواتف الذكية بالمغرب](https://www.hespress.com/%d8%b6%d8%b9%d9%81-%d8%a7%d9%84%d8%aa%d8%ac%d9%85%d9%8a%d8%b9-%d8%a7%d9%84%d9%85%d8%ad%d9%84%d9%8a-%d9%8a%d8%ae%d8%aa%d8%a8%d8%b1-%d8%ac%d8%af%d9%88%d9%89-%d8%b1%d9%81%d8%b9-%d8%b1%d8%b3%d9%88%d9%85-1861082.html)** — Hespress, 26 December 2026
 
-Duty on finished handsets goes to 10% in January; assembly-kit imports only MAD 287,222 in H1 2026.
+Morocco's import duty on finished smartphones is due to rise from 2.5% to 10% on 1 January 2027. Hespress reported that imports of assembly kits for local production were only MAD 287,222 in the first half of 2026.
 
 </div>
 
@@ -2322,7 +2322,7 @@ Duty on finished handsets goes to 10% in January; assembly-kit imports only MAD 
 
 **[Morocco engages offshoring industry on competitiveness, AI and job creation](https://techreviewafrica.com/news/9050/morocco-engages-offshoring-industry-on-competitiveness-ai-and-job-creation)** — Tech Review Africa, 27 December 2026
 
-Ministry and outsourcing federation discuss offshoring offer in force since July 2025 and AI's effect on skills.
+Morocco's minister for AI and digital transition discussed offshoring competitiveness with the outsourcing federation FMES in December 2026. Topics included the Offshoring Morocco offer in force since July 2025, AI's effect on the work and future skills.
 
 </div>
 

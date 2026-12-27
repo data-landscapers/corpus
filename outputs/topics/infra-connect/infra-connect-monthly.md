@@ -3,8 +3,8 @@ title: Connectivity — News, November – December 2026
 compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 subject: infra.connect
-places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 55158894861e
+places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: d7c5e1f8ee7f
 ---
 
 # News, Nov – Dec 2026
@@ -49,6 +49,8 @@ record: 55158894861e
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gabon">Gabon</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#gambia">Gambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -322,6 +324,20 @@ NuRAN Wireless reported in a Form 6-K of 12 November 2026 that rural 2G-to-4G up
 **[Télécom Bénin : vers une fusion entre Moov Africa et l’opérateur télécoms national](https://www.agenceecofin.com/actualites-numerique/2312-144662-telecom-benin-vers-une-fusion-entre-moov-africa-et-l-operateur-telecoms-national)** — Agence Ecofin, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
 
 Maroc Telecom announced an agreement with Benin for Moov Africa Benin to buy and absorb SBIN, the state operator behind the Celtiis brand. The Moroccan group would hold 61% of the combined company.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Roaming agreement with Côte d'Ivoire</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire and Benin sign free roaming agreement to improve cross-border mobile communications](https://techreviewafrica.com/news/9053/cote-divoire-and-benin-sign-free-roaming-agreement-to-improve-cross-border-mobile-communications)** — Tech Review Africa, 27 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+
+Côte d'Ivoire's and Benin's telecoms regulators signed a memorandum to apply the ECOWAS roaming regulation between the two countries. It takes effect from 1 March 2027, following a meeting in Cotonou in December 2026.
 
 </div>
 
@@ -687,6 +703,14 @@ GeoCables measurements show internet connectivity in Chad falling by 75% for abo
 **[Chad: internet down for 70 min](https://geocables.com/cable-news/chad-connectivity-drop-20261224)** — GeoCables, 24 December 2026
 
 Internet connectivity in Chad fell from 14:20 UTC on 24 December 2026, according to GeoCables measurements. The share of networks answering dropped by 80%, and service returned after 70 minutes. No cause was given.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Chad: internet down for 48 min](https://geocables.com/cable-news/chad-connectivity-drop-20261226)** — GeoCables, 26 December 2026
+
+Internet connectivity in Chad fell by 81% for about 48 minutes on 26 December 2026, according to GeoCables network measurements. No cause was given.
 
 </div>
 
@@ -1136,6 +1160,35 @@ Vodafone Egypt's sustainability report puts infrastructure investment at EGP 18.
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regulator's quarterly count of areas with poor mobile call quality</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[تعرف على شبكات المحمول الأكثر تأثرًا بانقطاع المكالمات](https://www.youm7.com/story/2026/12/27/تعرف-على-شبكات-المحمول-الأكثر-تأثرًا-بانقطاع-المكالمات/7670379)** — Youm7, 27 December 2026
+
+Egypt's telecoms regulator found call-quality problems in 10 areas for WE, nine for Etisalat, four for Orange and two for Vodafone in the third quarter of 2026. It did not name the districts.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regulator's quarterly mobile data speed measurements</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وي وفودافون واتصالات وأورنج.. مقارنة سرعة الإنترنت بين شركات المحمول الأربع](https://www.youm7.com/story/2026/12/27/وي-وفودافون-واتصالات-وأورنج-مقارنة-سرعة-الإنترنت-بين-شركات-المحمول/7670339)** — Youm7, 27 December 2026
+
+All four Egyptian mobile operators raised average download speeds in the third quarter of 2026, the telecoms regulator reported. WE averaged 82 Mbps, Vodafone 70, Etisalat 67 and Orange 52.
+
+</div>
+
+</div>
+
 ## Equatorial Guinea
 
 <div class="monthly-story" markdown="1">
@@ -1311,6 +1364,20 @@ Safaricom's net income rose 35.9% to KES 58.2 billion in the six months to 30 Se
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National connectivity drops (GeoCables measurement)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopia: connectivity down 30%](https://geocables.com/cable-news/ethiopia-connectivity-drop-20261227)** — GeoCables, 27 December 2026
+
+GeoCables measured a drop of about 30% in Ethiopia's connectivity from 09:30 UTC on 27 December 2026. The fall had lasted seven hours at the time of capture, with some networks unreachable from outside.
+
+</div>
+
+</div>
+
 ## Gabon
 
 <div class="monthly-story" markdown="1">
@@ -1352,6 +1419,22 @@ Canal+ Telecom Gabon said on 4 December 2026 that its fibre network reaches over
 **[TNT : le projet gabonais de télévision numérique toujours confronté au défi du financement](https://www.gabonreview.com/tnt-le-projet-gabonais-de-television-numerique-toujours-confronte-au-defi-du-financement/)** — GabonReview, 11 December 2026
 
 Gabon's digital terrestrial television project with African Union Communications still lacked financing on 10 December 2026. The plan covers 37 transmission sites and would take at least two and a half years.
+
+</div>
+
+</div>
+
+## Gambia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Outages on the Netpage network (GeoCables measurement)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gambia: 58% of the Netpage Company network went silent for 63 min](https://geocables.com/cable-news/gambia-operator-outage-20261226)** — GeoCables, 26 December 2026
+
+GeoCables measured 14 of 24 normally online Netpage addresses in The Gambia failing to respond from 13:15 UTC on 26 December 2026. The network came back after 63 minutes.
 
 </div>
 
@@ -1925,6 +2008,28 @@ Data Matrix reported on 6 November 2026 that one gigabyte of mobile data in Leso
 **[Lesotho: 20% of the Econet Telecom Lesotho network is not responding](https://geocables.com/cable-news/lesotho-operator-outage-20261222)** — GeoCables, 22 December 2026
 
 Part of Econet Telecom Lesotho's network stopped responding on 22 December 2026, GeoCables measurements show. At worst, 20 of 41 usually reachable addresses were affected, and eight were still down after 19 hours.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lesotho: 54% of the Econet Telecom Lesotho network went silent for 24 h](https://geocables.com/cable-news/lesotho-operator-outage-20261225)** — GeoCables, 25 December 2026
+
+GeoCables measured 21 of 39 normally online Econet Telecom Lesotho addresses failing to respond from 25 December 2026. The network came back after 24 hours, and no cause was established.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National connectivity drops (GeoCables measurement)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lesotho: connectivity down 59% for 2 h](https://geocables.com/cable-news/lesotho-connectivity-drop-20261227)** — GeoCables, 27 December 2026
+
+GeoCables measured a 59% fall in answering networks in Lesotho for about two hours on 27 December 2026. No cause has been established.
 
 </div>
 

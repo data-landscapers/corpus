@@ -4,7 +4,7 @@ compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 subject: capacity.training
 places: DZA; AGO; BEN; BFA; BDI; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; SWZ; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 9dbd96ebe7e1
+record: 02c020f57bdd
 ---
 
 # News, Nov – Dec 2026
@@ -628,6 +628,20 @@ Egypt's communications ministry and Healthcare Authority trained 108 authority l
 **[المعهد القومي للاتصالات يطلق مستوى جديدا من برنامج "سفراء الذكاء الاصطناعي"](https://www.maspero.eg/economy/2026/12/26/1017411/%D8%A7%D9%84%D9%85%D8%B9%D9%87%D8%AF-%D8%A7%D9%84%D9%82%D9%88%D9%85%D9%8A-%D9%84%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%8A%D8%B7%D9%84%D9%82-%D9%85%D8%B3%D8%AA%D9%88%D9%89-%D8%AC%D8%AF%D9%8A%D8%AF%D8%A7-%D9%85%D9%86-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D8%B3%D9%81%D8%B1%D8%A7%D8%A1-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A)** — National Media Authority (Maspero), 26 December 2026
 
 Egypt's National Telecommunication Institute added a safe and responsible AI level to its AI Ambassadors programme. It covers data protection, privacy, ethics and checking AI output, and registration closes on 9 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Artificial Intelligence Programme for Judicial Leaders</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[محكمة النقض ووزارة الاتصالات والأكاديمية الوطنية للتدريب تطلق «برنامج الذكاء الاصطناعي للقيادات القضائية»](https://www.youm7.com/story/2026/12/27/محكمة-النقض-ووزارة-الاتصالات-والأكاديمية-الوطنية-للتدريب-تطلق-«برنامج-الذكاء/7670712)** — Youm7, 27 December 2026
+
+Egypt's Court of Cassation, ICT ministry and National Training Academy began an AI programme for judicial leaders in December 2026. It covers generative AI, governance, data protection, bias and human oversight.
 
 </div>
 
@@ -1963,6 +1977,20 @@ Sonatel and Schneider Electric agreed in Dakar on 18 December 2026 to train youn
 **[Google and Elba Hope Foundation Launch $1 Million AI Initiative for African Creators](https://www.techinafrica.com/google-and-elba-hope-foundation-launch-1-million-ai-initiative-for-african-creators/)** — Tech In Africa, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
 Google and the Elba Hope Foundation launched a USD 1 million initiative, Tech In Africa reported on 27 November 2026. About 1,000 creative professionals get access to the Gemini assistant and other AI tools. They are in Nigeria, Ghana, Kenya, South Africa and Sierra Leone. It was announced at Google's Africa Cloud Summit in Johannesburg, on a date not stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Learn2Earn digital freelancing programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[120 university students graduate from Sierra Leone’s Learn2Earn Programme to pursue online work](https://techreviewafrica.com/news/9046/120-university-students-graduate-from-sierra-leones-learn2earn-programme-to-pursue-online-work)** — Tech Review Africa, 27 December 2026
+
+Sierra Leone's Learn2Earn digital freelancing programme has graduated 120 university students from its third and fourth cohorts. The communication ministry runs the four-week course with support from UNICEF and the International Trade Centre.
 
 </div>
 

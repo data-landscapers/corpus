@@ -4,7 +4,7 @@ compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 subject: tech.industry
 places: DZA; BEN; BWA; CMR; CPV; CIV; COD; EGY; GNQ; SWZ; ETH; GMB; GIN; KEN; MDG; MAR; NAM; NGA; RWA; SEN; SLE; ZAF; TGO; TUN; ZMB; ZWE
-record: 9ea5edda0153
+record: a6a605ffba3b
 ---
 
 # News, Nov – Dec 2026
@@ -593,6 +593,34 @@ Maroc Telecom has signed to acquire Dataprotect, a Moroccan cybersecurity firm, 
 **[اتصالات المغرب تستحوذ على "داتابروتيكت" المتخصصة في الأمن السيبراني](https://www.hespress.com/%d8%a7%d8%aa%d8%b5%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d8%aa%d8%b3%d8%aa%d8%ad%d9%88%d8%b0-%d8%b9%d9%84%d9%89-%d8%af%d8%a7%d8%aa%d8%a7%d8%a8%d8%b1%d9%88%d8%aa%d9%8a%d9%83-1860263.html)** — Hespress, 23 December 2026
 
 Maroc Telecom signed to buy all of Dataprotect, a Moroccan cybersecurity firm, taking 75% at completion and the rest over five years. No price was disclosed. The deal still needs approval, including from the Competition Council.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Import duty on finished smartphones (Finance Law 60.26)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ضعف التجميع المحلي يختبر جدوى رفع رسوم استيراد الهواتف الذكية بالمغرب](https://www.hespress.com/%d8%b6%d8%b9%d9%81-%d8%a7%d9%84%d8%aa%d8%ac%d9%85%d9%8a%d8%b9-%d8%a7%d9%84%d9%85%d8%ad%d9%84%d9%8a-%d9%8a%d8%ae%d8%aa%d8%a8%d8%b1-%d8%ac%d8%af%d9%88%d9%89-%d8%b1%d9%81%d8%b9-%d8%b1%d8%b3%d9%88%d9%85-1861082.html)** — Hespress, 26 December 2026
+
+Morocco's import duty on finished smartphones is due to rise from 2.5% to 10% on 1 January 2027. Hespress reported that imports of assembly kits for local production were only MAD 287,222 in the first half of 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Renewed offshoring offer and specialised territorial hubs</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Morocco engages offshoring industry on competitiveness, AI and job creation](https://techreviewafrica.com/news/9050/morocco-engages-offshoring-industry-on-competitiveness-ai-and-job-creation)** — Tech Review Africa, 27 December 2026
+
+Morocco's minister for AI and digital transition discussed offshoring competitiveness with the outsourcing federation FMES in December 2026. Topics included the Offshoring Morocco offer in force since July 2025, AI's effect on the work and future skills.
 
 </div>
 

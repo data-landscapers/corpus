@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: ZAF
 ledger_rows: 203
 not_held: 14
-record: 9c78c4bbbb41
+record: 9cefa249ab7c
 ---
 
 # News, Nov – Dec 2026
@@ -488,7 +488,7 @@ President Ramaphosa appointed Lebogang Stroom to chair South Africa's Informatio
 
 **[Chetty v Duze (2026-139986) \[2026\] ZAKZDHC 94 (8 December 2026)](https://www3.saflii.org/za/cases/ZAKZDHC/2026/94.html)** — SAFLII (High Court of South Africa, KwaZulu-Natal Local Division, Durban), 8 December 2026
 
-Final interdict: patient's consent to share records with a TV show did not cover his doctor's TikTok videos.
+On 8 December 2026 the KwaZulu-Natal High Court interdicted a cardiologist who posted a patient's medical information. Consent to share records with a television programme did not cover his TikTok videos.
 
 </div>
 
@@ -496,7 +496,7 @@ Final interdict: patient's consent to share records with a TV show did not cover
 
 **[Cardiologist ordered to remove TikTok videos about ex-patient amid medical negligence dispute](https://www.citizen.co.za/news/cardiologist-tiktok-videos-interdict-medical-negligence/)** — The Citizen, 27 December 2026
 
-KZN High Court bars a cardiologist from disclosing a former patient's medical data in TikTok videos.
+The KwaZulu-Natal High Court ordered a cardiologist to remove TikTok videos about a former patient. It held that he had no lawful basis to disclose the patient's medical information, in a judgment of 8 December 2026.
 
 </div>
 

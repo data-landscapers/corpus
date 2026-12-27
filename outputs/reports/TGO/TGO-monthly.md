@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: TGO
 ledger_rows: 78
 not_held: 12
-record: 8fedcd5b8ff6
+record: ea54a38b8356
 ---
 
 # News, Nov – Dec 2026
@@ -582,7 +582,7 @@ The ransomware group LockBit listed the West African Development Bank on its lea
 
 **[Communiqué officiel de la BOAD relatif à un incident de cybersécurité](https://www.boad.org/fr/notre-actualite/salle-de-presse/boad-communique-incident-cybersecurite-decembre-2026/)** — Banque Ouest Africaine de Développement (BOAD), 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-BOAD's own communiqué: ransomware plus data disclosure seen on external sources; scope and origin under investigation.
+The West African Development Bank (BOAD) confirmed on 26 December 2026 a ransomware incident with unauthorised disclosure of data. It said critical systems were under closer monitoring while it investigated the scope and origin.
 
 </div>
 

@@ -4,7 +4,7 @@ compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 subject: tech.ai
 places: DZA; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 532f5ade8d87
+record: 115cde8297b4
 ---
 
 # News, Nov – Dec 2026
@@ -796,6 +796,20 @@ Egypt published its National Quantum Technology Strategy for 2027 to 2030, with 
 **[Egypt considers AI system for responding to online risks to children](https://techacrossafrica.com/2026/12/07/egypt-considers-ai-system-for-responding-to-online-risks-to-children/)** — Tech Across Africa, 7 December 2026
 
 An Egyptian parliamentary committee has approved a proposal to study an AI platform that identifies online risks to children, Tech Across Africa reported on 7 December 2026. MP Zeinab Bashier's proposal includes human review and excludes private and encrypted communications. A feasibility study and pilot would come before any general rollout.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Foreign ministry working group on artificial intelligence</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الخارجية يعقد الاجتماع الأول لمجموعة العمل المعنية بملف الذكاء الاصطناعي](https://www.youm7.com/story/2026/12/27/وزير-الخارجية-يعقد-الاجتماع-الأول-لمجموعة-العمل-المعنية-بملف-الذكاء/7670927)** — Youm7, 27 December 2026
+
+Egypt's foreign ministry held the first meeting of its artificial intelligence working group on 27 December 2026. The group is to build a single institutional position and train diplomats on AI governance, data protection and digital sovereignty.
 
 </div>
 
@@ -1709,6 +1723,20 @@ State Informatics Limited of Mauritius has signed an agreement with Link2Grow to
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Generative AI use and task automation, Human Resource Development Council survey</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Emploi : Ces métiers que l’intelligence artificielle pourrait rendre obsolètes](https://lexpress.mu/s/ces-metiers-que-lintelligence-artificielle-pourrait-rendre-obsoletes-566222)** — L'Express (Maurice), 27 December 2026
+
+Mauritius's Human Resource Development Council found 48% of surveyed firms already see simple tasks automated. Among 65 firms, about 41% of tasks could be automated within three years. Full studies are due in January 2027.
+
+</div>
+
+</div>
+
 ## Morocco
 
 <div class="monthly-story" markdown="1">
@@ -1855,6 +1883,20 @@ Morocco's digital transition minister told the Chamber of Councillors about a th
 
 </div>
 
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Customs artificial-intelligence risk-analysis project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[تلاعبات في قيم واردات بـ 200 مليار](https://assabah.ma/973464.html)** — Assabah, 26 December 2026
+
+Morocco's customs administration uses AI risk analysis to select import declarations for review, Assabah reported in December 2026. Over 4,000 went for value checks. MAD 2 billion in extra duties has been claimed.
+
+</div>
 
 </div>
 
@@ -2029,6 +2071,34 @@ A UNESCO-backed project will map the risks AI poses to 13- to 17-year-olds in Ni
 **[Dataphyte debuts KolaBit to help African publishers track AI crawlers](https://www.vanguardngr.com/2026/12/dataphyte-debuts-kolabit-to-help-african-publishers-track-ai-crawlers/)** — Vanguard, 20 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Dataphyte Foundation launched KolaBit, a tool that records automated crawler visits to African publishers' websites, Vanguard reported on 20 December 2026. The records are intended to support copyright claims and licensing talks with AI developers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Crowwe Inna SI business assistant</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Crowwe unveils multilingual AI assistant to support small businesses](https://www.vanguardngr.com/2026/12/crowwe-unveils-multilingual-ai-assistant-to-support-small-businesses/)** — Vanguard, 25 December 2026
+
+Nigerian platform Crowwe has introduced Inna SI, an AI business assistant that works in six Nigerian languages. It can prepare payments for small businesses, but the user must enter a PIN to complete them.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ValueMart and Sorveo AI video surveillance</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ValueMart Deploys AI to Combat Retail Theft](https://www.thisdaylive.com/2026/12/26/valuemart-deploys-ai-to-combat-retail-theft/)** — ThisDay, 26 December 2026
+
+Abuja retailer ValueMart is piloting Sorveo's AI video surveillance in two supermarkets. The system includes watchlist alerts that identify persons of interest across both outlets.
 
 </div>
 
@@ -2964,6 +3034,14 @@ Opposition MP Zivai Mhetu asked Parliament to waive fines issued by Harare's AI-
 
 </div>
 
+
+<div class="bulletin-item" markdown="1">
+
+**[Harare traffic cameras record nearly 7 million traffic offences since introduction – police](https://www.newzimbabwe.com/harare-traffic-cameras-record-nearly-7-million-traffic-offences-since-introduction-police/)** — NewZimbabwe, 27 December 2026
+
+Zimbabwe police said Harare's smart traffic system had recorded close to seven million offences as of 22 December 2026. Cameras cover 20 sites, a national roll-out is planned, and motorists may appeal to police.
+
+</div>
 
 </div>
 

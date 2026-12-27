@@ -4,7 +4,7 @@ compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 subject: digital.localgov
 places: AGO; BEN; BFA; BDI; CMR; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; GIN; KEN; MDG; MWI; MLI; MRT; MAR; MOZ; NAM; NGA; SOM; ZAF; SDN; UGA
-record: c80c6a34d11c
+record: 4a2d52ed43a2
 ---
 
 # News, Nov – Dec 2026
@@ -865,6 +865,20 @@ A Nigerian index of digital governance in the 36 states, launched on 21 December
 **[Osun: Adeleke orders electronic registration of commercial vehicles](https://www.vanguardngr.com/2026/12/osun-adeleke-orders-electronic-registration-of-commercial-vehicles/)** — Vanguard, 24 December 2026
 
 Osun State's governor has ordered electronic registration of all commercial transport operators and vehicles, in a statement issued on 24 December 2026. Electronic payment of daily operating levies will be enforced once enrolment is complete.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Gombe State Judiciary e-affidavit platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gombe judiciary introduces E-affidavit platform to end queues, curb fraud](https://www.vanguardngr.com/2026/12/gombe-judiciary-introduces-e-affidavit-platform-to-end-queues-curb-fraud/)** — Vanguard, 25 December 2026
+
+The Gombe State Judiciary in Nigeria introduced an electronic affidavit platform in December 2026. Accredited law firms and business centres start applications, Commissioners for Oaths approve them remotely, and QR codes allow verification.
 
 </div>
 

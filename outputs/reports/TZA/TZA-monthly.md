@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: TZA
 ledger_rows: 103
 not_held: 4
-record: c4cd842b9a1e
+record: b803d11e85af
 ---
 
 # News, Nov – Dec 2026
@@ -1156,7 +1156,7 @@ The payment company pawaPay reported instability in Airtel, Yas and Vodacom serv
 
 **[Performance degradation affecting Tanzania Yas and Vodacom services](https://status.pawapay.io/incidents/8099n852h7yk)** — pawaPay (status page), 27 December 2026
 
-Yas and Vodacom instability in Tanzania flagged and marked resolved within minutes on 27 December 2026.
+Payments company pawaPay reported instability in Yas and Vodacom Tanzania services on 27 December 2026. It marked the incident resolved within minutes.
 
 </div>
 
@@ -1164,7 +1164,7 @@ Yas and Vodacom instability in Tanzania flagged and marked resolved within minut
 
 **[Performance degradation affecting Tanzania Yas/Vodacom services](https://status.pawapay.io/incidents/3bdbk4l3xprb)** — pawaPay (status page), 27 December 2026
 
-Tanzania Yas and Vodacom remittance gateways out on 27 December 2026; still open at capture.
+Payments company pawaPay reported an outage in its Yas and Vodacom remittance gateways in Tanzania on 27 December 2026. The incident was still open when captured.
 
 </div>
 
@@ -1558,7 +1558,7 @@ Tanzania's water minister ordered the Tanga water authority to remove faulty pre
 
 **[Mfumo mpya kunasa madereva wanaosinzia, waliochoka](https://www.mwananchi.co.tz/mw/habari/kitaifa/mfumo-mpya-kunasa-madereva-wanaosinzia-waliochoka-11261590)** — Mwananchi, 26 December 2026
 
-New vehicle monitoring system live from 25 December, with driver-facing cameras and a police speed link.
+Tanzania's land transport regulator brought a new vehicle tracking and monitoring system into use on 25 December 2026. It supports in-vehicle video that can detect tired or drowsy drivers, and links to police speed monitoring.
 
 </div>
 

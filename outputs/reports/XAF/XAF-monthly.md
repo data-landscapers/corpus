@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: XAF
 ledger_rows: 239
 not_held: 3
-record: 6effe9d1551c
+record: 33e4141f2347
 ---
 
 # News, Nov – Dec 2026
@@ -638,7 +638,7 @@ BTW Media reports that it found no final minutes or vote count for AFRINIC's mem
 
 **[AFRINIC Court Tracker: 102 Cases, 95 on the Page](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-court-tracker-102-cases-95-page-tm416)** — BTW Media, 25 December 2026
 
-AFRINIC's court tracker data holds 102 cases while its static page text says 95.
+AFRINIC's public court tracker showed two totals on 25 December 2026. Its data file held 102 cases, while the page text served before scripts ran said 95.
 
 </div>
 
@@ -1090,7 +1090,7 @@ AFRINIC ratified a policy on moving IPv4 addresses to other regions in February 
 
 **[AFRINIC Ratified Policies: Deadlines, No Implementation Dates](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-ratified-policies-awaiting-implementation-tm476)** — BTW Media, 26 December 2026
 
-All six ratified AFRINIC policies still awaiting implementation on 26 December 2026; some deadlines long passed.
+A 26 December 2026 capture of AFRINIC's policy register showed all six ratified policies still awaiting implementation. Some of the linked proposals set deadlines that passed as far back as 2022.
 
 </div>
 
@@ -2478,7 +2478,7 @@ AfricaNenda's second bulletin, dated 21 December 2026, reports five private sect
 
 **[Quand l’argent devient une frontière — Le Comesa face au défi des paiements africains](https://www.lapresse.tn/2026/12/27/quand-largent-devient-une-frontiere-le-comesa-face-au-defi-des-paiements-africains/)** — La Presse, 27 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-Intra-COMESA exports 14.6bn USD in 2025; Tunisia's sales to the bloc 958.54m; Malawi-Zambia retail payment pilot.
+A La Presse feature puts exports among COMESA countries at about $14.6 billion in 2025, with money transfer still a barrier. It describes local-currency retail payments being piloted between Malawi and Zambia.
 
 </div>
 
@@ -2595,6 +2595,8 @@ In a LinkedIn essay of mid-December 2026, analyst Magdalene Kariuki argues that 
 <div class="bulletin-item" markdown="1">
 
 **[Who Holds Africa's Health Data? | Dr Jean Kaseya At The @ForeignPolicy Health Forum](https://youtube.com/watch?v=LR6OxKGqEtc)** — Africa Centres for Disease Control and Prevention, 26 December 2026
+
+Africa CDC Director General Jean Kaseya discussed a continental framework for health data governance at a Foreign Policy forum recorded in September 2026. The session covered government leadership, data protection law and connecting partners to one national system.
 
 </div>
 

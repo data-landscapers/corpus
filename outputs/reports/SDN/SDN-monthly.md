@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: SDN
 ledger_rows: 70
 not_held: 5
-record: c7264b065878
+record: 9b5f1656b052
 ---
 
 # News, Nov – Dec 2026
@@ -968,7 +968,7 @@ Sudan's Baldna portal is run by the Ministry of Digital Transformation and Commu
 
 **[السجل المدني يطلق حملة لتسجيل المواليد وحماية حقوق الأطفال](https://almasarnews.com/47048-2/)** — المسار نيوز, 26 November 2026
 
-Omdurman registry resumes birth certificates and national numbers, with records reaching back to 1929.
+Sudan's civil registry in Omdurman has resumed issuing birth certificates and national numbers. Its complex has been rehabilitated. Staff draw on records dating back to 1929. A birth registration campaign is under way with two ministries.
 
 </div>
 

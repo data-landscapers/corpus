@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: SEN
 ledger_rows: 133
 not_held: 2
-record: 66e6840380a6
+record: e2cb5748e504
 ---
 
 # News, Nov – Dec 2026
@@ -270,7 +270,7 @@ A Senegalese National Assembly committee unanimously adopted the social protecti
 
 **[L’ARTP inflige une lourde sanction à Sonatel Orange : Les principaux motifs de la pénalité de 3,7 milliards de FCFA](https://www.seneweb.com/fr/news/Telecommunication/lartp-inflige-une-lourde-sanction-a-sonatel-orange-les-principaux-motifs-de-la-penalite-de-37-milliards-de-fcfa_n_999007497.html)** — Seneweb, 26 December 2026
 
-ARTP fines Sonatel 3.7bn FCFA, 0.63% of 2025 Senegal turnover, for an unapproved 24 GB data promotion.
+Senegal's telecoms regulator ARTP fined Sonatel 3.7 billion CFA francs, 0.63% of its 2025 turnover in the country. Seneweb reported in December 2026 that Sonatel sold an Orange data promotion without prior approval.
 
 </div>
 
@@ -284,7 +284,7 @@ ARTP fines Sonatel 3.7bn FCFA, 0.63% of 2025 Senegal turnover, for an unapproved
 
 **[DOUANES : La digitalisation, un levier de mobilisation des recettes](https://lesoleil.sn/actualites/douanes-la-digitalisation-un-levier-de-mobilisation-des-recettes/)** — Le Soleil, 27 December 2026
 
-Customs chief cites home-built Gaindé, links to tax, Treasury and BCEAO, and a code reform to back paperless steps.
+Senegal's customs director general said on 23 December 2026 that its Gaindé system exchanges data with tax, land, Treasury and central bank systems. A customs code reform is to give paperless procedures a legal basis.
 
 </div>
 
@@ -654,7 +654,7 @@ Startup Medias analysed on 4 December 2026 the financing still needed for Senega
 
 **[Appui à l’énergie et à l’agriculture : La Bad débloque 196,7 milliards de FCFA en faveur du Sénégal](https://lesoleil.sn/actualites/appui-a-lenergie-et-a-lagriculture-la-bad-debloque-1967-milliards-de-fcfa-en-faveur-du-senegal/)** — Le Soleil, 25 December 2026
 
-AfDB's EUR 300m budget loan is conditional on reforms including adjusted e-money taxation and fiscal marking.
+The African Development Bank approved a EUR 300 million loan to Senegal, announced on 22 December 2026. Attached reforms change the taxation of electronic money. They also introduce fiscal marking through an amending finance law.
 
 </div>
 
@@ -1354,7 +1354,7 @@ Senegal's national lottery, LONASE, launched LONASEPAY in Thiès on 24 December 
 
 **[Finances publiques : Vers le basculement d’un Système intégré de gestion financière (Sigif)](https://lesoleil.sn/actualites/finances-publiques-vers-le-basculement-dun-systeme-integre-de-gestion-financiere-sigif/)** — Le Soleil, 27 December 2026
 
-Treasury sets 4 January 2027 switch to integrated financial system; Sen Trésor to reach Thiès by end of Q1 2027.
+Senegal's Treasury announced on 23 December 2026 a switch to the Sigif integrated financial management system on 4 January 2027. The Sen Trésor collection application is due in Thiès before the end of March 2027.
 
 </div>
 
@@ -1666,7 +1666,7 @@ Senegal's universal health coverage agency, SNCSU, launched the Sunu CSU app on 
 
 **[INVESTISSEMENT PUBLIC : Le numérique pour renforcer l’efficacité des projets](https://lesoleil.sn/actualites/investissement-public-le-numerique-pour-renforcer-lefficacite-des-projets/)** — Le Soleil, 27 December 2026
 
-DGPPE platform has ministries file investment projects online for appraisal before budgeting; built in-house.
+Senegal's planning directorate has set up an online platform where ministries register investment projects for appraisal before budgeting. Its director said on 23 December 2026 that it was built and is hosted with national expertise.
 
 </div>
 

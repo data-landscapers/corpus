@@ -4,7 +4,7 @@ compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 subject: data.geospatial
 places: DZA; AGO; BEN; BDI; CMR; CIV; COD; EGY; ETH; GMB; GHA; KEN; LBR; LBY; MDG; MLI; MRT; MUS; MAR; NAM; NGA; RWA; STP; SEN; SYC; SOM; SSD; TGO; TUN
-record: 2ce53a96484f
+record: a44005e988e6
 ---
 
 # News, Nov – Dec 2026
@@ -236,6 +236,21 @@ A developer in the Democratic Republic of Congo presented a web platform for for
 **[تدير 4 أقمار صناعية وتراقب المحاصيل والمدن الجديدة بدقة 70 سم.. كيف توظف وكالة الفضاء المصرية التكنولوجيا لدعم التنمية؟](https://www.elbalad.news/7202181)** — صدى البلد, 2 December 2026
 
 An Egyptian Space Agency official said the agency runs four satellites and uses their imagery to monitor farmland, crop condition and new cities. He said it offers African states imagery at resolutions down to 70 centimetres. It is also developing a satellite with several of them for farm and climate monitoring.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Irrigation ministry satellite and AI monitoring of Nile and canal encroachments</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الرى: تطبيقات رقمية حديثة لرصد التعديات على نهر النيل والترع](https://www.youm7.com/story/2026/12/27/وزير-الرى-تطبيقات-رقمية-حديثة-لرصد-التعديات-على-نهر-النيل/7669929)** — Youm7, 27 December 2026
+
+Egypt's irrigation ministry says it uses AI and satellite imagery to detect encroachments on the Nile and canals. Minister Hani Sewilam reviewed the work, part of the ministry's Water 2.0 plan, in December 2026.
 
 </div>
 

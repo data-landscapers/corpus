@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: LBR
 ledger_rows: 60
 not_held: 6
-record: 24d8ae7a437b
+record: d4861b96f583
 ---
 
 # News, Nov – Dec 2026
@@ -604,7 +604,7 @@ The UNDP Seoul Policy Centre said on 17 December 2026 that it has new Korean par
 
 **[Performance degradation affecting Liberia Orange services](https://status.pawapay.io/incidents/3k91wkgtnq8g)** — pawaPay (status page), 27 December 2026
 
-pawaPay reports an outage in Orange Liberia deposit and payout gateways on 27 December 2026; open at capture.
+Payments company pawaPay reported an outage in its Orange Liberia deposit and payout gateways on 27 December 2026. The incident was still open when captured.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: DZA
 ledger_rows: 91
 not_held: 6
-record: 733d5e49a9fb
+record: 5f4b881593f9
 ---
 
 # News, Nov – Dec 2026
@@ -1114,7 +1114,7 @@ Algeria's water ministry plans to extend SCADA remote supervision across hydraul
 
 **[إطلاق الدفتر الوطني لمتابعة الحمل وتطبيق "حملي DZ"](https://www.echoroukonline.com/%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d8%a7%d9%84%d8%af%d9%81%d8%aa%d8%b1-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a-%d9%84%d9%85%d8%aa%d8%a7%d8%a8%d8%b9%d8%a9-%d8%a7%d9%84%d8%ad%d9%85%d9%84-%d9%88%d8%aa%d8%b7)** — Echorouk El Yawmi, 27 December 2026
 
-National pregnancy record and Hamli DZ app give women a digital medical file and reminders.
+Algeria's health ministry launched a national pregnancy follow-up record and the Hamli DZ app on 27 December 2026. The app gives women access to their digital medical file, reminders and a directory of maternity services.
 
 </div>
 
@@ -1470,7 +1470,7 @@ Summarised under [Innovation ecosystem](#innovation-ecosystem).
 
 **[مركز ابتكار "بمعايير عالمية" في الجزائر](https://www.echoroukonline.com/%d9%85%d8%b1%d9%83%d8%b2-%d8%a7%d8%a8%d8%aa%d9%83%d8%a7%d8%b1-%d8%a8%d9%85%d8%b9%d8%a7%d9%8a%d9%8a%d8%b1-%d8%b9%d8%a7%d9%84%d9%85%d9%8a%d8%a9-%d9%81%d9%8a-%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%a6)** — Echorouk El Yawmi, 27 December 2026
 
-Algiers innovation centre at Hussein Dey under way: fab lab, prototyping and co-working for start-ups.
+Algeria's startup community ASEC is fitting out an innovation centre at Hussein Dey in Algiers, with a fabrication lab, prototyping workshop and co-working space. Minister Noureddine Ouadah inspected progress on 27 December 2026.
 
 </div>
 

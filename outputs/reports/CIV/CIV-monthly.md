@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: CIV
 ledger_rows: 117
 not_held: 9
-record: 2457b76174c0
+record: fa8a90a3d62c
 ---
 
 # News, Nov – Dec 2026
@@ -160,7 +160,7 @@ A Public Citizen review examines the data sharing agreements 17 countries signed
 
 **[Afrobaromètre Round 11 : Ce que pensent les Ivoiriens de l'information, du numérique et du modèle de développement](https://www.fratmat.info/article/2647474/economie/afrobarometre-round-11-ce-que-pensent-les-ivoiriens-de-linformation-du-numerique-et-du-modele-de-developpement)** — Fraternite Matin, 25 December 2026
 
-Afrobarometer: 46% of Ivorians worry about data protection and online fraud; 74% use phones to get online.
+Afrobarometer found that 46% of Ivorians worry about data protection and online fraud. The survey of 1,200 adults, fielded from 14 to 23 September 2026, also found that 74% use phones to get online.
 
 </div>
 
@@ -296,7 +296,7 @@ West Africa's regional exchange, BRVM, and the Rwanda Stock Exchange signed a me
 
 **[Côte d’Ivoire and Benin sign free roaming agreement to improve cross-border mobile communications](https://techreviewafrica.com/news/9053/cote-divoire-and-benin-sign-free-roaming-agreement-to-improve-cross-border-mobile-communications)** — Tech Review Africa, 27 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
 
-ARTCI and ARCEP Benin sign ECOWAS roaming MoU; cheaper cross-border tariffs due 1 March 2027.
+Côte d'Ivoire's and Benin's telecoms regulators signed a memorandum to apply the ECOWAS roaming regulation between the two countries. It takes effect from 1 March 2027, following a meeting in Cotonou in December 2026.
 
 </div>
 

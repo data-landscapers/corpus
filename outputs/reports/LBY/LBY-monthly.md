@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: LBY
 ledger_rows: 66
 not_held: 3
-record: 94ed7839466c
+record: dfafa6731198
 ---
 
 # News, Nov – Dec 2026
@@ -196,7 +196,7 @@ Libya's finance minister met the team handling cooperation with Egypt on 23 Dece
 
 **[بداية من الاثنين المقبل.. مدينة الحمامات تحتضن قمّة إقليمية جزائرية تونسية ليبية حول الأمن الذكي وإدارة المخاطر والأزمات](https://www.alchourouk.com/article/%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D8%AB%D9%86%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%85%D8%A7%D8%AA-%D8%AA%D8%AD%D8%AA%D8%B6%D9%86-%D9%82%D9%85%D9%91%D8%A9-%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A%D8%A9-%D8%AA%D9%88%D9%86%D8%B3%D9%8A%D8%A9-%D9%84%D9%8A%D8%A8%D9%8A%D8%A9-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%B0%D9%83%D9%8A-%D9%88%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D8%AE%D8%A7%D8%B7%D8%B1-%D9%88%D8%A7%D9%84%D8%A3%D8%B2%D9%85%D8%A7%D8%AA)** — Al Chourouk, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XNA/XNA-monthly.html" title="XNA">North Africa</a>
 
-Algeria-Tunisia-Libya summit on smart security, AI and crisis management, Hammamet, 28-30 December 2026.
+Hammamet is due to host an Algerian, Tunisian and Libyan smart security summit from 28 to 30 December 2026. The Arab Scientific Cooperation Council and universities are organising it. AI and crisis management are on the programme.
 
 </div>
 

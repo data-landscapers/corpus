@@ -4,7 +4,7 @@ compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 subject: gov.protect
 places: DZA; BEN; BWA; BFA; BDI; CMR; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MAR; MOZ; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 3625b28c3458
+record: 912a70704ac8
 ---
 
 # News, Nov – Dec 2026
@@ -325,6 +325,20 @@ Côte d'Ivoire's regulator ARTCI will start on-site data protection inspections 
 **[Data Sharing Agreements Under Trump’s Bilateral Global Health Deals: A 17-Country Review](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/)** — Public Citizen, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 A Public Citizen review examines the data sharing agreements 17 countries signed under bilateral health deals with the United States. It finds that 12 give the US government access to privileged national health data systems. Five expressly allow access to de-identified data on individuals.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public concern about personal data and online fraud (Afrobarometer)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Afrobaromètre Round 11 : Ce que pensent les Ivoiriens de l'information, du numérique et du modèle de développement](https://www.fratmat.info/article/2647474/economie/afrobarometre-round-11-ce-que-pensent-les-ivoiriens-de-linformation-du-numerique-et-du-modele-de-developpement)** — Fraternite Matin, 25 December 2026
+
+Afrobarometer found that 46% of Ivorians worry about data protection and online fraud. The survey of 1,200 adults, fielded from 14 to 23 September 2026, also found that 74% use phones to get online.
 
 </div>
 
@@ -1557,6 +1571,28 @@ South Africa's National Assembly recommended Lebogang Stroom to chair the Inform
 **[Ramaphosa appoints Stroom to chair Information Regulator](https://techcentral.co.za/ramaphosa-appoints-stroom-information-regulator-chair/)** — TechCentral, 22 December 2026
 
 President Ramaphosa appointed Lebogang Stroom to chair South Africa's Information Regulator, the regulator said on 22 December 2026. Siya Seer Hlongwa joins full time and Keletso Lefothane part time.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">High Court interdict on disclosure of patient information on social media (Chetty v Duze)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Chetty v Duze (2026-139986) \[2026\] ZAKZDHC 94 (8 December 2026)](https://www3.saflii.org/za/cases/ZAKZDHC/2026/94.html)** — SAFLII (High Court of South Africa, KwaZulu-Natal Local Division, Durban), 8 December 2026
+
+On 8 December 2026 the KwaZulu-Natal High Court interdicted a cardiologist who posted a patient's medical information. Consent to share records with a television programme did not cover his TikTok videos.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cardiologist ordered to remove TikTok videos about ex-patient amid medical negligence dispute](https://www.citizen.co.za/news/cardiologist-tiktok-videos-interdict-medical-negligence/)** — The Citizen, 27 December 2026
+
+The KwaZulu-Natal High Court ordered a cardiologist to remove TikTok videos about a former patient. It held that he had no lawful basis to disclose the patient's medical information, in a judgment of 8 December 2026.
 
 </div>
 

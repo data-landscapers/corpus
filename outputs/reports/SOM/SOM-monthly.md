@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: SOM
 ledger_rows: 49
 not_held: 1
-record: 07c5be61b84d
+record: 5798bdc73c83
 ---
 
 # News, Nov – Dec 2026
@@ -252,7 +252,7 @@ IGAD telecommunications and ICT ministers met in Djibouti in December 2026 to co
 
 **[Somalia joins IGAD member states in endorsing four regional digital integration frameworks](https://techreviewafrica.com/news/9044/somalia-joins-igad-member-states-in-endorsing-four-regional-digital-integration-frameworks)** — Tech Review Africa, 27 December 2026
 
-Somalia commits to finishing cybersecurity regulations and offers to host the next IGAD technical meeting.
+Somalia endorsed four IGAD regional digital integration instruments at an ICT ministerial meeting in Djibouti. It committed to completing its cybersecurity regulations and offered to host the next technical meeting.
 
 </div>
 
@@ -576,7 +576,7 @@ Somalia's National Payment System processed US$2.79 billion in January to Novemb
 
 **[Wasaaradda Ganacsiga Soomaaliya oo fududeysay diiwaangelinta ganacsiyada yaryar](https://www.hiiraan.com/news/2026/Dec/wararka_maanta26-195951.htm)** — Hiiraan Online, 26 December 2026
 
-Notarised document dropped for sole traders from 26 Dec 2026; applications go through ebusiness.gov.so.
+Somalia's Ministry of Commerce and Industry said sole traders no longer need a notarised document to register a business from 26 December 2026. Applications are filed online through ebusiness.gov.so.
 
 </div>
 

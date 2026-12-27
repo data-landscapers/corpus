@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: GMB
 ledger_rows: 36
 not_held: 2
-record: e7e264ad9aa2
+record: 9c5ce2f02679
 ---
 
 # News, Nov – Dec 2026
@@ -144,7 +144,7 @@ The African Development Bank posted an expression of interest on 6 November 2026
 
 **[Gambia: 58% of the Netpage Company network went silent for 63 min](https://geocables.com/cable-news/gambia-operator-outage-20261226)** — GeoCables, 26 December 2026
 
-14 of 24 normally online addresses stopped responding on 26 December 2026; all back after 63 minutes.
+GeoCables measured 14 of 24 normally online Netpage addresses in The Gambia failing to respond from 13:15 UTC on 26 December 2026. The network came back after 63 minutes.
 
 </div>
 

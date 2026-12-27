@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: EGY
 ledger_rows: 182
 not_held: 27
-record: a5e5437daf84
+record: 74a447828cfe
 ---
 
 # News, Nov – Dec 2026
@@ -1102,7 +1102,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[تعرف على شبكات المحمول الأكثر تأثرًا بانقطاع المكالمات](https://www.youm7.com/story/2026/12/27/تعرف-على-شبكات-المحمول-الأكثر-تأثرًا-بانقطاع-المكالمات/7670379)** — Youm7, 27 December 2026
 
-Call-quality trouble areas in Q3 2026: WE 10, Etisalat 9, Orange 4, Vodafone 2; districts not named.
+Egypt's telecoms regulator found call-quality problems in 10 areas for WE, nine for Etisalat, four for Orange and two for Vodafone in the third quarter of 2026. It did not name the districts.
 
 </div>
 
@@ -1116,7 +1116,7 @@ Call-quality trouble areas in Q3 2026: WE 10, Etisalat 9, Orange 4, Vodafone 2; 
 
 **[وي وفودافون واتصالات وأورنج.. مقارنة سرعة الإنترنت بين شركات المحمول الأربع](https://www.youm7.com/story/2026/12/27/وي-وفودافون-واتصالات-وأورنج-مقارنة-سرعة-الإنترنت-بين-شركات-المحمول/7670339)** — Youm7, 27 December 2026
 
-NTRA Q3 2026 download averages: WE 82 Mbps, Vodafone 70, Etisalat 67, Orange 52; data trouble areas by operator.
+All four Egyptian mobile operators raised average download speeds in the third quarter of 2026, the telecoms regulator reported. WE averaged 82 Mbps, Vodafone 70, Etisalat 67 and Orange 52.
 
 </div>
 
@@ -1798,7 +1798,7 @@ Summarised under [Public debate and participation in policymaking](#public-debat
 
 **[«الصحى المصرى» يطلق تطبيقا إلكترونيا لمتابعة تدريب أطباء البورد وإجراء الاختبارات](https://www.youm7.com/story/2026/12/26/«الصحى-المصرى»-يطلق-تطبيقا-إلكترونيا-لمتابعة-تدريب-أطباء-البورد-وإجراء/7669284)** — Youm7, 26 December 2026
 
-Egyptian Board doctors get an app-based logbook, assessment and e-learning system.
+The Egyptian Health Council launched an information system in December 2026 for doctors training for the Egyptian Board. Its mobile app offers an electronic logbook, trainer assessment, online learning and exam reminders.
 
 </div>
 
@@ -1812,7 +1812,7 @@ Egyptian Board doctors get an app-based logbook, assessment and e-learning syste
 
 **[حصاد التموين 2026.. منظومة رقمية لمتابعة مخزون السلع الاستراتيجية](https://www.youm7.com/story/2026/12/26/حصاد-التموين-2026-منظومة-رقمية-لمتابعة-مخزون-السلع-الاستراتيجية/7668988)** — Youm7, 26 December 2026
 
-Unified system maps strategic commodity stocks across supply-ministry companies and warehouses.
+Egypt's supply ministry reported a new system for tracking stocks of strategic commodities in its 2026 year-end review. Built with the cabinet's information centre, it links companies, branches and warehouses, with an interactive map and demand forecasting.
 
 </div>
 
@@ -1826,7 +1826,7 @@ Unified system maps strategic commodity stocks across supply-ministry companies 
 
 **[هشام ستيت: منظومة إلكترونية للتنبؤ بالاحتياجات الطبية لضمان استدامة سلاسل الإمداد](https://www.youm7.com/story/2026/12/26/هشام-ستيت-منظومة-إلكترونية-للتنبؤ-بالاحتياجات-الطبية-لضمان-استدامة-سلاسل/7669132)** — Youm7, 26 December 2026
 
-Health bodies to log future medical needs in a forecasting system the buyer is preparing.
+Egypt's Unified Procurement Authority said in December 2026 that it is preparing an electronic system to forecast medical needs. Health bodies would enter their requirements for the following year so that supply can be planned ahead.
 
 </div>
 
@@ -2184,7 +2184,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[ودعاً للمحررات الورقية.. منظومة جديدة للتحول الرقمي في نيابات المرور](https://www.youm7.com/story/2026/12/27/ودعاً-للمحررات-الورقية-منظومة-جديدة-للتحول-الرقمي-في-نيابات-المرور/7670569)** — Youm7, 27 December 2026
 
-Bareedi delivers traffic clearance certificates from 1 January 2027; police units verify fine payment online.
+Egypt's Public Prosecution is to send traffic clearance certificates electronically through the Bareedi digital post box from 1 January 2027. The change ends printed documents in that part of the traffic prosecution workflow.
 
 </div>
 
@@ -2520,7 +2520,7 @@ An Egyptian parliamentary committee has approved a proposal to study an AI platf
 
 **[وزير الخارجية يعقد الاجتماع الأول لمجموعة العمل المعنية بملف الذكاء الاصطناعي](https://www.youm7.com/story/2026/12/27/وزير-الخارجية-يعقد-الاجتماع-الأول-لمجموعة-العمل-المعنية-بملف-الذكاء/7670927)** — Youm7, 27 December 2026
 
-First meeting on 27 December 2026; Abdelatty wants trained diplomats and a voice in global AI rule-making.
+Egypt's foreign ministry held the first meeting of its artificial intelligence working group on 27 December 2026. The group is to build a single institutional position and train diplomats on AI governance, data protection and digital sovereignty.
 
 </div>
 
@@ -2974,7 +2974,7 @@ Egypt's National Telecommunication Institute added a safe and responsible AI lev
 
 **[محكمة النقض ووزارة الاتصالات والأكاديمية الوطنية للتدريب تطلق «برنامج الذكاء الاصطناعي للقيادات القضائية»](https://www.youm7.com/story/2026/12/27/محكمة-النقض-ووزارة-الاتصالات-والأكاديمية-الوطنية-للتدريب-تطلق-«برنامج-الذكاء/7670712)** — Youm7, 27 December 2026
 
-Cassation judges start an AI programme covering governance, bias, privacy and human oversight.
+Egypt's Court of Cassation, ICT ministry and National Training Academy began an AI programme for judicial leaders in December 2026. It covers generative AI, governance, data protection, bias and human oversight.
 
 </div>
 
@@ -3080,7 +3080,7 @@ Summarised under [Data Exchange](#data-exchange).
 
 **[السكة الحديد تتيح حجز تذاكر السفر لذوي الهمم ومرافقيهم إلكترونيًا](https://www.youm7.com/story/2026/12/26/السكة-الحديد-تتيح-حجز-تذاكر-السفر-لذوي-الهمم-ومرافقيهم-إلكترونيًا/7664599)** — Youm7, 26 December 2026
 
-Disabled rail passengers can book online, with tickets checked against ID and services card.
+Egyptian National Railways opened online and app booking in December 2026 to passengers with disabilities and their companions. Tickets are checked against the national ID and the integrated services card.
 
 </div>
 
@@ -3130,7 +3130,7 @@ Summarised under [Public debate and participation in policymaking](#public-debat
 
 **[وزير الرى: تطبيقات رقمية حديثة لرصد التعديات على نهر النيل والترع](https://www.youm7.com/story/2026/12/27/وزير-الرى-تطبيقات-رقمية-حديثة-لرصد-التعديات-على-نهر-النيل/7669929)** — Youm7, 27 December 2026
 
-Machine learning on satellite imagery flags encroachments on the Nile and canals; engineers to be trained.
+Egypt's irrigation ministry says it uses AI and satellite imagery to detect encroachments on the Nile and canals. Minister Hani Sewilam reviewed the work, part of the ministry's Water 2.0 plan, in December 2026.
 
 </div>
 

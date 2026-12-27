@@ -4,7 +4,7 @@ compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 subject: dpi.id
 places: AGO; BEN; BWA; BFA; CPV; COM; COG; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 961cc3161004
+record: 932b315ceaaf
 ---
 
 # News, Nov – Dec 2026
@@ -1305,6 +1305,20 @@ A researcher presented flaws in the passport, visa and border systems of six cou
 **[Work begins on BonafID, a shared identity service for research and education institutions across Africa](https://wacren.net/en/news/work-begins-on-bonafid-a-shared-identity-service-for-research-and-education-institutions-across-africa/)** — WACREN, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 WACREN, Eko-Konnect and DAASI International have started work on BonafID. It is an open-source shared identity service for research and education bodies. The National Open University of Nigeria will lead the pilot, and a Togo pilot is planned.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Federal Capital Territory police order on hotel CCTV and guest identification</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Police Order Hotels, Hospitality Establishments to Install Functional CCTV Systems to Strengthen Security at Their Facilities](https://www.thisdaylive.com/2026/12/27/police-order-hotels-hospitality-establishments-to-install-functional-cctv-systems-to-strengthen-security-at-their-facilities/)** — ThisDay, 27 December 2026
+
+The police commissioner for Nigeria's Federal Capital Territory ordered hotels and short-let operators to run working CCTV. They must also verify and record guests against government-issued identification.
 
 </div>
 

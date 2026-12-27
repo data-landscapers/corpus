@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: BEN
 ledger_rows: 92
 not_held: 4
-record: 8f8b331f94d2
+record: 77ee25c9c566
 ---
 
 # News, Nov – Dec 2026
@@ -538,7 +538,7 @@ Maroc Telecom announced an agreement with Benin for Moov Africa Benin to buy and
 
 **[Côte d’Ivoire and Benin sign free roaming agreement to improve cross-border mobile communications](https://techreviewafrica.com/news/9053/cote-divoire-and-benin-sign-free-roaming-agreement-to-improve-cross-border-mobile-communications)** — Tech Review Africa, 27 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
 
-ARTCI and ARCEP Benin sign ECOWAS roaming MoU; cheaper cross-border tariffs due 1 March 2027.
+Côte d'Ivoire's and Benin's telecoms regulators signed a memorandum to apply the ECOWAS roaming regulation between the two countries. It takes effect from 1 March 2027, following a meeting in Cotonou in December 2026.
 
 </div>
 

@@ -4,7 +4,7 @@ compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 subject: include.access
 places: DZA; AGO; BEN; BFA; CPV; CAF; TCD; COM; CIV; DJI; COD; EGY; SWZ; ETH; GAB; GHA; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NGA; RWA; SYC; SLE; ZAF; SSD; TZA; TUN; UGA; ZMB; ZWE
-record: 16c07e62e1b6
+record: 48437e2ce671
 ---
 
 # News, Nov – Dec 2026
@@ -418,6 +418,23 @@ Egypt's foreign and education ministries have launched an online lessons platfor
 **[Vodafone Foundation signs five-year agreement to expand digital learning in 70 Egyptian schools](https://techreviewafrica.com/news/8769/vodafone-foundation-signs-five-year-agreement-to-expand-digital-learning-in-70-egyptian-schools)** — Tech Review Africa, 11 December 2026
 
 The Vodafone Foundation signed a five-year agreement with Egypt's education ministry, reported on 11 December 2026, to run Instant Network Schools in 70 schools. It is to reach 78,000 students and equip 15,000 young people with skills.
+
+</div>
+
+</div>
+
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online rail booking for passengers with disabilities</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[السكة الحديد تتيح حجز تذاكر السفر لذوي الهمم ومرافقيهم إلكترونيًا](https://www.youm7.com/story/2026/12/26/السكة-الحديد-تتيح-حجز-تذاكر-السفر-لذوي-الهمم-ومرافقيهم-إلكترونيًا/7664599)** — Youm7, 26 December 2026
+
+Egyptian National Railways opened online and app booking in December 2026 to passengers with disabilities and their companions. Tickets are checked against the national ID and the integrated services card.
 
 </div>
 

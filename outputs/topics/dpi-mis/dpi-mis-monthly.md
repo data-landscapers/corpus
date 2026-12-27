@@ -4,7 +4,7 @@ compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 subject: dpi.mis
 places: DZA; BEN; BWA; BFA; BDI; CMR; CPV; TCD; COM; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: fcf34bbca4f1
+record: 3a5b09b282eb
 ---
 
 # News, Nov – Dec 2026
@@ -186,6 +186,20 @@ Algeria's water minister reviewed plans in December 2026 to digitise water infra
 **[Les fuites d'eau sous surveillance numérique](https://new.horizons.dz/nationale/les-fuites-deau-sous-surveillance-numerique)** — Horizons, 26 December 2026
 
 Algeria's water ministry plans to extend SCADA remote supervision across hydraulic infrastructure from 2027. New projects are to include remote control, common technical standards and stronger cybersecurity.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National pregnancy follow-up record and Hamli DZ app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[إطلاق الدفتر الوطني لمتابعة الحمل وتطبيق "حملي DZ"](https://www.echoroukonline.com/%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d8%a7%d9%84%d8%af%d9%81%d8%aa%d8%b1-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a-%d9%84%d9%85%d8%aa%d8%a7%d8%a8%d8%b9%d8%a9-%d8%a7%d9%84%d8%ad%d9%85%d9%84-%d9%88%d8%aa%d8%b7)** — Echorouk El Yawmi, 27 December 2026
+
+Algeria's health ministry launched a national pregnancy follow-up record and the Hamli DZ app on 27 December 2026. The app gives women access to their digital medical file, reminders and a directory of maternity services.
 
 </div>
 
@@ -643,6 +657,49 @@ A Cairo ICT 2026 panel on 9 November 2026 discussed medical AI in Egypt. Health 
 **[Egypt signs cooperation protocol to establish AI-powered Educational Republic platform](https://techreviewafrica.com/news/8527/egypt-signs-cooperation-protocol-to-establish-ai-powered-educational-republic-platform)** — Tech Review Africa, 26 November 2026
 
 Egypt's Ministry of Communications and Information Technology and the National Press Authority signed a cooperation protocol to build the Educational Republic learning platform, with the publisher Dar Al-Tahrir. The platform will use AI and data analysis to offer lessons, question banks and quizzes. The ministry will supply cloud, AI and data analysis technology and apply cybersecurity and data protection standards. The signing date is not stated.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Egyptian Health Council Trainee Information System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[«الصحى المصرى» يطلق تطبيقا إلكترونيا لمتابعة تدريب أطباء البورد وإجراء الاختبارات](https://www.youm7.com/story/2026/12/26/«الصحى-المصرى»-يطلق-تطبيقا-إلكترونيا-لمتابعة-تدريب-أطباء-البورد-وإجراء/7669284)** — Youm7, 26 December 2026
+
+The Egyptian Health Council launched an information system in December 2026 for doctors training for the Egyptian Board. Its mobile app offers an electronic logbook, trainer assessment, online learning and exam reminders.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Supply ministry strategic commodity stock monitoring system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[حصاد التموين 2026.. منظومة رقمية لمتابعة مخزون السلع الاستراتيجية](https://www.youm7.com/story/2026/12/26/حصاد-التموين-2026-منظومة-رقمية-لمتابعة-مخزون-السلع-الاستراتيجية/7668988)** — Youm7, 26 December 2026
+
+Egypt's supply ministry reported a new system for tracking stocks of strategic commodities in its 2026 year-end review. Built with the cabinet's information centre, it links companies, branches and warehouses, with an interactive map and demand forecasting.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Unified Procurement Authority medical needs forecasting system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[هشام ستيت: منظومة إلكترونية للتنبؤ بالاحتياجات الطبية لضمان استدامة سلاسل الإمداد](https://www.youm7.com/story/2026/12/26/هشام-ستيت-منظومة-إلكترونية-للتنبؤ-بالاحتياجات-الطبية-لضمان-استدامة-سلاسل/7669132)** — Youm7, 26 December 2026
+
+Egypt's Unified Procurement Authority said in December 2026 that it is preparing an electronic system to forecast medical needs. Health bodies would enter their requirements for the following year so that supply can be planned ahead.
 
 </div>
 
@@ -1591,6 +1648,21 @@ Morocco's football federation has launched a digital platform to manage coach tr
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fès school staff attendance platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[حرب على “السلايتية” في المدارس](https://assabah.ma/?p=972985)** — Assabah, 25 December 2026
+
+Fès's provincial education directorate is moving to a digital platform to record attendance and absence among teachers and staff, Assabah reported in December 2026. A second phase would add named lists of people taking part in strikes and sit-ins.
+
+</div>
+
+</div>
+
 ## Mozambique
 
 <div class="monthly-story" markdown="1">
@@ -2375,6 +2447,20 @@ Tunisia's health ministry is launching RABET, reported on 21 December 2026. The 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital hospital Sfax branch remote consultations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[أطلقها فرع صفاقس الرقمي لفائدة مستشفيي قابس وقبلي: لأوّل مرّة... عيادات دوائية عن بعد](https://www.alchourouk.com/article/%D8%A3%D8%B7%D9%84%D9%82%D9%87%D8%A7-%D9%81%D8%B1%D8%B9-%D8%B5%D9%81%D8%A7%D9%82%D8%B3-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A-%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%8A%D9%8A-%D9%82%D8%A7%D8%A8%D8%B3-%D9%88%D9%82%D8%A8%D9%84%D9%8A-%D9%84%D8%A3%D9%88%D9%91%D9%84-%D9%85%D8%B1%D9%91%D8%A9-%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA-%D8%AF%D9%88%D8%A7%D8%A6%D9%8A%D8%A9-%D8%B9%D9%86-%D8%A8%D8%B9%D8%AF)** — Al Chourouk, 27 December 2026
+
+The Sfax branch of Tunisia's digital hospital has launched remote consultations on drug safety for Gabès regional hospital. It has also begun remote neurology consultations for Kébili, Al Chourouk reported in December 2026.
+
+</div>
+
+</div>
+
 ## Uganda
 
 <div class="monthly-story" markdown="1">
@@ -2505,6 +2591,20 @@ Zambia's National Public Health Institute launched a collaborative surveillance 
 **[Zambia pushes for home-grown digital solutions](https://www.zambiamonitor.com/zambia-pushes-for-home-grown-digital-solutions/)** — Zambia Monitor, 20 December 2026
 
 The head of Zambia's SMART Zambia Institute urged young people to build technology rather than only use it. The revenue authority said its locally built TaxOnline 2 system collected K135.3 billion in 2025.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Health Intelligence Center (NHIC) platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[S4D Consulting seeks Architecture and Integration Engineer for Zambia's National Health Intelligence Center](https://bmpublishers.org/news/s4d-consulting-seeks-architecture-and-integration-engineer-for-zambias-national-health-intelligence-center/)** — BM Publishers News, 24 December 2026
+
+S4D Consulting is hiring an engineer in Lusaka to design Zambia's National Health Intelligence Center platform. The Gates Foundation supports the work. The platform will link logistics, patient, statistics and insurance claims systems using HL7 FHIR.
 
 </div>
 

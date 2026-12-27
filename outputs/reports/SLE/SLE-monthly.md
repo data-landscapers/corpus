@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: SLE
 ledger_rows: 57
 not_held: 3
-record: 1c81ce4c00af
+record: 37f04406c324
 ---
 
 # News, Nov – Dec 2026
@@ -886,7 +886,7 @@ Google and the Elba Hope Foundation launched a USD 1 million initiative, Tech In
 
 **[120 university students graduate from Sierra Leone’s Learn2Earn Programme to pursue online work](https://techreviewafrica.com/news/9046/120-university-students-graduate-from-sierra-leones-learn2earn-programme-to-pursue-online-work)** — Tech Review Africa, 27 December 2026
 
-Two cohorts of 60, four weeks each, mostly provincial; MCTI programme with UNICEF, ITC and KOICA-funded project.
+Sierra Leone's Learn2Earn digital freelancing programme has graduated 120 university students from its third and fourth cohorts. The communication ministry runs the four-week course with support from UNICEF and the International Trade Centre.
 
 </div>
 

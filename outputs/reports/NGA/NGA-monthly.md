@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: NGA
 ledger_rows: 266
 not_held: 7
-record: 4c3296c4e0bb
+record: c5e294796695
 ---
 
 # News, Nov – Dec 2026
@@ -2256,7 +2256,7 @@ WACREN, Eko-Konnect and DAASI International have started work on BonafID. It is 
 
 **[Police Order Hotels, Hospitality Establishments to Install Functional CCTV Systems to Strengthen Security at Their Facilities](https://www.thisdaylive.com/2026/12/27/police-order-hotels-hospitality-establishments-to-install-functional-cctv-systems-to-strengthen-security-at-their-facilities/)** — ThisDay, 27 December 2026
 
-Abuja hotels told to run CCTV, verify guests' government ID and keep accurate records.
+The police commissioner for Nigeria's Federal Capital Territory ordered hotels and short-let operators to run working CCTV. They must also verify and record guests against government-issued identification.
 
 </div>
 
@@ -2600,7 +2600,7 @@ A Federal High Court in Abuja ruled on 15 December 2026 on bank restrictions aft
 
 **[Oneremit processes over $200m in cross-border payments in 18 months](https://www.vanguardngr.com/2026/12/oneremit-processes-over-200m-in-cross-border-payments-in-18-months/)** — Vanguard, 25 December 2026
 
-Company reports over $200m in outbound cross-border payments in 18 months and 1,000-plus customers.
+Nigerian payments company Oneremit said it processed more than $200 million in outbound cross-border transactions in the 18 months to December 2026. It reported over 1,000 registered customers and businesses, with payouts to 41 countries and territories in 2026.
 
 </div>
 
@@ -3202,7 +3202,7 @@ Cadrell Advocacy Centre has served Nigeria's electoral commission with a pre-act
 
 **[As Pressure Mounts on INEC over Credible Voter Register](https://www.thisdaylive.com/2026/12/27/as-pressure-mounts-on-inec-over-credible-voter-register/)** — ThisDay, 27 December 2026
 
-INEC concedes EEC8A is not explicitly in the Electoral Act 2026; Yiaga presses for register audit.
+Nigeria's electoral commission told legislators that the Electoral Act 2026 does not expressly provide for form EEC8A. It called the form an administrative safeguard against over-voting. It was tested in the Ekiti and Osun elections.
 
 </div>
 
@@ -3472,7 +3472,7 @@ Osun State's governor has ordered electronic registration of all commercial tran
 
 **[Gombe judiciary introduces E-affidavit platform to end queues, curb fraud](https://www.vanguardngr.com/2026/12/gombe-judiciary-introduces-e-affidavit-platform-to-end-queues-curb-fraud/)** — Vanguard, 25 December 2026
 
-Online affidavits with remote approval and QR verification, through accredited law firms and business centres.
+The Gombe State Judiciary in Nigeria introduced an electronic affidavit platform in December 2026. Accredited law firms and business centres start applications, Commissioners for Oaths approve them remotely, and QR codes allow verification.
 
 </div>
 
@@ -3626,7 +3626,7 @@ Dataphyte Foundation launched KolaBit, a tool that records automated crawler vis
 
 **[Crowwe unveils multilingual AI assistant to support small businesses](https://www.vanguardngr.com/2026/12/crowwe-unveils-multilingual-ai-assistant-to-support-small-businesses/)** — Vanguard, 25 December 2026
 
-AI assistant for small businesses in six Nigerian languages; payments need the user's PIN.
+Nigerian platform Crowwe has introduced Inna SI, an AI business assistant that works in six Nigerian languages. It can prepare payments for small businesses, but the user must enter a PIN to complete them.
 
 </div>
 
@@ -3640,7 +3640,7 @@ AI assistant for small businesses in six Nigerian languages; payments need the u
 
 **[ValueMart Deploys AI to Combat Retail Theft](https://www.thisdaylive.com/2026/12/26/valuemart-deploys-ai-to-combat-retail-theft/)** — ThisDay, 26 December 2026
 
-AI watchlist and intrusion alerts piloted on CCTV in two Abuja supermarkets.
+Abuja retailer ValueMart is piloting Sorveo's AI video surveillance in two supermarkets. The system includes watchlist alerts that identify persons of interest across both outlets.
 
 </div>
 

@@ -4,7 +4,7 @@ compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 subject: dpi.govtech
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: ad26a7578974
+record: 63ae57b320d5
 ---
 
 # News, Nov – Dec 2026
@@ -1644,6 +1644,21 @@ Egypt has launched a national online system for licensing nurseries. Applicants 
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic traffic clearance certificates through Bareedi</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ودعاً للمحررات الورقية.. منظومة جديدة للتحول الرقمي في نيابات المرور](https://www.youm7.com/story/2026/12/27/ودعاً-للمحررات-الورقية-منظومة-جديدة-للتحول-الرقمي-في-نيابات-المرور/7670569)** — Youm7, 27 December 2026
+
+Egypt's Public Prosecution is to send traffic clearance certificates electronically through the Bareedi digital post box from 1 January 2027. The change ends printed documents in that part of the traffic prosecution workflow.
+
+</div>
+
+</div>
+
 ## Equatorial Guinea
 
 <div class="monthly-story" markdown="1">
@@ -2208,6 +2223,20 @@ A senior consultant to KGL Technology denies that it has signed a new five-year 
 **[Police deploys drones to monitor pickpockets at Makola, Kantamanto markets](https://www.myjoyonline.com/police-deploys-drones-to-monitor-pickpockets-at-makola-kantamanto-markets/)** — MyJoyOnline, 23 December 2026
 
 Ghana's police have begun testing drones to watch crowded markets in Accra, including Makola and Kantamanto, the Interior Minister said. The aim is to deter pickpockets over the Christmas season.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ghana Tourism Information System (GTIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghana records over 1.1m international arrivals, 1.25m domestic visits in nine months](https://www.myjoyonline.com/ghana-records-over-1-1m-international-arrivals-1-25m-domestic-visits-in-nine-months/)** — MyJoyOnline, 27 December 2026
+
+Ghana had 1.12 million international arrivals from January to September 2026, up 19% year on year. The tourism authority urged operators to register and license through its online information system.
 
 </div>
 
@@ -3605,6 +3634,23 @@ Morocco's National League of Young Entrepreneurs asked the finance ministry in D
 
 </div>
 
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Redal online customer portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Morocco’s Treasury and Redal face suspected cyberattacks](https://hnews.ma/en/120337/)** — HNEWS, 26 December 2026
+
+The customer portal of Redal, the Rabat-area water and electricity utility, was unavailable on 26 December 2026. Cyberattacks on Redal and the General Treasury had been reported the day before, but neither had commented and no intrusion was established.
+
+</div>
+
+</div>
+
 ## Mozambique
 
 <div class="monthly-story" markdown="1">
@@ -4053,6 +4099,14 @@ Cadrell Advocacy Centre has served Nigeria's electoral commission with a pre-act
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[As Pressure Mounts on INEC over Credible Voter Register](https://www.thisdaylive.com/2026/12/27/as-pressure-mounts-on-inec-over-credible-voter-register/)** — ThisDay, 27 December 2026
+
+Nigeria's electoral commission told legislators that the Electoral Act 2026 does not expressly provide for form EEC8A. It called the form an administrative safeguard against over-voting. It was tested in the Ekiti and Osun elections.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -4314,6 +4368,20 @@ SODAV, Senegal's copyright collecting society, presented one platform for managi
 **[Lancement de la plateforme ”Sunu CSU” pour faciliter l’enrôlement à la couverture maladie universelle - APS](https://aps.sn/lancement-de-la-plateforme-sunu-csu-pour-faciliter-lenrolement-a-la-couverture-maladie-universelle/)** — Agence de Presse Sénégalaise, 20 December 2026
 
 Senegal's universal health coverage agency, SNCSU, launched the Sunu CSU app on 19 December 2026. People can enrol themselves by phone, pay contributions and receive a virtual card.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public investment project appraisal platform (DGPPE)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[INVESTISSEMENT PUBLIC : Le numérique pour renforcer l’efficacité des projets](https://lesoleil.sn/actualites/investissement-public-le-numerique-pour-renforcer-lefficacite-des-projets/)** — Le Soleil, 27 December 2026
+
+Senegal's planning directorate has set up an online platform where ministries register investment projects for appraisal before budgeting. Its director said on 23 December 2026 that it was built and is hosted with national expertise.
 
 </div>
 
@@ -4797,6 +4865,20 @@ Sudan's Baldna portal is run by the Ministry of Digital Transformation and Commu
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Police public service complexes for identity and civil documents</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[السجل المدني يطلق حملة لتسجيل المواليد وحماية حقوق الأطفال](https://almasarnews.com/47048-2/)** — المسار نيوز, 26 November 2026
+
+Sudan's civil registry in Omdurman has resumed issuing birth certificates and national numbers. Its complex has been rehabilitated. Staff draw on records dating back to 1929. A birth registration campaign is under way with two ministries.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Nazaha public procurement platform</p>
 
 <div class="bulletin-item" markdown="1">
@@ -5034,6 +5116,20 @@ The Universal Postal Union and Tanzania Posts Corporation launched a Connect.Pos
 **[Aweso aagiza mita za maji zinazolalamikiwa Tanga kuondolewa](https://www.mwananchi.co.tz/mw/habari/kitaifa/aweso-aagiza-mita-za-maji-zinazolalamikiwa-tanga-kuondolewa-11257324)** — Mwananchi, 21 December 2026
 
 Tanzania's water minister ordered the Tanga water authority to remove faulty prepaid meters that had left bills not matching use. About 2,000 meters that rely on mobile network links had been installed. The order was reported on 21 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Vehicle Tracking and Monitoring System (VTMS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mfumo mpya kunasa madereva wanaosinzia, waliochoka](https://www.mwananchi.co.tz/mw/habari/kitaifa/mfumo-mpya-kunasa-madereva-wanaosinzia-waliochoka-11261590)** — Mwananchi, 26 December 2026
+
+Tanzania's land transport regulator brought a new vehicle tracking and monitoring system into use on 25 December 2026. It supports in-vehicle video that can detect tired or drowsy drivers, and links to police speed monitoring.
 
 </div>
 
@@ -5308,6 +5404,35 @@ A Tunisian ministerial council on 25 December 2026 approved an action plan to si
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital platform for tour operators and travel agencies</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[قريبا منصة رقمية لمتعهدي الرحلات ووكالات الأسفار](https://www.alchourouk.com/article/%D9%82%D8%B1%D9%8A%D8%A8%D8%A7-%D9%85%D9%86%D8%B5%D8%A9-%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D9%84%D9%85%D8%AA%D8%B9%D9%87%D8%AF%D9%8A-%D8%A7%D9%84%D8%B1%D8%AD%D9%84%D8%A7%D8%AA-%D9%88%D9%88%D9%83%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%B3%D9%81%D8%A7%D8%B1)** — Al Chourouk, 27 December 2026
+
+Tunisia's tourism minister spoke on 26 December 2026 about a platform for tour operators and travel agencies. He said it is due in 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Financial market authority (CMF) digital regulatory filings</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[هيئة السوق المالية تتجه نحو رقمنة الإيداعات الترتيبية](https://www.assabahnews.tn/ar/%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af-%d9%88-%d8%a7%d8%b9%d9%85%d8%a7%d9%84/1130977-%d9%87%d9%8a%d8%a6%d8%a9-%d8%a7%d9%84%d8%b3%d9%88%d9%82-%d8%a7%d9%84%d9%85%d8%a7%d9%84%d9%8a%d8%a9-%d8%aa%d8%aa%d8%ac%d9%87-%d9%86%d8%ad%d9%88-%d8%b1%d9%82%d9%85%d9%86%d8%a9-%d8%a7%d9%84%d8%a5%d9%8a/)** — Assabah News, 27 December 2026
+
+Tunisia's financial market authority plans to digitise regulatory filings and widen electronic exchange with market participants. The plan appears in its first environmental, social and governance report, reported in December 2026.
+
+</div>
+
+</div>
+
 ## Uganda
 
 <div class="monthly-story" markdown="1">
@@ -5546,6 +5671,20 @@ Zambia's government launched an Investment Attractiveness Dashboard, reported on
 **[Government Digitalises Public Protector Services](https://www.lusakatimes.com/2026/12/14/government-digitalises-public-protector-services/)** — lusakatimes.com, 14 December 2026
 
 Zambia's Public Protector has received ICT equipment and opened a toll-free complaints line, which so far only Zamtel subscribers can use. The office had resolved 2,560 of 5,020 maladministration complaints by 30 September 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Medicines regulator online services (ZAMRA)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Power outage disrupts ZAMRA online services](https://diggers.news/local/2026/12/27/power-outage-disrupts-zamra-online-services/)** — News Diggers, 27 December 2026
+
+The Zambia Medicines Regulatory Authority said a power outage disrupted its online services from 25 December 2026. It said its technical team was working to restore them on 26 December.
 
 </div>
 

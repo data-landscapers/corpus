@@ -4,7 +4,7 @@ compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 subject: finance.new
 places: DZA; AGO; BEN; BFA; BDI; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; SWZ; ETH; GMB; KEN; LSO; MDG; MWI; MLI; MRT; MAR; MOZ; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA
-record: 8c7156ba49a4
+record: d29431c8c9b5
 ---
 
 # News, Nov – Dec 2026
@@ -1090,6 +1090,20 @@ Senegal's telecoms and digital ministry presented 16 New Deal technologique proj
 **[New Deal technologique : le Senegal doit encore trouver 664 milliards de FCFA](https://startupmedias.africa/articles/senegal-new-deal-technologique-664-milliards-fcfa-a-mobiliser)** — Startup Medias, 4 December 2026
 
 Startup Medias analysed on 4 December 2026 the financing still needed for Senegal's New Deal Technologique. By its own calculation the remaining 664 billion FCFA is about 60 per cent of a 1,105 billion FCFA envelope. The list and unit cost of the 16 projects have not been published.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African Development Bank energy and fertiliser crisis response loan</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Appui à l’énergie et à l’agriculture : La Bad débloque 196,7 milliards de FCFA en faveur du Sénégal](https://lesoleil.sn/actualites/appui-a-lenergie-et-a-lagriculture-la-bad-debloque-1967-milliards-de-fcfa-en-faveur-du-senegal/)** — Le Soleil, 25 December 2026
+
+The African Development Bank approved a EUR 300 million loan to Senegal, announced on 22 December 2026. Attached reforms change the taxation of electronic money. They also introduce fiscal marking through an amending finance law.
 
 </div>
 

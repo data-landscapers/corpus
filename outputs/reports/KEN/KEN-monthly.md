@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: KEN
 ledger_rows: 237
 not_held: 5
-record: c96df3069611
+record: 6fed7905156d
 ---
 
 # News, Nov – Dec 2026
@@ -946,7 +946,7 @@ Kenya's United Opposition will call protests and a general strike if a review bo
 
 **[IEBC, Opposition standoff over election tech provider persists](https://www.tnx.africa/politics/article/2001564919/iebc-opposition-standoff-over-election-tech-provider-persists)** — The Standard, 27 December 2026
 
-IEBC says it will abide by the review board, welcomes source code escrow and open technology, declines a joint committee.
+Kenya's electoral commission told the opposition it will abide by the procurement review board's ruling on the Miru election technology award. It welcomed proposals on source code escrow and modular technology but declined a joint technical committee.
 
 </div>
 
@@ -954,7 +954,7 @@ IEBC says it will abide by the review board, welcomes source code escrow and ope
 
 **[Miru tender: Opposition split over January protests](https://nation.africa/kenya/news/politics/miru-tender-opposition-split-over-january-protests--11261716)** — Daily Nation, 27 December 2026
 
-Opposition divides over January protests; IEBC cannot sign with Miru until the review board rules.
+Kenya's United Opposition is pressing the electoral commission to cancel the Miru Systems election technology award, but is divided over protests planned for January. The commission cannot sign with Miru until the procurement review board rules.
 
 </div>
 
@@ -1878,7 +1878,7 @@ Standard Chartered Kenya paused access to its SC Shilingi money market fund plat
 
 **[Two Chinese nationals arrested over suspected Sh91.8 million M-Pesa fraud](https://www.the-star.co.ke/news/2026-12-25-two-chinese-nationals-arrested-over-suspected-sh918m-m-pesa-fraud)** — The Star, 25 December 2026
 
-M-Pesa short codes of a money transfer firm accessed 26-28 November 2026; funds sent to more than 200 numbers.
+Kenyan detectives arrested two Chinese nationals over Sh91.8 million lost from a company's M-Pesa accounts. The money transfer firm's short codes were accessed without authorisation in November 2026.
 
 </div>
 
@@ -2450,7 +2450,7 @@ I&M Bank is moving its trade finance operations onto a digital platform with Tra
 
 **[Equity Bank digital outage: How to withdraw money as online services face disruption](https://k24.digital/lifehacks/equity-bank-digital-outage-how-to-withdraw-money-as-online-services-face-disruption)** — K24 Digital, 26 December 2026
 
-Boxing Day failure of online channels sent customers to ATMs and agents; no cause or restoration time given.
+Equity Bank Kenya acknowledged disruption to its digital banking services on 26 December 2026 and pointed customers to cash and card options. It did not give a cause or say when services would return.
 
 </div>
 
@@ -2560,7 +2560,7 @@ Kenya has enacted a law creating a National Qualifications Database to help veri
 
 **[The land bill hanging over Ruto’s mega projects](https://nation.africa/kenya/news/the-land-bill-hanging-over-ruto-s-mega-projects-11261358)** — Daily Nation, 26 December 2026
 
-Commission chair says it is automating processes, integrating with Ardhisasa and building a public land inventory.
+Kenya's National Land Commission is relying on digitisation to reduce fraud in land records. It says it has automated processes including compulsory acquisition and valuation. Ownership disputes, late compensation and incomplete records still hold up projects.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: COD
 ledger_rows: 84
 not_held: 4
-record: eed1befd0aeb
+record: dbfa39be1a16
 ---
 
 # News, Nov – Dec 2026
@@ -228,7 +228,7 @@ A coalition of citizen movements asked President Tshisekedi on 25 December 2026 
 
 **[ARPTIC: la Cour constitutionnelle lève les obstacles à l’application de la réforme](https://actualite.cd/2026/12/27/arptic-la-cour-constitutionnelle-leve-les-obstacles-lapplication-de-la-reforme)** — ACTUALITE.CD, 27 December 2026
 
-Ruling R.Const.2769 clears ARPTC-to-ARPTIC changeover; history of Katende challenge and ordinance 26/182.
+DR Congo's Constitutional Court ruled on 23 December 2026 that its May 2025 judgment does not affect the telecoms law or the creation of the ARPTIC regulator. The ruling clears the way for the authority to replace ARPTC.
 
 </div>
 
@@ -241,6 +241,8 @@ Ruling R.Const.2769 clears ARPTC-to-ARPTIC changeover; history of Katende challe
 <div class="bulletin-item" markdown="1">
 
 **[Audiences — Baromètre constitutionnel](https://barometre-constitutionnel.com/audiences/)** — Baromètre constitutionnel, 27 December 2026
+
+Baromètre constitutionnel tracks the case lists of DR Congo's Constitutional Court, recording 24 hearings and 469 cases called. They include a challenge brought by the ARPTIC regulator against articles of the 2020 telecommunications law.
 
 </div>
 

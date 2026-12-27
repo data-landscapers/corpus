@@ -4,7 +4,7 @@ compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 subject: tech.innovate
 places: DZA; BEN; BFA; BDI; CMR; CPV; CAF; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; GMB; GHA; KEN; MWI; MRT; MUS; MAR; NAM; NER; NGA; RWA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 367b3911c0ff
+record: c6eeb1e0f3c0
 ---
 
 # News, Nov – Dec 2026
@@ -142,6 +142,22 @@ Algeria's securities commission raised the crowdfunding limit for start-ups and 
 **[“فلاح لينكس”… منصة رقمية لربط الفلاحين بالخبراء والأسواق والذكاء الاصطناعي](https://www.echoroukonline.com/%d9%81%d9%84%d8%a7%d8%ad-%d9%84%d9%8a%d9%86%d9%83%d8%b3-%d9%85%d9%86%d8%b5%d8%a9-%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d9%84%d8%b1%d8%a8%d8%b7-%d8%a7%d9%84%d9%81%d9%84%d8%a7%d8%ad%d9%8a%d9%86-%d8%a8)** — Echorouk El Yawmi, 20 December 2026
 
 Echorouk reported on 20 December 2026 on Fellah Links, a platform proposed by Amina Chaker for Algerian farmers. It would connect smallholders with experts, suppliers and markets and use artificial intelligence to help reduce risk.
+
+</div>
+
+</div>
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Hussein Dey innovation centre (ASEC)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مركز ابتكار "بمعايير عالمية" في الجزائر](https://www.echoroukonline.com/%d9%85%d8%b1%d9%83%d8%b2-%d8%a7%d8%a8%d8%aa%d9%83%d8%a7%d8%b1-%d8%a8%d9%85%d8%b9%d8%a7%d9%8a%d9%8a%d8%b1-%d8%b9%d8%a7%d9%84%d9%85%d9%8a%d8%a9-%d9%81%d9%8a-%d8%a7%d9%84%d8%ac%d8%b2%d8%a7%d8%a6)** — Echorouk El Yawmi, 27 December 2026
+
+Algeria's startup community ASEC is fitting out an innovation centre at Hussein Dey in Algiers, with a fabrication lab, prototyping workshop and co-working space. Minister Noureddine Ouadah inspected progress on 27 December 2026.
 
 </div>
 
@@ -684,6 +700,20 @@ Ethiopian Investment Holdings launched KAMA with ALX Africa on 26 November 2026.
 **[Ethiopia Opens Startup Designation to Foreign Players Under Tighter Rules](https://www.thereporterethiopia.com/54146/)** — The Reporter, 19 December 2026
 
 Ethiopia's innovation minister signed a directive in October 2026 on how startups and ecosystem builders are designated. Foreign applicants may apply. The directive sets 100-point scoring, time-limited growth tracks and performance reporting.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ethio-Startup Special Competition</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopia targets stronger startup ecosystem to turn innovation into economic growth](https://techreviewafrica.com/news/9051/ethiopia-targets-stronger-startup-ecosystem-to-turn-innovation-into-economic-growth)** — Tech Review Africa, 27 December 2026
+
+Ethiopia's innovation minister set out five startup priorities for the next five years in December 2026. They include applying the Startup Proclamation, new financing instruments, regional innovation centres, intellectual property protection and access to public procurement.
 
 </div>
 

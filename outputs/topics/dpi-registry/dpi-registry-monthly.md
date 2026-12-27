@@ -3,8 +3,8 @@ title: Registries — News, November – December 2026
 compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 subject: dpi.registry
-places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; EGY; SWZ; ETH; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SDN; TGO; TUN; UGA; ZWE
-record: 969d5a9a4e1d
+places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; EGY; SWZ; ETH; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SOM; SDN; TGO; TUN; UGA; ZWE
+record: 1654dd422ddc
 ---
 
 # News, Nov – Dec 2026
@@ -73,6 +73,8 @@ record: 969d5a9a4e1d
 <a href="#seychelles">Seychelles</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sierra-leone">Sierra Leone</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#somalia">Somalia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sudan">Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -1401,6 +1403,22 @@ Sierra Leone's online business registration system, launched on 10 November 2026
 **[Sierra Leone Police receive digital equipment to strengthen firearms tracking](https://sierraloaded.sl/news/sierra-leone-police-receive-digital-equipment/)** — Sierraloaded, 12 December 2026
 
 Sierra Leone's police have received computers to run ArmStriker, a database for registering and tracing firearms and ammunition. The Centre for Arms Violence Reduction developed the system.
+
+</div>
+
+</div>
+
+## Somalia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Somali Business Registration System (ebusiness.gov.so)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Wasaaradda Ganacsiga Soomaaliya oo fududeysay diiwaangelinta ganacsiyada yaryar](https://www.hiiraan.com/news/2026/Dec/wararka_maanta26-195951.htm)** — Hiiraan Online, 26 December 2026
+
+Somalia's Ministry of Commerce and Industry said sole traders no longer need a notarised document to register a business from 26 December 2026. Applications are filed online through ebusiness.gov.so.
 
 </div>
 

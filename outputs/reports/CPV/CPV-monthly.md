@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: CPV
 ledger_rows: 42
 not_held: 19
-record: 463f9a505142
+record: 551586179612
 ---
 
 # News, Nov – Dec 2026
@@ -80,7 +80,7 @@ Cabo Verde's regulator, ARME, has opened a consultation on identifying and signp
 
 **[Eleições expõem desafios de Cabo Verde no combate à desinformação](https://expressodasilhas.cv/pais/2026/12/26/eleicoes-expoem-desafios-de-cabo-verde-no-combate-a-desinformacao/106116)** — Expresso das Ilhas, 26 December 2026
 
-CV-Fact logged 50+ suspect narratives in the 2026 legislative campaign; national response strategy urged.
+Cape Verde's CV-Fact verification centre identified more than 50 suspected disinformation narratives during the 2026 legislative election campaign. It drew on about 400 items from over 100 sources, and Facebook was the main channel.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: TCD
 ledger_rows: 47
 not_held: 18
-record: 51858f054c20
+record: 729b33c33757
 ---
 
 # News, Nov – Dec 2026
@@ -326,7 +326,7 @@ Internet connectivity in Chad fell from 14:20 UTC on 24 December 2026, according
 
 **[Chad: internet down for 48 min](https://geocables.com/cable-news/chad-connectivity-drop-20261226)** — GeoCables, 26 December 2026
 
-Share of answering networks fell 81% from 22:20 UTC on 26 December; cause not given.
+Internet connectivity in Chad fell by 81% for about 48 minutes on 26 December 2026, according to GeoCables network measurements. No cause was given.
 
 </div>
 

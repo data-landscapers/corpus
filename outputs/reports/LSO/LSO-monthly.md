@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: LSO
 ledger_rows: 29
 not_held: 4
-record: 253a27d0bb1a
+record: 1d755dbbd58d
 ---
 
 # News, Nov – Dec 2026
@@ -292,7 +292,7 @@ Part of Econet Telecom Lesotho's network stopped responding on 22 December 2026,
 
 **[Lesotho: 54% of the Econet Telecom Lesotho network went silent for 24 h](https://geocables.com/cable-news/lesotho-operator-outage-20261225)** — GeoCables, 25 December 2026
 
-21 of 39 normally online Econet Telecom Lesotho addresses unreachable; network back after 24 hours.
+GeoCables measured 21 of 39 normally online Econet Telecom Lesotho addresses failing to respond from 25 December 2026. The network came back after 24 hours, and no cause was established.
 
 </div>
 
@@ -306,7 +306,7 @@ Part of Econet Telecom Lesotho's network stopped responding on 22 December 2026,
 
 **[Lesotho: connectivity down 59% for 2 h](https://geocables.com/cable-news/lesotho-connectivity-drop-20261227)** — GeoCables, 27 December 2026
 
-Answering networks down 59% for two hours from 15:50 UTC; cause not established.
+GeoCables measured a 59% fall in answering networks in Lesotho for about two hours on 27 December 2026. No cause has been established.
 
 </div>
 

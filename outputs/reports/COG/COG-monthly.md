@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-27
 place: COG
 ledger_rows: 37
 not_held: 6
-record: bc9a5e58346b
+record: 77832dbcf1fa
 ---
 
 # News, Nov – Dec 2026

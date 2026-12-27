@@ -3,8 +3,8 @@ title: Public debate and participation in policymaking — News, November – De
 compiled: 2026-12-27
 period: 2026-11-01 to 2026-12-27
 subject: gov.discourse
-places: DZA; AGO; BWA; BFA; CMR; CAF; TCD; CIV; EGY; ETH; GAB; GMB; GHA; GIN; GNB; KEN; MWI; MAR; NGA; RWA; SEN; SYC; SSD; TZA; TUN; ZMB; ZWE
-record: ddfdf5fc4274
+places: DZA; AGO; BWA; BFA; CMR; CPV; CAF; TCD; COM; CIV; EGY; ETH; GAB; GMB; GHA; GIN; GNB; KEN; MWI; MAR; NGA; RWA; SEN; SYC; SSD; TZA; TUN; ZMB; ZWE
+record: efcd06389c1b
 ---
 
 # News, Nov – Dec 2026
@@ -20,9 +20,13 @@ record: ddfdf5fc4274
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cameroon">Cameroon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cape-verde">Cape Verde</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#central-african-republic">Central African Republic</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#chad">Chad</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#comoros">Comoros</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -167,6 +171,22 @@ Paul Joël Kamtchang of ADISI-Cameroun and DataCheck described five recent disin
 
 </div>
 
+## Cape Verde
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CV Fact fact-checking centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Eleições expõem desafios de Cabo Verde no combate à desinformação](https://expressodasilhas.cv/pais/2026/12/26/eleicoes-expoem-desafios-de-cabo-verde-no-combate-a-desinformacao/106116)** — Expresso das Ilhas, 26 December 2026
+
+Cape Verde's CV-Fact verification centre identified more than 50 suspected disinformation narratives during the 2026 legislative election campaign. It drew on about 400 items from over 100 sources, and Facebook was the main channel.
+
+</div>
+
+</div>
+
 ## Central African Republic
 
 <div class="monthly-story" markdown="1">
@@ -236,6 +256,22 @@ Fondation Hirondelle and the European Union gave computer and mobile reporting e
 **[Tchad : une journée de réflexion pour lutter contre la désinformation](https://tchadinfos.com/2026/12/23/tchad-une-journee-de-reflexion-pour-lutter-contre-la-desinformation/)** — Tchadinfos, 23 December 2026
 
 Chad's communication ministry held a day on disinformation on 22 December 2026, with French embassy funding. Workshops covered response, online moderation and artificial intelligence. Participants recommended a fact-checker in every newsroom and a public journalism school.
+
+</div>
+
+</div>
+
+## Comoros
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Prosecution of online speech</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tavel Le Mzé retrouve la liberté, mais l’affaire reste ouverte](https://lagazettedescomores.com/sport/tavel-le-mzé-retrouve-la-liberté,-mais-l’affaire-reste-ouverte-.html)** — La Gazette des Comores, 25 December 2026
+
+A court in Comoros freed Facebook page administrator Tavel Le Mzé on 23 December 2026, after two days in custody. It returned the defamation case to the prosecutor, ruling that it should have been brought as a press offence.
 
 </div>
 
@@ -631,6 +667,22 @@ Rigathi Gachagua, leader of Kenya's Democracy for the Citizens Party, vowed on 6
 **[Gachagua ultimatum to IEBC: Protests are coming if MIRU isn't dropped](https://nation.africa/kenya/news/politics/gachagua-ultimatum-to-iebc-protests-are-coming-if-miru-isn-t-dropped-11260722)** — Daily Nation, 25 December 2026
 
 Kenya's United Opposition will call protests and a general strike if a review board upholds Miru's election technology award. Rigathi Gachagua said so on 25 December 2026. It would also drop a meeting with the electoral commission planned for 12 January 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[IEBC, Opposition standoff over election tech provider persists](https://www.tnx.africa/politics/article/2001564919/iebc-opposition-standoff-over-election-tech-provider-persists)** — The Standard, 27 December 2026
+
+Kenya's electoral commission told the opposition it will abide by the procurement review board's ruling on the Miru election technology award. It welcomed proposals on source code escrow and modular technology but declined a joint technical committee.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Miru tender: Opposition split over January protests](https://nation.africa/kenya/news/politics/miru-tender-opposition-split-over-january-protests--11261716)** — Daily Nation, 27 December 2026
+
+Kenya's United Opposition is pressing the electoral commission to cancel the Miru Systems election technology award, but is divided over protests planned for January. The commission cannot sign with Miru until the procurement review board rules.
 
 </div>
 
