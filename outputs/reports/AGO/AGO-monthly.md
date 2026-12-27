@@ -1,11 +1,11 @@
 ---
 title: Angola — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: AGO
-ledger_rows: 55
+ledger_rows: 59
 not_held: 6
-record: 393044d61ce7
+record: 24b96936ed73
 ---
 
 # News, Nov – Dec 2026
@@ -75,6 +75,20 @@ Space in Africa traces Angola's space programme since the loss of its first sate
 </div>
 
 ### Legislation and regulation
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic signature and certification regime</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Assinatura electrónica já tem lei, mas ainda falta criar condições para funcionar](https://www.expansao.co.ao/angola/detalhe/assinatura-electronica-ja-tem-lei-mas-ainda-falta-criar-condicoes-para-funcionar-75895.html)** — Expansão, 9 November 2026
+
+Decree 14/26 sets signature regime; operators, prices and start date still unset; 150m Kz minimum capital.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -175,6 +189,20 @@ The African Development Bank announced on 11 December 2026 that its board had ap
 **[Angola assina empréstimo de 273,8 milhões USD do BAD para governação económica e agricultura](https://www.novojornal.co.ao/economia/detalhe/angola-assina-emprestimo-de-2738-milhoes-usd-do-bad-para-governacao-economica-e-agricultura-76807.html)** — Novo Jornal, 21 December 2026
 
 Angola's president approved a USD 273.7 million financing agreement with the African Development Bank. He delegated signature to the finance minister, Novo Jornal reported on 21 December 2026. Part of the agriculture tranche is for a digital farmer registration system.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SPARK PHC Africa regional health programme, Angola participation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa](https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa)** — World Bank Group, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+US$2.1bn regional programme for ten first states; Uganda first with US$410m incl. digital supply chains.
 
 </div>
 
@@ -357,6 +385,8 @@ An academic at Agostinho Neto University says Angola is not ready to respond to 
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
+<a href="#data-exchange">Data Exchange</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
@@ -365,6 +395,22 @@ An academic at Agostinho Neto University says Angola is not ready to respond to 
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
+
+### Data Exchange
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Freight-document recognition and data exchange with the DRC</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Angola–RDC : Luanda et Kinshasa harmonisent leurs procédures de fret pour doper leurs échanges](https://www.agenceecofin.com/actualites-infrastructures/2412-144674-angola-rdc-luanda-et-kinshasa-harmonisent-leurs-procedures-de-fret-pour-doper-leurs-echanges)** — Agence Ecofin, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
+
+Two 22 Dec 2026 MoUs: mutual recognition of freight documents and monthly exchange of traffic data.
+
+</div>
+
+</div>
 
 ### Digital Identity and CRVS
 
@@ -583,6 +629,20 @@ Electronic invoicing becomes mandatory in Angola from 1 January for taxpayers in
 **[Angola regista 184 milhões de facturas electrónicas reportadas à AGT até Novembro](https://forbesafricalusofona.com/angola-regista-184-milhoes-de-facturas-electronicas-reportadas-a-agt-ate-novembro/)** — Forbes África Lusófona, 11 December 2026
 
 Angola's tax administration had received about 184 million electronic invoices by the end of November 2026. They came from more than 93,000 taxpayers. A secretary of state gave the figures on 11 December.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public key infrastructure</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Assinatura electrónica já tem lei, mas ainda falta criar condições para funcionar](https://www.expansao.co.ao/angola/detalhe/assinatura-electronica-ja-tem-lei-mas-ainda-falta-criar-condicoes-para-funcionar-75895.html)** — Expansão, 9 November 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 

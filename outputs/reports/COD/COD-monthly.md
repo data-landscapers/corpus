@@ -1,11 +1,11 @@
 ---
 title: DR Congo — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: COD
-ledger_rows: 79
+ledger_rows: 83
 not_held: 4
-record: 9c1d8ad2a80b
+record: 5ef280362f2c
 ---
 
 # News, Nov – Dec 2026
@@ -313,6 +313,20 @@ The African Development Bank Group approved US$90 million for a census and econo
 **[RDC : la BAD approuve un financement de 90 millions USD pour le recensement et la gouvernance économique](https://actualite.cd/2026/12/14/rdc-la-bad-approuve-un-financement-de-90-millions-usd-pour-le-recensement-et-la)** — ACTUALITE.CD, 14 December 2026
 
 The African Development Bank Group approved US$90 million for a census and economic governance project in the Democratic Republic of the Congo. The Congolese government is to contribute US$30 million. The World Bank and United Nations agencies are financing the project in parallel.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SPARK PHC Africa regional health programme, DR Congo participation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa](https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa)** — World Bank Group, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+US$2.1bn regional programme for ten first states; Uganda first with US$410m incl. digital supply chains.
 
 </div>
 
@@ -631,6 +645,20 @@ The DRC began work on a National Trade Hub at a Kinshasa workshop on 18 December
 **[RDC-Tunisie : signature d’un mémorandum d’entente portant sur l’instauration du Hub national du commerce](https://acp.cd/economie/rdc-tunisie-signature-dun-memorandum-dentente-portant-sur-linstauration-du-hub-national-du-commerce/)** — Agence Congolaise de Presse, 19 December 2026
 
 The Democratic Republic of the Congo's foreign trade minister signed a memorandum with Tunisia's Addinn Group on 19 December 2026. It sets up a National Trade Hub and a National Trade Observatory. They connect existing digital trade platforms. The arrangement is to be written into the Commercial Code.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Freight-document recognition and data exchange with Angola</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Angola–RDC : Luanda et Kinshasa harmonisent leurs procédures de fret pour doper leurs échanges](https://www.agenceecofin.com/actualites-infrastructures/2412-144674-angola-rdc-luanda-et-kinshasa-harmonisent-leurs-procedures-de-fret-pour-doper-leurs-echanges)** — Agence Ecofin, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
+
+Two 22 Dec 2026 MoUs: mutual recognition of freight documents and monthly exchange of traffic data.
 
 </div>
 
@@ -1370,6 +1398,20 @@ DR Congo's higher education ministry signed a memorandum with Huawei on 15 Decem
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National digital training programme for 250,000 young people</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Maï-Ndombe : un plaidoyer demande le financement du programme de formation aux métiers du numérique](https://nzadinews.net/nzadi-20261224-inongo/)** — Nzadi News, 24 December 2026
+
+No youth training has started; the 2,500-person pilot awaits Cisco and Cybastion funding, not Treasury money.
+
+</div>
+
+</div>
+
 ## Inclusion
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
@@ -1477,6 +1519,20 @@ The Democratic Republic of the Congo's environment ministry runs an open data pa
 **[Agriculture : lancement d’un atelier consacré aux outils numériques développés par une entreprise nipponne](https://acp.cd/economie/agriculture-lancement-dun-atelier-consacre-aux-outils-numeriques-developpes-par-une-entreprise-nipponne/)** — ACP, 1 December 2026
 
 A workshop opened in Kinshasa on 1 December 2026 on two tools from Japan's NEC. One is the CropScope satellite crop-monitoring platform. The other is an e-voucher system for farm inputs. They serve a Japan-backed FAO project that supports 200 farming households in Kwamouth.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National forest monitoring, foresight and early-warning platform (Mbokolo project)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Maï-Ndombe : présentation d’un projet de plateforme numérique de surveillance forestière en RDC](https://acp.cd/province/mai-ndombe-presentation-dun-projet-de-plateforme-numerique-de-surveillance-forestiere-en-rdc/)** — Agence Congolaise de Presse (ACP), 26 December 2026
+
+Developer pitches web forest-surveillance platform for all 26 DRC provinces; 14th in national science forum.
 
 </div>
 

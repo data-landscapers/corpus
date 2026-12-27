@@ -1,11 +1,11 @@
 ---
 title: Chad — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: TCD
-ledger_rows: 46
-not_held: 23
-record: 115850297b11
+ledger_rows: 47
+not_held: 18
+record: 895f746d715d
 ---
 
 # News, Nov – Dec 2026
@@ -635,6 +635,20 @@ A year-end profile in Le N'Djam Post credits Chad's secretary general of governm
 **[Les Tchadiens qui ont fait 2026 : Dr Ramatou Mahamat Houtouin, le pari de la transparence](https://lendjampost.com/les-tchadiens-qui-ont-fait-2026-dr-ramatou-mahamat-houtouin-le-pari-de-la-transparence/)** — Le N'Djam Post, 23 December 2026
 
 Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Web platforms built by ADETIC for six ministries</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tchad : six ministères bénéficient de nouvelles plateformes numériques](https://tchadinfos.com/2026/12/25/tchad-six-ministeres-beneficient-de-nouvelles-plateformes-numeriques/)** — Tchadinfos, 25 December 2026
+
+ADETIC hands over web platforms; driving licence and vehicle card requests go online; ministries not named.
 
 </div>
 

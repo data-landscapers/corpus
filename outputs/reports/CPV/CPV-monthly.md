@@ -1,11 +1,11 @@
 ---
 title: Cape Verde — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: CPV
-ledger_rows: 39
+ledger_rows: 41
 not_held: 19
-record: e483cea9f451
+record: 276313a90a0f
 ---
 
 # News, Nov – Dec 2026
@@ -119,6 +119,14 @@ Portugal's development bank announced a revolving EUR 100 million credit line on
 **[Cabo Verde: Portugal Admite Reforçar Linha de Crédito de 100 M€](https://www.diarioeconomico.co.mz/2026/12/18/mundo/africa/cabo-verde-portugal-admite-reforcar-linha-de-credito-de-100-me/)** — Diário Económico, 18 December 2026
 
 Portugal said in Praia on 17 December 2026 that it could enlarge its €100 million credit line for Cabo Verde if demand warrants. The first state-guaranteed loans are expected in the first quarter of 2027. The digital economy is among the eligible areas.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Linha de crédito de 100 milhões de euros já tem primeiros projectos em análise](https://expressodasilhas.cv/economia/2026/12/26/linha-de-credito-de-100-milhoes-de-euros-ja-tem-primeiros-projectos-em-analise/106119)** — Expresso das Ilhas, 26 December 2026
+
+Two projects in the pipeline for Portugal's EUR 100m line; one sent to BPF, a second expected approved in January.
 
 </div>
 
@@ -300,7 +308,43 @@ Cabo Verde and Frontex signed an updated working arrangement on 17 December 2026
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Chave Movel Digital de Cabo Verde</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nova versão da ID.GOV.CV simplifica o acesso e a assinatura de documentos digitais](https://www.gov.cv/web/guest/w/not%C3%ADcia-nova-vers%C3%A3o-da-id.gov.cv)** — GOV.CV, 17 November 2026
+
+New app version signs PDFs on the phone with Chave Móvel Digital and holds ID, licence and vehicle papers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ID.GOV.CV digital document wallet</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Nova versão da ID.GOV.CV simplifica o acesso e a assinatura de documentos digitais](https://www.gov.cv/web/guest/w/not%C3%ADcia-nova-vers%C3%A3o-da-id.gov.cv)** — GOV.CV, 17 November 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">SISP remote electronic-signature status</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Deliberação n.º 46/CA/2026](https://boe.incv.cv/Bulletins/DownloadAct?id=114931)** — Agência Reguladora Multissetorial da Economia (ARME), 26 November 2026
+
+ARME grants SISP qualified status for remote signature service, valid three years.
+
+</div>
 
 <div class="bulletin-item" markdown="1">
 

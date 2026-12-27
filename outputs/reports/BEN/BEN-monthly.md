@@ -1,11 +1,11 @@
 ---
 title: Benin — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: BEN
-ledger_rows: 89
+ledger_rows: 91
 not_held: 4
-record: f0e0ba60c673
+record: 271344e3c43f
 ---
 
 # News, Nov – Dec 2026
@@ -984,6 +984,20 @@ Benin's budget ministry began updating MPRO-Finance, its platform for cash advan
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital fuel procurement for public administrations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bénin: le gouvernement annonce la digitalisation de l’approvisionnement en carburant des administrations publiques dès 2027](https://beninwebtv.bj/benin-le-gouvernement-annonce-la-digitalisation-de-lapprovisionnement-en-carburant-des-administrations-publiques-des-2027/)** — Bénin Web TV, 24 December 2026
+
+Public-sector fuel procurement to go digital from 2027 to tighten tracking of spending.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -1381,6 +1395,20 @@ Benin's president said in December 2026 that the country now has a ministry for 
 **[Bénin: Cent agents de l’État formés à l’intelligence artificielle](https://www.portailinfo.bj/2026/12/16/benin-cent-agents-de-letat-formes-a-lintelligence-artificielle/)** — PortailInfo, 16 December 2026
 
 Benin's digital ministry began a five-day pilot training in generative AI for 100 public servants in Cotonou on 14 December 2026. UNDP supports it under the SprintAI programme, and a wider rollout is to follow a review.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ASIN cybersecurity programme for secondary pupils</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Initiation de 48 élèves du Ceg Goho à la cybersécurité : Asin prépare une génération de jeunes internautes responsables](https://lematinal.bj/initiation-de-48-eleves-du-ceg-goho-a-la-cybersecurite-asin-prepare-une-generation-de-jeunes-internautes-responsables/)** — Le Matinal, 24 December 2026
+
+48 Abomey pupils trained in three days, part of a programme aimed at 300 secondary students.
 
 </div>
 
