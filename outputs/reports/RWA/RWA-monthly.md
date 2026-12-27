@@ -1,11 +1,11 @@
 ---
 title: Rwanda — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: RWA
-ledger_rows: 70
+ledger_rows: 72
 not_held: 7
-record: 30cfb994f7bd
+record: 7abe3e8b2e34
 ---
 
 # News, Nov – Dec 2026
@@ -273,6 +273,20 @@ Rwandan MPs approved an African Development Fund loan of 18 million units of acc
 **[What to know as MPs approve Rwf103bn for volcano communities, Rwf43.6bn for health project](https://www.newtimes.co.rw/article/40936/news/tourism/what-to-know-as-mps-approve-rwf103bn-for-volcano-communities-rwf436bn-for-health-project)** — The New Times, 3 December 2026
 
 Rwanda's Chamber of Deputies approved loan agreements on 3 December 2026. Two fund the second phase of an e-health and biomedical engineering centre. A separate European Investment Bank loan of €65 million is for flood and erosion protection in the north.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SPARK PHC Africa regional health programme, Rwanda participation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa](https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa)** — World Bank Group, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a>
+
+US$2.1bn regional programme for ten first states; Uganda first with US$410m incl. digital supply chains.
 
 </div>
 
@@ -1039,6 +1053,20 @@ The Rwanda TVET Board graduated 200 technical and vocational teachers in AI-assi
 **[Consulting, Virtual Lab and Simulation Platform (Education Sector)](https://www.gtai.de/en/trade/rwanda/tenders/consulting-virtual-lab-and-simulation-platform-education-sector--2050176)** — Germany Trade & Invest, 11 December 2026
 
 A KfW-financed request for expressions of interest seeks a firm to build a virtual laboratory platform for Rwandan schools. It covers science lessons in general and technical education. It calls for at least 120 interactive simulations and teacher training. Submissions are due by 14 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Skills4Girls TVET project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rwanda Moves to Narrow Tech Skills Gender Gap With €16 Million Project](https://www.ecofinagency.com/news-services/2412-62097-rwanda-moves-to-narrow-tech-skills-gender-gap-with-16-million-project)** — Ecofin Agency, 24 December 2026
+
+EUR 16m German-funded TVET project for young women; consultancy call closes 1 February 2027.
 
 </div>
 

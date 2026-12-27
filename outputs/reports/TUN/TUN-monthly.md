@@ -1,11 +1,11 @@
 ---
 title: Tunisia — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: TUN
-ledger_rows: 88
+ledger_rows: 89
 not_held: 4
-record: f418daba43e7
+record: 75b7d8201448
 ---
 
 # News, Nov – Dec 2026
@@ -381,6 +381,14 @@ Tunisia's telecom authority put mobile internet penetration at 93% and fixed at 
 **[انقطاعات ظرفية للتيار الكهربائي بعدد من مناطق الكرم من 14 إلى 19 ديسمبر لتركيز عدادات ذكية](https://www.alchourouk.com/article/%D8%A7%D9%86%D9%82%D8%B7%D8%A7%D8%B9%D8%A7%D8%AA-%D8%B8%D8%B1%D9%81%D9%8A%D8%A9-%D9%84%D9%84%D8%AA%D9%8A%D8%A7%D8%B1-%D8%A7%D9%84%D9%83%D9%87%D8%B1%D8%A8%D8%A7%D8%A6%D9%8A-%D8%A8%D8%B9%D8%AF%D8%AF-%D9%85%D9%86-%D9%85%D9%86%D8%A7%D8%B7%D9%82-%D8%A7%D9%84%D9%83%D8%B1%D9%85-%D9%85%D9%86-14-%D8%A5%D9%84%D9%89-19-%D8%AF%D9%8A%D8%B3%D9%85%D8%A8%D8%B1-%D9%84%D8%AA%D8%B1%D9%83%D9%8A%D8%B2-%D8%B9%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D8%B0%D9%83%D9%8A%D8%A9)** — Al Chourouk, 13 December 2026
 
 Tunisia's electricity and gas company announced temporary power cuts in El Kram districts. They run from 14 to 19 December 2026 while smart meters are installed.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[STEG : 400 000 compteurs intelligents prévus à l’horizon 2027](https://www.lapresse.tn/2026/12/26/steg-400-000-compteurs-intelligents-prevus-a-lhorizon-2027/)** — La Presse de Tunisie, 26 December 2026
+
+STEG reports nearly 200,000 smart meters, targets 400,000 and a customer platform in 2027.
 
 </div>
 
@@ -1017,6 +1025,20 @@ Tunisia's defence minister called on 23 December 2026 for faster work on a digit
 **[الارتقاء بالخدمات في مجالات الضمان الاجتماعي والتغطية الصحية محور مجلس وزاري مضيّق](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1130669-%d8%a7%d9%84%d8%a7%d8%b1%d8%aa%d9%82%d8%a7%d8%a1-%d8%a8%d8%a7%d9%84%d8%ae%d8%af%d9%85%d8%a7%d8%aa-%d9%81%d9%8a-%d9%85%d8%ac%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b6%d9%85%d8%a7%d9%86-%d8%a7%d9%84/)** — Assabah News, 25 December 2026
 
 A Tunisian ministerial council on 25 December 2026 approved an action plan to simplify and digitise two procedures: medical expense reimbursement and retirement. It also approved a unified numbering of medicines.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">STEG customer platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[STEG : 400 000 compteurs intelligents prévus à l’horizon 2027](https://www.lapresse.tn/2026/12/26/steg-400-000-compteurs-intelligents-prevus-a-lhorizon-2027/)** — La Presse de Tunisie, 26 December 2026
+
+Summarised under [Energy](#energy).
 
 </div>
 

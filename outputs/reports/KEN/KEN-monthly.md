@@ -1,11 +1,11 @@
 ---
 title: Kenya — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: KEN
-ledger_rows: 229
+ledger_rows: 233
 not_held: 5
-record: 654ce2134a73
+record: 1ae16b6c8ec4
 ---
 
 # News, Nov – Dec 2026
@@ -2720,6 +2720,34 @@ Kenya's Social Health Authority told health facilities on 21 December 2026 to si
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic Tax Invoice Management System (eTIMS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[High Court clears way for KRA to continue eTIMS rollout as petrol stations challenge tax system](https://techtrendske.co.ke/2026/12/26/etims-fuel-station-system/)** — TechTrendsKE, 26 December 2026
+
+Court refuses to halt fuel station tax integration; substantive petition still to be decided.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Replacement of iTax with a new tax administration platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[High Court clears way for KRA to continue eTIMS rollout as petrol stations challenge tax system](https://techtrendske.co.ke/2026/12/26/etims-fuel-station-system/)** — TechTrendsKE, 26 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -3153,6 +3181,20 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[How State agencies hired minors, faked birth dates in Sh6.2bn payroll scandal](https://nation.africa/kenya/news/state-agencies-hired-minors-faked-birth-dates-payroll-scandal-11260258)** — Daily Nation, 25 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">eTIMS Fuel Station System</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[High Court clears way for KRA to continue eTIMS rollout as petrol stations challenge tax system](https://techtrendske.co.ke/2026/12/26/etims-fuel-station-system/)** — TechTrendsKE, 26 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
 
 </div>
 
@@ -3853,6 +3895,20 @@ A consortium led by the African Telecommunications Union won a UK Foreign, Commo
 **[Corporate Learning Platforms in Africa: Demand Is Outpacing Supply](https://techtrends.africa/corporate-learning-platforms-in-africa/)** — TechTrends Africa, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 A December 2026 article argues that African employers' demand for staff training is outrunning suitable supply. It points to cost, patchy connectivity and the need for local content as limits on course platforms.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Future Ready Education Initiative</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya reviews Future Ready Education Initiative to prepare schools for artificial intelligence era](https://techreviewafrica.com/news/9027/kenya-reviews-future-ready-education-initiative-to-prepare-schools-for-artificial-intelligence-era)** — Tech Review Africa, 26 December 2026
+
+Ministry and partners review AI readiness in schools under a presidential directive on AI risks and skills.
 
 </div>
 
