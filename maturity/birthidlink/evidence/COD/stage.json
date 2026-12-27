@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "link",
-      "stage": "3",
-      "link": "inservice",
+      "stage": "2",
+      "link": "underway",
       "events": "",
       "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "COD-001",
-      "gaps": "No source found since October 2023 says births enrol people in the ID system and deaths retire their numbers.",
-      "note": "Rebuild: an ONIP expert says civil-status events are reported to ONIP for the population file (2024), the only and a thin source for a link in service. Nothing found shows births enrolling and deaths retiring numbers in practice.",
-      "as_at": "2026-10-22"
+      "stage_sources": "COD-002;COD-003",
+      "gaps": "No source found since October 2023 says: is one link in service.",
+      "note": "Rebuild: ONIP's planned population file is to take in civil-status events (December 2026); the 2024 account of events reported to it does not show a file in service. A link is planned, so not 3.",
+      "as_at": "2026-12-27"
     }
   ]
 }

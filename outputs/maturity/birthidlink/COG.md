@@ -10,4 +10,4 @@
 
 ***Also on file***. [SIFEC](<https://www.adiac-congo.com/content/digitalisation-de-letat-civil-ladministration-du-territoire-receptionne-les-documents>); [Carte nationale d'identite informatisee et securisee](<https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/117585/COG-117585.pdf>); [NIU (numero d'identification unique)](<https://www.adiac-congo.com/content/administration-lancement-de-la-campagne-de-distribution-de-proximite-des-cni-et-niu-166913>); [CNI (carte nationale d'identite)](<https://www.adiac-congo.com/content/administration-lancement-de-la-campagne-de-distribution-de-proximite-des-cni-et-niu-166913>).
 
-***Not found***. No source found since October 2023 says births enrol people in the ID system and deaths retire their numbers.
+***Not found***. No source found since October 2023 says a link between the civil register and the ID system is in service.

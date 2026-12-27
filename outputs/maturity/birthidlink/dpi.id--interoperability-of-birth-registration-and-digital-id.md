@@ -21,9 +21,9 @@ The African Union's interoperability framework and the African ministers respons
 | Stage | Countries |
 |---|---|
 | 5 Mature | 2 |
-| 4 Operating | 3 |
-| 3 Established | 26 |
-| 2 Nascent | 18 |
+| 4 Operating | 2 |
+| 3 Established | 25 |
+| 2 Nascent | 20 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
 | No evidence | 5 |
@@ -50,13 +50,6 @@ Births feed the ID card and registered deaths deregister the citizen, both said 
 
 - Angola's Justice Minister says the Bilhete de Identidade results from integrating data in the birth record through interoperability between the respective computer systems ([source, 2026-07-01](https://angop.ao/noticias/politica/impressao-do-bi-abrange-todas-as-provincias-do-pais/)).
 - Aristides Marques, national director of Identification, Registries and Notary, says a death registered through the conservatoria services is sent to the database to deregister (give baixa to) the citizen, which needs the deceased's BI to be reliable ([source, 2026-04-04](https://novojornal.co.ao/politica/detalhe/a-nossa-medida-visa-esclarecer-que-o-cidadao-deve-ter-o-bi-e-nao-e-so-a-pensar-na-questao-da-morte-aristides-marques-director-nacional-de-identificacao-registos-e-notariado-70892.html)).
-
-### Mauritius: 4 Operating
-
-Births have generated the ID number and deaths have ended the ID card since 2024; no figure for records exchanged is known.
-
-- The Pay Research Bureau report says the Civil Status Division keeps the civil status database that generates each citizen's unique identification number at birth registration ([source, 2024](https://prb.govmu.org/prb/wp-content/uploads/2024/03/csd.pdf)).
-- The regulations end a card's validity at the registration of the holder's death, and require the Head of the Unit to check the holder is recorded as deceased in the civil identity register, or obtain the death certificate, before the card is perforated ([source, 2024-02-19](https://paps.mnis.govmu.org/wp-content/uploads/2025/05/29_The-National-IC-Reg-2024-.pdf)).
 
 ### Tunisia: 4 Operating
 
@@ -86,12 +79,6 @@ The civil register and the ID system were linked one way or for one event in 202
 
 - Biometric Update reports Cabo Verde linked its civil registration and national identity systems through the Autentika interoperability platform, presented by the IMIJ executive administrator ([source, 2026-05](https://www.biometricupdate.com/202605/cabo-verdes-crvs-id-reforms-drive-near-universal-birth-registration)).
 
-### Congo: 3 Established
-
-The civil register and the ID system were linked one way or for one event in 2024.
-
-- The decree requires civil registration officers drawing up a death certificate for a Congolese over 16 to collect the holder's ID card and pass it to the direction de l'identification civile ([source, 2024-11-13](https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/117585/COG-117585.pdf)).
-
 ### Cote d'Ivoire: 3 Established
 
 The civil register and the ID system were linked one way or for one event in 2026.
@@ -99,12 +86,6 @@ The civil register and the ID system were linked one way or for one event in 202
 - ONECI director-general Ago Christian Kodia said a parent's national identity card now supplies the identity information directly on the new birth-registration terminal ([source, 2026-08-11](https://www.oneci.ci/actualites/1786857181)).
 - ONECI, the Office national de l'etat civil et de l'identification, runs both civil status and identification, and its director general said on 16 September 2025 that its digital civil-status server is linked to the Registre national des personnes physiques ([source, 2025-09-16](https://digitalmag.ci/id-day-2025-lidentite-est-le-parapluie-de-tout-individu-dg-oneci/)).
 - ONECI reports that 1,291,891 of the 9,323,415 national identification numbers (NNI) attributed in 2025 were issued via the civil registry ([source, 2025](https://www.koaci.com/article/2026/02/10/cote-divoire/societe/cote-divoire-le-delai-de-delivrance-de-la-carte-nationale-didentite-ramene-a-moins-de-deux-semaines-perspectives-de-la-structure-pour-2026_194217.html)).
-
-### DR Congo: 3 Established
-
-The civil register and the ID system were linked one way or for one event in 2024.
-
-- An ONIP legal expert said civil-status events (births, deaths, marriages) are reported to ONIP for entry in the FGP, which they feed ([source, 2024-08-09](https://acp.cd/genre/enregistrement-a-letat-civil-le-renforcement-de-la-communication-recommande-a-la-rdc-2/)).
 
 ### Djibouti: 3 Established
 
@@ -161,6 +142,12 @@ The civil register and the ID system were linked one way or for one event in 202
 The civil register and the ID system were linked one way or for one event in 2026.
 
 - The Interior Ministry's first-half 2026 report lists as an achievement the update of the biometric databases and their interconnection with the civil-status system ([source, 2026-06](https://dgat.interieur.gov.mr/node/397)).
+
+### Mauritius: 3 Established
+
+Births have generated the ID number since at least 2024; deaths retiring numbers is not shown.
+
+- The Pay Research Bureau report says the Civil Status Division keeps the civil status database that generates each citizen's unique identification number at birth registration ([source, 2024](https://prb.govmu.org/prb/wp-content/uploads/2024/03/csd.pdf)).
 
 ### Nigeria: 3 Established
 
@@ -265,6 +252,20 @@ One hospital desk issued ID numbers at birth registration in 2026; no source fou
 A link between the civil register and the ID system was under way in 2026.
 
 - The study validated on 25 March 2026 under the Amecc project creates a Personal Identification Number (NIP) for civil registration and plans interoperability with other state systems, per We are Tech ([source, 2026-03-25](https://www.wearetech.africa/fr/fils/actualites/tech/les-comores-lancent-la-numerisation-de-leur-etat-civil)).
+
+### Congo: 2 Nascent
+
+A 2024 decree has registrars pass a dead holder's ID card on; no working link with the ID system is shown.
+
+- The decree requires civil registration officers drawing up a death certificate for a Congolese over 16 to collect the holder's ID card and pass it to the direction de l'identification civile ([source, 2024-11-13](https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/117585/COG-117585.pdf)).
+- The Interior Ministry is stated to be the guarantor of both identification and civil status, and is carrying the digital identity effort with World Bank support ([source, 2025-07-16](https://www.adiac-congo.com/content/digitalisation-de-ladministration-lidentite-numerique-un-pilier-de-la-citoyennete-165865)).
+
+### DR Congo: 2 Nascent
+
+A link between the civil register and a planned population file was set out in 2026; no link in service is shown.
+
+- ONIP documents say the planned national identification system is to be articulated with civil status services, so that birth registrations, marital status changes and other events affecting legal identity are taken into account, from birth to death ([source, 2026-12-04](https://actualite.cd/2026/12/04/onip-le-lancement-des-operations-didentification-nationale-confirme-pour-decembre-2026)).
+- OMERTA reports that ONIP's planned General Population File is to bring together civil status and biometric data and be updated with births, deaths and changes of administrative status ([source, 2026-12-09](https://www.omertamedia.fr/rdc-carte-identite-onip-souverainete-donnees/)).
 
 ### Ethiopia: 2 Nascent
 
