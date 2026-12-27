@@ -1,11 +1,11 @@
 ---
 title: Sudan — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: SDN
-ledger_rows: 68
+ledger_rows: 69
 not_held: 5
-record: d6ef5a46ffc5
+record: baeecf5ca083
 ---
 
 # News, Nov – Dec 2026
@@ -983,6 +983,20 @@ Sudan's state minister of finance briefed finance departments, the tax chamber a
 **[د. نوارة تؤكد دعم الدولة لإطلاق خدمات مفوضية العون الإنساني عبر منصة «بلدنا»](https://www.suna.sd/posts/aado-mgls-alsyad-d-noar-abo-mhmd-tokd-daam-aldol-latlak-khdmat-mfody-alaaon-alansany-aabr-mns-bldna)** — Sudan News Agency (SUNA), 15 December 2026
 
 Sudan plans to offer Humanitarian Aid Commission services on its Baldna government platform within days. The services are for national and foreign organisations. The digital transformation ministry announced the plan on 15 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-Government Development Index position</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[السودان.. ١١ مرتبة إلى الخلف، فهل نعيد حساباتنا الرقمية؟](https://hawasmagazine.com/?p=24688)** — مجلة حواس, 25 December 2026
+
+Columnist: Sudan fell from 178th to 189th on UN e-government survey; proposes national digital recovery programme.
 
 </div>
 

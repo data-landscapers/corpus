@@ -1,11 +1,11 @@
 ---
 title: Senegal — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: SEN
-ledger_rows: 126
+ledger_rows: 127
 not_held: 2
-record: 4905d25b481a
+record: c985b59e7252
 ---
 
 # News, Nov – Dec 2026
@@ -243,6 +243,20 @@ Senegal's National Assembly sent the draft Advertising Code back to committee fo
 **[Rapport sur le projet de loi n° 22/2026 portant Code de la publicité](https://www.vie-publique.sn/docs/a701f974-77c2-4d15-9871-9f895d9a3add/null.pdf)** — Assemblée nationale du Sénégal (via Vie-Publique.sn), 23 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Social protection framework bill (35/2026)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rapport sur le projet de loi d’orientation n° 35/2026 relatif à la protection sociale](https://www.vie-publique.sn/documents/14626/rapport-projet-de-loi-35-2026-protection-sociale)** — Vie-Publique.sn (rapport de l’Assemblée nationale), 24 December 2026
+
+Committee adopts social protection bill; single registry holds 1,645,000 households, data safeguards raised.
 
 </div>
 
