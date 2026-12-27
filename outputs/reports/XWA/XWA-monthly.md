@@ -1,11 +1,11 @@
 ---
 title: West Africa — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: XWA
-ledger_rows: 62
+ledger_rows: 63
 not_held: 1
-record: 594ff0f28dca
+record: 298630bc4021
 ---
 
 # News, Nov – Dec 2026
@@ -1137,6 +1137,20 @@ ECOWAS convened a technical meeting in Abuja from 18 to 20 November 2026 to vali
 **[NASRDA backs ECOWAS plans for West Africa’s first regional Earth observation satellite](https://www.techreviewafrica.com/news/8400/nasrda-backs-ecowas-plans-for-west-africas-first-regional-earth-observation-satellite)** — Tech Review Africa, 19 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
 Nigeria's space agency NASRDA said it would support ECOSAT-1, a planned ECOWAS Earth observation satellite, after an ECOWAS technical experts' meeting, reported on 19 November 2026. Its director-general linked the project to data sovereignty, disaster response, agriculture and environmental monitoring. No decision or figure was reported, and the meeting date is not stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NiMet-TAHMO regional weather-intelligence sharing framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NiMet and TAHMO develop framework to strengthen weather intelligence sharing across West Africa](https://techreviewafrica.com/news/9028/nimet-and-tahmo-develop-framework-to-strengthen-weather-intelligence-sharing-across-west-africa)** — Tech Review Africa, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Discussions on a regional upper-air data and early-warning framework, ECOWAS advocacy proposed.
 
 </div>
 
