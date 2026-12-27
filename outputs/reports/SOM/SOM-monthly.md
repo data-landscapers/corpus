@@ -1,11 +1,11 @@
 ---
 title: Somalia — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-27
+period: 2026-11-01 to 2026-12-27
 place: SOM
-ledger_rows: 45
+ledger_rows: 46
 not_held: 1
-record: 9ad8bd0267ff
+record: 18f91099119c
 ---
 
 # News, Nov – Dec 2026
@@ -157,6 +157,28 @@ Dawan Africa reviewed Somalia's payment systems on 21 December 2026, including i
 **[Somalia moves to protect women journalists from workplace harassment and online violence](https://www.hiiraan.com/news4/2026/Dec/207037/somalia_moves_to_protect_women_journalists_from_workplace_harassment_and_online_violence_.aspx)** — Hiiraan Online, 19 December 2026
 
 Somali journalists, media executives and government representatives agreed a joint action framework on online violence against women journalists in December 2026. Its priorities include confidential reporting, survivor referral and engagement with technology companies.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data Protection Authority</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Somalia Begins Licensing Companies That Hold Citizens' Personal Data](https://www.dawan.africa/news/somalia-begins-licensing-companies-that-hold-citizens-personal-data)** — Dawan Africa, 26 December 2026
+
+Director general says data law is strong on keeping data in-country; Dalkom to be assessed.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Somalia's Data Protection Authority issues first private-sector registration certificate to Dalkom](https://sonna.so/en/article/somalia-data-protection-authority-issues-first-private-sector-registration-certificate-to-dalkom)** — Somali National News Agency (SONNA), 26 December 2026
+
+First private-sector certificate goes to Dalkom; registration deadline end December 2026.
 
 </div>
 
