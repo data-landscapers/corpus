@@ -8,7 +8,7 @@
 
 **Critical infrastructure.** [Law 13/2026 requires critical information infrastructure operators to register with the authority](<https://www.incm.gov.mz/?sdm_process_download=1&download_id=5244>). [They must notify the national CSIRT of significant incidents, with fines for failing to](<https://www.incm.gov.mz/?sdm_process_download=1&download_id=5244>). [Reporting became mandatory when the law took effect](<https://intic.gov.mz/mocambique-eleito-para-o-comite-de-gestao-da-anca-cert-em-representacao-da-africa-austral/>).
 
-**Published figures.** [INTIC's chairman said the national CSIRT detected 5,654 ransomware infection attempts from January to July 2026](<https://jornalnoticias.co.mz/destaque/intic-na-campanha-contra-ransomware-nao-paguem-resgate-denunciem/>).
+**Published figures.** [INTIC's chairman said the national CSIRT detected 5,654 ransomware infection attempts from January to July 2026](<https://web.archive.org/web/20260807050339/https://jornalnoticias.co.mz/destaque/intic-na-campanha-contra-ransomware-nao-paguem-resgate-denunciem/>).
 
 ***Also on file***. [Cybersecurity Incident Response Teams (CSIRTs) of critical information infrastructure operators](<https://clubofmozambique.com/news/mozambique-government-updating-national-cybersecurity-strategy>). [Conselho Nacional de Segurança Cibernética](<https://www.incm.gov.mz/?sdm_process_download=1&download_id=5244>). [Lei n.º 14/2026 (Lei dos Crimes Cibernéticos)](<https://www.incm.gov.mz/?sdm_process_download=1&download_id=5244>).
 

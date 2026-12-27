@@ -92,7 +92,7 @@ The Congolese group RPDH presented a report with Transparency International in B
 
 <div class="bulletin-item" markdown="1">
 
-**[Questions orales avec débat au Sénat : le gouvernement rassure face aux interpellations](https://www.adiac-congo.com/content/questions-orales-avec-debat-au-senat-le-gouvernement-rassure-face-aux-interpellations-172853)** — Les Dépêches de Brazzaville, 18 December 2026
+**[Questions orales avec débat au Sénat : le gouvernement rassure face aux interpellations](https://web.archive.org/web/20261219044327/https://www.adiac-congo.com/content/questions-orales-avec-debat-au-senat-le-gouvernement-rassure-face-aux-interpellations-172853)** — Les Dépêches de Brazzaville, 18 December 2026
 
 Congo's finance minister told the Senate that a platform to digitise local authority revenue collection is being developed (reported 18 December 2026). Automatic allocation of receipts is proposed by 2027. The communication minister also set out a four-part approach to online disinformation.
 
@@ -330,7 +330,7 @@ Congo's national information security agency ANSSI formed a Cyber Team Congo, re
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
-**[Questions orales avec débat au Sénat : le gouvernement rassure face aux interpellations](https://www.adiac-congo.com/content/questions-orales-avec-debat-au-senat-le-gouvernement-rassure-face-aux-interpellations-172853)** — Les Dépêches de Brazzaville, 18 December 2026
+**[Questions orales avec débat au Sénat : le gouvernement rassure face aux interpellations](https://web.archive.org/web/20261219044327/https://www.adiac-congo.com/content/questions-orales-avec-debat-au-senat-le-gouvernement-rassure-face-aux-interpellations-172853)** — Les Dépêches de Brazzaville, 18 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
 

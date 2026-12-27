@@ -353,7 +353,7 @@ Madagascar's parliament passed an identification law in July 2025 and the consti
 
 Niger's cabinet adopted a draft ordinance in April 2026 adding a unique identifier and biometrics to its registers. No source found says it was signed.
 
-- The Council of Ministers of 22 April 2026 adopted a draft ordonnance on the civil status regime of Niger, amending Loi n° 2019-29 of 1 July 2019 to clarify the national civil status register and the national population register and to add biometric parameters and a unique identifier; it is a draft adopted by cabinet, with no promulgation stated ([source, 2026-04-22](https://www.gouv.ne/index.php/les-communiques-du-gouvernement/1143-conclusions-du-conseil-des-ministres-du-mercredi-22-avril-2026)).
+- The Council of Ministers of 22 April 2026 adopted a draft ordonnance on the civil status regime of Niger, amending Loi n° 2019-29 of 1 July 2019 to clarify the national civil status register and the national population register and to add biometric parameters and a unique identifier; it is a draft adopted by cabinet, with no promulgation stated ([source, 2026-04-22](https://web.archive.org/web/20260424024806/https://www.gouv.ne/index.php/les-communiques-du-gouvernement/1143-conclusions-du-conseil-des-ministres-du-mercredi-22-avril-2026)).
 
 ### Sao Tome and Principe: 2 Nascent
 

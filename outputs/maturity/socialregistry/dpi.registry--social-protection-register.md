@@ -205,7 +205,7 @@ A social registry was in service in 2026; no source found reports its use by two
 A social registry was in service in 2026; no source found reports its use by two or more programmes.
 
 - President Guelleh said a mapping of poverty and precariousness was established in particular thanks to the social registry, and that State responses were tailored using this methodology (ADDS report) ([source, 2026-01-29](https://www.adds.dj/en/president-guelleh-reiterates-his-commitment-to-dedicating-a-central-component-of-his-policy-to-the-fight-against-poverty/)).
-- President Guelleh said that for the first time a mapping of poverty and precariousness was established notably thanks to the registre social, enabling targeted public policies (Ministry of Social Affairs and Solidarity page) ([source, 2026-01-29](https://sociales.gouv.dj/Articles/DetailArticles/452)).
+- President Guelleh said that for the first time a mapping of poverty and precariousness was established notably thanks to the registre social, enabling targeted public policies (Ministry of Social Affairs and Solidarity page) ([source, 2026-01-29](https://web.archive.org/web/20260215130848/https://sociales.gouv.dj/Articles/DetailArticles/452)).
 
 ### Lesotho: 3 Established
 
