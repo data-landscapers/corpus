@@ -1,12 +1,12 @@
 ---
 title: Guinea-Bissau: status report
-compiled: 2026-12-25
+compiled: 2026-12-27
 place: GNB
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-27
 intersections_read: 22
-sources_cited: 210
+sources_cited: 211
 sections_written: 39
 not_established: 2
 acquire_lines: 31
@@ -404,6 +404,8 @@ In 2018 the strategy described sectoral statistical production outside education
 <!-- geopol.china -->
 
 [China handed over the ECOWAS Headquarters Building it had built as aid in Abuja on 28 April 2026](https://www.fmprc.gov.cn/mfa_eng/xw/zwbd/202605/t20260506_11905147.html). [Beijing presented it as an outcome under the Forum on China-Africa Cooperation](https://www.fmprc.gov.cn/mfa_eng/xw/zwbd/202605/t20260506_11905147.html).
+
+[On 22 December 2026 the Council of Ministers adopted the convention of an international alliance against telecommunications fraud and cyberfraud, proposed by China and launched at Lianyungang on 10 September 2026](https://doingbuzz.com/guinea-bissau-telecom-fraud-convention/). [The government gave no timetable for the next steps and announced no budget](https://doingbuzz.com/guinea-bissau-telecom-fraud-convention/).
 
 ### EU activities
 <!-- geopol.eu -->
