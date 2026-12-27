@@ -13,3 +13,5 @@
 {"n": 97, "slug": "2026-12-08-tgo-togofirst-yas-canalbox-fiber-q3-2026", "facts": [], "systems": [], "note": "Gives FTTH subscriptions and household penetration, not a share of people using the internet."}
 {"n": 99, "slug": "2026-12-10-tgo-lome-data-center-occupe-a-45-pour-cent", "facts": [], "systems": [], "note": "Only mobile coverage and a subscription-based mobile internet penetration rate are given."}
 {"n": 100, "slug": "2026-12-15-tgo-incoming-international-call-traffic-q3-2026", "facts": [], "systems": [], "note": "Call traffic and data use per subscriber only; no share of people using the internet."}
+{"n": 104, "slug": "2026-10-01-2026-iiag-scorecard-togo", "facts": [], "systems": [], "note": "Internet index score is not a share of users."}
+{"n": 106, "slug": "2026-12-21-togo-first-canalbox-fiber-kara-internet-tv-bundle", "facts": [], "systems": [], "note": "Only fibre subscriptions and household fibre penetration; no share of people using the internet."}

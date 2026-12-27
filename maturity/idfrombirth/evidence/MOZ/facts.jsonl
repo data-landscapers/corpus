@@ -61,3 +61,7 @@
 {"n": 288, "slug": "2026-12-15-moz-centro-pronto-remote-id-renewal", "facts": [], "systems": [], "note": "No number at birth stated."}
 {"n": 290, "slug": "2026-12-18-mozambique-digital-transformation-strategy-2027-2036", "facts": [], "systems": [], "note": "No identity number at birth is mentioned."}
 {"n": 291, "slug": "2026-12-16-moz-unicef-integrated-social-services-zambezia", "facts": [], "systems": [], "note": "Nothing on a number given at birth."}
+{"n": 296, "slug": "2026-10-01-2026-iiag-scorecard-mozambique", "facts": [], "systems": [], "note": "Index scorecard: scores and ranks only, not recorded."}
+{"n": 298, "slug": "2026-12-23-moz-intic-sistema-certificacao-digital-assinaturas", "facts": [], "systems": [], "note": "Nothing on an identity number at birth."}
+{"n": 299, "slug": "2026-12-25-moz-ceadigilaw-digital-certification-system", "facts": [], "systems": [], "note": "Says nothing of an identity number given at birth."}
+{"n": 300, "slug": "2025-01-01-moz-fortalecimento-do-registo-civil-em-mocambique-rumo-a-concretizacao-dos", "facts": [], "systems": [{"system": "Número Único de Identificação do Cidadão (NUIT), Decree 44/2010", "country_label": "NUIT", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "A unique citizen number is said to be introduced by Decree 44/2010, letting children obtain birth certificates anywhere, but not that it is given at birth registration."}

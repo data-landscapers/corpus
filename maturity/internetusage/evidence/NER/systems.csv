@@ -1,3 +1,4 @@
 iso3,system,country_label,class,platform,owner,tiers,sources
 NER,"Internet penetration, Niger","internet penetration around 32% (2025, no source or basis stated)",other,,,,2025-03-19-starlink-license-chad-launch-niger
 NER,ARCEP internet penetration rate,40% at end-March 2025,other,,ARCEP,,2025-10-14-ner-le-niger-intensifie-ses-efforts-pour-generaliser-l-acces-aux-services
+NER,Niger Telecoms mobile internet subscribers,"256,221 mobile internet subscribers, 3% of the market, end 2025",other,,Niger Telecoms,,2026-12-07-ner-niger-telecoms-turnaround

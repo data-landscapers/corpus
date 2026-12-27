@@ -17,3 +17,5 @@
 {"n": 72, "slug": "2025-06-06-mus-maurice-emtel-introduit-linternet-par-satellite-avec-le-soutien-deutel", "facts": [], "systems": [], "note": "The document states nothing this study asks for Mauritius."}
 {"n": 76, "slug": "2026-11-15-mus-defimedia-microsoft-365-outage-digital-dependence", "facts": [], "systems": [], "note": "A disaster recovery site for the Government Data Centre is in place, but no place or distance is given."}
 {"n": 80, "slug": "2026-08-01-mus-myt-ai-cloud-and-the-shape-of-a-sovereign-platform", "facts": [], "systems": [], "note": "Nothing on government backup sites."}
+{"n": 96, "slug": "2026-12-23-xaf-btw-afrinic-2026-year-end-closure-six-dates-tm336", "facts": [], "systems": [], "note": "Concerns AFRINIC's holiday closure notice and support channels; AFRINIC is not a public body and no backup or recovery site is mentioned."}
+{"n": 97, "slug": "2026-12-26-mus-fsc-circular-cyber-security-threats", "facts": [], "systems": [], "note": "Secure backups are asked of financial licensees; no public body's backup site is stated."}

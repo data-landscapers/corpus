@@ -8,3 +8,5 @@
 {"n": 39, "slug": "2026-03-23-tun-inm-acquisition-de-trois-radars-avances-pour-anticiper-les-pluies-avan", "facts": [], "systems": [], "note": "Document concerns weather radars, not backup sites."}
 {"n": 45, "slug": "2026-11-16-tun-kapitalis-ben-moussa-plateformes-publiques-resilience-numerique", "facts": [], "systems": [], "note": "Circular 5/2026 prescribes backups and recovery plans in general; no backup site in a named place is stated."}
 {"n": 49, "slug": "2026-11-19-tun-billet-une-alerte-de-cybers-curit-d-clench-e-la-presse-de-tunisie", "facts": [], "systems": [], "note": "Only a call for continuity and recovery plans; no backup site named."}
+{"n": 61, "slug": "2026-12-23-tun-cyberattaques-chiffres-ancs-s1-2026", "facts": [], "systems": [], "note": "A September circular requires public bodies to set up recovery plans, but states no backup site, existing plan covering government backup, or test."}
+{"n": 63, "slug": "2025-12-16-tun-independent-assurance-report", "facts": [], "systems": [], "note": "Continuity of key and certificate operations is mentioned, but no backup site is named."}

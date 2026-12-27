@@ -21,8 +21,8 @@ The African Union's interoperability framework and the AfCFTA Digital Trade Prot
 | Stage | Countries |
 |---|---|
 | 5 Mature | 12 |
-| 4 Operating | 8 |
-| 3 Established | 12 |
+| 4 Operating | 9 |
+| 3 Established | 11 |
 | 2 Nascent | 10 |
 | 1 Absent | 0 |
 | Unplaced | 4 |
@@ -126,6 +126,14 @@ Use of the national ID by other services was reported with figures in 2024.
 - The Bank of Uganda lists the 74 institutions with NIRA database access as commercial banks, microfinance institutions, a forex bureau, fintechs, insurance companies and one telecommunications company ([source, 2024-06](https://www.biometricupdate.com/202410/uganda-financial-institutions-sign-on-for-digital-kyc-through-national-id)).
 - The MP's statement names banking and telecoms (SIM registration) as sectors requiring QR-code verification of the national ID ([source, 2026-08-20](https://www.independent.co.ug/new-id-rollout-hits-qr-code-verification-hurdle/)).
 
+### Algeria: 4 Operating
+
+Unemployment benefit and criminal record services drew civil status by national ID number in 2024; the volume of use is not known.
+
+- The Interior Minister says public bodies connected to the automated NIN generation system obtain identity information electronically, sparing holders of biometric ID documents from presenting several documents ([source, 2025-12-08](https://www.algerie360.com/les-administrations-nont-plus-le-droit-dexiger-ces-documents-saayoud-promet-des-sanctions-severes/)).
+- An Interior Ministry director general said general use of the national identification number gives ministries automatic access to citizens' civil status, so that registration for unemployment benefit needs no civil status documents ([source, 2024-05-26](https://www.el-massa.com/dz/%D8%A7%D9%84%D8%AD%D8%AF%D8%AB/%D9%87%D9%88%D9%8A%D8%A9-%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D9%84%D9%83%D9%84-%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-2024)).
+- An Interior Ministry director general said several ministries use the national identification number to reach civil status data, citing unemployment benefit registration and criminal record requests at the Justice Ministry ([source, 2024-05-26](https://www.el-massa.com/dz/%D8%A7%D9%84%D8%AD%D8%AF%D8%AB/%D9%87%D9%88%D9%8A%D8%A9-%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D9%84%D9%83%D9%84-%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-2024)).
+
 ### Egypt: 4 Operating
 
 Lenders' and insurers' checks and government portals verified people against the national ID in 2026; no count of those checks is known.
@@ -185,13 +193,6 @@ Mobile money providers and the Electoral Commission checked people against the C
 
 - The RBZ Governor said all mobile money providers have been integrated with the Civil Registry system to verify customer identity at onboarding and in ongoing KYC reviews, and all wallets were rescreened with the Civil Registry by 30 June 2026 ([source, 2026-06-30](https://www.heraldonline.co.zw/rbz-closes-loopholes-on-mobile-money-illicit-financial-flows-fraud/)).
 - The Justice Minister said the Zimbabwe Electoral Commission was already using the Registrar-General's national population database to verify voter information and clean up the voters' roll ([source, 2026-07-23](https://www.zbcnews.co.zw/registrar-general-to-take-over-voters-roll-under-constitutional-reforms/)).
-
-### Algeria: 3 Established
-
-A service checked people against the national ID in 2026; no source found reports use in a second sector.
-
-- The Sports Ministry says holders of the national digital identity issued by the HCN can now access its WADHIFATI platform without creating an account, the user being identified through the unified digital identity ([source, 2026-08-12](https://www.horizons.dz/2026/08/les-plateformes-du-ministere-des-sports-integrees-dans-lecosysteme-national-des-services-numeriques/)).
-- The Interior Minister says public bodies connected to the automated NIN generation system obtain identity information electronically, sparing holders of biometric ID documents from presenting several documents ([source, 2025-12-08](https://www.algerie360.com/les-administrations-nont-plus-le-droit-dexiger-ces-documents-saayoud-promet-des-sanctions-severes/)).
 
 ### Botswana: 3 Established
 

@@ -120,3 +120,8 @@
 {"n": 224, "slug": "2026-12-23-mar-maroc-telecom-acquires-dataprotect", "facts": [], "systems": [], "note": "Nothing about police or station records."}
 {"n": 225, "slug": "2026-12-22-mar-frmf-digital-coach-training-platform", "facts": [], "systems": [], "note": "Football federation's coach training platform; nothing on police."}
 {"n": 226, "slug": "2026-08-13-mar-bulletin-officiel-7534-jazari-root-decision-1535-26", "facts": [], "systems": [], "note": "The Director General of National Security is listed as a party to the institute agreement; nothing on station records."}
+{"n": 227, "slug": "2026-12-23-mar-bank-al-maghrib-defense-cybersecurite", "facts": [], "systems": [], "note": "Nothing on police records."}
+{"n": 228, "slug": "2026-12-23-mar-numerique-epreuve-du-citoyen", "facts": [], "systems": [], "note": "Nothing on police station records; the criminal record window is a court service."}
+{"n": 230, "slug": "2026-12-25-mar-agadir-smart-police-patrols", "facts": [], "systems": [{"system": "Amane and Madar smart patrols", "country_label": "Morocco", "class": "surveillance", "platform": "AI-equipped police vehicles with database access", "owner": "Direction Generale de la Surete Nationale", "tiers": ""}], "note": "Patrol surveillance and database checks; no station recording of reports or cases."}
+{"n": 231, "slug": "2026-12-24-mar-bank-al-maghrib-permanent-cyber-vigilance", "facts": [], "systems": [], "note": "Banking-sector cyber vigilance; nothing on police station records."}
+{"n": 232, "slug": "2025-01-15-mar-decision-n-1-psco-2025-portant-agrement-de-la-societe-barid-al-maghrib", "facts": [], "systems": [], "note": "Nothing on police station records."}

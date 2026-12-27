@@ -19,3 +19,5 @@
 {"n": 88, "slug": "2026-11-07-sdn-darfur24-rsf-starlink-nuhud", "facts": [], "systems": [], "note": "States no share of people using the internet."}
 {"n": 89, "slug": "2026-12-07-sdn-sudanechoes-nyala-communications-blackout", "facts": [], "systems": [], "note": "No share of people using the internet."}
 {"n": 90, "slug": "2026-12-18-sdn-sudan-starlink-share-darfur-cut", "facts": [], "systems": [], "note": "The only usage figure (28.7% penetration, 15.4 million users) is DataReportal's, which the study excludes."}
+{"n": 95, "slug": "2026-10-01-2026-iiag-scorecard-sudan", "facts": [], "systems": [], "note": "Internet is an index score, not a share of people using it."}
+{"n": 99, "slug": "2026-12-26-independentarabia-sudan-war-parallel-satellite-internet-market", "facts": [], "systems": [], "note": "Only Cloudflare Radar shares of observed internet traffic are given, not the share of the population using the internet."}

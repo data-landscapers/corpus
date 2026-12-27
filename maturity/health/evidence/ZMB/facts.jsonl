@@ -40,3 +40,5 @@
 {"n": 66, "slug": "2024-07-01-zmb-terms-of-reference-interoperability-of-the-disability-management-infor", "facts": [], "systems": [], "note": "No fact stated for this study."}
 {"n": 78, "slug": "2026-12-11-zmb-nhima-openimis-integrated-health-insurance-mis", "facts": [], "systems": [], "note": "A health insurance system, neither routine facility reporting nor patient records."}
 {"n": 83, "slug": "2026-12-20-zmb-home-grown-digital-solutions", "facts": [], "systems": [], "note": "Nothing on health data."}
+{"n": 84, "slug": "2026-12-24-zmb-ministry-of-justice-paperless", "facts": [], "systems": [], "note": "Nothing on health."}
+{"n": 86, "slug": "2026-12-24-zmb-s4d-national-health-intelligence-center-interoperability", "facts": [], "systems": [], "note": "DHIS2 and SmartCare are named only as sources to be integrated; the document does not say what they record, where or at which tiers."}

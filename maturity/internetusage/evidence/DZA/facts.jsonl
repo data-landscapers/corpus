@@ -14,3 +14,9 @@
 {"n": 93, "slug": "2026-12-13-dza-medusa-cable-service-h1-2027", "facts": [], "systems": [], "note": "No share of people using the internet."}
 {"n": 94, "slug": "2026-12-14-sahel-new-internet-routes-to-the-sea", "facts": [], "systems": [], "note": "No internet use figure for Algeria."}
 {"n": 96, "slug": "2026-12-16-dza-ooredoo-pro-connect-plus", "facts": [], "systems": [], "note": "No share of the population using the internet is given."}
+{"n": 97, "slug": "2026-12-22-dza-zerrouki-apn-couverture-3000-zones", "facts": [], "systems": [{"system": "fixed internet subscriptions", "country_label": "7.2 million fixed internet subscribers, 4.4 million on fibre", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "Subscription counts only; no share of the population."}
+{"n": 98, "slug": "2026-10-01-2026-iiag-scorecard-algeria", "facts": [], "systems": [], "note": "Index scorecard: scores and ranks only, not recorded."}
+{"n": 100, "slug": "2026-12-23-dza-lavoie-postes-telecoms-17-chantiers-2027", "facts": [], "systems": [], "note": "Fixed internet subscription counts only, not a share of people using the internet."}
+{"n": 101, "slug": "2026-01-15-dza-radioalgerie-zerrouki-bande-passante-internationale", "facts": [], "systems": [], "note": "No share of people using the internet is given."}
+{"n": 102, "slug": "2026-12-22-dza-arpce-sanctions-couverture-qos", "facts": [], "systems": [], "note": "No share of people using the internet is given."}
+{"n": 104, "slug": "2026-12-24-dza-gap-internet-use-digital-financial-inclusion", "facts": [], "systems": [], "note": "The 82.91% internet use figure is from Global Findex 2024, a survey of adults only, which the study notes and never uses."}

@@ -674,6 +674,7 @@ GHA,AT mobile money,Ghana,retail,,AT,,2026-12-24-flutterwave-ghs-service-restore
 GHA,MoMo,Ghana,retail,,MobileMoney Fintech Ltd,,2026-12-24-gha-mobilemoney-fintech-agents-expand-services
 GHA,MTN mobile money,Ghana,retail,,MTN,,2026-12-24-pawapay-performance-degradation-affecting-mtn-openapi-services-x9fh9q
 GHA,mobile money,Ghana,retail,,,,2026-12-25-gtbank-ghana-mobile-money-down-christmas
+GHA,mobile money,Ghana,retail,,MobileMoney Fintech Limited,,2026-12-26-gha-momo-transactions-nearly-ghc5-trillion-2026
 GIN,NimbaPay,Guinea,retail,Mojaloop,BCRG,,2026-07-28-guinea-ecofin-nimbapay-national-instant-payment-system
 GIN,NimbaPay,Guinea,retail,Mojaloop,"BCRG, implemented by Guineenne de Monetique","banks, e-money institutions, microfinance institutions",2026-07-24-guinee-nimbapay-inclusion-financiere-infrastructure-numerique
 GIN,NimbaPay,Guinea,retail,Mojaloop,"BCRG, implemented by Guineenne de Monetique","banks, e-money institutions, microfinance institutions",2026-07-23-guinea-nimbapay-instant-payment-system-launch
@@ -861,6 +862,7 @@ LBR,Inclusive Instant Payment System,Liberia,retail,National Electronic Payment 
 LBR,Pay Na-Na (Inclusive Instant Payment System),Liberia,retail,,Central Bank of Liberia,,2026-12-18-lbr-kanacash-first-fintech-live-pay-na-na
 LBR,Inclusive Instant Payment System,Liberia,retail,,,,2026-12-16-lbr-cbl-neps-participation-agreements-official
 LBR,National Electronic Payment Switch (NEPS),Liberia,retail,,,,2026-12-16-lbr-cbl-neps-participation-agreements-official
+LBR,Liberia Orange services,Liberia,retail,mobile money,Orange,,2026-12-27-pawapay-performance-degradation-affecting-liberia-ora-gtnq8g
 LBY,OnePay - Mini Pay,Libya,retail,Masrafi Plus app,Jumhouria Bank,,2026-01-15-jumhuria-first-petrol-station-epayment-libyaherald
 LBY,Moamalat Financial Services Company,Libya,other,,,,2026-10-05-cbl-electronic-transactions-865-billion-dinars
 LBY,Moamalat Financial Services Company,Libya,other,,,,2026-10-05-lby-cbl-governor-banks-moamalat-liquidity-epayment
@@ -1083,6 +1085,7 @@ MUS,MauCAS,Mauritius,other,,Bank of Mauritius,,2025-07-25-mus-transformation-mon
 MUS,Blink,Mauritius,retail,,Emtel,,2026-12-05-mus-u-s-africa-business-summit-questions-a-marcelo-aleman-maurice-peut-auj
 MUS,Instant Payment System (MauCAS),Mauritius,retail,,,,2024-07-01-mus-nlta-online-mvl-declaration-user-guide
 MUS,Instant Payment System (MauCAS),MUS,retail,QR code and account transfer,,,2024-07-01-mus-nlta-online-mvl-payment-process-ips
+MUS,Online payment of fines (Supreme Court website),Mauritius,other,Supreme Court website,,,2026-10-30-mus-pmo-cabinet-highlights-2026-10-30
 MWI,Airtel Money,Malawi,retail,mobile money,Airtel Money Malawi,,2026-06-24-airtel-money-admarc-farmer-payments-itweb
 MWI,Malawi Police electronic traffic fine payment,MWI,other,,,,2026-09-04-itwebafrica-malawi-police-digital-traffic-fines
 MWI,TNM Mpamba,MWI,retail,,,,2026-09-04-itwebafrica-malawi-police-digital-traffic-fines
@@ -1368,6 +1371,7 @@ SLE,Instant Payment Service on the National Switch,Sierra Leone,retail,National 
 SLE,Q-Money,Sierra Leone,retail,mobile money,Qcell,,2024-10-07-sle-natca-fines-africell-and-orange-le500-million-each
 SLE,Wazzam,SLE,other,digital wallet,Africell,,2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa
 SLE,mobile money,SLE,retail,,,,2026-12-08-sle-telecom-operators-tariff-review-natca
+SLE,mobile money,Sierra Leone,retail,,mobile money operators,,2026-12-26-sle-bsl-confirms-cyber-incidents-banks-mobile-money
 SOM,Somalia Instant Payment System,Somalia,retail,ISO 20022,Central Bank of Somalia,,2026-10-05-som-itweb-mobile-money-silos
 SOM,EVC Plus,Somalia,retail,,Hormuud Telecom,,2026-10-05-som-itweb-mobile-money-silos
 SOM,SIPS,Somalia,retail,ISO 20022,Central Bank of Somalia and 13 commercial banks (Somalia Payment Switch),,2026-07-27-somalia-expand-instant-payment-system-hiiraan
@@ -1615,6 +1619,7 @@ TZA,Vodacom,Tanzania,retail,,Vodacom,,2026-12-23-pawapay-performance-degradation
 TZA,Vodacom M-Pesa,TZA,retail,Vodacom M-Pesa,Vodacom,,2026-12-21-ken-mpesa-cross-border-merchant-payments-eac
 TZA,Tanzania Instant Payment System (TIPS),TZA,retail,,,,2026-12-24-tza-bot-holds-december-31-digital-payments-deadline
 TZA,Tanzania Quick Response Code (TanQR),TZA,retail,,,,2026-12-24-tza-bot-holds-december-31-digital-payments-deadline
+TZA,Yas and Vodacom remittance gateways,Tanzania,retail,pawaPay,,,2026-12-27-pawapay-performance-degradation-affecting-tanzania-ya-l3xprb
 UGA,MTN MoMo,Uganda,retail,"MoMo app, USSD *165*3#",MTN Mobile Money (U) Limited,,2026-03-30-mtn-momo-power-of-momo-campaign
 UGA,MTN MoMo,Uganda,retail,mobile money,MTN Uganda,,2025-12-23 URA Launches Enhanced Tax Payment Services on MTN MoMo to Boost Digital Compliance
 UGA,URA tax payment on MTN MoMo,Uganda,other,USSD *165*18#,URA,,2025-12-23 URA Launches Enhanced Tax Payment Services on MTN MoMo to Boost Digital Compliance

@@ -256,13 +256,15 @@ County teams registered births online in 2024 and a new registry concession pass
 
 ### Libya: 3 Established
 
-All civil registration offices were automated and linked to one database, the health ministry said in 2022; no source says whether events are entered there.
+Libya's civil registry systems covered offices nationwide and held births and deaths in 2026; whether offices enter them at registration is not known.
 
 *Advancing; Identity integrated; Backlog capture.*
 
 - The Ministry of Health's Health Information Centre says its 2020 report was generated from the Civil Registration Authority's electronic system, which recorded 231,670 births and 31,051 deaths in 2020 ([source, 2020](https://seha.ly/media/statistics_reports/vital-statistics-report-for-the-year-2020mD5xx9G.pdf)).
 - The Health Information Centre states that all Civil Registration Authority offices are fully automated and electronically linked to the central CRA, working through a single automated system on the same database; no date is given, so the document's published year is used ([source, 2022](https://seha.ly/media/statistics_reports/vital-statistics-report-for-the-year-2020mD5xx9G.pdf)).
 - The Health Information Centre states that all CRA offices are fully automated and linked: the foreword counts 12 branches, 133 issuing offices and 400 service offices on the single system, while the historical overview gives 12 branches and 380 service offices; no date is given, so the published year is used ([source, 2022](https://seha.ly/media/statistics_reports/vital-statistics-report-for-the-year-2020mD5xx9G.pdf)).
+- The Health Information and Documentation Centre says birth and death data are recorded in and extracted from the Civil Registry Authority's electronic systems ([source, 2026-12-22](https://alwasat.ly/news/489844)).
+- The Health Information and Documentation Centre says the Civil Registry Authority's electronic systems cover all of Libya through 14 branches, 133 main offices and 400 service offices ([source, 2026-12-22](https://alwasat.ly/news/489844)).
 
 ### Madagascar: 3 Established
 
@@ -429,6 +431,8 @@ Births are registered online at 242 equipped health facilities, as of March 2026
 ### Sudan: 3 Established
 
 Births and deaths are held in a national electronic registry, with one office named in 2026; how many offices enter records is not known.
+
+*Advancing.*
 
 - The civil registry centre of South Gezira locality (Al-Hosh office) announced it had issued an electronic birth certificate, drawn up at the office on 17 May 2026, for a child born in August 2023, as reported by Al-Nawrs News; the report does not say how the underlying record is made or held ([source, 2026-05-17](https://alnawrs.com/212689)).
 - One local office is named as issuing an electronic birth certificate on 17 May 2026: the Al-Hosh office of the South Gezira locality civil registry centre, serving the locality and its surrounding rural villages; no total of offices is given (Al-Nawrs News) ([source, 2026-05-17](https://alnawrs.com/212689)).

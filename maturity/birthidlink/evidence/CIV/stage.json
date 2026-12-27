@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "CIV-001;CIV-004;CIV-008",
-      "gaps": "No source found since October 2023 says deaths retire ID numbers, so the 2025 figure for numbers issued via the civil registry cannot lift the cell.",
-      "note": "ONECI runs both registers and issued 1,291,891 ID numbers through the civil registry in 2025, so births feed the ID system. Nothing found says deaths retire ID numbers, so question 3 is unmet and the cell stays at 3.",
-      "as_at": "2026-11-07"
+      "gaps": "No source found since October 2023 says deaths retire ID numbers. ONECI's June 2024 statement that deaths and other events are integrated into the register of persons (CIV-016) is given as the objective of a system then reaching about half of centres, and ONECI's May 2026 slides still set out death updating the identity as a path.",
+      "note": "ONECI runs both registers and issued 1,291,891 ID numbers through the civil registry in 2025, so births feed the ID system. Nothing shows deaths retiring ID numbers in service, so question 3 is unmet and the cell stays at 3.",
+      "as_at": "2026-12-27"
     }
   ]
 }

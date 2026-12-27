@@ -37,3 +37,8 @@
 {"n": 143, "slug": "2025-01-01-zwe-analysis-of-the-2024-fourth-quarter-q4-statutory-report-for-the-minist", "facts": [], "systems": [{"system": "Internet penetration rate (ministry report)", "country_label": "83.52 against a target of 70", "class": "other", "platform": "", "owner": "Ministry of ICT, Postal and Courier Services", "tiers": ""}], "note": "The 83.52 internet penetration rate is a ministry performance figure not stated as a share of people using the internet."}
 {"n": 144, "slug": "2026-12-17-zwe-telone-legacy-debt-warehousing", "facts": [], "systems": [], "note": "No share of people using the internet."}
 {"n": 145, "slug": "2026-12-09-zwe-econet-500m-4g-5g-migration", "facts": [], "systems": [], "note": "Only an operator's share of its customers on 4G and 5G, not a share of people using the internet."}
+{"n": 147, "slug": "2026-12-21-the-children-southern-africa-must-listen-to", "facts": [], "systems": [], "note": "No internet use share."}
+{"n": 148, "slug": "2026-12-20-zwe-village-elders-free-starlink", "facts": [], "systems": [], "note": "No share of people using the internet is given."}
+{"n": 149, "slug": "2025-07-10-zwe-ministry-of-ict-calls-for-public-input-on-national-child-online-protec", "facts": [], "systems": [], "note": "No internet use figure."}
+{"n": 151, "slug": "2026-12-22-zwe-newsday-econet-data-prices-tax-comparison", "facts": [], "systems": [], "note": "Gives data traffic and remarks on low smartphone penetration; no share of people using the internet."}
+{"n": 153, "slug": "2026-12-24-zwe-government-takes-24-cents-per-dollar-on-data", "facts": [], "systems": [], "note": "No share of people using the internet; only mobile data traffic volumes."}

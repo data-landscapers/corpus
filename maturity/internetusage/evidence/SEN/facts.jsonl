@@ -14,3 +14,5 @@
 {"n": 127, "slug": "2026-01-01-sen-senegal-global-hub", "facts": [{"sub_indicator": "use", "aspect": "users", "value": "estimate:58.1", "fact": "UNESCO's readiness profile says the ITU reported 58.10% of Senegal's population using the internet as of 2021.", "as_of": "2021", "date_precision": "year", "system": "ITU internet use series", "class": "use"}], "systems": [], "note": ""}
 {"n": 128, "slug": "2024-01-11-sen-senegal-le-ministre-des-finances-proscrit-les-plateformes-de-credit-en", "facts": [], "systems": [], "note": "The document gives no internet usage figure."}
 {"n": 129, "slug": "2026-11-30-xaf-13-african-nations-secure-seats-at-global-tech-table-as-itu-sets-new-ai-rules", "facts": [], "systems": [], "note": "No internet usage figure stated."}
+{"n": 148, "slug": "2026-10-01-2026-iiag-scorecard-senegal", "facts": [], "systems": [], "note": "Internet appears only as an index score, not a share of people using it."}
+{"n": 150, "slug": "2026-12-24-civ-pnud-tech4peace-jeunes-desinformation", "facts": [], "systems": [], "note": "Only a bootcamp held at Thies; no usage figure."}

@@ -22,3 +22,7 @@
 {"n": 67, "slug": "2026-11-27-sen-cybersecurite-publication-de-la-loi-n-2026-20-sur-la-securite-numeriqu", "facts": [], "systems": [], "note": "The law requires continuity and recovery plans of critical infrastructure operators; no backup site or plan for government systems is stated."}
 {"n": 69, "slug": "2026-11-27-xaf-when-essential-services-go-offline-africa-s-digital-vulnerabilities", "facts": [], "systems": [], "note": "Nothing stated."}
 {"n": 70, "slug": "2026-11-30-sen-promulgation-de-la-loi-sur-la-protection-des-iic-et-la-securite-numeri", "facts": [], "systems": [], "note": "Law requires operators to draw up continuity and recovery plans; no government backup site named."}
+{"n": 76, "slug": "2026-12-19-sen-wave-securite-sipen", "facts": [], "systems": [], "note": "No public body's backup site is mentioned; continuity planning is discussed for financial firms."}
+{"n": 77, "slug": "2026-12-21-declaration-de-dakar-le-sipen-2026-demande-un-exercice-de-crise-cyber", "facts": [], "systems": [], "note": "Calls for recovery-plan testing by all organisations; no government backup site stated."}
+{"n": 78, "slug": "2026-12-21-socialnetlink-sen-critical-infrastructure-decrees", "facts": [], "systems": [], "note": "No backup site is mentioned."}
+{"n": 79, "slug": "2026-12-21-socialnetlink-sen-ransomware-panel", "facts": [], "systems": [], "note": "Panel advice on offline and off-site backups; no public body's backup site is named."}

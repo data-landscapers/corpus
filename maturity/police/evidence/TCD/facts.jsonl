@@ -64,3 +64,4 @@
 {"n": 87, "slug": "2023-12-08-tcd-les-fonctionnaires-peuvent-desormais-consulter-leurs-releves-de-salair", "facts": [], "systems": [], "note": "Nothing on police records."}
 {"n": 88, "slug": "2026-12-04-tcd-atpe-premieres-cartes-biometriques-refugies", "facts": [], "systems": [], "note": "The document states nothing this study asks for Chad."}
 {"n": 89, "slug": "2026-12-04-tcd-kumba-recensement-biometrique-detenus-justice", "facts": [], "systems": [], "note": "Document reports a prisons-only biometric detainee enrolment; it states nothing this study asks."}
+{"n": 98, "slug": "2026-12-24-tcd-ministre-inspecte-dispositif-e-visa", "facts": [], "systems": [{"system": "E-Visa", "country_label": "Chad", "class": "border", "platform": "", "owner": "", "tiers": ""}], "note": "Ministerial inspection of the airport e-visa platform, a border system; nothing on station records."}

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "link",
-      "stage": "no evidence",
-      "link": "",
+      "stage": "3",
+      "link": "inservice",
       "events": "",
       "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found says whether the civil register and the ID system are linked.",
-      "note": "Rebuild: no evidence row on the link has been found, so no stage is set.",
-      "as_at": "2026-10-22"
+      "stage_sources": "MAR-001",
+      "gaps": "No source found since October 2023 says births enrol people in the ID system and deaths retire their numbers. No figure for records exchanged has been found.",
+      "note": "A June 2024 account says the civil-status management system retrieves the digital civil and social identifier from the generator shared by the population and civil-status registers, so one link is in service. Nothing shows births and deaths updating the ID system, so stage 4 is not met.",
+      "as_at": "2026-12-27"
     }
   ]
 }

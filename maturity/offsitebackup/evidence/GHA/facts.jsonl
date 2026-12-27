@@ -21,3 +21,6 @@
 {"n": 84, "slug": "2026-12-11-gha-nca-to-inspect-mtn-data-centre-network-resilience-after-outage", "facts": [], "systems": [], "note": "Operator backup arrangements to be reviewed; no government backup site stated."}
 {"n": 86, "slug": "2026-12-11-gha-mtn-outage-compensation-package-ussd-anomaly", "facts": [], "systems": [], "note": "The backup and disaster recovery mentioned are a mobile operator's, not a public body's."}
 {"n": 87, "slug": "2026-12-14-beyond-the-cyberattack-what-ghanas-banking-disruptions-reveal-about-cy", "facts": [], "systems": [], "note": "Disaster recovery is urged for banks; no public body's backup site stated."}
+{"n": 89, "slug": "2026-12-18-gha-cyber-risk-and-financial-system-resilience-in-ghana", "facts": [], "systems": [], "note": "Nothing on a government backup site."}
+{"n": 93, "slug": "2026-12-21-gha-christmas-banking-cyber-resilience", "facts": [], "systems": [], "note": "Recommendations on bank disaster recovery say nothing of a public body's backup site."}
+{"n": 94, "slug": "2026-12-21-xaf-businessday-papss-struggles-displace-foreign-banks", "facts": [], "systems": [], "note": "No backup site mentioned."}

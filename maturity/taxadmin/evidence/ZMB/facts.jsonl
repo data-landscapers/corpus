@@ -10,3 +10,4 @@
 {"n": 55, "slug": "2026-01-15 How Digital Public Infrastructure Is Transforming Health and Identity in Rural Zambia", "facts": [], "systems": [], "note": "Nothing on tax filing or payment."}
 {"n": 59, "slug": "2026-12-20-zmb-home-grown-digital-solutions", "facts": [], "systems": [{"system": "TaxOnline 2", "country_label": "TaxOnline 2", "class": "taxsystem", "platform": "", "owner": "Zambia Revenue Authority", "tiers": ""}], "note": "The document says TaxOnline 2 facilitated revenue collection but says nothing of online filing, how taxes are paid or the share filed online."}
 {"n": 60, "slug": "2026-12-24-zmb-ministry-of-justice-paperless", "facts": [], "systems": [], "note": "Nothing on tax."}
+{"n": 61, "slug": "2026-12-24-zmb-s4d-national-health-intelligence-center-interoperability", "facts": [], "systems": [], "note": "No tax filing or payment system is mentioned."}

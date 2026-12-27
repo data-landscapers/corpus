@@ -26,6 +26,7 @@ BEN,2025-02-17-ben-anip-de-nouvelles-solutions-numeriques-pour-des-prestations-a
 BEN,2025-02-21-ben-inquietudes-autour-de-la-fiabilite-de-la-liste-electorale-informatisee,,2026-11-04
 BEN,2025-04-01-ben-fid-ia-bien-public-recommandations,,2026-10-19
 BEN,2025-05-01-ben-the-beninese-experience-with-data-sharing-platforms,,2026-10-29
+BEN,2025-07-09-ben-modernisation-de-lidentification-des-personnes-le-projet-wuri-benin-ap,,2026-12-27
 BEN,2025-08-11-ben-electoral-file-audit-the-initial-conclusions-of-the-expert-mission,,2026-11-04
 BEN,2025-09-08-ben-le-benin-modernise-lenregistrement-des-naissances-avec-un-guichet-uniq,,2026-11-08
 BEN,2025-09-11-ben-beninwebtv-liste-electorale-provisoire-anip,,2026-10-19
@@ -79,10 +80,12 @@ CAF,2026-05-14-caf-centrafrique-le-gufe-rca-lance-un-site-internet-pour-modernis
 CAF,2026-12-10-caf-amini-cadastres-ia,,2026-12-13
 CAF,2026-12-18-xaf-btw-afrinic-election-36-countries-no-vote,,2026-12-19
 CIV,2024-05-30-civ-id4africa-2024-le-dg-de-l-oneci-parle-de-l-inclusion-des-deplaces-de-f,,2026-12-11
+CIV,2024-06-28-civ-l-oneci-partage-le-mode-operatoire-du-processus-de-digitalisation-de-l,,2026-12-27
 CIV,2024-07-15-civ-cote-d-ivoire-le-numerique-au-service-de-la-securite-et-la-fiabilite-d,,2026-11-09
 CIV,2024-07-16-civ-le-dg-de-l-oneci-echange-avec-la-presse-nationale,,2026-11-09
 CIV,2024-10-27-civ-cni-double-identite-enregistrement-des-naissances-nni-les-clarificatio,,2026-10-23
 CIV,2025-03-17-civ-rencontre-avec-les-partis-et-groupements-politiques-et-des-organisatio,,2026-11-04
+CIV,2025-04-24-civ-lancement-officiel-de-l-application-myoneci,,2026-12-27
 CIV,2025-06-02-cei-point-de-presse-liste-electorale-definitive-2025,,2026-10-19
 CIV,2025-06-19-civ-ago-christian-kodia-le-numero-national-d-identification-nni-est-l-elem,,2026-11-08
 CIV,2025-07-10-civ-environnement-des-affaires-le-cepici-lance-l-annuaire-idu-un-registre,,2026-10-29
@@ -91,9 +94,11 @@ CIV,2025-09-17-civ-digitalmag-id-day-2025-oneci-nni,,2026-10-19
 CIV,2025-10-01-civ-cote-d-ivoire-deploiement-du-logiciel-d-etat-civil-de-l-oneci-dans-le,,2026-11-12
 CIV,2025-10-01-civ-fratmat-adressage-abidjan-fin-31-decembre,,2026-10-23
 CIV,2025-11-12-civ-l-oneci-et-la-sgci-scellent-un-partenariat-strategique-pour-une-authen,,2026-11-09
+CIV,2025-12-29-civ-signature-de-convention,,2026-12-27
 CIV,2026-03-04-civ-adressage-des-rues-en-cote-d-ivoire-la-ville-prend-enfin-un-nom-et-un,,2026-11-23
 CIV,2026-03-13-civ-afor-signature-electronique-certificats-fonciers,,2026-10-23
 CIV,2026-04-03-civ-l-oneci-et-le-bcpfs-scellent-une-convention-strategique-au-service-de,,2026-12-11
+CIV,2026-04-13-civ-signature-de-convention-l-oneci-apporte-son-expertise-a-quipux-afrique,,2026-12-27
 CIV,2026-05-01-civ-country-playbook-cote-d-ivoire-id4africa-2026-29,,2026-11-08
 CIV,2026-05-01-civ-deploiement-a-linternational-loneci-connecte-madrid-au-registre-nation,,2026-11-13
 CIV,2026-05-01-civ-la-cote-d-ivoire-vers-une-identite-juridique-et-numerique-integree-au,,2026-10-23
@@ -111,6 +116,7 @@ CIV,2026-12-11-civ-cote-d-ivoire-25-millions-d-actes-d-etat-civil-a-numeriser-d-
 CIV,2026-12-16-civ-cote-divoire-loneci-poursuit-la-digitalisation-de-lidentite,,2026-12-17
 CIV,2026-12-18-xaf-btw-afrinic-election-36-countries-no-vote,,2026-12-19
 CIV,2026-12-21-sipen-2026-luemoa-engagera-en-2027-la-redaction-dune-strategie-regiona,,2026-12-21
+CIV,2026-12-26-cote-divoire-les-startups-numeriques-ont-desormais-leur-portail,,2026-12-27
 CMR,2023-11-22-cmr-nidc-cameroon-voters-card-identification-of-citizens-for-electoral-purposes,,2026-11-08
 CMR,2025-01-31-cameroon-gabon-uganda-biometric-voter-registers-integrity-biometricupdate,,2026-10-19
 CMR,2025-05-08-lejour-elecam-acquires-1000-biometric-enrolment-kits,,2026-10-19
@@ -219,6 +225,7 @@ DZA,2026-04-16-dza-elections-legislatives-l-anie-mise-sur-le-numerique-pour-gara
 DZA,2026-05-01-dza-id4africa-numerisation-etat-civil-cnibe,,2026-10-19
 DZA,2026-10-12-dza-capdz-oran-1-5-million-official-geolocated-addresses,,2026-10-29
 DZA,2026-10-17-dza-cnrc-portail-creation-entreprise-accueil,,2026-10-23
+DZA,2026-11-15-dza-foncier-en-algerie-les-documents-telecharges-en-ligne-certifies-electr,,2026-12-27
 DZA,2026-12-18-xaf-btw-afrinic-election-36-countries-no-vote,,2026-12-19
 DZA,2026-12-22-dza-cnrc-sidjilcom-beneficiaires-effectifs,,2026-12-24
 EGY,2017-08-01-egy-nea-law-198-2017-national-election-authority,,2026-10-19
@@ -360,11 +367,13 @@ KEN,2026-12-18-ken-court-iebc-technology-policy-manual-voting,,2026-12-19
 KEN,2026-12-18-xaf-btw-afrinic-election-36-countries-no-vote,,2026-12-19
 KEN,2026-12-20-ken-iebc-miru-defend-sh14-3bn-election-technology-tender-cite-sh1-57bn-cos,,2026-12-21
 KEN,2026-12-22-ken-kdeap-ksh26bn-tenders-courts-marriage-prisons,,2026-12-24
+KEN,2026-12-27-ken-miru-tender-opposition-split,,2026-12-27
 LBR,2024-02-05-lbr-newspublictrust-nir-mobile-teams,,2026-10-19
 LBR,2024-11-11-lbr-liberia-eyes-biometrics-for-voter-authentication,,2026-11-04
 LBR,2025-03-17-lbr-boosted-lla-gets-swedish-support,,2026-12-18
 LBR,2025-06-01-nir-relevance-national-special-elections,,2026-10-19
 LBR,2025-06-20-lbr-flawed-expensive-and-slow-house-turns-heat-on-national-id-chief,,2026-11-13
+LBR,2025-07-09-lbr-liberia-president-boakai-appoints-kofi-woods-to-lead-biometric-id-roll,,2026-12-27
 LBR,2025-10-27-lbr-lla-deepens-land-reforms-launches-new-deed-form-guidelines-digital-sys,,2026-11-13
 LBR,2025-12-29-lbr-lla-psa-new-standardized-deed-form,,2026-11-13
 LBR,2026-03-20-lbr-national-id-card-rollout-continues-to-be-held-up-by-1-7-million-unpaid,,2026-11-09
@@ -408,6 +417,7 @@ LSO,2026-10-12-lso-govls-world-bank-digital-address,,2026-11-03
 LSO,2026-10-30-lso-movable-assets-unlock-loans-for-businesses,,2026-11-04
 LSO,2026-11-20-lso-iec-moves-to-harmonise-voters-roll,,2026-11-23
 LSO,2026-12-15-lso-undp-eu-ict-equipment-iec,,2026-12-17
+MAR,2024-06-25-mar-afin-den-simplifier-lacces-linterieur-renforce-sa-data-de-letat-civil,,2026-12-27
 MAR,2024-10-02-mar-omar-seghrouchni-cndp-l-investissement-n-absout-pas-les-violations-des,,2026-10-30
 MAR,2024-10-29-aujourdhui-registre-national-etat-civil-digital,,2026-10-19
 MAR,2025-01-20-mar-evenements-significatifs-de-controle,,2026-11-03
@@ -438,6 +448,7 @@ MDG,2026-10-24-mdg-liste-electorale-biometrique-la-ceni-et-ses-partenaires-prepa
 MDG,2026-11-30-mdg-enregistrement-des-naissances-l-inscription-scolaire-comme-levier,,2026-12-02
 MDG,2026-11-30-mdg-identite-l-etat-civil-numerique-face-au-defi-de-la-coordination,,2026-12-02
 MDG,2026-12-15-mdg-ceni-site-suspended-cyber-threats,,2026-12-16
+MDG,2026-12-24-mdg-ceni-liste-electorale-inscription-en-ligne-cyberattaques,,2026-12-27
 MLI,2024-02-20-mli-bamada-mali-recupere-fichiers-ravec,,2026-10-19
 MLI,2024-03-01-mli-ateliers-sur-les-obligations-de-transparence-des-personnes-morales-et,,2026-10-29
 MLI,2025-01-02-mli-loi-electorale-les-articles-52-57-et-70-modifies,,2026-11-04
@@ -516,6 +527,8 @@ NGA,2026-04-23-nga-from-analogue-to-digital-the-judiciary-s-slow-but-steady-push
 NGA,2026-06-03-thisday-inec-probes-cvr-database-access,,2026-12-21
 NGA,2026-06-04-blueprint-inec-database-leak-police-dss-probe,,2026-12-21
 NGA,2026-06-20-nga-tech-firm-to-tackle-delays-in-c-of-o-processing,,2026-11-12
+NGA,2026-07-11-nga-the-hidden-cost-of-poor-death-record-interoperability,,2026-12-27
+NGA,2026-07-15-nga-nigerians-can-now-register-births-obtain-certificates-from-home-npc,,2026-12-27
 NGA,2026-07-17-nga-six-months-to-presidential-poll-inec-raises-preparation-tempo,,2026-11-04
 NGA,2026-09-15-nga-thecabal-inec-nin-integration-national-voter-register,,2026-10-19
 NGA,2026-09-16-nga-authorityngr-au-pre-election-mission-inec-voter-registration,,2026-10-19
@@ -553,6 +566,9 @@ NGA,2026-12-19-nga-itpulse-afrinic-election-excluded-holders,,2026-12-21
 NGA,2026-12-21-nga-inec-to-ncc-ensure-no-polling-unit-result-is-delayed-due-to-network-fa,,2026-12-21
 NGA,2026-12-22-nga-2027-group-asks-inec-to-suspend-compulsory-use-of-e-ec8a,,2026-12-24
 NGA,2026-12-22-nga-2027-yiaga-africa-demands-independent-audit-of-voter-register,,2026-12-24
+NGA,2026-12-23-inec-abia-bvas-irev,,2026-12-27
+NGA,2026-12-24-nga-2027-misinformation-could-trigger-electoral-violence-inec,,2026-12-27
+NGA,2026-12-27-nga-inec-voter-register-audit-yiaga,,2026-12-27
 RWA,2018-09-19-rwa-idea-biometric-voter-identification-rwanda,,2026-10-19
 RWA,2023-11-29-organic-law-001-2023-ol-amending-elections-law,,2026-10-19
 RWA,2024-05-18-rwa-rwandainnigeria-diaspora-voter-registration,,2026-10-19
@@ -586,6 +602,7 @@ SEN,2026-11-11-xaf-gpsdd-statcom-10-nso-leadership,,2026-11-21
 SEN,2026-12-07-sen-modernisation-de-letat-civil-generalisation-du-processus,,2026-12-09
 SEN,2026-12-10-sen-entretien-matar-ndao-digitalisation-etat-civil,,2026-12-13
 SEN,2026-12-21-sipen-2026-luemoa-engagera-en-2027-la-redaction-dune-strategie-regiona,,2026-12-21
+SEN,2026-12-24-sen-rapport-commission-projet-de-loi-35-2026-protection-sociale,,2026-12-27
 SLE,2023-01-01-sle-eueom-final-report-general-elections,,2026-10-19
 SLE,2024-02-01-sle-what-happened-to-sierra-leone-s-biometric-property-registration-agreem,,2026-11-13
 SLE,2024-08-20-sle-press-statement-by-the-director-general-national-civil-registration-au,,2026-12-11
@@ -606,6 +623,7 @@ SOM,2026-10-22-som-somali-justice-ministry-orders-marriage-officiants-to-registe
 SOM,2026-11-10-ria-bringing-more-voices-into-the-room-africa-igf-2026,,2026-11-11
 SOM,2026-12-05-som-galmudug-launches-ebusiness-system-to-streamline-business-registration-and-licen,,2026-12-09
 SOM,2026-12-16-eri-horn-telecoms-afrinic-board-vote,,2026-12-17
+SOM,2026-12-26-som-wasaaradda-ganacsiga-diiwaangelinta-ebusiness,,2026-12-27
 SSD,2024-06-13-uncertainty-surrounds-plan-to-start-voter-registration,,2026-10-19
 SSD,2024-11-25-ssd-onecitizen-juba-geographic-addressing,,2026-10-23
 SSD,2025-01-28-ssd-amdiss-facebook-tiktok-ban-lifted,,2026-10-19

@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-LBY,admin,use,coverage,,,,,nothing held
-LBY,admin,source,coverage,civil-registration;education;health,2026-01,LBY-004,LBY-001=civil-registration;LBY-002=civil-registration,
-LBY,admin,series,coverage,civil-registration;education;health,2026-01,LBY-005,LBY-003=health,
+LBY,admin,use,coverage,published,2026-12-22,LBY-006;LBY-008,,
+LBY,admin,source,coverage,civil-registration,2026-12-22,LBY-007;LBY-009,LBY-001=civil-registration;LBY-002=civil-registration,
+LBY,admin,series,coverage,,,,,nothing found

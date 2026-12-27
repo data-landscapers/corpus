@@ -17,8 +17,8 @@ GAB,005,removed,"Top-stage check, arrivals of 2026-10-17: a project's priority s
 SEN,005,removed,Rebuild 2026-10-27: the same unpromulgated bill as SEN-003; the authority is not yet created.
 SEN,006,removed,Rebuild 2026-10-27: the same unpromulgated bill as SEN-004; no designation is in force.
 ZMB,011,removed,"Rebuild 2026-10-27: an advisory on misleading and AI-made content, not a cyber incident, as ZMB-007 (question 2)."
-BFA,018,removed,"4c 2026-10-28: the minister gives the country's 2023 alert count and attack shares; no national body is stated to have handled an incident or issued an alert (question 2)."
-DZA,009,removed,"4c 2026-10-28: a think tank says the authorities activated an unnamed incident response team during the CrowdStrike outage; no national body is named handling an incident (question 2)."
+BFA,018,removed,4c 2026-10-28: the minister gives the country's 2023 alert count and attack shares; no national body is stated to have handled an incident or issued an alert (question 2).
+DZA,009,removed,4c 2026-10-28: a think tank says the authorities activated an unnamed incident response team during the CrowdStrike outage; no national body is named handling an incident (question 2).
 MOZ,002,removed,"4c 2026-10-28: sectors named as critical, with no designation instrument or reporting duty, as MOZ-009. MOZ-016 and MOZ-019 carry the duty under Lei 13/2026."
 BEN,005,revalued: recorded,"A count of counts vulnerabilities and incidents found, not incidents dealt with: recording, not dealing with incidents (question 4, Bill 2026-10-30)."
 CIV,034,revalued: recorded,"A count of cybercrime cases recorded: recording, not dealing with incidents (question 4, Bill 2026-10-30)."
@@ -52,4 +52,5 @@ NGA,032,removed,"Stage 4c: the 2024 amendment's reporting duty to the national C
 RWA,015,removed,"Stage 4c: a viewpoint naming the NCSA, a body held"
 ZMB,013,removed,"Stage 4c: the 2025 Act setting up the agency, a body held as ZMB-008"
 ZMB,015,removed,"The Act's reporting duty falls on controllers of designated infrastructure and no designation notice is stated, so no operator is yet bound, as ZMB-009 (question 3)."
-LBR,004,foundation,strategy,removed,"Stage 4c: a writer's passing reference to the strategy, held; the 2026 regulations are named with no body or date"
+LBR,004,foundation,strategy
+MUS,137,removed,"Stage 4c: designation regulations introduced, no system said to be designated"

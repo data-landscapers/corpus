@@ -63,3 +63,7 @@
 {"n": 119, "slug": "2026-12-17-zwe-telone-legacy-debt-warehousing", "facts": [], "systems": [], "note": "Nothing on satellite broadband."}
 {"n": 120, "slug": "2026-12-09-zwe-econet-500m-4g-5g-migration", "facts": [], "systems": [], "note": "Nothing on satellite broadband."}
 {"n": 121, "slug": "2026-12-20-zwe-village-elders-free-starlink", "facts": [], "systems": [], "note": "A private free Starlink hotspot; nothing on licensing or on sale by a licensed provider."}
+{"n": 122, "slug": "2026-12-22-zwe-newsday-econet-data-prices-tax-comparison", "facts": [], "systems": [], "note": "Nothing on satellite internet."}
+{"n": 123, "slug": "2026-12-24-zwe-mat-south-21-starlink-units", "facts": [], "systems": [], "note": "Free Starlink units distributed; nothing stated on licensing, sale or subscriber counts."}
+{"n": 124, "slug": "2026-12-24-zwe-starlink-kits-10-chipinge-schools", "facts": [], "systems": [{"system": "Starlink", "country_label": "Starlink kits given to 10 rural schools", "class": "other", "platform": "Starlink", "owner": "", "tiers": ""}], "note": "Kits handed to schools; nothing states a licence or sale to households or businesses."}
+{"n": 125, "slug": "2026-12-24-zwe-government-takes-24-cents-per-dollar-on-data", "facts": [], "systems": [], "note": "Nothing on satellite broadband."}

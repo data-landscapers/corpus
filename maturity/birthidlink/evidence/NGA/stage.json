@@ -6,13 +6,13 @@
       "stage": "3",
       "link": "inservice",
       "events": "",
-      "reported": "",
+      "reported": "reported",
       "cap": "",
       "flags": "",
       "stage_sources": "NGA-001;NGA-005",
-      "gaps": "No source found since October 2023 says births enrol people in the ID system and deaths retire their numbers.",
-      "note": "Rebuild: the NPC issues a NIN at birth registration through the e-CRVS (2024, 2025); a 2026 assessment found health-facility interoperability stalled, which does not reverse the registry link. Nothing found says deaths retire numbers.",
-      "as_at": "2026-10-22"
+      "gaps": "No source found since October 2023 shows deaths retiring ID numbers through the civil register: the VitalReg technical partner's July 2026 statement (NGA-014) is of what the platform would do, and a July 2026 report has relatives taking the death certificate to a NIMC centre.",
+      "note": "The civil register feeds the ID system at birth (NGA-005, NGA-015), and a July 2026 report gives 557,000 records sent and awaiting a NIN (NGA-013), with a backlog that the agencies blame on technical faults. Deaths are not shown retiring numbers, so the rungs above 3 are not met.",
+      "as_at": "2026-12-27"
     }
   ]
 }

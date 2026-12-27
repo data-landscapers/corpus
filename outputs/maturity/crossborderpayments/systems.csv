@@ -370,6 +370,7 @@ MWI,SADC-RTGS,Malawi,crossborder,,South African Reserve Bank for SADC central ba
 MWI,Xend,MWI,crossborder,wallet interoperability network,TerraPay,,2026-12-16-airtel-money-and-terrapay-launch-cross-border-transfers-across-six-african-marke
 MWI,Xend,Malawi,crossborder,Airtel Money,TerraPay,,2026-12-16-zmb-airtel-money-partners-with-terrapay-to-simplify-cross-border-payments
 MWI,TerraPay Xend,Malawi,crossborder,Xend,TerraPay,,2026-12-19-xea-safaricom-airtel-merchant-payments-six-markets
+MWI,Digital Retail Payment Platform (DRPP),Malawi,crossborder,DRPP,COMESA Clearing House,,2026-12-27-xaf-lapresse-comesa-cross-border-payments-drpp
 NAM,TCIB,Namibia,crossborder,,"SADC Bankers' Association, operated by PayInc",,2026-03-31-namibia-plugged-into-sadc-digital-payments-system-through-namclear-payinc-deal
 NAM,Namclear,Namibia,other,,,,2026-03-31-namibia-plugged-into-sadc-digital-payments-system-through-namclear-payinc-deal
 NAM,PAPSS,Namibia,crossborder,continental payment system,"Afreximbank, AU Commission, AfCFTA Secretariat",Namibia not yet live,2024-10-21 Namibia can benefit from Africa trade payment system (PAPSS)
@@ -417,6 +418,7 @@ NGA,Flutterwave Nigeria-China payment corridor,NGA,crossborder,Flutterwave,Flutt
 NGA,Flutterwave,Nigeria,crossborder,payment processor,Flutterwave,,2026-12-17-nga-at-moonshot-mtn-ceo-says-home-fibre-could-become-30-of-revenue
 NGA,PAPSS,Nigeria,crossborder,,,,2026-12-18-nga-campusbusiness-opay-palmpay-papss
 NGA,cNGN,Nigeria,other,naira-backed stablecoin,consortium including Convexity Technologies,,2026-12-17-nga-nigerias-pioneer-naira-backed-stablecoin-hits-n980bn
+NGA,Oneremit,Oneremit,crossborder,,Oneremit,,2026-12-25-nga-oneremit-cross-border-payments
 RWA,Licence Passporting Framework,Rwanda,other,,Bank of Ghana and National Bank of Rwanda,,2026-10-14-ghana-rwanda-nigeria-cross-border-digital-payments
 RWA,CIPS (Cross-Border Interbank Payment System),China,crossborder,RMB clearing and settlement,People's Bank of China oversight,direct and indirect participants,2026-09-22-rwa-ktpress-bank-kigali-cips
 RWA,SWIFT,global,other,payment messaging network,,,2026-09-22-rwa-ktpress-bank-kigali-cips
@@ -619,6 +621,7 @@ ZMB,Zanaco and RD Technologies stablecoin trade settlement proposal,term sheet t
 ZMB,Xend,ZMB,crossborder,wallet interoperability network,TerraPay,,2026-12-16-airtel-money-and-terrapay-launch-cross-border-transfers-across-six-african-marke
 ZMB,Xend,Zambia,crossborder,Airtel Money,TerraPay,,2026-12-16-zmb-airtel-money-partners-with-terrapay-to-simplify-cross-border-payments
 ZMB,TerraPay Xend,Zambia,crossborder,Xend,TerraPay,,2026-12-19-xea-safaricom-airtel-merchant-payments-six-markets
+ZMB,Digital Retail Payment Platform (DRPP),Zambia,crossborder,DRPP,COMESA Clearing House,,2026-12-27-xaf-lapresse-comesa-cross-border-payments-drpp
 ZWE,PAPSS,Pan-African Payment and Settlement System,crossborder,Afreximbank clearing,Afreximbank,,2026-10-08-zwe-herald-papss-5-8-million-a-month-afreximbank-ceo-roundtable
 ZWE,SADC-RTGS,Zimbabwe,crossborder,RTGS,South African Reserve Bank (operator),,2026-07-29-sadc-rtgs-currencies-centralbanking
 ZWE,PAPSS,Zimbabwe,crossborder,,,,2026-07-24-zimbabwe-digital-payments-surge-but-adoption-lags-topline-survey

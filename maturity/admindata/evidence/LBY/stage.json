@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "admin",
-      "stage": "unplaced",
-      "use": "",
-      "source": "",
+      "stage": "3",
+      "use": "published",
+      "source": "civil-registration",
       "series": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "No statistics from administrative records published, and no work towards them, is on record in the last three years.",
-      "note": "The one vital statistics report, for 2020, was issued in 2022, before the window. Its rows cannot set a rung.",
-      "as_at": "2026-11-27"
+      "stage_sources": "LBY-006;LBY-007;LBY-008;LBY-009",
+      "gaps": "One edition inside the three years: the report on the first half of 2026. The 2020 report, issued in 2022, is outside the window, and no source found calls the report a regular series.",
+      "note": "A vital statistics report compiled from the civil registry's records was published on 22 December 2026, so stage 3. No second edition or stated series is shown, so not 4.",
+      "as_at": "2026-12-27"
     }
   ]
 }

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "civil",
-      "stage": "2",
-      "births": "underway",
-      "deaths": "",
+      "stage": "4",
+      "births": "inservice",
+      "deaths": "digital",
       "coverage": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "LBY-002;LBY-003",
-      "gaps": "No source found since October 2023 says births are registered digitally across the country.",
-      "note": "The electronic civil registry database is being matched against paper records and developed (2024-2026). Nothing found says births are registered in it nationally.",
-      "as_at": "2026-10-24"
+      "stage_sources": "LBY-005;LBY-006",
+      "gaps": "No source found gives the share of births registered in the digital system. Sources of March and July 2026 still describe the electronic civil registry database as being completed; the December 2026 statement is newer.",
+      "note": "The Health Information and Documentation Centre said in December 2026 that births and deaths are recorded in the civil registry's electronic systems, which cover all of Libya, so stage 4. No source gives a 90% share in the digital system, so not 5.",
+      "as_at": "2026-12-27"
     }
   ]
 }

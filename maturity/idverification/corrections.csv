@@ -1,13 +1,13 @@
 iso3,n,aspect,value,action,why
 GHA,019,use,underway,removed,"the source record holds no URL, so the fact cannot be linked"
-EGY,002,usage,reported,removed,"First pass: sign-ups to an app are not verifications against the ID"
-GHA,011,usage,reported,removed,"First pass: a share cross-referenced with no count of verifications"
-GHA,005,usage,reported,removed,"First pass: SIMs linked to the card with biometrics never checked against the register; not a figure for verifications"
-ZAF,015,usage,reported,removed,"First pass: bank branches offering Home Affairs services are not a figure for verifications"
+EGY,002,usage,reported,removed,First pass: sign-ups to an app are not verifications against the ID
+GHA,011,usage,reported,removed,First pass: a share cross-referenced with no count of verifications
+GHA,005,usage,reported,removed,First pass: SIMs linked to the card with biometrics never checked against the register; not a figure for verifications
+ZAF,015,usage,reported,removed,First pass: bank branches offering Home Affairs services are not a figure for verifications
 EGY,015,use,inservice,revalued: underway,"the managing director says the first phase with 5 banks will start, so the service is under way, not in use"
 EGY,016,usage,reported,removed,"five banks named for a first phase not yet begun are a target, not a count of services relying on the ID"
-SWZ,005,use,inservice,removed,"users register in the Government In Your Hand app with their national ID; a check against the register is not stated"
-SWZ,006,use,inservice,removed,"the elderly grant requires the ID card to be shown; a check against the register is not stated"
+SWZ,005,use,inservice,removed,users register in the Government In Your Hand app with their national ID; a check against the register is not stated
+SWZ,006,use,inservice,removed,the elderly grant requires the ID card to be shown; a check against the register is not stated
 BDI,001,use,inservice,classed other,"Housekeeping 73: SIM registration asking for the ID card as a document is not a check against the ID, so it answers no question"
 BDI,002,use,inservice,classed other,"Housekeeping 73: presenting identification at SIM registration, with ARCT monitoring it, is not a check against the ID, so it answers no question"
 BDI,003,usage,reported,removed,"Housekeeping 73: 70% of SIMs registered is no figure for checks against the ID, as the fact itself says"
@@ -27,8 +27,9 @@ TCD,002,use,inservice,classed other,"Housekeeping 73: ARCEP's rule that each SIM
 TCD,003,use,inservice,classed other,"Housekeeping 73: ARCEP's audit of subscribers registered with an NNI counts a number recorded, not a check against the ID system"
 TGO,003,sectors,several,removed,"Housekeeping 73: the deck has the card used in microfinance without describing a check, so a second sector is not shown"
 ZWE,006,use,inservice,revalued: sectors:several,Housekeeping 73: the Electoral Commission verifying voters against the population database beside mobile money's Civil Registry checks (ZWE-001) is a check in a second sector
-SLE,024,use,inservice,removed,"Stage 4c 2026-11-21: the card made mandatory for SIM registration; a check against the register is not stated"
-TZA,026,use,inservice,removed,"Stage 4c 2026-11-21: the ID number opening services is reported from NIDA research; a check against the register is not stated"
+SLE,024,use,inservice,removed,Stage 4c 2026-11-21: the card made mandatory for SIM registration; a check against the register is not stated
+TZA,026,use,inservice,removed,Stage 4c 2026-11-21: the ID number opening services is reported from NIDA research; a check against the register is not stated
 MWI,048,use,inservice,revalued: underway,Stage 4c: voter registration asks for proof of ID registration and the bureau said it will provide digital verification; no check in use is stated
 COD,016,use,inservice,revalued: underway,Stage 4c 2026-12-27: an app listing names no bank and reports no check
 COD,017,sectors,several,revalued: use:underway,"Stage 4c 2026-12-27: an app listing says services may ask to verify, not that they do"
+DZA,63,usage,reported,removed,Stage 4c: a count of interconnected bodies is not a figure for use

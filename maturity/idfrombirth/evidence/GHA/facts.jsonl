@@ -118,3 +118,16 @@
 {"n": 562, "slug": "2026-12-16-gha-gov-t-sets-december-2026-deadline-for-public-institutions-to-migrate-w", "facts": [], "systems": [], "note": "The document states nothing on an ID number at birth."}
 {"n": 564, "slug": "2026-12-19-gha-nia-prepares-to-register-children-aged-05-for-ghana-card-pins-in-2027", "facts": [{"sub_indicator": "frombirth", "aspect": "number", "value": "underway", "fact": "The National Identification Authority said it is preparing a nationwide registration of children aged 0 to 5 for Ghana Card PINs in 2027, after a 2024 pilot failed to register children or issue PINs, and reported more than 200 newborns registered during system testing in North-East Region.", "as_of": "2026-12-19", "date_precision": "day", "system": "Ghana Card", "class": "birthnumber"}], "systems": [{"system": "Ghana Card", "country_label": "Ghana", "class": "birthnumber", "platform": "", "owner": "National Identification Authority", "tiers": ""}], "note": ""}
 {"n": 565, "slug": "2026-12-18-gha-beverage-consumers-and-bar-owners-association-introduces-drinkingtech", "facts": [], "systems": [], "note": "Nothing on ID numbers given at birth."}
+{"n": 580, "slug": "2026-12-18-gha-ghana-card-date-of-birth-update-on-hold-nia", "facts": [], "systems": [], "note": "Notice only suspends Ghana Card date-of-birth updates; states nothing this study asks."}
+{"n": 581, "slug": "2026-12-21-gha-nia-ghana-card-fees-fake-officials-warning", "facts": [], "systems": [], "note": "Planned registration of children aged five and below from 2027 is not a number given at birth registration."}
+{"n": 582, "slug": "2026-12-21-biometricupdate-simprints-openai-foundation-grant", "facts": [], "systems": [], "note": "Only a regional birth registration figure; no number at birth."}
+{"n": 583, "slug": "2026-12-21-gha-data-protection-commission-128-growth-registrations", "facts": [], "systems": [], "note": "Nothing on a number at birth."}
+{"n": 584, "slug": "2026-12-21-gha-nca30-telecom-growth-national-achievement", "facts": [], "systems": [], "note": "Nothing on a number at birth."}
+{"n": 587, "slug": "2026-10-01-2026-iiag-scorecard-ghana", "facts": [], "systems": [], "note": "Index scores only; no number at birth mentioned."}
+{"n": 589, "slug": "2026-12-23-gha-traffitech-offences-expansion-2027", "facts": [], "systems": [], "note": "Nothing on an ID number given at birth."}
+{"n": 590, "slug": "2026-12-22-gha-traffitech-ghana-card-passport-linking", "facts": [], "systems": [], "note": "Nothing on an ID number given at birth."}
+{"n": 591, "slug": "2026-12-22-gha-smart-africa-trust-alliance-ministerial-communique", "facts": [], "systems": [], "note": "Nothing on a number given at birth."}
+{"n": 592, "slug": "2026-12-23-gha-speeding-ticket-hospital-door", "facts": [], "systems": [], "note": "Nothing on a number given at birth."}
+{"n": 593, "slug": "2026-12-25-gha-dvla-missing-vehicle-registration-data", "facts": [], "systems": [], "note": "Nothing on numbers at birth."}
+{"n": 594, "slug": "2026-12-23-xwa-ghanaweb-ecowas-biometric-card-implementation", "facts": [], "systems": [], "note": "Nothing on numbers at birth."}
+{"n": 595, "slug": "2026-08-22-gha-nita-gearing-up-for-national-cross-border-data-sharing", "facts": [], "systems": [], "note": "Nothing on a number given at birth."}

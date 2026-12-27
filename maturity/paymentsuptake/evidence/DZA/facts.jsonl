@@ -79,3 +79,15 @@
 {"n": 229, "slug": "2026-11-23-dza-police-bring-43-suspects-before-prosecutor-over-fake-official-accounts", "facts": [], "systems": [], "note": "Says millions use banking and postal applications; no survey share of adults."}
 {"n": 231, "slug": "2026-12-16-dza-inclusion-financiere-epargne-hors-banque", "facts": [{"sub_indicator": "uptake", "aspect": "share", "value": "quarter", "fact": "Economist Nazim Sini, citing Global Findex 2025, said 35% of Algerians hold an account at a financial institution.", "as_of": "2025", "date_precision": "year", "system": "Global Findex 2025", "class": "survey"}], "systems": [], "note": ""}
 {"n": 232, "slug": "2026-12-15-dza-commerce-electronique-transformation-numerique", "facts": [], "systems": [], "note": "No survey share of adults with an account."}
+{"n": 234, "slug": "2026-12-16-dza-plafonds-paiements-cib-terminaux", "facts": [], "systems": [], "note": "No survey of account holding."}
+{"n": 235, "slug": "2026-12-18-dza-refus-documents-numeriques-mecanisme", "facts": [], "systems": [], "note": "No survey share of adults with accounts."}
+{"n": 236, "slug": "2026-12-19-dza-banques-generalisation-paiement-electronique", "facts": [], "systems": [], "note": "No survey share of adults with accounts or making digital payments."}
+{"n": 237, "slug": "2026-12-16-dza-jo-87-decret-26-396-paiements-scripturaux", "facts": [], "systems": [], "note": "No survey figure on accounts or digital payments."}
+{"n": 238, "slug": "2026-12-20-dza-fellah-linux-plateforme-agriculteurs", "facts": [], "systems": [], "note": "No survey figure on account holding."}
+{"n": 239, "slug": "2026-12-22-dza-bank-abc-inclusion-financiere-sini", "facts": [], "systems": [], "note": "Card-payment and savings-account shares tied to no survey, and neither is an account-ownership share."}
+{"n": 240, "slug": "2026-10-01-2026-iiag-scorecard-algeria", "facts": [], "systems": [], "note": "Index scorecard: scores and ranks only, not recorded."}
+{"n": 241, "slug": "2026-12-22-dza-zerrouki-apn-couverture-3000-zones", "facts": [], "systems": [], "note": "A card count (19 million) only; no survey of adults."}
+{"n": 243, "slug": "2026-12-23-dza-lavoie-postes-telecoms-17-chantiers-2027", "facts": [], "systems": [], "note": "No survey share of adults with an account or paying digitally."}
+{"n": 244, "slug": "2026-12-24-dza-djezzy-bna-tpe-commercants", "facts": [], "systems": [], "note": "No survey of account holding or digital payment use is cited."}
+{"n": 245, "slug": "2026-12-24-dza-gap-internet-use-digital-financial-inclusion", "facts": [], "systems": [], "note": "Only digitally enabled account ownership (11.77%) is given, not total account ownership or a digital payment share; a subset cannot show a line is missed."}
+{"n": 246, "slug": "2026-12-26-dza-edahabia-activer-paiement-en-ligne-dab", "facts": [], "systems": [], "note": "No survey figure on account ownership or digital payment use."}

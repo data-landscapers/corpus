@@ -39,6 +39,7 @@ COG,Carte nationale d'identite informatisee et securisee,COG,other,,Ministry of 
 COM,état civil (civil registration system),Comores,other,,Ministry of Interior,,2026-10-15-com-alwatwan-etat-civil-amecc-2-84-percent
 COM,AMECC civil registration modernisation,Comoros,other,,Ministry of Interior,,2026-08-28-lagazettedescomores-amecc-etat-civil-enterrer-registres-papier
 DJI,RNPP / NNI,Djibouti,other,,"Direction Generale de la Population et de la Famille, ANSIE",,2024-01-01-numerique-gouv-dj-registre-national-personnes-physiques
+DZA,national identification number,Algeria,birthnumber,,Ministry of Interior,national,2024-05-26-dza-digital-identity-for-every-algerian-by-end-2024
 EGY,national ID,Egypt,other,,,,2026-08-13-egypt-expands-biometric-sim-registration-after-identity-misuse-case
 EGY,National ID System (national number project),EGY,other,,Civil Status Organization,,2024-01-01-egypt-national-id-system-citc
 EGY,EMIS portal online application (emis.gov.eg),Egypt,other,emis.gov.eg,Ministry of Education and Technical Education,,2025-05-17-egy-moe-online-registration-kindergarten-primary-2025
@@ -85,6 +86,7 @@ MDG,Prodigy NUI,MDG,other,,Ministry of National Education,,2026-02-25-mdg-2424mg
 MOZ,e-SIRCEV,MOZ,other,,Direccao Nacional dos Registos e Notariado,,2024-01-01-e-sircev-portal
 MOZ,Bilhete de Identidade (BI),Mozambique,other,,,,2026-07-28-mozambique-free-id-and-birth-certificate-issuance-extended-2027
 MOZ,Mobile digital ID and e-signature,Mozambique,other,"smartphone app, SIM and eSIM",ATDI,3,2026-05-26-seeks-partner-mobile-digital-id-esignature-biometricupdate
+MOZ,"Número Único de Identificação do Cidadão (NUIT), Decree 44/2010",NUIT,other,,,,2025-01-01-moz-fortalecimento-do-registo-civil-em-mocambique-rumo-a-concretizacao-dos
 MRT,Houwiyeti,Mauritania,other,mobile application,Agence nationale du registre des populations et des titres sécurisés,,2026-08-11-mauritania-houwiyeti-outage-digital-sovereignty
 MRT,Khadamati,Mauritania,other,mobile application,,,2026-08-11-mauritania-houwiyeti-outage-digital-sovereignty
 MRT,Registre national de la population,MRT,other,,Ministry of Interior,"biometric enrolment, permanent public service",2026-06-18-ami-kassataya-enrolement-registre-national-population-service-public-permanent
@@ -110,10 +112,15 @@ NGA,CoopID / Cooperative Verification Number,Nigeria,other,Seamfix,Federal Minis
 NGA,NIMC national identity and biometric-enabled G2PS card,Nigeria,other,,NIMC,G2PS card for loan beneficiaries,2025-03-08-nimc-nelfund-biometric-cards-mou
 NGA,e-CRVS,e-CRVS,other,,National Population Commission,,2025-09-16-nga-npc-nin-integrated-ecrvs-identity-day
 NGA,IT2 tokenised biometric identity platform (Trust Stamp/BLIP),Nigeria,other,Trust Stamp IT2,BLIP Limited (deployer),,2026-10-27-trust-stamp-targets-nigerian-biometric-id-programs-with-3-year-blip-de
+NGA,integrated birth registration and NIN issuance programme,Nigeria,birthnumber,,NPC and NIMC,,2026-07-30-nga-nimc-npc-partner-to-accelerate-nin-enrolment-for-newborns
+NGA,VitalReg NIN at birth,VitalReg,birthnumber,,National Population Commission,,2026-07-15-nga-nigerians-can-now-register-births-obtain-certificates-from-home-npc
+NGA,National Identification Number (NIN),Nigeria,birthnumber,,NIMC,,2026-07-11-nga-the-hidden-cost-of-poor-death-record-interoperability
 RWA,Single Digital ID (SDID),Rwanda,other,,,,2026-05-26-new-digital-id-you-control-everything-ktpress
 RWA,Single Digital ID (SDID),Rwanda,other,,National Identification Agency (NIDA),"SDIN, token, SDID card",2026-03-26-govt-sets-2027-deadline-digital-id-newtimes
 RWA,national digital ID system,Rwanda,birthnumber,,National Identification Agency,,2026-06-17-rwa-rwanda-la-carte-biometrique-qui-pourrait-changer-la-vie-des-refugies
 SDN,National number (الرقم الوطني),SDN,other,,,,2026-12-05-sdn-west-kordofan-displaced-registration-programme-khartoum
+SDN,National number,الرقم الوطني,birthnumber,,General Administration of Civil Registry,,2026-11-26-sdn-civil-registry-birth-registration-campaign-omdurman
+SDN,Civil Registry (السجل المدني),Sudan,other,,Police civil registry department,"state, locality",2026-04-21-sdn-1200
 SLE,National Biometric Identity Management System / NIN,Sierra Leone,other,,NCRA,,2026-08-07-ncra-chief-urges-identity-first-approach-to-sierra-leones-digital-public-infrastructure
 SLE,National Identification Number and National ID card,SLE,other,,NCRA,,2026-09-18-sle-calabash-ncra-identity-day-inmates
 SOM,OpenCRVS Unified Digital Civil Registration System,Somalia,other,OpenCRVS,,,2026-01-16 OpenCRVS Somalia Unified Digital Civil Registration System
@@ -148,6 +155,7 @@ UGA,NIRA national ID database,UGA,other,,NIRA,,2024-10-14 Uganda financial insti
 UGA,EMIS,Uganda,other,developed by SMS ONE Ltd,Ministry of Education and Sports,,2024-10-03-uga-concern-as-unique-identifiers-confuse-students-parents-educators
 UGA,National Identification Number (NIN),Uganda,other,,NIRA,,2024-10-03-uga-concern-as-unique-identifiers-confuse-students-parents-educators
 UGA,UNEB index number,Uganda,other,developed by SMS ONE Ltd,UNEB,,2024-10-03-uga-concern-as-unique-identifiers-confuse-students-parents-educators
+UGA,National Identification Number (NIN),Uganda,birthnumber,,NIRA,,2025-12-15-uga-why-registering-children-for-a-nin-early-matters-says-nira
 ZMB,MOSIP-based digital ID,Zambia,other,MOSIP,Smart Zambia Institute,,2026-03-24 Zambia looking for MOSIP system integrator to support digital ID project
 ZMB,INRIS,Zambia,other,,"Department of National Registration, Passport and Citizenship",,2025-12-28 Over 1.3 Million Citizens Enrolled on INRIS
 ZMB,Foundational Digital ID and CRVS core modules,Zambia,other,,Smart Zambia Institute,,2025-09-09-zambia-dzap-early-market-engagement

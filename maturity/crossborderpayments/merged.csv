@@ -701,6 +701,7 @@ CMR,2026-12-23-smobilpay-performance-degradation-of-orange-cashin-depot-services
 CMR,2026-12-23-smobilpay-performance-degradation-of-orange-money-disbursement-l620jx,,2026-12-24
 CMR,2026-12-24-cmr-camer-ficoba-fisc-comptes-2027,,2026-12-25
 CMR,2026-12-24-pawapay-performance-degradation-affecting-mtn-openapi-services-x9fh9q,,2026-12-25
+CMR,2026-12-26-cmr-introp-africa-vm-mbozoo,,2026-12-27
 COD,2023-12-01-cod-cartographie-des-systemes-et-services-de-paiement-des-prestataires-des,,2026-10-25
 COD,2024-01-01-cod-rapport-pilier-iii-premier-semestre-2024,,2026-11-15
 COD,2024-01-26-cod-bientot-les-fonctionnaires-des-zones-reculees-seront-payes-par-mobile,,2026-11-06
@@ -1729,6 +1730,8 @@ GHA,2026-12-24-pawapay-performance-degradation-affecting-mtn-openapi-services-x9
 GHA,2026-12-24-xaf-african-tech-policy-wrap-2026,,2026-12-25
 GHA,2026-12-25-gha-bog-fx-brokers-cross-border-payment-firms-2027,,2026-12-25
 GHA,2026-12-25-gtbank-ghana-mobile-money-down-christmas,,2026-12-27
+GHA,2026-12-26-gha-momo-transactions-nearly-ghc5-trillion-2026,,2026-12-27
+GHA,2026-12-27-gha-tourism-information-system-gtis-arrivals,,2026-12-27
 GIN,2022-12-12-gin-guineematin-orange-money-transfert-international,,2026-10-19
 GIN,2023-11-16-ita-papss-update-ghana,,2026-10-25
 GIN,2023-12-05-gin-reformes-et-innovations-a-la-cnss-vers-la-dematerialisation-dans-le-pa,,2026-11-06
@@ -2002,6 +2005,7 @@ KEN,2026-10-20-ken-kra-issues-fresh-directive-to-govt-suppliers-over-invoice-val
 KEN,2026-10-20-xaf-ifc-eyes-75m-for-100m-african-fintech-lending-fund,,2026-10-22
 KEN,2026-10-22-xaf-african-governments-customers-for-local-ai,,2026-10-27
 KEN,2026-10-22-xaf-au-member-states-validate-african-continental-health-data-governance-fr,,2026-10-25
+KEN,2026-10-27-xgl-ai-loved-abroad-doubted-at-home-parekh,,2026-12-27
 KEN,2026-10-28-allafrica-kenya-safaricom-confirms-nationwide-m-pesa-outage,,2026-12-21
 KEN,2026-10-28-ken-kra-eyes-m-pesa-invoices-for-small-and-micro-traders,,2026-11-01
 KEN,2026-10-28-ken-national-treasury-pushes-new-regulations-plan-to-run-e-citizen,,2026-11-01
@@ -2130,8 +2134,10 @@ KEN,2026-12-24-2026-regulators-african-tech-fine-print,,2026-12-25
 KEN,2026-12-24-tza-teknolojia-imani-vilivyochochea-ukuaji-wa-benki,,2026-12-25
 KEN,2026-12-24-xaf-african-tech-policy-wrap-2026,,2026-12-25
 KEN,2026-12-24-xaf-independentng-young-entrepreneurs-afcfta-digital,,2026-12-25
+KEN,2026-12-25-ken-dci-arrests-mpesa-short-code-theft,,2026-12-27
 KEN,2026-12-25-nga-is-africa-ready-for-programmable-money-understanding-smart-contracts-in-finance,,2026-12-25
 KEN,2026-12-26-etims-fuel-station-system,,2026-12-27
+KEN,2026-12-27-xaf-lapresse-comesa-cross-border-payments-drpp,,2026-12-27
 LBR,2023-11-16-ita-papss-update-ghana,,2026-10-25
 LBR,2024-01-01-xss-global-findex-2021-trends-in-access-to-id-in-sub-saharan-africa,,2026-11-07
 LBR,2024-02-23-lbr-data-protection-laws-of-the-world-liberia,,2026-12-05
@@ -2216,6 +2222,7 @@ LBR,2026-12-17-lbr-lra-revenue-iips-onboarding,,2026-12-18
 LBR,2026-12-17-undp-seoul-msme-digital-ai-liberia,,2026-12-19
 LBR,2026-12-18-lbr-gmb-revenue-assurance-benchmark-mobile-operators,,2026-12-19
 LBR,2026-12-18-lbr-kanacash-first-fintech-live-pay-na-na,,2026-12-19
+LBR,2026-12-27-pawapay-performance-degradation-affecting-liberia-ora-gtnq8g,,2026-12-27
 LBY,2023-12-30-lby-dbeibah-orders-immediate-disbursement-of-wives-and-children-s-allowanc,,2026-11-06
 LBY,2024-05-07-lby-governor-of-the-central-bank-of-libya-met-with-the-general-managers-of,,2026-11-15
 LBY,2024-05-15-lby-lawsociety-mof-decision-247-electronic-tax-collection,,2026-10-19
@@ -2801,6 +2808,7 @@ MUS,2026-10-22-mus-pq-paiement-electronique-bus-trois-offres-recues,,2026-10-25
 MUS,2026-10-22-xaf-icbc-standard-bank-rmb-payments-10-measures,,2026-10-27
 MUS,2026-10-26-xaf-why-ecobanks-new-moves-in-china-matter-for-africas-cost-of-capital,,2026-11-01
 MUS,2026-10-30-mus-lexpress-protection-des-donnees-23-000-entreprises-enregistrees-sur-60-000,,2026-11-01
+MUS,2026-10-30-mus-pmo-cabinet-highlights-2026-10-30,,2026-12-27
 MUS,2026-11-02-tgo-ecobank-togo-cips-payments-to-china-faster-cheaper,,2026-11-05
 MUS,2026-11-05-comesa-introduces-new-rules-to-regulate-digital-markets-and-business-m,,2026-11-08
 MUS,2026-11-06-dpi-map-2026-11-12,,2026-11-13
@@ -2825,6 +2833,7 @@ MUS,2026-12-15-africa-tech-dealmaking-2026,,2026-12-16
 MUS,2026-12-15-mus-bom-governor-siips-2026-address,,2026-12-16
 MUS,2026-12-17-gsma-lagos-to-brussels-data-protection-trust,,2026-12-19
 MUS,2026-12-18-xaf-cca-africa-digital-single-market,,2026-12-19
+MUS,2026-12-27-mus-bilan-ministere-tic-2026,,2026-12-27
 MWI,2023-10-20-mwi-asycuda-asycudaworld-upgrade-malawi,,2026-10-19
 MWI,2023-11-07-mwi-rbm-moves-to-curb-unlicensed-payment-service-providers,,2026-10-25
 MWI,2023-11-09-mwi-reserve-bank-of-malawi-grants-flutterwave-license-to-process-internati,,2026-10-27
@@ -2929,6 +2938,7 @@ MWI,2026-12-19-xea-safaricom-airtel-merchant-payments-six-markets,,2026-12-21
 MWI,2026-12-21-mwi-malawi-cashless-economy-analyst,,2026-12-23
 MWI,2026-12-21-pawapay-performance-degradation-affecting-malawi-airtel-service-jx7llx,,2026-12-21
 MWI,2026-12-21-xaf-paymentexpert-remittance-corridors-papss,,2026-12-24
+MWI,2026-12-27-xaf-lapresse-comesa-cross-border-payments-drpp,,2026-12-27
 NAM,2024-01-01-xss-global-findex-2021-trends-in-access-to-id-in-sub-saharan-africa,,2026-11-07
 NAM,2024-06-04-nam-welcoming-remarks-by-the-governor-of-the-bank-of-namibia-johannes-gawa,,2026-11-09
 NAM,2024-07-26-swz-common-monetary-area-countries-move-to-regularise-electronic-funds-tra,,2026-10-27
@@ -3155,6 +3165,7 @@ NGA,2026-06-23-nga-faster-payments-digital-finance-adoption-msmes-yaba,,2026-12-
 NGA,2026-07-01-nga-cbn-annual-report-2025,,2026-11-30
 NGA,2026-07-06-nga-nigeria-s-tech-hubs-top-10-cities-fueling-the-startup-talent-pool-in-2,,2026-11-15
 NGA,2026-07-08-nga-telcables-launches-sovereign-ai-infrastructure-to-boost-nigeria-s-digi,,2026-12-12
+NGA,2026-07-11-nga-the-hidden-cost-of-poor-death-record-interoperability,,2026-12-27
 NGA,2026-07-20-nga-fccpc-resumes-digital-lending-regulation,,2026-10-27
 NGA,2026-07-21-nga-nigeria-expands-digital-agriculture-with-ai-satellite-data-and-new-mon,,2026-11-25
 NGA,2026-07-21-xwa-agenceecofin-bceao-pilote-papss-80-banques,,2026-10-25
@@ -3198,6 +3209,7 @@ NGA,2026-10-21-nga-nibss-transactility-s-partnership-delivers-national-payment-s
 NGA,2026-10-22-nga-technext-meta-ndpc-secret-settlement-double-standard,,2026-10-27
 NGA,2026-10-24-nga-telecoms-ncc-cbn-deploy-phone-number-fraud-detection-systems-in-other,,2026-10-27
 NGA,2026-10-26-ebanx-integrates-opay-direct-debit-for-global-subscription-p,,2026-10-27
+NGA,2026-10-27-xgl-ai-loved-abroad-doubted-at-home-parekh,,2026-12-27
 NGA,2026-10-27-xwa-ecowas-moves-to-boost-intra-regional-trade-to-35-with-inclusive-e-commerce-strategy,,2026-11-01
 NGA,2026-10-28-gates-foundation-says-nigeria-must-build-ai-around-real-world-problems,,2026-11-01
 NGA,2026-10-28-nga-cbn-warns-banks-on-cybersecurity-risks-as-cloud-dependence-grows,,2026-11-01
@@ -3352,6 +3364,7 @@ NGA,2026-12-24-xaf-independentng-young-entrepreneurs-afcfta-digital,,2026-12-25
 NGA,2026-12-25-flexmobile-unveiled-in-lagos-as-government-and-industry-stakeholders-c,,2026-12-27
 NGA,2026-12-25-nga-court-caps-complaint-only-account-blocks-at-72-hours-what-it,,2026-12-25
 NGA,2026-12-25-nga-is-africa-ready-for-programmable-money-understanding-smart-contracts-in-finance,,2026-12-25
+NGA,2026-12-25-nga-oneremit-cross-border-payments,,2026-12-27
 NGA,2026-12-25-xaf-businessday-papss-payment-data-governance,,2026-12-25
 RWA,2024-01-01-rwa-declare-your-immovable-property-tax-today-to-avoid-procrastination,,2026-11-12
 RWA,2024-01-01-rwa-rwandas-data-governance-navigating-data-governance-in-the-public-secto,,2026-11-13
@@ -3743,7 +3756,9 @@ SEN,2026-12-22-uemoa-fiscalite-operateurs-paiements-numeriques,,2026-12-23
 SEN,2026-12-22-xwa-waramina-uemoa-comptes-monnaie-electronique-imf-fas-2025,,2026-12-24
 SEN,2026-12-23-sen-mctn-dpi-use-case-workshop,,2026-12-25
 SEN,2026-12-24-tgo-cif-hackathon-inclusion-financiere,,2026-12-25
+SEN,2026-12-25-sen-bad-300m-eur-taxation-monnaie-electronique,,2026-12-27
 SEN,2026-12-25-senegal-bootcamp-dematerialisation-services-publics,,2026-12-25
+SEN,2026-12-27-sen-bascule-sigif-4-janvier-2027,,2026-12-27
 SLE,2023-11-16-ita-papss-update-ghana,,2026-10-25
 SLE,2024-01-01-xss-global-findex-2021-trends-in-access-to-id-in-sub-saharan-africa,,2026-11-07
 SLE,2024-02-12-sle-orange-money-facilitates-payment-to-35-000-beneficiary-households,,2026-11-15
@@ -3816,6 +3831,7 @@ SLE,2026-12-08-sle-telecom-operators-tariff-review-natca,,2026-12-09
 SLE,2026-12-16-regional-afnenda-dpi-private-sector-coalition,,2026-12-18
 SLE,2026-12-18-sle-2026-national-taxpayer-perception-survey-87-8-trust-nra-but-only-39-3-believe-ta,,2026-12-21
 SLE,2026-12-24-sle-bank-of-sierra-leone-cyber-incidents-notice,,2026-12-25
+SLE,2026-12-26-sle-bsl-confirms-cyber-incidents-banks-mobile-money,,2026-12-27
 SOM,2024-01-22-som-somalia-information-communication-and-technology-ict,,2026-11-10
 SOM,2024-08-26-som-somalia-introduces-modern-digital-identification-to-enhance-banking-se,,2026-11-15
 SOM,2024-09-07-som-nira-and-nca-host-consultative-meeting-with-telecom-companies-to-integ,,2026-11-09
@@ -4104,6 +4120,7 @@ TCD,2024-01-25-tcd-tchad-moov-africa-et-uba-lancent-uba-moov-money,,2026-12-07
 TCD,2024-05-06 Airtel launches mobile money transfers in Chad,,2026-10-19
 TCD,2024-12-11-tcd-chad-launches-electronic-visa-system,,2026-11-04
 TCD,2025-02-17-cog-partage-d-experience-sur-l-itinerance-mobile-internationale-et-regiona,,2026-11-15
+TCD,2025-02-20-gcf-tcd-fp258-2025-early-warnings-for-all,,2026-12-27
 TCD,2025-07-01-tcd-tranglo-grows-footprint-in-africa-with-5-new-countries,,2026-10-27
 TCD,2025-07-08-tcd-tchadinfos-telepaiement-obligatoire,,2026-10-19
 TCD,2025-08-29-tcd-tchadinfos-campagne-e-tax,,2026-10-19
@@ -4321,6 +4338,7 @@ TUN,2026-12-17-xaf-2026-in-focus-what-can-we-learn-from-the-120-acquisitions-in-
 TUN,2026-12-19-tun-assabah-tourism-minister-digital-presence,,2026-12-19
 TUN,2026-12-21-techcabal-money-exits-rules-african-tech-2027,,2026-12-21
 TUN,2026-12-23-tun-tribune-innovation-numerique-conversion-economique,,2026-12-25
+TUN,2026-12-27-xaf-lapresse-comesa-cross-border-payments-drpp,,2026-12-27
 TZA,2023-11-23-tza-fsdt-universal-id-financial-inclusion,,2026-11-11
 TZA,2023-12-01-tza-cloud-computing-guidelines-for-financial-service-providers-2023,,2026-11-01
 TZA,2024-01-01-xss-global-findex-2021-trends-in-access-to-id-in-sub-saharan-africa,,2026-11-07
@@ -4476,6 +4494,7 @@ TZA,2026-12-23-pawapay-performance-degradation-affecting-tanzania-yas-vodacom-1v
 TZA,2026-12-23-tza-citizen-tourism-cashless-mandate-2027,,2026-12-24
 TZA,2026-12-24-tza-bot-holds-december-31-digital-payments-deadline,,2026-12-25
 TZA,2026-12-24-tza-teknolojia-imani-vilivyochochea-ukuaji-wa-benki,,2026-12-25
+TZA,2026-12-27-pawapay-performance-degradation-affecting-tanzania-ya-l3xprb,,2026-12-27
 UGA,2023-11-01 Uganda National Financial Inclusion Strategy 2023-2028 (NFIS II),,2026-10-19
 UGA,2024-01-01-xss-global-findex-2021-trends-in-access-to-id-in-sub-saharan-africa,,2026-11-07
 UGA,2024-04-29-uga-bou-details-redress-procedure-for-aggrieved-bank-customers,,2026-10-27
@@ -4504,6 +4523,7 @@ UGA,2025-10-28-crs-1601-2025014054-04-2025-empowering-consumer-advocates-to-stre
 UGA,2025-10-29-cog-pawapay-q3-round-up-2-billion-transactions-new-remittance-markets-and,,2026-10-27
 UGA,2025-11-19-uga-blueorchard-managed-fund-invests-7-5-million-in-jumo-s-venture-to-supp,,2026-11-12
 UGA,2025-12-03-uga-issuance-of-licences-under-the-national-payment-systems-act-cap-59-pub,,2026-11-12
+UGA,2025-12-15-uga-why-registering-children-for-a-nin-early-matters-says-nira,,2026-12-27
 UGA,2025-12-23 URA Launches Enhanced Tax Payment Services on MTN MoMo to Boost Digital Compliance,,2026-10-19
 UGA,2025-12-23-mtn-momo-ura-enhance-digital-tax-services,,2026-10-19
 UGA,2026-01-17-uga-isoc-pulse-services-blocked-jan-2026,,2026-12-18
@@ -4918,6 +4938,8 @@ ZMB,2026-12-23-pawapay-performance-degradation-affecting-zambia-nfs-services-fmj
 ZMB,2026-12-24-bcs-yonas-maru-east-west-fibre-corridors,,2026-12-25
 ZMB,2026-12-24-pawapay-performance-degradation-affecting-mtn-openapi-services-x9fh9q,,2026-12-25
 ZMB,2026-12-25-eth-digital-id-access-to-services-opinion,,2026-12-25
+ZMB,2026-12-26-pawapay-performance-degradation-affecting-zambia-mtn--f7s70g,,2026-12-27
+ZMB,2026-12-27-xaf-lapresse-comesa-cross-border-payments-drpp,,2026-12-27
 ZWE,2023-11-16-ita-papss-update-ghana,,2026-10-25
 ZWE,2024-01-01-xss-global-findex-2021-trends-in-access-to-id-in-sub-saharan-africa,,2026-11-07
 ZWE,2024-05-02-zwe-econet-free-remittance-corridors,,2026-10-19

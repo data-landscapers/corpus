@@ -4,3 +4,7 @@
 {"n": 32, "slug": "2025-07-21-open-data-inventory-odin-2026-11-10", "facts": [], "systems": [], "claims": {"odin-8c9ff6f076": "nothing: ODIN scores how openly the statistics office publishes data; no share of people stated"}, "note": "ODIN lines score openness of published statistics; none states a share of people using the internet."}
 {"n": 34, "slug": "2026-10-08-world-development-indicators-selection-2026-11-10", "facts": [], "systems": [], "claims": {"wdi-9573ccfccd": "nothing: fixed broadband subscriptions, a count of subscriptions the study never uses"}, "note": "WDI line gives fixed broadband subscriptions per 100 people, not a share of people using the internet."}
 {"n": 36, "slug": "2026-04-02-stp-gender-data-landscape-sao-tome-and-principe-2026-edition", "facts": [], "systems": [], "note": "Factsheet gives no STP value for individuals using the internet; only regional comparators."}
+{"n": 47, "slug": "2026-12-21-geocables-sao-tome-principe-connectivity-down-36-for-2-h", "facts": [], "systems": [], "note": "No share of people using the internet."}
+{"n": 48, "slug": "2026-12-12-stp-cst-outage-geocables", "facts": [], "systems": [], "note": "No share of people using the internet."}
+{"n": 49, "slug": "2026-10-01-2026-iiag-scorecard-sao-tome-and-principe", "facts": [], "systems": [], "note": "An internet index score, not a share of people using the internet."}
+{"n": 51, "slug": "2026-12-26-stp-connectivity-drop-78-minutes", "facts": [], "systems": [], "note": "Network reachability measurement only; no share of people using the internet."}

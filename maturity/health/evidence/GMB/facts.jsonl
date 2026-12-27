@@ -50,3 +50,4 @@
 {"n": 77, "slug": "2026-12-10-gmb-gra-electronic-invoicing-system-vat", "facts": [], "systems": [], "note": "Nothing on health."}
 {"n": 78, "slug": "2026-12-17-gmb-gambia-unveils-medsafety-app-to-combat-fake-drugs", "facts": [], "systems": [], "note": "A single-function pharmacovigilance reporting app, neither HMIS nor EMR."}
 {"n": 80, "slug": "2026-10-01-2026-iiag-scorecard-gambia", "facts": [], "systems": [], "note": "Health index scores only; no health system records stated."}
+{"n": 81, "slug": "2026-07-24-gmb-dundal-intelligent-systems-for-institutions-that-matter", "facts": [], "systems": [{"system": "HaddyCare", "country_label": "GMB", "class": "emr", "platform": "", "owner": "a women's-health NGO", "tiers": ""}], "note": "A company's clinic and hospital EMR for an NGO; no tier, point of entry or public system is stated."}

@@ -225,3 +225,5 @@
 {"n": 890, "slug": "2026-12-24-xaf-african-tech-policy-wrap-2026", "facts": [], "systems": [], "note": "No electronic tax or fee payment stated."}
 {"n": 891, "slug": "2026-12-25-gtbank-ghana-mobile-money-down-christmas", "facts": [], "systems": [], "note": "Nothing on paying taxes, duties or fees."}
 {"n": 892, "slug": "2026-08-22-gha-nita-gearing-up-for-national-cross-border-data-sharing", "facts": [], "systems": [], "note": "Nothing on electronic payment of taxes or fees."}
+{"n": 894, "slug": "2026-12-26-gha-momo-transactions-nearly-ghc5-trillion-2026", "facts": [], "systems": [], "note": "No electronic payment of taxes or fees is mentioned."}
+{"n": 895, "slug": "2026-12-27-gha-tourism-information-system-gtis-arrivals", "facts": [{"sub_indicator": "revenue", "aspect": "payment", "value": "inservice", "fact": "The Ghana Tourism Authority's chief executive encouraged tourism operators to use electronic payment channels for the statutory 1% tourism levy.", "as_of": "2026-12-25", "date_precision": "day", "system": "electronic payment channels for the tourism levy", "class": "revenue"}], "systems": [], "note": ""}

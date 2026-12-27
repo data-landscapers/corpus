@@ -20,6 +20,7 @@ AGO,2026-08-24-angola-med-matricula-escolas-sem-bi,,2026-10-19
 AGO,2026-10-01-2026-iiag-scorecard-angola,,2026-12-23
 AGO,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 AGO,2026-11-30-pti-bilhete-identidade-digital-lei-identificacao,,2026-12-02
+AGO,2026-12-24-ago-estado-nao-deve-pedir-ao-cidadao,,2026-12-27
 BDI,2024-02-23-bdi-une-digitalisation-timide-des-services-publics,,2026-10-25
 BDI,2024-07-08-bdi-abp-validation-etude-systeme-identification,,2026-10-19
 BDI,2024-07-10-bdi-vers-une-identification-sure-et-securisee,,2026-11-08
@@ -63,6 +64,7 @@ BEN,2025-03-01-ben-anip-carte-identite-biometrique-prestations,,2026-11-11
 BEN,2025-03-27-civ-african-civil-registration-leaders-acsa-point-direction-for-needed-acc,,2026-11-08
 BEN,2025-05-01-ben-the-beninese-experience-with-data-sharing-platforms,,2026-10-30
 BEN,2025-06-24-ben-benin-hosts-the-regional-innovation-and-digital-technology-lab-with-a,,2026-10-22
+BEN,2025-07-09-ben-modernisation-de-lidentification-des-personnes-le-projet-wuri-benin-ap,,2026-12-27
 BEN,2025-07-21-open-data-inventory-odin-2026-11-10,,2026-11-11
 BEN,2025-09-08-ben-le-benin-modernise-lenregistrement-des-naissances-avec-un-guichet-uniq,,2026-11-08
 BEN,2025-09-11-ben-beninwebtv-liste-electorale-provisoire-anip,,2026-10-19
@@ -189,6 +191,7 @@ CIV,2024-01-01-xss-global-findex-2021-trends-in-access-to-id-in-sub-saharan-afri
 CIV,2024-04-08-civ-cote-divoire-loneci-numerise-205403-actes-detat-civil-a-grand-bassam,,2026-10-25
 CIV,2024-05-30-civ-id4africa-2024-le-dg-de-l-oneci-parle-de-l-inclusion-des-deplaces-de-f,,2026-12-11
 CIV,2024-06-01-rwa-legal-reforms-adapted-to-tech-changes-data-safeguards-vital-for-expand,,2026-11-08
+CIV,2024-06-28-civ-l-oneci-partage-le-mode-operatoire-du-processus-de-digitalisation-de-l,,2026-12-27
 CIV,2024-07-15-civ-cote-d-ivoire-le-numerique-au-service-de-la-securite-et-la-fiabilite-d,,2026-11-09
 CIV,2024-07-16-civ-le-dg-de-l-oneci-echange-avec-la-presse-nationale,,2026-11-09
 CIV,2024-08-11-civ-digitalisation-l-enregistrement-des-naissances-desormais-possible-depu,,2026-11-12
@@ -199,6 +202,7 @@ CIV,2025-01-30-civ-ago-christian-kodia-comment-loneci-utilise-lintelligence-arti
 CIV,2025-02-03-civ-koaci-orange-bank-africa-oneci-convention-authentification,,2026-10-23
 CIV,2025-02-14-civ-auger-cadet-seoulou-en-quatre-jours-nous-avons-recu-environ-800-demand,,2026-11-29
 CIV,2025-03-27-civ-african-civil-registration-leaders-acsa-point-direction-for-needed-acc,,2026-11-08
+CIV,2025-04-24-civ-lancement-officiel-de-l-application-myoneci,,2026-12-27
 CIV,2025-06-19-civ-ago-christian-kodia-le-numero-national-d-identification-nni-est-l-elem,,2026-11-08
 CIV,2025-06-24-ben-benin-hosts-the-regional-innovation-and-digital-technology-lab-with-a,,2026-10-22
 CIV,2025-06-26-civ-digitalisation-des-actes-de-justice-la-plateforme-e-justice-ci-desorma,,2026-11-12
@@ -213,11 +217,14 @@ CIV,2025-10-01-civ-cote-d-ivoire-deploiement-du-logiciel-d-etat-civil-de-l-oneci
 CIV,2025-11-12-civ-l-oneci-et-la-sgci-scellent-un-partenariat-strategique-pour-une-authen,,2026-11-09
 CIV,2025-12-01-mosip-rewind-2025,,2026-11-08
 CIV,2025-12-09-statistical-performance-indicators-2026-11-10,,2026-11-11
+CIV,2025-12-29-civ-signature-de-convention,,2026-12-27
+CIV,2026-01-01-civ-ci-identite,,2026-12-27
 CIV,2026-01-01-xwa-harmonized-improved-population-statistics-west-and-central-africa-hisw,,2026-10-25
 CIV,2026-02-10-civ-cote-d-ivoire-le-delai-de-delivrance-de-la-carte-nationale-d-identite,,2026-11-08
 CIV,2026-03-04-cinews-oneci-santegidio-enregistrement-naissances,,2026-10-19
 CIV,2026-04-03-civ-l-oneci-et-le-bcpfs-scellent-une-convention-strategique-au-service-de,,2026-12-11
 CIV,2026-04-03-rsu-convention-bcpfs-oneci,,2026-10-19
+CIV,2026-04-13-civ-signature-de-convention-l-oneci-apporte-son-expertise-a-quipux-afrique,,2026-12-27
 CIV,2026-05-01-civ-country-playbook-cote-d-ivoire-id4africa-2026-29,,2026-11-08
 CIV,2026-05-01-civ-deploiement-a-linternational-loneci-connecte-madrid-au-registre-nation,,2026-11-13
 CIV,2026-05-01-civ-la-cote-d-ivoire-vers-une-identite-juridique-et-numerique-integree-au,,2026-10-23
@@ -256,6 +263,7 @@ CIV,2026-12-14-civ-cedeao-fin-passeport-cartes-enbic,,2026-12-16
 CIV,2026-12-14-civ-oneci-extrait-naissance-en-ligne,,2026-12-16
 CIV,2026-12-16-civ-cote-divoire-loneci-poursuit-la-digitalisation-de-lidentite,,2026-12-17
 CIV,2026-12-21-sipen-2026-luemoa-engagera-en-2027-la-redaction-dune-strategie-regiona,,2026-12-21
+CIV,2026-12-26-cote-divoire-les-startups-numeriques-ont-desormais-leur-portail,,2026-12-27
 CMR,2023-12-14-cmr-bientot-une-ligne-directe-camtel-ctd,,2026-11-12
 CMR,2024-01-01-crs-11-2024001658-2024-renforcement-du-rattrapage-de-l-enregistrement-des,,2026-11-08
 CMR,2024-01-01-xss-global-findex-2021-trends-in-access-to-id-in-sub-saharan-africa,,2026-11-08
@@ -265,6 +273,7 @@ CMR,2024-04-27-cmr-my-name-my-identity-my-right,,2026-11-08
 CMR,2024-05-06-cmr-legal-identity-1-340-birth-certificates-and-national-identity-cards-fo,,2026-11-15
 CMR,2024-06-12-cmr-minsante-l-architecture-de-la-sante-numerique-se-dessine,,2026-11-08
 CMR,2024-09-24-cmr-enregistrement-des-naissances-seules-135-communes-sur-les-374-dans-le,,2026-11-08
+CMR,2024-10-01-cmr-antic-showcases-doc-uthantic-a-solution-for-preventing-document-forger,,2026-12-27
 CMR,2024-11-04-cmr-cameroon-squares-up-to-its-payroll-fraud-conundrum-with-biometric-veri,,2026-10-28
 CMR,2024-11-28-cmr-minddevel-projet-loi-2063-etat-civil-nipu,,2026-10-19
 CMR,2024-12-23-cmr-loi-2024-016-systeme-enregistrement-etat-civil,,2026-10-19
@@ -329,6 +338,7 @@ COD,2026-07-25-cd-walikale-registres-naissance-identite,,2026-10-19
 COD,2026-08-31-cod-rdc-16-622-dossiers-fonciers-assainis-en-dix-jours-et-146-bureaux-a-eq,,2026-11-12
 COD,2026-10-01-2026-iiag-scorecard-dr-congo,,2026-12-23
 COD,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
+COD,2026-11-01-cod-sautilm-forge,,2026-12-27
 COD,2026-12-04-cod-onip-le-lancement-des-operations-didentification-nationale-confirme-po,,2026-12-08
 COD,2026-12-09-cod-carte-identite-onip-souverainete-donnees,,2026-12-11
 COD,2026-12-14-cod-48000-dossiers-fonciers-numerises,,2026-12-14
@@ -336,6 +346,7 @@ COD,2026-12-14-cod-carte-identite-ppp-15-ans-margins,,2026-12-14
 COD,2026-12-14-cod-recensement-echeances-etat-civil-identification,,2026-12-14
 COD,2026-12-17-cod-rdc-le-nord-kivu-sans-acte-de-naissance-depuis-plus-d-une-annee-enfant,,2026-12-19
 COG,2024-01-01-xss-global-findex-2021-trends-in-access-to-id-in-sub-saharan-africa,,2026-11-08
+COG,2024-02-28-cog-decret-2024-88-repertoire-suretes-mobilieres,,2026-12-27
 COG,2024-07-14-cog-numerique-lancement-des-travaux-de-connectivite-dans-les-administratio,,2026-11-15
 COG,2024-08-20-cog-jo-arrete-18503-registre-social-unique,,2026-10-19
 COG,2024-09-13-cog-numerisation-etat-civil-avancees-aci,,2026-10-19
@@ -373,6 +384,7 @@ COG,2026-10-17-cog-adiac-digitalisation-administration-comite-pilotage,,2026-10-
 COG,2026-10-19-cog-congo-la-numerisation-de-l-administration-face-au-defi-de-l-interopera,,2026-11-11
 COG,2026-11-18-cog-assemblee-nationale-l-acsi-presente-l-etat-d-avancement-des-differents-projets,,2026-11-21
 COG,2026-12-03-cog-wb-patn-ami-delivery-unit-advisory-firm,,2026-12-09
+COG,2026-12-22-cog-repertoire-national-suretes-mobilieres-lancement,,2026-12-27
 COM,2024-01-01-crs-4-2024meae002918-2024-p209-comores-fef-fonds-equipe-france,,2026-11-08
 COM,2024-01-01-xss-global-findex-2021-trends-in-access-to-id-in-sub-saharan-africa,,2026-11-08
 COM,2024-02-28-com-les-litiges-fonciers-et-les-arnaques-immobilieres-demeurent-une-source,,2026-11-12
@@ -407,6 +419,7 @@ COM,2026-11-30-com-les-comores-disposent-desormais-de-leurs-codes-postaux,,2026-
 COM,2026-12-07-com-codes-postaux-moheli-adressage,,2026-12-08
 COM,2026-12-15-com-guichet-numerique-creation-entreprises,,2026-12-19
 COM,2026-12-18-com-codes-postaux-adressage-domiciles,,2026-12-19
+COM,2026-12-24-com-registre-social-unique-ngazidja,,2026-12-27
 CPV,2025-01-28-camoes-gestdoc-encerramento-lancamento-passe-sirec,,2026-10-19
 CPV,2025-03-20-cpv-boletim-oficial-n-o-52-ii-serie-de-20-03-2025,,2026-11-13
 CPV,2025-03-26-cpv-reforma-do-codigo-eleitoral-introduz-votacao-electronica-e-novas-regra,,2026-11-05
@@ -438,6 +451,7 @@ DJI,2025-04-07-dji-djibouti-putting-grf-pledges-into-action-through-including-re
 DJI,2025-07-11-dji-casablanca-accueille-le-forum-africain-sur-les-donnees-djibouti-parmi,,2026-11-29
 DJI,2025-07-21-open-data-inventory-odin-2026-11-10,,2026-11-11
 DJI,2025-12-09-statistical-performance-indicators-2026-11-10,,2026-11-11
+DJI,2026-01-01-dji-national-identity-credential,,2026-12-27
 DJI,2026-01-01-unescwa-digitizing-civil-registration-vital-statistics-arab-region,,2026-10-19
 DJI,2026-01-27-worldbank-p180696-isr-djibouti-economic-financial-governance,,2026-11-15
 DJI,2026-02-10-dji-djibouti-la-plateforme-mobile-id-une-couche-de-securite-des-informatio,,2026-10-23
@@ -449,6 +463,7 @@ DZA,2024-01-18-dza-lnr-merad-registre-national-etat-civil,,2026-10-19
 DZA,2024-02-29-dza-etat-civil-acte-de-naissance-acte-de-mariage-acte-de-deces-livret-de-f,,2026-10-19
 DZA,2024-04-04-dza-lasentinelle-etat-civil-nin-revolution,,2026-10-19
 DZA,2024-04-23-dza-lancement-des-identites-numeriques-des-citoyens-avant-fin-2024,,2026-10-23
+DZA,2024-05-26-dza-digital-identity-for-every-algerian-by-end-2024,,2026-12-27
 DZA,2024-07-13-dza-econostrum-ons-demographie-natalite-esperance-vie,,2026-10-19
 DZA,2025-03-24-dji-digitizing-civil-registration-and-legal-identity-in-the-arab-countries,,2026-10-25
 DZA,2025-05-20-dza-lavoiedalgerie-reforme-etat-civil-numerisation,,2026-10-19
@@ -477,6 +492,7 @@ DZA,2026-10-11-dza-fibre-optique-en-lalgerie-4-millions-de-foyers-raccordes,,202
 DZA,2026-10-12-dza-capdz-oran-1-5-million-official-geolocated-addresses,,2026-10-28
 DZA,2026-10-17-dza-cnrc-portail-creation-entreprise-accueil,,2026-10-19
 DZA,2026-10-18-dza-acte-de-naissance-casier-judiciaire-nif-les-papiers-a-obtenir-en-ligne,,2026-10-25
+DZA,2026-11-15-dza-foncier-en-algerie-les-documents-telecharges-en-ligne-certifies-electr,,2026-12-27
 DZA,2026-12-22-dza-cnrc-sidjilcom-beneficiaires-effectifs,,2026-12-23
 EGY,2024-01-01-egypt-unsd-vital-statistics-questionnaire-2024,,2026-10-19
 EGY,2024-01-21-egy-cairo24-mohp-births-deaths-fully-automated,,2026-10-26
@@ -498,6 +514,7 @@ EGY,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 EGY,2026-11-06-egy-social-registry-13m-households-27-databases,,2026-11-09
 EGY,2026-11-07-egy-cairo-ict-2026-fra-chairman-highlights-digital-transformation-in-non-b,,2026-11-09
 EGY,2026-12-22-egy-idsc-health-information-exchange-unified-records,,2026-12-23
+EGY,2026-12-24-egy-commercial-register-digital-protocol,,2026-12-27
 ERI,2025-01-01-eri-united-nations-statistics-division-demographic-yearbook-questionnaire,,2026-10-25
 ERI,2025-01-01-eritrea-2025-vital-statistics-metadata-questionnaire,,2026-10-19
 ERI,2025-11-01-us-state-dept-eritrea-civil-documents-national-id,,2026-10-19
@@ -529,6 +546,7 @@ ETH,2025-08-13-orf-mehta-india-blueprint-africa-dpi,,2026-11-21
 ETH,2025-10-12-eth-ethiopia-moves-toward-full-digitalization-of-civil-and-family-registra,,2026-11-15
 ETH,2025-10-14-crs-1601-2025013848-01-2025-enabling-inclusive-and-interoperable-digital-publi,,2026-12-14
 ETH,2025-11-09-eth-digital-dreams-invisible-children-ethiopia-s-struggle-to-make-every-bi,,2026-10-25
+ETH,2025-11-21-eth-world-bank-to-keep-supporting-ics-civil-and-family-registration,,2026-12-27
 ETH,2025-12-01-mosip-rewind-2025,,2026-11-08
 ETH,2025-12-05-addis-ababa-launches-integrated-digital-civil-service-system,,2026-10-19
 ETH,2025-12-05-eth-amn-addis-crvs-id-platform,,2026-10-19
@@ -668,6 +686,7 @@ GMB,2024-09-09-gmb-standard-ceesay-govt-building-capacities,,2026-10-19
 GMB,2024-09-30-gmb-details-of-the-gambia-s-national-id-card-contract-plan-emerge,,2026-11-08
 GMB,2025-01-01-gmb-government-data-assessment-inventory,,2026-10-19
 GMB,2025-04-10-gmb-mohrbd-id4africa-crvs-overview,,2026-10-19
+GMB,2025-04-23-gmb-ministry-of-health-the-gambia-s-post-on-user-acceptance-testing-of-the,,2026-12-27
 GMB,2025-06-20-govt-integrate-id-cards-ecrvs-thepoint,,2026-10-19
 GMB,2025-07-21-open-data-inventory-odin-2026-11-10,,2026-11-11
 GMB,2025-12-09-statistical-performance-indicators-2026-11-10,,2026-11-11
@@ -682,6 +701,7 @@ GMB,2026-08-28-gmb-the-gambia-begins-nationwide-rollout-of-new-national-digital-
 GMB,2026-09-23-gmb-thepoint-land-lease-digital-system,,2026-11-01
 GMB,2026-10-01-2026-iiag-scorecard-gambia,,2026-12-23
 GMB,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
+GMB,2026-10-23-gmb-2027-budget-speech-final-23-10-26-companion,,2026-12-27
 GMB,2026-10-23-iec-chairman-declares-final-voter-register-will-be-released-only-after,,2026-11-01
 GMB,2026-11-09-gmb-ministry-updates-public-on-national-land-policy-implementation,,2026-11-13
 GMB,2026-11-12-xaf-africas-uncollected-national-id-cards-mass-issuance,,2026-11-21
@@ -754,6 +774,7 @@ KEN,2026-06-18-ken-nyanchoka-v-republic-criminal-appeal-e142-of-2025-2026-kehc-8
 KEN,2026-06-22-ken-kenyans-to-apply-for-and-download-birth-certificates-online,,2026-10-25
 KEN,2026-06-22-kenyans-download-print-birth-certificates-murkomen,,2026-10-19
 KEN,2026-06-26-ngao-trained-revised-id-registration,,2026-10-19
+KEN,2026-06-27-ken-murkomen-govt-to-roll-out-digital-maisha-card-as-birth-certificate-ser,,2026-12-27
 KEN,2026-08-04-ken-why-ardhisasa-expansion-has-fallen-behind-ps-korir,,2026-11-13
 KEN,2026-08-25-ken-kenyans-taifa-care-ai-rmncah-system,,2026-10-19
 KEN,2026-09-21-ken-from-congestion-to-faster-services-how-digitization-is-transforming-ke,,2026-11-13
@@ -779,6 +800,7 @@ LBR,2024-01-01-xss-global-findex-2021-trends-in-access-to-id-in-sub-saharan-afri
 LBR,2024-08-12-lbr-liberianinvestigator-unicef-crvs-day-birth-registration,,2026-10-23
 LBR,2024-12-11-unicef-liberia-children-legal-identity,,2026-10-19
 LBR,2025-03-05-lbr-moh-launches-birth-registration-training-to-strengthen-liberia-s-crvs,,2026-11-29
+LBR,2025-07-09-lbr-liberia-president-boakai-appoints-kofi-woods-to-lead-biometric-id-roll,,2026-12-27
 LBR,2025-07-21-open-data-inventory-odin-2026-11-10,,2026-11-11
 LBR,2025-09-04-lbr-thenews-africa-cdc-hie-maturity-assessment,,2026-10-19
 LBR,2025-12-09-statistical-performance-indicators-2026-11-10,,2026-11-11
@@ -810,6 +832,7 @@ LBY,2024-09-03-intilaqa-mutabaqat-bayanat-257-maktab-ahwal-madaniyya,,2026-10-19
 LBY,2024-09-06 Libya's Project Intilaqa matches Civil Registry electronic data with paper records,,2026-10-19
 LBY,2024-09-16-lby-carnegie-sada-idp-discrimination-personal-documents,,2026-10-19
 LBY,2024-10-01-lby-libya-dpi-map,,2026-10-23
+LBY,2025-01-29-lby-two-libyans-and-five-expatriates-detained-for-deliberately-falsifying,,2026-12-27
 LBY,2025-04-22-libyaherald-real-estate-registry-first-electronic-certificate,,2026-10-19
 LBY,2025-06-07-administrative-numbers-holders-anger-alwasat,,2026-10-19
 LBY,2025-06-22-lana-dabaiba-approves-unified-social-registry,,2026-10-19
@@ -849,6 +872,9 @@ LBY,2026-12-16-lby-dawlati-98000-civil-certificates,,2026-12-17
 LBY,2026-12-17-lby-dawlati-civil-documents-final-form,,2026-12-18
 LBY,2026-12-20-lby-hor-defence-committee-civil-registry-cyberattacks,,2026-12-21
 LBY,2026-12-21-lby-alwasat-489214,,2026-12-21
+LBY,2026-12-25-lby-vital-statistics-population-9-3-million,,2026-12-27
+LBY,2026-12-27-lby-official-report-population-93-million,,2026-12-27
+LBY,2026-12-27-lby-population-figure-controversy,,2026-12-27
 LSO,2024-01-01-lesotho-2022-vital-statistics-report,,2026-10-19
 LSO,2024-01-01-lso-undp-voter-registration-roundtable,,2026-10-19
 LSO,2024-01-01-xss-global-findex-2021-trends-in-access-to-id-in-sub-saharan-africa,,2026-11-08
@@ -892,11 +918,14 @@ LSO,2026-10-12-lso-govls-world-bank-digital-address,,2026-11-05
 LSO,2026-10-15-lso-2027-2028-budget-strategy-paper-companion,,2026-10-19
 LSO,2026-10-30-lso-movable-assets-unlock-loans-for-businesses,,2026-11-05
 LSO,2026-12-06-xsa-chiwenga-child-online-protection-maseru,,2026-12-08
+LSO,2026-12-24-lso-zaf-passport-stamp-exemption-emcs,,2026-12-27
 MAR,2024-01-01-mar-crvslaws-birth-registration-id-services,,2026-10-19
 MAR,2024-04-23-mar-massar-registration-digital-identity-learner-register,,2026-11-05
+MAR,2024-06-25-mar-afin-den-simplifier-lacces-linterieur-renforce-sa-data-de-letat-civil,,2026-12-27
 MAR,2024-10-02-mar-omar-seghrouchni-cndp-l-investissement-n-absout-pas-les-violations-des,,2026-10-30
 MAR,2024-10-18-mar-laftit-written-answer-civil-status-digitisation,,2026-10-25
 MAR,2024-10-29-aujourdhui-registre-national-etat-civil-digital,,2026-10-19
+MAR,2024-12-04 World Bank approves $70M for Morocco's social protection delivery (RNP and Unified Social Registry),,2026-12-27
 MAR,2025-01-10-mar-bientot-une-solution-numerique-pour-les-avis-de-naissance,,2026-11-15
 MAR,2025-01-20-mar-evenements-significatifs-de-controle,,2026-11-01
 MAR,2025-03-24-dji-digitizing-civil-registration-and-legal-identity-in-the-arab-countries,,2026-10-25
@@ -917,6 +946,7 @@ MAR,2026-01-01-mar-mi-um6p-mosip-rnp-l3-support-collaboration,,2026-11-08
 MAR,2026-01-01-unescwa-digitizing-civil-registration-vital-statistics-arab-region,,2026-10-19
 MAR,2026-03-24-mar-ined-accord-cadre-hcp-etat-civil,,2026-10-19
 MAR,2026-06-10-mar-anss-un-an-apres-quel-impact-sur-le-soutien-social,,2026-11-08
+MAR,2026-06-17 They're taking DPI to the world - The Times of India,,2026-12-27
 MAR,2026-07-19-mar-lematin-minhaty-bourse-massar-rsu,,2026-10-19
 MAR,2026-09-15-crvs-laws-morocco-coordination-technology,,2026-10-19
 MAR,2026-09-15-programme-de-modernisation-de-letat-civil,,2026-10-19
@@ -969,6 +999,7 @@ MDG,2026-10-24-mdg-liste-electorale-biometrique-la-ceni-et-ses-partenaires-prepa
 MDG,2026-11-23-mdg-andry-rabarisoa-et-johanna-randrianasolo-conseil-detat-simplifier-pour,,2026-11-24
 MDG,2026-11-30-mdg-enregistrement-des-naissances-l-inscription-scolaire-comme-levier,,2026-12-01
 MDG,2026-11-30-mdg-identite-l-etat-civil-numerique-face-au-defi-de-la-coordination,,2026-12-01
+MDG,2026-12-24-mdg-ceni-liste-electorale-inscription-en-ligne-cyberattaques,,2026-12-27
 MLI,2023-11-13-mli-fonctions-publiques-de-l-etat-et-des-collectivites-territoriales-mise,,2026-11-08
 MLI,2023-11-24-mli-decret-2023-0679-identification-agents-fonctions-publiques,,2026-11-08
 MLI,2024-01-01-xss-global-findex-2021-trends-in-access-to-id-in-sub-saharan-africa,,2026-11-08
@@ -1031,6 +1062,7 @@ MOZ,2024-09-30-moz-mozambique-implements-electronic-death-registration-system-to
 MOZ,2024-10-30-moz-cabo-delgado-mais-4-mil-deslocados-recebem-bilhetes-de-identificacao,,2026-11-15
 MOZ,2024-12-12-moz-mocambique-taxa-de-registo-de-nascimento-regista-queda-nos-ultimos-ano,,2026-11-08
 MOZ,2025-01-01-jembi-mozambique-case-study,,2026-10-19
+MOZ,2025-01-01-moz-fortalecimento-do-registo-civil-em-mocambique-rumo-a-concretizacao-dos,,2026-12-27
 MOZ,2025-01-01-moz-integration-of-sis-cove-and-crvs-in-mozambique,,2026-11-15
 MOZ,2025-01-01-moz-transforming-child-health-with-dhis2-in-mozambique,,2026-11-21
 MOZ,2025-03-28-moz-noticias-registo-civil-bi-interoperabilidade,,2026-10-19
@@ -1189,6 +1221,7 @@ NAM,2026-10-15-nam-n-44m-paid-to-ghost-grant-beneficiaries,,2026-11-09
 NAM,2026-11-04-nam-cabinet-briefs,,2026-11-05
 NAM,2026-11-28-nam-ngurare-directs-security-ministry-to-fortify-cyber-defences,,2026-11-30
 NAM,2026-12-07-nam-home-affairs-urges-citizens-to-collect-the-backlog-of-unclaimed-id-car,,2026-12-11
+NAM,2026-12-23-nam-kunene-residents-face-hundreds-of-kilometres-for-ids,,2026-12-27
 NER,2024-01-01-xss-global-findex-2021-trends-in-access-to-id-in-sub-saharan-africa,,2026-11-08
 NER,2024-01-03-ner-niger-le-fichier-biometrique-electoral-une-garantie-pour-des-elections,,2026-11-05
 NER,2024-09-16-ner-celebration-de-la-journee-internationale-de-l-identification-id-day-20,,2026-10-23
@@ -1235,6 +1268,7 @@ NGA,2023-11-08-nga-npc-tinubu-launches-ecrvs-vitalreg,,2026-10-19
 NGA,2024-01-01-crs-963-2024027081-2024-5-3-birth-registration,,2026-11-08
 NGA,2024-01-01-crs-963-2024029246-2024-5-3-birth-registration,,2026-11-08
 NGA,2024-01-01-xss-global-findex-2021-trends-in-access-to-id-in-sub-saharan-africa,,2026-11-08
+NGA,2024-06-30-nga-restructuring-paper-on-a-proposed-project-restructuring-of-nigeria-dig,,2026-12-27
 NGA,2024-08-29-nga-npc-first-lady-birth-certificate-nin,,2026-10-19
 NGA,2024-09-26-nga-blueprint-npc-nin-newborns,,2026-10-19
 NGA,2024-11-14-nga-fg-partners-world-bank-to-develop-national-land-digital-system,,2026-11-12
@@ -1254,8 +1288,11 @@ NGA,2026-06-01-nga-a-statistical-profile-of-birth-registration-in-nigeria,,2026-
 NGA,2026-06-01-nga-nigeria-fact-sheet-june-2026,,2026-12-14
 NGA,2026-06-20-nga-tech-firm-to-tackle-delays-in-c-of-o-processing,,2026-11-12
 NGA,2026-07-08-nga-npc-harps-on-credible-technology-driven-population-housing-census,,2026-10-25
+NGA,2026-07-11-nga-the-hidden-cost-of-poor-death-record-interoperability,,2026-12-27
+NGA,2026-07-15-nga-nigerians-can-now-register-births-obtain-certificates-from-home-npc,,2026-12-27
 NGA,2026-07-15-nga-npc-flags-off-nationwide-digital-birth-death-registration,,2026-11-08
 NGA,2026-07-23-akwa-ibom-digital-civil-registration-system,,2026-10-19
+NGA,2026-07-30-nga-nimc-npc-partner-to-accelerate-nin-enrolment-for-newborns,,2026-12-27
 NGA,2026-08-04-nga-npc-launches-vitalreg-digital-birth-and-death-registration-platform-ac,,2026-11-13
 NGA,2026-08-11-nga-npc-targets-8-000-digital-birth-registration-centres,,2026-10-25
 NGA,2026-08-12-nga-vanguard-npc-unicef-birth-registration,,2026-10-19
@@ -1321,6 +1358,7 @@ SDN,2024-11-08-sdn-nabdsudan-civil-registry-database-recovered-120-million-recor
 SDN,2024-11-20-sdn-alyoumaltali-police-child-national-number-face-iris-card,,2026-11-09
 SDN,2024-12-02-sdn-cbos-circular-national-number-account-opening,,2026-11-09
 SDN,2024-12-02-sdn-cbos-national-number-remote-account-opening,,2026-11-09
+SDN,2024-12-14-sdn-police-civil-registry-linkage-state-institutions,,2026-12-27
 SDN,2024-12-15-sdn-alnilin-civil-registry-bank-network-linkage-port-sudan,,2026-11-09
 SDN,2025-02-16-sdn-projects-sudantax,,2026-11-12
 SDN,2025-02-28-sudan-family-support-project-icr-worldbank,,2026-10-19
@@ -1333,15 +1371,18 @@ SDN,2025-12-14-sdn-the-digital-space-before-the-sudanese-judiciary-the-challenge
 SDN,2025-12-27-sudan-port-sudan-civil-registry-id-resumption,,2026-10-19
 SDN,2026-01-06-sdn-cbos-circular-2-2026-customer-transfer-controls,,2026-10-28
 SDN,2026-01-07-sdn-sudan-exempts-idps-from-fees-for-reissuing-lost-national-numbers,,2026-12-14
+SDN,2026-02-15-sdn-pkd,,2026-12-27
 SDN,2026-02-15-sudan-kassala-civil-registry-id-resumption,,2026-10-19
 SDN,2026-02-16-sdn-khartoum-stirs-back-to-life-as-police-ministries-and-id-services-resum,,2026-12-11
 SDN,2026-02-16-sdn-national-id-card-resumes-in-safe-states,,2026-11-01
 SDN,2026-02-16-sdn-sudan-has-launched-a-five-year-digital-health-transformation-strategy,,2026-11-08
+SDN,2026-03-10-sdn-north-kordofan-civil-registry-resumes-national-id-card-issuance,,2026-12-27
 SDN,2026-03-14-sdn-sudanese-passport-tamper-proof-icao-membership-boosts-global-trust-pas,,2026-11-08
 SDN,2026-03-15-sdn-sudannow-moh-civil-registry-birth-death-digitisation-committee,,2026-10-25
 SDN,2026-03-16-sudan-health-civil-registry-digitisation-committee,,2026-10-19
 SDN,2026-04-11-sdn-mof-pfm-reform-roadmap-isali-integration,,2026-10-28
 SDN,2026-04-14-sdn-sudani-fintech-officially-launches-sah-platform,,2026-11-09
+SDN,2026-04-21-sdn-1200,,2026-12-27
 SDN,2026-04-29-gezira-umm-al-qura-civil-registry-relaunch,,2026-10-19
 SDN,2026-05-11-sdn-ministries-of-health-and-digital-transformation-launch-the-first-phase,,2026-11-08
 SDN,2026-05-11-sudan-health-sector-digitalization-hms-launch,,2026-10-19
@@ -1360,6 +1401,7 @@ SDN,2026-11-08-sdn-white-nile-asylum-cards-printing-resumes,,2026-12-14
 SDN,2026-11-12-sdn-civil-registry-restores-database-online-child-applications,,2026-11-13
 SDN,2026-11-16-sdn-almasarnews-civil-registry-muhlbauer-smart-id-card,,2026-12-11
 SDN,2026-11-16-sdn-tales-of-return-civil-registry-recovers-its-entire-database-despite-wa,,2026-12-11
+SDN,2026-11-26-sdn-civil-registry-birth-registration-campaign-omdurman,,2026-12-27
 SDN,2026-11-27-sdn-civil-registry-el-obeid-identity-documents-campaign-displaced,,2026-12-14
 SDN,2026-12-01-sdn-kassala-over-70-percent-lack-identity-documents,,2026-12-04
 SDN,2026-12-12-sdn-suna-damazin-civil-registry-centres-rehabilitated,,2026-12-14
@@ -1425,6 +1467,7 @@ SEN,2026-12-11-sen-seye-etat-civil-consulaire-failles,,2026-12-13
 SEN,2026-12-16-sen-relance-identite-numerique-senin,,2026-12-17
 SEN,2026-12-17-senegal-integrated-digital-public-services-2027,,2026-12-19
 SEN,2026-12-21-sipen-2026-luemoa-engagera-en-2027-la-redaction-dune-strategie-regiona,,2026-12-21
+SEN,2026-12-24-sen-rapport-commission-projet-de-loi-35-2026-protection-sociale,,2026-12-27
 SLE,2023-12-31-sle-ncra-reveals-vital-statistics-for-sierra-leone-in-2023,,2026-10-19
 SLE,2024-01-01-sle-the-low-drive-for-national-identification-system-in-sierra-leone,,2026-11-09
 SLE,2024-01-01-xss-global-findex-2021-trends-in-access-to-id-in-sub-saharan-africa,,2026-11-08
@@ -1454,6 +1497,7 @@ SLE,2025-12-31-sle-ncra-releases-provisional-vital-statistics-for-2025,,2026-10-
 SLE,2026-01-01-xwa-harmonized-improved-population-statistics-west-and-central-africa-hisw,,2026-10-25
 SLE,2026-03-24-sle-government-concludes-boundary-harmonisation-pilot-sets-stage-for-natio,,2026-11-13
 SLE,2026-05-31-sle-sierraloaded-parliament-obrs-concession,,2026-10-19
+SLE,2026-08-07-sle-sierra-leone-must-build-dpi-on-legal-identity-and-institutional-collab,,2026-12-27
 SLE,2026-08-12-sierra-leone-ncra-crvs-decade-investment-call,,2026-10-19
 SLE,2026-08-17-sle-93-of-sierra-leone-registered-with-unique-nins,,2026-11-08
 SLE,2026-09-11-sle-sierraloaded-ncra-2025-vital-statistics-validation,,2026-10-19
@@ -1506,6 +1550,8 @@ SOM,2026-10-22-som-somali-justice-ministry-orders-marriage-officiants-to-registe
 SOM,2026-11-27-xea-somalia-to-begin-issuing-east-african-community-e-passport-in-january-2027,,2026-11-29
 SOM,2026-11-30-som-interior-minister-visits-halmeel-centre-integrated-service,,2026-12-02
 SOM,2026-12-05-som-galmudug-launches-ebusiness-system-to-streamline-business-registration-and-licen,,2026-12-08
+SOM,2026-12-23-som-halmeel-78-services-single-centre,,2026-12-27
+SOM,2026-12-26-som-wasaaradda-ganacsiga-diiwaangelinta-ebusiness,,2026-12-27
 SSD,2024-01-01-ssd-health-statistics,,2026-10-19
 SSD,2024-01-01-xss-global-findex-2021-trends-in-access-to-id-in-sub-saharan-africa,,2026-11-08
 SSD,2024-06-27-ssd-south-sudan-expects-id-passport-booklets-to-arrive-soon,,2026-11-08
@@ -1558,6 +1604,7 @@ STP,2026-03-10-sao-tome-dgrn-registo-nascimento-electronico-maternidades,,2026-1
 STP,2026-04-29-stp-cerca-de-3-500-eleitores-atualizam-bi-gratuitamente-para-garantir-a-pa,,2026-12-11
 STP,2026-04-30-stp-prese-press-note-results-automatic-voter-registration,,2026-11-09
 STP,2026-08-31-stp-dpssf-inicia-4-o-pagamento-a-6-mil-familias-vulneraveis-em-stp,,2026-11-15
+STP,2026-09-16-stp-mensagem-da-embaixadora-adjunta-do-id4africa-pca-do-inic-para-o-dia-da,,2026-12-27
 STP,2026-09-25-stp-cen-anuncia-aumento-do-numero-de-eleitores-mas-reclama-pela-logistica,,2026-11-05
 STP,2026-10-01-2026-iiag-scorecard-sao-tome-and-principe,,2026-12-23
 STP,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
@@ -1572,6 +1619,7 @@ SWZ,2025-10-27-swz-mopping-exercise-brings-government-closer-to-the-people,,2026
 SWZ,2025-11-01-swz-2-home-affairs-employees-fired-over-id-fraud,,2026-11-15
 SWZ,2025-12-09-statistical-performance-indicators-2026-11-10,,2026-11-11
 SWZ,2026-01-19-swz-id-services-resume-as-pilot-project-rolls-out,,2026-11-08
+SWZ,2026-02-26-swz-eswatini-financial-sector-unites-to-shield-economy-from-global-crime,,2026-12-27
 SWZ,2026-04-01-vital-strategies-unhcr-birth-registration-citizenship-scoping,,2026-10-19
 SWZ,2026-07-14-dna-plan-could-swallow-e126m-of-home-affairs-budget,,2026-10-19
 SWZ,2026-08-12-swz-ministry-of-ict-spends-e69-3m-with-e1-43m-revenue-gain,,2026-12-18
@@ -1593,6 +1641,7 @@ SYC,2025-12-09-statistical-performance-indicators-2026-11-10,,2026-11-11
 SYC,2026-01-01-ics-national-identity-card,,2026-10-19
 SYC,2026-03-31-nbs-seychelles-end-of-year-population-2025,,2026-10-19
 SYC,2026-03-31-nbs-seychelles-population-2025-releases,,2026-10-19
+SYC,2026-04-01-nation-sc-ecs-certifies-2026-voters-register,,2026-12-27
 SYC,2026-10-01-2026-iiag-scorecard-seychelles,,2026-12-23
 SYC,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 SYC,2026-11-03-syc-bill-no-20-companies-amendment-bill-2026,,2026-11-08
@@ -1682,6 +1731,7 @@ TGO,2026-12-10-tgo-lome-data-center-occupe-a-45-pour-cent,,2026-12-13
 TGO,2026-12-15-tat-civil-l-ipdcp-soumet-son-guide-pratique-de-protection-des-donn-es-caract-re,,2026-12-17
 TGO,2026-12-18-tgo-conseil-des-ministres-du-17-decembre-2026,,2026-12-19
 TGO,2026-12-18-tgo-protection-des-donn-es-personnelles-au-togo-un-guide-pratique-l-usage-,,2026-12-21
+TGO,2026-12-26-tgo-rsia-fin-des-photocopies-a-repetition,,2026-12-27
 TUN,2023-11-13-tun-economistemaghrebin-isie-mise-a-jour,,2026-10-19
 TUN,2024-01-01-tun-mics-resume-enregistrement-des-naissances,,2026-10-25
 TUN,2024-05-01-tun-id4africa-identifiant-unique-citoyen-use-cases,,2026-10-19
@@ -1810,6 +1860,7 @@ ZAF,2026-10-20-zaf-borrowed-trust-africa-and-algorithms,,2026-10-22
 ZAF,2026-10-22-zaf-digital-id-could-change-how-you-pay,,2026-10-23
 ZAF,2026-11-11-xaf-gpsdd-statcom-10-nso-leadership,,2026-11-21
 ZAF,2026-11-12-iol-investigation-stolen-south-african-personal-data-traded-on-dark-web-as-breac,,2026-12-04
+ZAF,2026-12-24-lso-zaf-passport-stamp-exemption-emcs,,2026-12-27
 ZMB,2020-03-01-zmb-2017-vital-statistics-report,,2026-11-11
 ZMB,2023-10-28-zmb-dailynation-govt-digitises-nrcs,,2026-10-19
 ZMB,2024-01-01-xss-global-findex-2021-trends-in-access-to-id-in-sub-saharan-africa,,2026-11-08

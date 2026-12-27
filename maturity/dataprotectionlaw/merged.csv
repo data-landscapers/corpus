@@ -103,6 +103,7 @@ BEN,2025-05-01-ben-the-beninese-experience-with-data-sharing-platforms,,2026-10-
 BEN,2025-05-05-benin-loi-protection-donnees-2021,,2026-10-19
 BEN,2025-07-02-ben-compte-rendu-du-conseil-des-ministres-du-02-juil-2025,,2026-11-02
 BEN,2025-07-02-ben-decret-2025-363-archivage-electronique,,2026-10-19
+BEN,2025-07-09-ben-modernisation-de-lidentification-des-personnes-le-projet-wuri-benin-ap,,2026-12-27
 BEN,2025-10-30-ben-paiements-electroniques-au-benin-et-dans-luemoa-les-institutions-finan,,2026-12-01
 BEN,2025-11-13-ben-elections-generales-2026-l-anip-remet-officiellement-la-liste-electora,,2026-11-04
 BEN,2026-03-25-tgo-wb-wuri-phase-2-restructuring-paper-res01578,,2026-11-09
@@ -359,6 +360,7 @@ CIV,2026-12-10-civ-linfodrome-oneci-modernisation-digitalisation-etat-civil,,202
 CIV,2026-12-12-civ-rapdp-bureau-assinie-plan-action-2026-2029,,2026-12-13
 CIV,2026-12-22-gha-smart-africa-trust-alliance-ministerial-communique,,2026-12-24
 CIV,2026-12-23-civ-siin-assurance-numerique,,2026-12-25
+CIV,2026-12-25-civ-afrobarometre-round11-information-numerique,,2026-12-27
 CMR,2010-12-21-cmr-loi-2010-012-cybersecurite-cybercriminalite,,2026-11-11
 CMR,2010-12-21-cmr-loi-2010-013-communications-electroniques,,2026-11-11
 CMR,2024-01-01-cmr-2024-survey-on-public-access-to-information-sdg-indicator-16-10-2-came,,2026-12-08
@@ -493,6 +495,7 @@ COD,2026-12-18-cod-rdc-plus-de-11-000-km-de-fibre-ia-et-5g-comme-nouveaux-chanti
 COD,2026-12-23-cod-cour-constitutionnelle-arptic,,2026-12-25
 COD,2026-12-23-cod-kibassa-inclusion-numerique-femmes-renafin,,2026-12-24
 COD,2026-12-25-cod-arptic-collectif-arbitrage-tshisekedi,,2026-12-25
+COD,2026-12-27-cod-arptic-cour-constitutionnelle-leve-obstacles,,2026-12-27
 COG,2019-11-07-jo-2019-45-loi-29-2019-protection-donnees-caractere-personnel,,2026-11-11
 COG,2024-07-05 Congo - Council of Ministers approves bill creating National Personal Data Protection Commission,,2026-10-19
 COG,2024-07-05-cog-congo-numerique-vers-la-protection-des-donnees-a-caractere-personnel,,2026-10-30
@@ -789,6 +792,8 @@ EGY,2026-12-23-egy-mcit-ai-safety-training-healthcare-authority,,2026-12-25
 EGY,2026-12-23-odi-are-chang-and-hauge-selling-services-short,,2026-12-24
 EGY,2026-12-24-egy-six-public-universities-7-7-million-records-leak-claim,,2026-12-25
 EGY,2026-12-26-egypt-nti-ai-ambassadors-safe-responsible-ai,,2026-12-27
+EGY,2026-12-27-egy-court-of-cassation-ai-programme-judicial-leaders,,2026-12-27
+EGY,2026-12-27-egy-foreign-ministry-ai-working-group-first-meeting,,2026-12-27
 ERI,2022-01-01-uneca-dtri-eritrea-digital-trade-regulatory-country-profile,,2026-10-19
 ERI,2025-09-01-hoai-digital-policy-matrix-update-data-protection-nascent,,2026-10-19
 ERI,2025-11-01-eri-terms-and-conditions-of-service,,2026-11-12
@@ -1342,6 +1347,7 @@ KEN,2026-12-24-ken-kra-ushuru-mashinani,,2026-12-25
 KEN,2026-12-24-xaf-african-tech-policy-wrap-2026,,2026-12-25
 KEN,2026-12-25-ken-court-cancels-odpc-cctv-award,,2026-12-25
 KEN,2026-12-26-privacy-violation-what-you-post-online-this-festive-season,,2026-12-27
+KEN,2026-12-27-ken-iebc-opposition-standoff-election-tech,,2026-12-27
 LBR,2024-02-23-lbr-data-protection-laws-of-the-world-liberia,,2026-12-02
 LBR,2024-12-17-lbr-stakeholders-to-validate-draft-data-privacy-legislation-today,,2026-11-13
 LBR,2025-02-27 Liberia struggles to enforce privacy and data protection laws,,2026-10-19
@@ -1878,6 +1884,7 @@ MUS,2026-12-18-mus-pnq-projet-e-health-rs-563-millions-depensees-quatre-prolonga
 MUS,2026-12-19-mus-e-health-le-deploiement-national-repousse-a-mars-2027,,2026-12-19
 MUS,2026-12-19-newsghana-cybersecurity-government-leadership,,2026-12-21
 MUS,2026-12-20-mus-lemauricien-icta-demandes-internet-satellitaire,,2026-12-21
+MUS,2026-12-27-mus-bilan-ministere-tic-2026,,2026-12-27
 MWI,2024-02-02-malawi-data-protection-act-2024,,2026-10-19
 MWI,2024-02-02-malawi-data-protection-act-2024-batch2_gov_b_infra,,2026-10-19
 MWI,2024-02-20-mwi-digmap-etca-regulations-hybrid-consultation,,2026-10-19
@@ -2032,6 +2039,7 @@ NGA,2024-05-16-nga-cybercrimes-amendment-act-exposes-lapses-in-legislative-proce
 NGA,2024-06-12-nga-seven-firms-pay-n400-million-to-ndpc-as-sanction-for-data-breach,,2026-10-19
 NGA,2024-06-22-nimc-denies-data-breach-allegations-to-prosecute-harvesters,,2026-11-21
 NGA,2024-06-25-nga-nigeria-s-nimc-fights-off-data-breach-accusations-flags-5-data-harvest,,2026-11-09
+NGA,2024-06-30-nga-restructuring-paper-on-a-proposed-project-restructuring-of-nigeria-dig,,2026-12-27
 NGA,2025-01-01-nga-transparency-and-accountability-as-trust-builders-in-the-african-data,,2026-11-12
 NGA,2025-01-29-nga-nigeria-generated-n12bn-from-data-protection-in-2024,,2026-10-30
 NGA,2025-02-04-nga-minister-in-a-world-s-first-nigeria-establishes-national-ai-trust,,2026-11-26
@@ -2078,6 +2086,7 @@ NGA,2026-06-15-nga-introduction-of-market-structure-requirements-data-localisati
 NGA,2026-06-26-nga-ndpc-guidance-notice-cpd-dpos,,2026-11-21
 NGA,2026-06-29-nga-thenigerialawyer-babalola-nimc-act-2026-data-protection,,2026-11-10
 NGA,2026-07-08-nga-telcables-launches-sovereign-ai-infrastructure-to-boost-nigeria-s-digi,,2026-12-11
+NGA,2026-07-15-nga-nigerians-can-now-register-births-obtain-certificates-from-home-npc,,2026-12-27
 NGA,2026-07-19-rulaac-nigeria-data-protection-amendment-bill-social-media,,2026-10-19
 NGA,2026-07-28-federal-high-court-affirms-ndpc-authority-to-register-dcpmis,,2026-10-19
 NGA,2026-07-28-ndpc-issues-fresh-registration-directive-following-court-victory,,2026-10-19
@@ -2210,6 +2219,7 @@ NGA,2026-12-24-2026-regulators-african-tech-fine-print,,2026-12-25
 NGA,2026-12-24-nga-gazette-mauldin-security-and-openness,,2026-12-25
 NGA,2026-12-24-xaf-african-tech-policy-wrap-2026,,2026-12-25
 NGA,2026-12-25-nga-court-caps-complaint-only-account-blocks-at-72-hours-what-it,,2026-12-25
+NGA,2026-12-27-nga-inec-voter-register-audit-yiaga,,2026-12-27
 RWA,2024-01-01-rwa-rwandas-data-governance-navigating-data-governance-in-the-public-secto,,2026-11-13
 RWA,2024-02-01-rwa-ncsa-standard-contractual-clauses-transfer,,2026-10-19
 RWA,2024-03-13-xea-robust-data-protection-standards-could-spur-regional-economic-integrat,,2026-11-15
@@ -2534,6 +2544,7 @@ STP,2026-06-10-dspdp-macau-formaliza-cooperacao-protecao-dados-stp,,2026-10-19
 STP,2026-06-24-stp-cen-dados-definitivos-142-191-eleitores-359-mesas,,2026-11-04
 STP,2026-06-26-stp-un-convenes-sao-tome-and-principe-s-justice-and-security-leaders-on-cy,,2026-10-28
 STP,2026-08-24-observador-macau-stp-aml-data-agreement,,2026-10-19
+STP,2026-09-16-stp-16-09-dia-da-identidade-assinatura-de-protocolo-entre-inic-dgrn-smf-an,,2026-12-27
 STP,2026-09-16-stp-mensagem-da-embaixadora-adjunta-do-id4africa-pca-do-inic-para-o-dia-da,,2026-12-27
 STP,2026-10-27-stp-profissionais-lamentam-nao-aprovacao-da-lei-de-acesso-a-informacao-em,,2026-11-23
 STP,2026-10-27-stp-sao-tome-e-principe-defende-mecanismos-mais-rapidos-para-obter-provas,,2026-11-10
@@ -2788,6 +2799,7 @@ TUN,2026-12-22-tun-cybersecurite-budget-gestion-risques,,2026-12-23
 TUN,2026-12-22-tun-marai-donnees-personnelles-ia,,2026-12-23
 TUN,2026-12-23-odi-are-chang-and-hauge-selling-services-short,,2026-12-24
 TUN,2026-12-23-tun-ftusa-cni-douane-convention-interoperabilite,,2026-12-25
+TUN,2026-12-27-tun-assabah-social-health-services-digitisation-mp,,2026-12-27
 TZA,2023-06-13-personal-data-protection-act-2022,,2026-10-19
 TZA,2024-03-01-tza-mawasiliano-completed-projects-nictbb-rcip,,2026-11-10
 TZA,2024-05-17-tza-tanzania-formulate-rules-on-use-of-artificial-intelligence,,2026-10-22
@@ -3102,6 +3114,8 @@ ZAF,2026-12-23-odi-are-chang-and-hauge-selling-services-short,,2026-12-24
 ZAF,2026-12-23-zaf-citizen-data-breaches-top-3000-2026,,2026-12-24
 ZAF,2026-12-24-2026-regulators-african-tech-fine-print,,2026-12-25
 ZAF,2026-12-24-xaf-african-tech-policy-wrap-2026,,2026-12-25
+ZAF,2026-12-25-zaf-pepkor-plus-more-rewards-breach,,2026-12-27
+ZAF,2026-12-27-zaf-kzn-court-doctor-tiktok-patient-privacy,,2026-12-27
 ZMB,2018-07-31-zmb-ictaz-act-7-of-2018,,2026-11-11
 ZMB,2021-03-24-zambia-data-protection-act-2021,,2026-11-11
 ZMB,2024-01-09-zmb-zambia-enacts-new-access-to-information-law,,2026-11-23

@@ -223,3 +223,16 @@
 {"n": 1265, "slug": "2026-12-21-ken-mpesa-cross-border-merchant-payments-eac", "facts": [], "systems": [], "note": "Fees and exchange markup are described; no consumer rules, complaints body or enforcement is mentioned."}
 {"n": 1266, "slug": "2026-12-23-xea-gnet-igad-cyber-pillar-pcve-strategy", "facts": [], "systems": [], "note": "Nothing on consumer protection in digital financial services."}
 {"n": 1267, "slug": "2026-12-21-xaf-paymentexpert-remittance-corridors-papss", "facts": [], "systems": [], "note": "Nothing on consumer rules, complaints or enforcement."}
+{"n": 1269, "slug": "2026-12-23-ken-cbk-ai-mobile-money-account-rules", "facts": [], "systems": [{"system": "CBK directive on payment service providers (December 2026)", "country_label": "Kenya", "class": "other", "platform": "", "owner": "Central Bank of Kenya", "tiers": ""}], "note": "The CBK directive gives no start date, so it is not shown in force; the review right and Data Commissioner complaints come from data protection law."}
+{"n": 1270, "slug": "2026-12-22-ken-hsnp-cash-transfers-ecitizen", "facts": [], "systems": [], "note": "No digital finance consumer rule, complaints body or enforcement."}
+{"n": 1271, "slug": "2026-12-24-2026-regulators-african-tech-fine-print", "facts": [], "systems": [], "note": "Only crypto-asset regulations; no digital finance consumer rules, redress or enforcement stated."}
+{"n": 1275, "slug": "2026-12-25-nga-is-africa-ready-for-programmable-money-understanding-smart-contracts-in-finance", "facts": [], "systems": [], "note": "No consumer-protection rules for digital financial services stated."}
+{"n": 1276, "slug": "2026-12-24-tza-teknolojia-imani-vilivyochochea-ukuaji-wa-benki", "facts": [], "systems": [], "note": "No rule, complaints body or sanction stated."}
+{"n": 1277, "slug": "2026-12-23-ken-im-bank-trade-finance-digital-platform", "facts": [], "systems": [], "note": "No consumer rule, complaints body or sanction for digital finance stated."}
+{"n": 1278, "slug": "2026-12-24-xaf-african-tech-policy-wrap-2026", "facts": [], "systems": [], "note": "Virtual asset licensing rules state no consumer protection for digital finance."}
+{"n": 1279, "slug": "2026-12-24-xaf-independentng-young-entrepreneurs-afcfta-digital", "facts": [], "systems": [], "note": "Nothing on consumer protection."}
+{"n": 1280, "slug": "2026-12-26-etims-fuel-station-system", "facts": [], "systems": [], "note": "Nothing on consumer protection for digital financial services."}
+{"n": 1282, "slug": "2026-12-25-ken-dci-arrests-mpesa-short-code-theft", "facts": [], "systems": [], "note": "A police arrest over theft from a company, not consumer rules, redress or a regulator's enforcement."}
+{"n": 1283, "slug": "2026-12-27-ken-access-to-information-policy", "facts": [], "systems": [], "note": "Opinion on access to information only; nothing on digital finance consumer rules, complaints or enforcement."}
+{"n": 1284, "slug": "2026-10-27-xgl-ai-loved-abroad-doubted-at-home-parekh", "facts": [], "systems": [], "note": "Nothing on digital financial consumer protection."}
+{"n": 1285, "slug": "2026-12-27-xaf-lapresse-comesa-cross-border-payments-drpp", "facts": [], "systems": [], "note": "No consumer protection rules or redress mentioned."}

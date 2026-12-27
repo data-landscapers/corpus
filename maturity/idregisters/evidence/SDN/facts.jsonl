@@ -56,3 +56,5 @@
 {"n": 180, "slug": "2026-12-24-xaf-independentng-young-entrepreneurs-afcfta-digital", "facts": [], "systems": [], "note": "No register use of the ID."}
 {"n": 181, "slug": "2026-04-28-sdn-sudapass-apps-on-google-play", "facts": [], "systems": [], "note": "No public register keyed on the National Number is mentioned."}
 {"n": 182, "slug": "2026-12-25-sdn-egovernment-ranking-digital-recovery-opinion", "facts": [], "systems": [], "note": "Proposes completing government databases and registers; states no register keyed on the national ID number."}
+{"n": 183, "slug": "2026-03-16-sudan-health-civil-registry-digitisation-committee", "facts": [], "systems": [{"system": "Civil Registry", "country_label": "السجل المدني", "class": "other", "platform": "", "owner": "Ministry of Interior", "tiers": ""}], "note": "A planned health link to the civil registry is described, with no register said to use or adopt the national ID number."}
+{"n": 184, "slug": "2026-03-10-sdn-north-kordofan-civil-registry-resumes-national-id-card-issuance", "facts": [], "systems": [], "note": "No other public register is mentioned as using the national number."}

@@ -9,10 +9,10 @@
       "complete": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "NGA-003;NGA-001",
-      "gaps": "No source found since October 2023 says every registered birth across the country receives the number.",
-      "note": "Rebuild: the NPC said in September 2025 that the NIN is integrated into e-CRVS and newborns can receive it, citing 15,000 children in Jigawa, so stage 3. Nothing says every registered birth receives it.",
-      "as_at": "2026-11-07"
+      "stage_sources": "NGA-003;NGA-001;NGA-009",
+      "gaps": "No source found says every registered birth across the country receives the number: the Lagos commissioner (July 2026) makes it conditional on a parent holding a NIN, and Barnksforte's statement that every digitally registered newborn would receive one is prospective.",
+      "note": "Numbers are given to newborns at registration (NGA-001, NGA-009), so stage 3. VitalReg is national since July 2026, but no source says every registered birth receives the number, so not 4.",
+      "as_at": "2026-12-27"
     }
   ]
 }

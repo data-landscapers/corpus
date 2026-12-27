@@ -44,3 +44,11 @@
 {"n": 157, "slug": "2026-12-09-nga-nimc-secures-triple-iso-certification-strengthens-nigeria-s-digital-id", "facts": [], "systems": [], "note": "A business continuity certification, with no backup or recovery site named."}
 {"n": 158, "slug": "2026-04-21-cod-uca-and-oadc-strengthens-digital-sovereignty-across-africa", "facts": [], "systems": [], "note": "No public body's backup site is mentioned."}
 {"n": 161, "slug": "2026-12-15-nga-egbin-national-data-park", "facts": [], "systems": [], "note": "Nothing on backup sites."}
+{"n": 164, "slug": "2026-12-19-nga-nccide-approves-42-memoranda-egov-master-plan", "facts": [], "systems": [], "note": "A service continuity framework is to be developed; no backup site stated."}
+{"n": 167, "slug": "2026-12-21-techcabal-nigeria-cloud-hub-data-localisation", "facts": [], "systems": [], "note": "Only an open question on whether backups may be stored offshore; no public body backup site."}
+{"n": 168, "slug": "2026-12-21-xaf-businessday-papss-struggles-displace-foreign-banks", "facts": [], "systems": [], "note": "A requirement for operators' domestic disaster recovery; no public body backup site in service."}
+{"n": 169, "slug": "2026-12-22-cbn-nitda-nibss-assess-local-data-centres", "facts": [], "systems": [], "note": "A disaster recovery centre is only proposed."}
+{"n": 170, "slug": "2026-12-22-nga-punch-kasi-cloud-lekki-ai-redesign", "facts": [], "systems": [], "note": "Nothing on a public body's backup site."}
+{"n": 171, "slug": "2026-12-24-nga-kasi-cloud-host-financial-data", "facts": [], "systems": [], "note": "No public body's backup site."}
+{"n": 172, "slug": "2026-04-10-nga-nitda-it-project-clearance-guidelines-2026", "facts": [], "systems": [], "note": "ISO 22301 is listed but no government backup site or recovery plan is stated."}
+{"n": 173, "slug": "2026-04-01-nga-nitda-licensing-guidelines-it-clearance-assurance-firms", "facts": [], "systems": [], "note": "ISO 22301 is listed but no government backup site or recovery plan is stated."}

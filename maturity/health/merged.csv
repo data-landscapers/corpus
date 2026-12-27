@@ -87,6 +87,7 @@ BDI,2026-06-26-burundi-elmis-medexis-health-rollout-wearetech,,2026-10-19
 BDI,2026-07-23-ictworks-african-national-digital-health-strategies-2026,,2026-10-19
 BDI,2026-08-04-insbu-actualites-et-evenements,,2026-10-19
 BDI,2026-12-04-ssd-unhcr-statement-irhis-cybersecurity-incident-data-breach,,2026-12-05
+BDI,2026-12-24-bdi-enabel-insp-health-data-observatory,,2026-12-27
 BEN,2017-01-01 AU - Report on the Status of Civil Registration and Vital Statistics in Africa,,2026-10-19
 BEN,2020-03-01-instad-annuaire-statistiques-sanitaires-2019,,2026-10-19
 BEN,2020-04-22-instad-bj-snds-3,,2026-10-19
@@ -214,6 +215,7 @@ CAF,2026-07-30-caf-implementation-status-results-report-car-public-sector-digita
 CAF,2026-09-30-caf-la-cour-penale-speciale-accelere-la-modernisation-de-sa-gestion-docume,,2026-11-13
 CAF,2026-10-08-caf-un-centre-de-donnees-criminelles-pour-renforcer-la-lutte-contre-la-cri,,2026-11-13
 CAF,2026-10-15-caf-surveillance-des-maladies-linstitut-pasteur-de-bangui-renforce-ses-cap,,2026-11-07
+CAF,2026-12-23-caf-icasees-atelier-collecte-donnees-prefectures,,2026-12-27
 CIV,2017-01-01 AU - Report on the Status of Civil Registration and Vital Statistics in Africa,,2026-10-19
 CIV,2021-07-01-civ-rapport-annuel-sur-la-situation-sanitaire-rass-2020,,2026-10-19
 CIV,2021-10-01-civ-plan-national-de-developpement-sanitaire-2021-2025,,2026-10-19
@@ -404,8 +406,10 @@ COD,2026-12-04-ssd-unhcr-statement-irhis-cybersecurity-incident-data-breach,,202
 COD,2026-12-08-cod-fao-une-sante-partage-donnees-sanitaires,,2026-12-11
 COD,2026-12-10-cod-paie-agents-publics-systeme-centralise,,2026-12-13
 COD,2026-12-15-iati-de-1-202649218-118275-ethekwini-hamburg-ai-sdg-tool,,2026-12-19
+COD,2026-12-17-iati-xm-dac-7-ppr-250002225-adpme-benin-epme-online-platform,,2026-12-27
 COD,2026-12-22-cod-addinn-hub-national-du-commerce,,2026-12-23
 COD,2026-12-22-cod-dgrad-logirad-recettes-2026,,2026-12-23
+COD,2026-12-23-cod-3000-sites-connectivite-rurale,,2026-12-27
 COG,2017-01-01 AU - Report on the Status of Civil Registration and Vital Statistics in Africa,,2026-10-19
 COG,2018-01-01-politique-nationale-de-sante-2018-2030,,2026-10-19
 COG,2019-02-08-dsi-douaniers-operateurs-sensibilises-e-douanes-dpi,,2026-10-19
@@ -508,6 +512,7 @@ CPV,2026-08-17-springer-cplp-rare-disease-digital-health-interoperability,,2026-
 CPV,2026-09-04-cabo-verde-ida-health-digital-tools-tender,,2026-10-19
 CPV,2026-09-17-cpv-expressodasilhas-justica-digital-papel,,2026-10-19
 CPV,2026-11-19-cpv-cabo-verde-shares-its-digital-health-experience-at-the-first-africa-he,,2026-11-21
+CPV,2026-12-17-cabo-verde-aai-sira-platform-agreement,,2026-12-27
 DJI,2017-01-01 AU - Report on the Status of Civil Registration and Vital Statistics in Africa,,2026-10-19
 DJI,2017-12-05-unicef-crvs-djibouti-country-profile,,2026-10-19
 DJI,2019-09-09-djibouti-expanding-opportunities-learning-project-pad,,2026-10-19
@@ -584,6 +589,9 @@ DZA,2026-11-14-dza-des-le-15-novembre-annaba-passe-au-dossier-medical-electroniq
 DZA,2026-11-27-dza-numerisation-systemes-d-information-energie-carburants,,2026-12-13
 DZA,2026-12-13-dza-dossier-medical-electronique-evaluation,,2026-12-16
 DZA,2026-12-22-dza-plateforme-numerique-gestion-dechets-menagers,,2026-12-23
+DZA,2026-12-24-dza-sante-numerisation-transfert-des-malades,,2026-12-27
+DZA,2026-12-26-dza-fuites-d-eau-surveillance-numerique-scada,,2026-12-27
+DZA,2026-12-27-dza-national-pregnancy-record-hamli-dz-app,,2026-12-27
 EGY,2017-01-01 AU - Report on the Status of Civil Registration and Vital Statistics in Africa,,2026-10-19
 EGY,2020-05-08-egy-mohamed-ehr-model-omrania-family-health-centre,,2026-10-19
 EGY,2024-01-01-egy-egypt-deploys-dhis2-for-emergency-and-humanitarian-response,,2026-11-07
@@ -641,6 +649,7 @@ EGY,2026-11-23-egy-ai-specialists-2030,,2026-11-29
 EGY,2026-11-23-egy-cbe-tokenization-android,,2026-11-29
 EGY,2026-11-23-egy-sis-cbe-card-tokenisation-android,,2026-11-24
 EGY,2026-12-22-egy-idsc-health-information-exchange-unified-records,,2026-12-23
+EGY,2026-12-26-egy-health-council-trainee-information-system,,2026-12-27
 ERI,2016-07-04-afdb-eri-001-eritrea-pfm-statistics-capacity-building,,2026-10-19
 ERI,2017-01-01 AU - Report on the Status of Civil Registration and Vital Statistics in Africa,,2026-10-19
 ERI,2021-01-01-eri-who-eritrea-biennium-report-2020-2021-consolidating-achievement-of-uhc,,2026-10-19
@@ -752,6 +761,7 @@ GAB,2024-08-01-gabon-decret-0292-pr-ms-dgpep-planification-evaluation-partenaria
 GAB,2024-12-06-gab-sante-lancement-de-la-plateforme-dhis2-pour-un-suivi-sanitaire-amelior,,2026-11-07
 GAB,2024-12-19-world-bank-digital-gabon-isr-seq7,,2026-10-19
 GAB,2025-02-01-gabon-custody-registers-judicial-safeguards,,2026-10-19
+GAB,2025-02-23-gab-gabon-digital-vers-une-acceleration-du-programme,,2026-12-27
 GAB,2025-03-11-gabon-school-data-collection-priority,,2026-10-19
 GAB,2025-05-21-gab-egabon-sis-quel-modele-economique-apres-la-phase-de-deploiement,,2026-10-19
 GAB,2025-05-21-gab-implementation-status-results-report-egabon-p132824-seq-no-16,,2026-10-19
@@ -927,6 +937,7 @@ GMB,2026-06-17-gra-itas-tax-administration,,2026-10-19
 GMB,2026-07-01-mobse-health-ministry-data-systems,,2026-10-19
 GMB,2026-07-20-thepoint-gra-senegal-customs-ict-transit,,2026-11-08
 GMB,2026-07-23-ictworks-african-national-digital-health-strategies-2026,,2026-10-19
+GMB,2026-07-24-gmb-dundal-intelligent-systems-for-institutions-that-matter,,2026-12-27
 GMB,2026-07-31-sis-validates-bill-to-reposition-as-robust-futuristic-intelligence-service,,2026-10-19
 GMB,2026-09-02-gmb-the-gambia-launches-education-data-center-to-publicly-share-education-data,,2026-11-13
 GMB,2026-10-01-2026-iiag-scorecard-gambia,,2026-12-23
@@ -1141,6 +1152,7 @@ LBR,2026-12-08-lbr-automatic-exchange-financial-account-information,,2026-12-16
 LBR,2026-12-10-lbr-unfpa-emr-equipment-careysburg,,2026-12-11
 LBR,2026-12-15-iati-de-1-202649218-118275-ethekwini-hamburg-ai-sdg-tool,,2026-12-19
 LBR,2026-12-21-lbr-liberia-never-built-its-promised-sex-offender-registry-few-rapists-hav,,2026-12-21
+LBR,2026-12-23-lbr-moj-gbarpolu-gender-data,,2026-12-27
 LBY,2017-01-01 AU - Report on the Status of Civil Registration and Vital Statistics in Africa,,2026-10-19
 LBY,2022-01-01-lby-moh-annual-statistical-report-2021,,2026-10-19
 LBY,2022-01-01-moh-libya-markaz-almalumat-waltawthiq-alsihi,,2026-10-19
@@ -1272,6 +1284,8 @@ MAR,2026-12-07-mar-lematin-proximity-digital-service-points,,2026-12-09
 MAR,2026-12-08-mar-add-sensitive-systems-homologation-tender,,2026-12-09
 MAR,2026-12-08-mar-le360-five-measures-digital-administration,,2026-12-09
 MAR,2026-12-18-laayoune-apebi-ai-public-procurement,,2026-12-19
+MAR,2026-12-23-mar-tax-data-matching-car-dealers,,2026-12-27
+MAR,2026-12-24-mar-dgsn-plateforme-api-pnr-royal-air-maroc,,2026-12-27
 MDG,1998-02-02-loi-97-044-personnes-handicapees,,2026-10-19
 MDG,2017-01-01 AU - Report on the Status of Civil Registration and Vital Statistics in Africa,,2026-10-19
 MDG,2019-01-01-mdg-madagascar-nos-realisations,,2026-10-19
@@ -1314,6 +1328,7 @@ MDG,2026-10-01-mdg-hisp-centre-completes-dhis2-system-strengthening-support-in-m
 MDG,2026-10-26-mdg-wearetech-mpianatra-school-management-platform,,2026-10-30
 MDG,2026-11-19-mdg-madagascar-secteur-eah-les-donnees-pour-mieux-piloter-les-investissements,,2026-12-02
 MDG,2026-12-15-mdg-tax-deadlines-platforms-unavailable,,2026-12-16
+MDG,2026-12-24-mdg-e-hetra-retablie-echeances-reportees,,2026-12-27
 MLI,2008-06-27-mali-jo-2008-26-decret-08-276-guichet-unique,,2026-10-19
 MLI,2015-09-21-wapis-west-african-police-information-system-launched,,2026-10-19
 MLI,2017-01-01 AU - Report on the Status of Civil Registration and Vital Statistics in Africa,,2026-10-19
@@ -1348,6 +1363,7 @@ MLI,2026-09-03-mali-snisi-a-propos-de-ce-systeme,,2026-10-19
 MLI,2026-09-17-mli-malijet-digitalisation-mobilite-enseignants,,2026-10-19
 MLI,2026-10-01-2026-iiag-scorecard-mali,,2026-12-23
 MLI,2026-11-19-mli-interoperabilite-dhis2ospsante-la-dpm-a-reuni-les-administrateurs-des-deux-plate,,2026-11-21
+MLI,2026-12-23-mli-canam-biometrie-couverture-maladie-universelle,,2026-12-27
 MOZ,2016-01-01-usaid-reg-digital-health-digit-2016-the-digital-health-initiative-digital-square,,2026-10-19
 MOZ,2017-01-01 AU - Report on the Status of Civil Registration and Vital Statistics in Africa,,2026-10-19
 MOZ,2021-01-01-moz-reflections-learnings-and-proposed-interventions-on-data-validation-an,,2026-10-19
@@ -1365,6 +1381,7 @@ MOZ,2024-12-09-moz-mozambique-launches-the-first-digital-hospital-in-the-nationa
 MOZ,2025-01-01-building-responsive-emis-policies-robust-education-data,,2026-10-19
 MOZ,2025-01-01-jembi-mozambique-case-study,,2026-10-19
 MOZ,2025-01-01-misau-plano-melhoria-qualidade-dados-2025-2029,,2026-10-19
+MOZ,2025-01-01-moz-fortalecimento-do-registo-civil-em-mocambique-rumo-a-concretizacao-dos,,2026-12-27
 MOZ,2025-01-01-moz-integration-of-sis-cove-and-crvs-in-mozambique,,2026-11-21
 MOZ,2025-01-01-moz-transforming-child-health-with-dhis2-in-mozambique,,2026-11-21
 MOZ,2025-01-01-strengthening-civil-registration-mozambique-crvs,,2026-10-19
@@ -1429,6 +1446,7 @@ MRT,2026-10-27-mrt-how-many-systems-is-your-national-health-program-really-conne
 MRT,2026-11-10-mrt-luniversite-de-nouakchott-lance-une-plateforme-numerique-de,,2026-12-19
 MRT,2026-12-12-mrt-systeme-information-rh-sante-11000-agents,,2026-12-19
 MRT,2026-12-14-mrt-sigar-platform-tablets-inland-fisheries-undp,,2026-12-19
+MRT,2026-12-18-mrt-sonader-mou-digital-ministry,,2026-12-27
 MUS,2012-01-20-national-broadband-policy-2012-2020,,2026-10-19
 MUS,2017-01-01 AU - Report on the Status of Civil Registration and Vital Statistics in Africa,,2026-10-19
 MUS,2020-01-01-mus-health-sector-strategic-plan-2020-2024-caring-for-people-s-health-and,,2026-10-19
@@ -1968,6 +1986,7 @@ STP,2026-07-23-ictworks-african-national-digital-health-strategies-2026,,2026-10
 STP,2026-07-29-sao-tome-telanon-dhis2-dcnt-analise-distrital,,2026-10-19
 STP,2026-08-17-springer-cplp-rare-disease-digital-health-interoperability,,2026-10-19
 STP,2026-09-02-stp-pagamento-electronico-obrigatorio-nos-servicos-aduaneiros,,2026-11-21
+STP,2026-09-16-stp-16-09-dia-da-identidade-assinatura-de-protocolo-entre-inic-dgrn-smf-an,,2026-12-27
 STP,2026-12-15-stp-contract-award-technical-assistance-for-implementation-of-di,,2026-12-18
 SWZ,2019-08-01-swz-eswatini-his-indicators,,2026-10-19
 SWZ,2020-01-01-world-bank-swz-2020-eswatini-cbhis-health-mis-bw01,,2026-10-19
@@ -2047,6 +2066,7 @@ SYC,2025-10-21-asp-connect-digital-system-launch,,2026-10-19
 SYC,2025-11-26-syc-judiciary-e-service-platform-launch,,2026-10-19
 SYC,2025-12-17-govtech-maturity-index-2025-tracking-public-sector-digital-transformation,,2026-10-19
 SYC,2026-02-06-statehouse-sims-hospital-chennai,,2026-10-19
+SYC,2026-03-18-openemis-seychelles-golive,,2026-12-27
 SYC,2026-03-31 Africa we have a data problem,,2026-10-19
 SYC,2026-06-23-statehouse-ecms-launch,,2026-10-19
 SYC,2026-07-21-nation-sc-new-era-of-care,,2026-10-19
@@ -2138,6 +2158,7 @@ TGO,2026-02-09-togo-agriculture-bases-donnees-familles-professionnelles-filieres
 TGO,2026-03-08-tgo-waho-initie-la-mise-en-uvre-du-partage-automatise-des-donnees-de-sante,,2026-11-07
 TGO,2026-03-20-inseed-lancement-edst-iv,,2026-10-19
 TGO,2026-03-31 Africa we have a data problem,,2026-10-19
+TGO,2026-04-22-togo-lancement-carte-a-puce-amu-systeme-information-inam,,2026-12-27
 TGO,2026-05-04-gpe-kix-study-tour-education-data-system,,2026-10-19
 TGO,2026-05-11-anid-plateaux-ouest-enregistrement,,2026-10-19
 TGO,2026-07-01-tgo-synthese-du-compte-general-de-l-administration-des-finances-exercice-2,,2026-12-05
@@ -2246,6 +2267,7 @@ TZA,2026-10-30-xss-path-digital-records-intelligent-primary-health-care,,2026-11
 TZA,2026-11-25-tza-five-year-deal-to-bring-digital-technology-closer-to-farmers,,2026-12-13
 TZA,2026-11-26-tza-tanzania-leads-africa-in-health-systems-but-gaps-remain,,2026-11-29
 TZA,2026-12-04-ssd-unhcr-statement-irhis-cybersecurity-incident-data-breach,,2026-12-05
+TZA,2026-12-26-ttcl-extends-fibre-backbone-to-ukerewe,,2026-12-27
 UGA,2016-01-01-usaid-reg-digital-health-digit-2016-the-digital-health-initiative-digital-square,,2026-10-19
 UGA,2017-01-01 AU - Report on the Status of Civil Registration and Vital Statistics in Africa,,2026-10-19
 UGA,2017-03-01-mapping-social-protection-mis-uganda,,2026-10-19
@@ -2329,7 +2351,9 @@ UGA,2026-11-10-uga-nin-is-tin,,2026-11-21
 UGA,2026-11-11-iati-gb-gov-1-400199-413-ai-institute-and-hubs-support-south-africa,,2026-11-30
 UGA,2026-12-01-iati-xm-dac-7-ppr-260001709-ken-business-climate-digital-regulatory-services,,2026-12-11
 UGA,2026-12-15-iati-de-1-202649218-118275-ethekwini-hamburg-ai-sdg-tool,,2026-12-19
+UGA,2026-12-17-iati-xm-dac-7-ppr-250002225-adpme-benin-epme-online-platform,,2026-12-27
 UGA,2026-12-18-uga-igg-participates-in-justice-sector-leadership-meeting-on-digital-trans,,2026-12-19
+UGA,2026-12-21-xgl-world-bank-spark-phc-africa-launch,,2026-12-27
 UGA,2026-12-22-uga-judiciary-performance-2026-eccmis,,2026-12-23
 ZAF,2017-01-01 AU - Report on the Status of Civil Registration and Vital Statistics in Africa,,2026-10-19
 ZAF,2019-01-01-south-africa-national-digital-health-strategy-2019-2024,,2026-10-19
@@ -2419,6 +2443,8 @@ ZMB,2026-10-20-zmb-zambia-advances-customs-system-upgrade-to-improve-trade-proce
 ZMB,2026-10-30-xss-path-digital-records-intelligent-primary-health-care,,2026-11-01
 ZMB,2026-12-11-zmb-nhima-openimis-integrated-health-insurance-mis,,2026-12-13
 ZMB,2026-12-20-zmb-home-grown-digital-solutions,,2026-12-23
+ZMB,2026-12-24-zmb-ministry-of-justice-paperless,,2026-12-27
+ZMB,2026-12-24-zmb-s4d-national-health-intelligence-center-interoperability,,2026-12-27
 ZWE,2012-01-01-zimbabwe-e-health-strategy-2012-2017,,2026-10-19
 ZWE,2017-01-01 AU - Report on the Status of Civil Registration and Vital Statistics in Africa,,2026-10-19
 ZWE,2019-01-01-smart-zimbabwe-2030-master-plan,,2026-10-19
@@ -2475,3 +2501,4 @@ ZWE,2026-12-01-zwe-ictworks-zwe-health-records,,2026-12-02
 ZWE,2026-12-03-zwe-digitises-health-data,,2026-12-05
 ZWE,2026-12-12-zwe-bulawayo-courts-electronic-case-system,,2026-12-13
 ZWE,2026-12-14-zwe-econet-800-schools-free-wifi,,2026-12-19
+ZWE,2026-12-24-zwe-thirteen-local-courts-iecms,,2026-12-27

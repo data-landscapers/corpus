@@ -22,10 +22,10 @@ The African Charter on Statistics (2009, Art. 3) and SHaSA 2 (strategic objectiv
 |---|---|
 | 5 Mature | 0 |
 | 4 Operating | 26 |
-| 3 Established | 12 |
+| 3 Established | 13 |
 | 2 Nascent | 10 |
 | 1 Absent | 0 |
-| Unplaced | 4 |
+| Unplaced | 3 |
 | No evidence | 2 |
 
 ## Countries
@@ -263,6 +263,15 @@ Statistics from civil registration records were published in 2024; no administra
 - The Bureau of Statistics published Statistical Report No. 04, the 2022 Vital Statistics Report (figures cover 2022), compiled from civil registration records collected by Ministry of Home Affairs staff; release date given only as 2024 (document published date used) ([source, 2024](https://apai-crvs.uneca.org/sites/default/files/resourceuploads/lesotho-2022-vital-statistics-report.pdf)).
 - The Lesotho Mounted Police Service has a Serious Crime Statistics report for January to May 2024 against the same months of 2023, shared by the Commissioner of Police with the Lesotho Times, giving 4,960 serious crimes reported and 880 detected ([source, 2024-07-20](https://lestimes.com/?p=84436)).
 
+### Libya: 3 Established
+
+Civil registration statistics for the first half of 2026 were published in December 2026; no second recent edition has been found.
+
+- Libya Herald reports that on 22 December 2026 the Ministry of Health's Information and Documentation Centre issued a vital statistics report, prepared with the Civil Status Authority, giving 93,411 registered live births and 13,023 recorded deaths for the first half of 2026 ([source, 2026-12-22](https://libyaherald.com/2026/12/libyas-latest-official-report-puts-its-population-at-93-million/)).
+- The vital statistics report of 22 December 2026 gives registered live births and recorded deaths for the first half of 2026, and says the health sectors document these events medically and the Civil Status Authority officially records them ([source, 2026-12-22](https://libyaherald.com/2026/12/libyas-latest-official-report-puts-its-population-at-93-million/)).
+- Alwasat reports that the Health Information and Documentation Centre of the Ministry of Health published a vital statistics report with the Civil Registry Authority, based on data extracted from the authority's electronic systems and giving a population of 9,328,631 ([source, 2026-12-22](https://alwasat.ly/news/489844)).
+- The Health Information and Documentation Centre says its vital statistics report rests on data recorded in and extracted from the Civil Registry Authority's electronic systems ([source, 2026-12-22](https://alwasat.ly/news/489844)).
+
 ### Malawi: 3 Established
 
 Statistics from civil registration records were published in 2025; no administrative source is known to have been published twice since 2023.
@@ -358,12 +367,6 @@ Work to draw statistics from administrative records was under way in 2026; nothi
 ### Djibouti: Unplaced
 
 Yearbooks carried figures from ministry records up to 2022; nothing published since 2023 is known, so no stage is set.
-
-Not established: No statistics from administrative records published, and no work towards them, is on record in the last three years.
-
-### Libya: Unplaced
-
-No statistics from administrative records published since 2023, or work towards them, are on record, so no stage is set.
 
 Not established: No statistics from administrative records published, and no work towards them, is on record in the last three years.
 

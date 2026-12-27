@@ -22,11 +22,11 @@ The African Union's interoperability framework and the African ministers respons
 |---|---|
 | 5 Mature | 2 |
 | 4 Operating | 2 |
-| 3 Established | 25 |
+| 3 Established | 26 |
 | 2 Nascent | 20 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
-| No evidence | 5 |
+| No evidence | 4 |
 
 ## Countries
 
@@ -148,6 +148,12 @@ The civil register and the ID system were linked one way or for one event in 202
 Births have generated the ID number since at least 2024; deaths retiring numbers is not shown.
 
 - The Pay Research Bureau report says the Civil Status Division keeps the civil status database that generates each citizen's unique identification number at birth registration ([source, 2024](https://prb.govmu.org/prb/wp-content/uploads/2024/03/csd.pdf)).
+
+### Morocco: 3 Established
+
+In 2024 the civil-status system could retrieve the digital civil and social identifier; two-way updating on births and deaths is not on record.
+
+- Aujourd'hui le Maroc reports that the Interior Ministry has exchange modules that let the civil-status management system retrieve the digital civil and social identifier (IDCS) from the generator shared by the National Population Register and the National Civil Status Register ([source, 2024-06-25](https://aujourdhui.ma/actualite/afin-den-simplifier-lacces-linterieur-renforce-sa-data-de-letat-civil)).
 
 ### Nigeria: 3 Established
 
@@ -330,9 +336,10 @@ A link between the civil register and the ID system was under way in 2026.
 
 ### Sao Tome and Principe: 2 Nascent
 
-A link between the civil register and the ID system was under way in 2025.
+A link between the civil register and the ID system was under way in 2026; no source found says records pass yet.
 
 - A Justice Ministry official says the MOSIP-based digital ID pilot is anchored on birth registration and that 'we started with civil registration' ([source, 2025-06-05](https://www.biometricupdate.com/202506/sao-tome-and-principe-pilots-mosip-based-national-digital-id-system)).
+- INIC reports that the civil registry directorate (DGRN), INIC, the migration service (SMF) and the data protection agency (ANPDP) signed a protocol under the National Digital Identity Programme setting the terms and architecture for making available, intermediating and sharing data ([source, 2026-09-16](https://inic.gov.st/pt/news/f0uw4671mw6rq5fir1mkkmvz)).
 
 ### Senegal: 2 Nascent
 
@@ -368,12 +375,6 @@ Nothing found names a link between the civil register and the ID system or says 
 Not established: Nothing found says whether the civil register and the ID system are linked.
 
 ### Eritrea: No evidence
-
-Nothing found names a link between the civil register and the ID system or says there is none, so no stage is set.
-
-Not established: Nothing found says whether the civil register and the ID system are linked.
-
-### Morocco: No evidence
 
 Nothing found names a link between the civil register and the ID system or says there is none, so no stage is set.
 

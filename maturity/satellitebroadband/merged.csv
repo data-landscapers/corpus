@@ -46,6 +46,7 @@ BEN,2026-11-24-xwa-t-l-communications-dans-l-uemoa-les-acteurs-plaident-pour-une
 BEN,2026-12-02-xaf-starlink-s-expansion-across-30-african-countries-sparks-debate-over-digital-sove,,2026-12-02
 BEN,2026-12-04-ben-meteo-benin-image-satellitaire,,2026-12-13
 BEN,2026-12-17-ben-sbin-partial-outage,,2026-12-19
+BEN,2026-12-23-ben-ecofin-fusion-moov-africa-sbin,,2026-12-27
 BFA,2024-03-15 Undersea cables for Africa's internet retrace history and leave digital gaps as they connect continents,,2026-10-19
 BFA,2024-03-20-burkina-arcep-communique-commercialisation-irreguliere-starlink,,2026-10-19
 BFA,2024-07-18-starlink-battles-africa-regulators-semafor,,2026-10-19
@@ -97,11 +98,13 @@ BWA,2026-08-31-botswana-btc-5g-network-investment,,2026-11-26
 BWA,2026-09-23-botswana-bofinet-international-capacity-upgrade,,2026-11-26
 BWA,2026-10-06-itweb-bofinet-launches-digital-delta-ixp,,2026-11-26
 BWA,2026-10-12-itweb-africa-botswana-invests-in-highway-connectivity,,2026-11-26
+BWA,2026-11-01-bwa-botswana-pp-26-policy-statement,,2026-12-27
 BWA,2026-11-20-bwa-btc-starlink-direct-to-mobile-satellite-service,,2026-11-21
 BWA,2026-11-20-starlink-brings-satellite-to-mobile-to-botswana,,2026-11-22
 BWA,2026-12-03-bwa-digital-delta-data-centre-strengthens-digital-infrastructure,,2026-12-05
 BWA,2026-12-10-bwa-btc-peschel-mobile-number-portability,,2026-12-11
 BWA,2026-12-16-bwa-connecting-every-community-bridging-botswanas-digital-divide,,2026-12-18
+BWA,2026-12-23-bwa-ecofin-network-sharing-rules,,2026-12-27
 CAF,2024-11-11 Orange secures 4G license in Central African Republic,,2026-11-26
 CAF,2025-01-19-moov-africa-centrafrique-4g-licence-renewal-barlamane,,2026-11-26
 CAF,2025-01-22-aial-group-data-centre-mou-oubanguimedias,,2026-10-19
@@ -155,6 +158,7 @@ CIV,2026-01-21 Orange Côte d'Ivoire Launches Orange Sat Satellite Internet to B
 CIV,2026-01-22 Orange Côte d'Ivoire intros satellite broadband,,2026-10-19
 CIV,2026-01-22-orange-eutelsat-satellite-broadband-connectingafrica,,2026-10-19
 CIV,2026-02-03-alsat-3b-second-satellite-launch--connectingafrica,,2026-10-19
+CIV,2026-03-01-civ-les-grands-axes-de-priorites-budget-2026,,2026-12-27
 CIV,2026-03-17-us-digital-cooperation-starlink-tech-hub-techafricanews,,2026-10-19
 CIV,2026-04-01-watra-infrastructure-development-working-group-report-2023-2025,,2026-10-19
 CIV,2026-04-23-civ-eutelsat-and-mtn-cote-d-ivoire-sign-konnect-agreement,,2026-11-15
@@ -265,10 +269,14 @@ COD,2026-10-13-cod-congorassure-fizi-baraka-memorandum-reouverture-reseaux,,2026
 COD,2026-10-23-xss-africa-emerges-as-d2d-satellite-battleground,,2026-10-24
 COD,2026-11-04-cod-telecoms-kinshasa-concentre-plus-de-19-millions-dabonnements-mobiles-a,,2026-11-11
 COD,2026-11-09-cod-wacs-cable-repairs-enter-critical-phase,,2026-11-11
+COD,2026-12-04-cod-rsf-fizi-journalistes-prives-internet,,2026-12-27
+COD,2026-12-10-cod-comite-pilotage-reseau-diffusion-contenus-publics,,2026-12-27
 COD,2026-12-15-cod-fizi-dw-coupures,,2026-12-18
+COD,2026-12-15-cod-walikale-mubi-semaine-sans-reseau-vodacom,,2026-12-27
 COD,2026-12-16-cod-fizi-kivumedia-coupures,,2026-12-18
 COD,2026-12-20-les-perturbations-des-reseaux-de-telephonie-mobile-comp,,2026-12-23
 COD,2026-12-22-cod-enabel-vsat-leo-tender-sud-ubangi-tshopo,,2026-12-23
+COD,2026-12-25-rtr-beni-boji-retablir-reseaux-baraka-fizi,,2026-12-27
 COG,2024-06-25-cog-congo-l-arpce-demantele-une-installation-starlink-non-autorisee-dans-u,,2026-11-15
 COG,2025-10-03-arpce-satellite-leo-regulatory-mission-techafricanews,,2026-10-19
 COG,2025-10-04-arpce-expertise-satellites-leo-eutelsat-oneweb-ldb,,2026-10-19
@@ -313,6 +321,7 @@ DJI,2026-05-19-le360-starlink-operationnel-dans-un-pays-africain-sur-deux,,2026-
 DJI,2026-06-29-starlink-africa-availability-costs-performance,,2026-10-19
 DJI,2026-07-17-starlink-launches-27th-african-country-ivory-coast,,2026-10-19
 DJI,2026-07-28-starlink-adds-cote-divoire-and-seychelles-reaching-28-african-countries,,2026-10-19
+DZA,2026-01-01-dza-l-arpce-par-les-chiffres-2025,,2026-12-27
 DZA,2026-01-07-arpce-algeria-annual-report-2024,,2026-10-19
 DZA,2026-02-03-alsat-3b-second-satellite-launch--connectingafrica,,2026-10-19
 DZA,2026-04-09-algeria-arpce-ngso-satellite-licence-tender,,2026-10-19
@@ -460,9 +469,11 @@ GNQ,2026-09-15-gnq-equatorial-guinea-starlink-sales-to-run-via-ortel,,2026-10-19
 GNQ,2026-09-23-gnq-what-happens-when-ai-doesnt-know-your-community,,2026-12-11
 GNQ,2026-10-20-xgl-access-now-deliberately-forgotten-internet-shutdowns-with-no-end,,2026-10-30
 GNQ,2026-10-27-gnq-annobon-without-internet-access-now-gathers-testimonies-and-demands-an,,2026-11-01
+GNQ,2026-11-05-gnq-annobon-838-days-blackout,,2026-12-27
 GNQ,2026-11-23-gnq-el-vicepresidente-exige-resultados-inmediatos-para-mejorar-la-red-de-t,,2026-11-26
 GNQ,2026-12-02-xaf-starlink-s-expansion-across-30-african-countries-sparks-debate-over-digital-sove,,2026-12-02
 GNQ,2026-12-21-gnq-tdt-fiscalia-acuerdo-wayang,,2026-12-23
+GNQ,2026-12-22-gnq-caso-tdt-liberacion-pendiente-pago,,2026-12-27
 KEN,2024-07-18-starlink-battles-africa-regulators-semafor,,2026-10-19
 KEN,2024-08-23-kenya-safaricom-satellite-isp-block,,2026-10-19
 KEN,2024-10-14-ken-starlink-becomes-kenya-s-tenth-largest-isp-one-year-after-launch,,2026-11-15
@@ -596,6 +607,7 @@ LSO,2025-06-30-starlink-launch-tconnect-lestimes,,2026-10-19
 LSO,2025-07-01-starlink-launch-publiceye,,2026-10-19
 LSO,2025-09-12-tconnect-community-hotspots-publiceye,,2026-10-19
 LSO,2026-01-01 Starlink Partners with Airtel & Vodacom From Rival to Ally,,2026-10-19
+LSO,2026-01-01-lso-satelite-images,,2026-12-27
 LSO,2026-01-17-tconnect-impact-soofia-school-publiceye,,2026-10-19
 LSO,2026-05-19-le360-starlink-operationnel-dans-un-pays-africain-sur-deux,,2026-10-19
 LSO,2026-06-15 Starlink drives African broadband speeds higher,,2026-10-19
@@ -644,6 +656,8 @@ MDG,2026-09-30-mdg-assemblee-equipements-numeriques,,2026-10-19
 MDG,2026-10-27-mdg-doj-scam-center-strike-force-charges-africa-based-scammers,,2026-12-16
 MDG,2026-12-16-mdg-ecofin-manampy-digital-skills-centres,,2026-12-18
 MDG,2026-12-17-mdg-lexpress-projet-manampy-centres-numeriques,,2026-12-18
+MDG,2026-12-23-mdg-starlink-universites,,2026-12-27
+MDG,2026-12-24-mdg-kit-starlink-120-distrika,,2026-12-27
 MLI,2024-01-01-mli-afribone-a-propos-solar-data-center,,2026-10-19
 MLI,2024-04-02-mli-commercialisation-incontrolee-et-illicite-de-kit-starlink-le-gouvernem,,2026-11-15
 MLI,2024-07-03-gin-guinea-and-mali-agree-to-interconnect-fibre-networks,,2026-11-11
@@ -808,6 +822,8 @@ NER,2026-11-06-mli-burkina-mali-niger-l-aes-adopte-sa-feuille-de-route-numerique
 NER,2026-11-24-xwa-t-l-communications-dans-l-uemoa-les-acteurs-plaident-pour-une-int-grat,,2026-11-26
 NER,2026-11-26-xwa-uemoa-telecommunications-operators-meet-in-burkina-faso-to-address-leo-satellite,,2026-11-26
 NER,2026-11-27-mli-aes-les-ministres-du-numerique-valident-une-convention-cadre-de-cooper,,2026-11-29
+NER,2026-12-03-ner-souverainete-numerique-et-modernisation-des-telecoms-le-ministre-hama,,2026-12-27
+NER,2026-12-07-ner-niger-telecoms-turnaround,,2026-12-27
 NER,2026-12-10-dza-radio-algerie-dorsale-transsaharienne-cldt,,2026-12-11
 NER,2026-12-14-tcd-afdb-rede-dorsal-transaariana-chade,,2026-12-18
 NGA,2018-11-01-nga-ncc-commercial-satellite-communications-guidelines-2018,,2026-11-11
@@ -873,6 +889,8 @@ NGA,2026-12-02-xaf-starlink-s-expansion-across-30-african-countries-sparks-debat
 NGA,2026-12-11-nga-telecoms-2026-gridlock-lawmakers-spectrum-incentive,,2026-12-13
 NGA,2026-12-16-regional-atu-secretary-general-handover,,2026-12-18
 NGA,2026-12-16-zambias-kezias-mwale-to-take-over-as-atu-secretary-general-in-january-2027,,2026-12-18
+NGA,2026-12-23-wacren-bonafid-shared-identity-service,,2026-12-27
+NGA,2026-12-24-nga-starlink-is-not-the-answer-to-inecs-credibility-problem,,2026-12-27
 RWA,2025-03-12-rwa-dpa-digital-digest-rwanda-2025-edition,,2026-10-22
 RWA,2025-10-03-rwa-rwandan-govt-agrees-to-integration-of-starlink-gateway-with-national-f,,2026-11-15
 RWA,2025-10-14-xaf-starlink-expanding-in-africa,,2026-11-15
@@ -933,6 +951,7 @@ SDN,2026-12-07-sdn-sudanechoes-nyala-communications-blackout,,2026-12-18
 SDN,2026-12-08-sdn-nyala-curfew-starlink-confiscation,,2026-12-19
 SDN,2026-12-08-sdn-sudanplatform-net-150731,,2026-12-11
 SDN,2026-12-18-sdn-sudan-starlink-share-darfur-cut,,2026-12-19
+SDN,2026-12-26-independentarabia-sudan-war-parallel-satellite-internet-market,,2026-12-27
 SEN,2022-05-26-dcd-avanti-free-senegal-diamniadio-hylas-4-gateway,,2026-10-19
 SEN,2024-01-11-sen-senegal-le-ministre-des-finances-proscrit-les-plateformes-de-credit-en,,2026-12-02
 SEN,2024-07-18-starlink-battles-africa-regulators-semafor,,2026-10-19
@@ -1057,6 +1076,7 @@ STP,2026-08-26-us-embassy-sao-tome-250-years-and-50-years-diplomatic-relations,,
 STP,2026-10-01-2026-iiag-scorecard-sao-tome-and-principe,,2026-12-23
 STP,2026-12-12-stp-cst-outage-geocables,,2026-12-23
 STP,2026-12-21-geocables-sao-tome-principe-connectivity-down-36-for-2-h,,2026-12-23
+STP,2026-12-26-stp-connectivity-drop-78-minutes,,2026-12-27
 SWZ,2023-12-20-swz-eighth-african-country-gets-starlink-before-south-africa-with-rand-pri,,2026-11-15
 SWZ,2024-03-11 Eswatini strives for digital sovereignty amid technological advancements,,2026-12-18
 SWZ,2024-04-19-crasa-13th-annual-general-meeting,,2026-10-19
@@ -1112,12 +1132,18 @@ TCD,2026-06-29-starlink-africa-availability-costs-performance,,2026-10-19
 TCD,2026-06-30-adetic-partenariats-strategiques-transformation-numerique,,2026-10-19
 TCD,2026-07-17-starlink-launches-27th-african-country-ivory-coast,,2026-10-19
 TCD,2026-10-01-2026-iiag-scorecard-chad,,2026-12-23
+TCD,2026-10-20-tcd-tchad-le-plan-de-connexion-au-rseau-internet-mondial-prsent-au-gaids-s,,2026-12-27
 TCD,2026-10-26-tcd-ndjamena-les-habitants-se-tournent-vers-le-wi-fi-prive-face-aux-defail,,2026-10-30
 TCD,2026-11-01-tcd-declaration-du-ministre-des-telecommunications-du-tchad-conference-de,,2026-11-29
+TCD,2026-11-01-tcd-ixp-tracker-tchad,,2026-12-27
 TCD,2026-11-11-southwood-chad-landlocked-one-international-fibre-exit,,2026-11-12
 TCD,2026-12-02-xaf-starlink-s-expansion-across-30-african-countries-sparks-debate-over-digital-sove,,2026-12-02
 TCD,2026-12-10-dza-transsaharan-backbone-ministerial-six-invited,,2026-12-11
+TCD,2026-12-14-sahel-new-internet-routes-to-the-sea,,2026-12-27
 TCD,2026-12-14-tcd-batha-fibre-ngoura-ati-oum-hadjer,,2026-12-16
+TCD,2026-12-22-geocables-chad-internet-down-45-min,,2026-12-27
+TCD,2026-12-24-geocables-chad-internet-down-70-min,,2026-12-27
+TCD,2026-12-26-geocables-chad-internet-down-for-48-min,,2026-12-27
 TGO,2023-04-05-togo-decret-2023-040-frais-redevances-communications-electroniques,,2026-10-19
 TGO,2025-01-14-togo-techs-tg-starlink-en-afrique-espoirs-et-regulation,,2026-10-19
 TGO,2025-05-07-togo-isoc-gouvernance-numerique-connecter-les-zones-oubliees,,2026-10-19
@@ -1131,6 +1157,7 @@ TGO,2026-08-31-starlink-16-nouveaux-marches-africains-agenceecofin,,2026-10-19
 TGO,2026-09-03-tgo-ancy-cybersecurity-talent-pool,,2026-10-19
 TGO,2026-10-05-nga-nigeria-moves-to-break-health-data-silos-joining-an-africa-wide-intero,,2026-11-21
 TGO,2026-11-24-xwa-t-l-communications-dans-l-uemoa-les-acteurs-plaident-pour-une-int-grat,,2026-11-26
+TGO,2026-12-23-wacren-bonafid-shared-identity-service,,2026-12-27
 TUN,2024-02-23-lby-regulatory-approvals-for-starlink-services-in-mena-countries,,2026-11-15
 TUN,2024-12-06-tunisian-payments-startup-konnect-secures-funding-from-renew-capital,,2026-10-19
 TUN,2025-04-30-tun-sofiane-hmissi-annonce-le-lancement-du-portail-unique-des-services-adm,,2026-10-22
@@ -1376,3 +1403,7 @@ ZWE,2026-12-14-government-bridges-digital-gap-in-remote-areas,,2026-12-18
 ZWE,2026-12-15-zwe-mavetera-cybersecurity-national-security,,2026-12-16
 ZWE,2026-12-17-zwe-telone-legacy-debt-warehousing,,2026-12-19
 ZWE,2026-12-20-zwe-village-elders-free-starlink,,2026-12-23
+ZWE,2026-12-22-zwe-newsday-econet-data-prices-tax-comparison,,2026-12-27
+ZWE,2026-12-24-zwe-government-takes-24-cents-per-dollar-on-data,,2026-12-27
+ZWE,2026-12-24-zwe-mat-south-21-starlink-units,,2026-12-27
+ZWE,2026-12-24-zwe-starlink-kits-10-chipinge-schools,,2026-12-27

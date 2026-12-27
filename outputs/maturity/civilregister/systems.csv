@@ -71,6 +71,7 @@ CIV,ONECI civil registry computerisation,Côte d'Ivoire,civil,,ONECI,,2026-12-10
 CIV,plateforme de demande et d'obtention des actes d'état civil,Côte d'Ivoire,other,,ONECI,,2026-12-10-civ-mode-emploi-plateforme-actes-etat-civil
 CIV,Commune de Bondoukou,Côte d'Ivoire,other,,Mairie de Bondoukou,,2026-12-12-civ-bondoukou-applicatif-communal
 CIV,CityWeb,"CityWeb, logiciel national de gestion des faits d'état civil",civil,,,,2026-12-14-civ-oneci-extrait-naissance-en-ligne
+CIV,système intégré de gestion des faits d'état-civil,Côte d'Ivoire,civil,,ONECI,,2024-06-28-civ-l-oneci-partage-le-mode-operatoire-du-processus-de-digitalisation-de-l
 CMR,BUNEC civil registry digitisation,Cameroon,civil,,BUNEC,,2026-09-16-cmr-ecomatin-bunec-52-milliards-numerisation-etat-civil
 CMR,SIGEC,Cameroon,civil,,BUNEC,commune,2026-08-25-undp-bertoua-sigec-digitalisation-etat-civil-est
 CMR,SANEC,Cameroon,civil,,BUNEC,commune,2026-08-25-undp-bertoua-sigec-digitalisation-etat-civil-est
@@ -121,6 +122,7 @@ DZA,Numero d'Identification National (NIN) system,DZA,other,,Ministry of Interio
 DZA,Registre National Automatise de l'Etat Civil (RNAEC),DZA,civil,,Ministry of Interior,,2025-12-08-dza-algerie360-nin-rnaec-administrations
 DZA,CERT-DC,Algeria,other,,Ministry of Health and Population,pilot in three hospitals in Oran,2025-11-26-dza-digitalisation-des-certificats-de-deces-90-medecins-en-formation
 DZA,registre national automatisé de l'état civil,Algeria,civil,,"Ministry of Interior, Local Authorities and Transport",national,2025-12-28-dza-algerie-quels-sont-les-grands-chantiers-du-ministere-de-linterieur-en
+DZA,national civil status register (السجل الوطني للحالة المدنية),Algeria,civil,,Ministry of Interior,national,2024-05-26-dza-digital-identity-for-every-algerian-by-end-2024
 EGY,central births and deaths database,Egypt,civil,,,"4,571 health offices, 27 governorates",2026-07-17-egypt-crvs-journey-2017-2026
 EGY,automated civil-registry machines,Egypt,other,kiosk,Ministry of Interior,16 locations,2024-09-24 Egypt deploys automated civil-registry kiosks (birth certificates and national ID)
 EGY,electronic birth and death registration system,Egypt,civil,,Ministry of Health and Population,national,2026-08-02-egypt-development-plan-digital-transformation-population-file
@@ -138,6 +140,7 @@ ETH,AI-enriched integrated digital civil registration and resident services syst
 ETH,City Net,Ethiopia (Addis Ababa),civil,Ethio Telecom network,Addis Ababa city administration,city,2024-12-11-eth-addis-ababa-embarking-on-smart-city-transformation
 ETH,Addis Ababa digital civil registration service,ETH,civil,,Addis Ababa Civil Registration and Residency Service Agency,"132 service centres, centre to woreda",2024-12-03-eth-we-are-working-on-a-model-for-our-country-with-a-modern-and-complete-d
 ETH,Digital civil and family registration software,Ethiopia civil and family registration software,civil,,Immigration and Citizenship Service with the Artificial Intelligence Institute,federal to kebele,2025-10-12-eth-ethiopia-moves-toward-full-digitalization-of-civil-and-family-registra
+ETH,Civil and family registration,Ethiopia,civil,,Immigration and Citizenship Service,,2025-11-21-eth-world-bank-to-keep-supporting-ics-civil-and-family-registration
 GAB,Centre national d'état civil (CNEC),GAB,civil,,"Gabon Digital programme, component 2",,2026-10-09-gab-gabonreview-etat-civil-atelier-cloture-diagnostic
 GAB,Centre national d'état civil (CNEC),GAB,civil,,"Gabon Digital programme, component 2",,2026-09-29-gab-gabonreview-etat-civil-digital-reform-workshop
 GAB,Centre national d'état civil (CNEC),GAB,civil,,"Gabon Digital programme, component 2",,2025-06-23-gabon-legal-digital-id-three-projects
@@ -169,6 +172,7 @@ GMB,eID system,The Gambia,other,,,,2026-07-18-uneca-fatty-overview-of-crvs-in-th
 GMB,eCRVS,Gambia,civil,,"Ministry of Health, Registry of Births and Deaths",,2025-04-10-gmb-mohrbd-id4africa-crvs-overview
 GMB,eCRVS,Electronic Civil Registration and Vital Statistics System,civil,,Registry of Births and Deaths,,2024-03-26-gmb-thepoint-moh-moi-mou-nin-harmonisation
 GMB,Civil Registration and Vital Statistics,Civil Registration and Vital Statistics system,civil,,Ministry of Health,public health facilities,2024-06-25-gmb-over-one-million-gambians-registered-with-digital-birth-certificates-n
+GMB,eCRVS Integrated Software (eID),The Gambia,civil,HSB Identification BV,,,2025-04-23-gmb-ministry-of-health-the-gambia-s-post-on-user-acceptance-testing-of-the
 GNB,SIREC (Integrated System of Citizen Registers and Statistics),Guinea-Bissau,civil,,Ministry of Justice,,"2025-06-10 Guinea-Bissau deploys efforts to digitize birth registration, national ID systems"
 GNB,civil registry digitization software (UNDP Building National ID project),Guinea-Bissau,civil,,Ministry of Justice and Human Rights,,2024-01-01 Building a National Identification System - Scanning and Digitizing the Civil Registry Books in Guinea-Bissau
 GNB,SIREC,Guinea-Bissau,civil,,"Direcao-Geral de Identificacao Civil, Registos e Notariado",,2025-01-28-camoes-gestdoc-encerramento-lancamento-passe-sirec
@@ -206,6 +210,7 @@ LBY,Civil Registry (national number system),Libya,other,,Civil Registry Authorit
 LBY,Civil Registry (national number system),Libya,other,,Civil Registry Authority,,2026-04-19-fake-national-numbers-for-sale-alwasat
 LBY,Intilaqa project (مشروع الانطلاقة),Libya,civil,,Civil Registry Authority (مصلحة الأحوال المدنية),257 civil registry offices,2024-09-03-intilaqa-mutabaqat-bayanat-257-maktab-ahwal-madaniyya
 LBY,Dawlati,Libya,other,government services platform,Government of National Unity,,2026-12-17-lby-dawlati-civil-documents-final-form
+LBY,Civil Registry Authority electronic systems,Civil Registry Authority electronic systems,civil,,Civil Registry Authority,"branch, main office, service office",2026-12-27-lby-population-figure-controversy
 LSO,Digital Birth Registration,Lesotho,civil,,Government of Lesotho with UNICEF and EU,,2025-04-02 Lesotho launches Digital Birth Registration under Ntlafatsa Bana programme
 LSO,Digital birth registration,Lesotho,civil,,"NICR, Ministry of Home Affairs",,2026-07-18-lesotho-egmrg-crvs-social-protection-interoperability
 LSO,NISSA,Lesotho,other,,,,2026-07-18-lesotho-egmrg-crvs-social-protection-interoperability
@@ -227,6 +232,10 @@ MAR,Portail électronique de l'état civil,Maroc,other,citizen portal,Ministry o
 MAR,Système numérique central de l'état civil,Maroc,civil,,civil status,,2025-01-10-mar-bientot-une-solution-numerique-pour-les-avis-de-naissance
 MAR,Watiqa,Watiqa,other,web portal,Ministry of Interior,,2026-11-18-mar-watiqa-civil-status-portal-outage
 MAR,Civil-status registry digitisation tender,civil-status records digitisation,other,,Ministry of Interior (DGCT),,2026-11-18-mar-watiqa-civil-status-portal-outage
+MAR,national population register,National population register,other,MOSIP,,,2026-06-17 They're taking DPI to the world - The Times of India
+MAR,National Population Registry (RNP),National Population Registry (RNP),other,,National Register Agency,,2024-12-04 World Bank approves $70M for Morocco's social protection delivery (RNP and Unified Social Registry)
+MAR,Unified Social Registry (RSU),Unified Social Registry (RSU),other,,National Register Agency,,2024-12-04 World Bank approves $70M for Morocco's social protection delivery (RNP and Unified Social Registry)
+MAR,Système de gestion de l'état civil (SGEC),Morocco,civil,SGEC,Ministry of Interior,all civil-status offices,2024-06-25-mar-afin-den-simplifier-lacces-linterieur-renforce-sa-data-de-letat-civil
 MDG,Izaho Tokana 2.0,Madagascar,civil,biometric registration,Government of Madagascar with OIF,national,2026-09-16-mdg-midimadagasikara-etat-civil-oif-izaho-tokana
 MDG,EC-MADA,Madagascar,civil,OCR/AI digitisation of paper registers,"national programme, delivered by Studia Inc","1,695 communes in 11 regions",2026-05-08-studia-ai-digitisation-civil-records-intelligentcio
 MDG,EC-MADA,Madagascar,civil,OCR/AI digitisation of paper registers,"national programme, delivered by Studia Inc","1,695 communes in 11 regions",2026-04-27-studia-inc-civil-registration-digitisation-madagascar
@@ -255,6 +264,7 @@ MOZ,e-SIRCEV,E-SIRCEV,civil,,"Ministry of Justice, Constitutional and Religious 
 MOZ,e-SIRCEV,Mozambique,other,,Ministry of Justice,,2025-01-01-moz-integration-of-sis-cove-and-crvs-in-mozambique
 MOZ,SIS-COVE,Mozambique,other,DHIS2/OpenHIE,National Institute of Health,,2025-01-01-moz-integration-of-sis-cove-and-crvs-in-mozambique
 MOZ,registo civil,Moçambique,civil,,,,2024-06-11-moz-apenas-34-por-cento-dos-mocambicanos-tem-acesso-a-bi
+MOZ,CRVS,CRVS (registo civil electrónico),civil,"web, with some USSD functions",Direcção Nacional dos Registos e Notariado,,2025-01-01-moz-fortalecimento-do-registo-civil-em-mocambique-rumo-a-concretizacao-dos
 MRT,Registre national de la population,Mauritania,other,,Ministry of Interior,,2026-06-18-ami-kassataya-enrolement-registre-national-population-service-public-permanent
 MRT,Registre National des Documents Sécurisés,Mauritania,other,,Ministry of Interior,,2026-06-18-ami-kassataya-enrolement-registre-national-population-service-public-permanent
 MRT,système d'état civil,MRT,civil,,Ministère de l'Intérieur,,2026-06-01-dgat-interieur-bilan-premier-semestre-2026-interconnexion-biometrique-etat-civil
@@ -318,6 +328,9 @@ NGA,electronic birth registration,Electronic birth registration,civil,,National 
 NGA,"One Motor, Plenty Services mobile units","One Motor, Plenty Services",other,solar-powered vehicles with laptops and printers,Federal Ministry of Humanitarian Affairs with UNHCR,,2026-11-11-nga-10-states-get-mobile-centres-documentation-crisis-displaced
 NGA,VitalReg,VitalReg (selfservice.nationalpopulation.gov.ng),civil,,National Population Commission,,2026-08-04-nga-npc-launches-vitalreg-digital-birth-and-death-registration-platform-ac
 NGA,e-CRVS / e-Birth Registration platform,Nigeria,civil,digital tools and mobile applications,National Population Commission,"federal, state",2026-01-01-nga-from-birth-to-nin-how-lagos-is-building-legal-identity-for-every-child
+NGA,electronic Civil Registration and Vital Statistics system,Nigeria,civil,,National Population Commission,,2026-07-30-nga-nimc-npc-partner-to-accelerate-nin-enrolment-for-newborns
+NGA,VitalReg (e-CRVS),VitalReg,civil,,National Population Commission,,2026-07-15-nga-nigerians-can-now-register-births-obtain-certificates-from-home-npc
+NGA,electronic Civil Registration and Vital Statistics (e-CRVS),Nigeria,civil,,National Population Commission,,2026-07-11-nga-the-hidden-cost-of-poor-death-record-interoperability
 RWA,phone-based community death notification,Rwanda,other,basic phone linked to the national ID database,government of Rwanda,village leader to national outbreak command center and civil registrar,2026-09-28-linkedin-frieden-rwanda-death-notification-crvs
 RWA,fully digital civil registration system,Rwanda,civil,,,hospitals to village-level administration,2026-04-21-rwanda-counting-everything-nisr-ktpress
 RWA,National Centralized and Integrated CRVS,Rwanda,civil,,MINALOC / National Identification Agency,"health facility, cell",2026-06-03-rwanda-integrated-civil-registration-system-launch
@@ -347,6 +360,8 @@ SDN,Sudan civil registry database,Sudan,civil,,General Administration of Civil R
 SDN,Civil Registry,Sudan,civil,,General Administration of the Civil Registry,,2026-11-16-sdn-tales-of-return-civil-registry-recovers-its-entire-database-despite-wa
 SDN,السجل المدني (Civil Registry),Sudan,civil,,Ministry of Interior,,2024-11-07-sdn-alhilb-civil-registry-120-million-records-recovered
 SDN,Passports and Civil Registry Authority systems and databases,SDN,other,,Passports and Civil Registry Authority,,2026-12-21-sdn-identity-card-foreign-nationals-of-sudanese-origin
+SDN,Civil Registry (السجل المدني),Sudan,civil,,Police civil registry department,"state, locality",2026-04-21-sdn-1200
+SDN,Sudan Civil Registry,السجل المدني,civil,,General Administration of Civil Registry,,2026-11-26-sdn-civil-registry-birth-registration-campaign-omdurman
 SEN,Sama Etat civil,Senegal,civil,,ANEC,,2026-09-17-etat-civil-77-des-centres-couverts-par-le-processus-de-modernisation-dg-anec-a
 SEN,LGEC,Senegal,civil,,ANEC,,2026-08-16-senegal-anec-civil-registry-digitisation-remediation-progress
 SEN,Sama Etat civil,Senegal,civil,,ANEC,,2026-08-16-senegal-anec-civil-registry-digitisation-remediation-progress

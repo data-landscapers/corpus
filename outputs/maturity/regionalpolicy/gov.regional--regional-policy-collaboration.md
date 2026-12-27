@@ -365,10 +365,11 @@ Seychelles signed a digital trade memorandum with the African free trade area's 
 
 ### Somalia: 3 Established
 
-A regional digital market committee met in Mogadishu in December 2026; Somalia had not put East Africa's shared roaming area into effect.
+Somalia endorsed regional digital instruments with other IGAD states in December 2026; it had not put East Africa's shared roaming area into effect.
 
+- Tech Review Africa reports that Somalia, represented by its State Minister of Communications and Technology, joined other IGAD member states at a ministerial meeting in Djibouti in endorsing four regional digital integration instruments, covering spectrum, public-private partnership policy, an information sharing and analysis centre and cybersecurity law harmonisation ([source, 2026-12-08](https://techreviewafrica.com/news/9044/somalia-joins-igad-member-states-in-endorsing-four-regional-digital-integration-frameworks)).
+- The Governor of the Central Bank of Somalia states that in March 2026 Somalia joined the Pan-African Payment and Settlement System (PAPSS) and signed a participation agreement under the commercial bank model ([source, 2026-03](https://cbpn.currencyresearch.com/blog/2026/12/16/building-somalias-interconnected-payment-future)).
 - IGAD states that it convened the 4th Steering Committee meeting of the Horn of Africa Digital Market Integration Project in Mogadishu, Somalia, on 3-4 December 2026 ([source, 2026-12-03](https://igad.int/igad-strengthens-regional-digital-integration-through-the-horn-of-africa-digital-market-integration-project/)).
-- The National Communications Authority held a national consultation with licensed operators on Somalia's roadmap for joining the East African Community's One Network Area, a phased alignment of national laws and tariffs with regional standards; adoption is described as still to be completed ([source, 2025-09-18](https://nca.gov.so/national-communications-authority-conducts-consultation-on-somalias-adoption-of-the-one-network-area-ona/)).
 
 ### South Africa: 3 Established
 

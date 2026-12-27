@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "use",
-      "stage": "3",
+      "stage": "4",
       "use": "inservice",
-      "sectors": "",
-      "usage": "reported",
+      "sectors": "several",
+      "usage": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "DZA-005;DZA-007",
-      "gaps": "No source found since October 2023 shows services in two or more sectors checking against the ID: the banks' KYC rows do not name the national ID register, and the 56 interconnected sectors and bodies (DZA-009) are not named or described as checking people.",
-      "note": "Stage 4c: public bodies connected to the NIN system obtain identity data electronically (2025) and the WADHIFATI platform identifies users through the national digital identity (2026). The count of 56 interconnected bodies does not show two sectors checking people, so not 4.",
-      "as_at": "2026-12-11"
+      "stage_sources": "DZA-007;DZA-010;DZA-011",
+      "gaps": "No figure for verifications and no count of bodies checking people against the ID is held: the 56 sectors and bodies are described as interconnected, not as checking people.",
+      "note": "Unemployment benefit registration and criminal record requests draw civil status by the national ID number (DZA-010, DZA-011), two sectors. A count of interconnected bodies is not evidence of the volume of use, so not 5.",
+      "as_at": "2026-12-27"
     }
   ]
 }

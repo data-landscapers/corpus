@@ -31,3 +31,5 @@
 {"n": 61, "slug": "2026-12-03-bwa-digital-delta-data-centre-strengthens-digital-infrastructure", "facts": [], "systems": [], "note": "The document states nothing on satellite broadband."}
 {"n": 63, "slug": "2026-12-10-bwa-btc-peschel-mobile-number-portability", "facts": [], "systems": [{"system": "Starlink", "country_label": "BWA", "class": "satellite", "platform": "satellite", "owner": "Starlink", "tiers": ""}], "note": "Mentions only a recently announced BTC partnership with Starlink for countrywide coverage; no licence or satellite broadband sale is stated."}
 {"n": 65, "slug": "2026-12-16-bwa-connecting-every-community-bridging-botswanas-digital-divide", "facts": [], "systems": [], "note": "No satellite service stated."}
+{"n": 66, "slug": "2026-11-01-bwa-botswana-pp-26-policy-statement", "facts": [], "systems": [], "note": "Says regulatory instruments on space-based connectivity are under review; states no licence or sale."}
+{"n": 67, "slug": "2026-12-23-bwa-ecofin-network-sharing-rules", "facts": [], "systems": [], "note": "No satellite broadband mentioned."}

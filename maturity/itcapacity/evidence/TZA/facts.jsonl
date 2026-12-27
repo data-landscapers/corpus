@@ -61,3 +61,4 @@
 {"n": 236, "slug": "2026-10-01-2026-iiag-scorecard-tanzania", "facts": [], "systems": [], "note": "IIAG index scores only; no government technical staff or system stated"}
 {"n": 237, "slug": "2026-12-23-odi-are-chang-and-hauge-selling-services-short", "facts": [], "systems": [], "note": "Nothing on government staff running or building systems."}
 {"n": 239, "slug": "2026-12-14-tza-jamii-llm-breaking-language-barriers-unlocking-opportunities", "facts": [], "systems": [], "note": "Nothing on government technical staff."}
+{"n": 241, "slug": "2026-12-26-tza-latra-vtms-video-telematics", "facts": [], "systems": [{"system": "Vehicle Tracking and Monitoring System (VTMS)", "country_label": "Vehicle Tracking and Monitoring System (VTMS)", "class": "other", "platform": "", "owner": "LATRA", "tiers": ""}], "note": "LATRA introduced VTMS and its head of ICT describes it, but the article does not say government staff built, run or maintain it, or that a supplier does."}

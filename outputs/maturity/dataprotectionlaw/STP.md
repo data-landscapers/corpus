@@ -10,7 +10,7 @@
 
 **Application.** The IBA chapter says the ANPDP [imposes fines and ancillary measures](<https://www.ibanet.org/document?id=Digital-Regulations-in-the-Metaverse-Era-Sao-Tome-Principe>). In January 2026 its director [said it would publish a list of non-compliant bodies and apply fines](<https://glebatv.st/todas-noticias/28-de-janeiro-sao-tome-e-principe-assinala-o-dia-internacional-da-privacidade-e-protecao-de-dados-pessoais>). In April [he reported more complaints about personal data on social networks](<https://rstp.st/2026/04/24/agencia-nacional-de-protecao-de-dados-pessoais-celebra-8o-aniversario/>). That month he met the speaker [to plan oversight of the automatic electoral roll](<https://www.telanon.info/politica/2026/04/15/52530/recenseamento-eleitoral-automatico-vai-ser-fiscalizado-pela-agencia-nacional-de-proteccao-de-dados-pessoais/>).
 
-**Last twelve months.** On 1 June 2026 the ANPDP [signed a cooperation memorandum with Macau's data protection office](<https://www.gov.mo/pt/noticias/831008/>). Macau's executive orders [had authorised it by 27 May](<https://macaubusiness.com/macau-to-sign-personal-data-protection-pacts-with-cape-verde-sao-tome-and-principe/>).
+**Last twelve months.** In September 2026 the ANPDP [signed a data-sharing protocol](<https://inic.gov.st/pt/news/f0uw4671mw6rq5fir1mkkmvz>) with the civil registry, digital ID and migration bodies. On 1 June 2026 the ANPDP [signed a cooperation memorandum with Macau's data protection office](<https://www.gov.mo/pt/noticias/831008/>). Macau's executive orders [had authorised it by 27 May](<https://macaubusiness.com/macau-to-sign-personal-data-protection-pacts-with-cape-verde-sao-tome-and-principe/>).
 
 ***Also on file***. None found.
 

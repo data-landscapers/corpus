@@ -4,3 +4,5 @@
 {"n": 37, "slug": "2026-11-06-moz-study-projects-us-324m-boost-to-mozambiques-gdp-from-ai-over-the-next", "facts": [], "systems": [], "note": "Only a young people's phone ownership, about half, is given, not a population share."}
 {"n": 40, "slug": "2026-10-08-world-development-indicators-selection-2026-11-10", "facts": [], "systems": [], "note": "The line is mobile cellular subscriptions per 100 people, a SIM count, which the study never uses.", "claims": {"wdi-5dd260473a": "nothing: SIM subscriptions count, never used"}}
 {"n": 56, "slug": "2025-03-28-moz-lancado-oficialmente-o-projecto-internet-para-todos", "facts": [], "systems": [], "note": "Only an 80% mobile penetration target for 2030 is given, not a measured ownership figure."}
+{"n": 57, "slug": "2026-12-16-moz-digital-social-protection-payments-world-bank", "facts": [], "systems": [], "note": "No share of people owning a mobile phone."}
+{"n": 58, "slug": "2026-12-21-mozambique-begins-national-roaming-trials", "facts": [], "systems": [], "note": "No share of people owning a mobile phone."}

@@ -81,3 +81,5 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-11-13,DJI,dpi.id--digital-id-from-birth,fact,3,3,DJI-001,"Housekeeping 71: DJI-001 (NNI attributed from birth to anyone in a civil register) reread; held at 3, a general statement does not answer question 3 (ruling 103)."
 2026-11-15,MUS,dpi.id--digital-id-from-birth,fact,no evidence,3,MUS-001,PRB 2024 report: Civil Status Division database generates a unique ID number at birth registration; no evidence to stage 3
 2026-12-19,GHA,dpi.id--digital-id-from-birth,fact,2,2,GHA-003;GHA-001;GHA-004;GHA-008,In December 2026 the National Identification Authority said it was preparing to register children aged 0 to 5 in 2027. The stage is unchanged.
+2026-12-27,NGA,dpi.id--digital-id-from-birth,fact,3,3,NGA-003;NGA-001;NGA-009,"Reports from July 2026 say newborns get a number at registration, in Lagos where a parent already has one; none says every registered birth receives it."
+2026-12-27,SDN,dpi.id--digital-id-from-birth,fact,no evidence,3,SDN-001,In November 2026 Sudan's civil registry said staff at its Omdurman complex follow registered births until certificates are delivered and national numbers are issued.

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "frombirth",
-      "stage": "no evidence",
-      "number": "",
+      "stage": "3",
+      "number": "inservice",
       "national": "",
       "complete": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found says whether a birth is given an identity number.",
-      "note": "Rebuild: No row on this sub-indicator is held, so no stage is set.",
-      "as_at": "2026-11-07"
+      "stage_sources": "SDN-001",
+      "gaps": "No source found since October 2023 says every registered birth receives a national number, or gives the share of births registered. The one fact concerns the Omdurman public services complex.",
+      "note": "In November 2026 the civil registry director at Omdurman said registered births are followed until the certificate is delivered and the national number issued, so children receive a number in at least part of the country. Nothing shows this for every registered birth, so not 4.",
+      "as_at": "2026-12-27"
     }
   ]
 }

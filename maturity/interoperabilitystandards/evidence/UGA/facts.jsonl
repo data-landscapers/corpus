@@ -13,3 +13,6 @@
 {"n": 49, "slug": "2024-06-12-uga-uganda-article-10-4-single-window-progress-reported-g-tfa-n-uga-4", "facts": [], "systems": [], "note": "Document states nothing this study asks."}
 {"n": 70, "slug": "2026-12-09-uga-undp-rfp-digital-grievance-platform-trade-disputes", "facts": [], "systems": [{"system": "National e-Government standards", "country_label": "national e-Government standards", "class": "other", "platform": "", "owner": "NITA-U", "tiers": ""}], "note": "National e-Government standards are named, with nothing saying they cover how systems exchange data."}
 {"n": 71, "slug": "2026-12-11-uga-national-data-centre-nears-full-capacity-as-ict-sector-faces-sh88b", "facts": [], "systems": [], "note": "No technical standards are stated."}
+{"n": 79, "slug": "2026-01-01-uga-ugpass", "facts": [], "systems": [], "note": "No government technical standards for data exchange are mentioned."}
+{"n": 80, "slug": "2025-10-29-uga-introducing-ugpass-uganda-s-unified-trust-services-platform", "facts": [], "systems": [], "note": "No technical standards for government systems are stated."}
+{"n": 81, "slug": "2026-12-26-uga-why-wont-lenders-share-credit-data", "facts": [], "systems": [], "note": "No technical standards for government systems are mentioned (excerpt only)."}

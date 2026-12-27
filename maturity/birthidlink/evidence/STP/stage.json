@@ -9,10 +9,10 @@
       "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "STP-001",
+      "stage_sources": "STP-001;STP-003",
       "gaps": "No source found since October 2023 says: is one link in service.",
-      "note": "Rebuild: the digital ID pilot is anchored on birth registration (2025), a pilot. Nothing found says records pass beyond it.",
-      "as_at": "2026-10-22"
+      "note": "The digital ID pilot is anchored on birth registration (2025), and a September 2026 protocol sets terms for sharing data between the civil registry and identity bodies. Nothing found says records pass yet.",
+      "as_at": "2026-12-27"
     }
   ]
 }

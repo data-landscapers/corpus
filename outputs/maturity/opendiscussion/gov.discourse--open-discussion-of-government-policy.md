@@ -353,7 +353,7 @@ Messaging apps were disrupted across Tunisia during the June 2026 exams, and jou
 
 ### Uganda: 1 Absent
 
-The government cut the internet from 13 to 18 January 2026, and Facebook was reported restored in June; a bar on cuts is not known.
+The government cut the internet in January 2026, and Facebook was still reported restricted in December; no bar on cuts was found.
 
 - Access Now's #KeepItOn report describes Uganda's January 2026 blackout as a cut of internet and social media ([source, 2026-01](https://www.accessnow.org/internet-shutdowns-2025/)).
 - A nationwide internet shutdown in January 2026 ahead of the general elections lasted nearly 100 hours; authorities said it was to prevent misinformation and electoral violence ([source, 2026-01](https://www.newvision.co.ug/category/health/csos-raise-alarm-over-digital-violations-affe-NV_229061_092026)).

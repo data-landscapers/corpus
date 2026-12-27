@@ -42,3 +42,4 @@
 {"n": 45, "slug": "2024-12-05-bdi-l-unesco-recherche-un-e-consultant-e-international-e-sige-burundi", "facts": [], "systems": [{"system": "SIGE Burundi (GRH MENRS module)", "country_label": "SIGE Burundi", "class": "single-function", "platform": "Angular, Java 17, Spring Boot", "owner": "MENRS", "tiers": ""}], "note": "The module is teacher HR management, not learner records."}
 {"n": 48, "slug": "2023-11-22-bdi-insbu-la-publication-des-donnees-statistiques", "facts": [], "systems": [], "note": "Document states nothing on school records."}
 {"n": 54, "slug": "2025-01-23-bdi-au-burundi-la-digitalisation-pour-interconnecter-les-services-du-minis", "facts": [], "systems": [], "note": "Document says nothing on schools."}
+{"n": 60, "slug": "2026-12-24-bdi-enabel-insp-health-data-observatory", "facts": [], "systems": [], "note": "Health data workshop; nothing on school records."}

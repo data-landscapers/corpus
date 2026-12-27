@@ -8,3 +8,4 @@
 {"n": 14, "slug": "2025-11-13-gmb-ndma-trains-60-officials-on-drought-risk-early-warning-systems", "facts": [], "systems": [], "note": "No mention of the national weather service or satellite data."}
 {"n": 19, "slug": "2026-12-15-gmb-alerts", "facts": [], "systems": [], "note": "Lists past alerts; none is stated to draw on satellite data."}
 {"n": 20, "slug": "2026-01-01-gmb-satellite-imagery", "facts": [{"sub_indicator": "metsat", "aspect": "stream", "value": "inservice", "fact": "The Gambia's Department of Water Resources shows Meteosat SEVIRI products, including dust, active fire and rapidly developing thunderstorm products, on its meteorology website.", "as_of": "2026", "date_precision": "year", "system": "Satellite Imagery (Meteosat SEVIRI products)", "class": "metsat"}], "systems": [], "note": ""}
+{"n": 23, "slug": "2026-12-23-gmb-nea-coastal-observatory-data-sharing", "facts": [], "systems": [], "note": "Nothing on the weather service or satellite data."}

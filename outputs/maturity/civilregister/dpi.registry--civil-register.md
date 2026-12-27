@@ -21,9 +21,9 @@ The African Union's Digital Transformation Strategy and the Africa Programme on 
 | Stage | Countries |
 |---|---|
 | 5 Mature | 2 |
-| 4 Operating | 11 |
-| 3 Established | 5 |
-| 2 Nascent | 31 |
+| 4 Operating | 13 |
+| 3 Established | 4 |
+| 2 Nascent | 30 |
 | 1 Absent | 1 |
 | Unplaced | 3 |
 | No evidence | 1 |
@@ -44,6 +44,14 @@ Cabo Verde registers births and deaths in a computerised national register, and 
 
 - NISR says the system shows 356,838 births occurred and registered nationally in 2025 ([source, 2025](https://statistics.gov.rw/statistical-publications/vital-statistics/rwanda-vital-statistics-report-2025)).
 - NISR says birth registration completeness against estimated live births was 92.9% in 2025, up from 90.3% in 2024 ([source, 2025](https://statistics.gov.rw/statistical-publications/vital-statistics/rwanda-vital-statistics-report-2025)).
+
+### Algeria: 4 Operating
+
+Births and deaths were held in a national digital register by 2025; the share of births registered in it is not known.
+
+- Interior Minister Said Sayoud says administrations can now consult civil status data directly in the Registre National Automatise de l'Etat Civil, set up under Executive Decree 15-204 of 27 July 2015 ([source, 2025-12-08](https://www.algerie360.com/les-administrations-nont-plus-le-droit-dexiger-ces-documents-saayoud-promet-des-sanctions-severes/)).
+- An Interior Ministry director general said the national civil status register is complete and in use, with over 100 million civil status records, more than 70 million of them birth certificates, including those of deceased people ([source, 2024-05-26](https://www.el-massa.com/dz/%D8%A7%D9%84%D8%AD%D8%AF%D8%AB/%D9%87%D9%88%D9%8A%D8%A9-%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D9%84%D9%83%D9%84-%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-2024)).
+- An Interior Ministry director general said electronically certified birth and death certificates and marriage contracts can be obtained online ([source, 2024-05-26](https://www.el-massa.com/dz/%D8%A7%D9%84%D8%AD%D8%AF%D8%AB/%D9%87%D9%88%D9%8A%D8%A9-%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D9%84%D9%83%D9%84-%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-2024)).
 
 ### Benin: 4 Operating
 
@@ -72,6 +80,13 @@ Every office enters births and deaths electronically into the national register 
 
 - The AfDB and COMESA assessment (answers collected October 2022 to April 2023) says entry of vital events in Eswatini is electronic in every office, with records passed electronically from local offices to regional offices and a central office ([source, 2023](https://apai-crvs.uneca.org/sites/default/files/resourcefiles/Digitalization%20of%20Civil%20Registration%20and%20Vital%20Statistics%20in%20Africa.pdf)).
 - The same assessment says the electronic entry and transfer covers death records as well as births ([source, 2023](https://apai-crvs.uneca.org/sites/default/files/resourcefiles/Digitalization%20of%20Civil%20Registration%20and%20Vital%20Statistics%20in%20Africa.pdf)).
+
+### Libya: 4 Operating
+
+Births and deaths were recorded in the civil registry's electronic systems nationwide in 2026; the share of births registered is not known.
+
+- The Health Information and Documentation Centre says vital statistics, births included, are recorded in the Civil Registry Authority's electronic systems, which cover all of Libya through 14 branches, 133 main offices and 400 service offices ([source, 2026-12-22](https://alwasat.ly/news/489844)).
+- The Health Information and Documentation Centre says the Civil Registry Authority officially records births and deaths, and that its vital statistics data come from the authority's electronic systems covering all of Libya ([source, 2026-12-22](https://alwasat.ly/news/489844)).
 
 ### Malawi: 4 Operating
 
@@ -122,13 +137,6 @@ Births and deaths were registered digitally in 2026; 90% birth registration is n
 - RITA says eRITA is a single digital platform and the only system used for CRVS, registering births, deaths, marriages, divorces and adoptions, with registration ongoing across all 26 regions ([source, 2025-06](https://www.child-identity.org/wp-content/uploads/2025/06/Patricia-Tanzania-PPT-RITA-presentation.pdf)).
 - RITA says deaths are among the vital events registered on the eRITA single digital platform ([source, 2025-06](https://www.child-identity.org/wp-content/uploads/2025/06/Patricia-Tanzania-PPT-RITA-presentation.pdf)).
 - ZCSRA says a web-based eCRVS platform and Sheha Mobile App, redeveloped from 2022, now carry birth registration in all 11 Zanzibar districts down to Sheha level ([source, 2026-07-18](https://apai-crvs.uneca.org/sites/default/files/resourceuploads/day-2-decentralisation-tanzania_0.pdf)).
-
-### Algeria: 3 Established
-
-Births were registered digitally across the country in 2025; no source found reports digital death registration.
-
-- Interior Minister Said Sayoud says administrations can now consult civil status data directly in the Registre National Automatise de l'Etat Civil, set up under Executive Decree 15-204 of 27 July 2015 ([source, 2025-12-08](https://www.algerie360.com/les-administrations-nont-plus-le-droit-dexiger-ces-documents-saayoud-promet-des-sanctions-severes/)).
-- Algeria's Ministry of the Interior presentation at the July 2026 EGMRG states the national automated civil registry (RNAEC), created in 2014 and linked to over 3,000 administrations, has since 2018 generated the national ID number automatically at birth registration, giving each newborn a birth act and NIN ([source, 2018](https://apai-crvs.uneca.org/sites/default/files/resourceuploads/day-2-decentralisation-algeria.pdf)).
 
 ### Gambia: 3 Established
 
@@ -268,13 +276,6 @@ Digital civil registration was under way in 2026; national digital birth registr
 
 - UNICEF Lesotho says 30 birth registration stations supported by an SMS-based platform have been established in government and CHAL health facilities across Maseru, Berea and Leribe ([source, 2026-08-05](https://www.linkedin.com/posts/unicef-lesotho_foreverychild-digitaltransformation-activity-7490765967325597697-36h5)).
 - Lesotho's NICR presentation to UNECA's 2026 expert group meeting lists 'Scale Up Digital Birth Registration Nationwide' for 2026-2027 and names digital birth registration as the solution for remote communities ([source, 2026-07-18](https://apai-crvs.uneca.org/sites/default/files/resourceuploads/day-2-interoperability-lesotho.pdf)).
-
-### Libya: 2 Nascent
-
-Digital civil registration was under way in 2026; national digital birth registration is not on record.
-
-- LANA reports a ministerial meeting on 9 July 2026 reviewing completion phases and obstacles to finishing Project Intilaqa and developing the civil registry system, including data cleaning and electronic linkage with other bodies ([source, 2026-07-09](https://lana.gov.ly/post.php?id=361315&lang=ar)).
-- LANA reports the Attorney General discussed with the head of the Civil Registry Authority the latest completed phase of the project to create the electronic civil registry database ([source, 2026-03-01](https://lana.gov.ly/post.php?id=351962&lang=ar)).
 
 ### Madagascar: 2 Nascent
 

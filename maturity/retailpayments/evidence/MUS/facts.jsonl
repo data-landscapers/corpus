@@ -66,3 +66,5 @@
 {"n": 301, "slug": "2026-12-18-xaf-cca-africa-digital-single-market", "facts": [], "systems": [], "note": "Nothing stated on retail digital payments in Mauritius."}
 {"n": 303, "slug": "2026-10-01-2026-iiag-scorecard-mauritius", "facts": [], "systems": [], "note": "Index scores only; no retail payment service stated."}
 {"n": 304, "slug": "2026-01-01-ebrd-yas-2026-kenya-senegal-network-expansion-bw15", "facts": [], "systems": [], "note": "Nothing on retail digital payments."}
+{"n": 308, "slug": "2026-12-27-mus-bilan-ministere-tic-2026", "facts": [], "systems": [], "note": "Nothing on mobile money or a payment switch."}
+{"n": 309, "slug": "2026-10-30-mus-pmo-cabinet-highlights-2026-10-30", "facts": [], "systems": [{"system": "Online payment of fines (Supreme Court website)", "country_label": "Mauritius", "class": "other", "platform": "Supreme Court website", "owner": "", "tiers": ""}], "note": "Online fine payment was only expected to start on 30 October 2026 and names no mobile money, e-money, interoperability or switch."}
