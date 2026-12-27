@@ -2,6 +2,7 @@ iso3,source_slug,read,merged_on
 AGO,2024-10-01-ago-mescti-anuario-estatistico-ensino-superior-2023-24,,2026-10-20
 AGO,2026-05-04-ago-mescti-anuario-estatistico-ensino-superior,,2026-10-19
 AGO,2026-08-07-ago-em-11pct-licenciados-stem,,2026-10-19
+AGO,2026-10-01-2026-iiag-scorecard-angola,,2026-12-27
 AGO,2026-10-01-ago-expansao-financiamento-cursos-economia,,2026-10-19
 AGO,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 AGO,2026-11-01-ago-cursos-de-stem-representam-menos-de-30-da-oferta-formativa,,2026-11-15
@@ -40,6 +41,7 @@ CMR,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 CMR,2026-11-20-paradigm-initiative-child-online-protection-policies-africa,,2026-11-21
 CMR,ref:uis-stem-graduates@2026-02-09,,2026-10-19
 COD,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
+COD,2026-11-01-cod-sautilm-forge,,2026-12-27
 COD,2026-11-20-paradigm-initiative-child-online-protection-policies-africa,,2026-11-21
 COD,ref:uis-stem-graduates@2026-02-09,,2026-10-19
 COG,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
@@ -63,6 +65,7 @@ EGY,2026-12-01-egy-ministry-trains-data-protection-officers-under-law-151-of-202
 EGY,2026-12-03-egy-senate-ai-future-of-work-agenda,,2026-12-09
 EGY,2026-12-06-egy-obour-initiative-30000-youth-digital-skills,,2026-12-09
 EGY,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
+EGY,2026-12-24-egy-mcit-digital-exports-data-centre-targets-2030,,2026-12-27
 EGY,ref:uis-stem-graduates@2026-02-09,,2026-10-19
 ERI,2023-07-15-eri-shabait-mai-nefhi-cet-graduates-424,,2026-10-19
 ERI,2026-01-01-eri-eritrea-gender-data-landscape-2026-edition,,2026-12-13
@@ -145,6 +148,7 @@ MLI,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 MOZ,2025-12-01-moz-mozambique-global-ai-ethics-and-governance-observatory,,2026-10-23
 MOZ,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 MOZ,2026-10-20-moz-mocambique-prepara-formadores-para-uso-da-inteligencia-artificial-nas-eleicoes,,2026-10-23
+MOZ,2026-10-29-moz-governo-quer-ia-para-tornar-os-servicos-publicos-mais-eficientes,,2026-12-27
 MOZ,2026-11-20-mwi-shaping-digital-horizons-together-ioi-at-ubuntunet-connect-2026-in-malawi,,2026-11-30
 MOZ,2026-11-20-paradigm-initiative-child-online-protection-policies-africa,,2026-11-21
 MOZ,2026-12-08-gnb-wacren-rnep-gw-learns-from-morenet,,2026-12-09
@@ -158,6 +162,8 @@ MRT,2026-07-14-mrt-rimer,,2026-11-15
 MRT,2026-09-08-lequotidien-education-inspectors-digital-archiving-training,,2026-11-11
 MRT,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 MRT,2026-11-16-mrt-ecofin-universite-nouakchott-moov-mauritel-accord,,2026-11-21
+MRT,2026-12-08-mrt-ami-ceni-prebunking-disinformation-ai,,2026-12-27
+MRT,2026-12-24-mrt-formation-professionnelle-ia-comite,,2026-12-27
 MRT,ref:uis-stem-graduates@2026-02-09,,2026-10-19
 MUS,2025-12-01-mus-mauritius-global-ai-ethics-and-governance-observatory,,2026-10-23
 MUS,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
@@ -169,6 +175,7 @@ MWI,2024-12-01-mwi-transforming-connectivity-at-luanar-eduroam-and-identity-fede
 MWI,2025-10-08-mwi-ministry-pppc-take-stock-of-digital-malawi-project,,2026-11-01
 MWI,2025-10-09-mwi-ministry-pppc-court-stakeholders-on-commercial-transaction-manual-mode,,2026-10-24
 MWI,2026-01-01-mwi-operationalizing-the-world-s-first-national-language-data-trust,,2026-11-30
+MWI,2026-03-24-mwi-digital-malawi-acceleration-project-dmap-stakeholder-engagement-worksh,,2026-12-27
 MWI,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 MWI,2026-10-29-mwi-msaka-discloses-plans-to-connect-2-000-primary-and-secondary-schools-a,,2026-11-01
 MWI,2026-10-30-mwi-eeas-ubuntunet-connect-2026-shaping-digital-horizons,,2026-11-01
@@ -177,6 +184,7 @@ MWI,2026-11-09-mwi-ubuntu-in-action-maren-and-renu-sign-mou-to-advance-research,
 MWI,2026-11-20-mwi-shaping-digital-horizons-together-ioi-at-ubuntunet-connect-2026-in-malawi,,2026-11-30
 MWI,2026-11-20-paradigm-initiative-child-online-protection-policies-africa,,2026-11-21
 MWI,2026-12-17-mwi-language-data-trust-chichewa-world-bank,,2026-12-19
+NAM,2024-01-01-nam-role-of-high-performance-computing-in-digital-transformation-data-scie,,2026-12-27
 NAM,2025-10-01-nam-nche-higher-education-statistical-yearbook-2024,,2026-10-19
 NAM,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 NAM,2026-11-20-paradigm-initiative-child-online-protection-policies-africa,,2026-11-21
@@ -193,6 +201,7 @@ NGA,2026-11-20-nl-mfa-government-invests-in-technical-talent-in-partner-countrie
 NGA,2026-11-25-xaf-meta-launches-us-700-000-ai-grant-to-support-innovation-across-africa,,2026-11-30
 NGA,2026-12-04-nga-vanguard-nafest-career-centre-tech4youth-giz,,2026-12-09
 NGA,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
+NGA,2026-12-23-wacren-bonafid-shared-identity-service,,2026-12-27
 RWA,2026-01-01-rwa-rwanda-s-transition-to-a-knowledge-based-economy-pathways-and-policy-p,,2026-11-15
 RWA,2026-02-02-rwa-rwanda-global-ai-ethics-and-governance-observatory,,2026-10-23
 RWA,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
@@ -204,6 +213,7 @@ RWA,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-
 RWA,2026-12-09-rwa-ai-training-200-tvet-teachers,,2026-12-16
 RWA,2026-12-11-rwa-asu-first-mastercard-foundation-scholars-graduate-kepler,,2026-12-13
 RWA,2026-12-11-rwa-kfw-tender-virtual-labs-stem-platform,,2026-12-13
+RWA,2026-12-21-rwa-from-hanga-pitchfest-to-jobs-on-the-ground-one-year-on,,2026-12-27
 RWA,ref:uis-stem-graduates@2026-02-09,,2026-10-19
 SDN,2024-08-23-sdn-sudren-university-network-restored-from-red-sea-university,,2026-11-15
 SDN,2025-01-26-sdn-towards-the-asren-cloud-platform-enhancing-the-sustainability-of-nren,,2026-11-15
@@ -212,12 +222,14 @@ SDN,2026-11-20-paradigm-initiative-child-online-protection-policies-africa,,2026
 SDN,ref:uis-stem-graduates@2026-02-09,,2026-10-19
 SEN,2025-01-01-sen-mesri-psnri-2023-2032,,2026-12-09
 SEN,2025-09-01-gnb-wacren-connects-six-new-countries-and-sets-foundation-for-climate-prog,,2026-11-11
+SEN,2025-09-01-sen-innovations-projets-partenariats-dans-le-domaine-de-la-meteo-lanacim-p,,2026-12-27
 SEN,2025-10-17-zaf-wacren-lagos-cape-town-ren-interconnection-zaoxi,,2026-11-11
 SEN,2026-01-01-sen-senegal-global-hub,,2026-11-30
 SEN,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 SLE,2025-01-20-sle-sierra-leone-research-and-education-network-hosts-leadership-engagemen,,2026-11-15
 SLE,2025-09-01-gnb-wacren-connects-six-new-countries-and-sets-foundation-for-climate-prog,,2026-11-11
 SLE,2025-10-17-zaf-wacren-lagos-cape-town-ren-interconnection-zaoxi,,2026-11-11
+SLE,2026-09-27-sle-launching-an-open-stem-dataset-in-krio-mende-and-temne,,2026-12-27
 SLE,2026-11-20-paradigm-initiative-child-online-protection-policies-africa,,2026-11-21
 SOM,2023-08-02-som-iftin-university-graduates-somalia-2022,,2026-10-19
 SOM,2023-12-13-som-somalia,,2026-11-15
@@ -226,6 +238,7 @@ SOM,2026-07-17-som-ecofin-university-ai-center-launch,,2026-11-15
 SOM,2026-10-27-som-somalia-opens-fourth-national-cybersecurity-forum-in-mogadishu,,2026-11-01
 SOM,2026-11-05-somalia-to-establish-ai-academy,,2026-11-11
 SOM,2026-11-20-paradigm-initiative-child-online-protection-policies-africa,,2026-11-21
+SSD,2025-01-01-ssd-aiday-program,,2026-12-27
 SSD,2026-01-01-ssd-south-sudan-digital-watch-observatory,,2026-10-23
 SSD,2026-06-10-ssd-silicon-resilience-inside-juba-s-first-all-female-ai-revolution,,2026-12-13
 SSD,2026-06-13-ssd-180-students-graduate-from-stempower-digital-skills-program,,2026-12-04
@@ -250,12 +263,14 @@ TGO,2026-08-17-tgo-wacren-to-support-togorer-to-strengthen-open-science-and-comm
 TGO,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 TGO,2026-11-20-paradigm-initiative-child-online-protection-policies-africa,,2026-11-21
 TGO,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
+TGO,2026-12-23-wacren-bonafid-shared-identity-service,,2026-12-27
 TUN,2024-09-17-tun-new-ai-innovation-hub-in-tunisia-drives-technological-advancement-acro,,2026-10-23
 TUN,2025-12-04-tun-intelligence-artificielle-la-tunisie-s-apprete-a-lancer-le-troisieme-s,,2026-11-30
 TUN,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 TUN,2026-11-20-paradigm-initiative-child-online-protection-policies-africa,,2026-11-21
 TUN,2026-12-07-tun-ue-mena-appui-total-au-commerce-electronique,,2026-12-13
 TUN,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
+TUN,2026-12-20-assabah-news-ena-tunisie-formation-a-distance-2027,,2026-12-27
 TUN,ref:uis-stem-graduates@2026-02-09,,2026-10-19
 TZA,2024-12-19-tza-citizen-tech-teacher-shortage,,2026-10-19
 TZA,2025-05-26-tza-tanzania-invests-over-sh140-billion-to-bridge-communication-divide,,2026-11-11
@@ -266,6 +281,7 @@ TZA,2026-10-08-world-development-indicators-selection-2026-11-10,,2026-11-11
 TZA,2026-11-20-mwi-shaping-digital-horizons-together-ioi-at-ubuntunet-connect-2026-in-malawi,,2026-11-30
 TZA,2026-11-20-paradigm-initiative-child-online-protection-policies-africa,,2026-11-21
 TZA,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
+TZA,2026-12-18-tza-enabel-kigoma-stem-pathways-call,,2026-12-27
 TZA,ref:uis-stem-graduates@2026-02-09,,2026-10-19
 UGA,2022-01-01-uga-nche-state-of-higher-education-2020-21,,2026-10-19
 UGA,2024-11-10-uga-working-together-to-scale-up-services-in-uganda,,2026-11-15
@@ -308,5 +324,6 @@ ZWE,2026-12-02-xaf-sightsavers-digital-futures-mastercard-foundation-programme,,
 ZWE,2026-12-09-zwe-zim-launches-ai-institute-to-drive-nations-digital-ambitions-accelerate-ai,,2026-12-13
 ZWE,2026-12-14-government-bridges-digital-gap-in-remote-areas,,2026-12-18
 ZWE,2026-12-15-iati-de-1-202649218-118275-ethekwini-hamburg-ai-sdg-tool,,2026-12-19
+ZWE,2026-12-17-iati-xm-dac-7-ppr-250002225-adpme-benin-epme-online-platform,,2026-12-27
 ZWE,2026-12-17-zwe-minister-mavetera-challenges-zarnet-board-to-build-world-class-researc,,2026-12-19
 ZWE,ref:uis-stem-graduates@2026-02-09,,2026-10-19

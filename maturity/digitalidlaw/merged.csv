@@ -21,6 +21,7 @@ AGO,2026-10-30-ago-deputados-aprovam-regras-sobre-registo-criminal-e-proteccao-d
 AGO,2026-10-30-ago-parlamento-agenda-plenario-novembro-votacao-final-identificacao,,2026-12-02
 AGO,2026-10-30-ago-proposta-de-lei-da-identificacao-civil-e-criminal-deputados-propoem-reforco-de-dado,,2026-11-02
 AGO,2026-11-06-dpi-map-2026-11-12,,2026-11-13
+AGO,2026-11-09-ago-assinatura-electronica-ja-tem-lei-mas-ainda-falta-criar-condicoes-para,,2026-12-27
 AGO,2026-11-10-africa-technology-policy-tracker-2026-11-10,,2026-11-11
 AGO,2026-11-27-ago-la-nouvelle-loi-sur-l-identification-civile-et-criminelle-consacre-la,,2026-11-30
 AGO,2026-11-30-pti-bilhete-identidade-digital-lei-identificacao,,2026-12-02
@@ -115,13 +116,16 @@ CIV,2024-07-15-civ-cote-d-ivoire-le-numerique-au-service-de-la-securite-et-la-fi
 CIV,2024-07-16-civ-le-dg-de-l-oneci-echange-avec-la-presse-nationale,,2026-11-09
 CIV,2024-10-27-civ-cni-double-identite-enregistrement-des-naissances-nni-les-clarificatio,,2026-10-23
 CIV,2025-01-30-civ-ago-christian-kodia-comment-loneci-utilise-lintelligence-artificielle,,2026-12-11
+CIV,2025-04-24-civ-lancement-officiel-de-l-application-myoneci,,2026-12-27
 CIV,2025-06-19-civ-ago-christian-kodia-le-numero-national-d-identification-nni-est-l-elem,,2026-11-08
 CIV,2025-09-10-civ-koaci-nni-reference-demarches-administratives,,2026-10-19
 CIV,2025-09-17-civ-digitalmag-id-day-2025-oneci-nni,,2026-10-19
 CIV,2025-11-12-civ-l-oneci-et-la-sgci-scellent-un-partenariat-strategique-pour-une-authen,,2026-11-09
 CIV,2025-12-01 Biometric Digital-ID in Africa - Ten Country Case Studies,,2026-10-19
+CIV,2025-12-29-civ-signature-de-convention,,2026-12-27
 CIV,2026-01-17-cote-divoire-oneci-la-poste-application-maposte-nni-rnpp,,2026-10-19
 CIV,2026-02-10-civ-cote-d-ivoire-le-delai-de-delivrance-de-la-carte-nationale-d-identite,,2026-11-07
+CIV,2026-04-13-civ-signature-de-convention-l-oneci-apporte-son-expertise-a-quipux-afrique,,2026-12-27
 CIV,2026-05-01-civ-country-playbook-cote-d-ivoire-id4africa-2026-29,,2026-11-08
 CIV,2026-05-01-civ-deploiement-a-linternational-loneci-connecte-madrid-au-registre-nation,,2026-11-13
 CIV,2026-05-06-uemoa-interoperabilite-paiements-obligatoire-fratmat,,2026-10-19
@@ -172,6 +176,7 @@ COD,2026-12-09-cod-carte-identite-onip-souverainete-donnees,,2026-12-11
 COD,2026-12-15-cod-habilitation-cyberdefense-recalee,,2026-12-25
 COD,2026-12-17-cod-rdc-deux-propositions-de-loi-pour-renforcer-la-protection-de-la-vie-pr,,2026-12-25
 COD,2026-12-23-cod-cour-constitutionnelle-arptic,,2026-12-25
+COD,2026-12-25-cod-arptic-collectif-arbitrage-tshisekedi,,2026-12-27
 COG,2024-11-21-decret-2024-2692-carte-nationale-identite-informatisee,,2026-10-19
 COG,2025-06-02-cog-le-projet-du-numero-d-identification-unique-niu-est-il-en-peril,,2026-11-08
 COG,2025-09-09-campagne-distribution-cni-niu-pointe-noire-ldb,,2026-10-19
@@ -182,6 +187,7 @@ COG,2026-02-22-cog-le-congo-deploie-une-reforme-digitale-pour-assainir-le-fichie
 COG,2026-08-09-starducongo-100000-passeports-vierges-330000-cartes-identite,,2026-10-19
 COG,2026-10-17-cog-adiac-arpce-livre-blanc-adressage-postal,,2026-10-19
 COG,2026-11-06-dpi-map-2026-11-12,,2026-11-13
+COG,2026-12-24-cog-note-circulaire-usage-du-niu,,2026-12-27
 COM,2024-08-28-decret-14-137-pr-carte-identite-comorienne-numerique,,2026-10-19
 COM,2026-11-06-dpi-map-2026-11-12,,2026-11-13
 CPV,2020-01-01-cabo-verde-sniac-sistema-nacional-identificacao-autenticacao-civil,,2026-10-19
@@ -199,6 +205,8 @@ DJI,2022-07-27-djibouti-loi-164-mdeni-missions,,2026-10-19
 DJI,2024-01-01-numerique-gouv-dj-registre-national-personnes-physiques,,2026-10-19
 DJI,2024-10-01-dji-note-conceptuelle-lancement-du-mobile-id,,2026-11-02
 DJI,2025-12-17-dji-le-ministere-de-l-interieur-accelere-le-virage-de-l-identite-numerique,,2026-10-27
+DJI,2026-01-01-dji-besoin-d-aide-mobile-id,,2026-12-27
+DJI,2026-01-01-dji-national-identity-credential,,2026-12-27
 DJI,2026-07-23-lanation-carte-nationale-identite-biometrique,,2026-10-19
 DJI,2026-11-06-dpi-map-2026-11-12,,2026-11-13
 DZA,2025-06-11-dza-decision-n-20-pc-arpce-2025-du-11-juin-2025-portant-procedure-de-contr,,2026-11-02
@@ -206,6 +214,7 @@ DZA,2025-11-04-digital-trust-e-transactions-law--wearetech,,2026-10-19
 DZA,2025-11-05 Algeria approves draft law on national digital ID and trust services,,2026-10-19
 DZA,2025-11-10-digital-id-trust-services-draft-law--biometricupdate,,2026-10-19
 DZA,2025-12-01-projet-loi-services-confiance-numeriques-apn-elmoudjahid,,2026-10-19
+DZA,2026-01-01-dza-l-arpce-par-les-chiffres-2025,,2026-12-27
 DZA,2026-04-03-dza-alger-saihi-en-visite-dinspection-a-lagence-cnas-de-la-wilaya-et-a-lag,,2026-11-21
 DZA,2026-04-05-dza-securite-sociale-la-cnas-lance-de-nouveaux-services-pour-les-employeur,,2026-11-21
 DZA,2026-05-01-dza-id4africa-numerisation-etat-civil-cnibe,,2026-10-19
@@ -221,6 +230,8 @@ EGY,2026-04-19-egypt-child-national-id-biometric-registry-proposal-youm7,,2026-1
 EGY,2026-11-06-dpi-map-2026-11-12,,2026-11-13
 EGY,2026-11-10-africa-technology-policy-tracker-2026-11-10,,2026-11-11
 EGY,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
+EGY,2026-12-24-egy-fra-four-companies-fintech-approval,,2026-12-27
+EGY,2026-12-24-egy-fra-four-fintech-approvals-ekyc,,2026-12-27
 ERI,1992-04-06-eritrea-nationality-proclamation-21-1992,,2026-10-19
 ERI,2024-09-24-eri-embassy-us-launch-caps-online-consular,,2026-10-19
 ERI,2024-10-17-eritrea-embassy-national-id,,2026-10-19
@@ -353,6 +364,7 @@ KEN,2026-11-10-africa-technology-policy-tracker-2026-11-10,,2026-11-11
 KEN,2026-12-22-ken-ai-law-court-deadline-election-no-draft,,2026-12-25
 LBR,2011-08-08-liberia-national-identification-registry-act-2011,,2026-10-19
 LBR,2014-01-01-lbr-e-government-strategy-2014-2018-draft,,2026-12-09
+LBR,2025-07-09-lbr-liberia-president-boakai-appoints-kofi-woods-to-lead-biometric-id-roll,,2026-12-27
 LBR,2026-04-29-executive-order-163-digital-government-ndmi-observer,,2026-10-19
 LBR,2026-07-17-lta-telecom-reforms-star-cell-revoked-fpa,,2026-10-19
 LBR,2026-08-05-liberia-ppcc-ict-equipment-egp-phase-two,,2026-10-19
@@ -548,6 +560,7 @@ NGA,2026-12-07-nga-nimc-pki-january-2027-rollout,,2026-12-09
 NGA,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 NGA,2026-12-10-nga-nass-digital-economy-bill-march-2027,,2026-12-11
 NGA,2026-12-19-nga-abdulrauf-constitutional-right-data-protection,,2026-12-21
+NGA,2026-12-25-nga-court-caps-complaint-only-account-blocks-at-72-hours-what-it,,2026-12-27
 RWA,2015-10-01-rwa-smart-rwanda-2020-master-plan,,2026-11-11
 RWA,2019-06-01-rwa-minict-child-online-protection-policy,,2026-11-11
 RWA,2024-06-01-rwa-legal-reforms-adapted-to-tech-changes-data-safeguards-vital-for-expand,,2026-11-08
@@ -604,6 +617,7 @@ SWZ,"2025-08-05 Robust DPI inevitable for Eswatini's economic, jobs boom - World
 SWZ,2025-10-01-swz-eswatini-central-bank-launches-e-kyc-platform-to-support-financial-inc,,2026-11-10
 SWZ,2026-02-22-home-affairs-resumes-id-card-production,,2026-10-19
 SWZ,2026-02-23-id-card-services-resume,,2026-12-18
+SWZ,2026-02-26-swz-eswatini-financial-sector-unites-to-shield-economy-from-global-crime,,2026-12-27
 SWZ,2026-06-24-ict-trains-change-agents-e1-2bn-digitization,,2026-10-19
 SWZ,2026-07-10-eswatini-mict-senators-workshop-ratification-treaties,,2026-10-19
 SWZ,2026-08-04-eswatini-online-media-publishing-guidelines-2026,,2026-10-19
@@ -686,6 +700,7 @@ TZA,2026-01-06-tanzania-legislative-framework-infant-id-registration,,2026-10-19
 TZA,2026-01-07-nida-mulls-child-registration,,2026-10-19
 TZA,2026-02-25-tza-nida-kubadili-muundo-vitambulisho-vya-taifa,,2026-11-10
 TZA,2026-08-19-minister-katambi-nida-immigration-report-parliament,,2026-10-19
+TZA,2026-09-16-tza-mwananchi-nida-yaondoa-kikwazo-cha-umri-namba-kuunganisha-huduma,,2026-12-27
 TZA,2026-10-12-tza-6-308-nida-cards-remain-uncollected-in-zanzibar,,2026-10-19
 TZA,2026-10-22-tza-nida-produces-23-718-060-identification-numbers-21-526-594-national-identit,,2026-10-27
 TZA,2026-11-06-dpi-map-2026-11-12,,2026-11-13
@@ -751,6 +766,7 @@ ZAF,2026-11-18-zaf-home-affairs-passports-480-bank-branches,,2026-11-21
 ZAF,2026-12-01-zaf-home-affairs-expands-smart-id-and-passport-services-to-868-bank-branches,,2026-12-02
 ZAF,2026-12-04-zaf-gov-za-home-affairs-smart-id-naturalised-citizens-rollout,,2026-12-05
 ZAF,2026-12-07-zaf-sars-facial-biometric-verification-next-phase,,2026-12-09
+ZAF,2026-12-24-zaf-919-bank-branches-walk-in-smart-id,,2026-12-27
 ZMB,2018-07-31-zmb-ictaz-act-7-of-2018,,2026-11-11
 ZMB,2019-01-01-zambia-national-registration-regulations-2019,,2026-10-19
 ZMB,2021-01-27-zmb-misa-national-cyber-security-policy-approved,,2026-11-11

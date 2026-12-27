@@ -1,5 +1,9 @@
 iso3,n,source_slug,sub_indicator,aspect,value,as_of,system,removed,rule,refused_on
 COD,2,2026-07-31-drc-tribune-digital-sovereignty-ance-ancy-x-road-proposal,law,reach,rules,2026-07-31,ANCE,COD-002,"ruled: an agency said to be created, with no instrument or link to the Digital Code, as COD-002",2026-10-23
+MAR,87,2025-01-15-mar-decision-n-1-psco-2025-portant-agrement-de-la-societe-barid-al-maghrib,law,reach,applied,2025-01-15,Law 43-20 on trust services for electronic transactions,MAR-008,unrecovered,2026-12-27
+MAR,88,2026-06-25-mar-new-damane-cash-service-makes-legal-digital-signatures-easier-to-acces,law,reach,applied,2026-06-25,Law 43.20,MAR-008,unrecovered,2026-12-27
+MAR,89,2026-04-01-mar-barid-al-maghrib-wins-approval-for-national-digital-time-stamping,law,reach,applied,2025-01,Law No. 43-20 on trust services for electronic transactions,MAR-008,unrecovered,2026-12-27
+MAR,89,2026-04-01-mar-barid-al-maghrib-wins-approval-for-national-digital-time-stamping,law,reach,applied,2026-04-01,Law No. 43-20 on trust services for electronic transactions,MAR-008,unrecovered,2026-12-27
 NGA,2,2026-09-03-nimc-african-digital-trust-framework-gitex-techeconomy,law,reach,applied,2026-09-03,National Identity Management Act 2026,NGA-002,"ruled: the root CA designation is under the identity act, not an electronic transactions law, as NGA-002",2026-10-23
 NGA,2,2026-09-03-nimc-african-digital-trust-framework-gitex-techeconomy,law,standing,in-force,2026-09,National Identity Management Act 2026,NGA-001,"ruled: the identity act of 2026 is not an electronic transactions law, as NGA-001",2026-10-23
 NGA,5,2026-07-16-nimc-digital-signature-certification-authority,law,reach,applied,2026-07-15,NIMC electronic signature certification authority designation,NGA-002,"ruled: a designation under the identity act, not an electronic transactions law, as NGA-002",2026-10-23

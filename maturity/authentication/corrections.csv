@@ -26,3 +26,12 @@ GAB,007,service,inservice,revalued: underway,Stage 4c: the agency's PKI is said 
 MWI,047,service,inservice,revalued: underway,Stage 4c: the bureau said it will provide digital ID verification at voter registration; no use is stated
 COD,026,service,inservice,revalued: underway,Stage 4c 2026-12-13: enrolment of ministry staff is not authentication in use
 COD,027,remote,wallet,revalued: service:underway,"Stage 4c 2026-12-13: a description of what the identifier is for, with services to follow enrolment"
+CIV,026,remote,wallet,revalued: service:inservice,"Stage 4c 2026-12-27: an app listing shows no use of the app to prove identity and no service accepting it"
+COD,030,service,inservice,revalued: service:underway,"Stage 4c 2026-12-27: an app listing shows no authentication actually made"
+COD,031,reach,several,revalued: service:underway,"Stage 4c 2026-12-27: an app listing says what one account is for, not that services use it"
+COD,032,remote,wallet,revalued: service:underway,"Stage 4c 2026-12-27: an app listing shows no proof of identity actually made"
+LBR,013,service,inservice,revalued: reach:several,"Stage 4c 2026-12-27: the registry head says financial institutions are integrated, beside the Civil Service Agency's use"
+MDG,003,service,inservice,revalued: service:underway,"Stage 4c 2026-12-27: certificates sign messages between government systems and confirm no person's identity"
+ZMB,016,service,inservice,revalued: reach:several,"Stage 4c 2026-12-27: the government app signs in and signs documents across public services"
+ZMB,017,remote,wallet,revalued: service:inservice,"Stage 4c 2026-12-27: documents held in the app are not shown accepted as proof of identity"
+ZMB,019,remote,wallet,revalued: service:inservice,"Stage 4c 2026-12-27: seeing a digital identity in the app is not proof of identity accepted by others"

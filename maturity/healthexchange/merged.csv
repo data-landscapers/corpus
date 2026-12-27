@@ -11,6 +11,7 @@ BDI,2025-01-23-bdi-au-burundi-la-digitalisation-pour-interconnecter-les-services
 BDI,2026-04-13-burundi-systeme-information-sante-interoperable-hl7-fhir,,2026-10-19
 BDI,2026-05-29-pnud-digitalisation-laboratoires-datatocare,,2026-10-19
 BDI,2026-06-18-bdi-automating-hiv-data-exchange-in-burundi,,2026-10-29
+BDI,2026-12-24-bdi-enabel-insp-health-data-observatory,,2026-12-27
 BEN,2023-11-22-pshpa-trains-private-health-facilities-rmnch-dhis2,,2026-10-19
 BEN,2026-11-17-ben-numerique-sante-cyber-africa-forum-ecofin,,2026-11-21
 BFA,2023-07-01-mshp-manuel-procedures-gestion-information-sanitaire,,2026-10-19
@@ -112,6 +113,7 @@ ETH,2026-02-01-eth-scope-of-work-february-2026,,2026-11-07
 ETH,2026-03-04 Ethiopia's approach to use cases shows how to ground data governance in real-world priorities,,2026-10-19
 ETH,2026-10-23-xaf-missing-links-in-africa-s-digital-health-agenda,,2026-10-29
 ETH,2026-12-09-eth-medrafa-pharmacies-opentena-health-exchange,,2026-12-11
+GAB,2025-02-23-gab-gabon-digital-vers-une-acceleration-du-programme,,2026-12-27
 GAB,2025-10-24-gabon-2026-digital-budget-156pct,,2026-11-08
 GAB,2025-10-25-gab-sante-connectee-le-gabon-adopte-l-identifiant-unique-et-le-dossier-med,,2026-11-07
 GAB,2026-06-18-gabon-premier-pays-afrique-francophone-dhis2-tracker,,2026-10-19
@@ -199,6 +201,8 @@ MAR,2026-11-04-mar-hespress-wahbi-banks-electronic-payment-1834575,,2026-11-07
 MAR,2026-12-07-mar-lematin-proximity-digital-service-points,,2026-12-11
 MAR,2026-12-08-mar-le360-five-measures-digital-administration,,2026-12-11
 MAR,2026-12-18-laayoune-apebi-ai-public-procurement,,2026-12-23
+MAR,2026-12-23-mar-tax-data-matching-car-dealers,,2026-12-27
+MAR,2026-12-24-mar-dgsn-plateforme-api-pnr-royal-air-maroc,,2026-12-27
 MDG,2023-01-01-psrsis-2023-2027-msanp,,2026-10-19
 MDG,2025-05-22-mdg-madagascar-et-le-hisp-uio-s-associent-pour-lancer-l-initiative-numeriq,,2026-11-08
 MDG,2025-10-07-mtomady-dhis2-interoperability,,2026-10-19
@@ -325,6 +329,7 @@ SWZ,2026-05-01-eswatini-annual-results-report-2025-who,,2026-10-19
 SWZ,2026-05-21-critical-state-information-at-risk-in-9-govt-ministries,,2026-10-19
 SWZ,2026-05-28-swz-state-dept-health-service-delivery-cmis,,2026-10-19
 SWZ,2026-06-12-hmis-eswatini-cmis-elmis-integration,,2026-10-19
+SWZ,2026-07-22-mchumanisi-data-exchange-platform,,2026-12-27
 SWZ,2026-09-24-swz-positivenews-change-readiness-digital-eswatini,,2026-12-18
 SWZ,2026-10-29-swz-cmis-rollout-gains-momentum-as-trainers-get-equipped,,2026-11-21
 SWZ,2026-11-05-swz-the-rollout-of-the-cmis-inpatient-and-maternity-module-continues-to-ga,,2026-11-21
@@ -335,6 +340,7 @@ SYC,2025-08-01-seychelles-independent-hie-maturity-assessment,,2026-10-19
 SYC,2026-02-06-statehouse-sims-hospital-chennai,,2026-10-19
 SYC,2026-07-21-nation-sc-new-era-of-care,,2026-10-19
 SYC,2026-09-03-syc-africacdc-hie-interoperability-framework-consultants,,2026-10-19
+SYC,2026-10-30-syc-ai-to-support-permits-healthcare-and-fraud-detection-under-seychelles-50-million-digital-plan,,2026-12-27
 SYC,2026-11-11-syc-blue-economy-department-signs-mous-with-src-registration-div,,2026-12-23
 SYC,2026-11-27-syc-mecenr-and-nbs-strengthen-collaboration-on-climate-and-environmental-d,,2026-12-23
 TCD,2022-12-08-dhis2-tchad-systeme-information-sanitaire,,2026-10-19
@@ -365,6 +371,7 @@ TUN,2026-11-17-tun-foreign-trade-ministry-simplifies-procedures-via-electronic-s
 TUN,2026-11-20-tun-alchourouk-health-ministry-licensed-telemedicine-platform,,2026-11-21
 TUN,2026-11-27-tun-rne-cnfcpp-un-accord-pour-renforcer-la-formation-continue-en-tunisie,,2026-12-13
 TUN,2026-12-11-tun-conseil-ministeriel-transformation-numerique-administration,,2026-12-13
+TUN,2026-12-23-tun-ftusa-cni-douane-convention-interoperabilite,,2026-12-27
 TZA,2021-01-01-usaid-tza-digital-square-tanza-2021-digital-square-tanzania-pepfar-strengthening-capacity,,2026-10-19
 TZA,2023-10-30 A political economy analysis of strengthening health information system in Tanzania,,2026-10-19
 TZA,2025-07-01-annual-health-sector-performance-profile-report-2024,,2026-10-19
@@ -395,6 +402,7 @@ ZAF,2026-11-10-zaf-pmg-nw5534-dpsa-applicant-data-portal,,2026-11-15
 ZMB,2024-06-25-zmb-smartcare-disa-integration-live,,2026-10-19
 ZMB,2025-07-11-pap-lusaka-declaration-africa-digital-parliamentary-summit,,2026-10-19
 ZMB,2025-11-21-zambia-zm-core-fhir-implementation-guide,,2026-10-19
+ZMB,2026-12-24-zmb-s4d-national-health-intelligence-center-interoperability,,2026-12-27
 ZWE,2025-01-01-zwe-integration-and-interoperability-of-impilo-electronic-health-record-eh,,2026-10-19
 ZWE,2025-08-01-global-fund-zimbabwe-digital-health-case-study,,2026-10-19
 ZWE,2025-08-30-zwe-impilo-deployed-to-1-200-public-health-centres,,2026-11-21

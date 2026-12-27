@@ -56,3 +56,5 @@ LBR,005,services,inservice,revalued: underway,Stage 4c: one or a few services gi
 MLI,007,services,inservice,revalued: underway,Stage 4c: one or a few services give no count of ten or more online
 MOZ,014,services,inservice,revalued: underway,Stage 4c: one or a few services give no count of ten or more online
 CPV,006,services,inservice,revalued: underway,"Stage 4c: a portal listing seven tax and five customs services, some of them information or simulation, does not show ten or more completed online"
+CPV,007,services,inservice,revalued: underway,Stage 4c 2026-12-27: two tax and return applications are not ten or more services online
+UGA,009,services,inservice,revalued: underway,Stage 4c 2026-12-27: an app for submitting e-forms is not a count of ten or more services online

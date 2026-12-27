@@ -122,6 +122,8 @@ CIV,2025-09-11-cote-divoire-atelier-interoperabilite-sig-rsu-protection-sociale,
 CIV,2025-11-12-civ-l-oneci-et-la-sgci-scellent-un-partenariat-strategique-pour-une-authen,,2026-11-09
 CIV,2025-12-01-mosip-rewind-2025,,2026-11-08
 CIV,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
+CIV,2025-12-29-civ-signature-de-convention,,2026-12-27
+CIV,2026-01-01-civ-ci-identite,,2026-12-27
 CIV,2026-01-01-cote-divoire-world-bank-restructuring-paper-productive-social-safety-nets-p175594,,2026-10-19
 CIV,2026-02-10-civ-cote-d-ivoire-le-delai-de-delivrance-de-la-carte-nationale-d-identite,,2026-11-07
 CIV,2026-03-04-cinews-oneci-santegidio-enregistrement-naissances,,2026-12-17
@@ -172,6 +174,7 @@ COD,2025-07-30 DR Congo gives Singapore firm exclusive digital-ID rights (NTU-SB
 COD,2025-08-29-drc-digital-id-phased-deployment-contract-do-over-biometricupdate,,2026-10-19
 COD,2025-12-01-cod-note-de-plaidoyer-lever-les-blocages-et-renforcer-l-usage-du-mobile-mo,,2026-11-15
 COD,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
+COD,2026-01-01-cod-rdcpass,,2026-12-27
 COD,"2026-01-26 DRCPass digital ID priced at $97.1M, financing unclear",,2026-10-19
 COD,2026-01-26-cod-identification-numerique-97-1-millions-dinvestissements-pour-deployer,,2026-11-12
 COD,2026-05-01-cod-onip-id4africa-ecosysteme-identite-legale-rdc,,2026-10-19
@@ -240,6 +243,8 @@ CPV,2026-12-04-cpv-bcv-workshop-identidade-digital-eid,,2026-12-09
 CPV,2026-12-15-xwa-ecowas-biometric-id-travel-document-liberia,,2026-12-16
 DJI,2023-12-01-wb-reg-001-eastern-africa-regional-digital-integration-project,,2026-11-30
 DJI,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
+DJI,2026-01-01-dji-besoin-d-aide-mobile-id,,2026-12-27
+DJI,2026-01-01-dji-national-identity-credential,,2026-12-27
 DJI,2026-02-09-mobile-id-national-digital-identity-forum-lanation,,2026-10-19
 DJI,2026-02-10-mobile-id-biometric-launch-biometricupdate,,2026-10-19
 DJI,2026-02-10-mobile-id-launch-wearetech,,2026-10-19
@@ -257,6 +262,7 @@ DZA,2025-12-01-projet-loi-services-confiance-numeriques-apn-elmoudjahid,,2026-10
 DZA,2025-12-08-dza-algerie360-nin-rnaec-administrations,,2026-10-19
 DZA,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 DZA,2025-12-28-dza-algerie-quels-sont-les-grands-chantiers-du-ministere-de-linterieur-en,,2026-12-11
+DZA,2026-01-01-dza-l-arpce-par-les-chiffres-2025,,2026-12-27
 DZA,2026-02-17-dza-jo-2026-014-loi-26-02-services-confiance-identification-electronique,,2026-10-19
 DZA,2026-03-10-dza-prestataires-de-services-de-paiement-le-rappel-a-l-ordre-d-un-banquier,,2026-10-26
 DZA,2026-04-29-kyc-bank-of-algeria-new-instruction-elmoudjahid,,2026-10-19
@@ -279,6 +285,8 @@ EGY,2025-11-13 Egypt CBE launches Haweya national digital financial ID (eKYC),,2
 EGY,2025-12-18 Egypt targets full government automation and digital ID verification by 2026,,2026-10-19
 EGY,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 EGY,2026-03-10-egypt-moieg-pass-selfie-biometrics-pilot-biometricupdate,,2026-10-19
+EGY,2026-05-20-egy-digital-identity-app-launch,,2026-12-27
+EGY,2026-06-16-egy-upgraded-government-e-signature-data-centre,,2026-12-27
 EGY,2026-08-02-egy-your-guide-to-navigating-egypt-s-online-government-services,,2026-11-04
 EGY,2026-08-10-egypt-sim-reverification-operators-prosecution,,2026-10-19
 EGY,2026-08-12-egypt-privacy-chaos-sim-biometric-critique,,2026-10-19
@@ -308,6 +316,7 @@ EGY,2026-11-12-facephi-and-egypttrust-partner-on-digital-identity-and-fraud-prev
 EGY,2026-11-29-egy-fra-approves-two-companies-financial-technology,,2026-11-30
 EGY,2026-12-04-egy-fra-sandbox-extension-lumin-soft-azimut-epassport-ekyc,,2026-12-09
 EGY,2026-12-23-egy-fra-market-maker-robo-advisor-ekyc,,2026-12-25
+EGY,2026-12-24-egy-fra-four-companies-fintech-approval,,2026-12-27
 EGY,2026-12-24-egy-fra-four-fintech-approvals-ekyc,,2026-12-25
 ERI,2018-09-26-eritrea-national-id-card-ecoi,,2026-10-19
 ERI,2024-10-17-eritrea-embassy-national-id,,2026-10-19
@@ -513,6 +522,7 @@ KEN,2026-05-28-ken-project-profile-the-in-between-lives-of-the-double-registered
 KEN,2026-06-15-expands-digital-id-minors-health-biometricupdate,,2026-10-19
 KEN,2026-06-19-kenya-starlink-25000-subscribers,,2026-10-19
 KEN,2026-06-21-ken-safaricom-backed-firm-assembles-700-000-devices-in-a-year,,2026-11-07
+KEN,2026-06-27-ken-murkomen-govt-to-roll-out-digital-maisha-card-as-birth-certificate-ser,,2026-12-27
 KEN,2026-07-18-kenya-crvs-national-id-integration-egmrg,,2026-10-19
 KEN,2026-08-25-ken-mahakama-kuu-yapiga-breki-matumizi-ya-maisha-card,,2026-11-10
 KEN,2026-08-29-newtimes-africanenda-regulatory-wall,,2026-10-19
@@ -561,6 +571,7 @@ LBR,2025-06-17-lbr-government-extends-national-id-deadline-to-august-31,,2026-11
 LBR,2025-06-20-lbr-flawed-expensive-and-slow-house-turns-heat-on-national-id-chief,,2026-11-13
 LBR,2025-06-24-lbr-liberian-banks-no-longer-require-national-id-card-says-cbl-and-nir,,2026-11-10
 LBR,2025-07-09 Liberia appoints steering committee for NBIS rollout by April 2026,,2026-10-19
+LBR,2025-07-09-lbr-liberia-president-boakai-appoints-kofi-woods-to-lead-biometric-id-roll,,2026-12-27
 LBR,2025-08-21-lbr-lra-trains-staff-on-new-digital-tax-payment-system,,2026-10-27
 LBR,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 LBR,2026-02-16-liberia-fia-cbl-directive-additional-cdd-measures-non-resident,,2026-10-19
@@ -596,6 +607,7 @@ LBY,2026-01-01-lby-the-central-bank-of-libya-s-national-strategy-for-acceleratin
 LBY,2026-02-19-lby-cbl-circular-6-2026-direct-foreign-remittances-arabic,,2026-10-27
 LBY,2026-02-19-lby-circular-6-2026-instructions-for-regulating-direct-foreign-remittances,,2026-10-27
 LBY,2026-04-19-gia-cbl-level-3-biometric-digital-identity-ekyc,,2026-10-19
+LBY,2026-07-01-lby-the-general-authority-for-information-reviews-its-national-vision-for,,2026-12-27
 LBY,2026-07-09-gia-ly-ndex-ly-dnid-aml-information-exchange-workshop,,2026-10-19
 LBY,2026-11-05-lby-wahda-bank-picks-backbase-for-digital-banking,,2026-11-07
 LSO,2011-03-21-lesotho-national-identity-cards-act-2011,,2026-10-19
@@ -765,8 +777,10 @@ MWI,2026-01-09-mwi-nris-servers-relocation-data-centre,,2026-10-19
 MWI,2026-01-19-mwi-malawi-moves-to-curb-mobile-fraud,,2026-11-09
 MWI,2026-02-01-mwi-undp-idt4m-annual-report-2025,,2026-10-19
 MWI,2026-02-01-national-registration-bureau-malawi,,2026-10-19
+MWI,2026-03-24-mwi-digital-malawi-acceleration-project-dmap-stakeholder-engagement-worksh,,2026-12-27
 MWI,2026-04-15-mwi-reserve-bank-of-malawi-sets-digital-payments-vision-but-execution-will,,2026-10-26
 MWI,2026-05-20-mwi-malawi-launches-data-sharing-app-for-social-registry,,2026-11-15
+MWI,2026-05-24-mwi-nrb-innovation-set-to-transform-banking-through-digital-identity-verif,,2026-12-27
 MWI,2026-06-18-finmark-trust-cross-border-dpi-sadc,,2026-10-19
 MWI,2026-07-13-mwi-undp-digital-innovation-egovernment-recognition,,2026-10-19
 MWI,2026-08-17-malawi-nrb-registration-fees-e-kyc,,2026-10-19
@@ -878,6 +892,7 @@ NGA,2026-04-21-cbn-ncc-tirms-telecom-data-banks,,2026-10-19
 NGA,2026-05-15-nga-vanguard-nimc-enrols-206000-refugees-idps,,2026-10-19
 NGA,2026-06-13-nga-thisdaylive-katsina-dpi-ngf-readiness-ikatsina,,2026-11-11
 NGA,2026-06-14-nga-nimc-dismisses-claims-nigeria-lacks-functional-national-identity-datab,,2026-12-11
+NGA,2026-06-18-nga-download-your-nin-slip-on-ninauth,,2026-12-27
 NGA,2026-07-01-nga-the-nimc-act-2026-explained-what-nigeria-s-new-identity-law-means-for,,2026-11-08
 NGA,2026-07-12 Agric Ministry adopts NIMC identity system to verify genuine farmers,,2026-10-19
 NGA,2026-07-13-nga-fg-revives-digital-postcode-after-20-years-begins-nin-integration,,2026-11-25
@@ -939,6 +954,7 @@ NGA,2026-12-19-nga-nimc-bags-three-servicom-awards-moves-to-build-ai-driven-iden
 NGA,2026-12-23-wacren-bonafid-shared-identity-service,,2026-12-25
 NGA,2026-12-24-nga-nccide-phone-theft-fake-websites,,2026-12-25
 NGA,2026-12-24-nga-tighten-the-net-on-cybercrime,,2026-12-25
+NGA,2026-12-25-nga-airport-v-pass-deadline-uncertainty,,2026-12-27
 RWA,2023-06-14-rwanda-sdid-law-029-2023,,2026-10-19
 RWA,2024-08-09 Regulation Governing SIM Card Registration in Rwanda (RURA No.18-2024),,2026-10-19
 RWA,"2024-09-17 Rwanda conducts pilot to implement biometric SIM registration, verification",,2026-10-19
@@ -987,6 +1003,7 @@ SDN,2026-01-29 How to build trust alongside Sudan's digital identity system,,202
 SDN,2026-02-02 Sudan's planned national digital ID could strengthen recovery push - Experts,,2026-10-19
 SDN,2026-02-16-sdn-national-id-card-resumes-in-safe-states,,2026-11-01
 SDN,2026-04-14-sdn-sudani-fintech-officially-launches-sah-platform,,2026-11-09
+SDN,2026-04-28-sdn-sudapass-apps-on-google-play,,2026-12-27
 SDN,2026-05-21 Sudan launches national digital identity SUDAPASS (SUNA),,2026-10-19
 SDN,2026-05-21-sudan-launches-sudapass-digital-id,,2026-10-19
 SDN,2026-08-15-sudan-bankers-kyc-financial-inclusion-flexibility,,2026-10-19
@@ -1050,6 +1067,7 @@ SLE,2026-07-30-natca-phase-out-unregistered-sims-link-national-id,,2026-10-19
 SLE,2026-08-05-government-unveils-multi-agency-strategy-to-tackle-rising-cyber-fraud,,2026-10-19
 SLE,2026-08-05-minister-salima-bah-intensifies-fight-against-mobile-money-fraud,,2026-10-19
 SLE,2026-08-07-ncra-chief-urges-identity-first-approach-to-sierra-leones-digital-public-infrastructure,,2026-10-19
+SLE,2026-08-07-sle-sierra-leone-must-build-dpi-on-legal-identity-and-institutional-collab,,2026-12-27
 SLE,2026-08-09-sierra-leone-citizens-barray-national-id-cost-critique,,2026-10-19
 SLE,2026-08-20-sierra-leone-validates-mobile-digital-fraud-roadmap,,2026-10-19
 SLE,2026-09-17-itweb-africa-sierra-leone-ai-deepfake-awareness-campaign,,2026-10-19
@@ -1074,6 +1092,7 @@ SOM,2025-07-29-somalia-cbs-kyc-id-verification-banking,,2026-10-19
 SOM,2025-08-17-som-somalia-launches-danabeysan-digital-signature-system-to-streamline-gov,,2026-10-23
 SOM,2025-11-03-som-elections-are-about-data-somalia-s-one-person-one-vote-dilemma,,2026-11-04
 SOM,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
+SOM,2026-01-01-som-eaqoonsi,,2026-12-27
 SOM,2026-01-01-som-id4africa-somali-digital-identity-playbook,,2026-10-19
 SOM,2026-01-01-somalia-nira-authentication,,2026-10-19
 SOM,2026-04-01-som-4-3-access-to-services,,2026-11-08
@@ -1084,6 +1103,7 @@ SOM,2026-05-29-somalia-govstack-high-school-certificate-system,,2026-10-19
 SOM,2026-08-30-somalia-payroll-nira-id-database-link,,2026-10-19
 SOM,2026-09-01-som-somalia-to-link-government-payroll-to-national-id-system-in-bid-to-tig,,2026-12-04
 SOM,2026-09-16-som-undp-somalia-pakistan-digital-identity-dpi-cooperation,,2026-10-19
+SOM,2026-10-07-som-nira-participates-in-world-bank-scaled-up-project-closing-ceremony,,2026-12-27
 SOM,2026-10-19-som-biometricupdate-halmeel-unified-platform-national-id,,2026-10-19
 SOM,2026-10-28-som-halmeel-can-somalia-build-a-connected-digital-government,,2026-11-01
 SOM,2026-11-02-somalia-puts-hubiye-national-id-verification-platform-into-o,,2026-11-03
@@ -1138,6 +1158,7 @@ SWZ,2026-01-01-swz-cbe-market-conduct-consumer-protection-unit,,2026-10-19
 SWZ,2026-01-30-disconnected-to-integrated-eswatini-healthcare-systems,,2026-10-19
 SWZ,2026-02-22-home-affairs-resumes-id-card-production,,2026-10-19
 SWZ,2026-02-23-id-card-services-resume,,2026-10-19
+SWZ,2026-02-26-swz-eswatini-financial-sector-unites-to-shield-economy-from-global-crime,,2026-12-27
 SWZ,2026-03-31-hmis-eswatini-cmis-dhis2-integration,,2026-10-19
 SWZ,2026-05-13-swz-deltapay-secures-full-mobile-money-licence,,2026-11-13
 SWZ,2026-06-12-hmis-eswatini-cmis-elmis-integration,,2026-10-19
@@ -1172,6 +1193,7 @@ TCD,2025-12-09-tcd-le-coc-tchad-et-la-dgddi-signent-un-protocole-d-accord,,2026-
 TCD,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 TCD,2026-04-08-tcd-cooperation-bilaterale-le-tchad-et-le-niger-scellent-un-accord-histori,,2026-12-02
 TCD,2026-05-09-tchadinfos-anats-airtel-partenariat-securisation-donnees,,2026-10-19
+TCD,2026-06-01-tcd-ansice,,2026-12-27
 TCD,2026-06-08-cmr-cameroun-tchad-les-douanes-se-concertent-pour-aplanir-les-difficultes,,2026-12-02
 TCD,2026-09-07-cmr-beac-lays-foundation-for-interoperable-payments-across-central-africa,,2026-11-30
 TCD,2026-10-20-xwa-benin-ghana-and-rwanda-take-major-step-towards-africas-single-digital,,2026-10-21
@@ -1199,6 +1221,7 @@ TUN,2024-08-15-tun-tunisia-asks-operators-to-deactivate-unidentified-sim-cards,,
 TUN,2025-03-01 Tunisia drives digitization agenda forward while navigating risks,,2026-10-19
 TUN,2025-03-19 E-Houwiya - A Milestone in Tunisia's Digital Transformation Roadmap 2025 (ID Tech),,2026-10-19
 TUN,2025-08-30-tun-panafrican-payment-and-settlement-system-papss-une-necessaire-adhesion,,2026-10-27
+TUN,2025-12-16-tun-independent-assurance-report,,2026-12-27
 TUN,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 TUN,2026-02-13-jort-019-declaration-existence-societes-distance,,2026-10-19
 TUN,2026-04-27-africanmanager-national-business-register-digital,,2026-10-19
@@ -1228,6 +1251,7 @@ TZA,2026-09-02-tza-nida-yazindua-kampeni-ya-kipo-chukua-kamilisha-safari-yako,,2
 TZA,2026-09-07-thecitizen-bot-creditinfo-local-fraud-identity-kyc,,2026-10-19
 TZA,2026-09-10-thecitizen-tanzania-tighter-sim-registration-cyber-fraud,,2026-10-19
 TZA,2026-09-14-gsma-refugee-women-digital-inclusion-biometricupdate,,2026-10-19
+TZA,2026-09-16-tza-mwananchi-nida-yaondoa-kikwazo-cha-umri-namba-kuunganisha-huduma,,2026-12-27
 TZA,2026-09-17-tza-dailynews-unclaimed-ids-law-in-offing,,2026-10-19
 TZA,2026-10-02-tza-dailynews-who-protects-your-privacy-pdpc,,2026-10-19
 TZA,2026-10-22-tza-nida-produces-23-718-060-identification-numbers-21-526-594-national-identit,,2026-10-26
@@ -1255,10 +1279,12 @@ UGA,2024-11-15-uga-dissemination-of-the-electronic-know-your-customer-evaluation
 UGA,2025-03-12-uga-pdpo-decision-061-2024-simbwa-v-chipper,,2026-11-01
 UGA,2025-05-01-uga-digitally-trusted-uganda,,2026-10-23
 UGA,2025-09-02-uga-ursb-s-digital-transformation-enhances-service-access-and-transparency,,2026-10-24
+UGA,2025-10-29-uga-introducing-ugpass-uganda-s-unified-trust-services-platform,,2026-12-27
 UGA,"2025-11-11 URA Launches Tax Filing Season, Announces Shift from TIN to NIN",,2026-10-19
 UGA,2025-11-12-ura-shift-from-tin-to-nin,,2026-10-19
 UGA,2025-12-01-mosip-rewind-2025,,2026-11-08
 UGA,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
+UGA,2026-01-01-uga-ugpass,,2026-12-27
 UGA,2026-05-14-uga-connected-but-not-included-is-owning-a-mobile-phone-enough-to-enter-th,,2026-11-13
 UGA,2026-05-21-tgo-direction-for-open-source-dpi-sustainability-local-ownership-establish,,2026-11-08
 UGA,2026-07-23-uganda-crackdown-telecoms-vandalism,,2026-10-19
@@ -1320,6 +1346,7 @@ ZAF,2026-02-09-zaf-home-affairs-r10-id-fee-is-forcing-companies-to-rethink-ident
 ZAF,2026-03-09-zaf-home-affairs-on-first-bank-branches-go-live-under-new-digital-partners,,2026-11-09
 ZAF,2026-03-24-zaf-home-affairs-allays-fears-over-digital-id-security,,2026-11-08
 ZAF,2026-04-15-zaf-huge-win-for-home-affairs-after-6-500-fee-increase,,2026-11-09
+ZAF,2026-05-08-zaf-ceo-themba-matlou-20th-anniversary-engagement-with-national-press-club,,2026-12-27
 ZAF,2026-05-18-parliamentary-question-nw1941-sassa-biometric-verification,,2026-10-19
 ZAF,2026-06-18-finmark-trust-cross-border-dpi-sadc,,2026-10-19
 ZAF,2026-07-07-biometric-case-management-migration,,2026-10-19
@@ -1362,6 +1389,7 @@ ZMB,2024-08-28-zmb-zambia-gets-100m-world-bank-grant-and-mosip-boost-for-digital
 ZMB,2025-01-17 Zambia Advances Digital ID System with MOSIP Training for Healthcare Integration,,2026-10-19
 ZMB,2025-01-21-zmb-zambia-issues-general-procurement-notice-for-digital-id-trust-services,,2026-10-23
 ZMB,2025-04-11 Zambia commences nationwide mobile campaign for issuance of 3.5M ID documents,,2026-10-19
+ZMB,2025-07-22-zmb-smart-zambia-revolutionizes-digital-identity-with-new-ekyc-system,,2026-12-27
 ZMB,"2025-08-26 SADC regional DPI initiative supports KYC, digital ID interoperability across 16 countries",,2026-10-19
 ZMB,2025-10-30-zambia-ethiopia-digital-id-cooperation-wb-blog,,2026-10-19
 ZMB,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
