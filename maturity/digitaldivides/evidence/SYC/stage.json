@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "ruralaccess",
-      "stage": "no evidence",
-      "programme": "",
+      "stage": "2",
+      "programme": "underway",
       "measured": "",
       "narrow": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found says whether rural areas are being connected or how far rural internet use lags urban.",
-      "note": "No row is held on a rural connectivity programme or on the rural and urban gap.",
-      "as_at": "2026-10-30"
+      "stage_sources": "SYC-001",
+      "gaps": "No source says sites or people have been connected, or gives internet use in rural and urban areas.",
+      "note": "The 2026-2031 digital strategy plans satellite coverage for the outer islands, so a programme is being prepared. Nothing is connected under it, so not 3.",
+      "as_at": "2026-12-28"
     }
   ]
 }

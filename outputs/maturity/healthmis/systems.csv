@@ -63,6 +63,7 @@ COD,Logimev,DR Congo,other,,,,2026-11-21-cod-sante-la-cnss-engage-1-5-million-po
 COG,DHIS-2,Congo,hmis,DHIS2,Ministère de la Santé et de la Population,52 health districts to central,2022-08-12-cog-santetropicale-formation-cadres-dhis2
 COG,Systeme d'Information Communautaire (SIC),Congo,other,,Ministry of Health and Population,,2026-10-28-cog-talangai-lancement-de-la-formation-des-relais-communautaires-sur-lutil
 COG,DHIS2,Congo,hmis,DHIS2,,,2024-11-04-cog-selection-d-un-cabinet-international-pour-la-formation-de-52-gestionna
+COG,DHIS2,Congo,hmis,DHIS2,,,2026-12-26-cog-evaluation-systeme-open-msupply
 COM,DHIS2,Comoros national HMIS,hmis,DHIS2,Ministry of Health,national,2026-07-01-dhis2-comores-climate-health-country-profile
 COM,DHIS2 Climate & Health instance,Comoros,other,DHIS2,Ministry of Health,testing instance,2026-07-01-dhis2-comores-climate-health-country-profile
 COM,DHIS2,Comoros national DHIS2 platform,hmis,DHIS2,Ministry of Health,facility,2025-10-31-dhis2-comores-supply-chain-management-open-msupply
@@ -156,6 +157,7 @@ KEN,National Logistics Management Information System,Kenya,hmis,,Ministry of Hea
 KEN,National Authentication and Traceability System,Kenya,other,,Pharmacy and Poisons Board / Digital Health Agency,,2026-12-08-ken-court-halts-digital-pharma-tracking-rules
 KEN,Practice 360,Kenya,other,,,,2026-12-08-ken-court-halts-digital-pharma-tracking-rules
 KEN,Facility 360,Kenya,other,,,,2026-12-08-ken-court-halts-digital-pharma-tracking-rules
+KEN,Health Management Information System (new),Kenya,other,,Digital Health Agency,,2026-12-21-ken-sha-hospitals-without-new-contracts-stop-admitting-patients
 LBR,HMIS/DHIS2 at its national health data warehouse,Liberia,hmis,DHIS2,Ministry of Health,,2025-12-09-state-lbr-afghs-data-systems-2025-record
 LBR,eIDSR/IDSR,Liberia,other,,,,2025-12-09-state-lbr-afghs-data-systems-2025-record
 LBR,mSupply,Liberia,other,,,,2025-12-09-state-lbr-afghs-data-systems-2025-record
@@ -337,6 +339,7 @@ ZMB,SmartCare,Zambia,other,,Ministry of Health,,2025-11-21-zambia-zm-core-fhir-i
 ZMB,SmartCare Pro,SmartCare Pro,other,,Ministry of Health with SMART Zambia Institute,,2024-08-15-zmb-szi-smartcare-pro-400-facilities
 ZMB,MORE-ZM,Zambia,other,DHIS2,CDC-supported implementing partners,,2026-07-01-zmb-leveraging-a-dhis2-based-ecosystem-to-improve-health-data-management-a
 ZMB,openIMIS integrated Management Information System,Zambia,other,openIMIS,National Health Insurance Management Authority,,2026-12-11-zmb-nhima-openimis-integrated-health-insurance-mis
+ZMB,DHIS2,DHIS2,other,DHIS2,,,2026-12-24-zmb-s4d-national-health-intelligence-center-interoperability
 ZWE,DHIS2,Zimbabwe,hmis,DHIS2,Ministry of Health and Child Care,national and sub-national,2025-08-01-global-fund-zimbabwe-digital-health-case-study
 ZWE,Impilo,Zimbabwe,other,,Government of Zimbabwe,"1,254 health facilities",2025-08-01-global-fund-zimbabwe-digital-health-case-study
 ZWE,DHIS2,Zimbabwe,hmis,DHIS2,,,2025-01-01-zwe-integration-and-interoperability-of-impilo-electronic-health-record-eh

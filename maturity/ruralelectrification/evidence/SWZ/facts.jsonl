@@ -3,3 +3,5 @@
 {"n": 52, "slug": "2026-10-08-world-development-indicators-selection-2026-11-10", "facts": [], "systems": [], "note": "Lines give national and urban access, not rural access, which is what the study assesses.", "claims": {"wdi-2b26fd2f94": "nothing: national figure, study assesses rural access", "wdi-01907e93ea": "nothing: urban figure, study assesses rural access"}}
 {"n": 77, "slug": "2026-03-05-swz-ministry-of-ict-ezulwini-youth-digital-skills-graduation", "facts": [], "systems": [], "note": "The document states nothing this study asks."}
 {"n": 78, "slug": "2026-03-05-swz-youth-graduate-from-digital-skills-programme", "facts": [], "systems": [], "note": "The document states nothing this study asks."}
+{"n": 89, "slug": "2026-10-27-xaf-cloudflare-q3-2026-internet-disruption-summary", "facts": [], "systems": [], "note": "No rural electricity access figure."}
+{"n": 90, "slug": "2026-10-01-2026-iiag-scorecard-eswatini", "facts": [], "systems": [], "note": "Energy access index score only; no rural electricity share."}

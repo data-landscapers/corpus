@@ -282,6 +282,7 @@ GHA,GhIPSS,Ghana,other,,Bank of Ghana subsidiary,,2024-05-03-gha-moving-funds-fr
 GHA,Ghana Interbank Payment and Settlement Systems (GhIPSS),Ghana,oversight,,,,2026-12-08-gha-interbank-momo-interoperability-prolonged-disruption
 GHA,Ghana Interbank Payment and Settlement Systems (GhIPSS),GhIPSS,other,,,,2026-12-08-gha-gcb-fidelity-restore-digital-banking-services
 GHA,Central payment switch,central payment switch,other,,,,2026-12-09-gha-banks-cyber-overhaul-ai-driven-breach
+GHA,GhIPSS,GhIPSS,other,,,,2026-12-27-what-the-november-cyber-attacks-mean-for-ghanas-fintech-ecosystem-ii
 GIN,WARDIP,Guinea,other,legal reform project,BCRG / World Bank,,2026-07-31-guinee-bcrg-projets-reformes-dsmp
 GIN,RTGS,Guinea,other,gross settlement,BCRG,,2026-07-31-guinee-bcrg-projets-reformes-dsmp
 GIN,PAPSS,Guinea,other,Afreximbank,Afreximbank,no transactions yet,2026-07-31-guinee-bcrg-projets-reformes-dsmp
@@ -788,6 +789,7 @@ UGA,National Payments Switch,Uganda,other,,Bank of Uganda,,2026-01-30-uga-why-wi
 UGA,PAPSS,Uganda,oversight,,Afreximbank,,2026-12-16-regional-kcb-uganda-papss-launch
 UGA,Pan-African Payment and Settlement System (PAPSS),Uganda,other,,,,2026-12-17-uga-ecofin-kcb-uganda-papss
 UGA,East African Payment System,Uganda,oversight,,,,2026-12-21-eac-south-sudan-prepares-east-african-payment-system
+UGA,"Inter-switch between telecoms, banks and other financial institutions",Uganda (in procurement),other,,government,national,2026-12-28-uga-who-protects-us-when-digital-banking-fails
 ZAF,National Payment System Act / proposed NPS Bill,South Africa,oversight,,SARB,,2026-09-28-zaf-asapp-payment-challengers-proposals-payshap-interchange
 ZAF,PayInc,South Africa,oversight,automated clearing house,SARB (50%) and banks,,2026-08-01-no-plans-to-add-non-banks-to-payinc-shareholding-kganyago
 ZAF,PayShap,South Africa,other,real-time payments,,,2026-08-01-no-plans-to-add-non-banks-to-payinc-shareholding-kganyago

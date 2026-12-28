@@ -1,15 +1,16 @@
 {
- "iso3": "SYC",
- "cells": [
-  {
-   "sub_indicator": "use",
-   "stage": "4",
-   "users": "estimate:87.8",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "SYC-005",
-   "gaps": "The latest figure, 87.8 per cent for 2024, is below 95 per cent.",
-   "note": "Counted from the four questions by study-ladder-internetusage.py."
-  }
- ]
+  "iso3": "SYC",
+  "cells": [
+    {
+      "sub_indicator": "use",
+      "stage": "4",
+      "users": "survey:88",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "SYC-007",
+      "gaps": "The latest figure, 88 per cent for 2024, is below 95 per cent.",
+      "note": "The government's Digital and AI Strategy gives 88 per cent of the population using the internet in 2024 (SYC-007), preferred to the ITU estimate of 87.8, so 4. It is below 95 per cent, so not 5.",
+      "as_at": "2026-12-28"
+    }
+  ]
 }

@@ -202,3 +202,6 @@
 {"n": 674, "slug": "2026-12-24-bcs-yonas-maru-east-west-fibre-corridors", "facts": [], "systems": [], "note": "No data centre mentioned."}
 {"n": 678, "slug": "2026-08-01-zaf-firstcoreai-launches-a-sovereign-ai-factory-in-south-africa", "facts": [], "systems": [{"system": "FirstNet data centre", "country_label": "South Africa", "class": "datacentre", "platform": "", "owner": "FirstNet", "tiers": ""}], "note": "FirstNet is said to own the infrastructure, but the document does not state who owns FirstNet or whether that is in-country."}
 {"n": 679, "slug": "2025-06-20-zaf-a-new-era-of-accessible-high-performance-computing-at-uct", "facts": [], "systems": [], "note": "UCT's data centre is not said to be for hire."}
+{"n": 681, "slug": "2026-12-28-zaf-data-centres-water-electricity-dirtbag", "facts": [], "systems": [], "note": "No data centre, owner or state hosting is named."}
+{"n": 682, "slug": "2026-12-28-africas-leverage-in-the-race-to-build-its-ai-infrastructure", "facts": [], "systems": [], "note": "Africa Data Hub is only announced."}
+{"n": 683, "slug": "2026-12-28-uae-leads-middle-east-push-to-develop-ai-in-africa", "facts": [], "systems": [], "note": "No nationally owned data centre stated."}

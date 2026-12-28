@@ -47,6 +47,7 @@ BEN,2025-02-07-wearetech-benin-explores-starlink,,2026-10-19
 BEN,2025-05-06-gha-csquared-lagos-accra-terrestrial-fibre,,2026-10-19
 BEN,2025-05-13-cotonou-accueille-smsi20,,2026-10-19
 BEN,2025-06-30-techafricanews-benin-fon-voice-ai-lab,,2026-10-19
+BEN,2025-11-28-ben-benin-cuts-2026-digital-budget-but-prioritizes-ai-broadband-rollout,,2026-12-28
 BEN,2026-03-03-ben-iaso-georegistre-carte-sanitaire,,2026-10-19
 BEN,2026-05-19-civ-ustda-vanu-west-africa-wireless-feasibility,,2026-11-21
 BEN,2026-08-10-ben-benin-journee-de-l-etat-civil-et-des-statistiques-de-l-etat-civil-2026,,2026-11-10
@@ -135,6 +136,7 @@ CIV,2024-11-11-crs-6-2024040234-2024-undp-formulation-of-a-programme-to-support-
 CIV,2024-11-11-iati-xm-dac-6-4-013045-01-0-undp-formulation-of-a-programme-to-support-the-digital-secto,,2026-11-07
 CIV,2024-11-20-civ-assemblee-nationale-de-cote-d-ivoire-abidjan-le-20-novembre-2024-proje,,2026-10-24
 CIV,2024-11-28-civ-ansut-sutel-2024-fonds-service-universel-digitalmag,,2026-10-19
+CIV,2024-12-06-civ-projet-de-budget-2025,,2026-12-28
 CIV,2025-02-27-civ-gggi-koica-launch-genie-initiative-digital-skills,,2026-11-11
 CIV,2025-04-04-civ-ansut-rnhd-pilier-transformation-numerique,,2026-11-05
 CIV,2025-05-19-civ-aip-le-gouvernement-mise-sur-des-projets-structurants-pour-ancrer-lint,,2026-12-24
@@ -192,6 +194,7 @@ CMR,2025-07-11-cmr-connectivite-rurale-le-cameroun-engage-la-phase-operationnell
 CMR,2025-07-11-cmr-numerique-pour-tous-le-cameroun-valide-sa-strategie-nationale-de-servi,,2026-11-01
 CMR,2025-08-21-cmr-minette-libom-li-likeng-lafrique-centrale-doit-batir-un-marche-numeriq,,2026-11-29
 CMR,2025-11-09 Cameroon aims to connect 328 rural communities by 2028 (PATNUC),,2026-10-19
+CMR,2026-02-26-cmr-telecoms-avec-1-000-km-de-fibre-optique-non-deployee-le-cameroun-manqu,,2026-12-28
 CMR,2026-05-19-uga-independent-starlink-licence,,2026-10-19
 CMR,2026-07-31-cmr-intelligence-artificielle-le-virage-a-ne-pas-manquer,,2026-12-11
 CMR,2026-09-28-cmr-cdhc-declaration-journee-acces-universel-information,,2026-10-19
@@ -263,6 +266,8 @@ COD,2026-12-16-cod-fizi-kivumedia-coupures,,2026-12-19
 COD,2026-12-21-cod-moyophone-usine-telephones-maluku,,2026-12-23
 COD,2026-12-23-cod-3000-sites-connectivite-rurale,,2026-12-25
 COD,2026-12-25-rtr-beni-boji-retablir-reseaux-baraka-fizi,,2026-12-27
+COD,2026-12-28-cod-3000-sites-telecoms-ruraux-2030,,2026-12-28
+COD,2026-12-28-cod-nkamba-connectivite-rurale-fdsu,,2026-12-28
 COG,2023-12-29-cog-2024-cst-fasuce,,2026-10-19
 COG,2024-04-23-cog-186-sites-telecoms-ruraux-investissement-orbit,,2026-10-19
 COG,2024-08-30-cog-le-secteur-du-numerique-au-congo-brazzaville,,2026-11-05
@@ -485,6 +490,7 @@ GHA,2026-12-23-xaf-dont-copy-west-build-africas-child-safety-rules-around-share,
 GHA,2026-12-26-gha-kpembe-community-wifi,,2026-12-27
 GIN,2024-06-28-gin-l-acces-a-l-energie-un-levier-pour-accelerer-la-realisation-des-object,,2026-11-15
 GIN,2024-12-17-ansut-roa-bn-assemblee-generale-constitutive-conakry,,2026-10-19
+GIN,2024-12-21-gin-ntic-en-guinee-sdin-et-sdan-deux-importants-documents-valides,,2026-12-28
 GIN,2025-06-26-gin-mosaiqueguinee-grand-prix-ansuten-2eme-edition,,2026-12-18
 GIN,2025-06-30-gin-guinea-launch-of-lonnin-fanka-to-bridge-digital-divide-and-train-youth,,2026-11-01
 GIN,2025-07-22-mediaguinee-ansuten-rural-coverage-2030,,2026-10-19
@@ -499,10 +505,12 @@ GIN,2026-04-27-gin-avis-a-manifestations-d-interet-revision-et-actualisation-du-
 GIN,2026-07-09-gin-guinee-orange-appele-a-ameliorer-la-qualite-de-service-et-la-couvertur,,2026-11-10
 GIN,2026-07-09-guinea-urges-orange-improve-service-coverage,,2026-10-19
 GIN,2026-08-10-conversation-starlinkisation-afrique,,2026-10-19
+GIN,2026-10-01-gin-infrastructures-strategiques-souverainete-numerique-en-guinee,,2026-12-28
 GIN,2026-10-07-gin-renforcement-des-capacites-a-l-usage-du-numerique-l-ansuten-lance-la-q,,2026-11-01
 GIN,2026-10-29-gin-fratel-2026-a-conakry-la-guinee-au-cur-du-defi-de-la-connectivite-nume,,2026-11-01
 GIN,2026-10-30-gin-cloture-du-24e-fratel-a-conakry-patricia-amand-prend-les-renes-du-rese,,2026-11-01
 GIN,2026-10-30-gin-communiqu-24e-runion-annuelle-du-rseau-francophone-de-la-rgulation-des,,2026-11-03
+GIN,2026-11-01-gin-declaration-de-la-republique-de-guinee-a-la-conference-de-plenipotenti,,2026-12-28
 GIN,2026-11-02-gin-connectivit-en-afrique-la-24e-runion-du-fratel-explore-les-grands-dfis,,2026-11-03
 GIN,2026-11-19-gin-sante-numerique-en-guinee-des-experts-alertent-sur-les-failles-et-le-stockage-des-donnees-medicales,,2026-11-21
 GIN,2026-12-06-gin-couverture-internet-205-quartiers-hors-reseau,,2026-12-09
@@ -542,6 +550,7 @@ GNQ,2026-12-02-xaf-starlink-s-expansion-across-30-african-countries-sparks-debat
 KEN,2023-01-01-ken-ca-universal-service-fund-strategy-2023-2027,,2026-10-19
 KEN,2023-11-11-ken-gov-t-launches-phase-4-5-of-the-last-mile-county-connectivity-project,,2026-11-05
 KEN,2024-01-01-crs-302-2024012687-2024-reverse-trade-mission-bridging-the-digital-divide,,2026-11-07
+KEN,2024-03-20-ken-state-unveils-sh10b-plan-to-expand-broadband-access,,2026-12-28
 KEN,2024-06-01-ken-kippra-leveraging-digitalization-public-service-delivery,,2026-11-11
 KEN,2024-08-27-ken-bayobab-kenya-to-boost-connectivity-with-mombasa-to-malaba-fibre-proje,,2026-11-10
 KEN,2024-09-14-ken-ca-to-lay-2-500km-of-fibre-accross-19-counties,,2026-11-01
@@ -619,6 +628,8 @@ KEN,2026-12-20-ken-cioafrica-china-britain-ai-skills,,2026-12-23
 KEN,2026-12-20-ken-fcdo-grant-atu-ai-training-kenya,,2026-12-23
 KEN,2026-12-20-ken-tehrantimes-iran-kenya-ict-committee,,2026-12-23
 KEN,2026-12-22-ken-kdeap-ksh26bn-tenders-courts-marriage-prisons,,2026-12-23
+KEN,2026-12-26-tiaty-administrator-goes-back-to-class-to-sharpen-digital-skills,,2026-12-28
+KEN,2026-12-28-the-return-on-investment-of-tech-training-in-africa-depends-on-what-ha,,2026-12-28
 LBR,2024-01-24-lbr-csquared-350km-backbone-civ-guinea-borders,,2026-10-19
 LBR,2024-05-01-lbr-official-launch-of-the-10k-youth-digital-transformation-project,,2026-11-01
 LBR,2024-07-23-lbr-digital-skills-crucial-for-liberias-future,,2026-11-15
@@ -649,6 +660,7 @@ LBY,2023-12-13-lby-eutelsat-oneweb-signs-multi-million-dollar-exclusive-distribu
 LBY,2025-12-05-lby-libya-tunisia-to-strengthen-digital-tech-transformation-cooperation,,2026-11-29
 LBY,2026-09-23-lby-lack-of-digital-accessibility-and-its-impact-on-persons-with-disabilit,,2026-11-02
 LBY,2026-10-01-2026-iiag-scorecard-libya,,2026-12-23
+LBY,2026-11-01-lby-libya-pp-26,,2026-12-28
 LBY,2026-11-15-xaf-nineteen-african-countries-race-for-itu-council-seats,,2026-11-21
 LBY,2026-12-14-lby-undp-human-development-age-of-digitalization,,2026-12-16
 LBY,2026-12-24-xna-escwa-arab-digital-government-leaders,,2026-12-27
@@ -676,6 +688,7 @@ MAR,2024-10-10-mar-evaluation-actuelle-du-tribunal-numerique-au-maroc,,2026-11-1
 MAR,2024-12-17-mar-aljarida24-hcp-census-internet-use-by-sex,,2026-10-19
 MAR,2024-12-23-mar-lavieeco-pnhd-phase1-99pct-rural-zones,,2026-10-19
 MAR,2025-05-12-mar-maroc-et-intelligence-artificielle-qui-pilote-la-machine,,2026-10-22
+MAR,2025-05-21-mar-8-4,,2026-12-28
 MAR,2025-06-05-mar-morocco-partners-with-elon-musk-s-starlink-to-expand-rural-internet-ac,,2026-11-01
 MAR,2025-10-15-mar-connectivite-5g-et-e-gouvernement-amal-el-fallah-seghrouchni-fait-le-b,,2026-10-24
 MAR,2025-11-27-digital-transformation-plan-africa-investment-forum-techafricanews,,2026-10-19
@@ -715,6 +728,7 @@ MDG,2026-11-16-mdg-madagascar-et-l-intelligence-artificielle-ou-en-est-le-pays,,
 MDG,2026-12-03-mdg-ausbau-der-stromversorgung-und-frderung-der-digitalisierung-zustzlich,,2026-12-05
 MDG,2026-12-10-mdg-undp-minigrids-digital-readiness-speech,,2026-12-13
 MLI,2024-02-05-mli-formation-de-921-femmes-dans-les-maisons-digitales-du-mali,,2026-12-03
+MLI,2024-11-01-mli-economie-numerique-une-nouvelle-politique-pour-corriger-les-lacunes,,2026-12-28
 MLI,2024-12-17-ansut-roa-bn-assemblee-generale-constitutive-conakry,,2026-10-19
 MLI,2025-03-17-mli-mali-72-millions-pour-ameliorer-l-acces-aux-services-telecoms-en-2025,,2026-11-01
 MLI,2026-01-01-ner-ceos-garbal-eo-call-centre-farmers-herders-sahel,,2026-12-09
@@ -732,6 +746,7 @@ MLI,2026-11-27-mli-12eme-session-conseil-dadministration-de-lagefau-le-premier-m
 MLI,2026-11-30-mli-agefau-connectivity-programme-2027,,2026-12-02
 MLI,2026-12-02-xaf-starlink-s-expansion-across-30-african-countries-sparks-debate-over-digital-sove,,2026-12-03
 MLI,2026-12-03-xwa-cct-uemoa-digitalisation-gouvernance-locale,,2026-12-05
+MLI,2026-12-28-donnees-personnelles-lapdp-mobilise-ses-partenaires,,2026-12-28
 MOZ,2025-01-01-moz-integration-of-sis-cove-and-crvs-in-mozambique,,2026-11-15
 MOZ,2025-02-17-moz-economic-and-policy-aspects-of-providing-high-speed-internet-connectiv,,2026-11-15
 MOZ,2025-03-05-moz-mozambique-moves-closer-to-joining-the-smart-africa-alliance,,2026-11-15
@@ -844,6 +859,7 @@ MWI,2026-12-10-mwi-undp-young-women-technology-gender-based-violence,,2026-12-13
 MWI,2026-12-15-mwi-unima-idt4m-female-teachers-digital-skills,,2026-12-17
 MWI,2026-12-15-xaf-accountability-lab-eight-lessons,,2026-12-17
 MWI,2026-12-17-mwi-language-data-trust-chichewa-world-bank,,2026-12-19
+MWI,2026-12-27-2026-2027-a-year-of-impact-for-macra,,2026-12-28
 NAM,2024-01-12-nam-national-digital-strategy-to-pave-the-way-to-harness-digitization-for,,2026-11-02
 NAM,2024-09-06-cran-integrated-annual-report-2024,,2026-10-19
 NAM,2024-09-27-namibia-gg-8455-gn-559-regulations-prescribing-universal-service-levy,,2026-10-19
@@ -998,6 +1014,7 @@ NGA,2026-12-21-nga-uk-fcdo-igf-2026-digital-access-programme,,2026-12-23
 NGA,2026-12-22-nga-jigawa-digital-literacy-ranking,,2026-12-25
 NGA,2026-12-22-nitda-trains-5-000-women-across-five-nigerian-states-in-digital-skills,,2026-12-23
 NGA,2026-12-24-nga-nitda-shecan-5000-women-survey,,2026-12-25
+NGA,2026-12-28-the-return-on-investment-of-tech-training-in-africa-depends-on-what-ha,,2026-12-28
 RWA,2018-01-01-rwa-nisr-ict-household-internet-access-urban-rural,,2026-10-19
 RWA,2024-01-01-crs-742-2024000813-2024-it-volunteers-in-rwanda-for-information-and-commun,,2026-11-07
 RWA,2024-01-08-ben-promouvoir-une-afrique-numerique-renforcer-les-points-d-echange-intern,,2026-11-05
@@ -1101,6 +1118,7 @@ SEN,2026-12-10-sen-connecta-simplon-internet-society-foundation,,2026-12-13
 SEN,2026-12-15-sen-identite-numerique-projet-pilote,,2026-12-16
 SEN,2026-12-23-sen-epfl-digisen-digital-inclusion,,2026-12-25
 SLE,2024-07-01-sle-uadf-launch-rural-telephony-project,,2026-10-19
+SLE,2024-08-14-sle-key-highlights-by-the-minister-from-the-press-conference,,2026-12-28
 SLE,2024-10-01-sle-africa-regional-forum-on-data-governance-and-digital-government,,2026-11-11
 SLE,2025-01-01-information-about-the-securitised-and-multipurpose-e-identity-cards-in-sierra-le,,2026-10-19
 SLE,2025-01-20-sle-sierra-leone-research-and-education-network-hosts-leadership-engagemen,,2026-11-15
@@ -1199,11 +1217,13 @@ SYC,2024-02-01-opengovpartnership-seychelles-action-plan-2023-2025,,2026-12-09
 SYC,2026-10-01-2026-iiag-scorecard-seychelles,,2026-12-23
 SYC,2026-11-21-xea-eastafrican-digital-freedom-declining-iiag-2026,,2026-11-23
 SYC,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
+SYC,2026-12-21-syc-seychelles-sets-out-to-get-nearly-everyone-online-by-2031,,2026-12-28
 TCD,2024-09-28-tcd-tachad-ujt-proposition-loi-securite-journalistes-acces-information,,2026-11-23
 TCD,2024-11-01-tcd-ndoletar-luc-gestionnaire-de-projet-cea-mentors-crvs,,2026-10-26
 TCD,2025-04-23-soff-chad-soff-investment-phase-annual-report-2024,,2026-11-07
 TCD,2025-04-25-tcd-wearetech-nguilin-world-bank-digital-strategy,,2026-10-24
 TCD,2025-07-01-tcd-tranglo-grows-footprint-in-africa-with-5-new-countries,,2026-10-28
+TCD,2025-08-24-tcd-chad-digital-transformation-project-p180000-implementation-status-resu,,2026-12-28
 TCD,2026-01-01 Starlink Partners with Airtel & Vodacom From Rival to Ally,,2026-10-19
 TCD,2026-03-02-tcd-vision-strategique-du-patn,,2026-10-24
 TCD,2026-06-04-agenceecofin-chad-500-underserved-areas-world-bank-connectivity,,2026-10-19
@@ -1226,6 +1246,7 @@ TCD,2026-12-11-tcd-oum-hadjer-120-jeunes-competences-numeriques,,2026-12-13
 TCD,2026-12-14-tcd-afdb-rede-dorsal-transaariana-chade,,2026-12-17
 TCD,2026-12-14-tcd-batha-fibre-ngoura-ati-oum-hadjer,,2026-12-16
 TCD,2026-12-25-tcd-50-femmes-formees-outils-numeriques-abeche,,2026-12-27
+TCD,2026-12-28-tcd-centre-communautaire-multimedia-amdjarass,,2026-12-28
 TGO,2021-11-04-tgo-worldbank-idea-esrs-digital-connectivity,,2026-10-19
 TGO,2024-01-15-tgo-ifc-partners-with-axian-telecom-subsidiary-togocom-to-support-digital,,2026-11-12
 TGO,2024-09-23-tgo-togo-leverages-new-data-science-lab-to-drive-public-sector-innovation,,2026-10-21
@@ -1256,6 +1277,7 @@ TUN,2026-10-29-acet-unlocking-africas-digital-potential,,2026-11-01
 TUN,2026-11-04-tun-sante-numerique-la-tunisie-explore-des-pistes-de-cooperation-avec-l-es,,2026-11-07
 TUN,2026-11-15-xaf-nineteen-african-countries-race-for-itu-council-seats,,2026-11-21
 TUN,2026-11-19-tun-alchourouk-76m-dinars-white-zones-copper-phase-out-2027,,2026-11-21
+TUN,2026-11-19-tun-tunisie-vers-linternet-par-satellite-et-la-fin-du-reseau-de-cuivre,,2026-12-28
 TUN,2026-11-30-tun-realites-foyer-hors-ligne,,2026-12-03
 TUN,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 TUN,2026-12-15-tun-nafti-gouvernance-ia-souverainete,,2026-12-16
@@ -1319,6 +1341,7 @@ TZA,2026-12-18-tza-mkumbo-challenges-telecom-firms-on-sustainability-rural-conne
 TZA,2026-12-18-tza-yas-highlights-digital-access-gap-despite-wider-network-coverage,,2026-12-27
 TZA,2026-12-22-tza-mkuna-digital-payments-informal-economy,,2026-12-23
 TZA,2026-12-26-ttcl-extends-fibre-backbone-to-ukerewe,,2026-12-27
+TZA,2026-12-28-tza-what-2026-taught-us-digital-future,,2026-12-28
 UGA,2021-03-10-uga-worldbank-udap-p171305-pid-appraisal,,2026-12-09
 UGA,2024-01-01-crs-742-2024000270r-2024-ict-expert-training-program,,2026-11-07
 UGA,2024-02-06-uga-ucc-ucusaf-telecom-infrastructure-program-launched-in-agago,,2026-11-01
@@ -1372,6 +1395,8 @@ UGA,2026-12-15-comesa-shared-infrastructure-internet-costs-monitor,,2026-12-16
 UGA,2026-12-15-xea-comesa-uganda-connectivity-workshop,,2026-12-16
 UGA,2026-12-21-uga-digital-society-musiima,,2026-12-23
 UGA,2026-12-22-uga-ucc-pwd-digital-inclusion,,2026-12-23
+UGA,2026-12-26-uga-soma-sente-banknote-reader-app-pilot,,2026-12-28
+UGA,2026-12-28-nabbanja-seeks-wider-rural-connectivity-in-talks-with-huawei,,2026-12-28
 ZAF,2013-12-06-zaf-doc-sa-connect-broadband-policy-gn-953-gazette-37119,,2026-12-09
 ZAF,2024-01-01-crs-12-2024003458-2024-fibre-before-the-fibre-bridging-the-digital-divide,,2026-11-07
 ZAF,2024-03-01-zaf-minster-mondli-gungubele-launch-of-national-digital-skills-forum,,2026-11-01
@@ -1387,6 +1412,7 @@ ZAF,2025-06-23-zaf-pq-1084-hon-mr-s-k-sithole-ifp-to-ask-the-minister-of-communi
 ZAF,2025-06-30-swz-eswatini-and-south-africa-sign-digital-cooperation-pact-to-accelerate,,2026-11-15
 ZAF,2025-07-16-zaf-doj-court-online-go-live-gqeberha,,2026-10-19
 ZAF,2025-09-05-zaf-teraco-releases-fourth-annual-sustainability-report,,2026-10-28
+ZAF,2026-01-05-zaf-question-nw6279-to-the-minister-of-communications-and-digital-technolo,,2026-12-28
 ZAF,2026-05-05-zaf-communications-committee-adopts-budget-votes-to-drive-digital-transfor,,2026-11-07
 ZAF,2026-07-17-zaf-pretoria-developed-ai-is-helping-find-hidden-tb-cases-before-it-s-too,,2026-12-05
 ZAF,2026-08-14-zaf-question-no-876-cw623e-to-the-minister-of-home-affairs-draft-digital-i,,2026-11-10
@@ -1480,6 +1506,7 @@ ZWE,2025-07-24-zwe-ict-ministry-donates-250-starlink-kits-to-local-authorities,,
 ZWE,2025-08-09-zwe-potraz-rolls-out-digital-inclusion-programme,,2026-11-02
 ZWE,2025-09-16-zwe-tower-relocation-project-brings-mobile-connectivity-to-marginalised-co,,2026-11-01
 ZWE,2025-10-10-zimbabwe-postal-and-telecommunications-amendment-bill-hb-10-2025,,2026-10-19
+ZWE,2025-10-14-zwe-zimbabwe-potraz-pushes-for-full-digital-inclusion-across-nation,,2026-12-28
 ZWE,2025-11-17-zwe-zimbabwe-s-information-communication-technology-policy-statement,,2026-10-24
 ZWE,2026-01-20-zwe-ict-ministry-readies-national-ai-strategy-launch-as-investment-grows-o,,2026-11-07
 ZWE,2026-03-04-zwe-ict-ministry-launches-comprehensive-digital-skills-training,,2026-12-03

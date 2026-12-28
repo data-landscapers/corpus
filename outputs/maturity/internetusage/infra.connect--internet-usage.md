@@ -44,9 +44,9 @@ In 2024, 91.2 per cent of the population used the internet, by a national survey
 
 ### Seychelles: 4 Operating
 
-In 2024, 87.8 per cent of the population used the internet, by an international estimate.
+In 2024, 88 per cent of the population used the internet, by the government's digital strategy.
 
-- 87.8 per cent of the population of Seychelles used the internet in 2024, an estimate by the International Telecommunication Union ([source, 2024](https://unstats.un.org/sdgs/dataportal)).
+- Ecofin reports, from the government's Digital and AI Strategy, that 88% of the population of Seychelles used the internet in 2024, with a target of more than 95% by 2031 ([source, 2024](https://www.ecofinagency.com/news-digital/2112-62044-seychelles-sets-out-to-get-nearly-everyone-online-by-2031)).
 
 ### Tunisia: 4 Operating
 

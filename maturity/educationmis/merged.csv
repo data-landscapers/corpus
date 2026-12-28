@@ -40,6 +40,7 @@ BDI,2025-01-23-bdi-au-burundi-la-digitalisation-pour-interconnecter-les-services
 BDI,2025-12-01-menrs-annuaire-statistique-education-2024-2025-tome-2,,2026-10-19
 BDI,2026-06-07-unesco-renforcement-sige-burundi-cadres-menrs-formation-yaounde,,2026-10-19
 BDI,2026-06-09-au-iped-supports-burundi-strengthening-education-data,,2026-10-19
+BDI,2026-12-24-bdi-enabel-insp-health-data-observatory,,2026-12-28
 BEN,2026-08-28-educmaster-portail-sige,,2026-10-19
 BEN,2026-11-06-ben-benin-develops-national-action-plan-to-strengthen-education-data-produ,,2026-11-15
 BFA,2023-12-22-crs-301-20230103140002-2023-scaling-up-sub-national-education-data-value-chain,,2026-11-06
@@ -73,8 +74,11 @@ CIV,2025-12-05-digitalisation-education-etude-reference-fratmat,,2026-10-19
 CIV,2026-02-02-securisation-personnes-biens-maillage-territoire-national,,2026-10-19
 CIV,2026-05-08-civ-cepe-bepc-bac-une-gestion-centralisee-et-securisee-des-examens-avec-la,,2026-11-04
 CIV,2026-08-25-c-te-d-ivoire-turns-to-digital-mapping-to-improve-school-planning,,2026-10-19
+CIV,2026-10-01-2026-iiag-scorecard-cote-d-ivoire,,2026-12-28
 CIV,2026-12-05-civ-education-nationale-menaet-formation-analyse-donnees-statistiques,,2026-12-12
 CIV,2026-12-11-civ-cnam-numero-cmu-identifiant-unique-sante,,2026-12-13
+CIV,2026-12-18-civ-cote-divoire-aip-administration-publique-le-deploiement-du-sigescom-fr,,2026-12-28
+CIV,2026-12-22-civ-adea-320-education-officials-data-skills,,2026-12-28
 CMR,2024-06-06-cmr-emis-operationalization-new-it-hardware-for-the-nsi,,2026-11-03
 CMR,2024-06-06-cmr-statistical-yearbook-of-the-education-and-training-sector-in-cameroon,,2026-10-19
 CMR,2024-08-01-cmr-matricule-unique-nouvelle-etape-de-la-digitalisation-de-l-enseignement,,2026-11-04
@@ -92,6 +96,7 @@ COD,2026-11-05-cod-ue-pnud-digitalisation-justice-recettes-judiciaires,,2026-11-
 COD,2026-11-21-cod-sante-la-cnss-engage-1-5-million-pour-digitaliser-la-gestion-de-ses-ce,,2026-11-28
 COD,2026-11-22-cod-rdc-discordances-des-effectifs-manque-de-fiabilite-des-bases-de-donnee,,2026-11-28
 COD,2026-12-10-cod-paie-agents-publics-systeme-centralise,,2026-12-13
+COD,2026-12-22-cod-dgrad-logirad-recettes-2026,,2026-12-28
 COG,2024-12-22-cog-congo-education-remise-des-annuaires-statistiques-de-gestion-du-system,,2026-11-03
 COG,2025-12-19-cog-implementation-status-results-report-transforming-the-education-sector,,2026-10-19
 COG,2026-05-19-congo-modernize-education-data-systems-au-iped,,2026-10-19
@@ -107,6 +112,8 @@ CPV,2025-03-18-cpv-implementacao-do-sige-e-passo-fundamental-para-eficiencia-da-
 CPV,2025-07-15-cpv-direcao-nacional-da-educacao-realiza-acao-formativa-no-novo-modulo-de,,2026-10-19
 CPV,2026-04-08-cabo-verde-gpe-subvencao-prise-expansao-modernizacao-sige,,2026-10-19
 CPV,2026-04-08-gpe-cpv-2026-cabo-verde-prise-education-system-capacity-grant,,2026-10-19
+CPV,2026-12-17-cabo-verde-aai-sira-platform-agreement,,2026-12-28
+CPV,2026-12-28-cpv-educacao-adultos-plataforma-sige,,2026-12-28
 DJI,2025-04-28-worldbank-project-paper-djibouti-expanding-opportunities-learning,,2026-10-19
 DJI,2025-05-12-dji-mise-en-uvre-de-msupply-une-reussite-portee-par-la-camme-et-ses-parten,,2026-11-21
 DJI,2025-06-01-dji-hiv-tb-tracker-launch-in-djibouti,,2026-11-11
@@ -166,6 +173,7 @@ GMB,2026-05-04-gpe-kix-study-tour-education-data-system,,2026-10-19
 GMB,2026-07-01-mobse-health-ministry-data-systems,,2026-10-19
 GMB,2026-09-02-gmb-the-gambia-launches-education-data-center-to-publicly-share-education-data,,2026-11-12
 GMB,2026-12-10-gmb-gra-electronic-invoicing-system-vat,,2026-12-13
+GMB,2026-12-17-gmb-gambia-unveils-medsafety-app-to-combat-fake-drugs,,2026-12-28
 GNB,2025-10-20-fec-peside-sige-2-0-estatisticas-educacao-guine-bissau,,2026-10-19
 GNB,2026-02-19-gnb-gpe-better-data-education-prieqt,,2026-10-19
 GNB,2026-08-27-gnb-zenysis-minsap-health-intelligence-ai-mou,,2026-10-19
@@ -215,20 +223,28 @@ LBR,2026-11-11-iati-gb-gov-1-400199-413-ai-institute-and-hubs-support-south-afri
 LBR,2026-11-17-lbr-moh-sand-technologies-assess-digital-health-progress-ahead-of-december-emr-deployment,,2026-11-21
 LBR,2026-12-01-iati-xm-dac-7-ppr-260001709-ken-business-climate-digital-regulatory-services,,2026-12-12
 LBR,2026-12-10-lbr-unfpa-emr-equipment-careysburg,,2026-12-12
+LBR,2026-12-15-iati-de-1-202649218-118275-ethekwini-hamburg-ai-sdg-tool,,2026-12-28
+LBR,2026-12-21-lbr-liberia-never-built-its-promised-sex-offender-registry-few-rapists-hav,,2026-12-28
+LBR,2026-12-23-lbr-moj-gbarpolu-gender-data,,2026-12-28
 LBY,2024-04-02-lby-afdb-gpn-si-ifmis,,2026-10-19
 LBY,2024-07-29-lby-moe-unicef-launch-openemis,,2026-11-04
 LBY,2024-07-29-libyaobserver-education-ministry-emis-unicef,,2026-10-19
+LBY,2025-08-10-lby-customs-asycuda-project-foreign-technical-support,,2026-12-28
 LBY,2025-08-25-lby-libyaherald-asycuda-full-launch,,2026-10-19
 LBY,2025-09-30-lby-expertisefrance-judicial-digitalisation-case-management,,2026-10-19
 LBY,2026-07-18-lby-customs-eubam-discuss-asycuda-world-training,,2026-12-02
+LBY,2026-10-01-2026-iiag-scorecard-libya,,2026-12-28
 LBY,2026-10-27-lby-health-minister-chairs-consultative-meeting-on-2026-2030-health-digital-tr,,2026-11-03
 LBY,2026-11-04-lby-vetogate-attorney-general-1-2m-cases-digital-system,,2026-11-12
+LBY,2026-12-20-lby-alwasat-489151,,2026-12-28
+LBY,2026-12-27-lby-tax-authority-digital-systems,,2026-12-28
 LSO,2024-10-23-lso-lestimes-iec-emis-tender-battle,,2026-10-19
 LSO,2025-11-07-lso-enhancing-education-data-systems-in-lesotho-through-peer-exchange,,2026-10-19
 LSO,2026-01-01-lso-terms-of-reference-n06-assessment-of-gender-inclusive-and-disaggregate,,2026-11-15
 LSO,2026-05-11-lesotho-lemis-dhis2-education-data-system,,2026-10-19
 LSO,2026-05-14-lso-request-for-proposal-consultancy-for-capacity-building-for-emis-distri,,2026-10-19
 LSO,2026-07-03-lso-lena-sakoane-judiciary-electronic-filing,,2026-10-19
+LSO,2026-10-01-2026-iiag-scorecard-lesotho,,2026-12-28
 LSO,2026-10-01-lso-consultancy-to-consolidate-education-data-management-and-data-use-in-l,,2026-11-15
 LSO,2026-10-01-lso-from-data-entry-to-data-leadership-lessons-from-lesotho-s-dhis2-for-ed,,2026-11-15
 MAR,2024-04-23-mar-massar-registration-digital-identity-learner-register,,2026-11-04
@@ -241,6 +257,7 @@ MDG,2026-09-08-mdg-adea-esdc-cartographie-donnees-education,,2026-10-19
 MDG,2026-10-26-mdg-wearetech-mpianatra-school-management-platform,,2026-10-27
 MDG,2026-11-19-mdg-madagascar-secteur-eah-les-donnees-pour-mieux-piloter-les-investissements,,2026-12-02
 MDG,2026-12-15-mdg-tax-deadlines-platforms-unavailable,,2026-12-16
+MDG,2026-12-24-mdg-e-hetra-retablie-echeances-reportees,,2026-12-28
 MLI,2024-10-01-asc-hawa-kone-disc-mali,,2026-11-06
 MLI,2024-10-30-mli-l-unesco-appuie-la-production-des-statistiques-liees-a-la-sante-du-sys,,2026-11-03
 MLI,2025-05-27-mli-apanews-quatre-plateformes-numeriques,,2026-11-06
@@ -248,6 +265,7 @@ MLI,2025-06-05-mli-acquisition-et-dotation-en-materiels-informatique-ainsi-que-l
 MLI,2026-03-16-unesco-mali-sige-statistiques-sante-scolaire,,2026-10-19
 MLI,2026-03-20-mli-evaluation-of-data-quality-and-effective-use-of-dhis2-in-monitoring-ma,,2026-11-11
 MLI,2026-07-28-mali-digitalisation-sante-developpement-social-cmss,,2026-11-06
+MLI,2026-12-23-mli-canam-biometrie-couverture-maladie-universelle,,2026-12-28
 MOZ,2023-12-18-crs-301-20230103130001-2023-empowering-districts-and-schools-with-data-a-digit,,2026-11-06
 MOZ,2023-12-31-iati-xm-dac-301-2-110313-001-empowering-districts-and-schools-with-data-a-digital-platfor,,2026-11-06
 MOZ,2024-06-25-milange-district-emis-scaling-school-level,,2026-10-19
@@ -269,11 +287,13 @@ MUS,2025-08-29-mus-unesco-iite-and-chengdu-group-complete-project-on-inclusive-d
 MUS,2026-04-15-mus-statsmauritius-annual-survey-schools-methodology,,2026-10-19
 MUS,2026-10-27-mus-dossier-m-dical-num-rique-e-health-plus-de-150-000-patients-d-j-enregi,,2026-11-01
 MUS,2026-12-13-mus-subron-social-security-digitisation,,2026-12-16
+MUS,2026-12-19-mus-e-health-le-deploiement-national-repousse-a-mars-2027,,2026-12-28
 MWI,2026-05-01-mwi-from-data-collection-to-data-use-strengthening-decision-making-at-subn,,2026-10-19
 MWI,2026-05-01-mwi-unlocking-data-newsletter-may-edition,,2026-11-15
 MWI,2026-07-06-mwi-education-data-portal-edap,,2026-10-19
 MWI,2026-07-30-mwi-transforming-education-data-systems-in-malawi-udi-implements-a-dhis2-b,,2026-11-15
 MWI,2026-10-29-mwi-how-can-education-systems-build-education-data-systems-that-enable-bet,,2026-11-01
+MWI,2026-12-18-mwi-times-ai-special-needs-education,,2026-12-28
 NAM,2024-01-01-education-management-information-system-emis,,2026-10-19
 NAM,2025-06-13-nam-cpbn-eoi-ifms-support-five-years,,2026-10-19
 NAM,2025-09-08-nam-finance-ministry-to-end-payroll-deduction-system-for-civil-servants,,2026-10-27
@@ -318,6 +338,7 @@ SDN,2026-08-05-minister-of-digital-transformation-bayan-platform-creates-clarity
 SDN,2026-08-23-sdn-accounts-chamber-ipsas-gifims-isali-states,,2026-12-18
 SDN,2026-09-06-sudan-bayan-civil-service-digital-platform-commentary,,2026-12-18
 SDN,2026-09-30-sdn-customs-expands-advance-cargo-declaration-to-all-ports,,2026-12-18
+SDN,2026-10-01-2026-iiag-scorecard-sudan,,2026-12-28
 SDN,2026-11-15-sdn-suna-taxation-chamber-ends-paper-invoices-e-invoice-mandatory,,2026-12-18
 SDN,2026-12-10-sdn-who-electronic-disease-surveillance-ict-equipment,,2026-12-18
 SDN,2026-12-10-sdn-www-suna-sd-posts-sh-alkdarf-ttgh-llthol-alalktrony-fy-ntham,,2026-12-18
@@ -353,6 +374,7 @@ SLE,2026-08-07-sierra-leone-npha-digital-mortality-surveillance-system,,2026-11-
 SLE,2026-11-09-sle-eu-wfp-school-feeding-data,,2026-11-12
 SLE,2026-12-08-sle-ahpc-digital-regulatory-platform,,2026-12-12
 SLE,2026-12-13-sle-prex-pregnancy-tracking-mortality,,2026-12-16
+SLE,2026-12-18-sle-moh-digital-health-policy-2026,,2026-12-28
 SOM,2023-11-01-somalia-joint-education-sector-review-2023,,2026-10-19
 SOM,2024-02-01-somalia-better-data-management-system-improving-education,,2026-10-19
 SOM,2025-03-27-som-shortcut-to-a-brighter-future-how-technology-is-transforming-education,,2026-11-28
@@ -363,6 +385,7 @@ SOM,2025-10-01-somalia-worldbank-emis-tmis-financing-amendment,,2026-10-19
 SOM,2025-11-26-somalia-serp-isr-taxpayer-registration,,2026-12-02
 SOM,2026-02-06-som-somali-police-to-implement-integrated-system-for-enhanced-crime-coordi,,2026-11-15
 SOM,2026-02-06-somalia-emis-effectiveness-study-springer,,2026-10-19
+SOM,2026-10-01-2026-iiag-scorecard-somalia,,2026-12-28
 SOM,2026-11-13-som-feisal-mohamed-hashi-the-vision-behind-somalia-s-revenue-reforms,,2026-12-02
 SSD,2022-01-01-ssd-mogei-national-education-census-report-2021,,2026-10-19
 SSD,2024-05-08-ssd-using-edtech-to-monitor-enrolment,,2026-11-15
@@ -373,6 +396,7 @@ STP,2024-01-01-stp-em-powered-by-openimis-the-island-nation-sao-tome-and-princip
 STP,2024-04-16-stp-afap-fornecimento-e-instalacao-de-equipamentos-e-consumiveis-nas-escol,,2026-11-15
 STP,2025-06-01-stp-asycuda-asycudaworld-4-4-migration,,2026-10-19
 STP,2026-04-01-sao-tome-afap-consultoria-implementacao-sige,,2026-10-19
+STP,2026-06-03-stp-milestone-for-digital-health-in-sao-tome-and-principe,,2026-12-28
 STP,2026-09-02-stp-pagamento-electronico-obrigatorio-nos-servicos-aduaneiros,,2026-11-15
 SWZ,2023-12-18-crs-301-20230103130005-2023-empowering-districts-and-schools-with-data-a-digit,,2026-11-06
 SWZ,2023-12-31-iati-xm-dac-301-2-110313-001-empowering-districts-and-schools-with-data-a-digital-platfor,,2026-11-06
@@ -394,6 +418,7 @@ SYC,2025-09-15-syc-gazette-si72-e-filing-written-submissions,,2026-10-19
 SYC,2025-11-26-syc-judiciary-e-service-platform-launch,,2026-10-19
 SYC,2026-03-18-openemis-seychelles-golive,,2026-10-19
 SYC,2026-10-19-syc-seychelles-targets-2027-start-for-digital-system-to-modernise-public-service,,2026-10-19
+SYC,2026-12-22-syc-early-warning-china-undp,,2026-12-28
 TCD,2023-12-08-tcd-les-fonctionnaires-peuvent-desormais-consulter-leurs-releves-de-salair,,2026-12-12
 TCD,2025-02-14-tcd-unesco-outils-gestion-enseignants-sahel,,2026-10-19
 TCD,2026-02-03-tcd-economie-la-douane-tchadienne-face-aux-enjeux-de-la-modernisation,,2026-12-02
@@ -405,9 +430,11 @@ TCD,2026-10-30-tcd-lendjampost-education-nationale-le-numerique-pour-mieux-gerer
 TCD,2026-11-09-tcd-chad-health-digital-committee-reorganised,,2026-11-12
 TGO,2023-12-18-crs-301-20230103130003-2023-empowering-districts-and-schools-with-data-a-digit,,2026-11-06
 TGO,2023-12-31-iati-xm-dac-301-2-110313-001-empowering-districts-and-schools-with-data-a-digital-platfor,,2026-11-06
+TGO,2024-01-01-tgo-presentation-sur-le-cadre-de-partenariat-privilegie-cpp-systeme-interc,,2026-12-28
 TGO,2024-09-18-tgo-mfb-formation-solaf-execution-budget,,2026-10-19
 TGO,2024-11-05 Togo - Integrating DHIS2 with existing EMIS systems,,2026-10-19
 TGO,2024-11-19 HISP WCA develops DHIS2 EMIS for education data analysis and visualization in Togo,,2026-10-19
+TGO,2024-12-05-tgo-sante-des-hopitaux-bientot-equipes-de-systemes-digitaux-d-information,,2026-12-28
 TGO,2025-01-01-gpe-kix-togo-emis-dhis2-schools-districts,,2026-10-19
 TGO,2025-02-04-tgo-tclome-syscom-procedures-commerciales,,2026-10-19
 TGO,2025-03-26-tgo-lancement-de-la-plateforme-de-digitalisation-du-cfa-une-revolution-pou,,2026-11-29
@@ -415,10 +442,13 @@ TGO,2025-03-27-tgo-meps-le-cndp-tice-au-cur-de-la-modernisation-du-systeme-educa
 TGO,2025-04-17-tgo-togo-autonomiser-les-ecoles-et-les-districts-a-l-aide-de-donnees,,2026-11-03
 TGO,2025-08-05-moz-report-finds-education-digital-transformation-affordable-and-scalable,,2026-11-15
 TGO,2026-01-01-tgo-liste-des-annuaires-nationaux,,2026-10-19
+TGO,2026-04-22-togo-lancement-carte-a-puce-amu-systeme-information-inam,,2026-12-28
 TGO,2026-05-04-gpe-kix-study-tour-education-data-system,,2026-10-19
+TGO,2026-07-01-tgo-synthese-du-compte-general-de-l-administration-des-finances-exercice-2,,2026-12-28
 TGO,2026-07-03-tgo-justice-tgi-lome-paiement-numerique,,2026-10-19
 TGO,2026-08-01-tgo-direction-de-la-planification-des-statistiques-et-du-suivi-evaluation,,2026-11-30
 TGO,2026-08-31-tgo-using-dhis2-to-plan-teacher-deployment-and-school-construction-in-togo,,2026-11-15
+TGO,2026-11-05-tgo-appel-a-manifestation-dinteret-recrutement-dun-cabinet-pour-la-realisa,,2026-12-28
 TUN,2026-11-18-tun-alchourouk-school-life-platform-data-sovereign-hosting,,2026-11-21
 TZA,2018-05-08-tza-gpe-prem-electronic-student-registration,,2026-10-19
 TZA,2024-11-06-tza-assessing-the-performance-of-primary-school-information-management-sys,,2026-11-15
@@ -441,6 +471,9 @@ UGA,2026-06-09-uga-concerns-grow-as-private-firm-retains-control-of-critical-edu
 UGA,2026-10-17-uga-more-than-3mn-tax-records-await-nin-match-before-login-switch,,2026-10-19
 UGA,2026-11-10-uga-nin-is-tin,,2026-11-15
 UGA,2026-12-11-uga-national-data-centre-nears-full-capacity-as-ict-sector-faces-sh88b,,2026-12-12
+UGA,2026-12-18-uga-igg-participates-in-justice-sector-leadership-meeting-on-digital-trans,,2026-12-28
+UGA,2026-12-21-xgl-world-bank-spark-phc-africa-launch,,2026-12-28
+UGA,2026-12-22-uga-judiciary-performance-2026-eccmis,,2026-12-28
 ZAF,2024-04-01-zaf-theme-1-introduction-and-awareness-introduction-to-sa-sams-modernisati,,2026-11-15
 ZAF,2025-09-19-zaf-national-treasury-deploys-tech-to-terminate-ghost-workers,,2026-11-11
 ZAF,2025-11-05-zaf-learner-unit-record-information-and-tracking-system-data-2024,,2026-11-15
@@ -464,3 +497,4 @@ ZWE,2026-06-08-zwe-zimbabwe-s-literacy-success-masks-a-growing-crisis-of-school-
 ZWE,2026-06-15-newzimbabwe-emis-dropout-early-warning,,2026-10-19
 ZWE,2026-11-11-zwe-data-systems-transform-zimbabwe-s-schools,,2026-11-15
 ZWE,2026-12-12-zwe-bulawayo-courts-electronic-case-system,,2026-12-13
+ZWE,2026-12-24-zwe-thirteen-local-courts-iecms,,2026-12-28

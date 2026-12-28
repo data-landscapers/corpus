@@ -16,3 +16,4 @@
 {"n": 54, "slug": "2026-10-01-cog-calendrier-de-publication-des-statistiques-officielles-2026", "facts": [], "systems": [], "note": "No downloadable data stated."}
 {"n": 65, "slug": "2026-09-30-cog-audios-lingala-annotatees-v3-2", "facts": [], "systems": [], "note": "The dataset is published and licensed by a private company; no public body is stated to publish it."}
 {"n": 68, "slug": "2026-10-01-2026-iiag-scorecard-congo", "facts": [], "systems": [], "note": "Public records scores only; no published datasets stated."}
+{"n": 70, "slug": "2026-10-15-cog-maloba-llm-alpaca-harmonise", "facts": [], "systems": [{"system": "maloba-llm-alpaca-harmonise", "country_label": "COG", "class": "other", "platform": "Hugging Face", "owner": "Congo Digital Services", "tiers": ""}], "note": "The publisher is a private company, not a public body."}

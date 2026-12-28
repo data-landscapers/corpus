@@ -20,8 +20,8 @@ The African Union's Digital Transformation Strategy asks for consumer protection
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 11 |
-| 4 Operating | 10 |
+| 5 Mature | 12 |
+| 4 Operating | 9 |
 | 3 Established | 11 |
 | 2 Nascent | 3 |
 | 1 Absent | 1 |
@@ -107,6 +107,14 @@ The central bank barred 69 digital lending apps in 2024 for breaching its consum
 - The Bank of Tanzania named 69 digital lending apps on 21 November 2024 as unlicensed and failing the August 2024 guidance note, barred them from lending, and said it was working with the TCRA to block them ([source, 2024-11-21](https://www.bot.go.tz/Adverts/PressRelease/en/2024112512091545.pdf)).
 - Nukta Habari reports the Bank of Tanzania on 21 November 2024 cancelled the permits of 69 online lending apps for breaching licence conditions, including failing to protect customer privacy ([source, 2024-11-21](https://nukta.co.tz/bot-yafuta-vibali-vya-apps-69-zinazotoa-mikopo-mtandaoni)).
 
+### Uganda: 5 Mature
+
+Uganda's central bank takes complaints about digital finance; 154,683 mobile money and mobile banking complaints were reported in 2026.
+
+- Umra officials said the authority had received multiple complaints from clients about licensed digital lenders still harassing them ([source, 2024-06](https://www.monitor.co.ug/uganda/news/national/online-lenders-harassing-borrowers-risk-closure-4645060)).
+- The Bank of Uganda runs a Financial Consumer Empowerment Mechanism that takes customer complaints about supervised financial institutions after 21 days without a satisfactory answer from the institution, guided by the Mobile Money Guidelines 2013 among others ([source, 2024-04-29](https://govinfohub.go.ug/index.php/2024/04/29/bou-details-redress-procedure-for-aggrieved-bank-customers/)).
+- A Daily Monitor columnist reports that institutions logged 154,683 complaints about mobile money and mobile banking in the last financial year, more than a third of the total ([source, 2026](https://www.monitor.co.ug/uganda/oped/commentary/who-protects-us-when-digital-banking-fails--11262694)).
+
 ### Burkina Faso: 4 Operating
 
 A financial mediator took complaints, e-money included, in 2024; no source found reports enforcement figures since 2023.
@@ -160,13 +168,6 @@ Sudan's central bank set rules for digital finance in 2026 and takes complaints 
 - The Director General of Payment Systems says users unresolved by their bank should escalate complaints to the Central Bank of Sudan through its announced complaint channels ([source, 2026-11-27](https://sudanhorizon.com/cbs-director-general-of-payment-systems-the-war-has-shown-digital-payment-is-no-longer-an-option/)).
 - The Central Bank of Sudan sets the framework and upper limits for service fees and requires banks and providers to display them clearly, and requires strong authentication of wallet providers, says its Director General of Payment Systems ([source, 2026-11-27](https://sudanhorizon.com/cbs-director-general-of-payment-systems-the-war-has-shown-digital-payment-is-no-longer-an-option/)).
 - CBOS Circular 7/2026 sets binding minimum rules for USSD financial services: fee disclosure, no debit on failed transactions, free SMS confirmations, 24-hour support and complaint resolution within 48 hours ([source, 2026-03-31](https://cbos.gov.sd/ar/node/24567/)).
-
-### Uganda: 4 Operating
-
-Regulators took complaints about mobile money and digital lenders in 2024; no source found reports enforcement on digital financial services.
-
-- Umra officials said the authority had received multiple complaints from clients about licensed digital lenders still harassing them ([source, 2024-06](https://www.monitor.co.ug/uganda/news/national/online-lenders-harassing-borrowers-risk-closure-4645060)).
-- The Bank of Uganda runs a Financial Consumer Empowerment Mechanism that takes customer complaints about supervised financial institutions after 21 days without a satisfactory answer from the institution, guided by the Mobile Money Guidelines 2013 among others ([source, 2024-04-29](https://govinfohub.go.ug/index.php/2024/04/29/bou-details-redress-procedure-for-aggrieved-bank-customers/)).
 
 ### Zambia: 4 Operating
 

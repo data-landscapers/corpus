@@ -2,7 +2,7 @@
 
 ## Freedom to discuss policy online and in the press
 
-**Public criticism of government policy.** In July 2025 the regulator NaTCA [withdrew broadcast frequencies from Truth Media and G8 Media Group](<https://africapublicity.com/sierra-leones-press-freedom-under-pressure-mrcg-flags-arrests-assaults-and-digital-threats-against-journalists/>). The Sierra Leone Association of Journalists raised concerns with the information minister and NaTCA's director general. It warned that such actions could undermine press freedom.
+**Public criticism of government policy.** In July 2025 the regulator NaTCA [withdrew broadcast frequencies from Truth Media and G8 Media Group](<https://africapublicity.com/sierra-leones-press-freedom-under-pressure-mrcg-flags-arrests-assaults-and-digital-threats-against-journalists/>). The Sierra Leone Association of Journalists raised concerns with the information minister and NaTCA's director general. In December 2026 an opinion writer in the Independent Observer [criticised the government's data protection and access to information bill for repealing the 2013 access law](<https://independentobserver-sl.com/2026/12/28/watching-the-watcher-privacy-right-to-know-data-protection-bill/>).
 
 **Cuts and blocks, and a bar on them.** No cut of the internet or block of a service has been found for Sierra Leone, and no bar on one. The nearest fact found is the same [withdrawal of two broadcasters' frequencies in July 2025](<https://africapublicity.com/sierra-leones-press-freedom-under-pressure-mrcg-flags-arrests-assaults-and-digital-threats-against-journalists/>).
 

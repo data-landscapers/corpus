@@ -142,6 +142,7 @@ BFA,PI-SPI,Burkina Faso,retail,,BCEAO,,2026-12-21-xwa-pi-spi-52-api-business
 BFA,Orange Money,Burkina Faso,retail,,Orange Money Burkina Faso,,2026-12-22-bfa-orange-money-compensation-victimes-de-fraude
 BFA,Orange Money,Burkina Faso,retail,,,,2026-12-21-bfa-ligue-des-consommateurs-700-plaintes
 BFA,Wave,Burkina Faso,retail,,,,2026-12-21-bfa-ligue-des-consommateurs-700-plaintes
+BFA,Orange Money,Burkina Faso,retail,,Orange,,2026-12-27-gin-orange-money-transparence-tribune
 BWA,Google Pay,Absa Bank Botswana Google Pay,other,Absa Bank Botswana,,,2026-09-21-bwa-weekendpost-absa-google-pay-contactless
 BWA,FNBB eWallet,Botswana,retail,,First National Bank Botswana,,2026-09-14-bwa-mmegi-fnbb-muscles-into-mobile-money-race
 BWA,Orange Money,Botswana,retail,,Orange,,2026-09-14-bwa-mmegi-fnbb-muscles-into-mobile-money-race
@@ -447,6 +448,8 @@ DZA,CIB interbank card,Algeria,other,bank card,,,2026-12-16-dza-plafonds-paiemen
 DZA,Mobi Pay,Algeria,retail,Mobi Pay,CNEP Banque,,2026-12-19-dza-banques-generalisation-paiement-electronique
 DZA,CIB / Dahabia,Algérie,other,,,,2026-12-22-dza-bank-abc-inclusion-financiere-sini
 DZA,Edahabia,DZA,retail,,Algérie Poste,,2026-12-26-dza-edahabia-activer-paiement-en-ligne-dab
+DZA,Approved merchant websites and electronic payment terminals,terminaux de paiement électronique,other,,,,2026-12-28-dza-evaluation-data-landscapers-numerique
+DZA,MobilisCare,recharges and electronic payments for the operator's services,other,,Mobilis,,2026-12-28-dza-mobiliscare-maitrise-technique
 EGY,Instant Payment Network (IPN),Egypt,retail,InstaPay,Central Bank of Egypt,,2026-10-01-egypts-ipn-records-147-bln-transactions-in-2q-2026-cbe-governor
 EGY,InstaPay,Egypt,retail,,,,2026-09-23-enterpriseam-instapay-papss-egypt-integration
 EGY,InstaPay,Egypt,other,,Egyptian Banks Company,,2026-09-20-papss-meeza-card-integration-waya
@@ -565,6 +568,7 @@ ETH,M-PESA Ethiopia,Ethiopia,retail,,M-PESA Ethiopia,,2026-12-22-eth-mpesa-inter
 ETH,EthSwitch,Ethiopia,retail,,,,2026-12-22-eth-mpesa-interoperable-qr-ethswitch
 ETH,EthSwitch,Ethiopia,other,,,,2026-12-25-eth-digital-id-access-to-services-opinion
 ETH,telebirr SuperApp,Ethiopia,retail,teleEV Charging,Ethio telecom,,2026-12-26-ethio-telecom-expands-ev-charging-network-as-ethiopia-prepares-for-cop
+ETH,Telebirr,Ethiopia,other,,,,2026-12-27-eth-addis-digital-payment-buses-taxis
 GAB,MADIGIPAIE,Gabon,retail,QR code,,,2026-10-12-gab-biometricupdate-gabon-digital-payment-bill-beac-interoperability
 GAB,Madigipaie,Gabon,retail,QR code,Ministry of Digital Economy,,2026-07-07-gabon-lunion-madigipaie-libreville
 GAB,Madigipaie,GAB,retail,GIMAC QR code,Ministry of Digital Economy,,2026-03-01-gabon-madigipaie-taxigab
@@ -675,6 +679,8 @@ GHA,MoMo,Ghana,retail,,MobileMoney Fintech Ltd,,2026-12-24-gha-mobilemoney-finte
 GHA,MTN mobile money,Ghana,retail,,MTN,,2026-12-24-pawapay-performance-degradation-affecting-mtn-openapi-services-x9fh9q
 GHA,mobile money,Ghana,retail,,,,2026-12-25-gtbank-ghana-mobile-money-down-christmas
 GHA,mobile money,Ghana,retail,,MobileMoney Fintech Limited,,2026-12-26-gha-momo-transactions-nearly-ghc5-trillion-2026
+GHA,mobile money interoperability,Ghana,retail,,,,2026-12-28-gha-momo-interoperability-october-2026
+GHA,GhanaPay,GhanaPay,retail,,,,2026-12-27-what-the-november-cyber-attacks-mean-for-ghanas-fintech-ecosystem-ii
 GIN,NimbaPay,Guinea,retail,Mojaloop,BCRG,,2026-07-28-guinea-ecofin-nimbapay-national-instant-payment-system
 GIN,NimbaPay,Guinea,retail,Mojaloop,"BCRG, implemented by Guineenne de Monetique","banks, e-money institutions, microfinance institutions",2026-07-24-guinee-nimbapay-inclusion-financiere-infrastructure-numerique
 GIN,NimbaPay,Guinea,retail,Mojaloop,"BCRG, implemented by Guineenne de Monetique","banks, e-money institutions, microfinance institutions",2026-07-23-guinea-nimbapay-instant-payment-system-launch
@@ -706,6 +712,7 @@ GIN,Switch National Monétique et Digital,Guinée,retail,national switch,Guinée
 GIN,NimbaPay,Guinea,retail,Mojaloop,La Guineenne de Monetique,,2026-11-30-nimbapay-guinea-instant-payment-mojaloop
 GIN,Orange Money,GIN,retail,mobile money,,,2026-12-09-gin-police-contraventions-orange-money-tresor
 GIN,Orange Finances Mobiles Guinée,Guinea,retail,mobile money,Orange Finances Mobiles Guinée,,2026-12-12-gin-avimeg-securite-transactions-electroniques
+GIN,Orange Money,Guinée,retail,,Orange,,2026-12-27-gin-orange-money-transparence-tribune
 GMB,BANTABA 2.0,The Gambia,retail,Mojaloop,Gamswitch,,"2025-12-15 Gambia launches BANTABA 2.0, first real-time interoperable payment system"
 GMB,Wave,Gambia,retail,,Wave Gambia,,2025-06-20-wave-gambia-gtsc-digital-payment-partnership-thepoint
 GMB,Gamswitch,Gambia,retail,"RTGS, ACH",Central Bank of The Gambia,,2024-10-01-dpi-map-gambia-country-profile
@@ -828,6 +835,7 @@ KEN,Pesapal,Kenya,retail,,Pesapal Limited,,2026-12-22-kcb-group-completes-minori
 KEN,M-PESA,KEN,retail,M-PESA,Safaricom,,2026-12-21-ken-mpesa-cross-border-merchant-payments-eac
 KEN,M-PESA,Kenya,retail,,Safaricom,,2026-12-23-ken-cbk-ai-mobile-money-account-rules
 KEN,Airtel Money,Kenya,retail,,Airtel Money,,2026-12-23-ken-cbk-ai-mobile-money-account-rules
+KEN,Pesapal,Pesapal,other,,Pesapal Limited,,2026-12-28-uga-kcb-completes-pesapal-stake-acquisition
 LBR,Inclusive Instant Payment System,Liberia,retail,instant payment,Central Bank of Liberia,Lonestar MTN Mobile Money; Orange Money Liberia,2026-10-01-liberian-observer-liberia-instant-payment-system-5-3m-transactions
 LBR,Inclusive Instant Payment System (IIPS),Liberia,retail,Mojaloop,Central Bank of Liberia,,2026-09-26-lbr-finance-minister-washington-diaspora-payments
 LBR,National Electronic Payment Switch,Liberia,retail,,Government of Liberia,planned,2026-09-26-lbr-finance-minister-washington-diaspora-payments
@@ -882,6 +890,7 @@ LBY,Full Pay,Libya,retail,,Libyana Mobile Phone Company,,2026-12-20-lby-libyana-
 LBY,Libya Pay,Libya,retail,,Libyana Mobile Phone Company,,2026-12-20-lby-libyana-mobile-signs-mou-with-oil-libya-first-gulf-bank-of-libya-to-la
 LBY,Full Pay,Libya,retail,,Libyana and Oil Libya (memorandum only),,2026-12-19-lby-alwasat-489067
 LBY,Palm Payment,Libya,retail,,Masarat FinTech,,2026-12-23-lby-masarat-palm-payment-2-5-million-customers
+LBY,Libya Post financial wallet,Libya,retail,financial wallet,Libya Post,,2026-12-28-lby-libya-post-wallet-national-address-platform
 LSO,M-Pesa,Lesotho,retail,,Vodacom Lesotho,,2026-07-27-vodacom-lesotho-tsetela-m-pesa-investment
 LSO,Tsetela,Lesotho,other,USSD,Vodacom Lesotho with Stanlib Lesotho,,2026-07-27-vodacom-lesotho-tsetela-m-pesa-investment
 LSO,M-Pesa,Lesotho,retail,,Vodacom Lesotho,,2026-07-25-lesotho-basotho-can-now-invest-via-m-pesa
@@ -997,6 +1006,8 @@ MLI,PI-SPI,Mali,retail,,BCEAO,,2026-12-15-xwa-bceao-liste-api-business-pi-spi-ho
 MLI,PI-SPI,Mali,retail,,BCEAO,,2026-11-09-xwa-bceao-liste-api-business-pi-spi-homologuees-nov2026
 MLI,Orange Money,Mali,retail,,,,2026-12-23-mli-ndc-energies-orange-money-sarali
 MLI,SARALI,Mali,retail,Orange Money,Orange Finances Mobiles Mali,,2026-12-24-mli-orange-money-ndc-energies-paiement-digital
+MLI,Moov Money,Mali,retail,Moov Money,Moov Africa Malitel,,2026-12-28-telecoms-moov-africa-malitel-prepare-sa-mutation-numerique-et-mise-sur
+MLI,PI-SPI,Mali,retail,PI-SPI,BCEAO,,2026-12-28-telecoms-moov-africa-malitel-prepare-sa-mutation-numerique-et-mise-sur
 MOZ,Metix,Mozambique,retail,,SIMO,,2026-07-30-mozambique-metix-instant-payments-11000-daily-transfers
 MOZ,SIMOrede,Mozambique,retail,,SIMO,,2026-07-30-mozambique-metix-instant-payments-11000-daily-transfers
 MOZ,M-Pesa,Mozambique,retail,,,,2026-07-30-mozambique-metix-instant-payments-11000-daily-transfers
@@ -1173,6 +1184,7 @@ NER,WAVE,WAVE,retail,,,,2026-12-20-ner-cybercriminalite-la-police-alerte-sur-de-
 NER,PI-SPI,Niger,retail,,BCEAO,,2026-12-21-xwa-pi-spi-52-api-business
 NER,PI-SPI,Niger,retail,,BCEAO,,2026-12-15-xwa-bceao-liste-api-business-pi-spi-homologuees-15-dec-2026
 NER,PI-SPI,Niger,retail,,BCEAO,,2026-11-09-xwa-bceao-liste-api-business-pi-spi-homologuees-nov2026
+NER,Airtel Money,Niger,retail,,Airtel,,2026-12-26-carte-didentite-biometrique-aes-la-police-du-niger-precise-la-validite
 NGA,National Payment Stack,NGA,retail,ISO 20022 payment rail,NIBSS,"banks, microfinance banks, fintechs, mobile money operators, PSPs",2026-09-30-nibss-national-payment-stack-hits-100m-transactions
 NGA,Nigeria Instant Payments (NIP),Nigeria,retail,instant payment system,NIBSS,,2025-12-23-siips-nigeria-instant-payments-2tn
 NGA,SmartCash Nigeria,Nigeria,retail,,Airtel Networks Limited,,2026-10-06-techcabal-airtel-money-ipo-nigeria-smartcash
@@ -1264,6 +1276,8 @@ RWA,MTN payment network,Rwanda,retail,,MTN,,2026-12-19-xea-safaricom-airtel-merc
 RWA,Pesapal,Rwanda,retail,,Pesapal Limited,,2026-12-22-kcb-group-completes-minority-stake-acquisition-in-pesapal
 RWA,MTN Mobile Money,RWA,retail,MTN Mobile Money,MTN,,2026-12-21-ken-mpesa-cross-border-merchant-payments-eac
 RWA,Equity Mobile Money Africa (EMMA),Rwanda,retail,,Equity Group Holdings,,2026-12-24-tza-teknolojia-imani-vilivyochochea-ukuaji-wa-benki
+RWA,MTN Mobile Money,Rwanda,retail,,MTN Rwanda,,2026-12-26-rwa-mobile-number-portability-january-2027
+RWA,Airtel Money,Rwanda,retail,,Airtel Rwanda,,2026-12-26-rwa-mobile-number-portability-january-2027
 SDN,Baladna Bibasata,Sudan,other,USSD via MTN Sudan,Albalad Bank,,2026-10-06-sdn-alwijha24-albalad-bank-mtn-ussd-baladna-bibasata
 SDN,Bankak,Sudan,retail,banking app,,,2026-09-15-sdn-sudantimes-dagalo-unified-cash-digital-prices-darfur
 SDN,Future Bank application,Sudan,retail,banking app,Future Bank,,2026-09-15-sdn-sudantimes-dagalo-unified-cash-digital-prices-darfur
@@ -1620,6 +1634,7 @@ TZA,Vodacom M-Pesa,TZA,retail,Vodacom M-Pesa,Vodacom,,2026-12-21-ken-mpesa-cross
 TZA,Tanzania Instant Payment System (TIPS),TZA,retail,,,,2026-12-24-tza-bot-holds-december-31-digital-payments-deadline
 TZA,Tanzania Quick Response Code (TanQR),TZA,retail,,,,2026-12-24-tza-bot-holds-december-31-digital-payments-deadline
 TZA,Yas and Vodacom remittance gateways,Tanzania,retail,pawaPay,,,2026-12-27-pawapay-performance-degradation-affecting-tanzania-ya-l3xprb
+TZA,Lipa Namba,Lipa Namba,retail,Lipa Namba,,,2026-12-28-tza-cashless-payments-reliable-systems
 UGA,MTN MoMo,Uganda,retail,"MoMo app, USSD *165*3#",MTN Mobile Money (U) Limited,,2026-03-30-mtn-momo-power-of-momo-campaign
 UGA,MTN MoMo,Uganda,retail,mobile money,MTN Uganda,,2025-12-23 URA Launches Enhanced Tax Payment Services on MTN MoMo to Boost Digital Compliance
 UGA,URA tax payment on MTN MoMo,Uganda,other,USSD *165*18#,URA,,2025-12-23 URA Launches Enhanced Tax Payment Services on MTN MoMo to Boost Digital Compliance
@@ -1674,6 +1689,7 @@ UGA,Airtel Money,Uganda,retail,,Airtel,,2026-12-19-xea-safaricom-airtel-merchant
 UGA,MTN Mobile Money,MoMo,retail,,MTN Uganda,,2026-07-05-allafrica-uganda-mtn-outage-disrupts-calls-internet-mobile-money
 UGA,Pesapal,Uganda,retail,,Pesapal Limited,,2026-12-22-kcb-group-completes-minority-stake-acquisition-in-pesapal
 UGA,MTN Mobile Money,UGA,retail,MTN Mobile Money,MTN,,2026-12-21-ken-mpesa-cross-border-merchant-payments-eac
+UGA,Pesapal,Pesapal,other,,Pesapal Limited,,2026-12-28-uga-kcb-completes-pesapal-stake-acquisition
 ZAF,Scan to Pay,ZAF,retail,Samsung Wallet,EFT Corp,,2026-08-31-itweb-co-za-samsung-digital-wallet
 ZAF,Capitec Pay,South Africa,retail,,Capitec Bank,,2026-08-06-compcom-approves-capitecs-walletdoc-acquisition
 ZAF,PayShap,South Africa,retail,Rapid Payments Programme,,,2026-08-06-compcom-approves-capitecs-walletdoc-acquisition

@@ -1,16 +1,17 @@
 {
- "iso3": "MWI",
- "cells": [
-  {
-   "sub_indicator": "financing",
-   "stage": "3",
-   "budget": "rose",
-   "commitment": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "MWI-002;MWI-001",
-   "gaps": "No source from the last three years has the government both saying digital transformation must be paid for from the country's own resources and acting on it: no fund, levy or assigned tax is shown created, collecting or paying.",
-   "note": "Counted from the four questions by study-ladder-domesticfinancing.py."
-  }
- ]
+  "iso3": "MWI",
+  "cells": [
+    {
+      "sub_indicator": "financing",
+      "stage": "4",
+      "budget": "rose",
+      "commitment": "acted",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "MWI-002;MWI-001;MWI-004",
+      "gaps": "No figure for money spent on digital lines from 2024 is held.",
+      "note": "The digital lines held in both years rose 5.7% and the Universal Service Fund is paying for 75 school ICT laboratories in 2026 (MWI-004), so 4. Not 5: no account shows most of a budget spent.",
+      "as_at": "2026-12-28"
+    }
+  ]
 }

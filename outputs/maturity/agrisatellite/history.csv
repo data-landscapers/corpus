@@ -157,3 +157,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-09,UGA,data.geospatial--agricultural-use-of-satellite-data,fact,2,2,UGA-002,The insurance consortium says it monitors farms with satellite data; no government service is shown.
 2026-12-16,AGO,data.geospatial--agricultural-use-of-satellite-data,fact,3,3,AGO-005;AGO-006;AGO-003,"A precision farming service applied on 3,000 hectares gives no count of farmers and no publishing schedule, so the stage holds."
 2026-12-25,GIN,data.geospatial--agricultural-use-of-satellite-data,fact,unplaced,3,GIN-002,"The meteorology agency's services page says it runs farming services that use satellite observations. It names a monthly bulletin, but no issue of it has been found."
+2026-12-28,MLI,data.geospatial--agricultural-use-of-satellite-data,fact,2,3,MLI-009,IWMI reports that the National Directorate of Agriculture has run the MaliDMS satellite drought monitoring system since 7 October 2026.

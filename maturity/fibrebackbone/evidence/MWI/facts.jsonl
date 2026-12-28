@@ -15,3 +15,5 @@
 {"n": 47, "slug": "2024-07-23-moz-2024-east-africa-submarine-cable-outage-report", "facts": [], "systems": [], "note": "Only cross-border links are stated, no national backbone."}
 {"n": 58, "slug": "2026-11-17-mwi-ses-expands-rural-school-connectivity", "facts": [], "systems": [], "note": "Document states nothing this study asks."}
 {"n": 62, "slug": "2026-11-23-mwi-africas-digital-independence-the-new-infrastructure-race-has-begun", "facts": [], "systems": [{"system": "Digital Malawi Acceleration Project fibre backbone", "country_label": "2,000 km fibre backbone", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "A planned 2,000 km backbone with no contract or works stated is not building."}
+{"n": 64, "slug": "2026-12-27-2026-2027-a-year-of-impact-for-macra", "facts": [], "systems": [], "note": "Only microwave links and mobile towers."}
+{"n": 65, "slug": "2026-12-09-mwi-worldbank-dmap-af-updated-pid-p505095", "facts": [], "systems": [], "note": "Site connectivity and cell towers only; no backbone is stated."}

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "protection",
-      "stage": "4",
+      "stage": "5",
       "rules": "inforce",
       "redress": "redress",
-      "enforced": "",
+      "enforced": "enforced",
       "cap": "",
       "flags": "",
-      "stage_sources": "UGA-007;UGA-004",
-      "gaps": "No source found since October 2023 reports a fine, sanction or complaint figures for digital financial services.",
-      "note": "Stage 4c 2026-10-26: The Bank of Uganda's complaints mechanism and the microfinance regulator both took complaints in 2024, digital lenders' included, which answers question 3. Nothing found reports enforcement.",
-      "as_at": "2026-11-30"
+      "stage_sources": "UGA-007;UGA-004;UGA-014",
+      "gaps": "No source found since October 2023 reports a fine or sanction against a digital provider or lender.",
+      "note": "Stage 5: the rules are in force and the Bank of Uganda takes complaints, and a December 2026 Daily Monitor column reports 154,683 complaints about mobile money and mobile banking in the last financial year, which answers question 4.",
+      "as_at": "2026-12-28"
     }
   ]
 }

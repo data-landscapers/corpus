@@ -2,3 +2,5 @@
 {"n": 24, "slug": "2026-10-29-acet-unlocking-africas-digital-potential", "facts": [], "systems": [], "note": "Only a national access figure, not rural."}
 {"n": 29, "slug": "2026-10-08-world-development-indicators-selection-2026-11-10", "facts": [], "systems": [], "note": "Lines give national and urban access, not rural access, which is what the study assesses.", "claims": {"wdi-1407062165": "nothing: national figure, study assesses rural access", "wdi-2c1a139940": "nothing: urban figure, study assesses rural access"}}
 {"n": 58, "slug": "2025-09-29-dza-mena-setbacks-and-persistent-challenges-to-the-right-to-information", "facts": [], "systems": [], "note": "Document states nothing on rural electricity."}
+{"n": 66, "slug": "2026-10-01-2026-iiag-scorecard-tunisia", "facts": [], "systems": [], "note": "Energy access index score only; no rural share."}
+{"n": 67, "slug": "2026-12-26-tun-steg-400000-compteurs-intelligents-2027", "facts": [], "systems": [], "note": "STEG smart meters and planned customer platform; no rural electricity access figure."}

@@ -155,3 +155,8 @@
 {"n": 778, "slug": "2026-12-21-xaf-paymentexpert-remittance-corridors-papss", "facts": [], "systems": [], "note": "Nothing on payment of taxes or fees."}
 {"n": 780, "slug": "2026-10-14-european-union-office-of-the-auditor-general-uganda-2026-eu-twinning-audit-capacity", "facts": [], "systems": [], "note": "An EU Twinning project for the Auditor General states nothing on tax or fee payment."}
 {"n": 784, "slug": "2025-12-15-uga-why-registering-children-for-a-nin-early-matters-says-nira", "facts": [], "systems": [], "note": "Nothing on tax or fee payment."}
+{"n": 785, "slug": "2026-12-28-digital-public-infrastructure-is-india-s-quietest-export", "facts": [], "systems": [], "note": "No electronic tax or fee payment is stated."}
+{"n": 786, "slug": "2026-12-28-uga-kcb-completes-pesapal-stake-acquisition", "facts": [], "systems": [], "note": "Nothing on tax or fee payment."}
+{"n": 787, "slug": "2026-12-28-uga-who-protects-us-when-digital-banking-fails", "facts": [], "systems": [{"system": "EFRIS", "country_label": "Uganda", "class": "other", "platform": "", "owner": "Uganda Revenue Authority", "tiers": "national"}], "note": "Only an electronic receipting system; no electronic payment of taxes stated."}
+{"n": 788, "slug": "2026-12-28-high-hopes-advancing-africa-s-satellite-ambitions", "facts": [], "systems": [], "note": "Nothing on paying taxes or fees."}
+{"n": 789, "slug": "2026-12-27-xaf-sumsub-deepfake-fraud-african-markets", "facts": [], "systems": [], "note": "No electronic tax or fee payment stated."}

@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-GIN,eservices,services,coverage,underway,2026-12-19,GIN-001;GIN-002;GIN-003;GIN-004;GIN-005;GIN-006;GIN-007;GIN-008,,
+GIN,eservices,services,coverage,inservice,2026-12-17,GIN-009,GIN-008=underway;GIN-010=underway;GIN-007=underway;GIN-003=underway;GIN-004=underway;GIN-005=underway;GIN-002=underway;GIN-006=underway;GIN-001=underway,
 GIN,eservices,gateway,coverage,,,,,nothing found
 GIN,eservices,usage,coverage,,,,,nothing found

@@ -35,3 +35,4 @@
 {"n": 158, "slug": "2026-12-10-cod-comite-pilotage-reseau-diffusion-contenus-publics", "facts": [], "systems": [], "note": "No share of the population using the internet is given."}
 {"n": 159, "slug": "2026-12-25-rtr-beni-boji-retablir-reseaux-baraka-fizi", "facts": [], "systems": [], "note": "No figure for the share of people using the internet."}
 {"n": 160, "slug": "2026-12-15-cod-walikale-mubi-semaine-sans-reseau-vodacom", "facts": [], "systems": [], "note": "No share of people using the internet."}
+{"n": 162, "slug": "2026-12-28-cod-3000-sites-telecoms-ruraux-2030", "facts": [], "systems": [{"system": "ARPTC mobile internet penetration rate", "country_label": "35.5% nationally, June 2026 (subscription-based)", "class": "other", "platform": "", "owner": "ARPTC", "tiers": ""}], "note": "Only the regulator's penetration rate, which the study does not use."}

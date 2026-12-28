@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "MWI-011;MWI-005",
-      "gaps": "",
-      "note": "Birth and death registration are integrated with the ID (2025), and the NRB reports 3.5 million births registered with unique identifiers and 179,000 deaths flagged in the NRIS (2025).",
-      "as_at": "2026-10-23"
+      "gaps": "World Bank project documents of late 2026 propose modernising and integrating NRIS and CRVS; they do not say the link the bureau reported in 2025 is absent.",
+      "note": "Birth and death registration are integrated with the ID (2025), and the NRB reports 3.5 million births with unique identifiers and 179,000 deaths flagged (2025). The newer financing to modernise the integration does not undo a link reported in use, so 5 holds.",
+      "as_at": "2026-12-28"
     }
   ]
 }

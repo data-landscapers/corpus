@@ -39,6 +39,7 @@ BEN,2025-03-01-benin-rapex-version-citoyen-31-decembre-2024,,2026-10-19
 BEN,2025-06-01-benin-rapex-31-mars-2025,,2026-10-19
 BEN,2025-11-26-ben-mnd-budget-2026-quatre-projets-phares,,2026-10-19
 BEN,2025-11-27 Benin Cuts Digital Budget by 6.32% Despite Expanding Tech Ambitions,,2026-10-19
+BEN,2025-11-28-ben-benin-cuts-2026-digital-budget-but-prioritizes-ai-broadband-rollout,,2026-12-28
 BEN,2025-12-04-ben-loi-2025-22-lf-2026-adoptee,,2026-10-19
 BEN,2026-01-01-ben-programme-investissement-public-2026-2028-companion,,2026-10-19
 BEN,2026-03-27-ben-rapex-31-decembre-2025-companion,,2026-10-19
@@ -131,6 +132,7 @@ CIV,2024-09-16-civ-cote-d-ivoire-la-plateforme-econseil-2-0-vitrine-de-la-numeri
 CIV,2024-09-19-civ-services-telecoms-les-acquis-du-desenclavement-numerique-de-la-cote-d,,2026-11-05
 CIV,2024-11-20-civ-assemblee-nationale-de-cote-d-ivoire-abidjan-le-20-novembre-2024-proje,,2026-10-24
 CIV,2024-11-28-civ-ansut-sutel-2024-fonds-service-universel-digitalmag,,2026-10-19
+CIV,2024-12-06-civ-projet-de-budget-2025,,2026-12-28
 CIV,2024-12-17-ansut-roa-bn-assemblee-generale-constitutive-conakry,,2026-10-19
 CIV,2024-12-18-civ-2025-356-22126,,2026-10-19
 CIV,2024-12-18-civ-2025-356-23237,,2026-10-19
@@ -226,6 +228,8 @@ COD,2026-12-05-cod-larptc-laisse-place-a-larptic-felix-tshisekedi-nomme-sandra-t
 COD,2026-12-09-cod-carte-identite-onip-souverainete-donnees,,2026-12-11
 COD,2026-12-14-cod-carte-identite-ppp-15-ans-margins,,2026-12-16
 COD,2026-12-23-cod-3000-sites-connectivite-rurale,,2026-12-25
+COD,2026-12-28-cod-3000-sites-telecoms-ruraux-2030,,2026-12-28
+COD,2026-12-28-cod-nkamba-connectivite-rurale-fdsu,,2026-12-28
 COG,2023-12-29-cog-2024-cst-fasuce,,2026-10-19
 COG,2024-12-30-cog-2025-45-118,,2026-10-19
 COG,2024-12-30-cog-2025-cst-fasuce,,2026-10-19
@@ -395,6 +399,7 @@ GHA,2026-12-15-xaf-accountability-lab-eight-lessons,,2026-12-18
 GHA,2026-12-17-bandim-parliaments-fund-ai-strategies,,2026-12-19
 GHA,2026-12-17-gha-communications-committee-chair-warns-ai-could-widen-africa-s-rural-urban-digital,,2026-12-18
 GHA,2026-12-20-gha-imani-telecom-sector-performance-governance-diagnostic,,2026-12-23
+GHA,2026-12-28-give-otis-girls-in-ict-a-date-for-their-second-project,,2026-12-28
 GIN,2024-12-17-ansut-roa-bn-assemblee-generale-constitutive-conakry,,2026-10-19
 GIN,2024-12-31-gin-lfi-2025-loi-l-2024-023-cnt-companion,,2026-10-19
 GIN,2025-06-26-gin-mosaiqueguinee-grand-prix-ansuten-2eme-edition,,2026-12-18
@@ -403,10 +408,12 @@ GIN,2025-10-29-gin-avis-a-manifestation-d-interet-recrutement-d-un-cabinet-pour-
 GIN,2026-03-31-gin-lfi-2026-loi-l-2026-010-cnt-companion,,2026-10-19
 GIN,2026-05-26-ecofin-guinea-3pct-tax-foreign-digital-services,,2026-10-19
 GIN,2026-10-07-gin-renforcement-des-capacites-a-l-usage-du-numerique-l-ansuten-lance-la-q,,2026-11-01
+GIN,2026-11-01-gin-declaration-de-la-republique-de-guinee-a-la-conference-de-plenipotenti,,2026-12-28
 GIN,2026-11-02-gin-connectivit-en-afrique-la-24e-runion-du-fratel-explore-les-grands-dfis,,2026-11-03
 GIN,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 GIN,2026-12-11-ken-smart-africa-council-african-regulators-16th-meeting,,2026-12-13
 GIN,2026-12-25-telecommunications-en-guinee-abdoulaye-barry-fesatel-regrette-labsence,,2026-12-27
+GIN,2026-12-27-gin-budget-2027-digital-ministry-breakdown,,2026-12-28
 GMB,2025-01-06-gmb-approved-budget-2025-companion,,2026-10-19
 GMB,2025-03-26-gmb-upper-saloum-nam-seeks-update-on-universal-service-fund,,2026-12-18
 GMB,2026-01-05-gmb-approved-budget-2026-companion,,2026-10-19
@@ -423,6 +430,7 @@ GNB,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-
 GNQ,2023-12-06-gnq-lpge-2024-ley-3-2023-companion,,2026-10-19
 GNQ,2025-12-09-guinea-ecuatorial-ley-presupuestos-generales-estado-2026,,2026-10-19
 GNQ,2026-02-13-ortel-orden-ministerial-1-2026-mercado-capacidad-banda-ancha,,2026-11-05
+KEN,2024-03-20-ken-state-unveils-sh10b-plan-to-expand-broadband-access,,2026-12-28
 KEN,2024-06-01-ken-pbb-fy2024-25-companion,,2026-10-19
 KEN,2024-09-14-ken-ca-to-lay-2-500km-of-fibre-accross-19-counties,,2026-11-01
 KEN,2025-01-31-ken-authority-targets-313-sub-locations-with-mobile-network-connectivity,,2026-11-01
@@ -489,6 +497,8 @@ MAR,2024-01-01-mar-mtnra-connectivite-service-universel-pnhd,,2026-10-19
 MAR,2024-01-01-maroc-mtnra-budget-annuel-dotations-par-chapitre,,2026-10-19
 MAR,2024-12-23-mar-lavieeco-pnhd-phase1-99pct-rural-zones,,2026-10-19
 MAR,2024-12-25-mar-morasses-budgetaires-lf-2025-tome-1-companion,,2026-12-09
+MAR,2025-05-20-mar-chambre-des-conseillers-pnhd-oral-answer,,2026-12-28
+MAR,2025-05-21-mar-8-4,,2026-12-28
 MAR,2025-10-15-mar-connectivite-5g-et-e-gouvernement-amal-el-fallah-seghrouchni-fait-le-b,,2026-10-24
 MAR,2025-10-19-mar-plf-2026-rapport-comptes-speciaux-tresor-companion,,2026-10-19
 MAR,2025-10-23-mar-voici-les-evolutions-des-budgets-ministeriels-en-2026-par-rapport-a-20,,2026-11-02
@@ -533,6 +543,7 @@ MLI,2026-11-05-ner-numerique-dans-lespace-aes-la-feuille-de-route-de-lan-ii-adop
 MLI,2026-11-06-mli-burkina-mali-niger-l-aes-adopte-sa-feuille-de-route-numerique-commune,,2026-11-11
 MLI,2026-11-27-mli-12eme-session-conseil-dadministration-de-lagefau-le-premier-ministre-abdoul,,2026-11-28
 MLI,2026-11-30-mli-agefau-connectivity-programme-2027,,2026-12-02
+MLI,2026-12-28-donnees-personnelles-lapdp-mobilise-ses-partenaires,,2026-12-28
 MOZ,2007-07-04-mocambique-diploma-ministerial-79-2007-contribuicoes-fsau,,2026-10-19
 MOZ,2024-01-01-incm-relatorio-regulacao-comunicacoes-2024,,2026-10-19
 MOZ,2025-02-21-moz-poor-infrastructure-and-low-connectivity-remain-barriers-to-digitisati,,2026-11-12
@@ -603,6 +614,7 @@ MWI,2026-09-04-ecofinagency-malawi-private-investment-digital-connectivity,,2026
 MWI,2026-11-09-xaf-african-union-concludes-6th-ordinary-session-stc-education-science-technology,,2026-11-11
 MWI,2026-11-26-mwi-malawi-just-relaunched-its-power-of-data,,2026-11-28
 MWI,2026-12-15-xaf-accountability-lab-eight-lessons,,2026-12-18
+MWI,2026-12-27-2026-2027-a-year-of-impact-for-macra,,2026-12-28
 NAM,2024-01-01-cran-revised-universal-access-and-gap-analysis-report-2024,,2026-10-19
 NAM,2024-02-01-nam-estimates-revenue-income-expenditure-2024-25-2026-27-companion,,2026-10-19
 NAM,2024-06-21-namibia-gg-8384-cran-universal-service-levy-withdrawal-and-notice-of-intention,,2026-10-19
@@ -677,6 +689,7 @@ NGA,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-
 NGA,2026-12-19-nga-nccide-approves-42-memoranda-egov-master-plan,,2026-12-23
 NGA,2026-12-21-nga-uk-fcdo-igf-2026-digital-access-programme,,2026-12-23
 NGA,2026-12-22-nigeria-moves-to-digitise-national-heritage-for-ai-development,,2026-12-23
+NGA,2026-12-28-nga-nitda-national-library-heritage-digitisation,,2026-12-28
 RWA,2020-07-01-rwa-uaf-2020-universal-access-fund,,2026-10-19
 RWA,2024-06-26-rwa-2024-28-98,,2026-10-19
 RWA,2024-10-11-rwa-board-decision-n-03-bd-ict-rura-2024-of-11-october-2024-determining-th,,2026-11-02
@@ -801,6 +814,7 @@ SYC,2026-10-19-syc-seychelles-targets-2027-start-for-digital-system-to-modernise
 SYC,2026-11-13-syc-2027-budget-book-part-1-estimates-companion,,2026-11-15
 SYC,2026-11-27-syc-national-assembly,,2026-12-19
 SYC,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
+SYC,2026-12-21-syc-seychelles-sets-out-to-get-nearly-everyone-online-by-2031,,2026-12-28
 TCD,2024-01-10-tcd-circulaire-portant-instructions-relatives-a-l-execution-du-budget-gene,,2026-10-28
 TCD,2025-01-08-tcd-le-systeme-informatique-de-gestion-des-finances-publiques-officielleme,,2026-10-28
 TCD,2025-01-14-tcd-rwanda-leads-africa-s-digital-public-finance-transformation,,2026-10-28
@@ -810,6 +824,7 @@ TCD,2026-04-29-tcd-le-gouvernement-renforce-les-capacites-des-administrateurs-de
 TCD,2026-08-04-tchad-budget-2027-numerique-finances-publiques,,2026-10-19
 TCD,2026-11-23-acet-how-can-africa-mobilize-capital-for-digital-transformation,,2026-11-24
 TCD,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
+TCD,2026-12-28-tcd-centre-communautaire-multimedia-amdjarass,,2026-12-28
 TGO,2022-01-01-bmz-tgo-001-digitale-transformation-digital-transformation-in-togo,,2026-10-19
 TGO,2024-01-01-kfw-tgo-002-e-governance-fur-effiziente-finanzverwaltung,,2026-10-19
 TGO,2025-01-01-kfw-tgo-001-e-governance-fur-effiziente-finanzverwaltung-ii-efficient,,2026-10-19
@@ -827,6 +842,7 @@ TUN,2026-08-04-sara-zaafrani-zenzri-devoile-les-grandes-orientations-du-projet-d
 TUN,2026-10-29-acet-unlocking-africas-digital-potential,,2026-11-01
 TUN,2026-11-09-tun-tunisia-356m-digital-transformation-2027,,2026-11-12
 TUN,2026-11-19-tun-minister-hemissi-presents-his-record-and-it-was-anything-but,,2026-11-22
+TUN,2026-11-19-tun-tunisie-vers-linternet-par-satellite-et-la-fin-du-reseau-de-cuivre,,2026-12-28
 TUN,2026-12-04-lby-economistemaghrebin-forum-5g-tuniso-libyen,,2026-12-05
 TUN,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08,,2026-12-09
 TZA,2024-08-26-tza-vol-iv-development-estimates-2024-25-as-passed-companion,,2026-10-19
@@ -905,7 +921,9 @@ UGA,2026-11-30-african-leaders-push-for-greater-control-over-health-data-and-ai-
 UGA,2026-12-06-ken-agricultural-extension-digital-age-opinion,,2026-12-08
 UGA,2026-12-11-uga-national-data-centre-nears-full-capacity-as-ict-sector-faces-sh88b,,2026-12-13
 UGA,2026-12-22-uga-ucc-pwd-digital-inclusion,,2026-12-23
+UGA,2026-12-26-uga-soma-sente-banknote-reader-app-pilot,,2026-12-28
 ZAF,2024-02-21-zaf-ene-2024-full-estimates-of-national-expenditure-companion,,2026-10-19
+ZAF,2026-01-05-zaf-question-nw6279-to-the-minister-of-communications-and-digital-technolo,,2026-12-28
 ZAF,2026-02-25-zaf-2026-vote-11-dpsa-egovernment,,2026-10-19
 ZAF,2026-02-25-zaf-2026-vote-30-p4-digital-postal-access,,2026-10-19
 ZAF,2026-02-25-zaf-ene-2026-full-estimates-of-national-expenditure-companion,,2026-10-19

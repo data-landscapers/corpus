@@ -391,6 +391,8 @@ COG,eSIGL (Open mSupply),Congo,single-function,Open mSupply,"DPM, Ministry of He
 COG,DHIS2,SNIS (DHIS2),hmis,DHIS2,Ministry of Health,,2023-10-25-cog-hispwca-suivi-vaccinal-dhis2
 COG,Systeme d'Information Communautaire (SIC),Congo,community,,Ministry of Health and Population,,2026-10-28-cog-talangai-lancement-de-la-formation-des-relais-communautaires-sur-lutil
 COG,Mangwele and Mavimpi mobile apps,Congo,community,,Ministry of Health and Population,,2024-01-01-cog-republic-of-the-congo-2024-community-health-maturity-assessment
+COG,Open mSupply (e-SIGL),Congo,single-function,Open mSupply,Ministry of Health and Population,,2026-12-26-cog-evaluation-systeme-open-msupply
+COG,DHIS2,Congo,hmis,DHIS2,,,2026-12-26-cog-evaluation-systeme-open-msupply
 COM,DHIS2 national health management information system (HMIS),national health management information system (HMIS),hmis,DHIS2,"Ministry of Health, with technical assistance from HISP Rwanda",not stated; national,2026-07-01-dhis2-comores-climate-health-country-profile
 COM,DHIS2 disease surveillance,,single-function,DHIS2,Ministry of Health,not stated,2026-07-01-dhis2-comores-climate-health-country-profile
 COM,DHIS2 community health,,community,DHIS2,Ministry of Health,not stated,2026-07-01-dhis2-comores-climate-health-country-profile
@@ -515,6 +517,8 @@ DZA,dossier électronique du patient (DEM),Guelma wilaya,emr,,Direction de la Sa
 DZA,"radiology network, Chekrouba clinic",Guelma wilaya,single-function,,,,2023-12-13-dza-guelma-la-numerisation-des-services-de-sante-lancee
 DZA,dossier electronique du malade,Oran university hospital electronic patient record,emr,,"Etablissement hospitalier universitaire 1er novembre 1954, Oran",T1,2023-12-11-dza-secteur-de-la-sante-la-totale-numerisation-prevue-fin-2023
 DZA,dossier médical électronique,Algeria,emr,,Ministry of Health,,2026-12-13-dza-dossier-medical-electronique-evaluation
+DZA,حملي DZ,Hamli DZ pregnancy app with digital medical file,tracker,,Ministry of Health,,2026-12-27-dza-national-pregnancy-record-hamli-dz-app
+DZA,Electronic medical record (DME),Algeria,emr,,Ministry of Health,,2026-12-27-dza-transfert-electronique-patients-dme
 EGY,Egypt Smart Healthcare Platform,Egypt Smart Healthcare Platform,emr,,Ministry of Health and Population (proposed; discussed with MTS and Inspur),Proposed only: to connect health facilities through a unified network; no tiers stated,2026-09-14-egy-dailynews-unified-platform-patient-records
 EGY,Hospital EMRs,EMR,emr,,,314 hospitals (reports of 2024-2026),2026-03-31 Africa we have a data problem
 EGY,Electronic medical information system at Alexandria primary health care units,,emr,,,Primary health care units in Alexandria (2014),2026-03-31 Africa we have a data problem
@@ -749,6 +753,7 @@ GMB,Electronic Logistics Management Information System (eLMIS),eLMIS,single-func
 GMB,Integrated Disease Surveillance and Response (IDSR),IDSR,single-function,,Ministry of Health,electronic system not interoperable with DHIS2; facility-level data collection needs further digitalisation,2023-07-01-gmb-the-primary-health-care-system-of-the-gambia-a-primary-health-care-per
 GMB,Health Management Information System (DHIS2),HMIS,hmis,DHIS2 (District Health Information System version 2),"HMIS Unit, Directorate of Planning and Information, Ministry of Health","data reported from hospitals, district hospitals, major and minor health centres, community clinics and health posts, NGO and private facilities and the village health service",2022-07-01-gmb-service-statistics-report-2021
 GMB,DHIS2 national health information system,National health information system (DHIS2),hmis,DHIS2,,,2026-09-02-gmb-the-gambia-launches-education-data-center-to-publicly-share-education-data
+GMB,HaddyCare,GMB,emr,,a women's-health NGO,,2026-07-24-gmb-dundal-intelligent-systems-for-institutions-that-matter
 GNB,DHIS2,national health management information system (HMIS),hmis,DHIS2,Ministry of Health; technical support Saudigitus (HISP Mozambique),"not stated; national, in use since 2013",2026-08-03-dhis2-guinea-bissau-climate-health-country-profile
 GNB,DHIS2 disease surveillance,,single-function,DHIS2,Ministry of Health,not stated,2026-08-03-dhis2-guinea-bissau-climate-health-country-profile
 GNB,DHIS2 ITN campaign planning and management,,single-function,DHIS2,Ministry of Health; National Malaria Control Programme,not stated,2026-08-03-dhis2-guinea-bissau-climate-health-country-profile
@@ -1045,6 +1050,7 @@ MAR,medical record application in maxillofacial surgery,computerised medical rec
 MAR,HOSIX,"Système d'Information (HOSIX), holding the patient files of primary care users",emr,HOSIX,"Ministry of Health and Social Protection, Taounate provincial delegation","primary health care establishments, local emergency units, the reproductive health reference centre and birthing houses of Taounate province",2024-04-23-mar-details-de-l-avis-d-achat-prestation-d-assistance-technique-liee-au-sy
 MAR,échographie prénatale assistée par intelligence artificielle,MAR,tracker,,Ministère de la Santé et de la Protection Sociale,,2026-10-09-mar-echographie-prenatale-assistee-par-ia-le-maroc-etend-son-programme-pil
 MAR,Dossier patient partagé,Morocco,emr,,,,2026-12-18-laayoune-apebi-ai-public-procurement
+MAR,National Medicines Observatory,National Medicines Observatory,single-function,,AMMPS,,2026-12-28-without-digitalization-healthcare-reform-moves-blindly
 MDG,DHIS2 Tracker,"DHIS2 Tracker (suivi individuel de la vaccination, PEV)",tracker,DHIS2 Tracker,"Ministère de la Santé Publique, with WHO support",pilot launched 9-10 June 2026 in the 20 Centres de Santé de Base and 54 private vaccination sites of Antananarivo-Renivohitra district; national extension planned,2026-08-01-who-dhis2-tracker-pilot-vaccination
 MDG,DHIS2 (surveillance de la résistance aux antimicrobiens),"plateforme DHIS2, indicateurs de surveillance de la RAM",single-function,DHIS2,"Ministère de la Santé Publique, under the World Bank-financed PPSB project with WHO technical support","not stated; indicators configured 29 March-3 April 2026, about 60 multisector users trained 20-24 April 2026",2026-08-01-who-dhis2-tracker-pilot-vaccination
 MDG,Vigimobile,Vigimobile (notification électronique des EMI et MAPI),single-function,Vigimobile,national pharmacovigilance system; training financed by WHO,central and regional trainers and pharmacovigilance focal points of all DRSP trained 22-24 April 2026,2026-08-01-who-dhis2-tracker-pilot-vaccination

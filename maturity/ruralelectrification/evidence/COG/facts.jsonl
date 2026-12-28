@@ -6,3 +6,4 @@
 {"n": 54, "slug": "2024-12-07-cog-electrification-des-zones-rurales-vers-la-validation-du-projet", "facts": [{"sub_indicator": "rural", "aspect": "access", "value": "official:12.4", "fact": "The report gives Congo's rural electrification rate as 12.4 per cent in 2021.", "as_of": "2021", "date_precision": "year", "system": "", "class": "ruralpower"}], "systems": [], "note": ""}
 {"n": 74, "slug": "2026-12-04-cog-ecomatin-e2c-pret-60-milliards-fcfa-parel", "facts": [], "systems": [], "note": "A loan for urban grid works in Brazzaville and Pointe-Noire; no rural access figure."}
 {"n": 76, "slug": "2026-12-09-xaf-africas-ai-revolution-deepens-digital-divide-among-young-people-survey", "facts": [], "systems": [], "note": "No rural electricity access figure stated."}
+{"n": 82, "slug": "2026-10-01-2026-iiag-scorecard-congo", "facts": [], "systems": [], "note": "Energy access index score only; no rural electricity share."}

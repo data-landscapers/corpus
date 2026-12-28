@@ -102,3 +102,4 @@
 {"n": 356, "slug": "2026-07-05-allafrica-uganda-mtn-outage-disrupts-calls-internet-mobile-money", "facts": [], "systems": [], "note": "A power failure at one of MTN Uganda's own data centres; nothing says it is for hire."}
 {"n": 362, "slug": "2026-12-24-uga-ai-in-2026-the-year-the-machine-began-taking-over-the-work", "facts": [], "systems": [], "note": "No data centre in Uganda is named."}
 {"n": 363, "slug": "2026-03-26-uga-monitor-govt-defends-facebook-ban-regulate-ai", "facts": [], "systems": [{"system": "National Data Center", "country_label": "National Data Center", "class": "other", "platform": "", "owner": "NITA-U", "tiers": ""}], "note": "The National Data Center is described as hosting government agencies' systems only, at no cost; no hire to outside customers is stated."}
+{"n": 364, "slug": "2026-12-28-digital-public-infrastructure-is-india-s-quietest-export", "facts": [], "systems": [], "note": "No data centre in the country is named."}

@@ -3,18 +3,18 @@
   "cells": [
     {
       "sub_indicator": "core",
-      "stage": "2",
+      "stage": "3",
       "finance": "inuse",
       "revenue": "inuse",
-      "payroll": "",
+      "payroll": "inuse",
       "renewed": "",
-      "architecture": "",
+      "architecture": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "SLE-003",
-      "gaps": "No source found from 2023 or later says both the tax system and the payroll are in use.",
-      "note": "Counted from the four questions by study-ladder-coresystems.py.",
-      "as_at": "2026-12-03"
+      "stage_sources": "SLE-001;SLE-014;SLE-003",
+      "gaps": "No source found says a finance, tax or payroll system went live on a new or upgraded system since October 2023.",
+      "note": "The Auditor-General's 2025 audit found payroll irregularities in the financial management system, so payroll runs on it alongside finance and tax: stage 3. No system renewed since October 2023 is on record, so not 4.",
+      "as_at": "2026-12-28"
     }
   ]
 }

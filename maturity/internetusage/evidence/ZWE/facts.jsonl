@@ -42,3 +42,4 @@
 {"n": 149, "slug": "2025-07-10-zwe-ministry-of-ict-calls-for-public-input-on-national-child-online-protec", "facts": [], "systems": [], "note": "No internet use figure."}
 {"n": 151, "slug": "2026-12-22-zwe-newsday-econet-data-prices-tax-comparison", "facts": [], "systems": [], "note": "Gives data traffic and remarks on low smartphone penetration; no share of people using the internet."}
 {"n": 153, "slug": "2026-12-24-zwe-government-takes-24-cents-per-dollar-on-data", "facts": [], "systems": [], "note": "No share of people using the internet; only mobile data traffic volumes."}
+{"n": 154, "slug": "2025-10-14-zwe-zimbabwe-potraz-pushes-for-full-digital-inclusion-across-nation", "facts": [], "systems": [{"system": "POTRAZ internet penetration rate", "country_label": "81.83% internet penetration, Q2 2025 (regulator)", "class": "other", "platform": "", "owner": "POTRAZ", "tiers": ""}], "note": "Only the regulator's penetration rate, a subscription count."}

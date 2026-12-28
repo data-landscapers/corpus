@@ -47,3 +47,4 @@
 {"n": 119, "slug": "2026-12-24-gin-guinee-telecom-commission-parlementaire", "facts": [], "systems": [], "note": "Nothing on international fibre routes."}
 {"n": 120, "slug": "2026-04-17-gin-africa-risks-becoming-a-testing-ground-not-a-builder-in-the-ai-economy", "facts": [], "systems": [], "note": "No cable or fibre route for Guinea is named."}
 {"n": 121, "slug": "2026-12-25-telecommunications-en-guinee-abdoulaye-barry-fesatel-regrette-labsence", "facts": [], "systems": [], "note": "No international fibre route is mentioned."}
+{"n": 122, "slug": "2026-10-01-gin-infrastructures-strategiques-souverainete-numerique-en-guinee", "facts": [{"sub_indicator": "routes", "aspect": "routes", "value": "one", "fact": "Guinea's digital ministry says a second and third submarine cable are being deployed, which implies one cable now serves the country.", "as_of": "2026-10", "date_precision": "month", "system": "Submarine cable", "class": "route"}], "systems": [], "note": ""}

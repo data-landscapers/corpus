@@ -229,6 +229,7 @@ NER,PAPSS,Niger,other,Pan-African Payment and Settlement System,PAPSS,"Extended 
 NER,SIGMAP-Niger,Niger,procurement,sigmap.marchespublics.ne,DGCMP/OB,,2026-02-25-ner-lesahel-digitalisation-marches-publics
 NER,système de dématérialisation des marchés publics et des délégations de service public,Niger,procurement,,"DGCMP/OB, Ministère des Finances",,2022-06-09-ner-marchespublics-dematerialisation-modules
 NER,SIGMAP,Niger,procurement,Portail des marchés publics,"DGCMP/EF, Ministry of Finance",,2016-11-02-ner-minfin-lancement-sigmap-discours
+NER,eTresorNiger,Treasury payment platform,other,,DGT/CP,,2026-12-28-ner-etresorniger-dgtcp-sensibilisation
 NGA,TeamApt,Nigeria,other,"switching and processing, Mastercard acquiring",Moniepoint Inc.,,2026-08-13-nigeria-teamapt-mastercard-network-access
 NGA,PAPSS,Pan-African Payment and Settlement System,other,,,,2026-09-23-papss-remita-super-app
 NGA,Remita,Remita,other,Remita rails,Remita,,2026-09-23-papss-remita-super-app
@@ -319,6 +320,7 @@ TCD,FEN (Facturation Electronique Normalisee),FEN,other,,Ministry of Finance,,20
 TCD,e-procurement project,Chad,procurement,,,,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08
 TCD,E-Marchés (Gouv-Connect),Chad,procurement,Gouv-Connect,Secrétariat Général du Gouvernement,,2025-10-03-tcd-tchad-digitalisation-de-ladministration-tchadienne-lancement-de-la-pla
 TCD,electronic public procurement system,Chad e-procurement (DGCMP),procurement,,DGCMP,,2026-12-15-tchad-le-minist-re-des-t-l-communications-quipe-la-dgcmp-en-mat-riel-informatiqu
+TCD,e-procurement system,Chad,procurement,,,,2025-08-24-tcd-chad-digital-transformation-project-p180000-implementation-status-resu
 TGO,PI-SPI,Togo,other,instant payment system,BCEAO,,2025-11-18 BCEAO Launches Developer Sandbox for Instant Payments
 TGO,e-GP,Togo,procurement,,ARCOP,,2025-10-14-tgo-arcop-passation-electronique-e-gp-atelier
 TGO,e-GP,Togo,procurement,,ARCOP,,2026-10-26-tgo-togo-4-consultants-recherches-pour-preparer-la-passation-electronique

@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "MAR-001",
-      "gaps": "No source found since October 2023 says the system is linked to surveillance, supply chain or a register.",
-      "note": "Moved to 3: MAR-001 says the ministry runs DHIS2 as its national platform for collecting health data, used by national programmes, which answers question 2 by its own row (must_show 2), read as GMB-003 and GNB-003 are. No row shows a link to a separate system, so not 4 (ruling 114).",
-      "as_at": "2026-11-13"
+      "gaps": "No source found since October 2023 says the system is linked to surveillance, supply chain or a register. Médias24 (MAR-002, December 2026) writes of the absence of a national information system, while MAR-001 reports DHIS2 in national use.",
+      "note": "MAR-001 says the ministry runs DHIS2 as its national platform for collecting health data, so 3; MAR-002 is a general complaint about scattered records and does not withdraw it. No link to a separate system is shown, so not 4.",
+      "as_at": "2026-12-28"
     }
   ]
 }

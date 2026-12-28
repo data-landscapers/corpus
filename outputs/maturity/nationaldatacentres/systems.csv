@@ -235,6 +235,7 @@ CPV,NOSi Data Center da Praia,Data Center da Praia,datacentre,,NOSi (public ente
 CPV,Data Center do Estado,Data Center do Estado,other,,State (NOSi),,2026-02-17-cpv-balai-data-center-estado-fotovoltaico-40pct
 CPV,Mindelo Technology Park data centre,Cabo Verde,other,,TechPark CV,,2025-05-14-cpv-african-development-bank-funds-second-tech-park-in-mindelo
 CPV,Mindelo Technology Park data centre,Cabo Verde,other,,Government of Cabo Verde,,2025-05-07-cpv-sao-vicente-technology-park-inaugurated-with-unfinished-parts-but-pm-a
+CPV,Data centres in Praia and Mindelo,centros de dados,other,,,,2026-12-28-cpv-ja-ninguem-e-pequeno-demais-ciberataques
 DJI,Wingu Africa Djibouti data centres,Djibouti,datacentre,,Wingu Africa,,2025-06-06-wingu-60m-east-africa-expansion-connectingafrica
 DJI,"Wingu.Africa T07 data centre, Djibouti",Djibouti,datacentre,,Wingu.Africa,Tier 3 (operator-stated),2024-11-26-wingu-africa-tier-iii-data-center-djibouti
 DJI,Wingu.Africa Djibouti Data Center,Djibouti,datacentre,,Wingu.Africa,,2024-11-26-wingu-africa-tier-iii-data-center-djibouti
@@ -299,6 +300,7 @@ DZA,"Centre de données dédié à l'intelligence artificielle, Oran",Algeria,da
 DZA,Algerian National Center for Digital Services,Algeria,other,,government,,2026-12-15-dza-benmouloud-apn-digital-transformation
 DZA,Ayrad,Algeria,other,sovereign cloud,Ayrad,,2026-12-17-xaf-agis-algiers-ai-sovereignty-cloud-cost
 DZA,Ministry of Health data centre,data centre at Ministry of Health level,other,,Ministry of Health,,2026-12-24-dza-sante-numerisation-transfert-des-malades
+DZA,Mohammadia and Blida data centres,centres de données de Mohammadia et de Blida,other,Tier III Design,,III,2026-12-28-dza-evaluation-data-landscapers-numerique
 EGY,Telecom Egypt Regional Data Hub (RDH1),RDH1,datacentre,,Telecom Egypt,,2026-08-28-fintechgate-telecom-egypt-rdh2-data-centre
 EGY,Telecom Egypt Regional Data Hub (RDH2),RDH2,other,,Telecom Egypt,"Uptime Tier III design certificate, Nov 2024; not yet in service",2026-08-28-fintechgate-telecom-egypt-rdh2-data-centre
 EGY,Telecom Egypt Regional Data Center Hub (RDH),RDH,datacentre,,Telecom Egypt,,2026-07-17-telecom-egypt-cancels-helios-data-center-stake-sale
@@ -440,6 +442,8 @@ GIN,National data centre (discussed with Huawei),GIN,other,,,,2026-07-03-guinea-
 GIN,Sovereign cloud infrastructure (discussed with Huawei),GIN,other,,,,2026-07-03-guinea-huawei-deepen-strategic-partnership
 GIN,Centre national de données de Koloma,GIN,other,,State (ministry names it as national data centre),Tier III (planned),2024-12-05-gin-guineematin-table-ronde-strategie-nationale-digitalisation-etat
 GIN,Data Center national,Guinea,other,,Ministry of Digital Economy,,2026-07-16-gin-corex-veut-accompagner-la-mise-en-service-du-data-center-national
+GIN,Data Center Tier 3 National,Guinea,datacentre,,State,Tier 3,2026-10-01-gin-infrastructures-strategiques-souverainete-numerique-en-guinee
+GIN,Datacenter national,datacenter national,other,,government,,2026-11-01-gin-declaration-de-la-republique-de-guinee-a-la-conference-de-plenipotenti
 GMB,"NIMS data centre (newly built, unnamed)",GMB,other,,,,2026-07-03-gambia-launches-sovereign-digital-id-margins-biometricupdate
 GMB,Gamtel data centre,Gambia,other,,Gamtel (state-owned enterprise),,2024-04-05-gmb-govt-endorses-gamtels-privatisation
 GNB,Data Center da Guiné-Bissau (to be housed in the future ITMA building),GNB,other,,"State (ITMA, Japan-financed at 1.93 million euros via UNDP)",,2024-03-29-guine-bissau-japao-financia-construcao-do-itma-mais-afrika
@@ -551,6 +555,9 @@ KEN,Konza Technopolis national data centre,Kenya,other,,,,2026-12-11-ken-le-keny
 KEN,"National Data Centre, Konza Technopolis",Kenya,datacentre,,government,Tier III,2026-12-15-kenya-un-african-role-global-ai-rules
 KEN,Konza National Data Centre,KEN,datacentre,,,,2026-12-18-ken-konza-power-water-ppp-data-centre
 KEN,Tivaterra Kilifi data-centre park (planned),Kenya,other,,Tivaterra Limited,,2026-12-26-kilifi-data-centre-ndii-defends-water-power-land
+KEN,Safaricom Limuru facility,"supports Safaricom's internal requirements, including M-Pesa",other,,Safaricom,,2026-12-28-5g-fibre-satellite-race-heats-up-as-data-demand-rises
+KEN,Konza National Data Center,Kenya,datacentre,,Government of Kenya,,2026-12-28-africas-leverage-in-the-race-to-build-its-ai-infrastructure
+KEN,UAE-backed data centre with Microsoft,Project reported stalled,other,,UAE backers and Microsoft,,2026-12-28-uae-leads-middle-east-push-to-develop-ai-in-africa
 LBR,LIBTELCO data centre,LIBTELCO data centre,datacentre,,LIBTELCO,,2013-11-20-fahnbulleh-engineering-failure-of-libtelco
 LBR,CBL data centre (Virginia),,other,,Central Bank of Liberia,,2013-11-20-fahnbulleh-engineering-failure-of-libtelco
 LBR,NASSCorp data centre,,other,,NASSCorp,,2013-11-20-fahnbulleh-engineering-failure-of-libtelco
@@ -684,6 +691,7 @@ MUS,Mauritius Telecom Tier IV data centre expansion,MUS,other,,Mauritius Telecom
 MUS,"GOC Tier IV data centre, Rose-Belle",Mauritius,other,,Government Online Centre,Tier IV,2025-07-01-mus-mitci-goc-tier-iv-rose-belle-dr
 MUS,Rose-Belle data centre,Mauritius,other,Tier IV data centre,Mauritius Telecom,Tier IV,2026-12-04-mus-lexpress-mauritius-telecom-ceo-bridging-africa-asia-rs20bn
 MUS,Emtel Arsenal data centre,Mauritius,datacentre,,Emtel,,2026-12-05-mus-u-s-africa-business-summit-questions-a-marcelo-aleman-maurice-peut-auj
+MUS,Rose-Belle data centre (Tier IV),Maurice,datacentre,,Mauritius Telecom,IV,2026-12-28-accord-sur-le-mauritius-africa-asia-cable-mt-et-emtel-faire-de-maurice
 MWI,ESCOM Data Centre,National Data Centre in Blantyre / ESCOM Data Centre,datacentre,,ESCOM (Optic Fibre Communications business),private and government customers,2025-10-07-mwi-escom-itu-africa-broadband-mapping-presentation
 MWI,National Data Centre,National Data Centre,datacentre,Huawei,Government of Malawi; operated with Ministry of Information and ESCOM,,2024-02-10-data-centre-gets-overwhelming-response-from-mdas-private-sector
 MWI,Lilongwe data centre,another facility being constructed in Lilongwe,other,,,,2024-02-10-data-centre-gets-overwhelming-response-from-mdas-private-sector
@@ -706,6 +714,7 @@ MWI,TNM data centres,Malawi,other,,TNM,,2026-12-09-mwi-tnm-ai-credit-scoring-mob
 MWI,TNM data centres (Lilongwe and Blantyre),two major data centres in Lilongwe and Blantyre,other,,TNM,,2026-12-09-mwi-ai-summit-growth-policy
 MWI,National Data Centre,Malawi,other,,,,2026-08-30-mwi-malawi-advances-digital-transformation-and-national-ai-strategy
 MWI,"National Data Center, Lilongwe",national data center,other,,government,,2026-03-24-mwi-digital-malawi-acceleration-project-dmap-stakeholder-engagement-worksh
+MWI,national data center,expansion under way,other,,government,,2026-12-09-mwi-worldbank-dmap-af-updated-pid-p505095
 NAM,Armada,Armada datacentre,datacentre,,Paratus,,2026-06-15 Namibia encouraged by Angola on datacentre establishment
 NAM,Virtual Space Data Centre,Virtual Space Data Centre,datacentre,,Airbus and Namibia University of Science & Technology,,2026-06-15 Namibia encouraged by Angola on datacentre establishment
 NAM,National Data Centre (planned),national datacentre,other,,Government of Namibia,,2026-06-15 Namibia encouraged by Angola on datacentre establishment
@@ -908,6 +917,8 @@ NGA,Kasi Cloud LOS1,Nigeria,datacentre,,Kasi Cloud,,2026-12-18-nga-kasi-cloud-lo
 NGA,Kasi Cloud Lekki data centre campus,Nigeria,other,,Kasi Cloud,,2026-12-22-nga-punch-kasi-cloud-lekki-ai-redesign
 NGA,Kasi Cloud Data Centre,NGA,datacentre,Kasi Cloud,Kasi Cloud,,2026-12-24-nga-kasi-cloud-host-financial-data
 NGA,Galaxy Backbone Kano data centre,Nigeria,datacentre,,Galaxy Backbone Limited,IV,2026-12-25-nga-galaxy-backbone-hosts-nitda-director-general-to-assess-data-localisation-readiness-in
+NGA,Galaxy Backbone,coalition member; ownership not stated,datacentre,,,,2026-12-28-nigeria-data-centres-form-coalition-before-cbn-deadline
+NGA,Rack Centre,coalition member; ownership not stated,datacentre,,,,2026-12-28-nigeria-data-centres-form-coalition-before-cbn-deadline
 RWA,Africa Data Centres,,other,,,,2026-01-01-xalam-rwanda-data-center-market-briefing
 RWA,PAIX,,other,,,,2026-01-01-xalam-rwanda-data-center-market-briefing
 RWA,Horus Labs GPU cluster,,other,,,,2026-01-01-xalam-rwanda-data-center-market-briefing

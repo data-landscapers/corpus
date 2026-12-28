@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-MLI,agrisat,service,coverage,underway,2026,MLI-001;MLI-002;MLI-003;MLI-004;MLI-005;MLI-006;MLI-007;MLI-008,,
+MLI,agrisat,service,coverage,inservice,2026-10-07,MLI-009,MLI-005=underway;MLI-008=underway;MLI-001=underway;MLI-007=underway;MLI-002=underway;MLI-006=underway;MLI-004=underway;MLI-003=underway,
 MLI,agrisat,published,coverage,,,,,nothing found
 MLI,agrisat,reach,coverage,,,,,nothing found

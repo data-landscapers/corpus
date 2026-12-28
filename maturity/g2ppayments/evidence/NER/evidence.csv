@@ -1,0 +1,2 @@
+row_id,iso3,sub_indicator,aspect,value,fact,as_of,date_precision,system,class,source_slug,url
+NER-001,NER,g2p,payment,inservice,"Le Sahel reports that the Treasury's eTresorNiger platform is dedicated to collecting public revenue and paying student grants, contract workers' stipends and retirement pensions, with a public awareness campaign still to be launched.",2026-12-24,day,eTresorNiger,g2p,2026-12-28-ner-etresorniger-dgtcp-sensibilisation,https://www.lesahel.org/plateforme-etresorniger-la-dgtcp-acheve-la-sensibilisation-de-ses-agents-dans-les-huit-regions-du-niger/

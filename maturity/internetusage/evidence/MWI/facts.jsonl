@@ -28,3 +28,5 @@
 {"n": 141, "slug": "2026-12-15-xaf-accountability-lab-eight-lessons", "facts": [], "systems": [], "note": "Nothing stated."}
 {"n": 144, "slug": "2026-12-21-the-children-southern-africa-must-listen-to", "facts": [], "systems": [], "note": "No internet use share."}
 {"n": 145, "slug": "2026-10-01-2026-iiag-scorecard-malawi", "facts": [], "systems": [], "note": "Internet 8.0 is an index score, not a share of users."}
+{"n": 147, "slug": "2026-12-27-malawi-another-70-million-to-restore-deferred-digital-investments", "facts": [], "systems": [], "note": "No internet use figure."}
+{"n": 148, "slug": "2026-12-09-mwi-worldbank-dmap-af-updated-pid-p505095", "facts": [{"sub_indicator": "use", "aspect": "users", "value": "estimate:18", "fact": "The World Bank says that at project appraisal internet use in Malawi stood at around 18 users per 100 inhabitants, naming no source or data year.", "as_of": "2024", "date_precision": "year", "system": "World Bank appraisal figure", "class": "use"}], "systems": [], "note": ""}

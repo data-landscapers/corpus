@@ -22,8 +22,8 @@ The Universal Postal Union's Addressing the World asks every country for a natio
 |---|---|
 | 5 Mature | 0 |
 | 4 Operating | 2 |
-| 3 Established | 12 |
-| 2 Nascent | 26 |
+| 3 Established | 13 |
+| 2 Nascent | 25 |
 | 1 Absent | 2 |
 | Unplaced | 7 |
 | No evidence | 5 |
@@ -104,6 +104,12 @@ Kanifing's digital addresses were in service in 2026; no source found reports na
 
 - Kanifing Municipal Council's GIS head says its digital address system, using Google Plus Codes displayed on compound gates, is in place across the municipality ([source, 2026-06-29](https://www.kerrfatou.com/kmc-says-digital-address-codes-will-improve-emergency-response-and-property-tax-collection/)).
 - LoGRI says Kanifing Municipality implemented a Plus Code digital addressing system for 500,000 residents, georeferencing 36,000 properties and creating a municipal address database ([source, 2025-12](https://logri.org/publication/implementing-a-comprehensive-digital-addressing-system-a-step-by-step-guide-inspired-by-the-experience-of-kanifing-municipality-the-gambia)).
+
+### Libya: 3 Established
+
+Libya Post launched a National Address platform in December 2026; nationwide coverage and use by other services are not known.
+
+- The Libyan News Agency (LANA) reports that Libya Post launched a National Address platform at its second digital transformation forum on 28 December 2026 ([source, 2026-12-28](https://lana.gov.ly/post.php?id=373143&lang=ar)).
 
 ### Malawi: 3 Established
 
@@ -192,12 +198,6 @@ An addressing system was under way in 2026; none in service is on record.
 
 - Posts and Telecommunications Minister Sekou Kromah said the government has begun rolling out a national digital postal address system across all fifteen counties ([source, 2026-07-21](https://elbcnews.com/2026/07/23/commissioner-honnah-reaffirms-liberia-telecom-authoritys-commitment-to-expanding-digital-access/)).
 - The Ministry of Posts and Telecommunications' Strategic Plan 2025-2029, Digital Liberia, lists introducing a national digital addressing system alongside postal reform among its eight priority focus areas ([source, 2026-02-03](https://techafricanews.com/2026/02/03/liberia-unveils-5-year-digital-liberia-strategy/)).
-
-### Libya: 2 Nascent
-
-An addressing system was under way in 2026; none in service is on record.
-
-- The first Libyan Experts Forum (23-25 August 2026, Tripoli) recommended expediting implementation of the "Digital Addressing Platform" project, which the Libya Herald reports as a project already being implemented ([source, 2026-08-25](https://libyaherald.com/2026/08/libyan-experts-forum-makes-several-wide-ranging-recommendations-to-support-libya)).
 
 ### Madagascar: 2 Nascent
 

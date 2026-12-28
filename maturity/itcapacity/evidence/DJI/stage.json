@@ -12,8 +12,8 @@
       "flags": "",
       "stage_sources": "DJI-003;DJI-004",
       "gaps": "No source found says a system built by government staff went live since November 2023.",
-      "note": "Counted from the four questions by study-ladder-itcapacity.py.",
-      "as_at": "2026-11-27"
+      "note": "Staff of the Secretariat General are developing AI models for the electronic Official Gazette (DJI-008), but no source says a system government staff built has gone live, so 3.",
+      "as_at": "2026-12-28"
     }
   ]
 }

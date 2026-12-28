@@ -22,11 +22,11 @@ The TADAT framework asks for every taxpayer to hold one unique identifier in one
 |---|---|
 | 5 Mature | 2 |
 | 4 Operating | 18 |
-| 3 Established | 18 |
+| 3 Established | 19 |
 | 2 Nascent | 2 |
 | 1 Absent | 0 |
 | Unplaced | 8 |
-| No evidence | 6 |
+| No evidence | 5 |
 
 ## Countries
 
@@ -223,6 +223,12 @@ Taxpayers were registered on computer in 2026; no source found reports a number 
 - Revenue Services Lesotho's online form registers individual taxpayers (employees, directors, partners) and asks for a TIN (New) in the format 200000000-0 ([source, 2026-10-16](https://eservices.rsl.org.ls/ereg/public/individualform)).
 - Revenue Services Lesotho says individual taxpayers can register online through eTax to obtain a Taxpayer Identification Number, while companies obtain the TIN from RSL after registering with the relevant ministries ([source, 2025-06](https://web.archive.org/web/20250712033828/http://www.rsl.org.ls/sites/default/files/2025-06/Guide%20on%20Tax%20Registration.pdf)).
 
+### Libya: 3 Established
+
+The Tax Authority ran an online taxpayer registration portal in 2026; no source found says the tax number is shared or tied to national ID.
+
+- The Libyan Tax Authority said it runs a taxpayer registration portal and has registered 11,005 new taxpayers electronically since 2024 ([source, 2026-12-26](https://www.lananews.com/ar/?p=523256)).
+
 ### Madagascar: 3 Established
 
 Taxpayers were registered on computer in 2026; no source found reports a number shared with business registration or customs.
@@ -376,12 +382,6 @@ Nothing found names a computerised taxpayer register or says there is none, so n
 Not established: Nothing found says how taxpayers are registered.
 
 ### Eritrea: No evidence
-
-Nothing found names a computerised taxpayer register or says there is none, so no stage is set.
-
-Not established: Nothing found says how taxpayers are registered.
-
-### Libya: No evidence
 
 Nothing found names a computerised taxpayer register or says there is none, so no stage is set.
 

@@ -23,10 +23,10 @@ The African Union's Digital Transformation Strategy asks governments to digitise
 | 5 Mature | 2 |
 | 4 Operating | 8 |
 | 3 Established | 33 |
-| 2 Nascent | 6 |
+| 2 Nascent | 7 |
 | 1 Absent | 0 |
 | Unplaced | 3 |
-| No evidence | 2 |
+| No evidence | 1 |
 
 ## Countries
 
@@ -345,6 +345,12 @@ Digital government payments to people were under way in 2026; none in service is
 
 - The prime minister said the government will make every effort for each teacher to be paid at their workplace through bank branches or Orange Money, and the education minister listed dematerialised salary payment as a pillar of a strategy being implemented ([source, 2026-09-11](https://ang.gw/pm-promete-elevar-para-15-por-cento-do-orcamento-geral-do-estado-os-fundos-destinados-ao-setor-do-ensino-nacional/)).
 
+### Niger: 2 Nascent
+
+The Treasury was introducing a platform for paying grants, stipends and pensions in December 2026; no payment through it is known.
+
+- Le Sahel reports that the Treasury's eTresorNiger platform is dedicated to collecting public revenue and paying student grants, contract workers' stipends and retirement pensions, with a public awareness campaign still to be launched ([source, 2026-12-24](https://www.lesahel.org/plateforme-etresorniger-la-dgtcp-acheve-la-sensibilisation-de-ses-agents-dans-les-huit-regions-du-niger/)).
+
 ### South Sudan: 2 Nascent
 
 A system to pay government beneficiaries into bank accounts launched in November 2026; no salary, transfer or pension paid through it has been found.
@@ -378,12 +384,6 @@ Nothing found since 2023 names digital government payments to people, so no stag
 Not established: Nothing found since October 2023 says whether government pays people digitally.
 
 ### Equatorial Guinea: No evidence
-
-Nothing found names digital government payments to people or says there is none, so no stage is set.
-
-Not established: Nothing found says how government pays people.
-
-### Niger: No evidence
 
 Nothing found names digital government payments to people or says there is none, so no stage is set.
 

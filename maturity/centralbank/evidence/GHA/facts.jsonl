@@ -227,3 +227,6 @@
 {"n": 876, "slug": "2026-08-22-gha-nita-gearing-up-for-national-cross-border-data-sharing", "facts": [], "systems": [], "note": "Nothing on the central bank."}
 {"n": 878, "slug": "2026-12-26-gha-momo-transactions-nearly-ghc5-trillion-2026", "facts": [], "systems": [], "note": "Bank of Ghana is cited only as the source of transaction data; no mandate, licensing, switch or PAPSS statement."}
 {"n": 879, "slug": "2026-12-27-gha-tourism-information-system-gtis-arrivals", "facts": [], "systems": [], "note": "Nothing on the central bank or payment oversight."}
+{"n": 882, "slug": "2026-12-28-gha-momo-interoperability-october-2026", "facts": [], "systems": [], "note": "The Bank of Ghana is cited only for interoperability figures; no licensing, oversight or PAPSS role is stated."}
+{"n": 883, "slug": "2026-12-27-what-the-november-cyber-attacks-mean-for-ghanas-fintech-ecosystem-ii", "facts": [], "systems": [{"system": "GhIPSS", "country_label": "GhIPSS", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "The Bank of Ghana ordered fraud controls and cut transaction limits, but licensing, switch oversight and PAPSS are not stated."}
+{"n": 884, "slug": "2026-12-27-xaf-sumsub-deepfake-fraud-african-markets", "facts": [], "systems": [], "note": "No central bank role stated."}

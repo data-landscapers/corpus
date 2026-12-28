@@ -18,3 +18,4 @@
 {"n": 105, "slug": "2026-11-20-paradigm-initiative-child-online-protection-policies-africa", "facts": [], "systems": [], "note": "No usage figure."}
 {"n": 116, "slug": "2026-11-30-cmr-art-plan-strategique-2026-2030-420-milliards", "facts": [], "systems": [], "note": "Gives mobile subscriptions, data traffic and a coverage target; no share of people using the internet."}
 {"n": 123, "slug": "2026-10-01-2026-iiag-scorecard-cameroon", "facts": [], "systems": [], "note": "Internet figure is an index score, not a share of people online."}
+{"n": 126, "slug": "2026-02-26-cmr-telecoms-avec-1-000-km-de-fibre-optique-non-deployee-le-cameroun-manqu", "facts": [], "systems": [{"system": "Internet penetration rate (Minepat report)", "country_label": "Cameroon (65% in 2025)", "class": "other", "platform": "", "owner": "Minepat", "tiers": "national"}], "note": "Only a penetration rate, not stated to be a share of people."}

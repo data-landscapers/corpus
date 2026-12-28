@@ -6,3 +6,7 @@
 {"n": 19, "slug": "2024-07-29-lby-moe-unicef-launch-openemis", "facts": [{"sub_indicator": "emis", "aspect": "system", "value": "underway", "fact": "The education ministry, with UNICEF, launched the OpenEMIS education management information system, after a pilot in 205 institutions and training of 30 ministry staff.", "as_of": "2024-07-28", "date_precision": "day", "system": "OpenEMIS", "class": "emis"}], "systems": [{"system": "OpenEMIS", "country_label": "Libya", "class": "emis", "platform": "OpenEMIS", "owner": "Ministry of Education", "tiers": ""}], "note": ""}
 {"n": 22, "slug": "2026-11-04-lby-vetogate-attorney-general-1-2m-cases-digital-system", "facts": [], "systems": [], "note": "Interview on prosecution digitisation and civil-registry forgery; nothing for this study."}
 {"n": 30, "slug": "2026-07-18-lby-customs-eubam-discuss-asycuda-world-training", "facts": [], "systems": [], "note": "Customs article; nothing on education systems."}
+{"n": 33, "slug": "2025-08-10-lby-customs-asycuda-project-foreign-technical-support", "facts": [], "systems": [], "note": "Customs news only; nothing on an education information system."}
+{"n": 34, "slug": "2026-12-20-lby-alwasat-489151", "facts": [], "systems": [], "note": "No education information system."}
+{"n": 35, "slug": "2026-10-01-2026-iiag-scorecard-libya", "facts": [], "systems": [], "note": "Index scorecard: scores and ranks only, not recorded."}
+{"n": 36, "slug": "2026-12-27-lby-tax-authority-digital-systems", "facts": [], "systems": [], "note": "No education information system is mentioned."}

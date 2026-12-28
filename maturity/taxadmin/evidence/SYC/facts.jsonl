@@ -18,3 +18,4 @@
 {"n": 41, "slug": "2025-01-01-syc-the-seychelles-home-care-agency-invitation-to-tender-procurement-of-a", "facts": [], "systems": [], "note": "Bidders' tax registration only; nothing on filing or payment."}
 {"n": 43, "slug": "2026-12-22-syc-early-warning-china-undp", "facts": [], "systems": [], "note": "Nothing on tax."}
 {"n": 45, "slug": "2026-03-18-openemis-seychelles-golive", "facts": [], "systems": [], "note": "Document concerns only an education management information system; no tax system."}
+{"n": 46, "slug": "2026-12-27-syc-vat-e-invoicing-legislative-proposals", "facts": [], "systems": [{"system": "Real-time electronic invoicing system", "country_label": "VAT e-invoicing being developed by the Seychelles Revenue Commission", "class": "other", "platform": "", "owner": "Seychelles Revenue Commission", "tiers": ""}], "note": "Electronic invoicing with no filing or payment is not assessed."}

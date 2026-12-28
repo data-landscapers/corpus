@@ -5,14 +5,14 @@
       "sub_indicator": "aiharm",
       "stage": "2",
       "rule": "draft",
-      "authority": "",
+      "authority": "designated",
       "enforced": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "TCD-003",
+      "stage_sources": "TCD-003;TCD-004",
       "gaps": "No source found says a rule on AI harms is in force.",
-      "note": "Fact 2026-12-02: an October 2026 article says the Senate passed a reform in 2026 widening the mandate of ANSICE to include oversight of AI systems (TCD-003). That is a draft providing for an authority over AI, so 2. No source says it is promulgated, so not 3.",
-      "as_at": "2026-12-02"
+      "note": "The minister says a 2026 ordinance gave ANSICE the regulation of AI systems (TCD-004), but no rule in force addressing a harm from AI is shown and no text of the ordinance is held. Each step must be met, so the Senate draft holds the cell at 2.",
+      "as_at": "2026-12-28"
     }
   ]
 }

@@ -272,7 +272,7 @@ A government technology body runs systems for the rest of government by 2024, an
 
 ### Djibouti: 3 Established
 
-A government technology body runs systems for the rest of government by 2025; no in-house build is known since 2023.
+A government technology body runs systems for others, and staff were developing AI models in 2026; no in-house build is shown live.
 
 - The Council of Ministers communique of 14 January 2025 approves ANSIE's 2025 budget of 556.7 million FDJ, covering its work for administrations on the E-JO and E-BALO platforms, archive digitisation, a human-resources solution and support to the social registry ([source, 2025-01-14](https://www.presidence.dj/conseil-des-ministres/2025-01-14)).
 - The Council of Ministers says ANSIE itself carries out the development of a third version of the E-JO platform and supports the PKI and X-Road systems under its 2025 budget ([source, 2025-01-14](https://www.presidence.dj/conseil-des-ministres/2025-01-14)).

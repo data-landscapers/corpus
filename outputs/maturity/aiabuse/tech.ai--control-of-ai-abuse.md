@@ -169,9 +169,10 @@ A rule or authority on harms from AI was being drafted in 2025; none in force is
 
 ### Chad: 2 Nascent
 
-In 2026 Chad's Senate passed a reform widening the data agency's mandate to AI oversight; whether it is in force is not known.
+In December 2026 Chad's minister said an ordinance lets an agency regulate AI; no rule on AI harms in force has been found.
 
 - The document says that in 2026 the Senate passed a reform expanding the mandate of the data protection agency ANSICE to include oversight of artificial intelligence systems ([source, 2026](https://youthdemocracycohort.com/stories/digital-rights-chad/)).
+- Chad's minister of telecommunications and digital economy says a 2026 ordinance gave the National Agency for Computer Security and Electronic Certification the task of regulating AI systems ([source, 2026](https://www.alwihdainfo.com/tshd-ttjh-nhw-ryd-ldhk-lstn-y-b-dd-wl-strtyjy-wtny-lt-zyz-lthwl-lrqmy/)).
 
 ### Equatorial Guinea: 2 Nascent
 

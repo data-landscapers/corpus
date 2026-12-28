@@ -126,6 +126,7 @@ CIV,ONECI certified identification registers (online authentication),CIV,authent
 CIV,CI Connect,Côte d'Ivoire,authentication,CI Identité mobile app,Office National de l'État Civil et de l'Identification (ONECI),,2026-01-01-civ-ci-identite
 CIV,MyONECI+,Côte d'Ivoire,authentication,developed by SEMLEX-CI,ONECI,,2025-04-24-civ-lancement-officiel-de-l-application-myoneci
 CIV,E-Service de signature électronique,CIV,authentication,,ARTCI,,2024-11-25-civ-memfpma-e-service-de-signature-electronique-les-signataires-enroles
+CIV,e-JUSTICE CI,Côte d'Ivoire,authentication,,Ministry of Justice and Human Rights,,2026-12-27-civ-e-justice-bilan-entretien-assande
 CMR,Family allowance birth-certificate census,Cameroon,other,,Ministry of Finance,,2026-08-10-cameroon-fake-birth-certificates-payroll-fraud-census
 CMR,AILGLES,Cameroon,other,,Government of Cameroon,,2026-08-10-cameroon-fake-birth-certificates-payroll-fraud-census
 CMR,SIGEC,Cameroon,other,,BUNEC with UNDP support,,2026-08-25-undp-bertoua-sigec-digitalisation-etat-civil-est
@@ -370,6 +371,7 @@ ETH,Fayda Digital ID Programme,Ethiopia,authentication,Fayda,,,2025-10-08-eth-so
 ETH,Fayda ID,Ethiopia,other,,,,2026-12-19-eth-ethiopia-opens-startup-designation-to-foreign-players-under-tighter-ru
 ETH,MESOB,Ethiopia,other,,government,,2026-12-25-eth-digital-id-access-to-services-opinion
 ETH,National Root Certificate Authority,National Root Certificate Authority,authentication,,Information Network Security Administration (INSA),,2026-04-28-eth-insa-conducts-national-root-certificate-key-ceremony
+ETH,Fayda,Ethiopia,other,,,,2026-12-27-eth-digital-transformation-anti-corruption
 GAB,Declaration unique des salaires (DUS),Gabon,other,Gabon Connect (built with Ika Technology),"DGI, CNSS, CNAMGS",,2026-04-29-gabon-dus-tournant-numerique-transparence-salariale
 GAB,Registre biometrique des personnes physiques (RBPP),Gabon,other,,Government of Gabon (Ministry of Interior),,2025-06-23-gabon-legal-digital-id-three-projects
 GAB,Systeme national d'identite digitale (SNID),Gabon,other,,ANINF / Government of Gabon,,2025-06-23-gabon-legal-digital-id-three-projects
@@ -459,6 +461,7 @@ GIN,ANDE PKI and electronic signature platforms,Guinea,authentication,,ANDE,,202
 GIN,ANDE PKI and electronic signature,Guinea,authentication,,ANDE,,2026-12-15-gin-ande-chef-service-pki-confiance
 GIN,ANDE PKI and electronic signature,Guinea,authentication,,ANDE,,2026-12-15-gin-ande-ingenieur-pki-cybersecurite
 GIN,signature électronique,electronic signature (decree of 19 August 2026),other,,MCENI,,2026-09-03-gin-signature-electronique-une-coordination-renforcee-pour-accelerer-sa-mi
+GIN,Signature électronique,Guinea,authentication,,ANDE,,2026-10-01-gin-infrastructures-strategiques-souverainete-numerique-en-guinee
 GMB,eCRVS (electronic Civil Registration and Vital Statistics),Gambia,other,,Ministry of Health,,2024-03-28 A Transformative Journey of Mass Birth Registration and Health Insurance in The Gambia
 GMB,National health insurance cards (NHIA),Gambia,other,,National Health Insurance Authority,,2024-03-28 A Transformative Journey of Mass Birth Registration and Health Insurance in The Gambia
 GMB,eCRVS (HERA),Gambia,other,WCC HERA,Ministry of Health,,2025-01-01-world-bank-gambia-id4d-diagnostic
@@ -505,6 +508,7 @@ KEN,National Authentication and Traceability System,Kenya,other,,Pharmacy and Po
 KEN,Maisha Number,Maisha Number,other,,government,,2026-12-17-ken-kictanet-after-access-2026-kenya-digital-divide
 KEN,Taifa One,Kenya,other,,ICTA shared service for the Ministry of ICT and the Digital Economy,"announced, not launched",2026-12-18-ken-taifa-one-unified-government-platform
 KEN,Maisha Card,Kenya,authentication,,Ministry of Interior,,2026-06-27-ken-murkomen-govt-to-roll-out-digital-maisha-card-as-birth-certificate-ser
+KEN,National Public Key Infrastructure (NPKI),Kenya,authentication,,,,2024-03-20-ken-state-unveils-sh10b-plan-to-expand-broadband-access
 LBR,SIM registration (LTA regulations),Liberia,other,NIR platform,Liberia Telecommunications Authority,,2025-04-30-no-national-id-no-transaction-eo147-observer
 LBR,National Biometric Identification System (NBIS),Liberia,other,,National Identification Registry (NIR),,2025-04-30-no-national-id-no-transaction-eo147-observer
 LBR,Civil Service payroll verification,Liberia,other,,Civil Service Agency,,"2025-03-12 Liberia says national ID system drives digital economy, facilitates service delivery"
@@ -595,6 +599,7 @@ MAR,Barid eSign,Barid eSign,authentication,,Barid Al-Maghrib,,2026-04-01-mar-bar
 MAR,Barid Al Maghrib qualified electronic signature and seal certificates,Morocco,authentication,,Barid Al Maghrib,,2025-01-15-mar-decision-n-1-psco-2025-portant-agrement-de-la-societe-barid-al-maghrib
 MAR,Barid eSign,Morocco,authentication,Lleida.net workflow and registered management platform,Barid Al Maghrib,,2026-01-29-mar-lleida-net-will-provide-electronic-signature-technology-to-morocco-s-n
 MAR,electronic authentication of documents (المصادقة الإلكترونية على الوثائق),Morocco,authentication,,,,2026-12-24-mar-alalam-gid-fournisseurs-platform-complaints
+MAR,Hoyati digital identity app (هويتي الرقمية),Morocco,authentication,,,,2026-12-28-mar-hoyati-digital-id-lekjaa-answer
 MDG,IDMS,MDG,other,,Presidency / UGD (PRODIGY),,2026-03-02-ugd-idms-audit-tdr
 MDG,digital identity card,Madagascar digital identity,other,,Ministry of Digital Development,,2025-08-21-mdg-interview-with-hon-stephanie-delmotte-minister-of-digital-development
 MDG,PKI (ejbca.pki.gov.mg),Madagascar,authentication,EJBCA,,,2025-12-18-worldbank-govtech-dataset-dec2025
@@ -890,6 +895,7 @@ NGA,NINAuth,Nigeria,authentication,,National Identity Management Commission,,202
 NGA,Airport Passenger Verification System (V-Pass),Nigeria,authentication,VERXID Technologies,Federal Airports Authority of Nigeria,,2026-12-25-nga-airport-v-pass-deadline-uncertainty
 NGA,National Identification Number (NIN),Nigeria,authentication,,NIMC,,2026-07-11-nga-the-hidden-cost-of-poor-death-record-interoperability
 NGA,National Identity Management System (NIMS),Nigeria,authentication,,National Identity Management Commission,,2024-06-30-nga-restructuring-paper-on-a-proposed-project-restructuring-of-nigeria-dig
+NGA,ECOWAS National Biometric Identity Card,ENBIC,other,,Nigeria Immigration Service,,2026-04-26-nga-nis-service-level-agreement-enbic-fee
 RWA,Single Digital ID (SDID) authentication system,Rwanda,other,Irembo account and digital wallet,NIDA,,2026-03-26-govt-sets-2027-deadline-digital-id-newtimes
 RWA,SIM card registration (RURA Regulation 18/2024),Rwanda,other,national-ID database,RURA,,2024-08-09 Regulation Governing SIM Card Registration in Rwanda (RURA No.18-2024)
 RWA,Biometric SIM card registration and verification,Rwanda,other,NIDA database,RURA; telecom operators,,"2024-09-17 Rwanda conducts pilot to implement biometric SIM registration, verification"
@@ -915,6 +921,7 @@ RWA,Public Key Infrastructure (PKI) for the National Digital Identity System,Rwa
 RWA,Smart Africa Data Exchange (SADX),Rwanda,authentication,SADX,Smart Africa,,2026-12-22-gha-smart-africa-trust-alliance-ministerial-communique
 RWA,Root Certification Authority,Root Certification Authority (RURA),authentication,PKI,RURA,,2026-10-16-rwa-risa-launches-show-tell-series-to-showcase-digital-innovation-driving
 RWA,Government Certification Authority,Government Certification Authority (RISA),authentication,PKI,RISA,,2026-10-16-rwa-risa-launches-show-tell-series-to-showcase-digital-innovation-driving
+RWA,Digital ID pre-enrollment on IremboGov,Rwanda,other,IremboGov,,,2026-12-27-rwa-irembogov-status-incidents
 SDN,SudaPass,Sudan,other,,Ministry of Digital Transformation and Communications,,2026-09-26-sdn-suna-omdurman-bank-sudapass-ekyc
 SDN,Omdurman National Bank digital channels,Sudan,other,,Omdurman National Bank,,2026-09-26-sdn-suna-omdurman-bank-sudapass-ekyc
 SDN,SudaPass,Sudan,other,,Ministry of Digital Transformation and Communications,,2026-08-23-sudantribune-bank-of-sudan-sudapass-data-update
@@ -1165,6 +1172,7 @@ TZA,NIDA Wallet,Tanzania,authentication,EMPTECH Digital Trusted Identity Platfor
 TZA,JamiiPocket,JamiiPocket,authentication,DigiLocker technical support,Ministry of Communication and Information Technology,,2026-12-08-tza-jamiipocket-digital-wallet-launch
 TZA,Dart rapid-transit fare card system linked to NIDA national ID,Tanzania,authentication,,Dart,,2026-12-21-tza-mwananchi-mwendokasi-fare-cards
 TZA,NIDA Wallet application,Tanzania,other,,National Identification Authority (NIDA),,2026-12-23-tza-sikonge-nida-village-registration
+TZA,National Identification Authority (NIDA),NIDA,other,,government,,2026-12-28-tza-jamiiwezesha-jamii-jumuishi-social-welfare
 UGA,SIM registration,Uganda,other,,telecom providers,,2026-08-22-independent-new-id-rollout-qr-code-verification-hurdle
 UGA,Bank customer verification,Uganda,other,,banks,,2026-08-22-independent-new-id-rollout-qr-code-verification-hurdle
 UGA,National ID QR-code verification,Uganda,other,QR code on new national ID card,NIRA,,2026-08-22-independent-new-id-rollout-qr-code-verification-hurdle

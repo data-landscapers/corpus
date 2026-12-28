@@ -61,3 +61,4 @@
 {"n": 178, "slug": "2026-12-20-west-africa-needs-a-cybersecurity-brigade-as-urgently-as-a-counter-ter", "facts": [], "systems": [], "note": "No AI model, dataset or computing."}
 {"n": 180, "slug": "2026-12-24-tgo-cif-hackathon-inclusion-financiere", "facts": [], "systems": [], "note": "The Malian team's Lakana solution is not described as AI."}
 {"n": 183, "slug": "2025-12-22-mli-6eme-session-ordinaire-du-comite-de-certification-et-de-signature-elec", "facts": [], "systems": [], "note": "No AI model, dataset or computing is mentioned."}
+{"n": 184, "slug": "2026-12-28-telecoms-moov-africa-malitel-prepare-sa-mutation-numerique-et-mise-sur", "facts": [], "systems": [{"system": "MIA (Moov Intelligence Artificielle)", "country_label": "Mali", "class": "other", "platform": "MIA", "owner": "Moov Africa Malitel", "tiers": ""}], "note": "The MIA assistant is launched by an operator, but no maker or place of development is stated and no computing is named."}

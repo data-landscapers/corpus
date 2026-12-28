@@ -16,3 +16,4 @@ ETH,004,payment,inservice,revalued: payment:underway,"Housekeeping 73: 1.3 milli
 UGA,004,payment,inservice,revalued: payment:underway,"Housekeeping 73: a requirement of NIN-linked bank accounts is an eligibility rule; the SAGE head's newer statement (UGA-002, October 2026) is that mobile payment is a pilot beside the payment points"
 TUN,004,streams,several,revalued: streams:several,"4c 2026-11-22: about 65% of pensions withdrawn by ATM from Tunisia Post accounts is pensions paid into accounts, a second stream beside AMEN transfers"
 KEN,008,payment,inservice,removed,"An audit finding that some salaries were allegedly diverted to fictitious accounts does not state how salaries are paid"
+NER,001,payment,inservice,revalued: payment:underway,"4c 2026-12-28: a new platform presented to Treasury staff before its public campaign, with no payment through it reported, is under way, not in service"

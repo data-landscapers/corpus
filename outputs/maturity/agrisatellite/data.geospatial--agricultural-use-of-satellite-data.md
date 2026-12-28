@@ -22,8 +22,8 @@ The African Space Strategy asks that space-derived products be used for decision
 |---|---|
 | 5 Mature | 0 |
 | 4 Operating | 11 |
-| 3 Established | 18 |
-| 2 Nascent | 20 |
+| 3 Established | 19 |
+| 2 Nascent | 19 |
 | 1 Absent | 0 |
 | Unplaced | 2 |
 | No evidence | 3 |
@@ -169,6 +169,12 @@ In 2026 the environment agency tracked cropland dryness by satellite; outputs is
 - The EPA Executive Director told the House of Representatives that the agency began tracking El Niño developments early in 2026 using US-provided satellite technology and has an early warning system, and that its November monitoring found severe dryness in 14 counties (Sinoe highest at 71 percent), with a risk to crop production ([source, 2026-11](https://frontpageafricaonline.com/liberia-agriculture-minister-epa-boss-warn-of-food-production-decline-under-potential-el-nino/)).
 - FrontPageAfrica reports that Liberia's Environmental Protection Agency found from satellite readings for 23 October to 1 November 2026 dryness on at least a quarter of cropland in seven counties, and that these readings tell agriculture officers where to visit farms first ([source, 2026-11-01](https://frontpageafricaonline.com/liberia-el-nino-and-liberias-dry-season-epa-urges-families-and-farmers-to-prepare/)).
 
+### Mali: 3 Established
+
+The agriculture directorate has run a satellite drought monitoring system since October 2026; regular bulletins from it are not on record.
+
+- IWMI states that since 7 October 2026 Mali's National Directorate of Agriculture has run MaliDMS, a drought monitoring system using WaPOR satellite data with rainfall and vegetation datasets, hosted on Malian government servers, which maps drought every 10 days at 300-metre resolution ([source, 2026-10-07](https://www.iwmi.org/blogs/mali-is-ready-to-spot-drought-before-it-strikes/)).
+
 ### Morocco: 3 Established
 
 In 2026 the agriculture ministry operated satellite drought maps and a farmer e-service; a publishing schedule is not known.
@@ -311,12 +317,6 @@ Satellite data was being put to use in farming in 2026; a service in use is not 
 Satellite data was being put to use in farming in 2026; a service in use is not on record.
 
 - FAO trained Libyan national stakeholders in Tunis on 20-23 April 2026 in remote-sensing workflows for generating land cover maps on the MERWAT geospatial platform, which supports water use and agricultural infrastructure decisions in Libya ([source, 2026-04](https://www.fao.org/agroinformatics/news/news-detail/tunisia-strengthens-geospatial-platforms-and-ai-tools-for-sustainable-water-and-oasis-management/en)).
-
-### Mali: 2 Nascent
-
-Satellite data was being put to use in farming in 2026; a service in use is not on record.
-
-- AICCRA reports that, with the Ministry of Agriculture, the Institut d'Economie Rurale and Mali-Meteo, it extended RIICE satellite rice monitoring to major irrigated and rainfed rice zones and prepared institutional frameworks to operate the tool within national agricultural monitoring systems ([source, 2026-05-14](https://aiccra.cgiar.org/publications/institutionalization-riice-tool-agricultural-investment-planning-and-climate-risk)).
 
 ### Mauritius: 2 Nascent
 

@@ -399,7 +399,7 @@ An electronic tax system was under way in 2026; online filing is not on record.
 
 ### Libya: 2 Nascent
 
-An electronic tax system was under way in 2025; online filing is not on record.
+Taxes could be paid electronically by 2026, but online filing of returns is not on record.
 
 - The Tax Authority announced official operation of the Unified Tax System and said digital platforms would be launched during 2026 under its digital transformation plan ([source, 2025-12-13](https://lana.gov.ly/post.php?id=346934&lang=ar)).
 

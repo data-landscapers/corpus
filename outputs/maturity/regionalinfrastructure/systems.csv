@@ -181,6 +181,7 @@ GIN,Guinea-Sierra Leone national backbone interconnection,interconnection of nat
 GIN,SOGEB-Leoncom Pamelap fibre interconnection,Guinea-Sierra Leone Digital Pact 2024 interconnection,shared,"fibre optic, IP/MPLS",SOGEB (Guinea); Leoncom (Sierra Leone),"telecom operators (Orange, MTN), enterprises, public institutions, border communities",2025-06-23-sogeb-leonecom-fibre-interconnection
 GIN,redundant terrestrial fibre route,Guinea,other,terrestrial fibre,,,2024-09-05-lbr-sierraloaded-natca-terrestrial-fibre-mou
 GIN,TRANSCO CLSG fibre capacity,Guinea,other,,TRANSCO CLSG,,2026-06-16-transco-clsg-fibre-expansion-techafricanews
+GIN,Interconnexion avec le Mali et la Sierra Leone,interconnexion avec le Mali et la Sierra Leone,shared,,,,2026-11-01-gin-declaration-de-la-republique-de-guinee-a-la-conference-de-plenipotenti
 GMB,Cross Gambia (CG2) backup link with Free Senegal,Cross Gambia (CG2),shared,terrestrial link,Gamtel; Free (Senegal),,2026-09-21-gamtel-company-profile-ace-25-gbps
 GMB,Gambia Research and Education Network (GAMREN),Gambia,other,,MoHERST,,2026-05-01-gmb-gambia-moves-to-fast-track-research-network-as-moherst-backs-key-commi
 GMB,Djoliba,GMB,other,regional fibre network,,,2026-12-07-gmb-sonatel-acquiert-35-pourcent-comium-gambia
@@ -220,6 +221,9 @@ LBY,Libya-Chad fibre-optic link,Libya-Chad,other,fibre,,,2026-10-20-tcd-tlcommun
 LBY,Tripoli IXP,Libya,other,,,,2024-04-25-peeringdb-tripoli-ixp-record
 LBY,Medusa submarine cable,Libya,other,,,,2026-12-07-lby-medusa-cable-landing-misrata
 LBY,Medusa,Libya,other,,,,2026-12-10-lby-o3-980m-medusa-benghazi-data-centre
+LBY,Amdjarass-Koufra fibre link,Libya,shared,,,,2026-12-28-tcd-fibre-amdjarass-liaison-libye-ndjampost
+LBY,PAPSS,Pan-African Payment & Settlement System,other,,,,2026-06-01-papss-payments-network-coverage-june-2026
+LBY,PAPSS,Pan-African Payment & Settlement System,other,,,,2025-12-31-lby-nous-cloturons-2025-en-beaute-avec-la-libye-qui-rejoint-papss
 LSO,SADC-RTGS,SADC Real-Time Gross Settlement,other,,SADC,,2025-08-25-codevelop-sadc-cross-border-digital-identity-framework
 LSO,TCIB,Transactions Cleared on Immediate Basis,other,,SADC,,2025-08-25-codevelop-sadc-cross-border-digital-identity-framework
 LSO,Federated eKYC ecosystem (Lesotho-South Africa pilot),,other,,FinMark Trust; Co-Develop; SADC CCBG,,2025-08-25-codevelop-sadc-cross-border-digital-identity-framework
@@ -425,6 +429,7 @@ TCD,Trans-Saharan Fibre Optic Backbone,Chad,shared,cross-border fibre link,"Alge
 TCD,Trans-Saharan fibre backbone,Chad,shared,,,,2026-12-14-trans-saharan-fibre-backbone-six-new-countries
 TCD,DTS-Chade / Trans-Saharan Fibre Backbone,Chad,shared,fibre link,"Ministry of Telecommunications, Digital Economy and Digitalisation",,2026-12-14-tcd-afdb-rede-dorsal-transaariana-chade
 TCD,Trans-Saharan fibre-optic backbone (Chad section),Chad,shared,,,,2026-12-15-tcd-atpe-td-2
+TCD,Amdjarass-Koufra fibre link,Chad,shared,,,,2026-12-28-tcd-fibre-amdjarass-liaison-libye-ndjampost
 TGO,Lagos-to-Accra terrestrial fibre route,"Lagos-Accra via Ghana, Togo, Benin",shared,terrestrial fibre,"CSquared, Phase3, SBIN",,2025-05-06-gha-csquared-lagos-accra-terrestrial-fibre
 TGO,TGIX,Togo,other,,,,2026-07-01-isoc-pulse-ixp-tracker-tgix-togo
 TGO,Lome Data Centre,Togo,other,,SIN (state-owned),Tier 3,2026-05-28-st-digital-sin-partenariat-lome-data-centre-cloud-prive

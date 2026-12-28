@@ -6,3 +6,5 @@
 {"n": 46, "slug": "2024-11-01-bfa-monitoring-et-regulation-du-service-public-de-lelectricite-en-milieu-r", "facts": [{"sub_indicator": "rural", "aspect": "access", "value": "official:7.2", "fact": "ARSE says Burkina Faso's rural electrification rate rose from 1% in 2003 to 7.2% in 2023.", "as_of": "2023", "date_precision": "year", "system": "ARSE", "class": "ruralpower"}], "systems": [], "note": ""}
 {"n": 65, "slug": "2026-12-01-xwa-businessday-ecowas-strategic-plan-2026-2030-parliament", "facts": [], "systems": [], "note": "No national rural electricity access figure stated."}
 {"n": 70, "slug": "2026-12-09-xaf-africas-ai-revolution-deepens-digital-divide-among-young-people-survey", "facts": [], "systems": [], "note": "No rural electricity access figure stated."}
+{"n": 77, "slug": "2026-10-01-2026-iiag-scorecard-burkina-faso", "facts": [], "systems": [], "note": "Access to Energy appears only as an index score; no rural access figure"}
+{"n": 79, "slug": "2026-12-28-bfa-doumbala-reseau-moov-retabli", "facts": [], "systems": [], "note": "Power restored to one commune; no rural access figure."}

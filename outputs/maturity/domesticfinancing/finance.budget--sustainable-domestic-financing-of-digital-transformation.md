@@ -21,8 +21,8 @@ Agenda 2063, Goal 20, and the African Union's Digital Transformation Strategy 20
 | Stage | Countries |
 |---|---|
 | 5 Mature | 3 |
-| 4 Operating | 15 |
-| 3 Established | 13 |
+| 4 Operating | 16 |
+| 3 Established | 12 |
 | 2 Nascent | 21 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
@@ -104,10 +104,11 @@ Ghana's digital lines rose in the 2026 budget and an operator levy feeds its rur
 
 ### Guinea: 4 Operating
 
-Guinea's digital lines nearly doubled in the 2025 budget, and a May 2026 decree created a fund financed by a levy; spending is unknown.
+Guinea's draft 2027 budget raises the digital ministry's money 36%, and a 2026 decree created a levy-financed fund; spending is unknown.
 
 - A decree signed by President Doumbouya on 21 May 2026 created the Digital Sovereignty Fund (FSN), to be financed primarily by revenue from the new 3% Digital Compliance Fee (RCN) on foreign digital services, to fund technology infrastructure, cybersecurity, training and innovation; the story reports creation, not yet any money collected or paid, and enforcement follows a six-month transition ([source, 2026-05-21](https://www.ecofinagency.com/news-digital/2605-55916-guinea-introduces-3-tax-on-foreign-digital-services)).
 - Budget tables: the 4 digital line(s) held in both 2024 and 2025 total 13,441,441,299 GNF for 2025, higher than the same lines for 2024, +98.9 per cent; 113 lines are held for 2025. Dated by the budget document ([source, 2024-12-31](https://mbudget.gov.gn/wp-content/uploads/loi-de-finance-2025.pdf)).
+- MEA Tech Watch reports that the ministry's budget rises 36% from GNF761.9bn in the 2026 amended budget to GNF1,035.6bn in the draft 2027 finance bill, with the externally funded part of investment rising from GNF300.1bn to GNF490.5bn ([source, 2027](https://meatechwatch.com/guineas-2027-budget-lifts-digital-ministry-spending-36-to-gnf1036bn/)).
 
 ### Kenya: 4 Operating
 
@@ -116,6 +117,14 @@ Kenya's digital budget lines rose 16.8% for 2026/27 and the Universal Service Fu
 - The Communications Authority is implementing a Digital Skilling Project through its Universal Service Fund to train 120,000 people across 19 counties over three years; no amount or founding law is given ([source, 2026-08-19](https://techafricanews.com/2026/08/19/kenya-targets-120000-people-for-digital-skills-training-across-19-counties/)).
 - The Universal Service Fund, administered by the Communications Authority, funded the Digital Superhighway backbone and metro fibre procurement (tenders expected to cost over Sh15 billion per the petitioner), and a 1 October 2024 Attorney-General advisory was relied on by the CA in processing payments; the document does not name the law assigning the fund, and the High Court quashed the advisory on 2026-09-04 but did not nullify the contracts ([source, 2024-10](https://www.pulse.co.ke/story/ag-opinion-clearing-sh15bn-digital-superhighway-tender-quashed-2026090416090271184)).
 - Budget tables: the 37 digital line(s) held in both 2025/26 and 2026/27 total 43,931,556,738 KES for 2026/27, higher than the same lines for 2025/26, +16.8 per cent; 49 lines are held for 2026/27. Dated by the budget document ([source, 2026-06-01](https://treasury.go.ke/sites/default/files/Budget%20Books/Budget%20books%202026-2027/FY%202026%202027%20Programme%20Based%20Budget%20Book_Approved.pdf)).
+
+### Malawi: 4 Operating
+
+Malawi's digital budget lines rose 5.7 per cent in 2026/27 and a universal service fund is paying for school ICT laboratories; spending is unknown.
+
+- Budget tables: the 131 digital line(s) held in both 2025/26 and 2026/27 total 71,039,592,349 MWK for 2026/27, higher than the same lines for 2025/26, +5.7 per cent; 178 lines are held for 2026/27. Dated by the budget document ([source, 2026-06-01](https://www.finance.gov.mw/documents/uploads/2026-06/Doc%204_2026-27%20Approved%20Detailed%20Document%20-%20Vol.%20III.pdf)).
+- Budget tables: the budget for 2026/27 gives 80,831,355,150 MWK to 178 digital line(s). Dated by the budget document ([source, 2026-06-01](https://www.finance.gov.mw/documents/uploads/2026-06/Doc%204_2026-27%20Approved%20Detailed%20Document%20-%20Vol.%20III.pdf)).
+- Malawi Voice reports that MACRA is implementing the Connect-A-School project, building 75 school ICT laboratories, through the Universal Service Fund ([source, 2026](https://www.malawivoice.com/2026/12/27/2026-2027-a-year-of-impact-for-macra/)).
 
 ### Mali: 4 Operating
 
@@ -226,13 +235,6 @@ Lesotho's digital budget lines rose 38.4 percent for 2026/27, after 539.7 millio
 
 - Budget tables: the 11 digital line(s) held in both years total 1,003,814,035 LSL for 2026/27 against 725,488,825 for 2025/26, +38.4 per cent; 13 lines are held for 2026/27. Dated by the budget document ([source, 2026-04-30](https://budgetportal.finance.gov.ls/PDFDocuments/2026_2027%20Budget%20Estimates%20Book-639169763226074109.pdf)).
 - Budget tables: the budget for 2026/27 gives 1,046,745,257 LSL to 13 digital line(s). Dated by the budget document ([source, 2026-04-30](https://budgetportal.finance.gov.ls/PDFDocuments/2026_2027%20Budget%20Estimates%20Book-639169763226074109.pdf)).
-
-### Malawi: 3 Established
-
-Malawi's 2026/27 budget raised its comparable digital lines by 5.7 per cent; no source found says whether any fund pays for digital programmes.
-
-- Budget tables: the 131 digital line(s) held in both 2025/26 and 2026/27 total 71,039,592,349 MWK for 2026/27, higher than the same lines for 2025/26, +5.7 per cent; 178 lines are held for 2026/27. Dated by the budget document ([source, 2026-06-01](https://www.finance.gov.mw/documents/uploads/2026-06/Doc%204_2026-27%20Approved%20Detailed%20Document%20-%20Vol.%20III.pdf)).
-- Budget tables: the budget for 2026/27 gives 80,831,355,150 MWK to 178 digital line(s). Dated by the budget document ([source, 2026-06-01](https://www.finance.gov.mw/documents/uploads/2026-06/Doc%204_2026-27%20Approved%20Detailed%20Document%20-%20Vol.%20III.pdf)).
 
 ### Niger: 3 Established
 
@@ -354,7 +356,7 @@ Mauritania's digital ministry budget is reported up 104.6% for 2026, with no 202
 
 ### Morocco: 2 Nascent
 
-Morocco's digital budget lines fell 8.1 percent in 2026; no source says whether any fund pays now.
+Morocco's digital budget lines fell 8.1 per cent in 2026; a universal service fund was financing rural broadband in 2025.
 
 - Budget tables: the budget for 2026 gives 2,263,927,000 MAD to 4 digital line(s). Dated by the budget document ([source, 2025-12-16](https://www.finances.gov.ma/Publication/db/2025/BO_7465-bis_Ar.pdf)).
 - Budget tables: the 4 digital line(s) held in both 2025 and 2026 total 2,263,927,000 MAD for 2026, no higher than the same lines for 2025, -8.1 per cent; 4 lines are held for 2026. Dated by the budget document ([source, 2025-12-16](https://www.finances.gov.ma/Publication/db/2025/BO_7465-bis_Ar.pdf)).

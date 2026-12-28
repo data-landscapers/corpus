@@ -3,3 +3,4 @@ NER,PAPSS,Niger,other,Pan-African Payment and Settlement System,PAPSS,"Extended 
 NER,SIGMAP-Niger,Niger,procurement,sigmap.marchespublics.ne,DGCMP/OB,,2026-02-25-ner-lesahel-digitalisation-marches-publics
 NER,système de dématérialisation des marchés publics et des délégations de service public,Niger,procurement,,"DGCMP/OB, Ministère des Finances",,2022-06-09-ner-marchespublics-dematerialisation-modules
 NER,SIGMAP,Niger,procurement,Portail des marchés publics,"DGCMP/EF, Ministry of Finance",,2016-11-02-ner-minfin-lancement-sigmap-discours
+NER,eTresorNiger,Treasury payment platform,other,,DGT/CP,,2026-12-28-ner-etresorniger-dgtcp-sensibilisation

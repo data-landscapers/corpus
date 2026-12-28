@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source found since October 2023 says: is one delivering, with sites counted.
+***Not found***. No source found since October 2023 says a programme is delivering, with sites counted.

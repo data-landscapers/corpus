@@ -49,6 +49,7 @@ BEN,2026-12-09-ben-loi-de-finances-2027-adoptee-plateforme-prestations-sociales-
 BEN,2026-12-10-ben-wendiya-faaba-plateforme-suivi,,2026-12-13
 BEN,2026-12-21-ben-gouv-generalisation-sigrh-p-2027,,2026-12-23
 BEN,2026-12-21-ben-lepotentiel-sigrh-p-paie-carrieres,,2026-12-23
+BEN,2026-12-27-ben-mise-au-vert-execution-budget-2027,,2026-12-28
 BFA,2021-09-01-bfa-rapport-annuel-2020,,2026-10-19
 BFA,2024-06-06-bfa-rapport-n2024-016-alt-comfib-dossier-n099-relatif-au-projet-de-loi-por,,2026-10-19
 BFA,2025-02-14-tcd-unesco-outils-gestion-enseignants-sahel,,2026-10-19
@@ -124,6 +125,7 @@ COD,2026-08-19-laprosperite-coref-frap-marche-brondy,,2026-10-19
 COD,2026-08-25-drc-kinshasa-struggles-to-take-control-of-vehicle-registration-it-syst,,2026-10-24
 COD,2026-10-28-democratic-republic-of-congo-seeks-consultancy-for-500-million-digital-prog,,2026-10-30
 COD,2026-11-30-cod-identification-biometrique-des-agents-publics-le-vpm-jean-pierre-lihau,,2026-12-04
+COD,2026-12-28-cod-audit-paie-systeme-numerique-integre,,2026-12-28
 COG,2020-06-22-congo-tax-management-system-e-tax,,2026-10-19
 COG,2024-05-15-cog-voxcongo-sighre-fonction-publique,,2026-10-19
 COG,2024-06-06-cog-adiac-budget-trois-projets-sigfip-paie,,2026-10-19
@@ -134,6 +136,7 @@ COG,2025-10-23 Congo relaunches NIU biometric unique-ID card production,,2026-10
 COG,2025-10-23-cog-relance-des-operations-de-production-de-la-carte-niu,,2026-11-01
 COG,2026-07-18-aci-pnud-equipements-informatiques-e-lmis-sante,,2026-10-19
 COG,2026-10-18-cod-au-beach-ngobila-de-kinshasa-la-technologie-renforce-le-bouclier-sanita,,2026-11-26
+COG,2026-12-26-cog-evaluation-systeme-open-msupply,,2026-12-28
 COM,2024-09-01-com-afdb-padec-project-appraisal-report,,2026-10-19
 COM,2025-03-03-com-mfbsb-mix-id-fonctionnaires,,2026-10-19
 COM,2025-06-18-com-avis-general-de-passation-de-marches-projet-d-appui-a-la-digitalisatio,,2026-11-13
@@ -189,6 +192,7 @@ DZA,2026-12-22-dza-plateforme-numerique-gestion-dechets-menagers,,2026-12-23
 DZA,2026-12-24-dza-sante-numerisation-transfert-des-malades,,2026-12-27
 DZA,2026-12-26-dza-fuites-d-eau-surveillance-numerique-scada,,2026-12-27
 DZA,2026-12-27-dza-national-pregnancy-record-hamli-dz-app,,2026-12-27
+DZA,2026-12-27-dza-transfert-electronique-patients-dme,,2026-12-28
 EGY,2024-01-04-egy-e-payment-collection-services-exceed-egp-8-1trn-in-egypt-finance-minis,,2026-11-15
 EGY,2024-02-07-egy-cabinet-payroll-automation-status,,2026-10-19
 EGY,2024-04-16-egy-imf-eta-mtrs-technical-assistance,,2026-10-19
@@ -514,6 +518,7 @@ LBY,2026-10-27-lby-health-minister-chairs-consultative-meeting-on-2026-2030-heal
 LBY,2026-11-04-lby-vetogate-attorney-general-1-2m-cases-digital-system,,2026-11-13
 LBY,2026-12-20-lby-alwasat-489151,,2026-12-23
 LBY,2026-12-23-lby-finance-egypt-digital-transformation,,2026-12-25
+LBY,2026-12-27-lby-tax-authority-digital-systems,,2026-12-28
 LSO,2018-05-24-lesotho-mohales-hoek-data-centre,,2026-10-19
 LSO,2021-10-04-lso-afdb-contract-award-mohales-hoek-data-centre-integration,,2026-10-19
 LSO,2023-03-06-worldbank-lesotho-public-sector-foundations-pid,,2026-10-19
@@ -646,6 +651,7 @@ MUS,2026-04-26-mus-maurice-veut-lancer-un-national-sovereign-cloud-pour-proteger
 MUS,2026-10-27-mus-dossier-m-dical-num-rique-e-health-plus-de-150-000-patients-d-j-enregi,,2026-11-01
 MUS,2026-12-13-mus-subron-social-security-digitisation,,2026-12-16
 MUS,2026-12-19-mus-e-health-le-deploiement-national-repousse-a-mars-2027,,2026-12-23
+MUS,2026-12-28-bilan-des-ministeres-raj-pentiah-des-outils-lances-des-reformes-encore,,2026-12-28
 MWI,2016-01-01-eximbank-cn-mwi-001-china-eximbank-provides-rmb-1554-million,,2026-10-19
 MWI,2022-09-22-mwi-councils-operating-on-expired-ifmis,,2026-10-19
 MWI,2024-03-01-mwi-k3-5-billion-needed-for-ifmis-upgrade,,2026-10-27
@@ -802,6 +808,7 @@ SLE,2024-07-01-sle-undp-annual-report-justice-app,,2026-10-19
 SLE,2024-07-03-sle-prestrack-will-revolutionize-maternal-health-in-sierra-leone-dr-austin,,2026-12-16
 SLE,2024-07-05-sle-interpol-supports-sierra-leone-police-with-100-new-crime-data-workstat,,2026-11-15
 SLE,2024-08-12-sle-digital-criminal-case-management-is-crucial-to-criminal-justice-reform,,2026-11-13
+SLE,2024-08-14-sle-key-highlights-by-the-minister-from-the-press-conference,,2026-12-28
 SLE,2025-01-01 Sierra Leone Government Service Bus prototype - Terms of Reference (World Bank),,2026-10-19
 SLE,2025-01-29-sierra-leone-police-strategic-development-plan-2025-2029,,2026-10-19
 SLE,2025-02-04-sle-sierraloaded-wangov-app-launch,,2026-10-19
@@ -844,6 +851,7 @@ SLE,2026-12-13-sle-prex-pregnancy-tracking-mortality,,2026-12-16
 SLE,2026-12-14-sle-appn-assembly-egp-rollout,,2026-12-16
 SLE,2026-12-16-sle-sierra-leone-immigration-to-fully-digitalise-passport-applic,,2026-12-17
 SLE,2026-12-18-sle-moh-digital-health-policy-2026,,2026-12-23
+SLE,2026-12-27-sle-audit-untracked-customs-debts,,2026-12-28
 SOM,2015-07-07-wb-som-004-somalia-second-public-financial-management-capacity,,2026-10-19
 SOM,2021-08-16-som-mobile-taxation-expanded-to-four-districts-of-somalia-after-a-successf,,2026-10-19
 SOM,2024-06-01-somalia-medium-term-revenue-roadmap,,2026-10-19
@@ -965,6 +973,7 @@ TGO,2026-04-22-togo-lancement-carte-a-puce-amu-systeme-information-inam,,2026-12
 TGO,2026-05-04-gpe-kix-study-tour-education-data-system,,2026-12-05
 TGO,2026-07-01-tgo-synthese-du-compte-general-de-l-administration-des-finances-exercice-2,,2026-12-04
 TGO,2026-07-03-tgo-justice-tgi-lome-paiement-numerique,,2026-12-05
+TGO,2026-08-01-tgo-direction-de-la-planification-des-statistiques-et-du-suivi-evaluation,,2026-12-28
 TGO,2026-08-04-dhis2-togo-climate-health-country-profile,,2026-12-05
 TGO,2026-09-04-togo-atd-architecture-entreprise-gouvernementale-elements,,2026-10-19
 TGO,2026-09-06-togo-atd-guide-architecture-entreprise-controle-version,,2026-10-19
@@ -977,6 +986,7 @@ TUN,2025-09-16-pm-conseil-ministeriel-transformation-numerique-administration,,2
 TUN,2025-09-18-tun-afdb-aoi-portail-e-justice,,2026-10-19
 TUN,2025-11-12-tun-lapresse-sinda-2-operationnel-2026,,2026-10-19
 TUN,2026-02-28-tun-passeport-biometrique-identite-numerique-bulletin-n3-pourquoi-certains,,2026-12-11
+TUN,2026-08-15-tun-ministerial-council-digital-transformation-projects,,2026-12-28
 TUN,2026-08-15-tunisia-114-digital-transformation-projects-cabinet-review,,2026-10-19
 TUN,2026-08-16-tunisia-khadamet-digital-transformation-114-projects,,2026-10-19
 TUN,2026-08-17-tunisia-pm-gov-interconnection-digitalisation-decision,,2026-10-19
@@ -1001,6 +1011,8 @@ TZA,2026-12-09-ssd-eac-ai-strategy-south-sudan-digital-readiness,,2026-12-09
 TZA,2026-12-10-tza-tanzania-expands-fingerprint-identification-for-hiv-care-to-3271-facil,,2026-12-13
 TZA,2026-12-15-gcla-strengthens-criminal-justice-system-through-digital-reforms-and-faster-inve,,2026-12-17
 TZA,2026-12-17-tza-digital4tanzania-twinning-and-the-governments-of-tanzania-and-zanzibar,,2026-12-23
+TZA,2026-12-26-tza-lsmis-government-legal-services-platform,,2026-12-28
+TZA,2026-12-28-tza-jamiiwezesha-jamii-jumuishi-social-welfare,,2026-12-28
 UGA,2022-01-01-nita-u-national-it-survey-2022,,2026-10-19
 UGA,2024-08-01-uga-accountability-systems-and-compliance,,2026-10-27
 UGA,2024-10-19-uga-private-schools-on-the-spot-for-delayed-digital-registration,,2026-11-15

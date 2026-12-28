@@ -103,3 +103,4 @@
 {"n": 260, "slug": "2026-12-24-bcs-yonas-maru-east-west-fibre-corridors", "facts": [], "systems": [], "note": "No data centre mentioned."}
 {"n": 262, "slug": "2026-09-26-cod-et-si-certaines-des-ressources-technologiques-dont-nous-etudiants-cher", "facts": [], "systems": [], "note": "The university data centre takes access requests for computing, but nothing says it rents space or computing to other organisations."}
 {"n": 263, "slug": "2026-07-01-cod-j-ai-eu-le-plaisir-de-presenter-lugayetu-notre-plateforme-de-collecte", "facts": [], "systems": [{"system": "Centre de Donnees et Supercalculateur Lofoyi", "country_label": "COD", "class": "other", "platform": "", "owner": "Universite Nouveaux Horizons", "tiers": ""}], "note": "A university data centre; nothing says it rents space or computing to other organisations."}
+{"n": 265, "slug": "2026-12-26-zwe-us-licence-ai-chips-bill", "facts": [], "systems": [], "note": "No data centre in the country stated."}

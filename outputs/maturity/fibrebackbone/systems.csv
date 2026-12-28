@@ -219,6 +219,8 @@ GIN,CSquared fibre backbone,CSquared backbone,backbone,,CSquared,,2026-07-13-ben
 GIN,Guinéenne de Fibre Optique (GFO) network,Guinea,other,fibre,GFO,,2024-08-19-gin-quel-est-le-montant-de-la-realisation-des-infrastructures-metropolitai
 GIN,Guinéenne de Fibre Optique (GFO) network,Guinea,other,fibre,GFO,,2024-03-25-gin-signature-de-l-accord-de-financement-gfo-x-bpi-france
 GIN,Guinéenne de Fibre Optique (GFO) network,"over 4,750 km, 33 prefectures and Kamsar",backbone,,Guinéenne de Fibre Optique,"metropolitan, transport, distribution and dedicated links",2026-12-24-gin-gfo-bpifrance-fibre
+GIN,Backbone national de fibre optique,backbone national de 4 500 km,backbone,,government,,2026-11-01-gin-declaration-de-la-republique-de-guinee-a-la-conference-de-plenipotenti
+GIN,Backbone National,Guinea,backbone,,SOGEB,,2026-10-01-gin-infrastructures-strategiques-souverainete-numerique-en-guinee
 GMB,National Broadband Network (NBN),National Broadband Network (NBN),backbone,,GAMTEL,,2024-05-13-wbba-gamtel-national-broadband-network-case-study
 GMB,ECOWAN,ECOWAN,backbone,,GAMTEL,,2024-05-13-wbba-gamtel-national-broadband-network-case-study
 GMB,Cross Gambia Fiber Cable network (CG2),Cross Gambia Fiber Cable network (CG2),backbone,,GAMTEL,,2024-05-13-wbba-gamtel-national-broadband-network-case-study
@@ -594,6 +596,7 @@ UGA,National Backbone Infrastructure (NBI/EGI),Uganda,backbone,Optical fibre,NIT
 UGA,NBI/EGI,National Backbone Infrastructure and e-Government Infrastructure,backbone,"optical fibre, China EXIM Bank funded",NITA-U,,2024-11-04-uga-police-probe-nita-over-shs700b-internet-project
 UGA,Kalangala Connect,Uganda,other,"6 km subsea fibre, Bukakkata to Bogoma (Buggala Island)",,,2026-11-20-uga-uganda-launches-first-lake-victoria-submarine-internet-cable
 UGA,National Backbone Infrastructure,UGA,backbone,,government,,2026-12-14-uga-utel-rowad-backbone-control
+UGA,National Backbone Infrastructure,National Backbone Infrastructure (NBI),backbone,,Government of Uganda,,2026-12-28-nabbanja-seeks-wider-rural-connectivity-in-talks-with-huawei
 ZAF,WIOCC open-access terrestrial fibre footprint,,other,,Wiocc Group,,2026-09-01-wiocc-300m-techcentral
 ZAF,Openserve long-haul fibre network,Openserve,backbone,,Telkom (Openserve),,2026-09-07-openserve-third-fibre-route-south-africa
 ZAF,Comsol national 5G wholesale network,Comsol 5G home broadband network,other,ZTE 5G core and radio,Comsol,wholesale to ISPs and MVNOs,2026-08-20-techcentral-south-africa-comsol-5g-woan
@@ -604,6 +607,7 @@ ZAF,SITA government network upgrade,State Information Technology Agency network 
 ZAF,SAEx East subsea cable,SAEx East Subsea Fibre-Optic Cable Phase 1,other,,,,2026-02-25-zaf-2026-budget-review-annexure-d-infrastructure
 ZAF,Broadband Infraco network,South Africa,backbone,fibre,Broadband Infraco,,2025-03-15-zaf-the-technically-insolvent-state-owned-broadband-company-that-lost-r459
 ZAF,"Liquid Eastern Cape fibre network (7,000 km)",South Africa,other,,Liquid Intelligent Technologies,one province,2024-12-03-zaf-liquid-spends-r1bn-on-fibre-network-expansion-across-sa
+ZAF,SA Connect,South Africa,other,,Department of Communications and Digital Technologies,,2026-04-24-zaf-ncop-pq-424-hon-ns-du-plessis-gauteng-da-to-ask-the-minister-of-commun
 ZMB,Project East2West,East2West,other,,Bayobab (MTN Group) with Africa50,,2023-01-01-africa50-reg-east2west-fibre-2023-project-east2west-pan-african-terrestrial-fibre-optic
 ZMB,National Data Centre,National Data Centre,other,,Infratel (government),,2026-01-01-xalam-zambia-data-center-market-briefing
 ZMB,Infratel data centres (SMART Zambia),Infratel data centres,other,,Government via Infratel,,2023-01-01-zambia-ict-infrastructure-vis-a-vis-fintech-growth-national-assembly

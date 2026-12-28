@@ -23,10 +23,10 @@ The Digital Transformation Strategy asks for universal, equitable and affordable
 | 5 Mature | 0 |
 | 4 Operating | 2 |
 | 3 Established | 27 |
-| 2 Nascent | 20 |
+| 2 Nascent | 21 |
 | 1 Absent | 0 |
 | Unplaced | 2 |
-| No evidence | 3 |
+| No evidence | 2 |
 
 ## Countries
 
@@ -298,7 +298,7 @@ A programme to bring internet to rural areas was under way in 2024; sites connec
 
 ### Guinea: 2 Nascent
 
-A programme to bring internet to rural areas was under way in 2025; sites connected are not counted.
+A programme to bring internet to rural areas was under way in 2026; sites connected are not counted.
 
 - ANSUTEN, the national universal service agency, presented on 22 July 2025 a feasibility study (with SFM Technologies, since 2023) mapping white zones and aiming at coverage of 90% of the rural population by 2030, with an international tender for technical and financial partners to follow ([source, 2025-07-22](https://mediaguinee.com/2025/07/guinee-vers-une-couverture-a-90-des-zones-rurales-dici-2030-une-initiative-de-lansuten/)).
 
@@ -326,6 +326,12 @@ A funded contract to bring internet to a remote island was signed in 2026; no si
 The government agreed in 2024 to bring internet to 42 communities; no site is known to be connected.
 
 - The government and Huawei signed an MoU to install solar power and internet in 42 communities, as Prime Minister Patrice Trovoada said ([source, 2024-09-09](https://www.stp-press.st/2024/10/07/governo-e-huawei-da-china-firmam-parceria-para-levar-internet-e-iluminacao-a-42-comunidades/)).
+
+### Seychelles: 2 Nascent
+
+A 2026 strategy plans satellite coverage for the outer islands; no sites connected under it are known.
+
+- Ecofin reports that the government's Digital and AI Strategy 2026–2031 includes using low Earth orbit satellites to extend coverage to the outer islands, and that the government is considering activating the Universal Service Fund for underserved areas ([source, 2026-12](https://www.ecofinagency.com/news-digital/2112-62044-seychelles-sets-out-to-get-nearly-everyone-online-by-2031)).
 
 ### Somalia: 2 Nascent
 
@@ -370,12 +376,6 @@ Nothing found names a programme to connect rural areas or says there is none, so
 Not established: Nothing found says whether rural areas are being connected or how far rural internet use lags urban.
 
 ### Eritrea: No evidence
-
-Nothing found names a programme to connect rural areas or says there is none, so no stage is set.
-
-Not established: Nothing found says whether rural areas are being connected or how far rural internet use lags urban.
-
-### Seychelles: No evidence
 
 Nothing found names a programme to connect rural areas or says there is none, so no stage is set.
 

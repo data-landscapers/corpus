@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "agrisat",
-      "stage": "2",
-      "service": "underway",
+      "stage": "3",
+      "service": "inservice",
       "published": "",
       "reach": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MLI-001",
-      "gaps": "No source found since October 2023 says a government satellite-based farming service is in use.",
-      "note": "RIICE rice monitoring is being prepared for national use and the MaliDMS drought tool was in beta in October 2025. Neither is shown in operation, so not 3.",
-      "as_at": "2026-12-08"
+      "stage_sources": "MLI-009",
+      "gaps": "No source says MaliDMS or another service has issued bulletins or maps on a schedule, or counts farmers reached; IWMI describes what the platform maps and what users can produce.",
+      "note": "The National Directorate of Agriculture has run MaliDMS, a satellite drought monitoring system, since 7 October 2026 (MLI-009), so 3. No issued bulletin or schedule is attested, so not 4.",
+      "as_at": "2026-12-28"
     }
   ]
 }

@@ -170,6 +170,7 @@ COD,Starlink,DR Congo,satellite,low-orbit,Starlink,,2026-01-01-cod-tarifs-des-se
 COD,Starlink,Starlink DRC,satellite,low-orbit constellation,SpaceX,,2026-02-02-cod-autorisation-de-starlink-en-rdc-une-mesure-entre-la-souverainete-numer
 COD,Starlink,DRC,satellite,low-orbit satellite,Starlink DRC S.A. (SpaceX),standard kit; Mini kit,2025-06-04-cod-starlink-live-in-drc
 COD,Starlink,Starlink,satellite,satellite,,,2026-12-15-cod-fizi-dw-coupures
+COD,SES MEO network,mine connectivity via Shevon,satellite,MEO,SES,,2026-12-28-high-hopes-advancing-africa-s-satellite-ambitions
 COG,OneWeb,,other,,Eutelsat,,2025-10-04-arpce-expertise-satellites-leo-eutelsat-oneweb-ldb
 COG,Starlink,,satellite,,SpaceX,,2026-08-31-starlink-16-nouveaux-marches-africains-agenceecofin
 COG,Starlink,,satellite,,SpaceX,,2026-07-17-starlink-launches-27th-african-country-ivory-coast
@@ -322,6 +323,8 @@ KEN,Starlink,,satellite,,Paratus Group (installer and service provider),"Murang'
 KEN,OneWeb,,other,,Eutelsat/Bayobab,,2025-05-08-bayobab-uganda-kenya-fiber-connectingafrica
 KEN,AST SpaceMobile Bluewalker,,other,,Safaricom,direct-to-device test,2026-09-03-telecomreviewafrica-non-terrestrial-networks-leo
 KEN,Starlink,Kenya,satellite,Starlink,Starlink Internet Services Kenya,,2024-10-14-ken-starlink-becomes-kenya-s-tenth-largest-isp-one-year-after-launch
+KEN,Starlink broadband via Safaricom,"proposed, subject to clarity on the licensing position",other,Starlink,,,2026-12-28-5g-fibre-satellite-race-heats-up-as-data-demand-rises
+KEN,Airtel direct-to-cell trials with Starlink,testing,other,Starlink,,,2026-12-28-5g-fibre-satellite-race-heats-up-as-data-demand-rises
 LBR,Starlink,Starlink,satellite,,,,2026-08-19-liberia-lta-satellite-communications-framework
 LBR,Eutelsat OneWeb,Eutelsat OneWeb,satellite,,,,2026-08-19-liberia-lta-satellite-communications-framework
 LBR,Amazon Kuiper,Amazon Kuiper,satellite,,,,2026-08-19-liberia-lta-satellite-communications-framework
@@ -392,6 +395,7 @@ MDG,Starlink,Madagascar,satellite,LEO satellite,Starlink,,2024-07-10-mdg-lartec-
 MDG,Starlink,Madagascar,satellite,LEO satellite,SpaceX,,2024-07-01-mdg-starlink-beams-into-madagascar
 MDG,Starlink,Madagascar,satellite,LEO constellation,Starlink Madagascar,,2024-05-03-mdg-starlink-madagascar-obtient-sa-licence-internet-satellite-moyennant-10
 MDG,Starlink,25 Starlink units planned for Manampy centres (government training sites only),other,,,,2026-12-17-mdg-lexpress-projet-manampy-centres-numeriques
+MDG,Starlink kits for districts,satellite links serving government offices,other,Starlink,Ministry of Interior and Decentralisation,,2026-12-24-mdg-kit-starlink-120-distrika
 MLI,Starlink,Starlink,satellite,,SpaceX,,2026-07-02-amrtp-controle-saisie-wifi-zone-starlink-talkie-walkie
 MLI,Starlink,Starlink,satellite,,SpaceX,,2026-03-13-amrtp-rappelle-interdiction-starlink-wifi-zone
 MLI,Starlink,Starlink,satellite,,SpaceX,,2026-02-26-amrtp-mali-interdiction-equipements-telecommunication-starlink-marches-bamako
@@ -580,6 +584,7 @@ SDN,Starlink,Sudan,satellite,Starlink,,,2026-12-08-sdn-nyala-curfew-starlink-con
 SDN,Starlink,Sudan,satellite,Starlink,,,2026-12-18-sdn-sudan-starlink-share-darfur-cut
 SDN,Starlink,Sudan,satellite,Starlink,,,2024-10-03-sdn-etc-sudan-teleconference-16
 SDN,Starlink,Sudan,satellite,Starlink,,,2024-02-13-sdn-sudani-network-restored
+SDN,Starlink,ستارلينك,satellite,low-Earth-orbit satellite,SpaceX,,2026-12-26-independentarabia-sudan-war-parallel-satellite-internet-market
 SEN,Starlink,Starlink Senegal,satellite,,SpaceX / Starlink Senegal Suarl,,2026-09-09-sonatel-starlink-senegal-licence-suspension
 SEN,"Eutelsat OneWeb gateway, Gandoul teleport",,other,,Sonatel,,2026-07-10-techafricanews-sonatel-gandoul-oneweb
 SEN,Starlink,Starlink Senegal,other,,State programme,,2026-04-11-lesoleil-alioune-sall-kolda-starlink
@@ -782,6 +787,8 @@ ZAF,Starlink,Starlink,satellite,,SpaceX,,2026-08-24-south-africa-icasa-spacex-sp
 ZAF,OneWeb,South Africa,satellite,,Eutelsat,,2026-10-21-zaf-before-south-africa-licenses-starlink-it-should-look-at-ukraine
 ZAF,Amazon Leo (via Herotel Evry),South Africa,other,,Amazon,commercial launch expected 2027,2026-10-21-zaf-before-south-africa-licenses-starlink-it-should-look-at-ukraine
 ZAF,Amazon Leo,Amazon Leo via Telkom Openserve,other,low-Earth-orbit satellite,"Amazon, distributed by Telkom",,2026-11-17-zaf-itweb-telkom-openserve-amazon-leo-distribution
+ZAF,Twoobii,Q-KON service on OneWeb,satellite,OneWeb LEO,Q-KON,,2026-12-28-high-hopes-advancing-africa-s-satellite-ambitions
+ZAF,Amazon Leo,"Herotel distribution, launch due 2027",satellite,LEO,Amazon; Herotel distributor,,2026-12-28-high-hopes-advancing-africa-s-satellite-ambitions
 ZMB,Starlink,Starlink,other,Starlink satellite kits,SMART Zambia Institute,23 youth resource centres,2026-08-05-smart-zambia-itu-mpika-digital-skills
 ZMB,Starlink,Starlink,other,Starlink satellite kits,Smart Zambia Institute,"rural clinic and two primary schools, Moomba Chiefdom",2025-09-29-smart-zambia-starlink-moomba-chiefdom
 ZMB,Starlink,Starlink,other,Starlink satellite kits,"Presidential Delivery Unit, Ministry of Education, PPDF, Ignite Energy Access via MySol Zambia",70 public schools,2026-09-18-zmb-efficacynews-70-schools-starlink-connectivity-digital-learning
@@ -851,3 +858,4 @@ ZWE,Starlink,Zimbabwe,satellite,LEO satellite,Starlink,,2024-09-19-zwe-zim-s-tel
 ZWE,Starlink kits at health sites,Zimbabwe,other,,Government,,2025-08-30-zwe-impilo-deployed-to-1-200-public-health-centres
 ZWE,Starlink,Zimbabwe,satellite,Starlink,Frampol (reseller),"Priority 40GB, 1TB, 2TB, 6TB",2025-01-10-zwe-techzim-frampol-potraz-clearance-starlink-reseller
 ZWE,Starlink,Zimbabwe,satellite,,,,2026-12-07-zwe-starlink-point-of-presence-data-sovereignty
+ZWE,Starlink,Starlink kits given to 10 rural schools,other,Starlink,,,2026-12-24-zwe-starlink-kits-10-chipinge-schools

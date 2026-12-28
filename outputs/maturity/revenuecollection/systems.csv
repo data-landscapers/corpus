@@ -176,6 +176,7 @@ GIN,Paiement électronique des contraventions,Guinea,revenue,,Police nationale,,
 GIN,dispositif de paiement électronique des contraventions,GIN,revenue,Orange Money,Direction générale de la police nationale,,2026-12-09-gin-police-contraventions-orange-money-tresor
 GIN,TrésorPay,Guinea,other,,,,2026-12-22-gin-100-communes-recettes-locales-digitalisation
 GIN,E-tax,Guinea,other,,,,2026-12-22-gin-100-communes-recettes-locales-digitalisation
+GIN,e-Tax,document de stratégie e-Tax,other,,government,,2026-11-01-gin-declaration-de-la-republique-de-guinee-a-la-conference-de-plenipotenti
 GMB,SUTURA,GMB,revenue,,Nifty ICT Solutions with GAMPOST,,2026-07-20-gambia-accountant-general-sutura-digital-revenue-collection
 GMB,Accountant General integrated digital payment system,GMB,revenue,,Office of the Accountant General,,2026-07-20-gambia-accountant-general-sutura-digital-revenue-collection
 GMB,Yonna Wallet,Gambia,revenue,mobile wallet app,Yonna Group,,2026-03-02 Gambia Gov't payments now digitalised live on Yonna Wallet app
@@ -379,6 +380,7 @@ SLE,GovPay Sierra Leone,Sierra Leone,revenue,mobile money USSD,Bo District Counc
 SLE,ITAS,Sierra Leone,other,,National Revenue Authority,,2025-08-22-sle-nra-hits-100-digital-tax-filing-compliance-as-sierra-leone-s-revenue-r
 SLE,Wazzam,SLE,other,digital wallet,Africell,,2026-11-30-gmb-exclusive-africell-plans-financial-services-push-across-africa
 SLE,NRA mobile money platform for government service payments,mobile platform,revenue,mobile money,National Revenue Authority,,2025-08-22-sle-nra-introduces-online-tax-filing-for-excise-taxpayers-in-sierra-leone
+SLE,National Revenue Authority ICT platforms,SLE,revenue,,National Revenue Authority,,2026-12-27-sle-nra-reform-tax-system-survey-findings
 SOM,SIPS,Somalia,other,ISO 20022,Central Bank of Somalia and 13 commercial banks (Somalia Payment Switch),,2026-07-27-somalia-expand-instant-payment-system-hiiraan
 SOM,SOMQR,Somalia,other,QR code standard,,,2026-07-27-somalia-expand-instant-payment-system-hiiraan
 SOM,Somalia Instant Payment System (SIPS),Somalia,other,ISO 20022,Somalia Payment Switch (Central Bank and 13 banks),,2026-07-26-sonna-central-bank-one-payments-network
@@ -474,6 +476,7 @@ UGA,MTN MoMo URA menu *165*18#,Uganda,revenue,MTN MoMo USSD,MTN Mobile Money (U)
 UGA,national central data hub for credit reference bureaus,Uganda,other,,,,2024-07-09-crs-1601-2024011309-01-2024-uganda-central-data-hub
 UGA,Integrated Revenue Administration System (IRAS),UGA,other,web and mobile,Ministry of Finance / Local Government Finance Commission,local governments,2026-10-22-uga-the-grizzly-wall-behind-government-s-heavy-burden-in-funding-local-gov
 UGA,EFRIS (Electronic Fiscal Receipting and Invoicing System),Uganda,other,EFRIS,Uganda Revenue Authority,,2026-12-08-uga-efris-rental-income-opinion
+UGA,EFRIS,Uganda,other,,Uganda Revenue Authority,national,2026-12-28-uga-who-protects-us-when-digital-banking-fails
 ZAF,MTN MoMo,ZAF,other,,,,2026-09-04-techcabal-mtn-fintech-serigne-dioum-momo-vision
 ZAF,PayShap,South Africa,other,,,,2026-07-13-sarb-qr-plus-checkout
 ZAF,QR+,South Africa,other,,SARB,,2026-07-13-sarb-qr-plus-checkout

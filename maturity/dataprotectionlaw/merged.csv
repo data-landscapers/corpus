@@ -52,6 +52,7 @@ AGO,2026-12-17-gsma-lagos-to-brussels-data-protection-trust,,2026-12-19
 AGO,2026-12-24-ago-estado-nao-deve-pedir-ao-cidadao,,2026-12-25
 AGO,2026-12-24-xaf-african-tech-policy-wrap-2026,,2026-12-25
 AGO,2026-12-26-angola-apd-many-cyberattacks-unreported,,2026-12-27
+AGO,2026-12-27-ago-apd-roubo-de-identidade-contas-bancarias,,2026-12-28
 BDI,2025-04-29-bdi-the-state-of-the-world-s-human-rights-burundi-2024,,2026-11-13
 BDI,2025-09-30-bdi-abp-competences-numeriques-jeunes-filles-agcci,,2026-10-19
 BDI,2025-11-11-bdi-dba-strategie-gouvernance-donnees-validee,,2026-10-19
@@ -677,7 +678,10 @@ DZA,2026-12-19-dza-waico-ai-position-shanghai,,2026-12-19
 DZA,2026-12-22-dza-guessoum-ia-sante-protection-donnees,,2026-12-23
 DZA,2026-12-22-gha-smart-africa-trust-alliance-ministerial-communique,,2026-12-24
 DZA,2026-12-23-dza-lavoie-postes-telecoms-17-chantiers-2027,,2026-12-24
+DZA,2026-12-28-dza-mobiliscare-immunite-numerique,,2026-12-28
+DZA,2026-12-28-dza-mobiliscare-maitrise-technique,,2026-12-28
 EGY,2023-12-26-egy-matnnews-senator-motion-unified-ecommerce-legislation,,2026-11-03
+EGY,2024-07-12-egy-government-programme-ict-targets-40000-mobile-towers,,2026-12-28
 EGY,2025-02-17-egy-egypt-s-mcit-and-unesco-launch-national-ai-readiness-assessment-stakeh,,2026-11-13
 EGY,2025-05-01-egy-khalfelhadth-alexandria-economic-court-orange-data-protection-damages,,2026-11-10
 EGY,2025-06-21 Regulating Privacy and Digital Identities in the Age of AI - the View from Egypt (Cairo Review),,2026-10-19
@@ -794,6 +798,7 @@ EGY,2026-12-24-egy-six-public-universities-7-7-million-records-leak-claim,,2026-
 EGY,2026-12-26-egypt-nti-ai-ambassadors-safe-responsible-ai,,2026-12-27
 EGY,2026-12-27-egy-court-of-cassation-ai-programme-judicial-leaders,,2026-12-27
 EGY,2026-12-27-egy-foreign-ministry-ai-working-group-first-meeting,,2026-12-27
+EGY,2026-12-28-egy-local-development-digital-transformation-meeting,,2026-12-28
 ERI,2022-01-01-uneca-dtri-eritrea-digital-trade-regulatory-country-profile,,2026-10-19
 ERI,2025-09-01-hoai-digital-policy-matrix-update-data-protection-nascent,,2026-10-19
 ERI,2025-11-01-eri-terms-and-conditions-of-service,,2026-11-12
@@ -1059,6 +1064,8 @@ GHA,2026-12-19-gha-ghanas-health-data-in-the-age-of-artificial-intelligence,,202
 GHA,2026-12-21-gha-data-protection-commission-128-growth-registrations,,2026-12-21
 GHA,2026-12-22-gha-smart-africa-trust-alliance-ministerial-communique,,2026-12-24
 GHA,2026-12-24-xaf-african-tech-policy-wrap-2026,,2026-12-25
+GHA,2026-12-27-what-the-november-cyber-attacks-mean-for-ghanas-fintech-ecosystem-ii,,2026-12-28
+GHA,2026-12-28-africas-ai-data-economy-is-being-built-before-africa-owns-it,,2026-12-28
 GIN,2016-01-01-guinea-loi-l2016-037-an-cybersecurite-protection-donnees,,2026-10-19
 GIN,2016-07-01-loi-l2016-037-an-cybersecurite-protection-donnees,,2026-10-19
 GIN,2024-01-01-gin-irjiet-legal-framework-protection-scientific-data,,2026-10-19
@@ -1079,6 +1086,7 @@ GIN,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 GIN,2026-01-01-gin-mpten-realisations-2025,,2026-10-19
 GIN,2026-04-09-xaf-strathclyde-digital-health-sovereignty-dataset-workbook,,2026-12-09
 GIN,2026-08-13-gin-guinee-consultations-sur-la-revision-du-cadre-juridique-de-la-cybersec,,2026-10-28
+GIN,2026-10-01-gin-infrastructures-strategiques-souverainete-numerique-en-guinee,,2026-12-28
 GIN,2026-10-13-gin-modernisation-de-ladministration-en-guinee-lena-forme-des-cadres-de-la,,2026-10-26
 GIN,2026-10-17-lesinfosdeguinee-guinee-forum-sgg-recommandations,,2026-10-19
 GIN,2026-10-20-gin-la-guinee-a-lheure-de-lia-moderniser-letat-avant-que-la-technologie-ne,,2026-10-24
@@ -1348,6 +1356,8 @@ KEN,2026-12-24-xaf-african-tech-policy-wrap-2026,,2026-12-25
 KEN,2026-12-25-ken-court-cancels-odpc-cctv-award,,2026-12-25
 KEN,2026-12-26-privacy-violation-what-you-post-online-this-festive-season,,2026-12-27
 KEN,2026-12-27-ken-iebc-opposition-standoff-election-tech,,2026-12-27
+KEN,2026-12-28-betika-odibets-face-probe-over-subscriber-data-theft,,2026-12-28
+KEN,2026-12-28-increased-regulation-limits-digital-rights-in-kenya,,2026-12-28
 LBR,2024-02-23-lbr-data-protection-laws-of-the-world-liberia,,2026-12-02
 LBR,2024-12-17-lbr-stakeholders-to-validate-draft-data-privacy-legislation-today,,2026-11-13
 LBR,2025-02-27 Liberia struggles to enforce privacy and data protection laws,,2026-10-19
@@ -1604,6 +1614,9 @@ MAR,2026-12-23-mar-rue20-night-cyberattacks-treasury-tax-portals,,2026-12-25
 MAR,2026-12-23-mar-tax-platforms-cyber-precautions,,2026-12-25
 MAR,2026-12-23-odi-are-chang-and-hauge-selling-services-short,,2026-12-24
 MAR,2026-12-24-xna-escwa-arab-digital-government-leaders,,2026-12-25
+MAR,2026-12-28-cybersecurite-il-est-temps-pour-le-maroc-de-passer-de-la-reglementatio,,2026-12-28
+MAR,2026-12-28-mar-hoyati-digital-id-lekjaa-answer,,2026-12-28
+MAR,2026-12-28-projet-de-cyberdome-la-cndp-est-disposee-a-cooperer-avec-le-gouverneme,,2026-12-28
 MDG,2014-12-16-loi-2014-038-protection-donnees-caractere-personnel,,2026-10-19
 MDG,2015-01-09-loi-2014-038-protection-donnees-personnelles,,2026-10-19
 MDG,2023-12-21-mdg-implementation-status-and-results-report-digital-governance-and-identi,,2026-11-12
@@ -1695,6 +1708,8 @@ MLI,2026-12-17-mli-apdp-matd-collaboration,,2026-12-19
 MLI,2026-12-17-mli-lessor-semaine-justice-numerique,,2026-12-18
 MLI,2026-12-17-tgo-lipdcp-en-mission-dechanges-aupres-de-lapdp-du-mali,,2026-12-19
 MLI,2026-12-24-mli-securiport-protection-donnees-passagers,,2026-12-27
+MLI,2026-12-28-donnees-personnelles-lapdp-mobilise-ses-partenaires,,2026-12-28
+MLI,2026-12-28-telecoms-moov-africa-malitel-prepare-sa-mutation-numerique-et-mise-sur,,2026-12-28
 MOZ,2024-04-26-moz-anteprojecto-lei-proteccao-dados-pessoais-versao-1,,2026-11-11
 MOZ,2024-06-27-moz-proteccao-de-dados-e-fundamental-para-o-respeito-a-soberania-e-a-integ,,2026-11-01
 MOZ,2024-08-23-moz-nao-ha-vazio-legal-para-proteger-direitos-digitais-de-cidadaos-mocambi,,2026-11-12
@@ -1885,6 +1900,7 @@ MUS,2026-12-19-mus-e-health-le-deploiement-national-repousse-a-mars-2027,,2026-1
 MUS,2026-12-19-newsghana-cybersecurity-government-leadership,,2026-12-21
 MUS,2026-12-20-mus-lemauricien-icta-demandes-internet-satellitaire,,2026-12-21
 MUS,2026-12-27-mus-bilan-ministere-tic-2026,,2026-12-27
+MUS,2026-12-28-bilan-des-ministeres-raj-pentiah-des-outils-lances-des-reformes-encore,,2026-12-28
 MWI,2024-02-02-malawi-data-protection-act-2024,,2026-10-19
 MWI,2024-02-02-malawi-data-protection-act-2024-batch2_gov_b_infra,,2026-10-19
 MWI,2024-02-20-mwi-digmap-etca-regulations-hybrid-consultation,,2026-10-19
@@ -1937,8 +1953,10 @@ MWI,2026-12-01-mwi-strengthening-institutional-capacity-for-effective-data-prote
 MWI,2026-12-08-apc-voices-afrisig-2026-shaping-ai-governance-africa,,2026-12-09
 MWI,2026-12-09-mwi-namalomba-forex-power-constraints-ai,,2026-12-09
 MWI,2026-12-09-mwi-tnm-ai-credit-scoring-mobile-loans,,2026-12-09
+MWI,2026-12-09-mwi-worldbank-dmap-af-updated-pid-p505095,,2026-12-28
 MWI,2026-12-10-mwi-undp-young-women-technology-gender-based-violence,,2026-12-13
 MWI,2026-12-15-xaf-accountability-lab-eight-lessons,,2026-12-17
+MWI,2026-12-27-2026-2027-a-year-of-impact-for-macra,,2026-12-28
 NAM,2020-01-01-namibia-draft-data-protection-bill-2020-version,,2026-10-19
 NAM,2022-03-01-namibia-draft-data-protection-bill-revised-version-mict,,2026-10-19
 NAM,2022-12-28-namibia-access-to-information-act-8-of-2022,,2026-11-11
@@ -2220,6 +2238,7 @@ NGA,2026-12-24-nga-gazette-mauldin-security-and-openness,,2026-12-25
 NGA,2026-12-24-xaf-african-tech-policy-wrap-2026,,2026-12-25
 NGA,2026-12-25-nga-court-caps-complaint-only-account-blocks-at-72-hours-what-it,,2026-12-25
 NGA,2026-12-27-nga-inec-voter-register-audit-yiaga,,2026-12-27
+NGA,2026-12-28-africas-ai-data-economy-is-being-built-before-africa-owns-it,,2026-12-28
 RWA,2024-01-01-rwa-rwandas-data-governance-navigating-data-governance-in-the-public-secto,,2026-11-13
 RWA,2024-02-01-rwa-ncsa-standard-contractual-clauses-transfer,,2026-10-19
 RWA,2024-03-13-xea-robust-data-protection-standards-could-spur-regional-economic-integrat,,2026-11-15
@@ -2319,6 +2338,7 @@ SDN,2026-12-13-xea-igad-dpa-cross-border-transfer-workshop,,2026-12-14
 SDN,2026-12-20-altaghyeer-sdn-who-holds-banking-data,,2026-12-23
 SDN,2026-12-25-sdn-cbos-extends-bank-customer-data-update-to-31-january-2027,,2026-12-25
 SDN,2026-12-25-sdn-egovernment-ranking-digital-recovery-opinion,,2026-12-27
+SDN,2026-12-28-sdn-cybersecurity-legal-responsibility,,2026-12-28
 SEN,2008-08-20-sen-loi-2008-41-cryptologie,,2026-12-09
 SEN,2023-11-01-sen-dgpsn-registre-national-unique-interoperability,,2026-10-19
 SEN,2023-12-15-sen-produire-de-la-valeur-en-termes-de-bonne-gouvernance-et-renforcer-la-c,,2026-11-12
@@ -2400,6 +2420,7 @@ SEN,2026-12-21-lejecos-cybercriminalite-mobile-money,,2026-12-23
 SEN,2026-12-22-gha-smart-africa-trust-alliance-ministerial-communique,,2026-12-24
 SEN,2026-12-22-sen-cyberattaques-vos-donnees,,2026-12-25
 SEN,2026-12-24-sen-rapport-commission-projet-de-loi-35-2026-protection-sociale,,2026-12-27
+SEN,2026-12-28-senegal-plans-3-digital-services-tax-on-foreign-tech-companies,,2026-12-28
 SLE,2024-01-01-crs-21-2024000309-2024-data-protection-policy-bill-and-regulation-for-sl,,2026-11-06
 SLE,2024-03-28 Government Extends Deadline for Obtaining National Identity Cards,,2026-12-18
 SLE,2024-07-11-sle-how-the-un-is-connecting-the-world-s-classrooms,,2026-11-15
@@ -2443,6 +2464,7 @@ SLE,2026-11-30-sle-500-firms-join-sierra-leones-e-procurement-drive,,2026-12-12
 SLE,2026-12-01-xwa-businessday-ecowas-strategic-plan-2026-2030-parliament,,2026-12-02
 SLE,2026-12-03-sle-rfp-firm-for-agriculture-digital-public-infrastructure-dpi,,2026-12-05
 SLE,2026-12-21-calabash-sle-raic-annual-report,,2026-12-23
+SLE,2026-12-28-sle-watching-the-watcher-data-protection-bill,,2026-12-28
 SOM,2023-03-22-somalia-data-protection-act-law-005-2023,,2026-10-19
 SOM,2023-12-21-som-implementation-status-results-report-shock-responsive-safety-net-for-h,,2026-11-15
 SOM,2024-02-25-som-somalia-s-data-protection-authority-launches-in-mogadishu,,2026-10-30
@@ -2662,6 +2684,7 @@ TCD,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-
 TCD,2026-12-18-tcd-banques-la-beac-appelle-a-accelerer-la-transformation-numerique,,2026-12-19
 TCD,2026-12-18-tcd-la-cotontchad-et-moov-money-sallient-pour-digitaliser-le-paiement-des,,2026-12-19
 TCD,2026-12-22-gha-smart-africa-trust-alliance-ministerial-communique,,2026-12-24
+TCD,2026-12-28-tcd-strategie-nationale-intelligence-artificielle-atelier,,2026-12-28
 TGO,2019-10-29-togo-loi-2019-014-protection-donnees-caractere-personnel,,2026-10-19
 TGO,2023-12-21 ISR - WURI Phase 2 Seq 06 (P169594),,2026-10-19
 TGO,2024-10-21-tgo-communique-de-presse-nomination-du-president-de-linstance-de-protectio,,2026-10-30
@@ -2726,6 +2749,7 @@ TGO,2026-12-15-tat-civil-l-ipdcp-soumet-son-guide-pratique-de-protection-des-don
 TGO,2026-12-18-tgo-protection-des-donn-es-personnelles-au-togo-un-guide-pratique-l-usage-,,2026-12-20
 TGO,2026-12-25-tgo-rsia-echange-de-donnees-administrations,,2026-12-27
 TGO,2026-12-26-tgo-rsia-fin-des-photocopies-a-repetition,,2026-12-27
+TGO,2026-12-27-tgo-ipdcp-campagne-aneho-agbodrafo,,2026-12-28
 TUN,2004-07-27-tunisie-loi-organique-2004-63-protection-donnees-transfert,,2026-10-19
 TUN,2021-04-16-tun-decret-gouvernemental-n-2021-230-du-16-avril-2021-portant-nomination-d,,2026-10-19
 TUN,2024-03-19-tun-tunisie-transformation-digitale-l-etat-accelere-les-chantiers-numeriqu,,2026-11-13
@@ -2886,6 +2910,8 @@ TZA,2026-12-21-xaf-ishengoma-right-to-explanation-digital-government,,2026-12-21
 TZA,2026-12-21-yas-tanzania-releases-first-sustainability-report-highlights-2025-impa,,2026-12-21
 TZA,2026-12-23-odi-are-chang-and-hauge-selling-services-short,,2026-12-24
 TZA,2026-12-24-tza-bot-holds-december-31-digital-payments-deadline,,2026-12-25
+TZA,2026-12-28-african-health-ai-will-succeed-through-workflow-not-demonstrations,,2026-12-28
+TZA,2026-12-28-tza-what-2026-taught-us-digital-future,,2026-12-28
 UGA,2013-01-18-uga-uganda-communications-act-2013,,2026-11-11
 UGA,2024-09-12-uga-the-state-of-data-protection-in-uganda,,2026-10-30
 UGA,2024-11-15-uga-dissemination-of-the-electronic-know-your-customer-evaluation-report,,2026-10-23
@@ -2974,6 +3000,7 @@ UGA,2026-12-17-uga-uganda-data-protection-office-calls-for-collective-responsibi
 UGA,2026-12-18-uga-data-privacy-concerns-spark-calls-for-responsible-ai-use-among-csos,,2026-12-19
 UGA,2026-12-18-uga-nita-u-rolls-out-ugmeet-to-boost-secure-virtual-collaboration-across-g,,2026-12-19
 UGA,2026-12-24-uga-ai-in-2026-the-year-the-machine-began-taking-over-the-work,,2026-12-25
+UGA,2026-12-28-uga-who-protects-us-when-digital-banking-fails,,2026-12-28
 ZAF,2000-05-05-independent-communications-authority-of-south-africa-act-icasa,,2026-11-11
 ZAF,2009-04-29-zaf-consumer-protection-act-68-of-2008,,2026-11-11
 ZAF,2013-11-26-the-protection-of-personal-information-act-4-of-2013-popi,,2026-11-11

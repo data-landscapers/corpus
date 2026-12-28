@@ -22,8 +22,8 @@ The African Charter on the Values and Principles of Public Service and Administr
 |---|---|
 | 5 Mature | 4 |
 | 4 Operating | 3 |
-| 3 Established | 10 |
-| 2 Nascent | 17 |
+| 3 Established | 11 |
+| 2 Nascent | 16 |
 | 1 Absent | 0 |
 | Unplaced | 10 |
 | No evidence | 10 |
@@ -143,6 +143,14 @@ Senegal runs its accounts, tax and payroll on computer systems and renewed its l
 - Terms of reference of November 2023 for a government enterprise architecture list among the state's high-impact systems in use the finance ministry's payroll (eSolde), the tax directorate's etax and SIGTAS, and the Treasury's ASTER ([source, 2023-11](https://paens.sn/wp-content/uploads/2024/07/PAENS_TDR_INN_ARCHITECTURE-GOUV_-4-SENUM-BM_valide.pdf)).
 - The Treasury's 2024 activity report says revenue and expenditure operations between its ASTER accounting system and SIGCDD were automated in 2024, and audits the internal accounting controls built into ASTER ([source, 2024](https://www.vie-publique.sn/docs/72afedd6-17cc-46f8-bd98-fb673c0b3291/rapport-d-activites-2024-de-la-direction-generale-de-la-comptabilite-publique-et-du-tresor-dgcpt.pdf)).
 
+### Sierra Leone: 3 Established
+
+The government budgets, taxes and pays salaries by computer as of 2025; no system renewed since October 2023 has been found.
+
+- The National Revenue Authority's Commissioner General said taxpayers can now file returns and pay electronically through the Integrated Tax Administration System (ITAS); the document gives no event date, so as_of is its published month, 2025-12 ([source, 2025-12](https://sierraloaded.sl/news/nra-digital-tax-mobile-payments-modernise/)).
+- SierraLoaded reports that an audit of IFMIS found payroll irregularities, including 334 employees sharing bank accounts on combined monthly gross salaries of NLe1.05 million ([source, 2025](https://sierraloaded.sl/news/audit-uncovers-untracked-customs-debts/)).
+- The World Bank terms of reference say the Ministry of Finance has launched the Integrated Financial Management Information System (IFMIS) among its core PFM systems, which operate as standalone systems; the document gives only a year, 2025 (its published date) ([source, 2025](https://wbgeprocure-rfxnow.worldbank.org/rfxnow/waffle/upload/advertisementAttachment/603116/file.html)).
+
 ### Somalia: 3 Established
 
 Finance, tax and payroll run on computer systems by 2025; none is known to have been renewed since 2023.
@@ -244,12 +252,6 @@ The government runs its accounts on computer systems and moved to a new payroll 
 The government budgets and pays through a computer system by 2024; no source found says whether tax and payroll do too.
 
 - The IMF's April 2024 mission was told the finance ministry uses Visual Account Mate (VAM) and the Treasury Information System (TIS) as the government accounting software, with operational challenges and many manual interventions ([source, 2024-04](https://www.imf.org/-/media/files/publications/hls/2024/english/hlsea2024029.pdf)).
-
-### Sierra Leone: 2 Nascent
-
-The government budgets and pays through a computer system by 2025; no source found says whether tax and payroll do too.
-
-- The World Bank terms of reference say the Ministry of Finance has launched the Integrated Financial Management Information System (IFMIS) among its core PFM systems, which operate as standalone systems; the document gives only a year, 2025 (its published date) ([source, 2025](https://wbgeprocure-rfxnow.worldbank.org/rfxnow/waffle/upload/advertisementAttachment/603116/file.html)).
 
 ### South Sudan: 2 Nascent
 

@@ -152,3 +152,8 @@
 {"n": 745, "slug": "2026-12-21-xaf-paymentexpert-remittance-corridors-papss", "facts": [], "systems": [], "note": "Nothing on a central bank payments role."}
 {"n": 747, "slug": "2026-10-14-european-union-office-of-the-auditor-general-uganda-2026-eu-twinning-audit-capacity", "facts": [], "systems": [], "note": "An EU Twinning project for the Auditor General states nothing on the central bank."}
 {"n": 751, "slug": "2025-12-15-uga-why-registering-children-for-a-nin-early-matters-says-nira", "facts": [], "systems": [], "note": "Nothing on the central bank or payments."}
+{"n": 752, "slug": "2026-12-28-digital-public-infrastructure-is-india-s-quietest-export", "facts": [], "systems": [], "note": "No central bank role is stated."}
+{"n": 753, "slug": "2026-12-28-uga-kcb-completes-pesapal-stake-acquisition", "facts": [], "systems": [], "note": "No Bank of Uganda role is stated; the licence named is Kenya's."}
+{"n": 754, "slug": "2026-12-28-uga-who-protects-us-when-digital-banking-fails", "facts": [], "systems": [{"system": "Inter-switch between telecoms, banks and other financial institutions", "country_label": "Uganda (in procurement)", "class": "other", "platform": "", "owner": "government", "tiers": "national"}], "note": "Licensed providers report to the Bank of Uganda, but the column does not say it licenses them; the switch is only being procured."}
+{"n": 755, "slug": "2026-12-28-high-hopes-advancing-africa-s-satellite-ambitions", "facts": [], "systems": [], "note": "No central bank mentioned."}
+{"n": 756, "slug": "2026-12-27-xaf-sumsub-deepfake-fraud-african-markets", "facts": [], "systems": [], "note": "No central bank role stated."}

@@ -255,10 +255,11 @@ Libya's Audit Bureau used its own AI platform in audit work in 2026; no second g
 
 ### Mauritius: 3 Established
 
-The ICT ministry ran a government chatbot it was upgrading as DIVA in 2025; no source found reports AI in service in several bodies.
+A government chatbot and, from 2026, a civil service assistant use AI; no substantial use across several bodies has been found.
 
 - L'Express reports the ICT ministry is upgrading the existing government chatbot, whose new version keeps the name DIVA, and that Cabinet approved DIVA as the official chatbot for all ministries and departments, to roll out in phases starting with 15 ([source, 2025-12-08](https://lexpress.mu/node/552290)).
 - The Pay Research Bureau refers to an existing Government Chatbot, to be revamped into DIVA ([source, 2026](https://web.archive.org/web/20260103022043/https://prb2026.govmu.org/downloads/volume1/digital.pdf)).
+- Top FM reports that the Minister of Public Service and Administrative Reforms launched the Electronic Scheme of Service platform for the civil service, which includes an AI-based assistant guiding users through the process ([source, 2026-09](https://topfm.mu/actualites/la-fonction-publique-accelere-sa-transformation-numerique)).
 
 ### Mozambique: 3 Established
 

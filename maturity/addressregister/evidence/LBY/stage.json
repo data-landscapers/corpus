@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "address",
-      "stage": "2",
-      "addressing": "underway",
+      "stage": "3",
+      "addressing": "inservice",
       "national": "",
       "used": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "LBY-001",
-      "gaps": "No source found since October 2023 says: is an address register or digital addressing system in service.",
-      "note": "Reassessed in the rebuild: the Digital Addressing Platform is being implemented (2026); nothing found says it is in service.",
-      "as_at": "2026-10-18"
+      "stage_sources": "LBY-005",
+      "gaps": "No source says the addressing system covers the whole country or that other services use it.",
+      "note": "Libya Post launched a National Address platform on 28 December 2026 (LBY-005), so a system is in service. Nothing says it is nationwide, so not 4.",
+      "as_at": "2026-12-28"
     }
   ]
 }

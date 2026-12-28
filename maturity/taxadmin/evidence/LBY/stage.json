@@ -5,14 +5,14 @@
       "sub_indicator": "taxsystem",
       "stage": "2",
       "filing": "underway",
-      "payment": "",
+      "payment": "electronic",
       "uptake": "",
       "cap": "",
       "flags": "",
       "stage_sources": "LBY-001",
-      "gaps": "No source says returns can be filed online or taxes paid online; the digital platforms are announced for 2026.",
-      "note": "The Tax Authority announced the Unified Tax System in operation and digital platforms to come in 2026 (LBY-001). That is under way, not online filing, so 2.",
-      "as_at": "2026-12-17"
+      "gaps": "No source says returns can be filed online.",
+      "note": "A December 2026 account says a system collects payments electronically, but none says returns can be filed online. Each step must be met, so the cell stays at 2.",
+      "as_at": "2026-12-28"
     }
   ]
 }

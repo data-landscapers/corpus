@@ -2,10 +2,10 @@
 
 ## National broadband plan
 
-**Plan adopted.** A [ministry slide deck of 2017](<https://www.itu.int/dms_pub/itu-d/oth/07/0d/D070D0000040001PDFE.pdf>) presents the guidelines of the Plan national haut/très haut débit, tied to Sénégal Numérique 2025. It sets out objectives, a diagnosis of the infrastructure and proposed investments. The deck presents guidelines and does not state that the plan was adopted. The deck is hosted by the ITU, carries no date of its own, and its published field gives 2017.
+**Plan adopted.** On 24 February 2025 President Faye [launched the New Deal Technologique](<https://lesoleil.sn/web-tv/new-deal-technologique-les-agents-de-senum-sa-expliquent-les-concepts-cles/>), which targets a 95% connectivity rate by 2034. In October 2026 Wearetech.africa reported a target of [coverage of 90% of the territory](<https://www.wearetech.africa/fr/fils/actualites/tech/senegal-une-nouvelle-instance-pour-harmoniser-les-projets-numeriques-de-l-etat>) by the same year. A [2017 ministry slide deck](<https://www.itu.int/dms_pub/itu-d/oth/07/0d/D070D0000040001PDFE.pdf>) had presented guidelines for a national high and very high speed broadband plan, without saying it was adopted.
 
-**Money and results.** The same [2017 deck](<https://www.itu.int/dms_pub/itu-d/oth/07/0d/D070D0000040001PDFE.pdf>) puts forward proposed investments as part of the guidelines. It names no budget line, fund allocation or financed programme, and no figures against the plan's targets. The deck links the plan to Sénégal Numérique 2025. It gives a diagnosis of the infrastructure beside the proposed investments, with no statement of who funds them.
+**Money and results.** In March 2026 the government launched projects under the New Deal, including [free connection for more than one million people](<https://lesoleil.sn/actualites/technologie/numerique-ousmane-sonko-lance-les-projets-structurants-du-new-deal-technologique/>) in unserved areas. Le Soleil reports that the same project is to raise national bandwidth from 600 megabits to 20 gigabits. The report names no budget line, fund or cost, and gives no figures on delivery.
 
 ***Also on file***. None found.
 
-***Not found***. No source found says a national broadband plan is adopted and still running. Nothing found shows money committed to one.
+***Not found***. No budget line, universal service fund allocation or financed programme tied to the plan has been found. No figures against its targets have been found either.

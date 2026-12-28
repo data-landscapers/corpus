@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "taxpayers",
-      "stage": "no evidence",
-      "register": "",
+      "stage": "3",
+      "register": "inservice",
       "shared": "",
       "nationalid": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found says how taxpayers are registered.",
-      "note": "Rebuild: no row on the tax register has been found, so no stage is set.",
-      "as_at": "2026-11-13"
+      "stage_sources": "LBY-001",
+      "gaps": "No source found since October 2023 says the taxpayer number is issued at business registration, used by customs or tied to the national ID.",
+      "note": "The Libyan Tax Authority runs a taxpayer registration portal and has registered 11,005 new taxpayers electronically since 2024 (LBY-001), so 3. No row shows the number issued at business registration or used by customs, so not 4.",
+      "as_at": "2026-12-28"
     }
   ]
 }

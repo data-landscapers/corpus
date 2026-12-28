@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-MWI,exchange,platform,coverage,inservice,2026-03-24,MWI-006,MWI-001=underway;MWI-003=underway;MWI-002=underway;MWI-005=underway;MWI-004=underway,
+MWI,exchange,platform,coverage,underway,2026-12-09,MWI-001;MWI-002;MWI-003;MWI-004;MWI-005;MWI-006;MWI-007,,
 MWI,exchange,reach,coverage,,,,,nothing found
 MWI,exchange,usage,coverage,,,,,nothing found

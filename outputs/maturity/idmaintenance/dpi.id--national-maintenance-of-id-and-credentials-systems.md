@@ -22,8 +22,8 @@ The African Union's interoperability framework asks that countries own and opera
 |---|---|
 | 5 Mature | 7 |
 | 4 Operating | 3 |
-| 3 Established | 32 |
-| 2 Nascent | 7 |
+| 3 Established | 33 |
+| 2 Nascent | 6 |
 | 1 Absent | 0 |
 | Unplaced | 1 |
 | No evidence | 4 |
@@ -259,6 +259,14 @@ The national authority ran the ID system day to day in 2026; no source found say
 - The Ministry of Home Affairs, through its civil registration department, runs the e-ID card application and issuing, including amendments and replacements ([source, 2026-07-29](https://www.namibian.com.na/ministry-of-home-affairs-clarifies-e-id-costs/)).
 - The Office of the Prime Minister says it provides oversight, technology support, quality assurance and management of key components of the national population register on which the E-ID is built, and the Ministry of Home Affairs runs the existing registration infrastructure ([source, 2026-07-25](https://informante.web.na/?p=398234)).
 
+### Niger: 3 Established
+
+Police run enrolment for the biometric ID card launched in 2026 with a Libyan supplier; who maintains the system is not known.
+
+- L-FRII reports that the police directorate of the central production service for the biometric national identity card handles applicants' payments and enrolment files ([source, 2026-12-26](https://l-frii.com/carte-didentite-biometrique-aes-la-police-du-niger-precise-la-validite-des-recus/)).
+- The Libyan company Alitisal Aljadeed provides the production service for Niger's new biometric national identity card, per the Agence Nigerienne de Presse ([source, 2026-04-25](https://anp.ne/niger-lancement-officiel-de-la-carte-didentite-nationale-biometrique-aes-a-niamey/)).
+- Alitisal Aljadeed's engineer says the biometric ID card and passport project, run as a public-private partnership with a local company, includes training of local teams to transfer skills ([source, 2026-03-06](https://www.lesahel.org/projet-des-nouveaux-passeports-et-cartes-biometriques-du-niger-le-secretaire-general-du-ministere-de-linterieur-visite-les-services-concernes-pour-apprecier-letat-de-mise-en-o/)).
+
 ### Rwanda: 3 Established
 
 The national authority ran the ID system day to day in 2026; no source found says who maintains it.
@@ -354,13 +362,6 @@ Guinea was training national staff to take over its ID system in 2026; a nationa
 A move to national operation of the ID system was under way in 2026.
 
 - The DECIM project page says the next phase, steered by the CNOS and coordinated by the CCO/ENBIO under the Ministry of the Interior, is to prepare the gradual transfer of responsibilities and ownership by national institutions, with DECIM now financing it ([source, 2026-07](https://decim.mg/actualites/enrolement-biometrique-a-madagascar-capitaliser-les-acquis/)).
-
-### Niger: 2 Nascent
-
-A supplier produced the new ID card in 2026 while training local teams; whether a national authority runs the system is not known.
-
-- The Libyan company Alitisal Aljadeed provides the production service for Niger's new biometric national identity card, per the Agence Nigerienne de Presse ([source, 2026-04-25](https://anp.ne/niger-lancement-officiel-de-la-carte-didentite-nationale-biometrique-aes-a-niamey/)).
-- Alitisal Aljadeed's engineer says the biometric ID card and passport project, run as a public-private partnership with a local company, includes training of local teams to transfer skills ([source, 2026-03-06](https://www.lesahel.org/projet-des-nouveaux-passeports-et-cartes-biometriques-du-niger-le-secretaire-general-du-ministere-de-linterieur-visite-les-services-concernes-pour-apprecier-letat-de-mise-en-o/)).
 
 ### Zambia: 2 Nascent
 

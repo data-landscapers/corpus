@@ -108,6 +108,7 @@ COG,CEMAC-Data (planned),"CEMAC regional statistics platform, future; no web add
 COG,IGN digital platform of maps (planned),"Institut géographique national (IGN), Congo; no web address given",other,,Institut géographique national,,2026-08-12-congo-ign-pratic-geospatial-data-digitisation
 COG,CNTR online platform for the ECTR transparency-code evaluation,"CNTR digital reporting platform, Congo; no web address given",other,,Commission nationale de transparence et de responsabilité dans la gestion des finances publiques (CNTR),,2026-08-09-congo-cntr-transparency-code-evaluation-platform
 COG,CNTR online platform for the ECTR transparency-code evaluation,"CNTR digital platform in development, Congo; no web address given",other,,Commission nationale de transparence et de responsabilité dans la gestion des finances publiques (CNTR),,2026-07-16-code-transparence-ectr-plateforme-numerique-ldb
+COG,maloba-llm-alpaca-harmonise,COG,other,Hugging Face,Congo Digital Services,,2026-10-15-cog-maloba-llm-alpaca-harmonise
 COM,Archive nationale de microdonnees (NADA),"INSEED national microdata archive, https://www.nada.inseed-comores.org/index.php/home",open,NADA,INSEED,,2026-08-23-inseed-archive-nationale-microdonnees
 COM,"Open data portal (planned, national digital repository of SDG indicators)","Joint SDG Fund programme result: open data portal by 2023, no address given",other,,,,2025-01-01-jointsdgfund-comoros-accelerating-sdg-digitized-statistics
 COM,INSEED NADA microdata catalogue,INSEED microdata catalogue (https://www.nada.inseed-comores.org),open,NADA,INSEED,,2026-05-20-inseed-rga2-2025-agricultural-census-microdata
@@ -152,6 +153,7 @@ GAB,Salata,"Salata platform (CEMAC, to be finalised)",other,,CEMAC Commission,,2
 GAB,Gender Data Portal,World Bank Gender Data Portal,other,,World Bank,,2026-04-02-gabon-gender-data-landscape-2026
 GAB,statgabon.ga data download page,statgabon.ga/donnee_a_telecharcher,open,,Direction Generale de la Statistique,,2025-02-07-gab-espace-des-donnees-a-telecharger
 GAB,ARCEP observatoire,arcep.ga/public/index.php/pages/detail_observatoire/1,open,,ARCEP Gabon,,2026-01-01-gab-arcep-internet
+GAB,OCTET,Gabon,other,open research data platform,Chantry Olanda-Eyiba,,2026-11-19-gab-pourquoi-un-etudiant-gabonais-doit-il-telecharger-les-donnees-d-un-aut
 GHA,Ghana Open Data Initiative portal (data catalogue),Ghana Open Data Initiative (GODI),other,"OGPL (first portal, 2012); rebooted and upgraded 2018-2019","National Information Technology Agency (NITA), Ministry of Communications",national; 154 staff from 20 MDAs trained in the revamp,2026-08-29-about-ghana-open-data-initiative
 GHA,District Development Data Platform,"District Development Data Platform (NDPC, with GIZ support)",other,,National Development Planning Commission,,2026-06-05-ndpc-data-literacy-week-myjoy
 GHA,StatsBank 2.0,"StatsBank, Ghana Statistical Service (statsghana.gov.gh)",other,,Ghana Statistical Service,,2026-03-01-statsbank-2-0-release
@@ -426,6 +428,7 @@ TUN,registre.data.gov.tn,Registre National des Donnees Publiques (registre.data.
 TUN,data.gov.tn,Tunisia (data.gov.tn),open,,"E-Government Unit, Presidency of the Government",,2025-03-19-tun-lancement-de-l-enquete-publique-en-ligne-sur-l-elaboration-de-la-strat
 TUN,Portail sectoriel des données ouvertes du transport,https://catalogue-data.transport.tn/,open,,Ministère du Transport,,2026-03-01-tun-jeu-de-donnees-portail-sectoriel-des-donnees-ouvertes-du-transport-en
 TUN,national open data platform,Tunisia,open,,,,2026-12-24-tun-iace-environmental-data-register-study
+TUN,Open Data portal,Open Data portal of the Presidency of the Government,open,,Presidency of the Government,,2026-12-26-tun-environnement-donnee-responsabilite-gouvernance
 TZA,Tanzania Integrated Statistical Portal (TISP),Tanzania Integrated Statistical Portal (tisp.nbs.go.tz),open,,National Bureau of Statistics / Office of the Chief Government Statistician,,2026-08-28-tanzania-integrated-statistical-portal-tisp
 TZA,NeST Open Contracting Data Portal,NeST Open Contracting Data Portal (data.nest.go.tz),open,Open Contracting Data Standard,Public Procurement Regulatory Authority,,2025-01-01-ppra-ocds-publication-policy
 TZA,TEITI Data dashboard,TEITI Data dashboard (teiti.go.tz/dashboard),open,,"Tanzania Extractive Industries Transparency Initiative, Ministry of Minerals",,2023-03-01-tza-teiti-open-data-policy

@@ -6,8 +6,8 @@
 
 **Complaints handled.** [The Bank of Uganda's Financial Consumer Empowerment Mechanism takes complaints about supervised financial institutions left unresolved for 21 days](<https://govinfohub.go.ug/index.php/2024/04/29/bou-details-redress-procedure-for-aggrieved-bank-customers/>). The Mobile Money Guidelines 2013 are among the rules that guide it. [In June 2024 officials of the microfinance regulator said it had received multiple complaints about licensed digital lenders still harassing borrowers](<https://www.monitor.co.ug/uganda/news/national/online-lenders-harassing-borrowers-risk-closure-4645060>). [In August 2025 the Governor said mobile money users unsatisfied with an operator's resolution can escalate to the Bank of Uganda](<https://businesstimesug.com/bou-urges-ugandans-to-report-mobile-money-fraud-through-proper-channels/>).
 
-**Enforcement reported.** No source found since October 2023 reports a fine, a sanction or complaint figures for digital financial services. The nearest fact: [the March 2024 Digital Lending Guidelines bar harassment by online lenders](<https://www.monitor.co.ug/uganda/news/national/online-lenders-harassing-borrowers-risk-closure-4645060>).
+**Enforcement reported.** In December 2026 a Daily Monitor columnist reported that [institutions logged 154,683 complaints about mobile money and mobile banking in the last financial year](<https://www.monitor.co.ug/uganda/oped/commentary/who-protects-us-when-digital-banking-fails--11262694>). They were more than a third of all complaints. [The column also says the central bank can order compensation and refunds on escalated complaints](<https://www.monitor.co.ug/uganda/oped/commentary/who-protects-us-when-digital-banking-fails--11262694>), under the 2022 payment regulations.
 
 ***Also on file***. None found.
 
-***Not found***. No source found since October 2023 reports a fine, a sanction or complaint figures for digital financial services.
+***Not found***. No fine or sanction against a digital provider or lender has been found since October 2023.

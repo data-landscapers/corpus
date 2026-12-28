@@ -157,6 +157,7 @@ CIV,ANSSI,Agence nationale de la sécurité des systèmes d'information,response
 CIV,Plateforme de lutte contre la cybercriminalité (PLCC),Plateforme de lutte contre la cybercriminalité,other,,,,2026-12-07-civ-cybercriminalite-sextorsion-17-suspects-abobo-fbi
 CIV,Agence nationale de la sécurité des systèmes d'information (ANSSI),ANSSI,response,,,,2026-12-22-aip-consortium-osc-droits-numeriques
 CIV,ANSSI,Agence Nationale de la Sécurité des Systèmes d'Information,response,,,,2026-03-01-civ-les-grands-axes-de-priorites-budget-2026
+CIV,ANSSI,ANSSI,response,,,,2026-12-28-civ-ecommerce-face-au-mobile-money
 CMR,ANTIC Computer Incident Response Team (CIRT),ANTIC CIRT,response,,National Agency for Information and Communication Technologies (ANTIC),national,2026-01-21-antic-cirt-cybersecurity-systems-patnuc-techafricanews
 CMR,ANTIC Computer Incident Response Team (CIRT),ANTIC CIRT,response,,National Agency for Information and Communication Technologies (ANTIC),national,"2026-01-27 Cameroon deploys cybersecurity system to protect DPI, boost digital trust"
 CMR,ANTIC Computer Incident Response Team (CIRT),ANTIC CIRT,response,,National Agency for Information and Communication Technologies (ANTIC),national,2026-01-01-world-bank-cmr-2026-antic-cirt-cybersecurity-patnuc-bw07
@@ -237,6 +238,8 @@ CPV,SISP,SISP,other,,,,2026-12-04-cpv-sisp-incidente-seguranca-informatica
 CPV,SOC/CSIRT-RTPE,NOSi SOC/CSIRT-RTPE,other,,NOSi,,2026-12-03-cpv-nosi-campanha-nacional-ciberseguranca
 CPV,vinti4,rede vinti4,other,,Sociedade Interbancária e Sistemas de Pagamentos (SISP),,2026-12-05-cpv-comunicado-do-banco-de-cabo-verde-sobre-incidente-de-segurana-na-rede
 CPV,Estratégia Nacional de Cibersegurança,Cabo Verde,response,,,,2026-12-23-cpv-helio-varela-verba-sector-digital-oe2027
+CPV,National cybersecurity centre and national incident response team,centro nacional e equipa nacional de resposta a incidentes,response,,,,2026-12-28-cpv-ja-ninguem-e-pequeno-demais-ciberataques
+CPV,State network security operations centre,centro de operações de segurança,other,,,,2026-12-28-cpv-ja-ninguem-e-pequeno-demais-ciberataques
 DJI,ANC Djibouti (DJ-CERT),Autorité Nationale de Cybersécurité,response,,,,2026-07-09-anc-dj-cert-igad-cyber-exercise-lanation
 DJI,Autorite Nationale de Cybersecurite (ANC),Autorite Nationale de Cybersecurite (ANC),response,,"Presidency of the Republic, supervised by the Direction Generale de la Securite Nationale",,"2025-12-15 Loi n 195-AN-25 portant creation de l'Autorite Nationale de Cybersecurite (Djibouti, JO)"
 DJI,DJ-CERT,DJ-CERT,response,,ANC,,"2025-12-15 Loi n 195-AN-25 portant creation de l'Autorite Nationale de Cybersecurite (Djibouti, JO)"
@@ -423,6 +426,9 @@ GHA,Cyber Security Authority,Cyber Security Authority,response,,,,2026-12-17-gha
 GHA,Cyber Security Authority,Cyber Security Authority,response,,,,2026-12-18-gha-cyber-risk-and-financial-system-resilience-in-ghana
 GHA,Cyber Security Authority,Cyber Security Authority (CSA),response,,,,2026-12-21-sam-george-commends-cyber-security-authority-as-it-marks-fifth-anniver
 GHA,Cyber Security Authority,Cyber Security Authority (CSA),response,,,,2026-12-21-gha-csa-alert-nemesiis-iis-vulnerability
+GHA,Cyber Security Authority,Cyber Security Authority,response,csa.gov.gh,Cyber Security Authority,,2026-12-27-gha-comms-ministry-scam-report-links-fixed
+GHA,Cyber Security Authority,Cyber Security Authority,response,,,,2026-12-27-what-the-november-cyber-attacks-mean-for-ghanas-fintech-ecosystem-ii
+GHA,Financial sector CERT,Financial sector CERT led by the Bank of Ghana,other,,Bank of Ghana,,2026-12-27-what-the-november-cyber-attacks-mean-for-ghanas-fintech-ecosystem-ii
 GIN,ANSSI Guinée (Agence Nationale de la Sécurité des Systèmes d'Information),ANSSI Guinée,response,,"Ministry of Posts, Telecommunications and the Digital Economy",,2025-09-12-anssi-guinee-alerte-manipulations-par-ia
 GIN,ANSSI Guinée (Agence Nationale de la Sécurité des Systèmes d'Information),ANSSI Guinée,response,,"Ministry of Posts, Telecommunications and the Digital Economy",,2025-04-18-anssi-atelier-validation-pssie
 GIN,ANSSI Guinée (Agence Nationale de la Sécurité des Systèmes d'Information),ANSSI Guinée,response,,"Ministry of Posts, Telecommunications and the Digital Economy",,2016-01-01-guinea-loi-l2016-037-an-cybersecurite-protection-donnees
@@ -435,6 +441,7 @@ GIN,ANSSI (Agence nationale de la securite des systemes d'information),Guinea,re
 GIN,DJAMA SUTURA,ANSSI Guinée,other,national reporting platform,ANSSI Guinée,,2024-11-25-gin-lancement-de-la-plateforme-nationale-de-signalement-des-cybersurveilla
 GIN,ANSSI (Agence nationale de securite des systemes d'information),Guinea,other,,Government of Guinea,,2026-08-13-gin-guinee-consultations-sur-la-revision-du-cadre-juridique-de-la-cybersec
 GIN,Agence nationale de la sécurité des systèmes d'information (ANSSI),Agence nationale de la sécurité des systèmes d'information (ANSSI),response,,,,2026-12-18-gin-arpt-cyber-challenge-premiere-edition
+GIN,ANSSI,national information systems security agency,response,,,,2026-12-27-gin-budget-2027-digital-ministry-breakdown
 GMB,gmCSIRT,The Gambia Computer Security Incident Response Team (gmCSIRT),response,,Government of The Gambia,national,2026-07-14-gmcsirt-itu-capacity-building-national-csirt-staff
 GMB,GMCSirt,GMCSirt,response,,,national,2025-01-01-mocde-data-governance-trends-gambia
 GMB,GM-CSIRT (The Gambia Computer Security Incident Response Team),GM-CSIRT,response,,,,2022-09-01-gambia-national-cybersecurity-strategy-action-plan-2022-2026-revised
@@ -564,6 +571,8 @@ MAR,Directorate General of Information Systems Security (DGSSI),Directorate Gene
 MAR,Direction générale de la sécurité des systèmes d'information (DGSSI),Direction générale de la sécurité des systèmes d'information (DGSSI),other,,,,2026-12-23-mar-ledesk-rahhou-coupole-securite-donnees
 MAR,DataProtect security operations centre (SOC),Morocco,other,,DataProtect (Maroc Telecom acquiring),,2026-12-23-mar-maroc-telecom-acquires-dataprotect
 MAR,DGSSI,General Directorate of Information Systems Security (DGSSI),response,,National Defence Administration,,2026-04-01-mar-barid-al-maghrib-wins-approval-for-national-digital-time-stamping
+MAR,DGSSI,Direction générale de la sécurité des systèmes d'information,response,,government,,2026-12-28-projet-de-cyberdome-la-cndp-est-disposee-a-cooperer-avec-le-gouverneme
+MAR,DGSSI,Direction generale de la securite des systemes d'information,response,,,,2026-12-28-cybersecurite-il-est-temps-pour-le-maroc-de-passer-de-la-reglementatio
 MDG,CIRT (national Computer Incident Response Team),Madagascar,response,,,,2025-12-19-ecofin-madagascar-cybersecurity-strategy-groundwork
 MDG,CIRT (Computer Incident Response Team),Madagascar,response,,,,2025-12-16-madagascar-launches-drafting-national-cybersecurity-strategy
 MDG,CIRT,Madagascar,response,,,,2025-12-15-cybersecurite-strategie-nationale-midi
@@ -1006,6 +1015,7 @@ ZMB,Zambia Cyber Security Agency,Zambia Cyber Security Agency (ZCSA),response,,,
 ZMB,Zambia Cyber Security Agency,Zambia Cyber Security Agency (ZCSA),response,,,,2026-12-26-zmb-hackers-target-govt-websites-term-limits-protest
 ZMB,Zambia Cyber Security Agency (ZCSA),Zambia Cyber Security Agency,response,,government,national,2026-12-27-zmb-auditor-general-had-flagged-cyber-weakness
 ZMB,Zambia Cyber Security Agency (ZCSA),Zambia Cyber Security Agency,response,,government,national,2026-12-26-zmb-zcsa-confirms-government-websites-breached
+ZMB,Zambia Cyber Security Agency,Zambia Cyber Security Agency (ZCSA),response,,government,,2026-12-28-zmb-zcsa-restores-10-government-websites
 ZWE,National CIRT (ITU project 9ZIM17008),Zimbabwe national CIRT at POTRAZ,response,,POTRAZ,,2026-08-08-itu-project-9zim17008-zimbabwe-national-cirt-establishment
 ZWE,National Cybersecurity Authority of Zimbabwe (proposed),National Cybersecurity Authority,response,,Ministry of ICT,,2026-07-02-zimbabwe-cybersecurity-authority-strategy-finalising
 ZWE,"National Cyber Incident Response Team (CIRT), to be operationalised within 12 months",National CIRT,response,,,,2026-07-02-zimbabwe-cybersecurity-authority-strategy-finalising

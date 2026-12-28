@@ -6,7 +6,7 @@
 
 **Nationwide.** [In November 2026 The Herald reported that the One National e-Cadastre held over 80% of an estimated 1.3 to 1.4 million property records](<https://www.heraldonline.co.zw/new-digital-land-registry-captures-1m-properties-nears-launch/>). Its spatial records cover about 60% of the country. Its official launch is set for the first quarter of 2027.
 
-**Online services.** [The Permanent Secretary said conveyancers submit the title deed information through the DLAP system to the Deeds Registry](<https://www.newsday.co.zw/local-news/article/200054925/title-deeds-validation-programme-goes-nationwide>). A securitised title deed is issued after processing. [The eCadastre portal states property can be searched online from anywhere](<http://www.zimcadastre.co.zw/>), with property cards available after payment. Surveyors can e-lodge surveys there.
+**Online services.** [The Permanent Secretary said conveyancers submit the title deed information through the DLAP system to the Deeds Registry](<https://www.newsday.co.zw/local-news/article/200054925/title-deeds-validation-programme-goes-nationwide>). A securitised title deed is issued after processing. [The eCadastre portal states property can be searched online from anywhere](<http://www.zimcadastre.co.zw/>), with property cards available after payment. Surveyors can e-lodge surveys there. [In December 2026 the Chief Registrar of Deeds told conveyancers to file selected property registrations electronically on the platform by 1 February 2027](<https://www.263chat.com/conveyancers-face-february-deadline-as-deeds-office-goes-digital/>).
 
 ***Also on file***. None found.
 

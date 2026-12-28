@@ -63,6 +63,7 @@ CIV,Programme National de Connectivité Rurale (PNCR),Côte d'Ivoire,ruralaccess
 CIV,Programme National de Connectivité Rurale,Côte d'Ivoire,ruralaccess,,Government,,2026-05-17-civ-mtnit-declaration-journee-mondiale-telecommunications-2026
 CIV,Centres d'innovation et de culture numérique (CICN),Côte d'Ivoire,other,,ANSUT,,2026-12-02-civ-cote-d-ivoire-inclusion-numerique-l-ansut-deploie-ses-cicn-dans-six-lo
 CIV,Programme national de connectivité rurale (PNCR),Côte d'Ivoire,ruralaccess,,government,,2025-05-19-civ-aip-le-gouvernement-mise-sur-des-projets-structurants-pour-ancrer-lint
+CIV,ANSUT universal service programmes,ANSUT,ruralaccess,,government,,2024-12-06-civ-projet-de-budget-2025
 CMR,Digital Transformation Acceleration Project (PATNUC),Cameroon,ruralaccess,,Ministry of Posts and Telecommunications,,2025-11-09 Cameroon aims to connect 328 rural communities by 2028 (PATNUC)
 CMR,Fonds special des telecommunications,Cameroon,other,,Government of Cameroon,,2025-07-11-cmr-numerique-pour-tous-le-cameroun-valide-sa-strategie-nationale-de-servi
 CMR,PATNUC,PATNUC rural connectivity programme,ruralaccess,,Ministry of Posts and Telecommunications,,2026-11-16-cmr-acces-services-numeriques-campo-beach
@@ -81,6 +82,8 @@ COD,FDSU pilot roaming and site acquisition programme,COD,ruralaccess,,Fonds de 
 COD,Mbuji-Mayi–Mwene-Ditu fibre optic project,RDC,ruralaccess,fibre optic,"Ministry of Posts, Telecommunications and Digital",,2026-08-06-cod-kasai-oriental-ministre-des-postes-et-telecommunications-presente-au-g
 COD,FDSU (Fonds de Developpement du Service Universel),DR Congo,ruralaccess,,Government,,2026-07-23-cod-rdc-un-an-apres-la-nomination-de-ses-dirigeants-le-fdsu-revendique-son
 COD,Fonds de Développement du Service Universel (FDSU),DRC,ruralaccess,,Government (public establishment),,2026-04-29-cod-etats-generaux-des-postes-et-telecommunications-egpt-2026
+COD,FDSU rural connectivity programme,"40-site pilot; 3,000 sites by 2030",ruralaccess,,Universal Service Development Fund,,2026-12-28-cod-3000-sites-telecoms-ruraux-2030
+COD,FDSU rural connectivity programme,"40-site pilot; 3,000 sites by 2030",ruralaccess,,Universal Service Development Fund,,2026-12-28-cod-nkamba-connectivite-rurale-fdsu
 COG,FASUCE,Fonds pour l'accès et le service universel des communications électroniques,ruralaccess,,Government of Congo,,2026-01-28-congo-fasuce-connects-miaba-ehota-techafricanews
 COG,FASUCE,Fonds pour l'accès et le service universel des communications électroniques,ruralaccess,,Government of Congo,,2025-12-31-cog-2026-cst-fasuce
 COG,PATN,Digital Transformation Acceleration Project,ruralaccess,,"Government of Congo, World Bank, EU",,2025-10-20-congo-boosts-internet-access-rural-areas-connectingafrica
@@ -134,6 +137,9 @@ GIN,National GIS of white zones,Guinea,other,SFM Technologies GIS with dashboard
 GIN,R-CUN (digital skills training programme),Guinea,other,,ANSUTEN,,2026-10-07-gin-renforcement-des-capacites-a-l-usage-du-numerique-l-ansuten-lance-la-q
 GIN,schéma directeur d'aménagement numérique,Guinea,other,,"Ministry of Communication, Digital Economy and Innovation",,2026-11-02-gin-connectivit-en-afrique-la-24e-runion-du-fratel-explore-les-grands-dfis
 GIN,Simandou corridor digital development project,Guinea,ruralaccess,,ANSUTEN,,2025-10-29-gin-avis-a-manifestation-d-interet-recrutement-d-un-cabinet-pour-l-etude-d
+GIN,Service universel (54 localités),déploiement du service universel dans 54 localités,ruralaccess,,government,,2026-11-01-gin-declaration-de-la-republique-de-guinee-a-la-conference-de-plenipotenti
+GIN,Désenclavement Rural (857 localities),Guinea,ruralaccess,,"Ministry of Communication, Digital Economy and Innovation",,2026-10-01-gin-infrastructures-strategiques-souverainete-numerique-en-guinee
+GIN,Schéma Directeur d'Aménagement Numérique (SDAN),SDAN,ruralaccess,,MPTEN,,2024-12-21-gin-ntic-en-guinee-sdin-et-sdan-deux-importants-documents-valides
 GNB,Fundo de Acesso Universal (FAU),Guinea-Bissau,other,,Ministry of Transport and Communications / ARN,,2025-10-30-guinebissau-wardip-revisao-quadro-legal-acesso-servico-universal
 GNB,Fundo de Acesso e Servico Universal (FAU),Guinea-Bissau,other,,ARN,,2025-11-02-gnb-relatorio-final-sobre-o-projeto-wardip-revisao-do-quadro-legal-para-o
 KEN,Universal Service Fund,Kenya,other,,Kenya telecom regulator,,2026-09-10-ictworks-fcdo-digital-development-strategy-funding-gap
@@ -152,6 +158,8 @@ KEN,ALINET Community Network,solar-powered community network in Sipili,other,,Ar
 KEN,Universal Service Fund,Universal Service Fund,ruralaccess,,,,2026-12-13-ken-kictanet-african-tech-leaders-priorities-igf-2026
 KEN,Universal Service Fund,Universal Service Fund,ruralaccess,,,,2026-12-14-ken-ca-igf-2026-joint-approach-digital-policy
 KEN,Kenya Digital Economy Acceleration Project (KDEAP),Kenya Digital Economy Acceleration Project,ruralaccess,,"Ministry of Information, Communications and the Digital Economy; ICT Authority",,2026-12-22-ken-kdeap-ksh26bn-tenders-courts-marriage-prisons
+KEN,Huawei DigiTruck,"mobile training classroom with internet, Chemolingot",other,,Huawei with the ICT ministry,,2026-12-26-tiaty-administrator-goes-back-to-class-to-sharpen-digital-skills
+KEN,Universal Service Fund,Kenya,ruralaccess,,Government of Kenya,,2024-03-20-ken-state-unveils-sh10b-plan-to-expand-broadband-access
 LBR,Universal Access Fund,Liberia,ruralaccess,Starlink satellite,"Universal Access Fund, Liberia Telecommunications Authority",,2025-10-20-liberia-uaf-starlink-installed-vahun-district-lofa
 LBR,Universal Access Fund,Liberia,ruralaccess,,Liberia Telecommunications Authority,,2026-10-28-t-l-coms-le-liberia-identifie-les-zones-mal-desservies-pour-tendre-son
 LBR,Rural Telephony Program,Liberia,ruralaccess,,Liberia Telecommunications Authority (Universal Access Fund),,2026-09-23-lbr-boosting-connectivity-in-rural-liberia
@@ -165,6 +173,7 @@ MAR,Plan national pour le développement du haut et très haut débit (PNHD),Mor
 MAR,PNHD (National High and Very High Speed Plan),Morocco,ruralaccess,,Ministry of Digital Transition,second phase funded by the Universal Telecommunications Service Fund,2025-06-05-mar-morocco-partners-with-elon-musk-s-starlink-to-expand-rural-internet-ac
 MAR,Plan national de développement du haut débit,MAR,ruralaccess,,,,2026-12-07-mar-lematin-proximity-digital-service-points
 MAR,Fonds du service universel des télécommunications,Morocco,ruralaccess,,,,2026-12-12-mar-inclusion-numerique-pres-de-4-milliards-de-dh-dorment-dans-le-fonds-du
+MAR,National high and very high speed broadband plan (PNHD),Morocco,ruralaccess,,Government of Morocco,,2025-05-21-mar-8-4
 MDG,Digital and Energy Connectivity for Inclusion in Madagascar Project (DECIM),Madagascar,ruralaccess,,"Ministry of Digital Development, Digital Transformation, Posts and Telecommunications; ARTEC",national,2024-05-10-decim-restructuring-paper-rural-schools-connectivity
 MDG,national telecom expansion programme,Madagascar,ruralaccess,,"Ministry of Digital Development, Posts and Telecommunications","district, commune, fokontany",2026-07-07-madagascar-parliament-network-rollout-underserved-areas
 MDG,Intelsat and AMN rural sites,Madagascar,other,,Africa Mobile Networks,,2024-02-27-mdg-intelsat-amn-expand-rural-connectivity-in-madagascar
@@ -219,6 +228,7 @@ MWI,USF Tower Site Initiative,USF Tower Site Initiative (98 towers),ruralaccess,
 MWI,Universal Service Fund,Malawi,other,,MACRA,,2025-10-29-mwi-usf-malawi-completes-mobile-network-tower-development-project-to-boost
 MWI,NEC Africa 4G and 5G fixed wireless access expansion programme,Malawi,other,Mimosa Networks,unnamed Malawian telecom operator,,2026-12-07-mwi-nec-africa-4g-5g-expansion
 MWI,DMAP rural connectivity,Sub-component 1.1: Rural connectivity,ruralaccess,,,,2026-03-24-mwi-digital-malawi-acceleration-project-dmap-stakeholder-engagement-worksh
+MWI,Connect-A-School Project,Malawi,ruralaccess,,MACRA (Universal Service Fund),schools and communities,2026-12-27-2026-2027-a-year-of-impact-for-macra
 NAM,Universal Service Fund,Namibia,ruralaccess,,CRAN,,2026-09-01-nam-usf-annual-report-2025-companion
 NAM,Universal Service Fund,Namibia,ruralaccess,,CRAN,"Phase 1, Phase 2",2026-04-09-telecom-namibia-cran-usf-phase2-agreement
 NAM,Universal Service Fund,Namibia,ruralaccess,,CRAN,,2025-03-19-thebrief-namibia-universal-service-fund-launch-n145-million-seed-funding
@@ -305,11 +315,15 @@ SWZ,Digital Eswatini Project,Eswatini,ruralaccess,,"Ministry of Information, Com
 SWZ,Digital Eswatini Project,Eswatini,ruralaccess,,"Ministry of Information, Communications and Technology",,2026-12-12-swz-digital-eswatini-project-launch-e11bn-government-services
 TCD,Digital Transformation Support Project (PATN),Chad,ruralaccess,,Ministry of Telecommunications / World Bank,,2026-06-04-agenceecofin-chad-500-underserved-areas-world-bank-connectivity
 TCD,Central African Regional Digital Integration Program (CARDIP),Chad,other,,World Bank,,2026-06-04-agenceecofin-chad-500-underserved-areas-world-bank-connectivity
+TCD,Universal Service programme (ADETIC),Tchad,ruralaccess,,ADETIC,,2026-12-28-tcd-centre-communautaire-multimedia-amdjarass
+TCD,Centre Communautaire Multimédia d'Amdjarass,Tchad,other,,ADETIC,,2026-12-28-tcd-centre-communautaire-multimedia-amdjarass
+TCD,Chad Digital Transformation Project (P180000),Chad,ruralaccess,,,,2025-08-24-tcd-chad-digital-transformation-project-p180000-implementation-status-resu
 TGO,Togo Increased Digital Connectivity and Electricity Access (IDEA) project,Togo,ruralaccess,,Ministry of Energy and Mines (implementing agency),,2021-11-04-tgo-worldbank-idea-esrs-digital-connectivity
 TUN,White zones project (Zones blanches),Tunisia,ruralaccess,,Ministry of Communication Technologies; Tunisie Telecom,,2022-06-24-tun-economistemaghrebin-cloture-zones-blanches
 TUN,Projet de couverture des zones blanches,Tunisie,ruralaccess,3G/4G mobile networks of public telecom operators,Ministere des Technologies de la Communication,"94 priority delegations minimum, 112 maximum; 46 communes in 15 governorates",2021-10-01-tun-mtc-rap-2020-mission-tic
 TUN,Ichmilni caravan and white-zone coverage,Tunisia,other,,Tunisie Telecom,,2023-11-21-tun-la-caravane-ichmilni-sillonne-la-tunisie-contre-l-illettrisme-electron
 TUN,Couverture universelle en reseaux de telecommunications,Tunisie,ruralaccess,,Ministry of Communication Technologies,,2025-03-27-tun-lancement-du-projet-de-couverture-telecom-universelle-en-tunisie
+TUN,White zones coverage project,Tunisie,ruralaccess,,Ministry of Communication Technologies,,2026-11-19-tun-tunisie-vers-linternet-par-satellite-et-la-fin-du-reseau-de-cuivre
 TZA,Universal Communications Service Access Fund (UCSAF),Tanzania,ruralaccess,,Government of Tanzania,,2026-04-13 Helios Towers completes 133 UCSAF sites to expand rural connectivity in Tanzania
 TZA,National ICT Broadband Backbone,Tanzania,other,,Ministry of Communication and Information Technology,,2026-06-19-liquid-tanzania-government-align-digital-transformation
 TZA,UCSAF rural mast programme,UCSAF,ruralaccess,,UCSAF,,2025-10-28-tza-tanzania-nears-universal-rural-connectivity-as-741-of-758-masts-go-liv
@@ -333,6 +347,7 @@ UGA,UCUSAF,Uganda Communications Universal Service and Access Fund,ruralaccess,,
 UGA,Universal Access Fund,Universal Access Fund,ruralaccess,,Uganda Communications Commission,,2026-11-11-uga-uganda-highlights-digital-transformation-agenda-at-itu-confe
 UGA,ICT4Farmers,Uganda,other,toll-free telephone service,,,2026-12-06-ken-agricultural-extension-digital-age-opinion
 UGA,Paratus Essential Access,Starlink service at preferential pricing for organisations in rural and underserved communities,other,Starlink,Paratus Uganda,,2026-12-08-paratus-uganda-essential-access-starlink
+UGA,National Backbone Infrastructure,National Backbone Infrastructure (NBI),ruralaccess,,Government of Uganda,,2026-12-28-nabbanja-seeks-wider-rural-connectivity-in-talks-with-huawei
 ZAF,SA Connect,South Africa,ruralaccess,,government,,2026-10-10-zaf-sundaytimes-usaasa-needy-person-digital-subsidy-consultation
 ZAF,needy person digital subsidy consultation (Electronic Communications Act s. 88),South Africa,other,,Usaasa,,2026-10-10-zaf-sundaytimes-usaasa-needy-person-digital-subsidy-consultation
 ZAF,Universal Service and Access Fund (USAF),South Africa,ruralaccess,,USAASA,,2026-10-05-usaasa-usaf-manual-approved
@@ -347,6 +362,7 @@ ZAF,SA Connect,South Africa,ruralaccess,,Government of South Africa,,2026-11-30-
 ZAF,Telkom Universal Service and Access Obligations (connectivity to 171 Thusong Service Centres),South Africa,other,,ICASA; Telkom SA SOC Limited,,2026-12-07-zaf-icasa-amends-telkom-universal-service-obligations
 ZAF,Universal access and service obligations (2022 spectrum licence),South Africa,other,,MTN,,2026-12-11-zaf-mtn-reaches-major-milestone-in-connecting-public-service-institutions
 ZAF,Universal Service and Access Fund,South Africa,ruralaccess,,USAASA,,2026-09-04-zaf-question-nw4643-to-the-minister-of-communications-and-digital-technolo
+ZAF,SA Connect,South Africa,ruralaccess,,Department of Communications and Digital Technologies,,2026-01-05-zaf-question-nw6279-to-the-minister-of-communications-and-digital-technolo
 ZMB,UASF,Zambia,ruralaccess,,ZICTA,,2026-06-17-zicta-assesses-uasf-projects-muchinga
 ZMB,Universal Access and Service Fund (UASF),Zambia,ruralaccess,,ZICTA,,2025-09-01-zicta-uasf-copperbelt-northwestern
 ZMB,national broadband mapping system,Zambia,other,geospatial system,ZICTA (system custodian),,2026-02-01-africa-broadband-mapping-zambia-national-event-report
@@ -364,3 +380,4 @@ ZWE,Starlink Kit Roll-Out,Zimbabwe,ruralaccess,Starlink,"Ministry of ICT, Postal
 ZWE,Universal Service Fund,Zimbabwe,ruralaccess,,POTRAZ,,2026-12-07-zwe-mavetera-broadband-every-household-atu-day
 ZWE,Matabeleland South digital connectivity drive,Zimbabwe,ruralaccess,Starlink,Matabeleland South provincial administration,,2026-12-24-zwe-mat-south-21-starlink-units
 ZWE,Starlink kits for 10 rural schools,"Deputy minister's handover to schools in Mutema-Musikavanhu, Chipinge",other,Starlink,,,2026-12-24-zwe-starlink-kits-10-chipinge-schools
+ZWE,National Broadband Mapping System,POTRAZ broadband mapping of served and unserved areas,other,GIS,POTRAZ,,2025-10-14-zwe-zimbabwe-potraz-pushes-for-full-digital-inclusion-across-nation

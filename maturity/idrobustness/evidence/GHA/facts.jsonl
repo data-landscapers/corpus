@@ -138,3 +138,7 @@
 {"n": 625, "slug": "2026-12-25-gha-dvla-missing-vehicle-registration-data", "facts": [], "systems": [], "note": "Nothing on the national ID system itself."}
 {"n": 626, "slug": "2026-12-23-xwa-ghanaweb-ecowas-biometric-card-implementation", "facts": [], "systems": [], "note": "A regional card decision; nothing on Ghana's ID system."}
 {"n": 627, "slug": "2026-08-22-gha-nita-gearing-up-for-national-cross-border-data-sharing", "facts": [], "systems": [], "note": "The Ghana Card is named only as carrying a PKI certificate; nothing on unique issue, biometric checks or security audit."}
+{"n": 630, "slug": "2026-12-27-gha-comms-ministry-scam-report-links-fixed", "facts": [], "systems": [], "note": "The Ghana Card is named in passing with nothing on issuance, biometrics or certification."}
+{"n": 631, "slug": "2026-12-27-gha-constitution-review-article-18-digital-privacy", "facts": [], "systems": [], "note": "Mentions biometric records only as a privacy subject, not an ID system."}
+{"n": 632, "slug": "2026-12-28-africas-leverage-in-the-race-to-build-its-ai-infrastructure", "facts": [], "systems": [], "note": "Mentions a digital identity system only as a recipient of investment; nothing on its service, biometrics or certification."}
+{"n": 633, "slug": "2026-12-27-xaf-sumsub-deepfake-fraud-african-markets", "facts": [], "systems": [], "note": "No national ID system stated."}

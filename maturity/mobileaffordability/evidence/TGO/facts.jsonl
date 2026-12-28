@@ -9,3 +9,4 @@
 {"n": 64, "slug": "2026-12-08-tgo-togofirst-yas-canalbox-fiber-q3-2026", "facts": [], "systems": [], "note": "Nothing on mobile data prices; fibre broadband only."}
 {"n": 66, "slug": "2026-12-10-tgo-lome-data-center-occupe-a-45-pour-cent", "facts": [], "systems": [], "note": "No data price is given."}
 {"n": 73, "slug": "2026-10-01-2026-iiag-scorecard-togo", "facts": [], "systems": [], "note": "Mobile communications score only; no price."}
+{"n": 75, "slug": "2026-11-30-tgo-implementation-status-results-report-togo-digital-acceleration-project", "facts": [{"sub_indicator": "price", "aspect": "cost", "value": "share:9.46", "fact": "The World Bank reports that under ITU's revised 2025 methodology the 5GB mobile data basket in Togo costs 9.46 per cent of monthly GNI per capita.", "as_of": "2025", "date_precision": "year", "system": "ITU Price Baskets", "class": "price"}], "systems": [], "note": ""}

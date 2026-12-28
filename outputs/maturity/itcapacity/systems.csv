@@ -180,6 +180,7 @@ DJI,ANSIE,Agence Nationale des Systemes d'Information de l'Etat,staff,,State,,20
 DJI,ANSIE,DJI,staff,,State,,2025-01-14-dji-travaux-de-la-2ieme-seance-du-mardi-14-janvier-2025
 DJI,SydoniaWorld,SydoniaWorld (ASYCUDA World),staff,ASYCUDA World,Direction Générale des Douanes et Droits Indirects,,2024-12-17-dji-la-douane-djiboutienne-souveraine-de-son-destin-numerique
 DJI,eNation,eNation,staff,ANSIE pre-production environment,La Nation (state daily),,2026-12-10-dji-la-nation-enation-plateforme-archives
+DJI,Journal officiel électronique,Journal officiel électronique,staff,,Secretariat General of the Government,,2026-12-28-dji-cadre-continental-journaux-officiels
 DZA,Dzair Digital Services,Algeria,other,national digital services portal,Haut Commissariat a la Numerisation,,2026-09-19-dza-elmoudjahid-hcn-verification-documents-electroniques
 DZA,Electronic document verification mechanism,Algeria,staff,,Haut Commissariat a la Numerisation,,2026-09-19-dza-elmoudjahid-hcn-verification-documents-electroniques
 DZA,Dzair Digital Services,Algeria,other,national digital services portal (dzds.dz),Haut-Commissariat a la Numerisation,,2026-07-07-dza-aps-dzds-portail-national
@@ -189,6 +190,8 @@ DZA,dossier medical electronique,Algeria,staff,,Ministry of Health (DSII),,2026-
 DZA,Amlak,Amlak,staff,,Direction Générale du Domaine National,,2026-01-11-dza-algeriezoom-amlak-livret-foncier-electronique
 DZA,Police services digital platform (QR code),Algeria,staff,,Sûreté nationale,,2025-03-22-dza-lactualgerie-plateforme-numerique-services-police-qr
 DZA,SCADA,SCADA,staff,,SOGERHWIT,,2026-12-26-dza-hydraulique-bouzegza-numerisation-scada
+DZA,MobilisCare,MobilisCare,staff,,Mobilis,,2026-12-28-dza-mobiliscare-immunite-numerique
+DZA,MobilisCare,MobilisCare,staff,,Mobilis,,2026-12-28-dza-mobiliscare-maitrise-technique
 EGY,NOSI digital transformation system (pensions),NOSI digital transformation system,staff,,National Organization for Social Insurance,,2026-04-22-nosi-bayan-mandhumat-al-tahawwul-al-raqmi
 EGY,e-Finance government payments network,e-Finance,staff,,e-Finance (state-owned enterprise),,2021-06-23-worldbank-g2p-payment-arrangements-in-egypt-and-covid-19
 EGY,Unified National Registry,Unified National Registry,staff,,Administrative Control Authority,,2021-06-23-worldbank-g2p-payment-arrangements-in-egypt-and-covid-19
@@ -389,6 +392,8 @@ MUS,Central Information Systems Division,Mauritius,staff,,Ministry of ICT,,2025-
 MUS,Mauritius Cybercrime Online Reporting System (MAUCORS),MAUCORS,other,,,,2026-12-10-mus-ramtohul-national-crime-agency-cyber-division
 MUS,KOREK!,Mauritius,other,mobile app,government,,2026-12-11-mus-korek-app-zero-rated-access
 MUS,Assisted Digital Access Scheme (ADAS),ADAS,other,digital skills scheme,Mauritius Digital Promotion Agency,,2026-12-18-mus-mauritius-built-a-scheme-to-teach-you-the-smartphone-first-find-the-cl
+MUS,Electronic Document Management System,implemented by the public service ministry; builder not stated,other,,Ministry of Public Service and Administrative Reforms,,2026-12-28-bilan-des-ministeres-raj-pentiah-des-outils-lances-des-reformes-encore
+MUS,electronic Schemes of Service management system,introduced 26 September; builder not stated,other,,,,2026-12-10-mus-civil-servants-ai-training-5000
 MWI,ITAS II,Integrated Tax Administration System II,staff,,Malawi Revenue Authority,,2026-10-12-mwi-mra-ataf-tax-administration-data-improvements
 MWI,Government Wide Area Network (GWAN),GWAN,other,,"Department of eGovernment, Ministry of ICT",,2026-03-06-dmap-accelerates-digital-transformation-ai-public-service
 MWI,Bomalathu eServices Portal,Bomalathu eServices Portal,other,,"Government of Malawi, via DMAP",,2026-03-06-dmap-accelerates-digital-transformation-ai-public-service
@@ -603,6 +608,7 @@ TZA,JamiiPocket,JamiiPocket,other,,Ministry of Communication and Information Tec
 TZA,HAJIS,Haki Jinai Integrated Justice System,staff,,Government Chemist Laboratory Authority with e-Government Authority,,2026-12-15-gcla-strengthens-criminal-justice-system-through-digital-reforms-and-faster-inve
 TZA,LIMS,Laboratory Information Management System,staff,,Government Chemist Laboratory Authority,,2026-12-15-gcla-strengthens-criminal-justice-system-through-digital-reforms-and-faster-inve
 TZA,Vehicle Tracking and Monitoring System (VTMS),Vehicle Tracking and Monitoring System (VTMS),other,,LATRA,,2026-12-26-tza-latra-vtms-video-telematics
+TZA,Legal Sector Management Information System,"LSMIS, developed under the OAG",other,,Office of the Attorney General,,2026-12-26-tza-lsmis-government-legal-services-platform
 UGA,UGHub,UGHub,staff,,NITA-U,,2026-09-17-uga-newvision-nitau-ughub-ugpass-land-digital-signature
 UGA,UGPass,UGPass,staff,,NITA-U,,2026-09-17-uga-newvision-nitau-ughub-ugpass-land-digital-signature
 UGA,National Land Information System,National Land Information System,other,,"Ministry of Lands, Housing and Urban Development",,2026-09-17-uga-newvision-nitau-ughub-ugpass-land-digital-signature
@@ -756,6 +762,7 @@ ZMB,Zambia Immigration Management System,Zambia Immigration Management System (Z
 ZMB,TaxOnline 2,TaxOnline 2 (locally developed; developer not named),other,,Zambia Revenue Authority,,2026-12-20-zmb-home-grown-digital-solutions
 ZMB,Electronic Auction Platform (EAP),Zambia,other,reverse-auction platform to be built and supported by CSM Tech,Smart Zambia Institute,,2026-12-24-zmb-csm-tech-electronic-auction-platform-broadband
 ZMB,Government Service Bus,Government Service Bus,staff,government service bus,SMART Zambia,,2025-05-20-zmb-zamportal-transforming-service-delivery-boosting-revenue
+ZMB,Smart Zambia Institute,Smart Zambia Institute,other,,government,,2026-12-28-zmb-zcsa-restores-10-government-websites
 ZWE,ZRP ICT infrastructure,ZRP ICT infrastructure,staff,,Zimbabwe Republic Police ICT Directorate,,2024-03-14-zwe-zrp-support-sections-ict-directorate
 ZWE,Citizen Engagement and Scoring Platform,Citizen Engagement and Scoring Platform,other,,Ministry of Local Government and Public Works (launched by the President),,2026-06-19-hit-lads-africa-citizen-engagement-platform
 ZWE,Government Internet Service Provider (GISP),GISP,staff,,Government of Zimbabwe,,2026-01-01-zwe-gisp-about

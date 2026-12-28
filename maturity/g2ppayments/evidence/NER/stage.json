@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "g2p",
-      "stage": "no evidence",
-      "payment": "",
+      "stage": "2",
+      "payment": "underway",
       "streams": "",
       "linked": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found says how government pays people.",
-      "note": "No evidence row on government payments to people is held, so no stage is set.",
-      "as_at": "2026-11-05"
+      "stage_sources": "NER-001",
+      "gaps": "No source says a payment to people has been made through eTresorNiger.",
+      "note": "The Treasury has built eTresorNiger to pay grants, stipends and pensions and was still to launch its public campaign (December 2026), so under way. No payment through it is reported, so not 3.",
+      "as_at": "2026-12-28"
     }
   ]
 }

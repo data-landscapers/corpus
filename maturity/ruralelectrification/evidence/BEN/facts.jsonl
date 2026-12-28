@@ -2,3 +2,5 @@
 {"n": 42, "slug": "2024-08-26-xwa-five-questions-waemu-interoperable-instant-payment-system", "facts": [], "systems": [], "note": "Document states nothing this study asks."}
 {"n": 53, "slug": "2026-10-08-world-development-indicators-selection-2026-11-10", "facts": [], "systems": [], "note": "Lines give national and urban access, not rural access, which is what the study assesses.", "claims": {"wdi-b039789fc0": "nothing: national figure, study assesses rural access", "wdi-4c915a8e56": "nothing: urban figure, study assesses rural access"}}
 {"n": 79, "slug": "2026-12-06-xwa-ecowas-regulate-digital-service-providers-transposition", "facts": [], "systems": [], "note": "No rural access figure for the country; only a regional electricity access average of about 60%."}
+{"n": 84, "slug": "2026-10-01-2026-iiag-scorecard-benin", "facts": [], "systems": [], "note": "Index scorecard: scores and ranks only, not recorded."}
+{"n": 85, "slug": "2026-12-23-ben-startupmedias-pacte-numerique-ia", "facts": [], "systems": [], "note": "Rural electricity access is called insufficient with no figure."}

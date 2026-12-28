@@ -89,6 +89,7 @@ BFA,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
 BFA,2026-10-30-lbr-ecowas-parliament-calls-for-expansion-of-sigmat-across-west-africa-cit,,2026-11-01
 BFA,2026-12-01-xwa-businessday-ecowas-strategic-plan-2026-2030-parliament,,2026-12-02
 BFA,2026-12-15-ben-14e-forum-des-agents-des-douanes-de-luemoa-a-cotonou-la-mode,,2026-12-17
+BFA,2026-12-28-bfa-lefaso-cadres-des-douanes-digitalisation,,2026-12-28
 BWA,2022-02-24-bwa-wco-burs-data-driven-customs,,2026-10-19
 BWA,2024-02-05-bwa-dailynews-burs-ebilling-single-window,,2026-10-19
 BWA,2024-04-29-bwa-ministry-automates-systems-to-improve-efficiency,,2026-12-19
@@ -130,6 +131,7 @@ CIV,2026-03-02-civ-pcs-apres-le-gain-de-temps-la-communaute-portuaire-ivoirienne
 CIV,2026-05-12-guce-connect-digitalisation-commerce-exterieur-linfodrome,,2026-10-19
 CIV,2026-06-05-civ-circulaire-n2405-demarrage-du-sydam-world-plus-sw-dans-les-bureaux-de,,2026-12-19
 CIV,2026-06-09-civ-aip-guce-connect-2026-deux-outils-strategiques-pour-faire-de-la-cote-d,,2026-12-02
+CIV,2026-06-11-civ-developpement-du-numerique-le-ministere-batit-sa-strategie-autour-de-s,,2026-12-28
 CIV,2026-09-01-mli-cooperation-bilaterale-la-cote-d-ivoire-et-le-mali-ont-evalue-la-mise,,2026-10-27
 CIV,2026-10-30-lbr-ecowas-parliament-calls-for-expansion-of-sigmat-across-west-africa-cit,,2026-11-01
 CIV,2026-11-19-civ-ministere-du-commerce-les-exportations-de-produits-vivriers-entrent-da,,2026-12-02
@@ -146,6 +148,7 @@ CMR,2025-07-15-cmr-avis-a-manifestation-dinteret-n005-ami-mint-pcdn-ugp-2025-du-
 CMR,2025-07-24-cmr-dematerialising-public-contracts-procedures-merits-of-e-procurement-sy,,2026-10-24
 CMR,2025-11-11-cmr-cameroon-logistics-bodies-partner-to-accelerate-digital-trade-operatio,,2026-10-29
 CMR,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
+CMR,2026-02-26-cmr-telecoms-avec-1-000-km-de-fibre-optique-non-deployee-le-cameroun-manqu,,2026-12-28
 CMR,2026-03-30-leconomie-digital-customs-payment-tool,,2026-10-19
 CMR,2026-03-31-cmr-vers-une-douane-sans-cash-visa-bgfibank-le-guce-et-trustpayway-misent,,2026-11-15
 CMR,2026-04-07-caf-facilitation-du-transit-les-lianes-de-la-cooperation-douaniere-entre-l,,2026-12-02
@@ -508,6 +511,7 @@ LBY,2026-11-10-lby-launch-of-national-trade-facilitation-enquiry-platform,,2026-
 LBY,2026-11-30-lby-labour-passports-electronic-linkage-one-stop,,2026-12-02
 LBY,2026-12-20-lby-alwasat-489151,,2026-12-23
 LBY,2026-12-22-lby-labour-ministry-libya-post-single-window-mou,,2026-12-24
+LBY,2026-12-27-lby-tax-authority-digital-systems,,2026-12-28
 LSO,2025-01-01-lso-guide-on-trading-across-borders,,2026-12-02
 LSO,2025-10-23-lso-more-govt-agencies-adopt-lnsw,,2026-12-02
 LSO,2025-11-20-lesotho-cafi-project-trade-growth-obfc-single-window,,2026-10-19
@@ -709,6 +713,7 @@ NGA,2026-12-10-nga-us-nigeria-cip-review-ustda-data-centre-feasibility-grant,,20
 NGA,2026-12-15-nga-national-single-window-export-phase-launch,,2026-12-16
 NGA,2026-12-18-ben-la-cedeao-accelere-linterconnexion-des-douanes-autour-du-benin,,2026-12-19
 NGA,2026-12-23-nga-customs-scads-ecommerce-declaration,,2026-12-24
+NGA,2026-12-28-us-nigeria-investment-partnership-must-deliver-beyond-promises,,2026-12-28
 RWA,2024-01-01-rwa-rra-action-plan-2024-25,,2026-10-19
 RWA,2024-01-01-rwa-unctad-digital-cross-border-trade-project,,2026-10-19
 RWA,2024-11-01-rwa-rra-tax-statistics-2023-24-7th-edition,,2026-11-11
@@ -798,6 +803,7 @@ SLE,2026-10-22-xss-imo-maritime-single-window-workshop-accra,,2026-10-24
 SLE,2026-10-30-lbr-ecowas-parliament-calls-for-expansion-of-sigmat-across-west-africa-cit,,2026-11-01
 SLE,2026-12-01-xwa-businessday-ecowas-strategic-plan-2026-2030-parliament,,2026-12-02
 SLE,2026-12-21-awoko-sle-taxpayer-survey-digital-gaps,,2026-12-23
+SLE,2026-12-27-sle-audit-untracked-customs-debts,,2026-12-28
 SOM,2024-01-01-som-mof-somali-customs-strategic-plan-2024-27,,2026-10-19
 SOM,2025-08-07-som-shabelle-mof-uk-visit-mogadishu-port-somcas,,2026-10-19
 SOM,2025-12-18-worldbank-govtech-dataset-dec2025,,2026-11-11
@@ -936,6 +942,8 @@ TZA,2026-11-27-tza-attorney-general-launches-digital-systems-and-strategic-docum
 TZA,2026-11-30-tza-tanzania-strengthens-customs-cooperation-with-china-and-south-korea-to,,2026-12-19
 TZA,2026-12-10-tza-tanzania-expands-fingerprint-identification-for-hiv-care-to-3271-facil,,2026-12-13
 TZA,2026-12-15-gcla-strengthens-criminal-justice-system-through-digital-reforms-and-faster-inve,,2026-12-17
+TZA,2026-12-26-tza-lsmis-government-legal-services-platform,,2026-12-28
+TZA,2026-12-28-tza-jamiiwezesha-jamii-jumuishi-social-welfare,,2026-12-28
 UGA,2023-09-01-uga-ura-newsletter-july-september-2023,,2026-11-11
 UGA,2024-01-03-uga-changes-to-ura-s-portal-should-enhance-taxpayers-experience,,2026-12-19
 UGA,2024-06-01-uga-regional-electronic-cargo-tracking-system-rects,,2026-10-27

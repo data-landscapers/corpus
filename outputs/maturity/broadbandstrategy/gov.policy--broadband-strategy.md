@@ -21,9 +21,9 @@ The Broadband Commission's first target is a funded national broadband plan in e
 | Stage | Countries |
 |---|---|
 | 5 Mature | 1 |
-| 4 Operating | 2 |
+| 4 Operating | 3 |
 | 3 Established | 32 |
-| 2 Nascent | 13 |
+| 2 Nascent | 12 |
 | 1 Absent | 0 |
 | Unplaced | 1 |
 | No evidence | 5 |
@@ -38,6 +38,13 @@ Morocco's national broadband plan reached about 99% of its first-phase target by
 - The minister reported that PNHD phase one covered over 10,640 rural zones between 2018 and 2024, about 99 per cent of its target ([source, 2024-12-23](https://www.lavieeco.com/au-royaume/plan-national-du-haut-debit-un-taux-de-realisation-de-99-pour-la-premiere-phase/)).
 - The minister said PNHD phase two is carried out with the support of the Universal Telecommunications Service Fund ([source, 2024-12-23](https://www.lavieeco.com/au-royaume/plan-national-du-haut-debit-un-taux-de-realisation-de-99-pour-la-premiere-phase/)).
 - Minister Amal El Fallah Seghrouchni told parliament that a second phase of the national broadband plan (PNHD) has been launched to serve 1,800 rural zones by 2026 ([source, 2024-12-23](https://www.lavieeco.com/au-royaume/plan-national-du-haut-debit-un-taux-de-realisation-de-99-pour-la-premiere-phase/)).
+
+### Cape Verde: 4 Operating
+
+Cabo Verde approved a 5G strategy for 2026-2036 in February 2026, saying its financing was mobilised; no progress figures were found.
+
+- Vice Prime Minister Olavo Correia says the financing to carry out the 5G strategy is already mobilised, with pilots to start in 2026 ([source, 2026-02-11](https://www.inforpress.cv/en/article-7705)).
+- The document's editorial note says the government presented the National Strategy for the Implementation of 5G on 11 Feb 2026 and that Resolution No. 33/2026 of 20 Feb 2026 formally approved it; it gives no plan period and names no successor ([source, 2026-02-20](https://techafricanews.com/2026/02/16/cape-verde-launches-national-5g-strategy-to-accelerate-digital-nation-vision/)).
 
 ### Djibouti: 4 Operating
 
@@ -101,12 +108,6 @@ In 2024 the government told ITU's regulatory tracker that Cameroon has a nationa
 
 - ITU's regulatory tracker records that Cameroon has a national plan that involves broadband (self-reported, 2024 round; as_of is the round's year, no plan named) ([source, 2024](https://app.gen5.digital/tracker/metrics)).
 
-### Cape Verde: 3 Established
-
-Cabo Verde approved a national 5G strategy in February 2026, with targets for 2026 and 2030; no source found reports its funding and results.
-
-- The document's editorial note says the government presented the National Strategy for the Implementation of 5G on 11 Feb 2026 and that Resolution No. 33/2026 of 20 Feb 2026 formally approved it; it gives no plan period and names no successor ([source, 2026-02-20](https://techafricanews.com/2026/02/16/cape-verde-launches-national-5g-strategy-to-accelerate-digital-nation-vision/)).
-
 ### Central African Republic: 3 Established
 
 The government launched a USD 12.8bn programme in 2025 under its 2024-2028 development plan with a 3,000 km fibre target; funding and delivery are unknown.
@@ -152,8 +153,9 @@ In 2024 the government told ITU's regulatory tracker that Eswatini has a nationa
 
 ### Ethiopia: 3 Established
 
-In 2024 the government told ITU's regulatory tracker that Ethiopia has a national plan involving broadband; it names no plan, funding or targets.
+Ethiopia's Digital Ethiopia 2030 strategy, reported launched by January 2026, targets universal connectivity; no money or results for it were found.
 
+- A CIO Africa commentary states that the launched Digital Ethiopia 2030 strategy makes universal connectivity a core objective, with targets of 100% 5G coverage in 100 cities and 128 million mobile subscribers ([source, 2026-01-27](https://cioafrica.co/digital-ethiopia-2030-charting-a-sovereign-path-to-prosperity/)).
 - ITU's regulatory tracker records that Ethiopia has a national plan that involves broadband (answer Yes, 2024 round; no plan named); the date is the survey round's year ([source, 2024](https://app.gen5.digital/tracker/metrics)).
 
 ### Ghana: 3 Established
@@ -194,6 +196,13 @@ Rwanda updated its National Broadband Policy and Strategy in 2022; no source fou
 
 - Telecom Review Africa reports that the Rwandan government updated its National Broadband Policy and Strategy in 2022, introducing technology neutrality and spectrum refarming; it gives no period for the plan and names no successor (document published 2025-10-22) ([source, 2022](https://www.telecomreviewafrica.com/articles/reports-and-coverage/13149-rwandas-masterclass-in-digital-penetration-a-use-case-for-african-counterparts/)).
 
+### Senegal: 3 Established
+
+Senegal's New Deal Technologique, launched in February 2025, targets 95% connectivity by 2034; no money committed to it was found.
+
+- Wearetech.africa reports that Senegal's New Deal technologique, under which the government has launched projects and installed a governance committee, targets connectivity coverage of 90% of the territory by 2034 ([source, 2026-10-16](https://www.wearetech.africa/fr/fils/actualites/tech/senegal-une-nouvelle-instance-pour-harmoniser-les-projets-numeriques-de-l-etat)).
+- Le Soleil reports that the government's New Deal technologique includes a universal connectivity project to connect for free more than one million Senegalese in unserved areas and to raise national bandwidth from 600 megabits to 20 gigabits ([source, 2026-03-24](https://lesoleil.sn/actualites/technologie/numerique-ousmane-sonko-lance-les-projets-structurants-du-new-deal-technologique/)).
+
 ### Seychelles: 3 Established
 
 In 2024 the government told ITU's regulatory tracker that Seychelles has a national plan involving broadband; it names no plan, funding or targets.
@@ -227,7 +236,7 @@ South Sudan launched a National Broadband Roadmap, reported in 2025; no money or
 
 ### Tanzania: 3 Established
 
-Tanzania has a National Broadband Strategy for 2021-2026, with a steering committee first meeting in June 2026; no source found reports its funding and results.
+Tanzania has a National Broadband Strategy for 2021-2026 and drafted its successor in 2026; no source found reports its funding and results.
 
 - The Ministry of Communication and Information Technology reported that the Steering Committee overseeing the National High-Speed Internet Communication Strategy (Mkakati wa Taifa wa Mawasiliano ya Intaneti ya Kasi) held its first meeting on 25 June 2026 in Dodoma, chaired by the Ministry's Permanent Secretary; the document gives no plan period ([source, 2026-06-25](https://www.mawasiliano.go.tz/news/kamati-ya-uongozi-ya-usimamizi-wa-mkakati-wa-taifa-wa-mawasiliano-ya-intaneti-ya-kasi-yafanya-kikao-cha-kwanza-dodoma)).
 
@@ -324,12 +333,6 @@ Nigeria's National Broadband Plan 2020-2025 expired in December 2025 short of it
 - Nairametrics reports Nigeria's National Broadband Plan 2020-2025 expired in December 2025, four months before the article, though an NCC commissioner said the plan 'has not ended' ([source, 2025-12](https://nairametrics.com/2026/04/30/telecom-operators-push-for-new-policy-as-nnbp-2020-2025-fails-expectations/)).
 - The Guardian reports that the second National Broadband Plan (2020-2025), with a 70 per cent broadband reach target, expires in two days, and NCC head Aminu Maida says engagement with the ministry on a third plan has begun ([source, 2025-12-31](https://guardian.ng/technology/broadband-nigeria-misses-2020-2025-target-mulls-new-2025-2030-plan/)).
 - NCC Executive Commissioner Abraham Oshadami said the regulator is reviewing the old plan's performance and is coming up with a new plan to succeed it ([source, 2026-04-30](https://nairametrics.com/2026/04/30/telecom-operators-push-for-new-policy-as-nnbp-2020-2025-fails-expectations/)).
-
-### Senegal: 2 Nascent
-
-Senegal's ministry presented guidelines for a national broadband plan in 2017; no source found says whether it was adopted.
-
-- A ministry slide deck presents the guidelines of the Plan national haut/très haut débit, tied to Sénégal Numérique 2025, with objectives, an infrastructure diagnosis and proposed investments; it does not state that the plan was adopted, and its year 2017 is the published field, inferred ([source, 2017](https://www.itu.int/dms_pub/itu-d/oth/07/0d/D070D0000040001PDFE.pdf)).
 
 ### Togo: 2 Nascent
 

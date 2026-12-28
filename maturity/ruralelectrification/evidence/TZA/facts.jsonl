@@ -7,3 +7,5 @@
 {"n": 77, "slug": "2026-10-08-world-development-indicators-selection-2026-11-10", "facts": [], "systems": [], "note": "Lines give national and urban access, not rural access, which is what the study assesses.", "claims": {"wdi-b67d418d7d": "nothing: national figure, study assesses rural access", "wdi-92dd58105b": "nothing: urban figure, study assesses rural access"}}
 {"n": 95, "slug": "2025-11-01-tza-tanzania-s-social-protection-profile", "facts": [], "systems": [], "note": "Gives only a household connection fee, no rural access share."}
 {"n": 113, "slug": "2026-12-01-xaf-siips-2027-rfp-ws2-demand-side-identity-consent-data-sharing", "facts": [], "systems": [], "note": "Gives no rural electricity access figure."}
+{"n": 131, "slug": "2026-06-28-the-chanzo-national-power-grid-failure-plunges-nation-into-darkness-for", "facts": [], "systems": [], "note": "Nothing on rural access to electricity."}
+{"n": 132, "slug": "2026-10-01-2026-iiag-scorecard-tanzania", "facts": [], "systems": [], "note": "Access to Energy appears only as an index score; no rural access figure"}

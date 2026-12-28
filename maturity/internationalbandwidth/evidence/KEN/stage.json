@@ -1,16 +1,17 @@
 {
- "iso3": "KEN",
- "cells": [
-  {
-   "sub_indicator": "routes",
-   "stage": "3",
-   "routes": "two",
-   "access": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "KEN-003;KEN-004",
-   "gaps": "No source found says two of the routes land at different stations, or run through two different neighbours.",
-   "note": "Counted from the four questions by study-ladder-internationalbandwidth.py."
-  }
- ]
+  "iso3": "KEN",
+  "cells": [
+    {
+      "sub_indicator": "routes",
+      "stage": "3",
+      "routes": "two",
+      "access": "open",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "KEN-003;KEN-004",
+      "gaps": "No source found says two of the routes land at different stations, or run through two different neighbours.",
+      "note": "Several cables land, all at Mombasa, so two routes and not two independent ones: stage 3. A December 2026 report says operators pay rival cable owners, but sale of capacity does not count without independent routes.",
+      "as_at": "2026-12-28"
+    }
+  ]
 }

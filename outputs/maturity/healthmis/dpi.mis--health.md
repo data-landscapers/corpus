@@ -179,9 +179,10 @@ Chad's 2025 health yearbook rests on its national health information system; lin
 
 ### Congo: 3 Established
 
-A national health information system was in service in 2023; links to other health systems are not on record.
+A national health information system was in service in 2026; links to other health systems are not on record.
 
 - HISP West and Central Africa says Congo's national health information system runs on DHIS2, which gives real-time data feed from 52 health districts to the central level ([source, 2023-10](https://hispwca.org/hispwca/?p=996)).
+- Congo's health ministry states that its evaluation will compare Open mSupply logistics data with paper reports, patient registers and the national health information system, DHIS2 ([source, 2026-12-26](https://sante.gouv.cg/congo-le-ministere-de-la-sante-et-de-la-population-renforce-la-fiabilite-des-donnees-sur-la-gestion-des-produits-de-sante-a-travers-une-evaluation-nationale-du-systeme-msupply/)).
 
 ### Djibouti: 3 Established
 

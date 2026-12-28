@@ -8,10 +8,10 @@
       "delivery": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "ETH-001",
+      "stage_sources": "ETH-002;ETH-001",
       "gaps": "No budget line, universal service fund allocation or financed programme tied to the plan in the last three years is held.",
       "note": "Counted from the four questions by study-ladder-broadbandstrategy.py.",
-      "as_at": "2026-11-11"
+      "as_at": "2026-12-28"
     }
   ]
 }
