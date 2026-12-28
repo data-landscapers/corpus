@@ -1,11 +1,11 @@
 ---
 title: Cote d'Ivoire — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: CIV
-ledger_rows: 117
+ledger_rows: 119
 not_held: 9
-record: fa8a90a3d62c
+record: e26b2a9a385c
 ---
 
 # News, Nov – Dec 2026
@@ -978,6 +978,20 @@ WeAreTech profiles Anouar Traboulsi, who co-founded the Abidjan fintech Green-Pa
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile-money accounts and transaction volume</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d'Ivoire : 248 milliards de FCFA d'e-commerce face à 71 307 milliards de mobile money](https://afritechub.com/articles/cote-d-ivoire-248-milliards-de-fcfa-d-e-commerce-face-a-71-307-milliards-de-mobile-money-x8rcp)** — Afritechub, 28 December 2026
+
+E-commerce near CFA 248bn against CFA 71,307bn of mobile-money transactions in 2025; 965 online-sale scams in 2024.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -1241,6 +1255,20 @@ Summarised under [Regional collaboration](#regional-collaboration).
 **[Côte d’Ivoire appoints Hafou Toure as Executive Director of La Poste](https://techreviewafrica.com/news/8987/c-te-d-ivoire-appoints-hafou-toure-as-executive-director-of-la-poste)** — Tech Review Africa, 23 December 2026
 
 Côte d'Ivoire has appointed Hafou Toure as executive director of La Poste. The brief is to modernise the postal operator and speed up online commerce under the 2026–2028 digital transformation roadmap.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">e-Justice platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Serge Assandé, directeur de la transformation numérique de la justice et de la dématérialisation des actes judiciaires](https://ebs.publicnow.com/view/09CF6D68A0EA2A7A4748D5A38988F6D73B94E113)** — Gouvernement de Côte d'Ivoire (via Public), 27 December 2026
+
+Justice ministry director reports 1,718,097 validated e-JUSTICE CI requests, up 305% on the 2025 period.
 
 </div>
 
