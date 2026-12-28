@@ -1,11 +1,11 @@
 ---
 title: Guinea — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: GIN
-ledger_rows: 47
+ledger_rows: 54
 not_held: 2
-record: fbb05ddc348b
+record: bc46f7fe171b
 ---
 
 # News, Nov – Dec 2026
@@ -28,6 +28,8 @@ record: fbb05ddc348b
 <a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geopolitics">Geopolitics</a>
 </nav>
 
 ## Governance
@@ -45,6 +47,34 @@ record: fbb05ddc348b
 </nav>
 
 ### Strategies, plans and policies
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National policy and strategy for digitising the state</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Déclaration de la République de Guinée à la Conférence de plénipotentiaires de l'UIT](https://pp.itu.int/2026/wp-content/uploads/sites/3/2026/11/Republic-of-Guinea_Souleymane-BAH_FR_v1.pdf)** — République de Guinée, 1 November 2026
+
+Guinea tells ITU PP-26 of a 4,500 km fibre backbone, national data centre and pending state digitisation strategy.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Schéma Directeur d'Aménagement Numérique (SDAN)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Déclaration de la République de Guinée à la Conférence de plénipotentiaires de l'UIT](https://pp.itu.int/2026/wp-content/uploads/sites/3/2026/11/Republic-of-Guinea_Souleymane-BAH_FR_v1.pdf)** — République de Guinée, 1 November 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -115,6 +145,28 @@ Guinea's communications and digital economy minister opened a workshop on 16 Dec
 **[Confiance numérique en Guinée : après quatre jours de travaux, une feuille de route élaborée pour l’opérationnalisation de la signature électronique](https://mediaguinee.com/2026/11/confiance-numerique-en-guinee-apres-quatre-jours-de-travaux-une-feuille-de-route-elaboree-pour-loperationnalisation-de-la-signature-electronique/)** — Mediaguinee, 20 November 2026
 
 Guinea's digital agency ANDE closed a four-day review of the national digital-trust framework on 20 November 2026. It announced a two-month mission to draft a three-year roadmap and a 100-day action plan on electronic signature, time-stamping and archiving. The facilitator reported no major flaws in the PKI and e-signature platforms and recommended a pilot.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Compliance Fee (RCN) on foreign digital services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Projet de loi de finances initiale 2027](https://dgb.gov.gn/wp-content/uploads/2026/12/Projet-de-Loi-de-Finances-Initiale-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 1 December 2026
+
+Guinea's budget directorate published the draft initial finance bill for 2027 as a PDF in December 2026. The extracted text is partly garbled.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinea's 2027 budget lifts digital ministry spending 36% to GNF1,036bn](https://meatechwatch.com/guineas-2027-budget-lifts-digital-ministry-spending-36-to-gnf1036bn/)** — MEA Tech Watch, 27 December 2026
+
+Draft bill: rural backbone GNF150bn external; ANSSI transfer GNF14.3bn; Guinée Télécom rehabilitation line falls to zero.
 
 </div>
 
@@ -266,11 +318,19 @@ Guinea's media regulator banned live broadcasts of people under arrest or questi
 
 <p class="monthly-story__name">Domestic budget appropriation for digital transformation</p>
 
-<div class="bulletin-item" markdown="1">
+<div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[Projet de loi de finances initiale 2027](https://dgb.gov.gn/wp-content/uploads/2026/12/Projet-de-Loi-de-Finances-Initiale-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 1 December 2026
 
-Guinea's budget directorate published the draft initial finance bill for 2027 as a PDF in December 2026. The extracted text is partly garbled.
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Guinea's 2027 budget lifts digital ministry spending 36% to GNF1,036bn](https://meatechwatch.com/guineas-2027-budget-lifts-digital-ministry-spending-36-to-gnf1036bn/)** — MEA Tech Watch, 27 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -285,6 +345,20 @@ Guinea's budget directorate published the draft initial finance bill for 2027 as
 </nav>
 
 ### Connectivity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Dig Once ducting rule</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Déclaration de la République de Guinée à la Conférence de plénipotentiaires de l'UIT](https://pp.itu.int/2026/wp-content/uploads/sites/3/2026/11/Republic-of-Guinea_Souleymane-BAH_FR_v1.pdf)** — République de Guinée, 1 November 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -724,10 +798,26 @@ Guinea's postal operator opened a modernised showroom at its Almamya main branch
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Advertising office's digital regulation platform (OGP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Publicité en Guinée : l’OGP fixe au 31 janvier 2027 la date limite de renouvellement des licences d’exploitation](https://guineematin.com/2026/12/28/publicite-en-guinee-logp-fixe-au-31-janvier-2027-la-date-limite-de-renouvellement-des-licences-dexploitation/)** — Guineematin, 28 December 2026
+
+Licence renewals due 31 January 2027; operator accounts to carry authorisation requests, fee bills and compliance rate.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
 <a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#rural-digital-data-capture">Rural digital data capture</a>
 </nav>
 
 ### Digitalisation of sub-national government
@@ -741,6 +831,22 @@ Guinea's postal operator opened a modernised showroom at its Almamya main branch
 **[Guinée : 100 communes vont expérimenter un nouveau dispositif de mobilisation des recettes locales](https://guinee360.com/22/12/2026/guinee-100-communes-vont-experimenter-un-nouveau-dispositif-de-mobilisation-des-recettes-locales/)** — Guinee360, 22 December 2026
 
 Guinea plans to pilot a new local revenue system in 100 communes from 2027, with digital payment platforms among the options. The aim is to raise collection from about 37% of potential to 60% by 2029.
+
+</div>
+
+</div>
+
+### Rural digital data capture
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Community Service Centres (CSC)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Déclaration de la République de Guinée à la Conférence de plénipotentiaires de l'UIT](https://pp.itu.int/2026/wp-content/uploads/sites/3/2026/11/Republic-of-Guinea_Souleymane-BAH_FR_v1.pdf)** — République de Guinée, 1 November 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -895,6 +1001,36 @@ Université Mercure International opened its second Digital Summit in Conakry on
 **[Marché de l’emploi : la Guinée veut bâtir un système d’information intégré pour mieux anticiper les besoins du marché](https://www.africaguinee.com/marche-de-lemploi-la-guinee-veut-batir-un-systeme-dinformation-integre-pour-mieux-anticiper-les-besoins-du-marche/)** — Africaguinee.com, 9 December 2026
 
 Guinea opened a workshop on 9 December 2026 to validate an ILO-supported diagnostic study for an integrated labour market information system. The national labour market office cited scattered data, weak coordination and irregular collection as current problems.
+
+</div>
+
+</div>
+
+## Geopolitics
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
+<a href="#us-hyperscaler-activities">US / hyperscaler activities</a>
+</nav>
+
+### US / hyperscaler activities
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Taxation of United States digital-service providers</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Projet de loi de finances initiale 2027](https://dgb.gov.gn/wp-content/uploads/2026/12/Projet-de-Loi-de-Finances-Initiale-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 1 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Guinea's 2027 budget lifts digital ministry spending 36% to GNF1,036bn](https://meatechwatch.com/guineas-2027-budget-lifts-digital-ministry-spending-36-to-gnf1036bn/)** — MEA Tech Watch, 27 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 

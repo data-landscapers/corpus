@@ -1,11 +1,11 @@
 ---
 title: Malawi — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: MWI
-ledger_rows: 71
+ledger_rows: 84
 not_held: 27
-record: 89387283a9fe
+record: afc784398e68
 ---
 
 # News, Nov – Dec 2026
@@ -101,6 +101,20 @@ Malawi's information minister said the government is preparing an AI policy with
 **[Sky e-Ride boss fires back](https://malawi24.com/2026/12/15/sky-e-ride-boss-fires-back/)** — Malawi24, 15 December 2026
 
 Malawi's road traffic directorate has impounded a Sky e-Ride electric vehicle for operating as a taxi without commercial registration. The company argues that transport rules do not accommodate ride-hailing platforms or electric vehicles.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Quality of Service regulations, communications sector</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[2026/2027: A YEAR OF IMPACT FOR MACRA](https://www.malawivoice.com/2026/12/27/2026-2027-a-year-of-impact-for-macra/)** — Malawi Voice, 27 December 2026
+
+Regulator's 2026 review: K22bn dividend, 3,300 microwave links, 75 school ICT labs near completion.
 
 </div>
 
@@ -302,6 +316,36 @@ SES, the satellite operator, plans to connect 30 schools in Malawi, Burundi, Zam
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Digital Malawi Acceleration Project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Initial Project Information Document: Digital Malawi Acceleration Project (P505095), Additional Financing 1](https://documents.worldbank.org/curated/en/099112026094035209/pdf/P505095-8f929f80-0452-498e-9c16-79247aa143f8.pdf)** — World Bank, 20 November 2026
+
+World Bank initial PID, 20 November 2026: a proposed US$70m IDA credit to extend Digital Malawi.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Updated Project Information Document: Digital Malawi Acceleration Project (DMAP) (P505095), Additional Financing Request 1](https://documents1.worldbank.org/curated/en/099120926063587420/pdf/P505095-5ee41405-43b2-4deb-b09b-96a01b22effa.pdf)** — World Bank, 9 December 2026
+
+World Bank updated PID, 9 December 2026: the US$70m Digital Malawi top-up shown as an IDA grant.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[World Bank project record P520244: Digital Malawi Acceleration Project, approved 23 December 2026](https://projects.worldbank.org/en/projects-operations/project-detail/P520244)** — World Bank, 23 December 2026
+
+World Bank record: US$70m IDA commitment for Digital Malawi additional financing, approved 2026-12-23.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Additional mobile operator licensing round</p>
 
 <div class="bulletin-item" markdown="1">
@@ -323,6 +367,50 @@ Malawi's ICT minister, Shadric Namalomba, said the government is exploring the e
 **[NEC Africa drives R9m regional 4G and 5G expansion in Malawi](https://www.itweb.africa/article/nec-africa-drives-r9m-regional-4g-and-5g-expansion-in-malawi/rxP3jqBEJLWMA2ye)** — ITWeb Africa, 7 December 2026
 
 NEC Africa says it has agreed a R9 million 4G and 5G fixed-wireless expansion for an unnamed Malawian operator with over six million subscribers, ITWeb reported on 7 December 2026. New deployment areas include Mzuzu. A security upgrade valued at about US$500,000 is still under evaluation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Communication tower programme</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Updated Project Information Document: Digital Malawi Acceleration Project (DMAP) (P505095), Additional Financing Request 1](https://documents1.worldbank.org/curated/en/099120926063587420/pdf/P505095-5ee41405-43b2-4deb-b09b-96a01b22effa.pdf)** — World Bank, 9 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[2026/2027: A YEAR OF IMPACT FOR MACRA](https://www.malawivoice.com/2026/12/27/2026-2027-a-year-of-impact-for-macra/)** — Malawi Voice, 27 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">School connectivity under the Digital Malawi Acceleration Project</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Updated Project Information Document: Digital Malawi Acceleration Project (DMAP) (P505095), Additional Financing Request 1](https://documents1.worldbank.org/curated/en/099120926063587420/pdf/P505095-5ee41405-43b2-4deb-b09b-96a01b22effa.pdf)** — World Bank, 9 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Malawi: another $70 million to restore deferred digital investments](https://www.bifinances.com/en/actualites/malawi-dmap-additional-digital-financing-20261223)** — BiFinances, 27 December 2026
+
+IDA US$70m additional financing approved 23 December 2026 for 2,000 schools and 500 government sites.
 
 </div>
 
@@ -429,6 +517,28 @@ The World Food Programme advertised a consultancy on 14 December 2026 to link Ma
 **[Malawi’s Nzika digital ID bounced at the bank](https://malawi24.com/2026/11/09/malawis-nzika-digital-id-bounced-at-the-bank/)** — Malawi24, 9 November 2026
 
 Some Malawian banks are refusing the Nzika digital ID wallet, Zodiak Online reported on 9 November 2026. The wallet launched on 16 September 2026. The Bankers Association of Malawi says it is still a pilot with one bank. The National Registration Bureau promised it the card's validity but set no compliance deadline.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated Digital ID and CRVS (acceleration project)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Updated Project Information Document: Digital Malawi Acceleration Project (DMAP) (P505095), Additional Financing Request 1](https://documents1.worldbank.org/curated/en/099120926063587420/pdf/P505095-5ee41405-43b2-4deb-b09b-96a01b22effa.pdf)** — World Bank, 9 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Malawi: another $70 million to restore deferred digital investments](https://www.bifinances.com/en/actualites/malawi-dmap-additional-digital-financing-20261223)** — BiFinances, 27 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
@@ -636,6 +746,20 @@ Malawi's Ministry of Lands, Housing and Urban Development has digitised 1.7 mill
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Addressing System Project</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[2026/2027: A YEAR OF IMPACT FOR MACRA](https://www.malawivoice.com/2026/12/27/2026-2027-a-year-of-impact-for-macra/)** — Malawi Voice, 27 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -725,6 +849,20 @@ Malawi is seeking a supplier for an open-source dashboard to monitor its food sy
 **[PSRIMS Public Portal | Malawi Public Sector Reform Progress](https://reforms.gov.mw/)** — Public Sector Reform Management Department, Malawi, 12 December 2026
 
 Malawi publishes ministries' reform results on a public portal. As updated on 12 December 2026, only one of 93 had a published figure for the third quarter of 2026, and 24 for any of the first three quarters.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Postal Regulatory Monitoring System (Track and Trace)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[2026/2027: A YEAR OF IMPACT FOR MACRA](https://www.malawivoice.com/2026/12/27/2026-2027-a-year-of-impact-for-macra/)** — Malawi Voice, 27 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -833,6 +971,48 @@ Malawi's immigration department is clearing passport applications dating back to
 **[K3 billion for Microsoft licences, K2 billion to track cars: Inside Ace Holdings’ K9 billion ESCOM deals](https://malawi24.com/2026/12/23/escom-ace-holdings-microsoft-licences/)** — Malawi24, 23 December 2026
 
 Malawi's state power supplier ESCOM named Ace Holdings preferred bidder for about K6 billion of Microsoft licences and network systems. Its notice of 12 December 2026 gives no licence numbers or terms, Malawi24 reported.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Content Delivery and Monetization Platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[2026/2027: A YEAR OF IMPACT FOR MACRA](https://www.malawivoice.com/2026/12/27/2026-2027-a-year-of-impact-for-macra/)** — Malawi Voice, 27 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Smart Parcel Locker project</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[2026/2027: A YEAR OF IMPACT FOR MACRA](https://www.malawivoice.com/2026/12/27/2026-2027-a-year-of-impact-for-macra/)** — Malawi Voice, 27 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">New passport issuance system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Immigration promises better services in 2027](https://malawi24.com/2026/12/28/immigration-promises-better-services-in-2027/)** — Malawi24, 28 December 2026
+
+Director General pledges to end passport queues by end-2027; says 100,000 booklets a year is too few.
 
 </div>
 
@@ -988,6 +1168,28 @@ Malawi's government has commissioned a forensic audit of the Mvera Smart City pr
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Acceleration project grants for tech hubs and digital start-ups</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Updated Project Information Document: Digital Malawi Acceleration Project (DMAP) (P505095), Additional Financing Request 1](https://documents1.worldbank.org/curated/en/099120926063587420/pdf/P505095-5ee41405-43b2-4deb-b09b-96a01b22effa.pdf)** — World Bank, 9 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Malawi: another $70 million to restore deferred digital investments](https://www.bifinances.com/en/actualites/malawi-dmap-additional-digital-financing-20261223)** — BiFinances, 27 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Global Innovation Index position</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -1051,6 +1253,20 @@ MHUB graduated 40 youth leaders from the third cohort of its Going Beyond progra
 **[AI powers special needs education](https://times.mw/ai-powers-special-needs-education/)** — The Times Group, 18 December 2026
 
 Summarised under [AI](#ai).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Connect-a-School ICT laboratories (Universal Service Fund)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[2026/2027: A YEAR OF IMPACT FOR MACRA](https://www.malawivoice.com/2026/12/27/2026-2027-a-year-of-impact-for-macra/)** — Malawi Voice, 27 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -1155,6 +1371,20 @@ Summarised under [National statistics](#national-statistics).
 **[From workshops to pipelines: Southern Africa advances the use of mobile phone data for official statistics](https://blogs.worldbank.org/en/opendata/from-workshops-to-pipelines--southern-africa-advances-the-use-of)** — World Bank, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/STP/STP-monthly.html" title="STP">São Tomé</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
 Six southern African countries drew up 12-month plans to use mobile phone data in official statistics, the World Bank reports. The plans, made at an October 2026 workshop in Gaborone, include finalising data access agreements with mobile operators. Several countries had already tabled drafts.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fourth National ICT Survey</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[2026/2027: A YEAR OF IMPACT FOR MACRA](https://www.malawivoice.com/2026/12/27/2026-2027-a-year-of-impact-for-macra/)** — Malawi Voice, 27 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 

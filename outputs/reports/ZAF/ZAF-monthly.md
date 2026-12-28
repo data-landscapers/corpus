@@ -1,11 +1,11 @@
 ---
 title: South Africa — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: ZAF
-ledger_rows: 203
+ledger_rows: 204
 not_held: 14
-record: 9cefa249ab7c
+record: 6d86fcf009f9
 ---
 
 # News, Nov – Dec 2026
@@ -675,6 +675,36 @@ The South African Reserve Bank, the Financial Sector Conduct Authority and the P
 **[Financial sector Authorities consult on governance and regulatory considerations for artificial intelligence (AI) in the sector](https://www.resbank.co.za/en/home/publications/publication-detail-pages/media-releases/2026/ai-discussion-paper-release)** — South African Reserve Bank, 1 December 2026
 
 The Financial Sector Conduct Authority, the Prudential Authority and the South African Reserve Bank published a discussion paper on AI governance in the financial sector on 1 December 2026. It sets out eleven considerations, including a three-tier risk classification. Written comment is due by 26 February 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Crypto-Asset Reporting Framework (CARF) regulations and exchange commitment</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Draft Regulations for the reporting by crypto-asset service providers of information relating to domestic reportable crypto-asset users (Domestic CARF)](https://www.sars.gov.za/wp-content/uploads/Legal/Drafts/Legal-LPrep-Draft-2026-57-TAA_Draft-Domestic-CARF-Regs_For-Comments-4-December-2026.pdf)** — South African Revenue Service, 4 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Jurisdictions committed to implement the Crypto-Asset Reporting Framework (CARF)](https://www.oecd.org/content/dam/oecd/en/networks/global-forum-tax-transparency/commitments-carf.pdf)** — OECD Global Forum on Transparency and Exchange of Information for Tax Purposes, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Global Forum list of CARF first exchanges: South Africa and Uganda 2027; Kenya, Nigeria, Mauritius, Seychelles 2028.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Crypto tax authorities to start sharing 2026 trading records in 2027](https://crypto.news/79-jurisdictions-share-crypto-tax-data-2027/)** — crypto.news, 27 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Uganda and South Africa due to exchange crypto tax data in 2027, Kenya in 2028, per OECD list.
 
 </div>
 
@@ -3279,6 +3309,14 @@ South Africa's Ministry of Higher Education and Training announced that Deputy M
 **[Soweto college opens a centre for practical AI and digital training](https://techacrossafrica.com/2026/12/14/soweto-college-opens-a-centre-for-practical-ai-and-digital-training/)** — Tech Across Africa, 14 December 2026
 
 South Africa's first Google Innovation Centre opened on 4 December 2026 at a technical college campus in Soweto. It follows a March agreement between Google and the higher education department on AI and digital skills.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[South Africa looks to business partnerships to improve skills training](https://insidemetros.co.za/2026/12/27/south-africa-looks-to-business-partnerships-to-improve-skills-training/)** — Inside Metros, 27 December 2026
+
+Cassim: 10,000 Google certificates committed; labs planned in Eastern Cape, KwaZulu-Natal, Limpopo.
 
 </div>
 
