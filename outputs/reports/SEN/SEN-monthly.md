@@ -1,11 +1,11 @@
 ---
 title: Senegal — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: SEN
 ledger_rows: 133
 not_held: 2
-record: e2cb5748e504
+record: 91372a432200
 ---
 
 # News, Nov – Dec 2026
@@ -177,6 +177,22 @@ Senegal's draft tax code would levy a 3% digital services tax on non-resident fi
 **[Sénégal : réforme fiscale et digitalisation des impôts](https://www.financialafrik.com/2026/12/24/senegal-digitalisation-reforme-fiscale-transformation-economique/)** — Financial Afrik, 24 December 2026
 
 Senegal's draft General Tax Code was due before the National Assembly on 28 December 2026 and was not yet in force. It would cover digital business by foreign firms with a significant economic presence.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Code général des impôts : le texte renvoyé en commission parlementaire pour un examen approfondi](https://aps.sn/code-general-des-impots-le-texte-renvoye-en-commission-parlementaire-pour-un-examen-approfondi/)** — Agence de Presse Sénégalaise (APS), 28 December 2026
+
+Minister invokes Article 84 to return rejected tax code to finance committee for further assessment.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Senegal Plans 3% Digital Services Tax on Foreign Tech Companies](https://www.ecofinagency.com/news-digital/2812-62130-senegal-plans-3-digital-services-tax-on-foreign-tech-companies)** — Ecofin Agency, 28 December 2026
+
+3% digital services tax above CFA50m or 1,000 users; 1% withholding on platform drivers.
 
 </div>
 

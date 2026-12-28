@@ -1,11 +1,11 @@
 ---
 title: Djibouti — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: DJI
 ledger_rows: 50
 not_held: 9
-record: 9d26146f2998
+record: cba80f59ea3f
 ---
 
 # News, Nov – Dec 2026
@@ -610,9 +610,25 @@ Djibouti will host the second African Forum of Official Gazettes on 16 and 17 De
 
 <div class="bulletin-item" markdown="1">
 
+**[Forum africain des Journaux officiels : Une deuxième édition tournée vers l’avenir numérique](https://www.lanation.dj/forum-africain-des-journaux-officiels-une-deuxieme-edition-tournee-vers-lavenir-numerique/)** — La Nation (Djibouti), 17 December 2026
+
+Djibouti opens second African Official Gazettes Forum, with AI, sovereignty and a continental network on the table.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[Les citoyens africains doivent avoir accès à leur droit](https://magazinedelafrique.com/politique/les-citoyens-africains-doivent-avoir-acces-a-leur-droit/)** — New African - le Magazine de L'Afrique, 21 December 2026
 
 Thirty countries attended the second African forum of official gazettes on 16 and 17 December 2026, hosted by Djibouti. In an interview, Djibouti's government secretary general discusses a proposed common charter and the role of AI. A Djiboutian platform for legal notices is planned for early 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Djibouti souhaite consolider un cadre continental pour les journaux officiels](https://magazinedelafrique.com/politique/djibouti-souhaite-consolider-un-cadre-continental-pour-les-journaux-officiels/)** — New African Le Magazine de l'Afrique, 28 December 2026
+
+98,000 gazette texts searchable from 31 December; procurement bulletin due mid-2028, charter signature hoped in 2027.
 
 </div>
 
@@ -677,6 +693,14 @@ Summarised under [AI](#ai).
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[Les citoyens africains doivent avoir accès à leur droit](https://magazinedelafrique.com/politique/les-citoyens-africains-doivent-avoir-acces-a-leur-droit/)** — New African - le Magazine de L'Afrique, 21 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Djibouti souhaite consolider un cadre continental pour les journaux officiels](https://magazinedelafrique.com/politique/djibouti-souhaite-consolider-un-cadre-continental-pour-les-journaux-officiels/)** — New African Le Magazine de l'Afrique, 28 December 2026
 
 Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 

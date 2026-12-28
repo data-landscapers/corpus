@@ -1,11 +1,11 @@
 ---
 title: Congo — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: COG
-ledger_rows: 37
+ledger_rows: 39
 not_held: 6
-record: 77832dbcf1fa
+record: 8a13772111fb
 ---
 
 # News, Nov – Dec 2026
@@ -319,6 +319,8 @@ Congo's national information security agency ANSSI formed a Cyber Team Congo, re
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sectoral-management-information-systems">Sectoral management information systems</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
 
@@ -443,6 +445,22 @@ On 19 December 2026 the outgoing head of the Republic of the Congo's road transp
 **[Lancement officiel du Répertoire national des sûretés mobilières (RNSM)](https://www.finances.gouv.cg/fr/articles/lancement-officiel-du-r%C3%A9pertoire-national-des-s%C3%BBret%C3%A9s-mobili%C3%A8res-rnsm)** — Ministère des finances, du budget et du portefeuille public (Congo), 22 December 2026
 
 Congo launched an online national register of movable securities on 22 December 2026. The national economic and financial committee runs it. Banks and microfinance firms have six months to register their existing securities.
+
+</div>
+
+</div>
+
+### Sectoral management information systems
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National electronic logistics management information system (eSIGL)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CONGO : LE MINISTÈRE DE LA SANTÉ ET DE LA POPULATION RENFORCE LA FIABILITÉ DES DONNÉES SUR LA GESTION DES PRODUITS DE SANTÉ À TRAVERS UNE ÉVALUATION NATIONALE DU SYSTÈME mSUPPLY](https://sante.gouv.cg/congo-le-ministere-de-la-sante-et-de-la-population-renforce-la-fiabilite-des-donnees-sur-la-gestion-des-produits-de-sante-a-travers-une-evaluation-nationale-du-systeme-msupply/)** — Ministère de la Santé et de la Population (Congo), 26 December 2026
+
+National check of mSupply stock data at 31 facilities; roadmap to drop paper records.
 
 </div>
 
@@ -637,6 +655,20 @@ The association EF2C said it had taught more than 420 pupils at two Brazzaville 
 **[Congo/Emploi : Le gouvernement lance un programme pour former un million de jeunes en cinq ans](https://www.aci.cg/congo-emploi-le-gouvernement-lance-un-programme-pour-former-un-million-de-jeunes-en-cinq-ans/)** — Agence Congolaise d'information, 3 November 2026
 
 The Congolese employment ministry presented a five-year youth skills programme in Brazzaville on 3 November 2026. It aims to train one million people aged 16 to 35 in all 15 departments. Digital trades are among the priorities, and agreements with MTN Congo were announced.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fonea and Congo Digital Services training course</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Congo/Formation : Le Fonea lance la formation de 20 jeunes aux métiers du secteur tertiaire](https://www.aci.cg/congo-formation-le-fonea-lance-la-formation-de-20-jeunes-aux-metiers-du-secteur-tertiaire/)** — Agence Congolaise d'Information, 28 December 2026
+
+Six-month course for 20 young Congolese, half in web and mobile development; co-funded with Congo Digital Services.
 
 </div>
 
