@@ -1,12 +1,12 @@
 ---
 title: Cameroon: status report
-compiled: 2026-12-27
+compiled: 2026-12-28
 place: CMR
 region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 8
-sources_cited: 316
+sources_cited: 317
 sections_written: 39
 not_established: 1
 acquire_lines: 59
@@ -117,7 +117,7 @@ In all, 128 commitments from 36 financiers are on the record between 2015 and 20
 ### Connectivity
 <!-- infra.connect -->
 
-[A decree of 6 March 2026 authorised a China Exim Bank loan of about 108 billion FCFA](https://leconomie.info/extension-du-reseau-de-fibre-optique-le-cameroun-sendette-a-hauteur-de-108-milliards-de-fcfa-aupres-de-la-chine/) to finance Phase IV of the national fibre-optic network. [Camtel announced on 16 November 2026 that Phase IV had been launched, to run three years at a cost of CFA148 billion including taxes](https://www.businessincameroon.com/telecom/1711-17202-camtel-unveils-cfa148-billion-fiber-network-project-with-funding-details-still-unclear), without saying how the rest beyond the loan is financed. Phase IV [could add some 4,000 km](https://itweb.africa/article/cameroon-seeks-195-million-to-expand-optic-fibre-backbone/WnxpEv4Y28g7V8XL) to a Camtel backbone [put at over 15,000 km](https://newswatchcameroon.com/cameroon-starlink-licensing-stalls-over-security-sovereignty-concerns/) (July 2026). [Camtel holds 2.67% of the mobile market against Orange's 50.08% and MTN's 47.2%](https://itweb.africa/article/camtel-launches-tender-for-23-million-sims/6GxRKqYQwWZqb3Wj) (March 2026).
+[A decree of 6 March 2026 authorised a China Exim Bank loan of about 108 billion FCFA](https://leconomie.info/extension-du-reseau-de-fibre-optique-le-cameroun-sendette-a-hauteur-de-108-milliards-de-fcfa-aupres-de-la-chine/) to finance Phase IV of the national fibre-optic network. [Camtel announced on 16 November 2026 that Phase IV had been launched, to run three years at a cost of CFA148 billion including taxes](https://www.businessincameroon.com/telecom/1711-17202-camtel-unveils-cfa148-billion-fiber-network-project-with-funding-details-still-unclear), without saying how the rest beyond the loan is financed. Phase IV [could add some 4,000 km](https://itweb.africa/article/cameroon-seeks-195-million-to-expand-optic-fibre-backbone/WnxpEv4Y28g7V8XL) to a Camtel backbone [put at over 15,000 km](https://newswatchcameroon.com/cameroon-starlink-licensing-stalls-over-security-sovereignty-concerns/) (July 2026). [The planning ministry's December 2025 review put all fibre laid at 24,000 km, up from 23,000 km in 2020 and short of a 25,000 km target for 2025](https://minepat.gov.cm/download/rapport-devaluation-a-mi-parcours-de-la-snd30_francais-2/). [Camtel holds 2.67% of the mobile market against Orange's 50.08% and MTN's 47.2%](https://itweb.africa/article/camtel-launches-tender-for-23-million-sims/6GxRKqYQwWZqb3Wj) (March 2026).
 
 [The regulator counted 39.9 million active mobile subscriptions in 2025, against 20.7 million in 2021](https://www.investiraucameroun.com/telecom/3011-24206-telecoms-l-art-adopte-un-plan-de-420-6-milliards-de-fcfa-pour-renforcer-la-regulation-du-secteur-d-ici-2030). [About 75% of the population lives under a 3G or better signal](https://datahub.itu.int/data/?e=CMR&i=100095&v=chart) (2023). [41.9% of people used the internet](https://tradingeconomics.com/cameroon/individuals-using-the-internet-percent-of-population-wb-data.html) (2023). Camtel [operated around 180,000 fibre ports and offered 4G in more than 160 municipalities](https://techafricanews.com/2025/09/02/cameroons-camtel-expands-fiber-network-and-fixed-telephony-services/) (September 2025). On the Ibrahim Index, [Internet rose 5.6 points over 2016-2025 to 32.6 out of 100](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-cm_EN.pdf), joint 29th of 54. Over the same decade rated public satisfaction with infrastructure fell 8.2 points to 17.7.
 

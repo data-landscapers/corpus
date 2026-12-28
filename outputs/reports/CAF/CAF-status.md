@@ -1,12 +1,12 @@
 ---
 title: Central African Republic: status report
-compiled: 2026-12-27
+compiled: 2026-12-28
 place: CAF
 region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-26
 intersections_read: 6
-sources_cited: 199
+sources_cited: 201
 sections_written: 39
 not_established: 1
 acquire_lines: 27
@@ -29,7 +29,7 @@ acquire_lines: 27
 ### Legislation and regulation
 <!-- gov.legislate -->
 
-CIVICUS Monitor reported in October 2025 that [a press law of 26 May 2025 reintroduced criminal penalties for press offences and added measures against false information](https://monitor.civicus.org/explore/lespace_civique_sous_pression_a_lapproche_des_elections_de_decembre_2025_adoption_dune_loi_sur_la_protection_des_defenseurs_des_droits_humains/). [The World Bank counts the enactment of a cybersecurity law and a data protection law among the results of its Public Sector Digital Governance Project](https://documents1.worldbank.org/curated/en/099052925135520222/pdf/BOSIB-50d33b34-4918-409e-92f7-070a1773ac56.pdf) (May 2025). [At the project's appraisal in March 2022 the country had no comprehensive data protection body and neither cybersecurity nor cybercrime legislation](https://documents1.worldbank.org/curated/en/283361648600399938/pdf/Central-African-Republic-Public-Sector-Digital-Governance-Project.pdf). [Loi 25.0016 of 23 December 2025 enacted a 253-article public procurement code, in force from promulgation](https://www.finances.gouv.cf/sites/default/files/2025-12/LOI%20PORTANT%20CODE%20DE%20LA%20COMMANDE%20PUBLIQUE.pdf). [It lets bids be sent electronically and leaves a phased digitalisation of procurement to a decree](https://www.finances.gouv.cf/sites/default/files/2025-12/LOI%20PORTANT%20CODE%20DE%20LA%20COMMANDE%20PUBLIQUE.pdf). [Its implementing texts were drafted at a workshop in Boali in February 2026](https://legardienmedias.overblog.fr/2026/02/rca-atelier-de-redaction-des-textes-d-application-de-la-loi-portant-code-de-commande-publique-en-republique-centrafricaine-un-pas-decisif-vers-la-modernisation-des-pratiques-de-passation-des-marches-publics.html).
+CIVICUS Monitor reported in October 2025 that [a press law of 26 May 2025 reintroduced criminal penalties for press offences and added measures against false information](https://monitor.civicus.org/explore/lespace_civique_sous_pression_a_lapproche_des_elections_de_decembre_2025_adoption_dune_loi_sur_la_protection_des_defenseurs_des_droits_humains/). [The World Bank counts the enactment of a cybersecurity law and a data protection law among the results of its Public Sector Digital Governance Project](https://documents1.worldbank.org/curated/en/099052925135520222/pdf/BOSIB-50d33b34-4918-409e-92f7-070a1773ac56.pdf) (May 2025). [In 2026 a further package of digital-sector laws and decrees was being adopted, World Bank terms of reference say](https://wbgeprocure-rfxnow.worldbank.org/rfxnow/waffle/upload/advertisementAttachment/796498/file.html). [At the project's appraisal in March 2022 the country had no comprehensive data protection body and neither cybersecurity nor cybercrime legislation](https://documents1.worldbank.org/curated/en/283361648600399938/pdf/Central-African-Republic-Public-Sector-Digital-Governance-Project.pdf). [Loi 25.0016 of 23 December 2025 enacted a 253-article public procurement code, in force from promulgation](https://www.finances.gouv.cf/sites/default/files/2025-12/LOI%20PORTANT%20CODE%20DE%20LA%20COMMANDE%20PUBLIQUE.pdf). [It lets bids be sent electronically and leaves a phased digitalisation of procurement to a decree](https://www.finances.gouv.cf/sites/default/files/2025-12/LOI%20PORTANT%20CODE%20DE%20LA%20COMMANDE%20PUBLIQUE.pdf). [Its implementing texts were drafted at a workshop in Boali in February 2026](https://legardienmedias.overblog.fr/2026/02/rca-atelier-de-redaction-des-textes-d-application-de-la-loi-portant-code-de-commande-publique-en-republique-centrafricaine-un-pas-decisif-vers-la-modernisation-des-pratiques-de-passation-des-marches-publics.html).
 
 [Loi 23.008 of 19 June 2023 created the Agence Centrafricaine de Développement du Digital as a public industrial and commercial body under the digital ministry](https://menpt.cf/documents/telecoms/Loi%2023.008-portant-creation-ACDD.pdf). [Décret 23.276 of 17 November 2023 approved its statutes](https://acdd.gouv.cf/documents/decret-23-276-statuts-acdd.pdf). [Décret 25.104 of 9 April 2025 gave the Presidency a seat on its board in place of the commerce ministry](https://acdd.gouv.cf/documents/decret-25-104-modification-statuts-acdd.pdf).
 
@@ -368,6 +368,8 @@ Across the 23 data categories Open Data Watch assessed in 2024, the average open
 
 ### US / hyperscaler activities
 <!-- geopol.usa -->
+
+[In December 2026 the US Congress passed a bill requiring companies headquartered in the Central African Republic and seven other African countries to hold a US licence to rent advanced AI chips through the cloud](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [The rule would apply above a computing threshold the US Commerce Department has still to set](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [Buying the chips has required a licence since 2023](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [On 24 December the US president said he would sign the bill](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/).
 
 [On 18 September 2025 the US firm Greenline Technologies was awarded the privatisation of the state operator SOCATEL, under a memorandum signed in Casablanca](https://greenline-tech.com/news/Greenline-Technologies-Awarded-Landmark-Privatization-of-SOCATEL-in-the-Central-African-Republic). [The memorandum promises a Tier 3 data centre and a national connectivity network, announced at US$150 million](https://greenline-tech.com/news/Greenline-Technologies-Awarded-Landmark-Privatization-of-SOCATEL-in-the-Central-African-Republic) (September 2025). [The revival entered an operational phase on 16 July 2026 with the underlying agreements still unfinalised](https://www.agenceecofin.com/actualites-numerique/1707-140264-centrafrique-une-nouvelle-tentative-de-relance-de-socatel-chiffree-a-150-millions-usd).
 
