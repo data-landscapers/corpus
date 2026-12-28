@@ -1,11 +1,11 @@
 ---
 title: Libya — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: LBY
-ledger_rows: 66
+ledger_rows: 72
 not_held: 3
-record: dfafa6731198
+record: 6f88f2d855b5
 ---
 
 # News, Nov – Dec 2026
@@ -26,6 +26,8 @@ record: dfafa6731198
 <a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geopolitics">Geopolitics</a>
 </nav>
 
 ## Governance
@@ -267,6 +269,20 @@ Libya's Telecommunications Holding Company inaugurated the Medusa international 
 **[دخول خط اتصالات جديد الخدمة في غات](https://alwasat.ly/news/488194)** — Alwasat (Bawabat Al-Wasat), 11 December 2026
 
 The municipality of Ghat in Libya announced on 11 December 2026 that a new fibre line was in service. Network teams had rerouted the cable.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fibre link to the Chadian border</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fibre optique : le Tchad renforce son maillage numérique et ouvre une liaison vers la Libye](https://lendjampost.com/fibre-optique-le-tchad-renforce-son-maillage-numerique-et-ouvre-une-liaison-vers-la-libye/)** — Le N'Djam Post, 28 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
+
+Fibre commissioned at Amdjarass and works begun on a cross-border link to Koufra, Libya.
 
 </div>
 
@@ -554,6 +570,20 @@ Masarat FinTech says more than 2.5 million Libyan bank customers can now use its
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Libya Post financial wallet</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[بريد ليبيا يطلق خدمات رقمية وطابعاً بريدياً خلال منتداه الثاني للتحول الرقمي](https://lana.gov.ly/post.php?id=373143&lang=ar)** — Libyan News Agency (LANA), 28 December 2026
+
+Wallet, national address platform, parcel tracking and courier app launched in Tripoli.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -665,6 +695,20 @@ Libya's Dawlati portal recorded 130,968 activated accounts and 200,178 civil cer
 **[بحث إطلاق مشروع وطني لإنشاء منظومة لتسجيل الأعمال الفنية](https://lana.gov.ly/post.php?id=372433&lang=ar)** — Libyan News Agency (LANA), 18 December 2026
 
 The culture minister in Libya's Government of National Unity discussed a national registration system for artworks with artists on 17 December 2026. The proposal includes a database of artists and their work, to prove ownership and curb unauthorised use.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National postal addressing</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[بريد ليبيا يطلق خدمات رقمية وطابعاً بريدياً خلال منتداه الثاني للتحول الرقمي](https://lana.gov.ly/post.php?id=373143&lang=ar)** — Libyan News Agency (LANA), 28 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
@@ -936,6 +980,42 @@ Tripoli's security directorate reviewed preparations for Aman, a platform for ac
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[أمن طرابلس تعلن عن قرب إطلاق منصة (آمن ..صور وأبعث) لربط المواطن بالخدمات الأمنية عبر الهاتف](https://lana.gov.ly/post.php?id=373133&lang=ar)** — Libyan News Agency (LANA), 28 December 2026
+
+Bilingual Android and iOS app for reports, emergency help and traffic fines announced as coming soon.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Unified Tax System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مصلحة الضرائب تستعرض تطور منظومتها الرقمية](https://www.lananews.com/ar/?p=523256)** — Al-Anba Libya, 27 December 2026
+
+E-documents up from 2,117 (2024) to 112,501 (2026 to date); legal basis for e-signature and tax ID still missing.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Libya Post mail and parcel tracking platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[بريد ليبيا يطلق خدمات رقمية وطابعاً بريدياً خلال منتداه الثاني للتحول الرقمي](https://lana.gov.ly/post.php?id=373143&lang=ar)** — Libyan News Agency (LANA), 28 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
 </div>
 
 ## Technology
@@ -1179,6 +1259,36 @@ Libya's General Information Authority took part in the second Libyan Permanent E
 **[«العالمية للأرصاد الجوية» تعلن تركيب 5 محطات لتعزيز خدمات الطقس والإنذار المبكر في ليبيا](https://alwasat.ly/news/487680)** — Alwasat (Bawabat Al-Wasat), 7 December 2026
 
 The World Meteorological Organization announced a US$1.9 million project in Libya, funded by China's development cooperation agency. In 2027 and 2028 it is to install five automatic weather stations and 60 rain gauges. It will also build a national meteorological database and prepare an early-warning roadmap.
+
+</div>
+
+</div>
+
+## Geopolitics
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
+<a href="#us-hyperscaler-activities">US / hyperscaler activities</a>
+</nav>
+
+### US / hyperscaler activities
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Export Controls Modernization Act of 2026 (United States)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[S. 6088: Export Controls Modernization Act of 2026](https://www.govtrack.us/congress/bills/119/s6088/text/es)** — GovTrack.us (Government Publishing Office text), 20 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+The US Senate passed the Export Controls Modernization Act on 20 December 2026. The bill requires a licence to export advanced AI chips to countries of concern.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zimbabwe, Sudan and six other African countries may need a US licence for AI chips](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/)** — Innovation Village, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ERI/ERI-monthly.html" title="ERI">Eritrea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a>
+
+Eight African arms-embargo states' firms would need licences to rent AI chips by cloud once rules follow signing.
 
 </div>
 
