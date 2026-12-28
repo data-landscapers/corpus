@@ -1,12 +1,12 @@
 ---
 title: Sudan: status report
-compiled: 2026-12-27
+compiled: 2026-12-28
 place: SDN
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-25
 intersections_read: 7
-sources_cited: 268
+sources_cited: 269
 sections_written: 39
 not_established: 3
 acquire_lines: 49
@@ -322,6 +322,8 @@ Sudan's [Accountability & Transparency score fell 5.2 points over 2016–2025, t
 <!-- geopol.usa -->
 
 [In January 2021 the US Export-Import Bank and Sudan's government signed a memorandum for up to USD 1 billion in export financing](https://www.exim.gov/news/export-import-bank-united-states-and-government-sudan-sign-1-billion-memorandum-understanding). [Its sectors include 5G](https://www.exim.gov/news/export-import-bank-united-states-and-government-sudan-sign-1-billion-memorandum-understanding). No transaction under it has been found. No hyperscaler cloud region or government system on a US platform had been found either.
+
+[Since 2023 US Commerce Department rules have required a licence to export the most advanced artificial-intelligence chips to Sudan](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [Applications are reviewed under a presumption of denial](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [In December 2026 Congress passed a bill that would write the rule into law and require Sudanese companies to hold a licence to rent such chips through the cloud](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [The president said on 24 December 2026 that he would sign it](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/).
 
 ### China activities
 <!-- geopol.china -->
