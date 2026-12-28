@@ -1,11 +1,11 @@
 ---
 title: Tanzania — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: TZA
-ledger_rows: 103
-not_held: 4
-record: b803d11e85af
+ledger_rows: 105
+not_held: 2
+record: fac227c942b2
 ---
 
 # News, Nov – Dec 2026
@@ -771,6 +771,8 @@ Tanzania's police said on 24 December 2026 that they had closed 107 bank account
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#registries">Registries</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
@@ -1220,6 +1222,30 @@ The Bank of Tanzania ruled out extending the 31 December 2026 deadline for busin
 
 </div>
 
+### Registries
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">JamiiWezesha registration platform for small traders</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Watoa huduma za malazi, chakula na utalii wajengewa uwezo wa kutumia mifumo ya kidijitali kunufaika na AFCON 2027](https://www.mawasiliano.go.tz/news/watoa-huduma-za-malazi-chakula-na-utalii-wajengewa-uwezo-wa-kutumia-mifumo-ya-kidijitali-kunufaika-na-afcon-2027)** — Ministry of Communication and Information Technology (Tanzania), 24 November 2026
+
+NaPA address registration and Jamii Apps training for Dar es Salaam hospitality firms ahead of AFCON 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tanzania moves to digitise delivery of social welfare services](https://dailynews.co.tz/tanzania-moves-to-digitise-delivery-of-social-welfare-services/)** — Daily News (Tanzania), 28 December 2026
+
+JamiiWezesha and Jamii Jumuishi under test, linked to NIDA, BRELA, RITA and TAUSI.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -1273,6 +1299,14 @@ WHO's 2026 assessment gave Tanzania 93% for health information system maturity, 
 **[Attorney General launches digital systems and strategic documents toward the implementation of Vision 2050](https://www.oag.go.tz/news/attorney-general-launches-digital-systems-and-strategic-documents-toward-the-implementation-of-vision-2050)** — Office of the Attorney General (Tanzania), 27 November 2026
 
 Tanzania's Office of the Attorney General launched three items in Arusha on 26 November 2026. They are a Legal Sector Management Information System, an electronic library system and its 2026/27-2030/31 Strategic Plan. It also signed a memorandum of understanding with the Public Procurement Regulatory Authority. The memorandum covers oversight of public procurement.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digital shift set to reshape government legal services](https://dailynews.co.tz/digital-shift-set-to-reshape-government-legal-services/)** — Daily News (Tanzania), 26 December 2026
+
+Government legal platform has 11 modules; OAG keeps control in-house and leaves AI until files are digitised.
 
 </div>
 
@@ -1559,6 +1593,20 @@ Tanzania's water minister ordered the Tanga water authority to remove faulty pre
 **[Mfumo mpya kunasa madereva wanaosinzia, waliochoka](https://www.mwananchi.co.tz/mw/habari/kitaifa/mfumo-mpya-kunasa-madereva-wanaosinzia-waliochoka-11261590)** — Mwananchi, 26 December 2026
 
 Tanzania's land transport regulator brought a new vehicle tracking and monitoring system into use on 25 December 2026. It supports in-vehicle video that can detect tired or drowsy drivers, and links to police speed monitoring.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Jamii Jumuishi social welfare services system</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Tanzania moves to digitise delivery of social welfare services](https://dailynews.co.tz/tanzania-moves-to-digitise-delivery-of-social-welfare-services/)** — Daily News (Tanzania), 28 December 2026
+
+Summarised under [Registries](#registries).
 
 </div>
 
