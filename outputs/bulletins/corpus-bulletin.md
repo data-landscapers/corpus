@@ -3,7 +3,7 @@ type: bulletin
 title: Bulletin
 subtitle: Last updated 27-12-2026 at 21:26 — Covering sources published on 27 December 2026
 window_start: 2026-12-27
-window_end: 2026-12-27
+window_end: 2026-12-28
 items: 51
 collected_to: 2026-12-27 21:26
 compiled: 2026-12-27 21:41
@@ -74,7 +74,7 @@ compiled: 2026-12-27 21:41
 
 **[وزير الخارجية يعقد الاجتماع الأول لمجموعة العمل المعنية بملف الذكاء الاصطناعي](https://www.youm7.com/story/2026/12/27/وزير-الخارجية-يعقد-الاجتماع-الأول-لمجموعة-العمل-المعنية-بملف-الذكاء/7670927)** — Youm7, 27 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
 
-Egypt's foreign ministry held the first meeting of its artificial intelligence working group on 27 December 2026. The group is to build a single institutional position and train diplomats on AI governance, data protection and digital sovereignty. <span class="bulletin-item__also">*Also under [AI](#ai) and [Digital sovereignty](#digital-sovereignty).*</span>
+Egypt's foreign ministry held the first meeting of its artificial intelligence working group on 27 December 2026. The group is to build a single institutional position and train diplomats in AI policy and its applications. <span class="bulletin-item__also">*Also under [AI](#ai) and [Digital sovereignty](#digital-sovereignty).*</span>
 
 </div>
 
