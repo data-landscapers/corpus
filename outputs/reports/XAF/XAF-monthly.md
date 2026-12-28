@@ -1,11 +1,11 @@
 ---
 title: Africa — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: XAF
-ledger_rows: 239
+ledger_rows: 245
 not_held: 3
-record: 33e4141f2347
+record: 605658dbe13e
 ---
 
 # News, Nov – Dec 2026
@@ -1878,6 +1878,20 @@ Summarised under [Connectivity](#connectivity).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African villages connected by Eutelsat satellite access points</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[High Hopes: Advancing Africa's Satellite Ambitions](https://www.forbesafrica.com/current-affairs/2026/12/28/high-hopes-advancing-africas-satellite-ambitions)** — Forbes Africa, 28 December 2026
+
+18 African states have launched 69 satellites; Herotel to sell Amazon Leo, launch due 2027.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -1889,6 +1903,20 @@ Summarised under [Connectivity](#connectivity).
 **[Building Africa’s AI Infrastructure: Lessons from Lagos](https://www.undp.org/africa/blog/building-africas-ai-infrastructure-lessons-lagos)** — UNDP Regional Bureau for Africa, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a>
 
 UNDP has published lessons from a week of AI infrastructure training in Lagos for teams from seven African countries. It says power, cooling and skilled staff need attention alongside graphics processors.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African share of debt raised worldwide for AI data centres</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UAE Leads Middle East Push to Develop AI in Africa](https://gfmag.com/technology/uae-leads-middle-east-push-for-ai-in-africa/)** — Global Finance, 28 December 2026
+
+Africa gets about $1 of every $700 in AI data centre debt; about 10% of UAE $1bn AI fund reported deployed.
 
 </div>
 
@@ -2019,6 +2047,20 @@ AFRINIC's 2025 annual report puts member uptake of RPKI at 33.7% in the fourth q
 **[AFRINIC 102.224.0.0/12: Reserved IPv4 Block in Global Routing](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-reserved-ipv4-announced-record-reserved-tm401)** — BTW Media, 25 December 2026
 
 BTW Media revisits AFRINIC's notice of 9 March 2026 that parts of the reserved block 102.224.0.0/12 had been announced in global routing. It says AFRINIC's file of 24 December still lists the block as reserved.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Identity fraud rate and deepfake activity on Sumsub's platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Deepfake fraud expands despite declining fraud rates in African markets](https://businessamlive.com/deepfake-fraud-expands-despite-declining-fraud-rates-in-african-markets/)** — Business A.M., 27 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
+
+Sumsub 2026-2027: Algeria deepfakes up 1,205%, Nigeria 88% as its identity fraud rate falls 29%.
 
 </div>
 
@@ -2916,6 +2958,20 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AESPP Business Innovation Programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Startup Programme in Sub-Saharan Africa: AESPP Business Innovation Programme for Earth Observation Businesses](https://youthworkshub.org/47586)** — Youth Works Hub, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XSS" title="XSS">Sub-Saharan Africa</a>
+
+Ten firms get EUR 20,000 each and a year of mentoring; applications close 4 January 2027.
+
+</div>
+
+</div>
+
 ## Coordination and collaboration
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Coordination and collaboration">
@@ -2926,6 +2982,8 @@ Summarised under [Regional collaboration](#regional-collaboration).
 <a href="#us-hyperscaler-activities">US / hyperscaler activities</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#eu-activities">EU activities</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#gulfuae-activities">Gulf/UAE activities</a>
 </nav>
 
 ### ICT Industry
@@ -3181,6 +3239,22 @@ Germany's CDU/CSU-SPD coalition put a motion to the Bundestag asking the governm
 **[AU and EU agree on 7 initiatives on digital rights and AI](https://dig.watch/updates/au-and-eu-7-initiatives-digital-rights-and-ai)** — Digital Watch, 30 November 2026
 
 The African Union and the European Union agreed seven joint initiatives at their 21st Human Rights Dialogue in Addis Ababa on 24 November 2026. They cover digital rights, global AI governance and the Global Digital Compact. A communiqué of 26 November names AI, data protection, surveillance and internet shutdowns as concerns. The next dialogue is due in Brussels in 2027.
+
+</div>
+
+</div>
+
+### Gulf/UAE activities
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UAE AI for Development Initiative</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[UAE Leads Middle East Push to Develop AI in Africa](https://gfmag.com/technology/uae-leads-middle-east-push-for-ai-in-africa/)** — Global Finance, 28 December 2026
+
+Summarised under [Data Storage](#data-storage).
 
 </div>
 
@@ -4195,6 +4269,20 @@ Germany's DEG committed $20 million and Norfund $15 million to BluePeak's second
 **[The money, exits and rules that will test African tech in 2027](https://techcabal.com/2026/12/21/africa-tech-acquisition-wave-in-2027/)** — TechCabal, 21 December 2026
 
 TechCabal set out ten questions for African technology in 2027. They cover capital, company sales and policy. It cites its own research on early-stage startups. They raised $9 million in the first half of 2026, down from $25 million a year earlier.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African start-up funding rounds led by development finance institutions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Development Banks are now leading African startup funding rounds](https://thecondia.com/insight/development-banks-african-startup-funding/)** — Condia, 27 December 2026
+
+DFIs led 32 African startup rounds worth USD 854M in 2026, 26% of funding, up from 3% in 2022.
 
 </div>
 

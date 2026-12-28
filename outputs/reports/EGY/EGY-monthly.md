@@ -1,11 +1,11 @@
 ---
 title: Egypt — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: EGY
-ledger_rows: 182
-not_held: 27
-record: 74a447828cfe
+ledger_rows: 188
+not_held: 26
+record: 01b40d91edf4
 ---
 
 # News, Nov – Dec 2026
@@ -2190,6 +2190,34 @@ Egypt's Public Prosecution is to send traffic clearance certificates electronica
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Local development and environment ministry electronic portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[اجتماع لمتابعة مشروعات التحول الرقمي وحوكمة الأداء والخدمات بوزارة التنمية المحلية والبيئة والمحافظات](https://www.almasryalyoum.com/news/details/4450670)** — Al-Masry Al-Youm, 28 December 2026
+
+Local development minister reviews email security checks, e-correspondence and a new portal.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Misr Services Centres</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير التخطيط والتنمية الاقتصادية يتفقد مركز خدمات مصر بالمقطم في زيارة مفاجئة](https://mped.gov.eg/singlenews?id=7373&lang=ar)** — Ministry of Planning and Economic Development (Egypt), 28 December 2026
+
+Misr Services Centres offer about 150 services at four sites and have completed 630,698 transactions.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -2197,6 +2225,34 @@ Egypt's Public Prosecution is to send traffic clearance certificates electronica
 </nav>
 
 ### Digitalisation of sub-national government
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Local technology service centres</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الإدارة المحلية الذكية في مصر: من رقمنة الخدمات إلى حوكمة صنع القرار القائم على البيانات (موجز سياسات)](https://repository.inp.edu.eg/items/07914859-1781-4c08-a68b-9c5d857462b0)** — معهد التخطيط القومي (Institute of National Planning), 1 November 2026
+
+INP Egypt policy brief on data-based local government: national data-governance body and shared standards.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Unified localities app</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[الإدارة المحلية الذكية في مصر: من رقمنة الخدمات إلى حوكمة صنع القرار القائم على البيانات (موجز سياسات)](https://repository.inp.edu.eg/items/07914859-1781-4c08-a68b-9c5d857462b0)** — معهد التخطيط القومي (Institute of National Planning), 1 November 2026
+
+Summarised under [Digitalisation of sub-national government](#digitalisation-of-sub-national-government).
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2520,7 +2576,7 @@ An Egyptian parliamentary committee has approved a proposal to study an AI platf
 
 **[وزير الخارجية يعقد الاجتماع الأول لمجموعة العمل المعنية بملف الذكاء الاصطناعي](https://www.youm7.com/story/2026/12/27/وزير-الخارجية-يعقد-الاجتماع-الأول-لمجموعة-العمل-المعنية-بملف-الذكاء/7670927)** — Youm7, 27 December 2026
 
-Egypt's foreign ministry held the first meeting of its artificial intelligence working group on 27 December 2026. The group is to build a single institutional position and train diplomats on AI governance, data protection and digital sovereignty.
+Egypt's foreign ministry held the first meeting of its artificial intelligence working group on 27 December 2026. The group is to build a single institutional position and train diplomats in AI policy and its applications.
 
 </div>
 
@@ -3093,6 +3149,34 @@ Egyptian National Railways opened online and app booking in December 2026 to pas
 </nav>
 
 ### Geospatial data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Atlas of Egyptian Sustainable Cities</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[الإدارة المحلية الذكية في مصر: من رقمنة الخدمات إلى حوكمة صنع القرار القائم على البيانات (موجز سياسات)](https://repository.inp.edu.eg/items/07914859-1781-4c08-a68b-9c5d857462b0)** — معهد التخطيط القومي (Institute of National Planning), 1 November 2026
+
+Summarised under [Digitalisation of sub-national government](#digitalisation-of-sub-national-government).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Unified state base map</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[الإدارة المحلية الذكية في مصر: من رقمنة الخدمات إلى حوكمة صنع القرار القائم على البيانات (موجز سياسات)](https://repository.inp.edu.eg/items/07914859-1781-4c08-a68b-9c5d857462b0)** — معهد التخطيط القومي (Institute of National Planning), 1 November 2026
+
+Summarised under [Digitalisation of sub-national government](#digitalisation-of-sub-national-government).
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 

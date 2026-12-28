@@ -1,11 +1,11 @@
 ---
 title: Algeria — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: DZA
-ledger_rows: 91
+ledger_rows: 94
 not_held: 6
-record: 5f4b881593f9
+record: 3ea957990719
 ---
 
 # News, Nov – Dec 2026
@@ -1108,6 +1108,34 @@ Algeria's water ministry plans to extend SCADA remote supervision across hydraul
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">E-Tadkik energy-sector database and ATTAD application</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[عجال يتابع رقمنة قطاع الطاقة وملفات تقنية مرتبطة بالأنابيب](https://www.aljazairalyoum.dz/%d8%b9%d8%ac%d8%a7%d9%84-%d9%8a%d8%aa%d8%a7%d8%a8%d8%b9-%d8%b1%d9%82%d9%85%d9%86%d8%a9-%d9%82%d8%b7%d8%a7%d8%b9-%d8%a7%d9%84%d8%b7%d8%a7%d9%82%d8%a9-%d9%88%d9%85%d9%84%d9%81%d8%a7%d8%aa-%d8%aa%d9%82/)** — Al Djazair Al Youm, 27 December 2026
+
+Energy ministry reviews progress on the E-Tadkik database and ATTAD application.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Health patient-transfer platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزارة الصحة تعتمد التحويل الإلكتروني للمرضى بين المؤسسات الصحية](https://www.aljazairalyoum.dz/%d9%88%d8%b2%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%b5%d8%ad%d8%a9-%d8%aa%d8%b9%d8%aa%d9%85%d8%af-%d8%a7%d9%84%d8%aa%d8%ad%d9%88%d9%8a%d9%84-%d8%a7%d9%84%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a/)** — Al Djazair Al Youm, 27 December 2026
+
+Ministry instruction makes the electronic medical record the single route for inter-hospital patient transfers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">National pregnancy follow-up record and Hamli DZ app</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1349,6 +1377,28 @@ Algeria's health minister installed a National Commission on Artificial Intellig
 **[Lancement prochain de cinq programmes de recherche répondant aux priorités nationales](https://news.radioalgerie.dz/fr/node/101269)** — Radio Algérienne, 13 December 2026
 
 Algeria's higher education and research minister announced five national research programmes in December 2026, including cybersecurity and artificial intelligence. He also said a local biometric chip project was nearly 40% complete.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MobilisCare subscriber app (Mobilis)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MobilisCare : Maîtrise technique, vigilance, réactivité](https://new.horizons.dz/nationale/mobiliscare-maitrise-technique-vigilance-reactivite)** — Horizons, 28 December 2026
+
+Mobilis engineers describe the Algerian-built MobilisCare app, hosted on Algerian servers.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[حلـول مبتكــرة.. و”مناعة رقمية” بعقول جزائرية](https://www.ech-chaab.com/2026/12/28/%D8%AD%D9%84%D9%80%D9%88%D9%84-%D9%85%D8%A8%D8%AA%D9%83%D9%80%D9%80%D8%B1%D8%A9-%D9%88%D9%85%D9%86%D8%A7%D8%B9%D8%A9-%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D8%A8%D8%B9%D9%82/)** — Ech-Chaab, 28 December 2026
+
+Mobilis reports MobilisCare past 2 million active users and runs a DZD 1 million bug-bounty challenge.
 
 </div>
 
