@@ -1,6 +1,6 @@
 ---
 title: Chad: finance
-compiled: 2026-12-20
+compiled: 2026-12-28
 place: TCD
 ---
 
@@ -12,8 +12,8 @@ place: TCD
 <tr><th scope="row">Connectivity</th><td class="num">249</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">249</td></tr>
 <tr><th scope="row">Strategies, plans and policies</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">93</td><td class="num zero"></td><td class="num">1</td><td class="num total">93</td></tr>
 <tr><th scope="row">Other GovTech and e-Gov</th><td class="num">18</td><td class="num zero"></td><td class="num zero"></td><td class="num">2</td><td class="num">3</td><td class="num">8</td><td class="num total">30</td></tr>
+<tr><th scope="row">Geospatial data</th><td class="num">3</td><td class="num zero"></td><td class="num zero"></td><td class="num">7</td><td class="num">6</td><td class="num zero"></td><td class="num total">17</td></tr>
 <tr><th scope="row">National statistics</th><td class="num">13</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">13</td></tr>
-<tr><th scope="row">Geospatial data</th><td class="num">3</td><td class="num zero"></td><td class="num zero"></td><td class="num">7</td><td class="num zero"></td><td class="num zero"></td><td class="num total">10</td></tr>
 <tr><th scope="row">Registries</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">10</td><td class="num zero"></td><td class="num zero"></td><td class="num total">10</td></tr>
 <tr><th scope="row">Sectoral management information systems</th><td class="num">1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">1</td><td class="num">1</td><td class="num total">2</td></tr>
 <tr><th scope="row">Cybersecurity</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">1</td><td class="num">1</td><td class="num">1</td><td class="num total">2</td></tr>
@@ -24,10 +24,10 @@ place: TCD
 <tr><th scope="row">Digital divides</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">AI</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">285</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">112</td><td class="num">5</td><td class="num">11</td><td class="num total">412</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">285</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">112</td><td class="num">11</td><td class="num">11</td><td class="num total">419</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/TCD/all-finance.html">Full table &mdash; 54 rows, all 12 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/TCD/all-finance.html">Full table &mdash; 55 rows, all 12 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/TCD/TCD-all-finance.csv" download>&darr; Download CSV</a>
 </div>
 
@@ -58,8 +58,8 @@ place: TCD
 <tr><th scope="row">Connectivity</th><td class="num">249</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">249</td></tr>
 <tr><th scope="row">Strategies, plans and policies</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">92</td><td class="num zero"></td><td class="num zero"></td><td class="num total">92</td></tr>
 <tr><th scope="row">Other GovTech and e-Gov</th><td class="num">18</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">7</td><td class="num total">24</td></tr>
+<tr><th scope="row">Geospatial data</th><td class="num">3</td><td class="num zero"></td><td class="num zero"></td><td class="num">7</td><td class="num">6</td><td class="num zero"></td><td class="num total">17</td></tr>
 <tr><th scope="row">National statistics</th><td class="num">13</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">13</td></tr>
-<tr><th scope="row">Geospatial data</th><td class="num">3</td><td class="num zero"></td><td class="num zero"></td><td class="num">7</td><td class="num zero"></td><td class="num zero"></td><td class="num total">10</td></tr>
 <tr><th scope="row">Registries</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">10</td><td class="num zero"></td><td class="num zero"></td><td class="num total">10</td></tr>
 <tr><th scope="row">Digital Identity and CRVS</th><td class="num">1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num total">1</td></tr>
 <tr><th scope="row">Sectoral management information systems</th><td class="num">1</td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">1</td><td class="num zero"></td><td class="num total">1</td></tr>
@@ -69,10 +69,10 @@ place: TCD
 <tr><th scope="row">Digital divides</th><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 <tr><th scope="row">AI</th><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num zero"></td><td class="num">&lt;1</td><td class="num zero"></td><td class="num total">&lt;1</td></tr>
 </tbody>
-<tfoot><tr><th scope="row">All topics</th><td class="num">285</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">109</td><td class="num">1</td><td class="num">7</td><td class="num total">401</td></tr></tfoot>
+<tfoot><tr><th scope="row">All topics</th><td class="num">285</td><td class="num">&lt;1</td><td class="num">&lt;1</td><td class="num">109</td><td class="num">7</td><td class="num">7</td><td class="num total">407</td></tr></tfoot>
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/TCD/finance.html">Full table &mdash; 30 commitments, all 28 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/TCD/finance.html">Full table &mdash; 31 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/TCD/TCD-nonstate.csv" download>&darr; Download CSV</a>
 </div>
