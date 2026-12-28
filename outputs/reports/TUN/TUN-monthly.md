@@ -1,11 +1,11 @@
 ---
 title: Tunisia — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: TUN
-ledger_rows: 93
+ledger_rows: 96
 not_held: 4
-record: ab4550c42639
+record: eec9a8d87120
 ---
 
 # News, Nov – Dec 2026
@@ -322,13 +322,35 @@ The African Development Bank approved a US$500,000 technical assistance grant to
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Retirement of the copper fixed network</p>
+<p class="monthly-story__name">Customs duty exemption for satellite internet equipment (finance bill 2027)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tunisie : vers l’Internet par satellite et la fin du réseau de cuivre ?](https://www.tunisienumerique.com/tunisie-vers-linternet-par-satellite-et-la-fin-du-reseau-de-cuivre/)** — Tunisie Numerique, 19 November 2026
+
+TND 76m from ICT development fund for white zones; copper network to be retired before December 2027.
+
+</div>
 
 <div class="bulletin-item" markdown="1">
 
 **[سفيان الهميسي: 76 مليون دينار لتوسيع تغطية الاتصالات والتخلي عن الشبكة النحاسية قبل 2027](https://www.alchourouk.com/article/%D8%B3%D9%81%D9%8A%D8%A7%D9%86-%D8%A7%D9%84%D9%87%D9%85%D9%8A%D8%B3%D9%8A-76-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%8A%D9%86%D8%A7%D8%B1-%D9%84%D8%AA%D9%88%D8%B3%D9%8A%D8%B9-%D8%AA%D8%BA%D8%B7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%AA%D8%AE%D9%84%D9%8A-%D8%B9%D9%86-%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A9-%D8%A7%D9%84%D9%86%D8%AD%D8%A7%D8%B3%D9%8A%D8%A9-%D9%82%D8%A8%D9%84-2027)** — جريدة الشروق التونسية, 19 November 2026
 
 Tunisia's communication technologies minister told parliament on 19 November 2026 that TND 76 million from the ICT development fund will extend coverage. It targets areas outside operators' licence obligations, under a contract with Tunisie Telecom. The copper network is to be abandoned before December 2027. Population coverage exceeds 90% (2026). The 2027 finance bill exempts some satellite-internet equipment from customs duties.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Retirement of the copper fixed network</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[سفيان الهميسي: 76 مليون دينار لتوسيع تغطية الاتصالات والتخلي عن الشبكة النحاسية قبل 2027](https://www.alchourouk.com/article/%D8%B3%D9%81%D9%8A%D8%A7%D9%86-%D8%A7%D9%84%D9%87%D9%85%D9%8A%D8%B3%D9%8A-76-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%8A%D9%86%D8%A7%D8%B1-%D9%84%D8%AA%D9%88%D8%B3%D9%8A%D8%B9-%D8%AA%D8%BA%D8%B7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%AA%D8%AE%D9%84%D9%8A-%D8%B9%D9%86-%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A9-%D8%A7%D9%84%D9%86%D8%AD%D8%A7%D8%B3%D9%8A%D8%A9-%D9%82%D8%A8%D9%84-2027)** — جريدة الشروق التونسية, 19 November 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
@@ -1515,6 +1537,34 @@ Tunisia's general agricultural census is being collected on tablets using the Wo
 **[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Budget participation and oversight scores</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Local governance calls for better access to budget data](https://www.nessma.tv/en/tunisia/actu/local-governance-calls-for-better-access-to-budget-data/613294)** — Nessma, 26 December 2026
+
+Survey of 1,055: 9% of those who knew of the citizen budget could consult it; braille and audio versions made.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Citizen budget access</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Local governance calls for better access to budget data](https://www.nessma.tv/en/tunisia/actu/local-governance-calls-for-better-access-to-budget-data/613294)** — Nessma, 26 December 2026
+
+Summarised under [Open data](#open-data).
 
 </div>
 
