@@ -1,11 +1,11 @@
 ---
 title: DR Congo — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: COD
-ledger_rows: 84
+ledger_rows: 86
 not_held: 4
-record: dbfa39be1a16
+record: 01201e8e8a4a
 ---
 
 # News, Nov – Dec 2026
@@ -377,6 +377,14 @@ The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health 
 **[Télécoms : Kinshasa concentre plus de 19 millions d’abonnements mobiles actifs - ACP](https://acp.cd/economie/telecoms-kinshasa-concentre-plus-de-19-millions-dabonnements-mobiles-actifs/)** — Agence Congolaise de Presse (ACP), 4 November 2026
 
 DR Congo had 77 million active mobile subscriptions in the second quarter of 2026, the regulator ARPTC's observatory reported, as carried by ACP on 4 November. Penetration rose from 66.8% to 68.6% and sector revenue rose 5.3% to USD 665.6m. Kinshasa held 19.59m subscriptions and about a third of revenue.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[RD Congo : le gouvernement ambitionne 3 000 sites télécoms en zones rurales d’ici 2030](https://www.wearetech.africa/fr/fils/actualites/telecom/rd-congo-le-gouvernement-ambitionne-3-000-sites-telecoms-en-zones-rurales-d-ici-2030)** — We Are Tech Africa, 28 December 2026
+
+40-site pilot to reach 258,000 people; mobile internet at 35.5% nationally in June 2026, 4.3% in Tshuapa.
 
 </div>
 
@@ -947,6 +955,20 @@ President Tshisekedi told the Congolese Parliament on 14 December 2026 that over
 **[Identification biométrique des Agents Publics : le VPM Jean-Pierre Lihau réceptionne un lot de matériels pour renforcer les opérations sur le terrain - Portail de la Fonction Publique RDC](https://fonctionpublique.gouv.cd/identification-biometrique-des-agents-publics-le-vpm-jean-pierre-lihau-receptionne-un-lot-de-materiels-pour-renforcer-les-operations-sur-le-terrain/)** — Portail de la Fonction publique (RDC), 30 November 2026
 
 The DR Congo civil service ministry received computers, scanners, fingerprint readers and cards from the World Bank, reported on 30 November 2026. They support biometric identification of public servants. They also support clean-up of the civil service reference file in every province.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fichier general de la population (Decret 22-07)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fichier général de la population : Jacquemain Shabani réunit l’ONIP et la CENI pour harmoniser leurs stratégies | Netic News](https://www.netic-news.net/fichier-general-de-la-population-jacquemain-shabani-reunit-lonip-et-la-ceni-pour-harmoniser-leurs-strategies/)** — Netic News, 28 December 2026
+
+Seven-day ONIP–CENI workshop opened 28 Dec on building the General Population File.
 
 </div>
 
@@ -1563,8 +1585,34 @@ A developer in the Democratic Republic of Congo presented a web platform for for
 ## Geopolitics
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
+<a href="#us-hyperscaler-activities">US / hyperscaler activities</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-sovereignty">Digital sovereignty</a>
 </nav>
+
+### US / hyperscaler activities
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Export Controls Modernization Act of 2026 (United States), as it applies to DR Congo</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[S. 6088: Export Controls Modernization Act of 2026](https://www.govtrack.us/congress/bills/119/s6088/text/es)** — GovTrack.us (Government Publishing Office text), 20 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+The US Senate passed the Export Controls Modernization Act on 20 December 2026. The bill requires a licence to export advanced AI chips to countries of concern.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zimbabwe, Sudan and six other African countries may need a US licence for AI chips](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/)** — Innovation Village, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ERI/ERI-monthly.html" title="ERI">Eritrea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a>
+
+Eight African arms-embargo states' firms would need licences to rent AI chips by cloud once rules follow signing.
+
+</div>
+
+</div>
 
 ### Digital sovereignty
 
