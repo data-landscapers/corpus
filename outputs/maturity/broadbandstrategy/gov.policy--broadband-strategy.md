@@ -245,7 +245,7 @@ Uganda has the National Broadband Policy 2018, reviewed in January 2026; no sour
 
 ### Zambia: 3 Established
 
-Zambia's 2023-2027 digital transformation strategy sets broadband targets, but a December 2025 working group found no stand-alone broadband policy and no funding.
+Zambia's 2023-2027 digital transformation strategy sets broadband targets; no source found reports money committed to them.
 
 - The Ministry of Technology and Science's National Digital Transformation Strategy 2023-2027 sets broadband targets, including national broadband coverage of 80 percent and average broadband speed from 2.73 to 5.00 mbps, and lists development of a national broadband master plan; the document gives no adoption date, so the start of its period, 2023, is used ([source, 2023](https://www.mots.gov.zm/wp-content/uploads/2023/10/National-Digital-Transformation-Strategy.pdf)).
 
@@ -263,7 +263,7 @@ The Universal Service Development Fund unveiled a 2026-2035 connectivity strateg
 
 ### Equatorial Guinea: 2 Nascent
 
-Equatorial Guinea presented a draft telecommunications plan to the World Bank in December 2025; no source found says whether it is adopted, and any funding,.
+Equatorial Guinea presented a draft telecommunications plan to the World Bank in December 2025; no source found says whether it was adopted.
 
 - On 11 December 2025 the Ministry of Transport and Telecommunications presented to the World Bank a proposal for the Plan Nacional de Telecomunicaciones para la Transformacion Digital, which includes a competitive network ensuring 100% coverage before 2030; the article describes it as a plan still to be designed with World Bank technical assistance ([source, 2025-12-11](https://www.guineaecuatorialpress.com/noticias/propuesta_de_colaboracion_con_el_banco_mundial_para_la_transformacion_digital)).
 
@@ -294,7 +294,7 @@ Malawi's National Broadband Strategy ran 2019-2023 and no successor is on record
 
 ### Mali: 2 Nascent
 
-Mali's regulator launched a study for a national broadband plan in 2015; no source found says whether a plan was adopted, and any funding,.
+Mali's regulator launched a study for a national broadband plan in 2015; no source found says whether a plan was adopted.
 
 - L'Essor reports that the regulator AMRTP held a launch workshop in Bamako for a study on the broadband implementation strategy, to produce a short, medium and long-term broadband development plan and 4G introduction; the article is undated and the year 2015 is inferred from its published field ([source, 2015](http://bamada.net/connectivite-et-haut-debit-large-concertation-sur-la-mise-en-oeuvre-du-large-bande)).
 
@@ -312,8 +312,9 @@ Mauritius issued a National Broadband Policy for 2012-2020 and none is held sinc
 
 ### Mozambique: 2 Nascent
 
-Mozambique launched an Internet for All plan to 2030 in 2024 or 2025; no source found says whether it is formally adopted and still running.
+Mozambique presented a proposed Internet for All strategy to 2030 in October 2026; no source found says the government has adopted it.
 
+- ITWeb Africa reports that the regulator INCM validated the Internet Para Todas e Todos (Internet for All) national strategy, a roadmap to 95% broadband coverage by 2030 (period 2026 to 2030), presented in Maputo on 2026-10-08, without stating adoption by the government or a minister ([source, 2026-10-08](https://itweb.africa/article/mozambique-targets-95-broadband-coverage-by-2030/4r1ly7R9P99vpmda)).
 - Wearetech.africa reports that the Internet Para Todos programme, launched in March 2025, targets 80% mobile penetration, 95% territorial coverage and 99% network availability by 2030, a period that had not ended ([source, 2025-03](https://www.wearetech.africa/fr/fils/actualites/telecom/mozambique-un-portail-national-du-haut-debit-pour-etendre-la-couverture-telecoms)).
 
 ### Nigeria: 2 Nascent
@@ -326,7 +327,7 @@ Nigeria's National Broadband Plan 2020-2025 expired in December 2025 short of it
 
 ### Senegal: 2 Nascent
 
-Senegal's ministry presented guidelines for a national broadband plan in 2017; no source found says whether it was adopted, and any funding,.
+Senegal's ministry presented guidelines for a national broadband plan in 2017; no source found says whether it was adopted.
 
 - A ministry slide deck presents the guidelines of the Plan national haut/très haut débit, tied to Sénégal Numérique 2025, with objectives, an infrastructure diagnosis and proposed investments; it does not state that the plan was adopted, and its year 2017 is the published field, inferred ([source, 2017](https://www.itu.int/dms_pub/itu-d/oth/07/0d/D070D0000040001PDFE.pdf)).
 

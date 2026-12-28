@@ -119,9 +119,9 @@
     }
   ],
   "flags": [],
-  "searched": "2026-10-23",
+  "searched": "2026-12-28",
  "ladder": {
   "counter": "own",
-  "why": "A bespoke rule in scripts/study-ladder-broadbandstrategy.py, not yet moved into a shared counter; it moves at the study's next whole rebuild (R172)."
+  "why": "A bespoke rule in scripts/study-ladder-broadbandstrategy.py: it orders adopted against ended facts and lets a later draft leave a running plan standing, which the question-and-aspect form cannot hold."
  }
 }

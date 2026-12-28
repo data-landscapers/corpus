@@ -1,16 +1,17 @@
 {
- "iso3": "MOZ",
- "cells": [
-  {
-   "sub_indicator": "plan",
-   "stage": "2",
-   "standing": "draft",
-   "delivery": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "MOZ-004",
-   "gaps": "No source found says a national broadband plan is adopted and still running.",
-   "note": "Counted from the four questions by study-ladder-broadbandstrategy.py."
-  }
- ]
+  "iso3": "MOZ",
+  "cells": [
+    {
+      "sub_indicator": "plan",
+      "stage": "2",
+      "standing": "draft",
+      "delivery": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "MOZ-001;MOZ-004",
+      "gaps": "No source found says a national broadband plan is adopted and still running.",
+      "note": "The Internet for All strategy was still a proposal put for validation in October 2026, so a plan being written. Not stage 3: no adoption by the government or a minister is on record.",
+      "as_at": "2026-12-27"
+    }
+  ]
 }
