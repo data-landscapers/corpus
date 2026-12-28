@@ -1,12 +1,12 @@
 ---
 title: Rwanda: status report
-compiled: 2026-12-27
+compiled: 2026-12-28
 place: RWA
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-28
 intersections_read: 9
-sources_cited: 316
+sources_cited: 317
 sections_written: 39
 not_established: 0
 acquire_lines: 55
@@ -105,7 +105,7 @@ Rwanda's own money carries 45.6 per cent of the digital lines in the 2026/27 fin
 ### New investments
 <!-- finance.new -->
 
-[On 20 August 2026 the Chamber of Deputies approved two financing agreements worth a combined RWF 279 billion](https://www.newtimes.co.rw/article/38320/news/finance/mps-approve-rwf279bn-financing-to-boost-job-creation). [They fund broadband expansion and a labour-market information system among other measures](https://www.newtimes.co.rw/article/38320/news/finance/mps-approve-rwf279bn-financing-to-boost-job-creation). [On 13 November 2026 Rwanda signed African Development Bank Group loans for a biomedical engineering and e-health centre](https://www.primature.gov.rw/fileadmin/user_upload/Primature/Publications/Cabinet_Decisions/English/2026_Cabinet_Resolutions/Cabinet_Communique_26.11.2026.pdf). [MPs approved them on 3 December 2026, about RWF 43.6 billion](https://www.newtimes.co.rw/article/40936/news/tourism/what-to-know-as-mps-approve-rwf103bn-for-volcano-communities-rwf436bn-for-health-project).
+[On 20 August 2026 MPs approved two financing agreements worth RWF 279 billion combined](https://www.newtimes.co.rw/article/38320/news/finance/mps-approve-rwf279bn-financing-to-boost-job-creation). [They fund broadband expansion and a labour-market information system among other measures](https://www.newtimes.co.rw/article/38320/news/finance/mps-approve-rwf279bn-financing-to-boost-job-creation). [On 13 November 2026 Rwanda signed African Development Bank Group loans for a biomedical engineering and e-health centre](https://www.primature.gov.rw/fileadmin/user_upload/Primature/Publications/Cabinet_Decisions/English/2026_Cabinet_Resolutions/Cabinet_Communique_26.11.2026.pdf). [MPs approved them on 3 December 2026, about RWF 43.6 billion](https://www.newtimes.co.rw/article/40936/news/tourism/what-to-know-as-mps-approve-rwf103bn-for-volcano-communities-rwf436bn-for-health-project). [They were gazetted on 23 December 2026](https://www.newtimes.co.rw/article/41508/news/health/inside-phase-ii-of-rwandas-biomedical-engineering-project).
 
 [In 2022 the Mastercard Foundation committed $275.7 million to a partnership with Carnegie Mellon University and the government, running to 2035](https://www.cmu.edu/news/stories/archives/2022/september/carnegie-mellon-university-and-mastercard-foundation-partner-to-drive-youth-led-digital). [Of it, $175 million endows CMU-Africa in Kigali and $100.7 million funds a centre for inclusive digital transformation](https://www.cmu.edu/news/stories/archives/2022/september/carnegie-mellon-university-and-mastercard-foundation-partner-to-drive-youth-led-digital) (2022).
 

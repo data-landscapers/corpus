@@ -1,11 +1,11 @@
 ---
 title: Rwanda — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: RWA
-ledger_rows: 72
+ledger_rows: 73
 not_held: 7
-record: b84424468954
+record: 2b38919d07f9
 ---
 
 # News, Nov – Dec 2026
@@ -273,6 +273,14 @@ Rwandan MPs approved an African Development Fund loan of 18 million units of acc
 **[What to know as MPs approve Rwf103bn for volcano communities, Rwf43.6bn for health project](https://www.newtimes.co.rw/article/40936/news/tourism/what-to-know-as-mps-approve-rwf103bn-for-volcano-communities-rwf436bn-for-health-project)** — The New Times, 3 December 2026
 
 Rwanda's Chamber of Deputies approved loan agreements on 3 December 2026. Two fund the second phase of an e-health and biomedical engineering centre. A separate European Investment Bank loan of €65 million is for flood and erosion protection in the north.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Inside Phase II of Rwanda's biomedical engineering project](https://www.newtimes.co.rw/article/41508/news/health/inside-phase-ii-of-rwandas-biomedical-engineering-project)** — The New Times, 26 December 2026
+
+Loans for Rwanda's biomedical engineering and e-health centre Phase II appear in the Official Gazette.
 
 </div>
 
@@ -1067,6 +1075,20 @@ A KfW-financed request for expressions of interest seeks a firm to build a virtu
 **[Rwanda Moves to Narrow Tech Skills Gender Gap With €16 Million Project](https://www.ecofinagency.com/news-services/2412-62097-rwanda-moves-to-narrow-tech-skills-gender-gap-with-16-million-project)** — Ecofin Agency, 24 December 2026
 
 Rwanda's vocational training board sought consultants on 23 December 2026 for Skills4Girls, a €16 million German-funded project. It is to give 2,000 more girls scholarships from 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mastercard Foundation Scholars Program at CMU-Africa</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mastercard Foundation Scholars Program Opens 2027 Masters Intake at Carnegie Mellon Africa in Rwanda, Final Deadline January 15](https://www.campusbusiness.com.ng/mastercard-foundation-scholars-program-opens-2027-masters-intake-at-carnegie-mellon-africa-in-rwanda-final-deadline-january-15/)** — Campus Business, 27 December 2026
+
+CMU-Africa 2027 intake: funded MS in IT, ECE or Engineering AI; final deadline 15 January 2027.
 
 </div>
 
