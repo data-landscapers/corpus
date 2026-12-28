@@ -1,11 +1,11 @@
 ---
 title: Mali — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: MLI
-ledger_rows: 55
+ledger_rows: 58
 not_held: 1
-record: 3686d8a395bb
+record: a6464285b46b
 ---
 
 # News, Nov – Dec 2026
@@ -333,6 +333,34 @@ Algeria's telecommunications minister reported progress on the trans-Saharan fib
 **[Mali–Algérie : la fibre optique au cœur de la coopération numérique](https://fr.apanews.net/technologies/mali-algerie-la-fibre-optique-au-coeur-de-la-cooperation-numerique/)** — APAnews, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a>
 
 The Malian and Algerian ministers responsible for telecommunications met in Algiers on 9 December 2026 to discuss closer cooperation. Their talks covered infrastructure, including fibre links between North Africa and the Sahel, training and digital use.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ADSL retirement and FTTH migration</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Télécoms : Moov Africa Malitel prépare sa mutation numérique et mise sur la fibre, le Mobile Money et le cloud en 2027](https://croissanceafrique.com/telecoms-moov-africa-malitel-prepare-sa-mutation-numerique-et-mise-sur-la-fibre-le-mobile-money-et-le-cloud-en-2027/)** — Croissance Afrique, 28 December 2026
+
+Sets 2027 push into data hosting, satellite and cybersecurity; copper ADSL to end 31 December 2026; no 5G in Mali.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Moov Africa Malitel fibre</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Télécoms : Moov Africa Malitel prépare sa mutation numérique et mise sur la fibre, le Mobile Money et le cloud en 2027](https://croissanceafrique.com/telecoms-moov-africa-malitel-prepare-sa-mutation-numerique-et-mise-sur-la-fibre-le-mobile-money-et-le-cloud-en-2027/)** — Croissance Afrique, 28 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
@@ -1025,6 +1053,20 @@ The board of Mali's national employment and training observatory met to review 2
 **[Bulletin de vigilance nationale](https://malimeteo.ml/nos-produits/bulletin-de-vigilance-nationale/)** — MALI-METEO, 2 December 2026
 
 MALI-METEO is the national weather service. It publishes a daily colour-coded vigilance bulletin on dangerous weather such as storms, strong winds and dust. The bulletin lists the regions affected. Its page lists 695 issues. The latest is dated 2 December 2026 and valid to 3 December.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Agricultural drought monitoring system (MaliDMS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mali is ready to spot drought before it strikes](https://www.iwmi.org/blogs/mali-is-ready-to-spot-drought-before-it-strikes/)** — IWMI, 21 December 2026
+
+IWMI: MaliDMS maps drought every 10 days at 300 m, hosted on Malian government servers since 7 October.
 
 </div>
 

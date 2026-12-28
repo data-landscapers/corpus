@@ -1,11 +1,11 @@
 ---
 title: Sierra Leone — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: SLE
-ledger_rows: 57
+ledger_rows: 62
 not_held: 3
-record: 37f04406c324
+record: 6d201c7f7b93
 ---
 
 # News, Nov – Dec 2026
@@ -380,6 +380,28 @@ UNDP posted a request for proposals on the UN Global Marketplace in early Decemb
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ASYCUDA customs system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Auditor-General's Report on the Accounts of Sierra Leone 2025](https://website.auditservice.gov.sl/wp-content/uploads/2026/12/Auditor-Generals-Report-on-the-Accounts-of-Sierra-Leone-2025.pdf)** — Audit Service Sierra Leone, 23 December 2026
+
+Sierra Leone's 2025 audit report, with information-systems audits of ASYCUDA, ITAS and IFMIS.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Audit Uncovers US$114m in Untracked Customs Debts](https://sierraloaded.sl/news/audit-uncovers-untracked-customs-debts/)** — SierraLoaded, 27 December 2026
+
+Auditors fault IFMIS, ITAS and ASYCUDA; 334 payroll employees share bank accounts.
+
+</div>
+
+</div>
+
 ### Digital Identity and CRVS
 
 <div class="monthly-story" markdown="1">
@@ -440,6 +462,20 @@ Sierra Leone's Budget Advocacy Network launched its 2026 National Taxpayer Perce
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated Financial Management Information System</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Auditor-General's Report on the Accounts of Sierra Leone 2025](https://website.auditservice.gov.sl/wp-content/uploads/2026/12/Auditor-Generals-Report-on-the-Accounts-of-Sierra-Leone-2025.pdf)** — Audit Service Sierra Leone, 23 December 2026
+
+Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -481,6 +517,20 @@ Sierra Leone's online business registration system, launched on 10 November 2026
 **[Sierra Leone Police receive digital equipment to strengthen firearms tracking](https://sierraloaded.sl/news/sierra-leone-police-receive-digital-equipment/)** — Sierraloaded, 12 December 2026
 
 Sierra Leone's police have received computers to run ArmStriker, a database for registering and tracing firearms and ammunition. The Centre for Arms Violence Reduction developed the system.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Land Management Information System (LMIS), lands ministry</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Auditor-General's Report on the Accounts of Sierra Leone 2025](https://website.auditservice.gov.sl/wp-content/uploads/2026/12/Auditor-Generals-Report-on-the-Accounts-of-Sierra-Leone-2025.pdf)** — Audit Service Sierra Leone, 23 December 2026
+
+Summarised under [Data Exchange](#data-exchange).
 
 </div>
 
@@ -581,6 +631,28 @@ Sierra Leone's deputy health minister said hospitals and community health centre
 **[MoH Sets Strategic Direction for 2027 Through “One Plan, One Budget, One Report, One Monitoring and Evaluation”](https://thecalabashnewspaper.com/archives/67182)** — The Calabash Newspaper, 18 December 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated Tax Administration System</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Auditor-General's Report on the Accounts of Sierra Leone 2025](https://website.auditservice.gov.sl/wp-content/uploads/2026/12/Auditor-Generals-Report-on-the-Accounts-of-Sierra-Leone-2025.pdf)** — Audit Service Sierra Leone, 23 December 2026
+
+Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Audit Uncovers US$114m in Untracked Customs Debts](https://sierraloaded.sl/news/audit-uncovers-untracked-customs-debts/)** — SierraLoaded, 27 December 2026
+
+Summarised under [Data Exchange](#data-exchange).
 
 </div>
 
@@ -694,6 +766,14 @@ Securiport has set out what it says are final audit findings on its immigration 
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Auditor-General's Report on the Accounts of Sierra Leone 2025](https://website.auditservice.gov.sl/wp-content/uploads/2026/12/Auditor-Generals-Report-on-the-Accounts-of-Sierra-Leone-2025.pdf)** — Audit Service Sierra Leone, 23 December 2026
+
+Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -727,6 +807,20 @@ Africell Sierra Leone and the Immigration Department signed an agreement giving 
 **[Sierra Leone Immigration to Fully Digitalise Passport Applications by January 2027](https://sierraloaded.sl/news/sierra-leone-immigration-department-targets/)** — Sierra Loaded, 16 December 2026
 
 Sierra Leone's Immigration Department set 1 January 2027 to finish digitalising ordinary passport services. Online application, payment and biometric booking are already in place. Residence permits and e-visas have also moved online.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SierraSeat audit management information system</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Auditor-General's Report on the Accounts of Sierra Leone 2025](https://website.auditservice.gov.sl/wp-content/uploads/2026/12/Auditor-Generals-Report-on-the-Accounts-of-Sierra-Leone-2025.pdf)** — Audit Service Sierra Leone, 23 December 2026
+
+Summarised under [Data Exchange](#data-exchange).
 
 </div>
 

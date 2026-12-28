@@ -1,11 +1,11 @@
 ---
 title: Angola — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: AGO
-ledger_rows: 59
+ledger_rows: 60
 not_held: 6
-record: 6fa90ec92316
+record: 1cf56b83e5e5
 ---
 
 # News, Nov – Dec 2026
@@ -113,6 +113,20 @@ Angola's new corporate income tax code, approved by the National Assembly on 27 
 **[Cibersegurança: Angola inaugura centro nacional em 2027](https://www.diario94.com/noticia/angola-vai-inaugurar-primeiro-centro-nacional-de-ciberseguranca-em-2027-5b82)** — Diário 94, 15 December 2026
 
 Angola's first National Cybersecurity Centre is due from 2027, Diário 94 reports. The same report also places the opening three years away.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Exemption of telecoms operators from the special contribution on foreign-exchange operations (CEOC), 2027 budget proposal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Operadoras de telecomunicações deixam de pagar IRPC em 2027](https://topangola.com/economia/operadoras-de-telecomunicacoes-deixam-de-pagar-irpc-em-2027)** — Top Angola, 28 December 2026
+
+2027 budget bill would exempt licensed telecoms from 10% FX levy on services unavailable in Angola.
 
 </div>
 
