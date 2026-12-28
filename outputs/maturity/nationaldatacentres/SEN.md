@@ -2,7 +2,7 @@
 
 ## Nationally owned data centres for hire
 
-**In service, Tier III, and two of them.** [ADIE says the Diamniadio national data centre is the state's first Tier 3 data centre](<https://www.adie.sn/actualites/le-datacenter-de-diamniadio-lieu-d%E2%80%99impulsion-de-la-transformation-digitale-du-s%C3%A9n%C3%A9gal>). It opened on 22 June 2021. [Sonatel says its Rufisque data centre holds Uptime Institute Tier III design certification](<https://sonatel.sn/wp-content/uploads/2022/09/Sonatel-Groups-2020-annual-report.pdf>). It gained a constructed-facility certificate in December 2019.
+**In service, Tier III, and two of them.** [ADIE says the Diamniadio national data centre is the state's first Tier 3 data centre](<https://web.archive.org/web/20210625172617/https://www.adie.sn/actualites/le-datacenter-de-diamniadio-lieu-d%E2%80%99impulsion-de-la-transformation-digitale-du-s%C3%A9n%C3%A9gal>). It opened on 22 June 2021. [Sonatel says its Rufisque data centre holds Uptime Institute Tier III design certification](<https://sonatel.sn/wp-content/uploads/2022/09/Sonatel-Groups-2020-annual-report.pdf>). It gained a constructed-facility certificate in December 2019.
 
 **Owned in the country.** [ADIE, the state IT agency, built the Diamniadio centre](<https://cio-mag.com/datacenter-national-le-senegal-affirme-sa-souverainete-numerique/>). It was built to host the data of the administration and of private firms. [Senegal Numerique SA, which now runs it, keeps a room for small firms, start-ups and the private sector](<https://web.archive.org/web/20250916033341/https://www.senegalnumeriquesa.sn/en/projets/smart-s%C3%A9n%C3%A9gal>).
 

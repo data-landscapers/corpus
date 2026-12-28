@@ -261,7 +261,7 @@ The voters' roll was held digitally in 2026; voters checking it is not on record
 
 The voters' roll was held digitally from 2026; whether voters can check it is not known.
 
-- NEBE inaugurated the Mirchaye voter registration system on 5 January 2026, with voters registered by officers on Board tablets, by web self-registration or by mobile app at selected polling stations, and by manual registers at the remaining stations ([source, 2026-01-05](https://nebe.org.et/en/node/1222)).
+- NEBE inaugurated the Mirchaye voter registration system on 5 January 2026, with voters registered by officers on Board tablets, by web self-registration or by mobile app at selected polling stations, and by manual registers at the remaining stations ([source, 2026-01-05](https://web.archive.org/web/20260307124657/https://nebe.org.et/en/node/1222)).
 - The National Election Board introduced digital voter registration with tablets and the Mirchaye app from January 2026, falling back to paper where networks failed, and says nearly 5.5 million people obtained voter cards digitally ([source, 2026-04-22](https://capitalethiopia.com/2026/05/31/ballots-beyond-glitches-ethiopia-prepares-to-chart-its-next-five-years/)).
 
 ### Guinea-Bissau: 3 Established

@@ -47,7 +47,7 @@ Transfers abroad run on authorisation: [the commission's application form asks f
 
 The commission [made no report public during 2024](https://burkina24.com/2025/02/11/droits-numeriques-au-burkina-faso-le-centre-national-de-presse-norbert-zongo-presente-son-rapport-2024/); its 2024 report was [validated at its plenary session of 26 June 2025](https://cil.bf/?p=1506).
 
-[A decree of April 2024 makes telecoms operators keep traffic and location data for a year and answer judicial requisitions within 72 hours](https://www.mdenp.gov.bf/fileadmin/user_upload/storages/documents/administratifs/Decret_2024-0419_obli_operateurs_en_mat_de_conservation_de_donnees.pdf). A [decree of 23 July 2026 on the registre national des organismes à but non lucratif fixes for the first time a retention period for those organisations' data after dissolution](https://web.archive.org/web/20260726063842/https://www.rtb.bf/2026/07/24/compte-rendu-du-conseil-des-ministres-du-jeudi-23-juillet-2026/).
+[A decree of April 2024 makes telecoms operators keep traffic and location data for a year and answer judicial requisitions within 72 hours](https://web.archive.org/web/20240710203515/https://www.mdenp.gov.bf/fileadmin/user_upload/storages/documents/administratifs/Decret_2024-0419_obli_operateurs_en_mat_de_conservation_de_donnees.pdf). A [decree of 23 July 2026 on the registre national des organismes à but non lucratif fixes for the first time a retention period for those organisations' data after dissolution](https://web.archive.org/web/20260726063842/https://www.rtb.bf/2026/07/24/compte-rendu-du-conseil-des-ministres-du-jeudi-23-juillet-2026/).
 
 ### Regional collaboration
 <!-- gov.regional -->

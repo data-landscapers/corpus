@@ -91,7 +91,7 @@ Two nationally owned data centres for hire at Tier III or above by 2026, and the
 
 Two Tier III data centres, one of them the state's, are in service, and state agencies have moved their data to it since 2023.
 
-- ADIE states that the Diamniadio national Datacenter, inaugurated 22 June 2021 and in service, is the state's first Tier 3 data centre (operator's own statement, no certifier named) ([source, 2021-06-22](https://www.adie.sn/actualites/le-datacenter-de-diamniadio-lieu-d%E2%80%99impulsion-de-la-transformation-digitale-du-s%C3%A9n%C3%A9gal)).
+- ADIE states that the Diamniadio national Datacenter, inaugurated 22 June 2021 and in service, is the state's first Tier 3 data centre (operator's own statement, no certifier named) ([source, 2021-06-22](https://web.archive.org/web/20210625172617/https://www.adie.sn/actualites/le-datacenter-de-diamniadio-lieu-d%E2%80%99impulsion-de-la-transformation-digitale-du-s%C3%A9n%C3%A9gal)).
 - Sonatel reports its Rufisque (Senegal) Datacenter holds Uptime Institute Tier III Design certification and obtained Tier Certification of Constructed Facility (TCCF) in December 2019, renewed in 2020 until 4 December 2021; the passage does not say whether it sells space to outside customers ([source, 2019-12](https://sonatel.sn/wp-content/uploads/2022/09/Sonatel-Groups-2020-annual-report.pdf)).
 - MFWA says state agencies have been transferring their data to the national Diamniadio data centre since November 2023, the health ministry reportedly over 80% by January 2024 ([source, 2024-01](https://mfwa.org/impact-stories/senegal-state-agencies-comply-with-policy-on-public-data-management-after-mfwa-fellows-report/)).
 

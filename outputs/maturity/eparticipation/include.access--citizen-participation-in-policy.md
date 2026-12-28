@@ -116,7 +116,7 @@ Citizens could comment on the budget through a government application in 2025; a
 
 Botswana posted a draft cybersecurity bill online for comment by email in 2025; a portal taking comments online is not known.
 
-- The Botswana Energy Regulatory Authority invited the public to send written comments by email by 30 January 2026 on BPC's 2026-27 tariff application, with the Public Consultation Paper requesting comments posted on the BERA website ([source, 2025-12-17](https://www.bera.co.bw/downloads/Electricity/BPC%202026-27%20Tariff%20Application%20-%20Public%20Notice/BERA%2028X5%20KO.pdf)).
+- The Botswana Energy Regulatory Authority invited the public to send written comments by email by 30 January 2026 on BPC's 2026-27 tariff application, with the Public Consultation Paper requesting comments posted on the BERA website ([source, 2025-12-17](https://web.archive.org/web/20260214113347/https://www.bera.co.bw/downloads/Electricity/BPC%202026-27%20Tariff%20Application%20-%20Public%20Notice/BERA%2028X5%20KO.pdf)).
 - The notice says the draft Cybersecurity Bill is available on the BOCRA website and that written comments go by email to the ministry by 23 June 2025 ([source, 2025-06](https://www.bocra.org.bw/sites/default/files/sites/default/files/documents/Preamble_to_the_Cybersecurity_Bill_Revised.pdf)).
 
 ### Cameroon: 2 Nascent

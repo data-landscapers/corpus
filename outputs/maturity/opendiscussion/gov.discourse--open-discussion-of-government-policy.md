@@ -123,7 +123,7 @@ In September 2026 police arrested a man under the Cybercrime Act over posts abou
 
 An activist was arrested over online posts in August 2026 and a draft cybercrime law was criticised in 2025; no source found reports cuts.
 
-- A representative of Internet Society Libya said Article 39 (defamation) of the draft cybercrime law could be used to suppress activists and journalists, and proposed civil rather than criminal defamation ([source, 2025](https://informatics.ly/en/session/cybercrime-law-session/)).
+- A representative of Internet Society Libya said Article 39 (defamation) of the draft cybercrime law could be used to suppress activists and journalists, and proposed civil rather than criminal defamation ([source, 2025](https://web.archive.org/web/20260811224957/https://informatics.ly/en/session/cybercrime-law-session/)).
 - The Committee for Justice documented that Internal Security Agency personnel arrested Benghazi activist Aziz Al-Orfi over Facebook and TikTok posts on public affairs, and he says he was held five days on accusations of incitement ([source, 2026-08-14](https://www.cfjustice.org/libya-committee-for-justice-documents-the-arrest-of-activist-aziz-al-orfi-in-benghazi-and-calls-for-the-protection-of-freedom-of-expression/)).
 
 ### Madagascar: 2 Nascent
