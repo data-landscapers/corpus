@@ -1,12 +1,12 @@
 ---
 title: Burundi: status report
-compiled: 2026-12-25
+compiled: 2026-12-28
 place: BDI
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 28
-sources_cited: 296
+sources_cited: 297
 sections_written: 39
 not_established: 0
 acquire_lines: 44
@@ -134,7 +134,7 @@ The money arrives mostly as World Bank financing, with one vendor credit to the 
 
 [In August 2026 ARCT accepted that internet quality is at times disrupted](https://www.iwacu-burundi.org/telecommunications-un-casse-tete-pour-les-abonnes/). [It named power cuts, generator fuel, unstable supply from the utility REGIDESO, urban bandwidth saturation, ageing equipment and missing masts](https://www.iwacu-burundi.org/telecommunications-un-casse-tete-pour-les-abonnes/). [In 2025 outages were driven by electricity, fuel and foreign-exchange shortages](https://www.connectingafrica.com/connectivity/unreliable-connectivity-impacts-burundi-s-citizens).
 
-[Under PAFEN, Lumitel holds a USD 10 million contract to extend 4G in rural areas](https://web.archive.org/web/20260312220429/https://setic.gov.bi/connectivite-numerique-haut-debit-4g-en-milieu-rural/), [reaching 86 collines](https://techafricanews.com/2026/03/04/lumitel-burundi-launches-10m-high-speed-internet-project-across-the-country/) (March 2026). [In April 2026 the state operator ONATEL won USD 5.9 million to cover 92 more](https://web.archive.org/web/20260613022217/https://setic.gov.bi/pafen-onatel-couverture-reseau-et-connectivite-en-milieu-rural/). [In October 2025 an ITU-backed national broadband-mapping project was launched](https://africabbmaps.itu.int/wp-content/uploads/2025/12/Bdi-Rapport_Evenement-National-Africa-BB-Maps_28-30-Octobre-2025.pdf).
+[Under PAFEN, Lumitel holds a USD 10 million contract to extend 4G in rural areas](https://web.archive.org/web/20260312220429/https://setic.gov.bi/connectivite-numerique-haut-debit-4g-en-milieu-rural/), [reaching 86 collines](https://techafricanews.com/2026/03/04/lumitel-burundi-launches-10m-high-speed-internet-project-across-the-country/) (March 2026). [In April 2026 the state operator ONATEL won USD 5.9 million to cover 92 more](https://web.archive.org/web/20260613022217/https://setic.gov.bi/pafen-onatel-couverture-reseau-et-connectivite-en-milieu-rural/). [Starlink had more than 1,200 subscribers by March 2025, having entered service in September 2024](https://africabbmaps.itu.int/wp-content/uploads/2025/06/Assessment-Report-Africa-BB-Maps-Regional-Event.pdf). [In June 2025 the ITU reported that the country had no formal broadband mapping system](https://africabbmaps.itu.int/wp-content/uploads/2025/06/Assessment-Report-Africa-BB-Maps-Regional-Event.pdf). [In October 2025 an ITU-backed national broadband-mapping project was launched](https://africabbmaps.itu.int/wp-content/uploads/2025/12/Bdi-Rapport_Evenement-National-Africa-BB-Maps_28-30-Octobre-2025.pdf).
 
 ### Data Storage
 <!-- infra.store -->
@@ -164,7 +164,7 @@ More than two-thirds of the access that exists is off-grid, and reaching the 203
 
 [In September 2025 the meteorological agency IGEBU blamed a months-long outage of its automatic weather-station network on expired SIM cards, unpaid mobile data plans and lack of basic maintenance](https://www.igebu.bi/actualites/ligebu-initie-l%C3%A9change-international-de-donn%C3%A9es-%C3%A0-travers-wis2/).
 
-[In May 2022 the communications ministry MINCOTIM, the state ICT agency SETIC and the regulator ARCT were each assessed as needing technical assistance to carry out their mandates](https://documents1.worldbank.org/curated/en/207441655916156350/pdf/Burundi-Digital-Foundations-Project.pdf). [The government network COMGOV then connected around 55 public institutions at 2.5 Mbps](https://documents1.worldbank.org/curated/en/207441655916156350/pdf/Burundi-Digital-Foundations-Project.pdf). [There was no national data-exchange layer joining government systems](https://documents1.worldbank.org/curated/en/207441655916156350/pdf/Burundi-Digital-Foundations-Project.pdf).
+[In May 2022 the communications ministry MINCOTIM, the state ICT agency SETIC and the regulator ARCT were each assessed as needing technical assistance to carry out their mandates](https://documents1.worldbank.org/curated/en/207441655916156350/pdf/Burundi-Digital-Foundations-Project.pdf). [The government network COMGOV then connected around 55 public institutions at 2.5 Mbps](https://documents1.worldbank.org/curated/en/207441655916156350/pdf/Burundi-Digital-Foundations-Project.pdf). [In June 2025 the ITU reported 100 institutions on it](https://africabbmaps.itu.int/wp-content/uploads/2025/06/Assessment-Report-Africa-BB-Maps-Regional-Event.pdf). [In 2022 there was no national data-exchange layer joining government systems](https://documents1.worldbank.org/curated/en/207441655916156350/pdf/Burundi-Digital-Foundations-Project.pdf).
 
 [In March 2023 the interior ministry said travel-document production had been entirely national since the Contec Global contract lapsed](https://web.archive.org/web/20230325235417/https://mininterinfos.gov.bi/une-solution-a-la-rupture-des-documents-de-voyage/). [A new, cheaper supplier was contracted for production inputs](https://web.archive.org/web/20230325235417/https://mininterinfos.gov.bi/une-solution-a-la-rupture-des-documents-de-voyage/). [In December 2023 civil registry agents were to be trained to run new biometric identity equipment as the rollout extended beyond 11 pilot communes](https://web.archive.org/web/20240521062646/https://mininterinfos.gov.bi/bientot-une-carte-didentite-biometrique-au-burundi/). [In 2025 the public software developer community was a few low-activity groups in Bujumbura](https://github.com/rundidevcommunity). [In February 2026 one domestic producer was shipping an AI product built in the country](https://www.globalsouthworld.com/article/ai-app-helps-burundian-farmers-detect-crop-diseases-early-video).
 

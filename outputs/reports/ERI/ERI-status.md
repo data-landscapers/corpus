@@ -1,12 +1,12 @@
 ---
 title: Eritrea: status report
-compiled: 2026-12-27
+compiled: 2026-12-28
 place: ERI
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-20
 intersections_read: 24
-sources_cited: 140
+sources_cited: 141
 sections_written: 39
 not_established: 2
 acquire_lines: 19
@@ -377,6 +377,8 @@ Most of the satellite and geospatial work bearing on Eritrea is run from outside
 
 ### US / hyperscaler activities
 <!-- geopol.usa -->
+
+[In December 2026 the US Congress passed a bill requiring companies headquartered in Eritrea and seven other African countries to hold a US licence to rent advanced AI chips through the cloud](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [The rule would apply above a computing threshold the US Commerce Department has still to set](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [Buying the chips has required a licence since 2023](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [On 24 December the US president said he would sign the bill](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/).
 
 In August 2026 the United States [was moving toward removing sanctions it imposed in November 2021](https://mesobjournal.com/post/eritrea-digital-sovereignty-red-sea-internet-gateway). [They cover the Eritrean Defense Force, the ruling PFDJ, the Hidri Trust and the Red Sea Trading Corporation](https://mesobjournal.com/post/eritrea-digital-sovereignty-red-sea-internet-gateway). [Other US restrictions and individual designations stood under separate legal authorities](https://mesobjournal.com/post/eritrea-digital-sovereignty-red-sea-internet-gateway).
 
