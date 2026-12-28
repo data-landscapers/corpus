@@ -1,12 +1,12 @@
 ---
 title: Eswatini: status report
-compiled: 2026-12-27
+compiled: 2026-12-28
 place: SWZ
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-23
 intersections_read: 7
-sources_cited: 279
+sources_cited: 280
 sections_written: 39
 not_established: 1
 acquire_lines: 57
@@ -18,7 +18,7 @@ acquire_lines: 57
 
 [In May 2026 the Digital Landscape Assessment found that 20 of Eswatini's 22 assessed ministries had no approved ICT strategy](https://independentnews.co.sz/43652/news/critical-state-information-at-risk-in-9-govt-ministries/). [The ICT ministry endorsed the report on 21 May 2026 as the foundation of the next national e-Government Strategy](https://independentnews.co.sz/43652/news/critical-state-information-at-risk-in-9-govt-ministries/).
 
-[In December 2024 the ICT ministry was carrying out a Digitalisation Strategy 2024-2028 and a 'Government in Your Hand' project](https://www.separc.co.sz/2024/12/05/eswatini-advances-toward-digital-transformation-key-findings-from-the-digital-readiness-assessment/). [In 2025 a whole-of-government approach to digital transformation was only planned or in draft](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [A Digital Government Implementation Roadmap was still under development in 2025, under the World Bank-financed Digital Eswatini project](https://www.gov.sz/images/ICT/Digital%20Government%20Implementation%20Roadmap%20Development.pdf). [Its terms of reference scope digital ID, data exchange, social registries, PKI and payments across about 200 government services](https://www.gov.sz/images/ICT/Digital%20Government%20Implementation%20Roadmap%20Development.pdf).
+[In December 2024 the ICT ministry was carrying out a Digitalisation Strategy 2024-2028 and a 'Government in Your Hand' project](https://www.separc.co.sz/2024/12/05/eswatini-advances-toward-digital-transformation-key-findings-from-the-digital-readiness-assessment/). [In 2025 a whole-of-government approach to digital transformation was only planned or in draft](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [A Digital Government Implementation Roadmap was still under development in 2025, under the World Bank-financed Digital Eswatini project](https://www.gov.sz/images/ICT/Digital%20Government%20Implementation%20Roadmap%20Development.pdf). [Its terms of reference scope digital ID, data exchange, social registries, PKI and payments across about 200 government services](https://www.gov.sz/images/ICT/Digital%20Government%20Implementation%20Roadmap%20Development.pdf). [The National Development Plan 2023/24-2027/28 targets 80% of government services online by 2027/28](https://www.gov.sz/images/planningministry/National-Development--Plan-2023-2028.pdf). [It plans to unbundle the state posts and telecoms corporation](https://www.gov.sz/images/planningministry/National-Development--Plan-2023-2028.pdf).
 
 [In December 2025 the Central Bank and the Ministry of Finance launched a National FinTech Strategy 2025-2030](https://www.times.co.sz/business/readmore.php?bhsadjgfoh=FinTech+to+reduce+cash+reliance&bvhdgsj=Business+and+Economy&yiphi=2077). [It aims to cut reliance on cash and make the country a regional fintech hub](https://afi-global.org/wp-content/uploads/2025/12/National-Fintech-Strategy-Digital.pdf). [A National Financial Inclusion Strategy 2023-2028 runs beside it](https://independentnews.co.sz/46654/business/cbe-launches-new-survey-to-gauge-state-of-financial-inclusion/). [On 16 November 2026 the health ministry launched a strategy for health information, setting governance, data-quality and interoperability rules](https://eswatinipositivenews.online/new-health-platform-to-help-govt-anticipate-medicine-stockouts/). [Hosting has no policy of its own: the National Cybersecurity Strategy 2022-2027 stands in for a government cloud policy](https://esccom.org.sz/publications/reports/docs/Eswatini_National_Cybersecurity_Strategy_2022-2027.pdf). [The same strategy covers data protection, identification, payments and signatures](https://esccom.org.sz/publications/reports/docs/Eswatini_National_Cybersecurity_Strategy_2022-2027.pdf).
 
