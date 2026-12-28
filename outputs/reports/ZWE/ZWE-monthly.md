@@ -1,11 +1,11 @@
 ---
 title: Zimbabwe — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: ZWE
-ledger_rows: 79
+ledger_rows: 81
 not_held: 5
-record: e3f73403eea2
+record: cf8fdfa618e7
 ---
 
 # News, Nov – Dec 2026
@@ -774,6 +774,28 @@ Zimbabwe's government plans a single land registry for ownership, occupancy, sur
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Statutory Instrument 76 of 2025 on securitised deeds</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Conveyancers Face February Deadline as Deeds Office Goes Digital](https://www.263chat.com/conveyancers-face-february-deadline-as-deeds-office-goes-digital/)** — 263Chat, 27 December 2026
+
+Digital Land Administration Platform, built with local firm Dokuma, replaces paper filings from 1 Feb 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Deeds office sets deadline for physical document submission](https://www.heraldonline.co.zw/deeds-office-sets-deadline-for-physical-document-submission/)** — The Herald (Zimbabwe), 28 December 2026
+
+Practice Notice 01: paper deed transfers, bonds and caveats no longer accepted from 1 Feb 2027.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -1457,6 +1479,20 @@ Zimbabwe launched the Zimbabwe Labour Market Information System, a portal combin
 **[Zimbabwe makes major demand as Starlink prepares 2027 expansion](https://www.thesouthafrican.com/technology/zimbabwe-makes-major-demand-as-starlink-prepares-2027-expansion/)** — The South African, 7 December 2026
 
 Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Export Controls Modernization Act of 2026 (United States), as it applies to Zimbabwe</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zimbabwe, Sudan and six other African countries may need a US licence for AI chips](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/)** — Innovation Village, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ERI/ERI-monthly.html" title="ERI">Eritrea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a>
+
+Eight African arms-embargo states' firms would need licences to rent AI chips by cloud once rules follow signing.
 
 </div>
 

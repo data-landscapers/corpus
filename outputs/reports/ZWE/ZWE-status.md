@@ -1,12 +1,12 @@
 ---
 title: Zimbabwe: status report
-compiled: 2026-12-27
+compiled: 2026-12-28
 place: ZWE
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-05
 intersections_read: 7
-sources_cited: 277
+sources_cited: 279
 sections_written: 39
 not_established: 0
 acquire_lines: 37
@@ -213,7 +213,7 @@ In October 2026 the parent bank of the pan-African payment and settlement system
 ### Registries
 <!-- dpi.registry -->
 
-[Statutory Instrument 76 of 2025 was gazetted on 18 July 2025](https://nehandaradio.com/2025/08/01/avoid-the-rush-avoid-the-risk-how-to-secure-your-property-in-zimbabwe-with-the-new-digital-deed-system). [It creates "securitised deeds" to replace the paper title deed](https://www.newzimbabwe.com/legal-discussions-with-vengai-madzima-digitization-of-the-deeds-registry-in-zimbabwe). [Existing deeds must be validated and securitised into a digital registry over a 24-month transition](https://www.newsday.co.zw/local-news/article/200054925/title-deeds-validation-programme-goes-nationwide). [On 9 September 2026 the justice minister told Parliament that the window closes in July 2027](https://openparly.com/unvalidated-title-deeds-to-lose-formal-recognition-in-11-months/). [After that the Digital Land Administrative Platform becomes the sole authoritative property register](https://openparly.com/unvalidated-title-deeds-to-lose-formal-recognition-in-11-months/).
+[Statutory Instrument 76 of 2025 was gazetted on 18 July 2025](https://nehandaradio.com/2025/08/01/avoid-the-rush-avoid-the-risk-how-to-secure-your-property-in-zimbabwe-with-the-new-digital-deed-system). [It creates "securitised deeds" to replace the paper title deed](https://www.newzimbabwe.com/legal-discussions-with-vengai-madzima-digitization-of-the-deeds-registry-in-zimbabwe). [Existing deeds must be validated and securitised into a digital registry over a 24-month transition](https://www.newsday.co.zw/local-news/article/200054925/title-deeds-validation-programme-goes-nationwide). [On 9 September 2026 the justice minister told Parliament that the window closes in July 2027](https://openparly.com/unvalidated-title-deeds-to-lose-formal-recognition-in-11-months/). [After that the Digital Land Administrative Platform becomes the sole authoritative property register](https://openparly.com/unvalidated-title-deeds-to-lose-formal-recognition-in-11-months/). [In December 2026 the Chief Registrar said the Deeds Office would stop accepting paper applications for transfers, bond registrations and caveats from 1 February 2027](https://www.heraldonline.co.zw/deeds-office-sets-deadline-for-physical-document-submission/). [They must go through the platform instead](https://www.heraldonline.co.zw/deeds-office-sets-deadline-for-physical-document-submission/).
 
 In July 2026 the lands permanent secretary said [the ministry held land data in Excel and Access, where anyone could change the attributes](https://www.heraldonline.co.zw/digital-land-system-to-boost-transparency/). [By November 2026 its One National e-Cadastre held over a million property records](https://www.heraldonline.co.zw/new-digital-land-registry-captures-1m-properties-nears-launch/). [It is due to launch in the first quarter of 2027](https://www.heraldonline.co.zw/new-digital-land-registry-captures-1m-properties-nears-launch/). [By 24 August 2026 the land tenure committee reported 27,045 farms surveyed](https://spikedmedia.co.zw/land-tenure-reform-ensures-bankability-and-agricultural-investment/). [It had registered 1,417 title deeds](https://spikedmedia.co.zw/land-tenure-reform-ensures-bankability-and-agricultural-investment/).
 
@@ -388,6 +388,8 @@ In 2025 the GovTech Maturity Index recorded [no regular government release of ci
 <!-- geopol.usa -->
 
 [In June 2026 Liquid C2, part of the Zimbabwean Econet Group, opened Africa's first Google Cloud Partner Experience Centre in Johannesburg](https://technomag.co.zw/masiyiwa-manyika-put-zimbabwean-capital-talent-at-centre-of-googles-1b-africa-cloud-push/). [Strive Masiyiwa and Google senior vice-president James Manyika appeared for Google's continent-wide cloud and AI jobs push at the Africa Cloud Summit that month](https://technomag.co.zw/masiyiwa-manyika-put-zimbabwean-capital-talent-at-centre-of-googles-1b-africa-cloud-push/). [The US embassy said on 25 September 2026 that all US health funding to Zimbabwe would end at the end of that month](https://www.independent.co.uk/news/world/americas/zimbabwe-donald-trump-hiv-harare-washington-b3056549.html). [Zimbabwe had withdrawn from a bilateral health memorandum](https://www.independent.co.uk/news/world/americas/zimbabwe-donald-trump-hiv-harare-washington-b3056549.html).
+
+[In December 2026 the US Congress passed a bill requiring companies headquartered in Zimbabwe and seven other African countries to hold a US licence to rent advanced AI chips through the cloud](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [The rule would apply above a computing threshold the US Commerce Department has still to set](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [Buying the chips has required a licence since 2023](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [On 24 December the US president said he would sign the bill](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/).
 
 ### China activities
 <!-- geopol.china -->
