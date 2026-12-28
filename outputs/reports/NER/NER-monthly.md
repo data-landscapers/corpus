@@ -1,11 +1,11 @@
 ---
 title: Niger — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: NER
-ledger_rows: 28
+ledger_rows: 29
 not_held: 1
-record: 989187bd33c8
+record: 194e2d0a2e4b
 ---
 
 # News, Nov – Dec 2026
@@ -385,6 +385,20 @@ Niger's Minister of Communication, Hamani Kargné, made his first official visit
 **[Niger : Sako simplifie les transferts d’argent entre la diaspora et l’Afrique](https://www.wearetech.africa/fr/fils/solutions/niger-sako-simplifie-les-transferts-d-argent-entre-la-diaspora-et-l-afrique)** — We Are Tech, 16 December 2026
 
 Sako is a Nigerien fintech founded in 2025. Its app lets people abroad send money to mobile money and other payout channels in Niger, and it reports more than 5,000 downloads from the Play Store.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">eTresorNiger treasury payment platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Plateforme eTresorNiger : La DGTCP achève la sensibilisation de ses agents dans les huit régions du Niger](https://www.lesahel.org/plateforme-etresorniger-la-dgtcp-acheve-la-sensibilisation-de-ses-agents-dans-les-huit-regions-du-niger/)** — Le Sahel, 28 December 2026
+
+eTresorNiger payment platform for state revenue, student grants and pensions; public campaign next.
 
 </div>
 

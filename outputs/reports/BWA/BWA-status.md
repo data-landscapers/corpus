@@ -1,12 +1,12 @@
 ---
 title: Botswana: status report
-compiled: 2026-12-27
+compiled: 2026-12-28
 place: BWA
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-09-02
 intersections_read: 10
-sources_cited: 258
+sources_cited: 259
 sections_written: 39
 not_established: 0
 acquire_lines: 35
@@ -18,7 +18,7 @@ acquire_lines: 35
 
 [In the Ibrahim Index for 2025 Botswana scored 67.5 out of 100 for overall governance, fourth of 54 African states](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-bw_EN.pdf). [It fell 1.0 points over 2016-2025](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-bw_EN.pdf).
 
-[In September 2025 BOCRA published a Universal Access and Service Fund Framework keeping the fund under its governance, with oversight by an independent board of trustees](https://www.bocra.org.bw/sites/default/files/sites/default/files/documents/BOTSWANA_UASF_FRAMEWORK_FINAL_VERSION.pdf). [The fund is financed chiefly through a 1% levy on licensed operators above a turnover threshold](https://www.bocra.org.bw/sites/default/files/sites/default/files/documents/BOTSWANA_UASF_FRAMEWORK_FINAL_VERSION.pdf) (2025). [It was established as a trust in April 2014 under the Communications Regulatory Authority Act](https://www.bocra.org.bw/sites/default/files/sites/default/files/documents/BOTSWANA_UASF_FRAMEWORK_FINAL_VERSION.pdf). [The ministry will consult stakeholders during 2026/27 on a revision of the 2007 national ICT policy](https://www.botswanaspeaks.gov.bw/media/COMMITTEE%20OF%20SUPPPLY%20SPEECHES/2026%20MCI%20COMMITTEE%20OF%20SUPPLY%20-%20%2016%2003%202026%20REVISED%20FINAL%20%28%20Hon%20Minister%29%201.pdf).
+[In September 2025 BOCRA published a Universal Access and Service Fund Framework keeping the fund under its governance, with oversight by an independent board of trustees](https://www.bocra.org.bw/sites/default/files/sites/default/files/documents/BOTSWANA_UASF_FRAMEWORK_FINAL_VERSION.pdf). [The fund is financed chiefly through a 1% levy on licensed operators above a turnover threshold](https://www.bocra.org.bw/sites/default/files/sites/default/files/documents/BOTSWANA_UASF_FRAMEWORK_FINAL_VERSION.pdf) (2025). [It was established as a trust in April 2014 under the Communications Regulatory Authority Act](https://www.bocra.org.bw/sites/default/files/sites/default/files/documents/BOTSWANA_UASF_FRAMEWORK_FINAL_VERSION.pdf). [The fund's 2024-2029 strategic plan aims for 90% internet use by 2029, from 73.5% in 2021, and 4G in all rural areas](http://www.bocra.org.bw/sites/default/files/sites/default/files/documents/UASF_2024-2029_Strategic_Plan_-_ver3.6_.pdf). [The ministry will consult stakeholders during 2026/27 on a revision of the 2007 national ICT policy](https://www.botswanaspeaks.gov.bw/media/COMMITTEE%20OF%20SUPPPLY%20SPEECHES/2026%20MCI%20COMMITTEE%20OF%20SUPPLY%20-%20%2016%2003%202026%20REVISED%20FINAL%20%28%20Hon%20Minister%29%201.pdf).
 
 <!-- derived -->
 The Universal Access and Service Fund ran for more than eleven years before it was given a published governance and financing framework.
@@ -136,13 +136,13 @@ The largest single commitment is the World Bank's USD 13 million health informat
 ### Connectivity
 <!-- infra.connect -->
 
-[In February 2026 the regulator approved Botswana Telecommunications Corporation's revised mobile data tariffs with immediate effect](https://www.mmegi.bw/business/btc-reduces-data-prices-following-regulator-approval/news). [The new one-day bundles start at P2 for 100MB](https://www.mmegi.bw/business/btc-reduces-data-prices-following-regulator-approval/news). [On 22 September 2025 the regulator announced the mobile operators' reductions under its own costing and pricing study](https://www.bocra.org.bw/node/62773). [Orange Botswana's cuts followed the study's conclusion in May 2025](https://www.bocra.org.bw/sites/default/files/Press_Release_-_Reduction_in_Data_Charges_for_Orange.pdf).
+[In February 2026 the regulator approved Botswana Telecommunications Corporation's revised mobile data tariffs with immediate effect](https://www.mmegi.bw/business/btc-reduces-data-prices-following-regulator-approval/news). [The new one-day bundles start at P2 for 100MB](https://www.mmegi.bw/business/btc-reduces-data-prices-following-regulator-approval/news). [On 22 September 2025 the regulator announced the mobile operators' reductions under its own costing and pricing study](https://www.bocra.org.bw/node/62773).
 
 [4G covered 98.2% of the population in March 2024](https://www.bocra.org.bw/sites/default/files/documents/BOCRA%202024%20ANNUAL%20REPORT%20WEB%20VERSION.pdf). [Mobile subscriptions stood at 4.67 million at the end of March 2026](https://www.ecofinagency.com/news-digital/2312-62084-botswana-overhauls-network-sharing-rules-to-open-telecom-market-to-more-competition). [In 2024 Statistics Botswana put internet use at 57.5% of individuals and household internet access at 68.9%](https://www.statsbots.org.bw/sites/default/files/publications/Botswana%20Household%20Access%20and%20Individual%20Use%20of%20ICT%27s%20Stats%20Brief%202024.pdf). [It found 84.2% of people aged five and over using a mobile telephone in 2024](https://www.statsbots.org.bw/sites/default/files/publications/Botswana%20Household%20Access%20and%20Individual%20Use%20of%20ICT%27s%20Stats%20Brief%202024.pdf).
 
 [In September 2026 BoFiNet raised its international capacity through the Ramatlabama and Pioneer Gate crossings from 300 Gbit/s to 1 Tbit/s, under a long-term lease](https://www.connectingafrica.com/fiber-networking/bofinet-upgrades-its-available-international-capacity-to-1tbit-s). [The first direct fibre link between Namibia's MTC and BoFiNet, Gobabis–Buitepos–Charles Hill, was completed by August 2026](https://observer24.com.na/trans-kalahari-4g-rollout-requires-n52m/). [The Botswana Internet Exchange in Gaborone, established in 2005, is defunct](https://www.pch.net/ixp/details/367). [In October 2026 BoFiNet announced an internet exchange point at its data centre](https://itweb.africa/article/bofinet-launches-digital-delta-ixp/8OKdWMDXL9VMbznQ). [By December 2026 about seven service providers were peering there, on its chief executive's account](https://www.mmegi.bw/ampArticle/124907). [In December 2026 BoFiNet's chief executive put its fibre network at nearly 14,000 km, with 227 of Botswana's 503 towns and villages on the backbone](https://www.thegazette.news/business-2/connecting-every-community-bridging-botswanas-digital-divide/).
 
-[In October 2026 the universal access fund had deployed 12 mobile broadband and voice sites with Orange Botswana along the 1,900km Trans-Kalahari Highway, for P34.5 million](https://itweb.africa/article/botswana-invests-in-highway-connectivity/8OKdWqDXOgQqbznQ).
+[In October 2026 the universal access fund had deployed 12 mobile broadband and voice sites with Orange Botswana along the 1,900km Trans-Kalahari Highway, for P34.5 million](https://itweb.africa/article/botswana-invests-in-highway-connectivity/8OKdWqDXOgQqbznQ). [In June 2025 the ITU found that Botswana had no policy provision or operating mechanism for mapping broadband coverage](https://africabbmaps.itu.int/wp-content/uploads/2025/06/Assessment-Report-Africa-BB-Maps-Regional-Event.pdf).
 
 [In August 2026 BTC targeted a commercial 5G launch in Gaborone by October 2026, behind Mascom and Orange, both live since 2022](https://www.itweb.africa/article/btc-steps-into-botswanas-5g-race/KWEBbvyLb2RqmRjO). No BTC 5G launch had been found as at November 2026. [On 20 November 2026 BTC and Starlink announced a direct-to-mobile satellite service for standard 4G smartphones outside terrestrial coverage](https://techafricanews.com/2026/11/20/btc-starlink-direct-to-mobile-satellite-service-botswana/). [Its commercial launch is set for early 2027, with no pricing announced](https://itweb.africa/article/starlink-brings-satellite-to-mobile-to-botswana/Gb3BwMWaGzDv2k6V).
 

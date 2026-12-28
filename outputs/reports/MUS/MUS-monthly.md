@@ -1,11 +1,11 @@
 ---
 title: Mauritius — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: MUS
-ledger_rows: 69
+ledger_rows: 76
 not_held: 6
-record: 5efb02157176
+record: 14f492aeb132
 ---
 
 # News, Nov – Dec 2026
@@ -40,6 +40,8 @@ record: 5efb02157176
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#standards">Standards</a>
 </nav>
 
 ### Strategies, plans and policies
@@ -81,6 +83,20 @@ The Mauritius cabinet noted on 18 December 2026 that the technology ministry is 
 **[Highlights of Cabinet Meeting, Friday 18 December 2026](https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting%20Friday%2018%20December%202026.pdf)** — Prime Minister's Office, Mauritius, 18 December 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Strategic Framework for Public Service and Administrative Reforms 2025-2029</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bilan des ministères | Raj Pentiah : Des outils lancés, des réformes encore attendues](https://lexpress.mu/s/raj-pentiah-des-outils-lances-des-reformes-encore-attendues-566244)** — L’Express, 28 December 2026
+
+Year review: e-scheme of service live, 2025-29 reform framework done, action plan and Reforms Bill still pending.
 
 </div>
 
@@ -252,6 +268,34 @@ A year-end review says Mauritius's ICT ministry moved from strategy to delivery 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Atal Bihari Vajpayee Institute of Public Service and Innovation Act 2025</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Bilan des ministères | Raj Pentiah : Des outils lancés, des réformes encore attendues](https://lexpress.mu/s/raj-pentiah-des-outils-lances-des-reformes-encore-attendues-566244)** — L’Express, 28 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public Sector Reforms Bill</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Bilan des ministères | Raj Pentiah : Des outils lancés, des réformes encore attendues](https://lexpress.mu/s/raj-pentiah-des-outils-lances-des-reformes-encore-attendues-566244)** — L’Express, 28 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
 ### Regional collaboration
 
 <div class="monthly-story" markdown="1">
@@ -357,6 +401,22 @@ Cloud Innovation says it has sued over AFRINIC's appointment of a chief executiv
 **[Bilan des ministères : De la digitalisation des services publics aux défis de l’intelligence artificielle](https://lexpress.mu/s/de-la-digitalisation-des-services-publics-aux-defis-de-lintelligence-artificielle-566219)** — L'Express (Maurice), 27 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+### Standards
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Commitment to the OECD Crypto-Asset Reporting Framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Jurisdictions committed to implement the Crypto-Asset Reporting Framework (CARF)](https://www.oecd.org/content/dam/oecd/en/networks/global-forum-tax-transparency/commitments-carf.pdf)** — OECD Global Forum on Transparency and Exchange of Information for Tax Purposes, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Global Forum list of CARF first exchanges: South Africa and Uganda 2027; Kenya, Nigeria, Mauritius, Seychelles 2028.
 
 </div>
 
@@ -511,6 +571,20 @@ Mauritius Telecom's chief executive Veemal Gungadin said the operator is committ
 **[U.S.-Africa Business Summit 2026: Questions à… Veemal Gungadin: «Renforcer la résilience de notre connectivité et le positionnement de Maurice entre les continents»](https://lexpress.mu/node/565446)** — L'Express (Maurice), 4 December 2026
 
 Mauritius Telecom's chief executive, Veemal Gungadin, told L'Express on 4 December 2026 of a Rs 20 billion, three-year investment programme. It covers submarine cables, fibre, 5G-Advanced, AI compute, sovereign cloud and start-ups. New submarine-cable investment is a priority for 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Emtel GPU compute service (ai.emtel.com)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Accord sur le Mauritius Africa-Asia Cable - MT et Emtel : faire de Maurice le hub numérique de l’Afrique](https://defimedia.info/accord-sur-le-mauritius-africa-asia-cable-mt-et-emtel-faire-de-maurice-le-hub-numerique-de-lafrique)** — Le Défi Media, 28 December 2026
+
+MAAC partners on hub plans: marine studies from early 2027, Emtel pitches disaster-recovery and regional cloud.
 
 </div>
 
@@ -888,6 +962,14 @@ Mauritius's public service minister, Raj Pentiah, said on 29 November 2026 that 
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Bilan des ministères | Raj Pentiah : Des outils lancés, des réformes encore attendues](https://lexpress.mu/s/raj-pentiah-des-outils-lances-des-reformes-encore-attendues-566244)** — L’Express, 28 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -913,6 +995,14 @@ From 1 December 2026, Mauritius's Traffic Branch offers driving licence procedur
 **[Intelligence artificielle : 5 000 fonctionnaires appelés à être formés](https://lexpress.mu/s/intelligence-artificielle-5-000-fonctionnaires-appeles-a-etre-formes-565684)** — L’Express, 10 December 2026
 
 Mauritius intends to train 5,000 civil servants in the responsible and secure use of AI. The public service minister said so in a parliamentary answer reported on 10 December 2026.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Bilan des ministères | Raj Pentiah : Des outils lancés, des réformes encore attendues](https://lexpress.mu/s/raj-pentiah-des-outils-lances-des-reformes-encore-attendues-566244)** — L’Express, 28 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -955,6 +1045,20 @@ Mauritius began testing cell broadcast disaster alerts to mobile phones on 11 De
 **[Osman Mahomed : Des réformes engagées, du chemin à parcourir aussi](https://lexpress.mu/s/osman-mahomed-des-reformes-engagees-du-chemin-a-parcourir-aussi-565884)** — L'Express (Maurice), 16 December 2026
 
 Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic Human Resource Management System</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Bilan des ministères | Raj Pentiah : Des outils lancés, des réformes encore attendues](https://lexpress.mu/s/raj-pentiah-des-outils-lances-des-reformes-encore-attendues-566244)** — L’Express, 28 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -1141,6 +1245,20 @@ An AI expert at Mauritius's technology ministry, Ruben Ramdhony, describes the f
 **[Classé 8e dans l’Ayre Index 2026 - Intelligence artificielle : comment le pays prépare ses jeunes aux métiers de demain](https://defimedia.info/classe-8e-dans-layre-index-2026-intelligence-artificielle-comment-le-pays-prepare-ses-jeunes-aux)** — Defimedia, 10 December 2026
 
 Mauritius will extend its certified Digital Proficiency Course to Rodrigues and add it, free, to compulsory computing lessons in Grades 7 to 9. The ICT ministry said online AI courses for young people in Rodrigues are also in preparation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Civil service training memorandum with India's National Centre for Good Governance</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Bilan des ministères | Raj Pentiah : Des outils lancés, des réformes encore attendues](https://lexpress.mu/s/raj-pentiah-des-outils-lances-des-reformes-encore-attendues-566244)** — L’Express, 28 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
