@@ -1,11 +1,11 @@
 ---
 title: Chad — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: TCD
-ledger_rows: 47
+ledger_rows: 50
 not_held: 18
-record: 729b33c33757
+record: dfa95c8c30be
 ---
 
 # News, Nov – Dec 2026
@@ -107,6 +107,20 @@ Chad's telecoms minister, Haliki Choua Mahamat, met Rwanda's ICT minister at ITU
 **[Rwanda and Chad sign health cooperation agreement following exchanges in digital health and disease surveillance](https://radiotv10.rw/en/rwanda-and-chad-sign-health-cooperation-agreement-following-exchanges-in-digital-health-and-disease-surveillance/)** — RADIOTV10, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
 Rwanda Biomedical Centre and Chad's National Institute of Public Health signed a memorandum by videoconference on 17 December 2026. It covers digital health, disease surveillance, research and capacity building.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fibre interconnection with Libya</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fibre optique : le Tchad renforce son maillage numérique et ouvre une liaison vers la Libye](https://lendjampost.com/fibre-optique-le-tchad-renforce-son-maillage-numerique-et-ouvre-une-liaison-vers-la-libye/)** — Le N'Djam Post, 28 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
+
+Fibre commissioned at Amdjarass and works begun on a cross-border link to Koufra, Libya.
 
 </div>
 
@@ -327,6 +341,20 @@ Internet connectivity in Chad fell from 14:20 UTC on 24 December 2026, according
 **[Chad: internet down for 48 min](https://geocables.com/cable-news/chad-connectivity-drop-20261226)** — GeoCables, 26 December 2026
 
 Internet connectivity in Chad fell by 81% for about 48 minutes on 26 December 2026, according to GeoCables network measurements. No cause was given.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Second phase of the communications infrastructure modernisation project (PMICE)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Fibre optique : le Tchad renforce son maillage numérique et ouvre une liaison vers la Libye](https://lendjampost.com/fibre-optique-le-tchad-renforce-son-maillage-numerique-et-ouvre-une-liaison-vers-la-libye/)** — Le N'Djam Post, 28 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
@@ -706,6 +734,14 @@ Chad began drafting a National Digital Transformation Strategy on 4 November 202
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[تشاد تتجه نحو ريادة الذكاء الاصطناعي بإعداد أول استراتيجية وطنية لتعزيز التحول الرقمي](https://www.alwihdainfo.com/tshd-ttjh-nhw-ryd-ldhk-lstn-y-b-dd-wl-strtyjy-wtny-lt-zyz-lthwl-lrqmy/)** — Alwihda Info, 28 December 2026
+
+Validation workshop for first AI strategy targets 30,000 jobs and a million beneficiaries by 2030.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -782,6 +818,8 @@ Summarised under [AI](#ai).
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
 <a href="#access-to-services">Access to services</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-divides">Digital divides</a>
 </nav>
 
 ### Access to services
@@ -809,6 +847,22 @@ Chad held a ceremony on 4 December 2026 that the national press agency reports a
 **[Le Sahel cherche de nouvelles routes internet vers la mer](https://www.latribune.fr/article/afrique/32000289863830/le-sahel-cherche-de-nouvelles-routes-internet-vers-la-mer)** — La Tribune Afrique, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
 
 La Tribune Afrique reported in December 2026 on new internet routes from the Sahel to the Mediterranean. Niger and Algeria linked their fibre networks in October 2026, and the Niger to Chad segment passed provisional technical acceptance in December. That segment could give Chadian operators another route once it is in service.
+
+</div>
+
+</div>
+
+### Digital divides
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Community multimedia centres under the universal service programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tchad - Service universel : le ministre Haliki Choua Mahamat met le numérique à la portée des populations d'Amdjarass](https://www.alwihdainfo.com/tchad-service-universel-le-ministre-haliki-choua-mahamat-met-le-numerique-a-la-portee-des-populations-damdjarass/)** — Alwihda Info, 28 December 2026
+
+ADETIC multimedia centre at Amdjarass, first opened in 2019, returns to service.
 
 </div>
 
