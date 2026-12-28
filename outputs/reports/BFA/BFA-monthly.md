@@ -1,11 +1,11 @@
 ---
 title: Burkina Faso — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: BFA
-ledger_rows: 57
+ledger_rows: 58
 not_held: 6
-record: 67d701fde9b2
+record: 74b8f0466e05
 ---
 
 # News, Nov – Dec 2026
@@ -329,6 +329,20 @@ Burkina Faso's Prime Minister opened the 21st Semaine du numérique in Ouagadoug
 **[Communiqué : Consultation publique sur l’opportunité et les conditions de mise en place des réseaux de radiocommunications mobiles professionnelles à accès public au Burkina Faso (communément appelés réseaux de talkies-walkies)](https://www.arcep.bf/communique-consultation-publique-sur-lopportunite-et-les-conditions-de-mise-en-place-des-reseaux-de-radiocommunications-mobiles-professionnelles-a-acces-public-au-burkina-faso-communement-appeles/)** — ARCEP, 9 December 2026
 
 Burkina Faso's communications regulator, ARCEP, opened a consultation on whether and how to set up public-access mobile radio networks, known as walkie-talkie networks. It invited comments through a questionnaire.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Reported state takeover of Telecel Faso</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina Faso : Telecel Faso bientôt dans l’escarcelle de l’État ?](https://www.financialafrik.com/2026/12/28/burkina-faso-telecel-faso-reprise-etat-planor-afrique/)** — Financial Afrik, 28 December 2026
+
+State reportedly close to taking over third mobile operator amid supplier debts and Huawei's interests.
 
 </div>
 
