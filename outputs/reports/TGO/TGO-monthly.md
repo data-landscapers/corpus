@@ -3,9 +3,9 @@ title: Togo — News, Nov – Dec 2026
 compiled: 2026-12-28
 period: 2026-11-01 to 2026-12-28
 place: TGO
-ledger_rows: 77
+ledger_rows: 82
 not_held: 12
-record: 6c5867147a65
+record: 0efface571d4
 ---
 
 # News, Nov – Dec 2026
@@ -92,6 +92,20 @@ Togo's communication regulator, HARC, called on content creators, bloggers and i
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">National cloud strategy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Implementation Status & Results Report: Togo Digital Acceleration Project (P179138)](https://documents1.worldbank.org/curated/en/099113026175029107/pdf/P179138-8b1ed968-9281-4d0b-9120-85f9c0d685fd.pdf)** — The World Bank, 30 November 2026
+
+Ratings cut to moderately satisfactory on unsigned connectivity contracts; USD 20m additional financing effective.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">National E-Commerce Strategy 2022-2026</p>
 
 <div class="bulletin-item" markdown="1">
@@ -99,6 +113,20 @@ Togo's communication regulator, HARC, called on content creators, bloggers and i
 **[Togo: ECA supports transition towards a new National E-Commerce strategy](https://www.uneca.org/stories/togo-eca-supports-transition-towards-new-national-e-commerce-strategy)** — UN Economic Commission for Africa, 30 November 2026
 
 Togo and the UN Economic Commission for Africa are holding a workshop in Lomé on 1 and 2 December 2026. It reviews the National E-Commerce Strategy 2022-2026 and sets priorities for 2027-2031. The new strategy is to align with the ECOWAS e-commerce strategy and the AfCFTA Digital Trade Protocol.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National e-waste strategy</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Implementation Status & Results Report: Togo Digital Acceleration Project (P179138)](https://documents1.worldbank.org/curated/en/099113026175029107/pdf/P179138-8b1ed968-9281-4d0b-9120-85f9c0d685fd.pdf)** — The World Bank, 30 November 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -151,6 +179,20 @@ Togo's media regulator, HARC, has made social media regulation a priority for 20
 **[The Shrinking Civic Space in Togo: A Situational Report on Freedom of Expression, Press Freedom and Digital Rights in Togo, September 2025 – September 2026](https://mfwa.org/wp-content/uploads/2026/11/Togo-FoE-Annual-Report_2025-2026-designed-2.pdf)** — Media Foundation for West Africa, 1 November 2026
 
 The Media Foundation for West Africa reviewed free expression in Togo to September 2026. It covers the previous twelve months. Prosecutors treated social media posts as security offences. Some detainees waited ten days to see a judge.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Code du numerique (unified digital code)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Implementation Status & Results Report: Togo Digital Acceleration Project (P179138)](https://documents1.worldbank.org/curated/en/099113026175029107/pdf/P179138-8b1ed968-9281-4d0b-9120-85f9c0d685fd.pdf)** — The World Bank, 30 November 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -349,6 +391,20 @@ Togo's National Assembly gave final approval on 22 December 2026 to a 2027 budge
 </div>
 
 ### New investments
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Togo Digital Acceleration Project</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Implementation Status & Results Report: Togo Digital Acceleration Project (P179138)](https://documents1.worldbank.org/curated/en/099113026175029107/pdf/P179138-8b1ed968-9281-4d0b-9120-85f9c0d685fd.pdf)** — The World Bank, 30 November 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -651,6 +707,14 @@ Togo's digital transformation ministry met administrations in Lomé on 22 and 23
 **[Bientôt la fin des photocopies à répétition](https://www.republicoftogo.com/toutes-les-rubriques/societe/bientot-la-fin-des-photocopies-a-repetition)** — République Togolaise, 26 December 2026
 
 Togo plans a secure X-Road network so that public bodies can share records instead of asking citizens for them again. The government said in December 2026 that it was consulting administrations on operating rules before launch.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Moins de documents, plus de célérité…, le Togo prépare un dispositif simplifié pour son administration](https://www.republiquetogolaise.tg/services-publics/2812-12632-moins-de-documents-plus-de-celerite-le-togo-prepare-un-dispositif-simplifie-pour-son-administration)** — Togo Officiel, 28 December 2026
+
+90-day roadmap for the X-Road-based RSIA drawn up at Lomé workshop of 22-23 December.
 
 </div>
 
@@ -1133,6 +1197,20 @@ Yas Group has signed Whale Cloud to modernise its operations and business suppor
 </div>
 
 ### Innovation ecosystem
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Innovation Agency</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Implementation Status & Results Report: Togo Digital Acceleration Project (P179138)](https://documents1.worldbank.org/curated/en/099113026175029107/pdf/P179138-8b1ed968-9281-4d0b-9120-85f9c0d685fd.pdf)** — The World Bank, 30 November 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
