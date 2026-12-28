@@ -1,11 +1,11 @@
 ---
 title: Togo — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: TGO
-ledger_rows: 78
+ledger_rows: 77
 not_held: 12
-record: ea54a38b8356
+record: 6c5867147a65
 ---
 
 # News, Nov – Dec 2026
@@ -1108,6 +1108,14 @@ Togo has invited start-ups and developers to list locally built software on BoD-
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Togo Opens Software Platform to Local Developers](https://www.togofirst.com/en/itc/2311-20728-togo-opens-software-platform-to-local-developers)** — Togo First, 23 November 2026
+
+Togo opened a call on 20 November 2026 for local developers to list software on the BoD-TPME platform. Applications close on 8 January 2027; small businesses buying listed tools may receive subsidies. Agence Togo Digital developed the platform, a digital toolkit for small businesses launched in Kara in June 2026.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1125,20 +1133,6 @@ Yas Group has signed Whale Cloud to modernise its operations and business suppor
 </div>
 
 ### Innovation ecosystem
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital toolkit for micro and small enterprises (BoD-TPME)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Togo Opens Software Platform to Local Developers](https://www.togofirst.com/en/itc/2311-20728-togo-opens-software-platform-to-local-developers)** — Togo First, 23 November 2026
-
-Togo opened a call on 20 November 2026 for local developers to list software on the BoD-TPME platform. Applications close on 8 January 2027; small businesses buying listed tools may receive subsidies. Agence Togo Digital developed the platform, a digital toolkit for small businesses launched in Kara in June 2026.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
