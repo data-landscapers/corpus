@@ -63,6 +63,7 @@ absa-bank-botswana,absa-bank-botswana,Absa Bank Botswana,BWA,other,auto
 absa-bank-ghana,absa-bank-ghana,Absa Bank Ghana,GHA,other,auto
 absa-bank-kenya,absa-bank-kenya,Absa Bank Kenya,KEN,other,auto
 absa-bank-mauritius,absa-bank-mauritius,Absa Bank Mauritius Ltd,MUS,other,auto
+absa-bank-uganda,absa-bank-uganda,Absa Bank Uganda,UGA,other,auto
 abu-dhabi-health-data-services,abu-dhabi-health-data-services,Abu Dhabi Health Data Services,BWA,other,auto
 abu-dhabi-ports-company,abu-dhabi-ports-company,Abu Dhabi Ports Company PJSC,MDG,other,auto
 abuco,abuco,ABUCO,BDI,other,auto
@@ -138,8 +139,10 @@ add-morocco,add-morocco,ADD MAROC,MAR,other,auto
 addinn,addinn,ADDINN,COD,other,auto
 addis-ababa-city-administration,addis-ababa-city-administration,Addis Ababa City Administration,ETH,other,auto
 addis-ababa-civil-registration-resident-services-agency,addis-ababa-civil-registration-resident-services-agency,Addis Ababa Civil Registration and Residency Services Agency,ETH,other,auto
+addis-ababa-ethics-anti-corruption-commission,addis-ababa-ethics-anti-corruption-commission,Addis Ababa City Administration Ethics and Anti-Corruption Commission,ETH,other,auto
 addis-ababa-finance-bureau,addis-ababa-finance-bureau,Finance Bureau,ETH,other,auto
 addis-ababa-innovation-and-technology-development-bureau,addis-ababa-innovation-and-technology-development-bureau,Addis Ababa Innovation and Technology Development Bureau,ETH,other,auto
+addis-ababa-transport-bureau,addis-ababa-transport-bureau,Addis Ababa Transport Bureau,ETH,other,auto
 addis-ababa-university,addis-ababa-university,Addis Ababa University,ETH,other,auto
 addis-ai,addis-ai,Addis AI,ETH,other,auto
 addis-fortune,addis-fortune,Addis Fortune,ETH,other,auto
@@ -992,6 +995,7 @@ atri-energy-transition,atri-energy-transition,ATRI Energy Transition Private Lim
 attawfiq-microfinance,attawfiq-microfinance,Attawfiq Microfinance,MAR,other,auto
 attijariwafa-bank,attijariwafa-bank,Attijariwafa bank,MAR,other,auto
 attorney-general-mauritius,attorney-general-mauritius,Attorney General,MUS,other,auto
+attorney-general-tanzania,attorney-general-tanzania,Attorney General of Tanzania,TZA,other,auto
 attorney-general-uganda,attorney-general-uganda,Attorney General of Uganda,UGA,other,auto
 attorney-generals-office-ghana,attorney-generals-office-ghana,Office of the Attorney-General and Ministry of Justice,GHA,other,auto
 attorney-generals-office-libya,attorney-generals-office-libya,Attorney General's Office,LBY,other,auto
@@ -1318,6 +1322,7 @@ bsmart-technology,bsmart-technology,BSMART Technology,XEA,other,auto
 btw-media,btw-media,BTW Media,,other,auto
 bubble-mozambique,bubble-mozambique,Bubble,MOZ,other,auto
 bucrep-cameroon,bucrep-cameroon,BUCREP,CMR,other,auto
+budget-advocacy-network-sierra-leone,budget-advocacy-network-sierra-leone,Budget Advocacy Network,SLE,other,auto
 budget-office-of-the-federation-nigeria,budget-office-of-the-federation-nigeria,Budget Office of the Federation,NGA,other,auto
 buganda-road-chief-magistrates-court,buganda-road-chief-magistrates-court,Buganda Road Chief Magistrates’ Court,UGA,other,auto
 bugwe-kingdom,bugwe-kingdom,Bugwe Kingdom,UGA,other,auto
@@ -2081,6 +2086,7 @@ conselho-nacional-de-estatistica-cabo-verde,conselho-nacional-de-estatistica-cab
 conselho-superior-da-magistratura-judicial-cabo-verde,conselho-superior-da-magistratura-judicial-cabo-verde,Conselho Superior da Magistratura Judicial de Cabo Verde,CPV,other,auto
 consolidated-data-storage,consolidated-data-storage,Consolidated Data Storage,NGA,other,auto
 constitution-review-committee-ghana,constitution-review-committee-ghana,Constitution Review Committee,GHA,other,auto
+constitution-review-implementation-committee-ghana,constitution-review-implementation-committee-ghana,Constitution Review Implementation Committee,GHA,other,auto
 constitutional-court-of-zambia,constitutional-court-of-zambia,Constitutional Court,ZMB,other,auto
 consulting-co-mz,consulting-co-mz,Consulting.co.mz,MOZ,other,auto
 consumer-protection-agency-egypt,consumer-protection-agency-egypt,Consumer Protection Agency,EGY,other,auto
@@ -2381,7 +2387,7 @@ department-of-human-resource-management-and-development-malawi,department-of-hum
 department-of-human-settlements-south-africa,department-of-human-settlements-south-africa,"Department of Human Settlements, South Africa",ZAF,government,auto
 department-of-immigration-and-citizenship-services-malawi,department-of-immigration-and-citizenship-services-malawi,Malawi Department of Immigration and Citizenship Services,MWI,government,auto
 department-of-immigration-and-civil-status-seychelles,department-of-immigration-and-civil-status-seychelles,"Department of Immigration and Civil, Seychelles",SYC,government,auto
-department-of-immigration-malawi,department-of-immigration-malawi,"Immigration Department, Malawi",MWI,government,auto
+department-of-immigration-malawi,department-of-immigration-malawi,"Department of Immigration, Malawi",MWI,government,auto
 department-of-immigration-zimbabwe,department-of-immigration-zimbabwe,"Department of Immigration, Zimbabwe",ZWE,government,auto
 department-of-information-communication-technology-seychelles,department-of-information-communication-technology-seychelles,"Department of Information Communication Technology, Seychelles",SYC,government,auto
 department-of-international-relations-and-cooperation-south-africa,department-of-international-relations-and-cooperation-south-africa,"Department of International Relations and Cooperation, South Africa",ZAF,government,auto
@@ -2479,6 +2485,7 @@ dgsn-mauritanie,dgsn-mauritanie,Direction générale de la sureté nationale,MRT
 dgsn-morocco,dgsn-morocco,La DGSN,MAR,other,auto
 dgssi-morocco,dgssi-morocco,DGSSI,MAR,other,auto
 dgtcp-guinee,direction-generale-tresor-comptabilite-publique-guinee,Direction Générale du Trésor et de la Comptabilité Publique,GIN,other,auto
+dgtcp-niger,dgtcp-niger,Direction générale du trésor et de la comptabilité publique,NER,other,auto
 dgtcp-tchad,dgtcp-tchad,Direction générale du Trésor et de la Comptabilité publique,TCD,other,auto
 dgted-cabo-verde,dgted-cabo-verde,DGTED,CPV,other,auto
 dgti-tunisie,dgti-tunisie,Direction Générale des Technologies de l’Information (DGTI),TUN,other,auto
@@ -2613,6 +2620,7 @@ direction-generale-ressources-eau-burkina-faso,direction-generale-ressources-eau
 direction-generale-transports-terrestres-congo,direction-generale-transports-terrestres-congo,Direction générale des transports terrestres,COG,other,auto
 direction-generale-tresor-comptabilite-publique-benin,direction-generale-tresor-comptabilite-publique-benin,Direction générale du Trésor et de la Comptabilité publique,BEN,other,auto
 direction-generale-tresor-comptabilite-publique-guinee,direction-generale-tresor-comptabilite-publique-guinee,Direction générale du Trésor et de la Comptabilité publique,GIN,other,auto
+direction-nationale-agriculture-mali,direction-nationale-agriculture-mali,National Directorate of Agriculture,MLI,other,auto
 direction-nationale-de-la-population-mali,direction-nationale-de-la-population-mali,Direction Nationale de la Population,MLI,other,auto
 direction-nationale-economie-numerique-guinee,direction-nationale-economie-numerique-guinee,Direction nationale de l’Économie numérique,GIN,other,auto
 direction-nationale-economie-numerique-mali,direction-nationale-economie-numerique-mali,Direction nationale de l’économie numérique du Mali,MLI,other,auto
@@ -2674,6 +2682,7 @@ dpi-africa,dpi-africa,DPI Africa,XAF,other,auto
 dpi4africa,dpi4africa,DPI4Africa,XAF,other,auto
 dpme-south-africa,dpme-south-africa,Achieved DPME,ZAF,other,auto
 dpsa-south-africa,dpsa-south-africa,Department of Public Service and Administration,ZAF,other,auto
+dragonfly-aerospace,dragonfly-aerospace,Dragonfly Aerospace,XAF,other,auto
 drc-fintech-association,drc-fintech-association,DRC Fintech Association,COD,other,auto
 drc-ministry-of-finance,ministere-des-finances-rdc,"Ministère des Finances, DR Congo",COD,government,auto
 dreams-hub-gnq,dreams-hub-gnq,Dreams Hub,GNQ,other,auto
@@ -3549,7 +3558,7 @@ ggpen,ggpen,GGPEN,AGO,other,auto
 ghana-anti-corruption-coalition,ghana-anti-corruption-coalition,Ghana Anti-Corruption Coalition,GHA,other,auto
 ghana-association-of-banks,ghana-association-of-banks,Ghana Association of Banks,GHA,other,auto
 ghana-atomic-energy-commission,ghana-atomic-energy-commission,Ghana Atomic Energy Commission,GHA,other,auto
-ghana-audit-service,ghana-audit-service,Audit Service,GHA,other,auto
+ghana-audit-service,auditor-general-ghana,Ghana Audit Service,GHA,other,auto
 ghana-business-news,ghana-business-news,Ghana Business News,GHA,other,auto
 ghana-chamber-of-telecommunications,ghana-chamber-of-telecommunications,Ghana Chamber of Telecommunications,GHA,other,auto
 ghana-civil-aviation-authority,ghana-civil-aviation-authority,Ghana Civil Aviation Authority,GHA,other,auto
@@ -5764,7 +5773,7 @@ ministere-interieur-collectivites-locales-transports-algeria,ministere-interieur
 ministere-interieur-decentralisation-congo,ministere-interieur-decentralisation-congo,"Ministère de l'intérieur et de la décentralisation, Congo",COG,government,auto
 ministere-interieur-djibouti,ministere-interieur-djibouti,"Ministère de l'Intérieur, Djibouti",DJI,government,auto
 ministere-interieur-gabon,ministere-interieur-gabon,"Ministère de l’Intérieur, Gabon",GAB,government,auto
-ministere-interieur-mauritanie,ministere-interieur-mauritanie,"Ministère de l’Intérieur, de la Décentralisation et du Développement local, Mauritania",MRT,government,auto
+ministere-interieur-mauritanie,ministere-interieur-mauritanie,"Ministère de l’Intérieur et de la Décentralisation, Mauritania",MRT,government,auto
 ministere-interieur-niger,ministere-interieur-niger,"ministère nigérien de l'Intérieur, de la Sécurité publique et de l'Administration du territoire",NER,government,auto
 ministere-interieur-securite-publique-benin,ministere-interieur-securite-publique-benin,"Ministère de l'Intérieur et de la Sécurité publique, Benin",BEN,government,auto
 ministere-interieur-securite-publique-centrafrique,ministere-interieur-securite-publique-centrafrique,"Ministère de l’Intérieur et de la Sécurité publique, Central African Republic",CAF,government,auto
@@ -6005,7 +6014,7 @@ ministry-of-communications-knowledge-and-technology-botswana,ministry-of-communi
 ministry-of-communications-niger,ministry-of-communications-niger,"Ministry of Communications, Niger",NER,government,auto
 ministry-of-communications-science-and-technology-lesotho,ministry-of-communications-science-and-technology-lesotho,"Ministry of Communications, Science and Technology, Lesotho",LSO,government,auto
 ministry-of-community-development-and-social-services-zambia,ministry-of-community-development-and-social-services-zambia,"Ministry of Community Development and Social Services, Zambia",ZMB,government,auto
-ministry-of-community-development-gender-women-and-special-groups-tanzania,ministry-of-community-development-gender-women-and-special-groups-tanzania,"Ministry of Community Development, Gender Issues, Women and Special Populations, Tanzania",TZA,government,auto
+ministry-of-community-development-gender-women-and-special-groups-tanzania,ministry-of-community-development-gender-women-and-special-groups-tanzania,"Ministry of Community Development, Gender, Women and Special Groups, Tanzania",TZA,government,auto
 ministry-of-culture-and-francophonie-cote-divoire,ministry-of-culture-and-francophonie-cote-divoire,"Ministère de la Culture et de la Francophonie, Cote d'Ivoire",CIV,government,auto
 ministry-of-culture-and-information-sudan,ministry-of-culture-and-information-sudan,"Ministry of Culture and Information, Sudan",SDN,government,auto
 ministry-of-decentralisation-benin,ministry-of-decentralisation-benin,"Ministère de la Décentralisation et de la Gouvernance locale, Benin",BEN,government,auto
@@ -6282,6 +6291,7 @@ ministry-of-information-and-civic-education-sierra-leone,sierra-leone-ministry-o
 ministry-of-information-and-communication-infrastructure-gambia,ministry-of-information-and-communication-infrastructure-gambia,"Ministry of Information and Communication Infrastructure, Gambia",GMB,government,auto
 ministry-of-information-and-communication-sierra-leone,ministry-of-information-and-communication-sierra-leone,"Ministry of Information and Communications, Sierra Leone",SLE,government,auto
 ministry-of-information-and-communication-technology-namibia,ministry-of-information-and-communication-technology-namibia,"Ministry of Information and Communication Technology, Namibia",NAM,government,auto
+ministry-of-information-and-communication-technology-somaliland,ministry-of-information-and-communication-technology-somaliland,"Ministry of Information and Communication Technology, Somalia",SOM,government,auto
 ministry-of-information-and-digitalisation-malawi,ministry-of-information-and-digitalisation-malawi,"Ministry of Information and Digitalisation, Malawi",MWI,government,auto
 ministry-of-information-and-digitalization-malawi,ministry-of-information-and-digitalization-malawi,Malawi Ministry of Information and Digitalization,MWI,government,auto
 ministry-of-information-and-media-zambia,ministry-of-information-and-media-zambia,"Ministry of Information and Media, Zambia",ZMB,government,auto
@@ -6650,6 +6660,7 @@ monty-mobile,monty-mobile,Monty Mobile,GMB,other,auto
 moov-africa-benin,moov-africa-benin,Moov Africa Bénin,BEN,other,auto
 moov-africa-burkina-faso,moov-africa-burkina-faso,Moov Africa Burkina Faso,BFA,other,auto
 moov-africa-centrafrique,moov-africa-centrafrique,Moov Africa Centrafrique,CAF,other,auto
+moov-africa-cote-divoire,moov-africa-cote-divoire,MOOV AFRICA,CIV,other,auto
 moov-africa-gabon-telecom,moov-africa-gabon-telecom,Moov Africa Gabon Telecom,GAB,other,auto
 moov-africa-malitel,moov-africa-malitel,Moov Africa Malitel,XAF,other,auto
 moov-africa-tchad,moov-africa-tchad,Moov Africa Tchad,TCD,other,auto
@@ -6760,6 +6771,7 @@ n-one-datacenters,n-one-datacenters,Datacenters,MAR,other,auto
 naaip,naaip,NAAIP,NGA,other,auto
 naba-info,naba-info,Naba Info,BFA,other,auto
 naccima,naccima,NACCIMA,NGA,other,auto
+naci-south-africa,naci-south-africa,NACI Council,ZAF,other,auto
 nacsa,nacsa,NaCSA,SLE,other,auto
 nadmo-ghana,nadmo-ghana,NADMO,GHA,other,auto
 nadra,nadra,NADRA,SOM,other,auto
@@ -7913,7 +7925,7 @@ programme-national-de-connectivite-rurale,programme-national-de-connectivite-rur
 programme-national-filets-sociaux-congo,programme-national-filets-sociaux-congo,Programme National des Filets Sociaux,COG,other,auto
 programme-national-lutte-tuberculose-niger,programme-national-lutte-tuberculose-niger,National Tuberculosis Control Program,NER,other,auto
 programme-national-lutte-tuberculose-rdc,programme-national-lutte-tuberculose-rdc,Programme national de lutte contre la tuberculose,COD,other,auto
-programme-national-sante-numerique-tchad,programme-national-sante-numerique-tchad,Programme national de santé numérique,TCD,other,auto
+programme-national-sante-numerique-tchad,programme-national-sante-numerique-tchad,programme national de la santé numérique,TCD,other,auto
 programme-national-tuberculose-burkina-faso,programme-national-tuberculose-burkina-faso,National Tuberculosis Program,BFA,other,auto
 progres-eco,progres-eco,Progres-Eco,,other,auto
 progresssoft,progresssoft,ProgressSoft,JOR,other,auto
@@ -8905,6 +8917,7 @@ tagaddod,tagaddod,Tagaddod,EGY,other,auto
 tahmo,tahmo,Trans-African Hydro-Meteorological Observatory,GHA,other,auto
 taifa-leo,taifa-leo,Taifa Leo,KEN,other,auto
 taiwan-ministry-of-economic-affairs,taiwan-ministry-of-economic-affairs,Taiwan’s Ministry of Economic Affairs,TWN,government,auto
+taiwanicdf,taiwanicdf,TaiwanICDF,SWZ,other,auto
 takealot,takealot,Takealot,ZAF,other,auto
 talk-africa,talk-africa,Talk Africa,KEN,other,auto
 tamghrabit360,tamghrabit360,Tamghrabit360,MAR,other,auto
@@ -9414,6 +9427,7 @@ tuneps-tunisia,tuneps-tunisia,TUNEPS,TUN,other,auto
 tunisia-online-news,tunisia-online-news,Tunisia Online News,TUN,other,auto
 tunisia-presidency-government,tunisia-presidency-government,"Presidency of Government, Tunisia",TUN,government,auto
 tunisian-ai-society,tunisian-ai-society,Tunisian AI Society,TUN,other,auto
+tunisian-association-for-local-governance,tunisian-association-for-local-governance,Tunisian Association for Local Governance,TUN,other,auto
 tunisie-numerique,tunisie-numerique,Tunisie Numérique,TUN,other,auto
 tunisie-telecom,tunisie-telecom,Tunisie Telecom,TUN,other,auto
 tunisie-tribune,tunisie-tribune,Tunisie Tribune,TUN,other,auto
