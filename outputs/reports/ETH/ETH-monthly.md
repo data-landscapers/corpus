@@ -1,11 +1,11 @@
 ---
 title: Ethiopia — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: ETH
-ledger_rows: 85
-not_held: 5
-record: 982104360855
+ledger_rows: 90
+not_held: 4
+record: de4dfa56d756
 ---
 
 # News, Nov – Dec 2026
@@ -375,6 +375,14 @@ Ethio telecom has extended 4G LTE-Advanced service to 33 more towns in southern 
 **[Ethio telecom extends 4G LTE-Advanced rollout to 12 more towns as national coverage target rises to 95%](https://techreviewafrica.com/news/8799/ethio-telecom-extends-4g-lte-advanced-rollout-to-12-more-towns-as-national-coverage-target-rises-to-95)** — Tech Review Africa, 12 December 2026
 
 Ethio telecom announced 4G LTE-Advanced service in 12 more southern and south-western towns, reported on 12 December 2026. Its target is 95% 4G population coverage by the end of 2026/27, against 82.23% in 2025/26.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethio telecom extends 4G LTE-advance connectivity to 18 more Ethiopian towns](https://techreviewafrica.com/news/9062/ethio-telecom-extends-4g-lte-advance-connectivity-to-18-more-ethiopian-towns)** — Tech Review Africa, 28 December 2026
+
+Eighteen Oromia towns added; plan targets 4G sites rising from 6,924 to 11,014 in 2026/27.
 
 </div>
 
@@ -936,6 +944,20 @@ M-PESA Ethiopia said in December 2026 that customers of any bank app or wallet c
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Addis Ababa directive on digital payments in public transport</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Addis to require digital payment options on buses, taxis](https://capitalethiopia.com/2026/12/27/addis-to-require-digital-payment-options-on-buses-taxis/)** — Capital, 27 December 2026
+
+Addis Ababa directive requires buses and taxis to accept digital payments; no enforcement date yet.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -947,6 +969,20 @@ M-PESA Ethiopia said in December 2026 that customers of any bank app or wallet c
 **[በከተሞች የዲጂታል አድራሻ ሥርዓትን ተግባራዊ በማድረግ የተሻለ አገልግሎት ለመስጠት እየተሰራ ነው](https://www.ena.et/web/amh/w/amh_10069212)** — Ethiopian News Agency (Amharic), 10 December 2026
 
 South Ethiopia Region is introducing a digital address system in Arba Minch, Wolaita Sodo, Dilla and Jinka, the state news agency reported on 10 December 2026. The aim is to finish within a 100-day plan.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Addis Ababa land registration system (CRPRS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[112,000 land files found with irregularities as Addis Ababa overhauls registration system](https://capitalethiopia.com/2026/12/27/112000-land-files-found-with-irregularities-as-addis-ababa-overhauls-registration-system/)** — Capital, 27 December 2026
+
+Irregularities in 112,000 files; new INSA system and 96-zone verification from 28 December 2026.
 
 </div>
 
@@ -1040,6 +1076,20 @@ Germany's KfW is recruiting consultants to redesign credit processes at the Deve
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Addis Ababa officials' electronic asset registration</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digital Transformation Strengthens Anti-Corruption Drive, Improves Public Service](https://www.ena.et/web/eng/w/eng_10153099)** — Ethiopian News Agency, 27 December 2026
+
+City cites 422 tech-supported services and nearly 172,000 asset registrations against graft.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -1081,6 +1131,20 @@ Ethiopia's civil service commissioner reported 129 Mesob one-stop service centre
 **[Ethio Telecom Partners Harari Bureau to Expand Digital Payments in Ethiopia](https://techafricanews.com/2026/12/04/ethio-telecom-harari-digital-payments-ethiopia/)** — Tech Africa News, 4 December 2026
 
 Ethio telecom signed a partnership with the Harari Urban Development and Construction Bureau, reported on 4 December 2026. It will take municipal service payments onto its telebirr platform. The plan includes linking telebirr to the Harari Smart Land Management System. That system covers land administration, property registration, construction permits and government housing.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Addis Ababa public services delivered with technology support</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Digital Transformation Strengthens Anti-Corruption Drive, Improves Public Service](https://www.ena.et/web/eng/w/eng_10153099)** — Ethiopian News Agency, 27 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 </div>
 
@@ -1221,6 +1285,20 @@ The Mohamed bin Zayed Foundation for Humanity announced US$135 million on 26 Nov
 </div>
 
 ### ICT Industry
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Vodacom change of control over Safaricom</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Vodafone Group Plc, H1 FY27 Results (six months ended 30 September 2026)](https://www.vodafone.com/~/media/Files/V/vodafone/corp/results-and-presentations/vodafone-h1-fy27-results-announcement.pdf)** — Vodafone Group Plc, 10 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Vodafone's H1 FY27 results say Kenya's Court of Appeal ordered on 13 October 2026 that the Safaricom stake stay as it is pending appeal. Vodafone Kenya holds the 15% bought from the Government for KES 204 billion. Vodafone expects an appeal date by end-December 2026 and has received KES 9 billion in contested dividends.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
