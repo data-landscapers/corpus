@@ -1,12 +1,12 @@
 ---
 title: South Sudan: status report
-compiled: 2026-12-25
+compiled: 2026-12-28
 place: SSD
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-10
 intersections_read: 7
-sources_cited: 276
+sources_cited: 278
 sections_written: 39
 not_established: 0
 acquire_lines: 51
@@ -342,6 +342,8 @@ In 2023 electricity reached [a minority of urban households and almost none of t
 
 For 2026 [the National Communication Authority set rural connectivity, child online protection and regulatory reform through ITU and East African Community cooperation as its priorities](https://www.onecitizendaily.com/index.php/2026/01/05/south-sudan-targets-rural-connectivity-child-online-safety-in-2026-digital-transformation-push/). [Access was still heavily concentrated in Juba](https://www.onecitizendaily.com/index.php/2026/01/05/south-sudan-targets-rural-connectivity-child-online-safety-in-2026-digital-transformation-push/). [Education quality and equality in education both rank near the bottom of the African table on the Ibrahim Index](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-ss_EN.pdf) (2025).
 
+On 28 December 2026 [the South Sudan Human Rights Commission warned that campaigning online and by broadcast for the February 2027 elections may exclude poor and rural voters](https://thedawn.com.ss/?p=1880). [It asked the government to widen internet coverage and discuss lower prices with providers](https://thedawn.com.ss/?p=1880).
+
 On 1 December 2026 [MTN South Sudan and UNHCR launched a connectivity partnership for refugees and host communities](https://www.unhcr.org/africa/news/press-releases/mtn-unhcr-launch-partnership-expand-digital-access-refugees-south-sudan). [Its first phase offers 2,500 subsidised smartphones, digital hubs and skills training at Gorom settlement in Juba](https://www.unhcr.org/africa/news/press-releases/mtn-unhcr-launch-partnership-expand-digital-access-refugees-south-sudan).
 
 ## Data
@@ -351,7 +353,7 @@ On 1 December 2026 [MTN South Sudan and UNHCR launched a connectivity partnershi
 
 [A second national strategy for the development of statistics had been drafted by June 2026, its endorsement delayed by political instability at the finance ministry](https://datalab.uneca.org/docs-acs/sites/default/files/ref-doc/acs-consolidated-bilateral-matrix-02.07.2026.pdf). [Surveys still drew on a sampling frame from 2008](https://datalab.uneca.org/docs-acs/sites/default/files/ref-doc/acs-consolidated-bilateral-matrix-02.07.2026.pdf) (June 2026).
 
-[The 2025 Multiple Indicator Cluster Survey, run by the statistics bureau with UNICEF across more than 10,000 households, reported in April 2026](https://www.eyeradio.org/s-sudan-first-ever-survey-exposes-gaps-in-women-and-children-services/). [It was the first nationally representative survey of women and children since independence](https://www.eyeradio.org/s-sudan-first-ever-survey-exposes-gaps-in-women-and-children-services/). [It found 42% of children attending primary school and 19% of children stunted](https://www.eyeradio.org/s-sudan-first-ever-survey-exposes-gaps-in-women-and-children-services/) (2025). [The president and the peace-agreement parties postponed the population census until after the December 2026 elections](https://eyeradio.org/nbs-commends-2026-election-decision-cautions-against-census-data-gaps/) (December 2025). [The bureau's chair warned that constituency boundaries lack the data a census would supply](https://eyeradio.org/nbs-commends-2026-election-decision-cautions-against-census-data-gaps/). [The bureau projects the population at about 16.36 million by the end of 2026 and 19.99 million by 2030](https://www.onecitizendaily.com/index.php/2026/07/23/south-sudans-population-is-projected-to-reach-20-million-by-2030/) (July 2026).
+[The 2025 Multiple Indicator Cluster Survey, run by the statistics bureau with UNICEF across more than 10,000 households, reported in April 2026](https://www.eyeradio.org/s-sudan-first-ever-survey-exposes-gaps-in-women-and-children-services/). [It was the first nationally representative survey of women and children since independence](https://www.eyeradio.org/s-sudan-first-ever-survey-exposes-gaps-in-women-and-children-services/). [It found 42% of children attending primary school and 19% of children stunted](https://www.eyeradio.org/s-sudan-first-ever-survey-exposes-gaps-in-women-and-children-services/) (2025). [The president and the peace-agreement parties postponed the population census until after the December 2026 elections](https://eyeradio.org/nbs-commends-2026-election-decision-cautions-against-census-data-gaps/) (December 2025). [The bureau's chair warned that constituency boundaries lack census data](https://eyeradio.org/nbs-commends-2026-election-decision-cautions-against-census-data-gaps/). [The bureau projects the population at about 16.36 million by the end of 2026 and 19.99 million by 2030](https://www.onecitizendaily.com/index.php/2026/07/23/south-sudans-population-is-projected-to-reach-20-million-by-2030/) (July 2026).
 
 [The capacity of the statistical system scored 16.3 out of 100 in 2025, last of 54 African states and down 15.4 points since 2016](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-ss_EN.pdf). South Sudan scored [under 20 per cent on both data services and data sources in 2023, against 50-69 per cent on data products](https://www.worldbank.org/en/programs/statistical-performance-indicators). [Before the 2025 survey, one household survey had been run in ten years, and no agricultural, business, health or labour force survey](https://www.worldbank.org/en/programs/statistical-performance-indicators) (2023). [The bureau pre-tested the first nationally representative labour force and migration survey, on tablets, in Juba from December 2025 to January 2026](https://www.ilo.org/resource/article/testing-methodology-and-digital-systems-labour-force-and-migration-survey). [A population census has been held within the last twenty years; an agricultural census and a business census have not](https://www.worldbank.org/en/programs/statistical-performance-indicators) (2023).
 
@@ -386,6 +388,8 @@ South Sudan Meteorological Services [is installing 27 more automatic weather sta
 <!-- geopol.usa -->
 
 [On 12 May 2026 the United States sanctioned Crawford Capital, the e-government contractor, accusing it of involvement in diverting public resources and foreign aid](https://thecapitaltimes.co.ug/on-the-spot-ura-links-with-us-sanctioned-south-sudan-firm-crawford-capital-raises-concern). [In June 2026 the company denied that it retains 75% of government revenue](https://www.sudanspost.com/crawford-denies-75-govt-revenue-retention-amid-mounting-public-scrutiny/).
+
+[In December 2026 the US Congress passed a bill requiring companies headquartered in South Sudan and seven other African countries to hold a US licence to rent advanced AI chips through the cloud](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [Buying the chips has required a licence since 2023](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [On 24 December the US president said he would sign the bill](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/).
 
 [In 2022 the US health department granted US$0.96 million for the national health information system](https://data-explorer.oecd.org/vis?lc=en&df[ds]=DcdDisseminateFinalDMZ&df[id]=DSD_CRS%40DF_CRS&df[ag]=OECD.DCD.FSD&dq=USA.SSD.1000.._T._T.C.Q._T..&pd=2022%2C2022&to[TIME_PERIOD]=false). It granted a further [US$3.89 million in 2023](https://data-explorer.oecd.org/vis?lc=en&df[ds]=DcdDisseminateFinalDMZ&df[id]=DSD_CRS%40DF_CRS&df[ag]=OECD.DCD.FSD&dq=USA.SSD.1000.._T._T.C.Q._T..&pd=2023%2C2023&to[TIME_PERIOD]=false) and [US$1.80 million in 2024](https://data-explorer.oecd.org/vis?lc=en&df[ds]=DcdDisseminateFinalDMZ&df[id]=DSD_CRS%40DF_CRS&df[ag]=OECD.DCD.FSD&dq=USA.SSD.1000.._T._T.C.Q._T..&pd=2024%2C2024&to[TIME_PERIOD]=false).
 

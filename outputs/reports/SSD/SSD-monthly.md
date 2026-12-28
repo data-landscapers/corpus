@@ -1,11 +1,11 @@
 ---
 title: South Sudan — News, Nov – Dec 2026
-compiled: 2026-12-25
-period: 2026-11-01 to 2026-12-25
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: SSD
-ledger_rows: 31
+ledger_rows: 33
 not_held: 9
-record: 0eda7c1a1e71
+record: 48614a0a8e5d
 ---
 
 # News, Nov – Dec 2026
@@ -26,6 +26,8 @@ record: 0eda7c1a1e71
 <a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geopolitics">Geopolitics</a>
 </nav>
 
 ## Governance
@@ -113,6 +115,20 @@ Nine Bank of South Sudan officials completed four days of training at the Bank o
 **[South Sudan downgraded in global ratings report on civic freedoms](https://monitor.civicus.org/press_release/2026/south-sudan/)** — CIVICUS Monitor, 8 December 2026
 
 The CIVICUS Monitor downgraded South Sudan's civic space rating from Repressed to Closed on 8 December 2026. It cited a new cybercrime law, postponed elections, renewed conflict and pressure on journalists. It says the law expands state control over online activity.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Human Rights Commission advisory on the February 2027 hybrid digital elections</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Human Rights Advisory on South Sudan's February 2027 Hybrid Digital General Elections](https://thedawn.com.ss/?p=1880)** — The Dawn, 28 December 2026
+
+Rights commission warns digital campaigns for February 2027 polls may exclude the poor and offline.
 
 </div>
 
@@ -597,6 +613,28 @@ The South Sudan Meteorological Service published a weekly outlook covering 4 to 
 **[South Sudan steps up efforts to develop its space sector](https://www.wearetech.africa/fr/fils/actualites/tech/le-soudan-du-sud-accelere-ses-efforts-pour-developper-son-secteur-spatial)** — wearetech.africa, 21 December 2026
 
 Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+## Geopolitics
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
+<a href="#us-hyperscaler-activities">US / hyperscaler activities</a>
+</nav>
+
+### US / hyperscaler activities
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Export Controls Modernization Act of 2026 (United States), as it applies to South Sudan</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zimbabwe, Sudan and six other African countries may need a US licence for AI chips](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/)** — Innovation Village, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ERI/ERI-monthly.html" title="ERI">Eritrea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a>
+
+Eight African arms-embargo states' firms would need licences to rent AI chips by cloud once rules follow signing.
 
 </div>
 

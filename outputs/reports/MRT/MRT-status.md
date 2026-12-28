@@ -1,12 +1,12 @@
 ---
 title: Mauritania: status report
-compiled: 2026-12-27
+compiled: 2026-12-28
 place: MRT
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-20
 intersections_read: 7
-sources_cited: 266
+sources_cited: 268
 sections_written: 39
 not_established: 1
 acquire_lines: 39
@@ -18,7 +18,7 @@ acquire_lines: 39
 
 [Mauritania scored 42.4 of 100 for overall governance in the 2026 Ibrahim Index](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-mr_EN.pdf), 41st of 54 African states. [Its score rose 1.6 points over 2016–2025](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-mr_EN.pdf).
 
-[The National Digital Transformation Agenda 2022–2025](https://mtnima.gov.mr/wp-content/uploads/2024/03/Agenda-Numerique-2022-25-MTNIMA.pdf) was the governing strategy. [Its public-administration pillar made interoperability and a national government cloud and intranet explicit objectives](https://mtnima.gov.mr/wp-content/uploads/2024/03/Agenda-Numerique-2022-25-MTNIMA.pdf), with targets to double internet usage and triple digital-economy employment. [On 4 December 2025 the digital ministry announced that preparation of a National Digital Transformation Agenda 2030 had begun](https://ami.mr/fr/archives/284785). [A November 2025 draft for its steering committee costs a 2026–2030 frame at EUR 550 million and puts budget execution under the 2022–2025 agenda at 29.3%](https://mtnima.gov.mr/wp-content/uploads/2025/12/DA2030_FivePager_Draft_FR_v2-1.pdf). No adopted text had been found as at December 2026. On 3 December 2026 [the digital ministry consulted business on a World Bank-supported national digital charter](https://mtnima.gov.mr/%d9%85%d8%b4%d8%a7%d9%88%d8%b1%d8%a7%d8%aa-%d9%85%d8%b9-%d8%a7%d9%84%d9%82%d8%b7%d8%a7%d8%b9-%d8%a7%d9%84%d8%ae%d8%a7%d8%b5-%d9%84%d8%a5%d8%b9%d8%af%d8%a7%d8%af-%d8%a7%d9%84%d9%85%d9%8a%d8%ab%d8%a7/). On 12 November 2026 [the digital ministry launched a National E-commerce Strategy 2026–2030, built on a 2023 eTrade Readiness Assessment with GIZ and UN Trade and Development support](https://unctad.org/meeting/launch-national-e-commerce-strategy-mauritania-0). In November 2025 [the digital ministry listed policies on the Internet of Things and on blockchain, and a digital economy vision, as in drafting or approval](https://fr.tawassoul.net/mauritanie-ue-reunion-pour-evaluer-le-niveau-de-cooperation-numerique-bilaterale/).
+[The National Digital Transformation Agenda 2022–2025](https://mtnima.gov.mr/wp-content/uploads/2024/03/Agenda-Numerique-2022-25-MTNIMA.pdf) was the governing strategy. [Its public-administration pillar made interoperability and a national government cloud and intranet explicit objectives](https://mtnima.gov.mr/wp-content/uploads/2024/03/Agenda-Numerique-2022-25-MTNIMA.pdf), with targets to double internet usage and triple digital-economy employment. [On 4 December 2025 the digital ministry announced that preparation of a National Digital Transformation Agenda 2030 had begun](https://ami.mr/fr/archives/284785). [A November 2025 draft for its steering committee costs a 2026–2030 frame at EUR 550 million and puts budget execution under the 2022–2025 agenda at 29.3%](https://mtnima.gov.mr/wp-content/uploads/2025/12/DA2030_FivePager_Draft_FR_v2-1.pdf). No adopted text had been found as at December 2026. In February 2019 [the government validated a national broadband and universal access strategy of more than 50 actions over five years](https://ami.mr/fr/Depeche-48101.html). On 3 December 2026 [the digital ministry consulted business on a World Bank-supported national digital charter](https://mtnima.gov.mr/%d9%85%d8%b4%d8%a7%d9%88%d8%b1%d8%a7%d8%aa-%d9%85%d8%b9-%d8%a7%d9%84%d9%82%d8%b7%d8%a7%d8%b9-%d8%a7%d9%84%d8%ae%d8%a7%d8%b5-%d9%84%d8%a5%d8%b9%d8%af%d8%a7%d8%af-%d8%a7%d9%84%d9%85%d9%8a%d8%ab%d8%a7/). On 12 November 2026 [the digital ministry launched a National E-commerce Strategy 2026–2030, built on a 2023 eTrade Readiness Assessment with GIZ and UN Trade and Development support](https://unctad.org/meeting/launch-national-e-commerce-strategy-mauritania-0). In November 2025 [the digital ministry listed policies on the Internet of Things and on blockchain, and a digital economy vision, as in drafting or approval](https://fr.tawassoul.net/mauritanie-ue-reunion-pour-evaluer-le-niveau-de-cooperation-numerique-bilaterale/).
 
 [A 68-page IPv6 transition strategy published in 2024](https://mtnima.gov.mr/wp-content/uploads/2024/05/strategie-nationale-IPV6.pdf) targets 25% migration by 2026. [A national strategy for open and interoperable data](https://dig.watch/resource/the-national-strategy-for-open-and-interoperable-data-of-mauritania) rests on three axes. They are an interoperability framework across government, open-data governance on Open Government Partnership principles, and open data for innovation. [A national artificial intelligence strategy](https://mtnima.gov.mr/wp-content/uploads/2024/07/strategie-AR-Final-26-07-2024-.pdf) was published in 2024.
 
@@ -334,7 +334,7 @@ In July 2026 [the Council of Ministers moved to replace the 2020 decree governin
 
 [Mobile communications is among the country's ten most improved measures in the 2026 Ibrahim Index](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-mr_EN.pdf), while [the Internet score was unchanged over 2016–2025](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-mr_EN.pdf). [Equality in education, enrolment and quality all improved over the decade](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-mr_EN.pdf).
 
-[Electricity access is overwhelmingly urban](https://data.worldbank.org/indicator/EG.ELC.ACCS.UR.ZS?locations=MR) (2023). In 2024 [UNDP described rural Mauritania as having comparatively limited connectivity and public-service infrastructure](https://www.undp.org/blog/mauritania-pilots-digital-id-app).
+[In 2023 34.45% of rural households had internet access, up from 18% in 2017, against a World Bank programme target of 35%](https://documents1.worldbank.org/curated/en/099060624114523566/pdf/BOSIB13c76e719052198311048cd491e7de.pdf). [Electricity access is overwhelmingly urban](https://data.worldbank.org/indicator/EG.ELC.ACCS.UR.ZS?locations=MR) (2023). In 2024 [UNDP described rural Mauritania as having comparatively limited connectivity and public-service infrastructure](https://www.undp.org/blog/mauritania-pilots-digital-id-app).
 
 ## Data
 
