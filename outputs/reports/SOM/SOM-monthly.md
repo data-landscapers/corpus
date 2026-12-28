@@ -1,11 +1,11 @@
 ---
 title: Somalia — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: SOM
-ledger_rows: 49
+ledger_rows: 54
 not_held: 1
-record: 5798bdc73c83
+record: d25fdd5b2b44
 ---
 
 # News, Nov – Dec 2026
@@ -28,6 +28,8 @@ record: 5798bdc73c83
 <a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geopolitics">Geopolitics</a>
 </nav>
 
 ## Governance
@@ -141,6 +143,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[Somalia Quietly Rewired Money, Now Joins Global Payments](https://www.dawan.africa/news/somalia-quietly-rewired-money-now-joins-global-payments)** — Dawan Africa, 21 December 2026
 
 Dawan Africa reviewed Somalia's payment systems on 21 December 2026, including its March entry to the Pan-African Payment and Settlement System. It reported that the instant payment system moved $276.42 million between January and November. Banks are also working with HALMEEL, a government service centre, on digital payments and verified identity.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Somaliland deposit protection regulation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Baanka Dhexe ee Somaliland oo Qabtay Kulan Wadatashi ah oo Ku Saabsan Hirgelinta Nidaamka Ilaalinta Dhigaalka](https://hadhwanaagnews.ca/articles/55489/Baanka-Dhexe-ee-Somaliland-oo-Qabtay-Kulan-Wadatashi-ah-oo-Ku%20Saabsan-Hirgelinta-Nidaamka-Ilaalinta-Dhigaalka)** — Hadhwanaag Media Network, 27 December 2026
+
+First draft deposit protection regulation put to banks and mobile money providers in Hargeisa.
 
 </div>
 
@@ -429,6 +445,20 @@ Somalia's upper house approved the national cybersecurity bill on 28 November 20
 **[Somalia Deploys Digital Platform for Anticipatory Action](https://somaliprobe.com/somalia-digital-platform-anticipatory-action/)** — Somali Probe, 29 November 2026
 
 The Somali Disaster Management Agency launched a shared digital platform for anticipatory action in Mogadishu on 28 November 2026. It opened the fourth-quarter meeting of the National Technical Working Group on Anticipatory Action. The platform collects data and shares it between government and partners. It also tracks preparedness activities and assesses their performance ahead of floods and droughts. The agency has not published its cost or the number of agencies connected.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">High School Certificate system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Soomaaliya oo dib u eegis ku samaynaysa nidaamka imtixaanaadka qaranka](https://hiiraan.com/news/2026/Dec/wararka_maanta28-195969.htm)** — Hiiraan Online, 28 December 2026
+
+Minister: national ID holders get certificates in two hours; 45,000 candidates this year.
 
 </div>
 
@@ -756,6 +786,20 @@ The leader of Somalia's Galmudug State launched an electronic business registrat
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Galmudug taxpayer database and digital district revenue records</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Galmudug to Rank Districts on Revenue and Services](https://www.dawan.africa/news/galmudug-to-rank-districts-on-revenue-and-services)** — Dawan Africa, 27 December 2026
+
+Districts failing revenue and service tests risk losing status; taxpayer database expected.
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -891,6 +935,42 @@ Summarised under [Data Exchange](#data-exchange).
 **[Breaking the Conflation Bottleneck in Data-Sparse Regions: A Persistent Entity Identifier Framework for Somaliland](https://isprs-archives.copernicus.org/articles/L-M-2-2026/163/2026/isprs-archives-L-M-2-2026-163-2026.html)** — ISPRS Archives, 23 December 2026
 
 A research paper proposes a framework of persistent identifiers for merging building data in Somaliland. It addresses places where no reference dataset exists.
+
+</div>
+
+</div>
+
+## Geopolitics
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
+<a href="#us-hyperscaler-activities">US / hyperscaler activities</a>
+</nav>
+
+### US / hyperscaler activities
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Export Controls Modernization Act of 2026 (United States), as it applies to Somalia</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zimbabwe, Sudan and six other African countries may need a US licence for AI chips](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/)** — Innovation Village, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ERI/ERI-monthly.html" title="ERI">Eritrea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a>
+
+Eight African arms-embargo states' firms would need licences to rent AI chips by cloud once rules follow signing.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">United States ban on remittances to Somalia</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Trump plans ban on US remittances to Somalia](https://itweb.africa/article/trump-plans-ban-on-us-remittances-to-somalia/mYZRXM9gBPVvOgA8)** — ITWeb Africa, 28 December 2026
+
+Trump says an executive order will ban US money transfers to Somalia; no timeframe given.
 
 </div>
 

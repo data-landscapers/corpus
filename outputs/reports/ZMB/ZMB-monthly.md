@@ -1,11 +1,11 @@
 ---
 title: Zambia — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: ZMB
 ledger_rows: 88
 not_held: 26
-record: 3d0e3cc6bfce
+record: c9ef262d8404
 ---
 
 # News, Nov – Dec 2026
@@ -460,6 +460,14 @@ Summarised under [Data protection](#data-protection).
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[ZCSA restores 10 government websites](https://www.lusakatimes.com/2026/12/28/zcsa-restores-10-government-websites/)** — Lusaka Times, 28 December 2026
+
+Over 20 sites were hit; Smart Zambia brought in on cyber hygiene; regulatory framework due in 2027.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -544,9 +552,25 @@ Zambia's cybersecurity agency is investigating a Christmas hack of government we
 
 <div class="bulletin-item" markdown="1">
 
+**[Analysis: Term Limits, The Hack And The Battle Over Blame](https://www.lusakatimes.com/2026/12/27/zambia-hack-battle-over-blame-term-limits/)** — Lusaka Times, 27 December 2026
+
+Both sides' hack theories unproven; 70% backed a two-term limit in July 2024 Afrobarometer interviews.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[Hacked auditor had warned government on cyber security](https://www.lusakatimes.com/2026/12/27/hacked-auditor-had-warned-government-on-cyber-security/)** — Lusaka Times, 27 December 2026
 
 Zambia's Auditor General reported in October 2026 that the civil service payroll ran on an unsupported database no longer receiving security patches. Hackers defaced the office's website on Christmas Day; the audit finding did not concern the public websites.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[ZCSA restores 10 government websites](https://www.lusakatimes.com/2026/12/28/zcsa-restores-10-government-websites/)** — Lusaka Times, 28 December 2026
+
+Summarised under [Cybersecurity](#cybersecurity).
 
 </div>
 
@@ -1567,6 +1591,14 @@ Zambia launched a public website for its digital verbal autopsy system on 10 Dec
 **[Governor's Remarks at the Signing Ceremony of the BoPSC MoU](https://www.publicnow.com/view/4E58C6528F548F34891C6F395DE5F6AF7C1E74CF?1797925611=)** — Bank of Zambia, 22 December 2026
 
 The Bank of Zambia and partner institutions signed an agreement in December 2026 on sharing balance of payments data. It provides for quarterly reconciliation, with the central bank as secretariat.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zambia Formalizes Data Sharing to Improve Balance-of-Payments Statistics](https://www.ecofinagency.com/news-services/2812-62135-zambia-formalizes-data-sharing-to-improve-balance-of-payments-statistics)** — Ecofin Agency, 28 December 2026
+
+Central bank and nine institutions sign MoU on 21 Dec; quarterly meetings to reconcile external-sector data.
 
 </div>
 

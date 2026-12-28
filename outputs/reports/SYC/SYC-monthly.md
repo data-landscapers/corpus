@@ -1,11 +1,11 @@
 ---
 title: Seychelles — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: SYC
-ledger_rows: 47
+ledger_rows: 52
 not_held: 6
-record: 5dd087a2e1ec
+record: 89d8d00f6795
 ---
 
 # News, Nov – Dec 2026
@@ -35,6 +35,8 @@ record: 5dd087a2e1ec
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#standards">Standards</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
@@ -54,9 +56,25 @@ Seychelles' 2027 budget estimates propose SCR 186.4 million for the Department o
 
 <div class="bulletin-item" markdown="1">
 
+**[Seychelles Digital and AI Strategy 2026-2031](https://ict.gov.sc/documents/Policies/Seychelles%20Digital%20and%20AI%20Strategy%202026-2031.pdf)** — Department of ICT, Seychelles, 15 December 2026
+
+Seychelles' Cabinet-approved digital and AI strategy to 2031: connectivity, smart government, digital economy.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[Seychelles launches five-year roadmap to drive ‘Smart Island Nation’ vision](https://www.nation.sc/articles/33668/seychelles-launches-five-year-roadmap-to-drive-smart-island-nation-vision)** — Seychelles Nation, 19 December 2026
 
 Seychelles launched its Digital and Artificial Intelligence Strategy 2026-2031 in the week to 19 December 2026. The five-year roadmap was prepared with the World Bank Group.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Seychelles Sets Out to Get Nearly Everyone Online by 2031](https://www.ecofinagency.com/news-digital/2112-62044-seychelles-sets-out-to-get-nearly-everyone-online-by-2031)** — Ecofin Agency, 21 December 2026
+
+Strategy targets: 95% online by 2031 (88% in 2024), USD 15m for connectivity, inter-island fibre by 2028.
 
 </div>
 
@@ -200,6 +218,22 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 </div>
 
+### Standards
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Crypto-Asset Reporting Framework (CARF) commitment</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Jurisdictions committed to implement the Crypto-Asset Reporting Framework (CARF)](https://www.oecd.org/content/dam/oecd/en/networks/global-forum-tax-transparency/commitments-carf.pdf)** — OECD Global Forum on Transparency and Exchange of Information for Tax Purposes, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Global Forum list of CARF first exchanges: South Africa and Uganda 2027; Kenya, Nigeria, Mauritius, Seychelles 2028.
+
+</div>
+
+</div>
+
 ### Public debate and participation in policymaking
 
 <div class="monthly-story" markdown="1">
@@ -313,6 +347,28 @@ Seychelles' Finance Minister, Pierre Laporte, delivered the 2027 Budget Address 
 **[Airtel Africa Expands Starlink Satellite-to-Mobile Service to Seychelles](https://techafricanews.com/2026/12/11/airtel-africa-expands-starlink-satellite-to-mobile-service-to-seychelles/)** — Tech Africa News, 11 December 2026
 
 Airtel Africa launched Starlink satellite-to-mobile service commercially in Seychelles on 11 December 2026. Compatible smartphones get light data access, such as messaging, maps and SMS, beyond terrestrial coverage and without a dish.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Inter-island fibre ring (Mahé, Praslin, La Digue)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Seychelles Digital and AI Strategy 2026-2031](https://ict.gov.sc/documents/Policies/Seychelles%20Digital%20and%20AI%20Strategy%202026-2031.pdf)** — Department of ICT, Seychelles, 15 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Seychelles Sets Out to Get Nearly Everyone Online by 2031](https://www.ecofinagency.com/news-digital/2112-62044-seychelles-sets-out-to-get-nearly-everyone-online-by-2031)** — Ecofin Agency, 21 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -445,6 +501,20 @@ Seychelles' Department of Blue Economy signed two open-ended data-sharing memora
 **[MECENR and NBS strengthen collaboration on climate and environmental data](https://www.nation.sc/articles/33377/mecenr-and-nbs-strengthen-collaboration-on-climate-and-environmental-data)** — Seychelles Nation, 27 November 2026
 
 Seychelles' environment, climate and energy ministry and the National Bureau of Statistics signed a memorandum of understanding on climate, environmental and energy data, reported on 27 November 2026. It sets a framework for timely and secure data sharing between them. The signing date is not stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Interoperability API Gateway</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Seychelles Digital and AI Strategy 2026-2031](https://ict.gov.sc/documents/Policies/Seychelles%20Digital%20and%20AI%20Strategy%202026-2031.pdf)** — Department of ICT, Seychelles, 15 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -610,6 +680,14 @@ Seychelles' finance ministry published what it calls the country's first Citizen
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Seychelles approves VAT e-invoicing legislative proposals](https://www.vatcalc.com/seychelles/seychelles-steps-up-real-time-vat-e-invoicing-preparations/)** — VATCalc, 27 December 2026
+
+Cabinet backs legal basis for real-time VAT e-invoicing; new start date not yet announced.
+
+</div>
+
 </div>
 
 ## Inclusion
@@ -660,10 +738,26 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Universal access and universal service regime</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Seychelles Digital and AI Strategy 2026-2031](https://ict.gov.sc/documents/Policies/Seychelles%20Digital%20and%20AI%20Strategy%202026-2031.pdf)** — Department of ICT, Seychelles, 15 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
 <a href="#national-statistics">National statistics</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#open-data">Open data</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geospatial-data">Geospatial data</a>
 </nav>
@@ -693,6 +787,22 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[EOI - Seychelles - Resident Advisor in National Accounts - Governance Project](https://www.afdb.org/en/documents/eoi-seychelles-resident-advisor-national-accounts-99448)** — African Development Bank, 16 December 2026
 
 The African Development Bank invited expressions of interest for a resident adviser on national accounts in Seychelles, under a governance project. The adviser would help the National Accounts Unit compile, revise and publish annual and quarterly accounts without outside help. No amount is stated.
+
+</div>
+
+</div>
+
+### Open data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National open data platform and AI-ready datasets</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Seychelles Digital and AI Strategy 2026-2031](https://ict.gov.sc/documents/Policies/Seychelles%20Digital%20and%20AI%20Strategy%202026-2031.pdf)** — Department of ICT, Seychelles, 15 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
