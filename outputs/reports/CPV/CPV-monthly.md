@@ -1,11 +1,11 @@
 ---
 title: Cape Verde — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: CPV
-ledger_rows: 42
+ledger_rows: 43
 not_held: 19
-record: 551586179612
+record: 24f2f087d039
 ---
 
 # News, Nov – Dec 2026
@@ -495,6 +495,20 @@ Cape Verde's new vehicle inspection regime was published in the Boletim Oficial 
 **[Assinatura de Acordo de Nível de Serviço entre a Alta Autoridade para a Imigração e a Direção Geral do Trabalho](https://aai.gov.cv/noticias-aai/474-assinatura-de-acordo-de-nivel-de-servico-entre-a-alta-autoridade-para-a-imigracao-e-a-direcao-geral-do-trabalho)** — Alta Autoridade para a Imigração (Cabo Verde), 17 December 2026
 
 Cabo Verde's immigration authority and labour directorate signed a service-level agreement on 15 December 2026. It brings the directorate into SIRA, a platform for recording services to immigrants, and covers visa requests on work contracts.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sistema Integrado de Gestao Escolar (SIGE)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Educação de Jovens e Adultos passa a integrar plataforma SIGE](https://radioeducativa.gov.cv/noticias/426)** — Rádio Educativa (Cabo Verde), 28 December 2026
+
+Adult education joins the school management system, starting in São Vicente and Porto Novo with 13 teachers.
 
 </div>
 

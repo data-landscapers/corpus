@@ -1,12 +1,12 @@
 ---
 title: Madagascar: status report
-compiled: 2026-12-27
+compiled: 2026-12-28
 place: MDG
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-09-02
 intersections_read: 25
-sources_cited: 337
+sources_cited: 339
 sections_written: 39
 not_established: 1
 acquire_lines: 25
@@ -16,7 +16,7 @@ acquire_lines: 25
 ### Strategies, plans and policies
 <!-- gov.policy -->
 
-[In December 2025 UNDP's Digital Readiness Assessment found that 93% of the experts it surveyed had appropriated the Plan Stratégique Numérique 2023-2028, but only 7% judged it fully on track](https://www.undp.org/sites/g/files/zskgke326/files/2025-12/dra_final_report_madagascar_vf_0.pdf). [Only 21% considered the digital ministry and the Unité de Gouvernance Digitale fully operational](https://www.undp.org/sites/g/files/zskgke326/files/2025-12/dra_final_report_madagascar_vf_0.pdf) (December 2025). [The assessment scores the country 2.7 on Government, 2.1 on Digital Public Infrastructure, 1.5 on Connectivity, 2.3 on Regulation and 2.3 on Population](https://www.undp.org/sites/g/files/zskgke326/files/2025-12/dra_final_report_madagascar_vf_0.pdf). [It was handed over in Antananarivo on 17 December 2025 as the evidence base for a national digital roadmap](https://www.undp.org/fr/madagascar/communiques/remise-officielle-du-rapport-sur-levaluation-de-la-preparation-numerique-de-madagascar-dra).
+[In December 2025 UNDP's Digital Readiness Assessment found that 93% of the experts it surveyed had appropriated the Plan Stratégique Numérique 2023-2028, but only 7% judged it fully on track](https://www.undp.org/sites/g/files/zskgke326/files/2025-12/dra_final_report_madagascar_vf_0.pdf). [Only 21% considered the digital ministry and the Unité de Gouvernance Digitale fully operational](https://www.undp.org/sites/g/files/zskgke326/files/2025-12/dra_final_report_madagascar_vf_0.pdf) (December 2025). [The assessment scores the country 2.7 on Government, 2.1 on Digital Public Infrastructure, 1.5 on Connectivity, 2.3 on Regulation and 2.3 on Population](https://www.undp.org/sites/g/files/zskgke326/files/2025-12/dra_final_report_madagascar_vf_0.pdf). [It was handed over in Antananarivo on 17 December 2025 as the evidence base for a national digital roadmap](https://www.undp.org/fr/madagascar/communiques/remise-officielle-du-rapport-sur-levaluation-de-la-preparation-numerique-de-madagascar-dra). [In September 2026 the regulator ARTEC said the country had no digital policy and that the plan's continuity was the central question](https://www.itu.int/itu-d/sites/projectumc/wp-content/uploads/sites/42/2026/09/6.-FR-Day-3-Madagascar.pdf).
 
 [In August 2025 AUDA-NEPAD was advertising for consultancy firms to draft Madagascar's first national data policy](https://www.nepad.org/file-download/download/public/152048). [The assignment runs in three steps: a national dialogue, a roadmap for domesticating the African Union Data Policy Framework, then the policy design](https://www.nepad.org/file-download/download/public/152048). [It was scoped at four months, with expressions of interest due 8 September 2025](https://www.nepad.org/file-download/download/public/152048). No adopted national data policy has been found.
 
@@ -331,7 +331,7 @@ Greater Antananarivo's communes are being equipped for digitalisation through se
 
 [About a quarter of firms have a website, below the African average](https://www.undp.org/sites/g/files/zskgke326/files/2025-12/dra_final_report_madagascar_vf_0.pdf) (December 2025). [Online purchasing by adults is rare](https://www.undp.org/sites/g/files/zskgke326/files/2025-12/dra_final_report_madagascar_vf_0.pdf). [Firms report frequent and lengthy power cuts](https://www.enterprisesurveys.org/content/dam/enterprisesurveys/documents/country/Madagascar-2022.pdf) (2022). [The business and labour environment scores 38.4 out of 100, 38th of 54 African states (2025)](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-mg_EN.pdf).
 
-[In July 2026 Stellarix, a Malagasy cybersecurity firm, was certified to three ISO standards](https://newsmada.com/2026/07/30/digitalisation-et-cybersecurite-stellarix-certifiee-par-trois-normes-iso/). [It runs a security operations centre based in and staffed from Madagascar](https://newsmada.com/2026/07/30/digitalisation-et-cybersecurite-stellarix-certifiee-par-trois-normes-iso/). [The sector is put at around 3% of GDP](https://www.tiatanindrazana.mg/fandriampahalemana/volavolan-dalana-momba-ny-heloka-anhabaka-67905.php) (2026). [The national digital strategy aims to raise that share by 2028](https://www.undp.org/sites/g/files/zskgke326/files/2025-12/dra_final_report_madagascar_vf_0.pdf).
+[In July 2026 Stellarix, a Malagasy cybersecurity firm, was certified to three ISO standards](https://newsmada.com/2026/07/30/digitalisation-et-cybersecurite-stellarix-certifiee-par-trois-normes-iso/). [It runs a security operations centre based in and staffed from Madagascar](https://newsmada.com/2026/07/30/digitalisation-et-cybersecurite-stellarix-certifiee-par-trois-normes-iso/). [A government presentation of May 2026 put the sector at 4.1% of GDP in 2025, up from 2.5% in 2020](https://www.un.org/ohrlls/sites/www.un.org.ohrlls/files/madagascar_ldc_ff_2026.pdf). [A press report of August 2026 put it at around 3%](https://www.tiatanindrazana.mg/fandriampahalemana/volavolan-dalana-momba-ny-heloka-anhabaka-67905.php). [The national digital strategy aims to raise that share by 2028](https://www.undp.org/sites/g/files/zskgke326/files/2025-12/dra_final_report_madagascar_vf_0.pdf).
 
 ### Innovation ecosystem
 <!-- tech.innovate -->
