@@ -1,11 +1,11 @@
 ---
 title: Kenya — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: KEN
-ledger_rows: 237
+ledger_rows: 251
 not_held: 5
-record: 6fed7905156d
+record: 8f3cb8c3720d
 ---
 
 # News, Nov – Dec 2026
@@ -662,6 +662,34 @@ In an opinion piece in the Daily Nation on 16 December 2026, France's ambassador
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Constitutional Petition E095 of 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Betika, Odibets Face Probe Over Subscriber Data Theft](https://www.thenewsbooth.co.ke/article/betika-odibets-face-probe-over-subscriber-data-theft)** — The News Booth, 28 December 2026
+
+High Court gives Kenya gambling regulator 60 days to rule on betting firms' alleged use of stolen subscriber data.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Gambling regulator investigation into licensed operators</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Betika, Odibets Face Probe Over Subscriber Data Theft](https://www.thenewsbooth.co.ke/article/betika-odibets-face-probe-over-subscriber-data-theft)** — The News Booth, 28 December 2026
+
+Summarised under [Data protection](#data-protection).
+
+</div>
+
+</div>
+
 ### Regional collaboration
 
 <div class="monthly-story" markdown="1">
@@ -907,6 +935,28 @@ Linda Omondi of CIPIT analysed the Central Bank of Kenya's draft AI guidance for
 **[Why Life-Saving Cell Broadcast Warnings Still Fail to Reach African Phones](https://techafricanews.com/2026/12/10/cell-broadcast-africa-public-warning-system/)** — Tech Africa News, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 TechAfrica News reports that almost no African country runs cell broadcast as a national warning system. It blames unfinished licensing rules and out-of-date records of mast locations. Kenya has designed a system, but its alerts still went by SMS in October 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Commitment to the OECD Crypto-Asset Reporting Framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Jurisdictions committed to implement the Crypto-Asset Reporting Framework (CARF)](https://www.oecd.org/content/dam/oecd/en/networks/global-forum-tax-transparency/commitments-carf.pdf)** — OECD Global Forum on Transparency and Exchange of Information for Tax Purposes, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Global Forum list of CARF first exchanges: South Africa and Uganda 2027; Kenya, Nigeria, Mauritius, Seychelles 2028.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Crypto tax authorities to start sharing 2026 trading records in 2027](https://crypto.news/79-jurisdictions-share-crypto-tax-data-2027/)** — crypto.news, 27 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+Uganda and South Africa due to exchange crypto tax data in 2027, Kenya in 2028, per OECD list.
 
 </div>
 
@@ -1463,6 +1513,146 @@ The Communications Authority of Kenya released its statistics for July to Septem
 **[Kenya Power and TESPOK partner to streamline fibre deployment and accelerate broadband connectivity](https://newsroom.kplc.co.ke/articles/kenya-power-and-tespok-partner-to-streamline-fibre-deployment-and-accelerate-broadband-connectivity)** — Kenya Power, 17 December 2026
 
 Kenya Power and the technology providers' association TESPOK announced a partnership on overhead fibre on 17 December 2026. A joint committee is to survey cables on power poles, followed by a Nairobi pilot.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">2Africa subsea cable, Kenya</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenyan telcos sell bulk internet abroad as mobile phone growth cools at home](https://techcabal.com/2026/12/28/kenyan-telcos-sell-bulk-internet-abroad/)** — TechCabal, 28 December 2026
+
+CA data: cross-border capacity sales up 9.2% in Q3 2026; Telkom Kenya holds almost half of international supply.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">5G mobile service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[5G, fibre, satellite race heats up as data demand rises](https://www.businessdailyafrica.com/bd/corporate/technology/5g-fibre-satellite-race-heats-up-as-data-demand-rises-11263124)** — Business Daily, 28 December 2026
+
+Safaricom nears 1,900 5G sites and weighs Starlink links; 5G users averaged 60.8GB a quarter against 15.3GB on 4G.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">DARE1 subsea cable, Kenya</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Kenyan telcos sell bulk internet abroad as mobile phone growth cools at home](https://techcabal.com/2026/12/28/kenyan-telcos-sell-bulk-internet-abroad/)** — TechCabal, 28 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EASSy subsea cable, Kenya</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Kenyan telcos sell bulk internet abroad as mobile phone growth cools at home](https://techcabal.com/2026/12/28/kenyan-telcos-sell-bulk-internet-abroad/)** — TechCabal, 28 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">International internet capacity sold across borders</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Kenyan telcos sell bulk internet abroad as mobile phone growth cools at home](https://techcabal.com/2026/12/28/kenyan-telcos-sell-bulk-internet-abroad/)** — TechCabal, 28 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Safaricom fibre network</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[5G, fibre, satellite race heats up as data demand rises](https://www.businessdailyafrica.com/bd/corporate/technology/5g-fibre-satellite-race-heats-up-as-data-demand-rises-11263124)** — Business Daily, 28 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Safaricom use of Starlink satellite links</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[5G, fibre, satellite race heats up as data demand rises](https://www.businessdailyafrica.com/bd/corporate/technology/5g-fibre-satellite-race-heats-up-as-data-demand-rises-11263124)** — Business Daily, 28 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SEACOM subsea cable, Kenya</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Kenyan telcos sell bulk internet abroad as mobile phone growth cools at home](https://techcabal.com/2026/12/28/kenyan-telcos-sell-bulk-internet-abroad/)** — TechCabal, 28 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">TEAMS subsea cable, Kenya</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Kenyan telcos sell bulk internet abroad as mobile phone growth cools at home](https://techcabal.com/2026/12/28/kenyan-telcos-sell-bulk-internet-abroad/)** — TechCabal, 28 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telkom Kenya copper internet lines</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Kenyan telcos sell bulk internet abroad as mobile phone growth cools at home](https://techcabal.com/2026/12/28/kenyan-telcos-sell-bulk-internet-abroad/)** — TechCabal, 28 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
@@ -3981,6 +4171,20 @@ A December 2026 article argues that African employers' demand for staff training
 **[Kenya reviews Future Ready Education Initiative to prepare schools for artificial intelligence era](https://techreviewafrica.com/news/9027/kenya-reviews-future-ready-education-initiative-to-prepare-schools-for-artificial-intelligence-era)** — Tech Review Africa, 26 December 2026
 
 Kenya's Education Ministry and the Special Envoy on Technology reviewed the Future Ready Education Initiative with partners in December 2026. The work covers readiness for AI, education data, digital infrastructure, curriculum and child safety.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Huawei DigiTruck mobile digital skills classroom</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tiaty administrator goes back to class to sharpen digital skills](https://www.the-star.co.ke/news/2026-12-26-tiaty-administrator-goes-back-to-class-to-sharpen-digital-skills)** — The Star (Kenya), 26 December 2026
+
+130 graduates, half women, from a two-week course in a solar-powered mobile classroom; call for a permanent hub.
 
 </div>
 

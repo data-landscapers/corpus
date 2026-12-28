@@ -1,11 +1,11 @@
 ---
 title: Nigeria — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: NGA
-ledger_rows: 266
+ledger_rows: 272
 not_held: 7
-record: c5e294796695
+record: 7da9ce38ff41
 ---
 
 # News, Nov – Dec 2026
@@ -237,6 +237,14 @@ New Telegraph reported that the Central Bank of Nigeria's FAQ document of 11 Nov
 **[CBN, NITDA, NIBSS assess local data centres ahead of January 1 deadline](https://thesun.ng/cbn-nitda-nibss-assess-local-data-centres-ahead-of-january-1-deadline/)** — The Sun (Nigeria), 22 December 2026
 
 Nigeria's central bank, IT agency and interbank settlement company inspected Lagos data centres on 22 December 2026. The 1 January 2027 deadline for storing payment data locally stands. The IT agency plans to extend the rule to other sectors.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria’s Payment Data Deadline: Lagos Isn’t Enough](https://cioafrica.co/nigerias-payment-data-deadline-lagos-isnt-enough/)** — CIO Africa, 27 December 2026
+
+CBN FAQ bars same-city backup for Lagos primaries; 57% of 44 firms felt ready in October, 18% migrating.
 
 </div>
 
@@ -892,6 +900,20 @@ Nigeria's information technology agency, NITDA, is reviewing its guidelines for 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Crypto trade reporting tied to TIN and NIN</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Jurisdictions committed to implement the Crypto-Asset Reporting Framework (CARF)](https://www.oecd.org/content/dam/oecd/en/networks/global-forum-tax-transparency/commitments-carf.pdf)** — OECD Global Forum on Transparency and Exchange of Information for Tax Purposes, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Global Forum list of CARF first exchanges: South Africa and Uganda 2027; Kenya, Nigeria, Mauritius, Seychelles 2028.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Device Management System and Type Approval enforcement</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1262,6 +1284,14 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[MTN Nigeria to pay $540 million for MAFAB’s spectrum](https://techcabal.com/2026/12/28/mtn-nigeria-acquires-mafab-spectrum/)** — TechCabal, 28 December 2026
+
+NCC final approval: up to N754bn for 2.1GHz and 3.5GHz holdings, paid across 2026 and 2027.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1469,6 +1499,22 @@ Summarised under [Connectivity](#connectivity).
 **[Telecom regulator reallocates idle spectrum to MTN, Airtel, Glo](https://punchng.com/telecom-regulator-reallocates-idle-spectrum-to-mtn-airtel-glo/)** — The Punch, 21 December 2026
 
 Nigeria's communications regulator gave provisional approval for Airtel to acquire NATCOM's spectrum rights and MTN to acquire Mafab's, it said on 21 December 2026. It had earlier assigned spectrum held by Megatech, whose lease had expired, to Globacom.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[MTN Nigeria to pay $540 million for MAFAB’s spectrum](https://techcabal.com/2026/12/28/mtn-nigeria-acquires-mafab-spectrum/)** — TechCabal, 28 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN secures Mafab's $540m spectrum rights](https://itweb.africa/article/mtn-secures-mafabs-540m-spectrum-rights/KPNG878NWdWq4mwD)** — ITWeb Africa, 28 December 2026
+
+MTN statement: 30% of about N754bn paid in 2026, rest in 2027, from existing cash and facilities.
 
 </div>
 
@@ -1838,6 +1884,28 @@ Summarised under [Data Storage](#data-storage).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nigeria Digital Infrastructure Coalition</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fifteen Nigerian cloud providers close ranks to challenge foreign infrastructure dominance](https://businessday.ng/technology/article/fifteen-nigerian-cloud-providers-close-ranks-to-challenge-foreign-infrastructure-dominance/)** — BusinessDay (Nigeria), 28 December 2026
+
+Africa Hyperscalers convenes 15 local providers to win banks' workloads before 1 January payment data rule.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria’s data centres form coalition before January 1 CBN deadline](https://techcabal.com/2026/12/28/nigeria-data-centres-coalition-deadline/)** — TechCabal, 28 December 2026
+
+15 providers organise ahead of CBN's 1 January 2027 payment-data localisation deadline.
+
+</div>
+
+</div>
+
 ### Cybersecurity
 
 <div class="monthly-story" markdown="1">
@@ -1933,6 +2001,20 @@ Summarised under [Standards](#standards).
 **[Truecaller Blocks 48.9 Billion Spam Calls, Protects Nigerians Against Scammers](https://radionigerialagos.gov.ng/truecaller-blocks-48-9-billion-spam-calls-protects-nigerians-against-scammers/)** — Radio Nigeria Lagos, 24 December 2026
 
 Truecaller says it identified 69.2 billion spam calls in Nigeria from January to mid-December 2026. The company says it blocked 48.9 billion and issued 630 million fraud warnings.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Synthetic identity and deepfake fraud</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Deepfake fraud expands despite declining fraud rates in African markets](https://businessamlive.com/deepfake-fraud-expands-despite-declining-fraud-rates-in-african-markets/)** — Business A.M., 27 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Sumsub 2026-2027: Algeria deepfakes up 1,205%, Nigeria 88% as its identity fraud rate falls 29%.
 
 </div>
 
@@ -2601,6 +2683,20 @@ A Federal High Court in Abuja ruled on 15 December 2026 on bank restrictions aft
 **[Oneremit processes over $200m in cross-border payments in 18 months](https://www.vanguardngr.com/2026/12/oneremit-processes-over-200m-in-cross-border-payments-in-18-months/)** — Vanguard, 25 December 2026
 
 Nigerian payments company Oneremit said it processed more than $200 million in outbound cross-border transactions in the 18 months to December 2026. It reported over 1,000 registered customers and businesses, with payouts to 41 countries and territories in 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Interswitch, Irinajo Mobility and GCA Partners ticketing-linked bus financing</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Interswitch, Irinajo Mobility and GCA Partners Launch Tech-Enabled Bus Financing Model in Nigeria](https://campusbusiness.com.ng/interswitch-irinajo-mobility-and-gca-partners-launch-tech-enabled-bus-financing-model-in-nigeria/)** — Campus Business, 28 December 2026
+
+Electric-bus capital recovered from digital ticketing revenue; one bus financed so far.
 
 </div>
 
@@ -3295,6 +3391,20 @@ Nigeria's police spokesperson said on 22 December 2026 that the NPF Vigilant App
 **[Customs Unveils SCADS To Strengthen E-Commerce Oversight, Trade Security](https://kapitalfm.gov.ng/2026/12/23/customs-unveils-scads-to-strengthen-e-commerce-oversight-trade-security/)** — Kapital FM, 23 December 2026
 
 Nigeria's customs service has unveiled a digital advance declaration system covering e-commerce parcels, passenger baggage and SIM-enabled devices. An official said the baggage module raised more than N5 billion from about 1,400 declarations in three months.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Satellite backup for results transmission at ward collation centres</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[2027: Atiku’s US lobbyists beg Musk for free Starlink: As internet has become Nigeria's electoral albatross](https://businessday.ng/politics/article/2027-atikus-us-lobbyists-beg-musk-for-free-starlink-as-internet-has-become-nigerias-electoral-albatross/)** — BusinessDay (Nigeria), 27 December 2026
+
+Lobbyists' free-Starlink plea; INEC plans Starlink backup at ward collation, rejects it for 177,000 units.
 
 </div>
 
@@ -4444,6 +4554,14 @@ Nigeria's IT agency and National Library agreed in December 2026 to work togethe
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[NITDA, National Library Explore Partnership on Heritage Digitisation, E-Library Expansion](https://nitda.gov.ng/media/news/national-library-heritage-digitisation)** — National Information Technology Development Agency (NITDA), 28 December 2026
+
+NITDA's own account: needs assessment in FCT, Lagos, Enugu, Kaduna; joint committee proposed.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -4609,6 +4727,20 @@ Nigeria's Meteorological Agency and TAHMO discussed in December 2026 a West Afri
 **[NASRDA deepens partnership with Space Phoenix Systems](https://techreviewafrica.com/news/8960/nasrda-deepens-partnership-with-space-phoenix-systems)** — Tech Review Africa, 22 December 2026
 
 Nigeria's space agency said in December 2026 that it is deepening work with the US firm Space Phoenix Systems on space transport. It follows a recent memorandum of understanding.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">US-Nigeria Commercial and Investment Partnership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[US-Nigeria investment partnership must deliver beyond promises](https://businessday.ng/editorial/article/us-nigeria-investment-partnership-must-deliver-beyond-promises/)** — BusinessDay, 28 December 2026
+
+Editorial: judge the US partnership by financial close, not grants; $1.87m INFRAGORA data-centre study cited.
 
 </div>
 

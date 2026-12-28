@@ -1,11 +1,11 @@
 ---
 title: Uganda — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: UGA
-ledger_rows: 127
+ledger_rows: 131
 not_held: 10
-record: a5a6a373a64e
+record: 4d07adbaa15e
 ---
 
 # News, Nov – Dec 2026
@@ -167,6 +167,20 @@ A Megatrends Afrika brief from December 2026 argues that China exports no single
 **[As digital offences evolve, UCC and ODPP strengthen their response](https://www.ucc.co.ug/as-digital-offences-evolve-ucc-and-odpp-strengthen-their-response/)** — Uganda Communications Commission, 23 December 2026
 
 Uganda's communications regulator and public prosecutors met for three days on communications offences. Topics included cybercrime investigation and electronic evidence.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Judicature (Electronic Filing, Service and Virtual Proceedings) Rules, 2025</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Open letter to the Chief Justice](https://www.monitor.co.ug/uganda/oped/commentary/open-letter-to-the-chief-justice-11262712)** — Daily Monitor, 28 December 2026
+
+Advocates: virtual hearings reach only 13 court stations; ask to make online the default.
 
 </div>
 
@@ -373,6 +387,28 @@ Uganda's Insurance Training College has received ISO/IEC 27001:2022 certificatio
 **[Uganda Trains District IT Officers to Improve Government Website Security](https://techafricanews.com/2026/11/30/uganda-trains-district-it-officers-government-website-security/)** — Tech Africa News, 30 November 2026
 
 NITA-U concluded a four-day workshop in November 2026 that trained district IT officers to run and secure government websites. The officers were also onboarded to its Regulatory Compliance Platform.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Crypto-Asset Reporting Framework (CARF) commitment</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Jurisdictions committed to implement the Crypto-Asset Reporting Framework (CARF)](https://www.oecd.org/content/dam/oecd/en/networks/global-forum-tax-transparency/commitments-carf.pdf)** — OECD Global Forum on Transparency and Exchange of Information for Tax Purposes, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Global Forum list of CARF first exchanges: South Africa and Uganda 2027; Kenya, Nigeria, Mauritius, Seychelles 2028.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Crypto tax authorities to start sharing 2026 trading records in 2027](https://crypto.news/79-jurisdictions-share-crypto-tax-data-2027/)** — crypto.news, 27 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Uganda and South Africa due to exchange crypto tax data in 2027, Kenya in 2028, per OECD list.
 
 </div>
 
@@ -1264,6 +1300,20 @@ KCB Group said on 22 December 2026 that it had completed the purchase of a minor
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Absa Bank Uganda's migration of Standard Chartered retail customers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Who protects us when digital banking fails?](https://www.monitor.co.ug/uganda/oped/commentary/who-protects-us-when-digital-banking-fails--11262694)** — Daily Monitor, 28 December 2026
+
+Analyst asks for migration recovery updates and automatic reversals; 154,683 complaints logged.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -1987,6 +2037,20 @@ Uganda's Ministry of Public Service plans a Service Uganda Centre in Jinja, an o
 **[High cost hampers digital inclusion for persons with disabilities – UCC](https://pmldaily.com/news/world/2026/12/high-cost-hampers-digital-inclusion-for-persons-with-disabilities-ucc.html)** — PML Daily, 22 December 2026
 
 Uganda's communications regulator said in December 2026 that the cost of devices and assistive technology holds back persons with disabilities. Many trainees cannot go on practising the digital skills they learn.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Soma Sente banknote reader and companion assistive apps</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ugandan app that reads banknotes aloud enters pilot phase](https://www.ugstandard.com/ugandan-app-that-reads-banknotes-aloud-enters-pilot-phase/)** — UG Standard, 26 December 2026
+
+Soma Sente banknote reader in pilot, works offline in English, Luganda and Lusoga.
 
 </div>
 

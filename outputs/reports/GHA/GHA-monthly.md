@@ -1,11 +1,11 @@
 ---
 title: Ghana — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: GHA
-ledger_rows: 173
+ledger_rows: 175
 not_held: 9
-record: 254cbe3fa5b7
+record: 15ebfd0360b2
 ---
 
 # News, Nov – Dec 2026
@@ -265,6 +265,20 @@ Summarised under [Data protection](#data-protection).
 **[Ghana’s Data Protection Commission records 128% growth in new registrations](https://www.citinewsroom.com/2026/12/ghanas-data-protection-commission-records-128-growth-in-new-registrations/)** — Citi Newsroom, 21 December 2026
 
 Summarised under [Data protection](#data-protection).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Constitutional guarantee of digital privacy (Constitution Review Committee proposal)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghana's Constitution faces major changes: What Ghanaians could vote on in 2027](https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Ghana-s-Constitution-faces-major-changes-What-Ghanaians-could-vote-on-in-2027-2067724)** — GhanaWeb, 27 December 2026
+
+Government prefers legislation to the proposed Article 18 protection for digital personal data.
 
 </div>
 
@@ -676,6 +690,14 @@ Ghana's communications regulator is holding back MTN's outage compensation until
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[MTN outage: Parliament to invite telecom operator, NCA over compensation – Bunkpurugu MP](https://www.citinewsroom.com/2026/12/mtn-outage-parliament-to-invite-telecom-operator-nca-over-compensation-bunkpurugu-mp/)** — Citi Newsroom, 27 December 2026
+
+Communications Committee to recall MTN and NCA after the festive break on outage compensation.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -801,6 +823,14 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[NCA records 795 telecom network incidents between January and November](https://gna.org.gh/2026/12/nca-records-795-telecom-network-incidents-between-january-and-november/)** — Ghana News Agency, 24 December 2026
 
 Ghana's communications regulator recorded 795 telecom network incidents from January to November 2026. Power problems and fibre cuts caused 85%. The regulator plans tighter backup power and maintenance conditions for tower firms.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghana tightens mobile quality standards, cutting call drop cap to 1% and threatening violators with penalties](https://ictbusiness.org/en/ghana-tightens-mobile-quality-standards-cutting-call-drop-cap-to-1-percent/)** — ICT Business Magazine, 26 December 2026
+
+Call-drop ceiling below 1% and call setup success above 95% in over 90% of active cells.
 
 </div>
 
@@ -1229,6 +1259,14 @@ Ghana recorded 1.093 billion mobile money transactions worth GH¢552.1 billion i
 **[Interbank transfers, mobile money interoperability face prolonged disruptions](https://businesspostonline.com/2026/12/08/interbank-transfers-mobile-money-interoperability-face-prolonged-disruptions/)** — Business Post (Ghana), 8 December 2026
 
 A Bank of Ghana official said restrictions on interbank and mobile money interoperability could last up to a week. They followed cyber attacks on parts of the financial system in late November 2026. The timing depends on security assessments and on affected institutions showing their systems are safe.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghana Sees 48% Rise in Mobile Money Interoperability Transactions to GHS 7.4 billion](https://www.statsgh.com/banking-and-finance/ghana-sees-48percent-rise-in-mobile-money-interoperability-transactions-my78tfft)** — StatsGH, 28 December 2026
+
+October 2026: GHS 7.4bn across 36.4m transfers; GHS 61.9bn over the first ten months, on Bank of Ghana data.
 
 </div>
 
@@ -2391,6 +2429,20 @@ A TechTrends Africa explainer reviews AI image tools that spot crop disease from
 **[Peace Council seeks AI tool against hate speech before 2028 polls](https://newsghana.com.gh/peace-council-ai-hate-speech-2028/)** — NewsGhana, 24 December 2026
 
 Ghana's National Peace Council said it is talking to an unnamed US university about an AI tool against hate speech on social media. It wants the tool before the 2028 elections.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI identification of gold deposits for small- and medium-scale mining</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI to help identify gold deposits, regulate mining – Kwakye Ofosu](https://www.citinewsroom.com/2026/12/ai-to-help-identify-gold-deposits-regulate-mining-kwakye-ofosu/)** — Citi Newsroom, 28 December 2026
+
+Minister floats AI mapping of gold to curb illegal digging; a proposal under consideration, no programme stated.
 
 </div>
 

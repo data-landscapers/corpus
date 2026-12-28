@@ -1,11 +1,11 @@
 ---
 title: Morocco — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-28
+period: 2026-11-01 to 2026-12-28
 place: MAR
-ledger_rows: 153
+ledger_rows: 155
 not_held: 11
-record: 3915196cf103
+record: a6966890fbfe
 ---
 
 # News, Nov – Dec 2026
@@ -163,6 +163,14 @@ Morocco's national information-security directorate, the DGSSI, is preparing 15 
 **[Santé numérique : une même donnée, deux usages](https://telquel.ma/2026/11/17/sante-numerique-une-meme-donnee-deux-usages_2018589)** — TelQuel, 17 November 2026
 
 Morocco's government council adopted draft law 52-26 on the integrated national health information system on 22 July 2026. It is before the House of Representatives' social sectors committee. The text would create a shared medical record, a health identifier and interoperability between systems. A dedicated agency would lead. TelQuel notes that one clinical act serves both patient care and insurance reimbursement. A commentator asks that the two purposes be kept distinct.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Without Digitalization, Healthcare Reform Moves Blindly](https://medias24.com/2026/12/28/without-digitalization-healthcare-reform-moves-blindly-1805586/)** — Médias24, 28 December 2026
+
+Health data Bill 52.26 stalled in committee since 4 November; medicines observatory digitisation tendered.
 
 </div>
 
@@ -954,6 +962,28 @@ Morocco's digital minister wants a shared security shield for national data, bui
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Projet de cyberdôme: «La CNDP est disposée à coopérer avec le gouvernement», assure son président](https://fr.le360.ma/economie/projet-de-cyberdome-la-cndp-est-disposee-a-cooperer-avec-le-gouvernement-assure-son-president_AAZFXJARVBGPDO4GO4SCZ3TWVQ/)** — Le360, 28 December 2026
+
+CNDP chief: ready to help build the government's cyber dome, but no formal consultation yet.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Identity fraud and deepfake activity (Sumsub platform data)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Deepfake fraud expands despite declining fraud rates in African markets](https://businessamlive.com/deepfake-fraud-expands-despite-declining-fraud-rates-in-african-markets/)** — Business A.M., 27 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Sumsub 2026-2027: Algeria deepfakes up 1,205%, Nigeria 88% as its identity fraud rate falls 29%.
+
+</div>
+
 </div>
 
 ## DPI
@@ -1057,6 +1087,14 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 **[Carte d’identité électronique : la DGSN prépare le lancement du renouvellement à distance](https://lematin.ma/nation/carte-didentite-electroniquela-dgsn-prepare-le-renouvellement-a-distance/382505)** — Le Matin, 22 December 2026
 
 Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[491 ألف عملية مصادقة ناجحة.. لقجع يدافع عن “هويتي الرقمية” رغم صعوبات ولوج المتقاعدين لملفاتهم](https://al3omk.com/1222962.html)** — Al3omk, 28 December 2026
+
+Lekjaa: 491,000-plus Hoyati authentications on CDG pension platforms; app defended despite retirees' access problems.
 
 </div>
 
@@ -1187,6 +1225,20 @@ Saham Bank and Mastercard signed a strategic partnership in Casablanca on 11 Dec
 **[من أجهزة الأداء إلى الهواتف الذكية.. تجار القرب يستعدون لتحول رقمي جديد](https://www.hespress.com/%d9%85%d9%86-%d8%a3%d8%ac%d9%87%d8%b2%d8%a9-%d8%a7%d9%84%d8%a3%d8%af%d8%a7%d8%a1-%d8%a5%d9%84%d9%89-%d8%a7%d9%84%d9%87%d9%88%d8%a7%d8%aa%d9%81-%d8%a7%d9%84%d8%b0%d9%83%d9%8a%d8%a9-%d8%aa%d8%ac%d8%a7-1856950.html)** — Hespress, 17 December 2026
 
 Moroccan traders' representatives welcomed Bank Al-Maghrib's fund for accepting electronic payments in December 2026. They want lower fees and free terminals. One said negotiation had already cut the commission from 0.68% to 0.15%.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Direct social support (ASD) transfer payments</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le Maroc est-il prêt à faire face à une cyberattaque majeure ?](https://medias24.com/2026/12/27/le-maroc-est-il-pret-a-faire-face-a-une-cyberattaque-majeure-1807462/)** — Médias24, 27 December 2026
+
+Payment continuity under cyberattack: five banks carry 69% of clearing; new resilience rules bite from May 2028.
 
 </div>
 
@@ -1697,6 +1749,14 @@ Morocco's public prosecution service launched Khadamat on 18 December 2026, an o
 **[Morocco outlines administrative reform measures, allocates 2 billion dirhams for Amazigh promotion](https://techreviewafrica.com/news/8931/morocco-outlines-administrative-reform-measures-allocates-2-billion-dirhams-for-amazigh-promotion)** — Tech Review Africa, 21 December 2026
 
 Morocco's administrative reform minister told the House of Councillors on 15 December 2026 that a Dh2 billion fund supports official use of Amazigh. Measures include its use in digital services and AI-based tools. She also announced a draft decentralisation plan for 2026-2028.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Les Finances prévoient d’étendre l’usage du tamazight en ligne](https://medias24.com/2026/12/27/les-finances-prevoient-detendre-lusage-du-tamazight-en-ligne-1808022/)** — Médias24, 27 December 2026
+
+Lekjaa: Tamazight planned for new Treasury portal and public procurement observatory site.
 
 </div>
 
