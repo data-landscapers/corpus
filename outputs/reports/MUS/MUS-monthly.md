@@ -3,9 +3,9 @@ title: Mauritius — News, Nov – Dec 2026
 compiled: 2026-12-29
 period: 2026-11-01 to 2026-12-29
 place: MUS
-ledger_rows: 76
+ledger_rows: 78
 not_held: 6
-record: e47107ce3cd5
+record: af85805a453e
 ---
 
 # News, Nov – Dec 2026
@@ -736,6 +736,14 @@ CIM Financial Services in Mauritius disclosed in December 2026 that client data 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Fuite chez Cim Finance - données clients : le maillon faible de la sous-traitance informatique](https://defimedia.info/fuite-chez-cim-finance-donnees-clients-le-maillon-faible-de-la-sous-traitance-informatique)** — Défimédia, 29 December 2026
+
+Data extracted 21 to 22 December from a provider's platform; Cim Finance notified the data, bank and finance regulators.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1069,6 +1077,8 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
 <a href="#ai">AI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ict-industry">ICT Industry</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
 
@@ -1153,6 +1163,36 @@ State Informatics Limited of Mauritius has signed an agreement with Link2Grow to
 **[Emploi : Ces métiers que l’intelligence artificielle pourrait rendre obsolètes](https://lexpress.mu/s/ces-metiers-que-lintelligence-artificielle-pourrait-rendre-obsoletes-566222)** — L'Express (Maurice), 27 December 2026
 
 Mauritius's Human Resource Development Council found 48% of surveyed firms already see simple tasks automated. Among 65 firms, about 41% of tasks could be automated within three years. Full studies are due in January 2027.
+
+</div>
+
+</div>
+
+### ICT Industry
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Parcels imported for personal use</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Achats en ligne : Le prix des bonnes affaires à l’épreuve des frais](https://lexpress.mu/s/le-prix-des-bonnes-affaires-a-lepreuve-des-frais-566295)** — L'Express (Maurice), 29 December 2026
+
+Personal parcel imports reached 1.78 million in 2025; a Rs 150 per-parcel MRA fee has applied since September 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Rs 150 fee on imported parcels</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Achats en ligne : Le prix des bonnes affaires à l’épreuve des frais](https://lexpress.mu/s/le-prix-des-bonnes-affaires-a-lepreuve-des-frais-566295)** — L'Express (Maurice), 29 December 2026
+
+Summarised under [ICT Industry](#ict-industry).
 
 </div>
 
