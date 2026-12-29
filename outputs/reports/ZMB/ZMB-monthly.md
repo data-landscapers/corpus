@@ -3,9 +3,9 @@ title: Zambia — News, Nov – Dec 2026
 compiled: 2026-12-29
 period: 2026-11-01 to 2026-12-29
 place: ZMB
-ledger_rows: 88
+ledger_rows: 90
 not_held: 26
-record: 724173e1e051
+record: 5dec8f2b3b2f
 ---
 
 # News, Nov – Dec 2026
@@ -566,11 +566,41 @@ Zambia's Auditor General reported in October 2026 that the civil service payroll
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Zambia starts tracking Govt websites hackers](https://www.maravipost.com/zambia-starts-tracking-govt-websites-hackers/)** — The Maravi Post, 28 December 2026
+
+Before the midday briefing, five sites were named as among those already restored, with others still being checked.
+
+</div>
+
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[ZCSA restores 10 government websites](https://www.lusakatimes.com/2026/12/28/zcsa-restores-10-government-websites/)** — Lusaka Times, 28 December 2026
 
 Summarised under [Cybersecurity](#cybersecurity).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zambia says IP addresses behind govt website hacks tracked](https://www.zambiamonitor.com/zambia-says-ip-addresses-behind-govt-website-hacks-tracked/)** — Zambia Monitor, 29 December 2026
+
+Agency says five sites are back and no data was stolen; WordPress flaws blamed, attacker IPs being followed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cyber Crimes Act No. 4 of 2025</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lsk woman in court for secretly recording private conversations](https://diggers.news/courts/2026/12/29/lsk-woman-in-court-for-secretly-recording-private-conversations/)** — News Diggers, 29 December 2026
+
+Two counts under section 10(1) of the Cyber Crimes Act 2025 before a Lusaka magistrate.
 
 </div>
 
@@ -1333,6 +1363,20 @@ Zambia validated UNESCO's assessment of its AI readiness at a Lusaka workshop on
 **[Khanyisile Magagula](https://reamby.substack.com/p/khanyisile-magagula-on-what-african)** — TAIS (Rebecca Mbaya, Substack), 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a>
 
 Khanyisile Magagula, research director at AI Eswatini, argued in a December 2026 interview that Africans must be able to research, maintain and govern AI systems locally. She drew on offline health AI work at Dawa Health in Zambia.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central Province departmental AI pilots</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Public workers advised on AI use](https://www.lusakatimes.com/2026/12/29/public-workers-advised-on-ai-use/)** — Lusaka Times, 29 December 2026
+
+Each department head told to pilot one low-risk AI task within 90 days, keeping personal data off public tools.
 
 </div>
 
