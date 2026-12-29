@@ -3,9 +3,9 @@ title: Senegal — News, Nov – Dec 2026
 compiled: 2026-12-29
 period: 2026-11-01 to 2026-12-29
 place: SEN
-ledger_rows: 133
+ledger_rows: 136
 not_held: 2
-record: 6732a7be2781
+record: 3aae963645f7
 ---
 
 # News, Nov – Dec 2026
@@ -214,6 +214,36 @@ Senegal's Supreme Court held a panel on AI, art and intellectual property on 16 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Telecoms regulator penalty on Sonatel over an unapproved promotion</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Décision n°2026-017 portant sanction de SONATEL pour violation de la décision n°2023-21 du 06 décembre 2023 (ARTP)](https://www.vie-publique.sn/docs/3c909bd5-0c62-4eea-8692-c1dc031e733c/decision-artp-2026-017-sanction-sonatel-senegal.pdf)** — Autorité de Régulation des Télécommunications et des Postes (ARTP), 21 December 2026
+
+3,772,506,132 FCFA penalty, 0.63% of 2025 Senegal turnover, for selling a 24 GB promotion without approval.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[L’ARTP inflige une lourde sanction à Sonatel Orange : Les principaux motifs de la pénalité de 3,7 milliards de FCFA](https://www.seneweb.com/fr/news/Telecommunication/lartp-inflige-une-lourde-sanction-a-sonatel-orange-les-principaux-motifs-de-la-penalite-de-37-milliards-de-fcfa_n_999007497.html)** — Seneweb, 26 December 2026
+
+Senegal's telecoms regulator ARTP fined Sonatel 3.7 billion CFA francs, 0.63% of its 2025 turnover in the country. Seneweb reported in December 2026 that Sonatel sold an Orange data promotion without prior approval.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sanction financière de L'ARTP : La réaction de Sonatel](https://www.seneweb.com/fr/news/Telecommunication/sanction-financiere-de-lartp-la-reaction-de-sonatel_n_999007597.html)** — Seneweb, 28 December 2026
+
+Sonatel disputes ARTP decision 2026-017 on merits and form, and reserves its right of appeal.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Advertising Code bill (22/2026)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -273,20 +303,6 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[Rapport sur le projet de loi d’orientation n° 35/2026 relatif à la protection sociale](https://www.vie-publique.sn/documents/14626/rapport-projet-de-loi-35-2026-protection-sociale)** — Vie-Publique.sn (rapport de l’Assemblée nationale), 24 December 2026
 
 A Senegalese National Assembly committee unanimously adopted the social protection framework bill on 22 December 2026. The minister said the single registry identifies 1,645,000 vulnerable households, and members asked for safeguards for beneficiaries' data.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Telecoms regulator penalty on Sonatel over an unapproved promotion</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[L’ARTP inflige une lourde sanction à Sonatel Orange : Les principaux motifs de la pénalité de 3,7 milliards de FCFA](https://www.seneweb.com/fr/news/Telecommunication/lartp-inflige-une-lourde-sanction-a-sonatel-orange-les-principaux-motifs-de-la-penalite-de-37-milliards-de-fcfa_n_999007497.html)** — Seneweb, 26 December 2026
-
-Senegal's telecoms regulator ARTP fined Sonatel 3.7 billion CFA francs, 0.63% of its 2025 turnover in the country. Seneweb reported in December 2026 that Sonatel sold an Orange data promotion without prior approval.
 
 </div>
 
@@ -1332,6 +1348,14 @@ pawaPay reported an outage of Orange services in Senegal from 02:29 UTC on 24 De
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Incident affecting ORANGE in SENEGAL 🇸🇳](https://status.rafiki.com/incidents/01MAXJ4SCMFFM9BY8VZEA9H8TZ)** — Rafiki, 28 December 2026
+
+Orange Senegal payout route in full outage on 28 December; Rafiki reports disbursements restored on 29 December.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1395,6 +1419,14 @@ Senegal's Justice Minister, Moussa Sarr, agreed on 10 November 2026 to deploy AP
 **[Senegal Digitizes Business Registration, Investment Approvals and Land Access](https://www.ecofinagency.com/news-digital/1812-61987-senegal-digitizes-business-registration-investment-approvals-and-land-access)** — Ecofin Agency, 18 December 2026
 
 Senegal's investment agency APIX plans to launch the e-BCE online business-registration platform on 29 December 2026 in Dakar, Thiès, Diourbel and Kaolack. The Ministry of Justice and Orbus Digital Services built it. An investment-approval service (e-Agrément) and the GUFI land one-stop shop are to follow.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Senegal limits online business registration pilot to Dakar](https://frontlineafrica.tv/senegal-online-business-registration-dakar-pilot-apix-december-29/)** — Frontline Africa, 28 December 2026
+
+APIX confines the first phase of online business registration (e-BCE) to Dakar, due 29 December 2026.
 
 </div>
 
@@ -1486,6 +1518,20 @@ Summarised under [Registries](#registries).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Business and association register</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Senegal limits online business registration pilot to Dakar](https://frontlineafrica.tv/senegal-online-business-registration-dakar-pilot-apix-december-29/)** — Frontline Africa, 28 December 2026
+
+Summarised under [Registries](#registries).
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -1569,6 +1615,34 @@ Senegal's farm advisory agency ANCAR launched the Disso ak ANCAR platform on 21 
 **[Finances publiques : Vers le basculement d’un Système intégré de gestion financière (Sigif)](https://lesoleil.sn/actualites/finances-publiques-vers-le-basculement-dun-systeme-integre-de-gestion-financiere-sigif/)** — Le Soleil, 27 December 2026
 
 Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online gambling transaction supervision platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tabac, jeux de hasard, foncier, boutiquiers… : les réponses de Cheikh Diba aux inquiétudes des députés](https://www.seneweb.com/fr/news/Economie/tabac-jeux-de-hasard-foncier-boutiquiers-les-reponses-de-cheikh-diba-aux-inquietudes-des-deputes_n_999007606.html)** — Seneweb, 28 December 2026
+
+Minister tells deputies an ARTP-built platform will supervise online gambling transactions; site blocking under study.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ERP Pass subsidised-input distribution application</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Intrants agricoles : les députés plaident pour la digitalisation de la distribution et une meilleure protection des producteurs](https://www.seneweb.com/fr/news/Agriculture/intrants-agricoles-les-deputes-plaident-pour-la-digitalisation-de-la-distribution-et-une-meilleure-protection-des-producteurs_n_999007715.html)** — Seneweb, 29 December 2026
+
+More than 360,000 farmers enrolled as Senegal moves to digitise input distribution nationwide.
 
 </div>
 
