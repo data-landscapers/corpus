@@ -1,11 +1,11 @@
 ---
 title: Burundi — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: BDI
-ledger_rows: 28
+ledger_rows: 29
 not_held: 6
-record: cc894ae4d340
+record: 5d853feed38d
 ---
 
 # News, Nov – Dec 2026
@@ -375,6 +375,20 @@ About twenty health ministry staff met in Gitega from 7 to 11 December 2026 to u
 **[Burundi : 38 administrations locales dotées d’outils numériques](https://www.wearetech.africa/fr/fils/actualites/tech/burundi-38-administrations-locales-dotees-d-outils-numeriques)** — wearetech.africa, 16 December 2026
 
 Burundi's SETIC has given 38 local administrations websites. The item also gives context on tenders for a government portal and interoperability, and Burundi's 2026 e-government ranking of 169.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Igitoro Pass fuel registration platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Région Centre/Gitega : Fin de la course à la mort vers les stations-service mais, …](https://www.iwacu-burundi.org/region-centre-gitega-fin-de-la-course-a-la-mort-vers-les-stations-service-mais/)** — Iwacu, 29 December 2026
+
+Online registration required for fuel since 18 December; physical queue races end, Gitega's weak internet bites.
 
 </div>
 
