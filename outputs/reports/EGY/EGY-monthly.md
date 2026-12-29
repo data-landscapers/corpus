@@ -3,9 +3,9 @@ title: Egypt — News, Nov – Dec 2026
 compiled: 2026-12-29
 period: 2026-11-01 to 2026-12-29
 place: EGY
-ledger_rows: 188
+ledger_rows: 202
 not_held: 26
-record: 84d61e273cd3
+record: ed58733fd6d3
 ---
 
 # News, Nov – Dec 2026
@@ -326,6 +326,14 @@ Egyptian MP Ahmed Sarhan has tabled a bill to amend the 2003 telecommunications 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[مشروع قانون لتعديل تنظيم الاتصالات يلزم الشركات بتعويض المواطنين عن أخطاء توثيق الخطوط](https://www.youm7.com/story/2026/12/28/%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%84%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%8A%D9%84%D8%B2%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A8%D8%AA%D8%B9%D9%88%D9%8A%D8%B6-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%8A%D9%86-%D8%B9%D9%86/7672050)** — Youm7, 28 December 2026
+
+House sends SIM identity bill, backed by 60 more MPs, to joint ICT, constitutional and security committee.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -496,6 +504,56 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bill on digital biometric registration of newborns</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[التفاصيل الكاملة لمشروع قانون للتوثيق الحيوى الرقمى للمواليد: حماية هوية الأطفال](https://www.youm7.com/story/2026/12/28/%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9-%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%84%D9%84%D8%AA%D9%88%D8%AB%D9%8A%D9%82-%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D9%89-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%89-%D9%84%D9%84%D9%85%D9%88%D8%A7%D9%84%D9%8A%D8%AF-%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D9%87%D9%88%D9%8A%D8%A9/7671484)** — Youm7, 28 December 2026
+
+MP's bill: contactless scans and smart bracelets, phased over three years, data held by the Interior Ministry.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Amendments to Customs Law 207 of 2020</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[النائب أشرف مرزوق يطالب بمنظومة إلكترونية لمتابعة الشحنات وتعزيز تجارة الترانزيت](https://www.youm7.com/story/2026/12/29/%D8%A7%D9%84%D9%86%D8%A7%D8%A6%D8%A8-%D8%A3%D8%B4%D8%B1%D9%81-%D9%85%D8%B1%D8%B2%D9%88%D9%82-%D9%8A%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%84%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D8%A9-%D8%A7%D9%84%D8%B4%D8%AD%D9%86%D8%A7%D8%AA-%D9%88%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9/7672668)** — Youm7, 29 December 2026
+
+MP backs customs-law amendments on advance clearance and risk management; seeks unified electronic shipment tracking.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Comprehensive digital-safety law</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الأعلي للإعلام: قانون السلامة الرقمية يدعم التعامل دوليا مع الألعاب الخطرة](https://www.youm7.com/story/2026/12/29/%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%8A-%D9%84%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D9%8A%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%85%D9%84-%D8%AF%D9%88%D9%84%D9%8A%D8%A7-%D9%85%D8%B9-%D8%A7%D9%84%D8%A3%D9%84%D8%B9%D8%A7%D8%A8/7673379)** — Youm7, 29 December 2026
+
+Media council says government's Digital Safety Bill, near completion, would back demands on global platforms over games.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[توصيات عاجلة لاتصالات النواب بشأن 6 GTA: تكثيف الرقابة على محلات بيع البلاي ستيشن](https://www.youm7.com/story/2026/12/29/%D8%AA%D9%88%D8%B5%D9%8A%D8%A7%D8%AA-%D8%B9%D8%A7%D8%AC%D9%84%D8%A9-%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D8%A8%D8%B4%D8%A3%D9%86-6-GTA-%D8%AA%D9%83%D8%AB%D9%8A%D9%81-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A8%D8%A9-%D8%B9%D9%84%D9%89/7673349)** — Youm7, 29 December 2026
+
+Committee wants games-shop inspections; chair says government will table a digital safety bill.
+
+</div>
+
+</div>
+
 ### Data protection
 
 <div class="monthly-story" markdown="1">
@@ -543,6 +601,28 @@ Amnesty International reported in December 2026 that US firm Kryptos Logic suppl
 **[The Spyware Supply Chain: behind Intellexa's zero-day arsenal](https://securitylab.amnesty.org/latest/2026/12/the-spyware-supply-chain-behind-intellexas-zero-day-arsenal)** — Amnesty International Security Lab, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
 
 Amnesty International's Security Lab reported in December 2026 that the US firm Kryptos Logic supplied hacking exploits to the spyware company Intellexa. It says they were used against targets including the Egyptian activist Ahmed Eltantawy. Kryptos Logic replied that it stopped working with Intellexa after the US Treasury designation of March 2024.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regulator's marketing-call identification system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[استجابة لمطالب النواب.. تنظيم الاتصالات يراجع آليات رصد المكالمات التسويقية](https://www.youm7.com/story/2026/12/29/%D8%A7%D8%B3%D8%AA%D8%AC%D8%A7%D8%A8%D8%A9-%D9%84%D9%85%D8%B7%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%8A%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A2%D9%84%D9%8A%D8%A7%D8%AA-%D8%B1%D8%B5%D8%AF-%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D9%82%D9%8A%D8%A9/7673318)** — Youm7, 29 December 2026
+
+NTRA to review technical criteria for classifying marketing calls after MPs' questions; foreign models not transferable.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[تنظيم الاتصالات: تسجيل 5 ملايين رقم بمنظومة المكالمات التسويقية](https://www.youm7.com/story/2026/12/29/%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-5-%D9%85%D9%84%D8%A7%D9%8A%D9%8A%D9%86-%D8%B1%D9%82%D9%85-%D8%A8%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D9%82%D9%8A%D8%A9/7673306)** — Youm7, 29 December 2026
+
+About 5m numbers registered; system handles 95% of detected marketing calls; property firms referred to prosecutors.
 
 </div>
 
@@ -775,6 +855,42 @@ Egypt's environment ministry reported more than 2,500 environmental assessment s
 **[التنمية المحلية : منظومة أو منصة واحدة تجمع كل وسائل تلقي الشكاوى](https://www.elbalad.news/7224242)** — El Balad, 20 December 2026
 
 Egypt's Minister of Local Development said on 20 December 2026 that a single platform combining all channels for citizen complaints is being studied. The channels include the unified government complaints system, the Soutak Masmou initiative, citizen service centres, social media and WhatsApp lines. He spoke after a meeting with directors of governorate services.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Blocking of Roblox</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الأعلى للإعلام: لم نحسم موقفنا من حجب 8 GTA واللعبة مصنفة +17 عاما](https://www.youm7.com/story/2026/12/29/%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D9%84%D9%85-%D9%86%D8%AD%D8%B3%D9%85-%D9%85%D9%88%D9%82%D9%81%D9%86%D8%A7-%D9%85%D9%86-%D8%AD%D8%AC%D8%A8-8-GTA-%D9%88%D8%A7%D9%84%D9%84%D8%B9%D8%A8%D8%A9/7673344)** — Youm7, 29 December 2026
+
+Regulator says GTA 6 study with NTRA unfinished; no decision on blocking; children use VPNs to reach blocked games.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Media regulator's review of Grand Theft Auto 6</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[الأعلى للإعلام: لم نحسم موقفنا من حجب 8 GTA واللعبة مصنفة +17 عاما](https://www.youm7.com/story/2026/12/29/%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D9%84%D9%85-%D9%86%D8%AD%D8%B3%D9%85-%D9%85%D9%88%D9%82%D9%81%D9%86%D8%A7-%D9%85%D9%86-%D8%AD%D8%AC%D8%A8-8-GTA-%D9%88%D8%A7%D9%84%D9%84%D8%B9%D8%A8%D8%A9/7673344)** — Youm7, 29 December 2026
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[توصيات عاجلة لاتصالات النواب بشأن 6 GTA: تكثيف الرقابة على محلات بيع البلاي ستيشن](https://www.youm7.com/story/2026/12/29/%D8%AA%D9%88%D8%B5%D9%8A%D8%A7%D8%AA-%D8%B9%D8%A7%D8%AC%D9%84%D8%A9-%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D8%A8%D8%B4%D8%A3%D9%86-6-GTA-%D8%AA%D9%83%D8%AB%D9%8A%D9%81-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A8%D8%A9-%D8%B9%D9%84%D9%89/7673349)** — Youm7, 29 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -1078,6 +1194,14 @@ Vodafone Egypt's sustainability report puts infrastructure investment at EGP 18.
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Vodafone Egypt redraws the technology map, from 5G networks to sovereign AI](https://ictbusiness.org/en/vodafone-egypt-aims-to-build-digital-future-linking-pyramids-to-artificial/)** — ICT Business, 29 December 2026
+
+Over 5,900 5G sites, 57m customers; sovereign AI data-centre capacity with Cassava; EGP150bn by March 2027.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1353,6 +1477,42 @@ Egypt's higher education ministry launched a free high-performance computing clo
 **[تسريب 7.7 مليون سجل.. تفاصيل أخطر اختراق إلكتروني يضرب 6 جامعات حكومية](https://www.safha1.com/18679)** — الصفحة الأولى, 24 December 2026
 
 About 7.76 million records attributed to six Egyptian public universities circulated on social media, including national ID and passport numbers. The leak has not been independently verified. MP Marwa Borayes filed a briefing request to the communications and higher education ministers, according to a 24 December 2026 report.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Claimed leak of Yodawy pharmacy-platform customer data</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[بيانات العملاء في خطر.. مزاعم تؤكد تسريب 5.2 مليون طلب من منصة يداوى](https://www.youm7.com/story/2026/12/28/%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D8%A1-%D9%81%D9%8A-%D8%AE%D8%B7%D8%B1-%D9%85%D8%B2%D8%A7%D8%B9%D9%85-%D8%AA%D8%A4%D9%83%D8%AF-%D8%AA%D8%B3%D8%B1%D9%8A%D8%A8-5-2-%D9%85%D9%84%D9%8A%D9%88%D9%86/7671611)** — Youm7, 28 December 2026
+
+Unverified forum advert offers 550,000 customer records and 5.2m orders, including insurance and employer data.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[يداوي تكشف موقفها من مزاعم تسريب بيانات العملاء](https://www.youm7.com/story/2026/12/29/%D9%8A%D8%AF%D8%A7%D9%88%D9%8A-%D8%AA%D9%83%D8%B4%D9%81-%D9%85%D9%88%D9%82%D9%81%D9%87%D8%A7-%D9%85%D9%86-%D9%85%D8%B2%D8%A7%D8%B9%D9%85-%D8%AA%D8%B3%D8%B1%D9%8A%D8%A8-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D8%A1/7673123)** — Youm7, 29 December 2026
+
+Pharmacy platform finds no evidence so far for forum sale claiming 550,000 customer and 5.2m order records.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Claimed breaches of Egyptian institutions, monitoring-firm count</p>
+
+<div class="bulletin-item" markdown="1">
+
+**["Nobody is safe": 36 claimed breaches target Egyptian institutions in nine months, as data protection law puts companies to the 72-hour test](https://ictbusiness.org/en/nobody-is-safe-36-claimed-breaches-target-egyptian-institutions-in-nine-months/)** — ICT Business, 29 December 2026
+
+ClairSec counts 36 claimed breaches, Jan-Sep 2026; PDPL alignment year expired early November; 72-hour reporting duty.
 
 </div>
 
@@ -1656,6 +1816,20 @@ A committee of Egypt's House of Representatives asked why post office customers 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Ultimate beneficial owner disclosure (Ministerial Decree 41 of 2020)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[دليل إرشادي للأشخاص الاعتبارية بشأن التزامات التعرف على المستفيد الحقيقي](https://gafiadmin.gafi.gov.eg/style-library/ExtractedVirtualLibraries/8311/192973988ee94682b49f24629014bcda/%D9%84%D9%8A%D9%84%20%D8%A5%D8%B1%D8%B4%D8%A7%D8%AF%D9%8A%20%D9%84%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5%20%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1%D9%8A%D8%A9/%D8%AF%D9%84%D9%8A%D9%84%20%D8%A5%D8%B1%D8%B4%D8%A7%D8%AF%D9%8A%20%D9%84%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5%20%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1%D9%8A%D8%A9%20%D8%A8%D8%B4%D8%A3%D9%86%20%D8%A7%D9%84%D8%AA%D8%B9%D8%B1%D9%81%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%81%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AD%D9%82%D9%8A%D9%82%D9%8A.pdf)** — الهيئة العامة للاستثمار والمناطق الحرة, 1 November 2026
+
+Three-step ownership test; GAFI decision 167/2026 sends owner data from e-incorporation to the commercial registry.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Irregular workers' electronic platform and database</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -1832,6 +2006,20 @@ Egypt's Unified Procurement Authority said in December 2026 that it is preparing
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Labour Market Information System (labour ministry)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[رسميا.. إطلاق منظومة معلومات سوق العمل لربط احتياجات المنشآت بخطط التدريب المهنى](https://www.youm7.com/story/2026/12/27/%D8%B1%D8%B3%D9%85%D9%8A%D8%A7-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%84%D8%B1%D8%A8%D8%B7-%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%86%D8%B4%D8%A2%D8%AA-%D8%A8%D8%AE%D8%B7%D8%B7/7670470)** — Youm7, 27 December 2026
+
+Firms register online their current and next-year job and skill needs to steer vocational training.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -1923,6 +2111,28 @@ Prime Minister Mostafa Madbouly opened Cairo ICT 2026 on 7 November 2026. ICT Mi
 **[Prime Minister Opens the 30th Cairo ICT as Egypt Sets Out Its AI Targets for 2030](https://cairoict.com/news/prime-minister-opens-the-30th-cairo-ict-as-egypt-sets-out-its-ai-targets)** — Cairo ICT 2026 (Tradefairs International), 10 November 2026
 
 Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Company e-incorporation portal (investment authority)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الهيئة العامة للاستثمار تتابع الاستعدادات لتطوير منظومة التأسيس الإلكتروني للشركات](https://www.investinegypt.gov.eg/Arabic/NewsAndEvents/News/Pages/%D8%A7%D9%84%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D8%AA%D8%AA%D8%A7%D8%A8%D8%B9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%84%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA.aspx)** — الهيئة العامة للاستثمار والمناطق الحرة, 11 November 2026
+
+Incorporation backlog cleared; daily investor visits cut from 500 to 175; new system still in trial.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[«الاستثمار» تنتهي من تطوير منظومة تأسيس الشركات إلكترونيًا](https://www.youm7.com/story/2026/12/29/%C2%AB%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%C2%BB-%D8%AA%D9%86%D8%AA%D9%87%D9%8A-%D9%85%D9%86-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D9%8B%D8%A7/7672606)** — Youm7, 29 December 2026
+
+Round-the-clock online incorporation with e-signature, AI assistant, postal delivery and 12 integrated bodies.
 
 </div>
 
@@ -2213,6 +2423,20 @@ Egypt's Minister of Local Development and Environment reviewed the ministry's di
 **[وزير التخطيط والتنمية الاقتصادية يتفقد مركز خدمات مصر بالمقطم في زيارة مفاجئة](https://mped.gov.eg/singlenews?id=7373&lang=ar)** — Ministry of Planning and Economic Development (Egypt), 28 December 2026
 
 Egypt's planning ministry says the Misr Services Centres offer about 150 government services at four model sites, with three more in preparation. They have completed 630,698 transactions and collected over EGP 110 million.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Traffic department electronic licensing services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[كيف ساهم التعامل الالكترونى بالمرور فى تخفيف حدة الزحام على منافذ الوحدات.. أقر التفاصيل](https://www.youm7.com/story/2026/12/28/%D9%83%D9%8A%D9%81-%D8%B3%D8%A7%D9%87%D9%85-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%89-%D8%A8%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1-%D9%81%D9%89-%D8%AA%D8%AE%D9%81%D9%8A%D9%81-%D8%AD%D8%AF%D8%A9-%D8%A7%D9%84%D8%B2%D8%AD%D8%A7%D9%85-%D8%B9%D9%84%D9%89/7672214)** — Youm7, 28 December 2026
+
+Online licence renewals, mobile e-traffic units in several governorates and two-minute self-service kiosks.
 
 </div>
 
@@ -2582,6 +2806,20 @@ Egypt's foreign ministry held the first meeting of its artificial intelligence w
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Hosn AI-assisted fatwa reference platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[رسميًا.. مفتى الجمهورية يطلق منصة «حصين» العالمية.. 10 ملايين فتوى موثقة](https://www.youm7.com/story/2026/12/29/%D8%B1%D8%B3%D9%85%D9%8A%D9%8B%D8%A7-%D9%85%D9%81%D8%AA%D9%89-%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9-%D9%8A%D8%B7%D9%84%D9%82-%D9%85%D9%86%D8%B5%D8%A9-%C2%AB%D8%AD%D8%B5%D9%8A%D9%86%C2%BB-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-10-%D9%85%D9%84%D8%A7%D9%8A%D9%8A%D9%86-%D9%81%D8%AA%D9%88%D9%89/7672891)** — Youm7, 29 December 2026
+
+Closed generative-AI search over a claimed 10m fatwas; nothing published without a certified scholar's approval.
+
+</div>
+
+</div>
+
 ### ICT Industry
 
 <div class="monthly-story" markdown="1">
@@ -2861,6 +3099,20 @@ Summarised under [ICT Industry](#ict-industry).
 **[Egypt’s ICT Ministry Advances National AI Ecosystem Through Local Models, Skills Development and Infrastructure](https://www.technotime.net/19445)** — Techno Time, 14 December 2026
 
 Egypt's communications and IT ministry describes its programme for a national AI ecosystem. Its priorities are locally developed models and applications, skills, innovation, infrastructure and governance of AI use. The item reports no new dated step.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Interior ministry and adult-education authority digital literacy annex</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الداخلية وتعليم الكبار توقعان ملحق بروتوكول تعاون لمحو الأمية الرقمية](https://www.youm7.com/story/2026/12/29/%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9-%D9%88%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D9%83%D8%A8%D8%A7%D8%B1-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D9%86-%D9%85%D9%84%D8%AD%D9%82-%D8%A8%D8%B1%D9%88%D8%AA%D9%88%D9%83%D9%88%D9%84-%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D9%84%D9%85%D8%AD%D9%88-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9/7673537)** — Youm7, 29 December 2026
+
+Annex signed 27 December 2026 adds digital literacy to Interior Ministry's adult-literacy training for conscripts.
 
 </div>
 
