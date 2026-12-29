@@ -3,9 +3,9 @@ title: South Sudan — News, Nov – Dec 2026
 compiled: 2026-12-29
 period: 2026-11-01 to 2026-12-29
 place: SSD
-ledger_rows: 33
+ledger_rows: 34
 not_held: 9
-record: cc6821c22f10
+record: a6c271e3ec86
 ---
 
 # News, Nov – Dec 2026
@@ -357,6 +357,20 @@ A University of Juba economist assessed South Sudan's SSIPSS payment system, lau
 **[Central Bank governor declares digital banking mandatory](https://www.sudanspost.com/central-bank-governor-declares-digital-banking-mandatory/)** — Sudans Post, 23 December 2026
 
 Addis Ababa Othow, governor of the Bank of South Sudan, told staff on 22 December 2026 that digital banking is mandatory. He said the central bank must lead the shift away from cash.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Equity Bank transfers between bank accounts and mobile money</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Banks deepen digital payment links as Equity expands regional services](https://www.the-star.co.ke/business/markets/2026-12-29-banks-deepen-digital-payment-links-as-equity-expands-regional-services)** — The Star (Kenya), 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+PAPSS, Kenyan QR and mobile-money transfers added; group passes 25,008,232 customers as of 14 December 2026.
 
 </div>
 
