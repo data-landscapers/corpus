@@ -3,9 +3,9 @@ title: Kenya — News, Nov – Dec 2026
 compiled: 2026-12-29
 period: 2026-11-01 to 2026-12-29
 place: KEN
-ledger_rows: 251
+ledger_rows: 255
 not_held: 5
-record: 71eabffdc358
+record: 042594c8496e
 ---
 
 # News, Nov – Dec 2026
@@ -1008,6 +1008,22 @@ Kenya's United Opposition is pressing the electoral commission to cancel the Mir
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Ruto backs IEBC as opposition threatens protests over election technology](https://www.standardmedia.co.ke/politics/article/2001565012/ruto-backs-iebc-as-opposition-threatens-protests-over-election-technology)** — The Standard, 28 December 2026
+
+Ruto says IEBC alone decides election technology; IEBC offers opposition talks from 12 January.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**['Out of the question': Gachagua rejects IEBC talks after MIRU tender ruling](https://www.standardmedia.co.ke/politics/article/2001565066/out-of-the-question-gachagua-rejects-iebc-talks-after-miru-tender-ruling)** — The Standard, 29 December 2026
+
+Gachagua rules out 12 January IEBC talks; United Opposition to set its roadmap on 5 January 2027.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1747,6 +1763,20 @@ The US Trade and Development Agency announced funding for studies in four Africa
 **[Kenya set for Sh1.98 trillion regional data centre in Kilifi](https://www.the-star.co.ke/counties/coast/2026-12-22-kenya-set-for-sh198-trillion-regional-data-centre-in-kilifi)** — The Star (Kenya), 22 December 2026
 
 Tivaterra announced plans in December 2026 for a US$15.18 billion data centre campus at Kilifi, Kenya, with construction proposed from July 2027. No financiers, government endorsement or approvals are yet in place.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">iXAfrica NBOX2 campus, Tilisi</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tivaterra unveils grand plans for 500MW data centre in Kenya](https://developingtelecoms.com/telecom-technology/data-centres-networks/21347-tivaterra-unveils-grand-plans-for-500mw-data-centre-in-kenya.html)** — Developing Telecoms, 29 December 2026
+
+Full build needs 645MW normal and 700MW peak demand against 770MW of planned net firm generation.
 
 </div>
 
@@ -2574,6 +2604,14 @@ pawaPay reported degraded M-Pesa services in Kenya from 13 December 2026, with U
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Kenya M-Pesa services](https://status.pawapay.io/incidents/02kbvfhb1btc)** — pawaPay (status page), 28 December 2026
+
+Platform instability on M-Pesa Kenya, identified and resolved within an hour on 28 December.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2641,6 +2679,42 @@ I&M Bank is moving its trade finance operations onto a digital platform with Tra
 **[Equity Bank digital outage: How to withdraw money as online services face disruption](https://k24.digital/lifehacks/equity-bank-digital-outage-how-to-withdraw-money-as-online-services-face-disruption)** — K24 Digital, 26 December 2026
 
 Equity Bank Kenya acknowledged disruption to its digital banking services on 26 December 2026 and pointed customers to cash and card options. It did not give a cause or say when services would return.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Banks deepen digital payment links as Equity expands regional services](https://www.the-star.co.ke/business/markets/2026-12-29-banks-deepen-digital-payment-links-as-equity-expands-regional-services)** — The Star (Kenya), 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+PAPSS, Kenyan QR and mobile-money transfers added; group passes 25,008,232 customers as of 14 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fuliza Ya Pochi merchant overdraft</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mobile money reshapes African commerce](https://africabriefing.com/mobile-money-reshapes-african-commerce/)** — Africa Briefing, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Safaricom's Fuliza Ya Pochi overdraft (22 October 2026) reaches over 1m traders; Ghana credit hub due mid-2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Standard Chartered Kenya online and mobile banking</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Standard Chartered restores online, mobile banking after month’s second outage](https://www.timeslive.co.za/news/world/2026-12-29-standard-chartered-restores-online-mobile-banking-after-months-second-outage/)** — TimesLIVE (Sunday Times), 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Second disruption in December 2026; bank says not cyber-related; Kenya services restored.
 
 </div>
 
@@ -2723,6 +2797,14 @@ Constitutional lawyers and analysts warned in December 2026 that Kenya's use of 
 **[IEBC defends 25.4 million voter register, announces fresh registration drive](https://www.standardmedia.co.ke/national/article/2001564502/iebc-defends-254-million-voter-register-announces-fresh-registration-drive)** — The Standard, 17 December 2026
 
 Kenya's electoral commission defended its register of 25,442,749 voters on 17 December 2026. It attributed the gap with county totals to 16,774 diaspora and prison voters, and set the second phase of continuous registration for 11 January 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[The election referee under pressure: Inside IEBC’s growing controversies](https://nation.africa/kenya/news/the-election-referee-under-pressure-inside-iebc-s-growing-controversies--11263036)** — Daily Nation, 29 December 2026
+
+IEBC plans 2027 register audit and biometric verification as opposition contests Miru tender and results handling.
 
 </div>
 
@@ -3144,6 +3226,22 @@ Summarised under [Public debate and participation in policymaking](#public-debat
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**['Out of the question': Gachagua rejects IEBC talks after MIRU tender ruling](https://www.standardmedia.co.ke/politics/article/2001565066/out-of-the-question-gachagua-rejects-iebc-talks-after-miru-tender-ruling)** — The Standard, 29 December 2026
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[IEBC cleared to proceed with Sh14.3bn election tech tender to Miru](https://nation.africa/kenya/news/iebc-cleared-to-proceed-with-sh14-3bn-election-tech-tender-to-miru--11263424)** — Daily Nation, 29 December 2026
+
+Review board strikes out Smartmatic and Laxton challenges; Miru award of Sh14.3bn may proceed.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -3507,6 +3605,20 @@ Kenya's Technopolis Development Authority and Makueni County signed a memorandum
 **[World Bank Flags Governance Flaws in Nairobi’s E-Permitting Building Approval System](https://nairobiwire.com/2026/12/world-bank-nairobi-e-permitting-governance-flaws.html)** — Nairobi Wire, 24 December 2026
 
 A World Bank report says Nairobi's electronic building approval system, launched in 2011, still has outages and delays. It also leaves room for discretion. The report says technology alone will not fix governance problems.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">County payroll migration to the Human Resource Information System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Curb counties’ payroll fraud](https://nation.africa/kenya/blogs-opinion/editorials/curb-counties-payroll-fraud--11263336)** — Daily Nation, 28 December 2026
+
+Editorial citing Controller of Budget: Sh1.13bn paid by manual payroll in three months in 45 counties.
 
 </div>
 
