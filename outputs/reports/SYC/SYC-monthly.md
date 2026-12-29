@@ -3,9 +3,9 @@ title: Seychelles — News, Nov – Dec 2026
 compiled: 2026-12-29
 period: 2026-11-01 to 2026-12-29
 place: SYC
-ledger_rows: 52
+ledger_rows: 54
 not_held: 6
-record: 69bdffdb96bc
+record: 54f42614cc2b
 ---
 
 # News, Nov – Dec 2026
@@ -20,6 +20,8 @@ record: 69bdffdb96bc
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -624,6 +626,20 @@ Seychelles' US$2.05 million early warning project, funded by China, has been ext
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Judiciary digitalisation programme (electronic case management and LexVue)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La justice seychelloise entend encadrer l’utilisation de l’intelligence artificielle](https://www.seychellesnewsagency.com/articles/22889/la-justice-seychelloise-entend-encadrer-lutilisation-de-lintelligence-artificielle)** — Seychelles News Agency, 29 December 2026
+
+Judiciary committee drafts AI-use policy as courts digitise case management and transcription.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -685,6 +701,28 @@ Seychelles' finance ministry published what it calls the country's first Citizen
 **[Seychelles approves VAT e-invoicing legislative proposals](https://www.vatcalc.com/seychelles/seychelles-steps-up-real-time-vat-e-invoicing-preparations/)** — VATCalc, 27 December 2026
 
 Seychelles' Cabinet approved amendments to the VAT Act on 16 December 2026 to give electronic invoicing a legal basis. The government had aimed to introduce it in the second half of 2026 and has not announced a new date.
+
+</div>
+
+</div>
+
+## Technology
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
+<a href="#ai">AI</a>
+</nav>
+
+### AI
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Judiciary policy on the use of AI</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[La justice seychelloise entend encadrer l’utilisation de l’intelligence artificielle](https://www.seychellesnewsagency.com/articles/22889/la-justice-seychelloise-entend-encadrer-lutilisation-de-lintelligence-artificielle)** — Seychelles News Agency, 29 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
 
 </div>
 
