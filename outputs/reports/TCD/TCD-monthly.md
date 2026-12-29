@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-29
 place: TCD
 ledger_rows: 50
 not_held: 18
-record: f17f33c2dd9a
+record: f08c66d6f2cd
 ---
 
 # News, Nov – Dec 2026
@@ -121,6 +121,22 @@ Rwanda Biomedical Centre and Chad's National Institute of Public Health signed a
 **[Fibre optique : le Tchad renforce son maillage numérique et ouvre une liaison vers la Libye](https://lendjampost.com/fibre-optique-le-tchad-renforce-son-maillage-numerique-et-ouvre-une-liaison-vers-la-libye/)** — Le N'Djam Post, 28 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
 
 Chad brought fibre links into service in eastern localities at Amdjarass and began work on a line to Koufra in Libya. Both belong to the second phase of a self-financed modernisation project planning 775 km of backbone.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Chad Begins 1,028 km Fibre Optic Project Connecting to Kufra, Libya](https://libyaherald.com/2026/12/chad-launches-1028-km-fibre-optic-connection-to-southeastern-libyan-town-of-kufra/)** — Libya Herald, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
+
+Seven-phase, 1,028 km Chad-Libya fibre line: 540 km in Chad, 488 km in Libya, Safitel Chad financing.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Chad Secures New International Internet Route Through Libya](https://www.ecofinagency.com/news-infrastructures/2912-62156-chad-secures-new-international-internet-route-through-libya)** — Ecofin Agency, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
+
+Koufra link would give Chad a route towards Mediterranean cables; cost and service date undisclosed.
 
 </div>
 
@@ -528,6 +544,14 @@ Chad's national investment and export agency, ANIE, signed an agreement with KON
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Toutes les actualités — ANIE Tchad](https://anie.td/actualites)** — Agence Nationale des Investissements et des Exportations (ANIE), 1 December 2026
+
+Investment agency announces online one-stop business creation at anie-guce.td.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -586,6 +610,28 @@ Chad's state mining company SONEMIC handed servers, interconnection equipment an
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Fully online business creation</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Toutes les actualités — ANIE Tchad](https://anie.td/actualites)** — Agence Nationale des Investissements et des Exportations (ANIE), 1 December 2026
+
+Summarised under [Registries](#registries).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tchad : le guichet unique digital pour la création d’entreprise officiellement lancé - Portail de la Renaissance du Tchad](https://portail.td/tchad-le-guichet-unique-digital-pour-la-creation-dentreprise-officiellement-lance/)** — Portail de la Renaissance du Tchad, 18 December 2026
+
+Chad started setting up a digital one-stop shop for company creation on 17 December 2026. Registration will be wholly online and the steps fall from 19 to four. The investment agency ANIE presented it during the Tchad Connexion 2030 plan week.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Electronic public procurement</p>
 
 <div class="bulletin-item" markdown="1">
@@ -629,20 +675,6 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 **[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Fully online business creation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tchad : le guichet unique digital pour la création d’entreprise officiellement lancé - Portail de la Renaissance du Tchad](https://portail.td/tchad-le-guichet-unique-digital-pour-la-creation-dentreprise-officiellement-lance/)** — Portail de la Renaissance du Tchad, 18 December 2026
-
-Chad started setting up a digital one-stop shop for company creation on 17 December 2026. Registration will be wholly online and the steps fall from 19 to four. The investment agency ANIE presented it during the Tchad Connexion 2030 plan week.
 
 </div>
 
@@ -731,6 +763,14 @@ Chad's Ouaddai provincial council opened a workshop in Abeche on 17 November 202
 **[La Stratégie Nationale de Transformation Digitale en gestation : Le Tchad amorce son grand virage numérique avec l'appui du PNUD | CamerPressAgency](https://camerpressagency.com/la-strategie-nationale-de-transformation-digitale-en-gestation-le-tchad-amorce-son-grand-virage-numerique-avec-lappui-du-pnud/)** — CamerPressAgency, 5 November 2026
 
 Chad began drafting a National Digital Transformation Strategy on 4 November 2026, at a framing meeting chaired by the digital economy director-general. UNDP is funding an international consultancy. Chad's data governance strategy has been validated and its AI strategy pre-validated.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Chad Validates its first National Artificial Intelligence (AI) Strategy with ECA support](https://www.uneca.org/stories/chad-validates-its-first-national-artificial-intelligence-ai-strategy-eca-support)** — UN Economic Commission for Africa, 28 December 2026
+
+Validated AI strategy runs to 2035 with seven initiatives and goes next to the Council of Ministers.
 
 </div>
 
