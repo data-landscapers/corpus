@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-29
 place: CPV
 ledger_rows: 43
 not_held: 19
-record: 2b6cd13382db
+record: e1c8905cea1b
 ---
 
 # News, Nov – Dec 2026
@@ -449,6 +449,14 @@ Cabo Verde's stock exchange presented a new auction platform for government debt
 **[Sistema interbancário movimenta mais de 29 mil milhões de escudos em Novembro](https://expressodasilhas.cv/economia/2026/12/21/sistema-interbancario-movimenta-mais-de-29-mil-milhoes-de-escudos-em-novembro/106050)** — Expresso das Ilhas, 21 December 2026
 
 Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rede vinti4 regista aumento de 19,5% no número de operações durante a semana do Natal](https://expressodasilhas.cv/economia/2026/12/29/rede-vinti4-regista-aumento-de-195-no-numero-de-operacoes-durante-a-semana-do-natal/106169)** — Expresso das Ilhas, 29 December 2026
+
+SISP: CVE 6.9bn moved 20-26 December, up 31.2%; Televinti4 operations up 52.4%, POS 60.4% of volume.
 
 </div>
 
