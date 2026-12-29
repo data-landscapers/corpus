@@ -1,11 +1,11 @@
 ---
 title: North Africa — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: XNA
-ledger_rows: 17
+ledger_rows: 18
 not_held: 0
-record: 1d16f57d69cd
+record: 3bb033343be6
 ---
 
 # News, Nov – Dec 2026
@@ -175,6 +175,36 @@ Saudi Arabia hosted the 12th meeting of Arab digital government directors online
 **[بداية من الاثنين المقبل.. مدينة الحمامات تحتضن قمّة إقليمية جزائرية تونسية ليبية حول الأمن الذكي وإدارة المخاطر والأزمات](https://www.alchourouk.com/article/%D8%A8%D8%AF%D8%A7%D9%8A%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D8%AB%D9%86%D9%8A%D9%86-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84-%D9%85%D8%AF%D9%8A%D9%86%D8%A9-%D8%A7%D9%84%D8%AD%D9%85%D8%A7%D9%85%D8%A7%D8%AA-%D8%AA%D8%AD%D8%AA%D8%B6%D9%86-%D9%82%D9%85%D9%91%D8%A9-%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A%D8%A9-%D8%AA%D9%88%D9%86%D8%B3%D9%8A%D8%A9-%D9%84%D9%8A%D8%A8%D9%8A%D8%A9-%D8%AD%D9%88%D9%84-%D8%A7%D9%84%D8%A3%D9%85%D9%86-%D8%A7%D9%84%D8%B0%D9%83%D9%8A-%D9%88%D8%A5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D8%AE%D8%A7%D8%B7%D8%B1-%D9%88%D8%A7%D9%84%D8%A3%D8%B2%D9%85%D8%A7%D8%AA)** — Al Chourouk, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
 
 Hammamet is due to host an Algerian, Tunisian and Libyan smart security summit from 28 to 30 December 2026. The Arab Scientific Cooperation Council and universities are organising it. AI and crisis management are on the programme.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tunisie-Algérie-Libye : un sommet régional sur la cybersécurité et l’intelligence artificielle](https://www.webmanagercenter.com/2026/12/29/580131/tunisie-algerie-libye-un-sommet-regional-sur-la-cybersecurite-et-lintelligence-artificielle/)** — Webmanagercenter (with TAP), 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
+
+Three-day academic meeting in Hammamet from 28 December 2026 on cyberattacks, AI and digital sovereignty.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[قمّة تونسية- جزائرية- ليبية بالحمامات.. توجه نحو أمن ذكي وسيادة رقمية مشتركة](https://www.assabahnews.tn/ar/%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d8%a8%d8%a7%d8%ad/1131340-%d9%82%d9%85%d9%91%d8%a9-%d8%aa%d9%88%d9%86%d8%b3%d9%8a%d8%a9-%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1%d9%8a%d8%a9-%d9%84%d9%8a%d8%a8%d9%8a%d8%a9-%d8%a8%d8%a7%d9%84%d8%ad%d9%85%d8%a7%d9%85%d8%a7%d8%aa/)** — Assabah News, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
+
+Summit opened 28 December aims at joint data-protection plans; speakers urge banking risk unit and data sovereignty.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ALECSO-Arab Maghreb Union cooperation agreement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le Secrétaire Général de l'Union du Maghreb Arabe reçoit le Directeur Général de l'ALECSO](https://n.alecso.org/fr/n/3603-le-secretaire-general-de-l-union-du-maghreb-arabe-recoit-le-directeur-general-de-l-alecso)** — ALECSO, 27 December 2026
+
+Cooperation agreement of 16 January 2025 covers education, culture and ICT projects in the Maghreb.
 
 </div>
 
