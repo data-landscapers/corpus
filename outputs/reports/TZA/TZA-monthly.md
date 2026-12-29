@@ -3,9 +3,9 @@ title: Tanzania — News, Nov – Dec 2026
 compiled: 2026-12-29
 period: 2026-11-01 to 2026-12-29
 place: TZA
-ledger_rows: 105
+ledger_rows: 107
 not_held: 2
-record: 42adcfb48420
+record: a014db409f97
 ---
 
 # News, Nov – Dec 2026
@@ -902,6 +902,20 @@ Sikonge District in Tanzania said the national ID authority will register reside
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Singida water authority eWATER card re-registration with national ID</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Suwasa yawaita wenye kadi za eWATER](https://www.mwananchi.co.tz/mw/habari/kitaifa/suwasa-yawaita-wenye-kadi-za-ewater-11264298)** — Mwananchi, 29 December 2026
+
+eWATER card users must re-register with NIDA ID or lose service from 1 January 2027.
+
+</div>
+
+</div>
+
 ### Digital Payments and Fintech
 
 <div class="monthly-story" markdown="1">
@@ -1217,6 +1231,20 @@ Tanzania's revenue authority says every tourism transaction must be cashless fro
 **[Bank of Tanzania insists on December 31 deadline for digital payments](https://www.thecitizen.co.tz/tanzania/business/bank-of-tanzania-insists-on-december-31-deadline-for-digital-payments-11259272)** — The Citizen (Tanzania), 24 December 2026
 
 The Bank of Tanzania ruled out extending the 31 December 2026 deadline for businesses to install electronic payment facilities. Traders cited network outages and customers' preference for cash.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CRDB Bank SimBanking application</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CRDB Bank calms fears, say customers' money is safe amid SimBanking malfunctions](https://www.thecitizen.co.tz/tanzania/business/crdb-bank-calms-fears-say-customers-money-is-safe-amid-simbanking-malfunctions-11263484)** — The Citizen, 29 December 2026
+
+300 complaints over Sh500 million in reported transactions after festive-season app upgrade; 80% resolved.
 
 </div>
 
