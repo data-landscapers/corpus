@@ -3,9 +3,9 @@ title: Africa — News, Nov – Dec 2026
 compiled: 2026-12-29
 period: 2026-11-01 to 2026-12-29
 place: XAF
-ledger_rows: 245
+ledger_rows: 253
 not_held: 3
-record: 9cd724aec6fc
+record: 24a3a6460aaf
 ---
 
 # News, Nov – Dec 2026
@@ -558,6 +558,28 @@ AUDA-NEPAD and Africa's eight regional economic communities adopted a seven-stag
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">AFRINIC strategic cash reserve</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC 2025 Accounts: Three-Signature Cash Reserve Rules](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-2025-strategic-cash-reserve-controls)** — BTW Media, 19 December 2026
+
+AFRINIC's USD 6,586,940 cash reserve needs Board authorisation and three signatories to move.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC’s two-year reserve rule: US$5.71m covers 10.4 months](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-reserve-two-years-rule-tm606)** — BTW Media, 28 December 2026
+
+US$5.71m strategic reserve at 30 September 2026 covers 10.4 months against a 2008 two-year target.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">AFRINIC 2026 budget</p>
 
 <div class="bulletin-item" markdown="1">
@@ -644,6 +666,34 @@ AFRINIC's public court tracker showed two totals on 25 December 2026. Its data f
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cloud Innovation's entry on AFRINIC's statutory Register of Members</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC’s register U-turn: resource register in May, CIL in October](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-cloud-innovation-register-tm616)** — BTW Media, 28 December 2026
+
+AFRINIC's May and October 2026 statements treat the court-order register differently; CBRIS entry dated 9 October.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AFRINIC's seat on the NRO Executive Council</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC’s Empty Seat at the NRO EC](https://btw.media/en/afrinic-nro-ec-seat-observer)** — BTW Media, 29 December 2026
+
+NRO minutes show AFRINIC attending the Executive Council only as an observer in January and March 2026.
+
+</div>
+
+</div>
+
 ### Public debate and participation in policymaking
 
 <div class="monthly-story" markdown="1">
@@ -699,6 +749,28 @@ African women working in data governance launched a continental network in Zanzi
 **[COMESA Introduces New Rules To Regulate Digital Markets And Business Mergers](https://businesspulse360.com/article/comesa-introduces-new-rules-to-regulate-digital-markets-and-business-mergers)** — Business Pulse 360, 5 November 2026
 
 COMESA's competition commission said on 5 November 2026 that digital mergers worth at least USD 250 million now fall within its jurisdiction. The rules come from regulations adopted in December 2025, which replaced those of 2004. They also set a general financial threshold of USD 60 million and add market inquiry powers. Guidelines are being revised.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UN Framework Convention on International Tax Cooperation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Africa's battle to tax digital giants shifts to New York](https://www.theeastafrican.co.ke/tea/business-tech/africa-s-battle-to-tax-digital-giants-shifts-to-new-york-11263388)** — The EastAfrican, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Nairobi round left Articles 5 and 21 unsettled; talks resume in New York 18-29 January 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[African Union Pushes for Stronger Global Tax Rules to Protect Africa's Revenue](https://africabrief.substack.com/p/african-union-pushes-for-stronger)** — AfricaBrief, 29 December 2026
+
+AU Commission seeks taxing rights without physical presence, including where users sit and data is collected.
 
 </div>
 
@@ -906,6 +978,36 @@ Summarised under [Standards](#standards).
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">AFRINIC policy proposal AFPUB-2026-GEN-004-DRAFT01 (RPD Mailing List Setup and Guidelines)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[African Network Information Centre (AFRINIC)-38 brings Africa’s Internet community together in Cape Town to shape the policies underpinning its digital future](https://www.africa-newsroom.com/press/african-network-information-centre-afrinic38-brings-africas-internet-community-together-in-cape-town-to-shape-the-policies-underpinning-its-digital-future?lang=en)** — AFRINIC (via APO Group / Africa Newsroom), 18 November 2026
+
+AFRINIC set its AFRINIC-38 Public Policy Meeting for Cape Town on 18 November 2026, alongside Africa Tech Festival, with ISPA South Africa as local host. Six draft policy proposals were on the agenda. They include an IPv4 pool exhaustion framework, IPv6 deployment as a criterion in the IPv4 soft landing and a policy compliance dashboard.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[AFRINIC-38 Public Policy Meeting: Minutes of Meeting, 18 November 2026](https://www.afrinic.net/ppm-afrinic-38)** — AFRINIC, 18 November 2026
+
+Summarised under [Standards](#standards).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC Counts 328 Digest Subscribers. Its Draft Would Switch the Mode Off at 20 Emails a Day.](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-rpd-digest-subscriptions-20-emails-10-25-tm666)** — BTW Media, 29 December 2026
+
+Draft allows digests only above 20 emails a day; 2026 peak was 10.25, with 328 digest subscriptions on record.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">AFRINIC policy proposal AFPUB-2026-GEN-005-DRAFT01 (Update of PDP)</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -930,11 +1032,11 @@ Summarised under [Standards](#standards).
 
 <p class="monthly-story__name">AFRINIC policy proposal: Policy Compliance Dashboard</p>
 
-<div class="bulletin-item" markdown="1">
+<div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[African Network Information Centre (AFRINIC)-38 brings Africa’s Internet community together in Cape Town to shape the policies underpinning its digital future](https://www.africa-newsroom.com/press/african-network-information-centre-afrinic38-brings-africas-internet-community-together-in-cape-town-to-shape-the-policies-underpinning-its-digital-future?lang=en)** — AFRINIC (via APO Group / Africa Newsroom), 18 November 2026
 
-AFRINIC set its AFRINIC-38 Public Policy Meeting for Cape Town on 18 November 2026, alongside Africa Tech Festival, with ISPA South Africa as local host. Six draft policy proposals were on the agenda. They include an IPv4 pool exhaustion framework, IPv6 deployment as a criterion in the IPv4 soft landing and a policy compliance dashboard.
+Summarised under [Standards](#standards).
 
 </div>
 
@@ -965,28 +1067,6 @@ AFRINIC's proposed compliance dashboard is in a last call closing on 15 December
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[AFRINIC-38: Two PDP Rewrites Collide Over One Rulebook](https://btw.media/en/afrinic-two-rule-reforms-back-list-2030)** — BTW Media, 22 December 2026
-
-Summarised under [Standards](#standards).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AFRINIC policy proposal: RPD Mailing List Setup and Guidelines</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[African Network Information Centre (AFRINIC)-38 brings Africa’s Internet community together in Cape Town to shape the policies underpinning its digital future](https://www.africa-newsroom.com/press/african-network-information-centre-afrinic38-brings-africas-internet-community-together-in-cape-town-to-shape-the-policies-underpinning-its-digital-future?lang=en)** — AFRINIC (via APO Group / Africa Newsroom), 18 November 2026
-
-Summarised under [Standards](#standards).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[AFRINIC-38 Public Policy Meeting: Minutes of Meeting, 18 November 2026](https://www.afrinic.net/ppm-afrinic-38)** — AFRINIC, 18 November 2026
 
 Summarised under [Standards](#standards).
 
@@ -1133,6 +1213,20 @@ Summarised under [Standards](#standards).
 **[AFRINIC Ratified Policies: Deadlines, No Implementation Dates](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-ratified-policies-awaiting-implementation-tm476)** — BTW Media, 26 December 2026
 
 Summarised under [Standards](#standards).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AFRINIC Procedure for appointment and removal by the Board</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC 30-day volunteer rule: three 2026 calls ran 11, 6, 13](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-appointment-calls-30-days-tm601)** — BTW Media, 28 December 2026
+
+BTW Media: board appointment calls ran 11, 6 and 13 days against a 30-day standard, with no reason given.
 
 </div>
 
@@ -2526,6 +2620,20 @@ A La Presse feature puts exports among COMESA countries at about $14.6 billion i
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">XTransfer local payment collection in Africa</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Yearender: Booming mobile payments reshape Africa's financial landscape](https://english.news.cn/africa/20261228/b3cb853f12ec42bb9f608d19b4d4b27a/c.html)** — Xinhua, 28 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+Year-end survey; XTransfer says its African payment collections rose 369.1% in 2025.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -2873,6 +2981,20 @@ STATAFRIC posted the 2024 edition of KeyStats on African Integration on 21 Decem
 **[The APRM and STATAFRIC Formalise Partnership to Strengthen Governance Statistics in Africa](https://aprm.au.int/en/news/press-releases/2026-12-24/aprm-and-statafric-formalise-partnership-strengthen-governance-sta)** — African Peer Review Mechanism, 24 December 2026
 
 The African Peer Review Mechanism and the African Union's statistics institute, STATAFRIC, completed signing an agreement on governance statistics. The signing took place at the Abuja session of 14 to 16 December 2026. The Mechanism says its African Governance Index is being rolled out in 21 countries.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African Energy Information System (AEIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFREC Validates Modernised Continental Energy Data System in Nairobi](https://au-afrec.org/afrec-validates-modernised-continental-energy-data-system-nairobi)** — African Energy Commission (AFREC), 27 December 2026
+
+Upgraded AEIS tested in Nairobi, 23-27 November 2026; automated quality checks, data back to 2000, not yet deployed.
 
 </div>
 
@@ -3631,6 +3753,20 @@ Summarised under [Regional collaboration](#regional-collaboration).
 **[Journalists’ Safety Must Be Central to Africa’s Internet Governance Agenda](https://cipesa.org/2026/12/journalists-safety-must-be-central-to-africas-internet-governance-agenda/)** — CIPESA, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
 CIPESA argued on 18 December 2026 that journalists' safety should be central to the Internet Governance Forum in Nairobi. It points to surveillance, online harassment, restrictive cybercrime laws and AI-produced information as growing threats.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GSMA Handset Affordability Coalition</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI hogs chips Africa needs for cheap phones](https://www.itweb.co.za/article/ai-hogs-chips-africa-needs-for-cheap-phones/raYAyqorLdyMJ38N)** — ITWeb South Africa, 29 December 2026
+
+MTN's Mupita says the hoped-for US$20-30 smartphone now costs about US$80 as AI data centres compete for silicon.
 
 </div>
 
