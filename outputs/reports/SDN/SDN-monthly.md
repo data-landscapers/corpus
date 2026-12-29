@@ -3,9 +3,9 @@ title: Sudan — News, Nov – Dec 2026
 compiled: 2026-12-29
 period: 2026-11-01 to 2026-12-29
 place: SDN
-ledger_rows: 71
+ledger_rows: 76
 not_held: 5
-record: d902ccde9db3
+record: c26dba1ba7d9
 ---
 
 # News, Nov – Dec 2026
@@ -28,6 +28,8 @@ record: d902ccde9db3
 <a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#inclusion">Inclusion</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data">Data</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geopolitics">Geopolitics</a>
 </nav>
@@ -129,6 +131,20 @@ Sudan's Council of Ministers approved three draft laws from the Ministry of Digi
 **[Sudanese Journalists' Syndicate documents 673 violations and calls for end to impunity](https://www.dabangasudan.org/en/all-news/article/sudanese-journalists-syndicate-documents-673-violations-and-calls-for-end-to-impunity)** — Dabanga Radio TV Online, 2 November 2026
 
 The Sudanese Journalists' Syndicate counted 673 violations against journalists from April 2023 to end June 2026, including 34 killings. It recorded 64 prosecutions, among them Cybercrime Act complaints against 47 journalists and outlets, after which 18 were declared wanted. The syndicate demanded repeal of restrictive laws, Dabanga reported on 2 November 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Business Names Registration Bill 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[المسجل التجاري يكسر حاجز الـ 170 شركة في اليوم.. السودان يعود للاقتصاد من بوابة “بلدنا”](https://scooppress.net/?p=5783)** — اسكوب برس, 11 December 2026
+
+Registry fully on Baladna since October 2026; 150-170 new companies a day; source code of old system lost.
 
 </div>
 
@@ -279,6 +295,20 @@ Sudan's state finance minister met the AfDB regional director to seek support fo
 **[وزارة المالية وبرنامج UNDP يبحثان دعم الخدمات الصحية والزراعة وبرامج اصلاح المالية العامة](https://www.suna.sd/posts/ozar-almaly-obrnamg-undp-ybhthan-daam-alkhdmat-alshy-oalzraaa-obramg-aslah-almaly-alaaam)** — Sudan News Agency (SUNA), 15 December 2026
 
 Sudan's finance ministry wants a Treasury Single Account at federal level, later extended to the states. On 15 December 2026, UNDP said it could co-finance the work in 2027 with the African and Islamic development banks, subject to resources.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Draft national budget for 2027</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Joint Technical Committees of Ministerial Sectors Recommend Approval of 2027 Fiscal Year Budget](https://www.suna.sd/posts/joint-technical-committees-of-ministerial-sectors-recommend-approval-of-2027-fiscal-year-budget)** — Sudan News Agency (SUNA), 28 December 2026
+
+Joint ministerial committees back 2027 draft budget with digital economy and e-payment revenue collection aims.
 
 </div>
 
@@ -818,6 +848,36 @@ Sudan's Civil Registry says it has restored its whole database, Sudanow reported
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">General Commercial Register</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير العدل يشيد بجهود المسجل التجارى في تطبيق النظام الإلكترونى و الربط بمنصة بلدنا](https://www.moj.gov.sd/posts/post/1261)** — وزارة العدل, 15 November 2026
+
+Minister hears technical snags and lawyers' complaints after registry joins Baladna.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[بحث سبل التنسيق والتعاون بين وزارة العدل وديوان الضرائب](https://moj.gov.sd/posts/post/1263)** — وزارة العدل, 16 November 2026
+
+Tax chief promises tax-file steps cleared within 24 hours for Baladna company registrations.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[المسجل التجاري يكسر حاجز الـ 170 شركة في اليوم.. السودان يعود للاقتصاد من بوابة “بلدنا”](https://scooppress.net/?p=5783)** — اسكوب برس, 11 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">National livestock database and animal identification and tracking system</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1243,6 +1303,42 @@ UNDP published an assessment of digital financial literacy in Sudan on 5 Novembe
 **[السودان ومصر يتفقان على دعم إطلاق أول استراتيجية وطنية للشمول المالي في 2027](https://sudantribune.com/article/322093)** — Sudan Tribune, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
 
 The Central Bank of Sudan said on 7 December 2026 that it had agreed with the Central Bank of Egypt on technical support and capacity building for Sudan's first national financial inclusion strategy. The strategy is due for launch in 2027. The cooperation falls under the two banks' financial inclusion memorandum and includes payment systems.
+
+</div>
+
+</div>
+
+## Data
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Data">
+<a href="#geospatial-data">Geospatial data</a>
+</nav>
+
+### Geospatial data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Rangeland early-warning programme (FAO)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الثروة الحيوانية والسمكية يفتتح مقر الإدارة العامة للمراعي والعلف](https://www.suna.sd/posts/ozyr-althro-alhyoany-oalsmky-yftth-mkr-aladar-alaaam-llmraaay-oalaalf-oydshn-brnamg-alanthar-almbkr)** — Sudan News Agency (SUNA), 28 December 2026
+
+Ministry and FAO launch rangeland early-warning programme using satellite imagery, GIS and AI.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated smart rangeland monitoring and early-warning project (ACSAD)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزارة الثروة الحيوانية تبحث مقترح مشروع للرصد الذكي المتكامل](https://www.suna.sd/posts/ozar-althro-alhyoany-tbhth-mktrh-mshroaa-llrsd-althky-almtkaml-oaladar-almstdam-llmraaay-oalanthar-almbkr)** — Sudan News Agency (SUNA), 29 December 2026
+
+Proposed four-year, $5m rangeland smart-monitoring and early-warning project with ACSAD discussed.
 
 </div>
 
