@@ -1,11 +1,11 @@
 ---
 title: Sao Tome and Principe — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: STP
 ledger_rows: 17
 not_held: 5
-record: 52d439bb2b76
+record: 69745a6dd7db
 ---
 
 # News, Nov – Dec 2026
@@ -83,6 +83,14 @@ São Tomé and Príncipe's foreign ministry launched SYDOC, an electronic docume
 **[São Tomé & Príncipe: 59% of the Companhia Santomense de Telecomunicacoes network went silent for 6 h](https://geocables.com/cable-news/sao-tome-principe-operator-outage-20261212)** — GeoCables, 12 December 2026
 
 GeoCables measurements show part of Companhia Santomense de Telecomunicações' network unresponsive for six hours on 12 December 2026. Of 98 addresses normally online, 58 stopped answering. The measurements give no cause.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[São Tomé & Príncipe: 22% of the Companhia Santomense de Telecomunicacoes network went silent for 7 h](https://geocables.com/cable-news/sao-tome-principe-operator-outage-20261228)** — GeoCables, 28 December 2026
+
+Seven-hour loss of 22% of CST's responding addresses, measured by GeoCables; no cause established.
 
 </div>
 
