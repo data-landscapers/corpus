@@ -3,9 +3,9 @@ title: Sierra Leone — News, Nov – Dec 2026
 compiled: 2026-12-29
 period: 2026-11-01 to 2026-12-29
 place: SLE
-ledger_rows: 62
+ledger_rows: 63
 not_held: 3
-record: 00998d15364c
+record: 2c65f6489520
 ---
 
 # News, Nov – Dec 2026
@@ -307,6 +307,36 @@ Sierra Leone's ministries of energy and of communication, technology and innovat
 **[Four Remanded As Police Close Case in SLRSA Fraud Trial - A-Z Multimedia Corporation](https://a-zsl.com/four-remanded-as-police-close-case-in-slrsa-fraud-trial/)** — A-Z Multimedia Corporation, 19 November 2026
 
 Four men face a 61-count indictment for fraud and forgery at the Sierra Leone Road Safety Authority. They are accused of printing vehicle registration documents and RFID stickers without authority on 22 September 2026. The prosecution closed its case at Pademba Road Court in Freetown. The magistrate refused bail and adjourned the case to 23 November.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">INTERPOL Operation HAECHI VII, Sierra Leone's participation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[International effort to tackle financial crime seizes USD 142 million in assets](https://www.interpol.int/en/News-and-Events/News/2026/International-effort-to-tackle-financial-crime-seizes-USD-142-million-in-assets)** — INTERPOL, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a>
+
+Operation HAECHI VII: 5,760 suspects, US$142m seized; six African states among 48 jurisdictions.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sierra Leone Joins 47 Jurisdictions in Global Fight Against Financial Fraud](https://sierraloaded.sl/news/sierra-leone-jurisdictions-financial-fraud/)** — Sierraloaded, 26 December 2026
+
+Sierra Leone joined 47 other jurisdictions in an INTERPOL operation against financial crime between July and November 2026. The operation identified 5,760 suspects and seized about US$142 million in assets.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sierra Leone’s role in INTERPOL’s $142m cybercrime crackdown remains unclear](https://thisdaysl.com/sierra-leones-role-in-interpols-142m-cybercrime-crackdown-remains-unclear/)** — This Day (Salone), 27 December 2026
+
+Sierra Leone's results in Operation HAECHI VII are unpublished; 18 arrested in separate October raids.
 
 </div>
 
