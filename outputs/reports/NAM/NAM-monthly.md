@@ -1,11 +1,11 @@
 ---
 title: Namibia — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: NAM
-ledger_rows: 65
+ledger_rows: 66
 not_held: 8
-record: 585bec5ede83
+record: 1ff6e0896289
 ---
 
 # News, Nov – Dec 2026
@@ -547,6 +547,28 @@ Namibia's cyber incident response team detected an attack on the IT systems of t
 **[NamWater confirms cyberattack](https://www.namibian.com.na/namwater-confirms-cyberattack/)** — The Namibian, 25 December 2026
 
 Namibia's bulk water supplier, NamWater, has confirmed a cyberattack on its IT systems, identified on 19 December 2026. It says water supply continues and that the national incident response team is helping to investigate.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data breach at the NightsBridge booking platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Important Guest Notice - Fraudulent Booking Correspondence](https://gondwana-collection.com/guest-security-notice)** — Gondwana Collection Namibia, 28 December 2026
+
+Company's own warning: breach at external booking software providers hit several Southern African hosts.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Booking platform data breach could affect tourists in Namibia](https://www.namibian.com.na/booking-platform-data-breach-could-affect-tourists-in-namibia/)** — The Namibian, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+NightsBridge breach of 24 December 2026 leaves Namibian lodge guests exposed to WhatsApp phishing.
 
 </div>
 
