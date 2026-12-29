@@ -3,9 +3,9 @@ title: Cote d'Ivoire — News, Nov – Dec 2026
 compiled: 2026-12-29
 period: 2026-11-01 to 2026-12-29
 place: CIV
-ledger_rows: 119
+ledger_rows: 122
 not_held: 9
-record: f27b304d9b44
+record: 41e39752aeeb
 ---
 
 # News, Nov – Dec 2026
@@ -511,6 +511,8 @@ NuRAN Wireless reported in a Form 6-K of 12 November 2026 that rural 2G-to-4G up
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#energy">Energy</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technical-capacity">Technical Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
@@ -591,6 +593,22 @@ NuRAN Wireless said on 17 December 2026 that it had added eight 2G/4G towers in 
 **[MTN Côte d’Ivoire, premier opérateur à lancer officiellement la 5G en Côte d’Ivoire](https://www.linfodrome.com/high-tech/128692-mtn-cote-d-ivoire-premier-operateur-a-lancer-officiellement-la-5g-en-cote-d-ivoire)** — Linfodrome, 11 December 2026
 
 MTN Côte d'Ivoire launched 5G officially on 11 December 2026, the first operator in the country to do so. It is available in 19 cities, including Abidjan, Bouaké and Yamoussoukro, and the rollout will widen in the coming weeks.
+
+</div>
+
+</div>
+
+### Energy
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nationwide power cuts and their effect on telecoms networks</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d'Ivoire : Coupures d'électricité, Orange, MTN et Moov Africa préviennent que les perturbations pourraient durer](https://www.koaci.com/article/2026/12/29/cote-divoire/technologie/cote-divoire-coupures-delectricite-orange-mtn-et-moov-africa-previennent-que-les-perturbations-pourraient-durer_204229.html)** — KOACI, 29 December 2026
+
+Operators' union says November's three nationwide blackouts hit voice, data and mobile money and warns of more.
 
 </div>
 
@@ -1269,6 +1287,20 @@ Côte d'Ivoire has appointed Hafou Toure as executive director of La Poste. The 
 **[Serge Assandé, directeur de la transformation numérique de la justice et de la dématérialisation des actes judiciaires](https://ebs.publicnow.com/view/09CF6D68A0EA2A7A4748D5A38988F6D73B94E113)** — Gouvernement de Côte d'Ivoire (via Public), 27 December 2026
 
 Côte d'Ivoire's justice ministry reports 1,718,097 validated requests on its e-JUSTICE CI platform, against 424,170 in the same period of 2025. The Directorate of Civil and Criminal Affairs can now authenticate 92 types of document.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Hadj Formation online training platform for diaspora pilgrims</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Hadj 2027 : les pèlerins de la diaspora pourront préparer leur pèlerinage en ligne dès le 9 janvier](https://www.linfodrome.com/societe/129261-hadj-2027-les-pelerins-de-la-diaspora-pourront-preparer-leur-pelerinage-en-ligne-des-le-9-janvier)** — Linfodrome, 28 December 2026
+
+Free nine-module online course for diaspora Hajj candidates on the state quota opens 9 January 2027.
 
 </div>
 
@@ -2025,6 +2057,20 @@ Côte d'Ivoire launched its first statistical yearbook of local authorities on 1
 **[Côte d’Ivoire-AIP /Annuaire statistique : le ministère du Commerce appelle à des données fiables pour une meilleure prise de décision](https://www.aip.ci/cote-divoire-aip-annuaire-statistiques-le-directeur-de-cabinet-du-ministere-du-commerce-appelle-a-des-donnees-fiables-pour-une-meilleure-prise-de-decision/)** — Agence Ivoirienne de Presse, 14 December 2026
 
 Côte d'Ivoire's commerce ministry opened a two-day workshop on 14 December 2026. It is to validate the ministry's statistical yearbook for 2020 to 2025. A senior official also called for a statistical information system, a secure database and a dashboard of sector indicators.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Multiple indicator cluster and biomarker survey 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire : ce que révèle l’enquête MICS 2026 sur l’accès à l’eau potable et à l’électricité](https://www.linfodrome.com/societe/129259-cote-d-ivoire-ce-que-revele-l-enquete-mics-2026-sur-l-acces-a-l-eau-potable-et-a-l-electricite)** — Linfodrome, 28 December 2026
+
+Final MICS 2026 results from 16,410 households: 90.8% electricity access, 81% basic drinking water.
 
 </div>
 
