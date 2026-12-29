@@ -1,11 +1,11 @@
 ---
 title: Mauritania — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: MRT
-ledger_rows: 51
+ledger_rows: 55
 not_held: 2
-record: c4aa20d08355
+record: d3beb9e572ba
 ---
 
 # News, Nov – Dec 2026
@@ -384,6 +384,20 @@ Summarised under [Connectivity](#connectivity).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central bank certified data centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[البنك المركزي الموريتاني يكشف عن برنامج من 17 مشروعاً لتحديث مقره ومنشآته بنسبة إنجاز 26%](https://lequotidien.mr/ar/%d8%a7%d9%84%d8%a8%d9%86%d9%83-%d8%a7%d9%84%d9%85%d8%b1%d9%83%d8%b2%d9%8a-%d8%a7%d9%84%d9%85%d9%88%d8%b1%d9%8a%d8%aa%d8%a7%d9%86%d9%8a-%d9%8a%d9%83%d8%b4%d9%81-%d8%b9%d9%86-%d8%a8%d8%b1%d9%86%d8%a7/)** — Le Quotidien de Nouakchott, 29 December 2026
+
+Central bank programme of 17 projects, 26% complete, includes a certified data centre.
+
+</div>
+
+</div>
+
 ### Energy
 
 <div class="monthly-story" markdown="1">
@@ -455,6 +469,34 @@ Mauritania's Ministry of Digital Transformation signed a memorandum of understan
 **[Economic inclusion in Mauritania](https://reliefweb.int/attachments/2f094836-9a8d-55f7-ada8-d40d22df0fcd/UNHCR%20Mauritania%20-%20Economic%20Inclusion%20Factsheet.pdf)** — UNHCR, 1 November 2026
 
 A UNHCR factsheet of November 2026 says 68% of refugees in Mauritania use no formal financial service. Without a national identification number they cannot open a bank or mobile money account, or obtain a SIM card. The central bank first cited the refugee card as acceptable identification in December 2025.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Houwiyeti digital identity application</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le ministre de l’Intérieur effectue une visite d’information à l’Agence nationale du registre des populations et des titres sécurisés](https://ami.mr/category/Activit%C3%A9s-gouvernementales/article/209872-Le-ministre-de-l%E2%80%99Int%C3%A9rieur-effectue-une-visite-d%E2%80%99information-%C3%A0-l%E2%80%99Agence-national)** — Agence Mauritanienne d'Information (AMI), 29 December 2026
+
+Civil-status extracts now fully digital; seven new registration centres opened in 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Population Register</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Le ministre de l’Intérieur effectue une visite d’information à l’Agence nationale du registre des populations et des titres sécurisés](https://ami.mr/category/Activit%C3%A9s-gouvernementales/article/209872-Le-ministre-de-l%E2%80%99Int%C3%A9rieur-effectue-une-visite-d%E2%80%99information-%C3%A0-l%E2%80%99Agence-national)** — Agence Mauritanienne d'Information (AMI), 29 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 </div>
 
@@ -757,6 +799,8 @@ Mauritania's digital transformation ministry has opened a digital centre in Kiff
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
 <a href="#ai">AI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ict-industry">ICT Industry</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
 
@@ -813,6 +857,22 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[What is the winning approach to building responsible AI? Winners from Mauritania, the UAE and Cameroon reveal their solutions at the AI for Good Lab Hackathon](https://aiforgood.itu.int/what-is-the-winning-approach-to-building-responsible-ai-winners-from-mauritania-the-uae-and-cameroon-reveal-their-solutions-at-the-ai-for-good-lab-hackathon/)** — ITU AI for Good, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
 
 Mauritania's SANAD-MR team won the ITU AI for Good Lab Hackathon, announced in December 2026. Its open-source assistant, LexCivis, answers questions on procedures using 90,962 pages of legislation. Cameroon's RAGnarok team came third.
+
+</div>
+
+</div>
+
+### ICT Industry
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Soko online marketplace</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Soko ouvre à Nouakchott : plusieurs boutiques, un seul panier, payé avec Bankily](https://lequotidien.mr/soko-ouvre-a-nouakchott-plusieurs-boutiques-un-seul-panier-paye-avec-bankily/)** — Le Quotidien de Nouakchott, 28 December 2026
+
+Nouakchott marketplace opened 26 December with one basket across shops and Bankily B-Pay checkout.
 
 </div>
 
