@@ -3,9 +3,9 @@ title: Burkina Faso — News, Nov – Dec 2026
 compiled: 2026-12-29
 period: 2026-11-01 to 2026-12-29
 place: BFA
-ledger_rows: 58
+ledger_rows: 59
 not_held: 6
-record: e5c2469b94f3
+record: 22a827782050
 ---
 
 # News, Nov – Dec 2026
@@ -609,6 +609,28 @@ Burkina Faso's finance ministry held a sector council session on 16 December 202
 **[Burkina : Orange Money annonce une compensation pour les clients victimes de fraudes sur mobile](https://lefaso.net/Burkina-Orange-Money-annonce-une-compensation-pour-les-clients-victimes-de)** — leFaso.net, 22 December 2026
 
 Orange Money Burkina Faso is offering customers defrauded through phone malware a goodwill payment equal to their losses. Those eligible must meet three conditions, including reporting the fraud to the company and filing a police complaint.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile-money service disruptions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Burkina Faso Moov services](https://status.pawapay.io/incidents/nb43wmgm8hy6)** — pawaPay (status page), 28 December 2026
+
+Moov Burkina outage on the pawaPay gateway from 02:52 UTC on 28 December, resolved 06:39 UTC.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[\[XOF\] Service Alert: Processing Disruption on Mobile Money Payments](https://status.flutterwave.com/incidents/sx48yfzn8d00)** — Flutterwave (status page), 29 December 2026
+
+Flutterwave says a payment partner's fault is disrupting mobile money payments in Burkina Faso, 29 December.
 
 </div>
 
