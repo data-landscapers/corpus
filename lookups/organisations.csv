@@ -5835,7 +5835,7 @@ ministere-sante-comores,ministere-sante-comores,"Ministère de la Santé et de l
 ministere-sante-developpement-social-mali,ministere-sante-developpement-social-mali,"Ministère de la Santé et du Développement social, Mali",MLI,government,auto
 ministere-sante-djibouti,ministere-sante-djibouti,"Ministère de la Santé, Djibouti",DJI,government,auto
 ministere-sante-gabon,ministere-sante-gabon,"Ministère de la Santé, Gabon",GAB,government,auto
-ministere-sante-hygiene-publique-senegal,ministere-sante-hygiene-publique-senegal,"Ministère de la Santé et de l’Action sociale, Senegal",SEN,government,auto
+ministere-sante-hygiene-publique-senegal,ministere-sante-hygiene-publique-senegal,"Ministère de la Santé et de l’Hygiène publique, Senegal",SEN,government,hand
 ministere-sante-population-congo,ministere-sante-population-congo,"Ministère de la Santé et de la Population, Congo",COG,government,auto
 ministere-sante-publique-cameroun,ministere-sante-publique-cameroun,"Ministère de la Santé Publique, Cameroon",CMR,government,auto
 ministere-sante-publique-madagascar,ministere-sante-publique-madagascar,"MINISTERE DE LA SANTE PUBLIQUE, Madagascar",MDG,government,auto
@@ -5891,7 +5891,7 @@ ministerio-da-industria-e-comercio-angola,ministerio-da-industria-e-comercio-ang
 ministerio-da-justica-e-dos-direitos-humanos-angola,ministerio-da-justica-e-dos-direitos-humanos-angola,"Ministério da Justiça e dos Direitos Humanos, Angola",AGO,government,auto
 ministerio-da-justica-e-dos-direitos-humanos-guinea-bissau,ministerio-da-justica-e-dos-direitos-humanos-guinea-bissau,"Ministério da Justiça e dos Direitos Humanos, Guinea-Bissau",GNB,government,auto
 ministerio-da-justica-guine-bissau,ministerio-da-justica-guine-bissau,"Ministère de la Justice, Guinea-Bissau",GNB,government,auto
-ministerio-da-justica-sao-tome,ministerio-da-justica-sao-tome,"Ministério da Justiça, Administração Pública e Direitos Humanos, Sao Tome and Principe",STP,government,auto
+ministerio-da-justica-sao-tome,ministerio-da-justica-sao-tome,"Ministério da Justiça, Sao Tome and Principe",STP,government,hand
 ministerio-da-juventude-desporto-e-empreendedorismo-stp,ministerio-da-juventude-desporto-e-empreendedorismo-stp,"Ministério da Juventude, Desporto e Empreendedorismo, Sao Tome and Principe",STP,government,auto
 ministerio-da-saude-angola,ministerio-da-saude-angola,"Ministério da Saúde, Angola",AGO,government,auto
 ministerio-da-saude-publica-guinea-bissau,ministerio-da-saude-publica-guinea-bissau,"Ministério da Saúde Pública, Guinea-Bissau",GNB,government,auto
@@ -6024,7 +6024,7 @@ ministry-of-defence-justice-and-security-botswana,ministry-of-justice-defence-an
 ministry-of-defence-malawi,ministry-of-defence-malawi,"Ministry of Defence, Malawi",MWI,government,auto
 ministry-of-defence-nigeria,ministry-of-defence-nigeria,"Ministry of Defence, Nigeria",NGA,government,auto
 ministry-of-defence-rwanda,ministry-of-defence-rwanda,"Ministry of Defence, Rwanda",RWA,government,auto
-ministry-of-defence-somalia,ministry-of-defence-somalia,"Saudi Ministry of Defence, Somalia",SOM,government,auto
+ministry-of-defence-somalia,ministry-of-defence-somalia,Ministry of Defence of Somalia,SOM,government,hand
 ministry-of-digital-benin,ministry-of-digital-benin,"Ministère du Numérique et de la Digitalisation, Benin",BEN,government,auto
 ministry-of-digital-economy-car,ministere-economie-numerique-central-african-republic,"Ministry of Digital Economy, Central African Republic",CAF,government,auto
 ministry-of-digital-economy-gambia,ministry-of-digital-economy-gambia,"Ministry of Digital Economy, Gambia",GMB,government,auto
@@ -9550,7 +9550,7 @@ undrr,undrr,UNDRR,,other,auto
 une-cd,une-cd,UNE.CD,COD,other,auto
 uneb,uneb,Uganda National Examinations Board,UGA,other,auto
 uneca,uneca,United Nations Economic Commission for Africa,XAF,other,auto
-unece,unece,UNECE Recommendations,COG,other,auto
+unece,unece,United Nations Economic Commission for Europe,XGL,other,hand
 unep,un-environment-programme,United Nations Environment Programme,,other,auto
 unep-copenhagen-climate-centre,unep-copenhagen-climate-centre,UNEP Copenhagen Climate Centre,ZMB,other,auto
 unesco,unesco,UNESCO,XGL,other,auto
