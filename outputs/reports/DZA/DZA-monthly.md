@@ -3,9 +3,9 @@ title: Algeria — News, Nov – Dec 2026
 compiled: 2026-12-29
 period: 2026-11-01 to 2026-12-29
 place: DZA
-ledger_rows: 94
+ledger_rows: 95
 not_held: 6
-record: a58b83cd122a
+record: 0ee8152f1b2d
 ---
 
 # News, Nov – Dec 2026
@@ -1380,6 +1380,14 @@ Algeria's higher education and research minister announced five national researc
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[بداري يطلق مشروع الشريحة البيومترية “جزائرية الصنع”](https://www.echoroukonline.com/%d8%a8%d8%af%d8%a7%d8%b1%d9%8a-%d9%8a%d8%b7%d9%84%d9%82-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d8%b4%d8%b1%d9%8a%d8%ad%d8%a9-%d8%a8%d9%8a%d9%88%d9%85%d8%aa%d8%b1%d9%8a%d8%a9-%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1)** — Echorouk El Yawmi, 29 December 2026
+
+Prototype targeted by end-October 2027; national research network and doctoral track for 20 students.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1399,6 +1407,20 @@ Engineers at the Algerian operator Mobilis described how they develop MobilisCar
 **[حلـول مبتكــرة.. و”مناعة رقمية” بعقول جزائرية](https://www.ech-chaab.com/2026/12/28/%D8%AD%D9%84%D9%80%D9%88%D9%84-%D9%85%D8%A8%D8%AA%D9%83%D9%80%D9%80%D8%B1%D8%A9-%D9%88%D9%85%D9%86%D8%A7%D8%B9%D8%A9-%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D8%A8%D8%B9%D9%82/)** — Ech-Chaab, 28 December 2026
 
 Algeria's state operator Mobilis says its in-house MobilisCare app has passed 2 million active users. It is offering a DZD 1 million reward through a bug-bounty challenge.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Payment-terminal manufacture and servicing (ENIE)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[“إيني” تضخ 122 ألف جهاز دفع إلكتروني في السوق خلال 2026](https://www.echoroukonline.com/%d8%a5%d9%8a%d9%86%d9%8a-%d8%aa%d8%b6%d8%ae-122-%d8%a3%d9%84%d9%81-%d8%ac%d9%87%d8%a7%d8%b2-%d8%af%d9%81%d8%b9-%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a-%d9%81%d9%8a-%d8%a7%d9%84%d8%b3)** — Echorouk El Yawmi, 28 December 2026
+
+ENIE output passes 122,000 terminals in late 2026; merchants report customers still paying cash.
 
 </div>
 
