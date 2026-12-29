@@ -3,9 +3,9 @@ title: Togo — News, Nov – Dec 2026
 compiled: 2026-12-29
 period: 2026-11-01 to 2026-12-29
 place: TGO
-ledger_rows: 82
+ledger_rows: 84
 not_held: 12
-record: be2270a26c3a
+record: 6d869ff2ff99
 ---
 
 # News, Nov – Dec 2026
@@ -441,6 +441,20 @@ The World Bank Group said on 17 December 2026 it is backing a debt swap for Togo
 **[AXIAN Telecom Revenue Rises 23% to $1.5 Billion in Nine Months](https://techafricanews.com/2026/11/26/axian-telecom-revenue-rises-23-percent-to-1-5-billion/)** — Tech Africa News, 26 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
 
 AXIAN Telecom reported unaudited revenue of $1.505 billion for the nine months to September 2026, up 23% from $1.224 billion, and adjusted EBITDA of $626 million, up 20%. Digital and mobile financial services grew 38%. Nine-month profit fell to $41 million from $196 million, partly from a fair-value loss on its Jumia investment. Subscribers rose 11% to 47.8 million.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Five-lot national broadband connectivity contract (Togo Digital Acceleration Project)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Implementation Status & Results Report: Togo Digital Acceleration Project (P179138)](https://documents1.worldbank.org/curated/en/099113026175029107/pdf/P179138-8b1ed968-9281-4d0b-9120-85f9c0d685fd.pdf)** — The World Bank, 30 November 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -1021,6 +1035,20 @@ Togo's Chamber of Commerce and Industry will take applications for the attestati
 **[Togo : à la FIL, la CNSS, l’INAM et la CRT présentent leurs plateformes numériques](https://levisionnaire.tg/togo-a-la-fil-la-cnss-linam-et-la-crt-presentent-leurs-plateformes-numeriques/)** — Le Visionnaire, 9 December 2026
 
 Togo's social security, health insurance and pension funds showed their online services at the Lomé International Fair on 9 December 2026. These include online registration and a remote proof-of-life check for pensioners using facial recognition with human review.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Chamber of commerce platforms for small firms (pme.ccit.tg)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo Introduces Online Tools to Help SMEs Reach New Markets](https://www.togofirst.com/en/itc/2912-21061-togo-introduces-online-tools-to-help-smes-reach-new-markets)** — Togo First, 29 December 2026
+
+Business directory, export-market tool and online management centre for MSMEs, launched 28 December 2026 with GIZ.
 
 </div>
 
