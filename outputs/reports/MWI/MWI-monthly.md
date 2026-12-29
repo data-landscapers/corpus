@@ -3,9 +3,9 @@ title: Malawi — News, Nov – Dec 2026
 compiled: 2026-12-29
 period: 2026-11-01 to 2026-12-29
 place: MWI
-ledger_rows: 84
-not_held: 27
-record: 8eb7621f8caf
+ledger_rows: 87
+not_held: 26
+record: 74e0764ca7ae
 ---
 
 # News, Nov – Dec 2026
@@ -201,8 +201,26 @@ Malawi launched its 2026-2029 Open Government Partnership National Action Plan i
 ## Finance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
+<a href="#financial-sustainability">Financial sustainability</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#new-investments">New investments</a>
 </nav>
+
+### Financial sustainability
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Communications regulator dividend to government</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MACRA boasts K22bn dividend, 2026 gains](https://malawi24.com/2026/12/28/macra-boasts-k22bn-dividend-2026-gains/)** — Malawi24, 28 December 2026
+
+MACRA reports a K22bn dividend, 75 school ICT labs nearing completion and data protection regulations still in drafting.
+
+</div>
+
+</div>
 
 ### New investments
 
@@ -411,6 +429,20 @@ Summarised under [Connectivity](#connectivity).
 **[Malawi: another $70 million to restore deferred digital investments](https://www.bifinances.com/en/actualites/malawi-dmap-additional-digital-financing-20261223)** — BiFinances, 27 December 2026
 
 The World Bank approved US$70m of additional financing for Malawi's digital acceleration project on 23 December 2026. It restores deferred plans to connect 2,000 schools and 500 government sites. A preparatory document envisaged a credit, whereas the first US$70m was a grant.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Service providers licensed by the communications regulator</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[MACRA boasts K22bn dividend, 2026 gains](https://malawi24.com/2026/12/28/macra-boasts-k22bn-dividend-2026-gains/)** — Malawi24, 28 December 2026
+
+Summarised under [Financial sustainability](#financial-sustainability).
 
 </div>
 
@@ -716,6 +748,20 @@ The African Development Fund approved a US$30 million grant to Malawi in Decembe
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital banking disruptions at three banks, December 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Banks leave customers stranded](https://malawi24.com/2026/12/29/banks-leave-customers-stranded/)** — Malawi24, 29 December 2026
+
+Digital banking disrupted at three Malawi banks in late December 2026; none linked it to the NBS Bank cyberattack.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -957,6 +1003,14 @@ Malawi's Office of the President and Cabinet presented a public sector innovatio
 **[Immigration tackles three-year passport backlog](https://malawi24.com/2026/12/18/immigration-tackles-three-year-passport-backlog/)** — Malawi24, 18 December 2026
 
 Malawi's immigration department is clearing passport applications dating back to 2023, reported in December 2026. It is also piloting passport services at the Johannesburg consulate, with a Standard Bank payment gateway and biometric capture.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Malawians face passport disruption](https://malawi24.com/2026/12/29/malawians-face-passport-disruption/)** — Malawi24, 29 December 2026
+
+Malawi's Johannesburg consulate halts passport services 30 December 2026 to 10 January 2027 for a new system.
 
 </div>
 
