@@ -1,11 +1,11 @@
 ---
 title: West Africa — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: XWA
-ledger_rows: 64
+ledger_rows: 66
 not_held: 1
-record: 1036a7606ca4
+record: 10b2bfb3bedf
 ---
 
 # News, Nov – Dec 2026
@@ -497,6 +497,34 @@ The ransomware group LockBit listed the West African Development Bank on its lea
 **[Communiqué officiel de la BOAD relatif à un incident de cybersécurité](https://www.boad.org/fr/notre-actualite/salle-de-presse/boad-communique-incident-cybersecurite-decembre-2026/)** — Banque Ouest Africaine de Développement (BOAD), 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a>
 
 The West African Development Bank (BOAD) confirmed on 26 December 2026 a ransomware incident with unauthorised disclosure of data. It said critical systems were under closer monitoring while it investigated the scope and origin.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">BCEAO configuration-compliance management solution</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sélection d'un prestataire pour la fourniture et l'installation d'une solution de gestion de la conformité des configurations à la BCEAO (Relance)](https://www.bceao.int/fr/appels-offres/selection-dun-prestataire-pour-la-fourniture-et-linstallation-dune-solution-de)** — BCEAO, 29 December 2026
+
+Relaunched tender for Dakar headquarters; bids close 27 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">BCEAO digital-certificate management solution</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sélection d'un prestataire pour l'acquisition et la mise en œuvre d'une solution de gestion des certificats numériques](https://www.bceao.int/fr/appels-offres/selection-dun-prestataire-pour-lacquisition-et-la-mise-en-oeuvre-dune-solution-de)** — BCEAO, 29 December 2026
+
+Electronic bids only; closes 29 January 2027 at 12:00 UT.
 
 </div>
 
