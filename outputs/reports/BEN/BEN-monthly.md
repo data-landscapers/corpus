@@ -1,11 +1,11 @@
 ---
 title: Benin — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: BEN
-ledger_rows: 92
+ledger_rows: 99
 not_held: 4
-record: 77ee25c9c566
+record: f81233a1f10e
 ---
 
 # News, Nov – Dec 2026
@@ -354,6 +354,20 @@ Benin and Guinea named civil registration and personal identification as priorit
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">United Nations Convention against Cybercrime</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Signatures and Ratifications - 29 December 2026](https://journal.un.org/en/signatureratifications/2026-12-29)** — Journal of the United Nations, 29 December 2026
+
+UN depositary record shows Benin's signature dated 28 December 2026.
+
+</div>
+
+</div>
+
 ### Standards
 
 <div class="monthly-story" markdown="1">
@@ -539,6 +553,76 @@ Maroc Telecom announced an agreement with Benin for Moov Africa Benin to buy and
 **[Côte d’Ivoire and Benin sign free roaming agreement to improve cross-border mobile communications](https://techreviewafrica.com/news/9053/cote-divoire-and-benin-sign-free-roaming-agreement-to-improve-cross-border-mobile-communications)** — Tech Review Africa, 27 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
 
 Côte d'Ivoire's and Benin's telecoms regulators signed a memorandum to apply the ECOWAS roaming regulation between the two countries. It takes effect from 1 March 2027, following a meeting in Cotonou in December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ACE submarine cable landing</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Maroc Telecom's Benin Merger Plan Puts Key Internet Assets Under One Roof](https://www.ecofinagency.com/news-digital/2912-62149-maroc-telecoms-benin-merger-plan-puts-key-internet-assets-under-one-roof)** — Ecofin Agency, 29 December 2026
+
+Merger would unite three cable landing stations, the exchange point and 68.4% of fixed internet subscriptions.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National connectivity drops (GeoCables measurement)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Benin: connectivity down 25% for 2 h](https://geocables.com/cable-news/benin-connectivity-drop-20261229)** — GeoCables, 29 December 2026
+
+GeoCables: answering networks down 25% for two hours on 29 December, SBIN network affected, cause not established.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SAT-3 submarine cable landing</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Maroc Telecom's Benin Merger Plan Puts Key Internet Assets Under One Roof](https://www.ecofinagency.com/news-digital/2912-62149-maroc-telecoms-benin-merger-plan-puts-key-internet-assets-under-one-roof)** — Ecofin Agency, 29 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">West Africa submarine cable landing</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Maroc Telecom's Benin Merger Plan Puts Key Internet Assets Under One Roof](https://www.ecofinagency.com/news-digital/2912-62149-maroc-telecoms-benin-merger-plan-puts-key-internet-assets-under-one-roof)** — Ecofin Agency, 29 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Wholesale bandwidth market</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Maroc Telecom's Benin Merger Plan Puts Key Internet Assets Under One Roof](https://www.ecofinagency.com/news-digital/2912-62149-maroc-telecoms-benin-merger-plan-puts-key-internet-assets-under-one-roof)** — Ecofin Agency, 29 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
@@ -1282,6 +1366,14 @@ Summarised under [Connectivity](#connectivity).
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Maroc Telecom's Benin Merger Plan Puts Key Internet Assets Under One Roof](https://www.ecofinagency.com/news-digital/2912-62149-maroc-telecoms-benin-merger-plan-puts-key-internet-assets-under-one-roof)** — Ecofin Agency, 29 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1291,6 +1383,28 @@ Summarised under [Connectivity](#connectivity).
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[Télécom Bénin : vers une fusion entre Moov Africa et l’opérateur télécoms national](https://www.agenceecofin.com/actualites-numerique/2312-144662-telecom-benin-vers-une-fusion-entre-moov-africa-et-l-operateur-telecoms-national)** — Agence Ecofin, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Maroc Telecom's Benin Merger Plan Puts Key Internet Assets Under One Roof](https://www.ecofinagency.com/news-digital/2912-62149-maroc-telecoms-benin-merger-plan-puts-key-internet-assets-under-one-roof)** — Ecofin Agency, 29 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sonatel management contract for SBIN</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Maroc Telecom's Benin Merger Plan Puts Key Internet Assets Under One Roof](https://www.ecofinagency.com/news-digital/2912-62149-maroc-telecoms-benin-merger-plan-puts-key-internet-assets-under-one-roof)** — Ecofin Agency, 29 December 2026
 
 Summarised under [Connectivity](#connectivity).
 
