@@ -3,9 +3,9 @@ title: Nigeria — News, Nov – Dec 2026
 compiled: 2026-12-29
 period: 2026-11-01 to 2026-12-29
 place: NGA
-ledger_rows: 272
+ledger_rows: 274
 not_held: 7
-record: c8ad809398c7
+record: d27fa78f3fa1
 ---
 
 # News, Nov – Dec 2026
@@ -455,6 +455,20 @@ The competition commission is running a market inquiry on the Nigerian Press Org
 **[In 2026, Nigerians sued for their data rights and won seven of ten cases](https://innovation-village.com/in-2026-nigerians-sued-for-their-data-rights-and-won-seven-of-ten-cases/)** — Innovation Village, 24 December 2026
 
 Nigerians won seven of ten reported data privacy rulings in 2026, according to Innovation Village. They include a December Federal High Court order against Glovo. Two judgments involving Meta are under appeal.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Constitutional challenge to section 24 of the Cybercrimes Act (FHC/ABJ/CS/2984/2026)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Otedola: Group Knocks AGF over Cybercrime Charge against Nestoil Boss, Obiejesi](https://www.thisdaylive.com/2026/12/28/otedola-group-knocks-agf-over-cybercrime-charge-against-nestoil-boss-obiejesi/)** — ThisDay, 28 December 2026
+
+Court stays police and AGF pending challenge to Cybercrimes Act s.24; group alleges AGF conflict of interest.
 
 </div>
 
@@ -2216,6 +2230,14 @@ Nigeria's electoral commission INEC held a nationwide mock accreditation and ele
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Amupitan: Hold Me, INEC Responsible for Any Glitch in 2027 Elections](https://www.thisdaylive.com/2026/12/29/amupitan-hold-me-inec-responsible-for-any-glitch-in-2027-elections/)** — ThisDay, 29 December 2026
+
+BVAS load cut from 1,250 to 850 voters, batteries replaced, off-site uploads blocked ahead of 2027.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2745,6 +2767,14 @@ Nigeria's electoral commission, INEC, deactivated about 820 permanent voter card
 **[2027: INEC Presents Final Voters’ Register of 100.6m to Political Parties, Removes 4m Invalid Names](https://www.thisdaylive.com/2026/12/15/2027-inec-presents-final-voters-register-of-100-6m-to-political-parties-removes-4m-invalid-names/)** — ThisDay, 15 December 2026
 
 Nigeria's electoral commission presented a final register of 100,679,324 voters to political parties on 15 December 2026, for the 2027 election. It said it had removed 4,026,443 invalid names.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[2027: No shifting of elections, INEC chair insists](https://www.vanguardngr.com/2026/12/2027-no-postponement-of-elections-inec-chairman-insists/)** — Vanguard, 29 December 2026
+
+No forensic audit of 100m voter register, citing data exposure; 19 suspended staff face discipline.
 
 </div>
 
@@ -3981,6 +4011,20 @@ Connecting Africa profiled the Nigerian start-up AuditGate on 21 December 2026. 
 **[Nigeria: Synafare expands into electric mobility and household appliances](https://www.wearetech.africa/fr/fils/breves/breves-simple/nigeria-synafare-etend-ses-activites-a-la-mobilite-electrique-et-a-l-electromenager)** — wearetech.africa, 21 December 2026
 
 Nigerian clean energy platform Synafare has announced a move into electric mobility and efficient appliances. It has financed 30 pilot motorbikes linked to 34 partner battery-swap stations. It aims for 1,000 active riders in the first half of 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nigeria Startup Act 2022</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria’s Startup Act Is a Start. More African Countries Need Their Own](https://techtrends.africa/nigerias-startup-act-is-a-start/)** — TechTrends Africa, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Opinion: every incentive needs an agency, deadline and budget; benefits to labelled startups should be published.
 
 </div>
 
