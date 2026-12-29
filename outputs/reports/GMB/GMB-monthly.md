@@ -1,11 +1,11 @@
 ---
 title: Gambia — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: GMB
-ledger_rows: 36
+ledger_rows: 38
 not_held: 2
-record: 9c5ce2f02679
+record: 06312a07c68d
 ---
 
 # News, Nov – Dec 2026
@@ -24,6 +24,8 @@ record: 9c5ce2f02679
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
 </nav>
@@ -61,6 +63,20 @@ The Gambia Bureau of Statistics said at a national forum opened on 18 November 2
 **[Introduction of an Electronic Invoicing System for VAT and Other Taxes](https://www.gra.gm/news/4ccc6fb1-f4a0-11f1-96d0-029254d29bb1)** — Gambia Revenue Authority, 10 December 2026
 
 The Gambia's government has approved electronic invoicing for VAT and other taxes, and Cabinet has approved the regulation, the revenue authority said. A pilot with selected taxpayers will come before national deployment, for which no date is given.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Assembly (Powers and Privileges) Bill 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[GPU urges Barrow to reject Parliament Powers Bill over press freedom fears](https://thepoint.gm/africa/gambia/headlines/gpu-urges-barrow-to-reject-parliament-powers-bill-over-press-freedom-fears)** — The Point, 28 December 2026
+
+Section 37 contempt-by-publication offence: fines up to D100,000 or a year in prison; assent pending.
 
 </div>
 
@@ -623,6 +639,28 @@ The Point reported on 6 November 2026 that The Gambia launched a D40 million dig
 **[Gambia to Open University Innovation Hub to Turn Research Into Products](https://www.ecofinagency.com/news-services/1611-60858-gambia-to-open-university-innovation-hub-to-turn-research-into-products)** — Ecofin Agency, 16 November 2026
 
 Summarised under [Innovation ecosystem](#innovation-ecosystem).
+
+</div>
+
+</div>
+
+## Inclusion
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
+<a href="#access-to-services">Access to services</a>
+</nav>
+
+### Access to services
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Official Soninke keyboard</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gov't reaffirms commitment to national languages in schools](https://thepoint.gm/africa/gambia/national-news/govt-reaffirms-commitment-to-national-languages-in-schools)** — The Point, 28 December 2026
+
+Seminar in Kanifing to choose an official Soninke keyboard from five models and harmonise spelling.
 
 </div>
 
