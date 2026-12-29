@@ -3,9 +3,9 @@ title: Ghana — News, Nov – Dec 2026
 compiled: 2026-12-29
 period: 2026-11-01 to 2026-12-29
 place: GHA
-ledger_rows: 175
+ledger_rows: 179
 not_held: 9
-record: fca9a5e2782a
+record: 745e6d2a490e
 ---
 
 # News, Nov – Dec 2026
@@ -18,6 +18,8 @@ record: fca9a5e2782a
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digitalisation">Digitalisation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -880,6 +882,20 @@ The Finance Minister said the National AI Centre will not compete with China or 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CSIR data centre and artificial intelligence laboratory</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[‘We don’t care who it is that’s trespassing’ —  Environment Minister vows to protect CSIR lands](https://www.myjoyonline.com/we-dont-care-who-it-is-thats-trespassing-environment-minister-vows-to-protect-csir-lands/)** — MyJoyOnline, 28 December 2026
+
+$13m headquarters sod-cutting; data centre and AI lab planned to link 13 institutes.
+
+</div>
+
+</div>
+
 ### Technical Capacity
 
 <div class="monthly-story" markdown="1">
@@ -1272,6 +1288,20 @@ Mobile money transfers between Ghanaian networks reached GHS 7.4 billion in Octo
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bank of Ghana centralised credit data hub</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mobile money reshapes African commerce](https://africabriefing.com/mobile-money-reshapes-african-commerce/)** — Africa Briefing, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Safaricom's Fuliza Ya Pochi overdraft (22 October 2026) reaches over 1m traders; Ghana credit hub due mid-2027.
+
+</div>
+
+</div>
+
 ### Digital Identity and CRVS
 
 <div class="monthly-story" markdown="1">
@@ -1563,6 +1593,14 @@ Governor Asiama told the Governor's Day Bankers Dinner in Accra on 28 November 2
 **[MoMo announces revised wallet limits in compliance with Bank of Ghana’s financial stability agenda](https://techreviewafrica.com/news/8493/momo-announces-revised-wallet-limits-in-compliance-with-bank-of-ghana-s-financia)** — Tech Review Africa, 25 November 2026
 
 MobileMoney Fintech set new monthly limits from 24 November 2026: GHS 150,000 for Medium KYC customers and GHS 300,000 for Enhanced KYC. The change follows a review covering all of Ghana's dedicated e-money issuers. It is in line with the Bank of Ghana's financial stability agenda.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Check your new Telecel Cash limits: Subscribers, merchants and agents](https://www.graphic.com.gh/business/business-news/check-your-new-telecel-cash-limits-subscribers-merchants-and-agents.html)** — Graphic Online, 28 December 2026
+
+Telecel Cash merchant and agent ceilings by tier under Bank of Ghana limits, effective 24 Nov 2026.
 
 </div>
 
@@ -2032,6 +2070,20 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Computerised School Selection and Placement System (CSSPS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghana’s Pre-Tertiary Education Under Review: Policy, Politics, Law and Institutional Accountability in 2026](https://www.myjoyonline.com/ghanas-pre-tertiary-education-under-review-policy-politics-law-and-institutional-accountability-in-2026/)** — MyJoyOnline, 29 December 2026
+
+Year review: proposed primary curriculum adds AI literacy and coding; 76,635 pupils not auto-placed.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -2215,6 +2267,28 @@ Ghana's police have begun testing drones to watch crowded markets in Accra, incl
 **[Ghana records over 1.1m international arrivals, 1.25m domestic visits in nine months](https://www.myjoyonline.com/ghana-records-over-1-1m-international-arrivals-1-25m-domestic-visits-in-nine-months/)** — MyJoyOnline, 27 December 2026
 
 Ghana had 1.12 million international arrivals from January to September 2026, up 19% year on year. The tourism authority urged operators to register and license through its online information system.
+
+</div>
+
+</div>
+
+## Digitalisation
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
+<a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
+</nav>
+
+### Digitalisation of sub-national government
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cashless-only property rate payment</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Property rate payments to go cashless nationwide from 2027](https://www.myjoyonline.com/property-rate-payments-to-go-cashless-nationwide-from-2027/)** — MyJoyOnline, 29 December 2026
+
+Cash ends for 2027 property rates; approved platforms to be named in early January.
 
 </div>
 
