@@ -1,12 +1,12 @@
 ---
 title: Botswana: status report
-compiled: 2026-12-28
+compiled: 2026-12-29
 place: BWA
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-09-02
 intersections_read: 10
-sources_cited: 259
+sources_cited: 260
 sections_written: 39
 not_established: 0
 acquire_lines: 35
@@ -241,7 +241,7 @@ Botswana's national public key infrastructure is [incomplete and non-operational
 
 [In 2024 Botswana had no well-defined location addressing system](https://www.ajol.info/index.php/sajg/article/view/272275/257074). [On 7 December 2026 the Ministry of Lands and Agriculture signed a memorandum with Korea's interior ministry to modernise it](https://mois.go.kr/frt/bbs/type010/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000008&nttId=131542).
 
-[The Companies and Intellectual Property Authority's Online Business Registration System has been fully online nationwide since 2019](https://www.cipa.co.bw). [Name reservation and incorporation are completed online, and routine approvals are typically issued within 24 hours](https://www.cipa.co.bw). [About P15 million went on a system the press called defective, and the same supplier was hired again for its upgrade](https://businessweekly.co.bw/news/cipa-rots-from-the-head-splashes-p15m-on-bad-it-system). [In October 2025 the system held a beneficial-ownership register that regulated entities could view to verify a company](https://www.nbfira.org.bw/wp-content/uploads/2026/04/Botswana-ML-TF-National-Risk-Assessment-Report-2025-issued-2026.pdf).
+[The Companies and Intellectual Property Authority's Online Business Registration System has been fully online nationwide since 2019](https://www.cipa.co.bw). [Name reservation and incorporation are completed online, and routine approvals are typically issued within 24 hours](https://www.cipa.co.bw). [About P15 million went on a system the press called defective, and the same supplier was hired again for its upgrade](https://businessweekly.co.bw/news/cipa-rots-from-the-head-splashes-p15m-on-bad-it-system). [On 20 March 2025 it opened a public search of beneficial owners](https://stephenabbottpugh.medium.com/how-botswana-is-using-the-beneficial-ownership-data-standard-to-power-its-public-beneficial-6f7217e73e36). [Regulated entities could use it to verify a company](https://www.nbfira.org.bw/wp-content/uploads/2026/04/Botswana-ML-TF-National-Risk-Assessment-Report-2025-issued-2026.pdf) (October 2025).
 
 [Birth registration completeness stood above 92% in both 2022 and 2023](https://www.statsbots.org.bw/sites/default/files/publications/Vital%20Statistics%20Report%202023.pdf). [District and sub-district registry offices are equipped and register vital events directly into the national Births and Deaths Registration System (2023)](https://statsbots.org.bw/sites/default/files/Vital%20Statistics%20Report%202023_0.pdf). [The registration department describes the system as partially automated and real-time, with paper notification forms and printed certificates still part of the process](https://statsbots.org.bw/sites/default/files/Vital%20Statistics%20Report%202023_0.pdf). [On 24 September 2026 the registration ministry launched a Civil Registration and Vital Statistics Strategic Implementation Plan for 2026-2031](https://dailynews.gov.bw/news-detail/93441). [Its central output is a digital registration system interoperable with other government systems, alongside a review of the law on the privacy and security of registration data](https://dailynews.gov.bw/news-detail/93441).
 
