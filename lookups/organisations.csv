@@ -207,6 +207,7 @@ afp-pme-burkina-faso,afp-pme-burkina-faso,AFP-PME,BFA,other,auto
 afpif,afpif,AfPIF,XAF,other,auto
 afr-ix-telecom,afr-ix-telecom,AFR-IX Telecom,MUS,other,auto
 afraa,afraa,AFRAA,XAF,other,auto
+afralti,afralti,AFRALTI,SOM,other,auto
 afrasia-bank,afrasia-bank,AfrAsia Bank,XAF,other,auto
 afreximbank,afreximbank,African Export-Import Bank,XAF,other,auto
 afribary,afribary,Afribary,KEN,other,auto
@@ -283,6 +284,7 @@ african-democratic-congress,african-democratic-congress,African Democratic Congr
 african-development-bank,african-development-bank,African Development Bank,XAF,other,auto
 african-development-fund,african-development-fund,African Development Fund,XAF,other,auto
 african-economic-research-consortium,african-economic-research-consortium,African Economic Research Consortium,KEN,other,auto
+african-energy-commission,african-energy-commission,African Energy Commission,XAF,other,auto
 african-exponent,african-exponent,African Exponent,XAF,other,auto
 african-eye-report,african-eye-report,African Eye Report,XAF,other,auto
 african-federation-of-institutes-of-internal-auditors,african-federation-of-institutes-of-internal-auditors,African Federation of Institutes of Internal Auditors,XAF,other,auto
@@ -679,6 +681,7 @@ anambra-state-ict-agency,anambra-state-ict-agency,Anambra State ICT Agency,NGA,o
 anambra-state-ministry-of-lands,anambra-state-ministry-of-lands,Anambra State Ministry of Lands,NGA,government,auto
 anamet-togo,anamet-togo,ANAMET,TGO,other,auto
 anamm-mozambique,anamm-mozambique,ANAMM,MOZ,other,auto
+anapec-morocco,anapec-morocco,ANAPEC,MAR,other,auto
 anapi,anapi,ANAPI,COD,other,auto
 anarme-mozambique,anarme-mozambique,Anarme,MOZ,other,auto
 anat-benin,anat-benin,Agence National pour l'Aménagement du Territoire (ANAT),BEN,other,auto
@@ -769,6 +772,7 @@ ant-international,ant-international,Ant International,,other,auto
 antares-vision-group,antares-vision-group,Antares Vision,GNB,other,auto
 anthropic,anthropic,Anthropic,USA,other,auto
 anti-corruption-bureau-malawi,anti-corruption-bureau-malawi,Anti-Corruption Bureau,MWI,other,auto
+anti-corruption-commission-eswatini,anti-corruption-commission-eswatini,Anti-Corruption Commission,SWZ,other,auto
 anti-fraud-consortium-uganda,anti-fraud-consortium-uganda,Anti-Fraud Consortium,UGA,other,auto
 antic-cameroon,antic-cameroon,ANTIC,CMR,other,auto
 antim,antim,ANTIM,MLI,other,auto
@@ -794,6 +798,7 @@ apep-morocco,apep-morocco,Association professionnelle des établissements de pai
 apex-mali,apex-mali,APEX-Mali,MLI,other,auto
 apex-news,apex-news,Apex News,SLE,other,auto
 aphrc,aphrc,African Population and Health Research Center,XAF,other,auto
+api-mali,api-mali,API-Mali,MLI,other,auto
 apia-tunisie,apia-tunisie,APIA,TUN,other,auto
 apic-gabon,apic-gabon,Apic Gabon,GAB,other,auto
 apiex-benin,apiex-benin,APIEx,BEN,other,auto
@@ -801,7 +806,7 @@ apiex-mozambique,apiex-mozambique,APIEX,MOZ,other,auto
 apif-cote-divoire,apif-cote-divoire,APIF CI,CIV,other,auto
 apim-mauritania,apim-mauritania,APIM MF,MRT,other,auto
 apimud-cabo-verde,apimud-cabo-verde,Associação Cabo-Verdiana de Promoção e inclusão das Mulheres com Deficiência (Apimud),CPV,other,auto
-apip-guinee,apip-guinee,APIP Guinée,GIN,other,auto
+apip-guinee,apip-guinee,Agence de Promotion des investissements privés de Guinée,GIN,other,auto
 apis-partners,apis-partners,Apis Partners,MUS,other,auto
 apix-senegal,apix-senegal,APIX. Dakar,SEN,other,auto
 apme-cameroon,apme-cameroon,APME,CMR,other,auto
@@ -825,6 +830,7 @@ arab-league-economic-unity-council,arab-league-economic-unity-council,Arab Leagu
 arab-monetary-fund,arab-monetary-fund,Arab Monetary Fund,XGL,other,auto
 arab-news,arab-news,Arab News,SAU,other,auto
 arab-reform-initiative,arab-reform-initiative,Arab Reform Initiative,FRA,other,auto
+arab-scientific-cooperation-council,arab-scientific-cooperation-council,Conseil de coopération scientifique arabe,XNA,other,auto
 arabsoft,arabsoft,Arabsoft,,other,auto
 arap-cabo-verde,arap-cabo-verde,ARAP,CPV,other,auto
 araxi,araxi,Araxi,ZAF,other,auto
@@ -1612,6 +1618,7 @@ central-equatoria-state,central-equatoria-state,Central Equatoria State,SSD,othe
 central-equatoria-state-government,central-equatoria-state-government,Central Equatoria State Government,SSD,other,auto
 central-informatics-bureau-mauritius,central-informatics-bureau-mauritius,Central Informatics Bureau,MUS,other,auto
 central-procurement-board-namibia,central-procurement-board-namibia,Central Procurement Board of Namibia,NAM,other,auto
+central-province-administration-zambia,central-province-administration-zambia,Central Province,ZMB,other,auto
 central-statistical-office-eswatini,central-statistical-office-eswatini,Central Statistical Office,SWZ,other,auto
 central-statistics-agency-ethiopia,central-statistics-agency-ethiopia,CSA,ETH,other,auto
 central-statistics-office-eswatini,central-statistics-office-eswatini,Central Statistics Office,SWZ,other,auto
@@ -1619,6 +1626,7 @@ central-statistics-office-ireland,central-statistics-office-ireland,Central Stat
 central-water-authority-mauritius,central-water-authority-mauritius,Central Water Authority,MUS,other,auto
 centrale-radio-television,centrale-radio-television,Centrale Radio Télévision,COD,other,auto
 centre-3-14,centre-3-14,"Centre 3,14",MDG,other,auto
+centre-d-innovation-en-e-sante-morocco,centre-d-innovation-en-e-sante-morocco,Centre d’Innovation en e-Santé,MAR,other,auto
 centre-de-calcul-el-khawarizmi,centre-de-calcul-el-khawarizmi,Centre de Calcul El Khawarizmi,TUN,other,auto
 centre-de-documentation-et-dinformation-tchad,centre-de-documentation-et-dinformation-tchad,"Centre de documentation et d'information, Tchad",TCD,other,auto
 centre-for-affordable-housing-finance-in-africa,centre-for-affordable-housing-finance-in-africa,Centre for Affordable Housing Finance,ZAF,other,auto
@@ -2141,6 +2149,7 @@ council-of-governors-kenya,council-of-governors-kenya,Council of Governors,KEN,o
 council-of-higher-education-turkiye,council-of-higher-education-turkiye,Zimbabwe Council for Higher Education,SDN,other,auto
 council-of-legal-education-kenya,council-of-legal-education-kenya,Council of Legal Education,KEN,other,auto
 council-of-ministers-mozambique,council-of-ministers-mozambique,Council of Ministers,MOZ,other,auto
+council-of-ministers-sudan,council-of-ministers-sudan,Council of Ministers,SDN,other,auto
 council-of-state-egypt,council-of-state-egypt,Egypt State Council,EGY,other,auto
 countdown-to-2030,countdown-to-2030,Countdown to 2030,XGL,other,auto
 county-government-of-kisumu,county-government-of-kisumu,County Government of Kisumu,KEN,other,auto
@@ -2181,6 +2190,7 @@ craste-lf,craste-lf,CRASTE-LF,CMR,other,auto
 crawford-capital,crawford-capital,Crawford Capital,SSD,other,auto
 crawford-capital-pay,crawford-capital-pay,Crawford Capital Pay,SSD,other,auto
 crdb-bank-burundi,crdb-bank-burundi,CRDB Bank,BDI,other,auto
+crdb-bank-tanzania,crdb-bank-tanzania,CRDB Bank of Tanzania,TZA,other,auto
 cream-platform,cream-platform,C.R.E.A.M Platform Limited,NGA,other,auto
 creco-kenya,creco-kenya,CRECO Kenya,KEN,other,auto
 credaf,credaf,CREDAF,GIN,other,auto
@@ -2217,6 +2227,7 @@ csec-malawi,csec-malawi,Civil Society Education Coalition,MWI,other,auto
 csefrs-morocco,csefrs-morocco,"Conseil supérieur de l'éducation, de la formation et de la recherche scientifique du Royaume du Maroc",MAR,other,auto
 csgr-ia,csgr-ia,CSGR IA,GAB,other,auto
 csir,csir,Council for Scientific and Industrial Research,ZAF,other,auto
+csir-ghana,csir-ghana,Council for Scientific and Industrial Research,GHA,other,auto
 csis,csis,Center for Strategic and International Studies,XGL,other,auto
 cslc-congo,cslc-congo,Conseil supérieur de la liberté de communication (CSLC),COG,other,auto
 csm-tech,csm-tech,CSM Tech,MWI,other,auto
@@ -3262,7 +3273,11 @@ financia-assets-management,financia-assets-management,FINANCIA ASSETS MANAGEMENT
 financial-afrik,financial-afrik,Financial Afrik,FRA,other,auto
 financial-intelligence-authority-uganda,financial-intelligence-authority-uganda,Financial Intelligence Authority,UGA,other,auto
 financial-intelligence-centre,financial-intelligence-centre,Financial Intelligence Centre,ZAF,other,auto
+financial-intelligence-centre-ghana,financial-intelligence-centre-ghana,Financial Intelligence Centre,GHA,other,auto
 financial-intelligence-unit-mauritius,financial-intelligence-unit-mauritius,Financial Intelligence Unit,MUS,other,auto
+financial-intelligence-unit-seychelles,financial-intelligence-unit-seychelles,Seychelles Financial Intelligence Unit,SYC,other,auto
+financial-intelligence-unit-sierra-leone,financial-intelligence-unit-sierra-leone,Financial Intelligence Unit,SLE,other,auto
+financial-intelligence-unit-zimbabwe,financial-intelligence-unit-zimbabwe,Financial Intelligence Unit,ZWE,other,auto
 financial-regulation-journal,financial-regulation-journal,Financial Regulation Journal,ZAF,other,auto
 financial-regulatory-authority-egypt,fra-egypt,Financial Regulatory Authority,EGY,other,auto
 financial-reporting-council-of-nigeria,financial-reporting-council-of-nigeria,FRC,NGA,other,auto
@@ -4326,6 +4341,7 @@ insightex,insightex,InsightEx,MRT,other,auto
 insightwireng,insightwireng,InsightWireNG,NGA,other,auto
 inspection-d-academie-de-pikine-guediawaye,inspection-d-academie-de-pikine-guediawaye,Inspection d'Académie de Pikine-Guédiawaye,SEN,other,auto
 inspectorate-of-government-uganda,inspectorate-of-government-uganda,Inspectorate of Government,UGA,other,auto
+inspirive-technologies,inspirive-technologies,Inspirive Technologies,NGA,other,auto
 inss-guinea-bissau,inss-guinea-bissau,Instituto Nacional da Segurança Social,GNB,other,auto
 inss-mozambique,inss-mozambique,O INSS,MOZ,other,auto
 insspa-tunisia,insspa-tunisia,INSSPA,TUN,other,auto
@@ -5076,7 +5092,7 @@ leseco-ma,leseco-ma,LesEco.ma,MAR,other,auto
 lesotho-bureau-of-statistics,lesotho-bureau-of-statistics,Bureau of Statistics,LSO,other,auto
 lesotho-communications-authority,lesotho-communications-authority,Lesotho Communications Authority,LSO,other,auto
 lesotho-mounted-police-service,lesotho-mounted-police-service,Lesotho Mounted Police Service,LSO,other,auto
-lesotho-postbank,lesotho-postbank,Lesotho Postbank,LSO,other,auto
+lesotho-postbank,lesotho-postbank,Lesotho PostBank,LSO,other,auto
 lesotho-times,lesotho-times,Lesotho Times,LSO,other,auto
 lesotho-tribune,lesotho-tribune,Lesotho Tribune,LSO,other,auto
 lessentiel-info,lessentiel-info,L'Essentiel Info,XAF,other,auto
@@ -5670,7 +5686,7 @@ ministere-du-numerique-rdc,ministere-du-numerique-rdc,"Ministère de l'Économie
 ministere-du-plan-benin,ministere-du-plan-benin,"Ministère du Plan et du Développement, Benin",BEN,government,auto
 ministere-du-plan-drc,ministere-du-plan-drc,"Ministère du Plan, DR Congo",COD,government,auto
 ministere-eau-energie-tchad,ministere-eau-energie-tchad,"Ministère de l’Eau et de l’Énergie, Chad",TCD,government,auto
-ministere-economie-finances-benin,ministere-economie-finances-benin,"Ministère de l'Economie et des Finances, Benin",BEN,government,auto
+ministere-economie-finances-benin,ministere-economie-finances-benin,"Ministère de l’Économie et des Finances, Benin",BEN,government,auto
 ministere-economie-finances-budget-cote-divoire,ministere-economie-finances-budget-cote-divoire,"Ministère de l'Économie, des Finances et du Budget, Cote d'Ivoire",CIV,government,auto
 ministere-economie-finances-budget-guinee,ministere-economie-finances-budget-guinee,"Ministère de l'Économie, des Finances et du Budget, Guinea",GIN,government,auto
 ministere-economie-finances-burkina-faso,ministere-economie-finances-burkina-faso,"Ministère de l'Economie et des Finances, Burkina Faso",BFA,government,auto
@@ -5803,7 +5819,7 @@ ministere-justice-togo,ministere-justice-togo,"Ministère de la Justice et des D
 ministere-logement-cadastre-gabon,ministere-logement-cadastre-gabon,"Ministère du Logement, de l’Habitat, de l’Urbanisme et du Cadastre, Gabon",GAB,government,auto
 ministere-maliens-exterieur-integration-africaine-mali,ministere-maliens-exterieur-integration-africaine-mali,Ministère des Maliens établis à l'Extérieur et de l'Intégration africaine,MLI,government,auto
 ministere-mines-geologie-guinee,ministere-mines-geologie-guinee,"Ministère des Mines et de la Géologie, Guinea",GIN,government,auto
-ministere-mines-mali,ministere-mines-mali,"Ministère des Mines, Mali",MLI,government,auto
+ministere-mines-mali,ministere-mines-mali,"Ministry of Mines and Energy, Mali",MLI,government,auto
 ministere-mines-petrole-energie-cote-divoire,ministere-mines-petrole-energie-cote-divoire,"Ministère des Mines, du Pétrole et de l’Énergie, Cote d'Ivoire",CIV,government,auto
 ministere-modernisation-administration-fonction-publique-guinee,ministere-modernisation-administration-fonction-publique-guinee,"Ministère de la Modernisation de l'Administration et de la Fonction publique, Guinea",GIN,government,auto
 ministere-peche-economie-maritime-guinee,ministere-peche-economie-maritime-guinee,"Ministère de la Pêche et de l’Économie maritime, Guinea",GIN,government,auto
@@ -5811,7 +5827,7 @@ ministere-petrole-gaz-gabon,ministere-petrole-gaz-gabon,"Ministry of Petroleum a
 ministere-plan-cooperation-guinee,ministere-plan-cooperation-guinee,"Ministère du Plan, de la Coopération Internationale et du Développement, Guinea",GIN,government,auto
 ministere-plan-developpement-benin,ministere-plan-developpement-benin,"Ministère du Plan et du Développement, Benin",BEN,government,auto
 ministere-plan-developpement-cote-divoire,ministere-plan-developpement-cote-divoire,"Ministère du Plan et du Développement, Cote d'Ivoire",CIV,government,auto
-ministere-plan-guinee,ministere-plan-guinee,"Ministère du Plan et de la Coopération Internationale, Guinea",GIN,government,auto
+ministere-plan-guinee,ministere-plan-guinee,"Ministère du Plan, de la Coopération internationale et du Développement, Guinea",GIN,government,auto
 ministere-plan-rdc,ministere-du-plan-drc,"Ministère du Plan, DR Congo",COD,government,auto
 ministere-plan-statistique-integration-regionale-congo,ministere-plan-statistique-integration-regionale-congo,"Ministère de l’économie, du plan, de la statistique et de l’intégration régionale, Congo",COG,government,auto
 ministere-planification-developpement-togo,ministere-planification-developpement-togo,"MINISTERE DE LA PLANIFICATION DU DEVELOPPEMENT, Togo",TGO,government,auto
@@ -5979,7 +5995,7 @@ ministry-of-agriculture-zambia,ministry-of-agriculture-zambia,"Ministry of Agric
 ministry-of-agro-industry-food-security-blue-economy-and-fisheries-mauritius,ministry-of-agro-industry-food-security-blue-economy-and-fisheries-mauritius,"Ministry of Agro-Industry, Food Security, Blue Economy and Fisheries, Mauritius",MUS,government,auto
 ministry-of-animal-resources-and-fisheries-sudan,ministry-of-animal-resources-and-fisheries-sudan,"Ministry of Animal Resources and Fisheries, Sudan",SDN,government,auto
 ministry-of-armed-forces-senegal,ministry-of-armed-forces-senegal,"Ministère des Forces armées, Senegal",SEN,government,auto
-ministry-of-basic-and-secondary-education-gambia,ministry-of-basic-and-secondary-education-gambia,"Ministry of Basic & Secondary Education, Gambia",GMB,government,auto
+ministry-of-basic-and-secondary-education-gambia,ministry-of-basic-and-secondary-education-gambia,"Ministry of Basic and Secondary Education, Gambia",GMB,government,auto
 ministry-of-basic-and-secondary-education-malawi,ministry-of-basic-and-secondary-education-malawi,"Ministry of Basic and Secondary Education, Malawi",MWI,government,auto
 ministry-of-basic-education-cameroon,ministry-of-basic-education-cameroon,"Ministry of Basic Education, Cameroon",CMR,government,auto
 ministry-of-blue-economy-and-fisheries-zanzibar,ministry-of-blue-economy-and-fisheries-zanzibar,"Ministry of Blue Economy and Fisheries, Tanzania",TZA,government,auto
@@ -6230,6 +6246,7 @@ ministry-of-health-liberia,ministry-of-health-liberia,Ministry of Health of Libe
 ministry-of-health-malawi,ministry-of-health-malawi,Malawi-Ministry-of-Health,MWI,government,auto
 ministry-of-health-mauritania,ministry-of-health-mauritania,"Ministry of Health, Mauritania",MRT,government,auto
 ministry-of-health-mauritius,ministry-of-health-mauritius,"Ministry of Health and Wellness, Mauritius",MUS,government,auto
+ministry-of-health-morocco,ministry-of-health-morocco,"Ministère de la Santé, Morocco",MAR,government,auto
 ministry-of-health-niger,ministry-of-health-niger,Niger Ministry of Health,NER,government,auto
 ministry-of-health-rwanda,ministry-of-health-rwanda,"Ministry of Health, Rwanda",RWA,government,auto
 ministry-of-health-sao-tome,ministry-of-health-sao-tome,"Ministry of Health, Sao Tome and Principe",STP,government,auto
@@ -6571,6 +6588,7 @@ ministry-territorial-administration-decentralization-guinea,ministry-territorial
 ministry-territorial-cohesion-cabo-verde,ministry-territorial-cohesion-cabo-verde,"Ministério da Coesão Territorial, Cape Verde",CPV,government,auto
 ministry-urbanism-housing-guinea,ministry-urbanism-housing-guinea,"Ministère de l'Urbanisme, de l'Habitat et de l'Aménagement du Territoire, Guinea",GIN,government,auto
 minmap-cameroon,minmap-cameroon,Minmap,CMR,other,auto
+minmidt-cameroon,minmidt-cameroon,MINMIDT,CMR,other,auto
 minohealth-ai-labs,minohealth-ai-labs,MinoHealth AI Labs,GHA,other,auto
 minpmeesa,minpmeesa,MINPMEESA,CMR,other,auto
 minpostel,minpostel,MINPOSTEL,CMR,other,auto
@@ -7056,6 +7074,7 @@ nerc,nerc,Nigerian Electricity Regulatory Commission,NGA,other,auto
 nerdc-nigeria,nerdc-nigeria,NIGERIAN EDUCATIONAL RESEARCH AND DEVELOPMENT COUNCIL,NGA,other,auto
 nesa-rwanda,nesa-rwanda,NESA Inspectors,RWA,other,auto
 nesg,nesg,NESG,NGA,other,auto
+nestoil,nestoil,Nestoil,NGA,other,auto
 net-pro,net-pro,NET&PRO,XAF,other,auto
 netafrique-net,netafrique-net,NetAfrique.net,BEN,other,auto
 netblocks,netblocks,NetBlocks,,other,auto
@@ -7160,6 +7179,7 @@ nigerian-army,nigerian-army,Nigerian Army,NER,other,auto
 nigerian-bar-association,nigerian-bar-association,Nigerian Bar Association,NER,other,auto
 nigerian-communications-commission,ncc,Nigerian Communications Commission,NGA,other,auto
 nigerian-democratic-report,nigerian-democratic-report,Nigerian Democratic Report,NGA,other,auto
+nigerian-equity-and-justice-movement,nigerian-equity-and-justice-movement,Nigerian Equity and Justice Movement,NER,other,auto
 nigerian-exchange,nigerian-exchange,Nigerian Exchange,NER,other,auto
 nigerian-guild-of-editors,nigerian-guild-of-editors,Nigerian Guild of Editors,NER,other,auto
 nigerian-institute-of-international-affairs,nigerian-institute-of-international-affairs,Nigerian Institute of International Affairs,NER,other,auto
@@ -7375,6 +7395,7 @@ ofppt-morocco,ofppt-morocco,OFPPT,MAR,other,auto
 ogefrem-drc,ogefrem-drc,OGEFREM,COD,other,auto
 ogooue-labs,ogooue-labs,Ogooué Labs,GAB,other,auto
 ogun-state-government,ogun-state-government,Ogun State Government,NGA,other,auto
+ogun-tech-community,ogun-tech-community,Ogun Tech Community,NGA,other,auto
 ohada,ohada,OHADA,XAF,other,auto
 ohchr,ohchr,OHCHR,XGL,other,auto
 ohcsf-nigeria,ohcsf-nigeria,OHCSF,NGA,other,auto
@@ -8058,6 +8079,7 @@ raspberry-pi-foundation,raspberry-pi-foundation,Raspberry Pi Foundation,GHA,othe
 rawafed-libya,rawafed-libya,Rawafed Libya,LBY,other,auto
 raxio-cote-divoire,raxio-cote-divoire,Raxio,CIV,other,auto
 raxio-group,raxio-group,Raxio,UGA,other,auto
+raya-data-center,raya-data-center,Raya Data Center,EGY,other,auto
 raya-holding,raya-holding,Raya Holding,EGY,other,auto
 raya-information-technology,raya-information-technology,Raya Information Technology,EGY,other,auto
 rays-of-hope-ministries,rays-of-hope-ministries,Rays of Hope Ministries,MWI,other,auto
@@ -8729,6 +8751,7 @@ space42,space42,Space42,ARE,other,auto
 spacebel,spacebel,SPACEBEL,COD,other,auto
 spacecoin,spacecoin,Spacecoin,,other,auto
 spacex,spacex,SpaceX,USA,other,auto
+spar-group,spar-group,Spar Group,ZAF,other,auto
 sparc-systems,sparc-systems,SPARC Systems,MWI,other,auto
 spark,spark,SPARK,NLD,other,auto
 spark-ngo,spark-ngo,SPARK,LBY,other,auto
@@ -9105,6 +9128,7 @@ terre-des-hommes,terre-des-hommes,Terre des Hommes,BFA,other,auto
 tesoreria-patrimonio-estado-gnq,tesoreria-patrimonio-estado-gnq,Tesorería y Patrimonio del Estado,GNQ,other,auto
 tespok,tespok,TESPOK,KEN,other,auto
 tether,tether,Tether,USA,other,auto
+tetracore-energy-group,tetracore-energy-group,Tetracore Energy Group,NGA,other,auto
 texaf,texaf,TEXAF,COD,other,auto
 texila-international-journal-of-academic-research,texila-international-journal-of-academic-research,Texila International Journal of Academic Research,,other,auto
 thales,thales,Thales,FRA,other,auto
@@ -9375,6 +9399,7 @@ transparency-international,transparency-international,Transparency International
 transparency-international-defence-security,transparency-international-defence-security,Transparency International Defence and Security,GBR,other,auto
 transparency-international-ghana,transparency-international-ghana,Transparency International Ghana,GHA,other,auto
 transparency-international-madagascar,transparency-international,Transparency International,MDG,other,auto
+transparency-international-niger,transparency-international-niger,Transparency International Niger,NER,other,auto
 transparency-international-zambia,transparency-international-zambia,Transparency International Zambia,ZMB,other,auto
 transsion,transsion,Transsion,XAF,other,auto
 transunion,transunion,TransUnion,USA,other,auto
