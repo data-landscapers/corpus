@@ -3,9 +3,9 @@ title: Uganda — News, Nov – Dec 2026
 compiled: 2026-12-29
 period: 2026-11-01 to 2026-12-29
 place: UGA
-ledger_rows: 131
+ledger_rows: 133
 not_held: 10
-record: 1ad50b62d024
+record: aa1c88dfd00e
 ---
 
 # News, Nov – Dec 2026
@@ -1314,6 +1314,20 @@ A Daily Monitor commentary argues that customers bear the cost when digital bank
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Equity Bank bank-to-mobile-money transfers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Banks deepen digital payment links as Equity expands regional services](https://www.the-star.co.ke/business/markets/2026-12-29-banks-deepen-digital-payment-links-as-equity-expands-regional-services)** — The Star (Kenya), 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+PAPSS, Kenyan QR and mobile-money transfers added; group passes 25,008,232 customers as of 14 December 2026.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -1347,6 +1361,20 @@ Uganda's lands ministry told Parliament on 10 December 2026 that it has begun mo
 **[URSB launches mobile app for business registration services](https://pmldaily.com/news/2026/11/ursb-launches-mobile-app-for-business-registration-services.html)** — PML Daily, 5 November 2026
 
 Uganda's Registration Services Bureau launched URSB Connect, a mobile app, on 5 November 2026. It covers company and business-name registration, name searches, annual returns, trademarks and the SIMPO chattels registry. It runs alongside the bureau's eRegistry platform.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital number plate system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gov't extends digital number plate deadline to 2028 for private vehicles](https://nilepost.co.ug/news/397237/govt-extends-digital-number-plate-deadline-to-2028-for-private-vehicles)** — Nile Post, 29 December 2026
+
+Government vehicles must switch by 1 July 2027; private vehicles get until 5 January 2028.
 
 </div>
 
