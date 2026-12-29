@@ -1,11 +1,11 @@
 ---
 title: Africa — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: XAF
 ledger_rows: 245
 not_held: 3
-record: 605658dbe13e
+record: 9cd724aec6fc
 ---
 
 # News, Nov – Dec 2026
@@ -1886,7 +1886,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[High Hopes: Advancing Africa's Satellite Ambitions](https://www.forbesafrica.com/current-affairs/2026/12/28/high-hopes-advancing-africas-satellite-ambitions)** — Forbes Africa, 28 December 2026
 
-18 African states have launched 69 satellites; Herotel to sell Amazon Leo, launch due 2027.
+SpaceHubs Africa counts 69 satellites launched by 18 African countries, with Egypt on 15 and South Africa on 12. Low Earth orbit services are spreading. In South Africa, Herotel has signed to distribute Amazon Leo, with a commercial launch targeted for 2027.
 
 </div>
 
@@ -1916,7 +1916,7 @@ UNDP has published lessons from a week of AI infrastructure training in Lagos fo
 
 **[UAE Leads Middle East Push to Develop AI in Africa](https://gfmag.com/technology/uae-leads-middle-east-push-for-ai-in-africa/)** — Global Finance, 28 December 2026
 
-Africa gets about $1 of every $700 in AI data centre debt; about 10% of UAE $1bn AI fund reported deployed.
+The United Arab Emirates is described as the leading Middle Eastern backer of AI infrastructure in Africa, well ahead of Saudi Arabia. About 10% of its US$1 billion fund for African AI projects has reportedly been deployed. One tracker finds Africa receives about $1 of every $700 raised in AI data centre debt.
 
 </div>
 
@@ -2060,7 +2060,7 @@ BTW Media revisits AFRINIC's notice of 9 March 2026 that parts of the reserved b
 
 **[Deepfake fraud expands despite declining fraud rates in African markets](https://businessamlive.com/deepfake-fraud-expands-despite-declining-fraud-rates-in-african-markets/)** — Business A.M., 27 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
 
-Sumsub 2026-2027: Algeria deepfakes up 1,205%, Nigeria 88% as its identity fraud rate falls 29%.
+Sumsub's 2026-2027 fraud report records a 1,205% rise in deepfake activity in Algeria, the highest growth globally. Deepfakes rose 88% in Nigeria and 203% in Morocco, although overall identity fraud rates fell in both countries.
 
 </div>
 
@@ -2966,7 +2966,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[Startup Programme in Sub-Saharan Africa: AESPP Business Innovation Programme for Earth Observation Businesses](https://youthworkshub.org/47586)** — Youth Works Hub, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XSS" title="XSS">Sub-Saharan Africa</a>
 
-Ten firms get EUR 20,000 each and a year of mentoring; applications close 4 January 2027.
+The EU-funded Africa-EU Space Partnership Programme is taking applications from Earth observation businesses until 4 January 2027. Ten firms will each receive a EUR 20,000 voucher tied to milestones and 12 months of mentoring.
 
 </div>
 
@@ -4282,7 +4282,7 @@ TechCabal set out ten questions for African technology in 2027. They cover capit
 
 **[Development Banks are now leading African startup funding rounds](https://thecondia.com/insight/development-banks-african-startup-funding/)** — Condia, 27 December 2026
 
-DFIs led 32 African startup rounds worth USD 854M in 2026, 26% of funding, up from 3% in 2022.
+Development finance institutions led 32 African startup funding rounds worth USD 854m in 2026, 26% of the year's total. In 2022 they led three rounds, or 3% of funding. Mobility and clean energy received 59% of their money.
 
 </div>
 

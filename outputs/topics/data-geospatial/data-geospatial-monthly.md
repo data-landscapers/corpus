@@ -1,10 +1,10 @@
 ---
 title: Geospatial data — News, November – December 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 subject: data.geospatial
 places: DZA; AGO; BEN; BDI; CMR; CIV; COD; EGY; ETH; GMB; GHA; KEN; LBR; LBY; MDG; MLI; MRT; MUS; MAR; NAM; NGA; RWA; STP; SEN; SYC; SOM; SSD; TGO; TUN
-record: a44005e988e6
+record: 8b6073c75a8a
 ---
 
 # News, Nov – Dec 2026
@@ -415,6 +415,20 @@ Madagascar's port, maritime and river agency signed two agreements on 22 Decembe
 **[Bulletin de vigilance nationale](https://malimeteo.ml/nos-produits/bulletin-de-vigilance-nationale/)** — MALI-METEO, 2 December 2026
 
 MALI-METEO is the national weather service. It publishes a daily colour-coded vigilance bulletin on dangerous weather such as storms, strong winds and dust. The bulletin lists the regions affected. Its page lists 695 issues. The latest is dated 2 December 2026 and valid to 3 December.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Agricultural drought monitoring system (MaliDMS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mali is ready to spot drought before it strikes](https://www.iwmi.org/blogs/mali-is-ready-to-spot-drought-before-it-strikes/)** — IWMI, 21 December 2026
+
+Mali's National Directorate of Agriculture has run a drought monitoring system, MaliDMS, since 7 October 2026. It maps drought every 10 days at 300 m resolution. The International Water Management Institute built it with FAO support and Dutch funding.
 
 </div>
 

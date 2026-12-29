@@ -1,11 +1,11 @@
 ---
 title: Somalia — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: SOM
 ledger_rows: 54
 not_held: 1
-record: d25fdd5b2b44
+record: 288c4fc562ad
 ---
 
 # News, Nov – Dec 2026
@@ -156,7 +156,7 @@ Dawan Africa reviewed Somalia's payment systems on 21 December 2026, including i
 
 **[Baanka Dhexe ee Somaliland oo Qabtay Kulan Wadatashi ah oo Ku Saabsan Hirgelinta Nidaamka Ilaalinta Dhigaalka](https://hadhwanaagnews.ca/articles/55489/Baanka-Dhexe-ee-Somaliland-oo-Qabtay-Kulan-Wadatashi-ah-oo-Ku%20Saabsan-Hirgelinta-Nidaamka-Ilaalinta-Dhigaalka)** — Hadhwanaag Media Network, 27 December 2026
 
-First draft deposit protection regulation put to banks and mobile money providers in Hargeisa.
+Somaliland's central bank consulted commercial banks and mobile money providers in Hargeisa on 27 December 2026. It presented a first draft regulation for a deposit protection scheme.
 
 </div>
 
@@ -458,7 +458,7 @@ The Somali Disaster Management Agency launched a shared digital platform for ant
 
 **[Soomaaliya oo dib u eegis ku samaynaysa nidaamka imtixaanaadka qaranka](https://hiiraan.com/news/2026/Dec/wararka_maanta28-195969.htm)** — Hiiraan Online, 28 December 2026
 
-Minister: national ID holders get certificates in two hours; 45,000 candidates this year.
+Somalia's education minister has called for reform of the national examination system, which is preparing for 45,000 candidates this year. He said holders of a national ID card can now get their certificate within two hours.
 
 </div>
 
@@ -794,7 +794,7 @@ The leader of Somalia's Galmudug State launched an electronic business registrat
 
 **[Galmudug to Rank Districts on Revenue and Services](https://www.dawan.africa/news/galmudug-to-rank-districts-on-revenue-and-services)** — Dawan Africa, 27 December 2026
 
-Districts failing revenue and service tests risk losing status; taxpayer database expected.
+Galmudug plans to assess its districts on revenue and services, and those that fall short risk losing district status. Its leader, Liban Ahmed Hassan, asked on 27 December 2026 for collections to be recorded and managed digitally. The finance ministry is expected to enter taxpayers into a database.
 
 </div>
 
@@ -956,7 +956,7 @@ A research paper proposes a framework of persistent identifiers for merging buil
 
 **[Zimbabwe, Sudan and six other African countries may need a US licence for AI chips](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/)** — Innovation Village, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ERI/ERI-monthly.html" title="ERI">Eritrea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a>
 
-Eight African arms-embargo states' firms would need licences to rent AI chips by cloud once rules follow signing.
+Congress has passed an export bill that would require firms from eight African countries under US arms embargoes to hold a licence to rent advanced AI chips. President Trump said on 24 December that he would sign it. Commerce Department rules would follow within 60 days of enactment.
 
 </div>
 
@@ -970,7 +970,7 @@ Eight African arms-embargo states' firms would need licences to rent AI chips by
 
 **[Trump plans ban on US remittances to Somalia](https://itweb.africa/article/trump-plans-ban-on-us-remittances-to-somalia/mYZRXM9gBPVvOgA8)** — ITWeb Africa, 28 December 2026
 
-Trump says an executive order will ban US money transfers to Somalia; no timeframe given.
+President Trump said he had directed his administration to ban money transfers from the United States to Somalia. The executive order was still to come, with no timing or detail on how providers would be affected.
 
 </div>
 

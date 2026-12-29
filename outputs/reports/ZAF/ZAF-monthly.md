@@ -1,11 +1,11 @@
 ---
 title: South Africa — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: ZAF
 ledger_rows: 204
 not_held: 14
-record: 6d86fcf009f9
+record: 1479389b5cf6
 ---
 
 # News, Nov – Dec 2026
@@ -696,7 +696,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Jurisdictions committed to implement the Crypto-Asset Reporting Framework (CARF)](https://www.oecd.org/content/dam/oecd/en/networks/global-forum-tax-transparency/commitments-carf.pdf)** — OECD Global Forum on Transparency and Exchange of Information for Tax Purposes, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-Global Forum list of CARF first exchanges: South Africa and Uganda 2027; Kenya, Nigeria, Mauritius, Seychelles 2028.
+The OECD Global Forum's list, updated on 15 December 2026, gives South Africa and Uganda 2027 for first crypto-asset tax exchanges. Kenya, Nigeria, Mauritius and Seychelles are listed for 2028.
 
 </div>
 
@@ -704,7 +704,7 @@ Global Forum list of CARF first exchanges: South Africa and Uganda 2027; Kenya, 
 
 **[Crypto tax authorities to start sharing 2026 trading records in 2027](https://crypto.news/79-jurisdictions-share-crypto-tax-data-2027/)** — crypto.news, 27 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-Uganda and South Africa due to exchange crypto tax data in 2027, Kenya in 2028, per OECD list.
+The OECD commitment list has Uganda and South Africa starting to exchange crypto-asset tax data in 2027, covering 2026 transactions. Kenya is scheduled to follow in 2028.
 
 </div>
 
@@ -3316,7 +3316,7 @@ South Africa's first Google Innovation Centre opened on 4 December 2026 at a tec
 
 **[South Africa looks to business partnerships to improve skills training](https://insidemetros.co.za/2026/12/27/south-africa-looks-to-business-partnerships-to-improve-skills-training/)** — Inside Metros, 27 December 2026
 
-Cassim: 10,000 Google certificates committed; labs planned in Eastern Cape, KwaZulu-Natal, Limpopo.
+Google has made an initial commitment of 10,000 AI or digital certificates for South African students. Three more AI laboratories are planned for 2027. They would be in the Eastern Cape, KwaZulu-Natal and Limpopo.
 
 </div>
 

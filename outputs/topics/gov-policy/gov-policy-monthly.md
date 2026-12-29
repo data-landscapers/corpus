@@ -1,10 +1,10 @@
 ---
 title: Strategies, plans and policies — News, November – December 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 subject: gov.policy
 places: DZA; AGO; BEN; BWA; CMR; COM; COG; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 9c4fd0b9f29e
+record: 24c728342d9b
 ---
 
 # News, Nov – Dec 2026
@@ -1099,6 +1099,22 @@ The Mauritius Cabinet agreed on 11 December 2026 to promulgate regulations setti
 
 </div>
 
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Strategic Framework for Public Service and Administrative Reforms 2025-2029</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bilan des ministères | Raj Pentiah : Des outils lancés, des réformes encore attendues](https://lexpress.mu/s/raj-pentiah-des-outils-lances-des-reformes-encore-attendues-566244)** — L’Express, 28 December 2026
+
+Mauritius's public service ministry launched an electronic scheme of service system on 28 September 2026. It has finished a reform framework for 2025-2029, but the action plan and a Public Sector Reforms Bill are still in preparation.
+
+</div>
+
+</div>
+
 ## Morocco
 
 <div class="monthly-story" markdown="1">
@@ -1459,9 +1475,25 @@ Seychelles' 2027 budget estimates propose SCR 186.4 million for the Department o
 
 <div class="bulletin-item" markdown="1">
 
+**[Seychelles Digital and AI Strategy 2026-2031](https://ict.gov.sc/documents/Policies/Seychelles%20Digital%20and%20AI%20Strategy%202026-2031.pdf)** — Department of ICT, Seychelles, 15 December 2026
+
+Seychelles has published its Digital and AI Strategy 2026-2031, which Cabinet approved on 28 October 2026. It covers connectivity, smart government and the digital economy, with the stated aim of a Smart Island Nation.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[Seychelles launches five-year roadmap to drive ‘Smart Island Nation’ vision](https://www.nation.sc/articles/33668/seychelles-launches-five-year-roadmap-to-drive-smart-island-nation-vision)** — Seychelles Nation, 19 December 2026
 
 Seychelles launched its Digital and Artificial Intelligence Strategy 2026-2031 in the week to 19 December 2026. The five-year roadmap was prepared with the World Bank Group.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Seychelles Sets Out to Get Nearly Everyone Online by 2031](https://www.ecofinagency.com/news-digital/2112-62044-seychelles-sets-out-to-get-nearly-everyone-online-by-2031)** — Ecofin Agency, 21 December 2026
+
+Seychelles wants more than 95% of its people online by 2031, against 88% in 2024. Its new digital strategy puts connectivity needs at US$15 million and plans a fibre link between Mahé, Praslin and La Digue by 2028. It also aims to offer at least 90% of public services fully online by 2031.
 
 </div>
 
@@ -1773,6 +1805,7 @@ Togo's communication regulator, HARC, called on content creators, bloggers and i
 
 </div>
 
+
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">National E-Commerce Strategy 2022-2026</p>
@@ -1786,6 +1819,7 @@ Togo and the UN Economic Commission for Africa are holding a workshop in Lomé o
 </div>
 
 </div>
+
 
 <div class="monthly-story" markdown="1">
 

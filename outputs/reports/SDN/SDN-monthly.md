@@ -1,11 +1,11 @@
 ---
 title: Sudan — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: SDN
 ledger_rows: 71
 not_held: 5
-record: a98f9d6e5dbf
+record: d902ccde9db3
 ---
 
 # News, Nov – Dec 2026
@@ -1264,7 +1264,7 @@ The Central Bank of Sudan said on 7 December 2026 that it had agreed with the Ce
 
 **[Zimbabwe, Sudan and six other African countries may need a US licence for AI chips](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/)** — Innovation Village, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ERI/ERI-monthly.html" title="ERI">Eritrea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a>
 
-Eight African arms-embargo states' firms would need licences to rent AI chips by cloud once rules follow signing.
+Congress has passed an export bill that would require firms from eight African countries under US arms embargoes to hold a licence to rent advanced AI chips. President Trump said on 24 December that he would sign it. Commerce Department rules would follow within 60 days of enactment.
 
 </div>
 

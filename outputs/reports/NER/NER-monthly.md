@@ -1,11 +1,11 @@
 ---
 title: Niger — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: NER
 ledger_rows: 29
 not_held: 1
-record: 194e2d0a2e4b
+record: 3e4a0b1d5441
 ---
 
 # News, Nov – Dec 2026
@@ -398,7 +398,7 @@ Sako is a Nigerien fintech founded in 2025. Its app lets people abroad send mone
 
 **[Plateforme eTresorNiger : La DGTCP achève la sensibilisation de ses agents dans les huit régions du Niger](https://www.lesahel.org/plateforme-etresorniger-la-dgtcp-acheve-la-sensibilisation-de-ses-agents-dans-les-huit-regions-du-niger/)** — Le Sahel, 28 December 2026
 
-eTresorNiger payment platform for state revenue, student grants and pensions; public campaign next.
+Niger's Treasury finished briefing its staff in all eight regions on the eTresorNiger payment platform on 24 December 2026. A public awareness campaign is to follow.
 
 </div>
 

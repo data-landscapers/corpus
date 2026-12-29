@@ -1,11 +1,11 @@
 ---
 title: Morocco — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: MAR
 ledger_rows: 155
 not_held: 11
-record: a6966890fbfe
+record: 6a5ce39fa539
 ---
 
 # News, Nov – Dec 2026
@@ -170,7 +170,7 @@ Morocco's government council adopted draft law 52-26 on the integrated national 
 
 **[Without Digitalization, Healthcare Reform Moves Blindly](https://medias24.com/2026/12/28/without-digitalization-healthcare-reform-moves-blindly-1805586/)** — Médias24, 28 December 2026
 
-Health data Bill 52.26 stalled in committee since 4 November; medicines observatory digitisation tendered.
+A commentary argues that Morocco's health reform depends on reliable, centralised data. It says the health digitalisation bill has not advanced since it went to a parliamentary committee on 4 November 2026. A recent tender seeks to digitalise the national medicines observatory.
 
 </div>
 
@@ -966,7 +966,7 @@ Morocco's digital minister wants a shared security shield for national data, bui
 
 **[Projet de cyberdôme: «La CNDP est disposée à coopérer avec le gouvernement», assure son président](https://fr.le360.ma/economie/projet-de-cyberdome-la-cndp-est-disposee-a-cooperer-avec-le-gouvernement-assure-son-president_AAZFXJARVBGPDO4GO4SCZ3TWVQ/)** — Le360, 28 December 2026
 
-CNDP chief: ready to help build the government's cyber dome, but no formal consultation yet.
+Morocco's data protection commission is willing to help with the government's planned cyber dome, announced on 22 December 2026. Its president, Omar Seghrouchni, said on 28 December that there had been no formal consultation yet.
 
 </div>
 
@@ -980,7 +980,7 @@ CNDP chief: ready to help build the government's cyber dome, but no formal consu
 
 **[Deepfake fraud expands despite declining fraud rates in African markets](https://businessamlive.com/deepfake-fraud-expands-despite-declining-fraud-rates-in-african-markets/)** — Business A.M., 27 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Sumsub 2026-2027: Algeria deepfakes up 1,205%, Nigeria 88% as its identity fraud rate falls 29%.
+Sumsub's 2026-2027 fraud report records a 1,205% rise in deepfake activity in Algeria, the highest growth globally. Deepfakes rose 88% in Nigeria and 203% in Morocco, although overall identity fraud rates fell in both countries.
 
 </div>
 
@@ -1094,7 +1094,7 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 **[491 ألف عملية مصادقة ناجحة.. لقجع يدافع عن “هويتي الرقمية” رغم صعوبات ولوج المتقاعدين لملفاتهم](https://al3omk.com/1222962.html)** — Al3omk, 28 December 2026
 
-Lekjaa: 491,000-plus Hoyati authentications on CDG pension platforms; app defended despite retirees' access problems.
+Morocco's finance minister defended the Hoyati identity app for pension members who struggle with access. He reported more than 491,000 successful authentications on CDG provident platforms.
 
 </div>
 
@@ -1238,7 +1238,7 @@ Moroccan traders' representatives welcomed Bank Al-Maghrib's fund for accepting 
 
 **[Le Maroc est-il prêt à faire face à une cyberattaque majeure ?](https://medias24.com/2026/12/27/le-maroc-est-il-pret-a-faire-face-a-une-cyberattaque-majeure-1807462/)** — Médias24, 27 December 2026
 
-Payment continuity under cyberattack: five banks carry 69% of clearing; new resilience rules bite from May 2028.
+Médias24 asks whether Morocco's payment system could keep running through a major cyberattack. It reports that Bank Al-Maghrib's new digital resilience requirements take effect in May 2028.
 
 </div>
 
@@ -1756,7 +1756,7 @@ Morocco's administrative reform minister told the House of Councillors on 15 Dec
 
 **[Les Finances prévoient d’étendre l’usage du tamazight en ligne](https://medias24.com/2026/12/27/les-finances-prevoient-detendre-lusage-du-tamazight-en-ligne-1808022/)** — Médias24, 27 December 2026
 
-Lekjaa: Tamazight planned for new Treasury portal and public procurement observatory site.
+Morocco's finance ministry plans to add Tamazight to the Treasury's new web portal and to the public procurement observatory's site. Minister Fouzi Lekjaa gave the plan in a written answer dated 21 December 2026.
 
 </div>
 

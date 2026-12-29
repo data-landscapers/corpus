@@ -1,11 +1,11 @@
 ---
 title: Guinea — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: GIN
 ledger_rows: 54
 not_held: 2
-record: bc46f7fe171b
+record: 40e5397201ec
 ---
 
 # News, Nov – Dec 2026
@@ -56,7 +56,7 @@ record: bc46f7fe171b
 
 **[Déclaration de la République de Guinée à la Conférence de plénipotentiaires de l'UIT](https://pp.itu.int/2026/wp-content/uploads/sites/3/2026/11/Republic-of-Guinea_Souleymane-BAH_FR_v1.pdf)** — République de Guinée, 1 November 2026
 
-Guinea tells ITU PP-26 of a 4,500 km fibre backbone, national data centre and pending state digitisation strategy.
+Guinea told the ITU plenipotentiary conference that it has a 4,500 km fibre backbone. It also reported a national data centre. A strategy to put digital public services first still awaits validation.
 
 </div>
 
@@ -166,7 +166,7 @@ Guinea's budget directorate published the draft initial finance bill for 2027 as
 
 **[Guinea's 2027 budget lifts digital ministry spending 36% to GNF1,036bn](https://meatechwatch.com/guineas-2027-budget-lifts-digital-ministry-spending-36-to-gnf1036bn/)** — MEA Tech Watch, 27 December 2026
 
-Draft bill: rural backbone GNF150bn external; ANSSI transfer GNF14.3bn; Guinée Télécom rehabilitation line falls to zero.
+Guinea's draft 2027 budget gives the digital ministry GNF1,035.6bn, up 36% on the 2026 amended budget. The rural coverage and backbone project gets GNF150bn from external sources. The line for rehabilitating Guinée Télécom falls to zero.
 
 </div>
 
@@ -806,7 +806,7 @@ Guinea's postal operator opened a modernised showroom at its Almamya main branch
 
 **[Publicité en Guinée : l’OGP fixe au 31 janvier 2027 la date limite de renouvellement des licences d’exploitation](https://guineematin.com/2026/12/28/publicite-en-guinee-logp-fixe-au-31-janvier-2027-la-date-limite-de-renouvellement-des-licences-dexploitation/)** — Guineematin, 28 December 2026
 
-Licence renewals due 31 January 2027; operator accounts to carry authorisation requests, fee bills and compliance rate.
+Guinea's advertising office says it is setting up a digital platform that gives each operator an account for authorisations, fees and compliance tracking. Operators must renew their 2027 licences by 31 January 2027.
 
 </div>
 

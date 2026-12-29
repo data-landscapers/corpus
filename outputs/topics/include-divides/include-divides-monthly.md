@@ -1,10 +1,10 @@
 ---
 title: Digital divides — News, November – December 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 subject: include.divides
-places: AGO; BFA; CPV; CAF; CIV; COD; ERI; ETH; GHA; KEN; LBR; MLI; MUS; NAM; NGA; SEN; ZAF; SSD; SDN; TZA; ZWE
-record: 80e26984dff6
+places: AGO; BFA; CPV; CAF; TCD; CIV; COD; ERI; ETH; GHA; KEN; LBR; MLI; MUS; NAM; NGA; SEN; ZAF; SSD; SDN; TZA; ZWE
+record: fb2e10827d85
 ---
 
 # News, Nov – Dec 2026
@@ -17,6 +17,8 @@ record: 80e26984dff6
 <a href="#cape-verde">Cape Verde</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#central-african-republic">Central African Republic</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -127,6 +129,22 @@ By 3 December 2026 the first 100 market traders had graduated from Cabo Verde's 
 **[Centrafrique : l’ARCEP annonce une baisse des tarifs des communications de 30 à 50 %](https://www.radiondekeluka.org/109858-centrafrique-larcep-annonce-une-baisse-des-tarifs-des-communications-de-30-a-50)** — Radio Ndeke Luka, 15 December 2026
 
 The Central African Republic's regulator ARCEP said on 15 December 2026 that retail call and internet prices have fallen 30 to 50% since late November. A decision of 8 December sets a retail floor. It is 8 FCFA a minute from January 2027.
+
+</div>
+
+</div>
+
+## Chad
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Community multimedia centres under the universal service programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tchad - Service universel : le ministre Haliki Choua Mahamat met le numérique à la portée des populations d'Amdjarass](https://www.alwihdainfo.com/tchad-service-universel-le-ministre-haliki-choua-mahamat-met-le-numerique-a-la-portee-des-populations-damdjarass/)** — Alwihda Info, 28 December 2026
+
+Chad's telecoms minister opened ADETIC's community multimedia centre in Amdjarass on 28 December 2026. The centre, first inaugurated in 2019, is back in service under the universal service programme.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: DR Congo — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: COD
 ledger_rows: 86
 not_held: 4
-record: 01201e8e8a4a
+record: 3d7afd79b11c
 ---
 
 # News, Nov – Dec 2026
@@ -384,7 +384,7 @@ DR Congo had 77 million active mobile subscriptions in the second quarter of 202
 
 **[RD Congo : le gouvernement ambitionne 3 000 sites télécoms en zones rurales d’ici 2030](https://www.wearetech.africa/fr/fils/actualites/telecom/rd-congo-le-gouvernement-ambitionne-3-000-sites-telecoms-en-zones-rurales-d-ici-2030)** — We Are Tech Africa, 28 December 2026
 
-40-site pilot to reach 258,000 people; mobile internet at 35.5% nationally in June 2026, 4.3% in Tshuapa.
+The Democratic Republic of Congo aims to build 3,000 rural connectivity sites and 100 community digital centres by 2030. A 40-site pilot has begun, funded through the universal service fund.
 
 </div>
 
@@ -968,7 +968,7 @@ The DR Congo civil service ministry received computers, scanners, fingerprint re
 
 **[Fichier général de la population : Jacquemain Shabani réunit l’ONIP et la CENI pour harmoniser leurs stratégies | Netic News](https://www.netic-news.net/fichier-general-de-la-population-jacquemain-shabani-reunit-lonip-et-la-ceni-pour-harmoniser-leurs-strategies/)** — Netic News, 28 December 2026
 
-Seven-day ONIP–CENI workshop opened 28 Dec on building the General Population File.
+DR Congo's interior minister opened a seven-day workshop on a General Population File. Experts from the identification office and electoral commission are planning it. Pilots began in four Kinshasa communes in mid-December.
 
 </div>
 
@@ -1608,7 +1608,7 @@ The US Senate passed the Export Controls Modernization Act on 20 December 2026. 
 
 **[Zimbabwe, Sudan and six other African countries may need a US licence for AI chips](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/)** — Innovation Village, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ERI/ERI-monthly.html" title="ERI">Eritrea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a>
 
-Eight African arms-embargo states' firms would need licences to rent AI chips by cloud once rules follow signing.
+Congress has passed an export bill that would require firms from eight African countries under US arms embargoes to hold a licence to rent advanced AI chips. President Trump said on 24 December that he would sign it. Commerce Department rules would follow within 60 days of enactment.
 
 </div>
 

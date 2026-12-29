@@ -1,11 +1,11 @@
 ---
 title: Mali — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: MLI
 ledger_rows: 58
 not_held: 1
-record: a6464285b46b
+record: f4f34b34817c
 ---
 
 # News, Nov – Dec 2026
@@ -346,7 +346,7 @@ The Malian and Algerian ministers responsible for telecommunications met in Algi
 
 **[Télécoms : Moov Africa Malitel prépare sa mutation numérique et mise sur la fibre, le Mobile Money et le cloud en 2027](https://croissanceafrique.com/telecoms-moov-africa-malitel-prepare-sa-mutation-numerique-et-mise-sur-la-fibre-le-mobile-money-et-le-cloud-en-2027/)** — Croissance Afrique, 28 December 2026
 
-Sets 2027 push into data hosting, satellite and cybersecurity; copper ADSL to end 31 December 2026; no 5G in Mali.
+Moov Africa Malitel plans to move further into data hosting, satellite services and IT security in 2027. The Malian operator will also shut its copper ADSL service on 31 December 2026 and move subscribers to fibre.
 
 </div>
 
@@ -1066,7 +1066,7 @@ MALI-METEO is the national weather service. It publishes a daily colour-coded vi
 
 **[Mali is ready to spot drought before it strikes](https://www.iwmi.org/blogs/mali-is-ready-to-spot-drought-before-it-strikes/)** — IWMI, 21 December 2026
 
-IWMI: MaliDMS maps drought every 10 days at 300 m, hosted on Malian government servers since 7 October.
+Mali's National Directorate of Agriculture has run a drought monitoring system, MaliDMS, since 7 October 2026. It maps drought every 10 days at 300 m resolution. The International Water Management Institute built it with FAO support and Dutch funding.
 
 </div>
 

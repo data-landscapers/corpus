@@ -1,10 +1,10 @@
 ---
 title: Public debate and participation in policymaking — News, November – December 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 subject: gov.discourse
 places: DZA; AGO; BWA; BFA; CMR; CPV; CAF; TCD; COM; CIV; EGY; ETH; GAB; GMB; GHA; GIN; GNB; KEN; MWI; MAR; NGA; RWA; SEN; SYC; SSD; TZA; TUN; ZMB; ZWE
-record: efcd06389c1b
+record: 70541fcd705c
 ---
 
 # News, Nov – Dec 2026
@@ -971,6 +971,20 @@ Seychelles has a new digital volunteering platform, Zenerasyon, launched in Dece
 **[South Sudan downgraded in global ratings report on civic freedoms](https://monitor.civicus.org/press_release/2026/south-sudan/)** — CIVICUS Monitor, 8 December 2026
 
 The CIVICUS Monitor downgraded South Sudan's civic space rating from Repressed to Closed on 8 December 2026. It cited a new cybercrime law, postponed elections, renewed conflict and pressure on journalists. It says the law expands state control over online activity.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Human Rights Commission advisory on the February 2027 hybrid digital elections</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Human Rights Advisory on South Sudan's February 2027 Hybrid Digital General Elections](https://thedawn.com.ss/?p=1880)** — The Dawn, 28 December 2026
+
+South Sudan's Human Rights Commission supports the hybrid digital elections set for 11 February 2027. Its advisory warns that campaigning through media and the internet may exclude poor and rural voters, people with disabilities and women.
 
 </div>
 

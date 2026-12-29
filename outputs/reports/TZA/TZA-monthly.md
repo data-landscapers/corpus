@@ -1,11 +1,11 @@
 ---
 title: Tanzania — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: TZA
 ledger_rows: 105
 not_held: 2
-record: fac227c942b2
+record: 42adcfb48420
 ---
 
 # News, Nov – Dec 2026
@@ -1232,7 +1232,7 @@ The Bank of Tanzania ruled out extending the 31 December 2026 deadline for busin
 
 **[Watoa huduma za malazi, chakula na utalii wajengewa uwezo wa kutumia mifumo ya kidijitali kunufaika na AFCON 2027](https://www.mawasiliano.go.tz/news/watoa-huduma-za-malazi-chakula-na-utalii-wajengewa-uwezo-wa-kutumia-mifumo-ya-kidijitali-kunufaika-na-afcon-2027)** — Ministry of Communication and Information Technology (Tanzania), 24 November 2026
 
-NaPA address registration and Jamii Apps training for Dar es Salaam hospitality firms ahead of AFCON 2027.
+Tanzania's ICT ministry trained accommodation, food and tourism businesses in Dar es Salaam ahead of AFCON 2027. The sessions covered registering on the NaPA addressing system and trading through Jamii Apps.
 
 </div>
 
@@ -1240,7 +1240,7 @@ NaPA address registration and Jamii Apps training for Dar es Salaam hospitality 
 
 **[Tanzania moves to digitise delivery of social welfare services](https://dailynews.co.tz/tanzania-moves-to-digitise-delivery-of-social-welfare-services/)** — Daily News (Tanzania), 28 December 2026
 
-JamiiWezesha and Jamii Jumuishi under test, linked to NIDA, BRELA, RITA and TAUSI.
+Tanzania's community development ministry is testing two social welfare systems, JamiiWezesha and Jamii Jumuishi. The ministry says they are integrated with the national identity, business registration and civil registration agencies and the TAUSI portal.
 
 </div>
 
@@ -1306,7 +1306,7 @@ Tanzania's Office of the Attorney General launched three items in Arusha on 26 N
 
 **[Digital shift set to reshape government legal services](https://dailynews.co.tz/digital-shift-set-to-reshape-government-legal-services/)** — Daily News (Tanzania), 26 December 2026
 
-Government legal platform has 11 modules; OAG keeps control in-house and leaves AI until files are digitised.
+Tanzania's Attorney General's office is training users on an 11-module system for government legal work. The office plans to keep control in-house and to consider AI only after legal files are digitised.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Data Exchange — News, November – December 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 subject: dpi.exchange
 places: DZA; AGO; BEN; BDI; CMR; CPV; TCD; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; NAM; NER; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 201e6793f9f1
+record: 684823e4007d
 ---
 
 # News, Nov – Dec 2026
@@ -759,6 +759,14 @@ A Bank of Ghana official said restrictions on interbank and mobile money interop
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Ghana Sees 48% Rise in Mobile Money Interoperability Transactions to GHS 7.4 billion](https://www.statsgh.com/banking-and-finance/ghana-sees-48percent-rise-in-mobile-money-interoperability-transactions-my78tfft)** — StatsGH, 28 December 2026
+
+Mobile money transfers between Ghanaian networks reached GHS 7.4 billion in October 2026, up 48% on a year earlier. StatsGH, citing Bank of Ghana figures, counts 36.4 million transactions.
+
+</div>
+
 </div>
 
 ## Kenya
@@ -1374,6 +1382,28 @@ UNDP posted a request for proposals on the UN Global Marketplace in early Decemb
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ASYCUDA customs system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Auditor-General's Report on the Accounts of Sierra Leone 2025](https://website.auditservice.gov.sl/wp-content/uploads/2026/12/Auditor-Generals-Report-on-the-Accounts-of-Sierra-Leone-2025.pdf)** — Audit Service Sierra Leone, 23 December 2026
+
+Sierra Leone's Auditor-General issued the report on the 2025 public accounts in December 2026. It includes a chapter on information-systems audits, covering the ASYCUDA customs, ITAS tax and IFMIS financial management systems.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Audit Uncovers US$114m in Untracked Customs Debts](https://sierraloaded.sl/news/audit-uncovers-untracked-customs-debts/)** — SierraLoaded, 27 December 2026
+
+Sierra Leone's 2025 Auditor-General's report found US$114.27m of importer debts managed by hand, outside the customs computer system. It also faulted controls on the financial management and tax systems. The audit found 334 employees sharing bank accounts.
+
+</div>
+
+</div>
+
 ## Somalia
 
 <div class="monthly-story" markdown="1">
@@ -1385,6 +1415,20 @@ UNDP posted a request for proposals on the UN Global Marketplace in early Decemb
 **[Somalia Deploys Digital Platform for Anticipatory Action](https://somaliprobe.com/somalia-digital-platform-anticipatory-action/)** — Somali Probe, 29 November 2026
 
 The Somali Disaster Management Agency launched a shared digital platform for anticipatory action in Mogadishu on 28 November 2026. It opened the fourth-quarter meeting of the National Technical Working Group on Anticipatory Action. The platform collects data and shares it between government and partners. It also tracks preparedness activities and assesses their performance ahead of floods and droughts. The agency has not published its cost or the number of agencies connected.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">High School Certificate system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Soomaaliya oo dib u eegis ku samaynaysa nidaamka imtixaanaadka qaranka](https://hiiraan.com/news/2026/Dec/wararka_maanta28-195969.htm)** — Hiiraan Online, 28 December 2026
+
+Somalia's education minister has called for reform of the national examination system, which is preparing for 45,000 candidates this year. He said holders of a national ID card can now get their certificate within two hours.
 
 </div>
 
@@ -1513,6 +1557,14 @@ Togo's digital transformation ministry met administrations in Lomé on 22 and 23
 **[Bientôt la fin des photocopies à répétition](https://www.republicoftogo.com/toutes-les-rubriques/societe/bientot-la-fin-des-photocopies-a-repetition)** — République Togolaise, 26 December 2026
 
 Togo plans a secure X-Road network so that public bodies can share records instead of asking citizens for them again. The government said in December 2026 that it was consulting administrations on operating rules before launch.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Moins de documents, plus de célérité…, le Togo prépare un dispositif simplifié pour son administration](https://www.republiquetogolaise.tg/services-publics/2812-12632-moins-de-documents-plus-de-celerite-le-togo-prepare-un-dispositif-simplifie-pour-son-administration)** — Togo Officiel, 28 December 2026
+
+Togo is preparing an X-Road-based network to let public bodies exchange data securely. A Lomé workshop on 22 and 23 December 2026 drew up a 90-day roadmap for it.
 
 </div>
 

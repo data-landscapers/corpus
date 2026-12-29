@@ -1,11 +1,11 @@
 ---
 title: Angola — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: AGO
 ledger_rows: 60
 not_held: 6
-record: 1cf56b83e5e5
+record: 85e6eeffdb91
 ---
 
 # News, Nov – Dec 2026
@@ -126,7 +126,7 @@ Angola's first National Cybersecurity Centre is due from 2027, Diário 94 report
 
 **[Operadoras de telecomunicações deixam de pagar IRPC em 2027](https://topangola.com/economia/operadoras-de-telecomunicacoes-deixam-de-pagar-irpc-em-2027)** — Top Angola, 28 December 2026
 
-2027 budget bill would exempt licensed telecoms from 10% FX levy on services unavailable in Angola.
+Angola's 2027 budget proposal would exempt licensed telecom operators with Unified Global Titles from a levy on foreign-exchange operations, according to KPMG. It applies to payments abroad for essential services unavailable locally.
 
 </div>
 

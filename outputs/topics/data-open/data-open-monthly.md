@@ -1,10 +1,10 @@
 ---
 title: Open data — News, November – December 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 subject: data.open
 places: AGO; BWA; BFA; CAF; TCD; COD; GAB; GHA; GNB; KEN; LBR; LBY; MDG; MWI; MUS; MAR; NGA; SEN; SLE; SOM; ZAF; SSD; TGO; UGA
-record: 1842ac9eb9c0
+record: f72ba5f9a74e
 ---
 
 # News, Nov – Dec 2026
@@ -482,6 +482,14 @@ The African Development Bank and the International Aid Transparency Initiative m
 **[Nigeria Moves to Digitise National Heritage for AI Development](https://techafricanews.com/2026/12/22/nigeria-national-library-digitise-heritage-ai-development/)** — Tech Africa News, 22 December 2026
 
 Nigeria's IT agency and National Library agreed in December 2026 to work together on digitising heritage collections. The work also covers AI-ready datasets and restoring e-library services.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[NITDA, National Library Explore Partnership on Heritage Digitisation, E-Library Expansion](https://nitda.gov.ng/media/news/national-library-heritage-digitisation)** — National Information Technology Development Agency (NITDA), 28 December 2026
+
+Nigeria's IT agency and National Library are discussing a partnership on digitising cultural heritage and expanding e-libraries. The agency's head proposed a needs assessment in four locations and a joint committee to draw up a plan.
 
 </div>
 

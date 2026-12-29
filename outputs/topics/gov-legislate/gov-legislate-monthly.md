@@ -1,10 +1,10 @@
 ---
 title: Legislation and regulation — News, November – December 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 subject: gov.legislate
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 998a2199bbe6
+record: 1e5153270b5b
 ---
 
 # News, Nov – Dec 2026
@@ -213,6 +213,20 @@ Angola's new corporate income tax code, approved by the National Assembly on 27 
 **[Cibersegurança: Angola inaugura centro nacional em 2027](https://www.diario94.com/noticia/angola-vai-inaugurar-primeiro-centro-nacional-de-ciberseguranca-em-2027-5b82)** — Diário 94, 15 December 2026
 
 Angola's first National Cybersecurity Centre is due from 2027, Diário 94 reports. The same report also places the opening three years away.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Exemption of telecoms operators from the special contribution on foreign-exchange operations (CEOC), 2027 budget proposal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Operadoras de telecomunicações deixam de pagar IRPC em 2027](https://topangola.com/economia/operadoras-de-telecomunicacoes-deixam-de-pagar-irpc-em-2027)** — Top Angola, 28 December 2026
+
+Angola's 2027 budget proposal would exempt licensed telecom operators with Unified Global Titles from a levy on foreign-exchange operations, according to KPMG. It applies to payments abroad for essential services unavailable locally.
 
 </div>
 
@@ -1206,6 +1220,28 @@ Guinea's digital agency ANDE closed a four-day review of the national digital-tr
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Digital Compliance Fee (RCN) on foreign digital services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Projet de loi de finances initiale 2027](https://dgb.gov.gn/wp-content/uploads/2026/12/Projet-de-Loi-de-Finances-Initiale-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 1 December 2026
+
+Guinea's budget directorate published the draft initial finance bill for 2027 as a PDF in December 2026. The extracted text is partly garbled.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinea's 2027 budget lifts digital ministry spending 36% to GNF1,036bn](https://meatechwatch.com/guineas-2027-budget-lifts-digital-ministry-spending-36-to-gnf1036bn/)** — MEA Tech Watch, 27 December 2026
+
+Guinea's draft 2027 budget gives the digital ministry GNF1,035.6bn, up 36% on the 2026 amended budget. The rural coverage and backbone project gets GNF150bn from external sources. The line for rehabilitating Guinée Télécom falls to zero.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Electronic signature implementing decree</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1670,6 +1706,20 @@ Malawi's road traffic directorate has impounded a Sky e-Ride electric vehicle fo
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Quality of Service regulations, communications sector</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[2026/2027: A YEAR OF IMPACT FOR MACRA](https://www.malawivoice.com/2026/12/27/2026-2027-a-year-of-impact-for-macra/)** — Malawi Voice, 27 December 2026
+
+Malawi's communications regulator, MACRA, reported a K22 billion dividend to government in its review of 2026. It also cited work begun on a 100-tower coverage project and 75 school ICT laboratories close to completion.
+
+</div>
+
+</div>
+
 ## Mali
 
 <div class="monthly-story" markdown="1">
@@ -1836,6 +1886,14 @@ Morocco's national information-security directorate, the DGSSI, is preparing 15 
 **[Santé numérique : une même donnée, deux usages](https://telquel.ma/2026/11/17/sante-numerique-une-meme-donnee-deux-usages_2018589)** — TelQuel, 17 November 2026
 
 Morocco's government council adopted draft law 52-26 on the integrated national health information system on 22 July 2026. It is before the House of Representatives' social sectors committee. The text would create a shared medical record, a health identifier and interoperability between systems. A dedicated agency would lead. TelQuel notes that one clinical act serves both patient care and insurance reimbursement. A commentator asks that the two purposes be kept distinct.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Without Digitalization, Healthcare Reform Moves Blindly](https://medias24.com/2026/12/28/without-digitalization-healthcare-reform-moves-blindly-1805586/)** — Médias24, 28 December 2026
+
+A commentary argues that Morocco's health reform depends on reliable, centralised data. It says the health digitalisation bill has not advanced since it went to a parliamentary committee on 4 November 2026. A recent tender seeks to digitalise the national medicines observatory.
 
 </div>
 
@@ -2225,6 +2283,14 @@ Nigeria's central bank, IT agency and interbank settlement company inspected Lag
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria’s Payment Data Deadline: Lagos Isn’t Enough](https://cioafrica.co/nigerias-payment-data-deadline-lagos-isnt-enough/)** — CIO Africa, 27 December 2026
+
+Nigeria's central bank will enforce its 1 January 2027 deadline for keeping payment data in the country, with no extension. Its guidance says a primary database in Lagos needs backup in another Nigerian city.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2585,6 +2651,22 @@ Senegal's draft General Tax Code was due before the National Assembly on 28 Dece
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Code général des impôts : le texte renvoyé en commission parlementaire pour un examen approfondi](https://aps.sn/code-general-des-impots-le-texte-renvoye-en-commission-parlementaire-pour-un-examen-approfondi/)** — Agence de Presse Sénégalaise (APS), 28 December 2026
+
+Senegal's National Assembly returned the draft General Tax Code to its finance committee on 28 December 2026 at the finance minister's request. The text carries a proposed 3% tax on digital services.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Senegal Plans 3% Digital Services Tax on Foreign Tech Companies](https://www.ecofinagency.com/news-digital/2812-62130-senegal-plans-3-digital-services-tax-on-foreign-tech-companies)** — Ecofin Agency, 28 December 2026
+
+Senegal's government has proposed a 3% tax on digital services from non-resident companies, and a 1% withholding on payments to ride-hailing drivers. A parliamentary committee rejected the bill on 26 December, ahead of a planned plenary debate.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2801,6 +2883,20 @@ Somalia's communications minister presented an Electronic Transactions Bill to t
 **[Somalia Quietly Rewired Money, Now Joins Global Payments](https://www.dawan.africa/news/somalia-quietly-rewired-money-now-joins-global-payments)** — Dawan Africa, 21 December 2026
 
 Dawan Africa reviewed Somalia's payment systems on 21 December 2026, including its March entry to the Pan-African Payment and Settlement System. It reported that the instant payment system moved $276.42 million between January and November. Banks are also working with HALMEEL, a government service centre, on digital payments and verified identity.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Somaliland deposit protection regulation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Baanka Dhexe ee Somaliland oo Qabtay Kulan Wadatashi ah oo Ku Saabsan Hirgelinta Nidaamka Ilaalinta Dhigaalka](https://hadhwanaagnews.ca/articles/55489/Baanka-Dhexe-ee-Somaliland-oo-Qabtay-Kulan-Wadatashi-ah-oo-Ku%20Saabsan-Hirgelinta-Nidaamka-Ilaalinta-Dhigaalka)** — Hadhwanaag Media Network, 27 December 2026
+
+Somaliland's central bank consulted commercial banks and mobile money providers in Hargeisa on 27 December 2026. It presented a first draft regulation for a deposit protection scheme.
 
 </div>
 
@@ -3165,6 +3261,7 @@ The Media Foundation for West Africa reviewed free expression in Togo to Septemb
 </div>
 
 
+
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Media regulator's authorisation of online audiovisual media</p>
@@ -3285,6 +3382,20 @@ A Megatrends Afrika brief from December 2026 argues that China exports no single
 **[As digital offences evolve, UCC and ODPP strengthen their response](https://www.ucc.co.ug/as-digital-offences-evolve-ucc-and-odpp-strengthen-their-response/)** — Uganda Communications Commission, 23 December 2026
 
 Uganda's communications regulator and public prosecutors met for three days on communications offences. Topics included cybercrime investigation and electronic evidence.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Judicature (Electronic Filing, Service and Virtual Proceedings) Rules, 2025</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Open letter to the Chief Justice](https://www.monitor.co.ug/uganda/oped/commentary/open-letter-to-the-chief-justice-11262712)** — Daily Monitor, 28 December 2026
+
+Two advocates have written to Uganda's Chief Justice asking for faster roll-out of virtual courts. They want online hearings to be the default for less complex matters.
 
 </div>
 

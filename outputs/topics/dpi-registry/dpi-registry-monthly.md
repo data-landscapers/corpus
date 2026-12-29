@@ -1,10 +1,10 @@
 ---
 title: Registries — News, November – December 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 subject: dpi.registry
-places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; EGY; SWZ; ETH; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SOM; SDN; TGO; TUN; UGA; ZWE
-record: 1654dd422ddc
+places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; EGY; SWZ; ETH; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SOM; SDN; TZA; TGO; TUN; UGA; ZWE
+record: a9d3af1968e8
 ---
 
 # News, Nov – Dec 2026
@@ -77,6 +77,8 @@ record: 1654dd422ddc
 <a href="#somalia">Somalia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sudan">Sudan</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#togo">Togo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -581,6 +583,20 @@ The DR Congo civil service ministry received computers, scanners, fingerprint re
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fichier general de la population (Decret 22-07)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fichier général de la population : Jacquemain Shabani réunit l’ONIP et la CENI pour harmoniser leurs stratégies | Netic News](https://www.netic-news.net/fichier-general-de-la-population-jacquemain-shabani-reunit-lonip-et-la-ceni-pour-harmoniser-leurs-strategies/)** — Netic News, 28 December 2026
+
+DR Congo's interior minister opened a seven-day workshop on a General Population File. Experts from the identification office and electoral commission are planning it. Pilots began in four Kinshasa communes in mid-December.
+
+</div>
+
+</div>
+
 ## Egypt
 
 <div class="monthly-story" markdown="1">
@@ -624,6 +640,20 @@ Eswatini's World Bank-financed youth project EYEOP has begun field data collecti
 **[በከተሞች የዲጂታል አድራሻ ሥርዓትን ተግባራዊ በማድረግ የተሻለ አገልግሎት ለመስጠት እየተሰራ ነው](https://www.ena.et/web/amh/w/amh_10069212)** — Ethiopian News Agency (Amharic), 10 December 2026
 
 South Ethiopia Region is introducing a digital address system in Arba Minch, Wolaita Sodo, Dilla and Jinka, the state news agency reported on 10 December 2026. The aim is to finish within a 100-day plan.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Addis Ababa land registration system (CRPRS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[112,000 land files found with irregularities as Addis Ababa overhauls registration system](https://capitalethiopia.com/2026/12/27/112000-land-files-found-with-irregularities-as-addis-ababa-overhauls-registration-system/)** — Capital, 27 December 2026
+
+Addis Ababa's land registration agency has found irregularities in at least 112,000 files. It is replacing the EKA Addis platform with a system developed by the Information Network Security Administration. A verification campaign across 96 zones was due to start on 28 December 2026.
 
 </div>
 
@@ -1462,6 +1492,30 @@ Sudan's ministers of livestock and of digital transformation agreed on 3 Decembe
 
 </div>
 
+## Tanzania
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">JamiiWezesha registration platform for small traders</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Watoa huduma za malazi, chakula na utalii wajengewa uwezo wa kutumia mifumo ya kidijitali kunufaika na AFCON 2027](https://www.mawasiliano.go.tz/news/watoa-huduma-za-malazi-chakula-na-utalii-wajengewa-uwezo-wa-kutumia-mifumo-ya-kidijitali-kunufaika-na-afcon-2027)** — Ministry of Communication and Information Technology (Tanzania), 24 November 2026
+
+Tanzania's ICT ministry trained accommodation, food and tourism businesses in Dar es Salaam ahead of AFCON 2027. The sessions covered registering on the NaPA addressing system and trading through Jamii Apps.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tanzania moves to digitise delivery of social welfare services](https://dailynews.co.tz/tanzania-moves-to-digitise-delivery-of-social-welfare-services/)** — Daily News (Tanzania), 28 December 2026
+
+Tanzania's community development ministry is testing two social welfare systems, JamiiWezesha and Jamii Jumuishi. The ministry says they are integrated with the national identity, business registration and civil registration agencies and the TAUSI portal.
+
+</div>
+
+</div>
+
 ## Togo
 
 <div class="monthly-story" markdown="1">
@@ -1575,6 +1629,28 @@ By 23 November 2026, Zimbabwe's e-Cadastre held over one million of an estimated
 **[Zimbabwe to establish sole land registry](https://www.heraldonline.co.zw/zimbabwe-to-establish-sole-land-registry/)** — The Herald, 30 November 2026
 
 Zimbabwe's government plans a single land registry for ownership, occupancy, survey and transfer records, the Herald reported on 30 November 2026. It would rest on a national electronic cadastre due to launch in the first quarter of 2027. The lands minister also announced a new land policy.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Statutory Instrument 76 of 2025 on securitised deeds</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Conveyancers Face February Deadline as Deeds Office Goes Digital](https://www.263chat.com/conveyancers-face-february-deadline-as-deeds-office-goes-digital/)** — 263Chat, 27 December 2026
+
+Zimbabwe's Deeds Office will stop taking paper applications for property transfers, bond registrations and some related filings from 1 February 2027. Conveyancers must submit them through the Digital Land Administration Platform.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Deeds office sets deadline for physical document submission](https://www.heraldonline.co.zw/deeds-office-sets-deadline-for-physical-document-submission/)** — The Herald (Zimbabwe), 28 December 2026
+
+Zimbabwe's Deeds Office will stop accepting paper applications for deed transfers, bond registration and caveats from 1 February 2027. These will go through the Digital Land Administration Platform instead.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Sectoral management information systems — News, November – December 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 subject: dpi.mis
-places: DZA; BEN; BWA; BFA; BDI; CMR; CPV; TCD; COM; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 3a5b09b282eb
+places: DZA; BEN; BWA; BFA; BDI; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 0395464ddeac
 ---
 
 # News, Nov – Dec 2026
@@ -27,6 +27,8 @@ record: 3a5b09b282eb
 <a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#comoros">Comoros</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#congo">Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -186,6 +188,34 @@ Algeria's water minister reviewed plans in December 2026 to digitise water infra
 **[Les fuites d'eau sous surveillance numérique](https://new.horizons.dz/nationale/les-fuites-deau-sous-surveillance-numerique)** — Horizons, 26 December 2026
 
 Algeria's water ministry plans to extend SCADA remote supervision across hydraulic infrastructure from 2027. New projects are to include remote control, common technical standards and stronger cybersecurity.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-Tadkik energy-sector database and ATTAD application</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[عجال يتابع رقمنة قطاع الطاقة وملفات تقنية مرتبطة بالأنابيب](https://www.aljazairalyoum.dz/%d8%b9%d8%ac%d8%a7%d9%84-%d9%8a%d8%aa%d8%a7%d8%a8%d8%b9-%d8%b1%d9%82%d9%85%d9%86%d8%a9-%d9%82%d8%b7%d8%a7%d8%b9-%d8%a7%d9%84%d8%b7%d8%a7%d9%82%d8%a9-%d9%88%d9%85%d9%84%d9%81%d8%a7%d8%aa-%d8%aa%d9%82/)** — Al Djazair Al Youm, 27 December 2026
+
+Algeria's energy minister, Mourad Adjal, chaired a meeting on 27 December 2026 to check progress on the E-Tadkik digital database and the ATTAD application. He asked for closer follow-up and for deadlines to be met.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Health patient-transfer platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزارة الصحة تعتمد التحويل الإلكتروني للمرضى بين المؤسسات الصحية](https://www.aljazairalyoum.dz/%d9%88%d8%b2%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%b5%d8%ad%d8%a9-%d8%aa%d8%b9%d8%aa%d9%85%d8%af-%d8%a7%d9%84%d8%aa%d8%ad%d9%88%d9%8a%d9%84-%d8%a7%d9%84%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a/)** — Al Djazair Al Youm, 27 December 2026
+
+Algeria's health ministry issued an instruction on 27 December 2026 on moving patients between public health establishments. Transfer requests are to go through the electronic medical record only, without paper.
 
 </div>
 
@@ -405,6 +435,20 @@ Cabo Verde's immigration authority and labour directorate signed a service-level
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sistema Integrado de Gestao Escolar (SIGE)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Educação de Jovens e Adultos passa a integrar plataforma SIGE](https://radioeducativa.gov.cv/noticias/426)** — Rádio Educativa (Cabo Verde), 28 December 2026
+
+Cabo Verde has started adding youth and adult education to its school management system, SIGE. Work began in São Vicente and Porto Novo, where teachers have been trained.
+
+</div>
+
+</div>
+
 ## Chad
 
 <div class="monthly-story" markdown="1">
@@ -432,6 +476,22 @@ Chad's technical committee on digital health met in N'Djamena on 9 November 2026
 **[DOUANES – SYNACO : vers un partenariat renforcé au service du commerce comorien](http://douane.gov.km/douane-comorienne/actualites/article.php?slug=douanes-synaco-vers-un-partenariat-renforce-au-service-du-commerce-comorien)** — Direction Générale des Douanes, Union des Comores, 13 November 2026
 
 On 13 November 2026 the Comoros customs director general, Djaanfar Salim Allaoui, received the newly elected board of the national traders' union SYNACO. He set out five commitments. They are wider use of the SYDONIA electronic manifest, home clearance for approved operators, risk-based targeting of controls, stronger post-clearance audit and a permanent consultation framework. Customs and SYNACO are to meet on the first Thursday of each month.
+
+</div>
+
+</div>
+
+## Congo
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National electronic logistics management information system (eSIGL)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CONGO : LE MINISTÈRE DE LA SANTÉ ET DE LA POPULATION RENFORCE LA FIABILITÉ DES DONNÉES SUR LA GESTION DES PRODUITS DE SANTÉ À TRAVERS UNE ÉVALUATION NATIONALE DU SYSTÈME mSUPPLY](https://sante.gouv.cg/congo-le-ministere-de-la-sante-et-de-la-population-renforce-la-fiabilite-des-donnees-sur-la-gestion-des-produits-de-sante-a-travers-une-evaluation-nationale-du-systeme-msupply/)** — Ministère de la Santé et de la Population (Congo), 26 December 2026
+
+Congo's health ministry opened a workshop on 26 December 2026 to check the stock reports produced by its Open mSupply system. The review covers 31 health facilities and 49 medicine depots. It should lead to a roadmap for giving up paper records.
 
 </div>
 
@@ -2276,6 +2336,14 @@ WHO's 2026 assessment gave Tanzania 93% for health information system maturity, 
 **[Attorney General launches digital systems and strategic documents toward the implementation of Vision 2050](https://www.oag.go.tz/news/attorney-general-launches-digital-systems-and-strategic-documents-toward-the-implementation-of-vision-2050)** — Office of the Attorney General (Tanzania), 27 November 2026
 
 Tanzania's Office of the Attorney General launched three items in Arusha on 26 November 2026. They are a Legal Sector Management Information System, an electronic library system and its 2026/27-2030/31 Strategic Plan. It also signed a memorandum of understanding with the Public Procurement Regulatory Authority. The memorandum covers oversight of public procurement.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digital shift set to reshape government legal services](https://dailynews.co.tz/digital-shift-set-to-reshape-government-legal-services/)** — Daily News (Tanzania), 26 December 2026
+
+Tanzania's Attorney General's office is training users on an 11-module system for government legal work. The office plans to keep control in-house and to consider AI only after legal files are digitised.
 
 </div>
 

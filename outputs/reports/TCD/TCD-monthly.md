@@ -1,11 +1,11 @@
 ---
 title: Chad — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: TCD
 ledger_rows: 50
 not_held: 18
-record: dfa95c8c30be
+record: f17f33c2dd9a
 ---
 
 # News, Nov – Dec 2026
@@ -120,7 +120,7 @@ Rwanda Biomedical Centre and Chad's National Institute of Public Health signed a
 
 **[Fibre optique : le Tchad renforce son maillage numérique et ouvre une liaison vers la Libye](https://lendjampost.com/fibre-optique-le-tchad-renforce-son-maillage-numerique-et-ouvre-une-liaison-vers-la-libye/)** — Le N'Djam Post, 28 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
 
-Fibre commissioned at Amdjarass and works begun on a cross-border link to Koufra, Libya.
+Chad brought fibre links into service in eastern localities at Amdjarass and began work on a line to Koufra in Libya. Both belong to the second phase of a self-financed modernisation project planning 775 km of backbone.
 
 </div>
 
@@ -738,7 +738,7 @@ Chad began drafting a National Digital Transformation Strategy on 4 November 202
 
 **[تشاد تتجه نحو ريادة الذكاء الاصطناعي بإعداد أول استراتيجية وطنية لتعزيز التحول الرقمي](https://www.alwihdainfo.com/tshd-ttjh-nhw-ryd-ldhk-lstn-y-b-dd-wl-strtyjy-wtny-lt-zyz-lthwl-lrqmy/)** — Alwihda Info, 28 December 2026
 
-Validation workshop for first AI strategy targets 30,000 jobs and a million beneficiaries by 2030.
+Chad opened a workshop on 28 December 2026 to validate its first national AI strategy, prepared with support from the Economic Commission for Africa. The strategy targets 30,000 direct jobs and one million beneficiaries by 2030.
 
 </div>
 
@@ -862,7 +862,7 @@ La Tribune Afrique reported in December 2026 on new internet routes from the Sah
 
 **[Tchad - Service universel : le ministre Haliki Choua Mahamat met le numérique à la portée des populations d'Amdjarass](https://www.alwihdainfo.com/tchad-service-universel-le-ministre-haliki-choua-mahamat-met-le-numerique-a-la-portee-des-populations-damdjarass/)** — Alwihda Info, 28 December 2026
 
-ADETIC multimedia centre at Amdjarass, first opened in 2019, returns to service.
+Chad's telecoms minister opened ADETIC's community multimedia centre in Amdjarass on 28 December 2026. The centre, first inaugurated in 2019, is back in service under the universal service programme.
 
 </div>
 

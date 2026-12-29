@@ -1,10 +1,10 @@
 ---
 title: Training and skills — News, November – December 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 subject: capacity.training
 places: DZA; AGO; BEN; BFA; BDI; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; SWZ; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 02c020f57bdd
+record: 10b70cc63ae4
 ---
 
 # News, Nov – Dec 2026
@@ -338,6 +338,20 @@ The Airtel Africa Foundation reported a new agreement to support a multimedia le
 **[Congo/Emploi : Le gouvernement lance un programme pour former un million de jeunes en cinq ans](https://www.aci.cg/congo-emploi-le-gouvernement-lance-un-programme-pour-former-un-million-de-jeunes-en-cinq-ans/)** — Agence Congolaise d'information, 3 November 2026
 
 The Congolese employment ministry presented a five-year youth skills programme in Brazzaville on 3 November 2026. It aims to train one million people aged 16 to 35 in all 15 departments. Digital trades are among the priorities, and agreements with MTN Congo were announced.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fonea and Congo Digital Services training course</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Congo/Formation : Le Fonea lance la formation de 20 jeunes aux métiers du secteur tertiaire](https://www.aci.cg/congo-formation-le-fonea-lance-la-formation-de-20-jeunes-aux-metiers-du-secteur-tertiaire/)** — Agence Congolaise d'Information, 28 December 2026
+
+Congo's employability fund, Fonea, began a six-month course on 28 December 2026 for 20 young people, with Congo Digital Services. Half the places are in web and mobile development. The two partners share the cost equally.
 
 </div>
 
@@ -1097,6 +1111,20 @@ A December 2026 article argues that African employers' demand for staff training
 **[Kenya reviews Future Ready Education Initiative to prepare schools for artificial intelligence era](https://techreviewafrica.com/news/9027/kenya-reviews-future-ready-education-initiative-to-prepare-schools-for-artificial-intelligence-era)** — Tech Review Africa, 26 December 2026
 
 Kenya's Education Ministry and the Special Envoy on Technology reviewed the Future Ready Education Initiative with partners in December 2026. The work covers readiness for AI, education data, digital infrastructure, curriculum and child safety.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Huawei DigiTruck mobile digital skills classroom</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tiaty administrator goes back to class to sharpen digital skills](https://www.the-star.co.ke/news/2026-12-26-tiaty-administrator-goes-back-to-class-to-sharpen-digital-skills)** — The Star (Kenya), 26 December 2026
+
+Some 130 residents of Tiaty, half of them women, completed a two-week digital skills course in Huawei's DigiTruck mobile classroom. Kenya's ICT ministry sponsored the training with Huawei. It covered internet safety, artificial intelligence and digital entrepreneurship.
 
 </div>
 
@@ -1878,6 +1906,20 @@ Rwanda's vocational training board sought consultants on 23 December 2026 for Sk
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mastercard Foundation Scholars Program at CMU-Africa</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mastercard Foundation Scholars Program Opens 2027 Masters Intake at Carnegie Mellon Africa in Rwanda, Final Deadline January 15](https://www.campusbusiness.com.ng/mastercard-foundation-scholars-program-opens-2027-masters-intake-at-carnegie-mellon-africa-in-rwanda-final-deadline-january-15/)** — Campus Business, 27 December 2026
+
+Carnegie Mellon University Africa in Kigali is taking applications for funded master's places under the Mastercard Foundation Scholars Program in 2027. The degrees cover information technology, electrical and computer engineering, and engineering AI. The final deadline is 15 January 2027.
+
+</div>
+
+</div>
+
 ## Sao Tome and Principe
 
 <div class="monthly-story" markdown="1">
@@ -2152,6 +2194,14 @@ South Africa's Ministry of Higher Education and Training announced that Deputy M
 **[Soweto college opens a centre for practical AI and digital training](https://techacrossafrica.com/2026/12/14/soweto-college-opens-a-centre-for-practical-ai-and-digital-training/)** — Tech Across Africa, 14 December 2026
 
 South Africa's first Google Innovation Centre opened on 4 December 2026 at a technical college campus in Soweto. It follows a March agreement between Google and the higher education department on AI and digital skills.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[South Africa looks to business partnerships to improve skills training](https://insidemetros.co.za/2026/12/27/south-africa-looks-to-business-partnerships-to-improve-skills-training/)** — Inside Metros, 27 December 2026
+
+Google has made an initial commitment of 10,000 AI or digital certificates for South African students. Three more AI laboratories are planned for 2027. They would be in the Eastern Cape, KwaZulu-Natal and Limpopo.
 
 </div>
 

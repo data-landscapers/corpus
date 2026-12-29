@@ -1,11 +1,11 @@
 ---
 title: South Sudan — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: SSD
 ledger_rows: 33
 not_held: 9
-record: 48614a0a8e5d
+record: cc6821c22f10
 ---
 
 # News, Nov – Dec 2026
@@ -128,7 +128,7 @@ The CIVICUS Monitor downgraded South Sudan's civic space rating from Repressed t
 
 **[Human Rights Advisory on South Sudan's February 2027 Hybrid Digital General Elections](https://thedawn.com.ss/?p=1880)** — The Dawn, 28 December 2026
 
-Rights commission warns digital campaigns for February 2027 polls may exclude the poor and offline.
+South Sudan's Human Rights Commission supports the hybrid digital elections set for 11 February 2027. Its advisory warns that campaigning through media and the internet may exclude poor and rural voters, people with disabilities and women.
 
 </div>
 
@@ -634,7 +634,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[Zimbabwe, Sudan and six other African countries may need a US licence for AI chips](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/)** — Innovation Village, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ERI/ERI-monthly.html" title="ERI">Eritrea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a>
 
-Eight African arms-embargo states' firms would need licences to rent AI chips by cloud once rules follow signing.
+Congress has passed an export bill that would require firms from eight African countries under US arms embargoes to hold a licence to rent advanced AI chips. President Trump said on 24 December that he would sign it. Commerce Department rules would follow within 60 days of enactment.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Libya — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: LBY
 ledger_rows: 72
 not_held: 3
-record: 6f88f2d855b5
+record: 22cb4ee2b976
 ---
 
 # News, Nov – Dec 2026
@@ -282,7 +282,7 @@ The municipality of Ghat in Libya announced on 11 December 2026 that a new fibre
 
 **[Fibre optique : le Tchad renforce son maillage numérique et ouvre une liaison vers la Libye](https://lendjampost.com/fibre-optique-le-tchad-renforce-son-maillage-numerique-et-ouvre-une-liaison-vers-la-libye/)** — Le N'Djam Post, 28 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
 
-Fibre commissioned at Amdjarass and works begun on a cross-border link to Koufra, Libya.
+Chad brought fibre links into service in eastern localities at Amdjarass and began work on a line to Koufra in Libya. Both belong to the second phase of a self-financed modernisation project planning 775 km of backbone.
 
 </div>
 
@@ -578,7 +578,7 @@ Masarat FinTech says more than 2.5 million Libyan bank customers can now use its
 
 **[بريد ليبيا يطلق خدمات رقمية وطابعاً بريدياً خلال منتداه الثاني للتحول الرقمي](https://lana.gov.ly/post.php?id=373143&lang=ar)** — Libyan News Agency (LANA), 28 December 2026
 
-Wallet, national address platform, parcel tracking and courier app launched in Tripoli.
+Libya Post launched a financial wallet and a national address platform. It also launched parcel tracking and an app for delivery staff.
 
 </div>
 
@@ -984,7 +984,7 @@ Tripoli's security directorate reviewed preparations for Aman, a platform for ac
 
 **[أمن طرابلس تعلن عن قرب إطلاق منصة (آمن ..صور وأبعث) لربط المواطن بالخدمات الأمنية عبر الهاتف](https://lana.gov.ly/post.php?id=373133&lang=ar)** — Libyan News Agency (LANA), 28 December 2026
 
-Bilingual Android and iOS app for reports, emergency help and traffic fines announced as coming soon.
+Tripoli's security directorate says it will soon launch Aman, a mobile app in Arabic and English for Android and iOS. Residents will be able to file reports with photographs, request emergency help and check traffic offences.
 
 </div>
 
@@ -998,7 +998,7 @@ Bilingual Android and iOS app for reports, emergency help and traffic fines anno
 
 **[مصلحة الضرائب تستعرض تطور منظومتها الرقمية](https://www.lananews.com/ar/?p=523256)** — Al-Anba Libya, 27 December 2026
 
-E-documents up from 2,117 (2024) to 112,501 (2026 to date); legal basis for e-signature and tax ID still missing.
+Libya's Tax Authority reported 112,501 electronic documents in 2026 up to its presentation in December, against 2,117 in 2024. Its director general said electronic signature, a single tax identifier and legal standing for electronic certificates are still needed.
 
 </div>
 
@@ -1288,7 +1288,7 @@ The US Senate passed the Export Controls Modernization Act on 20 December 2026. 
 
 **[Zimbabwe, Sudan and six other African countries may need a US licence for AI chips](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/)** — Innovation Village, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ERI/ERI-monthly.html" title="ERI">Eritrea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a>
 
-Eight African arms-embargo states' firms would need licences to rent AI chips by cloud once rules follow signing.
+Congress has passed an export bill that would require firms from eight African countries under US arms embargoes to hold a licence to rent advanced AI chips. President Trump said on 24 December that he would sign it. Commerce Department rules would follow within 60 days of enactment.
 
 </div>
 

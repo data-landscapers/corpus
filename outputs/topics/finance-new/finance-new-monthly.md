@@ -1,10 +1,10 @@
 ---
 title: New investments — News, November – December 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 subject: finance.new
 places: DZA; AGO; BEN; BFA; BDI; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; SWZ; ETH; GMB; KEN; LSO; MDG; MWI; MLI; MRT; MAR; MOZ; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA
-record: d29431c8c9b5
+record: 07f50047c268
 ---
 
 # News, Nov – Dec 2026
@@ -1052,6 +1052,14 @@ Rwandan MPs approved an African Development Fund loan of 18 million units of acc
 **[What to know as MPs approve Rwf103bn for volcano communities, Rwf43.6bn for health project](https://www.newtimes.co.rw/article/40936/news/tourism/what-to-know-as-mps-approve-rwf103bn-for-volcano-communities-rwf436bn-for-health-project)** — The New Times, 3 December 2026
 
 Rwanda's Chamber of Deputies approved loan agreements on 3 December 2026. Two fund the second phase of an e-health and biomedical engineering centre. A separate European Investment Bank loan of €65 million is for flood and erosion protection in the north.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Inside Phase II of Rwanda's biomedical engineering project](https://www.newtimes.co.rw/article/41508/news/health/inside-phase-ii-of-rwandas-biomedical-engineering-project)** — The New Times, 26 December 2026
+
+Rwanda published two loans in its Official Gazette on 23 December 2026 to fund the second phase of its Centre of Excellence in Biomedical Engineering and e-Health. The New Times set out what the phase involves.
 
 </div>
 

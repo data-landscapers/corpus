@@ -1,11 +1,11 @@
 ---
 title: Sierra Leone — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: SLE
 ledger_rows: 62
 not_held: 3
-record: 6d201c7f7b93
+record: 00998d15364c
 ---
 
 # News, Nov – Dec 2026
@@ -388,7 +388,7 @@ UNDP posted a request for proposals on the UN Global Marketplace in early Decemb
 
 **[Auditor-General's Report on the Accounts of Sierra Leone 2025](https://website.auditservice.gov.sl/wp-content/uploads/2026/12/Auditor-Generals-Report-on-the-Accounts-of-Sierra-Leone-2025.pdf)** — Audit Service Sierra Leone, 23 December 2026
 
-Sierra Leone's 2025 audit report, with information-systems audits of ASYCUDA, ITAS and IFMIS.
+Sierra Leone's Auditor-General issued the report on the 2025 public accounts in December 2026. It includes a chapter on information-systems audits, covering the ASYCUDA customs, ITAS tax and IFMIS financial management systems.
 
 </div>
 
@@ -396,7 +396,7 @@ Sierra Leone's 2025 audit report, with information-systems audits of ASYCUDA, IT
 
 **[Audit Uncovers US$114m in Untracked Customs Debts](https://sierraloaded.sl/news/audit-uncovers-untracked-customs-debts/)** — SierraLoaded, 27 December 2026
 
-Auditors fault IFMIS, ITAS and ASYCUDA; 334 payroll employees share bank accounts.
+Sierra Leone's 2025 Auditor-General's report found US$114.27m of importer debts managed by hand, outside the customs computer system. It also faulted controls on the financial management and tax systems. The audit found 334 employees sharing bank accounts.
 
 </div>
 

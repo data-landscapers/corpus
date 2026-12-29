@@ -1,11 +1,11 @@
 ---
 title: Malawi — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: MWI
 ledger_rows: 84
 not_held: 27
-record: afc784398e68
+record: 8eb7621f8caf
 ---
 
 # News, Nov – Dec 2026
@@ -114,7 +114,7 @@ Malawi's road traffic directorate has impounded a Sky e-Ride electric vehicle fo
 
 **[2026/2027: A YEAR OF IMPACT FOR MACRA](https://www.malawivoice.com/2026/12/27/2026-2027-a-year-of-impact-for-macra/)** — Malawi Voice, 27 December 2026
 
-Regulator's 2026 review: K22bn dividend, 3,300 microwave links, 75 school ICT labs near completion.
+Malawi's communications regulator, MACRA, reported a K22 billion dividend to government in its review of 2026. It also cited work begun on a 100-tower coverage project and 75 school ICT laboratories close to completion.
 
 </div>
 
@@ -322,7 +322,7 @@ SES, the satellite operator, plans to connect 30 schools in Malawi, Burundi, Zam
 
 **[Initial Project Information Document: Digital Malawi Acceleration Project (P505095), Additional Financing 1](https://documents.worldbank.org/curated/en/099112026094035209/pdf/P505095-8f929f80-0452-498e-9c16-79247aa143f8.pdf)** — World Bank, 20 November 2026
 
-World Bank initial PID, 20 November 2026: a proposed US$70m IDA credit to extend Digital Malawi.
+A World Bank project document of 20 November 2026 proposes US$70 million in additional IDA financing for the Digital Malawi Acceleration Project. It would bring total funding to US$140 million. The project's first phase was approved at US$70 million against an appraisal of US$150 million.
 
 </div>
 
@@ -330,7 +330,7 @@ World Bank initial PID, 20 November 2026: a proposed US$70m IDA credit to extend
 
 **[Updated Project Information Document: Digital Malawi Acceleration Project (DMAP) (P505095), Additional Financing Request 1](https://documents1.worldbank.org/curated/en/099120926063587420/pdf/P505095-5ee41405-43b2-4deb-b09b-96a01b22effa.pdf)** — World Bank, 9 December 2026
 
-World Bank updated PID, 9 December 2026: the US$70m Digital Malawi top-up shown as an IDA grant.
+The World Bank's updated project document of 9 December 2026 sets out US$70m of additional financing for the Digital Malawi Acceleration Project, shown as an IDA grant. It would connect 500 more government sites and 2,000 schools.
 
 </div>
 
@@ -338,7 +338,7 @@ World Bank updated PID, 9 December 2026: the US$70m Digital Malawi top-up shown 
 
 **[World Bank project record P520244: Digital Malawi Acceleration Project, approved 23 December 2026](https://projects.worldbank.org/en/projects-operations/project-detail/P520244)** — World Bank, 23 December 2026
 
-World Bank record: US$70m IDA commitment for Digital Malawi additional financing, approved 2026-12-23.
+The World Bank approved additional financing for the Digital Malawi Acceleration Project on 23 December 2026. The project record shows an IDA commitment of US$70 million.
 
 </div>
 
@@ -410,7 +410,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[Malawi: another $70 million to restore deferred digital investments](https://www.bifinances.com/en/actualites/malawi-dmap-additional-digital-financing-20261223)** — BiFinances, 27 December 2026
 
-IDA US$70m additional financing approved 23 December 2026 for 2,000 schools and 500 government sites.
+The World Bank approved US$70m of additional financing for Malawi's digital acceleration project on 23 December 2026. It restores deferred plans to connect 2,000 schools and 500 government sites. A preparatory document envisaged a credit, whereas the first US$70m was a grant.
 
 </div>
 
@@ -1012,7 +1012,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Immigration promises better services in 2027](https://malawi24.com/2026/12/28/immigration-promises-better-services-in-2027/)** — Malawi24, 28 December 2026
 
-Director General pledges to end passport queues by end-2027; says 100,000 booklets a year is too few.
+Malawi's immigration chief has pledged to end passport queues by the end of 2027. The supplier contract covers about 100,000 booklets a year. He said it is too small for the backlog and is under review.
 
 </div>
 

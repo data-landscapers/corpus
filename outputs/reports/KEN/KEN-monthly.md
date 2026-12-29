@@ -1,11 +1,11 @@
 ---
 title: Kenya — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: KEN
 ledger_rows: 251
 not_held: 5
-record: 8f3cb8c3720d
+record: 71eabffdc358
 ---
 
 # News, Nov – Dec 2026
@@ -670,7 +670,7 @@ In an opinion piece in the Daily Nation on 16 December 2026, France's ambassador
 
 **[Betika, Odibets Face Probe Over Subscriber Data Theft](https://www.thenewsbooth.co.ke/article/betika-odibets-face-probe-over-subscriber-data-theft)** — The News Booth, 28 December 2026
 
-High Court gives Kenya gambling regulator 60 days to rule on betting firms' alleged use of stolen subscriber data.
+Kenya's High Court ordered the Gambling Regulatory Authority to investigate complaints about subscriber data at Betika, Odibets and Kwikbet. The regulator must rule within 60 days, and the case returns on 3 March 2027.
 
 </div>
 
@@ -948,7 +948,7 @@ TechAfrica News reports that almost no African country runs cell broadcast as a 
 
 **[Jurisdictions committed to implement the Crypto-Asset Reporting Framework (CARF)](https://www.oecd.org/content/dam/oecd/en/networks/global-forum-tax-transparency/commitments-carf.pdf)** — OECD Global Forum on Transparency and Exchange of Information for Tax Purposes, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-Global Forum list of CARF first exchanges: South Africa and Uganda 2027; Kenya, Nigeria, Mauritius, Seychelles 2028.
+The OECD Global Forum's list, updated on 15 December 2026, gives South Africa and Uganda 2027 for first crypto-asset tax exchanges. Kenya, Nigeria, Mauritius and Seychelles are listed for 2028.
 
 </div>
 
@@ -956,7 +956,7 @@ Global Forum list of CARF first exchanges: South Africa and Uganda 2027; Kenya, 
 
 **[Crypto tax authorities to start sharing 2026 trading records in 2027](https://crypto.news/79-jurisdictions-share-crypto-tax-data-2027/)** — crypto.news, 27 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
-Uganda and South Africa due to exchange crypto tax data in 2027, Kenya in 2028, per OECD list.
+The OECD commitment list has Uganda and South Africa starting to exchange crypto-asset tax data in 2027, covering 2026 transactions. Kenya is scheduled to follow in 2028.
 
 </div>
 
@@ -1526,7 +1526,7 @@ Kenya Power and the technology providers' association TESPOK announced a partner
 
 **[Kenyan telcos sell bulk internet abroad as mobile phone growth cools at home](https://techcabal.com/2026/12/28/kenyan-telcos-sell-bulk-internet-abroad/)** — TechCabal, 28 December 2026
 
-CA data: cross-border capacity sales up 9.2% in Q3 2026; Telkom Kenya holds almost half of international supply.
+Kenyan operators sold 9.2% more international internet capacity across borders in the quarter to September 2026. TechCabal, citing the Communications Authority, links the rise to new submarine cable capacity at Airtel Kenya and Telkom Kenya.
 
 </div>
 
@@ -1540,7 +1540,7 @@ CA data: cross-border capacity sales up 9.2% in Q3 2026; Telkom Kenya holds almo
 
 **[5G, fibre, satellite race heats up as data demand rises](https://www.businessdailyafrica.com/bd/corporate/technology/5g-fibre-satellite-race-heats-up-as-data-demand-rises-11263124)** — Business Daily, 28 December 2026
 
-Safaricom nears 1,900 5G sites and weighs Starlink links; 5G users averaged 60.8GB a quarter against 15.3GB on 4G.
+Kenya had 2.3 million 5G subscriptions in September 2026, against 50.5 million on 4G. Safaricom says it has close to 1,900 5G sites. Its 5G users averaged 60.8GB of data in the quarter, compared with 15.3GB on 4G.
 
 </div>
 
@@ -4184,7 +4184,7 @@ Kenya's Education Ministry and the Special Envoy on Technology reviewed the Futu
 
 **[Tiaty administrator goes back to class to sharpen digital skills](https://www.the-star.co.ke/news/2026-12-26-tiaty-administrator-goes-back-to-class-to-sharpen-digital-skills)** — The Star (Kenya), 26 December 2026
 
-130 graduates, half women, from a two-week course in a solar-powered mobile classroom; call for a permanent hub.
+Some 130 residents of Tiaty, half of them women, completed a two-week digital skills course in Huawei's DigiTruck mobile classroom. Kenya's ICT ministry sponsored the training with Huawei. It covered internet safety, artificial intelligence and digital entrepreneurship.
 
 </div>
 

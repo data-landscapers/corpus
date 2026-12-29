@@ -1,10 +1,10 @@
 ---
 title: Regional collaboration — News, November – December 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 subject: gov.regional
 places: DZA; BEN; BWA; BFA; BDI; CMR; CAF; TCD; COM; COG; CIV; DJI; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TUN; UGA; ZMB; ZWE
-record: f85481ecfdd4
+record: 1aea0b70756b
 ---
 
 # News, Nov – Dec 2026
@@ -426,6 +426,20 @@ Chad's telecoms minister, Haliki Choua Mahamat, met Rwanda's ICT minister at ITU
 **[Rwanda and Chad sign health cooperation agreement following exchanges in digital health and disease surveillance](https://radiotv10.rw/en/rwanda-and-chad-sign-health-cooperation-agreement-following-exchanges-in-digital-health-and-disease-surveillance/)** — RADIOTV10, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
 Rwanda Biomedical Centre and Chad's National Institute of Public Health signed a memorandum by videoconference on 17 December 2026. It covers digital health, disease surveillance, research and capacity building.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fibre interconnection with Libya</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fibre optique : le Tchad renforce son maillage numérique et ouvre une liaison vers la Libye](https://lendjampost.com/fibre-optique-le-tchad-renforce-son-maillage-numerique-et-ouvre-une-liaison-vers-la-libye/)** — Le N'Djam Post, 28 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
+
+Chad brought fibre links into service in eastern localities at Amdjarass and began work on a line to Koufra in Libya. Both belong to the second phase of a self-financed modernisation project planning 775 km of backbone.
 
 </div>
 

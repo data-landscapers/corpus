@@ -1,10 +1,10 @@
 ---
 title: Digital Identity and CRVS — News, November – December 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 subject: dpi.id
-places: AGO; BEN; BWA; BFA; CPV; COM; COG; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 932b315ceaaf
+places: AGO; BEN; BWA; BFA; CPV; COM; COG; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MAR; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 68a293712e1c
 ---
 
 # News, Nov – Dec 2026
@@ -55,6 +55,8 @@ record: 932b315ceaaf
 <a href="#mali">Mali</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritania">Mauritania</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mozambique">Mozambique</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -1055,6 +1057,7 @@ Some Malawian banks are refusing the Nzika digital ID wallet, Zodiak Online repo
 
 </div>
 
+
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Elephant Bet identity and age verification against the national register</p>
@@ -1110,6 +1113,24 @@ Securiport said on 16 December 2026 that Mali had extended its contract for avia
 **[Economic inclusion in Mauritania](https://reliefweb.int/attachments/2f094836-9a8d-55f7-ada8-d40d22df0fcd/UNHCR%20Mauritania%20-%20Economic%20Inclusion%20Factsheet.pdf)** — UNHCR, 1 November 2026
 
 A UNHCR factsheet of November 2026 says 68% of refugees in Mauritania use no formal financial service. Without a national identification number they cannot open a bank or mobile money account, or obtain a SIM card. The central bank first cited the refugee card as acceptable identification in December 2025.
+
+</div>
+
+</div>
+
+## Morocco
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mon e-ID digital identity application</p>
+
+
+
+<div class="bulletin-item" markdown="1">
+
+**[491 ألف عملية مصادقة ناجحة.. لقجع يدافع عن “هويتي الرقمية” رغم صعوبات ولوج المتقاعدين لملفاتهم](https://al3omk.com/1222962.html)** — Al3omk, 28 December 2026
+
+Morocco's finance minister defended the Hoyati identity app for pension members who struggle with access. He reported more than 491,000 successful authentications on CDG provident platforms.
 
 </div>
 

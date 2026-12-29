@@ -1,11 +1,11 @@
 ---
 title: Seychelles — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: SYC
 ledger_rows: 52
 not_held: 6
-record: 89d8d00f6795
+record: 69bdffdb96bc
 ---
 
 # News, Nov – Dec 2026
@@ -58,7 +58,7 @@ Seychelles' 2027 budget estimates propose SCR 186.4 million for the Department o
 
 **[Seychelles Digital and AI Strategy 2026-2031](https://ict.gov.sc/documents/Policies/Seychelles%20Digital%20and%20AI%20Strategy%202026-2031.pdf)** — Department of ICT, Seychelles, 15 December 2026
 
-Seychelles' Cabinet-approved digital and AI strategy to 2031: connectivity, smart government, digital economy.
+Seychelles has published its Digital and AI Strategy 2026-2031, which Cabinet approved on 28 October 2026. It covers connectivity, smart government and the digital economy, with the stated aim of a Smart Island Nation.
 
 </div>
 
@@ -74,7 +74,7 @@ Seychelles launched its Digital and Artificial Intelligence Strategy 2026-2031 i
 
 **[Seychelles Sets Out to Get Nearly Everyone Online by 2031](https://www.ecofinagency.com/news-digital/2112-62044-seychelles-sets-out-to-get-nearly-everyone-online-by-2031)** — Ecofin Agency, 21 December 2026
 
-Strategy targets: 95% online by 2031 (88% in 2024), USD 15m for connectivity, inter-island fibre by 2028.
+Seychelles wants more than 95% of its people online by 2031, against 88% in 2024. Its new digital strategy puts connectivity needs at US$15 million and plans a fibre link between Mahé, Praslin and La Digue by 2028. It also aims to offer at least 90% of public services fully online by 2031.
 
 </div>
 
@@ -228,7 +228,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Jurisdictions committed to implement the Crypto-Asset Reporting Framework (CARF)](https://www.oecd.org/content/dam/oecd/en/networks/global-forum-tax-transparency/commitments-carf.pdf)** — OECD Global Forum on Transparency and Exchange of Information for Tax Purposes, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-Global Forum list of CARF first exchanges: South Africa and Uganda 2027; Kenya, Nigeria, Mauritius, Seychelles 2028.
+The OECD Global Forum's list, updated on 15 December 2026, gives South Africa and Uganda 2027 for first crypto-asset tax exchanges. Kenya, Nigeria, Mauritius and Seychelles are listed for 2028.
 
 </div>
 
@@ -684,7 +684,7 @@ Seychelles' finance ministry published what it calls the country's first Citizen
 
 **[Seychelles approves VAT e-invoicing legislative proposals](https://www.vatcalc.com/seychelles/seychelles-steps-up-real-time-vat-e-invoicing-preparations/)** — VATCalc, 27 December 2026
 
-Cabinet backs legal basis for real-time VAT e-invoicing; new start date not yet announced.
+Seychelles' Cabinet approved amendments to the VAT Act on 16 December 2026 to give electronic invoicing a legal basis. The government had aimed to introduce it in the second half of 2026 and has not announced a new date.
 
 </div>
 

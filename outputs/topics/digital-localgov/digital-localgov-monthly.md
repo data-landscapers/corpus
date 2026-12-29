@@ -1,10 +1,10 @@
 ---
 title: Digitalisation of sub-national government — News, November – December 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 subject: digital.localgov
 places: AGO; BEN; BFA; BDI; CMR; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; GIN; KEN; MDG; MWI; MLI; MRT; MAR; MOZ; NAM; NGA; SOM; ZAF; SDN; UGA
-record: 4a2d52ed43a2
+record: 431961d0bf5e
 ---
 
 # News, Nov – Dec 2026
@@ -910,6 +910,20 @@ Somalia's Accountant General said a unified system for managing Federal Member S
 **[Galmudug Launches eBusiness System to Streamline Business Registration and Licensing](https://sonna.so/en/article/Galmudug-Launches-eBusiness-System-to-Streamline-Business-Registration-and-Licensing)** — SONNA, 5 December 2026
 
 The leader of Somalia's Galmudug State launched an electronic business registration and licensing system in Dhusamareb, reported by SONNA on 5 December 2026. It creates an official database of businesses operating in the state. The federal commerce minister attended, and the state is also implementing an investment law.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Galmudug taxpayer database and digital district revenue records</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Galmudug to Rank Districts on Revenue and Services](https://www.dawan.africa/news/galmudug-to-rank-districts-on-revenue-and-services)** — Dawan Africa, 27 December 2026
+
+Galmudug plans to assess its districts on revenue and services, and those that fall short risk losing district status. Its leader, Liban Ahmed Hassan, asked on 27 December 2026 for collections to be recorded and managed digitally. The finance ministry is expected to enter taxpayers into a database.
 
 </div>
 

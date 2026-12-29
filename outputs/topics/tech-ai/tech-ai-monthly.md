@@ -1,10 +1,10 @@
 ---
 title: AI — News, November – December 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 subject: tech.ai
 places: DZA; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 115cde8297b4
+record: e53f958f0523
 ---
 
 # News, Nov – Dec 2026
@@ -472,6 +472,14 @@ Chad began drafting a National Digital Transformation Strategy on 4 November 202
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[تشاد تتجه نحو ريادة الذكاء الاصطناعي بإعداد أول استراتيجية وطنية لتعزيز التحول الرقمي](https://www.alwihdainfo.com/tshd-ttjh-nhw-ryd-ldhk-lstn-y-b-dd-wl-strtyjy-wtny-lt-zyz-lthwl-lrqmy/)** — Alwihda Info, 28 December 2026
+
+Chad opened a workshop on 28 December 2026 to validate its first national AI strategy, prepared with support from the Economic Commission for Africa. The strategy targets 30,000 direct jobs and one million beneficiaries by 2030.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -809,7 +817,7 @@ An Egyptian parliamentary committee has approved a proposal to study an AI platf
 
 **[وزير الخارجية يعقد الاجتماع الأول لمجموعة العمل المعنية بملف الذكاء الاصطناعي](https://www.youm7.com/story/2026/12/27/وزير-الخارجية-يعقد-الاجتماع-الأول-لمجموعة-العمل-المعنية-بملف-الذكاء/7670927)** — Youm7, 27 December 2026
 
-Egypt's foreign ministry held the first meeting of its artificial intelligence working group on 27 December 2026. The group is to build a single institutional position and train diplomats on AI governance, data protection and digital sovereignty.
+Egypt's foreign ministry held the first meeting of its artificial intelligence working group on 27 December 2026. The group is to build a single institutional position and train diplomats in AI policy and its applications.
 
 </div>
 
@@ -1122,6 +1130,20 @@ A TechTrends Africa explainer reviews AI image tools that spot crop disease from
 **[Peace Council seeks AI tool against hate speech before 2028 polls](https://newsghana.com.gh/peace-council-ai-hate-speech-2028/)** — NewsGhana, 24 December 2026
 
 Ghana's National Peace Council said it is talking to an unnamed US university about an AI tool against hate speech on social media. It wants the tool before the 2028 elections.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI identification of gold deposits for small- and medium-scale mining</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI to help identify gold deposits, regulate mining – Kwakye Ofosu](https://www.citinewsroom.com/2026/12/ai-to-help-identify-gold-deposits-regulate-mining-kwakye-ofosu/)** — Citi Newsroom, 28 December 2026
+
+Ghana's government is considering artificial intelligence to locate gold deposits and regulate small and medium-scale mining. Minister of State Felix Kwakye Ofosu presented it as a proposal against the random digging by illegal miners that damages land.
 
 </div>
 

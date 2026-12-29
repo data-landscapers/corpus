@@ -1,10 +1,10 @@
 ---
 title: Data Storage — News, November – December 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 subject: infra.store
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; COM; COD; EGY; SWZ; ETH; GHA; KEN; LSO; MUS; MAR; MOZ; NGA; SEN; SYC; ZAF; SDN; TZA; TGO
-record: e5e905a1b664
+record: c5e533c4bf4b
 ---
 
 # News, Nov – Dec 2026
@@ -646,6 +646,20 @@ Mauritius Telecom's chief executive, Veemal Gungadin, told L'Express on 4 Decemb
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Emtel GPU compute service (ai.emtel.com)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Accord sur le Mauritius Africa-Asia Cable - MT et Emtel : faire de Maurice le hub numérique de l’Afrique](https://defimedia.info/accord-sur-le-mauritius-africa-asia-cable-mt-et-emtel-faire-de-maurice-le-hub-numerique-de-lafrique)** — Le Défi Media, 28 December 2026
+
+Mauritius Telecom and Emtel, equal partners with Google's support in the new Mauritius Africa-Asia Cable, want the island to become a digital hub for Africa. Their next steps include technical planning, studies and permits.
+
+</div>
+
+</div>
+
 ## Morocco
 
 <div class="monthly-story" markdown="1">
@@ -803,6 +817,36 @@ Nigeria's National Digital Cloud Policy designates the Egbin site for a national
 **[Kasi Cloud builds $250m, 100MW data centre in Lagos to anchor Nigeria's AI ambitions](https://technext24.com/reviews/kasi-cloud-100mw-lagos-data-centre/)** — Technext24, 18 December 2026
 
 Kasi Cloud expects its LOS1 data centre in Lagos to begin initial operations in the first quarter of 2027. It will start with 5.2 to 5.4 megawatts, on a campus planned for up to 100 megawatts.
+
+</div>
+
+</div>
+
+
+
+
+
+
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nigeria Digital Infrastructure Coalition</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fifteen Nigerian cloud providers close ranks to challenge foreign infrastructure dominance](https://businessday.ng/technology/article/fifteen-nigerian-cloud-providers-close-ranks-to-challenge-foreign-infrastructure-dominance/)** — BusinessDay (Nigeria), 28 December 2026
+
+Fifteen Nigerian data centre and cloud providers have formed a coalition to compete for financial institutions' business. They are responding to the central bank's payment data localisation rule, which takes effect on 1 January 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria’s data centres form coalition before January 1 CBN deadline](https://techcabal.com/2026/12/28/nigeria-data-centres-coalition-deadline/)** — TechCabal, 28 December 2026
+
+Data centre and cloud providers in Nigeria have formed a 15-member coalition. It aims to support financial institutions ahead of the central bank's 1 January 2027 deadline to store payment data locally.
 
 </div>
 

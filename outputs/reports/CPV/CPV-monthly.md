@@ -1,11 +1,11 @@
 ---
 title: Cape Verde — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: CPV
 ledger_rows: 43
 not_held: 19
-record: 24f2f087d039
+record: 2b6cd13382db
 ---
 
 # News, Nov – Dec 2026
@@ -508,7 +508,7 @@ Cabo Verde's immigration authority and labour directorate signed a service-level
 
 **[Educação de Jovens e Adultos passa a integrar plataforma SIGE](https://radioeducativa.gov.cv/noticias/426)** — Rádio Educativa (Cabo Verde), 28 December 2026
 
-Adult education joins the school management system, starting in São Vicente and Porto Novo with 13 teachers.
+Cabo Verde has started adding youth and adult education to its school management system, SIGE. Work began in São Vicente and Porto Novo, where teachers have been trained.
 
 </div>
 

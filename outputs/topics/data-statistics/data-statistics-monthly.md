@@ -1,10 +1,10 @@
 ---
 title: National statistics — News, November – December 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 subject: data.statistics
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; GNQ; SWZ; ETH; GAB; GHA; GIN; LSO; LBY; MDG; MWI; MLI; MRT; MOZ; NAM; NER; NGA; STP; SEN; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
-record: 3cadfbda4378
+record: 18b6045451a7
 ---
 
 # News, Nov – Dec 2026
@@ -1224,6 +1224,14 @@ Zambia launched a public website for its digital verbal autopsy system on 10 Dec
 **[Governor's Remarks at the Signing Ceremony of the BoPSC MoU](https://www.publicnow.com/view/4E58C6528F548F34891C6F395DE5F6AF7C1E74CF?1797925611=)** — Bank of Zambia, 22 December 2026
 
 The Bank of Zambia and partner institutions signed an agreement in December 2026 on sharing balance of payments data. It provides for quarterly reconciliation, with the central bank as secretariat.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zambia Formalizes Data Sharing to Improve Balance-of-Payments Statistics](https://www.ecofinagency.com/news-services/2812-62135-zambia-formalizes-data-sharing-to-improve-balance-of-payments-statistics)** — Ecofin Agency, 28 December 2026
+
+The Bank of Zambia and nine other institutions signed a data-sharing agreement on 21 December 2026 for balance-of-payments statistics. They will meet quarterly to reconcile and check figures.
 
 </div>
 

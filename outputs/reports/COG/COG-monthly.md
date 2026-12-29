@@ -1,11 +1,11 @@
 ---
 title: Congo — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: COG
 ledger_rows: 39
 not_held: 6
-record: 8a13772111fb
+record: 207c9c5203eb
 ---
 
 # News, Nov – Dec 2026
@@ -460,7 +460,7 @@ Congo launched an online national register of movable securities on 22 December 
 
 **[CONGO : LE MINISTÈRE DE LA SANTÉ ET DE LA POPULATION RENFORCE LA FIABILITÉ DES DONNÉES SUR LA GESTION DES PRODUITS DE SANTÉ À TRAVERS UNE ÉVALUATION NATIONALE DU SYSTÈME mSUPPLY](https://sante.gouv.cg/congo-le-ministere-de-la-sante-et-de-la-population-renforce-la-fiabilite-des-donnees-sur-la-gestion-des-produits-de-sante-a-travers-une-evaluation-nationale-du-systeme-msupply/)** — Ministère de la Santé et de la Population (Congo), 26 December 2026
 
-National check of mSupply stock data at 31 facilities; roadmap to drop paper records.
+Congo's health ministry opened a workshop on 26 December 2026 to check the stock reports produced by its Open mSupply system. The review covers 31 health facilities and 49 medicine depots. It should lead to a roadmap for giving up paper records.
 
 </div>
 
@@ -668,7 +668,7 @@ The Congolese employment ministry presented a five-year youth skills programme i
 
 **[Congo/Formation : Le Fonea lance la formation de 20 jeunes aux métiers du secteur tertiaire](https://www.aci.cg/congo-formation-le-fonea-lance-la-formation-de-20-jeunes-aux-metiers-du-secteur-tertiaire/)** — Agence Congolaise d'Information, 28 December 2026
 
-Six-month course for 20 young Congolese, half in web and mobile development; co-funded with Congo Digital Services.
+Congo's employability fund, Fonea, began a six-month course on 28 December 2026 for 20 young people, with Congo Digital Services. Half the places are in web and mobile development. The two partners share the cost equally.
 
 </div>
 

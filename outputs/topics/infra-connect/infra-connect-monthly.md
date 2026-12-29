@@ -1,10 +1,10 @@
 ---
 title: Connectivity — News, November – December 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 subject: infra.connect
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: d7c5e1f8ee7f
+record: cfa0e0b4e5ec
 ---
 
 # News, Nov – Dec 2026
@@ -482,6 +482,20 @@ Burkina Faso's communications regulator, ARCEP, opened a consultation on whether
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Reported state takeover of Telecel Faso</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina Faso : Telecel Faso bientôt dans l’escarcelle de l’État ?](https://www.financialafrik.com/2026/12/28/burkina-faso-telecel-faso-reprise-etat-planor-afrique/)** — Financial Afrik, 28 December 2026
+
+Burkina Faso's state is reportedly close to taking over Telecel Faso, the third mobile operator, from the heirs of Planor Afrique. Financial Afrik reports heavy supplier debts and Huawei's interests in the background. The report is unconfirmed.
+
+</div>
+
+</div>
+
 ## Cameroon
 
 <div class="monthly-story" markdown="1">
@@ -917,6 +931,14 @@ DR Congo had 77 million active mobile subscriptions in the second quarter of 202
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[RD Congo : le gouvernement ambitionne 3 000 sites télécoms en zones rurales d’ici 2030](https://www.wearetech.africa/fr/fils/actualites/telecom/rd-congo-le-gouvernement-ambitionne-3-000-sites-telecoms-en-zones-rurales-d-ici-2030)** — We Are Tech Africa, 28 December 2026
+
+The Democratic Republic of Congo aims to build 3,000 rural connectivity sites and 100 community digital centres by 2030. A 40-site pilot has begun, funded through the universal service fund.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1348,6 +1370,14 @@ Ethio telecom announced 4G LTE-Advanced service in 12 more southern and south-we
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Ethio telecom extends 4G LTE-advance connectivity to 18 more Ethiopian towns](https://techreviewafrica.com/news/9062/ethio-telecom-extends-4g-lte-advance-connectivity-to-18-more-ethiopian-towns)** — Tech Review Africa, 28 December 2026
+
+Ethio telecom has extended 4G LTE-Advanced to 18 more towns in Oromia, including Mojo, Sebeta and Woliso. Its 2026/27 plan aims to raise 4G population coverage from 82.23% to 95%.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1516,6 +1546,14 @@ Ghana's communications regulator is holding back MTN's outage compensation until
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[MTN outage: Parliament to invite telecom operator, NCA over compensation – Bunkpurugu MP](https://www.citinewsroom.com/2026/12/mtn-outage-parliament-to-invite-telecom-operator-nca-over-compensation-bunkpurugu-mp/)** — Citi Newsroom, 27 December 2026
+
+Ghana's parliamentary Communications Committee plans to invite MTN Ghana and the communications regulator in the new year. Its chairman said the talks will cover compensation for an outage and how to prevent another.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1585,6 +1623,22 @@ Ghana's communications minister, Samuel Nartey George, said on 19 December 2026 
 **[NCA plans crackdown on abuse of emergency number 112](https://www.myjoyonline.com/nca-plans-crackdown-on-abuse-of-emergency-number-112/)** — MyJoyOnline, 22 December 2026
 
 Ghana's communications regulator says it is considering criminal action against persistent prank callers to the 112 emergency line. The fire service recorded 109,179 prank calls on 112 and 192 in the first quarter of 2026.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Call drop rate limit for mobile operators</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghana tightens mobile quality standards, cutting call drop cap to 1% and threatening violators with penalties](https://ictbusiness.org/en/ghana-tightens-mobile-quality-standards-cutting-call-drop-cap-to-1-percent/)** — ICT Business Magazine, 26 December 2026
+
+Ghana's National Communications Authority has lowered the permitted mobile call drop rate from 3% to below 1%. Operators that exceed it breach their licence conditions and face penalties.
 
 </div>
 
@@ -2111,6 +2165,20 @@ The municipality of Ghat in Libya announced on 11 December 2026 that a new fibre
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fibre link to the Chadian border</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fibre optique : le Tchad renforce son maillage numérique et ouvre une liaison vers la Libye](https://lendjampost.com/fibre-optique-le-tchad-renforce-son-maillage-numerique-et-ouvre-une-liaison-vers-la-libye/)** — Le N'Djam Post, 28 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
+
+Chad brought fibre links into service in eastern localities at Amdjarass and began work on a line to Koufra in Libya. Both belong to the second phase of a self-financed modernisation project planning 775 km of backbone.
+
+</div>
+
+</div>
+
 ## Madagascar
 
 <div class="monthly-story" markdown="1">
@@ -2251,6 +2319,29 @@ SES, the satellite operator, plans to connect 30 schools in Malawi, Burundi, Zam
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Digital Malawi Acceleration Project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Initial Project Information Document: Digital Malawi Acceleration Project (P505095), Additional Financing 1](https://documents.worldbank.org/curated/en/099112026094035209/pdf/P505095-8f929f80-0452-498e-9c16-79247aa143f8.pdf)** — World Bank, 20 November 2026
+
+A World Bank project document of 20 November 2026 proposes US$70 million in additional IDA financing for the Digital Malawi Acceleration Project. It would bring total funding to US$140 million. The project's first phase was approved at US$70 million against an appraisal of US$150 million.
+
+</div>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[World Bank project record P520244: Digital Malawi Acceleration Project, approved 23 December 2026](https://projects.worldbank.org/en/projects-operations/project-detail/P520244)** — World Bank, 23 December 2026
+
+The World Bank approved additional financing for the Digital Malawi Acceleration Project on 23 December 2026. The project record shows an IDA commitment of US$70 million.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Additional mobile operator licensing round</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2272,6 +2363,22 @@ Malawi's ICT minister, Shadric Namalomba, said the government is exploring the e
 **[NEC Africa drives R9m regional 4G and 5G expansion in Malawi](https://www.itweb.africa/article/nec-africa-drives-r9m-regional-4g-and-5g-expansion-in-malawi/rxP3jqBEJLWMA2ye)** — ITWeb Africa, 7 December 2026
 
 NEC Africa says it has agreed a R9 million 4G and 5G fixed-wireless expansion for an unnamed Malawian operator with over six million subscribers, ITWeb reported on 7 December 2026. New deployment areas include Mzuzu. A security upgrade valued at about US$500,000 is still under evaluation.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">School connectivity under the Digital Malawi Acceleration Project</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Malawi: another $70 million to restore deferred digital investments](https://www.bifinances.com/en/actualites/malawi-dmap-additional-digital-financing-20261223)** — BiFinances, 27 December 2026
+
+The World Bank approved US$70m of additional financing for Malawi's digital acceleration project on 23 December 2026. It restores deferred plans to connect 2,000 schools and 500 government sites. A preparatory document envisaged a credit, whereas the first US$70m was a grant.
 
 </div>
 
@@ -3007,6 +3114,7 @@ The Nigerian Communications Commission is considering an Incentive-Based Spectru
 </div>
 
 
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -3166,6 +3274,15 @@ Lagos State set a target on 3 December 2026 to double the technology sector's co
 **[Telecom regulator reallocates idle spectrum to MTN, Airtel, Glo](https://punchng.com/telecom-regulator-reallocates-idle-spectrum-to-mtn-airtel-glo/)** — The Punch, 21 December 2026
 
 Nigeria's communications regulator gave provisional approval for Airtel to acquire NATCOM's spectrum rights and MTN to acquire Mafab's, it said on 21 December 2026. It had earlier assigned spectrum held by Megatech, whose lease had expired, to Globacom.
+
+</div>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN secures Mafab's $540m spectrum rights](https://itweb.africa/article/mtn-secures-mafabs-540m-spectrum-rights/KPNG878NWdWq4mwD)** — ITWeb Africa, 28 December 2026
+
+Nigeria's communications regulator has approved MTN Nigeria's purchase of Mafab Communications' spectrum rights in the 2.1GHz and 3.5GHz bands. MTN puts the price at about N754 billion, with 30% paid in 2026 and the rest due in 2027.
 
 </div>
 
@@ -3481,6 +3598,7 @@ Airtel Africa launched Starlink satellite-to-mobile service commercially in Seyc
 </div>
 
 </div>
+
 
 <div class="monthly-story" markdown="1">
 
@@ -4414,17 +4532,19 @@ Canalbox has extended its home fibre network to Kara, its third Togolese city. I
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Retirement of the copper fixed network</p>
+<p class="monthly-story__name">Customs duty exemption for satellite internet equipment (finance bill 2027)</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[سفيان الهميسي: 76 مليون دينار لتوسيع تغطية الاتصالات والتخلي عن الشبكة النحاسية قبل 2027](https://www.alchourouk.com/article/%D8%B3%D9%81%D9%8A%D8%A7%D9%86-%D8%A7%D9%84%D9%87%D9%85%D9%8A%D8%B3%D9%8A-76-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D8%AF%D9%8A%D9%86%D8%A7%D8%B1-%D9%84%D8%AA%D9%88%D8%B3%D9%8A%D8%B9-%D8%AA%D8%BA%D8%B7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D8%AA%D8%AE%D9%84%D9%8A-%D8%B9%D9%86-%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A9-%D8%A7%D9%84%D9%86%D8%AD%D8%A7%D8%B3%D9%8A%D8%A9-%D9%82%D8%A8%D9%84-2027)** — جريدة الشروق التونسية, 19 November 2026
+**[Tunisie : vers l’Internet par satellite et la fin du réseau de cuivre ?](https://www.tunisienumerique.com/tunisie-vers-linternet-par-satellite-et-la-fin-du-reseau-de-cuivre/)** — Tunisie Numerique, 19 November 2026
 
-Tunisia's communication technologies minister told parliament on 19 November 2026 that TND 76 million from the ICT development fund will extend coverage. It targets areas outside operators' licence obligations, under a contract with Tunisie Telecom. The copper network is to be abandoned before December 2027. Population coverage exceeds 90% (2026). The 2027 finance bill exempts some satellite-internet equipment from customs duties.
+Communication technologies minister Sofiane Hmissi told parliament that TND 76m from an ICT development fund will extend coverage to areas outside the three operators' obligations. Tunisie Telecom holds the contract. He also said Tunisia envisages retiring its copper network before December 2027, replacing it with fibre.
+
+</div>
+
 
 </div>
 
-</div>
 
 <div class="monthly-story" markdown="1">
 

@@ -1,11 +1,11 @@
 ---
 title: Zimbabwe — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: ZWE
 ledger_rows: 81
 not_held: 5
-record: cf8fdfa618e7
+record: 06eaa9e57e53
 ---
 
 # News, Nov – Dec 2026
@@ -782,7 +782,7 @@ Zimbabwe's government plans a single land registry for ownership, occupancy, sur
 
 **[Conveyancers Face February Deadline as Deeds Office Goes Digital](https://www.263chat.com/conveyancers-face-february-deadline-as-deeds-office-goes-digital/)** — 263Chat, 27 December 2026
 
-Digital Land Administration Platform, built with local firm Dokuma, replaces paper filings from 1 Feb 2027.
+Zimbabwe's Deeds Office will stop taking paper applications for property transfers, bond registrations and some related filings from 1 February 2027. Conveyancers must submit them through the Digital Land Administration Platform.
 
 </div>
 
@@ -790,7 +790,7 @@ Digital Land Administration Platform, built with local firm Dokuma, replaces pap
 
 **[Deeds office sets deadline for physical document submission](https://www.heraldonline.co.zw/deeds-office-sets-deadline-for-physical-document-submission/)** — The Herald (Zimbabwe), 28 December 2026
 
-Practice Notice 01: paper deed transfers, bonds and caveats no longer accepted from 1 Feb 2027.
+Zimbabwe's Deeds Office will stop accepting paper applications for deed transfers, bond registration and caveats from 1 February 2027. These will go through the Digital Land Administration Platform instead.
 
 </div>
 
@@ -1492,7 +1492,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[Zimbabwe, Sudan and six other African countries may need a US licence for AI chips](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/)** — Innovation Village, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ERI/ERI-monthly.html" title="ERI">Eritrea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a>
 
-Eight African arms-embargo states' firms would need licences to rent AI chips by cloud once rules follow signing.
+Congress has passed an export bill that would require firms from eight African countries under US arms embargoes to hold a licence to rent advanced AI chips. President Trump said on 24 December that he would sign it. Commerce Department rules would follow within 60 days of enactment.
 
 </div>
 

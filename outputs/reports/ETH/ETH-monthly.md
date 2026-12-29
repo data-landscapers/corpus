@@ -1,11 +1,11 @@
 ---
 title: Ethiopia — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: ETH
 ledger_rows: 90
 not_held: 4
-record: de4dfa56d756
+record: d7f4b6d1ead0
 ---
 
 # News, Nov – Dec 2026
@@ -382,7 +382,7 @@ Ethio telecom announced 4G LTE-Advanced service in 12 more southern and south-we
 
 **[Ethio telecom extends 4G LTE-advance connectivity to 18 more Ethiopian towns](https://techreviewafrica.com/news/9062/ethio-telecom-extends-4g-lte-advance-connectivity-to-18-more-ethiopian-towns)** — Tech Review Africa, 28 December 2026
 
-Eighteen Oromia towns added; plan targets 4G sites rising from 6,924 to 11,014 in 2026/27.
+Ethio telecom has extended 4G LTE-Advanced to 18 more towns in Oromia, including Mojo, Sebeta and Woliso. Its 2026/27 plan aims to raise 4G population coverage from 82.23% to 95%.
 
 </div>
 
@@ -952,7 +952,7 @@ M-PESA Ethiopia said in December 2026 that customers of any bank app or wallet c
 
 **[Addis to require digital payment options on buses, taxis](https://capitalethiopia.com/2026/12/27/addis-to-require-digital-payment-options-on-buses-taxis/)** — Capital, 27 December 2026
 
-Addis Ababa directive requires buses and taxis to accept digital payments; no enforcement date yet.
+Addis Ababa's Transport Bureau has directed all buses and taxis to accept digital payments. Enforcement will follow an awareness campaign, but no start date or penalties have been announced.
 
 </div>
 
@@ -982,7 +982,7 @@ South Ethiopia Region is introducing a digital address system in Arba Minch, Wol
 
 **[112,000 land files found with irregularities as Addis Ababa overhauls registration system](https://capitalethiopia.com/2026/12/27/112000-land-files-found-with-irregularities-as-addis-ababa-overhauls-registration-system/)** — Capital, 27 December 2026
 
-Irregularities in 112,000 files; new INSA system and 96-zone verification from 28 December 2026.
+Addis Ababa's land registration agency has found irregularities in at least 112,000 files. It is replacing the EKA Addis platform with a system developed by the Information Network Security Administration. A verification campaign across 96 zones was due to start on 28 December 2026.
 
 </div>
 
@@ -1084,7 +1084,7 @@ Germany's KfW is recruiting consultants to redesign credit processes at the Deve
 
 **[Digital Transformation Strengthens Anti-Corruption Drive, Improves Public Service](https://www.ena.et/web/eng/w/eng_10153099)** — Ethiopian News Agency, 27 December 2026
 
-City cites 422 tech-supported services and nearly 172,000 asset registrations against graft.
+Addis Ababa's anti-corruption commission says 422 public services in the city are now delivered with technology support. Its deputy commissioner told ENA on 27 December 2026 that less direct contact with officials reduces openings for bribery. Nearly 172,000 officials and employees have registered their assets.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Uganda — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: UGA
 ledger_rows: 131
 not_held: 10
-record: 4d07adbaa15e
+record: 1ad50b62d024
 ---
 
 # News, Nov – Dec 2026
@@ -180,7 +180,7 @@ Uganda's communications regulator and public prosecutors met for three days on c
 
 **[Open letter to the Chief Justice](https://www.monitor.co.ug/uganda/oped/commentary/open-letter-to-the-chief-justice-11262712)** — Daily Monitor, 28 December 2026
 
-Advocates: virtual hearings reach only 13 court stations; ask to make online the default.
+Two advocates have written to Uganda's Chief Justice asking for faster roll-out of virtual courts. They want online hearings to be the default for less complex matters.
 
 </div>
 
@@ -400,7 +400,7 @@ NITA-U concluded a four-day workshop in November 2026 that trained district IT o
 
 **[Jurisdictions committed to implement the Crypto-Asset Reporting Framework (CARF)](https://www.oecd.org/content/dam/oecd/en/networks/global-forum-tax-transparency/commitments-carf.pdf)** — OECD Global Forum on Transparency and Exchange of Information for Tax Purposes, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-Global Forum list of CARF first exchanges: South Africa and Uganda 2027; Kenya, Nigeria, Mauritius, Seychelles 2028.
+The OECD Global Forum's list, updated on 15 December 2026, gives South Africa and Uganda 2027 for first crypto-asset tax exchanges. Kenya, Nigeria, Mauritius and Seychelles are listed for 2028.
 
 </div>
 
@@ -408,7 +408,7 @@ Global Forum list of CARF first exchanges: South Africa and Uganda 2027; Kenya, 
 
 **[Crypto tax authorities to start sharing 2026 trading records in 2027](https://crypto.news/79-jurisdictions-share-crypto-tax-data-2027/)** — crypto.news, 27 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-Uganda and South Africa due to exchange crypto tax data in 2027, Kenya in 2028, per OECD list.
+The OECD commitment list has Uganda and South Africa starting to exchange crypto-asset tax data in 2027, covering 2026 transactions. Kenya is scheduled to follow in 2028.
 
 </div>
 
@@ -1308,7 +1308,7 @@ KCB Group said on 22 December 2026 that it had completed the purchase of a minor
 
 **[Who protects us when digital banking fails?](https://www.monitor.co.ug/uganda/oped/commentary/who-protects-us-when-digital-banking-fails--11262694)** — Daily Monitor, 28 December 2026
 
-Analyst asks for migration recovery updates and automatic reversals; 154,683 complaints logged.
+A Daily Monitor commentary argues that customers bear the cost when digital banking fails, citing Absa's takeover of Standard Chartered's retail business. It asks the Bank of Uganda to require public recovery updates during large system migrations.
 
 </div>
 
@@ -2050,7 +2050,7 @@ Uganda's communications regulator said in December 2026 that the cost of devices
 
 **[Ugandan app that reads banknotes aloud enters pilot phase](https://www.ugstandard.com/ugandan-app-that-reads-banknotes-aloud-enters-pilot-phase/)** — UG Standard, 26 December 2026
 
-Soma Sente banknote reader in pilot, works offline in English, Luganda and Lusoga.
+A Ugandan app called Soma Sente, which reads banknote values aloud for visually impaired people, is in pilot. It works offline in English, Luganda and Lusoga, and is funded through the Uganda Communications Commission's universal access fund.
 
 </div>
 

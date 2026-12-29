@@ -1,10 +1,10 @@
 ---
 title: Digital Payments and Fintech — News, November – December 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 subject: dpi.pay
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; CAF; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: d10be7f9891d
+record: 8f18b8868a45
 ---
 
 # News, Nov – Dec 2026
@@ -1161,6 +1161,20 @@ WeAreTech profiles Anouar Traboulsi, who co-founded the Abidjan fintech Green-Pa
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile-money accounts and transaction volume</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d'Ivoire : 248 milliards de FCFA d'e-commerce face à 71 307 milliards de mobile money](https://afritechub.com/articles/cote-d-ivoire-248-milliards-de-fcfa-d-e-commerce-face-a-71-307-milliards-de-mobile-money-x8rcp)** — Afritechub, 28 December 2026
+
+Côte d'Ivoire's commerce ministry estimates e-commerce at about CFA 248 billion. BCEAO recorded CFA 71,307 billion in mobile money transactions in 2025.
+
+</div>
+
+</div>
+
 ## Djibouti
 
 <div class="monthly-story" markdown="1">
@@ -1619,6 +1633,20 @@ Commercial Bank of Ethiopia's mobile banking service was disrupted for several h
 **[M-PESA Ethiopia Launches Interoperable QR Code Payments with Zero Extra Fees](https://www.2merkato.com/news/banking-and-finance/9065-m-pesa-ethiopia-launches-interoperable-qr-code-payments-with-zero-extra-fees)** — 2merkato, 22 December 2026
 
 M-PESA Ethiopia said in December 2026 that customers of any bank app or wallet can now pay its merchant QR codes at no extra fee. It reports more than 100,000 merchants equipped.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Addis Ababa directive on digital payments in public transport</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Addis to require digital payment options on buses, taxis](https://capitalethiopia.com/2026/12/27/addis-to-require-digital-payment-options-on-buses-taxis/)** — Capital, 27 December 2026
+
+Addis Ababa's Transport Bureau has directed all buses and taxis to accept digital payments. Enforcement will follow an awareness campaign, but no start date or penalties have been announced.
 
 </div>
 
@@ -2782,6 +2810,20 @@ Masarat FinTech says more than 2.5 million Libyan bank customers can now use its
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Libya Post financial wallet</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[بريد ليبيا يطلق خدمات رقمية وطابعاً بريدياً خلال منتداه الثاني للتحول الرقمي](https://lana.gov.ly/post.php?id=373143&lang=ar)** — Libyan News Agency (LANA), 28 December 2026
+
+Libya Post launched a financial wallet and a national address platform. It also launched parcel tracking and an app for delivery staff.
+
+</div>
+
+</div>
+
 ## Madagascar
 
 <div class="monthly-story" markdown="1">
@@ -3212,6 +3254,20 @@ Moroccan traders' representatives welcomed Bank Al-Maghrib's fund for accepting 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Direct social support (ASD) transfer payments</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le Maroc est-il prêt à faire face à une cyberattaque majeure ?](https://medias24.com/2026/12/27/le-maroc-est-il-pret-a-faire-face-a-une-cyberattaque-majeure-1807462/)** — Médias24, 27 December 2026
+
+Médias24 asks whether Morocco's payment system could keep running through a major cyberattack. It reports that Bank Al-Maghrib's new digital resilience requirements take effect in May 2028.
+
+</div>
+
+</div>
+
 ## Mozambique
 
 <div class="monthly-story" markdown="1">
@@ -3414,6 +3470,20 @@ Niger's Minister of Communication, Hamani Kargné, made his first official visit
 **[Niger : Sako simplifie les transferts d’argent entre la diaspora et l’Afrique](https://www.wearetech.africa/fr/fils/solutions/niger-sako-simplifie-les-transferts-d-argent-entre-la-diaspora-et-l-afrique)** — We Are Tech, 16 December 2026
 
 Sako is a Nigerien fintech founded in 2025. Its app lets people abroad send money to mobile money and other payout channels in Niger, and it reports more than 5,000 downloads from the Play Store.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">eTresorNiger treasury payment platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Plateforme eTresorNiger : La DGTCP achève la sensibilisation de ses agents dans les huit régions du Niger](https://www.lesahel.org/plateforme-etresorniger-la-dgtcp-acheve-la-sensibilisation-de-ses-agents-dans-les-huit-regions-du-niger/)** — Le Sahel, 28 December 2026
+
+Niger's Treasury finished briefing its staff in all eight regions on the eTresorNiger payment platform on 24 December 2026. A public awareness campaign is to follow.
 
 </div>
 
@@ -3738,6 +3808,20 @@ A Federal High Court in Abuja ruled on 15 December 2026 on bank restrictions aft
 **[Oneremit processes over $200m in cross-border payments in 18 months](https://www.vanguardngr.com/2026/12/oneremit-processes-over-200m-in-cross-border-payments-in-18-months/)** — Vanguard, 25 December 2026
 
 Nigerian payments company Oneremit said it processed more than $200 million in outbound cross-border transactions in the 18 months to December 2026. It reported over 1,000 registered customers and businesses, with payouts to 41 countries and territories in 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Interswitch, Irinajo Mobility and GCA Partners ticketing-linked bus financing</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Interswitch, Irinajo Mobility and GCA Partners Launch Tech-Enabled Bus Financing Model in Nigeria](https://campusbusiness.com.ng/interswitch-irinajo-mobility-and-gca-partners-launch-tech-enabled-bus-financing-model-in-nigeria/)** — Campus Business, 28 December 2026
+
+Interswitch, Irinajo Mobility and GCA Partners have launched a Nigerian financing model that recovers the cost of buses from digital ticketing revenue. One electric bus has been financed so far.
 
 </div>
 
@@ -5229,6 +5313,20 @@ pawaPay reported instability in MTN services in Uganda from 17:26 UTC on 21 Dece
 **[KCB Group Completes Minority Stake Acquisition in Pesapal](https://techafricanews.com/2026/12/22/kcb-group-completes-minority-stake-acquisition-pesapal/)** — Tech Africa News, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
 KCB Group said on 22 December 2026 that it had completed the purchase of a minority stake in Pesapal, after regulatory approvals. No price was stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Absa Bank Uganda's migration of Standard Chartered retail customers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Who protects us when digital banking fails?](https://www.monitor.co.ug/uganda/oped/commentary/who-protects-us-when-digital-banking-fails--11262694)** — Daily Monitor, 28 December 2026
+
+A Daily Monitor commentary argues that customers bear the cost when digital banking fails, citing Absa's takeover of Standard Chartered's retail business. It asks the Bank of Uganda to require public recovery updates during large system migrations.
 
 </div>
 

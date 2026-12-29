@@ -1,11 +1,11 @@
 ---
 title: Mauritius — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: MUS
 ledger_rows: 76
 not_held: 6
-record: 14f492aeb132
+record: e47107ce3cd5
 ---
 
 # News, Nov – Dec 2026
@@ -96,7 +96,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Bilan des ministères | Raj Pentiah : Des outils lancés, des réformes encore attendues](https://lexpress.mu/s/raj-pentiah-des-outils-lances-des-reformes-encore-attendues-566244)** — L’Express, 28 December 2026
 
-Year review: e-scheme of service live, 2025-29 reform framework done, action plan and Reforms Bill still pending.
+Mauritius's public service ministry launched an electronic scheme of service system on 28 September 2026. It has finished a reform framework for 2025-2029, but the action plan and a Public Sector Reforms Bill are still in preparation.
 
 </div>
 
@@ -416,7 +416,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Jurisdictions committed to implement the Crypto-Asset Reporting Framework (CARF)](https://www.oecd.org/content/dam/oecd/en/networks/global-forum-tax-transparency/commitments-carf.pdf)** — OECD Global Forum on Transparency and Exchange of Information for Tax Purposes, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-Global Forum list of CARF first exchanges: South Africa and Uganda 2027; Kenya, Nigeria, Mauritius, Seychelles 2028.
+The OECD Global Forum's list, updated on 15 December 2026, gives South Africa and Uganda 2027 for first crypto-asset tax exchanges. Kenya, Nigeria, Mauritius and Seychelles are listed for 2028.
 
 </div>
 
@@ -584,7 +584,7 @@ Mauritius Telecom's chief executive, Veemal Gungadin, told L'Express on 4 Decemb
 
 **[Accord sur le Mauritius Africa-Asia Cable - MT et Emtel : faire de Maurice le hub numérique de l’Afrique](https://defimedia.info/accord-sur-le-mauritius-africa-asia-cable-mt-et-emtel-faire-de-maurice-le-hub-numerique-de-lafrique)** — Le Défi Media, 28 December 2026
 
-MAAC partners on hub plans: marine studies from early 2027, Emtel pitches disaster-recovery and regional cloud.
+Mauritius Telecom and Emtel, equal partners with Google's support in the new Mauritius Africa-Asia Cable, want the island to become a digital hub for Africa. Their next steps include technical planning, studies and permits.
 
 </div>
 

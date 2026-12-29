@@ -1,11 +1,11 @@
 ---
 title: Senegal — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: SEN
 ledger_rows: 133
 not_held: 2
-record: 91372a432200
+record: 6732a7be2781
 ---
 
 # News, Nov – Dec 2026
@@ -184,7 +184,7 @@ Senegal's draft General Tax Code was due before the National Assembly on 28 Dece
 
 **[Code général des impôts : le texte renvoyé en commission parlementaire pour un examen approfondi](https://aps.sn/code-general-des-impots-le-texte-renvoye-en-commission-parlementaire-pour-un-examen-approfondi/)** — Agence de Presse Sénégalaise (APS), 28 December 2026
 
-Minister invokes Article 84 to return rejected tax code to finance committee for further assessment.
+Senegal's National Assembly returned the draft General Tax Code to its finance committee on 28 December 2026 at the finance minister's request. The text carries a proposed 3% tax on digital services.
 
 </div>
 
@@ -192,7 +192,7 @@ Minister invokes Article 84 to return rejected tax code to finance committee for
 
 **[Senegal Plans 3% Digital Services Tax on Foreign Tech Companies](https://www.ecofinagency.com/news-digital/2812-62130-senegal-plans-3-digital-services-tax-on-foreign-tech-companies)** — Ecofin Agency, 28 December 2026
 
-3% digital services tax above CFA50m or 1,000 users; 1% withholding on platform drivers.
+Senegal's government has proposed a 3% tax on digital services from non-resident companies, and a 1% withholding on payments to ride-hailing drivers. A parliamentary committee rejected the bill on 26 December, ahead of a planned plenary debate.
 
 </div>
 

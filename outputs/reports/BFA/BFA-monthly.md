@@ -1,11 +1,11 @@
 ---
 title: Burkina Faso — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: BFA
 ledger_rows: 58
 not_held: 6
-record: 74b8f0466e05
+record: e5c2469b94f3
 ---
 
 # News, Nov – Dec 2026
@@ -342,7 +342,7 @@ Burkina Faso's communications regulator, ARCEP, opened a consultation on whether
 
 **[Burkina Faso : Telecel Faso bientôt dans l’escarcelle de l’État ?](https://www.financialafrik.com/2026/12/28/burkina-faso-telecel-faso-reprise-etat-planor-afrique/)** — Financial Afrik, 28 December 2026
 
-State reportedly close to taking over third mobile operator amid supplier debts and Huawei's interests.
+Burkina Faso's state is reportedly close to taking over Telecel Faso, the third mobile operator, from the heirs of Planor Afrique. Financial Afrik reports heavy supplier debts and Huawei's interests in the background. The report is unconfirmed.
 
 </div>
 

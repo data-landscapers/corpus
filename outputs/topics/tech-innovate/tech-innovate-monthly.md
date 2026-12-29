@@ -1,10 +1,10 @@
 ---
 title: Innovation ecosystem — News, November – December 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 subject: tech.innovate
 places: DZA; BEN; BFA; BDI; CMR; CPV; CAF; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; GMB; GHA; KEN; MWI; MRT; MUS; MAR; NAM; NER; NGA; RWA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: c6eeb1e0f3c0
+record: 7d58a8fea027
 ---
 
 # News, Nov – Dec 2026
@@ -1493,20 +1493,6 @@ Young environmental campaigners launched the Climate Pamoja app in Dar es Salaam
 </div>
 
 ## Togo
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital toolkit for micro and small enterprises (BoD-TPME)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Togo Opens Software Platform to Local Developers](https://www.togofirst.com/en/itc/2311-20728-togo-opens-software-platform-to-local-developers)** — Togo First, 23 November 2026
-
-Togo opened a call on 20 November 2026 for local developers to list software on the BoD-TPME platform. Applications close on 8 January 2027; small businesses buying listed tools may receive subsidies. Agence Togo Digital developed the platform, a digital toolkit for small businesses launched in Kara in June 2026.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 

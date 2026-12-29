@@ -1,10 +1,10 @@
 ---
 title: Data protection — News, November – December 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 subject: gov.protect
 places: DZA; BEN; BWA; BFA; BDI; CMR; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MAR; MOZ; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 912a70704ac8
+record: ce542b3d3f9d
 ---
 
 # News, Nov – Dec 2026
@@ -573,6 +573,23 @@ Ghana's Communications Minister Sam George said on 27 November 2026 that public 
 **[6 members of Parliament initiate private bill to tighten protection of Ghana’s health data](https://www.graphic.com.gh/news/politics/6-members-of-parliament-initiate-private-bill-to-tighten-protection-of-ghanas-health-data.html)** — Graphic Online, 30 November 2026
 
 Six MPs on Ghana's Parliamentary Committee on Human Rights initiated a Private Members' Bill on 30 November 2026. It would amend the Data Protection Act, 2012 (Act 843) and the Public Health Act, 2012 (Act 851). Identifiable medical records could not be transferred abroad without parliamentary approval.
+
+</div>
+
+</div>
+
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Constitutional guarantee of digital privacy (Constitution Review Committee proposal)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghana's Constitution faces major changes: What Ghanaians could vote on in 2027](https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Ghana-s-Constitution-faces-major-changes-What-Ghanaians-could-vote-on-in-2027-2067724)** — GhanaWeb, 27 December 2026
+
+Ghana's government supports stronger digital privacy but prefers amending laws such as the Data Protection Act to changing Article 18 of the constitution. Draft bills on wider constitutional reform are expected in January 2027.
 
 </div>
 

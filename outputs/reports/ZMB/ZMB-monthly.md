@@ -1,11 +1,11 @@
 ---
 title: Zambia — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: ZMB
 ledger_rows: 88
 not_held: 26
-record: c9ef262d8404
+record: 724173e1e051
 ---
 
 # News, Nov – Dec 2026
@@ -464,7 +464,7 @@ Summarised under [Data protection](#data-protection).
 
 **[ZCSA restores 10 government websites](https://www.lusakatimes.com/2026/12/28/zcsa-restores-10-government-websites/)** — Lusaka Times, 28 December 2026
 
-Over 20 sites were hit; Smart Zambia brought in on cyber hygiene; regulatory framework due in 2027.
+Zambia's Cyber Security Agency says it has restored 10 government websites after more than 20 were defaced. It plans to put its regulatory framework into operation in 2027.
 
 </div>
 
@@ -554,7 +554,7 @@ Zambia's cybersecurity agency is investigating a Christmas hack of government we
 
 **[Analysis: Term Limits, The Hack And The Battle Over Blame](https://www.lusakatimes.com/2026/12/27/zambia-hack-battle-over-blame-term-limits/)** — Lusaka Times, 27 December 2026
 
-Both sides' hack theories unproven; 70% backed a two-term limit in July 2024 Afrobarometer interviews.
+A Lusaka Times analysis examines the dispute over blame after hackers took over Zambian government websites to oppose removing presidential term limits. It finds neither side's theory of the hack proven.
 
 </div>
 
@@ -1598,7 +1598,7 @@ The Bank of Zambia and partner institutions signed an agreement in December 2026
 
 **[Zambia Formalizes Data Sharing to Improve Balance-of-Payments Statistics](https://www.ecofinagency.com/news-services/2812-62135-zambia-formalizes-data-sharing-to-improve-balance-of-payments-statistics)** — Ecofin Agency, 28 December 2026
 
-Central bank and nine institutions sign MoU on 21 Dec; quarterly meetings to reconcile external-sector data.
+The Bank of Zambia and nine other institutions signed a data-sharing agreement on 21 December 2026 for balance-of-payments statistics. They will meet quarterly to reconcile and check figures.
 
 </div>
 

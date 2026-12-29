@@ -1,10 +1,10 @@
 ---
 title: Other GovTech and e-Gov — News, November – December 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 subject: dpi.govtech
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 63ae57b320d5
+record: 91b3cca2303d
 ---
 
 # News, Nov – Dec 2026
@@ -1223,6 +1223,20 @@ Côte d'Ivoire has appointed Hafou Toure as executive director of La Poste. The 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">e-Justice platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Serge Assandé, directeur de la transformation numérique de la justice et de la dématérialisation des actes judiciaires](https://ebs.publicnow.com/view/09CF6D68A0EA2A7A4748D5A38988F6D73B94E113)** — Gouvernement de Côte d'Ivoire (via Public), 27 December 2026
+
+Côte d'Ivoire's justice ministry reports 1,718,097 validated requests on its e-JUSTICE CI platform, against 424,170 in the same period of 2025. The Directorate of Civil and Criminal Affairs can now authenticate 92 types of document.
+
+</div>
+
+</div>
+
 ## Djibouti
 
 <div class="monthly-story" markdown="1">
@@ -1267,9 +1281,25 @@ Djibouti will host the second African Forum of Official Gazettes on 16 and 17 De
 
 <div class="bulletin-item" markdown="1">
 
+**[Forum africain des Journaux officiels : Une deuxième édition tournée vers l’avenir numérique](https://www.lanation.dj/forum-africain-des-journaux-officiels-une-deuxieme-edition-tournee-vers-lavenir-numerique/)** — La Nation (Djibouti), 17 December 2026
+
+Djibouti's Prime Minister opened the second African Official Gazettes Forum, with delegations from 29 African countries. Its theme was how official gazettes should adapt to artificial intelligence.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[Les citoyens africains doivent avoir accès à leur droit](https://magazinedelafrique.com/politique/les-citoyens-africains-doivent-avoir-acces-a-leur-droit/)** — New African - le Magazine de L'Afrique, 21 December 2026
 
 Thirty countries attended the second African forum of official gazettes on 16 and 17 December 2026, hosted by Djibouti. In an interview, Djibouti's government secretary general discusses a proposed common charter and the role of AI. A Djiboutian platform for legal notices is planned for early 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Djibouti souhaite consolider un cadre continental pour les journaux officiels](https://magazinedelafrique.com/politique/djibouti-souhaite-consolider-un-cadre-continental-pour-les-journaux-officiels/)** — New African Le Magazine de l'Afrique, 28 December 2026
+
+Djibouti says the public will be able to search more than 98,000 Official Gazette texts from 31 December 2026, using AI models built in-house. It also expects to publish a public procurement bulletin in mid-2028.
 
 </div>
 
@@ -1659,6 +1689,34 @@ Egypt's Public Prosecution is to send traffic clearance certificates electronica
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Local development and environment ministry electronic portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[اجتماع لمتابعة مشروعات التحول الرقمي وحوكمة الأداء والخدمات بوزارة التنمية المحلية والبيئة والمحافظات](https://www.almasryalyoum.com/news/details/4450670)** — Al-Masry Al-Youm, 28 December 2026
+
+Egypt's Minister of Local Development and Environment reviewed the ministry's digital transformation work. The meeting covered email security checks, electronic correspondence and a new portal.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Misr Services Centres</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير التخطيط والتنمية الاقتصادية يتفقد مركز خدمات مصر بالمقطم في زيارة مفاجئة](https://mped.gov.eg/singlenews?id=7373&lang=ar)** — Ministry of Planning and Economic Development (Egypt), 28 December 2026
+
+Egypt's planning ministry says the Misr Services Centres offer about 150 government services at four model sites, with three more in preparation. They have completed 630,698 transactions and collected over EGP 110 million.
+
+</div>
+
+</div>
+
 ## Equatorial Guinea
 
 <div class="monthly-story" markdown="1">
@@ -1832,6 +1890,20 @@ Ethiopia's Accounting and Auditing Board is moving professional licence renewals
 **[Germany’s KfW Moves to Overhaul Ethiopia’s DBE Credit System amid IMF Reforms](https://www.thereporterethiopia.com/53946/)** — The Reporter Ethiopia, 10 December 2026
 
 Germany's KfW is recruiting consultants to redesign credit processes at the Development Bank of Ethiopia and build a new loan origination system. The Reporter said on 10 December 2026 that the budget has not been disclosed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Addis Ababa officials' electronic asset registration</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digital Transformation Strengthens Anti-Corruption Drive, Improves Public Service](https://www.ena.et/web/eng/w/eng_10153099)** — Ethiopian News Agency, 27 December 2026
+
+Addis Ababa's anti-corruption commission says 422 public services in the city are now delivered with technology support. Its deputy commissioner told ENA on 27 December 2026 that less direct contact with officials reduces openings for bribery. Nearly 172,000 officials and employees have registered their assets.
 
 </div>
 
@@ -2340,6 +2412,20 @@ Guinea's digitalisation agency ANDE announced the GEVA platform on 17 December 2
 **[Conakry/Poste guinéenne : le ministre Fana Soumah inaugure le showroom moderne d’Almamya](https://agpguinee.com/conakry-poste-guineenne-le-ministre-fana-soumah-inaugure-le-showroom-moderne-dalmamya/)** — Agence Guinéenne de Presse, 18 December 2026
 
 Guinea's postal operator opened a modernised showroom at its Almamya main branch in Conakry on 18 December 2026. It adds digital counters and is meant to offer paperless financial and administrative services over time.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Advertising office's digital regulation platform (OGP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Publicité en Guinée : l’OGP fixe au 31 janvier 2027 la date limite de renouvellement des licences d’exploitation](https://guineematin.com/2026/12/28/publicite-en-guinee-logp-fixe-au-31-janvier-2027-la-date-limite-de-renouvellement-des-licences-dexploitation/)** — Guineematin, 28 December 2026
+
+Guinea's advertising office says it is setting up a digital platform that gives each operator an account for authorisations, fees and compliance tracking. Operators must renew their 2027 licences by 31 January 2027.
 
 </div>
 
@@ -2935,6 +3021,28 @@ Tripoli's security directorate reviewed preparations for Aman, a platform for ac
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[أمن طرابلس تعلن عن قرب إطلاق منصة (آمن ..صور وأبعث) لربط المواطن بالخدمات الأمنية عبر الهاتف](https://lana.gov.ly/post.php?id=373133&lang=ar)** — Libyan News Agency (LANA), 28 December 2026
+
+Tripoli's security directorate says it will soon launch Aman, a mobile app in Arabic and English for Android and iOS. Residents will be able to file reports with photographs, request emergency help and check traffic offences.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Unified Tax System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مصلحة الضرائب تستعرض تطور منظومتها الرقمية](https://www.lananews.com/ar/?p=523256)** — Al-Anba Libya, 27 December 2026
+
+Libya's Tax Authority reported 112,501 electronic documents in 2026 up to its presentation in December, against 2,117 in 2024. Its director general said electronic signature, a single tax identifier and legal standing for electronic certificates are still needed.
+
+</div>
+
 </div>
 
 ## Madagascar
@@ -3162,6 +3270,22 @@ Malawi's state power supplier ESCOM named Ace Holdings preferred bidder for abou
 
 </div>
 
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">New passport issuance system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Immigration promises better services in 2027](https://malawi24.com/2026/12/28/immigration-promises-better-services-in-2027/)** — Malawi24, 28 December 2026
+
+Malawi's immigration chief has pledged to end passport queues by the end of 2027. The supplier contract covers about 100,000 booklets a year. He said it is too small for the backlog and is under review.
+
+</div>
+
+</div>
+
 ## Mali
 
 <div class="monthly-story" markdown="1">
@@ -3359,6 +3483,7 @@ Mauritius's public service minister, Raj Pentiah, said on 29 November 2026 that 
 
 </div>
 
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -3386,6 +3511,7 @@ From 1 December 2026, Mauritius's Traffic Branch offers driving licence procedur
 Mauritius intends to train 5,000 civil servants in the responsible and secure use of AI. The public service minister said so in a parliamentary answer reported on 10 December 2026.
 
 </div>
+
 
 </div>
 
@@ -3574,6 +3700,14 @@ Morocco's public prosecution service launched Khadamat on 18 December 2026, an o
 **[Morocco outlines administrative reform measures, allocates 2 billion dirhams for Amazigh promotion](https://techreviewafrica.com/news/8931/morocco-outlines-administrative-reform-measures-allocates-2-billion-dirhams-for-amazigh-promotion)** — Tech Review Africa, 21 December 2026
 
 Morocco's administrative reform minister told the House of Councillors on 15 December 2026 that a Dh2 billion fund supports official use of Amazigh. Measures include its use in digital services and AI-based tools. She also announced a draft decentralisation plan for 2026-2028.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Les Finances prévoient d’étendre l’usage du tamazight en ligne](https://medias24.com/2026/12/27/les-finances-prevoient-detendre-lusage-du-tamazight-en-ligne-1808022/)** — Médias24, 27 December 2026
+
+Morocco's finance ministry plans to add Tamazight to the Treasury's new web portal and to the public procurement observatory's site. Minister Fouzi Lekjaa gave the plan in a written answer dated 21 December 2026.
 
 </div>
 
@@ -4188,6 +4322,20 @@ Nigeria's customs service has unveiled a digital advance declaration system cove
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Satellite backup for results transmission at ward collation centres</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[2027: Atiku’s US lobbyists beg Musk for free Starlink: As internet has become Nigeria's electoral albatross](https://businessday.ng/politics/article/2027-atikus-us-lobbyists-beg-musk-for-free-starlink-as-internet-has-become-nigerias-electoral-albatross/)** — BusinessDay (Nigeria), 27 December 2026
+
+A Washington lobbying firm linked to Atiku Abubakar says it will seek free Starlink access for Nigeria's election day. Neither Elon Musk nor SpaceX has confirmed any commitment.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -4429,6 +4577,14 @@ Seychelles' finance ministry published what it calls the country's first Citizen
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Seychelles approves VAT e-invoicing legislative proposals](https://www.vatcalc.com/seychelles/seychelles-steps-up-real-time-vat-e-invoicing-preparations/)** — VATCalc, 27 December 2026
+
+Seychelles' Cabinet approved amendments to the VAT Act on 16 December 2026 to give electronic invoicing a legal basis. The government had aimed to introduce it in the second half of 2026 and has not announced a new date.
+
+</div>
+
 </div>
 
 ## Sierra Leone
@@ -4543,6 +4699,7 @@ Sierra Leone's Immigration Department set 1 January 2027 to finish digitalising 
 </div>
 
 </div>
+
 
 <div class="monthly-story" markdown="1">
 

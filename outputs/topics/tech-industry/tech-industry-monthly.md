@@ -1,10 +1,10 @@
 ---
 title: ICT Industry — News, November – December 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 subject: tech.industry
 places: DZA; BEN; BWA; CMR; CPV; CIV; COD; EGY; GNQ; SWZ; ETH; GMB; GIN; KEN; MDG; MAR; NAM; NGA; RWA; SEN; SLE; ZAF; TGO; TUN; ZMB; ZWE
-record: a6a605ffba3b
+record: 26bf8d1c161c
 ---
 
 # News, Nov – Dec 2026
@@ -74,6 +74,28 @@ record: a6a605ffba3b
 **[Lancement prochain de cinq programmes de recherche répondant aux priorités nationales](https://news.radioalgerie.dz/fr/node/101269)** — Radio Algérienne, 13 December 2026
 
 Algeria's higher education and research minister announced five national research programmes in December 2026, including cybersecurity and artificial intelligence. He also said a local biometric chip project was nearly 40% complete.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MobilisCare subscriber app (Mobilis)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MobilisCare : Maîtrise technique, vigilance, réactivité](https://new.horizons.dz/nationale/mobiliscare-maitrise-technique-vigilance-reactivite)** — Horizons, 28 December 2026
+
+Engineers at the Algerian operator Mobilis described how they develop MobilisCare, an application built by Algerian staff. Subscribers can use it to follow their usage, pay bills, top up, activate 5G and file complaints.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[حلـول مبتكــرة.. و”مناعة رقمية” بعقول جزائرية](https://www.ech-chaab.com/2026/12/28/%D8%AD%D9%84%D9%80%D9%88%D9%84-%D9%85%D8%A8%D8%AA%D9%83%D9%80%D9%80%D8%B1%D8%A9-%D9%88%D9%85%D9%86%D8%A7%D8%B9%D8%A9-%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D8%A8%D8%B9%D9%82/)** — Ech-Chaab, 28 December 2026
+
+Algeria's state operator Mobilis says its in-house MobilisCare app has passed 2 million active users. It is offering a DZD 1 million reward through a bug-bounty challenge.
 
 </div>
 
@@ -376,6 +398,20 @@ Eswatini's ICT activity grew by 55.6% year on year in the second quarter of 2026
 </div>
 
 ## Ethiopia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Vodacom change of control over Safaricom</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Vodafone Group Plc, H1 FY27 Results (six months ended 30 September 2026)](https://www.vodafone.com/~/media/Files/V/vodafone/corp/results-and-presentations/vodafone-h1-fy27-results-announcement.pdf)** — Vodafone Group Plc, 10 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Vodafone's H1 FY27 results say Kenya's Court of Appeal ordered on 13 October 2026 that the Safaricom stake stay as it is pending appeal. Vodafone Kenya holds the 15% bought from the Government for KES 204 billion. Vodafone expects an appeal date by end-December 2026 and has received KES 9 billion in contested dividends.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -908,6 +944,14 @@ Hubtiger, co-founded by South African Stuart Blyth in 2018, sells software to eq
 **[BoD-TPME : les start-up togolaises peuvent déposer leur logiciel](https://actulome.com/bod-tpme-appel-startups-solutions-numeriques/)** — ActuLome, 21 November 2026
 
 Togo has invited start-ups and developers to list locally built software on BoD-TPME, its public digital toolbox for small businesses, ActuLome reported on 21 November 2026. The call opened in the week of 20 November. No selection criteria or closing date have been published, and the catalogue had mainly listed international open-source tools.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo Opens Software Platform to Local Developers](https://www.togofirst.com/en/itc/2311-20728-togo-opens-software-platform-to-local-developers)** — Togo First, 23 November 2026
+
+Togo opened a call on 20 November 2026 for local developers to list software on the BoD-TPME platform. Applications close on 8 January 2027; small businesses buying listed tools may receive subsidies. Agence Togo Digital developed the platform, a digital toolkit for small businesses launched in Kara in June 2026.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Rwanda — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: RWA
 ledger_rows: 73
 not_held: 7
-record: 2b38919d07f9
+record: 100dad768f58
 ---
 
 # News, Nov – Dec 2026
@@ -280,7 +280,7 @@ Rwanda's Chamber of Deputies approved loan agreements on 3 December 2026. Two fu
 
 **[Inside Phase II of Rwanda's biomedical engineering project](https://www.newtimes.co.rw/article/41508/news/health/inside-phase-ii-of-rwandas-biomedical-engineering-project)** — The New Times, 26 December 2026
 
-Loans for Rwanda's biomedical engineering and e-health centre Phase II appear in the Official Gazette.
+Rwanda published two loans in its Official Gazette on 23 December 2026 to fund the second phase of its Centre of Excellence in Biomedical Engineering and e-Health. The New Times set out what the phase involves.
 
 </div>
 
@@ -1088,7 +1088,7 @@ Rwanda's vocational training board sought consultants on 23 December 2026 for Sk
 
 **[Mastercard Foundation Scholars Program Opens 2027 Masters Intake at Carnegie Mellon Africa in Rwanda, Final Deadline January 15](https://www.campusbusiness.com.ng/mastercard-foundation-scholars-program-opens-2027-masters-intake-at-carnegie-mellon-africa-in-rwanda-final-deadline-january-15/)** — Campus Business, 27 December 2026
 
-CMU-Africa 2027 intake: funded MS in IT, ECE or Engineering AI; final deadline 15 January 2027.
+Carnegie Mellon University Africa in Kigali is taking applications for funded master's places under the Mastercard Foundation Scholars Program in 2027. The degrees cover information technology, electrical and computer engineering, and engineering AI. The final deadline is 15 January 2027.
 
 </div>
 

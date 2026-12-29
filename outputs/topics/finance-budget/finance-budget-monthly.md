@@ -1,10 +1,10 @@
 ---
 title: Domestic budget appropriations and expenditure — News, November – December 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 subject: finance.budget
-places: BEN; CPV; CIV; GIN; LBR; MLI; MRT; MAR; MOZ; NAM; SEN; SYC; SOM; SDN; TGO; TUN; ZMB; ZWE
-record: cf44aa035098
+places: BEN; CPV; CIV; LBR; MLI; MRT; MAR; MOZ; NAM; SEN; SYC; SOM; SDN; TGO; TUN; ZMB; ZWE
+record: fba71c755fd3
 ---
 
 # News, Nov – Dec 2026
@@ -15,8 +15,6 @@ record: cf44aa035098
 <a href="#cape-verde">Cape Verde</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#guinea">Guinea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#liberia">Liberia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -140,22 +138,6 @@ The National Assembly's finance committee adopted the 2027 budget of Côte d'Ivo
 **[Sénat / Projet de budget 2027 : La CAEF adopte à l'unanimité les projets de budget des ministères en charge de l'Environnement, des Eaux et Forêts, de l'Hydraulique, des Transports, de la Transition Numérique et des Affaires Maritimes](https://www.dgbf.ci/senat-projet-de-budget-2027-la-caef-adopte-a-lunanimite-les-projets-de-budget-des-ministeres-en-charge-de-lenvironnement-des-eaux-et-forets-de-lhydraulique-des-transp/)** — Direction Générale du Budget et des Finances, 10 December 2026
 
 On 10 December 2026 a Senate committee in Côte d'Ivoire unanimously adopted the 2027 budgets of six ministries. They total FCFA 991.5 billion, of which the digital transition ministry has FCFA 120.7 billion.
-
-</div>
-
-</div>
-
-## Guinea
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Domestic budget appropriation for digital transformation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Projet de loi de finances initiale 2027](https://dgb.gov.gn/wp-content/uploads/2026/12/Projet-de-Loi-de-Finances-Initiale-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 1 December 2026
-
-Guinea's budget directorate published the draft initial finance bill for 2027 as a PDF in December 2026. The extracted text is partly garbled.
 
 </div>
 

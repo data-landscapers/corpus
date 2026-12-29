@@ -1,11 +1,11 @@
 ---
 title: Tunisia — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: TUN
 ledger_rows: 96
 not_held: 4
-record: eec9a8d87120
+record: 4a17a3816597
 ---
 
 # News, Nov – Dec 2026
@@ -328,7 +328,7 @@ The African Development Bank approved a US$500,000 technical assistance grant to
 
 **[Tunisie : vers l’Internet par satellite et la fin du réseau de cuivre ?](https://www.tunisienumerique.com/tunisie-vers-linternet-par-satellite-et-la-fin-du-reseau-de-cuivre/)** — Tunisie Numerique, 19 November 2026
 
-TND 76m from ICT development fund for white zones; copper network to be retired before December 2027.
+Communication technologies minister Sofiane Hmissi told parliament that TND 76m from an ICT development fund will extend coverage to areas outside the three operators' obligations. Tunisie Telecom holds the contract. He also said Tunisia envisages retiring its copper network before December 2027, replacing it with fibre.
 
 </div>
 
@@ -1550,7 +1550,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Local governance calls for better access to budget data](https://www.nessma.tv/en/tunisia/actu/local-governance-calls-for-better-access-to-budget-data/613294)** — Nessma, 26 December 2026
 
-Survey of 1,055: 9% of those who knew of the citizen budget could consult it; braille and audio versions made.
+A survey of 1,055 people found that only 9% of those who knew of Tunisia's citizen budget had been able to consult it. The Tunisian Association for Local Governance wants budget documents published on time and in formats people with disabilities can use. It reported the finding on 26 December 2026.
 
 </div>
 

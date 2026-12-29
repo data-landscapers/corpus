@@ -1,10 +1,10 @@
 ---
 title: Cybersecurity — News, November – December 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 subject: infra.cybersec
 places: DZA; AGO; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GMB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: d9d83064f520
+record: cb5c49145f07
 ---
 
 # News, Nov – Dec 2026
@@ -1691,6 +1691,28 @@ Morocco's digital minister wants a shared security shield for national data, bui
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Projet de cyberdôme: «La CNDP est disposée à coopérer avec le gouvernement», assure son président](https://fr.le360.ma/economie/projet-de-cyberdome-la-cndp-est-disposee-a-cooperer-avec-le-gouvernement-assure-son-president_AAZFXJARVBGPDO4GO4SCZ3TWVQ/)** — Le360, 28 December 2026
+
+Morocco's data protection commission is willing to help with the government's planned cyber dome, announced on 22 December 2026. Its president, Omar Seghrouchni, said on 28 December that there had been no formal consultation yet.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Identity fraud and deepfake activity (Sumsub platform data)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Deepfake fraud expands despite declining fraud rates in African markets](https://businessamlive.com/deepfake-fraud-expands-despite-declining-fraud-rates-in-african-markets/)** — Business A.M., 27 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Sumsub's 2026-2027 fraud report records a 1,205% rise in deepfake activity in Algeria, the highest growth globally. Deepfakes rose 88% in Nigeria and 203% in Morocco, although overall identity fraud rates fell in both countries.
+
+</div>
+
 </div>
 
 ## Mozambique
@@ -1897,6 +1919,20 @@ Nigeria's interior minister said an AI-based system had blocked more than 72 mil
 **[Truecaller Blocks 48.9 Billion Spam Calls, Protects Nigerians Against Scammers](https://radionigerialagos.gov.ng/truecaller-blocks-48-9-billion-spam-calls-protects-nigerians-against-scammers/)** — Radio Nigeria Lagos, 24 December 2026
 
 Truecaller says it identified 69.2 billion spam calls in Nigeria from January to mid-December 2026. The company says it blocked 48.9 billion and issued 630 million fraud warnings.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Synthetic identity and deepfake fraud</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Deepfake fraud expands despite declining fraud rates in African markets](https://businessamlive.com/deepfake-fraud-expands-despite-declining-fraud-rates-in-african-markets/)** — Business A.M., 27 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Sumsub's 2026-2027 fraud report records a 1,205% rise in deepfake activity in Algeria, the highest growth globally. Deepfakes rose 88% in Nigeria and 203% in Morocco, although overall identity fraud rates fell in both countries.
 
 </div>
 
@@ -2837,11 +2873,20 @@ Zambia's cybersecurity agency is investigating a Christmas hack of government we
 
 <div class="bulletin-item" markdown="1">
 
+**[Analysis: Term Limits, The Hack And The Battle Over Blame](https://www.lusakatimes.com/2026/12/27/zambia-hack-battle-over-blame-term-limits/)** — Lusaka Times, 27 December 2026
+
+A Lusaka Times analysis examines the dispute over blame after hackers took over Zambian government websites to oppose removing presidential term limits. It finds neither side's theory of the hack proven.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[Hacked auditor had warned government on cyber security](https://www.lusakatimes.com/2026/12/27/hacked-auditor-had-warned-government-on-cyber-security/)** — Lusaka Times, 27 December 2026
 
 Zambia's Auditor General reported in October 2026 that the civil service payroll ran on an unsupported database no longer receiving security patches. Hackers defaced the office's website on Christmas Day; the audit finding did not concern the public websites.
 
 </div>
+
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Algeria — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: DZA
 ledger_rows: 94
 not_held: 6
-record: 3ea957990719
+record: a58b83cd122a
 ---
 
 # News, Nov – Dec 2026
@@ -1114,7 +1114,7 @@ Algeria's water ministry plans to extend SCADA remote supervision across hydraul
 
 **[عجال يتابع رقمنة قطاع الطاقة وملفات تقنية مرتبطة بالأنابيب](https://www.aljazairalyoum.dz/%d8%b9%d8%ac%d8%a7%d9%84-%d9%8a%d8%aa%d8%a7%d8%a8%d8%b9-%d8%b1%d9%82%d9%85%d9%86%d8%a9-%d9%82%d8%b7%d8%a7%d8%b9-%d8%a7%d9%84%d8%b7%d8%a7%d9%82%d8%a9-%d9%88%d9%85%d9%84%d9%81%d8%a7%d8%aa-%d8%aa%d9%82/)** — Al Djazair Al Youm, 27 December 2026
 
-Energy ministry reviews progress on the E-Tadkik database and ATTAD application.
+Algeria's energy minister, Mourad Adjal, chaired a meeting on 27 December 2026 to check progress on the E-Tadkik digital database and the ATTAD application. He asked for closer follow-up and for deadlines to be met.
 
 </div>
 
@@ -1128,7 +1128,7 @@ Energy ministry reviews progress on the E-Tadkik database and ATTAD application.
 
 **[وزارة الصحة تعتمد التحويل الإلكتروني للمرضى بين المؤسسات الصحية](https://www.aljazairalyoum.dz/%d9%88%d8%b2%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%b5%d8%ad%d8%a9-%d8%aa%d8%b9%d8%aa%d9%85%d8%af-%d8%a7%d9%84%d8%aa%d8%ad%d9%88%d9%8a%d9%84-%d8%a7%d9%84%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a/)** — Al Djazair Al Youm, 27 December 2026
 
-Ministry instruction makes the electronic medical record the single route for inter-hospital patient transfers.
+Algeria's health ministry issued an instruction on 27 December 2026 on moving patients between public health establishments. Transfer requests are to go through the electronic medical record only, without paper.
 
 </div>
 
@@ -1390,7 +1390,7 @@ Algeria's higher education and research minister announced five national researc
 
 **[MobilisCare : Maîtrise technique, vigilance, réactivité](https://new.horizons.dz/nationale/mobiliscare-maitrise-technique-vigilance-reactivite)** — Horizons, 28 December 2026
 
-Mobilis engineers describe the Algerian-built MobilisCare app, hosted on Algerian servers.
+Engineers at the Algerian operator Mobilis described how they develop MobilisCare, an application built by Algerian staff. Subscribers can use it to follow their usage, pay bills, top up, activate 5G and file complaints.
 
 </div>
 
@@ -1398,7 +1398,7 @@ Mobilis engineers describe the Algerian-built MobilisCare app, hosted on Algeria
 
 **[حلـول مبتكــرة.. و”مناعة رقمية” بعقول جزائرية](https://www.ech-chaab.com/2026/12/28/%D8%AD%D9%84%D9%80%D9%88%D9%84-%D9%85%D8%A8%D8%AA%D9%83%D9%80%D9%80%D8%B1%D8%A9-%D9%88%D9%85%D9%86%D8%A7%D8%B9%D8%A9-%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D8%A8%D8%B9%D9%82/)** — Ech-Chaab, 28 December 2026
 
-Mobilis reports MobilisCare past 2 million active users and runs a DZD 1 million bug-bounty challenge.
+Algeria's state operator Mobilis says its in-house MobilisCare app has passed 2 million active users. It is offering a DZD 1 million reward through a bug-bounty challenge.
 
 </div>
 

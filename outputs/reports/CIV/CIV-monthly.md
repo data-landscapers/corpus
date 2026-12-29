@@ -1,11 +1,11 @@
 ---
 title: Cote d'Ivoire — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: CIV
 ledger_rows: 119
 not_held: 9
-record: e26b2a9a385c
+record: f27b304d9b44
 ---
 
 # News, Nov – Dec 2026
@@ -986,7 +986,7 @@ WeAreTech profiles Anouar Traboulsi, who co-founded the Abidjan fintech Green-Pa
 
 **[Côte d'Ivoire : 248 milliards de FCFA d'e-commerce face à 71 307 milliards de mobile money](https://afritechub.com/articles/cote-d-ivoire-248-milliards-de-fcfa-d-e-commerce-face-a-71-307-milliards-de-mobile-money-x8rcp)** — Afritechub, 28 December 2026
 
-E-commerce near CFA 248bn against CFA 71,307bn of mobile-money transactions in 2025; 965 online-sale scams in 2024.
+Côte d'Ivoire's commerce ministry estimates e-commerce at about CFA 248 billion. BCEAO recorded CFA 71,307 billion in mobile money transactions in 2025.
 
 </div>
 
@@ -1268,7 +1268,7 @@ Côte d'Ivoire has appointed Hafou Toure as executive director of La Poste. The 
 
 **[Serge Assandé, directeur de la transformation numérique de la justice et de la dématérialisation des actes judiciaires](https://ebs.publicnow.com/view/09CF6D68A0EA2A7A4748D5A38988F6D73B94E113)** — Gouvernement de Côte d'Ivoire (via Public), 27 December 2026
 
-Justice ministry director reports 1,718,097 validated e-JUSTICE CI requests, up 305% on the 2025 period.
+Côte d'Ivoire's justice ministry reports 1,718,097 validated requests on its e-JUSTICE CI platform, against 424,170 in the same period of 2025. The Directorate of Civil and Criminal Affairs can now authenticate 92 types of document.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Egypt — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: EGY
 ledger_rows: 188
 not_held: 26
-record: 01b40d91edf4
+record: 84d61e273cd3
 ---
 
 # News, Nov – Dec 2026
@@ -2198,7 +2198,7 @@ Egypt's Public Prosecution is to send traffic clearance certificates electronica
 
 **[اجتماع لمتابعة مشروعات التحول الرقمي وحوكمة الأداء والخدمات بوزارة التنمية المحلية والبيئة والمحافظات](https://www.almasryalyoum.com/news/details/4450670)** — Al-Masry Al-Youm, 28 December 2026
 
-Local development minister reviews email security checks, e-correspondence and a new portal.
+Egypt's Minister of Local Development and Environment reviewed the ministry's digital transformation work. The meeting covered email security checks, electronic correspondence and a new portal.
 
 </div>
 
@@ -2212,7 +2212,7 @@ Local development minister reviews email security checks, e-correspondence and a
 
 **[وزير التخطيط والتنمية الاقتصادية يتفقد مركز خدمات مصر بالمقطم في زيارة مفاجئة](https://mped.gov.eg/singlenews?id=7373&lang=ar)** — Ministry of Planning and Economic Development (Egypt), 28 December 2026
 
-Misr Services Centres offer about 150 services at four sites and have completed 630,698 transactions.
+Egypt's planning ministry says the Misr Services Centres offer about 150 government services at four model sites, with three more in preparation. They have completed 630,698 transactions and collected over EGP 110 million.
 
 </div>
 
@@ -2234,7 +2234,7 @@ Misr Services Centres offer about 150 services at four sites and have completed 
 
 **[الإدارة المحلية الذكية في مصر: من رقمنة الخدمات إلى حوكمة صنع القرار القائم على البيانات (موجز سياسات)](https://repository.inp.edu.eg/items/07914859-1781-4c08-a68b-9c5d857462b0)** — معهد التخطيط القومي (Institute of National Planning), 1 November 2026
 
-INP Egypt policy brief on data-based local government: national data-governance body and shared standards.
+Egypt's Institute of National Planning published a policy brief in November 2026 on using data to govern local decisions. It proposes a national data governance body and shared standards.
 
 </div>
 

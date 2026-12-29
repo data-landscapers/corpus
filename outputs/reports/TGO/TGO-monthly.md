@@ -1,11 +1,11 @@
 ---
 title: Togo — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: TGO
 ledger_rows: 82
 not_held: 12
-record: 0efface571d4
+record: be2270a26c3a
 ---
 
 # News, Nov – Dec 2026
@@ -98,7 +98,7 @@ Togo's communication regulator, HARC, called on content creators, bloggers and i
 
 **[Implementation Status & Results Report: Togo Digital Acceleration Project (P179138)](https://documents1.worldbank.org/curated/en/099113026175029107/pdf/P179138-8b1ed968-9281-4d0b-9120-85f9c0d685fd.pdf)** — The World Bank, 30 November 2026
 
-Ratings cut to moderately satisfactory on unsigned connectivity contracts; USD 20m additional financing effective.
+The World Bank lowered Togo's digital acceleration project to moderately satisfactory in November 2026. Connectivity contracts had not been signed on time. Additional financing of US$20 million lets all five broadband lots be awarded together.
 
 </div>
 
@@ -714,7 +714,7 @@ Togo plans a secure X-Road network so that public bodies can share records inste
 
 **[Moins de documents, plus de célérité…, le Togo prépare un dispositif simplifié pour son administration](https://www.republiquetogolaise.tg/services-publics/2812-12632-moins-de-documents-plus-de-celerite-le-togo-prepare-un-dispositif-simplifie-pour-son-administration)** — Togo Officiel, 28 December 2026
 
-90-day roadmap for the X-Road-based RSIA drawn up at Lomé workshop of 22-23 December.
+Togo is preparing an X-Road-based network to let public bodies exchange data securely. A Lomé workshop on 22 and 23 December 2026 drew up a 90-day roadmap for it.
 
 </div>
 

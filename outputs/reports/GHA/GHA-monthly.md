@@ -1,11 +1,11 @@
 ---
 title: Ghana — News, Nov – Dec 2026
-compiled: 2026-12-28
-period: 2026-11-01 to 2026-12-28
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: GHA
 ledger_rows: 175
 not_held: 9
-record: 15ebfd0360b2
+record: fca9a5e2782a
 ---
 
 # News, Nov – Dec 2026
@@ -278,7 +278,7 @@ Summarised under [Data protection](#data-protection).
 
 **[Ghana's Constitution faces major changes: What Ghanaians could vote on in 2027](https://www.ghanaweb.com/GhanaHomePage/NewsArchive/Ghana-s-Constitution-faces-major-changes-What-Ghanaians-could-vote-on-in-2027-2067724)** — GhanaWeb, 27 December 2026
 
-Government prefers legislation to the proposed Article 18 protection for digital personal data.
+Ghana's government supports stronger digital privacy but prefers amending laws such as the Data Protection Act to changing Article 18 of the constitution. Draft bills on wider constitutional reform are expected in January 2027.
 
 </div>
 
@@ -694,7 +694,7 @@ Ghana's communications regulator is holding back MTN's outage compensation until
 
 **[MTN outage: Parliament to invite telecom operator, NCA over compensation – Bunkpurugu MP](https://www.citinewsroom.com/2026/12/mtn-outage-parliament-to-invite-telecom-operator-nca-over-compensation-bunkpurugu-mp/)** — Citi Newsroom, 27 December 2026
 
-Communications Committee to recall MTN and NCA after the festive break on outage compensation.
+Ghana's parliamentary Communications Committee plans to invite MTN Ghana and the communications regulator in the new year. Its chairman said the talks will cover compensation for an outage and how to prevent another.
 
 </div>
 
@@ -830,7 +830,7 @@ Ghana's communications regulator recorded 795 telecom network incidents from Jan
 
 **[Ghana tightens mobile quality standards, cutting call drop cap to 1% and threatening violators with penalties](https://ictbusiness.org/en/ghana-tightens-mobile-quality-standards-cutting-call-drop-cap-to-1-percent/)** — ICT Business Magazine, 26 December 2026
 
-Call-drop ceiling below 1% and call setup success above 95% in over 90% of active cells.
+Ghana's National Communications Authority has lowered the permitted mobile call drop rate from 3% to below 1%. Operators that exceed it breach their licence conditions and face penalties.
 
 </div>
 
@@ -1266,7 +1266,7 @@ A Bank of Ghana official said restrictions on interbank and mobile money interop
 
 **[Ghana Sees 48% Rise in Mobile Money Interoperability Transactions to GHS 7.4 billion](https://www.statsgh.com/banking-and-finance/ghana-sees-48percent-rise-in-mobile-money-interoperability-transactions-my78tfft)** — StatsGH, 28 December 2026
 
-October 2026: GHS 7.4bn across 36.4m transfers; GHS 61.9bn over the first ten months, on Bank of Ghana data.
+Mobile money transfers between Ghanaian networks reached GHS 7.4 billion in October 2026, up 48% on a year earlier. StatsGH, citing Bank of Ghana figures, counts 36.4 million transactions.
 
 </div>
 
@@ -2442,7 +2442,7 @@ Ghana's National Peace Council said it is talking to an unnamed US university ab
 
 **[AI to help identify gold deposits, regulate mining – Kwakye Ofosu](https://www.citinewsroom.com/2026/12/ai-to-help-identify-gold-deposits-regulate-mining-kwakye-ofosu/)** — Citi Newsroom, 28 December 2026
 
-Minister floats AI mapping of gold to curb illegal digging; a proposal under consideration, no programme stated.
+Ghana's government is considering artificial intelligence to locate gold deposits and regulate small and medium-scale mining. Minister of State Felix Kwakye Ofosu presented it as a proposal against the random digging by illegal miners that damages land.
 
 </div>
 

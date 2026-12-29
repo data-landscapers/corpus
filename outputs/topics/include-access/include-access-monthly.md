@@ -1,10 +1,10 @@
 ---
 title: Access to services — News, November – December 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 subject: include.access
 places: DZA; AGO; BEN; BFA; CPV; CAF; TCD; COM; CIV; DJI; COD; EGY; SWZ; ETH; GAB; GHA; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NGA; RWA; SYC; SLE; ZAF; SSD; TZA; TUN; UGA; ZMB; ZWE
-record: 48437e2ce671
+record: a809ba865ccb
 ---
 
 # News, Nov – Dec 2026
@@ -1281,6 +1281,20 @@ Uganda's Ministry of Public Service plans a Service Uganda Centre in Jinja, an o
 **[High cost hampers digital inclusion for persons with disabilities – UCC](https://pmldaily.com/news/world/2026/12/high-cost-hampers-digital-inclusion-for-persons-with-disabilities-ucc.html)** — PML Daily, 22 December 2026
 
 Uganda's communications regulator said in December 2026 that the cost of devices and assistive technology holds back persons with disabilities. Many trainees cannot go on practising the digital skills they learn.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Soma Sente banknote reader and companion assistive apps</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ugandan app that reads banknotes aloud enters pilot phase](https://www.ugstandard.com/ugandan-app-that-reads-banknotes-aloud-enters-pilot-phase/)** — UG Standard, 26 December 2026
+
+A Ugandan app called Soma Sente, which reads banknote values aloud for visually impaired people, is in pilot. It works offline in English, Luganda and Lusoga, and is funded through the Uganda Communications Commission's universal access fund.
 
 </div>
 
