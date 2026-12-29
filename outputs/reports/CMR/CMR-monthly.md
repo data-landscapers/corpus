@@ -1,11 +1,11 @@
 ---
 title: Cameroon — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: CMR
-ledger_rows: 71
+ledger_rows: 72
 not_held: 4
-record: a1bedad97271
+record: 15b1ba354258
 ---
 
 # News, Nov – Dec 2026
@@ -688,6 +688,20 @@ NuRAN Wireless reported in a Form 6-K of 12 November 2026 that rural 2G-to-4G up
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Orange Cameroun network degradation of 29 December 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Service degradation - Orange Cameroon](https://status.emnify.com/incidents/ryw5610h9m98)** — emnify (status page), 29 December 2026
+
+emnify traces 29 December degradation to Orange Cameroon’s network; intermittent faults persisted at 13:07 UTC.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -1179,6 +1193,14 @@ Payment gateway Smobilpay reported unstable Orange Money disbursements in Camero
 **[Performance degradation affecting MTN OpenAPI services](https://status.pawapay.io/incidents/jnlr6sx9fh9q)** — pawaPay (status page), 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 pawaPay reported degraded MTN mobile money services in Cameroon, Ghana and Zambia on 24 December 2026, from 09:06 UTC. It marked the incident resolved at 16:23 the same day.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Perfomance degradataion of Orange Money Cash-In / Dépôt services](https://smobilpay.statuspage.io/incidents/ltywtfxvgq2v)** — Smobilpay (status page), 29 December 2026
+
+Orange Money cash-in unstable on Smobilpay from 09:44 to resolution by 14:49 UTC, 29 December 2026.
 
 </div>
 
