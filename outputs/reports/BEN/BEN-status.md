@@ -265,7 +265,7 @@ In education, a [ministerial letter of February 2026 ordered every school direct
 
 [In 2019-20 a communes-association project put networked cash-desk software at single revenue windows in 12 communes](https://www.ancb.bj/index.php/projet/paacol.html). [In November 2026 the association's digital commission counted 35 applications from 27 providers across 13 functions in town halls, and weighed a single integrated package](https://www.lanation.bj/decentralisation/numerique-dans-les-mairies-lancb-mise-sur-la-mutualisation).
 
-[By May 2023 a development bank recorded 187 authorities, ministries, the presidency and prefectures connected in one administrative network, with every municipality to follow](https://www.kfw-entwicklungsbank.de/About-us/News/News-Details_765120.html). [The government's 2025 bond report counts 12 more town halls using the network's services in 2024](https://odd.finances.bj/wp-content/uploads/2025/03/Benin_Rapport-dallocation-et-dimpact-Eurobond-ODD_2025.pdf).
+[By May 2023 a development bank recorded 187 authorities, ministries, the presidency and prefectures connected in one administrative network, with every municipality to follow](https://www.kfw-entwicklungsbank.de/About-us/News/News-Details_765120.html). [The government's 2025 bond report counts 12 more town halls using the network's services in 2024](https://web.archive.org/web/20251117115938/https://odd.finances.bj/wp-content/uploads/2025/03/Benin_Rapport-dallocation-et-dimpact-Eurobond-ODD_2025.pdf).
 
 ### Rural digital data capture
 <!-- digital.rural -->

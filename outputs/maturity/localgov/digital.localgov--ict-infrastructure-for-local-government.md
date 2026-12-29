@@ -95,9 +95,9 @@ Twelve more communes' town halls joined the state's administration network in 20
 
 *On the government network; Advancing.*
 
-- The Ministry of Economy and Finance's 2025 SDG Eurobond report states that 12 new town halls used the services of the national administration network (RNA) in 2024; it is a count of additions in the year, with no cumulative total, beside the 77 communes the report gives for the country ([source, 2024](https://odd.finances.bj/wp-content/uploads/2025/03/Benin_Rapport-dallocation-et-dimpact-Eurobond-ODD_2025.pdf)).
-- The report records 12 new town halls in 2024 as using the services of the state's national administration network, under the government's Administration intelligente project ([source, 2024](https://odd.finances.bj/wp-content/uploads/2025/03/Benin_Rapport-dallocation-et-dimpact-Eurobond-ODD_2025.pdf)).
-- The report says the 12 new town halls of 2024 use 'the services' of the national administration network without naming them; the same table counts 12 new electronic mail-management (GEC) instances in 2024 at administrative structures, town halls and prefectures given as examples ([source, 2024](https://odd.finances.bj/wp-content/uploads/2025/03/Benin_Rapport-dallocation-et-dimpact-Eurobond-ODD_2025.pdf)).
+- The Ministry of Economy and Finance's 2025 SDG Eurobond report states that 12 new town halls used the services of the national administration network (RNA) in 2024; it is a count of additions in the year, with no cumulative total, beside the 77 communes the report gives for the country ([source, 2024](https://web.archive.org/web/20251117115938/https://odd.finances.bj/wp-content/uploads/2025/03/Benin_Rapport-dallocation-et-dimpact-Eurobond-ODD_2025.pdf)).
+- The report records 12 new town halls in 2024 as using the services of the state's national administration network, under the government's Administration intelligente project ([source, 2024](https://web.archive.org/web/20251117115938/https://odd.finances.bj/wp-content/uploads/2025/03/Benin_Rapport-dallocation-et-dimpact-Eurobond-ODD_2025.pdf)).
+- The report says the 12 new town halls of 2024 use 'the services' of the national administration network without naming them; the same table counts 12 new electronic mail-management (GEC) instances in 2024 at administrative structures, town halls and prefectures given as examples ([source, 2024](https://web.archive.org/web/20251117115938/https://odd.finances.bj/wp-content/uploads/2025/03/Benin_Rapport-dallocation-et-dimpact-Eurobond-ODD_2025.pdf)).
 
 ### Burkina Faso: 3 Established
 

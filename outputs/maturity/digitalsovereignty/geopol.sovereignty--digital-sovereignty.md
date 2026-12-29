@@ -165,7 +165,7 @@ Keeping state data under national control was a stated goal in 2024; a rule in f
 
 Ethiopia's digital strategy aims at a sovereign national cloud and the ID system runs on a government cloud; no rule in force covers state data.
 
-- The Ministry of Innovation and Technology says the Digital Ethiopia 2030 strategy is grounded in digital sovereignty, with a sovereign national cloud and strict enforcement of data sovereignty laws as its backbone ([source, 2025-12-29](https://www.ena.et/web/eng/w/eng_8021907)).
+- The Ministry of Innovation and Technology says the Digital Ethiopia 2030 strategy is grounded in digital sovereignty, with a sovereign national cloud and strict enforcement of data sovereignty laws as its backbone ([source, 2025-12-29](https://web.archive.org/web/20251229182745/https://www.ena.et/web/eng/w/eng_8021907)).
 
 ### Gabon: 2 Nascent
 

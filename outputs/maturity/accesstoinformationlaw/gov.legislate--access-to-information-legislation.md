@@ -181,7 +181,7 @@ South Sudan's 2013 access to information law is in force and its Information Com
 
 Tanzania's 2016 Access to Information Act has been in force since July 2017, with regulations made under it that December; no decision is reported.
 
-- Tanzania's Access to Information Regulations, 2017 (Government Notice No. 507, published 29 December 2017) were made under section 20 of the Access to Information Act, 2016; they set publication schemes, proactive release of budgets, accounts and contracts, and a request form ([source, 2017-12-29](https://media.tanzlii.org/media/legislation/322840/source_file/eca04a17c90b7c57/tz-act-gn-2017-507-publication-document.pdf)).
+- Tanzania's Access to Information Regulations, 2017 (Government Notice No. 507, published 29 December 2017) were made under section 20 of the Access to Information Act, 2016; they set publication schemes, proactive release of budgets, accounts and contracts, and a request form ([source, 2017-12-29](https://web.archive.org/web/20251231180147/https://media.tanzlii.org/media/legislation/322840/source_file/eca04a17c90b7c57/tz-act-gn-2017-507-publication-document.pdf)).
 - Civil society at an LHRC workshop discuss amending the Access to Information Act of 2016, whose section 5(1) gives every person the right to access information ([source, 2025-06-04](https://www.therespondents.co.tz/2025/06/tanzanias-access-to-information-and-ngo.html)).
 
 ### Togo: 4 Operating

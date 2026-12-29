@@ -265,7 +265,7 @@ Zambia's operators cut roaming charges with Southern African neighbours in 2026;
 
 - ZICTA says operators in the One Network Area, which includes Zambia, cut roaming tariffs by 3 to 93 percent and signed new bilateral roaming agreements ([source, 2026-06](https://www.zambiamonitor.com/zambia-five-sadc-states-cut-mobile-roaming-charges-in-push-for-regional-connectivity/)).
 - BOCRA says Zambia implemented the One Network Area framework jointly with Botswana, with Botswana operators' roaming data prices to Zambian networks cut by 82% to 93% ([source, 2026-03](https://www.bocra.org.bw/sites/default/files/BOCRA_ONA_Press_Release.pdf)).
-- COMESA reports that Zambia hosted, with World Bank support, the 3-5 November 2026 Lusaka workshop at which 15 member states validated the Regional Digital Inclusion Strategy and Action Plan ([source, 2026-11-05](https://www.comesa.int/regional-digital-inclusion-strategy-and-action-plan-validated/)).
+- COMESA reports that Zambia hosted, with World Bank support, the 3-5 November 2026 Lusaka workshop at which 15 member states validated the Regional Digital Inclusion Strategy and Action Plan ([source, 2026-11-05](https://web.archive.org/web/20261110103543/https://www.comesa.int/regional-digital-inclusion-strategy-and-action-plan-validated/)).
 
 ### Zimbabwe: 4 Operating
 
@@ -326,7 +326,7 @@ Ethiopia signed a three-year digital identity memorandum with Mozambique in Apri
 
 Guinea hosted Smart Africa's summit in November 2025 and signed a roaming protocol with Sierra Leone; nothing agreed is known to be in effect.
 
-- Sierra Leone's regulator NatCA and Guinea signed a protocol introducing free mobile roaming between the two countries at the 15th Session of the African Council of Regulators (CAR-15), held alongside the Transform Africa 2025 Summit; the source is dated 2025-11-17 and gives no exact signing day ([source, 2025-11](https://natca.gov.sl/2025/11/17/the-republic-of-sierra-leone-signs-free-roaming-agreement-with-republic-of-guinea-to-ease-cross-border-connectivity/)).
+- Sierra Leone's regulator NatCA and Guinea signed a protocol introducing free mobile roaming between the two countries at the 15th Session of the African Council of Regulators (CAR-15), held alongside the Transform Africa 2025 Summit; the source is dated 2025-11-17 and gives no exact signing day ([source, 2025-11](https://web.archive.org/web/20251128051539/https://natca.gov.sl/2025/11/17/the-republic-of-sierra-leone-signs-free-roaming-agreement-with-republic-of-guinea-to-ease-cross-border-connectivity/)).
 - Smart Africa's account says Guinea hosted the 7th Transform Africa Summit in Conakry in November 2025 (closing 19 November), with over 7,000 participants and 45 ministers; the document gives no single date for the event as a whole ([source, 2025-11](https://smartafrica.org/fr/le-transform-africa-summit-2025-confirme-la-dynamique-continentale-pour-une-afrique-digitale-unie-et-souveraine-depuis-la-guinee)).
 
 ### Mauritania: 3 Established

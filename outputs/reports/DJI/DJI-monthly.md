@@ -420,7 +420,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 <div class="bulletin-item" markdown="1">
 
-**[Corridor Djibouti-Ethiopie : paiement mobile et numéro vert pour les usagers](https://www.adi.dj/article/139102)** — Agence Djiboutienne d'Information (ADI), 13 November 2026
+**[Corridor Djibouti-Ethiopie : paiement mobile et numéro vert pour les usagers](https://web.archive.org/web/20261114122234/https://www.adi.dj/article/139102)** — Agence Djiboutienne d'Information (ADI), 13 November 2026
 
 Djibouti Ports Corridor Road (DPCR SA) announced on 13 November 2026 that Mobile Money is the only accepted payment for road-use fees on the Djibouti-Ethiopia corridor. Cash is refused at collection points. It also opened a 24-hour multilingual hotline on 5151. The hotline is run from the call centre of La Poste de Djibouti.
 

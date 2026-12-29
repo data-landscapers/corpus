@@ -8,7 +8,7 @@
 
 **Text.** The [Ethiopian News Agency describes Digital Ethiopia 2030 as a comprehensive national blueprint](<https://www.ena.et/web/eng/w/eng_7967007>). [It builds on the Homegrown Economic Reform Agenda](<https://www.ena.et/web/eng/w/eng_7967007>).
 
-**Period.** Digital Ethiopia 2025 covered 2020 to 2025, and the Prime Minister [said on 20 December 2025 that it had been completed](<https://www.ena.et/web/eng/w/eng_7967007>). The Ministry of Innovation and Technology [describes Digital Ethiopia 2030 as a five-year journey to 2030](<https://www.ena.et/web/eng/w/eng_8021907>).
+**Period.** Digital Ethiopia 2025 covered 2020 to 2025, and the Prime Minister [said on 20 December 2025 that it had been completed](<https://www.ena.et/web/eng/w/eng_7967007>). The Ministry of Innovation and Technology [describes Digital Ethiopia 2030 as a five-year journey to 2030](<https://web.archive.org/web/20251229182745/https://www.ena.et/web/eng/w/eng_8021907>).
 
 **Delivery plan.** [CIO Africa, on 27 January 2026, lists the targets for 2030](<https://cioafrica.co/digital-ethiopia-2030-charting-a-sovereign-path-to-prosperity/>): 100 percent 5G coverage in 100 cities and 128 million mobile subscribers. The others are a Fayda digital ID for every adult and digital payments up sevenfold.
 

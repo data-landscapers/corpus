@@ -296,7 +296,7 @@ By law births are recorded centrally at citizen reception centres, 153 of 168 eq
 
 *Identity integrated.*
 
-- The ANRPTS director general said on 3 August 2021 that 153 citizen reception centres had been received and equipped out of 168 to be built in communes and administrative centres to receive civil status declarations, enrol people and hand over secure documents; the figure is of centres equipped, against the planned network, not of centres stated to be entering events digitally ([source, 2021-08-03](https://www.ami.mr/archives/119459)).
+- The ANRPTS director general said on 3 August 2021 that 153 citizen reception centres had been received and equipped out of 168 to be built in communes and administrative centres to receive civil status declarations, enrol people and hand over secure documents; the figure is of centres equipped, against the planned network, not of centres stated to be entering events digitally ([source, 2021-08-03](https://web.archive.org/web/20250617165310/https://www.ami.mr/archives/119459)).
 
 ### Mauritius: 3 Established
 
