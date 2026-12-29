@@ -3,9 +3,9 @@ title: Guinea — News, Nov – Dec 2026
 compiled: 2026-12-29
 period: 2026-11-01 to 2026-12-29
 place: GIN
-ledger_rows: 54
+ledger_rows: 56
 not_held: 2
-record: 40e5397201ec
+record: 9c8985afa957
 ---
 
 # News, Nov – Dec 2026
@@ -197,6 +197,14 @@ A decree of 19 August 2026 sets the rules for applying the civil code's article 
 **[Diffusion d’images intimes d’une artiste guinéenne sur les réseaux sociaux : le parquet de Kaloum annonce l’ouverture d’une enquête et saisit l’OPROGEM](https://www.africaguinee.com/diffusion-dimages-intimes-dune-artiste-guineenne-sur-les-reseaux-sociaux-le-parquet-de-kaloum-annonce-louverture-dune-enquete-et-saisit-loprogem/)** — Africaguinee.com, 11 December 2026
 
 Guinea's Kaloum prosecutor announced an inquiry into the online spread of an artist's intimate images, reported on 11 December 2026. It will examine unauthorised disclosure of personal data under the 2016 cybersecurity and data protection law, alongside privacy offences.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kaloum : Moussa Condé, alias « Ednoc », remis en liberté, mais pas blanchi, procès renvoyé au 14 janvier](https://mediaguinee.com/2026/12/kaloum-moussa-conde-alias-ednoc-remis-en-liberte-mais-pas-blanchi-proces-renvoye-au-14-janvier/)** — Mediaguinee, 28 December 2026
+
+Former presidency communications director freed; trial citing cybersecurity law adjourned to 14 Jan 2027.
 
 </div>
 
@@ -638,6 +646,20 @@ Guinea's FDSI presented a World Bank-supported evaluation of the Unified Social 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">APIP business-creation one-stop shop and SYNERGUI platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinée : 18 288 entreprises immatriculées en 2026, un indicateur de la dynamique entrepreneuriale](https://mediaguinee.com/2026/12/guinee-18-288-entreprises-immatriculees-en-2026-un-indicateur-de-la-dynamique-entrepreneuriale/)** — Mediaguinee, 29 December 2026
+
+18,288 firms registered through the one-stop shop in 2026; 3,873 students and traders sensitised.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -1001,6 +1023,20 @@ Université Mercure International opened its second Digital Summit in Conakry on
 **[Marché de l’emploi : la Guinée veut bâtir un système d’information intégré pour mieux anticiper les besoins du marché](https://www.africaguinee.com/marche-de-lemploi-la-guinee-veut-batir-un-systeme-dinformation-integre-pour-mieux-anticiper-les-besoins-du-marche/)** — Africaguinee.com, 9 December 2026
 
 Guinea opened a workshop on 9 December 2026 to validate an ILO-supported diagnostic study for an integrated labour market information system. The national labour market office cited scattered data, weak coordination and irregular collection as current problems.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Quarterly national accounts</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Comptes nationaux du troisième trimestre 2026 : avec une croissance de 8,7 %, Ismaël Nabé met en avant le dynamisme de l’économie guinéenne](https://mediaguinee.com/2026/12/comptes-nationaux-du-troisieme-trimestre-2026-avec-une-croissance-de-87-ismael-nabe-met-en-avant-le-dynamisme-de-leconomie-guineenne/)** — Mediaguinee, 28 December 2026
+
+Q3 2026 real GDP up 8.7%, information and communications 9.8%; quarterly statistics briefings announced.
 
 </div>
 
