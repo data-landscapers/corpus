@@ -3,9 +3,9 @@ title: Somalia — News, Nov – Dec 2026
 compiled: 2026-12-29
 period: 2026-11-01 to 2026-12-29
 place: SOM
-ledger_rows: 54
+ledger_rows: 57
 not_held: 1
-record: 288c4fc562ad
+record: c162befd641b
 ---
 
 # News, Nov – Dec 2026
@@ -42,6 +42,8 @@ record: 288c4fc562ad
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
 ### Strategies, plans and policies
@@ -324,6 +326,22 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 </div>
 
+### Public debate and participation in policymaking
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Somalia Internet Governance Forum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Somalia's Deputy Prime Minister Officially Opens Somalia Internet Governance Forum 2026](https://sonna.so/en/article/Deputy-Prime-Minister-Opens-4th-Somalia-Internet-Governance-Forum-2026)** — SONNA, 29 December 2026
+
+Fourth national internet forum takes up AI governance, digital laws and rights in Mogadishu.
+
+</div>
+
+</div>
+
 ## Finance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
@@ -596,7 +614,35 @@ Somalia's National Payment System processed US$2.79 billion in January to Novemb
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Inward transfers recorded by the central bank</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Somali-Americans challenge Trump's remittance ban](https://itweb.africa/article/somali-americans-challenge-trumps-remittance-ban/KBpdg7pm8zzMLEew)** — ITWeb Africa, 29 December 2026
+
+Community leaders contest the proposed US remittance ban; no executive order yet issued.
+
+</div>
+
+</div>
+
 ### Registries
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Taxpayer register</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Soomaaliya oo markii ugu horreysay hirgelisay nidaamka Lambarka Aqoonsiga Canshuur-bixiyaha](https://www.hiiraan.com/news/2026/Nov/wararka_maanta24-195613.htm)** — Hiiraan Online, 23 November 2026
+
+Somalia introduces its first Taxpayer Identification Number system for businesses and citizens (November 2026).
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -971,6 +1017,14 @@ Congress has passed an export bill that would require firms from eight African c
 **[Trump plans ban on US remittances to Somalia](https://itweb.africa/article/trump-plans-ban-on-us-remittances-to-somalia/mYZRXM9gBPVvOgA8)** — ITWeb Africa, 28 December 2026
 
 President Trump said he had directed his administration to ban money transfers from the United States to Somalia. The executive order was still to come, with no timing or detail on how providers would be affected.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Somali-Americans challenge Trump's remittance ban](https://itweb.africa/article/somali-americans-challenge-trumps-remittance-ban/KBpdg7pm8zzMLEew)** — ITWeb Africa, 29 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
