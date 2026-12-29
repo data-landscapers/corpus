@@ -3,9 +3,9 @@ title: Tunisia — News, Nov – Dec 2026
 compiled: 2026-12-29
 period: 2026-11-01 to 2026-12-29
 place: TUN
-ledger_rows: 96
+ledger_rows: 99
 not_held: 4
-record: 4a17a3816597
+record: 49d3d3a6e721
 ---
 
 # News, Nov – Dec 2026
@@ -191,6 +191,20 @@ The head of the Arab ICT Organisation said on Tunisian radio on 16 December 2026
 **[Quand l’argent devient une frontière — Le Comesa face au défi des paiements africains](https://www.lapresse.tn/2026/12/27/quand-largent-devient-une-frontiere-le-comesa-face-au-defi-des-paiements-africains/)** — La Presse, 27 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 A La Presse feature puts exports among COMESA countries at about $14.6 billion in 2025, with money transfer still a barrier. It describes local-currency retail payments being piloted between Malawi and Zambia.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Budapest Convention on Cybercrime</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[إثبات الجرائم الإلكترونية بين الواقع والقانون](https://www.alchourouk.com/article/%D8%A5%D8%AB%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D8%B1%D8%A7%D8%A6%D9%85-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%88%D8%A7%D9%82%D8%B9-%D9%88%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86)** — Al Chourouk, 29 December 2026
+
+Lawyer's study of digital evidence: Decree-Law 54 sets no interception time limit or probative-value standard.
 
 </div>
 
@@ -490,6 +504,14 @@ Tunisia's trade ministry named a national electronic single window for import, e
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[وزير التجارة يشرف على أشغال الدورة الـ41 للمجلس الوطني للتجارة الخارجية](https://www.alchourouk.com/article/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D9%8A%D8%B4%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%A3%D8%B4%D8%BA%D8%A7%D9%84-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D9%8041-%D9%84%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9)** — Al Chourouk, 28 December 2026
+
+41st session on 28 December 2026 makes the foreign trade single window a national strategic priority.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -785,6 +807,14 @@ Tunisian Customs said on 6 December 2026 that first test phases of its new SINDA
 **[الإنطلاق الفعلي لمنصة الخدمات على الخط الخاصة بنظام «سند 2» للديوانة](https://www.douane.gov.tn/ar/?news=%D8%A7%D9%84%D8%A5%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%81%D8%B9%D9%84%D9%8A-%D9%84%D9%85%D9%86%D8%B5%D8%A9-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AE%D8%B7-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9-%D8%A8%D9%86%D8%B8%D8%A7%D9%85-%C2%AB%D8%B3%D9%86%D8%AF-2%C2%BB-%D9%84%D9%84%D8%AF%D9%8A%D9%88%D8%A7%D9%86%D8%A9)** — Direction générale des douanes (Tunisie), 16 December 2026
 
 Tunisian Customs opened the SINDA 2 online services platform on 16 December 2026. It issues the permits and administrative decisions that fall to the customs directorate.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[خدمة مطالب رخص الجولان عن بعد.. الديوانة تُوضح](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1131227-%d8%ae%d8%af%d9%85%d8%a9-%d9%85%d8%b7%d8%a7%d9%84%d8%a8-%d8%b1%d8%ae%d8%b5-%d8%a7%d9%84%d8%ac%d9%88%d9%84%d8%a7%d9%86-%d8%b9%d9%86-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d8%af%d9%8a%d9%88%d8%a7%d9%86%d8%a9/)** — Assabah News, 28 December 2026
+
+Vehicle circulation permit requests now filed online under SINDA 2; Smart Traveller app being updated.
 
 </div>
 
@@ -1122,6 +1152,20 @@ Tunisia's financial market authority plans to digitise regulatory filings and wi
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">French consulate visa appointment waiting list</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[قنصلية فرنسا بتونس: سنعتمد منظومة جديدة لإسناد مواعيد إيداع مطالب الحصول على التأشيرة](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1131402-%d9%82%d9%86%d8%b5%d9%84%d9%8a%d8%a9-%d9%81%d8%b1%d9%86%d8%b3%d8%a7-%d8%a8%d8%aa%d9%88%d9%86%d8%b3-%d8%b3%d9%86%d8%b9%d8%aa%d9%85%d8%af-%d9%85%d9%86%d8%b8%d9%88%d9%85%d8%a9-%d8%ac%d8%af%d9%8a%d8%af/)** — Assabah News, 29 December 2026
+
+From January 2027, short-stay visa slots drawn at random from an online TLScontact waiting list within 60 days.
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -1260,6 +1304,20 @@ A Tunisian customs officer said on 1 December 2026 that AI would be added the fo
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tunis stock exchange AI avatar</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مدير عام بورصة تونس لـ"الصباح": "توناندكس" يقفز بـ42 % في 2026.. والذكاء الاصطناعي يدخل بورصة تونس](https://www.assabahnews.tn/ar/%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d8%a8%d8%a7%d8%ad/1131321-1131321/)** — Assabah News, 29 December 2026
+
+Director-general: Optiq V2 live since 14 December, AI avatar planned for new site, commodity exchange awaits law.
+
+</div>
+
+</div>
+
 ### ICT Industry
 
 <div class="monthly-story" markdown="1">
@@ -1299,6 +1357,14 @@ Tunisia's telecom operators and internet providers earned 334.1 million dinars i
 **[بورصة تونس تطوّر نظام التداول](https://www.alchourouk.com/article/%D8%A8%D9%88%D8%B1%D8%B5%D8%A9-%D8%AA%D9%88%D9%86%D8%B3-%D8%AA%D8%B7%D9%88%D9%91%D8%B1-%D9%86%D8%B8%D8%A7%D9%85-%D8%A7%D9%84%D8%AA%D8%AF%D8%A7%D9%88%D9%84)** — Al Chourouk, 11 December 2026
 
 The Tunis stock exchange announced that a new version of its Optiq electronic trading system starts on 14 December 2026. Trading rules are unchanged.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[مدير عام بورصة تونس لـ"الصباح": "توناندكس" يقفز بـ42 % في 2026.. والذكاء الاصطناعي يدخل بورصة تونس](https://www.assabahnews.tn/ar/%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d8%a8%d8%a7%d8%ad/1131321-1131321/)** — Assabah News, 29 December 2026
+
+Summarised under [AI](#ai).
 
 </div>
 
