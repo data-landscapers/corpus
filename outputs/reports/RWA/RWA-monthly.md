@@ -3,9 +3,9 @@ title: Rwanda — News, Nov – Dec 2026
 compiled: 2026-12-29
 period: 2026-11-01 to 2026-12-29
 place: RWA
-ledger_rows: 73
+ledger_rows: 75
 not_held: 7
-record: 100dad768f58
+record: bd7effab28d8
 ---
 
 # News, Nov – Dec 2026
@@ -740,6 +740,20 @@ KCB Group said on 22 December 2026 that it had completed the purchase of a minor
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN MoMo Uganda merchant payments in Rwanda</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Safaricom Extends M-PESA Payments To Uganda, Tanzania And Rwanda](https://trendsnafrica.com/safaricom-extends-m-pesa-payments-to-uganda-tanzania-and-rwanda/)** — Trends n Africa, 27 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Limits of KSh250,000 a payment and KSh500,000 a day; MTN Uganda side live 8 December; Ethiopia planned.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -1199,6 +1213,20 @@ MTN Rwanda and UNHCR launched a connectivity programme at Mahama refugee camp on
 **[How Persons with Disabilities in Rwanda are Claiming their Place in a Digital Society](https://cipesa.org/2026/12/how-persons-with-disabilities-in-rwanda-are-claiming-their-place-in-a-digital-society/)** — CIPESA, 21 December 2026
 
 A guest article by the disability group OIPPA, published by CIPESA on 21 December 2026, describes barriers disabled people face in Rwanda's online services. These include Irembo and other state portals. A coalition for digital accessibility has formed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mbaza citizen engagement platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt to upgrade MBAZA as complaints near two million](https://www.newtimes.co.rw/article/41545/news/technology/govt-to-upgrade-mbaza-as-complaints-near-two-million)** — The New Times, 29 December 2026
+
+1,953,261 complaints logged since January 2026, 99.8% answered; upgrade planned for 2027.
 
 </div>
 
