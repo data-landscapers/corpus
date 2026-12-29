@@ -3,9 +3,9 @@ title: Zimbabwe — News, Nov – Dec 2026
 compiled: 2026-12-29
 period: 2026-11-01 to 2026-12-29
 place: ZWE
-ledger_rows: 81
+ledger_rows: 82
 not_held: 5
-record: 06eaa9e57e53
+record: ba571404850a
 ---
 
 # News, Nov – Dec 2026
@@ -967,6 +967,20 @@ Zinara unveiled a Unified Compliance Disc in Masvingo on 17 December 2026. It co
 **[Zimbabwe introduces electronic traffic management system to save lives](https://www.connectingafrica.com/regulation/zimbabwe-introduces-electronic-traffic-management-system-to-save-lives)** — Connecting Africa, 15 December 2026
 
 Zimbabwe says its AI-supported traffic management system has detected over six million violations since June 2026. It covers under 25% of the targeted points in Harare. A second phase and a linked demerit-point system are planned.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Parliament's online petition portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[You can now skip the Clerk and petition Parliament online](https://news-days.com/you-can-now-skip-the-clerk-and-petition-parliament-online/)** — NewsDay, 29 December 2026
+
+How the portal works, what Standing Orders require and why petitions fail or sit unacted.
 
 </div>
 
