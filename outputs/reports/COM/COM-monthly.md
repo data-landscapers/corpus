@@ -1,11 +1,11 @@
 ---
 title: Comoros — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: COM
 ledger_rows: 28
 not_held: 21
-record: 93f3ffbb0333
+record: 3a9e2d313923
 ---
 
 # News, Nov – Dec 2026
@@ -309,6 +309,14 @@ On 9 November 2026 the Comorian health and social protection minister met a Worl
 **[Registre social unique : Les autorités locales de Ngazidja sensibilisées](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/registre-social-unique-les-autorit%C3%A9s-locales-de-ngazidja-sensibilis%C3%A9es-.html)** — La Gazette des Comores, 24 December 2026
 
 Comoros has opened a digital enrolment phase for its single social registry, aiming for 100,000 households. More than 80,000 are already registered. Local authorities on Ngazidja were briefed on it on 23 December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Registre social unique : Les futurs enquêteurs d'Anjouan outillés](https://lagazettedescomores.com/société/registre-social-unique-les-futurs-enquêteurs-danjouan-outillés-.html)** — La Gazette des Comores, 29 December 2026
+
+Five-day Anjouan enumerator training on KoBoToolbox and ODK Collect feeds the Single Social Registry.
 
 </div>
 
