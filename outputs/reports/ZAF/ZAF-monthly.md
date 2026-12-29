@@ -3,9 +3,9 @@ title: South Africa — News, Nov – Dec 2026
 compiled: 2026-12-29
 period: 2026-11-01 to 2026-12-29
 place: ZAF
-ledger_rows: 204
+ledger_rows: 208
 not_held: 14
-record: 1479389b5cf6
+record: f95400e67038
 ---
 
 # News, Nov – Dec 2026
@@ -1490,6 +1490,28 @@ South African booking platform LekkeSlaap told guests on 6 November 2026 that th
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">NightsBridge booking-platform breach</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Accommodation booking platform LekkeSlaap suffers cyber attack](https://www.itweb.co.za/article/accommodation-booking-platform-lekkeslaap-suffers-cyber-attack/KBpdgvpmwV47LEew)** — ITWeb South Africa, 6 November 2026
+
+Summarised under [Cybersecurity](#cybersecurity).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Booking platform data breach could affect tourists in Namibia](https://www.namibian.com.na/booking-platform-data-breach-could-affect-tourists-in-namibia/)** — The Namibian, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a>
+
+NightsBridge breach of 24 December 2026 leaves Namibian lodge guests exposed to WhatsApp phishing.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">SA Home Loans breach</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2261,6 +2283,20 @@ Summarised under [New investments](#new-investments).
 **[10 South African fintechs to watch in 2027](https://techcabal.com/2026/12/24/south-african-fintechs-to-watch-2027/)** — TechCabal, 24 December 2026
 
 Summarised under [New investments](#new-investments).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African Bank limits on PayShap</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[South Africa’s African Bank caps PayShap after spike in fraud](https://africa.dailynewsegypt.com/african-bank-payshap-limits/)** — DNE Africa, 29 December 2026
+
+R24,999 outgoing cap two days after suspension; instant payments still off.
 
 </div>
 
@@ -3039,6 +3075,34 @@ Hubtiger, co-founded by South African Stuart Blyth in 2018, sells software to eq
 **[10 South African fintechs to watch in 2027](https://techcabal.com/2026/12/24/south-african-fintechs-to-watch-2027/)** — TechCabal, 24 December 2026
 
 Summarised under [New investments](#new-investments).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Spar Group SAP programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Spar pours R2.2bn into tech overhaul](https://www.itweb.co.za/article/spar-pours-r22bn-into-tech-overhaul/xnklOvz16Llq4Ymz)** — ITWeb South Africa, 29 December 2026
+
+R1.5bn of R2.2bn SAP budget spent; rollout to FY2028; cyber risk flagged.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Spar Mobile virtual network</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Spar pours R2.2bn into tech overhaul](https://www.itweb.co.za/article/spar-pours-r22bn-into-tech-overhaul/xnklOvz16Llq4Ymz)** — ITWeb South Africa, 29 December 2026
+
+Summarised under [ICT Industry](#ict-industry).
 
 </div>
 
