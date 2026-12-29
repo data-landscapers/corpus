@@ -3,9 +3,9 @@ title: Morocco — News, Nov – Dec 2026
 compiled: 2026-12-29
 period: 2026-11-01 to 2026-12-29
 place: MAR
-ledger_rows: 155
+ledger_rows: 158
 not_held: 11
-record: 6a5ce39fa539
+record: 4aab832b4d8a
 ---
 
 # News, Nov – Dec 2026
@@ -274,6 +274,14 @@ Morocco's interior minister presented a draft organic law on House of Councillor
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**["الداخلية" تستعين بالرقمنة والصرامة لضبط الاستحقاقات الانتخابية لـ2027](https://www.hespress.com/%d8%a7%d9%84%d8%af%d8%a7%d8%ae%d9%84%d9%8a%d8%a9-%d8%aa%d8%b3%d8%aa%d8%b9%d9%8a%d9%86-%d8%a8%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%86%d8%a9-%d9%88%d8%a7%d9%84%d8%b5%d8%b1%d8%a7%d9%85%d8%a9-%d9%84%d8%b6-1863623.html)** — Hespress, 29 December 2026
+
+Electoral bills would regulate campaign technology and digitise transmission of some count records before 2027.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -499,6 +507,14 @@ A Moroccan MP has asked the Interior Minister in writing for a legal framework f
 **[بين القضاء والشارع .. مواجهة جديدة تجمع الطاكسيات والنقل عبر التطبيقات](https://www.hespress.com/%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d8%a1-%d9%88%d8%a7%d9%84%d8%b4%d8%a7%d8%b1%d8%b9-%d9%85%d9%88%d8%a7%d8%ac%d9%87%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d8%aa%d8%ac%d9%85%d8%b9-1860853.html)** — Hespress, 24 December 2026
 
 A Moroccan transport organisation said it had complained to the chief public prosecutor on 23 December 2026. It objects to unlicensed transport through ride-hailing apps. A rival union's leader argued that the real problem is the lack of a legal framework.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[طاكسيات تحتج ضد "تطبيقات البيضاء"](https://www.hespress.com/%d8%b7%d8%a7%d9%83%d8%b3%d9%8a%d8%a7%d8%aa-%d8%aa%d8%ad%d8%aa%d8%ac-%d8%b6%d8%af-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%a8%d9%8a%d8%b6%d8%a7%d8%a1-1863087.html)** — Hespress, 29 December 2026
+
+Taxi drivers protest in central Casablanca against unlicensed app-based transport.
 
 </div>
 
@@ -981,6 +997,20 @@ Morocco's data protection commission is willing to help with the government's pl
 **[Deepfake fraud expands despite declining fraud rates in African markets](https://businessamlive.com/deepfake-fraud-expands-despite-declining-fraud-rates-in-african-markets/)** — Business A.M., 27 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Sumsub's 2026-2027 fraud report records a 1,205% rise in deepfake activity in Algeria, the highest growth globally. Deepfakes rose 88% in Nigeria and 203% in Morocco, although overall identity fraud rates fell in both countries.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Suspension of internet access in Casablanca's district administrations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[شبح “الهاكرز” يعزل مقاطعات البيضاء رقميا](https://assabah.ma/973966.html)** — Assabah, 29 December 2026
+
+City council cuts internet to district computers as a precaution against hackers.
 
 </div>
 
@@ -1804,6 +1834,14 @@ Some Casablanca lawyers have objected to a company running electronic voting in 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[الفرز الإلكتروني يغضب محامي البيضاء](https://assabah.ma/973929.html)** — Assabah, 29 December 2026
+
+Losing candidates dispute the electronic count in Casablanca bar council elections.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2067,6 +2105,20 @@ Morocco's interior ministry has sent regional councils a model statute for a dig
 **["الداخلية" تتجه إلى إحداث شركات للرقمنة والذكاء الترابي في جهات المملكة](https://www.hespress.com/%d8%a7%d9%84%d8%af%d8%a7%d8%ae%d9%84%d9%8a%d8%a9-%d8%aa%d8%aa%d8%ac%d9%87-%d8%a5%d9%84%d9%89-%d8%a5%d8%ad%d8%af%d8%a7%d8%ab-%d8%b4%d8%b1%d9%83%d8%a7%d8%aa-%d9%84%d9%84%d8%b1%d9%82%d9%85%d9%86%d8%a9-1861356.html)** — Hespress, 26 December 2026
 
 Summarised under [Digitalisation of sub-national government](#digitalisation-of-sub-national-government).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Casablanca tramway line T1 video-surveillance and network upgrade</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[تحديث كاميرات مراقبة ترامواي الدار البيضاء يكلف زهاء 38 مليون درهم](https://www.hespress.com/%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7%d8%aa-%d9%85%d8%b1%d8%a7%d9%82%d8%a8%d8%a9-%d8%aa%d8%b1%d8%a7%d9%85%d9%88%d8%a7%d9%8a-%d8%a7%d9%84%d8%af%d8%a7%d8%b1-%d8%a7%d9%84-1863545.html)** — Hespress, 29 December 2026
+
+About Dh38m to move tram line T1 to 560 digital cameras and a 10 Gbps network.
 
 </div>
 
@@ -2474,6 +2526,8 @@ The board of Technopark Morocco has asked its chief executive to draft a new str
 <a href="#literacy">Literacy</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#training-and-skills">Training and skills</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#research-institutions">Research institutions</a>
 </nav>
 
 ### Literacy
@@ -2623,6 +2677,30 @@ Summarised under [AI](#ai).
 **[الذكاء الاصطناعي.. إطلاق برنامج وطني لتأهيل المهن ومواكبة التحولات التكنولوجية في مختلف القطاعات](https://maroc.ma/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D9%88%D8%B7%D9%86%D9%8A-%D9%84%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%87%D9%86-%D9%88%D9%85%D9%88%D8%A7%D9%83%D8%A8%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%AE%D8%AA%D9%84%D9%81-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9%D8%A7%D8%AA)** — Maroc.ma, 23 December 2026
 
 Summarised under [AI](#ai).
+
+</div>
+
+</div>
+
+### Research institutions
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CoAtt-SF eye-disease image classifier (Hassan II University)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CoAtt-SF: a cross-attentive hybrid CNN–Transformer framework for ocular disease classification](https://doi.org/10.3389/frai.2026.1960375)** — Frontiers in Artificial Intelligence, 24 December 2026
+
+Hassan II University study: CNN-Transformer model classifies retinal disease on four public datasets.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[ابتكار مغربي يرصد اعتلال الشبكية](https://www.hespress.com/%d8%a7%d8%a8%d8%aa%d9%83%d8%a7%d8%b1-%d9%85%d8%ba%d8%b1%d8%a8%d9%8a-%d9%8a%d8%b1%d8%b5%d8%af-%d8%a7%d8%b9%d8%aa%d9%84%d8%a7%d9%84-%d8%a7%d9%84%d8%b4%d8%a8%d9%83%d9%8a%d8%a9-1862390.html)** — Hespress, 28 December 2026
+
+CoAtt-SF model grades eye disease from fundus images; not yet clinically tested.
 
 </div>
 
