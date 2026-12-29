@@ -3,9 +3,9 @@ title: Congo — News, Nov – Dec 2026
 compiled: 2026-12-29
 period: 2026-11-01 to 2026-12-29
 place: COG
-ledger_rows: 39
+ledger_rows: 40
 not_held: 6
-record: 207c9c5203eb
+record: fc807192d604
 ---
 
 # News, Nov – Dec 2026
@@ -109,6 +109,28 @@ Congo's finance minister told the Senate that a platform to digitise local autho
 **[Exemption de visas d'entrée au Congo : la loi attend les textes d'application après son adoption au Parlement](https://www.adiac-congo.com/content/exemption-de-visas-dentree-au-congo-la-loi-attend-les-textes-dapplication-apres-son-adoption)** — Les Dépêches de Brazzaville (ADIAC), 26 December 2026
 
 Congo's parliament has passed a law ending entry visas for African nationals from 1 January 2027, with compulsory online declaration before travel. The interior minister said the system was built, while implementing decrees awaited the law's promulgation.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Compte rendu du Conseil des ministres du lundi 28 décembre](https://www.adiac-congo.com/node/172986)** — Les Depeches de Brazzaville, 29 December 2026
+
+Decree on e-visa and travel authorisation system adopted 28 December, implementing law 23-2026 before 1 January.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bill for a code of civil, commercial and administrative procedure</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Compte rendu du Conseil des ministres du lundi 28 décembre](https://www.adiac-congo.com/node/172986)** — Les Depeches de Brazzaville, 29 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -541,6 +563,14 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[Exemption de visas d'entrée au Congo : la loi attend les textes d'application après son adoption au Parlement](https://www.adiac-congo.com/content/exemption-de-visas-dentree-au-congo-la-loi-attend-les-textes-dapplication-apres-son-adoption)** — Les Dépêches de Brazzaville (ADIAC), 26 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Compte rendu du Conseil des ministres du lundi 28 décembre](https://www.adiac-congo.com/node/172986)** — Les Depeches de Brazzaville, 29 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
 
