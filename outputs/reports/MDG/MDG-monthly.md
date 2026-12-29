@@ -1,11 +1,11 @@
 ---
 title: Madagascar — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: MDG
-ledger_rows: 54
+ledger_rows: 56
 not_held: 4
-record: c6b27eb94f07
+record: b8f48971c997
 ---
 
 # News, Nov – Dec 2026
@@ -630,6 +630,20 @@ Madagascar's civil-registration and identity centre (CNECI) and data-protection 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Orinasa online business registration platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ZOOM SUR LES CINQ ANS DE LA PLATEFORME ORINASA : UN OUTIL AU SERVICE DE LA SIMPLIFICATION ET DE LA MODERNISATION DES FORMALITÉS D’ENTREPRISE](https://edbm.mg/fr)** — Economic Development Board of Madagascar (EDBM), 7 December 2026
+
+7,972 companies created via ORINASA by 17 November 2026; amendment and deregistration planned for 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Electoral roll reconstitution</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -637,6 +651,14 @@ Madagascar's civil-registration and identity centre (CNECI) and data-protection 
 **[Processus électoral-CENI : Plus de 10 millions d’électeurs inscrits](https://midi-madagasikara.mg/plus-de-10-millions-delecteurs-inscrits/)** — Midi Madagasikara, 24 December 2026
 
 Summarised under [Cybersecurity](#cybersecurity).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liste électorale - La Ceni démasque des irrégularités](https://www.lexpress.mg/2026/12/liste-electorale-la-ceni-demasque-des.html)** — L'Express de Madagascar, 28 December 2026
+
+Electoral commission to reopen its website and online voter registration, shut as a precaution against hacking.
 
 </div>
 
@@ -986,6 +1008,14 @@ Madagascar's statistics institute INSTAT held a five-day workshop in Antananariv
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Recensement de la population : Les préparatifs de 2028 sont lancés](https://midi-madagasikara.mg/recensement-de-la-population-les-preparatifs-de-2028-sont-lances/)** — Midi Madagasikara, 29 December 2026
+
+INSTAT pilots digital census mapping in six regions ahead of the 2028 population census.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1029,6 +1059,20 @@ Transparency International's Madagascar chapter and Resource Justice Network Mad
 **[Coopération : Deux accords renforcent la sécurité maritime](https://www.lexpress.mg/2026/12/cooperation-deux-accords-renforcent-la.html)** — L'Express de Madagascar, 23 December 2026
 
 Madagascar's port, maritime and river agency signed two agreements on 22 December 2026. One covers information sharing with the gendarmerie; the other gives ports real-time weather data and cyclone warnings from the meteorology directorate.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">OMNIS geological and petroleum data bank</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ressources stratégiques : Un siècle de données géologiques, un atout majeur pour Madagascar](https://midi-madagasikara.mg/ressources-strategiques-un-siecle-de-donnees-geologiques-un-atout-majeur-pour-madagascar/)** — Midi Madagasikara, 29 December 2026
+
+OMNIS holds petroleum exploration data back to 1900 and is moving tape archives to newer media.
 
 </div>
 
