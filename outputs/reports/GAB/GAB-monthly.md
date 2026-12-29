@@ -1,11 +1,11 @@
 ---
 title: Gabon — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+compiled: 2026-12-29
+period: 2026-11-01 to 2026-12-29
 place: GAB
-ledger_rows: 58
+ledger_rows: 60
 not_held: 9
-record: 40453614cb19
+record: cfdb870dbeea
 ---
 
 # News, Nov – Dec 2026
@@ -73,6 +73,14 @@ On 18 December 2026 Gabon put a draft national AI strategy for 2026-2030 to a va
 **[Gabon IA 2030 : le pays poursuit l’élaboration de sa stratégie nationale](https://union.sonapresse.com/fr/gabon-ia-2030-le-pays-poursuit-lelaboration-de-sa-strategie-nationale)** — L'Union - Sonapresse, 21 December 2026
 
 Gabon's digital economy minister presented work on a 2026-2030 national AI strategy on 18 December 2026, with technical support from UNDP. The presentation covered the strategic directions, an implementation roadmap and a draft framework law to regulate AI.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[IA au Gabon : un usage réel, mais au petit trot](https://union.sonapresse.com/fr/ia-au-gabon-un-usage-reel-mais-au-petit-trot)** — L'Union - Sonapresse, 29 December 2026
+
+Microsoft data: 15.7% of working-age Gabonese used AI in Q2 2026, below 18.8% world average; top of five Cemac states.
 
 </div>
 
@@ -405,6 +413,8 @@ Gabon's digital terrestrial television project with African Union Communications
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#registries">Registries</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
@@ -489,6 +499,22 @@ The Banque pour le commerce et l'entrepreneuriat du Gabon launched B-CASH, a mob
 **[Communiqué final du Conseil des ministres du 15 décembre 2026](https://agpgabon.ga/wp-content/uploads/2026/12/Communique-final-du-15-decembre-2026-JAL-.pdf)** — Présidence de la République gabonaise, 15 December 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+### Registries
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Guichet Numérique de l'Investissement (GNI)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guide de la Formalisation des Entreprises au Gabon](https://www.investingabon.ga/mediatheque/download/19)** — ANPI-Gabon, 1 November 2026
+
+November 2026 edition: 48-hour target, online window GNI; sole business costs 50,000 CFA francs for nationals.
 
 </div>
 
@@ -769,6 +795,20 @@ Gabon presented OBONE AI at an OIF workshop on language models in November 2026.
 **[Gabon's Melba Orlie Nzang Meyo Develops AI Interpreter for Fang Language Speakers](https://www.wearetech.africa/en/fils-uk/tech-stars/gabons-melba-orlie-nzang-meyo-develops-ai-interpreter-for-fang-language-speakers)** — We are Tech, 18 November 2026
 
 Gabonese start-up ZAIA offers Obone AI, which translates between French, English and Fang in text and speech. Melba Orlie Nzang Meyo founded the company. The tool, launched in 2025, is meant to help Fang speakers reach health, education and government information.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Working-age population using AI</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[IA au Gabon : un usage réel, mais au petit trot](https://union.sonapresse.com/fr/ia-au-gabon-un-usage-reel-mais-au-petit-trot)** — L'Union - Sonapresse, 29 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
