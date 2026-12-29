@@ -3,9 +3,9 @@ title: Libya — News, Nov – Dec 2026
 compiled: 2026-12-29
 period: 2026-11-01 to 2026-12-29
 place: LBY
-ledger_rows: 72
+ledger_rows: 76
 not_held: 3
-record: 22cb4ee2b976
+record: 94a64f56f5bc
 ---
 
 # News, Nov – Dec 2026
@@ -202,6 +202,22 @@ Hammamet is due to host an Algerian, Tunisian and Libyan smart security summit f
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Tunisie-Algérie-Libye : un sommet régional sur la cybersécurité et l’intelligence artificielle](https://www.webmanagercenter.com/2026/12/29/580131/tunisie-algerie-libye-un-sommet-regional-sur-la-cybersecurite-et-lintelligence-artificielle/)** — Webmanagercenter (with TAP), 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XNA/XNA-monthly.html" title="XNA">North Africa</a>
+
+Three-day academic meeting in Hammamet from 28 December 2026 on cyberattacks, AI and digital sovereignty.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[قمّة تونسية- جزائرية- ليبية بالحمامات.. توجه نحو أمن ذكي وسيادة رقمية مشتركة](https://www.assabahnews.tn/ar/%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d8%a8%d8%a7%d8%ad/1131340-%d9%82%d9%85%d9%91%d8%a9-%d8%aa%d9%88%d9%86%d8%b3%d9%8a%d8%a9-%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1%d9%8a%d8%a9-%d9%84%d9%8a%d8%a8%d9%8a%d8%a9-%d8%a8%d8%a7%d9%84%d8%ad%d9%85%d8%a7%d9%85%d8%a7%d8%aa/)** — Assabah News, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XNA/XNA-monthly.html" title="XNA">North Africa</a>
+
+Summit opened 28 December aims at joint data-protection plans; speakers urge banking risk unit and data sovereignty.
+
+</div>
+
 </div>
 
 ## ICT Infrastructure
@@ -283,6 +299,36 @@ The municipality of Ghat in Libya announced on 11 December 2026 that a new fibre
 **[Fibre optique : le Tchad renforce son maillage numérique et ouvre une liaison vers la Libye](https://lendjampost.com/fibre-optique-le-tchad-renforce-son-maillage-numerique-et-ouvre-une-liaison-vers-la-libye/)** — Le N'Djam Post, 28 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
 
 Chad brought fibre links into service in eastern localities at Amdjarass and began work on a line to Koufra in Libya. Both belong to the second phase of a self-financed modernisation project planning 775 km of backbone.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Chad Begins 1,028 km Fibre Optic Project Connecting to Kufra, Libya](https://libyaherald.com/2026/12/chad-launches-1028-km-fibre-optic-connection-to-southeastern-libyan-town-of-kufra/)** — Libya Herald, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
+
+Seven-phase, 1,028 km Chad-Libya fibre line: 540 km in Chad, 488 km in Libya, Safitel Chad financing.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Chad Secures New International Internet Route Through Libya](https://www.ecofinagency.com/news-infrastructures/2912-62156-chad-secures-new-international-internet-route-through-libya)** — Ecofin Agency, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
+
+Koufra link would give Chad a route towards Mediterranean cables; cost and service date undisclosed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Internet and mobile use</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[%91.8 من سكان ليبيا يستخدمون الإنترنت و93% يستخدمون الهواتف الذكية](https://alwasat.ly/news/489998)** — Alwasat (Bawabat Al-Wasat), 28 December 2026
+
+Authority's 2025 indicators: 92.2% of households online at home, 15.7m mobile subscriptions, no 5G coverage.
 
 </div>
 
@@ -1018,6 +1064,34 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Athar audit-task platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ديوان المحاسبة يناقش تطوير الأداء المؤسسي وتسريع وتيرة التحول الرقمي](https://alwasat.ly/news/490057)** — Alwasat (Bawabat Al-Wasat), 29 December 2026
+
+Audit Bureau weighs compulsory use of its Athar platform and AI tools for its 2026 annual report.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Oil Corporation ERP system and links to subsidiaries</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مؤسسة النفط تبحث تطوير منظوماتها الرقمية وتعزيز الأمن السيبراني](https://alwasat.ly/news/490111)** — Alwasat (Bawabat Al-Wasat), 29 December 2026
+
+Oil corporation and subsidiaries discuss ERP, system integration and cybersecurity training in Tripoli.
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -1157,6 +1231,20 @@ UNHCR's October 2026 update says Sudan began issuing refugee identity cards in W
 **[إمكانية الوصول الرقمي لذوي الإعاقة محور ندوة علمية في بنغازي](https://www.lananews.com/ar/?p=516638)** — صحيفة الأنباء الليبية, 28 November 2026
 
 A seminar in Benghazi on 28 November 2026 discussed digital access for people with disabilities. The National Centre for Disability Research organised it with the Arab University of Science and Technology. An official of Libya's General Information Authority said the national digital accessibility policy was issued around the end of 2024. It is being updated. Recommendations included applying the international web accessibility guidelines.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Gender gap in digital and financial access</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[%91.8 من سكان ليبيا يستخدمون الإنترنت و93% يستخدمون الهواتف الذكية](https://alwasat.ly/news/489998)** — Alwasat (Bawabat Al-Wasat), 28 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
