@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "EGY-003;EGY-002",
       "gaps": "No source found since October 2023 says registration gives one number shared with tax or social security.",
-      "note": "First pass: counted from the four questions by study-ladder-businessregister.py.",
-      "as_at": "2026-10-18"
+      "note": "Limited liability companies are incorporated only online (EGY-003): stage 3. No shared number is found, so not stage 4.",
+      "as_at": "2026-12-29"
     }
   ]
 }

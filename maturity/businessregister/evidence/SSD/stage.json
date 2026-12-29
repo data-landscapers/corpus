@@ -1,17 +1,18 @@
 {
- "iso3": "SSD",
- "cells": [
-  {
-   "sub_indicator": "business",
-   "stage": "3",
-   "registration": "inservice",
-   "shared": "",
-   "owners": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "SSD-001",
-   "gaps": "No source found since October 2023 says registration gives one number shared with tax or social security.",
-   "note": "First pass: counted from the four questions by study-ladder-businessregister.py."
-  }
- ]
+  "iso3": "SSD",
+  "cells": [
+    {
+      "sub_indicator": "business",
+      "stage": "3",
+      "registration": "inservice",
+      "shared": "",
+      "owners": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "SSD-002;SSD-001",
+      "gaps": "No source found since October 2023 says registration gives one number shared with tax or social security.",
+      "note": "The justice ministry takes company registrations online (SSD-001, SSD-002): stage 3. No shared number is found, so not stage 4.",
+      "as_at": "2026-12-29"
+    }
+  ]
 }

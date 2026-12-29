@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "MUS-003;MUS-002",
       "gaps": "No source found since October 2023 says registration gives one number shared with tax or social security.",
-      "note": "First pass: counted from the four questions by study-ladder-businessregister.py.",
-      "as_at": "2026-10-18"
+      "note": "Companies are incorporated online (MUS-003, MUS-002): stage 3. VAT registration at incorporation is not a shared number, so not stage 4.",
+      "as_at": "2026-12-29"
     }
   ]
 }

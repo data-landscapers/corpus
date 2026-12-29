@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "GNQ-001",
-      "gaps": "No source found since October 2023 says: can firms register online.",
-      "note": "First pass: counted from the four questions by study-ladder-businessregister.py.",
-      "as_at": "2026-10-18"
+      "gaps": "No source found since October 2023 says firms can register online.",
+      "note": "A one-stop company counter is open (GNQ-001, 2024): stage 2. Nothing found shows online registration, so not stage 3.",
+      "as_at": "2026-12-29"
     }
   ]
 }

@@ -9,10 +9,10 @@
       "owners": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "BDI-002",
+      "stage_sources": "BDI-002;BDI-001",
       "gaps": "No source found since October 2023 says registration gives one number shared with tax or social security.",
-      "note": "First pass: counted from the four questions by study-ladder-businessregister.py.",
-      "as_at": "2026-10-18"
+      "note": "Online registration is in service on easybusiness.bi (BDI-002, BDI-001), so stage 3. No shared number is found, so not stage 4.",
+      "as_at": "2026-12-29"
     }
   ]
 }

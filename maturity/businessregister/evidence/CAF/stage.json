@@ -1,17 +1,18 @@
 {
- "iso3": "CAF",
- "cells": [
-  {
-   "sub_indicator": "business",
-   "stage": "2",
-   "registration": "underway",
-   "shared": "",
-   "owners": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "CAF-001",
-   "gaps": "No source found since October 2023 says: can firms register online.",
-   "note": "First pass: counted from the four questions by study-ladder-businessregister.py."
-  }
- ]
+  "iso3": "CAF",
+  "cells": [
+    {
+      "sub_indicator": "business",
+      "stage": "2",
+      "registration": "underway",
+      "shared": "",
+      "owners": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "CAF-001;CAF-003",
+      "gaps": "No source found since October 2023 says firms can register online.",
+      "note": "A one-stop counter is open and the commercial register is to be digitised (CAF-001, CAF-003): stage 2. The shop still worked largely by hand in May 2026 (CAF-002), so not stage 3.",
+      "as_at": "2026-12-29"
+    }
+  ]
 }

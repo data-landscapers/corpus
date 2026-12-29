@@ -1,17 +1,18 @@
 {
- "iso3": "ETH",
- "cells": [
-  {
-   "sub_indicator": "business",
-   "stage": "3",
-   "registration": "inservice",
-   "shared": "",
-   "owners": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "ETH-001",
-   "gaps": "No source found since October 2023 says registration gives one number shared with tax or social security.",
-   "note": "First pass: counted from the four questions by study-ladder-businessregister.py."
-  }
- ]
+  "iso3": "ETH",
+  "cells": [
+    {
+      "sub_indicator": "business",
+      "stage": "3",
+      "registration": "inservice",
+      "shared": "",
+      "owners": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "ETH-001;ETH-003",
+      "gaps": "No source found since October 2023 says registration gives one number shared with tax or social security.",
+      "note": "A digital registration system has been in service since 2025 (ETH-001, ETH-003): stage 3. No shared number is found, so not stage 4.",
+      "as_at": "2026-12-29"
+    }
+  ]
 }

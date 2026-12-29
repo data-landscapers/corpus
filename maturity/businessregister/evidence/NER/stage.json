@@ -1,17 +1,18 @@
 {
- "iso3": "NER",
- "cells": [
-  {
-   "sub_indicator": "business",
-   "stage": "no evidence",
-   "registration": "",
-   "shared": "",
-   "owners": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "",
-   "gaps": "Nothing found says how firms are registered.",
-   "note": "First pass: counted from the four questions by study-ladder-businessregister.py."
-  }
- ]
+  "iso3": "NER",
+  "cells": [
+    {
+      "sub_indicator": "business",
+      "stage": "no evidence",
+      "registration": "",
+      "shared": "",
+      "owners": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "",
+      "gaps": "Nothing found says how firms are registered.",
+      "note": "No evidence row is held on how firms are registered, so no stage is set.",
+      "as_at": "2026-12-29"
+    }
+  ]
 }

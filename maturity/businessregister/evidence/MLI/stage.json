@@ -1,17 +1,18 @@
 {
- "iso3": "MLI",
- "cells": [
-  {
-   "sub_indicator": "business",
-   "stage": "2",
-   "registration": "underway",
-   "shared": "",
-   "owners": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "MLI-001",
-   "gaps": "No source found since October 2023 says: can firms register online.",
-   "note": "First pass: counted from the four questions by study-ladder-businessregister.py."
-  }
- ]
+  "iso3": "MLI",
+  "cells": [
+    {
+      "sub_indicator": "business",
+      "stage": "2",
+      "registration": "underway",
+      "shared": "",
+      "owners": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "MLI-001;MLI-003",
+      "gaps": "No source found since October 2023 says firms can register online.",
+      "note": "Online pre-registration still ends in filing originals in person (MLI-002), and the register platform is not yet commissioned (MLI-003): stage 2, not 3.",
+      "as_at": "2026-12-29"
+    }
+  ]
 }
