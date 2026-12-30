@@ -3,9 +3,9 @@ title: West Africa — News, Nov – Dec 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 place: XWA
-ledger_rows: 66
+ledger_rows: 67
 not_held: 1
-record: 658287a383ad
+record: 0a719ef6623d
 ---
 
 # News, Nov – Dec 2026
@@ -212,7 +212,29 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">ECOWAS 2026 digital instruments on open data, digital governance, roaming and cybersecurity</p>
+<p class="monthly-story__name">ECOWAS 2026 digital instruments on open data, digital governance and cybersecurity</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Cédéao : le numérique et l’intégration énergétique au cœur des échanges parlementaires à Abuja](https://lenouveaureporter.com/cedeao-le-numerique-et-lintegration-energetique-au-coeur-des-echanges-parlementaires-a-abuja/)** — Le Nouveau Reporter, 5 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[ECOWAS urges member states to regulate digital service providers to curb consumer exploitation](https://ahotoronline.com/ecowas-urges-member-states-to-regulate-digital-service-providers-to-curb-consumer-exploitation/)** — Ahotor 92.3 FM, 6 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ECOWAS roaming regulation C/REG.3/7/26</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
