@@ -3,9 +3,9 @@ title: Benin — News, Nov – Dec 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 place: BEN
-ledger_rows: 99
+ledger_rows: 100
 not_held: 4
-record: dd004ddeafd8
+record: 8a5c155a981f
 ---
 
 # News, Nov – Dec 2026
@@ -349,6 +349,20 @@ Algeria has proposed inviting Benin, Burkina Faso, Cameroon, the Central African
 **[Coopération bilatérale : le Bénin et la Guinée ouvrent un nouveau chapitre de leur partenariat](https://fraternite.bj/cooperation-bilaterale-le-benin-et-la-guinee-ouvrent-un-nouveau-chapitre-de-leur-partenariat/)** — Fraternite, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a>
 
 Benin and Guinea named civil registration and personal identification as priorities for technical cooperation. The commitment came on 17 December 2026, during President Wadagni's visit to Conakry.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Trilateral border-modernisation steering committee</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria’s Non-Oil Export Expansion Push and Economic Benefits of Cameroon, Benin Republic Smart Border Management Pact](https://guardian.ng/opinion/nigerias-non-oil-export-expansion-push-and-economic-benefits-of-cameroon-benin-republic-smart-border-management-pact)** — The Guardian Nigeria, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
+
+Opinion: Nigeria-Cameroon-Benin smart border pact could cut trade costs through data exchange.
 
 </div>
 
