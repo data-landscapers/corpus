@@ -3,9 +3,9 @@ title: Cape Verde — News, Nov – Dec 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 place: CPV
-ledger_rows: 43
+ledger_rows: 46
 not_held: 19
-record: 0617f13e275e
+record: 6805f42d2c27
 ---
 
 # News, Nov – Dec 2026
@@ -290,6 +290,20 @@ Summarised under [Domestic budget appropriations and expenditure](#domestic-budg
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cadastro Social Único security incident, December 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Incidente informático condiciona acesso ao Cadastro Social Único em todo o país](https://www.inforpress.cv/en/incidente-informatico-condiciona-acesso-ao-cadastro-social-unico-em-todo-o-pais)** — Inforpress, 29 December 2026
+
+Suspected attack of 28 Dec halts registrations nationwide; data loss unconfirmed; police informed.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -487,6 +501,20 @@ The council of Sao Filipe, on Fogo island in Cabo Verde, scheduled a working ses
 **[Inspecções automóveis passam a controlar quilometragem dos veículos](https://expressodasilhas.cv/pais/2026/12/15/inspeccoes-automoveis-passam-a-controlar-quilometragem-dos-veiculos/105969)** — Expresso das Ilhas, 15 December 2026
 
 Cape Verde's new vehicle inspection regime was published in the Boletim Oficial on 14 December 2026. It requires each vehicle's mileage to be recorded at inspection. It also creates a national registry of inspection data, run by the road transport directorate. The regime takes effect 90 days after publication.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cadastro Social Unico (CSU)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Incidente informático condiciona acesso ao Cadastro Social Único em todo o país](https://www.inforpress.cv/en/incidente-informatico-condiciona-acesso-ao-cadastro-social-unico-em-todo-o-pais)** — Inforpress, 29 December 2026
+
+Summarised under [Cybersecurity](#cybersecurity).
 
 </div>
 
@@ -707,6 +735,20 @@ The Innova3 project, led by Proexca, held its launch meeting on 17 December 2026
 **[Empregadores antecipam saldo de 89 milhões de empregos até 2032; na IA, ganhos e perdas quase se anulam](https://expressodasilhas.cv/eitec/2026/12/13/empregadores-antecipam-saldo-de-89-milhoes-de-empregos-ate-2032-na-ia-ganhos-e-perdas-quase-se-anulam/105837)** — Expresso das Ilhas, 13 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 The World Economic Forum projects 217 million jobs created and 128 million lost by 2032, Expresso das Ilhas reported. Its survey of large employers expects artificial intelligence to be a major source of both.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cabo Verde Empreende programme, digital-literacy strand</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ministro António Baptista propõe programa “Cabo Verde Empreende” e defende reforço do investimento no setor primário](https://www.governo.cv/ministro-antonio-baptista-propoe-programa-cabo-verde-empreende-e-defende-reforco-do-investimento-no-setor-primario/)** — Governo de Cabo Verde, 30 December 2026
+
+Programme due January 2027 puts digital literacy and cyber-risk skills under the digital economy directorate.
 
 </div>
 

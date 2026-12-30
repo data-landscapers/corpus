@@ -3,9 +3,9 @@ title: Guinea — News, Nov – Dec 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 place: GIN
-ledger_rows: 56
+ledger_rows: 60
 not_held: 2
-record: 1ab7d0a065ae
+record: e5700face94d
 ---
 
 # News, Nov – Dec 2026
@@ -342,6 +342,14 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Guinée : Douanes, impôts, mines… Mariama Ciré Sylla détaille les grandes lignes de la stratégie budgétaire du gouvernement pour 2027](https://www.africaguinee.com/guinee-douanes-impots-mines-mariama-cire-sylla-detaille-les-grandes-lignes-de-la-strategie-budgetaire-du-gouvernement/)** — Africa Guinée, 29 December 2026
+
+2027 revenue plan: e-invoicing for VAT firms, risk-based audit, E-Tax hosting repatriated, customs scanners.
+
+</div>
+
 </div>
 
 ## ICT Infrastructure
@@ -616,6 +624,20 @@ Guinea's digital economy minister opened a refitted, connected post office showr
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tresor Pay public-payments gateway</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Guinée : Douanes, impôts, mines… Mariama Ciré Sylla détaille les grandes lignes de la stratégie budgétaire du gouvernement pour 2027](https://www.africaguinee.com/guinee-douanes-impots-mines-mariama-cire-sylla-detaille-les-grandes-lignes-de-la-strategie-budgetaire-du-gouvernement/)** — Africa Guinée, 29 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -699,6 +721,42 @@ Guinea's Ministry of Justice opened a training workshop in Kindia on 3 December 
 **[Journées fiscales à Conakry : la DGI affiche une hausse de 72 % de ses recettes liquides (2024-2026) et accélère sa digitalisation](https://flammeguinee.com/index.php/journees-fiscales-a-conakry-la-dgi-affiche-une-hausse-de-72-de-ses-recettes-liquides-2024-2026-et-accelere-sa-digitalisation/)** — Flammeguinee, 14 December 2026
 
 Guinea's tax directorate reported a 72% rise in cash receipts over 2024-2026. It spoke at its tax days in Conakry. Exemption documents must now be uploaded and validated in e-Tax through the SAFIG module before non-taxable returns are filed.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Guinée : Douanes, impôts, mines… Mariama Ciré Sylla détaille les grandes lignes de la stratégie budgétaire du gouvernement pour 2027](https://www.africaguinee.com/guinee-douanes-impots-mines-mariama-cire-sylla-detaille-les-grandes-lignes-de-la-strategie-budgetaire-du-gouvernement/)** — Africa Guinée, 29 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic invoicing for VAT-registered firms</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Guinée : Douanes, impôts, mines… Mariama Ciré Sylla détaille les grandes lignes de la stratégie budgétaire du gouvernement pour 2027](https://www.africaguinee.com/guinee-douanes-impots-mines-mariama-cire-sylla-detaille-les-grandes-lignes-de-la-strategie-budgetaire-du-gouvernement/)** — Africa Guinée, 29 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SYDONIA customs clearance system</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Guinée : Douanes, impôts, mines… Mariama Ciré Sylla détaille les grandes lignes de la stratégie budgétaire du gouvernement pour 2027](https://www.africaguinee.com/guinee-douanes-impots-mines-mariama-cire-sylla-detaille-les-grandes-lignes-de-la-strategie-budgetaire-du-gouvernement/)** — Africa Guinée, 29 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
 
 </div>
 
@@ -929,6 +987,20 @@ The Sindain team launched Yewtin, a free AI translation tool between Pular, Fren
 **[AI for all: China's open-source models, smart solutions fuel development of developing countries](https://en.people.cn/n3/2026/1223/c90000-20532294.html)** — People's Daily Online (Xinhua), 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 A Xinhua feature presents China's open-source AI models as help for developing countries. Its African examples include a Qwen-based model covering 68 African languages, built by a Ugandan non-profit.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Orange Digital Center local-language voice dataset</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Hackathon sur les langues locales](https://engageforchange.orange.com/fr/news/acc42fbc-1723-4ac7-834f-d84baa7c9519)** — Orange Guinée, 29 December 2026
+
+Orange Digital Center Ratoma contest gathers voice data in seven Guinean languages for AI; final held 17 December.
 
 </div>
 
