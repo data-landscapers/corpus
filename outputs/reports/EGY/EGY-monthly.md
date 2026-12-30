@@ -868,7 +868,7 @@ Egypt's Minister of Local Development said on 20 December 2026 that a single pla
 
 **[الأعلى للإعلام: لم نحسم موقفنا من حجب 8 GTA واللعبة مصنفة +17 عاما](https://www.youm7.com/story/2026/12/29/%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D9%84%D9%85-%D9%86%D8%AD%D8%B3%D9%85-%D9%85%D9%88%D9%82%D9%81%D9%86%D8%A7-%D9%85%D9%86-%D8%AD%D8%AC%D8%A8-8-GTA-%D9%88%D8%A7%D9%84%D9%84%D8%B9%D8%A8%D8%A9/7673344)** — Youm7, 29 December 2026
 
-Egypt's media regulator told a House committee it has not decided whether to block GTA 6. Its study with the telecom regulator is unfinished. It said a coming Digital Safety Bill would give Egyptian bodies a legal basis for demands on international platforms.
+Egypt's media regulator told a House committee it has not decided whether to block GTA 6. Its study with the telecom regulator is unfinished.
 
 </div>
 
