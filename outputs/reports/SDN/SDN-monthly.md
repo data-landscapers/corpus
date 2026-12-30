@@ -3,9 +3,9 @@ title: Sudan — News, Nov – Dec 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 place: SDN
-ledger_rows: 76
+ledger_rows: 79
 not_held: 5
-record: df1130f6a159
+record: 1851267cef6d
 ---
 
 # News, Nov – Dec 2026
@@ -101,6 +101,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[بنك السودان المركزي يناقش مسودة سياساته النقدية والتمويلية للعام 2027م ،مع مديري البنوك والمؤسسات المالية](https://www.suna.sd/posts/bnk-alsodan-almrkzy-ynaksh-msod-syasath-alnkdy-oaltmoyly-llaaam-2027m-maa-mdyry-albnok-oalmossat-almaly)** — Sudan News Agency (SUNA), 23 December 2026
 
 The Central Bank of Sudan has discussed its draft monetary and financing policy for 2027 with banks and exchange firms. Financial inclusion, digital transformation and cybersecurity are among its main features. The draft still awaits approval.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Khartoum State recovery and reconstruction strategy 2026-2036</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ولاية الخرطوم تجيز مقترحات خطة التعافي والإعمار لعام 2027](https://elhasel.com/news/story/663)** — Elhasel, 28 December 2026
+
+Khartoum State endorses 2027 recovery plan proposals with a digital transformation sector; budget deferred.
 
 </div>
 
@@ -453,6 +467,20 @@ Starlink carried 30% of Sudan's internet traffic in 2026 up to 18 December, acco
 **[وزير الدولة بالمالية يوجه بتوسيع المظلة الضريبية والاستفادة من التحول الرقمي استعداداً لموازنة 2027](https://omdertimes.com/?p=177111)** — Omder Times, 8 December 2026
 
 Sudan's state finance minister told the tax authority to widen the tax base ahead of the 2027 budget. The tools named are the Baladna platform and electronic invoicing. He also said a tax and customs data centre is expected to be handed over.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sudanese Mineral Resources Company data centre, River Nile State</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مدير الموارد المعدنية يفتتح مركز البيانات بنهر النيل تعزيزاً للتحول الرقمي](https://albaladpost.net/?p=13076)** — Al-Balad Post, 28 December 2026
+
+Sudanese Mineral Resources Company opens a River Nile data centre for mining oversight, backup and recovery.
 
 </div>
 
@@ -1193,6 +1221,20 @@ Khartoum State is completing the connection of 56 points to its electronic corre
 **[النيل الأبيض تضع حجر الأساس للحوكمة الذكية - مجلس الحكومة يبحث معالم التحول الرقمي تمهيداً للتدشين المرتقب](https://almasarnews.com/5767-3/)** — المسار نيوز, 21 December 2026
 
 White Nile State in Sudan held a cabinet workshop in Rabak on digital transformation. The governor expects work to start once central directives arrive.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bahri locality networked correspondence system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[نحو الحوكمة الذكية وتطوير الأداء الإداري.. محلية الخرطوم بحرى تدشن نظام التراسل الشبكي](https://almasarnews.com/74885-2/)** — Al-Masar News, 30 December 2026
+
+Bahri locality switches internal correspondence onto a network system to speed transactions and cut paper.
 
 </div>
 
