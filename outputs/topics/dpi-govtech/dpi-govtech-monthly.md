@@ -1,10 +1,10 @@
 ---
 title: Other GovTech and e-Gov — News, November – December 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 subject: dpi.govtech
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 91b3cca2303d
+record: 50fbf0df13c7
 ---
 
 # News, Nov – Dec 2026
@@ -818,6 +818,20 @@ Burundi's SETIC has given 38 local administrations websites. The item also gives
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Igitoro Pass fuel registration platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Région Centre/Gitega : Fin de la course à la mort vers les stations-service mais, …](https://www.iwacu-burundi.org/region-centre-gitega-fin-de-la-course-a-la-mort-vers-les-stations-service-mais/)** — Iwacu, 29 December 2026
+
+Since 18 December 2026, Burundi's state petroleum company has required vehicles to register online on the Igitoro Pass platform to obtain fuel. In Gitega, drivers say slow internet now makes registration difficult.
+
+</div>
+
+</div>
+
 ## Cameroon
 
 <div class="monthly-story" markdown="1">
@@ -990,6 +1004,21 @@ Chad's state mining company SONEMIC handed servers, interconnection equipment an
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Fully online business creation</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Tchad : le guichet unique digital pour la création d’entreprise officiellement lancé - Portail de la Renaissance du Tchad](https://portail.td/tchad-le-guichet-unique-digital-pour-la-creation-dentreprise-officiellement-lance/)** — Portail de la Renaissance du Tchad, 18 December 2026
+
+Chad started setting up a digital one-stop shop for company creation on 17 December 2026. Registration will be wholly online and the steps fall from 19 to four. The investment agency ANIE presented it during the Tchad Connexion 2030 plan week.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Electronic public procurement</p>
 
 
@@ -1004,20 +1033,6 @@ Chad's telecoms ministry handed IT equipment to the public procurement control d
 </div>
 
 
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Fully online business creation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tchad : le guichet unique digital pour la création d’entreprise officiellement lancé - Portail de la Renaissance du Tchad](https://portail.td/tchad-le-guichet-unique-digital-pour-la-creation-dentreprise-officiellement-lance/)** — Portail de la Renaissance du Tchad, 18 December 2026
-
-Chad started setting up a digital one-stop shop for company creation on 17 December 2026. Registration will be wholly online and the steps fall from 19 to four. The investment agency ANIE presented it during the Tchad Connexion 2030 plan week.
-
-</div>
-
-</div>
 
 
 
@@ -1232,6 +1247,20 @@ Côte d'Ivoire has appointed Hafou Toure as executive director of La Poste. The 
 **[Serge Assandé, directeur de la transformation numérique de la justice et de la dématérialisation des actes judiciaires](https://ebs.publicnow.com/view/09CF6D68A0EA2A7A4748D5A38988F6D73B94E113)** — Gouvernement de Côte d'Ivoire (via Public), 27 December 2026
 
 Côte d'Ivoire's justice ministry reports 1,718,097 validated requests on its e-JUSTICE CI platform, against 424,170 in the same period of 2025. The Directorate of Civil and Criminal Affairs can now authenticate 92 types of document.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Hadj Formation online training platform for diaspora pilgrims</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Hadj 2027 : les pèlerins de la diaspora pourront préparer leur pèlerinage en ligne dès le 9 janvier](https://www.linfodrome.com/societe/129261-hadj-2027-les-pelerins-de-la-diaspora-pourront-preparer-leur-pelerinage-en-ligne-des-le-9-janvier)** — Linfodrome, 28 December 2026
+
+Côte d'Ivoire's Hajj Commission has introduced a free online training platform for diaspora pilgrims on the state quota (December 2026). Courses start on 9 January 2027, with nine modules and some material in Dioula.
 
 </div>
 
@@ -1494,6 +1523,28 @@ Egypt's remote general power-of-attorney service on the Digital Egypt platform c
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Company e-incorporation portal (investment authority)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الهيئة العامة للاستثمار تتابع الاستعدادات لتطوير منظومة التأسيس الإلكتروني للشركات](https://www.investinegypt.gov.eg/Arabic/NewsAndEvents/News/Pages/%D8%A7%D9%84%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D8%AA%D8%AA%D8%A7%D8%A8%D8%B9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%84%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA.aspx)** — الهيئة العامة للاستثمار والمناطق الحرة, 11 November 2026
+
+Egypt's investment authority reviewed preparations to upgrade electronic company incorporation, including SMS tracking and automated document checks (November 2026). It said earlier work had cut daily investor visits from 500 to 175 and paper use by 60%.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[«الاستثمار» تنتهي من تطوير منظومة تأسيس الشركات إلكترونيًا](https://www.youm7.com/story/2026/12/29/%C2%AB%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%C2%BB-%D8%AA%D9%86%D8%AA%D9%87%D9%8A-%D9%85%D9%86-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D9%8B%D8%A7/7672606)** — Youm7, 29 December 2026
+
+Egypt's investment authority, GAFI, has finished developing its electronic company incorporation system, the investment ministry announced. It offers applications at any hour, electronic signature and payment, an AI assistant and links to 12 public bodies.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Online seafarer passport and certificate services</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1712,6 +1763,20 @@ Egypt's Minister of Local Development and Environment reviewed the ministry's di
 **[وزير التخطيط والتنمية الاقتصادية يتفقد مركز خدمات مصر بالمقطم في زيارة مفاجئة](https://mped.gov.eg/singlenews?id=7373&lang=ar)** — Ministry of Planning and Economic Development (Egypt), 28 December 2026
 
 Egypt's planning ministry says the Misr Services Centres offer about 150 government services at four model sites, with three more in preparation. They have completed 630,698 transactions and collected over EGP 110 million.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Traffic department electronic licensing services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[كيف ساهم التعامل الالكترونى بالمرور فى تخفيف حدة الزحام على منافذ الوحدات.. أقر التفاصيل](https://www.youm7.com/story/2026/12/28/%D9%83%D9%8A%D9%81-%D8%B3%D8%A7%D9%87%D9%85-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%89-%D8%A8%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1-%D9%81%D9%89-%D8%AA%D8%AE%D9%81%D9%8A%D9%81-%D8%AD%D8%AF%D8%A9-%D8%A7%D9%84%D8%B2%D8%AD%D8%A7%D9%85-%D8%B9%D9%84%D9%89/7672214)** — Youm7, 28 December 2026
+
+Youm7 reported in December 2026 that electronic services have eased crowding at Egypt's traffic licensing units. A web portal handles licence renewals and fee payments, and self-service machines renew vehicle licences.
 
 </div>
 
@@ -2547,6 +2612,15 @@ Kenya's electoral commission and Miru Systems defended a KSh14.3 billion electio
 </div>
 
 
+
+<div class="bulletin-item" markdown="1">
+
+**[IEBC cleared to proceed with Sh14.3bn election tech tender to Miru](https://nation.africa/kenya/news/iebc-cleared-to-proceed-with-sh14-3bn-election-tech-tender-to-miru--11263424)** — Daily Nation, 29 December 2026
+
+Kenya's procurement review board has dismissed challenges by Smartmatic and Laxton to an election technology award. It directed the electoral commission to proceed with the Sh14.3 billion tender awarded to Miru Systems.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -3045,6 +3119,35 @@ Libya's Tax Authority reported 112,501 electronic documents in 2026 up to its pr
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Athar audit-task platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ديوان المحاسبة يناقش تطوير الأداء المؤسسي وتسريع وتيرة التحول الرقمي](https://alwasat.ly/news/490057)** — Alwasat (Bawabat Al-Wasat), 29 December 2026
+
+Libya's Audit Bureau has discussed making its Athar work platform mandatory after a pilot and using AI to prepare its 2026 annual report. It also reviewed the second version of its Diwan Bot AI platform.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Oil Corporation ERP system and links to subsidiaries</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مؤسسة النفط تبحث تطوير منظوماتها الرقمية وتعزيز الأمن السيبراني](https://alwasat.ly/news/490111)** — Alwasat (Bawabat Al-Wasat), 29 December 2026
+
+Libya's National Oil Corporation and its subsidiaries have discussed linking their systems for consolidated financial reporting. The talks also covered enterprise resource planning and cybersecurity workshops.
+
+</div>
+
+</div>
+
 ## Madagascar
 
 <div class="monthly-story" markdown="1">
@@ -3251,6 +3354,14 @@ Malawi's Office of the President and Cabinet presented a public sector innovatio
 **[Immigration tackles three-year passport backlog](https://malawi24.com/2026/12/18/immigration-tackles-three-year-passport-backlog/)** — Malawi24, 18 December 2026
 
 Malawi's immigration department is clearing passport applications dating back to 2023, reported in December 2026. It is also piloting passport services at the Johannesburg consulate, with a Standard Bank payment gateway and biometric capture.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Malawians face passport disruption](https://malawi24.com/2026/12/29/malawians-face-passport-disruption/)** — Malawi24, 29 December 2026
+
+Malawi's consulate in Johannesburg will suspend passport services from 30 December 2026 to 10 January 2027 to install and upgrade a system. Services are due to resume on 11 January.
 
 </div>
 
@@ -3723,6 +3834,14 @@ Morocco's finance ministry plans to add Tamazight to the Treasury's new web port
 **[محامون متوجسون من التصويت الإلكتروني](https://assabah.ma/972883.html)** — Assabah, 23 December 2026
 
 Some Casablanca lawyers have objected to a company running electronic voting in the bar council elections on 25 December 2026. They cite hacking risk, doubts over legality and the handling of members' personal data under Law 09-08.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[الفرز الإلكتروني يغضب محامي البيضاء](https://assabah.ma/973929.html)** — Assabah, 29 December 2026
+
+Some losing candidates in the Casablanca bar council elections dispute the electronic count and want a manual recount, Assabah reported on 29 December 2026. Their allegations of tampering are unproven.
 
 </div>
 
@@ -5380,6 +5499,20 @@ Togo's social security, health insurance and pension funds showed their online s
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Chamber of commerce platforms for small firms (pme.ccit.tg)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo Introduces Online Tools to Help SMEs Reach New Markets](https://www.togofirst.com/en/itc/2912-21061-togo-introduces-online-tools-to-help-smes-reach-new-markets)** — Togo First, 29 December 2026
+
+Togo's Chamber of Commerce and Industry launched three digital platforms for smaller firms on 28 December 2026. They are a business directory, an export market intelligence tool and an online approved management centre.
+
+</div>
+
+</div>
+
 ## Tunisia
 
 <div class="monthly-story" markdown="1">
@@ -5585,6 +5718,20 @@ Tunisia's tourism minister spoke on 26 December 2026 about a platform for tour o
 **[هيئة السوق المالية تتجه نحو رقمنة الإيداعات الترتيبية](https://www.assabahnews.tn/ar/%d8%a7%d9%82%d8%aa%d8%b5%d8%a7%d8%af-%d9%88-%d8%a7%d8%b9%d9%85%d8%a7%d9%84/1130977-%d9%87%d9%8a%d8%a6%d8%a9-%d8%a7%d9%84%d8%b3%d9%88%d9%82-%d8%a7%d9%84%d9%85%d8%a7%d9%84%d9%8a%d8%a9-%d8%aa%d8%aa%d8%ac%d9%87-%d9%86%d8%ad%d9%88-%d8%b1%d9%82%d9%85%d9%86%d8%a9-%d8%a7%d9%84%d8%a5%d9%8a/)** — Assabah News, 27 December 2026
 
 Tunisia's financial market authority plans to digitise regulatory filings and widen electronic exchange with market participants. The plan appears in its first environmental, social and governance report, reported in December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">French consulate visa appointment waiting list</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[قنصلية فرنسا بتونس: سنعتمد منظومة جديدة لإسناد مواعيد إيداع مطالب الحصول على التأشيرة](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1131402-%d9%82%d9%86%d8%b5%d9%84%d9%8a%d8%a9-%d9%81%d8%b1%d9%86%d8%b3%d8%a7-%d8%a8%d8%aa%d9%88%d9%86%d8%b3-%d8%b3%d9%86%d8%b9%d8%aa%d9%85%d8%af-%d9%85%d9%86%d8%b8%d9%88%d9%85%d8%a9-%d8%ac%d8%af%d9%8a%d8%af/)** — Assabah News, 29 December 2026
+
+France's consulate in Tunisia will allot some short-stay visa appointments by random draw from an online TLScontact waiting list from January 2027. It cites equal access and fraud by intermediaries.
 
 </div>
 
@@ -5922,6 +6069,20 @@ Zinara unveiled a Unified Compliance Disc in Masvingo on 17 December 2026. It co
 **[Zimbabwe introduces electronic traffic management system to save lives](https://www.connectingafrica.com/regulation/zimbabwe-introduces-electronic-traffic-management-system-to-save-lives)** — Connecting Africa, 15 December 2026
 
 Zimbabwe says its AI-supported traffic management system has detected over six million violations since June 2026. It covers under 25% of the targeted points in Harare. A second phase and a linked demerit-point system are planned.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Parliament's online petition portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[You can now skip the Clerk and petition Parliament online](https://news-days.com/you-can-now-skip-the-clerk-and-petition-parliament-online/)** — NewsDay, 29 December 2026
+
+Zimbabwe's Parliament now accepts public petitions through an online portal, with email verification and a reference number. Only the petitioner and the officers handling a petition can see it.
 
 </div>
 

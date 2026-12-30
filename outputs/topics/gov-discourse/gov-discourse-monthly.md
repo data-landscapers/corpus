@@ -1,10 +1,10 @@
 ---
 title: Public debate and participation in policymaking — News, November – December 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 subject: gov.discourse
-places: DZA; AGO; BWA; BFA; CMR; CPV; CAF; TCD; COM; CIV; EGY; ETH; GAB; GMB; GHA; GIN; GNB; KEN; MWI; MAR; NGA; RWA; SEN; SYC; SSD; TZA; TUN; ZMB; ZWE
-record: 70541fcd705c
+places: DZA; AGO; BWA; BFA; CMR; CPV; CAF; TCD; COM; CIV; EGY; ETH; GAB; GMB; GHA; GIN; GNB; KEN; MWI; MAR; NGA; RWA; SEN; SYC; SOM; SSD; TZA; TUN; ZMB; ZWE
+record: 57fad44c3824
 ---
 
 # News, Nov – Dec 2026
@@ -57,6 +57,8 @@ record: 70541fcd705c
 <a href="#senegal">Senegal</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#seychelles">Seychelles</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#somalia">Somalia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-sudan">South Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -686,6 +688,22 @@ Kenya's United Opposition is pressing the electoral commission to cancel the Mir
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Ruto backs IEBC as opposition threatens protests over election technology](https://www.standardmedia.co.ke/politics/article/2001565012/ruto-backs-iebc-as-opposition-threatens-protests-over-election-technology)** — The Standard, 28 December 2026
+
+President Ruto backed Kenya's electoral commission in a dispute over engaging Miru Systems for 2027 election technology. The commission invited the United Opposition to talks from 12 January 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**['Out of the question': Gachagua rejects IEBC talks after MIRU tender ruling](https://www.standardmedia.co.ke/politics/article/2001565066/out-of-the-question-gachagua-rejects-iebc-talks-after-miru-tender-ruling)** — The Standard, 29 December 2026
+
+Kenyan opposition leader Rigathi Gachagua has ruled out talks the electoral commission proposed for 12 January 2027. This follows a review board ruling that lets the commission proceed with Miru Systems' election technology tender. The United Opposition will meet on 5 January.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -759,6 +777,14 @@ A Moroccan MP has asked the Interior Minister in writing for a legal framework f
 **[بين القضاء والشارع .. مواجهة جديدة تجمع الطاكسيات والنقل عبر التطبيقات](https://www.hespress.com/%d8%a8%d9%8a%d9%86-%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d8%a1-%d9%88%d8%a7%d9%84%d8%b4%d8%a7%d8%b1%d8%b9-%d9%85%d9%88%d8%a7%d8%ac%d9%87%d8%a9-%d8%ac%d8%af%d9%8a%d8%af%d8%a9-%d8%aa%d8%ac%d9%85%d8%b9-1860853.html)** — Hespress, 24 December 2026
 
 A Moroccan transport organisation said it had complained to the chief public prosecutor on 23 December 2026. It objects to unlicensed transport through ride-hailing apps. A rival union's leader argued that the real problem is the lack of a legal framework.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[طاكسيات تحتج ضد "تطبيقات البيضاء"](https://www.hespress.com/%d8%b7%d8%a7%d9%83%d8%b3%d9%8a%d8%a7%d8%aa-%d8%aa%d8%ad%d8%aa%d8%ac-%d8%b6%d8%af-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%a8%d9%8a%d8%b6%d8%a7%d8%a1-1863087.html)** — Hespress, 29 December 2026
+
+Casablanca taxi drivers protested on 28 December 2026 against unlicensed app-based transport. They asked the authorities to act, Hespress reported.
 
 </div>
 
@@ -955,6 +981,22 @@ Diplo's digest of day three of IGF 2026 covers child safety online, AI governanc
 **[Seychelles Launches Zenerasyon Digital Platform to Promote Volunteerism,Social Action](https://nilepost.co.ug/global-watch/396716/seychelles-launches-zenerasyon-digital-platform-to-promote-volunteerismsocial-action)** — Nile Post, 24 December 2026
 
 Seychelles has a new digital volunteering platform, Zenerasyon, launched in December 2026 with 74 initiatives. The Seychelles-Russia Friendship Association runs it with the GlobUs expert club. Volunteers earn points they can exchange for rewards.
+
+</div>
+
+</div>
+
+## Somalia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Somalia Internet Governance Forum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Somalia's Deputy Prime Minister Officially Opens Somalia Internet Governance Forum 2026](https://sonna.so/en/article/Deputy-Prime-Minister-Opens-4th-Somalia-Internet-Governance-Forum-2026)** — SONNA, 29 December 2026
+
+Somalia opened its fourth Internet Governance Forum in Mogadishu on 29 December 2026. The two-day programme covers AI governance, digital legal frameworks and digital rights.
 
 </div>
 

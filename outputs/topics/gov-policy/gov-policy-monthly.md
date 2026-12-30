@@ -1,10 +1,10 @@
 ---
 title: Strategies, plans and policies — News, November – December 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 subject: gov.policy
 places: DZA; AGO; BEN; BWA; CMR; COM; COG; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 24c728342d9b
+record: 110cbd0d1d88
 ---
 
 # News, Nov – Dec 2026
@@ -684,6 +684,14 @@ On 18 December 2026 Gabon put a draft national AI strategy for 2026-2030 to a va
 **[Gabon IA 2030 : le pays poursuit l’élaboration de sa stratégie nationale](https://union.sonapresse.com/fr/gabon-ia-2030-le-pays-poursuit-lelaboration-de-sa-strategie-nationale)** — L'Union - Sonapresse, 21 December 2026
 
 Gabon's digital economy minister presented work on a 2026-2030 national AI strategy on 18 December 2026, with technical support from UNDP. The presentation covered the strategic directions, an implementation roadmap and a draft framework law to regulate AI.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[IA au Gabon : un usage réel, mais au petit trot](https://union.sonapresse.com/fr/ia-au-gabon-un-usage-reel-mais-au-petit-trot)** — L'Union - Sonapresse, 29 December 2026
+
+Microsoft data put AI use at 15.7% of Gabon's working-age population in the second quarter of 2026, L'Union reports. That is below the world average of 18.8%. The government presented a 2026-2030 national strategy on 18 December.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Innovation ecosystem — News, November – December 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 subject: tech.innovate
 places: DZA; BEN; BFA; BDI; CMR; CPV; CAF; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; GMB; GHA; KEN; MWI; MRT; MUS; MAR; NAM; NER; NGA; RWA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 7d58a8fea027
+record: 168dd6abb0fb
 ---
 
 # News, Nov – Dec 2026
@@ -1203,6 +1203,20 @@ Connecting Africa profiled the Nigerian start-up AuditGate on 21 December 2026. 
 **[Nigeria: Synafare expands into electric mobility and household appliances](https://www.wearetech.africa/fr/fils/breves/breves-simple/nigeria-synafare-etend-ses-activites-a-la-mobilite-electrique-et-a-l-electromenager)** — wearetech.africa, 21 December 2026
 
 Nigerian clean energy platform Synafare has announced a move into electric mobility and efficient appliances. It has financed 30 pilot motorbikes linked to 34 partner battery-swap stations. It aims for 1,000 active riders in the first half of 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nigeria Startup Act 2022</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria’s Startup Act Is a Start. More African Countries Need Their Own](https://techtrends.africa/nigerias-startup-act-is-a-start/)** — TechTrends Africa, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+A TechTrends Africa opinion piece says Nigeria's 2022 Startup Act gave founders legal recognition, but implementation remains incomplete. It argues that more African countries need startup laws.
 
 </div>
 

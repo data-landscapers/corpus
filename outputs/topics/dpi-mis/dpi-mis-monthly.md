@@ -1,10 +1,10 @@
 ---
 title: Sectoral management information systems — News, November – December 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 subject: dpi.mis
 places: DZA; BEN; BWA; BFA; BDI; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 0395464ddeac
+record: 8d3b72bcb67c
 ---
 
 # News, Nov – Dec 2026
@@ -765,6 +765,20 @@ Egypt's Unified Procurement Authority said in December 2026 that it is preparing
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Labour Market Information System (labour ministry)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[رسميا.. إطلاق منظومة معلومات سوق العمل لربط احتياجات المنشآت بخطط التدريب المهنى](https://www.youm7.com/story/2026/12/27/%D8%B1%D8%B3%D9%85%D9%8A%D8%A7-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%84%D8%B1%D8%A8%D8%B7-%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%86%D8%B4%D8%A2%D8%AA-%D8%A8%D8%AE%D8%B7%D8%B7/7670470)** — Youm7, 27 December 2026
+
+Egypt's labour ministry launched an online Labour Market Information System on 27 December 2026. Firms register the jobs and skills they need this year and next, to steer vocational training. The ministry says the data will stay confidential.
+
+</div>
+
+</div>
+
 ## Equatorial Guinea
 
 <div class="monthly-story" markdown="1">
@@ -970,6 +984,21 @@ Ghana's Local Government Service scheduled a pilot of a digital staff management
 **[WAEC rolls out Student Assessment Portal - Will track students academic records from SHS 1](https://www.graphic.com.gh/news/education/ghana-news-waec-rolls-out-student-assessment-portal-will-track-students-academic-records-from-shs-1.html)** — Graphic Online, 9 December 2026
 
 The West African Examinations Council has extended its Student Assessment Portal to all Ghanaian senior high schools after a pilot. Continuous assessment scores, which make up 30% of results, will now be submitted yearly from the first year.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Computerised School Selection and Placement System (CSSPS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghana’s Pre-Tertiary Education Under Review: Policy, Politics, Law and Institutional Accountability in 2026](https://www.myjoyonline.com/ghanas-pre-tertiary-education-under-review-policy-politics-law-and-institutional-accountability-in-2026/)** — MyJoyOnline, 29 December 2026
+
+In a review of Ghana's school sector in 2026, education policy specialist Lawrence Segbefia argues that wider access has not guaranteed quality. He points to disputes over secondary school placement and safeguarding at a school in Obuasi.
 
 </div>
 
@@ -2017,6 +2046,35 @@ Senegal's farm advisory agency ANCAR launched the Disso ak ANCAR platform on 21 
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online gambling transaction supervision platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tabac, jeux de hasard, foncier, boutiquiers… : les réponses de Cheikh Diba aux inquiétudes des députés](https://www.seneweb.com/fr/news/Economie/tabac-jeux-de-hasard-foncier-boutiquiers-les-reponses-de-cheikh-diba-aux-inquietudes-des-deputes_n_999007606.html)** — Seneweb, 28 December 2026
+
+Senegal's finance minister, Cheikh Diba, told deputies that a platform developed with the regulator ARTP will supervise online gambling transactions. A system to block illegal sites is under study with Lonase and operators.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ERP Pass subsidised-input distribution application</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Intrants agricoles : les députés plaident pour la digitalisation de la distribution et une meilleure protection des producteurs](https://www.seneweb.com/fr/news/Agriculture/intrants-agricoles-les-deputes-plaident-pour-la-digitalisation-de-la-distribution-et-une-meilleure-protection-des-producteurs_n_999007715.html)** — Seneweb, 29 December 2026
+
+Senegal's agriculture minister said digital distribution of farm inputs will gradually be extended. More than 360,000 producers are enrolled, after trials at Nioro du Rip and Tivaouane, and deputies have pressed for the change.
+
+</div>
+
+</div>
+
 ## Seychelles
 
 <div class="monthly-story" markdown="1">
@@ -2028,6 +2086,20 @@ Senegal's farm advisory agency ANCAR launched the Disso ak ANCAR platform on 21 
 **[Seychelles seeks to accelerate China-funded early warning systems project with UNDP](https://www.seychellesnewsagency.com/public/articles/22858/seychelles-seeks-to-accelerate-china-funded-early-warning-systems-project-with-undp)** — Seychelles News Agency, 22 December 2026
 
 Seychelles' US$2.05 million early warning project, funded by China, has been extended to May 2027 after procurement delays. Its steering committee discussed measures to speed delivery on 21 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Judiciary digitalisation programme (electronic case management and LexVue)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La justice seychelloise entend encadrer l’utilisation de l’intelligence artificielle](https://www.seychellesnewsagency.com/articles/22889/la-justice-seychelloise-entend-encadrer-lutilisation-de-lintelligence-artificielle)** — Seychelles News Agency, 29 December 2026
+
+The Seychelles judiciary is drafting a policy on responsible use of AI in legal and judicial work. A committee formed after a training workshop in May 2026 is preparing it.
 
 </div>
 
@@ -2482,6 +2554,14 @@ Tunisian Customs said on 6 December 2026 that first test phases of its new SINDA
 **[الإنطلاق الفعلي لمنصة الخدمات على الخط الخاصة بنظام «سند 2» للديوانة](https://www.douane.gov.tn/ar/?news=%D8%A7%D9%84%D8%A5%D9%86%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%81%D8%B9%D9%84%D9%8A-%D9%84%D9%85%D9%86%D8%B5%D8%A9-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D8%A7%D9%84%D8%AE%D8%B7-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9-%D8%A8%D9%86%D8%B8%D8%A7%D9%85-%C2%AB%D8%B3%D9%86%D8%AF-2%C2%BB-%D9%84%D9%84%D8%AF%D9%8A%D9%88%D8%A7%D9%86%D8%A9)** — Direction générale des douanes (Tunisie), 16 December 2026
 
 Tunisian Customs opened the SINDA 2 online services platform on 16 December 2026. It issues the permits and administrative decisions that fall to the customs directorate.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[خدمة مطالب رخص الجولان عن بعد.. الديوانة تُوضح](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1131227-%d8%ae%d8%af%d9%85%d8%a9-%d9%85%d8%b7%d8%a7%d9%84%d8%a8-%d8%b1%d8%ae%d8%b5-%d8%a7%d9%84%d8%ac%d9%88%d9%84%d8%a7%d9%86-%d8%b9%d9%86-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d8%af%d9%8a%d9%88%d8%a7%d9%86%d8%a9/)** — Assabah News, 28 December 2026
+
+Tunisian Customs announced on 28 December 2026 that it now accepts requests for vehicle circulation permits online. The service is part of a first phase of SINDA 2 applications.
 
 </div>
 

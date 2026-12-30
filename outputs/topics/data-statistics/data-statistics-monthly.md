@@ -1,10 +1,10 @@
 ---
 title: National statistics — News, November – December 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 subject: data.statistics
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; GNQ; SWZ; ETH; GAB; GHA; GIN; LSO; LBY; MDG; MWI; MLI; MRT; MOZ; NAM; NER; NGA; STP; SEN; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
-record: 18b6045451a7
+record: c536b7b6d277
 ---
 
 # News, Nov – Dec 2026
@@ -426,6 +426,20 @@ Côte d'Ivoire's commerce ministry opened a two-day workshop on 14 December 2026
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Multiple indicator cluster and biomarker survey 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire : ce que révèle l’enquête MICS 2026 sur l’accès à l’eau potable et à l’électricité](https://www.linfodrome.com/societe/129259-cote-d-ivoire-ce-que-revele-l-enquete-mics-2026-sur-l-acces-a-l-eau-potable-et-a-l-electricite)** — Linfodrome, 28 December 2026
+
+Côte d'Ivoire approved the final results of its 2026 Multiple Indicator Cluster Survey on 23 December 2026. Covering 16,410 households, it found that 90.8% of people have access to electricity and 81% to basic drinking water.
+
+</div>
+
+</div>
+
 ## DR Congo
 
 <div class="monthly-story" markdown="1">
@@ -614,6 +628,20 @@ Guinea opened a workshop on 9 December 2026 to validate an ILO-supported diagnos
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Quarterly national accounts</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Comptes nationaux du troisième trimestre 2026 : avec une croissance de 8,7 %, Ismaël Nabé met en avant le dynamisme de l’économie guinéenne](https://mediaguinee.com/2026/12/comptes-nationaux-du-troisieme-trimestre-2026-avec-une-croissance-de-87-ismael-nabe-met-en-avant-le-dynamisme-de-leconomie-guineenne/)** — Mediaguinee, 28 December 2026
+
+Guinea's planning ministry reported provisional real GDP growth of 8.7% year on year for the third quarter of 2026. Growth was 10.2% in the second quarter. Extractive industries, including iron ore from Simandou, led the rise (December 2026).
+
+</div>
+
+</div>
+
 ## Lesotho
 
 <div class="monthly-story" markdown="1">
@@ -700,6 +728,14 @@ A Libyan health ministry report published in December 2026 puts the population a
 **[Appui de la CEA pour renforcer l'utilisation des outils numériques de suivi et de contrôle qualité du RGPH-4](https://www.instat.mg/p/appui-de-la-cea-pour-renforcer-lutilisation-des-outils-numeriques-de-suivi-et-de-controle-qualite-du-rgph-4)** — INSTAT Madagascar, 29 November 2026
 
 Madagascar's statistics institute INSTAT held a five-day workshop in Antananarivo from 16 to 20 November 2026, with UNECA technical support and UNFPA funding. It trained census teams on digital tools for the fourth population and housing census, including quality-control dashboards, tablet-based collection and data security. INSTAT says this will be the country's first census run entirely with digital tools.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Recensement de la population : Les préparatifs de 2028 sont lancés](https://midi-madagasikara.mg/recensement-de-la-population-les-preparatifs-de-2028-sont-lances/)** — Midi Madagasikara, 29 December 2026
+
+Madagascar's statistics institute is preparing the 2028 population census with a digital mapping pilot in six regions. The pilot will test digital tools and collection methods before national use.
 
 </div>
 

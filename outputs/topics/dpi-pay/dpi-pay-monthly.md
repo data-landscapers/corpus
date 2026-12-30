@@ -1,10 +1,10 @@
 ---
 title: Digital Payments and Fintech — News, November – December 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 subject: dpi.pay
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; CAF; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 8f18b8868a45
+record: c547544a0879
 ---
 
 # News, Nov – Dec 2026
@@ -585,6 +585,28 @@ Orange Money Burkina Faso is offering customers defrauded through phone malware 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile-money service disruptions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Burkina Faso Moov services](https://status.pawapay.io/incidents/nb43wmgm8hy6)** — pawaPay (status page), 28 December 2026
+
+pawaPay reported an outage of Burkina Faso Moov services early on 28 December 2026. It marked the incident resolved the same morning.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[\[XOF\] Service Alert: Processing Disruption on Mobile Money Payments](https://status.flutterwave.com/incidents/sx48yfzn8d00)** — Flutterwave (status page), 29 December 2026
+
+Flutterwave reported a disruption to mobile money payments in Burkina Faso on 29 December 2026. It blamed an issue at one of its payment partners and said customers might be unable to pay.
+
+</div>
+
+</div>
+
 ## Burundi
 
 <div class="monthly-story" markdown="1">
@@ -845,6 +867,14 @@ pawaPay reported degraded MTN mobile money services in Cameroon, Ghana and Zambi
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Perfomance degradataion of Orange Money Cash-In / Dépôt services](https://smobilpay.statuspage.io/incidents/ltywtfxvgq2v)** — Smobilpay (status page), 29 December 2026
+
+Smobilpay reported instability in Orange Money cash-in services in Cameroon on 29 December 2026. It posted the incident as resolved about five hours later.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -886,6 +916,21 @@ Banco Cabo-verdiano de Negócios launched account opening over WhatsApp on 7 Dec
 **[BVC lança nova plataforma de investimento em títulos da dívida pública](https://expressodasilhas.cv/economia/2026/12/09/bvc-lanca-nova-plataforma-de-investimento-em-titulos-da-divida-publica/105886)** — Expresso das Ilhas, 9 December 2026
 
 Cabo Verde's stock exchange presented a new auction platform for government debt on 9 December 2026. It is due to start in January 2027 and will let individual savers bid from mobile devices.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Rede vinti4 national retail payment switch</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Rede vinti4 regista aumento de 19,5% no número de operações durante a semana do Natal](https://expressodasilhas.cv/economia/2026/12/29/rede-vinti4-regista-aumento-de-195-no-numero-de-operacoes-durante-a-semana-do-natal/106169)** — Expresso das Ilhas, 29 December 2026
+
+Cabo Verde's vinti4 network processed 2.06 million operations in the week of 20 to 26 December 2026, the operator SISP reported. Their value was about CVE 6.9 billion, up 31.2% year on year.
 
 </div>
 
@@ -1183,7 +1228,7 @@ Côte d'Ivoire's commerce ministry estimates e-commerce at about CFA 248 billion
 
 <div class="bulletin-item" markdown="1">
 
-**[Corridor Djibouti-Ethiopie : paiement mobile et numéro vert pour les usagers](https://www.adi.dj/article/139102)** — Agence Djiboutienne d'Information (ADI), 13 November 2026
+**[Corridor Djibouti-Ethiopie : paiement mobile et numéro vert pour les usagers](https://web.archive.org/web/20261114122234/https://www.adi.dj/article/139102)** — Agence Djiboutienne d'Information (ADI), 13 November 2026
 
 Djibouti Ports Corridor Road (DPCR SA) announced on 13 November 2026 that Mobile Money is the only accepted payment for road-use fees on the Djibouti-Ethiopia corridor. Cash is refused at collection points. It also opened a 24-hour multilingual hotline on 5151. The hotline is run from the call centre of La Poste de Djibouti.
 
@@ -1818,6 +1863,14 @@ Governor Asiama told the Governor's Day Bankers Dinner in Accra on 28 November 2
 **[MoMo announces revised wallet limits in compliance with Bank of Ghana’s financial stability agenda](https://techreviewafrica.com/news/8493/momo-announces-revised-wallet-limits-in-compliance-with-bank-of-ghana-s-financia)** — Tech Review Africa, 25 November 2026
 
 MobileMoney Fintech set new monthly limits from 24 November 2026: GHS 150,000 for Medium KYC customers and GHS 300,000 for Enhanced KYC. The change follows a review covering all of Ghana's dedicated e-money issuers. It is in line with the Bank of Ghana's financial stability agenda.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Check your new Telecel Cash limits: Subscribers, merchants and agents](https://www.graphic.com.gh/business/business-news/check-your-new-telecel-cash-limits-subscribers-merchants-and-agents.html)** — Graphic Online, 28 December 2026
+
+Telecel Cash in Ghana changed wallet limits from 24 November 2026 under a Bank of Ghana directive. Graphic Online reported the change in December. Medium and enhanced KYC subscribers now face monthly limits. Merchant and agent limits have also changed.
 
 </div>
 
@@ -2468,6 +2521,14 @@ pawaPay reported degraded M-Pesa services in Kenya from 13 December 2026, with U
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Kenya M-Pesa services](https://status.pawapay.io/incidents/02kbvfhb1btc)** — pawaPay (status page), 28 December 2026
+
+The payment gateway pawaPay reported instability affecting M-Pesa services in Kenya on 28 December 2026. It posted the incident as resolved about an hour later.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2535,6 +2596,42 @@ I&M Bank is moving its trade finance operations onto a digital platform with Tra
 **[Equity Bank digital outage: How to withdraw money as online services face disruption](https://k24.digital/lifehacks/equity-bank-digital-outage-how-to-withdraw-money-as-online-services-face-disruption)** — K24 Digital, 26 December 2026
 
 Equity Bank Kenya acknowledged disruption to its digital banking services on 26 December 2026 and pointed customers to cash and card options. It did not give a cause or say when services would return.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Banks deepen digital payment links as Equity expands regional services](https://www.the-star.co.ke/business/markets/2026-12-29-banks-deepen-digital-payment-links-as-equity-expands-regional-services)** — The Star (Kenya), 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Equity Bank has added PAPSS cross-border payments, interoperable QR payments in Kenya and bank-to-mobile-money transfers. The services cover Kenya, Uganda and South Sudan, according to an update released on 22 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fuliza Ya Pochi merchant overdraft</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mobile money reshapes African commerce](https://africabriefing.com/mobile-money-reshapes-african-commerce/)** — Africa Briefing, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+An Africa Briefing feature describes mobile money providers using merchant payment records to lend to small traders. It cites GSMA figures putting global mobile money merchant payments at US$155bn in 2025, up 42%.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Standard Chartered Kenya online and mobile banking</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Standard Chartered restores online, mobile banking after month’s second outage](https://www.timeslive.co.za/news/world/2026-12-29-standard-chartered-restores-online-mobile-banking-after-months-second-outage/)** — TimesLIVE (Sunday Times), 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Standard Chartered says it restored online and mobile banking in affected markets on 28 December, after its second disruption of the month. The bank says its investigations so far show no cybersecurity cause.
 
 </div>
 
@@ -3037,6 +3134,20 @@ Airtel Money Malawi now requires the recipient's approval before it completes a 
 **[African Development Fund grants Malawi US$30 million to mitigate the impact of El Niño and rising import costs on farmers](https://www.afdb.org/en/news-and-events/african-development-fund-grants-malawi-us30-99554)** — African Development Bank, 18 December 2026
 
 The African Development Fund approved a US$30 million grant to Malawi in December 2026. Linked reforms include replacing farmers' cash contributions to the input subsidy programme with digital payments.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital banking disruptions at three banks, December 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Banks leave customers stranded](https://malawi24.com/2026/12/29/banks-leave-customers-stranded/)** — Malawi24, 29 December 2026
+
+Customers of National Bank of Malawi, Centenary Bank and FDH Bank have faced digital banking disruptions over the festive season. National Bank cited intermittent interruptions and Centenary cited system maintenance, while FDH had issued no statement.
 
 </div>
 
@@ -3983,6 +4094,20 @@ KCB Group said on 22 December 2026 that it had completed the purchase of a minor
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN MoMo Uganda merchant payments in Rwanda</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Safaricom Extends M-PESA Payments To Uganda, Tanzania And Rwanda](https://trendsnafrica.com/safaricom-extends-m-pesa-payments-to-uganda-tanzania-and-rwanda/)** — Trends n Africa, 27 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Safaricom now lets M-PESA users pay participating merchants in Uganda, Tanzania and Rwanda from their Kenyan wallets (December 2026). Customers need international roaming, and a currency conversion markup of about 5% applies.
+
+</div>
+
+</div>
+
 ## Sao Tome and Principe
 
 <div class="monthly-story" markdown="1">
@@ -4152,6 +4277,14 @@ pawaPay reported an outage of Wave services in Senegal from 12:09 UTC on 21 Dece
 **[Performance degradation affecting Senegal Orange services](https://status.pawapay.io/incidents/stybwtc50qhb)** — pawaPay (status page), 24 December 2026
 
 pawaPay reported an outage of Orange services in Senegal from 02:29 UTC on 24 December 2026. It said Orange deployed a fix, and marked the incident resolved at 07:10.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Incident affecting ORANGE in SENEGAL 🇸🇳](https://status.rafiki.com/incidents/01MAXJ4SCMFFM9BY8VZEA9H8TZ)** — Rafiki, 28 December 2026
+
+Rafiki reported a full outage on its Orange payout route in Senegal on 28 December 2026. On 29 December it said disbursements were working again and it was still monitoring them.
 
 </div>
 
@@ -4326,6 +4459,20 @@ Somalia's National Payment System processed US$2.79 billion in January to Novemb
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Inward transfers recorded by the central bank</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Somali-Americans challenge Trump's remittance ban](https://itweb.africa/article/somali-americans-challenge-trumps-remittance-ban/KBpdg7pm8zzMLEew)** — ITWeb Africa, 29 December 2026
+
+Somali-Americans are challenging President Trump's plan to ban money transfers from the United States to Somalia. Trump alleges that welfare fraud proceeds reach criminals and extremists, but has given no evidence that legitimate remittances routinely do so.
+
+</div>
+
+</div>
+
 ## South Africa
 
 <div class="monthly-story" markdown="1">
@@ -4482,6 +4629,28 @@ Cape Town will stop taking cash at three more offices from 1 January 2027: Parow
 
 </div>
 
+
+
+
+
+
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African Bank limits on PayShap</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[South Africa’s African Bank caps PayShap after spike in fraud](https://africa.dailynewsegypt.com/african-bank-payshap-limits/)** — DNE Africa, 29 December 2026
+
+African Bank restored PayShap on 29 December 2026 with temporary caps of R24,999 outgoing and R50,000 incoming. It cited a spike in fraud. Its instant payment service remained suspended.
+
+</div>
+
+</div>
+
 ## South Sudan
 
 <div class="monthly-story" markdown="1">
@@ -4509,6 +4678,20 @@ A University of Juba economist assessed South Sudan's SSIPSS payment system, lau
 **[Central Bank governor declares digital banking mandatory](https://www.sudanspost.com/central-bank-governor-declares-digital-banking-mandatory/)** — Sudans Post, 23 December 2026
 
 Addis Ababa Othow, governor of the Bank of South Sudan, told staff on 22 December 2026 that digital banking is mandatory. He said the central bank must lead the shift away from cash.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Equity Bank transfers between bank accounts and mobile money</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Banks deepen digital payment links as Equity expands regional services](https://www.the-star.co.ke/business/markets/2026-12-29-banks-deepen-digital-payment-links-as-equity-expands-regional-services)** — The Star (Kenya), 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Equity Bank has added PAPSS cross-border payments, interoperable QR payments in Kenya and bank-to-mobile-money transfers. The services cover Kenya, Uganda and South Sudan, according to an update released on 22 December 2026.
 
 </div>
 
@@ -4959,6 +5142,20 @@ The Bank of Tanzania ruled out extending the 31 December 2026 deadline for busin
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CRDB Bank SimBanking application</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CRDB Bank calms fears, say customers' money is safe amid SimBanking malfunctions](https://www.thecitizen.co.tz/tanzania/business/crdb-bank-calms-fears-say-customers-money-is-safe-amid-simbanking-malfunctions-11263484)** — The Citizen, 29 December 2026
+
+CRDB Bank had received 300 formal complaints about SimBanking app disruptions, involving about Sh500 million in reported transactions. It said 80% of cases were resolved by 28 December 2026 and no customer money was lost.
+
+</div>
+
+</div>
+
 ## Togo
 
 <div class="monthly-story" markdown="1">
@@ -5327,6 +5524,20 @@ KCB Group said on 22 December 2026 that it had completed the purchase of a minor
 **[Who protects us when digital banking fails?](https://www.monitor.co.ug/uganda/oped/commentary/who-protects-us-when-digital-banking-fails--11262694)** — Daily Monitor, 28 December 2026
 
 A Daily Monitor commentary argues that customers bear the cost when digital banking fails, citing Absa's takeover of Standard Chartered's retail business. It asks the Bank of Uganda to require public recovery updates during large system migrations.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Equity Bank bank-to-mobile-money transfers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Banks deepen digital payment links as Equity expands regional services](https://www.the-star.co.ke/business/markets/2026-12-29-banks-deepen-digital-payment-links-as-equity-expands-regional-services)** — The Star (Kenya), 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
+
+Equity Bank has added PAPSS cross-border payments, interoperable QR payments in Kenya and bank-to-mobile-money transfers. The services cover Kenya, Uganda and South Sudan, according to an update released on 22 December 2026.
 
 </div>
 

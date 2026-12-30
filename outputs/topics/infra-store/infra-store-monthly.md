@@ -1,10 +1,10 @@
 ---
 title: Data Storage — News, November – December 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 subject: infra.store
-places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; COM; COD; EGY; SWZ; ETH; GHA; KEN; LSO; MUS; MAR; MOZ; NGA; SEN; SYC; ZAF; SDN; TZA; TGO
-record: c5e533c4bf4b
+places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; COM; COD; EGY; SWZ; ETH; GHA; KEN; LSO; MRT; MUS; MAR; MOZ; NGA; SEN; SYC; ZAF; SDN; TZA; TGO
+record: 6e528c34b8cd
 ---
 
 # News, Nov – Dec 2026
@@ -39,6 +39,8 @@ record: c5e533c4bf4b
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#lesotho">Lesotho</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mauritania">Mauritania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritius">Mauritius</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -532,6 +534,20 @@ The Finance Minister said the National AI Centre will not compete with China or 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CSIR data centre and artificial intelligence laboratory</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[‘We don’t care who it is that’s trespassing’ —  Environment Minister vows to protect CSIR lands](https://www.myjoyonline.com/we-dont-care-who-it-is-thats-trespassing-environment-minister-vows-to-protect-csir-lands/)** — MyJoyOnline, 28 December 2026
+
+Ghana's Council for Scientific and Industrial Research broke ground on a US$13 million headquarters in Accra (December 2026). Its council chairman said the complex would complement a planned data centre and artificial intelligence laboratory.
+
+</div>
+
+</div>
+
 ## Kenya
 
 <div class="monthly-story" markdown="1">
@@ -606,6 +622,20 @@ Tivaterra announced plans in December 2026 for a US$15.18 billion data centre ca
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">iXAfrica NBOX2 campus, Tilisi</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tivaterra unveils grand plans for 500MW data centre in Kenya](https://developingtelecoms.com/telecom-technology/data-centres-networks/21347-tivaterra-unveils-grand-plans-for-500mw-data-centre-in-kenya.html)** — Developing Telecoms, 29 December 2026
+
+Tivaterra plans a US$15.18 billion data centre campus in Kilifi, Kenya, with up to 500MW of IT capacity. Construction is planned from July 2027, subject to regulatory approvals and customer contracts.
+
+</div>
+
+</div>
+
 ## Lesotho
 
 <div class="monthly-story" markdown="1">
@@ -617,6 +647,22 @@ Tivaterra announced plans in December 2026 for a US$15.18 billion data centre ca
 **[UNDP and European Union Hand Over ICT Equipment to IEC Lesotho](https://www.undp.org/lesotho/news/undp-and-european-union-hand-over-ict-equipment-iec-lesotho)** — UNDP Lesotho, 15 December 2026
 
 UNDP and the European Union handed ICT equipment to Lesotho's Independent Electoral Commission in Maseru on 20 November 2026. It includes equipment for a disaster-recovery site and voter ID card printers.
+
+</div>
+
+</div>
+
+## Mauritania
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central bank certified data centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[البنك المركزي الموريتاني يكشف عن برنامج من 17 مشروعاً لتحديث مقره ومنشآته بنسبة إنجاز 26%](https://lequotidien.mr/ar/%d8%a7%d9%84%d8%a8%d9%86%d9%83-%d8%a7%d9%84%d9%85%d8%b1%d9%83%d8%b2%d9%8a-%d8%a7%d9%84%d9%85%d9%88%d8%b1%d9%8a%d8%aa%d8%a7%d9%86%d9%8a-%d9%8a%d9%83%d8%b4%d9%81-%d8%b9%d9%86-%d8%a8%d8%b1%d9%86%d8%a7/)** — Le Quotidien de Nouakchott, 29 December 2026
+
+Mauritania's central bank reported that a 17-project modernisation programme for its headquarters was 26% complete on average in early December 2026. The programme includes a certified data centre and digitised administrative services.
 
 </div>
 

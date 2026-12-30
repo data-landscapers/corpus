@@ -1,10 +1,10 @@
 ---
 title: Data protection — News, November – December 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 subject: gov.protect
 places: DZA; BEN; BWA; BFA; BDI; CMR; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MAR; MOZ; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: ce542b3d3f9d
+record: 1c75d59235f5
 ---
 
 # News, Nov – Dec 2026
@@ -412,6 +412,28 @@ Amnesty International's Security Lab reported in December 2026 that the US firm 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regulator's marketing-call identification system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[استجابة لمطالب النواب.. تنظيم الاتصالات يراجع آليات رصد المكالمات التسويقية](https://www.youm7.com/story/2026/12/29/%D8%A7%D8%B3%D8%AA%D8%AC%D8%A7%D8%A8%D8%A9-%D9%84%D9%85%D8%B7%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%8A%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A2%D9%84%D9%8A%D8%A7%D8%AA-%D8%B1%D8%B5%D8%AF-%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D9%82%D9%8A%D8%A9/7673318)** — Youm7, 29 December 2026
+
+Egypt's telecom regulator told a House committee it will review how it classifies marketing calls. It said stricter criteria could mislabel ordinary calls, while looser ones could let more marketing calls go undetected.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[تنظيم الاتصالات: تسجيل 5 ملايين رقم بمنظومة المكالمات التسويقية](https://www.youm7.com/story/2026/12/29/%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-5-%D9%85%D9%84%D8%A7%D9%8A%D9%8A%D9%86-%D8%B1%D9%82%D9%85-%D8%A8%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D9%82%D9%8A%D8%A9/7673306)** — Youm7, 29 December 2026
+
+Egypt's telecom regulator told a House committee that 5 million numbers are in its marketing-call system. It said the system handles about 95% of detected nuisance calls. Several property firms have been referred to prosecutors.
+
+</div>
+
+</div>
+
 ## Eswatini
 
 <div class="monthly-story" markdown="1">
@@ -606,6 +628,14 @@ Ghana's government supports stronger digital privacy but prefers amending laws s
 **[Diffusion d’images intimes d’une artiste guinéenne sur les réseaux sociaux : le parquet de Kaloum annonce l’ouverture d’une enquête et saisit l’OPROGEM](https://www.africaguinee.com/diffusion-dimages-intimes-dune-artiste-guineenne-sur-les-reseaux-sociaux-le-parquet-de-kaloum-annonce-louverture-dune-enquete-et-saisit-loprogem/)** — Africaguinee.com, 11 December 2026
 
 Guinea's Kaloum prosecutor announced an inquiry into the online spread of an artist's intimate images, reported on 11 December 2026. It will examine unauthorised disclosure of personal data under the 2016 cybersecurity and data protection law, alongside privacy offences.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kaloum : Moussa Condé, alias « Ednoc », remis en liberté, mais pas blanchi, procès renvoyé au 14 janvier](https://mediaguinee.com/2026/12/kaloum-moussa-conde-alias-ednoc-remis-en-liberte-mais-pas-blanchi-proces-renvoye-au-14-janvier/)** — Mediaguinee, 28 December 2026
+
+A Kaloum court ordered the release of Moussa Condé, known as Ednoc, on 28 December 2026. He is a former presidential communications director. He still faces charges citing the cybersecurity and data protection law. His trial resumes on 14 January 2027.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Data Exchange — News, November – December 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 subject: dpi.exchange
 places: DZA; AGO; BEN; BDI; CMR; CPV; TCD; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; NAM; NER; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 684823e4007d
+record: e9e433b678dd
 ---
 
 # News, Nov – Dec 2026
@@ -764,6 +764,20 @@ A Bank of Ghana official said restrictions on interbank and mobile money interop
 **[Ghana Sees 48% Rise in Mobile Money Interoperability Transactions to GHS 7.4 billion](https://www.statsgh.com/banking-and-finance/ghana-sees-48percent-rise-in-mobile-money-interoperability-transactions-my78tfft)** — StatsGH, 28 December 2026
 
 Mobile money transfers between Ghanaian networks reached GHS 7.4 billion in October 2026, up 48% on a year earlier. StatsGH, citing Bank of Ghana figures, counts 36.4 million transactions.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bank of Ghana centralised credit data hub</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mobile money reshapes African commerce](https://africabriefing.com/mobile-money-reshapes-african-commerce/)** — Africa Briefing, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+An Africa Briefing feature describes mobile money providers using merchant payment records to lend to small traders. It cites GSMA figures putting global mobile money merchant payments at US$155bn in 2025, up 42%.
 
 </div>
 
@@ -1581,6 +1595,14 @@ Togo is preparing an X-Road-based network to let public bodies exchange data sec
 **[Foreign Trade: Ministry Simplifies Procedures Via Electronic Single Window - Tunisia Online News](https://www.tunisiaonlinenews.com/foreign-trade-ministry-simplifies-procedures-via-electronic-single-window/)** — Tunisia Online News, 17 November 2026
 
 Tunisia's trade ministry named a national electronic single window for import, export and transit as a priority under the WTO Trade Facilitation Agreement. It said this at the third meeting of the national monitoring commission, on about 16 November 2026. The ministry called for funding requests to international partners to finance the system.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير التجارة يشرف على أشغال الدورة الـ41 للمجلس الوطني للتجارة الخارجية](https://www.alchourouk.com/article/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D9%8A%D8%B4%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%A3%D8%B4%D8%BA%D8%A7%D9%84-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D9%8041-%D9%84%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9)** — Al Chourouk, 28 December 2026
+
+Tunisia's National Council for Foreign Trade approved the foreign trade single window as a strategic project of national priority. The decision came at its 41st session on 28 December 2026.
 
 </div>
 

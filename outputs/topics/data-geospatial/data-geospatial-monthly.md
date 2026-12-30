@@ -1,10 +1,10 @@
 ---
 title: Geospatial data — News, November – December 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 subject: data.geospatial
-places: DZA; AGO; BEN; BDI; CMR; CIV; COD; EGY; ETH; GMB; GHA; KEN; LBR; LBY; MDG; MLI; MRT; MUS; MAR; NAM; NGA; RWA; STP; SEN; SYC; SOM; SSD; TGO; TUN
-record: 8b6073c75a8a
+places: DZA; AGO; BEN; BDI; CMR; CIV; COD; EGY; ETH; GMB; GHA; KEN; LBR; LBY; MDG; MLI; MRT; MUS; MAR; NAM; NGA; RWA; STP; SEN; SYC; SOM; SSD; SDN; TGO; TUN
+record: 1d70a6d329be
 ---
 
 # News, Nov – Dec 2026
@@ -63,6 +63,8 @@ record: 8b6073c75a8a
 <a href="#somalia">Somalia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-sudan">South Sudan</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sudan">Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#togo">Togo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -404,6 +406,20 @@ Madagascar's port, maritime and river agency signed two agreements on 22 Decembe
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">OMNIS geological and petroleum data bank</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ressources stratégiques : Un siècle de données géologiques, un atout majeur pour Madagascar](https://midi-madagasikara.mg/ressources-strategiques-un-siecle-de-donnees-geologiques-un-atout-majeur-pour-madagascar/)** — Midi Madagasikara, 29 December 2026
+
+Madagascar's mining and strategic industries office, OMNIS, holds petroleum exploration data dating from 1900, Midi Madagasikara reports. The collection includes 134,338 kilometres of two-dimensional seismic surveys.
+
+</div>
+
+</div>
+
 ## Mali
 
 <div class="monthly-story" markdown="1">
@@ -734,6 +750,36 @@ A research paper proposes a framework of persistent identifiers for merging buil
 **[Weekly Weather Outlook, Monitoring and Forecast, 04 - 11 November 2026](https://meteosouthsudan.com.ss/documents/95/South_Sudan_Weekly_Outlook___04_-_11_November_2026.pdf)** — South Sudan Meteorological Service, 1 November 2026
 
 The South Sudan Meteorological Service published a weekly outlook covering 4 to 11 November 2026. It reports rainfall observed between 24 and 31 October, gives county forecasts, and warns of heat stress on 4 and 5 November.
+
+</div>
+
+</div>
+
+## Sudan
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Rangeland early-warning programme (FAO)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الثروة الحيوانية والسمكية يفتتح مقر الإدارة العامة للمراعي والعلف](https://www.suna.sd/posts/ozyr-althro-alhyoany-oalsmky-yftth-mkr-aladar-alaaam-llmraaay-oalaalf-oydshn-brnamg-alanthar-almbkr)** — Sudan News Agency (SUNA), 28 December 2026
+
+Sudan's Ministry of Animal Resources and Fisheries launched a rangeland early-warning programme with the FAO. It is meant to use satellite imagery, GIS and AI to flag drought and desertification risk.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated smart rangeland monitoring and early-warning project (ACSAD)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزارة الثروة الحيوانية تبحث مقترح مشروع للرصد الذكي المتكامل](https://www.suna.sd/posts/ozar-althro-alhyoany-tbhth-mktrh-mshroaa-llrsd-althky-almtkaml-oaladar-almstdam-llmraaay-oalanthar-almbkr)** — Sudan News Agency (SUNA), 29 December 2026
+
+Sudan's livestock ministry and ACSAD discussed a four-year project for smart rangeland monitoring and early warning, initially costed at USD 5 million. No approval or funding has been reported.
 
 </div>
 

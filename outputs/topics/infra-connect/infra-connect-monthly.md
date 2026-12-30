@@ -1,10 +1,10 @@
 ---
 title: Connectivity — News, November – December 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 subject: infra.connect
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: cfa0e0b4e5ec
+record: 9731164520ee
 ---
 
 # News, Nov – Dec 2026
@@ -343,6 +343,21 @@ Côte d'Ivoire's and Benin's telecoms regulators signed a memorandum to apply th
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National connectivity drops (GeoCables measurement)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Benin: connectivity down 25% for 2 h](https://geocables.com/cable-news/benin-connectivity-drop-20261229)** — GeoCables, 29 December 2026
+
+Connectivity in Benin fell on 29 December 2026 for about two hours from 14:00 UTC, according to GeoCables measurements. The share of responding networks dropped by 25%, and no cause was given.
+
+</div>
+
+</div>
+
 ## Botswana
 
 <div class="monthly-story" markdown="1">
@@ -604,6 +619,20 @@ CAMTEL and the credit-institutions association APECCAM signed a five-year framew
 **[Stronger Site Economics Have Not Yet Closed the Financing Gap for Rural 4G](https://techafricanews.com/2026/12/01/stronger-site-economics-have-not-yet-closed-the-financing-gap-for-rural-4g/)** — Tech Africa News, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
 
 NuRAN Wireless reported in a Form 6-K of 12 November 2026 that rural 2G-to-4G upgrades raised pilot-site revenue by up to 40%. On 27 November 2026 the AFRIGREEN Debt Impact Fund committee approved a senior secured facility of up to EUR 10 million. It is for solar and storage at sites in Cote d'Ivoire used by MTN. Signing is targeted for January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Orange Cameroun network degradation of 29 December 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Service degradation - Orange Cameroon](https://status.emnify.com/incidents/ryw5610h9m98)** — emnify (status page), 29 December 2026
+
+The connectivity provider emnify reported degraded service on Orange's network in Cameroon on 29 December 2026 and traced it to the operator. It said the network was working by early afternoon, with intermittent faults continuing.
 
 </div>
 
@@ -1177,6 +1206,14 @@ Vodafone Group told President El-Sisi on 10 December 2026 that it plans to inves
 **[Ayman Gaber: EGP 18.1 Billion Infrastructure Investment Reinforces Vodafone Egypt's 5G Leadership and Supports AI](https://www.technotime.net/19458)** — Techno Time, 15 December 2026
 
 Vodafone Egypt's sustainability report puts infrastructure investment at EGP 18.1 billion in the 2025-26 financial year. It reports more than 4,000 5G sites and 4G coverage of 98.79% of the population.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Vodafone Egypt redraws the technology map, from 5G networks to sovereign AI](https://ictbusiness.org/en/vodafone-egypt-aims-to-build-digital-future-linking-pyramids-to-artificial/)** — ICT Business, 29 December 2026
+
+Vodafone Egypt says it has more than 5,900 5G sites and 57 million customers. It is developing data-centre capacity for sovereign artificial intelligence with partners including Cassava Technologies.
 
 </div>
 
@@ -2174,6 +2211,36 @@ The municipality of Ghat in Libya announced on 11 December 2026 that a new fibre
 **[Fibre optique : le Tchad renforce son maillage numérique et ouvre une liaison vers la Libye](https://lendjampost.com/fibre-optique-le-tchad-renforce-son-maillage-numerique-et-ouvre-une-liaison-vers-la-libye/)** — Le N'Djam Post, 28 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
 
 Chad brought fibre links into service in eastern localities at Amdjarass and began work on a line to Koufra in Libya. Both belong to the second phase of a self-financed modernisation project planning 775 km of backbone.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Chad Begins 1,028 km Fibre Optic Project Connecting to Kufra, Libya](https://libyaherald.com/2026/12/chad-launches-1028-km-fibre-optic-connection-to-southeastern-libyan-town-of-kufra/)** — Libya Herald, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
+
+Chad's telecommunications minister laid the foundation stone for a fibre link from Amdjarass to Kufra in Libya. The ministry says Safitel Chad is financing a 1,028 km project, with 540 km of it in Chad.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Chad Secures New International Internet Route Through Libya](https://www.ecofinagency.com/news-infrastructures/2912-62156-chad-secures-new-international-internet-route-through-libya)** — Ecofin Agency, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
+
+Chad's telecommunications minister laid the foundation stone on 28 December 2026 for a fibre-optic link from Amdjarass to Koufra in Libya. The project spans 1,028 km, with Safitel Chad funding the Chadian section. No total cost or commissioning date has been disclosed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Internet and mobile use</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[%91.8 من سكان ليبيا يستخدمون الإنترنت و93% يستخدمون الهواتف الذكية](https://alwasat.ly/news/489998)** — Alwasat (Bawabat Al-Wasat), 28 December 2026
+
+Libya's communications authority put internet use at 91.8% of individuals in 2025, Alwasat reported in December 2026. Networks of 4G or better covered 96% of the population, and no 5G coverage was recorded.
 
 </div>
 
@@ -3459,6 +3526,14 @@ GeoCables measurements show part of Companhia Santomense de Telecomunicações' 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[São Tomé & Príncipe: 22% of the Companhia Santomense de Telecomunicacoes network went silent for 7 h](https://geocables.com/cable-news/sao-tome-principe-operator-outage-20261228)** — GeoCables, 28 December 2026
+
+Part of the network of Companhia Santomense de Telecomunicações stopped responding for seven hours on 28 December 2026, GeoCables measurements show. The outage affected 22 of 101 normally online addresses in São Tomé and Príncipe.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -4449,6 +4524,7 @@ AXIAN Telecom reported unaudited revenue of $1.505 billion for the nine months t
 </div>
 
 </div>
+
 
 <div class="monthly-story" markdown="1">
 

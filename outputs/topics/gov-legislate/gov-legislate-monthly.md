@@ -1,10 +1,10 @@
 ---
 title: Legislation and regulation — News, November – December 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 subject: gov.legislate
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 1e5153270b5b
+record: 42387639bc73
 ---
 
 # News, Nov – Dec 2026
@@ -531,6 +531,7 @@ Congo's parliament has passed a law ending entry visas for African nationals fro
 
 </div>
 
+
 </div>
 
 ## Cote d'Ivoire
@@ -867,6 +868,14 @@ Egyptian MP Ahmed Sarhan has tabled a bill to amend the 2003 telecommunications 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[مشروع قانون لتعديل تنظيم الاتصالات يلزم الشركات بتعويض المواطنين عن أخطاء توثيق الخطوط](https://www.youm7.com/story/2026/12/28/%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%84%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%8A%D9%84%D8%B2%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A8%D8%AA%D8%B9%D9%88%D9%8A%D8%B6-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%8A%D9%86-%D8%B9%D9%86/7672050)** — Youm7, 28 December 2026
+
+Egypt's House of Representatives referred a bill amending the telecoms law to a joint committee (December 2026). It would make operators jointly liable for errors in verifying line owners' identities and add fines for each line in breach.
+
+</div>
+
 </div>
 
 
@@ -966,6 +975,57 @@ Egypt's Senate rejected members' proposals for extra data safeguards in the tax 
 **[النائبة نيفين إسكندر تكشف تفاصيل مشروع قانون لتنظيم الرعاية الصحية الرقمية](https://www.youm7.com/story/2026/12/17/%D8%A7%D9%84%D9%86%D8%A7%D8%A6%D8%A8%D8%A9-%D9%86%D9%8A%D9%81%D9%8A%D9%86-%D8%A5%D8%B3%D9%83%D9%86%D8%AF%D8%B1-%D8%AA%D9%83%D8%B4%D9%81-%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%B1%D8%B9%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A%D8%A9/7658546)** — Youm7, 17 December 2026
 
 An Egyptian MP filed a draft law on digital healthcare and telehealth, the MP said in December 2026. It proposes one health ministry platform to license providers. It also covers digital identities and limits on electronic prescribing.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bill on digital biometric registration of newborns</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[التفاصيل الكاملة لمشروع قانون للتوثيق الحيوى الرقمى للمواليد: حماية هوية الأطفال](https://www.youm7.com/story/2026/12/28/%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9-%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%84%D9%84%D8%AA%D9%88%D8%AB%D9%8A%D9%82-%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D9%89-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%89-%D9%84%D9%84%D9%85%D9%88%D8%A7%D9%84%D9%8A%D8%AF-%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D9%87%D9%88%D9%8A%D8%A9/7671484)** — Youm7, 28 December 2026
+
+An Egyptian MP has tabled a bill for digital biometric registration of newborns, Youm7 reported in December 2026. Babies would be matched with their mothers before discharge, and encrypted data would be held at the Interior Ministry.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Amendments to Customs Law 207 of 2020</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[النائب أشرف مرزوق يطالب بمنظومة إلكترونية لمتابعة الشحنات وتعزيز تجارة الترانزيت](https://www.youm7.com/story/2026/12/29/%D8%A7%D9%84%D9%86%D8%A7%D8%A6%D8%A8-%D8%A3%D8%B4%D8%B1%D9%81-%D9%85%D8%B1%D8%B2%D9%88%D9%82-%D9%8A%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%84%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D8%A9-%D8%A7%D9%84%D8%B4%D8%AD%D9%86%D8%A7%D8%AA-%D9%88%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9/7672668)** — Youm7, 29 December 2026
+
+Egyptian MP Ashraf Marzouk has called for a single electronic system to track shipments. The House is debating government amendments to the 2020 Customs Law, which rely on advance clearance, risk management and electronic links between agencies.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Comprehensive digital-safety law</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الأعلي للإعلام: قانون السلامة الرقمية يدعم التعامل دوليا مع الألعاب الخطرة](https://www.youm7.com/story/2026/12/29/%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%8A-%D9%84%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D9%8A%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%85%D9%84-%D8%AF%D9%88%D9%84%D9%8A%D8%A7-%D9%85%D8%B9-%D8%A7%D9%84%D8%A3%D9%84%D8%B9%D8%A7%D8%A8/7673379)** — Youm7, 29 December 2026
+
+Egypt's media regulator told the House ICT committee that a government digital safety bill is nearly finished. Its representative said the law would help authorities ask global platforms to protect children.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[توصيات عاجلة لاتصالات النواب بشأن 6 GTA: تكثيف الرقابة على محلات بيع البلاي ستيشن](https://www.youm7.com/story/2026/12/29/%D8%AA%D9%88%D8%B5%D9%8A%D8%A7%D8%AA-%D8%B9%D8%A7%D8%AC%D9%84%D8%A9-%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D8%A8%D8%B4%D8%A3%D9%86-6-GTA-%D8%AA%D9%83%D8%AB%D9%8A%D9%81-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A8%D8%A9-%D8%B9%D9%84%D9%89/7673349)** — Youm7, 29 December 2026
+
+The Egyptian House ICT committee recommended barring the promotion and sale of GTA 6 to children at games shops, with tighter inspections. Its chair said the government has confirmed it will send parliament a digital safety bill.
 
 </div>
 
@@ -1135,6 +1195,20 @@ The Gambia Bureau of Statistics said at a national forum opened on 18 November 2
 **[Introduction of an Electronic Invoicing System for VAT and Other Taxes](https://www.gra.gm/news/4ccc6fb1-f4a0-11f1-96d0-029254d29bb1)** — Gambia Revenue Authority, 10 December 2026
 
 The Gambia's government has approved electronic invoicing for VAT and other taxes, and Cabinet has approved the regulation, the revenue authority said. A pilot with selected taxpayers will come before national deployment, for which no date is given.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Assembly (Powers and Privileges) Bill 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[GPU urges Barrow to reject Parliament Powers Bill over press freedom fears](https://thepoint.gm/africa/gambia/headlines/gpu-urges-barrow-to-reject-parliament-powers-bill-over-press-freedom-fears)** — The Point, 28 December 2026
+
+The Gambia Press Union has asked President Barrow to withhold assent to a parliamentary powers bill passed on 15 December 2026. It says the contempt provisions could criminalise legitimate reporting on the National Assembly.
 
 </div>
 
@@ -1971,6 +2045,14 @@ Morocco's interior minister presented a draft organic law on House of Councillor
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**["الداخلية" تستعين بالرقمنة والصرامة لضبط الاستحقاقات الانتخابية لـ2027](https://www.hespress.com/%d8%a7%d9%84%d8%af%d8%a7%d8%ae%d9%84%d9%8a%d8%a9-%d8%aa%d8%b3%d8%aa%d8%b9%d9%8a%d9%86-%d8%a8%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%86%d8%a9-%d9%88%d8%a7%d9%84%d8%b5%d8%b1%d8%a7%d9%85%d8%a9-%d9%84%d8%b6-1863623.html)** — Hespress, 29 December 2026
+
+Morocco's interior minister told the House of Councillors that the electoral bills regulate the use of modern technical tools in campaigns. They also digitise some steps in running elections ahead of the 2027 polls.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2503,6 +2585,20 @@ Nigerians won seven of ten reported data privacy rulings in 2026, according to I
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Constitutional challenge to section 24 of the Cybercrimes Act (FHC/ABJ/CS/2984/2026)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Otedola: Group Knocks AGF over Cybercrime Charge against Nestoil Boss, Obiejesi](https://www.thisdaylive.com/2026/12/28/otedola-group-knocks-agf-over-cybercrime-charge-against-nestoil-boss-obiejesi/)** — ThisDay, 28 December 2026
+
+An Abuja court restrained police and the Attorney-General over Femi Otedola's petition against Nestoil's chief executive. ThisDay reported the order in December 2026. The court will first settle constitutional questions. An advocacy group has criticised the related cybercrime charge.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -2685,6 +2781,36 @@ Senegal's Supreme Court held a panel on AI, art and intellectual property on 16 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Telecoms regulator penalty on Sonatel over an unapproved promotion</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Décision n°2026-017 portant sanction de SONATEL pour violation de la décision n°2023-21 du 06 décembre 2023 (ARTP)](https://www.vie-publique.sn/docs/3c909bd5-0c62-4eea-8692-c1dc031e733c/decision-artp-2026-017-sanction-sonatel-senegal.pdf)** — Autorité de Régulation des Télécommunications et des Postes (ARTP), 21 December 2026
+
+Senegal's telecoms regulator, ARTP, fined SONATEL 3,772,506,132 CFA francs on 21 December 2026, equal to 0.63% of its 2025 Senegal turnover. The operator had sold a promotional data offer without the regulator's prior approval. SONATEL has two months to appeal to the Supreme Court.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[L’ARTP inflige une lourde sanction à Sonatel Orange : Les principaux motifs de la pénalité de 3,7 milliards de FCFA](https://www.seneweb.com/fr/news/Telecommunication/lartp-inflige-une-lourde-sanction-a-sonatel-orange-les-principaux-motifs-de-la-penalite-de-37-milliards-de-fcfa_n_999007497.html)** — Seneweb, 26 December 2026
+
+Senegal's telecoms regulator ARTP fined Sonatel 3.7 billion CFA francs, 0.63% of its 2025 turnover in the country. Seneweb reported in December 2026 that Sonatel sold an Orange data promotion without prior approval.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sanction financière de L'ARTP : La réaction de Sonatel](https://www.seneweb.com/fr/news/Telecommunication/sanction-financiere-de-lartp-la-reaction-de-sonatel_n_999007597.html)** — Seneweb, 28 December 2026
+
+Sonatel contested a fine from Senegal's regulator ARTP over its offer of 24 GB for 3,000 FCFA. It said on 27 December 2026 that the offer ran for four days. It reserved its right of appeal.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Advertising Code bill (22/2026)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2724,20 +2850,6 @@ Senegal's National Assembly sent the draft Advertising Code back to committee fo
 **[Rapport sur le projet de loi d’orientation n° 35/2026 relatif à la protection sociale](https://www.vie-publique.sn/documents/14626/rapport-projet-de-loi-35-2026-protection-sociale)** — Vie-Publique.sn (rapport de l’Assemblée nationale), 24 December 2026
 
 A Senegalese National Assembly committee unanimously adopted the social protection framework bill on 22 December 2026. The minister said the single registry identifies 1,645,000 vulnerable households, and members asked for safeguards for beneficiaries' data.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Telecoms regulator penalty on Sonatel over an unapproved promotion</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[L’ARTP inflige une lourde sanction à Sonatel Orange : Les principaux motifs de la pénalité de 3,7 milliards de FCFA](https://www.seneweb.com/fr/news/Telecommunication/lartp-inflige-une-lourde-sanction-a-sonatel-orange-les-principaux-motifs-de-la-penalite-de-37-milliards-de-fcfa_n_999007497.html)** — Seneweb, 26 December 2026
-
-Senegal's telecoms regulator ARTP fined Sonatel 3.7 billion CFA francs, 0.63% of its 2025 turnover in the country. Seneweb reported in December 2026 that Sonatel sold an Orange data promotion without prior approval.
 
 </div>
 
@@ -3209,6 +3321,20 @@ Sudan's Council of Ministers approved three draft laws from the Ministry of Digi
 **[Sudanese Journalists' Syndicate documents 673 violations and calls for end to impunity](https://www.dabangasudan.org/en/all-news/article/sudanese-journalists-syndicate-documents-673-violations-and-calls-for-end-to-impunity)** — Dabanga Radio TV Online, 2 November 2026
 
 The Sudanese Journalists' Syndicate counted 673 violations against journalists from April 2023 to end June 2026, including 34 killings. It recorded 64 prosecutions, among them Cybercrime Act complaints against 47 journalists and outlets, after which 18 were declared wanted. The syndicate demanded repeal of restrictive laws, Dabanga reported on 2 November 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Business Names Registration Bill 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[المسجل التجاري يكسر حاجز الـ 170 شركة في اليوم.. السودان يعود للاقتصاد من بوابة “بلدنا”](https://scooppress.net/?p=5783)** — اسكوب برس, 11 December 2026
+
+Sudan's commercial registrar said all registry services moved to the Baladna platform on 10 October 2026. The interview was published in December. The registry now takes 150 to 170 new companies a day. Older paper files still await archiving.
 
 </div>
 

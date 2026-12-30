@@ -1,10 +1,10 @@
 ---
 title: Cybersecurity — News, November – December 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 subject: infra.cybersec
 places: DZA; AGO; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GMB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: cb5c49145f07
+record: e6af1f1c2ed7
 ---
 
 # News, Nov – Dec 2026
@@ -658,6 +658,42 @@ Egypt's higher education ministry launched a free high-performance computing clo
 **[تسريب 7.7 مليون سجل.. تفاصيل أخطر اختراق إلكتروني يضرب 6 جامعات حكومية](https://www.safha1.com/18679)** — الصفحة الأولى, 24 December 2026
 
 About 7.76 million records attributed to six Egyptian public universities circulated on social media, including national ID and passport numbers. The leak has not been independently verified. MP Marwa Borayes filed a briefing request to the communications and higher education ministers, according to a 24 December 2026 report.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Claimed leak of Yodawy pharmacy-platform customer data</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[بيانات العملاء في خطر.. مزاعم تؤكد تسريب 5.2 مليون طلب من منصة يداوى](https://www.youm7.com/story/2026/12/28/%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D8%A1-%D9%81%D9%8A-%D8%AE%D8%B7%D8%B1-%D9%85%D8%B2%D8%A7%D8%B9%D9%85-%D8%AA%D8%A4%D9%83%D8%AF-%D8%AA%D8%B3%D8%B1%D9%8A%D8%A8-5-2-%D9%85%D9%84%D9%8A%D9%88%D9%86/7671611)** — Youm7, 28 December 2026
+
+A database said to come from the Egyptian pharmacy platform Yodawy was advertised on a dark-web forum, Youm7 reported in December 2026. It allegedly holds about 550,000 customer records and 5.2 million orders. The claim has not been verified.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[يداوي تكشف موقفها من مزاعم تسريب بيانات العملاء](https://www.youm7.com/story/2026/12/29/%D9%8A%D8%AF%D8%A7%D9%88%D9%8A-%D8%AA%D9%83%D8%B4%D9%81-%D9%85%D9%88%D9%82%D9%81%D9%87%D8%A7-%D9%85%D9%86-%D9%85%D8%B2%D8%A7%D8%B9%D9%85-%D8%AA%D8%B3%D8%B1%D9%8A%D8%A8-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D8%A1/7673123)** — Youm7, 29 December 2026
+
+Egyptian pharmacy platform Yodawy says a technical review has so far found nothing to support a claimed data leak. A hacking forum had offered more than 550,000 customer records and 5.2 million order records, a claim that is unverified.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Claimed breaches of Egyptian institutions, monitoring-firm count</p>
+
+<div class="bulletin-item" markdown="1">
+
+**["Nobody is safe": 36 claimed breaches target Egyptian institutions in nine months, as data protection law puts companies to the 72-hour test](https://ictbusiness.org/en/nobody-is-safe-36-claimed-breaches-target-egyptian-institutions-in-nine-months/)** — ICT Business, 29 December 2026
+
+Monitoring firm ClairSec recorded about 36 claimed breaches of Egyptian institutions from January to September 2026, ICT Business reports. The claims are not confirmed breaches. Under data protection rules, companies must report breaches within 72 hours.
 
 </div>
 
@@ -1558,6 +1594,14 @@ CIM Financial Services in Mauritius disclosed in December 2026 that client data 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Fuite chez Cim Finance - données clients : le maillon faible de la sous-traitance informatique](https://defimedia.info/fuite-chez-cim-finance-donnees-clients-le-maillon-faible-de-la-sous-traitance-informatique)** — Défimédia, 29 December 2026
+
+Data was taken without authorisation from a platform run by one of Cim Finance's technology providers on 21 and 22 December. The Mauritian company has not said how many customers are affected, Défimédia reports.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1715,6 +1759,20 @@ Sumsub's 2026-2027 fraud report records a 1,205% rise in deepfake activity in Al
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Suspension of internet access in Casablanca's district administrations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[شبح “الهاكرز” يعزل مقاطعات البيضاء رقميا](https://assabah.ma/973966.html)** — Assabah, 29 December 2026
+
+Casablanca's city council told districts it was suspending internet access on their computers as a precaution against hackers. Interior ministry services also suspended some district platforms, and no restoration date was given.
+
+</div>
+
+</div>
+
 ## Mozambique
 
 <div class="monthly-story" markdown="1">
@@ -1828,6 +1886,28 @@ Namibia's cyber incident response team detected an attack on the IT systems of t
 **[NamWater confirms cyberattack](https://www.namibian.com.na/namwater-confirms-cyberattack/)** — The Namibian, 25 December 2026
 
 Namibia's bulk water supplier, NamWater, has confirmed a cyberattack on its IT systems, identified on 19 December 2026. It says water supply continues and that the national incident response team is helping to investigate.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data breach at the NightsBridge booking platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Important Guest Notice - Fraudulent Booking Correspondence](https://gondwana-collection.com/guest-security-notice)** — Gondwana Collection Namibia, 28 December 2026
+
+Gondwana Collection Namibia warned guests in December 2026 that fraudsters, mainly on WhatsApp, are using booking data to impersonate hospitality firms. It says the breach occurred at external software providers and affected several establishments in Southern Africa.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Booking platform data breach could affect tourists in Namibia](https://www.namibian.com.na/booking-platform-data-breach-could-affect-tourists-in-namibia/)** — The Namibian, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+A data breach on 24 December at South African booking platform NightsBridge could expose tourists in Namibia to WhatsApp scams, The Namibian reports. Lodge operator OL Leisure says its own systems were not breached.
 
 </div>
 
@@ -2069,6 +2149,36 @@ Four men face a 61-count indictment for fraud and forgery at the Sierra Leone Ro
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">INTERPOL Operation HAECHI VII, Sierra Leone's participation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[International effort to tackle financial crime seizes USD 142 million in assets](https://www.interpol.int/en/News-and-Events/News/2026/International-effort-to-tackle-financial-crime-seizes-USD-142-million-in-assets)** — INTERPOL, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a>
+
+INTERPOL said on 21 December 2026 that Operation HAECHI VII identified 5,760 suspects and seized about US$142 million, on provisional results. The five-month operation against cyber-enabled financial crime covered 48 jurisdictions, including Ghana, Nigeria and South Africa.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sierra Leone Joins 47 Jurisdictions in Global Fight Against Financial Fraud](https://sierraloaded.sl/news/sierra-leone-jurisdictions-financial-fraud/)** — Sierraloaded, 26 December 2026
+
+Sierra Leone joined 47 other jurisdictions in an INTERPOL operation against financial crime between July and November 2026. The operation identified 5,760 suspects and seized about US$142 million in assets.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sierra Leone’s role in INTERPOL’s $142m cybercrime crackdown remains unclear](https://thisdaysl.com/sierra-leones-role-in-interpols-142m-cybercrime-crackdown-remains-unclear/)** — This Day (Salone), 27 December 2026
+
+Sierra Leone was among 48 jurisdictions in INTERPOL's Operation HAECHI VII against cyber-enabled financial crime, This Day reported in December 2026. INTERPOL has published no country breakdown of accounts blocked, money recovered or suspects identified there.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Cybersecurity incidents affecting financial services, December 2026</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2101,13 +2211,14 @@ Somalia's upper house approved the national cybersecurity bill on 28 November 20
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">LekkeSlaap booking-data breach</p>
+<p class="monthly-story__name">NightsBridge booking-platform breach</p>
+
 
 <div class="bulletin-item" markdown="1">
 
-**[Accommodation booking platform LekkeSlaap suffers cyber attack](https://www.itweb.co.za/article/accommodation-booking-platform-lekkeslaap-suffers-cyber-attack/KBpdgvpmwV47LEew)** — ITWeb South Africa, 6 November 2026
+**[Booking platform data breach could affect tourists in Namibia](https://www.namibian.com.na/booking-platform-data-breach-could-affect-tourists-in-namibia/)** — The Namibian, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a>
 
-South African booking platform LekkeSlaap told guests on 6 November 2026 that their names, e-mail addresses, phone numbers and booking references were accessed through its calendar-syncing system. It says no payment data, ID numbers or passwords were taken and warns of phishing. The notice follows a separate breach at accommodation-technology provider NightsBridge days earlier.
+A data breach on 24 December at South African booking platform NightsBridge could expose tourists in Namibia to WhatsApp scams, The Namibian reports. Lodge operator OL Leisure says its own systems were not breached.
 
 </div>
 
@@ -2887,6 +2998,36 @@ Zambia's Auditor General reported in October 2026 that the civil service payroll
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Zambia starts tracking Govt websites hackers](https://www.maravipost.com/zambia-starts-tracking-govt-websites-hackers/)** — The Maravi Post, 28 December 2026
+
+Zambia's cyber security agency said on 28 December 2026 that it is tracing the IP addresses of hackers who defaced government websites. It said no personal or sensitive information was taken, and no suspects have been named.
+
+</div>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Zambia says IP addresses behind govt website hacks tracked](https://www.zambiamonitor.com/zambia-says-ip-addresses-behind-govt-website-hacks-tracked/)** — Zambia Monitor, 29 December 2026
+
+Zambia's cyber security agency says it has identified IP addresses used in attacks on government websites, but investigators are still establishing who was responsible. It said five sites had been restored and no data stolen.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cyber Crimes Act No. 4 of 2025</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lsk woman in court for secretly recording private conversations](https://diggers.news/courts/2026/12/29/lsk-woman-in-court-for-secretly-recording-private-conversations/)** — News Diggers, 29 December 2026
+
+A Lusaka woman has appeared in the Magistrates' Court on two counts of recording private conversations without notice. The charges fall under the Cyber Crimes Act of 2025.
+
+</div>
 
 </div>
 

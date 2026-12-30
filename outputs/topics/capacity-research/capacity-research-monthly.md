@@ -1,10 +1,10 @@
 ---
 title: Research institutions — News, November – December 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 subject: capacity.research
-places: BFA; CAF; SWZ; ETH; GHA; GNB; KEN; MWI; MRT; NER; NGA; RWA; SLE; ZAF; SSD; TZA; UGA
-record: f6b2a26a2ea2
+places: BFA; CAF; SWZ; ETH; GHA; GNB; KEN; MWI; MRT; MAR; NER; NGA; RWA; SLE; ZAF; SSD; TZA; UGA
+record: 8d55d07dabaa
 ---
 
 # News, Nov – Dec 2026
@@ -27,6 +27,8 @@ record: f6b2a26a2ea2
 <a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritania">Mauritania</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#niger">Niger</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -184,6 +186,30 @@ The research and education networks of Malawi (MAREN) and Uganda (RENU) signed a
 **[Mauritanie : l’enseignement supérieur accélère sa transformation numérique](https://www.agenceecofin.com/actualites-numerique/1611-143447-mauritanie-l-enseignement-superieur-accelere-sa-transformation-numerique)** — Agence Ecofin, 16 November 2026
 
 The University of Nouakchott and the operator Moov Mauritel signed a framework partnership agreement on 12 November 2026. It covers very-high-speed internet and fibre on campus, 5G, a smart campus with IoT services, and support for doctoral research and internships. No cost or timeline was reported.
+
+</div>
+
+</div>
+
+## Morocco
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CoAtt-SF eye-disease image classifier (Hassan II University)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CoAtt-SF: a cross-attentive hybrid CNN–Transformer framework for ocular disease classification](https://doi.org/10.3389/frai.2026.1960375)** — Frontiers in Artificial Intelligence, 24 December 2026
+
+Researchers at Hassan II University of Casablanca published an AI model for classifying eye disease from retinal images (December 2026). It reached 95.97% to 98.54% accuracy on four public datasets, and the authors say clinical validation is still needed.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[ابتكار مغربي يرصد اعتلال الشبكية](https://www.hespress.com/%d8%a7%d8%a8%d8%aa%d9%83%d8%a7%d8%b1-%d9%85%d8%ba%d8%b1%d8%a8%d9%8a-%d9%8a%d8%b1%d8%b5%d8%af-%d8%a7%d8%b9%d8%aa%d9%84%d8%a7%d9%84-%d8%a7%d9%84%d8%b4%d8%a8%d9%83%d9%8a%d8%a9-1862390.html)** — Hespress, 28 December 2026
+
+Hassan II University researchers have built CoAtt-SF, Hespress reported in December 2026. The AI model detects and grades eye disease from retinal images. It scored above 95% accuracy on research datasets. It has not been tested in hospitals.
 
 </div>
 

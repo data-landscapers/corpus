@@ -1,10 +1,10 @@
 ---
 title: New investments — News, November – December 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 subject: finance.new
 places: DZA; AGO; BEN; BFA; BDI; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; SWZ; ETH; GMB; KEN; LSO; MDG; MWI; MLI; MRT; MAR; MOZ; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA
-record: 07f50047c268
+record: 3eff1c28d0f1
 ---
 
 # News, Nov – Dec 2026

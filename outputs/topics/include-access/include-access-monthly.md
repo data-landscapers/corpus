@@ -1,10 +1,10 @@
 ---
 title: Access to services — News, November – December 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 subject: include.access
-places: DZA; AGO; BEN; BFA; CPV; CAF; TCD; COM; CIV; DJI; COD; EGY; SWZ; ETH; GAB; GHA; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NGA; RWA; SYC; SLE; ZAF; SSD; TZA; TUN; UGA; ZMB; ZWE
-record: a809ba865ccb
+places: DZA; AGO; BEN; BFA; CPV; CAF; TCD; COM; CIV; DJI; COD; EGY; SWZ; ETH; GAB; GMB; GHA; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NGA; RWA; SYC; SLE; ZAF; SSD; TZA; TUN; UGA; ZMB; ZWE
+record: 7d3205a0b009
 ---
 
 # News, Nov – Dec 2026
@@ -39,6 +39,8 @@ record: a809ba865ccb
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gabon">Gabon</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#gambia">Gambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -502,6 +504,22 @@ Gabon's social affairs minister met World Bank representatives in Libreville on 
 
 </div>
 
+## Gambia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Official Soninke keyboard</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gov't reaffirms commitment to national languages in schools](https://thepoint.gm/africa/gambia/national-news/govt-reaffirms-commitment-to-national-languages-in-schools)** — The Point, 28 December 2026
+
+An international seminar in The Gambia in December 2026 is working on the spelling and digital use of the Soninke language. Delegates are expected to choose an official keyboard from five proposed models.
+
+</div>
+
+</div>
+
 ## Ghana
 
 <div class="monthly-story" markdown="1">
@@ -852,6 +870,14 @@ President Chapo spoke in Maputo on 4 December 2026. He said Mozambique had compl
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Mozambique: Computers | UEM opens new application phase to benefit more than 900 students](https://clubofmozambique.com/news/mozambique-computers-uem-opens-new-application-phase-to-benefit-more-than-900-students/)** — Club of Mozambique, 28 December 2026
+
+Eduardo Mondlane University in Mozambique has reopened applications until 31 December 2026 for government laptops. More than 900 of the 2,225 it received were not allocated in the first call.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1004,6 +1030,20 @@ MTN Rwanda and UNHCR launched a connectivity programme at Mahama refugee camp on
 **[How Persons with Disabilities in Rwanda are Claiming their Place in a Digital Society](https://cipesa.org/2026/12/how-persons-with-disabilities-in-rwanda-are-claiming-their-place-in-a-digital-society/)** — CIPESA, 21 December 2026
 
 A guest article by the disability group OIPPA, published by CIPESA on 21 December 2026, describes barriers disabled people face in Rwanda's online services. These include Irembo and other state portals. A coalition for digital accessibility has formed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mbaza citizen engagement platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt to upgrade MBAZA as complaints near two million](https://www.newtimes.co.rw/article/41545/news/technology/govt-to-upgrade-mbaza-as-complaints-near-two-million)** — The New Times, 29 December 2026
+
+Rwanda plans to upgrade its MBAZA digital complaints platform in 2027. The platform had logged 1,953,261 complaints since its launch on 27 January 2026, with 99.8% answered.
 
 </div>
 

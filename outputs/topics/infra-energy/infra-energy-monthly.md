@@ -1,10 +1,10 @@
 ---
 title: Energy — News, November – December 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 subject: infra.energy
-places: AGO; BDI; COD; ETH; KEN; MDG; MRT; MOZ; SLE; ZAF; TUN
-record: fcbbba39e4b1
+places: AGO; BDI; CIV; COD; ETH; KEN; MDG; MRT; MOZ; SLE; ZAF; TUN
+record: 1e2cf9e1b3a3
 ---
 
 # News, Nov – Dec 2026
@@ -13,6 +13,8 @@ record: fcbbba39e4b1
 <a href="#angola">Angola</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burundi">Burundi</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dr-congo">DR Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -60,6 +62,22 @@ The US Trade and Development Agency announced funding for studies in four Africa
 **[Econet Burundi Invests $6.5 Million in Solar-Powered Telecom Network](https://techafricanews.com/2026/11/09/econet-burundi-invests-6-5-million-in-solar-powered-telecom-network/)** — Tech Africa News, 9 November 2026
 
 Econet Wireless Burundi broke ground in Bujumbura on 5 November 2026 on solar power for its network. The USD 2.5 million first phase of a USD 6.5 million programme covers about a third of its sites by July 2027. GEFI Solutions SEZ arranged the financing under a CRDB Bank guarantee. The company targets renewable power across the network by December 2028.
+
+</div>
+
+</div>
+
+## Cote d'Ivoire
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nationwide power cuts and their effect on telecoms networks</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d'Ivoire : Coupures d'électricité, Orange, MTN et Moov Africa préviennent que les perturbations pourraient durer](https://www.koaci.com/article/2026/12/29/cote-divoire/technologie/cote-divoire-coupures-delectricite-orange-mtn-et-moov-africa-previennent-que-les-perturbations-pourraient-durer_204229.html)** — KOACI, 29 December 2026
+
+Côte d'Ivoire's mobile operators warned that unstable power could keep disrupting networks in the coming months. Their association, UNETEL, issued the warning on 14 December 2026, after three nationwide blackouts in November.
 
 </div>
 

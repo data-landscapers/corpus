@@ -1,10 +1,10 @@
 ---
 title: Digital Identity and CRVS — News, November – December 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 subject: dpi.id
 places: AGO; BEN; BWA; BFA; CPV; COM; COG; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MAR; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 68a293712e1c
+record: 24f762f1141b
 ---
 
 # News, Nov – Dec 2026
@@ -1230,6 +1230,14 @@ Nigeria's electoral commission INEC held a nationwide mock accreditation and ele
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Amupitan: Hold Me, INEC Responsible for Any Glitch in 2027 Elections](https://www.thisdaylive.com/2026/12/29/amupitan-hold-me-inec-responsible-for-any-glitch-in-2027-elections/)** — ThisDay, 29 December 2026
+
+Nigeria's electoral commission chairman says he will be responsible for any technical failure in transmitting 2027 results. He said the commission has replaced voter accreditation device batteries and cut the number of voters per device from 1,250 to 850.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1774,6 +1782,20 @@ Tanzania's home affairs minister said on 20 December 2026 that the National Iden
 **[Sikonge takes NIDA services closer to residents](https://dailynews.co.tz/sikonge-takes-nida-services-closer-to-residents/)** — Daily News (Tanzania), 23 December 2026
 
 Sikonge District in Tanzania said the national ID authority will register residents in villages and wards from January 2027. Residents will also receive their IDs there.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Singida water authority eWATER card re-registration with national ID</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Suwasa yawaita wenye kadi za eWATER](https://www.mwananchi.co.tz/mw/habari/kitaifa/suwasa-yawaita-wenye-kadi-za-ewater-11264298)** — Mwananchi, 29 December 2026
+
+Singida's water authority has told eWATER card users to re-register with their national ID by 1 January 2027 or lose service. It cited a presidential order that government systems must work together.
 
 </div>
 

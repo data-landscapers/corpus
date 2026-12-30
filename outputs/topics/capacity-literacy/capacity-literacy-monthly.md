@@ -1,10 +1,10 @@
 ---
 title: Literacy — News, November – December 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 subject: capacity.literacy
 places: BFA; CPV; COG; CIV; COD; EGY; GAB; GMB; GHA; GIN; KEN; LBR; MDG; MWI; MUS; MOZ; NGA; SEN; SLE; ZAF; SDN; TGO; TUN; UGA; ZMB
-record: ba36689e44c4
+record: b813d1afe37b
 ---
 
 # News, Nov – Dec 2026
@@ -233,6 +233,20 @@ Enabel, GIZ and the Centre de Ressources du Haut-Katanga presented a mobile digi
 **[Egypt’s ICT Ministry Advances National AI Ecosystem Through Local Models, Skills Development and Infrastructure](https://www.technotime.net/19445)** — Techno Time, 14 December 2026
 
 Egypt's communications and IT ministry describes its programme for a national AI ecosystem. Its priorities are locally developed models and applications, skills, innovation, infrastructure and governance of AI use. The item reports no new dated step.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Interior ministry and adult-education authority digital literacy annex</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الداخلية وتعليم الكبار توقعان ملحق بروتوكول تعاون لمحو الأمية الرقمية](https://www.youm7.com/story/2026/12/29/%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9-%D9%88%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D9%83%D8%A8%D8%A7%D8%B1-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D9%86-%D9%85%D9%84%D8%AD%D9%82-%D8%A8%D8%B1%D9%88%D8%AA%D9%88%D9%83%D9%88%D9%84-%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D9%84%D9%85%D8%AD%D9%88-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9/7673537)** — Youm7, 29 December 2026
+
+Egypt's Interior Ministry and the General Authority for Adult Education added digital literacy to their cooperation protocol on 27 December 2026. The literacy training covered includes conscripts.
 
 </div>
 

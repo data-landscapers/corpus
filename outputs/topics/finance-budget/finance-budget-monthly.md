@@ -1,10 +1,10 @@
 ---
 title: Domestic budget appropriations and expenditure — News, November – December 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 subject: finance.budget
 places: BEN; CPV; CIV; LBR; MLI; MRT; MAR; MOZ; NAM; SEN; SYC; SOM; SDN; TGO; TUN; ZMB; ZWE
-record: fba71c755fd3
+record: 8028d8177fb1
 ---
 
 # News, Nov – Dec 2026
@@ -353,6 +353,20 @@ Sudan's state finance minister met the AfDB regional director to seek support fo
 **[وزارة المالية وبرنامج UNDP يبحثان دعم الخدمات الصحية والزراعة وبرامج اصلاح المالية العامة](https://www.suna.sd/posts/ozar-almaly-obrnamg-undp-ybhthan-daam-alkhdmat-alshy-oalzraaa-obramg-aslah-almaly-alaaam)** — Sudan News Agency (SUNA), 15 December 2026
 
 Sudan's finance ministry wants a Treasury Single Account at federal level, later extended to the states. On 15 December 2026, UNDP said it could co-finance the work in 2027 with the African and Islamic development banks, subject to resources.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Draft national budget for 2027</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Joint Technical Committees of Ministerial Sectors Recommend Approval of 2027 Fiscal Year Budget](https://www.suna.sd/posts/joint-technical-committees-of-ministerial-sectors-recommend-approval-of-2027-fiscal-year-budget)** — Sudan News Agency (SUNA), 28 December 2026
+
+Sudan's joint ministerial sector committees recommended approving the draft 2027 budget. It aims to widen electronic revenue collection and payment systems and to promote the digital economy.
 
 </div>
 

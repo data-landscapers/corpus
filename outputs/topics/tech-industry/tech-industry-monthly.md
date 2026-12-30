@@ -1,10 +1,10 @@
 ---
 title: ICT Industry — News, November – December 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 subject: tech.industry
-places: DZA; BEN; BWA; CMR; CPV; CIV; COD; EGY; GNQ; SWZ; ETH; GMB; GIN; KEN; MDG; MAR; NAM; NGA; RWA; SEN; SLE; ZAF; TGO; TUN; ZMB; ZWE
-record: 26bf8d1c161c
+places: DZA; BEN; BWA; CMR; CPV; CIV; COD; EGY; GNQ; SWZ; ETH; GMB; GIN; KEN; MDG; MRT; MAR; NAM; NGA; RWA; SEN; SLE; ZAF; TGO; TUN; ZMB; ZWE
+record: 29f36490259c
 ---
 
 # News, Nov – Dec 2026
@@ -39,6 +39,8 @@ record: 26bf8d1c161c
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#madagascar">Madagascar</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mauritania">Mauritania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -77,6 +79,14 @@ Algeria's higher education and research minister announced five national researc
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[بداري يطلق مشروع الشريحة البيومترية “جزائرية الصنع”](https://www.echoroukonline.com/%d8%a8%d8%af%d8%a7%d8%b1%d9%8a-%d9%8a%d8%b7%d9%84%d9%82-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d8%b4%d8%b1%d9%8a%d8%ad%d8%a9-%d8%a8%d9%8a%d9%88%d9%85%d8%aa%d8%b1%d9%8a%d8%a9-%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1)** — Echorouk El Yawmi, 29 December 2026
+
+Algeria's higher education minister, Kamel Baddari, launched a project to design a biometric chip domestically. It targets a manufacturable prototype before the end of October 2027.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -96,6 +106,20 @@ Engineers at the Algerian operator Mobilis described how they develop MobilisCar
 **[حلـول مبتكــرة.. و”مناعة رقمية” بعقول جزائرية](https://www.ech-chaab.com/2026/12/28/%D8%AD%D9%84%D9%80%D9%88%D9%84-%D9%85%D8%A8%D8%AA%D9%83%D9%80%D9%80%D8%B1%D8%A9-%D9%88%D9%85%D9%86%D8%A7%D8%B9%D8%A9-%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D8%A8%D8%B9%D9%82/)** — Ech-Chaab, 28 December 2026
 
 Algeria's state operator Mobilis says its in-house MobilisCare app has passed 2 million active users. It is offering a DZD 1 million reward through a bug-bounty challenge.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Payment-terminal manufacture and servicing (ENIE)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[“إيني” تضخ 122 ألف جهاز دفع إلكتروني في السوق خلال 2026](https://www.echoroukonline.com/%d8%a5%d9%8a%d9%86%d9%8a-%d8%aa%d8%b6%d8%ae-122-%d8%a3%d9%84%d9%81-%d8%ac%d9%87%d8%a7%d8%b2-%d8%af%d9%81%d8%b9-%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a-%d9%81%d9%8a-%d8%a7%d9%84%d8%b3)** — Echorouk El Yawmi, 28 December 2026
+
+Algeria's state electronics firm ENIE has made more than 122,000 electronic payment terminals at Sidi Bel Abbès in recent months, Echorouk reported in December 2026. Merchants interviewed there said many customers still prefer cash.
 
 </div>
 
@@ -143,6 +167,7 @@ Benin's 2027 finance law allows access to foreign digital platforms to be suspen
 Maroc Telecom and the Beninese state have signed a contract for Moov Africa Bénin to acquire the state operator SBIN, with a merger to follow. Maroc Telecom would hold 61% of the combined company. The deal still needs regulatory approval.
 
 </div>
+
 
 
 </div>
@@ -569,6 +594,22 @@ Paid game account boosting has resumed in Antsirabe, Madagascar, Midi Madagasika
 **[Yas Group Partners Whale Cloud to Modernise Telecom Operations Across Five African Markets](https://techafricanews.com/2026/12/14/yas-group-whale-cloud-telecom-operations-africa/)** — Tech Africa News, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a>
 
 Yas Group has signed Whale Cloud to modernise its operations and business support systems, as reported in December 2026. The work covers Tanzania, Madagascar, Senegal, Togo and Comoros, as well as Wananchi Group. No contract value was given.
+
+</div>
+
+</div>
+
+## Mauritania
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Soko online marketplace</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Soko ouvre à Nouakchott : plusieurs boutiques, un seul panier, payé avec Bankily](https://lequotidien.mr/soko-ouvre-a-nouakchott-plusieurs-boutiques-un-seul-panier-paye-avec-bankily/)** — Le Quotidien de Nouakchott, 28 December 2026
+
+ELDMA Groupe opened Soko, a multi-shop online marketplace, in Nouakchott on 26 December 2026. It takes payment through Bankily's B-Pay and delivers orders, according to a company statement.
 
 </div>
 
@@ -1012,6 +1053,7 @@ Tunisia's telecom operators and internet providers earned 334.1 million dinars i
 The Tunis stock exchange announced that a new version of its Optiq electronic trading system starts on 14 December 2026. Trading rules are unchanged.
 
 </div>
+
 
 </div>
 

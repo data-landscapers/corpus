@@ -1,10 +1,10 @@
 ---
 title: Registries — News, November – December 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 subject: dpi.registry
-places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; EGY; SWZ; ETH; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SOM; SDN; TZA; TGO; TUN; UGA; ZWE
-record: a9d3af1968e8
+places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; EGY; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SOM; SDN; TZA; TGO; TUN; UGA; ZWE
+record: 04e70370f2d1
 ---
 
 # News, Nov – Dec 2026
@@ -41,6 +41,8 @@ record: a9d3af1968e8
 <a href="#eswatini">Eswatini</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#gabon">Gabon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gambia">Gambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -349,6 +351,14 @@ Chad's national investment and export agency, ANIE, signed an agreement with KON
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Toutes les actualités — ANIE Tchad](https://anie.td/actualites)** — Agence Nationale des Investissements et des Exportations (ANIE), 1 December 2026
+
+Chad's investment and export agency, ANIE, says its one-stop business creation desk is now online at anie-guce.td (December 2026). Entrepreneurs can create an account free and register a company at any hour.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -392,6 +402,14 @@ On 9 November 2026 the Comorian health and social protection minister met a Worl
 **[Registre social unique : Les autorités locales de Ngazidja sensibilisées](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/registre-social-unique-les-autorit%C3%A9s-locales-de-ngazidja-sensibilis%C3%A9es-.html)** — La Gazette des Comores, 24 December 2026
 
 Comoros has opened a digital enrolment phase for its single social registry, aiming for 100,000 households. More than 80,000 are already registered. Local authorities on Ngazidja were briefed on it on 23 December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Registre social unique : Les futurs enquêteurs d'Anjouan outillés](https://lagazettedescomores.com/société/registre-social-unique-les-futurs-enquêteurs-danjouan-outillés-.html)** — La Gazette des Comores, 29 December 2026
+
+Comoros began training household enumerators on Anjouan for its Single Social Registry on 28 December 2026. They will collect data with KoBoToolbox and ODK Collect.
 
 </div>
 
@@ -601,6 +619,21 @@ DR Congo's interior minister opened a seven-day workshop on a General Population
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Ultimate beneficial owner disclosure (Ministerial Decree 41 of 2020)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[دليل إرشادي للأشخاص الاعتبارية بشأن التزامات التعرف على المستفيد الحقيقي](https://gafiadmin.gafi.gov.eg/style-library/ExtractedVirtualLibraries/8311/192973988ee94682b49f24629014bcda/%D9%84%D9%8A%D9%84%20%D8%A5%D8%B1%D8%B4%D8%A7%D8%AF%D9%8A%20%D9%84%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5%20%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1%D9%8A%D8%A9/%D8%AF%D9%84%D9%8A%D9%84%20%D8%A5%D8%B1%D8%B4%D8%A7%D8%AF%D9%8A%20%D9%84%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5%20%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1%D9%8A%D8%A9%20%D8%A8%D8%B4%D8%A3%D9%86%20%D8%A7%D9%84%D8%AA%D8%B9%D8%B1%D9%81%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%81%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AD%D9%82%D9%8A%D9%82%D9%8A.pdf)** — الهيئة العامة للاستثمار والمناطق الحرة, 1 November 2026
+
+Egypt's investment authority, GAFI, issued a guide in November 2026 on how legal persons identify their beneficial owners. It explains that owner data entered during electronic incorporation passes to the commercial registry, which issues the beneficial owner record. Companies must update the data when it changes.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Commercial register size and digitisation state</p>
 
 <div class="bulletin-item" markdown="1">
@@ -654,6 +687,22 @@ South Ethiopia Region is introducing a digital address system in Arba Minch, Wol
 **[112,000 land files found with irregularities as Addis Ababa overhauls registration system](https://capitalethiopia.com/2026/12/27/112000-land-files-found-with-irregularities-as-addis-ababa-overhauls-registration-system/)** — Capital, 27 December 2026
 
 Addis Ababa's land registration agency has found irregularities in at least 112,000 files. It is replacing the EKA Addis platform with a system developed by the Information Network Security Administration. A verification campaign across 96 zones was due to start on 28 December 2026.
+
+</div>
+
+</div>
+
+## Gabon
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Guichet Numérique de l'Investissement (GNI)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guide de la Formalisation des Entreprises au Gabon](https://www.investingabon.ga/mediatheque/download/19)** — ANPI-Gabon, 1 November 2026
+
+Gabon's investment promotion agency, ANPI-Gabon, published a November 2026 guide to business formalisation, from registration to deregistration. It sets a target of registering a business within 48 hours when the file is complete. It also shows which files can be handled on the online investment desk.
 
 </div>
 
@@ -763,6 +812,20 @@ Guinea's FDSI presented a World Bank-supported evaluation of the Unified Social 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">APIP business-creation one-stop shop and SYNERGUI platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinée : 18 288 entreprises immatriculées en 2026, un indicateur de la dynamique entrepreneuriale](https://mediaguinee.com/2026/12/guinee-18-288-entreprises-immatriculees-en-2026-un-indicateur-de-la-dynamique-entrepreneuriale/)** — Mediaguinee, 29 December 2026
+
+Guinea registered 18,288 businesses in 2026 through the development agency's one-stop shop for investors, Mediaguinee reports. The outlet cautions that registrations do not show how many firms survive.
+
+</div>
+
+</div>
+
 ## Kenya
 
 <div class="monthly-story" markdown="1">
@@ -833,6 +896,14 @@ Constitutional lawyers and analysts warned in December 2026 that Kenya's use of 
 **[IEBC defends 25.4 million voter register, announces fresh registration drive](https://www.standardmedia.co.ke/national/article/2001564502/iebc-defends-254-million-voter-register-announces-fresh-registration-drive)** — The Standard, 17 December 2026
 
 Kenya's electoral commission defended its register of 25,442,749 voters on 17 December 2026. It attributed the gap with county totals to 16,774 diaspora and prison voters, and set the second phase of continuous registration for 11 January 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[The election referee under pressure: Inside IEBC’s growing controversies](https://nation.africa/kenya/news/the-election-referee-under-pressure-inside-iebc-s-growing-controversies--11263036)** — Daily Nation, 29 December 2026
+
+Kenya's electoral commission faces opposition claims of political interference seven months before the August 2027 election, Daily Nation reports. The disputes include the Miru technology tender, results transmission and demands for an audit of the voter register.
 
 </div>
 
@@ -1012,6 +1083,35 @@ The culture minister in Libya's Government of National Unity discussed a nationa
 **[IDENTITÉ - L’état civil numérique face au défi de la coordination](https://www.lexpress.mg/2026/11/identite-letat-civil-numerique-face-au.html)** — L'Express de Madagascar, 30 November 2026
 
 Madagascar's civil-registration and identity centre (CNECI) and data-protection commission (CMIL) began mapping digital civil-registration initiatives on 27 November 2026. The OIF supports the work, which runs to March 2027. It covers initiatives that are not coordinated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Orinasa online business registration platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ZOOM SUR LES CINQ ANS DE LA PLATEFORME ORINASA : UN OUTIL AU SERVICE DE LA SIMPLIFICATION ET DE LA MODERNISATION DES FORMALITÉS D’ENTREPRISE](https://edbm.mg/fr)** — Economic Development Board of Madagascar (EDBM), 7 December 2026
+
+Madagascar's investment board says 7,972 companies had been created through the ORINASA online platform by 17 November 2026. It plans to add company amendment and deregistration in 2027 and to extend the service to Mahajanga.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electoral roll reconstitution</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Liste électorale - La Ceni démasque des irrégularités](https://www.lexpress.mg/2026/12/liste-electorale-la-ceni-demasque-des.html)** — L'Express de Madagascar, 28 December 2026
+
+Madagascar's electoral commission chair said a clean-up of the voter roll had found irregularities, including inflated numbers in some districts (December 2026). Some 10,036,000 voters were registered by 23 December, and online registration is to resume.
 
 </div>
 
@@ -1256,6 +1356,14 @@ Nigeria's electoral commission presented a final register of 100,679,324 voters 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[2027: No shifting of elections, INEC chair insists](https://www.vanguardngr.com/2026/12/2027-no-postponement-of-elections-inec-chairman-insists/)** — Vanguard, 29 December 2026
+
+Nigeria's electoral commission chairman, Joash Amupitan, has ruled out postponing the 2027 elections. He also rejected an independent forensic audit of the voter register, citing risks to voters' personal data and the commission's systems.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1335,6 +1443,7 @@ Nigeria's maritime agency NIMASA will end manual ship registration for new appli
 Senegal's Justice Minister, Moussa Sarr, agreed on 10 November 2026 to deploy APIX's online company-creation platform in the courts, APAnews reports. The court registries that keep the RCCM trade and movable-credit register would be interconnected with other agencies, so that a company can be created in hours. He asked for a governance framework that brings together the institutions involved.
 
 </div>
+
 
 
 </div>
@@ -1442,6 +1551,20 @@ Sierra Leone's police have received computers to run ArmStriker, a database for 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Taxpayer register</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Soomaaliya oo markii ugu horreysay hirgelisay nidaamka Lambarka Aqoonsiga Canshuur-bixiyaha](https://www.hiiraan.com/news/2026/Nov/wararka_maanta24-195613.htm)** — Hiiraan Online, 23 November 2026
+
+Somalia's National Revenue Authority has introduced a Taxpayer Identification Number for the first time (November 2026). Citizens and traders will use it to register businesses and meet tax obligations.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Somali Business Registration System (ebusiness.gov.so)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1475,6 +1598,29 @@ Sudan's General Directorate of Civil Registry says its engineers have restored t
 Sudan's Civil Registry says it has restored its whole database, Sudanow reported in November 2026. War had damaged the registry's facilities in Khartoum, Al Jazirah and Sennar. Electronic applications to register young children have begun, both in Sudan and abroad.
 
 </div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">General Commercial Register</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير العدل يشيد بجهود المسجل التجارى في تطبيق النظام الإلكترونى و الربط بمنصة بلدنا](https://www.moj.gov.sd/posts/post/1261)** — وزارة العدل, 15 November 2026
+
+Sudan's justice minister visited the commercial registry and praised its use of the electronic system (November 2026). He heard about problems linking it to the Baladna platform and promised to resolve lawyers' complaints.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[بحث سبل التنسيق والتعاون بين وزارة العدل وديوان الضرائب](https://moj.gov.sd/posts/post/1263)** — وزارة العدل, 16 November 2026
+
+Sudan's justice minister and the secretary-general of the Taxation Chamber discussed company registration through the Baladna platform on 16 November 2026. The tax chief promised to remove obstacles so that tax procedures are completed within 24 hours.
+
+</div>
+
 
 </div>
 
@@ -1599,6 +1745,20 @@ Uganda's lands ministry told Parliament on 10 December 2026 that it has begun mo
 **[URSB launches mobile app for business registration services](https://pmldaily.com/news/2026/11/ursb-launches-mobile-app-for-business-registration-services.html)** — PML Daily, 5 November 2026
 
 Uganda's Registration Services Bureau launched URSB Connect, a mobile app, on 5 November 2026. It covers company and business-name registration, name searches, annual returns, trademarks and the SIMPO chattels registry. It runs alongside the bureau's eRegistry platform.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital number plate system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Gov't extends digital number plate deadline to 2028 for private vehicles](https://nilepost.co.ug/news/397237/govt-extends-digital-number-plate-deadline-to-2028-for-private-vehicles)** — Nile Post, 29 December 2026
+
+Uganda has extended the deadline for private vehicles to fit digital number plates from 5 January 2027 to 5 January 2028. Government vehicles must switch by 1 July 2027.
 
 </div>
 

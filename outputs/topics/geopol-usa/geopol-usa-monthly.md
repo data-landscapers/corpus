@@ -1,10 +1,10 @@
 ---
 title: US / hyperscaler activities — News, November – December 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 subject: geopol.usa
 places: CPV; CAF; COD; ERI; SWZ; GHA; LBY; MDG; MOZ; NGA; SOM; ZAF; SSD; SDN; ZMB; ZWE
-record: 92d596c5a890
+record: 62bc31b406dd
 ---
 
 # News, Nov – Dec 2026
@@ -274,6 +274,7 @@ Congress has passed an export bill that would require firms from eight African c
 President Trump said he had directed his administration to ban money transfers from the United States to Somalia. The executive order was still to come, with no timing or detail on how providers would be affected.
 
 </div>
+
 
 </div>
 

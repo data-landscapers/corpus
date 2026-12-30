@@ -1,10 +1,10 @@
 ---
 title: AI — News, November – December 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 subject: tech.ai
 places: DZA; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: e53f958f0523
+record: 4db9243f5508
 ---
 
 # News, Nov – Dec 2026
@@ -474,6 +474,14 @@ Chad began drafting a National Digital Transformation Strategy on 4 November 202
 
 <div class="bulletin-item" markdown="1">
 
+**[Chad Validates its first National Artificial Intelligence (AI) Strategy with ECA support](https://www.uneca.org/stories/chad-validates-its-first-national-artificial-intelligence-ai-strategy-eca-support)** — UN Economic Commission for Africa, 28 December 2026
+
+Chad validated its first national AI strategy at a workshop in N'Djamena, with support from the UN Economic Commission for Africa. It runs to 2035, sets seven initiatives and gives weight to local languages and offline use.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[تشاد تتجه نحو ريادة الذكاء الاصطناعي بإعداد أول استراتيجية وطنية لتعزيز التحول الرقمي](https://www.alwihdainfo.com/tshd-ttjh-nhw-ryd-ldhk-lstn-y-b-dd-wl-strtyjy-wtny-lt-zyz-lthwl-lrqmy/)** — Alwihda Info, 28 December 2026
 
 Chad opened a workshop on 28 December 2026 to validate its first national AI strategy, prepared with support from the Economic Commission for Africa. The strategy targets 30,000 direct jobs and one million beneficiaries by 2030.
@@ -818,6 +826,20 @@ An Egyptian parliamentary committee has approved a proposal to study an AI platf
 **[وزير الخارجية يعقد الاجتماع الأول لمجموعة العمل المعنية بملف الذكاء الاصطناعي](https://www.youm7.com/story/2026/12/27/وزير-الخارجية-يعقد-الاجتماع-الأول-لمجموعة-العمل-المعنية-بملف-الذكاء/7670927)** — Youm7, 27 December 2026
 
 Egypt's foreign ministry held the first meeting of its artificial intelligence working group on 27 December 2026. The group is to build a single institutional position and train diplomats in AI policy and its applications.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Hosn AI-assisted fatwa reference platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[رسميًا.. مفتى الجمهورية يطلق منصة «حصين» العالمية.. 10 ملايين فتوى موثقة](https://www.youm7.com/story/2026/12/29/%D8%B1%D8%B3%D9%85%D9%8A%D9%8B%D8%A7-%D9%85%D9%81%D8%AA%D9%89-%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9-%D9%8A%D8%B7%D9%84%D9%82-%D9%85%D9%86%D8%B5%D8%A9-%C2%AB%D8%AD%D8%B5%D9%8A%D9%86%C2%BB-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-10-%D9%85%D9%84%D8%A7%D9%8A%D9%8A%D9%86-%D9%81%D8%AA%D9%88%D9%89/7672891)** — Youm7, 29 December 2026
+
+Egypt's Dar al-Ifta launched Hosn, a fatwa reference platform drawing on what it puts at more than 10 million approved fatwas. It says AI is used only for search and that scholars approve the content.
 
 </div>
 
@@ -2946,6 +2968,20 @@ A Tunisian customs officer said on 1 December 2026 that AI would be added the fo
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tunis stock exchange AI avatar</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مدير عام بورصة تونس لـ"الصباح": "توناندكس" يقفز بـ42 % في 2026.. والذكاء الاصطناعي يدخل بورصة تونس](https://www.assabahnews.tn/ar/%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d8%a8%d8%a7%d8%ad/1131321-1131321/)** — Assabah News, 29 December 2026
+
+The Tunis stock exchange has launched a new website and plans an AI avatar to answer visitors, its director-general said. Its Optiq Version 2 trading system has been running since 14 December.
+
+</div>
+
+</div>
+
 ## Uganda
 
 <div class="monthly-story" markdown="1">
@@ -3015,6 +3051,20 @@ Zambia validated UNESCO's assessment of its AI readiness at a Lusaka workshop on
 **[Khanyisile Magagula](https://reamby.substack.com/p/khanyisile-magagula-on-what-african)** — TAIS (Rebecca Mbaya, Substack), 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a>
 
 Khanyisile Magagula, research director at AI Eswatini, argued in a December 2026 interview that Africans must be able to research, maintain and govern AI systems locally. She drew on offline health AI work at Dawa Health in Zambia.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central Province departmental AI pilots</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Public workers advised on AI use](https://www.lusakatimes.com/2026/12/29/public-workers-advised-on-ai-use/)** — Lusaka Times, 29 December 2026
+
+The top official of Zambia's Central Province told department heads to pilot AI on at least one low-risk task within 90 days. He cautioned against putting confidential government data into public AI tools without authorisation.
 
 </div>
 

@@ -1,10 +1,10 @@
 ---
 title: Digitalisation of sub-national government — News, November – December 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 subject: digital.localgov
-places: AGO; BEN; BFA; BDI; CMR; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; GIN; KEN; MDG; MWI; MLI; MRT; MAR; MOZ; NAM; NGA; SOM; ZAF; SDN; UGA
-record: 431961d0bf5e
+places: AGO; BEN; BFA; BDI; CMR; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; MDG; MWI; MLI; MRT; MAR; MOZ; NAM; NGA; SOM; ZAF; SDN; UGA
+record: 02750de9cb78
 ---
 
 # News, Nov – Dec 2026
@@ -35,6 +35,8 @@ record: 431961d0bf5e
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gabon">Gabon</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#guinea">Guinea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -426,6 +428,22 @@ The mayor of Libreville launched a pilot digital enrolment of traders at the Mon
 
 </div>
 
+## Ghana
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cashless-only property rate payment</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Property rate payments to go cashless nationwide from 2027](https://www.myjoyonline.com/property-rate-payments-to-go-cashless-nationwide-from-2027/)** — MyJoyOnline, 29 December 2026
+
+Ghana will accept property rates for 2027 only through approved electronic platforms, the local government ministry announced on 29 December. It plans to publish the platforms and guidelines in early January 2027.
+
+</div>
+
+</div>
+
 ## Guinea
 
 <div class="monthly-story" markdown="1">
@@ -481,6 +499,20 @@ Kenya's Technopolis Development Authority and Makueni County signed a memorandum
 **[World Bank Flags Governance Flaws in Nairobi’s E-Permitting Building Approval System](https://nairobiwire.com/2026/12/world-bank-nairobi-e-permitting-governance-flaws.html)** — Nairobi Wire, 24 December 2026
 
 A World Bank report says Nairobi's electronic building approval system, launched in 2011, still has outages and delays. It also leaves room for discretion. The report says technology alone will not fix governance problems.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">County payroll migration to the Human Resource Information System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Curb counties’ payroll fraud](https://nation.africa/kenya/blogs-opinion/editorials/curb-counties-payroll-fraud--11263336)** — Daily Nation, 28 December 2026
+
+Kenya's counties paid Sh1.13 billion through manual payrolls from July to September 2026, a Daily Nation editorial said, citing the Controller of Budget. It said 45 counties bypassed the digital Human Resource Information System.
 
 </div>
 
@@ -677,6 +709,22 @@ The Casablanca-Settat Regional Council approved a regional company for digital d
 **[فاس-مكناس .. إحداث شركة للتنمية الجهوية مخصصة للتنمية الرقمية والذكاء الترابي](https://2m.ma/ar/news/%D9%81%D8%A7%D8%B3-%D9%85%D9%83%D9%86%D8%A7%D8%B3-%D8%A5%D8%AD%D8%AF%D8%A7%D8%AB-%D8%B4%D8%B1%D9%83%D8%A9-%D9%84%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%AC%D9%87%D9%88%D9%8A%D8%A9-%D9%85%D8%AE%D8%B5%D8%B5%D8%A9-%D9%84%D9%84%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-20261224)** — 2M.ma, 24 December 2026
 
 The Fès-Meknès regional council approved a regional company for digital development on 24 December 2026. The region will hold a majority of its MAD 10 million starting capital. Communes under 10,000 people are to get basic services free.
+
+</div>
+
+</div>
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Casablanca tramway line T1 video-surveillance and network upgrade</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[تحديث كاميرات مراقبة ترامواي الدار البيضاء يكلف زهاء 38 مليون درهم](https://www.hespress.com/%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7%d8%aa-%d9%85%d8%b1%d8%a7%d9%82%d8%a8%d8%a9-%d8%aa%d8%b1%d8%a7%d9%85%d9%88%d8%a7%d9%8a-%d8%a7%d9%84%d8%af%d8%a7%d8%b1-%d8%a7%d9%84-1863545.html)** — Hespress, 29 December 2026
+
+Casa Transports chose a bid of about MAD 37.98 million to replace analogue video surveillance on tram line T1. The work covers 560 digital cameras and a network upgrade, and the bid is 16.59% above the estimate.
 
 </div>
 
