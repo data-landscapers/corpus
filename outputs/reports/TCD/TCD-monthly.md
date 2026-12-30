@@ -3,9 +3,9 @@ title: Chad — News, Nov – Dec 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 place: TCD
-ledger_rows: 50
+ledger_rows: 51
 not_held: 18
-record: ced7eb4d7189
+record: 002bb9d06bc5
 ---
 
 # News, Nov – Dec 2026
@@ -126,9 +126,9 @@ Chad brought fibre links into service in eastern localities at Amdjarass and beg
 
 <div class="bulletin-item" markdown="1">
 
-**[Chad Begins 1,028 km Fibre Optic Project Connecting to Kufra, Libya](https://libyaherald.com/2026/12/chad-launches-1028-km-fibre-optic-connection-to-southeastern-libyan-town-of-kufra/)** — Libya Herald, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
+**[Chad Begins 1,028 km Fibre Optic Project Connecting to Kufra, Libya](https://libyaherald.com/2026/12/updated-chad-launches-1028-km-fibre-optic-connection-to-southeastern-libyan-town-of-kufra)** — Libya Herald, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
 
-Chad's telecommunications minister laid the foundation stone for a fibre link from Amdjarass to Kufra in Libya. The ministry says Safitel Chad is financing a 1,028 km project, with 540 km of it in Chad.
+Updated report adds Libya's O3 Group: Medusa cable capacity at Benghazi agreed for Chad.
 
 </div>
 
@@ -838,6 +838,20 @@ The Airtel Africa Foundation reported a new agreement to support a multimedia le
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">PATN digital-skills workshops for women and girls</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tchad : un atelier du PATN renforce les compétences numériques des femmes et des filles à Moussoro](https://www.alwihdainfo.com/tchad-un-atelier-du-patn-renforce-les-competences-numeriques-des-femmes-et-des-filles-a-moussoro/)** — Alwihda Info, 29 December 2026
+
+Third stop of PATN's six-province second phase: e-commerce, mobile money and AI basics for women, with follow-up.
+
+</div>
+
+</div>
+
 ### Research institutions
 
 <div class="monthly-story" markdown="1">
@@ -903,6 +917,14 @@ La Tribune Afrique reported in December 2026 on new internet routes from the Sah
 **[Tchad - Service universel : le ministre Haliki Choua Mahamat met le numérique à la portée des populations d'Amdjarass](https://www.alwihdainfo.com/tchad-service-universel-le-ministre-haliki-choua-mahamat-met-le-numerique-a-la-portee-des-populations-damdjarass/)** — Alwihda Info, 28 December 2026
 
 Chad's telecoms minister opened ADETIC's community multimedia centre in Amdjarass on 28 December 2026. The centre, first inaugurated in 2019, is back in service under the universal service programme.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tchad : le ministre Haliki Choua Mahamat procède à la mise en service du CCM de Biltine](https://www.alwihdainfo.com/tchad-le-ministre-haliki-choua-mahamat-procede-a-la-mise-en-service-du-ccm-de-biltine/)** — Alwihda Info, 30 December 2026
+
+Biltine multimedia centre reopens; fibre connection and 25 km network still to be completed.
 
 </div>
 

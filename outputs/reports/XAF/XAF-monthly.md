@@ -3,9 +3,9 @@ title: Africa — News, Nov – Dec 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 place: XAF
-ledger_rows: 253
+ledger_rows: 256
 not_held: 3
-record: b60418ec4c7c
+record: ab2c3f940efe
 ---
 
 # News, Nov – Dec 2026
@@ -1981,6 +1981,48 @@ Summarised under [Connectivity](#connectivity).
 **[High Hopes: Advancing Africa's Satellite Ambitions](https://www.forbesafrica.com/current-affairs/2026/12/28/high-hopes-advancing-africas-satellite-ambitions)** — Forbes Africa, 28 December 2026
 
 SpaceHubs Africa counts 69 satellites launched by 18 African countries, with Egypt on 15 and South Africa on 12. Low Earth orbit services are spreading. In South Africa, Herotel has signed to distribute Amazon Leo, with a commercial launch targeted for 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African operator partnerships for satellite direct-to-device service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Africa’s D2D Connectivity Ambitions Are Accelerating](https://www.telecomreviewafrica.com/articles/features/29676-africas-d2d-connectivity-ambitions-are-accelerating/)** — Africa Telecom Review, 30 December 2026
+
+32 operator D2D partnerships per GSA; 13% of sub-Saharan operators have satellite deals v 19% globally.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel Africa and SpaceX direct-to-cell satellite service</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Africa’s D2D Connectivity Ambitions Are Accelerating](https://www.telecomreviewafrica.com/articles/features/29676-africas-d2d-connectivity-ambitions-are-accelerating/)** — Africa Telecom Review, 30 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Subsea cable systems serving Africa</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[How Africa’s Internet Actually Reaches the Rest of the World](https://www.telecomreviewafrica.com/articles/features/29666-how-africas-internet-actually-reaches-the-rest-of-the-world/)** — Africa Telecom Review, 30 December 2026
+
+77 active or planned cable systems in 2025; over half of international bandwidth sits in five countries.
 
 </div>
 

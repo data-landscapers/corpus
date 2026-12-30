@@ -1,11 +1,11 @@
 ---
 title: Central African Republic — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: CAF
-ledger_rows: 26
+ledger_rows: 28
 not_held: 5
-record: 7792d68ce9c5
+record: 30bb433fbd38
 ---
 
 # News, Nov – Dec 2026
@@ -152,6 +152,20 @@ Cloudflare's annual Radar review reports that Starlink carried 46% of traffic in
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Repatriation of the .CF country-code domain</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Centrafrique : Jean-Pierre MARA dénonce les failles de la politique numérique et l'absence de souveraineté technologique du pays](https://corbeaunews-centrafrique.org/telecommunications-centrafrique-souverainete-numerique/)** — Corbeau News Centrafrique, 29 December 2026
+
+Ex-MP's critique: no national data centre, .cf run from Amsterdam, SOCATEL in decline.
+
+</div>
+
+</div>
+
 ### Cybersecurity
 
 <div class="monthly-story" markdown="1">
@@ -171,10 +185,28 @@ The Central African Republic held validation sessions in Bangui on 3 and 4 Decem
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
+<a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
 </nav>
+
+### Digital Identity and CRVS
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Minister-funded identity cards for residents of Carnot</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Centrafrique : le ministre Évariste Ngamana finance 5 000 cartes d'identité pour les habitants de Carnot](https://www.alwihdainfo.com/centrafrique-le-ministre-evariste-ngamana-finance-5-000-cartes-didentite-pour-les-habitants-de-carnot/)** — Alwihda Info, 30 December 2026
+
+Minister of State says he will pay for 5,000 national ID cards for Carnot residents.
+
+</div>
+
+</div>
 
 ### Digital Payments and Fintech
 
