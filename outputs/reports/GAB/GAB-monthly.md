@@ -3,9 +3,9 @@ title: Gabon — News, Nov – Dec 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 place: GAB
-ledger_rows: 60
+ledger_rows: 61
 not_held: 9
-record: 8cbf365a69dc
+record: aef9a41e117c
 ---
 
 # News, Nov – Dec 2026
@@ -960,6 +960,22 @@ Gabon's Ogooué Labs incubator launched a four-month AI, robotics and web progra
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[École 241 Kids : CANAL+ s’associe à Ogooué Labs pour former les jeunes au numérique](https://gabonactu.com/blog/2026/12/23/ecole-241-kids-canal-sassocie-a-ogooue-labs-pour-former-les-jeunes-au-numerique/)** — Gabonactu, 23 December 2026
+
+Ogooué Labs launches École 241 Kids with 90 free digital training scholarships.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[École 241 Kids : le mécénat d’entreprise au service des compétences numériques](https://directinfosgabon.com/ecole-241-kids-le-mecenat-dentreprise-au-service-des-competences-numeriques/)** — Direct Infos Gabon, 29 December 2026
+
+90 free places, others pay; workshops from 23 January 2027, projects shown at Hack4Kids 29 May.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1115,6 +1131,20 @@ Gabon's government and Huawei signed three memoranda of understanding and a dona
 **[Gabon : Huawei et l’État concluent trois accords pour accélérer la transformation numérique du pays](https://gaboninfos.com/gabon-huawei-etat-concluent-trois-accords-accelerer-transformation-numerique-pays/)** — Gabon Infos, 9 November 2026
 
 Gabon Infos reported on 9 November 2026 three memoranda between the Gabonese state and Huawei, signed in Shanghai. They cover fibre, Wi-Fi 6 and 5G for public universities, and AI training centres. The security accord covers smart urban surveillance, border-zone systems and linked security infrastructure.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Gabon-China agreements of November 2026, interministerial follow-up</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Coopération Gabon-Chine : jusqu’à 30 % d’exécution pour certains accords bilatéraux signés en novembre 2026](https://www.gabonreview.com/cooperation-gabon-chine-jusqua-30-dexecution-pour-certains-accords-bilateraux-signes-en-novembre-2026/)** — Gabonreview, 30 December 2026
+
+Some November accords 10-30% executed; Communication ministry has five China-financed projects.
 
 </div>
 

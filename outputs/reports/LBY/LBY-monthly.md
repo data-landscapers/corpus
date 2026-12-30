@@ -3,9 +3,9 @@ title: Libya — News, Nov – Dec 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 place: LBY
-ledger_rows: 76
+ledger_rows: 77
 not_held: 3
-record: 4a31b47093db
+record: e1a61e046a64
 ---
 
 # News, Nov – Dec 2026
@@ -304,9 +304,9 @@ Chad brought fibre links into service in eastern localities at Amdjarass and beg
 
 <div class="bulletin-item" markdown="1">
 
-**[Chad Begins 1,028 km Fibre Optic Project Connecting to Kufra, Libya](https://libyaherald.com/2026/12/chad-launches-1028-km-fibre-optic-connection-to-southeastern-libyan-town-of-kufra/)** — Libya Herald, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
+**[Chad Begins 1,028 km Fibre Optic Project Connecting to Kufra, Libya](https://libyaherald.com/2026/12/updated-chad-launches-1028-km-fibre-optic-connection-to-southeastern-libyan-town-of-kufra)** — Libya Herald, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
 
-Chad's telecommunications minister laid the foundation stone for a fibre link from Amdjarass to Kufra in Libya. The ministry says Safitel Chad is financing a 1,028 km project, with 540 km of it in Chad.
+Updated report adds Libya's O3 Group: Medusa cable capacity at Benghazi agreed for Chad.
 
 </div>
 
@@ -943,6 +943,28 @@ Libya's Government of National Unity approved electronic bracelets in December 2
 **[القريو يشهد إطلاق المرحلة التجريبية لمنصة «دروسي» ضمن مشروع التعليم الإلكتروني](https://lana.gov.ly/post.php?id=371911&lang=ar)** — وكالة الأنباء الليبية (وال), 10 December 2026
 
 The education ministry of Libya's Government of National Unity launched a pilot of the Droosi e-learning platform on 10 December 2026. Content can be downloaded once and used without a continuous internet connection.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National e-learning and interactive textbook project</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[القريو يشهد إطلاق المرحلة التجريبية لمنصة «دروسي» ضمن مشروع التعليم الإلكتروني](https://lana.gov.ly/post.php?id=371911&lang=ar)** — وكالة الأنباء الليبية (وال), 10 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[الدبيبة يتابع سير العملية التعليمية ومستجدات المشروع الوطني للتعليم الإلكتروني.](https://lana.gov.ly/post.php?id=373284&lang=ar)** — Libyan News Agency (LANA), 30 December 2026
+
+Prime minister reviews the implementation plan for the national e-learning and interactive textbook project.
 
 </div>
 

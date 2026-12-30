@@ -3,9 +3,9 @@ title: Morocco — News, Nov – Dec 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 place: MAR
-ledger_rows: 158
+ledger_rows: 164
 not_held: 11
-record: 9cdd21e8687c
+record: 8e2519519b40
 ---
 
 # News, Nov – Dec 2026
@@ -1274,6 +1274,20 @@ Médias24 asks whether Morocco's payment system could keep running through a maj
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Barid Payment merchant acceptance offer (Barid Cash)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[بريد كاش توسع حلول الأداء الإلكتروني لفائدة الصناع التقليديين بجهة فاس مكناس](https://expresstv.ma/economie/161989/)** — Express TV, 28 December 2026
+
+Barid Cash offers Fès-Meknès artisans card terminals and a SoftPOS phone app.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -1962,10 +1976,26 @@ The customer portal of Redal, the Rabat-area water and electricity utility, was 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Customs public portal and intranet rebuild</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Services numériques: la douane fait sa mue](https://leseco.ma/maroc/services-numeriques-la-douane-fait-sa-mue.html)** — Les Inspirations ÉCO, 30 December 2026
+
+Customs plans to rebuild its 2011 web portal and 2007 intranet, six months each.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
 <a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#rural-digital-data-capture">Rural digital data capture</a>
 </nav>
 
 ### Digitalisation of sub-national government
@@ -2007,6 +2037,14 @@ Faults in the Treasury-General's integrated expenditure and revenue management s
 **[Conception du cadre de gouvernance de la transformation digitale territoriale](https://www.ungm.org/Public/Notice/324948)** — United Nations Global Marketplace (UNDP Morocco notice), 7 December 2026
 
 UNDP Morocco is seeking proposals to design a governance framework for digital transformation at territorial level. The notice was published on 7 December 2026, and bids close on 21 December.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Maroc : le numérique, nouveau chantier de la régionalisation avancée](https://fr.alyaoum24.com/accueil/69148.html)** — Alyaoum24 Français, 30 December 2026
+
+2026-2029 UNDP-backed project designs regional digital companies, a three-year platform roadmap and a pilot-region plan.
 
 </div>
 
@@ -2119,6 +2157,22 @@ Summarised under [Digitalisation of sub-national government](#digitalisation-of-
 **[تحديث كاميرات مراقبة ترامواي الدار البيضاء يكلف زهاء 38 مليون درهم](https://www.hespress.com/%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7%d8%aa-%d9%85%d8%b1%d8%a7%d9%82%d8%a8%d8%a9-%d8%aa%d8%b1%d8%a7%d9%85%d9%88%d8%a7%d9%8a-%d8%a7%d9%84%d8%af%d8%a7%d8%b1-%d8%a7%d9%84-1863545.html)** — Hespress, 29 December 2026
 
 Casa Transports chose a bid of about MAD 37.98 million to replace analogue video surveillance on tram line T1. The work covers 560 digital cameras and a network upgrade, and the bid is 16.59% above the estimate.
+
+</div>
+
+</div>
+
+### Rural digital data capture
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">School connectivity and ICT provision</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Santé et éducation au Maroc : où en est la transition numérique ?](https://lematin.ma/nation/sante-et-education-au-maroc-ou-en-est-la-transition-numerique/383648)** — Le Matin, 30 December 2026
+
+DCO index scores Morocco 69.3 on digital health and 59.9 on digital education.
 
 </div>
 
@@ -2682,6 +2736,20 @@ Summarised under [AI](#ai).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digischool digital-skills programme (education ministry and Huawei)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Clôture à Rabat du programme "Digischool 2026", quatre équipes scolaires primées](https://maroc.ma/fr/actualites/cloture-rabat-du-programme-digischool-2026-quatre-equipes-scolaires-primees)** — Maroc.ma, 30 December 2026
+
+Digischool has reached over 1,000 teachers and 13,000 pupils since launch; 2026 edition closes.
+
+</div>
+
+</div>
+
 ### Research institutions
 
 <div class="monthly-story" markdown="1">
@@ -2744,6 +2812,20 @@ Summarised under [ICT Industry](#ict-industry).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Use of online medical booking and remote consultation (DCO survey)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Santé et éducation au Maroc : où en est la transition numérique ?](https://lematin.ma/nation/sante-et-education-au-maroc-ou-en-est-la-transition-numerique/383648)** — Le Matin, 30 December 2026
+
+Summarised under [Rural digital data capture](#rural-digital-data-capture).
+
+</div>
+
+</div>
+
 ### Digital divides
 
 <div class="monthly-story" markdown="1">
@@ -2785,6 +2867,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Household computer or tablet ownership (regulator's survey)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Santé et éducation au Maroc : où en est la transition numérique ?](https://lematin.ma/nation/sante-et-education-au-maroc-ou-en-est-la-transition-numerique/383648)** — Le Matin, 30 December 2026
+
+Summarised under [Rural digital data capture](#rural-digital-data-capture).
 
 </div>
 
