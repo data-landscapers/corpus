@@ -1,11 +1,11 @@
 ---
 title: Angola — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: AGO
-ledger_rows: 60
-not_held: 6
-record: 85e6eeffdb91
+ledger_rows: 65
+not_held: 7
+record: 5d945870f2ec
 ---
 
 # News, Nov – Dec 2026
@@ -22,6 +22,8 @@ record: 85e6eeffdb91
 <a href="#dpi">DPI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digitalisation">Digitalisation</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -113,20 +115,6 @@ Angola's new corporate income tax code, approved by the National Assembly on 27 
 **[Cibersegurança: Angola inaugura centro nacional em 2027](https://www.diario94.com/noticia/angola-vai-inaugurar-primeiro-centro-nacional-de-ciberseguranca-em-2027-5b82)** — Diário 94, 15 December 2026
 
 Angola's first National Cybersecurity Centre is due from 2027, Diário 94 reports. The same report also places the opening three years away.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Exemption of telecoms operators from the special contribution on foreign-exchange operations (CEOC), 2027 budget proposal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Operadoras de telecomunicações deixam de pagar IRPC em 2027](https://topangola.com/economia/operadoras-de-telecomunicacoes-deixam-de-pagar-irpc-em-2027)** — Top Angola, 28 December 2026
-
-Angola's 2027 budget proposal would exempt licensed telecom operators with Unified Global Titles from a levy on foreign-exchange operations, according to KPMG. It applies to payments abroad for essential services unavailable locally.
 
 </div>
 
@@ -320,6 +308,20 @@ BCS says it will open East-West and East-South fibre corridors in early 2027. It
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">IPv6 adoption</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Adopção do IPv6 sobe para 18,7% e país mantém-se na 2.ª posição da SADC](https://pti.ao/adopcao-do-ipv6-sobe-para-187-e-pais-mantem-se-na-2-a-posicao-da-sadc/)** — Portal de TI, 30 December 2026
+
+Google data: 18.7% on 30 December, up from 16.88% in January; second in SADC behind Zimbabwe at 28.17%.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -406,6 +408,8 @@ An academic at Agostinho Neto University says Angola is not ready to respond to 
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
@@ -616,6 +620,50 @@ Angola's Council of Ministers approved rules for a beneficial ownership registry
 
 </div>
 
+### Sectoral management information systems
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated planning information and management system (SIIGPLAN)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ministério do Planeamento de Angola define prioridades para o último ano do PDN 2023–2027](https://sapo.pt/artigo/ministerio-do-planeamento-de-angola-define-prioridades-para-o-ultimo-ano-do-pdn-2023-2027-6b34082b4ecad1b7e5e5390d)** — SAPO (Record), 29 December 2026
+
+2027 priorities: review planning and statistics laws; SIIGPLAN and local monitoring system design under way.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Local monitoring information system (SIPAL)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Ministério do Planeamento de Angola define prioridades para o último ano do PDN 2023–2027](https://sapo.pt/artigo/ministerio-do-planeamento-de-angola-define-prioridades-para-o-ultimo-ano-do-pdn-2023-2027-6b34082b4ecad1b7e5e5390d)** — SAPO (Record), 29 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public investment programme management system (SIGPIP)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Ministério do Planeamento de Angola define prioridades para o último ano do PDN 2023–2027](https://sapo.pt/artigo/ministerio-do-planeamento-de-angola-define-prioridades-para-o-ultimo-ano-do-pdn-2023-2027-6b34082b4ecad1b7e5e5390d)** — SAPO (Record), 29 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -627,14 +675,6 @@ Angola's Council of Ministers approved rules for a beneficial ownership registry
 **[AGT pretende integrar dois milhões de contribuintes no sistema de facturação electrónica em 2027](https://rna.ao/rna.ao/2026/11/04/agt-pretende-integrar-dois-milhoes-de-contribuintes-no-sistema-de-facturacao-electronica-em-2027/)** — RNA, 4 November 2026
 
 Angola's tax administration AGT aims to bring two million taxpayers onto electronic invoicing in 2027. More than 80,000 already issue e-invoices. On 4 November 2026 AGT met taxpayers and specialists in Luanda to assess the system before its second phase.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Empresas podem enfrentar desafios com o novo modelo de facturação](https://topangola.com/economia/empresas-podem-enfrentar-desafios-com-o-novo-modelo-de-facturacao)** — Top Angola, 6 December 2026
-
-Electronic invoicing becomes mandatory in Angola from 1 January for taxpayers in the general and simplified VAT regimes. The tax administration's figures show more than 85,000 taxpayers already on the system. Businesses face penalties if they do not adapt their systems.
 
 </div>
 
@@ -702,14 +742,6 @@ Angola's President authorised a simplified procurement to renew the licence for 
 
 </div>
 
-<div class="bulletin-item" markdown="1">
-
-**[Executivo prepara contratação de serviços para os portais e correios electrónicos do Estado](https://topangola.com/politica/executivo-prepara-contratacao-de-servicos-para-os-portais-e-correios-electronicos-do-estado)** — Top Angola, 4 December 2026
-
-President João Lourenço authorised a simplified procurement on 1 December 2026, by Presidential Order 437/26. It covers licensing an integrated platform for government domains, email and portals. The order delegates the procedure to the director-general of the Institute of Administrative Modernisation.
-
-</div>
-
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -768,9 +800,9 @@ Angola has made Series I of its official gazette free to read and download onlin
 
 <div class="bulletin-item" markdown="1">
 
-**[Modernização do Estado deve promover a dignidade do cidadão](https://topangola.com/politica/modernizacao-do-estado-deve-promover-a-dignidade-do-cidadao)** — Top Angola, 14 December 2026
+**[SILAC 2.0 permite licenciamento comercial 100% online](https://www.cipra.gov.ao/noticias/3365/governo/transformacao-digital/silac-20-permite-licenciamento-comercial-100-online)** — CIPRA, 14 December 2026
 
-Angola presented SILAC 2.0 on 14 December 2026, a system for applying for and tracking commercial licences online. It issues a single licence with no expiry date.
+SILAC 2.0: online commercial licensing, licence in one to five working days, real-time commercial register.
 
 </div>
 
@@ -840,6 +872,42 @@ Novo Jornal reported on 26 November 2026 that Angola's President approved a dire
 
 </div>
 
+## Technology
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
+<a href="#innovation-ecosystem">Innovation ecosystem</a>
+</nav>
+
+### Innovation ecosystem
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Innovation and Technology Transfer Promotion Programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[OGE 2027 baixa para 1,7 mil milhões Kz verba destinada à inovação e transferência de tecnologia](https://pti.ao/oge-2027-baixa-para-17-mil-milhoes-kz-verba-destinada-a-inovacao-e-transferencia-de-tecnologia/)** — Portal de TI, 29 December 2026
+
+Proposed 2027 innovation programme falls 74% to Kz 1.7bn; Angola ranks 136th of 139 on the 2026 innovation index.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Innovation ranking</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[OGE 2027 baixa para 1,7 mil milhões Kz verba destinada à inovação e transferência de tecnologia](https://pti.ao/oge-2027-baixa-para-17-mil-milhoes-kz-verba-destinada-a-inovacao-e-transferencia-de-tecnologia/)** — Portal de TI, 29 December 2026
+
+Summarised under [Innovation ecosystem](#innovation-ecosystem).
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
@@ -888,13 +956,13 @@ Angola's 2027 budget proposal would raise its Angola Online free internet points
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Ping zero-rated messaging and calling app</p>
+<p class="monthly-story__name">Ping app, Angola Cloud</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[MINTTICS lança plataformas InfosiDrive, Observa+ Comercial e rede social Ping](https://topangola.com/sociedade/minttics-lanca-plataformas-infosidrive-observa-comercial-e-rede-social-ping)** — TopAngola, 20 December 2026
+**[GGPEN apresenta Observa+ Comercial e novas oportunidades de negócio para startups](https://pti.ao/ggpen-apresenta-observa-comercial-e-novas-oportunidades-de-negocio-para-startups/)** — PTI, 16 December 2026
 
-Angola's communications ministry launched InfosiDrive cloud storage on 15 December 2026. It launched the Observa+ Comercial satellite imagery platform and the Ping social network on the same day.
+Angola's space programme office, GGPEN, launched Observa+ Comercial on 15 December 2026. It is a satellite-imagery and geospatial-analysis platform with a marketplace, developed with Airbus, GEOSAT and INFOSI. GGPEN also presented InfosiDrive and Ping on Angola Cloud, and over 130 ANGOSAT-2 kits for start-ups.
 
 </div>
 
@@ -992,14 +1060,6 @@ Angola opened free online access to the First Series of its official gazette in 
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Modernização do Estado deve promover a dignidade do cidadão](https://topangola.com/politica/modernizacao-do-estado-deve-promover-a-dignidade-do-cidadao)** — Top Angola, 14 December 2026
-
-Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
-
-</div>
-
 </div>
 
 ### Geospatial data
@@ -1024,11 +1084,11 @@ Angola's telecommunications ministry and its information society institute, INFO
 
 </div>
 
-<div class="bulletin-item" markdown="1">
+<div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[GGPEN apresenta Observa+ Comercial e novas oportunidades de negócio para startups](https://pti.ao/ggpen-apresenta-observa-comercial-e-novas-oportunidades-de-negocio-para-startups/)** — PTI, 16 December 2026
 
-Angola's space programme office, GGPEN, launched Observa+ Comercial on 15 December 2026. It is a satellite-imagery and geospatial-analysis platform with a marketplace, developed with Airbus, GEOSAT and INFOSI. GGPEN also presented InfosiDrive and Ping on Angola Cloud, and over 130 ANGOSAT-2 kits for start-ups.
+Summarised under [Access to services](#access-to-services).
 
 </div>
 
