@@ -1,11 +1,11 @@
 ---
 title: DR Congo — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: COD
-ledger_rows: 86
+ledger_rows: 89
 not_held: 4
-record: 3d7afd79b11c
+record: 682fe62bcbfd
 ---
 
 # News, Nov – Dec 2026
@@ -42,6 +42,8 @@ record: 3d7afd79b11c
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#regional-collaboration">Regional collaboration</a>
 </nav>
 
 ### Strategies, plans and policies
@@ -273,6 +275,22 @@ The army cut internet and phone access in Fizi, South Kivu, in July 2026, Report
 **[Data Sharing Agreements Under Trump’s Bilateral Global Health Deals: A 17-Country Review](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/)** — Public Citizen, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 A Public Citizen review examines the data sharing agreements 17 countries signed under bilateral health deals with the United States. It finds that 12 give the US government access to privileged national health data systems. Five expressly allow access to de-identified data on individuals.
+
+</div>
+
+</div>
+
+### Regional collaboration
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African Telecommunications Union headquarters</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[DR Congo Telecoms Ministry defends José Mpanda against allegations, cites sector reforms and international achievements](https://techreviewafrica.com/news/9070/dr-congo-telecoms-ministry-defends-jos-mpanda-against-allegations-cites-sector-reforms-and-international-achievements)** — Tech Review Africa, 30 December 2026
+
+DR Congo's telecoms ministry answers allegations over its minister and the regulator dispute.
 
 </div>
 
@@ -1204,6 +1222,14 @@ DR Congo's state news agency ACP will launch its digital newswire on 30 December
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[L’ACP lance son Fil d’actualité pour renforcer la modernisation numérique des médias publics](https://acp.cd/nation/lacp-lance-son-fil-dactualite-pour-renforcer-la-modernisation-numerique-des-medias-publics/)** — Agence congolaise de presse, 30 December 2026
+
+DR Congo's state news agency launches a digital newswire after four years of testing.
+
+</div>
+
 </div>
 
 ## Digitalisation
@@ -1388,6 +1414,28 @@ The DR Congo's digital development agency presented RDC Connect, a national plat
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CATI-RDC strategic plan 2026-2030</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le CATI-RDC lance officiellement son Plan stratégique 2026-2030](https://cati.gouv.cd/2026/12/29/le-cati-rdc-lance-officiellement-son-plan-strategique-2026-2030/)** — CATI-RDC, 29 December 2026
+
+CATI-RDC launches its 2026-2030 plan to support inventors and become a national IP office.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[CATI-RDC develops five-year strategic plan, targets tansformation into national intellectual property office by 2030](https://techreviewafrica.com/news/9064/cati-rdc-develops-five-year-strategic-plan-targets-tansformation-into-national-intellectual-property-office-by-2030)** — Tech Review Africa, 30 December 2026
+
+CATI-RDC's five-year plan, estimated at US$56,998,300 for 2027, and its first 100 days.
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
@@ -1531,6 +1579,20 @@ DR Congo's universal service fund opened its first rural connectivity site at Nk
 **[Corredor do Lobito aposta na inteligência de dados com criação de Observatório de Transportes e apoio europeu de 5 milhões de euros](https://www.fetrans.ao/artigo/corredor-do-lobito-aposta-na-inteligncia-de-dados-com-criao-de-observatrio-de-transportes-e-apoio-europeu-de-5-milhes-de-euros)** — FETRANS Notícias, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 Expertise France opened recruitment on 30 November 2026 for a transport data analyst. The analyst will help set up a transport observatory for the Lobito Corridor. A European Union project of 5 million euros funds the work, run with GIZ and Enabel.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Second general population and housing census</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RGPH-2 : Guylain Nyembo sensibilise au Maniema, la cartographie censitaire attendue dans deux mois](https://actualite.cd/2026/12/10/rgph-2-guylain-nyembo-sensibilise-au-maniema-la-cartographie-censitaire-attendue-dans)** — ACTUALITE.CD, 10 December 2026
+
+Census mapping due in about two months, enumeration July 2027; minister says data stays from tax and security bodies.
 
 </div>
 
