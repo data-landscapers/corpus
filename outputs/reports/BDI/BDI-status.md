@@ -1,12 +1,12 @@
 ---
 title: Burundi: status report
-compiled: 2026-12-29
+compiled: 2026-12-30
 place: BDI
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 28
-sources_cited: 299
+sources_cited: 300
 sections_written: 39
 not_established: 0
 acquire_lines: 44
@@ -385,7 +385,7 @@ That tender works out at about fifteen machines per school, and even completed i
 ### National statistics
 <!-- data.statistics -->
 
-[On the World Bank's Statistical Performance Indicators for 2023, Burundi's data sources pillar scored under 20%](https://www.worldbank.org/en/programs/statistical-performance-indicators). [Data services and statistical infrastructure fell in the 20-49% band, and data use and data products in the 70-89% band](https://www.worldbank.org/en/programs/statistical-performance-indicators) (2023). [Burundi had fielded three or more household surveys in the preceding ten years, but no labour force survey and no business survey](https://www.worldbank.org/en/programs/statistical-performance-indicators). [It had held no business or establishment census in twenty years](https://www.worldbank.org/en/programs/statistical-performance-indicators). [On 15 October 2026 the General Enterprise Census was launched to count every formal and informal enterprise](https://primature.gov.bi/la-primature-lance-officiellement-les-activites-du-recensement-general-des-entreprises-du-burundi-edition-2026/). [On 6 November 2026 INSBU presented national accounts for 2017-2024, on the 2008 standard, to the statistical council](https://burundi-news.com/articles/fr/renforcement-du-systeme-statistique-national-au-burundi.html). [Mo Ibrahim's index put the capacity of the statistical system at 37.2 out of 100 in 2025, joint 42nd of 54 African states and 0.5 points up since 2016](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-bi_EN.pdf).
+[On the World Bank's Statistical Performance Indicators for 2023, Burundi's data sources pillar scored under 20%](https://www.worldbank.org/en/programs/statistical-performance-indicators). [Data services and statistical infrastructure fell in the 20-49% band, and data use and data products in the 70-89% band](https://www.worldbank.org/en/programs/statistical-performance-indicators) (2023). [Burundi had fielded three or more household surveys in the preceding ten years, but no labour force survey and no business survey](https://www.worldbank.org/en/programs/statistical-performance-indicators). [It had held no business or establishment census in twenty years](https://www.worldbank.org/en/programs/statistical-performance-indicators). [On 15 October 2026 the General Enterprise Census was launched to count every formal and informal enterprise](https://primature.gov.bi/la-primature-lance-officiellement-les-activites-du-recensement-general-des-entreprises-du-burundi-edition-2026/). [On 6 November 2026 INSBU presented national accounts for 2017-2024, on the 2008 standard, to the statistical council](https://burundi-news.com/articles/fr/renforcement-du-systeme-statistique-national-au-burundi.html). [Mo Ibrahim's index put the capacity of the statistical system at 37.2 out of 100 in 2025, joint 42nd of 54 African states](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-bi_EN.pdf).
 
 <!-- derived -->
 Statistical output rests on administrative records rather than survey rounds: three separately produced yearbooks — INSBU's national annuaire, the education ministry's and the trade, transport, industry and tourism ministry's — were published in the fourteen months to January 2026, all compiled from routine administrative sources.
@@ -394,7 +394,7 @@ Statistical output rests on administrative records rather than survey rounds: th
 
 [Décret N°100/153 of 16 November 2022 replaced ISTEEBU with INSBU as the national statistical authority](https://www.insbu.bi/documents/decrees/Decret-N%C2%B0-100-153-Portant-Creation-Attributions-Composition-et-Regles-de-fonctionnement-de-lINSBU-au-16-novembre-2022-1.pdf). [INSBU is technical coordinator of the Système Statistique National and permanent technical secretariat of the Comité National de l'Information Statistique](https://www.insbu.bi/documents/decrees/Decret-N%C2%B0-100-153-Portant-Creation-Attributions-Composition-et-Regles-de-fonctionnement-de-lINSBU-au-16-novembre-2022-1.pdf). [A same-day decree, N°100/152, placed that council under the Prime Minister](https://www.afristat.org/wp-content/uploads/2023/02/BI02_Decret-N%C2%B0-100-152-CNIS.pdf). [SNDS-III, a third-generation strategy, is in force, and its mid-term evaluation had reported by INSBU's sector group meeting in the second quarter of 2026](https://www.insbu.bi/actualitesEtEvenements).
 
-[Burundi ran a general census of population, housing, agriculture and livestock in 2024, with preliminary results in 2025](https://www.insbu.bi/resultatRGPHAE2024/). [The 2026 Ibrahim index carries no data for 17 of its indicators for Burundi, including all of its public-perception measures](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-bi_EN.pdf).
+[In October 2026 a presidential decree published the definitive results of the 2024 census of population, housing, agriculture and livestock, counting 12,332,977 residents](https://primature.gov.bi/le-decret-portant-publication-des-resultats-definitifs-du-rgphae-2024/). [Preliminary results had come out in 2025](https://www.insbu.bi/resultatRGPHAE2024/). [The 2026 Ibrahim index carries no data for 17 of its indicators for Burundi, including all of its public-perception measures](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-bi_EN.pdf).
 
 ### Open data
 <!-- data.open -->

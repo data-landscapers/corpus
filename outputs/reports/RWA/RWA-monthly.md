@@ -3,9 +3,9 @@ title: Rwanda — News, Nov – Dec 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 place: RWA
-ledger_rows: 75
+ledger_rows: 77
 not_held: 7
-record: 192b7b760034
+record: 8d83d69ea684
 ---
 
 # News, Nov – Dec 2026
@@ -539,6 +539,34 @@ GiveDirectly said it is working with Rwanda's government to give one-time cash t
 **[Digital ID registration resumes in all districts](https://www.newtimes.co.rw/article/40514/news/technology/digital-id-registration-resumes-in-all-districts)** — The New Times, 17 November 2026
 
 Rwanda's national identity agency NIDA resumed Single Digital ID registration in all districts on 17 November 2026, for people who missed the first exercise. Registration runs to 16 January 2027. It had been suspended on 7 October. Irembo staff assist with self-service verification at sector level, and NIDA photography is free.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Framework contract for biometric verification endpoint technologies</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Request for Bids and Specific Procurement Notice for the Multi-user Framework Contract for Biometric Verification Endpoint Technologies](https://www.risa.gov.rw/publications/tenders/tender-details/request-for-bids-and-specific-procurement-notice-for-the-multi-user-framework-contract-for-biometric-verification-endpoint-technologies)** — Rwanda Information Society Authority, 29 December 2026
+
+RISA tenders four lots of biometric verification kit for Rwanda's Single Digital Identity; bids due 28 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Single digital identity</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Request for Bids and Specific Procurement Notice for the Multi-user Framework Contract for Biometric Verification Endpoint Technologies](https://www.risa.gov.rw/publications/tenders/tender-details/request-for-bids-and-specific-procurement-notice-for-the-multi-user-framework-contract-for-biometric-verification-endpoint-technologies)** — Rwanda Information Society Authority, 29 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 </div>
 

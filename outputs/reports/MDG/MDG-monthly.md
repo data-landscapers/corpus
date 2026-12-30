@@ -3,9 +3,9 @@ title: Madagascar — News, Nov – Dec 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 place: MDG
-ledger_rows: 56
+ledger_rows: 57
 not_held: 4
-record: 4a92be86b13c
+record: f701c2b8dc15
 ---
 
 # News, Nov – Dec 2026
@@ -438,6 +438,14 @@ Madagascar's electoral commission reported 10,036,156 registered voters on 23 De
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[ADMINISTRATION - Les demandes de passeport en ligne reprennent](https://www.lexpress.mg/2026/12/administration-les-demandes-de.html)** — L'Express de Madagascar, 30 December 2026
+
+Online passport applications resume after a security suspension of several weeks.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -784,6 +792,28 @@ Madagascar's Ministry of Population has adopted BASY EKY, a mobile app for repor
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">National police online passport application platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Cyberattaques : plusieurs plateformes institutionnelles mises hors service](https://www.madagascar-tribune.com/Cyberattaques-plusieurs-plateformes-institutionnelles-mises-hors-service.html)** — Madagascar-Tribune, 12 December 2026
+
+Summarised under [Cybersecurity](#cybersecurity).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[ADMINISTRATION - Les demandes de passeport en ligne reprennent](https://www.lexpress.mg/2026/12/administration-les-demandes-de.html)** — L'Express de Madagascar, 30 December 2026
+
+Summarised under [Cybersecurity](#cybersecurity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">e-Lazao customs corruption reporting platform</p>
 
 <div class="bulletin-item" markdown="1">
@@ -999,6 +1029,14 @@ Ambohitrimanjaka has opened the first digital library among the communes of Ambo
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Fourth general population and housing census (RGPH-4)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RGPH-4 : L'INSTAT et l'UNFPA renforcent la concertation autour de la mobilisation des ressources](https://www.instat.mg/p/plan-daction-pour-la-mobilisation-des-ressources-du-rgph-4)** — INSTAT, 5 November 2026
+
+INSTAT and UNFPA draft a funding plan for the fourth census, enumeration set for 2028.
+
+</div>
 
 <div class="bulletin-item" markdown="1">
 
