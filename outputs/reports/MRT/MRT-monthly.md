@@ -3,9 +3,9 @@ title: Mauritania — News, Nov – Dec 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 place: MRT
-ledger_rows: 55
+ledger_rows: 59
 not_held: 2
-record: 6891aae1e560
+record: 9f3dbdea6063
 ---
 
 # News, Nov – Dec 2026
@@ -42,6 +42,8 @@ record: 6891aae1e560
 <a href="#regional-collaboration">Regional collaboration</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#standards">Standards</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
 ### Strategies, plans and policies
@@ -161,6 +163,22 @@ The heads of the Mauritanian and Moroccan education councils met in Rabat on 21 
 **[“Build Once, Use Across Government”: Mauritania’s GovStack Journey](https://govstack.global/news/build-once-use-across-government-mauritanias-govstack-journey/)** — GovStack, 9 November 2026
 
 GovStack reported on 9 November 2026 on two years of work with Mauritania, ITU, GIZ and the digital transformation ministry. In 2025 more than 30 officials from four ministries prototyped a company-registration service for the social security fund. In March 2026, 118 officials from 34 departments agreed a reference framework for shared architecture and service design.
+
+</div>
+
+</div>
+
+### Public debate and participation in policymaking
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Coordination platform against electoral disinformation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mauritanie : renforcer l'intégrité, la transparence et l'inclusion des processus électoraux](https://www.undp.org/fr/mauritania/actualites/mauritanie-renforcer-lintegrite-la-transparence-et-linclusion-des-processus-electoraux)** — UNDP, 28 December 2026
+
+December workshops moot a platform to coordinate against electoral disinformation and an inclusion roadmap.
 
 </div>
 
@@ -534,6 +552,20 @@ Summarised under [New investments](#new-investments).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lagoud real-estate document platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Laagoud : un nouveau service permettant d'effectuer des transactions numériques dans le secteur immobilier en Mauritanie](https://fr.saharamedias.net/laagoud-un-nouveau-service-permettant-deffectuer-des-transactions-numeriques-dans-le-secteur-immobilier-en-mauritanie/)** — Sahara Médias, 30 December 2026
+
+Ten online property services launched on Khidmaty; all wilayas due by end-2027, full territory by end-2028.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -609,6 +641,14 @@ Mauritania's health ministry launched a human resources information system on 12
 **[تحديث منصة «SIGAR» وتسليم 123 جهازًا لوحيًا لدعم رقمنة قطاع الصيد القاري في موريتانيا](https://ainmauritanie.net/archives/6257)** — عين موريتانيا, 14 December 2026
 
 Mauritania's inland fisheries agency presented an upgraded SIGAR data platform on 14 December 2026 and received 123 tablets funded by UNDP. Satellite monitoring widened from seven lakes to 16 during 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Amboud… distribution de tablettes pour renforcer les capacités numériques de 83 coopératives de pêche intérieure.](https://tawari.info/article/22643?lang=fr)** — Tawari.info, 29 December 2026
+
+83 inland fishing cooperatives get tablets and training to record activity data, with UNDP support.
 
 </div>
 
@@ -772,6 +812,28 @@ Mauritania's medical order opened an online voting platform tied to the Houwiyet
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">KITAB electronic mail management system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[منصة «كتاب» تنضم إلى بوابة «خِدماتي»: البريد الإداري في متناول الموظفين عبر الهاتف](https://mtnima.gov.mr/?p=12999)** — Ministère de la Transformation numérique et de la Modernisation de l'Administration (Mauritanie), 29 December 2026
+
+Officials in connected administrations can now handle official mail by phone through Khidmaty.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[«كتاب» خدمة جديدة تتيح وصول الموظفين للبريد الإداري عن بعد](https://tawari.info/article/22747)** — Tawari, 30 December 2026
+
+Civil servants can now handle official mail remotely by phone through the Khidmati national portal.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -930,6 +992,14 @@ Mauritania's electoral commission held a workshop in Nouakchott to train journal
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Mauritanie : renforcer l'intégrité, la transparence et l'inclusion des processus électoraux](https://www.undp.org/fr/mauritania/actualites/mauritanie-renforcer-lintegrite-la-transparence-et-linclusion-des-processus-electoraux)** — UNDP, 28 December 2026
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -993,6 +1063,20 @@ Mauritania's digital transformation ministry opened a GIZ-supported digital spac
 </nav>
 
 ### National statistics
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Household living conditions survey 2025-2026 (EPCV)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ouverture d’un atelier de présentation des résultats définitifs de l’Enquête permanente sur les conditions de vie des ménages 2025-2026](https://ami.mr/fr/archives/305446)** — Agence mauritanienne d'information, 2 November 2026
+
+Definitive 2025-2026 household survey results put monetary poverty at 25.7%, down from 28.2% in 2019.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 

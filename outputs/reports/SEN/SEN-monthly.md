@@ -3,9 +3,9 @@ title: Senegal — News, Nov – Dec 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 place: SEN
-ledger_rows: 136
+ledger_rows: 140
 not_held: 2
-record: 35f9cb950be9
+record: a23d989d88af
 ---
 
 # News, Nov – Dec 2026
@@ -317,6 +317,20 @@ A Senegalese National Assembly committee unanimously adopted the social protecti
 **[DOUANES : La digitalisation, un levier de mobilisation des recettes](https://lesoleil.sn/actualites/douanes-la-digitalisation-un-levier-de-mobilisation-des-recettes/)** — Le Soleil, 27 December 2026
 
 Senegal's customs director general said on 23 December 2026 that its Gaindé system exchanges data with tax, land, Treasury and central bank systems. A customs code reform is to give paperless procedures a legal basis.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Decree on remuneration for private copying</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Alpha Thiam veut faire du numérique un accélérateur de développement de la Culture](https://aps.sn/alpha-thiam-veut-faire-du-numerique-un-accelerateur-de-developpement-de-la-culture/)** — APS, 30 December 2026
+
+Culture minister says private-copying levy is before the Prime Minister, 18 years stalled on one decree.
 
 </div>
 
@@ -1430,6 +1444,22 @@ Senegal's investment agency APIX has limited the first phase of online business 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[L’APIX lance une plateforme dématérialisée pour la création d’entreprises et la gestion des agréments](https://aps.sn/lapix-lance-une-plateforme-dematerialisee-pour-la-creation-dentreprises-et-la-gestion-des-agrements/)** — APS, 29 December 2026
+
+APIX launches online company creation and investment approval platforms; land one-stop window envisaged for 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Senegal launches digital platforms to ease investment procedures](https://apanews.net/senegal-launches-digital-platforms-to-ease-investment-procedures/)** — APAnews, 30 December 2026
+
+APIX launches e-BCE and e-Agrement online platforms, live from 4 January 2027, Dakar first.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1511,6 +1541,22 @@ Summarised under [Registries](#registries).
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[Senegal Digitizes Business Registration, Investment Approvals and Land Access](https://www.ecofinagency.com/news-digital/1812-61987-senegal-digitizes-business-registration-investment-approvals-and-land-access)** — Ecofin Agency, 18 December 2026
+
+Summarised under [Registries](#registries).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[L’APIX lance une plateforme dématérialisée pour la création d’entreprises et la gestion des agréments](https://aps.sn/lapix-lance-une-plateforme-dematerialisee-pour-la-creation-dentreprises-et-la-gestion-des-agrements/)** — APS, 29 December 2026
+
+Summarised under [Registries](#registries).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Senegal launches digital platforms to ease investment procedures](https://apanews.net/senegal-launches-digital-platforms-to-ease-investment-procedures/)** — APAnews, 30 December 2026
 
 Summarised under [Registries](#registries).
 
@@ -1732,6 +1778,22 @@ Summarised under [Registries](#registries).
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[L’APIX lance une plateforme dématérialisée pour la création d’entreprises et la gestion des agréments](https://aps.sn/lapix-lance-une-plateforme-dematerialisee-pour-la-creation-dentreprises-et-la-gestion-des-agrements/)** — APS, 29 December 2026
+
+Summarised under [Registries](#registries).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Senegal launches digital platforms to ease investment procedures](https://apanews.net/senegal-launches-digital-platforms-to-ease-investment-procedures/)** — APAnews, 30 December 2026
+
+Summarised under [Registries](#registries).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1757,6 +1819,20 @@ Senegal's universal health coverage agency, SNCSU, launched the Sunu CSU app on 
 **[INVESTISSEMENT PUBLIC : Le numérique pour renforcer l’efficacité des projets](https://lesoleil.sn/actualites/investissement-public-le-numerique-pour-renforcer-lefficacite-des-projets/)** — Le Soleil, 27 December 2026
 
 Senegal's planning directorate has set up an online platform where ministries register investment projects for appraisal before budgeting. Its director said on 23 December 2026 that it was built and is hosted with national expertise.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital truck-weighing system, Port of Dakar</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Journée de la Région de Dakar à la FIDAK 2026 : Sous le signe de la digitalisation et de l’innovation](https://www.igfm.sn/Journee-de-la-region-de-dakar-a-la-fidak-2026-sous-le-signe-de-la-digitalisation-et-de-l-innovation)** — iGFM, 30 December 2026
+
+Dakar chamber of commerce says it has digitised truck weighing at the port and business formalities.
 
 </div>
 
@@ -2340,6 +2416,20 @@ Senegal's first cashew production survey in more than a decade has reached a pro
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Second inclusive-data country action plan, 2027-2029</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Données inclusives : Le Sénégal veut enfin rendre visibles ceux que les statistiques oublient](https://senego.com/donnees-inclusives-le-senegal-veut-enfin-rendre-visibles-ceux-que-les-statistiques-oublient_2040540.html)** — Senego, 30 December 2026
+
+Dakar workshop drafts a second Inclusive Data Charter action plan for 2027-2029 after gaps in the first.
+
+</div>
+
+</div>
+
 ### Open data
 
 <div class="monthly-story" markdown="1">
@@ -2434,6 +2524,30 @@ Senegal's satellite programme, SenSat, opened a national workshop on 14 December
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[NINKI-NANKA : la future constellation satellitaire sera conçue et exploitée par des ingénieurs sénégalais (coordonnateur)](https://aps.sn/ninki-nanka-la-future-constellation-satellitaire-sera-concue-et-exploitee-par-des-ingenieurs-senegalais-coordonnateur/)** — APS, 29 December 2026
+
+SenSat says Senegalese engineers will design, build and run Ninki-Nanka; data storage and sharing needs to be mapped.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Souveraineté spatiale : le Sénégal veut valoriser ses propres données satellitaires avec ”NINKI-NANKA”](https://aps.sn/souverainete-spatiale-le-senegal-veut-valoriser-ses-propres-donnees-satellitaires-avec-ninki-nanka/)** — APS, 29 December 2026
+
+Ninki-Nanka costed at about CFA 23.503 billion: 14 satellites, two by 2029, to turn Senegal from data buyer to seller.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Senegal advances NINKI-NANKA satellite constellation project with institutional validation](https://techreviewafrica.com/news/9072/senegal-advances-ninki-nanka-satellite-constellation-project-with-institutional-validation)** — Tech Review Africa, 30 December 2026
+
+Senegal gives institutional validation to the NINKI-NANKA Earth-observation satellite constellation.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2445,6 +2559,20 @@ Senegal's satellite programme, SenSat, opened a national workshop on 14 December
 **[Projet « Ninki-nanka » : le Sénégal prépare sa future constellation de satellites d’observation de la Terre](https://lesoleil.sn/actualites/sciences/projet-ninki-nanka-le-senegal-prepare-sa-future-constellation-de-satellites-dobservation-de-la-terre/)** — Le Soleil, 15 December 2026
 
 Summarised under [Geospatial data](#geospatial-data).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Environmental intelligence centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Aliou Gori Diouf : “Nous voulons nous doter d’un centre d’intelligence environnementale”](https://aps.sn/aliou-gori-diouf-nous-voulons-nous-doter-centre-dintelligence-environnementale/)** — APS, 29 December 2026
+
+Environment ministry seeks a data centre of environmental intelligence to move Senegal from reaction to anticipation.
 
 </div>
 

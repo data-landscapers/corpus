@@ -1,11 +1,11 @@
 ---
 title: Ethiopia — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: ETH
-ledger_rows: 90
+ledger_rows: 94
 not_held: 4
-record: d7f4b6d1ead0
+record: 1ffc32507da4
 ---
 
 # News, Nov – Dec 2026
@@ -191,6 +191,20 @@ Africa CDC and Ethiopia opened the Fifth International Conference on Public Heal
 **[Ethiopia advances third earth-observation satellite as Minister outlines technology reforms](https://www.digitaleconomymag.com/2026/12/Ethiopia-advances-third-earth-bservatio-atellite-as-Minister-outlines-technology-reforms/)** — Digital Economy Magazine, 11 December 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Guidelines for software and AI-based medical devices (Ethiopian Food and Drug Authority)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopia's Untested Rules for AI in Medical Care](https://shega.co/news/ethiopia-s-untested-rules-for-ai-in-medical-care)** — Shega, 28 December 2026
+
+No law on who audits AI diagnostics or answers for errors; 2022 device guideline leaves monitoring to maker.
 
 </div>
 
@@ -900,6 +914,14 @@ The ILO and the Ethiopian Horticulture Producer Exporters Association aim to mov
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[ILO backs digital wage transition to empower Ethiopia’s horticulture workers](https://www.ilo.org/resource/news/ilo-backs-digital-wage-transition-empower-ethiopia%E2%80%99s-horticulture-workers)** — International Labour Organization, 29 December 2026
+
+Up to 10,000 horticulture workers could gain digital wages; payroll and finance providers consulted 10 Dec.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -953,6 +975,28 @@ M-PESA Ethiopia said in December 2026 that customers of any bank app or wallet c
 **[Addis to require digital payment options on buses, taxis](https://capitalethiopia.com/2026/12/27/addis-to-require-digital-payment-options-on-buses-taxis/)** — Capital, 27 December 2026
 
 Addis Ababa's Transport Bureau has directed all buses and taxis to accept digital payments. Enforcement will follow an awareness campaign, but no start date or penalties have been announced.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[በአዲስ አበባ ቀላል ባቡርን ጨምሮ ለሕዝብ ትራንስፖርት ስማርት የክፍያ ካርድ እየተዘጋጀ መሆኑ ተገለጸ](https://ethiopianreporter.com/162863/)** — Ethiopian Reporter, 30 December 2026
+
+One smart card planned for light rail and other public transport; no launch date, no digital-payment mandate yet.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Addis Ababa public transport smart payment card</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[በአዲስ አበባ ቀላል ባቡርን ጨምሮ ለሕዝብ ትራንስፖርት ስማርት የክፍያ ካርድ እየተዘጋጀ መሆኑ ተገለጸ](https://ethiopianreporter.com/162863/)** — Ethiopian Reporter, 30 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
@@ -1279,6 +1323,34 @@ This is the full report of the UNDP assessment of Ethiopia's artificial intellig
 **[Mohamed bin Zayed Foundation for Humanity Announces US$135 Million Health Investment Across Africa, Liberia to Receive US$10 Million](https://frontpageafricaonline.com/mohamed-bin-zayed-foundation-for-humanity-announces-us135-million-health-investment-across-africa-liberia-to-receive-us10-million/)** — FrontPageAfrica, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a>
 
 The Mohamed bin Zayed Foundation for Humanity announced US$135 million on 26 November 2026 for medicines and health equipment in nine African countries. Liberia is due US$10 million. Ethiopia's US$20 million includes ultrasound equipment that uses artificial intelligence.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI-powered digital X-ray for tuberculosis screening</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Ethiopia's Untested Rules for AI in Medical Care](https://shega.co/news/ethiopia-s-untested-rules-for-ai-in-medical-care)** — Shega, 28 December 2026
+
+Summarised under [Standards](#standards).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Trial of AI ultrasound in rural health centres (BabyChecker and Edan)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Ethiopia's Untested Rules for AI in Medical Care](https://shega.co/news/ethiopia-s-untested-rules-for-ai-in-medical-care)** — Shega, 28 December 2026
+
+Summarised under [Standards](#standards).
 
 </div>
 

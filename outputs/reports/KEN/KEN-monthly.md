@@ -3,9 +3,9 @@ title: Kenya — News, Nov – Dec 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 place: KEN
-ledger_rows: 255
+ledger_rows: 262
 not_held: 5
-record: 40b8891b3f3f
+record: 95f1ce94dc1e
 ---
 
 # News, Nov – Dec 2026
@@ -157,6 +157,22 @@ Speakers at a KICTANet webinar on 2 December 2026 warned that AI makes fake imag
 **[Parliament to CBK: Pause new credit rules for mobile digital lenders](https://www.pulse.co.ke/story/parliament-to-cbk-pause-new-credit-rules-for-mobile-digital-lenders-2026111317212276980)** — Pulse Kenya, 13 November 2026
 
 Kenya's parliamentary Committee on Delegated Legislation met on 12 November 2026. It told the Central Bank of Kenya to suspend new digital credit rules and review provisions MPs questioned. The rules, Legal Notice 191 of 29 September 2026, replaced the 2022 regulations and allow penalties up to 2 million Kenyan shillings.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Press Release: Licensing and Registration of Non-Deposit Taking Credit Providers](https://centralbank.go.ke/wp-content/uploads/comm_12749/Press-Release-Licensing-and-Registration-of-Non-Deposit-Taking-Credit-Providers-December-23-2026.pdf)** — Central Bank of Kenya, 23 December 2026
+
+Central Bank of Kenya licenses 7 and registers 37 non-deposit credit providers, 325 regulated.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya Adds 44 Lenders to Its Oversight in Booming Digital Credit Market](https://www.ecofinagency.com/news-finances/3012-62171-kenya-adds-44-lenders-to-its-oversight-in-booming-digital-credit-market)** — Ecofin Agency, 30 December 2026
+
+7 licensed, 37 registered take total to 325; KES165.5bn lent in 8.8m loans by November 2026.
 
 </div>
 
@@ -1752,6 +1768,14 @@ The US Trade and Development Agency announced funding for studies in four Africa
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[U.S. Pledges Aid-to-Trade Shift as DFC, USTDA Tout Africa Deals After Mauritius Summit](https://andikamagazine.net/us-shifts-aid-to-trade-africa-mauritius-summit/)** — Andika Magazine, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+DFC cites USD 14.5bn committed in Africa; USTDA says Kenya data centre study starts at 50 MW, scaling to 250 MW.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2658,6 +2682,28 @@ Economics journalist Fiacre Kakpo argues that removing mobile money taxes does n
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Digital credit provider licensing</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Press Release: Licensing and Registration of Non-Deposit Taking Credit Providers](https://centralbank.go.ke/wp-content/uploads/comm_12749/Press-Release-Licensing-and-Registration-of-Non-Deposit-Taking-Credit-Providers-December-23-2026.pdf)** — Central Bank of Kenya, 23 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Kenya Adds 44 Lenders to Its Oversight in Booming Digital Credit Market](https://www.ecofinagency.com/news-finances/3012-62171-kenya-adds-44-lenders-to-its-oversight-in-booming-digital-credit-market)** — Ecofin Agency, 30 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">I&M Bank digital trade-finance platform</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2694,6 +2740,28 @@ Equity Bank has added PAPSS cross-border payments, interoperable QR payments in 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Competition Authority market inquiry into retail payments and mobile money</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CAK Opens Inquiry into Mobile Money Agent Networks and Competition](https://www.kenyans.co.ke/news/130586-cak-opens-inquiry-mobile-money-agent-networks-and-competition)** — Kenyans.co.ke, 29 December 2026
+
+Gazette notice of 24 December opens market inquiry; submissions within 21 days; agents, data, interoperability in scope.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[CAK probes Kenya's mobile money market](https://www.pulse.co.ke/story/cak-probes-kenyas-mobile-money-market-2026123012543158391)** — Pulse Kenya, 30 December 2026
+
+M-Pesa held 88.3% of mobile money subscriptions in Q3 2026; inquiry also covers stablecoin issuers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Fuliza Ya Pochi merchant overdraft</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2715,6 +2783,20 @@ An Africa Briefing feature describes mobile money providers using merchant payme
 **[Standard Chartered restores online, mobile banking after month’s second outage](https://www.timeslive.co.za/news/world/2026-12-29-standard-chartered-restores-online-mobile-banking-after-months-second-outage/)** — TimesLIVE (Sunday Times), 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 Standard Chartered says it restored online and mobile banking in affected markets on 28 December, after its second disruption of the month. The bank says its investigations so far show no cybersecurity cause.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile money market share</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[CAK probes Kenya's mobile money market](https://www.pulse.co.ke/story/cak-probes-kenyas-mobile-money-market-2026123012543158391)** — Pulse Kenya, 30 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
@@ -4082,6 +4164,20 @@ A Heifer International Kenya study finds that a financing gap holds back youth-l
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Wellahealth app-based health cover in Kenya</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[How Wellahealth turned ₦500 health insurance into a profitable business in 2026](https://techcabal.com/2026/12/30/wellahealth-2026-profitable/)** — TechCabal, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Embedded micro-insurance from N500 a month nears parity with HMO work; Kenya launch planned Q1 2027.
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
@@ -4398,6 +4494,20 @@ The Kenya Revenue Authority listed 2,165 accredited tax help partners in all 47 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Safaricom Lite web app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Safaricom Plans Lite Digital Platform for 3G Users](https://www.thenewsbooth.co.ke/article/safaricom-plans-lite-digital-platform-for-3g-users)** — The News Booth, 28 December 2026
+
+Web app planned for entry-level and 3G phones, per 2026 annual report; no launch date.
+
+</div>
+
+</div>
+
 ### Digital divides
 
 <div class="monthly-story" markdown="1">
@@ -4459,10 +4569,28 @@ Samsung said over two million people bought its phones in Kenya on instalment pl
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
+<a href="#national-statistics">National statistics</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#open-data">Open data</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geospatial-data">Geospatial data</a>
 </nav>
+
+### National statistics
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">2029 Population and Housing Census</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PS Makokha Seeks Ksh 18.6B for Preparations Ahead of 2029 National Census](https://www.kenyans.co.ke/news/129690-ps-makokha-seeks-ksh-186b-preparations-ahead-2029-national-census)** — Kenyans.co.ke, 26 November 2026
+
+KSh18.6bn gap for 2029 census preparations: KSh19.147bn needed in FY2027/28 against KSh500m proposed.
+
+</div>
+
+</div>
 
 ### Open data
 
@@ -4499,12 +4627,54 @@ Expertise France's project page describes its part in the Data Governance in Afr
 ## Geopolitics
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
+<a href="#us-hyperscaler-activities">US / hyperscaler activities</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#china-activities">China activities</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#eu-activities">EU activities</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-sovereignty">Digital sovereignty</a>
 </nav>
+
+### US / hyperscaler activities
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">2026 US-Kenya Bilateral Strategic Dialogue Framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Joint Statement for the Fourth Session of the Kenya–United States Bilateral Strategic Dialogue (BSD IV)](https://ke.usembassy.gov/joint-statement-for-the-fourth-session-of-the-kenya-united-states-bilateral-strategic-dialogue-bsd-iv/)** — U.S. Embassy Kenya, 11 December 2026
+
+Proposed HSPD-6 data-sharing deal still open on legal issues; working group to plan AI, cloud, data protection.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Deputy Secretary Landau’s Meeting with Kenyan Prime Cabinet Secretary Mudavadi](https://www.state.gov/releases/office-of-the-spokesman/2026/12/deputy-secretary-landaus-meeting-with-kenyan-prime-cabinet-secretary-mudavadi/)** — United States Department of State, 14 December 2026
+
+US State Department readout: Landau and Mudavadi sign the 2026 Bilateral Strategic Dialogue Framework.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya and United States Sign 2026 Bilateral Strategic Framework to Unlock Investment, Jobs and Economic Opportunities for Kenyans](https://mfa.go.ke/news/kenya-and-united-states-sign-2026-bilateral-strategic-framework-to-unlock-investment-jobs-and-economic-opportunities-for)** — Ministry of Foreign and Diaspora Affairs (Kenya), 15 December 2026
+
+Kenya and US sign 2026 strategic dialogue framework covering investment, skills and technology transfer.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI, data centres and critical minerals take a larger role in Kenya's partnership with the United States](https://techtrendske.co.ke/2026/12/30/kenya-us-technology-partnership/)** — TechTrendsKE, 30 December 2026
+
+December framework signed by Mudavadi and Landau; working group on AI, cloud, data protection; data centre study.
+
+</div>
+
+</div>
 
 ### China activities
 

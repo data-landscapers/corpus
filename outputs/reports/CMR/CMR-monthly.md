@@ -3,9 +3,9 @@ title: Cameroon — News, Nov – Dec 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 place: CMR
-ledger_rows: 72
+ledger_rows: 78
 not_held: 4
-record: ead6f1f0e532
+record: 96b1c1932a02
 ---
 
 # News, Nov – Dec 2026
@@ -104,7 +104,7 @@ Cameroon's telecoms regulator ART adopted a 2026-2030 strategic performance plan
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Fintech reporting of foreign-trade payments to customs</p>
+<p class="monthly-story__name">Fintech reporting of foreign-trade payments to customs (2027 finance law, article 13)</p>
 
 <div class="bulletin-item" markdown="1">
 
@@ -138,11 +138,19 @@ Cameroon's draft 2027 finance law proposed a 1% stamp duty on cash payments of F
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[LOI DE FINANCES 2027 DE LA REPUBLIQUE DU CAMEROUN](https://www.dgb.cm/wp-content/uploads/2026/12/LOI-DE-FINANCES-2027-DE-LA-REPUBLIQUE-DU-CAMEROUN.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 24 December 2026
+
+Enacted 24 Dec 2026: FCFA 9,732.2bn; bank-account register (FICOBA) and fintech data reporting to Customs.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Customs declarations by cross-border e-commerce platforms (draft 2027 finance law, article 10)</p>
+<p class="monthly-story__name">Customs declarations by cross-border e-commerce platforms (2027 finance law, article 10)</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
@@ -168,11 +176,19 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[LOI DE FINANCES 2027 DE LA REPUBLIQUE DU CAMEROUN](https://www.dgb.cm/wp-content/uploads/2026/12/LOI-DE-FINANCES-2027-DE-LA-REPUBLIQUE-DU-CAMEROUN.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 24 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Customs powers to use drones, cameras and geolocation devices (draft 2027 finance law, article 15)</p>
+<p class="monthly-story__name">Customs powers to use drones, cameras and geolocation devices (2027 finance law, article 15)</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
@@ -198,11 +214,19 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[LOI DE FINANCES 2027 DE LA REPUBLIQUE DU CAMEROUN](https://www.dgb.cm/wp-content/uploads/2026/12/LOI-DE-FINANCES-2027-DE-LA-REPUBLIQUE-DU-CAMEROUN.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 24 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Excise duty on telecoms and internet turnover (draft 2027 finance law, General Tax Code article 142)</p>
+<p class="monthly-story__name">Excise duty on telecoms and internet turnover (2027 finance law, General Tax Code article 142)</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
@@ -236,11 +260,19 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[LOI DE FINANCES 2027 DE LA REPUBLIQUE DU CAMEROUN](https://www.dgb.cm/wp-content/uploads/2026/12/LOI-DE-FINANCES-2027-DE-LA-REPUBLIQUE-DU-CAMEROUN.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 24 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Tourist-tax collection by online booking platforms (draft 2027 finance law, article 221 bis)</p>
+<p class="monthly-story__name">Tourist-tax collection by online booking platforms (2027 finance law, article 221 bis)</p>
 
 <div class="bulletin-item" markdown="1">
 
@@ -269,6 +301,14 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[1% tax on cash: the State is pushing payments into channels it does not control](https://obs-cc.org/en/cash-tax-1-percent-payment-sovereignty-cameroon/)** — Obs-cc, 13 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[LOI DE FINANCES 2027 DE LA REPUBLIQUE DU CAMEROUN](https://www.dgb.cm/wp-content/uploads/2026/12/LOI-DE-FINANCES-2027-DE-LA-REPUBLIQUE-DU-CAMEROUN.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 24 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
 
@@ -310,13 +350,21 @@ Cameroon's tax directorate must collect CFA 431.4 billion more in 2027. That mee
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[LOI DE FINANCES 2027 DE LA REPUBLIQUE DU CAMEROUN](https://www.dgb.cm/wp-content/uploads/2026/12/LOI-DE-FINANCES-2027-DE-LA-REPUBLIQUE-DU-CAMEROUN.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 24 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
 </div>
 
 ### Data protection
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Tax administration real-time access to client data (draft 2027 finance law, article L 48 quater)</p>
+<p class="monthly-story__name">Tax administration real-time access to client data (2027 finance law, article L 48 quater)</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
@@ -347,6 +395,22 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[1% tax on cash: the State is pushing payments into channels it does not control](https://obs-cc.org/en/cash-tax-1-percent-payment-sovereignty-cameroon/)** — Obs-cc, 13 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[LOI DE FINANCES 2027 DE LA REPUBLIQUE DU CAMEROUN](https://www.dgb.cm/wp-content/uploads/2026/12/LOI-DE-FINANCES-2027-DE-LA-REPUBLIQUE-DU-CAMEROUN.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 24 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Loi de finances 2027 au Cameroun : voici les 12 mesures phares qui impactent votre quotidien](https://actucameroun.com/2026/12/30/loi-de-finances-2027-au-cameroun-voici-les-12-mesures-phares-qui-impactent-votre-quotidien/)** — Actu Cameroun, 30 December 2026
+
+Twelve measures in Cameroon's 2027 finance law, from cash stamp duty to start-up tax relief.
 
 </div>
 
@@ -506,6 +570,14 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[LOI DE FINANCES 2027 DE LA REPUBLIQUE DU CAMEROUN](https://www.dgb.cm/wp-content/uploads/2026/12/LOI-DE-FINANCES-2027-DE-LA-REPUBLIQUE-DU-CAMEROUN.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 24 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -536,6 +608,14 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[LOI DE FINANCES 2027 DE LA REPUBLIQUE DU CAMEROUN](https://www.dgb.cm/wp-content/uploads/2026/12/LOI-DE-FINANCES-2027-DE-LA-REPUBLIQUE-DU-CAMEROUN.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 24 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -547,6 +627,34 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[TRB Board Approves 2027 Budget at Sangmelima Meeting](https://art.cm/en/node/247083)** — Telecommunications Regulatory Board (ART), Cameroon, 22 December 2026
 
 Summarised under [Standards](#standards).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Customs IT levy (redevance informatique)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[LOI DE FINANCES 2027 DE LA REPUBLIQUE DU CAMEROUN](https://www.dgb.cm/wp-content/uploads/2026/12/LOI-DE-FINANCES-2027-DE-LA-REPUBLIQUE-DU-CAMEROUN.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 24 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Special Fund for Electronic Security (special appropriation account)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[LOI DE FINANCES 2027 DE LA REPUBLIQUE DU CAMEROUN](https://www.dgb.cm/wp-content/uploads/2026/12/LOI-DE-FINANCES-2027-DE-LA-REPUBLIQUE-DU-CAMEROUN.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 24 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -828,6 +936,22 @@ Nigeria Customs said on 14 November 2026 that it is piloting a joint digital cus
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria’s Non-Oil Export Expansion Push and Economic Benefits of Cameroon, Benin Republic Smart Border Management Pact](https://guardian.ng/opinion/nigerias-non-oil-export-expansion-push-and-economic-benefits-of-cameroon-benin-republic-smart-border-management-pact)** — The Guardian Nigeria, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
+
+Opinion: Nigeria-Cameroon-Benin smart border pact could cut trade costs through data exchange.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Customs plans one-stop border post with Cameroon in Q1 2027](https://www.vanguardngr.com/2026/12/customs-plans-one-stop-border-post-with-cameroon-in-q1-2027/)** — Vanguard, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Single declaration at the border; systems integration with Cameroon under way, launch targeted Q1 2027.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -884,6 +1008,36 @@ Nigeria's customs chief announced that Nigeria, Benin and Cameroon would sign a 
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Nigeria’s Non-Oil Export Expansion Push and Economic Benefits of Cameroon, Benin Republic Smart Border Management Pact](https://guardian.ng/opinion/nigerias-non-oil-export-expansion-push-and-economic-benefits-of-cameroon-benin-republic-smart-border-management-pact)** — The Guardian Nigeria, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
+
+Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Customs plans one-stop border post with Cameroon in Q1 2027](https://www.vanguardngr.com/2026/12/customs-plans-one-stop-border-post-with-cameroon-in-q1-2027/)** — Vanguard, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Interconnection of logistics operators' billing with the customs system (2027 finance law, article 12)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[LOI DE FINANCES 2027 DE LA REPUBLIQUE DU CAMEROUN](https://www.dgb.cm/wp-content/uploads/2026/12/LOI-DE-FINANCES-2027-DE-LA-REPUBLIQUE-DU-CAMEROUN.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 24 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
 </div>
 
 ### Digital Payments and Fintech
@@ -918,7 +1072,7 @@ Summarised under [Connectivity](#connectivity).
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Stamp duty on cash payments of FCFA 100,000 or more (draft 2027 finance law, article 470 ter)</p>
+<p class="monthly-story__name">Stamp duty on cash payments of FCFA 100,000 or more (2027 finance law, article 470 ter)</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
@@ -949,6 +1103,30 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[1% tax on cash: the State is pushing payments into channels it does not control](https://obs-cc.org/en/cash-tax-1-percent-payment-sovereignty-cameroon/)** — Obs-cc, 13 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[LOI DE FINANCES 2027 DE LA REPUBLIQUE DU CAMEROUN](https://www.dgb.cm/wp-content/uploads/2026/12/LOI-DE-FINANCES-2027-DE-LA-REPUBLIQUE-DU-CAMEROUN.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 24 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cameroun : En 2027, les paiements électroniques encouragés et les achats en espèces dès 100 000 FCFA taxés à 1 %](https://www.digitalbusiness.africa/cameroun-en-2027-les-paiements-electroniques-encourages-et-les-achats-en-especes-des-100-000-fcfa-taxes-a-1/)** — Digital Business Africa, 29 December 2026
+
+Cameroon's new 1% stamp duty on cash payments from 2027, with mobile money and cards exempt.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Loi de finances 2027 au Cameroun : voici les 12 mesures phares qui impactent votre quotidien](https://actucameroun.com/2026/12/30/loi-de-finances-2027-au-cameroun-voici-les-12-mesures-phares-qui-impactent-votre-quotidien/)** — Actu Cameroun, 30 December 2026
+
+Summarised under [Data protection](#data-protection).
 
 </div>
 
@@ -956,7 +1134,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Withholding tax on fintech commissions (draft 2027 finance law, article 21 ter)</p>
+<p class="monthly-story__name">Withholding tax on fintech commissions (2027 finance law, article 21 ter)</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
@@ -985,6 +1163,14 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[1% tax on cash: the State is pushing payments into channels it does not control](https://obs-cc.org/en/cash-tax-1-percent-payment-sovereignty-cameroon/)** — Obs-cc, 13 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[LOI DE FINANCES 2027 DE LA REPUBLIQUE DU CAMEROUN](https://www.dgb.cm/wp-content/uploads/2026/12/LOI-DE-FINANCES-2027-DE-LA-REPUBLIQUE-DU-CAMEROUN.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 24 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
 
@@ -1220,6 +1406,28 @@ A profile describes Toupesu, a Cameroonian fintech founded in 2018 that runs ton
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Reduced registration duty on property paid for by bank or electronic means (2027 finance law)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[LOI DE FINANCES 2027 DE LA REPUBLIQUE DU CAMEROUN](https://www.dgb.cm/wp-content/uploads/2026/12/LOI-DE-FINANCES-2027-DE-LA-REPUBLIQUE-DU-CAMEROUN.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 24 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Loi de finances 2027 au Cameroun : voici les 12 mesures phares qui impactent votre quotidien](https://actucameroun.com/2026/12/30/loi-de-finances-2027-au-cameroun-voici-les-12-mesures-phares-qui-impactent-votre-quotidien/)** — Actu Cameroun, 30 December 2026
+
+Summarised under [Data protection](#data-protection).
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -1252,7 +1460,7 @@ Cameroon's finance ministry has collected 580,856 birth certificates of an expec
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">FICOBA file of bank, payment and electronic-money accounts (draft 2027 finance law, article L 48 quinquies)</p>
+<p class="monthly-story__name">FICOBA file of bank, payment and electronic-money accounts (2027 finance law, article L 48 quinquies)</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
@@ -1281,6 +1489,14 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[1% tax on cash: the State is pushing payments into channels it does not control](https://obs-cc.org/en/cash-tax-1-percent-payment-sovereignty-cameroon/)** — Obs-cc, 13 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[LOI DE FINANCES 2027 DE LA REPUBLIQUE DU CAMEROUN](https://www.dgb.cm/wp-content/uploads/2026/12/LOI-DE-FINANCES-2027-DE-LA-REPUBLIQUE-DU-CAMEROUN.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 24 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
 
@@ -1407,6 +1623,20 @@ A notice dated 14 December 2026 shows Cameroon's transport ministry has awarded 
 **[Cameroon Awards CFA 142 Million Contract for New Road Transport Licensing System](https://www.businessincameroon.com/public-management/1812-17422-cameroon-awards-cfa-142-million-contract-for-new-road-transport-licensing-system)** — Business in Cameroon, 18 December 2026
 
 Cameroon awarded Douala firm SERVOO a CFA 142.4 million contract to build a licensing system for road transport operators and vehicles. The award notice, dated 14 December 2026, allows 12 months. The work falls under the Douala–N'Djamena corridor project.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic invoicing and real-time taxation system</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[LOI DE FINANCES 2027 DE LA REPUBLIQUE DU CAMEROUN](https://www.dgb.cm/wp-content/uploads/2026/12/LOI-DE-FINANCES-2027-DE-LA-REPUBLIQUE-DU-CAMEROUN.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 24 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -1575,6 +1805,28 @@ Innovendi signed a protocol with Vietnam's Viettel High Tech on 11 December 2026
 **[UNDP announces third cohort of the SDG Blockchain Accelerator](https://innovation.eurasia.undp.org/undp-announces-third-cohort-of-the-sdg-blockchain-accelerator/)** — UNDP Innovation for Development, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerator. The teams work on payments, digital identity, supply-chain traceability, data privacy, and AI and decentralised cloud. Projects include a programme tracker for 22 municipalities with the UN Joint Office in Cabo Verde and a privacy-preserving AI training pilot in Kenya. Pilots run from December 2026 to June 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tax incentives for innovative start-ups</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[LOI DE FINANCES 2027 DE LA REPUBLIQUE DU CAMEROUN](https://www.dgb.cm/wp-content/uploads/2026/12/LOI-DE-FINANCES-2027-DE-LA-REPUBLIQUE-DU-CAMEROUN.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 24 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Loi de finances 2027 au Cameroun : voici les 12 mesures phares qui impactent votre quotidien](https://actucameroun.com/2026/12/30/loi-de-finances-2027-au-cameroun-voici-les-12-mesures-phares-qui-impactent-votre-quotidien/)** — Actu Cameroun, 30 December 2026
+
+Summarised under [Data protection](#data-protection).
 
 </div>
 

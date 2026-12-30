@@ -3,9 +3,9 @@ title: South Africa — News, Nov – Dec 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 place: ZAF
-ledger_rows: 208
+ledger_rows: 212
 not_held: 14
-record: 9bdcb55ae682
+record: 16f24bbdd3c4
 ---
 
 # News, Nov – Dec 2026
@@ -2302,6 +2302,20 @@ African Bank restored PayShap on 29 December 2026 with temporary caps of R24,999
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">On-site card payment of municipal debt, Johannesburg (Operation Buya Mthetho)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Johannesburg mayor’s debt crackdown comes with a payment terminal](https://techcabal.com/2026/12/30/johannesburg-speedpoint-debt-collection/)** — TechCabal, 30 December 2026
+
+Card terminals at debtors' premises in a drive against R78bn of municipal debt; R100m weekly collection target.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -2646,6 +2660,20 @@ Germany's development ministry reports a commitment of US$30,763 for a Hamburg p
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Gauteng roads department and Microsoft road safety partnership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Microsoft joins Gauteng road safety drive](https://www.itweb.co.za/article/microsoft-joins-gauteng-road-safety-drive/JN1gP7OANYnqjL6m)** — ITWeb South Africa, 30 December 2026
+
+Exploratory road-safety tie-up; no technologies, timeline or budget disclosed.
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -2962,6 +2990,20 @@ Summarised under [AI](#ai).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Anti-Corruption Tracker Information System (ACTis)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI Tool Takes Aim at Corruption in South Africa](https://adf-magazine.com/2026/12/ai-tool-takes-aim-at-corruption-in-south-africa/)** — Africa Defense Forum, 29 December 2026
+
+AI tracker from ISS has yielded 60 institutional reports, shared with the Auditor-General and used by the SIU.
+
+</div>
+
+</div>
+
 ### ICT Industry
 
 <div class="monthly-story" markdown="1">
@@ -3005,6 +3047,14 @@ ITWeb reported on 16 November 2026 that MTN Group and Telkom have entered discus
 **[Telkom SA SOC Limited - Cautionary Announcement: Discussions between Telkom and MTN Group Limited](https://www.businessday.co.za/sens/566318/)** — Telkom SA SOC Limited (JSE SENS), 16 November 2026
 
 Telkom SA issued a cautionary announcement on 16 November 2026 telling shareholders it had entered discussions with MTN Group after an approach by MTN. If they succeed, MTN would offer for all of Telkom's shares, with cash consideration and a share alternative contemplated. Terms are subject to negotiation, discussions are at an early stage and no transaction is certain.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Telkom, MTN takeover discussions remain ongoing](https://www.itweb.co.za/article/telkom-mtn-takeover-discussions-remain-ongoing/xA9PO7NEBZRvo4J8)** — ITWeb South Africa, 30 December 2026
+
+JSE cautionary renewed 30 December: no offer value or timetable for MTN's possible bid.
 
 </div>
 
@@ -3555,6 +3605,20 @@ An Opera survey of its own users found 38% of South African respondents had been
 **[Jobjack facilitates 65 000 hires as platform scales](https://www.itweb.co.za/article/jobjack-facilitates-65-000-hires-as-platform-scales/mQwkoM6YxKZ73r9A)** — ITWeb South Africa, 18 December 2026
 
 Jobjack, a South African recruitment platform, reports more than 5.5 million registered job seekers and over 65,000 hires. These are the company's own figures, reported on 18 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SASSA grant reviews</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Stricter Sassa verification sees agency shedding grant recipients](https://www.ewn.co.za/2026/12/29/stricter-sassa-verification-sees-agency-shedding-grant-recipients)** — Eyewitness News, 29 December 2026
+
+920,000 fewer child support grants in 2.5 years; SASSA cross-checks SARS, UIF and Home Affairs and flags deposits.
 
 </div>
 

@@ -3,9 +3,9 @@ title: Nigeria — News, Nov – Dec 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 place: NGA
-ledger_rows: 274
+ledger_rows: 285
 not_held: 7
-record: 08f8dd850513
+record: 3d57540be36e
 ---
 
 # News, Nov – Dec 2026
@@ -119,6 +119,42 @@ KOICA handed Nigeria's e-Government Master Plan 2.0 for 2026 to 2030 to the comm
 **[Nigeria Approves 42 Digital Economy Policy Proposals](https://von.gov.ng/nigeria-approves-42-digital-economy-policy-proposals/)** — Voice of Nigeria, 19 December 2026
 
 Nigeria's national council on communications and digital economy approved e-Government Master Plan 2.0 for 2026–2030 in December 2026. It was one of 42 memoranda, which also adopted a sector cyber resilience framework.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ADC Green Book manifesto 2027-2031: digital economy pledges</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Green Book: Manifesto of the African Democratic Congress (ADC), 2027-2031](https://adc.org.ng/assets/documents/the-green-book-adc-manifesto.pdf)** — African Democratic Congress, 8 December 2026
+
+ADC's 2027-2031 manifesto, with digital economy, data systems and governance pledges.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tinubu, Obi, and Atiku pitch rival visions for Nigerian tech](https://techcabal.com/2026/12/30/tinubu-obi-atiku-election-tech-policies/)** — TechCabal, 30 December 2026
+
+Manifestos compared: fibre and digitised government, outcome-tested skills spending, or energy relief and credit.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NDC plan for government 2027-2031: eight digital commitments</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Obi–Kwankwaso plan for government, 2027–2031](https://peterobi.online/manifesto/ndc-manifesto-2027-2031.pdf)** — Nigeria Democratic Congress, 8 December 2026
+
+NDC's Obi-Kwankwaso manifesto: twelve pillars including technology and the digital economy.
 
 </div>
 
@@ -686,6 +722,22 @@ Nigeria's customs chief announced that Nigeria, Benin and Cameroon would sign a 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria’s Non-Oil Export Expansion Push and Economic Benefits of Cameroon, Benin Republic Smart Border Management Pact](https://guardian.ng/opinion/nigerias-non-oil-export-expansion-push-and-economic-benefits-of-cameroon-benin-republic-smart-border-management-pact)** — The Guardian Nigeria, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
+
+Opinion: Nigeria-Cameroon-Benin smart border pact could cut trade costs through data exchange.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Customs plans one-stop border post with Cameroon in Q1 2027](https://www.vanguardngr.com/2026/12/customs-plans-one-stop-border-post-with-cameroon-in-q1-2027/)** — Vanguard, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
+
+Single declaration at the border; systems integration with Cameroon under way, launch targeted Q1 2027.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1194,6 +1246,14 @@ The link between Digital Realty's Medallion data centre and Equinix in Lagos has
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Fastly joins IXPN Lagos with two 100G peering ports](https://tech.africa/fastly-ixpn-lagos/)** — tech.africa, 29 December 2026
+
+Fastly joins Lagos internet exchange with two 100G ports; 147 networks hold 8,075 Gbps of capacity.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1303,6 +1363,14 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[MTN Nigeria to pay $540 million for MAFAB’s spectrum](https://techcabal.com/2026/12/28/mtn-nigeria-acquires-mafab-spectrum/)** — TechCabal, 28 December 2026
 
 MTN Nigeria says the telecoms regulator has given final approval for it to take over Mafab Communications' 2.1GHz and 3.5GHz spectrum. MTN will pay up to ₦754 billion across 2026 and 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Airtel gets NCC approval to acquire ntel spectrum](https://punchng.com/airtel-gets-ncc-approval-to-acquire-mtel-spectrum/)** — Punch, 30 December 2026
+
+Final NCC approval for Airtel to take 20MHz of ntel spectrum; provisional 3.5GHz licence extension.
 
 </div>
 
@@ -1532,6 +1600,14 @@ Nigeria's communications regulator has approved MTN Nigeria's purchase of Mafab 
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Airtel gets NCC approval to acquire ntel spectrum](https://punchng.com/airtel-gets-ncc-approval-to-acquire-mtel-spectrum/)** — Punch, 30 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1679,6 +1755,20 @@ Hazon Technologies unveiled FlexMobile, a virtual mobile network, in Lagos on 23
 **[Network Sharing Between African Telecoms: A Win for Coverage or a Competition Risk?](https://techtrends.africa/network-sharing-between-african-telecoms/)** — TechTrends Africa, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 A TechTrends Africa analysis says shared networks between African operators can widen rural coverage but may concentrate market power. It argues for conditions on wholesale access and coverage.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Licensed ISP market</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[How Starlink went from 11,000 subscribers to Nigeria’s biggest ISP in three years](https://techcabal.com/2026/12/30/ncc-data-starlink-tops-nigeria-isp-market/)** — TechCabal, 30 December 2026
+
+108,072 subscribers in Q3 2026, about 26% of ISPs; NCC revised Spectranet's Q2 count down by 24,529.
 
 </div>
 
@@ -2034,6 +2124,20 @@ Sumsub's 2026-2027 fraud report records a 1,205% rise in deepfake activity in Al
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central bank Cybersecurity Self-Assessment Tool (CSAT)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigerian banks, fintechs lose billions as AI-powered cyberattacks rise](https://nairametrics.com/2026/12/29/nigerian-banks-fintechs-lose-billions-as-ai-powered-cyberattacks-rise/)** — Nairametrics, 29 December 2026
+
+Industry estimate: over $3m taken from Nigerian fintechs since September; weak KYC blamed alongside AI.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -2152,6 +2256,34 @@ Nigeria plans to launch a National Poverty Intelligence Lab in January 2027. It 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Seme-Krake customs data exchange with Benin</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Nigeria’s Non-Oil Export Expansion Push and Economic Benefits of Cameroon, Benin Republic Smart Border Management Pact](https://guardian.ng/opinion/nigerias-non-oil-export-expansion-push-and-economic-benefits-of-cameroon-benin-republic-smart-border-management-pact)** — The Guardian Nigeria, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mfum-Ekok Border Modernisation Initiative</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Customs plans one-stop border post with Cameroon in Q1 2027](https://www.vanguardngr.com/2026/12/customs-plans-one-stop-border-post-with-cameroon-in-q1-2027/)** — Vanguard, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
 ### Digital Identity and CRVS
 
 <div class="monthly-story" markdown="1">
@@ -2185,6 +2317,14 @@ Nigeria's aviation ministry unveiled the V-Pass facial-verification system, link
 **[NITDA to write FAAN over v-Pass implementation](https://www.vanguardngr.com/2026/12/nitda-to-write-faan-over-v-pass-implementation/)** — Vanguard, 9 December 2026
 
 Nigeria's IT agency, NITDA, said the airports authority had not sought required IT clearance for its V-Pass biometric boarding system. NITDA will write to the authority for details. Airlines must comply by 31 December 2026, after which domestic passengers need a valid national identity number.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[FAAN Introduces Mandatory Biometric Verification, Including Facial Recognition, For Domestic Air Passengers In Nigeria From January 1](https://saharareporters.com/2026/12/30/faan-introduces-mandatory-biometric-verification-including-facial-recognition-domestic)** — Sahara Reporters, 30 December 2026
+
+FAAN FAQ: airlines get last six NIN digits only; watch-listed passengers flagged to security agencies.
 
 </div>
 
@@ -3858,6 +3998,34 @@ Blaaiz, a fintech founded by Nigerians, said it has bought Knit, a Toronto stabl
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lagos Life browser game</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[2026 in Review: The Investments, Policies and Innovations Reshaping Nigeria’s Digital Economy](https://guardian.ng/business-services/2026-in-review-the-investments-policies-and-innovations-reshaping-nigerias-digital-economy/)** — The Guardian Nigeria, 28 December 2026
+
+Year review argues Nigeria's digital economy question is shifting from access to economic value.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Wellahealth app-based micro-insurance</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[How Wellahealth turned ₦500 health insurance into a profitable business in 2026](https://techcabal.com/2026/12/30/wellahealth-2026-profitable/)** — TechCabal, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Embedded micro-insurance from N500 a month nears parity with HMO work; Kenya launch planned Q1 2027.
+
+</div>
+
+</div>
+
 ### Innovation ecosystem
 
 <div class="monthly-story" markdown="1">
@@ -4018,6 +4186,20 @@ Nigerian clean energy platform Synafare has announced a move into electric mobil
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Startup funding raised</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[2026 in Review: The Investments, Policies and Innovations Reshaping Nigeria’s Digital Economy](https://guardian.ng/business-services/2026-in-review-the-investments-policies-and-innovations-reshaping-nigerias-digital-economy/)** — The Guardian Nigeria, 28 December 2026
+
+Summarised under [ICT Industry](#ict-industry).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Nigeria Startup Act 2022</p>
 
 <div class="bulletin-item" markdown="1">
@@ -4139,6 +4321,14 @@ Nigeria opened applications on 11 November 2026 for about ₦4 billion of outcom
 **[FG, Google announce 100,000 AI, tech scholarships under 3MTT from January 2027](https://nairametrics.com/2026/12/14/fg-google-announce-100000-ai-tech-scholarships-under-3mtt-from-january-2027/)** — Nairametrics, 14 December 2026
 
 Nigeria's communications ministry and Google announced 100,000 funded Google Career Certificate scholarships under the 3MTT programme. Distribution starts in January 2027.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Tinubu, Obi, and Atiku pitch rival visions for Nigerian tech](https://techcabal.com/2026/12/30/tinubu-obi-atiku-election-tech-policies/)** — TechCabal, 30 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -4506,6 +4696,20 @@ Sightsavers announced a four-and-a-half-year programme to give digital and entre
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SCCWI Digital Skills and Innovation Training Centre, Lagos</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lagos: Over 500 disadvantaged children to benefit from upgraded digital skills centre](https://tribuneonlineng.com/lagos-over-500-disadvantaged-children-to-benefit-from-upgraded-digital-skills-centre/)** — Tribune Online, 30 December 2026
+
+Sterling Bank-backed fundraiser for new laptops and ICT and AI instructors at a Lagos children's charity.
+
+</div>
+
+</div>
+
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
@@ -4565,6 +4769,20 @@ The Central Bank of Nigeria is moving its Sub-National Fiscal Survey of the 36 s
 **[CBN: Weak States’ Fiscal Data Undermine Inflation Fight](https://www.thisdaylive.com/2026/12/15/cbn-weak-states-fiscal-data-undermine-inflation-fight/)** — ThisDay, 15 December 2026
 
 The Central Bank of Nigeria expects its digital survey of subnational finances to be operational in the first quarter of 2027. Some preparations are still outstanding. It has engaged all 36 states, the capital territory and 774 local governments and councils.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telecoms contribution to GDP</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Tinubu, Obi, and Atiku pitch rival visions for Nigerian tech](https://techcabal.com/2026/12/30/tinubu-obi-atiku-election-tech-policies/)** — TechCabal, 30 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -4641,6 +4859,14 @@ Nigeria's communications regulator lists the licensed ground segment operators f
 **[Internet Service Provider Data](https://www.ncc.gov.ng/market-data-reports/internet-service-provider-data)** — Nigerian Communications Commission, 13 November 2026
 
 Nigeria's communications regulator lists subscribers for each internet service provider. For the second quarter of 2026, Spectranet shows 111,384 and Starlink 98,642. The page also carries third quarter 2026 fibre figures, led by MTN with 242,916.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[How Starlink went from 11,000 subscribers to Nigeria’s biggest ISP in three years](https://techcabal.com/2026/12/30/ncc-data-starlink-tops-nigeria-isp-market/)** — TechCabal, 30 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 

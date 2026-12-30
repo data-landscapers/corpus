@@ -3,9 +3,9 @@ title: Tanzania — News, Nov – Dec 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 place: TZA
-ledger_rows: 107
-not_held: 2
-record: e501ee3df0cd
+ledger_rows: 113
+not_held: 1
+record: df908274be1e
 ---
 
 # News, Nov – Dec 2026
@@ -492,13 +492,35 @@ KCB Group said on 22 December 2026 that it had completed the purchase of a minor
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Active mobile subscriptions and penetration</p>
+<p class="monthly-story__name">5G deployment</p>
 
 <div class="bulletin-item" markdown="1">
 
 **[TCRA Communications Sector Performance Report, Quarter ending September 2026](https://www.tcra.go.tz/tovuti/2026/mamlaka-website/documents/quarterly-statistics/Communications_Sector_performance_report_September_17112026_c2a82b1dd3.pdf)** — Tanzania Communications Regulatory Authority, 13 November 2026
 
 Tanzania's communications regulator (TCRA) reported 123.2 million telecom subscriptions in the quarter to September 2026, up 5.35%. Internet subscriptions rose to 64.7 million and mobile money accounts to 93.9 million. Reported fraud attempts rose 7.81% from the June quarter, to 7,907.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tanzania’s 2026 tech breakthroughs: $90 million startup funding, first satellite and AI push](https://www.thecitizen.co.tz/tanzania/news/national/tech-investments-that-reshaped-tanzania-s-digital-space-in-2026-11264020)** — The Citizen (Tanzania), 30 December 2026
+
+Year review: about $90m startup funding by October 2026; TanSat-1; Roscosmos deal; Sh39bn for data centre.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Active mobile subscriptions and penetration</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[TCRA Communications Sector Performance Report, Quarter ending September 2026](https://www.tcra.go.tz/tovuti/2026/mamlaka-website/documents/quarterly-statistics/Communications_Sector_performance_report_September_17112026_c2a82b1dd3.pdf)** — Tanzania Communications Regulatory Authority, 13 November 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
@@ -1643,8 +1665,26 @@ Summarised under [Registries](#registries).
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
+<a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#rural-digital-data-capture">Rural digital data capture</a>
 </nav>
+
+### Digitalisation of sub-national government
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">TAUSI local-government revenue collection system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt deploys AI to improve parking fee accuracy](https://dailynews.co.tz/govt-deploys-ai-to-improve-parking-fee-accuracy/)** — Daily News (Tanzania), 29 December 2026
+
+AI checks vehicle registration numbers in TAUSI council system so parking charges match vehicle class.
+
+</div>
+
+</div>
 
 ### Rural digital data capture
 
@@ -1794,6 +1834,20 @@ Tanzania's land transport regulator said in December 2026 that new regulations w
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EDLENS AI lesson-planning tool</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[How AI helps Tanga teachers spend less time preparing lessons](https://www.thecitizen.co.tz/tanzania/supplement/how-ai-helps-tanga-teachers-spend-less-time-preparing-lessons-11262704)** — The Citizen (Tanzania), 28 December 2026
+
+EDLENS AI lesson-planning tool piloted in about eight Tanga schools; 360 teachers registered.
+
+</div>
+
+</div>
+
 ### ICT Industry
 
 <div class="monthly-story" markdown="1">
@@ -1849,6 +1903,20 @@ Tanzania's science commission and South Korea's Incheon Innovation Cluster are p
 **[App mpya kuwaunganisha wadau wa mazingira](https://www.mwananchi.co.tz/mw/habari/biashara/app-mpya-kuwaunganisha-wadau-wa-mazingira-11258852)** — Mwananchi, 23 December 2026
 
 Young environmental campaigners launched the Climate Pamoja app in Dar es Salaam to share information on climate meetings and decisions. UNDP and the Norwegian embassy funded it.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Startup investment in 2026</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Tanzania’s 2026 tech breakthroughs: $90 million startup funding, first satellite and AI push](https://www.thecitizen.co.tz/tanzania/news/national/tech-investments-that-reshaped-tanzania-s-digital-space-in-2026-11264020)** — The Citizen (Tanzania), 30 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
@@ -2034,6 +2102,8 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
 <a href="#national-statistics">National statistics</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geospatial-data">Geospatial data</a>
 </nav>
 
 ### National statistics
@@ -2047,6 +2117,36 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 **[Zanzibar launches five-year plan to use data to tackle development challenges](https://www.thecitizen.co.tz/tanzania/zanzibar/zanzibar-launches-five-year-plan-to-use-data-to-tackle-development-challenges-11245820)** — The Citizen, 10 December 2026
 
 Zanzibar's statistics office renewed a five-year partnership with ZRCP on 10 December 2026 to apply official statistics to policy. The digital economy and e-commerce are among five priority areas.
+
+</div>
+
+</div>
+
+### Geospatial data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Earth-observation satellite with Russia</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Tanzania’s 2026 tech breakthroughs: $90 million startup funding, first satellite and AI push](https://www.thecitizen.co.tz/tanzania/news/national/tech-investments-that-reshaped-tanzania-s-digital-space-in-2026-11264020)** — The Citizen (Tanzania), 30 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Educational cubesat (TanSat-1)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Tanzania’s 2026 tech breakthroughs: $90 million startup funding, first satellite and AI push](https://www.thecitizen.co.tz/tanzania/news/national/tech-investments-that-reshaped-tanzania-s-digital-space-in-2026-11264020)** — The Citizen (Tanzania), 30 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
