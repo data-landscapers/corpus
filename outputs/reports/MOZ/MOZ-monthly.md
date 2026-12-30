@@ -3,9 +3,9 @@ title: Mozambique — News, Nov – Dec 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 place: MOZ
-ledger_rows: 91
+ledger_rows: 96
 not_held: 13
-record: 7ce1200a92af
+record: fba2f30a0204
 ---
 
 # News, Nov – Dec 2026
@@ -329,6 +329,20 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[Conselho Consultivo do INTIC destaca avanços na regulação e desenvolvimento digital](https://intic.gov.mz/conselho-consultivo-do-intic-destaca-avancos-na-regulacao-e-desenvolvimento-digital/)** — INTIC, 23 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Collaborative Financing (crowdfunding) Law</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Chapo promulga Lei do Financiamento Colaborativo](https://opais.co.mz/chapo-promulga-lei-do-financiamento-colaborativo/)** — O País, 30 December 2026
+
+Crowdfunding law promulgated 30 December 2026: digital platforms, investor protection, MSME access to capital.
 
 </div>
 
@@ -848,6 +862,20 @@ Mozambique's Registries and Notary Services portal now issues criminal record ce
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Malawi–Mozambique electronic border pass</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Malawi Immigration Chief Admits Passport Backlog Will Run Into 2027](https://allafrica.com/stories/202612290041.html)** — AllAfrica (Nyasa Times), 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a>
+
+Passport backlog target slips to December 2027; migration data system still not at all 14 formations.
+
+</div>
+
+</div>
+
 ### Digital Payments and Fintech
 
 <div class="monthly-story" markdown="1">
@@ -1039,6 +1067,20 @@ Mozambique's government and UNICEF reviewed integrated social services in two Za
 **[Government of Mozambique and UNICEF strengthen integrated social services in Zambézia](https://www.unicef.org/mozambique/en/stories/government-mozambique-and-unicef-strengthen-integrated-social-services-zamb%C3%A9zia)** — UNICEF Mozambique, 16 December 2026
 
 Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Biodiversity Information, Data and Monitoring Platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[BIOFIN: Mozambique advances biodiversity integration into national planning and budgeting](https://www.undp.org/mozambique/news/biofin-mozambique-advances-biodiversity-integration-national-planning-and-budgeting)** — UNDP Mozambique, 30 December 2026
+
+Biodiversity data and monitoring platform and results-based budgeting guidelines validated in Maputo, December 2026.
 
 </div>
 
@@ -1619,6 +1661,34 @@ Movitel in Mozambique switched off automatic package renewal for affected custom
 **[Levantamento Nacional Vai Identificar Desigualdades No Acesso Às Tic’S E Orientar Políticas De Inclusão Digital](https://intic.gov.mz/levantamento-nacional-vai-identificar-desigualdades-no-acesso-as-tics-e-orientar-politicas-de-inclusao-digital/)** — INTIC (Mozambique), 30 November 2026
 
 INTIC took part in the formal kick-off of Mozambique's national household and individual ICT survey, reported on 30 November 2026. The national statistics institute INE, the regulator INCM and PADIM are also involved. The sample is estimated at 4,844 households and up to 9,688 individuals, interviewed by tablet. Expected outputs are a validated dataset, an indicator matrix and an analytical report.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Family Budget Survey 2025 (IOF)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Moçambique procura solução para défice financeiro de 40% do censo de 2027](https://www.rtp.pt/noticias/economia/mocambique-procura-solucao-para-defice-financeiro-de-40-do-censo-de-2027_n1783261)** — RTP (Lusa), 4 December 2026
+
+40% of the US$110m digital census still unfunded in December 2026; over 110,000 tablets due.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fifth General Population and Housing Census</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Moçambique procura solução para défice financeiro de 40% do censo de 2027](https://www.rtp.pt/noticias/economia/mocambique-procura-solucao-para-defice-financeiro-de-40-do-censo-de-2027_n1783261)** — RTP (Lusa), 4 December 2026
+
+Summarised under [National statistics](#national-statistics).
 
 </div>
 
