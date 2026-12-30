@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: TZA
 ledger_rows: 113
 not_held: 1
-record: df908274be1e
+record: b175b0515217
 ---
 
 # News, Nov – Dec 2026
@@ -506,7 +506,7 @@ Tanzania's communications regulator (TCRA) reported 123.2 million telecom subscr
 
 **[Tanzania’s 2026 tech breakthroughs: $90 million startup funding, first satellite and AI push](https://www.thecitizen.co.tz/tanzania/news/national/tech-investments-that-reshaped-tanzania-s-digital-space-in-2026-11264020)** — The Citizen (Tanzania), 30 December 2026
 
-Year review: about $90m startup funding by October 2026; TanSat-1; Roscosmos deal; Sh39bn for data centre.
+A year-end review lists Tanzania's 2026 technology developments, including $90 million in startup funding and work on a first satellite, TanSat-1. In October 2026 the government also signed a space cooperation agreement with Russia. Affordability, device access and local expertise remain challenges.
 
 </div>
 
@@ -1680,7 +1680,7 @@ Summarised under [Registries](#registries).
 
 **[Govt deploys AI to improve parking fee accuracy](https://dailynews.co.tz/govt-deploys-ai-to-improve-parking-fee-accuracy/)** — Daily News (Tanzania), 29 December 2026
 
-AI checks vehicle registration numbers in TAUSI council system so parking charges match vehicle class.
+Tanzania's local government ministry said in December 2026 that it uses artificial intelligence to check vehicle registration numbers in its TAUSI council system. The aim is to charge parking fees that match the vehicle category.
 
 </div>
 
@@ -1842,7 +1842,7 @@ Tanzania's land transport regulator said in December 2026 that new regulations w
 
 **[How AI helps Tanga teachers spend less time preparing lessons](https://www.thecitizen.co.tz/tanzania/supplement/how-ai-helps-tanga-teachers-spend-less-time-preparing-lessons-11262704)** — The Citizen (Tanzania), 28 December 2026
 
-EDLENS AI lesson-planning tool piloted in about eight Tanga schools; 360 teachers registered.
+EDLENS AI, a locally built lesson planning tool, was reported in December 2026 as being piloted in about eight schools in Tanga, Tanzania. About 360 teachers had registered, though registration does not show regular use.
 
 </div>
 

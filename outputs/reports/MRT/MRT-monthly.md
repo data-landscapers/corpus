@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: MRT
 ledger_rows: 59
 not_held: 2
-record: 9f3dbdea6063
+record: 4e7943e240ad
 ---
 
 # News, Nov – Dec 2026
@@ -178,7 +178,7 @@ GovStack reported on 9 November 2026 on two years of work with Mauritania, ITU, 
 
 **[Mauritanie : renforcer l'intégrité, la transparence et l'inclusion des processus électoraux](https://www.undp.org/fr/mauritania/actualites/mauritanie-renforcer-lintegrite-la-transparence-et-linclusion-des-processus-electoraux)** — UNDP, 28 December 2026
 
-December workshops moot a platform to coordinate against electoral disinformation and an inclusion roadmap.
+Mauritania's electoral commission held three workshops on disinformation and inclusion in December 2026. Participants discussed a platform to coordinate responses to electoral disinformation. They also discussed wider participation by women, young people and disabled people.
 
 </div>
 
@@ -560,7 +560,7 @@ Summarised under [New investments](#new-investments).
 
 **[Laagoud : un nouveau service permettant d'effectuer des transactions numériques dans le secteur immobilier en Mauritanie](https://fr.saharamedias.net/laagoud-un-nouveau-service-permettant-deffectuer-des-transactions-numeriques-dans-le-secteur-immobilier-en-mauritanie/)** — Sahara Médias, 30 December 2026
 
-Ten online property services launched on Khidmaty; all wilayas due by end-2027, full territory by end-2028.
+Mauritania has launched Laagoud, a set of ten digital property services on the Khidmaty portal. The services are to reach all wilayas by the end of 2027 and the whole territory by the end of 2028.
 
 </div>
 
@@ -648,7 +648,7 @@ Mauritania's inland fisheries agency presented an upgraded SIGAR data platform o
 
 **[Amboud… distribution de tablettes pour renforcer les capacités numériques de 83 coopératives de pêche intérieure.](https://tawari.info/article/22643?lang=fr)** — Tawari.info, 29 December 2026
 
-83 inland fishing cooperatives get tablets and training to record activity data, with UNDP support.
+Mauritania's inland fisheries agency arranged tablets and training for 83 fishing cooperatives at a workshop on 28 and 29 December 2026. The UNDP-backed effort aims to have cooperatives record data on their activity for sector statistics.
 
 </div>
 
@@ -820,7 +820,7 @@ Mauritania's medical order opened an online voting platform tied to the Houwiyet
 
 **[منصة «كتاب» تنضم إلى بوابة «خِدماتي»: البريد الإداري في متناول الموظفين عبر الهاتف](https://mtnima.gov.mr/?p=12999)** — Ministère de la Transformation numérique et de la Modernisation de l'Administration (Mauritanie), 29 December 2026
 
-Officials in connected administrations can now handle official mail by phone through Khidmaty.
+Mauritania's digital transformation ministry added Kitab, its electronic official-mail platform, to the Khidmaty public services portal in December 2026. Officials in connected administrations can now read and process correspondence on their phones.
 
 </div>
 
@@ -828,7 +828,7 @@ Officials in connected administrations can now handle official mail by phone thr
 
 **[«كتاب» خدمة جديدة تتيح وصول الموظفين للبريد الإداري عن بعد](https://tawari.info/article/22747)** — Tawari, 30 December 2026
 
-Civil servants can now handle official mail remotely by phone through the Khidmati national portal.
+Mauritania's digital transformation ministry has opened Kitab, an electronic platform for administrative mail, through the Khidmati services portal. Civil servants on the platform can read and process correspondence remotely by smartphone.
 
 </div>
 
@@ -1072,7 +1072,7 @@ Mauritania's digital transformation ministry opened a GIZ-supported digital spac
 
 **[Ouverture d’un atelier de présentation des résultats définitifs de l’Enquête permanente sur les conditions de vie des ménages 2025-2026](https://ami.mr/fr/archives/305446)** — Agence mauritanienne d'information, 2 November 2026
 
-Definitive 2025-2026 household survey results put monetary poverty at 25.7%, down from 28.2% in 2019.
+Mauritania's statistics agency ANSADE has its final 2025-2026 household survey results. The economy minister said monetary poverty fell from 28.2% in 2019 to 25.7% in 2025. Extreme poverty fell from 12.8% to 11.2%.
 
 </div>
 

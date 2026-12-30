@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: ETH
 ledger_rows: 94
 not_held: 4
-record: 1ffc32507da4
+record: bf3372e0878e
 ---
 
 # News, Nov – Dec 2026
@@ -204,7 +204,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Ethiopia's Untested Rules for AI in Medical Care](https://shega.co/news/ethiopia-s-untested-rules-for-ai-in-medical-care)** — Shega, 28 December 2026
 
-No law on who audits AI diagnostics or answers for errors; 2022 device guideline leaves monitoring to maker.
+Shega reported in December 2026 that Ethiopia's use of AI medical tools is running ahead of its rules. No AI law says who must independently audit a diagnostic algorithm or who answers for its errors. The 2022 medical device guideline leaves monitoring after sale to the manufacturer.
 
 </div>
 
@@ -918,7 +918,7 @@ The ILO and the Ethiopian Horticulture Producer Exporters Association aim to mov
 
 **[ILO backs digital wage transition to empower Ethiopia’s horticulture workers](https://www.ilo.org/resource/news/ilo-backs-digital-wage-transition-empower-ethiopia%E2%80%99s-horticulture-workers)** — International Labour Organization, 29 December 2026
 
-Up to 10,000 horticulture workers could gain digital wages; payroll and finance providers consulted 10 Dec.
+The ILO says its digital wage initiative could reach up to 10,000 Ethiopian horticulture workers. At least half would be women. The figure depends on farm selection and baseline checks.
 
 </div>
 
@@ -982,7 +982,7 @@ Addis Ababa's Transport Bureau has directed all buses and taxis to accept digita
 
 **[በአዲስ አበባ ቀላል ባቡርን ጨምሮ ለሕዝብ ትራንስፖርት ስማርት የክፍያ ካርድ እየተዘጋጀ መሆኑ ተገለጸ](https://ethiopianreporter.com/162863/)** — Ethiopian Reporter, 30 December 2026
 
-One smart card planned for light rail and other public transport; no launch date, no digital-payment mandate yet.
+Addis Ababa's transport bureau said in December 2026 that it is preparing one smart card for public transport, including light rail. No launch date was given. Drivers and owners who refuse digital payment are not yet penalised.
 
 </div>
 

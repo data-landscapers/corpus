@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: DJI
 ledger_rows: 52
 not_held: 9
-record: 3bdf74bf82a3
+record: e2dead611c1a
 ---
 
 # News, Nov – Dec 2026
@@ -574,7 +574,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[Le chef de l’Etat préside les travaux de la 19e et ultime séance du Conseil des ministres de l'année 2026](https://adi.dj/public/index.php/article/139253)** — Agence Djiboutienne d’Information, 29 December 2026
 
-2027 public-body budgets list a hospital e-patient record, a university supercomputer and CNSS system upgrades.
+Djibouti's Council of Ministers took up 2027 budgets for public bodies at its last session of 2026. They include a computerised patient record at the university hospital and a supercomputer at the University of Djibouti. The social security fund CNSS is to modernise its information system.
 
 </div>
 

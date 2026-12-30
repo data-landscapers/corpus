@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: LBR
 ledger_rows: 62
 not_held: 6
-record: 1f3359ebf9b3
+record: 3406d5f232db
 ---
 
 # News, Nov – Dec 2026
@@ -928,7 +928,7 @@ Liberia's National Elections Commission launched a new website on 15 December 20
 
 **[Request for Expressions of Interest: Design, Development, Implementation and Support of a Supervisory Reporting System (CBL/EOI/02/2026)](https://cbl.org.lr/sites/default/files/documents/EOI%20for%20Consultancy%20or%20Firm%20Selection%20for%20the%20Design%2C%20Development%2C%20Implementation%20and%20Support%20of%20a%20Supervisory%20Reporting%20System.pdf)** — Central Bank of Liberia, 28 December 2026
 
-Bank returns platform with tamper-evident ledger and AI-assisted reporting; bids close 25 January 2027.
+The Central Bank of Liberia invited expressions of interest on 28 December 2026 for a system to receive and check bank supervisory returns. Banks would file through APIs, a portal or installed connectors. Submissions close on 25 January 2027.
 
 </div>
 
@@ -942,7 +942,7 @@ Bank returns platform with tamper-evident ledger and AI-assisted reporting; bids
 
 **[Liberia: LRA Targets U.S.$1.6b in 2027](https://allafrica.com/stories/202612300126.html)** — Liberian Observer via allAfrica, 30 December 2026
 
-LRA targets US$1.6bn for 2027 and asks for 5% of revenue to build new IT infrastructure.
+The Liberia Revenue Authority is targeting about US$1.6 billion in collections for 2027, its head said in December 2026. He said it has asked for 5% of revenue to build new IT infrastructure. Faster automation is among its priorities.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: BWA
 ledger_rows: 50
 not_held: 5
-record: 491d0c199399
+record: ecc05878b541
 ---
 
 # News, Nov – Dec 2026
@@ -368,7 +368,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[Mobile Money Leads Subscription Growth](https://na.co.bw/mobile-money-leads-subscription-growth/)** — News&All Botswana, 28 December 2026
 
-Statistics Botswana: 1.62m mobile money subscriptions in Q1 2026, up 30.5% year on year.
+Botswana had 1,623,422 mobile money subscriptions in the first quarter of 2026, up 30.5% on a year earlier. A Statistics Botswana brief also counted 4,676,518 mobile cellular and 3,490,588 internet subscriptions.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: MLI
 ledger_rows: 60
 not_held: 1
-record: effe780adbbd
+record: 40e783455fbe
 ---
 
 # News, Nov – Dec 2026
@@ -426,7 +426,7 @@ Mali's customs passed CFAF 1,000 billion in revenue on 30 November 2026. The ann
 
 **[Cybercriminalité : «.ml » convoité par de sites suspects](https://malijet.com/a_la_une_du_mali/313471-cybercriminalite-ml-convoite-par-de-sites-suspects.html)** — Malijet, 28 December 2026
 
-RayonGo counts 2,219 .ml addresses among suspect sites; Mali cybercrime unit logged 1,338 cases in 2025.
+The French firm RayonGo counted 2,219 addresses under Mali's .ml domain among 393,366 suspect ones, in a report dated 19 December 2026. Many imitated Facebook or WhatsApp. Mali's cybercrime unit logged 1,338 cases in 2025.
 
 </div>
 
@@ -596,7 +596,7 @@ Mali's fuel distributor NDC Energies has announced a partnership with Orange Mon
 
 **[Mali : SAMA Money propose une carte Visa virtuelle gratuite](https://malijet.com/actualite_economique_du_mali/313491-mali-sama-money-propose-une-carte-visa-virtuelle-gratuite.html)** — Malijet, 30 December 2026
 
-Free virtual Visa card issued in-app, activated from CFA 1,000, funded from the SAMA wallet.
+SAMA Money, a Malian fintech, is offering a free virtual Visa card for online purchases and subscriptions. Users request it in the company's app and activate it from 1,000 CFA francs.
 
 </div>
 

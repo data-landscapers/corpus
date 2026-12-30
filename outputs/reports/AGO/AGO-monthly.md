@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: AGO
 ledger_rows: 65
 not_held: 7
-record: 5d945870f2ec
+record: ad84d095888d
 ---
 
 # News, Nov – Dec 2026
@@ -316,7 +316,7 @@ BCS says it will open East-West and East-South fibre corridors in early 2027. It
 
 **[Adopção do IPv6 sobe para 18,7% e país mantém-se na 2.ª posição da SADC](https://pti.ao/adopcao-do-ipv6-sobe-para-187-e-pais-mantem-se-na-2-a-posicao-da-sadc/)** — Portal de TI, 30 December 2026
 
-Google data: 18.7% on 30 December, up from 16.88% in January; second in SADC behind Zimbabwe at 28.17%.
+Google data put Angola's IPv6 adoption at 18.7% on 30 December 2026, up from 16.88% in January. Angola ranks second in southern Africa, behind Zimbabwe at 28.17%.
 
 </div>
 
@@ -630,7 +630,7 @@ Angola's Council of Ministers approved rules for a beneficial ownership registry
 
 **[Ministério do Planeamento de Angola define prioridades para o último ano do PDN 2023–2027](https://sapo.pt/artigo/ministerio-do-planeamento-de-angola-define-prioridades-para-o-ultimo-ano-do-pdn-2023-2027-6b34082b4ecad1b7e5e5390d)** — SAPO (Record), 29 December 2026
 
-2027 priorities: review planning and statistics laws; SIIGPLAN and local monitoring system design under way.
+Angola's planning ministry listed revision of the planning and statistics system laws among its 2027 priorities, reported on 29 December 2026. It also said design had begun on the SIIGPLAN planning information system and the SIPAL local monitoring system.
 
 </div>
 
@@ -802,7 +802,7 @@ Angola has made Series I of its official gazette free to read and download onlin
 
 **[SILAC 2.0 permite licenciamento comercial 100% online](https://www.cipra.gov.ao/noticias/3365/governo/transformacao-digital/silac-20-permite-licenciamento-comercial-100-online)** — CIPRA, 14 December 2026
 
-SILAC 2.0: online commercial licensing, licence in one to five working days, real-time commercial register.
+Angola presented SILAC 2.0, a digital commercial licensing system, on 14 December 2026. It issues a single commercial licence with no expiry date, and registration and licensing are completed online.
 
 </div>
 
@@ -888,7 +888,7 @@ Novo Jornal reported on 26 November 2026 that Angola's President approved a dire
 
 **[OGE 2027 baixa para 1,7 mil milhões Kz verba destinada à inovação e transferência de tecnologia](https://pti.ao/oge-2027-baixa-para-17-mil-milhoes-kz-verba-destinada-a-inovacao-e-transferencia-de-tecnologia/)** — Portal de TI, 29 December 2026
 
-Proposed 2027 innovation programme falls 74% to Kz 1.7bn; Angola ranks 136th of 139 on the 2026 innovation index.
+Angola's 2027 budget proposal gives the programme for innovation and technology transfer Kz 1.7 billion, against Kz 6.6 billion in 2026. Portal de TI reckoned the cut at 74% in December 2026.
 
 </div>
 

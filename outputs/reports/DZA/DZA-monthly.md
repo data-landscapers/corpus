@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: DZA
 ledger_rows: 102
 not_held: 6
-record: d9951e956052
+record: 9280e470141a
 ---
 
 # News, Nov – Dec 2026
@@ -614,7 +614,7 @@ Algeria's health minister told parliament the sector runs more than 45 digital p
 
 **[سيدي بلعباس: جامعة "جيلالي ليابس" وشركة "هواوي" تبحثان انجاز مركز بيانات متطور](https://news.radioalgerie.dz/ar/node/102707)** — Radio Algérienne, 30 December 2026
 
-University of Sidi Bel Abbes and Huawei Algeria discuss building a data centre; no deal or figure announced.
+The University of Sidi Bel Abbes and Huawei Algeria discussed plans for an advanced data centre in December 2026. It would serve research and the university's digital platforms. No agreement or cost was announced.
 
 </div>
 
@@ -968,7 +968,7 @@ Djezzy and Banque Nationale d'Algérie agreed to put payment terminals in Djezzy
 
 **[Chaib : le ministère des Affaires étrangères œuvre à concrétiser plusieurs projets pour mieux prendre en charge les préoccupations de la diaspora](https://news.radioalgerie.dz/fr/node/102633)** — Radio Algérienne, 29 December 2026
 
-Remote passport renewal live since June 2026; consulates to join civil register; diaspora bank accounts due Q1 2027.
+Algeria said in December 2026 that remote biometric passport renewal has run since June and about 170,000 apostille stickers have been issued since July. Consular posts still await connection to the civil status register. Remote bank accounts for nationals abroad are due in early 2027.
 
 </div>
 
@@ -1198,7 +1198,7 @@ Algeria's health ministry launched a national pregnancy follow-up record and the
 
 **[الصندوق الوطني للتأمينات الاجتماعية يعزز رقمنة تسيير ملفات المنازعات والشؤون القانونية](https://news.radioalgerie.dz/ar/node/102644)** — Radio Algérienne, 29 December 2026
 
-CNAS trains legal cells on a litigation case application ahead of rollout to all wilaya agencies.
+Algeria's social insurance fund for salaried workers, CNAS, began training staff in December 2026 on an application for managing litigation and legal files. General use across its wilaya agencies is to follow.
 
 </div>
 

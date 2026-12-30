@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: ZWE
 ledger_rows: 83
 not_held: 5
-record: bf6b9d5b216f
+record: 17906f0ca73c
 ---
 
 # News, Nov – Dec 2026
@@ -642,7 +642,7 @@ Bulawayo City Council is moving to link its systems with Zimbabwe's revenue auth
 
 **[Govt embraces digital clearance at ports of entry](https://www.heraldonline.co.zw/govt-embraces-digital-clearance-at-ports-of-entry/)** — The Herald (Zimbabwe), 29 December 2026
 
-Immigration moves Botswana border posts to online clearance, with Maitengwe the last to leave manual processing.
+Zimbabwe's immigration department said in December 2026 that it is preparing Maitengwe border post for online clearance. It is the last post on the Botswana border still processing travellers manually.
 
 </div>
 
@@ -894,7 +894,7 @@ Thirteen magistrates' courts in Harare and Bulawayo provinces will move to elect
 
 **[Dawn of new era: Courts go fully digital](https://www.heraldonline.co.zw/dawn-of-new-era-courts-go-fully-digital/)** — The Herald (Zimbabwe), 29 December 2026
 
-Physical court papers refused from midnight on 31 December as the last Harare and Bulawayo stations go electronic.
+Zimbabwe's courts will stop accepting paper filings at midnight on 31 December 2026. The electronic case system is being extended to the Harare and Bulawayo stations not yet on it. Court stations offer free internet hubs for people without access.
 
 </div>
 

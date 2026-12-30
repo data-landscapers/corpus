@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: SEN
 ledger_rows: 140
 not_held: 2
-record: a23d989d88af
+record: 1754131dcbeb
 ---
 
 # News, Nov – Dec 2026
@@ -330,7 +330,7 @@ Senegal's customs director general said on 23 December 2026 that its Gaindé sys
 
 **[Alpha Thiam veut faire du numérique un accélérateur de développement de la Culture](https://aps.sn/alpha-thiam-veut-faire-du-numerique-un-accelerateur-de-developpement-de-la-culture/)** — APS, 30 December 2026
 
-Culture minister says private-copying levy is before the Prime Minister, 18 years stalled on one decree.
+Senegal's culture minister said the private-copying levy is now before the Prime Minister, after a single decree held it up for 18 years. He spoke at a FIDAK trade fair day on digital technology in culture, crafts and tourism.
 
 </div>
 
@@ -1448,7 +1448,7 @@ Senegal's investment agency APIX has limited the first phase of online business 
 
 **[L’APIX lance une plateforme dématérialisée pour la création d’entreprises et la gestion des agréments](https://aps.sn/lapix-lance-une-plateforme-dematerialisee-pour-la-creation-dentreprises-et-la-gestion-des-agrements/)** — APS, 29 December 2026
 
-APIX launches online company creation and investment approval platforms; land one-stop window envisaged for 2027.
+Senegal's investment agency APIX launched two online platforms on 29 December 2026, for creating companies and for Investment Code approvals. Users no longer need to visit the agency. Its director said a land one-stop window is the next step.
 
 </div>
 
@@ -1456,7 +1456,7 @@ APIX launches online company creation and investment approval platforms; land on
 
 **[Senegal launches digital platforms to ease investment procedures](https://apanews.net/senegal-launches-digital-platforms-to-ease-investment-procedures/)** — APAnews, 30 December 2026
 
-APIX launches e-BCE and e-Agrement online platforms, live from 4 January 2027, Dakar first.
+Senegal's investment agency, APIX, launched online platforms for business registration and investment approval on 29 December 2026. Both operate from 4 January 2027, starting in Dakar and extending nationwide during 2027. The World Bank and African Development Bank are supporting them.
 
 </div>
 
@@ -1832,7 +1832,7 @@ Senegal's planning directorate has set up an online platform where ministries re
 
 **[Journée de la Région de Dakar à la FIDAK 2026 : Sous le signe de la digitalisation et de l’innovation](https://www.igfm.sn/Journee-de-la-region-de-dakar-a-la-fidak-2026-sous-le-signe-de-la-digitalisation-et-de-l-innovation)** — iGFM, 30 December 2026
 
-Dakar chamber of commerce says it has digitised truck weighing at the port and business formalities.
+The Dakar Chamber of Commerce says it has digitised truck weighing at the Port Autonome de Dakar. It reported this at the Dakar Region day of the FIDAK trade fair on 29 December 2026.
 
 </div>
 
@@ -2424,7 +2424,7 @@ Senegal's first cashew production survey in more than a decade has reached a pro
 
 **[Données inclusives : Le Sénégal veut enfin rendre visibles ceux que les statistiques oublient](https://senego.com/donnees-inclusives-le-senegal-veut-enfin-rendre-visibles-ceux-que-les-statistiques-oublient_2040540.html)** — Senego, 30 December 2026
 
-Dakar workshop drafts a second Inclusive Data Charter action plan for 2027-2029 after gaps in the first.
+Senegal began drafting a second Inclusive Data Charter plan, for 2027 to 2029. A Dakar workshop on 30 December 2026 took up the work. Officials had pointed to gaps in data availability, breakdown, sharing and use.
 
 </div>
 
@@ -2528,7 +2528,7 @@ Senegal's satellite programme, SenSat, opened a national workshop on 14 December
 
 **[NINKI-NANKA : la future constellation satellitaire sera conçue et exploitée par des ingénieurs sénégalais (coordonnateur)](https://aps.sn/ninki-nanka-la-future-constellation-satellitaire-sera-concue-et-exploitee-par-des-ingenieurs-senegalais-coordonnateur/)** — APS, 29 December 2026
 
-SenSat says Senegalese engineers will design, build and run Ninki-Nanka; data storage and sharing needs to be mapped.
+The coordinator of Senegal's space programme said in December 2026 that Senegalese will design, build and run the Ninki-Nanka satellites. Public bodies will first be asked what infrastructure they need to store, process and share the data.
 
 </div>
 
@@ -2536,7 +2536,7 @@ SenSat says Senegalese engineers will design, build and run Ninki-Nanka; data st
 
 **[Souveraineté spatiale : le Sénégal veut valoriser ses propres données satellitaires avec ”NINKI-NANKA”](https://aps.sn/souverainete-spatiale-le-senegal-veut-valoriser-ses-propres-donnees-satellitaires-avec-ninki-nanka/)** — APS, 29 December 2026
 
-Ninki-Nanka costed at about CFA 23.503 billion: 14 satellites, two by 2029, to turn Senegal from data buyer to seller.
+Senegal held a validation workshop on 29 December 2026 for Ninki-Nanka, a planned constellation of 14 Earth-observation satellites. The preliminary cost is 23.503 billion CFA francs, with the first two satellites due around 2029. The aim is to reduce reliance on foreign satellite data.
 
 </div>
 
@@ -2544,7 +2544,7 @@ Ninki-Nanka costed at about CFA 23.503 billion: 14 satellites, two by 2029, to t
 
 **[Senegal advances NINKI-NANKA satellite constellation project with institutional validation](https://techreviewafrica.com/news/9072/senegal-advances-ninki-nanka-satellite-constellation-project-with-institutional-validation)** — Tech Review Africa, 30 December 2026
 
-Senegal gives institutional validation to the NINKI-NANKA Earth-observation satellite constellation.
+Senegal gave institutional validation to the NINKI-NANKA satellite constellation project on 29 December 2026, after an earlier technical validation. The workshop reviewed the mission analysis, economic and financial effects and the operational roadmap.
 
 </div>
 
@@ -2572,7 +2572,7 @@ Summarised under [Geospatial data](#geospatial-data).
 
 **[Aliou Gori Diouf : “Nous voulons nous doter d’un centre d’intelligence environnementale”](https://aps.sn/aliou-gori-diouf-nous-voulons-nous-doter-centre-dintelligence-environnementale/)** — APS, 29 December 2026
 
-Environment ministry seeks a data centre of environmental intelligence to move Senegal from reaction to anticipation.
+Senegal's environment ministry said on 29 December 2026 that it wants an environmental intelligence centre. The centre would collect, analyse and pass on data about ecosystems and biodiversity. The goal is to anticipate problems before they occur.
 
 </div>
 

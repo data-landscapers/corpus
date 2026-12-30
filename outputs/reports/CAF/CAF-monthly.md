@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: CAF
 ledger_rows: 28
 not_held: 5
-record: 30bb433fbd38
+record: 28818e9d8098
 ---
 
 # News, Nov – Dec 2026
@@ -160,7 +160,7 @@ Cloudflare's annual Radar review reports that Starlink carried 46% of traffic in
 
 **[Centrafrique : Jean-Pierre MARA dénonce les failles de la politique numérique et l'absence de souveraineté technologique du pays](https://corbeaunews-centrafrique.org/telecommunications-centrafrique-souverainete-numerique/)** — Corbeau News Centrafrique, 29 December 2026
 
-Ex-MP's critique: no national data centre, .cf run from Amsterdam, SOCATEL in decline.
+Former MP Jean-Pierre Mara criticised the Central African Republic's digital policy. He says the .cf domain is run technically from Amsterdam. He also says there is no data centre and SOCATEL is failing.
 
 </div>
 
@@ -202,7 +202,7 @@ The Central African Republic held validation sessions in Bangui on 3 and 4 Decem
 
 **[Centrafrique : le ministre Évariste Ngamana finance 5 000 cartes d'identité pour les habitants de Carnot](https://www.alwihdainfo.com/centrafrique-le-ministre-evariste-ngamana-finance-5-000-cartes-didentite-pour-les-habitants-de-carnot/)** — Alwihda Info, 30 December 2026
 
-Minister of State says he will pay for 5,000 national ID cards for Carnot residents.
+Évariste Ngamana, a Central African Republic minister of state, announced in December 2026 that he will fund 5,000 identity cards in Carnot. A technical team from Bangui is to run the operation.
 
 </div>
 

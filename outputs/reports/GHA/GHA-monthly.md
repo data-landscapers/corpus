@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: GHA
 ledger_rows: 185
 not_held: 9
-record: 2eb6a472dcad
+record: c44f89d97c87
 ---
 
 # News, Nov – Dec 2026
@@ -138,7 +138,7 @@ Ghana's Annual Forum for Data Producers, Users and Enhancers met in Accra on 17 
 
 **[Government Statistician urges Parliament to pass Statistics Bill in 2027](https://www.citinewsroom.com/2026/12/government-statistician-urges-parliament-to-pass-statistics-bill-in-2027/)** — Citi Newsroom, 30 December 2026
 
-Statistics Bill due before Parliament in 2027; 33 data-sharing agreements signed in 2026; GDP and CPI rebasing planned.
+Ghana's Government Statistician asked Parliament in December 2026 to pass the Statistics Bill swiftly once it is tabled in 2027. His service reports signing 33 data-sharing agreements in 2026. It also plans to rebase GDP and price indices.
 
 </div>
 
@@ -526,7 +526,7 @@ Ghana's communications minister gave government institutions until 31 December 2
 
 **[Securities Industry (Data Reporting Service Providers) Guidelines](https://sec.gov.gh/securities-industry-data-reporting-service-providers-guidelines/)** — Securities and Exchange Commission Ghana, 29 December 2026
 
-Market-data providers need SEC registration; breaches and outages reported within 24 hours; records 7 years.
+Ghana's Securities and Exchange Commission issued guidelines in December 2026 requiring providers of securities market data to register with it. They must report data breaches, cyber incidents and outages within 24 hours, and the rules took effect on issue.
 
 </div>
 
@@ -2832,7 +2832,7 @@ A UNESCO-backed project will map the risks AI poses to 13- to 17-year-olds in Ni
 
 **[Protecting Adolescents in the Age of AI: Nigeria and Ghana chart a path to safer digital futures](https://africarenewal.un.org/en/magazine/protecting-adolescents-age-ai-nigeria-and-ghana-chart-path-safer-digital-futures)** — Africa Renewal, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-Three-month mapping of policies and safeguards for 13- to 17-year-olds follows 17 December Abuja consultation.
+A UN-backed consultation in Abuja on 17 December 2026 opened a three-month mapping exercise on AI safety for adolescents in Nigeria and Ghana. It covers policies, institutions, education programmes and safeguards affecting those aged 13 to 17.
 
 </div>
 

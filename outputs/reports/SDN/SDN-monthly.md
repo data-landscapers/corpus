@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: SDN
 ledger_rows: 79
 not_held: 5
-record: 1851267cef6d
+record: 4bc8dbb04f4f
 ---
 
 # News, Nov – Dec 2026
@@ -114,7 +114,7 @@ The Central Bank of Sudan has discussed its draft monetary and financing policy 
 
 **[ولاية الخرطوم تجيز مقترحات خطة التعافي والإعمار لعام 2027](https://elhasel.com/news/story/663)** — Elhasel, 28 December 2026
 
-Khartoum State endorses 2027 recovery plan proposals with a digital transformation sector; budget deferred.
+Khartoum State's government endorsed proposals for its 2027 recovery and reconstruction plan, reported on 28 December 2026. Strategy, information and digital transformation form one of five sectors. The 2027 budget was held back for amendment.
 
 </div>
 
@@ -480,7 +480,7 @@ Sudan's state finance minister told the tax authority to widen the tax base ahea
 
 **[مدير الموارد المعدنية يفتتح مركز البيانات بنهر النيل تعزيزاً للتحول الرقمي](https://albaladpost.net/?p=13076)** — Al-Balad Post, 28 December 2026
 
-Sudanese Mineral Resources Company opens a River Nile data centre for mining oversight, backup and recovery.
+The Sudanese Mineral Resources Company opened a data centre in River Nile State, reported in December 2026. It is meant to link head office with state offices and provide backup and disaster recovery for mining oversight data.
 
 </div>
 
@@ -1234,7 +1234,7 @@ White Nile State in Sudan held a cabinet workshop in Rabak on digital transforma
 
 **[نحو الحوكمة الذكية وتطوير الأداء الإداري.. محلية الخرطوم بحرى تدشن نظام التراسل الشبكي](https://almasarnews.com/74885-2/)** — Al-Masar News, 30 December 2026
 
-Bahri locality switches internal correspondence onto a network system to speed transactions and cut paper.
+Khartoum's Bahri locality has launched a networked system for internal correspondence between departments. It is meant to track messages, keep documents and reduce paper.
 
 </div>
 

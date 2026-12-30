@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: COG
 ledger_rows: 41
 not_held: 6
-record: 91bbc86c68c4
+record: 6285e196306b
 ---
 
 # News, Nov – Dec 2026
@@ -734,7 +734,7 @@ Congo's statistics institute and MTN Congo agreed to form a joint working group,
 
 **[ANATOLE COLLINET MAKOSSO OFFICIALISE LA PUBLICATION DES RÉSULTATS DU RGPH-5](https://www.primature.gouv.cg/2026/11/11/anatole-collinet-makosso-officialise-la-publication-des-resultats-du-rgph-5/)** — Primature, 11 November 2026
 
-Definitive RGPH-5 thematic results released 10 November 2026; 6,650,650 inhabitants in 2026.
+Congo's Prime Minister released final census results on 10 November 2026. They give 6,650,650 inhabitants in 2026. He told officials to use them for policy, budgets and the 2027-2031 development plan.
 
 </div>
 

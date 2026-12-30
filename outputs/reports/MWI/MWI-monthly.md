@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: MWI
 ledger_rows: 92
 not_held: 26
-record: 972d4813fcb1
+record: bc612554a108
 ---
 
 # News, Nov – Dec 2026
@@ -260,7 +260,7 @@ The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health 
 
 **[Yearender: Malawi-China cooperation advances infrastructure, health and trade in 2026](https://eng.yidaiyilu.gov.cn/p/0QEH4I3R.html)** — Xinhua (Belt and Road Portal), 29 December 2026
 
-Yearender dates a 300m yuan China package for infrastructure and government digitalisation to February 2026.
+A Xinhua review dated December 2026 says Malawi and China signed a 300 million yuan agreement in February 2026. It supports infrastructure and government digitalisation. The package combines 100 million yuan in new grants with 200 million yuan committed earlier.
 
 </div>
 
@@ -612,7 +612,7 @@ Malawi betting firm Elephant Bet is in talks with the National Registration Bure
 
 **[Malawi Immigration Chief Admits Passport Backlog Will Run Into 2027](https://allafrica.com/stories/202612290041.html)** — AllAfrica (Nyasa Times), 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a>
 
-Passport backlog target slips to December 2027; migration data system still not at all 14 formations.
+In April 2026 the government set 30 April as the deadline to clear half the passport backlog. Malawi's immigration chief now targets December 2027 for clearing it, citing shortages of booklets and consumables. He said the migration data system is not yet fully in place across all 14 formations.
 
 </div>
 
@@ -1444,7 +1444,7 @@ The Malawi Broadcasting Corporation launched the MBC Plus mobile app in Blantyre
 
 **[Student develops village bank app](https://times.mw/student-develops-village-bank-app/)** — The Times Group, 28 December 2026
 
-Student-built web app keeps village savings groups' records, with offline payment capture and second-person approval.
+A University of Malawi student has built Mkhonde Digital, a web app for village savings groups. It records savings, shares and loans. Key records need a second approver, and treasurers can record payments offline.
 
 </div>
 

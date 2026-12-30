@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: MUS
 ledger_rows: 80
 not_held: 6
-record: 9629fbe052e9
+record: ae156f5c40a4
 ---
 
 # News, Nov – Dec 2026
@@ -452,7 +452,7 @@ Cassava Technologies and Mauritius Telecom signed a memorandum of understanding 
 
 **[Transport : Maurice et la Russie signent un protocole d’accord](https://ionnews.mu/transport-maurice-et-la-russie-signent-un-protocole-daccord/)** — ION News, 30 December 2026
 
-Mauritius-Russia transport protocol covers intelligent transport system rules; ministers raise data and digitalisation.
+Mauritius and Russia have signed a transport cooperation protocol that provides for legal and regulatory frameworks for intelligent transport systems. No amount was stated.
 
 </div>
 
@@ -1074,7 +1074,7 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 **[Minister Mahomed announces major changes to NLTA services](https://govmu.org/EN/newsgov/SitePages/Minister-Mahomed-announces-major-changes-to-NLTA-services.aspx)** — Government Information Service (Mauritius), 29 December 2026
 
-Online payment of NLTA declarations opens to planters and taxi drivers from January 2027.
+Mauritius's land transport minister said in December 2026 that planters, taxi drivers and others can pay declarations online from 1 January 2027. The National Land Transport Authority recorded 213,885 online declarations paid between December 2024 and late December 2026.
 
 </div>
 
@@ -1198,7 +1198,7 @@ Mauritius's Human Resource Development Council found 48% of surveyed firms alrea
 
 **[\[Blog\] Quand la conformité devient algorithmique : Intelligence artificielle, supervision financière et nouveau risque de crédibilité pour Maurice](https://defimedia.info/blog-quand-la-conformite-devient-algorithmique-intelligence-artificielle-supervision-financiere-et)** — Le Défi Media, 28 December 2026
 
-Analysis: algorithmic compliance can look rigorous while Mauritius supervisors and firms lose grip on the risk.
+A consultant argues that AI can make compliance look rigorous without improving risk control. Writing in Le Défi Media in Mauritius, he warns against trusting a system's silence. He asks who answers when a provider's systems fail.
 
 </div>
 

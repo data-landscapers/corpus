@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: CMR
 ledger_rows: 78
 not_held: 4
-record: 96b1c1932a02
+record: 4c5437939b7c
 ---
 
 # News, Nov – Dec 2026
@@ -142,7 +142,7 @@ Cameroon's draft 2027 finance law proposed a 1% stamp duty on cash payments of F
 
 **[LOI DE FINANCES 2027 DE LA REPUBLIQUE DU CAMEROUN](https://www.dgb.cm/wp-content/uploads/2026/12/LOI-DE-FINANCES-2027-DE-LA-REPUBLIQUE-DU-CAMEROUN.pdf)** — Ministère des Finances — Direction Générale du Budget (DGB), 24 December 2026
 
-Enacted 24 Dec 2026: FCFA 9,732.2bn; bank-account register (FICOBA) and fintech data reporting to Customs.
+Cameroon enacted its 2027 finance law on 24 December 2026, balancing the state budget at FCFA 9,732.2 billion. The law creates a bank account file at the tax directorate. It also requires digital payment and money transfer operators to send Customs monthly data on clients' foreign-trade payments.
 
 </div>
 
@@ -410,7 +410,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Loi de finances 2027 au Cameroun : voici les 12 mesures phares qui impactent votre quotidien](https://actucameroun.com/2026/12/30/loi-de-finances-2027-au-cameroun-voici-les-12-mesures-phares-qui-impactent-votre-quotidien/)** — Actu Cameroun, 30 December 2026
 
-Twelve measures in Cameroon's 2027 finance law, from cash stamp duty to start-up tax relief.
+Cameroon's 2027 finance law, promulgated on 24 December 2026, adds a 1% stamp duty on cash payments of 100,000 CFA francs or more. Property bought through banks or electronically pays lower registration duty. Tax officials also gain stronger access to bank and mobile money information.
 
 </div>
 
@@ -940,7 +940,7 @@ Nigeria Customs said on 14 November 2026 that it is piloting a joint digital cus
 
 **[Nigeria’s Non-Oil Export Expansion Push and Economic Benefits of Cameroon, Benin Republic Smart Border Management Pact](https://guardian.ng/opinion/nigerias-non-oil-export-expansion-push-and-economic-benefits-of-cameroon-benin-republic-smart-border-management-pact)** — The Guardian Nigeria, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
 
-Opinion: Nigeria-Cameroon-Benin smart border pact could cut trade costs through data exchange.
+An opinion article in The Guardian Nigeria discusses the customs cooperation pact that Nigeria, Cameroon and Benin signed on 9 December 2026. The author argues that better data exchange and faster clearance could lower the cost of cross-border trade.
 
 </div>
 
@@ -948,7 +948,7 @@ Opinion: Nigeria-Cameroon-Benin smart border pact could cut trade costs through 
 
 **[Customs plans one-stop border post with Cameroon in Q1 2027](https://www.vanguardngr.com/2026/12/customs-plans-one-stop-border-post-with-cameroon-in-q1-2027/)** — Vanguard, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
-Single declaration at the border; systems integration with Cameroon under way, launch targeted Q1 2027.
+Nigeria Customs says it aims to open a one-stop border post with Cameroon in the first quarter of 2027. Work to integrate the two customs systems is under way.
 
 </div>
 
@@ -1118,7 +1118,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Cameroun : En 2027, les paiements électroniques encouragés et les achats en espèces dès 100 000 FCFA taxés à 1 %](https://www.digitalbusiness.africa/cameroun-en-2027-les-paiements-electroniques-encourages-et-les-achats-en-especes-des-100-000-fcfa-taxes-a-1/)** — Digital Business Africa, 29 December 2026
 
-Cameroon's new 1% stamp duty on cash payments from 2027, with mobile money and cards exempt.
+Cameroon's 2027 finance law, promulgated on 24 December 2026, sets a 1% stamp duty on cash purchases of FCFA 100,000 or more. Transfers, cheques, cards and electronic money are exempt. Businesses must offer at least one way to pay other than cash.
 
 </div>
 

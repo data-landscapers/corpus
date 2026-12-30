@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: SWZ
 ledger_rows: 41
 not_held: 2
-record: b0a3b778e349
+record: 78fd15e3a4f1
 ---
 
 # News, Nov – Dec 2026
@@ -262,7 +262,7 @@ Eswatini launched the World Bank-funded Digital Eswatini Project, worth E1.1 bil
 
 **[Eswatini faces strict conditions to unlock US$65 million digital funding](https://www.finguardmagazine.com/technology/eswatini-faces-strict-conditions-to-unlock-us65-million-digital-funding/)** — FinGuard Magazine, 28 December 2026
 
-Full US$65m Digital Eswatini package is conditional: missed milestones risk part of the funding.
+Eswatini must meet conditions to draw its full US$65 million Digital Eswatini financing, and missed milestones put part of it at risk. An ICT ministry official said this at the launch, reported in December 2026. The package combines two loans and a US$19.7 million IDA credit.
 
 </div>
 

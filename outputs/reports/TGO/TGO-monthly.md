@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: TGO
 ledger_rows: 84
 not_held: 12
-record: 1da6f643bd11
+record: 073dd6d17139
 ---
 
 # News, Nov – Dec 2026
@@ -1048,7 +1048,7 @@ Togo's social security, health insurance and pension funds showed their online s
 
 **[Commerce : Trois plateformes lancées pour accélérer la croissance des entreprises togolaises](https://atop.tg/commerce-trois-plateformes-lancees-pour-accelerer-la-croissance-des-entreprises-togolaises/)** — Agence Togolaise de Presse, 28 December 2026
 
-Commerce ministry tells operators of CCI-Togo's new SME platforms to limit and protect the personal data they collect.
+Togo's Chamber of Commerce launched three digital business tools on 28 December 2026. They cover visibility, market analysis and remote bookkeeping. A ministry official urged managers to collect personal data sparingly and protect it.
 
 </div>
 
@@ -1064,7 +1064,7 @@ Togo's Chamber of Commerce and Industry launched three digital platforms for sma
 
 **[CCI-Togo lance 3 plateformes numériques pour soutenir les PME](https://www.haberdata.com/fr/actualites/cci-togo-lance-3-plateformes-numeriques-pour-soutenir-les-pme-30800)** — HaberData, 30 December 2026
 
-313 firms listed, 193 management-centre members and EUR 353,641 project funding behind CCI-Togo's three tools.
+Togo's chamber of commerce has launched three digital tools for small firms, built with German cooperation support. They cover a business directory, market analysis and submission of accounting documents. The directory listed 313 companies as at 23 December 2026.
 
 </div>
 

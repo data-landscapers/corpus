@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: UGA
 ledger_rows: 137
 not_held: 9
-record: 734729d21aa4
+record: 2ef9e1a2d663
 ---
 
 # News, Nov – Dec 2026
@@ -986,7 +986,7 @@ Sudan's human resources and interior ministers agreed on 21 December 2026 that a
 
 **[Public Notice: Temporary suspension of SIM card registration services on the Airtel Uganda network](https://www.ucc.co.ug/wp-content/uploads/2026/12/TEMPORARY-SUSPENSION-OF-SIM-CARD-REGISTRATION-SERVICES-ON-THE-AIRTEL-UGANDA-NETWORK.pdf)** — Uganda Communications Commission, 29 December 2026
 
-UCC notice: Airtel Uganda halts SIM registration, swaps and replacements on the regulator's guidance.
+Airtel Uganda suspended SIM registration, swaps and replacements on guidance from the Uganda Communications Commission, announced on 29 December 2026. The regulator calls it a precaution to strengthen compliance with registration rules. Services resume once the requirements are met.
 
 </div>
 
@@ -994,7 +994,7 @@ UCC notice: Airtel Uganda halts SIM registration, swaps and replacements on the 
 
 **[UCC suspends Airtel Uganda SIM card registration services](https://www.monitor.co.ug/uganda/business/technology/ucc-suspends-airtel-uganda-sim-card-registration-services-11265004)** — Daily Monitor, 30 December 2026
 
-Regulator halts new SIMs, swaps and replacements on Airtel, 29 Dec; gaps undisclosed; mobile money unaffected.
+Uganda's communications regulator had Airtel Uganda suspend SIM registration services on 29 December 2026. New registrations, swaps, replacements and changes of details are halted until compliance gaps are closed. The gaps have not been disclosed.
 
 </div>
 
@@ -1404,7 +1404,7 @@ Uganda has extended the deadline for private vehicles to fit digital number plat
 
 **[Government extends digital number plate deadline for vehicles until 2028](https://www.monitor.co.ug/uganda/news/national/government-extends-digital-number-plate-deadline-for-vehicles-until-2028-11264042)** — Daily Monitor, 29 December 2026
 
-About 1,384 of 47,000 migration applicants have paid and received digital plates against 1m target.
+Uganda set 5 January 2027 as the deadline for replacing vehicle plates with digital ones. In December 2026 the works ministry moved it to 1 July 2027 for government vehicles and 5 January 2028 for others. About 1,384 of more than 47,000 applicants have paid and received plates.
 
 </div>
 
@@ -2146,7 +2146,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[Audit exposes gaps in rural connectivity fund](https://www.monitor.co.ug/uganda/news/national/audit-exposes-gaps-in-rural-connectivity-fund-11263408)** — Daily Monitor, 29 December 2026
 
-Auditor General: 19 of 68 towers built, a third of inspected ICT projects idle; UCC disputes figures.
+A December 2025 audit of Uganda's rural communications fund found 19 of 68 planned telecom towers complete. It also found a third of inspected ICT labs and access centres not working. The communications regulator disputes the tower target and other findings.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: MAR
 ledger_rows: 164
 not_held: 11
-record: 8e2519519b40
+record: 7cab65213e02
 ---
 
 # News, Nov – Dec 2026
@@ -1282,7 +1282,7 @@ Médias24 asks whether Morocco's payment system could keep running through a maj
 
 **[بريد كاش توسع حلول الأداء الإلكتروني لفائدة الصناع التقليديين بجهة فاس مكناس](https://expresstv.ma/economie/161989/)** — Express TV, 28 December 2026
 
-Barid Cash offers Fès-Meknès artisans card terminals and a SoftPOS phone app.
+Barid Cash showed card payment terminals and its SoftPOS phone app to artisans in Fès-Meknès, as reported in December 2026. The move extends the Barid Payment offer announced in December 2025.
 
 </div>
 
@@ -1984,7 +1984,7 @@ The customer portal of Redal, the Rabat-area water and electricity utility, was 
 
 **[Services numériques: la douane fait sa mue](https://leseco.ma/maroc/services-numeriques-la-douane-fait-sa-mue.html)** — Les Inspirations ÉCO, 30 December 2026
 
-Customs plans to rebuild its 2011 web portal and 2007 intranet, six months each.
+Morocco's customs administration plans to replace its public portal, last rebuilt in 2011, and its intranet from 2007. The new systems are to include multi-factor authentication, audit trails, and erasure and export of personal data. Each has six months from the start of work.
 
 </div>
 
@@ -2044,7 +2044,7 @@ UNDP Morocco is seeking proposals to design a governance framework for digital t
 
 **[Maroc : le numérique, nouveau chantier de la régionalisation avancée](https://fr.alyaoum24.com/accueil/69148.html)** — Alyaoum24 Français, 30 December 2026
 
-2026-2029 UNDP-backed project designs regional digital companies, a three-year platform roadmap and a pilot-region plan.
+Morocco's local government directorate is running a UNDP-backed project from 2026 to 2029 on digital disparities between territories. It is considering regional development companies for digital work. A tender seeks expertise to design their institutional and financial model, it was reported in December 2026.
 
 </div>
 
@@ -2172,7 +2172,7 @@ Casa Transports chose a bid of about MAD 37.98 million to replace analogue video
 
 **[Santé et éducation au Maroc : où en est la transition numérique ?](https://lematin.ma/nation/sante-et-education-au-maroc-ou-en-est-la-transition-numerique/383648)** — Le Matin, 30 December 2026
 
-DCO index scores Morocco 69.3 on digital health and 59.9 on digital education.
+The Digital Cooperation Organization's Digital Economy Navigator 2026 ranks Morocco 62nd of 100 countries on digital health, scoring 69.3 out of 100. Its national digital health ecosystem scores 35. Some 66.1% of internet users surveyed had used a remote consultation.
 
 </div>
 
@@ -2744,7 +2744,7 @@ Summarised under [AI](#ai).
 
 **[Clôture à Rabat du programme "Digischool 2026", quatre équipes scolaires primées](https://maroc.ma/fr/actualites/cloture-rabat-du-programme-digischool-2026-quatre-equipes-scolaires-primees)** — Maroc.ma, 30 December 2026
 
-Digischool has reached over 1,000 teachers and 13,000 pupils since launch; 2026 edition closes.
+Morocco's education ministry and Huawei closed the Digischool 2026 digital-skills programme in Rabat on 29 December 2026. The programme has reached more than 1,000 teachers and 13,000 pupils since it began.
 
 </div>
 

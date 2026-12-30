@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: EGY
 ledger_rows: 206
 not_held: 26
-record: 1077e8878c9e
+record: 8705d289bace
 ---
 
 # News, Nov – Dec 2026
@@ -738,7 +738,7 @@ Egypt's statistics agency CAPMAS won the post of third vice-chair of the bureau 
 
 **[Bahrain, Egypt sign two agreements in ICT and Islamic finance, seek to double $315 million bilateral trade](https://economymiddleeast.com/news/bahrain-egypt-sign-two-agreements-in-ict-and-islamic-finance-seek-to-double-315-million-bilateral-trade/)** — Economy Middle East, 28 December 2026
 
-MoU spans AI, skills and data centres; Bareedi registered digital mail declared operational.
+Egypt and Bahrain signed an ICT memorandum covering AI, digital skills and data centres. They also launched Bareedi, a digital mail service from Egypt Post and Beyon Connect.
 
 </div>
 
@@ -1398,7 +1398,7 @@ Microsoft's regional general manager asked Egypt's central bank in December 2026
 
 **[UK-German consortium plans $14 billion data centre complex in Egypt with 2,000 MW capacity](https://ictbusiness.org/en/uk-german-consortium-plans-14-billion-data-centre-complex-in-egypt-with-2000-mw/)** — ICT Business, 29 December 2026
 
-NEOIX and DAI Infrastruktur plan near Cairo: 250 MW first phase at USD 1.92bn, 2,000 MW in all.
+Britain's NEOIX and Germany's DAI Infrastruktur plan a data centre complex near Cairo, reported in December 2026. The first phase is about US$1.92 billion for 250 MW, with 2,000 MW planned in all. It has not reached financial close, and the US$14 billion total is MEED's estimate.
 
 </div>
 
@@ -3454,7 +3454,7 @@ Egyptian National Railways opened online and app booking in December 2026 to pas
 
 **[الإحصاء يصدر العدد السابع عشر بعد المائة من الكتاب الإحصائي السنوي 2026](https://capmas.gov.eg/mediaLanding/news/13594)** — CAPMAS, 30 December 2026
 
-117th edition: official economic, social and environmental time series to governorate level, online 30 Dec 2026.
+Egypt's statistics agency CAPMAS issued the 117th edition of its Statistical Yearbook, for 2026, in December 2026. It gathers official economic, social, demographic and environmental time series, and the full data are on the agency's website.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: RWA
 ledger_rows: 77
 not_held: 7
-record: 8d83d69ea684
+record: 9c0d510828ee
 ---
 
 # News, Nov – Dec 2026
@@ -552,7 +552,7 @@ Rwanda's national identity agency NIDA resumed Single Digital ID registration in
 
 **[Request for Bids and Specific Procurement Notice for the Multi-user Framework Contract for Biometric Verification Endpoint Technologies](https://www.risa.gov.rw/publications/tenders/tender-details/request-for-bids-and-specific-procurement-notice-for-the-multi-user-framework-contract-for-biometric-verification-endpoint-technologies)** — Rwanda Information Society Authority, 29 December 2026
 
-RISA tenders four lots of biometric verification kit for Rwanda's Single Digital Identity; bids due 28 January 2027.
+Rwanda's Information Society Authority invited bids in December 2026 for a multi-supplier framework for biometric verification equipment. The four lots serve the Single Digital Identity system and are financed through a World Bank project. Bids are due on 28 January 2027.
 
 </div>
 

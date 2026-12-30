@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: ZAF
 ledger_rows: 212
 not_held: 14
-record: 16f24bbdd3c4
+record: fafd93d2ef68
 ---
 
 # News, Nov – Dec 2026
@@ -2310,7 +2310,7 @@ African Bank restored PayShap on 29 December 2026 with temporary caps of R24,999
 
 **[Johannesburg mayor’s debt crackdown comes with a payment terminal](https://techcabal.com/2026/12/30/johannesburg-speedpoint-debt-collection/)** — TechCabal, 30 December 2026
 
-Card terminals at debtors' premises in a drive against R78bn of municipal debt; R100m weekly collection target.
+Johannesburg officials are taking card payments on portable terminals during visits to debtors, in a drive launched on 8 December 2026. The city then reported R78 billion in outstanding debt.
 
 </div>
 
@@ -2668,7 +2668,7 @@ Germany's development ministry reports a commitment of US$30,763 for a Hamburg p
 
 **[Microsoft joins Gauteng road safety drive](https://www.itweb.co.za/article/microsoft-joins-gauteng-road-safety-drive/JN1gP7OANYnqjL6m)** — ITWeb South Africa, 30 December 2026
 
-Exploratory road-safety tie-up; no technologies, timeline or budget disclosed.
+Gauteng's roads and transport department says it has partnered with Microsoft South Africa and others to explore road-safety technology. It named no specific tools, timeline or funding.
 
 </div>
 
@@ -2998,7 +2998,7 @@ Summarised under [AI](#ai).
 
 **[AI Tool Takes Aim at Corruption in South Africa](https://adf-magazine.com/2026/12/ai-tool-takes-aim-at-corruption-in-south-africa/)** — Africa Defense Forum, 29 December 2026
 
-AI tracker from ISS has yielded 60 institutional reports, shared with the Auditor-General and used by the SIU.
+South Africa's Institute for Security Studies launched its full Anti-Corruption Tracker in December 2026. The tool uses artificial intelligence to search court records, audit reports and other public sources for signs of corruption. Analysts assess what it finds.
 
 </div>
 
@@ -3054,7 +3054,7 @@ Telkom SA issued a cautionary announcement on 16 November 2026 telling sharehold
 
 **[Telkom, MTN takeover discussions remain ongoing](https://www.itweb.co.za/article/telkom-mtn-takeover-discussions-remain-ongoing/xA9PO7NEBZRvo4J8)** — ITWeb South Africa, 30 December 2026
 
-JSE cautionary renewed 30 December: no offer value or timetable for MTN's possible bid.
+Telkom renewed its cautionary announcement on 30 December 2026, saying talks on a possible MTN offer for all its shares continue. A transaction is not certain, and no value or timeline was disclosed.
 
 </div>
 
@@ -3618,7 +3618,7 @@ Jobjack, a South African recruitment platform, reports more than 5.5 million reg
 
 **[Stricter Sassa verification sees agency shedding grant recipients](https://www.ewn.co.za/2026/12/29/stricter-sassa-verification-sees-agency-shedding-grant-recipients)** — Eyewitness News, 29 December 2026
 
-920,000 fewer child support grants in 2.5 years; SASSA cross-checks SARS, UIF and Home Affairs and flags deposits.
+South Africa's social security agency said in December 2026 that tighter checks have removed ineligible people from grants. It cross-checks tax, unemployment insurance and Home Affairs records. Treasury confirms 920,000 fewer child grant recipients than 30 months earlier, also linked to falling fertility.
 
 </div>
 

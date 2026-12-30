@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: TCD
 ledger_rows: 51
 not_held: 18
-record: 002bb9d06bc5
+record: 4b039f705ffb
 ---
 
 # News, Nov – Dec 2026
@@ -128,7 +128,7 @@ Chad brought fibre links into service in eastern localities at Amdjarass and beg
 
 **[Chad Begins 1,028 km Fibre Optic Project Connecting to Kufra, Libya](https://libyaherald.com/2026/12/updated-chad-launches-1028-km-fibre-optic-connection-to-southeastern-libyan-town-of-kufra)** — Libya Herald, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
 
-Updated report adds Libya's O3 Group: Medusa cable capacity at Benghazi agreed for Chad.
+Chad began work in December 2026 on a 1,028 km fibre link from Amdjarass to Kufra in Libya. Safitel Chad is financing and building it. Libya's O3 Group says the arrangement includes capacity for Chad on the Medusa subsea cable at Benghazi.
 
 </div>
 
@@ -846,7 +846,7 @@ The Airtel Africa Foundation reported a new agreement to support a multimedia le
 
 **[Tchad : un atelier du PATN renforce les compétences numériques des femmes et des filles à Moussoro](https://www.alwihdainfo.com/tchad-un-atelier-du-patn-renforce-les-competences-numeriques-des-femmes-et-des-filles-a-moussoro/)** — Alwihda Info, 29 December 2026
 
-Third stop of PATN's six-province second phase: e-commerce, mobile money and AI basics for women, with follow-up.
+Chad's digital transformation support project opened a five-day workshop for women and girls in Moussoro on 29 December 2026. Training covers online selling, mobile money and an introduction to artificial intelligence. The World Bank supports the project.
 
 </div>
 
@@ -924,7 +924,7 @@ Chad's telecoms minister opened ADETIC's community multimedia centre in Amdjaras
 
 **[Tchad : le ministre Haliki Choua Mahamat procède à la mise en service du CCM de Biltine](https://www.alwihdainfo.com/tchad-le-ministre-haliki-choua-mahamat-procede-a-la-mise-en-service-du-ccm-de-biltine/)** — Alwihda Info, 30 December 2026
 
-Biltine multimedia centre reopens; fibre connection and 25 km network still to be completed.
+Chad has returned the telecoms development agency's community multimedia centre at Biltine, in Wadi Fira, to service. The minister told the agency, ADETIC, and Safitel to speed up its fibre connection and complete a 25 km network.
 
 </div>
 

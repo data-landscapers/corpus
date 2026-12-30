@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: GIN
 ledger_rows: 60
 not_held: 2
-record: e5700face94d
+record: 7cab2f4304ad
 ---
 
 # News, Nov – Dec 2026
@@ -346,7 +346,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Guinée : Douanes, impôts, mines… Mariama Ciré Sylla détaille les grandes lignes de la stratégie budgétaire du gouvernement pour 2027](https://www.africaguinee.com/guinee-douanes-impots-mines-mariama-cire-sylla-detaille-les-grandes-lignes-de-la-strategie-budgetaire-du-gouvernement/)** — Africa Guinée, 29 December 2026
 
-2027 revenue plan: e-invoicing for VAT firms, risk-based audit, E-Tax hosting repatriated, customs scanners.
+Guinea's National Assembly adopted the revenue side of the 2027 finance law on 29 December 2026. The finance minister's priorities include electronic invoicing for VAT-registered firms and tax audits selected by risk. She said the E-Tax platform now handles filing and payment without paper.
 
 </div>
 
@@ -1000,7 +1000,7 @@ A Xinhua feature presents China's open-source AI models as help for developing c
 
 **[Hackathon sur les langues locales](https://engageforchange.orange.com/fr/news/acc42fbc-1723-4ac7-834f-d84baa7c9519)** — Orange Guinée, 29 December 2026
 
-Orange Digital Center Ratoma contest gathers voice data in seven Guinean languages for AI; final held 17 December.
+Orange Guinée held a hackathon final on 17 December 2026 on collecting voice recordings in seven Guinean languages. The recordings are meant to build a database for artificial intelligence. No data volume was published.
 
 </div>
 

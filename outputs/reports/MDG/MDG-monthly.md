@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: MDG
 ledger_rows: 57
 not_held: 4
-record: f701c2b8dc15
+record: fe646356817a
 ---
 
 # News, Nov – Dec 2026
@@ -442,7 +442,7 @@ Madagascar's electoral commission reported 10,036,156 registered voters on 23 De
 
 **[ADMINISTRATION - Les demandes de passeport en ligne reprennent](https://www.lexpress.mg/2026/12/administration-les-demandes-de.html)** — L'Express de Madagascar, 30 December 2026
 
-Online passport applications resume after a security suspension of several weeks.
+Madagascar's national police have reopened online passport applications after several weeks' suspension over hacking risks. The police said they had added security measures.
 
 </div>
 
@@ -1034,7 +1034,7 @@ Ambohitrimanjaka has opened the first digital library among the communes of Ambo
 
 **[RGPH-4 : L'INSTAT et l'UNFPA renforcent la concertation autour de la mobilisation des ressources](https://www.instat.mg/p/plan-daction-pour-la-mobilisation-des-ressources-du-rgph-4)** — INSTAT, 5 November 2026
 
-INSTAT and UNFPA draft a funding plan for the fourth census, enumeration set for 2028.
+Madagascar's statistics institute and UNFPA met on 5-6 November 2026 to plan census funding. The plan is to set shares for the state, partners and business. Enumeration is planned for 2028.
 
 </div>
 

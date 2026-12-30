@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: SOM
 ledger_rows: 58
 not_held: 1
-record: 2259a73296bf
+record: 4835f8d0347e
 ---
 
 # News, Nov – Dec 2026
@@ -796,7 +796,7 @@ Somalia plans to move government services online, the head of its Halmeel servic
 
 **[SPECIAL INVESTIGATION: Somalia’s $80 e-visa charge – Who gets the extra $16?](https://somalidesk.com/article/special-investigation-somalia-s-80-e-visa-charge-who-gets-the-extra-16-b6845)** — SomaliDesk, 28 December 2026
 
-MP seeks audit of e-visa payments: some applicants charged $80 for a $64 visa through two banks.
+A Somali MP called on 27 December 2026 for an audit and criminal investigation of e-visa payments. Documents seen by SomaliDesk showed some applicants were charged US$80 for a US$64 visa. An allegation about commission remains unproven.
 
 </div>
 

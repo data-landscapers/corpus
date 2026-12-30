@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: NGA
 ledger_rows: 285
 not_held: 7
-record: 3d57540be36e
+record: 3f34fa2d18ed
 ---
 
 # News, Nov – Dec 2026
@@ -132,7 +132,7 @@ Nigeria's national council on communications and digital economy approved e-Gove
 
 **[The Green Book: Manifesto of the African Democratic Congress (ADC), 2027-2031](https://adc.org.ng/assets/documents/the-green-book-adc-manifesto.pdf)** — African Democratic Congress, 8 December 2026
 
-ADC's 2027-2031 manifesto, with digital economy, data systems and governance pledges.
+Nigeria's opposition African Democratic Congress launched its manifesto for 2027-2031 on 8 December 2026. It pledges to treat data as a strategic national asset, build interoperable digital identity and set up state digital land information systems.
 
 </div>
 
@@ -140,7 +140,7 @@ ADC's 2027-2031 manifesto, with digital economy, data systems and governance ple
 
 **[Tinubu, Obi, and Atiku pitch rival visions for Nigerian tech](https://techcabal.com/2026/12/30/tinubu-obi-atiku-election-tech-policies/)** — TechCabal, 30 December 2026
 
-Manifestos compared: fibre and digitised government, outcome-tested skills spending, or energy relief and credit.
+Ahead of Nigeria's 16 January 2027 presidential election, the three leading candidates propose different digital policies. President Bola Tinubu stresses federal infrastructure and public-sector digitisation. Peter Obi proposes reforms for talent and startups, and Atiku Abubakar subsidised energy and direct business finance.
 
 </div>
 
@@ -154,7 +154,7 @@ Manifestos compared: fibre and digitised government, outcome-tested skills spend
 
 **[The Obi–Kwankwaso plan for government, 2027–2031](https://peterobi.online/manifesto/ndc-manifesto-2027-2031.pdf)** — Nigeria Democratic Congress, 8 December 2026
 
-NDC's Obi-Kwankwaso manifesto: twelve pillars including technology and the digital economy.
+The Nigeria Democratic Congress released its Obi-Kwankwaso plan for 2027-2031 on 8 December 2026. It pledges to raise internet use from about 45% to at least two in three. It would also put the 50 most-used federal services online or with accredited agents, and link agencies through secure, logged data exchange.
 
 </div>
 
@@ -726,7 +726,7 @@ Nigeria's customs chief announced that Nigeria, Benin and Cameroon would sign a 
 
 **[Nigeria’s Non-Oil Export Expansion Push and Economic Benefits of Cameroon, Benin Republic Smart Border Management Pact](https://guardian.ng/opinion/nigerias-non-oil-export-expansion-push-and-economic-benefits-of-cameroon-benin-republic-smart-border-management-pact)** — The Guardian Nigeria, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
 
-Opinion: Nigeria-Cameroon-Benin smart border pact could cut trade costs through data exchange.
+An opinion article in The Guardian Nigeria discusses the customs cooperation pact that Nigeria, Cameroon and Benin signed on 9 December 2026. The author argues that better data exchange and faster clearance could lower the cost of cross-border trade.
 
 </div>
 
@@ -734,7 +734,7 @@ Opinion: Nigeria-Cameroon-Benin smart border pact could cut trade costs through 
 
 **[Customs plans one-stop border post with Cameroon in Q1 2027](https://www.vanguardngr.com/2026/12/customs-plans-one-stop-border-post-with-cameroon-in-q1-2027/)** — Vanguard, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
 
-Single declaration at the border; systems integration with Cameroon under way, launch targeted Q1 2027.
+Nigeria Customs says it aims to open a one-stop border post with Cameroon in the first quarter of 2027. Work to integrate the two customs systems is under way.
 
 </div>
 
@@ -1250,7 +1250,7 @@ The link between Digital Realty's Medallion data centre and Equinix in Lagos has
 
 **[Fastly joins IXPN Lagos with two 100G peering ports](https://tech.africa/fastly-ixpn-lagos/)** — tech.africa, 29 December 2026
 
-Fastly joins Lagos internet exchange with two 100G ports; 147 networks hold 8,075 Gbps of capacity.
+Fastly, a US content delivery network, joined the Internet Exchange Point of Nigeria in Lagos on 21 December 2026 with two 100 Gbps ports. The exchange's member list shows 147 networks with active ports there.
 
 </div>
 
@@ -1370,7 +1370,7 @@ MTN Nigeria says the telecoms regulator has given final approval for it to take 
 
 **[Airtel gets NCC approval to acquire ntel spectrum](https://punchng.com/airtel-gets-ncc-approval-to-acquire-mtel-spectrum/)** — Punch, 30 December 2026
 
-Final NCC approval for Airtel to take 20MHz of ntel spectrum; provisional 3.5GHz licence extension.
+Airtel Nigeria says the Nigerian Communications Commission has given final approval for it to acquire 20MHz of ntel spectrum. The holding is split between the 900MHz and 1800MHz bands. The company also has provisional approval to extend its 3.5GHz licence.
 
 </div>
 
@@ -1768,7 +1768,7 @@ A TechTrends Africa analysis says shared networks between African operators can 
 
 **[How Starlink went from 11,000 subscribers to Nigeria’s biggest ISP in three years](https://techcabal.com/2026/12/30/ncc-data-starlink-tops-nigeria-isp-market/)** — TechCabal, 30 December 2026
 
-108,072 subscribers in Q3 2026, about 26% of ISPs; NCC revised Spectranet's Q2 count down by 24,529.
+Starlink was Nigeria's largest licensed internet service provider in the third quarter of 2026, with 108,072 active subscribers. Spectranet had 83,615. The regulator's figures exclude mobile operators.
 
 </div>
 
@@ -2132,7 +2132,7 @@ Sumsub's 2026-2027 fraud report records a 1,205% rise in deepfake activity in Al
 
 **[Nigerian banks, fintechs lose billions as AI-powered cyberattacks rise](https://nairametrics.com/2026/12/29/nigerian-banks-fintechs-lose-billions-as-ai-powered-cyberattacks-rise/)** — Nairametrics, 29 December 2026
 
-Industry estimate: over $3m taken from Nigerian fintechs since September; weak KYC blamed alongside AI.
+AltSchool Africa's chief executive estimates that attackers have taken over $3 million from several Nigerian fintech platforms since September 2026. No official figure exists. Practitioners point to artificial intelligence and also to weak identity checks.
 
 </div>
 
@@ -2324,7 +2324,7 @@ Nigeria's IT agency, NITDA, said the airports authority had not sought required 
 
 **[FAAN Introduces Mandatory Biometric Verification, Including Facial Recognition, For Domestic Air Passengers In Nigeria From January 1](https://saharareporters.com/2026/12/30/faan-introduces-mandatory-biometric-verification-including-facial-recognition-domestic)** — Sahara Reporters, 30 December 2026
 
-FAAN FAQ: airlines get last six NIN digits only; watch-listed passengers flagged to security agencies.
+Nigeria's airports authority, FAAN, says domestic air passengers must register for vPASS facial verification from 1 January 2027. Airlines will receive only the last six digits of the national identity number. Security agencies will be alerted to travellers on watch lists.
 
 </div>
 
@@ -4006,7 +4006,7 @@ Blaaiz, a fintech founded by Nigerians, said it has bought Knit, a Toronto stabl
 
 **[2026 in Review: The Investments, Policies and Innovations Reshaping Nigeria’s Digital Economy](https://guardian.ng/business-services/2026-in-review-the-investments-policies-and-innovations-reshaping-nigerias-digital-economy/)** — The Guardian Nigeria, 28 December 2026
 
-Year review argues Nigeria's digital economy question is shifting from access to economic value.
+A Guardian Nigeria review of 2026 argues that the digital economy's central question has shifted from access to economic value. It points to fintech lending, strained networks, new government digital systems, cloud and AI infrastructure and concentrated startup funding.
 
 </div>
 
@@ -4020,7 +4020,7 @@ Year review argues Nigeria's digital economy question is shifting from access to
 
 **[How Wellahealth turned ₦500 health insurance into a profitable business in 2026](https://techcabal.com/2026/12/30/wellahealth-2026-profitable/)** — TechCabal, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-Embedded micro-insurance from N500 a month nears parity with HMO work; Kenya launch planned Q1 2027.
+Wellahealth, a Nigerian health technology company, says it became profitable in 2026 by selling micro-insurance through fintech apps. It plans to launch in Kenya in the first quarter of 2027.
 
 </div>
 
@@ -4704,7 +4704,7 @@ Sightsavers announced a four-and-a-half-year programme to give digital and entre
 
 **[Lagos: Over 500 disadvantaged children to benefit from upgraded digital skills centre](https://tribuneonlineng.com/lagos-over-500-disadvantaged-children-to-benefit-from-upgraded-digital-skills-centre/)** — Tribune Online, 30 December 2026
 
-Sterling Bank-backed fundraiser for new laptops and ICT and AI instructors at a Lagos children's charity.
+A Lagos charity, the Street Child Care and Welfare Initiative, plans to upgrade its computer facility into a digital skills and AI training centre. Sterling Bank was principal sponsor of the fundraiser. More than 500 disadvantaged children and young people are expected to benefit each year.
 
 </div>
 

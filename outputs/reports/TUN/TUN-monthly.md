@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: TUN
 ledger_rows: 103
 not_held: 4
-record: 113e80e48ff4
+record: 5574fbf8ca57
 ---
 
 # News, Nov – Dec 2026
@@ -446,7 +446,7 @@ Tunisia's power utility STEG said on 21 December 2026 that it had installed near
 
 **[La société tunisienne d’électricité accélère ses investissements dans la numérisation, en quête d’efficacité](https://www.wearetech.africa/fr/fils/actualites/gestion-publique/la-societe-tunisienne-d-electricite-accelere-ses-investissements-dans-la-numerisation-en-quete-d-efficacite)** — wearetech.africa, 30 December 2026
 
-Adds AFD loan and grant, a 5 million smart-meter goal for 2035 and receivables above TND 5bn.
+Tunisia's state utility STEG aims to have 400,000 smart meters installed by 2027, up from about 200,000 now. It also plans a 2027 customer platform sized for some 5.5 million customers, covering consumption history, bills and complaints.
 
 </div>
 
@@ -878,7 +878,7 @@ The Sfax branch of Tunisia's digital hospital has launched remote consultations 
 
 **[APII to launch new information system](https://www.nessma.tv/en/tunisia/actu/apii-to-launch-new-information-system/613584)** — Nessma, 28 December 2026
 
-Final tests under way on the industry and innovation agency's new information system; no go-live date given.
+Tunisia's industry and innovation promotion agency, APII, is running final tests on a new information system, reported in December 2026. No launch date was given.
 
 </div>
 
@@ -892,7 +892,7 @@ Final tests under way on the industry and innovation agency's new information sy
 
 **[Office de la topographie et du cadastre : améliorer la performance et accélérer la mise en place du système d’information foncière](https://www.tunisienumerique.com/office-de-la-topographie-et-du-cadastre-ameliorer-la-performance-et-accelerer-la-mise-en-place-du-systeme-dinformation-fonciere/)** — Tunisie Numerique, 30 December 2026
 
-Minister asks to finish legal and fiscal provisions holding up the Tunisian land information system (TLIS).
+Tunisia's land information system, built with Korean cooperation, still faces unresolved procedural difficulties. On 30 December 2026 the equipment minister asked for its legal and fiscal provisions to be completed.
 
 </div>
 
@@ -1348,7 +1348,7 @@ A Tunisian customs officer said on 1 December 2026 that AI would be added the fo
 
 **[دراسة لوزارة الشؤون الاجتماعية: الذكاء الاصطناعي قد يتسبب في الاستغناء عن عدد كبير من الوظائف](https://ar.tunisienumerique.com/%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%84%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B4%D8%A4%D9%88%D9%86-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%B0%D9%83%D8%A7/)** — Tunisie Numerique, 29 December 2026
 
-Social affairs ministry study warns AI could eliminate a large number of jobs; care work seen as more resilient.
+Tunisia's social affairs minister said on 29 December 2026 that a ministry study finds artificial intelligence could eliminate many jobs. The ministry is concentrating on social work and care occupations, which it considers more resilient.
 
 </div>
 
@@ -1636,7 +1636,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Indicateurs de l’emploi et du chômage, troisième trimestre 2026](https://www.ins.tn/publication/indicateurs-de-lemploi-et-du-chomage-troisieme-trimestre-2026)** — Institut National de la Statistique, 15 November 2026
 
-Tunisia's unemployment edges up to 15% in the third quarter of 2026.
+Tunisia's National Institute of Statistics put unemployment at 15% in the third quarter of 2026, against 14.9% in the second. The rate was 22.1% for women, 11.8% for men and 37.2% for people aged 15 to 24.
 
 </div>
 

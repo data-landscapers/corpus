@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: ZMB
 ledger_rows: 90
 not_held: 26
-record: 8889a68d83b0
+record: 564c1d9ff440
 ---
 
 # News, Nov – Dec 2026
@@ -594,7 +594,7 @@ Zambia's cyber security agency says it has identified IP addresses used in attac
 
 **[ZAMPORTAL was not compromised in recent cyberattacks – ZCSA](https://diggers.news/local/2026/12/30/zamportal-was-not-compromised-in-recent-cyberattacks-zcsa/)** — News Diggers!, 30 December 2026
 
-Agency says the Government Service Bus escaped the attacks and public services can be used with confidence.
+Zambia's cyber security agency says recent attacks on some government websites did not compromise ZAMPORTAL, the government service bus. The hackers were protesting against proposals to remove presidential term limits and lengthen MPs' terms.
 
 </div>
 

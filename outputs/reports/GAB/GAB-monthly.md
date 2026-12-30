@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: GAB
 ledger_rows: 61
 not_held: 9
-record: aef9a41e117c
+record: 02d70735f0bc
 ---
 
 # News, Nov – Dec 2026
@@ -964,7 +964,7 @@ Gabon's Ogooué Labs incubator launched a four-month AI, robotics and web progra
 
 **[École 241 Kids : CANAL+ s’associe à Ogooué Labs pour former les jeunes au numérique](https://gabonactu.com/blog/2026/12/23/ecole-241-kids-canal-sassocie-a-ogooue-labs-pour-former-les-jeunes-au-numerique/)** — Gabonactu, 23 December 2026
 
-Ogooué Labs launches École 241 Kids with 90 free digital training scholarships.
+Ogooué Labs launched École 241 Kids in Libreville on 22 December 2026, with support from the CANAL+ Foundation and others. The programme offers 90 free scholarships to train secondary pupils in coding, responsible AI and robotics.
 
 </div>
 
@@ -972,7 +972,7 @@ Ogooué Labs launches École 241 Kids with 90 free digital training scholarships
 
 **[École 241 Kids : le mécénat d’entreprise au service des compétences numériques](https://directinfosgabon.com/ecole-241-kids-le-mecenat-dentreprise-au-service-des-competences-numeriques/)** — Direct Infos Gabon, 29 December 2026
 
-90 free places, others pay; workshops from 23 January 2027, projects shown at Hack4Kids 29 May.
+École 241 Kids, launched by the NGO Ogooué Labs on 22 December 2026, will train secondary pupils in Greater Libreville for four months. It offers 90 free places, with other families able to pay. AFG Bank Gabon and two foundations back it.
 
 </div>
 
@@ -1144,7 +1144,7 @@ Gabon Infos reported on 9 November 2026 three memoranda between the Gabonese sta
 
 **[Coopération Gabon-Chine : jusqu’à 30 % d’exécution pour certains accords bilatéraux signés en novembre 2026](https://www.gabonreview.com/cooperation-gabon-chine-jusqua-30-dexecution-pour-certains-accords-bilateraux-signes-en-novembre-2026/)** — Gabonreview, 30 December 2026
 
-Some November accords 10-30% executed; Communication ministry has five China-financed projects.
+A Gabonese minister said most accords signed with China in November 2026 are already at least 10% executed, some up to 30%. He spoke after an interministerial council on 28 December 2026. The accords' follow-up includes digital projects under Chinese financing.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: BEN
 ledger_rows: 100
 not_held: 4
-record: 8a5c155a981f
+record: d95b2fec61c8
 ---
 
 # News, Nov – Dec 2026
@@ -362,7 +362,7 @@ Benin and Guinea named civil registration and personal identification as priorit
 
 **[Nigeria’s Non-Oil Export Expansion Push and Economic Benefits of Cameroon, Benin Republic Smart Border Management Pact](https://guardian.ng/opinion/nigerias-non-oil-export-expansion-push-and-economic-benefits-of-cameroon-benin-republic-smart-border-management-pact)** — The Guardian Nigeria, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
 
-Opinion: Nigeria-Cameroon-Benin smart border pact could cut trade costs through data exchange.
+An opinion article in The Guardian Nigeria discusses the customs cooperation pact that Nigeria, Cameroon and Benin signed on 9 December 2026. The author argues that better data exchange and faster clearance could lower the cost of cross-border trade.
 
 </div>
 

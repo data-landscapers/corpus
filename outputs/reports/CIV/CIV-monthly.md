@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: CIV
 ledger_rows: 123
 not_held: 9
-record: b0129f9a812a
+record: d40b10ed92eb
 ---
 
 # News, Nov – Dec 2026
@@ -606,7 +606,7 @@ MTN Côte d'Ivoire launched 5G officially on 11 December 2026, the first operato
 
 **[Postes et Télécommunications : 80 artisans du numérique et des télécoms distingués](https://www.linfodrome.com/societe/129322-postes-et-telecommunications-80-artisans-du-numerique-et-des-telecoms-distingues)** — Linfodrome, 29 December 2026
 
-2026-2028 roadmap: 40 projects; coverage of every locality over 800 people targeted by end-2030.
+Côte d'Ivoire's digital transition minister said in December 2026 that the 2026-2028 roadmap holds 40 structuring projects. He set a target of network coverage for every locality with more than 800 inhabitants by the end of 2030.
 
 </div>
 
@@ -718,7 +718,7 @@ Police arrested 17 suspected members of a sextortion and cybercrime network in A
 
 **[Lutte contre la cybercriminalité transfrontalière : Le FBI tend la main à la Côte d’Ivoire](https://afriksoir.net/lutte-contre-la-cybercriminalite-transfrontaliere-le-fbi-tend-la-main-a-la-cote-divoire/)** — Afrik Soir, 30 December 2026
 
-Retrospective on the July 2026 US visit to Abidjan that shaped a sextortion task force with the FBI.
+A US federal sextortion prosecutor visited Côte d'Ivoire's economic and financial crime unit on 23 and 24 July 2026. The two sides discussed a transnational task force, with the FBI helping to identify suspects. Arrests and prosecutions would remain with Ivorian authorities.
 
 </div>
 

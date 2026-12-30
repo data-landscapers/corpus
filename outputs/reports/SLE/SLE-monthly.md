@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: SLE
 ledger_rows: 64
 not_held: 3
-record: c64bb6848f9f
+record: b4264c364a6f
 ---
 
 # News, Nov – Dec 2026
@@ -574,7 +574,7 @@ Summarised under [Data Exchange](#data-exchange).
 
 **[Sierra Leone links digital farmer registry to national ID infrastructure](https://www.biometricupdate.com/202612/sierra-leone-links-digital-farmer-registry-to-national-id-infrastructure)** — Biometric Update, 30 December 2026
 
-National ID is mandatory for the new biometric farmer registry; 2,000 enrolled against 300,000 target.
+Sierra Leone's pilot digital farmer registry has enrolled 2,000 farmers against a first-phase target of 300,000. Enrolment requires the national ID. Nationwide rollout is planned for the first half of 2027.
 
 </div>
 
@@ -1206,7 +1206,7 @@ Statistics Sierra Leone said in December 2026 that census counting continues unt
 
 **[Sierra Leone resumes unfinished census on 4 January](https://frontlineafrica.tv/sierra-leone-census-resumes-january-4-2027/)** — Frontline Africa, 29 December 2026
 
-Unfinished digital census resumes 4 January and runs to 20 January; preliminary results due March 2027.
+Sierra Leone's digital census resumes on 4 January 2027 to reach households missed before main counting closed on 18 December 2026. Fieldwork is due to run to 20 January. Delayed pay, missing staff and connectivity problems had disrupted the count.
 
 </div>
 

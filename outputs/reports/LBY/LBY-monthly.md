@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: LBY
 ledger_rows: 77
 not_held: 3
-record: e1a61e046a64
+record: 6d201c9f45c3
 ---
 
 # News, Nov – Dec 2026
@@ -306,7 +306,7 @@ Chad brought fibre links into service in eastern localities at Amdjarass and beg
 
 **[Chad Begins 1,028 km Fibre Optic Project Connecting to Kufra, Libya](https://libyaherald.com/2026/12/updated-chad-launches-1028-km-fibre-optic-connection-to-southeastern-libyan-town-of-kufra)** — Libya Herald, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
 
-Updated report adds Libya's O3 Group: Medusa cable capacity at Benghazi agreed for Chad.
+Chad began work in December 2026 on a 1,028 km fibre link from Amdjarass to Kufra in Libya. Safitel Chad is financing and building it. Libya's O3 Group says the arrangement includes capacity for Chad on the Medusa subsea cable at Benghazi.
 
 </div>
 
@@ -964,7 +964,7 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 **[الدبيبة يتابع سير العملية التعليمية ومستجدات المشروع الوطني للتعليم الإلكتروني.](https://lana.gov.ly/post.php?id=373284&lang=ar)** — Libyan News Agency (LANA), 30 December 2026
 
-Prime minister reviews the implementation plan for the national e-learning and interactive textbook project.
+Libya's Government of National Unity prime minister reviewed education plans on 30 December 2026. The meeting covered progress on the national e-learning and interactive textbook project.
 
 </div>
 

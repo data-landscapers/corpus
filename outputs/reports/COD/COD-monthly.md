@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: COD
 ledger_rows: 89
 not_held: 4
-record: 682fe62bcbfd
+record: 25de02b510ca
 ---
 
 # News, Nov – Dec 2026
@@ -290,7 +290,7 @@ A Public Citizen review examines the data sharing agreements 17 countries signed
 
 **[DR Congo Telecoms Ministry defends José Mpanda against allegations, cites sector reforms and international achievements](https://techreviewafrica.com/news/9070/dr-congo-telecoms-ministry-defends-jos-mpanda-against-allegations-cites-sector-reforms-and-international-achievements)** — Tech Review Africa, 30 December 2026
 
-DR Congo's telecoms ministry answers allegations over its minister and the regulator dispute.
+DR Congo's telecoms ministry rejected allegations against Minister José Mpanda on 29 December 2026, including interference with the telecoms regulator. It says the institutional dispute stems from Constitutional Court proceedings brought by the government.
 
 </div>
 
@@ -1226,7 +1226,7 @@ DR Congo's state news agency ACP will launch its digital newswire on 30 December
 
 **[L’ACP lance son Fil d’actualité pour renforcer la modernisation numérique des médias publics](https://acp.cd/nation/lacp-lance-son-fil-dactualite-pour-renforcer-la-modernisation-numerique-des-medias-publics/)** — Agence congolaise de presse, 30 December 2026
 
-DR Congo's state news agency launches a digital newswire after four years of testing.
+DR Congo's state news agency ACP launched a digital newswire in Kinshasa on 30 December 2026, after four years of testing. It runs on satellite connectivity and its own platform. The communication minister presented it as a tool against disinformation.
 
 </div>
 
@@ -1422,7 +1422,7 @@ The DR Congo's digital development agency presented RDC Connect, a national plat
 
 **[Le CATI-RDC lance officiellement son Plan stratégique 2026-2030](https://cati.gouv.cd/2026/12/29/le-cati-rdc-lance-officiellement-son-plan-strategique-2026-2030/)** — CATI-RDC, 29 December 2026
 
-CATI-RDC launches its 2026-2030 plan to support inventors and become a national IP office.
+DR Congo's Technology and Innovation Support Centre launched its first strategic plan, covering 2026-2030, on 29 December 2026. It aims to support about 500 inventors and innovators and to become a national intellectual property and innovation office.
 
 </div>
 
@@ -1430,7 +1430,7 @@ CATI-RDC launches its 2026-2030 plan to support inventors and become a national 
 
 **[CATI-RDC develops five-year strategic plan, targets tansformation into national intellectual property office by 2030](https://techreviewafrica.com/news/9064/cati-rdc-develops-five-year-strategic-plan-targets-tansformation-into-national-intellectual-property-office-by-2030)** — Tech Review Africa, 30 December 2026
 
-CATI-RDC's five-year plan, estimated at US$56,998,300 for 2027, and its first 100 days.
+DR Congo's Technology and Innovation Support Centre has launched a five-year plan, its coordinator said in December 2026. It puts the 2027 budget estimate at US$56,998,300. The centre aims to become a national office for intellectual property and innovation.
 
 </div>
 
@@ -1592,7 +1592,7 @@ Expertise France opened recruitment on 30 November 2026 for a transport data ana
 
 **[RGPH-2 : Guylain Nyembo sensibilise au Maniema, la cartographie censitaire attendue dans deux mois](https://actualite.cd/2026/12/10/rgph-2-guylain-nyembo-sensibilise-au-maniema-la-cartographie-censitaire-attendue-dans)** — ACTUALITE.CD, 10 December 2026
 
-Census mapping due in about two months, enumeration July 2027; minister says data stays from tax and security bodies.
+DR Congo's planning minister expects census mapping to start in about two months. Enumeration is due in July 2027. He told Maniema officials that individual data would not reach security services or tax officials.
 
 </div>
 

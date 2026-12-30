@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: BFA
 ledger_rows: 70
 not_held: 5
-record: 64130a822aea
+record: 8124ed743acb
 ---
 
 # News, Nov – Dec 2026
@@ -56,7 +56,7 @@ record: 64130a822aea
 
 **[Burkina Faso : La première conférence annuelle des cadres des douanes débouche sur des réformes numériques et opérationnelles](https://faso7.com/2026/12/29/burkina-faso-la-premiere-conference-annuelle-des-cadres-des-douanes-debouche-sur-des-reformes-numeriques-et-operationnelles/)** — Faso7, 29 December 2026
 
-Customs roadmap: SYDONIA upgrades, AI for valuation, cyber hardening; 2026 receipts above 1,500bn.
+Burkina Faso's first annual customs conference closed on 29 December 2026 by recommending a multi-year digital strategy within the directorate's strategic plan. Proposals included application audits, stronger cybersecurity and AI for customs valuation. Receipts for 2026 had passed 1,500 billion CFA francs.
 
 </div>
 
@@ -70,7 +70,7 @@ Customs roadmap: SYDONIA upgrades, AI for valuation, cyber hardening; 2026 recei
 
 **[Burkina Faso : 83 % d’exécution du programme numérique en 2026, le gouvernement accélère la transformation digitale](https://voxsahel.com/?p=4612)** — Vox Sahel, 29 December 2026
 
-Ministry review: 164 procedures digitised, 320 localities on 3G/4G, Starlink talks finalised.
+Burkina Faso's digital transition ministry reported 83% physical execution of its 2026 work plan at 30 November. It cited 3G or 4G coverage for 320 more localities, 164 procedures digitised and the start of mass enrolment for a unique identifier. It also reported a finalised AI roadmap and concluded talks with Starlink.
 
 </div>
 
@@ -1076,7 +1076,7 @@ Two founders of Gũundi gave an interview to leFaso.net. Gũundi is a Burkina Fa
 
 **[Burkina Faso : Prodigieux ! Des jeunes lancent Kuilinga OS, un système d’exploitation et sa suite bureautique](https://www.digitalbusiness.africa/burkina-faso-prodigieux-des-jeunes-lancent-kuilinga-os-un-systeme-dexploitation-et-sa-sui)** — Digital Business Africa, 30 December 2026
 
-Young Burkinabè developers present a local operating system and AI-assisted office suite.
+Young Burkinabè developers presented Kuilinga OS in Ouagadougou on 29 December 2026, with an office suite and a built-in AI assistant. They pitch it as a way to reduce dependence on foreign software.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: CPV
 ledger_rows: 46
 not_held: 19
-record: 6805f42d2c27
+record: 35595ed14b7f
 ---
 
 # News, Nov – Dec 2026
@@ -298,7 +298,7 @@ Summarised under [Domestic budget appropriations and expenditure](#domestic-budg
 
 **[Incidente informático condiciona acesso ao Cadastro Social Único em todo o país](https://www.inforpress.cv/en/incidente-informatico-condiciona-acesso-ao-cadastro-social-unico-em-todo-o-pais)** — Inforpress, 29 December 2026
 
-Suspected attack of 28 Dec halts registrations nationwide; data loss unconfirmed; police informed.
+A suspected cyberattack on 28 December 2026 suspended registrations and updates on Cabo Verde's Single Social Registry across the country. Data loss or extraction has not been confirmed, and the case has gone to the Judicial Police.
 
 </div>
 
@@ -748,7 +748,7 @@ The World Economic Forum projects 217 million jobs created and 128 million lost 
 
 **[Ministro António Baptista propõe programa “Cabo Verde Empreende” e defende reforço do investimento no setor primário](https://www.governo.cv/ministro-antonio-baptista-propoe-programa-cabo-verde-empreende-e-defende-reforco-do-investimento-no-setor-primario/)** — Governo de Cabo Verde, 30 December 2026
 
-Programme due January 2027 puts digital literacy and cyber-risk skills under the digital economy directorate.
+Cabo Verde's economy and digital transition minister said in December 2026 that the government is preparing a Cabo Verde Empreende programme for January 2027. It includes digital literacy and safer use of cyberspace. The telecommunications and digital economy directorate leads that strand.
 
 </div>
 

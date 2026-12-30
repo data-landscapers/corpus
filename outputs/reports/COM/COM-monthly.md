@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: COM
 ledger_rows: 28
 not_held: 21
-record: 4485e69a8a5d
+record: 6dc5b7ed5c40
 ---
 
 # News, Nov – Dec 2026
@@ -324,7 +324,7 @@ Comoros began training household enumerators on Anjouan for its Single Social Re
 
 **[Déploiement du Registre social unique : Anjouan prépare l’enregistrement de 6187 ménages vulnérables](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/d%C3%A9ploiement-du-registre-social-unique-anjouan-pr%C3%A9pare-l%E2%80%99enregistrement-de-6187-m%C3%A9nages-vuln%C3%A9rables-.html)** — La Gazette des Comores, 30 December 2026
 
-Anjouan prepares to enrol 6,187 households in Comoros' Single Social Registry.
+Comoros briefed local leaders on Anjouan on 29 December 2026 before surveys for the Single Social Registry. The island phase is to enrol 6,187 vulnerable households in 29 villages.
 
 </div>
 

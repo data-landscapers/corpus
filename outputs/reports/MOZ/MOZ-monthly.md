@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: MOZ
 ledger_rows: 96
 not_held: 13
-record: fba2f30a0204
+record: 295d466febd6
 ---
 
 # News, Nov – Dec 2026
@@ -342,7 +342,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Chapo promulga Lei do Financiamento Colaborativo](https://opais.co.mz/chapo-promulga-lei-do-financiamento-colaborativo/)** — O País, 30 December 2026
 
-Crowdfunding law promulgated 30 December 2026: digital platforms, investor protection, MSME access to capital.
+President Daniel Chapo has promulgated Mozambique's crowdfunding law. It sets rules for digital funding platforms, investor protection and fraud prevention, with micro, small and medium firms as a particular target.
 
 </div>
 
@@ -870,7 +870,7 @@ Mozambique's Registries and Notary Services portal now issues criminal record ce
 
 **[Malawi Immigration Chief Admits Passport Backlog Will Run Into 2027](https://allafrica.com/stories/202612290041.html)** — AllAfrica (Nyasa Times), 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a>
 
-Passport backlog target slips to December 2027; migration data system still not at all 14 formations.
+In April 2026 the government set 30 April as the deadline to clear half the passport backlog. Malawi's immigration chief now targets December 2027 for clearing it, citing shortages of booklets and consumables. He said the migration data system is not yet fully in place across all 14 formations.
 
 </div>
 
@@ -1080,7 +1080,7 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 
 **[BIOFIN: Mozambique advances biodiversity integration into national planning and budgeting](https://www.undp.org/mozambique/news/biofin-mozambique-advances-biodiversity-integration-national-planning-and-budgeting)** — UNDP Mozambique, 30 December 2026
 
-Biodiversity data and monitoring platform and results-based budgeting guidelines validated in Maputo, December 2026.
+A Maputo workshop held from 14 to 18 December 2026 technically validated a national platform for biodiversity information and monitoring. It also validated guidelines for results-based budgeting. Both were developed with UNDP under the BIOFIN initiative.
 
 </div>
 
@@ -1674,7 +1674,7 @@ INTIC took part in the formal kick-off of Mozambique's national household and in
 
 **[Moçambique procura solução para défice financeiro de 40% do censo de 2027](https://www.rtp.pt/noticias/economia/mocambique-procura-solucao-para-defice-financeiro-de-40-do-censo-de-2027_n1783261)** — RTP (Lusa), 4 December 2026
 
-40% of the US$110m digital census still unfunded in December 2026; over 110,000 tablets due.
+Mozambique's statistics institute said in December 2026 that 40% of funding for the 2027 census, its first digital one, was still missing. The census is costed at US$110 million. The institute expects more than 110,000 tablets to start reaching the country in early 2027.
 
 </div>
 

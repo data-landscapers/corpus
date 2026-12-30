@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: XAF
 ledger_rows: 256
 not_held: 3
-record: ab2c3f940efe
+record: 7331839f3a90
 ---
 
 # News, Nov – Dec 2026
@@ -1994,7 +1994,7 @@ SpaceHubs Africa counts 69 satellites launched by 18 African countries, with Egy
 
 **[Africa’s D2D Connectivity Ambitions Are Accelerating](https://www.telecomreviewafrica.com/articles/features/29676-africas-d2d-connectivity-ambitions-are-accelerating/)** — Africa Telecom Review, 30 December 2026
 
-32 operator D2D partnerships per GSA; 13% of sub-Saharan operators have satellite deals v 19% globally.
+An Africa Telecom Review article of December 2026 surveys satellite-to-phone services, which connect ordinary smartphones without ground towers. It reports that 13% of sub-Saharan operators have satellite agreements, against 19% globally.
 
 </div>
 
@@ -2022,7 +2022,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[How Africa’s Internet Actually Reaches the Rest of the World](https://www.telecomreviewafrica.com/articles/features/29666-how-africas-internet-actually-reaches-the-rest-of-the-world/)** — Africa Telecom Review, 30 December 2026
 
-77 active or planned cable systems in 2025; over half of international bandwidth sits in five countries.
+An Africa Telecom Review explainer of December 2026 describes the subsea cables that link Africa to the internet. It counts 77 active or planned systems in 2025. Five countries hold over half of international bandwidth.
 
 </div>
 
