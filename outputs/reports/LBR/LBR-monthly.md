@@ -1,11 +1,11 @@
 ---
 title: Liberia — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: LBR
-ledger_rows: 60
+ledger_rows: 62
 not_held: 6
-record: d4861b96f583
+record: 1f3359ebf9b3
 ---
 
 # News, Nov – Dec 2026
@@ -915,6 +915,34 @@ Liberia's Commerce Ministry said it is developing a National Single Window, an E
 **[NEC Launches New Website to Strengthen Electoral Transparency and Public Trust](https://www.undp.org/liberia/press-releases/nec-launches-new-website-strengthen-electoral-transparency-and-public-trust)** — UNDP Liberia, 16 December 2026
 
 Liberia's National Elections Commission launched a new website on 15 December 2026. It was built with UNDP support and funded by the EU, Irish Aid and Sweden. The site has cybersecurity and backup features. It replaces a vulnerable site, ahead of the 2029 elections.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central bank Supervisory Reporting System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Request for Expressions of Interest: Design, Development, Implementation and Support of a Supervisory Reporting System (CBL/EOI/02/2026)](https://cbl.org.lr/sites/default/files/documents/EOI%20for%20Consultancy%20or%20Firm%20Selection%20for%20the%20Design%2C%20Development%2C%20Implementation%20and%20Support%20of%20a%20Supervisory%20Reporting%20System.pdf)** — Central Bank of Liberia, 28 December 2026
+
+Bank returns platform with tamper-evident ledger and AI-assisted reporting; bids close 25 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Revenue authority new IT infrastructure</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liberia: LRA Targets U.S.$1.6b in 2027](https://allafrica.com/stories/202612300126.html)** — Liberian Observer via allAfrica, 30 December 2026
+
+LRA targets US$1.6bn for 2027 and asks for 5% of revenue to build new IT infrastructure.
 
 </div>
 
