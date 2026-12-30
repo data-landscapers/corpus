@@ -1,11 +1,11 @@
 ---
 title: Eswatini — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: SWZ
 ledger_rows: 41
 not_held: 2
-record: 819d10fa91ea
+record: b0a3b778e349
 ---
 
 # News, Nov – Dec 2026
@@ -255,6 +255,14 @@ Eswatini launched the Digital Eswatini Project on 11 December 2026, financed by 
 **[E1.1BN TO BRING GOVT SERVICES CLOSER](https://eswatinipositivenews.online/e1-1bn-to-bring-govt-services-closer/)** — Eswatini Positive News, 12 December 2026
 
 Eswatini launched the World Bank-funded Digital Eswatini Project, worth E1.1 billion. It is to widen connectivity, put more public services online and train 200,000 people in digital skills. It also provides for cybersecurity and data protection.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Eswatini faces strict conditions to unlock US$65 million digital funding](https://www.finguardmagazine.com/technology/eswatini-faces-strict-conditions-to-unlock-us65-million-digital-funding/)** — FinGuard Magazine, 28 December 2026
+
+Full US$65m Digital Eswatini package is conditional: missed milestones risk part of the funding.
 
 </div>
 

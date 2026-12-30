@@ -5,7 +5,7 @@ period: 2026-11-01 to 2026-12-30
 place: ZMB
 ledger_rows: 90
 not_held: 26
-record: 02c4d2ed036d
+record: 8889a68d83b0
 ---
 
 # News, Nov – Dec 2026
@@ -587,6 +587,14 @@ Summarised under [Cybersecurity](#cybersecurity).
 **[Zambia says IP addresses behind govt website hacks tracked](https://www.zambiamonitor.com/zambia-says-ip-addresses-behind-govt-website-hacks-tracked/)** — Zambia Monitor, 29 December 2026
 
 Zambia's cyber security agency says it has identified IP addresses used in attacks on government websites, but investigators are still establishing who was responsible. It said five sites had been restored and no data stolen.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[ZAMPORTAL was not compromised in recent cyberattacks – ZCSA](https://diggers.news/local/2026/12/30/zamportal-was-not-compromised-in-recent-cyberattacks-zcsa/)** — News Diggers!, 30 December 2026
+
+Agency says the Government Service Bus escaped the attacks and public services can be used with confidence.
 
 </div>
 
