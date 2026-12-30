@@ -3,9 +3,9 @@ title: Algeria — News, Nov – Dec 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 place: DZA
-ledger_rows: 95
+ledger_rows: 102
 not_held: 6
-record: 7e2ba9603899
+record: d9951e956052
 ---
 
 # News, Nov – Dec 2026
@@ -606,6 +606,20 @@ Algeria's health minister told parliament the sector runs more than 45 digital p
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Djillali Liabes University data centre, Sidi Bel Abbès</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[سيدي بلعباس: جامعة "جيلالي ليابس" وشركة "هواوي" تبحثان انجاز مركز بيانات متطور](https://news.radioalgerie.dz/ar/node/102707)** — Radio Algérienne, 30 December 2026
+
+University of Sidi Bel Abbes and Huawei Algeria discuss building a data centre; no deal or figure announced.
+
+</div>
+
+</div>
+
 ### Technical Capacity
 
 <div class="monthly-story" markdown="1">
@@ -946,6 +960,20 @@ Djezzy and Banque Nationale d'Algérie agreed to put payment terminals in Djezzy
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Remote bank account opening for nationals abroad</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Chaib : le ministère des Affaires étrangères œuvre à concrétiser plusieurs projets pour mieux prendre en charge les préoccupations de la diaspora](https://news.radioalgerie.dz/fr/node/102633)** — Radio Algérienne, 29 December 2026
+
+Remote passport renewal live since June 2026; consulates to join civil register; diaspora bank accounts due Q1 2027.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -993,6 +1021,20 @@ Algeria's commercial register now lets companies confirm their beneficial owner 
 **[11 ولاية معنية بإحصاء العقار الاقتصادي.. الداخلية تتابع تقدم العملية](https://www.echoroukonline.com/11-ولاية-معنية-بإحصاء-العقار-الاقتصادي)** — Echorouk El Yawmi, 24 December 2026
 
 Algeria's interior ministry held a meeting on the census of available economic land in 11 wilayas. Echorouk reported it on 24 December 2026. The review covers data on the national property directorate's platform. The aim is to steer land to investment projects.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Connection of consular posts to the national civil status register</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Chaib : le ministère des Affaires étrangères œuvre à concrétiser plusieurs projets pour mieux prendre en charge les préoccupations de la diaspora](https://news.radioalgerie.dz/fr/node/102633)** — Radio Algérienne, 29 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
@@ -1143,6 +1185,20 @@ Algeria's health ministry issued an instruction on 27 December 2026 on moving pa
 **[إطلاق الدفتر الوطني لمتابعة الحمل وتطبيق "حملي DZ"](https://www.echoroukonline.com/%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d8%a7%d9%84%d8%af%d9%81%d8%aa%d8%b1-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a-%d9%84%d9%85%d8%aa%d8%a7%d8%a8%d8%b9%d8%a9-%d8%a7%d9%84%d8%ad%d9%85%d9%84-%d9%88%d8%aa%d8%b7)** — Echorouk El Yawmi, 27 December 2026
 
 Algeria's health ministry launched a national pregnancy follow-up record and the Hamli DZ app on 27 December 2026. The app gives women access to their digital medical file, reminders and a directory of maternity services.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CNAS litigation and legal-affairs case application</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الصندوق الوطني للتأمينات الاجتماعية يعزز رقمنة تسيير ملفات المنازعات والشؤون القانونية](https://news.radioalgerie.dz/ar/node/102644)** — Radio Algérienne, 29 December 2026
+
+CNAS trains legal cells on a litigation case application ahead of rollout to all wilaya agencies.
 
 </div>
 
@@ -1321,6 +1377,48 @@ Algeria's labour minister told a parliamentary committee that the sector now off
 **[وزارة الشؤون الدينية تُطلق بوابة إلكترونية للتوظيف والمسابقات](https://www.echoroukonline.com/وزارة-الشؤون-الدينية-تُطلق-بوابة-إلكت)** — Echorouk El Yawmi, 23 December 2026
 
 Algeria's Ministry of Religious Affairs and Endowments has launched a portal for its recruitment competitions at tawdif.marw.dz, according to a report of 23 December 2026. Candidates can read competition notices and register online.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">"Write to the Secretary of State" platform for nationals abroad</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Chaib : le ministère des Affaires étrangères œuvre à concrétiser plusieurs projets pour mieux prendre en charge les préoccupations de la diaspora](https://news.radioalgerie.dz/fr/node/102633)** — Radio Algérienne, 29 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Apostille e-legalisation platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Chaib : le ministère des Affaires étrangères œuvre à concrétiser plusieurs projets pour mieux prendre en charge les préoccupations de la diaspora](https://news.radioalgerie.dz/fr/node/102633)** — Radio Algérienne, 29 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Consular management platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Chaib : le ministère des Affaires étrangères œuvre à concrétiser plusieurs projets pour mieux prendre en charge les préoccupations de la diaspora](https://news.radioalgerie.dz/fr/node/102633)** — Radio Algérienne, 29 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 

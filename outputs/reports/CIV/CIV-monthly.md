@@ -3,9 +3,9 @@ title: Cote d'Ivoire — News, Nov – Dec 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 place: CIV
-ledger_rows: 122
+ledger_rows: 123
 not_held: 9
-record: 49ea1d05b90a
+record: b0129f9a812a
 ---
 
 # News, Nov – Dec 2026
@@ -598,6 +598,20 @@ MTN Côte d'Ivoire launched 5G officially on 11 December 2026, the first operato
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Network coverage target for localities above 800 inhabitants</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Postes et Télécommunications : 80 artisans du numérique et des télécoms distingués](https://www.linfodrome.com/societe/129322-postes-et-telecommunications-80-artisans-du-numerique-et-des-telecoms-distingues)** — Linfodrome, 29 December 2026
+
+2026-2028 roadmap: 40 projects; coverage of every locality over 800 people targeted by end-2030.
+
+</div>
+
+</div>
+
 ### Energy
 
 <div class="monthly-story" markdown="1">
@@ -697,6 +711,14 @@ The US Justice Department on 4 December 2026 described sextortion cases pursued 
 **[Cybercriminalité et sextorsion : 17 suspects interpellés à Abobo, avec l’appui du FBI](https://www.fratmat.info/article/2646858/societe/cybercriminalite-et-sextorsion-17-suspects-interpelles-a-abobo-avec-lappui-du-fbi)** — Fraternite Matin, 7 December 2026
 
 Police arrested 17 suspected members of a sextortion and cybercrime network in Abobo, Abidjan, on 5 December 2026. The national financial prosecutor said this brings arrests in the inquiry since August to more than 29. The FBI collaborated, and the suspects are presumed innocent.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lutte contre la cybercriminalité transfrontalière : Le FBI tend la main à la Côte d’Ivoire](https://afriksoir.net/lutte-contre-la-cybercriminalite-transfrontaliere-le-fbi-tend-la-main-a-la-cote-divoire/)** — Afrik Soir, 30 December 2026
+
+Retrospective on the July 2026 US visit to Abidjan that shaped a sextortion task force with the FBI.
 
 </div>
 

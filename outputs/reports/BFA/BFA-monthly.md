@@ -3,9 +3,9 @@ title: Burkina Faso — News, Nov – Dec 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 place: BFA
-ledger_rows: 59
-not_held: 6
-record: a23dfc184f80
+ledger_rows: 70
+not_held: 5
+record: 64130a822aea
 ---
 
 # News, Nov – Dec 2026
@@ -35,6 +35,8 @@ record: a23dfc184f80
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
+<a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
@@ -43,6 +45,36 @@ record: a23dfc184f80
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
+
+### Strategies, plans and policies
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Multi-year digital strategy of the customs directorate</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina Faso : La première conférence annuelle des cadres des douanes débouche sur des réformes numériques et opérationnelles](https://faso7.com/2026/12/29/burkina-faso-la-premiere-conference-annuelle-des-cadres-des-douanes-debouche-sur-des-reformes-numeriques-et-operationnelles/)** — Faso7, 29 December 2026
+
+Customs roadmap: SYDONIA upgrades, AI for valuation, cyber hardening; 2026 receipts above 1,500bn.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Strategic orientations for postal development to 2030</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina Faso : 83 % d’exécution du programme numérique en 2026, le gouvernement accélère la transformation digitale](https://voxsahel.com/?p=4612)** — Vox Sahel, 29 December 2026
+
+Ministry review: 164 procedures digitised, 320 localities on 3G/4G, Starlink talks finalised.
+
+</div>
+
+</div>
 
 ### Legislation and regulation
 
@@ -251,8 +283,26 @@ Burkina Faso's Transitional Legislative Assembly adopted a new press and broadca
 ## Finance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
+<a href="#domestic-budget-appropriations-and-expenditure">Domestic budget appropriations and expenditure</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#new-investments">New investments</a>
 </nav>
+
+### Domestic budget appropriations and expenditure
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ministry work-plan execution</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Burkina Faso : 83 % d’exécution du programme numérique en 2026, le gouvernement accélère la transformation digitale](https://voxsahel.com/?p=4612)** — Vox Sahel, 29 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
 
 ### New investments
 
@@ -348,6 +398,34 @@ Burkina Faso's state is reportedly close to taking over Telecel Faso, the third 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Satellite market authorisation</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Burkina Faso : 83 % d’exécution du programme numérique en 2026, le gouvernement accélère la transformation digitale](https://voxsahel.com/?p=4612)** — Vox Sahel, 29 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">White-zone connectivity programme, first tranche</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Burkina Faso : 83 % d’exécution du programme numérique en 2026, le gouvernement accélère la transformation digitale](https://voxsahel.com/?p=4612)** — Vox Sahel, 29 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -359,6 +437,20 @@ Burkina Faso's state is reportedly close to taking over Telecel Faso, the third 
 **[Burkina Faso : La 21e Semaine du Numérique s’ouvre avec un accent sur la transformation digitale sécurisée et inclusive](https://digitalmagazine.bf/2026/11/28/burkina-faso-la-21e-semaine-du-numerique-souvre-avec-un-accent-sur-la-transformation-digitale-securisee-et-inclusive/)** — Digital Magazine Burkina, 28 November 2026
 
 Digital Magazine Burkina reported on 28 November 2026 on the opening of the 21st Digital Week on 24 November, themed on technological sovereignty. Moov Africa Burkina announced an in-country data centre and about 800 sites. It also announced internet price cuts of up to 65% and a 4G phone at 20,000 FCFA.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data repatriation programme</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Burkina Faso : 83 % d’exécution du programme numérique en 2026, le gouvernement accélère la transformation digitale](https://voxsahel.com/?p=4612)** — Vox Sahel, 29 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -461,6 +553,20 @@ UNHCR said on 4 December 2026 that an external actor exploited a vulnerability i
 **[Bobo-Dioulasso/Lutte contre la cybercriminalité : le ministre de la sécurité inaugure l’antenne régionale du Guiriko](https://ouaganews.net/bobo-dioulasso-lutte-contre-la-cybercriminalite-le-ministre-de-la-securite-inaugure-lantenne-regionale-du-guiriko/)** — OuagaNews, 7 December 2026
 
 Burkina Faso's security minister opened a regional anti-cybercrime unit in Bobo-Dioulasso on 7 December 2026. It brings the work of the central cybercrime brigade closer to victims in the Guiriko region.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">State digital platforms put through security testing</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Burkina Faso : 83 % d’exécution du programme numérique en 2026, le gouvernement accélère la transformation digitale](https://voxsahel.com/?p=4612)** — Vox Sahel, 29 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -702,6 +808,28 @@ The African Development Bank Group approved US$107.2 million in budget support f
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Administrative procedures live online</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Innovation et technologie : la 21e édition de la Semaine du numérique ouverte](https://www.sidwaya.info/2026/11/25/innovation-et-technologie-la-21e-edition-de-la-semaine-du-numerique-ouverte/)** — Sidwaya, 25 November 2026
+
+Burkina Faso's Prime Minister opened the 21st Semaine du numérique in Ouagadougou on 24 November 2026, under the theme of technological sovereignty. He said two modular government data centres were completed in 2025, 146 of 272 platforms launched since 2023 are operational, and 3,114 public sites are connected to the RESINA network. Ministers from Mali and Niger attended.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Burkina Faso : 83 % d’exécution du programme numérique en 2026, le gouvernement accélère la transformation digitale](https://voxsahel.com/?p=4612)** — Vox Sahel, 29 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Electronic government procurement system (e-GP)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -801,6 +929,20 @@ Terre des hommes plans to help Burkina Faso's authorities pilot a digital system
 **[Mines : Six nouvelles plateformes lancées pour accélérer la dématérialisation de l’administration](https://burkina24.com/2026/12/22/mines-six-nouvelles-plateformes-lancees-pour-accelerer-la-dematerialisation-de-ladministration/)** — Burkina24, 22 December 2026
 
 Burkina Faso's mines ministry launched six digital platforms on 22 December 2026, adding to ten brought into service in 2025. They include new online procedures, equipment exemptions handled with Customs and a local content platform.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National postal tracking platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Burkina Faso : 83 % d’exécution du programme numérique en 2026, le gouvernement accélère la transformation digitale](https://voxsahel.com/?p=4612)** — Vox Sahel, 29 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -926,6 +1068,20 @@ Two founders of Gũundi gave an interview to leFaso.net. Gũundi is a Burkina Fa
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kuilinga OS operating system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina Faso : Prodigieux ! Des jeunes lancent Kuilinga OS, un système d’exploitation et sa suite bureautique](https://www.digitalbusiness.africa/burkina-faso-prodigieux-des-jeunes-lancent-kuilinga-os-un-systeme-dexploitation-et-sa-sui)** — Digital Business Africa, 30 December 2026
+
+Young Burkinabè developers present a local operating system and AI-assisted office suite.
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
@@ -963,6 +1119,20 @@ Burkina Faso's communications regulator and the association EducommuniK opened a
 **[Burkina/Économie : La DGI renforce les capacités de ses agents pour accélérer sa digitalisation](https://lefaso.net/spip.php?article150547)** — leFaso.net, 5 November 2026
 
 Burkina Faso's tax directorate began training more than 400 agents on 4 November 2026 in three digital systems: e-filing, certified e-invoicing and the online cadastre. Sessions are held in four cities. The DISMEFIP project, co-funded by Swiss cooperation and the government, pays for it.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital skilling output for 2026</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Burkina Faso : 83 % d’exécution du programme numérique en 2026, le gouvernement accélère la transformation digitale](https://voxsahel.com/?p=4612)** — Vox Sahel, 29 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
