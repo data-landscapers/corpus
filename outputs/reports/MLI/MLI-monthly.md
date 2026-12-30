@@ -1,11 +1,11 @@
 ---
 title: Mali — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: MLI
-ledger_rows: 58
+ledger_rows: 60
 not_held: 1
-record: f4f34b34817c
+record: effe780adbbd
 ---
 
 # News, Nov – Dec 2026
@@ -418,6 +418,20 @@ Mali's customs passed CFAF 1,000 billion in revenue on 30 November 2026. The ann
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">.ml country-code internet domain</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cybercriminalité : «.ml » convoité par de sites suspects](https://malijet.com/a_la_une_du_mali/313471-cybercriminalite-ml-convoite-par-de-sites-suspects.html)** — Malijet, 28 December 2026
+
+RayonGo counts 2,219 .ml addresses among suspect sites; Mali cybercrime unit logged 1,338 cases in 2025.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -569,6 +583,20 @@ Mali's tax directorate presented a platform for paying vehicle tax and buying fi
 **[Mali : NDC ENERGIES renforce ses services de proximité grâce à un partenariat avec Orange Money](https://mali24.info/mali-ndc-energies-renforce-ses-services-de-proximite-grace-a-un-partenariat-avec-orange-money/)** — Mali 24, 23 December 2026
 
 Mali's fuel distributor NDC Energies has announced a partnership with Orange Money. It will offer the SARALI service at its filling stations. No terms or station numbers were published.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SAMA Money virtual Visa card</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mali : SAMA Money propose une carte Visa virtuelle gratuite](https://malijet.com/actualite_economique_du_mali/313491-mali-sama-money-propose-une-carte-visa-virtuelle-gratuite.html)** — Malijet, 30 December 2026
+
+Free virtual Visa card issued in-app, activated from CFA 1,000, funded from the SAMA wallet.
 
 </div>
 

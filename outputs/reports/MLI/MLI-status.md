@@ -1,12 +1,12 @@
 ---
 title: Mali: status report
-compiled: 2026-12-29
+compiled: 2026-12-30
 place: MLI
 region: XWA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 7
-sources_cited: 269
+sources_cited: 270
 sections_written: 39
 not_established: 0
 acquire_lines: 46
@@ -359,13 +359,13 @@ On 3 December 2026 [the education ministry handed 15,000 tablets carrying a teac
 
 [On 9 October 2026 the Council of Ministers took note of a fourth statistical master plan and its action plan for 2026-2030](https://icimali.com/mali-communique-du-conseil-des-ministres-du-vendredi-9-octobre-2026-cm-n2026-40-sgg46239-2/). [It is set on four axes, from management of the statistical system to the use of its output](https://icimali.com/mali-communique-du-conseil-des-ministres-du-vendredi-9-octobre-2026-cm-n2026-40-sgg46239-2/). [The previous master plan covered 2020-2024](https://instat-mali.org/laravel-filemanager/files/shares/ca/sdsmli20-24_ca.pdf). [The public statistics law of 24 February 2016](https://sgg-mali.ml/JO/2016/mali-jo-2016-12.pdf) underpins the plans and the national statistics council. [A 2017 law created a special account to fund censuses, surveys and the master plan, fed by at least 20 per cent of the statistical levy](https://sgg-mali.ml/JO/2017/mali-jo-2017-24.pdf). [A law of 7 May 2024 added a statistical levy to the statistics institute's resources, and a decree of 9 May 2024 gives the institute 15 per cent of it](https://sgg-mali.ml/JO/2024/mali-jo-2024-10.pdf). The text of the 2026-2030 plan has not been found.
 
-In 2023 [Mali scored above 89 per cent on data use in the World Bank's Statistical Performance Indicators](https://www.worldbank.org/en/programs/statistical-performance-indicators). [In 2023 it scored 50 to 69 per cent on data services and products, and 20 to 49 per cent on data sources and data infrastructure](https://www.worldbank.org/en/programs/statistical-performance-indicators). [No business or establishment census had been taken in twenty years, and no such survey in ten](https://www.worldbank.org/en/programs/statistical-performance-indicators). [Household, labour force, health and agricultural surveys were each fielded three or more times over the decade](https://www.worldbank.org/en/programs/statistical-performance-indicators).
+In 2023 [Mali scored above 89 per cent on data use in the World Bank's Statistical Performance Indicators](https://www.worldbank.org/en/programs/statistical-performance-indicators). [In 2023 it scored 50 to 69 per cent on data services and products, and 20 to 49 per cent on data sources and data infrastructure](https://www.worldbank.org/en/programs/statistical-performance-indicators). [Household, labour force, health and agricultural surveys were each fielded three or more times over the decade](https://www.worldbank.org/en/programs/statistical-performance-indicators).
 
-[The fifth population and housing census, planned for fieldwork in 2019, concluded in 2022](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=SE-0-SE-6-11793-11793A0101), delayed by infrastructure and security conditions. [It counted 22,395,489 residents, against 14,528,662 in 2009](https://www.instat-mali.org/laravel-filemanager/files/shares/rgph/rapport-resultats-globaux-rgph5_rgph.pdf). [Its directory of localities, giving population village by village, was published in January 2026](https://www.instat-mali.org/laravel-filemanager/files/shares/rgph/repvila-rgph5_rgph.pdf).
+[The fifth population and housing census, planned for fieldwork in 2019, concluded in 2022](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=SE-0-SE-6-11793-11793A0101), delayed by infrastructure and security conditions. [It put the population at 22,395,489, against 14,528,662 in 2009](https://www.instat-mali.org/laravel-filemanager/files/shares/rgph/rapport-resultats-globaux-rgph5_rgph.pdf). [That total includes an estimated 941,335 people in areas enumerators could not cover, modelled from satellite and census data](https://instat-mali.org/laravel-filemanager/files/shares/rgph/rapport-etat-structure-population-rgph5-rgph.pdf). [Tablets were used only in the more secure south, and paper questionnaires elsewhere](https://instat-mali.org/laravel-filemanager/files/shares/rgph/rapport-etat-structure-population-rgph5-rgph.pdf). [Its directory of localities, giving population village by village, was published in January 2026](https://www.instat-mali.org/laravel-filemanager/files/shares/rgph/repvila-rgph5_rgph.pdf).
 
 [The capacity of the statistical system scored 41.1 out of 100 in the Ibrahim Index in 2025, 36th of 54, up 10.5 points over 2016-2025](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-ml_EN.pdf). [Internet access across the structures of the statistical system reached 63 per cent in 2024, from 49 per cent in 2023](https://www.instat-mali.org/laravel-filemanager/files/shares/ca/rap-act-statistique-2024_ca.pdf). [The 2024 statistical yearbook appeared in April 2026](https://www.instat-mali.org/storage/346/anuair24_pub.pdf). [Trade statistics are compiled each year from the customs directorate's computerised records](https://www.instat-mali.org/laravel-filemanager/files/shares/pub/anuair-stat-cmext23_pub.pdf).
 
-[In April 2026 the statistics institute trained staff across the system in tablet collection on CSPro and ODK](https://instat-mali.org/fr/actualites-et-evenements/atelier-de-renforcement-des-capacites-des-cadres-du-ssn-sur-cspro-et-odk). In 2025 [rural clinics kept patient encounters on paper registers and sent aggregated monthly totals to DHIS2](https://www.healthdatacollaborative.org/fileadmin/uploads/hdc/Documents/Working_Groups/RHIS/B._Country-specific_documentation__case_studies__best_practices_/Community_HIS_country_case_studies/Case_studies/CS_Health_Data_Reporting_Challenges_in_Mali.pdf).
+[In April 2026 the statistics institute trained staff across the system in tablet collection on CSPro and ODK](https://instat-mali.org/fr/actualites-et-evenements/atelier-de-renforcement-des-capacites-des-cadres-du-ssn-sur-cspro-et-odk).
 
 ### Open data
 <!-- data.open -->
