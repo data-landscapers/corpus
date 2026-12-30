@@ -3,9 +3,9 @@ title: Ghana — News, Nov – Dec 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 place: GHA
-ledger_rows: 179
+ledger_rows: 185
 not_held: 9
-record: 6447a6e195d0
+record: 2eb6a472dcad
 ---
 
 # News, Nov – Dec 2026
@@ -131,6 +131,14 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[Data Forum urges government to expedite Statistics Bill and National Statistics Fund](https://www.graphic.com.gh/business/business-news/data-forum-urges-government-to-expedite-statistics-bill-and-national-statistics-fund.html)** — Graphic Online, 20 November 2026
 
 Ghana's Annual Forum for Data Producers, Users and Enhancers met in Accra on 17 November 2026. It urged the government to speed up the Statistics Bill and a National Statistics Fund. Three of nine priority actions agreed in 2025 are in place and six are in progress. Ministries and local assemblies were asked to set budget lines for statistics.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government Statistician urges Parliament to pass Statistics Bill in 2027](https://www.citinewsroom.com/2026/12/government-statistician-urges-parliament-to-pass-statistics-bill-in-2027/)** — Citi Newsroom, 30 December 2026
+
+Statistics Bill due before Parliament in 2027; 33 data-sharing agreements signed in 2026; GDP and CPI rebasing planned.
 
 </div>
 
@@ -505,6 +513,20 @@ Ghana launched a Government Digital Presence Governance Framework on 16 December
 **[Sam George orders all government websites to migrate to .gov.gh by Dec 31](https://www.citinewsroom.com/2026/12/sam-george-orders-all-government-websites-to-migrate-to-gov-gh-by-dec-31/)** — Citi Newsroom, 16 December 2026
 
 Ghana's communications minister gave government institutions until 31 December 2026 to move official websites to .gov.gh, with a crackdown from 1 January 2027. Addresses must be registered through the National Information Technology Agency. See the companion item on update timelines.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Securities Industry (Data Reporting Service Providers) Guidelines 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Securities Industry (Data Reporting Service Providers) Guidelines](https://sec.gov.gh/securities-industry-data-reporting-service-providers-guidelines/)** — Securities and Exchange Commission Ghana, 29 December 2026
+
+Market-data providers need SEC registration; breaches and outages reported within 24 hours; records 7 years.
 
 </div>
 
@@ -2806,6 +2828,14 @@ A UNESCO-backed project will map the risks AI poses to 13- to 17-year-olds in Ni
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Protecting Adolescents in the Age of AI: Nigeria and Ghana chart a path to safer digital futures](https://africarenewal.un.org/en/magazine/protecting-adolescents-age-ai-nigeria-and-ghana-chart-path-safer-digital-futures)** — Africa Renewal, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Three-month mapping of policies and safeguards for 13- to 17-year-olds follows 17 December Abuja consultation.
+
+</div>
+
 </div>
 
 ## Inclusion
@@ -3033,6 +3063,76 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[GSS targets more accurate picture of Ghana’s economy through rebasing](https://www.myjoyonline.com/gss-targets-more-accurate-picture-of-ghanas-economy-through-rebasing/)** — MyJoyOnline, 11 December 2026
 
 The Ghana Statistical Service said it is rebasing gross domestic product from 2013 to 2025. It expects to finish by mid-2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">District-level poverty data</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Government Statistician urges Parliament to pass Statistics Bill in 2027](https://www.citinewsroom.com/2026/12/government-statistician-urges-parliament-to-pass-statistics-bill-in-2027/)** — Citi Newsroom, 30 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ghana Living Standards Survey Round Eight</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Government Statistician urges Parliament to pass Statistics Bill in 2027](https://www.citinewsroom.com/2026/12/government-statistician-urges-parliament-to-pass-statistics-bill-in-2027/)** — Citi Newsroom, 30 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated Business Establishment Survey Two</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Government Statistician urges Parliament to pass Statistics Bill in 2027](https://www.citinewsroom.com/2026/12/government-statistician-urges-parliament-to-pass-statistics-bill-in-2027/)** — Citi Newsroom, 30 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Quarterly employment statistics</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Government Statistician urges Parliament to pass Statistics Bill in 2027](https://www.citinewsroom.com/2026/12/government-statistician-urges-parliament-to-pass-statistics-bill-in-2027/)** — Citi Newsroom, 30 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Rebasing of the consumer price, producer price and industrial production indices</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Government Statistician urges Parliament to pass Statistics Bill in 2027](https://www.citinewsroom.com/2026/12/government-statistician-urges-parliament-to-pass-statistics-bill-in-2027/)** — Citi Newsroom, 30 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
