@@ -3,9 +3,9 @@ title: Somalia — News, Nov – Dec 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 place: SOM
-ledger_rows: 57
+ledger_rows: 58
 not_held: 1
-record: b6ec898dd481
+record: 2259a73296bf
 ---
 
 # News, Nov – Dec 2026
@@ -783,6 +783,20 @@ Somalia aims to offer all 78 federal government services at its Halmeel centre i
 **[Somalia Plans to Move Government Services Online](https://www.dawan.africa/news/somalia-plans-to-move-government-services-online)** — Dawan Africa, 23 December 2026
 
 Somalia plans to move government services online, the head of its Halmeel service centre said. Citizens would apply, pay and receive documents remotely. He hopes work to explore the system will start in the new year.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Federal electronic visa</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SPECIAL INVESTIGATION: Somalia’s $80 e-visa charge – Who gets the extra $16?](https://somalidesk.com/article/special-investigation-somalia-s-80-e-visa-charge-who-gets-the-extra-16-b6845)** — SomaliDesk, 28 December 2026
+
+MP seeks audit of e-visa payments: some applicants charged $80 for a $64 visa through two banks.
 
 </div>
 
