@@ -11,14 +11,20 @@ BDI,easybusiness.bi,Burundi,business,,Agence de Développement du Burundi,,2024-
 BEN,monentreprise.bj,Benin,business,,APIEx,,2020-03-04-ben-gouv-bj-facilites-creation-entreprise
 BEN,monentreprise.bj,Benin,business,www.monentreprise.bj,APIEx,,2024-01-01-ben-apiex-guide-pratique-formalisation
 BEN,service-public.bj,Benin,other,national public services portal,Government of Benin,,2026-11-02-ben-wadagni-simplification-services-administratifs
+BEN,monentreprise.bj,MONENTREPRISE.BJ,business,monentreprise.bj,APIEx,,2025-01-30-ben-monentreprise-bj-une-revolution-numerique-pour-simplifier-la-creation
+BEN,plateforme de l'APIEx,Benin,business,online,APIEx,national,2026-02-24-ben-le-nouveau-moteur-de-lattractivite-du-benin-et-si-la-competitivite-dun
+BEN,APIEx-Benin online business creation platform,Benin,business,online,Government of Benin,,2024-11-13-ben-after-working-du-ministere-de-leconomie-sur-le-climat-des-affaires-et
 BFA,e-RCCM (e-actes-rccm.gov.bf),Burkina Faso,business,e-actes-rccm.gov.bf,Ministere de la Justice et des Droits humains,national,2025-12-15-justice-transformation-numerique-triple-lancement
 BFA,Beneficial owners register (Tribunal de commerce de Ouagadougou),Burkina Faso,other,,Commercial courts,,2025-05-08-bfa-transparence-dans-les-industries-extractives-la-chambre-des-mines-du-b
 BFA,plateforme de declaration des beneficiaires effectifs,BO declaration platform,other,,Ministry of Justice,national,2024-09-23-bfa-assechement-des-sources-de-financement-des-groupes-armes-le-gouverneme
 BFA,registre des beneficiaires effectifs,BO register of the Ouagadougou commercial court,other,,Tribunal de commerce de Ouagadougou,mining title holders,2025-03-24-bfa-declaration-des-beneficiaires-reels-des-entreprises-minieres-un-dispos
 BFA,e-RCCM,Burkina Faso,business,e-acte-rccm.gov.bf,Ministry of Justice,,2025-12-16-bfa-burkina-trois-plateformes-numeriques-lancees-pour-faciliter-les-demarc
 BFA,CEFORE online business-creation portal,Burkina Faso,business,creerentreprise.me.bf,Maison de l'Entreprise du Burkina Faso (CEFORE),,2026-11-13-bfa-cefore-preparer-votre-creation-d-entreprise
+BFA,www.creerentreprise.bf,Burkina Faso,business,,Maison de l'Entreprise du Burkina Faso,,2026-06-01-bfa-formalites-de-creation-d-entreprises-pour-les-personnes-morales
+BFA,rbe.gov.bf,Burkina Faso,business,online beneficial ownership register,Ministry of Justice,commercial courts,2024-09-24-bfa-burkina-faso-lancement-de-via-rbe-gov-bf-le-registre-electronique-des
 BWA,Online Business Registration System (OBRS),Botswana,business,Foster Moore software,CIPA,,2025-02-05-bwa-businessweekly-cipa-obrs-it-system
 BWA,VERNE-BO beneficial ownership register,Botswana,business,Foster Moore,CIPA,,2025-02-05-bwa-businessweekly-cipa-obrs-it-system
+BWA,Online Business Registration System (OBRS),Botswana,business,Foster Moore Verne,Companies and Intellectual Property Authority,,2025-03-23-bwa-how-botswana-is-using-the-beneficial-ownership-data-standard-to-power
 CAF,Guichet Unique de Formalisation des Entreprises (GUFE),Central African Republic,business,,GUFE RCA,"branches at Bangui, Bambari, Berberati",2026-02-03-gufe-antenne-berberati-operationnelle
 CAF,GUFE-RCA,Central African Republic,business,,Ministry of Commerce and Industry,,2026-05-14-caf-centrafrique-le-gufe-rca-lance-un-site-internet-pour-moderniser-la-cre
 CAF,Registre du Commerce et du Crédit Mobilier (RCCM),Central African Republic,business,Guichet Unique de Formalité des Entreprises,Ministry of Commerce and Industry,,2025-10-29-caf-centrafrique-vers-un-rccm-numerise-pour-booster-l-economie-nationale
@@ -30,8 +36,11 @@ CIV,Guichet Unique de Formalites d'Entreprise,Cote d'Ivoire,business,,CEPICI,,20
 CIV,GUDIP,Cote d'Ivoire,other,,CEPICI / Direction generale de l'Economie,,2026-08-11-civ-cote-d-ivoire-le-delai-de-creation-d-entreprise-en-ligne-ramene-a-2-4
 CIV,Annuaire IDU,Annuaire IDU (Identifiant Unique),business,www.annuaireidu.ci,CEPICI,,2025-07-10-civ-environnement-des-affaires-le-cepici-lance-l-annuaire-idu-un-registre
 CIV,CEPICI guichet unique,Cote d'Ivoire,business,,"CEPICI, built by SNDI",,2026-07-28-civ-digitalisation-des-services-publics-en-cote-d-ivoire-les-applications
+CIV,E-entreprise,E-entreprise,business,,CEPICI,,2024-02-26-civ-cote-divoire-la-creation-dentreprises-en-hausse-de-6-grace-au-digital
 CMR,Registre du commerce et du crédit mobilier (RCCM),Cameroun,business,RCCM management software solution,Ministère de la Justice du Cameroun,30 sites (greffes and centres de formalités des entreprises) and national file,2024-04-03-ohada-informatisation-rccm-cameroun-point-etape
 CMR,RCCM,Cameroon,business,,,,2025-01-01-immatriculation-taxpayer-registration-directorate-general-taxation-cameroon
+CMR,EasyBusiness.cm,EasyBusiness.cm,business,eRegistrations,APME,,2024-01-01-cmr-cameroon-business-registration-project-easybusiness-cm
+CMR,MyBusiness.cm,MyBusiness.cm - Guichet électronique pour la création d'entreprise,business,,,,2026-12-29-cmr-eregulations-sarl-unipersonnelle-mybusiness
 COD,Guichet Unique de Création d'Entreprise (GUCE),DRC,business,website and mobile app,GUCE,,2026-07-28-cd-guce-formalisation-numerique
 COD,Guichet Unique de Création d'Entreprise (GUCE),DRC,business,web portal and mobile app,GUCE,,2026-07-29-drc-guichet-unique-business-creation-reforms
 COD,Guichet Unique de Création d'Entreprises,DR Congo,business,,,,2026-08-12-rdc-la-fintech-k-nyane-pesaflow-prospecte-le-march-de-la-govtech
@@ -58,12 +67,20 @@ DZA,Tabaakoum,Algeria,other,digital payment platform,Ministry of Finance,,2025-1
 DZA,Portail de création d'entreprise,Algérie,business,,CNRC,,2026-10-17-dza-cnrc-portail-creation-entreprise-accueil
 DZA,Sidjilcom,Algeria,business,sidjilcom.cnrc.dz,Centre National du Registre du Commerce (CNRC),,2026-10-17-dza-cnrc-creation-entreprise-personne-morale
 DZA,SIDJILCOM,CNRC electronic portal,business,,CNRC,,2026-12-22-dza-cnrc-sidjilcom-beneficiaires-effectifs
+DZA,CNRC beneficial owner declaration platform,Algeria,business,,Centre national du registre de commerce,,2025-12-17-dza-le-cnrc-lance-sa-plateforme-electronique-dediee-a-la-declaration-du-be
+DZA,Sidjilcom,Algeria,business,online,National Trade Register Centre (CNRC),,2025-10-25-dza-communique-sur-la-declaration-du-beneficiaire-effectif
 EGY,GAFI Company e-Incorporation Service,Egypt,business,GAFI e-Services Portal,GAFI,,2023-09-01-egy-gafi-electronic-incorporation-services
 EGY,Commercial Registry,Egypt,business,Digital Egypt platform,Internal Trade Development Authority,,2025-07-12-egy-businessmen-itda-tax-number-commercial-registry
 EGY,GAFI electronic portal,Egypt,business,GAFI portal,General Authority for Investment and Free Zones,,2025-08-03-egy-ahram-tasis-sharikat-mansa-electroniya
 EGY,Unified digital platform for economic entities,Egypt,other,single system for approvals and licences,Ministry of Investment and Foreign Trade,,2026-11-26-egy-egypt-to-launch-unified-digital-platform-for-economic-entities-in-2027
 EGY,commercial register system,Egypt,business,Digital Egypt portal,Internal Trade Development Authority,,2026-12-24-egy-commercial-register-digital-protocol
 EGY,commercial registry system,Egypt,business,Digital Egypt portal,Internal Trade Development Authority,,2026-12-24-egy-commercial-registry-digital-protocol-mcit
+EGY,GAFI electronic company-incorporation system,Egypt,business,,General Authority for Investment and Free Zones (GAFI),,2026-12-29-eg-gafi-electronic-company-incorporation-system
+EGY,منظومة التأسيس الإلكتروني للشركات,Egypt,business,"electronic incorporation, new version in trial",GAFI,national,2026-11-11-egy-gafi-electronic-incorporation-upgrade-meeting
+EGY,Commercial Registry,Egypt,business,bor.itda.gov.eg,Internal Trade Development Authority,,2026-11-01-egy-gafi-beneficial-owner-guide-for-legal-persons
+EGY,GAFI electronic incorporation system,Egypt,business,,General Authority for Investment and Free Zones,,2026-11-01-egy-gafi-beneficial-owner-guide-for-legal-persons
+EGY,GAFI incorporation system,منظومة التأسيس,business,,General Authority for Investment and Free Zones,,2026-01-31-egy-gafi-new-incorporation-system-digital-identity
+EGY,السجل التجاري,Egypt,business,commercial registry database,Ministry of Supply and Internal Trade,registry offices,2024-03-05-egy-supply-minister-commercial-registry-unified-number
 ETH,Integrated Company Creation Journey,Ethiopia,business,online business registration and licensing platform,Ministry of Trade and Regional Integration,,2025-09-08-motri-online-business-registration-licensing-platform
 ETH,Online Trade Registration and Licensing System (OTRLS),Ethiopia,business,,Ministry of Trade and Regional Integration,federal,2026-06-18-eth-import-export-licensing-centralized-as-government-targets-regional-loo
 ETH,Ministry of Trade and Regional Integration online services,Ethiopia,business,,Ministry of Trade and Regional Integration,,2026-10-26-eth-ethiopia-delivers-over-1-million-digital-business-registration-licensi
@@ -73,6 +90,7 @@ GAB,Guichet Numérique de l'Investissement (GNI),Gabon,business,Clikafrik,ANPI-G
 GAB,Guichet Numérique de l'Investissement (GNI),Gabon,business,Clikafrik,ANPI-Gabon,,2021-07-16-gab-anpi-gni-bilan-annuel
 GAB,Fichier unique des participations (FUP),Gabon,other,www.fup.ga,Direction générale des Participations,,2026-10-26-gab-gabon-semaine-du-numerique-lancement-officiel-du-fichier-unique-des-pa
 GAB,IBAGHE,Gabon,business,online SME registration portal,Ministry of SMEs; built by ANINF,,2024-10-10-gab-lancement-de-la-plateforme-ibaghe-laninf-au-cur-de-la-transformation-n
+GAB,Guichet numérique de l'investissement (GNI),Gabon,business,,Agence Nationale de Promotion des Investissements (ANPI),,2024-10-31-gab-creation-d-entreprise-le-gabon-enregistre-un-record-de-74-en-2024
 GHA,end-to-end digital registration platform,Ghana,business,,Office of the Registrar of Companies / Registrar-General's Department,national,2026-07-23-ghana-amcham-registrar-general-business-registration-digital-reforms
 GHA,Ekumfi District Assembly business database,Ghana,other,,Ekumfi District Assembly,district,2026-01-20-ekumfi-district-assembly-launches-major-business-registration-drive
 GHA,Registrar of Companies central beneficial ownership register,Ghana,business,,Office of the Registrar of Companies,,2025-03-24-gha-be-diligent-with-financial-accounts-of-businesses-chraj-to-registrar-o
@@ -81,9 +99,11 @@ GHA,Registrar-General's Department e-registration system,Ghana,business,,Office 
 GIN,License register (CPDM cadastre),Guinea,other,,CPDM (cadastre office),,2026-05-12-eiti-guinea-2026-validation-report
 GIN,Guichet unique de la création d'entreprise,Guinée,business,,APIP,,2025-02-17-gin-apip-guichet-unique-creation-entreprise
 GIN,SYNERGUI-SAFIG 2 / eTax,Guinea,other,online tax registration portals,DGI; APIP collects the data,,2025-06-22-gin-guinee360-immatriculation-fiscale-en-ligne
+GIN,Guichet unique de l'investisseur,Guinea,business,,Agence guinéenne de développement,,2026-12-29-gin-18288-entreprises-immatriculees-2026
 GMB,Digital Single Window Business Registration System,Gambia,business,,Government of The Gambia,,2026-08-04-trans-gambia-economic-zone-set-to-create-3400-jobs-as-investor-interest-grows
 GMB,Single Window Registry (easybusiness.gov.gm),Gambia,business,,"Single Window Business Registry, Government of The Gambia",,2026-01-01-easybusiness-single-window-registry
 GMB,Gambia Public Procurement Portal (GPPP),Gambia: supplier registration with the procurement authority,other,,Gambia Public Procurement Authority,,2024-02-28-gmb-gppa-a-testament-to-our-commitment-to-progress-innovation
+GMB,Single Window Business Registration,Single Window Business Registration,business,MyGov,MOCDE and MOPS,,2025-11-13-gmb-mygov-platform
 GNB,Centro de Formalizacao de Empresas (CFE) register of formal companies,Guine-Bissau,business,,Centro de Formalizacao de Empresas (CFE),,2025-04-30-cfe-guine-bissau-estatisticas-registo-empresas
 GNB,Centro de Formalização de Empresas (CFE),Guiné-Bissau,business,cfe.gw,Ministério da Economia,,2026-01-01-gnb-cfe-sobre-nos-centro-formalizacao-empresas
 GNQ,Ventanilla Unica Empresarial,Equatorial Guinea,business,,Ministry of Commerce,,2024-07-20-gnq-realeg-ventanilla-unica-tardanza
@@ -98,12 +118,14 @@ KEN,Business Registration Service company registration systems,Kenya,business,,B
 KEN,eCitizen,Kenya,business,,State Department for Immigration and Citizen Services,,2026-11-25-ken-kenya-investigates-740gb-breach-claim
 KEN,Business Registration Service,Kenya,business,,,,2026-06-17-ken-treasury-cs-defends-e-gp-rollout-citing-improved-transparency-efficien
 KEN,Business Registration Service,Kenya,business,,Government of Kenya,national,2026-12-25-ken-court-cancels-odpc-cctv-award
+KEN,Business Registration Service,Kenya,business,,Attorney-General,,2025-04-17-ken-half-of-firms-risks-assets-freeze-over-secret-owners
 LBR,Liberia Business Registry,Liberia,business,,,,2026-08-27-liberianinvestigator-liberia-launches-digital-collateral-registry-to-curb-duplicate
 LBR,Enhanced Collateral Registry System,Liberia,other,,Central Bank of Liberia,,2026-08-27-liberianinvestigator-liberia-launches-digital-collateral-registry-to-curb-duplicate
 LBR,Liberia Business Registry,Liberia,business,,Ministry of Commerce and Industry,,2026-08-14-lbr-liberia-business-registry-launches-digitalization-and-decentralization
 LBR,Beneficial Ownership Transparency online portal,Liberia,other,,Liberia Business Registry,,2025-10-23-lbr-key-private-sector-institutions-join-liberia-business-registry-to-fina
 LBR,Liberian Business Registry,Liberia,business,,Ministry of Commerce and Industry,,2024-10-07-lbr-liberia-announces-e-services-to-improve-administrative-efficiency
 LBR,Liberia Business Registry online application and approval platform,Liberia Business Registry,business,,Ministry of Commerce and Industry,,2026-12-02-lbr-commerce-ministry-moves-to-establish-business-registry-office-in-harper
+LBR,Liberia Business Registry,LBR,business,,Ministry of Commerce and Industry,county sub-offices,2026-08-13-lbr-moci-rolls-out-digitization-decentralization-of-business-registration
 LBY,One-Stop Shop,Libya,business,,Commercial Registry Authority,,2026-02-20 Libya to reactivate One-Stop Shop for company registration (Commercial Registry Authority)
 LBY,Commercial Registry systems,Libya,business,,Commercial Registry Authority,,2026-08-27-nabd-
 LBY,Commercial registry electronic system,Libya,business,,Commercial Registry Authority,,2025-09-04-lby-libyaobserver-commercial-registry-e-payment
@@ -117,12 +139,16 @@ LBY,Commercial Registry electronic system (المنظومة الإلكتروني
 LBY,Dawlati,Dawlati portal (temporary economic numbers),other,,Government of National Unity,,2026-12-16-lby-dawlati-302000-services-48-hours
 LBY,Economic Registration Number,Libya,other,Dawlati,Ministry of Economy and Trade,,2026-12-16-lby-dawlati-831-economic-registration-numbers
 LBY,Private sector data registration system (منظومة تسجيل بيانات القطاع الخاص),Libya,other,,Ministry of Labour and Rehabilitation,national,2026-12-24-lby-labour-private-sector-platform
+LBY,commercial register database,السجل التجاري,business,,Commercial Registry Authority,,2025-06-30-lby-commercial-registry-digitisation-minister-visit
+LBY,الشباك الموحد,Libya,business,"single window, not yet activated",Commercial Registry Authority,,2026-02-16-lby-single-window-company-registration-meeting
 LSO,Business Facilitation Single Window,Lesotho,business,,"One Stop Business Facilitation Centre (OBFC), under CAFI / Ministry of Trade, Industry and Business Development",,2025-11-20-lesotho-cafi-project-trade-growth-obfc-single-window
 LSO,Trade Facilitation Single Window,Lesotho,other,,CAFI,,2025-11-20-lesotho-cafi-project-trade-growth-obfc-single-window
 LSO,One Stop Business Facilitation Centre (OBFC),Lesotho,business,,"Ministry of Trade, Industry and Small Business",,2025-06-01-lso-rsl-guide-on-tax-registration
 LSO,Registrar of Companies,Lesotho,business,,,,2025-06-01-lso-beneficial-ownership-in-lesotho
 LSO,LERIMA (Lesotho Electronic Registry of Interests in Movable Assets),Lesotho,other,,Central Bank of Lesotho,,2026-10-30-lso-movable-assets-unlock-loans-for-businesses
 LSO,Company Registration and Business Licensing system,LSO,business,,,,2025-10-01-lso-aapam-lesotho-digital-transformation-case-study
+LSO,Companies Register,Lesotho,business,,Registrar of Companies,,2025-10-11-lso-business-registration-and-licensing
+LSO,Lesotho eLicenses portal,Lesotho,other,,One-stop Business Facilitation Centre,,2025-10-11-lso-business-registration-and-licensing
 MAR,registre du commerce (OMPIC),Maroc,business,,OMPIC,,2026-07-21-ompic-42900-immatriculations-fin-mai-2026
 MAR,registre du commerce (OMPIC),Maroc,business,,OMPIC,,2026-02-24-ompic-bilan-2025-dynamique-entrepreneuriale
 MAR,Identifiant Commun de l'Entreprise (ICE),Morocco,business,www.ice.gov.ma,OMPIC,,2016-01-01-mar-ompic-identifiant-commun-entreprise-ice
@@ -131,17 +157,24 @@ MAR,Sijil Coop,Morocco,other,national online platform,Ministry for Crafts and So
 MAR,Sijil Coop,Morocco,business,online,Ministry of Justice with the ministry for crafts and solidarity economy and ODCO,,2026-11-30-mar-sijil-coop-cooperatives-registry
 MAR,OMPIC central commercial register,Morocco,business,electronic business registration platform,OMPIC,,2026-12-10-mar-bill-62-26-mandatory-email-commercial-register
 MAR,DirectEntreprise,Morocco,business,online portal,Direction Générale des Impôts,,2026-12-16-mar-hespress-dgi-email-registre-commerce
+MAR,register of beneficial ownership,Morocco,business,,,,2026-03-01-mar-oecd-anti-corruption-integrity-outlook-morocco
+MAR,directentreprise.ma,Morocco,business,,Office Marocain de la Propriété Industrielle et Commerciale,,2026-01-01-mar-ompic-plus-de-50-300-entreprises-creees-par-voie-electronique
+MAR,المنصة الإلكترونية لإحداث المقاولات,Morocco,business,online company creation platform,OMPIC,courts named by order,2024-07-15-mar-decree-2-22-92-electronic-company-creation
 MDG,Orinasa,Madagascar,business,online company-creation platform,EDBM,"national, deconcentrated to Manakara",2026-05-26-edbm-manakara-antenne-newsmada
 MDG,RCBE,Madagascar,other,central beneficial-owners register platform,DGI,national,2026-09-22-mdg-rcbe-operational-phase
 MDG,RNCS-CM,Madagascar,business,,Ministry of Justice (DGAJER),national,2026-09-22-mdg-rcbe-operational-phase
 MDG,RCBE,Madagascar,other,,DGI,national,2026-06-16-rcbe-launch-mef
 MDG,Registre central des beneficiaires effectifs,RCBE,other,electronic platform,Direction generale des impots,private legal persons,2026-06-16-mdg-2424-registre-central-beneficiaires-effectifs
 MDG,Orinasa,Madagascar,business,,,,2026-11-23-mdg-andry-rabarisoa-et-johanna-randrianasolo-conseil-detat-simplifier-pour
+MDG,ORINASA,Madagascar,business,online company creation platform,"EDBM with UGD, DGI, INSTAT and Ministry of Justice",four regions,2026-12-07-mdg-zoom-sur-les-cinq-ans-de-la-plateforme-orinasa-un-outil-au-service-de
+MDG,NIFONLINE,NIFONLINE,other,web application,,,2025-10-01-mdg-creer-une-ei-entreprise-individuelle
 MLI,Guichet Unique de l'API-Mali,Mali,business,,Agence pour la Promotion des Investissements au Mali (API-Mali),,2025-01-01-apimali-creation-dentreprise
 MLI,API Mali Guichet Unique,Mali,business,,API Mali,,2026-07-01-mli-contribution-citoyenne-et-si-le-mali-allait-encore-plus-loin-dans-la-d
 MLI,registre des beneficiaires effectifs des personnes morales,"BO register (Loi 2023-049, art. 227-W)",other,,commercial courts,national,2024-07-01-mli-declaration-des-beneficiaires-effectifs-des-personnes-morales
 MLI,Registre des bénéficiaires effectifs (juridictions commerciales),Mali,other,,Commercial courts,,2024-02-01-mli-dgi-loi-2023-049-registre-beneficiaires-effectifs
 MLI,Registre du commerce et du crédit mobilier,RCCM,business,,Ministry of Justice,,2026-12-15-mli-digital-criminal-record-nationality-certificate
+MLI,guichet unique,Mali,business,one-stop counter,API-Mali,,2025-01-27-mli-agence-pour-la-promotion-des-investissements-api-mali-le-dg-mamadou-nd
+MLI,API-Mali online business creation platform,Mali,business,online,API-Mali,,2024-08-20-mli-digitalisation-de-ladministration-publique
 MOZ,Portal SRN,Mozambique,business,utente.srn.gov.mz,Serviço de Registo e Notariado,,2023-11-24-moz-kabum-plataforma-registo-empresas
 MOZ,Conservatoria do Registo das Entidades Legais (CREL),Mozambique,business,utente.srn.gov.mz,Government,,2025-04-28-moz-registo-do-beneficiario-efectivo
 MOZ,CREL submission portal,Mozambique,business,,Conservatoria do Registo das Entidades Legais,,2024-04-03-moz-o-beneficiario-efectivo-ao-abrigo-do-regulamento-do-registo-de-entidad
@@ -149,23 +182,30 @@ MOZ,Balcão de Atendimento Único (BAU),Mozambique,business,,,,2026-09-04-moz-fa
 MRT,Mes services,Mauritanie,business,"mobile app and portal (App Store, Play Store)",APIM,sign-in verified through the Mon Identité app,2025-04-04-mrt-ami-lancement-services-numeriques-apim
 MRT,Registre du bénéficiaire effectif,Mauritania,business,,Greffe of the commercial court (Registre du commerce),,2026-09-23-mrt-propriete-effective-regles-et-procedures-de-collecte-de-verification-e
 MRT,APIM platform,Mauritania,business,,Ministry of Digital Transformation and Administration Modernisation,,2025-08-05-mrt-de-grands-projets-porteurs-de-modernisation-de-l-administration
+MRT,LEGOUD,Mauritania,other,online property transactions,Direction of State Domains,,2025-01-06-mrt-mauritanie-lancement-d-une-plateforme-numerique-destinee-a-faciliter-l
 MUS,Statistical Business Register,Mauritius,other,,Statistics Mauritius,,2026-07-29-business-statistics-q2-2026
 MUS,Corporate and Business Registration Department online services portal,Mauritius,business,,Corporate and Business Registration Department,,2026-01-01-corporate-and-business-registration-department-online-services-portal
 MUS,Corporate and Business Registration Department online registration,Mauritius,business,,Corporate and Business Registration Department,,2025-04-04-mus-cbrd-guidelines-incorporation-registration
 MUS,Beneficial Ownership Register,Registrar of Companies,other,,Registrar of Companies,,2024-08-07-mus-the-anti-money-laundering-and-combatting-the-financing-of-terrorism-an
 MUS,CBRIS,Mauritius,business,CBRIS,Registrar of Companies,,2026-10-31-mus-afrinic-official-statement-cloud-innovation-in-register-of-members
 MUS,Companies and Businesses Registration Integrated System - CBRIS,Mauritius,business,,Corporate and Business Registration Department,,2024-11-01-mus-cib-list-of-operational-systems
+MUS,CBRIS,Mauritius,business,CBRIS,Registrar of Companies,,2026-12-28-xaf-btw-afrinic-register-u-turn-cloud-innovation
 MWI,Malawi Business Registration System (MBRS),Malawi,business,,Department of Registrar General,,2024-04-26-malawi-fiscal-governance-program-for-results
 MWI,Malawi Business Registration System (MBRS),Malawi,business,,Government of Malawi,,2024-02-29-mwi-247malawi-chakwera-launches-mbrs-lims
 MWI,Malawi Business Registration System (MBRS),Malawi,business,,Registrar of Companies,,2025-09-01-mwi-beneficial-ownership-disclosure-in-malawi
 MWI,Malawi Business Registration System,Malawi,business,,"Companies, Registrations and Intellectual Property Centre",,2026-05-29-mwi-minister-of-justice-urges-professionalism
 MWI,Malawi Business Registration System (MBRS),Malawi,business,online portal,Ministry of Trade,,2024-02-29-mwi-all-set-for-launch-of-lims-mbrs
 MWI,CRIPC Online Services Portal,CRIPC Online Services Portal (www.cripc.gov.mw),business,,CRIPC,,2026-11-16-mwi-malawi24-cripc-reregistration-deadline
+MWI,Malawi Business Registration System,Malawi Business Registration System,business,,government,,2025-12-08-mwi-institutions-in-action-beneficial-ownership-transparency-in-malawi
 NAM,ITAS,Namibia,other,,NamRA,,2024-02-01-namra-bipa-explore-integrating-business-registration-and-tax-systems
 NAM,BIPA system,Namibia,business,,BIPA,,2024-02-01-namra-bipa-explore-integrating-business-registration-and-tax-systems
 NAM,BIPA register,Namibia,business,,BIPA,,2024-01-01-business-registration
 NAM,Bipa intelligent business registration digital platform,Namibia,business,CSS-CA Technology,Bipa,,2026-04-14-nam-namibia-wallows-in-digital-sovereignty-illusion
 NAM,National business register,BIPA national business register,business,,BIPA,,2026-11-18-nam-bipa-namfisa-sign-mou
+NAM,online name reservation platform,Namibia,business,online,BIPA,national,2026-10-01-nam-business-today-bipa-launches-online-name-reservation-platform
+NAM,business register,Namibia,business,,BIPA,national,2026-03-07-nam-only-45-3-compliant-with-beneficial-ownership-declaration
+NAM,Bipa online registration system,online registration system,business,,Business and Intellectual Property Authority,,2024-04-09-nam-slow-response-to-bipa-waiver
+NAM,BIPA business register,Namibia,business,Intelligent Business Research Services,Business and Intellectual Property Authority,,2026-03-01-nam-bipa-registers-13-000-new-businesses
 NGA,Beneficial Ownership Register,Nigeria,business,,Corporate Affairs Commission,national,2026-09-15-nga-von-cac-unified-beneficial-ownership-register
 NGA,NEPZA free trade zone beneficial ownership information,Nigeria,other,,NEPZA,national,2026-09-15-nga-von-cac-unified-beneficial-ownership-register
 NGA,NEITI extractive industries beneficial ownership information,Nigeria,other,,NEITI,national,2026-09-15-nga-von-cac-unified-beneficial-ownership-register
@@ -177,17 +217,27 @@ NGA,Company Registration Portal,Nigeria,business,,Corporate Affairs Commission,,
 NGA,public beneficial ownership register,Nigeria beneficial ownership register,other,,,,2026-10-01-nga-gdb-accountability-gap-nigeria-colombia-brazil
 NGA,MEMS digital registry,Nigeria,other,MEMS,NIMASA,,2026-12-06-nga-nimasa-to-roll-out-ai-powered-mems-to-digitise-maritime-regulation-boost-revenue
 NGA,IT Company Registration Service portal,NITDA IT Company Registration Service,other,,NITDA,,2026-12-15-nga-nitda-engages-it-companies-on-redesigned-registration-portal
+NGA,central beneficial ownership register,Nigeria,business,,Corporate Affairs Commission,,2026-10-08-nga-cac-strikes-off-500-000-entities-over-failure-to-disclose-beneficial-o
 RWA,online registry of the Office of the Registrar General,Rwanda,business,,"Rwanda Development Board, Office of the Registrar General",,2026-08-30-rwanda-business-registration
 RWA,Rwanda Development Board digital business registration platform,Rwanda,business,,Rwanda Development Board,,2026-07-22-norebase-state-of-expansions-report
 RWA,RDB registration portal,Rwanda,business,businessprocedures.rdb.rw,"Office of the Registrar General, Rwanda Development Board",national,2026-01-01-rwanda-tax-registration-de-registration
 RWA,RDB One Stop Centre,Rwanda,business,Irembo account login,Rwanda Development Board,,2026-01-09-rwa-watch-a-step-by-step-guide-to-accessing-business-and-investor-services
+RWA,Business Registration System,Rwanda,business,digital One Stop Centre,Rwanda Development Board,,2026-01-06-rwa-rdb-business-registration-system-upgraded-one-stop-centre
 SDN,Baladna platform,Sudan,business,Baladna,Sudan commercial registrar,,2026-10-18-sdn-sudandawn-commercial-registry-baladna-outage
 SDN,Commercial registrar,Sudan,business,,,,2026-01-15-sdn-baladna-platform-electronic-trade-promise-risks
+SDN,Baladna platform (منصة بلدنا),Sudan,business,Baladna,"Commercial Registrar, Ministry of Justice",,2026-11-16-sdn-justice-tax-bureau-coordination-company-registration-baladna
+SDN,المسجل التجاري / منصة بلدنا,Sudan,business,electronic system linked to Baladna,Ministry of Justice,,2026-11-15-sdn-justice-minister-praises-registrar-e-system-baladna-link
+SDN,Commercial Registrations Department (إدارة التسجيلات التجارية),Sudan,business,,Ministry of Justice,,2025-11-03-sdn-justice-undersecretary-reviews-commercial-registrations
+SDN,Commercial Registrar electronic system,المسجل التجاري العام,business,,Ministry of Justice,,2025-07-09-sdn-commercial-registrar-71000-companies-six-months-to-regularise
+SDN,Baladna platform,منصة بلدنا,other,,,,2025-07-09-sdn-commercial-registrar-71000-companies-six-months-to-regularise
 SEN,NINEA digital platform,Senegal,business,,Ministry of Economy; ANSD,,2025-02-04-ninea-business-registration-platform
 SEN,Registre des bénéficiaires effectifs (secteur extractif),Senegal,other,,,,2025-08-27-sen-decret-2025-1354-registre-beneficiaires-effectifs-extractif
 SEN,commercial register (RCCM),Senegal,business,,,,2026-03-01-sen-eiti-country-page-senegal
 SEN,APIX company-creation platform,APIX platform,business,,APIX,,2026-11-10-sen-justice-apix-business-registry
 SEN,e-BCE,Senegal,business,,"APIX with Ministry of Justice, built with Orbus Digital Services",first phase planned 2026-12-29,2026-12-18-sen-senegal-digitizes-business-registration-investment-approvals-and-land-access
+SEN,E-BCE,Senegal,business,E-BCE,APIX,,2026-12-28-sen-senegal-limits-online-business-registration-pilot-to-dakar
+SEN,National register of enterprises and associations,Senegal,business,,National statistics agency,,2026-12-28-sen-senegal-limits-online-business-registration-pilot-to-dakar
+SEN,Registre du Commerce et du Crédit Mobilier (RCCM),Senegal,business,,Ministry of Justice,regional registries,2026-02-17-sen-senegal-scaling-up-beneficial-ownership-transparency-through-legal-ref
 SLE,One-Stop Digital Business Service Platform,Sierra Leone,business,online business platform,National Investment Board,,2026-10-07-sle-ayvnews-nib-one-stop-digital-business-platform
 SLE,Online Business Registration System (OBRS),Sierra Leone,business,,Government of Sierra Leone; Multi GIS E-Services SL Ltd as BOT concessionaire,,2026-05-31-sle-sierraloaded-parliament-obrs-concession
 SLE,WanGov,Sierra Leone,other,mobile app,"Ministry of Communication, Technology and Innovation",,2025-02-04-sle-sierraloaded-wangov-app-launch
@@ -200,6 +250,8 @@ SOM,eBusiness,Galmudug eBusiness,business,,Galmudug State government,state,2026-
 SOM,Somalia Business Registration System,SBRS,business,,Ministry of Commerce and Industry,,2025-04-02-som-somalia-capacity-advancement-livelihoods-and-entrepreneurship-through
 SOM,online business registration,business registration,business,,,,2026-08-03-som-somalia-takes-on-the-barriers-between-producers-and-regional-markets
 SOM,ebusiness.gov.so,SOM,business,,Ministry of Commerce and Industry,,2026-12-26-som-wasaaradda-ganacsiga-diiwaangelinta-ebusiness
+SOM,eBusiness portal,Somalia,business,eBusiness,Ministry of Commerce and Industry,,2026-09-17-som-how-to-register-a-business-on-the-ebusiness-portal-a-step-by-step-guid
+SOM,Taxpayer Identification Number (TIN),SOM,other,,National Revenue Authority,,2026-11-23-som-soomaaliya-oo-markii-ugu-horreysay-hirgelisay-nidaamka-lambarka-aqoons
 SSD,Business Registration Service (BRS),South Sudan,business,brs.eservices.gov.ss,Ministry of Justice and Constitutional Affairs,national,2025-01-01-business-registration-service-south-sudan
 SSD,eServices.gov.ss,South Sudan,other,www.eservices.gov.ss,,national,2025-01-01-business-registration-service-south-sudan
 SSD,Ministry of Justice - New E-Business Portal,New E-Business Portal,business,eServices portal,Ministry of Justice,,2026-11-11-ssd-eservices-portal-ministries-and-services-catalogue
@@ -218,10 +270,12 @@ TCD,Guichet Unique de Création d'Entreprise (GUCE),Chad,business,,Agence Nation
 TCD,Guichet unique de création d'entreprises (GUCE) digital,Tchad,business,,ANIE,,2026-11-20-tcd-tchad-vers-une-simplification-numerique-des-procedures-de-cr
 TCD,Guichet Unique de l'ANIE,Tchad,other,one-stop shop,ANIE,,2026-11-19-tcd-tchad-l-anie-s-allie-a-cashi-pour-digitaliser-les-paiements
 TCD,Guichet unique digital de création d'entreprise,Guichet unique digital de création d'entreprise,business,,ANIE,,2026-12-18-tcd-tchad-le-guichet-unique-digital-pour-la-cr-ation-d-entreprise-officiel
+TCD,Guichet unique de création d'entreprises (GUCE),Chad,business,anie-guce.td,ANIE,,2026-12-01-tcd-toutes-les-actualites-anie-tchad
 TGO,Centre de formalités des entreprises (CFE),Togo,business,,,,2026-07-07-togo-8129-entreprises-creees-s1-2026-cfe
 TGO,Services publics,"Services publics portal 2017, updated 2022",other,national portal,Agence Togo Digital,,2025-02-12-tgo-togopresse-plateforme-services-publics
 TGO,cfetogo.tg,Togo,business,CFE website,Centre de Formalites des Entreprises (CFE),,2025-03-14-tgo-fullnews-cfetogo-online-business-registration
 TGO,RCCM,Togo,business,,,,2024-09-16-tgo-rtg-reformes-digitalisation-titre-foncier-nup
+TGO,registre du commerce et du crédit mobilier (RCCM),RCCM,business,,,,2024-10-11-tgo-au-togo-nouvelle-vague-de-reformes-pour-ameliorer-le-climat-des-affair
 TUN,Registre national des entreprises (RNE),RNE,business,,,,2026-09-26-tun-rne-rejoint-ebra
 TUN,Registre national des sociétés communautaires,Tunisia,business,alahlia.tn,Ministry of Employment and Vocational Training,,2026-07-23-tunisie-registre-national-des-societes-communautaires-alahlia
 TUN,Registre National des Entreprises,Tunisia,business,,RNE,,2026-04-30-tunisie-rne-full-digital-mobile-id
@@ -242,12 +296,18 @@ TUN,National Enterprise Register,السجل الوطني للمؤسسات,busine
 TUN,Registre national des entreprises (RNE),RNE,business,RNE platform,Registre national des entreprises,,2026-12-13-tun-rne-regularisation-mobile-id-2027
 TUN,Registre national des entreprises,Tunisia,business,,,,2026-12-15-tun-assabah-registre-entreprises
 TUN,Auto-Entrepreneur Platform,Auto-Entrepreneur Platform,business,,,,2026-01-01-tun-tunisia-s-20-year-digital-transformation-journey
+TUN,Registre National des Entreprises (RNE),Tunisia,business,,,,2025-07-08-tun-plus-de-24-mille-entites-enregistrees-au-rne-au-premier-semestre-2025
+TUN,plateforme de déclaration d'existence à distance,Tunisia,business,,Registre national des entreprises,,2026-02-13-tun-arrete-de-la-ministre-des-finances-du-12-fevrier-2026-fixant-le-champ
 TZA,BRELA Online Registration System (ORS),Tanzania,business,,BRELA,,2026-01-01-tza-brela-usajili-wa-kampuni-online
 TZA,BRELA Online Service (BOS),Tanzania,business,,BRELA,,2026-05-28-tza-brela-rolls-out-an-upgraded-online-system-to-speed-up-company-registra
 TZA,BRELA beneficial ownership system,Tanzania,business,,BRELA,,2026-01-06-tza-brela-taarifa-kwa-umma-umiliki-manufaa-kampuni
 TZA,BRELA online services,Tanzania,business,,BRELA,,2026-10-28-tza-tanzanias-push-toward-paperless-public-services-hits-heights-in-six-do
 TZA,Huduma Pamoja,Tanzania,other,one-stop centres in post offices,Tanzania Posts Corporation,,2026-12-18-tza-tanzania-expands-digital-public-services-with-five-new-huduma-pamoja-c
 TZA,BPRA business registration,Tanzania (Zanzibar),other,,Business and Property Registration Agency,,2026-12-17-tza-digital4tanzania-twinning-and-the-governments-of-tanzania-and-zanzibar
+TZA,Mfumo wa Anwani za Makazi (NaPA),NaPA,other,,government,,2026-11-24-tza-watoa-huduma-za-malazi-chakula-na-utalii-wajengewa-uwezo-wa-kutumia-mi
+TZA,Jamii Wezeshi,Jamii Wezeshi,other,,government,,2026-10-29-tza-digital-driver-identification-in-tanzania
+TZA,Online Registration System (ORS),Zanzibar,business,,BPRA,,2026-01-01-tza-10035410-bpra-zanzibar-business-registration-system
+TZA,BPRA System,Zanzibar,business,open source,BPRA,,2026-01-01-tza-10035410-bpra-zanzibar-business-registration-system
 UGA,Non-Individual Register (NIR),Uganda,business,,Uganda Registration Services Bureau,,2026-05-08-ursb-non-individual-register-launch
 UGA,e-Registry,Uganda,business,,Uganda Registration Services Bureau,,2026-06-30-ursb-e-registry-replaces-obrs
 UGA,Online Business Registration System (OBRS),Uganda,business,,Uganda Registration Services Bureau,,2026-06-30-ursb-e-registry-replaces-obrs
@@ -263,6 +323,8 @@ ZAF,Beneficial Ownership Disclosure Module,South Africa,business,,Companies and 
 ZAF,Optimized Beneficial Ownership Declaration,South Africa,business,,Companies and Intellectual Property Commission,,2025-09-04-cipc-optimised-beneficial-ownership-declaration
 ZAF,CIPC e-Services,South Africa,business,,Companies and Intellectual Property Commission,,2026-03-31-cipc-external-company-registration
 ZAF,CIPC Beneficial Ownership register,South Africa,business,,CIPC,,2026-06-15-zaf-cipc-puts-spotlight-on-its-beneficial-ownership-register-and-requireme
+ZAF,CIPC beneficial ownership register,South Africa,business,database with law enforcement access module,CIPC,national,2026-09-29-zaf-beneficial-ownership-register-to-enhance-financial-integrity-and-comba
+ZAF,Beneficial Ownership register,South Africa,business,automated register,CIPC,national,2026-06-15-zaf-the-beneficial-ownership-transparency-is-crucial-to-south-africa-s-eco
 ZMB,PACRA business registration system,Zambia,business,"in-house, being rebuilt",Patents and Companies Registration Agency (PACRA),,2026-03-06-openownership-pacra-partnership
 ZMB,Register of Companies,Zambia,business,,"Registrar, PACRA",,2025-12-30-zambia-companies-amendment-act-2025
 ZMB,Register of Beneficial Owners,Zambia,business,,"Registrar, PACRA",,2025-12-30-zambia-companies-amendment-act-2025

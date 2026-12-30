@@ -628,6 +628,7 @@ DZA,Ayrad,Algeria,other,sovereign cloud,Ayrad,,2026-12-17-xaf-agis-algiers-ai-so
 DZA,data centre dedicated to artificial intelligence (inauguration being prepared),Algeria,other,,,,2026-12-22-dza-zerrouki-apn-couverture-3000-zones
 DZA,Ministry of Health data centre,data centre at Ministry of Health level,other,,Ministry of Health,,2026-12-24-dza-sante-numerisation-transfert-des-malades
 DZA,Mohammadia and Blida data centres,centres de données de Mohammadia et de Blida,other,Tier III Design,,III,2026-12-28-dza-evaluation-data-landscapers-numerique
+DZA,مركز الخدمات الرقمية الوطني,National Digital Services Centre (agreement April 2024),other,Huawei consortium,,,2026-12-28-dz-oped-digital-sovereignty
 EGY,Hassan Allam Digital Infrastructure data center,,other,,Hassan Allam Holding and A15,,2026-10-07-egy-enterpriseam-data-center-equity-consortium
 EGY,Kemet data centre (Sokhna),,other,,INTRO Investment Holding,planned Tier 3,2026-09-23-egy-ahramonline-kemet-data-centre-intro-holding
 EGY,"National data hub, Ain Sokhna",,other,,State,,2026-09-23-egy-ahramonline-kemet-data-centre-intro-holding
@@ -737,6 +738,7 @@ EGY,Africa Data Centres Egypt,"announced project, 20 MW initial, Vodafone Busine
 EGY,GPX Egypt data centre,EGY,datacentre,,GPX Global Systems,,2026-12-17-gpx-egypt-data-centre-sale-to-raya
 EGY,e-finance data centres,Egypt,datacentre,data centres and cloud platforms,e-finance,,2026-12-17-egy-eset-efinance-mou-cairo-ict
 EGY,Government Electronic Certification Authority data centre,EGY,other,,Ministry of Finance,,2026-06-16-egy-upgraded-government-e-signature-data-centre
+EGY,Africa Data Centres Egypt data centre (under development),Egypt,other,,"Joint venture of Vodafone Business, Elsewedy Electric and Cassava Technologies",,2026-12-29-egy-vodafone-egypt-5g-sovereign-ai
 ERI,National Statistics Office data centre,National Statistics Office data centre,other,,Eritrea National Statistics Office,,2016-07-04-afdb-eri-001-eritrea-pfm-statistics-capacity-building
 ERI,Eritel Datacenters,Eritel's Datacenters,datacentre,,Eritel Telecom Corporation,,2026-08-31-eritel-private-cloud-services
 ERI,Eritel Nextcloud,Eritel Private Cloud Services,other,Nextcloud,Eritel Telecom Corporation,Platinum; Gold; Silver,2026-08-31-eritel-private-cloud-services
@@ -914,6 +916,7 @@ GHA,NITA data centre,Ghana,datacentre,,NITA,Tier III,2024-08-31-gha-nita-gets-th
 GHA,MTN Ghana data centres,Ghana,other,,MTN Ghana,,2026-12-11-gha-mtn-outage-compensation-package-ussd-anomaly
 GHA,"MTN Ghana Data Centre, Tetteh Quarshie",GHA,other,,MTN Ghana,,2026-12-16-gha-nca-tower-company-requirements
 GHA,PAIX Accra,GHA,datacentre,,PAIX Data Centres,,2025-07-16-gha-bluenode-ai-cloud-launches-at-paix-accra
+GHA,CSIR data centre,Ghana,other,,Council for Scientific and Industrial Research,,2026-12-28-gha-csir-lands-hq-data-centre-ai-lab
 GIN,Guinea national data centre (Koloma),Data Center National,other,,"Government of Guinea, Ministry of Communication, Digital Economy and Innovation",,2026-09-15-guinee-amadou-oury-bah-exige-lacceleration-de-la-mise-en-service-du-data-center
 GIN,Guinea national data centre (Koloma),Data Center National,other,,"Government of Guinea, Ministry of Communication, Digital Economy and Innovation",,2026-09-14-gin-guineenews-data-center-national-koloma-operationnalisation
 GIN,Guinea national data centre (Koloma),Data Center National,other,,"Government of Guinea, Ministry of Communication, Digital Economy and Innovation",,2026-09-10-gin-visionguinee-data-center-souverainete-numerique
@@ -1162,6 +1165,10 @@ KEN,Safaricom Limuru facility,"supports Safaricom's internal requirements, inclu
 KEN,"Airtel Africa second hyperscale data centre, Nairobi",construction started last year,other,,Airtel Africa,,2026-12-28-5g-fibre-satellite-race-heats-up-as-data-demand-rises
 KEN,Konza National Data Center,Kenya,datacentre,,Government of Kenya,,2026-12-28-africas-leverage-in-the-race-to-build-its-ai-infrastructure
 KEN,UAE-backed data centre with Microsoft,Project reported stalled,other,,UAE backers and Microsoft,,2026-12-28-uae-leads-middle-east-push-to-develop-ai-in-africa
+KEN,Tivaterra Kilifi Creek campus,Kenya,other,,Tivaterra Limited,,2026-12-29-ken-greenpeace-kilifi-data-centre-answers
+KEN,Tivaterra Kilifi data centre,Tivaterra,other,,Tivaterra Limited,,2026-12-29-ken-tivaterra-500mw-kilifi-data-centre
+KEN,NBO1,Nxtra NBO1,other,,Nxtra by Airtel Africa,,2026-12-29-ken-tivaterra-500mw-kilifi-data-centre
+KEN,NBOX2,iXAfrica NBOX2,other,,iXAfrica Data Centres,,2026-12-29-ken-tivaterra-500mw-kilifi-data-centre
 LBR,Cable Consortium of Liberia Monrovia landing facility,Co-location services,datacentre,,Cable Consortium of Liberia,,2025-04-29-cable-consortium-of-liberia-co-location-services
 LBR,National data center (planned),national data center,other,,Government of Liberia (Ministry of Posts and Telecommunications),,2026-09-30-liberia-national-data-center-investors-power
 LBR,National data center (planned),national data center,other,,Government of Liberia,,2026-07-23-liberia-lta-commissioner-honnah-expanding-digital-access
@@ -1403,6 +1410,7 @@ MRT,Government data centre (Ministry of Digital Transformation),Mauritania,other
 MRT,Nouakchott data centre,Mauritania,datacentre,,Mauritanian International Telecommunications company (as the agreement's counterparty),Tier III,2026-06-04-mrt-aned-data-localisation-agreement-nouakchott-data-centre
 MRT,Government data centre,Mauritania,other,,Ministry of Digital Transformation,,2024-11-12-mrt-decret-2024-154-portail-khidmaty
 MRT,Nouakchott data centre,Nouakchott data centre,other,,,,2025-11-25-mrt-mauritanie-ue-reunion-pour-evaluer-le-niveau-de-cooperation-numerique
+MRT,central bank certified data centre,مركز بيانات معتمد,other,,Banque Centrale de Mauritanie,,2026-12-29-bcm-programme-modernisation-centre-de-donnees
 MUS,Carrier-Neutral Green Centre,Carrier-Neutral Green Centre,other,,Government of Mauritius (announced),,2026-08-19-lexpress-mu-sadc-ramgoolam-carrier-neutral-green-centre
 MUS,Aphelion DC3,Aphelion DC3,datacentre,,Aphelion,,2025-07-16-hyperscale-data-hub-data-centres-telecomreviewafrica
 MUS,Rogers Capital Port Louis Data Center,Rogers Capital Port Louis Data Center,datacentre,,Rogers Capital,,2025-07-16-hyperscale-data-hub-data-centres-telecomreviewafrica
@@ -1820,6 +1828,9 @@ NGA,Galaxy Backbone,coalition member,datacentre,,,,2026-12-28-nigeria-data-centr
 NGA,Digital Realty Nigeria,Digital Realty Nigeria,datacentre,,,,2026-12-28-nga-fifteen-cloud-providers-coalition-localisation
 NGA,Rack Centre,Rack Centre,datacentre,,,,2026-12-28-nga-fifteen-cloud-providers-coalition-localisation
 NGA,INFRAGORA data centres,two proposed centres in Lagos and Delta states under a USTDA feasibility grant,other,,INFRAGORA,,2026-12-28-us-nigeria-investment-partnership-must-deliver-beyond-promises
+NGA,Digital Realty Nigeria,Nigeria,datacentre,,,,2026-12-27-nga-data-localisation-digital-realty-equinix-mtn-others-assure-cbn-of-read
+NGA,Medallion Data Centres,Nigeria,datacentre,,,,2026-12-27-nga-data-localisation-digital-realty-equinix-mtn-others-assure-cbn-of-read
+NGA,Equinix,Nigeria,datacentre,,,,2026-12-27-nga-data-localisation-digital-realty-equinix-mtn-others-assure-cbn-of-read
 RWA,"AOS data centre, Kigali","AOS data centre, Kigali",other,,AOS,,2026-03-19-water-policy-data-centres-newtimes
 RWA,"Africa Data Centres Kigali (2MW, planned)","Africa Data Centres Kigali (2MW, planned)",other,,Africa Data Centres (Cassava Technologies),,2022-11-28-africa-data-centres-kigali-2mw-data-centre
 RWA,Strettch Cloud,Strettch Cloud,other,,Strettch,,2026-08-26-four-african-cloud-startups-to-watch-2026
@@ -2555,6 +2566,9 @@ ZAF,AWS Cape Town region,South Africa,datacentre,public cloud region,Amazon Web 
 ZAF,Oracle Cloud Johannesburg region,South Africa,datacentre,public cloud region,Oracle,,2026-12-20-xaf-businessday-africa-in-the-cloud-ownership
 ZAF,Google Cloud Johannesburg region,South Africa,datacentre,public cloud region,Google,,2026-12-20-xaf-businessday-africa-in-the-cloud-ownership
 ZAF,FirstNet data centre,South Africa,datacentre,,FirstNet,,2026-08-01-zaf-firstcoreai-launches-a-sovereign-ai-factory-in-south-africa
+ZAF,Equinix JN1,South Africa,datacentre,,Equinix,,2026-12-28-zaf-eskom-spare-power-data-centres
+ZAF,Africa Data Centres CPT1,South Africa,datacentre,,Africa Data Centres,,2026-12-28-zaf-eskom-spare-power-data-centres
+ZAF,Teraco Brackenfell,South Africa,datacentre,,Teraco,,2026-12-28-zaf-eskom-spare-power-data-centres
 ZMB,Planned national data center (Huawei co-investment),national data center,other,,Government of Zambia / Huawei,,2026-06-08-zambia-huawei-ai-sovereignty-partnership
 ZMB,National Data Centre,National Data Centre,other,,Infratel,,2025-07-01-data-centre-market-brief-zambia
 ZMB,Liquid/ADC facility,Liquid/ADC facility,other,,Liquid Intelligent Technologies,,2025-07-01-data-centre-market-brief-zambia

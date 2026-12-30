@@ -10,3 +10,6 @@
 {"n": 50, "slug": "2026-11-21-xea-eastafrican-digital-freedom-declining-iiag-2026", "facts": [], "systems": [], "note": "The document states nothing this study asks of this country."}
 {"n": 56, "slug": "2026-12-10-xaf-opera-state-of-the-mobile-web-africa-2026", "facts": [], "systems": [], "note": "Power cuts are named by survey respondents without any count for the country."}
 {"n": 58, "slug": "2026-12-14-south-africans-turn-smartphones-into-income-generating-tools", "facts": [], "systems": [], "note": "No outage figure for Tanzania."}
+{"n": 64, "slug": "2026-07-28-cloudflare-q2-2026-internet-disruption-summary", "facts": [], "systems": [], "note": "One power outage on 27 June 2026 with no monthly or yearly frequency."}
+{"n": 65, "slug": "2026-06-28-the-chanzo-national-power-grid-failure-plunges-nation-into-darkness-for", "facts": [], "systems": [{"system": "National electricity grid", "country_label": "Nationwide blackout on 27 June 2026, one grid failure", "class": "other", "platform": "", "owner": "TANESCO", "tiers": ""}], "note": "A single national grid collapse, which the study does not count."}
+{"n": 66, "slug": "2026-10-01-2026-iiag-scorecard-tanzania", "facts": [], "systems": [], "note": "Access to Energy appears only as an index score; no outage figure"}

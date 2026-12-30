@@ -33,3 +33,4 @@
 {"n": 102, "slug": "2026-10-05-nga-nigeria-moves-to-break-health-data-silos-joining-an-africa-wide-intero", "facts": [], "systems": [], "note": "Not stated."}
 {"n": 119, "slug": "2025-11-01-mrt-agenda-national-de-transformation-numerique-2030-projet-document-de-di", "facts": [], "systems": [], "note": "The data centre built in 2023 is stated as not operational."}
 {"n": 122, "slug": "2026-04-08-mrt-mauritania-secures-59mln-isdb-support-to-expand-rural-electrification", "facts": [], "systems": [], "note": "Nothing on data centres in Mauritania."}
+{"n": 127, "slug": "2026-12-29-bcm-programme-modernisation-centre-de-donnees", "facts": [], "systems": [{"system": "central bank certified data centre", "country_label": "مركز بيانات معتمد", "class": "other", "platform": "", "owner": "Banque Centrale de Mauritanie", "tiers": ""}], "note": "The data centre is part of an unfinished programme and is not stated to be for hire."}

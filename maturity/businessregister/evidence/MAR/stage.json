@@ -6,12 +6,12 @@
       "stage": "3",
       "registration": "inservice",
       "shared": "",
-      "owners": "",
+      "owners": "partial",
       "cap": "",
       "flags": "",
-      "stage_sources": "MAR-002;MAR-004",
-      "gaps": "No source found since October 2023 says registration gives one number shared with tax or social security.",
-      "note": "Online company creation is nationwide (MAR-002, MAR-004): stage 3. The 2016 common identifier sits alongside separate tax and social security numbers and predates the window, so not stage 4.",
+      "stage_sources": "MAR-002;MAR-004;MAR-007",
+      "gaps": "No source found since October 2023 says registration gives one number shared with tax or social security, or that the beneficial-owner register holds every company.",
+      "note": "Online company creation is nationwide (MAR-002, MAR-004, MAR-007): stage 3. The OECD's beneficial-owner register (MAR-006) is not said to be complete, and no shared number is shown in the window, so not 4 or 5.",
       "as_at": "2026-12-29"
     }
   ]

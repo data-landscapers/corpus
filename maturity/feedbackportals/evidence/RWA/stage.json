@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "feedback",
-      "stage": "2",
-      "channel": "underway",
+      "stage": "3",
+      "channel": "inservice",
       "reach": "",
-      "results": "",
+      "results": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "RWA-001;RWA-005",
-      "gaps": "No source found gives a number of complaints, reports or cases any channel has received or handled, which being in service on this ladder needs.",
-      "note": "A December 2026 KfW-financed call describes Mbaza as the central complaints platform in use, and the ministry said in June 2026 its complaints software takes complaints online. No case count is held, so the cell stops at 2.",
-      "as_at": "2026-12-13"
+      "stage_sources": "RWA-006;RWA-005",
+      "gaps": "No fact held says Mbaza or another channel takes complaints about the services of most ministries or of local governments, or routes them across government. The launch date and counts rest on a New Times article of which only an excerpt is held.",
+      "note": "Mbaza had registered 1,953,261 complaints since 27 January 2026 (RWA-006): in service, stage 3. An answered share is published (RWA-007), but reach across government is not established, so not 4 or 5.",
+      "as_at": "2026-12-29"
     }
   ]
 }

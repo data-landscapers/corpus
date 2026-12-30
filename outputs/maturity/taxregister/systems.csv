@@ -16,8 +16,10 @@ BEN,Registre National des Personnes Physiques (RNPP),Benin,other,,ANIP,,2026-05-
 BEN,IFU,Bénin,tax,ifu.impots.bj,Direction générale des impôts,,2020-10-01-ben-gouv-tout-savoir-ifu
 BEN,e-services Bénin,Bénin,tax,web portal,Direction Générale des Impôts,,2025-04-01-ben-dgi-guide-eservices-immatriculation
 BEN,IFU online registration,Benin,tax,,DGI,,2026-11-06-ben-benin-8-millions-de-dollars-pour-renforcer-l-interconnexion-des-fichie
+BEN,numéro d'identification fiscale,numéro d'identification fiscale,tax,monentreprise.bj,,,2025-01-30-ben-monentreprise-bj-une-revolution-numerique-pour-simplifier-la-creation
 BFA,Identifiant financier unique (IFU) logiciel / registre des contribuables,Burkina Faso,tax,,Direction Générale des Impôts,,2023-10-17-dgi-faq-immatriculation-contribuables-ifu
 BFA,eSintax,Burkina Faso,other,online platform,Direction Générale des Impôts,,2023-10-17-dgi-faq-immatriculation-contribuables-ifu
+BFA,Identifiant Financier Unique (IFU),Burkina Faso,tax,,,,2026-06-01-bfa-formalites-de-creation-d-entreprises-pour-les-personnes-morales
 CAF,GUFE,Guichet Unique de Formalités des Entreprises,other,,GUFE RCA,,2022-03-31-caf-gufe-faq-nif-at-registration
 CIV,"fichier des contribuables (numéro de compte contribuable, NCC)",Côte d'Ivoire,tax,,Direction générale des Impôts,"Centre des Impôts, Direction des moyennes Entreprises, Direction des grandes Entreprises",2025-01-01-cote-divoire-bodgi-2025-immatriculation-fichier-des-contribuables
 CMR,ATOM,Application de Traitement et d'Organisation du fichier des contribuables,tax,atom.dgi.cm,Direction Generale des Impots,individuals and legal entities,2026-07-16-lefisk-atom-dgi-immatriculation-fiscale-guide
@@ -36,6 +38,7 @@ DZA,Portail de l'immatriculation fiscale en ligne et d'authentification du NIF,A
 DZA,Dzair Digital Services,Algeria,other,national digital services portal,Haut-Commissariat à la numérisation (HCN),national,2026-09-10-dza-elwatan-dzair-digital-services-cinq-services-impots
 EGY,new core tax business system,منظومة الأعمال الضريبية الرئيسية الجديدة,tax,eta.gov.eg,Egyptian Tax Authority,"large and medium taxpayer centres, Cairo offices",2023-07-30-egy-eta-update-national-id-taxpayer-data
 EGY,e-services tax portal,البوابة الإلكترونية للخدمات الضريبية,tax,eservice.incometax.gov.eg,Egyptian Tax Authority,other offices,2023-07-30-egy-eta-update-national-id-taxpayer-data
+EGY,قاعدة بيانات الضرائب,Egypt,tax,tax database,,,2024-03-05-egy-supply-minister-commercial-registry-unified-number
 ETH,Fayda,Ethiopia,other,MOSIP,National ID Program Ethiopia (NIDP),,2026-01-01-eth-nidp-mosip-inclusive-identity-at-scale
 ETH,TIN registration,Ethiopia,tax,,Ministry of Revenue,,2024-05-09-eth-ethiopia-s-national-digital-id-a-breakthrough-for-tax-system-transform
 ETH,Fayda,Fayda,other,MOSIP,National ID Program,,2024-01-01-eth-fayda-digital-id-ethiopia-status-update
@@ -56,16 +59,19 @@ GNB,SIGEF,Guinea-Bissau,other,,,,2025-12-03-dgci-instrucao-servico-25-2025-nif-k
 GNB,CFE platform,Guinea-Bissau,other,,Centro de Formalizacao de Empresas,,2026-01-01-cfe-gw-numero-identificacao-fiscal
 GNB,Kontaktu,Guinea-Bissau,tax,,DGCI,,2026-01-12-kontaktu-mef-gw-portal
 GNB,SIGEF,Guinea-Bissau,other,,,,2026-01-12-kontaktu-mef-gw-portal
+GNB,Número de Identificação Fiscal (NIF),Guinea-Bissau,tax,,Ministry of Finance,,2025-04-10-gnb-aspetos-principais-do-discurso-de-s-e-senhor-ministro-das-financas-dr
 GNQ,Número de Identificación Fiscal (NIF),Equatorial Guinea,tax,,"Ministerio de Hacienda, Presupuestos y Planificación Nacional","natural persons, legal persons, entities without legal personality",2026-08-10-consejo-interministerial-nueva-codificacion-nif
 KEN,iTax,Kenya,tax,"iTax portal, KRA M-Service App, eCitizen USSD",Kenya Revenue Authority,,2025-12-01-itax-enhancements-nov-dec-2025
 KEN,Kenya Investment Single Window (KISW),Kenya,other,,KenInvest,,2025-12-01-itax-enhancements-nov-dec-2025
 LBY,Taxpayer registration portal,بوابة تسجيل الممولين,tax,,Libyan Tax Authority,,2026-12-27-lby-tax-authority-digital-systems
 LSO,RSL taxpayer registration (TIN),Lesotho,tax,,Revenue Services Lesotho,,2026-10-16-lso-rsl-individual-taxpayer-registration-form
 LSO,e-Taxation system,Lesotho,tax,,Revenue Service Lesotho,,2024-05-06-lso-newsday-rsl-implements-e-taxation
+LSO,Taxpayer ID number (TIN),Lesotho,tax,,Revenue Services Lesotho,,2025-10-11-lso-business-registration-and-licensing
 MAR,Taxation on Digital Services,Maroc,other,electronic platform,Direction generale des impots,,2026-09-25-hespress-publicite-meta-applique-tva-maroc-octobre
 MAR,DGI electronic registration platform for non-resident suppliers,Morocco,tax,online platform,Direction Generale des Impots,,2025-12-11-mar-decret-2-25-862-tva-services-electroniques-non-residents
 MDG,NIFONLINE,Madagascar,tax,,Direction Generale des Impots,,2026-10-17-mdg-dgi-nifonline-immatriculation
 MDG,NIF online,Numero d'Immatriculation Fiscale en ligne,tax,,Direction Generale des Impots,,2017-10-12-mdg-lexxika-arrete-25508-nif-identifiant-unique
+MDG,NIFONLINE,NIFONLINE,tax,web application,,,2025-10-01-mdg-creer-une-ei-entreprise-individuelle
 MLI,NIF,Numero d'Identification Fiscal,tax,,Direction Generale des Impots,,2018-04-10-mli-dgi-comment-obtenir-nif
 MOZ,NUIT,Mozambique,tax,,Autoridade Tributaria de Mocambique,,2025-01-01-nuit-frequently-asked-questions
 MOZ,NUIT,Mozambique,tax,,Autoridade Tributária de Moçambique,,2026-08-28-at-nuit-perguntas-frequentes
@@ -89,6 +95,8 @@ NGA,National Payment Stack,Nigeria,other,ISO 20022,NIBSS,,2026-02-02 How Strateg
 NGA,NRS Portal,Nigeria,tax,,Nigeria Revenue Service,,2026-01-05-corporate-tax-2026-cac-numbers-nrs-identifiers
 NGA,TaxPro Max,TaxPro Max,tax,,FIRS,,2025-04-30-nga-etn-firs-banks-close-accounts-taxpro-max
 NGA,Tax ID,Unified Tax ID,tax,,Federal Inland Revenue Service,,2025-12-23-nga-nin-cac-number-to-serve-as-tax-id-firs
+NGA,Tax ID,Tax ID,tax,,FIRS,federal and state,2025-12-24-nga-nin-cac-numbers-to-serve-as-tin-from-2026-says-firs
+NGA,Taxpayer Identification (Tax ID) system,Tax ID,tax,,Nigeria Revenue Service and Joint Revenue Board,federal and sub-national,2026-05-18-nga-nrs-introduces-unified-tax-id-system-for-all-taxable-persons-in-nigeri
 RWA,RRA TIN registration,Rwanda,tax,,Rwanda Revenue Authority,national,2026-01-01-rwanda-tax-registration-de-registration
 SDN,Tax identification number (TIN),Sudan,tax,,Sudan Taxation Chamber,,2026-04-27-sudan-tax-chamber-tax-procedures
 SDN,Commercial Register,Sudan,other,,,,2026-04-27-sudan-tax-chamber-tax-procedures
@@ -102,6 +110,7 @@ SLE,Integrated Tax Administration System,ITAS,tax,,National Revenue Authority,,2
 SOM,ITAS,Somalia,other,,Somali Revenue Authority,,2026-11-13-som-feisal-mohamed-hashi-the-vision-behind-somalia-s-revenue-reforms
 SOM,SOMCAS,Somalia,other,,Customs,,2026-11-13-som-feisal-mohamed-hashi-the-vision-behind-somalia-s-revenue-reforms
 SOM,eBusiness,Galmudug electronic business registration and licensing system,other,,Galmudug State government,state,2026-12-05-som-galmudug-launches-ebusiness-system-to-streamline-business-registration-and-licen
+SOM,Taxpayer Identification Number (TIN),SOM,tax,,National Revenue Authority,,2026-11-23-som-soomaaliya-oo-markii-ugu-horreysay-hirgelisay-nidaamka-lambarka-aqoons
 SSD,eTax,South Sudan,tax,,South Sudan Revenue Authority,,2024-01-01-eservices-account-government-services-south-sudan
 SSD,eServices Account,South Sudan,other,,"Ministry of Information, Communication Technology and Postal Services",,2024-01-01-eservices-account-government-services-south-sudan
 SSD,eTax,South Sudan,tax,,South Sudan Revenue Authority,,2026-11-11-ssd-eservices-portal-ministries-and-services-catalogue
@@ -117,6 +126,7 @@ TGO,NIF particulier platform,nif.otr.tg,tax,nif.otr.tg,Office Togolais des Recet
 TGO,nif.otr.tg,Togo,tax,web,OTR,,2023-12-18-tgo-otr-la-creation-du-numero-dimmatriculation-fiscale-et-le-paiement-de-l
 TGO,OTR TVM,Togo,other,mobile app and web,OTR,,2023-12-18-tgo-otr-la-creation-du-numero-dimmatriculation-fiscale-et-le-paiement-de-l
 TGO,OTR NIF creation platform,Togo,tax,,Office Togolais des Recettes (OTR),,2023-12-19-tgo-l-otr-digitalise-deux-nouvelles-procedures-fiscales
+TUN,matricule fiscal,Tunisia,tax,,,,2026-02-13-tun-arrete-de-la-ministre-des-finances-du-12-fevrier-2026-fixant-le-champ
 TZA,IDRAS,Tanzania,other,,Tanzania Revenue Authority,,2025-03-16-tza-dailynews-idras-driver-licence-digital
 TZA,IDRAS,Tanzania,other,Taxpayer Portal,Tanzania Revenue Authority,,2025-02-19-tza-tra-yatangaza-mfumo-mpya-wa-usajili-wa-magari-leseni-za-udereva
 UGA,TIN,Uganda,tax,,URA,,2026-09-30-uga-nilepost-ura-nin-tax-records-identity-theft

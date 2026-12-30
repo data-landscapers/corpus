@@ -75,9 +75,9 @@ In 2024, 82.2 per cent of people aged 10 and over owned a mobile phone, by an in
 
 ### Libya: 4 Operating
 
-In 2024, 87.3 per cent of people aged 10 and over owned a mobile phone, by an international estimate.
+In 2025, 92.3 per cent of individuals owned a mobile phone, by the communications authority's figure.
 
-- 87.3 per cent of people aged 10 and over in Libya owned a mobile phone in 2024, an estimate by the International Telecommunication Union ([source, 2024](https://unstats.un.org/sdgs/dataportal)).
+- The General Authority for Communications' 2025 report, as reported by Alwasat, says 92.3% of individuals own a mobile phone (92.5% of males, 91.9% of females); no age range is stated for this figure ([source, 2025](https://alwasat.ly/news/489998)).
 
 ### Mauritania: 4 Operating
 

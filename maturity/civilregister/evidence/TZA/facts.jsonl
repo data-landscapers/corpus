@@ -39,3 +39,7 @@
 {"n": 161, "slug": "2026-12-17-tza-digital4tanzania-twinning-and-the-governments-of-tanzania-and-zanzibar", "facts": [], "systems": [{"system": "ZCSRA digital civil registration", "country_label": "Tanzania (Zanzibar)", "class": "other", "platform": "", "owner": "Zanzibar Civil Status Registration Agency", "tiers": ""}], "note": "Digital civil registration is stated for Zanzibar only."}
 {"n": 168, "slug": "2026-12-20-tza-citizen-nida-ids-street-youth", "facts": [], "systems": [], "note": "Nothing on digital registration of births or deaths."}
 {"n": 169, "slug": "2026-10-01-2026-iiag-scorecard-tanzania", "facts": [], "systems": [], "note": "Civil Registration appears only as an index score; no digital system stated"}
+{"n": 170, "slug": "2026-12-28-tza-jamiiwezesha-jamii-jumuishi-social-welfare", "facts": [], "systems": [], "note": "RITA integration says nothing about digital birth or death registration."}
+{"n": 171, "slug": "2026-11-24-tza-watoa-huduma-za-malazi-chakula-na-utalii-wajengewa-uwezo-wa-kutumia-mi", "facts": [], "systems": [], "note": "Nothing on birth or death registration."}
+{"n": 172, "slug": "2026-10-29-tza-digital-driver-identification-in-tanzania", "facts": [], "systems": [], "note": "Nothing on birth or death registration."}
+{"n": 173, "slug": "2026-01-01-tza-10035410-bpra-zanzibar-business-registration-system", "facts": [], "systems": [], "note": "Nothing on birth or death registration."}

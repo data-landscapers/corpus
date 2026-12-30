@@ -1,16 +1,17 @@
 {
- "iso3": "STP",
- "cells": [
-  {
-   "sub_indicator": "law",
-   "stage": "3",
-   "standing": "in-force",
-   "reach": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "STP-001",
-   "gaps": "No source found names a decree, regulation or order made under the law.",
-   "note": "Counted from the four questions by study-ladder-ecommercelaw.py."
-  }
- ]
+  "iso3": "STP",
+  "cells": [
+    {
+      "sub_indicator": "law",
+      "stage": "3",
+      "standing": "in-force",
+      "reach": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "STP-001;STP-003",
+      "gaps": "No source found names a decree, regulation or order made under the law; Decree-Law 8/2024 allows electronic signatures but is not shown to be made under it.",
+      "note": "A law gives electronic signatures effect (STP-001, STP-003). No source shows a rule made under it, so 3, not 4.",
+      "as_at": "2026-12-29"
+    }
+  ]
 }

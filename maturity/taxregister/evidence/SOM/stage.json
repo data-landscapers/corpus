@@ -5,14 +5,14 @@
       "sub_indicator": "taxpayers",
       "stage": "2",
       "register": "underway",
-      "shared": "",
+      "shared": "shared",
       "nationalid": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "SOM-001;SOM-002",
-      "gaps": "No source found says taxpayer numbers are issued from a computerised register in service. The TIN linked to the national ID was announced in 2024; nothing says it launched.",
-      "note": "ITAS, a single platform for taxpayer registration, is being built with rollout due from end-2026 (SOM-001), and a TIN linked to the national ID was announced in 2024 (SOM-002). Intent stops at stage 2; nothing shows a register in service, so not 3.",
-      "as_at": "2026-11-15"
+      "stage_sources": "SOM-001;SOM-002;SOM-003",
+      "gaps": "The Taxpayer Identification Number system was introduced in November 2026 with a call to register (SOM-003), but no source says numbers are issued from a computerised register in service. The link to the national ID was announced in 2024; nothing says it launched.",
+      "note": "A taxpayer number system is being rolled out (SOM-003) and the ITAS platform is due from end-2026 (SOM-001): stage 2. No computerised register is shown in service, so not stage 3.",
+      "as_at": "2026-12-29"
     }
   ]
 }

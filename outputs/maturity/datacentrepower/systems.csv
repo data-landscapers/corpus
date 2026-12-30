@@ -37,6 +37,9 @@ KEN,Africa Data Centres Nairobi NB01,Kenya,datacentre,,Africa Data Centres,Uptim
 KEN,Microsoft and G42 Naivasha data centre (planned),Kenya,datacentre,,Microsoft and G42,,2026-09-17-techtrends-africa-green-data-centre-solar-server-farms
 KEN,Konza National Data Centre (KNDC),Kenya,datacentre,Konza Cloud Platform,Konza Technopolis Development Authority (KoTDA),Uptime Institute Tier III Design and Construction,2026-04-13-konza-cloud-expansion-transaction-advisory-addendum-iii
 KEN,Microsoft-G42 Olkaria data-centre project,Kenya,datacentre,,Microsoft and G42,,2026-12-10-ken-data-centre-partnerships-power-kabogo
+KEN,Tivaterra Kilifi Creek campus,Kenya,other,,Tivaterra Limited,,2026-12-29-ken-greenpeace-kilifi-data-centre-answers
+KEN,Tivaterra Kilifi data centre,Tivaterra,other,,Tivaterra Limited,,2026-12-29-ken-tivaterra-500mw-kilifi-data-centre
+LBY,Ben Salem Technology & AI data centre,Libya,datacentre,,Ben Salem Technology & AI,,2026-06-18-lby-ben-salem-sovereign-data-centre-gpu
 MAR,Inwi Technopolis Rabat data centre,MAR,datacentre,,Inwi,,2025-12-10-vertiv-inwi-technopolis-rabat-cooling-case-study
 MAR,Inwi Marrakech data centre,MAR,datacentre,,Inwi,,2025-12-10-vertiv-inwi-technopolis-rabat-cooling-case-study
 MAR,Inwi Settat data centre,MAR,datacentre,,Inwi,,2025-12-10-vertiv-inwi-technopolis-rabat-cooling-case-study
@@ -75,6 +78,9 @@ NGA,Rack Centre LGS2,Nigeria,datacentre,,Rack Centre,,2024-05-01-rack-centre-spe
 NGA,Rack Centre LGS1,Nigeria,datacentre,,Rack Centre,,2021-07-19-nga-thetechcapital-rack-centre-lagos-capacity-doubled
 NGA,Rack Centre Lagos facility,Nigeria,datacentre,,Rack Centre,,2026-09-17-techtrends-africa-green-data-centre-solar-server-farms
 NGA,MainOne,Nigeria,datacentre,,Equinix,,2024-09-09-nga-businessday-energy-costs-data-centres
+NGA,Kasi Cloud LOS1,Nigeria,datacentre,,Kasi Cloud,,2026-12-18-nga-kasi-cloud-los1-initial-capacity
+NGA,Kasi Cloud Lekki data centre campus,Nigeria,other,,Kasi Cloud,,2026-12-22-nga-punch-kasi-cloud-lekki-ai-redesign
+NGA,"Kasi Cloud campus, Lekki",Kasi Cloud campus,other,,Kasi Cloud,,2026-12-23-nga-undp-ai-infrastructure-lessons-lagos
 RWA,Horus Labs GPU cluster,Rwanda,other,,Horus Labs,,2026-01-01-xalam-rwanda-data-center-market-briefing
 RWA,Africa Data Centres Kigali,Rwanda,other,,Africa Data Centres,,2026-01-01-xalam-rwanda-data-center-market-briefing
 RWA,PAIX Kigali,Rwanda,other,,PAIX,,2026-01-01-xalam-rwanda-data-center-market-briefing
@@ -87,6 +93,7 @@ SEN,PAIX Dakar,Senegal,datacentre,,PAIX Data Centres,,2026-06-23 Africa's Data C
 TGO,Lomé Data Center,Togo,datacentre,,Lomé Data Centre,Tier III+,2025-09-24-lome-data-centre-home-page-en
 TGO,Lomé Data Centre,Togo,datacentre,,,,2026-01-01-tgo-ldc-infrastructure
 TGO,centre de données national,Togo,datacentre,,,,2026-11-10-tgo-politique-de-protection-des-donnees
+TUN,Octantis AI/HPC campus,TUN,other,,Octantis,,2026-01-01-tun-grid-ready-ai-capacity-one-subsea-hop-from-marseille
 TZA,Raxio,Tanzania,datacentre,,Raxio,,2026-06-23 Africa's Data Centre Boom Where The New Facilities Are Being Built
 UGA,Raxio,Uganda,datacentre,,Raxio,,2026-01-01-xalam-uganda-data-center-market-briefing
 UGA,Synectics AI cluster next to a hydropower site,Uganda,other,,Synectics,,2026-01-01-xalam-uganda-data-center-market-briefing

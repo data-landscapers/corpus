@@ -8,3 +8,5 @@
 {"n": 31, "slug": "2026-01-01-egy-egypt-freedom-on-the-net-2026-country-report", "facts": [], "systems": [], "note": "States only that load shedding was not repeated; no outage count."}
 {"n": 38, "slug": "2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastructure", "facts": [], "systems": [{"system": "Outages", "country_label": "localised outages, no count", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "Outage story with no count."}
 {"n": 42, "slug": "2026-12-07-egy-eetc-hassan-allam-data-centre-power-mou", "facts": [], "systems": [], "note": "No outage count; the document concerns studying grid connection for a new load."}
+{"n": 48, "slug": "2026-10-01-2026-iiag-scorecard-egypt", "facts": [], "systems": [], "note": "Index scorecard: scores and ranks only, not recorded."}
+{"n": 49, "slug": "2026-12-22-egy-microsoft-arif-bank-data-classification-cloud", "facts": [], "systems": [], "note": "No outage count is given."}

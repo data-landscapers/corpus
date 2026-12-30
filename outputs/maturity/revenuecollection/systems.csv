@@ -68,6 +68,7 @@ CMR,Carte Business GUCE x BGFIBank,Cameroon,revenue,"Visa, Trustpayway","GUCE, B
 CMR,Tresor Pay,Cameroon,revenue,dgi.tresorpublic.cm,DGI and Treasury,,2026-05-13-cmr-cameroun-la-dgi-simplifie-le-paiement-des-avis-d-imposition-via-mtn-mo
 CMR,Système intégré de gestion des impôts et taxes (SIGIT),Cameroon,other,,Ministère des Finances,,2026-12-08-cmr-dgi-liaisons-satellitaires-kfw
 CMR,Directorate General of Taxes web portal,Cameroon,revenue,web portal,Directorate General of Taxes,national,2024-02-22-cmr-digital-tax-policy-and-tax-revenue-collection-in-cameroon
+CMR,TresorPay,TresorPay,revenue,,government,,2024-01-01-cmr-cameroon-business-registration-project-easybusiness-cm
 COD,FACNOR RDC,DR Congo,other,mobile app,DGI,,2026-10-09-cod-rdc-monde-dgi-facture-normalisee-controle
 COD,VAT télédéclaration,DR Congo,revenue,,DGI,,2026-09-03-cod-7sur7-tva-e-finance-huawei
 COD,E-Finance programme,DR Congo,other,Huawei,Ministry of Finance,,2026-09-03-cod-7sur7-tva-e-finance-huawei
@@ -169,6 +170,7 @@ GHA,Lands Commission online services portal,GHA,other,onlineservices.lc.gov.gh,L
 GHA,e-Justice,Ghana,revenue,,Judicial Service of Ghana,,2025-02-19-gha-e-justice-ghana-s-judiciary-leverages-dpi-to-enhance-justice-delivery
 GHA,Unified Common Property Rate Platform,Ghana,revenue,,Ghana Revenue Authority,MMDAs,2026-02-10-gha-ghana-s-cashless-property-tax-lifts-revenue-exposes-weak-enforcement
 GHA,Traffitech-GH,electronic traffic violation notices with digital fine payment,revenue,,Ghana Police Service,,2026-12-08-gha-police-warn-fake-traffitech-tickets
+GHA,approved electronic property rate payment platforms,Ghana,revenue,,"Metropolitan, Municipal and District Assemblies",local,2026-12-29-gha-property-rate-cashless-2027
 GIN,Tresor Pay,Guinea,revenue,"mobile phone, e-money services",Ministry of Economy and Finance,,2025-12-23 Guinea rolls out Tresor Pay as digital gateway for public payments
 GIN,eTax,Guinea,revenue,online tax platform,government,,2026-05-18-gin-la-guinee-lance-neuf-chantiers-numeriques-pour-moderniser-l-administra
 GIN,JUDICALEX platform of the Tribunal de commerce de Conakry,Guinea,revenue,,Tribunal de commerce de Conakry; built by JUDICALEX,,2026-03-05-gin-modernisation-et-performances-le-tribunal-de-commerce-de-conakry-sous
@@ -397,6 +399,7 @@ SSD,e-Permit,South Sudan,other,,South Sudan customs,,2026-05-06-ssd-complaint-nt
 STP,e-fatura,Sao Tome and Principe,other,,Direccao dos Impostos,,2026-02-10-sao-tome-direccao-dos-impostos-memorando-turismo-e-factura
 STP,AGA electronic payment of customs declarations,Sao Tome and Principe,revenue,"participating banks, 20-digit reference on Boletim de Liquidacao",Autoridade Geral Aduaneira,,2026-09-02-stp-pagamento-electronico-obrigatorio-nos-servicos-aduaneiros
 STP,Sistema de Pagamento Electrónico para Despachos Aduaneiros,São Tomé and Príncipe,revenue,GTI Bank app and digital platform,GTI Bank and Autoridade Geral Aduaneira,,2025-12-30-stp-gti-bank-e-autoridade-geral-aduaneira-lancam-sistema-de-pagamento-elec
+STP,e-Fatura,Fazenda Non portal,other,,,,2025-12-11-stp-business-environment-in-sao-tome-and-principe
 SWZ,TaxCore,Eswatini,other,TaxCore,Eswatini Revenue Service,,2026-09-24-swz-independentnews-ers-e-invoicing-taxcore
 SWZ,TaxCore,Eswatini,other,TaxCore,Eswatini Revenue Service,,2026-09-09-times-eswatini-ers-e-invoicing-pilot
 SWZ,TaxCore,Eswatini,other,TaxCore,Eswatini Revenue Service,,2026-09-07-independentnews-eswatini-ers-e-invoicing
@@ -453,6 +456,7 @@ TGO,nif.otr.tg,Togo,other,web,OTR,,2023-12-18-tgo-otr-la-creation-du-numero-dimm
 TGO,OTR TVM,Togo,revenue,mobile app and web,OTR,,2023-12-18-tgo-otr-la-creation-du-numero-dimmatriculation-fiscale-et-le-paiement-de-l
 TGO,GouvPay,Togo,other,Service Public Togo portal,Government of Togo,,2026-09-02-tgo-service-public-togo-lance-sa-nouvelle-plateforme-avec-gouvpay-et-de-no
 TGO,OTR online TVM payment,Togo,revenue,,Office Togolais des Recettes (OTR),,2023-12-19-tgo-l-otr-digitalise-deux-nouvelles-procedures-fiscales
+TGO,application mobile de déclaration et de paiement des impôts,application mobile,revenue,mobile app,,,2024-10-11-tgo-au-togo-nouvelle-vague-de-reformes-pour-ameliorer-le-climat-des-affair
 TUN,"Electronic invoicing (Finance Law 2026, article 53)",Tunisia,other,,Ministry of Finance,,2026-02-10-assabah-parliament-e-invoicing-law-amendment
 TUN,"Electronic invoicing (Finance Law 2026, article 53)",Tunisia,other,,Ministry of Finance,,2026-01-23-note-commune-02-2026-facturation-electronique
 TUN,PAPSS,Tunisia,other,,,,2025-02-01-tunisian-banks-urged-to-join-pan-african-papss-system

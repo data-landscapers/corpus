@@ -11,9 +11,10 @@
       "authorities": "pilot",
       "cap": "",
       "flags": "advancing",
-      "stage_sources": "TGO-014;TGO-015;TGO-018",
-      "gaps": "No source states how any town hall is connected: the only institutional connection on record (TGO-002) is PDiMa/PANT's planned fibre to 136 town hall buildings, and TGO-018 (July 2026) says works had not begun and gives no figure for town halls connected by other means. The authorities facts disagree: none under the programme (TGO-018, TGO-001, TGO-019), a pilot in the four communes of Vo (TGO-015, May 2026) and in Golfe 3 in Grand Lomé (TGO-010, 2024), and one commune, Lacs 1, on a commune application in 2021 with no total (TGO-013).",
-      "note": "The newest facts are a national connection programme still in preparation and a civil-status platform at pilot in four communes, which is the stage 2 row. Stage 3 needs use past its pilot outside the capital: the one non-pilot fact is a single commune's own application in 2021, not a national system, with its connection not stated."
+      "stage_sources": "TGO-014;TGO-015;TGO-018;TGO-025;TGO-028",
+      "gaps": "No source states how any town hall is connected. The World Bank's November 2026 status report (TGO-025) shows none of 118 targeted city halls reached and the connectivity contracts unsigned, while the July 2026 plan speaks of 136 town hall buildings (TGO-018). The authorities facts disagree: none under the programme, a pilot in the four communes of Vo (TGO-015) and in Golfe 3 (TGO-010), and one commune, Lacs 1, in 2021 with no total (TGO-013).",
+      "note": "The national connection programme is at the final pre-contract stage with no city hall reached (TGO-025, TGO-028), and a civil-status platform is at pilot in four communes: the stage 2 row. Stage 3 needs use past a pilot outside the capital.",
+      "as_at": "2026-12-29"
     }
   ]
 }

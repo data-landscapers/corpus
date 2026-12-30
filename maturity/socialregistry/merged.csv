@@ -31,6 +31,7 @@ BEN,2025-07-09-ben-modernisation-de-lidentification-des-personnes-le-projet-wuri
 BEN,2025-09-08-ben-le-benin-modernise-lenregistrement-des-naissances-avec-un-guichet-uniq,,2026-11-08
 BEN,2025-10-31-ben-benin-l-anip-appelle-les-familles-a-declarer-les-deces-non-enregistres,,2026-10-26
 BEN,2026-01-21-registre-social-unique-protection-vulnerables,,2026-10-19
+BEN,2026-02-24-ben-apiex-en-chiffres-2021-2025,,2026-12-29
 BEN,2026-02-25-ben-guichet-unique-des-naissances-des-resultats-encourageants-au-terme-de,,2026-10-26
 BEN,2026-03-25-tgo-wb-wuri-phase-2-restructuring-paper-res01578,,2026-11-09
 BEN,2026-04-08-ben-enregistrement-des-naissances-au-benin-le-guichet-unique-de-l-anip-fai,,2026-10-26
@@ -58,6 +59,7 @@ BFA,2025-09-01-bfa-sig-nouveau-code-personnes-famille,,2026-10-26
 BFA,2026-01-01-bfa-secretariat-technique-du-registre-social-unique-mise-a-jour-sur-le-rsu,,2026-11-15
 BFA,2026-01-06-registre-social-unique-protection-sociale,,2026-10-19
 BFA,2026-03-25-tgo-wb-wuri-phase-2-restructuring-paper-res01578,,2026-11-09
+BFA,2026-06-01-bfa-formalites-de-creation-d-entreprises-pour-les-personnes-morales,,2026-12-29
 BFA,2026-06-15-world-bank-bfa-2026-economic-opportunities-resilience,,2026-10-19
 BFA,2026-07-15-worldbank-new-financing-economic-opportunities-social-protection,,2026-10-19
 BFA,2026-07-24-bfa-worldbank-ppsas-burkina-rsu-sig,,2026-10-19
@@ -67,6 +69,7 @@ BFA,2026-11-24-bfa-modernisation-de-letat-civil-a-reo-tenado-et-poa-la-digitalis
 BFA,2026-12-23-bfa-numerisation-des-registres-d-etat-civil,,2026-12-24
 BWA,2025-02-05-bwa-businessweekly-cipa-obrs-it-system,,2026-12-23
 BWA,2025-03-14-bwa-mmegi-cipa-hidden-investor-database,,2026-12-23
+BWA,2025-03-23-bwa-how-botswana-is-using-the-beneficial-ownership-data-standard-to-power,,2026-12-29
 BWA,2025-10-07-botswana-development-policy-loan-ii-icr,,2026-10-19
 BWA,2025-11-11-govt-overhauls-social-protection-system,,2026-10-19
 BWA,2026-02-10-bwa-gaolathe-proposes-p23-38-billion-development-budget,,2026-11-15
@@ -121,6 +124,7 @@ CIV,2026-12-11-civ-cote-d-ivoire-25-millions-d-actes-d-etat-civil-a-numeriser-d-
 CIV,2026-12-16-civ-cote-divoire-loneci-poursuit-la-digitalisation-de-lidentite,,2026-12-18
 CIV,2026-12-21-sipen-2026-luemoa-engagera-en-2027-la-redaction-dune-strategie-regiona,,2026-12-23
 CIV,2026-12-26-cote-divoire-les-startups-numeriques-ont-desormais-leur-portail,,2026-12-27
+CMR,2024-01-01-cmr-cameroon-business-registration-project-easybusiness-cm,,2026-12-29
 CMR,2024-01-29-cmr-renforcer-la-resilience-comment-l-argent-mobile-a-transforme-la-repons,,2026-11-06
 CMR,2025-06-03-cmr-mindcaf-engager-les-reflexions-pour-la-mise-en-uvre-progressive-de-la,,2026-12-18
 CMR,2025-07-11-cmr-presidentielle-2025-cameroun-le-corps-electoral-convoque-le-fichier-el,,2026-11-06
@@ -157,12 +161,14 @@ COD,2026-11-30-cod-identification-biometrique-des-agents-publics-le-vpm-jean-pie
 COD,2026-12-09-cod-creation-entreprise-entierement-numerisee,,2026-12-24
 COD,2026-12-14-cod-48000-dossiers-fonciers-numerises,,2026-12-16
 COD,2026-12-17-cod-rdc-le-nord-kivu-sans-acte-de-naissance-depuis-plus-d-une-annee-enfant,,2026-12-20
+COD,2026-12-28-cod-fichier-general-population-onip-ceni,,2026-12-29
 COG,2024-02-28-cog-decret-2024-88-repertoire-suretes-mobilieres,,2026-12-25
 COG,2024-08-20-cog-jo-arrete-18503-registre-social-unique,,2026-10-19
 COG,2025-01-15-cog-republic-of-the-congo-fact-sheet-september-december-2024,,2026-12-16
 COG,2025-03-27-cog-worldbank-lisungi-refugee-women-cash-transfers,,2026-10-19
 COG,2025-08-11-cog-congo-societe-l-unhcr-s-engage-pour-l-inclusion-des-refugies-dans-le-r,,2026-12-16
 COG,2025-11-01-cog-congo-reforme-fonciere-et-patrouilles-domaniales,,2026-11-12
+COG,2025-12-05-lancement-plateforme-creation-entreprise-en-ligne-congo,,2026-12-29
 COG,2025-12-22-world-bank-isr-10-social-protection-youth-productive-inclusion-p174178,,2026-10-19
 COG,2026-01-16-talangai-documents-identite-menages-vulnerables,,2026-10-19
 COG,2026-01-29-congo-registre-social-unique-insuffisamment-connu,,2026-10-19
@@ -189,6 +195,7 @@ COM,2026-12-07-com-codes-postaux-moheli-adressage,,2026-12-09
 COM,2026-12-15-com-guichet-numerique-creation-entreprises,,2026-12-19
 COM,2026-12-18-com-codes-postaux-adressage-domiciles,,2026-12-19
 COM,2026-12-24-com-registre-social-unique-ngazidja,,2026-12-25
+COM,2026-12-29-com-registre-social-unique-enqueteurs-anjouan,,2026-12-29
 CPV,2024-02-20-cpv-governo-csu-mecanismo-reclamacoes-16-programas,,2026-10-19
 CPV,2025-02-21-cpv-dia-da-justica-social-ministerio-da-familia-inclusao-e-desenvolvimento,,2026-11-15
 CPV,2025-03-20-cpv-boletim-oficial-n-o-52-ii-serie-de-20-03-2025,,2026-11-13
@@ -229,10 +236,12 @@ DZA,2026-10-17-dza-cnrc-portail-creation-entreprise-accueil,,2026-10-19
 DZA,2026-11-15-dza-foncier-en-algerie-les-documents-telecharges-en-ligne-certifies-electr,,2026-12-27
 DZA,2026-12-22-dza-cnrc-sidjilcom-beneficiaires-effectifs,,2026-12-23
 EGY,2024-01-21-egy-cairo24-mohp-births-deaths-fully-automated,,2026-10-26
+EGY,2024-03-05-egy-supply-minister-commercial-registry-unified-number,,2026-12-29
 EGY,2024-05-28-egypt-takaful-karama-cash-transfer,,2026-10-19
 EGY,2025-07-12-egy-businessmen-itda-tax-number-commercial-registry,,2026-10-19
 EGY,2025-07-17-egy-ahram-real-estate-registry-complex-alamein,,2026-10-19
 EGY,2026-08-31-egy-implementation-status-results-report-takaful-and-karama-cash-transfer,,2026-11-15
+EGY,2026-11-01-egy-gafi-beneficial-owner-guide-for-legal-persons,,2026-12-29
 EGY,2026-11-06-egy-social-registry-13m-households-27-databases,,2026-11-08
 EGY,2026-11-07-egy-cairo-ict-2026-fra-chairman-highlights-digital-transformation-in-non-b,,2026-11-09
 EGY,2026-12-24-egy-commercial-register-digital-protocol,,2026-12-25
@@ -240,6 +249,7 @@ ERI,2021-07-09-eri-unicef-country-programme-document,,2026-10-19
 ETH,2023-06-15-eth-worldbank-digital-tech-hd-asa-summary,,2026-10-19
 ETH,2025-01-01-eth-digital-public-goods-in-use-applications-of-openg2p-in-ethiopia,,2026-11-15
 ETH,2025-06-20-worldbank-psnp6-project-information-document,,2026-10-19
+GAB,2024-10-31-gab-creation-d-entreprise-le-gabon-enregistre-un-record-de-74-en-2024,,2026-12-29
 GAB,2025-06-17-gab-gabon-moves-to-accelerate-implementation-of-unified-social-registry-rs,,2026-11-15
 GAB,2025-08-28-gab-vers-une-protection-sociale-plus-efficace-le-gabon-lance-le-registre-s,,2026-11-15
 GAB,2025-08-28-gabon-registre-social-unique,,2026-10-19
@@ -293,6 +303,7 @@ GIN,2026-10-28-gin-guinee-le-matd-lance-via-loneci-le-projet-renec-pour-modernis
 GIN,2026-10-28-guin-e-la-num-risation-s-tend-la-gestion-des-activit-s-de-p-che,,2026-10-29
 GIN,2026-12-07-gin-gbessia-extraits-naissance-numeriques-suspendus,,2026-12-09
 GIN,2026-12-23-gin-fdsi-registre-social-unifie-evaluation,,2026-12-24
+GIN,2026-12-29-gin-18288-entreprises-immatriculees-2026,,2026-12-29
 GMB,2024-04-23 The Gambia Social Registry - A Success Story in Systems Building,,2026-10-19
 GMB,2024-11-26-gmb-gbos-commemorates-african-statistics-day,,2026-12-20
 GMB,2025-01-01-gmb-government-data-assessment-inventory,,2026-10-19
@@ -319,6 +330,7 @@ KEN,2026-11-11-xaf-gpsdd-statcom-10-nso-leadership,,2026-11-21
 KEN,2026-12-04-ken-iebc-picks-bidder-in-election-technology-tender,,2026-12-05
 KEN,2026-12-04-ken-vellum-kenya-digital-health-push-hinges-on-data-trust,,2026-12-09
 KEN,2026-12-22-ken-kdeap-ksh26bn-tenders-courts-marriage-prisons,,2026-12-23
+KEN,2026-12-29-iebc-growing-controversies-election-technology,,2026-12-29
 LBR,2024-05-07-wb-liberia-household-social-registry,,2026-10-19
 LBR,2024-05-20-lbr-building-liberia-household-social-registry,,2026-11-15
 LBR,2025-02-01-lbr-president-boakai-issues-executive-order-no-144-to-enhance-support-for,,2026-11-15
@@ -326,6 +338,7 @@ LBR,2025-03-17-lbr-boosted-lla-gets-swedish-support,,2026-12-18
 LBR,2025-07-09-lbr-liberia-president-boakai-appoints-kofi-woods-to-lead-biometric-id-roll,,2026-12-27
 LBR,2025-12-29-lbr-lla-psa-new-standardized-deed-form,,2026-11-13
 LBR,2026-05-18-liberia-realise-crisis-response-plan-household-social-registry,,2026-10-19
+LBR,2026-08-13-lbr-moci-rolls-out-digitization-decentralization-of-business-registration,,2026-12-29
 LBR,2026-08-14-lbr-liberia-business-registry-launches-digitalization-and-decentralization,,2026-10-26
 LBR,2026-10-22-lbr-nec-seeks-us-72m-for-2029-elections,,2026-11-06
 LBR,2026-12-21-lbr-liberia-never-built-its-promised-sex-offender-registry-few-rapists-hav,,2026-12-23
@@ -344,9 +357,11 @@ LBY,2026-09-10-lby-unified-economic-number-pilot-herald,,2026-12-05
 LBY,2026-11-14-lby-pilot-electronic-registration-foreign-companies,,2026-11-15
 LBY,2026-12-09-lby-commercial-registry-48598-electronic-transactions,,2026-12-11
 LBY,2026-12-16-lby-dawlati-831-economic-registration-numbers,,2026-12-18
+LBY,2026-12-28-lby-libya-post-wallet-national-address-platform,,2026-12-29
 LSO,2024-01-01 Lesotho — RFP for NISSA social registry and MISSA,,2026-10-19
 LSO,2024-04-23-lso-eoi-lesotho-nissa-systems-development-enhancement-consultancy,,2026-11-08
 LSO,2025-06-01-lso-beneficial-ownership-in-lesotho,,2026-10-26
+LSO,2025-10-11-lso-business-registration-and-licensing,,2026-12-29
 LSO,2026-08-30-prnewswire-lesotho-launches-national-farmers-portal-giving-every-farmer,,2026-10-19
 LSO,2026-09-02-techafricanews-kenya-lesotho-addressing-system,,2026-11-04
 LSO,2026-09-25-lso-iec-orders-three-tier-audit-of-voters-roll,,2026-11-06
@@ -378,6 +393,7 @@ MAR,2026-12-07-mar-lematin-proximity-digital-service-points,,2026-12-09
 MAR,2026-12-11-mar-telquel-digital-divide-legal-divide,,2026-12-13
 MAR,2026-12-18-mar-leseco-audit-registres-administratifs,,2026-12-19
 MDG,2025-04-17-mdg-mdat-deploiement-progressif-du-systeme-d-information-fonciere,,2026-11-13
+MDG,2025-10-01-mdg-creer-une-ei-entreprise-individuelle,,2026-12-29
 MDG,2026-01-17-mdg-madagascar-registre-social-unique-pres-de-deux-millions-de-menages-ins,,2026-11-15
 MDG,2026-02-06-prea-rsu-efokontany-comite-technique,,2026-10-19
 MDG,2026-04-29-mdg-modernisation-de-l-etat-14-institutions-deja-interconnectees-via-le-sy,,2026-10-29
@@ -386,9 +402,15 @@ MDG,2026-09-10-mdg-newsmada-registre-social-unique-extension,,2026-10-19
 MDG,2026-10-15-mdg-recrutement-d-un-cabinet-pour-la-conception-le-developpement-et-l-acco,,2026-11-15
 MDG,2026-10-17-mdg-refonte-de-la-liste-electorale-plus-de-sept-millions-d-electeurs-inscrits,,2026-11-06
 MDG,2026-10-24-mdg-liste-electorale-biometrique-la-ceni-et-ses-partenaires-preparent-le-t,,2026-11-04
+MDG,2026-11-30-mdg-enregistrement-des-naissances-l-inscription-scolaire-comme-levier,,2026-12-29
+MDG,2026-11-30-mdg-identite-l-etat-civil-numerique-face-au-defi-de-la-coordination,,2026-12-29
+MDG,2026-12-07-mdg-zoom-sur-les-cinq-ans-de-la-plateforme-orinasa-un-outil-au-service-de,,2026-12-29
+MDG,2026-12-24-mdg-ceni-liste-electorale-inscription-en-ligne-cyberattaques,,2026-12-29
+MDG,2026-12-28-madagascar-ceni-irregularites-liste-electorale-inscription-en-ligne,,2026-12-29
 MLI,2024-03-01-mli-ateliers-sur-les-obligations-de-transparence-des-personnes-morales-et,,2026-11-06
 MLI,2024-11-01-worldbank-saspp-mali,,2026-10-19
 MLI,2024-12-16-unicef-mali-birth-registration-progress,,2026-11-06
+MLI,2025-01-27-mli-agence-pour-la-promotion-des-investissements-api-mali-le-dg-mamadou-nd,,2026-12-29
 MLI,2025-02-14-creation-agence-nationale-securisation-actes-etat-civil,,2026-11-06
 MLI,2025-03-10-presentation-du-ninacad-adresse,,2026-11-06
 MLI,2025-07-30-modernisation-etat-civil-atelier-cnt,,2026-11-06
@@ -429,6 +451,7 @@ MRT,2026-11-16-ami-ar-assembly-ratifies-ida-resilience-digital-transformation,,2
 MRT,2026-11-20-mrt-mauritanie-quand-la-modernisation-administrative-devient-une-menace-sociale,,2026-11-28
 MRT,2026-11-27-mrt-digital-zakat-platform-khidmati,,2026-11-28
 MRT,2026-12-23-mrt-banque-mondiale-40-millions-reformes-registre-foncier-numerique,,2026-12-24
+MRT,2026-12-29-mauritanie-ministre-interieur-visite-agence-registre-populations,,2026-12-29
 MUS,2024-08-07-mus-the-anti-money-laundering-and-combatting-the-financing-of-terrorism-an,,2026-10-26
 MUS,2024-11-01-mus-cib-list-of-operational-systems,,2026-11-11
 MUS,2025-01-01-mus-independence-allowance,,2026-11-08
@@ -445,6 +468,7 @@ MWI,2026-05-20-mwi-malawi-launches-data-sharing-app-for-social-registry,,2026-11
 MWI,2026-06-17-mwi-social-registry-tool-ministry,,2026-10-19
 MWI,2026-06-23-giz-social-registry-dynamism-pilot,,2026-10-19
 MWI,2026-10-01-2026-iiag-scorecard-malawi,,2026-12-23
+MWI,2026-10-14-mwi-ogp-action-plan-review-2026-2029,,2026-12-29
 MWI,2026-10-27-mwi-minister-chipungu-reveals-hackers-targeted-malawis-land-database-nyasa-times,,2026-10-29
 MWI,2026-11-16-mwi-malawi24-cripc-reregistration-deadline,,2026-11-21
 MWI,2026-12-02-mwi-lands-ministry-digitises-1-7-million-land-records,,2026-12-05
@@ -454,9 +478,11 @@ NAM,2024-06-06-nam-ecn-explains-slow-start-of-mobile-voter-registration-system,,
 NAM,2024-07-01-nam-statement-on-beneficial-ownership-requirement-for-business-entities-an,,2026-10-26
 NAM,2024-10-01-nam-electoral-commission-of-namibia-removes-over-15-500-duplicate-names-fr,,2026-11-06
 NAM,2026-01-21-nam-bipa-kicks-off-integrated-business-registration-system-ibrs-project,,2026-10-26
+NAM,2026-03-07-nam-only-45-3-compliant-with-beneficial-ownership-declaration,,2026-12-29
 NAM,2026-03-27-namibia-strengthens-birth-registration-africacdc,,2026-12-18
 NAM,"2026-07-16 The Home of Business and IP Registrations, Administration and Regulation in Namibia",,2026-12-18
 NAM,2026-10-01-2026-iiag-scorecard-namibia,,2026-12-23
+NAM,2026-10-01-nam-business-today-bipa-launches-online-name-reservation-platform,,2026-12-29
 NAM,2026-10-15-nam-n-44m-paid-to-ghost-grant-beneficiaries,,2026-11-09
 NER,2024-09-16-ner-celebration-de-la-journee-internationale-de-l-identification-id-day-20,,2026-10-26
 NER,2024-09-17-ner-lesahel-interview-coordonnateur-wuri-niger,,2026-10-19
@@ -504,11 +530,13 @@ NGA,2026-11-11-nga-10-states-get-mobile-centres-documentation-crisis-displaced,,
 NGA,2026-11-11-nga-doro-mobile-one-stop-shop-displaced,,2026-11-13
 NGA,2026-12-06-nga-nimasa-to-roll-out-ai-powered-mems-to-digitise-maritime-regulation-boost-revenue,,2026-12-09
 NGA,2026-12-15-nga-inec-final-voters-register-removes-invalid-names,,2026-12-16
+NGA,2026-12-29-nga-2027-no-shifting-of-elections-inec-chair-insists,,2026-12-29
 RWA,2024-02-01-rwa-imibereho-dynamic-social-registry-launched,,2026-11-15
 RWA,2024-05-06-rwandan-government-launches-imibereho-dynamic-social-registry,,2026-10-19
 RWA,2025-01-01-rwa-social-protection-project-spp-rwanda-factsheet,,2026-11-15
 RWA,2025-03-18-rwa-leveraging-interoperability-for-social-impact-in-rwanda,,2026-11-15
 RWA,2025-11-19-social-registries-digital-platforms-inclusive-service-delivery,,2026-10-19
+RWA,2026-01-06-rwa-rdb-business-registration-system-upgraded-one-stop-centre,,2026-12-29
 RWA,2026-08-03-rwanda-imibereho-social-registry-appeals,,2026-10-19
 RWA,2026-11-11-xaf-gpsdd-statcom-10-nso-leadership,,2026-11-21
 RWA,2026-12-11-rwa-kfw-tender-loda-meis-platform-modernisation,,2026-12-13
@@ -541,6 +569,8 @@ SEN,2026-12-10-sen-etat-civil-concertations-nationales-anec,,2026-12-11
 SEN,2026-12-11-sen-etat-civil-concertations-cloture-2027-action,,2026-12-13
 SEN,2026-12-21-sipen-2026-luemoa-engagera-en-2027-la-redaction-dune-strategie-regiona,,2026-12-23
 SEN,2026-12-24-sen-rapport-commission-projet-de-loi-35-2026-protection-sociale,,2026-12-27
+SEN,2026-12-28-sen-senegal-limits-online-business-registration-pilot-to-dakar,,2026-12-29
+SEN,2026-12-29-sen-deputes-digitalisation-distribution-intrants,,2026-12-29
 SLE,2026-05-08-sierra-leone-nacsa-statistics-sl-amended-mou-sprint,,2026-10-19
 SLE,2026-12-12-sle-police-armstriker-firearms-database,,2026-12-16
 SOM,2023-11-13-som-somalidispatch-unified-social-registry-launch,,2026-10-19
@@ -557,7 +587,9 @@ SOM,2026-02-26-som-director-of-nira-meets-with-chinese-ambassador-to-advance-nat
 SOM,2026-04-27-somalia-rsu-ihub-grand-opening-bosaso,,2026-10-19
 SOM,2026-05-13-somalia-boost-you-additional-financing-project-paper,,2026-10-19
 SOM,2026-08-23-who-emro-somalia-health-facility-registry,,2026-10-19
+SOM,2026-09-17-som-how-to-register-a-business-on-the-ebusiness-portal-a-step-by-step-guid,,2026-12-29
 SOM,2026-10-22-som-somali-justice-ministry-orders-marriage-officiants-to-register-under-new-guidelines,,2026-12-05
+SOM,2026-11-23-som-soomaaliya-oo-markii-ugu-horreysay-hirgelisay-nidaamka-lambarka-aqoons,,2026-12-29
 SOM,2026-12-05-som-galmudug-launches-ebusiness-system-to-streamline-business-registration-and-licen,,2026-12-09
 SOM,2026-12-26-som-wasaaradda-ganacsiga-diiwaangelinta-ebusiness,,2026-12-27
 SSD,2022-01-01-ssd-cga-mis-institutional-capacity-assessment,,2026-10-19
@@ -609,6 +641,7 @@ TCD,2026-04-04-manara-kanem-lancement-projet-filets-sociaux-adaptatifs-productif
 TCD,2026-08-10-tcd-atpe-etat-civil-reformes-enfants-non-enregistres,,2026-10-19
 TCD,2026-10-01-2026-iiag-scorecard-chad,,2026-12-23
 TCD,2026-11-20-tcd-tchad-vers-une-simplification-numerique-des-procedures-de-cr,,2026-11-28
+TCD,2026-12-01-tcd-toutes-les-actualites-anie-tchad,,2026-12-29
 TCD,2026-12-04-tcd-atpe-premieres-cartes-biometriques-refugies,,2026-12-05
 TCD,2026-12-04-tcd-kumba-recensement-biometrique-detenus-justice,,2026-12-05
 TGO,2023-11-15-tgo-processus-electoral-l-oif-certifie-la-fiabilite-du-fichier-electoral-t,,2026-11-06
@@ -631,9 +664,11 @@ TUN,2024-05-01-tun-id4africa-identifiant-unique-citoyen-use-cases,,2026-10-19
 TUN,2024-07-01-tun-ogptunisie-registre-national-donnees-publiques,,2026-10-19
 TUN,2025-04-18-tun-le-rne-accelere-la-digitalisation-des-entreprises-tunisiennes,,2026-10-26
 TUN,2025-05-23-tun-webdo-signature-contrat-electroniques-registre-foncier,,2026-10-19
+TUN,2025-07-08-tun-plus-de-24-mille-entites-enregistrees-au-rne-au-premier-semestre-2025,,2026-12-29
 TUN,2025-07-16-unfpa-atelier-registre-national-population,,2026-10-19
 TUN,2026-01-06-tun-tunisie-le-centre-national-de-l-informatique-celebre-50-ans-au-cur-de,,2026-11-02
 TUN,2026-01-13-tun-arrete-beneficiaire-effectif-procedure-acces,,2026-10-26
+TUN,2026-02-13-tun-arrete-de-la-ministre-des-finances-du-12-fevrier-2026-fixant-le-champ,,2026-12-29
 TUN,2026-04-19-tun-l-hopital-mongi-slim-lance-la-plateforme-numerique-de-declaration-des,,2026-10-26
 TUN,2026-04-26-tun-registre-national-des-entreprises-les-demarches-administratives-entier,,2026-10-26
 TUN,2026-04-30-tunisie-rne-full-digital-mobile-id,,2026-10-19
@@ -654,10 +689,13 @@ TZA,2023-12-13-tza-simplified-birth-registration-implemented-in-all-26-regions-o
 TZA,2025-05-01-tza-nida-id4africa-digital-identity,,2026-10-19
 TZA,2025-11-01-tza-tanzania-s-social-protection-profile,,2026-11-15
 TZA,2025-12-27-tza-dailynews-pssn-iii-national-registry,,2026-10-19
+TZA,2026-01-01-tza-10035410-bpra-zanzibar-business-registration-system,,2026-12-29
 TZA,2026-01-06-tza-brela-taarifa-kwa-umma-umiliki-manufaa-kampuni,,2026-10-26
 TZA,2026-10-12-tza-guardian-business-law-reforms-brela-online,,2026-10-26
 TZA,2026-10-29-tza-digital-driver-identification-in-tanzania,,2026-11-02
 TZA,2026-10-30-tza-tanzania-targets-nationwide-rollout-of-e-ardhi-land-system-by-june-202,,2026-11-12
+TZA,2026-11-24-tza-watoa-huduma-za-malazi-chakula-na-utalii-wajengewa-uwezo-wa-kutumia-mi,,2026-12-29
+TZA,2026-12-28-tza-jamiiwezesha-jamii-jumuishi-social-welfare,,2026-12-29
 UGA,2026-01-01-mofped-public-investment-plan-fy2026-27,,2026-10-19
 UGA,2026-01-01-wfp-uganda-annual-country-report-2025,,2026-10-19
 UGA,2026-05-08-ursb-non-individual-register-launch,,2026-10-19
@@ -666,6 +704,7 @@ UGA,2026-10-30-uga-state-house-meeting-shs578b-digital-number-plates,,2026-11-02
 UGA,2026-11-10-uga-what-dr-aminah-zawedde-leaves-behind-at-the-ict-ministry,,2026-11-13
 UGA,2026-11-11-uga-ursb-defends-system-failures-data-exposure-as-mps-probe-shs1bn-fin,,2026-11-13
 UGA,2026-12-10-uga-govt-adopts-blockchain-ai-to-combat-land-sale-fraud,,2026-12-11
+UGA,2026-12-29-uga-digital-number-plate-deadline-2028,,2026-12-29
 ZAF,2024-08-02-zaf-dsdnews-ijs-nispis-mous,,2026-10-19
 ZAF,2026-11-11-xaf-gpsdd-statcom-10-nso-leadership,,2026-11-21
 ZMB,2025-09-26-zambia-2026-budget-address-social-registry,,2026-10-19
@@ -683,3 +722,4 @@ ZWE,2026-08-18-zwe-rg-zec-voter-registration-handover,,2026-10-19
 ZWE,2026-11-11-xaf-gpsdd-statcom-10-nso-leadership,,2026-11-21
 ZWE,2026-11-13-zwe-undp-shared-health-record-registries-hie-rfp,,2026-11-15
 ZWE,2026-11-24-zwe-new-digital-land-registry-captures-1m-properties-nears-launch,,2026-12-05
+ZWE,2026-12-28-zwe-deeds-office-deadline-physical-documents-herald,,2026-12-29

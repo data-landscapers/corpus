@@ -1,6 +1,6 @@
 # Tax register: tax register
 
-*As at 2026-11-03.*
+*As at 2026-12-29.*
 
 ## The norm
 
@@ -20,15 +20,23 @@ The TADAT framework asks for every taxpayer to hold one unique identifier in one
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 2 |
-| 4 Operating | 18 |
-| 3 Established | 19 |
+| 5 Mature | 3 |
+| 4 Operating | 19 |
+| 3 Established | 18 |
 | 2 Nascent | 2 |
 | 1 Absent | 0 |
-| Unplaced | 8 |
+| Unplaced | 7 |
 | No evidence | 5 |
 
 ## Countries
+
+### Benin: 5 Mature
+
+In 2025 taxpayer numbers were issued online, including at business registration, and tied to the national ID; matching of older ones is unfinished.
+
+- The DGI guide says a person can register for tax online on the e-services portal and the IFU number is generated instantly ([source, 2025-04](https://e-services.impots.bj/_espaces/FACILE/domain/engine/application/guides/guide-utilisateur-adhesion-et-connexion.pdf)).
+- Fraternité reports that the tax identification number is obtained online as part of registering a business on monentreprise.bj, as one user described ([source, 2025-01-30](https://fraternite.bj/monentreprise-bj-une-revolution-numerique-pour-simplifier-la-creation-dentreprises-au-benin/)).
+- The DGI guide says the applicant enters their NPI and birth date and personal data is retrieved automatically from ANIP before the IFU is issued ([source, 2025-04](https://e-services.impots.bj/_espaces/FACILE/domain/engine/application/guides/guide-utilisateur-adhesion-et-connexion.pdf)).
 
 ### Ghana: 5 Mature
 
@@ -120,6 +128,14 @@ Taxpayers were registered on computer in 2025 and companies get a taxpayer numbe
 - The Kenya Revenue Authority's November/December 2025 release notes describe the iTax Taxpayer Registration Module in service, with PIN application, PIN checker, profile amendment and obligation registration online, via the portal, M-Service app and USSD ([source, 2025-12](https://www.kra.go.ke/images/publications/ITAX-ENHANCEMENTS-NOV-DEC-2025.pdf)).
 - Companies registered through the Business Registration Service on the e-citizen portal are issued PINs automatically ([source, 2025-06](https://web.archive.org/web/20250716094524/https://www.kra.go.ke/images/publications/iTax-Enhancements---June-2025.pdf)).
 
+### Lesotho: 4 Operating
+
+New companies received a taxpayer number with incorporation in 2025; a tie to the national ID is not known.
+
+- Revenue Services Lesotho's online form registers individual taxpayers (employees, directors, partners) and asks for a TIN (New) in the format 200000000-0 ([source, 2026-10-16](https://eservices.rsl.org.ls/ereg/public/individualform)).
+- Revenue Services Lesotho says individual taxpayers can register online through eTax to obtain a Taxpayer Identification Number, while companies obtain the TIN from RSL after registering with the relevant ministries ([source, 2025-06](https://web.archive.org/web/20250712033828/http://www.rsl.org.ls/sites/default/files/2025-06/Guide%20on%20Tax%20Registration.pdf)).
+- The Lesotho National Development Corporation says Revenue Services Lesotho and the One-Stop Business Facilitation Centre jointly assess company applications, and the certificate of incorporation is issued with the new company's taxpayer ID number (TIN) ([source, 2025-10-11](https://lndc.org.ls/knowledge-base/business-registration-and-licensing/)).
+
 ### Malawi: 4 Operating
 
 Customs checked certificates against the taxpayer number from December 2025; a current tie to the national ID is not known.
@@ -183,13 +199,6 @@ The identity card number also served as the taxpayer number in 2025; no source f
 - Angola's SEPE e-services portal lists a free online service, 'Consulta de NIF', to consult the information associated with a person's NIF ([source, 2026-08-05](https://sepe.gov.ao/catalogo/eservicos)).
 - Secretary of State Osvaldo Amaro said synchronisation with the tax administration (AGT) lets the Bilhete de Identidade number correspond to the taxpayer number (NIF) ([source, 2025-09-18](https://pti.ao/ministerio-da-justica-reitera-aposta-nas-tic-para-modernizar-e-simplificar-servicos/)).
 
-### Benin: 3 Established
-
-Taxpayer numbers were issued online and tied to the national ID in 2025; their issue at business registration is on record only from 2020.
-
-- The DGI guide says a person can register for tax online on the e-services portal and the IFU number is generated instantly ([source, 2025-04](https://e-services.impots.bj/_espaces/FACILE/domain/engine/application/guides/guide-utilisateur-adhesion-et-connexion.pdf)).
-- The DGI guide says the applicant enters their NPI and birth date and personal data is retrieved automatically from ANIP before the IFU is issued ([source, 2025-04](https://e-services.impots.bj/_espaces/FACILE/domain/engine/application/guides/guide-utilisateur-adhesion-et-connexion.pdf)).
-
 ### Burundi: 3 Established
 
 Taxpayers were registered on computer in 2026; no source found reports a number shared with business registration or customs.
@@ -204,6 +213,12 @@ Taxpayers were registered on computer in 2026; no source found reports a number 
 - The Finance Ministry communique of 10 April 2026, as reported by LeFisk, says the DGI's ATOM platform has been in service since 1 July 2026 and is mandatory for all new registrations, issuing the NIU taxpayer number online ([source, 2026-07-01](https://lefisk.cm/blog/atom-dgi-cameroun-immatriculation-fiscale-guide-complet)).
 - The Directorate General of Taxation says tax registration is done exclusively online by the taxpayer, and the computer system allots a unique taxpayer number (NIU) automatically ([source, 2025](https://www.impots.cm/en/node/148)).
 
+### Egypt: 3 Established
+
+A computerised tax database was in service in 2024; one number shared with firm registration is not clearly shown.
+
+- The Minister of Supply and Internal Trade says the commercial registry has been linked to a tax database that carries tax registration numbers ([source, 2024-03-05](https://darelhilal.com/Print/2322670.aspx)).
+
 ### Ethiopia: 3 Established
 
 Taxpayer numbers were registered on computer in 2024 and tied to the national ID; whether business registration or customs share them is not known.
@@ -215,13 +230,6 @@ Taxpayer numbers were registered on computer in 2024 and tied to the national ID
 Taxpayers were registered on computer in 2025; no source found reports a number shared with business registration or customs.
 
 - The Direction Générale des Impôts' e-tax guide says taxpayers can start registration online through the 'Je m'immatricule' button, with a taxpayer number (NIF) held by enrolled taxpayers and DGI agents completing checks at a tax office ([source, 2025-10-22](https://e-tax.dgi.ga/_espaces/ECONTRIBUABLEDGIGA/domain/engine/application/guides/guide-utilisateur-adhesion-et-connexion.pdf)).
-
-### Lesotho: 3 Established
-
-Taxpayers were registered on computer in 2026; no source found reports a number shared with business registration or customs.
-
-- Revenue Services Lesotho's online form registers individual taxpayers (employees, directors, partners) and asks for a TIN (New) in the format 200000000-0 ([source, 2026-10-16](https://eservices.rsl.org.ls/ereg/public/individualform)).
-- Revenue Services Lesotho says individual taxpayers can register online through eTax to obtain a Taxpayer Identification Number, while companies obtain the TIN from RSL after registering with the relevant ministries ([source, 2025-06](https://web.archive.org/web/20250712033828/http://www.rsl.org.ls/sites/default/files/2025-06/Guide%20on%20Tax%20Registration.pdf)).
 
 ### Libya: 3 Established
 
@@ -310,10 +318,11 @@ A computerised taxpayer register was under way in 2026; none in service is on re
 
 ### Somalia: 2 Nascent
 
-A computerised tax system holding every taxpayer's registration was being built in 2026; whether any register is in service is not known.
+A taxpayer number was introduced in 2026; whether it is issued from a computerised register in service is not known.
 
 - An opinion piece by Adan Omar Hashi says the ITAS rollout, due from end-2026, will bring registration and a single record of every taxpayer onto one platform ([source, 2026-11-13](https://www.hiiraan.com/op4/2026/Nov/206761/feisal_mohamed_hashi_the_vision_behind_somalias_revenue_reforms.aspx)).
 - The Deputy Minister of Finance announced the upcoming launch of a Tax Identification Number linked to the National ID System ([source, 2024-08-26](https://www.hiiraan.com/news4/2024/Aug/197694/somalia_introduces_modern_digital_identification_to_enhance_banking_services.aspx)).
+- Hiiraan Online reports that Somalia has for the first time introduced a Taxpayer Identification Number system, and the National Revenue Authority calls on citizens and businesses to register for their number ([source, 2026-11-23](https://www.hiiraan.com/news/2026/Nov/wararka_maanta24-195613.htm)).
 
 ### Central African Republic: Unplaced
 
@@ -324,12 +333,6 @@ Not established: Nothing found since October 2023 says whether taxpayers are reg
 ### Djibouti: Unplaced
 
 The taxpayer number was assigned at business creation in 2026, but nothing found says the register is computerised, so no stage is set.
-
-Not established: Nothing found since October 2023 says whether taxpayers are registered on computer.
-
-### Egypt: Unplaced
-
-Nothing found since 2023 names a computerised taxpayer register, so no stage is set.
 
 Not established: Nothing found since October 2023 says whether taxpayers are registered on computer.
 

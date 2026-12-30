@@ -110,3 +110,9 @@
 {"n": 191, "slug": "2024-10-01-mwi-statement-by-the-minister-of-homeland-security-honourable-kenneth-reev", "facts": [], "systems": [], "note": "Nothing on how local civil registration offices record births or deaths."}
 {"n": 199, "slug": "2026-10-01-2026-iiag-scorecard-malawi", "facts": [], "systems": [], "note": "Civil Registration score only; no local office entry stated."}
 {"n": 200, "slug": "2026-05-24-mwi-nrb-innovation-set-to-transform-banking-through-digital-identity-verif", "facts": [], "systems": [], "note": "Nothing on civil registration offices."}
+{"n": 202, "slug": "2026-12-27-malawi-another-70-million-to-restore-deferred-digital-investments", "facts": [], "systems": [], "note": "Nothing on digital entry at local registration offices."}
+{"n": 203, "slug": "2026-12-09-mwi-worldbank-dmap-af-updated-pid-p505095", "facts": [], "systems": [{"system": "CRVS", "country_label": "to be modernised", "class": "civil", "platform": "", "owner": "National Registration Board", "tiers": ""}], "note": "Says nothing of digital entry at local registration offices."}
+{"n": 204, "slug": "2026-12-23-world-bank-mwi-2026-malawi-dmap-additional-financing", "facts": [], "systems": [], "note": "Nothing on digital entry at local registration offices."}
+{"n": 205, "slug": "2026-11-20-mwi-worldbank-dmap-af-initial-pid", "facts": [], "systems": [{"system": "CRVS", "country_label": "CRVS systems to be modernised", "class": "civil", "platform": "", "owner": "", "tiers": ""}], "note": "Nothing on how local registration offices record births or deaths."}
+{"n": 206, "slug": "2026-10-14-mwi-ogp-action-plan-review-2026-2029", "facts": [], "systems": [], "note": "No civil registration office or system is mentioned."}
+{"n": 207, "slug": "2025-12-08-mwi-institutions-in-action-beneficial-ownership-transparency-in-malawi", "facts": [], "systems": [], "note": "Nothing on civil registration offices."}

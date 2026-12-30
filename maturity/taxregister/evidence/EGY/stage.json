@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "taxpayers",
-      "stage": "unplaced",
-      "register": "",
+      "stage": "3",
+      "register": "inservice",
       "shared": "",
       "nationalid": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found since October 2023 says whether taxpayers are registered on computer.",
-      "note": "Rebuild: the latest row (EGY-002) is from July 2023, older than three years, and nothing later says how taxpayers are registered; unplaced stands.",
-      "as_at": "2026-11-13"
+      "stage_sources": "EGY-003",
+      "gaps": "Not clearly shown that one number serves tax and business registration: the March 2024 statement (EGY-004) reports a link made to activate the tax number as the firm's national number, but also a separate 15-digit registry number. Nothing on the national ID.",
+      "note": "A tax database carrying tax registration numbers was linked to the commercial registry (EGY-003, March 2024): stage 3. The statement on a shared number is equivocal, so not stage 4.",
+      "as_at": "2026-12-29"
     }
   ]
 }

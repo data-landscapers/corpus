@@ -52,3 +52,6 @@
 {"n": 171, "slug": "2026-12-24-nga-kasi-cloud-host-financial-data", "facts": [], "systems": [], "note": "No public body's backup site."}
 {"n": 172, "slug": "2026-04-10-nga-nitda-it-project-clearance-guidelines-2026", "facts": [], "systems": [], "note": "ISO 22301 is listed but no government backup site or recovery plan is stated."}
 {"n": 173, "slug": "2026-04-01-nga-nitda-licensing-guidelines-it-clearance-assurance-firms", "facts": [], "systems": [], "note": "ISO 22301 is listed but no government backup site or recovery plan is stated."}
+{"n": 176, "slug": "2026-12-28-nigeria-data-centres-form-coalition-before-cbn-deadline", "facts": [], "systems": [], "note": "No government backup site mentioned."}
+{"n": 177, "slug": "2026-12-28-nga-fifteen-cloud-providers-coalition-localisation", "facts": [], "systems": [], "note": "Disaster recovery mentioned only for commercial services; no public body's backup site."}
+{"n": 178, "slug": "2026-12-27-nga-cbn-payment-data-deadline-backup-outside-lagos", "facts": [], "systems": [], "note": "The backup rule concerns financial institutions; no public body's backup site is stated."}

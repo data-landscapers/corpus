@@ -15,3 +15,4 @@
 {"n": 128, "slug": "2026-10-01-2026-iiag-scorecard-benin", "facts": [], "systems": [], "note": "Index scorecard: scores and ranks only, not recorded."}
 {"n": 129, "slug": "2026-12-23-ben-ecofin-fusion-moov-africa-sbin", "facts": [], "systems": [], "note": "Only subscription counts for mobile and fixed internet, no share of people using the internet."}
 {"n": 131, "slug": "2026-12-24-initiation-de-48-eleves-du-ceg-goho-a-la-cybersecurite-asin-prepare-un", "facts": [], "systems": [], "note": "No share of the population using the internet."}
+{"n": 133, "slug": "2026-12-29-ben-maroc-telecom-merger-internet-assets", "facts": [], "systems": [{"system": "ARCEP fixed internet subscriptions", "country_label": "SBIN 68.4% of fixed internet subscriptions, September 2026", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "Only subscription shares, no share of people using the internet."}

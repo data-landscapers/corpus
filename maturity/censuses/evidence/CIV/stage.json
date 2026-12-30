@@ -1,18 +1,18 @@
 {
- "iso3": "CIV",
- "cells": [
-  {
-   "sub_indicator": "census",
-   "stage": "5",
-   "census": "taken",
-   "results": "preliminary",
-   "survey": "published",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "CIV-002;CIV-006;CIV-001",
-   "gaps": "",
-   "note": "The 2021 census was counted, its commune and region populations were in published use in December 2026, and the statistics institute presented results of a household survey on ICT use in April 2024, so 5.",
-   "as_at": "2026-12-16"
-  }
- ]
+  "iso3": "CIV",
+  "cells": [
+    {
+      "sub_indicator": "census",
+      "stage": "5",
+      "census": "taken",
+      "results": "preliminary",
+      "survey": "published",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "CIV-007;CIV-006;CIV-001",
+      "gaps": "",
+      "note": "The 2021 census was counted, its commune and region populations were in published use in December 2026, and the final results of the 2026 Multiple Indicator Cluster Survey of households were approved on 23 December 2026, so 5.",
+      "as_at": "2026-12-29"
+    }
+  ]
 }

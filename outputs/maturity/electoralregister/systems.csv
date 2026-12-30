@@ -100,6 +100,7 @@ KEN,Integrated Election Management System (IEMS),Kenya,electoral,Miru Systems,IE
 KEN,integrated electronic electoral system,Kenya,electoral,,Independent Electoral and Boundaries Commission,,2026-12-18-ken-court-iebc-technology-policy-manual-voting
 KEN,Integrated Electoral Management System (IEMS),Integrated Electoral Management System (IEMS),electoral,,Independent Electoral and Boundaries Commission (IEBC),,2026-12-20-ken-iebc-miru-defend-sh14-3bn-election-technology-tender-cite-sh1-57bn-cos
 KEN,integrated electoral management system,Kenya,other,Miru Systems,Independent Electoral and Boundaries Commission,,2026-12-27-ken-miru-tender-opposition-split
+KEN,Voters' register (KIEMS),Kenya,electoral,KIEMS,Independent Electoral and Boundaries Commission,,2026-12-29-iebc-growing-controversies-election-technology
 LBR,NEC voter registration system,Liberia,electoral,biometric voter registration,National Elections Commission,,2025-06-01-nir-relevance-national-special-elections
 LBR,National Identification Registry (NIR),Liberia,other,biometric national ID,National Identification Registry,,2025-06-01-nir-relevance-national-special-elections
 LBR,Biometric voter registry,Liberia,electoral,Laxton and Neurotechnology,National Elections Commission,,2024-11-11-lbr-liberia-eyes-biometrics-for-voter-authentication
@@ -122,6 +123,7 @@ MDG,liste électorale,Madagascar,electoral,,CENI,,2025-11-17-pmo-pge-r-programme
 MDG,Fichier electoral (CENI),Madagascar,electoral,alphanumeric,CENI,,2026-10-24-mdg-liste-electorale-biometrique-la-ceni-et-ses-partenaires-preparent-le-t
 MDG,liste électorale,Voters' roll (CENI overhaul 2026),electoral,paper forms; limited tablets,CENI,,2026-08-01-mdg-elections-la-digitalisation-de-la-liste-electorale-reste-en-suspens
 MDG,plateforme d'inscription en ligne (CENI),Madagascar,electoral,,CENI,,2026-12-24-mdg-ceni-liste-electorale-inscription-en-ligne-cyberattaques
+MDG,liste électorale,Madagascar,electoral,register with online registration,CENI,national,2026-12-28-madagascar-ceni-irregularites-liste-electorale-inscription-en-ligne
 MLI,Elector mobile,Mali,electoral,mobile software,AIGE,,2026-02-04-mali-aige-formation-elector-mobile
 MLI,www.ralemali.ml,Mali,other,online transfer platform,Ministere de l'Administration territoriale et de la Decentralisation,,2025-09-19-mali-revision-annuelle-listes-electorales-2025
 MLI,Fichier electoral (RALE 2026),Mali,electoral,biometric civil-status database,"Ministry of Territorial Administration and Decentralisation, AIGE supervising",,2026-10-06-mli-fichier-electoral-l-heure-du-grand-nettoyage
@@ -183,6 +185,10 @@ NGA,INEC voter register,Nigeria,electoral,,Independent National Electoral Commis
 NGA,e-EC8A,electronic result verification mechanism,other,,INEC,,2026-12-22-nga-2027-group-asks-inec-to-suspend-compulsory-use-of-e-ec8a
 NGA,Bimodal Voter Accreditation System (BVAS),Nigeria,other,,INEC,,2026-12-24-nga-2027-misinformation-could-trigger-electoral-violence-inec
 NGA,national voter register,Nigeria,electoral,automated biometric identification system (ABIS),Independent National Electoral Commission (INEC),,2026-12-27-nga-inec-voter-register-audit-yiaga
+NGA,INEC voters' register,NGA,electoral,,Independent National Electoral Commission,,2026-12-29-nga-2027-no-shifting-of-elections-inec-chair-insists
+NGA,voters' register,voters' register,electoral,voters' verification portal,INEC,,2026-12-29-nga-amupitan-hold-me-inec-responsible-for-any-glitch-in-2027-elections
+NGA,Bimodal Voter Accreditation System (BVAS),BVAS,other,,INEC,,2026-12-29-nga-amupitan-hold-me-inec-responsible-for-any-glitch-in-2027-elections
+NGA,iReV,results viewing portal,other,,INEC,,2026-12-29-nga-amupitan-hold-me-inec-responsible-for-any-glitch-in-2027-elections
 RWA,amatora.nec.gov.rw,Rwanda,electoral,,National Electoral Commission,,2024-05-18-rwa-rwandainnigeria-diaspora-voter-registration
 RWA,voter register,Rwanda,electoral,,National Electoral Commission,,2024-06-30-rwa-9-7-mln-people-eligible-to-vote-in-rwanda-election-electoral-body
 SEN,ECOWAS biometric ID card,Senegal,other,,,,2025-02-18 Senegal targets 3M ECOWAS biometric ID holders for voter registration

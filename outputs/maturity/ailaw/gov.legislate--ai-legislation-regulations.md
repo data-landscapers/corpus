@@ -45,10 +45,10 @@ A 2024 financial regulator decree on robo-advisors is in force; a general AI law
 
 ### Gabon: 3 Established
 
-An ordinance of April 2026 governs AI-generated content and bans deepfakes; there is no law on AI itself.
+A law of October 2026 ratified rules banning deepfakes and requiring AI content to be labelled; there is no law on AI itself.
 
-- The article cites an ordinance of April 2026 governing AI-generated content, notably prohibiting deepfakes, as evidence of Gabon's will to regulate; it gives no article numbers or text ([source, 2026-04](https://www.echosdeleco.com/articles/ia-le-gabon-dans-le-top-13-africain-mais-le-fosse-entre-les-engagements-officiels-et-la-realite-reste-beant)).
 - Village de la Justice says ordinance n°0011/PR/2026, published in Journal Officiel n°110 of 8-15 April 2026, prohibits sexual deepfakes without consent and deepfakes attributing false statements to public figures ([source, 2026-04](https://www.village-justice.com/articles/gabon-dote-droit-des-reseaux-sociaux-analyse-des-ordonnances-fevrier-2026,57009.html)).
+- Gabon Media Time reports that the law ratifying the ordinance on social-network use, promulgated by decree 0436/PR of 5 October 2026, bans harmful deepfakes of public or private persons (art. 32) and requires publishers to deploy detection tools and visibly label AI-generated or substantially AI-modified content within 12 months (art. 53) ([source, 2026-10-05](https://gabonmediatime.com/gabon-amendes-jusqua-50-millions-et-peines-de-prison-pour-les-abus-commis-sur-les-reseaux-sociaux/)).
 
 ### Mauritius: 3 Established
 

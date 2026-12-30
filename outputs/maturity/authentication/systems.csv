@@ -306,6 +306,8 @@ EGY,FRA-registered electronic identity verification services,Egypt,authenticatio
 EGY,Digital Identity (الهوية الرقمية),Egypt,authentication,di.gov.eg,Ministry of Communications and Information Technology,,2026-05-20-egy-digital-identity-app-launch
 EGY,Government Electronic Certification Authority,EGY,authentication,,Ministry of Finance,,2026-06-16-egy-upgraded-government-e-signature-data-centre
 EGY,Digital signature and e-seal services,EGY,authentication,,ITIDA (regulator),,2025-03-01-egy-itida-regulates-digital-signature-to-secure-transactions-drive-digital
+EGY,Digital identity (Digital Egypt platform),الهوية الرقمية / منصة مصر الرقمية,authentication,Digital Egypt,,,2026-01-31-egy-gafi-new-incorporation-system-digital-identity
+EGY,Electronic signature in GAFI's company-incorporation system,Egypt,authentication,,General Authority for Investment and Free Zones (GAFI),,2026-12-29-eg-gafi-electronic-company-incorporation-system
 ERI,CAPS online portal user account,Eritrea,other,CAPS,"Consulate General of Eritrea, Frankfurt",,2026-12-07-eri-consulate-frankfurt-caps-notices-passport-id-card
 ETH,VeriFayda eKYC,Ethiopia,other,Fayda (eSignet),Faydaverse,,2026-10-09-eth-biometricupdate-fayda-developer-sandbox
 ETH,Fayda eKYC,Ethiopia,other,Fayda,Ethiopia National ID Program (now Faydaverse),,2026-08-24-fayda-digital-id-49-1m-enrolments-ethiopia-biometricupdate
@@ -452,6 +454,7 @@ GHA,Smart Africa Data Exchange Initiative,GHA,authentication,,Smart Africa Allia
 GHA,Smart Africa Data Exchange (SADX),Ghana,authentication,SADX,Smart Africa,,2026-12-22-gha-smart-africa-trust-alliance-ministerial-communique
 GHA,NIA verification platform,GHA,authentication,,National Identification Authority,,2026-12-23-gha-speeding-ticket-hospital-door
 GHA,national PKI (public key infrastructure),national PKI backbone,authentication,,NITA,,2026-08-22-gha-nita-gearing-up-for-national-cross-border-data-sharing
+GHA,Ghana Card national database,national database,authentication,,,,2026-12-28-gha-telecel-cash-new-wallet-limits
 GIN,fichier électoral biométrique (DGE),Guinea,other,,DGE,,2026-01-22-mediaguinee-dge-oneci-convention-fichier-electoral
 GIN,Registre national des personnes physiques (RNPP),Guinea,other,,ONECI,,2026-01-22-mediaguinee-dge-oneci-convention-fichier-electoral
 GIN,Registre national d'identité (RNPP),Guinea,other,,ONECI,,2026-07-25-mediaguinee-oneci-ng-tech-rnpp
@@ -1025,6 +1028,7 @@ SOM,Hubiye,Somalia,authentication,,,,2026-12-03-xaf-undp-sdg-blockchain-accelera
 SOM,Hubiye,Somalia,authentication,,National Identification and Registration Authority,,2026-12-21-som-dawan-somalia-payment-rails-papss
 SOM,eAqoonsi,Somalia,authentication,"mobile app (iPhone, iPad)",National Identification and Registration Authority,,2026-01-01-som-eaqoonsi
 SOM,Hubiye,SOM,authentication,,NIRA,,2026-10-07-som-nira-participates-in-world-bank-scaled-up-project-closing-ceremony
+SOM,eBusiness portal National ID (NIRA) verification,Somalia,authentication,eBusiness,Ministry of Commerce and Industry,,2026-09-17-som-how-to-register-a-business-on-the-ebusiness-portal-a-step-by-step-guid
 SSD,"Directorate of Civil Registry, Nationality, Passports and Immigration digital registry",South Sudan,other,,"Directorate of Civil Registry, Nationality, Passports and Immigration",,2026-07-28-civil-registry-digital-system-birth-death-marriage
 SSD,Personal identity card (Butaka Shakhsia),South Sudan,other,,"Directorate of Civil Registry, Nationality, Passport and Immigration (DNPI)",,"2026-01-16 Juba - Passport, ID card issuance resumes"
 STP,"STP Digital Identity (bilhete de identidade, digital ID)",STP,other,Verifiable Credentials Infrastructure by Ooru,INIC and DGRN,,2025-09-17-world-bank-ajuda-memoria-stp-digital-setembro-2025
@@ -1143,6 +1147,7 @@ TUN,TunTrust,national certification authority,authentication,,,,2026-01-01-tun-t
 TUN,Mobile ID,Tunisia,authentication,mobile,,,2024-11-11-tun-national-services-portal-ict-digital-identity-services
 TUN,Electronic signature certificate,Tunisia,authentication,,National Electronic Certification Agency,,2024-11-11-tun-national-services-portal-ict-digital-identity-services
 TUN,MobileID (E-Houwiya),TUN,authentication,mobile app,Ministry of Communication Technologies,,2024-06-29-tun-90-100
+TUN,identité numérique / certificat électronique,Tunisia,authentication,,,,2026-02-13-tun-arrete-de-la-ministre-des-finances-du-12-fevrier-2026-fixant-le-champ
 TZA,e-KYC against the NIDA database,TZA,other,NIDA database,National Identification Authority (NIDA),,2026-07-28-tanzania-financial-inclusion-expands-usage-gap-next-challenge
 TZA,NIDA institution connections,TZA,other,NIDA,National Identification Authority (NIDA),,2025-04-14-nida-kutoa-namba-watoto-wageni-jamii-namba
 TZA,SIM card registration,Tanzania,other,,TCRA,,2026-09-17-tza-dailynews-unclaimed-ids-law-in-offing

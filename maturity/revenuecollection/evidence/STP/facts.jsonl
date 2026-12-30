@@ -26,3 +26,4 @@
 {"n": 123, "slug": "2026-12-22-stppress-stp-central-bank-warning-digital-assets", "facts": [], "systems": [], "note": "No tax, duty or fee payments mentioned."}
 {"n": 125, "slug": "2025-01-01-eu-stp-prese-automatic-voter-registration", "facts": [], "systems": [], "note": "No electronic payment of taxes or fees is mentioned."}
 {"n": 128, "slug": "2025-10-01-stp-sao-tome-and-principe-s-dubai-based-ciu-partners-with-atlas-sovereign", "facts": [], "systems": [], "note": "A Digital Treasury is mentioned as supported; no electronic tax or fee payment is stated."}
+{"n": 129, "slug": "2025-12-11-stp-business-environment-in-sao-tome-and-principe", "facts": [], "systems": [{"system": "e-Fatura", "country_label": "Fazenda Non portal", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "Electronic invoicing is described; no electronic payment of taxes or fees."}

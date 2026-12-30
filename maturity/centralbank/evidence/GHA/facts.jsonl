@@ -230,3 +230,11 @@
 {"n": 882, "slug": "2026-12-28-gha-momo-interoperability-october-2026", "facts": [], "systems": [], "note": "The Bank of Ghana is cited only for interoperability figures; no licensing, oversight or PAPSS role is stated."}
 {"n": 883, "slug": "2026-12-27-what-the-november-cyber-attacks-mean-for-ghanas-fintech-ecosystem-ii", "facts": [], "systems": [{"system": "GhIPSS", "country_label": "GhIPSS", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "The Bank of Ghana ordered fraud controls and cut transaction limits, but licensing, switch oversight and PAPSS are not stated."}
 {"n": 884, "slug": "2026-12-27-xaf-sumsub-deepfake-fraud-african-markets", "facts": [], "systems": [], "note": "No central bank role stated."}
+{"n": 886, "slug": "2026-12-28-gha-telecel-cash-new-wallet-limits", "facts": [], "systems": [], "note": "A Bank of Ghana directive on wallet limits and a licence for super agents are named; no licensing of payment providers, switch or PAPSS is stated."}
+{"n": 887, "slug": "2026-12-29-africabriefing-mobile-money-reshapes-commerce", "facts": [], "systems": [], "note": "A credit data hub and a remark on mobile money regulation state no licensing, switch or PAPSS role."}
+{"n": 888, "slug": "2026-12-29-gha-rafiki-mobile-money-outage", "facts": [], "systems": [], "note": "No central bank role is mentioned."}
+{"n": 889, "slug": "2026-12-29-xwa-sikafinance-mobile-money-uemoa-inclusion-financiere", "facts": [], "systems": [], "note": "Nothing on the central bank."}
+{"n": 890, "slug": "2026-12-29-gha-property-rate-cashless-2027", "facts": [], "systems": [], "note": "No central bank role stated."}
+{"n": 891, "slug": "2026-12-28-ghanaweb-otchere-darko-papss-afcfta", "facts": [], "systems": [], "note": "Gives continent-wide PAPSS counts only; nothing about Ghana by name."}
+{"n": 892, "slug": "2026-12-28-xinhua-booming-mobile-payments-africa", "facts": [], "systems": [], "note": "The e-money framework is not attributed to the central bank, and no live PAPSS send and receive is stated."}
+{"n": 893, "slug": "2026-12-29-xaf-ghanaweb-afcfta-trade-finance-gap", "facts": [], "systems": [], "note": "No central bank role stated."}

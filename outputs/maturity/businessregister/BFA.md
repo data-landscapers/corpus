@@ -6,8 +6,8 @@
 
 **Shared number.** No source found since October 2023 says registration gives a firm one number shared with tax or social security. [CEFORE's online portal](<https://creerentreprise.me.bf/>) takes requests and fees and names no tax number.
 
-**Beneficial owners.** No source found since October 2023 says the register records who owns a firm. [The e-RCCM platform launched in December 2025](<https://burkina24.com/2025/12/15/justice-et-transformation-numerique-le-burkina-faso-passe-a-la-vitesse-superieure-avec-un-triple-lancement/>) issues certificates of registration and non-bankruptcy.
+**Beneficial owners.** [Burkina Faso launched an electronic beneficial ownership register, rbe.gov.bf, on 23 September 2024](<https://minesactu.info/2024/09/24/burkina-faso-lancement-de-via-rbe-gov-bf-le-registre-electronique-des-beneficiaires-effectifs/>), under a declaration duty set by a 2022 decree. [Companies had begun declaring their owners in 2023](<https://minesactu.info/2024/09/24/burkina-faso-lancement-de-via-rbe-gov-bf-le-registre-electronique-des-beneficiaires-effectifs/>). No source found says the register holds the owners of every company.
 
 ***Also on file***. None found.
 
-***Not found***. No source found since October 2023 says a firm's number is shared with tax or social security. Nothing found says the register holds the beneficial owners of every company.
+***Not found***. No source found since October 2023 says a firm's number is shared with tax or social security. Nothing found says every company's beneficial owners are on the register.

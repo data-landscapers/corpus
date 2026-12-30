@@ -329,6 +329,7 @@ Rwanda's consumer law has had an e-commerce chapter in force since 4 March 2026;
 São Tomé and Príncipe passed an e-signature law, reported in 2025; no rules made under it or use of it are known.
 
 - The World Bank's April 2025 implementation report for the Digital Sao Tome and Principe project states that an E-Signature Law was passed; it gives no date of passage or entry into force, so as_of is the report's published date ([source, 2025-04-11](https://documents1.worldbank.org/curated/en/099041125035024996/pdf/P177158-11847402-82b3-4460-9bf4-0fe106ed4291.pdf)).
+- A government investment forum deck states that Decree-Law 8/2024, on notarial recognition of telematic acts, allows electronic signatures and authentication of private documents ([source, 2024](https://mne.gov.st/sites/default/files/inline-files/quadro-legal.pdf)).
 
 ### Seychelles: 3 Established
 

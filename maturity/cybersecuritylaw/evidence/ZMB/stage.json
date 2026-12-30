@@ -8,10 +8,10 @@
       "use": "used",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZMB-025;ZMB-019",
+      "stage_sources": "ZMB-035;ZMB-025;ZMB-019",
       "gaps": "No source shows the law in regular use to protect people or systems in the last two years.",
-      "note": "Counted from the four questions by study-ladder-cybersecuritylaw.py.",
-      "as_at": "2026-12-14"
+      "note": "The law protects people in two dated cases: a December 2026 court appearance for recording private conversations without notice and a 2024 data-access charge. Two cases, one older than two years, are not regular use, so stage 4.",
+      "as_at": "2026-12-29"
     }
   ]
 }

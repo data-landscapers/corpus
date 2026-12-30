@@ -6,7 +6,7 @@
 
 **Shared number.** No source found since October 2023 says registration gives one number shared with tax or social security. The nearest fact found is that [a one-stop centre registers firms](<https://360mozambique.com/business/facim-2026-bau-pushes-digitalisation-to-ease-small-business-formalisation/>).
 
-**Beneficial owners.** In April 2025 RSM reported that [a 2024 decree-law requires legal entities to register owners of 10% or more](<https://www.rsm.global/mozambique/en/news/registo-do-beneficiario-efectivo>). Filing [starts online and is completed in person](<https://www.rsm.global/mozambique/en/news/registo-do-beneficiario-efectivo>). No source found says the register holds the owners of every company.
+**Beneficial owners.** In April 2025 RSM reported that [a 2024 decree-law requires legal entities to register owners of 10% or more](<https://www.rsm.global/mozambique/en/news/registo-do-beneficiario-efectivo>). Filing [starts online and is completed in person](<https://www.rsm.global/mozambique/en/news/registo-do-beneficiario-efectivo>). In August 2025 AIM reported [the Justice Ministry calling on shareholders to declare beneficial owners](<https://aimnews.org/2025/08/19/shareholders-must-declare-company-ownership/>). No source found says the register holds the owners of every company.
 
 ***Also on file***. None found.
 

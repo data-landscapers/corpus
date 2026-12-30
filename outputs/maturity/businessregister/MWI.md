@@ -6,8 +6,8 @@
 
 **Shared number.** No source found since October 2023 says registration gives one number shared with tax or social security. The nearest fact found is [the minister's May 2026 account of online registration](<https://mwnation.com/minister-of-justice-urges-professionalism/>), which does not mention tax numbers.
 
-**Beneficial owners.** No source found since October 2023 says the register collects beneficial owners in service. The nearest fact found is [the same May 2026 account](<https://mwnation.com/minister-of-justice-urges-professionalism/>), which covers registration and record-keeping only.
+**Beneficial owners.** No source found since October 2023 says the register holds the beneficial owners of every company. [In December 2025 the World Bank said Malawi struggles to establish beneficial ownership transparency](<https://www.worldbank.org/en/brief/2025/12/08/beneficial-ownership-transparency-in-malawi>). [A programme result is measured on the share of companies on the Malawi Business Registration System that have disclosed their beneficial owners](<https://www.worldbank.org/en/brief/2025/12/08/beneficial-ownership-transparency-in-malawi>).
 
 ***Also on file***. None found.
 
-***Not found***. Nothing found since October 2023 says registration gives one number shared with tax or social security. None says the register collects beneficial owners.
+***Not found***. Nothing found since October 2023 says registration gives one number shared with tax or social security. None says the register holds the beneficial owners of every company.

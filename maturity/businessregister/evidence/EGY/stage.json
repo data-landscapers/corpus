@@ -6,12 +6,12 @@
       "stage": "3",
       "registration": "inservice",
       "shared": "",
-      "owners": "",
+      "owners": "partial",
       "cap": "",
       "flags": "",
-      "stage_sources": "EGY-003;EGY-002",
-      "gaps": "No source found since October 2023 says registration gives one number shared with tax or social security.",
-      "note": "Limited liability companies are incorporated only online (EGY-003): stage 3. No shared number is found, so not stage 4.",
+      "stage_sources": "EGY-003;EGY-002;EGY-006",
+      "gaps": "Not clearly shown that registration gives one number shared with tax or social security: the March 2024 ministerial statement (EGY-012) reports a link to the tax database made to activate the tax number as the firm's national number, but also a separate 15-digit registry number. Beneficial owner filing is a duty (EGY-009), not shown complete for all companies.",
+      "note": "Online incorporation is in service (EGY-003, EGY-006): stage 3. The one 2024 statement on a shared number is equivocal, so not stage 4.",
       "as_at": "2026-12-29"
     }
   ]

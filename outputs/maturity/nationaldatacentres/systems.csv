@@ -301,6 +301,7 @@ DZA,Algerian National Center for Digital Services,Algeria,other,,government,,202
 DZA,Ayrad,Algeria,other,sovereign cloud,Ayrad,,2026-12-17-xaf-agis-algiers-ai-sovereignty-cloud-cost
 DZA,Ministry of Health data centre,data centre at Ministry of Health level,other,,Ministry of Health,,2026-12-24-dza-sante-numerisation-transfert-des-malades
 DZA,Mohammadia and Blida data centres,centres de données de Mohammadia et de Blida,other,Tier III Design,,III,2026-12-28-dza-evaluation-data-landscapers-numerique
+DZA,مركز الخدمات الرقمية الوطني,National Digital Services Centre (agreement April 2024),other,Huawei consortium,,,2026-12-28-dz-oped-digital-sovereignty
 EGY,Telecom Egypt Regional Data Hub (RDH1),RDH1,datacentre,,Telecom Egypt,,2026-08-28-fintechgate-telecom-egypt-rdh2-data-centre
 EGY,Telecom Egypt Regional Data Hub (RDH2),RDH2,other,,Telecom Egypt,"Uptime Tier III design certificate, Nov 2024; not yet in service",2026-08-28-fintechgate-telecom-egypt-rdh2-data-centre
 EGY,Telecom Egypt Regional Data Center Hub (RDH),RDH,datacentre,,Telecom Egypt,,2026-07-17-telecom-egypt-cancels-helios-data-center-stake-sale
@@ -435,6 +436,7 @@ GHA,NITA Data Centre Facility,Ghana,other,data centre,NITA (state),,2025-04-10-g
 GHA,MTN Ghana data centres,Ghana,other,,MTN Ghana,,2026-12-11-gha-mtn-outage-compensation-package-ussd-anomaly
 GHA,"MTN Ghana Data Centre, Tetteh Quarshie",GHA,other,,MTN Ghana,,2026-12-16-gha-nca-tower-company-requirements
 GHA,PAIX Accra,GHA,datacentre,,PAIX Data Centres,,2025-07-16-gha-bluenode-ai-cloud-launches-at-paix-accra
+GHA,CSIR data centre,Ghana,other,,Council for Scientific and Industrial Research,,2026-12-28-gha-csir-lands-hq-data-centre-ai-lab
 GIN,Data Center national,Data Center national Tier III,datacentre,,State; COREX,,2025-09-04-gin-guineenews-data-center-national-tier3
 GIN,"GUILAB data centre, Kipé",Datacenter de GUILAB,datacentre,,GUILAB S.A,,2025-01-01-guilab-datacenter-colocation-kipe
 GIN,Sovereign cloud (proposed),GIN,other,,,,2026-05-23-cloud-souverain-ande-roland-berger-conakry
@@ -919,6 +921,8 @@ NGA,Kasi Cloud Data Centre,NGA,datacentre,Kasi Cloud,Kasi Cloud,,2026-12-24-nga-
 NGA,Galaxy Backbone Kano data centre,Nigeria,datacentre,,Galaxy Backbone Limited,IV,2026-12-25-nga-galaxy-backbone-hosts-nitda-director-general-to-assess-data-localisation-readiness-in
 NGA,Galaxy Backbone,coalition member; ownership not stated,datacentre,,,,2026-12-28-nigeria-data-centres-form-coalition-before-cbn-deadline
 NGA,Rack Centre,coalition member; ownership not stated,datacentre,,,,2026-12-28-nigeria-data-centres-form-coalition-before-cbn-deadline
+NGA,Galaxy Backbone,Nigeria,datacentre,,,,2026-12-27-nga-data-localisation-digital-realty-equinix-mtn-others-assure-cbn-of-read
+NGA,Medallion Data Centres,Nigeria,datacentre,,,,2026-12-27-nga-data-localisation-digital-realty-equinix-mtn-others-assure-cbn-of-read
 RWA,Africa Data Centres,,other,,,,2026-01-01-xalam-rwanda-data-center-market-briefing
 RWA,PAIX,,other,,,,2026-01-01-xalam-rwanda-data-center-market-briefing
 RWA,Horus Labs GPU cluster,,other,,,,2026-01-01-xalam-rwanda-data-center-market-briefing

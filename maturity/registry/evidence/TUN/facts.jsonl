@@ -78,3 +78,6 @@
 {"n": 147, "slug": "2026-07-16-tun-depot-immatriculation-mise-a-jour-le-registre-national-des-entreprises", "facts": [], "systems": [], "note": "Business register digitisation; not civil registration."}
 {"n": 151, "slug": "2026-10-01-2026-iiag-scorecard-tunisia", "facts": [], "systems": [], "note": "Civil registration index score only; nothing on local offices."}
 {"n": 152, "slug": "2025-12-16-tun-independent-assurance-report", "facts": [], "systems": [], "note": "Nothing on civil registration."}
+{"n": 155, "slug": "2026-08-15-tun-ministerial-council-digital-transformation-projects", "facts": [], "systems": [], "note": "No office-level digital entry of births or deaths stated."}
+{"n": 156, "slug": "2025-12-13-tun-la-date-de-lancement-de-la-carte-d-identite-et-du-passeport-biometriqu", "facts": [], "systems": [{"system": "Biometric identity card and passport system", "country_label": "Tunisia", "class": "identity", "platform": "", "owner": "", "tiers": ""}], "note": "Announces biometric ID and passport plans; nothing on civil registration offices."}
+{"n": 157, "slug": "2025-07-08-tun-plus-de-24-mille-entites-enregistrees-au-rne-au-premier-semestre-2025", "facts": [], "systems": [], "note": "Nothing on civil registration offices."}

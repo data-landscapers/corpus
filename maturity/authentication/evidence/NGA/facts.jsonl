@@ -225,3 +225,6 @@
 {"n": 987, "slug": "2026-12-27-xaf-sumsub-deepfake-fraud-african-markets", "facts": [], "systems": [], "note": "No authentication service stated."}
 {"n": 988, "slug": "2026-04-26-nga-nis-service-level-agreement-enbic-fee", "facts": [], "systems": [{"system": "ECOWAS National Biometric Identity Card", "country_label": "ENBIC", "class": "other", "platform": "", "owner": "Nigeria Immigration Service", "tiers": ""}], "note": "A card fee and timeline schedule; no electronic identity check stated."}
 {"n": 989, "slug": "2026-12-28-africas-leverage-in-the-race-to-build-its-ai-infrastructure", "facts": [], "systems": [], "note": "No authentication service."}
+{"n": 993, "slug": "2025-12-24-nga-nin-cac-numbers-to-serve-as-tin-from-2026-says-firs", "facts": [], "systems": [], "note": "No electronic identity check is described."}
+{"n": 994, "slug": "2026-12-29-nigerias-startup-act-is-a-start", "facts": [], "systems": [], "note": "Nothing on digital identity."}
+{"n": 995, "slug": "2026-05-18-nga-nrs-introduces-unified-tax-id-system-for-all-taxable-persons-in-nigeri", "facts": [], "systems": [], "note": "The Tax ID validation API checks tax numbers, not a person's identity."}

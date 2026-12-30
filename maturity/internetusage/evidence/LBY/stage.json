@@ -1,15 +1,16 @@
 {
- "iso3": "LBY",
- "cells": [
-  {
-   "sub_indicator": "use",
-   "stage": "4",
-   "users": "estimate:80",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "LBY-006",
-   "gaps": "The latest figure, 80 per cent for 2025, is below 95 per cent.",
-   "note": "Counted from the four questions by study-ladder-internetusage.py."
-  }
- ]
+  "iso3": "LBY",
+  "cells": [
+    {
+      "sub_indicator": "use",
+      "stage": "4",
+      "users": "survey:91.8",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "LBY-007",
+      "gaps": "The latest figure, 91.8 per cent for 2025, is below 95 per cent.",
+      "note": "Counted from the four questions by study-ladder-internetusage.py.",
+      "as_at": "2026-12-29"
+    }
+  ]
 }

@@ -92,3 +92,7 @@
 {"n": 156, "slug": "2026-12-24-egy-commercial-register-digital-protocol", "facts": [], "systems": [], "note": "Document states nothing this study asks about."}
 {"n": 157, "slug": "2026-06-16-egy-upgraded-government-e-signature-data-centre", "facts": [], "systems": [], "note": "Nothing on civil registration."}
 {"n": 158, "slug": "2026-05-20-egy-digital-identity-app-launch", "facts": [], "systems": [], "note": "Nothing on civil registration."}
+{"n": 161, "slug": "2026-12-28-egy-misr-services-centre-mokattam", "facts": [], "systems": [{"system": "Civil status services at Misr Services Centres", "country_label": "Computerised certificates and family records issued", "class": "certificate", "platform": "", "owner": "", "tiers": ""}], "note": "Issue of certificates only; nothing on digital entry of a birth or death when declared."}
+{"n": 162, "slug": "2026-11-01-egy-gafi-beneficial-owner-guide-for-legal-persons", "facts": [], "systems": [], "note": "Nothing on civil registration offices."}
+{"n": 163, "slug": "2024-03-05-egy-supply-minister-commercial-registry-unified-number", "facts": [], "systems": [], "note": "Commercial registry only; nothing on civil registration offices."}
+{"n": 164, "slug": "2026-12-28-egy-newborn-biometric-documentation-bill", "facts": [], "systems": [], "note": "Nothing on civil registration offices entering births or deaths."}

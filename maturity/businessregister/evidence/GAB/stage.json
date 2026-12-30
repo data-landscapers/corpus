@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "business",
-      "stage": "2",
-      "registration": "underway",
+      "stage": "3",
+      "registration": "inservice",
       "shared": "",
       "owners": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "GAB-003",
-      "gaps": "No source found since October 2023 says: can firms register online. IBAGHE is the SME ministry's register, not shown to be the register on which firms are created; the investment one-stop shop's online company creation is last dated June 2023.",
-      "note": "Stage 4c 2026-11-29: the SME ministry and ANINF launched IBAGHE in October 2024, a digitised register on which SMEs file and track registrations online, so a digital register is in service for SMEs. The source does not tie it to company creation, so not 3.",
-      "as_at": "2026-11-29"
+      "stage_sources": "GAB-004",
+      "gaps": "No source found since October 2023 says registration gives one number shared with tax or social security, or that the register holds the beneficial owners of every company.",
+      "note": "Agence Gabonaise de Presse (October 2024) reports company creation on the investment agency's online one-stop shop, so online registration is in service. Nothing held shows a shared number, so not stage 4.",
+      "as_at": "2026-12-29"
     }
   ]
 }

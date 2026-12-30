@@ -1,6 +1,6 @@
 # Internet usage: people who use the internet
 
-*As at 2026-09-30.*
+*As at 2026-12-29.*
 
 ## The norm
 
@@ -32,9 +32,9 @@ The African Union's second ten-year plan for Agenda 2063 asks that 80 per cent o
 
 ### Libya: 4 Operating
 
-In 2024, 82 per cent of the population used the internet, by an international estimate.
+In 2025, 91.8 per cent of people aged 5 to 85 used the internet, by the communications authority's figure.
 
-- Libya's news agency LANA, relaying the communications authority's reading of the ITU's ICT Development Index 2025, says internet use among individuals exceeds 80 per cent against a world average of 74.6 per cent; no exact figure is given ([source, 2025](https://lana.gov.ly/post.php?id=336761&lang=ar)).
+- The General Authority for Communications' 2025 report, as reported by Alwasat, says 91.8% of individuals aged 5 to 85 used the internet from any place in the previous three months ([source, 2025](https://alwasat.ly/news/489998)).
 
 ### Morocco: 4 Operating
 

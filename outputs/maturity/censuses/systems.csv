@@ -105,6 +105,7 @@ CIV,Enquête Démographique et de Santé 2021,EDS 2021,survey,,,,2026-10-08-worl
 CIV,Integrated household survey (IHS) 2015,IHS 2015,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 CIV,Recensement National de l'Agriculture (RGA),"RGA, planned",other,,"Ministère de l'Agriculture, du Développement Rural et des Productions Vivrières",national,2026-07-08-civ-fiche-projet-modernisation-et-renforcement-du-systeme-national-de-stat
 CIV,recensement de 2021,Recensement 2021,census,,,,2026-12-14-civ-annuaire-statistique-collectivites
+CIV,Enquête par grappes à indicateurs multiples (MICS),MICS 2026,census,,,,2026-12-28-civ-enquete-mics-2026-resultats-definitifs-eau-electricite
 CMR,RGPH-4,RGPH-4 2026,census,,,,2026-09-15-cmr-journalducameroun-4e-rgph-couverture-75-pourcent
 CMR,RGAE,RGAE 2026,other,,,,2026-09-15-cmr-journalducameroun-4e-rgph-couverture-75-pourcent
 CMR,RGPH-4,RGPH-4 2026,census,,,,2026-08-03-cameroon-population-census-extended-by-45-days
@@ -394,6 +395,7 @@ MDG,Priority survey 2012,Madagascar,survey,,,,2026-10-08-world-development-indic
 MDG,2018 population census,Madagascar,census,,,,2025-12-09-statistical-performance-indicators-2026-11-10
 MDG,RGPH-4,RGPH-4,census,"CAPI tablets, real-time quality-control dashboard",INSTAT,,2026-11-29-mdg-appui-de-la-cea-pour-renforcer-l-utilisation-des-outils-numeriques-de
 MDG,INSTAT microdata platform,RGPH-3; EPM 2021-2022,census,https://microdata.instat.mg,INSTAT Madagascar,,2025-08-06-mdg-presentation-de-la-plateforme-de-partage-des-microdonnees-issues-du-rg
+MDG,Recensement général de la population,Recensement de la population 2028,census,,INSTAT,,2026-12-29-madagascar-recensement-2028-cartographie-numerique
 MLI,RGPH-5 2022,RGPH-5 2022,census,,INSTAT,,2026-08-10-mali-instat-microdata-catalogue
 MLI,MICS-ELIM 2010,MICS-ELIM 2009-2010,survey,NADA,INSTAT,,2026-08-10-mali-instat-microdata-catalogue
 MLI,RGPH-5 2022,RGPH-5 2022,census,,INSTAT,,2026-02-18-instat-mali-session-ordinaire-conseil-national-statistique
@@ -483,6 +485,7 @@ MWI,Fourth National ICT Survey 2026,National ICT Survey 2026,survey,,National St
 MWI,Fourth National ICT Survey 2026,National ICT Survey 2026,survey,,National Statistical Office with MACRA,,2026-08-14-malawi-national-ict-survey-nso-macra
 MWI,Integrated household survey (IHS) 2016,Malawi,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 MWI,2028 Population and Housing Census,Malawi,census,,,,2026-11-26-mwi-malawi-just-relaunched-its-power-of-data
+MWI,National ICT Survey,"Malawi (MACRA, 12,000 households, 2026)",other,,MACRA,national,2026-12-27-2026-2027-a-year-of-impact-for-macra
 NAM,2023 Population and Housing Census,PHC 2023,census,,Namibia Statistics Agency,,2026-07-27-namibia-bon-eid-administrative-data-sharing-census-costs
 NAM,2023 Population and Housing Census,PHC 2023,census,,Namibia Statistics Agency,,2024-10-30-nsa-2023-census-media-release-rural-electrification
 NAM,EMIS Annual Education Census,EMIS 2023,other,,"Ministry of Education, Arts and Culture",,2024-01-01-education-management-information-system-emis

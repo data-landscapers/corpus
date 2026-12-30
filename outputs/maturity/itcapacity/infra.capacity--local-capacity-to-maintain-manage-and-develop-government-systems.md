@@ -20,8 +20,8 @@ The African Charter on the Values and Principles of Public Service and Administr
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 18 |
-| 4 Operating | 7 |
+| 5 Mature | 19 |
+| 4 Operating | 6 |
 | 3 Established | 8 |
 | 2 Nascent | 13 |
 | 1 Absent | 1 |
@@ -138,6 +138,17 @@ Government staff built the mining cadastre, the civil-service HR system and cour
 - The article says the criminal record and nationality portals were developed by the digital ministry and AGETIC, the government's information technology agency, with the Ministry of Justice ([source, 2026-02-10](https://www.wearetech.africa/en/fils-uk/news/public-management/mali-launches-online-criminal-record-and-nationality-certificate-services)).
 - L'Essor reports AGETIC, the state ICT agency, managed 13,441 .ml domain names and supported 30 registrars, so its own staff run the .ml country-code domain registry; the document gives no event date, so its published date is used ([source, 2025-12-30](https://lessor.ml/posts/cyber-espace-le-mali-renforce-sa-viabilite-avec-le-point-ml-69538f175e535)).
 
+### Mauritania: 5 Mature
+
+In 2026 the population register agency ran its own registration, visa and border control systems; how other systems are run is not known.
+
+- AMI reports that the population registry agency has its own integrated IT system covering biometric registration through to the delivery of secure documents, with no contractor named ([source, 2026-12-29](https://ami.mr/category/Activit%C3%A9s-gouvernementales/article/209872-Le-ministre-de-l%E2%80%99Int%C3%A9rieur-effectue-une-visite-d%E2%80%99information-%C3%A0-l%E2%80%99Agence-national)).
+- AMI reports that the population registry agency administers the electronic visa system, with no contractor named ([source, 2026-12-29](https://ami.mr/category/Activit%C3%A9s-gouvernementales/article/209872-Le-ministre-de-l%E2%80%99Int%C3%A9rieur-effectue-une-visite-d%E2%80%99information-%C3%A0-l%E2%80%99Agence-national)).
+- AMI reports that the population registry agency administers the system controlling border crossing points, with no contractor named ([source, 2026-12-29](https://ami.mr/category/Activit%C3%A9s-gouvernementales/article/209872-Le-ministre-de-l%E2%80%99Int%C3%A9rieur-effectue-une-visite-d%E2%80%99information-%C3%A0-l%E2%80%99Agence-national)).
+- The Interior Ministry says the Houwiyeti application, which won the Africa T-Awards 2026 government category, was developed by a team of ANRPTS engineers ([source, 2026-04-09](https://ami.mr/fr/archives/292885)).
+- Agence Ecofin reports that the Agence numerique de l'Etat, under the digital transformation ministry, developed the AI road-safety solution put into service across the national road network on 26 December 2025 ([source, 2025-12-26](https://www.agenceecofin.com/actualites-numerique/2612-134553-la-mauritanie-met-en-service-une-solution-d-ia-dediee-a-la-securite-routiere)).
+- The AI road-safety solution developed by the Agence numerique de l'Etat went into service on 26 December 2025 and is operational across the national road network ([source, 2025-12-26](https://www.agenceecofin.com/actualites-numerique/2612-134553-la-mauritanie-met-en-service-une-solution-d-ia-dediee-a-la-securite-routiere)).
+
 ### Mauritius: 5 Mature
 
 Government staff built the payroll system, live in 2024, and run two more systems themselves; no contractor is named.
@@ -247,14 +258,6 @@ The transport ministry's own technicians built a reporting platform that went li
 - Public Digital says Madagascar's Digital Governance Unit, within the Ministry of Digital Development, is responsible for managing digital projects across the government's ministries and digitising public services, with a multidisciplinary team ([source, 2024-02](https://public.digital/pd-insights/blog/2024/02/show-the-thing-9-madagascar-public-services-one-stop-counter)).
 - UNDP's 2025 terms of reference say the Gendarmerie nationale's Fichier central, the secure register of judicial-police results, was designed and developed by gendarmerie technicians and is in place ([source, 2025-06-11](https://www.ungm.org/Public/Notice/269304)).
 - Madagascar's transport minister said on 17 November 2026 that the ministry's online platform for reporting transport irregularities, open to citizens on its website, was developed by the ministry's own technicians at no cost to the state budget ([source, 2026-11-17](https://www.2424.mg/mobilite-urbaine-les-citoyens-invites-a-signaler-les-irregularites-dans-le-secteur-des-transports-via-une-plateforme-numerique)).
-
-### Mauritania: 4 Operating
-
-Government staff built a system that went live in 2025; fewer than three systems are known to be built or run by government staff.
-
-- The AI road-safety solution developed by the Agence numerique de l'Etat went into service on 26 December 2025 and is operational across the national road network ([source, 2025-12-26](https://www.agenceecofin.com/actualites-numerique/2612-134553-la-mauritanie-met-en-service-une-solution-d-ia-dediee-a-la-securite-routiere)).
-- Agence Ecofin reports that the Agence numerique de l'Etat, under the digital transformation ministry, developed the AI road-safety solution put into service across the national road network on 26 December 2025 ([source, 2025-12-26](https://www.agenceecofin.com/actualites-numerique/2612-134553-la-mauritanie-met-en-service-une-solution-d-ia-dediee-a-la-securite-routiere)).
-- The Interior Ministry says the Houwiyeti application, which won the Africa T-Awards 2026 government category, was developed by a team of ANRPTS engineers ([source, 2026-04-09](https://ami.mr/fr/archives/292885)).
 
 ### Niger: 4 Operating
 

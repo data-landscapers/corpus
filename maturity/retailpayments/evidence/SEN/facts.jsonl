@@ -155,3 +155,6 @@
 {"n": 589, "slug": "2026-12-27-sen-bascule-sigif-4-janvier-2027", "facts": [], "systems": [], "note": "No mobile money, e-money, interoperability or switch is mentioned."}
 {"n": 590, "slug": "2026-12-25-sen-bad-300m-eur-taxation-monnaie-electronique", "facts": [], "systems": [], "note": "Only a planned adjustment of e-money taxation; no service or switch is described."}
 {"n": 593, "slug": "2026-12-27-development-banks-are-now-leading-african-startup-funding-rounds", "facts": [], "systems": [], "note": "No payment service is described."}
+{"n": 594, "slug": "2026-12-29-xwa-sikafinance-mobile-money-uemoa-inclusion-financiere", "facts": [], "systems": [], "note": "PI-SPI is stated as operational for the UEMOA, naming no member state."}
+{"n": 595, "slug": "2026-12-28-sen-diba-reforme-fiscale-jeux-en-ligne-plateforme-artp", "facts": [{"sub_indicator": "retail", "aspect": "service", "value": "inservice", "fact": "Finance minister Cheikh Diba told deputies that the volume of electronic money transactions reached 48,000 billion FCFA in 2024.", "as_of": "2024", "date_precision": "year", "system": "electronic money", "class": "retail"}], "systems": [], "note": ""}
+{"n": 596, "slug": "2026-12-29-xwa-sikafinance-banques-mal-protegees-cyberattaques-banque-mondiale", "facts": [], "systems": [], "note": "No retail payment service in the country is stated."}

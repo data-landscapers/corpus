@@ -21,12 +21,12 @@ The Maputo Protocol asks for women's access to and control of information techno
 | Stage | Countries |
 |---|---|
 | 5 Mature | 2 |
-| 4 Operating | 3 |
+| 4 Operating | 4 |
 | 3 Established | 3 |
 | 2 Nascent | 1 |
 | 1 Absent | 1 |
 | Unplaced | 21 |
-| No evidence | 23 |
+| No evidence | 22 |
 
 ## Countries
 
@@ -53,6 +53,12 @@ In 2024, the gender gap in internet use was 3.6 per cent, by Afrobarometer's sur
 In 2024, the gender gap in internet use was 2.2 per cent, by Afrobarometer's survey.
 
 - Afrobarometer's survey of March 2024 found 46% of men and 45% of women in Lesotho use the internet at least a few times a month, a gender gap of 2.2 per cent ([source, 2024-03](https://www.afrobarometer.org/wp-content/uploads/2024/08/Les_R10-Summary-of-results-6aug24-rev-1nov25.pdf)).
+
+### Libya: 4 Operating
+
+In 2025, the gender gap in internet use was 3.4 per cent, by the communications authority's figures.
+
+- The General Authority for Communications' 2025 report, as reported by Alwasat, puts internet use at 93.2% for males and 90% for females aged 5 to 85, a gap of 3.4% of the male rate ([source, 2025](https://alwasat.ly/news/489998)).
 
 ### Mauritius: 4 Operating
 
@@ -289,12 +295,6 @@ No figure for the gender gap in internet use has been found for 2023 or later, s
 Not established: Nothing found gives the gender gap in internet use.
 
 ### Liberia: No evidence
-
-No figure for the gender gap in internet use has been found for 2023 or later, so no stage is set.
-
-Not established: Nothing found gives the gender gap in internet use.
-
-### Libya: No evidence
 
 No figure for the gender gap in internet use has been found for 2023 or later, so no stage is set.
 

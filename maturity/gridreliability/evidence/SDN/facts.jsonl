@@ -11,3 +11,6 @@
 {"n": 44, "slug": "2026-02-05-sdn-starlink-on-the-ruins-of-sudans-networks", "facts": [], "systems": [], "note": "Document does not discuss grid outages."}
 {"n": 45, "slug": "2025-03-11-sdn-sudanese-telecoms-crisis-escalating", "facts": [], "systems": [{"system": "Drone strikes on power plants and power outages", "country_label": "regular power outages, no count", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "Outages mentioned with no count or frequency."}
 {"n": 53, "slug": "2026-11-21-xea-eastafrican-digital-freedom-declining-iiag-2026", "facts": [], "systems": [], "note": "The document states nothing this study asks of this country."}
+{"n": 65, "slug": "2026-07-28-cloudflare-q2-2026-internet-disruption-summary", "facts": [], "systems": [], "note": "Nothing on power outages in Sudan."}
+{"n": 66, "slug": "2026-10-01-2026-iiag-scorecard-sudan", "facts": [], "systems": [], "note": "Access to Energy score only; no outage figure."}
+{"n": 69, "slug": "2026-02-01-sdn-etc-sudan-sitrep-37-telecommunications", "facts": [], "systems": [], "note": "Mentions prolonged power outages and blackouts but gives no count of outages a month or interruption frequency."}

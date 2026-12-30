@@ -3,3 +3,4 @@
 {"n": 10, "slug": "2026-08-21-egenco-status-power-generation-malawi", "facts": [], "systems": [], "note": "National hydropower generation status from EGENCO; no data centre named, so nothing ties it to data-centre power or water."}
 {"n": 11, "slug": "2026-07-24-malawi-first-battery-storage-project", "facts": [], "systems": [], "note": "Grid-level 20 MW/40 MWh battery commissioned at Kanengo; no data centre named, so nothing ties it to data-centre power or water."}
 {"n": 14, "slug": "2026-10-08-world-development-indicators-selection-2026-11-10", "facts": [], "systems": [], "note": "A national renewable-share figure; no aspect of this study holds it.", "claims": {"wdi-0b59a6d4fd": "nothing: national renewable share, not assessed"}}
+{"n": 17, "slug": "2026-12-23-nga-undp-ai-infrastructure-lessons-lagos", "facts": [], "systems": [], "note": "No data centre power or water stated."}

@@ -8,3 +8,7 @@
 {"n": 49, "slug": "2026-11-26-science-xaf-moving-beyond-hyperscale-ambitions-for-ai-infrastructure", "facts": [], "systems": [], "note": "Not stated."}
 {"n": 50, "slug": "2025-02-03-mar-experience-marocaine-en-matiere-de-la-dematerialisation-de-la-delivran", "facts": [], "systems": [], "note": "document says nothing on power outages"}
 {"n": 51, "slug": "2024-05-15-xaf-the-race-to-fix-africa-s-poor-weather-forecasting", "facts": [], "systems": [], "note": "Nothing the study asks is stated for this country."}
+{"n": 57, "slug": "2026-11-12-krakobit-casablanca-internet-power-outage", "facts": [], "systems": [{"system": "SRM Casablanca-Settat power supply", "country_label": "Major outage in Casablanca attributed to storms; no count", "class": "other", "platform": "", "owner": "SRM Casablanca-Settat", "tiers": ""}], "note": "A single city outage with no count."}
+{"n": 58, "slug": "2026-11-11-medias24-electricite-des-coupures-a-casa-suite-aux-intemperies-les-tr", "facts": [], "systems": [{"system": "ONEE very-high-voltage lines", "country_label": "Storm-caused outage in Casablanca, 11 November 2026; no count", "class": "other", "platform": "", "owner": "ONEE", "tiers": ""}], "note": "A single city outage with no count."}
+{"n": 59, "slug": "2026-11-11-telquel-panne-delectricite-a-casablanca-la-srm-invoque-les-intemperi", "facts": [], "systems": [], "note": "A single city outage with no count."}
+{"n": 61, "slug": "2026-10-01-2026-iiag-scorecard-morocco", "facts": [], "systems": [], "note": "Access to Energy is an index score; no outage count."}

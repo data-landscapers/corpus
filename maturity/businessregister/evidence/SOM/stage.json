@@ -6,12 +6,12 @@
       "stage": "3",
       "registration": "inservice",
       "shared": "",
-      "owners": "",
+      "owners": "partial",
       "cap": "",
       "flags": "",
-      "stage_sources": "SOM-005;SOM-001",
-      "gaps": "No source found since October 2023 says registration gives one number shared with tax or social security.",
-      "note": "Business registration is filed online (SOM-005, SOM-001): stage 3. No shared number is found, so not stage 4.",
+      "stage_sources": "SOM-005;SOM-006",
+      "gaps": "A new taxpayer number is reported as used both to register businesses and for tax (SOM-008), but it has only just been introduced by the revenue authority, and the commerce ministry's guide says registration issues a UBI/BIN with no word of tax (SOM-006). Nothing found says the register holds the beneficial owners of every company.",
+      "note": "Companies register online on the eBusiness portal (SOM-005, SOM-006): stage 3. That registration itself gives a number shared with tax is not shown, so not stage 4; the doubt takes the lower rung.",
       "as_at": "2026-12-29"
     }
   ]

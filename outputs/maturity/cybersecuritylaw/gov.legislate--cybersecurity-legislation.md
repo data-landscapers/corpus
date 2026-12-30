@@ -180,8 +180,9 @@ The Computer Misuse Act is in force; eight people were charged with electronic f
 
 ### Zambia: 4 Operating
 
-The 2025 Cyber Crimes Act is in force; a 2024 data-access charge under its predecessor counts, and recent cases target speech.
+The 2025 Cyber Crimes Act is in force; a woman appeared in court in 2026 for secretly recording conversations, and other cases target speech.
 
+- News Diggers reports that a 34-year-old Lusaka woman appeared in the Magistrates' Court on two counts of recording private conversations with two individuals without notice, contrary to section 10(1) of the Cyber Crimes Act No. 4 of 2025 ([source, 2026-12-29](https://diggers.news/courts/2026/12/29/lsk-woman-in-court-for-secretly-recording-private-conversations/)).
 - The Drug Enforcement Commission said it arrested and charged Dalitso Mbewe with unauthorised access to data under section 49 of the Cybersecurity and Cybercrimes Act No. 2 of 2021, alleging he fraudulently transferred over K626,700 from a client's account ([source, 2024-08-01](https://www.zambiamonitor.com/dec-arrests-man-for-alleged-cybercrime-swindling-public-of-k626700/)).
 - Amnesty International says the Cyber Security Act and the Cyber Crimes Act 2025 were enacted to repeal and replace the Cyber Security and Cyber Crimes Act No. 2 of 2021 and continue to give broad powers ([source, 2026-08-10](https://www.amnesty.org/en/latest/news/2026/08/zambia-stalled-reforms-risk-reversing-human-rights-gains/)).
 

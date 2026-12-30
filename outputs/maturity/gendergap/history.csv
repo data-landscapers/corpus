@@ -62,3 +62,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-11-09,MWI,include.access--gender-equity,ladder,3,1,MWI-002,"Bill, message 86: Afrobarometer counts with DHS and MICS, above ITU; 2024 gap 45.5 per cent"
 2026-11-09,CPV,include.access--gender-equity,ladder,unplaced,4,CPV-002,"Bill, message 86: Afrobarometer 2024 gap 3.6 per cent"
 2026-11-09,LSO,include.access--gender-equity,ladder,4,4,LSO-003,"Bill, message 86: Afrobarometer March 2024 gap 2.2 per cent, later than the 2023 ICT survey"
+2026-12-29,LBY,include.access--gender-equity,fact,no evidence,4,LBY-001,"Libya's communications authority reported 2025 figures of internet use by 93.2 per cent of males and 90 of females, the first gender gap figure found."

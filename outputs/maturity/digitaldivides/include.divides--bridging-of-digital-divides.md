@@ -365,9 +365,9 @@ Not established: Nothing found since October 2023 says whether a programme to co
 
 ### Libya: Unplaced
 
-Nothing found since 2023 names a programme to connect rural areas, so no stage is set.
+In 2025, rural internet use was 83.9 per cent and urban 94.6; no rural programme is known, so no stage is set.
 
-Not established: Nothing found since October 2023 says whether a programme to connect rural areas is under way.
+Not established: Nothing found since October 2023 says whether a programme to connect rural areas is under way, which the first rung needs.
 
 ### Comoros: No evidence
 

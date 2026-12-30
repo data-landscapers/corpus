@@ -172,9 +172,10 @@ The Central African Republic was drafting a national AI strategy for 2024 to 202
 
 ### Chad: 2 Nascent
 
-Chad pre-validated its draft national AI strategy in October 2026 and opened a workshop on the final version in December; adoption is not reported.
+Chad validated a national AI strategy at a workshop in December 2026; adoption by the Council of Ministers is not yet reported.
 
-- A pre-validation workshop in N'Djamena reviewed Chad's draft National Artificial Intelligence Strategy (2027-2035, drafted with the UN Economic Commission for Africa), which is to go to the government by the end of 2026 ([source, 2026-10-12](https://eastafricanpolicyobserver.org/news/chad-moves-towards-adopting-its-national-artificial-intelligence-strategy/)).
+- The UN Economic Commission for Africa says Chad validated its first National Artificial Intelligence Strategy, with a vision to 2035, at a national closing workshop in N'Djamena, and that it will be submitted to the Council of Ministers for formal adoption ([source, 2026-12-28](https://www.uneca.org/stories/chad-validates-its-first-national-artificial-intelligence-ai-strategy-eca-support)).
+- Chad's ministry of telecommunications and digital economy opened a workshop in N'Djamena to discuss and validate the final version of the country's first national AI strategy, prepared over six months with UN ECA support, Alwihda Info reports ([source, 2026-12-28](https://www.alwihdainfo.com/tshd-ttjh-nhw-ryd-ldhk-lstn-y-b-dd-wl-strtyjy-wtny-lt-zyz-lthwl-lrqmy/)).
 
 ### Congo: 2 Nascent
 

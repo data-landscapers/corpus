@@ -128,3 +128,7 @@
 {"n": 512, "slug": "2026-12-21-xwa-coomson-bawumia-papss-eco-opinion", "facts": [], "systems": [], "note": "Says mobile money wallets are more common than bank accounts, with no survey or share of adults."}
 {"n": 513, "slug": "2026-12-23-civ-siin-assurance-numerique", "facts": [], "systems": [], "note": "No survey of account ownership stated."}
 {"n": 516, "slug": "2026-12-24-pi-spi-adoption-lente-des-usagers-dans-lespace-umoa", "facts": [], "systems": [], "note": "No survey share of adults; the 65 million users figure is zone-wide and tied to no survey."}
+{"n": 519, "slug": "2026-12-28-civ-ecommerce-face-au-mobile-money", "facts": [], "systems": [], "note": "Only a count of active mobile subscriptions and transaction value, not a survey share of adults."}
+{"n": 520, "slug": "2026-12-27-xaf-sumsub-deepfake-fraud-african-markets", "facts": [], "systems": [], "note": "No survey of account ownership."}
+{"n": 522, "slug": "2026-12-29-xwa-sikafinance-mobile-money-uemoa-inclusion-financiere", "facts": [], "systems": [], "note": "Only a regional inclusion rate; no survey share for the country."}
+{"n": 523, "slug": "2026-12-29-civ-unetel-power-cuts-telecom-disruption", "facts": [], "systems": [], "note": "No survey share of adults with accounts."}

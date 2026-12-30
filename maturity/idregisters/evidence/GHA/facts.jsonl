@@ -128,3 +128,7 @@
 {"n": 563, "slug": "2026-12-25-gha-dvla-missing-vehicle-registration-data", "facts": [], "systems": [], "note": "Vehicle onboarding asks for the Ghana Card, but no register is said to be keyed on its number and the vehicle register is not a main one."}
 {"n": 564, "slug": "2026-12-23-xwa-ghanaweb-ecowas-biometric-card-implementation", "facts": [], "systems": [], "note": "No register use of the ID."}
 {"n": 565, "slug": "2026-08-22-gha-nita-gearing-up-for-national-cross-border-data-sharing", "facts": [], "systems": [], "note": "Nothing on public registers keyed on the ID number."}
+{"n": 568, "slug": "2026-12-27-gha-comms-ministry-scam-report-links-fixed", "facts": [], "systems": [], "note": "Only SIM cards shown against the Ghana Card are mentioned, which is not a public register."}
+{"n": 569, "slug": "2026-12-28-africas-leverage-in-the-race-to-build-its-ai-infrastructure", "facts": [], "systems": [], "note": "No register keyed on the ID number."}
+{"n": 570, "slug": "2026-12-27-xaf-sumsub-deepfake-fraud-african-markets", "facts": [], "systems": [], "note": "No register keyed on the ID number stated."}
+{"n": 572, "slug": "2026-12-28-gha-telecel-cash-new-wallet-limits", "facts": [], "systems": [], "note": "A private mobile money provider's ID check only; no public register keyed on the number."}

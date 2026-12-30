@@ -1,16 +1,17 @@
 {
- "iso3": "BEN",
- "cells": [
-  {
-   "sub_indicator": "harmonisation",
-   "stage": "3",
-   "accepted": "ratified",
-   "effect": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "BEN-002",
-   "gaps": "No source found says a national law or rule was passed to give effect to a shared text.",
-   "note": "Counted from the four questions by study-ladder-regionallaw.py."
-  }
- ]
+  "iso3": "BEN",
+  "cells": [
+    {
+      "sub_indicator": "harmonisation",
+      "stage": "3",
+      "accepted": "ratified",
+      "effect": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "BEN-002",
+      "gaps": "No source found says a national law or rule was passed to give effect to a shared text. ARCEP's December 2026 memorandum applies the ECOWAS roaming regulation only from 1 March 2027.",
+      "note": "Ratified, so 3. The December 2026 roaming memorandum with Côte d'Ivoire is an agreement to implement from March 2027, not yet a rule passed or applied, so not 4.",
+      "as_at": "2026-12-29"
+    }
+  ]
 }

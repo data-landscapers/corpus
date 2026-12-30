@@ -22,8 +22,8 @@ The African Union's Digital Transformation Strategy asks for an electronic busin
 |---|---|
 | 5 Mature | 0 |
 | 4 Operating | 4 |
-| 3 Established | 32 |
-| 2 Nascent | 16 |
+| 3 Established | 35 |
+| 2 Nascent | 13 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
 | No evidence | 2 |
@@ -89,12 +89,25 @@ Firms could register online in 2024; whether their number is shared with tax or 
 - The Agence de Développement du Burundi describes company and sole-trader registration, with commercial register fees of 100,000 FBU for a person and 200,000 FBU for a company, done online through the easybusiness.bi platform ([source, 2024-07-15](https://investburundi.bi/procedure-de-la-creation/)).
 - The Burundi Development Agency, with UNCTAD and the World Bank Group, launched Easybusiness.bi, a fully online single-window platform for business registration ([source, 2026](https://www.businessfacilitation.org/academy/projects/burundi/)).
 
+### Cameroon: 3 Established
+
+Founders could open a company registration file online in 2024; a number shared with tax or social security is not known.
+
+- The Digital Government World Academy states that EasyBusiness.cm, led by the Ministry of SMEs and APME, provides fully online registration of sole proprietors and companies ([source, 2024](https://eregistrations.org/academy/projects/cameroon/)).
+- The eRegulations Yaoundé procedure sheet states that a founder opens a company creation file online on www.mybusiness.cm, registering at once with the RCCM, the tax directorate and CNPS, then collects the certificates at a formalities centre ([source, 2026-12-29](https://yaounde.eregulations.org/procedure/print/185/140/step/0?l=fr&showCertification=false&showRecourses=true)).
+
 ### Cape Verde: 3 Established
 
 Firms could register online in 2026; no source found reports a number shared with tax.
 
 - Portaria 33/2026 of the Ministry of Justice sets fees for incorporating, amending and dissolving companies electronically through the single Plataforma Empresa Online, payable only online, in force on the platform's public availability ([source, 2026-04-09](https://boe.incv.cv/Bulletins/DownloadAct?id=100739)).
 - The Plataforma Empresa Online (PEO), of the Cabo Verde government, offers company creation online as one package, including formalisation with the Commercial Registry (DGRNI), plus changes to company data and requests for dissolution ([source, 2026](https://peo.gov.cv/sobre-nos)).
+
+### Chad: 3 Established
+
+Chad's investment agency said in December 2026 that firms could be created online; a number shared with tax or social security is not known.
+
+- Chad's investment agency ANIE says it has launched the online platform of its one-stop business creation window (GUCE) at anie-guce.td, where businesses can be created online 24 hours a day ([source, 2026-12](https://anie.td/actualites)).
 
 ### Congo: 3 Established
 
@@ -111,10 +124,11 @@ Firms could register online in 2026; whether their number is shared with tax or 
 
 ### Egypt: 3 Established
 
-Firms could register online in 2025; whether their number is shared with tax or social security is not known.
+Firms could register online in 2026; a 2024 link to the tax database does not clearly show one number shared with tax.
 
 - Egypt's Ministry of Investment and Foreign Trade says that from 3 August 2025 applications to incorporate all limited liability companies are accepted only on the GAFI electronic portal ([source, 2025-08-03](https://gate.ahram.org.eg/News/5259847.aspx)).
 - The Internal Trade Development Authority says six new services were added to the Digital Egypt platform, bringing Commercial Registry services available online to 20, including a digital trade name reservation service launched with GAFI ([source, 2025-07-12](https://www.businessmen-eg.com/en/2088/itda-launches-online-tax-number-verification-for-commercial-registry)).
+- The Ministry of Investment and Foreign Trade announced that GAFI has finished developing its electronic company-incorporation system, which allows applications and procedures to be completed 24 hours a day, seven days a week, and integrates with 12 government and institutional bodies ([source, 2026-12-29](https://www.youm7.com/story/2026/12/29/%C2%AB%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%C2%BB-%D8%AA%D9%86%D8%AA%D9%87%D9%8A-%D9%85%D9%86-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D9%8B%D8%A7/7672606)).
 
 ### Eswatini: 3 Established
 
@@ -128,6 +142,12 @@ Firms could register online in 2025; whether their number is shared with tax or 
 
 - The Ministry of Trade and Regional Integration, with GIZ, launched the Integrated Company Creation Journey, a fully digital system for business registration and licensing, cutting 11 steps over 32 days to two steps in two days ([source, 2025-09-08](https://birrmetrics.com/motri-launches-online-business-registration-and-licensing-platform/)).
 - Ethiopia's Ministry of Trade and Regional Integration reports 60,409 new business registrations among 1,088,787 business registration and licensing services delivered digitally over three months ([source, 2026-10-26](https://www.ena.et/web/eng/w/eng_9819771)).
+
+### Gabon: 3 Established
+
+Firms could create a company online in 2024; whether registration gives one number shared with tax or social security is not known.
+
+- Agence Gabonaise de Presse reports that the guichet numérique de l'investissement, an online platform for company creation, is in place, and that ANPI administrators say it has cut average set-up time from 30 days to 3 ([source, 2024-10-31](https://agpgabon.ga/creation-dentreprise-le-gabon-enregistre-un-record-de-74-en-2024/)).
 
 ### Guinea-Bissau: 3 Established
 
@@ -177,10 +197,11 @@ Firms could register online in 2025; whether their number is shared with tax or 
 
 ### Morocco: 3 Established
 
-Firms could register online in 2025; no source since 2023 shows one number shared with tax or social security.
+Firms could register online in 2026; no source since 2023 shows one number shared with tax or social security.
 
 - OMPIC states its electronic company-creation platform is now in service nationwide, with over 12,000 firms created electronically since the February 2023 Rabat pilot ([source, 2025-03-14](http://www.ompic.ma/fr/actualites/ompic-generalisation-de-la-plateforme-de-creation-dentreprises-par-voie-electronique-sur)).
 - Hespress reports that Morocco extended its electronic business registration platform nationwide nearly two years before December 2026, and that OMPIC, which maintains the central commercial register, recorded 109,644 new business registrations in 2025 ([source, 2026-12-10](https://en.hespress.com/150925-morocco-moves-to-make-email-addresses-mandatory-in-commercial-register.html)).
+- The Ministry of Industry and Commerce says the online business creation platform directentreprise.ma was extended nationwide in March 2025, has created more than 50,300 firms, and in 2026 accounts for 44% of all business creations ([source, 2026](https://www.mcinet.gov.ma/fr/node/9369)).
 
 ### Mozambique: 3 Established
 
@@ -218,10 +239,10 @@ Firms could register online from November 2026; whether the registration number 
 
 ### Somalia: 3 Established
 
-Firms could register online in 2026; whether their number is shared with tax or social security is not known.
+Firms could register online in 2026; whether registration gives a number shared with tax is not yet clear.
 
 - Somalia's Ministry of Commerce and Industry, as reported by Hiiraan Online, said applications for business registration and licensing are submitted online through the government system ebusiness.gov.so, and that from 26 December 2026 sole private traders no longer need a notarised document ([source, 2026-12-26](https://www.hiiraan.com/news/2026/Dec/wararka_maanta26-195951.htm)).
-- The World Bank says the expansion of online business registration in Somalia makes it faster, more convenient and less costly for women to register their businesses, with SBRS to expand into second-tier cities and rural areas ([source, 2026-03-31](https://www.worldbank.org/en/news/feature/2026/03/31/how-stronger-financial-and-digital-services-are-supporting-women-s-msmes-and-jobs-in-somalia)).
+- The Ministry of Commerce and Industry's guide says companies are registered online on the eBusiness portal, from name reservation to entry on the national business register with a UBI/BIN, normally within 3 business hours ([source, 2026-09-17](https://sandbox.ebusiness.gov.so/knowledge-base/resource/how-to-register-a-business-on-the-ebusiness-portal-a-step-by-step-guide)).
 
 ### South Africa: 3 Established
 
@@ -269,25 +290,12 @@ Firms could register online in 2024; whether their number is shared with tax or 
 
 - LEX Africa says company registration in Zimbabwe has moved from a manual paper system to an electronic filing system under the 2020 COBE Act, and that the system is now operational ([source, 2024-09-18](https://lexafrica.com/2024/09/zimbabwean-companies-obliged-to-re-register-under-new-electronic-filing-system/)).
 
-### Cameroon: 2 Nascent
-
-The commercial register was being computerised in 2024; whether firms can register online is not known.
-
-- OHADA reports an AFD-financed project to computerise 30 sites (greffes and business formality centres) and the national commerce and movable credit register (RCCM) in Cameroon, with equipment acquired, sites wired, administrators and users trained, and official handover to the state planned for June 2024 ([source, 2024-04-02](https://www.ohada.org/informatisation-du-rccm-cameroun-les-parties-prenantes-font-le-point/)).
-
 ### Central African Republic: 2 Nascent
 
 A one-stop company counter was open in 2026, still working largely by hand; whether firms can register online is not known.
 
 - GUFE RCA states it officially launched its third operational branch of the one-stop company formalisation counter at Berberati on 2 February 2026, after Bangui and Bambari, offering company creation, modification and dissolution on the spot ([source, 2026-02-02](https://gufe-rca.org/antenne-gufe-berberati-operationnelle/)).
 - Oubangui Médias reports that on 24 October 2025 a Bangui workshop led by the Ministry of Commerce with UNDP validated the specification for digitising the manual Registre du Commerce et du Crédit Mobilier, to be accessed through the one-stop business formalities counter, which has a branch at Bambari with another planned at Berberati ([source, 2025-10-24](https://oubanguimedias.com/2025/10/29/centrafrique-vers-un-rccm-numerise-pour-booster-leconomie-nationale/)).
-
-### Chad: 2 Nascent
-
-A digital business register was under way in 2026; online registration is not on record.
-
-- Le Pays Tchad reports that the US$100 million World Bank MSME project, launched in N'Djamena on 17 December 2026, plans to digitise business creation formalities ([source, 2026-12-17](https://www.lepaystchad.com/tchad-la-banque-mondiale-finance-deux-projets-de-250-millions-de-dollars-pour-lagriculture-et-les-entreprises/)).
-- Chad's Minister of Commerce and Industry presided on 17 December 2026 over the official launch of the process of setting up a digital one-stop shop for company creation, presented by the investment agency ANIE, cutting the steps from 19 to four ([source, 2026-12-17](https://portail.td/tchad-le-guichet-unique-digital-pour-la-creation-dentreprise-officiellement-lance/)).
 
 ### Comoros: 2 Nascent
 
@@ -309,12 +317,6 @@ The company one-stop shop was being digitised in 2026; full online registration 
 A one-stop company counter was open in 2024; whether firms can register online is not known.
 
 - Real Equatorial Guinea reports the commerce minister demanding that the Ventanilla Unica Empresarial, the country's one-stop company-creation counter, cut incorporation to three days at most ([source, 2024-07-20](https://realequatorialguinea.com/destacado/politica/gobierno-muestra-su-descontento-por-la-tardanza-para-crear-una-empresa-en-la-ventanilla-unica-empresarial/)).
-
-### Gabon: 2 Nascent
-
-A digital register for small firms opened in 2024; whether firms can be created online since 2023 is not known.
-
-- ANINF states that on 8 October 2024 the SME ministry and ANINF launched IBAGHE, a public portal on which SMEs submit and track their registration applications online, backed by a digitised SME registry ([source, 2024-10-08](https://aninf.ga/lancement-de-la-plateforme-ibaghe-laninf-au-coeur-de-la-transformation-numerique-des-pme-au-gabon/)).
 
 ### Gambia: 2 Nascent
 
@@ -356,12 +358,15 @@ Online pre-registration was possible in 2026, but firms still filed originals in
 
 - API-Mali says its Guichet Unique is a centralised one-stop point that brings company registration, operating authorisations and Investment Code approvals together in one place ([source, 2025](https://apimali.gov.ml/en/creation-entreprise/)).
 - Mali's Justice Minister announced that a digital management platform for the trade and personal-property credit register is nearing completion, with no commissioning date given ([source, 2026-11-15](https://aesnews.com/mali-ejustice-requetes-verdicts-en-ligne/)).
+- The API-Mali director general says a one-stop counter run by the agency gathers the company creation steps, that 16,700 firms were created in 2024 and that online submission of documents is still a project ([source, 2025-01](https://www.maliweb.net/societe/agence-pour-la-promotion-des-investissements-api-mali-le-dg-mamadou-ndiaye-imprime-deja-sa-marque-3092596.html)).
 
 ### Namibia: 2 Nascent
 
-A new business registration system was being built in 2026; beneficial owners were filed for 64,356 of 221,338 entities by 2024.
+Online registration was still being built in 2026; 45.3% of registered entities had declared beneficial owners by 2025.
 
 - BIPA announced the kick-off meeting with the developer of its new Integrated Business Registration System (IBRS), which aims to allow full business incorporation within 60 minutes; go-live is still ahead ([source, 2026-01-21](https://www.linkedin.com/posts/business-and-intellectual-property-authority-bipa_ibrs-bipa-innovation-activity-7419737447879602177-EQNb)).
+- NBC reports that BIPA has launched an online company name reservation platform and intends to expand its digital services, though take-up is slow ([source, 2026-10](https://nbcnews.na/node/119535)).
+- NBC reports that the Business and Intellectual Property Authority is working to digitalise its services, with its ICT executive describing an integrated business registration system through which most services will be online ([source, 2026-03](https://nbcnews.na/node/115314)).
 
 ### Sao Tome and Principe: 2 Nascent
 

@@ -8,10 +8,10 @@
       "use": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "TCD-003",
-      "gaps": "No source found says a national AI strategy is adopted and still running.",
-      "note": "Counted from the four questions by study-ladder-aistrategy.py.",
-      "as_at": "2026-12-23"
+      "stage_sources": "TCD-009;TCD-008",
+      "gaps": "No source found says a national AI strategy is adopted and still running: the strategy validated on 28 December 2026 is still to go to the Council of Ministers.",
+      "note": "A validation at a national workshop is not adoption by the cabinet, parliament or government, so the strategy is still a draft and stage 2.",
+      "as_at": "2026-12-29"
     }
   ]
 }

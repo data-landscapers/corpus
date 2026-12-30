@@ -6,8 +6,8 @@
 
 **Shared number.** [The register gives each firm the unique identifier it needs for all its administrative and tax procedures](<https://www.leconomistemaghrebin.com/2025/04/18/le-rne-accelere-la-digitalisation-des-entreprises-tunisiennes/>). [It ties each firm's electronic account to that number, the matricule fiscal](<https://home.registre-entreprises.tn/le-registre-national-des-entreprises-vers-le-full-digital/>).
 
-**Beneficial owners.** [The register also keeps the register of beneficial owners](<https://www.lapresse.tn/2026/07/16/depot-immatriculation-mise-a-jour-le-registre-national-des-entreprises-digitalise-tous-ses-services/>). [A government order of 13 January 2026 sets how it shares that data](<https://home.registre-entreprises.tn/wp-content/uploads/2026/01/Arrete2026_35.pdf>). Competent authorities see it in real time, firms with checking duties through its platform, and the public on a legitimate interest.
+**Beneficial owners.** [The register also keeps the register of beneficial owners](<https://www.lapresse.tn/2026/07/16/depot-immatriculation-mise-a-jour-le-registre-national-des-entreprises-digitalise-tous-ses-services/>). [A government order of 13 January 2026 sets how it shares that data](<https://home.registre-entreprises.tn/wp-content/uploads/2026/01/Arrete2026_35.pdf>). Competent authorities see it in real time, firms with checking duties through its platform, and the public on a legitimate interest. [In July 2025 the register's director general reported 15,600 beneficial-owner declarations received in six months](<https://radioexpressfm.com/fr/actualites/plus-de-24-mille-entites-enregistrees-au-rne-au-premier-semestre-2025/>).
 
 ***Also on file***. [e-industrie.gov.tn](<https://www.lapresse.tn/2026/08/28/tunisie-lancement-dune-plateforme-numerique-unifiee-pour-les-services-du-ministere-de-lindustrie/>).
 
-***Not found***. Nothing found says how many firms have filed their beneficial owners, so not that every company's are recorded.
+***Not found***. Nothing found says every company's beneficial owners are recorded.

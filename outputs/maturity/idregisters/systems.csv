@@ -91,6 +91,7 @@ LBY,National number system,Libya,register,,Civil Registry Authority,,2025-12-01-
 LBY,Civil Status Authority link for wife-and-children grant,Libya,other,,Ministry of Social Affairs,,2025-02-10-lby-lana-social-affairs-civil-registry-data-link
 LBY,Salaries project,مشروع خاص بالمرتبات,register,,"Central Bank of Libya, Ministry of Finance, General Information Authority",,2025-08-02-lby-gia-policies-strategies-overview-workshop
 LBY,منظومة الرقم الوطني (national number system),Libya,other,,Civil Status Authority,,2025-02-10-lby-social-affairs-ministry-civil-status-data-linkage
+LBY,commercial register,السجل التجاري,register,,Commercial Registry Authority,,2025-06-30-lby-commercial-registry-digitisation-minister-visit
 LSO,Digital/service identification system,Lesotho,other,,MICSTI,,2026-03-25-lesotho-digital-service-id-pilot-govls
 LSO,MOSIP-based national digital identity ecosystem,LSO,other,MOSIP,MICSTI,,2026-02-26-lesotho-micsti-unicef-digital-id-work-plan
 LSO,modernised voter registration system,Lesotho,other,,Independent Electoral Commission,,2026-07-05-lso-au-hails-iec-over-election-reforms
@@ -140,6 +141,8 @@ NGA,National Identity Number (NIN) database,Nigeria,other,,Federal government,,2
 NGA,Jigawa State Residents Identity Management System (SRIMS) / J-RIN,Nigeria (Jigawa State),other,,JISRIMA,,2026-11-29-nga-jigawa-launches-database-campaign-to-capture-residents-identity
 NGA,Lagos State Residents Registration Agency resident identity management system,Lagos State Residents Registration Agency resident identity management system,other,,LASRRA,,2026-12-19-nga-nccide-approves-42-memoranda-egov-master-plan
 NGA,PenCom pension system,Nigeria,register,,National Pension Commission,,2026-07-11-nga-the-hidden-cost-of-poor-death-record-interoperability
+NGA,Tax ID,Tax ID,register,,FIRS,,2025-12-24-nga-nin-cac-numbers-to-serve-as-tin-from-2026-says-firs
+NGA,Tax ID,Taxpayer Identification (Tax ID),register,,Nigeria Revenue Service,,2026-05-18-nga-nrs-introduces-unified-tax-id-system-for-all-taxable-persons-in-nigeri
 RWA,Single Digital ID (SDID),Rwanda,other,,,,2026-05-26-new-digital-id-you-control-everything-ktpress
 RWA,Single Digital ID (SDID),Rwanda,other,,National Identification Agency (NIDA),"SDIN, token, SDID card",2026-03-26-govt-sets-2027-deadline-digital-id-newtimes
 RWA,IPPIS,IPPIS Rwanda,register,,,,2026-10-16-rwa-ippis-developer-api
@@ -181,6 +184,7 @@ TZA,NIDA National Identification Number,Tanzania,other,,National Identification 
 TZA,NIDA national ID,Tanzania,other,,National Identification Authority (NIDA),,2026-01-07-nida-mulls-child-registration
 TZA,Zanzibar Identity Card (Zan ID),Zanzibar,other,,Zanzibar government,,2026-10-29-tza-zanzibar-to-link-identity-card-with-land-ownership-records-to-curb-dis
 TZA,Voters Registration System,Voters Registration System,register,,INEC,,2024-06-29-tza-inec-approves-191-csos-to-conduct-voter-education
+TZA,Suwasa eWATER customer registration,eWATER,other,,Singida water authority (Suwasa),,2026-12-29-tza-singida-suwasa-ewater-reregistration-nida
 UGA,NIRA national ID database,UGA,other,,NIRA,,2024-10-14 Uganda financial institutions sign on for digital KYC through national ID
 UGA,National Identification Register / national ID card,Uganda,other,,NIRA,,2026-09-09-uga-independent-nira-staffing-crisis-uncollected-ids
 UGA,URA taxpayer register,Uganda,register,,Uganda Revenue Authority,,2026-10-18-uga-nin-tin-transition-will-not-automatically-create-tax-liability-lugoloo

@@ -54,3 +54,4 @@
 {"n": 225, "slug": "2026-12-22-gha-smart-africa-trust-alliance-ministerial-communique", "facts": [], "systems": [], "note": "Only attendance at a SATA ministerial meeting; no authentication service stated."}
 {"n": 226, "slug": "2026-12-23-xwa-ghanaweb-ecowas-biometric-card-implementation", "facts": [], "systems": [], "note": "Named only in a travel example."}
 {"n": 227, "slug": "2025-04-23-gmb-ministry-of-health-the-gambia-s-post-on-user-acceptance-testing-of-the", "facts": [], "systems": [], "note": "No electronic identity confirmation service is described; a number shared across systems is not stated to authenticate anyone."}
+{"n": 230, "slug": "2025-11-13-gmb-mygov-platform", "facts": [], "systems": [], "note": "A one-stop portal and a National ID service pilot are named; no authentication or sign-in service is stated."}

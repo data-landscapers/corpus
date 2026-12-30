@@ -3,3 +3,4 @@
 {"n": 43, "slug": "2025-09-17-rwa-new-power-tariffs-small-consumers-manufacturers-are-biggest-winners", "facts": [], "systems": [], "note": "No outage count or SAIFI stated."}
 {"n": 46, "slug": "2026-10-08-world-development-indicators-selection-2026-11-10", "facts": [], "systems": [], "note": "WDI lines give losses, % of firms with outages and value lost; none is outages a month.", "claims": {"wdi-c0ca1cf1cc": "nothing: grid losses, not outages a month", "wdi-6471cd195c": "nothing: share of firms, not outages a month", "wdi-34f2b70fc2": "nothing: value lost, not outages a month"}}
 {"n": 56, "slug": "2026-11-21-xea-eastafrican-digital-freedom-declining-iiag-2026", "facts": [], "systems": [], "note": "The document states nothing this study asks of this country."}
+{"n": 68, "slug": "2026-10-01-2026-iiag-scorecard-rwanda", "facts": [], "systems": [], "note": "Energy access index score only; no outage figure."}

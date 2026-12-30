@@ -69,3 +69,5 @@
 {"n": 256, "slug": "2026-12-21-eac-south-sudan-prepares-east-african-payment-system", "facts": [], "systems": [], "note": "No domestic retail payment service is mentioned."}
 {"n": 258, "slug": "2026-12-23-ssd-central-bank-digital-banking-mandatory", "facts": [], "systems": [], "note": "Only interbank and government payment systems; no mobile money or wallet service stated."}
 {"n": 261, "slug": "2026-12-28-high-hopes-advancing-africa-s-satellite-ambitions", "facts": [], "systems": [], "note": "No retail digital payment service named."}
+{"n": 262, "slug": "2026-12-29-the-star-equity-regional-payment-links", "facts": [{"sub_indicator": "retail", "aspect": "interop", "value": "interop", "fact": "The Star reports that Equity Bank customers in South Sudan can transfer money between bank accounts and registered mobile money accounts.", "as_of": "2026-12-22", "date_precision": "day", "system": "Equity Mobile", "class": "retail"}], "systems": [], "note": ""}
+{"n": 263, "slug": "2026-12-29-xaf-ghanaweb-afcfta-trade-finance-gap", "facts": [], "systems": [], "note": "No retail digital payment service stated."}

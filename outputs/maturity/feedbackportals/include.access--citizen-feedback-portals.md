@@ -22,8 +22,8 @@ The AU Charter on Decentralisation asks that ICT be used so residents can give f
 |---|---|
 | 5 Mature | 5 |
 | 4 Operating | 1 |
-| 3 Established | 3 |
-| 2 Nascent | 29 |
+| 3 Established | 4 |
+| 2 Nascent | 28 |
 | 1 Absent | 0 |
 | Unplaced | 7 |
 | No evidence | 9 |
@@ -82,6 +82,13 @@ The telecoms regulator's complaints channels handled about a hundred cases in 20
 Mauritania's complaints app recorded about 9,000 requests and complaints by May 2025; whether it reaches across government is not known.
 
 - The Minister of Digital Transformation says the Ain app, launched in October 2024, had recorded about 9,000 requests and complaints on access to basic services by May 2025 ([source, 2025-05-21](https://ami.mr/fr/archives/271580)).
+
+### Rwanda: 3 Established
+
+A national platform had logged nearly two million complaints by late 2026; how far it reaches across government is not known.
+
+- The New Times reports that Rwanda's MBAZA digital complaints platform has registered 1,953,261 complaints since its launch on 27 January 2026 ([source, 2026-12-29](https://www.newtimes.co.rw/article/41545/news/technology/govt-to-upgrade-mbaza-as-complaints-near-two-million)).
+- A KfW-financed expression of interest published by Germany Trade & Invest describes Mbaza as Rwanda's centralised citizen engagement and complaints platform ([source, 2026-12-11](https://www.gtai.de/en/trade/rwanda/tenders/consulting-it-platform-modernisation-and-upgrade-e-government--2050164)).
 
 ### Uganda: 3 Established
 
@@ -218,13 +225,6 @@ A digital channel for complaints about public services was under way in 2026; on
 A digital channel for complaints about public services was under way in 2025; one in service is not on record.
 
 - Walvis Bay Municipality launched Ovakalimo (ovakalimo.org), an online platform where residents report service issues with a photo, are routed to the municipal department and can track status, per spokesperson Anita Kaihiva ([source, 2025-11-18](https://futuremedianews.com.na/2025/11/18/walvis-bay-launches-online-reporting-tool-to-strengthen-local-accountability/)).
-
-### Rwanda: 2 Nascent
-
-A national platform took complaints about public services in 2026; how many it has handled is not known.
-
-- The Ministry of Local Government states that the revised Citizens' Assembly guidelines have assembly reports supported by the electronic software e-Citizen Complaints, which is used to receive and solve citizens' complaints online ([source, 2026-06-03](https://www.minaloc.gov.rw/news-detail/citizens-assembly-guidelines-revised)).
-- A KfW-financed expression of interest published by Germany Trade & Invest describes Mbaza as Rwanda's centralised citizen engagement and complaints platform ([source, 2026-12-11](https://www.gtai.de/en/trade/rwanda/tenders/consulting-it-platform-modernisation-and-upgrade-e-government--2050164)).
 
 ### Seychelles: 2 Nascent
 

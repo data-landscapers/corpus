@@ -6,13 +6,13 @@
       "stage": "3",
       "registration": "inservice",
       "shared": "",
-      "owners": "",
+      "owners": "partial",
       "cap": "",
       "flags": "",
       "stage_sources": "BFA-003",
-      "gaps": "No source found since October 2023 says registration gives a firm one number shared with tax or social security, or that the register holds the beneficial owners of every company.",
-      "note": "CEFORE's portal took 6,916 business-creation requests online in 2026 to 13 November, so online registration is in service. Nothing held shows a number shared with tax or social security, so not stage 4.",
-      "as_at": "2026-11-15"
+      "gaps": "No source found since October 2023 says registration gives a firm one number shared with tax or social security. The beneficial-owner register launched in 2024 is not shown to hold every company.",
+      "note": "CEFORE takes business-creation requests online, so stage 3. A beneficial-owner register opened in 2024 (BFA-005) is partial and does not lift the stage, as no shared number is shown.",
+      "as_at": "2026-12-29"
     }
   ]
 }

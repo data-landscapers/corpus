@@ -10,3 +10,4 @@
 {"n": 60, "slug": "2026-10-01-2026-iiag-scorecard-mauritius", "facts": [], "systems": [], "note": "Index scores only; no data policy stated."}
 {"n": 61, "slug": "2026-09-11-mus-lexpress-mauritius-vision-2050-cabinet", "facts": [], "systems": [], "note": "Nothing on a data policy."}
 {"n": 64, "slug": "2026-12-27-mus-bilan-ministere-tic-2026", "facts": [{"sub_indicator": "policy", "aspect": "standing", "value": "adopted", "fact": "The National Data Strategy, aimed at better data governance and secure data flows between institutions, was launched on 28 January 2026, according to the ICT ministry's review.", "as_of": "2026-01-28", "date_precision": "day", "system": "National Data Strategy", "class": "policy"}], "systems": [], "note": ""}
+{"n": 65, "slug": "2026-12-28-bilan-des-ministeres-raj-pentiah-des-outils-lances-des-reformes-encore", "facts": [], "systems": [], "note": "No national data policy mentioned."}

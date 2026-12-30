@@ -14,3 +14,6 @@
 {"n": 61, "slug": "2026-12-09-gha-mtn-1-1bn-network-upgrade", "facts": [], "systems": [], "note": "Power interruptions mentioned with no count."}
 {"n": 63, "slug": "2026-12-10-xaf-opera-state-of-the-mobile-web-africa-2026", "facts": [], "systems": [], "note": "Power cuts are named by survey respondents without any count for the country."}
 {"n": 65, "slug": "2026-12-14-south-africans-turn-smartphones-into-income-generating-tools", "facts": [], "systems": [], "note": "No outage figure for Ghana."}
+{"n": 69, "slug": "2026-10-01-2026-iiag-scorecard-ghana", "facts": [], "systems": [], "note": "Access to Energy is an index score; no outage count."}
+{"n": 70, "slug": "2026-12-22-gha-nca-emergency-112-abuse", "facts": [], "systems": [], "note": "Power outages named as a cause of network faults, with no count."}
+{"n": 71, "slug": "2026-12-24-gha-nca-795-network-incidents", "facts": [], "systems": [{"system": "NCA telecom network incidents (795, January to November 2026)", "country_label": "Ghana: 795 telecom incidents, 85% from power problems and fibre cuts", "class": "other", "platform": "", "owner": "National Communications Authority", "tiers": ""}], "note": "Counts telecom network incidents, not grid interruption frequency."}

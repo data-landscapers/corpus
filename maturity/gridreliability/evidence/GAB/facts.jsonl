@@ -11,3 +11,5 @@
 {"n": 41, "slug": "2026-03-12-gab-gabon-courts-u-s-investors-to-finance-power-for-planned-ai-data-center", "facts": [], "systems": [{"system": "Libreville region electricity supply", "country_label": "estimated deficit of about 220 MW (Gabonese officials)", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "A supply shortfall, with no outage frequency."}
 {"n": 42, "slug": "2026-12-05-gab-inclusion-financiere-au-gabon-le-telephone-a-pris-de-vitesse-la-banque", "facts": [], "systems": [], "note": "Power cuts are mentioned as an obstacle with no outage count."}
 {"n": 44, "slug": "2026-12-16-gab-tribune-conseil-des-ministres-aveu-echec", "facts": [], "systems": [], "note": "Mentions load shedding in general terms only, with no outage count."}
+{"n": 48, "slug": "2026-10-27-xaf-cloudflare-q3-2026-internet-disruption-summary", "facts": [], "systems": [], "note": "A power-related internet disruption with no outage frequency figure."}
+{"n": 49, "slug": "2026-10-01-2026-iiag-scorecard-gabon", "facts": [], "systems": [], "note": "An energy access score only; no outage count."}

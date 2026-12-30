@@ -5,14 +5,14 @@
       "sub_indicator": "ruralaccess",
       "stage": "unplaced",
       "programme": "",
-      "measured": "",
-      "narrow": "",
+      "measured": "measured",
+      "narrow": "narrow",
       "cap": "",
       "flags": "",
       "stage_sources": "",
-      "gaps": "Nothing found since October 2023 says whether a programme to connect rural areas is under way.",
-      "note": "The only row dates from 2021, before the three-year window, so it sets no rung.",
-      "as_at": "2026-10-30"
+      "gaps": "Nothing found since October 2023 says whether a programme to connect rural areas is under way, which the first rung needs.",
+      "note": "Rural internet use of 83.9 per cent against 94.6 urban in 2025 is measured and above four-fifths (LBY-002, LBY-003), but every rung is met in order and no programme is shown, so unplaced.",
+      "as_at": "2026-12-29"
     }
   ]
 }

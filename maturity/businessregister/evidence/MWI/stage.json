@@ -6,13 +6,13 @@
       "stage": "3",
       "registration": "inservice",
       "shared": "",
-      "owners": "",
+      "owners": "partial",
       "cap": "",
       "flags": "",
       "stage_sources": "MWI-003",
-      "gaps": "No source found since October 2023 says registration gives one number shared with tax or social security, or that the register collects beneficial owners in service.",
-      "note": "Reassessed on the justice minister saying in May 2026 that the business registration system lets firms register and keep records online; nothing reaches question 3, so stage 3.",
-      "as_at": "2026-10-24"
+      "gaps": "No source found since October 2023 says registration gives one number shared with tax or social security, or that the register holds the beneficial owners of every company.",
+      "note": "Firms can register and keep records online (MWI-003), and nothing shows a number shared with tax or social security, so 3. The World Bank in December 2025 measures the share of registered companies that have disclosed beneficial owners, which is partial and not every company.",
+      "as_at": "2026-12-29"
     }
   ]
 }

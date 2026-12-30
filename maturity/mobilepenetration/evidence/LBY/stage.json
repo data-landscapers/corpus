@@ -1,15 +1,16 @@
 {
- "iso3": "LBY",
- "cells": [
-  {
-   "sub_indicator": "ownership",
-   "stage": "4",
-   "owners": "estimate:87.3",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "LBY-004",
-   "gaps": "The latest figure, 87.3 per cent for 2024, is below 95 per cent.",
-   "note": "Counted from the four questions by study-ladder-mobilepenetration.py."
-  }
- ]
+  "iso3": "LBY",
+  "cells": [
+    {
+      "sub_indicator": "ownership",
+      "stage": "4",
+      "owners": "survey:92.3",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "LBY-005",
+      "gaps": "The latest figure, 92.3 per cent for 2025, is below 95 per cent.",
+      "note": "Counted from the four questions by study-ladder-mobilepenetration.py.",
+      "as_at": "2026-12-29"
+    }
+  ]
 }

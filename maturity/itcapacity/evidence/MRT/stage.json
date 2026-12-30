@@ -3,17 +3,17 @@
   "cells": [
     {
       "sub_indicator": "inhouse",
-      "stage": "4",
+      "stage": "5",
       "inhouse": "yes",
       "agency": "operating",
       "built": "live",
-      "own": "",
+      "own": "entire",
       "cap": "",
       "flags": "",
-      "stage_sources": "MRT-004;MRT-003;MRT-002",
-      "gaps": "No source found since November 2023 names three systems that government staff built, run or maintain with no contractor named.",
-      "note": "Counted from the four questions by study-ladder-itcapacity.py.",
-      "as_at": "2026-11-27"
+      "stage_sources": "MRT-007;MRT-008;MRT-009;MRT-002;MRT-003;MRT-004",
+      "gaps": "",
+      "note": "AMI (December 2026) names systems the population register agency runs itself, the integrated registration system, electronic visas and border control, with no contractor, beside the Houwiyeti app its engineers built. Three or more named systems, so stage 5.",
+      "as_at": "2026-12-29"
     }
   ]
 }

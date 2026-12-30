@@ -40,9 +40,9 @@ Final results of the RGPH 2024 were published in 2025, and results of the 2023 h
 
 ### Cote d'Ivoire: 5 Mature
 
-The 2021 census figures were in published use in 2026, and household survey results on technology use were presented in 2024.
+The 2021 census figures were in published use in 2026, and final results of a 2026 household survey were approved in December 2026.
 
-- The national statistics institute (INS) said results of its household and enterprise ICT survey, run at the end of 2023 with Expertise France and Afristat under the Datafid project, were presented on 23 April 2024 ([source, 2024-04-23](https://www.fratmat.info/article/239660/economie/institut-national-de-la-statistique/institut-national-de-la-statistique-une-enquete-demontre-une-forte-amelioration-de-lutilisation-des-tic-par-les-menages-et-entreprises-en-cote-divoire)).
+- Linfodrome reports that the final results of the 2026 Multiple Indicator Cluster Survey (MICS), covering 16,410 households with a 99.6% response rate, were approved in Abidjan on 23 December 2026 ([source, 2026-12-23](https://www.linfodrome.com/societe/129259-cote-d-ivoire-ce-que-revele-l-enquete-mics-2026-sur-l-acces-a-l-eau-potable-et-a-l-electricite)).
 - The 2021 census results are in published use, giving 16,500,081 inhabitants for the 201 communes and 29,646,061 for the 31 regions; the article does not say whether the figures are preliminary or final ([source, 2026-12-14](https://www.fratmat.info/article/2647222/politique/finances-locales-la-cote-divoire-se-dote-de-son-premier-annuaire-statistique-des-collectivites-territoriales)).
 - The report says the clean cooking access figure for Cote d'Ivoire is based on data from the latest RGPH 2021, implying a population and housing census was counted in 2021; no enumeration date or results status is given ([source, 2021](https://www.worldbank.org/content/dam/theworldbankgroupasset/document/2026/m300-energy-compacts/progress-reports/cote-divoire-(en)_mission-300_compact-progress-report-_q12026.pdf)).
 

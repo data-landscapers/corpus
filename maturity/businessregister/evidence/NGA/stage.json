@@ -11,8 +11,8 @@
       "flags": "",
       "stage_sources": "NGA-003;NGA-005",
       "gaps": "Nothing found says registration gives one number shared with tax or social security; the CAC runs a beneficial-ownership register, but nothing found says the register holds the beneficial owners of every company.",
-      "note": "Restaged on the rewritten rung 5 (Bill, 2026-10-25): beneficial owners of every company recorded, with question 3 shown by its own evidence; the held filings fall short of every company.",
-      "as_at": "2026-10-25"
+      "note": "Reassessed 2026-12-29: online registration is in service (NGA-003, NGA-005) but no number shared with tax or social security is shown, so 3. The 500,000 entities struck off for stale owner filings (NGA-006) do not show every company's owners recorded.",
+      "as_at": "2026-12-29"
     }
   ]
 }

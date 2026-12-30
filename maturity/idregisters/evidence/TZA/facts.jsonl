@@ -76,3 +76,6 @@
 {"n": 448, "slug": "2026-12-20-xaf-africabusiness-dpi-competitive-advantage", "facts": [], "systems": [], "note": "No register keyed on the ID number stated."}
 {"n": 449, "slug": "2026-12-21-tza-citizen-katambi-religious-oversight-sim-fraud-nida", "facts": [], "systems": [], "note": "No public register keyed on the ID number; SIM registration is not one."}
 {"n": 450, "slug": "2026-12-23-tza-sikonge-nida-village-registration", "facts": [], "systems": [], "note": "the drafter returned nothing for this country"}
+{"n": 453, "slug": "2026-12-28-tza-jamiiwezesha-jamii-jumuishi-social-welfare", "facts": [], "systems": [], "note": "No public register keyed on the ID number is stated."}
+{"n": 454, "slug": "2026-12-28-african-health-ai-will-succeed-through-workflow-not-demonstrations", "facts": [], "systems": [], "note": "Nothing on registers keyed on the national ID in Tanzania."}
+{"n": 456, "slug": "2026-12-29-tza-singida-suwasa-ewater-reregistration-nida", "facts": [], "systems": [{"system": "Suwasa eWATER customer registration", "country_label": "eWATER", "class": "other", "platform": "", "owner": "Singida water authority (Suwasa)", "tiers": ""}], "note": "A water utility's customer re-registration with the NIDA card is not one of the study's public registers, and the number is not said to be its key."}

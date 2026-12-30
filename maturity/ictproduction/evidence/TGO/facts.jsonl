@@ -2,3 +2,4 @@
 {"n": 7, "slug": "2026-10-21-nga-von-build-2026-shared-compute-ai-infrastructure", "facts": [], "systems": [], "note": "Document states nothing this study asks."}
 {"n": 9, "slug": "2026-10-08-world-development-indicators-selection-2026-11-10", "facts": [], "systems": [], "note": "WDI lines give goods-export shares, not ICT service exports over GDP or a plant.", "claims": {"wdi-0ad7278db9": "nothing: ICT goods exports not assessed", "wdi-d7fc01feb7": "nothing: high-tech manufactured exports not assessed"}}
 {"n": 11, "slug": "2026-11-21-tgo-bod-tpme-les-start-up-togolaises-peuvent-deposer-leur-logici", "facts": [], "systems": [], "note": "A software catalogue call; no ICT export figure and no equipment plant stated."}
+{"n": 13, "slug": "2026-11-23-tgo-togo-opens-software-platform-to-local-developers", "facts": [], "systems": [], "note": "A software catalogue call; no ICT service export figure or equipment plant."}

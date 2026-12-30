@@ -6,13 +6,13 @@
       "stage": "2",
       "cases": "underway",
       "filing": "",
-      "public": "",
+      "public": "open",
       "cap": "",
       "flags": "",
       "stage_sources": "SYC-003",
-      "gaps": "No source found since November 2023 says a court case management system is in service in any court. Lawyers file written submissions online through the e-Service Platform, which counts only once case management is shown in service.",
-      "note": "The Judiciary launched phase one of its e-Service Platform in November 2025, the first of a phased digital rollout (SYC-003), so an e-justice system is being built. Online filing (SYC-001) cannot count while no case management system is shown in service.",
-      "as_at": "2026-11-11"
+      "gaps": "No source found since November 2023 says a court case management system is in service in any court. Online filing and online judgments count only once case management is shown in service.",
+      "note": "The judiciary reports work in 2026 to put judgments online (SYC-004) and launched phase one of an e-Service Platform (SYC-003). No case management system is shown in service, so 2.",
+      "as_at": "2026-12-29"
     }
   ]
 }

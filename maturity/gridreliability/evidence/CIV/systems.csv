@@ -1,2 +1,4 @@
 iso3,system,country_label,class,platform,owner,tiers,sources
 CIV,"Temps moyen annuel de coupure (government, citing the energy minister, 2024)","29 hours a year in 2023, down from 47 hours in 2011 (duration, not a count of outages)",other,,"Ministere des Mines, du Petrole et de l'Energie",,2026-05-21-cote-divoire-coupures-electricite-politique-maillage-reseau-national
+CIV,CIE power grid,"Grid incident with power cuts, November 2026; no count",other,,CIE,,2026-11-23-civ-krakobit-internet-drop-power-outage
+CIV,nationwide power cuts reported by UNETEL,"3 nationwide blackouts in November 2026 (2, 14 and 23 November)",other,,,,2026-12-29-civ-unetel-power-cuts-telecom-disruption

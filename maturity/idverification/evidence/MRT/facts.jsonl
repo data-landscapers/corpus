@@ -22,3 +22,4 @@
 {"n": 60, "slug": "2025-12-18-worldbank-govtech-dataset-dec2025", "facts": [], "systems": [], "note": "Database line only; it states no system checking the ID.", "claims": {"gtmi-108aac9e38": "nothing: held as MRT-001"}}
 {"n": 62, "slug": "2026-11-06-dpi-map-2026-11-12", "facts": [], "systems": [], "note": "Database record only; both claims are a no.", "claims": {"dpimap-01ea381594": "nothing: a database's no", "dpimap-81980eb4b6": "nothing: a database's no"}}
 {"n": 64, "slug": "2025-12-18-ami-dgsn-wapis-62-mahatta-farliya-shurta-darak-jamarik", "facts": [], "systems": [], "note": "Police systems named; none checks people against the national ID."}
+{"n": 84, "slug": "2026-12-29-mauritanie-ministre-interieur-visite-agence-registre-populations", "facts": [], "systems": [], "note": "No service is said to check people against the national ID; border biometric identification is of visitors."}

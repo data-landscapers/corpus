@@ -15,3 +15,4 @@
 {"n": 63, "slug": "2026-12-17-ben-sbin-partial-outage", "facts": [], "systems": [{"system": "Starlink", "country_label": "Benin", "class": "satellite", "platform": "Starlink", "owner": "", "tiers": ""}], "note": "Lists Starlink with an estimated 1.8% share of users, but states nothing on licensing or sale."}
 {"n": 64, "slug": "2026-10-01-2026-iiag-scorecard-benin", "facts": [], "systems": [], "note": "Index scorecard: scores and ranks only, not recorded."}
 {"n": 65, "slug": "2026-12-23-ben-ecofin-fusion-moov-africa-sbin", "facts": [], "systems": [], "note": "The article says nothing about satellite internet."}
+{"n": 67, "slug": "2026-12-29-ben-maroc-telecom-merger-internet-assets", "facts": [], "systems": [], "note": "Nothing on satellite broadband."}

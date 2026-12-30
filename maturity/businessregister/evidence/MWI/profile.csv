@@ -1,4 +1,4 @@
 iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
-MWI,business,registration,coverage,inservice,2026-11-16,MWI-003;MWI-004;MWI-005,MWI-001=underway,
+MWI,business,registration,coverage,inservice,2026-11-16,MWI-003;MWI-004;MWI-005,MWI-006=underway;MWI-001=underway,
 MWI,business,shared,coverage,,,,,nothing found
-MWI,business,owners,coverage,,,,,nothing found
+MWI,business,owners,coverage,partial,2025-12-08,MWI-007,,

@@ -3,11 +3,11 @@ BEN,167,2026-06-08-ben-what-is-ai-regulation-in-benin,general,authority,constitu
 BWA,134,2025-08-13-orf-mehta-india-blueprint-africa-dpi,general,standing,in-force,2025-01,Data Protection Act,BWA-024,system,2026-11-21
 CIV,162,2025-02-03-civ-koaci-orange-bank-africa-oneci-convention-authentification,general,application,activity,2025-02-03,ARTICI,,"ruled: classed `authority`, not `general` (housekeeping 29); restates application `activity`, held as CIV-001",2026-10-23
 COD,113,2025-06-21-cod-activites-et-services-numeriques-en-rdc-l-arptc-lance-l-operation-d-id,general,authority,provided,2025-06-20,APD,,"ruled: classed `authority`, not `general` (housekeeping 29); restates authority `provided`, held as COD-014",2026-10-23
-DZA,242,2026-12-28-dza-mobiliscare-immunite-numerique,general,authority,constituted,2026-12-28,Personal data protection authority,DZA-061,source,2026-12-28
 EGY,296,2026-12-01-egy-ministry-trains-data-protection-officers-under-law-151-of-2020,general,authority,constituted,2026-11-30,Personal Data Protection Centre,EGY-018,system,2026-12-02
 EGY,297,2026-11-18-egy-egypt-data-protection-law-full-compliance-from-nov-2026,general,application,activity,2026-11-18,Personal Data Protection Centre,EGY-019,system,2026-12-02
 EGY,297,2026-11-18-egy-egypt-data-protection-law-full-compliance-from-nov-2026,general,authority,constituted,2026-11-18,Personal Data Protection Centre,EGY-018,system,2026-12-02
 EGY,363,2026-12-21-egy-giz-fedcoc-digital-trade-programme,general,authority,constituted,2026-12-21,Personal Data Protection Centre,EGY-018,system,2026-12-23
+EGY,383,2026-12-29-egy-36-claimed-breaches-72-hour-test,general,regulations,issued,2025-11-01,Decree No. 816 of 2025,EGY-017,system,2026-12-29
 ETH,247,2026-11-19-eth-ethiopian-airlines-shebamiles-breach,general,standing,in-force,2024-07,Personal Data Protection Proclamation,ETH-026,system,2026-11-22
 GHA,242,2026-10-22-gha-ghanaian-clinic-stored-patient-records-on-an-unassessed-syst,general,authority,constituted,2026-10-12,Data Protection Commission,,"ruled: classed `authority`, not `general` (housekeeping 29); restates authority `constituted`, held as GHA-047",2026-10-23
 GHA,243,2026-10-22-gha-ghanas-hospitals-are-adopting-ai-but-the-machines-were-never,general,application,activity,2026-10,Data Protection Commission,,"ruled: classed `authority`, not `general` (housekeeping 29); restates application `activity`, held as GHA-044",2026-10-23
@@ -53,6 +53,7 @@ KEN,805,2026-12-25-ken-court-cancels-odpc-cctv-award,general,regulations,issued,
 KEN,809,2026-12-23-ken-cbk-ai-mobile-money-account-rules,general,regulations,issued,2026-12-23,Regulations under the Data Protection Act,KEN-091,unrecovered,2026-12-25
 KEN,813,2026-12-26-privacy-violation-what-you-post-online-this-festive-season,general,application,applied,2023,Data Protection Act (2019),KEN-088,system,2026-12-27
 KEN,813,2026-12-26-privacy-violation-what-you-post-online-this-festive-season,general,standing,in-force,2026-12-26,Data Protection Act (2019),KEN-054,system,2026-12-27
+KEN,819,2026-12-29-kenya-us-health-framework-duale-appeal-submissions,general,authority,constituted,2026-12-29,Office of the Data Protection Commissioner,KEN-086,system,2026-12-29
 LBR,142,2026-11-02-lbr-concerns-mount-over-nir-us-52m-biometric-id-concession-jeopardizing-jo,general,standing,enacted,2026-03,Personal Data Protection and Privacy Act,LBR-139,source,2026-11-08
 MAR,139,2026-07-28-mar-morocco-s-answer-on-ai-election-content-the-prohibition-is-the-rule-th,general,application,activity,2026-07-28,CNDP communique on AI and personal data,,"ruled: classed `authority`, not `general` (housekeeping 29); restates application `activity`, held as MAR-006",2026-10-23
 MAR,139,2026-07-28-mar-morocco-s-answer-on-ai-election-content-the-prohibition-is-the-rule-th,general,authority,constituted,2026-07-28,CNDP,,"ruled: classed `authority`, not `general` (housekeeping 29); restates authority `constituted`, held as MAR-005",2026-10-23

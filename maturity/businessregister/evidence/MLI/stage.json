@@ -9,9 +9,9 @@
       "owners": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MLI-001;MLI-003",
-      "gaps": "No source found since October 2023 says firms can register online.",
-      "note": "Online pre-registration still ends in filing originals in person (MLI-002), and the register platform is not yet commissioned (MLI-003): stage 2, not 3.",
+      "stage_sources": "MLI-001;MLI-003;MLI-005",
+      "gaps": "No source found since October 2023 says firms in general can register online; API-Mali described an online platform for the diaspora in August 2024.",
+      "note": "API-Mali reported a diaspora platform in 2024 (MLI-006), but in January 2025 online filing was still a project (MLI-005) and in July 2026 originals were filed in person (MLI-002): stage 2, not 3.",
       "as_at": "2026-12-29"
     }
   ]

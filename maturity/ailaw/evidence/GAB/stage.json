@@ -8,10 +8,10 @@
       "reach": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "GAB-001;GAB-002",
+      "stage_sources": "GAB-002;GAB-005",
       "gaps": "No source found says a law on AI itself, applying across sectors, is in force.",
-      "note": "Counted from the four questions by study-ladder-ailaw.py.",
-      "as_at": "2026-12-20"
+      "note": "A law promulgated on 5 October 2026 ratified the social-network ordinance, with its deepfake ban and AI-labelling duty: a binding rule on one use of AI. The framework law on AI is still a draft, so not stage 4.",
+      "as_at": "2026-12-29"
     }
   ]
 }

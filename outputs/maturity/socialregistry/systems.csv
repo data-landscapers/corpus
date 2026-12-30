@@ -65,6 +65,7 @@ COM,Registre social unique (RSU),Comoros,social,,Direction generale de la protec
 COM,Registre social unique (RSU),Comoros,social,,Government of Comoros / PFSS-RRC,,2026-11-09-com-le-gouvernement-comorien-et-la-banque-mondiale-renforcent-leur-partena
 COM,Registre social unique (RSU),Comoros,social,,PFSS-RRC,,2026-09-23-com-programme-de-transferts-monetaires-sociaux-msaanda-23-483-menages-vuln
 COM,Registre social unique (RSU),Comoros,social,,"Projet Mayendeleyo (PFSS-RRC), Ministry of Health and Social Protection",,2026-12-24-com-registre-social-unique-ngazidja
+COM,Registre social unique (RSU),Comoros,social,"KoBoToolbox, ODK Collect",,,2026-12-29-com-registre-social-unique-enqueteurs-anjouan
 CPV,Cadastro Social Unico,Cadastro Social Unico,social,,Government of Cabo Verde,,2026-09-10-cpv-governo-onu-alinhamento-cadastro-social-unico
 CPV,Cadastro Social Unico (CSU),Cabo Verde,social,,Governo de Cabo Verde,municipal CSU services,2026-06-17-cabo-verde-apelo-registo-csu-zonas-climaticamente-vulneraveis
 CPV,Cadastro Social Único (CSU),Cabo Verde,social,,"Ministry of Family, Inclusion and Social Development",,2024-02-20-cpv-governo-csu-mecanismo-reclamacoes-16-programas
@@ -227,6 +228,7 @@ SEN,Registre national unique (RNU),Senegal,social,,"Ministere de la Famille, de 
 SEN,Registre national unique (RNU),Senegal,social,,Government of Senegal,,2026-06-22-sen-protection-sociale-le-gouvernement-accelere-la-reforme-du-registre-nat
 SEN,national registry of poor households,Registre national des ménages pauvres,social,,"Government of Senegal, with ANSD",,2026-11-11-xaf-gpsdd-statcom-10-nso-leadership
 SEN,Registre national unique (RNU),SEN,social,,,,2026-12-24-sen-rapport-commission-projet-de-loi-35-2026-protection-sociale
+SEN,digitised farm input distribution,digitalisation de la distribution des intrants,other,,Ministry of Agriculture,,2026-12-29-sen-deputes-digitalisation-distribution-intrants
 SLE,Social Protection Registry for Integrated National Targeting (SPRINT),Sierra Leone,social,,National Commission for Social Action (NaCSA),,2026-05-08-sierra-leone-nacsa-statistics-sl-amended-mou-sprint
 SOM,Unified Social Registry,Somalia,social,,Ministry of Labor and Social Affairs,,2026-05-13-somalia-boost-you-additional-financing-project-paper
 SOM,Unified Social Registry,Somalia,social,,Ministry of Labor and Social Affairs,,2025-10-28-somalia-boost-you-approval-worldbank-press-release
@@ -275,6 +277,8 @@ TUN,Registre national de l'identifiant de santé,Tunisia,other,,,,2026-08-15-tun
 TUN,AMEN Social database,Tunisia,social,,Ministry of Social Affairs,,2021-01-01-tun-cres-identification-menages-pauvres-ciblage
 TZA,Unified Registry of Beneficiaries (URB),Tanzania,social,"internet and mobile applications, open API",TASAF,,2022-08-19-tza-nrd-unified-registry-of-beneficiaries
 TZA,Jamii Wezeshi,Tanzania,other,digital platform,"Ministry of Community Development, Gender, Women and Special Groups",,2026-10-29-tza-digital-driver-identification-in-tanzania
+TZA,JamiiWezesha and Jamii Jumuishi,"JamiiWezesha, Jamii Jumuishi",other,,"Ministry of Community Development, Gender, Women and Special Groups",,2026-12-28-tza-jamiiwezesha-jamii-jumuishi-social-welfare
+TZA,JamiiWezesha,JamiiWezesha,other,,"Ministry of Community Development, Gender, Women and Special Groups",,2026-11-24-tza-watoa-huduma-za-malazi-chakula-na-utalii-wajengewa-uwezo-wa-kutumia-mi
 UGA,Karamoja Social Registry,Uganda,social,,,,2026-01-01-wfp-uganda-annual-country-report-2025
 UGA,National Single Registry,Uganda,social,,Office of the Prime Minister,,2026-01-01-wfp-uganda-annual-country-report-2025
 UGA,National Social Registry,Uganda,social,,"Ministry of Gender, Labour and Social Development",,2026-01-01-mofped-public-investment-plan-fy2026-27

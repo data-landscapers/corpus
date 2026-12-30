@@ -33,6 +33,7 @@ BDI,2026-11-18-bdi-digitalbusiness-nouveau-systeme-integre-gestion-finances-publ
 BDI,2026-11-24-xaf-cphia-2026-opens-with-focus-on-health-sovereignty-and-action,,2026-11-25
 BDI,2026-12-02-bdi-hauge-cash-hose-rejoint-dautres-operateurs-dans-le-paiement-electroniq,,2026-12-05
 BDI,2026-12-16-bdi-setic-local-government-websites,,2026-12-17
+BDI,2026-12-29-gitega-fin-de-la-course-vers-les-stations-service-igitoro-pass,,2026-12-29
 BEN,2021-10-05-numerique-gouv-bj-assi-prscg-formation,,2026-10-19
 BEN,2023-11-09-ben-banouto-gouvernement-reponse-nomination-dg-anip,,2026-11-08
 BEN,2023-11-29-ega-benin-staying-on-top-of-digital-transformation,,2026-11-21
@@ -300,6 +301,7 @@ CPV,2025-04-27-cpv-expressodasilhas-lusa-techpark-mindelo-data-center-recuperaca
 CPV,2025-04-30-soff-cabo-verde-soff-investment-phase-annual-report-2024,,2026-11-07
 CPV,2025-05-31-bruno-castro-visionware-ciberseguranca-techpark-expressodasilhas,,2026-10-19
 CPV,2025-06-05-cpv-bo-resolucao-45-2025-microsoft-ddp,,2026-10-19
+CPV,2025-07-23-cpv-plataforma-empresa-online-uma-nova-era-de-servicos-publicos-para-as-em,,2026-12-29
 CPV,2025-07-25-cpv-projecto-coop4int-nosi-apresenta-plataforma-integrado-de-registro-de-a,,2026-11-28
 CPV,2025-08-13-orf-mehta-india-blueprint-africa-dpi,,2026-11-21
 CPV,2025-10-06-cpv-nosi-garante-total-flexibilidade-negocial-junto-das-camaras-municipais,,2026-10-19
@@ -891,6 +893,7 @@ MRT,2026-10-01-mrt-table-ronde-avec-le-secteur-prive-note-conceptuelle-preparati
 MRT,2026-11-12-mrt-wearetech-cybastion-mou-cybersecurity-training,,2026-11-13
 MRT,2026-11-26-mrt-tashghil-employment-agency-launches-ai-job-platforms,,2026-11-28
 MRT,2026-12-01-mrt-nouakchott-un-atelier-pour-b-tir-les-politiques-d-intelligence-artific,,2026-12-03
+MRT,2026-12-29-mauritanie-ministre-interieur-visite-agence-registre-populations,,2026-12-29
 MUS,2024-01-01 eKYC Steps for Mauritian Citizen (SIM Re-Registration),,2026-10-19
 MUS,2024-01-01-mus-cisd-application-development-unit,,2026-10-19
 MUS,2024-01-01-mus-data-protection-commissioner-interview-bdo-newsletter-2024,,2026-11-11
@@ -1089,8 +1092,10 @@ NGA,2026-12-23-nga-undp-ai-infrastructure-lessons-lagos,,2026-12-25
 NGA,2026-12-24-blaaiz-acquires-knit-stablecoin-payments,,2026-12-25
 NGA,2026-12-24-nga-nccide-phone-theft-fake-websites,,2026-12-25
 NGA,2026-12-25-nga-galaxy-backbone-hosts-nitda-director-general-to-assess-data-localisation-readiness-in,,2026-12-27
+NGA,2026-12-27-nga-data-localisation-digital-realty-equinix-mtn-others-assure-cbn-of-read,,2026-12-29
 NGA,2026-12-28-africas-ai-data-economy-is-being-built-before-africa-owns-it,,2026-12-28
 NGA,2026-12-28-nga-fifteen-cloud-providers-coalition-localisation,,2026-12-28
+NGA,2026-12-28-nga-ogun-tech-stakeholders-reject-political-appointments-demand-ict-minist,,2026-12-29
 NGA,2026-12-28-nigeria-data-centres-form-coalition-before-cbn-deadline,,2026-12-28
 RWA,2012-03-12-rwanda-ict-procurement-ministerial-instructions-2012,,2026-10-19
 RWA,"2019-10-01 E-Government Systems Interoperability Challenges - Public Sector in Rwanda (Mugumya, MSc thesis)",,2026-10-19
@@ -1360,6 +1365,7 @@ TCD,2026-10-01-tcd-visasnews-e-visa-platform-momentum,,2026-11-13
 TCD,2026-10-20-xwa-benin-ghana-and-rwanda-take-major-step-towards-africas-single-digital,,2026-10-21
 TCD,2026-11-10-tcd-tchad-rwanda-renforcer-le-partenariat-pour-la-transformation-numerique,,2026-11-28
 TCD,2026-11-17-tcd-la-sonemic-offre-du-materiel-informatique,,2026-11-21
+TCD,2026-12-01-tcd-toutes-les-actualites-anie-tchad,,2026-12-29
 TCD,2026-12-04-xaf-who-governs-ai-in-africa,,2026-12-07
 TCD,2026-12-15-tchad-le-minist-re-des-t-l-communications-quipe-la-dgcmp-en-mat-riel-informatiqu,,2026-12-17
 TCD,2026-12-18-tcd-tchad-le-guichet-unique-digital-pour-la-cr-ation-d-entreprise-officiel,,2026-12-20
@@ -1763,7 +1769,10 @@ ZMB,2026-12-23-nga-undp-ai-infrastructure-lessons-lagos,,2026-12-25
 ZMB,2026-12-24-zmb-csm-tech-electronic-auction-platform-broadband,,2026-12-25
 ZMB,2026-12-26-zmb-hackers-hijack-govt-websites,,2026-12-27
 ZMB,2026-12-27-zmb-auditor-general-had-flagged-cyber-weakness,,2026-12-27
+ZMB,2026-12-28-zmb-maravipost-zcsa-tracking-hackers,,2026-12-29
 ZMB,2026-12-28-zmb-zcsa-restores-10-government-websites,,2026-12-28
+ZMB,2026-12-29-zmb-central-province-ai-use-directive,,2026-12-29
+ZMB,2026-12-29-zmb-zcsa-ip-addresses-vpn-wordpress,,2026-12-29
 ZWE,2024-01-01-enterprise-architecture-modelling-zimbabwe,,2026-10-19
 ZWE,2024-03-14-zwe-zrp-support-sections-ict-directorate,,2026-10-19
 ZWE,2025-04-15-zwe-zim-unveils-indigenous-higher-education-system,,2026-11-28

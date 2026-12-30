@@ -4,3 +4,4 @@
 {"n": 6, "slug": "2026-08-05-risa-data-center-and-cloud-services-directives", "facts": [], "systems": [], "note": "Design standard (passages only) with no in-service data centre named and no supply, PUE or water statement for one; the document has no issue date."}
 {"n": 10, "slug": "2026-10-28-talent-pipelines-versus-compute-limits-inside-rwanda-s-ai-skills-agree", "facts": [], "systems": [], "note": "Power figures are continent-wide; no Rwandan data centre named."}
 {"n": 11, "slug": "2026-10-08-world-development-indicators-selection-2026-11-10", "facts": [], "systems": [], "note": "A national renewable-share figure; no aspect of this study holds it.", "claims": {"wdi-8870cfcf56": "nothing: national renewable share, not assessed"}}
+{"n": 15, "slug": "2026-12-23-nga-undp-ai-infrastructure-lessons-lagos", "facts": [], "systems": [], "note": "No data centre power or water stated."}

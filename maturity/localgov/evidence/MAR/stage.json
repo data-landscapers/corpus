@@ -6,14 +6,15 @@
       "stage": "3",
       "governance": "owner:ministry;finance:donor",
       "use": "systems",
-      "connected": "none",
-      "last12": "",
+      "connected": "institutional",
+      "last12": "regressing",
       "authorities": "equipped:60.9%",
       "cap": "",
-      "flags": "",
-      "stage_sources": "MAR-001;MAR-002;MAR-006;MAR-010;MAR-015",
-      "gaps": "No fact states a connection provided to the commune office: MAR-001 and MAR-006 name the platforms and say outright that the municipalities' connection is not stated, and the only fact on the connection (MAR-015, 2016, a belief with no statistics, about civil registry offices) is `none`, which disagrees with the systems use reported in 2025 and 2026. The authorities facts disagree too: 969 of 1,590 is a deployment of GIR-CT across all tiers in 2020, and the newer figures (over 91, 59 of 97, more than 100) are counts within programmes with no national total of communes. No plan with a period has been found, and no dated event falls in the twelve months.",
-      "note": "Municipalities work in national systems past any pilot and outside the capital (Rokhas in over 91, the revenue system in more than 100), which reaches stage 3 under the study's rule on work in a national system. No fact states how the offices are connected, and no share of communes with its total is given, so no rung above 3 is reached. Restaged from 2 by the parent at L5, for consistency across cells."
+      "flags": "regressing",
+      "stage_sources": "MAR-001;MAR-002;MAR-006;MAR-010;MAR-025",
+      "gaps": "A connection provided to the office is stated only for Casablanca's districts, which Casablanca's city council supplied and suspended in December 2026. No share or count of communes connected, against the national total, has been found: 969 of 1,590 is a deployment of GIR-CT across all tiers in 2020, and the newer figures are counts within programmes. No plan with a period has been found.",
+      "note": "Municipalities work in national systems past any pilot and outside the capital (MAR-001, MAR-002, MAR-006), which reaches stage 3; one city's connection does not show more than half of communes connected, so not 4. Casablanca's suspension of district internet against hackers (MAR-025, MAR-026) is flagged regressing.",
+      "as_at": "2026-12-29"
     }
   ]
 }

@@ -50,3 +50,4 @@
 {"n": 81, "slug": "2025-09-01-gha-saga-over-rti-millions-paid-as-penalty", "facts": [], "systems": [], "note": "Nothing on local government revenue records."}
 {"n": 82, "slug": "2026-12-08-gha-ohlgs-pilots-digital-staff-management-system", "facts": [], "systems": [], "note": "A human resource system; no revenue record of payers or payments is mentioned."}
 {"n": 87, "slug": "2026-12-21-gha-data-protection-commission-128-growth-registrations", "facts": [], "systems": [], "note": "Nothing on local government revenue records."}
+{"n": 96, "slug": "2026-12-29-gha-property-rate-cashless-2027", "facts": [], "systems": [{"system": "approved electronic property rate payment platforms", "country_label": "Ghana", "class": "web", "platform": "", "owner": "Metropolitan, Municipal and District Assemblies", "tiers": "local"}], "note": "A payment channel only, not yet in use; no local record of payers and payments stated."}

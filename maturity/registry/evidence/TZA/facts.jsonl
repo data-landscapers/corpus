@@ -83,3 +83,7 @@
 {"n": 166, "slug": "2026-12-17-tza-digital4tanzania-twinning-and-the-governments-of-tanzania-and-zanzibar", "facts": [], "systems": [{"system": "ZCSRA digital civil registration", "country_label": "Tanzania (Zanzibar)", "class": "civil", "platform": "", "owner": "Zanzibar Civil Status Registration Agency", "tiers": ""}], "note": "Zanzibar's agency runs digital civil registration, but the document does not say entry is made at local offices, and Zanzibar holds a minority of the population."}
 {"n": 173, "slug": "2026-10-01-2026-iiag-scorecard-tanzania", "facts": [], "systems": [], "note": "Civil Registration appears only as an index score; no local office entry stated"}
 {"n": 174, "slug": "2026-12-23-tza-sikonge-nida-village-registration", "facts": [], "systems": [], "note": "the drafter returned nothing for this country"}
+{"n": 175, "slug": "2026-12-28-tza-jamiiwezesha-jamii-jumuishi-social-welfare", "facts": [], "systems": [], "note": "Nothing on digital entry at registration offices."}
+{"n": 176, "slug": "2026-11-24-tza-watoa-huduma-za-malazi-chakula-na-utalii-wajengewa-uwezo-wa-kutumia-mi", "facts": [], "systems": [], "note": "Nothing on digital entry at civil registration offices."}
+{"n": 177, "slug": "2026-10-29-tza-digital-driver-identification-in-tanzania", "facts": [], "systems": [], "note": "Nothing on digital entry at civil registration offices."}
+{"n": 178, "slug": "2026-01-01-tza-10035410-bpra-zanzibar-business-registration-system", "facts": [], "systems": [], "note": "Nothing on civil registration offices."}

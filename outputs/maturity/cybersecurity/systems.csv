@@ -675,6 +675,7 @@ MUS,Computer Emergency Response Team of Mauritius (CERT-MU),Computer Emergency R
 MUS,CERT-MU,CERT-MU,response,,,,2026-12-18-mus-deenoo-digital-evidence-child-protection
 MUS,CERT-MU,CERT-MU,response,,"Ministry of Information Technology, Communication and Innovation",,2026-12-23-mus-communique-preparedness-cyber-threats
 MUS,National Cybersecurity Committee,National Cybersecurity Committee,response,,"Ministry of Information Technology, Communication and Innovation",,2026-12-23-mus-communique-preparedness-cyber-threats
+MUS,National Cybersecurity Committee,National Cybersecurity Committee,other,,,,2026-12-29-mus-cim-finance-data-extraction-outsourcing
 MWI,Malawi Computer Emergency Response Team (MwCERT),MwCERT,response,,MACRA,,2026-03-26-world-bank-cybersecurity-data-protection-support-techafricanews
 MWI,Malawi CERT (MCERT),Malawi CERT,response,,Malawi Communications Regulatory Authority,,2016-11-04-malawi-electronic-transactions-and-cyber-security-act
 MWI,Malawi national CIRT,Malawi national CIRT,response,,,,2018-09-13-sadc-media-statement-cybersecurity-workshop-cyber-drill
@@ -1016,6 +1017,8 @@ ZMB,Zambia Cyber Security Agency,Zambia Cyber Security Agency (ZCSA),response,,,
 ZMB,Zambia Cyber Security Agency (ZCSA),Zambia Cyber Security Agency,response,,government,national,2026-12-27-zmb-auditor-general-had-flagged-cyber-weakness
 ZMB,Zambia Cyber Security Agency (ZCSA),Zambia Cyber Security Agency,response,,government,national,2026-12-26-zmb-zcsa-confirms-government-websites-breached
 ZMB,Zambia Cyber Security Agency,Zambia Cyber Security Agency (ZCSA),response,,government,,2026-12-28-zmb-zcsa-restores-10-government-websites
+ZMB,Zambia Cyber Security Agency,Zambia Cyber Security Agency (ZCSA),response,,government,,2026-12-29-zmb-zcsa-ip-addresses-vpn-wordpress
+ZMB,Zambia Cyber Security Agency,Zambia Cyber Security Agency,response,,government,,2026-12-28-zmb-maravipost-zcsa-tracking-hackers
 ZWE,National CIRT (ITU project 9ZIM17008),Zimbabwe national CIRT at POTRAZ,response,,POTRAZ,,2026-08-08-itu-project-9zim17008-zimbabwe-national-cirt-establishment
 ZWE,National Cybersecurity Authority of Zimbabwe (proposed),National Cybersecurity Authority,response,,Ministry of ICT,,2026-07-02-zimbabwe-cybersecurity-authority-strategy-finalising
 ZWE,"National Cyber Incident Response Team (CIRT), to be operationalised within 12 months",National CIRT,response,,,,2026-07-02-zimbabwe-cybersecurity-authority-strategy-finalising
