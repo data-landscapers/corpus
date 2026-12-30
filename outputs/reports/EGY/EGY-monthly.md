@@ -3,9 +3,9 @@ title: Egypt — News, Nov – Dec 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 place: EGY
-ledger_rows: 202
+ledger_rows: 206
 not_held: 26
-record: f61e93798a65
+record: 1077e8878c9e
 ---
 
 # News, Nov – Dec 2026
@@ -730,6 +730,20 @@ Egypt's statistics agency CAPMAS won the post of third vice-chair of the bureau 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Egypt-Bahrain memorandum on ICT and postal services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bahrain, Egypt sign two agreements in ICT and Islamic finance, seek to double $315 million bilateral trade](https://economymiddleeast.com/news/bahrain-egypt-sign-two-agreements-in-ict-and-islamic-finance-seek-to-double-315-million-bilateral-trade/)** — Economy Middle East, 28 December 2026
+
+MoU spans AI, skills and data centres; Bareedi registered digital mail declared operational.
+
+</div>
+
+</div>
+
 ### Standards
 
 <div class="monthly-story" markdown="1">
@@ -1371,6 +1385,20 @@ HSBC reported on 21 December 2026 that Egypt has US$3.1 billion in digital and A
 **[Microsoft’s regional boss asks the central bank to speed up data classification so banks can use the cloud](https://enterpriseam.com/egypt/2026/12/22/microsofts-regional-boss-asks-the-central-bank-to-speed-up-data-classification-so-banks-can-use-the-cloud/)** — EnterpriseAM Egypt, 22 December 2026
 
 Microsoft's regional general manager asked Egypt's central bank in December 2026 to speed up deciding which bank data may be stored in the cloud. She said banks need the technology to stay competitive.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NEOIX and DAI Infrastruktur data-centre complex, near Cairo</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UK-German consortium plans $14 billion data centre complex in Egypt with 2,000 MW capacity](https://ictbusiness.org/en/uk-german-consortium-plans-14-billion-data-centre-complex-in-egypt-with-2000-mw/)** — ICT Business, 29 December 2026
+
+NEOIX and DAI Infrastruktur plan near Cairo: 250 MW first phase at USD 1.92bn, 2,000 MW in all.
 
 </div>
 
@@ -2402,6 +2430,20 @@ Egypt's Public Prosecution is to send traffic clearance certificates electronica
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Bareedi registered digital mail platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Bahrain, Egypt sign two agreements in ICT and Islamic finance, seek to double $315 million bilateral trade](https://economymiddleeast.com/news/bahrain-egypt-sign-two-agreements-in-ict-and-islamic-finance-seek-to-double-315-million-bilateral-trade/)** — Economy Middle East, 28 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Local development and environment ministry electronic portal</p>
 
 <div class="bulletin-item" markdown="1">
@@ -3397,8 +3439,26 @@ Egyptian National Railways opened online and app booking in December 2026 to pas
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
+<a href="#national-statistics">National statistics</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geospatial-data">Geospatial data</a>
 </nav>
+
+### National statistics
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Statistics agency release programme and publication calendar</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الإحصاء يصدر العدد السابع عشر بعد المائة من الكتاب الإحصائي السنوي 2026](https://capmas.gov.eg/mediaLanding/news/13594)** — CAPMAS, 30 December 2026
+
+117th edition: official economic, social and environmental time series to governorate level, online 30 Dec 2026.
+
+</div>
+
+</div>
 
 ### Geospatial data
 
