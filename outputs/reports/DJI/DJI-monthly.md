@@ -1,11 +1,11 @@
 ---
 title: Djibouti — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: DJI
-ledger_rows: 50
+ledger_rows: 52
 not_held: 9
-record: a72163028637
+record: 3bdf74bf82a3
 ---
 
 # News, Nov – Dec 2026
@@ -566,6 +566,20 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Computerised patient record at the university hospital (CHU)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le chef de l’Etat préside les travaux de la 19e et ultime séance du Conseil des ministres de l'année 2026](https://adi.dj/public/index.php/article/139253)** — Agence Djiboutienne d’Information, 29 December 2026
+
+2027 public-body budgets list a hospital e-patient record, a university supercomputer and CNSS system upgrades.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -784,6 +798,8 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
 <a href="#training-and-skills">Training and skills</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#research-institutions">Research institutions</a>
 </nav>
 
 ### Training and skills
@@ -825,6 +841,22 @@ Summarised under [Training and skills](#training-and-skills).
 **[Transformation numérique : E-Skills entre dans sa phase opérationnelle](https://www.lanation.dj/transformation-numerique-e-skills-entre-dans-sa-phase-operationnelle/)** — La Nation, 8 December 2026
 
 The steering committee of Djibouti's E-Skills project met for the first time on 6 December 2026 as it moves into implementation. The European Union is funding it with €7 million over 2025-2029. Plans include a free coding centre based on the 42 model, to be fitted out in 2027.
+
+</div>
+
+</div>
+
+### Research institutions
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">University of Djibouti supercomputer</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Le chef de l’Etat préside les travaux de la 19e et ultime séance du Conseil des ministres de l'année 2026](https://adi.dj/public/index.php/article/139253)** — Agence Djiboutienne d’Information, 29 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
 
 </div>
 
