@@ -3,9 +3,9 @@ title: Malawi — News, Nov – Dec 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 place: MWI
-ledger_rows: 87
+ledger_rows: 92
 not_held: 26
-record: 08ca97ea6d3e
+record: 972d4813fcb1
 ---
 
 # News, Nov – Dec 2026
@@ -247,6 +247,20 @@ CSM Technologies announced on 1 December 2026 two Malawi government contracts wo
 **[World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa](https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa)** — World Bank Group, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
 The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health care programme starting in ten states. Uganda's first phase of US$410 million includes digitising medical supply chains.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">China-Malawi 300 million yuan agreement, 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Yearender: Malawi-China cooperation advances infrastructure, health and trade in 2026](https://eng.yidaiyilu.gov.cn/p/0QEH4I3R.html)** — Xinhua (Belt and Road Portal), 29 December 2026
+
+Yearender dates a 300m yuan China package for infrastructure and government digitalisation to February 2026.
 
 </div>
 
@@ -590,6 +604,20 @@ Malawi betting firm Elephant Bet is in talks with the National Registration Bure
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Malawi–Mozambique electronic border pass</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Malawi Immigration Chief Admits Passport Backlog Will Run Into 2027](https://allafrica.com/stories/202612290041.html)** — AllAfrica (Nyasa Times), 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a>
+
+Passport backlog target slips to December 2027; migration data system still not at all 14 formations.
+
+</div>
+
+</div>
+
 ### Digital Payments and Fintech
 
 <div class="monthly-story" markdown="1">
@@ -914,6 +942,28 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Migration Information and Data Analysis System (MIDAS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Immigration promises better services in 2027](https://malawi24.com/2026/12/28/immigration-promises-better-services-in-2027/)** — Malawi24, 28 December 2026
+
+Malawi's immigration chief has pledged to end passport queues by the end of 2027. The supplier contract covers about 100,000 booklets a year. He said it is too small for the backlog and is under review.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Malawi Immigration Chief Admits Passport Backlog Will Run Into 2027](https://allafrica.com/stories/202612290041.html)** — AllAfrica (Nyasa Times), 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a>
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -1062,11 +1112,19 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 <p class="monthly-story__name">New passport issuance system</p>
 
-<div class="bulletin-item" markdown="1">
+<div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[Immigration promises better services in 2027](https://malawi24.com/2026/12/28/immigration-promises-better-services-in-2027/)** — Malawi24, 28 December 2026
 
-Malawi's immigration chief has pledged to end passport queues by the end of 2027. The supplier contract covers about 100,000 booklets a year. He said it is too small for the backlog and is under review.
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Malawi Immigration Chief Admits Passport Backlog Will Run Into 2027](https://allafrica.com/stories/202612290041.html)** — AllAfrica (Nyasa Times), 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a>
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 </div>
 
@@ -1373,6 +1431,34 @@ Refugees International reviews a UNHCR pilot of parametric drought insurance for
 **[MBC goes mobile with MBC Plus, but Namalomba says most Malawians are still offline](https://nyasatimes.com/mbc-goes-mobile-with-mbc-plus-but-namalomba-says-most-malawians-are-still-offline/)** — Nyasa Times, 5 December 2026
 
 The Malawi Broadcasting Corporation launched the MBC Plus mobile app in Blantyre on 4 December 2026. It carries MBC television and radio. The information minister said only 30% of Malawians have smartphones and 12% have internet access, so the app reaches a small share of the population.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mkhonde Digital village savings application</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Student develops village bank app](https://times.mw/student-develops-village-bank-app/)** — The Times Group, 28 December 2026
+
+Student-built web app keeps village savings groups' records, with offline payment capture and second-person approval.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ombudsman</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Student develops village bank app](https://times.mw/student-develops-village-bank-app/)** — The Times Group, 28 December 2026
+
+Summarised under [Access to services](#access-to-services).
 
 </div>
 

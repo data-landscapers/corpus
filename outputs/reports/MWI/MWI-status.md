@@ -1,12 +1,12 @@
 ---
 title: Malawi: status report
-compiled: 2026-12-29
+compiled: 2026-12-30
 place: MWI
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 8
-sources_cited: 322
+sources_cited: 324
 sections_written: 39
 not_established: 0
 acquire_lines: 44
@@ -111,7 +111,7 @@ The World Bank is the largest financier on the record to December 2026, with fiv
 
 In 2018 China Eximbank was reported to finance [the National Fibre Backbone Project](https://www.ecofinagency.com/telecom/1811-35880-malawi-to-secure-23-mln-loan-from-china-for-fiber-optic-backbone-project) and [its second phase](https://web.archive.org/web/20180727220428/http://africa.chinadaily.com.cn:80/weekly/2018-07/13/content_36567490.htm). [China Construction Bank finances the Last Mile Connectivity for Rural Areas and National Data Centre project](https://web.archive.org/web/20180727220428/http://africa.chinadaily.com.cn:80/weekly/2018-07/13/content_36567490.htm).
 
-[Germany's BMZ has an active EUR 28.35 million grant to 2028](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=DE-1-202120830) for public financial management, the systems' share not stated. [The EU has committed EUR 2 million](https://d-portal.org/ctrack.html#view=act&aid=XI-IATI-EC_INTPA-2024-PC-37646) and [UNDP US$5.6 million](https://open.undp.org/projects/01002150) to Inclusive Digital Transformation for Malawi over 2024-2028.
+[Germany's BMZ has an active EUR 28.35 million grant to 2028](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=DE-1-202120830) for public financial management, systems' share unstated. [The EU has committed EUR 2 million](https://d-portal.org/ctrack.html#view=act&aid=XI-IATI-EC_INTPA-2024-PC-37646) and [UNDP US$5.6 million](https://open.undp.org/projects/01002150) to Inclusive Digital Transformation for Malawi over 2024-2028.
 ## ICT Infrastructure
 
 ### Connectivity
@@ -223,7 +223,7 @@ In 2025 [the social insurance system neither used the national identity number n
 
 The Department of E-Government [is onboarding 25 e-services across ministries, departments and agencies onto the single portal](https://itweb.africa/article/malawi-integrates-immigration-e-services/Olx4z7kaxp3q56km) (July 2026). It [adds immigration alongside the revenue authority and the National Registration Bureau](https://itweb.africa/article/malawi-integrates-immigration-e-services/Olx4z7kaxp3q56km). That puts [immigration transactions on the same locally hosted national stack as the rest](https://itweb.africa/article/malawi-integrates-immigration-e-services/Olx4z7kaxp3q56km). Malawi [scored 0.3753 on the UN E-Government Development Index in 2024](https://publicadministration.un.org/egovkb/en-us/Data/Country-Information/id/102-Malawi).
 
-In 2025 there was [neither an online social protection or benefits portal nor a government jobs and employment portal](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). The index also recorded [no government citizen participation platform or feedback and grievance channel](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). A [2024 e-court pilot links a small number of court, prison and police sites for remote bail hearings](https://www.judiciary.mw/sites/default/files/2024-04/E-COURT%20LAUNCH.pdf). A [real-time constituency development fund dashboard was launched on 31 July 2026](https://www.nyasatimes.com/ben-phiri-unveils-malawis-real-time-cdf-dashboard-as-minister-flags-erosion-of-trust-risk-in-councils/). In July 2026 [passport printing resumed in Mangochi, with SMS notification, an online portal and WhatsApp integration all deferred until the new system stabilises](https://malawi24.com/2026/07/21/mp-demands-passport-queue-reform/). [In December 2026 the immigration department was still clearing applications dating back to 2023](https://malawi24.com/2026/12/18/immigration-tackles-three-year-passport-backlog/). [Its director general said the supply contract, for about 100,000 booklets a year, was too small and under review](https://malawi24.com/2026/12/28/immigration-promises-better-services-in-2027/). [A pilot of passport services with biometric capture at the Johannesburg consulate awaited operation after a Standard Bank payment gateway was completed](https://malawi24.com/2026/12/18/immigration-tackles-three-year-passport-backlog/). [The consulate suspended passport services from 30 December 2026 to 10 January 2027 to install a new system](https://malawi24.com/2026/12/29/malawians-face-passport-disruption/).
+In 2025 there was [neither an online social protection or benefits portal nor a government jobs and employment portal](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). The index also recorded [no government citizen participation platform or feedback and grievance channel](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). A [2024 e-court pilot links a small number of court, prison and police sites for remote bail hearings](https://www.judiciary.mw/sites/default/files/2024-04/E-COURT%20LAUNCH.pdf). A [real-time constituency development fund dashboard was launched on 31 July 2026](https://www.nyasatimes.com/ben-phiri-unveils-malawis-real-time-cdf-dashboard-as-minister-flags-erosion-of-trust-risk-in-councils/). In July 2026 [passport printing resumed in Mangochi, with SMS notification, an online portal and WhatsApp integration all deferred until the new system stabilises](https://malawi24.com/2026/07/21/mp-demands-passport-queue-reform/). [In December 2026 the immigration department moved its target for clearing the passport backlog to December 2027](https://allafrica.com/stories/202612290041.html). [The earlier deadline was 30 April 2026 for half of over 260,000 applications](https://allafrica.com/stories/202612290041.html). [Its supply contract, about 100,000 booklets a year, is under review](https://malawi24.com/2026/12/28/immigration-promises-better-services-in-2027/). [A pilot of passport services with biometric capture at the Johannesburg consulate awaited operation](https://malawi24.com/2026/12/18/immigration-tackles-three-year-passport-backlog/). [The consulate suspended passport services from 30 December 2026 to 10 January 2027 to install a new system](https://malawi24.com/2026/12/29/malawians-face-passport-disruption/).
 
 ## Digitalisation
 
@@ -386,6 +386,8 @@ In July 2026 [the Defence Minister told a People's Liberation Army anniversary e
 
 <!-- derived -->
 Chinese state lenders are the second-largest source of finance for Malawi's digital estate, behind the World Bank and ahead of every other financier, across three commitments.
+
+In February 2026 [China and Malawi signed an agreement for 300 million yuan, about US$45 million, for infrastructure and government digitalisation](https://eng.yidaiyilu.gov.cn/p/0QEH4I3R.html). [New grants make up 100 million yuan, and 200 million comes from financing already committed](https://eng.yidaiyilu.gov.cn/p/0QEH4I3R.html) (February 2026). [Extending the M1 road to Kamuzu International Airport is a key priority](https://eng.yidaiyilu.gov.cn/p/0QEH4I3R.html). No digital project under it has been named.
 
 [In June 2026 the ICT Minister presented a proposed four-year roadmap with Huawei](https://malawi24.com/2026/06/09/malawi-eyes-wider-digital-access-in-180m-huawei-ict-deal/). [It covers a one-stop digital-government portal for passports, business registration and tax](https://malawi24.com/2026/06/09/malawi-eyes-wider-digital-access-in-180m-huawei-ict-deal/). [It also covers a 28-district ring-protected network to carry the Boma Lathu platform](https://malawi24.com/2026/06/09/malawi-eyes-wider-digital-access-in-180m-huawei-ict-deal/). Its funding terms have not been published.
 
