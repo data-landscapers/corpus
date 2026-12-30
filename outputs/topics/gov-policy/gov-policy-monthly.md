@@ -3,8 +3,8 @@ title: Strategies, plans and policies — News, November – December 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 subject: gov.policy
-places: DZA; AGO; BEN; BWA; CMR; COM; COG; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 110cbd0d1d88
+places: DZA; AGO; BEN; BWA; BFA; CMR; COM; COG; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 34a1ca3fbcf3
 ---
 
 # News, Nov – Dec 2026
@@ -17,6 +17,8 @@ record: 110cbd0d1d88
 <a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#botswana">Botswana</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cameroon">Cameroon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -290,6 +292,36 @@ Benin launched its Digital and Artificial Intelligence Pact 2026–2033 in Coton
 **[Botswana moves to establish National Data Exchange Hub](https://dailynews.gov.bw/news-detail/94332)** — Botswana Press Agency (BOPA) / Daily News, 26 November 2026
 
 Botswana opened validation of its draft National Data Policy and National Data Strategy 2027-2032 in Gaborone on 25 November 2026. An assistant minister said a National Data Exchange Hub would let institutions find, verify and share data. He asked institutions to appoint chief data officers.
+
+</div>
+
+</div>
+
+## Burkina Faso
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Multi-year digital strategy of the customs directorate</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina Faso : La première conférence annuelle des cadres des douanes débouche sur des réformes numériques et opérationnelles](https://faso7.com/2026/12/29/burkina-faso-la-premiere-conference-annuelle-des-cadres-des-douanes-debouche-sur-des-reformes-numeriques-et-operationnelles/)** — Faso7, 29 December 2026
+
+Burkina Faso's first annual customs conference closed on 29 December 2026 by recommending a multi-year digital strategy within the directorate's strategic plan. Proposals included application audits, stronger cybersecurity and AI for customs valuation. Receipts for 2026 had passed 1,500 billion CFA francs.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Strategic orientations for postal development to 2030</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina Faso : 83 % d’exécution du programme numérique en 2026, le gouvernement accélère la transformation digitale](https://voxsahel.com/?p=4612)** — Vox Sahel, 29 December 2026
+
+Burkina Faso's digital transition ministry reported 83% physical execution of its 2026 work plan at 30 November. It cited 3G or 4G coverage for 320 more localities, 164 procedures digitised and the start of mass enrolment for a unique identifier. It also reported a finalised AI roadmap and concluded talks with Starlink.
 
 </div>
 
@@ -1401,6 +1433,42 @@ Nigeria's national council on communications and digital economy approved e-Gove
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">ADC Green Book manifesto 2027-2031: digital economy pledges</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Green Book: Manifesto of the African Democratic Congress (ADC), 2027-2031](https://adc.org.ng/assets/documents/the-green-book-adc-manifesto.pdf)** — African Democratic Congress, 8 December 2026
+
+Nigeria's opposition African Democratic Congress launched its manifesto for 2027-2031 on 8 December 2026. It pledges to treat data as a strategic national asset, build interoperable digital identity and set up state digital land information systems.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tinubu, Obi, and Atiku pitch rival visions for Nigerian tech](https://techcabal.com/2026/12/30/tinubu-obi-atiku-election-tech-policies/)** — TechCabal, 30 December 2026
+
+Ahead of Nigeria's 16 January 2027 presidential election, the three leading candidates propose different digital policies. President Bola Tinubu stresses federal infrastructure and public-sector digitisation. Peter Obi proposes reforms for talent and startups, and Atiku Abubakar subsidised energy and direct business finance.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NDC plan for government 2027-2031: eight digital commitments</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The Obi–Kwankwaso plan for government, 2027–2031](https://peterobi.online/manifesto/ndc-manifesto-2027-2031.pdf)** — Nigeria Democratic Congress, 8 December 2026
+
+The Nigeria Democratic Congress released its Obi-Kwankwaso plan for 2027-2031 on 8 December 2026. It pledges to raise internet use from about 45% to at least two in three. It would also put the 50 most-used federal services online or with accredited agents, and link agencies through secure, logged data exchange.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Federal Civil Service Strategy and Implementation Plan 2026-2030</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1706,6 +1774,20 @@ UNDP published a private sector engagement strategy for Sudan covering 2026 to 2
 **[بنك السودان المركزي يناقش مسودة سياساته النقدية والتمويلية للعام 2027م ،مع مديري البنوك والمؤسسات المالية](https://www.suna.sd/posts/bnk-alsodan-almrkzy-ynaksh-msod-syasath-alnkdy-oaltmoyly-llaaam-2027m-maa-mdyry-albnok-oalmossat-almaly)** — Sudan News Agency (SUNA), 23 December 2026
 
 The Central Bank of Sudan has discussed its draft monetary and financing policy for 2027 with banks and exchange firms. Financial inclusion, digital transformation and cybersecurity are among its main features. The draft still awaits approval.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Khartoum State recovery and reconstruction strategy 2026-2036</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ولاية الخرطوم تجيز مقترحات خطة التعافي والإعمار لعام 2027](https://elhasel.com/news/story/663)** — Elhasel, 28 December 2026
+
+Khartoum State's government endorsed proposals for its 2027 recovery and reconstruction plan, reported on 28 December 2026. Strategy, information and digital transformation form one of five sectors. The 2027 budget was held back for amendment.
 
 </div>
 

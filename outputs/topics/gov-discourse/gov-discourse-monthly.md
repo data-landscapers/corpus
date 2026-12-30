@@ -3,8 +3,8 @@ title: Public debate and participation in policymaking — News, November – De
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 subject: gov.discourse
-places: DZA; AGO; BWA; BFA; CMR; CPV; CAF; TCD; COM; CIV; EGY; ETH; GAB; GMB; GHA; GIN; GNB; KEN; MWI; MAR; NGA; RWA; SEN; SYC; SOM; SSD; TZA; TUN; ZMB; ZWE
-record: 57fad44c3824
+places: DZA; AGO; BWA; BFA; CMR; CPV; CAF; TCD; COM; CIV; EGY; ETH; GAB; GMB; GHA; GIN; GNB; KEN; MWI; MRT; MAR; NGA; RWA; SEN; SYC; SOM; SSD; TZA; TUN; ZMB; ZWE
+record: fb249e655d3c
 ---
 
 # News, Nov – Dec 2026
@@ -47,6 +47,8 @@ record: 57fad44c3824
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#malawi">Malawi</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mauritania">Mauritania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -745,6 +747,22 @@ Women were the target in 78% of 444 online abuse cases documented by KICTANet's 
 **[MALAWI LAUNCHES 2026–2029 OPEN GOVERNMENT PARTNERSHIP NATIONAL ACTION PLAN](https://www.malawivoice.com/2026/11/18/malawi-launches-2026-2029-open-government-partnership-national-action-plan/)** — Malawi Voice, 18 November 2026
 
 Malawi launched its 2026-2029 Open Government Partnership National Action Plan in Lilongwe on 18 November 2026. Justice Minister Charles Mhango presented it. It has 11 commitments across five areas, including anti-corruption, fiscal openness and digital governance.
+
+</div>
+
+</div>
+
+## Mauritania
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Coordination platform against electoral disinformation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mauritanie : renforcer l'intégrité, la transparence et l'inclusion des processus électoraux](https://www.undp.org/fr/mauritania/actualites/mauritanie-renforcer-lintegrite-la-transparence-et-linclusion-des-processus-electoraux)** — UNDP, 28 December 2026
+
+Mauritania's electoral commission held three workshops on disinformation and inclusion in December 2026. Participants discussed a platform to coordinate responses to electoral disinformation. They also discussed wider participation by women, young people and disabled people.
 
 </div>
 

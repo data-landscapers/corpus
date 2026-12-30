@@ -4,7 +4,7 @@ compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 subject: dpi.exchange
 places: DZA; AGO; BEN; BDI; CMR; CPV; TCD; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; NAM; NER; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: e9e433b678dd
+record: 9d12bfebcaaa
 ---
 
 # News, Nov – Dec 2026
@@ -213,6 +213,8 @@ Nigeria Customs said on 14 November 2026 that it is piloting a joint digital cus
 
 </div>
 
+
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -268,6 +270,8 @@ Cameroon's government plans to connect three public procurement platforms, COLEP
 Nigeria's customs chief announced that Nigeria, Benin and Cameroon would sign a declaration to pilot one-stop border posts at Sèmè-Kraké and Mfum-Ekok. The plan includes connecting their digital platforms.
 
 </div>
+
+
 
 </div>
 
@@ -1780,6 +1784,20 @@ Zimbabwe's mines minister, Polite Kambamura, said on 1 December 2026 that a digi
 **[BCC moves to link up with ZIMRA system for data sharing](https://news-days.com/bcc-moves-to-link-up-with-zimra-system-for-data-sharing/)** — NewsDay, 3 December 2026
 
 Bulawayo City Council is moving to link its systems with Zimbabwe's revenue authority to share data and improve tax compliance. Its finance director put the proposal to council on 14 November 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online border management system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt embraces digital clearance at ports of entry](https://www.heraldonline.co.zw/govt-embraces-digital-clearance-at-ports-of-entry/)** — The Herald (Zimbabwe), 29 December 2026
+
+Zimbabwe's immigration department said in December 2026 that it is preparing Maitengwe border post for online clearance. It is the last post on the Botswana border still processing travellers manually.
 
 </div>
 

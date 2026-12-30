@@ -4,7 +4,7 @@ compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 subject: tech.innovate
 places: DZA; BEN; BFA; BDI; CMR; CPV; CAF; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; GMB; GHA; KEN; MWI; MRT; MUS; MAR; NAM; NER; NGA; RWA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 168dd6abb0fb
+record: f8a58b5a2b4a
 ---
 
 # News, Nov – Dec 2026
@@ -218,6 +218,20 @@ Kolita, a Burkinabè start-up launched in Ouagadougou in May 2026, runs an app c
 **[Cybercriminalité au Burkina Faso : Gũundi, l’application qui veut protéger les internautes contre les arnaques en ligne](https://lefaso.net/Cybercriminalite-au-Burkina-Faso-Guundi-l-application-qui-veut-proteger-les)** — leFaso.net, 16 December 2026
 
 Two founders of Gũundi gave an interview to leFaso.net. Gũundi is a Burkina Faso app that detects fraudulent links and malicious apps. They report more than 300 active users and servers in Burkina Faso. They say they plan to certify bank messages.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kuilinga OS operating system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina Faso : Prodigieux ! Des jeunes lancent Kuilinga OS, un système d’exploitation et sa suite bureautique](https://www.digitalbusiness.africa/burkina-faso-prodigieux-des-jeunes-lancent-kuilinga-os-un-systeme-dexploitation-et-sa-sui)** — Digital Business Africa, 30 December 2026
+
+Young Burkinabè developers presented Kuilinga OS in Ouagadougou on 29 December 2026, with an office suite and a built-in AI assistant. They pitch it as a way to reduce dependence on foreign software.
 
 </div>
 
@@ -539,6 +553,28 @@ DR Congo's digital transformation project unit, UG PTN, is recruiting a body to 
 **[RDC : les garanties et avantages d’une plateforme numérique présentés par une structure](https://acp.cd/business/rdc-les-garanties-et-avantages-dune-plateforme-numerique-presentes-par-une-structure/)** — Agence Congolaise de Presse, 11 December 2026
 
 The DR Congo's digital development agency presented RDC Connect, a national platform for the digital sector, reported on 11 December 2026. It matches project holders with ministries, regulators, investors and researchers using a compatibility score.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CATI-RDC strategic plan 2026-2030</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le CATI-RDC lance officiellement son Plan stratégique 2026-2030](https://cati.gouv.cd/2026/12/29/le-cati-rdc-lance-officiellement-son-plan-strategique-2026-2030/)** — CATI-RDC, 29 December 2026
+
+DR Congo's Technology and Innovation Support Centre launched its first strategic plan, covering 2026-2030, on 29 December 2026. It aims to support about 500 inventors and innovators and to become a national intellectual property and innovation office.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[CATI-RDC develops five-year strategic plan, targets tansformation into national intellectual property office by 2030](https://techreviewafrica.com/news/9064/cati-rdc-develops-five-year-strategic-plan-targets-tansformation-into-national-intellectual-property-office-by-2030)** — Tech Review Africa, 30 December 2026
+
+DR Congo's Technology and Innovation Support Centre has launched a five-year plan, its coordinator said in December 2026. It puts the 2027 budget estimate at US$56,998,300. The centre aims to become a national office for intellectual property and innovation.
 
 </div>
 
@@ -931,6 +967,20 @@ A Heifer International Kenya study finds that a financing gap holds back youth-l
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Wellahealth app-based health cover in Kenya</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[How Wellahealth turned ₦500 health insurance into a profitable business in 2026](https://techcabal.com/2026/12/30/wellahealth-2026-profitable/)** — TechCabal, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+Wellahealth, a Nigerian health technology company, says it became profitable in 2026 by selling micro-insurance through fintech apps. It plans to launch in Kenya in the first quarter of 2027.
+
+</div>
+
+</div>
+
 ## Malawi
 
 <div class="monthly-story" markdown="1">
@@ -1207,6 +1257,7 @@ Nigerian clean energy platform Synafare has announced a move into electric mobil
 </div>
 
 </div>
+
 
 <div class="monthly-story" markdown="1">
 

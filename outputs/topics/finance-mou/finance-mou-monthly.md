@@ -4,7 +4,7 @@ compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 subject: finance.mou
 places: BEN; BWA; BDI; CAF; CIV; COD; EGY; KEN; MUS; MOZ; NGA; SEN; ZAF; TZA; TUN; ZWE
-record: d54ad7a5d280
+record: 2ca95c1daf40
 ---
 
 # News, Nov – Dec 2026
@@ -326,6 +326,20 @@ Circle and the Nairobi Securities Exchange signed a memorandum of understanding 
 **[Cassava Technologies and Mauritius Telecom Partner to Expand AI Services Across Africa](https://techafricanews.com/2026/11/18/cassava-and-mauritius-telecom-partner-to-expand-ai-services-across-africa/)** — Tech Africa News, 18 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
 Cassava Technologies and Mauritius Telecom signed a memorandum of understanding at Africa Tech Festival in Cape Town. Mauritius Telecom is to explore using Cassava's Cape Town AI Factory and CAIMEx models as on-demand compute. They will also assess its myt Learn AI tutor for South African schools; no sum was disclosed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Transport cooperation protocol with Russia</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Transport : Maurice et la Russie signent un protocole d’accord](https://ionnews.mu/transport-maurice-et-la-russie-signent-un-protocole-daccord/)** — ION News, 30 December 2026
+
+Mauritius and Russia have signed a transport cooperation protocol that provides for legal and regulatory frameworks for intelligent transport systems. No amount was stated.
 
 </div>
 

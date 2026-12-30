@@ -4,7 +4,7 @@ compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 subject: gov.protect
 places: DZA; BEN; BWA; BFA; BDI; CMR; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MAR; MOZ; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 1c75d59235f5
+record: 591d9b4bbdba
 ---
 
 # News, Nov – Dec 2026
@@ -271,7 +271,7 @@ A Public Citizen review examines the data sharing agreements 17 countries signed
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Tax administration real-time access to client data (draft 2027 finance law, article L 48 quater)</p>
+<p class="monthly-story__name">Tax administration real-time access to client data (2027 finance law, article L 48 quater)</p>
 
 
 <div class="bulletin-item" markdown="1">
@@ -283,6 +283,15 @@ Cameroon's draft 2027 finance law, published in early December 2026, would requi
 </div>
 
 
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Loi de finances 2027 au Cameroun : voici les 12 mesures phares qui impactent votre quotidien](https://actucameroun.com/2026/12/30/loi-de-finances-2027-au-cameroun-voici-les-12-mesures-phares-qui-impactent-votre-quotidien/)** — Actu Cameroun, 30 December 2026
+
+Cameroon's 2027 finance law, promulgated on 24 December 2026, adds a 1% stamp duty on cash payments of 100,000 CFA francs or more. Property bought through banks or electronically pays lower registration duty. Tax officials also gain stronger access to bank and mobile money information.
+
+</div>
 
 </div>
 

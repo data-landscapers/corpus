@@ -4,7 +4,7 @@ compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 subject: capacity.research
 places: BFA; CAF; SWZ; ETH; GHA; GNB; KEN; MWI; MRT; MAR; NER; NGA; RWA; SLE; ZAF; SSD; TZA; UGA
-record: 8d55d07dabaa
+record: d1c3b48c25df
 ---
 
 # News, Nov – Dec 2026
@@ -122,6 +122,14 @@ Ethiopia's AI Institute opened a residency for 51 AI start-up founders from 12 A
 **[UNESCO-Backed Project to Map AI Risks Facing Teenagers in Nigeria and Ghana](https://iafrica.com/unesco-backed-project-to-map-ai-risks-facing-teenagers-in-nigeria-and-ghana/)** — iAfrica, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
 A UNESCO-backed project will map the risks AI poses to 13- to 17-year-olds in Nigeria and Ghana. It was launched at a consultation in Abuja in December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Protecting Adolescents in the Age of AI: Nigeria and Ghana chart a path to safer digital futures](https://africarenewal.un.org/en/magazine/protecting-adolescents-age-ai-nigeria-and-ghana-chart-path-safer-digital-futures)** — Africa Renewal, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+A UN-backed consultation in Abuja on 17 December 2026 opened a three-month mapping exercise on AI safety for adolescents in Nigeria and Ghana. It covers policies, institutions, education programmes and safeguards affecting those aged 13 to 17.
 
 </div>
 

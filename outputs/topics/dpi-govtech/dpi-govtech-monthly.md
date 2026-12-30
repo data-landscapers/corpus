@@ -4,7 +4,7 @@ compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 subject: dpi.govtech
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 50fbf0df13c7
+record: 821ab1f56131
 ---
 
 # News, Nov – Dec 2026
@@ -296,14 +296,6 @@ Angola's tax administration AGT aims to bring two million taxpayers onto electro
 
 <div class="bulletin-item" markdown="1">
 
-**[Empresas podem enfrentar desafios com o novo modelo de facturação](https://topangola.com/economia/empresas-podem-enfrentar-desafios-com-o-novo-modelo-de-facturacao)** — Top Angola, 6 December 2026
-
-Electronic invoicing becomes mandatory in Angola from 1 January for taxpayers in the general and simplified VAT regimes. The tax administration's figures show more than 85,000 taxpayers already on the system. Businesses face penalties if they do not adapt their systems.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Angola regista 184 milhões de facturas electrónicas reportadas à AGT até Novembro](https://forbesafricalusofona.com/angola-regista-184-milhoes-de-facturas-electronicas-reportadas-a-agt-ate-novembro/)** — Forbes África Lusófona, 11 December 2026
 
 Angola's tax administration had received about 184 million electronic invoices by the end of November 2026. They came from more than 93,000 taxpayers. A secretary of state gave the figures on 11 December.
@@ -353,14 +345,6 @@ Angola's President authorised a simplified procurement to renew the licence for 
 
 </div>
 
-<div class="bulletin-item" markdown="1">
-
-**[Executivo prepara contratação de serviços para os portais e correios electrónicos do Estado](https://topangola.com/politica/executivo-prepara-contratacao-de-servicos-para-os-portais-e-correios-electronicos-do-estado)** — Top Angola, 4 December 2026
-
-President João Lourenço authorised a simplified procurement on 1 December 2026, by Presidential Order 437/26. It covers licensing an integrated platform for government domains, email and portals. The order delegates the procedure to the director-general of the Institute of Administrative Modernisation.
-
-</div>
-
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -406,9 +390,9 @@ Angola has made Series I of its official gazette free to read and download onlin
 
 <div class="bulletin-item" markdown="1">
 
-**[Modernização do Estado deve promover a dignidade do cidadão](https://topangola.com/politica/modernizacao-do-estado-deve-promover-a-dignidade-do-cidadao)** — Top Angola, 14 December 2026
+**[SILAC 2.0 permite licenciamento comercial 100% online](https://www.cipra.gov.ao/noticias/3365/governo/transformacao-digital/silac-20-permite-licenciamento-comercial-100-online)** — CIPRA, 14 December 2026
 
-Angola presented SILAC 2.0 on 14 December 2026, a system for applying for and tracking commercial licences online. It issues a single licence with no expiry date.
+Angola presented SILAC 2.0, a digital commercial licensing system, on 14 December 2026. It issues a single commercial licence with no expiry date, and registration and licensing are completed online.
 
 </div>
 
@@ -698,6 +682,21 @@ Botswana operates a SCADA control centre at the Mmamashia plant near Gaborone fo
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Administrative procedures live online</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Innovation et technologie : la 21e édition de la Semaine du numérique ouverte](https://www.sidwaya.info/2026/11/25/innovation-et-technologie-la-21e-edition-de-la-semaine-du-numerique-ouverte/)** — Sidwaya, 25 November 2026
+
+Burkina Faso's Prime Minister opened the 21st Semaine du numérique in Ouagadougou on 24 November 2026, under the theme of technological sovereignty. He said two modular government data centres were completed in 2025, 146 of 272 platforms launched since 2023 are operational, and 3,114 public sites are connected to the RESINA network. Ministers from Mali and Niger attended.
+
+</div>
+
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Electronic government procurement system (e-GP)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -898,6 +897,7 @@ Cameroon awarded Douala firm SERVOO a CFA 142.4 million contract to build a lice
 </div>
 
 </div>
+
 
 <div class="monthly-story" markdown="1">
 
@@ -1463,6 +1463,14 @@ DR Congo's state news agency ACP will launch its digital newswire on 30 December
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[L’ACP lance son Fil d’actualité pour renforcer la modernisation numérique des médias publics](https://acp.cd/nation/lacp-lance-son-fil-dactualite-pour-renforcer-la-modernisation-numerique-des-medias-publics/)** — Agence congolaise de presse, 30 December 2026
+
+DR Congo's state news agency ACP launched a digital newswire in Kinshasa on 30 December 2026, after four years of testing. It runs on satellite connectivity and its own platform. The communication minister presented it as a tool against disinformation.
+
+</div>
+
 </div>
 
 ## Egypt
@@ -1739,6 +1747,7 @@ Egypt's Public Prosecution is to send traffic clearance certificates electronica
 </div>
 
 </div>
+
 
 <div class="monthly-story" markdown="1">
 
@@ -2916,6 +2925,34 @@ Liberia's National Elections Commission launched a new website on 15 December 20
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central bank Supervisory Reporting System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Request for Expressions of Interest: Design, Development, Implementation and Support of a Supervisory Reporting System (CBL/EOI/02/2026)](https://cbl.org.lr/sites/default/files/documents/EOI%20for%20Consultancy%20or%20Firm%20Selection%20for%20the%20Design%2C%20Development%2C%20Implementation%20and%20Support%20of%20a%20Supervisory%20Reporting%20System.pdf)** — Central Bank of Liberia, 28 December 2026
+
+The Central Bank of Liberia invited expressions of interest on 28 December 2026 for a system to receive and check bank supervisory returns. Banks would file through APIs, a portal or installed connectors. Submissions close on 25 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Revenue authority new IT infrastructure</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liberia: LRA Targets U.S.$1.6b in 2027](https://allafrica.com/stories/202612300126.html)** — Liberian Observer via allAfrica, 30 December 2026
+
+The Liberia Revenue Authority is targeting about US$1.6 billion in collections for 2027, its head said in December 2026. He said it has asked for 5% of revenue to build new IT infrastructure. Faster automation is among its priorities.
+
+</div>
+
+</div>
+
 ## Libya
 
 <div class="monthly-story" markdown="1">
@@ -3010,15 +3047,17 @@ Libya's Government of National Unity approved electronic bracelets in December 2
 
 </div>
 
+
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Droosi e-learning platform</p>
+<p class="monthly-story__name">National e-learning and interactive textbook project</p>
+
 
 <div class="bulletin-item" markdown="1">
 
-**[القريو يشهد إطلاق المرحلة التجريبية لمنصة «دروسي» ضمن مشروع التعليم الإلكتروني](https://lana.gov.ly/post.php?id=371911&lang=ar)** — وكالة الأنباء الليبية (وال), 10 December 2026
+**[الدبيبة يتابع سير العملية التعليمية ومستجدات المشروع الوطني للتعليم الإلكتروني.](https://lana.gov.ly/post.php?id=373284&lang=ar)** — Libyan News Agency (LANA), 30 December 2026
 
-The education ministry of Libya's Government of National Unity launched a pilot of the Droosi e-learning platform on 10 December 2026. Content can be downloaded once and used without a continuous internet connection.
+Libya's Government of National Unity prime minister reviewed education plans on 30 December 2026. The meeting covered progress on the national e-learning and interactive textbook project.
 
 </div>
 
@@ -3250,6 +3289,7 @@ Madagascar's Ministry of Population has adopted BASY EKY, a mobile app for repor
 
 </div>
 
+
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">e-Lazao customs corruption reporting platform</p>
@@ -3376,22 +3416,6 @@ Malawi's consulate in Johannesburg will suspend passport services from 30 Decemb
 **[K3 billion for Microsoft licences, K2 billion to track cars: Inside Ace Holdings’ K9 billion ESCOM deals](https://malawi24.com/2026/12/23/escom-ace-holdings-microsoft-licences/)** — Malawi24, 23 December 2026
 
 Malawi's state power supplier ESCOM named Ace Holdings preferred bidder for about K6 billion of Microsoft licences and network systems. Its notice of 12 December 2026 gives no licence numbers or terms, Malawi24 reported.
-
-</div>
-
-</div>
-
-
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">New passport issuance system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Immigration promises better services in 2027](https://malawi24.com/2026/12/28/immigration-promises-better-services-in-2027/)** — Malawi24, 28 December 2026
-
-Malawi's immigration chief has pledged to end passport queues by the end of 2027. The supplier contract covers about 100,000 booklets a year. He said it is too small for the backlog and is under review.
 
 </div>
 
@@ -3580,6 +3604,28 @@ Mauritania's medical order opened an online voting platform tied to the Houwiyet
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">KITAB electronic mail management system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[منصة «كتاب» تنضم إلى بوابة «خِدماتي»: البريد الإداري في متناول الموظفين عبر الهاتف](https://mtnima.gov.mr/?p=12999)** — Ministère de la Transformation numérique et de la Modernisation de l'Administration (Mauritanie), 29 December 2026
+
+Mauritania's digital transformation ministry added Kitab, its electronic official-mail platform, to the Khidmaty public services portal in December 2026. Officials in connected administrations can now read and process correspondence on their phones.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[«كتاب» خدمة جديدة تتيح وصول الموظفين للبريد الإداري عن بعد](https://tawari.info/article/22747)** — Tawari, 30 December 2026
+
+Mauritania's digital transformation ministry has opened Kitab, an electronic platform for administrative mail, through the Khidmati services portal. Civil servants on the platform can read and process correspondence remotely by smartphone.
+
+</div>
+
+</div>
+
 ## Mauritius
 
 <div class="monthly-story" markdown="1">
@@ -3636,6 +3682,21 @@ Mauritius intends to train 5,000 civil servants in the responsible and secure us
 **[Cyclones, inondations... : Maurice veut prévenir la population directement sur les téléphones](https://www.agenceecofin.com/actualites-numerique/1412-144391-cyclones-inondations--maurice-veut-prevenir-la-population-directement-sur-les-telephones)** — Agence Ecofin, 14 December 2026
 
 Mauritius began testing cell broadcast disaster alerts to mobile phones on 11 December 2026. India is supplying the software free and granting 120 million Mauritian rupees for capital costs. The National Audit Office's 2023-24 report gave no indication that work on the broadcast centre had been carried out by July 2024.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online motor vehicle licence and road tax system</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Minister Mahomed announces major changes to NLTA services](https://govmu.org/EN/newsgov/SitePages/Minister-Mahomed-announces-major-changes-to-NLTA-services.aspx)** — Government Information Service (Mauritius), 29 December 2026
+
+Mauritius's land transport minister said in December 2026 that planters, taxi drivers and others can pay declarations online from 1 January 2027. The National Land Transport Authority recorded 213,885 online declarations paid between December 2024 and late December 2026.
 
 </div>
 
@@ -3899,6 +3960,20 @@ Morocco's National League of Young Entrepreneurs asked the finance ministry in D
 **[Morocco’s Treasury and Redal face suspected cyberattacks](https://hnews.ma/en/120337/)** — HNEWS, 26 December 2026
 
 The customer portal of Redal, the Rabat-area water and electricity utility, was unavailable on 26 December 2026. Cyberattacks on Redal and the General Treasury had been reported the day before, but neither had commented and no intrusion was established.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Customs public portal and intranet rebuild</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Services numériques: la douane fait sa mue](https://leseco.ma/maroc/services-numeriques-la-douane-fait-sa-mue.html)** — Les Inspirations ÉCO, 30 December 2026
+
+Morocco's customs administration plans to replace its public portal, last rebuilt in 2011, and its intranet from 2007. The new systems are to include multi-factor authentication, audit trails, and erasure and export of personal data. Each has six months from the start of work.
 
 </div>
 
@@ -4654,6 +4729,20 @@ Senegal's planning directorate has set up an online platform where ministries re
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital truck-weighing system, Port of Dakar</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Journée de la Région de Dakar à la FIDAK 2026 : Sous le signe de la digitalisation et de l’innovation](https://www.igfm.sn/Journee-de-la-region-de-dakar-a-la-fidak-2026-sous-le-signe-de-la-digitalisation-et-de-l-innovation)** — iGFM, 30 December 2026
+
+The Dakar Chamber of Commerce says it has digitised truck weighing at the Port Autonome de Dakar. It reported this at the Dakar Region day of the FIDAK trade fair on 29 December 2026.
+
+</div>
+
+</div>
+
 ## Seychelles
 
 <div class="monthly-story" markdown="1">
@@ -4902,6 +4991,20 @@ Somalia aims to offer all 78 federal government services at its Halmeel centre i
 **[Somalia Plans to Move Government Services Online](https://www.dawan.africa/news/somalia-plans-to-move-government-services-online)** — Dawan Africa, 23 December 2026
 
 Somalia plans to move government services online, the head of its Halmeel service centre said. Citizens would apply, pay and receive documents remotely. He hopes work to explore the system will start in the new year.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Federal electronic visa</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SPECIAL INVESTIGATION: Somalia’s $80 e-visa charge – Who gets the extra $16?](https://somalidesk.com/article/special-investigation-somalia-s-80-e-visa-charge-who-gets-the-extra-16-b6845)** — SomaliDesk, 28 December 2026
+
+A Somali MP called on 27 December 2026 for an audit and criminal investigation of e-visa payments. Documents seen by SomaliDesk showed some applicants were charged US$80 for a US$64 visa. An allegation about commission remains unproven.
 
 </div>
 
@@ -5505,9 +5608,25 @@ Togo's social security, health insurance and pension funds showed their online s
 
 <div class="bulletin-item" markdown="1">
 
+**[Commerce : Trois plateformes lancées pour accélérer la croissance des entreprises togolaises](https://atop.tg/commerce-trois-plateformes-lancees-pour-accelerer-la-croissance-des-entreprises-togolaises/)** — Agence Togolaise de Presse, 28 December 2026
+
+Togo's Chamber of Commerce launched three digital business tools on 28 December 2026. They cover visibility, market analysis and remote bookkeeping. A ministry official urged managers to collect personal data sparingly and protect it.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[Togo Introduces Online Tools to Help SMEs Reach New Markets](https://www.togofirst.com/en/itc/2912-21061-togo-introduces-online-tools-to-help-smes-reach-new-markets)** — Togo First, 29 December 2026
 
 Togo's Chamber of Commerce and Industry launched three digital platforms for smaller firms on 28 December 2026. They are a business directory, an export market intelligence tool and an online approved management centre.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[CCI-Togo lance 3 plateformes numériques pour soutenir les PME](https://www.haberdata.com/fr/actualites/cci-togo-lance-3-plateformes-numeriques-pour-soutenir-les-pme-30800)** — HaberData, 30 December 2026
+
+Togo's chamber of commerce has launched three digital tools for small firms, built with German cooperation support. They cover a business directory, market analysis and submission of accounting documents. The directory listed 313 companies as at 23 December 2026.
 
 </div>
 

@@ -3,8 +3,8 @@ title: Digitalisation of sub-national government — News, November – December
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 subject: digital.localgov
-places: AGO; BEN; BFA; BDI; CMR; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; MDG; MWI; MLI; MRT; MAR; MOZ; NAM; NGA; SOM; ZAF; SDN; UGA
-record: 02750de9cb78
+places: AGO; BEN; BFA; BDI; CMR; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; MDG; MWI; MLI; MRT; MAR; MOZ; NAM; NGA; SOM; ZAF; SDN; TZA; UGA
+record: bd04c9901e71
 ---
 
 # News, Nov – Dec 2026
@@ -63,6 +63,8 @@ record: 02750de9cb78
 <a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sudan">Sudan</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#uganda">Uganda</a>
 </nav>
@@ -655,6 +657,14 @@ UNDP Morocco is seeking proposals to design a governance framework for digital t
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Maroc : le numérique, nouveau chantier de la régionalisation avancée](https://fr.alyaoum24.com/accueil/69148.html)** — Alyaoum24 Français, 30 December 2026
+
+Morocco's local government directorate is running a UNDP-backed project from 2026 to 2029 on digital disparities between territories. It is considering regional development companies for digital work. A tender seeks expertise to design their institutional and financial model, it was reported in December 2026.
+
+</div>
+
 </div>
 
 
@@ -1021,6 +1031,20 @@ Germany's development ministry reports a commitment of US$30,763 for a Hamburg p
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Gauteng roads department and Microsoft road safety partnership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Microsoft joins Gauteng road safety drive](https://www.itweb.co.za/article/microsoft-joins-gauteng-road-safety-drive/JN1gP7OANYnqjL6m)** — ITWeb South Africa, 30 December 2026
+
+Gauteng's roads and transport department says it has partnered with Microsoft South Africa and others to explore road-safety technology. It named no specific tools, timeline or funding.
+
+</div>
+
+</div>
+
 ## Sudan
 
 <div class="monthly-story" markdown="1">
@@ -1114,6 +1138,36 @@ Khartoum State is completing the connection of 56 points to its electronic corre
 **[النيل الأبيض تضع حجر الأساس للحوكمة الذكية - مجلس الحكومة يبحث معالم التحول الرقمي تمهيداً للتدشين المرتقب](https://almasarnews.com/5767-3/)** — المسار نيوز, 21 December 2026
 
 White Nile State in Sudan held a cabinet workshop in Rabak on digital transformation. The governor expects work to start once central directives arrive.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bahri locality networked correspondence system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[نحو الحوكمة الذكية وتطوير الأداء الإداري.. محلية الخرطوم بحرى تدشن نظام التراسل الشبكي](https://almasarnews.com/74885-2/)** — Al-Masar News, 30 December 2026
+
+Khartoum's Bahri locality has launched a networked system for internal correspondence between departments. It is meant to track messages, keep documents and reduce paper.
+
+</div>
+
+</div>
+
+## Tanzania
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">TAUSI local-government revenue collection system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt deploys AI to improve parking fee accuracy](https://dailynews.co.tz/govt-deploys-ai-to-improve-parking-fee-accuracy/)** — Daily News (Tanzania), 29 December 2026
+
+Tanzania's local government ministry said in December 2026 that it uses artificial intelligence to check vehicle registration numbers in its TAUSI council system. The aim is to charge parking fees that match the vehicle category.
 
 </div>
 

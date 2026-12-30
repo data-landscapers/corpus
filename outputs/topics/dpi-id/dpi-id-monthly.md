@@ -3,8 +3,8 @@ title: Digital Identity and CRVS — News, November – December 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 subject: dpi.id
-places: AGO; BEN; BWA; BFA; CPV; COM; COG; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MAR; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 24f762f1141b
+places: AGO; BEN; BWA; BFA; CPV; CAF; COM; COG; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MAR; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: e91dc04b0dd1
 ---
 
 # News, Nov – Dec 2026
@@ -19,6 +19,8 @@ record: 24f762f1141b
 <a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cape-verde">Cape Verde</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#central-african-republic">Central African Republic</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#comoros">Comoros</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -248,6 +250,22 @@ Cabo Verde's regulator ARME granted qualified status to SISP's remote electronic
 **[SISP autorizada a gerir assinaturas eletrónicas remotas em Cabo Verde](https://www.asemana.cv/index.php/atualidade/103188-sisp-autorizada-a-gerir-assinaturas-eletronicas-remotas-em-cabo-verde)** — A Semana, 1 December 2026
 
 Cabo Verde's regulator authorised SISP to manage remote electronic signatures, according to a report of 1 December 2026. The authorisation runs for three years and was published in the Boletim Oficial. It falls under the 2023 law on the validity of electronic documents and electronic identification.
+
+</div>
+
+</div>
+
+## Central African Republic
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Minister-funded identity cards for residents of Carnot</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Centrafrique : le ministre Évariste Ngamana finance 5 000 cartes d'identité pour les habitants de Carnot](https://www.alwihdainfo.com/centrafrique-le-ministre-evariste-ngamana-finance-5-000-cartes-didentite-pour-les-habitants-de-carnot/)** — Alwihda Info, 30 December 2026
+
+Évariste Ngamana, a Central African Republic minister of state, announced in December 2026 that he will fund 5,000 identity cards in Carnot. A technical team from Bangui is to run the operation.
 
 </div>
 
@@ -1072,6 +1090,20 @@ Malawi betting firm Elephant Bet is in talks with the National Registration Bure
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Malawi–Mozambique electronic border pass</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Malawi Immigration Chief Admits Passport Backlog Will Run Into 2027](https://allafrica.com/stories/202612290041.html)** — AllAfrica (Nyasa Times), 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a>
+
+In April 2026 the government set 30 April as the deadline to clear half the passport backlog. Malawi's immigration chief now targets December 2027 for clearing it, citing shortages of booklets and consumables. He said the migration data system is not yet fully in place across all 14 formations.
+
+</div>
+
+</div>
+
 ## Mali
 
 <div class="monthly-story" markdown="1">
@@ -1152,6 +1184,20 @@ Mozambique's Registries and Notary Services portal now issues criminal record ce
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Malawi–Mozambique electronic border pass</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Malawi Immigration Chief Admits Passport Backlog Will Run Into 2027](https://allafrica.com/stories/202612290041.html)** — AllAfrica (Nyasa Times), 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a>
+
+In April 2026 the government set 30 April as the deadline to clear half the passport backlog. Malawi's immigration chief now targets December 2027 for clearing it, citing shortages of booklets and consumables. He said the migration data system is not yet fully in place across all 14 formations.
+
+</div>
+
+</div>
+
 ## Nigeria
 
 <div class="monthly-story" markdown="1">
@@ -1185,6 +1231,14 @@ Nigeria's aviation ministry unveiled the V-Pass facial-verification system, link
 **[NITDA to write FAAN over v-Pass implementation](https://www.vanguardngr.com/2026/12/nitda-to-write-faan-over-v-pass-implementation/)** — Vanguard, 9 December 2026
 
 Nigeria's IT agency, NITDA, said the airports authority had not sought required IT clearance for its V-Pass biometric boarding system. NITDA will write to the authority for details. Airlines must comply by 31 December 2026, after which domestic passengers need a valid national identity number.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[FAAN Introduces Mandatory Biometric Verification, Including Facial Recognition, For Domestic Air Passengers In Nigeria From January 1](https://saharareporters.com/2026/12/30/faan-introduces-mandatory-biometric-verification-including-facial-recognition-domestic)** — Sahara Reporters, 30 December 2026
+
+Nigeria's airports authority, FAAN, says domestic air passengers must register for vPASS facial verification from 1 January 2027. Airlines will receive only the last six digits of the national identity number. Security agencies will be alerted to travellers on watch lists.
 
 </div>
 
@@ -1992,6 +2046,28 @@ Uganda's identification authority will let refugees surrender illegally obtained
 **[وزارة الموارد البشرية: اعتماد الرقم الوطني مستنداً للدخول للبلاد](https://www.suna.sd/posts/ozar-almoard-albshry-oalraaay-alagtmaaayaaatmad-alrkm-alotny-mstnda-lldkhol-alblad)** — Sudan News Agency (SUNA), 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a>
 
 Sudan's human resources and interior ministers agreed on 21 December 2026 that a verified national number will admit voluntary returnees, notably from Uganda. Civil registry teams are also to replace lost documents free of charge in displacement camps.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel Uganda SIM registration services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Public Notice: Temporary suspension of SIM card registration services on the Airtel Uganda network](https://www.ucc.co.ug/wp-content/uploads/2026/12/TEMPORARY-SUSPENSION-OF-SIM-CARD-REGISTRATION-SERVICES-ON-THE-AIRTEL-UGANDA-NETWORK.pdf)** — Uganda Communications Commission, 29 December 2026
+
+Airtel Uganda suspended SIM registration, swaps and replacements on guidance from the Uganda Communications Commission, announced on 29 December 2026. The regulator calls it a precaution to strengthen compliance with registration rules. Services resume once the requirements are met.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[UCC suspends Airtel Uganda SIM card registration services](https://www.monitor.co.ug/uganda/business/technology/ucc-suspends-airtel-uganda-sim-card-registration-services-11265004)** — Daily Monitor, 30 December 2026
+
+Uganda's communications regulator had Airtel Uganda suspend SIM registration services on 29 December 2026. New registrations, swaps, replacements and changes of details are halted until compliance gaps are closed. The gaps have not been disclosed.
 
 </div>
 

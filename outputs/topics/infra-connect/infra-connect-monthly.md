@@ -4,7 +4,7 @@ compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 subject: infra.connect
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 9731164520ee
+record: 27f076839556
 ---
 
 # News, Nov – Dec 2026
@@ -280,6 +280,20 @@ Angola plans to raise the number of active Conecta Angola satellite sites from 4
 **[Think, Believe, Connect: Building an Africa Where “Geography No Longer Determines Connectivity”](https://www.telecomreviewafrica.com/articles/exclusive-interviews/29628-think-believe-connect-building-an-africa-where-geography-no-longer-determines-connectivity/)** — Africa Telecom Review, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 BCS says it will open East-West and East-South fibre corridors in early 2027. Its founder reports about 4,700 km of fibre in DR Congo, with 3,000 km more planned in 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">IPv6 adoption</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Adopção do IPv6 sobe para 18,7% e país mantém-se na 2.ª posição da SADC](https://pti.ao/adopcao-do-ipv6-sobe-para-187-e-pais-mantem-se-na-2-a-posicao-da-sadc/)** — Portal de TI, 30 December 2026
+
+Google data put Angola's IPv6 adoption at 18.7% on 30 December 2026, up from 16.88% in January. Angola ranks second in southern Africa, behind Zimbabwe at 28.17%.
 
 </div>
 
@@ -684,6 +698,20 @@ Cloudflare's annual Radar review reports that Starlink carried 46% of traffic in
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Repatriation of the .CF country-code domain</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Centrafrique : Jean-Pierre MARA dénonce les failles de la politique numérique et l'absence de souveraineté technologique du pays](https://corbeaunews-centrafrique.org/telecommunications-centrafrique-souverainete-numerique/)** — Corbeau News Centrafrique, 29 December 2026
+
+Former MP Jean-Pierre Mara criticised the Central African Republic's digital policy. He says the .cf domain is run technically from Amsterdam. He also says there is no data centre and SOCATEL is failing.
+
+</div>
+
+</div>
+
 ## Chad
 
 <div class="monthly-story" markdown="1">
@@ -897,6 +925,20 @@ NuRAN Wireless said on 17 December 2026 that it had added eight 2G/4G towers in 
 **[MTN Côte d’Ivoire, premier opérateur à lancer officiellement la 5G en Côte d’Ivoire](https://www.linfodrome.com/high-tech/128692-mtn-cote-d-ivoire-premier-operateur-a-lancer-officiellement-la-5g-en-cote-d-ivoire)** — Linfodrome, 11 December 2026
 
 MTN Côte d'Ivoire launched 5G officially on 11 December 2026, the first operator in the country to do so. It is available in 19 cities, including Abidjan, Bouaké and Yamoussoukro, and the rollout will widen in the coming weeks.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Network coverage target for localities above 800 inhabitants</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Postes et Télécommunications : 80 artisans du numérique et des télécoms distingués](https://www.linfodrome.com/societe/129322-postes-et-telecommunications-80-artisans-du-numerique-et-des-telecoms-distingues)** — Linfodrome, 29 December 2026
+
+Côte d'Ivoire's digital transition minister said in December 2026 that the 2026-2028 roadmap holds 40 structuring projects. He set a target of network coverage for every locality with more than 800 inhabitants by the end of 2030.
 
 </div>
 
@@ -2216,9 +2258,9 @@ Chad brought fibre links into service in eastern localities at Amdjarass and beg
 
 <div class="bulletin-item" markdown="1">
 
-**[Chad Begins 1,028 km Fibre Optic Project Connecting to Kufra, Libya](https://libyaherald.com/2026/12/chad-launches-1028-km-fibre-optic-connection-to-southeastern-libyan-town-of-kufra/)** — Libya Herald, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
+**[Chad Begins 1,028 km Fibre Optic Project Connecting to Kufra, Libya](https://libyaherald.com/2026/12/updated-chad-launches-1028-km-fibre-optic-connection-to-southeastern-libyan-town-of-kufra)** — Libya Herald, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
 
-Chad's telecommunications minister laid the foundation stone for a fibre link from Amdjarass to Kufra in Libya. The ministry says Safitel Chad is financing a 1,028 km project, with 540 km of it in Chad.
+Chad began work in December 2026 on a 1,028 km fibre link from Amdjarass to Kufra in Libya. Safitel Chad is financing and building it. Libya's O3 Group says the arrangement includes capacity for Chad on the Medusa subsea cable at Benghazi.
 
 </div>
 
@@ -3084,6 +3126,14 @@ The link between Digital Realty's Medallion data centre and Equinix in Lagos has
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Fastly joins IXPN Lagos with two 100G peering ports](https://tech.africa/fastly-ixpn-lagos/)** — tech.africa, 29 December 2026
+
+Fastly, a US content delivery network, joined the Internet Exchange Point of Nigeria in Lagos on 21 December 2026 with two 100 Gbps ports. The exchange's member list shows 147 networks with active ports there.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -3179,6 +3229,7 @@ The Nigerian Communications Commission said on 12 November 2026 that it is devel
 The Nigerian Communications Commission is considering an Incentive-Based Spectrum Investment Framework. Operators would receive spectrum incentives for measurable commitments on coverage, capacity and quality. Monthly data use rose from about 518,000 terabytes in January 2023 to 1.73 million in September 2026.
 
 </div>
+
 
 
 
@@ -3353,6 +3404,7 @@ Nigeria's communications regulator has approved MTN Nigeria's purchase of Mafab 
 
 </div>
 
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -3474,6 +3526,20 @@ Hazon Technologies unveiled FlexMobile, a virtual mobile network, in Lagos on 23
 **[Network Sharing Between African Telecoms: A Win for Coverage or a Competition Risk?](https://techtrends.africa/network-sharing-between-african-telecoms/)** — TechTrends Africa, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 A TechTrends Africa analysis says shared networks between African operators can widen rural coverage but may concentrate market power. It argues for conditions on wholesale access and coverage.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Licensed ISP market</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[How Starlink went from 11,000 subscribers to Nigeria’s biggest ISP in three years](https://techcabal.com/2026/12/30/ncc-data-starlink-tops-nigeria-isp-market/)** — TechCabal, 30 December 2026
+
+Starlink was Nigeria's largest licensed internet service provider in the third quarter of 2026, with 108,072 active subscribers. Spectranet had 83,615. The regulator's figures exclude mobile operators.
 
 </div>
 
@@ -4349,17 +4415,19 @@ Starlink carried 30% of Sudan's internet traffic in 2026 up to 18 December, acco
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Active mobile subscriptions and penetration</p>
+<p class="monthly-story__name">5G deployment</p>
+
 
 <div class="bulletin-item" markdown="1">
 
-**[TCRA Communications Sector Performance Report, Quarter ending September 2026](https://www.tcra.go.tz/tovuti/2026/mamlaka-website/documents/quarterly-statistics/Communications_Sector_performance_report_September_17112026_c2a82b1dd3.pdf)** — Tanzania Communications Regulatory Authority, 13 November 2026
+**[Tanzania’s 2026 tech breakthroughs: $90 million startup funding, first satellite and AI push](https://www.thecitizen.co.tz/tanzania/news/national/tech-investments-that-reshaped-tanzania-s-digital-space-in-2026-11264020)** — The Citizen (Tanzania), 30 December 2026
 
-Tanzania's communications regulator (TCRA) reported 123.2 million telecom subscriptions in the quarter to September 2026, up 5.35%. Internet subscriptions rose to 64.7 million and mobile money accounts to 93.9 million. Reported fraud attempts rose 7.81% from the June quarter, to 7,907.
+A year-end review lists Tanzania's 2026 technology developments, including $90 million in startup funding and work on a first satellite, TanSat-1. In October 2026 the government also signed a space cooperation agreement with Russia. Affordability, device access and local expertise remain challenges.
+
+</div>
 
 </div>
 
-</div>
 
 <div class="monthly-story" markdown="1">
 

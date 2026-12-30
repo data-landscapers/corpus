@@ -4,7 +4,7 @@ compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 subject: include.access
 places: DZA; AGO; BEN; BFA; CPV; CAF; TCD; COM; CIV; DJI; COD; EGY; SWZ; ETH; GAB; GMB; GHA; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NGA; RWA; SYC; SLE; ZAF; SSD; TZA; TUN; UGA; ZMB; ZWE
-record: 7d3205a0b009
+record: fe7de56fb761
 ---
 
 # News, Nov – Dec 2026
@@ -121,13 +121,13 @@ Angola's 2027 budget proposal would raise its Angola Online free internet points
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Ping zero-rated messaging and calling app</p>
+<p class="monthly-story__name">Ping app, Angola Cloud</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[MINTTICS lança plataformas InfosiDrive, Observa+ Comercial e rede social Ping](https://topangola.com/sociedade/minttics-lanca-plataformas-infosidrive-observa-comercial-e-rede-social-ping)** — TopAngola, 20 December 2026
+**[GGPEN apresenta Observa+ Comercial e novas oportunidades de negócio para startups](https://pti.ao/ggpen-apresenta-observa-comercial-e-novas-oportunidades-de-negocio-para-startups/)** — PTI, 16 December 2026
 
-Angola's communications ministry launched InfosiDrive cloud storage on 15 December 2026. It launched the Observa+ Comercial satellite imagery platform and the Ping social network on the same day.
+Angola's space programme office, GGPEN, launched Observa+ Comercial on 15 December 2026. It is a satellite-imagery and geospatial-analysis platform with a marketplace, developed with Airbus, GEOSAT and INFOSI. GGPEN also presented InfosiDrive and Ping on Angola Cloud, and over 130 ANGOSAT-2 kits for start-ups.
 
 </div>
 
@@ -664,6 +664,20 @@ The Kenya Revenue Authority listed 2,165 accredited tax help partners in all 47 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Safaricom Lite web app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Safaricom Plans Lite Digital Platform for 3G Users](https://www.thenewsbooth.co.ke/article/safaricom-plans-lite-digital-platform-for-3g-users)** — The News Booth, 28 December 2026
+
+Safaricom says it is developing Safaricom Lite, a web app for entry-level and 3G phones that would copy the core of its My OneApp service. Its 2026 annual report gives no launch date.
+
+</div>
+
+</div>
+
 ## Liberia
 
 <div class="monthly-story" markdown="1">
@@ -1135,6 +1149,20 @@ An Opera survey of its own users found 38% of South African respondents had been
 **[Jobjack facilitates 65 000 hires as platform scales](https://www.itweb.co.za/article/jobjack-facilitates-65-000-hires-as-platform-scales/mQwkoM6YxKZ73r9A)** — ITWeb South Africa, 18 December 2026
 
 Jobjack, a South African recruitment platform, reports more than 5.5 million registered job seekers and over 65,000 hires. These are the company's own figures, reported on 18 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SASSA grant reviews</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Stricter Sassa verification sees agency shedding grant recipients](https://www.ewn.co.za/2026/12/29/stricter-sassa-verification-sees-agency-shedding-grant-recipients)** — Eyewitness News, 29 December 2026
+
+South Africa's social security agency said in December 2026 that tighter checks have removed ineligible people from grants. It cross-checks tax, unemployment insurance and Home Affairs records. Treasury confirms 920,000 fewer child grant recipients than 30 months earlier, also linked to falling fertility.
 
 </div>
 

@@ -3,8 +3,8 @@ title: Domestic budget appropriations and expenditure — News, November – Dec
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 subject: finance.budget
-places: BEN; CPV; CIV; LBR; MLI; MRT; MAR; MOZ; NAM; SEN; SYC; SOM; SDN; TGO; TUN; ZMB; ZWE
-record: 8028d8177fb1
+places: BEN; CPV; CIV; GIN; LBR; MLI; MRT; MAR; MOZ; NAM; SEN; SYC; SOM; SDN; TGO; TUN; ZMB; ZWE
+record: b9662449e5f7
 ---
 
 # News, Nov – Dec 2026
@@ -15,6 +15,8 @@ record: 8028d8177fb1
 <a href="#cape-verde">Cape Verde</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#guinea">Guinea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#liberia">Liberia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -138,6 +140,24 @@ The National Assembly's finance committee adopted the 2027 budget of Côte d'Ivo
 **[Sénat / Projet de budget 2027 : La CAEF adopte à l'unanimité les projets de budget des ministères en charge de l'Environnement, des Eaux et Forêts, de l'Hydraulique, des Transports, de la Transition Numérique et des Affaires Maritimes](https://www.dgbf.ci/senat-projet-de-budget-2027-la-caef-adopte-a-lunanimite-les-projets-de-budget-des-ministeres-en-charge-de-lenvironnement-des-eaux-et-forets-de-lhydraulique-des-transp/)** — Direction Générale du Budget et des Finances, 10 December 2026
 
 On 10 December 2026 a Senate committee in Côte d'Ivoire unanimously adopted the 2027 budgets of six ministries. They total FCFA 991.5 billion, of which the digital transition ministry has FCFA 120.7 billion.
+
+</div>
+
+</div>
+
+## Guinea
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Domestic budget appropriation for digital transformation</p>
+
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinée : Douanes, impôts, mines… Mariama Ciré Sylla détaille les grandes lignes de la stratégie budgétaire du gouvernement pour 2027](https://www.africaguinee.com/guinee-douanes-impots-mines-mariama-cire-sylla-detaille-les-grandes-lignes-de-la-strategie-budgetaire-du-gouvernement/)** — Africa Guinée, 29 December 2026
+
+Guinea's National Assembly adopted the revenue side of the 2027 finance law on 29 December 2026. The finance minister's priorities include electronic invoicing for VAT-registered firms and tax audits selected by risk. She said the E-Tax platform now handles filing and payment without paper.
 
 </div>
 

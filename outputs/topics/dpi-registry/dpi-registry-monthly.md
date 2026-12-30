@@ -3,8 +3,8 @@ title: Registries — News, November – December 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 subject: dpi.registry
-places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; EGY; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MAR; MOZ; NGA; SEN; SYC; SLE; SOM; SDN; TZA; TGO; TUN; UGA; ZWE
-record: 04e70370f2d1
+places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; EGY; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MAR; MOZ; NGA; SEN; SYC; SLE; SOM; SDN; TZA; TGO; TUN; UGA; ZWE
+record: 07224c3f0de8
 ---
 
 # News, Nov – Dec 2026
@@ -63,6 +63,8 @@ record: 04e70370f2d1
 <a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mali">Mali</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#mauritania">Mauritania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -410,6 +412,14 @@ Comoros has opened a digital enrolment phase for its single social registry, aim
 **[Registre social unique : Les futurs enquêteurs d'Anjouan outillés](https://lagazettedescomores.com/société/registre-social-unique-les-futurs-enquêteurs-danjouan-outillés-.html)** — La Gazette des Comores, 29 December 2026
 
 Comoros began training household enumerators on Anjouan for its Single Social Registry on 28 December 2026. They will collect data with KoBoToolbox and ODK Collect.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Déploiement du Registre social unique : Anjouan prépare l’enregistrement de 6187 ménages vulnérables](https://lagazettedescomores.com/soci%C3%A9t%C3%A9/d%C3%A9ploiement-du-registre-social-unique-anjouan-pr%C3%A9pare-l%E2%80%99enregistrement-de-6187-m%C3%A9nages-vuln%C3%A9rables-.html)** — La Gazette des Comores, 30 December 2026
+
+Comoros briefed local leaders on Anjouan on 29 December 2026 before surveys for the Single Social Registry. The island phase is to enrol 6,187 vulnerable households in 29 villages.
 
 </div>
 
@@ -1205,6 +1215,22 @@ Mali's housing ministry put its one-stop land office online on 22 December 2026.
 
 </div>
 
+## Mauritania
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lagoud real-estate document platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Laagoud : un nouveau service permettant d'effectuer des transactions numériques dans le secteur immobilier en Mauritanie](https://fr.saharamedias.net/laagoud-un-nouveau-service-permettant-deffectuer-des-transactions-numeriques-dans-le-secteur-immobilier-en-mauritanie/)** — Sahara Médias, 30 December 2026
+
+Mauritania has launched Laagoud, a set of ten digital property services on the Khidmaty portal. The services are to reach all wilayas by the end of 2027 and the whole territory by the end of 2028.
+
+</div>
+
+</div>
+
 ## Morocco
 
 <div class="monthly-story" markdown="1">
@@ -1446,6 +1472,8 @@ Senegal's Justice Minister, Moussa Sarr, agreed on 10 November 2026 to deploy AP
 
 
 
+
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1542,6 +1570,21 @@ Sierra Leone's online business registration system, launched on 10 November 2026
 **[Sierra Leone Police receive digital equipment to strengthen firearms tracking](https://sierraloaded.sl/news/sierra-leone-police-receive-digital-equipment/)** — Sierraloaded, 12 December 2026
 
 Sierra Leone's police have received computers to run ArmStriker, a database for registering and tracing firearms and ammunition. The Centre for Arms Violence Reduction developed the system.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Digital Farmer Registry</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sierra Leone links digital farmer registry to national ID infrastructure](https://www.biometricupdate.com/202612/sierra-leone-links-digital-farmer-registry-to-national-id-infrastructure)** — Biometric Update, 30 December 2026
+
+Sierra Leone's pilot digital farmer registry has enrolled 2,000 farmers against a first-phase target of 300,000. Enrolment requires the national ID. Nationwide rollout is planned for the first half of 2027.
 
 </div>
 
@@ -1759,6 +1802,14 @@ Uganda's Registration Services Bureau launched URSB Connect, a mobile app, on 5 
 **[Gov't extends digital number plate deadline to 2028 for private vehicles](https://nilepost.co.ug/news/397237/govt-extends-digital-number-plate-deadline-to-2028-for-private-vehicles)** — Nile Post, 29 December 2026
 
 Uganda has extended the deadline for private vehicles to fit digital number plates from 5 January 2027 to 5 January 2028. Government vehicles must switch by 1 July 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government extends digital number plate deadline for vehicles until 2028](https://www.monitor.co.ug/uganda/news/national/government-extends-digital-number-plate-deadline-for-vehicles-until-2028-11264042)** — Daily Monitor, 29 December 2026
+
+Uganda set 5 January 2027 as the deadline for replacing vehicle plates with digital ones. In December 2026 the works ministry moved it to 1 July 2027 for government vehicles and 5 January 2028 for others. About 1,384 of more than 47,000 applicants have paid and received plates.
 
 </div>
 

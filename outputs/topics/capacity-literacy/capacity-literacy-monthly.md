@@ -4,7 +4,7 @@ compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 subject: capacity.literacy
 places: BFA; CPV; COG; CIV; COD; EGY; GAB; GMB; GHA; GIN; KEN; LBR; MDG; MWI; MUS; MOZ; NGA; SEN; SLE; ZAF; SDN; TGO; TUN; UGA; ZMB
-record: b813d1afe37b
+record: 089f33ece78d
 ---
 
 # News, Nov – Dec 2026
@@ -88,6 +88,20 @@ Burkina Faso's communications regulator and the association EducommuniK opened a
 **[Empregadores antecipam saldo de 89 milhões de empregos até 2032; na IA, ganhos e perdas quase se anulam](https://expressodasilhas.cv/eitec/2026/12/13/empregadores-antecipam-saldo-de-89-milhoes-de-empregos-ate-2032-na-ia-ganhos-e-perdas-quase-se-anulam/105837)** — Expresso das Ilhas, 13 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 The World Economic Forum projects 217 million jobs created and 128 million lost by 2032, Expresso das Ilhas reported. Its survey of large employers expects artificial intelligence to be a major source of both.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cabo Verde Empreende programme, digital-literacy strand</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ministro António Baptista propõe programa “Cabo Verde Empreende” e defende reforço do investimento no setor primário](https://www.governo.cv/ministro-antonio-baptista-propoe-programa-cabo-verde-empreende-e-defende-reforco-do-investimento-no-setor-primario/)** — Governo de Cabo Verde, 30 December 2026
+
+Cabo Verde's economy and digital transition minister said in December 2026 that the government is preparing a Cabo Verde Empreende programme for January 2027. It includes digital literacy and safer use of cyberspace. The telecommunications and digital economy directorate leads that strand.
 
 </div>
 

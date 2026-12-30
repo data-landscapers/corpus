@@ -4,7 +4,7 @@ compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 subject: geopol.china
 places: AGO; DJI; ETH; GAB; KEN; RWA; TZA; TGO; TUN; ZMB
-record: de5695f4de00
+record: 88279998481b
 ---
 
 # News, Nov – Dec 2026
@@ -128,6 +128,20 @@ Gabon's government and Huawei signed three memoranda of understanding and a dona
 **[Gabon : Huawei et l’État concluent trois accords pour accélérer la transformation numérique du pays](https://gaboninfos.com/gabon-huawei-etat-concluent-trois-accords-accelerer-transformation-numerique-pays/)** — Gabon Infos, 9 November 2026
 
 Gabon Infos reported on 9 November 2026 three memoranda between the Gabonese state and Huawei, signed in Shanghai. They cover fibre, Wi-Fi 6 and 5G for public universities, and AI training centres. The security accord covers smart urban surveillance, border-zone systems and linked security infrastructure.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Gabon-China agreements of November 2026, interministerial follow-up</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Coopération Gabon-Chine : jusqu’à 30 % d’exécution pour certains accords bilatéraux signés en novembre 2026](https://www.gabonreview.com/cooperation-gabon-chine-jusqua-30-dexecution-pour-certains-accords-bilateraux-signes-en-novembre-2026/)** — Gabonreview, 30 December 2026
+
+A Gabonese minister said most accords signed with China in November 2026 are already at least 10% executed, some up to 30%. He spoke after an interministerial council on 28 December 2026. The accords' follow-up includes digital projects under Chinese financing.
 
 </div>
 

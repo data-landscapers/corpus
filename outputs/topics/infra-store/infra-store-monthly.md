@@ -4,7 +4,7 @@ compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 subject: infra.store
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; COM; COD; EGY; SWZ; ETH; GHA; KEN; LSO; MRT; MUS; MAR; MOZ; NGA; SEN; SYC; ZAF; SDN; TZA; TGO
-record: 6e528c34b8cd
+record: 6008ef6858e1
 ---
 
 # News, Nov – Dec 2026
@@ -118,6 +118,20 @@ Algeria published three presidential decrees in Journal officiel no. 81. They cr
 **[أيت مسعودان: قطاع الصحة يولي أهمية بالغة لتحديث ورقمنة مسار تحويل المرضى](https://news.radioalgerie.dz/ar/node/102281)** — Radio Algérienne, 24 December 2026
 
 Algeria's health minister told parliament the sector runs more than 45 digital platforms and has built a ministry data centre. The ministry is also digitising patient transfers between hospitals.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Djillali Liabes University data centre, Sidi Bel Abbès</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[سيدي بلعباس: جامعة "جيلالي ليابس" وشركة "هواوي" تبحثان انجاز مركز بيانات متطور](https://news.radioalgerie.dz/ar/node/102707)** — Radio Algérienne, 30 December 2026
+
+The University of Sidi Bel Abbes and Huawei Algeria discussed plans for an advanced data centre in December 2026. It would serve research and the university's digital platforms. No agreement or cost was announced.
 
 </div>
 
@@ -420,6 +434,20 @@ Microsoft's regional general manager asked Egypt's central bank in December 2026
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NEOIX and DAI Infrastruktur data-centre complex, near Cairo</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UK-German consortium plans $14 billion data centre complex in Egypt with 2,000 MW capacity](https://ictbusiness.org/en/uk-german-consortium-plans-14-billion-data-centre-complex-in-egypt-with-2000-mw/)** — ICT Business, 29 December 2026
+
+Britain's NEOIX and Germany's DAI Infrastruktur plan a data centre complex near Cairo, reported in December 2026. The first phase is about US$1.92 billion for 250 MW, with 2,000 MW planned in all. It has not reached financial close, and the US$14 billion total is MEED's estimate.
+
+</div>
+
+</div>
+
 ## Eswatini
 
 <div class="monthly-story" markdown="1">
@@ -603,6 +631,14 @@ Kenya's ICT minister told Semafor the country is in advanced talks with East Afr
 **[Deputy Director Hardy Announces New Commitments in Africa](https://ustda.gov/deputy-director-hardy-announces-new-commitments-in-africa/)** — USTDA, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
 
 The US Trade and Development Agency announced funding for studies in four African countries. They include a data centre campus in Kenya and a power line linking Angola and the Democratic Republic of the Congo. Sierra Leone's study concerns a bridge to its main airport.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[U.S. Pledges Aid-to-Trade Shift as DFC, USTDA Tout Africa Deals After Mauritius Summit](https://andikamagazine.net/us-shifts-aid-to-trade-africa-mauritius-summit/)** — Andika Magazine, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+US officials described a shift from aid to commercial partnerships in Africa. The DFC cited over US$14.5 billion committed. That includes US$155 million of equity in WIOCC. The USTDA is funding work on a Kenyan data centre of 50 to 250 MW.
 
 </div>
 
@@ -1107,6 +1143,20 @@ South Africa's Human Rights Commission is considering subpoenas to get informati
 **[وزير الدولة بالمالية يوجه بتوسيع المظلة الضريبية والاستفادة من التحول الرقمي استعداداً لموازنة 2027](https://omdertimes.com/?p=177111)** — Omder Times, 8 December 2026
 
 Sudan's state finance minister told the tax authority to widen the tax base ahead of the 2027 budget. The tools named are the Baladna platform and electronic invoicing. He also said a tax and customs data centre is expected to be handed over.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sudanese Mineral Resources Company data centre, River Nile State</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مدير الموارد المعدنية يفتتح مركز البيانات بنهر النيل تعزيزاً للتحول الرقمي](https://albaladpost.net/?p=13076)** — Al-Balad Post, 28 December 2026
+
+The Sudanese Mineral Resources Company opened a data centre in River Nile State, reported in December 2026. It is meant to link head office with state offices and provide backup and disaster recovery for mining oversight data.
 
 </div>
 

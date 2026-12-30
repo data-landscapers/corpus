@@ -4,7 +4,7 @@ compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 subject: dpi.mis
 places: DZA; BEN; BWA; BFA; BDI; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 8d3b72bcb67c
+record: bfe27ea02373
 ---
 
 # News, Nov – Dec 2026
@@ -230,6 +230,20 @@ Algeria's health ministry issued an instruction on 27 December 2026 on moving pa
 **[إطلاق الدفتر الوطني لمتابعة الحمل وتطبيق "حملي DZ"](https://www.echoroukonline.com/%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d8%a7%d9%84%d8%af%d9%81%d8%aa%d8%b1-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a-%d9%84%d9%85%d8%aa%d8%a7%d8%a8%d8%b9%d8%a9-%d8%a7%d9%84%d8%ad%d9%85%d9%84-%d9%88%d8%aa%d8%b7)** — Echorouk El Yawmi, 27 December 2026
 
 Algeria's health ministry launched a national pregnancy follow-up record and the Hamli DZ app on 27 December 2026. The app gives women access to their digital medical file, reminders and a directory of maternity services.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CNAS litigation and legal-affairs case application</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الصندوق الوطني للتأمينات الاجتماعية يعزز رقمنة تسيير ملفات المنازعات والشؤون القانونية](https://news.radioalgerie.dz/ar/node/102644)** — Radio Algérienne, 29 December 2026
+
+Algeria's social insurance fund for salaried workers, CNAS, began training staff in December 2026 on an application for managing litigation and legal files. General use across its wilaya agencies is to follow.
 
 </div>
 
@@ -561,6 +575,21 @@ Côte d'Ivoire finished training asset managers on the asset-tracking module of 
 **[Le chef de l’Etat préside les travaux de la 15e séance du Conseil des ministres](https://www.adi.dj/public/article/139144)** — Agence Djiboutienne d’Information (ADI), 25 November 2026
 
 Djibouti's Council of Ministers heard that gender-based violence cases recorded by GBVIMS rose 25% to 971 in 2025. It reviewed the 2027 budget at FDJ 188 billion, and a minister reported on the ITU Plenipotentiary Conference.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Computerised patient record at the university hospital (CHU)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le chef de l’Etat préside les travaux de la 19e et ultime séance du Conseil des ministres de l'année 2026](https://adi.dj/public/index.php/article/139253)** — Agence Djiboutienne d’Information, 29 December 2026
+
+Djibouti's Council of Ministers took up 2027 budgets for public bodies at its last session of 2026. They include a computerised patient record at the university hospital and a supercomputer at the University of Djibouti. The social security fund CNSS is to modernise its information system.
 
 </div>
 
@@ -1046,6 +1075,7 @@ Guinea's tax directorate reported a 72% rise in cash receipts over 2024-2026. It
 
 </div>
 
+
 </div>
 
 ## Kenya
@@ -1440,6 +1470,22 @@ Malawi publishes ministries' reform results on a public portal. As updated on 12
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Migration Information and Data Analysis System (MIDAS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Immigration promises better services in 2027](https://malawi24.com/2026/12/28/immigration-promises-better-services-in-2027/)** — Malawi24, 28 December 2026
+
+Malawi's immigration chief has pledged to end passport queues by the end of 2027. The supplier contract covers about 100,000 booklets a year. He said it is too small for the backlog and is under review.
+
+</div>
+
+
+</div>
+
 ## Mali
 
 <div class="monthly-story" markdown="1">
@@ -1560,6 +1606,14 @@ Mauritania's health ministry launched a human resources information system on 12
 **[تحديث منصة «SIGAR» وتسليم 123 جهازًا لوحيًا لدعم رقمنة قطاع الصيد القاري في موريتانيا](https://ainmauritanie.net/archives/6257)** — عين موريتانيا, 14 December 2026
 
 Mauritania's inland fisheries agency presented an upgraded SIGAR data platform on 14 December 2026 and received 123 tablets funded by UNDP. Satellite monitoring widened from seven lakes to 16 during 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Amboud… distribution de tablettes pour renforcer les capacités numériques de 83 coopératives de pêche intérieure.](https://tawari.info/article/22643?lang=fr)** — Tawari.info, 29 December 2026
+
+Mauritania's inland fisheries agency arranged tablets and training for 83 fishing cooperatives at a workshop on 28 and 29 December 2026. The UNDP-backed effort aims to have cooperatives record data on their activity for sector statistics.
 
 </div>
 
@@ -1763,6 +1817,23 @@ Fès's provincial education directorate is moving to a digital platform to recor
 **[How AI is helping Mozambique to boost vaccine decision-making](https://www.gavi.org/vaccineswork/how-ai-helping-mozambique-boost-vaccine-decision-making)** — Gavi VaccinesWork, 4 November 2026
 
 Mozambique announced in September 2026 that it is extending its PAAD immunisation analytics platform from 15 districts to more than 80 across six provinces. The Ministry of Health and Zenysis developed it with Gavi support. It links more than a dozen health systems without replacing them.
+
+</div>
+
+</div>
+
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Biodiversity Information, Data and Monitoring Platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[BIOFIN: Mozambique advances biodiversity integration into national planning and budgeting](https://www.undp.org/mozambique/news/biofin-mozambique-advances-biodiversity-integration-national-planning-and-budgeting)** — UNDP Mozambique, 30 December 2026
+
+A Maputo workshop held from 14 to 18 December 2026 technically validated a national platform for biodiversity information and monitoring. It also validated guidelines for results-based budgeting. Both were developed with UNDP under the BIOFIN initiative.
 
 </div>
 
@@ -2609,6 +2680,34 @@ The Sfax branch of Tunisia's digital hospital has launched remote consultations 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Industry and innovation promotion agency (APII) information system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[APII to launch new information system](https://www.nessma.tv/en/tunisia/actu/apii-to-launch-new-information-system/613584)** — Nessma, 28 December 2026
+
+Tunisia's industry and innovation promotion agency, APII, is running final tests on a new information system, reported in December 2026. No launch date was given.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tunisian Land Information System (TLIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Office de la topographie et du cadastre : améliorer la performance et accélérer la mise en place du système d’information foncière](https://www.tunisienumerique.com/office-de-la-topographie-et-du-cadastre-ameliorer-la-performance-et-accelerer-la-mise-en-place-du-systeme-dinformation-fonciere/)** — Tunisie Numerique, 30 December 2026
+
+Tunisia's land information system, built with Korean cooperation, still faces unresolved procedural difficulties. On 30 December 2026 the equipment minister asked for its legal and fiscal provisions to be completed.
+
+</div>
+
+</div>
+
 ## Uganda
 
 <div class="monthly-story" markdown="1">
@@ -2828,6 +2927,14 @@ Zimbabwe's Judicial Service Commission said on 11 December 2026 that five courts
 **[Thirteen local courts to go digital from January next year](https://www.heraldonline.co.zw/thirteen-local-courts-to-go-digital-from-january-next-year/)** — The Herald (Zimbabwe), 24 December 2026
 
 Thirteen magistrates' courts in Harare and Bulawayo provinces will move to electronic case management from 1 January 2027. Filing and correspondence will be electronic, and court users must register on the system.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Dawn of new era: Courts go fully digital](https://www.heraldonline.co.zw/dawn-of-new-era-courts-go-fully-digital/)** — The Herald (Zimbabwe), 29 December 2026
+
+Zimbabwe's courts will stop accepting paper filings at midnight on 31 December 2026. The electronic case system is being extended to the Harare and Bulawayo stations not yet on it. Court stations offer free internet hubs for people without access.
 
 </div>
 

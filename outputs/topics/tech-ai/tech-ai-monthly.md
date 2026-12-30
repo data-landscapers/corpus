@@ -4,7 +4,7 @@ compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 subject: tech.ai
 places: DZA; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 4db9243f5508
+record: 85b137fccedc
 ---
 
 # News, Nov – Dec 2026
@@ -1223,6 +1223,20 @@ A Xinhua feature presents China's open-source AI models as help for developing c
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Orange Digital Center local-language voice dataset</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Hackathon sur les langues locales](https://engageforchange.orange.com/fr/news/acc42fbc-1723-4ac7-834f-d84baa7c9519)** — Orange Guinée, 29 December 2026
+
+Orange Guinée held a hackathon final on 17 December 2026 on collecting voice recordings in seven Guinean languages. The recordings are meant to build a database for artificial intelligence. No data volume was published.
+
+</div>
+
+</div>
+
 ## Kenya
 
 <div class="monthly-story" markdown="1">
@@ -1776,6 +1790,20 @@ State Informatics Limited of Mauritius has signed an agreement with Link2Grow to
 **[Emploi : Ces métiers que l’intelligence artificielle pourrait rendre obsolètes](https://lexpress.mu/s/ces-metiers-que-lintelligence-artificielle-pourrait-rendre-obsoletes-566222)** — L'Express (Maurice), 27 December 2026
 
 Mauritius's Human Resource Development Council found 48% of surveyed firms already see simple tasks automated. Among 65 firms, about 41% of tasks could be automated within three years. Full studies are due in January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Guidance Notes on the Responsible Use of Artificial Intelligence in Financial Services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[\[Blog\] Quand la conformité devient algorithmique : Intelligence artificielle, supervision financière et nouveau risque de crédibilité pour Maurice](https://defimedia.info/blog-quand-la-conformite-devient-algorithmique-intelligence-artificielle-supervision-financiere-et)** — Le Défi Media, 28 December 2026
+
+A consultant argues that AI can make compliance look rigorous without improving risk control. Writing in Le Défi Media in Mauritius, he warns against trusting a system's silence. He asks who answers when a provider's systems fail.
 
 </div>
 
@@ -2665,6 +2693,22 @@ Lekker AI, a South African firm founded in 2025, offers retailers a tool that sh
 
 </div>
 
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Anti-Corruption Tracker Information System (ACTis)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI Tool Takes Aim at Corruption in South Africa](https://adf-magazine.com/2026/12/ai-tool-takes-aim-at-corruption-in-south-africa/)** — Africa Defense Forum, 29 December 2026
+
+South Africa's Institute for Security Studies launched its full Anti-Corruption Tracker in December 2026. The tool uses artificial intelligence to search court records, audit reports and other public sources for signs of corruption. Analysts assess what it finds.
+
+</div>
+
+</div>
+
 ## South Sudan
 
 <div class="monthly-story" markdown="1">
@@ -2820,6 +2864,20 @@ Tanzania's land transport regulator said in December 2026 that new regulations w
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EDLENS AI lesson-planning tool</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[How AI helps Tanga teachers spend less time preparing lessons](https://www.thecitizen.co.tz/tanzania/supplement/how-ai-helps-tanga-teachers-spend-less-time-preparing-lessons-11262704)** — The Citizen (Tanzania), 28 December 2026
+
+EDLENS AI, a locally built lesson planning tool, was reported in December 2026 as being piloted in about eight schools in Tanga, Tanzania. About 360 teachers had registered, though registration does not show regular use.
+
+</div>
+
+</div>
+
 ## Togo
 
 <div class="monthly-story" markdown="1">
@@ -2963,6 +3021,20 @@ Libya's Audit Bureau presented version 2 of its Diwan Bot AI platform in Tunis o
 **[قيس بن زايد: سيتم إدخال الذكاء الاصطناعي ضمن العمل الديواني خلال الأسبوع المقبل](https://radioexpressfm.com/ar/%d8%a7%d9%84%d8%a3%d8%ae%d8%a8%d8%a7%d8%b1/%d9%82%d9%8a%d8%b3-%d8%a8%d9%86-%d8%b2%d8%a7%d9%8a%d8%af-%d8%b3%d9%8a%d8%aa%d9%85-%d8%a5%d8%af%d8%ae%d8%a7%d9%84-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9/)** — Radio Express FM, 1 December 2026
 
 A Tunisian customs officer said on 1 December 2026 that AI would be added the following week to the targeting of risky declarations. He said tests had improved results by more than 25%. He also said 231 firms hold authorised economic operator status.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Social affairs ministry study on AI and the labour market</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[دراسة لوزارة الشؤون الاجتماعية: الذكاء الاصطناعي قد يتسبب في الاستغناء عن عدد كبير من الوظائف](https://ar.tunisienumerique.com/%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%84%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B4%D8%A4%D9%88%D9%86-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%B0%D9%83%D8%A7/)** — Tunisie Numerique, 29 December 2026
+
+Tunisia's social affairs minister said on 29 December 2026 that a ministry study finds artificial intelligence could eliminate many jobs. The ministry is concentrating on social work and care occupations, which it considers more resilient.
 
 </div>
 

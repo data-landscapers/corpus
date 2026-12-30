@@ -4,7 +4,7 @@ compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 subject: infra.cybersec
 places: DZA; AGO; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GMB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: e6af1f1c2ed7
+record: 6460685fc7f1
 ---
 
 # News, Nov – Dec 2026
@@ -417,6 +417,21 @@ Enapor, Cabo Verde's port company, joined a full-scale cyber-crisis exercise in 
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cadastro Social Único security incident, December 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Incidente informático condiciona acesso ao Cadastro Social Único em todo o país](https://www.inforpress.cv/en/incidente-informatico-condiciona-acesso-ao-cadastro-social-unico-em-todo-o-pais)** — Inforpress, 29 December 2026
+
+A suspected cyberattack on 28 December 2026 suspended registrations and updates on Cabo Verde's Single Social Registry across the country. Data loss or extraction has not been confirmed, and the case has gone to the Judicial Police.
+
+</div>
+
+</div>
+
 ## Central African Republic
 
 <div class="monthly-story" markdown="1">
@@ -530,6 +545,14 @@ The US Justice Department on 4 December 2026 described sextortion cases pursued 
 **[Cybercriminalité et sextorsion : 17 suspects interpellés à Abobo, avec l’appui du FBI](https://www.fratmat.info/article/2646858/societe/cybercriminalite-et-sextorsion-17-suspects-interpelles-a-abobo-avec-lappui-du-fbi)** — Fraternite Matin, 7 December 2026
 
 Police arrested 17 suspected members of a sextortion and cybercrime network in Abobo, Abidjan, on 5 December 2026. The national financial prosecutor said this brings arrests in the inquiry since August to more than 29. The FBI collaborated, and the suspects are presumed innocent.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lutte contre la cybercriminalité transfrontalière : Le FBI tend la main à la Côte d’Ivoire](https://afriksoir.net/lutte-contre-la-cybercriminalite-transfrontaliere-le-fbi-tend-la-main-a-la-cote-divoire/)** — Afrik Soir, 30 December 2026
+
+A US federal sextortion prosecutor visited Côte d'Ivoire's economic and financial crime unit on 23 and 24 July 2026. The two sides discussed a transnational task force, with the FBI helping to identify suspects. Arrests and prosecutions would remain with Ivorian authorities.
 
 </div>
 
@@ -1384,6 +1407,14 @@ Madagascar's electoral commission reported 10,036,156 registered voters on 23 De
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[ADMINISTRATION - Les demandes de passeport en ligne reprennent](https://www.lexpress.mg/2026/12/administration-les-demandes-de.html)** — L'Express de Madagascar, 30 December 2026
+
+Madagascar's national police have reopened online passport applications after several weeks' suspension over hacking risks. The police said they had added security measures.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1484,6 +1515,20 @@ Mali's National Transitional Council voted on 19 November 2026, by 119 votes in 
 **[Douanes : Le seuil des 1.000 milliards de fcfa franchi](https://lessor.ml/posts/douanes-le-seuil-des-1000-milliards-de-fcfa-franchi-6b28fd563fb4a)** — L'Essor, 21 December 2026
 
 Mali's customs passed CFAF 1,000 billion in revenue on 30 November 2026. The annual target was CFAF 975 billion. A cyberattack hit its computer system on 21 September. That month's takings fell to CFAF 55.9 billion, the year's lowest.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">.ml country-code internet domain</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cybercriminalité : «.ml » convoité par de sites suspects](https://malijet.com/a_la_une_du_mali/313471-cybercriminalite-ml-convoite-par-de-sites-suspects.html)** — Malijet, 28 December 2026
+
+The French firm RayonGo counted 2,219 addresses under Mali's .ml domain among 393,366 suspect ones, in a report dated 19 December 2026. Many imitated Facebook or WhatsApp. Mali's cybercrime unit logged 1,338 cases in 2025.
 
 </div>
 
@@ -2013,6 +2058,20 @@ Truecaller says it identified 69.2 billion spam calls in Nigeria from January to
 **[Deepfake fraud expands despite declining fraud rates in African markets](https://businessamlive.com/deepfake-fraud-expands-despite-declining-fraud-rates-in-african-markets/)** — Business A.M., 27 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Sumsub's 2026-2027 fraud report records a 1,205% rise in deepfake activity in Algeria, the highest growth globally. Deepfakes rose 88% in Nigeria and 203% in Morocco, although overall identity fraud rates fell in both countries.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central bank Cybersecurity Self-Assessment Tool (CSAT)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigerian banks, fintechs lose billions as AI-powered cyberattacks rise](https://nairametrics.com/2026/12/29/nigerian-banks-fintechs-lose-billions-as-ai-powered-cyberattacks-rise/)** — Nairametrics, 29 December 2026
+
+AltSchool Africa's chief executive estimates that attackers have taken over $3 million from several Nigerian fintech platforms since September 2026. No official figure exists. Practitioners point to artificial intelligence and also to weak identity checks.
 
 </div>
 
@@ -3012,6 +3071,14 @@ Zambia's cyber security agency said on 28 December 2026 that it is tracing the I
 **[Zambia says IP addresses behind govt website hacks tracked](https://www.zambiamonitor.com/zambia-says-ip-addresses-behind-govt-website-hacks-tracked/)** — Zambia Monitor, 29 December 2026
 
 Zambia's cyber security agency says it has identified IP addresses used in attacks on government websites, but investigators are still establishing who was responsible. It said five sites had been restored and no data stolen.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[ZAMPORTAL was not compromised in recent cyberattacks – ZCSA](https://diggers.news/local/2026/12/30/zamportal-was-not-compromised-in-recent-cyberattacks-zcsa/)** — News Diggers!, 30 December 2026
+
+Zambia's cyber security agency says recent attacks on some government websites did not compromise ZAMPORTAL, the government service bus. The hackers were protesting against proposals to remove presidential term limits and lengthen MPs' terms.
 
 </div>
 

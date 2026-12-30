@@ -3,8 +3,8 @@ title: National statistics — News, November – December 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 subject: data.statistics
-places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; GNQ; SWZ; ETH; GAB; GHA; GIN; LSO; LBY; MDG; MWI; MLI; MRT; MOZ; NAM; NER; NGA; STP; SEN; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
-record: c536b7b6d277
+places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; EGY; GNQ; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MOZ; NAM; NER; NGA; STP; SEN; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
+record: 6cdf8733d6ec
 ---
 
 # News, Nov – Dec 2026
@@ -36,6 +36,8 @@ record: c536b7b6d277
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dr-congo">DR Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#egypt">Egypt</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#equatorial-guinea">Equatorial Guinea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#eswatini">Eswatini</a>
@@ -47,6 +49,8 @@ record: c536b7b6d277
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#guinea">Guinea</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#lesotho">Lesotho</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -359,6 +363,20 @@ Congo's statistics institute and MTN Congo agreed to form a joint working group,
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fifth general population and housing census (RGPH-5)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ANATOLE COLLINET MAKOSSO OFFICIALISE LA PUBLICATION DES RÉSULTATS DU RGPH-5](https://www.primature.gouv.cg/2026/11/11/anatole-collinet-makosso-officialise-la-publication-des-resultats-du-rgph-5/)** — Primature, 11 November 2026
+
+Congo's Prime Minister released final census results on 10 November 2026. They give 6,650,650 inhabitants in 2026. He told officials to use them for policy, budgets and the 2027-2031 development plan.
+
+</div>
+
+</div>
+
 
 <div class="monthly-story" markdown="1">
 
@@ -451,6 +469,36 @@ Côte d'Ivoire approved the final results of its 2026 Multiple Indicator Cluster
 **[Corredor do Lobito aposta na inteligência de dados com criação de Observatório de Transportes e apoio europeu de 5 milhões de euros](https://www.fetrans.ao/artigo/corredor-do-lobito-aposta-na-inteligncia-de-dados-com-criao-de-observatrio-de-transportes-e-apoio-europeu-de-5-milhes-de-euros)** — FETRANS Notícias, 5 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 Expertise France opened recruitment on 30 November 2026 for a transport data analyst. The analyst will help set up a transport observatory for the Lobito Corridor. A European Union project of 5 million euros funds the work, run with GIZ and Enabel.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Second general population and housing census</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RGPH-2 : Guylain Nyembo sensibilise au Maniema, la cartographie censitaire attendue dans deux mois](https://actualite.cd/2026/12/10/rgph-2-guylain-nyembo-sensibilise-au-maniema-la-cartographie-censitaire-attendue-dans)** — ACTUALITE.CD, 10 December 2026
+
+DR Congo's planning minister expects census mapping to start in about two months. Enumeration is due in July 2027. He told Maniema officials that individual data would not reach security services or tax officials.
+
+</div>
+
+</div>
+
+## Egypt
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Statistics agency release programme and publication calendar</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الإحصاء يصدر العدد السابع عشر بعد المائة من الكتاب الإحصائي السنوي 2026](https://capmas.gov.eg/mediaLanding/news/13594)** — CAPMAS, 30 December 2026
+
+Egypt's statistics agency CAPMAS issued the 117th edition of its Statistical Yearbook, for 2026, in December 2026. It gathers official economic, social, demographic and environmental time series, and the full data are on the agency's website.
 
 </div>
 
@@ -642,6 +690,22 @@ Guinea's planning ministry reported provisional real GDP growth of 8.7% year on 
 
 </div>
 
+## Kenya
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">2029 Population and Housing Census</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PS Makokha Seeks Ksh 18.6B for Preparations Ahead of 2029 National Census](https://www.kenyans.co.ke/news/129690-ps-makokha-seeks-ksh-186b-preparations-ahead-2029-national-census)** — Kenyans.co.ke, 26 November 2026
+
+Kenya's State Department for Economic Planning told MPs it needs KSh19.147 billion in 2027/28 to prepare for the 2029 census. Only KSh500 million is proposed. MPs questioned the request, citing low spending of the department's current budget.
+
+</div>
+
+</div>
+
 ## Lesotho
 
 <div class="monthly-story" markdown="1">
@@ -725,6 +789,14 @@ A Libyan health ministry report published in December 2026 puts the population a
 
 <div class="bulletin-item" markdown="1">
 
+**[RGPH-4 : L'INSTAT et l'UNFPA renforcent la concertation autour de la mobilisation des ressources](https://www.instat.mg/p/plan-daction-pour-la-mobilisation-des-ressources-du-rgph-4)** — INSTAT, 5 November 2026
+
+Madagascar's statistics institute and UNFPA met on 5-6 November 2026 to plan census funding. The plan is to set shares for the state, partners and business. Enumeration is planned for 2028.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[Appui de la CEA pour renforcer l'utilisation des outils numériques de suivi et de contrôle qualité du RGPH-4](https://www.instat.mg/p/appui-de-la-cea-pour-renforcer-lutilisation-des-outils-numeriques-de-suivi-et-de-controle-qualite-du-rgph-4)** — INSTAT Madagascar, 29 November 2026
 
 Madagascar's statistics institute INSTAT held a five-day workshop in Antananarivo from 16 to 20 November 2026, with UNECA technical support and UNFPA funding. It trained census teams on digital tools for the fourth population and housing census, including quality-control dashboards, tablet-based collection and data security. INSTAT says this will be the country's first census run entirely with digital tools.
@@ -805,6 +877,20 @@ The board of Mali's national employment and training observatory met to review 2
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Household living conditions survey 2025-2026 (EPCV)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ouverture d’un atelier de présentation des résultats définitifs de l’Enquête permanente sur les conditions de vie des ménages 2025-2026](https://ami.mr/fr/archives/305446)** — Agence mauritanienne d'information, 2 November 2026
+
+Mauritania's statistics agency ANSADE has its final 2025-2026 household survey results. The economy minister said monetary poverty fell from 28.2% in 2019 to 25.7% in 2025. Extreme poverty fell from 12.8% to 11.2%.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Multiple Indicator Cluster Survey, seventh round (MICS 2026)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -846,6 +932,8 @@ INTIC took part in the formal kick-off of Mozambique's national household and in
 </div>
 
 </div>
+
+
 
 <div class="monthly-story" markdown="1">
 
@@ -1021,6 +1109,20 @@ Senegal's first cashew production survey in more than a decade has reached a pro
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Second inclusive-data country action plan, 2027-2029</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Données inclusives : Le Sénégal veut enfin rendre visibles ceux que les statistiques oublient](https://senego.com/donnees-inclusives-le-senegal-veut-enfin-rendre-visibles-ceux-que-les-statistiques-oublient_2040540.html)** — Senego, 30 December 2026
+
+Senegal began drafting a second Inclusive Data Charter plan, for 2027 to 2029. A Dakar workshop on 30 December 2026 took up the work. Officials had pointed to gaps in data availability, breakdown, sharing and use.
+
+</div>
+
+</div>
+
 ## Seychelles
 
 <div class="monthly-story" markdown="1">
@@ -1099,6 +1201,14 @@ Statistics Sierra Leone said in December 2026 that census counting continues unt
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Sierra Leone resumes unfinished census on 4 January](https://frontlineafrica.tv/sierra-leone-census-resumes-january-4-2027/)** — Frontline Africa, 29 December 2026
+
+Sierra Leone's digital census resumes on 4 January 2027 to reach households missed before main counting closed on 18 December 2026. Fieldwork is due to run to 20 January. Delayed pay, missing staff and connectivity problems had disrupted the count.
+
+</div>
+
 </div>
 
 ## South Africa
@@ -1162,6 +1272,20 @@ Zanzibar's statistics office renewed a five-year partnership with ZRCP on 10 Dec
 </div>
 
 ## Tunisia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Quarterly employment and unemployment indicators (INS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Indicateurs de l’emploi et du chômage, troisième trimestre 2026](https://www.ins.tn/publication/indicateurs-de-lemploi-et-du-chomage-troisieme-trimestre-2026)** — Institut National de la Statistique, 15 November 2026
+
+Tunisia's National Institute of Statistics put unemployment at 15% in the third quarter of 2026, against 14.9% in the second. The rate was 22.1% for women, 11.8% for men and 37.2% for people aged 15 to 24.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 

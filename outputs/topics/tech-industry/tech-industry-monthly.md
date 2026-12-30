@@ -4,7 +4,7 @@ compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 subject: tech.industry
 places: DZA; BEN; BWA; CMR; CPV; CIV; COD; EGY; GNQ; SWZ; ETH; GMB; GIN; KEN; MDG; MRT; MAR; NAM; NGA; RWA; SEN; SLE; ZAF; TGO; TUN; ZMB; ZWE
-record: 29f36490259c
+record: 5ca74b65bbe4
 ---
 
 # News, Nov – Dec 2026
@@ -777,6 +777,34 @@ Blaaiz, a fintech founded by Nigerians, said it has bought Knit, a Toronto stabl
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Lagos Life browser game</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[2026 in Review: The Investments, Policies and Innovations Reshaping Nigeria’s Digital Economy](https://guardian.ng/business-services/2026-in-review-the-investments-policies-and-innovations-reshaping-nigerias-digital-economy/)** — The Guardian Nigeria, 28 December 2026
+
+A Guardian Nigeria review of 2026 argues that the digital economy's central question has shifted from access to economic value. It points to fintech lending, strained networks, new government digital systems, cloud and AI infrastructure and concentrated startup funding.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Wellahealth app-based micro-insurance</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[How Wellahealth turned ₦500 health insurance into a profitable business in 2026](https://techcabal.com/2026/12/30/wellahealth-2026-profitable/)** — TechCabal, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Wellahealth, a Nigerian health technology company, says it became profitable in 2026 by selling micro-insurance through fintech apps. It plans to launch in Kenya in the first quarter of 2027.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -913,6 +941,14 @@ ITWeb reported on 16 November 2026 that MTN Group and Telkom have entered discus
 **[Telkom SA SOC Limited - Cautionary Announcement: Discussions between Telkom and MTN Group Limited](https://www.businessday.co.za/sens/566318/)** — Telkom SA SOC Limited (JSE SENS), 16 November 2026
 
 Telkom SA issued a cautionary announcement on 16 November 2026 telling shareholders it had entered discussions with MTN Group after an approach by MTN. If they succeed, MTN would offer for all of Telkom's shares, with cash consideration and a share alternative contemplated. Terms are subject to negotiation, discussions are at an early stage and no transaction is certain.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Telkom, MTN takeover discussions remain ongoing](https://www.itweb.co.za/article/telkom-mtn-takeover-discussions-remain-ongoing/xA9PO7NEBZRvo4J8)** — ITWeb South Africa, 30 December 2026
+
+Telkom renewed its cautionary announcement on 30 December 2026, saying talks on a possible MTN offer for all its shares continue. A transaction is not certain, and no value or timeline was disclosed.
 
 </div>
 

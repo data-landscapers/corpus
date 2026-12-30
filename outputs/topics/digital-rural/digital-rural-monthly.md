@@ -3,8 +3,8 @@ title: Rural digital data capture — News, November – December 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 subject: digital.rural
-places: BDI; CMR; CAF; ETH; GAB; MOZ; NGA; SDN; TZA; UGA; ZMB; ZWE
-record: 4360aeebc2b3
+places: BDI; CMR; CAF; ETH; GAB; MAR; MOZ; NGA; SDN; TZA; UGA; ZMB; ZWE
+record: 076cec42c751
 ---
 
 # News, Nov – Dec 2026
@@ -19,6 +19,8 @@ record: 4360aeebc2b3
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gabon">Gabon</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mozambique">Mozambique</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -126,6 +128,22 @@ Zipline, a US company, has proposed drone delivery of blood, vaccines and medici
 **[Gabon | Transformation numérique : Zipline à la rencontre des acteurs institutionnels pour explorer de nouvelles solutions technologiques](https://economie-numerique.gouv.ga/gabon-transformation-numerique-zipline-a-la-rencontre-des-acteurs-institutionnels-pour-explorer-de-nouvelles-solutions-technologiques/)** — Ministère de l'Économie numérique (Gabon), 10 December 2026
 
 Gabon's digital economy ministry is hosting an exploratory visit by Zipline, a company that delivers health supplies by drone. On the first day it met the digital economy and health ministers and the data protection authority.
+
+</div>
+
+</div>
+
+## Morocco
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">School connectivity and ICT provision</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Santé et éducation au Maroc : où en est la transition numérique ?](https://lematin.ma/nation/sante-et-education-au-maroc-ou-en-est-la-transition-numerique/383648)** — Le Matin, 30 December 2026
+
+The Digital Cooperation Organization's Digital Economy Navigator 2026 ranks Morocco 62nd of 100 countries on digital health, scoring 69.3 out of 100. Its national digital health ecosystem scores 35. Some 66.1% of internet users surveyed had used a remote consultation.
 
 </div>
 

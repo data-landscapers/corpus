@@ -4,7 +4,7 @@ compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 subject: dpi.pay
 places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; CAF; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: c547544a0879
+record: 812b48a491ea
 ---
 
 # News, Nov – Dec 2026
@@ -275,6 +275,20 @@ An Algerian decree published on 16 December 2026 amends the 2015 rules on non-ca
 **[Paiement électronique : Djezzy et la BNA s'allient pour équiper des commerçants en TPE](https://www.tsa-algerie.com/paiement-electronique-djezzy-et-la-bna-sallient-pour-equiper-des-commercants-en-tpe/)** — TSA Algérie, 24 December 2026
 
 Djezzy and Banque Nationale d'Algérie agreed to put payment terminals in Djezzy's sales outlets. Merchants will be able to enrol online with electronic identity checks.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Remote bank account opening for nationals abroad</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Chaib : le ministère des Affaires étrangères œuvre à concrétiser plusieurs projets pour mieux prendre en charge les préoccupations de la diaspora](https://news.radioalgerie.dz/fr/node/102633)** — Radio Algérienne, 29 December 2026
+
+Algeria said in December 2026 that remote biometric passport renewal has run since June and about 170,000 apostille stickers have been issued since July. Consular posts still await connection to the civil status register. Remote bank accounts for nationals abroad are due in early 2027.
 
 </div>
 
@@ -668,6 +682,25 @@ UBA Cameroun told customers it now applies a special charge of FCFA 4 per transa
 </div>
 
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Stamp duty on cash payments of FCFA 100,000 or more (2027 finance law, article 470 ter)</p>
+
+
+
+
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Cameroun : En 2027, les paiements électroniques encouragés et les achats en espèces dès 100 000 FCFA taxés à 1 %](https://www.digitalbusiness.africa/cameroun-en-2027-les-paiements-electroniques-encourages-et-les-achats-en-especes-des-100-000-fcfa-taxes-a-1/)** — Digital Business Africa, 29 December 2026
+
+Cameroon's 2027 finance law, promulgated on 24 December 2026, sets a 1% stamp duty on cash purchases of FCFA 100,000 or more. Transfers, cheques, cards and electronic money are exempt. Businesses must offer at least one way to pay other than cash.
+
+</div>
+
+
+</div>
 
 
 <div class="monthly-story" markdown="1">
@@ -1639,6 +1672,14 @@ The ILO and the Ethiopian Horticulture Producer Exporters Association aim to mov
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[ILO backs digital wage transition to empower Ethiopia’s horticulture workers](https://www.ilo.org/resource/news/ilo-backs-digital-wage-transition-empower-ethiopia%E2%80%99s-horticulture-workers)** — International Labour Organization, 29 December 2026
+
+The ILO says its digital wage initiative could reach up to 10,000 Ethiopian horticulture workers. At least half would be women. The figure depends on farm selection and baseline checks.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1694,6 +1735,7 @@ M-PESA Ethiopia said in December 2026 that customers of any bank app or wallet c
 Addis Ababa's Transport Bureau has directed all buses and taxis to accept digital payments. Enforcement will follow an awareness campaign, but no start date or penalties have been announced.
 
 </div>
+
 
 </div>
 
@@ -2573,6 +2615,7 @@ Economics journalist Fiacre Kakpo argues that removing mobile money taxes does n
 
 </div>
 
+
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">I&M Bank digital trade-finance platform</p>
@@ -2606,6 +2649,21 @@ Equity Bank Kenya acknowledged disruption to its digital banking services on 26 
 Equity Bank has added PAPSS cross-border payments, interoperable QR payments in Kenya and bank-to-mobile-money transfers. The services cover Kenya, Uganda and South Sudan, according to an update released on 22 December 2026.
 
 </div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Competition Authority market inquiry into retail payments and mobile money</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CAK Opens Inquiry into Mobile Money Agent Networks and Competition](https://www.kenyans.co.ke/news/130586-cak-opens-inquiry-mobile-money-agent-networks-and-competition)** — Kenyans.co.ke, 29 December 2026
+
+Kenya's Competition Authority opened an inquiry into retail payments and mobile money by a gazette notice of 24 December 2026. It will examine charges, agent networks, customer data, interoperability and the cost of switching providers. Submissions are due within 21 days.
+
+</div>
+
 
 </div>
 
@@ -3233,6 +3291,20 @@ Mali's fuel distributor NDC Energies has announced a partnership with Orange Mon
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SAMA Money virtual Visa card</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mali : SAMA Money propose une carte Visa virtuelle gratuite](https://malijet.com/actualite_economique_du_mali/313491-mali-sama-money-propose-une-carte-visa-virtuelle-gratuite.html)** — Malijet, 30 December 2026
+
+SAMA Money, a Malian fintech, is offering a free virtual Visa card for online purchases and subscriptions. Users request it in the company's app and activate it from 1,000 CFA francs.
+
+</div>
+
+</div>
+
 ## Mauritania
 
 <div class="monthly-story" markdown="1">
@@ -3374,6 +3446,20 @@ Moroccan traders' representatives welcomed Bank Al-Maghrib's fund for accepting 
 **[Le Maroc est-il prêt à faire face à une cyberattaque majeure ?](https://medias24.com/2026/12/27/le-maroc-est-il-pret-a-faire-face-a-une-cyberattaque-majeure-1807462/)** — Médias24, 27 December 2026
 
 Médias24 asks whether Morocco's payment system could keep running through a major cyberattack. It reports that Bank Al-Maghrib's new digital resilience requirements take effect in May 2028.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Barid Payment merchant acceptance offer (Barid Cash)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[بريد كاش توسع حلول الأداء الإلكتروني لفائدة الصناع التقليديين بجهة فاس مكناس](https://expresstv.ma/economie/161989/)** — Express TV, 28 December 2026
+
+Barid Cash showed card payment terminals and its SoftPOS phone app to artisans in Fès-Meknès, as reported in December 2026. The move extends the Barid Payment offer announced in December 2025.
 
 </div>
 
@@ -4646,6 +4732,20 @@ Cape Town will stop taking cash at three more offices from 1 January 2027: Parow
 **[South Africa’s African Bank caps PayShap after spike in fraud](https://africa.dailynewsegypt.com/african-bank-payshap-limits/)** — DNE Africa, 29 December 2026
 
 African Bank restored PayShap on 29 December 2026 with temporary caps of R24,999 outgoing and R50,000 incoming. It cited a spike in fraud. Its instant payment service remained suspended.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">On-site card payment of municipal debt, Johannesburg (Operation Buya Mthetho)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Johannesburg mayor’s debt crackdown comes with a payment terminal](https://techcabal.com/2026/12/30/johannesburg-speedpoint-debt-collection/)** — TechCabal, 30 December 2026
+
+Johannesburg officials are taking card payments on portable terminals during visits to debtors, in a drive launched on 8 December 2026. The city then reported R78 billion in outstanding debt.
 
 </div>
 

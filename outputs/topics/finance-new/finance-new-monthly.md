@@ -4,7 +4,7 @@ compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 subject: finance.new
 places: DZA; AGO; BEN; BFA; BDI; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; SWZ; ETH; GMB; KEN; LSO; MDG; MWI; MLI; MRT; MAR; MOZ; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA
-record: 3eff1c28d0f1
+record: c78cc087832b
 ---
 
 # News, Nov – Dec 2026
@@ -533,6 +533,14 @@ Eswatini launched the World Bank-funded Digital Eswatini Project, worth E1.1 bil
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Eswatini faces strict conditions to unlock US$65 million digital funding](https://www.finguardmagazine.com/technology/eswatini-faces-strict-conditions-to-unlock-us65-million-digital-funding/)** — FinGuard Magazine, 28 December 2026
+
+Eswatini must meet conditions to draw its full US$65 million Digital Eswatini financing, and missed milestones put part of it at risk. An ICT ministry official said this at the launch, reported in December 2026. The package combines two loans and a US$19.7 million IDA credit.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -790,6 +798,20 @@ CSM Technologies announced on 1 December 2026 two Malawi government contracts wo
 **[World Bank Group Launches Major Initiative to Transform Primary Health Care and Boost Medical Manufacturing in Eastern and Southern Africa](https://www.worldbank.org/en/news/press-release/2026/12/21/transform-primary-health-care-medical-manufacturing-eastern-southern-africa)** — World Bank Group, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
 The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health care programme starting in ten states. Uganda's first phase of US$410 million includes digitising medical supply chains.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">China-Malawi 300 million yuan agreement, 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Yearender: Malawi-China cooperation advances infrastructure, health and trade in 2026](https://eng.yidaiyilu.gov.cn/p/0QEH4I3R.html)** — Xinhua (Belt and Road Portal), 29 December 2026
+
+A Xinhua review dated December 2026 says Malawi and China signed a 300 million yuan agreement in February 2026. It supports infrastructure and government digitalisation. The package combines 100 million yuan in new grants with 200 million yuan committed earlier.
 
 </div>
 

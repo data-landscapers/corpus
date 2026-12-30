@@ -4,7 +4,7 @@ compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 subject: data.geospatial
 places: DZA; AGO; BEN; BDI; CMR; CIV; COD; EGY; ETH; GMB; GHA; KEN; LBR; LBY; MDG; MLI; MRT; MUS; MAR; NAM; NGA; RWA; STP; SEN; SYC; SOM; SSD; SDN; TGO; TUN
-record: 1d70a6d329be
+record: 2b7309ce2d48
 ---
 
 # News, Nov – Dec 2026
@@ -109,13 +109,6 @@ Angola's telecommunications ministry and its information society institute, INFO
 
 </div>
 
-<div class="bulletin-item" markdown="1">
-
-**[GGPEN apresenta Observa+ Comercial e novas oportunidades de negócio para startups](https://pti.ao/ggpen-apresenta-observa-comercial-e-novas-oportunidades-de-negocio-para-startups/)** — PTI, 16 December 2026
-
-Angola's space programme office, GGPEN, launched Observa+ Comercial on 15 December 2026. It is a satellite-imagery and geospatial-analysis platform with a marketplace, developed with Airbus, GEOSAT and INFOSI. GGPEN also presented InfosiDrive and Ping on Angola Cloud, and over 130 ANGOSAT-2 kits for start-ups.
-
-</div>
 
 </div>
 
@@ -550,6 +543,7 @@ Nigeria's communications regulator lists subscribers for each internet service p
 
 </div>
 
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -702,6 +696,54 @@ São Tomé and Príncipe held a workshop on disaster risk data from 7 to 11 Dece
 **[Senegal, Canada explore cooperation in geomatics and GeoAI](https://www.techreviewafrica.com/news/8670/senegal-canada-explore-cooperation-in-geomatics-and-geoai)** — Tech Review Africa, 4 December 2026
 
 Senegal's inter-institutional geomatics coordination group met Canada's ambassador, reported on 4 December 2026. The meeting, chaired by the head of Sénégal Numérique SA, followed a technical-assistance mission by Natural Resources Canada. The two sides discussed new cooperation in geomatics and GeoAI, and the report records no agreement.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NINKI-NANKA satellite constellation</p>
+
+
+
+<div class="bulletin-item" markdown="1">
+
+**[NINKI-NANKA : la future constellation satellitaire sera conçue et exploitée par des ingénieurs sénégalais (coordonnateur)](https://aps.sn/ninki-nanka-la-future-constellation-satellitaire-sera-concue-et-exploitee-par-des-ingenieurs-senegalais-coordonnateur/)** — APS, 29 December 2026
+
+The coordinator of Senegal's space programme said in December 2026 that Senegalese will design, build and run the Ninki-Nanka satellites. Public bodies will first be asked what infrastructure they need to store, process and share the data.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Souveraineté spatiale : le Sénégal veut valoriser ses propres données satellitaires avec ”NINKI-NANKA”](https://aps.sn/souverainete-spatiale-le-senegal-veut-valoriser-ses-propres-donnees-satellitaires-avec-ninki-nanka/)** — APS, 29 December 2026
+
+Senegal held a validation workshop on 29 December 2026 for Ninki-Nanka, a planned constellation of 14 Earth-observation satellites. The preliminary cost is 23.503 billion CFA francs, with the first two satellites due around 2029. The aim is to reduce reliance on foreign satellite data.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Senegal advances NINKI-NANKA satellite constellation project with institutional validation](https://techreviewafrica.com/news/9072/senegal-advances-ninki-nanka-satellite-constellation-project-with-institutional-validation)** — Tech Review Africa, 30 December 2026
+
+Senegal gave institutional validation to the NINKI-NANKA satellite constellation project on 29 December 2026, after an earlier technical validation. The workshop reviewed the mission analysis, economic and financial effects and the operational roadmap.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Environmental intelligence centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Aliou Gori Diouf : “Nous voulons nous doter d’un centre d’intelligence environnementale”](https://aps.sn/aliou-gori-diouf-nous-voulons-nous-doter-centre-dintelligence-environnementale/)** — APS, 29 December 2026
+
+Senegal's environment ministry said on 29 December 2026 that it wants an environmental intelligence centre. The centre would collect, analyse and pass on data about ecosystems and biodiversity. The goal is to anticipate problems before they occur.
 
 </div>
 

@@ -3,8 +3,8 @@ title: Regional collaboration — News, November – December 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 subject: gov.regional
-places: DZA; BEN; BWA; BFA; BDI; CMR; CAF; TCD; COM; COG; CIV; DJI; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TUN; UGA; ZMB; ZWE
-record: 7c1ce0d24e51
+places: DZA; BEN; BWA; BFA; BDI; CMR; CAF; TCD; COM; COG; CIV; DJI; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TUN; UGA; ZMB; ZWE
+record: 5db7e0f1232b
 ---
 
 # News, Nov – Dec 2026
@@ -33,6 +33,8 @@ record: 7c1ce0d24e51
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#djibouti">Djibouti</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#dr-congo">DR Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -162,6 +164,20 @@ Algeria has proposed inviting Benin, Burkina Faso, Cameroon, the Central African
 **[Coopération bilatérale : le Bénin et la Guinée ouvrent un nouveau chapitre de leur partenariat](https://fraternite.bj/cooperation-bilaterale-le-benin-et-la-guinee-ouvrent-un-nouveau-chapitre-de-leur-partenariat/)** — Fraternite, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a>
 
 Benin and Guinea named civil registration and personal identification as priorities for technical cooperation. The commitment came on 17 December 2026, during President Wadagni's visit to Conakry.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Trilateral border-modernisation steering committee</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria’s Non-Oil Export Expansion Push and Economic Benefits of Cameroon, Benin Republic Smart Border Management Pact](https://guardian.ng/opinion/nigerias-non-oil-export-expansion-push-and-economic-benefits-of-cameroon-benin-republic-smart-border-management-pact)** — The Guardian Nigeria, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
+
+An opinion article in The Guardian Nigeria discusses the customs cooperation pact that Nigeria, Cameroon and Benin signed on 9 December 2026. The author argues that better data exchange and faster clearance could lower the cost of cross-border trade.
 
 </div>
 
@@ -459,9 +475,9 @@ Chad brought fibre links into service in eastern localities at Amdjarass and beg
 
 <div class="bulletin-item" markdown="1">
 
-**[Chad Begins 1,028 km Fibre Optic Project Connecting to Kufra, Libya](https://libyaherald.com/2026/12/chad-launches-1028-km-fibre-optic-connection-to-southeastern-libyan-town-of-kufra/)** — Libya Herald, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
+**[Chad Begins 1,028 km Fibre Optic Project Connecting to Kufra, Libya](https://libyaherald.com/2026/12/updated-chad-launches-1028-km-fibre-optic-connection-to-southeastern-libyan-town-of-kufra)** — Libya Herald, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
 
-Chad's telecommunications minister laid the foundation stone for a fibre link from Amdjarass to Kufra in Libya. The ministry says Safitel Chad is financing a 1,028 km project, with 540 km of it in Chad.
+Chad began work in December 2026 on a 1,028 km fibre link from Amdjarass to Kufra in Libya. Safitel Chad is financing and building it. Libya's O3 Group says the arrangement includes capacity for Chad on the Medusa subsea cable at Benghazi.
 
 </div>
 
@@ -741,6 +757,22 @@ Djibouti launched a roadmap for the African Continental Free Trade Area, reporte
 
 </div>
 
+## DR Congo
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African Telecommunications Union headquarters</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[DR Congo Telecoms Ministry defends José Mpanda against allegations, cites sector reforms and international achievements](https://techreviewafrica.com/news/9070/dr-congo-telecoms-ministry-defends-jos-mpanda-against-allegations-cites-sector-reforms-and-international-achievements)** — Tech Review Africa, 30 December 2026
+
+DR Congo's telecoms ministry rejected allegations against Minister José Mpanda on 29 December 2026, including interference with the telecoms regulator. It says the institutional dispute stems from Constitutional Court proceedings brought by the government.
+
+</div>
+
+</div>
+
 ## Egypt
 
 <div class="monthly-story" markdown="1">
@@ -794,6 +826,20 @@ At its third ordinary session in Doha on 26 November 2026, the Council of Arab C
 **[مصر تفوز بمنصب النائب الثالث لرئيس مكتب الدورة العشرين للجنة المديرين العامين للمكاتب الإحصائية الوطنية في أفريقيا](https://www.capmas.gov.eg/mediaLanding/news/13587)** — Central Agency for Public Mobilization and Statistics, 20 December 2026
 
 Egypt's statistics agency CAPMAS won the post of third vice-chair of the bureau of the 20th Committee of Directors General of African national statistics offices. The session was held in Abuja on 14-16 December 2026. CAPMAS also backed updating the African Charter on Statistics on five conditions. They include documentation of AI models and human checks of their outputs.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Egypt-Bahrain memorandum on ICT and postal services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bahrain, Egypt sign two agreements in ICT and Islamic finance, seek to double $315 million bilateral trade](https://economymiddleeast.com/news/bahrain-egypt-sign-two-agreements-in-ict-and-islamic-finance-seek-to-double-315-million-bilateral-trade/)** — Economy Middle East, 28 December 2026
+
+Egypt and Bahrain signed an ICT memorandum covering AI, digital skills and data centres. They also launched Bareedi, a digital mail service from Egypt Post and Beyon Connect.
 
 </div>
 
@@ -2000,6 +2046,22 @@ Nigeria Customs said on 14 November 2026 that it is piloting a joint digital cus
 **[Adeniyi Pushes for Interconnected Border Systems to Boost Intra-African Trade](https://theeconomictimes.com.ng/2026/12/13/adeniyi-pushes-for-interconnected-border-systems-to-boost-intra-african-trade/)** — The Economic Times, 13 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Nigeria's customs chief announced that Nigeria, Benin and Cameroon would sign a declaration to pilot one-stop border posts at Sèmè-Kraké and Mfum-Ekok. The plan includes connecting their digital platforms.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria’s Non-Oil Export Expansion Push and Economic Benefits of Cameroon, Benin Republic Smart Border Management Pact](https://guardian.ng/opinion/nigerias-non-oil-export-expansion-push-and-economic-benefits-of-cameroon-benin-republic-smart-border-management-pact)** — The Guardian Nigeria, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
+
+An opinion article in The Guardian Nigeria discusses the customs cooperation pact that Nigeria, Cameroon and Benin signed on 9 December 2026. The author argues that better data exchange and faster clearance could lower the cost of cross-border trade.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Customs plans one-stop border post with Cameroon in Q1 2027](https://www.vanguardngr.com/2026/12/customs-plans-one-stop-border-post-with-cameroon-in-q1-2027/)** — Vanguard, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
+
+Nigeria Customs says it aims to open a one-stop border post with Cameroon in the first quarter of 2027. Work to integrate the two customs systems is under way.
 
 </div>
 

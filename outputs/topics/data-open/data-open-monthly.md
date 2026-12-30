@@ -4,7 +4,7 @@ compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 subject: data.open
 places: AGO; BWA; BFA; CAF; TCD; COD; GAB; GHA; GNB; KEN; LBR; LBY; MDG; MWI; MUS; MAR; NGA; SEN; SLE; SOM; ZAF; SSD; TGO; UGA
-record: 869a65aeed16
+record: f91467f52c79
 ---
 
 # News, Nov – Dec 2026
@@ -73,7 +73,6 @@ record: 869a65aeed16
 Angola opened free online access to the First Series of its official gazette in December 2026. The Second and Third Series are due in 2027, with the archive from 1975 to follow. The government is preparing to pilot a portal for submitting acts electronically.
 
 </div>
-
 
 </div>
 

@@ -4,7 +4,7 @@ compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 subject: capacity.training
 places: DZA; AGO; BEN; BFA; BDI; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; SWZ; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: da2b39a5a533
+record: 8db80072c2c6
 ---
 
 # News, Nov – Dec 2026
@@ -322,6 +322,20 @@ Cabo Verde's education ministry announced a national programme of citizenship an
 **[Airtel Africa Foundation Supports Digital Learning Facility at Chad University](https://techafricanews.com/2026/12/16/airtel-africa-foundation-digital-learning-facility-chad-university/)** — Tech Africa News, 16 December 2026
 
 The Airtel Africa Foundation reported a new agreement to support a multimedia learning room at the Digital University of Chad. No amount or signature date was stated.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">PATN digital-skills workshops for women and girls</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tchad : un atelier du PATN renforce les compétences numériques des femmes et des filles à Moussoro](https://www.alwihdainfo.com/tchad-un-atelier-du-patn-renforce-les-competences-numeriques-des-femmes-et-des-filles-a-moussoro/)** — Alwihda Info, 29 December 2026
+
+Chad's digital transformation support project opened a five-day workshop for women and girls in Moussoro on 29 December 2026. Training covers online selling, mobile money and an introduction to artificial intelligence. The World Bank supports the project.
 
 </div>
 
@@ -746,6 +760,22 @@ Gabon's posts and ICT institute, INPTIC, held its first board meeting in Librevi
 **[Gabon/Formation en IA : l'incubateur Ogooué Labs lance le projet « École 241 Kids »](https://agpgabon.ga/gabon-formation-en-ia-lincubateur-ogooue-labs-lance-le-projet-ecole-241-kids/)** — Agence Gabonaise de Presse, 22 December 2026
 
 Gabon's Ogooué Labs incubator launched a four-month AI, robotics and web programme for 90 secondary pupils in Greater Libreville. AFG Bank Gabon and Fondation Canal+ fund it. Applications close on 15 January 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[École 241 Kids : CANAL+ s’associe à Ogooué Labs pour former les jeunes au numérique](https://gabonactu.com/blog/2026/12/23/ecole-241-kids-canal-sassocie-a-ogooue-labs-pour-former-les-jeunes-au-numerique/)** — Gabonactu, 23 December 2026
+
+Ogooué Labs launched École 241 Kids in Libreville on 22 December 2026, with support from the CANAL+ Foundation and others. The programme offers 90 free scholarships to train secondary pupils in coding, responsible AI and robotics.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[École 241 Kids : le mécénat d’entreprise au service des compétences numériques](https://directinfosgabon.com/ecole-241-kids-le-mecenat-dentreprise-au-service-des-competences-numeriques/)** — Direct Infos Gabon, 29 December 2026
+
+École 241 Kids, launched by the NGO Ogooué Labs on 22 December 2026, will train secondary pupils in Greater Libreville for four months. It offers 90 free places, with other families able to pay. AFG Bank Gabon and two foundations back it.
 
 </div>
 
@@ -1260,6 +1290,7 @@ Mauritania's electoral commission held a workshop in Nouakchott to train journal
 
 </div>
 
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1378,6 +1409,21 @@ Al Akhawayn University launched a cybersecurity clinic initiative for Africa wit
 **[Cooperation fosters skills development](https://www.chinadaily.com.cn/a/202612/15/WS6b209026e4b03ebf851a23dc.html)** — China Daily, 15 December 2026
 
 Morocco's vocational training office OFPPT and Tianjin College of Commerce made their cross-border e-commerce Luban Workshop partnership open-ended in February 2026. China Daily reported this after a Moroccan delegation visited on 8 November 2026.
+
+</div>
+
+</div>
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digischool digital-skills programme (education ministry and Huawei)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Clôture à Rabat du programme "Digischool 2026", quatre équipes scolaires primées](https://maroc.ma/fr/actualites/cloture-rabat-du-programme-digischool-2026-quatre-equipes-scolaires-primees)** — Maroc.ma, 30 December 2026
+
+Morocco's education ministry and Huawei closed the Digischool 2026 digital-skills programme in Rabat on 29 December 2026. The programme has reached more than 1,000 teachers and 13,000 pupils since it began.
 
 </div>
 
@@ -1539,6 +1585,7 @@ Nigeria opened applications on 11 November 2026 for about ₦4 billion of outcom
 Nigeria's communications ministry and Google announced 100,000 funded Google Career Certificate scholarships under the 3MTT programme. Distribution starts in January 2027.
 
 </div>
+
 
 </div>
 

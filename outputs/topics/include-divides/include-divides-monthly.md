@@ -4,7 +4,7 @@ compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 subject: include.divides
 places: AGO; BFA; CPV; CAF; TCD; CIV; COD; ERI; ETH; GHA; KEN; LBR; MLI; MUS; NAM; NGA; SEN; ZAF; SSD; SDN; TZA; ZWE
-record: 51cf1a9dccc5
+record: cc8fe83e27a6
 ---
 
 # News, Nov – Dec 2026
@@ -145,6 +145,14 @@ The Central African Republic's regulator ARCEP said on 15 December 2026 that ret
 **[Tchad - Service universel : le ministre Haliki Choua Mahamat met le numérique à la portée des populations d'Amdjarass](https://www.alwihdainfo.com/tchad-service-universel-le-ministre-haliki-choua-mahamat-met-le-numerique-a-la-portee-des-populations-damdjarass/)** — Alwihda Info, 28 December 2026
 
 Chad's telecoms minister opened ADETIC's community multimedia centre in Amdjarass on 28 December 2026. The centre, first inaugurated in 2019, is back in service under the universal service programme.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tchad : le ministre Haliki Choua Mahamat procède à la mise en service du CCM de Biltine](https://www.alwihdainfo.com/tchad-le-ministre-haliki-choua-mahamat-procede-a-la-mise-en-service-du-ccm-de-biltine/)** — Alwihda Info, 30 December 2026
+
+Chad has returned the telecoms development agency's community multimedia centre at Biltine, in Wadi Fira, to service. The minister told the agency, ADETIC, and Safitel to speed up its fibre connection and complete a 25 km network.
 
 </div>
 
@@ -481,6 +489,20 @@ Sightsavers opened applications on 2 December 2026 for Digital Futures, a progra
 **[Group to train 3,500 PWDs in digital skills](https://punchng.com/group-to-train-3500-pwds-in-digital-skills/)** — Punch Newspapers, 5 December 2026
 
 Sightsavers announced a four-and-a-half-year programme to give digital and entrepreneurship training to 3,500 young Nigerians with disabilities. The Mastercard Foundation supports it, and seven in ten beneficiaries are expected to be women.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SCCWI Digital Skills and Innovation Training Centre, Lagos</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lagos: Over 500 disadvantaged children to benefit from upgraded digital skills centre](https://tribuneonlineng.com/lagos-over-500-disadvantaged-children-to-benefit-from-upgraded-digital-skills-centre/)** — Tribune Online, 30 December 2026
+
+A Lagos charity, the Street Child Care and Welfare Initiative, plans to upgrade its computer facility into a digital skills and AI training centre. Sterling Bank was principal sponsor of the fundraiser. More than 500 disadvantaged children and young people are expected to benefit each year.
 
 </div>
 

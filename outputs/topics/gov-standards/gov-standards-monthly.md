@@ -3,8 +3,8 @@ title: Standards — News, November – December 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 subject: gov.standards
-places: DZA; BEN; BWA; CMR; TCD; COM; CIV; DJI; EGY; SWZ; GHA; GNB; KEN; LBR; MRT; MUS; MAR; NGA; RWA; SEN; SYC; ZAF; SDN; TGO; TUN; UGA; ZMB
-record: 0550f57f4c5c
+places: DZA; BEN; BWA; CMR; TCD; COM; CIV; DJI; EGY; SWZ; ETH; GHA; GNB; KEN; LBR; MRT; MUS; MAR; NGA; RWA; SEN; SYC; ZAF; SDN; TGO; TUN; UGA; ZMB
+record: aa5bbb90da08
 ---
 
 # News, Nov – Dec 2026
@@ -29,6 +29,8 @@ record: 0550f57f4c5c
 <a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#eswatini">Eswatini</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -355,6 +357,22 @@ Eswatini's ICT ministry and standards authority have launched a National AI Safe
 
 </div>
 
+## Ethiopia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Guidelines for software and AI-based medical devices (Ethiopian Food and Drug Authority)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopia's Untested Rules for AI in Medical Care](https://shega.co/news/ethiopia-s-untested-rules-for-ai-in-medical-care)** — Shega, 28 December 2026
+
+Shega reported in December 2026 that Ethiopia's use of AI medical tools is running ahead of its rules. No AI law says who must independently audit a diagnostic algorithm or who answers for its errors. The 2022 medical device guideline leaves monitoring after sale to the manufacturer.
+
+</div>
+
+</div>
+
 ## Ghana
 
 <div class="monthly-story" markdown="1">
@@ -416,6 +434,20 @@ Ghana launched a Government Digital Presence Governance Framework on 16 December
 **[Sam George orders all government websites to migrate to .gov.gh by Dec 31](https://www.citinewsroom.com/2026/12/sam-george-orders-all-government-websites-to-migrate-to-gov-gh-by-dec-31/)** — Citi Newsroom, 16 December 2026
 
 Ghana's communications minister gave government institutions until 31 December 2026 to move official websites to .gov.gh, with a crackdown from 1 January 2027. Addresses must be registered through the National Information Technology Agency. See the companion item on update timelines.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Securities Industry (Data Reporting Service Providers) Guidelines 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Securities Industry (Data Reporting Service Providers) Guidelines](https://sec.gov.gh/securities-industry-data-reporting-service-providers-guidelines/)** — Securities and Exchange Commission Ghana, 29 December 2026
+
+Ghana's Securities and Exchange Commission issued guidelines in December 2026 requiring providers of securities market data to register with it. They must report data breaches, cyber incidents and outages within 24 hours, and the rules took effect on issue.
 
 </div>
 

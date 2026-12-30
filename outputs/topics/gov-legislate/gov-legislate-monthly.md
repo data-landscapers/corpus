@@ -4,7 +4,7 @@ compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 subject: gov.legislate
 places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 42387639bc73
+record: e8c40b5e39a9
 ---
 
 # News, Nov – Dec 2026
@@ -218,20 +218,6 @@ Angola's first National Cybersecurity Centre is due from 2027, Diário 94 report
 
 </div>
 
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Exemption of telecoms operators from the special contribution on foreign-exchange operations (CEOC), 2027 budget proposal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Operadoras de telecomunicações deixam de pagar IRPC em 2027](https://topangola.com/economia/operadoras-de-telecomunicacoes-deixam-de-pagar-irpc-em-2027)** — Top Angola, 28 December 2026
-
-Angola's 2027 budget proposal would exempt licensed telecom operators with Unified Global Titles from a levy on foreign-exchange operations, according to KPMG. It applies to payments abroad for essential services unavailable locally.
-
-</div>
-
-</div>
-
 ## Benin
 
 <div class="monthly-story" markdown="1">
@@ -356,7 +342,7 @@ Burkina Faso's bill-vetting committee received a preliminary draft law on social
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Fintech reporting of foreign-trade payments to customs</p>
+<p class="monthly-story__name">Fintech reporting of foreign-trade payments to customs (2027 finance law, article 13)</p>
 
 <div class="bulletin-item" markdown="1">
 
@@ -369,13 +355,14 @@ Cameroon's draft 2027 Finance Bill, in its version of 19 November 2026, would ob
 
 
 
+
 </div>
 
 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Excise duty on telecoms and internet turnover (draft 2027 finance law, General Tax Code article 142)</p>
+<p class="monthly-story__name">Excise duty on telecoms and internet turnover (2027 finance law, General Tax Code article 142)</p>
 
 
 <div class="bulletin-item" markdown="1">
@@ -388,11 +375,12 @@ Cameroon's draft 2027 finance law would raise the excise duty on electronic comm
 
 
 
+
 </div>
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Tourist-tax collection by online booking platforms (draft 2027 finance law, article 221 bis)</p>
+<p class="monthly-story__name">Tourist-tax collection by online booking platforms (2027 finance law, article 221 bis)</p>
 
 <div class="bulletin-item" markdown="1">
 
@@ -401,6 +389,7 @@ Cameroon's draft 2027 finance law would raise the excise duty on electronic comm
 L'Economie reported on 3 December 2026 on Cameroon's draft 2027 finance law. It would make online booking platforms collect the tourist tax on nights booked with non-professional hosts. A new article 221 bis of the tax code sets FCFA 2,000 a night for furnished lets. Platforms would remit monthly. Those that do not register with the tax authority could be banned from the market.
 
 </div>
+
 
 
 
@@ -440,6 +429,7 @@ Cameroon's public contracts minister told Cameroon Tribune in December 2026 that
 Cameroon's tax directorate must collect CFA 431.4 billion more in 2027. That meets a CFA 3.6 trillion target, a rise of 13.6% on expected 2026 revenue. New measures would add a net CFA 20.3 billion. The directorate plans to link its systems to banks, mobile money operators and utilities.
 
 </div>
+
 
 </div>
 
@@ -1244,6 +1234,14 @@ Ghana's Annual Forum for Data Producers, Users and Enhancers met in Accra on 17 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Government Statistician urges Parliament to pass Statistics Bill in 2027](https://www.citinewsroom.com/2026/12/government-statistician-urges-parliament-to-pass-statistics-bill-in-2027/)** — Citi Newsroom, 30 December 2026
+
+Ghana's Government Statistician asked Parliament in December 2026 to pass the Statistics Bill swiftly once it is tabled in 2027. His service reports signing 33 data-sharing agreements in 2026. It also plans to rebase GDP and price indices.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1431,6 +1429,22 @@ Speakers at a KICTANet webinar on 2 December 2026 warned that AI makes fake imag
 **[Parliament to CBK: Pause new credit rules for mobile digital lenders](https://www.pulse.co.ke/story/parliament-to-cbk-pause-new-credit-rules-for-mobile-digital-lenders-2026111317212276980)** — Pulse Kenya, 13 November 2026
 
 Kenya's parliamentary Committee on Delegated Legislation met on 12 November 2026. It told the Central Bank of Kenya to suspend new digital credit rules and review provisions MPs questioned. The rules, Legal Notice 191 of 29 September 2026, replaced the 2022 regulations and allow penalties up to 2 million Kenyan shillings.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Press Release: Licensing and Registration of Non-Deposit Taking Credit Providers](https://centralbank.go.ke/wp-content/uploads/comm_12749/Press-Release-Licensing-and-Registration-of-Non-Deposit-Taking-Credit-Providers-December-23-2026.pdf)** — Central Bank of Kenya, 23 December 2026
+
+The Central Bank of Kenya licensed seven non-deposit-taking credit providers and registered 37 on 23 December 2026, bringing the regulated total to 325. It said licensed providers had granted 8.8 million loans worth KSh165.5 billion as of November 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya Adds 44 Lenders to Its Oversight in Booming Digital Credit Market](https://www.ecofinagency.com/news-finances/3012-62171-kenya-adds-44-lenders-to-its-oversight-in-booming-digital-credit-market)** — Ecofin Agency, 30 December 2026
+
+Kenya's central bank announced on 23 December 2026 that it had licensed seven more non-deposit-taking credit providers and registered 37. The supervised total is now 325. Licensed providers had issued 8.8 million loans worth KES165.5 billion by November 2026.
 
 </div>
 
@@ -2239,6 +2253,22 @@ Mozambique launched a digital certification system and an electronic signature s
 
 </div>
 
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Collaborative Financing (crowdfunding) Law</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Chapo promulga Lei do Financiamento Colaborativo](https://opais.co.mz/chapo-promulga-lei-do-financiamento-colaborativo/)** — O País, 30 December 2026
+
+President Daniel Chapo has promulgated Mozambique's crowdfunding law. It sets rules for digital funding platforms, investor protection and fraud prevention, with micro, small and medium firms as a particular target.
+
+</div>
+
+</div>
+
 ## Namibia
 
 <div class="monthly-story" markdown="1">
@@ -2280,6 +2310,28 @@ Namibia's ICT Minister, Emma Theofelus, said in a report of 2 December 2026 that
 **[Niger : de nouvelles règles pour les médias et les influenceurs font débat](https://airinfoagadez.com/2026/12/13/niger-de-nouvelles-regles-pour-les-medias-et-les-influenceurs-font-debat/)** — Aïr Info, 13 December 2026
 
 Niger's communications regulator adopted rules in November 2026 requiring online media to obtain authorisation. Bloggers and influencers with at least 10,000 followers must declare their activity, including income sources and a recent criminal record extract.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ordinance on the national statistical system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[INSTALLATION OFFICIELLE DES MEMBRES DU CONSEIL NATIONAL DE LA STATISTIQUE : UNE ETAPE CLE POUR REFORMER LE SYSTEME STATISTIQUE NATIONAL](https://www.stat-niger.org/?p=6555)** — Institut National de la Statistique du Niger, 30 December 2026
+
+Niger's finance minister chaired the installation of the National Statistics Council on 29 December 2026. The council proposes the national statistics development strategy to government. The National Institute of Statistics provides its permanent secretariat.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Première session du Conseil National de la Statistique : le ministre de l’Economie et des Finances procède à l’installation officielle des membres du CNS.](https://finances.gouv.ne/index.php/une/1168-premiere-session-du-conseil-national-de-la-statistique-le-ministre-de-l-economie-et-des-finances-procede-a-l-installation-officielle-des-membres-du-cns)** — Ministère de l'Économie et des Finances (Niger), 30 December 2026
+
+Niger installed the members of its National Statistics Council in Niamey on 29 December 2026. A January 2026 ordinance behind the council adds a statistical visa and a development fund. It also requires prior authorisation for national-scale data collection.
 
 </div>
 
@@ -2864,6 +2916,20 @@ A Senegalese National Assembly committee unanimously adopted the social protecti
 **[DOUANES : La digitalisation, un levier de mobilisation des recettes](https://lesoleil.sn/actualites/douanes-la-digitalisation-un-levier-de-mobilisation-des-recettes/)** — Le Soleil, 27 December 2026
 
 Senegal's customs director general said on 23 December 2026 that its Gaindé system exchanges data with tax, land, Treasury and central bank systems. A customs code reform is to give paperless procedures a legal basis.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Decree on remuneration for private copying</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Alpha Thiam veut faire du numérique un accélérateur de développement de la Culture](https://aps.sn/alpha-thiam-veut-faire-du-numerique-un-accelerateur-de-developpement-de-la-culture/)** — APS, 30 December 2026
+
+Senegal's culture minister said the private-copying levy is now before the Prime Minister, after a single decree held it up for 18 years. He spoke at a FIDAK trade fair day on digital technology in culture, crafts and tourism.
 
 </div>
 

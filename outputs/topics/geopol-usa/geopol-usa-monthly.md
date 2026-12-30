@@ -3,8 +3,8 @@ title: US / hyperscaler activities — News, November – December 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 subject: geopol.usa
-places: CPV; CAF; COD; ERI; SWZ; GHA; LBY; MDG; MOZ; NGA; SOM; ZAF; SSD; SDN; ZMB; ZWE
-record: 62bc31b406dd
+places: CPV; CAF; COD; ERI; SWZ; GHA; KEN; LBY; MDG; MOZ; NGA; SOM; ZAF; SSD; SDN; ZMB; ZWE
+record: 66487ab9858f
 ---
 
 # News, Nov – Dec 2026
@@ -21,6 +21,8 @@ record: 62bc31b406dd
 <a href="#eswatini">Eswatini</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#libya">Libya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -142,6 +144,46 @@ Eswatini's commerce minister, Manqoba Khumalo, said on 20 December 2026 that the
 **[U.S. Challenges China's Dominance in African Telecom Markets](https://insidetowers.com/u-s-challenges-chinas-dominance-in-african-telecom-markets/)** — Inside Towers, 19 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
 The US is backing rivals to Huawei and ZTE in African telecoms, Inside Towers reported on 19 November 2026, citing African Business. In May 2026 the US Trade and Development Agency began funding a feasibility study. It covers about 1,500 Vanu base stations for Benin, Côte d'Ivoire, Ghana and Nigeria. The article also cites a USD 100 million US loan to Africell in September.
+
+</div>
+
+</div>
+
+## Kenya
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">2026 US-Kenya Bilateral Strategic Dialogue Framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Joint Statement for the Fourth Session of the Kenya–United States Bilateral Strategic Dialogue (BSD IV)](https://ke.usembassy.gov/joint-statement-for-the-fourth-session-of-the-kenya-united-states-bilateral-strategic-dialogue-bsd-iv/)** — U.S. Embassy Kenya, 11 December 2026
+
+Kenya and the United States agreed on 10 December 2026 to form a working group on AI, cloud policy, critical infrastructure, data protection and investment. A proposed data-sharing arrangement, known as HSPD-6, still faces technical and legal issues.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Deputy Secretary Landau’s Meeting with Kenyan Prime Cabinet Secretary Mudavadi](https://www.state.gov/releases/office-of-the-spokesman/2026/12/deputy-secretary-landaus-meeting-with-kenyan-prime-cabinet-secretary-mudavadi/)** — United States Department of State, 14 December 2026
+
+Christopher Landau of the US and Kenya's Musalia Mudavadi signed a strategic dialogue framework in Florida. The US readout of 14 December 2026 also lists critical minerals and regional security.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya and United States Sign 2026 Bilateral Strategic Framework to Unlock Investment, Jobs and Economic Opportunities for Kenyans](https://mfa.go.ke/news/kenya-and-united-states-sign-2026-bilateral-strategic-framework-to-unlock-investment-jobs-and-economic-opportunities-for)** — Ministry of Foreign and Diaspora Affairs (Kenya), 15 December 2026
+
+Kenya's foreign ministry said on 15 December 2026 that Kenya and the United States had signed a 2026 Bilateral Strategic Dialogue Framework. Its priorities include investment, trade, skills and technology transfer, and critical minerals.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI, data centres and critical minerals take a larger role in Kenya's partnership with the United States](https://techtrendske.co.ke/2026/12/30/kenya-us-technology-partnership/)** — TechTrendsKE, 30 December 2026
+
+Kenya and the United States signed a bilateral strategic framework in December 2026 covering investment, technology transfer and skills. Their strategic dialogue also agreed to explore cooperation on artificial intelligence, cloud policy and data protection.
 
 </div>
 
