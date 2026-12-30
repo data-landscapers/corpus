@@ -3,9 +3,9 @@ title: Mauritius — News, Nov – Dec 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 place: MUS
-ledger_rows: 78
+ledger_rows: 80
 not_held: 6
-record: 34110439adb3
+record: 9629fbe052e9
 ---
 
 # News, Nov – Dec 2026
@@ -439,6 +439,20 @@ The OECD Global Forum's list, updated on 15 December 2026, gives South Africa an
 **[Cassava Technologies and Mauritius Telecom Partner to Expand AI Services Across Africa](https://techafricanews.com/2026/11/18/cassava-and-mauritius-telecom-partner-to-expand-ai-services-across-africa/)** — Tech Africa News, 18 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
 Cassava Technologies and Mauritius Telecom signed a memorandum of understanding at Africa Tech Festival in Cape Town. Mauritius Telecom is to explore using Cassava's Cape Town AI Factory and CAIMEx models as on-demand compute. They will also assess its myt Learn AI tutor for South African schools; no sum was disclosed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Transport cooperation protocol with Russia</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Transport : Maurice et la Russie signent un protocole d’accord](https://ionnews.mu/transport-maurice-et-la-russie-signent-un-protocole-daccord/)** — ION News, 30 December 2026
+
+Mauritius-Russia transport protocol covers intelligent transport system rules; ministers raise data and digitalisation.
 
 </div>
 
@@ -1056,6 +1070,14 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Minister Mahomed announces major changes to NLTA services](https://govmu.org/EN/newsgov/SitePages/Minister-Mahomed-announces-major-changes-to-NLTA-services.aspx)** — Government Information Service (Mauritius), 29 December 2026
+
+Online payment of NLTA declarations opens to planters and taxi drivers from January 2027.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1163,6 +1185,20 @@ State Informatics Limited of Mauritius has signed an agreement with Link2Grow to
 **[Emploi : Ces métiers que l’intelligence artificielle pourrait rendre obsolètes](https://lexpress.mu/s/ces-metiers-que-lintelligence-artificielle-pourrait-rendre-obsoletes-566222)** — L'Express (Maurice), 27 December 2026
 
 Mauritius's Human Resource Development Council found 48% of surveyed firms already see simple tasks automated. Among 65 firms, about 41% of tasks could be automated within three years. Full studies are due in January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Guidance Notes on the Responsible Use of Artificial Intelligence in Financial Services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[\[Blog\] Quand la conformité devient algorithmique : Intelligence artificielle, supervision financière et nouveau risque de crédibilité pour Maurice](https://defimedia.info/blog-quand-la-conformite-devient-algorithmique-intelligence-artificielle-supervision-financiere-et)** — Le Défi Media, 28 December 2026
+
+Analysis: algorithmic compliance can look rigorous while Mauritius supervisors and firms lose grip on the risk.
 
 </div>
 
