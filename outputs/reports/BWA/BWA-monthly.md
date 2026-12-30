@@ -1,11 +1,11 @@
 ---
 title: Botswana — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: BWA
-ledger_rows: 47
+ledger_rows: 50
 not_held: 5
-record: d9a98bf9ce2e
+record: 491d0c199399
 ---
 
 # News, Nov – Dec 2026
@@ -364,6 +364,28 @@ Summarised under [Connectivity](#connectivity).
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Mobile Money Leads Subscription Growth](https://na.co.bw/mobile-money-leads-subscription-growth/)** — News&All Botswana, 28 December 2026
+
+Statistics Botswana: 1.62m mobile money subscriptions in Q1 2026, up 30.5% year on year.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile broadband subscriptions</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Mobile Money Leads Subscription Growth](https://na.co.bw/mobile-money-leads-subscription-growth/)** — News&All Botswana, 28 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
 </div>
 
 ### Data Storage
@@ -590,6 +612,20 @@ FNB Botswana introduced Google Pay on 23 November 2026. Eligible Visa debit, cre
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile money market and its concentration</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Mobile Money Leads Subscription Growth](https://na.co.bw/mobile-money-leads-subscription-growth/)** — News&All Botswana, 28 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -803,6 +839,20 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 **[The BTC’s plan for domination](https://www.mmegi.bw/features/the-btcs-plan-for-domination/news)** — Mmegi, 10 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ICT share of gross domestic product</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Mobile Money Leads Subscription Growth](https://na.co.bw/mobile-money-leads-subscription-growth/)** — News&All Botswana, 28 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
