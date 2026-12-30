@@ -2,7 +2,7 @@
 
 ## Censuses and surveys
 
-**A census taken or in preparation.** [The Libya Observer reports the Government of National Unity reviewed progress on the seventh national population census, the first since 2006](<https://libyaobserver.ly/news/gnu-prepares-national-population-census>). Libya has been divided into census areas, and preparations are said to be on track per the approved schedule. [LibyaReview, citing an Al Jazeera report, says Libya's last nationwide census was completed in 2006](<https://libyareview.com/67171/whats-preventing-libya-from-holding-a-new-population-census/>). It says political division has since prevented the launch of a new one. The Ministry of Planning's statistics director says the same.
+**A census taken or in preparation.** [On 1 July 2026 the General Information Authority confirmed its technical readiness for the population census, at a meeting chaired by the Minister of Planning](<https://www.gia.gov.ly/en/2026/07/02/the-general-authority-for-information-confirms-its-technical-readiness-for-the-general-population-census-and-accompanying-censuses-project/>). [In August 2024 the government reviewed progress on the seventh census, with Libya divided into census areas](<https://libyaobserver.ly/news/gnu-prepares-national-population-census>). [In July 2026 LibyaReview, citing Al Jazeera, said political division had prevented the launch of a new census since 2006](<https://libyareview.com/67171/whats-preventing-libya-from-holding-a-new-population-census/>).
 
 **Results published.** No source found reports preliminary or final results of a census counted since October 2016. The nearest fact: [in August 2024 the government reviewed progress on the seventh national census, the first since 2006](<https://libyaobserver.ly/news/gnu-prepares-national-population-census>).
 
@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No census counted since October 2016 has been found. Whether preparation continues is not established: it was on track in 2024, and in 2026 a new census had not been launched.
+***Not found***. No census counted since October 2016 has been found, and no date for the next count.

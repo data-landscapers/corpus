@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "census",
-      "stage": "4",
+      "stage": "5",
       "census": "taken",
       "results": "preliminary",
-      "survey": "",
+      "survey": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "GIN-003;GIN-001",
-      "gaps": "No source found reports results of a national household survey published since October 2023.",
-      "note": "Restaged on the widened rung 4 (Bill, 2026-10-25): preliminary results published answer it as well as final ones.",
-      "as_at": "2026-10-25"
+      "stage_sources": "GIN-011;GIN-003;GIN-001",
+      "gaps": "Final census results have not been found.",
+      "note": "The preliminary census results of February 2026 and the final report of the 2024-2025 Demographic and Health Survey are both published, so 5.",
+      "as_at": "2026-12-30"
     }
   ]
 }

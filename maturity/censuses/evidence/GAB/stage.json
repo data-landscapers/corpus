@@ -1,17 +1,18 @@
 {
- "iso3": "GAB",
- "cells": [
-  {
-   "sub_indicator": "census",
-   "stage": "3",
-   "census": "taken",
-   "results": "",
-   "survey": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "GAB-001",
-   "gaps": "No source found reports preliminary or final results of the census published.",
-   "note": "Counted from the four questions by study-ladder-censuses.py."
-  }
- ]
+  "iso3": "GAB",
+  "cells": [
+    {
+      "sub_indicator": "census",
+      "stage": "5",
+      "census": "taken",
+      "results": "preliminary",
+      "survey": "published",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "GAB-008;GAB-009;GAB-001",
+      "gaps": "No detailed census report has been found.",
+      "note": "The Constitutional Court validated the census population figure in August 2026, and the statistics institute's 2024 employment survey has published results. Every step is met, so 5.",
+      "as_at": "2026-12-30"
+    }
+  ]
 }

@@ -78,3 +78,9 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-30,SEN,data.statistics--censuses-and-surveys,review,3,5,SEN-003;SEN-008;SEN-004,"Reassessed: figures from the 2023 census are cited from the statistics agency, which also lists a 2025 employment survey."
 2026-12-30,MOZ,data.statistics--censuses-and-surveys,review,3,5,MOZ-012;MOZ-005;MOZ-003,"Reassessed: the 2017 census count is published, and a 2024 household health survey has results out."
 2026-12-30,MLI,data.statistics--censuses-and-surveys,review,3,5,MLI-005;MLI-013;MLI-001,"Reassessed: figures from the 2022 census were in official use in 2025, and the 2025 household survey report is published."
+2026-12-30,GHA,data.statistics--censuses-and-surveys,review,4,4,GHA-008;GHA-007;GHA-001,Reassessed: the final reports of the 2021 census were released in February 2022. No dated household survey result from the past three years has been found.
+2026-12-30,GIN,data.statistics--censuses-and-surveys,review,4,5,GIN-011;GIN-003;GIN-001,Reassessed: the statistics institute has published the final report of its 2024-2025 Demographic and Health Survey.
+2026-12-30,GAB,data.statistics--censuses-and-surveys,review,3,5,GAB-008;GAB-009;GAB-001,"Reassessed: the Constitutional Court validated the census population figure in August 2026, and a 2024 national employment survey has published results."
+2026-12-30,MWI,data.statistics--censuses-and-surveys,review,4,5,MWI-009;MWI-010;MWI-002,Reassessed: the statistics office has published household survey reports dated December 2025 and June 2026.
+2026-12-30,MUS,data.statistics--censuses-and-surveys,review,5,5,MUS-002;MUS-008;MUS-003,Reassessed: the table reports of the 2022 census are published.
+2026-12-30,LBY,data.statistics--censuses-and-surveys,review,2,2,LBY-005,Reassessed: the information authority confirmed readiness for the census in July 2026. No count since 2006 has been found.

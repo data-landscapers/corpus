@@ -20,9 +20,9 @@ The African Charter on Statistics (2009) and SHaSA 2 ask each country to produce
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 21 |
-| 4 Operating | 13 |
-| 3 Established | 9 |
+| 5 Mature | 24 |
+| 4 Operating | 11 |
+| 3 Established | 8 |
 | 2 Nascent | 9 |
 | 1 Absent | 1 |
 | Unplaced | 1 |
@@ -62,12 +62,28 @@ The 2017 census results are out, and the 2025 Labour Force Survey put unemployme
 - The minister said the last population and housing census was conducted in 2017 and was the country's first digital census ([source, 2017](https://times.co.sz/27831/news/ministry-unfpa-launch-population-housing-economic-census/)).
 - A Times of Eswatini column reports that the 2025 Labour Force Survey put Eswatini's overall unemployment at 33.5 per cent, down from 35.4 per cent in 2023, and youth unemployment at 26.8 per cent ([source, 2025](https://times.co.sz/50822/comments/ai-answer-to-unemployment-strange-times-were-in/)).
 
+### Gabon: 5 Mature
+
+A census population figure was validated in August 2026, and a 2024 national employment survey has published results.
+
+- The article cites the National Institute of Statistics' 2024 national employment and unemployment survey (ENEC) as putting 86.5 per cent of jobs in Gabon in informal work ([source, 2024](https://www.wearetech.africa/actus/fils/actualites/gestion-publique/gabon-le-numerique-sinvite-dans-la-formalisation-du-secteur-de-lartisanat)).
+- AGP reports that the Constitutional Court validated the results of the population and housing census on 27 August 2026, giving a population of 3,518,621 ([source, 2026-08-27](https://agpgabon.ga/rgpl-2026-le-gabon-compte-desormais-3-518-621-habitants/)).
+- The national population and housing census (RGPL) has been enumerated, with the Estuaire governor reporting coverage above 95% in her province; the document gives no enumeration date, so the document's published date is used ([source, 2026-08-21](https://www.gabonreview.com/rgpl-la-cour-constitutionnelle-lance-la-verification-des-chiffres-dans-les-neuf-provinces/)).
+
 ### Gambia: 5 Mature
 
 The 2024 census's preliminary report came out in September 2024, and a 2026 labour force survey was published.
 
 - The Gambia Bureau of Statistics lists the Gambia Labour Force Survey GLFS 2026 (Q1), alongside the 2019/20 DHS, MICS6 and IHS 2020, with reports and microdata for download ([source, 2026-10-16](https://www.gbosdata.org/downloads)).
 - UNFPA The Gambia reports that the Gambia Bureau of Statistics launched the preliminary report of the 2024 digital population and housing census on 17 September 2024, giving a population of 2.4 million, over 300,000 more than in 2013 ([source, 2024-09-17](https://gambia.unfpa.org/en/news/unfpa-joins-gambia-bureau-statistics-and-partners-launch-2024-digital-population-and-housing)).
+
+### Guinea: 5 Mature
+
+Preliminary census results were published in February 2026, and the report of a 2024-2025 household health survey in September 2026.
+
+- The National Institute of Statistics published the final report of the sixth Demographic and Health Survey (EDS-G 2024-2025), dated September 2026 ([source, 2026-09](https://www.stat-guinee.org/images/Documents/Publications/INS/rapports_enquetes/Rapport_final_EDS_Guinee%202024_2025_Web_20Oct2026.pdf)).
+- The Ministry of Plan, through INS, published preliminary results of RGPH-4 on 25 February 2026 (population 17,521,167), and the Prime Minister called the census completed; enumeration date not given ([source, 2026-02-25](https://mpcid.gov.gn/index.php/rgph-4-la-guinee-revele-son-nouveau-visage-et-sancre-dans-la-gouvernance-par-la-donnee/)).
+- RGPH-4 was conducted 1 to 31 July 2025 across the national territory; preliminary results, acted by presidential decree of 6 March 2026, give 17,521,167 residents including foreigners ([source, 2025-07-31](https://www.stat-guinee.org/index.php/actu/404-decret-de-publication-des-resultats-du-rgph-4)).
 
 ### Kenya: 5 Mature
 
@@ -84,6 +100,14 @@ The 2026 census's preliminary results came out in December 2026, and a 2024 labo
 - The Bureau of Statistics Lesotho page lists the Labour Force Survey 2024 Indicators as its latest release ([source, 2025-04](https://www.bos.gov.ls/publications.htm)).
 - The Bureau of Statistics released preliminary results of the 2026 census, counting 2,094,164 people, and says the figures may be adjusted when final results are published ([source, 2026-12-17](https://lestimes.com/?p=92244)).
 - Lesotho's 2026 Population and Housing Census, its first digital census, has been completed, according to Finance Minister Matlanyane, with 734,272 dwellings visited and a 91.3 percent response rate ([source, 2026](https://lestimes.com/?p=92244)).
+
+### Malawi: 5 Mature
+
+Figures from the 2018 census are in published use, and household survey reports were published in 2025 and 2026.
+
+- The National Statistical Office published the main report of the sixth Integrated Household Survey 2024-2025, dated June 2026 ([source, 2026-06](https://microdata.worldbank.org/catalog/8507/download/359621)).
+- The Nation reports that according to the 2018 census report the population was about 1.3 times the 2008 figure ([source, 2026-08-23](https://mwnation.com/millions-more-as-nso-prepares-to-count/)).
+- The story says Malawi held a 2018 Population and Housing Census; the enumeration date is not given ([source, 2018](https://efficacynews.africa/2026/09/10/zamstats-hosts-malawi-statistical-office-for-census-knowledge-exchange/)).
 
 ### Mali: 5 Mature
 
@@ -103,10 +127,10 @@ Final results of the 2023 census were published in 2026, and results of a 2026 h
 
 ### Mauritius: 5 Mature
 
-Results of the 2022 census were in official use in 2026, and household survey results were published that year.
+Results of the 2022 census have been published in full tables, and household survey results were published in 2026.
 
 - Statistics Mauritius released online on 30 June 2026 its first-quarter 2026 labour force estimates from the Continuous Multi-Purpose Household Survey (CMPHS), a national household survey covering all private households in Mauritius and Rodrigues, run monthly since 2005 with about 11,280 households sampled a year ([source, 2026-06-30](https://statsmauritius.govmu.org/Documents/Statistics/ESI/2026/EI1936/LF_Emp_Unemp_1Qtr26_300626.pdf)).
-- Statistics Mauritius says its labour force estimates from 2025 use population figures revised to the results of the 2022 population census; the document gives no enumeration day, so 2022 is the year of the census ([source, 2022](https://statsmauritius.govmu.org/Documents/Statistics/ESI/2026/EI1925/LF_Emp_Unemp_Yr25_190526.pdf)).
+- Statistics Mauritius's methodology report of September 2025 states that the table reports of the 2022 Census have been published ([source, 2025-09](https://statsmauritius.govmu.org/Documents/Census_and_Surveys/Census2022/HPC_AR_Methodology_Report_Yr22_250925.pdf)).
 - The document says the 2022 Housing and Population Census results were used to review sampling strata from 2023 and to revise the population figures behind the labour force estimates; no enumeration date is given, so the year is used ([source, 2022](https://statsmauritius.govmu.org/Documents/Statistics/ESI/2026/EI1936/LF_Emp_Unemp_1Qtr26_300626.pdf)).
 
 ### Morocco: 5 Mature
@@ -219,16 +243,11 @@ Final results of the RGPH-3 2024 were published in 2026; no household survey pub
 
 ### Ghana: 4 Operating
 
-Final results of the 2021 census were published in 2026; no household survey result dated since 2023 is known.
+Final results of the 2021 census were published in 2022; no household survey result dated since 2023 has been found.
 
-- The Ghana Statistical Service's census page offers the 2021 Population and Housing Census reports, regional and district profiles and population structure indicators ([source, 2026-10-24](https://www.statsghana.gov.gh/census-surveys/population-housing-census)).
-
-### Guinea: 4 Operating
-
-The RGPH-4 was counted in July 2025 and its preliminary results published in February 2026; no recent household survey is on record.
-
-- The Ministry of Plan, through INS, published preliminary results of RGPH-4 on 25 February 2026 (population 17,521,167), and the Prime Minister called the census completed; enumeration date not given ([source, 2026-02-25](https://mpcid.gov.gn/index.php/rgph-4-la-guinee-revele-son-nouveau-visage-et-sancre-dans-la-gouvernance-par-la-donnee/)).
-- RGPH-4 was conducted 1 to 31 July 2025 across the national territory; preliminary results, acted by presidential decree of 6 March 2026, give 17,521,167 residents including foreigners ([source, 2025-07-31](https://www.stat-guinee.org/index.php/actu/404-decret-de-publication-des-resultats-du-rgph-4)).
+- Ghana Statistical Service released the final five volumes of the 2021 Population and Housing Census general reports on 24 February 2022 ([source, 2022-02-24](https://census2021.statsghana.gov.gh/newspage.php?GSS-completes-release-of-2021-PHC-General-Reports=&readmorenews=MjM0ODgzNjQxMy41MDg1)).
+- Ghana Statistical Service released a Preliminary Report with provisional results of the 2021 Population and Housing Census on 22 September 2021, giving a population of 30.8 million ([source, 2021-09-22](https://census2021.statsghana.gov.gh/presspage.php?Press-Release-on-Provisional-Results=&readmorenews=MTQ1MTUyODEyMC43MDc1)).
+- The Ghana Statistical Service's census page gives the 2021 Population and Housing Census as the latest national census and projects the next for 2030, with planning under way ([source, 2026-10-24](https://www.statsghana.gov.gh/census-surveys/population-housing-census)).
 
 ### Guinea-Bissau: 4 Operating
 
@@ -242,13 +261,6 @@ The RGPH-4 was counted and its preliminary results published in July 2026; no re
 Final results of the 2022 Liberia Population and Housing Census were published in 2023; no household survey published since 2023 is known.
 
 - LISGIS published the final results of the 2022 Liberia Population and Housing Census (preliminary results had been released in February 2023); the document gives June 2023 for its map and is published 2023-06-01 ([source, 2023-06](https://lisgis.gov.lr/admin_area/uploads/census/CENSUS_PUBLICATION_20260826152056_039d1199.pdf)).
-
-### Malawi: 4 Operating
-
-Figures from the 2018 census were cited in 2026; no household survey published since 2023 has been found.
-
-- Portulans Institute cites Malawi's 2018 census data for adult literacy limits (35%) and lack of regular internet access (73%) ([source, 2018](https://portulansinstitute.org/introducing-the-malawi-voice-data-commons/)).
-- The story says Malawi held a 2018 Population and Housing Census; the enumeration date is not given ([source, 2018](https://efficacynews.africa/2026/09/10/zamstats-hosts-malawi-statistical-office-for-census-knowledge-exchange/)).
 
 ### Namibia: 4 Operating
 
@@ -320,12 +332,6 @@ A census was counted in 2017 and the next is set for 2028; no release of 2017 re
 - The World Bank's WDI lists 2017 as the latest population census for Egypt ([source, 2017](https://datacatalog.worldbank.org/search/dataset/0037712/world-development-indicators)).
 - The World Bank's SPI lists population censuses for Egypt in 1996, 2006 and 2017 within its scoring window; the latest year is used ([source, 2017](https://github.com/worldbank/SPI)).
 
-### Gabon: 3 Established
-
-The RGPL 2026 was counted in 2026; no results of it are known to be out.
-
-- The national population and housing census (RGPL) has been enumerated, with the Estuaire governor reporting coverage above 95% in her province; the document gives no enumeration date, so the document's published date is used ([source, 2026-08-21](https://www.gabonreview.com/rgpl-la-cour-constitutionnelle-lance-la-verification-des-chiffres-dans-les-neuf-provinces/)).
-
 ### Madagascar: 3 Established
 
 The RGPH-3 2018 was counted in 2018; no results of it are known to be out.
@@ -363,9 +369,9 @@ The World Bank approved support for census preparations in December 2026; no cen
 
 ### Libya: 2 Nascent
 
-A population census was being prepared in 2024; none counted since 2016 is known.
+A population census was being prepared in 2026; none counted since 2016 has been found.
 
-- The Libya Observer reports the Government of National Unity reviewed progress on the seventh national population census, the first since 2006, with Libya divided into census areas and preparations said to be on track per the approved schedule ([source, 2024-08-29](https://libyaobserver.ly/news/gnu-prepares-national-population-census)).
+- The General Information Authority confirmed on 1 July 2026, at a meeting chaired by the Minister of Planning, its technical readiness for the General Population Census project ([source, 2026-07-01](https://www.gia.gov.ly/en/2026/07/02/the-general-authority-for-information-confirms-its-technical-readiness-for-the-general-population-census-and-accompanying-censuses-project/)).
 
 ### Niger: 2 Nascent
 

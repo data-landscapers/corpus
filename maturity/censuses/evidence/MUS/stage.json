@@ -5,13 +5,13 @@
       "sub_indicator": "census",
       "stage": "5",
       "census": "taken",
-      "results": "preliminary",
+      "results": "final",
       "survey": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "MUS-002;MUS-005;MUS-003",
-      "gaps": "No source found says whether the census figures are preliminary or final results.",
-      "note": "Statistics Mauritius has revised its population figures to the results of the 2022 census, and published 2026 estimates from its household survey. Every step is met, so 5.",
+      "stage_sources": "MUS-002;MUS-008;MUS-003",
+      "gaps": "",
+      "note": "Table reports of the 2022 census are published, and Statistics Mauritius published 2026 estimates from its household survey. Every step is met, so 5.",
       "as_at": "2026-12-30"
     }
   ]

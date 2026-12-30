@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "census",
-      "stage": "4",
+      "stage": "5",
       "census": "taken",
       "results": "preliminary",
-      "survey": "",
+      "survey": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "MWI-004;MWI-002",
-      "gaps": "No source found says whether the census figures are preliminary or final results. No source found reports results of a national household survey published since October 2023.",
-      "note": "A January 2026 source cites literacy figures from the 2018 census, so its results are out. No household survey result dated in the last three years is held, so not 5.",
+      "stage_sources": "MWI-009;MWI-010;MWI-002",
+      "gaps": "No source found says whether the census figures are preliminary or final results.",
+      "note": "Figures from the 2018 census report are cited, and the statistics office published household survey reports in December 2025 and June 2026. Every step is met, so 5.",
       "as_at": "2026-12-30"
     }
   ]

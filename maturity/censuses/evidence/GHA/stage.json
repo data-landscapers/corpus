@@ -9,10 +9,10 @@
       "survey": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "GHA-002",
+      "stage_sources": "GHA-008;GHA-007;GHA-001",
       "gaps": "A March 2025 Ghana Statistical Service document cites an AHIES report on labour force participation but gives no release date, so no survey result is dated since October 2023.",
-      "note": "Final results of the 2021 census are offered on the GSS census page (GHA-002). A 2025 GSS document mentions an AHIES labour force report without a release date (GHA-006), which does not plainly show survey results published since October 2023, so stage 4.",
-      "as_at": "2026-11-24"
+      "note": "Final results of the 2021 census were released in February 2022. No household survey result dated in the last three years is held, so not 5.",
+      "as_at": "2026-12-30"
     }
   ]
 }
