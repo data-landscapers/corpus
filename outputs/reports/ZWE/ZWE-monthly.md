@@ -3,9 +3,9 @@ title: Zimbabwe — News, Nov – Dec 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 place: ZWE
-ledger_rows: 82
+ledger_rows: 83
 not_held: 5
-record: 552f258f0304
+record: bf6b9d5b216f
 ---
 
 # News, Nov – Dec 2026
@@ -634,6 +634,20 @@ Bulawayo City Council is moving to link its systems with Zimbabwe's revenue auth
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online border management system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Govt embraces digital clearance at ports of entry](https://www.heraldonline.co.zw/govt-embraces-digital-clearance-at-ports-of-entry/)** — The Herald (Zimbabwe), 29 December 2026
+
+Immigration moves Botswana border posts to online clearance, with Maitengwe the last to leave manual processing.
+
+</div>
+
+</div>
+
 ### Digital Identity and CRVS
 
 <div class="monthly-story" markdown="1">
@@ -873,6 +887,14 @@ Zimbabwe's Judicial Service Commission said on 11 December 2026 that five courts
 **[Thirteen local courts to go digital from January next year](https://www.heraldonline.co.zw/thirteen-local-courts-to-go-digital-from-january-next-year/)** — The Herald (Zimbabwe), 24 December 2026
 
 Thirteen magistrates' courts in Harare and Bulawayo provinces will move to electronic case management from 1 January 2027. Filing and correspondence will be electronic, and court users must register on the system.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Dawn of new era: Courts go fully digital](https://www.heraldonline.co.zw/dawn-of-new-era-courts-go-fully-digital/)** — The Herald (Zimbabwe), 29 December 2026
+
+Physical court papers refused from midnight on 31 December as the last Harare and Bulawayo stations go electronic.
 
 </div>
 
