@@ -3,9 +3,9 @@ title: Tunisia — News, Nov – Dec 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 place: TUN
-ledger_rows: 99
+ledger_rows: 103
 not_held: 4
-record: 0a1782900076
+record: 113e80e48ff4
 ---
 
 # News, Nov – Dec 2026
@@ -442,6 +442,14 @@ Tunisia's power utility STEG said on 21 December 2026 that it had installed near
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[La société tunisienne d’électricité accélère ses investissements dans la numérisation, en quête d’efficacité](https://www.wearetech.africa/fr/fils/actualites/gestion-publique/la-societe-tunisienne-d-electricite-accelere-ses-investissements-dans-la-numerisation-en-quete-d-efficacite)** — wearetech.africa, 30 December 2026
+
+Adds AFD loan and grant, a 5 million smart-meter goal for 2035 and receivables above TND 5bn.
+
+</div>
+
 </div>
 
 ### Cybersecurity
@@ -857,6 +865,34 @@ Tunisia's health ministry is launching RABET, reported on 21 December 2026. The 
 **[أطلقها فرع صفاقس الرقمي لفائدة مستشفيي قابس وقبلي: لأوّل مرّة... عيادات دوائية عن بعد](https://www.alchourouk.com/article/%D8%A3%D8%B7%D9%84%D9%82%D9%87%D8%A7-%D9%81%D8%B1%D8%B9-%D8%B5%D9%81%D8%A7%D9%82%D8%B3-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A-%D9%84%D9%81%D8%A7%D8%A6%D8%AF%D8%A9-%D9%85%D8%B3%D8%AA%D8%B4%D9%81%D9%8A%D9%8A-%D9%82%D8%A7%D8%A8%D8%B3-%D9%88%D9%82%D8%A8%D9%84%D9%8A-%D9%84%D8%A3%D9%88%D9%91%D9%84-%D9%85%D8%B1%D9%91%D8%A9-%D8%B9%D9%8A%D8%A7%D8%AF%D8%A7%D8%AA-%D8%AF%D9%88%D8%A7%D8%A6%D9%8A%D8%A9-%D8%B9%D9%86-%D8%A8%D8%B9%D8%AF)** — Al Chourouk, 27 December 2026
 
 The Sfax branch of Tunisia's digital hospital has launched remote consultations on drug safety for Gabès regional hospital. It has also begun remote neurology consultations for Kébili, Al Chourouk reported in December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Industry and innovation promotion agency (APII) information system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[APII to launch new information system](https://www.nessma.tv/en/tunisia/actu/apii-to-launch-new-information-system/613584)** — Nessma, 28 December 2026
+
+Final tests under way on the industry and innovation agency's new information system; no go-live date given.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tunisian Land Information System (TLIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Office de la topographie et du cadastre : améliorer la performance et accélérer la mise en place du système d’information foncière](https://www.tunisienumerique.com/office-de-la-topographie-et-du-cadastre-ameliorer-la-performance-et-accelerer-la-mise-en-place-du-systeme-dinformation-fonciere/)** — Tunisie Numerique, 30 December 2026
+
+Minister asks to finish legal and fiscal provisions holding up the Tunisian land information system (TLIS).
 
 </div>
 
@@ -1306,6 +1342,20 @@ A Tunisian customs officer said on 1 December 2026 that AI would be added the fo
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Social affairs ministry study on AI and the labour market</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[دراسة لوزارة الشؤون الاجتماعية: الذكاء الاصطناعي قد يتسبب في الاستغناء عن عدد كبير من الوظائف](https://ar.tunisienumerique.com/%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9-%D9%84%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B4%D8%A4%D9%88%D9%86-%D8%A7%D9%84%D8%A7%D8%AC%D8%AA%D9%85%D8%A7%D8%B9%D9%8A%D8%A9-%D8%A7%D9%84%D8%B0%D9%83%D8%A7/)** — Tunisie Numerique, 29 December 2026
+
+Social affairs ministry study warns AI could eliminate a large number of jobs; care work seen as more resilient.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Tunis stock exchange AI avatar</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1577,6 +1627,20 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 </nav>
 
 ### National statistics
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Quarterly employment and unemployment indicators (INS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Indicateurs de l’emploi et du chômage, troisième trimestre 2026](https://www.ins.tn/publication/indicateurs-de-lemploi-et-du-chomage-troisieme-trimestre-2026)** — Institut National de la Statistique, 15 November 2026
+
+Tunisia's unemployment edges up to 15% in the third quarter of 2026.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
