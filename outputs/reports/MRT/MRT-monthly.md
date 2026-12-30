@@ -1,11 +1,11 @@
 ---
 title: Mauritania — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: MRT
 ledger_rows: 55
 not_held: 2
-record: d3beb9e572ba
+record: 6891aae1e560
 ---
 
 # News, Nov – Dec 2026
@@ -392,7 +392,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[البنك المركزي الموريتاني يكشف عن برنامج من 17 مشروعاً لتحديث مقره ومنشآته بنسبة إنجاز 26%](https://lequotidien.mr/ar/%d8%a7%d9%84%d8%a8%d9%86%d9%83-%d8%a7%d9%84%d9%85%d8%b1%d9%83%d8%b2%d9%8a-%d8%a7%d9%84%d9%85%d9%88%d8%b1%d9%8a%d8%aa%d8%a7%d9%86%d9%8a-%d9%8a%d9%83%d8%b4%d9%81-%d8%b9%d9%86-%d8%a8%d8%b1%d9%86%d8%a7/)** — Le Quotidien de Nouakchott, 29 December 2026
 
-Central bank programme of 17 projects, 26% complete, includes a certified data centre.
+Mauritania's central bank reported that a 17-project modernisation programme for its headquarters was 26% complete on average in early December 2026. The programme includes a certified data centre and digitised administrative services.
 
 </div>
 
@@ -482,7 +482,7 @@ A UNHCR factsheet of November 2026 says 68% of refugees in Mauritania use no for
 
 **[Le ministre de l’Intérieur effectue une visite d’information à l’Agence nationale du registre des populations et des titres sécurisés](https://ami.mr/category/Activit%C3%A9s-gouvernementales/article/209872-Le-ministre-de-l%E2%80%99Int%C3%A9rieur-effectue-une-visite-d%E2%80%99information-%C3%A0-l%E2%80%99Agence-national)** — Agence Mauritanienne d'Information (AMI), 29 December 2026
 
-Civil-status extracts now fully digital; seven new registration centres opened in 2026.
+Mauritania's population registry agency told the interior minister that civil-status extracts are now issued entirely in digital form. It also said it opened seven new reception centres in 2026.
 
 </div>
 
@@ -872,7 +872,7 @@ Mauritania's SANAD-MR team won the ITU AI for Good Lab Hackathon, announced in D
 
 **[Soko ouvre à Nouakchott : plusieurs boutiques, un seul panier, payé avec Bankily](https://lequotidien.mr/soko-ouvre-a-nouakchott-plusieurs-boutiques-un-seul-panier-paye-avec-bankily/)** — Le Quotidien de Nouakchott, 28 December 2026
 
-Nouakchott marketplace opened 26 December with one basket across shops and Bankily B-Pay checkout.
+ELDMA Groupe opened Soko, a multi-shop online marketplace, in Nouakchott on 26 December 2026. It takes payment through Bankily's B-Pay and delivers orders, according to a company statement.
 
 </div>
 

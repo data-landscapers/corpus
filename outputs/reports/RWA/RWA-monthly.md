@@ -1,11 +1,11 @@
 ---
 title: Rwanda — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: RWA
 ledger_rows: 75
 not_held: 7
-record: bd7effab28d8
+record: 192b7b760034
 ---
 
 # News, Nov – Dec 2026
@@ -748,7 +748,7 @@ KCB Group said on 22 December 2026 that it had completed the purchase of a minor
 
 **[Safaricom Extends M-PESA Payments To Uganda, Tanzania And Rwanda](https://trendsnafrica.com/safaricom-extends-m-pesa-payments-to-uganda-tanzania-and-rwanda/)** — Trends n Africa, 27 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
-Limits of KSh250,000 a payment and KSh500,000 a day; MTN Uganda side live 8 December; Ethiopia planned.
+Safaricom now lets M-PESA users pay participating merchants in Uganda, Tanzania and Rwanda from their Kenyan wallets (December 2026). Customers need international roaming, and a currency conversion markup of about 5% applies.
 
 </div>
 
@@ -1226,7 +1226,7 @@ A guest article by the disability group OIPPA, published by CIPESA on 21 Decembe
 
 **[Govt to upgrade MBAZA as complaints near two million](https://www.newtimes.co.rw/article/41545/news/technology/govt-to-upgrade-mbaza-as-complaints-near-two-million)** — The New Times, 29 December 2026
 
-1,953,261 complaints logged since January 2026, 99.8% answered; upgrade planned for 2027.
+Rwanda plans to upgrade its MBAZA digital complaints platform in 2027. The platform had logged 1,953,261 complaints since its launch on 27 January 2026, with 99.8% answered.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: North Africa — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: XNA
 ledger_rows: 18
 not_held: 0
-record: 3bb033343be6
+record: b471f6686fc0
 ---
 
 # News, Nov – Dec 2026
@@ -182,7 +182,7 @@ Hammamet is due to host an Algerian, Tunisian and Libyan smart security summit f
 
 **[Tunisie-Algérie-Libye : un sommet régional sur la cybersécurité et l’intelligence artificielle](https://www.webmanagercenter.com/2026/12/29/580131/tunisie-algerie-libye-un-sommet-regional-sur-la-cybersecurite-et-lintelligence-artificielle/)** — Webmanagercenter (with TAP), 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
 
-Three-day academic meeting in Hammamet from 28 December 2026 on cyberattacks, AI and digital sovereignty.
+A three-day regional summit opened in Hammamet on Monday on security cooperation between Tunisia, Algeria and Libya. Academics and researchers are discussing risks linked to digital change and artificial intelligence, including cybersecurity and critical infrastructure.
 
 </div>
 
@@ -190,7 +190,7 @@ Three-day academic meeting in Hammamet from 28 December 2026 on cyberattacks, AI
 
 **[قمّة تونسية- جزائرية- ليبية بالحمامات.. توجه نحو أمن ذكي وسيادة رقمية مشتركة](https://www.assabahnews.tn/ar/%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d8%a8%d8%a7%d8%ad/1131340-%d9%82%d9%85%d9%91%d8%a9-%d8%aa%d9%88%d9%86%d8%b3%d9%8a%d8%a9-%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1%d9%8a%d8%a9-%d9%84%d9%8a%d8%a8%d9%8a%d8%a9-%d8%a8%d8%a7%d9%84%d8%ad%d9%85%d8%a7%d9%85%d8%a7%d8%aa/)** — Assabah News, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
 
-Summit opened 28 December aims at joint data-protection plans; speakers urge banking risk unit and data sovereignty.
+A Tunisian, Algerian and Libyan summit on smart security and crisis management opened in Hammamet on 28 December 2026. Organisers aim to share expertise on using AI and digital tools for risk management.
 
 </div>
 
@@ -204,7 +204,7 @@ Summit opened 28 December aims at joint data-protection plans; speakers urge ban
 
 **[Le Secrétaire Général de l'Union du Maghreb Arabe reçoit le Directeur Général de l'ALECSO](https://n.alecso.org/fr/n/3603-le-secretaire-general-de-l-union-du-maghreb-arabe-recoit-le-directeur-general-de-l-alecso)** — ALECSO, 27 December 2026
 
-Cooperation agreement of 16 January 2025 covers education, culture and ICT projects in the Maghreb.
+ALECSO reported in December 2026 that its director-general met the secretary-general of the Arab Maghreb Union on 16 January 2025. The two signed a cooperation agreement and discussed joint work in education, culture and information and communication technologies.
 
 </div>
 

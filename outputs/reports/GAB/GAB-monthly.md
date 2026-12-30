@@ -1,11 +1,11 @@
 ---
 title: Gabon — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: GAB
 ledger_rows: 60
 not_held: 9
-record: cfdb870dbeea
+record: 8cbf365a69dc
 ---
 
 # News, Nov – Dec 2026
@@ -80,7 +80,7 @@ Gabon's digital economy minister presented work on a 2026-2030 national AI strat
 
 **[IA au Gabon : un usage réel, mais au petit trot](https://union.sonapresse.com/fr/ia-au-gabon-un-usage-reel-mais-au-petit-trot)** — L'Union - Sonapresse, 29 December 2026
 
-Microsoft data: 15.7% of working-age Gabonese used AI in Q2 2026, below 18.8% world average; top of five Cemac states.
+Microsoft data put AI use at 15.7% of Gabon's working-age population in the second quarter of 2026, L'Union reports. That is below the world average of 18.8%. The government presented a 2026-2030 national strategy on 18 December.
 
 </div>
 
@@ -514,7 +514,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Guide de la Formalisation des Entreprises au Gabon](https://www.investingabon.ga/mediatheque/download/19)** — ANPI-Gabon, 1 November 2026
 
-November 2026 edition: 48-hour target, online window GNI; sole business costs 50,000 CFA francs for nationals.
+Gabon's investment promotion agency, ANPI-Gabon, published a November 2026 guide to business formalisation, from registration to deregistration. It sets a target of registering a business within 48 hours when the file is complete. It also shows which files can be handled on the online investment desk.
 
 </div>
 

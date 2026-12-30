@@ -1,11 +1,11 @@
 ---
 title: Namibia — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: NAM
 ledger_rows: 66
 not_held: 8
-record: 1ff6e0896289
+record: 8a27f4dcb113
 ---
 
 # News, Nov – Dec 2026
@@ -560,7 +560,7 @@ Namibia's bulk water supplier, NamWater, has confirmed a cyberattack on its IT s
 
 **[Important Guest Notice - Fraudulent Booking Correspondence](https://gondwana-collection.com/guest-security-notice)** — Gondwana Collection Namibia, 28 December 2026
 
-Company's own warning: breach at external booking software providers hit several Southern African hosts.
+Gondwana Collection Namibia warned guests in December 2026 that fraudsters, mainly on WhatsApp, are using booking data to impersonate hospitality firms. It says the breach occurred at external software providers and affected several establishments in Southern Africa.
 
 </div>
 
@@ -568,7 +568,7 @@ Company's own warning: breach at external booking software providers hit several
 
 **[Booking platform data breach could affect tourists in Namibia](https://www.namibian.com.na/booking-platform-data-breach-could-affect-tourists-in-namibia/)** — The Namibian, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
-NightsBridge breach of 24 December 2026 leaves Namibian lodge guests exposed to WhatsApp phishing.
+A data breach on 24 December at South African booking platform NightsBridge could expose tourists in Namibia to WhatsApp scams, The Namibian reports. Lodge operator OL Leisure says its own systems were not breached.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Sudan — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: SDN
 ledger_rows: 76
 not_held: 5
-record: c26dba1ba7d9
+record: df1130f6a159
 ---
 
 # News, Nov – Dec 2026
@@ -144,7 +144,7 @@ The Sudanese Journalists' Syndicate counted 673 violations against journalists f
 
 **[المسجل التجاري يكسر حاجز الـ 170 شركة في اليوم.. السودان يعود للاقتصاد من بوابة “بلدنا”](https://scooppress.net/?p=5783)** — اسكوب برس, 11 December 2026
 
-Registry fully on Baladna since October 2026; 150-170 new companies a day; source code of old system lost.
+Sudan's commercial registrar said all registry services moved to the Baladna platform on 10 October 2026. The interview was published in December. The registry now takes 150 to 170 new companies a day. Older paper files still await archiving.
 
 </div>
 
@@ -308,7 +308,7 @@ Sudan's finance ministry wants a Treasury Single Account at federal level, later
 
 **[Joint Technical Committees of Ministerial Sectors Recommend Approval of 2027 Fiscal Year Budget](https://www.suna.sd/posts/joint-technical-committees-of-ministerial-sectors-recommend-approval-of-2027-fiscal-year-budget)** — Sudan News Agency (SUNA), 28 December 2026
 
-Joint ministerial committees back 2027 draft budget with digital economy and e-payment revenue collection aims.
+Sudan's joint ministerial sector committees recommended approving the draft 2027 budget. It aims to widen electronic revenue collection and payment systems and to promote the digital economy.
 
 </div>
 
@@ -854,7 +854,7 @@ Sudan's Civil Registry says it has restored its whole database, Sudanow reported
 
 **[وزير العدل يشيد بجهود المسجل التجارى في تطبيق النظام الإلكترونى و الربط بمنصة بلدنا](https://www.moj.gov.sd/posts/post/1261)** — وزارة العدل, 15 November 2026
 
-Minister hears technical snags and lawyers' complaints after registry joins Baladna.
+Sudan's justice minister visited the commercial registry and praised its use of the electronic system (November 2026). He heard about problems linking it to the Baladna platform and promised to resolve lawyers' complaints.
 
 </div>
 
@@ -862,7 +862,7 @@ Minister hears technical snags and lawyers' complaints after registry joins Bala
 
 **[بحث سبل التنسيق والتعاون بين وزارة العدل وديوان الضرائب](https://moj.gov.sd/posts/post/1263)** — وزارة العدل, 16 November 2026
 
-Tax chief promises tax-file steps cleared within 24 hours for Baladna company registrations.
+Sudan's justice minister and the secretary-general of the Taxation Chamber discussed company registration through the Baladna platform on 16 November 2026. The tax chief promised to remove obstacles so that tax procedures are completed within 24 hours.
 
 </div>
 
@@ -1324,7 +1324,7 @@ The Central Bank of Sudan said on 7 December 2026 that it had agreed with the Ce
 
 **[وزير الثروة الحيوانية والسمكية يفتتح مقر الإدارة العامة للمراعي والعلف](https://www.suna.sd/posts/ozyr-althro-alhyoany-oalsmky-yftth-mkr-aladar-alaaam-llmraaay-oalaalf-oydshn-brnamg-alanthar-almbkr)** — Sudan News Agency (SUNA), 28 December 2026
 
-Ministry and FAO launch rangeland early-warning programme using satellite imagery, GIS and AI.
+Sudan's Ministry of Animal Resources and Fisheries launched a rangeland early-warning programme with the FAO. It is meant to use satellite imagery, GIS and AI to flag drought and desertification risk.
 
 </div>
 
@@ -1338,7 +1338,7 @@ Ministry and FAO launch rangeland early-warning programme using satellite imager
 
 **[وزارة الثروة الحيوانية تبحث مقترح مشروع للرصد الذكي المتكامل](https://www.suna.sd/posts/ozar-althro-alhyoany-tbhth-mktrh-mshroaa-llrsd-althky-almtkaml-oaladar-almstdam-llmraaay-oalanthar-almbkr)** — Sudan News Agency (SUNA), 29 December 2026
 
-Proposed four-year, $5m rangeland smart-monitoring and early-warning project with ACSAD discussed.
+Sudan's livestock ministry and ACSAD discussed a four-year project for smart rangeland monitoring and early warning, initially costed at USD 5 million. No approval or funding has been reported.
 
 </div>
 

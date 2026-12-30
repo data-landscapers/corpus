@@ -1,11 +1,11 @@
 ---
 title: Nigeria — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: NGA
 ledger_rows: 274
 not_held: 7
-record: d27fa78f3fa1
+record: 08f8dd850513
 ---
 
 # News, Nov – Dec 2026
@@ -468,7 +468,7 @@ Nigerians won seven of ten reported data privacy rulings in 2026, according to I
 
 **[Otedola: Group Knocks AGF over Cybercrime Charge against Nestoil Boss, Obiejesi](https://www.thisdaylive.com/2026/12/28/otedola-group-knocks-agf-over-cybercrime-charge-against-nestoil-boss-obiejesi/)** — ThisDay, 28 December 2026
 
-Court stays police and AGF pending challenge to Cybercrimes Act s.24; group alleges AGF conflict of interest.
+An Abuja court restrained police and the Attorney-General over Femi Otedola's petition against Nestoil's chief executive. ThisDay reported the order in December 2026. The court will first settle constitutional questions. An advocacy group has criticised the related cybercrime charge.
 
 </div>
 
@@ -2234,7 +2234,7 @@ Nigeria's electoral commission INEC held a nationwide mock accreditation and ele
 
 **[Amupitan: Hold Me, INEC Responsible for Any Glitch in 2027 Elections](https://www.thisdaylive.com/2026/12/29/amupitan-hold-me-inec-responsible-for-any-glitch-in-2027-elections/)** — ThisDay, 29 December 2026
 
-BVAS load cut from 1,250 to 850 voters, batteries replaced, off-site uploads blocked ahead of 2027.
+Nigeria's electoral commission chairman says he will be responsible for any technical failure in transmitting 2027 results. He said the commission has replaced voter accreditation device batteries and cut the number of voters per device from 1,250 to 850.
 
 </div>
 
@@ -2774,7 +2774,7 @@ Nigeria's electoral commission presented a final register of 100,679,324 voters 
 
 **[2027: No shifting of elections, INEC chair insists](https://www.vanguardngr.com/2026/12/2027-no-postponement-of-elections-inec-chairman-insists/)** — Vanguard, 29 December 2026
 
-No forensic audit of 100m voter register, citing data exposure; 19 suspended staff face discipline.
+Nigeria's electoral commission chairman, Joash Amupitan, has ruled out postponing the 2027 elections. He also rejected an independent forensic audit of the voter register, citing risks to voters' personal data and the commission's systems.
 
 </div>
 
@@ -4024,7 +4024,7 @@ Nigerian clean energy platform Synafare has announced a move into electric mobil
 
 **[Nigeria’s Startup Act Is a Start. More African Countries Need Their Own](https://techtrends.africa/nigerias-startup-act-is-a-start/)** — TechTrends Africa, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-Opinion: every incentive needs an agency, deadline and budget; benefits to labelled startups should be published.
+A TechTrends Africa opinion piece says Nigeria's 2022 Startup Act gave founders legal recognition, but implementation remains incomplete. It argues that more African countries need startup laws.
 
 </div>
 

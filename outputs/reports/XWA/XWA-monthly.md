@@ -1,11 +1,11 @@
 ---
 title: West Africa — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: XWA
 ledger_rows: 66
 not_held: 1
-record: 10b2bfb3bedf
+record: 658287a383ad
 ---
 
 # News, Nov – Dec 2026
@@ -510,7 +510,7 @@ The West African Development Bank (BOAD) confirmed on 26 December 2026 a ransomw
 
 **[Sélection d'un prestataire pour la fourniture et l'installation d'une solution de gestion de la conformité des configurations à la BCEAO (Relance)](https://www.bceao.int/fr/appels-offres/selection-dun-prestataire-pour-la-fourniture-et-linstallation-dune-solution-de)** — BCEAO, 29 December 2026
 
-Relaunched tender for Dakar headquarters; bids close 27 January 2027.
+The BCEAO has invited bids to supply and install a configuration-compliance management system for its Dakar headquarters, in a relaunched tender. Electronic bids are due by 27 January 2027.
 
 </div>
 
@@ -524,7 +524,7 @@ Relaunched tender for Dakar headquarters; bids close 27 January 2027.
 
 **[Sélection d'un prestataire pour l'acquisition et la mise en œuvre d'une solution de gestion des certificats numériques](https://www.bceao.int/fr/appels-offres/selection-dun-prestataire-pour-lacquisition-et-la-mise-en-oeuvre-dune-solution-de)** — BCEAO, 29 December 2026
 
-Electronic bids only; closes 29 January 2027 at 12:00 UT.
+The BCEAO issued two security tenders on 29 December 2026, for digital-certificate management and configuration compliance. Certificate bids are due on 29 January 2027 and compliance bids on 27 January.
 
 </div>
 

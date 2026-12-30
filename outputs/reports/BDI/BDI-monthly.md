@@ -1,11 +1,11 @@
 ---
 title: Burundi — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: BDI
 ledger_rows: 29
 not_held: 6
-record: 5d853feed38d
+record: 1a82c0a367e2
 ---
 
 # News, Nov – Dec 2026
@@ -388,7 +388,7 @@ Burundi's SETIC has given 38 local administrations websites. The item also gives
 
 **[Région Centre/Gitega : Fin de la course à la mort vers les stations-service mais, …](https://www.iwacu-burundi.org/region-centre-gitega-fin-de-la-course-a-la-mort-vers-les-stations-service-mais/)** — Iwacu, 29 December 2026
 
-Online registration required for fuel since 18 December; physical queue races end, Gitega's weak internet bites.
+Since 18 December 2026, Burundi's state petroleum company has required vehicles to register online on the Igitoro Pass platform to obtain fuel. In Gitega, drivers say slow internet now makes registration difficult.
 
 </div>
 

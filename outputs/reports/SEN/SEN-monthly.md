@@ -1,11 +1,11 @@
 ---
 title: Senegal — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: SEN
 ledger_rows: 136
 not_held: 2
-record: 3aae963645f7
+record: 35f9cb950be9
 ---
 
 # News, Nov – Dec 2026
@@ -220,7 +220,7 @@ Senegal's Supreme Court held a panel on AI, art and intellectual property on 16 
 
 **[Décision n°2026-017 portant sanction de SONATEL pour violation de la décision n°2023-21 du 06 décembre 2023 (ARTP)](https://www.vie-publique.sn/docs/3c909bd5-0c62-4eea-8692-c1dc031e733c/decision-artp-2026-017-sanction-sonatel-senegal.pdf)** — Autorité de Régulation des Télécommunications et des Postes (ARTP), 21 December 2026
 
-3,772,506,132 FCFA penalty, 0.63% of 2025 Senegal turnover, for selling a 24 GB promotion without approval.
+Senegal's telecoms regulator, ARTP, fined SONATEL 3,772,506,132 CFA francs on 21 December 2026, equal to 0.63% of its 2025 Senegal turnover. The operator had sold a promotional data offer without the regulator's prior approval. SONATEL has two months to appeal to the Supreme Court.
 
 </div>
 
@@ -236,7 +236,7 @@ Senegal's telecoms regulator ARTP fined Sonatel 3.7 billion CFA francs, 0.63% of
 
 **[Sanction financière de L'ARTP : La réaction de Sonatel](https://www.seneweb.com/fr/news/Telecommunication/sanction-financiere-de-lartp-la-reaction-de-sonatel_n_999007597.html)** — Seneweb, 28 December 2026
 
-Sonatel disputes ARTP decision 2026-017 on merits and form, and reserves its right of appeal.
+Sonatel contested a fine from Senegal's regulator ARTP over its offer of 24 GB for 3,000 FCFA. It said on 27 December 2026 that the offer ran for four days. It reserved its right of appeal.
 
 </div>
 
@@ -1352,7 +1352,7 @@ pawaPay reported an outage of Orange services in Senegal from 02:29 UTC on 24 De
 
 **[Incident affecting ORANGE in SENEGAL 🇸🇳](https://status.rafiki.com/incidents/01MAXJ4SCMFFM9BY8VZEA9H8TZ)** — Rafiki, 28 December 2026
 
-Orange Senegal payout route in full outage on 28 December; Rafiki reports disbursements restored on 29 December.
+Rafiki reported a full outage on its Orange payout route in Senegal on 28 December 2026. On 29 December it said disbursements were working again and it was still monitoring them.
 
 </div>
 
@@ -1426,7 +1426,7 @@ Senegal's investment agency APIX plans to launch the e-BCE online business-regis
 
 **[Senegal limits online business registration pilot to Dakar](https://frontlineafrica.tv/senegal-online-business-registration-dakar-pilot-apix-december-29/)** — Frontline Africa, 28 December 2026
 
-APIX confines the first phase of online business registration (e-BCE) to Dakar, due 29 December 2026.
+Senegal's investment agency APIX has limited the first phase of online business registration to the Dakar region. Earlier reports had named four regions, and APIX has given no date for extending the service.
 
 </div>
 
@@ -1628,7 +1628,7 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 **[Tabac, jeux de hasard, foncier, boutiquiers… : les réponses de Cheikh Diba aux inquiétudes des députés](https://www.seneweb.com/fr/news/Economie/tabac-jeux-de-hasard-foncier-boutiquiers-les-reponses-de-cheikh-diba-aux-inquietudes-des-deputes_n_999007606.html)** — Seneweb, 28 December 2026
 
-Minister tells deputies an ARTP-built platform will supervise online gambling transactions; site blocking under study.
+Senegal's finance minister, Cheikh Diba, told deputies that a platform developed with the regulator ARTP will supervise online gambling transactions. A system to block illegal sites is under study with Lonase and operators.
 
 </div>
 
@@ -1642,7 +1642,7 @@ Minister tells deputies an ARTP-built platform will supervise online gambling tr
 
 **[Intrants agricoles : les députés plaident pour la digitalisation de la distribution et une meilleure protection des producteurs](https://www.seneweb.com/fr/news/Agriculture/intrants-agricoles-les-deputes-plaident-pour-la-digitalisation-de-la-distribution-et-une-meilleure-protection-des-producteurs_n_999007715.html)** — Seneweb, 29 December 2026
 
-More than 360,000 farmers enrolled as Senegal moves to digitise input distribution nationwide.
+Senegal's agriculture minister said digital distribution of farm inputs will gradually be extended. More than 360,000 producers are enrolled, after trials at Nioro du Rip and Tivaouane, and deputies have pressed for the change.
 
 </div>
 

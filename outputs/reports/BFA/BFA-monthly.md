@@ -1,11 +1,11 @@
 ---
 title: Burkina Faso — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: BFA
 ledger_rows: 59
 not_held: 6
-record: 22a827782050
+record: a23dfc184f80
 ---
 
 # News, Nov – Dec 2026
@@ -622,7 +622,7 @@ Orange Money Burkina Faso is offering customers defrauded through phone malware 
 
 **[Performance degradation affecting Burkina Faso Moov services](https://status.pawapay.io/incidents/nb43wmgm8hy6)** — pawaPay (status page), 28 December 2026
 
-Moov Burkina outage on the pawaPay gateway from 02:52 UTC on 28 December, resolved 06:39 UTC.
+pawaPay reported an outage of Burkina Faso Moov services early on 28 December 2026. It marked the incident resolved the same morning.
 
 </div>
 
@@ -630,7 +630,7 @@ Moov Burkina outage on the pawaPay gateway from 02:52 UTC on 28 December, resolv
 
 **[\[XOF\] Service Alert: Processing Disruption on Mobile Money Payments](https://status.flutterwave.com/incidents/sx48yfzn8d00)** — Flutterwave (status page), 29 December 2026
 
-Flutterwave says a payment partner's fault is disrupting mobile money payments in Burkina Faso, 29 December.
+Flutterwave reported a disruption to mobile money payments in Burkina Faso on 29 December 2026. It blamed an issue at one of its payment partners and said customers might be unable to pay.
 
 </div>
 

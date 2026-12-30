@@ -1,11 +1,11 @@
 ---
 title: Kenya — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: KEN
 ledger_rows: 255
 not_held: 5
-record: 042594c8496e
+record: 40b8891b3f3f
 ---
 
 # News, Nov – Dec 2026
@@ -1012,7 +1012,7 @@ Kenya's United Opposition is pressing the electoral commission to cancel the Mir
 
 **[Ruto backs IEBC as opposition threatens protests over election technology](https://www.standardmedia.co.ke/politics/article/2001565012/ruto-backs-iebc-as-opposition-threatens-protests-over-election-technology)** — The Standard, 28 December 2026
 
-Ruto says IEBC alone decides election technology; IEBC offers opposition talks from 12 January.
+President Ruto backed Kenya's electoral commission in a dispute over engaging Miru Systems for 2027 election technology. The commission invited the United Opposition to talks from 12 January 2027.
 
 </div>
 
@@ -1020,7 +1020,7 @@ Ruto says IEBC alone decides election technology; IEBC offers opposition talks f
 
 **['Out of the question': Gachagua rejects IEBC talks after MIRU tender ruling](https://www.standardmedia.co.ke/politics/article/2001565066/out-of-the-question-gachagua-rejects-iebc-talks-after-miru-tender-ruling)** — The Standard, 29 December 2026
 
-Gachagua rules out 12 January IEBC talks; United Opposition to set its roadmap on 5 January 2027.
+Kenyan opposition leader Rigathi Gachagua has ruled out talks the electoral commission proposed for 12 January 2027. This follows a review board ruling that lets the commission proceed with Miru Systems' election technology tender. The United Opposition will meet on 5 January.
 
 </div>
 
@@ -1776,7 +1776,7 @@ Tivaterra announced plans in December 2026 for a US$15.18 billion data centre ca
 
 **[Tivaterra unveils grand plans for 500MW data centre in Kenya](https://developingtelecoms.com/telecom-technology/data-centres-networks/21347-tivaterra-unveils-grand-plans-for-500mw-data-centre-in-kenya.html)** — Developing Telecoms, 29 December 2026
 
-Full build needs 645MW normal and 700MW peak demand against 770MW of planned net firm generation.
+Tivaterra plans a US$15.18 billion data centre campus in Kilifi, Kenya, with up to 500MW of IT capacity. Construction is planned from July 2027, subject to regulatory approvals and customer contracts.
 
 </div>
 
@@ -2608,7 +2608,7 @@ pawaPay reported degraded M-Pesa services in Kenya from 13 December 2026, with U
 
 **[Performance degradation affecting Kenya M-Pesa services](https://status.pawapay.io/incidents/02kbvfhb1btc)** — pawaPay (status page), 28 December 2026
 
-Platform instability on M-Pesa Kenya, identified and resolved within an hour on 28 December.
+The payment gateway pawaPay reported instability affecting M-Pesa services in Kenya on 28 December 2026. It posted the incident as resolved about an hour later.
 
 </div>
 
@@ -2686,7 +2686,7 @@ Equity Bank Kenya acknowledged disruption to its digital banking services on 26 
 
 **[Banks deepen digital payment links as Equity expands regional services](https://www.the-star.co.ke/business/markets/2026-12-29-banks-deepen-digital-payment-links-as-equity-expands-regional-services)** — The Star (Kenya), 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
-PAPSS, Kenyan QR and mobile-money transfers added; group passes 25,008,232 customers as of 14 December 2026.
+Equity Bank has added PAPSS cross-border payments, interoperable QR payments in Kenya and bank-to-mobile-money transfers. The services cover Kenya, Uganda and South Sudan, according to an update released on 22 December 2026.
 
 </div>
 
@@ -2700,7 +2700,7 @@ PAPSS, Kenyan QR and mobile-money transfers added; group passes 25,008,232 custo
 
 **[Mobile money reshapes African commerce](https://africabriefing.com/mobile-money-reshapes-african-commerce/)** — Africa Briefing, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Safaricom's Fuliza Ya Pochi overdraft (22 October 2026) reaches over 1m traders; Ghana credit hub due mid-2027.
+An Africa Briefing feature describes mobile money providers using merchant payment records to lend to small traders. It cites GSMA figures putting global mobile money merchant payments at US$155bn in 2025, up 42%.
 
 </div>
 
@@ -2714,7 +2714,7 @@ Safaricom's Fuliza Ya Pochi overdraft (22 October 2026) reaches over 1m traders;
 
 **[Standard Chartered restores online, mobile banking after month’s second outage](https://www.timeslive.co.za/news/world/2026-12-29-standard-chartered-restores-online-mobile-banking-after-months-second-outage/)** — TimesLIVE (Sunday Times), 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-Second disruption in December 2026; bank says not cyber-related; Kenya services restored.
+Standard Chartered says it restored online and mobile banking in affected markets on 28 December, after its second disruption of the month. The bank says its investigations so far show no cybersecurity cause.
 
 </div>
 
@@ -2804,7 +2804,7 @@ Kenya's electoral commission defended its register of 25,442,749 voters on 17 De
 
 **[The election referee under pressure: Inside IEBC’s growing controversies](https://nation.africa/kenya/news/the-election-referee-under-pressure-inside-iebc-s-growing-controversies--11263036)** — Daily Nation, 29 December 2026
 
-IEBC plans 2027 register audit and biometric verification as opposition contests Miru tender and results handling.
+Kenya's electoral commission faces opposition claims of political interference seven months before the August 2027 election, Daily Nation reports. The disputes include the Miru technology tender, results transmission and demands for an audit of the voter register.
 
 </div>
 
@@ -3238,7 +3238,7 @@ Summarised under [Public debate and participation in policymaking](#public-debat
 
 **[IEBC cleared to proceed with Sh14.3bn election tech tender to Miru](https://nation.africa/kenya/news/iebc-cleared-to-proceed-with-sh14-3bn-election-tech-tender-to-miru--11263424)** — Daily Nation, 29 December 2026
 
-Review board strikes out Smartmatic and Laxton challenges; Miru award of Sh14.3bn may proceed.
+Kenya's procurement review board has dismissed challenges by Smartmatic and Laxton to an election technology award. It directed the electoral commission to proceed with the Sh14.3 billion tender awarded to Miru Systems.
 
 </div>
 
@@ -3618,7 +3618,7 @@ A World Bank report says Nairobi's electronic building approval system, launched
 
 **[Curb counties’ payroll fraud](https://nation.africa/kenya/blogs-opinion/editorials/curb-counties-payroll-fraud--11263336)** — Daily Nation, 28 December 2026
 
-Editorial citing Controller of Budget: Sh1.13bn paid by manual payroll in three months in 45 counties.
+Kenya's counties paid Sh1.13 billion through manual payrolls from July to September 2026, a Daily Nation editorial said, citing the Controller of Budget. It said 45 counties bypassed the digital Human Resource Information System.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: East Africa — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: XEA
 ledger_rows: 46
 not_held: 0
-record: a3e96cf79da0
+record: 08afb846233a
 ---
 
 # News, Nov – Dec 2026
@@ -706,7 +706,7 @@ Safaricom has extended M-PESA merchant payments to Uganda, Rwanda and Tanzania, 
 
 **[Safaricom Extends M-PESA Payments To Uganda, Tanzania And Rwanda](https://trendsnafrica.com/safaricom-extends-m-pesa-payments-to-uganda-tanzania-and-rwanda/)** — Trends n Africa, 27 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
 
-Limits of KSh250,000 a payment and KSh500,000 a day; MTN Uganda side live 8 December; Ethiopia planned.
+Safaricom now lets M-PESA users pay participating merchants in Uganda, Tanzania and Rwanda from their Kenyan wallets (December 2026). Customers need international roaming, and a currency conversion markup of about 5% applies.
 
 </div>
 
@@ -714,7 +714,7 @@ Limits of KSh250,000 a payment and KSh500,000 a day; MTN Uganda side live 8 Dece
 
 **[Banks deepen digital payment links as Equity expands regional services](https://www.the-star.co.ke/business/markets/2026-12-29-banks-deepen-digital-payment-links-as-equity-expands-regional-services)** — The Star (Kenya), 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a>
 
-PAPSS, Kenyan QR and mobile-money transfers added; group passes 25,008,232 customers as of 14 December 2026.
+Equity Bank has added PAPSS cross-border payments, interoperable QR payments in Kenya and bank-to-mobile-money transfers. The services cover Kenya, Uganda and South Sudan, according to an update released on 22 December 2026.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Southern Africa — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: XSA
 ledger_rows: 12
 not_held: 2
-record: 3a54b1922809
+record: d52f13b48983
 ---
 
 # News, Nov – Dec 2026

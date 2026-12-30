@@ -1,11 +1,11 @@
 ---
 title: Cameroon — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: CMR
 ledger_rows: 72
 not_held: 4
-record: 15b1ba354258
+record: ead6f1f0e532
 ---
 
 # News, Nov – Dec 2026
@@ -696,7 +696,7 @@ NuRAN Wireless reported in a Form 6-K of 12 November 2026 that rural 2G-to-4G up
 
 **[Service degradation - Orange Cameroon](https://status.emnify.com/incidents/ryw5610h9m98)** — emnify (status page), 29 December 2026
 
-emnify traces 29 December degradation to Orange Cameroon’s network; intermittent faults persisted at 13:07 UTC.
+The connectivity provider emnify reported degraded service on Orange's network in Cameroon on 29 December 2026 and traced it to the operator. It said the network was working by early afternoon, with intermittent faults continuing.
 
 </div>
 
@@ -1200,7 +1200,7 @@ pawaPay reported degraded MTN mobile money services in Cameroon, Ghana and Zambi
 
 **[Perfomance degradataion of Orange Money Cash-In / Dépôt services](https://smobilpay.statuspage.io/incidents/ltywtfxvgq2v)** — Smobilpay (status page), 29 December 2026
 
-Orange Money cash-in unstable on Smobilpay from 09:44 to resolution by 14:49 UTC, 29 December 2026.
+Smobilpay reported instability in Orange Money cash-in services in Cameroon on 29 December 2026. It posted the incident as resolved about five hours later.
 
 </div>
 

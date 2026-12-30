@@ -1,11 +1,11 @@
 ---
 title: Malawi — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: MWI
 ledger_rows: 87
 not_held: 26
-record: 74e0764ca7ae
+record: 08ca97ea6d3e
 ---
 
 # News, Nov – Dec 2026
@@ -216,7 +216,7 @@ Malawi launched its 2026-2029 Open Government Partnership National Action Plan i
 
 **[MACRA boasts K22bn dividend, 2026 gains](https://malawi24.com/2026/12/28/macra-boasts-k22bn-dividend-2026-gains/)** — Malawi24, 28 December 2026
 
-MACRA reports a K22bn dividend, 75 school ICT labs nearing completion and data protection regulations still in drafting.
+Malawi's communications regulator, MACRA, says it paid government a record K22 billion dividend in 2026. It also reports 75 school ICT laboratories nearing completion and data protection regulations still in preparation.
 
 </div>
 
@@ -756,7 +756,7 @@ The African Development Fund approved a US$30 million grant to Malawi in Decembe
 
 **[Banks leave customers stranded](https://malawi24.com/2026/12/29/banks-leave-customers-stranded/)** — Malawi24, 29 December 2026
 
-Digital banking disrupted at three Malawi banks in late December 2026; none linked it to the NBS Bank cyberattack.
+Customers of National Bank of Malawi, Centenary Bank and FDH Bank have faced digital banking disruptions over the festive season. National Bank cited intermittent interruptions and Centenary cited system maintenance, while FDH had issued no statement.
 
 </div>
 
@@ -1010,7 +1010,7 @@ Malawi's immigration department is clearing passport applications dating back to
 
 **[Malawians face passport disruption](https://malawi24.com/2026/12/29/malawians-face-passport-disruption/)** — Malawi24, 29 December 2026
 
-Malawi's Johannesburg consulate halts passport services 30 December 2026 to 10 January 2027 for a new system.
+Malawi's consulate in Johannesburg will suspend passport services from 30 December 2026 to 10 January 2027 to install and upgrade a system. Services are due to resume on 11 January.
 
 </div>
 

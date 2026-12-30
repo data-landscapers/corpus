@@ -1,11 +1,11 @@
 ---
 title: Algeria — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: DZA
 ledger_rows: 95
 not_held: 6
-record: 0ee8152f1b2d
+record: 7e2ba9603899
 ---
 
 # News, Nov – Dec 2026
@@ -1384,7 +1384,7 @@ Algeria's higher education and research minister announced five national researc
 
 **[بداري يطلق مشروع الشريحة البيومترية “جزائرية الصنع”](https://www.echoroukonline.com/%d8%a8%d8%af%d8%a7%d8%b1%d9%8a-%d9%8a%d8%b7%d9%84%d9%82-%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d8%b4%d8%b1%d9%8a%d8%ad%d8%a9-%d8%a8%d9%8a%d9%88%d9%85%d8%aa%d8%b1%d9%8a%d8%a9-%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1)** — Echorouk El Yawmi, 29 December 2026
 
-Prototype targeted by end-October 2027; national research network and doctoral track for 20 students.
+Algeria's higher education minister, Kamel Baddari, launched a project to design a biometric chip domestically. It targets a manufacturable prototype before the end of October 2027.
 
 </div>
 
@@ -1420,7 +1420,7 @@ Algeria's state operator Mobilis says its in-house MobilisCare app has passed 2 
 
 **[“إيني” تضخ 122 ألف جهاز دفع إلكتروني في السوق خلال 2026](https://www.echoroukonline.com/%d8%a5%d9%8a%d9%86%d9%8a-%d8%aa%d8%b6%d8%ae-122-%d8%a3%d9%84%d9%81-%d8%ac%d9%87%d8%a7%d8%b2-%d8%af%d9%81%d8%b9-%d8%a5%d9%84%d9%83%d8%aa%d8%b1%d9%88%d9%86%d9%8a-%d9%81%d9%8a-%d8%a7%d9%84%d8%b3)** — Echorouk El Yawmi, 28 December 2026
 
-ENIE output passes 122,000 terminals in late 2026; merchants report customers still paying cash.
+Algeria's state electronics firm ENIE has made more than 122,000 electronic payment terminals at Sidi Bel Abbès in recent months, Echorouk reported in December 2026. Merchants interviewed there said many customers still prefer cash.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Africa — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: XAF
 ledger_rows: 253
 not_held: 3
-record: 24a3a6460aaf
+record: b60418ec4c7c
 ---
 
 # News, Nov – Dec 2026
@@ -564,7 +564,7 @@ AUDA-NEPAD and Africa's eight regional economic communities adopted a seven-stag
 
 **[AFRINIC 2025 Accounts: Three-Signature Cash Reserve Rules](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-2025-strategic-cash-reserve-controls)** — BTW Media, 19 December 2026
 
-AFRINIC's USD 6,586,940 cash reserve needs Board authorisation and three signatories to move.
+AFRINIC's 2025 audited accounts show a USD 6,586,940 Strategic Cash Reserve, BTW Media reported in December 2026. Transfers from its account need three signatories and spending needs Board authorisation. The accounts do not say whether any transfer was made in 2025.
 
 </div>
 
@@ -572,7 +572,7 @@ AFRINIC's USD 6,586,940 cash reserve needs Board authorisation and three signato
 
 **[AFRINIC’s two-year reserve rule: US$5.71m covers 10.4 months](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-reserve-two-years-rule-tm606)** — BTW Media, 28 December 2026
 
-US$5.71m strategic reserve at 30 September 2026 covers 10.4 months against a 2008 two-year target.
+BTW Media calculates that AFRINIC's strategic reserve of US$5.71m at 30 September 2026 covers 10.4 months of budgeted operating expenses. A 2008 board resolution set a two-year target, though the board's clarification allows that base to be adjusted.
 
 </div>
 
@@ -674,7 +674,7 @@ AFRINIC's public court tracker showed two totals on 25 December 2026. Its data f
 
 **[AFRINIC’s register U-turn: resource register in May, CIL in October](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-cloud-innovation-register-tm616)** — BTW Media, 28 December 2026
 
-AFRINIC's May and October 2026 statements treat the court-order register differently; CBRIS entry dated 9 October.
+AFRINIC demanded on 29 October 2026 that Cloud Innovation be removed from its Mauritius register of members. In May it had said a court undertaking concerned its resource register, and BTW Media finds the change unexplained.
 
 </div>
 
@@ -688,7 +688,7 @@ AFRINIC's May and October 2026 statements treat the court-order register differe
 
 **[AFRINIC’s Empty Seat at the NRO EC](https://btw.media/en/afrinic-nro-ec-seat-observer)** — BTW Media, 29 December 2026
 
-NRO minutes show AFRINIC attending the Executive Council only as an observer in January and March 2026.
+BTW Media reports that 2026 minutes of the Number Resource Organisation's Executive Council list AFRINIC among observers, with no AFRINIC council member. The outlet asks whether the registry can vote on decisions taken there.
 
 </div>
 
@@ -762,7 +762,7 @@ COMESA's competition commission said on 5 November 2026 that digital mergers wor
 
 **[Africa's battle to tax digital giants shifts to New York](https://www.theeastafrican.co.ke/tea/business-tech/africa-s-battle-to-tax-digital-giants-shifts-to-new-york-11263388)** — The EastAfrican, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
-Nairobi round left Articles 5 and 21 unsettled; talks resume in New York 18-29 January 2027.
+Talks in Nairobi on the UN tax convention left African demands for taxing rights over digital firms unresolved. Negotiations resume in New York on 18 to 29 January 2027.
 
 </div>
 
@@ -770,7 +770,7 @@ Nairobi round left Articles 5 and 21 unsettled; talks resume in New York 18-29 J
 
 **[African Union Pushes for Stronger Global Tax Rules to Protect Africa's Revenue](https://africabrief.substack.com/p/african-union-pushes-for-stronger)** — AfricaBrief, 29 December 2026
 
-AU Commission seeks taxing rights without physical presence, including where users sit and data is collected.
+The African Union Commission wants taxing rights where users are based and data is generated. It made the case in comments dated 18 December 2026 on the draft UN tax cooperation convention.
 
 </div>
 
@@ -1000,7 +1000,7 @@ Summarised under [Standards](#standards).
 
 **[AFRINIC Counts 328 Digest Subscribers. Its Draft Would Switch the Mode Off at 20 Emails a Day.](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-rpd-digest-subscriptions-20-emails-10-25-tm666)** — BTW Media, 29 December 2026
 
-Draft allows digests only above 20 emails a day; 2026 peak was 10.25, with 328 digest subscriptions on record.
+A draft AFRINIC policy would allow digest subscriptions to its policy mailing list only above 20 emails a day. BTW Media found that the busiest 61 days of 2026 averaged 10.25. AFRINIC records 328 digest subscriptions.
 
 </div>
 
@@ -1226,7 +1226,7 @@ Summarised under [Standards](#standards).
 
 **[AFRINIC 30-day volunteer rule: three 2026 calls ran 11, 6, 13](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-appointment-calls-30-days-tm601)** — BTW Media, 28 December 2026
 
-BTW Media: board appointment calls ran 11, 6 and 13 days against a 30-day standard, with no reason given.
+BTW Media found that three AFRINIC calls for board appointments in 2026 stayed open for 11, 6 and 13 days. The standard is 30 days, and the outlet found no stated exceptional circumstances.
 
 </div>
 
@@ -2628,7 +2628,7 @@ A La Presse feature puts exports among COMESA countries at about $14.6 billion i
 
 **[Yearender: Booming mobile payments reshape Africa's financial landscape](https://english.news.cn/africa/20261228/b3cb853f12ec42bb9f608d19b4d4b27a/c.html)** — Xinhua, 28 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
-Year-end survey; XTransfer says its African payment collections rose 369.1% in 2025.
+A Xinhua year-end feature reviews the growth of mobile payments in Africa. It cites AfricaNenda's 2026 report, which counts 71.4 billion instant payment transactions worth US$1.8 trillion in 2025.
 
 </div>
 
@@ -2994,7 +2994,7 @@ The African Peer Review Mechanism and the African Union's statistics institute, 
 
 **[AFREC Validates Modernised Continental Energy Data System in Nairobi](https://au-afrec.org/afrec-validates-modernised-continental-energy-data-system-nairobi)** — African Energy Commission (AFREC), 27 December 2026
 
-Upgraded AEIS tested in Nairobi, 23-27 November 2026; automated quality checks, data back to 2000, not yet deployed.
+The African Energy Commission tested and validated a modernised African Energy Information System in Nairobi from 23 to 27 November 2026. The upgrade adds automated data checks and approval workflows, and deployment is still to come.
 
 </div>
 
@@ -3766,7 +3766,7 @@ CIPESA argued on 18 December 2026 that journalists' safety should be central to 
 
 **[AI hogs chips Africa needs for cheap phones](https://www.itweb.co.za/article/ai-hogs-chips-africa-needs-for-cheap-phones/raYAyqorLdyMJ38N)** — ITWeb South Africa, 29 December 2026
 
-MTN's Mupita says the hoped-for US$20-30 smartphone now costs about US$80 as AI data centres compete for silicon.
+Demand for AI chips is pushing up smartphone prices in Africa, ITWeb reported. MTN's chief executive says an entry-level phone hoped for at US$20 to US$30 now costs about US$80.
 
 </div>
 

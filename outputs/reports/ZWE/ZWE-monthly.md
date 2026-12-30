@@ -1,11 +1,11 @@
 ---
 title: Zimbabwe — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: ZWE
 ledger_rows: 82
 not_held: 5
-record: ba571404850a
+record: 552f258f0304
 ---
 
 # News, Nov – Dec 2026
@@ -980,7 +980,7 @@ Zimbabwe says its AI-supported traffic management system has detected over six m
 
 **[You can now skip the Clerk and petition Parliament online](https://news-days.com/you-can-now-skip-the-clerk-and-petition-parliament-online/)** — NewsDay, 29 December 2026
 
-How the portal works, what Standing Orders require and why petitions fail or sit unacted.
+Zimbabwe's Parliament now accepts public petitions through an online portal, with email verification and a reference number. Only the petitioner and the officers handling a petition can see it.
 
 </div>
 

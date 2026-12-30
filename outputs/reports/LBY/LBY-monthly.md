@@ -1,11 +1,11 @@
 ---
 title: Libya — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: LBY
 ledger_rows: 76
 not_held: 3
-record: 94a64f56f5bc
+record: 4a31b47093db
 ---
 
 # News, Nov – Dec 2026
@@ -206,7 +206,7 @@ Hammamet is due to host an Algerian, Tunisian and Libyan smart security summit f
 
 **[Tunisie-Algérie-Libye : un sommet régional sur la cybersécurité et l’intelligence artificielle](https://www.webmanagercenter.com/2026/12/29/580131/tunisie-algerie-libye-un-sommet-regional-sur-la-cybersecurite-et-lintelligence-artificielle/)** — Webmanagercenter (with TAP), 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XNA/XNA-monthly.html" title="XNA">North Africa</a>
 
-Three-day academic meeting in Hammamet from 28 December 2026 on cyberattacks, AI and digital sovereignty.
+A three-day regional summit opened in Hammamet on Monday on security cooperation between Tunisia, Algeria and Libya. Academics and researchers are discussing risks linked to digital change and artificial intelligence, including cybersecurity and critical infrastructure.
 
 </div>
 
@@ -214,7 +214,7 @@ Three-day academic meeting in Hammamet from 28 December 2026 on cyberattacks, AI
 
 **[قمّة تونسية- جزائرية- ليبية بالحمامات.. توجه نحو أمن ذكي وسيادة رقمية مشتركة](https://www.assabahnews.tn/ar/%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d8%a8%d8%a7%d8%ad/1131340-%d9%82%d9%85%d9%91%d8%a9-%d8%aa%d9%88%d9%86%d8%b3%d9%8a%d8%a9-%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1%d9%8a%d8%a9-%d9%84%d9%8a%d8%a8%d9%8a%d8%a9-%d8%a8%d8%a7%d9%84%d8%ad%d9%85%d8%a7%d9%85%d8%a7%d8%aa/)** — Assabah News, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XNA/XNA-monthly.html" title="XNA">North Africa</a>
 
-Summit opened 28 December aims at joint data-protection plans; speakers urge banking risk unit and data sovereignty.
+A Tunisian, Algerian and Libyan summit on smart security and crisis management opened in Hammamet on 28 December 2026. Organisers aim to share expertise on using AI and digital tools for risk management.
 
 </div>
 
@@ -306,7 +306,7 @@ Chad brought fibre links into service in eastern localities at Amdjarass and beg
 
 **[Chad Begins 1,028 km Fibre Optic Project Connecting to Kufra, Libya](https://libyaherald.com/2026/12/chad-launches-1028-km-fibre-optic-connection-to-southeastern-libyan-town-of-kufra/)** — Libya Herald, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
 
-Seven-phase, 1,028 km Chad-Libya fibre line: 540 km in Chad, 488 km in Libya, Safitel Chad financing.
+Chad's telecommunications minister laid the foundation stone for a fibre link from Amdjarass to Kufra in Libya. The ministry says Safitel Chad is financing a 1,028 km project, with 540 km of it in Chad.
 
 </div>
 
@@ -314,7 +314,7 @@ Seven-phase, 1,028 km Chad-Libya fibre line: 540 km in Chad, 488 km in Libya, Sa
 
 **[Chad Secures New International Internet Route Through Libya](https://www.ecofinagency.com/news-infrastructures/2912-62156-chad-secures-new-international-internet-route-through-libya)** — Ecofin Agency, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
 
-Koufra link would give Chad a route towards Mediterranean cables; cost and service date undisclosed.
+Chad's telecommunications minister laid the foundation stone on 28 December 2026 for a fibre-optic link from Amdjarass to Koufra in Libya. The project spans 1,028 km, with Safitel Chad funding the Chadian section. No total cost or commissioning date has been disclosed.
 
 </div>
 
@@ -328,7 +328,7 @@ Koufra link would give Chad a route towards Mediterranean cables; cost and servi
 
 **[%91.8 من سكان ليبيا يستخدمون الإنترنت و93% يستخدمون الهواتف الذكية](https://alwasat.ly/news/489998)** — Alwasat (Bawabat Al-Wasat), 28 December 2026
 
-Authority's 2025 indicators: 92.2% of households online at home, 15.7m mobile subscriptions, no 5G coverage.
+Libya's communications authority put internet use at 91.8% of individuals in 2025, Alwasat reported in December 2026. Networks of 4G or better covered 96% of the population, and no 5G coverage was recorded.
 
 </div>
 
@@ -1072,7 +1072,7 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 **[ديوان المحاسبة يناقش تطوير الأداء المؤسسي وتسريع وتيرة التحول الرقمي](https://alwasat.ly/news/490057)** — Alwasat (Bawabat Al-Wasat), 29 December 2026
 
-Audit Bureau weighs compulsory use of its Athar platform and AI tools for its 2026 annual report.
+Libya's Audit Bureau has discussed making its Athar work platform mandatory after a pilot and using AI to prepare its 2026 annual report. It also reviewed the second version of its Diwan Bot AI platform.
 
 </div>
 
@@ -1086,7 +1086,7 @@ Audit Bureau weighs compulsory use of its Athar platform and AI tools for its 20
 
 **[مؤسسة النفط تبحث تطوير منظوماتها الرقمية وتعزيز الأمن السيبراني](https://alwasat.ly/news/490111)** — Alwasat (Bawabat Al-Wasat), 29 December 2026
 
-Oil corporation and subsidiaries discuss ERP, system integration and cybersecurity training in Tripoli.
+Libya's National Oil Corporation and its subsidiaries have discussed linking their systems for consolidated financial reporting. The talks also covered enterprise resource planning and cybersecurity workshops.
 
 </div>
 

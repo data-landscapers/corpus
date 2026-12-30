@@ -1,11 +1,11 @@
 ---
 title: Tanzania — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: TZA
 ledger_rows: 107
 not_held: 2
-record: a014db409f97
+record: e501ee3df0cd
 ---
 
 # News, Nov – Dec 2026
@@ -910,7 +910,7 @@ Sikonge District in Tanzania said the national ID authority will register reside
 
 **[Suwasa yawaita wenye kadi za eWATER](https://www.mwananchi.co.tz/mw/habari/kitaifa/suwasa-yawaita-wenye-kadi-za-ewater-11264298)** — Mwananchi, 29 December 2026
 
-eWATER card users must re-register with NIDA ID or lose service from 1 January 2027.
+Singida's water authority has told eWATER card users to re-register with their national ID by 1 January 2027 or lose service. It cited a presidential order that government systems must work together.
 
 </div>
 
@@ -1244,7 +1244,7 @@ The Bank of Tanzania ruled out extending the 31 December 2026 deadline for busin
 
 **[CRDB Bank calms fears, say customers' money is safe amid SimBanking malfunctions](https://www.thecitizen.co.tz/tanzania/business/crdb-bank-calms-fears-say-customers-money-is-safe-amid-simbanking-malfunctions-11263484)** — The Citizen, 29 December 2026
 
-300 complaints over Sh500 million in reported transactions after festive-season app upgrade; 80% resolved.
+CRDB Bank had received 300 formal complaints about SimBanking app disruptions, involving about Sh500 million in reported transactions. It said 80% of cases were resolved by 28 December 2026 and no customer money was lost.
 
 </div>
 

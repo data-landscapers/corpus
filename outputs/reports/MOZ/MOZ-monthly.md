@@ -1,11 +1,11 @@
 ---
 title: Mozambique — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: MOZ
 ledger_rows: 91
 not_held: 13
-record: cc36b988dddb
+record: 7ce1200a92af
 ---
 
 # News, Nov – Dec 2026
@@ -1540,7 +1540,7 @@ President Chapo spoke in Maputo on 4 December 2026. He said Mozambique had compl
 
 **[Mozambique: Computers | UEM opens new application phase to benefit more than 900 students](https://clubofmozambique.com/news/mozambique-computers-uem-opens-new-application-phase-to-benefit-more-than-900-students/)** — Club of Mozambique, 28 December 2026
 
-More than 900 of 2,225 government laptops still unallocated at Eduardo Mondlane University after first call.
+Eduardo Mondlane University in Mozambique has reopened applications until 31 December 2026 for government laptops. More than 900 of the 2,225 it received were not allocated in the first call.
 
 </div>
 

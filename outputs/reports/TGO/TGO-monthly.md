@@ -1,11 +1,11 @@
 ---
 title: Togo — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: TGO
 ledger_rows: 84
 not_held: 12
-record: 6d869ff2ff99
+record: abb4a6900126
 ---
 
 # News, Nov – Dec 2026
@@ -1048,7 +1048,7 @@ Togo's social security, health insurance and pension funds showed their online s
 
 **[Togo Introduces Online Tools to Help SMEs Reach New Markets](https://www.togofirst.com/en/itc/2912-21061-togo-introduces-online-tools-to-help-smes-reach-new-markets)** — Togo First, 29 December 2026
 
-Business directory, export-market tool and online management centre for MSMEs, launched 28 December 2026 with GIZ.
+Togo's Chamber of Commerce and Industry launched three digital platforms for smaller firms on 28 December 2026. They are a business directory, an export market intelligence tool and an online approved management centre.
 
 </div>
 

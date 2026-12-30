@@ -1,11 +1,11 @@
 ---
 title: Sierra Leone — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: SLE
 ledger_rows: 63
 not_held: 3
-record: 2c65f6489520
+record: 1c7565e3cd67
 ---
 
 # News, Nov – Dec 2026
@@ -320,7 +320,7 @@ Four men face a 61-count indictment for fraud and forgery at the Sierra Leone Ro
 
 **[International effort to tackle financial crime seizes USD 142 million in assets](https://www.interpol.int/en/News-and-Events/News/2026/International-effort-to-tackle-financial-crime-seizes-USD-142-million-in-assets)** — INTERPOL, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a>
 
-Operation HAECHI VII: 5,760 suspects, US$142m seized; six African states among 48 jurisdictions.
+INTERPOL said on 21 December 2026 that Operation HAECHI VII identified 5,760 suspects and seized about US$142 million, on provisional results. The five-month operation against cyber-enabled financial crime covered 48 jurisdictions, including Ghana, Nigeria and South Africa.
 
 </div>
 
@@ -336,7 +336,7 @@ Sierra Leone joined 47 other jurisdictions in an INTERPOL operation against fina
 
 **[Sierra Leone’s role in INTERPOL’s $142m cybercrime crackdown remains unclear](https://thisdaysl.com/sierra-leones-role-in-interpols-142m-cybercrime-crackdown-remains-unclear/)** — This Day (Salone), 27 December 2026
 
-Sierra Leone's results in Operation HAECHI VII are unpublished; 18 arrested in separate October raids.
+Sierra Leone was among 48 jurisdictions in INTERPOL's Operation HAECHI VII against cyber-enabled financial crime, This Day reported in December 2026. INTERPOL has published no country breakdown of accounts blocked, money recovered or suspects identified there.
 
 </div>
 

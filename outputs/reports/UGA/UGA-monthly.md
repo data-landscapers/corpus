@@ -1,11 +1,11 @@
 ---
 title: Uganda — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: UGA
 ledger_rows: 133
 not_held: 10
-record: aa1c88dfd00e
+record: 80e07ac319b3
 ---
 
 # News, Nov – Dec 2026
@@ -1322,7 +1322,7 @@ A Daily Monitor commentary argues that customers bear the cost when digital bank
 
 **[Banks deepen digital payment links as Equity expands regional services](https://www.the-star.co.ke/business/markets/2026-12-29-banks-deepen-digital-payment-links-as-equity-expands-regional-services)** — The Star (Kenya), 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
-PAPSS, Kenyan QR and mobile-money transfers added; group passes 25,008,232 customers as of 14 December 2026.
+Equity Bank has added PAPSS cross-border payments, interoperable QR payments in Kenya and bank-to-mobile-money transfers. The services cover Kenya, Uganda and South Sudan, according to an update released on 22 December 2026.
 
 </div>
 
@@ -1374,7 +1374,7 @@ Uganda's Registration Services Bureau launched URSB Connect, a mobile app, on 5 
 
 **[Gov't extends digital number plate deadline to 2028 for private vehicles](https://nilepost.co.ug/news/397237/govt-extends-digital-number-plate-deadline-to-2028-for-private-vehicles)** — Nile Post, 29 December 2026
 
-Government vehicles must switch by 1 July 2027; private vehicles get until 5 January 2028.
+Uganda has extended the deadline for private vehicles to fit digital number plates from 5 January 2027 to 5 January 2028. Government vehicles must switch by 1 July 2027.
 
 </div>
 

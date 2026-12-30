@@ -1,11 +1,11 @@
 ---
 title: Mauritius — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: MUS
 ledger_rows: 78
 not_held: 6
-record: af85805a453e
+record: 34110439adb3
 ---
 
 # News, Nov – Dec 2026
@@ -740,7 +740,7 @@ CIM Financial Services in Mauritius disclosed in December 2026 that client data 
 
 **[Fuite chez Cim Finance - données clients : le maillon faible de la sous-traitance informatique](https://defimedia.info/fuite-chez-cim-finance-donnees-clients-le-maillon-faible-de-la-sous-traitance-informatique)** — Défimédia, 29 December 2026
 
-Data extracted 21 to 22 December from a provider's platform; Cim Finance notified the data, bank and finance regulators.
+Data was taken without authorisation from a platform run by one of Cim Finance's technology providers on 21 and 22 December. The Mauritian company has not said how many customers are affected, Défimédia reports.
 
 </div>
 
@@ -1178,7 +1178,7 @@ Mauritius's Human Resource Development Council found 48% of surveyed firms alrea
 
 **[Achats en ligne : Le prix des bonnes affaires à l’épreuve des frais](https://lexpress.mu/s/le-prix-des-bonnes-affaires-a-lepreuve-des-frais-566295)** — L'Express (Maurice), 29 December 2026
 
-Personal parcel imports reached 1.78 million in 2025; a Rs 150 per-parcel MRA fee has applied since September 2026.
+Mauritius recorded 1,784,515 imported parcels for personal use in 2025, up from 918,414 in 2024, according to the revenue authority. A non-refundable Rs150 fee has applied to each postal or courier parcel since 1 September 2026.
 
 </div>
 

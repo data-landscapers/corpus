@@ -1,11 +1,11 @@
 ---
 title: Somalia — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: SOM
 ledger_rows: 57
 not_held: 1
-record: c162befd641b
+record: b6ec898dd481
 ---
 
 # News, Nov – Dec 2026
@@ -336,7 +336,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Somalia's Deputy Prime Minister Officially Opens Somalia Internet Governance Forum 2026](https://sonna.so/en/article/Deputy-Prime-Minister-Opens-4th-Somalia-Internet-Governance-Forum-2026)** — SONNA, 29 December 2026
 
-Fourth national internet forum takes up AI governance, digital laws and rights in Mogadishu.
+Somalia opened its fourth Internet Governance Forum in Mogadishu on 29 December 2026. The two-day programme covers AI governance, digital legal frameworks and digital rights.
 
 </div>
 
@@ -622,7 +622,7 @@ Somalia's National Payment System processed US$2.79 billion in January to Novemb
 
 **[Somali-Americans challenge Trump's remittance ban](https://itweb.africa/article/somali-americans-challenge-trumps-remittance-ban/KBpdg7pm8zzMLEew)** — ITWeb Africa, 29 December 2026
 
-Community leaders contest the proposed US remittance ban; no executive order yet issued.
+Somali-Americans are challenging President Trump's plan to ban money transfers from the United States to Somalia. Trump alleges that welfare fraud proceeds reach criminals and extremists, but has given no evidence that legitimate remittances routinely do so.
 
 </div>
 
@@ -638,7 +638,7 @@ Community leaders contest the proposed US remittance ban; no executive order yet
 
 **[Soomaaliya oo markii ugu horreysay hirgelisay nidaamka Lambarka Aqoonsiga Canshuur-bixiyaha](https://www.hiiraan.com/news/2026/Nov/wararka_maanta24-195613.htm)** — Hiiraan Online, 23 November 2026
 
-Somalia introduces its first Taxpayer Identification Number system for businesses and citizens (November 2026).
+Somalia's National Revenue Authority has introduced a Taxpayer Identification Number for the first time (November 2026). Citizens and traders will use it to register businesses and meet tax obligations.
 
 </div>
 

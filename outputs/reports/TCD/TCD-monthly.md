@@ -1,11 +1,11 @@
 ---
 title: Chad — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: TCD
 ledger_rows: 50
 not_held: 18
-record: f08c66d6f2cd
+record: ced7eb4d7189
 ---
 
 # News, Nov – Dec 2026
@@ -128,7 +128,7 @@ Chad brought fibre links into service in eastern localities at Amdjarass and beg
 
 **[Chad Begins 1,028 km Fibre Optic Project Connecting to Kufra, Libya](https://libyaherald.com/2026/12/chad-launches-1028-km-fibre-optic-connection-to-southeastern-libyan-town-of-kufra/)** — Libya Herald, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
 
-Seven-phase, 1,028 km Chad-Libya fibre line: 540 km in Chad, 488 km in Libya, Safitel Chad financing.
+Chad's telecommunications minister laid the foundation stone for a fibre link from Amdjarass to Kufra in Libya. The ministry says Safitel Chad is financing a 1,028 km project, with 540 km of it in Chad.
 
 </div>
 
@@ -136,7 +136,7 @@ Seven-phase, 1,028 km Chad-Libya fibre line: 540 km in Chad, 488 km in Libya, Sa
 
 **[Chad Secures New International Internet Route Through Libya](https://www.ecofinagency.com/news-infrastructures/2912-62156-chad-secures-new-international-internet-route-through-libya)** — Ecofin Agency, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
 
-Koufra link would give Chad a route towards Mediterranean cables; cost and service date undisclosed.
+Chad's telecommunications minister laid the foundation stone on 28 December 2026 for a fibre-optic link from Amdjarass to Koufra in Libya. The project spans 1,028 km, with Safitel Chad funding the Chadian section. No total cost or commissioning date has been disclosed.
 
 </div>
 
@@ -548,7 +548,7 @@ Chad's national investment and export agency, ANIE, signed an agreement with KON
 
 **[Toutes les actualités — ANIE Tchad](https://anie.td/actualites)** — Agence Nationale des Investissements et des Exportations (ANIE), 1 December 2026
 
-Investment agency announces online one-stop business creation at anie-guce.td.
+Chad's investment and export agency, ANIE, says its one-stop business creation desk is now online at anie-guce.td (December 2026). Entrepreneurs can create an account free and register a company at any hour.
 
 </div>
 
@@ -770,7 +770,7 @@ Chad began drafting a National Digital Transformation Strategy on 4 November 202
 
 **[Chad Validates its first National Artificial Intelligence (AI) Strategy with ECA support](https://www.uneca.org/stories/chad-validates-its-first-national-artificial-intelligence-ai-strategy-eca-support)** — UN Economic Commission for Africa, 28 December 2026
 
-Validated AI strategy runs to 2035 with seven initiatives and goes next to the Council of Ministers.
+Chad validated its first national AI strategy at a workshop in N'Djamena, with support from the UN Economic Commission for Africa. It runs to 2035, sets seven initiatives and gives weight to local languages and offline use.
 
 </div>
 

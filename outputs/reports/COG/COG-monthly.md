@@ -1,11 +1,11 @@
 ---
 title: Congo — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: COG
 ledger_rows: 40
 not_held: 6
-record: fc807192d604
+record: 957dfafb6942
 ---
 
 # News, Nov – Dec 2026
@@ -116,7 +116,7 @@ Congo's parliament has passed a law ending entry visas for African nationals fro
 
 **[Compte rendu du Conseil des ministres du lundi 28 décembre](https://www.adiac-congo.com/node/172986)** — Les Depeches de Brazzaville, 29 December 2026
 
-Decree on e-visa and travel authorisation system adopted 28 December, implementing law 23-2026 before 1 January.
+Congo's Council of Ministers adopted a decree on 28 December 2026 setting up national electronic visa and travel authorisation systems. It comes ahead of visa exemption for Africans from 1 January 2027.
 
 </div>
 

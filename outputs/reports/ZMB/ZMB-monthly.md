@@ -1,11 +1,11 @@
 ---
 title: Zambia — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: ZMB
 ledger_rows: 90
 not_held: 26
-record: 5dec8f2b3b2f
+record: 02c4d2ed036d
 ---
 
 # News, Nov – Dec 2026
@@ -570,7 +570,7 @@ Zambia's Auditor General reported in October 2026 that the civil service payroll
 
 **[Zambia starts tracking Govt websites hackers](https://www.maravipost.com/zambia-starts-tracking-govt-websites-hackers/)** — The Maravi Post, 28 December 2026
 
-Before the midday briefing, five sites were named as among those already restored, with others still being checked.
+Zambia's cyber security agency said on 28 December 2026 that it is tracing the IP addresses of hackers who defaced government websites. It said no personal or sensitive information was taken, and no suspects have been named.
 
 </div>
 
@@ -586,7 +586,7 @@ Summarised under [Cybersecurity](#cybersecurity).
 
 **[Zambia says IP addresses behind govt website hacks tracked](https://www.zambiamonitor.com/zambia-says-ip-addresses-behind-govt-website-hacks-tracked/)** — Zambia Monitor, 29 December 2026
 
-Agency says five sites are back and no data was stolen; WordPress flaws blamed, attacker IPs being followed.
+Zambia's cyber security agency says it has identified IP addresses used in attacks on government websites, but investigators are still establishing who was responsible. It said five sites had been restored and no data stolen.
 
 </div>
 
@@ -600,7 +600,7 @@ Agency says five sites are back and no data was stolen; WordPress flaws blamed, 
 
 **[Lsk woman in court for secretly recording private conversations](https://diggers.news/courts/2026/12/29/lsk-woman-in-court-for-secretly-recording-private-conversations/)** — News Diggers, 29 December 2026
 
-Two counts under section 10(1) of the Cyber Crimes Act 2025 before a Lusaka magistrate.
+A Lusaka woman has appeared in the Magistrates' Court on two counts of recording private conversations without notice. The charges fall under the Cyber Crimes Act of 2025.
 
 </div>
 
@@ -1376,7 +1376,7 @@ Khanyisile Magagula, research director at AI Eswatini, argued in a December 2026
 
 **[Public workers advised on AI use](https://www.lusakatimes.com/2026/12/29/public-workers-advised-on-ai-use/)** — Lusaka Times, 29 December 2026
 
-Each department head told to pilot one low-risk AI task within 90 days, keeping personal data off public tools.
+The top official of Zambia's Central Province told department heads to pilot AI on at least one low-risk task within 90 days. He cautioned against putting confidential government data into public AI tools without authorisation.
 
 </div>
 

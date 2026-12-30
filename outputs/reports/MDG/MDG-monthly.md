@@ -1,11 +1,11 @@
 ---
 title: Madagascar — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: MDG
 ledger_rows: 56
 not_held: 4
-record: b8f48971c997
+record: 4a92be86b13c
 ---
 
 # News, Nov – Dec 2026
@@ -636,7 +636,7 @@ Madagascar's civil-registration and identity centre (CNECI) and data-protection 
 
 **[ZOOM SUR LES CINQ ANS DE LA PLATEFORME ORINASA : UN OUTIL AU SERVICE DE LA SIMPLIFICATION ET DE LA MODERNISATION DES FORMALITÉS D’ENTREPRISE](https://edbm.mg/fr)** — Economic Development Board of Madagascar (EDBM), 7 December 2026
 
-7,972 companies created via ORINASA by 17 November 2026; amendment and deregistration planned for 2027.
+Madagascar's investment board says 7,972 companies had been created through the ORINASA online platform by 17 November 2026. It plans to add company amendment and deregistration in 2027 and to extend the service to Mahajanga.
 
 </div>
 
@@ -658,7 +658,7 @@ Summarised under [Cybersecurity](#cybersecurity).
 
 **[Liste électorale - La Ceni démasque des irrégularités](https://www.lexpress.mg/2026/12/liste-electorale-la-ceni-demasque-des.html)** — L'Express de Madagascar, 28 December 2026
 
-Electoral commission to reopen its website and online voter registration, shut as a precaution against hacking.
+Madagascar's electoral commission chair said a clean-up of the voter roll had found irregularities, including inflated numbers in some districts (December 2026). Some 10,036,000 voters were registered by 23 December, and online registration is to resume.
 
 </div>
 
@@ -1012,7 +1012,7 @@ Madagascar's statistics institute INSTAT held a five-day workshop in Antananariv
 
 **[Recensement de la population : Les préparatifs de 2028 sont lancés](https://midi-madagasikara.mg/recensement-de-la-population-les-preparatifs-de-2028-sont-lances/)** — Midi Madagasikara, 29 December 2026
 
-INSTAT pilots digital census mapping in six regions ahead of the 2028 population census.
+Madagascar's statistics institute is preparing the 2028 population census with a digital mapping pilot in six regions. The pilot will test digital tools and collection methods before national use.
 
 </div>
 
@@ -1072,7 +1072,7 @@ Madagascar's port, maritime and river agency signed two agreements on 22 Decembe
 
 **[Ressources stratégiques : Un siècle de données géologiques, un atout majeur pour Madagascar](https://midi-madagasikara.mg/ressources-strategiques-un-siecle-de-donnees-geologiques-un-atout-majeur-pour-madagascar/)** — Midi Madagasikara, 29 December 2026
 
-OMNIS holds petroleum exploration data back to 1900 and is moving tape archives to newer media.
+Madagascar's mining and strategic industries office, OMNIS, holds petroleum exploration data dating from 1900, Midi Madagasikara reports. The collection includes 134,338 kilometres of two-dimensional seismic surveys.
 
 </div>
 

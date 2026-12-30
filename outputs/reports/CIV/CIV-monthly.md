@@ -1,11 +1,11 @@
 ---
 title: Cote d'Ivoire — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: CIV
 ledger_rows: 122
 not_held: 9
-record: 41e39752aeeb
+record: 49ea1d05b90a
 ---
 
 # News, Nov – Dec 2026
@@ -608,7 +608,7 @@ MTN Côte d'Ivoire launched 5G officially on 11 December 2026, the first operato
 
 **[Côte d'Ivoire : Coupures d'électricité, Orange, MTN et Moov Africa préviennent que les perturbations pourraient durer](https://www.koaci.com/article/2026/12/29/cote-divoire/technologie/cote-divoire-coupures-delectricite-orange-mtn-et-moov-africa-previennent-que-les-perturbations-pourraient-durer_204229.html)** — KOACI, 29 December 2026
 
-Operators' union says November's three nationwide blackouts hit voice, data and mobile money and warns of more.
+Côte d'Ivoire's mobile operators warned that unstable power could keep disrupting networks in the coming months. Their association, UNETEL, issued the warning on 14 December 2026, after three nationwide blackouts in November.
 
 </div>
 
@@ -1300,7 +1300,7 @@ Côte d'Ivoire's justice ministry reports 1,718,097 validated requests on its e-
 
 **[Hadj 2027 : les pèlerins de la diaspora pourront préparer leur pèlerinage en ligne dès le 9 janvier](https://www.linfodrome.com/societe/129261-hadj-2027-les-pelerins-de-la-diaspora-pourront-preparer-leur-pelerinage-en-ligne-des-le-9-janvier)** — Linfodrome, 28 December 2026
 
-Free nine-module online course for diaspora Hajj candidates on the state quota opens 9 January 2027.
+Côte d'Ivoire's Hajj Commission has introduced a free online training platform for diaspora pilgrims on the state quota (December 2026). Courses start on 9 January 2027, with nine modules and some material in Dioula.
 
 </div>
 
@@ -2070,7 +2070,7 @@ Côte d'Ivoire's commerce ministry opened a two-day workshop on 14 December 2026
 
 **[Côte d’Ivoire : ce que révèle l’enquête MICS 2026 sur l’accès à l’eau potable et à l’électricité](https://www.linfodrome.com/societe/129259-cote-d-ivoire-ce-que-revele-l-enquete-mics-2026-sur-l-acces-a-l-eau-potable-et-a-l-electricite)** — Linfodrome, 28 December 2026
 
-Final MICS 2026 results from 16,410 households: 90.8% electricity access, 81% basic drinking water.
+Côte d'Ivoire approved the final results of its 2026 Multiple Indicator Cluster Survey on 23 December 2026. Covering 16,410 households, it found that 90.8% of people have access to electricity and 81% to basic drinking water.
 
 </div>
 

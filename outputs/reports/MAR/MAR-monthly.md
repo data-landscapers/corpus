@@ -1,11 +1,11 @@
 ---
 title: Morocco — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: MAR
 ledger_rows: 158
 not_held: 11
-record: 4aab832b4d8a
+record: 9cdd21e8687c
 ---
 
 # News, Nov – Dec 2026
@@ -278,7 +278,7 @@ Morocco's interior minister presented a draft organic law on House of Councillor
 
 **["الداخلية" تستعين بالرقمنة والصرامة لضبط الاستحقاقات الانتخابية لـ2027](https://www.hespress.com/%d8%a7%d9%84%d8%af%d8%a7%d8%ae%d9%84%d9%8a%d8%a9-%d8%aa%d8%b3%d8%aa%d8%b9%d9%8a%d9%86-%d8%a8%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%86%d8%a9-%d9%88%d8%a7%d9%84%d8%b5%d8%b1%d8%a7%d9%85%d8%a9-%d9%84%d8%b6-1863623.html)** — Hespress, 29 December 2026
 
-Electoral bills would regulate campaign technology and digitise transmission of some count records before 2027.
+Morocco's interior minister told the House of Councillors that the electoral bills regulate the use of modern technical tools in campaigns. They also digitise some steps in running elections ahead of the 2027 polls.
 
 </div>
 
@@ -514,7 +514,7 @@ A Moroccan transport organisation said it had complained to the chief public pro
 
 **[طاكسيات تحتج ضد "تطبيقات البيضاء"](https://www.hespress.com/%d8%b7%d8%a7%d9%83%d8%b3%d9%8a%d8%a7%d8%aa-%d8%aa%d8%ad%d8%aa%d8%ac-%d8%b6%d8%af-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%a8%d9%8a%d8%b6%d8%a7%d8%a1-1863087.html)** — Hespress, 29 December 2026
 
-Taxi drivers protest in central Casablanca against unlicensed app-based transport.
+Casablanca taxi drivers protested on 28 December 2026 against unlicensed app-based transport. They asked the authorities to act, Hespress reported.
 
 </div>
 
@@ -1010,7 +1010,7 @@ Sumsub's 2026-2027 fraud report records a 1,205% rise in deepfake activity in Al
 
 **[شبح “الهاكرز” يعزل مقاطعات البيضاء رقميا](https://assabah.ma/973966.html)** — Assabah, 29 December 2026
 
-City council cuts internet to district computers as a precaution against hackers.
+Casablanca's city council told districts it was suspending internet access on their computers as a precaution against hackers. Interior ministry services also suspended some district platforms, and no restoration date was given.
 
 </div>
 
@@ -1838,7 +1838,7 @@ Some Casablanca lawyers have objected to a company running electronic voting in 
 
 **[الفرز الإلكتروني يغضب محامي البيضاء](https://assabah.ma/973929.html)** — Assabah, 29 December 2026
 
-Losing candidates dispute the electronic count in Casablanca bar council elections.
+Some losing candidates in the Casablanca bar council elections dispute the electronic count and want a manual recount, Assabah reported on 29 December 2026. Their allegations of tampering are unproven.
 
 </div>
 
@@ -2118,7 +2118,7 @@ Summarised under [Digitalisation of sub-national government](#digitalisation-of-
 
 **[تحديث كاميرات مراقبة ترامواي الدار البيضاء يكلف زهاء 38 مليون درهم](https://www.hespress.com/%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7%d8%aa-%d9%85%d8%b1%d8%a7%d9%82%d8%a8%d8%a9-%d8%aa%d8%b1%d8%a7%d9%85%d9%88%d8%a7%d9%8a-%d8%a7%d9%84%d8%af%d8%a7%d8%b1-%d8%a7%d9%84-1863545.html)** — Hespress, 29 December 2026
 
-About Dh38m to move tram line T1 to 560 digital cameras and a 10 Gbps network.
+Casa Transports chose a bid of about MAD 37.98 million to replace analogue video surveillance on tram line T1. The work covers 560 digital cameras and a network upgrade, and the bid is 16.59% above the estimate.
 
 </div>
 
@@ -2692,7 +2692,7 @@ Summarised under [AI](#ai).
 
 **[CoAtt-SF: a cross-attentive hybrid CNN–Transformer framework for ocular disease classification](https://doi.org/10.3389/frai.2026.1960375)** — Frontiers in Artificial Intelligence, 24 December 2026
 
-Hassan II University study: CNN-Transformer model classifies retinal disease on four public datasets.
+Researchers at Hassan II University of Casablanca published an AI model for classifying eye disease from retinal images (December 2026). It reached 95.97% to 98.54% accuracy on four public datasets, and the authors say clinical validation is still needed.
 
 </div>
 
@@ -2700,7 +2700,7 @@ Hassan II University study: CNN-Transformer model classifies retinal disease on 
 
 **[ابتكار مغربي يرصد اعتلال الشبكية](https://www.hespress.com/%d8%a7%d8%a8%d8%aa%d9%83%d8%a7%d8%b1-%d9%85%d8%ba%d8%b1%d8%a8%d9%8a-%d9%8a%d8%b1%d8%b5%d8%af-%d8%a7%d8%b9%d8%aa%d9%84%d8%a7%d9%84-%d8%a7%d9%84%d8%b4%d8%a8%d9%83%d9%8a%d8%a9-1862390.html)** — Hespress, 28 December 2026
 
-CoAtt-SF model grades eye disease from fundus images; not yet clinically tested.
+Hassan II University researchers have built CoAtt-SF, Hespress reported in December 2026. The AI model detects and grades eye disease from retinal images. It scored above 95% accuracy on research datasets. It has not been tested in hospitals.
 
 </div>
 

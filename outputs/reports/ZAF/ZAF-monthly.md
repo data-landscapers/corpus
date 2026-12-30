@@ -1,11 +1,11 @@
 ---
 title: South Africa — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: ZAF
 ledger_rows: 208
 not_held: 14
-record: f95400e67038
+record: 9bdcb55ae682
 ---
 
 # News, Nov – Dec 2026
@@ -1504,7 +1504,7 @@ Summarised under [Cybersecurity](#cybersecurity).
 
 **[Booking platform data breach could affect tourists in Namibia](https://www.namibian.com.na/booking-platform-data-breach-could-affect-tourists-in-namibia/)** — The Namibian, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a>
 
-NightsBridge breach of 24 December 2026 leaves Namibian lodge guests exposed to WhatsApp phishing.
+A data breach on 24 December at South African booking platform NightsBridge could expose tourists in Namibia to WhatsApp scams, The Namibian reports. Lodge operator OL Leisure says its own systems were not breached.
 
 </div>
 
@@ -2296,7 +2296,7 @@ Summarised under [New investments](#new-investments).
 
 **[South Africa’s African Bank caps PayShap after spike in fraud](https://africa.dailynewsegypt.com/african-bank-payshap-limits/)** — DNE Africa, 29 December 2026
 
-R24,999 outgoing cap two days after suspension; instant payments still off.
+African Bank restored PayShap on 29 December 2026 with temporary caps of R24,999 outgoing and R50,000 incoming. It cited a spike in fraud. Its instant payment service remained suspended.
 
 </div>
 
@@ -3088,7 +3088,7 @@ Summarised under [New investments](#new-investments).
 
 **[Spar pours R2.2bn into tech overhaul](https://www.itweb.co.za/article/spar-pours-r22bn-into-tech-overhaul/xnklOvz16Llq4Ymz)** — ITWeb South Africa, 29 December 2026
 
-R1.5bn of R2.2bn SAP budget spent; rollout to FY2028; cyber risk flagged.
+Spar Group had spent about R1.5 billion of an original R2.2 billion budget for its SAP business software, according to its 2025 integrated report. Rollout is due to finish in the 2028 financial year.
 
 </div>
 

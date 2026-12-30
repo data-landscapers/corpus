@@ -1,11 +1,11 @@
 ---
 title: Cape Verde — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: CPV
 ledger_rows: 43
 not_held: 19
-record: e1c8905cea1b
+record: 0617f13e275e
 ---
 
 # News, Nov – Dec 2026
@@ -456,7 +456,7 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 **[Rede vinti4 regista aumento de 19,5% no número de operações durante a semana do Natal](https://expressodasilhas.cv/economia/2026/12/29/rede-vinti4-regista-aumento-de-195-no-numero-de-operacoes-durante-a-semana-do-natal/106169)** — Expresso das Ilhas, 29 December 2026
 
-SISP: CVE 6.9bn moved 20-26 December, up 31.2%; Televinti4 operations up 52.4%, POS 60.4% of volume.
+Cabo Verde's vinti4 network processed 2.06 million operations in the week of 20 to 26 December 2026, the operator SISP reported. Their value was about CVE 6.9 billion, up 31.2% year on year.
 
 </div>
 

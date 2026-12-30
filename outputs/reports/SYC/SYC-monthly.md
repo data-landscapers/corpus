@@ -1,11 +1,11 @@
 ---
 title: Seychelles — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: SYC
 ledger_rows: 54
 not_held: 6
-record: 54f42614cc2b
+record: 9cfdce195dc7
 ---
 
 # News, Nov – Dec 2026
@@ -634,7 +634,7 @@ Seychelles' US$2.05 million early warning project, funded by China, has been ext
 
 **[La justice seychelloise entend encadrer l’utilisation de l’intelligence artificielle](https://www.seychellesnewsagency.com/articles/22889/la-justice-seychelloise-entend-encadrer-lutilisation-de-lintelligence-artificielle)** — Seychelles News Agency, 29 December 2026
 
-Judiciary committee drafts AI-use policy as courts digitise case management and transcription.
+The Seychelles judiciary is drafting a policy on responsible use of AI in legal and judicial work. A committee formed after a training workshop in May 2026 is preparing it.
 
 </div>
 

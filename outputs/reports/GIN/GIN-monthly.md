@@ -1,11 +1,11 @@
 ---
 title: Guinea — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: GIN
 ledger_rows: 56
 not_held: 2
-record: 9c8985afa957
+record: 1ab7d0a065ae
 ---
 
 # News, Nov – Dec 2026
@@ -204,7 +204,7 @@ Guinea's Kaloum prosecutor announced an inquiry into the online spread of an art
 
 **[Kaloum : Moussa Condé, alias « Ednoc », remis en liberté, mais pas blanchi, procès renvoyé au 14 janvier](https://mediaguinee.com/2026/12/kaloum-moussa-conde-alias-ednoc-remis-en-liberte-mais-pas-blanchi-proces-renvoye-au-14-janvier/)** — Mediaguinee, 28 December 2026
 
-Former presidency communications director freed; trial citing cybersecurity law adjourned to 14 Jan 2027.
+A Kaloum court ordered the release of Moussa Condé, known as Ednoc, on 28 December 2026. He is a former presidential communications director. He still faces charges citing the cybersecurity and data protection law. His trial resumes on 14 January 2027.
 
 </div>
 
@@ -654,7 +654,7 @@ Guinea's FDSI presented a World Bank-supported evaluation of the Unified Social 
 
 **[Guinée : 18 288 entreprises immatriculées en 2026, un indicateur de la dynamique entrepreneuriale](https://mediaguinee.com/2026/12/guinee-18-288-entreprises-immatriculees-en-2026-un-indicateur-de-la-dynamique-entrepreneuriale/)** — Mediaguinee, 29 December 2026
 
-18,288 firms registered through the one-stop shop in 2026; 3,873 students and traders sensitised.
+Guinea registered 18,288 businesses in 2026 through the development agency's one-stop shop for investors, Mediaguinee reports. The outlet cautions that registrations do not show how many firms survive.
 
 </div>
 
@@ -1036,7 +1036,7 @@ Guinea opened a workshop on 9 December 2026 to validate an ILO-supported diagnos
 
 **[Comptes nationaux du troisième trimestre 2026 : avec une croissance de 8,7 %, Ismaël Nabé met en avant le dynamisme de l’économie guinéenne](https://mediaguinee.com/2026/12/comptes-nationaux-du-troisieme-trimestre-2026-avec-une-croissance-de-87-ismael-nabe-met-en-avant-le-dynamisme-de-leconomie-guineenne/)** — Mediaguinee, 28 December 2026
 
-Q3 2026 real GDP up 8.7%, information and communications 9.8%; quarterly statistics briefings announced.
+Guinea's planning ministry reported provisional real GDP growth of 8.7% year on year for the third quarter of 2026. Growth was 10.2% in the second quarter. Extractive industries, including iron ore from Simandou, led the rise (December 2026).
 
 </div>
 

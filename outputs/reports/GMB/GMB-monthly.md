@@ -1,11 +1,11 @@
 ---
 title: Gambia — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: GMB
 ledger_rows: 38
 not_held: 2
-record: 06312a07c68d
+record: 4bb620dd6360
 ---
 
 # News, Nov – Dec 2026
@@ -76,7 +76,7 @@ The Gambia's government has approved electronic invoicing for VAT and other taxe
 
 **[GPU urges Barrow to reject Parliament Powers Bill over press freedom fears](https://thepoint.gm/africa/gambia/headlines/gpu-urges-barrow-to-reject-parliament-powers-bill-over-press-freedom-fears)** — The Point, 28 December 2026
 
-Section 37 contempt-by-publication offence: fines up to D100,000 or a year in prison; assent pending.
+The Gambia Press Union has asked President Barrow to withhold assent to a parliamentary powers bill passed on 15 December 2026. It says the contempt provisions could criminalise legitimate reporting on the National Assembly.
 
 </div>
 
@@ -660,7 +660,7 @@ Summarised under [Innovation ecosystem](#innovation-ecosystem).
 
 **[Gov't reaffirms commitment to national languages in schools](https://thepoint.gm/africa/gambia/national-news/govt-reaffirms-commitment-to-national-languages-in-schools)** — The Point, 28 December 2026
 
-Seminar in Kanifing to choose an official Soninke keyboard from five models and harmonise spelling.
+An international seminar in The Gambia in December 2026 is working on the spelling and digital use of the Soninke language. Delegates are expected to choose an official keyboard from five proposed models.
 
 </div>
 

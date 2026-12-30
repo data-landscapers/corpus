@@ -1,11 +1,11 @@
 ---
 title: Ghana — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: GHA
 ledger_rows: 179
 not_held: 9
-record: 745e6d2a490e
+record: 6447a6e195d0
 ---
 
 # News, Nov – Dec 2026
@@ -890,7 +890,7 @@ The Finance Minister said the National AI Centre will not compete with China or 
 
 **[‘We don’t care who it is that’s trespassing’ —  Environment Minister vows to protect CSIR lands](https://www.myjoyonline.com/we-dont-care-who-it-is-thats-trespassing-environment-minister-vows-to-protect-csir-lands/)** — MyJoyOnline, 28 December 2026
 
-$13m headquarters sod-cutting; data centre and AI lab planned to link 13 institutes.
+Ghana's Council for Scientific and Industrial Research broke ground on a US$13 million headquarters in Accra (December 2026). Its council chairman said the complex would complement a planned data centre and artificial intelligence laboratory.
 
 </div>
 
@@ -1296,7 +1296,7 @@ Mobile money transfers between Ghanaian networks reached GHS 7.4 billion in Octo
 
 **[Mobile money reshapes African commerce](https://africabriefing.com/mobile-money-reshapes-african-commerce/)** — Africa Briefing, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Safaricom's Fuliza Ya Pochi overdraft (22 October 2026) reaches over 1m traders; Ghana credit hub due mid-2027.
+An Africa Briefing feature describes mobile money providers using merchant payment records to lend to small traders. It cites GSMA figures putting global mobile money merchant payments at US$155bn in 2025, up 42%.
 
 </div>
 
@@ -1600,7 +1600,7 @@ MobileMoney Fintech set new monthly limits from 24 November 2026: GHS 150,000 fo
 
 **[Check your new Telecel Cash limits: Subscribers, merchants and agents](https://www.graphic.com.gh/business/business-news/check-your-new-telecel-cash-limits-subscribers-merchants-and-agents.html)** — Graphic Online, 28 December 2026
 
-Telecel Cash merchant and agent ceilings by tier under Bank of Ghana limits, effective 24 Nov 2026.
+Telecel Cash in Ghana changed wallet limits from 24 November 2026 under a Bank of Ghana directive. Graphic Online reported the change in December. Medium and enhanced KYC subscribers now face monthly limits. Merchant and agent limits have also changed.
 
 </div>
 
@@ -2078,7 +2078,7 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 **[Ghana’s Pre-Tertiary Education Under Review: Policy, Politics, Law and Institutional Accountability in 2026](https://www.myjoyonline.com/ghanas-pre-tertiary-education-under-review-policy-politics-law-and-institutional-accountability-in-2026/)** — MyJoyOnline, 29 December 2026
 
-Year review: proposed primary curriculum adds AI literacy and coding; 76,635 pupils not auto-placed.
+In a review of Ghana's school sector in 2026, education policy specialist Lawrence Segbefia argues that wider access has not guaranteed quality. He points to disputes over secondary school placement and safeguarding at a school in Obuasi.
 
 </div>
 
@@ -2288,7 +2288,7 @@ Ghana had 1.12 million international arrivals from January to September 2026, up
 
 **[Property rate payments to go cashless nationwide from 2027](https://www.myjoyonline.com/property-rate-payments-to-go-cashless-nationwide-from-2027/)** — MyJoyOnline, 29 December 2026
 
-Cash ends for 2027 property rates; approved platforms to be named in early January.
+Ghana will accept property rates for 2027 only through approved electronic platforms, the local government ministry announced on 29 December. It plans to publish the platforms and guidelines in early January 2027.
 
 </div>
 

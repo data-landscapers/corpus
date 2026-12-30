@@ -1,11 +1,11 @@
 ---
 title: Benin — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: BEN
 ledger_rows: 99
 not_held: 4
-record: f81233a1f10e
+record: dd004ddeafd8
 ---
 
 # News, Nov – Dec 2026
@@ -362,7 +362,7 @@ Benin and Guinea named civil registration and personal identification as priorit
 
 **[Signatures and Ratifications - 29 December 2026](https://journal.un.org/en/signatureratifications/2026-12-29)** — Journal of the United Nations, 29 December 2026
 
-UN depositary record shows Benin's signature dated 28 December 2026.
+Benin signed the United Nations Convention against Cybercrime on 28 December 2026. The Journal of the United Nations records the signature.
 
 </div>
 
@@ -566,7 +566,7 @@ Côte d'Ivoire's and Benin's telecoms regulators signed a memorandum to apply th
 
 **[Maroc Telecom's Benin Merger Plan Puts Key Internet Assets Under One Roof](https://www.ecofinagency.com/news-digital/2912-62149-maroc-telecoms-benin-merger-plan-puts-key-internet-assets-under-one-roof)** — Ecofin Agency, 29 December 2026
 
-Merger would unite three cable landing stations, the exchange point and 68.4% of fixed internet subscriptions.
+Ecofin reports on the proposed merger of Moov Africa Benin and SBIN. It would put three cable landing stations and the internet exchange point under one operator. The merged firm would hold 68.4% of fixed internet subscriptions. The deal still needs regulatory approval.
 
 </div>
 
@@ -580,7 +580,7 @@ Merger would unite three cable landing stations, the exchange point and 68.4% of
 
 **[Benin: connectivity down 25% for 2 h](https://geocables.com/cable-news/benin-connectivity-drop-20261229)** — GeoCables, 29 December 2026
 
-GeoCables: answering networks down 25% for two hours on 29 December, SBIN network affected, cause not established.
+Connectivity in Benin fell on 29 December 2026 for about two hours from 14:00 UTC, according to GeoCables measurements. The share of responding networks dropped by 25%, and no cause was given.
 
 </div>
 

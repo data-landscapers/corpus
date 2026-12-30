@@ -1,11 +1,11 @@
 ---
 title: Tunisia — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: TUN
 ledger_rows: 99
 not_held: 4
-record: 49d3d3a6e721
+record: 0a1782900076
 ---
 
 # News, Nov – Dec 2026
@@ -204,7 +204,7 @@ A La Presse feature puts exports among COMESA countries at about $14.6 billion i
 
 **[إثبات الجرائم الإلكترونية بين الواقع والقانون](https://www.alchourouk.com/article/%D8%A5%D8%AB%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D8%B1%D8%A7%D8%A6%D9%85-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%88%D8%A7%D9%82%D8%B9-%D9%88%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86)** — Al Chourouk, 29 December 2026
 
-Lawyer's study of digital evidence: Decree-Law 54 sets no interception time limit or probative-value standard.
+An essay published in Tunisia examines how courts can prove cybercrimes. It argues that digital evidence is easily copied, altered or erased, and that judges need technical help to assess it.
 
 </div>
 
@@ -508,7 +508,7 @@ Tunisia's trade ministry named a national electronic single window for import, e
 
 **[وزير التجارة يشرف على أشغال الدورة الـ41 للمجلس الوطني للتجارة الخارجية](https://www.alchourouk.com/article/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D9%8A%D8%B4%D8%B1%D9%81-%D8%B9%D9%84%D9%89-%D8%A3%D8%B4%D8%BA%D8%A7%D9%84-%D8%A7%D9%84%D8%AF%D9%88%D8%B1%D8%A9-%D8%A7%D9%84%D9%8041-%D9%84%D9%84%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A-%D9%84%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9)** — Al Chourouk, 28 December 2026
 
-41st session on 28 December 2026 makes the foreign trade single window a national strategic priority.
+Tunisia's National Council for Foreign Trade approved the foreign trade single window as a strategic project of national priority. The decision came at its 41st session on 28 December 2026.
 
 </div>
 
@@ -814,7 +814,7 @@ Tunisian Customs opened the SINDA 2 online services platform on 16 December 2026
 
 **[خدمة مطالب رخص الجولان عن بعد.. الديوانة تُوضح](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1131227-%d8%ae%d8%af%d9%85%d8%a9-%d9%85%d8%b7%d8%a7%d9%84%d8%a8-%d8%b1%d8%ae%d8%b5-%d8%a7%d9%84%d8%ac%d9%88%d9%84%d8%a7%d9%86-%d8%b9%d9%86-%d8%a8%d8%b9%d8%af-%d8%a7%d9%84%d8%af%d9%8a%d9%88%d8%a7%d9%86%d8%a9/)** — Assabah News, 28 December 2026
 
-Vehicle circulation permit requests now filed online under SINDA 2; Smart Traveller app being updated.
+Tunisian Customs announced on 28 December 2026 that it now accepts requests for vehicle circulation permits online. The service is part of a first phase of SINDA 2 applications.
 
 </div>
 
@@ -1160,7 +1160,7 @@ Tunisia's financial market authority plans to digitise regulatory filings and wi
 
 **[قنصلية فرنسا بتونس: سنعتمد منظومة جديدة لإسناد مواعيد إيداع مطالب الحصول على التأشيرة](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1131402-%d9%82%d9%86%d8%b5%d9%84%d9%8a%d8%a9-%d9%81%d8%b1%d9%86%d8%b3%d8%a7-%d8%a8%d8%aa%d9%88%d9%86%d8%b3-%d8%b3%d9%86%d8%b9%d8%aa%d9%85%d8%af-%d9%85%d9%86%d8%b8%d9%88%d9%85%d8%a9-%d8%ac%d8%af%d9%8a%d8%af/)** — Assabah News, 29 December 2026
 
-From January 2027, short-stay visa slots drawn at random from an online TLScontact waiting list within 60 days.
+France's consulate in Tunisia will allot some short-stay visa appointments by random draw from an online TLScontact waiting list from January 2027. It cites equal access and fraud by intermediaries.
 
 </div>
 
@@ -1312,7 +1312,7 @@ A Tunisian customs officer said on 1 December 2026 that AI would be added the fo
 
 **[مدير عام بورصة تونس لـ"الصباح": "توناندكس" يقفز بـ42 % في 2026.. والذكاء الاصطناعي يدخل بورصة تونس](https://www.assabahnews.tn/ar/%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d8%a8%d8%a7%d8%ad/1131321-1131321/)** — Assabah News, 29 December 2026
 
-Director-general: Optiq V2 live since 14 December, AI avatar planned for new site, commodity exchange awaits law.
+The Tunis stock exchange has launched a new website and plans an AI avatar to answer visitors, its director-general said. Its Optiq Version 2 trading system has been running since 14 December.
 
 </div>
 

@@ -1,11 +1,11 @@
 ---
 title: Egypt — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: EGY
 ledger_rows: 202
 not_held: 26
-record: ed58733fd6d3
+record: f61e93798a65
 ---
 
 # News, Nov – Dec 2026
@@ -330,7 +330,7 @@ Egyptian MP Ahmed Sarhan has tabled a bill to amend the 2003 telecommunications 
 
 **[مشروع قانون لتعديل تنظيم الاتصالات يلزم الشركات بتعويض المواطنين عن أخطاء توثيق الخطوط](https://www.youm7.com/story/2026/12/28/%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%84%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%8A%D9%84%D8%B2%D9%85-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A8%D8%AA%D8%B9%D9%88%D9%8A%D8%B6-%D8%A7%D9%84%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%8A%D9%86-%D8%B9%D9%86/7672050)** — Youm7, 28 December 2026
 
-House sends SIM identity bill, backed by 60 more MPs, to joint ICT, constitutional and security committee.
+Egypt's House of Representatives referred a bill amending the telecoms law to a joint committee (December 2026). It would make operators jointly liable for errors in verifying line owners' identities and add fines for each line in breach.
 
 </div>
 
@@ -512,7 +512,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[التفاصيل الكاملة لمشروع قانون للتوثيق الحيوى الرقمى للمواليد: حماية هوية الأطفال](https://www.youm7.com/story/2026/12/28/%D8%A7%D9%84%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84-%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9-%D9%84%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D9%84%D9%84%D8%AA%D9%88%D8%AB%D9%8A%D9%82-%D8%A7%D9%84%D8%AD%D9%8A%D9%88%D9%89-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%89-%D9%84%D9%84%D9%85%D9%88%D8%A7%D9%84%D9%8A%D8%AF-%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D9%87%D9%88%D9%8A%D8%A9/7671484)** — Youm7, 28 December 2026
 
-MP's bill: contactless scans and smart bracelets, phased over three years, data held by the Interior Ministry.
+An Egyptian MP has tabled a bill for digital biometric registration of newborns, Youm7 reported in December 2026. Babies would be matched with their mothers before discharge, and encrypted data would be held at the Interior Ministry.
 
 </div>
 
@@ -526,7 +526,7 @@ MP's bill: contactless scans and smart bracelets, phased over three years, data 
 
 **[النائب أشرف مرزوق يطالب بمنظومة إلكترونية لمتابعة الشحنات وتعزيز تجارة الترانزيت](https://www.youm7.com/story/2026/12/29/%D8%A7%D9%84%D9%86%D8%A7%D8%A6%D8%A8-%D8%A3%D8%B4%D8%B1%D9%81-%D9%85%D8%B1%D8%B2%D9%88%D9%82-%D9%8A%D8%B7%D8%A7%D9%84%D8%A8-%D8%A8%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%84%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D8%A9-%D8%A7%D9%84%D8%B4%D8%AD%D9%86%D8%A7%D8%AA-%D9%88%D8%AA%D8%B9%D8%B2%D9%8A%D8%B2-%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9/7672668)** — Youm7, 29 December 2026
 
-MP backs customs-law amendments on advance clearance and risk management; seeks unified electronic shipment tracking.
+Egyptian MP Ashraf Marzouk has called for a single electronic system to track shipments. The House is debating government amendments to the 2020 Customs Law, which rely on advance clearance, risk management and electronic links between agencies.
 
 </div>
 
@@ -540,7 +540,7 @@ MP backs customs-law amendments on advance clearance and risk management; seeks 
 
 **[الأعلي للإعلام: قانون السلامة الرقمية يدعم التعامل دوليا مع الألعاب الخطرة](https://www.youm7.com/story/2026/12/29/%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%8A-%D9%84%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%D8%A9-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D9%8A%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%85%D9%84-%D8%AF%D9%88%D9%84%D9%8A%D8%A7-%D9%85%D8%B9-%D8%A7%D9%84%D8%A3%D9%84%D8%B9%D8%A7%D8%A8/7673379)** — Youm7, 29 December 2026
 
-Media council says government's Digital Safety Bill, near completion, would back demands on global platforms over games.
+Egypt's media regulator told the House ICT committee that a government digital safety bill is nearly finished. Its representative said the law would help authorities ask global platforms to protect children.
 
 </div>
 
@@ -548,7 +548,7 @@ Media council says government's Digital Safety Bill, near completion, would back
 
 **[توصيات عاجلة لاتصالات النواب بشأن 6 GTA: تكثيف الرقابة على محلات بيع البلاي ستيشن](https://www.youm7.com/story/2026/12/29/%D8%AA%D9%88%D8%B5%D9%8A%D8%A7%D8%AA-%D8%B9%D8%A7%D8%AC%D9%84%D8%A9-%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D8%A8%D8%B4%D8%A3%D9%86-6-GTA-%D8%AA%D9%83%D8%AB%D9%8A%D9%81-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A8%D8%A9-%D8%B9%D9%84%D9%89/7673349)** — Youm7, 29 December 2026
 
-Committee wants games-shop inspections; chair says government will table a digital safety bill.
+The Egyptian House ICT committee recommended barring the promotion and sale of GTA 6 to children at games shops, with tighter inspections. Its chair said the government has confirmed it will send parliament a digital safety bill.
 
 </div>
 
@@ -614,7 +614,7 @@ Amnesty International's Security Lab reported in December 2026 that the US firm 
 
 **[استجابة لمطالب النواب.. تنظيم الاتصالات يراجع آليات رصد المكالمات التسويقية](https://www.youm7.com/story/2026/12/29/%D8%A7%D8%B3%D8%AA%D8%AC%D8%A7%D8%A8%D8%A9-%D9%84%D9%85%D8%B7%D8%A7%D9%84%D8%A8-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%8A%D8%B1%D8%A7%D8%AC%D8%B9-%D8%A2%D9%84%D9%8A%D8%A7%D8%AA-%D8%B1%D8%B5%D8%AF-%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D9%82%D9%8A%D8%A9/7673318)** — Youm7, 29 December 2026
 
-NTRA to review technical criteria for classifying marketing calls after MPs' questions; foreign models not transferable.
+Egypt's telecom regulator told a House committee it will review how it classifies marketing calls. It said stricter criteria could mislabel ordinary calls, while looser ones could let more marketing calls go undetected.
 
 </div>
 
@@ -622,7 +622,7 @@ NTRA to review technical criteria for classifying marketing calls after MPs' que
 
 **[تنظيم الاتصالات: تسجيل 5 ملايين رقم بمنظومة المكالمات التسويقية](https://www.youm7.com/story/2026/12/29/%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D8%B3%D8%AC%D9%8A%D9%84-5-%D9%85%D9%84%D8%A7%D9%8A%D9%8A%D9%86-%D8%B1%D9%82%D9%85-%D8%A8%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D9%83%D8%A7%D9%84%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D8%B3%D9%88%D9%8A%D9%82%D9%8A%D8%A9/7673306)** — Youm7, 29 December 2026
 
-About 5m numbers registered; system handles 95% of detected marketing calls; property firms referred to prosecutors.
+Egypt's telecom regulator told a House committee that 5 million numbers are in its marketing-call system. It said the system handles about 95% of detected nuisance calls. Several property firms have been referred to prosecutors.
 
 </div>
 
@@ -868,7 +868,7 @@ Egypt's Minister of Local Development said on 20 December 2026 that a single pla
 
 **[الأعلى للإعلام: لم نحسم موقفنا من حجب 8 GTA واللعبة مصنفة +17 عاما](https://www.youm7.com/story/2026/12/29/%D8%A7%D9%84%D8%A3%D8%B9%D9%84%D9%89-%D9%84%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85-%D9%84%D9%85-%D9%86%D8%AD%D8%B3%D9%85-%D9%85%D9%88%D9%82%D9%81%D9%86%D8%A7-%D9%85%D9%86-%D8%AD%D8%AC%D8%A8-8-GTA-%D9%88%D8%A7%D9%84%D9%84%D8%B9%D8%A8%D8%A9/7673344)** — Youm7, 29 December 2026
 
-Regulator says GTA 6 study with NTRA unfinished; no decision on blocking; children use VPNs to reach blocked games.
+Egypt's media regulator told a House committee it has not decided whether to block GTA 6. Its study with the telecom regulator is unfinished. It said a coming Digital Safety Bill would give Egyptian bodies a legal basis for demands on international platforms.
 
 </div>
 
@@ -1198,7 +1198,7 @@ Vodafone Egypt's sustainability report puts infrastructure investment at EGP 18.
 
 **[Vodafone Egypt redraws the technology map, from 5G networks to sovereign AI](https://ictbusiness.org/en/vodafone-egypt-aims-to-build-digital-future-linking-pyramids-to-artificial/)** — ICT Business, 29 December 2026
 
-Over 5,900 5G sites, 57m customers; sovereign AI data-centre capacity with Cassava; EGP150bn by March 2027.
+Vodafone Egypt says it has more than 5,900 5G sites and 57 million customers. It is developing data-centre capacity for sovereign artificial intelligence with partners including Cassava Technologies.
 
 </div>
 
@@ -1490,7 +1490,7 @@ About 7.76 million records attributed to six Egyptian public universities circul
 
 **[بيانات العملاء في خطر.. مزاعم تؤكد تسريب 5.2 مليون طلب من منصة يداوى](https://www.youm7.com/story/2026/12/28/%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D8%A1-%D9%81%D9%8A-%D8%AE%D8%B7%D8%B1-%D9%85%D8%B2%D8%A7%D8%B9%D9%85-%D8%AA%D8%A4%D9%83%D8%AF-%D8%AA%D8%B3%D8%B1%D9%8A%D8%A8-5-2-%D9%85%D9%84%D9%8A%D9%88%D9%86/7671611)** — Youm7, 28 December 2026
 
-Unverified forum advert offers 550,000 customer records and 5.2m orders, including insurance and employer data.
+A database said to come from the Egyptian pharmacy platform Yodawy was advertised on a dark-web forum, Youm7 reported in December 2026. It allegedly holds about 550,000 customer records and 5.2 million orders. The claim has not been verified.
 
 </div>
 
@@ -1498,7 +1498,7 @@ Unverified forum advert offers 550,000 customer records and 5.2m orders, includi
 
 **[يداوي تكشف موقفها من مزاعم تسريب بيانات العملاء](https://www.youm7.com/story/2026/12/29/%D9%8A%D8%AF%D8%A7%D9%88%D9%8A-%D8%AA%D9%83%D8%B4%D9%81-%D9%85%D9%88%D9%82%D9%81%D9%87%D8%A7-%D9%85%D9%86-%D9%85%D8%B2%D8%A7%D8%B9%D9%85-%D8%AA%D8%B3%D8%B1%D9%8A%D8%A8-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B9%D9%85%D9%84%D8%A7%D8%A1/7673123)** — Youm7, 29 December 2026
 
-Pharmacy platform finds no evidence so far for forum sale claiming 550,000 customer and 5.2m order records.
+Egyptian pharmacy platform Yodawy says a technical review has so far found nothing to support a claimed data leak. A hacking forum had offered more than 550,000 customer records and 5.2 million order records, a claim that is unverified.
 
 </div>
 
@@ -1512,7 +1512,7 @@ Pharmacy platform finds no evidence so far for forum sale claiming 550,000 custo
 
 **["Nobody is safe": 36 claimed breaches target Egyptian institutions in nine months, as data protection law puts companies to the 72-hour test](https://ictbusiness.org/en/nobody-is-safe-36-claimed-breaches-target-egyptian-institutions-in-nine-months/)** — ICT Business, 29 December 2026
 
-ClairSec counts 36 claimed breaches, Jan-Sep 2026; PDPL alignment year expired early November; 72-hour reporting duty.
+Monitoring firm ClairSec recorded about 36 claimed breaches of Egyptian institutions from January to September 2026, ICT Business reports. The claims are not confirmed breaches. Under data protection rules, companies must report breaches within 72 hours.
 
 </div>
 
@@ -1822,7 +1822,7 @@ A committee of Egypt's House of Representatives asked why post office customers 
 
 **[دليل إرشادي للأشخاص الاعتبارية بشأن التزامات التعرف على المستفيد الحقيقي](https://gafiadmin.gafi.gov.eg/style-library/ExtractedVirtualLibraries/8311/192973988ee94682b49f24629014bcda/%D9%84%D9%8A%D9%84%20%D8%A5%D8%B1%D8%B4%D8%A7%D8%AF%D9%8A%20%D9%84%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5%20%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1%D9%8A%D8%A9/%D8%AF%D9%84%D9%8A%D9%84%20%D8%A5%D8%B1%D8%B4%D8%A7%D8%AF%D9%8A%20%D9%84%D9%84%D8%A3%D8%B4%D8%AE%D8%A7%D8%B5%20%D8%A7%D9%84%D8%A7%D8%B9%D8%AA%D8%A8%D8%A7%D8%B1%D9%8A%D8%A9%20%D8%A8%D8%B4%D8%A3%D9%86%20%D8%A7%D9%84%D8%AA%D8%B9%D8%B1%D9%81%20%D8%B9%D9%84%D9%89%20%D8%A7%D9%84%D9%85%D8%B3%D8%AA%D9%81%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AD%D9%82%D9%8A%D9%82%D9%8A.pdf)** — الهيئة العامة للاستثمار والمناطق الحرة, 1 November 2026
 
-Three-step ownership test; GAFI decision 167/2026 sends owner data from e-incorporation to the commercial registry.
+Egypt's investment authority, GAFI, issued a guide in November 2026 on how legal persons identify their beneficial owners. It explains that owner data entered during electronic incorporation passes to the commercial registry, which issues the beneficial owner record. Companies must update the data when it changes.
 
 </div>
 
@@ -2014,7 +2014,7 @@ Egypt's Unified Procurement Authority said in December 2026 that it is preparing
 
 **[رسميا.. إطلاق منظومة معلومات سوق العمل لربط احتياجات المنشآت بخطط التدريب المهنى](https://www.youm7.com/story/2026/12/27/%D8%B1%D8%B3%D9%85%D9%8A%D8%A7-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D9%84%D8%B1%D8%A8%D8%B7-%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D9%86%D8%B4%D8%A2%D8%AA-%D8%A8%D8%AE%D8%B7%D8%B7/7670470)** — Youm7, 27 December 2026
 
-Firms register online their current and next-year job and skill needs to steer vocational training.
+Egypt's labour ministry launched an online Labour Market Information System on 27 December 2026. Firms register the jobs and skills they need this year and next, to steer vocational training. The ministry says the data will stay confidential.
 
 </div>
 
@@ -2124,7 +2124,7 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 **[الهيئة العامة للاستثمار تتابع الاستعدادات لتطوير منظومة التأسيس الإلكتروني للشركات](https://www.investinegypt.gov.eg/Arabic/NewsAndEvents/News/Pages/%D8%A7%D9%84%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D8%AA%D8%AA%D8%A7%D8%A8%D8%B9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%84%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA.aspx)** — الهيئة العامة للاستثمار والمناطق الحرة, 11 November 2026
 
-Incorporation backlog cleared; daily investor visits cut from 500 to 175; new system still in trial.
+Egypt's investment authority reviewed preparations to upgrade electronic company incorporation, including SMS tracking and automated document checks (November 2026). It said earlier work had cut daily investor visits from 500 to 175 and paper use by 60%.
 
 </div>
 
@@ -2132,7 +2132,7 @@ Incorporation backlog cleared; daily investor visits cut from 500 to 175; new sy
 
 **[«الاستثمار» تنتهي من تطوير منظومة تأسيس الشركات إلكترونيًا](https://www.youm7.com/story/2026/12/29/%C2%AB%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%C2%BB-%D8%AA%D9%86%D8%AA%D9%87%D9%8A-%D9%85%D9%86-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D9%8B%D8%A7/7672606)** — Youm7, 29 December 2026
 
-Round-the-clock online incorporation with e-signature, AI assistant, postal delivery and 12 integrated bodies.
+Egypt's investment authority, GAFI, has finished developing its electronic company incorporation system, the investment ministry announced. It offers applications at any hour, electronic signature and payment, an AI assistant and links to 12 public bodies.
 
 </div>
 
@@ -2436,7 +2436,7 @@ Egypt's planning ministry says the Misr Services Centres offer about 150 governm
 
 **[كيف ساهم التعامل الالكترونى بالمرور فى تخفيف حدة الزحام على منافذ الوحدات.. أقر التفاصيل](https://www.youm7.com/story/2026/12/28/%D9%83%D9%8A%D9%81-%D8%B3%D8%A7%D9%87%D9%85-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%85%D9%84-%D8%A7%D9%84%D8%A7%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%89-%D8%A8%D8%A7%D9%84%D9%85%D8%B1%D9%88%D8%B1-%D9%81%D9%89-%D8%AA%D8%AE%D9%81%D9%8A%D9%81-%D8%AD%D8%AF%D8%A9-%D8%A7%D9%84%D8%B2%D8%AD%D8%A7%D9%85-%D8%B9%D9%84%D9%89/7672214)** — Youm7, 28 December 2026
 
-Online licence renewals, mobile e-traffic units in several governorates and two-minute self-service kiosks.
+Youm7 reported in December 2026 that electronic services have eased crowding at Egypt's traffic licensing units. A web portal handles licence renewals and fee payments, and self-service machines renew vehicle licences.
 
 </div>
 
@@ -2814,7 +2814,7 @@ Egypt's foreign ministry held the first meeting of its artificial intelligence w
 
 **[رسميًا.. مفتى الجمهورية يطلق منصة «حصين» العالمية.. 10 ملايين فتوى موثقة](https://www.youm7.com/story/2026/12/29/%D8%B1%D8%B3%D9%85%D9%8A%D9%8B%D8%A7-%D9%85%D9%81%D8%AA%D9%89-%D8%A7%D9%84%D8%AC%D9%85%D9%87%D9%88%D8%B1%D9%8A%D8%A9-%D9%8A%D8%B7%D9%84%D9%82-%D9%85%D9%86%D8%B5%D8%A9-%C2%AB%D8%AD%D8%B5%D9%8A%D9%86%C2%BB-%D8%A7%D9%84%D8%B9%D8%A7%D9%84%D9%85%D9%8A%D8%A9-10-%D9%85%D9%84%D8%A7%D9%8A%D9%8A%D9%86-%D9%81%D8%AA%D9%88%D9%89/7672891)** — Youm7, 29 December 2026
 
-Closed generative-AI search over a claimed 10m fatwas; nothing published without a certified scholar's approval.
+Egypt's Dar al-Ifta launched Hosn, a fatwa reference platform drawing on what it puts at more than 10 million approved fatwas. It says AI is used only for search and that scholars approve the content.
 
 </div>
 
@@ -3112,7 +3112,7 @@ Egypt's communications and IT ministry describes its programme for a national AI
 
 **[الداخلية وتعليم الكبار توقعان ملحق بروتوكول تعاون لمحو الأمية الرقمية](https://www.youm7.com/story/2026/12/29/%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9-%D9%88%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D9%83%D8%A8%D8%A7%D8%B1-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D9%86-%D9%85%D9%84%D8%AD%D9%82-%D8%A8%D8%B1%D9%88%D8%AA%D9%88%D9%83%D9%88%D9%84-%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D9%84%D9%85%D8%AD%D9%88-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9/7673537)** — Youm7, 29 December 2026
 
-Annex signed 27 December 2026 adds digital literacy to Interior Ministry's adult-literacy training for conscripts.
+Egypt's Interior Ministry and the General Authority for Adult Education added digital literacy to their cooperation protocol on 27 December 2026. The literacy training covered includes conscripts.
 
 </div>
 
