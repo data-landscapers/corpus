@@ -3,9 +3,9 @@ title: Uganda — News, Nov – Dec 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 place: UGA
-ledger_rows: 133
-not_held: 10
-record: 80e07ac319b3
+ledger_rows: 137
+not_held: 9
+record: 734729d21aa4
 ---
 
 # News, Nov – Dec 2026
@@ -978,6 +978,28 @@ Sudan's human resources and interior ministers agreed on 21 December 2026 that a
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel Uganda SIM registration services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Public Notice: Temporary suspension of SIM card registration services on the Airtel Uganda network](https://www.ucc.co.ug/wp-content/uploads/2026/12/TEMPORARY-SUSPENSION-OF-SIM-CARD-REGISTRATION-SERVICES-ON-THE-AIRTEL-UGANDA-NETWORK.pdf)** — Uganda Communications Commission, 29 December 2026
+
+UCC notice: Airtel Uganda halts SIM registration, swaps and replacements on the regulator's guidance.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[UCC suspends Airtel Uganda SIM card registration services](https://www.monitor.co.ug/uganda/business/technology/ucc-suspends-airtel-uganda-sim-card-registration-services-11265004)** — Daily Monitor, 30 December 2026
+
+Regulator halts new SIMs, swaps and replacements on Airtel, 29 Dec; gaps undisclosed; mobile money unaffected.
+
+</div>
+
+</div>
+
 ### Digital Payments and Fintech
 
 <div class="monthly-story" markdown="1">
@@ -1375,6 +1397,14 @@ Uganda's Registration Services Bureau launched URSB Connect, a mobile app, on 5 
 **[Gov't extends digital number plate deadline to 2028 for private vehicles](https://nilepost.co.ug/news/397237/govt-extends-digital-number-plate-deadline-to-2028-for-private-vehicles)** — Nile Post, 29 December 2026
 
 Uganda has extended the deadline for private vehicles to fit digital number plates from 5 January 2027 to 5 January 2028. Government vehicles must switch by 1 July 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government extends digital number plate deadline for vehicles until 2028](https://www.monitor.co.ug/uganda/news/national/government-extends-digital-number-plate-deadline-for-vehicles-until-2028-11264042)** — Daily Monitor, 29 December 2026
+
+About 1,384 of 47,000 migration applicants have paid and received digital plates against 1m target.
 
 </div>
 
@@ -2103,6 +2133,48 @@ Summarised under [Regional collaboration](#regional-collaboration).
 **[UGANDA HIGHLIGHTS DIGITAL TRANSFORMATION AGENDA AT ITU CONFERENCE](https://www.ucc.co.ug/uganda-highlights-digital-transformation-agenda-at-itu-conference/)** — Uganda Communications Commission, 11 November 2026
 
 Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">ICT in Education programme (UCUSAF)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Audit exposes gaps in rural connectivity fund](https://www.monitor.co.ug/uganda/news/national/audit-exposes-gaps-in-rural-connectivity-fund-11263408)** — Daily Monitor, 29 December 2026
+
+Auditor General: 19 of 68 towers built, a third of inspected ICT projects idle; UCC disputes figures.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Uganda Communications Universal Service and Access Fund</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Audit exposes gaps in rural connectivity fund](https://www.monitor.co.ug/uganda/news/national/audit-exposes-gaps-in-rural-connectivity-fund-11263408)** — Daily Monitor, 29 December 2026
+
+Summarised under [Digital divides](#digital-divides).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Universal service fund subsidised tower programme</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Audit exposes gaps in rural connectivity fund](https://www.monitor.co.ug/uganda/news/national/audit-exposes-gaps-in-rural-connectivity-fund-11263408)** — Daily Monitor, 29 December 2026
+
+Summarised under [Digital divides](#digital-divides).
 
 </div>
 
