@@ -3,9 +3,9 @@ title: Sierra Leone — News, Nov – Dec 2026
 compiled: 2026-12-30
 period: 2026-11-01 to 2026-12-30
 place: SLE
-ledger_rows: 63
+ledger_rows: 64
 not_held: 3
-record: 1c7565e3cd67
+record: c64bb6848f9f
 ---
 
 # News, Nov – Dec 2026
@@ -561,6 +561,20 @@ Sierra Leone's police have received computers to run ArmStriker, a database for 
 **[Auditor-General's Report on the Accounts of Sierra Leone 2025](https://website.auditservice.gov.sl/wp-content/uploads/2026/12/Auditor-Generals-Report-on-the-Accounts-of-Sierra-Leone-2025.pdf)** — Audit Service Sierra Leone, 23 December 2026
 
 Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Digital Farmer Registry</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sierra Leone links digital farmer registry to national ID infrastructure](https://www.biometricupdate.com/202612/sierra-leone-links-digital-farmer-registry-to-national-id-infrastructure)** — Biometric Update, 30 December 2026
+
+National ID is mandatory for the new biometric farmer registry; 2,000 enrolled against 300,000 target.
 
 </div>
 
@@ -1185,6 +1199,14 @@ Statistics Sierra Leone said its digital census had reached 97% of structure and
 **[Statistics Urges Uncounted Citizens to Call 881 Ahead of Census Deadline](https://sierraloaded.sl/news/statistics-urges-uncounted-residents/)** — Sierraloaded, 24 December 2026
 
 Statistics Sierra Leone said in December 2026 that census counting continues until 20 January 2027. It asked anyone not yet counted to call 881.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sierra Leone resumes unfinished census on 4 January](https://frontlineafrica.tv/sierra-leone-census-resumes-january-4-2027/)** — Frontline Africa, 29 December 2026
+
+Unfinished digital census resumes 4 January and runs to 20 January; preliminary results due March 2027.
 
 </div>
 

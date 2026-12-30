@@ -1,11 +1,11 @@
 ---
 title: Niger — News, Nov – Dec 2026
-compiled: 2026-12-29
-period: 2026-11-01 to 2026-12-29
+compiled: 2026-12-30
+period: 2026-11-01 to 2026-12-30
 place: NER
-ledger_rows: 29
+ledger_rows: 30
 not_held: 1
-record: 3e4a0b1d5441
+record: 4dea2781cb67
 ---
 
 # News, Nov – Dec 2026
@@ -69,6 +69,28 @@ Niger's communications ministry seeks FCFA 16.896 billion, about USD 28 million,
 **[Niger : de nouvelles règles pour les médias et les influenceurs font débat](https://airinfoagadez.com/2026/12/13/niger-de-nouvelles-regles-pour-les-medias-et-les-influenceurs-font-debat/)** — Aïr Info, 13 December 2026
 
 Niger's communications regulator adopted rules in November 2026 requiring online media to obtain authorisation. Bloggers and influencers with at least 10,000 followers must declare their activity, including income sources and a recent criminal record extract.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ordinance on the national statistical system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[INSTALLATION OFFICIELLE DES MEMBRES DU CONSEIL NATIONAL DE LA STATISTIQUE : UNE ETAPE CLE POUR REFORMER LE SYSTEME STATISTIQUE NATIONAL](https://www.stat-niger.org/?p=6555)** — Institut National de la Statistique du Niger, 30 December 2026
+
+Niger installs its National Statistics Council, restarting the body that proposes the statistics strategy.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Première session du Conseil National de la Statistique : le ministre de l’Economie et des Finances procède à l’installation officielle des membres du CNS.](https://finances.gouv.ne/index.php/une/1168-premiere-session-du-conseil-national-de-la-statistique-le-ministre-de-l-economie-et-des-finances-procede-a-l-installation-officielle-des-membres-du-cns)** — Ministère de l'Économie et des Finances (Niger), 30 December 2026
+
+Idle statistics council sits again; 2026 ordinance adds statistical visa, fund and prior approval for national surveys.
 
 </div>
 
