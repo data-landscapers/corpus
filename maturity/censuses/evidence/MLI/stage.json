@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "census",
-      "stage": "3",
+      "stage": "5",
       "census": "taken",
-      "results": "",
-      "survey": "",
+      "results": "preliminary",
+      "survey": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "MLI-009;MLI-001",
-      "gaps": "No source found reports preliminary or final results of the census published.",
-      "note": "The RGPH5 was counted in 2022 and nothing found reports its final results, so stage 3 and not 4. Reassessed 2026-10-24: the count is dated 2022, not by the 2026 bulletin that cites it.",
-      "as_at": "2026-10-24"
+      "stage_sources": "MLI-005;MLI-013;MLI-001",
+      "gaps": "No source found says whether the census figures are preliminary or final results.",
+      "note": "A 2025 government presentation gives a birth registration rate from the 2022 census, and the 2025 household survey report was published in 2026. Every step is met, so 5.",
+      "as_at": "2026-12-30"
     }
   ]
 }

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "census",
-      "stage": "3",
+      "stage": "5",
       "census": "taken",
-      "results": "",
-      "survey": "",
+      "results": "preliminary",
+      "survey": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "BWA-002;BWA-004",
-      "gaps": "No source found reports preliminary or final results of the census published.",
-      "note": "Counted from the four questions by study-ladder-censuses.py.",
-      "as_at": "2026-10-18"
+      "stage_sources": "BWA-003;BWA-004;BWA-002",
+      "gaps": "No source found says whether the census figures are preliminary or final results.",
+      "note": "Statistics Botswana's annual report gives the 2022 census count, and results of its 2024 household ICT survey were presented in 2026. Every step is met, so 5.",
+      "as_at": "2026-12-30"
     }
   ]
 }

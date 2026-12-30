@@ -1,17 +1,18 @@
 {
- "iso3": "MWI",
- "cells": [
-  {
-   "sub_indicator": "census",
-   "stage": "3",
-   "census": "taken",
-   "results": "",
-   "survey": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "MWI-002",
-   "gaps": "No source found reports preliminary or final results of the census published.",
-   "note": "Counted from the four questions by study-ladder-censuses.py."
-  }
- ]
+  "iso3": "MWI",
+  "cells": [
+    {
+      "sub_indicator": "census",
+      "stage": "4",
+      "census": "taken",
+      "results": "preliminary",
+      "survey": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "MWI-004;MWI-002",
+      "gaps": "No source found says whether the census figures are preliminary or final results. No source found reports results of a national household survey published since October 2023.",
+      "note": "A January 2026 source cites literacy figures from the 2018 census, so its results are out. No household survey result dated in the last three years is held, so not 5.",
+      "as_at": "2026-12-30"
+    }
+  ]
 }

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "census",
-      "stage": "3",
+      "stage": "5",
       "census": "taken",
-      "results": "",
-      "survey": "",
+      "results": "preliminary",
+      "survey": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "SEN-001;SEN-004",
-      "gaps": "No source found reports preliminary or final results of the census published.",
-      "note": "Counted from the four questions by study-ladder-censuses.py.",
-      "as_at": "2026-10-18"
+      "stage_sources": "SEN-003;SEN-008;SEN-004",
+      "gaps": "No source found says whether the census figures are preliminary or final results.",
+      "note": "Figures from the 2023 census are cited from the statistics agency, and its 2025 employment survey is in its data archive. Every step is met, so 5.",
+      "as_at": "2026-12-30"
     }
   ]
 }

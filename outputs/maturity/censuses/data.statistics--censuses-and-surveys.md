@@ -20,9 +20,9 @@ The African Charter on Statistics (2009) and SHaSA 2 ask each country to produce
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 16 |
-| 4 Operating | 12 |
-| 3 Established | 15 |
+| 5 Mature | 21 |
+| 4 Operating | 13 |
+| 3 Established | 9 |
 | 2 Nascent | 9 |
 | 1 Absent | 1 |
 | Unplaced | 1 |
@@ -37,6 +37,14 @@ Final results of the RGPH 2024 were published in 2025, and results of the 2023 h
 - INE Angola states it released the definitive results of Census 2024 (RGPH 2024) on 20 November 2025, ten months after the end of mass data collection and six months after the coverage survey ([source, 2025-11-20](https://c2a.portais.gov.ao/uploads/Relatorio_Sintese_CENSO_2024_INE_Nov_2025_c5fba11d70.pdf)).
 - INE states the definitive national results of the RGPH 2024 were published on 20 November 2025, and this Icolo e Bengo provincial report followed ([source, 2025-11-20](https://censo2024.ine.gov.ao/ICOLE%20E%20BENGO.pdf)).
 - The Countdown 2030 Angola synthesis report compares health-facility data with results of the DHS 2023 survey, which it uses for coverage estimates ([source, 2023](https://www.countdown2030.org/wp-content/uploads/2026/09/Angola.pdf)).
+
+### Botswana: 5 Mature
+
+Figures from the 2022 census have been published, and results of a 2024 household survey were presented in 2026.
+
+- Statistics Botswana presented findings of the nationally representative 2024 Household Access and Individual Use of ICTs Survey (fieldwork June to August 2024), e.g. internet use 57.5%; no release date given, so the document's published date is used ([source, 2026-09-09](https://www.itu.int/itu-d/meetings/wp-content/uploads/IPS/documents/46/10_EGH2026_DataCollectionBotswana_TebogoTsienyane.pdf)).
+- The annual report gives a 2022 actual count of 2,359,609 people and states the Population and Housing Census was conducted ([source, 2022](https://statsbots.org.bw/sites/default/files/documents/Statistics%20Botswana%20Annual%20Report%202023-24.pdf)).
+- The brief refers to the 2022 Population and Housing Census as a de facto count of the entire population ([source, 2022](https://www.statsbots.org.bw/sites/default/files/publications/BOTSWANA%20MULTI%20TOPIC%20HOUSEHOLD%20SURVEY%202024%205%20%20%20%20Labour%20Force%20Preliminary%20Stats%20Brief.pdf)).
 
 ### Cote d'Ivoire: 5 Mature
 
@@ -77,6 +85,14 @@ The 2026 census's preliminary results came out in December 2026, and a 2024 labo
 - The Bureau of Statistics released preliminary results of the 2026 census, counting 2,094,164 people, and says the figures may be adjusted when final results are published ([source, 2026-12-17](https://lestimes.com/?p=92244)).
 - Lesotho's 2026 Population and Housing Census, its first digital census, has been completed, according to Finance Minister Matlanyane, with 734,272 dwellings visited and a 91.3 percent response rate ([source, 2026](https://lestimes.com/?p=92244)).
 
+### Mali: 5 Mature
+
+Figures from the 2022 census were in official use in 2025, and household survey results were published in 2026.
+
+- INSTAT's annual report of the 2025 Enquete Modulaire et Permanente aupres des Menages (EMOP), a national household survey, was published; the excerpt reports household mobile-phone ownership of 88.1% in 2025 and national, poor and non-poor breakdowns ([source, 2026-06-25](https://web.archive.org/web/20260720033606/https://www.instat-mali.org/storage/345/ranuel25_eq.pdf)).
+- DNEC cites RGPH5 (2022) as the source of the 89.5% birth registration rate, so a census was counted in 2022 ([source, 2022](https://www.id4africa.com/2025/files/T2-P1-S2-3-MALI_FINAL.pdf)).
+- INSTAT's microdata catalogue lists the fifth general population and housing census (RGPH5) of Mali, dated 2022 ([source, 2022](https://microdata.instat.ml/index.php/catalog/)).
+
 ### Mauritania: 5 Mature
 
 Final results of the 2023 census were published in 2026, and results of a 2026 household survey that December.
@@ -85,12 +101,28 @@ Final results of the 2023 census were published in 2026, and results of a 2026 h
 - ANSADE held a workshop in Atar on 3 August 2026 presenting the final results of the fifth general population and housing census for Adrar wilaya ([source, 2026-08-03](https://www.ami.mr/archives/265803)).
 - AMI reports that the statistics agency ANSADE presented on 9 December 2026 the results of the seventh Multiple Indicator Cluster Survey, fielded in 2026 across about 13,702 households with a 99.7% response rate ([source, 2026-12-09](https://ami.mr/category/Activit%C3%A9s-gouvernementales/article/209034-Atelier-de-pr%C3%A9sentation-des-r%C3%A9sultats-de-l%E2%80%99Enqu%C3%AAte-par-grappes-%C3%A0-indicateurs-mul)).
 
+### Mauritius: 5 Mature
+
+Results of the 2022 census were in official use in 2026, and household survey results were published that year.
+
+- Statistics Mauritius released online on 30 June 2026 its first-quarter 2026 labour force estimates from the Continuous Multi-Purpose Household Survey (CMPHS), a national household survey covering all private households in Mauritius and Rodrigues, run monthly since 2005 with about 11,280 households sampled a year ([source, 2026-06-30](https://statsmauritius.govmu.org/Documents/Statistics/ESI/2026/EI1936/LF_Emp_Unemp_1Qtr26_300626.pdf)).
+- Statistics Mauritius says its labour force estimates from 2025 use population figures revised to the results of the 2022 population census; the document gives no enumeration day, so 2022 is the year of the census ([source, 2022](https://statsmauritius.govmu.org/Documents/Statistics/ESI/2026/EI1925/LF_Emp_Unemp_Yr25_190526.pdf)).
+- The document says the 2022 Housing and Population Census results were used to review sampling strata from 2023 and to revise the population figures behind the labour force estimates; no enumeration date is given, so the year is used ([source, 2022](https://statsmauritius.govmu.org/Documents/Statistics/ESI/2026/EI1936/LF_Emp_Unemp_1Qtr26_300626.pdf)).
+
 ### Morocco: 5 Mature
 
 A national household survey published results in 2026, after final census results.
 
 - HCP published the first Q1 2026 results of the new national labour force survey (EMO2026), which replaces the Enquete nationale sur l'emploi and has an annual sample of 135,000 households ([source, 2026-05-04](https://www.hcp.ma/Situation-du-marche-du-travail-au-Maroc-au-premier-trimestre-de-2026-a-partir-de-la-nouvelle-enquete-sur-la-main-d_a4309.html)).
 - The government adopted decree 2.24.1009 fixing the legal population by region, province and commune from the RGPH 2024 results; date is the document's published date ([source, 2024-11-07](https://www.hcp.ma/Population-legale-du-Royaume-du-Maroc-repartie-par-regions-provinces-et-prefectures-et-communes-selon-les-resultats-du_a3974.html)).
+
+### Mozambique: 5 Mature
+
+The 2017 census counted just over 26 million people, and results of a 2024 household health survey have been published.
+
+- AIM reports that the 2024 Demographic and Health Survey (DHS) puts under-five birth registration at 32 per cent ([source, 2024](https://aimnews.org/2024/12/12/mocambique-taxa-de-registo-de-nascimento-regista-cai-nos-ultimos-anos/)).
+- The last census in 2017 recorded just over 26 million inhabitants, per INE; no enumeration date is given ([source, 2017](https://360mozambique.com/innovation/tech/mozambique-invests-430000-in-digital-census-pilot-ahead-of-2027-count/)).
+- INE's estimate cites the last census in 2017 as having recorded just over 26 million inhabitants; no enumeration date is given ([source, 2017](https://www.diarioeconomico.co.mz/2026/08/02/desenvolvimento-2/governo-testa-piloto-digital-do-censo-populacional-investimento-de-430-mil-dolares/)).
 
 ### Rwanda: 5 Mature
 
@@ -99,6 +131,14 @@ The 2022 census was counted and its main results published in 2023, and a demogr
 - The final report of the 2025 Rwanda Demographic and Health Survey (seventh round), run by NISR with the Ministry of Health and ICF and covering over 14,000 households nationwide, was published; the document gives its date as August 2026 (cover reads June 2026) ([source, 2026-08](https://dhsprogram.com/pubs/pdf/FR401/FR401.pdf)).
 - NISR states the Fifth Rwanda Population and Housing Census was enumerated in fieldwork from 16 to 30 August 2022; a Main Indicators Report followed in February 2023 ([source, 2022-08-30](http://alpha.statistics.gov.rw/sites/default/files/documents/2025-02/RPHC5_MainIndicatorsReport_Final.pdf)).
 - The deck gives Rwanda's population as 13,246,394 individuals and 3,312,743 households from the 2022 Census ([source, 2022](https://spdci.org/wp-content/uploads/2025/03/Talking-Interoperability-18-Rwanda_vFinal_Updated.pdf)).
+
+### Senegal: 5 Mature
+
+Figures from the 2023 census have been published, and a 2025 employment survey is in the statistics agency's archive.
+
+- ANSD's archive lists the national employment survey (ENES) first quarter 2025 as a dataset with licensed files, last modified 21 October 2025; the page gives no release date, so the last-modified date is used ([source, 2025-10-21](http://anads.ansd.sn/index.php/catalog)).
+- Economist Seydou Bocoum cites the RGPH-5 census of the national statistics agency ANSD for 40.5% of people aged six and over being illiterate in 2023 ([source, 2023](https://www.osiris.sn/note-publique-au-premier-ministre-identite-numerique-et-e-gouvernement-les.html)).
+- The ANEC director general cites RGPH-5 data showing 5.3% of the population and 8.9% of under-5s have no birth certificate, so the fifth census has been taken; the document gives no enumeration date and the year 2023 is inferred from his comparison with 2023 survey data ([source, 2023](https://www.seneweb.com/fr/news/Dossier/enquete-nes-mais-invisibles-33-un-enfant-sur-cinq-nest-toujours-pas-enregistre-a-letat-civil-au-senegal-les-eclairages-du-dg-de-lanec_n_500404.html)).
 
 ### South Africa: 5 Mature
 
@@ -203,6 +243,13 @@ Final results of the 2022 Liberia Population and Housing Census were published i
 
 - LISGIS published the final results of the 2022 Liberia Population and Housing Census (preliminary results had been released in February 2023); the document gives June 2023 for its map and is published 2023-06-01 ([source, 2023-06](https://lisgis.gov.lr/admin_area/uploads/census/CENSUS_PUBLICATION_20260826152056_039d1199.pdf)).
 
+### Malawi: 4 Operating
+
+Figures from the 2018 census were cited in 2026; no household survey published since 2023 has been found.
+
+- Portulans Institute cites Malawi's 2018 census data for adult literacy limits (35%) and lack of regular internet access (73%) ([source, 2018](https://portulansinstitute.org/introducing-the-malawi-voice-data-commons/)).
+- The story says Malawi held a 2018 Population and Housing Census; the enumeration date is not given ([source, 2018](https://efficacynews.africa/2026/09/10/zamstats-hosts-malawi-statistical-office-for-census-knowledge-exchange/)).
+
 ### Namibia: 4 Operating
 
 Final results of the 2023 Population and Housing Census were published in 2024; no household survey published since 2023 is known.
@@ -233,13 +280,6 @@ A population census was counted in 2022; no release of its results is known.
 
 - The World Bank's WDI lists 2022 as the latest population census for Algeria ([source, 2022](https://datacatalog.worldbank.org/search/dataset/0037712/world-development-indicators)).
 - The World Bank's SPI lists population censuses for Algeria in 1998, 2008 and 2022 within its scoring window; the latest year is used ([source, 2022](https://github.com/worldbank/SPI)).
-
-### Botswana: 3 Established
-
-The PHC 2022 was counted in 2022; no results of it are known to be out.
-
-- The brief refers to the 2022 Population and Housing Census as a de facto count of the entire population ([source, 2022](https://www.statsbots.org.bw/sites/default/files/publications/BOTSWANA%20MULTI%20TOPIC%20HOUSEHOLD%20SURVEY%202024%205%20%20%20%20Labour%20Force%20Preliminary%20Stats%20Brief.pdf)).
-- The annual report gives a 2022 actual count of 2,359,609 people and states the Population and Housing Census was conducted ([source, 2022](https://statsbots.org.bw/sites/default/files/documents/Statistics%20Botswana%20Annual%20Report%202023-24.pdf)).
 
 ### Cameroon: 3 Established
 
@@ -292,40 +332,6 @@ The RGPH-3 2018 was counted in 2018; no results of it are known to be out.
 
 - The document states the third general population and housing census (RGPH-3) was held in 2018 ([source, 2018](http://mail.mfb.gov.mg/page_personnalisee/index/news/1673)).
 - The document states RGPH-3 was carried out in 2018 ([source, 2018](https://www.instat.mg/p/presentation-du-document-de-projet-prodoc-du-rgph-4)).
-
-### Malawi: 3 Established
-
-The Population and Housing Census was counted in 2018; no results of it are known to be out.
-
-- The story says Malawi held a 2018 Population and Housing Census; the enumeration date is not given ([source, 2018](https://efficacynews.africa/2026/09/10/zamstats-hosts-malawi-statistical-office-for-census-knowledge-exchange/)).
-
-### Mali: 3 Established
-
-The RGPH5 was counted in 2022; no results of it are known to be out.
-
-- INSTAT's Q4 2025 bulletin reports validation, on 16-18 December 2025 in Bamako, of the Directory of Localities of Mali produced from RGPH5 data, so the fifth general population census has been counted; the bulletin gives no enumeration date, so the bulletin's published date is used ([source, 2026-01-20](https://www.instat-mali.org/laravel-filemanager/files/shares/pub/khideux51_pub.pdf)).
-- INSTAT's microdata catalogue lists the fifth general population and housing census (RGPH5) of Mali, dated 2022 ([source, 2022](https://microdata.instat.ml/index.php/catalog/)).
-
-### Mauritius: 3 Established
-
-The 2022 Housing and Population Census was counted in 2022; no results of it are known to be out.
-
-- The document says the 2022 Housing and Population Census results were used to review sampling strata from 2023 and to revise the population figures behind the labour force estimates; no enumeration date is given, so the year is used ([source, 2022](https://statsmauritius.govmu.org/Documents/Statistics/ESI/2026/EI1936/LF_Emp_Unemp_1Qtr26_300626.pdf)).
-- Statistics Mauritius says its labour force estimates from 2025 use population figures revised to the results of the 2022 population census; the document gives no enumeration day, so 2022 is the year of the census ([source, 2022](https://statsmauritius.govmu.org/Documents/Statistics/ESI/2026/EI1925/LF_Emp_Unemp_Yr25_190526.pdf)).
-
-### Mozambique: 3 Established
-
-The Census 2017 was counted in 2017; no results of it are known to be out.
-
-- INE's estimate cites the last census in 2017 as having recorded just over 26 million inhabitants; no enumeration date is given ([source, 2017](https://www.diarioeconomico.co.mz/2026/08/02/desenvolvimento-2/governo-testa-piloto-digital-do-censo-populacional-investimento-de-430-mil-dolares/)).
-- The last census in 2017 recorded just over 26 million inhabitants, per INE; no enumeration date is given ([source, 2017](https://360mozambique.com/innovation/tech/mozambique-invests-430000-in-digital-census-pilot-ahead-of-2027-count/)).
-
-### Senegal: 3 Established
-
-The RGPH-5 2023 was counted in 2023; no results of it are known to be out.
-
-- ANSD's national data archive lists the fifth general population and housing census, Senegal 2023 (RGPH-5), as a catalogued dataset with licensed files and 19,910 views; no enumeration date is given, so the year is used ([source, 2023](http://anads.ansd.sn/index.php/catalog)).
-- The ANEC director general cites RGPH-5 data showing 5.3% of the population and 8.9% of under-5s have no birth certificate, so the fifth census has been taken; the document gives no enumeration date and the year 2023 is inferred from his comparison with 2023 survey data ([source, 2023](https://www.seneweb.com/fr/news/Dossier/enquete-nes-mais-invisibles-33-un-enfant-sur-cinq-nest-toujours-pas-enregistre-a-letat-civil-au-senegal-les-eclairages-du-dg-de-lanec_n_500404.html)).
 
 ### Benin: 2 Nascent
 
