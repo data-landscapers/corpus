@@ -28,6 +28,7 @@ AGO,hosting,E-government agency,ict-ministry-egov,Governo de Angola (zona gov.ao
 AGO,hosting,Communications regulator,communications-regulator,Instituto Angolano das Comunicações (INACOM),no line,
 AGO,hosting,Audit office,,Tribunal de Contas,line,ago-2024-tdc-111-instalacao-do-sistema-de-gestao-da-progressao-da
 AGO,hosting,Anti-corruption commission,,Procuradoria-Geral da República,line,ago-2024-pgr-114-plano-de-informatizacao-dos-servicos
+AGO,deal-recipient,Public Sector,,Government of Angola,no line,
 AGO,deal-recipient,Private Sector,,Africell,no line,
 AGO,deal-recipient,Public Sector,,Polícia Nacional de Angola,no line,
 AGO,deal-recipient,Private Sector,,"Angola (AGO); recipient organisation not named, recipient unspecified",no line,
@@ -93,12 +94,14 @@ BEN,hosting,E-government agency,ict-ministry-egov,Gouvernement de la République
 BEN,hosting,Cybersecurity agency / National CERT,cybersecurity,bjCSIRT,no line,
 BEN,hosting,Communications regulator,communications-regulator,Autorité de régulation des communications électroniques et de la poste (ARCEP),no line,
 BEN,hosting,Audit office,,Cour des comptes,no line,
+BEN,deal-recipient,Public Sector,,Agence de Développement des Petites et Moyennes Entreprises du Benin (ADPME),no line,
 BEN,deal-recipient,Multilateral,,UNICEF Benin,no line,
 BEN,deal-recipient,Public Sector,,Benin,no line,
 BEN,deal-recipient,Public Sector,,Ministère de l'Economie et des Finances (MEF),line,ben-2024-014-108
 BEN,deal-recipient,Public Sector,,Republic of Benin,no line,
 BEN,deal-recipient,Public Sector,,Government of Benin,no line,
 BEN,deal-recipient,NGO,,"Benin (BEN); recipient organisation not named, recipient unspecified",no line,
+BEN,deal-recipient,Unknown,,Benin (BEN); recipient organisation not named,no line,
 BFA,hosting,Presidency,,Présidence du Faso,line,bfa-2024-01-002-0020118
 BFA,hosting,Parliament,,Assemblée législative du peuple,no line,
 BFA,hosting,Foreign Affairs,,Ministère des Affaires étrangères et de la Coopération régionale,line,bfa-2024-12-028-0280254
@@ -299,6 +302,7 @@ COD,hosting,E-government agency,ict-ministry-egov,Portail gouvernemental (zone p
 COD,hosting,Communications regulator,communications-regulator,Autorité de régulation de la poste et des télécommunications (ARPTC),no line,
 COD,hosting,Audit office,,Cour des comptes,line,cod-2027-85-85100-271012
 COD,hosting,Audit office,,Inspection générale des finances,no line,
+COD,deal-recipient,Unknown,,DR Congo (COD); recipient organisation not named,no line,
 COD,deal-recipient,Private Sector,,Eastcastle Infrastructure DRC SARLU,no line,
 COD,deal-recipient,Public Sector,,Democratic Republic of the Congo,no line,
 COD,deal-recipient,Public Sector,,Government of the Democratic Republic of the Congo / Ministry of Public Health,no line,
@@ -483,6 +487,7 @@ EGY,hosting,Anti-corruption commission,,Administrative Control Authority,no line
 EGY,deal-recipient,Private Sector,,Axis Pay,no line,
 EGY,deal-recipient,Private Sector,,GPX Egypt,no line,
 EGY,deal-recipient,Private Sector,,"Plug & Play Egypt LLC, named as transaction receiver",no line,
+EGY,deal-recipient,Private Sector,,Nawy Inc.,no line,
 EGY,deal-recipient,Multi-stakeholder,,"EGY; Ministry Of Communication In; United Nations Development Programme, named as transaction receiver",no line,
 EGY,deal-recipient,Multi-stakeholder,,"EGY; IT Industry Devel. Agency; United Nations Development Programme, named as transaction receiver",no line,
 EGY,deal-recipient,Private Sector,,Startups in artificial intelligence and advanced technologies,no line,
@@ -531,6 +536,7 @@ ETH,hosting,Audit office,,Office of the Federal Auditor General,line,eth-2025-11
 ETH,hosting,Anti-corruption commission,,Federal Ethics and Anti-Corruption Commission,no line,
 ETH,deal-recipient,Public Sector,,Federal Democratic Republic of Ethiopia / Ethiopian Statistical Service,no line,
 ETH,deal-recipient,Private Sector,,"BlackWaterFoot (East Sussex, United Kingdom; activity in Ethiopia; region served Africa)",no line,
+ETH,deal-recipient,Unknown,,Ethiopia (ETH); recipient organisation not named,no line,
 ETH,deal-recipient,Public Sector,,Government of Ethiopia,no line,
 ETH,deal-recipient,Public Sector,,Ethiopia (ETH); delivery partner named in the description: Tigray Science and Technology Agency (TSTA),no line,
 ETH,deal-recipient,Public Sector,,Federal Democratic Republic of Ethiopia,no line,
@@ -626,7 +632,9 @@ GHA,deal-recipient,Public Sector,,Sekondi-Takoradi Metropolitan Assembly,no line
 GHA,deal-recipient,Private Sector,,Telecel Ghana,no line,
 GHA,deal-recipient,Private Sector,,"Ghana (GHA); recipient organisation not named, recipient unspecified",no line,
 GHA,deal-recipient,Private Sector,,"Google DeepMind Africa AI Research Centre and AI Community Center, Accra",no line,
+GHA,deal-recipient,Public Sector,,Ghana Education Service,line,gha-2024-023-02301-02301004
 GHA,deal-recipient,Unknown,,"GHA; Ghana Food and Drugs Authority, named as transaction receiver",no line,
+GHA,deal-recipient,Unknown,,Ghana (GHA); recipient organisation not named,no line,
 GHA,deal-recipient,Unknown,,"Ghana (GHA); Ghana Food and Drugs Authority, named as transaction receiver",no line,
 GIN,hosting,Presidency,,Présidence de la République de Guinée,no line,
 GIN,hosting,Parliament,,Conseil national de la transition,no line,
@@ -770,6 +778,7 @@ KEN,deal-recipient,Multilateral,,"International Bank for Reconstruction and Deve
 KEN,deal-recipient,Private Sector,,Co-operative Bank of Kenya,no line,
 KEN,deal-recipient,Research,,"Masakhane Research Foundation (Kilifi, Kenya; region served Africa)",no line,
 KEN,deal-recipient,Private Sector,,Atlas Tower Kenya Limited,no line,
+KEN,deal-recipient,NGO,,Community Peace Museums Heritage Foundation (CPMHF),no line,
 KEN,deal-recipient,Public Sector,,Kenya Digital Transformation Center (via GIZ),no line,
 KEN,deal-recipient,Public Sector,,Kenya (recipient org unspecified),no line,
 KEN,deal-recipient,Public Sector,,Kenya Cyber Resilience (KCR) Project,no line,
@@ -1104,13 +1113,13 @@ MWI,hosting,State-owned telco / National backbone operator,,Malawi Telecommunica
 MWI,hosting,Communications regulator,communications-regulator,Malawi Communications Regulatory Authority,line,mwi-2026-330-033-192-7
 MWI,hosting,Audit office,,National Audit Office,line,mwi-2024-060-001-020-1
 MWI,hosting,Anti-corruption commission,,Anti-Corruption Bureau,line,mwi-2024-510-001-020-1
+MWI,deal-recipient,Public Sector,,Republic of Malawi,no line,
 MWI,deal-recipient,Multilateral,,"MWI; MWI-National Comm Sci & Tech; United Nations Development Programme, named as transaction receiver",no line,
 MWI,deal-recipient,Unknown,,MWI; National Statistical Office and key government institutions named in the description as supported parties; the transaction receiver is IOM itself,no line,
 MWI,deal-recipient,Public Sector,,Government of Malawi,no line,
 MWI,deal-recipient,NGO,,"Malawi (MWI); recipient organisation not named, recipient unspecified",no line,
 MWI,deal-recipient,Multilateral,,United Nations Development Programme,no line,
 MWI,deal-recipient,NGO,,ICT Association of Malawi (ICTAM),line,mwi-2024-030-002-020-1
-MWI,deal-recipient,Public Sector,,Republic of Malawi,no line,
 NAM,hosting,Presidency,,Office of the President,line,nam-2024-26-md06
 NAM,hosting,Parliament,,National Assembly of Namibia,line,nam-2024-03-md03
 NAM,hosting,Foreign Affairs,,Ministry of International Relations and Cooperation,no line,
@@ -1137,6 +1146,7 @@ NAM,hosting,Communications regulator,communications-regulator,Communications Reg
 NAM,hosting,Audit office,,Office of the Auditor General,no line,
 NAM,hosting,Anti-corruption commission,,Anti-Corruption Commission,no line,
 NAM,deal-recipient,Public Sector,,"Kunene Directorate of Education, Innovation, Youth, Sports, Arts and Culture, for 11 schools",no line,
+NAM,deal-recipient,Unknown,,Namibia (NAM); recipient organisation not named,no line,
 NAM,deal-recipient,Public Sector,,Telecom Namibia,no line,
 NAM,deal-recipient,Unknown,,"Namibia (NAM); recipient organisation not named, recipient unspecified",no line,
 NAM,deal-recipient,Public Sector,,Windhoek Smart City / Government of Namibia,no line,
@@ -1202,6 +1212,7 @@ NGA,hosting,Communications regulator,communications-regulator,Nigerian Communica
 NGA,hosting,Audit office,,Office of the Auditor-General for the Federation,line,nga-2024-0140001001-ergp15205425
 NGA,hosting,Anti-corruption commission,,Economic and Financial Crimes Commission,line,nga-2024-0111009001-ergp15206146
 NGA,hosting,Anti-corruption commission,,Independent Corrupt Practices Commission,no line,
+NGA,deal-recipient,Private Sector,,ThriveAgric,no line,
 NGA,deal-recipient,Private Sector,,Savanna Fibre Nigeria Limited,no line,
 NGA,deal-recipient,Multilateral,,"NGA; UNDP, named as transaction receiver",no line,
 NGA,deal-recipient,Unknown,,NGA; ASF (named as transaction receiver and implementing participant; not resolved to an entity slug),no line,
@@ -1322,11 +1333,13 @@ SEN,deal-recipient,Unknown,,SEN; no transaction receiver named,no line,
 SEN,deal-recipient,Research,,"Consortium for Economic and Social Research (CRES), Dakar, Senegal; serving Francophone Africa",no line,
 SEN,deal-recipient,Public Sector,,Government of Senegal,no line,
 SEN,deal-recipient,NGO,,Simplon Sénégal,no line,
+SEN,deal-recipient,Public Sector,,"Ministry of Higher Education, Research and Innovation",no line,
 SEN,deal-recipient,Public Sector,,"Senegal (SEN); recipient organisation not named, recipient unspecified",no line,
 SEN,deal-recipient,Multi-stakeholder,,Republic of Senegal,no line,
 SEN,deal-recipient,Private Sector,,Wave Mobile Money S.A.,no line,
 SEN,deal-recipient,Public Sector,,New Deal Technologique,no line,
 SEN,deal-recipient,Private Sector,,Wave,no line,
+SEN,deal-recipient,Unknown,,Senegal (SEN); recipient organisation not named,no line,
 SEN,deal-recipient,Public Sector,,"SEN; International Development Research Centre, named as transaction receiver",no line,
 SEN,deal-recipient,Unknown,,"SEN; Decodis, named as transaction receiver",no line,
 SEN,deal-recipient,Private Sector,,Sonatel SA,no line,
@@ -1433,6 +1446,7 @@ STP,hosting,Communications regulator,communications-regulator,Autoridade Geral d
 STP,hosting,Audit office,,Tribunal de Contas,no line,
 STP,deal-recipient,Public Sector,,Democratic Republic of São Tomé and Príncipe,no line,
 STP,deal-recipient,Unknown,,"Sao Tome and Principe (STP); recipient organisation not named, recipient unspecified",no line,
+STP,deal-recipient,Public Sector,,São Tomé and Príncipe,no line,
 STP,deal-recipient,Unknown,,STP; no transaction receiver named,no line,
 SWZ,hosting,Justice,,Judiciary of Eswatini,line,swz-2026-48-G675
 SWZ,hosting,Revenue Service,revenue-systems,Eswatini Revenue Service,no line,
@@ -1472,6 +1486,8 @@ SYC,hosting,State-owned telco / National backbone operator,,Cable & Wireless Sey
 SYC,hosting,E-government agency,ict-ministry-egov,Department of Information Communications Technology,no line,
 SYC,hosting,Anti-corruption commission,,Anti-Corruption Commission of Seychelles,line,syc-2024-150e000-p1-case-management-software
 SYC,hosting,E-government agency,ict-ministry-egov,Department of Information Communications Technology (DICT),line,syc-2024-022x000-p1
+SYC,deal-recipient,Public Sector,,"Ministry of Finance, Economic Planning, Trade and Investment, Republic of Seychelles",no line,
+SYC,deal-recipient,Public Sector,,Department of Risk and Disaster Management,no line,
 TCD,hosting,Presidency,,Présidence de la République du Tchad,no line,
 TCD,hosting,Parliament,,Assemblée nationale,no line,
 TCD,hosting,Parliament,,Sénat,no line,
@@ -1533,6 +1549,7 @@ TGO,hosting,Anti-corruption commission,,HAPLUCIA,no line,
 TGO,deal-recipient,Public Sector,,Togo,no line,
 TGO,deal-recipient,PPP,,Cyber Defense Africa,no line,
 TGO,deal-recipient,Research,,Togo Data Lab,line,tgo-2026-870-151-2131011548000-a7
+TGO,deal-recipient,Public Sector,,Government of Togo,no line,
 TGO,deal-recipient,Public Sector,,Togolese Republic,no line,
 TGO,deal-recipient,Unknown,,TGO; no transaction receiver named,no line,
 TGO,deal-recipient,Unknown,,"Togo (TGO); recipient organisation not named, recipient unspecified",no line,
@@ -1657,6 +1674,7 @@ UGA,hosting,Anti-corruption commission,,Inspectorate of Government,line,uga-2026
 UGA,deal-recipient,Public Sector,,"Ministry of Water and Environment (MWE), supported body; Tetra Tech International Development Limited named as transaction receiver",no line,
 UGA,deal-recipient,Multilateral,,"UGA; United Nations Development Programme, named as transaction receiver",no line,
 UGA,deal-recipient,Unknown,,UGA; no transaction receiver named,no line,
+UGA,deal-recipient,Public Sector,,"Office of the Auditor General, Uganda",no line,
 UGA,deal-recipient,Public Sector,,Government of Uganda / Ministry of Health,line,uga-2024-014-12-02-002-320064
 UGA,deal-recipient,NGO,,"Uganda (UGA); recipient organisation not named, recipient unspecified",no line,
 UGA,deal-recipient,NGO,,Misean Cara,no line,
@@ -1702,6 +1720,7 @@ ZAF,hosting,Communications regulator,communications-regulator,ICASA,line,zaf-202
 ZAF,hosting,Audit office,,Auditor-General of South Africa,no line,
 ZAF,hosting,Anti-corruption commission,,Special Investigating Unit,line,zaf-2024-25-5-special-investigating-unit
 ZAF,hosting,Anti-corruption commission,,Public Protector,no line,
+ZAF,deal-recipient,Unknown,,"South Africa (ZAF), eThekwini Municipality; recipient organisation not named",no line,
 ZAF,deal-recipient,Private Sector,,Vodacom Southern Gauteng region network,no line,
 ZAF,deal-recipient,Private Sector,,Vodacom Northern Gauteng region network,no line,
 ZAF,deal-recipient,Public Sector,,South Africa (Department of Communications and Digital Technologies request; AIISA hubs),no line,
