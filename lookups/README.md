@@ -28,6 +28,7 @@ One line a file, read by `scripts/inventory.py` as the file's purpose (R168). A 
 - `maturity-norms.csv`: the African Union or other instrument each maturity ladder takes its norm from.
 - `maturity-quintiles.csv`: quintile cuts for indicators staged by rank among the 54.
 - `maturity-rubric.csv`: each indicator's anchor text at each of the five stages.
+- `maturity-top-rungs.csv`: what each ladder's stage 5 asks for: a level, a count, a figure, an act or a feature; `scripts/top-rungs.py` tallies it and fails when a rung has moved.
 - `naming-conventions.csv`: each country's personal-name order and capitalisation, for Who's Who.
 - `org-abbreviations.csv`: organisation abbreviations and the slugs they stand for.
 - `org-lineage.csv`: organisations renamed or merged, and their successors.
