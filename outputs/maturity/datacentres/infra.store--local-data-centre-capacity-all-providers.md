@@ -24,9 +24,9 @@ The African Union's Digital Transformation Strategy 2020–2030 asks that 30 % o
 | 4 Operating | 18 |
 | 3 Established | 14 |
 | 2 Nascent | 14 |
-| 1 Absent | 0 |
+| 1 Absent | 1 |
 | Unplaced | 0 |
-| No evidence | 4 |
+| No evidence | 3 |
 
 ## Countries
 
@@ -354,11 +354,11 @@ Data centres for hire in service in 2026; the operator of the Tier IV one report
 - Sudani's deputy director general says the company restored its core data centre, now fully operational and serving government bodies, private institutions and citizens; the article gives no date of restoration, so as_of is the article date ([source, 2026-01-07](https://newsaf.cgtn.com/news/2026-01-07/Port-Sudan-emerges-as-Sudan-s-digital-lifeline-amid-conflict-1JJT8b4Ofeg/p.html)).
 - Sudani's deputy director general says the company lost its Tier-4 data centre that hosted state government and institutions, along with other assets, in damage exceeding USD 70 million; no date of loss is given, so as_of is the article date ([source, 2026-01-07](https://newsaf.cgtn.com/news/2026-01-07/Port-Sudan-emerges-as-Sudan-s-digital-lifeline-amid-conflict-1JJT8b4Ofeg/p.html)).
 
-### Central African Republic: No evidence
+### Central African Republic: 1 Absent
 
-Nothing found says a data centre in the country rents space or computing to others, or that none does, so no stage is set.
+A former MP wrote in December 2026 that the country had no data centre.
 
-Not established: Nothing found names a data centre for hire, or says there is none.
+- In a tribune dated 17 December 2026, engineer and former MP Jean-Pierre Mara denounces the absence of a data centre in the Central African Republic, as reported by Corbeau News Centrafrique ([source, 2026-12-17](https://corbeaunews-centrafrique.org/telecommunications-centrafrique-souverainete-numerique/)).
 
 ### Guinea-Bissau: No evidence
 

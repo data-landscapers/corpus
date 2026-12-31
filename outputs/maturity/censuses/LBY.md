@@ -6,7 +6,7 @@
 
 **Results published.** No source found reports preliminary or final results of a census counted since October 2016. The nearest fact: [in August 2024 the government reviewed progress on the seventh national census, the first since 2006](<https://libyaobserver.ly/news/gnu-prepares-national-population-census>).
 
-**A household survey published.** No source found reports results of a national household survey published since October 2023. The nearest fact: [in August 2024 Libya had been divided into census areas for the seventh census](<https://libyaobserver.ly/news/gnu-prepares-national-population-census>).
+**A household survey published.** In October 2025 UNICEF reported that the planning ministry and the statistics bureau [launched the results of the 2024-2025 Multiple Indicator Cluster Survey](<https://www.unicef.org/mena/press-releases/launch-libya-multiple-indicator-cluster-survey-mics7-20242025-results>). The survey sampled 17,880 households, with a 99% response rate.
 
 ***Also on file***. None found.
 

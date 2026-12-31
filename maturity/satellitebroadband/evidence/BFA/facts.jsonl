@@ -21,3 +21,13 @@
 {"n": 43, "slug": "2026-11-27-mli-aes-les-ministres-du-numerique-valident-une-convention-cadre-de-cooper", "facts": [], "systems": [], "note": "The document states nothing this study asks for this country."}
 {"n": 44, "slug": "2026-11-29-bfa-cooperation-numerique-des-ministres-valident-des-protocoles-d-accord", "facts": [], "systems": [], "note": "Only that negotiation with Starlink continues; no licence or sale stated."}
 {"n": 45, "slug": "2026-11-29-ecofin-postes-africaines-relais-services-publics-zama-tche", "facts": [], "systems": [], "note": "satellite connection is mentioned only for Zambia"}
+{"n": 47, "slug": "2026-12-29-bfa-casem-83-percent-digital-workplan-2026", "facts": [], "systems": [{"system": "Starlink", "country_label": "Starlink", "class": "satellite", "platform": "", "owner": "", "tiers": ""}], "note": "Negotiations on Starlink's entry are finalised, with no licence or sale stated."}
+{"n": 48, "slug": "2026-11-24-bfa-semaine-du-numerique-le-burkina-faso-place-la-souverainete-technologique-au", "facts": [], "systems": [], "note": "Fixed and mobile internet subscriptions; no satellite service or satellite subscriber count."}
+{"n": 49, "slug": "2026-10-09-bfa-refletinfo-750-villages-zones-blanches", "facts": [], "systems": [], "note": "White-zone network coverage programme; nothing on satellite internet."}
+{"n": 50, "slug": "2026-10-08-bfa-mousso-zero-zone-blanche", "facts": [], "systems": [], "note": "White-zone network coverage programme; nothing on satellite internet."}
+{"n": 51, "slug": "2026-10-01-2026-iiag-scorecard-burkina-faso", "facts": [], "systems": [], "note": "Governance index scores; nothing on satellite internet."}
+{"n": 52, "slug": "2026-08-02-100-visages-du-burkina-digital-michael-folane", "facts": [], "systems": [], "note": "O3b satellite stations are named only for the government's RESINA+ network, not internet sold to households or businesses."}
+{"n": 53, "slug": "2025-12-31-bfa-le-burkina-faso-prevoit-109-millions-de-dollars-au-developpement-du-nu", "facts": [], "systems": [], "note": "2026 ministry work plan and coverage figures; nothing on satellite internet."}
+{"n": 54, "slug": "2025-12-06-burkina-faso-tightens-telecom-regulations-affordability", "facts": [], "systems": [], "note": "Consumer protection rules and mobile prices; nothing on satellite internet."}
+{"n": 55, "slug": "2025-03-17-burkina-faso-invests-30-million-digital-infrastructure", "facts": [], "systems": [], "note": "Network, RESINA and data-centre investment; nothing on satellite internet."}
+{"n": 56, "slug": "2024-02-23 Digital 2024 - Burkina Faso", "facts": [], "systems": [], "note": "Internet user counts only; nothing on satellite broadband."}

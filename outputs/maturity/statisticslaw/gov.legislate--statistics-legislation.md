@@ -20,9 +20,9 @@ The African Charter on Statistics (2009) obliges its parties to bring national l
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 4 |
+| 5 Mature | 5 |
 | 4 Operating | 12 |
-| 3 Established | 37 |
+| 3 Established | 36 |
 | 2 Nascent | 1 |
 | 1 Absent | 0 |
 | Unplaced | 0 |
@@ -54,6 +54,15 @@ Cameroon's 2020 statistics law is in force, with decrees of 2021 and 2025, and i
 - The National Statistical Information Council held its first session on 13 November 2025 under the minister of economy, validating the annual report on the national statistics strategy for 2025 ([source, 2025-11-13](https://minepat.gov.cm/2025/11/14/systeme-dinformation-statistique-le-cameroun-franchit-le-cap-de-la-modernisation/)).
 - Decree no. 2025/00534/PM of 10 March 2025 organises the National Statistical Information Council, completing the legal framework alongside decree no. 2021/690 of 2 December 2021 fixing the statistics law's application, per MINEPAT ([source, 2025-03-10](https://minepat.gov.cm/2025/11/14/systeme-dinformation-statistique-le-cameroun-franchit-le-cap-de-la-modernisation/)).
 - This document is the text of law n°2020/010 of 20 July 2020 governing statistical activity in Cameroon, adopted by Parliament and promulgated by the President ([source, 2020-07-20](https://www.prc.cm/fr/multimedia/documents/8414-loi-n-2020-010-du-20-07-2020-activite-statistique-cm)).
+
+### Niger: 5 Mature
+
+Niger's 2026 statistics ordinance is in force, with a decree under it, and the statistics council's members were installed in December 2026.
+
+- The finance ministry reports that the National Statistics Council instituted by the January 2026 ordinance held its first 2026 session in Niamey on 29 December 2026, where its members were officially installed ([source, 2026-12-29](https://finances.gouv.ne/index.php/une/1168-premiere-session-du-conseil-national-de-la-statistique-le-ministre-de-l-economie-et-des-finances-procede-a-l-installation-officielle-des-membres-du-cns)).
+- The National Statistics Institute reports that the members of the National Statistics Council were officially installed in Niamey on 29 December 2026, following the reform adopted on 23 January 2026 ([source, 2026-12-29](https://www.stat-niger.org/?p=6555)).
+- The National Statistics Institute says decree 2026-048/PRN/ME/F defines the composition of the National Statistics Council ([source, 2026](https://www.stat-niger.org/?p=6555)).
+- The finance ministry says Ordinance 2026-01 of 23 January 2026 sets the fundamental principles of statistical activity and establishes Niger's National Statistical System ([source, 2026-01-23](https://finances.gouv.ne/index.php/une/1168-premiere-session-du-conseil-national-de-la-statistique-le-ministre-de-l-economie-et-des-finances-procede-a-l-installation-officielle-des-membres-du-cns)).
 
 ### Togo: 5 Mature
 
@@ -300,12 +309,6 @@ Namibia's 2011 Statistics Act is in force and its board extended the Statisticia
 
 - The Namibia Statistics Agency Board's Statistician-General appointment was made under Section 23 of the Statistics Act, No. 9 of 2011 ([source, 2026-09-30](https://economist.com.na/nsa-board-extends-statistician-general-alex-shimuafenis-term-to-2031/)).
 - The agency's strategic plan cites section 7(3)(b) of the Statistics Act as the basis on which it may pursue improved access to and use of spatial data and services; the plan gives no year for the Act, so this is dated to the plan's period start (April 2022) ([source, 2022-04](https://nsa.org.na/wp-content/uploads/2024/06/STRATEGIC-PLAN-2022-to-2027-HRE-1.pdf)).
-
-### Niger: 3 Established
-
-Niger's 2004 statistics law is in force; cabinet adopted a replacement draft ordonnance in January 2026, and no source found says whether it is signed.
-
-- The document is the text of Niger's Loi n° 2004-011 of 30 March 2004 on the organisation of statistical activity, which creates the Institut National de la Statistique and the national statistical system; it states it was adopted by the National Assembly and promulgated by the President ([source, 2004-03-30](https://web.archive.org/web/20110911070555/http://unstats.un.org/unsd/dnss/docViewer.aspx?docID=2129)).
 
 ### Nigeria: 3 Established
 

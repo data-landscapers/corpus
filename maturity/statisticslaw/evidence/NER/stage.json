@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "3",
+      "stage": "5",
       "standing": "in-force",
-      "reach": "",
+      "reach": "applied",
       "cap": "",
       "flags": "",
-      "stage_sources": "NER-001",
-      "gaps": "No source found names a decree, regulation or order made under the law.",
-      "note": "Counted from the four questions by study-ladder-statisticslaw.py.",
-      "as_at": "2026-12-20"
+      "stage_sources": "NER-006;NER-009;NER-008;NER-004",
+      "gaps": "",
+      "note": "Ordinance 2026-01 is in force, decree 2026-048 creates the National Statistics Council under it, and the council members were installed on 29 December 2026. All four questions are yes, so 5.",
+      "as_at": "2026-12-31"
     }
   ]
 }

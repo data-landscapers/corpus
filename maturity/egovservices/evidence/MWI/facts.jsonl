@@ -38,3 +38,4 @@
 {"n": 193, "slug": "2026-12-28-immigration-promises-better-services-in-2027", "facts": [], "systems": [], "note": "Passport backlog and fees paid at a bank; no online government service."}
 {"n": 194, "slug": "2026-12-27-2026-2027-a-year-of-impact-for-macra", "facts": [], "systems": [], "note": "No online government services mentioned."}
 {"n": 195, "slug": "2026-12-29-mwi-malawians-face-passport-disruption", "facts": [], "systems": [], "note": "Consulate passport service suspension for a new system; no online service is stated."}
+{"n": 196, "slug": "2026-12-29-mwi-passport-backlog-2027-immigration-systems", "facts": [], "systems": [{"system": "Migration Information and Data Analysis System", "country_label": "MWI", "class": "other", "platform": "", "owner": "Department of Immigration and Citizenship Services", "tiers": ""}], "note": "Passport backlog, an internal migration system and border pass cards; no online government service is stated."}

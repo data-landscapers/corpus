@@ -55,3 +55,5 @@
 {"n": 299, "slug": "2026-12-18-xaf-orf-ai-diffusion-india-africa", "facts": [], "systems": [], "note": "No nationally owned data centre stated."}
 {"n": 309, "slug": "2026-07-28-cloudflare-q2-2026-internet-disruption-summary", "facts": [], "systems": [], "note": "No data centre mentioned."}
 {"n": 316, "slug": "2026-12-28-tza-what-2026-taught-us-digital-future", "facts": [], "systems": [], "note": "No nationally owned data centre named."}
+{"n": 318, "slug": "2026-12-30-tza-tanzanias-2026-tech-breakthroughs-90-million-startup-funding-firs", "facts": [], "systems": [{"system": "National Internet Data Centre", "country_label": "Sh39bn allocated in 2026/27 to equip and expand it", "class": "datacentre", "platform": "", "owner": "government", "tiers": ""}], "note": "No statement that the centre is for hire, its Tier or government hosting."}
+{"n": 319, "slug": "2026-12-30-africa-internet-subsea-cables-rest-of-world", "facts": [], "systems": [], "note": "No data centre named."}

@@ -244,3 +244,5 @@
 {"n": 958, "slug": "2026-12-28-uae-leads-middle-east-push-to-develop-ai-in-africa", "facts": [], "systems": [], "note": "No public sector AI tool stated."}
 {"n": 959, "slug": "2026-12-27-xaf-sumsub-deepfake-fraud-african-markets", "facts": [], "systems": [], "note": "No public sector AI tool stated."}
 {"n": 960, "slug": "2026-12-29-ai-hogs-chips-africa-needs-for-cheap-phones", "facts": [], "systems": [], "note": "No sectoral AI tool in South Africa is mentioned."}
+{"n": 962, "slug": "2026-12-29-zaf-ai-tool-takes-aim-at-corruption-in-south-africa", "facts": [], "systems": [{"system": "Anti-Corruption Tracker Information System (ACTis)", "country_label": "ACTis", "class": "other", "platform": "", "owner": "Institute for Security Studies", "tiers": ""}], "note": "ACTis is run by a non-government institute; public bodies receive or use its reports but are not said to use the tool."}
+{"n": 963, "slug": "2026-12-30-zaf-webber-wentzel-data-localisation-cross-border", "facts": [], "systems": [], "note": "No AI tool in a public sector system stated."}

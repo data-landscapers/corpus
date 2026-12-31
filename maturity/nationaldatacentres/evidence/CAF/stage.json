@@ -1,17 +1,18 @@
 {
- "iso3": "CAF",
- "cells": [
-  {
-   "sub_indicator": "national",
-   "stage": "no evidence",
-   "centre": "",
-   "owner": "",
-   "state": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "",
-   "gaps": "Nothing found names a data centre for hire, or says there is none.",
-   "note": "Counted from the four questions by study-ladder-nationaldatacentres.py."
-  }
- ]
+  "iso3": "CAF",
+  "cells": [
+    {
+      "sub_indicator": "national",
+      "stage": "1",
+      "centre": "none",
+      "owner": "",
+      "state": "none",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "CAF-001;CAF-002",
+      "gaps": "The statement of absence is one former MP's opinion piece. No source found names a nationally owned data centre for hire in service.",
+      "note": "A December 2026 tribune by a former MP states there is no national data centre, so stage 1.",
+      "as_at": "2026-12-31"
+    }
+  ]
 }

@@ -31,3 +31,5 @@
 {"n": 122, "slug": "2026-10-01-2026-iiag-scorecard-gabon", "facts": [], "systems": [], "note": "Education scores only; no digital skills programme or share."}
 {"n": 123, "slug": "2026-12-22-agp-inptic-premier-conseil-administration", "facts": [], "systems": [], "note": "A professional institute's governance; no programme for the public with a count."}
 {"n": 124, "slug": "2026-12-10-gab-mendint-meta-protection-utilisateurs", "facts": [], "systems": [], "note": "Only an online-safety awareness campaign envisaged for early 2027; no digital-skills programme."}
+{"n": 125, "slug": "2026-12-29-gab-ecole-241-kids-competences-numeriques", "facts": [], "systems": [], "note": "A programme for pupils run by the NGO Ogooué Labs with corporate sponsors, not a government one."}
+{"n": 126, "slug": "2026-12-23-gab-gabonactu-ecole-241-kids-canal-ogooue-labs", "facts": [], "systems": [{"system": "École 241 Kids", "country_label": "Gabon", "class": "other", "platform": "", "owner": "Ogooué Labs", "tiers": ""}], "note": "A private programme backed by foundations and a bank, with no government part."}

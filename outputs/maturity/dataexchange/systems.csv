@@ -250,6 +250,7 @@ KEN,Enterprise Platform,Kenya,exchange,secure APIs,State Department for ICT and 
 KEN,Development Partners Management Information System (DPMIS),Kenya,other,,National Treasury,,2026-08-17-kenya-treasury-dpmis-development-partner-tracking
 KEN,KNPHI ERP,Kenya,other,,Kenya National Public Health Institute,,2026-07-27-kenya-moh-knphi-erp-addendum-cross-government-integration
 KEN,KNPHI LIMS,Kenya,other,,Kenya National Public Health Institute,,2026-07-27-kenya-moh-knphi-lims-addendum-interoperability-specifications
+KEN,Public Service Commission integration with IPRS and KNEC,KEN,other,,Public Service Commission,,2026-12-16-ken-psc-digital-verification-fake-certificates
 LBR,Service Bus (GREAT Project),Liberia,exchange,,"Government of Liberia (GREAT Project, World Bank financed)",,2025-11-06-liberia-great-project-implementation-status-results-report-seq3
 LBR,LITAS,Liberia,other,,,,2025-11-06-liberia-great-project-implementation-status-results-report-seq3
 LBR,e-Government procurement (e-GP) system,Liberia,other,,Public Procurement and Concessions Commission,,2025-11-06-liberia-great-project-implementation-status-results-report-seq3
@@ -525,6 +526,7 @@ SWZ,DHIS2,Eswatini,other,DHIS2,Ministry of Health HMIS unit,,2026-03-31-hmis-esw
 SWZ,OpenHIM Platform with FHIR-based health information exchange,Eswatini,other,OpenHIM,Ministry of Health (implemented by Jembi),,2026-01-30-disconnected-to-integrated-eswatini-healthcare-systems
 SWZ,ERS Digital Transformation Agenda data matching,Eswatini,other,,Eswatini Revenue Service,,2025-10-29-ers-intensifies-drive-close-tax-gap
 SWZ,Data Exchange System,Eswatini,exchange,,e-Government Unit,,2026-11-06-dpi-map-2026-11-12
+SWZ,interoperability bus,SWZ,exchange,,,,2026-12-28-swz-digital-funding-conditions
 SYC,NPCI International Payments Limited MoU with Central Bank of Seychelles,Seychelles,other,,Central Bank of Seychelles,,2026-06-28-statehouse-india-nine-agreements-npci-digital-payments
 SYC,National Addressing System (National Addressing Database Unit),Seychelles,other,,National Addressing Department,,2026-04-03-seychelles-national-addressing-system-bill-cabinet
 SYC,Digital Public Infrastructure buildout (incl. digital payments),Seychelles,other,,India (assistance) / Government of Seychelles,,2026-02-09-india-seychelles-sesel-joint-vision
@@ -664,6 +666,7 @@ ZMB,Government Service Bus,Zambia: e-GP being integrated with it,other,,,,2025-0
 ZMB,Government Service Bus,Zambia,exchange,,Government of Zambia,,2026-12-14-zema-goes-100-percent-digital-ahead-of-minister-s-deadline
 ZMB,Government Service Bus,Government Service Bus,exchange,,,,2026-03-26-zmb-zamgov-apps-on-google-play
 ZMB,Government Service Bus,Government Service Bus,exchange,government service bus,SMART Zambia,,2025-05-20-zmb-zamportal-transforming-service-delivery-boosting-revenue
+ZMB,Government Service Bus,ZAMPORTAL,other,,,,2026-12-30-zmb-zamportal-not-compromised-zcsa
 ZWE,Government Service Bus,Zimbabwe,exchange,,"Ministry of ICT, Postal and Courier Services",,2026-05-08-zwe-mavetera-enterprise-architecture-linkedin
 ZWE,Ndarama Enterprise Resource Planning system,Zimbabwe,other,,"Ministry of ICT, Postal and Courier Services",,2026-07-30-zimbabwe-ndarama-launch-ai-sovereignty-digital-gold
 ZWE,Government Service Bus,Government Service Bus,other,,"Ministry of ICT, Postal and Courier Services",,2026-05-11-zwe-government-orders-ministries-to-integrate-ict-systems

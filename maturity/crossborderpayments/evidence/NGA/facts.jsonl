@@ -282,3 +282,11 @@
 {"n": 1338, "slug": "2026-12-28-xinhua-booming-mobile-payments-africa", "facts": [{"sub_indicator": "crossborder", "aspect": "corridor", "value": "underway", "fact": "Xinhua reports that the Pan-African Payment and Settlement System is being extended by Ghana to mobile wallets along the Ghana-Nigeria corridor.", "as_of": "2026-12-28", "date_precision": "day", "system": "Pan-African Payment and Settlement System", "class": "crossborder"}], "systems": [{"system": "Pan-African Payment and Settlement System", "country_label": "Nigeria", "class": "crossborder", "platform": "", "owner": "", "tiers": ""}], "note": ""}
 {"n": 1339, "slug": "2026-12-27-nga-data-localisation-digital-realty-equinix-mtn-others-assure-cbn-of-read", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
 {"n": 1340, "slug": "2026-12-29-xaf-ghanaweb-afcfta-trade-finance-gap", "facts": [], "systems": [], "note": "Only one firm's FX and clearing service for importers and exporters; no mobile money or remittance corridor."}
+{"n": 1342, "slug": "2026-12-29-nga-ai-cyberattacks-banks-fintechs-losses", "facts": [], "systems": [], "note": "No cross-border payment channel is mentioned."}
+{"n": 1343, "slug": "2026-12-30-wellahealth-n500-health-insurance-profitable", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
+{"n": 1344, "slug": "2026-12-29-nga-data-black-market-identity-theft", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
+{"n": 1345, "slug": "2026-12-29-nga-verification-costs-financial-inclusion", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
+{"n": 1346, "slug": "2026-12-28-nga-2026-in-review-digital-economy", "facts": [], "systems": [], "note": "No cross-border payment channel is mentioned."}
+{"n": 1347, "slug": "2026-12-30-africa-d2d-connectivity-ambitions-accelerating", "facts": [], "systems": [], "note": "Nothing on cross-border payments."}
+{"n": 1348, "slug": "2026-12-30-africa-internet-subsea-cables-rest-of-world", "facts": [], "systems": [], "note": "Cable article; nothing on cross-border payments."}
+{"n": 1350, "slug": "2026-12-28-africa-startup-debt-boom", "facts": [], "systems": [], "note": "Nomba's cross-border corridors are mentioned without naming them or their countries."}

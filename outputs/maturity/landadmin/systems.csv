@@ -106,6 +106,7 @@ MLI,SIFGUF,Guichet unique du foncier,landmis,https://foncier.finances.ml,Minist�
 MOZ,SiGIT,Mozambique,landmis,ISO 19152 LADM-based back office with mobile and cloud apps,National Directorate of Land; lifecycle run by EXI Lda,,2021-08-04-moz-mdpi-land-fit-for-purpose-sigit
 MOZ,land information management system,Mozambique land offices,landmis,,land administration,,2024-05-28-moz-promoting-land-tenure-security-in-mozambique
 MRT,Lagoud,Mauritanie,landmis,online platform,Administration Générale des Domaines et du patrimoine de l'État,,2024-04-26-mrt-madar-enregistrement-contrats-plateforme-lagoud
+MRT,Laagoud,MRT,landmis,Khidmaty,"Ministry of Domains, State Property and Land Reform",,2026-12-30-mrt-laagoud-services-fonciers-khidmaty
 MUS,LAVIMS,Mauritius,landmis,"digital cadastral database, valuation, deeds registration",Ministry of Housing and Lands,,2018-01-01-mus-mhl-cadastre-unit-lavims
 MUS,Mauritius eRegistry System (MeRS),Mauritius,landmis,online platform with MauPASS login,Registrar-General's Department,,2026-01-01-mus-rgd-faqs-mers-registration-duty
 MWI,Land Information Management System (LIMS),Malawi,landmis,web-based,"Ministry of Lands, Housing and Urban Development",,2026-08-04-malawi-reviews-digital-land-workflows
@@ -158,6 +159,7 @@ TGO,DCCF land business application,Application métier of the Direction du Cadas
 TUN,ONPF IT system and cpf.gov.tn site,Tunisia,other,cpf.gov.tn,Office National de la Propriété Foncière,,2025-05-23-tun-mdeaf-transition-numerique-registre-foncier
 TUN,Tunisian Land Information System (TLIS),Tunisia,landmis,,Ministry of Equipment and Housing / OTC,,2023-11-14-tun-la-tunisie-va-enfin-se-doter-d-un-systeme-foncier-digitalise
 TUN,Geoportail cadastral,Cadastral geoportal,landmis,,Ministry of State Domains and Land Affairs,,2026-11-07-tun-terres-domaniales-11-000-hectares-mis-a-la-disposition-des-societes-co
+TUN,Tunisia Land Information System (TLIS),TLIS land information system,landmis,,Office de la topographie et du cadastre,,2026-12-30-tun-office-de-la-topographie-et-du-cadastre-ameliorer-la-performance-
 TZA,Land Administration and Registration Information System (LARIS),Zanzibar,landmis,,"Ministry of Lands and Housing Development, Zanzibar",,2026-08-03-laris-zanzibar-official-launch
 TZA,Land Registration and Information System (LARIS),Zanzibar,landmis,IGN FI,Zanzibar government,,2026-10-29-tza-zanzibar-to-link-identity-card-with-land-ownership-records-to-curb-dis
 TZA,ILMIS,Integrated Land Management Information System,landmis,,,,2025-10-14-tza-assessing-the-effectiveness-of-integrated-information-management-syste

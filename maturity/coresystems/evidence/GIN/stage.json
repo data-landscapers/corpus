@@ -7,14 +7,14 @@
       "finance": "",
       "revenue": "inuse",
       "payroll": "",
-      "renewed": "",
+      "renewed": "live",
       "architecture": "",
       "cap": "",
       "flags": "",
       "stage_sources": "",
-      "gaps": "No source found from 2023 or later says the government's financial management system is in use.",
-      "note": "Stage 4c 2026-12-17: Guinea's tax directorate said on 14 December 2026 that the SAFIG module and the e-Tax platform are in production (GIN-001), so the tax system is in use. Nothing says the financial management system is in use, so rung 1 is not met and no stage is set.",
-      "as_at": "2026-12-17"
+      "gaps": "No source found from 2023 or later says the government's financial management system or payroll system is in use.",
+      "note": "Safig 2 was reported complete and E-Tax generalised in December 2026 (GIN-002, GIN-003), so the tax system is in use and renewed. Nothing says the financial management system is in use, so rung 1 is not met and no stage is set.",
+      "as_at": "2026-12-31"
     }
   ]
 }

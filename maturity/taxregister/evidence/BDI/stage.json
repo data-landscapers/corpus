@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "taxpayers",
-      "stage": "3",
+      "stage": "4",
       "register": "inservice",
-      "shared": "",
+      "shared": "shared",
       "nationalid": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "BDI-001;BDI-002",
-      "gaps": "No source found since November 2023 says the taxpayer number is shared with business registration or customs.",
-      "note": "Rebuild: the OBR's e-KORI platform has taken all new registrations online since 4 August 2026 (BDI-002); nothing shows the number shared with business registration or customs, so 3 holds.",
-      "as_at": "2026-11-13"
+      "stage_sources": "BDI-002;BDI-006",
+      "gaps": "No source found since November 2023 says the taxpayer number is tied to the national ID.",
+      "note": "Online company registration on EasyBusiness issues the tax number (BDI-006) and the OBR's e-KORI register is in service (BDI-002), so 4; nothing ties the number to the national ID.",
+      "as_at": "2026-12-31"
     }
   ]
 }

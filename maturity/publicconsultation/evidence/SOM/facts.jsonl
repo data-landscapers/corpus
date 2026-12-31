@@ -35,3 +35,4 @@
 {"n": 195, "slug": "2026-12-20-som-central-bank-without-a-currency", "facts": [], "systems": [], "note": "No consultation on a digital law or policy is mentioned."}
 {"n": 197, "slug": "2026-10-01-2026-iiag-scorecard-somalia", "facts": [], "systems": [], "note": "Index scorecard: scores and ranks only, not recorded."}
 {"n": 203, "slug": "2026-12-29-som-sonna-internet-governance-forum", "facts": [], "systems": [], "note": "A national internet governance forum with no named law or policy put to it places nothing."}
+{"n": 204, "slug": "2026-12-30-som-nca-joint-government-industry-internet-plan", "facts": [], "systems": [{"system": "Somalia Internet Governance Forum", "country_label": "national IGF, 2026", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "A national internet governance forum with no named law or policy put to it."}

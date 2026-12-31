@@ -8,6 +8,7 @@ AGO,SILAC 2.0 (Sistema Integrado de Licenciamento da Actividade Comercial),Angol
 AGO,Central de Registo do Beneficiário Efectivo,Angola,business,,Ministry of Justice and Human Rights,national,2026-12-24-ago-central-registo-beneficiario-efectivo
 BDI,Easybusiness.bi,Burundi,business,,Burundi Development Agency (ADB),,2026-01-01-burundi-business-facilitation-project
 BDI,easybusiness.bi,Burundi,business,,Agence de Développement du Burundi,,2024-07-15-bdi-adb-procedure-creation-easybusiness
+BDI,EasyBusiness,Burundi,business,online one-stop window,Agence de Développement du Burundi,,2026-12-30-bdi-easybusiness-enregistrer-une-societe
 BEN,monentreprise.bj,Benin,business,,APIEx,,2020-03-04-ben-gouv-bj-facilites-creation-entreprise
 BEN,monentreprise.bj,Benin,business,www.monentreprise.bj,APIEx,,2024-01-01-ben-apiex-guide-pratique-formalisation
 BEN,service-public.bj,Benin,other,national public services portal,Government of Benin,,2026-11-02-ben-wadagni-simplification-services-administratifs
@@ -238,6 +239,8 @@ SEN,e-BCE,Senegal,business,,"APIX with Ministry of Justice, built with Orbus Dig
 SEN,E-BCE,Senegal,business,E-BCE,APIX,,2026-12-28-sen-senegal-limits-online-business-registration-pilot-to-dakar
 SEN,National register of enterprises and associations,Senegal,business,,National statistics agency,,2026-12-28-sen-senegal-limits-online-business-registration-pilot-to-dakar
 SEN,Registre du Commerce et du Crédit Mobilier (RCCM),Senegal,business,,Ministry of Justice,regional registries,2026-02-17-sen-senegal-scaling-up-beneficial-ownership-transparency-through-legal-ref
+SEN,e-BCE,e-BCE online business registration,business,,APIX,,2026-12-30-sen-apix-ebce-eagrement-platforms
+SEN,E-BCE,E-BCE online company creation,business,,APIX,,2026-12-29-sen-aps-apix-ebce-eagrement
 SLE,One-Stop Digital Business Service Platform,Sierra Leone,business,online business platform,National Investment Board,,2026-10-07-sle-ayvnews-nib-one-stop-digital-business-platform
 SLE,Online Business Registration System (OBRS),Sierra Leone,business,,Government of Sierra Leone; Multi GIS E-Services SL Ltd as BOT concessionaire,,2026-05-31-sle-sierraloaded-parliament-obrs-concession
 SLE,WanGov,Sierra Leone,other,mobile app,"Ministry of Communication, Technology and Innovation",,2025-02-04-sle-sierraloaded-wangov-app-launch

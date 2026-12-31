@@ -7,7 +7,7 @@ AGO,Sistema de facturação electrónica,AGT e-invoicing,other,,AGT,,2026-11-04-
 AGO,SME online border-visa application (sme.gov.ao),Angola,eservices,sme.gov.ao,Serviço de Migração e Estrangeiros,,2026-11-21-ago-visto-de-fronteira-em-angola-passa-a-ser-digital-no-sme-diario-94
 AGO,Janela Única de Prestação Não Presencial de Serviços Públicos,Angola,eservices,,Instituto de Modernização Administrativa,,2022-07-22-ago-decreto-presidencial-196-22-janela-unica-servicos-publicos-nao-presenciais
 AGO,SEPE – Electronic Public Services,Angola,eservices,sepe.gov.ao,Angolan State,,2026-12-08-un-e-government-survey-2026-member-states-questionnaires-2026-12-08
-AGO,SILAC 2.0,Angola,eservices,,,,2026-12-14-ago-modernizacao-estado-dignidade-cidadao-silac
+AGO,SILAC 2.0,AGO,eservices,,Ministry of Industry and Commerce and Instituto de Modernização Administrativa,,2026-12-14-angola-silac-2-online-licensing
 BDI,Chatbot WhatsApp OBR,Chatbot WhatsApp OBR,other,WhatsApp,OBR,,2026-09-01-bdi-l-obr-lance-officiellement-son-chatbot-whatsapp-l-assistance-fiscale-e
 BDI,Portail e-Gouv,Burundi,other,national e-government portal (tender),PAFEN / World Bank-financed,,2026-10-29-bdi-consulting-digitale-verwaltungsdienstleistungen-e-gov
 BDI,Portail e-Gouv,Burundi,eservices,,"PAFEN / SETIC, Ministry of Finance, Budget and the Digital Economy",,2026-10-20-bdi-wb-op00476457-pafen-portail-e-gouv-rfp
@@ -218,6 +218,7 @@ DZA,Ministry of Interior online services,Algeria,eservices,,Ministry of Interior
 DZA,Dzair Digital Services,national portal for government digital services,eservices,,High Commission for Digitalisation,,2026-12-29-dza-dzair-digital-services-support-line
 DZA,جبايتك,Jibayatik tax platform,other,,Tax administration,,2026-12-28-dz-oped-digital-sovereignty
 DZA,بريدي موب,BaridiMob app and Edahabia card,other,,,,2026-12-28-dz-oped-digital-sovereignty
+DZA,Remote biometric passport renewal,Remote renewal of biometric passports,eservices,,Ministry of Foreign Affairs,,2026-12-29-dza-diaspora-services-consulaires-numerisation
 EGY,Digital Egypt,EGY,other,,,,2026-10-12-egy-technotime-ehab-said-digital-transformation-beyond-services
 EGY,Digital Egypt (منصة مصر الرقمية),EGY,eservices,,Ministry of Communications and Information Technology,,2026-09-20-egy-alnahar-hendy-240-services-400-by-2030
 EGY,biometric electronic-verification (digital identity) system,Egypt,other,telecom operator smartphone apps,Ministry of Communications and Information Technology,national,2026-09-18-egy-elmydan-biometric-verification-digital-identity-launch
@@ -503,6 +504,7 @@ MDG,e-Courrier,e-Courrier,other,document platform,MESUPRES,,2026-12-18-mdg-e-cou
 MDG,diplome-technique.mg,MDG,eservices,web,Ministry of Technical Education and Vocational Training,,2026-12-24-mdg-diplomes-enseignement-technique-en-ligne
 MDG,Orinasa,Madagascar,eservices,online company creation and amendment,Economic Development Board of Madagascar,,2026-12-24-mdg-outil-orinasa-demarches-entreprises
 MDG,e-Courrier,MDG,other,,MESUPRES,,2026-12-22-mesupres-universite-anosy-e-courrier
+MDG,National Police online passport application platform,MDG,eservices,,Police nationale,,2026-12-30-mdg-demandes-passeport-en-ligne-reprennent
 MLI,Sigtas / E-Impot,Mali,other,DGI tax management system with teleservices module,Direction generale des impots,,2025-11-26-mali-dgi-recettes-electroniques
 MLI,SIF/GUF,Mali,eservices,,Primature,,2025-05-27-mli-apanews-quatre-plateformes-numeriques
 MLI,SYGOCE,Mali,other,,,,2025-05-27-mli-apanews-quatre-plateformes-numeriques
@@ -514,6 +516,7 @@ MLI,DGDC portail électronique des services aux usagers,DGDC portal,eservices,,D
 MLI,Sigi Dolo,Mali,eservices,,Direction générale des Transports,,2026-12-15-mli-sigi-dolo-vehicle-registration-app
 MLI,E-Impôt,Mali,other,,Direction Générale des Impôts,,2026-12-08-mli-extension-des-fonctionnalites-de-e-impot-au-paiement-des-impots-droits
 MLI,e-Vérif,e-Vérif,other,,Agence des technologies de l'information et de la communication,,2026-12-18-mli-e-verif-authenticite-documents
+MLI,DGDC online services portal (dgdc.gouv.ml),MLI,eservices,,Direction générale des Domaines et du Cadastre,,2026-12-30-mli-dgdc-portail-foncier-cadastral
 MOZ,Portal do Cidadão,Mozambique,eservices,national citizen portal,ATDI,national,2026-09-04-mozambique-atdi-portal-do-cidadao-launch
 MOZ,Portal do Cidadão,Mozambique,eservices,national citizen portal,ATDI,national,2026-09-04-mznews-mozambique-portal-cidadao-atdi
 MOZ,Portal do Cidadão,Mozambique,eservices,national citizen portal,ATDI,national,2026-09-03-atdi-portal-do-cidadao-mocambique
@@ -561,6 +564,10 @@ MRT,Khidmati,Mauritania,eservices,web,Ministry of Digital Transformation,,2026-1
 MRT,Khidmati,Khidmati national public services platform,eservices,,Ministry of Digital Transformation and Modernisation of the Administration,,2026-12-03-mrt-lancement-d-un-portail-numerique-dedie-au-secteur-du-travail-offrant-hu
 MRT,Khidmati,Mauritania,eservices,,Ministry of Digital Transformation and Modernisation of the Administration,,2026-12-02-mrt-khidmati-public-service-labour-portal-launch
 MRT,Diwan,ديوان (Diwan),other,,Ministry of Digital Transformation and Modernisation of Administration,communes,2026-12-09-mrt-kiffa-digital-space-ministry
+MRT,Khidmati,خِدماتي national public services portal,eservices,,Ministry of Digital Transformation and Administration Modernisation,,2026-12-30-mrt-plateforme-kitab-courrier-administratif
+MRT,Kitab,كتاب electronic administrative mail platform,other,,Ministry of Digital Transformation and Administration Modernisation,,2026-12-30-mrt-plateforme-kitab-courrier-administratif
+MRT,Khidmaty,MRT,eservices,,Ministry of Digital Transformation and Modernisation of the Administration,,2026-12-29-mrt-kitab-khidmaty-courrier-administratif
+MRT,Kitab,MRT,other,,Ministry of Digital Transformation and Modernisation of the Administration,,2026-12-29-mrt-kitab-khidmaty-courrier-administratif
 MUS,Corporate and Business Registration Department online services portal,Mauritius,eservices,companies.govmu.org,"Corporate and Business Registration Department, Ministry of Finance",national,2026-01-01-corporate-and-business-registration-department-online-services-portal
 MUS,MRA e-Services,Mauritius,eservices,mra.mu,Mauritius Revenue Authority,national,2025-01-01-simplified-vat-registration-mra-e-services
 MUS,InfoHighway,Mauritius,other,Service Oriented Architecture publish-and-subscribe platform at the Government Online Centre,"Ministry of Technology, Communication and Innovation",national,2024-01-01-infohighway-leaflet-v12
@@ -592,6 +599,7 @@ MUS,National Land Transport Authority online services,Maurice,eservices,,Nationa
 MUS,KOREK!,Mauritius,eservices,mobile app,Government of Mauritius,,2026-12-27-mus-bilan-ministere-tic-2026
 MUS,Electronic Scheme of Service (e-SoS),internal HR tool launched 28 September 2026,other,,Ministry of Public Service and Administrative Reforms,,2026-12-28-bilan-des-ministeres-raj-pentiah-des-outils-lances-des-reformes-encore
 MUS,Electronic Scheme of Service (e-SoS),Mauritius,other,,,,2026-09-30-mus-topfm-e-scheme-of-service-launch
+MUS,NLTA online declaration payments,MUS,eservices,,National Land Transport Authority,,2026-12-29-mus-nlta-online-declaration-payments
 MWI,Enterprise Service Bus,Malawi,other,,Department of e-Government,,2026-01-13-ict-sector-2025-implementation-woes-times
 MWI,National Registration and Identification System (NRIS),Malawi,other,,National Registration Bureau,,2026-07-13-mwi-undp-digital-innovation-egovernment-recognition
 MWI,Bomalathu,Malawi,eservices,locally hosted servers,Department of E-Government,,2026-07-07 Malawi integrates immigration e-services
@@ -607,6 +615,7 @@ MWI,e-Permit,e-Permit Public Portal,eservices,,Department of Immigration and Cit
 MWI,e-Permit Public Portal,Malawi,eservices,,Department of Immigration and Citizenship Services,,2026-12-02-mwi-malawi-immigration-systems-back-online-after-fibre-cable-failure
 MWI,Bomalathu eService Portal,Malawi,eservices,,,,2026-08-30-mwi-malawi-advances-digital-transformation-and-national-ai-strategy
 MWI,e-services portal,e-services portal,eservices,Bomalathu,government,,2026-03-24-mwi-digital-malawi-acceleration-project-dmap-stakeholder-engagement-worksh
+MWI,Migration Information and Data Analysis System,MWI,other,,Department of Immigration and Citizenship Services,,2026-12-29-mwi-passport-backlog-2027-immigration-systems
 NAM,Interoperability Platform (X-Road model),Namibia,other,X-Road,Office of the Prime Minister (DPSITM),,2024-10-01-namibia-eec-egovernment-consultancy-interoperability-framework
 NAM,Nam-X,Namibia,other,Cybernetica UXP,Office of the Prime Minister (DPSeGM),,2024-01-01-namibia-governmental-interoperability-framework-nam-x
 NAM,mySSC,Namibia,eservices,web portal and Self-Serve Point kiosks,Social Security Commission,,2025-06-05-nam-social-security-commission-enhances-efficiency-with-new-digital-platfo
@@ -633,6 +642,7 @@ NGA,PenCas,Nigeria,eservices,,National Pension Commission,,2026-12-02-nga-pencom
 NGA,Nigerian Design System,Nigerian Design System (NDS),other,,Federal Government of Nigeria,,2026-12-07-nga-nigerian-design-system-launch
 NGA,Automated .gov.ng Domain Name Registration Portal,NGA,other,,NITDA,,2026-12-07-nga-nitda-gov-ng-registration-portal
 NGA,Automated .gov.ng domain registration portal,NGA,other,,NITDA,,2026-12-11-nga-nitda-launches-automated-gov-ng-portal-to-strengthen-security-of-gover
+NGA,Government Service Portal,NGA,eservices,,government,,2026-12-28-nga-2026-in-review-digital-economy
 RWA,Irembo,Rwanda,eservices,online portal,Government of Rwanda with RwandaOnline Platform Ltd,national,2025-01-01-irembo-rwandan-government-e-service-portal
 RWA,Irembo,Rwanda,eservices,web and mobile,,,2026-09-04-internet-society-rwanda-digital-parenting-training-karongi
 RWA,IremboGov,IremboGov,eservices,,Irembo,,2025-05-27-gha-dial-adli-data-exchange-exemplars
@@ -716,6 +726,7 @@ SOM,SOFIA,Somalia,eservices,,Somali Civil Aviation Authority,,2026-11-27-som-som
 SOM,Halmeel (National Centre for Integrated Service Delivery),SOM,other,,,,2026-12-23-som-halmeel-online-services-plan
 SOM,Halmeel (National Centre for Integrated Service Delivery),SOM,other,,Office of the Prime Minister,,2026-12-23-som-halmeel-78-services-single-centre
 SOM,Digital passport applications,Somaliland,eservices,,Somaliland Immigration and Border Control,,2026-11-03-som-launching-innovation-sharing-insights-inspiring-tomorrows-leaders-soma
+SOM,Electronic Travel Authorisation (eTAS),Somalia,eservices,Empire Tech Solutions,Immigration and Citizenship Agency,,2026-12-28-som-evisa-charge-investigation
 SSD,NCA e-Services Platform,South Sudan,eservices,,National Communication Authority,,2026-02-13-nca-eservices-platform-revenue-onecitizendaily
 SSD,Business Registration Service (BRS),South Sudan,eservices,,Ministry of Justice and Constitutional Affairs,,2025-01-01-business-registration-service-south-sudan
 SSD,eServices.gov.ss,South Sudan,eservices,,,,2025-01-01-business-registration-service-south-sudan
@@ -802,6 +813,7 @@ TGO,GouvPay,Togo,other,,,,2026-12-23-tgo-virage-numerique-egdi-2026
 TGO,TOGOCHAM,Togo,eservices,online foreign-trade formalities platform,Chambre de commerce et d'industrie du Togo,,2026-12-03-tgo-techs-togocham-dematerialise-formalites-exportation
 TGO,BIOSECU-CRT,Togo,eservices,online facial-recognition proof-of-life,Caisse de Retraites du Togo,,2026-11-17-tgo-biosecu-crt-le-contr-le-de-vie-des-retrait-s-entre-dans-l-re-du-num-ri
 TGO,CCI-Togo MSME platforms (pme.ccit.tg),"business directory, export market tool and online management centre",other,,Chamber of Commerce and Industry of Togo,,2026-12-29-tgo-cci-three-digital-platforms-msmes
+TGO,"CCI-Togo platforms (pme.ccit.tg, market analysis, approved management centre)",TGO,other,https://pme.ccit.tg,CCI-Togo,,2026-12-30-tgo-cci-togo-lance-3-plateformes-numeriques-pour-soutenir-les-pme
 TUN,E-Bawaba,Tunisia,eservices,,,,2026-03-09-telecomreviewafrica-north-africa-digital-generation
 TUN,Madrassati,Tunisia,other,,Ministry of Education,primary,2023-12-01-tun-cnte-strategie-ministere-education-transformation-numerique
 TUN,EduservPlus,Tunisia,other,,Ministry of Education,preparatory and secondary,2023-12-01-tun-cnte-strategie-ministere-education-transformation-numerique

@@ -15,8 +15,6 @@ AGO,National Single Window for International Trade,Angola,customs,,,,2026-05-21-
 AGO,ASY5,Angola,customs,ASYCUDA,customs authorities,,2026-02-24-stp-asycuda-e-cplp-assinam-memorando-de-entendimento-para-reforcar-a-coope
 AGO,ASY5,Angola,customs,,,,2026-01-01-ago-art-8-angola-brazil-exchange
 AGO,Single Window for Foreign Trade (JUCE),Angola,customs,,,,2026-01-01-ago-art-8-angola-brazil-exchange
-AGO,ASYCUDA,Angola,customs,ASYCUDA,AGT,,2026-12-20-ago-agt-regista-emissao-de-184-milhoes-de-facturas-electronicas-em-angola
-AGO,ASY5,Angola,customs,ASYCUDA,AGT,,2026-12-20-ago-agt-regista-emissao-de-184-milhoes-de-facturas-electronicas-em-angola
 BDI,Guichet Unique Electronique (GUE),Burundi,customs,,Office Burundais des Recettes (OBR),national,2026-02-19-burundi-guichet-unique-importation-wearetech
 BDI,ASYCUDA,Burundi,customs,ASYCUDA World,Office Burundais des Recettes (OBR),national,2026-02-19-burundi-guichet-unique-importation-wearetech
 BDI,Systeme de Suivi et Inspection Electronique des Cargos,Burundi,other,,Office Burundais des Recettes,,2026-09-22-bdi-l-interfacage-des-systemes-de-suivi-electronique-des-cargos-pour-la-se
@@ -45,6 +43,7 @@ BEN,Customs Webb,Customs Webb,customs,,Direction générale des Douanes,,2026-11
 BEN,Guichet Unique du Commerce Extérieur (GUCE),GUCE,customs,,SEGUB (operator),,2026-11-28-ben-douanes-beninoises-des-reformes-au-service-de-la-competitivite
 BEN,Customs Webb,Bénin,customs,,,,2026-03-09-ben-note-de-deploiement-dapplication
 BEN,E-Release,Bénin,other,,GUCE Bénin,,2026-03-09-ben-note-de-deploiement-dapplication
+BEN,Customs Webb,Customs Webb,customs,,Benin Customs,,2026-12-29-nga-smart-border-management-pact-cameroon-benin
 BFA,Sydonia World,Burkina Faso,customs,ASYCUDA World,Direction generale des douanes,,2018-05-16-bfa-otr-togo-burkina-transit-interconnection
 BFA,Sydonia World,Burkina Faso,customs,ASYCUDA World,Direction generale des douanes,,2019-11-25-bfa-economistefaso-sydonia-world-online
 BFA,Sylvie 2,Burkina Faso,customs,,Direction generale des douanes / SOGESY,,2025-02-18-bfa-jumelages-sylvie-2-launch
@@ -55,6 +54,10 @@ BFA,SIGMAT,Burkina Faso,customs,,,,2025-01-15-ner-systemes-informatiques-douanie
 BFA,Interconnection of AES and Togo customs IT systems,BFA,customs,,Customs administrations of the AES states and Togo,,2025-10-03-mli-reunion-des-douanes-de-laes-et-du-togo-a-bamako-vers-une-interconnexio
 BFA,SYDONIA World,SYDONIA World,customs,ASYCUDA World,Direction générale des douanes,,2026-12-28-bfa-lefaso-cadres-des-douanes-digitalisation
 BFA,e-Douanes,e-Douanes,customs,,Direction générale des douanes,,2026-12-28-bfa-lefaso-cadres-des-douanes-digitalisation
+BFA,SYDONIA,SYDONIA,customs,,Direction générale des douanes,,2026-12-29-bfa-burkina-faso-la-premiere-conference-annuelle-des-cadres-des-douanes-de
+BFA,SYGICOD,SYGICOD,other,,Direction générale des douanes,,2026-12-29-bfa-burkina-faso-la-premiere-conference-annuelle-des-cadres-des-douanes-de
+BFA,e-CMC,e-CMC,other,,Direction générale des douanes,,2026-12-29-bfa-burkina-faso-la-premiere-conference-annuelle-des-cadres-des-douanes-de
+BFA,SIGMAT,SIGMAT,other,,,,2026-12-29-bfa-burkina-faso-la-premiere-conference-annuelle-des-cadres-des-douanes-de
 BWA,National Single Window,Botswana,customs,,BURS,"implementation commenced, expected December 2027",2024-02-05-bwa-dailynews-burs-ebilling-single-window
 BWA,Customs Management System (CMS),Botswana,customs,,Botswana Unified Revenue Service,"declaration processing, single window OGA module",2022-02-24-bwa-wco-burs-data-driven-customs
 BWA,Unique Consignment Reference (UCR) system,Botswana,other,,Botswana Unified Revenue Service,,2024-11-22-bwa-new-cargo-clearing-system-causes-botswana-border-backlog
@@ -124,6 +127,7 @@ CMR,Single Window for External Trade,Cameroon,customs,,,,2026-06-23-cmr-scanner-
 CMR,Guichet unique des opérations du commerce extérieur (GUCE),Cameroon,customs,,,,2026-12-08-cmr-dgi-liaisons-satellitaires-kfw
 CMR,CAMSIS,Cameroon,customs,,,,2026-05-19-tcd-tchad-cameroun-les-douanes-s-allient-pour-securiser-le-corridor-douala
 CMR,CAMCIS,Cameroun,customs,,,,2025-07-15-cmr-avis-a-manifestation-dinteret-n005-ami-mint-pcdn-ugp-2025-du-15-juille
+CMR,CAMCIS,CAMCIS,customs,,Cameroon Customs,,2026-12-29-nga-smart-border-management-pact-cameroon-benin
 COD,SYDONIA World,COD,customs,SYDONIA World,DGDA,,2026-09-17-cod-desknews-paluku-omc-dematerialisation-commerce-exterieur
 COD,Guichet unique intégral du commerce extérieur,COD,customs,,,,2026-09-17-cod-desknews-paluku-omc-dematerialisation-commerce-exterieur
 COD,SYDONIA World,COD,customs,SYDONIA World,DGDA,,2026-01-09-rdc-guce-dgda-transmission-electronique-obligatoire
@@ -517,6 +521,8 @@ NGA,SIGMAT,"interconnected transit goods management system, link with Benin laun
 NGA,Simplified Customs Advance Declaration System (SCADS),Nigeria,customs,,Nigeria Customs Service,,2026-12-23-nga-customs-scads-ecommerce-declaration
 NGA,B'Odogwu,Nigeria,other,,Nigeria Customs Service,,2026-12-23-nga-customs-scads-ecommerce-declaration
 NGA,National Single Window,"initiative to cut duplicative documentation and clearance delays, not yet implemented",other,,,,2026-12-28-us-nigeria-investment-partnership-must-deliver-beyond-promises
+NGA,B'Odogwu,B'Odogwu,customs,,Nigeria Customs Service,,2026-12-29-nga-smart-border-management-pact-cameroon-benin
+NGA,National Single Window,NGA,customs,,,,2026-12-28-nga-2026-in-review-digital-economy
 RWA,Rwanda Electronic Single Window System (Single Transaction Portal),Rwanda,customs,,Rwanda Revenue Authority,,2026-02-24-rra-customs-appeals-electronic-stp
 RWA,ASYCUDA World,Rwanda,customs,ASYCUDA,Rwanda Revenue Authority,,2024-12-12-rra-tax-ai-digitalization
 RWA,E-Tax,Rwanda,other,,Rwanda Revenue Authority,,2024-12-12-rra-tax-ai-digitalization
@@ -712,3 +718,4 @@ ZWE,Zimbabwe Electronic Single Window,Zimbabwe Electronic Single Window,customs,
 ZWE,Zimbabwe Electronic Single Window,ZESW,customs,,ZIMRA,,2025-04-08-zwe-government-goes-digital-at-ports-of-entry
 ZWE,eTIP,electronic Temporary Import Permit,other,,ZIMRA,,2025-04-08-zwe-government-goes-digital-at-ports-of-entry
 ZWE,ZIMRA/ZRA cross border clearance data exchange,ZIMRA/ZRA data exchange,other,,ZIMRA,,2023-12-11-zwe-zimra-zra-cross-border-clearance-data-exchange-public-notice-88
+ZWE,Online Border Management System,OBMS (immigration traveller clearance),other,,Department of Immigration,,2026-12-29-zwe-govt-embraces-digital-clearance-at-ports-of-entry

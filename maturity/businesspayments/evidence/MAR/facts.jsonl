@@ -99,3 +99,5 @@
 {"n": 349, "slug": "2026-12-27-xaf-sumsub-deepfake-fraud-african-markets", "facts": [], "systems": [], "note": "No e-procurement stated."}
 {"n": 350, "slug": "2026-12-27-development-banks-are-now-leading-african-startup-funding-rounds", "facts": [], "systems": [], "note": "No e-procurement is mentioned."}
 {"n": 352, "slug": "2026-12-27-maroc-etude-adoption-dirham-numerique", "facts": [], "systems": [], "note": "A study of intent to use a future e-dirham; no e-procurement."}
+{"n": 354, "slug": "2026-12-30-mar-e-dirham-cybersecurite-dgssi", "facts": [], "systems": [], "note": "Nothing on e-procurement."}
+{"n": 355, "slug": "2026-12-30-mar-sante-education-transition-numerique-dco-navigator", "facts": [{"sub_indicator": "business", "aspect": "system", "value": "inservice", "fact": "Le Matin reports that the Digital Cooperation Organization's Digital Economy Navigator 2026 counts the dematerialisation of public procurement among Morocco's achievements in digitising public services.", "as_of": "2026-12-30", "date_precision": "day", "system": "dématérialisation des marchés publics", "class": "procurement"}], "systems": [], "note": ""}

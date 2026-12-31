@@ -303,3 +303,8 @@
 {"n": 1128, "slug": "2026-10-08-nga-cac-strikes-off-500-000-entities-over-failure-to-disclose-beneficial-o", "facts": [], "systems": [], "note": "The CAC's AI verification is corporate-registry administration, not a tool in one of the study's sectors."}
 {"n": 1129, "slug": "2026-12-29-the-future-of-digital-payments-in-africa", "facts": [], "systems": [], "note": "No sectoral AI tool is mentioned."}
 {"n": 1130, "slug": "2026-12-29-xaf-habari-africa-ai-race-food-power-labs", "facts": [], "systems": [], "note": "Policymakers discussing AI in agriculture is not a tool under way."}
+{"n": 1132, "slug": "2026-12-29-nga-ai-cyberattacks-banks-fintechs-losses", "facts": [], "systems": [], "note": "No AI tool in a public sector system is mentioned."}
+{"n": 1133, "slug": "2026-12-30-nga-gha-adolescent-ai-safety-mil-mapping", "facts": [], "systems": [], "note": "No sectoral AI tool stated."}
+{"n": 1134, "slug": "2026-12-30-nga-sccwi-digital-skills-centre-upgrade", "facts": [], "systems": [], "note": "A charity's planned AI instruction; no public sector AI tool."}
+{"n": 1135, "slug": "2026-12-30-tinubu-obi-atiku-rival-visions-nigerian-tech", "facts": [], "systems": [], "note": "No AI tool in a public sector system is mentioned."}
+{"n": 1136, "slug": "2026-12-30-wellahealth-n500-health-insurance-profitable", "facts": [], "systems": [{"system": "Wellahealth AI tools", "country_label": "claims filing and patient message summaries by a private company", "class": "other", "platform": "", "owner": "Wellahealth", "tiers": ""}], "note": "A private company's AI use with no public body."}

@@ -236,7 +236,7 @@ The ICT agency and posts ministry launched digital-skills campaigns for young pe
 
 ### Chad: 2 Nascent
 
-A World Bank-financed project from 2024 plans digital-skills training for 40,000 people; a count of people trained has not been found.
+A government project ran digital-skills courses in several provinces in December 2026; no count of people it trained has been found.
 
 - The World Bank approved on 2024-09-25 the Chad Digital Transformation Project, which will strengthen the digital skills of the population and train about 40,000 beneficiaries directly, at least 25,000 of them women and girls ([source, 2024-09-25](https://www.worldbank.org/en/news/press-release/2024/09/25/world-bank-increases-access-to-broadband-connectivity-in-chad)).
 - UNHCR and the Government of Chad established the Iridimi Digital Learning Center, which with Arizona State University offers online training to refugees and host-community youth, with certified office tools and digital literacy training to follow ([source, 2025-10-27](https://www.unhcr.org/africa/news/press-releases/arizona-state-university-and-unhcr-offer-online-training-400-refugees-and)).

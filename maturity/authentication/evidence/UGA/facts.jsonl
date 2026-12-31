@@ -119,3 +119,5 @@
 {"n": 635, "slug": "2025-12-15-uga-why-registering-children-for-a-nin-early-matters-says-nira", "facts": [], "systems": [], "note": "Biometric capture and verification is mentioned only as part of child enrolment; no authentication service is stated."}
 {"n": 636, "slug": "2026-12-28-digital-public-infrastructure-is-india-s-quietest-export", "facts": [], "systems": [], "note": "No authentication service is stated."}
 {"n": 637, "slug": "2026-12-27-xaf-sumsub-deepfake-fraud-african-markets", "facts": [], "systems": [], "note": "No authentication service stated."}
+{"n": 644, "slug": "2026-12-29-uga-ucc-public-notice-airtel-sim-registration-suspension", "facts": [], "systems": [], "note": "The *197# check lists SIMs under a NIN; no service confirming who a person is is stated."}
+{"n": 645, "slug": "2026-12-30-uga-ucc-suspends-airtel-uganda-sim-card-registration-services", "facts": [], "systems": [], "note": "The *197# lookup of numbers registered to a NIN is not a service confirming who a person is."}

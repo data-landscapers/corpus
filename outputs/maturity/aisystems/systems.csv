@@ -7,7 +7,6 @@ AGO,Diska AI voice-agent platform,plataforma de agentes de voz,localai,,Diska AI
 AGO,Tech By Tech music AI model,AGO,localai,,Tech By Tech,,2026-05-17-ago-tech-by-tech-lanca-ep-humanos-digitais-e-demonstra-aplicacao-real-de-i
 AGO,nllb-umbundu-pt,NganaNLP,localai,Hugging Face,Robson Paulo,,2026-01-01-ago-nllb-200-fine-tuned-for-portuguese-umbundu-translation
 AGO,TECH-GEST,TECH-GEST,localai,,GGPEN,,2026-12-15-angola-space-programme-spotlight
-AGO,Observa+ Comercial,Angola,localai,,GGPEN,,2026-12-20-ago-minttics-infosidrive-observa-ping
 AGO,GO4AI,Angola,localai,GPU-as-a-Service marketplace,Angola Cables,,2026-07-10-ago-estaremos-presentes-no-fnia-forum-nacional-de-inteligencia-artificial
 BDI,AgriHyphen AI,Burundi,localai,app,Hyphen Tech,,2026-02-27-global-south-world-ai-app-burundian-farmers-crop-diseases
 BDI,Kirundi Open Speech & Text Dataset / nllb-kirundi-multi,Ijwi ry'Ikirundi AI,localai,"GitHub, Hugging Face",Ijwi ry'Ikirundi AI (volunteer community),,2026-09-28-bdi-ijwi-ry-ikirundi-ai-kirundi-dataset
@@ -37,6 +36,8 @@ BFA,national language model,national language model (Task Force),localai,,"Minis
 BFA,national AI model,national AI model (task force),localai,open-weight models,"Ministry of Digital Transition, Posts and Electronic Communications",,2026-12-16-bfa-modele-ia-locale-approche-frugale
 BFA,Guundi,Burkina Faso,other,mobile app with AI assistant,Olorum team,,2026-12-16-bfa-cybercriminalite-au-burkina-faso-guundi-lapplication-qui-veu
 BFA,SALDP,Burkina Faso,localai,,Sahal Tech Innovation Labs,,2026-12-03-bfa-pour-que-lia-parle-moore-et-dioula-sahal-tech-innovation-labs-lance-sa
+BFA,Kuilinga AI,Kuilinga AI,localai,Kuilinga OS,Young Burkinabè developers,,2026-12-30-bfa-burkina-faso-prodigieux-des-jeunes-lancent-kuilinga-os-un-systeme-dexp
+BFA,Burkinabe LLM,LLM burkinabè,localai,,,,2026-12-29-bfa-casem-83-percent-digital-workplan-2026
 BWA,Setswana AI,Botswana,localai,,Kitso Speaks and Glen Mokoka,,2025-02-07-bwa-speaks-mokoka-the-brains-behind-setswana-artificial-intelligence
 BWA,Uhuru,Botswana,localai,"WhatsApp, SMS, USSD, web app",Orion X,free; Pro,2025-07-23-bwa-how-uhuru-sets-to-resist-digital-imperialism
 BWA,Lesedi high-density computational facility,Botswana,localai,containerised computing on gas-fired power,Kala Data FZCO (operator) with Tlou Energy,,2025-03-11-bwa-agreement-for-data-centre-development-at-lesedi
@@ -271,6 +272,7 @@ GIN,Yewtin,Guinea,localai,yewtin.sindain.com,Sindain,,2026-11-27-gin-yewtin-est-
 GIN,WASCAL programme AI climate modelling,GIN,localai,,WASCAL at CSIG,,2026-06-10-gin-recherche-scientifique-dre-diaka-sidibe-evalue-l-etat-d-avancement-des
 GIN,CSIG high-performance computing centre (planned),GIN,other,supercomputer,CSIG,,2026-06-10-gin-recherche-scientifique-dre-diaka-sidibe-evalue-l-etat-d-avancement-des
 GIN,DataHub,Guinea,other,"national data platform for health, agriculture and education",Cite des Sciences et de l'Innovation de Guinee,,2026-05-25-gin-intelligence-artificielle-la-csig-accelere-sa-revolution-avec-le-recru
+GIN,Voice database in Guinean languages for AI,"recordings in Soussou, Pular, Kissi, Kpèlè, Toma, Mano and Malinké being collected",localai,,Orange Digital Center Ratoma,,2026-12-29-gin-orange-hackathon-langues-locales-donnees-vocales
 GMB,"Mandinka, Wolof and Fula language datasets",Gambian local language datasets,localai,LingoAI stack,Jokkolabs Banjul and LingoAI,,2026-05-24-gmb-lingoai-jokkolabs-local-language-datasets
 GMB,Mandinka-English machine translation model,The Gambia,localai,HuggingFace,Jollof Lab,,2026-04-10-gmb-jollof-lab-mandinka-translation-model
 GMB,CUBE AI Tutor,The Gambia,localai,,,pilot at three secondary schools,2026-11-10-gmb-gambia-to-gain-38m-gdp-boost-if-it-capitalises-on-ai-revolution
@@ -693,6 +695,7 @@ TZA,CultureSEEDS,IIT Madras Zanzibar (Tanzania),localai,,"SAAIL Lab, IIT Madras 
 TZA,Jamii LLM,Jamii LLM,localai,,,,2026-12-14-tza-jamii-llm-breaking-language-barriers-unlocking-opportunities
 TZA,NM-AIST and TMA HPC and GPU services,TZA,localai,HPC/GPU,NM-AIST; Tanzania Meteorological Authority,,2026-01-05-tza-discover-how-high-performance-computing-hpc-and-graphics-processing-un
 TZA,Jamii LLM,Tanzania,localai,,,,2026-12-28-tza-what-2026-taught-us-digital-future
+TZA,EDLENS AI,EDLENS AI,localai,,EDLENS AI,,2026-12-28-tza-how-ai-helps-tanga-teachers-spend-less-time-preparing-lessons
 UGA,openScopes AIDDiA,Uganda,localai,,Mbarara University of Science and Technology,,2026-09-23-zaf-uct-r101m-ai-microscopy-africa
 UGA,Sunflower,Uganda,localai,Alibaba Qwen 3,Ernest Mwebaze,,2026-08-07-asiae-chinese-open-source-ai-africa-developers
 UGA,Makerere AI Health Lab,Uganda,localai,,Makerere University,,2026-09-15-cipit-ai-east-africa-public-sector-regulatory-preparedness

@@ -16,3 +16,4 @@
 {"n": 75, "slug": "2026-12-05-xaf-mg-illusion-of-african-ai-sovereignty", "facts": [], "systems": [], "note": "No state-data goal, rule, hosting or contract term stated."}
 {"n": 77, "slug": "2026-01-01-caf-decouvrir-le-ministere", "facts": [], "systems": [], "note": "The document states nothing this study asks for CAF."}
 {"n": 79, "slug": "2026-12-18-xaf-data-landscapers-africa-data-centres-update", "facts": [], "systems": [], "note": "Nothing stated on state data control for the country."}
+{"n": 81, "slug": "2026-12-29-caf-centrafrique-jean-pierre-mara-denonce-les-failles-de-la-politique-nume", "facts": [], "systems": [{"system": ".cf country domain", "country_label": ".cf", "class": "other", "platform": "Dot CF", "owner": "SOCATEL (administrative); Centrafrique TLD B.V., Amsterdam (technical)", "tiers": ""}], "note": "Criticises foreign technical management of .cf and lack of national hosting; states nothing on a policy or law over state data."}

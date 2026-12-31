@@ -68,3 +68,5 @@ NGA,National Identification Number (NIN),Nigeria,relying,,National Identity Mana
 NGA,"Know Your Phone, Know The Owner","proposed NIN, IMEI and SIM ownership verification framework",other,,,,2026-12-24-nga-nccide-phone-theft-fake-websites
 NGA,Airport Passenger Verification System (V-Pass),Nigeria,relying,VERXID Technologies,Federal Airports Authority of Nigeria,,2026-12-25-nga-airport-v-pass-deadline-uncertainty
 NGA,PenCom pension system,Nigeria,relying,,National Pension Commission,,2026-07-11-nga-the-hidden-cost-of-poor-death-record-interoperability
+NGA,Virtual Passenger Authentication System (vPASS),NGA,relying,,Federal Airports Authority of Nigeria,,2026-12-30-nga-faan-vpass-mandatory-biometric-verification
+NGA,NIN-SIM linkage,NGA,relying,,,,2026-12-29-nga-data-black-market-identity-theft

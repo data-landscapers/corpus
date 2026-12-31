@@ -171,6 +171,7 @@ GHA,RevNet,RevNet revenue database,revenue,,private company (PPP with Cape Coast
 GHA,LUPMIS,Land Use and Planning Management Information System,land,"Map-Maker Pro, Quantum GIS",LUSPA,districts' digital local plans,2020-05-18-gha-the-operationalization-of-the-dlrev-software-for-improved-revenue-mobi
 GHA,Accra Metropolitan Assembly POS devices,Point of Sale devices,revenue,POS,Accra Metropolitan Assembly,all revenue collection in AMA since 2013,2020-05-18-gha-the-operationalization-of-the-dlrev-software-for-improved-revenue-mobi
 GHA,Unified Common Property Rate Platform,Ghana,revenue,,Ghana Revenue Authority with MMDAs,MMDAs,2026-02-10-gha-ghana-s-cashless-property-tax-lifts-revenue-exposes-weak-enforcement
+GHA,approved electronic property rate payment platforms,Ghana,web,,"Metropolitan, Municipal and District Assemblies",local,2026-12-29-gha-property-rate-cashless-2027
 GIN,SIGIF (Système Intégré de Gestion de l'Information Financière),SIGIF,accounts,"integrated administrative, budget, accounting and financial software, to be acquired","Ministry of Territorial Administration and Decentralisation, through PAGL2 (World Bank financed)",collectivités locales,2024-12-19-anafic-digitalisation-gestion-budgetaire-comptable-collectivites-locales
 GIN,"unnamed communal revenue digitalisation tool (Benin, Dogbo)",outil de digitalisation dans la gestion des recettes,revenue,,"presented by a former mayor of Dogbo, Benin; MATD officials attended","pilot in 13 urban communes of Conakry, Coyah and Kindia",2025-03-25-gin-guinee-vers-une-digitalisation-des-services-communaux-de-conakry-coyah
 GIN,REVIS,"Projet REVIS, Mamou",revenue,,Enabel project consortium,,2026-08-05-gin-projet-revis-la-digitalisation-au-service-des-ressources-locales-a-mam
@@ -448,6 +449,7 @@ SOM,ITAS,Integrated Tax Administration System,central,,Federal and Puntland tax 
 SOM,IFMIS (Garowe municipality),IFMIS Garowe 2020,revenue,,Garowe municipality,city,2024-10-08-som-challenges-of-automating-the-property-tax-system-in-garowe-city-puntla
 SOM,GIS property identification (Garowe),GIS Garowe 2020,survey,,Garowe municipality,city,2024-10-08-som-challenges-of-automating-the-property-tax-system-in-garowe-city-puntla
 SOM,AIMS and BIMS (Garowe),AIMS/BIMS Garowe 2015,revenue,,Garowe municipality,city,2024-10-08-som-challenges-of-automating-the-property-tax-system-in-garowe-city-puntla
+SOM,Unified budget management system for Federal Member States,to be launched 23 December 2026,accounts,,Office of the Accountant General,federal member states,2026-12-22-som-unified-budget-system-fms-audit-plan
 SSD,National e-Tax System,National e-Tax System,,,South Sudan Revenue Authority,"All government officials, departments and agencies; local governments not named",2026-03-13-manual-revenue-collection-banned-mandatory-etax
 SSD,SSRA E-Government Revenue Collection System,SSRA E-Government Revenue Collection System,,,South Sudan Revenue Authority,Government institutions; the order directed 15 ministries; local governments not named,2026-03-12-governance-cluster-presidential-order-35-etax
 SSD,Payroll software,payroll software,accounts,,,"Named among tools in place at states and local government institutions, no location given",2021-04-01-csps-undp-local-government-capacity-assessment
@@ -519,6 +521,7 @@ TZA,MUSE,Government Expenditure Management System,accounts,,,,2023-06-05-tza-how
 TZA,PlanRep,Planning and Reporting System,accounts,,PO-RALG,"local government to ward, village and street levels",2023-06-05-tza-how-usaid-ps3-project-increased-efficiency-in-govt-systems
 TZA,LGRCIS,Local Government Revenue Collection and Information System,revenue,,PO-RALG with participating LGAs,"8 project cities, then reported scaled to 185 mainland LGAs",2021-10-22-tza-implementation-completion-report-icr-review-tz-strategic-cities-projec
 TZA,digital property-tax and vehicle-parking revenue systems,Ilemela,revenue,,,,2026-10-28-tza-tanzanias-push-toward-paperless-public-services-hits-heights-in-six-do
+TZA,TAUSI,Tanzania,revenue,TAUSI,TAMISEMI,local government,2026-12-29-tza-govt-deploys-ai-to-improve-parking-fee-accuracy
 UGA,Instant TIN,Instant TIN,central,,Uganda Revenue Authority,national taxpayer registration linked to NIRA and URSB,2025-11-28-enhancing-taxpayer-registration-data-sharing-uganda
 UGA,EFRIS,Electronic Fiscal Receipting and Invoicing Solution,central,,Uganda Revenue Authority,national; since January 2021,2026-09-14-uga-eagle-ura-data-driven-tax-compliance-strategy
 UGA,TIN system (URA),Taxpayer Identification Number system,central,,Uganda Revenue Authority,national,2026-09-07-nilepost-ura-nin-replace-tin

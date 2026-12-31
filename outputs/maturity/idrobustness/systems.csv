@@ -88,6 +88,7 @@ BFA,identifiant unique électronique de la personne physique,Burkina Faso,idsyst
 BFA,Carte d'identité biométrique de l'Alliance des États du Sahel (CIB-AES),Burkina Faso,idsystem,,Office national d'identification (ONI),,2026-12-26-tuy-les-populations-de-bereba-fortement-mobilisees-pour-lenrolement-a
 BFA,WURI unique identifier,"identifiant unique, projet WURI",idsystem,,,,2026-12-27-bfa-gao-enrolement-identifiant-unique
 BFA,Carte d'identité biométrique de l'Alliance des États du Sahel,carte d'identité biométrique AES,idsystem,,Office national d'identification,,2026-12-26-bfa-boulkiemde-1200-enroles-cib-aes
+BFA,fID,système fID / Identifiant unique,idsystem,,,,2026-12-29-bfa-casem-83-percent-digital-workplan-2026
 BWA,Omang,Botswana,idsystem,,Ministry of Labour and Home Affairs,,2026-08-26-bwa-omang-fake-documents-cartel
 BWA,Omang,Botswana,idsystem,,Ministry of Labour and Home Affairs,,2026-07-29-botswana-national-id-replacement-delays
 BWA,Electronic National Identification System (Biometric Omang),Botswana,idsystem,,Ministry of Labour and Home Affairs,,2026-04-01-bwa-2026-0400-12061
@@ -106,6 +107,7 @@ CAF,CNI (national ID card),CAF,idsystem,,,,2024-10-08 Central African Republic i
 CAF,Carte nationale d'identite (CNI),Central African Republic,idsystem,,,"produced by Al Madina; enrolment at police station, cards printed in Bangui",2023-10-07 Centrafrique - la delivrance de la carte nationale d'identite facilitee pour les habitants de Bossangoa
 CAF,Carte nationale d'identité,Central African Republic,idsystem,,Ministry of Public Security,,2026-08-01-caf-bria-une-operation-speciale-permet-aux-habitants-de-la-haute-kotto-d-o
 CAF,carte nationale d'identité,Central African Republic,idsystem,,"Almadina (Lebanese company, card producer)",,2025-06-03-caf-centrafrique-les-cartes-nationales-didentite-un-calvaire-pour-les-cito
+CAF,carte nationale d'identite,CAF,idsystem,,,,2026-12-30-caf-centrafrique-le-ministre-evariste-ngamana-finance-5-000-cartes-d-ident
 CIV,RNPP / NNI,Côte d'Ivoire,idsystem,,ONECI,,2026-07-30-cote-divoire-digital-identity-connected-not-identified
 CIV,ONECI identification system,Cote d'Ivoire,idsystem,,ONECI,,2026-05-13-id4africa-2026-oneci-identification-numerique-linfodrome
 CIV,Registre national des personnes physiques (RNPP),Cote d'Ivoire,idsystem,,ONECI,,2026-10-05-civ-aip-parae-confiance-services-publics-numeriques
@@ -193,6 +195,7 @@ COD,Fichier général de la population,DR Congo,idsystem,,Office national d'iden
 COD,national ID card (ONIP),DR Congo,idsystem,Margins ID Group,ONIP,,2026-12-21-biometricupdate-drc-resumes-national-id-enrolment
 COD,RDCPASS,COD,idsystem,mobile app,Ministry of Digital Economy,,2026-01-01-cod-rdcpass
 COD,Fichier général de la population,Fichier général de la population,idsystem,,ONIP,,2026-12-28-cod-fichier-general-population-onip-ceni
+COD,Fichier general de la population,COD,idsystem,,ONIP,,2026-12-29-cod-l-onip-et-la-ceni-mutualisent-leur-expertise-pour-la-constitution-du-f
 COG,Carte nationale d'identite informatisee et securisee,COG,idsystem,,Ministry of Interior,,2024-11-21-decret-2024-2692-carte-nationale-identite-informatisee
 COG,passeport biometrique / titre de voyage de refugie (decret 2020-601),COG,other,,Ministry of Foreign Affairs,,2026-02-07-aci-remise-passeports-biometriques-aux-refugies
 COG,Numéro d'Identification Unique (NIU),Congo,idsystem,,Ministère des Finances,,2025-10-23 Congo relaunches NIU biometric unique-ID card production
@@ -498,6 +501,7 @@ LBY,National number system,Libya,idsystem,,Civil Registry Authority,,2026-12-21-
 LBY,منظومة الرقم الوطني (national number system),Libya,idsystem,,Civil Status Authority,,2025-02-10-lby-social-affairs-ministry-civil-status-data-linkage
 LBY,National number system,National number (al-raqm al-watani),idsystem,,,,2026-12-27-lby-population-figure-controversy
 LBY,National ID Number,Libya,idsystem,,,,2025-01-29-lby-two-libyans-and-five-expatriates-detained-for-deliberately-falsifying
+LBY,National number,الرقم الوطني,idsystem,,,,2026-12-28-lby-9
 LSO,National identity management system (National Identity and Civil Registry),Lesotho,idsystem,,Ministry of Home Affairs,,2026-06-29-lesotho-home-affairs-digital-id-modernization
 LSO,Digital/service identification system,Lesotho,idsystem,,MICSTI,,2026-03-25-lesotho-digital-service-id-pilot-govls
 LSO,integrated national digital ID,Lesotho,idsystem,MOSIP,MICSTI,,2026-03-03-lesotho-unicef-mosip-national-id-biometricupdate
@@ -586,6 +590,7 @@ MRT,Registre biométrique national (ANRPTS),MRT,other,,Agence Nationale du Regis
 MRT,Houwiyeti,MRT,idsystem,mobile app,ANRPTS,,2024-01-03-mrt-houwiyeti-app-civil-status-extracts-launch
 MRT,National population register (السجل الوطني للسكان),Mauritania,idsystem,,,,2026-10-12-mrt-former-interior-minister-population-register-over-95-percent
 MRT,National Identification Number (NNI),NNI,idsystem,,,,2026-11-01-mrt-economic-inclusion-in-mauritania
+MRT,Carte d'identité nationale,National identity card,idsystem,,ANRPTS,,2026-12-30-mrt-anrpts-registre-population-extraits-numeriques
 MUS,MNIC 3.0,Mauritius,idsystem,,Mauritius National Identity Card Unit,,2024-02-19-mauritius-national-identity-card-unit
 MUS,MauPass,Mauritius,other,,,,2024-02-19-mauritius-national-identity-card-unit
 MUS,MauSign,Mauritius,other,,,,2024-02-19-mauritius-national-identity-card-unit
@@ -730,6 +735,7 @@ NGA,National Identity Management System (NIMS),Nigeria,idsystem,,National Identi
 NGA,ECOWAS National Biometric Identity Card,ENBIC,other,,Nigeria Immigration Service,,2026-04-26-nga-nis-service-level-agreement-enbic-fee
 NGA,National Identification Number (NIN),NIN,idsystem,,NIMC,,2025-12-24-nga-nin-cac-numbers-to-serve-as-tin-from-2026-says-firs
 NGA,National Identification Number (NIN),NIN,idsystem,,NIMC,,2026-05-18-nga-nrs-introduces-unified-tax-id-system-for-all-taxable-persons-in-nigeri
+NGA,National Identification Number,NGA,idsystem,,,,2026-12-29-nga-data-black-market-identity-theft
 RWA,National digital ID,Rwanda,idsystem,,NIDA,,2026-06-09-accelerates-biometric-enrollment-biometricupdate
 RWA,Single Digital ID (SDID),Rwanda,idsystem,,,,2026-05-26-new-digital-id-you-control-everything-ktpress
 RWA,Single Digital ID (SDID),Rwanda,idsystem,,National Identification Agency (NIDA),"SDIN, token, SDID card",2026-03-26-govt-sets-2027-deadline-digital-id-newtimes
@@ -751,6 +757,7 @@ RWA,Single Digital ID,Single Digital ID,idsystem,,NIDA,,2026-11-17-rwa-digital-i
 RWA,Indangamuntu (national ID),Rwanda,idsystem,,NIDA,,2025-08-20-rwa-indangamuntu-zikoranabuhanga-abasaga-ibihumbi-20-bamaze-kugaragaraho-a
 RWA,National Digital Identity System,Rwanda,idsystem,,government,,2026-12-21-risa-rwa-pki-upgrade-procurement
 RWA,Digital ID,Rwanda,idsystem,IremboGov,,,2026-12-27-rwa-irembogov-status-incidents
+RWA,Single Digital Identity (SDID),Rwanda,idsystem,,,,2026-12-29-rwa-risa-biometric-verification-endpoints-rfb
 SDN,SudaPass,Sudan,idsystem,,Ministry of Digital Transformation and Communications,,2026-09-26-sdn-suna-omdurman-bank-sudapass-ekyc
 SDN,SudaPass,SDN,idsystem,,Ministry of Communications and Digital Transformation,,2026-08-23-sudantribune-bank-of-sudan-sudapass-data-update
 SDN,SUDAPASS,Sudan,idsystem,,Ministry of Communications and Digital Transformation,,2026-08-19-sudantribune-sudapass-digital-bank-data-update-launch
@@ -798,6 +805,7 @@ SEN,identité numérique universelle,identité numérique universelle,idsystem,,
 SEN,Identité Numérique Nationale (INN / SenIN),Senegal,idsystem,,Ministère des Télécommunications et du Numérique,,2026-12-15-sen-identite-numerique-projet-pilote
 SEN,identité numérique,Senegal,idsystem,,State,,2026-12-18-senegal-pm-gouvnum-digital-identity
 SEN,SenIN,Senegal,idsystem,MOSIP,,,2026-12-17-senegal-integrated-digital-public-services-2027
+SEN,national ID card,Senegal,idsystem,,,,2026-12-29-attackers-went-around-national-digital-id-2026
 SLE,National Biometric Identity Management System / NIN,Sierra Leone,idsystem,,NCRA,,2026-08-07-ncra-chief-urges-identity-first-approach-to-sierra-leones-digital-public-infrastructure
 SLE,national ID system,Sierra Leone,idsystem,MOSIP,,,2026-08-06-sierra-leone-consults-private-sector-on-trusted-digital-id-framework
 SLE,Sierra Leone digital identity platform,Sierra Leone,idsystem,Sign / Bhutan NDI open-source framework,"Ministry of Communication, Technology and Innovation",,"2026-07-08 Sierra Leone partners with Bhutan, Sign on digital identity platform"
@@ -821,6 +829,7 @@ SLE,ECOWAS National Biometric Identity Card (ENBIC),Sierra Leone,idsystem,,,,202
 SLE,ECOWAS National Biometric Identity Card (ENBIC),Sierra Leone,idsystem,,,,2026-12-15-xwa-ecowas-biometric-id-travel-document-liberia
 SLE,National Identity Card (NIN),Sierra Leone,idsystem,,,,2024-10-01-sle-sierra-leone-general-debate-statement-75th-excom
 SLE,ENBIC,Carte nationale d'identité biométrique communautaire,idsystem,,,,2026-12-14-civ-cedeao-fin-passeport-cartes-enbic
+SLE,national ID,SLE,idsystem,MOSIP,National Civil Registration Authority,,2026-12-30-sierra-leone-digital-farmer-registry-national-id
 SOM,Somalia national ID,Somalia,idsystem,,NIRA,,2026-08-25-somalia-eaqoonsi-digital-id-adoption-biometricupdate
 SOM,National ID (NIN),Somalia,idsystem,,NIRA,,2025-05-08-somalia-dpi-tools-hubiye-eaqoonsi-cds
 SOM,eAqoonsi,Somalia,other,mobile app,NIRA,,2025-05-08-somalia-dpi-tools-hubiye-eaqoonsi-cds

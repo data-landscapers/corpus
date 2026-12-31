@@ -108,3 +108,4 @@
 {"n": 293, "slug": "2026-12-29-dza-china-ambassador-partnership-digital-governance", "facts": [], "systems": [], "note": "A completed National Digital Services Centre is named with no AI use."}
 {"n": 294, "slug": "2026-12-29-tun-hammamet-summit-data-protection-strategies", "facts": [], "systems": [], "note": "No government body is said to be using, piloting or tendering AI."}
 {"n": 295, "slug": "2026-12-28-dz-oped-digital-sovereignty", "facts": [], "systems": [], "note": "No AI system in public administration is mentioned."}
+{"n": 296, "slug": "2026-12-29-dza-diaspora-services-consulaires-numerisation", "facts": [], "systems": [{"system": "Consular services chatbot", "country_label": "Chatbot for nationals abroad", "class": "other", "platform": "", "owner": "Ministry of Foreign Affairs", "tiers": ""}], "note": "A consular information chatbot launch is mentioned; the document does not say it uses AI."}

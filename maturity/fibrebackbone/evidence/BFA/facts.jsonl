@@ -22,3 +22,4 @@
 {"n": 84, "slug": "2025-07-11-bfa-burkina-faso-pres-de-5-9-milliards-f-cfa-de-marches-publics-autorises", "facts": [], "systems": [], "note": "Government authorised procurement funds for the national backbone; no contract awarded or works begun stated."}
 {"n": 86, "slug": "2026-10-01-2026-iiag-scorecard-burkina-faso", "facts": [], "systems": [], "note": "Infrastructure appears only as index scores; no fibre stated"}
 {"n": 87, "slug": "2026-12-29-xwa-sikafinance-mobile-money-uemoa-inclusion-financiere", "facts": [], "systems": [], "note": "Nothing on a national fibre backbone."}
+{"n": 88, "slug": "2026-12-29-bfa-casem-83-percent-digital-workplan-2026", "facts": [], "systems": [{"system": "RESINA", "country_label": "Réseau informatique national de l'administration", "class": "other", "platform": "", "owner": "State", "tiers": ""}], "note": "Only upgrades to the administration's network are reported, not a national fibre backbone."}

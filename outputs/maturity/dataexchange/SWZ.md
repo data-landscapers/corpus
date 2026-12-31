@@ -2,7 +2,7 @@
 
 ## National data exchange system
 
-**Exchange platform built and in service.** [UCL's Institute for Innovation and Public Purpose lists Eswatini's data exchange system as planned or piloted in its DPI Map](<https://dpimap.org/data/>). [The map names the e-Government Unit as the body that owns the system](<https://dpimap.org/data/>). [The map last checked the entry on 1 October 2024](<https://dpimap.org/data/>).
+**Exchange platform built and in service.** [UCL's Institute for Innovation and Public Purpose lists Eswatini's data exchange system as planned or piloted in its DPI Map](<https://dpimap.org/data/>). [The map names the e-Government Unit as the body that owns the system](<https://dpimap.org/data/>). [The map last checked the entry on 1 October 2024](<https://dpimap.org/data/>). In December 2026 the ICT ministry presented a design for the US$65 million Digital Eswatini Project that [includes an interoperability bus](<https://www.finguardmagazine.com/technology/eswatini-faces-strict-conditions-to-unlock-us65-million-digital-funding/>).
 
 **Many systems connected.** No source found since October 2023 counts ten or more institutions or systems connected. The nearest fact found: [the DPI Map lists the data exchange system as planned or piloted, as checked in October 2024](<https://dpimap.org/data/>).
 

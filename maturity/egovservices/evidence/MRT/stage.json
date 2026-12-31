@@ -10,9 +10,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "MRT-007;MRT-003",
-      "gaps": "No source found says one national portal carries several ministries' services with shared sign-in, or gives users or transactions through it.",
-      "note": "A Mauritanian official put transactional online services at about forty in October 2026 (MRT-007), so ten or more are online and the rung is 3. No single gateway with shared sign-in is on record.",
-      "as_at": "2026-11-01"
+      "gaps": "No source found says the Khidmaty account is a shared sign-in or takes the national ID across several ministries' services, or gives users or transactions through the portal.",
+      "note": "A Mauritanian official put transactional online services at about forty in October 2026 (MRT-007), so the rung is 3. Khidmaty showed several ministries' services behind a login in December 2026 (MRT-021), but a portal's own registration is not a shared account, so not 4.",
+      "as_at": "2026-12-31"
     }
   ]
 }

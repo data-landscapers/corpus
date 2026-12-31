@@ -6,13 +6,13 @@
       "stage": "3",
       "register": "inservice",
       "national": "",
-      "online": "",
+      "online": "online",
       "cap": "",
       "flags": "",
       "stage_sources": "MRT-005;MRT-006",
       "gaps": "No source found since October 2023 says the digital land register covers the whole country.",
-      "note": "The domains administration registers contracts digitally on Lagoud, and secured land documents are open to citizens in Nouakchott first. The minister said in August 2026 there is no integrated cadastral system yet.",
-      "as_at": "2026-11-11"
+      "note": "The domains administration registers contracts digitally, and property information and procedures were online through Laagoud in December 2026 (MRT-009). The services are not yet in all wilayas, so national coverage is not shown and the cell stays at 3.",
+      "as_at": "2026-12-31"
     }
   ]
 }

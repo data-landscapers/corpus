@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "census",
-      "stage": "3",
+      "stage": "4",
       "census": "taken",
-      "results": "",
+      "results": "final",
       "survey": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "COG-002;COG-001",
-      "gaps": "No source found reports preliminary or final results of the census published.",
-      "note": "The RGPH-5 was counted in December 2023 (COG-002) and its data were being validated in November 2025, so stage 3. No preliminary or final results are reported published, so not 4.",
-      "as_at": "2026-11-09"
+      "stage_sources": "COG-007;COG-002;COG-001",
+      "gaps": "No source found reports results of a national household survey published since October 2023.",
+      "note": "The Prime Minister published the final thematic results of the RGPH-5 on 10 November 2026 (COG-007), so 4. The latest household survey with results found is from 2014-2015, so not 5.",
+      "as_at": "2026-12-31"
     }
   ]
 }

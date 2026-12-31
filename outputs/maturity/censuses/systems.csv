@@ -13,6 +13,10 @@ AGO,Inquérito de Indicadores Múltiplos e de Saúde 2015-16,IIMS 2015-16,survey
 AGO,Integrated household survey (IHS) 2008/09,IHS 2008/09,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 AGO,Business Census (REMPE),REMPE,other,,INE,,2026-09-25-ago-implementation-status-results-report-angola-strengthening-statistical
 AGO,RGPH 2024,RGPH 2024,census,,Instituto Nacional de Estatistica,,2024-01-17-ago-ia-reuniao-plenaria-extraordinaria-do-conselho-nacional-de-estatistica
+AGO,Recenseamento Geral da População e Habitação (RGPH),RGPH 2024,census,,,,2025-11-29-ago-inquerito-ao-emprego-em-angola-iea-iii-trimestre-2025
+AGO,Inquérito ao Emprego em Angola (IEA),IEA III Trimestre 2025,survey,,Instituto Nacional de Estatística,,2025-11-29-ago-inquerito-ao-emprego-em-angola-iea-iii-trimestre-2025
+AGO,Inquérito ao Emprego em Angola,IEA Q2 2025,census,,INE,,2025-08-15-ago-ine-apresenta-resultados-do-inquerito-ao-emprego-ii-trimestre-de-2025
+AGO,Censo Geral da População e Habitação 2024,Censo 2024,census,,INE,,2024-05-05-ago-censo2024-processo-cartografico-concluido-em-98-por-cento
 BDI,RGPHAE 2024,RGPHAE 2024,census,digital enumeration,INSBU,,2026-08-28-bdi-gnq-cooperation-sud-sud-recensement-numerique
 BDI,RGPHAE 2024,RGPHAE 2024,census,,INSBU,,2025-03-27-bdi-insbu-rgphae-2024-tableaux-resultats
 BDI,RGPHAE 2024,RGPHAE 2024,census,,Bureau Central du Recensement / INSBU,,2025-03-27-burundi-decret-100-032-resultats-preliminaires-rgphae-2024
@@ -32,6 +36,7 @@ BDI,Troisième Enquête Démographique et de Santé 2016-2017,EDS III 2016-17,su
 BDI,Core Welfare Indicator Questionnaire Survey (CWIQ) 2014,CWIQ 2014,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 BDI,Population census 2008,Census 2008,census,,,,2025-12-09-statistical-performance-indicators-2026-11-10
 BDI,recensement general de la population,RGPH 2024,census,,,,2026-03-04-bdi-moderniser-l-identite-le-grand-retard-burundais
+BDI,"Recensement Général de la Population, de l'Habitat, de l'Agriculture et de l'Elevage",RGPHAE 2024,census,CAPI,Government of Burundi,,2024-08-22-bdi-un-grand-pas-vers-le-numerique-pour-le-denombrement-principal-au-burun
 BEN,Recensement National de l'Agriculture (RNA),RNA Benin,other,,FAO/Benin,,2026-08-31-iati-xm-dac-41301-762022-benin-agricultural-census
 BEN,EHCVM,EHCVM 2021-2022,survey,,INStaD,national,2026-01-22-instad-bj-ehcvm2-indicateurs
 BEN,RGPH4,RGPH4 2013,census,,INSAE,national,2015-06-01-instad-bj-rgph4-resultats-definitifs
@@ -58,6 +63,8 @@ BFA,Enquête Démographique et de Santé 2021,EDS 2021,survey,,,,2026-10-08-worl
 BFA,Core Welfare Indicator Questionnaire Survey (CWIQ) 2014,CWIQ 2014,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 BFA,Population census,Population census 2019,census,,INSD,,2025-05-28-tcd-improving-access-to-quality-data-in-fragility-and-conflict-contexts-th
 BFA,Étude pour une meilleure estimation de la production artisanale d'or,Artisanal gold production study 2026,other,,INSD,,2026-12-07-bfa-artisanal-gold-production-study-data-gap
+BFA,6e Recensement général de la population et de l'habitation,"6th RGPH, planned 2029",census,,INSD,,2025-03-25-bfa-sixieme-recensement-general-de-la-population-et-de-lhabitation-un-atel
+BFA,Enquête nationale semestrielle sur l'emploi,ENES 2024,census,,INSD,,2025-04-10-bfa-dynamique-du-marche-de-lemploi-au-burkina-faso-linsd-revele-les-result
 BWA,BMTHS 2024/25,BMTHS 2024/25,survey,,Statistics Botswana,,2026-03-01-bmths-2024-25-labour-force-preliminary-stats-brief
 BWA,BMTHS 2015/16,BMTHS 2015/16,survey,,Statistics Botswana,,2026-03-01-bmths-2024-25-labour-force-preliminary-stats-brief
 BWA,PHC 2022,PHC 2022,census,,Statistics Botswana,,2026-03-01-bmths-2024-25-labour-force-preliminary-stats-brief
@@ -95,6 +102,8 @@ CAF,RGPH-4,RGPH-4,census,,ICASEES,,2026-12-09-xca-icasees-atelier-odp2-sdmx-cema
 CAF,RGPH-4,RGPH-4 2025-2026,census,CAPI tablet collection,ICASEES,national,2026-12-12-caf-rgph4-resultats-6-millions-icasees
 CAF,RGPH-4,RGPH-4 2026,census,,ICASEES,,2026-02-07-caf-icasees-mission-de-revue-de-la-banque-mondiale-a-bangui
 CAF,EHCVM2,EHCVM2 2026,census,,ICASEES,,2026-02-07-caf-icasees-mission-de-revue-de-la-banque-mondiale-a-bangui
+CAF,Recensement Général de la Population et de l'Habitation,RGPH-4 2025-2026,census,,ICASEES,,2026-04-24-caf-icasees-point-de-presse-triomphal-sur-le-succes-du-rgph-4-et-le-lancem
+CAF,RGPH-4,RGPH-4 2025,census,,ICASEES,,2025-08-01-caf-rgph-4-3e-reunion-du-comite-technique-intersectoriel-vers-une-meilleur
 CIV,MICS 2026,MICS 2026,survey,,ANStat with UNICEF,,2026-05-11-cote-divoire-mics-2026-phase-nationale-collecte-anstat-unicef
 CIV,MICS 2026,MICS 2026,survey,,ANStat with UNICEF,,2026-05-11-unicef-civ-2026-mics-2026-equipment
 CIV,RGEE-CI,RGEE-CI 2025,other,,ANStat,,2025-06-07-recensement-general-entreprises-etablissements-rgee-ci
@@ -127,6 +136,7 @@ CMR,Population census 2005,Census 2005,census,,,,2025-12-09-statistical-performa
 CMR,ECAM5 2021-2022,ECAM5 2021-2022,census,,Institut National de la Statistique,,2024-04-30-cmr-resultats-de-la-5eme-enquete-camerounaise-aupres-des-menages-ecam5-com
 CMR,4th General Population and Housing Census,4th General Population and Housing Census 2026,census,,,,2026-10-08-cmr-protection-factsheet-unhcr-cameroon-multi-country-office-mco-jan-aug-2
 CMR,RGPH-4,RGPH-4 (collection planned 2026),census,,,,2025-11-14-cmr-systeme-dinformation-statistique-le-cameroun-franchit-le-cap-de-la-mod
+CMR,4e Recensement général de la population et de l'habitat (RGPH),"4th RGPH, enumeration 2026",census,,,,2026-09-25-cmr-recensement-general-de-la-population-le-bilan-de-la-premiere-phase
 COD,RGPH-2,RGPH-2 2026,census,,"Institut national de la statistique, Bureau central de recensement; Ministry of Plan",,2026-10-01-cod-recensement-identification-et-enrolement-en-rdc-ce-quil-faut
 COD,RGPH-2,RGPH-2 2026,census,,"Institut national de la statistique, Bureau central de recensement; Ministry of Plan",,2026-09-01-cod-cartographie-recensement-numerique-okapi
 COD,RGPH-2,RGPH-2 2026,census,,"Institut national de la statistique, Bureau central de recensement; Ministry of Plan",,2026-07-11-rgph-2-donnees-fiables-planification-actualite
@@ -154,6 +164,7 @@ COG,Population census 2007,Census 2007,census,,,,2026-10-08-world-development-in
 COG,MICS 2014-2015,MICS 2014-2015,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 COG,CWIQ/Priority survey 2011,CWIQ 2011,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 COG,Population census 2007,Census 2007,census,,,,2025-12-09-statistical-performance-indicators-2026-11-10
+COG,Recensement général de la population et de l'habitation,RGPH-5,census,,Government of Congo,,2026-11-11-cog-anatole-collinet-makosso-officialise-la-publication-des-resultats-du-r
 COM,RGPH-5 2027,RGPH-5 2027,census,,INSEED,,2026-08-18-lagazettedescomores-rgph5-digital-census-tools
 COM,RGA-2 2025,RGA-2 2025,other,,INSEED,,2026-08-07-com-inseed-enquete-agricole-annuelle
 COM,Enquete Agricole Annuelle 2026,Enquete Agricole Annuelle 2026,other,,INSEED,,2026-08-07-com-inseed-enquete-agricole-annuelle
@@ -176,6 +187,9 @@ COM,recensement général de la population et de l'habitat,RGPH 2027,census,,,,2
 COM,RGPH-5,RGPH-5 2027,census,,INSEED,,2026-12-14-com-inseed-rgph5-formation-recensement-pilote
 COM,Recensement général de la population et de l'habitat (Rgph5),RGPH-5 (pilot 2026),census,CSPro,Inseed,,2026-12-18-com-recensement-general-de-la-population-et-de-l-habitat-rgph-i-dix-jours
 COM,Recensement général de la population 2017,RGP 2017,census,,,,2026-12-25-com-statcap-km-journalistes-donnees-statistiques
+COM,5e Recensement Général de la Population et de l'Habitat,RGPH-5,census,tablets,INSEED,,2026-11-11-com-rgph-5-le-comite-de-pilotage-trace-la-feuille-de-route-avant-le-lancem
+COM,Enquête Harmonisée sur les Conditions de Vie des Ménages,EHCVM 2024,census,,INSEED,,2026-03-31-com-principaux-resultats-de-l-enquete-harmonisee-sur-les-conditions-de-vie
+COM,MICS6 2022,MICS 2022,survey,,INSEED,,2024-05-18-com-lancement-des-resultats-de-l-enquete-par-grappes-a-indicateurs-multipl
 CPV,VI Recenseamento Geral da Agricultura,RGA 2025,other,,Ministry of Agriculture and Environment,,2025-07-25-lancado-vi-recenseamento-geral-agricultura
 CPV,IV IDRF 2022-2023,IDRF 2022-2023,survey,,INE Cabo Verde,,2026-07-25-anacao-banco-mundial-ine-pobreza-estatisticas
 CPV,III IDRF 2015,IDRF 2015,survey,,INE Cabo Verde,,2026-07-25-anacao-banco-mundial-ine-pobreza-estatisticas
@@ -196,6 +210,8 @@ DJI,COVID-19 National Panel Phone Survey 2021,Phone panel 2021,survey,,,,2026-10
 DJI,Priority survey 2017,Priority survey 2017,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 DJI,Population census 2009,Census 2009,census,,,,2025-12-09-statistical-performance-indicators-2026-11-10
 DJI,3rd RGPH,RGPH-3,census,,INSTAD,,2024-09-25-dji-instad-tenue-de-la-6eme-reunion-du-comite-de-programme-statistique-et
+DJI,RGPH-3,RGPH-3 2024,census,tablets,Institut des Statistiques de Djibouti,,2024-04-14-dji-lancement-aujourd-hui-du-3e-recensement-general-de-la-population-et-de
+DJI,RGPH-3,RGPH-3 2024,census,tablets,INSTAD,,2024-01-30-dji-denombrement-pilote-et-perfectionnement-en-vue-du-rgph-3
 DZA,Population census 2022,Census 2022,census,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 DZA,MICS 2018-2019,MICS 2018-2019,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 DZA,Integrated household survey 2011,IHS 2011,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
@@ -208,6 +224,7 @@ EGY,Population census 2017,Census 2017,census,,,,2026-10-08-world-development-in
 EGY,Health Issues Survey 2015,Health Issues Survey 2015,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 EGY,Expenditure survey/budget survey 2015,ES/BS 2015,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 EGY,Population census 2017,Census 2017,census,,,,2025-12-09-statistical-performance-indicators-2026-11-10
+EGY,"General Census of Population, Housing and Establishments",Census 2027,census,,CAPMAS,,2026-04-03-egy-planning-minister-capmas-2027-census-preparations
 ERI,Eritrean Population and Health Survey (EPHS) 2025,EPHS 2025,survey,,National Statistics Office,,2026-06-01-undp-eritrea-annual-report-2025-ndp
 ERI,Household Income and Expenditure Survey (HIES),HIES,survey,,National Statistics Office,,2026-06-01-undp-eritrea-annual-report-2025-ndp
 ERI,Living Standards Measurement Study (LSMS),LSMS,survey,,National Statistics Office,,2026-06-01-undp-eritrea-annual-report-2025-ndp
@@ -235,6 +252,9 @@ ETH,National Agricultural Census,National Agricultural Census,other,,FAO (suppor
 ETH,National Agricultural Census (NAC),NAC,other,,Government of Ethiopia,,2024-09-30-iati-xm-dac-41301-753512-technical-assistance-on-the-preparation-and-implementation-o
 ETH,Mini Demographic and Health Survey 2019,Mini DHS 2019,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 ETH,Expenditure survey/budget survey (ES/BS) 2015/16,ES/BS 2015/16,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
+ETH,Demographic and Health Survey (fifth),DHS (fifth),survey,,Ethiopian Statistical Service,,2026-01-31-eth-statistics-service-reports-slight-drop-in-fertility-rate-rise-in-child
+ETH,Population and housing census,Population and housing census (slated 2026),census,,Ethiopian Statistics Service,,2024-02-03-eth-statistics-service-unveils-pricey-plans-for-national-surveys
+ETH,Ethiopian Statistical Development Program,ESDP,other,,Ministry of Planning and Development,,2024-02-03-eth-statistics-service-unveils-pricey-plans-for-national-surveys
 GAB,RGPL 2026,RGPL 2026,census,,Ministry of Planning and Prospective,national,2026-08-21-gabonreview-rgpl-cour-constitutionnelle-verification-chiffres
 GAB,"Recensement general des Gabonais economiquement faibles (GEF), second round 2026",GEF census 2026,other,,Vice-presidence du gouvernement,national,2026-07-21-gabonreview-recensement-gabonais-economiquement-faibles
 GAB,RGPH,RGPH,census,,,national,2026-07-21-gabonreview-recensement-gabonais-economiquement-faibles
@@ -246,6 +266,9 @@ GAB,Recensement General de la Population et des Logements,RGPL 2013,census,,Dire
 GAB,ENEC 2024,ENEC 2024,census,,Institut national de la statistique,,2026-12-01-gab-gabon-le-numerique-sinvite-dans-la-formalisation-du-secteur-de-lartisanat
 GAB,Recensement général des entreprises 2021-2022,Gabon,other,,Institut national de la statistique,,2026-12-01-gab-gabon-le-numerique-sinvite-dans-la-formalisation-du-secteur-de-lartisanat
 GAB,Recensement général de la population,"2013 general census, used as ARCEP's reference population",other,,,,2026-12-08-gab-arcep-contribution-cto-5g-ia-confiance
+GAB,Recensement Général de la Population et des Logements (RGPL),RGPL 2026,census,,Bureau Central du Recensement,,2026-03-05-gab-recensement-general-au-gabon-un-partenariat-strategique-pour-des-donne
+GAB,Recensement général de la population 2026,RGPL 2026,census,,INSTAT Gabon,,2026-01-01-gab-recensement-general-de-la-population-2026-resultats-preliminaires-popu
+GAB,Recensement général de la population et de logement,RGPL 2026,census,,Ministère de la Planification et de la Prospective,,2026-09-02-gab-gabon-rgpl-2026-le-pays-compte-3-5-millions-dhabitants-dont-2-3-millio
 GHA,National school census,National school census (Ghana),other,,Ministry of Education,,2025-12-20-education-ministry-updates-emis-indicators-to-strengthen-ict-integration-in-schools
 GHA,DPI Inclusivity Survey,DPI Inclusivity Survey 2026,other,,Global Development Network,,2026-09-07-gdn-dpi-inclusivity-survey-deployment-linkedin
 GHA,Governance Series (Wave 3 panel survey),Governance Series Wave 3 2025,other,,Ghana Statistical Service,,2026-08-06-governance-reforms-yielding-results-but-remain-fragile-government-statistician
@@ -271,6 +294,8 @@ GIN,Population census 2014,RGPH 2014,census,,,,2026-10-08-world-development-indi
 GIN,Malaria Indicator Survey 2021,MIS 2021,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 GIN,Core Welfare Indicator Questionnaire Survey (CWIQ) 2012,CWIQ 2012,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 GIN,Population census 2014,RGPH 2014,census,,,,2025-12-09-statistical-performance-indicators-2026-11-10
+GIN,Enquête Démographique et de Santé (EDS-VI),"EDS-VI (DHS), published 2026",survey,,Institut national de la Statistique,,2026-07-02-gin-publication-des-resultats-de-l-eds-vi-la-guinee-fait-de-la-donnee-stat
+GIN,4e Recensement Général de la Population et de l'Habitation,RGPH-4 2025,census,,Ministère du Plan et de la Coopération Internationale,,2025-07-05-gin-le-premier-ministre-lance-le-denombrement-principal-du-rgph-4
 GMB,GLFS 2026 (Q1),GLFS 2026 Q1,survey,,Gambia Bureau of Statistics,,2026-07-30-gbos-glfs-2026-q1-findings-report
 GMB,GLFS 2026 (Q1),GLFS 2026 Q1,survey,,Gambia Bureau of Statistics,,2026-07-30-standard-gm-gbos-labour-force-survey-2026-q1
 GMB,GLFS 2026 Round 2,GLFS 2026 Round 2,survey,,Gambia Bureau of Statistics,,2026-07-30-standard-gm-gbos-labour-force-survey-2026-q1
@@ -280,6 +305,7 @@ GMB,2024 Digital Population and Housing Census,Census 2024,census,digital data c
 GMB,GBoS Microdata Catalog,GBoS Microdata Catalog (microdata.gbosdata.org),other,NADA,Gambia Bureau of Statistics,,2026-07-02-gmb-gbos-microdata-catalog
 GMB,Integrated household survey (IHS) 2015,IHS 2015,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 GMB,Gambia census 2024,Population and Housing Census 2024,census,,Gambia Bureau of Statistics,,2024-11-26-gmb-gbos-commemorates-african-statistics-day
+GMB,Population and Housing Census,PHC 2024,census,,Gambia Bureau of Statistics,,2024-07-15-gmb-embracing-the-digital-age-the-gambia-conducts-its-first-ever-digital-p
 GNB,RGPH-4 2026,RGPH-4 2026,census,CAPI tablets,INE Guinea-Bissau,,2026-07-24-ang-rgph4-banco-mundial-capacidade-estatistica
 GNB,RGPH-4 2026,RGPH-4 2026,census,CAPI tablets,INE Guinea-Bissau,,2026-07-23-ang-rgph4-resultados-preliminares-ine
 GNB,RGPH-4 2026,RGPH-4 2026,census,CAPI tablets,INE Guinea-Bissau,,2026-07-23-guinea-bissau-rgph4-first-fully-digital-census-preliminary-results
@@ -298,6 +324,7 @@ GNB,Core Welfare Indicator Questionnaire Survey (CWIQ) 2010,CWIQ 2010,survey,,,,
 GNB,Population census 2009,RGPH 2009,census,,,,2025-12-09-statistical-performance-indicators-2026-11-10
 GNB,RGPH4,RGPH4 2025,census,,INE Guinea-Bissau,,2024-07-31-gnb-ine-esta-munido-de-quadro-legal-a-semelhanca-dos-outros-paises-para-fa
 GNB,Recenseamento geral da População e Habitação,Recenseamento geral da População e Habitação 2026,census,,,,2026-05-05-gnb-politica-conselho-de-ministros-marca-recenseamento-geral-da-populacao
+GNB,4th General Population and Housing Census,RGPH-4 2026,census,,National Institute of Statistics (INE),,2026-01-01-gnb-guinea-bissau-annual-report-2025
 GNQ,5th RGPH,RGPH-5,census,,INEGE,,2026-08-28-bdi-gnq-cooperation-sud-sud-recensement-numerique
 GNQ,CGPV-V,V Censo General de Población y Vivienda 2027,census,,INEGE,,2026-08-27-guineaecuatorialpress-el-consejo-nacional-de-estadistica-analiza-los-avances
 GNQ,CGA-I,I Censo General Agropecuario,other,,INEGE,,2026-08-27-guineaecuatorialpress-el-consejo-nacional-de-estadistica-analiza-los-avances
@@ -349,6 +376,8 @@ LBY,General Population Census and accompanying censuses project,General Populati
 LBY,Seventh national population census,Libya census 2024 (in preparation),census,,Statistics and Census Authority,,2024-08-31-lby-libyaobserver-gnu-prepares-population-census
 LBY,2006 population census,Libya,census,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 LBY,2006 population census,Libya,census,,,,2025-12-09-statistical-performance-indicators-2026-11-10
+LBY,Multiple Indicator Cluster Survey (MICS7),MICS7 2024-2025,census,,Bureau of Statistics and Census,,2025-10-28-lby-launch-of-the-libya-multiple-indicator-cluster-survey-mics7-20242025-r
+LBY,2006 population census,Census 2006,census,,,,2026-12-28-lby-9
 LSO,2026 Population and Housing Census,PHC 2026,census,,Lesotho Bureau of Statistics,,2026-09-17-lso-publiceye-census-lgbtiq-national-data
 LSO,2026 Housing and Population Census,PHC 2026,census,,Lesotho Bureau of Statistics,,2026-06-05-lesotho-completed-2026-census-enumeration
 LSO,2026 Housing and Population Census,PHC 2026,census,,Lesotho Bureau of Statistics,,2026-03-13-statistics-south-africa-handed-over-gadgets
@@ -396,6 +425,7 @@ MDG,2018 population census,Madagascar,census,,,,2025-12-09-statistical-performan
 MDG,RGPH-4,RGPH-4,census,"CAPI tablets, real-time quality-control dashboard",INSTAT,,2026-11-29-mdg-appui-de-la-cea-pour-renforcer-l-utilisation-des-outils-numeriques-de
 MDG,INSTAT microdata platform,RGPH-3; EPM 2021-2022,census,https://microdata.instat.mg,INSTAT Madagascar,,2025-08-06-mdg-presentation-de-la-plateforme-de-partage-des-microdonnees-issues-du-rg
 MDG,Recensement général de la population,Recensement de la population 2028,census,,INSTAT,,2026-12-29-madagascar-recensement-2028-cartographie-numerique
+MDG,Recensement Général de la Population et de l'Habitation,RGPH-4 (2028),census,,INSTAT,,2026-11-05-mdg-rgph-4-l-instat-et-l-unfpa-renforcent-la-concertation-autour-de-la-mob
 MLI,RGPH-5 2022,RGPH-5 2022,census,,INSTAT,,2026-08-10-mali-instat-microdata-catalogue
 MLI,MICS-ELIM 2010,MICS-ELIM 2009-2010,survey,NADA,INSTAT,,2026-08-10-mali-instat-microdata-catalogue
 MLI,RGPH-5 2022,RGPH-5 2022,census,,INSTAT,,2026-02-18-instat-mali-session-ordinaire-conseil-national-statistique
@@ -453,6 +483,9 @@ MOZ,Expenditure survey/budget survey 2014,Mozambique,survey,,,,2026-10-08-world-
 MOZ,Census 2017,Mozambique,census,,,,2025-12-09-statistical-performance-indicators-2026-11-10
 MOZ,Recenseamento Geral da Populacao e Habitacao 2027,RGPH 2027,census,,INE Mozambique,,2026-11-27-moz-incm-aposta-em-tecnologias-geoespaciais-para-orientar-a-expansao-das-r
 MOZ,DHS,DHS 2023,survey,,,,2025-01-01-moz-fortalecimento-do-registo-civil-em-mocambique-rumo-a-concretizacao-dos
+MOZ,Recenseamento Geral da População e Habitação,Censo 2027,census,tablets,INE,,2026-12-04-moz-mocambique-procura-solucao-para-defice-financeiro-de-40-do-censo-de-20
+MOZ,Quinto Recenseamento Geral da População e Habitação,Censo 2027,census,,INE,,2026-03-30-moz-arranca-actualizacao-cartografica-para-censo-2027-em-35-distritos-de-m
+MOZ,Quinto Recenseamento Geral da População e Habitação,Censo 2027,census,,Government of Mozambique,,2025-05-21-moz-governo-determina-realizacao-do-quinto-recenseamento-geral-da-populaca
 MRT,RGPH-5,RGPH-5,census,"fully digital mapping, collection, processing and analysis",ANSADE,national,2026-08-03-mauritania-census-digitization
 MRT,RGPH 2023,RGPH 2023,census,,ANSADE,national,2026-02-18-nouadhibou-atelier-regional-resultats-definitifs-rgph-2023
 MRT,Land census (Nouakchott first),Land census 2026,other,,Ministry of Domains,,2026-05-04-mrt-atelier-foncier-projet-aakar-entrepot-donnees-foncieres-basira
@@ -464,6 +497,7 @@ MRT,Enquete Demographique et de Sante de la Mauritanie 2019-2021,Mauritania,surv
 MRT,Integrated household survey 2014,Mauritania,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 MRT,2013 population census,Mauritania,census,,,,2025-12-09-statistical-performance-indicators-2026-11-10
 MRT,Enquête par grappes à indicateurs multiples (MICS),MICS 2026,survey,,ANSADE,national,2026-12-09-mrt-ami-ansade-mics-2026-results
+MRT,Enquête permanente sur les conditions de vie des ménages,EPCV 2025-2026,census,,ANSADE,,2026-11-02-mrt-ouverture-dun-atelier-de-presentation-des-resultats-definitifs-de-lenq
 MUS,Continuous Multi-Purpose Household Survey (CMPHS),CMPHS 2024,survey,,Statistics Mauritius,,2026-07-10-ict-statistics-2025-internet-usage
 MUS,Survey of Employment and Earnings in large establishments,Survey of Employment and Earnings 2025,other,,Statistics Mauritius,,2026-07-10-ict-statistics-2025-internet-usage
 MUS,Annual Survey in Schools,Annual Survey in Schools 2025,other,,Ministry of Education,,2026-07-10-ict-statistics-2025-internet-usage
@@ -571,6 +605,8 @@ SEN,national business census,business census 2026,other,,ANSD,,2026-07-01-gpsdd-
 SEN,RGPH-5,RGPH-5 2023,census,,,,2025-07-18-sen-rewmi-entics-femmes-plus-connectees
 SEN,RGPH-5 2023,RGPH-5 2023,census,,ANSD,,2026-10-20-sen-note-publique-identite-numerique-e-gouvernement
 SEN,Priority survey (PS) 2011/12,Senegal,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
+SEN,Enquête nationale sur l'Emploi au Sénégal,ENES Q4 2025,census,,ANSD,,2026-03-01-sen-enquete-nationale-sur-l-emploi-au-senegal-enes-quatrieme-trimestre-202
+SEN,5e Recensement général de la Population et de l'Habitat,RGPH-5 2023,census,,ANSD,,2024-07-09-sen-les-principaux-resultats-du-5e-recensement-general-de-la-population-et
 SLE,2026 Population and Housing Census,PHC 2026,census,CAPI on tablets,Statistics Sierra Leone,national,2026-10-13-sle-sierra-leone-counts-down-to-first-fully-digital-census
 SLE,2026 Population and Housing Census,PHC 2026,census,CAPI on tablets,Statistics Sierra Leone,national,2026-10-12-sle-2026-census-budget-rises-from-7-million-to-nearly-60-million
 SLE,2026 Population and Housing Census,PHC 2026,census,CAPI on tablets,Statistics Sierra Leone,national,2026-10-07-sle-sierraloaded-stats-sl-census-digital-systems-deployed
@@ -607,6 +643,8 @@ SLE,2026 Population and Housing Census,2026 Population and Housing Census,census
 SLE,2026 Population and Housing Census,2026 Population and Housing Census,census,"Census tablets, offline capture",Statistics Sierra Leone,,2026-12-20-sle-official-press-statement-by-the-chief-census-officer-statistician-general-on-the
 SLE,Population and Housing Census,Population and Housing Census,census,,Statistics Sierra Leone,,2026-04-20-sle-statistics-sierra-leone-council-approves-key-committees-advances-censu
 SLE,Census 2026,Census 2026,census,,Statistics Sierra Leone,,2026-12-24-sle-census-881-uncounted-residents
+SLE,Population and Housing Census,PHC 2026,census,census tablets,Statistics Sierra Leone,,2026-12-29-sle-frontline-census-resumes
+SLE,Decennial Population and Housing Census,PHC (planned 2026),census,,Statistics Sierra Leone,,2025-03-14-sle-stats-sl-concludes-advisory-and-technical-committee-meetings-on-the-de
 SOM,MICS-7,MICS-7 2026,survey,,"SNBS with World Bank, UNICEF, WHO",,2026-03-26-snbs-mics-7-launch
 SOM,Somali Population and Housing Census (SPHC),SPHC,census,,SNBS,,2025-09-21-somalia-population-housing-census-programme
 SOM,Somalia Demographic and Health Survey,DHS 2020,survey,,,,2026-03-02-somali-women-financial-inclusion-digital-divide-study
@@ -621,6 +659,8 @@ SOM,Pre-census enumeration,Pre-census enumeration 2024,census,,UNFPA Somalia,,20
 SOM,1987 Population Census,Census 1987,census,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 SOM,Multiple Indicator Cluster Survey 2011,MICS 2011,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 SOM,Somali Integrated Household Budget Survey,Household Budget Survey 2023,census,,,,2024-01-22-som-somalia-energy-and-electricity
+SOM,"Five-district social and demographic survey (nearly 50,000 households)","Demographic survey, five districts",other,,Somali National Bureau of Statistics,,2026-06-17-som-soomaaliya-iyo-unfpa-oo-dardargelinaya-u-diyaargarowga-tirakoobka-dadw
+SOM,Population and Housing Census,Population and Housing Census (upcoming),census,,Somalia National Bureau of Statistics,,2026-01-22-som-tablet-handover-ceremony-for-the-population-and-housing-census-in-soma
 SSD,Annual Education Census 2023,Annual Education Census 2023,other,Android tablets and web repository,MoGEI,,2023-01-01-mogei-national-education-census-report-2023
 SSD,MICS 2025,MICS 2025,survey,,National Bureau of Statistics,,2026-04-21-south-sudan-mics7-national-survey-released
 SSD,MICS 2025,MICS 2025,survey,,National Bureau of Statistics,,2025-09-16-statistics-bureau-develops-population-data-collection-tool-ahead-of-2026-elections
@@ -633,6 +673,7 @@ SSD,NBS population projection to 2030,Population projection 2021-2030,other,,Nat
 SSD,MICS 2025,MICS 2025,census,,National Bureau of Statistics with UNICEF,,2026-04-21-ssd-eyeradio-mics-2025-survey-gaps-women-children
 SSD,Multiple Indicator Cluster Survey 2010,MICS 2010,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 SSD,Expenditure survey/budget survey 2009,ES/BS 2009,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
+SSD,National Population and Housing Census,Census (planned),census,,National Bureau of Statistics,,2025-02-20-ssd-nbs-says-ready-to-conduct-population-census-warns-of-time-limit
 STP,Terceiro Recenseamento Geral Agrícola,Agricultural census 2025-2026,other,,Ministério da Agricultura with INE,,2025-07-24-sao-tome-terceiro-recenseamento-geral-agricola-recolha-dados
 STP,Housing and population census,Population and housing census 2024,census,,INE with World Bank financing,,2025-04-11-digital-sao-tome-and-principe-p177158-implementation-status-results-report
 STP,Post-enumeration survey,Post-enumeration survey 2025,other,,,,2025-04-11-digital-sao-tome-and-principe-p177158-implementation-status-results-report
@@ -647,6 +688,7 @@ STP,Population census 2012,Census 2012,census,,,,2026-10-08-world-development-in
 STP,Multiple Indicator Cluster Survey 2019,MICS 2019,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 STP,Priority survey 2010,PS 2010,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 STP,Population census 2012,Census 2012,census,,,,2025-12-09-statistical-performance-indicators-2026-11-10
+STP,Recenseamento Geral da População,Recenseamento Geral da População 2024,census,,INE,,2024-04-19-stp-a-fase-piloto-do-recenseamento-geral-da-populacao-arranca-ja-terca-fei
 SWZ,Population and Housing Census 2017,PHC 2017,census,digital census,Central Statistical Office,,2025-11-07-eswatini-ministry-unfpa-launch-census
 SWZ,Population and Housing Census 2027,PHC 2027,census,,Central Statistical Office / Ministry of Economic Planning and Development,,2025-11-07-eswatini-ministry-unfpa-launch-census
 SWZ,Economic Census 2025/2026,Economic Census 2025/26,other,,Central Statistical Office,,2025-11-07-eswatini-ministry-unfpa-launch-census
@@ -659,6 +701,7 @@ SWZ,FinScope Eswatini 2026 Consumer Survey,FinScope 2026,survey,,"Central Bank o
 SWZ,Expenditure survey/budget survey 2009/10,ES/BS 2009/10,survey,,,,2026-10-08-world-development-indicators-selection-2026-11-10
 SWZ,2025 Labour Force Survey,Labour Force Survey 2025,survey,,,,2026-12-17-swz-ai-answer-to-unemployment-opinion
 SWZ,Population and Housing Census 2026,Population and Housing Census 2026,census,,Central Statistical Office,,2026-08-04-swz-population-census-key-to-eswatini-youth-employment-opportunities-proje
+SWZ,Eswatini Household Income and Expenditure Survey,EHIES 2023/24,census,,,,2026-10-01-swz-poverty-equity-brief-eswatini
 SYC,Census of Economic Activities,CEA 2026-27,other,,National Bureau of Statistics,,2026-04-01-nbs-seychelles-linkedin-census-economic-activities-second-pilot
 SYC,Census of Economic Activities,CEA 2026-27,other,,National Bureau of Statistics,,2025-11-11-nation-sc-census-economic-activities-pilot
 SYC,Population and Housing Census 2022,PHC 2022,census,digital,National Bureau of Statistics,,2024-03-01-nbs-seychelles-population-housing-census-2022-main-report
@@ -714,6 +757,8 @@ TUN,INT Internet use and digital skills survey 2026,INT Internet use and digital
 TUN,INT Internet use and digital skills survey 2026,INT Internet use and digital skills survey 2026,other,,Instance Nationale des Telecommunications (regulator),,2026-07-24-int-tunisie-synthese-enquete-internet-competences-numeriques-2026
 TUN,INT Internet use and digital skills survey 2026,INT Internet use and digital skills survey 2026,other,,Instance Nationale des Telecommunications (regulator),,2026-07-24-tunisie-int-enquete-internet-competences-numeriques-2026
 TUN,"Recensement general de l'agriculture (Survey Solutions, tablets)",Tunisia agricultural census 2026,other,Survey Solutions,,,2026-11-24-tun-recensement-agricole-la-tunisie-mise-sur-le-num-rique-pour-actualiser
+TUN,13th General Population and Housing Census,RGPH 2024,census,,National Institute of Statistics,,2024-10-20-tun-tunisie-la-date-et-les-modalites-du-13e-recensement-general-publiees-a
+TUN,13th General Population and Housing Census,RGPH 2024,census,,National Institute of Statistics,,2024-05-18-tun-census-13-pre-count-2026-2030-plan
 TZA,Integrated Labour Force Survey 2025,ILFS 2025,survey,NBS microdata catalogue (DDI),"National Bureau of Statistics and Office of the Chief Government Statistician, Zanzibar",,2026-07-15-integrated-labour-force-survey-2025
 TZA,Population and Housing Census 2022,PHC 2022,census,,National Bureau of Statistics,,2026-07-15-integrated-labour-force-survey-2025
 TZA,Population and Housing Census 2022,PHC 2022,census,,,,2025-08-04-inec-tanzania-responds-to-concerns-over-voter-register-numbers
@@ -782,3 +827,4 @@ ZWE,2023 National Census,Census 2023,census,,ZimSTATS,,2026-07-01-zwe-zimbabwe-g
 ZWE,Economic Census 2024-2026,Economic Census 2024-2026,other,,ZIMSTAT,,2024-07-31-zwe-si-137-2024-economic-census-period-notice
 ZWE,2022 Population and Housing Census,Census 2022,census,,ZIMSTAT,,2026-01-01-zwe-human-settlement-and-environmental-health-report-2025
 ZWE,Zimbabwe Demographic and Health Survey,ZDHS 2023–2024,survey,,,,2026-12-06-xsa-chiwenga-child-online-protection-maseru
+ZWE,Quarterly Labour Force Survey,QLFS Q2 2025,survey,,ZIMSTAT,,2025-07-01-zwe-2025-second-quarter-labour-force-survey-report

@@ -181,6 +181,7 @@ The civil register and the ID system were linked one way or for one event in 202
 
 - The National Civil Registration Authority is the single body described as handling both civil registration and national identification ([source, 2026-09-17](https://thecalabashnewspaper.com/archives/64446)).
 - NCRA Director General Massaquoi said NCRA has integrated civil registration with identity management, one body holding both functions ([source, 2026-08-10](https://sierraloaded.sl/news/ncra-calls-stronger-investment-in-digital/)).
+- The National Civil Registration Authority, which manages the national ID, says it has registered over 90 per cent of the population in the system, including children at birth, each assigned a National Identification Number ([source, 2026-12-30](https://www.biometricupdate.com/202612/sierra-leone-links-digital-farmer-registry-to-national-id-infrastructure)).
 
 ### South Africa: 3 Established
 

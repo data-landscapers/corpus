@@ -6,8 +6,8 @@
 
 **Results published.** No release of 2017 results has been found. The latest fact on file is the count: [the World Bank dates it to 2017](<https://datacatalog.worldbank.org/search/dataset/0037712/world-development-indicators>).
 
-**A household survey published.** [The World Bank names the 2015 Health Issues Survey as the latest health survey](<https://datacatalog.worldbank.org/search/dataset/0037712/world-development-indicators>). Nothing more recent has been found.
+**A household survey published.** [The results of the Egyptian Family Health Survey 2025 were launched in September 2026](<https://www.maspero.eg/egypt/2026/09/23/991802/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B5%D8%AD%D8%A9-%D9%8A%D8%B4%D9%87%D8%AF-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D9%86%D8%AA%D8%A7%D8%A6%D8%AC-%D8%A7%D9%84%D9%85%D8%B3%D8%AD-%D8%A7%D9%84%D8%B5%D8%AD%D9%8A-%D9%84%D9%84%D8%A3%D8%B3%D8%B1%D8%A9-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A%D8%A9-2025>). It gave 2.33 children per woman, against 2.85 in 2021.
 
 ***Also on file***. [6th Economic Census 2022/2023](<https://moic.gov.eg/news/2564>).
 
-***Not found***. No source found reports results of the 2017 census. Nor does any report a household survey published since October 2023.
+***Not found***. No source found reports results of the 2017 census.

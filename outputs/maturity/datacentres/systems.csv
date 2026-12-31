@@ -133,6 +133,7 @@ BFA,Two modular government data centres,Burkina Faso,other,modular data centres,
 BFA,two modular data centres,Burkina Faso,other,,government,,2026-11-24-bfa-21e-semaine-du-numerique-le-burkina-faso-reaffirme-son-ambition-de-sou
 BFA,two modular government data centres,Burkina Faso,other,,government,,2026-11-28-bfa-burkina-faso-la-21e-semaine-du-numerique-souvre-avec-un-accent-sur-la
 BFA,ANPTIC shared cloud data centre,data center cloud mutualisé,other,,ANPTIC,,2025-11-20-bfa-semaine-du-numerique-2025-infrastructures-et-souverainete-des-donnees
+BFA,Two-node mini data centre,mini-datacenter à deux nœuds,other,,"Ministry of Digital Transition, Posts and Electronic Communications",,2026-12-29-bfa-casem-83-percent-digital-workplan-2026
 BWA,Kala Data Centre,Kala Data Centre,other,,Kala Data FZCO (equipment); Tlou Energy supplies gas,,2026-10-05-itweb-tlou-kala-data-centre-expansion
 BWA,Kala Data Centre,Kala Data Centre,other,,Kala Data FZCO (equipment); Tlou Energy supplies gas,,2026-08-03-itweb-tlou-energy-kala-data-centre-botswana
 BWA,Palapye solar data centre campus (ChillMine/AAAS Energy),,other,,ChillMine; AAAS Energy,,2025-10-06-dutch-us-firms-solar-powered-data-centre-palapye
@@ -739,6 +740,7 @@ EGY,GPX Egypt data centre,EGY,datacentre,,GPX Global Systems,,2026-12-17-gpx-egy
 EGY,e-finance data centres,Egypt,datacentre,data centres and cloud platforms,e-finance,,2026-12-17-egy-eset-efinance-mou-cairo-ict
 EGY,Government Electronic Certification Authority data centre,EGY,other,,Ministry of Finance,,2026-06-16-egy-upgraded-government-e-signature-data-centre
 EGY,Africa Data Centres Egypt data centre (under development),Egypt,other,,"Joint venture of Vodafone Business, Elsewedy Electric and Cassava Technologies",,2026-12-29-egy-vodafone-egypt-5g-sovereign-ai
+EGY,NEOIX and DAI Infrastruktur data centre complex,data centre complex near Cairo,other,,NEOIX; DAI Infrastruktur,,2026-12-29-egy-neoix-dai-14bn-data-centre-complex
 ERI,National Statistics Office data centre,National Statistics Office data centre,other,,Eritrea National Statistics Office,,2016-07-04-afdb-eri-001-eritrea-pfm-statistics-capacity-building
 ERI,Eritel Datacenters,Eritel's Datacenters,datacentre,,Eritel Telecom Corporation,,2026-08-31-eritel-private-cloud-services
 ERI,Eritel Nextcloud,Eritel Private Cloud Services,other,Nextcloud,Eritel Telecom Corporation,Platinum; Gold; Silver,2026-08-31-eritel-private-cloud-services
@@ -1169,6 +1171,8 @@ KEN,Tivaterra Kilifi Creek campus,Kenya,other,,Tivaterra Limited,,2026-12-29-ken
 KEN,Tivaterra Kilifi data centre,Tivaterra,other,,Tivaterra Limited,,2026-12-29-ken-tivaterra-500mw-kilifi-data-centre
 KEN,NBO1,Nxtra NBO1,other,,Nxtra by Airtel Africa,,2026-12-29-ken-tivaterra-500mw-kilifi-data-centre
 KEN,NBOX2,iXAfrica NBOX2,other,,iXAfrica Data Centres,,2026-12-29-ken-tivaterra-500mw-kilifi-data-centre
+KEN,"Nxtra facility, Tatu City",Airtel Nxtra,datacentre,,Airtel,,2026-12-30-ken-us-technology-partnership-ai-data-centres
+KEN,Kilifi campus proposal,Tivaterra,datacentre,,Tivaterra,,2026-12-30-ken-us-technology-partnership-ai-data-centres
 LBR,Cable Consortium of Liberia Monrovia landing facility,Co-location services,datacentre,,Cable Consortium of Liberia,,2025-04-29-cable-consortium-of-liberia-co-location-services
 LBR,National data center (planned),national data center,other,,Government of Liberia (Ministry of Posts and Telecommunications),,2026-09-30-liberia-national-data-center-investors-power
 LBR,National data center (planned),national data center,other,,Government of Liberia,,2026-07-23-liberia-lta-commissioner-honnah-expanding-digital-access
@@ -1883,6 +1887,7 @@ SDN,State data centre,State data centre (Khartoum),other,,Ministry of Digital Tr
 SDN,Tax and customs data centre,مركز بيانات خاص بالضرائب والجمارك,other,,state,,2026-12-08-sdn-tax-chamber-baladna-einvoicing-2027-budget
 SDN,Sudan Customs data centre,Sudan,other,,Sudan Customs,,2026-05-24-sdn-sudan-customs-war-resilience-digital-transformation
 SDN,"Sudani temporary data centre, Port Sudan",Sudan,other,,Sudani (government-owned),,2024-02-12-sdn-sudan-internet-partially-restored
+SDN,"Sudanese Mineral Resources Company data centre, River Nile State",SDN,other,,Sudanese Mineral Resources Company,,2026-12-28-sdn-mineral-resources-data-centre-river-nile
 SEN,STELLARIX Senegal data centre,STELLARIX Senegal,datacentre,,STELLARIX (AXIAN Group),,2026-10-02-sen-techafricanews-stellarix-data-centre-expansion
 SEN,Sovereign cloud project (with Alibaba Cloud),cloud souverain,other,Alibaba Cloud,Senegalese State,,2026-08-03-afrique-data-centers-souverainete-donnees
 SEN,"STELLARIX Senegal data centre, Diamniadio",datacenter tiers 3 Stellarix,datacentre,,Stellarix Senegal (Axian),,2025-10-27-aps-stellarix-senegal-datacenter-diamniadio
@@ -2163,6 +2168,7 @@ TZA,National Internet Data Centre (NIDC),NIDC,datacentre,,,,2026-11-20-tza-citiz
 TZA,Wingu Africa Dar es Salaam data centre,Tanzania,datacentre,,Wingu Africa,,2026-12-09-tza-ai-readiness-world-bank-lecture-data-centre-budget
 TZA,National Internet Data Centre,Tanzania,other,,Government of Tanzania,,2026-12-09-tza-ai-readiness-world-bank-lecture-data-centre-budget
 TZA,ZICTIA data centre,Tanzania (Zanzibar),other,,Zanzibar ICT Infrastructure Agency,,2026-12-17-tza-digital4tanzania-twinning-and-the-governments-of-tanzania-and-zanzibar
+TZA,National Internet Data Centre,Sh39bn allocated in 2026/27 to equip and expand it; first phase 42 racks,datacentre,,government,,2026-12-30-tza-tanzanias-2026-tech-breakthroughs-90-million-startup-funding-firs
 UGA,"Centenary Group Data Centre, Masaka",Centenary Group Data Centre,other,,Centenary Group / Centenary Technology Services,,2026-03-13-monitor-centenary-masaka-tier-iii-data-centre
 UGA,"Centenary Group Data Centre, Masaka",Centenary Group Data Centre,other,,Centenary Group / Centenary Technology Services,,2026-03-11-pctechmag-centenary-masaka-data-centre-cleared-for-launch
 UGA,Raxio Data Center Namanve,"Raxio Data Center, Namanve Industrial Park, Kampala",datacentre,,Raxio Group,,2026-03-10-equity-bank-uganda-migrates-data-center-operations-to-raxio-data-center-in-naman

@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-28-sdn-mineral-resources-data-centre-river-nile",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Sudanese Mineral Resources Company data centre, River Nile State",
+   "country_label": "SDN",
+   "class": "other",
+   "platform": "",
+   "owner": "Sudanese Mineral Resources Company",
+   "tiers": ""
+  }
+ ],
+ "note": "Backup and disaster recovery for a state company's own data; a state-owned company's redundancy does not count."
+}

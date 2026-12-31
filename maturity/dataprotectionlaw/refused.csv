@@ -144,6 +144,9 @@ NGA,786,2026-12-24-nga-innovation-village-data-rights-suits-2026,general,authori
 NGA,786,2026-12-24-nga-innovation-village-data-rights-suits-2026,general,standing,in-force,2026-12-24,Nigeria Data Protection Act 2023,NGA-142,unrecovered,2026-12-25
 NGA,791,2026-04-10-nga-nitda-it-project-clearance-guidelines-2026,general,standing,in-force,2026-04-10,Nigeria Data Protection Act (NDPA) 2023,NGA-142,unrecovered,2026-12-25
 NGA,792,2026-04-01-nga-nitda-licensing-guidelines-it-clearance-assurance-firms,general,standing,in-force,2026-04,Nigeria Data Protection Act (NDPA) 2023,NGA-142,unrecovered,2026-12-25
+NGA,805,2026-12-30-nga-faan-vpass-mandatory-biometric-verification,general,standing,in-force,2026-12-30,Nigerian Data Protection Act,NGA-142,unrecovered,2026-12-31
+NGA,806,2026-12-29-nga-ai-cyberattacks-banks-fintechs-losses,general,authority,constituted,2026-12-29,Nigeria Data Protection Commission,NGA-120,system,2026-12-31
+NGA,807,2026-12-29-nga-data-black-market-identity-theft,general,authority,constituted,2026-12-29,Nigeria Data Protection Commission,NGA-120,system,2026-12-31
 SEN,332,2026-11-30-sen-cdp-senegal-atelier-plan-strategique-2026-2028,general,authority,constituted,2026-11-30,CDP,SEN-030,system,2026-12-02
 SOM,215,2026-12-26-somalia-begins-licensing-companies-holding-personal-data,general,authority,constituted,2026-12-26,Data Protection Authority,SOM-028,system,2026-12-27
 SOM,216,2026-12-26-somalia-dpa-first-private-sector-registration-dalkom,general,authority,constituted,2026-12-26,Data Protection Authority,SOM-028,system,2026-12-27
@@ -160,6 +163,8 @@ TGO,260,2026-12-17-tgo-lipdcp-en-mission-dechanges-aupres-de-lapdp-du-mali,gener
 TGO,272,2026-12-27-tgo-ipdcp-campagne-aneho-agbodrafo,general,authority,constituted,2026-12-27,Instance de Protection des Données à Caractère Personnel (IPDCP),TGO-053,unrecovered,2026-12-28
 TUN,120,2026-10-07-tun-gdpr-tunisian-law-and-ai-obligations-in-2026,general,authority,constituted,2026-10-07,INPDP,,"ruled: classed `authority`, not `general` (housekeeping 29); restates authority `constituted`, held as TUN-014",2026-10-23
 TZA,173,2026-07-20-tza-the-use-of-artificial-intelligence-ai-in-tanzania-what-entities-need-t,general,regulations,issued,2026-07-20,"Personal Data Collection and Processing Regulations, GN 449C of 2023",,"ruled: classed `regulation`, not `general` (housekeeping 29); restates regulations `issued`, held as TZA-022",2026-10-23
+TZA,367,2026-12-28-tza-q-a-28-december-2026,general,authority,constituted,2026-12-28,Personal Data Protection Commission,TZA-063,system,2026-12-31
+TZA,367,2026-12-28-tza-q-a-28-december-2026,general,standing,in-force,2026-12-28,"Personal Data Protection Act, 2022",TZA-065,system,2026-12-31
 ZAF,211,2021-06-01-cybercrimes-act-19-of-2020,general,standing,in-force,2021-06-01,"Protection of Personal Information Act, 2013",ZAF-067,system,2026-12-09
 ZAF,417,2026-11-16-zaf-inforeg-must-not-be-ai-regulator-says-ex-member,general,standing,in-force,2021-07-01,POPIA,ZAF-063,system,2026-11-21
 ZAF,449,2026-11-19-zaf-itweb-inforeg-cyber-defences-ai-governance,general,standing,in-force,2026-11-19,POPIA,ZAF-063,system,2026-11-21
@@ -204,3 +209,4 @@ ZWE,310,2026-12-14-bridging-the-digital-divide-young-people-and-policymakers-exp
 ZWE,319,2025-05-07-zwe-ai-governance-in-zimbabwe,general,standing,in-force,2021,Cyber and Data Protection Act,ZWE-086,system,2026-12-21
 ZWE,321,2026-12-21-intelwatch-watchtower-gvg-lesotho-zimbabwe,general,authority,constituted,2026-12-21,POTRAZ,ZWE-078,system,2026-12-23
 ZWE,324,2026-12-23-zwe-zimbabwe-2027-digital-id-rollout,general,standing,in-force,2026-12-23,Cyber and Data Protection Act,ZWE-086,system,2026-12-24
+ZWE,329,2026-12-28-zwe-how-zimbabwe-government-is-using-a-massive-us-19-million-system-t,general,authority,constituted,2026-12-28,POTRAZ,ZWE-078,system,2026-12-31

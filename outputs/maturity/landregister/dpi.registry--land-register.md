@@ -178,7 +178,7 @@ Mali put its one-stop land window online in 2026 for nine circles and Bamako; na
 
 ### Mauritania: 3 Established
 
-A digital land register was in service for part of the country in 2026; no source found reports national coverage.
+A digital land register served part of the country in 2026, with property services online; no source found reports national coverage.
 
 - The land directorate said citizens can now access their secured land documents, starting in Nouakchott and then regional capitals ([source, 2026-01-23](https://www.ami.mr/archives/250018)).
 - The Administration Générale des Domaines says it registers all contracts digitally on the Lagoud platform for real estate documents, with final copies delivered by e-mail or WhatsApp ([source, 2024-04-25](https://fr.madar.mr/actualites/mauritanie-procedures-pour-faciliter-lenregistrement-des-contrats-a-travers-une-plateforme-numerique/)).

@@ -41,3 +41,4 @@
 {"n": 173, "slug": "2025-04-01-eth-strengthening-public-procurement-in-ethiopia-successes-challenges-and", "facts": [{"sub_indicator": "use", "aspect": "use", "value": "inservice", "fact": "The Public Procurement and Property Authority states that the e-GP procurement system is integrated with the National ID for KYC, verifying local suppliers and government employees.", "as_of": "2025-04", "date_precision": "month", "system": "National ID", "class": "relying"}], "systems": [], "note": ""}
 {"n": 178, "slug": "2026-12-25-eth-digital-id-access-to-services-opinion", "facts": [], "systems": [], "note": "No service is said to verify people against Fayda."}
 {"n": 180, "slug": "2026-12-27-xaf-sumsub-deepfake-fraud-african-markets", "facts": [], "systems": [], "note": "No check against the national ID stated."}
+{"n": 181, "slug": "2026-12-29-attackers-went-around-national-digital-id-2026", "facts": [], "systems": [], "note": "No check against a national ID stated."}

@@ -6,7 +6,7 @@
 
 **Results published.** INE [released the final results of the RGPH 2024 on 20 November 2025](<https://c2a.portais.gov.ao/uploads/Relatorio_Sintese_CENSO_2024_INE_Nov_2025_c5fba11d70.pdf>). That was ten months after the main count ended. [Provincial reports followed](<https://censo2024.ine.gov.ao/ICOLE%20E%20BENGO.pdf>), the last for Luanda in February 2026.
 
-**A household survey published.** A 2026 Countdown 2030 report on Angola [measures health coverage against the results of the DHS 2023 household survey](<https://www.countdown2030.org/wp-content/uploads/2026/09/Angola.pdf>). It compares them with health-facility data and breaks them down by wealth, schooling and residence.
+**A household survey published.** In August 2025 INE [presented second-quarter results of its Employment Survey](<https://www.ine.gov.ao/noticias/detalhes/MjMwOTM%3D>), from 10,918 household interviews. It [released third-quarter results in November 2025](<https://www.ine.gov.ao/publicacoes/detalhes/NDc0MTc%3D>). A 2026 Countdown 2030 report on Angola [measures health coverage against the results of the DHS 2023 household survey](<https://www.countdown2030.org/wp-content/uploads/2026/09/Angola.pdf>). It compares them with health-facility data and breaks them down by wealth, schooling and residence.
 
 ***Also on file***. [REMPE 2019-2020](<https://estamosjuntos.co.ao/registadas-83-mil-empresas-em-angola/>); [Inquérito de Cobertura do Censo 2024](<https://censo2024.ine.gov.ao/ICOLE%20E%20BENGO.pdf>).
 

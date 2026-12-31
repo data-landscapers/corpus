@@ -726,6 +726,8 @@ KEN,LuLu Coastal Cable System,"LuLu (proposed, announced at ITW Africa 2026)",ot
 KEN,2Africa,2Africa cable,route,,,,2026-12-17-ken-demand-for-high-speed-internet-and-mobile-money-drives-kenya-s-ict-gro
 KEN,DARE 1,DARE 1 cable,route,,,,2026-12-17-ken-demand-for-high-speed-internet-and-mobile-money-drives-kenya-s-ict-gro
 KEN,Telkom Kenya cable landing stations,Kenya,route,,Telkom Kenya,,2026-12-17-telkom-kenya-infrastructure-first-pivot
+KEN,EASSy and SEACOM,Kenya,route,,,,2026-12-30-africa-internet-subsea-cables-rest-of-world
+KEN,Africa-1,Kenya,route,,Africa-1 consortium,,2026-12-30-africa-internet-subsea-cables-rest-of-world
 LBR,second subsea cable (planned),second subsea cable,other,,Government of Liberia (Ministry of Posts and Telecommunications),,2026-07-23-liberia-lta-commissioner-honnah-expanding-digital-access
 LBR,submarine cable at Monrovia (unnamed),one submarine cable already in Monrovia,route,,,,2026-01-29-liberia-verge-5g-revolution-observer
 LBR,second cable landing at Buchanan (planned),another cable landing in Buchanan,other,,,,2026-01-29-liberia-verge-5g-revolution-observer
@@ -753,6 +755,9 @@ LBY,Medusa,Libya,other,,,,2026-12-10-lby-o3-980m-medusa-benghazi-data-centre
 LBY,Medusa,Libya,route,submarine cable,Holding Company for Telecommunications / Libyan International Telecom Company,,2026-12-11-lby-medusa-submarine-cable-inaugurated-misrata
 LBY,Medusa International Submarine Cable System,Libya,other,,AFR-IX Telecom,,2026-12-14-lby-medusa-cable-live-within-15-days
 LBY,Medusa,Libya,other,,,,2026-12-14-sahel-new-internet-routes-to-the-sea
+LBY,Amdjarass-Kufra fibre link,"works launched, not in service",other,,Safitel Chad,,2026-12-29-tcd-chad-begins-1-028-km-fibre-optic-project-connecting-to-kufra-liby
+LBY,Medusa,capacity at Benghazi agreed for Chad; in-service status not stated,other,,,,2026-12-29-tcd-chad-begins-1-028-km-fibre-optic-project-connecting-to-kufra-liby
+LBY,Amdjarass-Koufra fibre link,"first stone laid, not in service",other,,,,2026-12-28-tcd-fibre-amdjarass-liaison-libye-ndjampost
 LSO,WACS,WACS,route,,Vodacom group (part-owner),,2018-02-13-lca-state-of-ict-lesotho-2016
 LSO,EASSy,EASSy,route,,Vodacom group (part-owner); capacity also used by Econet Telecom Lesotho,,2018-02-13-lca-state-of-ict-lesotho-2016
 LSO,SEACOM,SEACOM,route,,,used by Econet Telecom Lesotho,2018-02-13-lca-state-of-ict-lesotho-2016
@@ -778,6 +783,7 @@ MDG,LION,LION,route,,,,2023-02-10-axian-telma-2africa-landing-madagascar
 MDG,METISS,METISS,route,,,,2023-02-10-axian-telma-2africa-landing-madagascar
 MDG,2Africa,2Africa (Mahajanga branch),other,,Telma with Vodafone,"landed at Mahajanga; East system expected ready for service Q4 2023, not yet in service at the date of the release",2023-02-10-axian-telma-2africa-landing-madagascar
 MDG,DARE1 extension,DARE1 (planned landings at Mahajanga and Toliary),other,,Djibouti Telecom,"planned extension, not in service",2025-09-04 DARE1 subsea cable expansion to boost internet capacity
+MDG,METISS,Madagascar,route,,,,2026-12-30-africa-internet-subsea-cables-rest-of-world
 MLI,2Africa West,2Africa West,other,,CSquared (capacity),,2026-07-15 CSquared boosts internet by integrating with 2Africa West cable
 MLI,Equiano,Equiano,other,,,,2026-07-15 CSquared boosts internet by integrating with 2Africa West cable
 MLI,Kidira-Diboli Mali-Senegal backbone interconnection,Kidira-Diboli Mali-Senegal backbone interconnection,route,,SMTD-SA / Senegal Numerique,,2026-10-08-mali-senegal-kidira-fibre-interconnexion-ecofin
@@ -864,6 +870,7 @@ MUS,Mauritius Africa-Asia Cable (MAAC),Mauritius Africa-Asia Cable (MAAC),other,
 MUS,Mauritius Africa-Asia Cable (MAAC),Mauritius,route,,Mauritius Telecom and Emtel,,2026-12-10-mus-us-africa-summit-commitments-follow-through
 MUS,Google-led submarine cable,Mauritius,other,,,,2026-12-18-xaf-cca-africa-digital-single-market
 MUS,Mauritius Africa-Asia Cable (MAAC),Maurice,other,,"Mauritius Telecom, Emtel, Google",,2026-12-28-accord-sur-le-mauritius-africa-asia-cable-mt-et-emtel-faire-de-maurice
+MUS,METISS,Mauritius,route,,,,2026-12-30-africa-internet-subsea-cables-rest-of-world
 MWI,Umoja,Umoja,other,,,,2026-09-03-itweb-africa-east-africa-inland-digital-future
 MWI,2Africa,2Africa,other,,,,2026-09-03-itweb-africa-east-africa-inland-digital-future
 MWI,Airtel Malawi Tanzania protection link,"Additional protection capacity on its fibre link from Tanzania, to be completed by end January 2025",other,,Airtel Malawi,,2025-01-20-mwi-techafrica-airtel-international-fibre-links
@@ -907,6 +914,7 @@ NAM,Equiano,NAM,route,subsea cable,Google,,2026-04-23-ago-telecom-namibia-and-an
 NAM,Equiano,Equiano,route,,Google,,2025-07-14-bwa-three-years-on-paratus-has-used-equiano-to-shape-sadc-connectivity-lan
 NAM,West Africa Cable System (WACS),Namibia,route,submarine cable,,,2025-06-30-nam-telecom-namibia-works-on-network-optimisation
 NAM,West Africa Cable System (WACS),Swakopmund landing station,route,,,,2026-12-09-nam-oryx-fibre-coast-windhoek-open-access
+NAM,Equiano,Namibia,route,,Google,,2026-12-30-africa-internet-subsea-cables-rest-of-world
 NER,ACE,Africa Coast to Europe,other,,,,2026-04-01-watra-submarine-cable-resilience-recommendations
 NER,SAT-3/WASC,,other,,,,2026-04-01-watra-submarine-cable-resilience-recommendations
 NER,WACS,,other,,,,2026-04-01-watra-submarine-cable-resilience-recommendations
@@ -1293,6 +1301,7 @@ TZA,Paratus Tanzania PoP at Wingu Data Center,Tanzania,other,,Paratus Tanzania,,
 TZA,"SEACOM, EASSy and 2Africa cables",Tanzania,route,,,,2025-06-01-tza-wsis-20-country-report-tanzania
 TZA,National ICT Broadband Backbone (NICTBB),Tanzania,other,fibre,TTCL,,2024-02-23-tza-ttcl-yazidi-kujikita-kimataifa-kibiashara
 TZA,Kilimanjaro One Submarine Cable System,Tanzania,other,submarine cable,,,2025-11-12-tza-tanzania-imejipanga-kuwa-kitovu-cha-teknolojia-na-mawasiliano-afrika-m
+TZA,EASSy and SEACOM,Tanzania,route,,,,2026-12-30-africa-internet-subsea-cables-rest-of-world
 UGA,Seacom Nairobi-Kampala route,Nairobi-Kampala route,route,"DWDM, ASON",Seacom,,2026-06-17 Seacom deploys a new high-capacity Nairobi–Kampala route to strengthen East Africa's digital backbone
 UGA,G2M (Goma-to-Mombasa),G2M,route,,Paratus Group (with Roke Telkom in Uganda),,2026-02-09-paratus-goma-mombasa-fibre-highway-itweb
 UGA,Equiano,Equiano,other,,,,2026-02-09-paratus-goma-mombasa-fibre-highway-itweb
@@ -1325,6 +1334,7 @@ UGA,Kenya route,,route,,,,2026-09-04-nilepost-uetcl-uganda-tanzania-fibre-biddin
 UGA,Uganda-Tanzania fibre connection (UETCL/Samanga),,other,,UETCL; Samanga Utilities,,2026-09-04-nilepost-uetcl-uganda-tanzania-fibre-bidding
 UGA,Uganda cross-border fibre via Kenya and Tanzania,Uganda,route,terrestrial fibre to SEACOM and EASSy landings,,,2025-01-01-uga-ucc-s-role-in-strengthening-affordable-and-resilient-international-con
 UGA,Workonline Kampala-Nairobi routes,Workonline Communications,route,fibre,Workonline Communications,,2026-11-12-workonline-extends-into-uganda-raxio-kampala
+UGA,EASSy and SEACOM,Uganda,route,,,,2026-12-30-africa-internet-subsea-cables-rest-of-world
 ZAF,ReuNION,ReuNION,other,,"consortium led by La Reunion Connectee (Orange, Telco OI, Reunicable)",,2026-09-09-dcmag-free-cable-sous-marin-reunion-afrique-du-sud
 ZAF,SAFE,SAFE,other,,,,2026-09-09-dcmag-free-cable-sous-marin-reunion-afrique-du-sud
 ZAF,ReuNION,ReuNION,other,,"consortium led by La Reunion Connectee (Orange, Telco OI, Reunicable)",,2026-09-02-lequotidien-reunion-nouveau-cable-sous-marin-2028
@@ -1470,6 +1480,9 @@ ZAF,WACS,ZAF,route,submarine cable,,,2026-12-08-isoc-pulse-calypso-submarine-cab
 ZAF,SAT-3/WASC,ZAF,route,submarine cable,,,2026-12-08-isoc-pulse-calypso-submarine-cable-dependencies
 ZAF,ACE,ZAF,route,submarine cable,,,2026-12-08-isoc-pulse-calypso-submarine-cable-dependencies
 ZAF,ReuNION cable,Planned submarine cable from Reunion to South Africa,other,,"Consortium of La Reunion Connectee, Orange, ZEOP and Free",,2026-12-19-zaf-memento-cable-reunion-afrique-du-sud-etape-technique
+ZAF,West Africa Cable System,South Africa,route,,,,2026-12-30-africa-internet-subsea-cables-rest-of-world
+ZAF,Equiano,South Africa,route,,Google,,2026-12-30-africa-internet-subsea-cables-rest-of-world
+ZAF,METISS,South Africa,route,,,,2026-12-30-africa-internet-subsea-cables-rest-of-world
 ZMB,Umoja,Umoja,other,,Google (terrestrial spine built with Liquid Intelligent Technologies),,2025-09-22 Google plans to build four subsea cable connectivity hubs for Africa
 ZMB,Umoja,Umoja,other,,Google (terrestrial spine built with Liquid Intelligent Technologies),,2024-05-28 Google invests in terrestrial-subsea cable linking Kenya to Australia
 ZMB,Umoja,Umoja,other,,Google (terrestrial spine built with Liquid Intelligent Technologies),,2026-06-03 Submarine cables serving Africa

@@ -6,13 +6,13 @@
       "stage": "3",
       "census": "taken",
       "results": "",
-      "survey": "",
+      "survey": "published",
       "cap": "",
       "flags": "",
       "stage_sources": "EGY-004;EGY-006",
       "gaps": "No source found reports preliminary or final results of the census published.",
-      "note": "The World Bank's WDI and SPI both list a 2017 population census, inside the ten years, so stage 3; no results are on record, so not stage 4.",
-      "as_at": "2026-11-11"
+      "note": "A 2017 census is listed, inside the ten years, so stage 3. Family Health Survey 2025 results are out, but no census results are on record, so not stage 4.",
+      "as_at": "2026-12-31"
     }
   ]
 }

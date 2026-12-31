@@ -287,6 +287,7 @@ CMR,Orange Money,Cameroon,retail,,Orange,,2026-12-23-smobilpay-performance-degra
 CMR,Orange Cameroon remittance gateway,Cameroon,retail,,,,2026-12-22-pawapay-performance-degradation-affecting-cameroon-orange-remit-xs3z8c
 CMR,Orange money,CMR,retail,mobile money,Orange,,2026-12-22-smobilpay-perfomance-degradataion-of-orange-money-services-33l74b
 CMR,MTN mobile money,Cameroon,retail,,MTN,,2026-12-24-pawapay-performance-degradation-affecting-mtn-openapi-services-x9fh9q
+CMR,Mobile Money,Cameroon,retail,,,,2026-12-30-cmr-loi-de-finances-2027-au-cameroun-voici-les-12-mesures-phares-qui-impac
 COD,FlashApp,DRC,retail,,Flash,,2026-07-14-mastercard-flash-digital-financial-inclusion-drc-techafricanews
 COD,MainMoney,COD,retail,Keyo palm biometrics,AI.Tech,,2026-05-11-mainmoney-palm-biometrics-financial-inclusion-drc-biometricupdate
 COD,MainMoney,DR Congo,retail,palm-vein payment terminal,MainMoney,,2026-04-30-mainmoney-palm-vein-lancement-actualite
@@ -370,6 +371,7 @@ COM,Bank to Wallet - Wallet to Bank,Comores,retail,,EXIM Bank Comores,,2026-01-0
 COM,MVola,Comores,retail,,,,2026-01-05-com-plus-simple-plus-rapide-plus-pratique
 COM,Mvola,Comores,retail,mobile money,Telma Comores,,2024-02-05-com-partenariat-bic-comores-mvola-un-nouveau-service-pour-faciliter-les-tr
 COM,Bank to Wallet / Wallet to Bank,Comores,retail,bank-wallet transfer,Bic-Comores and Telma Comores,,2024-02-05-com-partenariat-bic-comores-mvola-un-nouveau-service-pour-faciliter-les-tr
+COM,mobile money,mobile money,retail,,,,2026-12-30-com-undp-algorithm-and-the-archipelago
 CPV,Makeba,Cabo Verde,retail,,Banco BAI,,2021-09-30-cpv-balai-estudo-moeda-eletronica-makeba
 CPV,Televinti4,Cabo Verde,retail,mobile app,SISP,,2024-03-03-cpv-expressodasilhas-televinti4-penetracao-baixa
 CPV,Vinti4 network,Cabo Verde,other,card network,SISP,,2024-03-03-cpv-expressodasilhas-televinti4-penetracao-baixa
@@ -1015,6 +1017,7 @@ MLI,Orange Money,Mali,retail,,,,2026-12-23-mli-ndc-energies-orange-money-sarali
 MLI,SARALI,Mali,retail,Orange Money,Orange Finances Mobiles Mali,,2026-12-24-mli-orange-money-ndc-energies-paiement-digital
 MLI,Moov Money,Mali,retail,Moov Money,Moov Africa Malitel,,2026-12-28-telecoms-moov-africa-malitel-prepare-sa-mutation-numerique-et-mise-sur
 MLI,PI-SPI,Mali,retail,PI-SPI,BCEAO,,2026-12-28-telecoms-moov-africa-malitel-prepare-sa-mutation-numerique-et-mise-sur
+MLI,SAMA Money,Mali,retail,mobile app,SAMA Money,,2026-12-30-mli-sama-money-carte-visa-virtuelle
 MOZ,Metix,Mozambique,retail,,SIMO,,2026-07-30-mozambique-metix-instant-payments-11000-daily-transfers
 MOZ,SIMOrede,Mozambique,retail,,SIMO,,2026-07-30-mozambique-metix-instant-payments-11000-daily-transfers
 MOZ,M-Pesa,Mozambique,retail,,,,2026-07-30-mozambique-metix-instant-payments-11000-daily-transfers
@@ -1237,6 +1240,7 @@ NGA,NIBSS Instant Payment,Nigeria,retail,,,,2026-12-29-africabriefing-mobile-mon
 NGA,National Payment Stack,Nigeria,retail,,,,2026-12-29-the-future-of-digital-payments-in-africa
 NGA,MTN Nigeria,Nigeria,retail,,,,2026-12-28-pawapay-nigeria-mtn-instability
 NGA,OPay,Nigeria,retail,,,,2026-12-28-xinhua-booming-mobile-payments-africa
+NGA,PalmPay,fintech app through which micro-insurance is bought,other,,,,2026-12-30-wellahealth-n500-health-insurance-profitable
 RWA,eKash,Rwanda,retail,National Instant Payment System,National Bank of Rwanda,,2026-10-09-bnr-moves-to-tackle-delayed-ekash-transfers
 RWA,eKash,Rwanda,retail,,National Bank of Rwanda,,2026-09-02-rwandas-new-ekash-payment-system-wins-praise-but-users-repor
 RWA,e-Kash,Rwanda,retail,common payment platform,,"banks, SACCOs, other financial service providers",2026-10-08-rwa-umunota-saccos-join-rwandas-e-kash-payment-system
@@ -1649,6 +1653,7 @@ TZA,Tanzania Instant Payment System (TIPS),TZA,retail,,,,2026-12-24-tza-bot-hold
 TZA,Tanzania Quick Response Code (TanQR),TZA,retail,,,,2026-12-24-tza-bot-holds-december-31-digital-payments-deadline
 TZA,Yas and Vodacom remittance gateways,Tanzania,retail,pawaPay,,,2026-12-27-pawapay-performance-degradation-affecting-tanzania-ya-l3xprb
 TZA,Lipa Namba,Lipa Namba,retail,Lipa Namba,,,2026-12-28-tza-cashless-payments-reliable-systems
+TZA,Mobile money,"93.9 million subscriptions, September 2026",retail,,,,2026-12-30-tza-tanzanias-2026-tech-breakthroughs-90-million-startup-funding-firs
 UGA,MTN MoMo,Uganda,retail,"MoMo app, USSD *165*3#",MTN Mobile Money (U) Limited,,2026-03-30-mtn-momo-power-of-momo-campaign
 UGA,MTN MoMo,Uganda,retail,mobile money,MTN Uganda,,2025-12-23 URA Launches Enhanced Tax Payment Services on MTN MoMo to Boost Digital Compliance
 UGA,URA tax payment on MTN MoMo,Uganda,other,USSD *165*18#,URA,,2025-12-23 URA Launches Enhanced Tax Payment Services on MTN MoMo to Boost Digital Compliance
@@ -1705,6 +1710,7 @@ UGA,Pesapal,Uganda,retail,,Pesapal Limited,,2026-12-22-kcb-group-completes-minor
 UGA,MTN Mobile Money,UGA,retail,MTN Mobile Money,MTN,,2026-12-21-ken-mpesa-cross-border-merchant-payments-eac
 UGA,Pesapal,Pesapal,other,,Pesapal Limited,,2026-12-28-uga-kcb-completes-pesapal-stake-acquisition
 UGA,MTN Mobile Money,Uganda,retail,MoMo,MTN,,2026-12-27-xea-trendsnafrica-mpesa-cross-border-merchant-payments
+UGA,mobile money,Uganda,retail,,,,2026-12-30-uga-ucc-suspends-airtel-uganda-sim-card-registration-services
 ZAF,Scan to Pay,ZAF,retail,Samsung Wallet,EFT Corp,,2026-08-31-itweb-co-za-samsung-digital-wallet
 ZAF,Capitec Pay,South Africa,retail,,Capitec Bank,,2026-08-06-compcom-approves-capitecs-walletdoc-acquisition
 ZAF,PayShap,South Africa,retail,Rapid Payments Programme,,,2026-08-06-compcom-approves-capitecs-walletdoc-acquisition

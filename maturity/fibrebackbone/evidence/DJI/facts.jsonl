@@ -30,3 +30,4 @@
 {"n": 55, "slug": "2025-10-14-xaf-starlink-expanding-in-africa", "facts": [], "systems": [], "note": "Nothing stated for this country."}
 {"n": 59, "slug": "2026-11-24-dji-djibouti-tend-la-fibre-optique-pour-connecter-administrations-coles-et-h-pi", "facts": [], "systems": [{"system": "Djibouti Fondement numerique public-site fibre", "country_label": "Djibouti", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "Fibre to hospitals, schools and administrative buildings is not a capital-to-regions backbone."}
 {"n": 60, "slug": "2026-10-01-2026-iiag-scorecard-djibouti", "facts": [], "systems": [], "note": "Infrastructure scores only; no fibre."}
+{"n": 61, "slug": "2026-12-20-dji-telecom-mobile-monopoly-reform", "facts": [], "systems": [], "note": "NetCatOnline is authorised to build a nationwide wired network and AfriFiber serves Djibouti City; no contract or works, reach beyond the capital or sale of backbone capacity is stated."}

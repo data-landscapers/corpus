@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-28-eth-untested-rules-ai-medical-care",
+ "facts": [],
+ "systems": [
+  {
+   "system": "DHIS2",
+   "country_label": "Ethiopia",
+   "class": "hmis",
+   "platform": "DHIS2",
+   "owner": "",
+   "tiers": ""
+  }
+ ],
+ "note": "Facility reporting through DHIS2 is stated, with no tiers, point of entry, clinic share or governance."
+}

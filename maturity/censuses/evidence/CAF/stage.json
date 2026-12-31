@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "census",
-      "stage": "4",
+      "stage": "5",
       "census": "taken",
       "results": "final",
-      "survey": "",
+      "survey": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "CAF-011;CAF-010",
-      "gaps": "No source found reports results of a national household survey published since October 2023.",
-      "note": "The statistics institute presented the main results of the RGPH-4 on 10 December 2026. No household survey results published since October 2023 are held, so not stage 5.",
-      "as_at": "2026-12-14"
+      "stage_sources": "CAF-015;CAF-011;CAF-010",
+      "gaps": "",
+      "note": "The main results of the RGPH-4 census were presented in December 2026, and the report of a national household living conditions survey in February 2025, so stage 5.",
+      "as_at": "2026-12-31"
     }
   ]
 }

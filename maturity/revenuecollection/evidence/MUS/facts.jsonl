@@ -76,3 +76,4 @@
 {"n": 332, "slug": "2026-01-01-ebrd-yas-2026-kenya-senegal-network-expansion-bw15", "facts": [], "systems": [], "note": "Nothing on paying taxes, duties or fees."}
 {"n": 336, "slug": "2026-12-27-mus-bilan-ministere-tic-2026", "facts": [{"sub_indicator": "revenue", "aspect": "payment", "value": "inservice", "fact": "The first phase of electronic payment of fixed penalty fines went into service on the Supreme Court website on 31 October 2026, the ICT ministry's review reports.", "as_of": "2026-10-31", "date_precision": "day", "system": "Supreme Court electronic payment of fixed penalties", "class": "revenue"}], "systems": [], "note": ""}
 {"n": 338, "slug": "2026-12-27-xaf-sumsub-deepfake-fraud-african-markets", "facts": [], "systems": [], "note": "No electronic tax or fee payment stated."}
+{"n": 341, "slug": "2026-12-30-africa-internet-subsea-cables-rest-of-world", "facts": [], "systems": [], "note": "Cable article; nothing on paying taxes or fees."}

@@ -9,10 +9,10 @@
       "survey": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "SEN-003;SEN-008;SEN-004",
-      "gaps": "No source found says whether the census figures are preliminary or final results.",
-      "note": "Figures from the 2023 census are cited from the statistics agency, and its 2025 employment survey is in its data archive. Every step is met, so 5.",
-      "as_at": "2026-12-30"
+      "stage_sources": "SEN-003;SEN-012;SEN-013",
+      "gaps": "No source found reports final results of the 2023 census.",
+      "note": "The statistics agency published provisional results of the 2023 census in July 2024, and household survey results since. Every step is met, so 5.",
+      "as_at": "2026-12-31"
     }
   ]
 }

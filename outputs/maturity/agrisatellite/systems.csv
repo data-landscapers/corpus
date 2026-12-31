@@ -256,6 +256,8 @@ RWA,Integrated geospatial platform for Food Basket Sites,Plateforme géospatiale
 RWA,Food Basket Sites digital monitoring system,Rwanda,agrisat,"satellite imagery, mobile application and management dashboard","Rwanda Space Agency, RAB and MINAGRI",,2026-12-18-rwa-new-digital-system-to-track-farm-productivity-food-basket-sites
 RWA,Smart Irrigation Application,Smart Irrigation Application (GeoHub Project),agrisat,,Rwanda Space Agency,,2026-12-21-rwa-satellite-data-strategic-partnerships-drive-rwandas-space-sector-growt
 RWA,Food Basket Sites (FoBaSi) geospatial platform,"FoBaSi geospatial platform, mobile field-reporting application and dashboard",agrisat,,"Rwanda Space Agency, RAB, MINAGRI",,2026-12-21-rwanda-digitises-monitoring-of-more-than-13-000-food-basket-sites-foba
+RWA,Deep-learning tree count from satellite imagery,national tree count for 2019 (research),other,"PlanetScope, Sentinel-1, Sentinel-2",academic researchers,,2026-01-01-rwa-mugabowindekwe-remote-sensing-tree-counting
+RWA,"Satellite and machine-learning tree count (PlanetScope, Sentinel-1 and -2)",research estimate of about 213 million trees in Rwanda,other,,university researchers,,2026-12-29-rwa-ai-tree-count-213-million
 SDN,FAO remote sensing assessment of cultivated cropland in the Sudan,Sudan,agrisat,remote sensing (Sentinel-2 and high-resolution imagery named for related Gezira report),FAO,,2025-01-01-fao-remote-sensing-cultivated-cropland-sudan-2024
 SDN,Digital investment map,Sudan,other,,National Investment Authority with Sudanese Survey Authority,,2026-10-13-sdn-investment-map-digital-governance
 SDN,Giga Project Connect,Sudan,other,,Giga (UNICEF and ITU),,2026-08-10-omdena-giga-unicef-sudan-ai-school-detection
@@ -285,6 +287,7 @@ SEN,Tolbi,Senegal,other,satellite imagery to voice advice,Tolbi (company),,2026-
 SEN,Agri Watch / smart agriculture platform,SEN,agrisat,,ASES,,2026-12-09-sen-saltis-2026-ases-geospatial-ai-platform-cdp-ai-authorisations
 SEN,Tolbi,Senegal,other,satellite imagery to voice guidance,Tolbi (company),,2026-12-09-gha-google-blog-accra-ai-centre-applied-ai-lab-demo-day
 SEN,Ninki-nanka,Ninki-nanka,agrisat,,SenSat,,2026-12-15-sen-ninki-nanka-constellation-observation-terre
+SEN,Centre de suivi ecologique (CSE),"territory monitoring from sensor data, e.g. bush fire detection",other,,government,,2026-12-29-sen-centre-intelligence-environnementale
 SLE,Coordination and Visualization Platform (CVP),Sierra Leone,other,,DSTI and Catholic Relief Services,,2026-06-30-dsti-crs-geospatial-data-mou
 SLE,Multi-Hazard Impact-based Forecasting and Early Warning and Early Action System,Sierra Leone,other,,,,2026-06-10-sierra-leone-gcf-sap033-climate-information-systems-faa-effective
 SLE,GeoApp/EADPAD,Sierra Leone,other,"ArcGIS Pro, tablets, satellite imagery",Statistics Sierra Leone,,2026-10-07-sle-sierraloaded-stats-sl-census-digital-systems-deployed
@@ -345,6 +348,8 @@ TZA,SAT-CARE,Tanzania,agrisat,"satellite-based agricultural information system, 
 TZA,National Food Security Bulletin,Tanzania,agrisat,bulletin using satellite-derived vegetation data,,,2026-09-25-thecitizen-tza-space-technology-agriculture-2026
 TZA,Rada 360,Tanzania,other,satellite crop monitoring platform,Rada 360 (private agritech),,2026-09-11-musa-mishamo-tanzania-satellite-farm-monitoring
 TZA,SAT-CARE,Tanzania,agrisat,satellite-based agricultural information system,Ministry of Agriculture (with IFAD and CIDCA),,2025-05-07-tza-ifad-and-china-partner-to-leverage-digital-solutions-for-climate-resil
+TZA,National Land Data Infrastructure (NLDI),"land records and geographic data hub being developed, with aerial imagery",other,,"Ministry of Lands, Housing and Human Settlements Development",,2026-09-11-tanzaniainvest-nldi-national-land-database-digital-land-services
+TZA,Deep-learning tree count from satellite imagery,national tree count for 2019 (research),other,"PlanetScope, Sentinel-1, Sentinel-2",academic researchers,,2026-01-01-rwa-mugabowindekwe-remote-sensing-tree-counting
 UGA,KijaniSpace Space-IoT Solution Box,Uganda,agrisat,Copernicus Earth Observation with IoT sensors,KijaniSpace,pilot,2026-08-03-kijanispace-greater-hope-farm-uganda
 UGA,SmartCane,Uganda,other,"Planet, Sentinel, Landsat, MODIS",Resilience BV,commercial sugarcane service,2025-10-24-smartcane-esa-space-solutions
 UGA,NASA Harvest,Uganda,agrisat,satellite imagery,NASA Harvest / University of Maryland,research,2026-03-12 Western AI models 'fail spectacularly' in farms and forests abroad

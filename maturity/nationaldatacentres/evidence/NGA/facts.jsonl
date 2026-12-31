@@ -230,3 +230,5 @@
 {"n": 718, "slug": "2026-12-27-nga-data-localisation-digital-realty-equinix-mtn-others-assure-cbn-of-read", "facts": [], "systems": [{"system": "Galaxy Backbone", "country_label": "Nigeria", "class": "datacentre", "platform": "", "owner": "", "tiers": ""}, {"system": "Medallion Data Centres", "country_label": "Nigeria", "class": "datacentre", "platform": "", "owner": "", "tiers": ""}], "note": "The document states no ownership for any data centre operator."}
 {"n": 719, "slug": "2026-12-29-xaf-habari-africa-ai-race-food-power-labs", "facts": [], "systems": [], "note": "No nationally owned data centre stated."}
 {"n": 720, "slug": "2026-12-29-xwa-sikafinance-mobile-money-uemoa-inclusion-financiere", "facts": [], "systems": [], "note": "No ownership stated for any data centre."}
+{"n": 722, "slug": "2026-12-30-tinubu-obi-atiku-rival-visions-nigerian-tech", "facts": [], "systems": [], "note": "No data centre's ownership or government hosting is stated."}
+{"n": 723, "slug": "2026-12-30-africa-internet-subsea-cables-rest-of-world", "facts": [], "systems": [], "note": "No data centre named."}

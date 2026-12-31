@@ -183,6 +183,7 @@ MLI,NINACAD digitised parcel register,Mali,land,,Secretariat Permanent de la Ref
 MLI,SITFI,Système d'Information sur les Titres Fonciers et l'Immobilier,land,,Direction générale des domaines et du cadastre,,2026-11-28-mli-abdoulaye-imrane-toure-sur-la-modernisation-de-l-administration-domani
 MLI,SIFGUF,Guichet unique du foncier,land,https://foncier.finances.ml,Ministère de l'Urbanisme et de l'Habitat,,2026-12-22-mli-guichet-unique-du-foncier-en-ligne
 MLI,Guichet unique du foncier,Guichet unique du foncier,land,,"Ministère de l'Urbanisme, de l'Habitat, des Domaines, de l'Aménagement du Territoire et de la Population",nine cercles and Bamako,2026-12-24-mli-conseil-des-ministres-guichet-unique-du-foncier
+MLI,DGDC online services portal (dgdc.gouv.ml),MLI,other,,Direction générale des Domaines et du Cadastre,,2026-12-30-mli-dgdc-portail-foncier-cadastral
 MOZ,Sistema digital para emissão do DUAT,Mozambique,land,,"Ministério da Agricultura, Ambiente e Pescas",,2026-04-23-governo-digitalizar-emissao-duat
 MOZ,SIGIT,Mozambique,land,,National Land Directorate (MTA),,2025-04-10-moz-worldbank-ieg-icr-review-land-administration-project
 MOZ,Beira municipal land registry database,Mozambique,land,,Municipality of Beira,one municipality,2025-03-25-moz-beira-s-land-registry-the-key-to-the-system-change-that-will-support-a
@@ -198,6 +199,7 @@ MRT,Registre biométrique national (ANRPTS),MRT,other,,Agence Nationale du Regis
 MRT,ReCAD,Référentiel National Numérique des Données Cadastrales,other,,,,2026-08-27-mrt-communique-du-conseil-des-ministres-du-27-aout-2026-communique-n-27-20
 MRT,registre foncier numérique national,Mauritanie,land,,,,2026-12-23-mrt-banque-mondiale-40-millions-reformes-registre-foncier-numerique
 MRT,national digital land registry,Mauritania,land,,,,2026-12-22-mrt-world-bank-press-release-second-reforms-dpf-40m
+MRT,Laagoud,MRT,land,Khidmaty,"Ministry of Domains, State Property and Land Reform",,2026-12-30-mrt-laagoud-services-fonciers-khidmaty
 MUS,LAVIMS,Mauritius,land,,Ministry of Housing and Land Use Planning,,2024-11-01-mus-cib-list-of-operational-systems
 MUS,Mauritius e-Registry System (MeRS),Mauritius,land,e-registry,Registrar General's Department,,2025-01-01-mus-upcoming-projects
 MWI,Land Information Management System (LIMS),Malawi,land,web-based,"Ministry of Lands, Housing and Urban Development","Lands, Surveys and Physical Planning departments",2026-08-04-malawi-reviews-digital-land-workflows
@@ -249,6 +251,7 @@ SEN,SIFCOM,Senegal,land,,PROCASEF,communal land offices,2025-12-27-sen-fidak-202
 SEN,electronic land book,Senegal,other,,DGID,planned,2025-12-27-sen-fidak-2025-panel-sur-la-dematerialisation-des-procedures-foncieres-le
 SEN,Suigil 2,Senegal,land,web and Android,DGID,"pilot zones, extension to Dakar region planned",2025-07-14-sen-la-taxe-fonciere-un-levier-strategique-pour-le-senegal
 SEN,système intégré de gestion foncière,Senegal,land,,DGCAF / DGID,,2026-12-05-sen-les-domaines-et-le-cadastre-detaches-de-la-dgid
+SEN,mining cadastre,Senegal,other,,Ministry of Mines,,2026-02-17-sen-senegal-scaling-up-beneficial-ownership-transparency-through-legal-ref
 SLE,Land Management Information System (LMIS),Sierra Leone,land,,"Ministry of Lands, Housing and Country Planning",,2026-09-15-sle-thisday-free-nationwide-land-registration-lmis
 SLE,Land Information System,Sierra Leone,land,,"Ministry of Lands, Housing and Country Planning",,2024-04-10-sierra-leone-land-administration-project-isr-seq-4
 SLE,Land Management Information System (LMIS),LMIS,land,,National Land Commission,,2025-07-01-sle-sierra-leone-progress-implementation-of-the-framework-for-effective-la
@@ -285,6 +288,7 @@ TUN,Géoportail cadastral,Tunisia,land,geoportal,Ministry of State Domains and L
 TUN,ONPF digitalisation strategy remote services,Tunisia,land,remote services,Office national de la propriété foncière,,2025-05-08-tun-vers-une-administration-sans-papier-la-propriete-fonciere-tunisienne-p
 TUN,Tunisian Land Information System (TLIS),Tunisia,land,,Ministry of Equipment and Housing / OTC,,2023-11-14-tun-immobilier-vers-la-mise-en-oeuvre-du-projet-tlis-pour-ameliorer-la-ges
 TUN,Tunisian Land Information System (TLIS),Tunisia,land,,Ministry of Equipment and Housing / OTC,,2023-11-14-tun-la-tunisie-va-enfin-se-doter-d-un-systeme-foncier-digitalise
+TUN,Tunisia Land Information System (TLIS),TLIS land information system,land,,Office de la topographie et du cadastre,,2026-12-30-tun-office-de-la-topographie-et-du-cadastre-ameliorer-la-performance-
 TZA,e-Ardhi,Tanzania,land,digital land-administration platform,"Ministry of Lands, Housing and Human Settlements Development",national,2026-09-20-tza-tanzaniainvest-e-ardhi-sign-land-titles-any-region
 TZA,Ardhi Kiganjani,Tanzania,other,ILMIS-based mobile platform,"Ministry of Lands, Housing and Human Settlements Development",,2026-09-20-tza-tanzaniainvest-e-ardhi-sign-land-titles-any-region
 TZA,National Land Data Infrastructure (NLDI),Tanzania,land,national land database,"Ministry of Lands, Housing and Human Settlements Development",national,2026-09-11-tanzaniainvest-nldi-national-land-database-digital-land-services

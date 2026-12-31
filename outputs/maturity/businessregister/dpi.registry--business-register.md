@@ -84,7 +84,7 @@ Firms could apply online to create a business in 2026; whether their number is s
 
 ### Burundi: 3 Established
 
-Firms could register online in 2024; whether their number is shared with tax or social security is not known.
+Firms could register online in 2026; whether their number is shared with tax or social security is not known.
 
 - The Agence de Développement du Burundi describes company and sole-trader registration, with commercial register fees of 100,000 FBU for a person and 200,000 FBU for a company, done online through the easybusiness.bi platform ([source, 2024-07-15](https://investburundi.bi/procedure-de-la-creation/)).
 - The Burundi Development Agency, with UNCTAD and the World Bank Group, launched Easybusiness.bi, a fully online single-window platform for business registration ([source, 2026](https://www.businessfacilitation.org/academy/projects/burundi/)).

@@ -24,3 +24,4 @@
 {"n": 82, "slug": "2026-12-14-gin-journees-fiscales-dgi-digitalisation", "facts": [], "systems": [], "note": "SAFIG is said to cover the business life cycle, but no taxpayer register or number is stated."}
 {"n": 84, "slug": "2026-12-28-gin-ogp-plateforme-numerique-regulation-publicite", "facts": [], "systems": [], "note": "NIF is named as a licence condition; nothing on a computerised taxpayer register."}
 {"n": 85, "slug": "2026-12-29-gin-18288-entreprises-immatriculees-2026", "facts": [], "systems": [], "note": "Nothing on a taxpayer register."}
+{"n": 87, "slug": "2026-12-29-gin-lfi-2027-numerisation-fiscale-douanes", "facts": [{"sub_indicator": "taxpayers", "aspect": "register", "value": "inservice", "fact": "Africa Guinée reports that the generalised E-Tax platform and the Safig 2 system allow tax registration to be done without paper.", "as_of": "2026-12-29", "date_precision": "day", "system": "E-Tax", "class": "tax"}], "systems": [], "note": ""}

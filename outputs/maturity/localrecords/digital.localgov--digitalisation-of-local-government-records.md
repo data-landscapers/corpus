@@ -1,6 +1,6 @@
 # Digitalisation of local government records: revenue records
 
-*As at 2026-09-30.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -36,13 +36,14 @@ The norm is the African Union's Digital Transformation Strategy, with the decent
 
 By February 2023, 169 of 184 councils had started using a centrally hosted billing system; no source found reports the share recording today.
 
-*Centrally collected.*
+*Centrally collected; Advancing.*
 
 - The Controller and Auditor General reviewed bills issued through the TAUSI system to 30 June 2025 and found TZS 1.22 billion issued by seven LGAs unpaid, and cites the revenue administration manual requiring system bills to update taxpayer records on payment ([source, 2025-06-30](https://www.nao.go.tz/uploads/Annual_General_Report_for_Audit_of_PO-RALG__Regional_Administrations_and_Local_Government_Authorities_FY_2024-25.pdf)).
 - The Controller and Auditor General's audit of FY2024/25 lists TAUSI as a revenue system managed by PMO-RALG as a centrally hosted application used by user public entities ([source, 2025](https://www.nao.go.tz/uploads/Annual_General_Report_for_Audit_of_Information_Systems_FY_2024-25.pdf)).
 - PMO-RALG instructed LGAs on 31 January 2023 to install TAUSI by 31 March 2023 and stop collecting on LGRCIS; the audit draws TAUSI collection reports for 184 LGAs' own-source revenue (TZS 1.46 trillion in 2024/25) through PMO-RALG ([source, 2025-06-30](https://www.nao.go.tz/uploads/Annual_General_Report_for_Audit_of_PO-RALG__Regional_Administrations_and_Local_Government_Authorities_FY_2024-25.pdf)).
 - PO-RALG's minister told the National Assembly that by February 2023, 169 councils had started to use TAUSI, which replaced LGRCIS in 2022/23; no total of councils is given in this document ([source, 2023-02](https://dailynews.co.tz/how-usaid-ps3-project-increased-efficiency-in-govt-systems/)).
 - The CAG says there is no budget for system implementation in 137 LGAs and recommends PO-RALG secure funding for the full rollout of TAUSI in all 184 LGAs ([source, 2024](https://www.nao.go.tz/uploads/Annual_General_Report_for_Audit_of_PO-RALG__Regional_Administrations_and_Local_Government_Authorities_FY_2023-24.pdf)).
+- A TAMISEMI officer said the government has started using AI in TAUSI to verify vehicle registrations so that parking charges are appropriate ([source, 2026-12-28](https://dailynews.co.tz/govt-deploys-ai-to-improve-parking-fee-accuracy/)).
 
 ### Uganda: 4 Operating
 

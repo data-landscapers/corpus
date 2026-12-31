@@ -208,3 +208,5 @@
 {"n": 684, "slug": "2026-12-28-zaf-eskom-spare-power-data-centres", "facts": [{"sub_indicator": "national", "aspect": "owner", "value": "foreign", "fact": "Daily Maverick treats Equinix, which runs the JN1 data centre in Ekurhuleni, as a US multinational.", "as_of": "2026-12-28", "date_precision": "day", "system": "Equinix JN1", "class": "datacentre"}], "systems": [], "note": ""}
 {"n": 685, "slug": "2026-12-29-ai-hogs-chips-africa-needs-for-cheap-phones", "facts": [], "systems": [], "note": "No South African data centre is mentioned."}
 {"n": 686, "slug": "2026-12-29-uga-kampala-report-2096-ai-climate-story", "facts": [], "systems": [], "note": "No data centre or owner stated."}
+{"n": 688, "slug": "2026-12-30-zaf-webber-wentzel-data-localisation-cross-border", "facts": [], "systems": [], "note": "Providers are not named and their ownership is not stated."}
+{"n": 689, "slug": "2026-12-30-africa-internet-subsea-cables-rest-of-world", "facts": [], "systems": [], "note": "No data centre named."}

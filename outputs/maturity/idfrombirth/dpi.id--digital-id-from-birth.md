@@ -22,11 +22,11 @@ The African Union's Digital Transformation Strategy asks for a digital legal ide
 |---|---|
 | 5 Mature | 0 |
 | 4 Operating | 5 |
-| 3 Established | 13 |
+| 3 Established | 14 |
 | 2 Nascent | 13 |
 | 1 Absent | 1 |
 | Unplaced | 1 |
-| No evidence | 21 |
+| No evidence | 20 |
 
 ## Countries
 
@@ -131,6 +131,12 @@ Children were given a unique ID number at birth registration in 2025, at least i
 - The NPC chairman said the NIN has been integrated into the e-CRVS system and newborns can now receive a NIN at birth. Over 15,000 children registered in Jigawa have birth certificates processed for NIN generation, the chairman said ([source, 2025-09-16](http://www.nationalpopulation.gov.ng/news/npc-chairman-joins-stakeholders-to-celebrate-the-7th-national-day-of-identity-in-abuja)).
 - The NPC's Assistant Director of Civil Registration says a unique NIN is now generated for each child during birth registration and tied to the mother ([source, 2024-09-26](https://blueprint.ng/birth-registration-npc-introduces-nin-integration-for-newborns-linked-to-mothers/)).
 - The National Population Commission's Lagos State commissioner says a newborn is assigned a NIN automatically at birth registration, provided at least one parent already has a NIN ([source, 2026-07-11](https://radionigeriaharmonyfm.com/the-hidden-cost-of-poor-death-record-interoperability/)).
+
+### Sierra Leone: 3 Established
+
+Children were registered in the national ID system at birth with a unique number in 2026; coverage of every birth is not known.
+
+- The NCRA's deputy director for ICT says the national ID system registers children at birth and that each person registered is assigned a unique National Identification Number ([source, 2026-12-30](https://www.biometricupdate.com/202612/sierra-leone-links-digital-farmer-registry-to-national-id-infrastructure)).
 
 ### South Africa: 3 Established
 
@@ -343,12 +349,6 @@ Nothing found names a unique number given at birth or says there is none, so no 
 Not established: Nothing found says whether a birth is given an identity number.
 
 ### Seychelles: No evidence
-
-Nothing found names a unique number given at birth or says there is none, so no stage is set.
-
-Not established: Nothing found says whether a birth is given an identity number.
-
-### Sierra Leone: No evidence
 
 Nothing found names a unique number given at birth or says there is none, so no stage is set.
 

@@ -131,3 +131,4 @@
 {"n": 573, "slug": "2026-12-28-digital-public-infrastructure-is-india-s-quietest-export", "facts": [], "systems": [], "note": "No authentication service is stated."}
 {"n": 574, "slug": "2026-12-27-eth-digital-transformation-anti-corruption", "facts": [], "systems": [{"system": "Fayda", "country_label": "Ethiopia", "class": "other", "platform": "", "owner": "", "tiers": ""}], "note": "Fayda is named but no authentication, e-signature or digital ID service is stated."}
 {"n": 575, "slug": "2026-12-27-xaf-sumsub-deepfake-fraud-african-markets", "facts": [], "systems": [], "note": "No authentication service stated."}
+{"n": 578, "slug": "2026-12-29-attackers-went-around-national-digital-id-2026", "facts": [], "systems": [], "note": "Only an API flaw in passport, visa or immigration systems; no authentication service stated."}

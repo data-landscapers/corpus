@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "frombirth",
-      "stage": "no evidence",
-      "number": "",
+      "stage": "3",
+      "number": "inservice",
       "national": "",
       "complete": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "",
-      "gaps": "Nothing found says whether a birth is given an identity number.",
-      "note": "Rebuild: No row on this sub-indicator is held, so no stage is set.",
-      "as_at": "2026-11-07"
+      "stage_sources": "SLE-001",
+      "gaps": "No source found since October 2023 says every registered birth across the country receives the number.",
+      "note": "The NCRA's deputy ICT director said in December 2026 that children are registered in the national ID system at birth and given a number, so stage 3. A general statement does not show every registered birth gets one, so not stage 4.",
+      "as_at": "2026-12-31"
     }
   ]
 }

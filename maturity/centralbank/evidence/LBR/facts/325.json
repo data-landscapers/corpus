@@ -1,0 +1,15 @@
+{
+ "slug": "2026-12-28-lbr-cbl-eoi-supervisory-reporting-system",
+ "facts": [],
+ "systems": [
+  {
+   "system": "Supervisory Reporting System",
+   "country_label": "bank regulatory returns platform, expressions of interest only",
+   "class": "other",
+   "platform": "",
+   "owner": "Central Bank of Liberia",
+   "tiers": ""
+  }
+ ],
+ "note": "Bank supervision system; 'payment systems' are named only as systems to integrate with, with no payments mandate, licensing, switch or PAPSS stated."
+}

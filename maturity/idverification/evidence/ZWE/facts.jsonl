@@ -24,3 +24,4 @@
 {"n": 102, "slug": "2026-12-15-zimbabwe-electronic-traffic-management", "facts": [], "systems": [], "note": "Vehicle owner records are used; no check against the national ID stated."}
 {"n": 103, "slug": "2026-12-20-zwe-ecocash-to-open-its-platform-to-banks-fintechs-and-developers-zifm-ste", "facts": [], "systems": [], "note": "Article on EcoCash opening its platform to partners; states nothing this study asks."}
 {"n": 105, "slug": "2026-12-27-xaf-sumsub-deepfake-fraud-african-markets", "facts": [], "systems": [], "note": "No check against the national ID stated."}
+{"n": 107, "slug": "2026-12-28-zwe-how-zimbabwe-government-is-using-a-massive-us-19-million-system-t", "facts": [], "systems": [{"system": "SIM registration database", "country_label": "Zimbabwe", "class": "other", "platform": "", "owner": "POTRAZ", "tiers": ""}], "note": "Matching of a vendor tool to the SIM register is described; no check against the national ID stated."}

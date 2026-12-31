@@ -56,3 +56,4 @@
 {"n": 277, "slug": "2025-09-01-bfa-id-day-2025-plateforme-d-acces-a-la-base-de-donnees-de-l-oni", "facts": [], "systems": [], "note": "Gives no count or share of people enrolled."}
 {"n": 278, "slug": "2026-12-27-bfa-gao-enrolement-identifiant-unique", "facts": [], "systems": [], "note": "No count or share of people enrolled."}
 {"n": 279, "slug": "2026-12-26-bfa-boulkiemde-1200-enroles-cib-aes", "facts": [], "systems": [], "note": "A count of over 1,200 enrolled in one province; no national count or share."}
+{"n": 283, "slug": "2026-12-29-bfa-casem-83-percent-digital-workplan-2026", "facts": [], "systems": [{"system": "fID", "country_label": "système fID / Identifiant unique", "class": "idsystem", "platform": "", "owner": "", "tiers": ""}], "note": "Mass enrolment is launched but no count or share is given."}

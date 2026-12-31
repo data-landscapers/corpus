@@ -51,6 +51,7 @@ COM,Registre social unique,Comores,other,,Direction Générale de la Protection 
 CPV,Cadastro Social Único (CSU),Cabo Verde,other,,Government of Cabo Verde,,2025-02-03-cpv-bo-decreto-lei-3-2025-rede-seguranca-csu
 CPV,Base de Dados do sistema de pensões do regime não contributivo,Cabo Verde,socialmis,,Centro Nacional de Prestações Sociais (CNPS),Pensão Social,2025-02-03-cpv-bo-decreto-lei-3-2025-rede-seguranca-csu
 CPV,Sistema Integrado da Providência Social,Cabo Verde,socialmis,,Instituto Nacional de Previdência Social,,2025-12-18-worldbank-govtech-dataset-dec2025
+CPV,Cadastro Social Único,Cabo Verde,other,,"Ministério da Família, Inclusão, Desenvolvimento Social e Trabalho",,2026-12-29-cpv-incidente-informatico-cadastro-social-unico
 DJI,Social Registry,Djibouti,other,,Ministry of Social Affairs and Solidarities,,2025-03-14-wb-dji-007-djibouti-integrated-community-resilience-project
 DJI,CNSS - Caisse Nationale de Sécurité Sociale,Djibouti,socialmis,,CNSS,,2025-12-18-worldbank-govtech-dataset-dec2025
 DZA,SIGAS / SIGMA,Algeria,,,CNAS,,2025-12-18-worldbank-govtech-dataset-dec2025
@@ -223,6 +224,7 @@ ZAF,NISPIS,South Africa,socialmis,,Department of Social Development,,2024-08-02-
 ZAF,SRD system,South Africa,socialmis,SASSA online platform,SASSA,,2025-11-19-zaf-pmg-sassa-srd-vulnerabilities-verification
 ZAF,Government Employees Pension Fund (GEPF),South Africa,socialmis,,South African Social Security Agency,,2025-12-18-worldbank-govtech-dataset-dec2025
 ZAF,Social Work Integrated Management System (SWIMS),South Africa (Western Cape),socialmis,mobile and desktop app,Western Cape Department of Social Development and Department of the Premier,,2024-07-29-zaf-innovative-new-swims-app-a-game-changer-for-social-workers
+ZAF,SASSA verification systems,South Africa,socialmis,,South African Social Security Agency,,2026-12-29-zaf-stricter-sassa-verification-sees-agency-shedding-grant-recipients
 ZMB,GBV management information system,Zambia,socialmis,,"GEWEL 2 project, Gender Division",,2025-11-10-zambia-gewel2-additional-financing-project-paper
 ZMB,national Social Registry,Zambia,other,,,,2025-11-10-zambia-gewel2-additional-financing-project-paper
 ZMB,PISMIS,Zambia,socialmis,,Pensions Insurance Authority,,2025-12-18-worldbank-govtech-dataset-dec2025

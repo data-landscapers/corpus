@@ -21,8 +21,8 @@ The TADAT framework asks for every taxpayer to hold one unique identifier in one
 | Stage | Countries |
 |---|---|
 | 5 Mature | 3 |
-| 4 Operating | 19 |
-| 3 Established | 18 |
+| 4 Operating | 20 |
+| 3 Established | 17 |
 | 2 Nascent | 2 |
 | 1 Absent | 0 |
 | Unplaced | 7 |
@@ -69,6 +69,13 @@ The taxpayer number was obtained at business registration in 2026; no source fou
 - The Direction Générale des Impôts FAQ says taxpayers are registered in the registre des contribuables or the software for Identifiants financiers uniques (IFU), and that salaried users can use the eSintax platform to file declarations ([source, 2023-10-17](https://dgi.bf/faq-immatriculation-des-contribuables/)).
 - CEFORE says one fee paid online covers RCCM business registration, IFU (the single financial identifier for tax), CNSS and CPC, so the IFU is obtained at business registration ([source, 2026-11-13](https://creerentreprise.me.bf/)).
 - The Direction Générale des Impôts FAQ says customs clearance procedures linked to foreign trade cannot be carried out without an IFU, the single number issued to users of the financial administration ([source, 2023-10-17](https://dgi.bf/faq-immatriculation-des-contribuables/)).
+
+### Burundi: 4 Operating
+
+Online company registration issued a tax number in 2026; no source found reports a tie to the national ID.
+
+- The OBR states its e-KORI platform entered service on 4 August 2026, from which date all new taxpayer registration applications are made exclusively online and the certificate is sent by email ([source, 2026-08-04](https://obr.bi/index.php/e-kori)).
+- The Burundi Development Agency's page says the tax number (NIF) is obtained through the online business registration, run with the Burundi Revenue Authority, alongside the trade register number ([source, 2026-12-30](https://easybusiness.bi/services/enregistrer-societe)).
 
 ### Cape Verde: 4 Operating
 
@@ -198,13 +205,6 @@ The identity card number also served as the taxpayer number in 2025; no source f
 
 - Angola's SEPE e-services portal lists a free online service, 'Consulta de NIF', to consult the information associated with a person's NIF ([source, 2026-08-05](https://sepe.gov.ao/catalogo/eservicos)).
 - Secretary of State Osvaldo Amaro said synchronisation with the tax administration (AGT) lets the Bilhete de Identidade number correspond to the taxpayer number (NIF) ([source, 2025-09-18](https://pti.ao/ministerio-da-justica-reitera-aposta-nas-tic-para-modernizar-e-simplificar-servicos/)).
-
-### Burundi: 3 Established
-
-Taxpayers were registered on computer in 2026; no source found reports a number shared with business registration or customs.
-
-- The OBR announced that from 4 August 2026 all new taxpayer registration applications are processed exclusively online on its e-KORI platform, with the certificate of registration sent by email ([source, 2026-08-04](https://abpinfo.bi/2026/08/06/e-kori-toutes-les-nouvelles-demandes-dimmatriculation-desormais-en-ligne-a-partir-du-4-aout/)).
-- The OBR states its e-KORI platform entered service on 4 August 2026, from which date all new taxpayer registration applications are made exclusively online and the certificate is sent by email ([source, 2026-08-04](https://obr.bi/index.php/e-kori)).
 
 ### Cameroon: 3 Established
 

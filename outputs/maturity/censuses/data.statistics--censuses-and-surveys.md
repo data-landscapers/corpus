@@ -20,9 +20,9 @@ The African Charter on Statistics (2009) and SHaSA 2 ask each country to produce
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 24 |
-| 4 Operating | 11 |
-| 3 Established | 8 |
+| 5 Mature | 26 |
+| 4 Operating | 10 |
+| 3 Established | 7 |
 | 2 Nascent | 9 |
 | 1 Absent | 1 |
 | Unplaced | 1 |
@@ -45,6 +45,22 @@ Figures from the 2022 census have been published, and results of a 2024 househol
 - Statistics Botswana presented findings of the nationally representative 2024 Household Access and Individual Use of ICTs Survey (fieldwork June to August 2024), e.g. internet use 57.5%; no release date given, so the document's published date is used ([source, 2026-09-09](https://www.itu.int/itu-d/meetings/wp-content/uploads/IPS/documents/46/10_EGH2026_DataCollectionBotswana_TebogoTsienyane.pdf)).
 - The annual report gives a 2022 actual count of 2,359,609 people and states the Population and Housing Census was conducted ([source, 2022](https://statsbots.org.bw/sites/default/files/documents/Statistics%20Botswana%20Annual%20Report%202023-24.pdf)).
 - The brief refers to the 2022 Population and Housing Census as a de facto count of the entire population ([source, 2022](https://www.statsbots.org.bw/sites/default/files/publications/BOTSWANA%20MULTI%20TOPIC%20HOUSEHOLD%20SURVEY%202024%205%20%20%20%20Labour%20Force%20Preliminary%20Stats%20Brief.pdf)).
+
+### Burkina Faso: 5 Mature
+
+Final results of the 2019 census were published in 2022, and national employment survey results were presented in 2025.
+
+- The document states the 5th national population and housing census (RGPH) was enumerated in November to December 2019, counting 20,505,155 residents ([source, 2019-12](https://www.insd.bf/fr/file-download/download/public/2073)).
+- INSD published the key final results (definitive results) of the 5th RGPH in June 2022 ([source, 2022-06](https://www.insd.bf/fr/file-download/download/public/2073)).
+- INSD presented the results of its baseline national employment and informal sector survey (ENB-ESI) and its first half-yearly national employment survey (ENES), reporting an employment rate of 69.1% in 2024 ([source, 2025-04-10](https://www.insd.bf/index.php/fr/node/2177)).
+
+### Central African Republic: 5 Mature
+
+Census results were presented in December 2026, and a household living conditions survey report in February 2025.
+
+- Oubangui Médias reports that ICASEES presented in Bangui the report of the harmonised survey on household living conditions, carried out by the government and the World Bank ([source, 2025-02-14](https://oubanguimedias.com/2025/02/17/icasees-presente-les-resultats-de-lenquete-harmonisee-sur-les-conditions-de-vie-des-centrafricains/)).
+- ICASEES officially presented the main results of RGPH-4 to the National Census Commission on 10 December 2026, counting 6,656,269 inhabitants against 3,895,139 in 2003 ([source, 2026-12-10](https://icasees.org/actualites/449-rgph4-resultats-6659269-habitants-premiere-pierre-r5)).
+- ICASEES states that the main enumeration of the fourth population and housing census (RGPH-4), fully digital, ran from 8 December 2025 to 31 January 2026 ([source, 2026-01-31](https://icasees.org/actualites/449-rgph4-resultats-6659269-habitants-premiere-pierre-r5)).
 
 ### Cote d'Ivoire: 5 Mature
 
@@ -161,8 +177,8 @@ The 2022 census was counted and its main results published in 2023, and a demogr
 Figures from the 2023 census have been published, and a 2025 employment survey is in the statistics agency's archive.
 
 - ANSD's archive lists the national employment survey (ENES) first quarter 2025 as a dataset with licensed files, last modified 21 October 2025; the page gives no release date, so the last-modified date is used ([source, 2025-10-21](http://anads.ansd.sn/index.php/catalog)).
-- Economist Seydou Bocoum cites the RGPH-5 census of the national statistics agency ANSD for 40.5% of people aged six and over being illiterate in 2023 ([source, 2023](https://www.osiris.sn/note-publique-au-premier-ministre-identite-numerique-et-e-gouvernement-les.html)).
-- The ANEC director general cites RGPH-5 data showing 5.3% of the population and 8.9% of under-5s have no birth certificate, so the fifth census has been taken; the document gives no enumeration date and the year 2023 is inferred from his comparison with 2023 survey data ([source, 2023](https://www.seneweb.com/fr/news/Dossier/enquete-nes-mais-invisibles-33-un-enfant-sur-cinq-nest-toujours-pas-enregistre-a-letat-civil-au-senegal-les-eclairages-du-dg-de-lanec_n_500404.html)).
+- ANSD reports that its fifth population and housing census (RGPH-5) counted a resident population of 18,126,390 in Senegal in 2023 ([source, 2023](https://www.ansd.sn/actualite/les-principaux-resultats-du-5e-recensement-general-de-la-population-et-de-lhabitat-du)).
+- ANSD published the provisional results of RGPH-5 at a ceremony chaired by the Minister of Economy, Planning and Cooperation ([source, 2024-07-09](https://www.ansd.sn/actualite/les-principaux-resultats-du-5e-recensement-general-de-la-population-et-de-lhabitat-du)).
 
 ### South Africa: 5 Mature
 
@@ -215,31 +231,27 @@ The 2022 census was counted and its results published, and a household survey wa
 - The Herald says the Population and Housing Census was taken in April 2022 in Zimbabwe ([source, 2022-04](https://www.heraldonline.co.zw/digital-inclusivity-leaving-no-place-no-person-behind/)).
 - The minister said the 2025 ICT Household Survey by ZIMSTAT and POTRAZ, released in July, shows 75.5 percent of households have home internet access and 11.2 percent own a computer ([source, 2026-07](https://www.heraldonline.co.zw/it-must-create-jobs-improve-services-minister/)).
 
-### Burkina Faso: 4 Operating
-
-Final results of the 5e RGPH were published in 2022; no household survey published since 2023 is known.
-
-- INSD published the key final results (definitive results) of the 5th RGPH in June 2022 ([source, 2022-06](https://www.insd.bf/fr/file-download/download/public/2073)).
-
 ### Burundi: 4 Operating
 
-The RGPHAE 2024 was counted in 2024 and its preliminary results published in March 2025; no recent household survey is on record.
+The RGPHAE 2024 was counted in 2024 and its final results published in October 2026; no recent household survey is on record.
 
-- Decree 100/032 of 27 March 2025 publishes preliminary results of the RGPHAE 2024 census, counting 12,332,788 residents and 2,724,457 ordinary households, pending definitive results; the decree gives no enumeration date, so the census edition year is used ([source, 2024](https://presidence.gov.bi/wp-content/uploads/2025/04/decret-RGPHAE-2024.pdf)).
-- INSBU's results pages state the RGPHAE 2024 census was carried out in 2024, counting 12,332,788 residents by exhaustive enumeration; the results shown are preliminary, published under decree 100/032 of 27 March 2025 ([source, 2024](https://www.insbu.bi/resultatRGPHAE2024)).
+- The Primature of Burundi announced the publication of the decree releasing the final results of the 2024 general census of population, housing, agriculture and livestock ([source, 2026-10-24](https://primature.gov.bi/le-decret-portant-publication-des-resultats-definitifs-du-rgphae-2024/)).
+- Burundi carried out its combined population, housing, agriculture and livestock census (RGPHAE) in 2024, run entirely in digital mode ([source, 2024](https://burundi.unfpa.org/fr/news/coop%C3%A9ration-sud-sud-la-guin%C3%A9e-%C3%A9quatoriale-sinspire-de-lexp%C3%A9rience-burundaise-du-recensement)).
 
-### Central African Republic: 4 Operating
+### Congo: 4 Operating
 
-Main results of the census counted in 2025 and 2026 were presented in December 2026; no household survey published since 2023 is known.
+Congo published final results of its 2023 census in November 2026; no household survey results since October 2023 have been found.
 
-- ICASEES officially presented the main results of RGPH-4 to the National Census Commission on 10 December 2026, counting 6,656,269 inhabitants against 3,895,139 in 2003 ([source, 2026-12-10](https://icasees.org/actualites/449-rgph4-resultats-6659269-habitants-premiere-pierre-r5)).
-- ICASEES states that the main enumeration of the fourth population and housing census (RGPH-4), fully digital, ran from 8 December 2025 to 31 January 2026 ([source, 2026-01-31](https://icasees.org/actualites/449-rgph4-resultats-6659269-habitants-premiere-pierre-r5)).
+- Congo's Primature reports that the Prime Minister officially published the final thematic results of the fifth General Population and Housing Census (RGPH-5) in Brazzaville ([source, 2026-11-10](https://www.primature.gouv.cg/2026/11/11/anatole-collinet-makosso-officialise-la-publication-des-resultats-du-rgph-5/)).
+- ADIAC says the fifth general population census was conducted in December 2023 ([source, 2023-12](https://www.adiac-congo.com/content/numerique-les-tuyaux-ont-gagne-du-terrain-lusage-cherche-encore-le-sien-171228)).
+- The INS opened a workshop on 27 November 2025 to validate indicators and tables drawn from the fifth national population and housing census (RGPH-5), whose data were already collected and whose preliminary results were on display; the article gives no enumeration date, so the document's publication date is used ([source, 2025-11-29](https://www.adiac-congo.com/content/statistiques-lins-ouvre-latelier-national-de-validation-des-indicateurs-du-rgph-5-168128)).
 
 ### Djibouti: 4 Operating
 
-Final results of the RGPH-3 2024 were published in 2026; no household survey published since 2023 is known.
+Final results of the RGPH-3 2024 were announced in 2025; no household survey published since 2023 is known.
 
 - UNFPA Djibouti lists the 73-page definitive-results report of the third census (RGPH-3) as published; the site's date reads 1 January 2026 and may be a system default ([source, 2026-01](https://djibouti.unfpa.org/fr/publications/le-rapport-des-r%C3%A9sultats-d%C3%A9finitifs-du-troisi%C3%A8me-recensement-g%C3%A9n%C3%A9ral-de-la-population)).
+- The Presidency announced after the council of ministers that final results of the 2024 census set the resident population at 1,066,809 ([source, 2025-06-17](https://afrique.le360.ma/societe/recensement-general-2024-djibouti-compte-officiellement-1066809-habitants_2BL4QIRK6FCJBHS5S7PEIPUAAY/)).
 
 ### Ghana: 4 Operating
 
@@ -318,13 +330,6 @@ The RGPH 2017 was counted in 2017; no results of it are known to be out.
 
 - The INSEED microdata archive lists the Recensement General de la Population et de l'Habitat 2017 (data years 2017-2018), added 24 October 2025 ([source, 2017](https://www.nada.inseed-comores.org/index.php/home)).
 
-### Congo: 3 Established
-
-Congo counted its fifth census in December 2023; no published results of it are known.
-
-- ADIAC says the fifth general population census was conducted in December 2023 ([source, 2023-12](https://www.adiac-congo.com/content/numerique-les-tuyaux-ont-gagne-du-terrain-lusage-cherche-encore-le-sien-171228)).
-- The INS opened a workshop on 27 November 2025 to validate indicators and tables drawn from the fifth national population and housing census (RGPH-5), whose data were already collected and whose preliminary results were on display; the article gives no enumeration date, so the document's publication date is used ([source, 2025-11-29](https://www.adiac-congo.com/content/statistiques-lins-ouvre-latelier-national-de-validation-des-indicateurs-du-rgph-5-168128)).
-
 ### Egypt: 3 Established
 
 A census was counted in 2017 and the next is set for 2028; no release of 2017 results is known.
@@ -341,7 +346,7 @@ The RGPH-3 2018 was counted in 2018; no results of it are known to be out.
 
 ### Benin: 2 Nascent
 
-A population census was being prepared in 2024; none counted since 2016 is known.
+A population census was being prepared in 2025; none counted since 2016 is known.
 
 - INStaD director general Laurent Mahounou announced that main mapping for the fifth census (RGPH5) began on 19 March 2024 in the remaining 74 communes for two months, after a pilot in Cotonou, Cove and Parakou ([source, 2024-03-19](https://www.banouto.bj/societe/article/20240323-recensement-general-de-la-population-au-benin-rgph5-demarrage-de-la-cartographie-principale-dans-74-communes)).
 - INStaD says it trained about fifty trainers from 22 to 25 January 2024 ahead of cartographic mapping for the fifth census (RGPH5), after a mapping pilot in Cotonou, Cove and Parakou in September-October 2023 ([source, 2024-01-25](https://rgph5.instad.bj/2024/02/01/linstad-organise-la-formation-des-formateurs-rgph5/)).
@@ -369,13 +374,13 @@ The World Bank approved support for census preparations in December 2026; no cen
 
 ### Libya: 2 Nascent
 
-A population census was being prepared in 2026; none counted since 2016 has been found.
+A census was being prepared in 2026 and household survey results came out in 2025; no census counted since 2016 has been found.
 
 - The General Information Authority confirmed on 1 July 2026, at a meeting chaired by the Minister of Planning, its technical readiness for the General Population Census project ([source, 2026-07-01](https://www.gia.gov.ly/en/2026/07/02/the-general-authority-for-information-confirms-its-technical-readiness-for-the-general-population-census-and-accompanying-censuses-project/)).
 
 ### Niger: 2 Nascent
 
-A population census was being prepared in 2025; none counted since 2016 is known.
+A population census was being prepared in 2026; none counted since 2016 is known.
 
 - The acting INS Director General said at the 8 October 2025 SYNPIS congress that the 5th population and housing census (after 1977, 1988, 2001 and 2012) is fully financed with partners' support, budget estimated above 35 billion FCFA, and in active preparation ([source, 2025-10-08](https://www.lesahel.org/7e-congres-ordinaire-du-syndicat-national-du-personnel-de-linformation-statistique-synpis-le-recensement-general-de-la-population-le-bilan-du-mandat-ecoule-et-le-renouvellement-du-b/)).
 - A related-posts list on the INS page carries a headline, dated 7 April 2025, on the continued pilot enumeration of the 5th general population and housing census ([source, 2025-04-07](https://www.stat-niger.org/?p=5392)).
@@ -389,7 +394,7 @@ A population census was being prepared in 2026; none counted since 2016 is known
 
 ### Somalia: 2 Nascent
 
-A population census was being prepared in 2025; none counted since 2016 is known.
+A population census was being prepared in 2026; none counted since 2016 is known.
 
 - WorldPop says it trained Somalia National Bureau of Statistics and UNFPA staff in an 8-day workshop in Nairobi to delineate pre-census enumeration areas in five districts (Dhusamareeb, Baidoa, Kaxda, Belet Weyne, Kismayo) for the upcoming national census, with full enumeration of those districts to follow if security permits; the last successful census was 50 years ago ([source, 2025-04-15](https://www.worldpop.org/blog/building-census-readiness-geospatial-training-boosts-capacity-for-somali-statisticians/)).
 

@@ -390,6 +390,7 @@ SOM,National Payment System (RTGS),Somalia,other,,Central Bank of Somalia,,2026-
 SOM,SOMQR,Somalia,other,,Central Bank of Somalia,,2026-07-26-sonna-central-bank-one-payments-network
 SOM,PAPSS,Somalia,other,,,,2026-07-26-sonna-central-bank-one-payments-network
 SOM,PAPSS,Somalia,other,Pan-African Payment and Settlement System,PAPSS,Live soon,2026-06-01-papss-payments-network-coverage-june-2026
+SOM,Electronic Travel Authorisation (eTAS),Somalia,revenue,Empire Tech Solutions,Immigration and Citizenship Agency,,2026-12-28-som-evisa-charge-investigation
 SSD,Capital Pay,South Sudan,revenue,,,,2026-07-25-south-sudan-revenue-authority-changes-tax-payment
 SSD,bank-linked digital payment system for passports and national ID,South Sudan,revenue,commercial bank in the immigration compound,National Revenue Authority,,2026-01-19 South Sudan introduces digital payment system for passports after supply crisis
 SSD,Juba City Council digital payment system,South Sudan,other,,Juba City Council,city council,2026-10-31-ssd-juba-city-council-launches-digital-payment-system-to-improve-transpare
@@ -473,6 +474,7 @@ TZA,E-filing system,Tanzania Revenue Authority e-filing,other,,Tanzania Revenue 
 TZA,ZanMalipo,Tanzania (Zanzibar),other,,,,2026-12-17-tza-digital4tanzania-twinning-and-the-governments-of-tanzania-and-zanzibar
 TZA,Government Electronic Payment Gateway (GePG),TZA,revenue,,,,2026-12-23-tza-citizen-tourism-cashless-mandate-2027
 TZA,Government Electronic Payment Gateway,TZA,revenue,,,,2026-12-24-tza-bot-holds-december-31-digital-payments-deadline
+TZA,Government Electronic Payment Gateway (GePG),Tanzania,revenue,GePG,,,2026-12-29-tza-govt-deploys-ai-to-improve-parking-fee-accuracy
 UGA,MTN Mobile Money,Uganda,other,,MTN Uganda,,2026-09-25-uga-mtn-mobile-money-toll-payments
 UGA,MTN MoMo,Uganda,other,mobile money,MTN Uganda,,2025-12-23 URA Launches Enhanced Tax Payment Services on MTN MoMo to Boost Digital Compliance
 UGA,URA tax payment on MTN MoMo,Uganda,revenue,USSD *165*18#,URA,,2025-12-23 URA Launches Enhanced Tax Payment Services on MTN MoMo to Boost Digital Compliance

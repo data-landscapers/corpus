@@ -223,3 +223,4 @@
 {"n": 705, "slug": "2026-12-27-xaf-sumsub-deepfake-fraud-african-markets", "facts": [], "systems": [], "note": "No AI model, dataset or computing stated."}
 {"n": 707, "slug": "2026-12-29-gha-ai-literacy-orphanages-damptey", "facts": [], "systems": [], "note": "No AI model, dataset or computing built in Ghana is mentioned."}
 {"n": 708, "slug": "2026-12-28-gha-csir-lands-hq-data-centre-ai-lab", "facts": [], "systems": [{"system": "CSIR data centre and artificial intelligence laboratory", "country_label": "Ghana", "class": "other", "platform": "", "owner": "Council for Scientific and Industrial Research", "tiers": ""}], "note": "The laboratory is only planned and no AI model, dataset or AI computing is named for it."}
+{"n": 710, "slug": "2026-12-30-nga-gha-adolescent-ai-safety-mil-mapping", "facts": [], "systems": [], "note": "Locally developed AI tools are only recommended for exploration; nothing built or under way."}

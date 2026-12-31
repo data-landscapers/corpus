@@ -17,6 +17,8 @@ AGO,ASY5 (Sistema Automatizado de Processamento de Dados Aduaneiros),ASY5,other,
 AGO,tax management system,Angola,core,,AGT,,2026-07-06-ago-tax-authorities-identified-15-000-companies-with-irregular-tax-returns
 AGO,facturação electrónica,facturação electrónica,other,,Administração Geral Tributária (AGT),,2026-12-06-ago-facturacao-electronica-desafios-empresas
 AGO,e-invoicing,facturação electrónica (AGT),other,,AGT,,2026-12-11-ago-184-milhoes-facturas-electronicas
+AGO,SIGD,Integrated Document Management System,other,,"SETIC-FP, Ministry of Finance",,2026-03-30-angola-pushes-digital-reform-with-new-public-finance-innovation-hub
+AGO,SIGPIP,Integrated Public Investment Program Management System,other,,"SETIC-FP, Ministry of Finance",,2026-03-30-angola-pushes-digital-reform-with-new-public-finance-innovation-hub
 BDI,SIGFP_BI,Burundi,other,"custom-built open-source modules, Microsoft Server 2019 or later","Ministere des Finances, du Budget et de l'Economie Numerique (via PAFEN)","central and deconcentrated administration; tendered, not in use",2026-03-25-pafen-aao-sigfp-systeme-integre-gestion-finances-publiques
 BDI,SIGFP_BI,Burundi,other,Microsoft Server 2019 or later,"Ministere des Finances, du Budget et de l'Economie Numerique","all ministries and constitutional institutions; contract awarded, not in use",2026-04-20-digital-business-africa-burundi-sigfp-bi-gre-a-gre
 BDI,SIGFP,Burundi,other,,"Ministere des Finances, du Budget et de l'Economie Numerique","public administrations; deployment being prepared, not in use",2026-04-08-mfben-burundi-prepare-mise-en-place-sigfp
@@ -286,6 +288,7 @@ GIN,Depo/X,Depo/X,other,,BCRG,,2026-07-31-guinee-bcrg-projets-reformes-dsmp
 GIN,SWIFT infrastructure (tender),SWIFT infrastructure (tender),other,,BCRG,,2026-07-30-bcrg-appel-offres-moderniser-infrastructure-swift
 GIN,SWIFT infrastructure (tender),SWIFT infrastructure (tender),other,,BCRG,,2026-07-01-bcrg-guinea-avis-appel-offres-infrastructure-swift
 GIN,SAFIG,Guinea,core,e-Tax,Direction Générale des Impôts,,2026-12-14-gin-journees-fiscales-dgi-digitalisation
+GIN,TrésorPay,payment platform for nine administrative revenues,other,,Government of Guinea,,2026-12-29-gin-lfi-2027-numerisation-fiscale-douanes
 GMB,IFMIS,IFMIS,core,,,,2016-09-27-wb-gmb-001-gambia-integrated-financial-management-information-system
 GMB,IFMIS,IFMIS,core,,Accountant General's Department,,2026-08-13-agd-disputes-ifmis-use-at-kmc-gambiana
 GMB,ITAS,Integrated Tax Administration System,other,,Gambia Revenue Authority,,2026-06-17-gra-itas-tax-administration
@@ -304,6 +307,7 @@ GMB,Telecom revenue assurance system,revenue assurance initiative (SICPA with Gl
 GMB,Revenue monitoring dashboard,dashboard adapted from the Liberia Revenue Authority's,other,,Gambia Revenue Authority,,2026-12-15-lbr-gambia-revenue-chief-digital-collection-lra-visit
 GMB,ASYCUDA World,Gambia (customs),other,ASYCUDA,Gambia Revenue Authority,,2026-12-14-gmb-gra-commissioner-warns-clearing-agents
 GMB,ITAS,The Gambia,core,,Gambia Revenue Authority,,2026-12-14-gmb-cg-credits-barrow-gra-digital-reforms
+GMB,MyGov,MyGov Gambia,other,,MOCDE and MOPS,,2025-11-13-gmb-mygov-platform
 GNB,National GovCloud for Guinea-Bissau,GNB,other,,MTTED / WARDIP,,2026-03-17-worldbank-wardip-p176932-procurement-plan-guinea-bissau
 GNB,Interoperability and data exchange platforms (WARDIP-F-006-2024),GNB,other,,WARDIP,,2026-03-17-worldbank-wardip-p176932-procurement-plan-guinea-bissau
 GNB,SIGFiP,GNB,core,,Ministério das Finanças,,2025-12-01-mef-guine-bissau-oge-2026
@@ -375,6 +379,8 @@ KEN,e-Citizen,e-Citizen platform,other,,Government of Kenya,,2026-06-23-agencies
 KEN,Electronic Government Procurement (e-GP) system,e-GP,other,,,,2026-06-11-ken-thestar-all-procurement-through-egp-july-1
 KEN,e-Citizen System,e-Citizen System,other,,National Treasury,"national, county",2026-05-04-kenya-draft-pfm-ecitizen-system-management-regulations-2026
 KEN,WhatsApp-based tax filing chatbot,Kenya Revenue Authority,core,WhatsApp,Kenya Revenue Authority,,2026-04-02 WhatsApp tax filing set to pull millions into Kenya's tax net
+KEN,Human Resource Information System,county payroll system,other,,,county,2026-12-28-kenya-county-manual-payrolls-bypass-hris
+KEN,Taifa One,Taifa One unified government platform (announced),other,,Ministry of ICT and the Digital Economy; ICT Authority,,2026-12-18-ken-taifa-one-unified-government-platform
 LBR,IFMIS,IFMIS,core,,Ministry of Finance and Development Planning,,2019-07-16-wb-lbr-001-liberia-public-financial-management-reforms-for
 LBR,integrated tax administration system,integrated tax administration system components (revenue administration systems),other,,,,2019-07-16-wb-lbr-001-liberia-public-financial-management-reforms-for
 LBR,customs management information system,customs management information system,other,,,,2019-07-16-wb-lbr-001-liberia-public-financial-management-reforms-for

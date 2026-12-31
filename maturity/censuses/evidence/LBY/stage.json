@@ -6,13 +6,13 @@
       "stage": "2",
       "census": "preparing",
       "results": "",
-      "survey": "",
+      "survey": "published",
       "cap": "",
       "flags": "",
       "stage_sources": "LBY-005",
       "gaps": "No source found reports a census counted since October 2016. No census timetable has been found.",
-      "note": "The information authority confirmed technical readiness for the census in July 2026, so it is being prepared. No count since 2006 is reported, so 2.",
-      "as_at": "2026-12-30"
+      "note": "The census was being prepared in July 2026 and no count since 2006 is reported, so 2. The 2024-2025 household survey results of October 2025 (LBY-006) count only above published census results.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -293,7 +293,7 @@ Not established: No source found from 2023 or later says the government's financ
 
 Guinea's tax system is in production as of December 2026; nothing found says its financial management system is in use, so no stage is set.
 
-Not established: No source found from 2023 or later says the government's financial management system is in use.
+Not established: No source found from 2023 or later says the government's financial management system or payroll system is in use.
 
 ### Guinea-Bissau: Unplaced
 

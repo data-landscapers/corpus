@@ -14,3 +14,4 @@
 {"n": 38, "slug": "2026-05-01-gnb-imagens-de-satelite", "facts": [], "systems": [], "note": "Nothing on satellite internet access."}
 {"n": 40, "slug": "2026-02-05-gnb-primeira-reuniao-do-conselho-de-administracao-aduaneiro-de-2026-analis", "facts": [], "systems": [], "note": "The Director-General ordered Starlink for regional customs posts; this is an order for government sites and states no licence or sale to households or businesses."}
 {"n": 41, "slug": "2026-10-01-2026-iiag-scorecard-guinea-bissau", "facts": [], "systems": [], "note": "No satellite provider mentioned."}
+{"n": 42, "slug": "2026-01-01-gnb-guinea-bissau-annual-report-2025", "facts": [], "systems": [{"system": "Starlink satellite kits (40) for census data transmission", "country_label": "Starlink", "class": "other", "platform": "Starlink", "owner": "", "tiers": ""}], "note": "Starlink kits were used for census transmission; no licence or public sale is stated."}

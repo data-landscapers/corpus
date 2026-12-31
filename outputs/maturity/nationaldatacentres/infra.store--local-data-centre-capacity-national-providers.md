@@ -24,9 +24,9 @@ The African Union's Data Policy Framework (2022), §5.3.1, asks that national pr
 | 4 Operating | 0 |
 | 3 Established | 21 |
 | 2 Nascent | 13 |
-| 1 Absent | 0 |
+| 1 Absent | 1 |
 | Unplaced | 7 |
-| No evidence | 3 |
+| No evidence | 2 |
 
 ## Countries
 
@@ -323,6 +323,13 @@ A nationally owned data centre for hire in service by 2024, none found at Tier I
 
 - NITA-U's strategic plan reports the National Data Centre in operation, with an average uptime of 99.5% in FY2023/24, and NITA-U selling co-location and data centre services to MDAs, local governments and private clients (data centre services revenue UGX 2.54 billion forecast for FY2024/25) ([source, 2024](https://www.nita.go.ug/sites/default/files/2026-03/NITA-U%20Strategic%20Plan%20%28FY202425%E2%80%93FY202930%29.pdf)).
 
+### Central African Republic: 1 Absent
+
+A former MP wrote in December 2026 that the country had no national data centre.
+
+- In a tribune dated 17 December 2026, former MP Jean-Pierre Mara states that the Central African Republic has no national data centre ([source, 2026-12-17](https://corbeaunews-centrafrique.org/telecommunications-centrafrique-souverainete-numerique/)).
+- Jean-Pierre Mara states in the same tribune that there is no national infrastructure able to host and secure the administration's digital data ([source, 2026-12-17](https://corbeaunews-centrafrique.org/telecommunications-centrafrique-souverainete-numerique/)).
+
 ### Chad: Unplaced
 
 Nothing found says a data centre for hire in the country is nationally owned, so no stage is set.
@@ -364,12 +371,6 @@ Not established: No source found says a data centre for hire in the country is n
 Nothing found says a data centre for hire in the country is nationally owned, so no stage is set.
 
 Not established: No source found says a data centre for hire in the country is nationally owned, and none dated in the last three years says there is none.
-
-### Central African Republic: No evidence
-
-Nothing found says a data centre in the country rents space or computing to others, so no stage is set.
-
-Not established: Nothing found names a data centre for hire, or says there is none.
 
 ### Guinea-Bissau: No evidence
 

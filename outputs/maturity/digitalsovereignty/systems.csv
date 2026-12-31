@@ -5,7 +5,7 @@ AGO,Government Cloud,Angola,sovereignty,,Government of Angola,,2025-11-19-ago-ex
 AGO,Government's Data Center and Cloud,Angola,sovereignty,,Government,national,2026-04-28-ago-new-government-data-center-reinforces-the-country-s-digital-sovereignt
 AGO,data center e cloud nacional,Angola,sovereignty,national data centre and cloud,Government of Angola,,2026-04-30-ago-minttics-destaca-potencial-do-data-center-e-cloud-nacional-para-reforc
 AGO,government Data Center and Cloud,"Data Center and Cloud, Camama",sovereignty,,government,,2026-12-18-angola-cloud-offre-nationale
-AGO,InfosiDrive,Angola,sovereignty,Angola Cloud,INFOSI,,2026-12-20-ago-minttics-infosidrive-observa-ping
+AGO,InfosiDrive,Angola,sovereignty,Angola Cloud,INFOSI,,2026-12-18-angola-cloud-offre-nationale
 BDI,Setic data center,Burundi,sovereignty,,Secretariat executif des technologies de l'information et de la communication (Setic),,2026-04-22-lia-au-coeur-de-la-strategie-numerique-burundi
 BEN,Comité national du Numérique,Benin,other,,Presidency of the Republic,,2026-10-20-ben-presidence-de-la-republique-un-comite-national-du-numerique-cree
 BEN,Beninese Digital Code,Digital Code,other,,Ministry of Justice and Legislation,,2026-11-16-ben-cyber-africa-forum-2026-digital-trust-sovereignty
@@ -21,6 +21,7 @@ BFA,Two modular government datacentres (Cloud gouvernemental),Burkina Faso,other
 BFA,National cloud and fibre optic project,Burkina Faso,other,government cloud platform,Ministry of Finance,,2024-01-01-crs-3-2014001355-2024-dsif-burkina-faso-national-cloud-and-fibre-optic-c
 BFA,"Two modular government data centres (3,000 TB, sites about 100 km apart)",Burkina Faso,other,,ANPTIC / State,state use; not stated for hire,2026-01-23-bfa-souverainete-numerique-le-burkina-faso-inaugure-deux-data-center-de-3
 BFA,RESINA,Burkina Faso,other,government administration network,Ministry of Digital Transition,,2026-11-25-bfa-aminata-zerbo-sabane-devoile-les-priorites-de-la-transformat
+BFA,Two-node mini data centre cloud services,mini-datacenter à deux nœuds,sovereignty,,"Ministry of Digital Transition, Posts and Electronic Communications",,2026-12-29-bfa-casem-83-percent-digital-workplan-2026
 BWA,Data Protection Act,Data Protection Act,other,,Government of Botswana,,2025-11-25-govt-moves-to-in-house-local-data
 BWA,Delta Digital Data Centre,Bofinet Delta Digital Data Centre,other,Tier 3 certified data centre,Bofinet,government services to migrate from the Department of Shared Digital Services,2025-11-25-govt-moves-to-in-house-local-data
 BWA,Digital Delta Data Centre,Digital Delta Data Centre (DDDC),other,,BoFiNet (100% government-owned),,2025-11-25-govt-moves-to-in-house-local-data
@@ -30,6 +31,7 @@ BWA,Digital Delta Data Centre,BWA,other,,,,2026-05-06-digital-delta-data-centre-
 BWA,GovCloud,GovCloud,other,,Government of Botswana,,2024-03-14-bwa-more-funds-for-ict-infrastructure-segokgo
 BWA,UPICtv,Botswana,other,locally hosted streaming platform on BoFiNet infrastructure,BoFiNet,,2026-11-18-bwa-mmegi-bofinet-eimc-smart-schools
 CAF,Matrix,Central African Republic,other,Matrix protocol,University of Bangui,institution,2026-05-14-iraset-matrix-digital-sovereignty-univ-bangui
+CAF,.cf country domain,.cf,other,Dot CF,"SOCATEL (administrative); Centrafrique TLD B.V., Amsterdam (technical)",,2026-12-29-caf-centrafrique-jean-pierre-mara-denonce-les-failles-de-la-politique-nume
 CIV,Data Center National / Cloud National,Data Center ou Cloud National,other,,State,government and state entities (non-critical classified data),2024-01-01-cote-divoire-strategie-nationale-gouvernance-donnees-sngd-2030
 CIV,National PKI (root certification authority),Cote d Ivoire,other,,ANSSI-CI,,2026-07-28-cote-divoire-launches-national-pki
 CIV,PKI nationale (PKI Racine),Cote d Ivoire,other,,ANSSI CI,,2026-07-25-cote-divoire-anssi-pki-nationale
@@ -132,6 +134,7 @@ GIN,National Data Centre,Guinea,sovereignty,,State of Guinea,,2025-09-04-guinee-
 GIN,.GN national domain,Guinea,other,,,,2025-09-04-guinee-premier-data-center-national-domaine-gn
 GIN,national sovereign cloud,Guinea,sovereignty,,,,2025-12-20-guinee-validation-rapport-national-ia-feuille-de-route
 GIN,national data hub,Guinea,sovereignty,,,,2025-12-20-guinee-validation-rapport-national-ia-feuille-de-route
+GIN,E-Tax,data hosting repatriated to Guinea; owner of the data centre not stated,other,,,,2026-12-29-gin-lfi-2027-numerisation-fiscale-douanes
 GMB,Government Cloud (G-Cloud),Gambia Government Cloud,other,,GICTA (Principal Government Cloud Service Provider),all levels of government and organs of State,2023-06-29-gambia-mocde-government-cloud-policy
 GNB,national cloud project,Guinea-Bissau,sovereignty,,government,,2026-11-01-gnb-guinea-bissau-pp-26-policy-statement
 KEN,Kenya Cloud Policy implementation guidelines,Kenya Cloud Policy implementation guidelines,other,,Ministry of ICT and the Digital Economy,State organs,2026-08-06-search-for-firm-to-host-sensitive-state-data-on-cloud-begins

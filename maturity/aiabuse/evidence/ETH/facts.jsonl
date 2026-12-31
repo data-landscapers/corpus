@@ -115,3 +115,6 @@
 {"n": 412, "slug": "2026-12-01-eth-impact-and-results-dataset-et", "facts": [], "systems": [], "note": "A project results page; no rule or authority on AI harms."}
 {"n": 413, "slug": "2024-05-10-eth-visit-to-the-ethiopian-artificial-intelligence-institute", "facts": [], "systems": [], "note": "A visitor's post about a data centre; no rule, authority or enforcement on AI harms."}
 {"n": 416, "slug": "2026-12-27-xaf-sumsub-deepfake-fraud-african-markets", "facts": [], "systems": [], "note": "Deepfake growth figure only; no rule or authority."}
+{"n": 419, "slug": "2026-12-28-eth-untested-rules-ai-medical-care", "facts": [], "systems": [{"system": "2022 medical-device guideline (AI-based medical software)", "country_label": "Ethiopia", "class": "other", "platform": "", "owner": "Ethiopian Food and Drug Authority", "tiers": ""}], "note": "The device guideline is not stated to bind, and the drafted AI law is not said to address a harm from AI."}
+{"n": 420, "slug": "2026-01-31-eth-statistics-service-reports-slight-drop-in-fertility-rate-rise-in-child", "facts": [], "systems": [], "note": "Nothing on AI."}
+{"n": 421, "slug": "2024-02-03-eth-statistics-service-unveils-pricey-plans-for-national-surveys", "facts": [], "systems": [], "note": "Nothing on AI harms."}

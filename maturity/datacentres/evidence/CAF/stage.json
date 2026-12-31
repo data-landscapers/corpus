@@ -1,16 +1,17 @@
 {
- "iso3": "CAF",
- "cells": [
-  {
-   "sub_indicator": "datacentre",
-   "stage": "no evidence",
-   "centre": "",
-   "cloud": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "",
-   "gaps": "Nothing found names a data centre for hire, or says there is none.",
-   "note": "Counted from the four questions by study-ladder-datacentres.py."
-  }
- ]
+  "iso3": "CAF",
+  "cells": [
+    {
+      "sub_indicator": "datacentre",
+      "stage": "1",
+      "centre": "none",
+      "cloud": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "CAF-001",
+      "gaps": "The statement of absence is one former MP's opinion piece. No source found names a data centre for hire or a cloud region.",
+      "note": "A December 2026 tribune by a former MP states there is no data centre in the country, so stage 1.",
+      "as_at": "2026-12-31"
+    }
+  ]
 }
