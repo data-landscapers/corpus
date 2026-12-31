@@ -1,6 +1,6 @@
 ---
 title: Comoros: status report
-compiled: 2026-12-30
+compiled: 2026-12-31
 place: COM
 region: XEA
 built_by: STATUS-INIT
@@ -37,7 +37,7 @@ acquire_lines: 24
 
 [In 2026 the central bank issued terms of reference to recruit a firm to draft a new banking law](https://banque-comores.km/uploads/TDR-Cabinet-de-Consultants_LoiBancaire_Comores_RPM.pdf). [The law would replace Loi n°13-003/AU of 12 June 2013 and align with the 2020 payment-services and 2021 anti-money-laundering laws](https://banque-comores.km/uploads/TDR-Cabinet-de-Consultants_LoiBancaire_Comores_RPM.pdf). [Expressions of interest close on 7 December 2026](https://banque-comores.km/uploads/TDR-Cabinet-de-Consultants_LoiBancaire_Comores_RPM.pdf).
 
-[The procurement code as amended by Loi n°22-011/AU of 23 June 2022 institutes an online tendering system, COMORES MARCHES PUBLICS](https://armpcomores.km/wp-content/uploads/2025/04/Comores-Code-2022-marches-publics.pdf). [It gives the system's technical administration to ANADEN](https://armpcomores.km/wp-content/uploads/2025/04/Comores-Code-2022-marches-publics.pdf). [A World Bank-financed consultant drafted the e-procurement implementing decree in September 2025](https://armpcomores.km/wp-content/uploads/2025/10/Rapport_final_Diagnostic_institutionnel_MP_Comores_Clean1.pdf). No adopted decree has been found.
+[The procurement code as amended by Loi n°22-011/AU of 23 June 2022 institutes an online tendering system, COMORES MARCHES PUBLICS](https://armpcomores.km/wp-content/uploads/2025/04/Comores-Code-2022-marches-publics.pdf). [It gives the system's technical administration to ANADEN](https://armpcomores.km/wp-content/uploads/2025/04/Comores-Code-2022-marches-publics.pdf). [Decree 23-080/PR of 15 August 2023 implements the system](https://armpcomores.km/wp-content/uploads/2025/10/Rapport_final_Diagnostic_institutionnel_MP_Comores_Clean1.pdf). [A consultant's report of September 2025 recommended amending the decree](https://armpcomores.km/wp-content/uploads/2025/10/Rapport_final_Diagnostic_institutionnel_MP_Comores_Clean1.pdf). No amended decree has been found.
 
 [Loi n°23-016/AU of 27 July 2023](https://extranet.who.int/cpcd/health-legislation/decret-ndeg23-103-pr-portant-promulgation-de-la-loi-ndeg23-016au-du-27-juillet) [mandates computerised processing of civil-registry data](https://www.wearetech.africa/en/fils-uk/news/tech/comoros-advances-digital-identity-reform-with-nationwide-registry-overhaul). [The Code de procédure pénale of 22 December 2014 names no electronic form for a procès-verbal](https://justice.gouv.km/wp-content/uploads/2025/03/loi-du-22-decembre-2014-portant-code-de-procedure-penale.pdf).
 
