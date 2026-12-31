@@ -248,7 +248,7 @@ def pool_finance(held):
             # `year` is the deal's own year; the activity runs from its stated start (housekeeping 93)
             run = "-".join(x for x in (r["start_year"], r["end_year"]) if x)
             claim = (f"{r['financier']} provides {r['recipient']} a {r['instrument'].lower()} of {amt}{usd}"
-                     f"{', committed ' + r['year'] if r['year'] else ''}"
+                     f"{(', dated ' if r['amount_basis'] == 'disbursed' else ', committed ') + r['year'] if r['year'] else ''}"
                      f"{', running ' + run if run else ''}, status {r['status'].lower()}, for: {r['scope_basis'] or r['title']}"
                      f"{'; recipient organisation ' + r['recipient_organisation'] if r['recipient_organisation'] else ''}.")
             out.append(dict(doc_type="finance", where=f"non-state-finance {r['record']}", url=u, claim=claim,
