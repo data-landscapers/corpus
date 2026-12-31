@@ -45,6 +45,8 @@
       url: https://corpus.data-landscapers.io/datasets/cyber-incidents/
     - label: Shutdowns & Outages
       url: https://corpus.data-landscapers.io/datasets/internet-shutdowns/
+    - label: Digital trade protocol
+      url: https://corpus.data-landscapers.io/datasets/digital-trade-protocol/
 - label: Who's Who
   url: https://corpus.data-landscapers.io/whos-who/
 - label: Catalogue

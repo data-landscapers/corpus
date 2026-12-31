@@ -36,6 +36,10 @@ Cyber incidents that harmed the public, governments or businesses in African cou
 
 Internet and phone shutdowns, social media blocks and network outages in African countries in 2026: where, when, why and who ordered them.
 
+## index-digital-trade-protocol
+
+How far each African country has got towards ratifying the AfCFTA Protocol on Digital Trade, which sets common rules for data transfers, digital identity and payments.
+
 ## index-catalogue
 
 A searchable index of all sources stored in the repository. While the full text of these sources cannot be shared for copyright reasons, they can all be accessed using the links provided.
@@ -97,6 +101,10 @@ Cyber incidents in African countries in 2026 that did harm to the public, govern
 ## dataset-internet-shutdowns
 
 Internet and phone shutdowns, social media blocks and network outages in force in African countries at any time since January 2026: where and when service was lost, for how long, the cause or occasion, who ordered it where that is known, the effect, what officials said or did, and the sources.
+
+## dataset-digital-trade-protocol
+
+The position of all 54 African countries on the AfCFTA Protocol on Digital Trade: the furthest step each has taken, from a review of national law through cabinet and parliament to deposit of the instrument, with dates and sources.
 
 ## finance-slides-intro
 

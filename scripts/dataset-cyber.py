@@ -83,9 +83,11 @@ def template() -> str:
 
 
 def publish(name: str, title: str, key: str, head: str, cols: tuple, filters: tuple, detail: tuple,
-            page_template: str, keywords: tuple, caption: str = "Incidents per month") -> None:
+            page_template: str, keywords: tuple, caption: str = "Incidents per month",
+            id_col: str = "incident_id", chart: str = "") -> None:
     """Check, cut and write one incident dataset. `key` is the column that names a row in the
-    change log and `head` its heading there. dataset-shutdowns.py publishes through this too."""
+    change log and `head` its heading there. dataset-shutdowns.py publishes through this too,
+    and dataset-digital-trade.py, which names its own ID column and brings its own chart."""
     rows = d.dl.read(name)
     problems = d.dl.check(name, rows)
     if problems:
@@ -99,10 +101,10 @@ def publish(name: str, title: str, key: str, head: str, cols: tuple, filters: tu
     edition = d.editions.edition_of(csv_path.stem) or ""
 
     changes = d.all_changes(name)
-    names = {r["incident_id"]: r[key] for r in list(d.dl.retired(name)) + rows}
+    names = {r[id_col]: r[key] for r in list(d.dl.retired(name)) + rows}
     buf = io.StringIO()
     w = csv.writer(buf, lineterminator="\n")
-    w.writerow(["date", "incident_id", key, "change", "summary", "sources"])
+    w.writerow(["date", id_col, key, "change", "summary", "sources"])
     for r in changes:
         w.writerow([r["date"], r["record"], "All records" if r["record"] == "ALL" else names.get(r["record"], ""),
                     d.ACTION_WORDS.get(r["action"], r["action"]), d.said(r), r["sources"]])
@@ -122,7 +124,7 @@ def publish(name: str, title: str, key: str, head: str, cols: tuple, filters: tu
         feedback=d.feedback(title, url), base=d.SITE_BASE, main=d.MAIN_SITE, chrome=d.CHROME,
         foot=d.foot(depth=2), styles=d.styles(2, "country.css", "datatable.css", "maturity.css"), ga=d.ga(),
         datatable=d.script("report-head.js", 2) + "\n" + d.script("datatable.js", 2), artefacts=d.editions.artefact_meta(name, edition, d.editions.digest(body)),
-        jsonld=jsonld, status="", head=d.title_head(title, url), chart=month_chart(rows, date.today(), caption),
+        jsonld=jsonld, status="", head=d.title_head(title, url), chart=chart or month_chart(rows, date.today(), caption),
         csv_name=csv_path.name, metadata=f"{name}-metadata.csv", cols=", ".join(cols), filters=", ".join(filters),
         numeric="", detail=", ".join(detail), badges=d.attr({}),
         labels=d.attr({"country": {c: countries.get(c, c) for c in used}}), tips=d.tips(d.dl.metadata(name)),

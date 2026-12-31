@@ -148,6 +148,17 @@ An earlier cut has a row only where a 2026 source shows it still in force. Block
 Click a row to see the full record and its sources. Sort on any column, filter with the dropdowns, and search across every field.
 
 
+## Digital trade protocol
+
+One row per country, showing how close it is to being bound by the [Protocol on Digital Trade](https://au.int/en/treaties/protocol-agreement-establishing-african-continental-free-trade-area-digital-trade) of the African Continental Free Trade Area (AfCFTA). The African Union adopted the protocol in February 2024 and its eight annexes in February 2025. They set common rules for data transfers, digital identity, payments and online safety. **It enters into force 30 days after 22 countries have deposited their instruments with the African Union Commission.** The African Union asked countries to ratify by the end of 2026.
+
+A country may be said to have ratified when only its cabinet or parliament has approved. Here it counts only once the instrument is deposited. "None found" means no source we hold reports a step. It does not prove that none was taken.
+
+We found no other country-by-country list of this protocol's status. The African Union publishes one for the main agreement, [tralac](https://www.tralac.org/) reports on progress, and the [Nextrade Group](https://www.nextradegroupllc.com/afcfta-digital-protocol-implementation) scored countries' readiness in 2024.
+
+Click a row to see the full record and its sources.
+
+
 ## Institution hosting
 
 This dataset shows who hosts the public internet services of Africa's strategic institutions, and how much of that hosting is with US cloud companies. It covers the presidency, ministries, regulators, security services, the largest banks and the payment systems in 54 countries, one row per institution. Each row splits the institution's working addresses between US cloud (Amazon, Microsoft, Google, Oracle), US online services such as Microsoft 365, shields such as Cloudflare that hide the real host, government or the institution's own systems, African data centres, telecoms networks and other foreign hosts. **The shares add up to 100 and are as of the scan date.** The scan sees websites, mail and name servers only, not where databases, payroll or core banking systems run.

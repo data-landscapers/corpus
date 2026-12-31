@@ -44,3 +44,7 @@ Commit the master, `considered.txt` and the log.
 
 - **Evidence is the records held**: no web search, and no row from a tracker's own database without a record in `raw/`.
 - The packet lists the rows with no end reported. A new record saying service returned, or is still off, updates its row.
+
+## Digital trade protocol
+
+`documentation/digital-trade-tracker.md` holds the rules; every night, last. The same steps with `scripts/digital-trade-scan.py` and `prep/digital-trade-scan/`. The 54 rows are fixed, so a decision is an update (keyed by `country`) or nothing. **A report that a country has "ratified" is not a deposit**: open it, and set the step it shows.

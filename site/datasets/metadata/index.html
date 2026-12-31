@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Datasets — metadata — Data Landscapers</title>
-<meta name="description" content="What each column in the Data Landscapers datasets means: data centres, institution hosting, cyber incidents, internet shutdowns, non-state finance, national budgets and the catalogue.">
+<meta name="description" content="What each column in the Data Landscapers datasets means: data centres, institution hosting, cyber incidents, internet shutdowns, the AfCFTA digital trade protocol, non-state finance, national budgets and the catalogue.">
 <link rel="canonical" href="https://corpus.data-landscapers.io/datasets/metadata/">
 <link rel="stylesheet" href="../../assets/css/main.css?v=c7777c77">
 <link rel="stylesheet" href="../../assets/css/corpus.css?v=592d7d90">
@@ -65,6 +65,7 @@
                 <li><a href="https://corpus.data-landscapers.io/datasets/institution-hosting/">Institution Hosting</a></li>
                 <li><a href="https://corpus.data-landscapers.io/datasets/cyber-incidents/">Cyber incidents</a></li>
                 <li><a href="https://corpus.data-landscapers.io/datasets/internet-shutdowns/">Shutdowns &amp; Outages</a></li>
+                <li><a href="https://corpus.data-landscapers.io/datasets/digital-trade-protocol/">Digital trade protocol</a></li>
               </ul>
             </li>
             <li><a href="https://corpus.data-landscapers.io/whos-who/">Who&#x27;s Who</a></li>
@@ -158,6 +159,8 @@
       <a href="#cyber-incidents">Cyber incidents</a>
       <span class="article-toc__sep" aria-hidden="true">&middot;</span>
       <a href="#internet-shutdowns-and-outages">Internet shutdowns and outages</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="#digital-trade-protocol">Digital trade protocol</a>
       <span class="article-toc__sep" aria-hidden="true">&middot;</span>
       <a href="#non-state-finance">Non-state finance</a>
       <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -966,6 +969,123 @@
       </tr>
       </tbody>
       </table>
+      <h2 id="digital-trade-protocol">Digital trade protocol</h2>
+      <p class="lookup-csv"><a class="btn btn--sm" href="../../metadata/digital-trade-protocol-metadata.csv" download>&darr; CSV</a></p>
+
+      <table>
+      <thead>
+      <tr>
+      <th>column</th>
+      <th>label</th>
+      <th>values</th>
+      <th>definition</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>country</td>
+      <td>ISO3</td>
+      <td>ISO3 from lookups/countries.csv</td>
+      <td>Country.</td>
+      </tr>
+      <tr>
+      <td>country_name</td>
+      <td>Country</td>
+      <td></td>
+      <td>Country name.</td>
+      </tr>
+      <tr>
+      <td>stage</td>
+      <td>Stage reached</td>
+      <td>None found; Assessment; Cabinet approval; Parliament; Deposited; Domesticated</td>
+      <td>The furthest step a source shows the country has taken towards being bound by the protocol.</td>
+      </tr>
+      <tr>
+      <td>stage_date</td>
+      <td>Date reached</td>
+      <td>YYYY; YYYY-MM; YYYY-MM-DD</td>
+      <td>When that step was taken or first reported.</td>
+      </tr>
+      <tr>
+      <td>summary</td>
+      <td>Position</td>
+      <td></td>
+      <td>Where the country stands.</td>
+      </tr>
+      <tr>
+      <td>agreement</td>
+      <td>AfCFTA agreement</td>
+      <td>In force; Signed, not ratified; Not signed</td>
+      <td>Whether the country is bound by the main AfCFTA agreement, which it must be before it can ratify the protocol.</td>
+      </tr>
+      <tr>
+      <td>agreement_date</td>
+      <td>Agreement deposited</td>
+      <td>YYYY-MM-DD</td>
+      <td>Date the country lodged its instrument for the main agreement.</td>
+      </tr>
+      <tr>
+      <td>assessment</td>
+      <td>Review of national law</td>
+      <td>Completed; Under way; Planned; None found</td>
+      <td>Whether national law has been reviewed against the protocol.</td>
+      </tr>
+      <tr>
+      <td>assessment_date</td>
+      <td>Review dated</td>
+      <td>YYYY; YYYY-MM; YYYY-MM-DD</td>
+      <td>When the review was validated or published, or last reported.</td>
+      </tr>
+      <tr>
+      <td>cabinet_date</td>
+      <td>Cabinet approval</td>
+      <td>YYYY; YYYY-MM; YYYY-MM-DD</td>
+      <td>Date cabinet approved ratification.</td>
+      </tr>
+      <tr>
+      <td>parliament</td>
+      <td>Parliament</td>
+      <td>Tabled; One house approved; Approved</td>
+      <td>The furthest step in parliament.</td>
+      </tr>
+      <tr>
+      <td>parliament_date</td>
+      <td>Parliament dated</td>
+      <td>YYYY; YYYY-MM; YYYY-MM-DD</td>
+      <td>Date of that step.</td>
+      </tr>
+      <tr>
+      <td>deposit_date</td>
+      <td>Protocol deposited</td>
+      <td>YYYY-MM-DD</td>
+      <td>Date the instrument for the protocol was lodged with the African Union Commission.</td>
+      </tr>
+      <tr>
+      <td>domesticated_date</td>
+      <td>Domesticated</td>
+      <td>YYYY; YYYY-MM; YYYY-MM-DD</td>
+      <td>Date national law was reported aligned.</td>
+      </tr>
+      <tr>
+      <td>source_urls</td>
+      <td>Sources</td>
+      <td></td>
+      <td>Pages the row rests on.</td>
+      </tr>
+      <tr>
+      <td>raw_slugs</td>
+      <td>Catalogue records</td>
+      <td></td>
+      <td>Catalogue records of the same sources.</td>
+      </tr>
+      <tr>
+      <td>last_updated</td>
+      <td>Last updated</td>
+      <td>YYYY-MM-DD</td>
+      <td>Date the row last changed.</td>
+      </tr>
+      </tbody>
+      </table>
       <h2 id="non-state-finance">Non-state finance</h2>
       <p>One row per commitment to digital transformation from a financier other than the state. Each is tagged to one country or region only, so totals by place sum without double-counting. Figures are commitments, not disbursements, in millions of US dollars at a rate dated to the year of announcement; a multi-year commitment sits wholly in <code>year</code>, the year it was committed, and <code>start_year</code> gives the year the activity starts where the source states one. Amounts are to the thousand dollars. A commitment that is only partly digital, or whose scope is unclear, counts at 50% in <code>commitment_usd_m</code>, because its digital part cannot be separated: double it for the amount announced, and <code>scope_basis</code> says why it was judged so. A commitment where digital is incidental to another purpose is left out.</p>
       <p class="lookup-csv"><a class="btn btn--sm" href="../../metadata/non-state-finance-metadata.csv" download>&darr; CSV</a></p>
@@ -1602,6 +1722,10 @@
       <tr>
       <td>source_kind</td>
       <td>The kind of source the document was read from: dataset (portals and datasets), trade (trade journals), news, press (press releases), document (official documents), research or other. Our classification, from the site it was read on; the kinds are listed at https://corpus.data-landscapers.io/methodology/lookups/#source-kinds</td>
+      </tr>
+      <tr>
+      <td>language</td>
+      <td>The language of the text held, as a two-letter code, read from the text itself. Blank where it could not be established. The codes are listed at https://corpus.data-landscapers.io/methodology/lookups/#languages</td>
       </tr>
       </tbody>
       </table>

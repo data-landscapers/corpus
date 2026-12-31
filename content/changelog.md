@@ -1,5 +1,6 @@
 ## 31 December 2026
 
+- [Digital trade protocol](/datasets/digital-trade-protocol/) is a new dataset: how far each of the 54 countries has got towards ratifying the AfCFTA Protocol on Digital Trade. No other country-by-country list was found, and it is updated as steps are reported.
 - The [catalogue](/catalogue/) has a Language filter and a `language` column in its download, and the [Statistics page](/methodology/statistics/) counts every document by source, year, country and language. Readers can find the French, Portuguese, Arabic and Swahili sources directly, and see where the corpus is thin.
 
 ## 22 December 2026

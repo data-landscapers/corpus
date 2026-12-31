@@ -33,6 +33,7 @@ NAME = "cyber-incidents"
 TITLE = "Cyber incidents"
 LABEL = "organisation"      # the column that names a row; shutdown-scan.py reuses this file with its own
 KEY = "incident_id"
+DATE = "date"
 WORK = dl.ROOT / "prep" / "cyber-scan"
 SEEN = dl.DATASETS / NAME / "considered.txt"
 DUE = "Official response due"
@@ -104,7 +105,7 @@ def packet():
     d = due(rows, datetime.date.today())
     WORK.mkdir(parents=True, exist_ok=True)
     out = [f"# {TITLE} packet", "", "## Held rows", ""]
-    out += [f"- {r[KEY]} | {r[LABEL]} | {r['date']} | {r.get('status', '')} | {r['summary']}".replace(" |  | ", " | ")
+    out += [f"- {r[KEY]} | {r[LABEL]} | {r[DATE]} | {r.get('status') or r.get('stage', '')} | {r['summary']}".replace(" |  | ", " | ")
             for r in rows]
     out += ["", f"## {DUE} ({len(d)})", ""]
     out += [f"- {r[KEY]} | {r[LABEL]} | now: {r['official_response']}" for r in d]

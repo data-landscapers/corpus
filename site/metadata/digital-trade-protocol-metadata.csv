@@ -1,0 +1,18 @@
+﻿column,v2_name,label,type,values,derived,definition,guidance
+country,,ISO3,code,ISO3 from lookups/countries.csv,,Country.,One row per country. Never removed.
+country_name,,Country,text,,from country,Country name.,From lookups/countries.csv.
+stage,,Stage reached,category,None found; Assessment; Cabinet approval; Parliament; Deposited; Domesticated,,The furthest step a source shows the country has taken towards being bound by the protocol.,"Parliament: tabled or approved there. Deposited: instrument lodged with the African Union Commission, which is what binds a country. Domesticated: national law aligned after deposit. None found is not proof of nothing."
+stage_date,,Date reached,date,YYYY; YYYY-MM; YYYY-MM-DD,,When that step was taken or first reported.,Blank where no source dates it.
+summary,,Position,text,,,Where the country stands.,One or two sentences. Says what is missing before the country is bound where a source states it.
+agreement,,AfCFTA agreement,category,"In force; Signed, not ratified; Not signed",,"Whether the country is bound by the main AfCFTA agreement, which it must be before it can ratify the protocol.",From the African Union's status list.
+agreement_date,,Agreement deposited,date,YYYY-MM-DD,,Date the country lodged its instrument for the main agreement.,From the African Union's status list.
+assessment,,Review of national law,category,Completed; Under way; Planned; None found,,Whether national law has been reviewed against the protocol.,A review by government or with ministries taking part.
+assessment_date,,Review dated,date,YYYY; YYYY-MM; YYYY-MM-DD,,"When the review was validated or published, or last reported.",
+cabinet_date,,Cabinet approval,date,YYYY; YYYY-MM; YYYY-MM-DD,,Date cabinet approved ratification.,
+parliament,,Parliament,category,Tabled; One house approved; Approved,,The furthest step in parliament.,
+parliament_date,,Parliament dated,date,YYYY; YYYY-MM; YYYY-MM-DD,,Date of that step.,
+deposit_date,,Protocol deposited,date,YYYY-MM-DD,,Date the instrument for the protocol was lodged with the African Union Commission.,
+domesticated_date,,Domesticated,date,YYYY; YYYY-MM; YYYY-MM-DD,,Date national law was reported aligned.,
+source_urls,,Sources,url,,,Pages the row rests on.,Separated by a vertical bar.
+raw_slugs,,Catalogue records,slug,,from source_urls,Catalogue records of the same sources.,Filled by script.
+last_updated,,Last updated,date,YYYY-MM-DD,by script,Date the row last changed.,

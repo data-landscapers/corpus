@@ -337,7 +337,8 @@ def chrome(active: str | None = None, depth: int = 1, *,
 DATASET_TABS = (("finance/", "Finance"), ("datasets/data-centres/", "Data centres"),
                 ("datasets/institution-hosting/", "Institution hosting"),
                 ("datasets/cyber-incidents/", "Cyber incidents"),
-                ("datasets/internet-shutdowns/", "Shutdowns &amp; Outages"))
+                ("datasets/internet-shutdowns/", "Shutdowns &amp; Outages"),
+                ("datasets/digital-trade-protocol/", "Digital trade protocol"))
 
 
 def title_head(title: str, url: str, buttons: str = "") -> str:
