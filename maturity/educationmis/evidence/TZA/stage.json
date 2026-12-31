@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "emis",
-      "stage": "5",
+      "stage": "4",
       "system": "inservice",
       "learners": "individual",
       "linked": "linked",
       "cap": "",
       "flags": "",
       "stage_sources": "TZA-004;TZA-003;TZA-005",
-      "gaps": "",
-      "note": "Restaged by hand 2026-11-11 (housekeeping 57): PO-RALG published Basic Education Statistics for 2025 (TZA-004); its School Information System keys learners by registration number and shares their data with NECTA and the ministry (TZA-003, TZA-005), so every step is met.",
-      "as_at": "2026-11-11"
+      "gaps": "No source found shows that the system holds individual records for 90 per cent or more of the country's school pupils.",
+      "note": "Restaged by hand 2026-11-11 (housekeeping 57): PO-RALG published Basic Education Statistics for 2025 (TZA-004); its School Information System keys learners by registration number and shares their data with NECTA and the ministry (TZA-003, TZA-005), so every step is met. On the stage 5 standard (R210) this is 4: SIS keys pupils by PReM number and connects 28,000+ schools; no count or share of pupils held.",
+      "as_at": "2026-12-31"
     }
   ]
 }

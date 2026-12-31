@@ -10,4 +10,4 @@
 
 ***Also on file***. [PI-SPI](<https://www.togofirst.com/fr/finance/1404-18708-mixx-togo-lance-les-paiements-et-virements-instantanes-dans-luemoa-via-la-plateforme-pi-spi>); [Mixx](<https://www.togofirst.com/fr/finance/1404-18708-mixx-togo-lance-les-paiements-et-virements-instantanes-dans-luemoa-via-la-plateforme-pi-spi>).
 
-***Not found***. No source found since October 2023 says the country is live on PAPSS.
+***Not found***. No source found shows that half or more of the licensed payment providers that are not banks connect to the national payment system on the same terms as banks.

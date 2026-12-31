@@ -10,4 +10,4 @@
 
 ***Also on file***. [National Public Key Infrastructure (NPKI)](<https://techafricanews.com/2026/09/15/zambia-national-digital-trust-infrastructure-online-services/>). [ZamPass](<https://pass.gsb.gov.zm/about>). [Citizen Support Services Portal](<https://www.zamjob.com/news-details.php?nid=388>). [Government Services Bus](<https://www.zamjob.com/news-details.php?nid=388>). [Zambia Employment and Labour Market Information System (ZELMIS)](<https://www.zamjob.com/news-details.php?nid=388>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of government services can be completed through one national portal, and its use is reported.

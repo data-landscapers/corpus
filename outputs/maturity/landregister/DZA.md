@@ -10,4 +10,4 @@
 
 ***Also on file***. [Système national d'information agricole](<https://www.elmoudjahid.dz/fr/actualite/le-secteur-se-dote-d-un-systeme-national-d-information-integre-l-agriculture-fait-sa-mue-numerique-254754>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the country's land parcels are in the digital register.

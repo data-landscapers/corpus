@@ -10,4 +10,4 @@
 
 ***Also on file***. [National Digital Services Centre (Mohammadia)](<https://www.elmoudjahid.dz/fr/actualite/infrastructure-inedite-et-premiere-du-genre-a-travers-le-pays-le-centre-national-des-services-numeriques-inaugure-255075>); [Dzair Digital Services](<https://www.wearetech.africa/en/fils-uk/news/algeria-sets-one-month-deadline-for-government-data-center-integration>); [Centre national des services numériques](<https://www.jeune-independant.net/centre-national-des-services-numeriques-lalgerie-scelle-le-virage-vers-leconomie-2-0/>).
 
-***Not found***. No source found since October 2023 says a government contract carries terms on data jurisdiction, portability or exit.
+***Not found***. No source found shows that half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are hosted in the country, under terms that let the state move its data or change supplier.

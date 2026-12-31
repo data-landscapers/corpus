@@ -8,4 +8,4 @@
 
 ***Also on file***. [DARE1 extension (Mombasa to Mtunzini)](<https://subtelforum.com/dare1-subsea-cable-expansion-to-boost-internet-capacity>); [DARE1 southward extension](<https://techafricanews.com/2025/09/01/djibouti-telecom-expands-dare1-cable-to-connect-east-and-southern-africa/>); [2Africa](<https://www.datacenterdynamics.com/en/news/hormuud-telecom-cable-landing-station-construction-completed-in-somalia/>); [Africa-1](<https://www.datacenterdynamics.com/en/news/hormuud-telecom-cable-landing-station-construction-completed-in-somalia/>); [PEACE](<https://www.datacenterdynamics.com/en/news/hormuud-telecom-cable-landing-station-construction-completed-in-somalia/>); [SEACOM](<https://data-landscapers.com/lab/2026/06/03/cable-factsheet/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that two independent routes are in service, and half or more of the country's internet providers buy capacity on them on open-access or regulated wholesale terms.

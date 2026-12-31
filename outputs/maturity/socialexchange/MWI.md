@@ -10,4 +10,4 @@
 
 ***Also on file***. [M'bwezera Monitoring Tool (MMT)](<https://documents1.worldbank.org/curated/en/099062325114042048/txt/P169198-441cfc05-221d-412e-9c5e-a5b191e1d0bb.txt>); [National ID (NRB)](<https://www.undp.org/sites/g/files/zskgke326/files/2026-01/undp_malawi_idt4m_quarterly_report_jul-sep25_web.pdf>).
 
-***Not found***. No source found since October 2023 says the registry is linked to the national ID and to another sector.
+***Not found***. No source found shows that half or more of the country's social protection programmes draw on the registry, and it is linked to the national ID.

@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "GMB-001;GMB-002",
-      "gaps": "No source found since November 2023 says the taxpayer number is tied to the national ID.",
+      "gaps": "No source found shows that half or more of active taxpayer numbers are the national ID number or have been checked against it.",
       "note": "Rebuild: GRA issues TINs online and the TIN is used for customs transactions (GMB-001, GMB-002, July 2024); the ITAS link to the ID database is still to come (GMB-003), so 4 holds.",
       "as_at": "2026-11-13"
     }

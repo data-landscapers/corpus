@@ -8,4 +8,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No rule found requires mobile money providers and banks to connect to each other. None requires them to connect to a national or regional switch.
+***Not found***. No source found shows that the rule that opens payment infrastructure to providers that are not banks has been applied repeatedly in the past three years: four or more cases, or an official count.

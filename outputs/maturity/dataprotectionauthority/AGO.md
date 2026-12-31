@@ -8,4 +8,4 @@
 
 ***Also on file***. [Lei n.º 22/11 on personal data protection](https://lex.ao/docs/assembleia-nacional/2011/lei-n-o-22-11-de-17-de-junho/). [Decreto Presidencial n.º 214/16, the authority's organic statute](https://lex.ao/docs/presidente-da-republica/2016/decreto-presidencial-n-o-214-16-de-10-de-outubro/). [Lei n.º 23/11 on electronic communications](https://www.plmj.com/pt/conhecimento/notas-informativas/Angola-Dados-Pessoais-e-Ciber-seguranca-em-Angola/33477/).
 
-***Not found***. The authority states no yearly count of its fines or decisions. The 2025 figure is a newspaper's tally of its register.
+***Not found***. No source found shows that the authority has settled half or more of the complaints it received, for a quarter or more ending within the past two years.

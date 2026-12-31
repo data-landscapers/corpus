@@ -10,4 +10,4 @@
 
 ***Also on file***. [Diamniadio National Datacenter (DND)](<https://africachinainitiative.georgetown.edu/research-working-group/blog-posts/huawei-helping-or-hindering-african-countries-secure-their-data-sovereignty-2/>); [Datacenter national (SENUM SA)](<https://www.osiris.sn/Digitalisation-du-dossier-patient.html>).
 
-***Not found***. A government contract carrying terms on data jurisdiction, portability or exit.
+***Not found***. No source found shows that half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are hosted in the country, under terms that let the state move its data or change supplier.

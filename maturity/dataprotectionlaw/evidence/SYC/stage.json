@@ -12,7 +12,7 @@
       "cap": "",
       "flags": "advancing",
       "stage_sources": "SYC-019;SYC-018;SYC-017",
-      "gaps": "No published count of decisions, sanctions or complaints settled for a stated year. No source states whether regulations are issued.",
+      "gaps": "No source found shows that the law has been applied repeatedly in the past two years: four or more dated decisions, sanctions or judgments, or an official count of them.",
       "note": "Reassessed under Bill's ruling of 2026-10-31 (messages-for-bill 63: handling cases implies decisions): the Act is in force with a constituted Commission, and the 14 cases it handled in 2025 by assessment and corrective advice (SYC-019) are read as applied, so stage 4. They are not a published count of cases settled, so not 5.",
       "as_at": "2026-10-31"
     }

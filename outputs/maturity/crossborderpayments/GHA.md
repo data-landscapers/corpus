@@ -10,4 +10,4 @@
 
 ***Also on file***. [Licence Passporting Framework](<https://www.graphic.com.gh/news/general-news/ghana-news-ghana-rwanda-nigeria-test-new-cross-border-digital-payment-systems.html>). [Mobile money](<https://www.graphic.com.gh/news/general-news/ghana-news-bog-to-leverage-digital-transaction-data-to-support-smes.html>). [e-cedi](<https://www.graphic.com.gh/news/general-news/ghana-news-bog-to-leverage-digital-transaction-data-to-support-smes.html>). [Digital Credit Service Providers Directive](<https://www.graphic.com.gh/news/general-news/ghana-news-bog-to-leverage-digital-transaction-data-to-support-smes.html>). [Stanbic Bank Ghana and RD Technologies stablecoin trade settlement](<https://itweb.africa/article/stanbic-ghana-explores-stablecoin-trade-settlement/xnklOvz1Pj4q4Ymz>).
 
-***Not found***. No source found since October 2023 gives a figure for cross-border digital payments.
+***Not found***. No source found shows that half or more of the country's banks send payments through a system linking African states, and a year's volume or value is published.

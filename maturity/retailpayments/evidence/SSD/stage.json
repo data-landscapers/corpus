@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "SSD-014;SSD-013;SSD-006",
-      "gaps": "No source found since October 2023 says a national switch connects wallets and bank accounts.",
+      "gaps": "No source found shows that half or more of the country's banks and wallet providers are connected to one switch that moves money between wallets and bank accounts, or half or more of its adults, wallets or digital payments use it.",
       "note": "Ecobank South Sudan says customers move funds between Ecobank accounts and MTN Mobile Money wallets by USSD (SSD-014, February 2025), so 4. No source names a national switch joining wallets and banks, so not 5.",
       "as_at": "2026-12-07"
     }

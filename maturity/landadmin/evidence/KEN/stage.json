@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "landmis",
-      "stage": "5",
+      "stage": "4",
       "system": "inservice",
       "joined": "joined",
       "tax": "linked",
       "cap": "",
       "flags": "",
       "stage_sources": "KEN-007;KEN-010",
-      "gaps": "Ardhisasa is still being rolled out registration section by section, so not every county's transactions are on it.",
-      "note": "Stamp duty is assessed on standardised valuation data and paid through Ardhisasa's National Stamp Duty Module, rolled out countrywide in February 2026, so stage 5. Onboarded sections process transactions only on Ardhisasa.",
-      "as_at": "2026-11-11"
+      "gaps": "No source found shows that the land system holds half or more of the country's registered parcels, and land tax, duty or rates are assessed or paid from it.",
+      "note": "Stamp duty is assessed on standardised valuation data and paid through Ardhisasa's National Stamp Duty Module, rolled out countrywide in February 2026, so stage 5. Onboarded sections process transactions only on Ardhisasa. On the stage 5 standard (R210) this is 4: Auditor-General via The Standard (web_fetch_exa): 2 of 83 land registries fully digitised in FY2023/24; no parcel share.",
+      "as_at": "2026-12-31"
     }
   ]
 }

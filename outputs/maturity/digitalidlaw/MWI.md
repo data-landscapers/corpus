@@ -8,4 +8,4 @@
 
 ***Also on file***. [National ID (National Registration Bureau)](<https://malawi24.com/2026/08/17/nrb-hikes-registration-fees/>); [Digital national ID cards (mobile-accessible)](<https://cajnewsafrica.com/2026/07/13/malawi-outlines-plans-to-transition-to-digital-ids/>).
 
-***Not found***. No regulation applying the Act, and no rule that others must check identity against it, has been found since September 2023. The 2026 regulations change fees only.
+***Not found***. No source found shows that the law has been applied repeatedly in the past three years, four or more cases or an official count, and one case at least recognises an identity issued by another African state.

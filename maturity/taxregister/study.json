@@ -61,9 +61,9 @@
     "A computerised taxpayer register or new taxpayer number is being built, migrated or rolled out.",
     "Taxpayer numbers are issued from a computerised register in service, online or at offices.",
     "The taxpayer number is issued at business registration or used by customs, one number for both.",
-    "The taxpayer number is the national ID number or is checked against the national ID."
+    "Half or more of active taxpayer numbers are the national ID number or have been checked against it."
    ],
-   "criteria_of": "fc798bedaa0d"
+   "criteria_of": "6d49195781a8"
   }
  ],
  "classes": [
@@ -124,7 +124,7 @@
   "counter": "first",
   "sub": "taxpayers",
   "gaps": {
-   "4": "No source found since October 2023 says the taxpayer number is tied to the national ID.",
+   "4": "No source found shows that half or more of active taxpayer numbers are the national ID number or have been checked against it.",
    "3": "No source found since October 2023 says the taxpayer number is shared with business registration or customs.",
    "2": "No source found since October 2023 says: are taxpayers registered on computer.",
    "1": "No source found since October 2023 says: is a computerised taxpayer register under way.",

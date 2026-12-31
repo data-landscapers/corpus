@@ -10,4 +10,4 @@
 
 ***Also on file***. [Voyage Santé](<https://afro.who.int/countries/democratic-republic-of-congo/news/who-deploys-pdx-preparedness-intelligence-platform-democratic-republic-congo>).
 
-***Not found***. AI is found in service in education and health only; no source shows it in a third sector.
+***Not found***. No source found shows that AI tools are in routine use in three or more of the African Union's four core sectors (agriculture, education, health, climate), with a figure for the use in each.

@@ -1,6 +1,6 @@
 # Data protection authority: supervisory authority
 
-*As at 2026-12-20.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The African Union's Malabo Convention, Articles 11 and 12, commits each party to
 | 2 Preparing | Yes to 1 |
 | 3 Establishing | Yes to 1 and 2 |
 | 4 Operating | Yes to 1, 2 and 3 |
-| 5 Mature | Yes to all four |
+| 5 Mature | The authority has settled half or more of the complaints it received, for a quarter or more ending within the past two years. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 4 |
-| 4 Operating | 9 |
+| 5 Mature | 3 |
+| 4 Operating | 10 |
 | 3 Established | 24 |
 | 2 Nascent | 8 |
 | 1 Absent | 7 |
@@ -32,38 +32,26 @@ The African Union's Malabo Convention, Articles 11 and 12, commits each party to
 
 ### Kenya: 5 Mature
 
-Kenya's authority, set up in 2020, fines businesses and counts its decisions, most recently in November 2026; no yearly count is known.
+Kenya's data protection office had resolved 7,497 of the 7,611 complaints it had received by May 2025, and it fines businesses and orders compensation.
 
-- TechTrendsKE reports outgoing Commissioner Kassait as saying the ODPC has handled more than 13,000 complaints, issued 459 determinations and taken 206 enforcement and penalty notice actions over its six years, with about 28,000 controllers and processors registered ([source, 2026-11](https://techtrendske.co.ke/2026/11/15/odpc-compensation-powers/)).
-- The report says Immaculate Kassait, Kenya's first data commissioner, has headed the Office of the Data Protection Commissioner for six years and leaves on 16 November 2026 ([source, 2026-11-13](https://www.kbc.co.ke/kassait-calls-for-reforms-central-data-pool-as-she-exits-data-protection-office/)).
-- Amnesty Kenya says in February 2026 the ODPC ruled against a hospital, an insurance company, a school, a SACCO and digital lenders, ordering St Luke's Orthopaedic Hospital to compensate patients ([source, 2026-02](https://www.amnestykenya.org/kenyas-digital-rights-journey-half-year-scorecard/)).
+- The ODPC's own awards entry says that as of 31 May 2025 it had received 7,611 complaints and resolved 7,497, and had issued 247 determinations, 112 enforcement notices, 19 penalty notices and 134 compensation orders ([source, 2025-05-31](https://globalprivacyassembly.com/news-events/gpa-awards-2025/dispute-resolution-enforcement/)).
+- The ODPC said it has issued 195 determinations, 100 enforcement notices and 12 penalty notices, and resolved 6,516 of 6,817 complaints, as a cumulative count since 2020 ([source, 2025-01-27](https://www.odpc.go.ke/pre-conference-breakfast-meeting-with-journalists-in-eldoret-ahead-of-data-privacy-day-2025/)).
 - The ODPC bulletin states that as of March 2025 the Office had received 7,128 complaints and resolved 97 percent, issued 215 determinations, imposed penalties on 10 entities, issued 103 compensations and settled 39 other cases through ADR (a cumulative count, no single year stated) ([source, 2025-03](https://www.odpc.go.ke/wp-content/uploads/2025/04/ODPC-Data-Bulletin-12th-Edition.pdf)).
-
-### Mali: 5 Mature
-
-Mali has an authority, the APDP, which fined a clinic and published figures for 2025.
-
-- Sahel Tribune, summarising the APDP 2025 annual report, says the authority issued about 1,000 formal notices (989 controllers), fines totalling 22 million FCFA (up to 7 million each), and received 51 complaints of which 28 were handled and four referred to the cybercrime prosecutor, for January-December 2025 ([source, 2025](https://saheltribune.com/donnees-personnelles-lalerte-du-regulateur-malien/)).
-- APA News reports that in 2025 the APDP issued formal notices to more than 100 companies for non-compliance ([source, 2025](https://fr.apanews.net/community/mali-lapdp-examine-2-000-dossiers-et-un-projet-darrete/)).
-- TechGriot reports Mali's data protection authority (APDP) received the First Rapporteur of Benin's authority on 2026-09-04 and runs regional offices in Kayes, Sikasso, Segou and Mopti handling awareness, advice and complaint intake ([source, 2026-09-04](https://techgriot.co/english/africa/2026/09/mali-and-benin-deepen-cooperation-on-data-protection/)).
 
 ### Senegal: 5 Mature
 
-Senegal has an authority, created in 2008. It has ruled against organisations, in 2024 and 2026, and publishes quarterly figures.
+Senegal's data protection commission closed eight of the 13 complaints it examined in July to September 2026, and it publishes quarterly figures.
 
+- The CDP's third-quarter 2026 report lists 13 complaints and shows their state at the end of the quarter: 8 closed, 4 still under examination and 1 sent to the public prosecutor ([source, 2026-09-30](https://sppsyrftszniuaicadvk.supabase.co/storage/v1/object/public/public_docs/avis-trimestriels/avis-trimestriel-1795183821285.pdf)).
 - The CDP's third-quarter 2026 report, as given by APS, counts 214 files treated between July and September, 139 declarations and 75 authorisation requests, and 13 complaints examined ([source, 2026-09](https://aps.sn/la-cdp-mise-sur-la-formation-et-la-sensibilisation-pour-promouvoir-la-protection-des-donnees-personnelles/)).
 - The CDP published its quarterly opinion for April-June 2026: 195 files handled (154 declarations, 41 authorisation requests), 153 declaration receipts and 39 authorisations issued, 2 decisions deferred, 1 processing rejected, 2 controllers heard, and 8 complaints and 1 report received and handled ([source, 2026-06](https://www.seneweb.com/fr/news/Societe/donnees-personnelles-plus-de-190-dossiers-traites-par-la-cdp-entre-avril-et-juin_n_503047.html)).
-- After a complaint, the CDP on a plenary decision carried out an unannounced inspection of Digicommunication International on 12 March 2026 and ordered the total uninstallation of the meeting-room camera, per APS ([source, 2026-03-12](https://aps.sn/plus-de-300-dossiers-traites-par-la-commission-de-protection-des-donnees-personnelles-au-premier-trimestre-2026-officiel/)).
-- Senegal's data protection commission (CDP) reports that its President, Ousmane Thiongane, received a Namibian parliamentary delegation and that its directorates presented its work of regulating and protecting personal data ([source, 2026-12-17](https://www.cdp.sn/actualites/7dd82864-fa67-4021-bb99-7f55e676dd26)).
 
 ### South Africa: 5 Mature
 
-South Africa has an authority that has fined and ruled against organisations since 2023, and it published complaint figures for 2024/25.
+South Africa's Information Regulator completed investigations into 1,322 of the 2,296 complaints it received in 2025/26, and it fines organisations.
 
+- The Information Regulator reports that in 2025/26 it received 2,296 POPIA complaints and completed investigations into 1,322 of them (426 of 523 complex and 896 of 928 simple); the other 845 were not yet due for reporting ([source, 2026-03-31](https://static.pmg.org.za/Annual_Report_for_the_year_ended_31_March_2026.pdf)).
 - The Information Regulator reports that in 2024/25 it received 1355 POPIA complaints, up 30 percent on the year before, and that 745 of them were resolved ([source, 2025-03-31](https://inforegulator.org.za/wp-content/uploads/2025/11/Information-Regulator-Annual-Report-2025-210mm-x-260mm-1.pdf)).
-- The Information Regulator, through its spokesperson, confirmed it had received no section 22 security compromise notification from the Gauteng Department of e-Government and said it would assess the matter on receipt and engage the department if none came ([source, 2026-10-01](https://www.itweb.co.za/article/e-panic-button-security-flaw-sparks-legislature-probe/mYZRXv9gbV4MOgA8)).
-- The Information Regulator says it issued POPIA enforcement notices on 30 November 2026 to Shoprite Checkers, SASSA and Parliament after assessments ([source, 2026-11-30](https://inforegulator.org.za/wp-content/uploads/2026/12/MEDIA-STATEMENT-ENFORCEMENT-NOTICES-AGAINST-SHOPRITE-SASSA-PARLIAMENT.pdf)).
-- The Information Regulator found Shoprite Checkers in breach of POPIA sections 19 and 22 over a never-changed shared S3 password and ordered remedial steps within 31 days ([source, 2026-11-30](https://inforegulator.org.za/wp-content/uploads/2026/12/SHOPRITE-CHECKERS-ENFORCEMENT-NOTICE.pdf)).
 
 ### Angola: 4 Operating
 
@@ -113,6 +101,14 @@ Ghana's data protection commission directed named unregistered companies to repo
 - The Data Protection Commission directed named companies including Menkish Impex Ltd, Polytex Ghana Limited and JA Biney Packaging to report to the CID and the Commission and regularise their registration, for operating unregistered or with expired certificates ([source, 2026-10-14](https://gna.org.gh/2026/10/dpc-flags-six-companies-for-data-protection-breaches/)).
 - Ghana's Data Protection Commission, through its Director of Regulatory and Compliance Quintin Akrobotu, ran compliance checks and a week-long enforcement exercise under Section 81 of the Data Protection Act ([source, 2026-10-14](https://gna.org.gh/2026/10/dpc-flags-six-companies-for-data-protection-breaches/)).
 - Ghana's Data Protection Commission, led by Executive Director Dr Arnold Kavaarpuo, said it registered 2,575 data controllers in 2026 and is adding spot checks, inspections and complaint investigations under Act 843 ([source, 2026-10-13](https://gna.org.gh/2026/10/dpc-strengthens-enforcement-after-registering-2575-data-controllers/)).
+
+### Mali: 4 Operating
+
+Mali has an authority, the APDP, which fined a clinic and published figures for 2025.
+
+- Sahel Tribune, summarising the APDP 2025 annual report, says the authority issued about 1,000 formal notices (989 controllers), fines totalling 22 million FCFA (up to 7 million each), and received 51 complaints of which 28 were handled and four referred to the cybercrime prosecutor, for January-December 2025 ([source, 2025](https://saheltribune.com/donnees-personnelles-lalerte-du-regulateur-malien/)).
+- APA News reports that in 2025 the APDP issued formal notices to more than 100 companies for non-compliance ([source, 2025](https://fr.apanews.net/community/mali-lapdp-examine-2-000-dossiers-et-un-projet-darrete/)).
+- TechGriot reports Mali's data protection authority (APDP) received the First Rapporteur of Benin's authority on 2026-09-04 and runs regional offices in Kayes, Sikasso, Segou and Mopti handling awareness, advice and complaint intake ([source, 2026-09-04](https://techgriot.co/english/africa/2026/09/mali-and-benin-deepen-cooperation-on-data-protection/)).
 
 ### Nigeria: 4 Operating
 

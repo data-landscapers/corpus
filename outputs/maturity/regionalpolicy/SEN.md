@@ -8,4 +8,4 @@
 
 ***Also on file***. [Mali-Senegal backbone interconnection at Kidira](<https://aps.sn/lintegration-numerique-ouest-africaine-au-menu-dune-rencontre-a-dakar/>); [Senegal-Morocco bilateral digital cooperation](<https://lesoleil.sn/actualites/technologie/senegal-maroc-vers-le-renforcement-de-la-cooperation-numerique-entre-les-deux-pays/>); [SADA/WARDIP project framework](<https://techafricanews.com/2026/05/26/smart-africa-leads-regional-push-for-stronger-data-governance-in-francophone-africa/>); [OPTIC-Federation of Services of Mauritania MoU](<https://www.wearetech.africa/en/fils-uk/news/tech/senegal-and-mauritania-sign-mou-to-deepen-digital-cooperation>).
 
-***Not found***. No figures of use have been found for the last three years. No decision of a joint body has been found. No review of what an agreement delivered has been found.
+***Not found***. No source found shows that half or more of the digital measures the country has agreed in its region are in force there, on the regional body's own count or an independent review.

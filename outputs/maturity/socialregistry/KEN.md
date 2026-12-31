@@ -10,4 +10,4 @@
 
 ***Also on file***. [CCTP-MIS](<https://web.archive.org/web/20260508095132/https://socialprotection.go.ke/sites/default/files/Downloads/ESMP%20Template-August%202025%20(3).pdf>).
 
-***Not found***. No source found since October 2023 says the social registry is linked to the national ID.
+***Not found***. No source found shows that the registry holds half or more of the households living in poverty, and is linked to the national ID.

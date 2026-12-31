@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "use",
-      "stage": "5",
+      "stage": "4",
       "use": "inservice",
       "sectors": "several",
       "usage": "reported",
       "cap": "",
       "flags": "",
       "stage_sources": "MWI-015;MWI-005;MWI-004",
-      "gaps": "",
-      "note": "Airtel's SIM registration and seven banks' KYC check against the NRB, and its farmer verification platform authenticated over 1.2 million farmers (2026). Two sectors and a figure, so 5.",
-      "as_at": "2026-11-08"
+      "gaps": "No source found shows that half or more of the ministries, or of the banks, check people against the national ID, and the checks are counted.",
+      "note": "Airtel's SIM registration and seven banks' KYC check against the NRB, and its farmer verification platform authenticated over 1.2 million farmers (2026). Two sectors and a figure, so 5. On the stage 5 standard (R210) this is 4: Held. Bank list from the undated NRB partner page. NBS live, Standard Bank testing the biometric model in 2026. Only voter checks (7.2 million) are counted.",
+      "as_at": "2026-12-31"
     }
   ]
 }

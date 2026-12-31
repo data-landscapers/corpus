@@ -8,4 +8,4 @@
 
 ***Also on file***. [Personal Data Protection Act, Chapter 44](<https://www.pdpc.go.tz/media/media/THE_PERSONAL_DATA_PROTECTION_ACT.pdf>), and the [Personal Data Protection (Collection and Processing) Regulations, GN 449C of 2023](<https://www.clydeco.com/en/insights/2026/02/notification-obligations-arising-from-personal-dat>).
 
-***Not found***. No count of the authority's decisions, fines or complaints settled has been found for the last two years.
+***Not found***. No source found shows that the authority has settled half or more of the complaints it received, for a quarter or more ending within the past two years.

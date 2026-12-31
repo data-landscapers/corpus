@@ -10,4 +10,4 @@
 
 ***Also on file***. [Public-bodies e-invoicing system](<https://www.ami.mr/archives/265398>); [SYDONIA](<https://tfadatabase.org/fr/members/mauritania/technical-assistance-projects/article-7-2>); [Electronic invoicing system for public institutions](<https://ami.mr/fr/archives/300004>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of tax and customs revenue is paid electronically.

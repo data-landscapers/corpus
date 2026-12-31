@@ -10,4 +10,4 @@
 
 ***Also on file***. [National Health Identifier (INS)](<https://tmo-mag.com.tn/tunisia-finalizes-sahetna-tn-digital-health-portal-as-national-id-rollout-gains-steam/>); [Mobile ID](<https://techafricanews.com/2026/06/26/tunisia-makes-mobile-id-mandatory-for-investment-project-declarations/>); [DigiGO](<https://home.registre-entreprises.tn/le-registre-national-des-entreprises-vers-le-full-digital/>); [Carte nationale d'identité (chip card)](<https://legislation-securite.tn/latest-laws/loi-organique-n-2024-22-du-11-mars-2024-modifiant-et-completant-la-loi-n-93-27-du-22-mars-1993-relative-a-la-carte-nationale-didentite/>); [Identifiant Unique Citoyen (IUC) register](<https://id4africa.com/2024/ps3/PS3-3-Tunisia-Final.pdf>); [Madania](<https://id4africa.com/2024/ps3/PS3-3-Tunisia-Final.pdf>).
 
-***Not found***. No source found since October 2023 gives a figure for records exchanged between the two.
+***Not found***. No source found shows that half or more of the births registered in a year create or update a record in the ID system.

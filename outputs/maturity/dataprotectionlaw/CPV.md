@@ -14,4 +14,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. Whether any regulation has been made under the law, and any sanction on a named controller. No count of decisions for a year after 2023.
+***Not found***. No source found shows that the law has been applied repeatedly in the past two years: four or more dated decisions, sanctions or judgments, or an official count of them.

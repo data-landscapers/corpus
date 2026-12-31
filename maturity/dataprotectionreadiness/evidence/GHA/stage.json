@@ -3,7 +3,7 @@
   "cells": [
     {
       "sub_indicator": "system",
-      "stage": "5",
+      "stage": "4",
       "law": "in-force",
       "treaty": "ratified",
       "authority": "appointed",
@@ -11,9 +11,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "GHA-035;GHA-029;GHA-028",
-      "gaps": "No published count of the Commission's rulings has been found; the October 2026 referral of a named clinic to the police is the one action held against a named organisation.",
-      "note": "Rebuild 2026-10-30: on 12 October 2026 the Commission directed Nyaho Medical Centre to report to the police over an expired registration, an order against a named organisation, which the authority study now counts as a ruling. Question 4 takes that study's answer, so stage 5.",
-      "as_at": "2026-10-30"
+      "gaps": "No source found shows that half or more of the organisations the law requires to register or notify have done so, on the authority's own count.",
+      "note": "Rebuild 2026-10-30: on 12 October 2026 the Commission directed Nyaho Medical Centre to report to the police over an expired registration, an order against a named organisation, which the authority study now counts as a ruling. Question 4 takes that study's answer, so stage 5. On the stage 5 standard (R210) this is 4: 2,575 controllers registered in 2026 (13 Oct); no total of organisations required to register. Independent sample: 53% registered (Unwanted Witness 2025), not the authority's count.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -14,4 +14,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. The date the law came into force is not held: its text states none. The APDP's 2025 annual report is held only through a press summary, and no figure has been found for sanctions issued in 2026.
+***Not found***. No source found shows that the law has been applied repeatedly in the past two years: four or more dated decisions, sanctions or judgments, or an official count of them.

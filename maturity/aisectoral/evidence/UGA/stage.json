@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "sectorai",
-      "stage": "5",
+      "stage": "4",
       "use": "inservice",
       "sectors": "several",
       "results": "reported",
       "cap": "",
       "flags": "",
       "stage_sources": "UGA-006;UGA-005;UGA-002;UGA-007",
-      "gaps": "",
-      "note": "The revenue authority (UGA-005), TB screening (UGA-002) and the judiciary (UGA-007) each have AI in service, three sectors read across sources (ruling 170), and URA's recovered revenue and the TB reader's accuracy are measured (UGA-006, UGA-003). Every rung is met, so 5.",
-      "as_at": "2026-12-05"
+      "gaps": "No source found shows that AI tools are in routine use in three or more of the African Union's four core sectors (agriculture, education, health, climate), with a figure for the use in each.",
+      "note": "The revenue authority (UGA-005), TB screening (UGA-002) and the judiciary (UGA-007) each have AI in service, three sectors read across sources (ruling 170), and URA's recovered revenue and the TB reader's accuracy are measured (UGA-006, UGA-003). Every rung is met, so 5. On the stage 5 standard (R210) this is 4: No Uganda usage figure for three of the four sectors.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -14,7 +14,7 @@ The Universal Postal Union's Addressing the World asks every country for a natio
 | 2 Under way | Yes to 1 |
 | 3 In service | Yes to 2 |
 | 4 Nationwide | Yes to 3 |
-| 5 Used by services | Yes to 4 |
+| 5 Mature | Half or more of the country's households or buildings have an address in the system, and the post, emergency services or utilities use it. *(R210)* |
 
 ## Countries by stage
 

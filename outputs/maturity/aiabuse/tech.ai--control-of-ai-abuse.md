@@ -14,7 +14,7 @@ The Continental AI Strategy asks for risk-based regulation, an independent overs
 | 2 Draft | Yes to 1 |
 | 3 Rule in force | Yes to 2 |
 | 4 Authority | Yes to 3 |
-| 5 Enforced | Yes to 4 |
+| 5 Mature | People have been protected from harms of AI repeatedly in the past three years: four or more enforcement, audit, penalty or redress decisions, or an official count. A case over speech about a leader or official never counts. *(R210)* |
 
 ## Countries by stage
 

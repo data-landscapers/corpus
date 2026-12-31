@@ -14,14 +14,14 @@ The African Charter on the Values and Principles of Public Service and Administr
 | 2 Preparing | Yes to 1: the money runs on a computer system |
 | 3 Establishing | Yes to 2: tax and the payroll do too |
 | 4 Operating | Yes to 3: one of them went live in full on a new or upgraded system since October 2023 |
-| 5 Mature | Yes to 4: a published architecture or inventory |
+| 5 Mature | Half or more of public bodies run both their finances and their payroll on the government's core systems. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 4 |
-| 4 Operating | 3 |
+| 5 Mature | 0 |
+| 4 Operating | 7 |
 | 3 Established | 11 |
 | 2 Nascent | 16 |
 | 1 Absent | 0 |
@@ -29,38 +29,6 @@ The African Charter on the Values and Principles of Public Service and Administr
 | No evidence | 10 |
 
 ## Countries
-
-### Mauritius: 5 Mature
-
-Mauritius runs its accounts, tax and a payroll renewed in 2024 on computer systems, and publishes a list of its operational systems.
-
-- The Central Informatics Bureau's progress update on the Digital Government Transformation Strategy marks as implemented the recommendation to publish a catalogue of information systems and services, saying a list of operational systems by ministry and department is available on the CIB website; the document gives no date for publication, so its published date of 2025-04-25 is used ([source, 2025-04-25](https://cib.govmu.org/Documents/Reports/Progress_Update_DGTS_Mauritius.pdf)).
-- CISD says the new in-house Government payroll system went live in July 2024 after a parallel run completed in June 2024, replacing the old payroll processing ([source, 2024-07](https://cisd.govmu.org/Documents/Newsletter/Enewsletter%20issue%20No.6.pdf)).
-- The Mauritius Revenue Authority says individuals file their 2025 income tax returns electronically on its e-filing system, signing in with a User Id (NID, NCID or TAN) and password ([source, 2025](https://www.mra.mu/eservices1/individual/individual-e-filing-season)).
-
-### Nigeria: 5 Mature
-
-Nigeria runs finance, tax and payroll on GIFMIS, TaxPro Max and IPPIS, moved payroll to a local platform in 2026, and operates an enterprise architecture.
-
-- NITDA took over the Nigeria Government Enterprise Architecture infrastructure from KOICA at a handover in Abuja, reported 27 March 2026, with the NGEA described as now operational ([source, 2026-03-27](https://techafricanews.com/2026/03/27/nitda-takes-over-nigeria-government-enterprise-architecture-in-major-digital-governance-milestone/)).
-- The IPPIS HR modules went live on 27 July 2026 on the locally developed SoftSuite platform, a migration from foreign software ([source, 2026-07-27](https://fmino.gov.ng/fg-launches-ippis-human-resource-modules-deepens-digital-transformation-of-civil-service/)).
-- FIRS directed in April 2025 that all tax and levy collections be processed through assessments raised on TaxPro Max, its tax administration platform for registration, filing and payment ([source, 2025-04-30](https://theeconomictimes.com.ng/2025/04/30/firs-orders-banks-to-shut-down-unauthorised-tax-collection-accounts-mandates-use-of-taxpro-max/)).
-
-### Rwanda: 5 Mature
-
-Rwanda runs its budget, tax and payroll on computer systems, upgraded IFMIS in 2026 and publishes a government enterprise architecture framework.
-
-- RISA's Government of Rwanda Enterprise Architecture Framework, Version 2.1, states the government chose TOGAF and customised it into the Rwanda Government-wide Enterprise Architecture Framework (RGEA) to set common architecture standards across public entities; it is a framework, not a systems inventory, and gives no date, so the published date 2026-08-06 is used ([source, 2026-08-06](https://risa.prod.risa.rw/fileadmin/user_upload/RISA/Publications/1.Guidelines/GOR_s_Enterprise_Architecture_Framework.pdf)).
-- MINECOFIN says it completed a major technological upgrade of the IFMIS, replacing legacy components that had reached end of support with new enterprise technologies ([source, 2026-10-06](https://www.minecofin.gov.rw/news-detail/ifmis-upgraded-to-modern-platform-strengthening-public-financial-management)).
-- The Rwanda Revenue Authority's 2025 Tax Handbook says taxpayers declare taxes online or by phone using E-Tax, M-Declaration and the Local Government Taxes system, and pay through E-Payment, online banking and mobile money ([source, 2025](https://www.rra.gov.rw/fileadmin/Folder_for_2025/RRA_Tax_Handbook_2025_Final.pdf)).
-
-### Zimbabwe: 5 Mature
-
-Finance, tax and payroll in use, one renewed, and a map of government systems published by 2024.
-
-- The e-Governance Academy states it completed a customised government enterprise architecture framework, plan and roadmap for Zimbabwe between September 2023 and September 2024, with over 40 MDAs taking part, and that the model is now in place ([source, 2024-09](https://ega.ee/project/enterprise-architecture-zimbabwe/)).
-- The African Development Bank states Zimbabwe completed deployment of a new online Tax and Revenue Management System, formally launched in Harare on 18 August 2025 after phased rollout from 2023 ([source, 2025-08-18](https://www.afdb.org/en/news-and-events/press-releases/zimbabwe-african-development-bank-group-funds-new-tax-collection-and-revenue-management-system-87072)).
-- ZIMRA's Public Notice 63 of 2025 (issued 14 November 2025) states that the Tax and Revenue Management System (TaRMS) already handles VAT return submission through a Tax Returns Management Module and taxpayer Self-Service Portal, with an upgrade and FDMS integration taking effect on 1 December 2025 ([source, 2025-12-01](https://www.zimra.co.zw/public-notices?download=4410%3Apublic-notice-63-of-2025-tarms-fdms-integration)).
 
 ### Angola: 4 Operating
 
@@ -79,6 +47,30 @@ Finance, tax and payroll systems in use, one renewed in 2026; no published map o
 - SIGFIP, launched 15 January 2026, centralises the state's tax, customs and non-tax revenue collection and payments in a single database with a single payment interface (Ecofin Agency) ([source, 2026-01-15](https://www.ecofinagency.com/news/1801-52022-gabon-launches-integrated-digital-platform-for-public-finance-management)).
 - The Fichier unique de référence, in operation for about twenty years, is the application the public service ministry currently uses to manage state human resources and feeds the Solde payroll, though it has coding malfunctions that leave regularised situations invisible to payroll (L'Union, 27 August 2026; meeting of 25 August 2026) ([source, 2026-08-25](https://union.sonapresse.com/fr/fonction-publique-redynamiser-le-fichier-unique-de-reference)).
 
+### Mauritius: 4 Operating
+
+Mauritius runs its accounts, tax and a payroll renewed in 2024 on computer systems, and publishes a list of its operational systems.
+
+- The Central Informatics Bureau's progress update on the Digital Government Transformation Strategy marks as implemented the recommendation to publish a catalogue of information systems and services, saying a list of operational systems by ministry and department is available on the CIB website; the document gives no date for publication, so its published date of 2025-04-25 is used ([source, 2025-04-25](https://cib.govmu.org/Documents/Reports/Progress_Update_DGTS_Mauritius.pdf)).
+- CISD says the new in-house Government payroll system went live in July 2024 after a parallel run completed in June 2024, replacing the old payroll processing ([source, 2024-07](https://cisd.govmu.org/Documents/Newsletter/Enewsletter%20issue%20No.6.pdf)).
+- The Mauritius Revenue Authority says individuals file their 2025 income tax returns electronically on its e-filing system, signing in with a User Id (NID, NCID or TAN) and password ([source, 2025](https://www.mra.mu/eservices1/individual/individual-e-filing-season)).
+
+### Nigeria: 4 Operating
+
+Nigeria runs finance, tax and payroll on GIFMIS, TaxPro Max and IPPIS, moved payroll to a local platform in 2026, and operates an enterprise architecture.
+
+- NITDA took over the Nigeria Government Enterprise Architecture infrastructure from KOICA at a handover in Abuja, reported 27 March 2026, with the NGEA described as now operational ([source, 2026-03-27](https://techafricanews.com/2026/03/27/nitda-takes-over-nigeria-government-enterprise-architecture-in-major-digital-governance-milestone/)).
+- The IPPIS HR modules went live on 27 July 2026 on the locally developed SoftSuite platform, a migration from foreign software ([source, 2026-07-27](https://fmino.gov.ng/fg-launches-ippis-human-resource-modules-deepens-digital-transformation-of-civil-service/)).
+- FIRS directed in April 2025 that all tax and levy collections be processed through assessments raised on TaxPro Max, its tax administration platform for registration, filing and payment ([source, 2025-04-30](https://theeconomictimes.com.ng/2025/04/30/firs-orders-banks-to-shut-down-unauthorised-tax-collection-accounts-mandates-use-of-taxpro-max/)).
+
+### Rwanda: 4 Operating
+
+Rwanda runs its budget, tax and payroll on computer systems, upgraded IFMIS in 2026 and publishes a government enterprise architecture framework.
+
+- RISA's Government of Rwanda Enterprise Architecture Framework, Version 2.1, states the government chose TOGAF and customised it into the Rwanda Government-wide Enterprise Architecture Framework (RGEA) to set common architecture standards across public entities; it is a framework, not a systems inventory, and gives no date, so the published date 2026-08-06 is used ([source, 2026-08-06](https://risa.prod.risa.rw/fileadmin/user_upload/RISA/Publications/1.Guidelines/GOR_s_Enterprise_Architecture_Framework.pdf)).
+- MINECOFIN says it completed a major technological upgrade of the IFMIS, replacing legacy components that had reached end of support with new enterprise technologies ([source, 2026-10-06](https://www.minecofin.gov.rw/news-detail/ifmis-upgraded-to-modern-platform-strengthening-public-financial-management)).
+- The Rwanda Revenue Authority's 2025 Tax Handbook says taxpayers declare taxes online or by phone using E-Tax, M-Declaration and the Local Government Taxes system, and pay through E-Payment, online banking and mobile money ([source, 2025](https://www.rra.gov.rw/fileadmin/Folder_for_2025/RRA_Tax_Handbook_2025_Final.pdf)).
+
 ### South Africa: 4 Operating
 
 Finance, tax and payroll run on computer systems, and the accounting system was upgraded in 2025; no published map of government systems has been found.
@@ -86,6 +78,14 @@ Finance, tax and payroll run on computer systems, and the accounting system was 
 - National Treasury's Accountant-General reports that BAS Version 6, re-implemented with version 6 of the standard chart of accounts, was in service in all 162 national and provincial departments by 9 June 2025: 151 closed their May 2025 books on it and 11 were force-closed ([source, 2025-06-09](https://archive.treasury.gov.za/legislation/pfma/circulars/Circular%202B%20of%202025%2026%20Post%20Implementation%20Update%20BAS%20V6%20Circular_Update_June2025.pdf)).
 - SARS auto-assessed more than 6.9 million tax returns through its eFiling and assessment systems by 30 September 2026, 20% more than a year earlier, and paid R33 billion in refunds to 3.1 million taxpayers ([source, 2026-09-30](https://www.itweb.co.za/article/sarss-expanded-auto-assessments-pay-off/kYbe9MXbjykvAWpG)).
 - DPSA Circular 36 of 2025 directs all national and provincial departments to verify every person on their payroll and update records on the HR and payroll management systems, naming PERSAL/PERSOL ([source, 2025-09-07](https://www.dpsa.gov.za/dpsa2g/documents/ep/2025/Circular%20on%20Mandatory%20Physical%20Verification%20of%20Personnel%20on%20the%20Human%20Resource%20and%20Payroll%20Systems%20and%20Updating%20of%20Electronic%20RecordsX.pdf)).
+
+### Zimbabwe: 4 Operating
+
+Finance, tax and payroll in use, one renewed, and a map of government systems published by 2024.
+
+- The e-Governance Academy states it completed a customised government enterprise architecture framework, plan and roadmap for Zimbabwe between September 2023 and September 2024, with over 40 MDAs taking part, and that the model is now in place ([source, 2024-09](https://ega.ee/project/enterprise-architecture-zimbabwe/)).
+- The African Development Bank states Zimbabwe completed deployment of a new online Tax and Revenue Management System, formally launched in Harare on 18 August 2025 after phased rollout from 2023 ([source, 2025-08-18](https://www.afdb.org/en/news-and-events/press-releases/zimbabwe-african-development-bank-group-funds-new-tax-collection-and-revenue-management-system-87072)).
+- ZIMRA's Public Notice 63 of 2025 (issued 14 November 2025) states that the Tax and Revenue Management System (TaRMS) already handles VAT return submission through a Tax Returns Management Module and taxpayer Self-Service Portal, with an upgrade and FDMS integration taking effect on 1 December 2025 ([source, 2025-12-01](https://www.zimra.co.zw/public-notices?download=4410%3Apublic-notice-63-of-2025-tarms-fdms-integration)).
 
 ### Chad: 3 Established
 

@@ -10,4 +10,4 @@
 
 ***Also on file***. [Baladna](<https://sudanevents.com/index.php/2025/10/04/customs-authority-completes-digital-integration-of-asycuda-with-civil-registry/>); [electronic single window (investment)](<https://sudanhorizon.com/the-national-investment-authority-in-the-process-of-electronic-single-window/>).
 
-***Not found***. No source found since October 2023 says customs exchanges data electronically with another country.
+***Not found***. No source found shows that half or more of import and export declarations or permits go through the single window.

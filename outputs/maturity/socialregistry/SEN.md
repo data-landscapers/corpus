@@ -10,4 +10,4 @@
 
 ***Also on file***. [ERP Pass](<https://ledakarois.sn/article/intrants-agricoles-la-distribution-passe-au-numerique-avec-l-application-erp-pass>).
 
-***Not found***. No source found since October 2023 says the social registry is linked to the national ID.
+***Not found***. No source found shows that the registry holds half or more of the households living in poverty, and is linked to the national ID.

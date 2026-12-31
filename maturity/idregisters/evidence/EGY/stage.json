@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "EGY-003;EGY-004;EGY-006;EGY-007",
-      "gaps": "No figure from checking a register against the ID has been found.",
+      "gaps": "No source found shows that three or more of the five registers have each had half or more of their records checked against the ID.",
       "note": "The electoral roll (EGY-003), the tax authority's wage tax and state payroll systems (EGY-007, EGY-004) and the national social registry (EGY-006) use the national number: three or more main registers, stage 4. Stage 5 needs a figure from matching.",
       "as_at": "2026-11-08"
     }

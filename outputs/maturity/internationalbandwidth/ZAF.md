@@ -8,4 +8,4 @@
 
 ***Also on file***. [ReuNION](<https://dcmag.fr/free-investit-dans-lavenir-numerique-de-la-reunion-avec-le-projet-de-cable-sous-marin-reunion/>); [SAFE](<https://dcmag.fr/free-investit-dans-lavenir-numerique-de-la-reunion-avec-le-projet-de-cable-sous-marin-reunion/>); [SAT-3](<https://la1ere.franceinfo.fr/reunion/reunion-bientot-un-nouveau-cable-sous-marin-entre-la-reunion-et-l-afrique-du-sud-1734668.html>); [Seacom IP-MPLS network](<https://www.itweb.co.za/article/seacom-goes-live-on-googles-equiano-cable/raYAyMorbk47J38N>); [Seacom 2.0](<https://www.datacenterdynamics.com/en/news/seacom-plans-25000km-subsea-cable-from-france-to-singapore-and-south-africa/>); [2Africa](<https://data-landscapers.com/lab/2026/06/03/cable-factsheet/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that two independent routes are in service, and half or more of the country's internet providers buy capacity on them on open-access or regulated wholesale terms.

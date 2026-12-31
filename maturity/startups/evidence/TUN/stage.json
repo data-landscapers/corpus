@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "startuppolicy",
-      "stage": "5",
+      "stage": "4",
       "law": "adopted",
       "labelled": "labelled",
       "funded": "funded",
       "cap": "",
       "flags": "",
       "stage_sources": "TUN-007;TUN-010;TUN-003",
-      "gaps": "Nothing found says how much ANAVA's funds have invested in startups.",
-      "note": "Stage 4c 2026-11-15: about 1,400 to 1,450 firms hold the label under Law 2018-20 (TUN-003, TUN-005), and ANAVA, the fund of funds under the Startup Tunisia programme (TUN-010), has financed 10 funds through which 70 startups were financed (TUN-007). Every rung is met, so 4 to 5.",
-      "as_at": "2026-11-15"
+      "gaps": "No source found shows that half or more of the startups labelled or registered under the act or strategy have received its finance or tax measures.",
+      "note": "Stage 4c 2026-11-15: about 1,400 to 1,450 firms hold the label under Law 2018-20 (TUN-003, TUN-005), and ANAVA, the fund of funds under the Startup Tunisia programme (TUN-010), has financed 10 funds through which 70 startups were financed (TUN-007). Every rung is met, so 4 to 5. On the stage 5 standard (R210) this is 4: About 70 of 1,250 labelled startups financed by the fund of funds (2026); tax measures attach to the label but no count of recipients. Minister kept about 160 of 1,400 labels (Tunisia Times 2026-11-19).",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -8,4 +8,4 @@
 
 ***Also on file***. [Kala Data Centre](<https://www.itweb.africa/article/tlou-weighs-kala-data-centre-expansion/lwrKx73Yy6Dqmg1o>). [Palapye solar data centre campus (ChillMine/AAAS Energy)](<https://www.mmegi.bw/business/dutch-us-firms-to-develop-solar-powered-data-centre-in-palapye/news>). [Digital Delta Data Centre](<https://uptimeinstitute.com/clients/bofinet>). [Paratus Angola DC3](<https://furtherafrica.com/2023/11/09/paratus-group-secures-us31m-to-expand-fibre-and-data-investments-across-africa/>). [BTCL Cloud Connect](<https://businessweekly.co.bw/news/btcs-fall-from-grace>).
 
-***Not found***. No source found says a global cloud provider sells its services from a cloud region in the country.
+***Not found***. No source found shows that 30 per cent or more of the country's internet content or traffic is served from data centres in the country.

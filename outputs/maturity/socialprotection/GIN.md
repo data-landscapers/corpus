@@ -10,4 +10,4 @@
 
 ***Also on file***. [KoboCollect](<https://anies.gov.gn/wp-content/uploads/2024/03/Rapp_Activites_mai_sept2023_ANIES_GCA.pdf>).
 
-***Not found***. No source found since October 2023 says one information system serves several social programmes.
+***Not found***. No source found shows that one information system serves half or more of the country's social programmes.

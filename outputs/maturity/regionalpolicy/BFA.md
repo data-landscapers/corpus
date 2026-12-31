@@ -8,4 +8,4 @@
 
 ***Also on file***. [AES free roaming](<https://lefaso.net/spip.php?article149528>) and [BRIDGE / New Sahel Digital Corridor](<https://digitalmagazine.bf/2026/08/15/burkina-faso-et-nigeria-renforcent-a-ouagadougou-leur-cooperation-numerique-lia-et-la-connectivite/>). Also [BRIDGE](<https://www.wearetech.africa/fr/fils/actualites/tech/infrastructures-ia-et-talents-le-burkina-faso-et-le-nigeria-renforcent-leur-cooperation-numerique>) and [Projet Pont (Nigeria open-access fibre network)](<https://burkina24.com/2026/08/12/cooperation-numerique-sous-regionale-le-burkina-faso-et-le-nigeria-sallient-pour-accelerer-leur-transformation-digitale/>). And the [Burkina Faso - Presight International Services (G42, UAE) MoU, 2025-09-19](<https://techafricanews.com/2025/09/22/burkina-faso-and-uae-forge-digital-cooperation-agreement/>).
 
-***Not found***. No source found gives figures of the Sahel free roaming's use, or a review of it.
+***Not found***. No source found shows that half or more of the digital measures the country has agreed in its region are in force there, on the regional body's own count or an independent review.

@@ -14,14 +14,14 @@ The Malabo Convention, chapter III, asks each party for a national cybersecurity
 | 2 Nascent | Yes to 1: a strategy adopted or a body created |
 | 3 Established | Yes to 2: the body has responded to an incident |
 | 4 Operating | Yes to 3: critical information infrastructure designated |
-| 5 Mature | Yes to 4: the body publishes evidence of dealing with incidents in the last year |
+| 5 Mature | The national body reports half or more of the incidents reported to it as closed, for a quarter or more ending within the past year. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 4 |
-| 4 Operating | 5 |
+| 5 Mature | 0 |
+| 4 Operating | 9 |
 | 3 Established | 13 |
 | 2 Nascent | 31 |
 | 1 Absent | 0 |
@@ -30,7 +30,15 @@ The Malabo Convention, chapter III, asks each party for a national cybersecurity
 
 ## Countries
 
-### Ethiopia: 5 Mature
+### Cote d'Ivoire: 4 Operating
+
+Critical information infrastructure designated by 2026; the national body publishes no recent account of incidents it dealt with that is known.
+
+- The source states that reporting cyber incidents to ANSSI is a legal obligation for companies, with administrative sanctions for non-declaration; no decree is named ([source, 2026-07](https://digitalmag.ci/cote-divoire-ne-pas-signaler-une-cyberattaque-expose-a-des-poursuites-penales-et-administratives/)).
+- CI-CERT's alert register lists four public security alerts, from 22 January to 15 February 2024, including AnyDesk compromise and a phishing campaign ([source, 2024-02-15](https://web.archive.org/web/20240128155217/https://www.cicert.ci/)).
+- RFI describes the Agence nationale de la sécurité des systèmes d'information (Anssi) as the authority responsible for securing Côte d'Ivoire's national digital space, which led the Cyber.Ex national drill in Abidjan on 28-29 October 2026 ([source, 2026-10-29](https://www.rfi.fr/fr/afrique/20261029-en-c%C3%B4te-d-ivoire-une-simulation-nationale-pour-apprendre-%C3%A0-r%C3%A9agir-aux-cyberattaques-majeures)).
+
+### Ethiopia: 4 Operating
 
 The national cyber body published an account of incidents it dealt with for a period to 2026.
 
@@ -38,7 +46,7 @@ The national cyber body published an account of incidents it dealt with for a pe
 - The proclamation identifies 12 critical infrastructure sectors (ICT, finance, transport, health, energy and others) and requires owners and operators to meet 18 cybersecurity obligations; the document gives no enactment date, so the publication date is used ([source, 2026-08-07](https://www.ena.et/web/eng/w/eng_9359494)).
 - INSA Director General Tigist Hamid said Ethio-CERT had identified, responded to and reported more than 71,000 cyberattacks in 2018 E.C ([source, 2026](https://techreviewafrica.com/news/7717)).
 
-### Ghana: 5 Mature
+### Ghana: 4 Operating
 
 The national cyber body published an account of incidents it dealt with for a period to 2026.
 
@@ -46,7 +54,7 @@ The national cyber body published an account of incidents it dealt with for a pe
 - The communications minister said Ghana has 13 designated Critical Information Infrastructure sectors and about 200 institutions identified as CII Owners, and that compliance is mandatory; event date not stated, published date used ([source, 2026-10-08](https://techafricanews.com/2026/10/08/ghana-strengthens-cyber-resilience-critical-infrastructure/)).
 - Ghana's Cyber Security Authority and NITA issued a joint cybersecurity alert on 2026-10-22 on two critical PHP vulnerabilities (CVE-2026-109618 and CVE-2026-109619), directing government institutions to patch within seven days and report to them ([source, 2026-10-22](https://www.myjoyonline.com/csa-and-nita-order-government-institutions-to-fix-critical-php-vulnerabilities-within-seven-days/)).
 
-### Kenya: 5 Mature
+### Kenya: 4 Operating
 
 The national cyber body published an account of incidents it dealt with for a period to 2026.
 
@@ -55,21 +63,13 @@ The national cyber body published an account of incidents it dealt with for a pe
 - Cabinet Secretary Kabogo said the government established the National Cybersecurity Agency through a presidential order published in the Kenya Gazette to lead national coordination and run the National Cybersecurity Operations Centre ([source, 2026-10-28](https://www.kenyanews.go.ke/calls-to-boost-ai-driven-cybersecurity-cooperation-against-cybercrime/)).
 - Communications Authority Director General David Mugonyi says Kenya promulgated the Cybercrime and Computer Misuse (Critical Information Infrastructure and Cybercrime Management) Regulations in early 2024 to secure critical information infrastructure in sectors such as e-government, telecommunications, banking, transport, energy and health ([source, 2024](https://www.ca.go.ke/ca-lay-2500km-fibre-accross-19-counties)).
 
-### Morocco: 5 Mature
+### Morocco: 4 Operating
 
 Morocco's DGSSI issues alerts and publishes yearly figures, and vital-importance infrastructures must declare incidents to it.
 
 - Minister Delegate Abdellatif Loudiyi gave 879 attacks recorded, 109 direct interventions, 22 alerts and 511 bulletins (248 critical) for 2025 ([source, 2025](https://h24info.ma/maroc/dgssi-879-cyberattaques-recensees-en-2025/)).
 - AUSIM's white paper says Decree 2-15-712 of 22 March 2016 sets the protection regime for the sensitive systems of vital-importance infrastructures: it delimits their sectors (Article 3), has them identified and listed (Article 4) and requires security incidents to be declared to the national centre (Article 6) ([source, 2016-03-22](https://www.ausimaroc.com/wp-content/uploads/2021/09/Conformite-avec-le-Decret-02-15-712-Apport-de-la-Norme-internationale-ISO-27001.pdf)).
 - maCERT, the DGSSI's cyber watch and response centre, issued a security warning bulletin (ref. 65471806/26) on the FortiBleed leak affecting Fortinet firewalls and SSL VPN gateways, saying several Moroccan institutions were affected and urging MFA and password changes ([source, 2026-06-21](https://www.hespress.com/%D8%AD%D9%85%D9%84%D8%A9-%D8%AA%D8%B3%D8%B1%D9%8A%D8%A8-%D8%B6%D8%AE%D9%85%D8%A9-%D9%84%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%AA%D9%87%D8%AF%D8%AF-%D8%A7%D9%84%D8%B4%D8%A8%D9%83%D8%A7%D8%AA-1765087.html)).
-
-### Cote d'Ivoire: 4 Operating
-
-Critical information infrastructure designated by 2026; the national body publishes no recent account of incidents it dealt with that is known.
-
-- The source states that reporting cyber incidents to ANSSI is a legal obligation for companies, with administrative sanctions for non-declaration; no decree is named ([source, 2026-07](https://digitalmag.ci/cote-divoire-ne-pas-signaler-une-cyberattaque-expose-a-des-poursuites-penales-et-administratives/)).
-- CI-CERT's alert register lists four public security alerts, from 22 January to 15 February 2024, including AnyDesk compromise and a phishing campaign ([source, 2024-02-15](https://web.archive.org/web/20240128155217/https://www.cicert.ci/)).
-- RFI describes the Agence nationale de la sécurité des systèmes d'information (Anssi) as the authority responsible for securing Côte d'Ivoire's national digital space, which led the Cyber.Ex national drill in Abidjan on 28-29 October 2026 ([source, 2026-10-29](https://www.rfi.fr/fr/afrique/20261029-en-c%C3%B4te-d-ivoire-une-simulation-nationale-pour-apprendre-%C3%A0-r%C3%A9agir-aux-cyberattaques-majeures)).
 
 ### Mozambique: 4 Operating
 

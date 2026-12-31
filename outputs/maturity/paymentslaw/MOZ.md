@@ -8,4 +8,4 @@
 
 ***Also on file***. [METIX](<https://clubofmozambique.com/news/mozambique-national-payments-system-law-unanimously-approved-by-parliament/>); [SIMOrede](<https://360mozambique.com/economy/banking/metix-instant-payment-system-surpasses-11000-daily-transfers/>); [Sistema de Pagamentos Instantâneos de Moçambique (SPIM)](<https://www.bancomoc.mz/media/1bwihts1/aviso-1-gbm-2026.pdf>).
 
-***Not found***. Nothing on the four questions.
+***Not found***. No source found shows that the rule that opens payment infrastructure to providers that are not banks has been applied repeatedly in the past three years: four or more cases, or an official count.

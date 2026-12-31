@@ -9,7 +9,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "UGA-011;UGA-012",
-      "gaps": "No source found names an exchange point in another city or networks from other countries peering at the exchange; the second site is in Kampala.",
+      "gaps": "No source found shows that half or more of the country's licensed internet providers exchange traffic at its exchanges.",
       "note": "Meta and Akamai peer at UIXP with a Netflix cache there, and peak traffic rose from 26Gbps in 2021 to 70Gbps in December 2025. No second city or foreign networks, so not 5.",
       "as_at": "2026-12-19"
     }

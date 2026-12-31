@@ -10,4 +10,4 @@
 
 ***Also on file***. [Cyamunara System](<https://ickjournalism.com/impamvu-u-rwanda-rukeneye-abakozi-3000-bo-gutanga-serivisi-zubutaka/>); [Irembo](<https://ickjournalism.com/impamvu-u-rwanda-rukeneye-abakozi-3000-bo-gutanga-serivisi-zubutaka/>); [LDMS](<https://www.un.org/globalgeospatial/sites/default/files/2026-04/rwanda_land_administration_case_study_unggkic.pdf>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that the land system holds half or more of the country's registered parcels, and land tax, duty or rates are assessed or paid from it.

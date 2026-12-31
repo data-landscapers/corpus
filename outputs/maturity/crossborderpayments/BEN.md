@@ -10,4 +10,4 @@
 
 ***Also on file***. [PI-SPI](<https://www.lanation.bj/numerique/plateforme-interoperable-du-systeme-de-paiement-instantane-banques-et-mobile-money-desormais-interconnectes-a-100-dans-luemoa>); [MTN Mobile Money](<https://fraternite.bj/transactions-financieres-au-benin-le-mobile-money-pour-contourner-la-taxe-sur-les-paiements-en-especes/>); [Moov Money](<https://fraternite.bj/transactions-financieres-au-benin-le-mobile-money-pour-contourner-la-taxe-sur-les-paiements-en-especes/>); [Celtiis Cash](<https://fraternite.bj/transactions-financieres-au-benin-le-mobile-money-pour-contourner-la-taxe-sur-les-paiements-en-especes/>); [WAEMU interoperable instant payment system (PI-SPI)](<https://www.theafricareport.com/359378/west-africa-five-questions-about-the-regions-new-interoperable-payment-system/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the country's banks send payments through a system linking African states, and a year's volume or value is published.

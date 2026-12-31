@@ -56,9 +56,9 @@
     "A social registry is procured, piloted or being populated in some districts.",
     "A social registry is in service.",
     "Two or more social programmes choose who receives support from the social registry, or it is linked to the national ID.",
-    "The social registry is linked to the national ID, and a programme drawing on it pays benefits digitally."
+    "The registry holds half or more of the households living in poverty, and is linked to the national ID."
    ],
-   "criteria_of": "fd2c1625e383"
+   "criteria_of": "d3b71bd44a63"
   }
  ],
  "classes": [

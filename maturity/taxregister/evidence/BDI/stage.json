@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "BDI-002;BDI-006",
-      "gaps": "No source found since November 2023 says the taxpayer number is tied to the national ID.",
+      "gaps": "No source found shows that half or more of active taxpayer numbers are the national ID number or have been checked against it.",
       "note": "Online company registration on EasyBusiness issues the tax number (BDI-006) and the OBR's e-KORI register is in service (BDI-002), so 4; nothing ties the number to the national ID.",
       "as_at": "2026-12-31"
     }

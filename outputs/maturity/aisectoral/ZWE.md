@@ -10,4 +10,4 @@
 
 ***Also on file***. [AI Fuel Manager](<https://itweb.africa/article/infraco-expands-ai-powered-towers/RgeVDvPRmeoMKJN3>).
 
-***Not found***. AI is found in service in traffic policing and health only; no source shows it in a public system of a third sector.
+***Not found***. No source found shows that AI tools are in routine use in three or more of the African Union's four core sectors (agriculture, education, health, climate), with a figure for the use in each.

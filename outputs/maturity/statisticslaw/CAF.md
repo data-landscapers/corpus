@@ -8,4 +8,4 @@
 
 ***Also on file***. [Stratégie nationale de développement de la statistique 2 (SNDS2), 2024-2028](<https://www.icasees.org/index.php/actualites/428-icasees-evaluation-a-mi-parcours-de-la-deuxieme-strategie-nationale-de-developpement-de-la-statistique>).
 
-***Not found***. No source found dates an act done under the law in the last three years: a council or board appointed or meeting, a standard, calendar or statistical visa, or a penalty.
+***Not found***. No source found shows that the law has been used repeatedly in the past three years by acts that make no rule: four or more dated appointments, meetings, standards, survey approvals or penalties under it, or an official count.

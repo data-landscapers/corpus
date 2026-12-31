@@ -10,4 +10,4 @@
 
 ***Also on file***. [Licence Passporting Framework](<https://www.graphic.com.gh/news/general-news/ghana-news-ghana-rwanda-nigeria-test-new-cross-border-digital-payment-systems.html>); [SaoPay](<https://www.bog.gov.gh/wp-content/uploads/2026/10/REMARKS-BY-GOVERNOR-DR-JOHNSON-PANDIT-ASIAMA-AT-THE-OFFICIAL-LAUNCH-OF-SAOPAY-091026.pdf>); [FICSOC](<https://www.bog.gov.gh/wp-content/uploads/2026/10/REMARKS-BY-GOVERNOR-DR-JOHNSON-PANDIT-ASIAMA-AT-THE-OFFICIAL-LAUNCH-OF-SAOPAY-091026.pdf>); [Mobile money](<https://www.myjoyonline.com/total-mobile-money-transaction-value-hits-gh%c2%a23-8trn-as-of-august-2026/>).
 
-***Not found***. Nothing on the three questions is missing.
+***Not found***. No source found shows that half or more of the licensed payment providers that are not banks connect to the national payment system on the same terms as banks.

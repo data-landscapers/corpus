@@ -8,10 +8,10 @@
       "reach": "applied",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZAF-003;ZAF-010;ZAF-001",
-      "gaps": "Nothing on the four questions.",
-      "note": "Counted from the four questions by study-ladder-accesstoinformationlaw.py.",
-      "as_at": "2026-12-07"
+      "stage_sources": "ZAF-018;ZAF-027;ZAF-037;ZAF-036;ZAF-038",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): Six enforcement notices by the regulator on named bodies: Rustenburg, State Security Agency, Road Traffic Management Corporation, Kudung, Sibanye-Stillwater and the public service department, July 2024 to November 2026. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

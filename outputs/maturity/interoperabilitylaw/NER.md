@@ -8,4 +8,4 @@
 
 ***Also on file***. [Registre National de la Population (RNP)](<https://anp.ne/diffa-lancement-de-la-tournee-nationale-de-sensibilisation-sur-la-modernisation-de-letat-civil-et-lidentification/>).
 
-***Not found***. No regulation, decree or order made under the law in the last three years has been found. No public body has been found in that period exchanging data because the law requires it.
+***Not found***. No source found shows that the law has been applied repeatedly in the past three years: four or more orders, agreements or exchanges made because it requires them, or an official count.

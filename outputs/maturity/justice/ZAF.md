@@ -10,4 +10,4 @@
 
 ***Also on file***. [Biometric case management system (BCMS)](<https://www.biometricupdate.com/202607/south-africa-tenders-biometric-case-management-system-for-migration-enforcement>); [Masters Offices Deceased Estates Online](<https://www.itweb.co.za/article/deputy-minister-sheds-light-on-justice-in-digital-age/KA3WwqdzpBA7rydZ>).
 
-***Not found***. No source found since November 2023 says judgments or case status are open to the public online.
+***Not found***. No source found shows that half or more of the country's courts, or of the year's new cases, are handled in the electronic case system.

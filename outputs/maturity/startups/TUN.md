@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. Nothing found says how much ANAVA's funds have invested in startups.
+***Not found***. No source found shows that half or more of the startups labelled or registered under the act or strategy have received its finance or tax measures.

@@ -57,9 +57,9 @@
     "A link from a registry or programme to the national ID, a payment provider or another programme is contracted, being built or piloted.",
     "A social registry or programme system exchanges data with the national ID, a payment provider or another programme in use.",
     "Two or more programmes draw their beneficiaries from a shared social registry.",
-    "The registry is linked to the national ID and to civil registration, health, education or tax."
+    "Half or more of the country's social protection programmes draw on the registry, and it is linked to the national ID."
    ],
-   "criteria_of": "3ad9ac4f3dfc"
+   "criteria_of": "8794196c856c"
   }
  ],
  "classes": [
@@ -115,7 +115,7 @@
   "counter": "first",
   "sub": "exchange",
   "gaps": {
-   "4": "No source found since October 2023 says the registry is linked to the national ID and to another sector.",
+   "4": "No source found shows that half or more of the country's social protection programmes draw on the registry, and it is linked to the national ID.",
    "3": "No source found since October 2023 says two or more programmes share one registry.",
    "2": "No source found since October 2023 says a registry or programme exchanges data in use.",
    "1": "No source found since October 2023 says a link between social protection systems is under way.",

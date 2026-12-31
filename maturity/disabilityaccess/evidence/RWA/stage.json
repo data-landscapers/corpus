@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "accessibility",
-      "stage": "5",
+      "stage": "4",
       "rule": "inforce",
       "delivered": "delivered",
       "audit": "published",
       "cap": "",
       "flags": "",
       "stage_sources": "RWA-006;RWA-004;RWA-001",
-      "gaps": "No government audit of public websites or digital services is held.",
-      "note": "An audit commissioned by OIPPA, a civil society body, of Irembo, the recruitment portal and RRA e-services against WCAG 2.1 reports barriers (RWA-006), which answers question 4. Stage 5 is the top rung.",
-      "as_at": "2026-12-22"
+      "gaps": "No source found shows that an audit or survey finds half or more of public websites or digital services accessible to persons with disabilities.",
+      "note": "An audit commissioned by OIPPA, a civil society body, of Irembo, the recruitment portal and RRA e-services against WCAG 2.1 reports barriers (RWA-006), which answers question 4. Stage 5 is the top rung. On the stage 5 standard (R210) this is 4: Barriers found on all three audited platforms; no share of public sites found accessible.",
+      "as_at": "2026-12-31"
     }
   ]
 }

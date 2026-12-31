@@ -8,4 +8,4 @@
 
 ***Also on file***. [G-Cloud](<https://lefaso.net/spip.php?article148338>); [RESINA](<https://lefaso.net/spip.php?article148338>); [Cloud gouvernemental data centres](<https://www.queenmafa.net/2026/07/26/chantier-zero-donnee-a-lexterieur-120-plateformes-deja-repertoriees/>); [National Data Centers](<https://web.archive.org/web/20260327220852/https://anptic.gov.bf/actualites/lanptic-tient-sa-1ere-session-ordinaire-du-conseil-dadministration-de-lannee-2026/>); [Cloud gouvernemental](<https://primature.gov.bf/souverainete-numerique-le-premier-ministre-inaugure-deux-datacenters-2/>); [G-Cloud (Government Cloud)](<https://anptic.gov.bf/projets-realises/g-cloud/>).
 
-***Not found***. Nothing found from the last three years names or counts public bodies moved onto the named hosting.
+***Not found***. No source found shows that half or more of ministries and agencies have moved onto the hosting the policy names.

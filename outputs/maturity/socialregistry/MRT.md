@@ -10,4 +10,4 @@
 
 ***Also on file***. [BDS-MAC](<https://www.informea.org/en/content/legislation/decret-ndeg2025-162-du-15-octobre-2025-portant-creation-dune-base-de-donnees>); [TEKAVOUL](<https://faolex.fao.org/docs/pdf/mau229659.pdf>); [Registre biométrique national (ANRPTS)](<https://procedures.gov.mr/fr/procedure/1105>).
 
-***Not found***. No source found since October 2023 links the registry to the national ID. None says benefits are paid digitally.
+***Not found***. No source found shows that the registry holds half or more of the households living in poverty, and is linked to the national ID.

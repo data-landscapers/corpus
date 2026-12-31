@@ -10,4 +10,4 @@
 
 ***Also on file***. [CIPS](<https://www.zambiamonitor.com/zambia-says-rmb-payment-system-can-cut-trade-costs-deepen-china-investment/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of tax and customs revenue is paid electronically.

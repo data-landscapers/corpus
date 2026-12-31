@@ -10,4 +10,4 @@
 
 ***Also on file***. [local AI application for judicial archives](<https://www.rts.sn/actualite/detail/a-la-une/justice-le-tgi-de-pikine-guediawaye-experimente-une-ia-pour-les-archives-judiciaires>); [ASREF](<https://www.impact.sn/SENEGAL-La-DGID-se-convertit-au-numerique-pour-des-pratiques-fiscales-plus-efficaces_a51008.html>).
 
-***Not found***. No source found reports measured results of a sectoral AI system.
+***Not found***. No source found shows that AI tools are in routine use in three or more of the African Union's four core sectors (agriculture, education, health, climate), with a figure for the use in each.

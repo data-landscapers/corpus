@@ -10,4 +10,4 @@
 
 ***Also on file***. [SmartCare / SmartCare Pro](<https://www.theglobalfund.org/media/w4gdfjob/publication_zambia-digital-health_casestudy_en.pdf>); [electronic integrated disease surveillance and response system](<https://www.theglobalfund.org/media/w4gdfjob/publication_zambia-digital-health_casestudy_en.pdf>); [eLMIS](<https://github.com/MOH-Zambia/ZM-Core/>); [SmartCare](<https://github.com/MOH-Zambia/ZM-Core/>).
 
-***Not found***. Nothing found names a separate system exchanging data with the national system.
+***Not found***. No source found shows that the national system receives 90 per cent or more of the reports due from health facilities.

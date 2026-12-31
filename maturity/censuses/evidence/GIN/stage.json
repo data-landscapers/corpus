@@ -9,10 +9,10 @@
       "survey": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "GIN-011;GIN-003;GIN-001",
-      "gaps": "Final census results have not been found.",
-      "note": "The preliminary census results of February 2026 and the final report of the 2024-2025 Demographic and Health Survey are both published, so 5.",
-      "as_at": "2026-12-30"
+      "stage_sources": "GIN-013;GIN-003;GIN-011;GIN-012",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): July 2025 census, preliminary results February 2026; sixth DHS published 2026. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

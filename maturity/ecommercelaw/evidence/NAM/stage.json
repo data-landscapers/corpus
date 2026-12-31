@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "5",
+      "stage": "4",
       "standing": "in-force",
       "reach": "applied",
       "cap": "",
       "flags": "",
       "stage_sources": "NAM-003;NAM-012;NAM-015;NAM-002",
-      "gaps": "Nothing on the four questions.",
-      "note": "Counted from the four questions by study-ladder-ecommercelaw.py.",
-      "as_at": "2026-10-13"
+      "gaps": "No source found shows that the law has been applied repeatedly in the past three years: four or more providers of electronic signatures or online sellers licensed or registered under it, orders or penalties, or an official count.",
+      "note": "Counted from the four questions by study-ladder-ecommercelaw.py. On the stage 5 standard (R210) this is 4: One certification service provider accredited, the first; no other registrations, orders or penalties found.",
+      "as_at": "2026-12-31"
     }
   ]
 }

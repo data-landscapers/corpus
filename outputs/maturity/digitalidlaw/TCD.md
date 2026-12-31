@@ -8,4 +8,4 @@
 
 ***Also on file***. [SIGPTS](<https://www.refworld.org/sites/default/files/2026-05/tchad_etude_de_cas_inclusion_systeme_didentite_fr_avril_2026.pdf>); [RNBP](<https://www.refworld.org/sites/default/files/2026-05/tchad_etude_de_cas_inclusion_systeme_didentite_fr_avril_2026.pdf>); [TASDJIL](<https://www.refworld.org/sites/default/files/2026-05/tchad_etude_de_cas_inclusion_systeme_didentite_fr_avril_2026.pdf>); [PRIMES](<https://www.refworld.org/sites/default/files/2026-05/tchad_etude_de_cas_inclusion_systeme_didentite_fr_avril_2026.pdf>).
 
-***Not found***. No regulation or decree applying the law in the last three years has been found. No source gives the SIM rule or the date it was made.
+***Not found***. No source found shows that the law has been applied repeatedly in the past three years, four or more cases or an official count, and one case at least recognises an identity issued by another African state.

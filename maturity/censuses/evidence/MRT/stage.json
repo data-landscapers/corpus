@@ -9,10 +9,10 @@
       "survey": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "MRT-004;MRT-002;MRT-011",
-      "gaps": "Nothing on the four questions.",
-      "note": "The statistics agency ANSADE presented the results of its 2026 Multiple Indicator Cluster Survey on 9 December 2026. With the final results of the 2023 census published, all four questions are met.",
-      "as_at": "2026-12-09"
+      "stage_sources": "MRT-003;MRT-004;MRT-011;MRT-012;MRT-013",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): 2023 census, definitive results 2026; MICS 2026 and living conditions survey results presented late 2026. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

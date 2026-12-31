@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "hmis",
-      "stage": "4",
+      "stage": "5",
       "system": "inservice",
       "linked": "linked",
       "completeness": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MLI-007;MLI-002",
-      "gaps": "No source found since October 2023 gives the system's reporting completeness or timeliness.",
-      "note": "DHIS2 is the official national system (MLI-002), and from 17-18 November 2026 its automatic data transfer with the separate OSPSANTE health-logistics system was restored (MLI-007): a link to the medicines supply chain, 4. No reporting rate is held, so not 5.",
-      "as_at": "2026-11-21"
+      "stage_sources": "MLI-008;MLI-009",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): DHIS2 received 97% of expected monthly facility reports in 2024 and 100% in 2025; a separate study gives 91.7% for completeness and timeliness. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -96,9 +96,9 @@
     "A government programme is piloting or has contracted digital payment to people.",
     "A government social transfer, salary or pension is paid digitally, in service.",
     "Two or more of social transfers, civil service salaries and pensions are paid digitally.",
-    "A source from the past three years says government payments to people are checked against the national ID or a social registry."
+    "Half or more of government payments to people (transfers, salaries and pensions) are made digitally."
    ],
-   "criteria_of": "e1e62083b45d"
+   "criteria_of": "4678e1c5a8c8"
   }
  ],
  "classes": [
@@ -153,7 +153,7 @@
   "counter": "first",
   "sub": "g2p",
   "gaps": {
-   "4": "No source found since October 2023 says government payments are checked against the ID or a social registry.",
+   "4": "No source found shows that half or more of government payments to people (transfers, salaries and pensions) are made digitally.",
    "3": "No source found since October 2023 shows two or more main government payment streams paid digitally.",
    "2": "No source found since October 2023 says: does one government programme pay people digitally.",
    "1": "No source found since October 2023 says: is digital government payment under way.",

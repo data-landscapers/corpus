@@ -49,9 +49,9 @@
     "A government body has tendered, piloted or is testing an AI system for its own work or its services.",
     "A government body uses an AI system in service, such as a chatbot for a public service or AI processing documents.",
     "AI systems are in service in two or more government bodies, or one government-wide AI platform serves several.",
-    "The government's authority for cross-government digital governance has issued rules for government bodies' use or purchase of AI, or published a register of the government's AI systems."
+    "Half or more of ministries have an AI system in service."
    ],
-   "criteria_of": "dc61bb5f9111"
+   "criteria_of": "226df55cc626"
   }
  ],
  "classes": [
@@ -107,7 +107,7 @@
   "counter": "first",
   "sub": "govai",
   "gaps": {
-   "4": "No source found since October 2023 says the government has issued rules or a register for its own use of AI.",
+   "4": "No source found shows that half or more of ministries have an AI system in service.",
    "3": "No source found since October 2023 says AI is in service in two or more government bodies.",
    "2": "No source found since October 2023 says: is an ai system in service in administration.",
    "1": "No source found since October 2023 says: is ai in administration under way.",

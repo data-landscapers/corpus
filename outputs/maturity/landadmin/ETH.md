@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. Only three Oromia cities are named as using eLand. Its own site is the only source on maps and tax.
+***Not found***. No source found shows that the land system holds half or more of the country's registered parcels, and land tax, duty or rates are assessed or paid from it.

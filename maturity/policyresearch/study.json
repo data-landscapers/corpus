@@ -53,9 +53,9 @@
     "A local institution has held a research workshop, opened a chair, centre or project on digital policy, or joined a research network on it.",
     "A local think tank, university centre or department has published research on digital policy, such as a report, study or index.",
     "A local institution submitted evidence to a consultation, was commissioned by government for a study, or sits on an advisory body, on a digital policy, law or strategy.",
-    "A local research institution holds a standing advisory role in digital policy, or a national research agenda on digital transformation is adopted."
+    "Half or more of the digital laws, policies and strategies adopted in the past three years drew on a study or evidence from a named local research institution."
    ],
-   "criteria_of": "3014196b5a24"
+   "criteria_of": "4770413df788"
   }
  ],
  "classes": [
@@ -111,7 +111,7 @@
   "counter": "first",
   "sub": "research",
   "gaps": {
-   "4": "No source found since October 2023 says a local research institution holds a standing advisory role in digital policy.",
+   "4": "No source found shows that half or more of the digital laws, policies and strategies adopted in the past three years drew on a study or evidence from a named local research institution.",
    "3": "No source found since October 2023 says local research fed a digital policy, law or strategy.",
    "2": "No source found since October 2023 says: does a local institution publish on it.",
    "1": "No source found since October 2023 says: has research on digital policy begun.",

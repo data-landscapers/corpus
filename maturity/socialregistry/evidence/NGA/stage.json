@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "social",
-      "stage": "5",
+      "stage": "4",
       "registry": "inservice",
       "programmes": "several",
       "linked": "linked;paid",
       "cap": "",
       "flags": "",
       "stage_sources": "NGA-018;NGA-019;NGA-020",
-      "gaps": "No source found says how many beneficiaries of each programme are paid digitally, or how many households are selected from the register in each payment cycle.",
-      "note": "The register held 15.65 million people's ID numbers in October 2026 (NGA-018), and the transfers drawn from it are paid into beneficiary-owned digital accounts (NGA-019) and mobile wallets (NGA-020), so 5.",
-      "as_at": "2026-11-14"
+      "gaps": "No source found shows that the registry holds half or more of the households living in poverty, and is linked to the national ID.",
+      "note": "The register held 15.65 million people's ID numbers in October 2026 (NGA-018), and the transfers drawn from it are paid into beneficiary-owned digital accounts (NGA-019) and mobile wallets (NGA-020), so 5. On the stage 5 standard (R210) this is 4: Register has 21.1m households, not a count of poor households; no share of households in poverty stated.",
+      "as_at": "2026-12-31"
     }
   ]
 }

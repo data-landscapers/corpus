@@ -10,4 +10,4 @@
 
 ***Also on file***. [National Committee on Crop Estimates](<https://eohandbook.com/2026casestudies/malawi.html>).
 
-***Not found***. No source found since October 2023 counts farmers or districts reached by satellite-based advice or alerts.
+***Not found***. No source found shows that half or more of farmers, or of farming districts, receive advice, alerts or insurance based on the service's satellite data.

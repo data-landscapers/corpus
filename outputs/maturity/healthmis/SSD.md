@@ -10,4 +10,4 @@
 
 ***Also on file***. [FLLOW-M dashboard](<https://dhis2.org/climate/country-profiles/south-sudan/>); [mSupply eLMIS](<https://www.undp.org/sites/g/files/zskgke326/files/2026-06/undp-ss-rsshbrief-2026.pdf>); [EiE-MIS](<https://www.unesco.org/en/articles/south-sudan-launches-new-education-emergencies-data-system-strengthen-crisis-education-response>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that the national system receives 90 per cent or more of the reports due from health facilities.

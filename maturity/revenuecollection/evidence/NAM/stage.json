@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "NAM-002",
-      "gaps": "No source found since October 2023 gives a figure for revenue paid electronically.",
+      "gaps": "No source found shows that half or more of tax and customs revenue is paid electronically.",
       "note": "Restaged under messages-for-bill 136 (separate sources may add up): NamRA says domestic tax liabilities are confirmed on the ITAS portal and paid by EFT, and customs payments are made by EFT too (NAM-002, May 2025). No figure for revenue paid electronically, so not stage 5.",
       "as_at": "2026-11-16"
     }

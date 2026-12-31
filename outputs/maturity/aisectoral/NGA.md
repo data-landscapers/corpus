@@ -10,4 +10,4 @@
 
 ***Also on file***. [AI Scaling Hub](<https://nairametrics.com/2025/11/05/funding-gap-threatens-nigerias-ai-growth-despite-strong-implementation-report/>).
 
-***Not found***. No source found since October 2023 reports measured results of a sectoral AI system in service.
+***Not found***. No source found shows that AI tools are in routine use in three or more of the African Union's four core sectors (agriculture, education, health, climate), with a figure for the use in each.

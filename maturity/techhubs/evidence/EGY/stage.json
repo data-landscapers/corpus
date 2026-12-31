@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "hub",
-      "stage": "4",
+      "stage": "5",
       "hubs": "inservice",
       "cities": "several",
       "park": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "EGY-003;EGY-004",
-      "gaps": "No source found since October 2023 says a science or technology park is in service with tenants.",
-      "note": "The ICT minister said in October 2026 that 24 innovation centres across the governorates incubate startups, so hubs with programmes run in several cities. No park with tenants has been found, so not stage 5.",
-      "as_at": "2026-10-22"
+      "stage_sources": "EGY-023;EGY-024;EGY-013;EGY-017",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): Ministry reports 24 Creativa hubs in 21 of 27 governorates (27 is my denominator), supporting 961 startups in 2025, with a fifth incubation cycle opened in November 2026. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

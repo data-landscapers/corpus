@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "customs",
-      "stage": "5",
+      "stage": "4",
       "system": "inservice",
       "window": "window",
       "exchange": "exchange",
       "cap": "",
       "flags": "",
       "stage_sources": "KEN-005;KEN-013",
-      "gaps": "",
-      "note": "Under the EAC single customs territory import documents are submitted electronically against road manifests, per a 2025 source, and Kenya had sent over 20,000 cargo images to Uganda, so stage 5. iCMS and KenTrade's single window are fully integrated.",
-      "as_at": "2026-12-19"
+      "gaps": "No source found shows that half or more of import and export declarations or permits go through the single window.",
+      "note": "Under the EAC single customs territory import documents are submitted electronically against road manifests, per a 2025 source, and Kenya had sent over 20,000 cargo images to Uganda, so stage 5. iCMS and KenTrade's single window are fully integrated. On the stage 5 standard (R210) this is 4: 90% is automation of permit processes, not a share of declarations or permits; 1,386,072 permits processed in 2024/25 (held).",
+      "as_at": "2026-12-31"
     }
   ]
 }

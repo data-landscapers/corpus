@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "hmis",
-      "stage": "5",
+      "stage": "4",
       "system": "inservice",
       "linked": "linked",
       "completeness": "published",
       "cap": "",
       "flags": "",
       "stage_sources": "SEN-002",
-      "gaps": "No separate system is named as exchanging data with the national DHIS2; surveillance and the supply chain run inside it. The published rate answers question 3.",
-      "note": "Restaged 2026-11-09 on Bill's ruling (message 95): surveillance and supply-chain modules inside the national DHIS2 are not links, but the published district completeness answers question 3, so the cell holds at 5.",
-      "as_at": "2026-11-09"
+      "gaps": "No source found shows that the national system receives 90 per cent or more of the reports due from health facilities.",
+      "note": "Restaged 2026-11-09 on Bill's ruling (message 95): surveillance and supply-chain modules inside the national DHIS2 are not links, but the published district completeness answers question 3, so the cell holds at 5. On the stage 5 standard (R210) this is 4: \"le niveau de complétude a quitté à moins de 30% avec la rétention pour aller jusqu’à 80%\" (head of the ministry health information division); Countdown 2026 finds 50-57% of districts below 90%.",
+      "as_at": "2026-12-31"
     }
   ]
 }

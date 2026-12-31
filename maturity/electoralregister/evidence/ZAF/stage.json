@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "electoral",
-      "stage": "5",
+      "stage": "4",
       "roll": "inservice",
       "checked": "open",
       "linked": "linked",
       "cap": "",
       "flags": "",
       "stage_sources": "ZAF-002",
-      "gaps": "",
-      "note": "Reassessed 2026-11-03: Home Affairs and the IEC share an interface that checks registration against the National Population Register, the minister said in 2026.",
-      "as_at": "2026-11-03"
+      "gaps": "No source found shows that the voters' roll holds 90 per cent or more of the people of voting age.",
+      "note": "Reassessed 2026-11-03: Home Affairs and the IEC share an interface that checks registration against the National Population Register, the minister said in 2026. On the stage 5 standard (R210) this is 4: 65%. Population figure is Ipsos; other estimates run from 39 to 44 million, all under 90%.",
+      "as_at": "2026-12-31"
     }
   ]
 }

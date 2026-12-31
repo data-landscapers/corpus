@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "retail",
-      "stage": "4",
+      "stage": "5",
       "service": "inservice",
       "interop": "interop",
       "switch": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZWE-004;ZWE-002",
-      "gaps": "No source found since October 2023 says a national switch connects wallets and bank accounts.",
-      "note": "Ladder reread: payments between providers or with banks are in service, but no one switch is shown joining wallets and bank accounts, so 4.",
-      "as_at": "2026-12-06"
+      "stage_sources": "ZWE-035;ZWE-036;ZWE-025",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): AfricaNenda counts 17 commercial banks and six mobile money operators on ZIPIT; Zimswitch says it reaches all banks and wallets, and Techzim counts 14 commercial banks. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

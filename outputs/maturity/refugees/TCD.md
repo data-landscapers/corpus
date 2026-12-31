@@ -10,4 +10,4 @@
 
 ***Also on file***. [Registre Social Unifie (RSU)](<https://documents1.worldbank.org/curated/en/099735205212519675/pdf/IDU-f63a01b3-734b-45cc-bdf8-323adb04c51d.pdf>).
 
-***Not found***. No source found publishes how many refugees hold a SIM card, an account or a national digital ID.
+***Not found***. No source found shows that half or more of the adult refugees or displaced people have a registered SIM, a mobile money or bank account, or a national digital ID.

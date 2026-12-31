@@ -10,4 +10,4 @@
 
 ***Also on file***. [Airtel Money](<https://tchadinfos.com/2026/09/04/monnaie-electronique-entre-engouement-frais-eleves-et-espoir-de-concurrence/>); [Moov Money](<https://tchadinfos.com/2026/09/04/monnaie-electronique-entre-engouement-frais-eleves-et-espoir-de-concurrence/>); [Konoom](<https://tchadinfos.com/2026/09/04/monnaie-electronique-entre-engouement-frais-eleves-et-espoir-de-concurrence/>); [Nita](<https://tchadinfos.com/2026/09/04/monnaie-electronique-entre-engouement-frais-eleves-et-espoir-de-concurrence/>); [GIMACPAY](<https://tchadinfos.com/2026/09/04/monnaie-electronique-entre-engouement-frais-eleves-et-espoir-de-concurrence/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the country's banks send payments through a system linking African states, and a year's volume or value is published.

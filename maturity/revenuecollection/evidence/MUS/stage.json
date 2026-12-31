@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "revenue",
-      "stage": "4",
+      "stage": "5",
       "payment": "inservice",
       "main": "main",
       "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MUS-009;MUS-004",
-      "gaps": "No source found since October 2023 gives a figure for revenue paid electronically.",
-      "note": "Reassessed 2026-11-15: the MRA says companies pay corporate tax, VAT, PAYE, APS and TDS electronically (MUS-009, April 2025), and customs duties and taxes are paid through TradeNet (MUS-004), the pair Chad and Cameroon hold at 4. No figure for the electronic share has been found.",
-      "as_at": "2026-11-15"
+      "stage_sources": "MUS-015;MUS-016;MUS-009",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): Finance ministry reports almost 100% e-payment of taxes in 2024-25; the revenue authority, which also runs customs, already took 85% of all collection electronically in 2016-17. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

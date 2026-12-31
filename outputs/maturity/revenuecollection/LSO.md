@@ -10,4 +10,4 @@
 
 ***Also on file***. [Lesotho National Single Window](<https://lesothotribune.co.ls/public-private-dialogue-reforms-stalled-in-nine-areas-matekane-says/>); [Lekuka](<https://snitechnology.net/lesotho-introduces-the-lekuka-national-e-invoicing-system/>); [M-Pesa](<https://www.connectingafrica.com/fintech/vodacom-lesotho-launches-m-pesa-investment-solution>); [Tsetela](<https://www.connectingafrica.com/fintech/vodacom-lesotho-launches-m-pesa-investment-solution>); [mobile money](<https://lca.org.ls/wp-content/uploads/filr/4005/COMPARATIVE-HOUSEHOLD-RESULTS-2016_2023.pdf>); [CIPS](<https://techafricanews.com/2026/07/27/standard-bank-surpasses-cny-8-billion-in-china-cross-border-payment-transactions/>).
 
-***Not found***. No source found since October 2023 gives a figure for revenue paid electronically.
+***Not found***. No source found shows that half or more of tax and customs revenue is paid electronically.

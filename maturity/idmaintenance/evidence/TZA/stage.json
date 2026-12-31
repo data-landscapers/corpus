@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "maintenance",
-      "stage": "5",
+      "stage": "4",
       "operation": "national",
       "maintenance": "national",
       "ownership": "owned",
       "cap": "",
       "flags": "",
       "stage_sources": "TZA-006;TZA-007;TZA-001",
-      "gaps": "",
-      "note": "Stage 4c 2026-11-08: NIDA said in early 2024 that its in-house experts built 24 of 42 planned systems and provide technical support (TZA-006), and that it owns the program copies free of foreign licence limits (TZA-007). A later yes answers the earlier questions.",
-      "as_at": "2026-11-08"
+      "gaps": "No source found shows that all the main parts of the ID system in service (enrolment, matching, and card or credential) run on code the state owns or on open source.",
+      "note": "Stage 4c 2026-11-08: NIDA said in early 2024 that its in-house experts built 24 of 42 planned systems and provide technical support (TZA-006), and that it owns the program copies free of foreign licence limits (TZA-007). A later yes answers the earlier questions. On the stage 5 standard (R210) this is 4: NIDA's experts own its code (on record), but IRIS says it supplies eID solutions and ID cards to Tanzania; nothing says matching and card code are state-owned or open source.",
+      "as_at": "2026-12-31"
     }
   ]
 }

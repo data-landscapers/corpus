@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "SOM-034;SOM-008;SOM-038",
-      "gaps": "Mobile money operators are not connected to SIPS and have no published date for it (SOM-038); SOM-014 and SOM-019 describe the switch as linking mobile wallets, which the newer sources limit to banks.",
+      "gaps": "No source found shows that half or more of the country's banks and wallet providers are connected to one switch that moves money between wallets and bank accounts, or half or more of its adults, wallets or digital payments use it.",
       "note": "SIPS carries transfers between banks and their mobile wallets, so 4. The mobile money operators, which serve most Somalis, are not yet connected (SOM-038, Central Bank governor December 2026), so not 5.",
       "as_at": "2026-12-21"
     }

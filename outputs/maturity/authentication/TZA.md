@@ -10,4 +10,4 @@
 
 ***Also on file***. [e-KYC against the NIDA database](<https://ippmedia.co.tz/the-guardian/business/read/tanzanias-financial-inclusion-expands-but-usage-gap-is-becoming-the-next-challenge-2026-07-28-120905>). [NIDA institution connections](<https://www.mwananchi.co.tz/mw/habari/kitaifa/nida-kutoa-namba-kwa-watoto-na-wageni-kuzifuta-hizi--5002542>). [SIM card registration](<https://dailynews.co.tz/unclaimed-ids-law-in-offing/>). [NIDA system](<https://dailynews.co.tz/unclaimed-ids-law-in-offing/>). [NIDA Registration and Identification System](<https://dailynews.co.tz/as-tanzania-goes-digital-who-protects-your-privacy/>). [SIM registration](<https://www.thecitizen.co.tz/tanzania/news/national/new-push-for-tighter-sim-registration-to-curb-cyber-fraud-5590718>).
 
-***Not found***. No source found says people yet prove who they are online with a mobile ID, ID wallet or signed credential.
+***Not found***. No source found shows that half or more of the government's online services check the user through the national authentication service.

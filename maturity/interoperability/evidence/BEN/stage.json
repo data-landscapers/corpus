@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "framework",
-      "stage": "5",
+      "stage": "4",
       "standing": "adopted",
       "use": "followed",
       "cap": "",
       "flags": "",
       "stage_sources": "BEN-004;BEN-001;BEN-002",
-      "gaps": "",
-      "note": "Every rung met on its own evidence (Bill, 2026-10-30, message 50): decree 2020-209 institutes the framework (BEN-002); ASIN's July 2026 legal note sets the conditions bodies must meet to connect, with ASIN governing and the Comité national d'interopérabilité supervising (BEN-001), which answers question 3; more than 120 systems integrated through it in 2025 (BEN-004) answers question 4.",
-      "as_at": "2026-10-30"
+      "gaps": "No source found shows that half or more of ministries and agencies exchange data under the framework.",
+      "note": "Every rung met on its own evidence (Bill, 2026-10-30, message 50): decree 2020-209 institutes the framework (BEN-002); ASIN's July 2026 legal note sets the conditions bodies must meet to connect, with ASIN governing and the Comité national d'interopérabilité supervising (BEN-001), which answers question 3; more than 120 systems integrated through it in 2025 (BEN-004) answers question 4. On the stage 5 standard (R210) this is 4: No count of ministries and agencies exchanging data under the framework.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source found records a formal adoption of SDS IV's 2026-2030 action plan.
+***Not found***. No source found shows that an evaluation or official report shows half or more of the strategy's actions or targets carried out.

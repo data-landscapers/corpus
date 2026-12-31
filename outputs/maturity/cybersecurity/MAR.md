@@ -12,4 +12,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that the national body reports half or more of the incidents reported to it as closed, for a quarter or more ending within the past year.

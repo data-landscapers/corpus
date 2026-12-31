@@ -8,4 +8,4 @@
 
 ***Also on file***. [Gotera Cloud (G-Cloud)](<https://www.linkedin.com/posts/information-network-security-administration_digitalethiopia2030-insa-ethiopia-activity-7446822764042293248-2bIo>).
 
-***Not found***. No organisation is known to have been ordered, penalised or exempted under the rule. No count of those that have moved data to comply is known.
+***Not found***. No source found shows that the rule has been applied repeatedly in the past three years: four or more organisations ordered, penalised, exempted or moved under it, or an official count.

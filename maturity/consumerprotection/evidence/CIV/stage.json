@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "protection",
-      "stage": "5",
+      "stage": "4",
       "rules": "inforce",
       "redress": "redress",
       "enforced": "enforced",
       "cap": "",
       "flags": "",
       "stage_sources": "CIV-007;CIV-005;CIV-002",
-      "gaps": "",
-      "note": "Rung 5: the UMOA Banking Commission withdrew an e-money institution's licence in Cote d'Ivoire in September 2024, naming weak client protection, on top of the fee-cap rule and a complaints observatory.",
-      "as_at": "2026-12-01"
+      "gaps": "No source found shows that official figures from the past three years show half or more of complaints about digital financial services resolved.",
+      "note": "Rung 5: the UMOA Banking Commission withdrew an e-money institution's licence in Cote d'Ivoire in September 2024, naming weak client protection, on top of the fee-cap rule and a complaints observatory. On the stage 5 standard (R210) this is 4: Figure covers all financial services, not digital ones; 'handled' is not stated as resolved.",
+      "as_at": "2026-12-31"
     }
   ]
 }

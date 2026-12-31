@@ -12,4 +12,4 @@
 
 ***Also on file***. [National Cybersecurity Incident Management Guidelines 2026](<https://neweralive.na/namibias-cyber-threats-soar/>).
 
-***Not found***. No source found says the national body published how it dealt with incidents in the past year.
+***Not found***. No source found shows that the national body reports half or more of the incidents reported to it as closed, for a quarter or more ending within the past year.

@@ -8,4 +8,4 @@
 
 ***Also on file***. [Medusa](<https://medusascs.com/news/tunisie_telecom_joins_medusa/>); [Didon](<https://intt.tn/upload/txts/fr/d%C3%A9cision_165_cables_sm.pdf>); [MEDUSA](<https://www.orange.tn/actualites/actus/orange-tunisie-accueille-le-nouveau-cble-sous-marin-medusa-une-avance-stratgique-pour-la-connectivit-de-la-tunisie-et-de-la-mditerrane>); [ViaTunisia](<https://digital-strategy.ec.europa.eu/en/news/viatunisia>); [SoleCrypt Bizerte data centre](<https://www.datacenterdynamics.com/en/news/solecrypt-plans-20mw-solar-powered-data-center-in-bizerte-tunisia/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that two independent routes are in service, and half or more of the country's internet providers buy capacity on them on open-access or regulated wholesale terms.

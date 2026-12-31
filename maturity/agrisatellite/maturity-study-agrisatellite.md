@@ -43,7 +43,7 @@ Asked in order. Each is answered with a date and a link, from the last three yea
 | 2 Under way | Yes to 1: satellite data is studied, piloted, planned or used by a partner |
 | 3 In service | Yes to 2: a government body runs the service, or receives and uses what a partner built |
 | 4 Published | Yes to 3: that service issues bulletins, maps or forecasts on a schedule |
-| 5 Reaching farmers | Yes to 4: that service's reach is counted |
+| 5 Mature | Half or more of farmers, or of farming districts, receive advice, alerts or insurance based on the service's satellite data. *(R210)* |
 
 **Question 2, in government hands** *(rewritten 2026-12-08; carries Bill's ruling, message 162)*. Either of these counts:
 

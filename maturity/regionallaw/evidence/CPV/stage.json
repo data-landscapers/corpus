@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "harmonisation",
-      "stage": "5",
+      "stage": "4",
       "accepted": "ratified",
       "effect": "in-use",
       "cap": "",
       "flags": "",
       "stage_sources": "CPV-005;CPV-006;CPV-002;CPV-001",
-      "gaps": "The roaming finding covers the operators' tariffs; no other cross-border use of a shared text is reported.",
-      "note": "Ratified the Malabo Convention in 2020, and Decree-Law 9/2021 adopts ECOWAS Directive C/DIR. 1/08/11 into the cybersecurity regime. ECOWAS found Cape Verde operators' roaming tariffs in line with its roaming regulation in November 2024, inside three years.",
-      "as_at": "2026-11-15"
+      "gaps": "No source found shows that the shared law has been applied across a border repeatedly in the past three years: four or more cases, or an official count.",
+      "note": "Ratified the Malabo Convention in 2020, and Decree-Law 9/2021 adopts ECOWAS Directive C/DIR. 1/08/11 into the cybersecurity regime. ECOWAS found Cape Verde operators' roaming tariffs in line with its roaming regulation in November 2024, inside three years. On the stage 5 standard (R210) this is 4: No count of cross-border applications.",
+      "as_at": "2026-12-31"
     }
   ]
 }

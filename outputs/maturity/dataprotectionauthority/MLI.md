@@ -8,4 +8,4 @@
 
 ***Also on file***. [Loi n° 2013-015](https://orbiteinfo.com/mali-lapdp-ouvre-sa-2e-session-2026-avec-1-000-dossiers-au-programme/).
 
-***Not found***. No gap is recorded on whether the authority exists, has ruled or publishes figures.
+***Not found***. No source found shows that the authority has settled half or more of the complaints it received, for a quarter or more ending within the past two years.

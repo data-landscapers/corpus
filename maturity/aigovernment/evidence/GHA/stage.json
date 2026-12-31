@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "GHA-001;GHA-003",
-      "gaps": "No source found gives the text of rules for the government's own use of AI or says they were issued; the October 2026 directive on AI purchases is known only from the minister announcing it. No register of the government's AI systems is held.",
+      "gaps": "No source found shows that half or more of ministries have an AI system in service.",
       "note": "Stage 4c 2026-11-29: NADMO's chatbot and the Statistical Service's coding model put AI in service in two bodies in different sectors, so 4. The October 2026 directive on AI purchases is known only from the minister announcing it, which does not plainly show rules issued, so not 5.",
       "as_at": "2026-11-29"
     }

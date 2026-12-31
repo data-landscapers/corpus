@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "localai",
-      "stage": "5",
+      "stage": "4",
       "build": "inservice",
       "compute": "compute",
       "shared": "shared",
       "cap": "",
       "flags": "",
       "stage_sources": "NGA-002;NGA-011;NGA-025",
-      "gaps": "The count of N-ATLAS collaborators and certified applications (NGA-025) is a presenter's figure at a NITDA consultation, with no date range; no user of national AI computing is named or counted.",
-      "note": "Udu Technologies runs GPU servers in Nigeria (NGA-002), N-ATLAS was released open source in 2025 (NGA-011), and in November 2026 it counted more than 140 registered collaborators and 18 certified third-party applications (NGA-025), so its users are counted. Stage 5 is the top rung.",
-      "as_at": "2026-12-25"
+      "gaps": "No source found shows that half or more of the country's public universities or research institutes use its national AI computing, models or datasets.",
+      "note": "Udu Technologies runs GPU servers in Nigeria (NGA-002), N-ATLAS was released open source in 2025 (NGA-011), and in November 2026 it counted more than 140 registered collaborators and 18 certified third-party applications (NGA-025), so its users are counted. Stage 5 is the top rung. On the stage 5 standard (R210) this is 4: No count of universities using national AI computing, models or datasets.",
+      "as_at": "2026-12-31"
     }
   ]
 }

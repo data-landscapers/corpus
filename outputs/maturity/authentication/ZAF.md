@@ -10,4 +10,4 @@
 
 ***Also on file***. [NPR identity verification service (OVS)](<https://www.gov.za/news/media-statements/home-affairs-launch-world-class-new-identity-verification-service-and-cost>). [SASSA grant payments](<https://www.gov.za/news/media-statements/home-affairs-launch-world-class-new-identity-verification-service-and-cost>). [Online Verification System (OVS)](<https://www.gov.za/news/media-statements/home-affairs-corrects-unsustainable-under-pricing-national-population>). [SIM registration (RICA)](<https://techcabal.com/2026/07/20/south-africa-wants-every-sim-card-to-become-a-trusted-digital-id/>). [Home Affairs identity verification](<https://techcabal.com/2026/07/20/south-africa-wants-every-sim-card-to-become-a-trusted-digital-id/>). [SASSA biometric verification](<https://pmg.org.za/committee-question/37674/>).
 
-***Not found***. No source found since October 2023 says a mobile ID, ID wallet or signed credential is in service.
+***Not found***. No source found shows that half or more of the government's online services check the user through the national authentication service.

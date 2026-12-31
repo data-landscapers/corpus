@@ -9,10 +9,10 @@
       "switch": "national",
       "cap": "",
       "flags": "",
-      "stage_sources": "ETH-012;ETH-005",
+      "stage_sources": "ETH-082;ETH-083;ETH-011;ETH-060",
       "gaps": "",
-      "note": "Ladder reread: one switch in service joins wallets and bank accounts, so 5.",
-      "as_at": "2026-12-06"
+      "note": "Stage 5 standard (R210): The National Bank counts 30 of 32 banks directly on EthSwitch's instant payments, with wallets including telebirr and M-Pesa connected; 242.6 million person-to-person transfers in 2025/26. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

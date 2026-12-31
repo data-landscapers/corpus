@@ -1,16 +1,17 @@
 {
- "iso3": "MOZ",
- "cells": [
-  {
-   "sub_indicator": "law",
-   "stage": "5",
-   "standing": "in-force",
-   "reach": "connect",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "MOZ-005;MOZ-010;MOZ-004;MOZ-006",
-   "gaps": "Nothing on the four questions.",
-   "note": "Counted from the four questions by study-ladder-paymentslaw.py."
-  }
- ]
+  "iso3": "MOZ",
+  "cells": [
+    {
+      "sub_indicator": "law",
+      "stage": "4",
+      "standing": "in-force",
+      "reach": "connect",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "MOZ-005;MOZ-010;MOZ-004;MOZ-006",
+      "gaps": "No source found shows that the rule that opens payment infrastructure to providers that are not banks has been applied repeatedly in the past three years: four or more cases, or an official count.",
+      "note": "Counted from the four questions by study-ladder-paymentslaw.py. On the stage 5 standard (R210) this is 4: Three mobile money operators are on the national switch and five payment service providers are licensed; no count of cases under the access rule.",
+      "as_at": "2026-12-31"
+    }
+  ]
 }

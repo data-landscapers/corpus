@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "GNB-001",
-      "gaps": "No source found says patient records are linked through a national identifier. The only account of NIA is the vendor's, given at an MoU signing.",
+      "gaps": "No source found shows that half or more of patients' records are linked across systems through the national ID or a national health identifier.",
       "note": "Zenysis says the NIA warehouse currently integrates several DHIS2 instances, programme systems and partner datasets (GNB-001): three or more systems passing data, 4. No identifier links patient records, so not 5.",
       "as_at": "2026-11-05"
     }

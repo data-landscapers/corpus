@@ -8,4 +8,4 @@
 
 ***Also on file***. [WIOCC open-access terrestrial fibre footprint](<https://techcentral.co.za/wiocc-300-million-afc-vision-invest/285628/>); [Comsol national 5G wholesale network](<https://www.techcentral.co.za/south-africa-to-get-a-new-national-5g-broadband-network/285080/>). [SA Connect](<https://www.itweb.co.za/article/budget-2026-sa-connect-phase-two-comes-to-an-end/Pero3MZ3zXXqQb6m>); [SA Connect Phase 2](<https://www.treasury.gov.za/documents/National%20Budget/2026/review/Annexure%20D.pdf>). [SITA government network upgrade](<https://www.treasury.gov.za/documents/National%20Budget/2026/review/Annexure%20D.pdf>); [SAEx East subsea cable](<https://www.treasury.gov.za/documents/National%20Budget/2026/review/Annexure%20D.pdf>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that the backbone reaches every province or region, and half or more of the licensed operators buy capacity on it.

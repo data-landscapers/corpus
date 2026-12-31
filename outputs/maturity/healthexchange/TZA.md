@@ -10,4 +10,4 @@
 
 ***Also on file***. [GOTHOMIS (Government of Tanzania Health Operations Management Information System)](<https://www.path.org/our-impact/resources/digital-innovation-in-pandemic-control-tanzania/>). [DHIS2](<https://web.archive.org/web/20241002060316/https://www.usaid.gov/sites/default/files/2023-05/Digital%20Square%20-%20Connecting%20the%20World%20for%20Better%20Health%20Factsheet.%201.pdf>). [Afya-Tek](<https://www.thecitizen.co.tz/tanzania/news/national/tanzania-s-digital-health-push-puts-ai-hospital-technology-on-procurement-agenda-5579848>). [M-Mama](<https://www.moh.go.tz/index.php/news-single/matumizi-ya-data-na-teknolojia-yaimarisha-huduma-za-afya-nchini>).
 
-***Not found***. No source found says patient records are linked through the national ID or a national health identifier.
+***Not found***. No source found shows that half or more of patients' records are linked across systems through the national ID or a national health identifier.

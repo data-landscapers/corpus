@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "justice",
-      "stage": "4",
+      "stage": "5",
       "cases": "inservice",
       "filing": "online",
       "public": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "RWA-002;RWA-001",
-      "gaps": "No source found since November 2023 says judgments or case status are open to the public online.",
-      "note": "The upgraded integrated case management system is in use from January 2025 (RWA-001), and the October 2026 Governance Scorecard rates electronic court filing services (RWA-002). Nothing says judgments or case status are open online.",
-      "as_at": "2026-11-11"
+      "stage_sources": "RWA-008;RWA-009;RWA-003;RWA-004",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): The Judiciary's 2024/25 report has cases electronic from filing to conclusion, in a system its 2018 plan put in all courts; Certa Foundation shows lawyers filing civil and criminal cases. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

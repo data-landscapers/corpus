@@ -1,6 +1,6 @@
 # Use by other systems: use by other systems
 
-*As at 2026-11-08.*
+*As at 2026-11-09.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The African Union's interoperability framework and Data Policy Framework ask tha
 | 2 Under way | Yes to 1 |
 | 3 One register | Yes to 2 |
 | 4 Main registers | Yes to 3 |
-| 5 Matching reported | Yes to 4 |
+| 5 Mature | Three or more of the five registers have each had half or more of their records checked against the ID. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 1 |
-| 4 Operating | 7 |
+| 5 Mature | 0 |
+| 4 Operating | 8 |
 | 3 Established | 15 |
 | 2 Nascent | 9 |
 | 1 Absent | 0 |
@@ -29,14 +29,6 @@ The African Union's interoperability framework and Data Policy Framework ask tha
 | No evidence | 20 |
 
 ## Countries
-
-### Ghana: 5 Mature
-
-Payroll, tax and social security used the ID number, and 2024 checks removed 73,000 ghost names; no audited payroll figure is published.
-
-- The National Identification Authority says the civil service payroll (the Mechanized Payroll System) now requires the Ghana Card PIN to validate recruited public sector employees and pensioners, with existing staff to submit their PIN at NIA offices, launched 10 January 2024 ([source, 2024-01-10](https://nia.gov.gh/government-launches-integrated-database-for-payroll-validation-and-verification/)).
-- The NIA Executive Secretary says the Ghana Card already serves as the Taxpayer Identification Number, SSNIT and NHIS numbers ([source, 2025-09-18](https://atlfmnews.com/nia-to-integrate-student-database-with-ghana-card-for-easy-access/)).
-- Mahamudu Bawumia says Ghana Card checks removed 29,000 ghost names at SSNIT (saving GH¢400 million) and 44,000 at the National Service Scheme (over GH¢300 million); these are his own figures ([source, 2024-09-24](https://www.myjoyonline.com/ghost-names-removed-from-government-payroll-thanks-to-ghana-card-bawumia/)).
 
 ### Benin: 4 Operating
 
@@ -55,6 +47,14 @@ The voter roll, payroll tax and the social registry used the national ID number 
 - Egyptian Tax Authority head Rasha Abdel Aal said its payroll system calculates employment income tax for 12 million state employees by making the salary statement available by national number ([source, 2026-07-02](https://www.almasryalyoum.com/news/details/4306657)).
 - Raafat Shafik of the Ministry of Social Solidarity says the national social registry of 13 million households is linked to 27 government databases through the national ID number ([source, 2026-11-06](https://almessa.gomhuriaonline.com/764443/)).
 - The head of the Egyptian Tax Authority said that from 15 December 2024 every employer must file monthly payroll data on the wage and salary tax system, listing each employee's national number, insurance number and gross salary, under Finance Minister decision 386 of 2023 ([source, 2024-12-15](https://www.almasryalyoum.com/news/details/3329890)).
+
+### Ghana: 4 Operating
+
+Payroll, tax and social security used the ID number, and 2024 checks removed 73,000 ghost names; no audited payroll figure is published.
+
+- The National Identification Authority says the civil service payroll (the Mechanized Payroll System) now requires the Ghana Card PIN to validate recruited public sector employees and pensioners, with existing staff to submit their PIN at NIA offices, launched 10 January 2024 ([source, 2024-01-10](https://nia.gov.gh/government-launches-integrated-database-for-payroll-validation-and-verification/)).
+- The NIA Executive Secretary says the Ghana Card already serves as the Taxpayer Identification Number, SSNIT and NHIS numbers ([source, 2025-09-18](https://atlfmnews.com/nia-to-integrate-student-database-with-ghana-card-for-easy-access/)).
+- Mahamudu Bawumia says Ghana Card checks removed 29,000 ghost names at SSNIT (saving GH¢400 million) and 44,000 at the National Service Scheme (over GH¢300 million); these are his own figures ([source, 2024-09-24](https://www.myjoyonline.com/ghost-names-removed-from-government-payroll-thanks-to-ghana-card-bawumia/)).
 
 ### Malawi: 4 Operating
 

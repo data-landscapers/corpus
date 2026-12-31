@@ -1,6 +1,6 @@
 # E-commerce legislation: e-commerce law
 
-*As at 2026-12-27.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -14,7 +14,7 @@ Chapter I of the Malabo Convention sets rules for electronic commerce, contracts
 | 2 Preparing | Yes to 1: a bill or draft, and no law in force |
 | 3 Establishing | Yes to 1 and 2: a law in force |
 | 4 Operating | Yes to 1, 2 and 3: rules made under it |
-| 5 Mature | Yes to all four: the law applied in the last three years |
+| 5 Mature | The law has been applied repeatedly in the past three years: four or more providers of electronic signatures or online sellers licensed or registered under it, orders or penalties, or an official count. *(R210)* |
 
 ## Countries by stage
 
@@ -30,39 +30,36 @@ Chapter I of the Malabo Convention sets rules for electronic commerce, contracts
 
 ## Countries
 
-### Cape Verde: 5 Mature
+### Egypt: 5 Mature
 
-Cape Verde's regulator made rules for qualified signature providers in 2025 and accredited SISP under them in 2026; other providers are not known.
+Egypt's 2004 e-signature law is in force, and the regulator's 2026 list names four companies licensed to provide e-signature and e-seal services.
 
-- ARME's deliberation applies Decree-Law 27/2023 of 20 October, which governs qualified trust services for electronic signatures and makes ARME the accrediting authority ([source, 2023-10-20](https://boe.incv.cv/Bulletins/DownloadAct?id=114931)).
-- ARME states that Deliberations 21, 22 and 23/CA/2025 of 26 February approved regulations on conformity assessment, physical security and requirements for qualified trust service providers, giving effect to the legal regime ([source, 2025-02-26](https://boe.incv.cv/Bulletins/DownloadAct?id=114931)).
-- Under Decree-Law 27/2023, ARME's board granted SISP qualified status for its remote qualified electronic signature service, valid for three years ([source, 2026-10-07](https://boe.incv.cv/Bulletins/DownloadAct?id=114931)).
+- ITIDA's 2026 list of companies licensed to provide e-signature and e-seal services names four: Egypt Trust, MCDR, Fixed Misr and El-Delta Electronic Systems ([source, 2026](https://itida.gov.eg/Arabic/SiteAssets/pages/e-signature/Digital-signature-companies-2026.pdf)).
+- Egypt's communications ministry says ITIDA has licensed several digital signature providers under Law 15 of 2004, including four it names: Egypt Trust, MCDR, Fixed Egypt (FEDIS) and El-Delta Electronic Systems ([source, 2025-03](https://www.linkedin.com/posts/ministry-of-communications-and-information-technology_digitalsignature-electronicseal-securetransactions-activity-7305225000008007681-MVw-)).
+
+### Kenya: 5 Mature
+
+Kenya's regulator listed 13 electronic certification providers in June 2026, six of them accredited to offer services, under rules made in 2020.
+
+- The Communications Authority's June 2026 licensee register lists 13 electronic certification service providers, of which six are marked accredited to offer services (including eMudhra, Geda, TendaWorld and the ICT Authority) and seven marked 'NO' ([source, 2026-06](https://www.ca.go.ke/sites/default/files/2026-07/REGISTER%20OF%20TELECOMMUNICATION%20LICENSEES.pdf)).
+- The Kenyan Wallstreet reports that the Communications Authority of Kenya has licensed four electronic certification providers (Geda, Emudhra, TendaWorld and the ICT Authority) and is considering nine others ([source, 2024-03-19](https://kenyanwallstreet.com/4-electronic-certification-providers-licensed)).
 
 ### Morocco: 5 Mature
 
 Morocco's 2020 trust services law is in force, with a 2023 decree and three approved qualified providers listed in September 2026.
 
+- The DGSSI publishes a list of trust service providers that made the prior declaration required by Article 53 of Law 43-20, naming DamaneSign, Lleida Networks, LRE Trust, EURAFRIC INFORMATION, Lex Persona, Banque Centrale Populaire (Chaabi eSign), Adria Digitrust, Barid Al Maghrib, Barid Media and SAFY.io; the page has no date, so its published date of 2026-09-03 is used ([source, 2026-09-03](https://www.dgssi.gov.ma/fr/prestations-et-produits-reglementes/)).
 - Under Article 53 of Law 43-20 the DGSSI publishes its list of approved trust service providers, which names three: EURAFRIC INFORMATION (AfricTRUST, CertiSign+ and CertiSeal+), Barid Al Maghrib (Classe 3 signature and seal, qualified timestamp) and DamaneSign (qualified signature and seal), all at the qualified level; the page has no date, so its published date of 2026-09-03 is used ([source, 2026-09-03](https://www.dgssi.gov.ma/fr/prestations-et-produits-reglementes/)).
-- The DGSSI lists the conformity certificates it issued under Articles 8 and 17 of Law 43-20 for qualified signature and seal creation devices: six current ones from CC-1/2024 (25 April 2024) to CC-1/2026 (18 March 2026), the latest being an Entrust nShield module ([source, 2026-03-18](https://www.dgssi.gov.ma/fr/prestations-et-produits-reglementes/)).
-- The page cites Decree n° 2-22-687 made to apply Law 43-20, which sets transitional periods running from 13 July 2023 (Article 33: six months for non-qualified trust service providers) and lists exempt cryptology means in its annex 6; the same date starts the one-year period under Article 80 of the law for providers approved under Law 53-05 ([source, 2023-07-13](https://www.dgssi.gov.ma/fr/prestations-et-produits-reglementes/)).
-- The DGSSI register of regulated services, applying Articles 8, 17, 46, 52 and 53 of Loi 43-20 on trust services for electronic transactions, treats the law as operating; the page has no date, so its published date of 2026-09-03 is used ([source, 2026-09-03](https://www.dgssi.gov.ma/fr/prestations-et-produits-reglementes/)).
+- DGSSI approved Damanesign as a trust service provider under Law 43-20 on 3 March 2025, after a commission ruling of 13 February 2025 ([source, 2025-03-03](https://www.dgssi.gov.ma/sites/default/files/2025-03/decision_d_agremenent_DAMANESIGN_2025.pdf)).
+- BusinessHub, a commercial procurement guide, says that on 10 November 2026 DGSSI's list showed three providers approved for qualified electronic signature certificates (Barid Al-Maghrib, Eurafric Information and Damanesign), with others on the list declared for simple or advanced services ([source, 2026-11-10](https://businesshub.ma/blog/certificat-signature-electronique-marches-publics-maroc)).
 
 ### Mozambique: 5 Mature
 
 In 2026 Mozambique applied its electronic transactions law by licensing 42 intermediary providers and platform operators; wider enforcement is not known.
 
 - INTIC's board president said 19 licences had been issued to intermediate electronic service providers and digital platform operators out of about 170 registered companies under evaluation, at a ceremony in Maputo on 2026-06-08 ([source, 2026-06-08](https://techafricanews.com/2026/06/08/mozambique-issues-first-licenses-to-digital-operators-in-major-regulatory-milestone/)).
-- The report names a Digital Certification Regulation under which, with the Electronic Transactions Law, the Digital Certification System operates and which is meant to establish the authenticity and integrity of digital signatures; it gives no date for the regulation, so it is dated to the published date ([source, 2026-08-25](https://www.biometricupdate.com/202608/mozambique-picks-tablu-tech-for-digital-trust-infrastructure)).
-- Biometric Update, citing Tech Review Africa, reports that Mozambique's Digital Certification System operates under the country's Electronic Transactions Law and Digital Certification Regulation; the report gives no enactment date, so it is dated to the document's published date ([source, 2026-08-25](https://www.biometricupdate.com/202608/mozambique-picks-tablu-tech-for-digital-trust-infrastructure)).
-
-### Namibia: 5 Mature
-
-Namibia's 2019 e-transactions law was applied in 2026, with a first certification provider accredited in September; the consumer protection chapter is not yet in force.
-
-- CRAN accredited the Ministry of Home Affairs, Immigration, Safety and Security as Namibia's first Certification Service Provider under the Act and its accreditation regulations, valid four years; the article dates it only as Tuesday, so the week of its 3 September 2026 publication is used ([source, 2026-09](https://neweralive.na/home-affairs-becomes-namibias-first-certification-service-provider/)).
-- The Economist (Namibia) reports DigiNam was launched on 31 August 2026 under the Act, with CRAN serving as Root Certification Authority tasked with accrediting certification service providers; no accreditation is yet reported ([source, 2026-08-31](https://economist.com.na/government-launches-diginam-to-revolutionise-digital-security-and-streamline-public-services/)).
-- The report states CRAN is operationalising regulations under the Act on secured electronic signature accreditation; the report carries no date of issue, so its published date is used ([source, 2026-04-11](https://nam-csirt.na/download/namibia-cybersecurity-landscape-report-2025/)).
-- New Era reports that the Electronic Transactions Act of 2019 and its accreditation regulations were the basis on which CRAN accredited the Ministry of Home Affairs as a certification service provider (announced on an unnamed Tuesday of the week of the 3 September 2026 article) ([source, 2026-09](https://neweralive.na/home-affairs-becomes-namibias-first-certification-service-provider/)).
+- INTIC says it has registered more than 300 intermediary electronic service providers and digital platform operators, more than 50 of them licensed, with registration since October 2023 under Decree 59/2023 and licensing since January 2026 under Decree 44/2025 ([source, 2026-11-24](https://revista.tempo.co.mz/intic-reforca-regulacao-do-ecossistema-digital-com-mais-de-300-entidades-registadas-e-operadores-licenciados)).
+- INTIC says 168 intermediary electronic service providers and digital platform operators were registered in the period, of which 42 were licensed, under digital services regulation mechanisms for which it names no law ([source, 2026](https://intic.gov.mz/conselho-consultivo-do-intic-destaca-avancos-na-regulacao-e-desenvolvimento-digital/)).
 
 ### Algeria: 4 Operating
 
@@ -100,6 +97,14 @@ A 2010 e-commerce law is in force with a 2011 application decree, but no use of 
 - Decree no. 2011/1521/PM of 15 June 2011 fixes the modalities of application of law no. 2010/021 on electronic commerce, defining the scope of e-commerce activity ([source, 2011-06-15](https://www.mincommerce.gov.cm/sites/default/files/documents/decret-n-2011-1521-pm-du-15-juin-2011-fixant-les-modalites-d-application-de-la-loi-regissant-le-commerce-electronique-au-cameroun.pdf)).
 - At a CENADI workshop, Professor Jean Louis Fendji listed Cameroon's e-commerce law among the local texts that frame aspects of data protection ([source, 2024-08-14](https://www.dgb.cm/le-cenadi-sensibilise-les-administrations-a-la-protection-des-donnees/)).
 
+### Cape Verde: 4 Operating
+
+Cape Verde's regulator made rules for qualified signature providers in 2025 and accredited SISP under them in 2026; other providers are not known.
+
+- ARME's deliberation applies Decree-Law 27/2023 of 20 October, which governs qualified trust services for electronic signatures and makes ARME the accrediting authority ([source, 2023-10-20](https://boe.incv.cv/Bulletins/DownloadAct?id=114931)).
+- ARME states that Deliberations 21, 22 and 23/CA/2025 of 26 February approved regulations on conformity assessment, physical security and requirements for qualified trust service providers, giving effect to the legal regime ([source, 2025-02-26](https://boe.incv.cv/Bulletins/DownloadAct?id=114931)).
+- Under Decree-Law 27/2023, ARME's board granted SISP qualified status for its remote qualified electronic signature service, valid for three years ([source, 2026-10-07](https://boe.incv.cv/Bulletins/DownloadAct?id=114931)).
+
 ### Cote d'Ivoire: 4 Operating
 
 A 2013 electronic transactions law is in force with 2014 and 2016 decrees, but no use of it is dated in the last three years.
@@ -115,14 +120,6 @@ A 2023 digital code governs e-signatures, with a March 2026 order on authorisati
 - ACP reports that the Minister of Digital Economy signed on 11 March 2026 an order, published 17 March 2026, setting conditions for authorising digital services, including prior authorisation of trust services (electronic signature, certification, time-stamping), with a transition to 30 June 2026 ([source, 2026-03-11](https://acp.cd/economie/activites-numeriques-en-rdc-publication-officielle-de-larrete-fixant-les-conditions-dautorisation/)).
 - The order of 11 March 2026 sets the authorisation regime for qualified trust-service providers (electronic signature, seal, time-stamp, archiving, certification, website authentication, registered delivery, cryptology), marketplaces and e-commerce platforms; it enters into force on signature, with full application from 1 July 2026 ([source, 2026-03-11](https://www.scribd.com/document/1015223474/Arre-te-Ministeriel-N-Cab-MIN-ECONUM-AKIM-MLNS-ALM-004-2026-du-11-mars-2026)).
 - ACP reports that the ministerial order of 11 March 2026 is made to implement the DRC Code du numérique of 2023, which the order treats as the operative law for digital services ([source, 2026-03](https://acp.cd/economie/activites-numeriques-en-rdc-publication-officielle-de-larrete-fixant-les-conditions-dautorisation/)).
-
-### Egypt: 4 Operating
-
-Egypt's Law 15/2004 on e-signatures is in force and has executive regulations, per 2025 legal guides; no dated licence or penalty is known.
-
-- The ICLG chapter states that Law No. 15/2004 on e-signatures has executive regulations, which require applicants for e-signature services to implement systems securing the confidentiality of information; no date is given, so the publication date is used ([source, 2025-07-21](https://web.archive.org/web/20251004195804/https://iclg.com/practice-areas/data-protection-laws-and-regulations/egypt)).
-- The Chambers guide states that Law No 15/2004 on e-signatures has executive regulations under which applicants for e-signature services must keep a secure system preserving confidentiality of customers' data; no date is given, so the publication date is used ([source, 2025-03-11](https://web.archive.org/web/20250421135322/https://practiceguides.chambers.com/practice-guides/data-protection-privacy-2025/egypt)).
-- Biometric Update states that digitally signed contracts are legally binding in Egypt, without naming the law; no event date is given, so the article's publication date of 2025-08-11 is used ([source, 2025-08-11](https://www.biometricupdate.com/202508/digified-licensed-to-offer-digital-kyc-e-signature-services-in-egypt)).
 
 ### Ethiopia: 4 Operating
 
@@ -146,13 +143,14 @@ Guinea has a 2016 transactions law, a 2021 decree and a 2026 e-signature decree;
 - ANSSI's page states that Decree D/2021/092/PRG/SGG, signed 25 March 2021 under Law L/2016/035/AN of 26 July 2016 on electronic transactions, sets rules for electronic transactions including e-commerce (secure transaction facility, .gn or .com domain, prices in francs), names the ARPT as regulator with sanction powers, and provides fines and penalties (the scan itself is image-only, so this is ANSSI's summary) ([source, 2021-03-25](https://anssi.gov.gn/wp-content/uploads/2025/03/DECRET-D-2021-092-PRG-SGG-Copie-2.pdf)).
 - Guinea's president signed a decree on 19 August 2026 applying article 1003 of the Civil Code on electronic signature, giving an electronic signature the same probative force as a paper writing, covering public, private and person-to-person acts, and taking effect on signature ([source, 2026-08-19](https://www.guinee360.com/19/08/2026/guinee-mamadi-doumbouya-officialise-la-signature-electronique/)).
 
-### Kenya: 4 Operating
+### Namibia: 4 Operating
 
-Kenya gave electronic signatures legal effect and made certification rules by 2020; nothing is known of licences or penalties in the last three years.
+Namibia's 2019 e-transactions law was applied in 2026, with a first certification provider accredited in September; the consumer protection chapter is not yet in force.
 
-- The article states that valid advanced electronic signatures are issued by certification service providers licensed under the Kenya Information and Communications (Electronic Certification and Domain Name Administration) Regulations 2020; it gives no making date, so the article date of 2020-10-21 is the latest it is known to exist ([source, 2020](https://www.dlapiperafrica.com/en/kenya/insights/2020/what-it-means-to-use-electronic-signatures.html)).
-- The text of the Kenya Communications (Electronic Transactions) Regulations, 2009, made by the Minister under section 83R of the Kenya Communications (Amendment) Act 2009, sets licensing, operating and liability rules for certification service providers; the held text leaves its legal notice number and making date blank ([source, 2009](https://ictpolicyafrica.org/api/documents/download?_id=5db6971d8e6f37001b2b599c)).
-- DLA Piper Africa (IKM Advocates) states that the Business Laws (Amendment) Act, 2020 came into force on 18 March 2020 and allows advanced electronic signatures in place of wet-ink signatures in nearly all legal documents, amending among others the Law of Contract Act ([source, 2020-03-18](https://www.dlapiperafrica.com/en/kenya/insights/2020/what-it-means-to-use-electronic-signatures.html)).
+- CRAN accredited the Ministry of Home Affairs, Immigration, Safety and Security as Namibia's first Certification Service Provider under the Act and its accreditation regulations, valid four years; the article dates it only as Tuesday, so the week of its 3 September 2026 publication is used ([source, 2026-09](https://neweralive.na/home-affairs-becomes-namibias-first-certification-service-provider/)).
+- The Economist (Namibia) reports DigiNam was launched on 31 August 2026 under the Act, with CRAN serving as Root Certification Authority tasked with accrediting certification service providers; no accreditation is yet reported ([source, 2026-08-31](https://economist.com.na/government-launches-diginam-to-revolutionise-digital-security-and-streamline-public-services/)).
+- The report states CRAN is operationalising regulations under the Act on secured electronic signature accreditation; the report carries no date of issue, so its published date is used ([source, 2026-04-11](https://nam-csirt.na/download/namibia-cybersecurity-landscape-report-2025/)).
+- New Era reports that the Electronic Transactions Act of 2019 and its accreditation regulations were the basis on which CRAN accredited the Ministry of Home Affairs as a certification service provider (announced on an unnamed Tuesday of the week of the 3 September 2026 article) ([source, 2026-09](https://neweralive.na/home-affairs-becomes-namibias-first-certification-service-provider/)).
 
 ### Niger: 4 Operating
 

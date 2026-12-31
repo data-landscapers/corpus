@@ -10,4 +10,4 @@
 
 ***Also on file***. [Civil registration (births, marriages, deaths), paper-based, central registry DGMEC/MATDSI](<https://data.unicef.org/crvs/central-african-republic/>); [SIGE (education management information system)](<https://www.icasees.org/index.php/publications/tableau-de-bord/donnees-sectorielles/education-nationale/annuaire-satistique-fondamental-1-alphabetisation-et-education-de-base-non-formelle-2021-2022>).
 
-***Not found***. No source found shows statistics from three administrative sources, each published twice since November 2023.
+***Not found***. No source found shows that half or more of the administrative sources named in the national statistics strategy yield statistics published every year.

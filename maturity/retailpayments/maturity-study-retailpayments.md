@@ -43,7 +43,7 @@ Asked in order. Each is answered with a date and a link.
 | 2 Starting | Yes to 1 |
 | 3 In service | Yes to 2 |
 | 4 Interoperable | Yes to 3 |
-| 5 One switch | Yes to 4: one switch in service moves money between wallets and bank accounts |
+| 5 Mature | Half or more of the country's banks and wallet providers are connected to one switch that moves money between wallets and bank accounts, or half or more of its adults, wallets or digital payments use it. *(R210)* |
 
 **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114; method §3.3)*. **What answers question 4** *(rewritten 2026-12-06, R185: agreement 90%, 8 rulings)*: One switch in service moves money between mobile money or e-money wallets and bank accounts: a national switch, or a regional one that the country's banks and wallet providers are on. A switch for cards or banks alone, one with no wallet provider or no bank yet connected, or two or more of which none serves every service, does not count.
 

@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "EGY-001",
-      "gaps": "No source found says the system runs on code the state owns.",
+      "gaps": "No source found shows that all the main parts of the ID system in service (enrolment, matching, and card or credential) run on code the state owns or on open source.",
       "note": "CITC, an Egyptian company, supports and updates the national number system with Civil Status Organization technicians. Nothing says the state owns the code.",
       "as_at": "2026-11-07"
     }

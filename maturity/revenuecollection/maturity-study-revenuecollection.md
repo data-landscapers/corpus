@@ -43,11 +43,11 @@ Asked in order. Each is answered with a date and a link.
 | 2 Under way | Yes to 1 |
 | 3 Some taxes | Yes to 2 |
 | 4 Main taxes and duties | Yes to 3 |
-| 5 Share reported | Yes to 4 |
+| 5 Mature | Half or more of tax and customs revenue is paid electronically. *(R210)* |
 
 **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114; method §3.3)*. `study.json` holds this as three aspects: `payment` (`inservice`, `underway`, `none`) for stage 1 and questions 1 and 2, `main` (`main`) for 3 and `reported` (`reported`) for 4. **Dated by the source** *(housekeeping 69)*: `payment` and `main` are standing states (`source_dated`), so a year-only fact of the as-at's year counts once its source is published: Cabo Verde's 2026 customs payment page holds stage 4. A reported figure keeps its own date.
 
-**A reported figure reaches stage 5 though the main taxes are not shown paid electronically** *(Bill, 2026-11-04, messages-for-bill 75)*: a later yes answers question 3 here, an exception to the rule that each step must be met *(message 114)*: `study.json` → `"later_yes": true`, with questions 1 and 2 still shown by their own evidence. GHA 3→5, CIV 3→5.
+**Every step must be met** *(R210, 31 December 2026)*: stage 5 now asks for half or more of revenue, so the exception that let a bare figure answer question 3 *(messages-for-bill 75)* has gone and `later_yes` is false. Angola, Côte d'Ivoire, Ghana, Kenya, Mali and Togo held 5 on it and fall to 3.
 
 ## 4. The norm
 

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "sectorai",
-      "stage": "5",
+      "stage": "4",
       "use": "inservice",
       "sectors": "several",
       "results": "reported",
       "cap": "",
       "flags": "",
       "stage_sources": "ETH-017;ETH-012;ETH-007;ETH-006",
-      "gaps": "",
-      "note": "Restaged by hand 2026-11-10 (housekeeping 57): ETH-017, the AI Institute's director general on AI deployed in justice, public administration and health, is the single source for several sectors; results stay ETH-008 and ETH-013's.",
-      "as_at": "2026-12-05"
+      "gaps": "No source found shows that AI tools are in routine use in three or more of the African Union's four core sectors (agriculture, education, health, climate), with a figure for the use in each.",
+      "note": "Restaged by hand 2026-11-10 (housekeeping 57): ETH-017, the AI Institute's director general on AI deployed in justice, public administration and health, is the single source for several sectors; results stay ETH-008 and ETH-013's. On the stage 5 standard (R210) this is 4: No usage figure in three sectors; health has machines distributed and pilots, education testing only, climate none.",
+      "as_at": "2026-12-31"
     }
   ]
 }

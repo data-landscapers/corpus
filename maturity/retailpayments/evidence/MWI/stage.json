@@ -9,10 +9,10 @@
       "switch": "national",
       "cap": "",
       "flags": "",
-      "stage_sources": "MWI-017",
+      "stage_sources": "MWI-020;MWI-052;MWI-053",
       "gaps": "",
-      "note": "Ladder reread: one switch in service joins wallets and bank accounts, so 5.",
-      "as_at": "2026-12-06"
+      "note": "Stage 5 standard (R210): The National Switch integrates all commercial banks and mobile money operators, eight banks and two operators by AfricaNenda's count; the Reserve Bank reports 72.7 million transactions in 2025. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

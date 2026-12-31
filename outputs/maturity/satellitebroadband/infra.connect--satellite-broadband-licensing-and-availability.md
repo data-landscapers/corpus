@@ -14,7 +14,7 @@ The African Telecommunications Union's Recommendation ATU-R 005-0 (2021) asks me
 | 2 Preparing | Yes to 1: a provider licensed |
 | 3 Establishing | Yes to 2: on sale to households or businesses |
 | 4 Operating | Yes to 3: on sale from two satellite networks |
-| 5 Mature | Yes to 4: subscribers counted by the regulator |
+| 5 Mature | The regulator's figures show satellite broadband subscribers in half or more of the country's regions or provinces. *(R210)* |
 
 ## Countries by stage
 

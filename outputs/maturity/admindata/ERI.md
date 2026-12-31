@@ -10,4 +10,4 @@
 
 ***Also on file***. [Eritrea Population and Health Survey (EPHS 2025)](<https://www.undp.org/eritrea/news/driving-data-digital-technology-eritrea-strengthens-data-systems-landmark-survey>); [National accounts 2023](<https://www.undp.org/eritrea/news/driving-data-digital-technology-eritrea-strengthens-data-systems-landmark-survey>); [ASYCUDA World](<https://www.undp.org/eritrea/news/eritrea-launches-landmark-digital-customs-system-modernizing-trade>).
 
-***Not found***. No source found shows statistics from three administrative sources, each published twice in the last three years.
+***Not found***. No source found shows that half or more of the administrative sources named in the national statistics strategy yield statistics published every year.

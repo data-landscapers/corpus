@@ -43,7 +43,7 @@ Asked in order. Each is answered with a date and a link.
 | 2 Published | Yes to 1: data published for download, no open licence on record |
 | 3 Licensed | Yes to 2: data published under an open licence |
 | 4 Several bodies | Yes to 3: two or more public bodies publish data for download, named together or each by its own source |
-| 5 Four or more bodies | Yes to 4: four or more public bodies publish data for download, named together or each by its own source, every source from the last two years |
+| 5 Mature | Half or more of the ministries publish data for download in an open format. *(R210)* |
 
 - **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114)*: four or more bodies publishing reach stage 5 only where the licence is held.
 - **Rungs 4 and 5 rewritten** *(2026-11-29, R185; messages 128 and 134)*: bodies count across sources, and one body's licence answers rung 3. A body only credited against a dataset does not count.

@@ -8,4 +8,4 @@
 
 ***Also on file***. [loi organique N°041-2023/ALT (Conseil supérieur de la communication)](<https://burkina24.com/2025/02/11/droits-numeriques-au-burkina-faso-le-centre-national-de-presse-norbert-zongo-presente-son-rapport-2024/>).
 
-***Not found***. No source found dates a decision, order or penalty on a request in the last three years. No source found dates published figures of requests or appeals in that period.
+***Not found***. No source found gives four or more dated decisions under the law in the past three years, or an official count of requests or complaints decided.

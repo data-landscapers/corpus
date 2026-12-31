@@ -8,4 +8,4 @@
 
 ***Also on file***. [Plataforma Comum de Comunicação de Dados do Governo e de Interoperabilidade](<https://web.archive.org/web/20211209034307/https://www.intic.gov.mz/wp-content/uploads/2021/04/BR_188_I_SERIE_2017.pdf>); [ATDI interoperability platform](<https://www.ecofinagency.com/news-digital/2409-59214-mozambique-plans-unified-digital-public-services-platform-by-2029>); [Plataforma de Interoperabilidade do Governo](<https://mznews.co.mz/en/agencia-de-transformacao-digital-e-misau-unem-se-para-acelerar-a-digitalizacao-no-sector-da-saude/>).
 
-***Not found***. No source from the last three years names or counts public bodies that exchange data under the framework. None names bodies certified as meeting it.
+***Not found***. No source found shows that half or more of ministries and agencies exchange data under the framework.

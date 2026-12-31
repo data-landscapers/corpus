@@ -10,4 +10,4 @@
 
 ***Also on file***. [Hub for AI and Disability Inclusion (HAIDI)](<https://techcabal.com/2026/09/24/africas-ai-ambitions-have-a-disability-data-problem/>); [SignTalk-Gh](<https://www.knust.edu.gh/news/news-items/knust-researchers-develop-ai-system-bridge-ghanaian-sign-language-communication-gap-healthcare>); [Steward Vision Assistant](<https://techcabal.com/2026/08/04/assistive-technology-for-african-users/>); [Education Management Information System (EMIS)](<https://www.globalpartnership.org/node/document/download?file=document%2Ffile%2F2024-10-gpe-program-document-system-capacity-grant-ghana.pdf>).
 
-***Not found***. No source found since October 2023 gives the results of an accessibility audit of public websites or digital services.
+***Not found***. No source found shows that an audit or survey finds half or more of public websites or digital services accessible to persons with disabilities.

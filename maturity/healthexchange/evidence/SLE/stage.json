@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "SLE-001",
-      "gaps": "No source found says patient records are linked through a national identifier, or names every platform the hub draws on.",
+      "gaps": "No source found shows that half or more of patients' records are linked across systems through the national ID or a national health identifier.",
       "note": "The ministry says the Health Information Hub, fully functional since January 2026, integrates data from several platforms including DHIS2 (SLE-001): three or more systems, 4. No identifier links records, so not 5.",
       "as_at": "2026-11-05"
     }

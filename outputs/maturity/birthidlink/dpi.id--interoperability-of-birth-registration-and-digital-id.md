@@ -14,14 +14,14 @@ The African Union's interoperability framework and the African ministers respons
 | 2 Under way | Yes to 1 |
 | 3 One link | Yes to 2 |
 | 4 Both ways | Yes to 3 |
-| 5 Reported | Yes to 4 |
+| 5 Mature | Half or more of the births registered in a year create or update a record in the ID system. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 2 |
-| 4 Operating | 2 |
+| 5 Mature | 0 |
+| 4 Operating | 4 |
 | 3 Established | 26 |
 | 2 Nascent | 20 |
 | 1 Absent | 0 |
@@ -30,26 +30,26 @@ The African Union's interoperability framework and the African ministers respons
 
 ## Countries
 
-### Benin: 5 Mature
-
-Births and deaths pass between civil status and the ID register; a 2026 pilot reported 30,160 number updates, national figures not known.
-
-- ANIP says births declared to the RNPP register automatically in the civil status file, and a declared death activates the 'deceased' status in the identification system and is registered automatically with civil status ([source, 2026-05](https://id4africa.com/2026/files/T4-1-S2-3-Benin-FINAL.pdf)).
-- Triomphe Mag, citing ANIP's report on the pilot (20 August 2025 to 20 February 2026), says the pilot produced 30,160 number updates, 12,182 captured signatures and 798 recorded portraits in the RNPP ([source, 2026-02-20](https://www.triomphemag.com/enregistrement-des-naissances-au-benin-le-guichet-unique-de-lanip-fait-bondir-le-taux-de-2195-a-7656-en-six-mois/)).
-
-### Malawi: 5 Mature
-
-Births and deaths pass to the ID system, and in 2025 the bureau reported 3.5 million births numbered and 179,000 deaths flagged.
-
-- The National Registration Bureau reports 3.5 million births registered with unique identifiers and 179,000 deaths recorded in the NRIS ([source, 2025](https://www.id4africa.com/2025/files/PS1-S1-5-Malawi-final.pdf)).
-- NRB Secretary Mphatso Sambo said both the electronic birth and the electronic death registration systems were integrated with the national ID system between April 2024 and February 2025 ([source, 2025-02](https://times.mw/national-registration-bureau-targets-8000-children-in-2025/)).
-
 ### Angola: 4 Operating
 
 Births feed the ID card and registered deaths deregister the citizen, both said in 2026; no figure for records exchanged is known.
 
 - Angola's Justice Minister says the Bilhete de Identidade results from integrating data in the birth record through interoperability between the respective computer systems ([source, 2026-07-01](https://angop.ao/noticias/politica/impressao-do-bi-abrange-todas-as-provincias-do-pais/)).
 - Aristides Marques, national director of Identification, Registries and Notary, says a death registered through the conservatoria services is sent to the database to deregister (give baixa to) the citizen, which needs the deceased's BI to be reliable ([source, 2026-04-04](https://novojornal.co.ao/politica/detalhe/a-nossa-medida-visa-esclarecer-que-o-cidadao-deve-ter-o-bi-e-nao-e-so-a-pensar-na-questao-da-morte-aristides-marques-director-nacional-de-identificacao-registos-e-notariado-70892.html)).
+
+### Benin: 4 Operating
+
+Births and deaths pass between civil status and the ID register; a 2026 pilot reported 30,160 number updates, national figures not known.
+
+- ANIP says births declared to the RNPP register automatically in the civil status file, and a declared death activates the 'deceased' status in the identification system and is registered automatically with civil status ([source, 2026-05](https://id4africa.com/2026/files/T4-1-S2-3-Benin-FINAL.pdf)).
+- Triomphe Mag, citing ANIP's report on the pilot (20 August 2025 to 20 February 2026), says the pilot produced 30,160 number updates, 12,182 captured signatures and 798 recorded portraits in the RNPP ([source, 2026-02-20](https://www.triomphemag.com/enregistrement-des-naissances-au-benin-le-guichet-unique-de-lanip-fait-bondir-le-taux-de-2195-a-7656-en-six-mois/)).
+
+### Malawi: 4 Operating
+
+Births and deaths pass to the ID system, and in 2025 the bureau reported 3.5 million births numbered and 179,000 deaths flagged.
+
+- The National Registration Bureau reports 3.5 million births registered with unique identifiers and 179,000 deaths recorded in the NRIS ([source, 2025](https://www.id4africa.com/2025/files/PS1-S1-5-Malawi-final.pdf)).
+- NRB Secretary Mphatso Sambo said both the electronic birth and the electronic death registration systems were integrated with the national ID system between April 2024 and February 2025 ([source, 2025-02](https://times.mw/national-registration-bureau-targets-8000-children-in-2025/)).
 
 ### Tunisia: 4 Operating
 

@@ -10,4 +10,4 @@
 
 ***Also on file***. [E-Houwiya](<https://www.tunisie-tribune.com/2026/09/18/numerisation-le-ministere-de-lagriculture-integre-lidentite-numerique-e-houwiya-dici-novembre-2026/>). [Ministry of Agriculture online platforms and services](<https://www.tunisie-tribune.com/2026/09/18/numerisation-le-ministere-de-lagriculture-integre-lidentite-numerique-e-houwiya-dici-novembre-2026/>). [Mobile ID](<https://www.apia.com.tn/ar/actualites/detail/217>). [APIA investment declaration certificate service](<https://www.apia.com.tn/ar/actualites/detail/217>). [Investment project declaration service](<https://techafricanews.com/2026/06/26/tunisia-makes-mobile-id-mandatory-for-investment-project-declarations/>). [DigiGO](<https://home.registre-entreprises.tn/le-registre-national-des-entreprises-vers-le-full-digital/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the government's online services check the user through the national authentication service.

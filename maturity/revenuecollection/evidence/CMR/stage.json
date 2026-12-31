@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "revenue",
-      "stage": "4",
+      "stage": "5",
       "payment": "inservice",
       "main": "main",
       "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "CMR-008;CMR-009",
-      "gaps": "No source found since October 2023 gives a figure for revenue paid electronically.",
-      "note": "Reassessed 2026-11-15: CMR-008 (June 2026, tax declarations and payments online) with CMR-009 (March 2026, customs duties paid digitally through the GUCE card) shows the main taxes filed and paid and customs duties paid electronically, the pairing CPV holds stage 4 on. No figure for revenue paid electronically, so not stage 5.",
-      "as_at": "2026-11-15"
+      "stage_sources": "CMR-015;CMR-016",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): TADAT finds 99.5% or more of core domestic tax value paid electronically in 2024; the tax directorate collects 74% of tax and customs together (my division, 2023 totals). The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "KEN-001;KEN-003",
-      "gaps": "No source found since November 2023 says the taxpayer number is the national ID number or is checked against the national ID.",
+      "gaps": "No source found shows that half or more of active taxpayer numbers are the national ID number or have been checked against it.",
       "note": "KRA's iTax registration module issues PINs online, by app and by USSD (KEN-001, December 2025), and KRA's June 2025 notice says companies registered through the Business Registration Service on e-citizen are issued PINs automatically (KEN-003), so the number is shared with business registration: 4. Nothing shows it tied to the national ID, so not 5.",
       "as_at": "2026-12-04"
     }

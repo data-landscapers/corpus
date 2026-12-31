@@ -1,17 +1,18 @@
 {
- "iso3": "MRT",
- "cells": [
-  {
-   "sub_indicator": "revenue",
-   "stage": "5",
-   "payment": "inservice",
-   "main": "main",
-   "reported": "reported",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "MRT-002;MRT-007",
-   "gaps": "",
-   "note": "First pass: counted from the four questions by study-ladder-revenuecollection.py."
-  }
- ]
+  "iso3": "MRT",
+  "cells": [
+    {
+      "sub_indicator": "revenue",
+      "stage": "4",
+      "payment": "inservice",
+      "main": "main",
+      "reported": "reported",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "MRT-002;MRT-007",
+      "gaps": "No source found shows that half or more of tax and customs revenue is paid electronically.",
+      "note": "First pass: counted from the four questions by study-ladder-revenuecollection.py. On the stage 5 standard (R210) this is 4: Share of large enterprises' taxes filed and paid online (held World Bank ISR); not all tax and customs revenue, and customs e-payment was still at study stage at end 2025.",
+      "as_at": "2026-12-31"
+    }
+  ]
 }

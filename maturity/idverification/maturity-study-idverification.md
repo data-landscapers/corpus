@@ -43,7 +43,7 @@ Asked in order. Each is answered with a date and a link.
 | 2 Under way | Yes to 1 |
 | 3 In use | Yes to 2 |
 | 4 Across sectors | Yes to 3 |
-| 5 Use reported | Yes to 4 |
+| 5 Mature | Half or more of the ministries, or of the banks, check people against the national ID, and the checks are counted. *(R210)* |
 
 **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114; method §3.3)*. `study.json` holds this as three aspects: `use` (`inservice`, `underway`, `none`) for questions 1 and 2, `sectors` (`several`) for 3 and `usage` (`reported`) for 4. **For the drafter**: the system's name goes in `system`, the bodies or systems it links in the fact.
 

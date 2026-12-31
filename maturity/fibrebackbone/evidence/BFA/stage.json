@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "backbone",
-      "stage": "5",
+      "stage": "4",
       "reach": "every-region",
       "access": "open",
       "cap": "",
       "flags": "",
       "stage_sources": "BFA-008;BFA-014",
-      "gaps": "",
-      "note": "Counted from the four questions by study-ladder-fibrebackbone.py.",
-      "as_at": "2026-11-11"
+      "gaps": "No source found shows that the backbone reaches every province or region, and half or more of the licensed operators buy capacity on it.",
+      "note": "Counted from the four questions by study-ladder-fibrebackbone.py. On the stage 5 standard (R210) this is 4: BFS says the backbone covers 'pratiquement tout le territoire' (held); no share of all licensed operators.",
+      "as_at": "2026-12-31"
     }
   ]
 }

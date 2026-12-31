@@ -1,16 +1,16 @@
 {
- "iso3": "ZAF",
- "cells": [
-  {
-   "sub_indicator": "satellite",
-   "stage": "4",
-   "service": "choice",
-   "counted": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "ZAF-011;ZAF-035",
-   "gaps": "No source found gives a subscriber count for satellite broadband published by the regulator in the last three years.",
-   "note": "Counted from the four questions by study-ladder-satellitebroadband.py."
-  }
- ]
+  "iso3": "ZAF",
+  "cells": [
+    {
+      "sub_indicator": "satellite",
+      "stage": "4",
+      "service": "choice",
+      "counted": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "ZAF-011;ZAF-035",
+      "gaps": "No source found shows that the regulator's figures show satellite broadband subscribers in half or more of the country's regions or provinces.",
+      "note": "Counted from the four questions by study-ladder-satellitebroadband.py."
+    }
+  ]
 }

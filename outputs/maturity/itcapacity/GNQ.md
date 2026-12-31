@@ -12,4 +12,4 @@
 
 ***Also on file***. [National video-surveillance system](<https://www.guineaecuatorialpress.com/noticias/guinea_ecuatorial_y_huawei_concluyen_exitosamente_las_negociaciones_sobre_los_anexos_del_contrato>).
 
-***Not found***. No source found since November 2023 names three systems that government staff built, run or maintain.
+***Not found***. No source found shows that half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are built, run or maintained by the government's own staff.

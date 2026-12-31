@@ -14,7 +14,7 @@ The AU Data Policy Framework asks for localisation of certain categories of data
 | 2 Stated goal | Yes to 1 |
 | 3 Rule in force | Yes to 2: the rule names government or state data. A rule binding only personal data in general, banks, payment firms or credit bureaux is not one. A rule in force also answers 1 |
 | 4 Hosted nationally | Stage 3 met, and yes to 3. Hosting with no rule in force places nothing |
-| 5 Contract terms | Stage 4 met, and yes to 4. Contract terms below stage 4 place nothing |
+| 5 Mature | Half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are hosted in the country, under terms that let the state move its data or change supplier. *(R210)* |
 
 ## Countries by stage
 

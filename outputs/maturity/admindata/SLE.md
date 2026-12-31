@@ -10,4 +10,4 @@
 
 ***Also on file***. [Integrated eCRVS and ID Management System](<https://id4africa.com/2024/ps2/PS2-3-Sierra-Leone-Final.pdf>); [Integrated CRVS and ID Management System](<https://ncra.gov.sl/sierra-leone-through-ncra-joins-other-africa-countries-to-commemorate-the-6th-africa-crvs-day/>); [EMIS](<https://mbsse.gov.sl/emis/>); [Annual School Census](<https://mbsse.gov.sl/emis/>).
 
-***Not found***. No source found shows statistics from three administrative sources, each published twice since November 2023.
+***Not found***. No source found shows that half or more of the administrative sources named in the national statistics strategy yield statistics published every year.

@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "4",
+      "stage": "5",
       "standing": "in-force",
       "reach": "non-bank",
       "cap": "",
       "flags": "",
-      "stage_sources": "KEN-008;KEN-012;KEN-002",
-      "gaps": "No rule held requires mobile money providers and banks to connect to each other or to a national or regional switch.",
-      "note": "Counted from the four questions by study-ladder-paymentslaw.py.",
-      "as_at": "2026-12-07"
+      "stage_sources": "KEN-018;KEN-017;KEN-012;KEN-011",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): The central bank's directory shows seven providers first licensed between March 2024 and January 2025, among 41 authorised. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

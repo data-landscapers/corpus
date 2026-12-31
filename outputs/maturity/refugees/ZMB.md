@@ -10,4 +10,4 @@
 
 ***Also on file***. [ZamPortal](<https://znbc.co.zm/?p=9752>); [Integrated National Registration Information System (INRIS)](<https://cipit.strathmore.edu/wp-content/uploads/2025/10/Government-Digital-Services-and-Digital-ID-in-Kenya-and-Zambia-Summary.pdf>).
 
-***Not found***. No count of displaced people with an account later than 2023 has been found.
+***Not found***. No source found shows that half or more of the adult refugees or displaced people have a registered SIM, a mobile money or bank account, or a national digital ID.

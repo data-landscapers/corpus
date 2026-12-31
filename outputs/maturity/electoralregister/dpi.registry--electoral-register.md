@@ -1,6 +1,6 @@
 # Electoral register: electoral register
 
-*As at 2026-11-03.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The African Charter on Democracy, Elections and Governance and the AU's election
 | 2 Under way | Yes to 1 |
 | 3 Digital roll | Yes to 2 |
 | 4 Open for checking | Yes to 3 |
-| 5 Linked to ID | Yes to 4 |
+| 5 Mature | The voters' roll holds 90 per cent or more of the people of voting age. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 12 |
-| 4 Operating | 18 |
+| 5 Mature | 4 |
+| 4 Operating | 26 |
 | 3 Established | 9 |
 | 2 Nascent | 3 |
 | 1 Absent | 2 |
@@ -32,88 +32,33 @@ The African Charter on Democracy, Elections and Governance and the AU's election
 
 ### Benin: 5 Mature
 
-The voters' roll was drawn from or checked against the ID or civil register in 2026.
+The electoral list held 7.9 million electors in April 2026, more than the estimated voting-age population of 7.6 million.
 
-- ANIP says the list is extracted directly from the Fichier National de l'État Civil, the database also used for national identity cards ([source, 2025-09-11](https://beninwebtv.bj/affichage-de-la-liste-electorale-provisoire-lanip-lance-la-phase-de-verification/)).
-- ANIP says electoral lists are generated from the RNPP, the national identification register ([source, 2026-05](https://id4africa.com/2026/files/T4-1-S2-3-Benin-FINAL.pdf)).
+- The African Union observer mission says ANIP sent the electoral commission a computerised electoral list of 7,897,287 electors for the April 2026 presidential election, generated automatically from civil-status and population-register data, with citizens enrolled at 18 ([source, 2026-04-14](https://quotidienlatempete.bj/wp-content/uploads/2026/04/Declaration-preliminiaire-Presidentielle-Benin-14-avril-2026.pdf)).
+- International IDEA puts Benin's voting-age population at 7,599,871, an estimate taken from the US Census Bureau International Database (accessed 13 April 2026) ([source, 2026](https://www.idea.int/node/161123)).
 
-### Egypt: 5 Mature
+### Ghana: 5 Mature
 
-The voters' roll was drawn from or checked against the ID or civil register in 2025.
+The 2024 voters register held 18.7 million people, 97 per cent of those eligible by the Electoral Commission's own estimate.
 
-- The National Elections Authority says the update included reviewing voter entries and linking them to the national number to prevent duplicates or errors ([source, 2025-09-19](https://www.elwatannews.com/news/details/8137356)).
-
-### Guinea: 5 Mature
-
-The voters' roll was drawn from or checked against the ID or civil register in 2026.
-
-- The convention makes the data of the registre national des personnes physiques the single official source of voter identification data for the biometric electoral lists, says the DGE director general ([source, 2026-01-22](https://mediaguinee.com/2026/01/conakry-la-dge-et-loneci-scellent-une-alliance-pour-un-fichier-electoral-fiable/)).
-- Jurist Sayon Mara writes that the first phase of PN-RAVEC, launched 15 April 2025 with biometric enrolment of people aged 10 and over, consists essentially of building the RNPP in order to extract the electoral file for the referendum and national and local elections ([source, 2025-04-15](https://mediaguinee.com/2025/04/en-avant-pour-le-recensement-biometrique-par-sayon-mara/)).
-
-### Mali: 5 Mature
-
-The voters' roll was drawn from or checked against the ID or civil register in 2026.
-
-- The lists are established from the biometric civil-status database, with the national identification number (NINA) as the voter's unique identifier ([source, 2026-10-06](https://bamada.net/fichier-electoral-lheure-du-grand-nettoyage)).
-- Bamada.net, repeating Le Pays, reports Mali's electoral lists are revised each 1 October to 31 December and are drawn from the biometric civil-status database; the 2026 revision opened on 1 October ([source, 2026-10-06](https://bamada.net/fichier-electoral-lheure-du-grand-nettoyage)).
-- L'Essor reports the Administrative Commission enrols by right citizens holding a NINA and those in the biometric civil-status database with photo and fingerprints, and sends a copy of each list to the service managing that database ([source, 2025-01-02](https://lessor.ml/posts/loi-electorale-les-articles-52-57-et-70-modifies-677641a527512)).
-
-### Nigeria: 5 Mature
-
-The voters' roll was drawn from or checked against the ID or civil register in 2026.
-
-- Acting INEC chairman Rhoda Gumus said INEC, through collaboration with NIMC and its continuous voter registration portal, has systematically integrated National Identification Numbers to audit, verify and clean the national voter register ([source, 2026-09-15](https://thecabal.ng/inec-integrates-nin-to-clean-national-voter-register-ahead-2027-polls/)).
-
-### Rwanda: 5 Mature
-
-The voters' roll was drawn from or checked against the ID or civil register in 2024.
-
-- The High Commission of Rwanda in Nigeria says everyone aged 18 or over with a Rwandan national ID card is automatically registered on the voters' list, with the polling location taken from the place the ID was requested ([source, 2024-05-18](https://www.rwandainnigeria.gov.rw/index.php?eID=dumpFile&f=101349&t=f&token=beb4565a7b4f20efef3e58d831d4f6d89bc46150)).
+- The Electoral Commission's deputy chair for corporate services said the more than 18.7 million people on the voters register are 97% of all those eligible to register and about 55% of the population (the Commission's own estimate) ([source, 2024-11-27](https://www.graphic.com.gh/news/general-news/ghana-news-at-graphic-national-devt-series-2024-elections-will-be-best-ever-97-eligible-citizens-on-voters-register-ec.html)).
+- The Ministry of Finance's 2026 programme-based budget for the Electoral Commission gives the Commission's voter database as 18.77 million voters in 2024, up from 17.03 million in 2023; it gives no share of those eligible ([source, 2024](https://mofep.gov.gh/sites/default/files/pbb-estimates/2026/2026-PBB-EC.pdf)).
+- The EC released the summary of the certified 2024 voters register: 18,774,159 valid voters, of whom 18,640,811 have biometric data, 131,487 are special voters and 1,870 lack biometric data ([source, 2024-11-12](https://gna.org.gh/2024/11/ec-releases-summary-2024-certified-voters-register/)).
+- The African Union observer mission's account of Ghana's 2024 vote, cited by the study, gives a register of about 18.77mn voters, roughly 18.64mn of them with biometric data ([source, 2024](https://africa.dailynewsegypt.com/africa-biometric-identity-study/)).
 
 ### Sao Tome and Principe: 5 Mature
 
-The voters' roll was drawn from or checked against the ID or civil register in 2026.
+The 2026 roll held 121,670 voters inside the country, about 91 per cent of the estimated voting-age population.
 
-- The roll for the 19 July 2026 presidential election was compiled automatically from data of the civil registry directorate (DGRN) for the first time ([source, 2026-07-19](https://rstp.st/2026/07/31/eleicoes26-cen-lanca-campanha-de-consulta-e-atualizacao-de-dados-com-mais-de-146-mil-eleitores-inscritos/)).
-- The new electoral registration law, in force after publication on 26 March 2026, enters citizens in the electoral database ex officio at 18 on the basis of DGRN civil identification data shared with the CEN, per the PReSE ([source, 2026-03-26](https://rstp.st/2026/04/01/eleicoes26-lei-do-recenseamento-eleitoral-automatico-entra-em-vigor/)).
-
-### Seychelles: 5 Mature
-
-The voters' roll was checked against civil status death records in 2026.
-
-- The Electoral Commission of Seychelles says its new Online Voter Registration platform at ecs.sc is in service for new registrations, transfers, corrections and changes of name on the voters' register ([source, 2025-07-13](https://www.nation.sc/articles/26766/ecs-encourages-voters-to-register-online)).
-- The Electoral Commission of Seychelles says voters can use its new Online Voter Registration system at ecs.sc to check their registration status or register, transfer, correct, change name or object ([source, 2025-07-13](https://www.nation.sc/articles/26766/ecs-encourages-voters-to-register-online)).
-- The Electoral Commission of Seychelles FAQ says it receives a monthly list of deceased from the Department of Immigration and Civil Status and removes those names from the voters' register at certification, and that the NIN is used to check the register ([source, 2026](https://ecs.sc/faq/)).
-
-### South Africa: 5 Mature
-
-The voters' roll was drawn from or checked against the ID or civil register in 2026.
-
-- Minister Leon Schreiber said in a parliamentary reply that home affairs and the IEC share an electronic interface that verifies identity information submitted at voter registration and voting against the National Population Register ([source, 2026-09-23](https://www.timeslive.co.za/news/south-africa/2026-09-23-home-affairs-investigating-21-cases-of-identity-theft-and-fraudulent-ids/)).
-
-### Tanzania: 5 Mature
-
-The voters' roll was drawn from or checked against the ID or civil register in 2025.
-
-- INEC says the new BVR kit has been upgraded to integrate with the NIDA database, and matches fingerprints against existing records to detect double registration ([source, 2025-03-06](https://thechanzo.com/2025/03/06/inec-highlights-new-bvr-kit-functionality-android-based-more-portable-set-to-commence-voter-register-update-in-dar-between-march-17-and-23/)).
-- INEC says online corrections to the voters register require a NIDA National Identification Number, which verifies the voter information being corrected ([source, 2024-06](https://dailynews.co.tz/inec-approves-191-csos-to-conduct-voter-education/)).
-- INEC Director of Elections Ramadhani Kailima said the voter register is by law made public during every stage of its update, and that it was provided to 18 political parties on 27 July 2025 ([source, 2025-07-27](https://thechanzo.com/2025/08/04/inec-tanzania-responds-to-concerns-over-voter-register-numbers/)).
+- RSTP reports that the National Electoral Commission's definitive roll for the 19 July 2026 presidential election holds 142,191 voters, 121,670 in Sao Tome and Principe and 20,521 in the diaspora ([source, 2026-06-24](https://rstp.st/2026/06/24/eleicoes26-comissao-eleitoral-nacional-anuncia-dados-definitivos-com-142-191-eleitores-e-359-mesas-de-votos/)).
+- International IDEA puts Sao Tome and Principe's voting-age population at 133,523, an estimate taken from the US Census Bureau International Database (accessed 20 October 2026) ([source, 2026](https://www.idea.int/node/162112)).
 
 ### Uganda: 5 Mature
 
-The voters' roll was drawn from or checked against the ID or civil register in 2025.
+The Electoral Commission registered 96.3 per cent of projected eligible citizens for the 2025/2026 elections.
 
-- The Daily Monitor says the national voter register was compiled using biometric data extracted from the National Identification and Registration Authority (Nira) ([source, 2025-10-29](https://www.monitor.co.ug/uganda/news/national/one-man-one-vote-inside-new-ec-biometric-system-5249126)).
-- The Electoral Commission says the National Voters Register was displayed in 2025 and urges the public to use its official website ec.or.ug/register to verify voter registration particulars and polling station ([source, 2025-12-31](https://ec.or.ug/sites/default/files/press/Statement%20by%20EC%20Chairperson%20General%20Election%20Updates.31.12.2025.pdf)).
-
-### Zimbabwe: 5 Mature
-
-Zimbabwe's biometric voters' roll could be checked online or by text in 2025 and was cleaned against the population database in 2026.
-
-- The Civil Registry Department and ZEC began handing voter registration and voters' roll management to the Registrar-General, including Biometric Voter Registration (BVR) kits and network infrastructure, with continuous voter registration continuing ([source, 2026-08-18](https://www.zimbabwesituation.com/news/rg-zec-begin-nationwide-handover-of-voter-registration-mandate/)).
-- The report says the Zimbabwe Electoral Commission maintains biometric voter databases ([source, 2025](https://privacyscorecardreport.com/privacy-scorecard-report-2025/zimbabwe/zimbabwes-data-protection-regime/)).
-- Zimbabwe's electoral commission told voters in the August 2025 by-election wards to check their registration by the NetOne-only *265# code or online inspection, and says it displays the voters' roll two days before polling ([source, 2025-08-02](https://bulawayo24.com/index-id-news-sc-national-byo-255854.html)).
-- Justice Minister Ziyambi said ZEC was already using the Registrar-General's national population database to clean up the voters' roll, since it shows who is alive, dead and of voting age ([source, 2026-07-23](https://www.zbcnews.co.zw/registrar-general-to-take-over-voters-roll-under-constitutional-reforms/)).
+- The Electoral Commission's report on the 2025/2026 elections says it registered 96.3% (21,649,067 of 22,491,173) of the projected eligible citizens ([source, 2026](https://ec.or.ug/sites/default/files/docs/EC%20_General_Elections_Report_2025_2026.pdf)).
+- The Electoral Commission says it issued soft copies of the photo-bearing National Voters' Register, covering 21,681,491 registered voters at 50,739 polling stations, to presidential candidates, and that the register is the basis for voting in the 2026 elections ([source, 2025-12-31](https://ec.or.ug/sites/default/files/press/Statement%20by%20EC%20Chairperson%20General%20Election%20Updates.31.12.2025.pdf)).
 
 ### Cameroon: 4 Operating
 
@@ -149,6 +94,12 @@ Voters could check the digital roll by mobile app in 2023; no source found repor
 - CENI says an enrolled voter can use its mobile app, with the 11-digit national number or the voter card QR code, to look up their polling station, beside the display and consultation of voter lists ([source, 2023-12-02](https://ouragan.cd/2023/12/une-application-mobile-mise-a-jour-pour-consulter-les-electeurs)).
 - BBC News Afrique reports that the CENI began collecting biometric data from people in 2023 when enrolling voters for the elections, and that ONIP draws on the CENI database ([source, 2023](https://www.bbc.com/afrique/articles/cy633p6ezq1o)).
 
+### Egypt: 4 Operating
+
+The voters' roll was drawn from or checked against the ID or civil register in 2025.
+
+- The National Elections Authority says the update included reviewing voter entries and linking them to the national number to prevent duplicates or errors ([source, 2025-09-19](https://www.elwatannews.com/news/details/8137356)).
+
 ### Eswatini: 4 Operating
 
 Voters could check the digital roll in 2026; no source found reports a link to the ID or civil register.
@@ -170,12 +121,12 @@ Voters could check the digital roll at registration centres in 2026; no source f
 - The IEC published the full provisional voters' list under s.22(5) of the Elections Act 2025 and extended the appeals and objections period to 27 July 2026 ([source, 2026-07-21](https://standard.gm/iec-extends-scrutiny-period-of-provisional-voter-list/)).
 - The Gambia's IEC opened a supplementary voter registration on 8 April 2026, run by 100 teams at 730 centres with the Commission's voter registration software and equipment, adding to the 2021 Voter Register ([source, 2026-04-08](https://gambiaj.com/news/politics/elections/iec-announces-start-of-supplementary-voter-registration-ahead-of-2026-elections/)).
 
-### Ghana: 4 Operating
+### Guinea: 4 Operating
 
-Voters could check the digital roll in 2026; no source found reports a link to the ID or civil register.
+The voters' roll was drawn from or checked against the ID or civil register in 2026.
 
-- The EC's Director of Electoral Services said the exhibition of the voters register is a critical stage in which voters have the right to object to names on the roll ([source, 2026-08-12](https://ghananewsonline.com.gh/ec-outlines-sweeping-reforms-to-strengthen-ghanas-electoral-system/)).
-- The EC released the summary of the certified 2024 voters register: 18,774,159 valid voters, of whom 18,640,811 have biometric data, 131,487 are special voters and 1,870 lack biometric data ([source, 2024-11-12](https://gna.org.gh/2024/11/ec-releases-summary-2024-certified-voters-register/)).
+- The convention makes the data of the registre national des personnes physiques the single official source of voter identification data for the biometric electoral lists, says the DGE director general ([source, 2026-01-22](https://mediaguinee.com/2026/01/conakry-la-dge-et-loneci-scellent-une-alliance-pour-un-fichier-electoral-fiable/)).
+- Jurist Sayon Mara writes that the first phase of PN-RAVEC, launched 15 April 2025 with biometric enrolment of people aged 10 and over, consists essentially of building the RNPP in order to extract the electoral file for the referendum and national and local elections ([source, 2025-04-15](https://mediaguinee.com/2025/04/en-avant-pour-le-recensement-biometrique-par-sayon-mara/)).
 
 ### Kenya: 4 Operating
 
@@ -197,6 +148,14 @@ Voters could check the roll by text message and lists were published in 2025; no
 Voters could check their entries at registration centres in 2025; no link to the ID register is known.
 
 - The Malawi Electoral Commission's Chief Elections Officer said in a 5 June 2025 response that Sections 20 and 21 of the 2023 Elections Act limit voter-roll inspection to verification of entries at registration centres and regional offices ([source, 2025-06-05](https://africabrief.substack.com/p/mec-rejects-observer-coalitions-electronic)).
+
+### Mali: 4 Operating
+
+The voters' roll was drawn from or checked against the ID or civil register in 2026.
+
+- The lists are established from the biometric civil-status database, with the national identification number (NINA) as the voter's unique identifier ([source, 2026-10-06](https://bamada.net/fichier-electoral-lheure-du-grand-nettoyage)).
+- Bamada.net, repeating Le Pays, reports Mali's electoral lists are revised each 1 October to 31 December and are drawn from the biometric civil-status database; the 2026 revision opened on 1 October ([source, 2026-10-06](https://bamada.net/fichier-electoral-lheure-du-grand-nettoyage)).
+- L'Essor reports the Administrative Commission enrols by right citizens holding a NINA and those in the biometric civil-status database with photo and fingerprints, and sends a copy of each list to the service managing that database ([source, 2025-01-02](https://lessor.ml/posts/loi-electorale-les-articles-52-57-et-70-modifies-677641a527512)).
 
 ### Morocco: 4 Operating
 
@@ -225,6 +184,40 @@ Voters could check the biometric roll online in 2024; no source found reports a 
 - The CENI says the biometric electoral file (FEB), built by Gemalto with fingerprints of ten fingers and a photo, was used for the 2020-2021 elections and holds 7,651,870 voters across 9 regions ([source, 2024-01-03](https://anp.ne/niger-le-fichier-biometrique-electoral-une-garantie-pour-des-elections-securisees-et-fiables-selon-la-ceni-par-mahamane-sabo-bachir/)).
 - The CENI says an extract of enrolled voters' data (name, first name) can be consulted online on the CENI site, with full details available at CENI offices ([source, 2024-01-03](https://anp.ne/niger-le-fichier-biometrique-electoral-une-garantie-pour-des-elections-securisees-et-fiables-selon-la-ceni-par-mahamane-sabo-bachir/)).
 
+### Nigeria: 4 Operating
+
+The voters' roll was drawn from or checked against the ID or civil register in 2026.
+
+- Acting INEC chairman Rhoda Gumus said INEC, through collaboration with NIMC and its continuous voter registration portal, has systematically integrated National Identification Numbers to audit, verify and clean the national voter register ([source, 2026-09-15](https://thecabal.ng/inec-integrates-nin-to-clean-national-voter-register-ahead-2027-polls/)).
+
+### Rwanda: 4 Operating
+
+The voters' roll was drawn from or checked against the ID or civil register in 2024.
+
+- The High Commission of Rwanda in Nigeria says everyone aged 18 or over with a Rwandan national ID card is automatically registered on the voters' list, with the polling location taken from the place the ID was requested ([source, 2024-05-18](https://www.rwandainnigeria.gov.rw/index.php?eID=dumpFile&f=101349&t=f&token=beb4565a7b4f20efef3e58d831d4f6d89bc46150)).
+
+### Seychelles: 4 Operating
+
+The voters' roll was checked against civil status death records in 2026.
+
+- The Electoral Commission of Seychelles says its new Online Voter Registration platform at ecs.sc is in service for new registrations, transfers, corrections and changes of name on the voters' register ([source, 2025-07-13](https://www.nation.sc/articles/26766/ecs-encourages-voters-to-register-online)).
+- The Electoral Commission of Seychelles says voters can use its new Online Voter Registration system at ecs.sc to check their registration status or register, transfer, correct, change name or object ([source, 2025-07-13](https://www.nation.sc/articles/26766/ecs-encourages-voters-to-register-online)).
+- The Electoral Commission of Seychelles FAQ says it receives a monthly list of deceased from the Department of Immigration and Civil Status and removes those names from the voters' register at certification, and that the NIN is used to check the register ([source, 2026](https://ecs.sc/faq/)).
+
+### South Africa: 4 Operating
+
+The voters' roll was drawn from or checked against the ID or civil register in 2026.
+
+- Minister Leon Schreiber said in a parliamentary reply that home affairs and the IEC share an electronic interface that verifies identity information submitted at voter registration and voting against the National Population Register ([source, 2026-09-23](https://www.timeslive.co.za/news/south-africa/2026-09-23-home-affairs-investigating-21-cases-of-identity-theft-and-fraudulent-ids/)).
+
+### Tanzania: 4 Operating
+
+The voters' roll was drawn from or checked against the ID or civil register in 2025.
+
+- INEC says the new BVR kit has been upgraded to integrate with the NIDA database, and matches fingerprints against existing records to detect double registration ([source, 2025-03-06](https://thechanzo.com/2025/03/06/inec-highlights-new-bvr-kit-functionality-android-based-more-portable-set-to-commence-voter-register-update-in-dar-between-march-17-and-23/)).
+- INEC says online corrections to the voters register require a NIDA National Identification Number, which verifies the voter information being corrected ([source, 2024-06](https://dailynews.co.tz/inec-approves-191-csos-to-conduct-voter-education/)).
+- INEC Director of Elections Ramadhani Kailima said the voter register is by law made public during every stage of its update, and that it was provided to 18 political parties on 27 July 2025 ([source, 2025-07-27](https://thechanzo.com/2025/08/04/inec-tanzania-responds-to-concerns-over-voter-register-numbers/)).
+
 ### Tunisia: 4 Operating
 
 Voters could check the digital roll in 2023; no source found reports a link to the ID or civil register.
@@ -238,6 +231,15 @@ Voters could check the digital roll in 2026; no source found reports a link to t
 
 - The Minister of Home Affairs told the National Assembly that registered voters could inspect the provisional register online through the ECZ website or by dialling USSD *214#, and physically at all 12,152 polling stations, until 8 March 2026 ([source, 2026-03-06](https://www.parliament.gov.zm/node/13018)).
 - The Minister said the ECZ had deployed 2,354 Biometric Voter Registration kits nationwide and had run de-duplication and data cleansing on the provisional register of 8,861,918 voters, which was also served electronically ([source, 2026-03-06](https://www.parliament.gov.zm/node/13018)).
+
+### Zimbabwe: 4 Operating
+
+Zimbabwe's biometric voters' roll could be checked online or by text in 2025 and was cleaned against the population database in 2026.
+
+- The Civil Registry Department and ZEC began handing voter registration and voters' roll management to the Registrar-General, including Biometric Voter Registration (BVR) kits and network infrastructure, with continuous voter registration continuing ([source, 2026-08-18](https://www.zimbabwesituation.com/news/rg-zec-begin-nationwide-handover-of-voter-registration-mandate/)).
+- The report says the Zimbabwe Electoral Commission maintains biometric voter databases ([source, 2025](https://privacyscorecardreport.com/privacy-scorecard-report-2025/zimbabwe/zimbabwes-data-protection-regime/)).
+- Zimbabwe's electoral commission told voters in the August 2025 by-election wards to check their registration by the NetOne-only *265# code or online inspection, and says it displays the voters' roll two days before polling ([source, 2025-08-02](https://bulawayo24.com/index-id-news-sc-national-byo-255854.html)).
+- Justice Minister Ziyambi said ZEC was already using the Registrar-General's national population database to clean up the voters' roll, since it shows who is alive, dead and of voting age ([source, 2026-07-23](https://www.zbcnews.co.zw/registrar-general-to-take-over-voters-roll-under-constitutional-reforms/)).
 
 ### Algeria: 3 Established
 

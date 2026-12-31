@@ -1,17 +1,18 @@
 {
- "iso3": "ZAF",
- "cells": [
-  {
-   "sub_indicator": "power",
-   "stage": "5",
-   "supply": "reserved",
-   "pue": "low",
-   "water": "published",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "ZAF-004;ZAF-001;ZAF-003",
-   "gaps": "",
-   "note": "Counted from the four questions by study-ladder-datacentrepower.py."
-  }
- ]
+  "iso3": "ZAF",
+  "cells": [
+    {
+      "sub_indicator": "power",
+      "stage": "4",
+      "supply": "reserved",
+      "pue": "low",
+      "water": "published",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "ZAF-004;ZAF-001;ZAF-003",
+      "gaps": "No source found shows that half or more of the data centres for hire publish a measured power usage effectiveness of 1.6 or less.",
+      "note": "Counted from the four questions by study-ladder-datacentrepower.py. On the stage 5 standard (R210) this is 4: Teraco blended PUE 1.43 for 2025 (search result only, fetch failed); no reliable share of all data centres for hire.",
+      "as_at": "2026-12-31"
+    }
+  ]
 }

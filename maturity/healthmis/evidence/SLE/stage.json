@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "hmis",
-      "stage": "5",
+      "stage": "4",
       "system": "inservice",
       "linked": "linked",
       "completeness": "published",
       "cap": "",
       "flags": "",
       "stage_sources": "SLE-005",
-      "gaps": "",
-      "note": "DHIS2 runs in all 16 districts, the Health Information Hub joins it to supply chain and staffing data, and national completeness of 98% in 2024 is published.",
-      "as_at": "2026-11-05"
+      "gaps": "No source found shows that the national system receives 90 per cent or more of the reports due from health facilities.",
+      "note": "DHIS2 runs in all 16 districts, the Health Information Hub joins it to supply chain and staffing data, and national completeness of 98% in 2024 is published. On the stage 5 standard (R210) this is 4: The Countdown table gives 98% for 2024, but the same report's text puts completeness at 89%, below target; the other source covers disease surveillance only.",
+      "as_at": "2026-12-31"
     }
   ]
 }

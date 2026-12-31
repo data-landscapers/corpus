@@ -1,6 +1,6 @@
 # Legislation enabling data interoperability: data sharing law
 
-*As at 2026-10-17.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The African Union's Digital Transformation Strategy asks for a framework, with i
 | 2 Preparing | Yes to 1: a bill or draft, and nothing in force |
 | 3 Establishing | Yes to 1 and 2: a law, decree or regulation in force |
 | 4 Operating | Yes to 1, 2 and 3: it requires public bodies to share |
-| 5 Mature | Yes to all four: it has been applied in the last three years |
+| 5 Mature | The law has been applied repeatedly in the past three years: four or more orders, agreements or exchanges made because it requires them, or an official count. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 0 |
-| 4 Operating | 7 |
+| 5 Mature | 1 |
+| 4 Operating | 6 |
 | 3 Established | 10 |
 | 2 Nascent | 10 |
 | 1 Absent | 1 |
@@ -29,6 +29,14 @@ The African Union's Digital Transformation Strategy asks for a framework, with i
 | No evidence | 24 |
 
 ## Countries
+
+### Tunisia: 5 Mature
+
+A 2020 decree requires public bodies to exchange data electronically, and the national portal counted 362.8 million exchanges in the year to December 2026.
+
+- The National Informatics Centre's national interoperability portal, read on 31 December 2026, counts 40 member bodies, 160 interoperability services, 362,820,963 exchange operations in the last year and 54,328,534 in the last month ([source, 2026-12-31](https://interop.tunisia.gov.tn/)).
+- The Interior Ministry's ID4Africa playbook charts yearly exchanges of data from the unique citizen identifier register (RIUC) with state bodies over 2019-2025, rising from 476,052 to 900,125,547 for the last year shown, and separately says decree-law 2020-31 governs exchanges between public structures ([source, 2025](https://id4africa.com/2026/files/T1-3-2-Tunisia-FINAL.pdf)).
+- Government decree no. 2020-777 of 5 October 2020 says public structures must use electronic exchange among themselves and with users (art. 4), must make the list of their available data flows and licences available to the interoperability operator (art. 20), and may not demand more than one electronic copy of a document (art. 11); the text is binding from 1 January 2021 ([source, 2020-10-05](https://legislation-securite.tn/latest-laws/decret-gouvernemental-n-2020-777-du-5-octobre-2020-fixant-les-conditions-les-modalites-et-les-procedures-dapplication-du-decret-loi-du-chef-du-gouvernement-n-2020-31-du-10-juin/)).
 
 ### Algeria: 4 Operating
 
@@ -73,14 +81,6 @@ A 2019 electronic transactions law lets administrations exchange data and sets a
 
 - Art. 33 of Niger's Loi 2019-03 of 30 April 2019 exempts an applicant from supplying a supporting document when the administration can obtain it directly from the administration or services concerned, replacing it with a sworn declaration; Art. 35 has the RGI data directories, norms and standards 'qui doivent etre utilises par l'administration' ([source, 2019-04-30](https://mcnti.gouv.ne/ova_doc/loi-2019-03-du-30-avril-2019-portant-sur-les-transactions-electroniques-au-niger/)).
 - Niger's Loi 2019-03 of 30 April 2019 on electronic transactions, promulgated and published in the Journal Officiel (Art. 55), has a Title VII on electronic administration: Art. 29 lets administrations exchange information, documents and acts electronically, and Art. 35 institutes a General Interoperability Framework (RGI) for administrative information systems, to be set by decree ([source, 2019-04-30](https://mcnti.gouv.ne/ova_doc/loi-2019-03-du-30-avril-2019-portant-sur-les-transactions-electroniques-au-niger/)).
-
-### Tunisia: 4 Operating
-
-A 2020 decree-law and decree require public bodies to exchange data electronically, in force in 2026 per the Presidency; no rules since 2023 are known.
-
-- Government decree no. 2020-777 of 5 October 2020 says public structures must use electronic exchange among themselves and with users (art. 4), must make the list of their available data flows and licences available to the interoperability operator (art. 20), and may not demand more than one electronic copy of a document (art. 11); the text is binding from 1 January 2021 ([source, 2020-10-05](https://legislation-securite.tn/latest-laws/decret-gouvernemental-n-2020-777-du-5-octobre-2020-fixant-les-conditions-les-modalites-et-les-procedures-dapplication-du-decret-loi-du-chef-du-gouvernement-n-2020-31-du-10-juin/)).
-- The Presidency says the decree-law establishes the principle that users are not asked for data or documents public bodies already hold or that are available through the interconnection platform ([source, 2020-06-10](https://www.alchourouk.com/index.php/article/%D8%B1%D8%A6%D8%A7%D8%B3%D8%A9-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D9%8A%D8%AA%D9%85-%D8%AD%D8%A7%D9%84%D9%8A%D8%A7-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%B9%D9%84%D9%89-%D8%A7%D8%B3%D8%AA%D9%83%D9%85%D8%A7%D9%84-%D8%AA%D8%B1%D9%83%D9%8A%D8%B2-%D9%85%D9%86%D8%B5%D8%A9-%D9%84%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-%D8%A7%D9%84%D9%85%D8%B9%D8%B7%D9%8A%D8%A7%D8%AA-%D8%A8%D9%8A%D9%86-%D8%A7%D9%84%D9%87%D9%8A%D8%A7%D9%83%D9%84-%D8%A7%D9%84%D8%B9%D9%85%D9%88%D9%85%D9%8A%D8%A9)).
-- Circular of the Head of Government no. 04 of 2026 lists among its references decree-law no. 31 of 10 June 2020 on electronic data exchange between structures and their users and between structures, as approved by law no. 14 of 7 April 2021; the date of the fact is the approving law, and the circular is of 28 August 2026 ([source, 2021-04-07](https://www.pm.gov.tn/sites/default/files/2026-09/%D9%85%D9%86%D8%B4%D9%88%D8%B1%20%D8%B9%D8%AF%D8%AF04%20%D9%84%D8%B3%D9%86%D8%A9%202026_0_0.pdf)).
 
 ### Angola: 3 Established
 

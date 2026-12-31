@@ -10,4 +10,4 @@
 
 ***Also on file***. [PI-SPI](<https://ns2.bceao.int/sites/default/files/2026-04/Communiqu%C3%A9_Connexion_%C3%A0_PI-SPI_2_avril_2026.pdf>); [WAEMU interoperable instant payment system (PI-SPI)](<https://www.theafricareport.com/359378/west-africa-five-questions-about-the-regions-new-interoperable-payment-system/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the country's banks send payments through a system linking African states, and a year's volume or value is published.

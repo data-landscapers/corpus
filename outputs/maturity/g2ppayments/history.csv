@@ -120,3 +120,5 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-27,SLE,dpi.pay--g2p-functionality,fact,3,3,SLE-001;SLE-002,The civil registration authority's director-general said the Ministry of Finance uses the National Identification Number to verify the payroll. No second main payment stream is shown.
 2026-12-27,ZAF,dpi.pay--g2p-functionality,fact,3,3,ZAF-002;ZAF-001,SASSA said its biometric checks on grant applications connect to Home Affairs systems in real time. No second main payment stream is shown.
 2026-12-28,NER,dpi.pay--g2p-functionality,fact,no evidence,2,NER-001,"In December 2026 the Treasury was introducing a platform for paying student grants, stipends and pensions; no payment through it is yet reported."
+2026-12-31,GHA,dpi.pay--g2p-functionality,ladder,5,4,GHA-003;GHA-002;GHA-006,"Stage 5 standard (R210): Survey share of adults or recipients paid digitally, not the share of payments or programmes; a proxy."
+2026-12-31,TGO,dpi.pay--g2p-functionality,ladder,5,4,TGO-006;TGO-005;TGO-001,"Stage 5 standard (R210): Cash transfers by mobile money from December 2025, but no share of government payments and no salary figure dated 2022 or later."

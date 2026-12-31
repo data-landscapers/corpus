@@ -10,4 +10,4 @@
 
 ***Also on file***. [Ripoti](<https://www.thisdaylive.com/2026/09/16/nhrc-accountabilitylab-seek-coordinated-response-to-digital-rights-violations/>). [PAWSOM-Monitor](<https://www.nationalrecord.com.ng/citad-launches-pawsom-monitor-to-track-digital-rights-breaches-ahead-of-2027-elections/>).
 
-***Not found***. No source found since November 2023 gives a local research institution a standing advisory role in digital policy. None reports a national research agenda on digital transformation adopted.
+***Not found***. No source found shows that half or more of the digital laws, policies and strategies adopted in the past three years drew on a study or evidence from a named local research institution.

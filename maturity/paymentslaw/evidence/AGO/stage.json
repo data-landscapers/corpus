@@ -1,16 +1,17 @@
 {
- "iso3": "AGO",
- "cells": [
-  {
-   "sub_indicator": "law",
-   "stage": "4",
-   "standing": "in-force",
-   "reach": "non-bank",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "AGO-003;AGO-011;AGO-013",
-   "gaps": "No rule held requires mobile money providers and banks to connect to each other or to a national or regional switch.",
-   "note": "Counted from the four questions by study-ladder-paymentslaw.py."
-  }
- ]
+  "iso3": "AGO",
+  "cells": [
+    {
+      "sub_indicator": "law",
+      "stage": "5",
+      "standing": "in-force",
+      "reach": "non-bank",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "AGO-014;AGO-011",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): The central bank issued four licences to non-bank payment providers in 2024 under Aviso 2/22; the press counted 16 authorised e-money issuers in August 2024. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
+    }
+  ]
 }

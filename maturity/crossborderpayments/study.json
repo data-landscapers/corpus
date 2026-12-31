@@ -95,9 +95,9 @@
     "A cross-border digital payment corridor is piloted or licensed, or rules for it are being drafted.",
     "Cross-border mobile money or digital remittances through a named corridor are in service.",
     "The country takes part in PAPSS or a regional payment system in service.",
-    "A source from the past three years gives a figure for the country's cross-border digital payments, from a public authority, the system's operator or an international agency; one firm's own figure does not count."
+    "Half or more of the country's banks send payments through a system linking African states, and a year's volume or value is published."
    ],
-   "criteria_of": "b49b98489626"
+   "criteria_of": "44add2be6b90"
   }
  ],
  "classes": [
@@ -152,7 +152,7 @@
   "counter": "first",
   "sub": "crossborder",
   "gaps": {
-   "4": "No source found since October 2023 gives a figure for the country's cross-border digital payments; one firm's own figure does not count.",
+   "4": "No source found shows that half or more of the country's banks send payments through a system linking African states, and a year's volume or value is published.",
    "3": "No source found since October 2023 says the country takes part in PAPSS or a regional payment system.",
    "2": "No source found since October 2023 says: is a corridor in service.",
    "1": "No source found since October 2023 says: is a cross-border corridor under way.",

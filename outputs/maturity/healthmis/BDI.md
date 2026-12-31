@@ -10,4 +10,4 @@
 
 ***Also on file***. [entrepôt national de données paludisme](<https://www.bluesquarehub.com/fr/bluesquare-news-structurer-lutilisation-des-donnees-dans-la-lutte-contre-le-paludisme-au-burundi/>); [Malariya Pi / HealthPulse](<https://www.bluesquarehub.com/fr/bluesquare-news-structurer-lutilisation-des-donnees-dans-la-lutte-contre-le-paludisme-au-burundi/>); [DHIS2](<https://www.citizen.org/wp-content/uploads/BURUNDI_FL-2026-00021_August-2026-Production_RELEASE.pdf>); [DHIS2 Tracker](<https://www.citizen.org/wp-content/uploads/BURUNDI_FL-2026-00021_August-2026-Production_RELEASE.pdf>); [SIDAinfo](<https://www.citizen.org/wp-content/uploads/BURUNDI_FL-2026-00021_August-2026-Production_RELEASE.pdf>); [eLMIS](<https://www.citizen.org/wp-content/uploads/BURUNDI_FL-2026-00021_August-2026-Production_RELEASE.pdf>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that the national system receives 90 per cent or more of the reports due from health facilities.

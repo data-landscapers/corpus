@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "routes",
-      "stage": "5",
+      "stage": "4",
       "routes": "independent",
       "access": "open",
       "cap": "",
       "flags": "",
       "stage_sources": "DJI-005;DJI-017;DJI-037",
-      "gaps": "No source found says capacity is sold on open-access or regulated wholesale terms; Djibouti Telecom holds the landing stations alone (Telecom Review Africa, La Nation).",
-      "note": "Reassessed 2026-11-12: Djibouti Telecom says its cable stations serve more than 50 telecom operators who switch between cables there (DJI-037), so other operators buy capacity at the landing station, beside two independent routes and 2Africa (DJI-005, DJI-017). Top rung.",
-      "as_at": "2026-11-12"
+      "gaps": "No source found shows that two independent routes are in service, and half or more of the country's internet providers buy capacity on them on open-access or regulated wholesale terms.",
+      "note": "Reassessed 2026-11-12: Djibouti Telecom says its cable stations serve more than 50 telecom operators who switch between cables there (DJI-037), so other operators buy capacity at the landing station, beside two independent routes and 2Africa (DJI-005, DJI-017). Top rung. On the stage 5 standard (R210) this is 4: no regulated or open-access wholesale offer; Djibouti Telecom controls landing stations; 4 licensed providers per held Ecofin 2026-12-20.",
+      "as_at": "2026-12-31"
     }
   ]
 }

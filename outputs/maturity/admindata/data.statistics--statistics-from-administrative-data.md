@@ -14,7 +14,7 @@ The African Charter on Statistics (2009, Art. 3) and SHaSA 2 (strategic objectiv
 | 2 Preparing | Yes to 1 only: work under way, nothing published |
 | 3 Published | Yes to 2: statistics from at least one administrative source published |
 | 4 Operating | Yes to 3: statistics from at least one administrative source published at least twice in the last three years |
-| 5 Mature | Yes to 4: statistics from at least three administrative sources published at least twice in the last three years |
+| 5 Mature | Half or more of the administrative sources named in the national statistics strategy yield statistics published every year. *(R210)* |
 
 ## Countries by stage
 

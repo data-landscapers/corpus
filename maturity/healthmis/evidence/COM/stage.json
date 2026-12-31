@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "COM-003",
-      "gaps": "No source found since October 2023 gives the system's reporting completeness or timeliness.",
+      "gaps": "No source found shows that the national system receives 90 per cent or more of the reports due from health facilities.",
       "note": "Almost 99% of public facilities report through DHIS2, which is linked to the Open mSupply eLMIS. No reporting rate is held, so it stops at 4.",
       "as_at": "2026-11-05"
     }

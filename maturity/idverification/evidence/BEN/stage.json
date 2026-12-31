@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "use",
-      "stage": "5",
+      "stage": "4",
       "use": "inservice",
       "sectors": "several",
       "usage": "reported",
       "cap": "",
       "flags": "",
       "stage_sources": "BEN-016;BEN-015;BEN-002",
-      "gaps": "",
-      "note": "ANIP reports 27 million identity verification requests in 2025 and lists health, education, social protection, telecoms, banks and tax among the systems on its platform. SIM registration and bank eKYC check against the NPI in service, so every rung is met.",
-      "as_at": "2026-11-08"
+      "gaps": "No source found shows that half or more of the ministries, or of the banks, check people against the national ID, and the checks are counted.",
+      "note": "ANIP reports 27 million identity verification requests in 2025 and lists health, education, social protection, telecoms, banks and tax among the systems on its platform. SIM registration and bank eKYC check against the NPI in service, so every rung is met. On the stage 5 standard (R210) this is 4: Over 80 institutions connected (ANIP, 2025) and 25 million eKYC checks; no share of banks or ministries.",
+      "as_at": "2026-12-31"
     }
   ]
 }

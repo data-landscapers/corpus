@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source found reports a completed evaluation of SNDS2 2024-2028.
+***Not found***. No source found shows that an evaluation or official report shows half or more of the strategy's actions or targets carried out.

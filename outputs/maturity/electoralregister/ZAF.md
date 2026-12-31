@@ -10,4 +10,4 @@
 
 ***Also on file***. [IEC WhatsApp registration service](<https://techcabal.com/2026/08/07/south-africa-whatsapp-voter-registration/>); [online voter registration](<https://www.gov.za/news/speeches/minister-leon-schreiber-iec-conference-and-exhibition-electronic-voting-technologies>); [National Population Register](<https://www.timeslive.co.za/news/south-africa/2026-09-23-home-affairs-investigating-21-cases-of-identity-theft-and-fraudulent-ids/>); [HANIS / ABIS](<https://www.timeslive.co.za/news/south-africa/2026-09-23-home-affairs-investigating-21-cases-of-identity-theft-and-fraudulent-ids/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that the voters' roll holds 90 per cent or more of the people of voting age.

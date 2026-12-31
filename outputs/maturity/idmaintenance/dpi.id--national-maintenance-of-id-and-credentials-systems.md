@@ -1,6 +1,6 @@
 # National maintenance of id and credentials systems: national maintenance of id and credentials systems
 
-*As at 2026-11-07.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The African Union's interoperability framework asks that countries own and opera
 | 2 Transfer under way | Yes to 1 |
 | 3 Run nationally | Yes to 2 |
 | 4 Maintained nationally | Yes to 3 |
-| 5 Owned | Yes to 4 |
+| 5 Mature | All the main parts of the ID system in service (enrolment, matching, and card or credential) run on code the state owns or on open source. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 7 |
-| 4 Operating | 3 |
+| 5 Mature | 0 |
+| 4 Operating | 10 |
 | 3 Established | 33 |
 | 2 Nascent | 6 |
 | 1 Absent | 0 |
@@ -30,65 +30,26 @@ The African Union's interoperability framework asks that countries own and opera
 
 ## Countries
 
-### Algeria: 5 Mature
+### Algeria: 4 Operating
 
 The ID system ran in 2026 on code the state owns.
 
 - The Ministry of the Interior says the central collection and processing systems were developed by Algerian engineers ([source, 2026-05](https://id4africa.com/2026/files/T2-3-S3-4-Algeria-FINAL.pdf)).
 - The Ministry of the Interior says its own engineers administer the platforms for collecting and centrally processing identity and travel document data, which Algerian engineers developed ([source, 2026-05](https://id4africa.com/2026/files/T2-3-S3-4-Algeria-FINAL.pdf)).
 
-### Ethiopia: 5 Mature
+### Egypt: 4 Operating
+
+National staff maintained the ID system in 2024; no source found reports ownership of its code.
+
+- CITC (Egypt) provides technical support, database updating and 24-hour customer support for the national number project, managed with technicians of the Civil Status Organization ([source, 2024](https://www.citc.com.eg/National%20ID%20SYSTEM.html)).
+
+### Ethiopia: 4 Operating
 
 A state-owned enterprise runs the ID system, local engineers maintain it, and it runs on open-source code, as of 2026.
 
 - The deck states local engineering teams provide Fayda's technical solutions, with an in-house cybersecurity team ([source, 2024](https://id4africa.com/2024/ps1/PS1-1-Ethiopia-final.pdf)).
 - Kana TV News says Fayda runs on the open-source Modular Open Source Identity Platform, MOSIP ([source, 2026-08](https://kanatelevision.com/news/what-is-faydaverse-the-ethiopian-national-id-program-that-became-a-company-and-how-it-plans-to/)).
 - The national ID authority became the government-owned enterprise Faydaverse in August 2026, mandated to develop, operate and scale the digital public infrastructure ([source, 2026-08](https://www.biometricupdate.com/202608/fayda-digital-id-nears-50m-enrollments-as-adoption-reshapes-ethiopias-economy)).
-
-### Mali: 5 Mature
-
-The ID system ran in 2024 on code the state owns.
-
-- The government says the source codes and licences of Mali Kura Biométrie are held by national experts, ending dependence on foreign providers (the French firm Idemia) ([source, 2024-02-13](https://bamada.net/donnees-administratives-le-mali-recupere-ses-fichiers-ravec)).
-- The territorial administration minister says Mali Kura Biométrie was designed autonomously by Malian engineers between 2 October and 16 December 2023, replacing the system recovered from IDEMIA ([source, 2023-12-16](https://malikonews.com/mali-mali-kura-biometrie-un-nouveau-systeme-numerique-souverain-des-donnees-ravec/)).
-- The coordinator of the volunteer expert committee says there are no foreign providers on the maintenance contract for Mali Kura Biométrie, the new RAVEC system launched on 13 February 2024 ([source, 2024-02-13](https://malikonews.com/mali-mali-kura-biometrie-un-nouveau-systeme-numerique-souverain-des-donnees-ravec/)).
-
-### Morocco: 5 Mature
-
-The population register runs on open-source code in all provinces, maintained by a Moroccan university unit, as of 2026.
-
-- The deck says UM6P's MOSIP Centre of Excellence, a Moroccan university unit with 17 staff, holds a contract with the Ministry of Interior for L3 support, evolution of the MOSIP and RNP code and migration to the LTS version ([source, 2026](https://connect.mosip.io/resources_pdf_2026/Collaborations_between_Governments_and_Academic_Institutions.pdf)).
-- The deck says the RNP runs on MOSIP (version 1.1.5.x, being migrated to LTS), generalised to all 83 provinces in October 2022 ([source, 2022-10](https://connect.mosip.io/resources_pdf_2026/Collaborations_between_Governments_and_Academic_Institutions.pdf)).
-- The DGSN, Morocco's national security directorate, issued nearly 4.7 million electronic national ID cards in 2024 at its Rabat and Marrakech centres and ran the second phase of the electronic identity system, per its annual report ([source, 2024](https://www.moroccoworldnews.com/2024/12/166797/dgsn-issued-record-4-6-million-digital-ids-slashed-crime-rates-in-2024)).
-
-### Somalia: 5 Mature
-
-Somalia's registration authority runs the ID system and its own engineers built the components added in 2025.
-
-- NIRA, the national authority, runs registration: 59 centres, 17 mobile teams and 31 embassy centres, per its director general ([source, 2026-09](https://sonna.so/en/article/National-Identification-Week-2026-Concludes-in-Mogadishu)).
-- NIRA says the components it added to the national ID system in May 2025, the HUBIYE verifier, the e-Aqoonsi digital ID app and the certificate delivery system, were entirely developed by its own Somali engineers ([source, 2025-05](https://nira.gov.so/news/nira-launches-key-digital-public-infrastructure-for-national-id-system)).
-- NIRA's Director General says the three launched systems (HUBIYE, e-Aqoonsi, CDS) were entirely developed by Somali engineers at NIRA, reflecting national ownership ([source, 2025-05](https://nira.gov.so/news/nira-launches-key-digital-public-infrastructure-for-national-id-system)).
-
-### Tanzania: 5 Mature
-
-The ID authority's own experts built and support its systems, and it owns their code, as of 2024.
-
-- NIDA says its in-house experts built 24 of 42 planned systems and provide technical support, ending dependence on foreign contractors ([source, 2024-02](https://nida.go.tz/Habari-Maelezo?value=1)).
-- NIDA says that by building its systems in-house it owns the actual program copies of the national ID system and is free of foreign contractors' licence limits ([source, 2024-02](https://nida.go.tz/Habari-Maelezo?value=1)).
-- Minister Katambi said NIDA now serves 156 offices, with machines and equipment that print ID cards electronically ([source, 2026-09-16](https://www.mwananchi.co.tz/mw/habari/kitaifa/nida-yaondoa-kikwazo-cha-umri-namba-kuunganisha-huduma-za-kiraia-5597344)).
-
-### Uganda: 5 Mature
-
-The ID system ran in 2026 on code the state owns.
-
-- NIRA has completed migration of its national ID records to the open-source MOSIP platform ([source, 2026-02-19](https://www.biometricupdate.com/202602/brownfield-implementations-represent-mosips-next-wave-of-national-digital-ids)).
-- Biometric Update reports NIRA migrated over 28 million records to its new MOSIP-based identity database earlier in 2026 ([source, 2026](https://www.biometricupdate.com/202610/uganda-moves-to-make-national-digital-id-number-its-tax-identifier)).
-
-### Egypt: 4 Operating
-
-National staff maintained the ID system in 2024; no source found reports ownership of its code.
-
-- CITC (Egypt) provides technical support, database updating and 24-hour customer support for the national number project, managed with technicians of the Civil Status Organization ([source, 2024](https://www.citc.com.eg/National%20ID%20SYSTEM.html)).
 
 ### Ghana: 4 Operating
 
@@ -97,12 +58,51 @@ National staff maintained the ID system in 2026; no source found reports ownersh
 - The National Identification Authority's own PKI team is carrying out updates to the Ghana Card registration system, with services expected to resume on 10 May 2026 ([source, 2026-04](https://www.classfmonline.com/news/NIA-announces-temporary-nationwide-service-disruption-for-system-updates-74362)).
 - The National Identification Authority itself sets fees and runs first-time registration, card replacement, record updates and mobile registration at its district offices and Premium Centres ([source, 2026-01-25](https://nia.gov.gh/fees-and-charges-2026/)).
 
+### Mali: 4 Operating
+
+The ID system ran in 2024 on code the state owns.
+
+- The government says the source codes and licences of Mali Kura Biométrie are held by national experts, ending dependence on foreign providers (the French firm Idemia) ([source, 2024-02-13](https://bamada.net/donnees-administratives-le-mali-recupere-ses-fichiers-ravec)).
+- The territorial administration minister says Mali Kura Biométrie was designed autonomously by Malian engineers between 2 October and 16 December 2023, replacing the system recovered from IDEMIA ([source, 2023-12-16](https://malikonews.com/mali-mali-kura-biometrie-un-nouveau-systeme-numerique-souverain-des-donnees-ravec/)).
+- The coordinator of the volunteer expert committee says there are no foreign providers on the maintenance contract for Mali Kura Biométrie, the new RAVEC system launched on 13 February 2024 ([source, 2024-02-13](https://malikonews.com/mali-mali-kura-biometrie-un-nouveau-systeme-numerique-souverain-des-donnees-ravec/)).
+
+### Morocco: 4 Operating
+
+The population register runs on open-source code in all provinces, maintained by a Moroccan university unit, as of 2026.
+
+- The deck says UM6P's MOSIP Centre of Excellence, a Moroccan university unit with 17 staff, holds a contract with the Ministry of Interior for L3 support, evolution of the MOSIP and RNP code and migration to the LTS version ([source, 2026](https://connect.mosip.io/resources_pdf_2026/Collaborations_between_Governments_and_Academic_Institutions.pdf)).
+- The deck says the RNP runs on MOSIP (version 1.1.5.x, being migrated to LTS), generalised to all 83 provinces in October 2022 ([source, 2022-10](https://connect.mosip.io/resources_pdf_2026/Collaborations_between_Governments_and_Academic_Institutions.pdf)).
+- The DGSN, Morocco's national security directorate, issued nearly 4.7 million electronic national ID cards in 2024 at its Rabat and Marrakech centres and ran the second phase of the electronic identity system, per its annual report ([source, 2024](https://www.moroccoworldnews.com/2024/12/166797/dgsn-issued-record-4-6-million-digital-ids-slashed-crime-rates-in-2024)).
+
 ### Nigeria: 4 Operating
 
 The national authority's own staff maintained the ID database in 2026; no source found reports ownership of its code.
 
 - Ikoku says NIMC maintains its core database internally with its own staff ([source, 2026-10-14](https://techcabal.com/2026/10/14/nimc-identity-database-locally-hosted/)).
 - NIMC's Alvan Ikoku says the identity database is hosted in Nigeria and managed by NIMC employees, not vendors ([source, 2026-10-14](https://techcabal.com/2026/10/14/nimc-identity-database-locally-hosted/)).
+
+### Somalia: 4 Operating
+
+Somalia's registration authority runs the ID system and its own engineers built the components added in 2025.
+
+- NIRA, the national authority, runs registration: 59 centres, 17 mobile teams and 31 embassy centres, per its director general ([source, 2026-09](https://sonna.so/en/article/National-Identification-Week-2026-Concludes-in-Mogadishu)).
+- NIRA says the components it added to the national ID system in May 2025, the HUBIYE verifier, the e-Aqoonsi digital ID app and the certificate delivery system, were entirely developed by its own Somali engineers ([source, 2025-05](https://nira.gov.so/news/nira-launches-key-digital-public-infrastructure-for-national-id-system)).
+- NIRA's Director General says the three launched systems (HUBIYE, e-Aqoonsi, CDS) were entirely developed by Somali engineers at NIRA, reflecting national ownership ([source, 2025-05](https://nira.gov.so/news/nira-launches-key-digital-public-infrastructure-for-national-id-system)).
+
+### Tanzania: 4 Operating
+
+The ID authority's own experts built and support its systems, and it owns their code, as of 2024.
+
+- NIDA says its in-house experts built 24 of 42 planned systems and provide technical support, ending dependence on foreign contractors ([source, 2024-02](https://nida.go.tz/Habari-Maelezo?value=1)).
+- NIDA says that by building its systems in-house it owns the actual program copies of the national ID system and is free of foreign contractors' licence limits ([source, 2024-02](https://nida.go.tz/Habari-Maelezo?value=1)).
+- Minister Katambi said NIDA now serves 156 offices, with machines and equipment that print ID cards electronically ([source, 2026-09-16](https://www.mwananchi.co.tz/mw/habari/kitaifa/nida-yaondoa-kikwazo-cha-umri-namba-kuunganisha-huduma-za-kiraia-5597344)).
+
+### Uganda: 4 Operating
+
+The ID system ran in 2026 on code the state owns.
+
+- NIRA has completed migration of its national ID records to the open-source MOSIP platform ([source, 2026-02-19](https://www.biometricupdate.com/202602/brownfield-implementations-represent-mosips-next-wave-of-national-digital-ids)).
+- Biometric Update reports NIRA migrated over 28 million records to its new MOSIP-based identity database earlier in 2026 ([source, 2026](https://www.biometricupdate.com/202610/uganda-moves-to-make-national-digital-id-number-its-tax-identifier)).
 
 ### Angola: 3 Established
 

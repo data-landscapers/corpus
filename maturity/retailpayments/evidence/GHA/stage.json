@@ -9,10 +9,10 @@
       "switch": "national",
       "cap": "",
       "flags": "",
-      "stage_sources": "GHA-002;GHA-003;GHA-013",
-      "gaps": "Nothing on the three questions is missing. Interoperable services were restricted for a time after the late-November 2026 cyber-attacks (GHA-062); no source says they were withdrawn.",
-      "note": "Mobile money is in service, interoperability is in use, and the Bank of Ghana describes GhIPSS as the national infrastructure linking banks and mobile money operators, which meets stage 5. The December 2026 restrictions are reported as temporary.",
-      "as_at": "2026-12-09"
+      "stage_sources": "GHA-054;GHA-013;GHA-092;GHA-053;GHA-045",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): GhIPSS connects 23 universal banks, all the country has, and six e-money issuers; the Bank of Ghana confirms the link; wallet-bank transfers reached 36.4 million in October 2026. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

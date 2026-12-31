@@ -43,7 +43,7 @@ Asked in order. Each is answered with a date and a link.
 | 2 Drafting | Yes to 1 |
 | 3 Rules in force | Yes to 2 |
 | 4 Complaints handled | Yes to 3 |
-| 5 Enforced | Yes to 4: a sanction against a digital provider or lender, or complaint figures for digital services; figures across all financial services do not count |
+| 5 Mature | Official figures from the past three years show half or more of complaints about digital financial services resolved. *(R210)* |
 
 **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114; method §3.3)*. **Rung 5 rewritten** *(2026-11-30, R185: the two drafters split on what question 4 counts, agreement 60%)*: question 4 now names what answers it, folds in Bill's ruling of 2026-10-25 that figures across all financial services do not count, counts action against unlicensed digital lenders, and drops *under these rules*, which the readings applied two ways. Every cell was restaged `--kind ladder`; South Africa moved from 4 to 5 on the ombud's share of complaints that were mobile and internet banking fraud.
 

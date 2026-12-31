@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source found since October 2023 says the register collects beneficial owners.
+***Not found***. No source found shows that half or more of registered firms hold a digital identity or certificate they use with government.

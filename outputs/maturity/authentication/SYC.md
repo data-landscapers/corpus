@@ -10,4 +10,4 @@
 
 ***Also on file***. [SeyID](<https://www.seyid.gov.sc/IDWallet>); [Virtual ID Card](<https://www.seyid.gov.sc/IDWallet>); [Digital Driving License](<https://www.seyid.gov.sc/IDWallet>); [ASP Connect (Konekte Avek ASP)](<https://www.nation.sc/articles/27935/asp-launches-digital-system>); [SeyID portal](<https://www.nation.sc/articles/27935/asp-launches-digital-system>); [CertExpress](<https://idtechwire.com/seychelles-makes-digital-id-mandatory-for-work-permit-holders>).
 
-***Not found***. No figure has been found for how many people use SeyID to prove who they are online. No state source says the SeyID wallet's National ID card is accepted as proof of identity.
+***Not found***. No source found shows that half or more of the government's online services check the user through the national authentication service.

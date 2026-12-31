@@ -3,14 +3,14 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "5",
+      "stage": "4",
       "standing": "in-force",
       "reach": "applied",
       "cap": "",
       "flags": "",
       "stage_sources": "NER-006;NER-009;NER-008;NER-004",
-      "gaps": "",
-      "note": "Ordinance 2026-01 is in force, decree 2026-048 creates the National Statistics Council under it, and the council members were installed on 29 December 2026. All four questions are yes, so 5.",
+      "gaps": "No source found shows that the law has been used repeatedly in the past three years by acts that make no rule: four or more dated appointments, meetings, standards, survey approvals or penalties under it, or an official count.",
+      "note": "Ordinance 2026-01 is in force, decree 2026-048 creates the National Statistics Council under it, and the council members were installed on 29 December 2026. All four questions are yes, so 5. On the stage 5 standard (R210) this is 4: One act found: the National Statistics Council installed on 29 December 2026 after several years without activity.",
       "as_at": "2026-12-31"
     }
   ]

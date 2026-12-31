@@ -9,10 +9,10 @@
       "survey": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "MUS-002;MUS-008;MUS-003",
+      "stage_sources": "MUS-003;MUS-007;MUS-008;MUS-002;MUS-004",
       "gaps": "",
-      "note": "Table reports of the 2022 census are published, and Statistics Mauritius published 2026 estimates from its household survey. Every step is met, so 5.",
-      "as_at": "2026-12-30"
+      "note": "Stage 5 standard (R210): 2022 census tables published; continuous household survey results published 2026. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

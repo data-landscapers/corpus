@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source found says how many pupils hold the digital identifier. None counts the records drawn from the civil status register.
+***Not found***. No source found shows that the system holds individual records for 90 per cent or more of the country's school pupils.

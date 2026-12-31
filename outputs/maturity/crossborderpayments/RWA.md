@@ -10,4 +10,4 @@
 
 ***Also on file***. [Licence Passporting Framework](<https://www.graphic.com.gh/news/general-news/ghana-news-ghana-rwanda-nigeria-test-new-cross-border-digital-payment-systems.html>); [SWIFT](<https://www.ktpress.rw/2026/09/bank-of-kigali-joins-chinas-cross-border-payments-system-first-in-this-region/>); [eKash](<https://african.business/2026/07/innov-africa-deals/rwanda-unifies-digital-payments-with-national-launch-of-ekash>); [Airtel Money](<https://www.connectingafrica.com/mobile-money/airtel-money-pawapay-enable-remittances-for-seven-african-countries>); [RSwitch](<https://www.eac.int/eadrip-news-updates/eardip-press-releases/3558-eac-intensifies-efforts-towards-a-regional-instant-payment-network-as-rwanda-and-tanzania-deepen-development-of-cross-border-payment-integration-framework>).
 
-***Not found***. No source found since October 2023 gives a figure for cross-border digital payments.
+***Not found***. No source found shows that half or more of the country's banks send payments through a system linking African states, and a year's volume or value is published.

@@ -8,4 +8,4 @@
 
 ***Also on file***. [OneWeb](<https://techafricanews.com/2026/04/24/mtn-cote-divoire-partners-eutelsat-to-boost-broadband-coverage-with-konnect-satellite-capacity/>); [Starlink](<https://technomag.co.zw/starlinks-african-expansion-availability-costs-and-performance/>); [Eutelsat OneWeb](<https://techcabal.com/2026/06/26/how-starlinks-growth-is-changing-africa-telcos-playbook/>); [SNDI government VSAT WAN](<https://marcopolis.net/overview-of-sndi-it-development-company-in-cote-d-ivoire.htm>); [Amazon Kuiper](<https://watra.org/wp-content/uploads/2026/05/EN_WG_ID_WG2-Final-Report.pdf>); [Yam-Sat CI 01](<https://www.connectingafrica.com/connectivity/algeria-launches-second-satellite-in-2026>).
 
-***Not found***. No source found gives a subscriber count for satellite broadband published by the regulator in the last three years.
+***Not found***. No source found shows that the regulator's figures show satellite broadband subscribers in half or more of the country's regions or provinces.

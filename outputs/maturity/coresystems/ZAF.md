@@ -10,8 +10,8 @@
 
 **Renewal.** In June 2025 the Accountant-General reported that [BAS, re-implemented as version 6 with version 6 of the standard chart of accounts, was running in all 162 departments](<https://archive.treasury.gov.za/legislation/pfma/circulars/Circular%202B%20of%202025%2026%20Post%20Implementation%20Update%20BAS%20V6%20Circular_Update_June2025.pdf>).
 
-**A map of the systems.** No source found says the government has published an enterprise architecture or an inventory of its systems. The nearest fact is [the Accountant-General's June 2025 circular on BAS version 6 in all 162 departments](<https://archive.treasury.gov.za/legislation/pfma/circulars/Circular%202B%20of%202025%2026%20Post%20Implementation%20Update%20BAS%20V6%20Circular_Update_June2025.pdf>).
+**A map of the systems.** No published enterprise architecture has been found. No inventory of systems has been found either. The nearest fact is [the Accountant-General's June 2025 circular on BAS version 6 in all 162 departments](<https://archive.treasury.gov.za/legislation/pfma/circulars/Circular%202B%20of%202025%2026%20Post%20Implementation%20Update%20BAS%20V6%20Circular_Update_June2025.pdf>).
 
 ***Also on file***. [Home Affairs revenue administration system](<https://www.itweb.co.za/article/top-ict-tenders-home-affairs-expands-revenue-admin-tender/dgp45MaBlAbqX9l8>); [SITA government network](<https://applesandoranges.co.za/news/south-africa-government-sites-slow-internet-copper-497bc9/>); [SafetyWeb Banking System](<https://www.itweb.co.za/article/top-ict-tenders-inmates-to-get-telecoms-upgrade/KzQenvjyx98qZd2r>); [Inmate communication system (tender)](<https://www.itweb.co.za/article/top-ict-tenders-inmates-to-get-telecoms-upgrade/KzQenvjyx98qZd2r>); [National Population Register](<https://pmg.org.za/committee-question/39871/>); [HANIS](<https://pmg.org.za/committee-question/39871/>).
 
-***Not found***. No source found says the government has published an enterprise architecture or an inventory of its systems.
+***Not found***. No source found shows that half or more of public bodies run both their finances and their payroll on the government's core systems.

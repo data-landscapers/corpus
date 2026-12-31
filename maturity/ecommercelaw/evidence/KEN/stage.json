@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "4",
+      "stage": "5",
       "standing": "in-force",
       "reach": "rules",
       "cap": "",
       "flags": "",
-      "stage_sources": "KEN-005;KEN-002;KEN-004",
-      "gaps": "No source found dates an accreditation, licence, registration or penalty under the law in the last three years.",
-      "note": "Counted from the four questions by study-ladder-ecommercelaw.py.",
-      "as_at": "2026-10-13"
+      "stage_sources": "KEN-009;KEN-008",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): The regulator's June 2026 register lists 13 certification providers, six accredited; four named licensees were already reported in March 2024. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

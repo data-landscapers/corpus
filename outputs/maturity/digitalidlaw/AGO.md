@@ -8,4 +8,4 @@
 
 ***Also on file***. [Bilhete de Identidade de Cidadão Nacional](<https://lex.ao/docs/assembleia-nacional/2021/lei-n-o-3-21-de-25-de-janeiro/>); [Plataforma de Gestão Integrada da Identificação Civil e Criminal](<https://novojornal.co.ao/sociedade/detalhe/chineses-apoiam-angola-na-emissao-de-bi-e-registo-de-nascimento-11757.html>).
 
-***Not found***. No regulation or decree applying the law has been found from the last three years. No rule made under it requires others to check identity against the system.
+***Not found***. No source found shows that the law has been applied repeatedly in the past three years, four or more cases or an official count, and one case at least recognises an identity issued by another African state.

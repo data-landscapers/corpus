@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "feedback",
-      "stage": "5",
+      "stage": "4",
       "channel": "inservice",
       "reach": "wide",
       "results": "published",
       "cap": "",
       "flags": "",
       "stage_sources": "MAR-003;MAR-006",
-      "gaps": "",
-      "note": "Chikaya.ma's 2025 statistics give the share of complaints processed, the average processing time and satisfaction, a yes to question 4. It links 38 departments and 1,590 local authorities.",
-      "as_at": "2026-11-04"
+      "gaps": "No source found shows that half or more of the complaints received through the national channel are resolved.",
+      "note": "Chikaya.ma's 2025 statistics give the share of complaints processed, the average processing time and satisfaction, a yes to question 4. It links 38 departments and 1,590 local authorities. On the stage 5 standard (R210) this is 4: Chikaya 2025: 66.14% processed (traitees), not stated as resolved; over 14,000 reopened.",
+      "as_at": "2026-12-31"
     }
   ]
 }

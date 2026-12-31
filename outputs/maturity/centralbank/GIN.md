@@ -10,4 +10,4 @@
 
 ***Also on file***. [WARDIP](<https://www.bcrg.gn/projets-de-reformes-en-cours-a-travers-la-dsmp/>); [RTGS](<https://www.bcrg.gn/projets-de-reformes-en-cours-a-travers-la-dsmp/>); [PAPSS](<https://www.bcrg.gn/projets-de-reformes-en-cours-a-travers-la-dsmp/>); [national switch (GuiM)](<https://www.bcrg.gn/projets-de-reformes-en-cours-a-travers-la-dsmp/>); [NimbaPay](<https://www.itnewsafrica.com/2026/07/guinea-launches-nimbapay-opening-a-new-era-of-instant-and-inclusive-digital-payments/>); [Orange Money Pro](<https://mediaguinee.com/2026/07/paiements-digitaux-ofmg-la-cciag-et-la-bcrg-engagent-une-demarche-pour-encourager-les-transactions-electroniques-en-guinee/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the licensed payment providers that are not banks connect to the national payment system on the same terms as banks.

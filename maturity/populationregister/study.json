@@ -56,9 +56,9 @@
     "A population register is being built, procured or provided for in a new law.",
     "A population register, or a national ID register serving as one, is in service.",
     "Births or deaths registered are entered in the population register.",
-    "Other registers or services take people's records from the population register."
+    "The population register holds 90 per cent or more of the population, and other registers take people's records from it."
    ],
-   "criteria_of": "431274abb7a8"
+   "criteria_of": "59ea1889d015"
   }
  ],
  "classes": [
@@ -114,7 +114,7 @@
   "counter": "first",
   "sub": "population",
   "gaps": {
-   "4": "No source found since October 2023 says other systems take records from the population register.",
+   "4": "No source found shows that the population register holds 90 per cent or more of the population, and other registers take people's records from it.",
    "3": "No source found since October 2023 says births or deaths are entered in the population register.",
    "2": "No source found since October 2023 says: is a population register in service.",
    "1": "No source found since October 2023 says: is a population register under way.",

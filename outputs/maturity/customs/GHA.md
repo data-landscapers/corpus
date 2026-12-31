@@ -10,4 +10,4 @@
 
 ***Also on file***. [Integrated Tax Administration System (ITAS)](<https://www.myjoyonline.com/understanding-ghanas-new-integrated-tax-administration-system-itas/>).
 
-***Not found***. None found.
+***Not found***. No source found shows that half or more of import and export declarations or permits go through the single window.

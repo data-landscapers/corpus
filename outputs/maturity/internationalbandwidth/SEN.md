@@ -8,4 +8,4 @@
 
 ***Also on file***. [Via Africa](<https://techcabal.com/2026/05/23/orange-backed-subsea-cable-to-connect-nigeria-19-other-countries/>); [SHARE](<https://watra.org/wp-content/uploads/2026/05/EN_WG_ID_Recommendations-on-Submarine-Cable-Resilience-in-West-Africa.pdf>); [Kidira-Diboli Mali-Senegal backbone link](<https://www.agenceecofin.com/actualites-numerique/0810-142240-le-mali-ouvre-une-nouvelle-route-vers-l-internet-mondial-par-le-senegal>); [EllaLink](<https://web.archive.org/web/20250916033341/https://www.senegalnumeriquesa.sn/en/projets/smart-s%C3%A9n%C3%A9gal>); [2Africa](<https://techtrends.africa/africas-data-centre-boom/>); [Equiano](<https://techtrends.africa/africas-data-centre-boom/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that two independent routes are in service, and half or more of the country's internet providers buy capacity on them on open-access or regulated wholesale terms.

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "electoral",
-      "stage": "5",
+      "stage": "4",
       "roll": "inservice",
       "checked": "open",
       "linked": "linked",
       "cap": "",
       "flags": "",
       "stage_sources": "SYC-004;SYC-003;SYC-002",
-      "gaps": "",
-      "note": "Reassessed 2026-11-13 under ruling 114, each rung on its own row: the Online Voter Registration platform from July 2025 (SYC-004) answers question 2, checks online, by SMS or at centres (SYC-003, SYC-001) answer 3. The monthly removal of the dead on the civil status list (SYC-002) answers 4.",
-      "as_at": "2026-11-13"
+      "gaps": "No source found shows that the voters' roll holds 90 per cent or more of the people of voting age.",
+      "note": "Reassessed 2026-11-13 under ruling 114, each rung on its own row: the Online Voter Registration platform from July 2025 (SYC-004) answers question 2, checks online, by SMS or at centres (SYC-003, SYC-001) answer 3. The monthly removal of the dead on the civil status list (SYC-002) answers 4. On the stage 5 standard (R210) this is 4: AU-COMESA mission quoting the Electoral Commission: 77,045 registered.",
+      "as_at": "2026-12-31"
     }
   ]
 }

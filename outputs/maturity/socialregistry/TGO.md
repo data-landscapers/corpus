@@ -10,4 +10,4 @@
 
 ***Also on file***. [Central National Biometric Identification Database](<https://anid.gouv.tg/en/about-us/>).
 
-***Not found***. No source found names the programmes that draw on the RSPM. None says benefits are paid digitally.
+***Not found***. No source found shows that the registry holds half or more of the households living in poverty, and is linked to the national ID.

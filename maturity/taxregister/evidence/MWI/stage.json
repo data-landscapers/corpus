@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "MWI-003;MWI-004",
-      "gaps": "No source found since October 2023 says the taxpayer number is tied to the national ID.",
+      "gaps": "No source found shows that half or more of active taxpayer numbers are the national ID number or have been checked against it.",
       "note": "From 1 December 2025 customs checks tax clearance certificates against the taxpayer number (MWI-004), one number for both. The national ID requirement (MWI-002) dates from 2019, so not 5.",
       "as_at": "2026-12-19"
     }

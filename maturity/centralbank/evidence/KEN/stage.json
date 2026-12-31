@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "centralbank",
-      "stage": "5",
+      "stage": "4",
       "mandate": "licensing",
       "switch": "overseen",
       "regional": "live",
       "cap": "",
       "flags": "",
       "stage_sources": "KEN-005;KEN-004;KEN-009",
-      "gaps": "",
-      "note": "The CBK licenses payment service providers and regulates Kenswitch, a domestic switch. PAPSS's June 2026 coverage sheet lists Kenya among countries with live send-and-receive participants, beside KCB and Equity connected and PesaLink receiving inbound payments: stage 5.",
-      "as_at": "2026-11-29"
+      "gaps": "No source found shows that half or more of the licensed payment providers that are not banks connect to the national payment system on the same terms as banks.",
+      "note": "The CBK licenses payment service providers and regulates Kenswitch, a domestic switch. PAPSS's June 2026 coverage sheet lists Kenya among countries with live send-and-receive participants, beside KCB and Equity connected and PesaLink receiving inbound payments: stage 5. On the stage 5 standard (R210) this is 4: UNCDF: non-banks cannot hold a CBK settlement account and settle through a bank (data to Nov 2023). PesaLink admits non-banks directly; no count of licensed non-bank providers connected on bank terms.",
+      "as_at": "2026-12-31"
     }
   ]
 }

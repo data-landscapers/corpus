@@ -12,4 +12,4 @@
 
 ***Also on file***. [Personal Data Protection Commission (PDPC)](<https://www.therespondents.co.tz/2026/10/pdpc-bolsters-safeguards-as-personal.html>). [Personal Data Protection Act, Chapter 44](<https://www.pdpc.go.tz/core/en/minister-kairuki-issues-final-three-month-ultimatum-on-personal-data-registration2026-02-02-133701/>). [Personal Data Protection (Collection and Processing) Regulations, GN 449C of 2023](<https://www.clydeco.com/en/insights/2026/02/notification-obligations-arising-from-personal-dat>).
 
-***Not found***. No sanction is named in the 2026 registration and inspection reports.
+***Not found***. No source found shows that half or more of the organisations the law requires to register or notify have done so, on the authority's own count.

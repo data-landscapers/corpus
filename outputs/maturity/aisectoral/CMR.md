@@ -10,4 +10,4 @@
 
 ***Also on file***. [AI-generated lesson simulations](<https://www.digitalbusiness.africa/e-education-cameroun-le-minesec-valide-la-simulation-ia-avantages-et-limites/>), presented by the secondary-education ministry in August 2026; [AI Doctor](<https://www.cnps.cm/fr/post/visite-medicale-preventive-la-cnps-deploie-le-dispositif-ai-doctor.html>).
 
-***Not found***. No source found reports measured results of a sectoral AI system in service.
+***Not found***. No source found shows that AI tools are in routine use in three or more of the African Union's four core sectors (agriculture, education, health, climate), with a figure for the use in each.

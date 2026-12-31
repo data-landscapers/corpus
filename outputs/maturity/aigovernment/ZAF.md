@@ -10,4 +10,4 @@
 
 ***Also on file***. [City Power prepaid purchase monitoring platform (tender)](<https://www.itweb.co.za/article/city-powers-electricity-theft-crackdown-faces-data-problem/GxwQDq1DLoZMlPVo>).
 
-***Not found***. No source found reports rules or a register for the government's own use of AI.
+***Not found***. No source found shows that half or more of ministries have an AI system in service.

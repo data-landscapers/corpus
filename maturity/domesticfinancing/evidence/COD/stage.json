@@ -8,10 +8,10 @@
       "commitment": "acted",
       "cap": "",
       "flags": "",
-      "stage_sources": "COD-012;COD-020;COD-004",
-      "gaps": "All four questions are answered.",
-      "note": "Counted from the four questions by study-ladder-domesticfinancing.py.",
-      "as_at": "2026-11-01"
+      "stage_sources": "COD-006;COD-008;COD-002;COD-005;COD-026;COD-029;COD-012",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): Both digital ministries together rose in 2026; universal service fund collecting and paying; digital ministry paid 51.7% of its 2025 credit. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

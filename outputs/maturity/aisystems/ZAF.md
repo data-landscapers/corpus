@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source found says how many of the CHPC's users run on its GPU nodes.
+***Not found***. No source found shows that half or more of the country's public universities or research institutes use its national AI computing, models or datasets.

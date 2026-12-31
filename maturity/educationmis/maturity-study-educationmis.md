@@ -43,7 +43,7 @@ Asked in order. Each is answered with a date and a link.
 | 2 Under way | Yes to 1 |
 | 3 School census | Yes to 2 |
 | 4 Learner records | Yes to 3 |
-| 5 Linked | Yes to 4 |
+| 5 Mature | The system holds individual records for 90 per cent or more of the country's school pupils. *(R210)* |
 
 **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114; method §3.3)*. `study.json` holds this as three aspects: `system` (`inservice`, `underway`, `none`) for stage 1 and questions 1 and 2, `learners` (`individual`) for 3 and `linked` (`linked`) for 4.
 

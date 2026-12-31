@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "policy",
-      "stage": "5",
+      "stage": "4",
       "standing": "adopted",
       "use": "published",
       "cap": "",
       "flags": "",
       "stage_sources": "TUN-002;TUN-008;TUN-009",
-      "gaps": "The national strategy for data governance and opening written under the decree was still a draft in March 2026.",
-      "note": "Decree 2021-3 is adopted, the new national portal built to its specifications opened in March 2023, and it carried datasets from 23 producers in April 2024, so all four questions are answered.",
-      "as_at": "2026-10-23"
+      "gaps": "No source found shows that half or more of ministries have released data under the policy.",
+      "note": "Decree 2021-3 is adopted, the new national portal built to its specifications opened in March 2023, and it carried datasets from 23 producers in April 2024, so all four questions are answered. On the stage 5 standard (R210) this is 4: Portal shows 197 public producers and categories with no data (finance, justice, technology, foreign affairs, state property, women) but no count of ministries.",
+      "as_at": "2026-12-31"
     }
   ]
 }

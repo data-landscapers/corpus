@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "ZWE-007;ZWE-005;ZWE-014",
-      "gaps": "No source found shows statistics from three administrative sources, each published twice in the last three years.",
+      "gaps": "No source found shows that half or more of the administrative sources named in the national statistics strategy yield statistics published every year.",
       "note": "Quarterly transport reports and quarterly crime reports from police records are each listed more than once since late 2023: two sources shown twice. The vital statistics report is one edition, so not 5.",
       "as_at": "2026-11-28"
     }

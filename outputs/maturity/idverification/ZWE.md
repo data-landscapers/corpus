@@ -10,4 +10,4 @@
 
 ***Also on file***. [Collateral Registry System](<https://collateralregistry.rbz.co.zw/docs/CRS%20Public%20User%20Manual.pdf>).
 
-***Not found***. Nothing found gives a figure for checks made against the Civil Registry, or counts the services relying on it.
+***Not found***. No source found shows that half or more of the ministries, or of the banks, check people against the national ID, and the checks are counted.

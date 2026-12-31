@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "GHA-008;GHA-007;GHA-002",
-      "gaps": "No source found says LEAP or another programme drawing on the registry pays benefits digitally. No count of records carrying a Ghana Card number.",
+      "gaps": "No source found shows that the registry holds half or more of the households living in poverty, and is linked to the national ID.",
       "note": "Rebuild: the registry collects the Ghana Card number and links with NIA (GHA-008), and LEAP, NHIS and school feeding select from it (GHA-007), so 4; no payment fact, so not 5, though the shared counter reads 5.",
       "as_at": "2026-11-13"
     }

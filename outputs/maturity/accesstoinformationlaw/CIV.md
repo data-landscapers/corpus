@@ -8,4 +8,4 @@
 
 ***Also on file***. [Référentiel national des documents publics](<https://www.fratmat.info/article/2644667/culture/acces-a-linformation-et-aux-documents-publics-la-caidp-engage-le-chantier-du-referentiel-des-documents-publics>); [ACCESS CAIDP](<https://www.fratmat.info/article/2635603/culture/access-caidp-un-tournant-pour-la-transparence-et-lacces-a-linformation-en-cote-divoire>); [caidp.ci portal](<https://www.fratmat.info/article/2635603/culture/access-caidp-un-tournant-pour-la-transparence-et-lacces-a-linformation-en-cote-divoire>); [Access A+](<https://www.fratmat.info/article/2635603/culture/access-caidp-un-tournant-pour-la-transparence-et-lacces-a-linformation-en-cote-divoire>); [ACCESS-RI](<https://www.fratmat.info/article/2635603/culture/access-caidp-un-tournant-pour-la-transparence-et-lacces-a-linformation-en-cote-divoire>).
 
-***Not found***. Nothing on the four questions.
+***Not found***. No source found gives four or more dated decisions under the law in the past three years, or an official count of requests or complaints decided.

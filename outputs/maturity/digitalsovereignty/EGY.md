@@ -10,4 +10,4 @@
 
 ***Also on file***. [Cloud First Policy](<https://digitalpolicyalert.org/change/12346-data-localisation-requirement-in-cloud-first-policy-2024>); [Digital Egypt](<https://www.technotime.net/17658>); [Government Data and Cloud Computing Center (P1)](<https://www.sis.gov.eg/Story/192611/President-El-Sisi-Witnesses-Inauguration-of-Government-Data,-Cloud-Computing-Center?lang=en-us>).
 
-***Not found***. No source found since October 2023 says a government contract carries terms on data jurisdiction, portability or exit.
+***Not found***. No source found shows that half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are hosted in the country, under terms that let the state move its data or change supplier.

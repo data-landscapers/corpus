@@ -12,4 +12,4 @@
 
 ***Also on file***. [Code du numérique](<https://techafricanews.com/2026/03/17/drc-launches-data-protection-officers-network-to-strengthen-digital-governance/>), [Autorité de protection des données](<https://are.gouv.cd/wp-content/uploads/2023/05/04042023-ORDONNANCE-LOI-23-010-DU-13-MARS-PORTANT-CODE-DU-NUMERIQUE_compressed.pdf>) and [ARPTIC](<https://droitnumerique.cd/arptic-arptc-investie-des-missions-de-lautorite-de-protection-des-donnees-en-rd-congo/>).
 
-***Not found***. No ruling by the ARPTC or the authority against a named organisation.
+***Not found***. No source found shows that half or more of the organisations the law requires to register or notify have done so, on the authority's own count.

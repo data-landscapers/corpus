@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "emis",
-      "stage": "4",
+      "stage": "5",
       "system": "inservice",
       "learners": "individual",
       "linked": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZAF-002",
-      "gaps": "No source found since October 2023 says learner records are linked to the national ID or another government system.",
-      "note": "Reassessed in the rebuild: in January 2026 the minister said LURITS holds individual records with ID numbers for about 10.3 million learners. Linking records across years is not a link to another system, so not 5.",
-      "as_at": "2026-11-02"
+      "stage_sources": "ZAF-004;ZAF-007;ZAF-005",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): LURITS held learner-level records for 13,596,869 learners in 2025; 99.9% of functional ordinary schools had uploaded in 2024, and DataFirst confirms national coverage. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

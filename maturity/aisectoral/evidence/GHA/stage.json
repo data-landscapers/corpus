@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "sectorai",
-      "stage": "5",
+      "stage": "4",
       "use": "inservice",
       "sectors": "several",
       "results": "reported",
       "cap": "",
       "flags": "",
       "stage_sources": "GHA-005;GHA-004;GHA-002;GHA-009",
-      "gaps": "",
-      "note": "Customs' Publican tool (GHA-003, GHA-004), the revenue authority's tax analytics (GHA-002) and maternal-health PROMPTS (GHA-009) put AI in service in three sectors, read across sources (ruling 170), and Publican's clearances are measured (GHA-005). Every rung is met, so 5.",
-      "as_at": "2026-12-05"
+      "gaps": "No source found shows that AI tools are in routine use in three or more of the African Union's four core sectors (agriculture, education, health, climate), with a figure for the use in each.",
+      "note": "Customs' Publican tool (GHA-003, GHA-004), the revenue authority's tax analytics (GHA-002) and maternal-health PROMPTS (GHA-009) put AI in service in three sectors, read across sources (ruling 170), and Publican's clearances are measured (GHA-005). Every rung is met, so 5. On the stage 5 standard (R210) this is 4: Education figure only; no use figure found for agriculture (target only), health or climate.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "emis",
-      "stage": "5",
+      "stage": "4",
       "system": "inservice",
       "learners": "individual",
       "linked": "linked",
       "cap": "",
       "flags": "",
       "stage_sources": "SWZ-004",
-      "gaps": "",
-      "note": "Reassessed in the rebuild: the DHIS2 page (2024) says aggregate and individual EMIS data are connected to national identity, and the PIN-driven EMIS covered all 976 schools from March 2024. Stage 5 stands.",
-      "as_at": "2026-11-02"
+      "gaps": "No source found shows that the system holds individual records for 90 per cent or more of the country's school pupils.",
+      "note": "Reassessed in the rebuild: the DHIS2 page (2024) says aggregate and individual EMIS data are connected to national identity, and the PIN-driven EMIS covered all 976 schools from March 2024. Stage 5 stands. On the stage 5 standard (R210) this is 4: Search result of the 2024/25 ministry report gives about 400,000 learner and teacher records while the individual app was still rolling out; no share of pupils.",
+      "as_at": "2026-12-31"
     }
   ]
 }

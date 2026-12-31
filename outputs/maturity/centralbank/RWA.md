@@ -10,4 +10,4 @@
 
 ***Also on file***. [RSwitch](<https://techreviewafrica.com/news/6973/rwanda-and-tanzania-advance-cybersecurity-framework-for-regional-instant-payments>); [eKash](<https://african.business/2026/07/innov-africa-deals/rwanda-unifies-digital-payments-with-national-launch-of-ekash>); [Licence Passporting Framework](<https://www.graphic.com.gh/news/general-news/ghana-news-ghana-rwanda-nigeria-test-new-cross-border-digital-payment-systems.html>); [e-Kash](<https://umunota.com/en/saccos-join-rwandas-e-kash-payment-system/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the licensed payment providers that are not banks connect to the national payment system on the same terms as banks.

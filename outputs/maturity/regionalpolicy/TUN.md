@@ -8,4 +8,4 @@
 
 ***Also on file***. [Tunisia-India digital cooperation (capacity building, AI projects)](<https://www.avant-premiere.com.tn/en/2026/01/30/tunisia-explores-digital-cooperation-with-india-and-sweden/>); [Tunisia-Sweden digital cooperation (startups, digital infrastructure, joint events)](<https://www.avant-premiere.com.tn/en/2026/01/30/tunisia-explores-digital-cooperation-with-india-and-sweden/>).
 
-***Not found***. No source from the last three years gives figures of use or a decision of a joint body. None reviews what an agreement has delivered.
+***Not found***. No source found shows that half or more of the digital measures the country has agreed in its region are in force there, on the regional body's own count or an independent review.

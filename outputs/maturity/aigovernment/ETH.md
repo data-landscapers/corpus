@@ -10,4 +10,4 @@
 
 ***Also on file***. [AI-enriched integrated digital civil registration and resident services system](<https://www.ebc.et/english/Home/NewsDetails?NewsId=3422>); [AI-powered Passenger Risk Management System](<https://addisfortune.news/revenue-customs-launch-eight-new-tech-systems>).
 
-***Not found***. No source found reports rules or a register for the government's own use of AI.
+***Not found***. No source found shows that half or more of ministries have an AI system in service.

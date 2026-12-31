@@ -14,7 +14,7 @@ The African Union's Digital Transformation Strategy asks for an electronic busin
 | 2 Under way | Yes to 1 |
 | 3 Online | Yes to 2 |
 | 4 Shared number | Yes to 3 |
-| 5 Beneficial owners | Yes to 4 |
+| 5 Mature | Half or more of registered firms hold a digital identity or certificate they use with government. *(R210)* |
 
 ## Countries by stage
 

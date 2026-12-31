@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "cooperation",
-      "stage": "5",
+      "stage": "4",
       "part": "active",
       "effect": "in-use",
       "cap": "",
       "flags": "",
       "stage_sources": "BEN-027;BEN-029;BEN-025",
-      "gaps": "No figures of roaming traffic are published; the March 2025 review measured call success only.",
-      "note": "A consumer associations' review of March 2025 reports what free roaming with Togo and Ghana delivered in Benin, a review in use inside three years. The December 2025 roaming memorandum with Senegal is the active part.",
-      "as_at": "2026-11-28"
+      "gaps": "No source found shows that half or more of the digital measures the country has agreed in its region are in force there, on the regional body's own count or an independent review.",
+      "note": "A consumer associations' review of March 2025 reports what free roaming with Togo and Ghana delivered in Benin, a review in use inside three years. The December 2025 roaming memorandum with Senegal is the active part. On the stage 5 standard (R210) this is 4: Covers all community reforms, not digital measures alone.",
+      "as_at": "2026-12-31"
     }
   ]
 }

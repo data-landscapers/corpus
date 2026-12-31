@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "eservices",
-      "stage": "5",
+      "stage": "4",
       "services": "inservice",
       "gateway": "single",
       "usage": "published",
       "cap": "",
       "flags": "",
       "stage_sources": "SDN-010;SDN-011;SDN-012",
-      "gaps": "",
-      "note": "The Baldna portal carries 141 services of more than 48 government bodies and signs users in with the national number or the Sudapass digital ID (SDN-010, SDN-011), which answers question 4 on its own evidence. The portal publishes 265,785 completed transactions (SDN-012), which meets stage 5.",
-      "as_at": "2026-11-12"
+      "gaps": "No source found shows that half or more of government services can be completed through one national portal, and its use is reported.",
+      "note": "The Baldna portal carries 141 services of more than 48 government bodies and signs users in with the national number or the Sudapass digital ID (SDN-010, SDN-011), which answers question 4 on its own evidence. The portal publishes 265,785 completed transactions (SDN-012), which meets stage 5. On the stage 5 standard (R210) this is 4: 141 services on Baldna; no total of government services.",
+      "as_at": "2026-12-31"
     }
   ]
 }

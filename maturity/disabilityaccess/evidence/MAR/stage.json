@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "accessibility",
-      "stage": "5",
+      "stage": "4",
       "rule": "inforce",
       "delivered": "delivered",
       "audit": "published",
       "cap": "",
       "flags": "",
       "stage_sources": "MAR-003",
-      "gaps": "",
-      "note": "Restaged by hand 2026-11-10 (housekeeping 57): HACA's decision 50-26 of June 2026 requires accessible election programmes (MAR-006), the relaunched Idarati portal was redesigned for accessibility (MAR-007), and the March 2026 diagnostic (MAR-003) gives audit results.",
-      "as_at": "2026-11-10"
+      "gaps": "No source found shows that an audit or survey finds half or more of public websites or digital services accessible to persons with disabilities.",
+      "note": "Restaged by hand 2026-11-10 (housekeeping 57): HACA's decision 50-26 of June 2026 requires accessible election programmes (MAR-006), the relaunched Idarati portal was redesigned for accessibility (MAR-007), and the March 2026 diagnostic (MAR-003) gives audit results. On the stage 5 standard (R210) this is 4: Automated audit of five e-government portals: none fully conforms to WCAG 2.0. Small sample, homepages only.",
+      "as_at": "2026-12-31"
     }
   ]
 }

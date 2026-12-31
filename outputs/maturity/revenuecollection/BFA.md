@@ -10,4 +10,4 @@
 
 ***Also on file***. [Facture electronique certifiee (FEC) / SECeF-physique](<https://dgi.bf/wp-content/uploads/2026/01/arrete-portant-Conditions-et-Modalites-demission-de-la-FEC.pdf>); [Arzêka Money](<https://www.wearetech.africa/en/fils-uk/solutions/burkina-faso-launches-digital-payment-platform-to-streamline-government-services>); [SYGMEF](<https://lefaso.net/spip.php?article150547>).
 
-***Not found***. No source found since October 2023 gives a figure for revenue paid electronically.
+***Not found***. No source found shows that half or more of tax and customs revenue is paid electronically.

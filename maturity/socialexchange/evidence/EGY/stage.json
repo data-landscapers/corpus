@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "EGY-003;EGY-004",
-      "gaps": "The registry exchanges data with 27 government databases through the national ID number (2026), but no source names a link to civil registration, health, education or tax records.",
+      "gaps": "No source found shows that half or more of the country's social protection programmes draw on the registry, and it is linked to the national ID.",
       "note": "The TKP registry serves several programmes (2024) and exchanges data through the national ID number (2026). No source names a link to civil registration, health, education or tax, so rung 5 is not met.",
       "as_at": "2026-11-08"
     }

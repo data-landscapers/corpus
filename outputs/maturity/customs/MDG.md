@@ -10,4 +10,4 @@
 
 ***Also on file***. [Maritime Single Window](<https://newsmada.com/2026/08/07/deploiement-de-maritime-single-window-lindonesie-debloque-816-millions-dariary/>); [Safi](<https://newsmada.com/2025/10/07/gestion-fiscale-safi-et-nouvelle-version-de-le-hetra/>).
 
-***Not found***. No source found since October 2023 says customs exchanges data through a system open to its whole regional community.
+***Not found***. No source found shows that half or more of import and export declarations or permits go through the single window.

@@ -8,4 +8,4 @@
 
 ***Also on file***. [ANSADE](<https://ami.mr/fr/archives/300424>).
 
-***Not found***. No source found dates an act done under the law in the last three years. The law's own text is not held.
+***Not found***. No source found shows that the law has been used repeatedly in the past three years by acts that make no rule: four or more dated appointments, meetings, standards, survey approvals or penalties under it, or an official count.

@@ -8,4 +8,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No cross-border use of a shared text other than roaming is reported.
+***Not found***. No source found shows that the shared law has been applied across a border repeatedly in the past three years: four or more cases, or an official count.

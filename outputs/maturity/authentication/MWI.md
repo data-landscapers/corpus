@@ -10,4 +10,4 @@
 
 ***Also on file***. [Biometric SIM registration](<https://www.undp.org/sites/g/files/zskgke326/files/2026-02/undp_idt4m_annual_report_2025_web.pdf>). [Malawi Social Registry (MSR)](<https://www.undp.org/sites/g/files/zskgke326/files/2026-02/undp_idt4m_annual_report_2025_web.pdf>). [Biometric KYC pilots](<https://www.undp.org/sites/g/files/zskgke326/files/2026-02/undp_idt4m_annual_report_2025_web.pdf>). [EMR National ID integration, Karonga](<https://www.undp.org/sites/g/files/zskgke326/files/2026-02/undp_idt4m_annual_report_2025_web.pdf>). [FISP application](<https://www.undp.org/sites/g/files/zskgke326/files/2026-02/undp_idt4m_annual_report_2025_web.pdf>). [Nzika mobile application](<https://www.undp.org/sites/g/files/zskgke326/files/2026-02/undp_idt4m_annual_report_2025_web.pdf>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the government's online services check the user through the national authentication service.

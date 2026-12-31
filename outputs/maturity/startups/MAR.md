@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source found since October 2023 names or counts investments in startups by a public-backed fund.
+***Not found***. No source found shows that half or more of the startups labelled or registered under the act or strategy have received its finance or tax measures.

@@ -1,17 +1,17 @@
 {
- "iso3": "SWZ",
- "cells": [
-  {
-   "sub_indicator": "law",
-   "stage": "5",
-   "standing": "in-force",
-   "use": "regular",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "SWZ-018;SWZ-014",
-   "gaps": "Nothing further is asked of this indicator.",
-   "note": "Counted from the four questions by study-ladder-cybersecuritylaw.py.",
-   "as_at": "2026-12-12"
-  }
- ]
+  "iso3": "SWZ",
+  "cells": [
+    {
+      "sub_indicator": "law",
+      "stage": "5",
+      "standing": "in-force",
+      "use": "regular",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "SWZ-003;SWZ-010;SWZ-018;SWZ-020;SWZ-025;SWZ-029",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): Act in force; five separate fraud and unauthorised access cases since June 2025. Speech and unclear cases ignored. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
+    }
+  ]
 }

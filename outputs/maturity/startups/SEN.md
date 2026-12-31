@@ -10,4 +10,4 @@
 
 ***Also on file***. [Ventures Platform Pan-African Fund II](<https://independent.ng/ebrds-venture-capital-fund-targets-technology-companies-in-nigeria-morocco-others/>).
 
-***Not found***. No source found since October 2023 says a public fund under it has financed startups.
+***Not found***. No source found shows that half or more of the startups labelled or registered under the act or strategy have received its finance or tax measures.

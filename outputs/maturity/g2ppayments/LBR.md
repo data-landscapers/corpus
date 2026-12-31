@@ -10,4 +10,4 @@
 
 ***Also on file***. [instant payment system](<https://www.linkedin.com/posts/africanenda_bringing-every-stakeholder-to-the-table-isnt-activity-7494679350248820736--7a1>).
 
-***Not found***. No source found says government payments are checked against the national ID.
+***Not found***. No source found shows that half or more of government payments to people (transfers, salaries and pensions) are made digitally.

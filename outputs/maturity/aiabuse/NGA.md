@@ -10,4 +10,4 @@
 
 ***Also on file***. [Advisory on the Safe Use of AI Platforms](<https://punchng.com/nitda-warns-nigerians-against-sharing-nin-bvn-others-with-ai-platforms/>); [NDPA 2023](<https://newtelegraphng.com/ethical-problems-in-artificial-intelligence-and-digital-legislation-in-nigeria-3/>).
 
-***Not found***. No source found since October 2023 gives an enforcement or redress decision about a harm from AI.
+***Not found***. No source found shows that people have been protected from harms of AI repeatedly in the past three years: four or more enforcement, audit, penalty or redress decisions, or an official count.

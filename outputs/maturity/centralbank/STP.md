@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source found gives Dobra24's volumes or participants, or says the country is live on PAPSS.
+***Not found***. No source found shows that half or more of the licensed payment providers that are not banks connect to the national payment system on the same terms as banks.

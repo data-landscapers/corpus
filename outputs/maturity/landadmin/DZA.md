@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. Nothing says land or property tax is assessed or paid through Amlak.
+***Not found***. No source found shows that the land system holds half or more of the country's registered parcels, and land tax, duty or rates are assessed or paid from it.

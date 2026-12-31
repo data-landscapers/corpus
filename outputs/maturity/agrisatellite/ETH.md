@@ -10,4 +10,4 @@
 
 ***Also on file***. [National Spatial Data Infrastructure](<https://www.mofed.gov.et/media/filer_public/09/7d/097d0421-91ff-466f-9239-1f735b2f96be/2018_e_c_budget_year_goe_federal_budget_proclamation_part_two.xlsx>).
 
-***Not found***. No source counts farmers, extension workers or districts reached by the bulletin.
+***Not found***. No source found shows that half or more of farmers, or of farming districts, receive advice, alerts or insurance based on the service's satellite data.

@@ -10,4 +10,4 @@
 
 ***Also on file***. [FISP e-Voucher](<https://www.pdu.gov.zm/blog/how-fisp-e-voucher-is-delivering-support-where-it-matters-most>). [SmartCarePro Electronic Health Record System](<https://idtechwire.com/zambia-advances-digital-id-system-with-mosip-training-for-healthcare-integration>). [MOSIP-based eKYC system](<https://idtechwire.com/zambia-advances-digital-id-system-with-mosip-training-for-healthcare-integration>). [Integrated National Registration Information System (INRIS)](<https://www.itweb.co.za/article/from-rails-to-routine/dgp45vaB8nQ7X9l8>). [MOSIP-based digital ID](<https://www.biometricupdate.com/202603/zambia-looking-for-mosip-system-integrator-to-support-digital-id-project>). [Foundational Digital ID and CRVS core modules](<https://www.worldbank.org/en/events/2025/09/09/invitation-to-early-market-engagement-for-digital-zambia-acceleration-project-dzap>).
 
-***Not found***. No source found since October 2023 shows people proving who they are online with a digital ID.
+***Not found***. No source found shows that half or more of the government's online services check the user through the national authentication service.

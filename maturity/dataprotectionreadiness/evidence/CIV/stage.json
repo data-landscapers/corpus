@@ -3,7 +3,7 @@
   "cells": [
     {
       "sub_indicator": "system",
-      "stage": "5",
+      "stage": "4",
       "law": "in-force",
       "treaty": "ratified",
       "authority": "appointed",
@@ -11,9 +11,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "CIV-022;CIV-021;CIV-020;CIV-019;CIV-002;CIV-018",
-      "gaps": "Nothing on the four questions.",
-      "note": "Counted from the four questions by study-ladder-dataprotectionreadiness.py.",
-      "as_at": "2026-12-14"
+      "gaps": "No source found shows that half or more of the organisations the law requires to register or notify have done so, on the authority's own count.",
+      "note": "Counted from the four questions by study-ladder-dataprotectionreadiness.py. On the stage 5 standard (R210) this is 4: ARTCI census of bodies processing personal data announced (https://artci.ci/communique-de-presse-2/); no count of those required to register.",
+      "as_at": "2026-12-31"
     }
   ]
 }

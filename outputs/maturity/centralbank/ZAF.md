@@ -10,4 +10,4 @@
 
 ***Also on file***. [PayShap](<https://www.businessday.co.za/business-times/2026-08-01-no-plans-to-add-non-banks-to-payinc-shareholding-kganyago/>); [MTN MoMo](<https://techcabal.com/2026/09/04/serigne-dioums-mtn-fintech-vision-goes-beyond-mobile-money/>); [Payments Ecosystem Modernisation programme](<https://www.treasury.gov.za/comm_media/press/2026/Operation%20Vulindlela%20Progress%20Report%20Q1%20-%202026.pdf>); [QR+](<https://www.bizcommunity.com/article/massive-payment-change-sarbs-qr-could-simplify-checkout-nationwide-620801a>); [SADC-RTGS](<https://www.resbank.co.za/en/home/what-we-do/payments-and-settlements/regulation>); [TCIB](<https://www.resbank.co.za/en/home/publications/publication-detail-pages/speeches/speeches-by-governors/2026/kganyago-payments-conference>).
 
-***Not found***. No source found since October 2023 says the country is live on PAPSS.
+***Not found***. No source found shows that half or more of the licensed payment providers that are not banks connect to the national payment system on the same terms as banks.

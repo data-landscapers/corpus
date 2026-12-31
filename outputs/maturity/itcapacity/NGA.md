@@ -12,4 +12,4 @@
 
 ***Also on file***. [Nigerian Digital Exchange](<https://von.gov.ng/nigeria-unveils-unified-government-service-platform/>); [Smart Police Station](<https://von.gov.ng/galaxy-backbone-nptf-launch-smart-police-station/>); [GxCP cloud](<https://techafricanews.com/2026/05/05/gbb-partners-ondi-to-deliver-subsidised-sovereign-cloud-services-for-nigerian-startups/>); [NSSC data centre](<https://galaxybackbone.com.ng/galaxy-backbone-limited-national-shared-service-dc1-ph1-abuja-achieves-uptime-institute-tier-iii-certification-of-constructed-facility/>); [NICTIB backbone](<https://digitalpower.huawei.com/en/cases/data-center-facility/nigeria-dual-certified-data-center>); [Kano data centre](<https://digitalpower.huawei.com/en/cases/data-center-facility/nigeria-dual-certified-data-center>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are built, run or maintained by the government's own staff.

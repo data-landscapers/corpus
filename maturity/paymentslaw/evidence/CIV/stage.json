@@ -1,16 +1,17 @@
 {
- "iso3": "CIV",
- "cells": [
-  {
-   "sub_indicator": "law",
-   "stage": "5",
-   "standing": "in-force",
-   "reach": "connect",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "CIV-008;CIV-010;CIV-002;CIV-019",
-   "gaps": "Nothing on the four questions.",
-   "note": "Counted from the four questions by study-ladder-paymentslaw.py."
-  }
- ]
+  "iso3": "CIV",
+  "cells": [
+    {
+      "sub_indicator": "law",
+      "stage": "5",
+      "standing": "in-force",
+      "reach": "connect",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "CIV-004;CIV-022;CIV-012",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): The BCEAO list names ten payment institutions licensed in the country, all since May 2025 under the 2024 instruction. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
+    }
+  ]
 }

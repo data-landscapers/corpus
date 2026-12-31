@@ -10,4 +10,4 @@
 
 ***Also on file***. [KomorPay (ATS)](<https://banque-comores.km/uploads/BCC-livret(3).pdf>); [Komor Switch](<https://banque-comores.km/uploads/BCC-livret(3).pdf>); [Mali Ya Wakazi](<https://banque-comores.km/uploads/BCC-livret(3).pdf>); [ATS+ (Automated Transfer System Plus)](<https://documents1.worldbank.org/curated/en/099032326091520607/pdf/BOSIB-cd362a8b-2323-4f0d-8e18-4073ca0c5ea8.pdf>).
 
-***Not found***. No source found since October 2023 says the country is live on PAPSS.
+***Not found***. No source found shows that half or more of the licensed payment providers that are not banks connect to the national payment system on the same terms as banks.

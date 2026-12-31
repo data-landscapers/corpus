@@ -12,4 +12,4 @@
 
 ***Also on file***. [Data Protection Act No. 18 of 2024](<https://www.mmegi.bw/news/govt-e-payslip-fails-data-protection-compliance-test/news>). [Information and Data Protection Commission](<https://www.mmegi.bw/news/govt-e-payslip-fails-data-protection-compliance-test/news>). [Data Protection Act No. 32 of 2018](<https://www.techhiveadvisory.africa/insights/understanding-botswanas-new-data-protection-act-key-updates-and-changes>), repealed and never in force. [Data Protection Act (Commencement Date) Order, 2021](<https://www.dataguidance.com/sites/default/files/government_gazette_15th_october_2021.pdf>).
 
-***Not found***. Nothing further on the four questions is held.
+***Not found***. No source found shows that half or more of the organisations the law requires to register or notify have done so, on the authority's own count.

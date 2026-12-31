@@ -44,7 +44,7 @@ Asked in order. Each is answered with a date and a link.
 | 2 Under way | Yes to 1 |
 | 3 In service | Yes to 2 |
 | 4 Several programmes or linked | Yes to 3, or yes to 4 |
-| 5 Linked and paying | Yes to 4 and yes to 5 |
+| 5 Mature | The registry holds half or more of the households living in poverty, and is linked to the national ID. *(R210)* |
 
 - **Stage 5 needs the registry linked to the national ID and benefits paid digitally; stage 4 takes a link alone** *(Bill, 2026-11-09, message 106)*: eligibility drawn from the registry is not payment, and an ID checked at enrolment is not a link. A yes to 3 or 4 answers 1 and 2 (method §3.3). The seven cells at 5 hold no payment fact and go to 4: CIV, COG, EGY, GHA, NGA, RWA, TGO.
 - **Separate sources together answer question 3** *(Bill, 2026-11-09, message 106)*: two programmes each tied to the registry in its own source are two programmes. MUS 3→4.

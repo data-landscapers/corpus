@@ -3,7 +3,7 @@
   "cells": [
     {
       "sub_indicator": "inhouse",
-      "stage": "5",
+      "stage": "4",
       "inhouse": "yes",
       "agency": "operating",
       "built": "live",
@@ -11,9 +11,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "MLI-010;MLI-013;MLI-016;MLI-009;MLI-006;MLI-008",
-      "gaps": "",
-      "note": "Government staff built the mining cadastre (April 2026) and SIGRH, and AGETIC the court case-management software, each with no contractor named. Three systems built or run by government staff, so 5.",
-      "as_at": "2026-11-27"
+      "gaps": "No source found shows that half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are built, run or maintained by the government's own staff.",
+      "note": "Government staff built the mining cadastre (April 2026) and SIGRH, and AGETIC the court case-management software, each with no contractor named. Three systems built or run by government staff, so 5. On the stage 5 standard (R210) this is 4: Staff-built HR system and a finance IT unit are on record, but no statement covering half of the six core systems.",
+      "as_at": "2026-12-31"
     }
   ]
 }

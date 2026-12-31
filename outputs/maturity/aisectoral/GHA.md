@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No measured results have been found for the revenue authority's tax analytics.
+***Not found***. No source found shows that AI tools are in routine use in three or more of the African Union's four core sectors (agriculture, education, health, climate), with a figure for the use in each.

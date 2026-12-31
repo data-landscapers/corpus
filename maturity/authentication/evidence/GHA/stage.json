@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "GHA-034",
-      "gaps": "No figure found for how many people use the app to prove who they are online. Nothing found after October 2024 says the CitizenApp is still in use; the Ghana Card e-wallet is to be activated in phases.",
+      "gaps": "No source found shows that half or more of the government's online services check the user through the national authentication service.",
       "note": "Authentication is used across services. The digital ID app in service has no published figure for use, and an app in service is not volume, so not 5.",
       "as_at": "2026-12-31"
     }

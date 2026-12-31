@@ -8,4 +8,4 @@
 
 ***Also on file***. [Libyan Spider Tripoli data center](<https://libyanspider.com/libyan-spider-opens-new-data-center-in-tripoli-to-enhance-security-and-availability/>).
 
-***Not found***. No organisation ordered, penalised or exempted under the rule has been found from the last three years. No count of those that have moved data to comply has been found.
+***Not found***. No source found shows that the rule has been applied repeatedly in the past three years: four or more organisations ordered, penalised, exempted or moved under it, or an official count.

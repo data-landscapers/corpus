@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source found since October 2023 says one information system serves several social programmes.
+***Not found***. No source found shows that one information system serves half or more of the country's social programmes.

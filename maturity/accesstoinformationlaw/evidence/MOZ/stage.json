@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "5",
+      "stage": "4",
       "standing": "in-force",
       "reach": "applied",
       "cap": "",
       "flags": "",
       "stage_sources": "MOZ-001;MOZ-002;MOZ-003",
-      "gaps": "No source found says rules have been made under Law 34/2014. The Ombudsman reports most provinces late with their 2024 implementation reports.",
-      "note": "The Ombudsman reports on the law to the Assembly and runs its monitoring, and the national archives body compiles public bodies' implementation reports, so a body has taken up oversight, read as Nigeria's Ministry of Justice is. The Ombudsman's count of 60,433 requests in 2024 is inside three years, so every step is met.",
-      "as_at": "2026-12-07"
+      "gaps": "No source found shows that the law has been applied repeatedly in the past three years: four or more dated decisions, orders or penalties by a court or the oversight body on named requests or public bodies, or an official count of requests or complaints decided.",
+      "note": "The Ombudsman reports on the law to the Assembly and runs its monitoring, and the national archives body compiles public bodies' implementation reports, so a body has taken up oversight, read as Nigeria's Ministry of Justice is. The Ombudsman's count of 60,433 requests in 2024 is inside three years, so every step is met. On the stage 5 standard (R210) this is 4: The Ombudsman's count of 60,433 requests in 2024 is held only as the press reports it; the official report is not held.",
+      "as_at": "2026-12-31"
     }
   ]
 }

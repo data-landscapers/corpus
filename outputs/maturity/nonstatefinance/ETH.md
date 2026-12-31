@@ -10,4 +10,4 @@
 
 ***Also on file***. [Monty Mobile International](<https://www.africaprivateequitynews.com/p/bluepeak-private-capital-fund-ii>), an A2P messaging firm, is on file. So are the [Cooperative Bank of Oromia revenue-based financing pilot](<https://techtrends.africa/african-startups-that-skipped-vc-money/>) and the [Ethio telecom public offering](<https://www.thereporterethiopia.com/43299/>).
 
-***Not found***. No source found says the government brought private money into a public digital project.
+***Not found***. No source found shows that from 2024 on, 10 per cent or more of the finance for the country's public digital programmes came from private investors or its own capital market.

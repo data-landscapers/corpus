@@ -12,4 +12,4 @@
 
 ***Also on file***. [Dzair Digital Services](<https://www.elmoudjahid.dz/fr/info-en-continu/portail-national-des-services-numeriques-le-hcn-va-assurer-des-formations-33381>); [National Identification Number (NIN)](<https://mail.webservices.dz/images/faq/hcn/SNTN-En.pdf>); [Chifa card / E-Chifa](<https://mail.webservices.dz/images/faq/hcn/SNTN-En.pdf>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are built, run or maintained by the government's own staff.

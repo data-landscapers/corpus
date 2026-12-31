@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "TZA-016;TZA-015",
-      "gaps": "The AfriAI Lab counts 16 researchers on its infrastructure without saying any came from outside the University of Dodoma.",
+      "gaps": "No source found shows that half or more of the country's public universities or research institutes use its national AI computing, models or datasets.",
       "note": "The University of Dodoma's AfriAI Lab runs NVIDIA A30 and A6000 GPU servers and shares its crop-disease datasets. No outside user of that computing is named, so not 5.",
       "as_at": "2026-12-25"
     }

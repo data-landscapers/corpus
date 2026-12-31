@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "cooperation",
-      "stage": "5",
+      "stage": "4",
       "part": "active",
       "effect": "in-use",
       "cap": "",
       "flags": "",
       "stage_sources": "COG-018;COG-017;COG-002",
-      "gaps": "Nothing on the four questions.",
-      "note": "Congo's regulator published monthly Congo-Gabon free roaming call counts to December 2024, figures of use inside three years. Its July 2026 seat on the ATU council is the active part.",
-      "as_at": "2026-11-28"
+      "gaps": "No source found shows that half or more of the digital measures the country has agreed in its region are in force there, on the regional body's own count or an independent review.",
+      "note": "Congo's regulator published monthly Congo-Gabon free roaming call counts to December 2024, figures of use inside three years. Its July 2026 seat on the ATU council is the active part. On the stage 5 standard (R210) this is 4: No count or independent review of agreed regional digital measures in force; PREF-CEMAC 66.5% is region-wide and not digital.",
+      "as_at": "2026-12-31"
     }
   ]
 }

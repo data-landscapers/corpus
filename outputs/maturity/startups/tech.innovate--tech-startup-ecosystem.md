@@ -1,6 +1,6 @@
 # Tech startup ecosystem: startup law and funding
 
-*As at 2026-11-15.*
+*As at 2026-11-13.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The Digital Transformation Strategy and the AU Startup Model Law Framework ask f
 | 2 Draft | Yes to 1 |
 | 3 Adopted | Yes to 2 |
 | 4 Labelling | Yes to 3 |
-| 5 Funded | Yes to 4 |
+| 5 Mature | Half or more of the startups labelled or registered under the act or strategy have received its finance or tax measures. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 1 |
-| 4 Operating | 7 |
+| 5 Mature | 0 |
+| 4 Operating | 8 |
 | 3 Established | 9 |
 | 2 Nascent | 18 |
 | 1 Absent | 3 |
@@ -29,14 +29,6 @@ The Digital Transformation Strategy and the AU Startup Model Law Framework ask f
 | No evidence | 12 |
 
 ## Countries
-
-### Tunisia: 5 Mature
-
-About 1,400 startups held the label in 2026 and the state fund of funds had financed 70 through its funds; sums invested are not known.
-
-- The CDC director-general said in a July interview that the CDC had financed 10 investment funds under ANAVA, with 70 Tunisian startups benefiting from financing through the fund of funds and its funds ([source, 2026-07](https://launchbaseafrica.com/2026/09/24/tunisia-startup-fund/)).
-- ANAVA, Tunisia's fund of funds backed by the World Bank, CDC and KfW and run by Smart Capital under the government's Startup Tunisia programme, committed USD 4 million to the Rasmal Innovation Fund, a venture fund investing in startups ([source, 2025-09-15](https://smartcapital.tn/?p=1848)).
-- The column cites 1,450 labelled startups in Tunisia ([source, 2026-03-13](https://www.leconomistemaghrebin.com/2026/03/13/lia-au-service-de-la-tunisie-les-conditions-dune-adoption-reussie/)).
 
 ### Algeria: 4 Operating
 
@@ -87,6 +79,14 @@ A startup law took effect in 2025, and over 400 startups had registered under it
 - NovoTech, citing the digital minister's report, says more than 400 start-ups had registered on the Startup Act platform by 30 June 2026 but none was yet labelled, as no steering committee is installed; over 120 files are ready ([source, 2026-06-30](https://novotech.blog/article/budget-2027-du-numerique-la-pleniere-de-vendredi-est-bloquee-et-65-milliards-de)).
 - Prime Minister Ousmane Sonko highlighted the implementation of the Startup Act and support measures for tech entrepreneurs ([source, 2026-03-24](https://aps.sn/ousmane-sonko-prone-une-coordination-renforcee-pour-reussir-la-transformation-digitale-de-letat/)).
 - The ministry's director of digital economy says Senegal adopted the Startup Act in 2020, reinforced by implementing decree 2025-270 of 13 February 2025 ([source, 2025-02-13](https://aps.sn/creativite-et-innovation-plusieurs-dispositifs-daccompagnement-de-letat-commencent-a-produire-des-effets-visibles-tutelle/)).
+
+### Tunisia: 4 Operating
+
+About 1,400 startups held the label in 2026 and the state fund of funds had financed 70 through its funds; sums invested are not known.
+
+- The CDC director-general said in a July interview that the CDC had financed 10 investment funds under ANAVA, with 70 Tunisian startups benefiting from financing through the fund of funds and its funds ([source, 2026-07](https://launchbaseafrica.com/2026/09/24/tunisia-startup-fund/)).
+- ANAVA, Tunisia's fund of funds backed by the World Bank, CDC and KfW and run by Smart Capital under the government's Startup Tunisia programme, committed USD 4 million to the Rasmal Innovation Fund, a venture fund investing in startups ([source, 2025-09-15](https://smartcapital.tn/?p=1848)).
+- The column cites 1,450 labelled startups in Tunisia ([source, 2026-03-13](https://www.leconomistemaghrebin.com/2026/03/13/lia-au-service-de-la-tunisie-les-conditions-dune-adoption-reussie/)).
 
 ### Angola: 3 Established
 

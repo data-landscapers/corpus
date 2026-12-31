@@ -10,4 +10,4 @@
 
 ***Also on file***. [Dzair Digital Services](<https://elwatan.dz/dzair-digital-services-impots-integration-de-cinq-nouveaux-services-numeriques/>).
 
-***Not found***. No source found since October 2023 says the taxpayer number is the national ID number. None found says it is checked against that number.
+***Not found***. No source found shows that half or more of active taxpayer numbers are the national ID number or have been checked against it.

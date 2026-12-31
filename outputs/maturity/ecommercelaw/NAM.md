@@ -8,4 +8,4 @@
 
 ***Also on file***. [National Root Certification Authority](<https://neweralive.na/home-affairs-becomes-namibias-first-certification-service-provider/>); [DigiNam National PKI](<https://observer24.com.na/government-told-to-stop-making-citizens-carry-id-copies/>).
 
-***Not found***. No count of accredited providers beyond the first, and no date for Chapter 4.
+***Not found***. No source found shows that the law has been applied repeatedly in the past three years: four or more providers of electronic signatures or online sellers licensed or registered under it, orders or penalties, or an official count.

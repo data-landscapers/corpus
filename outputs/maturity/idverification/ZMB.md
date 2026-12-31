@@ -10,4 +10,4 @@
 
 ***Also on file***. [ZamPortal](<https://blogs.worldbank.org/en/africacan/a-more-connected-africa--zambia-and-ethiopia-join-forces-on-digi>). [SIM card registration](<https://www.biometricupdate.com/202504/zambia-commences-nationwide-mobile-campaign-for-issuance-of-3-5m-id-documents>). [The MOSIP-based eKYC system](<https://idtechwire.com/zambia-advances-digital-id-system-with-mosip-training-for-healthcare-integration>). [The electronic Know Your Customer system](<https://www.szi.gov.zm/?p=2814>). [The SIM card registration guidelines](<https://www.connectingafrica.com/connectivity/zambia-s-active-mobile-subscriptions-drop-by-2->). [The domestic eKYC framework](<https://finmark.org.za/knowledge-hub/blog/building-a-cross-border-dpi-for-financial-inclusion-in-sadc>).
 
-***Not found***. No figure for checks against the ID, or count of the services relying on it, has been found.
+***Not found***. No source found shows that half or more of the ministries, or of the banks, check people against the national ID, and the checks are counted.

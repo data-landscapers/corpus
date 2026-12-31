@@ -9,10 +9,10 @@
       "uptake": "most",
       "cap": "",
       "flags": "",
-      "stage_sources": "RWA-004",
+      "stage_sources": "RWA-001;RWA-002;RWA-003;RWA-004",
       "gaps": "",
-      "note": "Ladder reworded 2026-12-17: RRA statistics put electronic filings at about 96 to 100 percent across excise, CIT, PAYE, PIT and VAT in 2023/24 (RWA-004), a share of all returns of half or more, so 5.",
-      "as_at": "2026-12-17"
+      "note": "Stage 5 standard (R210): Filing and payment online; published tax statistics put electronic filing at 96 to 100% across core taxes. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

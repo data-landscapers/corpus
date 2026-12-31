@@ -10,4 +10,4 @@
 
 ***Also on file***. [e-SENI (HISP EMR)](<https://hisprwanda.org/hisp-emr-digitizing-hospital-care-in-the-central-african-republic/>); [DHIS2 vaccination microplanning](<https://hisprwanda.org/vaccination-de-routine-la-rca-accelere-la-digitalisation-de-la-microplanification-pour-ameliorer-la-couverture-vaccinale/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that the national system receives 90 per cent or more of the reports due from health facilities.

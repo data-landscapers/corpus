@@ -10,4 +10,4 @@
 
 ***Also on file***. [SIG Recettes](<https://www.togofirst.com/fr/gouvernance-economique/1703-15943-decentralisation-doufelgou-1-et-sotouboua-2-valident-leur-fichier-des-contribuables-aux-recettes-non-fiscales>).
 
-***Not found***. No source found since November 2023 says the taxpayer number is tied to the national ID.
+***Not found***. No source found shows that half or more of active taxpayer numbers are the national ID number or have been checked against it.

@@ -10,4 +10,4 @@
 
 ***Also on file***. [ARTF digital platform and TPE terminals](<https://www.adiac-congo.com/content/transfert-de-fonds-lusage-des-terminaux-de-paiement-electronique-entrera-en-vigueur-des>); [PAPSS](<https://www.agenceecofin.com/actualites-finance/1007-140077-les-banques-de-la-cemac-seront-integrees-au-systeme-de-paiement-papss-d-ici-fin-2026>); [GIMACPAY](<https://www.africanenda.org/uploads/files/SIIPS2023_CaseStudy_CEMAC.pdf>); [DigiTransfer](<https://www.wearetech.africa/en/fils-uk/news/tech/belmoney-digipay-launch-instant-transfer-app-for-congo-and-drc>).
 
-***Not found***. No source found since October 2023 says the country is live on PAPSS.
+***Not found***. No source found shows that half or more of the licensed payment providers that are not banks connect to the national payment system on the same terms as banks.

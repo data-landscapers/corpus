@@ -10,4 +10,4 @@
 
 ***Also on file***. [Smart Africa Data Exchange (SADX)](<https://techafricanews.com/2025/12/19/smart-africa-partners-ascend-digital-solutions-to-pilot-cross-border-data-exchange-platform/>); [ePass](<https://www.biometricupdate.com/202510/benin-unveils-platform-to-ease-biometric-passport-applications-for-diaspora-citizens>); [Portail National des Services Publics](<https://www.gouv.bj/doc/191/download>); [securoute.anatt.bj](<https://cadreco.media/regulation/2026/infractions-routieres-le-tresor-invite-au-reglement-des-penalites-avant-le-1er-octobre>); [SECUROUTE](<https://techafricanews.com/2026/01/27/cybastion-advances-digital-government-solutions-supports-benins-securoute-infrastructure-upgrade/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of ministries and agencies exchange data through the platform in routine use.

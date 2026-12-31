@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "customs",
-      "stage": "5",
+      "stage": "4",
       "system": "inservice",
       "window": "window",
       "exchange": "exchange",
       "cap": "",
       "flags": "",
       "stage_sources": "BFA-012;BFA-008",
-      "gaps": "",
-      "note": "Togo's revenue office reports 315,722 transit documents issued for Burkina Faso through SIGMAT, the ECOWAS transit system, from April 2019 to December 2023, so stage 5.",
-      "as_at": "2026-12-19"
+      "gaps": "No source found shows that half or more of import and export declarations or permits go through the single window.",
+      "note": "Togo's revenue office reports 315,722 transit documents issued for Burkina Faso through SIGMAT, the ECOWAS transit system, from April 2019 to December 2023, so stage 5. On the stage 5 standard (R210) this is 4: Documents and declarations are different units and years; no share stated.",
+      "as_at": "2026-12-31"
     }
   ]
 }

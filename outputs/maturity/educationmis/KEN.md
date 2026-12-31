@@ -10,4 +10,4 @@
 
 ***Also on file***. [KNEC examination and assessment databases](<https://arena.co.ke/ministry-circular-guidance-on-learner-validation-in-kemis/>).
 
-***Not found***. No source found since October 2023 says learner records are linked to the national ID or another government system.
+***Not found***. No source found shows that the system holds individual records for 90 per cent or more of the country's school pupils.

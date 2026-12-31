@@ -1,6 +1,6 @@
 # Civil register: civil register
 
-*As at 2026-11-11.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -20,8 +20,8 @@ The African Union's Digital Transformation Strategy and the Africa Programme on 
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 2 |
-| 4 Operating | 13 |
+| 5 Mature | 1 |
+| 4 Operating | 14 |
 | 3 Established | 4 |
 | 2 Nascent | 30 |
 | 1 Absent | 1 |
@@ -30,19 +30,13 @@ The African Union's Digital Transformation Strategy and the Africa Programme on 
 
 ## Countries
 
-### Cape Verde: 5 Mature
-
-Cabo Verde registers births and deaths in a computerised national register, and birth registration reached 99% in 2026.
-
-- INE's vital statistics report for 2023 says the registry directorate's (RNI) registration services have been computerised with NOSi since 2004, and builds its count of 6,760 births registered in 2023 from the RNI's registration database ([source, 2025-09](https://bdmi.ine.cv/site_deploy_api/Uploads/20251205_142245_cc7f58f7-2417-444c-9c21-07f670b19a7f.pdf)).
-- INE's report says deaths, like births and marriages, are drawn from the RNI's computerised registration database and checked against the health ministry's information system ([source, 2025-09](https://bdmi.ine.cv/site_deploy_api/Uploads/20251205_142245_cc7f58f7-2417-444c-9c21-07f670b19a7f.pdf)).
-- Biometric Update reports, citing the IMIJ presentation at ID4Africa 2026, that Cabo Verde reached 99 percent birth registration, up from about 91 percent before the reforms ([source, 2026-05](https://www.biometricupdate.com/202605/cabo-verdes-crvs-id-reforms-drive-near-universal-birth-registration)).
-
 ### Rwanda: 5 Mature
 
 90% or more of births were registered in 2025.
 
 - NISR says the system shows 356,838 births occurred and registered nationally in 2025 ([source, 2025](https://statistics.gov.rw/statistical-publications/vital-statistics/rwanda-vital-statistics-report-2025)).
+- MINALOC says all nine modules of the National Digital Civil Registration and Vital Statistics system, including birth, are now digitalised ([source, 2026-01-28](https://www.minaloc.gov.rw/news-detail/rwanda-completes-digitalisation-of-crvs-modules)).
+- MINALOC says the death module is among the nine modules of the National Digital Civil Registration and Vital Statistics system now digitalised ([source, 2026-01-28](https://www.minaloc.gov.rw/news-detail/rwanda-completes-digitalisation-of-crvs-modules)).
 - NISR says birth registration completeness against estimated live births was 92.9% in 2025, up from 90.3% in 2024 ([source, 2025](https://statistics.gov.rw/statistical-publications/vital-statistics/rwanda-vital-statistics-report-2025)).
 
 ### Algeria: 4 Operating
@@ -59,6 +53,15 @@ Births and deaths are registered digitally in the national civil status file, sa
 
 - ANIP says a death declared by a health worker or local authority sets the person's status to deceased in the identification system and is registered automatically in the national civil status file (FNEC), which holds births, deaths and marriages ([source, 2026-05](https://id4africa.com/2026/files/T4-1-S2-3-Benin-FINAL.pdf)).
 - ANIP says secure birth certificates are now issued from data in the RNPP and the national civil-status file, per a note signed 5 May 2026 ([source, 2026-05-05](https://web.archive.org/web/20260517155058/https://lepotentiel.bj/2026/05/06/enrolement-au-rnpp-et-delivrance-des-actes-de-naissance-securises-au-benin-lanip-precise-les-nouvelles-directives/)).
+
+### Cape Verde: 4 Operating
+
+Cabo Verde registers births and deaths in a computerised national register, from which its statistics institute counted 6,760 births registered in 2023.
+
+- INE's vital statistics report for 2023 says the registry directorate's (RNI) registration services have been computerised with NOSi since 2004, and builds its count of 6,760 births registered in 2023 from the RNI's registration database ([source, 2025-09](https://bdmi.ine.cv/site_deploy_api/Uploads/20251205_142245_cc7f58f7-2417-444c-9c21-07f670b19a7f.pdf)).
+- INE's report says deaths, like births and marriages, are drawn from the RNI's computerised registration database and checked against the health ministry's information system ([source, 2025-09](https://bdmi.ine.cv/site_deploy_api/Uploads/20251205_142245_cc7f58f7-2417-444c-9c21-07f670b19a7f.pdf)).
+- Biometric Update reports, citing the IMIJ presentation at ID4Africa 2026, that Cabo Verde reached 99 percent birth registration, up from about 91 percent before the reforms ([source, 2026-05](https://www.biometricupdate.com/202605/cabo-verdes-crvs-id-reforms-drive-near-universal-birth-registration)).
+- IMIJ's ID4Africa 2026 deck gives birth registration in Cabo Verde as about 99-100% (presenter's approximation) ([source, 2026-05](https://id4africa.com/2026/files/T4-1-S2-1-Cape-Verde-FINAL.pdf)).
 
 ### Cote d'Ivoire: 4 Operating
 

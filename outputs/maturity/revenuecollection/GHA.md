@@ -10,4 +10,4 @@
 
 ***Also on file***. [E-VAT](<https://gra.gov.gh/e-services/e-vat/>); [Paperless Port System](<https://doi.org/10.4324/9781003274322-9>).
 
-***Not found***. No source found since October 2023 says the main taxes and customs duties are paid electronically. The Ghana.gov figure is a running total since 2019, not split by tax.
+***Not found***. No source found shows electronic filing and payment in service for the main taxes and for customs duties.

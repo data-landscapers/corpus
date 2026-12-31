@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "use",
-      "stage": "5",
+      "stage": "4",
       "access": "licensed",
       "breadth": "many",
       "cap": "",
       "flags": "",
       "stage_sources": "ZAF-005;ZAF-003;ZAF-007;ZAF-006;ZAF-004",
-      "gaps": "No source found counts the public bodies publishing data.",
-      "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), stays 5: National Treasury (ZAF-005, CC BY 4.0), SANBI (ZAF-007), the environment department (ZAF-006) and the public service department (ZAF-004) publish data within two years, four bodies.",
-      "as_at": "2026-11-29"
+      "gaps": "No source found shows that half or more of the ministries publish data for download in an open format.",
+      "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), stays 5: National Treasury (ZAF-005, CC BY 4.0), SANBI (ZAF-007), the environment department (ZAF-006) and the public service department (ZAF-004) publish data within two years, four bodies. On the stage 5 standard (R210) this is 4: No count of ministries publishing data for download; no national open data portal.",
+      "as_at": "2026-12-31"
     }
   ]
 }

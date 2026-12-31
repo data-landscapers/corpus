@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "land",
-      "stage": "5",
+      "stage": "4",
       "register": "inservice",
       "national": "nationwide",
       "online": "online",
       "cap": "",
       "flags": "",
       "stage_sources": "DZA-003;DZA-004;DZA-005",
-      "gaps": "",
-      "note": "All cadastral plans and the archives of 217 land conservations across the country are digitised, over 14 million properties among them, and Fada El Djazair offers land services online (March 2025). National coverage is stated by the director general's own source.",
-      "as_at": "2026-11-11"
+      "gaps": "No source found shows that half or more of the country's land parcels are in the digital register.",
+      "note": "All cadastral plans and the archives of 217 land conservations across the country are digitised, over 14 million properties among them, and Fada El Djazair offers land services online (March 2025). National coverage is stated by the director general's own source. On the stage 5 standard (R210) this is 4: Rates are progress of the cadastral survey, not the share of parcels in the digital register.",
+      "as_at": "2026-12-31"
     }
   ]
 }

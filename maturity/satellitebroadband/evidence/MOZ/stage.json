@@ -9,7 +9,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "MOZ-010;MOZ-002",
-      "gaps": "No source found gives a subscriber count for satellite broadband published by the regulator in the last three years.",
+      "gaps": "No source found shows that the regulator's figures show satellite broadband subscribers in half or more of the country's regions or provinces.",
       "note": "The regulator INCM stated in February 2025 that SATCOM's VSAT service competes with Starlink, which answers question 3; Starlink was still listed as available in July 2026. No regulator count of subscribers is held, so not stage 5.",
       "as_at": "2026-11-15"
     }

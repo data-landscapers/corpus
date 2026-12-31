@@ -9,10 +9,10 @@
       "switch": "national",
       "cap": "",
       "flags": "",
-      "stage_sources": "TZA-012",
+      "stage_sources": "TZA-026;TZA-015;TZA-069",
       "gaps": "",
-      "note": "Ladder reread: one switch in service joins wallets and bank accounts, so 5.",
-      "as_at": "2026-12-06"
+      "note": "Stage 5 standard (R210): TIPS had 39 banks and six telecoms in January 2024; the central bank's report equates 21 banks with 50%, so about 42 banks. It carried 644 million transactions in 2025. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

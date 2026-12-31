@@ -10,4 +10,4 @@
 
 ***Also on file***. [NIRA national ID database](<https://www.biometricupdate.com/202410/uganda-financial-institutions-sign-on-for-digital-kyc-through-national-id>); [National Identification Register / national ID card](<https://www.independent.co.ug/nira-staffing-crisis-leaves-millions-of-ids-gathering-dust/>).
 
-***Not found***. No source found since October 2023 gives a figure from checking a register against the ID.
+***Not found***. No source found shows that three or more of the five registers have each had half or more of their records checked against the ID.

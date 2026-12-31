@@ -9,10 +9,10 @@
       "completeness": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZWE-004",
+      "stage_sources": "ZWE-010;ZWE-004;ZWE-007",
       "gaps": "",
-      "note": "The Impilo record in 700+ facilities feeds DHIS2 over FHIR, and a national reporting rate above 92% for 2024 is published.",
-      "as_at": "2026-11-05"
+      "note": "Stage 5 standard (R210): National facility reporting was 98% of expected monthly reports in 2025 and 96% in 2024; the earlier report gives above 92% for 2024. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

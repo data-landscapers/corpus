@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "COG-007;COG-002",
-      "gaps": "No source found says a programme drawing on the registry pays benefits digitally.",
+      "gaps": "No source found shows that the registry holds half or more of the households living in poverty, and is linked to the national ID.",
       "note": "The registry holds the unique identification number (COG-007), programmes draw on it (COG-002) and it selected the safety net programme's transfer recipients in May 2025 (COG-009), so 4. No source says those transfers are paid digitally, so not 5.",
       "as_at": "2026-11-14"
     }

@@ -1,6 +1,6 @@
 # Social protection register: social protection register
 
-*As at 2026-11-14.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The African Union's Protocol on Social Protection asks states for a social regis
 | 2 Under way | Yes to 1 |
 | 3 In service | Yes to 2 |
 | 4 Several programmes or linked | Yes to 3, or yes to 4 |
-| 5 Linked and paying | Yes to 4 and yes to 5 |
+| 5 Mature | The registry holds half or more of the households living in poverty, and is linked to the national ID. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 3 |
-| 4 Operating | 17 |
+| 5 Mature | 2 |
+| 4 Operating | 18 |
 | 3 Established | 11 |
 | 2 Nascent | 15 |
 | 1 Absent | 1 |
@@ -30,30 +30,22 @@ The African Union's Protocol on Social Protection asks states for a social regis
 
 ## Countries
 
-### Egypt: 5 Mature
+### Malawi: 5 Mature
 
-In 2026 the social registry was linked by national ID to 27 databases; its main programme pays by card, other programmes' payment is not known.
+Malawi's social registry held 4.2 million rural households in March 2025, and 75% of its records were linked to the national ID that year.
 
-- The social registry is linked to 27 government databases through the national ID number, per Raafat Shafik of the Ministry of Social Solidarity ([source, 2026-11-06](https://almessa.gomhuriaonline.com/764443/)).
-- The World Bank's Stephane Guimbert says Takaful and Karama, which rests on the Ministry of Social Solidarity's unified social registry of about 12 million households, pays through Meeza cards, digital payments that cut leakages ([source, 2025-06-01](https://english.ahram.org.eg/News/547276.aspx)).
-
-### Nigeria: 5 Mature
-
-In 2026 the social register held 15.65 million people's ID numbers, and its transfers were paid into digital accounts; per-programme payment counts are not known.
-
-- NASSCO said the national identification numbers of 15,653,374 individuals had been integrated into the National Social Register by October 2026, and 11,347,989 households had at least one member with a valid NIN in it ([source, 2026-10](https://punchng.com/fg-links-15-6m-nigerians-to-nin-in-social-register/)).
-- The World Bank report says the payment mechanism for the cash transfers drawn from the Social Register is fully digital, with all payments going directly to verified, beneficiary-owned digital accounts backed by biometric identification ([source, 2025-09-03](https://documents1.worldbank.org/curated/en/099090325094525591/txt/P176935-a76b292b-0876-428f-bd15-82f5f0c9fba7.txt)).
-- The humanitarian ministry's website says relief beneficiaries, selected from verified NIN records and the National Social Register, receive a N50,000 grant into a mobile wallet ([source, 2026-11-04](https://punchng.com/how-fg-selects-beneficiaries-for-n50000-relief/)).
+- A World Bank mission says the Malawi Social Registry held 4.2 million households (17 million people) in 27 of 28 rural districts at March 2025, about 82% of the total population; it covers rural districts only ([source, 2025-03](https://documents1.worldbank.org/curated/en/099062325114042048/txt/P169198-441cfc05-221d-412e-9c5e-a5b191e1d0bb.txt)).
+- UNDP's July to September 2025 project report says more than 4 million (75%) Malawi Social Registry household records are linked to the national ID, and that a module for real-time integration with the registration bureau is still being developed ([source, 2025-09](https://www.undp.org/sites/g/files/zskgke326/files/2026-01/undp_malawi_idt4m_quarterly_report_jul-sep25_web.pdf)).
+- The World Bank mission says the Unified Beneficiary Registry (Malawi Social Registry) held 4.2 million households (17 million people) across 27 of 28 rural districts as of March 2025 ([source, 2025-03](https://documents1.worldbank.org/curated/en/099062325114042048/txt/P169198-441cfc05-221d-412e-9c5e-a5b191e1d0bb.txt)).
 
 ### Rwanda: 5 Mature
 
-Programmes drew on the social registry, linked to the national ID, and cash transfers were paid by mobile money, in 2026.
+Rwanda's social registry covered over 95 per cent of households in 2026 and was anchored in the national ID system.
 
-- The World Bank states Rwanda moved to a national digital platform linked to ID and administrative data ([source, 2025-11-19](https://www.worldbank.org/en/results/2025/11/19/social-registries-digital-platforms-inclusive-service-delivery)).
-- The World Bank states the Imibereho registry supports safety nets, economic inclusion, skills and health insurance programmes, with over 11 million people covered by health insurance ([source, 2025-11-19](https://www.worldbank.org/en/results/2025/11/19/social-registries-digital-platforms-inclusive-service-delivery)).
+- The World Bank's additional-financing project paper says the Imibereho social registry has nationwide coverage of over 95 percent of households and reliably identifies poor and vulnerable households (for example the bottom 40 percent by a proxy means test) for VUP eligibility; it gives no share of poor households registered ([source, 2026-03-17](https://documents1.worldbank.org/curated/en/099031926174531406/pdf/BOSIB-8f413a7a-fae6-43b1-bf08-93edd39faf53.pdf)).
+- The World Bank's project paper says the Imibereho platform is anchored in the national ID system and interoperates with more than 10 government databases, for example civil registration, land and social services ([source, 2026-03-17](https://documents1.worldbank.org/curated/en/099031926174531406/pdf/BOSIB-8f413a7a-fae6-43b1-bf08-93edd39faf53.pdf)).
+- The deck says the Imibereho social registry, run by MINALOC and launched in 2024, is live with 3,286,600 households registered (99.2% of households) ([source, 2025-03-18](https://spdci.org/wp-content/uploads/2025/03/Talking-Interoperability-18-Rwanda_vFinal_Updated.pdf)).
 - GiveDirectly states that Rwanda's social registry Imibereho, used to determine who qualifies for support, covers 97% of the population and can be updated in real time ([source, 2026-12-20](https://www.givedirectly.org/rwanda-national-scale)).
-- GiveDirectly states that Imibereho exchanges information with other government systems, including national ID ([source, 2026-12-20](https://www.givedirectly.org/rwanda-national-scale)).
-- GiveDirectly says it now selects families for its government-co-financed cash transfers, sent by mobile money, from the government's social registry ([source, 2026-12-20](https://www.givedirectly.org/rwanda-national-scale)).
 
 ### Burundi: 4 Operating
 
@@ -88,6 +80,13 @@ Two or more programmes used the social registry in 2026; no source found reports
 
 - MINAS says the RSU provides lists of eligible households to the different social programmes, including State ones, under data-sharing protocols ([source, 2026-07-19](https://minas.gouv.cd/registre-social-unique-rsu-un-levier-essentiel-pour-la-protection-sociale-en-rdc/)).
 
+### Egypt: 4 Operating
+
+In 2026 the social registry was linked by national ID to 27 databases; its main programme pays by card, other programmes' payment is not known.
+
+- The social registry is linked to 27 government databases through the national ID number, per Raafat Shafik of the Ministry of Social Solidarity ([source, 2026-11-06](https://almessa.gomhuriaonline.com/764443/)).
+- The World Bank's Stephane Guimbert says Takaful and Karama, which rests on the Ministry of Social Solidarity's unified social registry of about 12 million households, pays through Meeza cards, digital payments that cut leakages ([source, 2025-06-01](https://english.ahram.org.eg/News/547276.aspx)).
+
 ### Gambia: 4 Operating
 
 Two or more programmes used the social registry in 2024; no source found reports a link to the national ID.
@@ -120,12 +119,6 @@ Two or more programmes used the social registry in 2024; no source found reports
 
 - The World Bank blog says the LHSR and the MIS are being used by three government-led social protection programmes ([source, 2024-05-07](https://blogs.worldbank.org/en/africacan/a-strong-foundation-for-adaptive-social-protection-in-liberia)).
 
-### Malawi: 4 Operating
-
-Two or more programmes used the social registry in 2025; no source found reports a link to the national ID.
-
-- The World Bank mission says five programmes use the UBR data for targeting and research as of March 2025 ([source, 2025-03](https://documents1.worldbank.org/curated/en/099062325114042048/txt/P169198-441cfc05-221d-412e-9c5e-a5b191e1d0bb.txt)).
-
 ### Mauritania: 4 Operating
 
 Two transfer programmes chose recipients from the social registry in 2024; whether it is linked to the national ID is not known.
@@ -147,6 +140,14 @@ Two or more programmes used the social registry in 2026; no source found reports
 
 - The author says the Registre social unifié index is used in targeting beneficiaries of social programmes (plural, unnamed) ([source, 2026-10-12](https://medias24.com/chronique/droits-humains-maroc-defi-espace-numerique/)).
 - The Ministry of Interior document says the RSU is used to improve targeting of social protection programmes (plural) and that the RNP is used by social protection programmes ([source, 2024-10-23](https://aujourdhui.ma/actualite/operation-extension-de-lidentifiant-digital-civil-et-social)).
+
+### Nigeria: 4 Operating
+
+In 2026 the social register held 15.65 million people's ID numbers, and its transfers were paid into digital accounts; per-programme payment counts are not known.
+
+- NASSCO said the national identification numbers of 15,653,374 individuals had been integrated into the National Social Register by October 2026, and 11,347,989 households had at least one member with a valid NIN in it ([source, 2026-10](https://punchng.com/fg-links-15-6m-nigerians-to-nin-in-social-register/)).
+- The World Bank report says the payment mechanism for the cash transfers drawn from the Social Register is fully digital, with all payments going directly to verified, beneficiary-owned digital accounts backed by biometric identification ([source, 2025-09-03](https://documents1.worldbank.org/curated/en/099090325094525591/txt/P176935-a76b292b-0876-428f-bd15-82f5f0c9fba7.txt)).
+- The humanitarian ministry's website says relief beneficiaries, selected from verified NIN records and the National Social Register, receive a N50,000 grant into a mobile wallet ([source, 2026-11-04](https://punchng.com/how-fg-selects-beneficiaries-for-n50000-relief/)).
 
 ### Sao Tome and Principe: 4 Operating
 

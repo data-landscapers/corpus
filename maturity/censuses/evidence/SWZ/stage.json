@@ -9,10 +9,10 @@
       "survey": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "SWZ-007;SWZ-001;SWZ-009",
-      "gaps": "The release date of the 2025 Labour Force Survey results and of the third census volume are not given.",
-      "note": "The 2017 census's results are out (SWZ-007), and the 2025 Labour Force Survey's unemployment figures are published (SWZ-009), so every rung to 5 is met.",
-      "as_at": "2026-12-19"
+      "stage_sources": "SWZ-001;SWZ-010;SWZ-007;SWZ-012",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): 2017 census, inside ten years, report volumes published; household income survey findings released July 2026. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

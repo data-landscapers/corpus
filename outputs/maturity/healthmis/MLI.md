@@ -6,8 +6,8 @@
 
 **Linked.** In November 2026 [the pharmacy directorate restored automatic data transfer between DHIS2 and OSPSANTE, the health-logistics system deployed in 2014](<https://www.dirpharma.ml/index.php/fr/blog/interoperabilite-dhis2-ospsante-atelier-koulikoro-2026>). [Transfer of facility data in batches began on 19 November 2026](<https://www.dirpharma.ml/index.php/fr/blog/interoperabilite-dhis2-ospsante-atelier-koulikoro-2026>). [In July 2025 a health ministry deputy director said DHIS2 had also been made interoperable with DISC-Mali](<https://www.musohealth.org/post/towards-an-integrated-and-efficient-health-information-ecosystem>).
 
-**Reporting rate published.** No source found since October 2023 gives the system's reporting completeness or timeliness. The nearest fact: [in July 2025 Muso called DHIS2 Mali's official national health data system](<https://www.musohealth.org/post/towards-an-integrated-and-efficient-health-information-ecosystem>).
+**Reporting rate published.** [Countdown to 2030 puts national facility reporting in DHIS2 at 97% of expected monthly reports in 2024 and 100% in 2025, averaged across four services](<https://www.countdown2030.org/wp-content/uploads/2026/09/Mali.pdf>). [In 2024, 94% of districts reached 90% completeness or better, and in 2025 all did](<https://www.countdown2030.org/wp-content/uploads/2026/09/Mali.pdf>). A study of malaria and vaccination monitoring [puts completeness and timeliness at 91.7%](<https://doi.org/10.51584/ijrias.2026.110200144>), without giving the numbers behind the figure.
 
 ***Also on file***. [DISC-Mali](<https://www.musohealth.org/post/towards-an-integrated-and-efficient-health-information-ecosystem>).
 
-***Not found***. No source found since October 2023 gives the system's reporting completeness or timeliness.
+***Not found***. Nothing further on the current question.

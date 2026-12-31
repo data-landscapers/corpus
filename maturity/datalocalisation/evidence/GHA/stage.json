@@ -9,7 +9,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "GHA-004;GHA-005",
-      "gaps": "No source from the last three years names an organisation ordered, penalised or exempted under the Bank of Ghana directive; no source found says whether the 2024 draft cloud framework was adopted.",
+      "gaps": "No source found shows that the rule has been applied repeatedly in the past three years: four or more organisations ordered, penalised, exempted or moved under it, or an official count.",
       "note": "Reassessed 2026-11-21: the Bank of Ghana's Cyber and Information Security Directive of 2026 requires sensitive financial information to be stored in Ghana (GHA-004), a regulator's directive in force, and the Bank that issued it enforces it (GHA-005). No organisation named as ordered, penalised or exempted, so not 5.",
       "as_at": "2026-11-21"
     }

@@ -10,4 +10,4 @@
 
 ***Also on file***. [Personal Data Protection Act](<https://kemiadvocates.co.tz/2025/06/27/legal-update-key-highlights-of-the-bank-of-tanzania-financial-consumer-protection-amendment-regulations-gn-no-298-of-2025-date-23-may-2025>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that official figures from the past three years show half or more of complaints about digital financial services resolved.

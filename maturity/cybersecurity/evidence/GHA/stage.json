@@ -3,7 +3,7 @@
   "cells": [
     {
       "sub_indicator": "readiness",
-      "stage": "5",
+      "stage": "4",
       "foundation": "body",
       "response": "responded",
       "cii": "designated",
@@ -11,9 +11,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "GHA-011;GHA-002;GHA-046",
-      "gaps": "",
-      "note": "Rung 5 rewritten 2026-10-30 (a count recorded is not incidents dealt with; window one year). CERT-GH responded to 3,363 incidents in January-June 2026 (GHA-011); counts of incidents recorded are revalued.",
-      "as_at": "2026-10-30"
+      "gaps": "No source found shows that the national body reports half or more of the incidents reported to it as closed, for a quarter or more ending within the past year.",
+      "note": "Rung 5 rewritten 2026-10-30 (a count recorded is not incidents dealt with; window one year). CERT-GH responded to 3,363 incidents in January-June 2026 (GHA-011); counts of incidents recorded are revalued. On the stage 5 standard (R210) this is 4: No closure or resolution rate found; incident count only.",
+      "as_at": "2026-12-31"
     }
   ]
 }

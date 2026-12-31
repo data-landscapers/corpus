@@ -8,4 +8,4 @@
 
 ***Also on file***. [Electronic identity (E-ID) card and national identity management system](<https://informante.web.na/?p=398234>); [National Civil Register (Birth, Marriage, Death and Identity Registers)](<https://namiblii.org/akn/na/act/2024/13/eng@2024-12-30>).
 
-***Not found***. No regulation or decree applying the law has been found from the last three years. Nor has any rule made under it that others must check identity against the system.
+***Not found***. No source found shows that the law has been applied repeatedly in the past three years, four or more cases or an official count, and one case at least recognises an identity issued by another African state.

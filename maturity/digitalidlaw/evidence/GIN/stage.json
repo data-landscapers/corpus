@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "5",
+      "stage": "4",
       "standing": "in-force",
       "cover": "applied",
       "cap": "",
       "flags": "",
       "stage_sources": "GIN-006;GIN-005;GIN-001",
-      "gaps": "Nothing on the four questions.",
-      "note": "Rebuild 2026-10-31: Decree D/2025/052 of 14 April 2025 applies the 2023 identification law and sets up a biometric register with an identification number (GIN-005, GIN-006). Stage 5 holds.",
-      "as_at": "2026-10-31"
+      "gaps": "No source found shows that the law has been applied repeatedly in the past three years, four or more cases or an official count, and one case at least recognises an identity issued by another African state.",
+      "note": "Rebuild 2026-10-31: Decree D/2025/052 of 14 April 2025 applies the 2023 identification law and sets up a biometric register with an identification number (GIN-005, GIN-006). Stage 5 holds. On the stage 5 standard (R210) this is 4: No four cases applying the identification law and no recognition of another African state's identity.",
+      "as_at": "2026-12-31"
     }
   ]
 }

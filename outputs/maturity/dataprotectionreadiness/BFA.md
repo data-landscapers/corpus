@@ -12,4 +12,4 @@
 
 ***Also on file***. [Law no. 001-2021/AN on personal data protection](<https://web.archive.org/web/20220124201123/https://www.fonction-publique.gov.bf/fileadmin/user_upload/storage/22-08-2021-C2-LOI-N__001-2021_AN_portant_protection_des_personnes.pdf>). [Commission de l'Informatique et des Libertés (CIL)](<https://africanlegalfactory.com/2024/01/30/understanding-personal-data-protection-in-burkina-faso/>). [Law no. 010-2004/AN of 20 April 2004](<https://www.sidwaya.info/journee-nationale-de-protection-des-donnees-a-caractere-personnel-la-cil-sollicite-laccompagnement-du-premier-ministre/>). [ARCOD](<https://web.archive.org/web/20260805220249/https://www.aib.media/burkina-les-deputes-adoptent-la-loi-portant-creation-de-larcod-issue-de-la-fusion-du-csc-et-de-la-cil/>).
 
-***Not found***. No ruling of the authority against a named organisation in the last three years has been found. No act of ARCOD has been found.
+***Not found***. No source found shows that half or more of the organisations the law requires to register or notify have done so, on the authority's own count.

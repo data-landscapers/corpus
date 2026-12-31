@@ -10,4 +10,4 @@
 
 ***Also on file***. [DHIS2](<https://www.countdown2030.org/wp-content/uploads/2025/09/Namibia-Synthesis-Report.pdf>); [National Labour Market Information System (NaLMIS)](<https://www.nampa.org/text/23024267>); [Namibia Producer Price Index (NPPI)](<https://www.namibian.com.na/new-system-rewrites-producer-price-data/>); [Namibia Producer Price Index Bulletin Q2 2026](<https://nsa.org.na/wp-content/uploads/2026/08/Namibia-PPI-Bulletin-Q2-2026_Release.pdf>).
 
-***Not found***. No source found shows statistics from three administrative sources, each published twice since October 2023.
+***Not found***. No source found shows that half or more of the administrative sources named in the national statistics strategy yield statistics published every year.

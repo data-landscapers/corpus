@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "authentication",
-      "stage": "5",
+      "stage": "4",
       "service": "inservice",
       "reach": "several",
       "remote": "wallet",
       "cap": "",
       "flags": "",
       "stage_sources": "CPV-008;CPV-012",
-      "gaps": "",
-      "note": "Rebuild: the Mobile Digital Key lets ID-card holders authenticate and sign online by app or SMS code (CPV-008), and SNIAC serves dozens of public and private bodies (CPV-012). Top rung.",
-      "as_at": "2026-10-22"
+      "gaps": "No source found shows that half or more of the government's online services check the user through the national authentication service.",
+      "note": "Rebuild: the Mobile Digital Key lets ID-card holders authenticate and sign online by app or SMS code (CPV-008), and SNIAC serves dozens of public and private bodies (CPV-012). Top rung. On the stage 5 standard (R210) this is 4: No share of online services using national authentication.",
+      "as_at": "2026-12-31"
     }
   ]
 }

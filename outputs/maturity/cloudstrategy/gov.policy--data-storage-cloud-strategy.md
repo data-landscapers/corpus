@@ -1,6 +1,6 @@
 # Data storage / cloud strategy: hosting policy
 
-*As at 2026-11-11.*
+*As at 2026-09-30.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The African Union's Data Policy Framework asks each state to set rules for hosti
 | 2 Preparing | Yes to 1: a policy being written, or one that has ended with no successor adopted |
 | 3 Establishing | Yes to 1 and 2: a policy adopted and in force |
 | 4 Operating | Yes to 1, 2 and 3: the government has named where public bodies must host |
-| 5 Mature | Yes to all four: public bodies have moved onto the named hosting |
+| 5 Mature | Half or more of ministries and agencies have moved onto the hosting the policy names. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 1 |
-| 4 Operating | 6 |
+| 5 Mature | 0 |
+| 4 Operating | 7 |
 | 3 Established | 10 |
 | 2 Nascent | 8 |
 | 1 Absent | 0 |
@@ -29,14 +29,6 @@ The African Union's Data Policy Framework asks each state to set rules for hosti
 | No evidence | 27 |
 
 ## Countries
-
-### Nigeria: 5 Mature
-
-Nigeria's 2026 cloud policy names Galaxy Backbone as government's cloud, and the postal service hosts its postcode database there; other moves are not known.
-
-- NIPOST says its core postcode database is hosted and managed by Galaxy Backbone, an arrangement it bases on the National Digital Cloud Policy ([source, 2026-11-10](https://techcabal.com/2026/11/10/nigeria-hybrid-cloud-storage-postcode/)).
-- NIPOST says the policy directs federal agencies to meet cloud hosting needs through the government's shared services model, with Galaxy Backbone as provider ([source, 2026-11-10](https://techcabal.com/2026/11/10/nigeria-hybrid-cloud-storage-postcode/)).
-- TechCabal says Communications Minister Bosun Tijani released the National Digital Cloud Policy in August 2026, with NITDA's supporting cloud guidelines ([source, 2026-08](https://techcabal.com/2026/11/10/nigeria-hybrid-cloud-storage-postcode/)).
 
 ### Burkina Faso: 4 Operating
 
@@ -52,6 +44,14 @@ A 2020 procurement directive names the Government Online Centre as government ho
 
 - The same directive names the Government Online Centre as the hosting for common-use ICT solutions, with other data centres or clouds only as approved by the ministry; it gives no count of bodies moved ([source, 2020-12-15](https://ppo.govmu.org/Documents/Directives/Directives%202020/Directive%2053.pdf)).
 - The Procurement Policy Office's Directive No. 53, signed 10 December 2020 and effective 15 December 2020, requires ICT solutions of common use across ministries to be hosted at the Government Online Centre or another data centre or cloud approved by the Ministry of Information Technology, Communication and Innovation ([source, 2020-12-15](https://ppo.govmu.org/Documents/Directives/Directives%202020/Directive%2053.pdf)).
+
+### Nigeria: 4 Operating
+
+Nigeria's 2026 cloud policy names Galaxy Backbone as government's cloud, and the postal service hosts its postcode database there; other moves are not known.
+
+- NIPOST says its core postcode database is hosted and managed by Galaxy Backbone, an arrangement it bases on the National Digital Cloud Policy ([source, 2026-11-10](https://techcabal.com/2026/11/10/nigeria-hybrid-cloud-storage-postcode/)).
+- NIPOST says the policy directs federal agencies to meet cloud hosting needs through the government's shared services model, with Galaxy Backbone as provider ([source, 2026-11-10](https://techcabal.com/2026/11/10/nigeria-hybrid-cloud-storage-postcode/)).
+- TechCabal says Communications Minister Bosun Tijani released the National Digital Cloud Policy in August 2026, with NITDA's supporting cloud guidelines ([source, 2026-08](https://techcabal.com/2026/11/10/nigeria-hybrid-cloud-storage-postcode/)).
 
 ### Rwanda: 4 Operating
 

@@ -10,4 +10,4 @@
 
 ***Also on file***. [PAPSS](<https://www.africanenda.org/uploads/files/siips-2024-mainreport-EN.pdf>); [Système de Règlement Automatisé de Djibouti (SYRAD)](<https://www.africanenda.org/uploads/files/siips-2024-mainreport-EN.pdf>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the licensed payment providers that are not banks connect to the national payment system on the same terms as banks.

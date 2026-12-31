@@ -10,4 +10,4 @@
 
 ***Also on file***. [Registre National de la Population (RNP)](<https://www.worldbank.org/en/news/press-release/2024/12/04/world-bank-greenlights-70m-boost-for-morocco-s-innovative-social-protection-delivery-systems>); [Agence nationale des registres](<https://www.worldbank.org/en/news/press-release/2024/12/04/world-bank-greenlights-70m-boost-for-morocco-s-innovative-social-protection-delivery-systems>).
 
-***Not found***. No source found names a link from the registry to civil registration, health, education or tax records.
+***Not found***. No source found shows that half or more of the country's social protection programmes draw on the registry, and it is linked to the national ID.

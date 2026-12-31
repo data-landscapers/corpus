@@ -10,4 +10,4 @@
 
 ***Also on file***. [Vove ID](<https://www.biometricupdate.com/202607/vove-id-launches-compliance-program-for-african-startups>); [VOVE ID platform](<https://techcabal.com/2026/07/20/vove-id-launches-compliance-readiness-program-for-african-startups/>); [Digital Identity Platform](<https://barlamantoday.com/2024/12/24/2024-dgsn-recap-cnie-2-0-expands-from-identification-to-comprehensive-digital-service-tool/>); [My Digital Identity app](<https://barlamantoday.com/2024/12/24/2024-dgsn-recap-cnie-2-0-expands-from-identification-to-comprehensive-digital-service-tool/>); [E-Police](<https://barlamantoday.com/2024/12/24/2024-dgsn-recap-cnie-2-0-expands-from-identification-to-comprehensive-digital-service-tool/>); [National digital ID authentication platform](<https://www.idemia.com/wp-content/uploads/2022/06/idemia-national-digital-id-program-kingdom-morocco-case-study-202206.pdf>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the ministries, or of the banks, check people against the national ID, and the checks are counted.

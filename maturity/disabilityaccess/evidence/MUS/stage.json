@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "MUS-006;MUS-008",
-      "gaps": "No source found since October 2023 gives the results of an accessibility audit of public websites or digital services.",
+      "gaps": "No source found shows that an audit or survey finds half or more of public websites or digital services accessible to persons with disabilities.",
       "note": "Restaged by hand 2026-11-10 (housekeeping 57): the August 2026 Digital Service Framework requires all digital services to meet WCAG 2.1 AA (MUS-008), and the AI Unit's website offers accessibility tools (MUS-006); its own statement on its audit gives no results.",
       "as_at": "2026-11-10"
     }

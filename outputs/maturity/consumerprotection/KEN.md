@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that official figures from the past three years show half or more of complaints about digital financial services resolved.

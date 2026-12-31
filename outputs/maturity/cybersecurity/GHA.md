@@ -12,4 +12,4 @@
 
 ***Also on file***. [Ghana Cybersecurity Industry Forum (GCIF)](<https://www.myjoyonline.com/gcif-cautions-public-as-criminals-deploy-ai-in-phishing-attacks/>); [Cyber Security Authority](<https://drive.google.com/file/d/1Lp9IUxpd5YPh2tUyN3JefO1kvFvlREzl/preview>); [Bank of Ghana sectoral CERT / FICSOC](<https://www.myjoyonline.com/ghana-strengthens-financial-sector-cyber-defences-with-new-security-directive-launch/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that the national body reports half or more of the incidents reported to it as closed, for a quarter or more ending within the past year.

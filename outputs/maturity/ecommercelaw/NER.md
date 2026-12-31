@@ -8,4 +8,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No accreditation, licence, registration or penalty under the law in the last three years is dated in the sources found. No date of entry into force has been found.
+***Not found***. No source found shows that the law has been applied repeatedly in the past three years: four or more providers of electronic signatures or online sellers licensed or registered under it, orders or penalties, or an official count.

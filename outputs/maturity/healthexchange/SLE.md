@@ -10,4 +10,4 @@
 
 ***Also on file***. [DHIS2](<https://mohs.gov.sl/moh-launches-health-information-hub/>).
 
-***Not found***. No source found says patient records are linked through the national ID or a national health identifier. None names every platform the hub draws on.
+***Not found***. No source found shows that half or more of patients' records are linked across systems through the national ID or a national health identifier.

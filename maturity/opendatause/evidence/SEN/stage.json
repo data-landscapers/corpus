@@ -9,7 +9,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "SEN-006;SEN-007;SEN-008;SEN-004",
-      "gaps": "No source found since November 2024 shows four or more public bodies publishing data for download.",
+      "gaps": "No source found shows that half or more of the ministries publish data for download in an open format.",
       "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), stays 4: ANSD publishes under its open licence (SEN-006, SEN-007) and the agriculture statistics directorate DAPSA publishes survey tables (SEN-008), two bodies. The Centre de suivi ecologique is only credited on the Geoportail and the mines ministry states no download, so four are not shown.",
       "as_at": "2026-11-29"
     }

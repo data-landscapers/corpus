@@ -10,4 +10,4 @@
 
 ***Also on file***. [Meeza card](<https://www.worldbank.org/en/results/2024/05/28/promoting-inclusive-human-capital-development-and-building-resilience-in-egypt-through-cash-transfer-programs>); [TKP management information system](<https://www.worldbank.org/en/results/2024/05/28/promoting-inclusive-human-capital-development-and-building-resilience-in-egypt-through-cash-transfer-programs>).
 
-***Not found***. No source found names a link from the registry to civil registration, health, education or tax records.
+***Not found***. No source found shows that half or more of the country's social protection programmes draw on the registry, and it is linked to the national ID.

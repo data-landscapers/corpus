@@ -10,4 +10,4 @@
 
 ***Also on file***. [Two modular government datacenters, Ouagadougou](<https://www.sidwaya.info/souverainete-numerique-le-gouvernement-inaugure-deux-datacenters/>). [Planned national datacenter](<https://www.sidwaya.info/souverainete-numerique-le-gouvernement-inaugure-deux-datacenters/>). [Government cloud modular datacenters (Ouagadougou)](<https://primature.gov.bf/souverainete-numerique-le-premier-ministre-inaugure-deux-datacenters-2/>). [G-Cloud](<https://www.cloud.gov.bf/>). [G-Cloud (Cloud gouvernemental du Burkina Faso)](<https://www.cloud.gov.bf/>).
 
-***Not found***. No source found since October 2023 says a government contract carries terms on data jurisdiction, portability or exit.
+***Not found***. No source found shows that half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are hosted in the country, under terms that let the state move its data or change supplier.

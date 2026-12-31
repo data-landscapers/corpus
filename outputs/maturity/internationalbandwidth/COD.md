@@ -8,4 +8,4 @@
 
 ***Also on file***. [CAR-DRC fibre interconnection](<https://www.agenceecofin.com/actualites-numerique/1210-142321-internet-qu-est-ce-que-la-liaison-par-fibre-avec-la-rdc-peut-apporter-a-la-centrafrique>); [Umoja](<https://developingtelecoms.com/telecom-technology/data-centres-networks/19091-google-plans-to-build-four-subsea-cable-connectivity-hubs-for-africa.html>); [WACS](<https://data-landscapers.com/lab/2026/06/03/cable-factsheet/>); [2Africa](<https://techafricanews.com/2026/02/12/2africa-is-here-how-africa-can-capture-the-full-potential-of-the-subsea-cable/>); [Planned submarine cable (192 Tbps)](<https://www.techinafrica.com/dr-congo-8b-digital-plan-telecom-infrastructure-data-centers-benefits/>); [Airtel Telesonic East and Central African backbone](<https://techafricanews.com/2026/08/27/why-connecting-landlocked-africa-requires-more-than-building-national-fibre-networks/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that two independent routes are in service, and half or more of the country's internet providers buy capacity on them on open-access or regulated wholesale terms.

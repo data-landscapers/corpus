@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "KEN-002;KEN-003",
-      "gaps": "No source found shows statistics from three administrative sources, each published twice in the last three years.",
+      "gaps": "No source found shows that half or more of the administrative sources named in the national statistics strategy yield statistics published every year.",
       "note": "The vital statistics report for 2023, published in 2024 from the civil registration system, is the eleventh in an annual series: one edition dated in a stated series counts as two. No other source is shown twice, so 4.",
       "as_at": "2026-11-27"
     }

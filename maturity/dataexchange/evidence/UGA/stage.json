@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "exchange",
-      "stage": "5",
+      "stage": "4",
       "platform": "inservice",
       "reach": "wide",
       "usage": "reported",
       "cap": "",
       "flags": "",
       "stage_sources": "UGA-014;UGA-011",
-      "gaps": "",
-      "note": "4c 2026-10-29: DIAL reports over 90 million transactions through UGHub, per NITA-U, in April 2024, a use figure inside the window. NITA-U counts 168 organisations exchanging data through it in July 2026.",
-      "as_at": "2026-10-29"
+      "gaps": "No source found shows that half or more of ministries and agencies exchange data through the platform in routine use.",
+      "note": "4c 2026-10-29: DIAL reports over 90 million transactions through UGHub, per NITA-U, in April 2024, a use figure inside the window. NITA-U counts 168 organisations exchanging data through it in July 2026. On the stage 5 standard (R210) this is 4: NITA-U Executive Director: UGHub connects 37 per cent of MDAs (connected, not routine use). Held in evidence store.",
+      "as_at": "2026-12-31"
     }
   ]
 }

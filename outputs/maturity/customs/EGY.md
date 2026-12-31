@@ -10,4 +10,4 @@
 
 ***Also on file***. [Nafith truck-management yard system, Ain Sokhna](<https://enterpriseam.com/egypt/2026/09/28/ain-sokhnas-new-truck-yard-is-already-linking-with-nafeza/>); [TIR system](<https://enterpriseam.com/logistics/2026/09/14/egypts-govt-is-bringing-overland-freight-into-nafeza-for-the-first-time-closing-a-gap-in-trade-digitization/>).
 
-***Not found***. No source found since October 2023 says customs exchanges data electronically with another country.
+***Not found***. No source found shows that half or more of import and export declarations or permits go through the single window.

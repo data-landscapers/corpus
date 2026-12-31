@@ -10,4 +10,4 @@
 
 ***Also on file***. [SOMQR](<https://www.hiiraan.com/news4/2026/Jul/205808/somalia_to_expand_instant_payment_system_linking_banks_and_mobile_money_platform.aspx>); [National Payment System (RTGS)](<https://sonna.so/en/article/Central-Bank-sets-out-plan-to-bring-banks-and-mobile-money-onto-one-payments-network>); [PAPSS](<https://sonna.so/en/article/Central-Bank-sets-out-plan-to-bring-banks-and-mobile-money-onto-one-payments-network>); [WAAFI](<https://itweb.africa/article/hormuud-anchors-somalias-digital-economy/Olx4zMkaZozv56km>).
 
-***Not found***. No source says mobile money operators are connected to the national switch.
+***Not found***. No source found shows half or more of the banks and wallet providers connected to one switch, or half or more of adults, wallets or digital payments using it.

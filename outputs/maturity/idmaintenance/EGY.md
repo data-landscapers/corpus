@@ -10,4 +10,4 @@
 
 ***Also on file***. [national ID](<https://www.biometricupdate.com/202608/egypt-expands-biometric-sim-registration-after-identity-misuse-case>).
 
-***Not found***. No source found says the system runs on code the state owns.
+***Not found***. No source found shows that all the main parts of the ID system in service (enrolment, matching, and card or credential) run on code the state owns or on open source.

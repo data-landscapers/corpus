@@ -12,4 +12,4 @@
 
 ***Also on file***. The [National Computer and Cybercrimes Coordination Committee](<https://www.the-star.co.ke/news/2026-09-11-kenya-steps-up-push-to-get-new-cyber-agency-running>), which [issued a cybercrime playbook in 2026](<https://www.the-star.co.ke/news/2026-09-03-kenya-rolls-out-new-cybercrime-playbook-as-digital-threats-grow>). The [National Cybersecurity Strategy](<https://educationnews.co.ke/ict-authority-steps-up-protection-of-govt-systems-critical-information-infrastructure/>). The [Kenya Cyber Resilience Project](<https://itweb.africa/article/kenya-launches-project-to-boost-cyber-security/LPp6VMrBjoPMDKQz>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that the national body reports half or more of the incidents reported to it as closed, for a quarter or more ending within the past year.

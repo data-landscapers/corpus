@@ -8,4 +8,4 @@
 
 ***Also on file***. [GIMACPAY](<https://leconomie.info/article/paiements-numeriques-gimacpay-enregistre-203-millions-de-transactions-pour-863-milliards-de-fcfa-en-2025>); [GIMAC](<https://www.beac.int/wp-content/uploads/2025/02/Strat%C3%A9gie-R%C3%A9gionale-dInclusion-Financi%C3%A8re-de-la-CEMAC.pdf>).
 
-***Not found***. No rule found requires mobile money providers and banks to connect to each other. None requires them to connect to a national or regional switch.
+***Not found***. No source found shows that the rule that opens payment infrastructure to providers that are not banks has been applied repeatedly in the past three years: four or more cases, or an official count.

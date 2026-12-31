@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "crossborder",
-      "stage": "5",
+      "stage": "4",
       "corridor": "inservice",
       "regional": "regional",
       "reported": "reported",
       "cap": "",
       "flags": "",
       "stage_sources": "SWZ-005;SWZ-003;SWZ-011",
-      "gaps": "",
-      "note": "Low-value cross-border transfers run through SADC-RTGS, a regional system in service, and the SARB's settlement figures reported in November 2026 give Eswatini's value through it (R18.58 billion, SWZ-011), so every question is met.",
-      "as_at": "2026-11-30"
+      "gaps": "No source found shows that half or more of the country's banks send payments through a system linking African states, and a year's volume or value is published.",
+      "note": "Low-value cross-border transfers run through SADC-RTGS, a regional system in service, and the SARB's settlement figures reported in November 2026 give Eswatini's value through it (R18.58 billion, SWZ-011), so every question is met. On the stage 5 standard (R210) this is 4: only single months are published for the country; no year's volume found.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -14,4 +14,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No published count of the Commission's decisions for a stated year has been found. The report of the August 2025 ruling does not name the respondent.
+***Not found***. No source found shows that the law has been applied repeatedly in the past two years: four or more dated decisions, sanctions or judgments, or an official count of them.

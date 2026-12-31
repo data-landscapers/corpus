@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "DZA-008;DZA-005",
-      "gaps": "No source found since October 2023 says a government contract carries terms on data jurisdiction, portability or exit.",
+      "gaps": "No source found shows that half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are hosted in the country, under terms that let the state move its data or change supplier.",
       "note": "The National Centre for Digital Services, opened in July 2026, hosts the public services portal and the national database (DZA-005, DZA-008), so stage 4. No contract with data terms is on file, so not 5.",
       "as_at": "2026-11-28"
     }

@@ -1,17 +1,18 @@
 {
- "iso3": "TZA",
- "cells": [
-  {
-   "sub_indicator": "strategy",
-   "stage": "4",
-   "standing": "adopted",
-   "review": "reviewed",
-   "evaluation": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "TZA-002;TZA-001",
-   "gaps": "No source found reports an evaluation of the strategy completed in the last three years.",
-   "note": "Counted from the four questions by study-ladder-statisticsstrategy.py."
-  }
- ]
+  "iso3": "TZA",
+  "cells": [
+    {
+      "sub_indicator": "strategy",
+      "stage": "5",
+      "standing": "adopted",
+      "review": "reviewed",
+      "evaluation": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "TZA-010;TZA-002;TZA-009",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): The Finance Permanent Secretary told the joint steering committee in December 2026 that the plan was 92.5% implemented since 2022/23, up from 88.9% in July. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
+    }
+  ]
 }

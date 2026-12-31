@@ -10,4 +10,4 @@
 
 ***Also on file***. [M-Pesa](<https://panafricanvisions.com/2026/10/pawapay-becomes-one-of-the-first-licensed-psps-in-mozambique/>); [e-Mola](<https://panafricanvisions.com/2026/10/pawapay-becomes-one-of-the-first-licensed-psps-in-mozambique/>); [mKesh](<https://panafricanvisions.com/2026/10/pawapay-becomes-one-of-the-first-licensed-psps-in-mozambique/>); [Adianta-La](<https://techreviewafrica.com/news/7081/m-pesa-maximo-microbanco-and-cedsif-open-formal-credit-access-to-380000-mozambican-civil-servants>); [Metix](<https://360mozambique.com/economy/banking/metix-instant-payment-system-surpasses-11000-daily-transfers/>); [SIMOrede](<https://360mozambique.com/economy/banking/metix-instant-payment-system-surpasses-11000-daily-transfers/>).
 
-***Not found***. No source found since October 2023 says the country takes part in PAPSS or a regional payment system.
+***Not found***. No source found shows that half or more of the licensed payment providers that are not banks connect to the national payment system on the same terms as banks.

@@ -10,4 +10,4 @@
 
 ***Also on file***. [CIPS](<https://www.zambiamonitor.com/zambia-says-rmb-payment-system-can-cut-trade-costs-deepen-china-investment/>); [ZIPSS](<https://www.boz.zm/sites/default/files/2026-01/2024NPSAnnualReport_0.pdf>); [National Financial Switch](<https://www.boz.zm/sites/default/files/2026-01/2024NPSAnnualReport_0.pdf>); [SADC-RTGS](<https://www.boz.zm/sites/default/files/2026-01/2024NPSAnnualReport_0.pdf>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the licensed payment providers that are not banks connect to the national payment system on the same terms as banks.

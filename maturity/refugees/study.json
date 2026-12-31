@@ -54,9 +54,9 @@
     "The government or UNHCR planned, began or resumed registering or documenting refugees or internally displaced people, or piloted a digital service for them.",
     "Refugees or internally displaced people have been registered, or issued identity documents, with a number stated.",
     "Refugees or internally displaced people may register SIM cards, open mobile money or bank accounts, or enrol in the national digital ID, by law or in practice.",
-    "The number or share of refugees or displaced people with a registered SIM, a mobile money or bank account, or a national digital ID is published."
+    "Half or more of the adult refugees or displaced people have a registered SIM, a mobile money or bank account, or a national digital ID."
    ],
-   "criteria_of": "f4b830a60f65"
+   "criteria_of": "204f6ef7cbe6"
   }
  ],
  "classes": [
@@ -112,7 +112,7 @@
   "counter": "first",
   "sub": "displaced",
   "gaps": {
-   "4": "No source found since October 2023 counts refugees or displaced people with a SIM, an account or a digital ID.",
+   "4": "No source found shows that half or more of the adult refugees or displaced people have a registered SIM, a mobile money or bank account, or a national digital ID.",
    "3": "No source found since October 2023 says refugees or displaced people may use SIM cards, mobile money or digital ID.",
    "2": "No source found since October 2023 says refugees or displaced people have been registered or issued documents, with a number.",
    "1": "No source found since October 2023 says registration is under way.",

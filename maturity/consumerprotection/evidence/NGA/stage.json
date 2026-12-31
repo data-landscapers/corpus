@@ -9,10 +9,10 @@
       "enforced": "enforced",
       "cap": "",
       "flags": "",
-      "stage_sources": "NGA-002",
+      "stage_sources": "NGA-020;NGA-021;NGA-015",
       "gaps": "",
-      "note": "First pass: counted from the four questions by study-ladder-consumerprotection.py.",
-      "as_at": "2026-11-30"
+      "note": "Stage 5 standard (R210): The Central Bank resolved or closed 3,789 of 4,553 electronic and card complaints in July to December 2025, 83 percent, and 81 percent of all complaints in 2025. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -10,4 +10,4 @@
 
 ***Also on file***. [Electronic invoicing (eTIMS) mandate / Incomes and Expenses Validation](<https://horneconomicreview.com/2026/08/19/uganda-adopts-phased-electronic-invoicing-rollout-contrasting-kenyas-simultaneous-approach/>).
 
-***Not found***. No source found since October 2023 says customs duties are paid electronically.
+***Not found***. No source found shows electronic filing and payment in service for the main taxes and for customs duties.

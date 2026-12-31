@@ -10,4 +10,4 @@
 
 ***Also on file***. [Sarafa](<https://www.linkedin.com/posts/sarafapay_sarafa-is-now-live-on-the-app-store-buy-activity-7444450431860121600-lYUL>); [National Payment System](<https://www.itweb.africa/article/uk-supports-south-sudan-fintech/dgp45qaBlN9vX9l8>).
 
-***Not found***. No source found since October 2023 says a national switch connects wallets and bank accounts.
+***Not found***. No source found shows half or more of the banks and wallet providers connected to one switch, or half or more of adults, wallets or digital payments using it.

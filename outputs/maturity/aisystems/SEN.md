@@ -10,4 +10,4 @@
 
 ***Also on file***. [local AI application for judicial archives](<https://www.rts.sn/actualite/detail/a-la-une/justice-le-tgi-de-pikine-guediawaye-experimente-une-ia-pour-les-archives-judiciaires>).
 
-***Not found***. No source found says how much of Taouey's GPU cell is in use. The named users worked on its CPU resources.
+***Not found***. No source found shows that half or more of the country's public universities or research institutes use its national AI computing, models or datasets.

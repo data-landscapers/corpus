@@ -8,4 +8,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No count of the authority's decisions for a stated recent period has been found.
+***Not found***. No source found shows that the authority has settled half or more of the complaints it received, for a quarter or more ending within the past two years.

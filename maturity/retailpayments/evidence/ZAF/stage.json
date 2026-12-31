@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "ZAF-013;ZAF-012;ZAF-005",
-      "gaps": "No source found since October 2023 says one switch moves money between mobile money wallets and bank accounts: PayShap admits banks only and one wallet reaches it through a partner bank (ZAF-013).",
+      "gaps": "No source found shows that half or more of the country's banks and wallet providers are connected to one switch that moves money between wallets and bank accounts, or half or more of its adults, wallets or digital payments use it.",
       "note": "MTN's MoMo wallets are funded in real time from bank accounts through PayShap, via a partner bank (ZAF-013, May 2024), so 4. PayShap admits banks only, so not 5.",
       "as_at": "2026-12-07"
     }

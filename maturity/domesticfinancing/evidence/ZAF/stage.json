@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "financing",
-      "stage": "5",
+      "stage": "4",
       "budget": "spent",
       "commitment": "acted",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZAF-004;ZAF-003;ZAF-007",
-      "gaps": "All four questions are answered.",
-      "note": "Counted from the four questions by study-ladder-domesticfinancing.py.",
-      "as_at": "2026-12-16"
+      "stage_sources": "ZAF-012;ZAF-003;ZAF-015;ZAF-004;ZAF-005",
+      "gaps": "Stage 5 is not shown: spending test failed: 2025/26 outlay includes a R567m write-off, leaving audited R521m of R1,740m; 2024/25 availability does not reconcile with later rollovers.",
+      "note": "Counted from the four questions by study-ladder-domesticfinancing.py. On the stage 5 standard (R210) this is 4: Spending test failed: 2025/26 outlay includes a R567m write-off, leaving audited R521m of R1,740m; 2024/25 availability does not reconcile with later rollovers.",
+      "as_at": "2026-12-31"
     }
   ]
 }

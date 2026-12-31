@@ -12,4 +12,4 @@
 
 ***Also on file***. [SIGRHEP](<https://www.wearetech.africa/fr/fils/actualites/tech/niger-biometrie-paie-carrieres-la-fonction-publique-se-numerise>); [Solde2Budget](<https://www.wearetech.africa/fr/fils/actualites/tech/niger-biometrie-paie-carrieres-la-fonction-publique-se-numerise>).
 
-***Not found***. No source says who runs SIGEPAP-GNN since its handover. No source names three or more systems that government staff built, run or maintain.
+***Not found***. No source found shows that half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are built, run or maintained by the government's own staff.

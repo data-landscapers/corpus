@@ -10,4 +10,4 @@
 
 ***Also on file***. [e-industrie.gov.tn](<https://www.lapresse.tn/2026/08/28/tunisie-lancement-dune-plateforme-numerique-unifiee-pour-les-services-du-ministere-de-lindustrie/>).
 
-***Not found***. Nothing found says every company's beneficial owners are recorded.
+***Not found***. No source found shows that half or more of registered firms hold a digital identity or certificate they use with government.

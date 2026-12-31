@@ -10,4 +10,4 @@
 
 ***Also on file***. None found. He said the records had been collected over 11 years or more and reach nomads.
 
-***Not found***. No source found names another register or service that takes people's records from the civil registry.
+***Not found***. No source found shows that the population register holds 90 per cent or more of the population, and other registers take people's records from it.

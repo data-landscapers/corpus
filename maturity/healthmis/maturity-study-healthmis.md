@@ -43,7 +43,7 @@ Asked in order. Each is answered with a date and a link.
 | 2 Under way | Yes to 1 |
 | 3 National | Yes to 2 |
 | 4 Linked | Yes to 3 |
-| 5 Reporting rate published | Yes to 4 |
+| 5 Mature | The national system receives 90 per cent or more of the reports due from health facilities. *(R210)* |
 
 **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114; method §3.3)*. `study.json` holds this as three aspects: `system` (`inservice`, `underway`, `none`) for stage 1 and questions 1 and 2, `linked` (`linked`) for 3 and `completeness` (`published`) for 4.
 

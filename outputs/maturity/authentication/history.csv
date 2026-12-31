@@ -122,3 +122,11 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-31,MRT,dpi.id--authentication,ruling,5,4,MRT-002,The top stage needs a published figure for use of the digital ID; an app in service with no figure is not volume.
 2026-12-31,MUS,dpi.id--authentication,ruling,5,4,MUS-009,The top stage needs a published figure for use of the digital ID; an app in service with no figure is not volume.
 2026-12-31,SDN,dpi.id--authentication,ruling,5,4,SDN-011,The top stage needs a published figure for use of the digital ID; an app in service with no figure is not volume.
+2026-12-31,CPV,dpi.id--authentication,ladder,5,4,CPV-008;CPV-012,Stage 5 standard (R210): No share of online services using national authentication.
+2026-12-31,ETH,dpi.id--authentication,ladder,5,4,ETH-011;ETH-017;ETH-016,Stage 5 standard (R210): MESOB requires Fayda login (180 or so services); eservices portal (936) also allows email login; share not established.
+2026-12-31,MAR,dpi.id--authentication,ladder,5,4,MAR-015;MAR-009;MAR-014;MAR-048,Stage 5 standard (R210): 874 online services; no count of those using national authentication.
+2026-12-31,MWI,dpi.id--authentication,ladder,5,4,MWI-026;MWI-028;MWI-012,"Stage 5 standard (R210): Held. Six services on the Bomalathu portal, 19 being integrated; nothing says they sign users in with the national ID."
+2026-12-31,NGA,dpi.id--authentication,ladder,5,4,NGA-006;NGA-037;NGA-003,Stage 5 standard (R210): No count of online government services using NINAuth.
+2026-12-31,SOM,dpi.id--authentication,ladder,5,4,SOM-008;SOM-011;SOM-017,"Stage 5 standard (R210): 25 integrated services (UNDP, May 2026), but no share of online government services."
+2026-12-31,TUN,dpi.id--authentication,ladder,5,4,TUN-017;TUN-016,Stage 5 standard (R210): Khadamet and e-bawaba use E-Houwiya; no count of online services that do against all.
+2026-12-31,UGA,dpi.id--authentication,ladder,5,4,UGA-030;UGA-028;UGA-029;UGA-022;UGA-050,Stage 5 standard (R210): UgPass integrated into four systems; same plan says 62% of priority services are online. Held in evidence store.

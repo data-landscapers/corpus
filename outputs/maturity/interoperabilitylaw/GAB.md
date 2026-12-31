@@ -8,4 +8,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No regulation, decree or order made under it in the last three years has been found. No public body has been found in that period exchanging data because it requires it.
+***Not found***. No source found shows that the law has been applied repeatedly in the past three years: four or more orders, agreements or exchanges made because it requires them, or an official count.

@@ -10,4 +10,4 @@
 
 ***Also on file***. [National biometric ID card system](<https://www.biometricupdate.com/202508/new-biometric-id-card-center-opens-for-citizens-in-northern-cameroon>); [BUNEC civil registration](<https://www.biometricupdate.com/202501/new-civil-registration-law-refocuses-cameroons-push-for-sdg-16-9-legal-id-target>).
 
-***Not found***. UNHCR's report gives 18,050 refugees as enrolled for the government card in one place and as holding it in another.
+***Not found***. No source found shows that half or more of the adult refugees or displaced people have a registered SIM, a mobile money or bank account, or a national digital ID.

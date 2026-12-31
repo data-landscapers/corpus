@@ -10,4 +10,4 @@
 
 ***Also on file***. [NCI_CRVS system](<https://statistics.gov.rw/statistical-publications/vital-statistics/rwanda-vital-statistics-report-2025>); [National Digital Civil Registration and Vital Statistics system](<https://www.minaloc.gov.rw/news-detail/rwanda-completes-digitalisation-of-crvs-modules>); [Higher Education Performance Measurement Framework](<https://taarifa.rw/2026/09/16/rwanda-building-data-driven-framework-to-measure-quality-of-higher-education/>).
 
-***Not found***. No source found shows statistics from three administrative sources, each published twice since October 2023.
+***Not found***. No source found shows that half or more of the administrative sources named in the national statistics strategy yield statistics published every year.

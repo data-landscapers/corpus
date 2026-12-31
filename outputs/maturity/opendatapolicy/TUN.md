@@ -8,4 +8,4 @@
 
 ***Also on file***. [Mizaniatouna](<https://www.opengovpartnership.org/documents/tunisia-results-report-2023-2025/>); [National Open Data Registry](<https://www.opengovpartnership.org/documents/tunisia-results-report-2023-2025/>); [Portail National des Données Ouvertes (data.gov.tn)](<https://www.opengovpartnership.org/fr/members/tunisia/commitments/TN0053/>).
 
-***Not found***. No source found reports the national strategy written under the decree to have been adopted.
+***Not found***. No source found shows that half or more of ministries have released data under the policy.

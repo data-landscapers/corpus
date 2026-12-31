@@ -9,10 +9,10 @@
       "linked": "linked",
       "cap": "",
       "flags": "",
-      "stage_sources": "UGA-005;UGA-002",
+      "stage_sources": "UGA-007;UGA-001",
       "gaps": "",
-      "note": "Reassessed 2026-11-04, 4 to 5: the national voter register was compiled from biometric data taken from the National Identification and Registration Authority, a 2025 report says. Voters could check it in 2025.",
-      "as_at": "2026-11-04"
+      "note": "Stage 5 standard (R210): The Electoral Commission's election report gives 21,649,067 registered of 22,491,173 projected eligible citizens, 96.3%; its December 2025 statement gives a similar roll. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

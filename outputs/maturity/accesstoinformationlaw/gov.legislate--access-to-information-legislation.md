@@ -1,6 +1,6 @@
 # Access to information legislation: access to information law
 
-*As at 2026-12-07.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The African Commission's Declaration of Principles on Freedom of Expression and 
 | 2 Preparing | Yes to 1: a bill or draft, and no law in force |
 | 3 Establishing | Yes to 1 and 2: a law in force |
 | 4 Operating | Yes to 1, 2 and 3: rules made under it, or its oversight body set up |
-| 5 Mature | Yes to all four: a dated decision under the law on a named request or body, or the oversight body's own figures, in the last three years |
+| 5 Mature | The law has been applied repeatedly in the past three years: four or more dated decisions, orders or penalties by a court or the oversight body on named requests or public bodies, or an official count of requests or complaints decided. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 11 |
-| 4 Operating | 13 |
+| 5 Mature | 6 |
+| 4 Operating | 18 |
 | 3 Established | 9 |
 | 2 Nascent | 13 |
 | 1 Absent | 6 |
@@ -30,93 +30,60 @@ The African Commission's Declaration of Principles on Freedom of Expression and 
 
 ## Countries
 
-### Cote d'Ivoire: 5 Mature
-
-Côte d'Ivoire's 2013 access law is in force; its commission received 14 appeals in 2023 and granted 10.
-
-- The return reports that the oversight institution received 14 appeals in January-December 2023 (10 granted in full, 4 pending) and that 231,672 formal requests were received, 1,471 denied ([source, 2023](https://www.unesco.org/sites/default/files/medias/fichiers/2024/11/CotedIvoire_SDG16102_2024.pdf)).
-- The return says the oversight institution (the CAIDP) published an annual report in 2023 and asked public bodies to keep statistics, so the body the law provides for is working ([source, 2023](https://www.unesco.org/sites/default/files/medias/fichiers/2024/11/CotedIvoire_SDG16102_2024.pdf)).
-- Commissioner Bamba Karamoko of Cote d'Ivoire's CAIDP said law no. 2013-867 of 23 December 2013 guarantees anyone the right to obtain public documents from administrations ([source, 2013-12-23](https://pressecotedivoire.fr/22339-acces-a-linformation-publique-lanp-forme-les-journalistes-a-mieux-exercer-leur-droit)).
-
 ### Ghana: 5 Mature
 
-Ghana's 2019 Right to Information Act is in force, and its commission fined 254 public institutions in August 2026 for missed reports.
+Ghana's Right to Information Commission resolved 57 of 119 review applications in 2025 and fined the finance ministry in April 2026 for ignoring a request.
 
-- The RTI Commission, in a press release of 5 August 2026, imposed administrative penalties of GHS 20,000 each on 254 public institutions for not filing 2025 annual RTI reports; the penalty is for missed reports, not a decision on a request ([source, 2026-08-05](https://www.graphic.com.gh/news/general-news/upsa-37-military-hospital-among-254-public-institutions-fined-by-rti-commission-over-report-delays.html)).
-- GNA reports that the Right to Information Commission, with a board chairman, exists and is empowered by the Act to oversee and enforce compliance, as of the 2026 stakeholders conference ([source, 2026-09-26](https://gna.org.gh/2026/09/rti-act-public-institutions-urged-to-provide-accurate-timely-information-to-citizens/)).
-- The Fourth Estate says Ghana's RTI law was passed in 2019 and requires public institutions to release information, and it counted 21 institutions that failed to release information in 24 requests, January 2025 to July 2026 ([source, 2019](https://thefourthestategh.com/2026/09/transparency-in-words-secrecy-in-practice-how-mdas-are-betraying-govts-transparency-pledge)).
+- The Right to Information Commission's 2025 annual report says it received 99 applications for review in 2025 and, with 20 carried over, had 119 under consideration, of which 57 were successfully resolved and 7 went to formal determination (29 determinations in 2024; 93 over 2021-2025) ([source, 2025](https://rtic.gov.gh/wp-content/uploads/2026/11/2025-Annual-Report_compressed-2.pdf)).
+- The Right to Information Commission imposed administrative penalties totalling GH₵220,000 on four public institutions under s.71(2)(f) of Act 989 after hearings and determinations ([source, 2026-02-05](https://rtic.gov.gh/wp-content/uploads/2026/03/RTIC-IMPOSES-FINES-AND-DIRECTIVE.pdf)).
+- The Daily Searchlight reports that the Right to Information Commission, in a determination dated 21 April 2026 on an application by Wilberforce Asare, imposed a GHc100,000 administrative penalty on the Ministry of Finance for failing to respond under Act 989 and directed it to provide the requested information within seven days of receiving the determination ([source, 2026-04-21](https://www.thedailysearchlight.com/finance-ministry-fined-ghc100000-00-by-rti-commission/)).
+- The Right to Information Commission's 2025 annual report counts 2,811 requests for information processed by public institutions in 2025 (from 819 applications), of which 1,905 (67.8%) were fully approved and about 15.6% rejected ([source, 2025](https://rtic.gov.gh/wp-content/uploads/2026/11/2025-Annual-Report_compressed-2.pdf)).
 
 ### Kenya: 5 Mature
 
-Kenya's 2016 Access to Information Act is in force; its oversight commission ordered a public institute to release requested records in June 2025.
+Kenya's oversight commission issued 62 orders under the 2016 Access to Information Act in the year to June 2025.
 
+- The Commission on Administrative Justice's annual report says it issued a total of 62 orders under the Access to Information Act in FY2024/25, some of them enforced as decrees of the High Court ([source, 2025-06](https://www.ombudsman.go.ke/sites/default/files/2026-07/CAJ%20Annual%20Report%202024-25.pdf)).
 - The Commission on Administrative Justice says it ordered the Kenya Institute of Management's CEO on 16 June 2025 to release records requested under the Act, and the applicant confirmed receipt on 24 June 2025 ([source, 2025-06-16](https://www.ombudsman.go.ke/kenya-institute-management-complies-commissions-orders-releases-requested-information)).
-- The Star reports that the 2023 Access to Information Regulations, made under the Act, define proactive disclosure and set what public entities must publish ([source, 2023](https://www.the-star.co.ke/news/2026-09-27-state-vows-proactive-disclosure-as-kenya-marks-access-to-information-day)).
-- The document is the text of Kenya's Access to Information Act, 2016, which gives effect to Article 35 of the Constitution, sets out a right to information and how to apply to public entities, and confers oversight and enforcement on the Commission on Administrative Justice; the text carries no assent or commencement date, so the year is the Act's ([source, 2016](https://www.rti-rating.org/wp-content/uploads/Kenya.pdf)).
-
-### Liberia: 5 Mature
-
-Liberia's 2010 Freedom of Information Act is in force; in October 2026 its commission ordered a state agency to release records and fined it.
-
-- The Commission ordered the EPA to release the requested records within 15 working days and fined it L$9,000 for withholding them ([source, 2026-10](https://thedaylight.org/2026/10/11/the-daylight-wins-transparency-battle-against-epa/)).
-- The article reports the Independent Information Commission, with an Executive Director and outreach and compliance directors, running a compliance campaign under the Freedom of Information Act from 11 August to 2 September 2026; the document gives no date for the Commission's setting up, so this is dated to its publication on 6 September 2026 ([source, 2026-09-06](https://gnnliberia.com/iic-cental-step-up-transparency-anti-corruption-drive/)).
-- The article says the Independent Information Commission is enforcing compliance with the country's Freedom of Information Act of 2010 across public bodies ([source, 2010](https://gnnliberia.com/iic-cental-step-up-transparency-anti-corruption-drive/)).
+- The Commission on Administrative Justice says that on 25 August 2025 it ordered a Nakuru County Government Chief Officer to give an applicant, within 21 days, a redacted contract and the priced bill of quantities for the Gatongu Borehole Equipping Project under the Access to Information Act, 2016 ([source, 2025-08-25](https://www.ombudsman.go.ke/county-government-nakuru-ordered-release-information)).
+- JusticeWatch Kenya reports that the High Court ruled the Commission on Administrative Justice had breached an applicant's right of access to information under Article 35 and ordered it to give him the status of each of his complaints within two months, refusing damages ([source, 2025-12-23](https://justicewatchkenya.com/article/high-court-finds-caj-breached-constitutional-rights-and-orders-disclosure-of-complaint-statuses)).
 
 ### Malawi: 5 Mature
 
-Malawi's Access to Information Act has run since 2020; its oversight body reported over 36,000 requests handled in the year to March 2025.
+Malawi's Human Rights Commission counted 36,634 information requests to 15 institutions in its 2024-2025 report, of which 35,380 were accepted.
 
+- The Malawi Human Rights Commission's 2024-2025 report says that 15 institutions which copied it their annual reports received 36,634 requests for information, of which 35,380 were accepted, 1,243 pending and 11 denied ([source, 2025-03](https://mhrcmw.org/download/access-to-information-implementation-progress-report-2024-2025/)).
 - The commission's report for April 2024 to March 2025 says information holders processed over 36,000 requests with 11 rejections; the article is dated 11 October 2025 and the report was presented on the Friday before ([source, 2025-10-10](https://africabrief.substack.com/p/malawi-advances-information-access)).
-- The article reports that the Malawi Human Rights Commission, which the Act makes its oversight body, issued a notice to the company Mota-Engil to assess whether it had mechanisms to comply with the Act; the High Court on 6 March 2026 found the decision to assess was neither illegal nor unreasonable. The notice itself is undated; the date is the ruling's ([source, 2026-03-06](https://www.maraviexpress.com/access-to-information-act-applies-to-private-companies-undertaking-malawi-government-contracts-rules-the-high-court/)).
-- The article says the Access to Information Act (ATIA), which gives public access to government-held information, became operational in September 2020 ([source, 2020-09](https://africabrief.substack.com/p/malawi-advances-information-access)).
-
-### Mozambique: 5 Mature
-
-Mozambique's 2014 Right to Information Law is in force; the Ombudsman reported 60,433 requests under it in 2024; no rules made under it were found.
-
-- This document is the text of Lei n.º 34/2014 of 31 December 2014, the Lei do Direito à Informação, passed by the Assembleia da República to set the legal mechanisms for exercising the right to information; it applies to State bodies, direct and indirect administration, local authorities and private entities doing public-interest work or using public resources ([source, 2014-12-31](https://web.archive.org/web/20220528192546/http://cscs.gov.mz/wp-content/uploads/2022/03/Lei-de-Direito-a-Informacao.pdf)).
-- Carta de Moçambique reports that Mozambique's Law 34/2014 on the Right to Information, passed by Parliament on 26 November 2014, is being implemented, per the Ombudsman's annual report to the Assembly ([source, 2024](https://cartamz.com/destaque/47502/provedor-de-justica-garante-haver-melhorias-na-implementacao-da-lei-do-direito-a-informacao/)).
-- The Ombudsman's annual report says public bodies received 60,433 information requests in 2024, of which 57,998 were granted (95%), 1,589 denied and 846 pending ([source, 2024](https://cartamz.com/destaque/47502/provedor-de-justica-garante-haver-melhorias-na-implementacao-da-lei-do-direito-a-informacao/)).
+- In a determination released on 3 May 2024, the Malawi Human Rights Commission ordered the Ministry of Foreign Affairs to disclose information on diplomats' appointments requested by journalist Suzgo Chitete, rejecting its national security grounds ([source, 2024-05-03](https://mwnation.com/mhrc-orders-government-to-release-info/)).
 
 ### Nigeria: 5 Mature
 
 Nigeria's 2011 Freedom of Information Act is in force, the Justice Ministry tracks compliance reports, and courts enforced it in 2025 and 2026.
 
-- This document is the text of the Freedom of Information Act, 2011, passed by both Houses on 24 May 2011 and assented to by President Jonathan on 28 May 2011; it establishes a right of any person to request information held by public institutions ([source, 2011-05-28](https://nimasa.gov.ng/wp-content/uploads/2026/05/freedom-of-information-act.pdf)).
-- The OGP review of Nigeria's 2026-2029 action plan cites Ministry of Justice figures from the annual FOI reports filed with it: 180 ministries, departments and agencies did not file in 2025, up from 26 in 2024, and those processing requests fell from 102 to 61 ([source, 2025](https://www.opengovpartnership.org/wp-content/uploads/2026/11/Nigeria_Action-Plan-Review_2026-2029_For-Public-Comment.pdf)).
 - A Federal High Court in Lagos (Justice Aneke) ruled on 24 February 2026, in a suit on a journalist's October 2020 request, that the Nigeria Shippers Council breached the Freedom of Information Act and ordered it to disclose the information or give reasons for withholding it ([source, 2026-02-24](https://mediarightsagenda.org/federal-high-court-rules-that-foi-act-overrides-other-laws-in-journalists-suit-against-nigeria-shippers-council/)).
-
-### Seychelles: 5 Mature
-
-Seychelles' 2018 Access to Information Act is in force, and its commission found public bodies in breach and ordered disclosure in 2024.
-
-- The Information Commission found the Agriculture Department in breach of sections 11(1), 12 and 21 of the Act and closed the case on 15 November 2024 ([source, 2024-11-15](https://www.infocom.sc/wp-content/uploads/2025/03/20.-Decision-Notice-Ms.-Rassool-v.-Agriculture-Department-002-002.pdf)).
-- The Information Commission found the Planning Authority non-compliant with sections 11 and 17 of the Act and ordered full access to the requested files within 5 days of its compliance letter ([source, 2024-05](https://www.infocom.sc/wp-content/uploads/2024/05/17.-Decision-Notice-Ms.-Karen-Domingue-v.-Seychelles-Planning-Authority.pdf)).
-- The Access to Information Act was enacted on 20 July 2018 and is the law the Information Commission's November 2025 whitepaper reviews and proposes to amend ([source, 2018](https://www.infocom.sc/wp-content/uploads/ATIA-Updated-Whitepaper-10.11.2025.pdf)).
+- In suit FHC/ABJ/CS/1631/2023 the Federal High Court, Abuja, held NNPCL a public institution under the FOI Act and ordered it by mandamus to supply the information HEDA Resources Centre had requested on a $3 billion crude-for-cash loan ([source, 2025-10-13](http://saharareporters.com/sites/default/files/2026-01/12.%20Judgment%20%28HEDA%20v.%20NNPCL%29-min.pdf)).
+- Punch reports the Court of Appeal dismissed the CBN's appeal and upheld the order to disclose 2016-2020 Hajj forex subsidy details requested by HEDA under the FOI Act ([source, 2025-09-15](https://punchng.com/acourt-orders-cbn-to-disclose-hajj-forex-subsidy/)).
+- Punch reports Justice H.J. Yilwa of the Federal High Court ordered the National Population Commission on 15 July 2025 to release procurement records requested by NEFGAD under the Freedom of Information Act ([source, 2025-07-15](https://punchng.com/foi-act-court-orders-npc-to-release-procurement-records-to-nefgad/)).
+- Justice Binta Nyako of the Federal High Court ordered the Ministry to release the Ondo cash-transfer beneficiary list within seven days and awarded N2m damages for breaching the applicant's right under the FOI Act ([source, 2025-11-03](https://punchng.com/court-orders-ministry-to-release-names-of-ondo-cct-beneficiaries/)).
 
 ### Sierra Leone: 5 Mature
 
-Sierra Leone's 2013 access act is in force; its commission fined two bodies in 2024 and 2025, and a replacement bill reached Cabinet in 2026.
+Sierra Leone's access commission reported 52,944 of 53,126 information requests answered in 2025; a bill before Parliament would replace the 2013 act.
 
+- The Right to Access Information Commission's 2024 annual report says that of 15,860 requests to public authorities in 2024 (62 bodies reporting), 15,336 (97%) were granted and ten denied, and that the Commission received ten formal complaints, of which five were resolved and five pending ([source, 2024](https://raic.gov.sl/images/downloads/RAIC-ANNUAL-REPORT-2024.pdf)).
+- The Right to Access Information Commission's chairman said at the launch of its annual report that 53,126 information requests were recorded nationwide in 2025, of which 52,944 (about 99.66 percent) were processed and answered ([source, 2025](https://thecalabashnewspaper.com/archives/67233)).
 - The Right to Access Information Commission ordered Freetown City Council on 13 October 2025 to release requested documents within seven days and fined it Le 70,000 for breaching the Act ([source, 2025-10-13](https://www.raic.gov.sl/index.php/all-categories-list/news/raic-fines-freetown-city-council-le-70-000-for-failing-to-release-information)).
 - The Commission fined the Corporate Affairs Commission NLe80,000 for missing the 15-working-day deadline on a request of 18 June 2024 and ordered the information provided ([source, 2024-09-30](https://www.raic.gov.sl/index.php/all-categories-list/press-release/raic-fines-corporate-affairs-commission-nle80-000-for-non-compliance)).
-- This document is the text of the Right to Access Information Act, 2013 (Act No. 2 of 2013), passed in Parliament on 29 October 2013 and signed by the President on 31 October 2013, giving every person a right to access information held by public authorities ([source, 2013](https://raic.gov.sl/images/downloads/Right-access-information-act-2013.pdf)).
 
 ### South Africa: 5 Mature
 
-The Information Regulator enforced the 2000 access law in May 2026, ordering a mining firm to disclose records; no source found reports request volumes.
+South Africa's Information Regulator has issued at least five enforcement notices under the 2000 access law since July 2024, the latest in November 2026.
 
-- The Information Regulator issued an enforcement notice on 22 May 2026 under section 77J(1)(a) of PAIA directing Sibanye-Stillwater to grant a complainant access to compliance reports, after a complaint lodged on 15 September 2023 and an investigation report ([source, 2026-05-22](https://www.mondaq.com/southafrica/contracts-and-commercial-law/1797238/landmark-ruling-for-private-bodies-under-paia-information-regulators-enforcement-notice-against-mining-house)).
-- ITWeb reports that the Information Regulator, headed by chairperson Pansy Tlakula, is set up and holds the oversight mandate for the Promotion of Access to Information Act, and held a media briefing at its new headquarters in Woodmead on 31 August 2026 ([source, 2026-08-31](https://www.itweb.co.za/article/inforeg-concerned-by-alarming-rate-of-data-breaches/rxP3jqBE2ZLMA2ye)).
-- The Parliament media statement treats PAIA as the operating law, with existing PAIA court rules that the proposed amended rules would repeal; the document gives no year for the Act, so it is dated to the statement's publication ([source, 2026-09-23](https://www.parliament.gov.za/press-releases/media-statement-justice-committee-approves-publication-proposed-amended-paia-court-rules-enhance-transparency-and-access-justice)).
-
-### Uganda: 5 Mature
-
-Uganda's Access to Information Act has had regulations since 2011 and the High Court applied it in 2026; no information commission oversees it.
-
-- This document is the text of the Access to Information Act, 2005, assented to on 7 July 2005 and commencing on a day the Minister appoints by statutory instrument; it gives every citizen a right of access to records of public bodies ([source, 2005-07-07](https://www.judiciary.go.ug/files/downloads/access%20to%20informatioinformation%20Act2005.pdf)).
-- AFIC's May 2024 presentation says the Access to Information Act (2005) has Regulations (2011) that specify the information citizens can request and the exemptions ([source, 2011](https://www.africafoicentre.org/access-to-information-in-uganda-prospects-and-hurdles/)).
-- The High Court of Uganda (Civil Division) on 7 August 2026 allowed UNEB's appeal against a Chief Magistrates Court order, made on a complaint against an information officer's decision under the ATIA, that had compelled release of a candidate's examination scripts, and set aside UGX 12,000,000 damages ([source, 2026-08-07](https://www.mmaks.co.ug/articles/2026/08/21/examination-scripts-are-personal-data-high-court-sets-aside-order-compelling)).
+- The Information Regulator's enforcement notice of 22 May 2026 ordered Sibanye Stillwater to set aside its refusal of access to records requested under PAIA ([source, 2026-05-22](https://www.inforegulator.org.za/wp-content/uploads/2026/06/MEDIA-STATEMENT-INFORMATION-REGULATOR-ISSUES-ENFORCEMENT-NOTICES-FOR-THE-CONTRAVENTIONS-OF-POPIA-AND-PAIA-BY-PUBLIC-AND-PRIVATE-BODIES.pdf)).
+- ITWeb reports that the Information Regulator, in an enforcement notice dated 16 November 2026, set aside the department's refusal of a PAIA request and ordered release of a legal opinion within 10 days ([source, 2026-11-16](https://www.itweb.co.za/article/inforeg-calls-out-dpsa-in-cellphone-allowance-dispute/rW1xL75nkZPMRk6m)).
+- The Information Regulator says that on 2 August 2024 it issued an enforcement notice to the State Security Agency directing it to release records following a journalist's PAIA complaint ([source, 2024-08-02](https://inforegulator.org.za/wp-content/uploads/2020/07/Media-Address-Quarter-1-progress-on-PAIA-and-POPIA-cases-11-September-2024-Final.pdf)).
+- The Information Regulator's annual report 2024/25 lists a PAIA enforcement notice in Rootman v Rustenburg Local Municipality, finalised on 19 July 2024 ([source, 2024-07-19](https://inforegulator.org.za/wp-content/uploads/2025/11/Information-Regulator-Annual-Report-2025-210mm-x-260mm-1.pdf)).
+- The Information Regulator's annual report 2024/25 lists a PAIA enforcement notice in Organisation Undoing Tax Abuse v Road Traffic Management Corporation, finalised on 6 February 2025 ([source, 2025-02-06](https://inforegulator.org.za/wp-content/uploads/2025/11/Information-Regulator-Annual-Report-2025-210mm-x-260mm-1.pdf)).
 
 ### Benin: 4 Operating
 
@@ -131,6 +98,14 @@ Burkina Faso's 2015 access law is in force and existing bodies oversaw it in 202
 
 - Burkina Faso's government told UNESCO's 2024 SDG 16.10.2 survey, for the year 2023, that Law No. 051-2015/CNT on the right of access to public information and administrative documents gives the legal guarantee ([source, 2023](https://www.unesco.org/sites/default/files/medias/fichiers/2024/11/BurkinaFaso_SDG16102_2024.pdf)).
 - The government told UNESCO that the law's oversight is held by the national data protection commission, the national human rights commission, a ministry or agency and the Conseil Supérieur de la Communication, which in 2023 published an annual report, gave guidance and training, raised awareness and kept statistics on requests or appeals ([source, 2023](https://www.unesco.org/sites/default/files/medias/fichiers/2024/11/BurkinaFaso_SDG16102_2024.pdf)).
+
+### Cote d'Ivoire: 4 Operating
+
+Côte d'Ivoire's 2013 access law is in force; its commission received 14 appeals in 2023 and granted 10.
+
+- The return reports that the oversight institution received 14 appeals in January-December 2023 (10 granted in full, 4 pending) and that 231,672 formal requests were received, 1,471 denied ([source, 2023](https://www.unesco.org/sites/default/files/medias/fichiers/2024/11/CotedIvoire_SDG16102_2024.pdf)).
+- The return says the oversight institution (the CAIDP) published an annual report in 2023 and asked public bodies to keep statistics, so the body the law provides for is working ([source, 2023](https://www.unesco.org/sites/default/files/medias/fichiers/2024/11/CotedIvoire_SDG16102_2024.pdf)).
+- Commissioner Bamba Karamoko of Cote d'Ivoire's CAIDP said law no. 2013-867 of 23 December 2013 guarantees anyone the right to obtain public documents from administrations ([source, 2013-12-23](https://pressecotedivoire.fr/22339-acces-a-linformation-publique-lanp-forme-les-journalistes-a-mieux-exercer-leur-droit)).
 
 ### Ethiopia: 4 Operating
 
@@ -148,12 +123,28 @@ The Gambia's 2021 Access to Information Act is in force and its commission is at
 - The Information Commission, with Deputy Chairperson John Charles Njie, is in operation and implements the Access to Information Act; dated to publication ([source, 2026-09-25](https://thepoint.gm/africa/gambia/national-news/information-commission-trains-csos-on-access-to-information-data-protection)).
 - The Gambia Immigration Department, in a press release reported by Gambiana, reaffirmed its commitment to the Access to Information Act, 2021 ([source, 2026-10-13](https://gambiana.com/gid-denies-losing-access-to-national-id-card-data/)).
 
+### Liberia: 4 Operating
+
+Liberia's 2010 Freedom of Information Act is in force; in October 2026 its commission ordered a state agency to release records and fined it.
+
+- The Commission ordered the EPA to release the requested records within 15 working days and fined it L$9,000 for withholding them ([source, 2026-10](https://thedaylight.org/2026/10/11/the-daylight-wins-transparency-battle-against-epa/)).
+- The article reports the Independent Information Commission, with an Executive Director and outreach and compliance directors, running a compliance campaign under the Freedom of Information Act from 11 August to 2 September 2026; the document gives no date for the Commission's setting up, so this is dated to its publication on 6 September 2026 ([source, 2026-09-06](https://gnnliberia.com/iic-cental-step-up-transparency-anti-corruption-drive/)).
+- The article says the Independent Information Commission is enforcing compliance with the country's Freedom of Information Act of 2010 across public bodies ([source, 2010](https://gnnliberia.com/iic-cental-step-up-transparency-anti-corruption-drive/)).
+
 ### Morocco: 4 Operating
 
 Morocco's 2018 law on the right of access to information is in force and its commission is at work; no source found reports its decisions.
 
 - The Ministry of Justice reports that the Right to Access Information Commission, led by its president, signed a partnership agreement with the minister on 31 March 2026, showing the commission is set up and running the national portal ([source, 2026-03-31](https://justice.gov.ma/2026/03/31/%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A9-%D8%A7%D9%86%D8%B6%D9%85%D8%A7%D9%85-%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D8%AF%D9%84-%D8%A5%D9%84%D9%89-%D8%A7/)).
 - The Ministry of Justice says requests and complaints are filed and processed under Law No. 31.13 on the right of access to information, which names the bodies covered in its article 2; the document gives no year for the law, so it is dated to its publication ([source, 2026-03-31](https://justice.gov.ma/2026/03/31/%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D8%A7%D8%AA%D9%81%D8%A7%D9%82%D9%8A%D8%A9-%D8%A7%D9%86%D8%B6%D9%85%D8%A7%D9%85-%D9%88%D8%B2%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%B9%D8%AF%D9%84-%D8%A5%D9%84%D9%89-%D8%A7/)).
+
+### Mozambique: 4 Operating
+
+Mozambique's 2014 Right to Information Law is in force; the Ombudsman reported 60,433 requests under it in 2024; no rules made under it were found.
+
+- This document is the text of Lei n.º 34/2014 of 31 December 2014, the Lei do Direito à Informação, passed by the Assembleia da República to set the legal mechanisms for exercising the right to information; it applies to State bodies, direct and indirect administration, local authorities and private entities doing public-interest work or using public resources ([source, 2014-12-31](https://web.archive.org/web/20220528192546/http://cscs.gov.mz/wp-content/uploads/2022/03/Lei-de-Direito-a-Informacao.pdf)).
+- Carta de Moçambique reports that Mozambique's Law 34/2014 on the Right to Information, passed by Parliament on 26 November 2014, is being implemented, per the Ombudsman's annual report to the Assembly ([source, 2024](https://cartamz.com/destaque/47502/provedor-de-justica-garante-haver-melhorias-na-implementacao-da-lei-do-direito-a-informacao/)).
+- The Ombudsman's annual report says public bodies received 60,433 information requests in 2024, of which 57,998 were granted (95%), 1,589 denied and 846 pending ([source, 2024](https://cartamz.com/destaque/47502/provedor-de-justica-garante-haver-melhorias-na-implementacao-da-lei-do-direito-a-informacao/)).
 
 ### Namibia: 4 Operating
 
@@ -169,6 +160,14 @@ Senegal's 2025 access to information law has decrees made under it, but its comm
 - The document is the text of Loi n° 2025-15 on access to information, adopted by the National Assembly on 26 August 2025, promulgated at Dakar on 4 September 2025 and published in the Journal Officiel of 25 September 2025 ([source, 2025](https://www.archives.sn/api/fichiers/e05027c9-f6f2-4f70-a313-b0ee81cf2c08)).
 - Ouestaf News reports that the decree on the organisation and functioning of CONAI was signed in October 2025, though CONAI is still not operational ([source, 2025-10](https://www.ouestaf.com/senegal-acces-a-linformation-la-loi-votee-peu-deffet/)).
 - Justice Sans Frontière cites implementing decree no. 2025-1837, article 33, made under the access to information law, which requires prior referral to CONAI before any court appeal ([source, 2025](https://www.seneweb.com/fr/news/Justice/la-conai-toujours-pas-installee-un-an-apres-son-adoption-un-blocage-juridique-concret-selon-el-amath-thiam_n_500254.html)).
+
+### Seychelles: 4 Operating
+
+Seychelles' 2018 Access to Information Act is in force, and its commission found public bodies in breach and ordered disclosure in 2024.
+
+- The Information Commission found the Agriculture Department in breach of sections 11(1), 12 and 21 of the Act and closed the case on 15 November 2024 ([source, 2024-11-15](https://www.infocom.sc/wp-content/uploads/2025/03/20.-Decision-Notice-Ms.-Rassool-v.-Agriculture-Department-002-002.pdf)).
+- The Information Commission found the Planning Authority non-compliant with sections 11 and 17 of the Act and ordered full access to the requested files within 5 days of its compliance letter ([source, 2024-05](https://www.infocom.sc/wp-content/uploads/2024/05/17.-Decision-Notice-Ms.-Karen-Domingue-v.-Seychelles-Planning-Authority.pdf)).
+- The Access to Information Act was enacted on 20 July 2018 and is the law the Information Commission's November 2025 whitepaper reviews and proposes to amend ([source, 2018](https://www.infocom.sc/wp-content/uploads/ATIA-Updated-Whitepaper-10.11.2025.pdf)).
 
 ### South Sudan: 4 Operating
 
@@ -198,6 +197,14 @@ Tunisia's 2016 access law is in force; its oversight body was set up in 2017 and
 - The Presidency of the Government, answering a deputy's written question, said the access to information body INAI, nine members elected by Parliament for six years, has been working without its president and deputy, which has blocked legally valid meetings and suspended staff allowances ([source, 2025-11-30](https://www.lapresse.tn/2025/12/01/donnees-personnelles-et-acces-a-linformation-lexecutif-engage-une-mise-a-jour-urgente-du-cadre-juridique/)).
 - Tunisia's return to UNESCO's 2024 SDG 16.10.2 survey says a national information commission oversees the law, and reports 7,347 appeals received in January-December 2023 and 6,375 requests received in 2021 ([source, 2023](https://www.unesco.org/sites/default/files/medias/fichiers/2024/11/Tunisia_SDG16102_2024.pdf)).
 - Reporters sans frontières refers to Tunisia's organic law no. 22 of 2016 on access to information as the basis on which parliament could still renew the INAI council ([source, 2025-08](https://rsf.org/fr/tunisie-fermeture-de-l-instance-nationale-d-acc%C3%A8s-%C3%A0-l-information-un-nouveau-coup-port%C3%A9-au-droit-%C3%A0)).
+
+### Uganda: 4 Operating
+
+Uganda's Access to Information Act has had regulations since 2011 and the High Court applied it in 2026; no information commission oversees it.
+
+- This document is the text of the Access to Information Act, 2005, assented to on 7 July 2005 and commencing on a day the Minister appoints by statutory instrument; it gives every citizen a right of access to records of public bodies ([source, 2005-07-07](https://www.judiciary.go.ug/files/downloads/access%20to%20informatioinformation%20Act2005.pdf)).
+- AFIC's May 2024 presentation says the Access to Information Act (2005) has Regulations (2011) that specify the information citizens can request and the exemptions ([source, 2011](https://www.africafoicentre.org/access-to-information-in-uganda-prospects-and-hurdles/)).
+- The High Court of Uganda (Civil Division) on 7 August 2026 allowed UNEB's appeal against a Chief Magistrates Court order, made on a complaint against an information officer's decision under the ATIA, that had compelled release of a candidate's examination scripts, and set aside UGX 12,000,000 damages ([source, 2026-08-07](https://www.mmaks.co.ug/articles/2026/08/21/examination-scripts-are-personal-data-high-court-sets-aside-order-compelling)).
 
 ### Zambia: 4 Operating
 

@@ -10,4 +10,4 @@
 
 ***Also on file***. [Huawei Ascend 950-series AI training cloud offer](<https://enterpriseam.com/ai/2026/10/20/egypts-play-to-become-an-exporter-of-computing-power/>).
 
-***Not found***. No source found since October 2023 names or counts the users of national AI computing, models or datasets.
+***Not found***. No source found shows that half or more of the country's public universities or research institutes use its national AI computing, models or datasets.

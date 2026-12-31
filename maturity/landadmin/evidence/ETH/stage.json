@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "landmis",
-      "stage": "5",
+      "stage": "4",
       "system": "inservice",
       "joined": "joined",
       "tax": "linked",
       "cap": "",
       "flags": "",
       "stage_sources": "ETH-003;ETH-001",
-      "gaps": "Only Bishoftu, Adama and Shagar in Oromia are named as using eLand, and the platform's own site is the only source.",
-      "note": "The eLand platform's site says transfers, leases and mortgages are lodged on it in three Oromia cities, with map integration, valuation tools and land-tax payment, so stage 5.",
-      "as_at": "2026-11-11"
+      "gaps": "No source found shows that the land system holds half or more of the country's registered parcels, and land tax, duty or rates are assessed or paid from it.",
+      "note": "The eLand platform's site says transfers, leases and mortgages are lodged on it in three Oromia cities, with map integration, valuation tools and land-tax payment, so stage 5. On the stage 5 standard (R210) this is 4: Parcel share is met but no tax assessed or paid from that registry (NRLAIS) is shown; tax link only for eLand in a few cities.",
+      "as_at": "2026-12-31"
     }
   ]
 }

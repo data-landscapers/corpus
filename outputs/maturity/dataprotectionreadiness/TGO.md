@@ -12,4 +12,4 @@
 
 ***Also on file***. [Loi n°2019-014 du 29 octobre 2019](<https://lenouveaureporter.com/togo-lipdcp-lance-la-certification-des-correspondants-a-la-protection-des-donnees/>); [Instance de protection des données à caractère personnel (IPDCP)](<https://lenouveaureporter.com/togo-lipdcp-lance-la-certification-des-correspondants-a-la-protection-des-donnees/>).
 
-***Not found***. No ruling of the authority against a named organisation in the last three years has been found.
+***Not found***. No source found shows that half or more of the organisations the law requires to register or notify have done so, on the authority's own count.

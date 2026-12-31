@@ -10,4 +10,4 @@
 
 ***Also on file***. [ZamConnect](<https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00461498>); [ZamPay](<https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00461498>); [Digital Data Protection Compliance Management System](<https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00461498>); [ZELMIS](<https://www.mlss.gov.zm/?p=5144>); [ZILAS](<https://www.szi.gov.zm/?p=3792>); [Citizen Support Services Portal](<https://efficacynews.africa/2026/08/23/labour-ministry-pushes-digital-services-to-expand-access-across-zambia/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of ministries and agencies exchange data through the platform in routine use.

@@ -8,4 +8,4 @@
 
 ***Also on file***. [data.gouv.cd](<https://data.rhinocerosoftware.co/posts/lancement-de-la-plateforme-des-donnees-ouvertes-de-la-rdc-1/>); [National geological data bank (SGNC)](<https://the-port-brief.co.tz/article/regulation-of-the-mineral-and-raw-materials-sector-in-the-drc-measures-to-expand-state-control-and-ensure-the-preservation-of-geological-data>); [Système national intégré de gestion des données environnementales (SNIGDE)](<https://acp.cd/science-sante-environnement/rdc-alerte-sur-lurgence-delaborer-une-politique-de-gestion-des-donnees-environnementales/>).
 
-***Not found***. Nothing on the four questions.
+***Not found***. No source found shows that half or more of the ministries publish data for download in an open format.

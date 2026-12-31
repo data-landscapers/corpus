@@ -10,4 +10,4 @@
 
 ***Also on file***. [National Payment System Act Cap. 491A](<https://www.centralbank.go.ke/2026/09/21/draft-national-payment-system-policy-and-national-payment-system-bill-2026/>); [PesaLink](<https://www.linkedin.com/pulse/pesalinks-new-id-makes-bank-transfers-easier-bin1f>); [Mobile money](<https://techcabal.com/2026/09/24/kenswitch-launches-local-card-for-kenyan-financial-institutions/>); [Kenswitch Card](<https://techcabal.com/2026/09/24/kenswitch-launches-local-card-for-kenyan-financial-institutions/>); [PAPSS](<https://techreviewafrica.com/news/7347/papss-goes-live-at-im-bank-kenya-to-expand-cross-border-payments>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the licensed payment providers that are not banks connect to the national payment system on the same terms as banks.

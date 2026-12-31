@@ -8,4 +8,4 @@
 
 ***Also on file***. [National Cloud Policy](<https://techcabal.com/2026/06/17/why-nigerias-ai-future-depends-on-breaking-government-data-silos/>).
 
-***Not found***. No source from the last three years names a law, regulation, standard or guideline issued under the policy.
+***Not found***. No source found shows that half or more of ministries and agencies apply the policy's rules, on an official or independent count.

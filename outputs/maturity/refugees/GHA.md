@@ -10,4 +10,4 @@
 
 ***Also on file***. [Foreigner Identification Management System (FIMS)](<https://nia.gov.gh/fees-and-charges-2026/>).
 
-***Not found***. No source found since October 2023 counts refugees with a SIM, an account or a digital ID.
+***Not found***. No source found shows that half or more of the adult refugees or displaced people have a registered SIM, a mobile money or bank account, or a national digital ID.

@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "exchange",
-      "stage": "5",
+      "stage": "4",
       "exchange": "growing",
       "reach": "wider",
       "cap": "",
       "flags": "",
       "stage_sources": "ZAF-021;ZAF-024;ZAF-023",
-      "gaps": "",
-      "note": "Reassessed 2026-11-05: Teraco gives NAPAfrica peaks of over 4 Tbps in 2023 and 5 Tbps in February 2025, with global content networks present. It runs in Johannesburg, Cape Town and Durban with members from over 50 countries.",
-      "as_at": "2026-11-05"
+      "gaps": "No source found shows that half or more of the country's licensed internet providers exchange traffic at its exchanges.",
+      "note": "Reassessed 2026-11-05: Teraco gives NAPAfrica peaks of over 4 Tbps in 2023 and 5 Tbps in February 2025, with global content networks present. It runs in Johannesburg, Cape Town and Durban with members from over 50 countries. On the stage 5 standard (R210) this is 4: Proxy: a share of networks is measured, not of licensed internet providers.",
+      "as_at": "2026-12-31"
     }
   ]
 }

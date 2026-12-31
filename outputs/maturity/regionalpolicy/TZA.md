@@ -8,4 +8,4 @@
 
 ***Also on file***. [National Internet Data Centre (Kijitonyama)](<https://pctechmag.com/2015/06/tanzania-to-become-eac-ict-hub-sets-up-national-internet-data-centre-idc/>); [NAPA, the national addressing system](<https://www.mwananchi.co.tz/mw/habari/biashara/serikali-yaweka-mkazo-teknolojia-kuboresha-huduma-za-posta-usafirishaji-5632092>).
 
-***Not found***. Nothing on the four questions.
+***Not found***. No source found shows that half or more of the digital measures the country has agreed in its region are in force there, on the regional body's own count or an independent review.

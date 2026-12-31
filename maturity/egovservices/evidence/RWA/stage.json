@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "eservices",
-      "stage": "5",
+      "stage": "4",
       "services": "inservice",
       "gateway": "single",
       "usage": "published",
       "cap": "",
       "flags": "",
       "stage_sources": "RWA-008;RWA-011;RWA-012;RWA-009",
-      "gaps": "",
-      "note": "Restaged by hand 2026-11-11 (housekeeping 57): the one IremboAccount signs users in to the Development Board's business services (RWA-011) and to the ID agency's digital ID pre-enrolment (RWA-012), on a portal of 240 services; its published applications give 5.",
-      "as_at": "2026-11-11"
+      "gaps": "No source found shows that half or more of government services can be completed through one national portal, and its use is reported.",
+      "note": "Restaged by hand 2026-11-11 (housekeeping 57): the one IremboAccount signs users in to the Development Board's business services (RWA-011) and to the ID agency's digital ID pre-enrolment (RWA-012), on a portal of 240 services; its published applications give 5. On the stage 5 standard (R210) this is 4: Governance Scorecard (MINICT 2024): 11% fully digitised end to end; ICT strategy says 85% digitised by June 2024, a looser measure.",
+      "as_at": "2026-12-31"
     }
   ]
 }

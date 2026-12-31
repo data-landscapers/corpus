@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "exchange",
-      "stage": "5",
+      "stage": "4",
       "exchange": "growing",
       "reach": "wider",
       "cap": "",
       "flags": "",
       "stage_sources": "NGA-008;NGA-007;NGA-002",
-      "gaps": "",
-      "note": "Rebuild 2026-11-04: Google, Meta, Microsoft and TikTok peer at IXPN, its peak rose from 4 Gb/s in 2015 to 1.7 Tb/s in 2025, and IXPN reports regional connectivity in Abuja and Enugu (October 2026), now inside the as-at. Starlink, a foreign network, also peers at IXPN Lagos (NGA-013).",
-      "as_at": "2026-11-04"
+      "gaps": "No source found shows that half or more of the country's licensed internet providers exchange traffic at its exchanges.",
+      "note": "Rebuild 2026-11-04: Google, Meta, Microsoft and TikTok peer at IXPN, its peak rose from 4 Gb/s in 2015 to 1.7 Tb/s in 2025, and IXPN reports regional connectivity in Abuja and Enugu (October 2026), now inside the as-at. Starlink, a foreign network, also peers at IXPN Lagos (NGA-013). On the stage 5 standard (R210) this is 4: At most 73 provider-type members (32% of licensed); 127 providers had active users in early 2025 per TechCabal, so doubtful; licensed count from BusinessDay 2026-01.",
+      "as_at": "2026-12-31"
     }
   ]
 }

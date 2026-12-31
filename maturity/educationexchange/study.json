@@ -56,9 +56,9 @@
     "A link between two education systems is contracted, being built or piloted.",
     "Two education systems exchange data in use: the EMIS with the examinations body, teacher payroll or learner registration.",
     "Learners carry a unique identifier used by two or more education systems.",
-    "Learner records are linked to the national ID, civil registration, health or social protection."
+    "Half or more of learner records are linked to the national ID, civil registration, health or social protection."
    ],
-   "criteria_of": "c0d2194b5be3"
+   "criteria_of": "24713c4527ee"
   }
  ],
  "classes": [
@@ -114,7 +114,7 @@
   "counter": "first",
   "sub": "exchange",
   "gaps": {
-   "4": "No source found since October 2023 says learner records are linked to the national ID or another sector.",
+   "4": "No source found shows that half or more of learner records are linked to the national ID, civil registration, health or social protection.",
    "3": "No source found since October 2023 says one learner identifier is used across education systems.",
    "2": "No source found since October 2023 says two education systems exchange data in use.",
    "1": "No source found since October 2023 says a link between education systems is under way.",

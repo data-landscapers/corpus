@@ -10,4 +10,4 @@
 
 ***Also on file***. [Virecom](<https://www.gov.za/news/media-statements/deputy-minister-nomalungelo-gina-innovations-assist-people-disabilities-south>), a video sign-language interpreting service funded through the agency.
 
-***Not found***. No source found since October 2023 gives the results of an accessibility audit of public websites or digital services.
+***Not found***. No source found shows that an audit or survey finds half or more of public websites or digital services accessible to persons with disabilities.

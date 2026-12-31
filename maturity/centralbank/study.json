@@ -91,9 +91,9 @@
         "The central bank's payments mandate or e-money rules are being drafted, or it oversees payments by circular only.",
         "The central bank licenses or authorises mobile money, e-money or payment service providers.",
         "The central bank runs or oversees a payment switch, an instant payment system or an interbank retail clearing system in service in the country; a monetary union's shared system counts. A high-value settlement system (RTGS) alone does not.",
-        "The country is live on PAPSS: its banks or payment providers send and receive payments through it. Joining PAPSS, or a regional payment system, does not count."
+        "Half or more of the licensed payment providers that are not banks connect to the national payment system on the same terms as banks."
       ],
-      "criteria_of": "62b7b944fe55"
+      "criteria_of": "e318af08af6e"
     }
   ],
   "classes": [
@@ -151,7 +151,7 @@
     "counter": "first",
     "sub": "centralbank",
     "gaps": {
-      "4": "No source found since October 2023 says the country is live on PAPSS.",
+      "4": "No source found shows that half or more of the licensed payment providers that are not banks connect to the national payment system on the same terms as banks.",
       "3": "No source found since October 2023 says the central bank runs or oversees a national switch.",
       "2": "No source found since October 2023 says: does the central bank license payment providers.",
       "1": "No source found since October 2023 says: is a payments mandate being set up.",

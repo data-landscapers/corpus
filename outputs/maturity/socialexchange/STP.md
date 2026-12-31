@@ -10,4 +10,4 @@
 
 ***Also on file***. [Electronic cash transfer payment system](<https://documents1.worldbank.org/curated/en/099091725161547918/txt/BOSIB-92986af7-9307-44ac-b3b9-5f75cb4949c8.txt>).
 
-***Not found***. No source found since October 2023 says the registry is linked to the national ID and to another sector.
+***Not found***. No source found shows that half or more of the country's social protection programmes draw on the registry, and it is linked to the national ID.

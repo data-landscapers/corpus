@@ -8,4 +8,4 @@
 
 ***Also on file***. [Hassan Allam Digital Infrastructure data center](<https://enterpriseam.com/egypt/2026/10/07/a-consortium-is-forming-to-take-an-equity-stake-in-an-egyptian-data-center-but-the-sectors-barriers-run-deep/>). [Kemet data centre (Sokhna)](<https://english.ahram.org.eg/News/577345.aspx>). [National data hub, Ain Sokhna](<https://english.ahram.org.eg/News/577345.aspx>). [Africa Data Centres Egypt](<https://www.truthng.com/egypts-data-centre-project-targets-up-to-1bn/>). [Huawei proposed AI data centres](<https://thecuberesearch.com/sovereignty-just-acquired-a-pyramid-shaped-target/>). [Heka Data hyperscale data centre and AI hub](<https://itweb.africa/article/egypt-explores-hyperscale-data-centre-hub/raYAyqorDBLMJ38N>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that 30 per cent or more of the country's internet content or traffic is served from data centres in the country.

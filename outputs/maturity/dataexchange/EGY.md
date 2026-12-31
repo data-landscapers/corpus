@@ -10,4 +10,4 @@
 
 ***Also on file***. [Unified environmental data registry for the industrial sector (سجل البيانات البيئية الموحد)](<https://www.masrawy.com/news/news_egypt/details/2026/9/1/3041890/بالتفاصيل-بروتوكول-لربط-قواعد-البيانات-البيئية-بالأنشطة-الصناعية>). [منصة مصر الرقمية (Digital Egypt platform)](<https://almalnews.com/2126687/>). [الخزانة الرقمية (Digital Vault)](<https://almalnews.com/2126687/>). [الهوية الرقمية (digital identity)](<https://almalnews.com/2126687/>). [التوقيع الإلكتروني (electronic signature)](<https://almalnews.com/2126687/>). [EGX-ITDA commercial registry and exchange database integration](<https://www.businessmen-eg.com/en/6166/egyptian-exchange-itda-sign-data-integration-agreement>).
 
-***Not found***. No source found since October 2023 gives a figure for the exchanges through the platform.
+***Not found***. No source found shows that half or more of ministries and agencies exchange data through the platform in routine use.

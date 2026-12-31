@@ -8,4 +8,4 @@
 
 ***Also on file***. [Quadro de Interoperabilidade de Sistemas de Governo Digital (eGIF4M2)](<https://intic.gov.mz/decorre-a-fase-final-da-revisao-do-regulamento-do-quadro-de-interoperabilidade-de-sistemas-de-governo-digital-em-mocambique/>). [Plataforma Comum de Comunicacao de Dados do Governo e de Interoperabilidade](<https://web.archive.org/web/20211209034307/https://www.intic.gov.mz/wp-content/uploads/2021/04/BR_188_I_SERIE_2017.pdf>).
 
-***Not found***. No source found names a regulation, decree or order made under the decree in the last three years. None names a public body exchanging data because it requires them to.
+***Not found***. No source found shows that the law has been applied repeatedly in the past three years: four or more orders, agreements or exchanges made because it requires them, or an official count.

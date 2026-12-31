@@ -8,4 +8,4 @@
 
 ***Also on file***. [Data Protection Act, 2023](<https://www.infocom.sc/wp-content/uploads/ATIA-Updated-Whitepaper-10.11.2025.pdf>). [Data Protection Act, 2023 (Act 24 of 2023)](<https://www.dlapiperdataprotection.com/index.html?t=law&c=SC>). [Fisheries Information Management System (FIMS)](<https://mofbe.gov.sc/fiti-nmsg-showcases-seychelles-leadership-in-fisheries-transparency-during-cote-divoire-ministerial-visit/>). [Digital scientific data repository (NISTI)](<https://www.gazette.sc/sites/default/files/2025-12/Act%2024%202025%20-%20National%20Institute%20of%20Science%20Technology%20and%20Innovation%20Act.pdf>). [E-Portal](<https://www.opengovpartnership.org/members/seychelles/commitments/SYC0007/>).
 
-***Not found***. Nothing on the four questions.
+***Not found***. No source found gives four or more dated decisions under the law in the past three years, or an official count of requests or complaints decided.

@@ -12,4 +12,4 @@
 
 ***Also on file***. [Programme de Renforcement des Structures Centrales de Gouvernance (PRSCG) national network](<https://numerique.gouv.bj/publications/actualites/lassi-renforce-les-capacites-des-acteurs-de-la-gestion-des-services-informatiques-de-letat>); [National data centre (PRSCG)](<https://numerique.gouv.bj/publications/actualites/lassi-renforce-les-capacites-des-acteurs-de-la-gestion-des-services-informatiques-de-letat>); [GPT BJ](<https://asin.bj/opportunite/28/dossier-appel-offres-mise-oeuvre-solutions-developpement-socle-assistants-conversationnel-bj/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are built, run or maintained by the government's own staff.

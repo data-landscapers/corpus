@@ -10,4 +10,4 @@
 
 ***Also on file***. [Rack Centre LGS1/LGS2](<https://dpi.africa/nigerias-digital-public-infrastructure-hampered-by-data-centre-shortage/>). [Rack Centre](<https://techcabal.com/2026/07/07/cbns-local-data-order-puts-nigerias-data-centres-to-test/>). [OADC Lagos campus](<https://techcabal.com/2026/07/07/cbns-local-data-order-puts-nigerias-data-centres-to-test/>). [Rack Centre LGS2](<https://techtrends.africa/africas-data-centre-boom/>). [Dabengwa Sifiso Data Centre](<https://techtrends.africa/africas-data-centre-boom/>). [OADC Lagos (Lekki) data centre](<https://www.ecofinagency.com/news-infrastructures/1905-55714-wiocc-quietly-becomes-european-dfis-chosen-vehicle-in-africas-data-centre-race>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the government's systems are hosted in nationally owned data centres in the country.

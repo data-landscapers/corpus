@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "exchange",
-      "stage": "5",
+      "stage": "4",
       "platform": "inservice",
       "reach": "wide",
       "usage": "reported",
       "cap": "",
       "flags": "",
       "stage_sources": "MDG-008;MDG-009;MDG-010",
-      "gaps": "L'Express counted five bodies operational at the April 2026 launch; 2424.mg counts 14 institutions on the same national exchange system.",
-      "note": "2424.mg reports 14 institutions interconnected through the national exchange system at its April 2026 launch and more than 162,000 exchanges recorded, so the count of ten and a figure of use are both met.",
-      "as_at": "2026-10-30"
+      "gaps": "No source found shows that half or more of ministries and agencies exchange data through the platform in routine use.",
+      "note": "2424.mg reports 14 institutions interconnected through the national exchange system at its April 2026 launch and more than 162,000 exchanges recorded, so the count of ten and a figure of use are both met. On the stage 5 standard (R210) this is 4: 14 institutions use it; the 30 ministries alone (Primature) put half at 15 or more.",
+      "as_at": "2026-12-31"
     }
   ]
 }

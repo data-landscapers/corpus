@@ -1,17 +1,18 @@
 {
- "iso3": "KEN",
- "cells": [
-  {
-   "sub_indicator": "socialmis",
-   "stage": "5",
-   "system": "inservice",
-   "payments": "electronic",
-   "integrated": "several",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "KEN-003",
-   "gaps": "",
-   "note": "First pass: counted from the four questions by study-ladder-socialprotection.py."
-  }
- ]
+  "iso3": "KEN",
+  "cells": [
+    {
+      "sub_indicator": "socialmis",
+      "stage": "4",
+      "system": "inservice",
+      "payments": "electronic",
+      "integrated": "several",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "KEN-003",
+      "gaps": "No source found shows that one information system serves half or more of the country's social programmes.",
+      "note": "First pass: counted from the four questions by study-ladder-socialprotection.py. On the stage 5 standard (R210) this is 4: Five main schemes on one registry; no current count of social programmes (the 448 mapped dates from 2017).",
+      "as_at": "2026-12-31"
+    }
+  ]
 }

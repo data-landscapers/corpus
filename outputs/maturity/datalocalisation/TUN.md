@@ -8,4 +8,4 @@
 
 ***Also on file***. [Orange Tunisia and Focus Tunisie locally hosted cloud](<https://techafricanews.com/2026/10/06/tunisias-orange-and-focus-partner-to-expand-local-cloud-services/>); [Tunisian sovereign cloud](<https://www.lapresse.tn/2026/09/29/telehealth-connect-tunisia-2026-la-tunisie-veut-faire-du-numerique-un-levier-dequite-en-sante/>); [CNI Data Center](<http://cni.tn/index.php/en/services/hosting-en>); [SoleCrypt Bizerte data center](<https://www.datacenterdynamics.com/en/news/solecrypt-plans-20mw-solar-powered-data-center-in-bizerte-tunisia/>).
 
-***Not found***. No organisation ordered, penalised or exempted under the rule has been found from the last three years. No count of those that have moved data to comply has been found.
+***Not found***. No source found shows that the rule has been applied repeatedly in the past three years: four or more organisations ordered, penalised, exempted or moved under it, or an official count.

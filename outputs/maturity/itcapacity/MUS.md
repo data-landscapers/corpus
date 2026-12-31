@@ -12,4 +12,4 @@
 
 ***Also on file***. [centralised online CSA content filtering service](<https://www.icta.mu/documents/2025/03/TD_2_of_2025.pdf>); [CHiLi eKYC portal](<https://chili.mu/wp-content/uploads/eKYC_Steps-for-Mauritian-Citizen.pdf>); [Price Monitoring and Control Application](<https://cib.govmu.org/Documents/Reports/Progress_Update_DGTS_Mauritius.pdf>); [KaliteNet](<https://btw.media/en/mauritius-kalitenet-crowdsource-sample-representativeness>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are built, run or maintained by the government's own staff.

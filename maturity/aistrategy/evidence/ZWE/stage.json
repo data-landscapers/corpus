@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "strategy",
-      "stage": "5",
+      "stage": "4",
       "standing": "adopted",
       "use": "funded",
       "cap": "",
       "flags": "",
       "stage_sources": "ZWE-023;ZWE-015",
-      "gaps": "Nothing on the four questions.",
-      "note": "Counted from the four questions by study-ladder-aistrategy.py.",
-      "as_at": "2026-12-23"
+      "gaps": "No official or independent report found shows half or more of the strategy's actions carried out.",
+      "note": "Counted from the four questions by study-ladder-aistrategy.py. On the stage 5 standard (R210) this is 4: No official or independent report found shows half or more of the strategy's actions carried out.",
+      "as_at": "2026-12-31"
     }
   ]
 }

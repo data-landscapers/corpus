@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that the population register holds 90 per cent or more of the population, and other registers take people's records from it.

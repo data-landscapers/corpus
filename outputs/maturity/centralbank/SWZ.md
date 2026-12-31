@@ -10,4 +10,4 @@
 
 ***Also on file***. [MTN Fintech Limited](<https://www.centralbank.org.sz/national-payment-systems/>); [E-Mali (Pty) Ltd](<https://www.centralbank.org.sz/national-payment-systems/>); [Instacash Services](<https://www.centralbank.org.sz/national-payment-systems/>); [Shoprite mobile Money Services](<https://www.centralbank.org.sz/national-payment-systems/>); [DeltaPay](<https://www.centralbank.org.sz/national-payment-systems/>); [SAECH](<https://www.centralbank.org.sz/national-payment-systems/>).
 
-***Not found***. No source found since October 2023 says the country takes part in PAPSS or a regional payment system.
+***Not found***. No source found shows that half or more of the licensed payment providers that are not banks connect to the national payment system on the same terms as banks.

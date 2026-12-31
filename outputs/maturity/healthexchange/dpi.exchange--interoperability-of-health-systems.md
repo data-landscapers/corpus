@@ -14,7 +14,7 @@ Africa CDC's health information exchange guidelines and Smart Africa's digital h
 | 2 Under way | Yes to 1 |
 | 3 In service | Yes to 2 |
 | 4 Across the system | Yes to 3 |
-| 5 Patients matched | Yes to 4 |
+| 5 Mature | Half or more of patients' records are linked across systems through the national ID or a national health identifier. *(R210)* |
 
 ## Countries by stage
 

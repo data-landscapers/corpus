@@ -14,14 +14,14 @@ The African Union's interoperability framework and the AfCFTA Digital Trade Prot
 | 2 Under way | Yes to 1 |
 | 3 In service | Yes to 2 |
 | 4 Across services | Yes to 3 |
-| 5 Remote ID | Yes to 4 |
+| 5 Mature | Half or more of the government's online services check the user through the national authentication service. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 8 |
-| 4 Operating | 21 |
+| 5 Mature | 0 |
+| 4 Operating | 29 |
 | 3 Established | 8 |
 | 2 Nascent | 11 |
 | 1 Absent | 0 |
@@ -29,71 +29,6 @@ The African Union's interoperability framework and the AfCFTA Digital Trade Prot
 | No evidence | 5 |
 
 ## Countries
-
-### Cape Verde: 5 Mature
-
-People could prove who they are online with a digital ID in 2024.
-
-- The page says citizens holding the National ID Card can obtain the CMDCV online and authenticate with a PIN plus a one-time code received by SMS or through the CMDCV mobile application, with a qualified electronic signature ([source, 2024](https://portal-autentika.gov.cv/en/cabo-verde-mobile-digital-key)).
-- IMIJ states SNIAC supplies identification and authentication (e-ID) data and services to dozens of public and private bodies, including banks and insurers, through more than 134 configured services/APIs and over 30 million requests ([source, 2026-01-12](https://imij.gov.cv/noticias/cms-noticia-24)).
-
-### Ethiopia: 5 Mature
-
-In 2026 people opened bank accounts remotely with their national digital ID; no source found says how many use its wallet.
-
-- ID Tech reports that the Cooperative Bank of Oromia is the first financial institution to integrate with the Fayda Wallet, opening new accounts through biometric eKYC verification without physical documents ([source, 2025-05](https://idtechwire.com/ethiopia-launches-fayda-digital-id-system-to-cover-90-million-citizens-by-2027/)).
-- Biometric Update reports Dashen Bank lets customers open accounts remotely with a mobile number and Fayda credentials, linking account opening to the national biometric identity database ([source, 2026-04-07](https://www.biometricupdate.com/202604/dashen-bank-launches-ethiopias-first-digital-id-based-accounts)).
-- One hundred and fifty enterprises have integrated Fayda to carry out biometric KYC checks, per the article ([source, 2026-08-04](https://www.biometricupdate.com/202608/faydaverse-officially-enters-africas-dpi-market)).
-
-### Malawi: 5 Mature
-
-People could prove who they are online with a digital ID in 2026.
-
-- The Homeland Security Minister said citizens can adopt a digital credential through the Nzika Digital ID Wallet as an option alongside the physical card ([source, 2026-09-16](https://malawi24.com/2026/09/17/digital-gap-challenges-nzika-id-rollout/)).
-- The Nzika Wallet lets citizens present verified credentials digitally and can be used to access services before receiving a physical card, per the Homeland Security Minister ([source, 2026-09-16](https://mwnation.com/national-ids-to-last-a-lifetime/)).
-- The 2026 NRB fee regulations name e-KYC verification charges for mobile money subscribers, SIM card holders, bank account holders and utility services, per Malawi24 ([source, 2026-07-31](https://malawi24.com/2026/08/17/nrb-hikes-registration-fees/)).
-
-### Morocco: 5 Mature
-
-People could prove who they are online with a digital ID in 2026.
-
-- Biometric Update reports that the Mon e-ID mobile app lets citizens use their digital identity, with native device biometrics for 1:1 verification and 2.5 million active users per DGSN ([source, 2025-09-24](https://www.biometricupdate.com/202509/idakto-cso-explains-moroccos-move-to-prioritize-digital-id-after-cyberattacks)).
-- Mon e-ID is already in use to let citizens carry the digital version of their national ID card, per DGSN officials ([source, 2026-05](https://www.biometricupdate.com/202606/morocco-moves-national-id-renewal-online-as-digital-identity-modernization-advances)).
-- Biometric Update reports that the ministries of Justice, Habitat and Youth, CNSS, DGI and TGR have adopted Mon e-ID, with banks and telecoms following ([source, 2025-09-24](https://www.biometricupdate.com/202509/idakto-cso-explains-moroccos-move-to-prioritize-digital-id-after-cyberattacks)).
-- The DGSN reports the 'Mon Identité Numérique' application suite in use for remote identity verification, while a digital version of the national ID card within the application has reached its final phase ([source, 2026](https://www.mapexpress.ma/actualite/societe-et-regions/bilan-annuel-direction-generale-surete-nationale-au-titre-lannee-2026/)).
-
-### Nigeria: 5 Mature
-
-In 2026 people used an identity app to prove who they are for SIM, passport, tax and banking; no source says how many use it.
-
-- NIMC says individuals can use NINAuth to verify identity for SIM registration, immigration and passport processing, tax filings and financial transactions, with consent required before data is shared for KYC (published date used) ([source, 2026-09-23](https://nigeriacommunicationsweek.com.ng/2026/09/23/nimc-unveils-consent-based-nin-verification-to-authenticate-identity)).
-- Arise News reports NIMC encourages Nigerians to download the NIN Authentication (NINAuth) app for secure digital verification ([source, 2026-03-04](https://www.arise.tv/nimc-intensifies-ward-level-nin-enrolment-nationwide/)).
-- The article says SIM registration, tax filing and banking now run through the same NINAuth identity rail, alongside police, road safety and immigration services (published date used) ([source, 2026-10-05](https://techmoonshot.com/2026/10/05/nimcs-ninauth-mandate-and-nigerias-180m-nin-push/)).
-
-### Somalia: 5 Mature
-
-People could prove who they are online with a digital ID in 2026.
-
-- NIRA's eAqoonsi app, on Google Play and the Apple app store, lets citizens carry their national ID on a smartphone as a digital credential with the same legal validity as the physical card; it has passed 50,000 downloads ([source, 2026-08](https://www.biometricupdate.com/202608/somalia-pushes-for-stronger-adoption-of-eaqoonsi-digital-id-app)).
-- A Mogadishu user said she obtained a valid digital ID at home through the eAqoonsi app without revisiting a NIRA center; Google Play shows over 50,000 downloads ([source, 2026-04](https://www.hiiraan.com/news4/2026/Apr/204974/somalias_eaqoonsi_app_shows_progress_gaps_in_digital_public_infrastructure_dpi_push.aspx)).
-- NIRA says 100+ services are integrated with the national ID, among them the Accountant General's online signature services, banks, telecoms SIM registration and the education, transport and civil service bodies ([source, 2026](https://id4africa.com/2026/files/T1-3-3-Somalia-FINAL.pdf)).
-
-### Tunisia: 5 Mature
-
-People could prove who they are online with a digital ID in 2026.
-
-- The playbook says the Mobile ID gives simple, secure access to digital services, and gives +450K Mobile IDs linked to a phone number and +35K linked to devices, with electronic signature of documents and contracts in the citizen portal ([source, 2026-05](https://id4africa.com/2026/files/T1-3-2-Tunisia-FINAL.pdf)).
-- The playbook lists E-Houwiya as integrated by services of many bodies, including the transport and communications ministry portals, education, CNAM, CNSS, the business register, Tunisie Telecom, five named banks and La Poste ([source, 2026-05](https://id4africa.com/2026/files/T1-3-2-Tunisia-FINAL.pdf)).
-
-### Uganda: 5 Mature
-
-A government app verifies users of e-services, with over 10 million subscribers in 2025; no source found reports independent use figures.
-
-- NITA-U's slides show the UgPass app in service under UgPass 1.0, verifying users of e-services without passwords, with a Digital Credential Wallet and mobile signing listed for UgPass 2.0 ([source, 2025-05](https://www.id4africa.com/2025/files/PS3-5-NITA-DigitalTrust-FINAL.pdf)).
-- NITA-U's slides describe UgPass services in use: passwordless strong authentication for e-services, digital signature with PKI certificates, APIs and e-seal ([source, 2025-05](https://www.id4africa.com/2025/files/PS3-5-NITA-DigitalTrust-FINAL.pdf)).
-- NITA-U reports UgPass has 10M+ subscribers, 35+ MDAs and hundreds of service providers, including NITA eDOC, electronic government procurement and I&M Bank ([source, 2025-05](https://www.id4africa.com/2025/files/PS3-5-NITA-DigitalTrust-FINAL.pdf)).
-- NITA-U said UGHub connects NIRA's registry to more than 150 ministries, departments and agencies, plus banks and telecommunications companies, for identity verification ([source, 2026-10-01](https://www.newvision.co.ug/category/news/nira-to-register-learners-correct-identity-er-NV_241639_102026)).
-- The National Information Technology Authority's listing says UGPass is a smartphone digital ID app, with self-enrolment by national ID card or passport, online authentication and a vault for identity credentials ([source, 2026](https://apps.apple.com/ug/app/ugpass/id1577071940)).
 
 ### Algeria: 4 Operating
 
@@ -126,6 +61,13 @@ In 2026 secure e-signature was live in 37 of 40 administrations; no source found
 - Secure electronic signature is operational in 37 of 40 administrations on the AIGLE platform, per figures given at the summit ([source, 2026-10](https://leconomie.info/article/digitalisation-e-gov-africa-mise-sur-lia-pour-moderniser-les-services-publics)).
 - Cameroon's Ministry of Public Contracts said an Electronic Certificate, used mainly to authenticate the identity of individuals or legal persons using the COLEPS e-procurement platform, is acquired by users, who were being trained on it from 10 October 2024 ([source, 2024-10-10](https://theguardianpostcameroon.com/post/4439/en/homesensitise-train-stakeholders-on-e-procurement-system-home)).
 
+### Cape Verde: 4 Operating
+
+People could prove who they are online with a digital ID in 2024.
+
+- The page says citizens holding the National ID Card can obtain the CMDCV online and authenticate with a PIN plus a one-time code received by SMS or through the CMDCV mobile application, with a qualified electronic signature ([source, 2024](https://portal-autentika.gov.cv/en/cabo-verde-mobile-digital-key)).
+- IMIJ states SNIAC supplies identification and authentication (e-ID) data and services to dozens of public and private bodies, including banks and insurers, through more than 134 configured services/APIs and over 30 million requests ([source, 2026-01-12](https://imij.gov.cv/noticias/cms-noticia-24)).
+
 ### Cote d'Ivoire: 4 Operating
 
 Authentication was used across services in 2026; state ID apps exist, but no source shows how many people prove identity with them.
@@ -149,6 +91,14 @@ From November 2026 citizens proved who they are online in a state identity app; 
 - Masr Times reports the verification infrastructure is open to the four licensed mobile operators and integrates licensed e-signature firms, with services varying by operator during the pilot ([source, 2026-08](https://www.masrtimes.com/743184)).
 - Egypt's State Information Service says ITIDA regulates, licenses and monitors providers of electronic signature and seal services, and Egypt keeps a trusted list of digital trust service providers ([source, 2026-11-13](https://sis.gov.eg/en/media-center/news/egypt-becomes-1st-non-european-country-to-achieve-technical-compatibility-with-eu-electronic-signature-standards/)).
 
+### Ethiopia: 4 Operating
+
+In 2026 people opened bank accounts remotely with their national digital ID; no source found says how many use its wallet.
+
+- ID Tech reports that the Cooperative Bank of Oromia is the first financial institution to integrate with the Fayda Wallet, opening new accounts through biometric eKYC verification without physical documents ([source, 2025-05](https://idtechwire.com/ethiopia-launches-fayda-digital-id-system-to-cover-90-million-citizens-by-2027/)).
+- Biometric Update reports Dashen Bank lets customers open accounts remotely with a mobile number and Fayda credentials, linking account opening to the national biometric identity database ([source, 2026-04-07](https://www.biometricupdate.com/202604/dashen-bank-launches-ethiopias-first-digital-id-based-accounts)).
+- One hundred and fifty enterprises have integrated Fayda to carry out biometric KYC checks, per the article ([source, 2026-08-04](https://www.biometricupdate.com/202608/faydaverse-officially-enters-africas-dpi-market)).
+
 ### Ghana: 4 Operating
 
 The Ghana Card is checked by about 284 institutions; a government ID app launched in 2024 has no figure for use.
@@ -170,6 +120,14 @@ In 2025 financial institutions and the civil service used the national ID verifi
 - The Civil Service Agency uses the NIR's e-verification portal under a May 2024 MOU, per NIR media relations head Sargbe ([source, 2024-05](https://frontpageafricaonline.com/news/liberia-national-identification-registry-drives-digital-transformation-with-strategic-partnerships-and-enrollment-growth/)).
 - National Identification Registry head Andrew Peters says financial institutions are now fully integrated with the Know Your Customer verification system, as the registry deploys secure APIs for authorised institutions to verify data in real time through a national e-verification platform ([source, 2025-07-09](https://frontpageafricaonline.com/liberia-president-boakai-appoints-kofi-woods-to-lead-biometric-id-rollout-committee-sets-april-2026-as-new-deadline/)).
 
+### Malawi: 4 Operating
+
+People could prove who they are online with a digital ID in 2026.
+
+- The Homeland Security Minister said citizens can adopt a digital credential through the Nzika Digital ID Wallet as an option alongside the physical card ([source, 2026-09-16](https://malawi24.com/2026/09/17/digital-gap-challenges-nzika-id-rollout/)).
+- The Nzika Wallet lets citizens present verified credentials digitally and can be used to access services before receiving a physical card, per the Homeland Security Minister ([source, 2026-09-16](https://mwnation.com/national-ids-to-last-a-lifetime/)).
+- The 2026 NRB fee regulations name e-KYC verification charges for mobile money subscribers, SIM card holders, bank account holders and utility services, per Malawi24 ([source, 2026-07-31](https://malawi24.com/2026/08/17/nrb-hikes-registration-fees/)).
+
 ### Mauritania: 4 Operating
 
 Public and private services check identity with a state digital ID app; no figure for its users has been found.
@@ -182,6 +140,15 @@ A government login and a mobile ID launched in 2024 serve public services; no fi
 
 - The Unit says MauPass gives access to government services online, and registered public and private entities will be authorised to read card and mobile ID data ([source, 2024-02-19](https://mnis.govmu.org/)).
 
+### Morocco: 4 Operating
+
+People could prove who they are online with a digital ID in 2026.
+
+- Biometric Update reports that the Mon e-ID mobile app lets citizens use their digital identity, with native device biometrics for 1:1 verification and 2.5 million active users per DGSN ([source, 2025-09-24](https://www.biometricupdate.com/202509/idakto-cso-explains-moroccos-move-to-prioritize-digital-id-after-cyberattacks)).
+- Mon e-ID is already in use to let citizens carry the digital version of their national ID card, per DGSN officials ([source, 2026-05](https://www.biometricupdate.com/202606/morocco-moves-national-id-renewal-online-as-digital-identity-modernization-advances)).
+- Biometric Update reports that the ministries of Justice, Habitat and Youth, CNSS, DGI and TGR have adopted Mon e-ID, with banks and telecoms following ([source, 2025-09-24](https://www.biometricupdate.com/202509/idakto-cso-explains-moroccos-move-to-prioritize-digital-id-after-cyberattacks)).
+- The DGSN reports the 'Mon Identité Numérique' application suite in use for remote identity verification, while a digital version of the national ID card within the application has reached its final phase ([source, 2026](https://www.mapexpress.ma/actualite/societe-et-regions/bilan-annuel-direction-generale-surete-nationale-au-titre-lannee-2026/)).
+
 ### Mozambique: 4 Operating
 
 Authentication was used across services in 2026; no source found reports remote proof of identity by a digital ID.
@@ -191,6 +158,14 @@ Authentication was used across services in 2026; no source found reports remote 
 - INTIC's chair said Mozambique's Root Certification Authority has been established and has already enabled the electronic signing of more than 5,000 documents ([source, 2026-12-09](https://intic.gov.mz/mocambique-prepara-adesao-a-convencao-de-budapeste-para-reforcar-o-combate-aos-crimes-ciberneticos/)).
 - INTIC states that the Digital Certification System of Mozambique and the Electronic Signature Service were officially launched on 22 December 2026 under the Electronic Transactions Law ([source, 2026-12-22](https://intic.gov.mz/mocambique-lanca-sistema-de-certificacao-digital-e-servico-de-assinaturas-electronicas/)).
 - INTIC states that by December 2026 more than 41 public administration, private and academic entities had joined the Electronic Signature Service and more than 7,000 electronic signatures had been made ([source, 2026-12](https://intic.gov.mz/mocambique-lanca-sistema-de-certificacao-digital-e-servico-de-assinaturas-electronicas/)).
+
+### Nigeria: 4 Operating
+
+In 2026 people used an identity app to prove who they are for SIM, passport, tax and banking; no source says how many use it.
+
+- NIMC says individuals can use NINAuth to verify identity for SIM registration, immigration and passport processing, tax filings and financial transactions, with consent required before data is shared for KYC (published date used) ([source, 2026-09-23](https://nigeriacommunicationsweek.com.ng/2026/09/23/nimc-unveils-consent-based-nin-verification-to-authenticate-identity)).
+- Arise News reports NIMC encourages Nigerians to download the NIN Authentication (NINAuth) app for secure digital verification ([source, 2026-03-04](https://www.arise.tv/nimc-intensifies-ward-level-nin-enrolment-nationwide/)).
+- The article says SIM registration, tax filing and banking now run through the same NINAuth identity rail, alongside police, road safety and immigration services (published date used) ([source, 2026-10-05](https://techmoonshot.com/2026/10/05/nimcs-ninauth-mandate-and-nigerias-180m-nin-push/)).
 
 ### Rwanda: 4 Operating
 
@@ -213,6 +188,14 @@ Authentication was used across services in 2026; no source found reports remote 
 
 - The same NCRA identity verification platform is used by institutions including financial and telecommunications companies, per the Director General ([source, 2026-08-10](https://sierraloaded.sl/news/ncra-calls-stronger-investment-in-digital/)).
 - NCRA's presentation shows the verification ecosystem linked to health care, social protection, banks, social security, payroll, drivers licence, passport, pensions, FIU/ML, education, immigration, elections, tax/revenue and SIM card registration ([source, 2024-05](https://id4africa.com/2024/ps2/PS2-3-Sierra-Leone-Final.pdf)).
+
+### Somalia: 4 Operating
+
+People could prove who they are online with a digital ID in 2026.
+
+- NIRA's eAqoonsi app, on Google Play and the Apple app store, lets citizens carry their national ID on a smartphone as a digital credential with the same legal validity as the physical card; it has passed 50,000 downloads ([source, 2026-08](https://www.biometricupdate.com/202608/somalia-pushes-for-stronger-adoption-of-eaqoonsi-digital-id-app)).
+- A Mogadishu user said she obtained a valid digital ID at home through the eAqoonsi app without revisiting a NIRA center; Google Play shows over 50,000 downloads ([source, 2026-04](https://www.hiiraan.com/news4/2026/Apr/204974/somalias_eaqoonsi_app_shows_progress_gaps_in_digital_public_infrastructure_dpi_push.aspx)).
+- NIRA says 100+ services are integrated with the national ID, among them the Accountant General's online signature services, banks, telecoms SIM registration and the education, transport and civil service bodies ([source, 2026](https://id4africa.com/2026/files/T1-3-3-Somalia-FINAL.pdf)).
 
 ### South Africa: 4 Operating
 
@@ -243,6 +226,23 @@ In 2026 one-time-code login on the ID number served public services and banks; n
 - The National Identification Agency's deck says OTP authentication on the unique identification number is fully deployed and actively used, including through the digital one-stop portal for public services ([source, 2026](https://id4africa.com/2026/files/T1-2-4-Togo-FINAL.pdf)).
 - The deck says ANID serves as identity service provider to banks and financial institutions for e-KYC and to public services, with verification by QR code, remote API, mobile app and USSD ([source, 2026](https://id4africa.com/2026/files/T1-2-4-Togo-FINAL.pdf)).
 - The government told the World Bank's GovTech survey (2025 round, questions I-26 to I-26.2) that Togo has a digital ID based on the unique national ID that enables remote authentication for online services and is actively used in online services and government systems, rating its functionality basic, and linked ANID's e-ID Togo page; the round's year stands for as_of ([source, 2025](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset)).
+
+### Tunisia: 4 Operating
+
+People could prove who they are online with a digital ID in 2026.
+
+- The playbook says the Mobile ID gives simple, secure access to digital services, and gives +450K Mobile IDs linked to a phone number and +35K linked to devices, with electronic signature of documents and contracts in the citizen portal ([source, 2026-05](https://id4africa.com/2026/files/T1-3-2-Tunisia-FINAL.pdf)).
+- The playbook lists E-Houwiya as integrated by services of many bodies, including the transport and communications ministry portals, education, CNAM, CNSS, the business register, Tunisie Telecom, five named banks and La Poste ([source, 2026-05](https://id4africa.com/2026/files/T1-3-2-Tunisia-FINAL.pdf)).
+
+### Uganda: 4 Operating
+
+A government app verifies users of e-services, with over 10 million subscribers in 2025; no source found reports independent use figures.
+
+- NITA-U's slides show the UgPass app in service under UgPass 1.0, verifying users of e-services without passwords, with a Digital Credential Wallet and mobile signing listed for UgPass 2.0 ([source, 2025-05](https://www.id4africa.com/2025/files/PS3-5-NITA-DigitalTrust-FINAL.pdf)).
+- NITA-U's slides describe UgPass services in use: passwordless strong authentication for e-services, digital signature with PKI certificates, APIs and e-seal ([source, 2025-05](https://www.id4africa.com/2025/files/PS3-5-NITA-DigitalTrust-FINAL.pdf)).
+- NITA-U reports UgPass has 10M+ subscribers, 35+ MDAs and hundreds of service providers, including NITA eDOC, electronic government procurement and I&M Bank ([source, 2025-05](https://www.id4africa.com/2025/files/PS3-5-NITA-DigitalTrust-FINAL.pdf)).
+- NITA-U said UGHub connects NIRA's registry to more than 150 ministries, departments and agencies, plus banks and telecommunications companies, for identity verification ([source, 2026-10-01](https://www.newvision.co.ug/category/news/nira-to-register-learners-correct-identity-er-NV_241639_102026)).
+- The National Information Technology Authority's listing says UGPass is a smartphone digital ID app, with self-enrolment by national ID card or passport, online authentication and a vault for identity credentials ([source, 2026](https://apps.apple.com/ug/app/ugpass/id1577071940)).
 
 ### Zambia: 4 Operating
 

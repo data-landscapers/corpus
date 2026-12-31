@@ -10,4 +10,4 @@
 
 ***Also on file***. [Google Pay](<https://weekendpost.co.bw/absa-botswanas-google-pay-bringing-contactless-payments-to-a-nation-still-reaching-for-them/>); [Absa MobiTap](<https://businessweekly.co.bw/companies-markets/absa-opens-new-financing-cashless-payment-opportunities-for-taxi-operators>).
 
-***Not found***. No source found since October 2023 says a national switch connects wallets and bank accounts.
+***Not found***. No source found shows half or more of the banks and wallet providers connected to one switch, or half or more of adults, wallets or digital payments using it.

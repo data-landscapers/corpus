@@ -10,4 +10,4 @@
 
 ***Also on file***. [OBFC business registration portal](<https://lesothotribune.co.ls/public-private-dialogue-reforms-stalled-in-nine-areas-matekane-says/>); [Business Facilitation Single Window at the OBFC](<https://lestimes.com/?p=89016>).
 
-***Not found***. No source found since October 2023 says customs exchanges data electronically with another country.
+***Not found***. No source found shows that half or more of import and export declarations or permits go through the single window.

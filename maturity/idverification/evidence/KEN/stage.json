@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "use",
-      "stage": "5",
+      "stage": "4",
       "use": "inservice",
       "sectors": "several",
       "usage": "reported",
       "cap": "",
       "flags": "",
       "stage_sources": "KEN-011;KEN-010;KEN-006",
-      "gaps": "",
-      "note": "Relying agencies query the Maisha eKYC layer, and the 2026 ID4Africa deck names tax, health insurance, education, bank eKYC, SIM registration and social protection as connected. It counts over 22,000 services relying on the digital ID, so every rung is shown.",
-      "as_at": "2026-11-09"
+      "gaps": "No source found shows that half or more of the ministries, or of the banks, check people against the national ID, and the checks are counted.",
+      "note": "Relying agencies query the Maisha eKYC layer, and the 2026 ID4Africa deck names tax, health insurance, education, bank eKYC, SIM registration and social protection as connected. It counts over 22,000 services relying on the digital ID, so every rung is shown. On the stage 5 standard (R210) this is 4: Over 800 organisations integrated to IPRS (held KNA); no count of ministries or banks out of their total, no check count.",
+      "as_at": "2026-12-31"
     }
   ]
 }

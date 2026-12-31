@@ -10,4 +10,4 @@
 
 ***Also on file***. [Online Border Management System](<https://www.heraldonline.co.zw/zims-digital-population-registry-sets-benchmark-for-africa/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that the population register holds 90 per cent or more of the population, and other registers take people's records from it.

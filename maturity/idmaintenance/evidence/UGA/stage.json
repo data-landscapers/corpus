@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "maintenance",
-      "stage": "5",
+      "stage": "4",
       "operation": "national",
       "maintenance": "national",
       "ownership": "owned",
       "cap": "",
       "flags": "",
       "stage_sources": "UGA-008;UGA-011",
-      "gaps": "",
-      "note": "NIRA moved its national ID records to the open-source MOSIP platform in 2026 and runs the register. A later yes answers the earlier questions.",
-      "as_at": "2026-11-07"
+      "gaps": "No source found shows that all the main parts of the ID system in service (enrolment, matching, and card or credential) run on code the state owns or on open source.",
+      "note": "NIRA moved its national ID records to the open-source MOSIP platform in 2026 and runs the register. A later yes answers the earlier questions. On the stage 5 standard (R210) this is 4: MOSIP (open source) for enrolment, but matching runs on Tech5's proprietary ABIS; integrator's own account. Held.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source found since October 2023 says the registry is linked to the national ID and to another sector.
+***Not found***. No source found shows that half or more of the country's social protection programmes draw on the registry, and it is linked to the national ID.

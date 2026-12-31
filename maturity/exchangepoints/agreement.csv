@@ -1,6 +1,7 @@
 iso3,indicator_id,second_stage
 BEN,infra.connect--internet-exchange-points,2
 BWA,infra.connect--internet-exchange-points,3
+CIV,infra.connect--internet-exchange-points,5
 CMR,infra.connect--internet-exchange-points,3
 COM,infra.connect--internet-exchange-points,2
 ERI,infra.connect--internet-exchange-points,1

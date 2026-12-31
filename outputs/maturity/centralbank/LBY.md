@@ -10,4 +10,4 @@
 
 ***Also on file***. [LYPay](<https://alwasat.ly/news/libya/510123>); [OnePay](<https://alwasat.ly/news/libya/510123>); [Moamalat Financial Services Company](<https://libyaherald.com/2026/10/electronic-transactions-reached-865-billion-libyan-dinars-by-end-of-september-2026-cbl/>); [Moamalat](<https://bankawy.net/banks/mssrf-lebea-almrkze-edta-dtwabtd-jdedtt-llm/bankawy/>).
 
-***Not found***. No source found since October 2023 says the country takes part in PAPSS or a regional payment system.
+***Not found***. No source found shows that half or more of the licensed payment providers that are not banks connect to the national payment system on the same terms as banks.

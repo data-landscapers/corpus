@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. Nothing found says the taxpayer number is the national ID number or is checked against it.
+***Not found***. No source found shows that half or more of active taxpayer numbers are the national ID number or have been checked against it.

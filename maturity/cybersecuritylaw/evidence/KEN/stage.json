@@ -8,10 +8,10 @@
       "use": "regular",
       "cap": "",
       "flags": "",
-      "stage_sources": "KEN-029;KEN-027",
-      "gaps": "Nothing further is asked of this indicator.",
-      "note": "Counted from the four questions by study-ladder-cybersecuritylaw.py.",
-      "as_at": "2026-12-14"
+      "stage_sources": "KEN-007;KEN-029;KEN-030;KEN-031;KEN-033;KEN-034;KEN-035",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): Act in force; six separate unauthorised access, fraud and child abuse cases since July 2025. Speech cases ignored. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

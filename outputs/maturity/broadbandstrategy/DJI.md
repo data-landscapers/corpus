@@ -8,4 +8,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No figures published by the government against the plan's own targets have been found. The plan's period is not stated.
+***Not found***. No official or independent report found shows half or more of the plan's targets met.

@@ -8,4 +8,4 @@
 
 ***Also on file***. [UEM Centro de Dados](<https://uem.mz/uem-inaugura-centro-de-dados/>). [Regional AI data centre](<https://clubofmozambique.com/news/mozambique-seeks-to-become-southern-africa-ai-hub-says-minister/>). [Cedsif Secondary Data Center](<https://360mozambique.com/tenders/construction-of-a-facility-to-supply-ups-batteries-installed-at-the-secondary-data-center-for-cedsif-ip/>). [Bubble availability zones (Maputo City and Beluluane)](<https://clubofmozambique.com/news/bubble-strengthens-services-with-two-data-centers-in-mozambique/>). [Maluana data centre](<https://clubofmozambique.com/news/mozambique-africa50-to-finance-construction-of-three-power-lines-a-data-centre/>). [Centro de Dados de Maluana](<https://intic.gov.mz/podemos-falar-da-inteligencia-artificial-sem-data-center/>).
 
-***Not found***. No source found says a global cloud provider sells its services from a cloud region in the country.
+***Not found***. No source found shows that 30 per cent or more of the country's internet content or traffic is served from data centres in the country.

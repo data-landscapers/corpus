@@ -1,6 +1,6 @@
 # Use of digital id in other systems: use of digital id in other systems
 
-*As at 2026-11-08.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The African Union's interoperability framework and the AfCFTA Digital Trade Prot
 | 2 Under way | Yes to 1 |
 | 3 In use | Yes to 2 |
 | 4 Across sectors | Yes to 3 |
-| 5 Use reported | Yes to 4 |
+| 5 Mature | Half or more of the ministries, or of the banks, check people against the national ID, and the checks are counted. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 12 |
-| 4 Operating | 9 |
+| 5 Mature | 3 |
+| 4 Operating | 18 |
 | 3 Established | 11 |
 | 2 Nascent | 10 |
 | 1 Absent | 0 |
@@ -30,29 +30,14 @@ The African Union's interoperability framework and the AfCFTA Digital Trade Prot
 
 ## Countries
 
-### Benin: 5 Mature
-
-Use of the national ID by other services was reported with figures in 2025.
-
-- ANIP Bénin's presentation reports 27 million identity verification requests in 2025 ([source, 2025](https://id4africa.com/2026/files/T4-1-S2-3-Benin-FINAL.pdf)).
-- ANIP Bénin's presentation lists health, education, social protection, telecoms, banks and tax among the user systems on the RNPP interoperability platform, and says SIM cards, health insurance and social benefits need a legal identity ([source, 2026-05](https://id4africa.com/2026/files/T4-1-S2-3-Benin-FINAL.pdf)).
-- ANIP reports 25 million digital eKYC verifications completed in 2025 and 3.8 million authentications by telecom operators ([source, 2025](https://www.biometricupdate.com/202602/benin-reports-75-of-identification-services-accessed-through-digital-platforms)).
-
-### Cape Verde: 5 Mature
-
-Over 50 public and private services, banks foremost, checked people against the national ID by 2026, with over 30 million data requests logged.
-
-- The Government of Cabo Verde says the Portal de Justiça, launched on 18 December 2024, is integrated with the state's Autentika platform and supports several user authentication methods for services including certificates and online renewal of the CNI ([source, 2024-12-18](https://www.governo.cv/primeiro-ministro-preside-acto-de-lancamento-oficial-do-portal-de-justica/)).
-- IMIJ says SNIAC links more than 50 public and private services, with banking foremost ([source, 2026-05-18](https://imij.gov.cv/noticias/cms-noticia-44)).
-- IMIJ says SNIAC supports the Justice, Consular and National portals and connects public and private services, banks especially ([source, 2026-05-18](https://imij.gov.cv/noticias/cms-noticia-44)).
-- IMIJ reports more than 30 million data requests recorded on SNIAC and over 50 connected services ([source, 2026-05-18](https://imij.gov.cv/noticias/cms-noticia-44)).
-
 ### Ethiopia: 5 Mature
 
 Use of the national ID by other services was reported with figures in 2026.
 
-- Faydaverse figures reported by Biometric Update give over 208 million eKYC verifications and 150 integrated partners as of 9 October 2026 ([source, 2026-10-09](https://www.biometricupdate.com/202610/ethiopia-launches-developer-sandbox-to-support-fayda-digital-id-innovation-integration)).
-- NIDP says Fayda is required or harmonised in banking, telecoms, tax, land administration and education ([source, 2026](https://connect.mosip.io/resources_pdf_2026/Inclusive_Identity_at_Scale_Ethiopia.pdf)).
+- A Faydaverse speaker said Fayda is integrated with all 30 of Ethiopia's banks, which verify customers for eKYC by one-time password, fingerprint or face authentication ([source, 2026-12-07](https://www.biometricupdate.com/202612/ethiopias-banks-turn-to-fayda-digital-id-for-customer-verification)).
+- Samina Seyfu of Faydaverse said Fayda has been integrated with 115 institutions and has recorded 218 million authentications across its uses ([source, 2026-12-07](https://www.biometricupdate.com/202612/ethiopias-banks-turn-to-fayda-digital-id-for-customer-verification)).
+- National ID Ethiopia's deck says banks, telecom (SIM cards, wallets) and the Ministry of Revenue rely on Fayda to verify people ([source, 2026-05](https://id4africa.com/2026/files/T1-2-1-Ethiopia-FINAL.pdf)).
+- The release, issued by Ethiopian Investment Holdings, gives over 150 enterprise eKYC integrations and 190 million secure authentications for the Fayda ecosystem ([source, 2026-08-04](https://eih.et/national-id-program-reestablished-as-state-owned-enterprise-faydaverse-to-anchor-nationwide-digital-public-infrastructure-and-joins-ethiopian-investment-holdings-portfolio/)).
 - The National Bank of Ethiopia directed on 10 December 2025 that all banks open new accounts using the VeriFayda 2 eKYC system (EthSwitch eKYC Service), which replaces VeriFayda 1 used previously ([source, 2025-12-10](https://www.biometricupdate.com/202512/ethiopia-banks-harmonize-customer-account-information-with-fayda-digital-id)).
 
 ### Ghana: 5 Mature
@@ -60,71 +45,18 @@ Use of the national ID by other services was reported with figures in 2026.
 Banks, SIM registration and state services check the Ghana Card; 191 financial institutions were on the verification platform in 2024.
 
 - NIA Executive Secretary Kenneth Attafuah said 191 financial institutions, including the Bank of Ghana, all 24 universal banks and 145 rural banks, had been onboarded onto the NIA's personal verification system platform to verify clients' identities ([source, 2024-02-02](https://www.ghanaweb.com/GhanaHomePage/NewsArchive/191-financial-institutions-now-have-seamless-access-to-National-Identification-Authority-Data-1914728)).
-- BBC reported on 2026-07-16 that the Ghana Card is needed for banking services, SIM card registration, and passport and driver's licence applications ([source, 2026-07-16](https://www.bbc.co.uk/news/articles/cn4n9q538z2o)).
-
-### Kenya: 5 Mature
-
-Over 22,000 services relied on the digital ID in 2026, with tax, health insurance, banks and SIM registration checking against it.
-
-- The deck says over 22,000 services are online relying on the digital ID for access ([source, 2026-05](https://id4africa.com/2026/files/T1-1-3-Kenya-FINAL.pdf)).
-- The deck lists KRA tax, health insurance, education, financial e-KYC, SIM registration and social protection systems as connected to the national ID verification ([source, 2026-05](https://id4africa.com/2026/files/T1-1-3-Kenya-FINAL.pdf)).
-- The same presentation gives SIM card registration (telecoms) and bank account opening (banking) as transactions the Maisha Card is validated for through KYC ([source, 2023-11-01](https://id4africa.com/2024/ps1/PS1-2-Kenya-Final.pdf)).
-
-### Malawi: 5 Mature
-
-Use of the national ID by other services was reported with figures in 2026.
-
-- UNDP Malawi reports the platform authenticated more than 1.2 million farmers nationwide under the Farm Input Subsidy Programme; the date of the verifications is not given, so the article's publication date is used ([source, 2026-07-13](https://www.undp.org/malawi/news/malawi-earns-global-recognition-digital-innovation-e-government)).
-- The NRB homepage lists linkages of the National ID with Airtel Malawi for SIM registration and mobile money, and with Ecobank, National Bank of Malawi, NBS Bank, Standard Bank, First Capital Bank, Centenary Bank and Mukuru for KYC identity verification ([source, 2026-02](https://www.nrb.gov.mw)).
-- The 2026 NRB fee regulations name e-KYC verification charges for mobile money subscribers, SIM card holders, bank account holders and utility services, per Malawi24 ([source, 2026-07-31](https://malawi24.com/2026/08/17/nrb-hikes-registration-fees/)).
-
-### Morocco: 5 Mature
-
-Use of the national ID by other services was reported with figures in 2024.
-
-- The deck reports 70M+ authentications and 47M+ KYC checks, and six integrated social programmes ([source, 2026](https://connect.mosip.io/resources_pdf_2026/Collaborations_between_Governments_and_Academic_Institutions.pdf)).
-- The DGSN reports 17 framework agreements and more than 30 public and private institutions authorised to use the verification platform in 2024 ([source, 2024](https://www.moroccoworldnews.com/2024/12/166797/dgsn-issued-record-4-6-million-digital-ids-slashed-crime-rates-in-2024)).
-- The DGSN says the platform serves government, health and tax services and private sector banks, insurers and e-commerce firms, which must get DGSN authorisation ([source, 2025-02](https://www.alhadathlifriqui.com/?p=72708)).
-
-### Nigeria: 5 Mature
-
-Use of the national ID by other services was reported with figures in 2026.
-
-- NIMC reports over 1.3 million identity verifications a day through NINAuth ([source, 2026-08](https://www.biometricupdate.com/202608/digital-id-assessments-highlight-financial-inclusion-gains-across-africa)).
-- The NIMC director general says banks, telecom operators, insurance companies and fintechs already authenticate customers through NIMC's real-time verification platform by matching fingerprint or face against the NIN record; a bank digital officer confirms onboarding verifies identity against the national database ([source, 2026-07-25](https://www.vanguardngr.com/2026/07/nin-contradiction-high-cost-of-false-integration/)).
-- The article names telecommunications, financial services, immigration and taxation as sectors using NIN verification through NINAuth (published date used) ([source, 2026-09-23](https://nigeriacommunicationsweek.com.ng/2026/09/23/nimc-unveils-consent-based-nin-verification-to-authenticate-identity)).
+- Interior Minister Muntaka says more than 125 million biometric verification transactions were processed in 2025, and about 284 institutions used the platform by 13 August 2026 ([source, 2026-08-13](https://today.com.gh/muntaka-nia-clears-ghana-card-backlog-registers-418000-children/)).
+- The minister said the Ghana Card is used for identity verification when opening a bank account online or applying for government healthcare ([source, 2026-02-26](https://moc.gov.gh/wp-content/uploads/2023/03/KEYNOTE-ADDRESS-FOR-THE-NATIONAL-DATA-PROTECTION-CONFERENCE-2026-_-updated.pdf)).
+- The NIA's Executive Secretary states that virtually all major banks verify identities daily in real time on the NIA's platform, from account opening to loan processing ([source, 2026-03-21](https://www.citinewsroom.com/2026/03/identity-before-connectivity-why-ghanas-sim-registration-will-succeed-and-what-telecoms-must-learn-from-the-banking-sector/)).
 
 ### Somalia: 5 Mature
 
 Use of the national ID by other services was reported with figures in 2026.
 
-- EUAA reports over 23,000 electronic verifications using the ID by March 2026, and more than 24 public and private services integrated by November 2025 ([source, 2026-03](https://www.euaa.europa.eu/somalia-displacement-mogadishu/43-access-services)).
-- EUAA reports verification against the NIRA ID in banking, business registration, education and transport business as of March 2026 ([source, 2026-03](https://www.euaa.europa.eu/somalia-displacement-mogadishu/43-access-services)).
 - The Central Bank of Somalia says it mandated NIRA ID for opening and updating bank accounts from 1 September 2025 and that all banks are integrated to the NIRA platform ([source, 2025-09-01](https://id4africa.com/2026/files/T1-3-3-Somalia-FINAL.pdf)).
-
-### South Africa: 5 Mature
-
-Use of the national ID by other services was reported with figures in 2026.
-
-- Home Affairs says the justice cluster alone processes over 180,000 transactions per day through the service, and one private user has processed over one million batch records ([source, 2025-07-01](https://www.gov.za/news/media-statements/home-affairs-launch-world-class-new-identity-verification-service-and-cost)).
-- Home Affairs says the service supports social grant payments (SASSA), policing and justice, banking and insurance, for government and private-sector users ([source, 2025-07-01](https://www.gov.za/news/media-statements/home-affairs-launch-world-class-new-identity-verification-service-and-cost)).
-- The telecoms industry body ACT says its members verify customer identities against the Department of Home Affairs database under existing arrangements with mobile network operators, and the Home Affairs minister said its verification systems are already used by banks ([source, 2026-07-20](https://techcabal.com/2026/07/20/south-africa-wants-every-sim-card-to-become-a-trusted-digital-id/)).
-
-### Tanzania: 5 Mature
-
-Use of the national ID by other services was reported with figures in 2026.
-
-- The Ministry of Home Affairs counted 147 institutions connected to NIDA's system, 66 public and 81 private, 17 added July 2025 to April 2026 ([source, 2026-04](https://dailynews.co.tz/as-tanzania-goes-digital-who-protects-your-privacy/)).
-- NIDA names SIM registration (TCRA), health insurance (NHIF), social security, banks and tax (TRA) as sectors relying on the national ID ([source, 2026-05](https://id4africa.com/2026/files/T1-3-4-Tanzania-FINAL.pdf)).
-- NIDA reports that the tax authority's taxpayer registration, bank KYC, health insurance and pension disbursement check people against the national ID ([source, 2026-05](https://id4africa.com/2026/files/T1-3-4-Tanzania-FINAL.pdf)).
-
-### Uganda: 5 Mature
-
-Use of the national ID by other services was reported with figures in 2024.
-
-- The Bank of Uganda reports 74 financial institutions with NIRA database access for KYC and a directive of April 2024 requiring ID verification for all financial transactions of UGX 1 million and above ([source, 2024-06](https://www.biometricupdate.com/202410/uganda-financial-institutions-sign-on-for-digital-kyc-through-national-id)).
-- The Bank of Uganda lists the 74 institutions with NIRA database access as commercial banks, microfinance institutions, a forex bureau, fintechs, insurance companies and one telecommunications company ([source, 2024-06](https://www.biometricupdate.com/202410/uganda-financial-institutions-sign-on-for-digital-kyc-through-national-id)).
-- The MP's statement names banking and telecoms (SIM registration) as sectors requiring QR-code verification of the national ID ([source, 2026-08-20](https://www.independent.co.ug/new-id-rollout-hits-qr-code-verification-hurdle/)).
+- UNDP Somalia reports that the Hubiye eKYC platform, formalised by Somalia's first eKYC legislation in December 2024, gives real-time identity verification across 25 integrated services including the entire commercial banking sector ([source, 2026-05-13](https://www.undp.org/somalia/stories/driving-digital-transformation-somalia-2025-highlights)).
+- EUAA reports banks use NIRA electronic verification for account opening and transactions, over 23,000 verifications by March 2026 ([source, 2026-03](https://www.euaa.europa.eu/somalia-displacement-mogadishu/43-access-services)).
+- The Central Bank of Somalia says about 20 thousand verifications were made since September 2025, and NIRA says 100+ services are integrated ([source, 2026](https://id4africa.com/2026/files/T1-3-3-Somalia-FINAL.pdf)).
 
 ### Algeria: 4 Operating
 
@@ -134,6 +66,23 @@ Unemployment benefit and criminal record services drew civil status by national 
 - An Interior Ministry director general said general use of the national identification number gives ministries automatic access to citizens' civil status, so that registration for unemployment benefit needs no civil status documents ([source, 2024-05-26](https://www.el-massa.com/dz/%D8%A7%D9%84%D8%AD%D8%AF%D8%AB/%D9%87%D9%88%D9%8A%D8%A9-%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D9%84%D9%83%D9%84-%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-2024)).
 - An Interior Ministry director general said several ministries use the national identification number to reach civil status data, citing unemployment benefit registration and criminal record requests at the Justice Ministry ([source, 2024-05-26](https://www.el-massa.com/dz/%D8%A7%D9%84%D8%AD%D8%AF%D8%AB/%D9%87%D9%88%D9%8A%D8%A9-%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D9%84%D9%83%D9%84-%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1%D9%8A-%D9%86%D9%87%D8%A7%D9%8A%D8%A9-2024)).
 
+### Benin: 4 Operating
+
+Use of the national ID by other services was reported with figures in 2025.
+
+- ANIP Bénin's presentation reports 27 million identity verification requests in 2025 ([source, 2025](https://id4africa.com/2026/files/T4-1-S2-3-Benin-FINAL.pdf)).
+- ANIP Bénin's presentation lists health, education, social protection, telecoms, banks and tax among the user systems on the RNPP interoperability platform, and says SIM cards, health insurance and social benefits need a legal identity ([source, 2026-05](https://id4africa.com/2026/files/T4-1-S2-3-Benin-FINAL.pdf)).
+- ANIP reports 25 million digital eKYC verifications completed in 2025 and 3.8 million authentications by telecom operators ([source, 2025](https://www.biometricupdate.com/202602/benin-reports-75-of-identification-services-accessed-through-digital-platforms)).
+
+### Cape Verde: 4 Operating
+
+Over 50 public and private services, banks foremost, checked people against the national ID by 2026, with over 30 million data requests logged.
+
+- The Government of Cabo Verde says the Portal de Justiça, launched on 18 December 2024, is integrated with the state's Autentika platform and supports several user authentication methods for services including certificates and online renewal of the CNI ([source, 2024-12-18](https://www.governo.cv/primeiro-ministro-preside-acto-de-lancamento-oficial-do-portal-de-justica/)).
+- IMIJ says SNIAC links more than 50 public and private services, with banking foremost ([source, 2026-05-18](https://imij.gov.cv/noticias/cms-noticia-44)).
+- IMIJ says SNIAC supports the Justice, Consular and National portals and connects public and private services, banks especially ([source, 2026-05-18](https://imij.gov.cv/noticias/cms-noticia-44)).
+- IMIJ reports more than 30 million data requests recorded on SNIAC and over 50 connected services ([source, 2026-05-18](https://imij.gov.cv/noticias/cms-noticia-44)).
+
 ### Egypt: 4 Operating
 
 Lenders' and insurers' checks and government portals verified people against the national ID in 2026; no count of those checks is known.
@@ -141,6 +90,14 @@ Lenders' and insurers' checks and government portals verified people against the
 - Biometric Update reports Digified, licensed by the FRA, provides eKYC for lending, investment and insurance companies, including government data authentication by validating client information via national ID and mobile registry databases ([source, 2025-08-11](https://www.biometricupdate.com/202508/digified-licensed-to-offer-digital-kyc-e-signature-services-in-egypt)).
 - Egypt's Public Prosecution announced on 10 September 2026 that access to its electronic portal's personal-status document copy services is limited to users whose identity is verified through the Digital Egypt portal's digital identity ([source, 2026-09-10](https://www.youm7.com/story/2026/9/10/%D8%A7%D9%84%D9%86%D9%8A%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D8%AA%D8%B7%D9%84%D9%82-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D8%B3%D8%AA%D8%AE%D8%B1%D8%A7%D8%AC-%D9%88%D8%AB%D8%A7%D8%A6%D9%82-%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9-%D8%B9%D8%A8%D8%B1-%D8%A8%D9%88%D8%A7%D8%A8%D8%AA%D9%87%D8%A7/7541763)).
 - Enterprise reports that Digital Egypt accounts are opened with the 14-digit national ID and the mobile number registered to it, unlocking civil status, traffic, real estate, court and commercial registry services ([source, 2026-08-02](https://enterpriseam.com/egypt/2026/08/02/your-guide-to-navigating-egypts-online-government-services/)).
+
+### Kenya: 4 Operating
+
+Over 22,000 services relied on the digital ID in 2026, with tax, health insurance, banks and SIM registration checking against it.
+
+- The deck says over 22,000 services are online relying on the digital ID for access ([source, 2026-05](https://id4africa.com/2026/files/T1-1-3-Kenya-FINAL.pdf)).
+- The deck lists KRA tax, health insurance, education, financial e-KYC, SIM registration and social protection systems as connected to the national ID verification ([source, 2026-05](https://id4africa.com/2026/files/T1-1-3-Kenya-FINAL.pdf)).
+- The same presentation gives SIM card registration (telecoms) and bank account opening (banking) as transactions the Maisha Card is validated for through KYC ([source, 2023-11-01](https://id4africa.com/2024/ps1/PS1-2-Kenya-Final.pdf)).
 
 ### Lesotho: 4 Operating
 
@@ -157,12 +114,36 @@ The civil service payroll and banks checked people against the national ID in 20
 - NIR's Executive Director said on 16 June 2025 that financial institutions are fully integrated with the KYC system and that NIR is deploying secure APIs for authorised institutions to access verified data ([source, 2025-06-16](https://liberianinvestigator.com/government-extends-national-id-deadline-to-august-31/)).
 - The National Identification Registry says an MoU with the Civil Service Agency (May 2024) allows national ID numbers to be used for payroll verification, helping identify ghost workers ([source, 2024-05](https://www.biometricupdate.com/202503/liberia-says-national-id-system-drives-digital-economy-facilitates-service-delivery)).
 
+### Malawi: 4 Operating
+
+Use of the national ID by other services was reported with figures in 2026.
+
+- UNDP Malawi reports the platform authenticated more than 1.2 million farmers nationwide under the Farm Input Subsidy Programme; the date of the verifications is not given, so the article's publication date is used ([source, 2026-07-13](https://www.undp.org/malawi/news/malawi-earns-global-recognition-digital-innovation-e-government)).
+- The NRB homepage lists linkages of the National ID with Airtel Malawi for SIM registration and mobile money, and with Ecobank, National Bank of Malawi, NBS Bank, Standard Bank, First Capital Bank, Centenary Bank and Mukuru for KYC identity verification ([source, 2026-02](https://www.nrb.gov.mw)).
+- The 2026 NRB fee regulations name e-KYC verification charges for mobile money subscribers, SIM card holders, bank account holders and utility services, per Malawi24 ([source, 2026-07-31](https://malawi24.com/2026/08/17/nrb-hikes-registration-fees/)).
+
 ### Mauritania: 4 Operating
 
 Services in two or more sectors checked people against the national ID in 2026; no source found reports volumes.
 
 - Tech Rek states Houwiyeti is the gateway public and private services use to verify citizens' identity, with private financial apps using the identity verification system at user registration alongside the public Khadamati services (as_of is the published date) ([source, 2026-08](https://techrek.info/fr/houwiyeti-de-nouveau-operationnelle-de-la-maintenance-periodique-a-la-question-de-la-souverainete-numerique/)).
 - Tech Rek states the Khadamati app, which groups more than 15 digital public services, relies on Houwiyeti to verify users' national identity (as_of is the article's published date, 2026-08-11) ([source, 2026-08](https://techrek.info/fr/houwiyeti-de-nouveau-operationnelle-de-la-maintenance-periodique-a-la-question-de-la-souverainete-numerique/)).
+
+### Morocco: 4 Operating
+
+Use of the national ID by other services was reported with figures in 2024.
+
+- The deck reports 70M+ authentications and 47M+ KYC checks, and six integrated social programmes ([source, 2026](https://connect.mosip.io/resources_pdf_2026/Collaborations_between_Governments_and_Academic_Institutions.pdf)).
+- The DGSN reports 17 framework agreements and more than 30 public and private institutions authorised to use the verification platform in 2024 ([source, 2024](https://www.moroccoworldnews.com/2024/12/166797/dgsn-issued-record-4-6-million-digital-ids-slashed-crime-rates-in-2024)).
+- The DGSN says the platform serves government, health and tax services and private sector banks, insurers and e-commerce firms, which must get DGSN authorisation ([source, 2025-02](https://www.alhadathlifriqui.com/?p=72708)).
+
+### Nigeria: 4 Operating
+
+Use of the national ID by other services was reported with figures in 2026.
+
+- NIMC reports over 1.3 million identity verifications a day through NINAuth ([source, 2026-08](https://www.biometricupdate.com/202608/digital-id-assessments-highlight-financial-inclusion-gains-across-africa)).
+- The NIMC director general says banks, telecom operators, insurance companies and fintechs already authenticate customers through NIMC's real-time verification platform by matching fingerprint or face against the NIN record; a bank digital officer confirms onboarding verifies identity against the national database ([source, 2026-07-25](https://www.vanguardngr.com/2026/07/nin-contradiction-high-cost-of-false-integration/)).
+- The article names telecommunications, financial services, immigration and taxation as sectors using NIN verification through NINAuth (published date used) ([source, 2026-09-23](https://nigeriacommunicationsweek.com.ng/2026/09/23/nimc-unveils-consent-based-nin-verification-to-authenticate-identity)).
 
 ### Sierra Leone: 4 Operating
 
@@ -172,6 +153,22 @@ Services in two or more sectors checked people against the national ID in 2025; 
 - NCRA's ID4Africa 2024 presentation says services are linked to the NIN and a centralized ID verification system checks against the national ID by API or portal, read-only and consent-driven ([source, 2024-05](https://id4africa.com/2024/ps2/PS2-3-Sierra-Leone-Final.pdf)).
 - NCRA, NatCA and mobile network operators signed an MOU and SLA on 19 August 2025 for NIN-SIM integration, after the technical committee had integrated NCRA's database with operators' systems for real-time cross-checking of subscribers, and national ID cards are now mandatory for obtaining SIM cards ([source, 2025-08-19](http://www.thesatellitenews.com/index.php/de/announcements/23-news-articles/1837-to-fast-track-nin-integration-with-telecom-services-ncra-natca-sign-mou-with-mnos-for-nin-sim-linkage)).
 
+### South Africa: 4 Operating
+
+Use of the national ID by other services was reported with figures in 2026.
+
+- Home Affairs says the justice cluster alone processes over 180,000 transactions per day through the service, and one private user has processed over one million batch records ([source, 2025-07-01](https://www.gov.za/news/media-statements/home-affairs-launch-world-class-new-identity-verification-service-and-cost)).
+- Home Affairs says the service supports social grant payments (SASSA), policing and justice, banking and insurance, for government and private-sector users ([source, 2025-07-01](https://www.gov.za/news/media-statements/home-affairs-launch-world-class-new-identity-verification-service-and-cost)).
+- The telecoms industry body ACT says its members verify customer identities against the Department of Home Affairs database under existing arrangements with mobile network operators, and the Home Affairs minister said its verification systems are already used by banks ([source, 2026-07-20](https://techcabal.com/2026/07/20/south-africa-wants-every-sim-card-to-become-a-trusted-digital-id/)).
+
+### Tanzania: 4 Operating
+
+Use of the national ID by other services was reported with figures in 2026.
+
+- The Ministry of Home Affairs counted 147 institutions connected to NIDA's system, 66 public and 81 private, 17 added July 2025 to April 2026 ([source, 2026-04](https://dailynews.co.tz/as-tanzania-goes-digital-who-protects-your-privacy/)).
+- NIDA names SIM registration (TCRA), health insurance (NHIF), social security, banks and tax (TRA) as sectors relying on the national ID ([source, 2026-05](https://id4africa.com/2026/files/T1-3-4-Tanzania-FINAL.pdf)).
+- NIDA reports that the tax authority's taxpayer registration, bank KYC, health insurance and pension disbursement check people against the national ID ([source, 2026-05](https://id4africa.com/2026/files/T1-3-4-Tanzania-FINAL.pdf)).
+
 ### Tunisia: 4 Operating
 
 Services in two or more sectors checked people against the national ID in 2026; no source found reports volumes.
@@ -179,6 +176,14 @@ Services in two or more sectors checked people against the national ID in 2026; 
 - The playbook lists E-Houwiya integration across telecoms, banking, health insurance, social security, education and public portals ([source, 2026-05](https://id4africa.com/2026/files/T1-3-2-Tunisia-FINAL.pdf)).
 - The playbook lists services that integrate E-Houwiya, including Tunisie Telecom, the health insurer CNAM, the social security fund CNSS, five named banks, La Poste and insurance ([source, 2026-05](https://id4africa.com/2026/files/T1-3-2-Tunisia-FINAL.pdf)).
 - The former communications technology minister who led its design writes that E-Houwiya is open to the banking sector for remote onboarding and KYC compliance under Central Bank of Tunisia rules published 28 February 2025 ([source, 2025-03](https://idtechwire.com/e-houwiya-a-milestone-in-tunisias-digital-transformation-roadmap-2025)).
+
+### Uganda: 4 Operating
+
+Use of the national ID by other services was reported with figures in 2024.
+
+- The Bank of Uganda reports 74 financial institutions with NIRA database access for KYC and a directive of April 2024 requiring ID verification for all financial transactions of UGX 1 million and above ([source, 2024-06](https://www.biometricupdate.com/202410/uganda-financial-institutions-sign-on-for-digital-kyc-through-national-id)).
+- The Bank of Uganda lists the 74 institutions with NIRA database access as commercial banks, microfinance institutions, a forex bureau, fintechs, insurance companies and one telecommunications company ([source, 2024-06](https://www.biometricupdate.com/202410/uganda-financial-institutions-sign-on-for-digital-kyc-through-national-id)).
+- The MP's statement names banking and telecoms (SIM registration) as sectors requiring QR-code verification of the national ID ([source, 2026-08-20](https://www.independent.co.ug/new-id-rollout-hits-qr-code-verification-hurdle/)).
 
 ### Zambia: 4 Operating
 

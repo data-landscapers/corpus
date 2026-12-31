@@ -8,4 +8,4 @@
 
 ***Also on file***. [Data Sharing Platform](<https://cenfri.org/articles/introduction-to-the-rwanda-national-data-sharing-policy-2/>); [Data sharing platform](<https://cenfri.org/articles/what-will-determine-the-success-of-rwandas-data-governance-push/>).
 
-***Not found***. No law, regulation, standard or guideline issued under the policy has been found from the last three years.
+***Not found***. No source found shows that half or more of ministries and agencies apply the policy's rules, on an official or independent count.

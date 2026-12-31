@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "link",
-      "stage": "5",
+      "stage": "4",
       "link": "inservice",
       "events": "both",
       "reported": "reported",
       "cap": "",
       "flags": "",
       "stage_sources": "MWI-011;MWI-005",
-      "gaps": "World Bank project documents of late 2026 propose modernising and integrating NRIS and CRVS; they do not say the link the bureau reported in 2025 is absent.",
-      "note": "Birth and death registration are integrated with the ID (2025), and the NRB reports 3.5 million births with unique identifiers and 179,000 deaths flagged (2025). The newer financing to modernise the integration does not undo a link reported in use, so 5 holds.",
-      "as_at": "2026-12-28"
+      "gaps": "No source found shows that half or more of the births registered in a year create or update a record in the ID system.",
+      "note": "Birth and death registration are integrated with the ID (2025), and the NRB reports 3.5 million births with unique identifiers and 179,000 deaths flagged (2025). The newer financing to modernise the integration does not undo a link reported in use, so 5 holds. On the stage 5 standard (R210) this is 4: Held. Registered births get an ID number. UNDP's 2025 annual report claims over 575,000 births registered in 2025, which conflicts; not used.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # Digital payments legislation: payments law
 
-*As at 2026-11-15.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ Article 15 of the AfCFTA Digital Trade Protocol and its Annex on Cross-Border Di
 | 2 Preparing | Yes to 1: a bill or draft rules, or mobile money allowed by letter alone, and nothing in force |
 | 3 Establishing | Yes to 1 and 2: a law or rules in force |
 | 4 Operating | Yes to 1, 2 and 3: companies that are not banks can be licensed under it |
-| 5 Mature | Yes to all four: a rule requires providers to connect to each other |
+| 5 Mature | The rule that opens payment infrastructure to providers that are not banks has been applied repeatedly in the past three years: four or more cases, or an official count. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 19 |
-| 4 Operating | 30 |
+| 5 Mature | 14 |
+| 4 Operating | 35 |
 | 3 Established | 4 |
 | 2 Nascent | 0 |
 | 1 Absent | 0 |
@@ -30,168 +30,122 @@ Article 15 of the AfCFTA Digital Trade Protocol and its Annex on Cross-Border Di
 
 ## Countries
 
+### Angola: 5 Mature
+
+Angola's 2020 payment system law lets non-bank companies be authorised, and the central bank issued four such licences in 2024.
+
+- Banco Nacional de Angola reports that in 2024 it received ten applications to set up payment service provider companies under Aviso n.º 2/22 and issued four licences: one to a non-bank acquirer and three to e-money payment service providers ([source, 2024](https://www.bna.ao/service/rest/file/getPDF/v2?url=_layouts%2F15%2FDocIdRedir.aspx%3FID%3DAE2CRDQUTFAC-302422566-729)).
+- Expansão reports that 16 payment service providers, including telecom operators Africell and Unitel, are authorised by BNA to issue e-money ([source, 2024-08](https://www.expansao.co.ao/empresas/detalhe/dezasseis-empresas-autorizadas-pelo-bna-a-emitir-moeda-electronica-62475.html)).
+
 ### Benin: 5 Mature
 
-Benin is under the regional central bank's 2024 payment rules, which license non-banks; since November 2026 transfers between providers must use its platform.
+Benin applies the regional central bank's 2024 payment rules, and four payment institutions that are not banks held licences there in August 2026.
 
-- BCEAO requires interoperable e-money transactions to go through PI-SPI from 2 November 2026, and UBA Benin says bank-wallet transfers are no longer possible outside it ([source, 2026-11-02](https://triomphemag.com/interoperabilite-du-mobile-money-au-benin-pi-spi-entre-en-vigueur-ce-qui-change-reellement-pour-les-utilisateurs-des-ce-2-novembre/)).
-- BCEAO set 30 September 2026 as the deadline for Benin's banks, financial establishments and mobile money issuers to connect to PI-SPI, and 30 June 2027 for microfinance institutions (La Marina BJ) ([source, 2026-08-14](https://lamarina.bj/2026/08/14/marche-beninois-du-pi-spi-qui-manque-encore-a-lappel-du-paiement-instantane-de-la-bceao/)).
+- The BCEAO list at 31 August 2026 shows four payment institutions licensed in Benin (Julaya Bénin, Open SI, FedaPay Bénin, QOS Integrated Center Bénin), of 34 in the Union ([source, 2026-08-31](https://www.bceao.int/fr/communique-presse/liste-des-etablissements-de-paiement-agrees-dans-lumoa-au-31-aout-2026)).
 - Four companies (Julaya Bénin, Open SI, FedaPay Bénin, QOS Integrated Center Bénin) held payment institution licences in Benin at 31 August 2026, per the BCEAO list; licences dated Sept 2025 to July 2026 ([source, 2026-08-31](https://beninwebtv.bj/benin-quatre-etablissements-paiement-agrees-aout-2026/)).
-- BCEAO Avis n°0019 of 2 October 2026 is binding from 2 November 2026 on interoperable e-money transactions and fees in the UEMOA including Benin ([source, 2026-11-02](https://triomphemag.com/interoperabilite-du-mobile-money-au-benin-pi-spi-entre-en-vigueur-ce-qui-change-reellement-pour-les-utilisateurs-des-ce-2-novembre/)).
+- The UMOA banking commission's register updated 29 September 2026 lists three registered payment institutions in Benin (FedaPay, Julaya Benin, Open SI) and e-money issuers including Moov Money Benin and MTN Mobile Money Benin ([source, 2026-09-29](https://www.cb-umoa.org/sites/default/files/Liste%20EME%20ET%20EP%20B%C3%A9nin_SEPT2026.pdf)).
 
 ### Burkina Faso: 5 Mature
 
 Burkina Faso is under the regional central bank's 2024 payment rules, which license non-banks; in 2026 it ordered all providers to connect.
 
-- The BCEAO set 30 September 2026 as the latest date for banks, e-money institutions and payment institutions of the WAEMU to connect to the PI-SPI instant payment platform, and 30 June 2027 for microfinance institutions; the decision date is not given, so the article's published date is used ([source, 2026-07-07](https://lefaso.net/spip.php?article147670)).
-- A BCEAO decision published on 25 June 2026 set 30 September 2026 as the deadline for banks, e-money institutions and payment institutions of the WAEMU to complete connection to PI-SPI and open services to the public ([source, 2026-06-25](https://www.agenceecofin.com/actualites-finance/0110-142036-wave-rejoint-la-plateforme-de-paiement-instantane-de-la-bceao-un-an-apres-son-lancement)).
-- Per the BCEAO list at 31 August 2026 reported here, two payment institutions hold a licence in Burkina Faso, among 34 across the Union ([source, 2026-08-31](https://beninwebtv.bj/benin-quatre-etablissements-paiement-agrees-aout-2026/)).
-- The BCEAO says payment institutions are licensed under Instruction n°001-01-2024 on payment services in the UMOA, and counts 34 licensed in the Union at 31 August 2026 ([source, 2026-08-31](https://www.bceao.int/fr/communique-presse/liste-des-etablissements-de-paiement-agrees-dans-lumoa-au-31-aout-2026)).
+- The BCEAO list names two payment institutions licensed in Burkina Faso: INTOUCH Burkina (EP.BF.001/2025, 9 May 2025) and KERRY Payments Burkina (EP.BF.002/2025, 2 September 2025) ([source, 2025-05-09](https://www.bceao.int/fr/communique-presse/liste-des-etablissements-de-paiement-agrees-dans-lumoa-au-31-aout-2026)).
+- The BCEAO list of participants authorised to offer PI-SPI services to the public at 30 September 2026 names 20 in Burkina Faso, including Orange Money Burkina, ACEP, Baobab and Cofina alongside banks; the list does not label which are non-banks ([source, 2026-09-30](https://www.bceao.int/sites/default/files/inline-files/Liste%20des%20participants_PI-SPI_30_sept_2026_0.pdf)).
+- The BCEAO list of authorised PI-SPI participants at 31 July 2026 names for Burkina Faso, besides banks, Orange Money, ACEP, Baobab and Cofina (ACEP was not on the 2 April 2026 list) ([source, 2026-07-31](https://downloads.bceao.int/sites/default/files/2026-08/Liste_des_participants_PI-SPI_au_31_juillet_2026.pdf)).
+- The BCEAO list of participants authorised to open PI-SPI instant payment services to the public, at 2 April 2026, names for Burkina Faso Orange Money, Baobab and Cofina alongside banks; the list does not label institution types ([source, 2026-04-02](https://www.bceao.int/sites/default/files/2026-04/Liste-des-participants_PI-SPI_2%20avril_2026.pdf)).
+- The Commission Bancaire de l'UMOA register at 29 June 2026 lists two registered payment institutions (InTouch Burkina, Kerry Payments Burkina, both 2025) and one e-money institution (Orange Money Burkina Faso, 2016) for Burkina ([source, 2026-06-29](https://www.cb-umoa.org/sites/default/files/_Liste%20EME%20ET%20EP%20Burkina_2026.pdf)).
 
 ### Burundi: 5 Mature
 
-Burundi's 2018 payment system law licenses non-bank providers; since May 2026 banks and mobile money operators must join BurundiPay by 5 September 2026.
+Burundi's 2018 law licenses non-bank providers, and 40 of 78 licensed institutions had joined the BurundiPay instant payment system by December 2026.
 
-- The BRB says all licensed banks, microfinance institutions and mobile money transfer operators must integrate with BurundiPay by 5 September 2026 or face sanctions ([source, 2026-05-06](https://burundi-eco.com/burundipay-pour-moderniser-le-systeme-de-paiement-au-burundi/)).
+- Jimbere quotes the central bank's payment systems director: of 78 licensed institutions that are potential BurundiPay participants, 30 had passed integration testing and 17 were live at 4 August 2026 (5 commercial banks, 10 microfinance institutions, 2 payment institutions), with a fine of BIF 1 million a month for those not connected after 5 September 2026 ([source, 2026-08-04](https://www.jimberemag.org/une-revolution-de-leconomie-digitale-au-burundi/)).
+- Connecting Africa quotes the central bank spokesperson: 40 of the 78 banks, microfinance institutions and payment service providers had joined BurundiPay, not all had yet joined, and laggards could be fined BIF 1.5 million a month ([source, 2026-12-04](https://www.connectingafrica.com/financial-inclusion/burundi-connects-payment-institutions-via-burundipay)).
+- The central bank's annual report for 2025 says SAMA Money, an e-money payment institution, voluntarily stopped operating at the end of 2024 and had its licence withdrawn at the end of 2025 ([source, 2025](https://www.brb.bi/sites/default/files/2026-11/RAPPORT%20ANNUEL%20SUR%20LES%20SYSTEMES%20ET%20MOYENS%20DE%20PAIEMENT%20ET%20LEUR%20SURVEILLANCE%202025.pdf)).
 - The central bank's register shows licensed payment institutions that are not banks, including e-money issuers Lumicash, Ecocash and Cashtel, with licence numbers and approval dates ([source, 2026-02-09](https://www.brb.bi/en/node/2928)).
-- The BRB's payments director says banks, microfinance institutions and mobile money operators must join BurundiPay under the regulation the central bank has published, with sanctions for non-compliance ([source, 2026-05-06](https://burundi-eco.com/burundipay-pour-moderniser-le-systeme-de-paiement-au-burundi/)).
 
 ### Cote d'Ivoire: 5 Mature
 
 Côte d'Ivoire is under the regional central bank's 2024 payment rules, with ten non-bank payment institutions licensed; in 2026 all providers were ordered to connect.
 
-- The article states that, by a BCEAO communique of 2 April 2026, from 30 June 2026 all UEMOA financial institutions (banks, microfinance institutions, e-money institutions and payment institutions) must be connected to the PI-SPI instant payment platform; 80 institutions were already connected ([source, 2026-06-30](https://www.fratmat.info/article/2641755/economie/uemoa-linteroperabilite-des-paiements-devient-obligatoire-des-le-30-juin-2026)).
-- BCEAO decision published 25 June 2026 set 30 September 2026 as the deadline for banks, e-money institutions and payment institutions of the WAEMU, which includes Cote d'Ivoire, to complete connection to PI-SPI and open services to the public (Agence Ecofin, 1 Oct 2026) ([source, 2026-06-25](https://www.agenceecofin.com/actualites-finance/0110-142036-wave-rejoint-la-plateforme-de-paiement-instantane-de-la-bceao-un-an-apres-son-lancement)).
-- The article states that, per the BCEAO list published 8 October 2026, Cote d'Ivoire had ten licensed payment institutions at 31 August 2026 (of 34 in the Union); the date is the list's as-of date ([source, 2026-08-31](https://beninwebtv.bj/benin-quatre-etablissements-paiement-agrees-aout-2026/)).
-- BCEAO Instruction No. 001-01-2024 of 23 January 2024 governs payment services across UMOA and requires providers to be licensed, with the compliance deadline extended to 31 August 2025, per Agence Ecofin ([source, 2025-05-27](https://www.agenceecofin.com/actualites-finance/0206-128873-services-de-paiement-umoa-les-fintech-ont-jusqu-au-31-aout-pour-se-regulariser)).
-
-### DR Congo: 5 Mature
-
-DR Congo's 2018 payments law is in force, the central bank approves non-bank e-money issuers, and all providers must join the national switch.
-
-- Loi n° 18-019 of 9 July 2018 on payment systems and securities settlement systems was enacted and published in the Journal Officiel of 23 July 2018, and defines electronic money and payment orders ([source, 2018-07-09](https://anapi.cd/wp-content/uploads/2025/09/221.07.18-Loi-du-9-juillet-2018_Systemes-de-paiement-1.pdf)).
-- The Banque Centrale du Congo's map of the national payment system lists the payment service providers it has approved, among them five financial companies including e-money issuers and 81 money-transfer firms, as at end-2023 ([source, 2023-12](https://www.bcc.cd/intermediaires-financiers/systemes-de-paiement/infrastructures)).
-- Banque Centrale du Congo Instruction No. 58 of 4 September 2024 obliges regulated entities, among them credit institutions, financial companies, postal services and aggregators, to connect to the National E-Payment Switch within six months, under sanction ([source, 2024-09-04](https://regalert.today/document/instruction-no-58-on-the-interoperability-of-electronic-payment-systems-and-part-34b2c78f-c351-4d8d-a6ee-2eba0ba23e98)).
-
-### Eswatini: 5 Mature
-
-Eswatini's 2023 payment system act licenses mobile money providers, and since December 2024 all providers must join the national payment switch.
-
-- The directive sets a regulator deadline of 31 March 2027 for payment service providers to migrate low-value CMA cross-border transfers from SADC-RTGS to the TCIB scheme ([source, 2025-03-31](https://www.centralbank.org.sz/wp-content/uploads/2025/04/Eswatini-CMA-Retail-EFT-Payment-Directive-v1.pdf)).
-- The Central Bank of Eswatini Governor said, at the 11 December 2024 launch of Fast Payments on the Eswatini Payment Switch, that participation is mandated for all payment service providers offering local payments, with the remaining participants expected to be live by the end of January 2025 (BIS Review published the speech 2025-01-14) ([source, 2024-12-11](https://www.bis.org/review/r250114f.htm)).
-- Eswatini Observer reports that DeltaPay has secured a full Mobile Money Service Provider licence from the Central Bank of Eswatini ([source, 2026-05](https://www.eswatiniobserver.com/deltapay-full-mobile-money-licence-eswatini/)).
-- The Central Bank of Eswatini's payments deputy director said the National Payment Systems Act of 2023 sets the bank's powers and the obligations of payment system providers and participants, and that licensing runs now under the bank's mobile money guidelines while detailed regulations are being finalised ([source, 2025-11](https://techcabal.com/2025/11/13/how-a-small-country-is-tackling-big-payments-challenges/)).
+- The BCEAO list names ten payment institutions licensed in Cote d'Ivoire at 31 August 2026 (SYCA, Touchpoint Financial Services, Firstcom Global Payments, Julaya, Djamo, FeexPay, CinetPay Africa, Dunya, Paymetrust, Connekt4), the newest Connekt4 on 27 April 2026 ([source, 2026-08-31](https://www.bceao.int/fr/communique-presse/liste-des-etablissements-de-paiement-agrees-dans-lumoa-au-31-aout-2026)).
+- The BCEAO approved SycaPay, Firstcom Global Payments, Julaya and InTouch as payment institutions in Cote d'Ivoire under the instruction ([source, 2025-05](https://www.ecofinagency.com/news-finances/2705-47029-bceao-licenses-nine-fintechs-for-digital-payments-in-waemu)).
+- The UMOA Banking Commission's 2025 report counts 18 licensed e-money issuers (EME) in the union, 4 of them in Cote d'Ivoire, with Djogana Pay newly approved in Cote d'Ivoire in 2025; these are non-bank issuers licensed under BCEAO rules (Horonya Finance, 27 Aug 2026) ([source, 2025-12-31](https://www.horonyafinance.com/umoa-la-monnaie-electronique-gagne-du-terrain-les-encours-bondissent-de-352-en-2025/)).
 
 ### Ethiopia: 5 Mature
 
-Ethiopia licenses non-bank payment firms under 2020 central bank directives, and a May 2025 directive makes mobile wallets interoperable.
+Ethiopia licenses non-bank payment firms under 2020 central bank rules, and its register lists 15 licences dated October 2024 to November 2025.
 
-- The revised directive makes interoperability among mobile wallets mandatory and requires financial institutions to participate in the Ethiopian Instant Payment System, per the National Bank of Ethiopia via Ethiopian Monitor ([source, 2025-05](https://ethiopianmonitor.com/2025/05/27/nbe-mandates-interoperability-among-mobile-wallets/)).
-- The National Bank of Ethiopia issued a revised Licensing and Authorization of Payment Instrument Issuer Directive in late May 2025, raising daily e-money transaction limits and issuer capital to 100 million Birr ([source, 2025-05](https://ethiopianmonitor.com/2025/05/27/nbe-mandates-interoperability-among-mobile-wallets/)).
-- The Reporter says the 2020 Payment Systems Operators directive created four licence categories (switch, POS, ATM and payment gateway operators) under which non-bank firms such as Chapa, Arifpay, Santimpay and Kacha were licensed, and the Payment Instrument Issuers directives enabled telecom operators to launch mobile wallets such as Telebirr and M-Pesa ([source, 2020](https://www.thereporterethiopia.com/52044/)).
-- Digital Policy Alert states that the National Bank's April 2020 directive allowed non-financial institutions such as mobile operators and fintech companies to offer mobile money ([source, 2020-04](https://digitalpolicyalert.org/digest/dpa-digital-digest-ethiopia)).
+- The National Bank of Ethiopia's register lists 15 licences dated 9 October 2024 to 17 November 2025 (13 payment system operators and 2 payment instrument issuers), of 27 entries in all (21 operators and 6 issuers, one licence revoked); several of the new ones are still in pilot ([source, 2025-11-17](https://nbe.gov.et/payment-instrument-issuers-system-operators/)).
+- The National Bank of Ethiopia's Financial Stability Report says that at 30 June 2025 there were 21 licensed non-bank entities under the payment framework: 15 payment system operators and 6 payment instrument issuers ([source, 2025-06-30](https://nbe.gov.et/wp-content/uploads/2026/03/FInancial-Stability-Report_MARCH_2026_.pdf)).
 
 ### Ghana: 5 Mature
 
-Ghana's 2019 payments act licenses e-money issuers that are not banks, and mobile money interoperability was mandated in 2018.
+Ghana's 2019 payments act licenses providers that are not banks, and the central bank approved eight more in 2025, for a total of 64.
 
-- iAfrikan says Ghana mandated mobile money interoperability in 2018, without naming the rule ([source, 2018](https://iafrikan.com/tomorrow-west-africas-central-bank-finds-out-who-really-runs-its-payments-market)).
-- Zeepay Ghana, a fintech company, held a Dedicated Electronic Money Issuer licence from the Bank of Ghana under the Payment Systems and Services Act, 2019 (Act 987), which the Bank revoked on 14 July 2026 over inadequate cash backing of e-money ([source, 2026-07-14](https://www.myjoyonline.com/bog-officials-police-restrict-access-to-zeepay-headquarters-after-licence-revocation/)).
-- The Bank of Ghana revoked Zeepay's Dedicated Electronic Money Issuer licence on 14 July 2026 under Section 13 of the Payment Systems and Services Act, 2019 (Act 987), showing the Act in force ([source, 2026-07-14](https://www.myjoyonline.com/bog-officials-police-restrict-access-to-zeepay-headquarters-after-licence-revocation/)).
+- The Bank of Ghana's Payment Systems Oversight report says it approved seven Enhanced Payment Service Providers and one Payment and Financial Technology Service Provider in 2025, taking licensed payment service providers to 64 at end 2025 from 57 in 2024, five of them dedicated e-money issuers ([source, 2025-12-31](https://www.bog.gov.gh/wp-content/uploads/2026/08/Payment-Systems-Annual-Report-2025.pdf)).
+- The Bank of Ghana report lists 63 approved non-bank entities, dedicated e-money issuers and payment service providers in several licence categories, as of March 2026 ([source, 2026-03](https://www.bog.gov.gh/wp-content/uploads/2026/06/FinTech-Sector-Report-2026-Q1-2.pdf)).
+- The Bank of Ghana revoked the DEMI licence of Zeepay Ghana Ltd, a non-bank e-money issuer licensed under Act 987 ([source, 2026-07-14](https://www.bog.gov.gh/wp-content/uploads/2026/07/Notice-No.21-BOG-SEC-GOV-2026-Revocation-of-Licence-Zeepay-Ghana-Limited-.pdf)).
 
-### Guinea-Bissau: 5 Mature
+### Guinea: 5 Mature
 
-Guinea-Bissau is under the regional central bank's 2024 payment rules, with two non-banks licensed; in 2026 all providers were ordered to connect.
+Guinea has licensed e-money companies that are not banks under 2015 rules, and its central bank counted 12 at the end of 2025.
 
-- iAfrikan reports that the BCEAO required every bank, e-money issuer and payment institution in the eight WAEMU states, Guinea-Bissau included, to connect to its PI-SPI instant payment platform by 30 June 2026, then on 25 June 2026 moved the deadline to 30 September 2026 (microfinance institutions to 30 June 2027) ([source, 2026-06-25](https://iafrikan.com/tomorrow-west-africas-central-bank-finds-out-who-really-runs-its-payments-market)).
-- Finance SAO reports that by a BCEAO communiqué of 25 June 2026 banks, e-money institutions and payment institutions in the UEMOA, Guinea-Bissau included (5 institutions authorised on PI-SPI at 31 July 2026), must connect to PI-SPI by 30 September 2026, and microfinance institutions by 30 June 2027 ([source, 2026-06-25](https://financesao.com/uemoa-pi-spi-atteint-104-etablissements-autorises/)).
-- The UMOA Banking Commission register updated 29 June 2026 lists in Guinea-Bissau one licensed payment institution (INTOUCH GUINEE-BISSAU, EP.GB.001/2025) and one licensed e-money institution (FINANCES MOBILES BISSAU, EME.GB.021/2023), neither a bank ([source, 2026-06-29](https://www.bceao.int/sites/default/files/inline-files/4%20-%20Liste%20Guin%C3%A9e-Bissau_2026.pdf)).
-- The BCEAO states that payment institutions in the UMOA, Guinea-Bissau among the eight states, are licensed under its Instruction n°001-01-2024 on payment services, and 34 were approved at 31 August 2026 ([source, 2026-08-31](https://www.bceao.int/fr/communique-presse/liste-des-etablissements-de-paiement-agrees-dans-lumoa-au-31-aout-2026)).
+- The BCRG's annual report for 2025 counts 12 licensed e-money institutions, 8 of them active at 31 December 2025, and says its licensing committee approved three new ones (Boron Gadirou Bailo-BGB Solutions, Digital Pay SA and Wave Mobile) ([source, 2025-12-31](https://www.bcrg-guinee.org/wp-content/uploads/2026/10/RAPPORT-ANNUEL-BCRG-2025-VF2_20102026.pdf)).
+- The central bank's decision 2024-003 licenses Digital Wallet Guinee SA, a company, as an electronic money institution under those rules ([source, 2024-12](https://legisguinee.com/textes/decision-2024-003-agrement-digital-wallet-guinee-etablissement-monnaie-electroni)).
+- The BCRG reports its governor told the transitional parliament's finance committee that 11 e-money institutions were licensed, against 6 in 2024 ([source, 2025-11-04](https://www.bcrg-guinee.org/wp-content/uploads/2025/11/BCRG-CNT-.pdf)).
 
-### Madagascar: 5 Mature
+### Kenya: 5 Mature
 
-Madagascar's 2017 e-money law licenses non-bank e-money institutions, and since 2024 banks and e-money institutions must join the central bank's instant payment system.
+Kenya's 2011 payment system act authorises non-bank providers: 41 were listed in November 2025, seven of them first licensed since March 2024.
 
-- A Banky foiben'i Madagasikara instruction of October 2024 obliges CSBF-licensed banks and e-money institutions, and large microfinance institutions, to connect to its instant payment system (SPI), with deadlines of 31 January 2025 for banks and e-money institutions ([source, 2024-10](https://2424.mg/adhesion-obligatoire-au-systeme-de-paiement-instantane-de-la-banque-centrale-pour-les-institutions-financieres/)).
-- 2424.mg reports that under the EME law the CSBF grants and withdraws licences of e-money institutions, which are audited and held to consumer-protection duties such as a 24/7 customer service; the article names no institution ([source, 2026-06](https://2424.mg/mobile-money-les-autorites-annoncent-des-audits-du-systeme-des-etablissements-de-monnaie-electronique/)).
-- 2424.mg reports that the law on e-money institutions (EME) is applied by the CSBF, which under it issues regulatory instructions, grants or withdraws licences and audits EMEs; the BFM governor announced audits of EMEs on 2026-06-11 after user complaints ([source, 2026-06](https://2424.mg/mobile-money-les-autorites-annoncent-des-audits-du-systeme-des-etablissements-de-monnaie-electronique/)).
+- The Central Bank of Kenya's directory at 6 November 2025 lists 41 authorised payment service providers, of which 7 were first licensed between 5 March 2024 and 20 January 2025 and none later ([source, 2025-11-06](https://web.archive.org/web/20260113134401/https://www.centralbank.go.ke/wp-content/uploads/2025/11/Directory-of-Authorized-Payment-Service-Providers-6-November-2025.pdf)).
+- The Central Bank of Kenya's directory of authorised payment service providers at 13 February 2025 lists 42, of which 7 were first licensed between 5 March 2024 and 20 January 2025 ([source, 2025-02-13](https://web.archive.org/web/20250215115739/https://www.centralbank.go.ke/wp-content/uploads/2025/02/Directory-of-Authorized-Payment-Service-Providers-February-2025.pdf)).
+- Capital FM reports the Central Bank of Kenya issued Tanda, a fintech, an eMoney Issuer License, the sixth approval issued ([source, 2024-03-14](https://capitalfm.africa/tanda-obtains-emoney-issuer-license-from-cbk/)).
+- KBC reports Payaza, a payments company, was authorised under the National Payment System Act, 2011 to offer payment gateway services in Kenya ([source, 2026-11](https://www.kbc.co.ke/payaza-begins-kenyan-operations-following-ksh-8-5-billion-investor-repayment/)).
 
 ### Mali: 5 Mature
 
 Mali is under the regional central bank's 2024 payment rules, which license non-banks; in 2026 it ordered all providers to connect.
 
-- The BCEAO press release of 25 June 2026 sets 30 September 2026 as the new deadline for banks, e-money institutions and payment institutions of the Union (Mali is a member) to open PI-SPI services, and 30 June 2027 for supervised microfinance institutions ([source, 2026-06-25](https://www.bceao.int/fr/communique-presse/prolongation-du-delai-de-connexion-a-pi-spi)).
-- iAfrikan (29 September 2026) reports that in April 2026 the BCEAO told every bank, e-money issuer and payment institution in the eight WAEMU states, Mali included, to be connected to PI-SPI by 30 June 2026, and on 25 June moved the deadline to 30 September 2026 (microfinance 30 June 2027) ([source, 2026-06-25](https://iafrikan.com/tomorrow-west-africas-central-bank-finds-out-who-really-runs-its-payments-market)).
-- Benin Web TV (8 October 2026) reports that Mali had two licensed payment institutions at 31 August 2026, per the BCEAO list, of 34 across the Union ([source, 2026-08-31](https://beninwebtv.bj/benin-quatre-etablissements-paiement-agrees-aout-2026/)).
-- Benin Web TV (8 October 2026) reports that the BCEAO Instruction of 23 January 2024 on payment services, which defines payment service providers and distinguishes payment institutions from banks, microfinance institutions and e-money institutions, is the basis of the licence list at 31 August 2026 covering the Union, Mali included ([source, 2026-08-31](https://beninwebtv.bj/benin-quatre-etablissements-paiement-agrees-aout-2026/)).
+- The BCEAO list names two payment institutions licensed in Mali under that Instruction: INTOUCH Mali (EP.ML.001/2025, 9 May 2025) and CAURIDOR (EP.ML.002/2025, 3 September 2025) ([source, 2025-09-03](https://www.bceao.int/fr/communique-presse/liste-des-etablissements-de-paiement-agrees-dans-lumoa-au-31-aout-2026)).
+- The BCEAO's list of participants authorised to open PI-SPI services to the public at 30 September 2026 names 19 for Mali, of which five are not banks: three e-money or payment institutions (Moov Money, Sama Money, Orange Finances Mobiles Mali) and two microfinance institutions (Baobab, Cofina); the list names institutions without labelling their kind, so the split is read from the names ([source, 2026-09-30](https://www.bceao.int/sites/default/files/inline-files/Liste%20des%20participants_PI-SPI_30_sept_2026_0.pdf)).
+- The BCEAO list of authorised PI-SPI participants at 31 July 2026 names for Mali, besides banks, only Orange Finances Mobiles Mali, Baobab and Cofina among non-banks (Moov Money and Sama Money are not on it) ([source, 2026-07-31](https://downloads.bceao.int/sites/default/files/2026-08/Liste_des_participants_PI-SPI_au_31_juillet_2026.pdf)).
+- The BCEAO register at 29 June 2026 names non-bank payment institutions (Intouch Mali, Cauridor, registered 2025) and e-money issuers (Orange Finances Mobiles Mali, Sama Money Mali) as authorised in Mali ([source, 2026-06-29](https://www.bceao.int/sites/default/files/inline-files/5%20-%20Liste%20Mali_2026.pdf)).
 
-### Mozambique: 5 Mature
+### Morocco: 5 Mature
 
-Mozambique passed a new payment system law in July 2026, licenses mobile operators' e-money institutions and requires them to join the instant payment system.
+Morocco's central bank approved four new payment institutions in 2025 under the 2014 banking law; no rule requiring providers to connect is known.
 
-- The 2026-07-30 report says participation by digital wallet operators in the Metix instant payment system, which integrates banks, microbanks, e-money institutions and other payment service providers, is mandatory; the document does not name the rule or give its date (published date used) ([source, 2026-07-30](https://360mozambique.com/economy/banking/metix-instant-payment-system-surpasses-11000-daily-transfers/)).
-- Article 8 of the Regulation annexed to Aviso n.º 1/GBM/2026 makes participation in the Mozambique Instant Payment System (SPIM) compulsory for electronic money institutions and for credit institutions with 5,000 active accounts or 10,000 transfers a year; Article 7 also requires participants to be connected to the national electronic payments network; in force 2 March 2026 ([source, 2026-03-02](https://www.bancomoc.mz/media/1bwihts1/aviso-1-gbm-2026.pdf)).
-- At the start of 2026 Mozambique had three electronic money institutions authorised by the central bank, M-Pesa, e-Mola and M-Kesh, owned by the three mobile operators; the document names no law or rule they are licensed under ([source, 2026-01](https://360mozambique.com/economy/banking/metix-instant-payment-system-surpasses-11000-daily-transfers/)).
-- The Bank of Mozambique states that Lei n.o 15/2026 of 2 July approves the National Payments System Law and revokes Lei n.o 2/2008 of 27 February, modernising the framework and strengthening the central bank's oversight and supervisory powers (notice dated 2026-07-16) ([source, 2026-07-02](https://www.bancomoc.mz/pt/media/noticias/lei-n-%C2%BA-15-2026-de-2-de-julho-aprova-a-lei-do-sistema-nacional-de-pagamentos/)).
-
-### Namibia: 5 Mature
-
-Namibia's 2023 payment system act licenses non-bank providers, and a 2025 directive requires e-money issuers to interoperate through the instant payment switch.
-
-- Bank of Namibia Directive PSDIR-11 of 16 June 2025, under the Payment System Management Act 2023, directs all payment service providers issuing payment instruments to achieve e-money interoperability through the instant payment switch by 26 February 2026 ([source, 2025-06-16](https://www.bon.com.na/CMSTemplates/Bon/Files/bon.com.na/57/57989e72-2303-40db-9617-01d97d88abbf.pdf)).
-- PSD-1 (2026) sets a licensing process for payment services by non-bank financial institutions (paragraph 8) and defines an electronic money issuer as a licensed payment service provider ([source, 2026-01-06](https://www.bon.com.na/CMSTemplates/Bon/Files/bon.com.na/31/313b4ab5-b138-45d3-b526-28959686db96.pdf)).
-- The Bank of Namibia issued Determination PSD-12 on operational and cybersecurity standards under section 45 of the Payment System Management Act, 2023, effective on Gazette publication on 3 July 2026, replacing the 2022 PSD-12 ([source, 2026-07-03](https://www.lac.org.na/laws/2026/8968.pdf)).
-
-### Niger: 5 Mature
-
-Niger is under the regional central bank's rules, with one non-bank e-money issuer licensed in 2025; in 2026 all providers were ordered to connect.
-
-- The BCEAO told every bank, e-money issuer and payment institution in the eight WAEMU states, Niger included, in April 2026 to be connected to PI-SPI by 30 June 2026, then on 25 June 2026 moved the deadline to 30 September 2026 (microfinance institutions 30 June 2027), according to iAfrikan ([source, 2026-06-25](https://iafrikan.com/tomorrow-west-africas-central-bank-finds-out-who-really-runs-its-payments-market)).
-- Finance SAO reports the BCEAO communique of 25 June 2026 set 30 September 2026 as the new deadline to integrate with PI-SPI for banks, e-money institutions and payment institutions in the UEMOA, Niger included, and 30 June 2027 for microfinance institutions ([source, 2026-06-25](https://financesao.com/uemoa-pi-spi-atteint-104-etablissements-autorises/)).
-- The UMOA Banking Commission's 2025 report, as relayed by Horonya Finance, counts one licensed e-money issuer (EME, a non-bank) in Niger at 31 December 2025, among 18 across the Union ([source, 2025-12-31](https://www.horonyafinance.com/umoa-la-monnaie-electronique-gagne-du-terrain-les-encours-bondissent-de-352-en-2025/)).
+- Bank Al-Maghrib's banking supervision report for 2025 records four approvals in 2025 creating new payment institutions (one for all payment services, two and then one for card or e-commerce acquiring) and one further approval extending an existing payment institution to terminal acquiring ([source, 2025](https://www.bkam.ma/content/download/847887/9165409/Rapport%20DSB%202025.pdf)).
+- Bank Al-Maghrib's banking supervision report for 2024 records two approvals in 2024 for payment institutions: one creating a payment institution and one allowing a company to act as a payment institution acquiring electronic payments from e-merchants ([source, 2024](https://www.bkam.ma/content/download/828688/9035256/Rapport%20DSB%202024.pdf)).
+- Bank Al-Maghrib and the Competition Council state that newly licensed payment establishments (établissements de paiement) and already licensed ones are deploying card-acquiring activity in Morocco, with BAM overseeing them; the communiqué is dated 2026-07-10 and gives no licensing dates ([source, 2026-07-10](https://conseil-concurrence.ma/communique-conjoint-du-conseil-de-la-concurrence-et-de-bank-al-maghrib/)).
 
 ### Rwanda: 5 Mature
 
-Rwanda's central bank directive of January 2026 requires banks and e-money issuers to route all transfers through one national platform from July 2026.
+Rwanda had 47 licensed payment service institutions by June 2026, and banks and e-money issuers must route transfers through one national platform.
 
-- Following the central bank's January 2026 directive, from 14 July 2026 all transfers between bank accounts and electronic money issuers (account-to-wallet, wallet-to-account, account-to-account, wallet-to-wallet) are routed through eKash, per RSwitch ([source, 2026-07-14](https://itweb.africa/article/rwanda-migrates-retail-payments-to-ekash/rxP3jqBEnOoMA2ye)).
-- The Rwanda Bankers' Association states that, effective 14 July 2026 under Directive No. 45/2026, every transfer between banks and electronic money issuers runs through the single eKash instant payment rail ([source, 2026-07-14](https://rba.rw/a-fully-connected-rwanda-what-ekash-interoperability-means-for-the-future-of-financial-inclusion/)).
-- Digital Policy Alert says the National Bank of Rwanda issued a regulation in September 2023 on licensing procedures for digital payment providers, after earlier licensing rules for electronic money issuers ([source, 2023-09](https://digitalpolicyalert.org/digest/dpa-digital-digest-rwanda)).
-- A National Bank of Rwanda directive issued in January 2026 required domestic interoperable retail payments between banks and electronic money issuers to move to the eKash platform, per ITWeb Africa reporting RSwitch ([source, 2026-01](https://itweb.africa/article/rwanda-migrates-retail-payments-to-ekash/rxP3jqBEnOoMA2ye)).
+- The National Bank of Rwanda says the number of Payment Service Providers rose to 44 at December 2025 from 37 at December 2024 after the licensing of new providers ([source, 2025-12](https://www.bnr.rw/documents/MPFSS_March_2026.pdf)).
+- The National Bank of Rwanda's annual report 2025-26 says Rwanda had 47 licensed payment service institutions by June 2026 ([source, 2026-06](https://www.bnr.rw/documents/Annual_Report_2025-26_Engl_Full_version_Final_SA9BTP1.pdf)).
+- Amakuru reports that the National Bank of Rwanda suspended the payment service operations of Mobicash Rwanda Ltd for three months from 23 January 2026 for non-compliance with payment service rules, under article 34(e) of Law 74/2023 ([source, 2026-01-23](https://web.archive.org/web/20260212032716/https://amakuru.co.rw/2026/01/30/uburyo-bwo-kwishyurana-hakoreshejwe-mobicash-bwahagaritswe/)).
+- The New Times reports the National Bank of Rwanda saying interoperable merchant payments through merchant codes on eKash are already operational, with six banks and four electronic money issuers offering the service ([source, 2026-12-06](https://www.newtimes.co.rw/article/40992/news/economy/govt-plans-ekash-upgrade-for-merchant-bill-payments)).
 
 ### Senegal: 5 Mature
 
 Senegal is under the regional central bank's 2024 payment rules, with eleven non-bank payment institutions licensed; in 2026 all providers were ordered to connect.
 
-- The BCEAO postponed to 30 September 2026 the deadline for banks, e-money institutions and payment institutions to open their services on PI-SPI ([source, 2026-06](https://www.seneweb.com/fr/news/Economie/mobile-money-pourquoi-le-duel-orange-money-wave-ne-resume-plus-le-marche_n_505004.html)).
-- A BCEAO decision published 25 June 2026 set 30 September 2026 as the deadline for WAEMU banks, e-money institutions and payment institutions to finish connecting to PI-SPI and open their services to the public ([source, 2026-06-25](https://www.agenceecofin.com/actualites-finance/0110-142036-wave-rejoint-la-plateforme-de-paiement-instantane-de-la-bceao-un-an-apres-son-lancement)).
-- The BCEAO list of payment institutions at 31 August 2026, published 8 October 2026, shows 11 licensed payment institutions in Senegal out of 34 in the UMOA, as reported by Benin Web TV ([source, 2026-08-31](https://beninwebtv.bj/benin-quatre-etablissements-paiement-agrees-aout-2026/)).
-- The BCEAO list of payment institutions licensed under Instruction n°001-01-2024 on payment services in the UMOA shows licences issued under it, so the instruction was in force at 31 August 2026 ([source, 2026-08-31](https://www.bceao.int/fr/communique-presse/liste-des-etablissements-de-paiement-agrees-dans-lumoa-au-31-aout-2026)).
-
-### Sierra Leone: 5 Mature
-
-Sierra Leone's 2022 payment systems act licenses non-bank providers, and since April 2025 banks and mobile money operators must route payments through the national switch.
-
-- Bank of Sierra Leone National Switch Directives issued December 2024 require all commercial banks and mobile money operators to process instant, card and POS transactions through the national switch SaPS from 1 April 2025 ([source, 2024-12-17](https://www.sierraleonemonitor.com/bank-of-sierra-leone-issues-national-payment-switch-directives-for-2024/)).
-- The National Payment Systems Act, 2022 (s.6) bars any person from providing payment services or operating a system without a Bank of Sierra Leone licence and sets e-money issuer conditions, while s.8 exempts only banks and financial institutions from needing a new licence; s.5 seats mobile money operators and the Fintech Association on the National Payment System Committee. Date is the Act's commencement ([source, 2022-06-23](https://sierralii.gov.sl/akn/sl/act/2022/8/eng@2022-06-23)).
-- The World Bank report states the Bank of Sierra Leone's Guidelines for E-money are completed and gazetted, as are guidelines on money remittance business, e-KYC guidelines and directives for the switch; report dated 2023-06-23, which is used as the date as no other is given ([source, 2023-06-23](https://documents1.worldbank.org/curated/en/099062323115036589/pdf/P16660104d3ecf01808eca0b695fa306106.pdf)).
-
-### South Sudan: 5 Mature
-
-South Sudan's amended e-money rules took effect in 2026, licensing non-bank issuers and requiring every payment platform to connect through a licensed switch.
-
-- The amended regulation, in effect as reported on 1 September 2026, requires every digital payment platform operating in South Sudan to connect to the National Payment System through a licensed switch, so customers can transfer money between providers ([source, 2026-09-01](https://radioyei.org/news/technology/boss-sets-strict-usd-caps-on-mobile-money/)).
-- The amended regulation licenses non-bank electronic money issuers, requiring standalone payment providers to set up separate companies and obtain regulatory approval with a 65 million SSP filing fee ([source, 2026-09-01](https://radioyei.org/news/technology/boss-sets-strict-usd-caps-on-mobile-money/)).
-- The Electronic Money Regulation 2017 Amendment 2025, issued under the Bank of South Sudan Act 2011 Amendment 2023, has taken effect and applies to licensed financial institutions and non-bank e-money issuers ([source, 2026-09-01](https://radioyei.org/news/technology/boss-sets-strict-usd-caps-on-mobile-money/)).
+- The BCEAO list names 11 payment institutions licensed in Senegal under Instruction n°001-01-2024 at 31 August 2026, including Dunya Digital Payment Sénégal, Flutterwave Sénégal and Julaya Sénégal, licensed between May and September 2025 ([source, 2026-08-31](https://www.bceao.int/fr/communique-presse/liste-des-etablissements-de-paiement-agrees-dans-lumoa-au-31-aout-2026)).
+- The BCEAO licensed the fintech Quickpay, a subsidiary of Edkoil group, as an electronic money institution from 3 March 2025, following Wave Digital Finance in April 2022, described as a non-bank, non-telecom licensee ([source, 2025-03-03](https://www.agenceecofin.com/actualites-finance/2503-126965-senegal-apres-wave-quickpay-obtient-l-agrement-d-etablissement-de-monnaie-electronique)).
+- The BCEAO licensed PayDunya and Bictorys as payment institutions, Mikaty and Flutterwave Senegal as payment service providers and InTouch as an e-money institution in Senegal ([source, 2025-05](https://www.ecofinagency.com/news-finances/2705-47029-bceao-licenses-nine-fintechs-for-digital-payments-in-waemu)).
 
 ### Togo: 5 Mature
 
-Togo follows regional central bank rules; an e-money institution was licensed in 2025, and since November 2026 transfers between providers must use the regional platform.
+Togo had three licensed payment institutions and one e-money institution in 2026, all licensed since June 2025 under regional central bank rules.
 
-- From 2 November 2026 interoperable e-money transfers between individuals within WAEMU must go through PI-SPI, a rule requiring providers to route through the platform ([source, 2026-11-02](https://www.togofirst.com/en/economic-governance/0511-20563-togo-instant-payment-platform-processed-nearly-cfaf-15-billion-in-transactions-by-end-october)).
-- Since 2 November 2026 interoperable e-money transactions between individuals in the WAEMU must go through PI-SPI, per TogoTimes ([source, 2026-11-02](https://togotimes.info/paiements-numeriques-le-togo-accelere-vers-linstantane/)).
-- Bénin Web TV, citing the BCEAO list published 8 October 2026, says Togo had three licensed payment institutions at 31 August 2026 under the 2024 instruction ([source, 2026-08-31](https://beninwebtv.bj/benin-quatre-etablissements-paiement-agrees-aout-2026/)).
-- BCEAO rules in force from 2 November 2026 require all interoperable electronic money transfers between individuals within WAEMU to go through PI-SPI, with free domestic transfers up to CFAF 8,000 a day ([source, 2026-11-02](https://www.togofirst.com/en/economic-governance/0511-20563-togo-instant-payment-platform-processed-nearly-cfaf-15-billion-in-transactions-by-end-october)).
+- BCEAO list: three payment institutions licensed in Togo at 31 August 2026, INTOUCH Togo (26 June 2025), OLLO AFRICA (4 September 2025) and SEMOA Togo (20 January 2026), of 34 in the Union ([source, 2026-08-31](https://www.bceao.int/fr/communique-presse/liste-des-etablissements-de-paiement-agrees-dans-lumoa-au-31-aout-2026)).
+- Citing the UMOA Banking Commission's 2025 annual report, the article says Tmoney in Togo was licensed as an e-money institution (EME) in September 2025, among 18 licensed EMEs in the union at end-2025 ([source, 2025-09](https://cadreco.media/finance/2026/umoa-les-transactions-mobiles-atteignent-164169-milliards-de-francs-cfa-en-2025)).
+- The Commission Bancaire de l'UMOA register at 29 June 2026 lists three registered payment institutions (InTouch Togo, Ollo Africa, Semoa) and one e-money institution (TMONEY) for Togo ([source, 2026-06-29](https://www.cb-umoa.org/sites/default/files/Liste%20EP%20ET%20EME%20Togo_2026.pdf)).
+- TechCabal reports Togolese fintech Semoa received the BCEAO level 3 full payment institution licence on 29 January 2026, and that INTOUCH Togo was licensed in June 2025 ([source, 2026-01-29](https://techcabal.com/2026/02/17/francophone-weekly-by-techcabal-012/)).
 
 ### Algeria: 4 Operating
 
@@ -200,14 +154,6 @@ Algeria's 2023 banking law and 2025 regulation license payment providers that ar
 - The Council authorised Djezzy Payment Services, a subsidiary of telecom operator Optimum Telecom Algérie, to constitute itself as a payment service provider under regulation no. 25-02; this is authorisation of constitution, with an application for licensing (agrément) due within 12 months of notification ([source, 2026-09-23](https://www.bank-of-algeria.dz/stoodroa/2026/09/communique-23-09-2026FR.pdf)).
 - Le Provincial describes a payment service provider under regulation 25-02 as a new financial actor, not necessarily a bank, and reports that mobile operator subsidiary Djezzy Payment Services was authorised to constitute itself as one on 23 September 2026, with licensing (agrément) still to be applied for within 12 months ([source, 2026-09-23](https://leprovincial.dz/paiement-electronique-djezzy-decroche-le-ok-de-la-b-a/)).
 - The Bank of Algeria's Monetary and Banking Council communiqué of 23 September 2026 applies regulation no. 25-02 on payment service providers, a class of actors created under Monetary and Banking Law no. 23-09, in authorising a firm to constitute itself ([source, 2026-09-23](https://www.bank-of-algeria.dz/stoodroa/2026/09/communique-23-09-2026FR.pdf)).
-
-### Angola: 4 Operating
-
-Angola's 2020 payment system law is in force and since 2022 lets non-bank companies be authorised; no rule to connect providers is known.
-
-- Aviso n.º 1/26 of 28 January 2026 provides that only payment service companies authorised by the Banco Nacional de Angola under Lei n.º 40/20 may act as non-bank acquirers of payment terminals (TPA) and ATMs ([source, 2026-01-28](https://lex.ao/docs/banco-nacional-de-angola/2026/aviso-n-o-1-26-de-28-de-janeiro/)).
-- Expansão reports that 16 payment service providers, including telecom operators Africell and Unitel, are authorised by BNA to issue e-money ([source, 2024-08](https://www.expansao.co.ao/empresas/detalhe/dezasseis-empresas-autorizadas-pelo-bna-a-emitir-moeda-electronica-62475.html)).
-- The Banco Nacional de Angola, acting under Circular Letter 01/DCF/2022 of 3 February, said payment services are legally reserved to licensed and supervised entities ([source, 2026-06-30](https://www.angola24horas.com/sociedade/item/34587-bna-proibe-oito-entidades-de-exercer-actividades-financeiras-e-alerta-para-riscos)).
 
 ### Botswana: 4 Operating
 
@@ -264,6 +210,14 @@ Congo licenses non-bank payment institutions under the 2018 regional payment ser
 - Arrete No. 2708/MFBPP-CAB of 27 May 2022 approved Mobile Money Congo S.a as a payment institution (etablissement de paiement), per the Journal officiel of 3 July 2025 ([source, 2022-05-27](https://www.sgg.cg/textes-officiels/arretes/2025/congo-arrete-2025-1672.pdf)).
 - COBAC's 2025 annual report, as reported 2026-10-09, covers payment institutions (non-bank) licensed in the CEMAC, and names Mobile Money Congo SA and Mobile Commerce Congo SA as the payment institutions operating in Congo, whose revenues rose 28.1% to FCFA 20.6 billion in 2025 ([source, 2025](https://ecomatin.net/cemac-le-mobile-money-brasse-44-000-milliards-fcfa-en-2025-et-genere-47-milliards-de-benefices-aux-operateurs)).
 
+### DR Congo: 4 Operating
+
+DR Congo's 2018 payments law is in force, the central bank approves non-bank e-money issuers, and all providers must join the national switch.
+
+- Loi n° 18-019 of 9 July 2018 on payment systems and securities settlement systems was enacted and published in the Journal Officiel of 23 July 2018, and defines electronic money and payment orders ([source, 2018-07-09](https://anapi.cd/wp-content/uploads/2025/09/221.07.18-Loi-du-9-juillet-2018_Systemes-de-paiement-1.pdf)).
+- The Banque Centrale du Congo's map of the national payment system lists the payment service providers it has approved, among them five financial companies including e-money issuers and 81 money-transfer firms, as at end-2023 ([source, 2023-12](https://www.bcc.cd/intermediaires-financiers/systemes-de-paiement/infrastructures)).
+- Banque Centrale du Congo Instruction No. 58 of 4 September 2024 obliges regulated entities, among them credit institutions, financial companies, postal services and aggregators, to connect to the National E-Payment Switch within six months, under sanction ([source, 2024-09-04](https://regalert.today/document/instruction-no-58-on-the-interoperability-of-electronic-payment-systems-and-part-34b2c78f-c351-4d8d-a6ee-2eba0ba23e98)).
+
 ### Djibouti: 4 Operating
 
 Djibouti's 2016 payment law is in force and the central bank has licensed two non-bank e-money issuers; no rule requiring providers to connect is known.
@@ -286,6 +240,15 @@ Equatorial Guinea is under the 2018 regional payment services regulation, which 
 - The strategy says the 2018 CEMAC payment services regulation created payment establishments, licensed to provide payment services without being tied to a bank, and that mobile operator subsidiaries and fintechs can be licensed if they meet its requirements; it lists six licensed by July 2023 (2 Cameroon, 1 Chad, 2 Congo, 1 Gabon), none in the Central African Republic ([source, 2023-07](https://www.beac.int/wp-content/uploads/2025/02/Strat%C3%A9gie-R%C3%A9gionale-dInclusion-Financi%C3%A8re-de-la-CEMAC.pdf)).
 - The BEAC strategy says CEMAC regulation No 04/18/CEMAC/UMAC/COBAC of 21 December 2018 on payment services governs payment establishments and mobile money across the CEMAC, which includes Equatorial Guinea ([source, 2018-12-21](https://www.beac.int/wp-content/uploads/2025/02/Strat%C3%A9gie-R%C3%A9gionale-dInclusion-Financi%C3%A8re-de-la-CEMAC.pdf)).
 
+### Eswatini: 4 Operating
+
+Eswatini's 2023 payment system act licenses mobile money providers, and since December 2024 all providers must join the national payment switch.
+
+- The directive sets a regulator deadline of 31 March 2027 for payment service providers to migrate low-value CMA cross-border transfers from SADC-RTGS to the TCIB scheme ([source, 2025-03-31](https://www.centralbank.org.sz/wp-content/uploads/2025/04/Eswatini-CMA-Retail-EFT-Payment-Directive-v1.pdf)).
+- The Central Bank of Eswatini Governor said, at the 11 December 2024 launch of Fast Payments on the Eswatini Payment Switch, that participation is mandated for all payment service providers offering local payments, with the remaining participants expected to be live by the end of January 2025 (BIS Review published the speech 2025-01-14) ([source, 2024-12-11](https://www.bis.org/review/r250114f.htm)).
+- Eswatini Observer reports that DeltaPay has secured a full Mobile Money Service Provider licence from the Central Bank of Eswatini ([source, 2026-05](https://www.eswatiniobserver.com/deltapay-full-mobile-money-licence-eswatini/)).
+- The Central Bank of Eswatini's payments deputy director said the National Payment Systems Act of 2023 sets the bank's powers and the obligations of payment system providers and participants, and that licensing runs now under the bank's mobile money guidelines while detailed regulations are being finalised ([source, 2025-11](https://techcabal.com/2025/11/13/how-a-small-country-is-tackling-big-payments-challenges/)).
+
 ### Gabon: 4 Operating
 
 Gabon is under the 2018 regional payment regulation, with non-bank payment institutions operating; a national digital payments ordinance was before parliament in 2026.
@@ -301,21 +264,14 @@ The Gambia's 2011 mobile money regulation authorises providers that are not bank
 - The Mobile Money Regulation, 2011 provides for retail transfers by persons not licensed as banks or financial institutions and sets authorisation by the central bank for such payment service providers (limited liability companies registered in The Gambia, core capital of GMD 10 million plus a GMD 5 million security deposit) ([source, 2011-10-15](https://www.cbg.gm/downloads-file/b2064e61-f37b-11e9-876c-02e599c15748)).
 - The Central Bank of The Gambia's pricing policy, approved 11 July 2013 and effective 1 December 2013, states that the Electronic Payments System Act 2013 defines the establishment and operation of the electronic payments system and the rights and obligations of participants; the date is the document's approval date, as it gives no enactment date ([source, 2013-07-11](https://www.cbg.gm/downloads-file/448bc45a-06e7-11ea-876c-02e599c15748)).
 
-### Guinea: 4 Operating
+### Guinea-Bissau: 4 Operating
 
-Central bank decisions from 2015 license non-bank e-money companies; as of 2026 no rule is known requiring providers to connect to a switch.
+Guinea-Bissau is under the regional central bank's 2024 payment rules, with two non-banks licensed; in 2026 all providers were ordered to connect.
 
-- Decision D/2015/008/CAM of 3 June 2015 sets the minimum share capital of e-money establishments in Guinea at GNF 2 billion, to be held in Guinean francs and employed in Guinea ([source, 2015-06-03](https://www.bcrg-guinee.org/wp-content/uploads/2025/03/Recueil-des-textes-legaux-et-reglementaires-regissant-lactivite-bancaire-et-financiere-%E2%80%93-Dec-201.pdf)).
-- Decision D/2015/003/CAM requires e-money establishments, which it places in the category of financial establishments (not banks) and constitutes as Guinean limited companies, to obtain a licence from the BCRG's Comite des agrements, with a decision due within 90 days of a complete file ([source, 2015-03-31](https://www.bcrg-guinee.org/wp-content/uploads/2025/03/Recueil-des-textes-legaux-et-reglementaires-regissant-lactivite-bancaire-et-financiere-%E2%80%93-Dec-201.pdf)).
-- The BCRG's Comite des agrements issued Decision D/2015/003/CAM of 31 March 2015 on e-money issuance and e-money establishments (EME), binding from its date of signature and published in the Journal Officiel, as reproduced in the BCRG's December 2017 compendium of banking texts ([source, 2015-03-31](https://www.bcrg-guinee.org/wp-content/uploads/2025/03/Recueil-des-textes-legaux-et-reglementaires-regissant-lactivite-bancaire-et-financiere-%E2%80%93-Dec-201.pdf)).
-
-### Kenya: 4 Operating
-
-Kenya's 2011 payment system act and 2014 regulations authorise mobile money operators; a replacement bill was published for comment in September 2026.
-
-- In a speech published 13 March 2026, the National Bank of Rwanda says the passporting MoU covers payment service providers licensed by the Central Bank of Kenya as home supervisor ([source, 2026-03-13](https://www.bis.org/speeches/20260313-signing-mou-between-central-bank-kenya-and-national-bank-rwanda)).
-- Capital FM reports the Central Bank of Kenya issued Tanda, a fintech, an eMoney Issuer License, the sixth approval issued ([source, 2024-03-14](https://capitalfm.africa/tanda-obtains-emoney-issuer-license-from-cbk/)).
-- Bowmans describes the National Payment System Act, Cap. 491A as the current Act, which commenced in 2014 and which the 2026 Bill would repeal; it also refers to current regulations under it on suspension and revocation of licences ([source, 2026-09-30](https://bowmanslaw.com/insights/kenya-national-payment-system-bill-2026-proposes-comprehensive-overhaul-of-the-payments-regulatory-framework/)).
+- iAfrikan reports that the BCEAO required every bank, e-money issuer and payment institution in the eight WAEMU states, Guinea-Bissau included, to connect to its PI-SPI instant payment platform by 30 June 2026, then on 25 June 2026 moved the deadline to 30 September 2026 (microfinance institutions to 30 June 2027) ([source, 2026-06-25](https://iafrikan.com/tomorrow-west-africas-central-bank-finds-out-who-really-runs-its-payments-market)).
+- Finance SAO reports that by a BCEAO communiqué of 25 June 2026 banks, e-money institutions and payment institutions in the UEMOA, Guinea-Bissau included (5 institutions authorised on PI-SPI at 31 July 2026), must connect to PI-SPI by 30 September 2026, and microfinance institutions by 30 June 2027 ([source, 2026-06-25](https://financesao.com/uemoa-pi-spi-atteint-104-etablissements-autorises/)).
+- The UMOA Banking Commission register updated 29 June 2026 lists in Guinea-Bissau one licensed payment institution (INTOUCH GUINEE-BISSAU, EP.GB.001/2025) and one licensed e-money institution (FINANCES MOBILES BISSAU, EME.GB.021/2023), neither a bank ([source, 2026-06-29](https://www.bceao.int/sites/default/files/inline-files/4%20-%20Liste%20Guin%C3%A9e-Bissau_2026.pdf)).
+- The BCEAO states that payment institutions in the UMOA, Guinea-Bissau among the eight states, are licensed under its Instruction n°001-01-2024 on payment services, and 34 were approved at 31 August 2026 ([source, 2026-08-31](https://www.bceao.int/fr/communique-presse/liste-des-etablissements-de-paiement-agrees-dans-lumoa-au-31-aout-2026)).
 
 ### Liberia: 4 Operating
 
@@ -332,6 +288,14 @@ Libya's 2022 electronic transactions law covers e-money, and the central bank li
 - Central Bank of Libya circular 18 of 2025 is addressed to, and binds, electronic payment companies licensed by the Central Bank, and defines an electronic payment service provider as an entity licensed by the Central Bank to provide electronic payment services and e-wallets as accounts held at such companies ([source, 2025-07-02](https://lawsociety.ly/legislation/%D9%85%D9%86%D8%B4%D9%88%D8%B1-%D8%B1%D9%82%D9%85-18-%D9%84%D8%B3%D9%86%D8%A9-2025-%D9%85-%D8%A8%D8%B4%D8%A3%D9%86-%D9%86%D8%B8%D8%A7%D9%85-%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A/)).
 - Central Bank of Libya circular 18 of 2025 is addressed to electronic payment companies licensed by the Central Bank and defines an electronic payment service provider as an entity licensed by the Central Bank to provide such services ([source, 2025-07-01](https://cbl.gov.ly/micifaf/2026/08/%D8%A7%D9%84%D8%B6%D9%88%D8%A7%D8%A8%D8%B7-%D9%88%D8%A7%D9%84%D8%AA%D8%B9%D9%84%D9%8A%D9%85%D8%A7%D8%AA-%D9%85%D9%86%D8%B4%D9%88%D8%B1-%D8%B1%D9%82%D9%85-18-%D9%84%D8%B3%D9%86%D8%A9-2025-%D8%A8%D8%B4%D8%A3%D9%86-%D9%86%D8%B8%D8%A7%D9%85-%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D9%88%D8%A7%D9%84%D9%84%D8%A7%D8%A6%D8%AD%D8%A9-%D8%A7%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85%D9%8A%D8%A9-%D9%84%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86-ID-167321.pdf)).
 - Libya's Law No. 6 of 2022 on Electronic Transactions, listed as in force, defines electronic money and provides in article 70 that it is issued by commercial banks and other financial institutions under controls set by the Central Bank of Libya ([source, 2022-10-04](https://lawsociety.ly/legislation/%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%B1%D9%82%D9%85-6-%D9%84%D8%B3%D9%86%D8%A9-2022-%D9%85-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A7%D9%84%D9%85%D8%B9%D8%A7%D9%85%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%A5%D9%84%D9%83/)).
+
+### Madagascar: 4 Operating
+
+Madagascar's 2017 e-money law licenses non-bank e-money institutions, and since 2024 banks and e-money institutions must join the central bank's instant payment system.
+
+- A Banky foiben'i Madagasikara instruction of October 2024 obliges CSBF-licensed banks and e-money institutions, and large microfinance institutions, to connect to its instant payment system (SPI), with deadlines of 31 January 2025 for banks and e-money institutions ([source, 2024-10](https://2424.mg/adhesion-obligatoire-au-systeme-de-paiement-instantane-de-la-banque-centrale-pour-les-institutions-financieres/)).
+- 2424.mg reports that under the EME law the CSBF grants and withdraws licences of e-money institutions, which are audited and held to consumer-protection duties such as a 24/7 customer service; the article names no institution ([source, 2026-06](https://2424.mg/mobile-money-les-autorites-annoncent-des-audits-du-systeme-des-etablissements-de-monnaie-electronique/)).
+- 2424.mg reports that the law on e-money institutions (EME) is applied by the CSBF, which under it issues regulatory instructions, grants or withdraws licences and audits EMEs; the BFM governor announced audits of EMEs on 2026-06-11 after user complaints ([source, 2026-06](https://2424.mg/mobile-money-les-autorites-annoncent-des-audits-du-systeme-des-etablissements-de-monnaie-electronique/)).
 
 ### Malawi: 4 Operating
 
@@ -357,13 +321,30 @@ Mauritius's 2018 payment systems act licenses non-bank payment providers, with n
 - Section 9(1) of the National Payment Systems Act 2018 (Act 17 of 2018) provides that no person other than the central bank or a bank may act as a payment service provider without a licence from the Bank of Mauritius, and s.2 and s.45 cover electronic money and mobile payment systems; the consolidated text runs through amendments to April 2026 ([source, 2026-04-18](https://lawsofmauritius.govmu.org/portal/viewlegislationdocument/web/?docnumber=&doctitle=TmF0aW9uYWwgUGF5bWVudCBTeXN0ZW1zIEFjdCAyMDE4&doctype=act)).
 - The Bank of Mauritius Guideline for Payment Aggregators, issued under section 17 of the National Payment Systems Act 2018, comes into effect on 31 August 2026 ([source, 2026-08-31](https://www.bom.mu/sites/default/files/guideline_for_payment_aggregators_0.pdf)).
 
-### Morocco: 4 Operating
+### Mozambique: 4 Operating
 
-Morocco's 2014 banking law licenses payment institutions that are not banks, and they were active in 2026; no rule requiring providers to connect is known.
+Mozambique passed a new payment system law in July 2026, licenses mobile operators' e-money institutions and requires them to join the instant payment system.
 
-- Le Matin reports payment institutions (établissements de paiement) and fintechs taking part with banks in Morocco's payments market, with licensed players carrying regulation and compliance for fintechs; no licensing rule is named ([source, 2026-09-27](https://lematin.ma/economie/paiement-instantane-les-rails-sont-la-les-usages-restent-a-construire/367355)).
-- Bank Al-Maghrib and the Competition Council state that newly licensed payment establishments (établissements de paiement) and already licensed ones are deploying card-acquiring activity in Morocco, with BAM overseeing them; the communiqué is dated 2026-07-10 and gives no licensing dates ([source, 2026-07-10](https://conseil-concurrence.ma/communique-conjoint-du-conseil-de-la-concurrence-et-de-bank-al-maghrib/)).
-- Le Matin, reporting the 11th MFC Talks, says Morocco has a regulatory framework already well advanced, and that a first phase led by Bank Al-Maghrib laid the regulatory bases, organised interoperability and governed access to infrastructures; no law or rule is named ([source, 2026-09-27](https://lematin.ma/economie/paiement-instantane-les-rails-sont-la-les-usages-restent-a-construire/367355)).
+- The 2026-07-30 report says participation by digital wallet operators in the Metix instant payment system, which integrates banks, microbanks, e-money institutions and other payment service providers, is mandatory; the document does not name the rule or give its date (published date used) ([source, 2026-07-30](https://360mozambique.com/economy/banking/metix-instant-payment-system-surpasses-11000-daily-transfers/)).
+- Article 8 of the Regulation annexed to Aviso n.º 1/GBM/2026 makes participation in the Mozambique Instant Payment System (SPIM) compulsory for electronic money institutions and for credit institutions with 5,000 active accounts or 10,000 transfers a year; Article 7 also requires participants to be connected to the national electronic payments network; in force 2 March 2026 ([source, 2026-03-02](https://www.bancomoc.mz/media/1bwihts1/aviso-1-gbm-2026.pdf)).
+- At the start of 2026 Mozambique had three electronic money institutions authorised by the central bank, M-Pesa, e-Mola and M-Kesh, owned by the three mobile operators; the document names no law or rule they are licensed under ([source, 2026-01](https://360mozambique.com/economy/banking/metix-instant-payment-system-surpasses-11000-daily-transfers/)).
+- The Bank of Mozambique states that Lei n.o 15/2026 of 2 July approves the National Payments System Law and revokes Lei n.o 2/2008 of 27 February, modernising the framework and strengthening the central bank's oversight and supervisory powers (notice dated 2026-07-16) ([source, 2026-07-02](https://www.bancomoc.mz/pt/media/noticias/lei-n-%C2%BA-15-2026-de-2-de-julho-aprova-a-lei-do-sistema-nacional-de-pagamentos/)).
+
+### Namibia: 4 Operating
+
+Namibia's 2023 payment system act licenses non-bank providers, and a 2025 directive requires e-money issuers to interoperate through the instant payment switch.
+
+- Bank of Namibia Directive PSDIR-11 of 16 June 2025, under the Payment System Management Act 2023, directs all payment service providers issuing payment instruments to achieve e-money interoperability through the instant payment switch by 26 February 2026 ([source, 2025-06-16](https://www.bon.com.na/CMSTemplates/Bon/Files/bon.com.na/57/57989e72-2303-40db-9617-01d97d88abbf.pdf)).
+- PSD-1 (2026) sets a licensing process for payment services by non-bank financial institutions (paragraph 8) and defines an electronic money issuer as a licensed payment service provider ([source, 2026-01-06](https://www.bon.com.na/CMSTemplates/Bon/Files/bon.com.na/31/313b4ab5-b138-45d3-b526-28959686db96.pdf)).
+- The Bank of Namibia issued Determination PSD-12 on operational and cybersecurity standards under section 45 of the Payment System Management Act, 2023, effective on Gazette publication on 3 July 2026, replacing the 2022 PSD-12 ([source, 2026-07-03](https://www.lac.org.na/laws/2026/8968.pdf)).
+
+### Niger: 4 Operating
+
+Niger is under the regional central bank's rules, with one non-bank e-money issuer licensed in 2025; in 2026 all providers were ordered to connect.
+
+- The BCEAO told every bank, e-money issuer and payment institution in the eight WAEMU states, Niger included, in April 2026 to be connected to PI-SPI by 30 June 2026, then on 25 June 2026 moved the deadline to 30 September 2026 (microfinance institutions 30 June 2027), according to iAfrikan ([source, 2026-06-25](https://iafrikan.com/tomorrow-west-africas-central-bank-finds-out-who-really-runs-its-payments-market)).
+- Finance SAO reports the BCEAO communique of 25 June 2026 set 30 September 2026 as the new deadline to integrate with PI-SPI for banks, e-money institutions and payment institutions in the UEMOA, Niger included, and 30 June 2027 for microfinance institutions ([source, 2026-06-25](https://financesao.com/uemoa-pi-spi-atteint-104-etablissements-autorises/)).
+- The UMOA Banking Commission's 2025 report, as relayed by Horonya Finance, counts one licensed e-money issuer (EME, a non-bank) in Niger at 31 December 2025, among 18 across the Union ([source, 2025-12-31](https://www.horonyafinance.com/umoa-la-monnaie-electronique-gagne-du-terrain-les-encours-bondissent-de-352-en-2025/)).
 
 ### Nigeria: 4 Operating
 
@@ -388,6 +369,14 @@ Seychelles' 2014 payment system act and 2022 e-money regulations license issuers
 - The governor says Nebula Fintech Limited, a new non-bank payment service provider, entered the market under the 2022 E-Money Regulations ([source, 2024-01-30](https://www.bis.org/speeches/20240130-launch-nebula-fintech-limited)).
 - The Central Bank of Seychelles framework refers to payment services providers and operators of payment, clearing or settlement systems as operating under the National Payment System Act, which it treats as existing law ([source, 2026-05](https://www.cbs.sc/Downloads/Financial/Regulation%20and%20Supervision/Frameworks/Market%20Conduct%20Supervision%20Framework.pdf)).
 
+### Sierra Leone: 4 Operating
+
+Sierra Leone's 2022 payment systems act licenses non-bank providers, and since April 2025 banks and mobile money operators must route payments through the national switch.
+
+- Bank of Sierra Leone National Switch Directives issued December 2024 require all commercial banks and mobile money operators to process instant, card and POS transactions through the national switch SaPS from 1 April 2025 ([source, 2024-12-17](https://www.sierraleonemonitor.com/bank-of-sierra-leone-issues-national-payment-switch-directives-for-2024/)).
+- The National Payment Systems Act, 2022 (s.6) bars any person from providing payment services or operating a system without a Bank of Sierra Leone licence and sets e-money issuer conditions, while s.8 exempts only banks and financial institutions from needing a new licence; s.5 seats mobile money operators and the Fintech Association on the National Payment System Committee. Date is the Act's commencement ([source, 2022-06-23](https://sierralii.gov.sl/akn/sl/act/2022/8/eng@2022-06-23)).
+- The World Bank report states the Bank of Sierra Leone's Guidelines for E-money are completed and gazetted, as are guidelines on money remittance business, e-KYC guidelines and directives for the switch; report dated 2023-06-23, which is used as the date as no other is given ([source, 2023-06-23](https://documents1.worldbank.org/curated/en/099062323115036589/pdf/P16660104d3ecf01808eca0b695fa306106.pdf)).
+
 ### Somalia: 4 Operating
 
 Somalia's 2020 mobile money regulations license mobile money providers; no rule making providers connect to each other is known.
@@ -401,6 +390,14 @@ South Africa's 1998 payment system act is in force and non-banks are designated 
 
 - The SARB says its department regulates third-party payment providers and e-money providers, and lists designations of non-banks such as Yoco Technologies (2021) and Payfast (2024) as clearing system participants ([source, 2026-10-17](https://www.resbank.co.za/en/home/what-we-do/payments-and-settlements/regulation)).
 - The SARB says the National Payment System Act 78 of 1998 is the primary legal framework for the payment system, and that it issues legally binding directives under section 12 of the Act ([source, 2026-10-17](https://www.resbank.co.za/en/home/what-we-do/payments-and-settlements/regulation)).
+
+### South Sudan: 4 Operating
+
+South Sudan's amended e-money rules took effect in 2026, licensing non-bank issuers and requiring every payment platform to connect through a licensed switch.
+
+- The amended regulation, in effect as reported on 1 September 2026, requires every digital payment platform operating in South Sudan to connect to the National Payment System through a licensed switch, so customers can transfer money between providers ([source, 2026-09-01](https://radioyei.org/news/technology/boss-sets-strict-usd-caps-on-mobile-money/)).
+- The amended regulation licenses non-bank electronic money issuers, requiring standalone payment providers to set up separate companies and obtain regulatory approval with a 65 million SSP filing fee ([source, 2026-09-01](https://radioyei.org/news/technology/boss-sets-strict-usd-caps-on-mobile-money/)).
+- The Electronic Money Regulation 2017 Amendment 2025, issued under the Bank of South Sudan Act 2011 Amendment 2023, has taken effect and applies to licensed financial institutions and non-bank e-money issuers ([source, 2026-09-01](https://radioyei.org/news/technology/boss-sets-strict-usd-caps-on-mobile-money/)).
 
 ### Sudan: 4 Operating
 

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "hmis",
-      "stage": "4",
+      "stage": "5",
       "system": "inservice",
       "linked": "linked",
       "completeness": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MOZ-002",
-      "gaps": "No source found since October 2023 gives the system's reporting completeness or timeliness.",
-      "note": "SIS-MA carried reporting from 175 facilities in all 11 provinces in 2023 and exchanges data with the CMAM medicines logistics platform. No reporting rate is held, so it stops at 4.",
-      "as_at": "2026-11-05"
+      "stage_sources": "MOZ-006;MOZ-007",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): DHIS2 received 95% of expected monthly facility reports in 2024; the Global Fund audit also gives 95% by the end of 2023. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

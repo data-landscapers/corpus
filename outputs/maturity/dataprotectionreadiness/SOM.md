@@ -12,4 +12,4 @@
 
 ***Also on file***. [Implementation Regulation](<https://www.techhiveadvisory.africa/insights/review-of-somalias-data-protection-act-and-implementing-regulations>); [Public Data Protection Law](<https://itweb.africa/article/somalia-adopts-data-regulatory-framework/>); [Regulatory Framework for the Public Data Protection Law](<https://itweb.africa/article/somalia-adopts-data-regulatory-framework/>).
 
-***Not found***. No ruling of the authority against a named organisation in the last three years has been found.
+***Not found***. No source found shows that half or more of the organisations the law requires to register or notify have done so, on the authority's own count.

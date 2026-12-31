@@ -8,4 +8,4 @@
 
 ***Also on file***. [Ecosystème National du Commerce Electronique du Burundi](<https://web.archive.org/web/20260729212203/https://arct.gov.bi/2026/06/26/appel-a-la-declaratio-n-de-conformite-des-plateformes-et-sites-marchands-de-commerce-electronique-au-burundi/>).
 
-***Not found***. No declaration of conformity received, licence or penalty under the code has been found.
+***Not found***. No source found shows that the law has been applied repeatedly in the past three years: four or more providers of electronic signatures or online sellers licensed or registered under it, orders or penalties, or an official count.

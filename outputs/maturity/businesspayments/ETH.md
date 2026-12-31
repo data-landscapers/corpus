@@ -6,8 +6,8 @@
 
 **End to end.** [The Authority says the e-GP system automates bidding, evaluation, contract signing and payment](<https://birrmetrics.com/public-procurement-authority-reports-597bn-birr-in-digital-transactions/>). [Addis Fortune reported in 2022 that it was compulsory for 72 of 174 federal agencies](<https://addisfortune.news/fed-banks-on-automated-public-procurement-process>).
 
-**Use reported.** [The Authority's Director General says more than 597 billion birr in completed transactions went through e-GP in fiscal year 2025/26](<https://birrmetrics.com/public-procurement-authority-reports-597bn-birr-in-digital-transactions/>). [The Authority said 308.75 billion birr went through it in EFY 2017](<https://www.ena.et/web/eng/w/eng_7113934>).
+**Use reported.** [The Authority's Director General says more than 597 billion birr in completed transactions went through e-GP in fiscal year 2025/26](<https://birrmetrics.com/public-procurement-authority-reports-597bn-birr-in-digital-transactions/>). [The Authority said 308.75 billion birr went through it in EFY 2017](<https://www.ena.et/web/eng/w/eng_7113934>). [The World Bank puts 37.8% of the value of public procurement through e-GP in November 2026, against a target of 50% by July 2029](<https://documents1.worldbank.org/curated/en/099121326151525351/pdf/P178808-9c1645c2-073e-4588-a6eb-e0067df6c9e3.pdf>).
 
 ***Also on file***. [National Digital Payments Strategy 2.0](<https://ethiopianbusinessreview.net/ethiopia-has-157-million-mobile-money-accounts-but-less-than-15-are-active-nbe-admits/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found puts half or more of public procurement by value through the system in 2026.

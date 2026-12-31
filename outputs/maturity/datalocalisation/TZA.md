@@ -8,4 +8,4 @@
 
 ***Also on file***. [Huawei-built data centre in Tanzania](<https://africachinainitiative.georgetown.edu/research-working-group/blog-posts/huawei-helping-or-hindering-african-countries-secure-their-data-sovereignty-2/>). [AI data centres (planned)](<https://dailynews.co.tz/tanzania-plans-ai-data-centres/>). [PDPC approval of personal data transfers abroad](<https://dailynews.co.tz/8-5m-tanzanians-gain-access-to-internet-services-following-installation-of-758-new-towers/>). [Health data stored within the country (proposed measure)](<https://www.thecitizen.co.tz/tanzania/news/national/tanzania-steps-up-ai-drive-in-healthcare-amid-data-privacy-push-5542208>). [Wingu Cloud Exchange (WCX)](<https://dailynews.co.tz/wingu-africa-launches-wcx-in-tanzania/>).
 
-***Not found***. No source from the last three years names an organisation ordered, penalised or exempted under either rule. None counts those that moved data to comply.
+***Not found***. No source found shows that the rule has been applied repeatedly in the past three years: four or more organisations ordered, penalised, exempted or moved under it, or an official count.

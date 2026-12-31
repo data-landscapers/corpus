@@ -14,14 +14,14 @@ The African Union's Digital Transformation Strategy for Africa (2020 to 2030) as
 | 2 Preparing | Yes to 1: a member, and nothing more on record |
 | 3 Establishing | Yes to 1 and 2: an agreement signed, a meeting hosted or chaired, or a seat won, in the last three years |
 | 4 Operating | Yes to 1, 2 and 3: something agreed put into effect |
-| 5 Mature | Yes to all four: figures of its use, or a review of what it delivered, published in the last three years |
+| 5 Mature | Half or more of the digital measures the country has agreed in its region are in force there, on the regional body's own count or an independent review. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 7 |
-| 4 Operating | 24 |
+| 5 Mature | 0 |
+| 4 Operating | 31 |
 | 3 Established | 15 |
 | 2 Nascent | 7 |
 | 1 Absent | 0 |
@@ -30,64 +30,20 @@ The African Union's Digital Transformation Strategy for Africa (2020 to 2030) as
 
 ## Countries
 
-### Benin: 5 Mature
-
-Benin has had free roaming with Togo and Ghana since 2024, and a 2025 consumer review found calls worked; traffic figures are not known.
-
-- Togo's official site reports a March 2025 consumer-association evaluation of Togo-Benin-Ghana free roaming found a 100% success rate for calls in Benin from Yas Togo and Moov Africa Togo, with tariff, billing and data issues remaining ([source, 2025-03](https://www.republiquetogolaise.tg/telecoms/2804-10595-free-roaming-entre-le-togo-et-ses-voisins-des-performances-enregistrees)).
-- Ghana's NCA says bilateral ECOWAS free roaming between Ghana and Benin was launched on 9 October 2024, with no extra roaming fees for the first 30 consecutive days of a stay ([source, 2024-10-09](https://nca.org.gh/2024/10/09/ghana-kicks-off-ecowas-free-roaming-with-togo-and-benin/)).
-- Ecofin Agency reports Senegal's regulator ARTP signed a roaming memorandum of understanding with its Benin counterpart on 11 December 2025, effective 1 March 2026 ([source, 2025-12-11](https://www.ecofinagency.com/news-digital/1512-51396-senegal-signs-agreements-to-eliminate-roaming-charges-with-four-neighbours)).
-
-### Burundi: 5 Mature
-
-Burundi joined East Africa's shared roaming area in 2024, and regional figures for 2025 show its cross-border calls more than doubling.
-
-- EACO reports Burundi's inbound One Network Area voice traffic rose 126% in 2025, from 89.6 million to 202.9 million minutes, and outbound rose 82.4% from 12.1 million to 22.1 million, attributing the rise to Burundi's accession to the ONA roaming framework and reduced roaming tariffs ([source, 2025](https://admin.eaco.int/assets/e774142a-21fd-48e2-bdfd-3309d7d559d7?download=EACO%20Regional%20Communications%20Sector%20Statistics%20Report%202025.pdf)).
-- Burundi formally entered the EAC One Network Area on 1 August 2024, with new regulations from its regulator cutting regional roaming tariffs, so calls and data roaming with five other countries are treated as domestic rates ([source, 2024-08-01](https://www.burunditimes.com/burundi-embraces-eac-digital-integration-for-ict-growth/)).
-
-### Congo: 5 Mature
-
-Congo has had free roaming with Gabon since 2019, and its regulator published monthly call counts to 2024.
-
-- The Congo regulator publishes Congo-Gabon roaming call counts from January 2020 to December 2024, for example 81,563 in December 2024 ([source, 2024-12](https://www.itu.int/en/ITU-T/Workshops-and-Seminars/2025/0217/Documents/02-Mireille%20Koumous.pdf)).
-- The Congo regulator reports free roaming with Gabon in effect, with call volumes shown before and after its start ([source, 2024-12](https://www.itu.int/en/ITU-T/Workshops-and-Seminars/2025/0217/Documents/02-Mireille%20Koumous.pdf)).
-- The Seventh ATU Conference of Plenipotentiaries in Abuja elected the Republic of the Congo to the 25-member Administrative Council of the African Telecommunications Union for the next four-year period; the Congo also put forward a Secretary-General candidate and withdrew him after the third round ([source, 2026-07-24](https://techafricanews.com/2026/07/27/atu-conference-adopts-abuja-declaration-to-advance-meaningful-connectivity-across-africa/)).
-
-### Kenya: 5 Mature
-
-Kenya is in East Africa's shared roaming area, and regional figures for 2025 show its cross-border calls rising by about a fifth.
-
-- EACO publishes Kenya's One Network Area cross-border voice figures for 2025: inbound 461.5 million minutes (+19.2%) and outbound 603.5 million minutes (+23.9%, the largest in the region), with roaming tariffs reduced under the ONA Project ([source, 2025](https://admin.eaco.int/assets/e774142a-21fd-48e2-bdfd-3309d7d559d7?download=EACO%20Regional%20Communications%20Sector%20Statistics%20Report%202025.pdf)).
-- Uganda, Kenya, Rwanda and South Sudan opened a joint account at Standard Chartered Bank Uganda to receive partner-state contributions for a satellite feasibility study agreed under a roadmap settled at an April 2026 Nairobi meeting; the source dates the account only to its report of 2026-08-24, and says the study has not yet started pending deposits ([source, 2026-08-24](https://chimpreports.com/east-african-states-open-bank-account-to-fund-joint-communications-satellite-study/)).
-
-### Rwanda: 5 Mature
-
-Rwanda is in East Africa's shared roaming area, with rising cross-border calls reported for 2025, and hosted the 2025 summit behind Africa's artificial intelligence declaration.
-
-- The EACO report publishes Rwanda's One Network Area cross-border voice figures for 2025: inbound 107.4 million minutes (+41.0%) and outbound 74.0 million minutes (+35.4%), and says roaming tariffs were reduced under the ONA Project ([source, 2025](https://admin.eaco.int/assets/e774142a-21fd-48e2-bdfd-3309d7d559d7?download=EACO%20Regional%20Communications%20Sector%20Statistics%20Report%202025.pdf)).
-- Uganda, Kenya, Rwanda and South Sudan opened a joint bank account at Standard Chartered Bank Uganda to fund a feasibility study of a jointly owned communications satellite, with a 30 September 2026 deposit deadline; the date of opening is not given, so the report date 2026-08-24 is used ([source, 2026-08-24](https://chimpreports.com/east-african-states-open-bank-account-to-fund-joint-communications-satellite-study/)).
-- The Africa Declaration on Artificial Intelligence was signed on 4 April 2025 in Kigali at the Global AI Summit on Africa hosted by Rwanda's C4IR and Ministry of ICT & Innovation; African Law & Business reports 52 of 54 African states signed with the African Union and Smart Africa, only Tanzania and Western Sahara absent, so Rwanda is among the signatories ([source, 2025-04-04](https://www.africanlawbusiness.com/news/optimism-but-uncertainty-over-africas-ai-declaration/)).
-
-### Tanzania: 5 Mature
-
-Tanzania hosted regional meetings in October 2026 and is in East Africa's shared roaming area, with 2025 outbound cross-border calls up by more than half.
-
-- EACO reports Tanzania's One Network Area cross-border voice traffic for 2025 as 148.0 million inbound minutes (+36.4%) and 577.7 million outbound minutes (+59.0%, from 363.3 million) ([source, 2025](https://admin.eaco.int/assets/e774142a-21fd-48e2-bdfd-3309d7d559d7?download=EACO%20Regional%20Communications%20Sector%20Statistics%20Report%202025.pdf)).
-- Tanzania hosted the fifth annual East African Communications Organisation (EACO) postal and logistics meeting in Arusha on 14 October 2026, opened by Deputy Minister Dk Switbert Mkama, per Mwananchi ([source, 2026-10-14](https://www.mwananchi.co.tz/mw/habari/biashara/serikali-yaweka-mkazo-teknolojia-kuboresha-huduma-za-posta-usafirishaji-5632092)).
-
-### Uganda: 5 Mature
-
-Uganda chaired an East African e-commerce meeting in 2026 and won a seat on the African telecommunications union's council; 2025 roaming-area call figures are published.
-
-- EACO reports Uganda's One Network Area inbound cross-border voice traffic fell 28.0% in 2025, from 1,103.2 million to 794.4 million minutes, which it attributes to over-the-top services substituting voice ([source, 2025](https://admin.eaco.int/assets/e774142a-21fd-48e2-bdfd-3309d7d559d7?download=EACO%20Regional%20Communications%20Sector%20Statistics%20Report%202025.pdf)).
-- The EAC says the Regional E-Commerce Engagement Platform meeting of 13-15 October 2026 was chaired by Chris Matsiko of Uganda's Ministry of Trade, Industry and Cooperatives ([source, 2026-10-13](https://www.eac.int/eadrip-news-updates/eardip-press-releases/3609-eac-partner-states-advance-measure-to-strengthen-e-commerce-and-digital-trade)).
-
 ### Algeria: 4 Operating
 
 Algeria has a joint communications commission with Tunisia, which met for the fourth time in June 2026; no source reports figures of use or results.
 
 - The Algerian-Tunisian Joint Technical Commission on communications and ICT cooperation held its fourth session in Tunisia on 9 June 2026: a joint body set up under the two governments' cooperation and meeting ([source, 2026-06-09](https://techafricanews.com/2026/06/09/algeria-and-tunisia-expand-cooperation-in-telecommunications-and-ict-sector/)).
 - At the fourth session of the Algerian-Tunisian Joint Technical Commission on communications and ICT cooperation, held in Tunisia and led by Algeria's minister, the two governments agreed several joint projects on connectivity, postal and telecom modernisation and digital innovation; no event date is given, so the published date 2026-06-09 is used ([source, 2026-06-09](https://techafricanews.com/2026/06/09/algeria-and-tunisia-expand-cooperation-in-telecommunications-and-ict-sector/)).
+
+### Benin: 4 Operating
+
+Benin has had free roaming with Togo and Ghana since 2024, and a 2025 consumer review found calls worked; traffic figures are not known.
+
+- Togo's official site reports a March 2025 consumer-association evaluation of Togo-Benin-Ghana free roaming found a 100% success rate for calls in Benin from Yas Togo and Moov Africa Togo, with tariff, billing and data issues remaining ([source, 2025-03](https://www.republiquetogolaise.tg/telecoms/2804-10595-free-roaming-entre-le-togo-et-ses-voisins-des-performances-enregistrees)).
+- Ghana's NCA says bilateral ECOWAS free roaming between Ghana and Benin was launched on 9 October 2024, with no extra roaming fees for the first 30 consecutive days of a stay ([source, 2024-10-09](https://nca.org.gh/2024/10/09/ghana-kicks-off-ecowas-free-roaming-with-togo-and-benin/)).
+- Ecofin Agency reports Senegal's regulator ARTP signed a roaming memorandum of understanding with its Benin counterpart on 11 December 2025, effective 1 March 2026 ([source, 2025-12-11](https://www.ecofinagency.com/news-digital/1512-51396-senegal-signs-agreements-to-eliminate-roaming-charges-with-four-neighbours)).
 
 ### Botswana: 4 Operating
 
@@ -104,6 +60,13 @@ Free roaming among Burkina Faso, Mali and Niger, agreed in 2024, was working by 
 - Niger's regulator director general says AES free roaming among Burkina Faso, Mali and Niger was already operational before the regulators' convention was signed on 25 September 2026 ([source, 2026-09-25](https://www.radarsburkina.net/index.php/fr/politique/4017-cooperation-numerique-dans-l-aes-les-regulateurs-passent-de-la-coordination-a-l-action)).
 - Regulators of Niger, Mali and Burkina Faso signed a memorandum of understanding on free roaming among Alliance of Sahel States members in Niamey, reported by Le Sahel (ONEP) ([source, 2024-11-21](https://www.lesahel.org/integration-numerique-larcep-niger-celebre-son-25e-anniversaire-avec-la-signature-dun-memorandum-dentente-sur-le-free-roaming-entre-les-pays-membres-de-l/)).
 - ARCEP Burkina Faso and Ghana's NCA signed a free roaming MoU on 21 November 2025 in Ouagadougou, the NCA says; launch is planned for April 2026 ([source, 2025-11-21](https://nca.org.gh/2025/11/25/ghana-and-burkina-faso-sign-mou-to-drive-affordable-cross-border-mobile-communication/)).
+
+### Burundi: 4 Operating
+
+Burundi joined East Africa's shared roaming area in 2024, and regional figures for 2025 show its cross-border calls more than doubling.
+
+- EACO reports Burundi's inbound One Network Area voice traffic rose 126% in 2025, from 89.6 million to 202.9 million minutes, and outbound rose 82.4% from 12.1 million to 22.1 million, attributing the rise to Burundi's accession to the ONA roaming framework and reduced roaming tariffs ([source, 2025](https://admin.eaco.int/assets/e774142a-21fd-48e2-bdfd-3309d7d559d7?download=EACO%20Regional%20Communications%20Sector%20Statistics%20Report%202025.pdf)).
+- Burundi formally entered the EAC One Network Area on 1 August 2024, with new regulations from its regulator cutting regional roaming tariffs, so calls and data roaming with five other countries are treated as domestic rates ([source, 2024-08-01](https://www.burunditimes.com/burundi-embraces-eac-digital-integration-for-ict-growth/)).
 
 ### Cameroon: 4 Operating
 
@@ -127,6 +90,14 @@ Free roaming with Gabon covered 83% of Chad's operators in 2026; no figures of i
 
 - ARCEP Gabon reported at a June 2026 Lagos workshop that, in Gabon's roll-out of free roaming in the CEMAC zone, 83% of operators in Chad are covered ([source, 2026-06](https://www.arcep.ga/pages/detail_actu/114)).
 - Chad hosted the closing of the 2026 Central Africa Internet Governance Forum in N'Djamena on 15 October 2026, where the Declaration of N'Djamena was adopted with ARTAC regulators taking part, per the Secretary of State for Telecommunications ([source, 2026-10-15](https://dari-infos.com/numerique-cloture-de-ledition-2026-du-forum-sur-la-gouvernance-de-linternet-afrique-centrale/)).
+
+### Congo: 4 Operating
+
+Congo has had free roaming with Gabon since 2019, and its regulator published monthly call counts to 2024.
+
+- The Congo regulator publishes Congo-Gabon roaming call counts from January 2020 to December 2024, for example 81,563 in December 2024 ([source, 2024-12](https://www.itu.int/en/ITU-T/Workshops-and-Seminars/2025/0217/Documents/02-Mireille%20Koumous.pdf)).
+- The Congo regulator reports free roaming with Gabon in effect, with call volumes shown before and after its start ([source, 2024-12](https://www.itu.int/en/ITU-T/Workshops-and-Seminars/2025/0217/Documents/02-Mireille%20Koumous.pdf)).
+- The Seventh ATU Conference of Plenipotentiaries in Abuja elected the Republic of the Congo to the 25-member Administrative Council of the African Telecommunications Union for the next four-year period; the Congo also put forward a Secretary-General candidate and withdrew him after the third round ([source, 2026-07-24](https://techafricanews.com/2026/07/27/atu-conference-adopts-abuja-declaration-to-advance-meaningful-connectivity-across-africa/)).
 
 ### Cote d'Ivoire: 4 Operating
 
@@ -170,6 +141,13 @@ Ghana's free roaming with Benin and Togo started in 2024 and with Liberia in 202
 - A free roaming agreement involving Ghana, Togo and Benin was launched in October 2024, per the article ([source, 2024-10](https://www.connectingafrica.com/connectivity/ghana-burkina-faso-tackle-cross-border-signal-interference)).
 - Ghana concluded a free roaming agreement with Liberia in May 2026, the New Dawn reports ([source, 2026-05](https://www.thenewdawnliberia.com/liberia-launches-free-roaming-service-with-ghana-sierra-leone-and-the-gambia/)).
 - Smart Africa's Director General says a cross-border digital identity pilot between Rwanda, Ghana and Benin has already been launched and shown to work; no date of launch is given, so the published date is used ([source, 2026-08-11](https://www.giz.de/en/newsroom/storys/interview-herken-kone-smart-africa-digital-sovereignty)).
+
+### Kenya: 4 Operating
+
+Kenya is in East Africa's shared roaming area, and regional figures for 2025 show its cross-border calls rising by about a fifth.
+
+- EACO publishes Kenya's One Network Area cross-border voice figures for 2025: inbound 461.5 million minutes (+19.2%) and outbound 603.5 million minutes (+23.9%, the largest in the region), with roaming tariffs reduced under the ONA Project ([source, 2025](https://admin.eaco.int/assets/e774142a-21fd-48e2-bdfd-3309d7d559d7?download=EACO%20Regional%20Communications%20Sector%20Statistics%20Report%202025.pdf)).
+- Uganda, Kenya, Rwanda and South Sudan opened a joint account at Standard Chartered Bank Uganda to receive partner-state contributions for a satellite feasibility study agreed under a roadmap settled at an April 2026 Nairobi meeting; the source dates the account only to its report of 2026-08-24, and says the study has not yet started pending deposits ([source, 2026-08-24](https://chimpreports.com/east-african-states-open-bank-account-to-fund-joint-communications-satellite-study/)).
 
 ### Lesotho: 4 Operating
 
@@ -220,6 +198,14 @@ Free roaming among Niger, Burkina Faso and Mali, agreed in 2024, was working by 
 - Regulators of Niger, Mali and Burkina Faso signed a memorandum of understanding on free roaming among Alliance of Sahel States members in Niamey, reported by Le Sahel (ONEP) ([source, 2024-11-21](https://www.lesahel.org/integration-numerique-larcep-niger-celebre-son-25e-anniversaire-avec-la-signature-dun-memorandum-dentente-sur-le-free-roaming-entre-les-pays-membres-de-l/)).
 - AIB reports that the electronic communications and postal regulators of Burkina Faso, Niger and Mali signed a cooperation protocol in Ouagadougou creating the Conseil des Regulateurs du Sahel, with free roaming as first priority ([source, 2026-09-25](https://www.aib.media/?p=167411)).
 
+### Rwanda: 4 Operating
+
+Rwanda is in East Africa's shared roaming area, with rising cross-border calls reported for 2025, and hosted the 2025 summit behind Africa's artificial intelligence declaration.
+
+- The EACO report publishes Rwanda's One Network Area cross-border voice figures for 2025: inbound 107.4 million minutes (+41.0%) and outbound 74.0 million minutes (+35.4%), and says roaming tariffs were reduced under the ONA Project ([source, 2025](https://admin.eaco.int/assets/e774142a-21fd-48e2-bdfd-3309d7d559d7?download=EACO%20Regional%20Communications%20Sector%20Statistics%20Report%202025.pdf)).
+- Uganda, Kenya, Rwanda and South Sudan opened a joint bank account at Standard Chartered Bank Uganda to fund a feasibility study of a jointly owned communications satellite, with a 30 September 2026 deposit deadline; the date of opening is not given, so the report date 2026-08-24 is used ([source, 2026-08-24](https://chimpreports.com/east-african-states-open-bank-account-to-fund-joint-communications-satellite-study/)).
+- The Africa Declaration on Artificial Intelligence was signed on 4 April 2025 in Kigali at the Global AI Summit on Africa hosted by Rwanda's C4IR and Ministry of ICT & Innovation; African Law & Business reports 52 of 54 African states signed with the African Union and Smart Africa, only Tanzania and Western Sahara absent, so Rwanda is among the signatories ([source, 2025-04-04](https://www.africanlawbusiness.com/news/optimism-but-uncertainty-over-africas-ai-declaration/)).
+
 ### Senegal: 4 Operating
 
 Senegal has free roaming in effect with Côte d'Ivoire since 2025 and Togo and Benin since 2026; no figures of use are known.
@@ -245,6 +231,13 @@ South Sudan has East Africa's shared roaming area in effect, cutting cross-borde
 - An EAC ICT and performance management professional told an EALA oversight meeting that South Sudan is one of six of eight Partner States that have implemented the 2014 One Network Area roaming framework, which he said had helped reduce cross-border communication costs ([source, 2026-11-03](https://www.the-star.co.ke/news/2026-11-03-eac-moves-to-slash-cross-border-call-data-charges)).
 - South Sudan's National Communication Authority hosted EACO's 1st Advisory Council and 30th General Assemblies in Juba, and its Director-General Gieth Kon Mathiang took over the EACO chairmanship from Burundi's Samuel Muhizi (iPRIS) ([source, 2025-06-13](https://ipris.digital/south-sudan-hosts-1st-eaco-advisory-council-and-30th-general-assemblies/)).
 
+### Tanzania: 4 Operating
+
+Tanzania hosted regional meetings in October 2026 and is in East Africa's shared roaming area, with 2025 outbound cross-border calls up by more than half.
+
+- EACO reports Tanzania's One Network Area cross-border voice traffic for 2025 as 148.0 million inbound minutes (+36.4%) and 577.7 million outbound minutes (+59.0%, from 363.3 million) ([source, 2025](https://admin.eaco.int/assets/e774142a-21fd-48e2-bdfd-3309d7d559d7?download=EACO%20Regional%20Communications%20Sector%20Statistics%20Report%202025.pdf)).
+- Tanzania hosted the fifth annual East African Communications Organisation (EACO) postal and logistics meeting in Arusha on 14 October 2026, opened by Deputy Minister Dk Switbert Mkama, per Mwananchi ([source, 2026-10-14](https://www.mwananchi.co.tz/mw/habari/biashara/serikali-yaweka-mkazo-teknolojia-kuboresha-huduma-za-posta-usafirishaji-5632092)).
+
 ### Togo: 4 Operating
 
 Togo's free roaming with Senegal and Benin began in April 2026; no source found reports figures of its use.
@@ -258,6 +251,13 @@ Tunisia has a joint communications commission with Algeria, which met for the fo
 
 - The Algerian-Tunisian Joint Technical Commission on communications and ICT cooperation held its fourth session in Tunisia on 9 June 2026: a joint body set up under the two governments' cooperation and meeting ([source, 2026-06-09](https://techafricanews.com/2026/06/09/algeria-and-tunisia-expand-cooperation-in-telecommunications-and-ict-sector/)).
 - Tunisia's National Frequency Agency hosted the Third African Preparatory Meeting for WRC-27 (APM27-3) in Tunis, coordinated by the African Telecommunications Union, with African governments and regulators attending; the document is dated 2026-09-17 and says the four-day meeting began that September ([source, 2026-09](https://www.cyberera.com.ng/african-delegations-demand-common-ground-in-tunis-ahead-of-2027-world-radiocommunication-conference/)).
+
+### Uganda: 4 Operating
+
+Uganda chaired an East African e-commerce meeting in 2026 and won a seat on the African telecommunications union's council; 2025 roaming-area call figures are published.
+
+- EACO reports Uganda's One Network Area inbound cross-border voice traffic fell 28.0% in 2025, from 1,103.2 million to 794.4 million minutes, which it attributes to over-the-top services substituting voice ([source, 2025](https://admin.eaco.int/assets/e774142a-21fd-48e2-bdfd-3309d7d559d7?download=EACO%20Regional%20Communications%20Sector%20Statistics%20Report%202025.pdf)).
+- The EAC says the Regional E-Commerce Engagement Platform meeting of 13-15 October 2026 was chaired by Chris Matsiko of Uganda's Ministry of Trade, Industry and Cooperatives ([source, 2026-10-13](https://www.eac.int/eadrip-news-updates/eardip-press-releases/3609-eac-partner-states-advance-measure-to-strengthen-e-commerce-and-digital-trade)).
 
 ### Zambia: 4 Operating
 

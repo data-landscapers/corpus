@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "SEN-003;SEN-004",
-      "gaps": "No source found counts farmers, extension workers or districts receiving advice from the service.",
+      "gaps": "No source found shows that half or more of farmers, or of farming districts, receive advice, alerts or insurance based on the service's satellite data.",
       "note": "Fact 2026-02-25: ANACIM runs the AgData Hub, whose district-scale agro-climatic bulletins combine satellite observations, and its working group publishes a bulletin every ten days; no count of farmers reached has been found.",
       "as_at": "2026-12-08"
     }

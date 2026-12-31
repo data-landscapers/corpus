@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "customs",
-      "stage": "5",
+      "stage": "4",
       "system": "inservice",
       "window": "window",
       "exchange": "exchange",
       "cap": "",
       "flags": "",
       "stage_sources": "GHA-010;GHA-003;GHA-011",
-      "gaps": "",
-      "note": "ICUMS processes declarations at the ports in 2026 and the government told the World Bank in 2025 that its customs portal is a single window; officers at Elubo received cargo information from across the border through SIGMAT in December 2025, so stage 5.",
-      "as_at": "2026-12-19"
+      "gaps": "No source found shows that half or more of import and export declarations or permits go through the single window.",
+      "note": "ICUMS processes declarations at the ports in 2026 and the government told the World Bank in 2025 that its customs portal is a single window; officers at Elubo received cargo information from across the border through SIGMAT in December 2025, so stage 5. On the stage 5 standard (R210) this is 4: a readiness score is not a share of declarations.",
+      "as_at": "2026-12-31"
     }
   ]
 }

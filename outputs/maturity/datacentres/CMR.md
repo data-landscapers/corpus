@@ -8,4 +8,4 @@
 
 ***Also on file***. [Cybastion Douala AI data center (planned)](<https://www.businessincameroon.com/public-management/0709-16693-us-firm-cybastion-plans-75-million-ai-data-center-and-power-plant-in-douala>). [Cybastion Douala data center (planned)](<https://www.biometricupdate.com/202609/cybastion-backs-cameroon-digital-sovereignty-with-75m-infrastructure-project>). [DOUALA-IX](<https://datacenterpost.com/st-digital-achieves-dc-oix-2-certification-pioneering-central-africas-data-center-landscape/>). [MTN data center, Cameroon](<https://www.datacenterdynamics.com/en/news/orange-opens-data-center-in-cameroon/>). [Campost data center](<https://www.datacenterdynamics.com/en/news/orange-opens-data-center-in-cameroon/>). [Data center de Zamengoe](<https://lejour.cm/stragie-le-cameroun-mise-sur-la-souverainete-numerique/>).
 
-***Not found***. No source found says a global cloud provider sells its services from a cloud region in the country.
+***Not found***. No source found shows that 30 per cent or more of the country's internet content or traffic is served from data centres in the country.

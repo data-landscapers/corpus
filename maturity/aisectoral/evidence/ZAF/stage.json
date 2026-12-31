@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "ZAF-015;ZAF-004;ZAF-007",
-      "gaps": "AI is found in service in two sectors, tax and health; stage 5 needs a third beside the measured results.",
+      "gaps": "No source found shows that AI tools are in routine use in three or more of the African Union's four core sectors (agriculture, education, health, climate), with a figure for the use in each.",
       "note": "The tax authority's AI models (ZAF-004, ZAF-007) and the health department's AI-read TB X-rays (ZAF-015) put AI in service in two sectors, with measured results (ZAF-005, ZAF-016). Stage 5 also needs a third sector, so 4.",
       "as_at": "2026-12-05"
     }

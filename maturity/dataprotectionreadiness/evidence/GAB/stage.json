@@ -1,18 +1,19 @@
 {
- "iso3": "GAB",
- "cells": [
-  {
-   "sub_indicator": "system",
-   "stage": "5",
-   "law": "in-force",
-   "treaty": "none",
-   "authority": "appointed",
-   "practice": "ruling",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "GAB-018;GAB-021;GAB-030;GAB-027;GAB-029",
-   "gaps": "Nothing on the four questions.",
-   "note": "Counted from the four questions by study-ladder-dataprotectionreadiness.py."
-  }
- ]
+  "iso3": "GAB",
+  "cells": [
+    {
+      "sub_indicator": "system",
+      "stage": "4",
+      "law": "in-force",
+      "treaty": "none",
+      "authority": "appointed",
+      "practice": "ruling",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "GAB-018;GAB-021;GAB-030;GAB-027;GAB-029",
+      "gaps": "No source found shows that half or more of the organisations the law requires to register or notify have done so, on the authority's own count.",
+      "note": "Counted from the four questions by study-ladder-dataprotectionreadiness.py. On the stage 5 standard (R210) this is 4: 178 compliance declarations in 2025; no count of organisations required to register.",
+      "as_at": "2026-12-31"
+    }
+  ]
 }

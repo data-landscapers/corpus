@@ -12,4 +12,4 @@
 
 ***Also on file***. [Digital Delta Data Centre](<https://www.mmegi.bw/business/govt-moves-to-in-house-local-data/news>); [1Gov-1Citizen](<https://techafricanews.com/2026/03/18/botswana-advances-digital-government-with-1gov-1citizen-platform-upgrade/>); [Government Data Network](<https://techafricanews.com/2026/03/18/botswana-advances-digital-government-with-1gov-1citizen-platform-upgrade/>); [Delta Digital Data Centre](<https://dailynews.gov.bw/news-detail/90463>).
 
-***Not found***. No sources found since November 2023 name three systems that government staff built, run or maintain.
+***Not found***. No source found shows that half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are built, run or maintained by the government's own staff.

@@ -10,4 +10,4 @@
 
 ***Also on file***. [PayShap](<https://www.bizcommunity.com/article/massive-payment-change-sarbs-qr-could-simplify-checkout-nationwide-620801a>); [QR+](<https://www.bizcommunity.com/article/massive-payment-change-sarbs-qr-could-simplify-checkout-nationwide-620801a>); [MTN MoMo](<https://techcabal.com/2026/09/04/serigne-dioums-mtn-fintech-vision-goes-beyond-mobile-money/>); [ZARP](<https://techcabal.com/2026/09/21/is-the-use-case-for-local-stablecoins-big-enough/>); [ZARsc](<https://techcabal.com/2026/09/21/is-the-use-case-for-local-stablecoins-big-enough/>).
 
-***Not found***. No source found since October 2023 says a national switch connects wallets and bank accounts.
+***Not found***. No source found shows half or more of the banks and wallet providers connected to one switch, or half or more of adults, wallets or digital payments using it.

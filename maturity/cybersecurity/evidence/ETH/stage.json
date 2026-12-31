@@ -3,7 +3,7 @@
   "cells": [
     {
       "sub_indicator": "readiness",
-      "stage": "5",
+      "stage": "4",
       "foundation": "body",
       "response": "responded",
       "cii": "designated",
@@ -11,9 +11,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "ETH-016;ETH-003;ETH-015",
-      "gaps": "",
-      "note": "Rung 5 rewritten 2026-10-30 (a count recorded is not incidents dealt with; window one year). Ethio-CERT identified and responded to more than 71,000 attacks in 2018 E.C. (ETH-016); INSA neutralised 27,505 of 27,773 in the first half of fiscal 2025/26 (ETH-020).",
-      "as_at": "2026-10-30"
+      "gaps": "No source found shows that the national body reports half or more of the incidents reported to it as closed, for a quarter or more ending within the past year.",
+      "note": "Rung 5 rewritten 2026-10-30 (a count recorded is not incidents dealt with; window one year). Ethio-CERT identified and responded to more than 71,000 attacks in 2018 E.C. (ETH-016); INSA neutralised 27,505 of 27,773 in the first half of fiscal 2025/26 (ETH-020). On the stage 5 standard (R210) this is 4: Doubt: INSA reports attacks thwarted, not incidents reported to it and closed; nine months: about 99% of 50,155.",
+      "as_at": "2026-12-31"
     }
   ]
 }

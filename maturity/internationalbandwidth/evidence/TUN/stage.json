@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "routes",
-      "stage": "5",
+      "stage": "4",
       "routes": "independent",
       "access": "open",
       "cap": "",
       "flags": "",
       "stage_sources": "TUN-012;TUN-002;TUN-005",
-      "gaps": "",
-      "note": "Counted from the four questions by study-ladder-internationalbandwidth.py. Question 3a: Medusa (TUN-002).",
-      "as_at": "2026-10-30"
+      "gaps": "No source found shows that two independent routes are in service, and half or more of the country's internet providers buy capacity on them on open-access or regulated wholesale terms.",
+      "note": "Counted from the four questions by study-ladder-internationalbandwidth.py. Question 3a: Medusa (TUN-002). On the stage 5 standard (R210) this is 4: No count of providers buying international capacity on regulated or open-access terms. INT 2025 overview (held, raw/2026/2026-01-01-tunisie-int-secteur-telecommunications-vue-ensemble-2025.md).",
+      "as_at": "2026-12-31"
     }
   ]
 }

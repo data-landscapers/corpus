@@ -10,4 +10,4 @@
 
 ***Also on file***. [BurundiPay](<https://www.burunditimes.com/regional-lawmakers-flag-unfinished-burundi-payment-systems-work-as-grant-closes/>); [East African Payment System](<https://www.burunditimes.com/regional-lawmakers-flag-unfinished-burundi-payment-systems-work-as-grant-closes/>); [East African Payment System (EAPS)](<https://www.theeastafrican.co.ke/tea/news/east-africa/burundi-to-join-east-african-payment-network-by-december-2026-5562616>); [PAPSS](<https://www.jimberemag.org/une-revolution-de-leconomie-digitale-au-burundi/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the licensed payment providers that are not banks connect to the national payment system on the same terms as banks.

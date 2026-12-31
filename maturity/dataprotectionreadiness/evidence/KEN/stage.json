@@ -3,7 +3,7 @@
   "cells": [
     {
       "sub_indicator": "system",
-      "stage": "5",
+      "stage": "4",
       "law": "in-force",
       "treaty": "none",
       "authority": "appointed",
@@ -11,9 +11,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "KEN-046;KEN-012;KEN-049;KEN-062",
-      "gaps": "Nothing on the four questions.",
-      "note": "The outgoing commissioner counted 459 determinations and named enforcement against two public bodies, and the Office issued AI guidance. President Ruto appointed a new Data Commissioner on 18 December 2026, so the authority is appointed and ruling. Stage 5 is the top rung.",
-      "as_at": "2026-12-20"
+      "gaps": "No source found shows that half or more of the organisations the law requires to register or notify have done so, on the authority's own count.",
+      "note": "The outgoing commissioner counted 459 determinations and named enforcement against two public bodies, and the Office issued AI guidance. President Ruto appointed a new Data Commissioner on 18 December 2026, so the authority is appointed and ruling. Stage 5 is the top rung. On the stage 5 standard (R210) this is 4: Registrations only (19,820 in the sub-sector report; about 28,000 per Business Daily, Nov 2026); no count of organisations required to register.",
+      "as_at": "2026-12-31"
     }
   ]
 }

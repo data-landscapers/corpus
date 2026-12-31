@@ -8,4 +8,4 @@
 
 ***Also on file***. [Sistema Nacional de Identificação e Autenticação Civil (SNIAC)](<https://sniac.cv/cartao-nacional-de-identificacao/>). [Cartão Nacional de Identificação (CNI)](<https://sniac.cv/cartao-nacional-de-identificacao/>). [Chave Móvel Digital de Cabo Verde (CMDCV)](<https://sniac.cv/cartao-nacional-de-identificacao/>). [Autentika](<https://sniac.cv/cartao-nacional-de-identificacao/>). [SNIAC CNI middleware and SDK](<https://sniac.cv/mw/>).
 
-***Not found***. No regulation or decree applying the law has been found from the last three years. Nor has any rule made under it that others must check identity against the system.
+***Not found***. No source found shows that the law has been applied repeatedly in the past three years, four or more cases or an official count, and one case at least recognises an identity issued by another African state.

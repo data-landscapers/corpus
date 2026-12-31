@@ -10,4 +10,4 @@
 
 ***Also on file***. [NCLAS](<https://www.fig.net/resources/proceedings/fig_proceedings/fig2024/ppt/ts02g/TS02G_mazambani_12660_ppt.pdf>).
 
-***Not found***. No source found since October 2023 says land or property tax is assessed or paid through the land system.
+***Not found***. No source found shows that the land system holds half or more of the country's registered parcels, and land tax, duty or rates are assessed or paid from it.

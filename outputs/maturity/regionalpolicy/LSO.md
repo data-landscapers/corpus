@@ -8,4 +8,4 @@
 
 ***Also on file***. [UN AI Blueprint](<https://www.gov.ls/development/lesotho-first-country-to-implement-un-ai-blueprint/>).
 
-***Not found***. No source found gives figures of roaming use. None records a decision of a joint body or a review of what an agreement delivered.
+***Not found***. No source found shows that half or more of the digital measures the country has agreed in its region are in force there, on the regional body's own count or an independent review.

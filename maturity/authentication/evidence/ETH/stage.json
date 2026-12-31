@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "authentication",
-      "stage": "5",
+      "stage": "4",
       "service": "inservice",
       "reach": "several",
       "remote": "wallet",
       "cap": "",
       "flags": "",
       "stage_sources": "ETH-011;ETH-017;ETH-016",
-      "gaps": "",
-      "note": "Rebuild, raised from 4: the Fayda Wallet is in service for remote bank onboarding (ETH-011) and customers open accounts remotely with Fayda credentials (ETH-017), which the first pass did not read as remote proof. 150 enterprises use Fayda verification (ETH-016).",
-      "as_at": "2026-10-22"
+      "gaps": "No source found shows that half or more of the government's online services check the user through the national authentication service.",
+      "note": "Rebuild, raised from 4: the Fayda Wallet is in service for remote bank onboarding (ETH-011) and customers open accounts remotely with Fayda credentials (ETH-017), which the first pass did not read as remote proof. 150 enterprises use Fayda verification (ETH-016). On the stage 5 standard (R210) this is 4: MESOB requires Fayda login (180 or so services); eservices portal (936) also allows email login; share not established.",
+      "as_at": "2026-12-31"
     }
   ]
 }

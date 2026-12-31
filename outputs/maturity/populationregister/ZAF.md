@@ -10,4 +10,4 @@
 
 ***Also on file***. [Online Verification System](<https://weetracker.com/2026/01/27/south-africa-id-verification-fee-court-case/>); [MyMzansi](<https://techcentral.co.za/south-africa-digital-id-schreiber-demo/286764/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that the population register holds 90 per cent or more of the population, and other registers take people's records from it.

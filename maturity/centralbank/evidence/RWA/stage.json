@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "centralbank",
-      "stage": "5",
+      "stage": "4",
       "mandate": "licensing",
       "switch": "overseen",
       "regional": "live",
       "cap": "",
       "flags": "",
       "stage_sources": "RWA-005;RWA-006;RWA-011",
-      "gaps": "",
-      "note": "The NBR oversees eKash, the national instant payment system launched nationwide on 14 July 2026. PAPSS's June 2026 coverage sheet lists Rwanda among countries with live send-and-receive participants: stage 5.",
-      "as_at": "2026-11-29"
+      "gaps": "No source found shows that half or more of the licensed payment providers that are not banks connect to the national payment system on the same terms as banks.",
+      "note": "The NBR oversees eKash, the national instant payment system launched nationwide on 14 July 2026. PAPSS's June 2026 coverage sheet lists Rwanda among countries with live send-and-receive participants: stage 5. On the stage 5 standard (R210) this is 4: Even all 23 eKash providers, banks included, are under half of 47 licensed PSPs (June 2026, https://www.bnr.rw/documents/Annual_Report_2025-26_Engl_Full_version_Final_SA9BTP1.pdf).",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -1,18 +1,19 @@
 {
- "iso3": "ZAF",
- "cells": [
-  {
-   "sub_indicator": "system",
-   "stage": "5",
-   "law": "in-force",
-   "treaty": "signed",
-   "authority": "appointed",
-   "practice": "ruling",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "ZAF-044;ZAF-005;ZAF-047;ZAF-052",
-   "gaps": "Nothing on the four questions.",
-   "note": "Counted from the four questions by study-ladder-dataprotectionreadiness.py."
-  }
- ]
+  "iso3": "ZAF",
+  "cells": [
+    {
+      "sub_indicator": "system",
+      "stage": "4",
+      "law": "in-force",
+      "treaty": "signed",
+      "authority": "appointed",
+      "practice": "ruling",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "ZAF-044;ZAF-005;ZAF-047;ZAF-052",
+      "gaps": "No source found shows that half or more of the organisations the law requires to register or notify have done so, on the authority's own count.",
+      "note": "Counted from the four questions by study-ladder-dataprotectionreadiness.py. On the stage 5 standard (R210) this is 4: Regulator's own 2023/24 rates. Later: 69,040 officers against about 490,000 companies, 14%, March 2026 (ITLawCo).",
+      "as_at": "2026-12-31"
+    }
+  ]
 }

@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "NGA-002;NGA-001",
-      "gaps": "No source found says the system runs on code the state owns. NIMC renewed Idemia's three-year contract for upgrades, maintenance and support in April 2024 (NGA-006), against NIMC's own account of October 2026 that its staff maintain the core database (NGA-002); the move to an open-source NIMC 2.0 on MOSIP is under way (NGA-005, NGA-008).",
+      "gaps": "No source found shows that all the main parts of the ID system in service (enrolment, matching, and card or credential) run on code the state owns or on open source.",
       "note": "Stage 4c 2026-11-08: the 2024 Idemia maintenance contract is older than NIMC's October 2026 statement that its own staff maintain the core database, which stands. Nothing says the state owns the code, so not 5.",
       "as_at": "2026-11-08"
     }

@@ -10,4 +10,4 @@
 
 ***Also on file***. [mHealth community platform](<https://www.mhealth-africa.org/en/actualites/mhealth-et-dhis2-vers-une-interoperabilite-renforcee-en-cote-divoire/>).
 
-***Not found***. No source found since October 2023 gives the system's reporting completeness or timeliness.
+***Not found***. No source found shows that the national system receives 90 per cent or more of the reports due from health facilities.

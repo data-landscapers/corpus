@@ -8,4 +8,4 @@
 
 ***Also on file***. [PKI nationale](<https://fr.apanews.net/technologies/rci-lanssi-lance-la-pki-pour-une-souverainete-numerique/>); [Electronic signature system for public administration](<https://techafricanews.com/2026/09/18/cote-divoire-expands-electronic-signature-paperless-administration/>); [Government electronic signature programme](<https://digitalmag.ci/digitalisation-en-cote-divoire-le-ministere-du-commerce-integre-la-signature-electronique/>).
 
-***Not found***. The sources found date no accreditation, licence, registration or penalty under the law to the last three years.
+***Not found***. No source found shows that the law has been applied repeatedly in the past three years: four or more providers of electronic signatures or online sellers licensed or registered under it, orders or penalties, or an official count.

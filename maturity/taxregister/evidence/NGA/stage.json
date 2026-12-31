@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "taxpayers",
-      "stage": "5",
+      "stage": "4",
       "register": "inservice",
       "shared": "shared",
       "nationalid": "linked",
       "cap": "",
       "flags": "",
       "stage_sources": "NGA-002;NGA-003;NGA-001",
-      "gaps": "",
-      "note": "Rebuild: the NRS generates a Tax ID when a company registers, uses the CAC number for firms and the NIN for individuals (NGA-002, NGA-003, NGA-001, January 2026); every rung is shown, so 5 holds.",
-      "as_at": "2026-11-13"
+      "gaps": "No source found shows that half or more of active taxpayer numbers are the national ID number or have been checked against it.",
+      "note": "Rebuild: the NRS generates a Tax ID when a company registers, uses the CAC number for firms and the NIN for individuals (NGA-002, NGA-003, NGA-001, January 2026); every rung is shown, so 5 holds. On the stage 5 standard (R210) this is 4: Individual Tax IDs are derived from the NIN by design, but no share of active taxpayer numbers is stated.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "exchange",
-      "stage": "5",
+      "stage": "4",
       "platform": "inservice",
       "reach": "wide",
       "usage": "reported",
       "cap": "",
       "flags": "",
       "stage_sources": "ZMB-024;ZMB-023",
-      "gaps": "",
-      "note": "4c 2026-11-10: the technology minister said in November 2026 that the Government Service Bus hosts 532 services and recorded 1.2 million transactions in 2025, a count of transactions the ladder accepts. Their value in kwacha is not the figure (corrections.csv).",
-      "as_at": "2026-11-11"
+      "gaps": "No source found shows that half or more of ministries and agencies exchange data through the platform in routine use.",
+      "note": "4c 2026-11-10: the technology minister said in November 2026 that the Government Service Bus hosts 532 services and recorded 1.2 million transactions in 2025, a count of transactions the ladder accepts. Their value in kwacha is not the figure (corrections.csv). On the stage 5 standard (R210) this is 4: No count of ministries exchanging data; the new ZamConnect platform had on-boarded none.",
+      "as_at": "2026-12-31"
     }
   ]
 }

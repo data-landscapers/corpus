@@ -3,7 +3,7 @@
   "cells": [
     {
       "sub_indicator": "inhouse",
-      "stage": "5",
+      "stage": "4",
       "inhouse": "yes",
       "agency": "operating",
       "built": "live",
@@ -11,9 +11,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "AGO-006;AGO-007;AGO-008;AGO-002;AGO-004;AGO-001",
-      "gaps": "",
-      "note": "Fact 2026-11-28: the Finance Ministry's SETIC-FP built SIGD in-house (March 2026), and INE's own staff built the Census 2024 Portal and the INE Angola app (July 2026), none naming a contractor: three named systems, so 5.",
-      "as_at": "2026-11-28"
+      "gaps": "No source found shows that half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are built, run or maintained by the government's own staff.",
+      "note": "Fact 2026-11-28: the Finance Ministry's SETIC-FP built SIGD in-house (March 2026), and INE's own staff built the Census 2024 Portal and the INE Angola app (July 2026), none naming a contractor: three named systems, so 5. On the stage 5 standard (R210) this is 4: Civil register and ID depend on suppliers; no statement of who runs at least three of the six core systems.",
+      "as_at": "2026-12-31"
     }
   ]
 }

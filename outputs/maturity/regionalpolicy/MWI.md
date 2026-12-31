@@ -8,4 +8,4 @@
 
 ***Also on file***. [Africa Accelerator for Digital Public Infrastructure (AA4DPI)](<https://www.undp.org/africa/press-releases/undps-aa4dpi-programme-deepens-south-south-cooperation-digital-public-infrastructure>); [ITU G5 framework](<https://researchictafrica.net/2026/05/04/how-do-we-move-the-crasa-summits-commitment-to-collaborative-regulation-from-intent-to-evidence-led-action/>); [Lilongwe and Mzuzu IXPs](<https://www.itu.int/en/ITU-T/Workshops-and-Seminars/2023/1004/Documents/Daud%20Elvin%20Suleman.pdf>); [Nacala-Liwonde Fibre Optic Cable](<https://www.itu.int/en/ITU-T/Workshops-and-Seminars/2023/1004/Documents/Daud%20Elvin%20Suleman.pdf>).
 
-***Not found***. No source found gives figures of use of the cheaper roaming. None records a decision of a joint body or a review of what an agreement has delivered.
+***Not found***. No source found shows that half or more of the digital measures the country has agreed in its region are in force there, on the regional body's own count or an independent review.

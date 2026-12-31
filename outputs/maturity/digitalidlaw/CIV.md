@@ -8,4 +8,4 @@
 
 ***Also on file***. [Registre national des personnes physiques (RNPP) / Numéro national d'identification (NNI)](<https://digitalmag.ci/identite-numerique-la-cote-divoire-pays-connecte-mais-pas-encore-pleinement-identifie/>); [MaPoste](<https://www.oneci.ci/actualites/1768657500>); [Biometric digital-ID (electronic smart card)](<https://www.ids.ac.uk/publications/biometric-digital-id-in-africa/>).
 
-***Not found***. No regulation or decree applying the law has been found from the last three years. Nor has any rule made under it that others must check identity against the system.
+***Not found***. No source found shows that the law has been applied repeatedly in the past three years, four or more cases or an official count, and one case at least recognises an identity issued by another African state.

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "maintenance",
-      "stage": "5",
+      "stage": "4",
       "operation": "national",
       "maintenance": "national",
       "ownership": "owned",
       "cap": "",
       "flags": "",
       "stage_sources": "MAR-004;MAR-005;MAR-002",
-      "gaps": "",
-      "note": "Stage 4c 2026-11-08: the national population register, which issues the identity number, runs on MOSIP in all 83 provinces (MAR-005), and a Moroccan university unit holds the contract to support and change its code (MAR-004). A later yes answers the earlier questions; the DGSN card system stays at operation only.",
-      "as_at": "2026-11-08"
+      "gaps": "No source found shows that all the main parts of the ID system in service (enrolment, matching, and card or credential) run on code the state owns or on open source.",
+      "note": "Stage 4c 2026-11-08: the national population register, which issues the identity number, runs on MOSIP in all 83 provinces (MAR-005), and a Moroccan university unit holds the contract to support and change its code (MAR-004). A later yes answers the earlier questions; the DGSN card system stays at operation only. On the stage 5 standard (R210) this is 4: Registry enrolment uses open-source MOSIP; biometric matching is from Idemia (2023) and cards are supplied by Idemia.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -8,4 +8,4 @@
 
 ***Also on file***. The Starlink pledge under the equity equivalent investment programmes, [named in a BusinessDay article](<https://businessday.ng/pro/article/starlink-poaches-premium-customers-while-offshore-profits-bypass-30bn-tax-base/>).
 
-***Not found***. Nothing: all four questions are answered.
+***Not found***. No audited figure found shows most of the 2025/26 allocation spent: the outlay reported includes a write-off of R567 million.

@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "routes",
-      "stage": "5",
+      "stage": "4",
       "routes": "independent",
       "access": "open",
       "cap": "",
       "flags": "",
       "stage_sources": "SEN-010;SEN-009;SEN-008",
-      "gaps": "",
-      "note": "Fact 2026-11-10: Phase 3 and Sonatel run a land route from Dakar to Lagos beside the cables landing in Dakar, so two routes share no landing station (SEN-010), and 2Africa at 180 Tbit/s lands at Sonatel's station (SEN-009). Onix's neutral facility at that station gives other operators wholesale access to the cables (SEN-008), so stage 5, as Angola and Namibia.",
-      "as_at": "2026-11-11"
+      "gaps": "No source found shows that two independent routes are in service, and half or more of the country's internet providers buy capacity on them on open-access or regulated wholesale terms.",
+      "note": "Fact 2026-11-10: Phase 3 and Sonatel run a land route from Dakar to Lagos beside the cables landing in Dakar, so two routes share no landing station (SEN-010), and 2Africa at 180 Tbit/s lands at Sonatel's station (SEN-009). Onix's neutral facility at that station gives other operators wholesale access to the cables (SEN-008), so stage 5, as Angola and Namibia. On the stage 5 standard (R210) this is 4: No count of providers buying capacity on open-access or regulated wholesale terms.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "BEN-008;BEN-002;BEN-003",
-      "gaps": "No source says land or property tax is assessed or paid through e-Foncier Bénin.",
+      "gaps": "No source found shows that the land system holds half or more of the country's registered parcels, and land tax, duty or rates are assessed or paid from it.",
       "note": "Sales are recorded in e-Foncier Bénin, and its implementer says in 2025 that it maps plot boundaries and links them to legal records, so stage 4. No tax link is held.",
       "as_at": "2026-11-12"
     }

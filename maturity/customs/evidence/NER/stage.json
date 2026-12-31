@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "customs",
-      "stage": "5",
+      "stage": "4",
       "system": "inservice",
       "window": "window",
       "exchange": "exchange",
       "cap": "",
       "flags": "",
       "stage_sources": "NER-013;NER-006",
-      "gaps": "",
-      "note": "Togo's revenue office reports 25,782 transit documents issued for Niger through SIGMAT, the ECOWAS transit system, from April 2019 to December 2023, so stage 5.",
-      "as_at": "2026-12-19"
+      "gaps": "No source found shows that half or more of import and export declarations or permits go through the single window.",
+      "note": "Togo's revenue office reports 25,782 transit documents issued for Niger through SIGMAT, the ECOWAS transit system, from April 2019 to December 2023, so stage 5. On the stage 5 standard (R210) this is 4: No share; the operator says customs has checked the single-window file number on each declaration since 16 July 2026.",
+      "as_at": "2026-12-31"
     }
   ]
 }

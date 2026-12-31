@@ -1,6 +1,6 @@
 # Education: education information system
 
-*As at 2026-11-02.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The AU Digital Education Strategy asks for education management information syst
 | 2 Under way | Yes to 1 |
 | 3 School census | Yes to 2 |
 | 4 Learner records | Yes to 3 |
-| 5 Linked | Yes to 4 |
+| 5 Mature | The system holds individual records for 90 per cent or more of the country's school pupils. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 4 |
-| 4 Operating | 5 |
+| 5 Mature | 1 |
+| 4 Operating | 8 |
 | 3 Established | 18 |
 | 2 Nascent | 21 |
 | 1 Absent | 0 |
@@ -30,33 +30,19 @@ The AU Digital Education Strategy asks for education management information syst
 
 ## Countries
 
-### Eswatini: 5 Mature
+### South Africa: 5 Mature
+
+South Africa's education information system held a record for each of 13.6 million learners in 2025; no link to the national ID has been found.
+
+- The Department says LURITS holds learner-level records for 13,596,869 learners in 2025, those without ID numbers captured under alternative unique identifiers ([source, 2025](https://pmg.org.za/committee-question/35150/)).
+- The Department of Basic Education's 2025/26 plan counts 13,527,283 learners in ordinary public and independent schools in 2024 (preliminary), taken from databases uploaded to LURITS and provincial data warehouses as of July 2024, with about 99.9% of functional ordinary schools uploaded ([source, 2024-07](https://www.education.gov.za/Portals/0/Documents/Reports/2025/2025.26%20DBE%20APP.pdf)).
+- DataFirst states the Department of Basic Education's LURITS holds unit-record data for each learner from Grade R to Grade 12 with national coverage, uploaded from SA-SAMS four times a year ([source, 2024](https://www.datafirst.uct.ac.za/dataportal/index.php/catalog/1065)).
+
+### Eswatini: 4 Operating
 
 Learner records were linked to the national ID or another government system in 2024.
 
 - The page subtitle says aggregate and individual EMIS data are connected to national identity ([source, 2024](https://education.dhis2.org/implementation/eswatini/)).
-
-### Morocco: 5 Mature
-
-Massar gives each pupil a digital identifier and draws on the civil status register, from 2024; how many pupils hold one is not known.
-
-- The ministry's circular to regional officials says Massar digitises each pupil's school file and gives each a digital identifier, ahead of a planned national unified learner register ([source, 2024-04-23](https://ar.hibapress.com/details-517593.html)).
-- The ministry's circular says Massar enrolment services can download data from the civil status register, using digital identity ([source, 2024-04-23](https://ar.hibapress.com/details-517593.html)).
-- Morocco's education ministry launched the 2025-2026 annual school census, running from 20 October to 20 November 2025, with updates to the Massar system as the main reference from which most statistical data come, per a ministry letter reported by Express TV ([source, 2025-10-20](https://fr.expresstv.ma/2025/10/le-ministere-de-leducation-nationale-lance-le-recensement-scolaire-annuel-pour-lannee-scolaire-2025-2026/)).
-
-### Tanzania: 5 Mature
-
-Tanzania publishes yearly education statistics, and its school information system keys learners by number and shares data with the exams council.
-
-- The National Bureau of Statistics' 2025 Statistical Abstract draws its school enrolment tables from PO-RALG's Basic Education Statistics in Tanzania (BEST) 2025, the annual education data publication ([source, 2025](https://www.nbs.go.tz/uploads/statistics/documents/en-1790933026-Statistical%20Abstract%202025.pdf)).
-- PO-RALG's privacy policy says SIS data is shared with education authorities such as NECTA and MOEST, and keys each student by a Personal Registration Number (PREM) ([source, 2025-07-14](https://sis.tamisemi.go.tz/privacy-policy)).
-- PO-RALG's School Information System privacy policy says learner data, keyed by each student's Personal Registration Number, is shared with NECTA, the examinations council, and the education ministry ([source, 2025-07-14](https://sis.tamisemi.go.tz/privacy-policy)).
-
-### Uganda: 5 Mature
-
-Learner records were linked to the national ID or another government system in 2026.
-
-- The brief says the DHIS2-Ed system was linked to the Ministry of Health's eIDSR platform for school-based surveillance indicators and collates examination data ([source, 2026-04](https://website.hispuganda.org/pdfs/PolicybriefPDHIS2EdTermlySchoolReportinUganda.pdf)).
 
 ### Gambia: 4 Operating
 
@@ -78,6 +64,14 @@ Malawi's EMIS produced the 2023/24 school census and tracks learners by number; 
 - The education ministry's Malawi Education Statistics Report 2023/24, an EMIS product of the 2023/24 Annual School Census, counts 5,420,159 primary pupils and 538,800 secondary students ([source, 2024](https://cms.nsomalawi.mw/api/download/400/ASC-Report-2024.pdf)).
 - The Unlocking Data Initiative policy brief says cohort tracking within the EMIS generates longitudinal learner-level data through Learner Identification Numbers assigned to pupils on entry to school, though the data has rarely been analysed since 2012 ([source, 2026-05](https://www.gpekix.org/sites/default/files/2026-07/Saddick%20et%20al.%20-%202026%20-%20From%20Data%20Collection%20to%20Data%20Use%20Strengthening%20decision-making%20at%20subnational%20levels%20in%20Malawi.pdf)).
 
+### Morocco: 4 Operating
+
+Massar gives each pupil a digital identifier and draws on the civil status register, from 2024; how many pupils hold one is not known.
+
+- The ministry's circular to regional officials says Massar digitises each pupil's school file and gives each a digital identifier, ahead of a planned national unified learner register ([source, 2024-04-23](https://ar.hibapress.com/details-517593.html)).
+- The ministry's circular says Massar enrolment services can download data from the civil status register, using digital identity ([source, 2024-04-23](https://ar.hibapress.com/details-517593.html)).
+- Morocco's education ministry launched the 2025-2026 annual school census, running from 20 October to 20 November 2025, with updates to the Massar system as the main reference from which most statistical data come, per a ministry letter reported by Express TV ([source, 2025-10-20](https://fr.expresstv.ma/2025/10/le-ministere-de-leducation-nationale-lance-le-recensement-scolaire-annuel-pour-lannee-scolaire-2025-2026/)).
+
 ### Rwanda: 4 Operating
 
 The education information system held a record for each learner in 2025; a link to the national ID is not on record.
@@ -85,11 +79,19 @@ The education information system held a record for each learner in 2025; a link 
 - The Harvard CAS field report says Rwanda's Ministry of Education runs the web-based SDMS, with which annual education statistics are now compiled in a fraction of the time ([source, 2025-06-23](https://africa.harvard.edu/studentresearch/ayoarowolo)).
 - The report says, from a headteacher, that every student is assigned a unique ID in the SDMS, which tracks enrolment and attendance per student, with school compliance up from 40% to 70-80% ([source, 2025-06-23](https://africa.harvard.edu/studentresearch/ayoarowolo)).
 
-### South Africa: 4 Operating
+### Tanzania: 4 Operating
 
-The education information system held a record for each learner in 2026; a link to the national ID is not on record.
+Tanzania publishes yearly education statistics, and its school information system keys learners by number and shares data with the exams council.
 
-- The Minister of Basic Education's written reply says the DBE's LURITS holds data at individual learner level with ID numbers, and that LURITS data for 2020 to 2025 covering about 10.3 million public-school learners in Grades 1-11 was linked across years ([source, 2026-01-07](https://pmg.org.za/committee-question/35453/)).
+- The National Bureau of Statistics' 2025 Statistical Abstract draws its school enrolment tables from PO-RALG's Basic Education Statistics in Tanzania (BEST) 2025, the annual education data publication ([source, 2025](https://www.nbs.go.tz/uploads/statistics/documents/en-1790933026-Statistical%20Abstract%202025.pdf)).
+- PO-RALG's privacy policy says SIS data is shared with education authorities such as NECTA and MOEST, and keys each student by a Personal Registration Number (PREM) ([source, 2025-07-14](https://sis.tamisemi.go.tz/privacy-policy)).
+- PO-RALG's School Information System privacy policy says learner data, keyed by each student's Personal Registration Number, is shared with NECTA, the examinations council, and the education ministry ([source, 2025-07-14](https://sis.tamisemi.go.tz/privacy-policy)).
+
+### Uganda: 4 Operating
+
+Learner records were linked to the national ID or another government system in 2026.
+
+- The brief says the DHIS2-Ed system was linked to the Ministry of Health's eIDSR platform for school-based surveillance indicators and collates examination data ([source, 2026-04](https://website.hispuganda.org/pdfs/PolicybriefPDHIS2EdTermlySchoolReportinUganda.pdf)).
 
 ### Angola: 3 Established
 

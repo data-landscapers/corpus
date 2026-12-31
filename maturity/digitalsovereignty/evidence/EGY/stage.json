@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "EGY-001;EGY-010",
-      "gaps": "No source found since October 2023 says a government contract with a foreign provider carries terms on data jurisdiction, portability, exit or source code.",
+      "gaps": "No source found shows that half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are hosted in the country, under terms that let the state move its data or change supplier.",
       "note": "Stage 4c 2026-11-10: the Government Data and Cloud Computing Center inaugurated in April 2024 analyses government data and serves government agencies (EGY-010), and the Cloud First Policy in force from August 2024 requires secret data to be hosted in Egypt (EGY-001), so stage 4. No contract carrying data terms is held, so not 5.",
       "as_at": "2026-11-28"
     }

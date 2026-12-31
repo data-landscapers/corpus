@@ -8,4 +8,4 @@
 
 ***Also on file***. [eAriary](<https://www.prnewswire.com/news-releases/ecurrency-cbdc-technology-in-madagascar-for-eariary-project-at-banky-foibeni-madagasikara-bfm-302597601.html>).
 
-***Not found***. Nothing on the four questions.
+***Not found***. No source found shows that the rule that opens payment infrastructure to providers that are not banks has been applied repeatedly in the past three years: four or more cases, or an official count.

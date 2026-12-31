@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "ZAF-004;ZAF-006",
-      "gaps": "No source found since October 2023 gives the results of an accessibility audit of public websites or digital services.",
+      "gaps": "No source found shows that an audit or survey finds half or more of public websites or digital services accessible to persons with disabilities.",
       "note": "Restaged by hand 2026-11-10 (housekeeping 57): CIPESA's 2025 legal analysis says the Electronic Communications Act requires accessible services for persons with disabilities (ZAF-006), and assistive devices reached 406 special schools in 2025 (ZAF-004).",
       "as_at": "2026-11-10"
     }

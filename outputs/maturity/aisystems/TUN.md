@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No count of users of AI computing later than September 2024 has been found.
+***Not found***. No source found shows that half or more of the country's public universities or research institutes use its national AI computing, models or datasets.

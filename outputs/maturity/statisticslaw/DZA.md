@@ -8,4 +8,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source found says the National Statistics Council met, or dates a rule, standard or penalty under the law, in the last three years.
+***Not found***. No source found shows that the law has been used repeatedly in the past three years by acts that make no rule: four or more dated appointments, meetings, standards, survey approvals or penalties under it, or an official count.

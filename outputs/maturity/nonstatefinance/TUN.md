@@ -10,4 +10,4 @@
 
 ***Also on file***. *None found.*
 
-***Not found***. No source found from 2024 on shows private investors paying into a state fund. Nor does one show a signed partnership in which a private partner puts a named amount into a public digital project.
+***Not found***. No source found shows that from 2024 on, 10 per cent or more of the finance for the country's public digital programmes came from private investors or its own capital market.

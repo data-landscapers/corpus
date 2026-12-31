@@ -1,17 +1,17 @@
 {
- "iso3": "GHA",
- "cells": [
-  {
-   "sub_indicator": "law",
-   "stage": "5",
-   "standing": "in-force",
-   "use": "regular",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "GHA-023;GHA-021",
-   "gaps": "Nothing further is asked of this indicator.",
-   "note": "Reassessed on GHA-022 to GHA-025: on 28 November 2026 the Communications Minister told Parliament the Cyber Security Authority has imposed 22 penalties under the Act, and an arrest in November 2026, a charge in March 2026 and a conviction in December 2025 add to them. An official count of cases is regular use, so 5.",
-   "as_at": "2026-12-12"
-  }
- ]
+  "iso3": "GHA",
+  "cells": [
+    {
+      "sub_indicator": "law",
+      "stage": "5",
+      "standing": "in-force",
+      "use": "regular",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "GHA-001;GHA-023;GHA-024;GHA-025;GHA-029",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): Act in force; official count of 22 penalties on unlicensed providers, plus separate sextortion and child abuse image arrests in 2026. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
+    }
+  ]
 }

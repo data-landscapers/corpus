@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "5",
+      "stage": "4",
       "standing": "in-force",
       "cover": "applied",
       "cap": "",
       "flags": "",
       "stage_sources": "MUS-003;MUS-004;MUS-001",
-      "gaps": "Nothing on the four questions.",
-      "note": "Rebuild 2026-10-31: The 2024 regulations made under the 1985 Act set a card with a digital seal and fingerprints (MUS-003, MUS-004), inside three years. Stage 5 holds.",
-      "as_at": "2026-10-31"
+      "gaps": "No source found shows that the law has been applied repeatedly in the past three years, four or more cases or an official count, and one case at least recognises an identity issued by another African state.",
+      "note": "Rebuild 2026-10-31: The 2024 regulations made under the 1985 Act set a card with a digital seal and fingerprints (MUS-003, MUS-004), inside three years. Stage 5 holds. On the stage 5 standard (R210) this is 4: An official count of cards exists, but nothing shows a case recognising an identity issued by another African state. Held.",
+      "as_at": "2026-12-31"
     }
   ]
 }

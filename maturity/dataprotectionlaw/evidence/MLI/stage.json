@@ -3,7 +3,7 @@
   "cells": [
     {
       "sub_indicator": "general",
-      "stage": "5",
+      "stage": "4",
       "authority": "constituted",
       "standing": "in-force",
       "regulations": "issued",
@@ -12,8 +12,9 @@
       "cap": "",
       "flags": "advancing",
       "stage_sources": "MLI-002;MLI-024;MLI-005;MLI-003",
-      "gaps": "MLI-016 reads the 2013 law as enacted with no commencement date; later rows (MLI-002, MLI-020, MLI-025) show it applied, so in-force stands. MLI-005 is a secondary summary of the 2025 annual report, not the report itself.",
-      "note": "Law 2013-015 is in force, Decree 2024-0300 (fees under the law) is in force, and MLI-005 counts fines and complaints handled for January-December 2025, inside 24 months of the as-at, with a constituted APDP. I read MLI-012 (formal notices) as activity, not a count of settled decisions, though the row carries reported; it does not change the stage."
+      "gaps": "No source found shows that the law has been applied repeatedly in the past two years: four or more dated decisions, sanctions or judgments, or an official count of them.",
+      "note": "Law 2013-015 is in force, Decree 2024-0300 (fees under the law) is in force, and MLI-005 counts fines and complaints handled for January-December 2025, inside 24 months of the as-at, with a constituted APDP. I read MLI-012 (formal notices) as activity, not a count of settled decisions, though the row carries reported; it does not change the stage. On the stage 5 standard (R210) this is 4: The authority's 2025 count of 989 formal notices is held only as the press reports it; the official report is not held.",
+      "as_at": "2026-12-31"
     }
   ]
 }

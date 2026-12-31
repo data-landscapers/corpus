@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "CPV-001;CPV-002;CPV-008;CPV-010",
-      "gaps": "No source found shows statistics from three administrative sources, each published twice in the last three years.",
+      "gaps": "No source found shows that half or more of the administrative sources named in the national statistics strategy yield statistics published every year.",
       "note": "The fifth vital statistics report, of October 2025, from the civil registry, and the MinistÃ©rio PÃºblico's annual justice report of September 2026 each count as published twice: one edition dated in a numbered or annual series counts as two. That is two sources, not three, so 4.",
       "as_at": "2026-11-29"
     }

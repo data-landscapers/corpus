@@ -8,4 +8,4 @@
 
 ***Also on file***. [Mauritius National Identity Card (MNIC 3.0) / Mauritius National Identity Scheme](<https://mnis.govmu.org/>). [MauPass](<https://mnis.govmu.org/>). [MauSign](<https://mnis.govmu.org/>). [Mobile ID](<https://mnis.govmu.org/>). [MNIC 3.0 new identity card and MNIC System](<https://paps.mnis.govmu.org/wp-content/uploads/2025/05/29_The-National-IC-Reg-2024-.pdf>).
 
-***Not found***. Nothing on the four questions.
+***Not found***. No source found shows that the law has been applied repeatedly in the past three years, four or more cases or an official count, and one case at least recognises an identity issued by another African state.

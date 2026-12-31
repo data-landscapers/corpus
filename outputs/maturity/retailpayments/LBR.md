@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source found shows money moving between wallets and bank accounts through one switch in service. The national switch is due to launch in January 2027.
+***Not found***. No source found shows half or more of the banks and wallet providers connected to one switch, or half or more of adults, wallets or digital payments using it.

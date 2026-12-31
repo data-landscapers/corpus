@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source found since November 2023 says judgments or case status are open to the public online.
+***Not found***. No source found shows that half or more of the country's courts, or of the year's new cases, are handled in the electronic case system.

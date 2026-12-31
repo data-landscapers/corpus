@@ -1,6 +1,6 @@
 # Cross-border data transfers: rule on sending data abroad
 
-*As at 2026-12-02.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The African Union's Convention on Cyber Security and Personal Data Protection (t
 | 2 Preparing | Protected but closed: a transfer rule is being written; or one is in force but every transfer needs the authority's permission, or it names no route that goes without permission, or a rule keeping personal data in general at home stands beside it |
 | 3 Establishing | Protected and open: yes to 1 and 2 |
 | 4 Operating | Workable: yes to 1 and 2, shown by their own evidence, and yes to 3 |
-| 5 Mature | Open to Africa: yes to all four, each shown by its own evidence |
+| 5 Mature | Official figures or four or more cases show data moving to African states with a data protection law, with no case-by-case permit. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 1 |
-| 4 Operating | 1 |
+| 5 Mature | 0 |
+| 4 Operating | 2 |
 | 3 Established | 14 |
 | 2 Nascent | 25 |
 | 1 Absent | 2 |
@@ -30,7 +30,7 @@ The African Union's Convention on Cyber Security and Personal Data Protection (t
 
 ## Countries
 
-### Mauritania: 5 Mature
+### Mauritania: 4 Operating
 
 Mauritania bars transfers abroad without sufficient protection, publishes a list of adequate countries since July 2025, and ratified the Malabo Convention in 2023.
 

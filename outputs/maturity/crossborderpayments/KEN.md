@@ -10,4 +10,4 @@
 
 ***Also on file***. [Pesalink](<https://tech-ish.com/2026/09/17/papss-payments-grew-1000-in-a-year-and-kenya-is-now-on-the-network/>).
 
-***Not found***. No source found since October 2023 gives a figure for cross-border digital payments.
+***Not found***. No source found shows that half or more of the country's banks send payments through a system linking African states, and a year's volume or value is published.

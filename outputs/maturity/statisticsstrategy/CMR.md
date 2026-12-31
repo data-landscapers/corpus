@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source found reports an evaluation of SNDS30 completed in the last three years.
+***Not found***. No source found shows that an evaluation or official report shows half or more of the strategy's actions or targets carried out.

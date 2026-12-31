@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "electoral",
-      "stage": "5",
+      "stage": "4",
       "roll": "inservice",
       "checked": "open",
       "linked": "linked",
       "cap": "",
       "flags": "",
       "stage_sources": "TZA-003;TZA-007;TZA-001",
-      "gaps": "INEC denied on 23 August 2025 any integration with other systems for electoral purposes (TZA-009), against its own statements of March 2025 (TZA-003, TZA-009) and the NIN check on online corrections (TZA-007).",
-      "note": "Stage 4c 2026-11-08: INEC's head of ICT said in March 2025 that registration draws on the NIDA database, and INEC denied integration in August 2025; the rung asks only that a source in the window says the roll is checked against the ID register, which TZA-003 and TZA-007 do, so it stays 5 with the denial in gaps.",
-      "as_at": "2026-11-08"
+      "gaps": "No source found shows that the voters' roll holds 90 per cent or more of the people of voting age.",
+      "note": "Stage 4c 2026-11-08: INEC's head of ICT said in March 2025 that registration draws on the NIDA database, and INEC denied integration in August 2025; the rung asks only that a source in the window says the roll is checked against the ID register, which TZA-003 and TZA-007 do, so it stays 5 with the denial in gaps. On the stage 5 standard (R210) this is 4: 37.6 million voters exceeds the adult population; denominator worked by the searcher and the roll's growth is disputed.",
+      "as_at": "2026-12-31"
     }
   ]
 }

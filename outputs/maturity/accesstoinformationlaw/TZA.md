@@ -8,4 +8,4 @@
 
 ***Also on file***. [Online Content Regulations 2020 (amended 2022 and 2025)](<https://www.thecitizen.co.tz/tanzania/news/national/tcra-suspends-jamiiforums-licence-over-misleading-insulting-content--5183050>).
 
-***Not found***. No source found dates a decision, order or penalty on a request, or published figures of requests, in the last three years.
+***Not found***. No source found gives four or more dated decisions under the law in the past three years, or an official count of requests or complaints decided.

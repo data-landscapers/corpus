@@ -6,8 +6,8 @@
 
 **Linked.** [MISAU's interoperability page says SIS-MA exchanges data with the medicines logistics platform of CMAM](<https://web.archive.org/web/20260508081010/https://sisma.misau.gov.mz/interoperability.html>). [It also exchanges data with the Ministry of Justice's SIRCEV death-certificate system](<https://web.archive.org/web/20260508081010/https://sisma.misau.gov.mz/interoperability.html>).
 
-**Reporting rate published.** No source found since October 2023 gives the system's reporting completeness or timeliness. The nearest fact: [in August 2026 MISAU said SIS-MA exchanges data with the CMAM logistics platform and the SIRCEV death-certificate system](<https://web.archive.org/web/20260508081010/https://sisma.misau.gov.mz/interoperability.html>).
+**Reporting rate published.** [Countdown to 2030 puts national facility reporting in DHIS2 at 95% of expected monthly reports in 2024, up from 93% in 2023, averaged across four services](<https://countdown2030.org/wp-content/uploads/2026/04/Mozambique-Countdown-to-2030-Country-Annual-Meeting-Report.pdf>). [In 2024, 85% of districts reached 90% completeness or better](<https://countdown2030.org/wp-content/uploads/2026/04/Mozambique-Countdown-to-2030-Country-Annual-Meeting-Report.pdf>). [A Global Fund audit gives 95% completeness and 94% timeliness by the end of 2023, with data quality at districts and facilities below the 80% WHO benchmark](<https://www.theglobalfund.org/media/s3rmvrpb/oig_gf-oig-25-001_report_en.pdf>).
 
 ***Also on file***. [Ferramenta Central](<https://web.archive.org/web/20260508081010/https://sisma.misau.gov.mz/interoperability.html>); [SIRCEV](<https://web.archive.org/web/20260508081010/https://sisma.misau.gov.mz/interoperability.html>).
 
-***Not found***. No source found since October 2023 gives the system's reporting completeness or timeliness.
+***Not found***. Nothing further on the current question.

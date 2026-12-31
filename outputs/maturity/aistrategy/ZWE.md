@@ -8,4 +8,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. Nothing on the four questions.
+***Not found***. No official or independent report found shows half or more of the strategy's actions carried out.

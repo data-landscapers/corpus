@@ -10,4 +10,4 @@
 
 ***Also on file***. [CNECI civil registration and identification databases](<https://blogs.worldbank.org/en/nasikiliza/legal-identity-all-what-can-madagascar-learn-namibia>).
 
-***Not found***. Sources differ on the count at launch: five bodies in one report, 14 institutions in another.
+***Not found***. No source found shows that half or more of ministries and agencies exchange data through the platform in routine use.

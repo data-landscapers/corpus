@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "5",
+      "stage": "4",
       "standing": "in-force",
       "reach": "connect",
       "cap": "",
       "flags": "",
       "stage_sources": "COD-001;COD-003;COD-002",
-      "gaps": "",
-      "note": "Restaged by hand 2026-11-11 (housekeeping 57): the central bank's payment-system map lists approved e-money issuers and other non-bank providers at end-2023 (COD-003, the centralbank study's source); with the 2018 law and Instruction 58 binding providers to the national switch, every step is met.",
-      "as_at": "2026-11-11"
+      "gaps": "No source found shows that the rule that opens payment infrastructure to providers that are not banks has been applied repeatedly in the past three years: four or more cases, or an official count.",
+      "note": "Restaged by hand 2026-11-11 (housekeeping 57): the central bank's payment-system map lists approved e-money issuers and other non-bank providers at end-2023 (COD-003, the centralbank study's source); with the 2018 law and Instruction 58 binding providers to the national switch, every step is met. On the stage 5 standard (R210) this is 4: Wave only new e-money institution; BCC lists 31 approved aggregators (end 2023, undated approvals), so no count of four cases in three years is established.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -8,4 +8,4 @@
 
 ***Also on file***. [FasoSign](<https://libreinfo.net/burkina-ladministration-publique-entre-dans-lere-de-la-signature-electronique-avec-fasosign/>).
 
-***Not found***. The implementing decrees are not named. No accreditation, licence or penalty under the law in the last three years has been found.
+***Not found***. No source found shows that the law has been applied repeatedly in the past three years: four or more providers of electronic signatures or online sellers licensed or registered under it, orders or penalties, or an official count.

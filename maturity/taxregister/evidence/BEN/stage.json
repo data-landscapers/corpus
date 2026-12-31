@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "taxpayers",
-      "stage": "5",
+      "stage": "4",
       "register": "inservice",
       "shared": "shared",
       "nationalid": "linked",
       "cap": "",
       "flags": "",
       "stage_sources": "BEN-004;BEN-011;BEN-005",
-      "gaps": "Older tax numbers are still being matched to the personal number: 439,333 of 1,077,679 in October 2023. No source found says customs uses the IFU.",
-      "note": "The IFU is issued online (2025), obtained as part of registering a business on monentreprise.bj (January 2025 press account, with the 2020 guide) and drawn from the applicant's ANIP identity record (2025). Every rung is shown.",
-      "as_at": "2026-12-29"
+      "gaps": "No source found shows that half or more of active taxpayer numbers are the national ID number or have been checked against it.",
+      "note": "The IFU is issued online (2025), obtained as part of registering a business on monentreprise.bj (January 2025 press account, with the 2020 guide) and drawn from the applicant's ANIP identity record (2025). Every rung is shown. On the stage 5 standard (R210) this is 4: Share is of registered taxpayers, not active ones, and is a programme baseline.",
+      "as_at": "2026-12-31"
     }
   ]
 }

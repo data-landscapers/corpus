@@ -69,9 +69,9 @@
     "Titles are being digitised or a digital cadastre or land information system is under way in some areas.",
     "A digital title register, cadastre or land information system is in service for part of the country.",
     "The digital land register is in service nationally or in all land offices.",
-    "Land searches, title applications or transfers can be made online."
+    "Half or more of the country's land parcels are in the digital register."
    ],
-   "criteria_of": "3ec0ba39c567"
+   "criteria_of": "97086b7578bd"
   }
  ],
  "classes": [
@@ -127,7 +127,7 @@
   "counter": "first",
   "sub": "land",
   "gaps": {
-   "4": "No source found since October 2023 says land can be searched or registered online.",
+   "4": "No source found shows that half or more of the country's land parcels are in the digital register.",
    "3": "No source found since October 2023 says the digital land register covers the whole country.",
    "2": "No source found since October 2023 says: is a digital land register in service.",
    "1": "No source found since October 2023 says: is digital land registration under way.",

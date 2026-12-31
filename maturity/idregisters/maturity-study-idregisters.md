@@ -43,7 +43,7 @@ Asked in order. Each is answered with a date and a link.
 | 2 Under way | Yes to 1 |
 | 3 One register | Yes to 2 |
 | 4 Main registers | Yes to 3 |
-| 5 Matching reported | Yes to 4 |
+| 5 Mature | Three or more of the five registers have each had half or more of their records checked against the ID. *(R210)* |
 
 **A later yes no longer answers the earlier ones** *(Bill, 2026-10-23; method §3.3 switched off here, `study.json` → `"later_yes": false`)*: a stage needs every lower rung shown by its own evidence, and a cell whose evidence stops short takes the rung it reaches. Question 2 still answers question 1: a register keyed on the number was under way first, and the two are one aspect. `study.json` holds this as three aspects: `register` (`inservice`, `underway`, `none`) for stage 1 and questions 1 and 2, `several` (`several`) for 3 and `matching` (`reported`) for 4.
 

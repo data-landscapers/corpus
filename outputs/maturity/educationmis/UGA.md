@@ -10,4 +10,4 @@
 
 ***Also on file***. [UNEB system](<https://www.thekampalareport.com/latest/community/2026060963856/concerns-grow-as-private-firm-retains-control-of-critical-education-data-system.html>); [eIDSR](<https://website.hispuganda.org/pdfs/PolicybriefPDHIS2EdTermlySchoolReportinUganda.pdf>); [UNEB portal](<https://website.hispuganda.org/pdfs/PolicybriefPDHIS2EdTermlySchoolReportinUganda.pdf>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that the system holds individual records for 90 per cent or more of the country's school pupils.

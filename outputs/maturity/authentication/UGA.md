@@ -10,4 +10,4 @@
 
 ***Also on file***. [SIM registration](<https://www.independent.co.ug/new-id-rollout-hits-qr-code-verification-hurdle/>). [Bank customer verification](<https://www.independent.co.ug/new-id-rollout-hits-qr-code-verification-hurdle/>). [National ID QR-code verification](<https://www.independent.co.ug/new-id-rollout-hits-qr-code-verification-hurdle/>). [URA taxpayer register linked to the National ID (NIN)](<https://ntv.co.ug/news/national-news/government-launches-integration-of-national-id-tax-identification-systems>). [National ID (NIRA)](<https://ntv.co.ug/news/national-news/government-launches-integration-of-national-id-tax-identification-systems>). [SIM registration (MTN Uganda) against NIRA data-exchange module](<https://businessfocus.co.ug/nira-on-spot-as-new-national-ids-fail-to-work-for-sim-registration-banks-and-driving-permits/>).
 
-***Not found***. The UgPass subscriber figures are NITA-U's own.
+***Not found***. No source found shows that half or more of the government's online services check the user through the national authentication service.

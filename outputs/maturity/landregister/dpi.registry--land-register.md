@@ -1,6 +1,6 @@
 # Land register: land register
 
-*As at 2026-11-11.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The AU Framework and Guidelines on Land Policy asks for land rights, customary t
 | 2 Under way | Yes to 1 |
 | 3 In service | Yes to 2 |
 | 4 Nationwide | Yes to 3 |
-| 5 Online | Yes to 4 |
+| 5 Mature | Half or more of the country's land parcels are in the digital register. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 4 |
-| 4 Operating | 2 |
+| 5 Mature | 1 |
+| 4 Operating | 5 |
 | 3 Established | 28 |
 | 2 Nascent | 12 |
 | 1 Absent | 1 |
@@ -30,36 +30,21 @@ The AU Framework and Guidelines on Land Policy asks for land rights, customary t
 
 ## Countries
 
-### Algeria: 5 Mature
+### Rwanda: 5 Mature
+
+Land searches or registrations could be made online in 2026.
+
+- A National Land Authority presentation published by UN-GGIM reports 11 million parcels registered, 10.4 million certificates issued and 92% coverage from the nationwide registration programme of 2009-2013, and lists LAIS as the national registry system with a spatial database; it does not say what the 92% is a share of ([source, 2026-01-28](https://www.un.org/globalgeospatial/sites/default/files/2026-04/rwanda_land_administration_case_study_unggkic.pdf)).
+- The Ministry of Environment says systematic land registration demarcated more than 10.4 million parcels and issued 8.8 million land titles, and that today every land record is kept in a digital registry ([source, 2026](https://web.archive.org/web/20250808233757/http://www.environment.gov.rw/news-detail/rwanda-launched-electronic-land-registration-certificate-system/)).
+- House in Rwanda quotes a National Land Authority official saying Rwanda converted over 10 million paper land titles to digital format in 2023 and more than 866,000 electronic titles have been downloaded ([source, 2023](https://www.houseinrwanda.com/news/digital-land-titles-are-changing-land-ownership-and-verification-rwanda)).
+
+### Algeria: 4 Operating
 
 Land searches or registrations could be made online in 2025.
 
 - The director general says all national cadastral plans and the land conservation archives are digitised, with over 27 million documents in a database and over 14 million properties digitised ([source, 2025-03-11](https://www.lnr-dz.com/2025/03/11/un-livret-foncier-electronique-sous-forme-de-carte-electronique-en-2025/)).
 - The director general says the database covers 217 land conservations across the country ([source, 2025-03-11](https://www.lnr-dz.com/2025/03/11/un-livret-foncier-electronique-sous-forme-de-carte-electronique-en-2025/)).
 - The director general says the Fada El Djazair portal, launched May 2024, gives access to cadastral and land information and offers over 6,500 electronic services, plus electronic payment of land service fees ([source, 2025-03-11](https://www.lnr-dz.com/2025/03/11/un-livret-foncier-electronique-sous-forme-de-carte-electronique-en-2025/)).
-
-### Morocco: 5 Mature
-
-Land searches or registrations could be made online in 2024.
-
-- ANCFCC states its digital cadastral maps cover the entire national territory ([source, 2026](https://www.ancfcc.gov.ma/pr%C3%A9sentation/chiffres-cl%C3%A9s)).
-- Notaries consult land documents online through a dedicated space on the ANCFCC electronic platform, for a fee ([source, 2024-01-15](https://medias24.com/2024/01/17/documents-fonciers-la-consultation-en-ligne-desormais-ouverte-aux-notaires/)).
-
-### Rwanda: 5 Mature
-
-Land searches or registrations could be made online in 2026.
-
-- The Ministry of Environment says that today every land record is kept in a digital registry, and that the e-Title system issues digital land titles ([source, 2026](https://web.archive.org/web/20250808233757/http://www.environment.gov.rw/news-detail/rwanda-launched-electronic-land-registration-certificate-system/)).
-- The Ministry of Environment says the nationwide land tenure regularisation of 2009-2013 digitised parcels and that today every land record is kept in a digital registry ([source, 2026](https://web.archive.org/web/20250808233757/http://www.environment.gov.rw/news-detail/rwanda-launched-electronic-land-registration-certificate-system/)).
-- The Ministry of Environment says land transactions that need no notary are now fully online via Irembo and e-Titles can be downloaded at landinformation.lands.rw ([source, 2026](https://web.archive.org/web/20250808233757/http://www.environment.gov.rw/news-detail/rwanda-launched-electronic-land-registration-certificate-system/)).
-
-### Tunisia: 5 Mature
-
-Land searches or registrations could be made online in 2025.
-
-- The Minister of State Domains says the ONPF has finished installing its comprehensive IT system and extended it to all its regional offices ([source, 2025-05-23](http://www.domainetat.tn/?p=14628)).
-- The Minister says the ONPF's IT system has been generalised to all its regional administrations ([source, 2025-05-23](http://www.domainetat.tn/?p=14628)).
-- The Minister says ONPF publicity services are now delivered online, including certificates of ownership, co-ownership, non-ownership and registration, via the updated cpf.gov.tn site ([source, 2025-05-23](http://www.domainetat.tn/?p=14628)).
 
 ### Angola: 4 Operating
 
@@ -74,6 +59,21 @@ Land boards across the country processed titles on a digital land information sy
 
 - Botswana Daily News reports Land Board officers across the country can now process Secure Land Title transactions electronically through the web-based Land Information System, as the Assistant Minister told Parliament on 18 August 2026 ([source, 2026-08-18](https://dailynews.gov.bw/news-detail/92827)).
 - The Assistant Minister of Lands said Land Board officers across the country can process Secure Land Title transactions through the web-based LIS, while only the Gaborone registry can print the deeds ([source, 2026-08-18](https://dailynews.gov.bw/news-detail/92827)).
+
+### Morocco: 4 Operating
+
+Land searches or registrations could be made online in 2024.
+
+- ANCFCC states its digital cadastral maps cover the entire national territory ([source, 2026](https://www.ancfcc.gov.ma/pr%C3%A9sentation/chiffres-cl%C3%A9s)).
+- Notaries consult land documents online through a dedicated space on the ANCFCC electronic platform, for a fee ([source, 2024-01-15](https://medias24.com/2024/01/17/documents-fonciers-la-consultation-en-ligne-desormais-ouverte-aux-notaires/)).
+
+### Tunisia: 4 Operating
+
+Land searches or registrations could be made online in 2025.
+
+- The Minister of State Domains says the ONPF has finished installing its comprehensive IT system and extended it to all its regional offices ([source, 2025-05-23](http://www.domainetat.tn/?p=14628)).
+- The Minister says the ONPF's IT system has been generalised to all its regional administrations ([source, 2025-05-23](http://www.domainetat.tn/?p=14628)).
+- The Minister says ONPF publicity services are now delivered online, including certificates of ownership, co-ownership, non-ownership and registration, via the updated cpf.gov.tn site ([source, 2025-05-23](http://www.domainetat.tn/?p=14628)).
 
 ### Benin: 3 Established
 

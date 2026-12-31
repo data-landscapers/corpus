@@ -56,9 +56,9 @@
     "The education ministry procured, piloted or is building an education management information system.",
     "The ministry collected or published an annual school census or education statistics through its education information system.",
     "The system holds individual learner records with a unique learner number, in service for schools across the country.",
-    "Learner records are linked to the national ID or birth registration number, or exchange data with another government system."
+    "The system holds individual records for 90 per cent or more of the country's school pupils."
    ],
-   "criteria_of": "ab3d1cffd21a"
+   "criteria_of": "a957231ddfc8"
   }
  ],
  "classes": [
@@ -114,7 +114,7 @@
   "counter": "first",
   "sub": "emis",
   "gaps": {
-   "4": "No source found since October 2023 says learner records are linked to the national ID or another government system.",
+   "4": "No source found shows that the system holds individual records for 90 per cent or more of the country's school pupils.",
    "3": "No source found since October 2023 says the system holds a record for each learner.",
    "2": "No source found since October 2023 says: is the school census run through it.",
    "1": "No source found since October 2023 says: is an education information system under way.",

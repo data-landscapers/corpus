@@ -12,4 +12,4 @@
 
 ***Also on file***. [PRODAP](<https://techreviewafrica.com/news/7505/senegal-numerique-kfw-review-progress-on-prodap-digital-programme>); [Unified State Personnel File](<https://web.archive.org/web/20250916033341/https://www.senegalnumeriquesa.sn/en/projets/smart-s%C3%A9n%C3%A9gal>); [SenGec](<https://web.archive.org/web/20240420132629/https://senegalnumeriquesa.sn/actualites/l%E2%80%99ams-et-s%C3%A9n%C3%A9gal-num%C3%A9rique-veulent-acc%C3%A9l%C3%A9rer-l%E2%80%99informatisation-des-mairies-0>); [Diamniadio National Datacenter](<https://web.archive.org/web/20240420132629/https://senegalnumeriquesa.sn/actualites/l%E2%80%99ams-et-s%C3%A9n%C3%A9gal-num%C3%A9rique-veulent-acc%C3%A9l%C3%A9rer-l%E2%80%99informatisation-des-mairies-0>); [PSSIS](<https://www.adie.sn/expertise/s%C3%A9curit%C3%A9>); [Messagerie gouvernementale](<https://www.adie.sn/expertise/s%C3%A9curit%C3%A9>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are built, run or maintained by the government's own staff.

@@ -1,18 +1,19 @@
 {
- "iso3": "TZA",
- "cells": [
-  {
-   "sub_indicator": "system",
-   "stage": "5",
-   "law": "in-force",
-   "treaty": "none",
-   "authority": "appointed",
-   "practice": "ruling",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "TZA-024;TZA-017;TZA-036;TZA-002;TZA-003",
-   "gaps": "Nothing on the four questions.",
-   "note": "Counted from the four questions by study-ladder-dataprotectionreadiness.py."
-  }
- ]
+  "iso3": "TZA",
+  "cells": [
+    {
+      "sub_indicator": "system",
+      "stage": "4",
+      "law": "in-force",
+      "treaty": "none",
+      "authority": "appointed",
+      "practice": "ruling",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "TZA-024;TZA-017;TZA-036;TZA-002;TZA-003",
+      "gaps": "No source found shows that half or more of the organisations the law requires to register or notify have done so, on the authority's own count.",
+      "note": "Counted from the four questions by study-ladder-dataprotectionreadiness.py. On the stage 5 standard (R210) this is 4: 16,063 organisations registered; the authority gives no number required to register.",
+      "as_at": "2026-12-31"
+    }
+  ]
 }

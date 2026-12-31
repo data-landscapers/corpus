@@ -10,4 +10,4 @@
 
 ***Also on file***. [Enhanced Grievance and Case Management (EGCM)](<https://web.archive.org/web/20260508084001/https://socialprotection.go.ke/sites/default/files/Downloads/Final-Enhanced%20Grievance%20and%20Case%20Management%20Operations%20Guidelines%20-17.11.2025%20-%20cleared%20%26%20clean%20Copy%20(1).pdf>); [Single Registry](<https://web.archive.org/web/20260508084001/https://socialprotection.go.ke/sites/default/files/Downloads/Final-Enhanced%20Grievance%20and%20Case%20Management%20Operations%20Guidelines%20-17.11.2025%20-%20cleared%20%26%20clean%20Copy%20(1).pdf>); [Enhanced Single Registry](<https://web.archive.org/web/20260508095132/https://socialprotection.go.ke/sites/default/files/Downloads/ESMP%20Template-August%202025%20(3).pdf>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that one information system serves half or more of the country's social programmes.

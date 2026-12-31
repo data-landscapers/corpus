@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "TGO-004;TGO-005;TGO-012",
-      "gaps": "No source found says a mobile ID, ID wallet or signed credential is in service; OTP login by ID number is not one. The 2025 GovTech survey's yes to remote authentication names no credential.",
+      "gaps": "No source found shows that half or more of the government's online services check the user through the national authentication service.",
       "note": "Kept at 4 (housekeeping 281): the government's 2025 GovTech yes to remote authentication (I-26.1) links ANID's e-ID page and names no credential. The remote method on file is OTP login on the ID number (TGO-004, TGO-011), already counted as use across services, so the survey adds a source at 4.",
       "as_at": "2026-12-18"
     }

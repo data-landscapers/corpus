@@ -90,9 +90,9 @@
     "A mobile money or e-money service is licensed or piloted, with none yet in service.",
     "A mobile money or e-money service is in service.",
     "Payments between different mobile money providers, or between wallets and banks, are in service.",
-    "One switch in service moves money between mobile money or e-money wallets and bank accounts: a national switch, or a regional one that the country's banks and wallet providers are on. A switch for cards or banks alone, one with no wallet provider or no bank yet connected, or two or more of which none serves every service, does not count."
+    "Half or more of the country's banks and wallet providers are connected to one switch that moves money between wallets and bank accounts, or half or more of its adults, wallets or digital payments use it."
    ],
-   "criteria_of": "433c7e583d15"
+   "criteria_of": "f186c2d096b9"
   }
  ],
  "classes": [
@@ -148,7 +148,7 @@
   "counter": "first",
   "sub": "retail",
   "gaps": {
-   "4": "No source found since October 2023 says a national switch connects wallets and bank accounts.",
+   "4": "No source found shows that half or more of the country's banks and wallet providers are connected to one switch that moves money between wallets and bank accounts, or half or more of its adults, wallets or digital payments use it.",
    "3": "No source found since October 2023 says payments between providers, or between wallets and banks, are in service.",
    "2": "No source found since October 2023 says: are people paying by mobile money or e-money.",
    "1": "No source found since October 2023 says: is a mobile money service starting.",

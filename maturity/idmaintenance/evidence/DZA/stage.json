@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "maintenance",
-      "stage": "5",
+      "stage": "4",
       "operation": "national",
       "maintenance": "national",
       "ownership": "owned",
       "cap": "",
       "flags": "",
       "stage_sources": "DZA-003;DZA-001",
-      "gaps": "",
-      "note": "The Interior Ministry says Algerian engineers developed the central ID systems and its own engineers administer them. That answers all four questions.",
-      "as_at": "2026-11-07"
+      "gaps": "No source found shows that all the main parts of the ID system in service (enrolment, matching, and card or credential) run on code the state owns or on open source.",
+      "note": "The Interior Ministry says Algerian engineers developed the central ID systems and its own engineers administer them. That answers all four questions. On the stage 5 standard (R210) this is 4: Held: collection and central processing developed by Algerian engineers, ministry acts as integrator; ownership of the fingerprint matching and card software is not stated.",
+      "as_at": "2026-12-31"
     }
   ]
 }

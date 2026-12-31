@@ -261,3 +261,12 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-19,ZAF,dpi.mis--customs,fact,3,3,ZAF-007,The revenue service describes its own Single Window Portal; the National Single Window was still being phased in in September 2026.
 2026-12-19,BEN,dpi.mis--customs,fact,4,5,BEN-025;BEN-018,"Togo's revenue office reports 8,269 transit documents issued for Benin through the ECOWAS transit system, SIGMAT, from April 2019 to December 2023."
 2026-12-19,GHA,dpi.mis--customs,fact,5,5,GHA-010;GHA-003;GHA-011,"Togo's revenue office reports 1,373 transit documents issued for Ghana through SIGMAT from April 2019 to December 2023."
+2026-12-31,BEN,dpi.mis--customs,ladder,5,4,BEN-025;BEN-018,Stage 5 standard (R210): Single window in service; no share of declarations or permits stated.
+2026-12-31,BFA,dpi.mis--customs,ladder,5,4,BFA-012;BFA-008,Stage 5 standard (R210): Documents and declarations are different units and years; no share stated.
+2026-12-31,CIV,dpi.mis--customs,ladder,5,4,CIV-011;CIV-018,Stage 5 standard (R210): operator's own statement of March 2022; no independent count of declarations.
+2026-12-31,GHA,dpi.mis--customs,ladder,5,4,GHA-010;GHA-003;GHA-011,Stage 5 standard (R210): a readiness score is not a share of declarations.
+2026-12-31,KEN,dpi.mis--customs,ladder,5,4,KEN-005;KEN-013,"Stage 5 standard (R210): 90% is automation of permit processes, not a share of declarations or permits; 1,386,072 permits processed in 2024/25 (held)."
+2026-12-31,MAR,dpi.mis--customs,ladder,4,5,MAR-006;MAR-016;MAR-017;MAR-010;MAR-015,"Stage 5 standard (R210): The single window processed 191,388 declarations in June 2026, against just over two million a year on the customs administration's count; customs says 90% of catalogued documents pass through it."
+2026-12-31,NER,dpi.mis--customs,ladder,5,4,NER-013;NER-006,Stage 5 standard (R210): No share; the operator says customs has checked the single-window file number on each declaration since 16 July 2026.
+2026-12-31,TGO,dpi.mis--customs,ladder,5,4,TGO-013;TGO-008,"Stage 5 standard (R210): no count of declarations is stated, and the source is of 2022."
+2026-12-31,UGA,dpi.mis--customs,ladder,5,4,UGA-006;UGA-010,Stage 5 standard (R210): No share of declarations or permits. A 2022 donor evaluation says all trade transactions go through the single window while only 10 of 20 agencies were interfaced.

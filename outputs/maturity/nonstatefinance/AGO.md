@@ -10,4 +10,4 @@
 
 ***Also on file***. The [Angola Digital Acceleration Project (PADA)](<https://www.worldbank.org/en/news/factsheet/2024/06/27/inclusive-digitalization-in-eastern-and-southern-africa-program-afe-angola>) is on file, run by the Instituto de Modernização Administrativa. So is [Unitel](<https://itweb.africa/article/unitel-opens-angola-share-offering/dgp45MaB8JaqX9l8>), whose share offering opened in July 2026. [Anda](<https://www.africaprivateequitynews.com/p/proparco-invests-in-angolas-anda>), a mobility and fintech app with drive-to-own vehicle financing, is also on file.
 
-***Not found***. No source found says the government signed a partnership or concession that brought private money into a public digital project.
+***Not found***. No source found shows that from 2024 on, 10 per cent or more of the finance for the country's public digital programmes came from private investors or its own capital market.

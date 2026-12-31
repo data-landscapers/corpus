@@ -8,4 +8,4 @@
 
 ***Also on file***. [Système national d'interopérabilité](<https://www.joradp.dz/FTP/JO-FRANCAIS/2025/F2025087.pdf>).
 
-***Not found***. No source found gives the date or text of the decision issuing the two references. None says how many ministries have classified their data.
+***Not found***. No source found shows that half or more of ministries and agencies apply the policy's rules, on an official or independent count.

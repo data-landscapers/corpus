@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "use",
-      "stage": "5",
+      "stage": "4",
       "use": "inservice",
       "sectors": "several",
       "usage": "reported",
       "cap": "",
       "flags": "",
       "stage_sources": "CPV-004;CPV-005;CPV-006;CPV-007",
-      "gaps": "",
-      "note": "IMIJ said in May 2026 that SNIAC links more than 50 public and private services, banks foremost, beside the Justice, Consular and National portals, and has logged over 30 million data requests (CPV-005 to CPV-007). Two sectors and a count of use, so 5.",
-      "as_at": "2026-11-10"
+      "gaps": "No source found shows that half or more of the ministries, or of the banks, check people against the national ID, and the checks are counted.",
+      "note": "IMIJ said in May 2026 that SNIAC links more than 50 public and private services, banks foremost, beside the Justice, Consular and National portals, and has logged over 30 million data requests (CPV-005 to CPV-007). Two sectors and a count of use, so 5. On the stage 5 standard (R210) this is 4: Over 134 services and 30 million requests; no count of banks or ministries.",
+      "as_at": "2026-12-31"
     }
   ]
 }

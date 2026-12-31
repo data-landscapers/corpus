@@ -3,7 +3,7 @@
   "cells": [
     {
       "sub_indicator": "readiness",
-      "stage": "5",
+      "stage": "4",
       "foundation": "body",
       "response": "responded",
       "cii": "designated",
@@ -11,9 +11,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "MAR-013;MAR-020;MAR-001",
-      "gaps": "",
-      "note": "Restaged by hand 2026-11-11 (housekeeping 57): Decree 2-15-712 of 2016 delimits the vital-importance infrastructures and requires their incidents to be declared to the national centre (MAR-020, AUSIM's white paper); with the DGSSI, maCERT's alerts and its 2025 figures, every step is met.",
-      "as_at": "2026-11-11"
+      "gaps": "No source found shows that the national body reports half or more of the incidents reported to it as closed, for a quarter or more ending within the past year.",
+      "note": "Restaged by hand 2026-11-11 (housekeeping 57): Decree 2-15-712 of 2016 delimits the vital-importance infrastructures and requires their incidents to be declared to the national centre (MAR-020, AUSIM's white paper); with the DGSSI, maCERT's alerts and its 2025 figures, every step is met. On the stage 5 standard (R210) this is 4: 419 incident reports January-September 2026; no share closed.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source says the roll is drawn from or checked against the ID register.
+***Not found***. No source found shows that the voters' roll holds 90 per cent or more of the people of voting age.

@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source found since October 2023 gives a figure for revenue paid electronically.
+***Not found***. No source found shows that half or more of tax and customs revenue is paid electronically.

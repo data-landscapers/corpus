@@ -8,4 +8,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No rule found requires mobile money providers and banks to connect to each other. None requires them to connect to a national or regional switch.
+***Not found***. No source found says how many of the ten institutions licensed in 2025/26 are not banks.

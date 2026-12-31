@@ -451,6 +451,39 @@ def counted_at(path: str, as_at: dt.date, sub: str | None = None) -> dt.date:
     return max(own, as_at) if own else as_at
 
 
+STAGE_FIVE = os.path.join("lookups", "maturity-stage-5.csv")
+
+
+def stage_five(study_id: str) -> dict | None:
+    """The study's row in `lookups/maturity-stage-5.csv` where it has taken the new stage 5
+    question *(R210)*, or None: not adopted, or its old question stood."""
+    root = os.path.dirname(os.path.dirname(os.path.realpath(__file__)))  # the workroot's lookups are OSINT's
+    rows = [r for r in read_csv(os.path.join(root, STAGE_FIVE)) if r["study"] == study_id]
+    return rows[0] if rows and rows[0]["adopted"] and rows[0]["test"] != "stands" else None
+
+
+def five_gap(criterion: str) -> str:
+    """What a cell at 4 has not shown: the stage 5 question's first sentence, said as missing."""
+    first = criterion.split(". ")[0].rstrip(".")
+    if first.startswith("An official or independent report shows "):
+        return "No official or independent report found shows " + first.split(" shows ", 1)[1] + "."
+    if first[1:2].islower() and not first.startswith("African"):
+        first = first[0].lower() + first[1:]
+    return f"No source found shows that {first}."
+
+
+def judged_five(path: str, cells: list[dict]) -> list[dict]:
+    """**A ladder never counts a cell to 5 in a study on the stage 5 standard** *(R210)*: 5 is
+    judged from two sources and a blind second reader, and stands in `stage.json` as a hand stage.
+    A count of 4 or 5 is written as 4, with the new question as its gap."""
+    parts = os.path.normpath(os.path.abspath(path)).split(os.sep)
+    row = stage_five(parts[-4]) if len(parts) > 4 else None
+    if not row:
+        return cells
+    return [{**c, "stage": "4", "gaps": five_gap(row["criterion"])}
+            if str(c.get("stage")) in ("4", "5") else c for c in cells]
+
+
 def write_stage(path: str, iso: str, cells: list[dict]) -> None:
     """A ladder's `stage.json`. A cell's `as_at` is carried over from the file it replaces:
     `study-update.py log` stamps it, and a rerun of the ladder is not a reassessment. **A cell
@@ -459,7 +492,7 @@ def write_stage(path: str, iso: str, cells: list[dict]) -> None:
     whose cells come out unchanged keeps its bytes."""
     held = held_cells(path)
     out = []
-    for c in cells:
+    for c in judged_five(path, cells):
         h = held.get(c.get("sub_indicator"))
         same = h is not None and str(h.get("stage")) == str(c.get("stage"))
         if by_hand(h):

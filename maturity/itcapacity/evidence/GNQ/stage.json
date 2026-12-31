@@ -11,7 +11,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "GNQ-008;GNQ-005;GNQ-003",
-      "gaps": "No source found since November 2023 names three systems that government staff built, run or maintain with no contractor named.",
+      "gaps": "No source found shows that half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are built, run or maintained by the government's own staff.",
       "note": "Counted from the four questions by study-ladder-itcapacity.py. CNIAPGE's own team built GEX and the centre serves the administration, and the Supreme Court's website, built by its own archives directorate, went live in November 2025, so 4. Fewer than three systems are named as built or run by government staff.",
       "as_at": "2026-11-27"
     }

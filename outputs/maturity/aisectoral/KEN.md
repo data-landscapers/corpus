@@ -10,4 +10,4 @@
 
 ***Also on file***. [Smart Delinquency Predictor](<https://www.theeastafrican.co.ke/tea/business-tech/predicting-loan-default-ai-aims-to-save-kenyan-banks-debt-crisis-5550460>).
 
-***Not found***. No source found says how widely the means-testing and fertiliser tools are used.
+***Not found***. No source found shows that AI tools are in routine use in three or more of the African Union's four core sectors (agriculture, education, health, climate), with a figure for the use in each.

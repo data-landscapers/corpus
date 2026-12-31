@@ -10,4 +10,4 @@
 
 ***Also on file***. [Wave](<https://aps.sn/la-css-annonce-le-paiement-des-prestations-sociales-par-un-operateur-de-monnaie-electronique/>); [Registre national unique (RNU)](<https://aps.sn/le-premier-ministre-annonce-un-renforcement-des-initiatives-de-protection-sociale/>); [Programme national de bourses de sécurité familiale](<https://aps.sn/le-premier-ministre-annonce-un-renforcement-des-initiatives-de-protection-sociale/>); [PI-SPI](<https://www.seneweb.com/fr/news/Economie/mobile-money-pourquoi-le-duel-orange-money-wave-ne-resume-plus-le-marche_n_505004.html>); [Orange Money](<https://www.seneweb.com/fr/news/Economie/mobile-money-pourquoi-le-duel-orange-money-wave-ne-resume-plus-le-marche_n_505004.html>); [Max it](<https://www.wearetech.africa/en/fils-uk/news/tech/senegal-sonatel-connects-max-it-app-to-dakar-bus-rapid-transit-network>).
 
-***Not found***. No source found since October 2023 says government payments are checked against the national ID or a social registry.
+***Not found***. No source found shows that half or more of government payments to people (transfers, salaries and pensions) are made digitally.

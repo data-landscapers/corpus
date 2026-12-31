@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "localai",
-      "stage": "5",
+      "stage": "4",
       "build": "inservice",
       "compute": "compute",
       "shared": "shared",
       "cap": "",
       "flags": "",
       "stage_sources": "TUN-010;TUN-011",
-      "gaps": "The count of users of Novation City's DGX system is NVIDIA's, from September 2024; no later count has been found.",
-      "note": "Novation City in Sousse deployed an NVIDIA DGX system in February 2024, and NVIDIA says it has served about 30 startups. DataXion's L40S GPU cloud was offered in 2026.",
-      "as_at": "2026-12-25"
+      "gaps": "No source found shows that half or more of the country's public universities or research institutes use its national AI computing, models or datasets.",
+      "note": "Novation City in Sousse deployed an NVIDIA DGX system in February 2024, and NVIDIA says it has served about 30 startups. DataXion's L40S GPU cloud was offered in 2026. On the stage 5 standard (R210) this is 4: El Khawarizmi supercomputer opened 23 July 2026 for researchers; no count of universities using it.",
+      "as_at": "2026-12-31"
     }
   ]
 }

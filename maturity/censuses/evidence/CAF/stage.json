@@ -9,9 +9,9 @@
       "survey": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "CAF-015;CAF-011;CAF-010",
+      "stage_sources": "CAF-010;CAF-011;CAF-015",
       "gaps": "",
-      "note": "The main results of the RGPH-4 census were presented in December 2026, and the report of a national household living conditions survey in February 2025, so stage 5.",
+      "note": "Stage 5 standard (R210): Census counted January 2026, main results presented and published December 2026; household living conditions report presented February 2025. The blind second reader puts it at 5 too.",
       "as_at": "2026-12-31"
     }
   ]

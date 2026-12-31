@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "centralbank",
-      "stage": "4",
+      "stage": "5",
       "mandate": "licensing",
       "switch": "overseen",
       "regional": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MUS-001",
-      "gaps": "No source found since October 2023 says the country is live on PAPSS.",
-      "note": "Restaged by hand 2026-11-10 (housekeeping 57): the Bank of Mauritius's 2026 payment aggregator guideline says it issues payment service provider licences (MUS-003); MauCAS answers the switch question.",
-      "as_at": "2026-11-29"
+      "stage_sources": "MUS-013;MUS-011;MUS-012",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): All licensed payment providers link directly to the national switch beside banks and hold central bank settlement accounts; four non-banks took part in June 2025, when four were licensed. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

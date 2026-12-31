@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "maintenance",
-      "stage": "5",
+      "stage": "4",
       "operation": "national",
       "maintenance": "national",
       "ownership": "owned",
       "cap": "",
       "flags": "",
       "stage_sources": "SOM-003;SOM-012;SOM-008",
-      "gaps": "",
-      "note": "Restaged by hand 2026-11-11 (housekeeping 57): NIRA's own engineers built the verifier, digital ID app and certificate system it added to the ID system in May 2025 (SOM-012), so its own staff upgrade the system; with NIRA running registration and the in-house code, every step is met.",
-      "as_at": "2026-11-11"
+      "gaps": "No source found shows that all the main parts of the ID system in service (enrolment, matching, and card or credential) run on code the state owns or on open source.",
+      "note": "Restaged by hand 2026-11-11 (housekeeping 57): NIRA's own engineers built the verifier, digital ID app and certificate system it added to the ID system in May 2025 (SOM-012), so its own staff upgrade the system; with NIRA running registration and the in-house code, every step is met. On the stage 5 standard (R210) this is 4: NADRA provides the system; NIRA engineers built Hubiye and eAqoonsi; ownership of matching and card code not stated.",
+      "as_at": "2026-12-31"
     }
   ]
 }

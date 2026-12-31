@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "centralbank",
-      "stage": "5",
+      "stage": "4",
       "mandate": "licensing",
       "switch": "overseen",
       "regional": "live",
       "cap": "",
       "flags": "",
       "stage_sources": "ZMB-002;ZMB-004",
-      "gaps": "",
-      "note": "The Bank of Zambia oversees the National Financial Switch, which had 34 participants live in 2024. PAPSS's June 2026 coverage sheet lists Zambia among countries with live send-and-receive participants: stage 5.",
-      "as_at": "2026-11-29"
+      "gaps": "No source found shows that half or more of the licensed payment providers that are not banks connect to the national payment system on the same terms as banks.",
+      "note": "The Bank of Zambia oversees the National Financial Switch, which had 34 participants live in 2024. PAPSS's June 2026 coverage sheet lists Zambia among countries with live send-and-receive participants: stage 5. On the stage 5 standard (R210) this is 4: AfricaNenda (held): non-banks may connect to the switch directly but only banks settle at the Bank of Zambia; non-banks use sponsor banks.",
+      "as_at": "2026-12-31"
     }
   ]
 }

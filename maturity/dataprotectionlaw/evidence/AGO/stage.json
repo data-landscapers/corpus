@@ -11,10 +11,10 @@
       "last12": "advancing",
       "cap": "",
       "flags": "under revision;advancing",
-      "stage_sources": "AGO-044;AGO-002;AGO-019;AGO-041;AGO-003",
-      "gaps": "The 2026 count is partial (six fines to August, AGO-031 and AGO-032 year 2026); the revision bill (AGO-010) has no date for adoption.",
-      "note": "Lei 22/11 is in force with a constituted authority and issued regulations (DP 60/21), and PTI's count from the APD's own register gives three fines in 2025 and five in 2024 (AGO-041), a reported year ending inside two years, so stage 5. The revision bill is the under revision flag and does not change the stage.",
-      "as_at": "2026-10-30"
+      "stage_sources": "AGO-031;AGO-040;AGO-001;AGO-063;AGO-005",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): The authority's own register lists three fines in 2025 and six in 2026; the press names several, including two dated 14 July and 10 August 2026. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

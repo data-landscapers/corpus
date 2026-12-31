@@ -1,6 +1,6 @@
 # Tax register: tax register
 
-*As at 2026-12-29.*
+*As at 2026-10-20.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The TADAT framework asks for every taxpayer to hold one unique identifier in one
 | 2 Under way | Yes to 1 |
 | 3 Computerised | Yes to 2 |
 | 4 Shared with firms or customs | Yes to 3 |
-| 5 Tied to ID | Yes to 4 |
+| 5 Mature | Half or more of active taxpayer numbers are the national ID number or have been checked against it. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 3 |
-| 4 Operating | 20 |
+| 5 Mature | 0 |
+| 4 Operating | 23 |
 | 3 Established | 17 |
 | 2 Nascent | 2 |
 | 1 Absent | 0 |
@@ -30,30 +30,6 @@ The TADAT framework asks for every taxpayer to hold one unique identifier in one
 
 ## Countries
 
-### Benin: 5 Mature
-
-In 2025 taxpayer numbers were issued online, including at business registration, and tied to the national ID; matching of older ones is unfinished.
-
-- The DGI guide says a person can register for tax online on the e-services portal and the IFU number is generated instantly ([source, 2025-04](https://e-services.impots.bj/_espaces/FACILE/domain/engine/application/guides/guide-utilisateur-adhesion-et-connexion.pdf)).
-- Fraternité reports that the tax identification number is obtained online as part of registering a business on monentreprise.bj, as one user described ([source, 2025-01-30](https://fraternite.bj/monentreprise-bj-une-revolution-numerique-pour-simplifier-la-creation-dentreprises-au-benin/)).
-- The DGI guide says the applicant enters their NPI and birth date and personal data is retrieved automatically from ANIP before the IFU is issued ([source, 2025-04](https://e-services.impots.bj/_espaces/FACILE/domain/engine/application/guides/guide-utilisateur-adhesion-et-connexion.pdf)).
-
-### Ghana: 5 Mature
-
-In 2025 Ghana's national ID card served as the tax number, issued online and at business registration; how many taxpayers use it is not known.
-
-- GRA says it maintains a Taxpayer Identification Numbering System under the Revenue Administration Act 2016, issues TINs to organisations at its offices, and offers an online TIN/Ghana Card PIN verification portal ([source, 2026-08-29](https://gra.gov.gh/tin/)).
-- GRA says its TIN Centre is co-located at the Registrar-General's Department as a one-stop shop issuing the organisation's TIN during business registration, and organisations register for TIN only after registering with the RGD ([source, 2026-08-29](https://gra.gov.gh/tin/)).
-- The NIA Executive Secretary says the Ghana Card already serves as the Taxpayer Identification Number ([source, 2025-09-18](https://atlfmnews.com/nia-to-integrate-student-database-with-ghana-card-for-easy-access/)).
-
-### Nigeria: 5 Mature
-
-The taxpayer number was tied to the national ID in 2026.
-
-- The Nigeria Revenue Service article says a system-generated 13-digit Tax ID is automatically generated when a new company registers, and existing businesses retrieve theirs from the NRS Portal ([source, 2026-01-01](https://nrsportal.ng/corporate-tax-in-2026-using-cac-numbers-as-nrs-identifiers/)).
-- The article says a company's CAC RC number functions as its NRS identifier and the NRS database is integrated with the CAC from 1 January 2026, so no separate TIN application is needed ([source, 2026-01-01](https://nrsportal.ng/corporate-tax-in-2026-using-cac-numbers-as-nrs-identifiers/)).
-- TechCabal says the Tax Identification Number, issued by the Nigeria Revenue Service and the Joint Revenue Board, is generated from the National Identification Number for individuals ([source, 2026-01-12](https://techcabal.com/2026/01/12/nigeria-crypto-tax-tin-nin/)).
-
 ### Algeria: 4 Operating
 
 Firms got one number shared by the commercial register and the tax office in 2026; no source found reports a tie to the national ID.
@@ -61,6 +37,14 @@ Firms got one number shared by the commercial register and the tax office in 202
 - The Direction Générale des Impôts says the NIF taxpayer number is obtained online through the online tax registration and NIF authentication portal, where applicants file, track and print the registration attestation, and that decentralised NIF registration is also in place at DIW, CDI and CPI offices ([source, 2023-11-10](https://www.mfdgi.gov.dz/fr/professionnels/nouveau-contribuable-fr/ouvrir-dossier-fiscal)).
 - El Watan reports the High Commission for Digitisation said it integrated NIF tax registration attestations for individuals and for legal persons into the Dzair Digital Services portal, launched with the DGI at the Tipasa proximity tax centre ([source, 2026-09-09](https://elwatan.dz/dzair-digital-services-impots-integration-de-cinq-nouveaux-services-numeriques/)).
 - The CNRC says a company obtains one common identification number within three days, after the commercial register centre, the tax directorate (DGI), CNAS, CASNOS and the statistics office approve the registration made on the portal ([source, 2026-10-17](https://sidjilcom-entreprise.cnrc.dz/acceuil)).
+
+### Benin: 4 Operating
+
+In 2025 taxpayer numbers were issued online, including at business registration, and tied to the national ID; matching of older ones is unfinished.
+
+- The DGI guide says a person can register for tax online on the e-services portal and the IFU number is generated instantly ([source, 2025-04](https://e-services.impots.bj/_espaces/FACILE/domain/engine/application/guides/guide-utilisateur-adhesion-et-connexion.pdf)).
+- Fraternité reports that the tax identification number is obtained online as part of registering a business on monentreprise.bj, as one user described ([source, 2025-01-30](https://fraternite.bj/monentreprise-bj-une-revolution-numerique-pour-simplifier-la-creation-dentreprises-au-benin/)).
+- The DGI guide says the applicant enters their NPI and birth date and personal data is retrieved automatically from ANIP before the IFU is issued ([source, 2025-04](https://e-services.impots.bj/_espaces/FACILE/domain/engine/application/guides/guide-utilisateur-adhesion-et-connexion.pdf)).
 
 ### Burkina Faso: 4 Operating
 
@@ -113,6 +97,14 @@ The taxpayer number was shared with business registration or customs in 2024; no
 
 - The Gambia Revenue Authority brochure describes online TIN e-registration through its web portal, with an instant e-acknowledgement and a printable TIN certificate on approval ([source, 2024-07](https://www.gra.gm/download-file/235e4301-48f2-11ef-b086-029254d29bb1)).
 - The brochure lists customs transactions (imports and exports) among the uses of the TIN, alongside tax filing and payment ([source, 2024-07](https://www.gra.gm/download-file/235e4301-48f2-11ef-b086-029254d29bb1)).
+
+### Ghana: 4 Operating
+
+In 2025 Ghana's national ID card served as the tax number, issued online and at business registration; how many taxpayers use it is not known.
+
+- GRA says it maintains a Taxpayer Identification Numbering System under the Revenue Administration Act 2016, issues TINs to organisations at its offices, and offers an online TIN/Ghana Card PIN verification portal ([source, 2026-08-29](https://gra.gov.gh/tin/)).
+- GRA says its TIN Centre is co-located at the Registrar-General's Department as a one-stop shop issuing the organisation's TIN during business registration, and organisations register for TIN only after registering with the RGD ([source, 2026-08-29](https://gra.gov.gh/tin/)).
+- The NIA Executive Secretary says the Ghana Card already serves as the Taxpayer Identification Number ([source, 2025-09-18](https://atlfmnews.com/nia-to-integrate-student-database-with-ghana-card-for-easy-access/)).
 
 ### Guinea: 4 Operating
 
@@ -177,6 +169,14 @@ Taxpayer numbers were issued online and required on customs declarations in 2026
 
 - The Namibia Revenue Agency's notice of 1 April 2026 says stakeholders can apply for a Taxpayers Identification Number through its ITAS link ([source, 2026-04-01](https://www.namra.org.na/documents/cms/uploaded/public-notice-asycudaworld-golive-date-extended-e62d0a7fe7.pdf)).
 - NamRA says the Trader Identification Number it issues is mandatory on every customs declaration in ASYCUDAWorld from 1 April 2026, with declarations lacking a valid TIN rejected automatically ([source, 2026-04-01](https://www.namra.org.na/documents/cms/uploaded/public-notice--mandatory-tin-on-asycudaworld--9-dec-2025-7d1548a64e.pdf)).
+
+### Nigeria: 4 Operating
+
+The taxpayer number was tied to the national ID in 2026.
+
+- The Nigeria Revenue Service article says a system-generated 13-digit Tax ID is automatically generated when a new company registers, and existing businesses retrieve theirs from the NRS Portal ([source, 2026-01-01](https://nrsportal.ng/corporate-tax-in-2026-using-cac-numbers-as-nrs-identifiers/)).
+- The article says a company's CAC RC number functions as its NRS identifier and the NRS database is integrated with the CAC from 1 January 2026, so no separate TIN application is needed ([source, 2026-01-01](https://nrsportal.ng/corporate-tax-in-2026-using-cac-numbers-as-nrs-identifiers/)).
+- TechCabal says the Tax Identification Number, issued by the Nigeria Revenue Service and the Joint Revenue Board, is generated from the National Identification Number for individuals ([source, 2026-01-12](https://techcabal.com/2026/01/12/nigeria-crypto-tax-tin-nin/)).
 
 ### Rwanda: 4 Operating
 

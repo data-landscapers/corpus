@@ -9,10 +9,10 @@
       "completeness": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "NAM-001;NAM-004;NAM-002",
+      "stage_sources": "NAM-005;NAM-002",
       "gaps": "",
-      "note": "Restaged by hand 2026-11-11 (housekeeping 57): PTracker, the patient-level PMTCT tracker, automatically submits data to DHIS2 (NAM-004, from the healthexchange study's source); with DHIS2 national reporting and its published 96% completeness, every step is met.",
-      "as_at": "2026-11-11"
+      "note": "Stage 5 standard (R210): National facility reporting was 97% of expected monthly reports in 2024 and 2025; the earlier Countdown report gives 96% for 2024. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

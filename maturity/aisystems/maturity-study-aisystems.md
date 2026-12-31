@@ -43,7 +43,7 @@ Asked in order. Each is answered with a date and a link.
 | 2 Under way | Yes to 1 |
 | 3 Model or dataset | Yes to 2 |
 | 4 AI computing | Yes to 3 |
-| 5 Shared with users | Yes to 4 |
+| 5 Mature | Half or more of the country's public universities or research institutes use its national AI computing, models or datasets. *(R210)* |
 
 **Users, settled as worded** *(Bill, 2026-10-23)*: users of the whole machine count, whether or not they ran on its AI hardware; downloads of a model are not users.
 

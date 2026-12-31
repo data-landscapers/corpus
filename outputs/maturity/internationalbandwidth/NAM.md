@@ -8,4 +8,4 @@
 
 ***Also on file***. [SARSSy](<https://developingtelecoms.com/telecom-business/operator-news/20382-telecom-namibia-signs-satellite-subsea-connectivity-deals-with-angola-firms.html>). [Angosat-2](<https://developingtelecoms.com/telecom-business/operator-news/20382-telecom-namibia-signs-satellite-subsea-connectivity-deals-with-angola-firms.html>). [Equiano](<https://paratus.africa/southafrica/uncategorized/equiano-the-cable-has-landed/>). [Swakopmund landing stations](<https://data-landscapers.com/2026/06/11/sovereign-infrastructure/>). [Umoja](<https://data-landscapers.com/2026/05/20/google-in-africa/>). [Eutelsat OneWeb LEO](<https://www.itweb.africa/article/paratus-namibia-launches-eutelsats-oneweb-leo-connectivity/dgp45qaBnYVvX9l8>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that two independent routes are in service, and half or more of the country's internet providers buy capacity on them on open-access or regulated wholesale terms.

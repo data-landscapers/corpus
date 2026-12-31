@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "sectorai",
-      "stage": "5",
+      "stage": "4",
       "use": "inservice",
       "sectors": "several",
       "results": "reported",
       "cap": "",
       "flags": "",
       "stage_sources": "KEN-005;KEN-007;KEN-012",
-      "gaps": "",
-      "note": "The Health Cabinet Secretary reported Sh12.7 billion of claims blocked by the Social Health Authority's AI claims system by February 2026, a measured result. The President said in 2024 that AI serves education funding, fertiliser distribution and health coverage.",
-      "as_at": "2026-12-05"
+      "gaps": "No source found shows that AI tools are in routine use in three or more of the African Union's four core sectors (agriculture, education, health, climate), with a figure for the use in each.",
+      "note": "The Health Cabinet Secretary reported Sh12.7 billion of claims blocked by the Social Health Authority's AI claims system by February 2026, a measured result. The President said in 2024 that AI serves education funding, fertiliser distribution and health coverage. On the stage 5 standard (R210) this is 4: Use figures not found for three of the four sectors.",
+      "as_at": "2026-12-31"
     }
   ]
 }

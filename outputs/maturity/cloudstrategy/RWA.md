@@ -8,4 +8,4 @@
 
 ***Also on file***. [Data Sharing Platform](<https://www.newtimes.co.rw/article/39395/news/health/africa-needs-to-take-charge-of-its-digital-health-systems-says-minister>). [Shared Government Data Hub](<https://www.newtimes.co.rw/article/39395/news/health/africa-needs-to-take-charge-of-its-digital-health-systems-says-minister>). [AWS Outposts](<https://www.montjalinews.org/2026/04/17/amazon-web-services-launches-outposts-in-rwanda/>). [Shared Government Data Hub and Data Interoperability Platform](<https://www.risa.gov.rw/index.php?eID=dumpFile&f=151133&t=f&token=ea2f00488a3d4ebb4cde95d0c365c403869d9fb7>). [National Data Center](<https://www.risa.gov.rw/index.php?eID=dumpFile&f=151133&t=f&token=ea2f00488a3d4ebb4cde95d0c365c403869d9fb7>).
 
-***Not found***. Nothing found from the last three years names or counts public bodies moved onto the named hosting.
+***Not found***. No source found shows that half or more of ministries and agencies have moved onto the hosting the policy names.

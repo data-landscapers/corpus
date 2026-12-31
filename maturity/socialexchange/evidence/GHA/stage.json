@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "exchange",
-      "stage": "5",
+      "stage": "4",
       "exchange": "inservice",
       "registry": "shared",
       "linked": "linked",
       "cap": "",
       "flags": "",
       "stage_sources": "GHA-007;GHA-006;GHA-005",
-      "gaps": "MoGCSP's August 2026 terms of reference say the programmes' own systems run in silos; how much data the registry exchanges with each authority is not stated.",
-      "note": "The registry's July 2026 policy says it holds the Ghana Card number and links its data with the NIA, NHIA and GES, and serves LEAP, NHIS and school feeding. The ministry's silo statement is about programme systems, not the registry, and a none defers to the newer in-service link.",
-      "as_at": "2026-11-08"
+      "gaps": "No source found shows that half or more of the country's social protection programmes draw on the registry, and it is linked to the national ID.",
+      "note": "The registry's July 2026 policy says it holds the Ghana Card number and links its data with the NIA, NHIA and GES, and serves LEAP, NHIS and school feeding. The ministry's silo statement is about programme systems, not the registry, and a none defers to the newer in-service link. On the stage 5 standard (R210) this is 4: No total number of social protection programmes and no per-programme ID link figure.",
+      "as_at": "2026-12-31"
     }
   ]
 }

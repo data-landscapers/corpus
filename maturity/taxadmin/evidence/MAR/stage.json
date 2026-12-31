@@ -9,10 +9,10 @@
       "uptake": "most",
       "cap": "",
       "flags": "",
-      "stage_sources": "MAR-010;MAR-011;MAR-012",
-      "gaps": "The IMF review is reported second-hand by Morocco World News; the 2017 mandate excluded flat-rate filers.",
-      "note": "Morocco World News, reporting the IMF review of December 2025, says SIMPL mandates electronic filing for all taxpayers and processes over 90% of tax declarations and payments digitally (MAR-010 to MAR-012). That is a mandate for all filers and a share of all returns, so 5.",
-      "as_at": "2026-12-18"
+      "stage_sources": "MAR-008;MAR-009;MAR-010;MAR-012;MAR-013",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): Filing and payment online; IMF review, as reported, says e-filing is mandatory for all and over 90% of declarations are digital. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

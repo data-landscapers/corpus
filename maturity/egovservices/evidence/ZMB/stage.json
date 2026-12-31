@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "eservices",
-      "stage": "5",
+      "stage": "4",
       "services": "inservice",
       "gateway": "single",
       "usage": "",
       "cap": "",
       "flags": "",
       "stage_sources": "ZMB-001;ZMB-003;ZMB-002",
-      "gaps": "",
-      "note": "Restaged by hand 2026-11-11 (housekeeping 57): users sign in through ZamPass, the national digital identity service, to apply for the government's e-services (ZMB-003); with 322 services on ZamPortal and its published transaction count, 5.",
-      "as_at": "2026-11-11"
+      "gaps": "No source found shows that half or more of government services can be completed through one national portal, and its use is reported.",
+      "note": "Restaged by hand 2026-11-11 (housekeeping 57): users sign in through ZamPass, the national digital identity service, to apply for the government's e-services (ZMB-003); with 322 services on ZamPortal and its published transaction count, 5. On the stage 5 standard (R210) this is 4: 2027 budget address: 572 of the 1,578 services targeted by 2026 are on the Government Service Bus (36%).",
+      "as_at": "2026-12-31"
     }
   ]
 }

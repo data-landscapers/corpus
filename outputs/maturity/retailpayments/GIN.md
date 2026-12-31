@@ -10,4 +10,4 @@
 
 ***Also on file***. [KS-PAY](<https://mediaguinee.com/2026/04/monnaie-electronique-bgb-solutions-s-a-lance-son-application-ks-wallet/>); [Tresor Pay](<https://www.wearetech.africa/en/fils-uk/news/finance/guinea-rolls-out-tresor-pay-as-digital-gateway-for-public-payments>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows half or more of the banks and wallet providers connected to one switch, or half or more of adults, wallets or digital payments using it.

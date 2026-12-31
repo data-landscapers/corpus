@@ -10,4 +10,4 @@
 
 ***Also on file***. [RAAD (BAMNI)](<https://community.dhis2.org/t/a-standards-based-approach-to-dhis2-integration/72690>); [Caafimaad+ Digitalized Data System (C+ DDS)](<https://caafimaad-plus.org/partnering-for-a-data-driven-somali-health-system/>); [Pharmaceutical Information Management System (PIMS)](<https://caafimaad-plus.org/partnering-for-a-data-driven-somali-health-system/>).
 
-***Not found***. No source found since October 2023 gives the system's reporting completeness or timeliness.
+***Not found***. No source found shows that the national system receives 90 per cent or more of the reports due from health facilities.

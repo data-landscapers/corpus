@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "sectorai",
-      "stage": "5",
+      "stage": "4",
       "use": "inservice",
       "sectors": "several",
       "results": "reported",
       "cap": "",
       "flags": "",
       "stage_sources": "MWI-007;MWI-006;MWI-004;MWI-003",
-      "gaps": "",
-      "note": "ScanForm for HIV registers (MWI-006), the revenue authority's excise stamps (MWI-004) and PlantVillage (MWI-003) put AI in service in three sectors, read across sources (ruling 170), and ScanForm's error rates are measured (MWI-007). Every rung is met, so 5.",
-      "as_at": "2026-12-05"
+      "gaps": "No source found shows that AI tools are in routine use in three or more of the African Union's four core sectors (agriculture, education, health, climate), with a figure for the use in each.",
+      "note": "ScanForm for HIV registers (MWI-006), the revenue authority's excise stamps (MWI-004) and PlantVillage (MWI-003) put AI in service in three sectors, read across sources (ruling 170), and ScanForm's error rates are measured (MWI-007). Every rung is met, so 5. On the stage 5 standard (R210) this is 4: No use figures for education, health or climate. Operator brief gives much smaller counts of direct users.",
+      "as_at": "2026-12-31"
     }
   ]
 }

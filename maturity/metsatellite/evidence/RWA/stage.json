@@ -1,18 +1,18 @@
 {
- "iso3": "RWA",
- "cells": [
-  {
-   "sub_indicator": "metsat",
-   "stage": "5",
-   "stream": "inservice",
-   "warnings": "issued",
-   "certified": "certified",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "RWA-005;RWA-008",
-   "gaps": "",
-   "note": "The standards board's directory lists Meteo Rwanda's certificate as valid with public forecasts in scope, and MTG data feed its warnings, so 5.",
-   "as_at": "2026-12-24"
-  }
- ]
+  "iso3": "RWA",
+  "cells": [
+    {
+      "sub_indicator": "metsat",
+      "stage": "5",
+      "stream": "inservice",
+      "warnings": "issued",
+      "certified": "certified",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "RWA-001;RWA-002;RWA-004;RWA-005;RWA-008",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): Meteosat used in forecasts and warnings; standards board lists a certificate valid to 2028 covering forecasts to the public. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
+    }
+  ]
 }

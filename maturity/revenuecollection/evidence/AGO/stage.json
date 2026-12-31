@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "revenue",
-      "stage": "5",
+      "stage": "3",
       "payment": "inservice",
       "main": "",
-      "reported": "reported",
+      "reported": "",
       "cap": "",
       "flags": "",
       "stage_sources": "AGO-004;AGO-005",
-      "gaps": "No source found since October 2023 says the main taxes and customs duties are filed and paid electronically. Customs e-payment was partial in 2025 (AGO-002).",
-      "note": "Reassessed 2026-11-15: Expansão's figure of about Kz 6.7 trillion, roughly 36% of 2025 current revenue, paid through RUPE (AGO-004) answers question 4, and AGO-005 and AGO-003 show taxes paid electronically. Under the later-yes rule that is stage 5, though the main taxes and duties are not shown filed and paid.",
-      "as_at": "2026-11-15"
+      "gaps": "No source found shows electronic filing and payment in service for the main taxes and for customs duties.",
+      "note": "Reassessed 2026-11-15: Expansão's figure of about Kz 6.7 trillion, roughly 36% of 2025 current revenue, paid through RUPE (AGO-004) answers question 4, and AGO-005 and AGO-003 show taxes paid electronically. Under the later-yes rule that is stage 5, though the main taxes and duties are not shown filed and paid. On the stage 5 standard (R210) this is 3: RUPE carried 36% of current revenue in 2025, but oil taxes do not pass through RUPE, so this is not the electronic share. Read again for stage 4, which is not shown either: no source found shows electronic filing and payment in service for the main taxes and for customs duties.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "revenue",
-      "stage": "5",
+      "stage": "4",
       "payment": "inservice",
       "main": "main",
       "reported": "reported",
       "cap": "",
       "flags": "",
       "stage_sources": "COG-001;COG-013;COG-014",
-      "gaps": "",
-      "note": "Reassessed 2026-11-21: the finance minister told the National Assembly that FOUTA, the single channel for taxes through e-Tax and customs duties through SYDONIA, had collected about FCFA 107 billion from 1 June to 16 November 2026 (COG-013, COG-014). That is a figure for revenue paid electronically, so 5.",
-      "as_at": "2026-11-21"
+      "gaps": "No source found shows that half or more of tax and customs revenue is paid electronically.",
+      "note": "Reassessed 2026-11-21: the finance minister told the National Assembly that FOUTA, the single channel for taxes through e-Tax and customs duties through SYDONIA, had collected about FCFA 107 billion from 1 June to 16 November 2026 (COG-013, COG-014). That is a figure for revenue paid electronically, so 5. On the stage 5 standard (R210) this is 4: Minister: FOUTA collections are 8.5% of 2026 tax revenue (June to 16 Nov); in Oct 2026 33.86bn via FOUTA against 43.04bn at the payment window https://www.hommesdafrique.com/congo-finances-christian-yoka-detaille-le-cout-et-les-performances-de-la-plateforme-fouta-devant-les-deputes/.",
+      "as_at": "2026-12-31"
     }
   ]
 }

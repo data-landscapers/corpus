@@ -59,9 +59,9 @@
     "A management information system for a social programme is procured, piloted or being built.",
     "A social programme's beneficiaries are enrolled and managed in an information system in service.",
     "The programme's system sends payments to beneficiaries through banks or mobile money.",
-    "One information system serves two or more social programmes, or contributory and non-contributory schemes together."
+    "One information system serves half or more of the country's social programmes."
    ],
-   "criteria_of": "5b6552e7fb51"
+   "criteria_of": "5af060052edb"
   }
  ],
  "classes": [
@@ -117,7 +117,7 @@
   "counter": "first",
   "sub": "socialmis",
   "gaps": {
-   "4": "No source found since October 2023 says one information system serves several social programmes.",
+   "4": "No source found shows that one information system serves half or more of the country's social programmes.",
    "3": "No source found since October 2023 says the programme's system pays beneficiaries electronically.",
    "2": "No source found since October 2023 says: is a programme run on one.",
    "1": "No source found since October 2023 says: is a programme management information system under way.",

@@ -3,7 +3,7 @@
   "cells": [
     {
       "sub_indicator": "inhouse",
-      "stage": "5",
+      "stage": "4",
       "inhouse": "yes",
       "agency": "operating",
       "built": "live",
@@ -11,9 +11,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "NGA-029;NGA-027;NGA-030;NGA-026;NGA-022;NGA-025",
-      "gaps": "",
-      "note": "Galaxy Backbone runs the federal paperless approval platform and built the Government Service Portal, and Anambra's ICT agency built NORA and runs SolutionLens, none naming a contractor, so 5. KOICA, an aid agency, is not a contractor under the rung as reworded on 2026-11-27 (R185).",
-      "as_at": "2026-11-27"
+      "gaps": "No source found shows that half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are built, run or maintained by the government's own staff.",
+      "note": "Galaxy Backbone runs the federal paperless approval platform and built the Government Service Portal, and Anambra's ICT agency built NORA and runs SolutionLens, none naming a contractor, so 5. KOICA, an aid agency, is not a contractor under the rung as reworded on 2026-11-27 (R185). On the stage 5 standard (R210) this is 4: GIFMIS vendor-built, source code not handed over as of April 2024; no count of the six systems run by government staff.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -10,4 +10,4 @@
 
 ***Also on file***. [Data center du Gouvernement](<https://sgptntic.gouv.cd/transition-numerique-le-ministre-augustin-kibassa-maliba-visite-le-data-center-du-gouvernement/>); [ANCE, the certification authority](<https://numerico.cd/2026/07/31/tribune-souverainete-numerique-en-rdc-ance-ancy-alpha-kazadi-md-calculus-system/>); [ANCY, the cybersecurity agency](<https://numerico.cd/2026/07/31/tribune-souverainete-numerique-en-rdc-ance-ancy-alpha-kazadi-md-calculus-system/>); [Registre Social Unique (RSU)](<https://minas.gouv.cd/registre-social-unique-rsu-un-levier-essentiel-pour-la-protection-sociale-en-rdc/>).
 
-***Not found***. No source found since October 2023 says a government contract carries terms on data jurisdiction, portability or exit.
+***Not found***. No source found shows that half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are hosted in the country, under terms that let the state move its data or change supplier.

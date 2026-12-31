@@ -9,10 +9,10 @@
       "enforced": "enforced",
       "cap": "",
       "flags": "",
-      "stage_sources": "UGA-007;UGA-004;UGA-014",
-      "gaps": "No source found since October 2023 reports a fine or sanction against a digital provider or lender.",
-      "note": "Stage 5: the rules are in force and the Bank of Uganda takes complaints, and a December 2026 Daily Monitor column reports 154,683 complaints about mobile money and mobile banking in the last financial year, which answers question 4.",
-      "as_at": "2026-12-28"
+      "stage_sources": "UGA-016;UGA-015",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): Payment licensees resolved 150,805 of 159,235 complaints in October to December 2025, 94.7 percent, and the central bank reports 99.9 percent of all complaints resolved within six months in 2025/26. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

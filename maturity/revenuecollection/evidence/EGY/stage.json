@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "revenue",
-      "stage": "5",
+      "stage": "4",
       "payment": "inservice",
       "main": "main",
       "reported": "reported",
       "cap": "",
       "flags": "",
       "stage_sources": "EGY-008",
-      "gaps": "",
-      "note": "First pass: counted from the four questions by study-ladder-revenuecollection.py.",
-      "as_at": "2026-10-17"
+      "gaps": "No source found shows that half or more of tax and customs revenue is paid electronically.",
+      "note": "First pass: counted from the four questions by study-ladder-revenuecollection.py. On the stage 5 standard (R210) this is 4: one source only, the second could not be brought in: Taxes 827bn and customs 499bn paid electronically, 60% of 2.2 trillion collected; both relay one ministry statement.",
+      "as_at": "2026-12-31"
     }
   ]
 }

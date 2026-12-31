@@ -10,4 +10,4 @@
 
 ***Also on file***. [ISBAT University AI and Robotics Laboratory](<https://ura.go.ug/en/ura-cg-launches-university-ai-and-robotics-laboratory/>).
 
-***Not found***. No measured results have been found for the judiciary's AI platforms.
+***Not found***. No source found shows that AI tools are in routine use in three or more of the African Union's four core sectors (agriculture, education, health, climate), with a figure for the use in each.

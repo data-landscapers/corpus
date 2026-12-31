@@ -10,4 +10,4 @@
 
 ***Also on file***. [National Rural Land Administration Information System (NRLAIS)](<https://www.moa.gov.et/e-services/>); [Fayda](<https://connect.mosip.io/resources_pdf_2026/Inclusive_Identity_at_Scale_Ethiopia.pdf>).
 
-***Not found***. The usage figures the portal publishes.
+***Not found***. No source found shows that half or more of government services can be completed through one national portal, and its use is reported.

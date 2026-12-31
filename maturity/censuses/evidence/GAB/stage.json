@@ -9,10 +9,10 @@
       "survey": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "GAB-008;GAB-009;GAB-001",
-      "gaps": "No detailed census report has been found.",
-      "note": "The Constitutional Court validated the census population figure in August 2026, and the statistics institute's 2024 employment survey has published results. Every step is met, so 5.",
-      "as_at": "2026-12-30"
+      "stage_sources": "GAB-011;GAB-012;GAB-008",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): 2026 census, preliminary results published; 2024 national employment survey figures in published use. Survey evidence is one press citation. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

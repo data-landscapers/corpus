@@ -9,10 +9,10 @@
       "switch": "national",
       "cap": "",
       "flags": "",
-      "stage_sources": "GNB-006;GNB-003",
+      "stage_sources": "GNB-015;GNB-023;GNB-016",
       "gaps": "",
-      "note": "Ruling 201 (Bill, 2026-12-01): a fully functional regional switch is the country's switch. PI-SPI, the BCEAO's instant payment platform, connects banks and e-money wallets across the WAEMU (GNB-006), and from 2 November 2026 interoperable e-money transfers must route through it.",
-      "as_at": "2026-12-06"
+      "note": "Stage 5 standard (R210): All six commercial banks and Orange Money are on PI-SPI, and BCEAO's list names the same seven. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

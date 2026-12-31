@@ -10,4 +10,4 @@
 
 ***Also on file***. [Gouv Check](<https://digital.gouv.tg/?lang=en>); [Smart Bridge](<https://kz.kursiv.media/en/2024-06-20/kazakhstan-wants-to-export-egov-to-africa/>); [National electronic portal of public services](<https://web.archive.org/web/20250109145534/https://www.republiquetogolaise.com/securite/0901-10169-une-plateforme-en-ligne-desormais-pour-denoncer-les-abus-des-forces-de-l-ordre>).
 
-***Not found***. How many use the national portal.
+***Not found***. No source found shows that half or more of government services can be completed through one national portal, and its use is reported.

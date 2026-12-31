@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "population",
-      "stage": "5",
+      "stage": "4",
       "register": "inservice",
       "vital": "updated",
       "used": "source",
       "cap": "",
       "flags": "",
       "stage_sources": "DZA-004",
-      "gaps": "",
-      "note": "Stage 5: the civil-status register is the population database, holds births and deaths, and 23 bodies consulted it. Every question of the ladder is met inside the window.",
-      "as_at": "2026-11-12"
+      "gaps": "No source found shows that the population register holds 90 per cent or more of the population, and other registers take people's records from it.",
+      "note": "Stage 5: the civil-status register is the population database, holds births and deaths, and 23 bodies consulted it. Every question of the ladder is met inside the window. On the stage 5 standard (R210) this is 4: survey of birth registration under five, of 2019: a proxy for the register, and too old.",
+      "as_at": "2026-12-31"
     }
   ]
 }

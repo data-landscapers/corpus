@@ -43,7 +43,7 @@ Asked in order. Each is answered with a date and a link.
 | 2 Under way | Yes to 1 |
 | 3 In service | Yes to 2 |
 | 4 Several bodies | Yes to 3 |
-| 5 Rules or register | Yes to 4 |
+| 5 Mature | Half or more of ministries have an AI system in service. *(R210)* |
 
 **Question 4 is the central authority's** *(Bill, 2026-10-31, messages-for-bill 57)*: rules issued by one public body for its own AI use, such as the Bank of Tanzania's, place nothing; TZA stays at 4.
 

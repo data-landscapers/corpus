@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "body",
-      "stage": "5",
+      "stage": "4",
       "standing": "constituted",
       "rulings": "reported",
       "cap": "",
       "flags": "",
       "stage_sources": "MLI-003;MLI-008;MLI-001",
-      "gaps": "Nothing on the four questions.",
-      "note": "Counted from the four questions by study-ladder-dataprotectionauthority.py.",
-      "as_at": "2026-10-17"
+      "gaps": "No source found shows that the authority has settled half or more of the complaints it received, for a quarter or more ending within the past two years.",
+      "note": "Counted from the four questions by study-ladder-dataprotectionauthority.py. On the stage 5 standard (R210) this is 4: one source only: 28 of 51 complaints settled in 2025; no second source found.",
+      "as_at": "2026-12-31"
     }
   ]
 }

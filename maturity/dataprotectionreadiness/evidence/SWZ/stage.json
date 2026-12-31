@@ -1,19 +1,19 @@
 {
- "iso3": "SWZ",
- "cells": [
-  {
-   "sub_indicator": "system",
-   "stage": "5",
-   "law": "in-force",
-   "treaty": "none",
-   "authority": "appointed",
-   "practice": "ruling",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "SWZ-018;SWZ-019;SWZ-028",
-   "gaps": "Nothing on the four questions.",
-   "note": "Counted from the four questions by study-ladder-dataprotectionreadiness.py.",
-   "as_at": "2026-10-17"
-  }
- ]
+  "iso3": "SWZ",
+  "cells": [
+    {
+      "sub_indicator": "system",
+      "stage": "4",
+      "law": "in-force",
+      "treaty": "none",
+      "authority": "appointed",
+      "practice": "ruling",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "SWZ-018;SWZ-019;SWZ-028",
+      "gaps": "No source found shows that half or more of the organisations the law requires to register or notify have done so, on the authority's own count.",
+      "note": "Counted from the four questions by study-ladder-dataprotectionreadiness.py. On the stage 5 standard (R210) this is 4: 511 registered; no number of organisations required to register.",
+      "as_at": "2026-12-31"
+    }
+  ]
 }

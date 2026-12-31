@@ -14,14 +14,14 @@ The Continental AI Strategy asks that a country can manage its own data and AI, 
 | 2 Under way | Yes to 1 |
 | 3 Model or dataset | Yes to 2 |
 | 4 AI computing | Yes to 3 |
-| 5 Shared with users | Yes to 4 |
+| 5 Mature | Half or more of the country's public universities or research institutes use its national AI computing, models or datasets. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 6 |
-| 4 Operating | 16 |
+| 5 Mature | 0 |
+| 4 Operating | 22 |
 | 3 Established | 21 |
 | 2 Nascent | 10 |
 | 1 Absent | 0 |
@@ -29,51 +29,6 @@ The Continental AI Strategy asks that a country can manage its own data and AI, 
 | No evidence | 1 |
 
 ## Countries
-
-### Ethiopia: 5 Mature
-
-A university AI hub had GPUs in service and hosted 51 startup founders from 12 countries in November 2026; its GPU count is not known.
-
-- ENA reports that the AI UniPod, inaugurated on 16 February 2026 by EAII, UNDP and Addis Ababa University, is equipped with high-performance computing resources, and UNDP's Matthias Naab said its EDGE initiative provides high-performance GPUs there ([source, 2026-11-09](https://www.ena.et/web/eng/w/eng_9899270)).
-- UNDP's Matthias Naab said on 9 November 2026 that UNDP's EDGE initiative provides high-performance GPUs at the AI UniPod in Addis Ababa for innovators to build AI products ([source, 2026-11-09](https://www.ena.et/web/eng/w/eng_9899270)).
-- A 10-day residency at the AI UniPod opened on 9 November 2026 for 51 AI startup founders from 12 African countries, who use the UniPod's resources, ENA reports ([source, 2026-11-09](https://www.ena.et/web/eng/w/eng_9899270)).
-
-### Kenya: 5 Mature
-
-The research network's GPU cluster was free to researchers in 2026, with one university team named; no user count is known.
-
-- DeKUT's Data Science and AI Lab says the CHUI GPU cluster launched on 6 March 2026 has 12 servers and 24 GPU cards, cost USD 1 million partly funded by the EU's AfricaConnect3, and offers free GPU-as-a-service to researchers, who apply through the KENET portal ([source, 2026-03-06](https://dekut-dsail.github.io/Blogs/CHUI.html)).
-- Kenya Education Network states that a Technical University of Kenya research team, outside KENET, used KENET's GPU cluster for data processing and model training on its CarboAI project ([source, 2026-06-05](https://www.kenet.or.ke/content/how-ai-based-app-set-revolutionize-healthcare-africa-and-beyond)).
-
-### Nigeria: 5 Mature
-
-Nigeria's open national language model counted over 140 collaborators and 18 applications in 2026; no user of national AI computing is counted.
-
-- TechCabal reports Udu Technologies operates its Africa GPU Hub through the AGH Cloud platform, with deployments in Nigeria and the United States ([source, 2026-09-11](https://techcabal.com/2026/09/11/udutech-adds-baro-ai-to-expand-gpu-supply/)).
-- The communications ministry announced the launch of N-ATLAS, an open-source multilingual large language model powered by Awarri, at UNGA80 in New York, with a link to access the model ([source, 2025-09-20](https://fmcide.gov.ng/nigeria-launches-landmark-ai-model-powered-by-awarri-to-advance-languages-and-ai-at-scale/)).
-- N-ATLAS has attracted more than 140 registered collaborators and 18 third-party applications have been certified for integration with it, according to Onuoha; commercialisation and adoption are at an early stage ([source, 2026-11-11](https://von.gov.ng/nitda-seeks-stakeholders-input-to-review-digital-strategy/)).
-
-### Senegal: 5 Mature
-
-The state supercomputer, with GPUs, was open to researchers with over a hundred users in 2026; its GPUs often stand idle for power.
-
-- CINERI director general Ousmane Thiare says the Taouey supercomputer is operational part-time, its second cell holding the GPU resources and often idled by power instability, while CPU resources are ready at full use ([source, 2026-04](https://letechobservateur.sn/pr-ousmane-thiare-directeur-general-de-la-cineri-le-niveau-dutilisation-est-encore-moyen-a-cause-des-dysfonctionnements-que-nous-avons-de-temps-en-temps/)).
-- CINERI's director general Ousmane Thiare says Taouey has had more than a hundred users since its start, and that public and private users, including scientists of the sub-region, can use its high-performance computing services ([source, 2025-05-27](https://aps.sn/le-supercalculateur-taouey-un-outil-au-service-de-la-recherche-et-la-souverainete-numerique/)).
-- Thiare says use of Taouey has been free and open to all since its arrival, with a webinar of over 200 online participants on 30 March 2026 and users named from UCAD's faculty of medicine and from environment and meteorology research ([source, 2026-04](https://letechobservateur.sn/pr-ousmane-thiare-directeur-general-de-la-cineri-le-niveau-dutilisation-est-encore-moyen-a-cause-des-dysfonctionnements-que-nous-avons-de-temps-en-temps/)).
-
-### South Africa: 5 Mature
-
-The national computing centre's GPU cluster was open free to researchers, with over 2,000 users, in 2024; no source found reports GPU use alone.
-
-- The NICIS CHPC service catalogue lists a Dell peta-scale HPC and GPU cluster with 30 Nvidia V100 GPU nodes and 4 PB of storage as a service, with use cases that include enabling machine learning insights ([source, 2024-05](https://www.chpc.ac.za/nicis-service-catalogue/)).
-- The CHPC GPU cluster is offered free for six-month renewable periods to academic and public-interest users and for a fee to commercial users, with over 2000 users and over a billion core hours used ([source, 2024-05](https://www.chpc.ac.za/nicis-service-catalogue/)).
-
-### Tunisia: 5 Mature
-
-A technology park's GPU system served about 30 startups by 2024, and GPU cloud was offered in 2026; no source found reports later use.
-
-- Novation City in Sousse deployed Tunisia's first NVIDIA DGX system in February 2024, according to its chief innovation officer quoted by NVIDIA ([source, 2024-02](https://blogs.nvidia.com/blog/tunisia-ai-innovation-hub/)).
-- NVIDIA says the Novation City DGX system has empowered about 30 startups across the continent, and that the hub gives AI startups and researchers access to DGX infrastructure ([source, 2024-09-17](https://blogs.nvidia.com/blog/tunisia-ai-innovation-hub/)).
 
 ### Algeria: 4 Operating
 
@@ -118,6 +73,21 @@ A ministry platform offered researchers free GPU time in 2026; how many were giv
 - An MCIT adviser's slides state that the Applied Innovation Center has a set of 68 GPUs, a high-performance computer of 0.1 PFLOP established in 2021 ([source, 2024-08](https://www.ctc-n.org/sites/default/files/2024-09/Session%204_1_Egypt%20National%20AI%20Strategy%20%28Updated%29.pdf)).
 - The MCIT Applied Innovation Center built homegrown AI applications including the Karnak LLM, Loghat and Bel Masry, the minister said ([source, 2026-09](https://techafricanews.com/2026/09/25/egypt-ai-council-national-ai-strategy-quantum-computing/)).
 
+### Ethiopia: 4 Operating
+
+A university AI hub had GPUs in service and hosted 51 startup founders from 12 countries in November 2026; its GPU count is not known.
+
+- ENA reports that the AI UniPod, inaugurated on 16 February 2026 by EAII, UNDP and Addis Ababa University, is equipped with high-performance computing resources, and UNDP's Matthias Naab said its EDGE initiative provides high-performance GPUs there ([source, 2026-11-09](https://www.ena.et/web/eng/w/eng_9899270)).
+- UNDP's Matthias Naab said on 9 November 2026 that UNDP's EDGE initiative provides high-performance GPUs at the AI UniPod in Addis Ababa for innovators to build AI products ([source, 2026-11-09](https://www.ena.et/web/eng/w/eng_9899270)).
+- A 10-day residency at the AI UniPod opened on 9 November 2026 for 51 AI startup founders from 12 African countries, who use the UniPod's resources, ENA reports ([source, 2026-11-09](https://www.ena.et/web/eng/w/eng_9899270)).
+
+### Kenya: 4 Operating
+
+The research network's GPU cluster was free to researchers in 2026, with one university team named; no user count is known.
+
+- DeKUT's Data Science and AI Lab says the CHUI GPU cluster launched on 6 March 2026 has 12 servers and 24 GPU cards, cost USD 1 million partly funded by the EU's AfricaConnect3, and offers free GPU-as-a-service to researchers, who apply through the KENET portal ([source, 2026-03-06](https://dekut-dsail.github.io/Blogs/CHUI.html)).
+- Kenya Education Network states that a Technical University of Kenya research team, outside KENET, used KENET's GPU cluster for data processing and model training on its CarboAI project ([source, 2026-06-05](https://www.kenet.or.ke/content/how-ai-based-app-set-revolutionize-healthcare-africa-and-beyond)).
+
 ### Libya: 4 Operating
 
 A Libyan firm reported NVIDIA GPUs at its data centre in 2026; no user of them is named.
@@ -150,11 +120,34 @@ A university computer with an NVIDIA GPU was offered as a service in 2024; no us
 - The NUST presentation specifies PARAM !ARUB with a Dell PowerEdge R-740 node carrying one NVIDIA Tesla V100 GPU accelerator, offered as a service from NUST ([source, 2024](https://inceit.nust.na/sites/default/files/2024-12/High-performance-computing-ICT-SUMMIT.pdf)).
 - A presentation by the India-Namibia Centre of Excellence in IT at NUST describes its PARAM !ARUB high-performance computer, with an NVIDIA Tesla V100 GPU node, and says it offers HPC as a service to industry, research institutions and government bodies ([source, 2024](https://inceit.nust.na/sites/default/files/2024-12/High-performance-computing-ICT-SUMMIT.pdf)).
 
+### Nigeria: 4 Operating
+
+Nigeria's open national language model counted over 140 collaborators and 18 applications in 2026; no user of national AI computing is counted.
+
+- TechCabal reports Udu Technologies operates its Africa GPU Hub through the AGH Cloud platform, with deployments in Nigeria and the United States ([source, 2026-09-11](https://techcabal.com/2026/09/11/udutech-adds-baro-ai-to-expand-gpu-supply/)).
+- The communications ministry announced the launch of N-ATLAS, an open-source multilingual large language model powered by Awarri, at UNGA80 in New York, with a link to access the model ([source, 2025-09-20](https://fmcide.gov.ng/nigeria-launches-landmark-ai-model-powered-by-awarri-to-advance-languages-and-ai-at-scale/)).
+- N-ATLAS has attracted more than 140 registered collaborators and 18 third-party applications have been certified for integration with it, according to Onuoha; commercialisation and adoption are at an early stage ([source, 2026-11-11](https://von.gov.ng/nitda-seeks-stakeholders-input-to-review-digital-strategy/)).
+
 ### Rwanda: 4 Operating
 
 AI computing was in service in the country in 2026; no source found reports its use by others.
 
 - UNDP's programme procured and deployed country-hosted GPU compute in Rwanda ([source, 2026-09-17](https://www.undp.org/africa/publications/local-ai-compute-infrastructure-africa-lessons-six-country-hosted-deployments-governance-and-effective-use)).
+
+### Senegal: 4 Operating
+
+The state supercomputer, with GPUs, was open to researchers with over a hundred users in 2026; its GPUs often stand idle for power.
+
+- CINERI director general Ousmane Thiare says the Taouey supercomputer is operational part-time, its second cell holding the GPU resources and often idled by power instability, while CPU resources are ready at full use ([source, 2026-04](https://letechobservateur.sn/pr-ousmane-thiare-directeur-general-de-la-cineri-le-niveau-dutilisation-est-encore-moyen-a-cause-des-dysfonctionnements-que-nous-avons-de-temps-en-temps/)).
+- CINERI's director general Ousmane Thiare says Taouey has had more than a hundred users since its start, and that public and private users, including scientists of the sub-region, can use its high-performance computing services ([source, 2025-05-27](https://aps.sn/le-supercalculateur-taouey-un-outil-au-service-de-la-recherche-et-la-souverainete-numerique/)).
+- Thiare says use of Taouey has been free and open to all since its arrival, with a webinar of over 200 online participants on 30 March 2026 and users named from UCAD's faculty of medicine and from environment and meteorology research ([source, 2026-04](https://letechobservateur.sn/pr-ousmane-thiare-directeur-general-de-la-cineri-le-niveau-dutilisation-est-encore-moyen-a-cause-des-dysfonctionnements-que-nous-avons-de-temps-en-temps/)).
+
+### South Africa: 4 Operating
+
+The national computing centre's GPU cluster was open free to researchers, with over 2,000 users, in 2024; no source found reports GPU use alone.
+
+- The NICIS CHPC service catalogue lists a Dell peta-scale HPC and GPU cluster with 30 Nvidia V100 GPU nodes and 4 PB of storage as a service, with use cases that include enabling machine learning insights ([source, 2024-05](https://www.chpc.ac.za/nicis-service-catalogue/)).
+- The CHPC GPU cluster is offered free for six-month renewable periods to academic and public-interest users and for a fee to commercial users, with over 2000 users and over a billion core hours used ([source, 2024-05](https://www.chpc.ac.za/nicis-service-catalogue/)).
 
 ### Tanzania: 4 Operating
 
@@ -169,6 +162,13 @@ A GPU server served government users from 2026; its opening to outside researche
 
 - UNDP Togo says a UNDP-donated GPU server, installed at Lomé Data Centre and run by Togo AI Lab, has been in service since July 2026 and processed about 50,200 requests between 26 August and 27 October 2026 ([source, 2026-07](https://www.undp.org/fr/togo/actualites/un-supercalculateur-pour-accelerer-linnovation-technologique-lintelligence-artificielle-et-la-prise-de-decision-strategique-au-togo)).
 - UNDP's programme procured and deployed country-hosted GPU compute in Togo ([source, 2026-09-17](https://www.undp.org/africa/publications/local-ai-compute-infrastructure-africa-lessons-six-country-hosted-deployments-governance-and-effective-use)).
+
+### Tunisia: 4 Operating
+
+A technology park's GPU system served about 30 startups by 2024, and GPU cloud was offered in 2026; no source found reports later use.
+
+- Novation City in Sousse deployed Tunisia's first NVIDIA DGX system in February 2024, according to its chief innovation officer quoted by NVIDIA ([source, 2024-02](https://blogs.nvidia.com/blog/tunisia-ai-innovation-hub/)).
+- NVIDIA says the Novation City DGX system has empowered about 30 startups across the continent, and that the hub gives AI startups and researchers access to DGX infrastructure ([source, 2024-09-17](https://blogs.nvidia.com/blog/tunisia-ai-innovation-hub/)).
 
 ### Zambia: 4 Operating
 

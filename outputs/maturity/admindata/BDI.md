@@ -10,4 +10,4 @@
 
 ***Also on file***. [Civil registration (etat civil) system](<https://apai-crvs.uneca.org/sites/default/files/resourceuploads/day-2-burundi_crvs_transformation_journey.pdf>).
 
-***Not found***. No source found shows statistics from three administrative sources, each published twice since October 2023.
+***Not found***. No source found shows that half or more of the administrative sources named in the national statistics strategy yield statistics published every year.

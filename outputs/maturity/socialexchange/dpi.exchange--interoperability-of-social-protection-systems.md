@@ -14,14 +14,14 @@ The African Union's Protocol on Social Protection asks for a social protection i
 | 2 Under way | Yes to 1 |
 | 3 In service | Yes to 2 |
 | 4 Shared registry | Yes to 3 |
-| 5 Linked beyond | Yes to 4 |
+| 5 Mature | Half or more of the country's social protection programmes draw on the registry, and it is linked to the national ID. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 3 |
-| 4 Operating | 10 |
+| 5 Mature | 0 |
+| 4 Operating | 13 |
 | 3 Established | 14 |
 | 2 Nascent | 16 |
 | 1 Absent | 0 |
@@ -30,32 +30,17 @@ The African Union's Protocol on Social Protection asks for a social protection i
 
 ## Countries
 
-### Congo: 5 Mature
-
-The social registry was linked to the national ID and another sector in 2024.
-
-- Article 8 of the joint arrete of 20 August 2024 says the registre social unique holds data drawn from the civil-status information systems and the unique identification number, among other sources ([source, 2024-08-20](https://liziba.cg/wp-content/uploads/2024/09/Arrete-n-18503-du-20-aout-2024-fixant-les-regles-de-collecte-de-traitement-dechange-et-dactualisation-des-donnees-du-registre-social-unique.pdf)).
-
-### Ghana: 5 Mature
-
-Ghana's household registry served several programmes in 2026 and was linked to the national ID, health insurance and education; how much data moves is unclear.
-
-- The policy says the registry holds the NIA Ghana Card number and links its data with NIA (ID), NHIA (health) and GES (education) ([source, 2026-07](https://gnhr.mogcsp.gov.gh/privacy.php)).
-- The policy says registry data identifies beneficiaries for several programmes, namely LEAP, NHIS and school feeding ([source, 2026-07](https://gnhr.mogcsp.gov.gh/privacy.php)).
-- The policy says the registry links its data with the NIA, NHIA, GES and other MDA databases, and shares aggregated or de-identified data with authorised MDAs for interoperability ([source, 2026-07](https://gnhr.mogcsp.gov.gh/privacy.php)).
-
-### Rwanda: 5 Mature
-
-The social registry was linked to the national ID and another sector in 2026.
-
-- The paper says the Imibereho platform is anchored in the national ID system and interoperates with more than 10 government databases, and that Smart Start targeting draws on both health MIS data and the social registry ([source, 2026-03](https://documents1.worldbank.org/curated/en/099031926174531406/pdf/BOSIB-8f413a7a-fae6-43b1-bf08-93edd39faf53.pdf)).
-- BMZ's Healthy DEvelopments says Imibereho is cross-checked with the National ID Agency and the health information system and is integrated with civil registration, so a registered birth updates the registry ([source, 2024-02-29](https://health.bmz.de/stories/rwandan-government-launches-imibereho-dynamic-social-registry/)).
-
 ### Burundi: 4 Operating
 
 Two or more programmes shared one social registry in 2026; no source found reports links to another sector.
 
 - The World Bank says the Merankabandi social registry is also used by the World Bank-financed Soleil-Nyakiriza solar energy project to reach vulnerable households for subsidised solar kits ([source, 2026-05-01](https://www.worldbank.org/en/results/2026/05/01/building-burundi-s-national-social-protection-systems-to-deliver-jobs-and-respond-to-crises)).
+
+### Congo: 4 Operating
+
+The social registry was linked to the national ID and another sector in 2024.
+
+- Article 8 of the joint arrete of 20 August 2024 says the registre social unique holds data drawn from the civil-status information systems and the unique identification number, among other sources ([source, 2024-08-20](https://liziba.cg/wp-content/uploads/2024/09/Arrete-n-18503-du-20-aout-2024-fixant-les-regles-de-collecte-de-traitement-dechange-et-dactualisation-des-donnees-du-registre-social-unique.pdf)).
 
 ### Egypt: 4 Operating
 
@@ -63,6 +48,14 @@ Several programmes shared one social registry in 2026, exchanging data through t
 
 - The World Bank says cash-plus interventions (FORSA, family planning with UNFPA, Waii with UNDP, the 1,000 days programme with WFP) are built on and target beneficiaries from the TKP social registry, which holds about 11.3 million registered households (40.5 million individuals); undated, so the published date is used ([source, 2024-05-28](https://www.worldbank.org/en/results/2024/05/28/promoting-inclusive-human-capital-development-and-building-resilience-in-egypt-through-cash-transfer-programs)).
 - The national social registry exchanges data with 27 government databases through the national ID number to verify data and sharpen targeting, per the Ministry of Social Solidarity's Raafat Shafik ([source, 2026-11-06](https://almessa.gomhuriaonline.com/764443/)).
+
+### Ghana: 4 Operating
+
+Ghana's household registry served several programmes in 2026 and was linked to the national ID, health insurance and education; how much data moves is unclear.
+
+- The policy says the registry holds the NIA Ghana Card number and links its data with NIA (ID), NHIA (health) and GES (education) ([source, 2026-07](https://gnhr.mogcsp.gov.gh/privacy.php)).
+- The policy says registry data identifies beneficiaries for several programmes, namely LEAP, NHIS and school feeding ([source, 2026-07](https://gnhr.mogcsp.gov.gh/privacy.php)).
+- The policy says the registry links its data with the NIA, NHIA, GES and other MDA databases, and shares aggregated or de-identified data with authorised MDAs for interoperability ([source, 2026-07](https://gnhr.mogcsp.gov.gh/privacy.php)).
 
 ### Guinea: 4 Operating
 
@@ -113,6 +106,13 @@ Several programmes drew on one social registry in 2025, checked against the popu
 - The government commission reported 5.3 million families enrolled in the RSU, and that the RSU-registered families received the exceptional school-start aid (over 1.8 million families) and are the base for the direct social aid programme (about 4 million families) ([source, 2025-09](https://maroc.ma/fr/actualites/le-gouvernement-attache-la-mise-en-oeuvre-optimale-du-chantier-de-generalisation-de-la-protection)).
 - The government's written answer says the Unified Social Register is the reference framework for access to social support programmes, including direct cash transfers and mandatory basic health insurance for those unable to pay contributions ([source, 2025-11](https://www.moroccoworldnews.com/2025/12/272839/morocco-expands-direct-social-support-with-measured-data-driven-reform/)).
 - The deck says an RNP authentication service compares data declared at registration for social programmes with RNP data, and six social programmes (RSU, AMOT, ASD, AMO, CHAMIL and others) are integrated ([source, 2026](https://connect.mosip.io/resources_pdf_2026/Collaborations_between_Governments_and_Academic_Institutions.pdf)).
+
+### Rwanda: 4 Operating
+
+The social registry was linked to the national ID and another sector in 2026.
+
+- The paper says the Imibereho platform is anchored in the national ID system and interoperates with more than 10 government databases, and that Smart Start targeting draws on both health MIS data and the social registry ([source, 2026-03](https://documents1.worldbank.org/curated/en/099031926174531406/pdf/BOSIB-8f413a7a-fae6-43b1-bf08-93edd39faf53.pdf)).
+- BMZ's Healthy DEvelopments says Imibereho is cross-checked with the National ID Agency and the health information system and is integrated with civil registration, so a registered birth updates the registry ([source, 2024-02-29](https://health.bmz.de/stories/rwandan-government-launches-imibereho-dynamic-social-registry/)).
 
 ### Sao Tome and Principe: 4 Operating
 

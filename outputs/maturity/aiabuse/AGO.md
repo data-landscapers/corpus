@@ -10,4 +10,4 @@
 
 ***Also on file***. [Plataforma de Interoperabilidade da Administração Pública](<https://pti.ao/executivo-desembolsa-usd-6-milhoes-para-plataforma-de-inteligencia-artificial-na-administracao-publica/>). [INACOM](<https://www.makaangola.org/2026/08/angolas-fake-news-law-reveals-a-fear-of-the-truth/>).
 
-***Not found***. No source found since October 2023 gives an enforcement or redress decision about a harm from AI.
+***Not found***. No source found shows that people have been protected from harms of AI repeatedly in the past three years: four or more enforcement, audit, penalty or redress decisions, or an official count.

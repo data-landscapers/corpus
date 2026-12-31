@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "landmis",
-      "stage": "5",
+      "stage": "4",
       "system": "inservice",
       "joined": "joined",
       "tax": "linked",
       "cap": "",
       "flags": "",
       "stage_sources": "RWA-002;RWA-001",
-      "gaps": "",
-      "note": "LAIS handles registration and transfers, over 800,000 files a year, keeps a spatial database and is connected to the tax payment system, so stage 5.",
-      "as_at": "2026-11-11"
+      "gaps": "No source found shows that the land system holds half or more of the country's registered parcels, and land tax, duty or rates are assessed or paid from it.",
+      "note": "LAIS handles registration and transfers, over 800,000 files a year, keeps a spatial database and is connected to the tax payment system, so stage 5. On the stage 5 standard (R210) this is 4: The system holds nearly all parcels, but property tax is self-assessed in a separate, linked revenue system; no row shows tax assessed or paid from the land system.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -12,4 +12,4 @@
 
 ***Also on file***. [ODPC draft guidance note on AI and cross-border transfers](<https://www.businessdailyafrica.com/bd/corporate/technology/regulator-plans-tighter-data-shields-on-offshore-ai-platforms-5546966>). [Data Protection Act, 2019](<https://nation.africa/kenya/news/register-or-face-shutdown-kabogo-to-betting-firms-with-children-s-data-5458126>). [Office of the Data Protection Commissioner](<https://web.archive.org/web/20260812153615/https://www.odpc.go.ke/wp-content/uploads/2026/07/AI-Guidance-Note.July-2026.pdf>). [Data Protection (Registration of Data Controllers and Data Processors) Regulations, 2021](<https://www.the-star.co.ke/news/2026-08-28-odpc-gives-data-handlers-14-days-to-renew-expired-certificates>). [Data Protection Regulations (2021)](<https://www.cadmuscyber.com/public/insight/kenyan-businesses-fined-over-kes-26-million-for-data-privacy-violations>).
 
-***Not found***. A completed ratification of the Malabo Convention.
+***Not found***. No source found shows that half or more of the organisations the law requires to register or notify have done so, on the authority's own count.

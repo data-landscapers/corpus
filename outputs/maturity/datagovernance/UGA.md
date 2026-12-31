@@ -8,4 +8,4 @@
 
 ***Also on file***. [National Artificial Intelligence and Emerging Technologies Strategy](<https://cipesa.org/2026/05/cipesa-urges-rights-centred-approach-to-ugandas-ai-strategy/>). [National AI and Emerging Technologies Strategy](<https://ict.go.ug/media/news/ministry-engages-stakeholders-on-ugandas-national-emerging-technologies-strategy>). [National AI Strategy](<https://www.newvision.co.ug/category/science/govt-crafts-national-strategy-to-harness-ai-o-NV_229746_062026>). [National AI Policy](<https://www.newvision.co.ug/category/science/uganda-to-develop-national-artificial-intelli-NV_212909_032026>). [National Information Security Policy (NISP) and National Information Security Framework (NISF) 2026](<https://www.nita.go.ug/sites/default/files/2026-07/Updated-National%20Information%20Security%20Framework%20(NISF).pdf>).
 
-***Not found***. No source found says a rule or standard the strategy called for has been issued.
+***Not found***. No source found shows that half or more of ministries and agencies apply the policy's rules, on an official or independent count.

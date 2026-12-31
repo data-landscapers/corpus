@@ -10,4 +10,4 @@
 
 ***Also on file***. [Sistema de Informacao Sanitaria](<https://ine.gov.ao/publicacoes/detalhes/NTM0NjQ%3D>).
 
-***Not found***. No source found shows statistics from three administrative sources, each published twice since October 2023.
+***Not found***. No source found shows that half or more of the administrative sources named in the national statistics strategy yield statistics published every year.

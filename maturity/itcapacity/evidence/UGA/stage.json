@@ -3,7 +3,7 @@
   "cells": [
     {
       "sub_indicator": "inhouse",
-      "stage": "5",
+      "stage": "4",
       "inhouse": "yes",
       "agency": "operating",
       "built": "live",
@@ -11,9 +11,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "UGA-025;UGA-028;UGA-027;UGA-035;UGA-011;UGA-032",
-      "gaps": "",
-      "note": "Counted from the four questions by study-ladder-itcapacity.py. NITA-U built the UG Support service desk itself and launched it on 5 March 2026, which answers the built-in-house question; UGPass, ECCMIS and the national PKI are run by government staff.",
-      "as_at": "2026-11-27"
+      "gaps": "No source found shows that half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are built, run or maintained by the government's own staff.",
+      "note": "Counted from the four questions by study-ladder-itcapacity.py. NITA-U built the UG Support service desk itself and launched it on 5 March 2026, which answers the built-in-house question; UGPass, ECCMIS and the national PKI are run by government staff. On the stage 5 standard (R210) this is 4: No statement of who maintains each of the six core systems; vendors appear for ID, payroll and tax.",
+      "as_at": "2026-12-31"
     }
   ]
 }

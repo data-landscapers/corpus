@@ -10,4 +10,4 @@
 
 ***Also on file***. [NISS](<https://www.namibiansun.com/mw-main/namibia-moves-closer-to-instant-payments-NMH014446-3015-17893>); [PAPSS](<https://www.namibian.com.na/namibia-can-benefit-from-africa-trade-payment-system>).
 
-***Not found***. No source found since October 2023 says the country is live on PAPSS.
+***Not found***. No source found shows that half or more of the licensed payment providers that are not banks connect to the national payment system on the same terms as banks.

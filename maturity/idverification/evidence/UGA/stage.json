@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "use",
-      "stage": "5",
+      "stage": "4",
       "use": "inservice",
       "sectors": "several",
       "usage": "reported",
       "cap": "",
       "flags": "",
       "stage_sources": "UGA-006;UGA-005;UGA-018",
-      "gaps": "",
-      "note": "74 financial institutions, a telecom company among them, had NIRA database access for KYC in June 2024, and banks and SIM registration require electronic verification of the new ID (2026). Two sectors and a count, so 5.",
-      "as_at": "2026-11-08"
+      "gaps": "No source found shows that half or more of the ministries, or of the banks, check people against the national ID, and the checks are counted.",
+      "note": "74 financial institutions, a telecom company among them, had NIRA database access for KYC in June 2024, and banks and SIM registration require electronic verification of the new ID (2026). Two sectors and a count, so 5. On the stage 5 standard (R210) this is 4: 10 of 107 partners transacting on the new system; a majority of the 30 commercial banks still pending. Old-system and email checks not counted.",
+      "as_at": "2026-12-31"
     }
   ]
 }

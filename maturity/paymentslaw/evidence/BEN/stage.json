@@ -8,10 +8,10 @@
       "reach": "connect",
       "cap": "",
       "flags": "",
-      "stage_sources": "BEN-015;BEN-016;BEN-002;BEN-014",
-      "gaps": "Nothing on the four questions.",
-      "note": "Reassessed 2026-11-15 on the BCEAO notice binding from 2 November 2026 that routes interoperable e-money transfers through PI-SPI (BEN-015); with the 2024 payment services instruction in force and four payment institutions licensed, every step is met.",
-      "as_at": "2026-11-15"
+      "stage_sources": "BEN-005;BEN-002;BEN-018",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): The BCEAO list names four payment institutions licensed in Benin between September 2025 and July 2026. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

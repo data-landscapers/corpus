@@ -9,10 +9,10 @@
       "results": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZAF-003",
+      "stage_sources": "ZAF-012;ZAF-007;ZAF-003",
       "gaps": "",
-      "note": "DPME said in December 2024 that 96.7% of Presidential Hotline complaints were resolved and that hotline reports are published, a yes to question 4. Complaints taken by phone and email are logged and assigned to departments and municipalities in a web system.",
-      "as_at": "2026-11-04"
+      "note": "Stage 5 standard (R210): Presidential Hotline resolved 59% of complaints from April to October 2025 and 991 of 1,832 (about 54%) in the first quarter of 2025/26. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

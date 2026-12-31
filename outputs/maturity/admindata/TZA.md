@@ -10,4 +10,4 @@
 
 ***Also on file***. [Crime Statistics Management Information System (CSMIS)](<https://www.nbs.go.tz/uploads/statistics/documents/en-1734514885-TSMP_II_Strategy.pdf>).
 
-***Not found***. No source found shows statistics from three administrative sources, each published twice in the last three years.
+***Not found***. No source found shows that half or more of the administrative sources named in the national statistics strategy yield statistics published every year.

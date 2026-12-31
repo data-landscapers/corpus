@@ -105,9 +105,9 @@
     "A source from 2023 or later says government's own staff run, maintain or built one of its systems.",
     "A government agency or state company builds, hosts or runs systems for the rest of government, by a source from 2023 or later.",
     "A system built by government staff, not a contractor, went live in the last three years.",
-    "Three or more of the government's systems, each named, were built, run or maintained by its own staff, with no contractor named doing the work, by a source from the past three years."
+    "Half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are built, run or maintained by the government's own staff."
    ],
-   "criteria_of": "660df542d559"
+   "criteria_of": "5140a0eb7e62"
   }
  ],
  "classes": [

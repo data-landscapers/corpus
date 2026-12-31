@@ -8,4 +8,4 @@
 
 ***Also on file***. [Gouvernemental Centralisé](<https://www.ecofinagency.com/news-digital/1212-51337-central-african-republic-launches-unified-digital-portal-for-all-public-services>); [CEMAC-Data](<https://7joursinfo.com/actualites/cemac-acceleration-de-la-modernisation-des-systemes-statistiques-avec-ladoption-du-sdmx-et-la-migration-vers-lodp-2-0/>).
 
-***Not found***. No source found since November 2024 names or counts four or more public bodies publishing data.
+***Not found***. No source found shows that half or more of the ministries publish data for download in an open format.

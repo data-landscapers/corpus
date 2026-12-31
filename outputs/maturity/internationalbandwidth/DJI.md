@@ -8,4 +8,4 @@
 
 ***Also on file***. [DARE1 southward extension (Mombasa to Mtunzini)](<https://www.connectingafrica.com/connectivity/dare1-subsea-cable-to-link-kenya-to-south-africa>). [Wingu Africa Djibouti cable landing station and data centre](<https://www.connectingafrica.com/data-centers/wingu-africa-secures-60m-to-fuel-east-african-expansion>). [AMS-IX Djibouti](<https://www.connectingafrica.com/data-centers/wingu-africa-secures-60m-to-fuel-east-african-expansion>). [DjIX](<https://www.connectingafrica.com/data-centers/wingu-africa-secures-60m-to-fuel-east-african-expansion>). [PEACE](<https://www.submarinenetworks.com/en/nv/news/djibouti-telecom-builds-a-new-cable-landing-station-in-djibouti-city>). [2Africa](<https://www.submarinenetworks.com/en/nv/news/djibouti-telecom-builds-a-new-cable-landing-station-in-djibouti-city>).
 
-***Not found***. No source found says capacity is sold on regulated wholesale terms.
+***Not found***. No source found shows that two independent routes are in service, and half or more of the country's internet providers buy capacity on them on open-access or regulated wholesale terms.

@@ -60,9 +60,9 @@
     "An exchange point is in service: networks hand each other traffic there directly, whoever runs it.",
     "A global content network such as Google, Meta, Akamai, Netflix or Cloudflare has a cache at the exchange or peers there.",
     "The exchange's traffic is shown growing: figures at two dates a year or more apart, the later higher and from the past three years.",
-    "The exchange reaches beyond one city: a second exchange or point of presence in another city, or operators from other countries peering there."
+    "Half or more of the country's licensed internet providers exchange traffic at its exchanges."
    ],
-   "criteria_of": "769c128c58ce"
+   "criteria_of": "322783f5ec14"
   }
  ],
  "classes": [

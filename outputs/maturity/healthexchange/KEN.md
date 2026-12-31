@@ -10,4 +10,4 @@
 
 ***Also on file***. [Kenya Core FHIR Implementation Guide](<https://build.fhir.org/ig/IntelliSOFT-Consulting/Kenya-core-FHIR-IG/>). [national HIE](<https://build.fhir.org/ig/IntelliSOFT-Consulting/Kenya-core-FHIR-IG/>). [Kenya Patient Summary FHIR Implementation Guide](<https://build.fhir.org/ig/IntelliSOFT-Consulting/Kenya-Patient-Summary-FHIR-IG/>). [Kenya Digital Health Superhighway](<https://build.fhir.org/ig/IntelliSOFT-Consulting/Kenya-Patient-Summary-FHIR-IG/>). [Biometric Health Identification (BHI)](<https://www.health.go.ke/ministry-health-launches-biometric-health-identification-advances-digital-health-transformation>). [Social Health Authority claims system](<https://citizen.digital/article/health-cs-duale-dismisses-claims-ksh12b-sha-funds-paid-to-private-firm-n387700>).
 
-***Not found***. No source found says patient records are linked by the national ID or the biometric health identifier.
+***Not found***. No source found shows that half or more of patients' records are linked across systems through the national ID or a national health identifier.

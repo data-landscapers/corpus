@@ -10,4 +10,4 @@
 
 ***Also on file***. [VaMozDIGITAL!](<https://maputo.aics.gov.it/en/home/field-office/delegated-cooperation/vamozdigital/>).
 
-***Not found***. No source found since October 2023 says a science or technology park is in service with tenants.
+***Not found***. No source found shows that A technology park or hub with programmes is in service in half or more of the country's regions or provinces.

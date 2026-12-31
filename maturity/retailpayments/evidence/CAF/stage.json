@@ -9,10 +9,10 @@
       "switch": "national",
       "cap": "",
       "flags": "",
-      "stage_sources": "CAF-010;CAF-014",
+      "stage_sources": "CAF-023;CAF-022;CAF-017",
       "gaps": "",
-      "note": "GIMACPAY, the CEMAC regional switch, connects banks and mobile money wallets in each member state, and 2026 sources show it still carrying payments for them, so 5 (Bill, 2026-12-01, message 201).",
-      "as_at": "2026-12-06"
+      "note": "Stage 5 standard (R210): GIMAC lists four banks and Orange Money; BEAC's report counts four banks in the country and all e-money operators live on GIMACPAY. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -8,4 +8,4 @@
 
 ***Also on file***. [Digital National Identification System (DNIS)](<https://www.osagsomalia.com/media/documents/bulletins-contents/cabinet-decisions/2024/Xeer-nidaamiyaha_Sharciga_Aqoonsiga_Diiwaan-galinta_Dadwaynaha.pdf>).
 
-***Not found***. Nothing on the four questions.
+***Not found***. No source found shows that the law has been applied repeatedly in the past three years, four or more cases or an official count, and one case at least recognises an identity issued by another African state.

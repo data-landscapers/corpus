@@ -8,4 +8,4 @@
 
 ***Also on file***. [Instance nationale d'accès à l'information (INAI)](<https://inai.tn/wp-content/uploads/2016/03/loi-22-inai.pdf>); [Loi n°63 de 2004 sur la protection des données personnelles](<https://www.lapresse.tn/2025/12/01/donnees-personnelles-et-acces-a-linformation-lexecutif-engage-une-mise-a-jour-urgente-du-cadre-juridique/>).
 
-***Not found***. No decision, order or penalty on a request, and no published figures of requests, has been found in the last three years.
+***Not found***. No source found gives four or more dated decisions under the law in the past three years, or an official count of requests or complaints decided.

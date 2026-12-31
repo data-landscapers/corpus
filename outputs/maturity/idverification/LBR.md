@@ -10,4 +10,4 @@
 
 ***Also on file***. [The NIR national ID database](<https://techpoint.africa/news/liberia-link-national-id-cards-deadline>). [The National Biometric Identification System](<https://idtechwire.com/liberia-appoints-steering-committee-to-oversee-national-biometric-id-rollout-by-april-2026>). [Its e-verification platform](<https://idtechwire.com/liberia-makes-biometric-id-cards-mandatory-for-citizens-and-residents>). [The Liberia Integrated Tax Administration](<https://revenue.lra.gov.lr/wp-content/uploads/2024/06/LRA-2023-ANNUAL-REPORT-June-30-2024.pdf>).
 
-***Not found***. No figure for checks against the ID, or count of the services relying on it, has been found.
+***Not found***. No source found shows that half or more of the ministries, or of the banks, check people against the national ID, and the checks are counted.

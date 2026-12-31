@@ -1,6 +1,6 @@
 # Land: land
 
-*As at 2026-11-11.*
+*As at 2026-11-12.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The AU Framework and Guidelines on Land Policy asks for a computerised land info
 | 2 Under way | Yes to 1 |
 | 3 In service | Yes to 2 |
 | 4 Maps or valuation | Yes to 3 |
-| 5 Linked to tax | Yes to 4 |
+| 5 Mature | The land system holds half or more of the country's registered parcels, and land tax, duty or rates are assessed or paid from it. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 5 |
-| 4 Operating | 4 |
+| 5 Mature | 0 |
+| 4 Operating | 9 |
 | 3 Established | 16 |
 | 2 Nascent | 17 |
 | 1 Absent | 1 |
@@ -29,42 +29,6 @@ The AU Framework and Guidelines on Land Policy asks for a computerised land info
 | No evidence | 6 |
 
 ## Countries
-
-### Ethiopia: 5 Mature
-
-The land system was linked to land or property tax in 2025.
-
-- The eLand platform's own site says it has tax calculation and an integrated payment system for land taxes, fees and charges, with receipts and revenue reports ([source, 2025](https://land.et)).
-- The eLand platform's own site says citizens submit applications for ownership transfer, lease registration, and mortgage and court injunction registration online, and lists Bishoftu, Adama and Shagar in Oromia Region as cities currently using it ([source, 2025](https://land.et)).
-
-### Kenya: 5 Mature
-
-The land system was linked to land or property tax in 2026.
-
-- The State Department for Lands says stamp duty is assessed and paid digitally through the NSDM within ArdhiSasa via Ardhipay, with KES1.946 billion collected in two months ([source, 2026-02-16](https://lands.go.ke/state-department-lands-rolls-out-nsdm-countrywide-making-land-transactions-faster-and-transparent)).
-- The State Department for Lands and Physical Planning says that from 20 July 2026 all land transactions in the newly onboarded Mombasa registration sections are processed exclusively on the live Ardhisasa platform and manual processing ceases there, after earlier rollouts in Nairobi (2021), Murang'a, Isiolo, Mombasa Island and Mombasa Blocks XVI and XVII (21 July 2025) ([source, 2026-07-20](https://lands.go.ke/state-department-lands-expands-digitization-mombasa-bringing-more-land-transactions-ardhisasa)).
-
-### Nigeria: 5 Mature
-
-The land system was linked to land or property tax in 2025.
-
-- The KW-IRS chairman says the KW-IRS online payment platform is integrated with the new land system, so land and related payments are made online ([source, 2025-10-20](https://von.gov.ng/kwara-government-launches-digital-land-administration-process/)).
-- Kwara State launched its KW-GIS-based digital land information system, and the KW-IRS chairman says investors and titleholders can now register land, process CofO and obtain building approvals online ([source, 2025-10-20](https://von.gov.ng/kwara-government-launches-digital-land-administration-process/)).
-
-### Rwanda: 5 Mature
-
-The land system was linked to land or property tax in 2026.
-
-- Minister Arakwiye said LAIS has been connected to other national systems including Irembo and the tax payment system ([source, 2026-02](https://ickjournalism.com/impamvu-u-rwanda-rukeneye-abakozi-3000-bo-gutanga-serivisi-zubutaka/)).
-- Minister of Environment Bernadette Arakwiye said Rwanda's LAIS electronic system holds all land and owner data and handles land registration, boundary correction and transfers, with over 800,000 files a year processed and 864,000 files received in 2025 ([source, 2026-02](https://ickjournalism.com/impamvu-u-rwanda-rukeneye-abakozi-3000-bo-gutanga-serivisi-zubutaka/)).
-
-### Uganda: 5 Mature
-
-Land transfers ran through a national system joined to mapping, valuation and tax records in 2024; only one source reports the tax link.
-
-- IGAD says Uganda's Land Information System integrates land records with taxation (Uganda Revenue Authority) ([source, 2024-02](https://igad.int/igad-land-governance-twinning-exercise-between-uganda-and-ethiopia/)).
-- The Ministry of Lands says the DeSINLISI national roll-out fully integrated land registration, land administration, surveying and mapping, physical planning and property valuation in the UgNLIS ([source, 2020-02](https://web.archive.org/web/20241201183348/https://mlhud.go.ug/ugnlis/)).
-- The Ministry of Lands says the UgNLIS, rolled out nationally between February 2015 and February 2020, is a computerized system through 22 Ministry Zonal Offices that reduces the time to check, update and transfer land ([source, 2020-02](https://web.archive.org/web/20241201183348/https://mlhud.go.ug/ugnlis/)).
 
 ### Algeria: 4 Operating
 
@@ -89,12 +53,48 @@ Land transfers were processed online, joined to the cadastre, from 2025; no sour
 - The tax director general said on 21 March 2025 that the cadastral and geographic databases have been integrated into SYC@D ([source, 2025-03-21](https://www.minute.bf/gestion-du-foncier-le-burkina-se-dote-du-sycd-pour-digitaliser-lacces-aux-titres-de-propriete/)).
 - The Prime Minister launched the SYC@D land and cadastre system on 21 March 2025; the tax director general said the processes implemented let users request, process and receive online a cadastral extract, land allocation certificate and provisional and final transfer orders ([source, 2025-03-21](https://www.minute.bf/gestion-du-foncier-le-burkina-se-dote-du-sycd-pour-digitaliser-lacces-aux-titres-de-propriete/)).
 
+### Ethiopia: 4 Operating
+
+The land system was linked to land or property tax in 2025.
+
+- The eLand platform's own site says it has tax calculation and an integrated payment system for land taxes, fees and charges, with receipts and revenue reports ([source, 2025](https://land.et)).
+- The eLand platform's own site says citizens submit applications for ownership transfer, lease registration, and mortgage and court injunction registration online, and lists Bishoftu, Adama and Shagar in Oromia Region as cities currently using it ([source, 2025](https://land.et)).
+
+### Kenya: 4 Operating
+
+The land system was linked to land or property tax in 2026.
+
+- The State Department for Lands says stamp duty is assessed and paid digitally through the NSDM within ArdhiSasa via Ardhipay, with KES1.946 billion collected in two months ([source, 2026-02-16](https://lands.go.ke/state-department-lands-rolls-out-nsdm-countrywide-making-land-transactions-faster-and-transparent)).
+- The State Department for Lands and Physical Planning says that from 20 July 2026 all land transactions in the newly onboarded Mombasa registration sections are processed exclusively on the live Ardhisasa platform and manual processing ceases there, after earlier rollouts in Nairobi (2021), Murang'a, Isiolo, Mombasa Island and Mombasa Blocks XVI and XVII (21 July 2025) ([source, 2026-07-20](https://lands.go.ke/state-department-lands-expands-digitization-mombasa-bringing-more-land-transactions-ardhisasa)).
+
 ### Namibia: 4 Operating
 
 The land system joined records to survey maps or valuation in 2024; no source found reports a link to tax.
 
 - The presentation says NCLAS has two components, communal deeds and communal cadastre (parcel geometries), linked via a Unique Parcel Identifier ([source, 2024-05-20](https://www.fig.net/resources/proceedings/fig_proceedings/fig2024/ppt/ts02g/TS02G_mazambani_12660_ppt.pdf)).
 - The presentation says NCLAS 1 was rolled out to all Communal Land Boards in 2008 and web-based, server-based NCLAS 2 was introduced in 2014 by the ministry, to register customary and leasehold rights in communal areas ([source, 2024-05-20](https://www.fig.net/resources/proceedings/fig_proceedings/fig2024/ppt/ts02g/TS02G_mazambani_12660_ppt.pdf)).
+
+### Nigeria: 4 Operating
+
+The land system was linked to land or property tax in 2025.
+
+- The KW-IRS chairman says the KW-IRS online payment platform is integrated with the new land system, so land and related payments are made online ([source, 2025-10-20](https://von.gov.ng/kwara-government-launches-digital-land-administration-process/)).
+- Kwara State launched its KW-GIS-based digital land information system, and the KW-IRS chairman says investors and titleholders can now register land, process CofO and obtain building approvals online ([source, 2025-10-20](https://von.gov.ng/kwara-government-launches-digital-land-administration-process/)).
+
+### Rwanda: 4 Operating
+
+The land system was linked to land or property tax in 2026.
+
+- Minister Arakwiye said LAIS has been connected to other national systems including Irembo and the tax payment system ([source, 2026-02](https://ickjournalism.com/impamvu-u-rwanda-rukeneye-abakozi-3000-bo-gutanga-serivisi-zubutaka/)).
+- Minister of Environment Bernadette Arakwiye said Rwanda's LAIS electronic system holds all land and owner data and handles land registration, boundary correction and transfers, with over 800,000 files a year processed and 864,000 files received in 2025 ([source, 2026-02](https://ickjournalism.com/impamvu-u-rwanda-rukeneye-abakozi-3000-bo-gutanga-serivisi-zubutaka/)).
+
+### Uganda: 4 Operating
+
+Land transfers ran through a national system joined to mapping, valuation and tax records in 2024; only one source reports the tax link.
+
+- IGAD says Uganda's Land Information System integrates land records with taxation (Uganda Revenue Authority) ([source, 2024-02](https://igad.int/igad-land-governance-twinning-exercise-between-uganda-and-ethiopia/)).
+- The Ministry of Lands says the DeSINLISI national roll-out fully integrated land registration, land administration, surveying and mapping, physical planning and property valuation in the UgNLIS ([source, 2020-02](https://web.archive.org/web/20241201183348/https://mlhud.go.ug/ugnlis/)).
+- The Ministry of Lands says the UgNLIS, rolled out nationally between February 2015 and February 2020, is a computerized system through 22 Ministry Zonal Offices that reduces the time to check, update and transfer land ([source, 2020-02](https://web.archive.org/web/20241201183348/https://mlhud.go.ug/ugnlis/)).
 
 ### Botswana: 3 Established
 

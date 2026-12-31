@@ -10,4 +10,4 @@
 
 ***Also on file***. [RGPH 2024](<https://www.ins.tn/sites/default/files-ftp3/files/2025-09/PROD-ProtectionSociale-Bulletin-FR.pdf>); [Repertoire National des Entreprises (RNE)](<https://www.ins.tn/publication/statistiques-issues-du-repertoire-national-des-entreprises-2023>).
 
-***Not found***. No source found shows statistics from three administrative sources, each published twice since October 2023.
+***Not found***. No source found shows that half or more of the administrative sources named in the national statistics strategy yield statistics published every year.

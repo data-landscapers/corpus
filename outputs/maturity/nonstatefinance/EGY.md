@@ -10,4 +10,4 @@
 
 ***Also on file***. [Ventures Platform Pan-African Fund II](<https://www.ebrd.com/home/news-and-events/news/2026/ebrd-backs-early-stage-african-technology-companies.html>), [Yomo digital bank](<https://menastartupdigest.com/cib-backed-yomo-digital-bank-plans-egypt-launch-with-300m-investment/>) and [UMAMI's Learning Operating System](<https://techafricanews.com/2026/08/10/umami-launches-ai-powered-learning-operating-system-for-mena-institutions/>).
 
-***Not found***. No source from 2024 on has the government sign a partnership, concession or joint venture that puts private money into a public digital project. None has private investors paying into a state fund.
+***Not found***. No source found shows that from 2024 on, 10 per cent or more of the finance for the country's public digital programmes came from private investors or its own capital market.

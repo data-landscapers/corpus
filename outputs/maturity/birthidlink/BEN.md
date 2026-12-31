@@ -10,4 +10,4 @@
 
 ***Also on file***. [ANIP](<https://beninwebtv.com/benin-50-109-enfants-ont-obtenu-gratuitement-leur-acte-de-naissance-en-septembre/>); [Registre national des personnes physiques](<https://www.lanation.bj/actualites/aristide-adjinacou-directeur-general-de-lanip-nous-voulons-faire-de-chaque-maternite-une-veritable-porte-dentree-vers-lidentite-legale>); [RNPP](<https://fraternite.bj/guichet-unique-de-declaration-des-naissances-au-benin-un-bond-spectaculaire-du-taux-denregistrement-en-six-mois/>); [ANIP national ID (fID)](<https://www.biometricupdate.com/202602/benin-reports-75-of-identification-services-accessed-through-digital-platforms>); [ANIP / RAVIP / NPI](<https://www.lanation.bj/societe/acte-de-naissance-gratuit-derniere-journee-pour-regulariser-lidentite-de-votre-enfant>); [CNIB](<https://beninwebtv.com/benin-la-carte-didentite-biometrique-peut-desormais-etre-renouvelee-en-ligne/>).
 
-***Not found***. No national figure for records exchanged has been found; the one held comes from a ten-facility pilot.
+***Not found***. No source found shows that half or more of the births registered in a year create or update a record in the ID system.

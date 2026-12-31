@@ -10,4 +10,4 @@
 
 ***Also on file***. [Mamor Capital Ventures first fund](<https://www.itweb.co.za/article/mamor-capital-raises-r300m-for-sa-tech-start-ups/KPNG878NLWgq4mwD>); [Yellow Series C](<https://www.weetracker.com/2026/08/21/yellow-series-c-funding-convergence-partners-africa/>).
 
-***Not found***. No source from 2024 on has the state sign a partnership in which a private partner puts a named amount into a public digital project. None shows private investors paying into a state fund.
+***Not found***. No source found shows that from 2024 on, 10 per cent or more of the finance for the country's public digital programmes came from private investors or its own capital market.

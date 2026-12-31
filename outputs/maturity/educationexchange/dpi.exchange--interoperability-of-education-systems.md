@@ -1,6 +1,6 @@
 # Interoperability of education systems: interoperability of education systems
 
-*As at 2026-11-02.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The African Union's Digital Education Strategy asks for an individual, identifie
 | 2 Under way | Yes to 1 |
 | 3 In service | Yes to 2 |
 | 4 One learner ID | Yes to 3 |
-| 5 Linked beyond | Yes to 4 |
+| 5 Mature | Half or more of learner records are linked to the national ID, civil registration, health or social protection. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 1 |
-| 4 Operating | 0 |
+| 5 Mature | 0 |
+| 4 Operating | 1 |
 | 3 Established | 7 |
 | 2 Nascent | 14 |
 | 1 Absent | 2 |
@@ -30,7 +30,7 @@ The African Union's Digital Education Strategy asks for an individual, identifie
 
 ## Countries
 
-### Nigeria: 5 Mature
+### Nigeria: 4 Operating
 
 In 2026 the ministry said learner identification numbers were integrated with national identification numbers through the education data system.
 
@@ -65,7 +65,7 @@ Since at least 2025 the national learner register has taken learner records from
 
 In 2025 the refugee education data system drew on the ministry's records and fed enrolment data back; no shared learner identifier has been found.
 
-- The ERICC working paper states that REMIS, the UNHCR refugee education data system, relies on data from the Ministry's EMIS to incorporate refugee hosting areas and compare quality indicators between refugee and host communities, and that only the Ministry receives REMIS enrolment and attendance data; no date is given, so the document's published date is used ([source, 2025-09-23](https://doi.org/10.6084/m9.figshare.30192664)).
+- The ERICC working paper states that REMIS, the UNHCR refugee education data system, relies on data from the Ministry's EMIS to incorporate refugee hosting areas and compare quality indicators between refugee and host communities, and that UNHCR manages REMIS and shares its data selectively with the Ministry; no date is given, so the document's published date is used ([source, 2025-09-23](https://doi.org/10.6084/m9.figshare.30192664)).
 
 ### Tanzania: 3 Established
 

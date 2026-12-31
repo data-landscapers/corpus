@@ -10,4 +10,4 @@
 
 ***Also on file***. [Comité National Technique pour l'IA (CTN-IA)](<https://www.unesco.org/ethics-ai/fr/gabon>).
 
-***Not found*** No source found gives an enforcement or redress decision under the rules on AI content.
+***Not found***. No source found gives an enforcement or redress decision under the rules on AI content.

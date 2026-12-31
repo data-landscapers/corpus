@@ -9,10 +9,10 @@
       "public": "open",
       "cap": "",
       "flags": "",
-      "stage_sources": "KEN-004;KEN-003",
+      "stage_sources": "KEN-006;KEN-005;KEN-001",
       "gaps": "",
-      "note": "The Case Tracking System runs registry operations (KEN-002), e-filing reached every court in March 2024 (KEN-001, KEN-003), and the Causelist Portal lets anyone find when and where a case is heard (KEN-004). Every step is met, so stage 5.",
-      "as_at": "2026-11-11"
+      "note": "Stage 5 standard (R210): The World Bank finds case tracking and e-filing in all Magistrates' and High Courts; the Judiciary says case tracking is fully operational at all court stations and tribunals. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -8,4 +8,4 @@
 
 ***Also on file***. [National identification card](<https://ulii.org/akn/ug/act/si/2024/67/eng@2024-08-12/source>); [Alien ID card](<https://nilepost.co.ug/news/365341/nira-starts-issuing-ids-to-foreign-nationals>); [National ID card (QR code)](<https://www.parliament.go.ug/news/4571/new-id-system-faces-questions-over-digital-verification>); [Alien identification card](<https://www.newvision.co.ug/category/news/nira-kicks-off-first-registration-of-foreigne-NV_234932_062026>); [Partner Management System](<https://www.newvision.co.ug/category/news/nira-intensifies-birth-registration-drive-lau-NV_234727_062026>).
 
-***Not found***. Nothing on the four questions.
+***Not found***. No source found shows that the law has been applied repeatedly in the past three years, four or more cases or an official count, and one case at least recognises an identity issued by another African state.

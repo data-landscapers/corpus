@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "RWA-003;RWA-002",
-      "gaps": "No source found since November 2023 says the taxpayer number is tied to the national ID.",
+      "gaps": "No source found shows that half or more of active taxpayer numbers are the national ID number or have been checked against it.",
       "note": "Rebuild: the RRA's 2024 notice has taxpayers declare online with their TIN (RWA-003), and its registration page says RDB registration gives a single TIN (RWA-002). That page is dated only 2026, from a source published by the as-at, so inside the window: 3 to 4.",
       "as_at": "2026-11-13"
     }

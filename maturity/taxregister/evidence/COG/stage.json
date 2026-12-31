@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "COG-003;COG-004",
-      "gaps": "No source found says the NIU is the national ID number or is checked against the national ID.",
+      "gaps": "No source found shows that half or more of active taxpayer numbers are the national ID number or have been checked against it.",
       "note": "The NIU file is the tax directorate's computerised taxpayer file, and in October 2025 firms obtained the NIU through the business creation agency and used it for customs declarations. Nothing ties it to the national ID, so not stage 5.",
       "as_at": "2026-11-01"
     }

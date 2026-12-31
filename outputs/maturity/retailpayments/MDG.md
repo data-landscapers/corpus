@@ -10,4 +10,4 @@
 
 ***Also on file***. [My Baobab](<https://techafricanews.com/2026/07/17/airtel-money-madagascar-and-baobab-bank-partner-to-expand-mobile-banking-services/>); [MVola](<https://expression.africa/madagascar-mfs-africa-partners-with-mvola-paving-way-for-financial-inclusion/>).
 
-***Not found***. No source found since October 2023 says a national switch connects wallets and bank accounts.
+***Not found***. No source found shows half or more of the banks and wallet providers connected to one switch, or half or more of adults, wallets or digital payments using it.

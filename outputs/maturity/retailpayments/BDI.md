@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No second source found confirms the central bank's count of institutions joined, or splits it by banks and wallet providers.

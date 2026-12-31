@@ -111,9 +111,9 @@
     "A link between the civil register and the ID system is planned, contracted or piloted, or one body is made responsible for both.",
     "Records pass one way or for one event, such as births feeding the ID system, or one body holds both registers.",
     "Births enrol people in the ID system and deaths retire their ID numbers.",
-    "A source from the past three years gives a figure for records exchanged, numbers retired on death or records reconciled."
+    "Half or more of the births registered in a year create or update a record in the ID system."
    ],
-   "criteria_of": "c09617b9a25f"
+   "criteria_of": "36314c891547"
   }
  ],
  "classes": [
@@ -168,7 +168,7 @@
   "counter": "first",
   "sub": "link",
   "gaps": {
-   "4": "No source found since October 2023 gives a figure for records exchanged between the two.",
+   "4": "No source found shows that half or more of the births registered in a year create or update a record in the ID system.",
    "3": "No source found since October 2023 says births enrol people in the ID system and deaths retire their numbers.",
    "2": "No source found since October 2023 says: is one link in service.",
    "1": "No source found since October 2023 says: is a link under way.",

@@ -12,4 +12,4 @@
 
 ***Also on file***. [Fayda national ID](<https://www.biometricupdate.com/202510/zambia-plans-domestic-digital-id-development-with-help-from-international-partners>); [livestock information systems](<https://developmentgateway.org/blog/a-year-after-usaid-reclaiming-control-of-data-systems/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are built, run or maintained by the government's own staff.

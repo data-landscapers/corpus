@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "5",
+      "stage": "4",
       "standing": "in-force",
       "cover": "applied",
       "cap": "",
       "flags": "",
       "stage_sources": "SSD-003;SSD-002;SSD-001",
-      "gaps": "Nothing on the four questions.",
-      "note": "Rebuild 2026-10-31: The 2024 regulations under the 2018 Civil Registry Act set the PIN and identity cards (SSD-002, SSD-003); the World Bank's criticism of their implementation is not judged. Stage 5 holds.",
-      "as_at": "2026-10-31"
+      "gaps": "No source found shows that the law has been applied repeatedly in the past three years, four or more cases or an official count, and one case at least recognises an identity issued by another African state.",
+      "note": "Rebuild 2026-10-31: The 2024 regulations under the 2018 Civil Registry Act set the PIN and identity cards (SSD-002, SSD-003); the World Bank's criticism of their implementation is not judged. Stage 5 holds. On the stage 5 standard (R210) this is 4: World Bank (May 2026) calls the framework under-implemented; no case count.",
+      "as_at": "2026-12-31"
     }
   ]
 }

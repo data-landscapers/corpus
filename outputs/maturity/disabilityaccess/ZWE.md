@@ -10,4 +10,4 @@
 
 ***Also on file***. [Education Management Information System (EMIS)](<https://www.newzimbabwe.com/zimbabwe-targets-to-re-enrol-out-of-school-learners-as-40000-dropped-out-in-2025-alone/>); [Information Management System for school registration](<https://web.archive.org/web/20260424144650/https://jobs.unicef.org/en-us/job/592432/development-of-an-information-management-system-for-school-registration-at-the-ministry-of-primary-and-secondary-education-harare-zimbabve-5-months-nationals-only-home-based>).
 
-***Not found***. No source found since October 2023 gives the results of an accessibility audit of public websites or digital services.
+***Not found***. No source found shows that an audit or survey finds half or more of public websites or digital services accessible to persons with disabilities.

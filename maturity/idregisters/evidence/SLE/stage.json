@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "SLE-006;SLE-007;SLE-003",
-      "gaps": "No source found since October 2023 gives a figure from checking a register against the ID.",
+      "gaps": "No source found shows that three or more of the five registers have each had half or more of their records checked against the ID.",
       "note": "The head of the civil registration authority said in August 2026 that the national ID number is already used for tax, payroll verification and social security, three main registers. No figure from checking a register against the ID is reported, so not stage 5.",
       "as_at": "2026-12-27"
     }

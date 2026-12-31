@@ -8,4 +8,4 @@
 
 ***Also on file***. [Trans-Saharan fibre-optic backbone](<https://www.actuniger.com/politique/22305-cooperation-niamey-et-alger-reaffirme-leur-engagement-a-concretiser-les-projets-dintegration-africaine.html>); [FTTH (Tout Fibre strategy)](<https://www.echoroukonline.com/%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%A7%D9%84%D8%A3%D9%88%D9%84%D9%89-%D8%A5%D9%81%D8%B1%D9%8A%D9%82%D9%8A%D8%A7-%D9%81%D9%8A-%D9%85%D8%AC%D8%A7%D9%84-%D8%A7%D9%84%D8%B1%D8%A8%D8%B7-%D8%A8>); [Algerie Telecom-Sparkle Italy-Algeria subsea cable (planned, MoU)](<https://www.connectingafrica.com/connectivity/alg-rie-t-l-com-sparkle-plan-subsea-cable-to-link-italy-to-africa>); [FTTH](<https://www.wearetech.africa/en/fils-uk/news/telecom/high-speed-networks-algeria-to-phase-out-copper-switch-to-fiber-by-2027>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that the backbone reaches every province or region, and half or more of the licensed operators buy capacity on it.

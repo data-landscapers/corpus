@@ -43,7 +43,7 @@ Asked in order. Each is answered with a date and a link.
 | 2 Under way | Yes to 1 |
 | 3 Programme | Yes to 2 |
 | 4 Across government | Yes to 3 |
-| 5 Share published | Yes to 4 |
+| 5 Mature | Half or more of the civil service has completed digital-skills training. *(R210)* |
 
 **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114; method §3.3)*. **Two rulings** *(Bill, 2026-10-26)*: a programme open to all civil servants reaches across government with no number trained (message 32: Tunisia and Cameroon stay at 4), and so does a government commitment to train at that scale (message 33: Ghana's 200,000, and Zimbabwe's mandatory training for all, to 4). `study.json` holds this as three aspects: `training` (`inservice`, `underway`, `none`) for stage 1 and questions 1 and 2, `reach` (`wide`) for 3 and `share` (`published`) for 4.
 

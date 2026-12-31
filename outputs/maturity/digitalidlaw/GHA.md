@@ -8,4 +8,4 @@
 
 ***Also on file***. [National Identification System (Ghana Card)](<https://nia.gov.gh/legal-and-regulations/>); [Ghana Card / National Identity Register](<https://www.myjoyonline.com/revised-ghana-card-fees-approved-by-parliament-not-unilaterally-introduced-nia/>); [Identity Verification System Platform (IVSP)](<https://web.archive.org/web/20260812113355/https://www.mint.gov.gh/government-strengthens-identification-verification-system/>).
 
-***Not found***. Nothing on the four questions.
+***Not found***. No source found shows that the law has been applied repeatedly in the past three years, four or more cases or an official count, and one case at least recognises an identity issued by another African state.

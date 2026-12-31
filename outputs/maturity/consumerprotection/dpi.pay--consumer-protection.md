@@ -1,6 +1,6 @@
 # Consumer protection: consumer protection
 
-*As at 2026-11-30.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The African Union's Digital Transformation Strategy asks for consumer protection
 | 2 Drafting | Yes to 1 |
 | 3 Rules in force | Yes to 2 |
 | 4 Complaints handled | Yes to 3 |
-| 5 Enforced | Yes to 4: a sanction against a digital provider or lender, or complaint figures for digital services; figures across all financial services do not count |
+| 5 Mature | Official figures from the past three years show half or more of complaints about digital financial services resolved. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 12 |
-| 4 Operating | 9 |
+| 5 Mature | 4 |
+| 4 Operating | 17 |
 | 3 Established | 11 |
 | 2 Nascent | 3 |
 | 1 Absent | 1 |
@@ -30,7 +30,43 @@ The African Union's Digital Transformation Strategy asks for consumer protection
 
 ## Countries
 
-### Cape Verde: 5 Mature
+### Ethiopia: 5 Mature
+
+Financial institutions resolved 90 percent of 13,626 consumer complaints in the year to June 2025, nearly half of them about mobile banking failures.
+
+- The National Bank of Ethiopia's March 2026 Financial Stability Report says financial institutions resolved 90 percent of 13,626 consumer complaints within 10 working days in the fiscal year (to June 2025), and that nearly half of the complaints were linked to mobile banking transaction failures; no resolution rate for digital complaints is given ([source, 2025-06](https://nbe.gov.et/wp-content/uploads/2026/03/FInancial-Stability-Report_MARCH_2026_.pdf)).
+- The NFIS II assessment, reported by The Reporter, says NFIS II established a dedicated financial consumer protection directorate that achieved a 90 percent complaint resolution rate, while auditors cautioned that consumer safety mechanisms remain ill-equipped for digital fraud, scams and social-engineering risks, given weaknesses in the law on electronic transaction liability ([source, 2026-10-03](https://www.thereporterethiopia.com/53174/)).
+
+### Malawi: 5 Mature
+
+Financial institutions resolved 71,883 of 74,906 consumer complaints in 2024, and 46,969 complaints concerned failed digital financial services.
+
+- The Reserve Bank of Malawi's 2024 annual report says the responsible financial institutions resolved 71,883 of 74,906 consumer complaints (95.9 percent) in 2024, across all financial services; 67,215 complaints were in banking, of which 46,969 concerned failed digital financial services ([source, 2024](https://www.rbm.mw/Home/GetContentFile/?ContentID=61833)).
+- RBM's 2024 report counts 46,969 banking-sector complaints linked to failed digital financial services, where accounts were debited without the service delivered ([source, 2024](https://times.mw/financial-consumer-complaints-increase/)).
+- RBM's 2024 annual report says 1,301 complaints were escalated to the Registrar of financial institutions, of which 655 were resolved ([source, 2024](https://times.mw/financial-consumer-complaints-increase/)).
+
+### Nigeria: 5 Mature
+
+The central bank counted 3,789 of 4,553 electronic and card complaints as resolved or closed in the second half of 2025.
+
+- The Central Bank of Nigeria's December 2025 Financial Stability Report shows 4,553 electronic and card complaints received and 3,789 resolved or closed in July to December 2025 (5,513 received and 4,432 resolved or closed in January to June); fraud complaints are counted separately ([source, 2025-12](https://www.cbn.gov.ng/Out/2026/FPRD/FSR%20DECEMBER%202025%20EDITION%20-%20FINAL%201.07.2026.pdf)).
+- The Central Bank of Nigeria's 2025 annual report says it received 23,129 complaints from consumers of financial services in 2025 and 18,824 were resolved (about 81 percent), across all financial services ([source, 2025](https://www.cbn.gov.ng/Out/2026/CCD/Annual%20Report.pdf)).
+- EFInA's communique of the 11 December 2025 townhall says the CBN's Consumer Protection and Financial Inclusion Department takes escalated complaints from users of banks and providers by email, operates 24/7 and reports 94% month-on-month timely resolution ([source, 2025-12-11](https://efina.org.ng/wp-content/uploads/2025/12/Ask-the-Regulator-Communique-1.1-December-2025.pdf)).
+
+### Uganda: 5 Mature
+
+Payment licensees resolved 150,805 of the 159,235 complaints they received in the last quarter of 2025.
+
+- The Bank of Uganda's National Payment Systems newsletter says payment licensees received 159,235 complaints in October to December 2025 and resolved 150,805, a resolution rate of 94.7 percent ([source, 2025-12](https://bou.or.ug/uploads/Bo_U_Financial_Inclusion_Newsletter_April_2026_e3db7a74e9.pdf)).
+- The Bank of Uganda's 2025/26 annual report says Tier I, II and III institutions reported 414,815 customer complaints in FY2025/26, 154,683 of them (37.29 percent) on mobile money and mobile banking, and that 99.9 percent of all complaints were resolved within six months ([source, 2026-06](https://bou.or.ug/uploads/Bo_U_Annual_Report_2025_2026_83e022e02d.pdf)).
+
+### Burkina Faso: 4 Operating
+
+A financial mediator took complaints, e-money included, in 2024; no source found reports enforcement figures since 2023.
+
+- The report says decree 2022-1066 of 9 December 2022 created the Observatoire de la qualité des services financiers (OQSF-BF) with financial mediation between providers, including electronic money issuers, and users, and that the UEMOA Banking Commission can also be seized when a complaint is unsatisfied ([source, 2024-12](https://web.archive.org/web/20251018110847/https://www.finances.gov.bf/fileadmin/user_upload/storage/Etude_diagnostique_mecanismes_de_recours_interne_des_PSF_Rapport_Final.pdf)).
+
+### Cape Verde: 4 Operating
 
 Cabo Verde's payment-services law is applied to digital banking, and the central bank handles and counts internet-banking complaints.
 
@@ -38,88 +74,13 @@ Cabo Verde's payment-services law is applied to digital banking, and the central
 - A Banco de Cabo Verde official says the BCV handles complaints about digital payment systems, though often cannot resolve them where the user caused the failure ([source, 2025-03-19](https://www.asemana.cv/index.php/atualidade/14109-maior-parte-das-fraudes-acontece-por-uso-indevido-dos-sistemas-de-pagamentos-digitais-bcv)).
 - The Banco de Cabo Verde recorded 10 complaints about internet banking among 169 banking complaints in 2024, and banks refunded complainants 3.25 million escudos, mainly for unauthorised card and internet-banking transactions ([source, 2024](https://www.bcv.cv/SiteCollectionDocuments/2025/RSC%202024.pdf)).
 
-### Cote d'Ivoire: 5 Mature
+### Cote d'Ivoire: 4 Operating
 
 The regional banking commission withdrew an e-money institution's licence in 2024 for weak client protection, and a mediating observatory takes complaints.
 
 - The UMOA Banking Commission says it withdrew on 23 September 2024 the e-money institution licence of Africa Digital Finance, based in Cote d'Ivoire, citing weaknesses including client protection and e-money issuance and distribution ([source, 2024-09-23](https://www.cb-umoa.org/fr/actualites/publication-de-sanctions-disciplinaires-et-pecuniaire-prononcees-par-le-college-de)).
 - Launch Base Africa reports the BCEAO capped PI-SPI transfer fees to protect consumers, free under 8,000 CFA francs a day and 0.8 per cent above, in force from 2 November 2026 and applying in Cote d'Ivoire ([source, 2026-11-02](https://launchbaseafrica.com/2026/11/03/failed-transfers-hidden-fees-and-phantom-aliases-inside-the-messy-birth-of-west-africas-unified-payments-network/)).
 - The OQSF-CI executive secretary says consumers can bring complaints on financial services to the Observatoire through a green line, an email address and a website, and that financial mediation is part of its consumer-protection mission ([source, 2025-07-03](https://infocentrale.net/2025/07/05/entretien-zoom-sur-les-plateformes-digitales-pour-saisir-loqsf-en-cote-divoire/)).
-
-### Ghana: 5 Mature
-
-The central bank revoked an e-money licence in July 2026 and shut over 400 illegal online lenders in 2025.
-
-- Bank of Ghana, with EOCO and the Cyber Security Authority, said it had uncovered and shut down over 400 illegal online lending operators ([source, 2025-10-15](https://www.graphic.com.gh/business/business-news/ghana-news-bog-eoco-crack-down-on-400-illegal-online-lenders.html)).
-- The Bank of Ghana reports 23 complaints against payment systems and service providers in 2023, digital-fraud complaints rising 48% on 2022, and monetary awards and refunds of GHS 3,803,073.61 across all complaints ([source, 2023](https://www.bog.gov.gh/wp-content/uploads/2024/07/2023-COMPLAINTS-MANAGEMENT-REPORT_Publication.pdf)).
-
-### Kenya: 5 Mature
-
-The competition authority reported 355 complaints about digital lenders in the year to June 2025, five times the year before.
-
-- Business Daily reports Competition Authority of Kenya data showing borrower complaints about digital lenders rose to 355 cases in the year to June 2025 from 67 the year before ([source, 2025-06](https://www.businessdailyafrica.com/bd/economy/complaints-about-digital-lenders-jump-five-times--5528224)).
-
-### Malawi: 5 Mature
-
-The central bank counted nearly 47,000 complaints about failed digital financial services in 2024.
-
-- RBM's 2024 report counts 46,969 banking-sector complaints linked to failed digital financial services, where accounts were debited without the service delivered ([source, 2024](https://times.mw/financial-consumer-complaints-increase/)).
-- Malawi recorded 36,481 complaints of digital payment challenges out of 396.6 million digital transactions from April 2023 to March 2024, as stated by RBM's Deputy Governor ([source, 2024-03](https://times.mw/reserve-bank-of-malawi-demands-seamless-digital-payment-systems/)).
-
-### Mozambique: 5 Mature
-
-The central bank reported 44 complaints against mobile money providers in the first half of 2026.
-
-- Banco de Mocambique reports 44 mobile money complaints in the first half of 2026 (Vodafone M-Pesa 26, M-Mola 18) and says it issued directives for correction, including reimbursement of MZN 73,243,072 in improperly charged fees, across all complaints ([source, 2026-06](https://bancomoc.mz/media/ofiltvbv/dsc_comunicado_estati-sticas-das-reclamac-o-es-recebidas-no-banco-de-moc-ambique-contra-instituic-o-es-financeiras-no-i-semestre-de-2026_v01_en.pdf)).
-
-### Nigeria: 5 Mature
-
-Enforcement of consumer protection in digital finance was reported in 2026.
-
-- TechCabal reports MTN suspended its airtime lending in April 2026 under a regulatory suspension linked to the FCCPC's new requirements, cutting the lending base to about a quarter of its first-quarter run rate and costing about 50 billion naira in first-half revenue ([source, 2026-04](https://techcabal.com/2026/08/24/mtn-sees-nigeria-rebound-as-airtime-lending-returns/)).
-
-### Senegal: 5 Mature
-
-The finance minister banned two unlicensed online lenders in 2024, fee caps protect transfer users from 2026 and a mediator takes complaints.
-
-- Senegal's finance and budget minister signed a note on 10 January 2024 banning the online lending apps Ouest Credit and SenePret, which offered savings collection and credit without authorisation, and told the public to stop dealing with them ([source, 2024-01-10](https://www.digitalbusiness.africa/senegal-le-ministre-des-finances-proscrit-les-plateformes-de-credit-en-ligne-ouest-credit-et-senepret/)).
-- Launch Base Africa reports the BCEAO capped PI-SPI transfer fees to protect consumers, free under 8,000 CFA francs a day and 0.8 per cent above, in force from 2 November 2026 and applying in Senegal ([source, 2026-11-02](https://launchbaseafrica.com/2026/11/03/failed-transfers-hidden-fees-and-phantom-aliases-inside-the-messy-birth-of-west-africas-unified-payments-network/)).
-- The Observatoire de la qualité des services financiers, under the Ministry of Finance since 2009, handled 475 new disputed files in 2025 (379 in 2024) through mediation, 357 of them banking, microfinance, financial institutions and La Poste ([source, 2025](https://aps.sn/mediation-financiere-475-dossiers-traites-en-2025-contre-379-en-2024-oqsf/)).
-
-### Seychelles: 5 Mature
-
-The central bank published complaint figures for payment service providers for 2025.
-
-- The Central Bank of Seychelles reports that payment service providers received 25 complaints in 2025 (14 in the first half, 11 in the second) ([source, 2025](https://www.cbs.sc/Downloads/ConsumerProtection/ComplaintsData/Consumer%20Complaints%20Data%20-H1%20and%20H2%202025.pdf)).
-
-### South Africa: 5 Mature
-
-Credit rules bound digital lenders in 2026 and the financial ombud reported digital banking fraud as 39% of 2025 cases; no sanction has been found.
-
-- The National Financial Ombud South Africa Banking Division reports that mobile banking and internet banking fraud were the highest complaint generators in 2025, 39% of all cases it received ([source, 2025-12-15](https://nfosa.co.za/nfo-banking-division-returns-r60-million-to-consumers-in-2025/)).
-- The article (Magolego, Financial Regulation Journal, 2026-02-18) states that the National Credit Act affordability assessment, sections 81 and 82 read with Regulation 23A, is a conduct and consumer protection requirement applying to credit providers including digital lenders, with debt review and reckless lending findings as remedies ([source, 2026-02-18](https://financialregulationjournal.co.za/2026/02/18/credit-risk-and-affordability-in-south-african-credit-regulation-distinguishing-two-assessments-in-a-digital-credit-environment/)).
-- The National Financial Ombud South Africa Banking Division resolved disputes in 2025 and reports that mobile banking and internet banking fraud were the highest complaint generators, 39% of all cases received ([source, 2025-12-15](https://nfosa.co.za/nfo-banking-division-returns-r60-million-to-consumers-in-2025/)).
-
-### Tanzania: 5 Mature
-
-The central bank barred 69 digital lending apps in 2024 for breaching its consumer protection guidance.
-
-- The Bank of Tanzania named 69 digital lending apps on 21 November 2024 as unlicensed and failing the August 2024 guidance note, barred them from lending, and said it was working with the TCRA to block them ([source, 2024-11-21](https://www.bot.go.tz/Adverts/PressRelease/en/2024112512091545.pdf)).
-- Nukta Habari reports the Bank of Tanzania on 21 November 2024 cancelled the permits of 69 online lending apps for breaching licence conditions, including failing to protect customer privacy ([source, 2024-11-21](https://nukta.co.tz/bot-yafuta-vibali-vya-apps-69-zinazotoa-mikopo-mtandaoni)).
-
-### Uganda: 5 Mature
-
-Uganda's central bank takes complaints about digital finance; 154,683 mobile money and mobile banking complaints were reported in 2026.
-
-- Umra officials said the authority had received multiple complaints from clients about licensed digital lenders still harassing them ([source, 2024-06](https://www.monitor.co.ug/uganda/news/national/online-lenders-harassing-borrowers-risk-closure-4645060)).
-- The Bank of Uganda runs a Financial Consumer Empowerment Mechanism that takes customer complaints about supervised financial institutions after 21 days without a satisfactory answer from the institution, guided by the Mobile Money Guidelines 2013 among others ([source, 2024-04-29](https://govinfohub.go.ug/index.php/2024/04/29/bou-details-redress-procedure-for-aggrieved-bank-customers/)).
-- A Daily Monitor columnist reports that institutions logged 154,683 complaints about mobile money and mobile banking in the last financial year, more than a third of the total ([source, 2026](https://www.monitor.co.ug/uganda/oped/commentary/who-protects-us-when-digital-banking-fails--11262694)).
-
-### Burkina Faso: 4 Operating
-
-A financial mediator took complaints, e-money included, in 2024; no source found reports enforcement figures since 2023.
-
-- The report says decree 2022-1066 of 9 December 2022 created the Observatoire de la qualité des services financiers (OQSF-BF) with financial mediation between providers, including electronic money issuers, and users, and that the UEMOA Banking Commission can also be seized when a complaint is unsatisfied ([source, 2024-12](https://web.archive.org/web/20251018110847/https://www.finances.gov.bf/fileadmin/user_upload/storage/Etude_diagnostique_mecanismes_de_recours_interne_des_PSF_Rapport_Final.pdf)).
 
 ### Eswatini: 4 Operating
 
@@ -128,13 +89,6 @@ The central bank's ombudsman took complaints, mobile money included, in 2026; en
 - The World Bank FSAP note says a CBE Ombudsman and an FSRA Ombudsman have been in place for several years taking complaints about credit, transaction and savings products, the CBE one without finalized procedural rules ([source, 2024-10](https://documents1.worldbank.org/curated/en/099082525170036534/pdf/P505756-da939ce0-36a3-4072-9fbb-8f90280267ab.pdf)).
 - The Central Bank of Eswatini says a consumer unsatisfied with a financial institution's response to a complaint can escalate it to the CBE's Ombudsman, and that the Market Conduct and Consumer Protection Unit supervises institutions including mobile money service providers ([source, 2026](https://www.centralbank.org.sz/market-conduct-consumer-protection-unit/)).
 
-### Ethiopia: 4 Operating
-
-A financial consumer protection directorate took complaints in 2026; enforcement on digital financial services is not on record.
-
-- The NFIS II assessment, reported by The Reporter, says NFIS II established a dedicated financial consumer protection directorate that achieved a 90 percent complaint resolution rate, while auditors cautioned that consumer safety mechanisms remain ill-equipped for digital fraud, scams and social-engineering risks, given weaknesses in the law on electronic transaction liability ([source, 2026-10-03](https://www.thereporterethiopia.com/53174/)).
-- The National Bank of Ethiopia states that financial institutions are required to inform customers about fraud risks and their responsibilities in safeguarding financial instruments under Articles 5.1.7 and 5.2.8 of Financial Consumer Protection Directive No. FCP/01/2020, and instructs banks, payment instrument issuers and microfinance institutions to run a fraud awareness campaign ([source, 2026-03-25](https://nbe.gov.et/announcements/)).
-
 ### Gabon: 4 Operating
 
 The financial mediator takes mobile money complaints as of November 2026; enforcement on digital finance is not known.
@@ -142,11 +96,30 @@ The financial mediator takes mobile money complaints as of November 2026; enforc
 - Gabon's financial mediator, interviewed on 12 November 2026, takes free complaints from clients of payment establishments such as Moov Money and Airtel Money, alongside banks, microfinance and insurers falling under the CNEF ([source, 2026-11-12](https://agpgabon.ga/gabon-mediation-financiere-interview-la-mise-en-place-de-cette-nouvelle-entite-vise-a-renforcer-la-protection-du-consommateur-dixit-axcele-kissangou-mouele/)).
 - CEMAC Regulation 01/20 of 3 July 2020 on consumer protection for banking products and services, with a Prime Minister's decree of 21 March 2024 and two ministerial arrets of 7 January 2025, sets the financial mediation framework, covering payment institutions and mobile money disputes ([source, 2025-01-07](https://www.echosdeleco.com/articles/mediation-financiere-le-gabon-lance-officiellement-son-dispositif-le-26-octobre)).
 
+### Ghana: 4 Operating
+
+The central bank revoked an e-money licence in July 2026 and shut over 400 illegal online lenders in 2025.
+
+- Bank of Ghana, with EOCO and the Cyber Security Authority, said it had uncovered and shut down over 400 illegal online lending operators ([source, 2025-10-15](https://www.graphic.com.gh/business/business-news/ghana-news-bog-eoco-crack-down-on-400-illegal-online-lenders.html)).
+- The Bank of Ghana reports 23 complaints against payment systems and service providers in 2023, digital-fraud complaints rising 48% on 2022, and monetary awards and refunds of GHS 3,803,073.61 across all complaints ([source, 2023](https://www.bog.gov.gh/wp-content/uploads/2024/07/2023-COMPLAINTS-MANAGEMENT-REPORT_Publication.pdf)).
+
+### Kenya: 4 Operating
+
+The competition authority reported 355 complaints about digital lenders in the year to June 2025, five times the year before.
+
+- Business Daily reports Competition Authority of Kenya data showing borrower complaints about digital lenders rose to 355 cases in the year to June 2025 from 67 the year before ([source, 2025-06](https://www.businessdailyafrica.com/bd/economy/complaints-about-digital-lenders-jump-five-times--5528224)).
+
 ### Lesotho: 4 Operating
 
 The central bank's consumer protection division handled financial complaints in 2026; no source found reports enforcement on digital financial services.
 
 - The Central Bank of Lesotho's Financial Consumer Protection Division handles and resolves financial complaints, and the bank plans to train its staff in complaints data analysis ([source, 2026-02](https://newsdayonline.co.ls/cbl-tightens-financial-customer-protection-efforts/)).
+
+### Mozambique: 4 Operating
+
+The central bank reported 44 complaints against mobile money providers in the first half of 2026.
+
+- Banco de Mocambique reports 44 mobile money complaints in the first half of 2026 (Vodafone M-Pesa 26, M-Mola 18) and says it issued directives for correction, including reimbursement of MZN 73,243,072 in improperly charged fees, across all complaints ([source, 2026-06](https://bancomoc.mz/media/ofiltvbv/dsc_comunicado_estati-sticas-das-reclamac-o-es-recebidas-no-banco-de-moc-ambique-contra-instituic-o-es-financeiras-no-i-semestre-de-2026_v01_en.pdf)).
 
 ### Namibia: 4 Operating
 
@@ -161,6 +134,28 @@ A body took complaints about digital financial services in 2026; enforcement is 
 
 - NBR says customers with unresolved eKash problems may complain to the National Bank of Rwanda through the Intumwa chatbot by SMS, WhatsApp, website and social media ([source, 2026-08-05](https://www.bnr.rw/documents/Press_Release-_Update_on_the_Performance_of_eKash_Aug_2026.pdf)).
 
+### Senegal: 4 Operating
+
+The finance minister banned two unlicensed online lenders in 2024, fee caps protect transfer users from 2026 and a mediator takes complaints.
+
+- Senegal's finance and budget minister signed a note on 10 January 2024 banning the online lending apps Ouest Credit and SenePret, which offered savings collection and credit without authorisation, and told the public to stop dealing with them ([source, 2024-01-10](https://www.digitalbusiness.africa/senegal-le-ministre-des-finances-proscrit-les-plateformes-de-credit-en-ligne-ouest-credit-et-senepret/)).
+- Launch Base Africa reports the BCEAO capped PI-SPI transfer fees to protect consumers, free under 8,000 CFA francs a day and 0.8 per cent above, in force from 2 November 2026 and applying in Senegal ([source, 2026-11-02](https://launchbaseafrica.com/2026/11/03/failed-transfers-hidden-fees-and-phantom-aliases-inside-the-messy-birth-of-west-africas-unified-payments-network/)).
+- The Observatoire de la qualité des services financiers, under the Ministry of Finance since 2009, handled 475 new disputed files in 2025 (379 in 2024) through mediation, 357 of them banking, microfinance, financial institutions and La Poste ([source, 2025](https://aps.sn/mediation-financiere-475-dossiers-traites-en-2025-contre-379-en-2024-oqsf/)).
+
+### Seychelles: 4 Operating
+
+The central bank published complaint figures for payment service providers for 2025.
+
+- The Central Bank of Seychelles reports that payment service providers received 25 complaints in 2025 (14 in the first half, 11 in the second) ([source, 2025](https://www.cbs.sc/Downloads/ConsumerProtection/ComplaintsData/Consumer%20Complaints%20Data%20-H1%20and%20H2%202025.pdf)).
+
+### South Africa: 4 Operating
+
+Credit rules bound digital lenders in 2026 and the financial ombud reported digital banking fraud as 39% of 2025 cases; no sanction has been found.
+
+- The National Financial Ombud South Africa Banking Division reports that mobile banking and internet banking fraud were the highest complaint generators in 2025, 39% of all cases it received ([source, 2025-12-15](https://nfosa.co.za/nfo-banking-division-returns-r60-million-to-consumers-in-2025/)).
+- The article (Magolego, Financial Regulation Journal, 2026-02-18) states that the National Credit Act affordability assessment, sections 81 and 82 read with Regulation 23A, is a conduct and consumer protection requirement applying to credit providers including digital lenders, with debt review and reckless lending findings as remedies ([source, 2026-02-18](https://financialregulationjournal.co.za/2026/02/18/credit-risk-and-affordability-in-south-african-credit-regulation-distinguishing-two-assessments-in-a-digital-credit-environment/)).
+- The National Financial Ombud South Africa Banking Division resolved disputes in 2025 and reports that mobile banking and internet banking fraud were the highest complaint generators, 39% of all cases received ([source, 2025-12-15](https://nfosa.co.za/nfo-banking-division-returns-r60-million-to-consumers-in-2025/)).
+
 ### Sudan: 4 Operating
 
 Sudan's central bank set rules for digital finance in 2026 and takes complaints that banks leave unresolved; no complaint figures are known.
@@ -168,6 +163,13 @@ Sudan's central bank set rules for digital finance in 2026 and takes complaints 
 - The Director General of Payment Systems says users unresolved by their bank should escalate complaints to the Central Bank of Sudan through its announced complaint channels ([source, 2026-11-27](https://sudanhorizon.com/cbs-director-general-of-payment-systems-the-war-has-shown-digital-payment-is-no-longer-an-option/)).
 - The Central Bank of Sudan sets the framework and upper limits for service fees and requires banks and providers to display them clearly, and requires strong authentication of wallet providers, says its Director General of Payment Systems ([source, 2026-11-27](https://sudanhorizon.com/cbs-director-general-of-payment-systems-the-war-has-shown-digital-payment-is-no-longer-an-option/)).
 - CBOS Circular 7/2026 sets binding minimum rules for USSD financial services: fee disclosure, no debit on failed transactions, free SMS confirmations, 24-hour support and complaint resolution within 48 hours ([source, 2026-03-31](https://cbos.gov.sd/ar/node/24567/)).
+
+### Tanzania: 4 Operating
+
+The central bank barred 69 digital lending apps in 2024 for breaching its consumer protection guidance.
+
+- The Bank of Tanzania named 69 digital lending apps on 21 November 2024 as unlicensed and failing the August 2024 guidance note, barred them from lending, and said it was working with the TCRA to block them ([source, 2024-11-21](https://www.bot.go.tz/Adverts/PressRelease/en/2024112512091545.pdf)).
+- Nukta Habari reports the Bank of Tanzania on 21 November 2024 cancelled the permits of 69 online lending apps for breaching licence conditions, including failing to protect customer privacy ([source, 2024-11-21](https://nukta.co.tz/bot-yafuta-vibali-vya-apps-69-zinazotoa-mikopo-mtandaoni)).
 
 ### Zambia: 4 Operating
 

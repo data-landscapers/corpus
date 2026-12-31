@@ -8,4 +8,4 @@
 
 ***Also on file***. [Draft technical standards for DPI (NITDA)](<https://www.biometricupdate.com/202504/nigerias-it-agency-seeks-feedback-on-draft-technical-standards-for-dpi>); [Nigerian Digital Public Infrastructure Centre (Ng-DPIC)](<https://www.biometricupdate.com/202504/nigerias-it-agency-seeks-feedback-on-draft-technical-standards-for-dpi>).
 
-***Not found***. No source found names or counts public bodies that exchange data under the framework, or that are certified as meeting it.
+***Not found***. No source found shows that half or more of ministries and agencies exchange data under the framework.

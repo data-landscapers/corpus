@@ -8,4 +8,4 @@
 
 ***Also on file***. [eLand](<https://land.et>).
 
-***Not found***. No accreditation, licence, registration or penalty under the law dated in the last three years is held.
+***Not found***. No source found shows that the law has been applied repeatedly in the past three years: four or more providers of electronic signatures or online sellers licensed or registered under it, orders or penalties, or an official count.

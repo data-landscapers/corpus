@@ -3,7 +3,7 @@
   "cells": [
     {
       "sub_indicator": "inhouse",
-      "stage": "5",
+      "stage": "4",
       "inhouse": "yes",
       "agency": "operating",
       "built": "live",
@@ -11,9 +11,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "ZAF-021;ZAF-020;ZAF-022;ZAF-017;ZAF-007;ZAF-003",
-      "gaps": "",
-      "note": "The Western Cape's Centre for e-Innovation built SWIMS, the Department of Health its primary-care EMR and SITA the National e-Government Portal, none naming a contractor, so 5. Rung 5 was reworded on 2026-11-27 (R185): a system government staff built counts.",
-      "as_at": "2026-11-27"
+      "gaps": "No source found shows that half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are built, run or maintained by the government's own staff.",
+      "note": "The Western Cape's Centre for e-Innovation built SWIMS, the Department of Health its primary-care EMR and SITA the National e-Government Portal, none naming a contractor, so 5. Rung 5 was reworded on 2026-11-27 (R185): a system government staff built counts. On the stage 5 standard (R210) this is 4: Only the population register (run by SITA) and tax filing (InterFront) are shown inside three years; payroll and budget maintenance dates from 2022, and both operators are state companies.",
+      "as_at": "2026-12-31"
     }
   ]
 }

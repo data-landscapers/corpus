@@ -10,4 +10,4 @@
 
 ***Also on file***. [Registre biométrique national (ANRPTS)](<https://procedures.gov.mr/fr/procedure/1105>); [Jibaya](<https://numericite.eu/numericite-x-mauritanie-episode-1-immersion-en-pays-maure/>).
 
-***Not found***. No source found since November 2023 says the taxpayer number is tied to the national ID.
+***Not found***. No source found shows that half or more of active taxpayer numbers are the national ID number or have been checked against it.

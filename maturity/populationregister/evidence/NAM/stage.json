@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "population",
-      "stage": "5",
+      "stage": "4",
       "register": "inservice",
       "vital": "updated",
       "used": "source",
       "cap": "",
       "flags": "",
       "stage_sources": "NAM-010;NAM-002",
-      "gaps": "",
-      "note": "Stage 5: the NPRS takes births and deaths from 135 health facilities, and social grants are checked against it. Every question of the ladder is met inside the window.",
-      "as_at": "2026-11-12"
+      "gaps": "No source found shows that the population register holds 90 per cent or more of the population, and other registers take people's records from it.",
+      "note": "Stage 5: the NPRS takes births and deaths from 135 health facilities, and social grants are checked against it. Every question of the ladder is met inside the window. On the stage 5 standard (R210) this is 4: No count of register holdings; census: 86.8% with a Namibian birth certificate, 85.4% of 16+ with an ID card.",
+      "as_at": "2026-12-31"
     }
   ]
 }

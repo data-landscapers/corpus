@@ -9,10 +9,10 @@
       "switch": "national",
       "cap": "",
       "flags": "",
-      "stage_sources": "EGY-009",
+      "stage_sources": "EGY-032;EGY-024;EGY-006",
       "gaps": "",
-      "note": "Ladder reread: one switch in service joins wallets and bank accounts, so 5.",
-      "as_at": "2026-12-06"
+      "note": "Stage 5 standard (R210): The central bank says the instant payment network links all operating banks and reaches wallets; AfricaNenda counts 35 banks and 27 e-money issuers connected. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

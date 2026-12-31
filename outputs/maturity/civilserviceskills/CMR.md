@@ -10,4 +10,4 @@
 
 ***Also on file***. [AILGLES](<https://www.biometricupdate.com/202608/cameroon-when-birth-certificates-represent-children-who-do-not-exist>); [GOV-AI](<https://www.dgb.cm/gov-ai-lintelligence-artificielle-gouvernementale-en-vitrine-au-sago-2025/>).
 
-***Not found***. No source found since October 2023 gives the share of the civil service trained in digital skills.
+***Not found***. No source found shows that half or more of the civil service has completed digital-skills training.

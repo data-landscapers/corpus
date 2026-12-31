@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "5",
+      "stage": "4",
       "standing": "in-force",
       "reach": "applied",
       "cap": "",
       "flags": "",
       "stage_sources": "BDI-005;BDI-004;BDI-003;BDI-002",
-      "gaps": "Nothing on the four questions.",
-      "note": "Housekeeping 77: the 2021 law as amended by Loi 1/18 of 2023 is in force (BDI-002), with 2022 decrees setting up the CNIS and the statistical authority (BDI-003). A statistical visa granted in July 2024 and the CNIS session of November 2026 apply it inside three years (BDI-004, BDI-005), so 5.",
-      "as_at": "2026-12-20"
+      "gaps": "No source found shows that the law has been used repeatedly in the past three years by acts that make no rule: four or more dated appointments, meetings, standards, survey approvals or penalties under it, or an official count.",
+      "note": "Housekeeping 77: the 2021 law as amended by Loi 1/18 of 2023 is in force (BDI-002), with 2022 decrees setting up the CNIS and the statistical authority (BDI-003). A statistical visa granted in July 2024 and the CNIS session of November 2026 apply it inside three years (BDI-004, BDI-005), so 5. On the stage 5 standard (R210) this is 4: one source only, the second could not be brought in: Survey approvals of July 2024 and 2025, and four numbered approvals of 17 July 2026.",
+      "as_at": "2026-12-31"
     }
   ]
 }

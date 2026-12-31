@@ -10,4 +10,4 @@
 
 ***Also on file***. [Uqudo identity verification](<https://www.biometricupdate.com/202503/tunisia-drives-digitization-agenda-forward-while-navigating-risks>); [E-Houwiya](<https://www.tunisie-tribune.com/2026/09/18/numerisation-le-ministere-de-lagriculture-integre-lidentite-numerique-e-houwiya-dici-novembre-2026/>); [Mobile ID](<https://www.apia.com.tn/ar/actualites/detail/217>); [DigiGO](<https://home.registre-entreprises.tn/le-registre-national-des-entreprises-vers-le-full-digital/>); [Online tax identification card issuance](<https://en.africanmanager.com/tunisia-national-business-register-accelerates-digitalization-of-its-services/>); [digital identity](<https://en.africanmanager.com/tunisia-national-business-register-accelerates-digitalization-of-its-services/>).
 
-***Not found***. Nothing found since October 2023 gives a figure for verifications or counts the services relying on E-Houwiya.
+***Not found***. No source found shows that half or more of the ministries, or of the banks, check people against the national ID, and the checks are counted.

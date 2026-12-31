@@ -10,4 +10,4 @@
 
 ***Also on file***. [national ID](<https://www.biometricupdate.com/202608/egypt-expands-biometric-sim-registration-after-identity-misuse-case>); [National ID System (national number project)](<https://www.citc.com.eg/National%20ID%20SYSTEM.html>).
 
-***Not found***. No figure from checking a register against the ID has been found.
+***Not found***. No source found shows that three or more of the five registers have each had half or more of their records checked against the ID.

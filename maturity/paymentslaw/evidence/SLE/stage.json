@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "5",
+      "stage": "4",
       "standing": "in-force",
       "reach": "connect",
       "cap": "",
       "flags": "",
       "stage_sources": "SLE-005;SLE-004;SLE-002",
-      "gaps": "Nothing on the four questions.",
-      "note": "Counted from the four questions by study-ladder-paymentslaw.py.",
-      "as_at": "2026-10-25"
+      "gaps": "No source found shows that the rule that opens payment infrastructure to providers that are not banks has been applied repeatedly in the past three years: four or more cases, or an official count.",
+      "note": "Counted from the four questions by study-ladder-paymentslaw.py. On the stage 5 standard (R210) this is 4: A stock of eight licensed fintechs with no dates, and the rule applied is not named.",
+      "as_at": "2026-12-31"
     }
   ]
 }

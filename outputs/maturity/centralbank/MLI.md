@@ -10,4 +10,4 @@
 
 ***Also on file***. [PI-SPI](<https://www.bceao.int/sites/default/files/2026-04/Liste-des-participants_PI-SPI_2%20avril_2026.pdf>); [Orange Finances Mobiles Mali](<https://www.bceao.int/sites/default/files/2026-04/Liste-des-participants_PI-SPI_2%20avril_2026.pdf>); [GIM-UEMOA](<https://blogs.worldbank.org/en/africacan/digital-financial-services-can-bring-inclusion-and-growth-mali>).
 
-***Not found***. No source found since October 2023 says the country is live on PAPSS.
+***Not found***. No source found shows that half or more of the licensed payment providers that are not banks connect to the national payment system on the same terms as banks.

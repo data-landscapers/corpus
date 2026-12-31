@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "population",
-      "stage": "5",
+      "stage": "4",
       "register": "inservice",
       "vital": "updated",
       "used": "source",
       "cap": "",
       "flags": "",
       "stage_sources": "ZWE-008;ZWE-006;ZWE-005;ZWE-001",
-      "gaps": "",
-      "note": "Stage 5: in February 2026 the minister said the population registry system updates automatically and in real time on death registration (ZWE-008), and in July 2026 that it is integrated with Immigration's operational border management system (ZWE-006). Every question of the ladder is met inside the window.",
-      "as_at": "2026-11-13"
+      "gaps": "No source found shows that the population register holds 90 per cent or more of the population, and other registers take people's records from it.",
+      "note": "Stage 5: in February 2026 the minister said the population registry system updates automatically and in real time on death registration (ZWE-008), and in July 2026 that it is integrated with Immigration's operational border management system (ZWE-006). Every question of the ladder is met inside the window. On the stage 5 standard (R210) this is 4: 2022 census. Vital statistics report gives 26.4% birth registration completeness for 2024.",
+      "as_at": "2026-12-31"
     }
   ]
 }

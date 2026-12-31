@@ -1,6 +1,6 @@
 # Technology hubs: technology hubs
 
-*As at 2026-11-15.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The Digital Transformation Strategy asks for a technology park and incubation hu
 | 2 Under way | Yes to 1 |
 | 3 Programmes | Yes to 2 |
 | 4 Several cities | Yes to 3 |
-| 5 Technology park | Yes to 4 |
+| 5 Mature | A technology park or hub with programmes is in service in half or more of the country's regions or provinces. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 2 |
-| 4 Operating | 12 |
+| 5 Mature | 4 |
+| 4 Operating | 10 |
 | 3 Established | 37 |
 | 2 Nascent | 3 |
 | 1 Absent | 0 |
@@ -30,22 +30,40 @@ The Digital Transformation Strategy asks for a technology park and incubation hu
 
 ## Countries
 
-### Morocco: 5 Mature
+### Egypt: 5 Mature
 
-Startup programmes ran in Casablanca and Agadir in 2025 and 2026, and technoparks host startups; how many are tenants is not known.
+Egypt had 24 public innovation hubs across 21 governorates in 2025, which supported 961 startups that year.
 
-- IASP reports the new Essaouira Technopark site is home to startups and SMEs in ICT, green tech and cultural industries ([source, 2023-11-28](https://www.iasp.ws/activities/news/technopark-morocco-inaugurates-its-6th-site-in-essaouira)).
-- The Morocco Accelerator, run by Technopark Morocco with Plug and Play at Technopark Casablanca, ended its second three-month cohort with 19 startups, and the third cohort's applications opened ([source, 2026-07-15](https://www.lavieeco.com/tech/start-up/morocco-accelerator-la-2e-cohorte-cloturee-plus-de-20-mdh-leves/)).
-- Yabiladi says Agadir Technopark, open since December 2021, has supported 142 startups and digital firms through three programmes (N-MOON, BOOST UP LAB, TIWIZI) ([source, 2025-12-15](https://en.yabiladi.com/articles/details/183461/agadir-innovation-powered-technopark-cism.html)).
+- Egypt's communications ministry says seven new Creativa Innovation Hubs brought the total to 24 hubs across 21 governorates in 2025 ([source, 2025](http://mcit.gov.eg/en/Media_Center/Press_Room/Press_Releases/98928)).
+- The ministry says that in 2025 Creativa Innovation Hubs activities gave technical and advisory support to about 7,146 entrepreneurs and 961 startups ([source, 2025](http://mcit.gov.eg/en/Media_Center/Press_Room/Press_Releases/98928)).
+- Masr Times reports Egypt's Digital Creativa Innovation Hubs launched the fifth cycle of the Creativa incubation programme run by ITIDA's technology innovation and entrepreneurship centre, with EGP 10.8 million in funding and up to EGP 360,000 per pre-seed startup ([source, 2026-11-09](https://www.masrtimes.com/775446)).
+- The Central Bank of Egypt's NilePreneurs initiative reports 125 Business Development Services hubs in 25 governorates and 350 startups and entrepreneurs benefiting from pre-incubation, incubation and accelerator programmes ([source, 2024-12](https://www.cbe.org.eg/-/media/project/cbe/page-content/rich-text/financial-inclusion/financial-inclusion-and-payment-systems-,-a-,-services-indicators-english.pdf)).
 
-### Tunisia: 5 Mature
+### Eswatini: 5 Mature
 
-Startup programmes ran in Tunis and Sousse in 2025 and 2026, and technoparks host hundreds of firms; how many are startups is not known.
+Eswatini had innovation hubs in Piggs Peak, Macetjeni and Nhlangano in 2026, offering training and enterprise support, and an accelerator in Mbabane.
 
-- Orange Tunisie says its Orange Fab accelerator, in Tunis, took five startups into its 8th cohort, bringing the total accelerated since April 2019 to 45 ([source, 2026-03-06](https://www.orange.tn/actualites/actus/orange-fab-tunisie-lance-sa-8me-cohorte-une-dition-100-ia)).
-- Sousse Innovation Hub has created an incubator and an accelerator for Industry 4.0 supporting about fifty startups, according to the AGI report quoting director general Hichem Turki ([source, 2025-03-25](https://www.agi.it/maeci/fr/news/2025-03-25/tunisie-pole-innovation-sousse-hub-mecatronique-30596959/)).
-- The Sfax technopole is in service with companies on site, employing 300 to 350 people, and plans a 15,000 m2 extension opening in 2028 ([source, 2026-06-10](https://timesoftunis-1.ghost.io/sfax-technopole-plans-15-000-m2-expansion-to-drive-innovation-jobs/)).
-- Entreprises Magazine says El Ghazela Technopark hosts nearly 90 firms and Manouba technopark more than 200 firms, 103 of them foreign ([source, 2025-09](https://www.entreprises-magazine.com/les-technoparks-moteurs-de-linnovation-et-de-la-competitivite-en-tunisie/)).
+- UNDP Eswatini says the Macetjeni iHub in Lubombo Region, operating since May 2026, is the second innovation hub, after the Piggs Peak iHub established in Hhohho Region in June 2025, which offers digital literacy training, entrepreneurship support and employment services ([source, 2026-08-06](https://www.undp.org/eswatini/news/macetjeni-ihub-opens-expand-digital-opportunities)).
+- UNDP Eswatini says the Macetjeni iHub in Lubombo Region began operations in May 2026 and was officially launched on 2026-08-06, offering digital skills training and entrepreneurship support, with a first cohort of 15 in a basic computer skills course ([source, 2026-08-06](https://www.undp.org/eswatini/news/macetjeni-ihub-opens-expand-digital-opportunities)).
+- The Eswatini National Youth Council (ENYC) says its Nhlangano iHub model ran a four-week Business Incubation Training Programme for 50 young entrepreneurs, concluding with a pitching session and E42,000 in seed capital for five winners ([source, 2026-08-24](https://independentnews.co.sz/47721/news/e-42-000-seed-capital-for-shiselweni-youth-entrepreneurs/)).
+- The Eswatini Observer reports Oracle Innovate Lab, an accelerator delivered by Thinkroom Consulting with Oracle Group Eswatini, launched its second cohort of four businesses at the Oracle CX Hub in Mbabane after a first cohort of six, with mentorship, masterclasses and pitch preparation ([source, 2026-08-05](https://www.eswatiniobserver.com/oracle-lab-smes-surpass-e1m-growth-mark/)).
+
+### Rwanda: 5 Mature
+
+Rwanda has public innovation hubs in seven districts; six ran the 2025 startup incubation programme, which honoured 93 startups.
+
+- The Rwanda Information Society Authority says Hanga Hubs completion events for the 2025 startup incubation programme took place on 6-7 November 2025 in Nyagatare, Muhanga, Rubavu and Rusizi, the programme having started earlier in Huye and Musanze, and honoured 93 startups and 150 innovators ([source, 2025-11-07](https://www.risa.gov.rw/news-detail/hanga-hubs-celebrate-successful-completion-of-the-2025-startup-incubation-talent-development-program)).
+- RISA says Hanga Hubs were set up in seven districts: Musanze, Rwamagana, Huye, Muhanga, Nyagatare, Rubavu and Rusizi ([source, 2026-01](https://www.risa.gov.rw/projects/hanga-hubs)).
+- JICA says the Hanga Hub innovation hubs in Musanze and Huye ran an Ideation programme from 21 February to 11 March 2025 with 100 participants, 19 ideas moving to pre-incubation ([source, 2025-03](https://www.jica.go.jp/english/about/dx/information/2025/1571211_68031.html)).
+- Carnegie Mellon University Africa says its Innovation Hub runs a year-long incubation programme with seed grant and mentorship, and its fourth cohort since 2020 has 15 startups ([source, 2025-05-09](https://www.africa.engineering.cmu.edu/news/2025/05/08-ill-cohort.html)).
+
+### South Africa: 5 Mature
+
+Twenty publicly funded innovation centres offered incubation across five South African provinces in 2025/26, alongside four incubators run from Tshwane in Gauteng.
+
+- The Technology Innovation Agency's 2025/26 annual report presentation says 20 TIA-funded Centres for Innovation and Entrepreneurship, offering incubation and entrepreneurship support, operate across five provinces (lists Eastern Cape, KwaZulu-Natal, Limpopo, Mpumalanga and Western Cape), within a national footprint of 33 innovation centres ([source, 2026-03](https://static.pmg.org.za/261009_TIA_ARP.pdf)).
+- The Innovation Hub Management Company runs the Maxum, Climate Innovation Centre, BioPark and eKasiLabs incubators giving business-development support to startups, and reports nine companies graduating from incubation and 389 jobs created through incubated companies in FY2023/24 ([source, 2024](https://www.globalafricanetwork.com/featured/the-innovation-hub-fostering-innovation-for-growth-in-every-district-of-gauteng/)).
+- The Department of Science, Technology and Innovation says its Regional Innovation Support Programme expanded innovation hubs and living labs in Blouberg, Dimbaza, Botshabelo and Ndwedwe, empowering about 800 local innovators and small technology enterprises ([source, 2026](https://www.dsti.gov.za/media/news/2026-end-of-the-year-message-by-the-minister-of-science-technology-and-innovation-prof-blade-nzimande)).
 
 ### Burundi: 4 Operating
 
@@ -75,20 +93,6 @@ Incubation programmes ran in Kinshasa, Goma and Lubumbashi in 2025; no technolog
 - Numerico.cd says the seventh Orange Corners RDC cohort in 2025 supported young entrepreneurs in Kinshasa, Goma and Lubumbashi ([source, 2025](https://numerico.cd/fr/article/rdc-7-incubateurs-tech-qui-faconnent-lavenir-numerique-du-pays)).
 - Silikin Village in Kinshasa, backed by the Texaf Group, says it has supported over 300 project leaders and entrepreneurs in five years and is launching the 'Grow & Help Grow' acceleration programme, whose first cohort of five tech entrepreneurs will run nine months ([source, 2025-08-10](https://www.ecofinagency.com/insights/1008-48012-cecilia-bituka-silikin-village-is-a-strategic-investment-for-innovation-in-the-drc)).
 
-### Egypt: 4 Operating
-
-Egypt's 24 innovation centres across the governorates incubated startups in 2026; no source found says whether a technology park has tenants.
-
-- Minister Raafat Hindy says 24 innovation centres have been created, which incubate startups and train young people ([source, 2026-10-21](https://www.tafsela.net/98622)).
-- Minister Raafat Hindy says the 24 innovation centres are spread across the governorates ([source, 2026-10-21](https://www.tafsela.net/98622)).
-
-### Eswatini: 4 Operating
-
-Hubs in Nhlangano and Mbabane ran programmes for young entrepreneurs in 2026; no technology park with company tenants has been found.
-
-- The Eswatini National Youth Council (ENYC) says its Nhlangano iHub model ran a four-week Business Incubation Training Programme for 50 young entrepreneurs, concluding with a pitching session and E42,000 in seed capital for five winners ([source, 2026-08-24](https://independentnews.co.sz/47721/news/e-42-000-seed-capital-for-shiselweni-youth-entrepreneurs/)).
-- The Eswatini Observer reports Oracle Innovate Lab, an accelerator delivered by Thinkroom Consulting with Oracle Group Eswatini, launched its second cohort of four businesses at the Oracle CX Hub in Mbabane after a first cohort of six, with mentorship, masterclasses and pitch preparation ([source, 2026-08-05](https://www.eswatiniobserver.com/oracle-lab-smes-surpass-e1m-growth-mark/)).
-
 ### Libya: 4 Operating
 
 Incubators in Al-Bayda, Benghazi and Tripoli ran startup programmes in 2024 to 2026; a technology park with tenants is not known.
@@ -97,20 +101,20 @@ Incubators in Al-Bayda, Benghazi and Tripoli ran startup programmes in 2024 to 2
 - SPARK states the Asarya Business Incubator in Benghazi, founded January 2024, ran a six-month incubation for a cohort of 26 startups, closing 3 August 2024 ([source, 2024-08-03](https://spark.ngo/ten-startups-win-a-total-of-100000-euros-in-seed-funding-at-asarya-startup-competition/)).
 - The National Programme for Micro and Small Enterprises' technology incubator in Tripoli runs an incubation programme with training, incubation contracts, quarterly reviews and a possible launch grant for tech projects ([source, 2026](https://sme.gov.ly/business-incubators/information-and-communications-technology-business-incubator/)).
 
+### Morocco: 4 Operating
+
+Startup programmes ran in Casablanca and Agadir in 2025 and 2026, and technoparks host startups; how many are tenants is not known.
+
+- IASP reports the new Essaouira Technopark site is home to startups and SMEs in ICT, green tech and cultural industries ([source, 2023-11-28](https://www.iasp.ws/activities/news/technopark-morocco-inaugurates-its-6th-site-in-essaouira)).
+- The Morocco Accelerator, run by Technopark Morocco with Plug and Play at Technopark Casablanca, ended its second three-month cohort with 19 startups, and the third cohort's applications opened ([source, 2026-07-15](https://www.lavieeco.com/tech/start-up/morocco-accelerator-la-2e-cohorte-cloturee-plus-de-20-mdh-leves/)).
+- Yabiladi says Agadir Technopark, open since December 2021, has supported 142 startups and digital firms through three programmes (N-MOON, BOOST UP LAB, TIWIZI) ([source, 2025-12-15](https://en.yabiladi.com/articles/details/183461/agadir-innovation-powered-technopark-cism.html)).
+
 ### Mozambique: 4 Operating
 
 Incubators in Maputo and Nampula ran startup cohorts in 2025 and 2026; no technology park with tenants has been found.
 
 - INCM launched the ThinkLab incubator in Maputo, whose first cycle took 12 startups in health, transport, finance, IT and AI, Club of Mozambique reports ([source, 2025-09-23](https://clubofmozambique.com/news/mozambique-incm-launches-thinklab-incubator-to-support-digital-startups/)).
 - The ATDI technology and inclusive incubator in Nampula runs a 45-day pre-incubation programme with a current cohort of seven startups, and has supported 66 startups from four hackathons (33 pre-incubation, 13 incubation, 20 acceleration), while the Tech Hub building is being rehabilitated ([source, 2026-07-09](https://idolo.co.mz/mctd-aposta-no-polo-digital-de-nampula/)).
-
-### Rwanda: 4 Operating
-
-Government incubation hubs in seven districts ran startup cohorts in 2026; whether a technology park has tenants is not known.
-
-- RISA's Hanga Hubs page says the project established incubation hubs and runs a nine-month cohort programme (ideation, pre-incubation, incubation) for young entrepreneurs, listed as ongoing ([source, 2026-01](https://www.risa.gov.rw/projects/hanga-hubs)).
-- RISA says Hanga Hubs were set up in seven districts: Musanze, Rwamagana, Huye, Muhanga, Nyagatare, Rubavu and Rusizi ([source, 2026-01](https://www.risa.gov.rw/projects/hanga-hubs)).
-- The Rwanda ICT Chamber implements the Mastercard Foundation EdTech Fellowship, an 18-month acceleration programme launched in June 2026 for eight Rwandan startups, with US$50,000 each ([source, 2026-06](https://www.ktpress.rw/2026/10/eight-rwandan-startups-are-reimagining-how-technology-can-improve-learning/)).
 
 ### Somalia: 4 Operating
 
@@ -119,13 +123,6 @@ Hubs ran programmes in more than one city in 2026; no source found reports a tec
 - Under the EU-funded, UNIDO-implemented BIC Somali Project, over 200 startups have received incubation support across three cohorts, the latest assisting 75 businesses ([source, 2026-07-22](https://techafricanews.com/2026/07/22/somalia-launchs-national-startup-network-to-boost-innovation-and-entrepreneurship/)).
 - The three hubs named are in Mogadishu and Hargeisa, with graduation ceremonies held in both cities ([source, 2026-07-22](https://sonna.so/en/article/Somali-Startup-Hubs-Join-Forces-as-UNIDO-Convenes-Innovation-Forums-in-Mogadishu-and-Hargeisa)).
 
-### South Africa: 4 Operating
-
-Incubators in Tshwane and at Wits University ran startup cohorts from 2024 to 2026; no technology park with tenants has been found.
-
-- The French Embassy and Wits University's Tshimologong Digital Innovation Precinct selected 14 start-ups from South Africa and Malawi for the first cohort of the Le Shift Lab incubation programme, with mentorship and workshops ([source, 2026-11-03](https://frenchinstitute.org.za/science-and-innovation/innovation/le-shift-lab-welcomes-14-start-ups-to-its-incubation-cohort/)).
-- The Innovation Hub Management Company runs the Maxum, Climate Innovation Centre, BioPark and eKasiLabs incubators giving business-development support to startups, and reports nine companies graduating from incubation and 389 jobs created through incubated companies in FY2023/24 ([source, 2024](https://www.globalafricanetwork.com/featured/the-innovation-hub-fostering-innovation-for-growth-in-every-district-of-gauteng/)).
-
 ### Sudan: 4 Operating
 
 An incubator ran startup cohorts in Port Sudan and Kassala in 2024; no technology park with tenants is on record.
@@ -133,6 +130,15 @@ An incubator ran startup cohorts in Port Sudan and Kassala in 2024; no technolog
 - TechCrunch reports Savannah Innovation Labs operating in both Port Sudan and Kassala ([source, 2024-09](https://techcrunch.com/2024/09/29/savannah-returns-to-fuel-innovation/)).
 - Microfinanza states that the EU-funded WE-RISE! incubation and acceleration programme launched on 24 February 2024 in Kassala and Port Sudan for over 300 startups and MSMEs in six cohorts per city, with AICS Khartoum and SAVANNAH Innovation Labs ([source, 2024-02-24](https://www.microfinanza.com/new-transformative-paths-for-300-start-up-in-kassala-and-port-sudan/)).
 - 249Startups, a Sudanese ecosystem builder providing training and mentorship, concluded the 6th Orange Corners Sudan Demo Day with eight startups selected for funding, per MENA Startup Digest ([source, 2025-12-22](https://menastartupdigest.com/sudani-startups-secure-over-500-million-sdg-at-orange-corners-demo-day/)).
+
+### Tunisia: 4 Operating
+
+Startup programmes ran in Tunis and Sousse in 2025 and 2026, and technoparks host hundreds of firms; how many are startups is not known.
+
+- Orange Tunisie says its Orange Fab accelerator, in Tunis, took five startups into its 8th cohort, bringing the total accelerated since April 2019 to 45 ([source, 2026-03-06](https://www.orange.tn/actualites/actus/orange-fab-tunisie-lance-sa-8me-cohorte-une-dition-100-ia)).
+- Sousse Innovation Hub has created an incubator and an accelerator for Industry 4.0 supporting about fifty startups, according to the AGI report quoting director general Hichem Turki ([source, 2025-03-25](https://www.agi.it/maeci/fr/news/2025-03-25/tunisie-pole-innovation-sousse-hub-mecatronique-30596959/)).
+- The Sfax technopole is in service with companies on site, employing 300 to 350 people, and plans a 15,000 m2 extension opening in 2028 ([source, 2026-06-10](https://timesoftunis-1.ghost.io/sfax-technopole-plans-15-000-m2-expansion-to-drive-innovation-jobs/)).
+- Entreprises Magazine says El Ghazela Technopark hosts nearly 90 firms and Manouba technopark more than 200 firms, 103 of them foreign ([source, 2025-09](https://www.entreprises-magazine.com/les-technoparks-moteurs-de-linnovation-et-de-la-competitivite-en-tunisie/)).
 
 ### Algeria: 3 Established
 

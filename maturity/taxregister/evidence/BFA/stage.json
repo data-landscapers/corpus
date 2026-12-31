@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "BFA-001;BFA-003;BFA-002",
-      "gaps": "No source found since November 2023 ties the taxpayer number to the national ID. The computerised register rests on the DGI's October 2023 FAQ alone.",
+      "gaps": "No source found shows that half or more of active taxpayer numbers are the national ID number or have been checked against it.",
       "note": "The IFU is issued from the DGI's register (BFA-001, 2023) and, per CEFORE in November 2026, obtained at business registration (BFA-003), as customs already required it (BFA-002). Nothing ties it to the national ID, so not 5.",
       "as_at": "2026-11-15"
     }

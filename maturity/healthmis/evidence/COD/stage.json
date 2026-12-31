@@ -9,10 +9,10 @@
       "completeness": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "COD-005",
-      "gaps": "No separate system is named as exchanging data with the national DHIS2; eIDSR runs inside it. The published rate answers question 3.",
-      "note": "Restaged 2026-11-09 on Bill's ruling (message 95): eIDSR runs inside the national DHIS2 and is not a link, but the published completeness of 99% in 2024 answers question 3, so the cell holds at 5.",
-      "as_at": "2026-11-09"
+      "stage_sources": "COD-005;COD-007",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): DHIS2 report completeness was 99% in 2024 in the Countdown analysis and 98.4% in WHO's 2024-2025 report. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -89,9 +89,9 @@
     "A public register's adoption of the national ID number is planned or piloted.",
     "A public register uses the national ID number: the electoral roll drawn from it, the tax register, payroll or a social registry.",
     "Three or more of the electoral, tax, social protection, civil service payroll and business registers use the number.",
-    "A source from the past three years gives a figure from checking a register against the ID: ghost workers removed, duplicates found."
+    "Three or more of the five registers have each had half or more of their records checked against the ID."
    ],
-   "criteria_of": "70ca6b6fd3f5"
+   "criteria_of": "3bfc4aa379aa"
   }
  ],
  "classes": [
@@ -147,7 +147,7 @@
   "counter": "first",
   "sub": "registers",
   "gaps": {
-   "4": "No source found since October 2023 gives a figure from checking a register against the ID.",
+   "4": "No source found shows that three or more of the five registers have each had half or more of their records checked against the ID.",
    "3": "No source found since October 2023 shows three or more main public registers using the national ID number.",
    "2": "No source found since October 2023 says: is one public register keyed on it.",
    "1": "No source found since October 2023 says: is another register's use of the id number under way.",

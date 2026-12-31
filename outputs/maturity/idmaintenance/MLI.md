@@ -10,4 +10,4 @@
 
 ***Also on file***. [RAVEC / NINA biometric file](<https://www.id4africa.com/2025/files/T2-P1-S2-3-MALI_FINAL.pdf>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that all the main parts of the ID system in service (enrolment, matching, and card or credential) run on code the state owns or on open source.

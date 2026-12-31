@@ -8,10 +8,10 @@
       "commitment": "acted",
       "cap": "",
       "flags": "",
-      "stage_sources": "UGA-020;UGA-002;UGA-003;UGA-010",
-      "gaps": "All four questions are answered.",
-      "note": "The digital ministry's vote rose for 2026/27, and the access fund is fed by a 2% operator levy and paying. The Auditor General's audit gives the fund UGX 68.07 billion spent against a budget of 66.18 billion in FY 2024/25, so 5.",
-      "as_at": "2026-12-14"
+      "stage_sources": "UGA-009;UGA-010;UGA-006;UGA-024;UGA-020",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): Ministry vote rose from UGX 106bn to 145bn; levy fund at work; audit shows it spent 103% of budget in 2024/25. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

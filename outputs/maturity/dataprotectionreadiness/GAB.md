@@ -12,4 +12,4 @@
 
 ***Also on file***. [Loi relative à la protection des données à caractère personnel](<https://union.sonapresse.com/fr/joel-dominique-ledaga-pour-echanger-directement-avec-meta-tiktok-ou-instagram-il-faut-une-reponse>).
 
-***Not found***. Nothing is outstanding on the four questions.
+***Not found***. No source found shows that half or more of the organisations the law requires to register or notify have done so, on the authority's own count.

@@ -12,4 +12,4 @@
 
 ***Also on file***. [Cyber and Data Protection Act](<https://www.newsday.co.zw/local-news/article/200047300/government-enforces-data-privacy-laws>); [SI 155 of 2024](<https://www.newsday.co.zw/local-news/article/200047300/government-enforces-data-privacy-laws>); [POTRAZ](<https://www.newsday.co.zw/local-news/article/200047300/government-enforces-data-privacy-laws>); [Data Controller Licence](<https://technomag.co.zw/570-institutions-receive-data-controllers-licences-to-bolster-digital-trust-and-compliance/>).
 
-***Not found***. No ruling of the authority against a named organisation in the last three years has been found.
+***Not found***. No source found shows that half or more of the organisations the law requires to register or notify have done so, on the authority's own count.

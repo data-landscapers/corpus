@@ -60,9 +60,9 @@
     "Satellite or remote-sensing data is used in a farming study or pilot, in a partner's own service, or in a government service still being prepared.",
     "A crop-monitoring, drought or locust early-warning, or land-use service using satellite data is in service. A government body runs it, or receives and uses what a partner built.",
     "That service issues bulletins, maps or forecasts on a schedule.",
-    "A source counts the farmers, extension workers or districts receiving advice, alerts or insurance based on that service's satellite data."
+    "Half or more of farmers, or of farming districts, receive advice, alerts or insurance based on the service's satellite data."
    ],
-   "criteria_of": "fa12974c50da"
+   "criteria_of": "b755072ec262"
   }
  ],
  "classes": [
@@ -120,7 +120,7 @@
   "counter": "first",
   "sub": "agrisat",
   "gaps": {
-   "4": "No source found since October 2023 counts farmers or districts reached by satellite-based advice or alerts.",
+   "4": "No source found shows that half or more of farmers, or of farming districts, receive advice, alerts or insurance based on the service's satellite data.",
    "3": "No source found since October 2023 says a satellite-based farming service publishes on a schedule.",
    "2": "No source found since October 2023 says: is a service in use.",
    "1": "No source found since October 2023 says: is satellite data being put to use in farming.",

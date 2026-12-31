@@ -1,6 +1,6 @@
 # Health: health information system
 
-*As at 2026-11-05.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The Africa CDC Digital Transformation Strategy asks for national digital health 
 | 2 Under way | Yes to 1 |
 | 3 National | Yes to 2 |
 | 4 Linked | Yes to 3 |
-| 5 Reporting rate published | Yes to 4 |
+| 5 Mature | The national system receives 90 per cent or more of the reports due from health facilities. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 11 |
-| 4 Operating | 6 |
+| 5 Mature | 8 |
+| 4 Operating | 9 |
 | 3 Established | 25 |
 | 2 Nascent | 8 |
 | 1 Absent | 0 |
@@ -30,74 +30,74 @@ The Africa CDC Digital Transformation Strategy asks for national digital health 
 
 ## Countries
 
-### Burundi: 5 Mature
-
-The reporting rate of the national health information system was published in 2024.
-
-- The Annuaire 2024 publishes a national average completeness of 99.6 percent for community (GASC) monthly reports entered in DHIS2 in 2024, with a district-by-district table ([source, 2024](https://ahofiles.afro.who.int/afahobckpcontainer/production/files/Annuaire_des_Statistiques_Sanitaires_2024_VF.pdf)).
-
-### Central African Republic: 5 Mature
-
-The reporting rate of the national health information system was published in 2025.
-
-- The poster states report completeness rose from 52% in 2020 to over 85% in 2025 ([source, 2025](https://community.dhis2.org/t/dhis2-pour-la-reconstruction-du-snis-cas-de-la-rca/72669)).
-
 ### DR Congo: 5 Mature
 
 The reporting rate of the national health information system was published in 2024.
 
 - The analysis gives DHIS2 reporting completeness rising to 99% in 2024, with about 90% for six key indicators ([source, 2024](https://data.gffportal.org/sites/default/files/2025-09/DRC--COUNTDOWN.pdf)).
+- The WHO's 2024-2025 biennial report for the DRC says completeness of reports in DHIS2 reached 98.4% and timeliness 90.7%; no numerator or denominator is given ([source, 2025](https://fliphtml5.com/eljvw/vwdn/)).
 
 ### Madagascar: 5 Mature
 
 Madagascar published its national health reporting rate, 98% of facility reports in 2024 and 2025.
 
-- mTOMADY says DHIS2 is the national health data system used by the Ministry of Public Health in Madagascar ([source, 2025-10-07](https://www.linkedin.com/posts/mtomady_digitalhealth-interoperability-dhis2-activity-7381257757754150912-s2DE)).
 - Monthly facility reporting completeness held at 98% in 2024 and 2025, and districts with complete reporting rose from 92% to 94%, per the Countdown 2030 synthesis ([source, 2025](https://www.countdown2030.org/wp-content/uploads/2026/09/Madagascar.pdf)).
+- The health ministry's statistical yearbook gives 97.45% completeness for the monthly activity reports of basic health centres (CSB) nationally, with timeliness of 72.93%; regions range from 88.06% to 100% ([source, 2024](https://instat.mg/documents/upload/main/MSANP_AnnuaireStatistiques_2024.pdf)).
+
+### Mali: 5 Mature
+
+Mali's national health information system received 97% of expected monthly facility reports in 2024 and 100% in 2025.
+
+- The Countdown to 2030 synthesis report for Mali gives national facility reporting in DHIS2 as 97% of expected monthly reports in 2024 and 100% in 2025 (mean of antenatal care, deliveries, vaccination and outpatient consultation), with 94% and 100% of districts at 90% completeness or better ([source, 2025](https://www.countdown2030.org/wp-content/uploads/2026/09/Mali.pdf)).
+- An IJRIAS article abstract, a secondary analysis of survey data collected September 2023 to September 2024 on malaria and vaccination monitoring, says use of DHIS2 has improved data quality by enhancing completeness and timeliness to 91.7%, without giving numerator or denominator ([source, 2024](https://doi.org/10.51584/ijrias.2026.110200144)).
+
+### Mozambique: 5 Mature
+
+Mozambique's national health information system received 95% of expected monthly facility reports in 2024, though data quality stayed below the WHO benchmark in 2023.
+
+- The Countdown to 2030 analysis for Mozambique gives national facility reporting in DHIS2 as 95% of expected monthly reports in 2024 (93% in 2023; mean of antenatal care, delivery, immunization and outpatient forms), with 85% of districts at 90% completeness or better ([source, 2024](https://countdown2030.org/wp-content/uploads/2026/04/Mozambique-Countdown-to-2030-Country-Annual-Meeting-Report.pdf)).
+- The Global Fund Office of the Inspector General audit says that by the end of Grant Cycle 6 (grants run January 2021 to December 2023) health reporting completeness had improved to 95% and timeliness to 94%, while data quality at district (70%) and facility (63%) level stayed below the 80% WHO benchmark and the information system remained fragmented and partly paper-based ([source, 2023](https://www.theglobalfund.org/media/s3rmvrpb/oig_gf-oig-25-001_report_en.pdf)).
 
 ### Namibia: 5 Mature
 
-Namibia's national DHIS2 takes data automatically from a patient tracker and received 96% of expected facility reports in 2024.
+Namibia's national health information system received 97% of expected monthly facility reports in 2025, and takes data automatically from a patient tracker.
 
-- Countdown to 2030 reports national health facility data from DHIS2 for 2019-2024, with 96% of expected monthly facility reports received nationally in 2024 and 93% of districts at 90% completeness or better ([source, 2024](https://www.countdown2030.org/wp-content/uploads/2025/09/Namibia-Synthesis-Report.pdf)).
-- UCSF's Namibia technical assistance page says PTracker, the patient-level PMTCT tracking system, automatically submits aggregated data to DHIS2 and the National Data Warehouse ([source, 2025](https://informaticshub.ucsf.edu/node/116)).
+- The 2026 Countdown to 2030 synthesis report for Namibia gives national facility reporting as 97% of expected monthly reports in both 2024 and 2025 (mean of antenatal care, delivery and immunization), with districts at 90% completeness or better falling from 94% to 89% ([source, 2025](https://www.countdown2030.org/wp-content/uploads/2026/09/Namibia_synthesis_report.pdf)).
 - Countdown to 2030 gives national DHIS2 completeness of monthly facility reporting as 86% in 2019 rising to 96% of expected monthly reports in 2024 ([source, 2024](https://www.countdown2030.org/wp-content/uploads/2025/09/Namibia-Synthesis-Report.pdf)).
+
+### Niger: 5 Mature
+
+Niger's national health information system received 97% of expected forms in 2024, with 83% on time, by the health ministry's yearbook.
+
+- The health ministry's statistical yearbook for 2024, from DHIS2 Niger, gives national completeness of all SNIS forms (health centres, hospitals and private facilities counted with them) as 97% of forms expected, and timeliness as 83% ([source, 2024](https://stat-niger.org/wp-content/uploads/annuaire_bulletin/annuaire/ministere_sante/Annuaire_Statistiques_Sanitaire_2024.pdf)).
+- The Countdown to 2030 synthesis report for Niger gives national facility reporting in DHIS2 as 100% of expected monthly reports in both 2024 and 2025 (mean of antenatal care, delivery, immunization and outpatient forms), with 98% and 99% of districts at 90% completeness or better ([source, 2025](https://www.countdown2030.org/wp-content/uploads/2026/09/Niger.pdf)).
 
 ### Rwanda: 5 Mature
 
-The reporting rate of the national health information system was published in 2026.
+Rwanda's national health information system received 93% of expected facility reports in 2024, down from around 97%.
 
+- The Countdown to 2030 synthesis report for Rwanda, with Ministry of Health and Rwanda Biomedical Center authors, says national DHIS2 reporting completeness was consistently around 97% and then fell abruptly to 93% in 2024 ([source, 2024](https://www.countdown2030.org/wp-content/uploads/2026/01/Rwanda-Synthesis-Report-1.pdf)).
 - The DPGA report says DHIS2 data completeness rose from 88% to 95% and timeliness from 60% to 90%+ ([source, 2026-01-20](https://www.digitalpublicgoods.net/dpgs-for-dpi-building-open-digital-states.pdf)).
-
-### Senegal: 5 Mature
-
-The reporting rate of the national health information system was published in 2024.
-
-- The report states that the share of districts with report completeness of 90% or more was 57% in 2024 for reproductive, maternal, newborn, child and adolescent health (antenatal care and delivery) in DHIS2, and gives an overall data-quality score of 63% in 2024 ([source, 2024](https://www.countdown2030.org/wp-content/uploads/2025/09/SENEGAL-Chartbook-Report-CAM-2025.pdf-FINAL.pdf)).
-
-### Sierra Leone: 5 Mature
-
-The reporting rate of the national health information system was published in 2024.
-
-- The report gives national completeness of monthly facility reporting in DHIS2 as 99, 95, 95, 93, 94 and 98 percent of expected reports for 2019 to 2024 ([source, 2024](https://data.gffportal.org/sites/default/files/2025-09/SierraLeone-COUNTDOWN.pdf)).
-
-### South Sudan: 5 Mature
-
-The reporting rate of the national health information system was published in 2025.
-
-- The WHO/MoH maturity assessment records the completeness rate for routine reports at 62% and for indicator data at 57% ([source, 2025-02](https://www.afro.who.int/sites/default/files/2025-03/Knowledge%20Management%20Series%20for%20Health%20Maturity%20of%20the%20Health%20Information%20System%20of%20South%20Sudan%20_%20progress%2C%20gaps%20and%20priorities%20for%20investment.pdf)).
-
-### Zambia: 5 Mature
-
-The reporting rate of the national health information system was published in 2024.
-
-- The report gives national completeness of monthly facility reporting in DHIS2 as 99% of expected reports in 2024 (93% in 2019), with 99% of districts at or above 90% completeness in 2024 ([source, 2024](https://data.gffportal.org/sites/default/files/2025-09/Zambia-COUNTDOWN.pdf)).
 
 ### Zimbabwe: 5 Mature
 
+Zimbabwe's national health information system received 98% of expected monthly facility reports in 2025, up from 96% in 2024.
+
+- The 2026 Countdown to 2030 synthesis report for Zimbabwe gives national facility reporting as 98% of expected monthly reports in 2025, up from 96% in 2024 (mean of antenatal care, delivery and immunization), with 96% of districts at 90% completeness or better in 2025 ([source, 2025](https://www.countdown2030.org/wp-content/uploads/2026/09/Zimbabwe.pdf)).
+- The Countdown to 2030 report says the national reporting rate for 2024 was above 92%, with only Harare and Bulawayo provinces just below the threshold ([source, 2024](https://www.countdown2030.org/wp-content/uploads/2025/10/Zimbabwe-Synthesis-Report.pdf)).
+- The study states 95% facility reporting and a cut in reporting delay from 90 days to under 15 ([source, 2026](https://doi.org/10.51867/scimundi.6.1.17)).
+
+### Burundi: 4 Operating
+
 The reporting rate of the national health information system was published in 2024.
 
-- The Countdown to 2030 report says the national reporting rate for 2024 was above 92%, with only Harare and Bulawayo provinces just below the threshold ([source, 2024](https://www.countdown2030.org/wp-content/uploads/2025/10/Zimbabwe-Synthesis-Report.pdf)).
+- The Annuaire 2024 publishes a national average completeness of 99.6 percent for community (GASC) monthly reports entered in DHIS2 in 2024, with a district-by-district table ([source, 2024](https://ahofiles.afro.who.int/afahobckpcontainer/production/files/Annuaire_des_Statistiques_Sanitaires_2024_VF.pdf)).
+
+### Central African Republic: 4 Operating
+
+The reporting rate of the national health information system was published in 2025.
+
+- The poster states report completeness rose from 52% in 2020 to over 85% in 2025 ([source, 2025](https://community.dhis2.org/t/dhis2-pour-la-reconstruction-du-snis-cas-de-la-rca/72669)).
 
 ### Comoros: 4 Operating
 
@@ -112,25 +112,17 @@ Cote d'Ivoire's national health information system took data from a community he
 - The mHealth Africa article says DHIS2 (the national database known as SIGSANTE) is the backbone of Côte d'Ivoire's National Health Information System and has centralised routine health data since its deployment in 2015 ([source, 2025-09-11](https://www.mhealth-africa.org/en/actualites/mhealth-et-dhis2-vers-une-interoperabilite-renforcee-en-cote-divoire/)).
 - The article says that since 2018 the national DHIS2 has integrated vaccination, epidemiological surveillance and community data flows, and that the mHealth community platform transmits data to it via HL7 FHIR APIs ([source, 2025-09-11](https://www.mhealth-africa.org/en/actualites/mhealth-et-dhis2-vers-une-interoperabilite-renforcee-en-cote-divoire/)).
 
-### Mali: 4 Operating
+### Senegal: 4 Operating
 
-Mali's national health information system exchanged data with the medicines logistics system in 2026; its reporting rate is not known.
+The reporting rate of the national health information system was published in 2024.
 
-- Mali's Directorate of Pharmacy and Medicines reports that on 17-18 November 2026 it restored automatic data migration between DHIS2 and the separate OSPSANTE health-logistics system ([source, 2026-11-18](https://www.dirpharma.ml/index.php/fr/blog/interoperabilite-dhis2-ospsante-atelier-koulikoro-2026)).
-- Muso describes DHIS2 as the official national health data management system of Mali, and a DGSHP deputy director says interoperability between DHIS2 and DISC-Mali has been established ([source, 2025-07-30](https://www.musohealth.org/post/towards-an-integrated-and-efficient-health-information-ecosystem)).
+- The report states that the share of districts with report completeness of 90% or more was 57% in 2024 for reproductive, maternal, newborn, child and adolescent health (antenatal care and delivery) in DHIS2, and gives an overall data-quality score of 63% in 2024 ([source, 2024](https://www.countdown2030.org/wp-content/uploads/2025/09/SENEGAL-Chartbook-Report-CAM-2025.pdf-FINAL.pdf)).
 
-### Mozambique: 4 Operating
+### Sierra Leone: 4 Operating
 
-The national health information system was linked to another health system in 2026; its reporting rate is not published.
+The reporting rate of the national health information system was published in 2024.
 
-- MISAU's SISMA interoperability page says SIS-MA exchanges data with the medicines logistics platform Ferramenta Central (CMAM) and with the Ministry of Justice's SIRCEV death-certificate system ([source, 2026-08-28](https://web.archive.org/web/20260508081010/https://sisma.misau.gov.mz/interoperability.html)).
-
-### Niger: 4 Operating
-
-The national health information system was linked to another health system in 2026; its reporting rate is not published.
-
-- Data.FI Project says a national interoperability layer based on OpenFn enables automated data exchange between three health platforms and the national DHIS2 ([source, 2026-08-13](https://www.linkedin.com/posts/data-fi-project_niger-dhis2-interoperability-activity-7493677620434288642-RoBC)).
-- The minister said that via the national interoperability layer data from the Estelab disease surveillance platform now transfers automatically to DHIS2 without human intervention (ANP) ([source, 2026-07-08](https://anp.ne/sante-numerique-ouverture-de-latelier-de-validation-de-la-feuille-de-route-budgetisee-du-schema-directeur-national-de-la-e-sante-2025-2029/)).
+- The report gives national completeness of monthly facility reporting in DHIS2 as 99, 95, 95, 93, 94 and 98 percent of expected reports for 2019 to 2024 ([source, 2024](https://data.gffportal.org/sites/default/files/2025-09/SierraLeone-COUNTDOWN.pdf)).
 
 ### Somalia: 4 Operating
 
@@ -138,6 +130,18 @@ Somalia's national health information system took reports from a separate patien
 
 - The Somalia Federal Ministry of Health poster says DHIS2 functions as the national HMIS for aggregate reporting in Somalia ([source, 2026-05](https://community.dhis2.org/t/a-standards-based-approach-to-dhis2-integration/72690)).
 - The poster says RAAD (BAMNI), the national primary-care electronic health record deployed in 111 facilities across six states, automatically generates DHIS2-compliant aggregate reports from routine care records ([source, 2025](https://community.dhis2.org/t/a-standards-based-approach-to-dhis2-integration/72690)).
+
+### South Sudan: 4 Operating
+
+The reporting rate of the national health information system was published in 2025.
+
+- The WHO/MoH maturity assessment records the completeness rate for routine reports at 62% and for indicator data at 57% ([source, 2025-02](https://www.afro.who.int/sites/default/files/2025-03/Knowledge%20Management%20Series%20for%20Health%20Maturity%20of%20the%20Health%20Information%20System%20of%20South%20Sudan%20_%20progress%2C%20gaps%20and%20priorities%20for%20investment.pdf)).
+
+### Zambia: 4 Operating
+
+The reporting rate of the national health information system was published in 2024.
+
+- The report gives national completeness of monthly facility reporting in DHIS2 as 99% of expected reports in 2024 (93% in 2019), with 99% of districts at or above 90% completeness in 2024 ([source, 2024](https://data.gffportal.org/sites/default/files/2025-09/Zambia-COUNTDOWN.pdf)).
 
 ### Angola: 3 Established
 

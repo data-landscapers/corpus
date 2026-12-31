@@ -3,7 +3,7 @@
   "cells": [
     {
       "sub_indicator": "core",
-      "stage": "5",
+      "stage": "4",
       "finance": "inuse",
       "revenue": "inuse",
       "payroll": "inuse",
@@ -12,9 +12,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "MUS-001;MUS-006;MUS-009",
-      "gaps": "",
-      "note": "Restaged by hand 2026-11-11 (housekeeping 57): the revenue authority's 2025 e-filing system answers the tax question (MUS-009); with the Treasury Accounting System, the payroll renewed in July 2024 and the published list of operational systems, every step is met.",
-      "as_at": "2026-12-03"
+      "gaps": "No source found shows that half or more of public bodies run both their finances and their payroll on the government's core systems.",
+      "note": "Restaged by hand 2026-11-11 (housekeeping 57): the revenue authority's 2025 e-filing system answers the tax question (MUS-009); with the Treasury Accounting System, the payroll renewed in July 2024 and the published list of operational systems, every step is met. On the stage 5 standard (R210) this is 4: Payroll is run for every ministry and department and the Treasury Accounting System for government-wide budget execution; nothing counts other public bodies. Held.",
+      "as_at": "2026-12-31"
     }
   ]
 }

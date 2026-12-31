@@ -9,10 +9,10 @@
       "switch": "national",
       "cap": "",
       "flags": "",
-      "stage_sources": "GNQ-008;GNQ-011",
+      "stage_sources": "GNQ-016;GNQ-015;GNQ-014",
       "gaps": "",
-      "note": "GIMACPAY, the CEMAC regional switch, connects banks and mobile money wallets in each member state, and 2026 sources show it still carrying payments for them, so 5 (Bill, 2026-12-01, message 201).",
-      "as_at": "2026-12-06"
+      "note": "Stage 5 standard (R210): GIMAC lists five banks and Muni Dinero; BEAC counts five commercial banks and says all e-money operators are live on GIMACPAY. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

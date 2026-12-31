@@ -8,4 +8,4 @@
 
 ***Also on file***. [Starlink](<https://www.mmegi.bw/news/universal-telecom-donates-starlink-internet-to-marang-jss/news>); [BTC satellite connectivity to 61 villages](<https://itweb.africa/article/btcs-new-reach-extends-to-61-villages-in-botswana/rxP3jqBEWB4MA2ye>).
 
-***Not found***. No source found gives a subscriber count for satellite broadband published by the regulator in the last three years.
+***Not found***. No source found shows that the regulator's figures show satellite broadband subscribers in half or more of the country's regions or provinces.

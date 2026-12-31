@@ -9,10 +9,10 @@
       "survey": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "MAR-001;MAR-003",
+      "stage_sources": "MAR-002;MAR-003;MAR-013;MAR-001",
       "gaps": "",
-      "note": "Counted from the four questions by study-ladder-censuses.py.",
-      "as_at": "2026-10-18"
+      "note": "Stage 5 standard (R210): 2024 census results fixed by decree; living standards survey published 2025, labour force survey 2026. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

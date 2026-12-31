@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source found says court decisions are published online or that the public can look up a case's status.
+***Not found***. No source found shows that half or more of the country's courts, or of the year's new cases, are handled in the electronic case system.

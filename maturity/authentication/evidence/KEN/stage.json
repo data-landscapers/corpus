@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "KEN-009;KEN-006;KEN-023",
-      "gaps": "No source found since October 2023 says a mobile ID, ID wallet or signed credential is in service; the virtual Maisha Digital ID is on file only as a pilot from November 2023 (KEN-012). The 2025 GovTech survey's yes to remote authentication names no credential.",
+      "gaps": "No source found shows that half or more of the government's online services check the user through the national authentication service.",
       "note": "Kept at 4 (housekeeping 281): the government's 2025 GovTech yes to remote authentication (I-26.1) links eCitizen's digital ID page and names no credential. Maisha Digital is on file only as a pilot (KEN-012) and the 2026 deck has e-KYC and digital signing still under way (KEN-015), so the survey adds a source at 4.",
       "as_at": "2026-12-18"
     }

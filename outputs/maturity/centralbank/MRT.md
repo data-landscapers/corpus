@@ -10,4 +10,4 @@
 
 ***Also on file***. [MNBC](<https://trustmag.net/article/FIKzFdXn>); [Stratégie Nationale de Paiement Numérique](<https://fintech.bcm.mr/fr/ressources/SNPN/>); [Systeme National de Paiement](<https://fr.tawassoul.net/reunion-du-conseil-des-systemes-de-paiement-de-compensation-et-de-reglement-des-titres/>); [Stratégie Nationale de Paiement Numérique 2023-2028](<https://dashboard-fintech.bcm.mr/uploads/Strategie_Nationale_du_Paiement_Numerique_SNPN_VF_12092024_1_94c05464f5.pdf>).
 
-***Not found***. No source found since October 2023 says the country is live on PAPSS.
+***Not found***. No source found shows that half or more of the licensed payment providers that are not banks connect to the national payment system on the same terms as banks.

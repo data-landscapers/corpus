@@ -10,4 +10,4 @@
 
 ***Also on file***. [InstaPay](<https://sis.gov.eg/en/media-center/news/egypt-launches-new-tax-services-center-real-estate-transactions-app-as-part-of-tax-relief-drive/>); [Meeza](<https://gate.ahram.org.eg/News/5335311.aspx>); [Meeza Digital](<https://gate.ahram.org.eg/News/5335311.aspx>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of tax and customs revenue is paid electronically.

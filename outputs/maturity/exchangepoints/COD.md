@@ -8,4 +8,4 @@
 
 ***Also on file***. [Raxio DRC](<https://www.raxiogroup.com/raxio-drc-to-host-kinshasa-internet-exchange-kinix-strengthening-national-connectivity/>); [OADC Texaf Kinshasa FIH1](<https://itweb.africa/article/distributed-exchange-boosts-drc-connectivity/4r1ly7R9GkLvpmda>); [Raxio DRC1](<https://www.raxiogroup.com/data-centres/dr-congo/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the country's licensed internet providers exchange traffic at its exchanges.

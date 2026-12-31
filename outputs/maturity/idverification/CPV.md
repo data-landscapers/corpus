@@ -10,4 +10,4 @@
 
 ***Also on file***. [Cartão Nacional de Identificação (CNI) / SNIAC](<https://sniac.cv/cartao-nacional-de-identificacao/>). [Chave Móvel Digital de Cabo Verde (CMDCV)](<https://sniac.cv/cartao-nacional-de-identificacao/>). [Autentika](<https://sniac.cv/cartao-nacional-de-identificacao/>). [Cartão Nacional de Identificação (CNI)](<https://portal-autentika.gov.cv/>). [PDEX](<https://pdex.gov.cv/>). [Portal de Serviços Públicos Digitais Integrados do Estado](<https://www.governo.cv/primeiro-ministro-preside-acto-de-lancamento-oficial-do-portal-de-justica/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the ministries, or of the banks, check people against the national ID, and the checks are counted.

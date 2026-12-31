@@ -14,4 +14,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No regulation made under the Act has been found. No published count of decisions for a stated period has been found.
+***Not found***. No source found shows that the law has been applied repeatedly in the past two years: four or more dated decisions, sanctions or judgments, or an official count of them.

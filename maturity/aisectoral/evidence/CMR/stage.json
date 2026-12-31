@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "CMR-002;CMR-003;CMR-005",
-      "gaps": "No source found since October 2023 reports measured results of a sectoral AI system in service.",
+      "gaps": "No source found shows that AI tools are in routine use in three or more of the African Union's four core sectors (agriculture, education, health, climate), with a figure for the use in each.",
       "note": "The social insurance fund's AI (CMR-002, CMR-003) and ONACC's neural-network climate forecast (CMR-005) are AI in service in two sectors, read across sources (ruling 170). MINESEC's AI lesson simulations are a learning tool (ladder rewritten 2026-12-05), and no measured result of a system in service is reported, so not 5.",
       "as_at": "2026-12-05"
     }

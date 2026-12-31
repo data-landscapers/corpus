@@ -54,9 +54,9 @@
     "A data centre in the country rents space, power or computing to other organisations.",
     "One such data centre is Tier III or above.",
     "Two or more such data centres are Tier III or above.",
-    "A global cloud provider sells its services from a cloud region in the country."
+    "30 per cent or more of the country's internet content or traffic is served from data centres in the country."
    ],
-   "criteria_of": "4f4c88d5de7d"
+   "criteria_of": "1fd8c0d40357"
   }
  ],
  "classes": [

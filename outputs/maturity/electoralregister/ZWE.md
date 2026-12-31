@@ -10,4 +10,4 @@
 
 ***Also on file***. [national population database](<https://www.zbcnews.co.zw/registrar-general-to-take-over-voters-roll-under-constitutional-reforms/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that the voters' roll holds 90 per cent or more of the people of voting age.

@@ -1,18 +1,18 @@
 {
- "iso3": "NGA",
- "cells": [
-  {
-   "sub_indicator": "readiness",
-   "stage": "4",
-   "foundation": "body",
-   "response": "responded",
-   "cii": "designated",
-   "figures": "",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "NGA-015;NGA-017;NGA-018",
-   "gaps": "No source found says the national body published how it dealt with incidents in the past year.",
-   "note": "Counted from the four questions by study-ladder-cybersecurity.py."
-  }
- ]
+  "iso3": "NGA",
+  "cells": [
+    {
+      "sub_indicator": "readiness",
+      "stage": "4",
+      "foundation": "body",
+      "response": "responded",
+      "cii": "designated",
+      "figures": "",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "NGA-015;NGA-017;NGA-018",
+      "gaps": "No source found shows that the national body reports half or more of the incidents reported to it as closed, for a quarter or more ending within the past year.",
+      "note": "Counted from the four questions by study-ladder-cybersecurity.py."
+    }
+  ]
 }

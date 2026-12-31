@@ -1,6 +1,6 @@
 # G2P functionality: g2p functionality
 
-*As at 2026-10-27.*
+*As at 2026-11-06.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The African Union's Digital Transformation Strategy asks governments to digitise
 | 2 Under way | Yes to 1 |
 | 3 One programme | Yes to 2 |
 | 4 Main streams | Yes to 3 |
-| 5 Linked to ID | Yes to 4 |
+| 5 Mature | Half or more of government payments to people (transfers, salaries and pensions) are made digitally. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 2 |
-| 4 Operating | 8 |
+| 5 Mature | 0 |
+| 4 Operating | 10 |
 | 3 Established | 33 |
 | 2 Nascent | 7 |
 | 1 Absent | 0 |
@@ -29,22 +29,6 @@ The African Union's Digital Transformation Strategy asks governments to digitise
 | No evidence | 1 |
 
 ## Countries
-
-### Ghana: 5 Mature
-
-Government payments to people were checked against the national ID or social registry in 2026.
-
-- LEAP says that in April 2026 it used the Ghana National Household Registry to identify 400,000 newly eligible households for enrolment ([source, 2026-04](http://leap.mogcsp.gov.gh/background.php)).
-- LEAP says its 100th payment cycle in February 2026 reached all 216 MMDAs and over 350,000 households ([source, 2026-02](http://leap.mogcsp.gov.gh/background.php)).
-- The Office of the Special Prosecutor and the Controller and Accountant General's Department report that government employees' salaries are paid by payroll into their bank accounts, with banks directed to withhold affected persons' salaries from January 2024 ([source, 2024-01](https://osp.gov.gh/media/Resources/Government_Payroll_Administration_-_Phase_I_Vol_1.pdf)).
-
-### Togo: 5 Mature
-
-Pensions and social cash transfers were paid digitally in 2026, beneficiaries checked against the national ID; whether salaries are paid digitally is not known.
-
-- The World Bank says the e-ID is used to authenticate beneficiaries of ANADEB cash transfers on the Novissi platform ([source, 2026-03](https://documents1.worldbank.org/curated/en/099032526174532318/pdf/P169594-5fd6786a-2b45-425b-95b6-0e79d792a6fb.pdf)).
-- The World Bank says Togo's social payments platform uses the fID and the Novissi platform serves ANADEB's cash transfer programmes ([source, 2026-03](https://documents1.worldbank.org/curated/en/099032526174532318/pdf/P169594-5fd6786a-2b45-425b-95b6-0e79d792a6fb.pdf)).
-- CGAR paid its first retirement allowances in July 2026 by bank transfer and Mobile Money, with beneficiaries to supply payment details by 31 August 2026 ([source, 2026-07](https://actu-togo.tg/2026/08/04/togo-paiements-des-allocations-de-retraite-les-beneficiaires-invites-a-utiliser-le-numero-vert-8220/)).
 
 ### Benin: 4 Operating
 
@@ -60,6 +44,14 @@ Salaries and the Takaful and Karama transfers were paid digitally in 2026; wheth
 - Egypt's finance minister said electronic payment of state employees' salaries reached EGP 299.4 billion in July 2023 to May 2024, up 24% on the year before, through the Ministry of Finance's government e-payment and collection centre ([source, 2024-05](https://www.cabinet.gov.eg/News/Details/76152)).
 - Egypt's Ministry of Social Solidarity pays Takaful and Karama cash support monthly into a mobile wallet on request, alongside payment through Meeza cards and the post ([source, 2026-05](https://www.elwatannews.com/news/details/8292004)).
 - Egypt's social solidarity ministry disbursed Takaful and Karama cash support from 15 August 2024 to 5.2 million families, including holders of Meeza bank cards withdrawing at bank ATMs ([source, 2024-08](https://english.ahram.org.eg/NewsContent/1/2/530140/Egypt/Society/,-new-families-added-to-Takaful-amp;-Karama-cash-s.aspx)).
+
+### Ghana: 4 Operating
+
+Government payments to people were checked against the national ID or social registry in 2026.
+
+- LEAP says that in April 2026 it used the Ghana National Household Registry to identify 400,000 newly eligible households for enrolment ([source, 2026-04](http://leap.mogcsp.gov.gh/background.php)).
+- LEAP says its 100th payment cycle in February 2026 reached all 216 MMDAs and over 350,000 households ([source, 2026-02](http://leap.mogcsp.gov.gh/background.php)).
+- The Office of the Special Prosecutor and the Controller and Accountant General's Department report that government employees' salaries are paid by payroll into their bank accounts, with banks directed to withhold affected persons' salaries from January 2024 ([source, 2024-01](https://osp.gov.gh/media/Resources/Government_Payroll_Administration_-_Phase_I_Vol_1.pdf)).
 
 ### Liberia: 4 Operating
 
@@ -88,6 +80,14 @@ Pensions and a safety-net transfer were paid by mobile money by 2026; whether pa
 Two or more main government payment streams were digital in 2025; no source found reports checks against the ID.
 
 - The DGCPT says SenTrésor pays salaries and allowances, pensions, scholarships and social aid, and names village chiefs, students and salaried staff as beneficiaries ([source, 2025-06-02](https://www.sentresor.org/sentresor-la-plateforme-de-paiements-digitaux-lancee/)).
+
+### Togo: 4 Operating
+
+Pensions and social cash transfers were paid digitally in 2026, beneficiaries checked against the national ID; whether salaries are paid digitally is not known.
+
+- The World Bank says the e-ID is used to authenticate beneficiaries of ANADEB cash transfers on the Novissi platform ([source, 2026-03](https://documents1.worldbank.org/curated/en/099032526174532318/pdf/P169594-5fd6786a-2b45-425b-95b6-0e79d792a6fb.pdf)).
+- The World Bank says Togo's social payments platform uses the fID and the Novissi platform serves ANADEB's cash transfer programmes ([source, 2026-03](https://documents1.worldbank.org/curated/en/099032526174532318/pdf/P169594-5fd6786a-2b45-425b-95b6-0e79d792a6fb.pdf)).
+- CGAR paid its first retirement allowances in July 2026 by bank transfer and Mobile Money, with beneficiaries to supply payment details by 31 August 2026 ([source, 2026-07](https://actu-togo.tg/2026/08/04/togo-paiements-des-allocations-de-retraite-les-beneficiaires-invites-a-utiliser-le-numero-vert-8220/)).
 
 ### Tunisia: 4 Operating
 

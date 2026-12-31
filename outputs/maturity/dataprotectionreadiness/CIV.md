@@ -12,4 +12,4 @@
 
 ***Also on file***. [ARTCI (Autorité de Protection des Données Personnelles)](<https://artci.ci/lartci-invite-les-entreprises-a-privilegier-la-plateforme-certinum/>). [Certinum](<https://www.fratmat.info/article/2642985/economie/ntic/protection-des-donnees-a-caractere-personnel-certinum-entre-en-service-pour-accelerer-la-conformite-numerique-en-cote-divoire>). [Loi du 19 juin 2013](<https://www.fratmat.info/article/2642003/economie/protection-des-donnees-personnelles-djibril-ouattara-presente-les-progres-realises-par-la-cote-divoire>).
 
-***Not found***. A fine imposed by the authority.
+***Not found***. No source found shows that half or more of the organisations the law requires to register or notify have done so, on the authority's own count.

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "displaced",
-      "stage": "5",
+      "stage": "4",
       "registration": "documented",
       "access": "open",
       "counted": "counted",
       "cap": "",
       "flags": "",
       "stage_sources": "NGA-001;NGA-002;NGA-003",
-      "gaps": "",
-      "note": "Stage 5: NIMC counts over 206,000 refugees and displaced people enrolled in the national identity database in May 2026, which answers registration, access and the count.",
-      "as_at": "2026-12-14"
+      "gaps": "No source found shows that half or more of the adult refugees or displaced people have a registered SIM, a mobile money or bank account, or a national digital ID.",
+      "note": "Stage 5: NIMC counts over 206,000 refugees and displaced people enrolled in the national identity database in May 2026, which answers registration, access and the count. On the stage 5 standard (R210) this is 4: survey of seven states only; country figures for 2024 give 52% of displaced people and 46% of refugees any legal document.",
+      "as_at": "2026-12-31"
     }
   ]
 }

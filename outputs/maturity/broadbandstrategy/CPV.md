@@ -8,4 +8,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No named budget line or fund for the strategy has been found. No figures against its targets have been found either.
+***Not found***. No official or independent report found shows half or more of the plan's targets met.

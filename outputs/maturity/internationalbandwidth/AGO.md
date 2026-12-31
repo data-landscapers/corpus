@@ -8,4 +8,4 @@
 
 ***Also on file***. [MONET](<https://www.ciena.com/about/newsroom/press-releases/angola-cables-boosts-capacity-across-monet-and-sacs-submarine-cable-systems-with-ciena-technology>); [SARSSy](<https://techafricanews.com/2026/06/15/telecom-namibia-angola-telecom-and-satcab-sign-sarssy-deal-to-deliver-1-tbps-connectivity-across-southern-africa/>); [Equiano](<https://techafricanews.com/2026/06/15/telecom-namibia-angola-telecom-and-satcab-sign-sarssy-deal-to-deliver-1-tbps-connectivity-across-southern-africa/>); [National fibre network](<https://angop.ao/noticias/economia/unitel-invete-mais-de-40-milhoes-de-dolares-americano-em-fibra-optica/>); [2Africa](<https://angop.ao/noticias/tecnologia/minttics-trabalha-para-expandir-rede-de-fibra-optica-submarina/>); [ANGOSAT-2](<https://techreviewafrica.com/news/7492/ggpen-anyconnect-partner-to-bolster-conecta-angola-connectivity-through-2africa>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that two independent routes are in service, and half or more of the country's internet providers buy capacity on them on open-access or regulated wholesale terms.

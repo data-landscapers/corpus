@@ -10,4 +10,4 @@
 
 ***Also on file***. [Orange Money](<https://techafricanews.com/2026/06/10/bnb-liberia-and-orange-money-launch-cross-border-mobile-remittance-service-across-eight-african-countries/>); [Lonestar Cell MTN MoMo](<https://developingtelecoms.com/telecom-technology/financial-services/17109-new-partnership-aims-to-boost-liberia-s-mobile-money-transfer-services.html>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the country's banks send payments through a system linking African states, and a year's volume or value is published.

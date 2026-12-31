@@ -58,9 +58,9 @@
     "Another system's use of the national ID is contracted, being built or piloted: a SIM-registration link, a bank's KYC check, a social programme's enrolment.",
     "A service in use checks people against the national ID: SIM registration, a bank's or mobile money provider's KYC, a social programme, health insurance.",
     "Services in two or more sectors check people against the national ID, shown by sources from the past three years.",
-    "A source from the past three years gives a figure for verifications made against the ID, or counts the services relying on it."
+    "Half or more of the ministries, or of the banks, check people against the national ID, and the checks are counted."
    ],
-   "criteria_of": "79c467fb1ce3"
+   "criteria_of": "70c0cef9bbd2"
   }
  ],
  "classes": [
@@ -116,7 +116,7 @@
   "counter": "first",
   "sub": "use",
   "gaps": {
-   "4": "No source found since October 2023 gives a figure for verifications or counts the services relying on the ID.",
+   "4": "No source found shows that half or more of the ministries, or of the banks, check people against the national ID, and the checks are counted.",
    "3": "No source found since October 2023 shows services in two or more sectors checking against the ID.",
    "2": "No source found since October 2023 says a service in use checks people against the ID.",
    "1": "No source found since October 2023 says another system's use of the national ID is under way.",

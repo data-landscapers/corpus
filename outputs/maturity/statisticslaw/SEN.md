@@ -8,4 +8,4 @@
 
 ***Also on file***. [National statistical development strategy 2024-2028](<https://www.channelafrica.co.za/channelafrica/news/imf-calls-for-stronger-coordination-of-senegals-economic-data/>).
 
-***Not found***. No source found dates an act done under the law in the last three years.
+***Not found***. No source found shows that the law has been used repeatedly in the past three years by acts that make no rule: four or more dated appointments, meetings, standards, survey approvals or penalties under it, or an official count.

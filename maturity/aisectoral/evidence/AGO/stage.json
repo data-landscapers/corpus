@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "sectorai",
-      "stage": "5",
+      "stage": "4",
       "use": "inservice",
       "sectors": "several",
       "results": "reported",
       "cap": "",
       "flags": "",
       "stage_sources": "AGO-002;AGO-004;AGO-007;AGO-010;AGO-011",
-      "gaps": "The several-sectors yes rests on one ministry statement (AGO-011) on the space programme office's platforms; it gives no measured results for them.",
-      "note": "Fact 2026-11-26: the telecoms ministry says the national space programme office runs AI platforms in service for mining, offshore oil and agriculture (AGO-010, AGO-011), AI in public systems of several sectors, and the tax authority's AI audit flags report measured results (AGO-002, AGO-004). Every rung is met, so 5.",
-      "as_at": "2026-12-05"
+      "gaps": "No source found shows that AI tools are in routine use in three or more of the African Union's four core sectors (agriculture, education, health, climate), with a figure for the use in each.",
+      "note": "Fact 2026-11-26: the telecoms ministry says the national space programme office runs AI platforms in service for mining, offshore oil and agriculture (AGO-010, AGO-011), AI in public systems of several sectors, and the tax authority's AI audit flags report measured results (AGO-002, AGO-004). Every rung is met, so 5. On the stage 5 standard (R210) this is 4: No figure for use of AI in three of the four sectors.",
+      "as_at": "2026-12-31"
     }
   ]
 }

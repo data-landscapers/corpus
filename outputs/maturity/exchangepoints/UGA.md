@@ -8,4 +8,4 @@
 
 ***Also on file***. [NIPX (National IP Peering Exchange)](<https://www.nita.go.ug/news-updates/nita-u-ministry-ict-national-guidance-announce-launch-national-ip-peering-exchange>); [Raxio UG1](<https://www.raxiogroup.com/data-centres/uganda/>); [Raxio Data Centre](<https://ventureburn.com/2020/12/uganda-data-centre-receives-uptime-institute-tier-iii-certification/>).
 
-***Not found***. No source found names a second city or networks from other countries at the exchange.
+***Not found***. No source found shows that half or more of the country's licensed internet providers exchange traffic at its exchanges.

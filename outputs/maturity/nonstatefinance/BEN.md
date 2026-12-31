@@ -10,4 +10,4 @@
 
 ***Also on file***. [Saviu II](<https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-group-approves-eu65-million-investment-saviu-ii-fund-support-technology-start-ups-francophone-west-and-central-africa-91234>), a fund owned by Saviu Partners; [Grand Parakou](<https://greenline-tech.com/news/greenline-technologies-signs-definitive-agreements-for-the-grand-parakou-project-in-benin>), owned by Greenline Technologies.
 
-***Not found***. No source found says the government brought private money into a public digital project.
+***Not found***. No source found shows that from 2024 on, 10 per cent or more of the finance for the country's public digital programmes came from private investors or its own capital market.

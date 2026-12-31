@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "displaced",
-      "stage": "5",
+      "stage": "4",
       "registration": "documented",
       "access": "open",
       "counted": "counted",
       "cap": "",
       "flags": "",
       "stage_sources": "ETH-007;ETH-008;ETH-009",
-      "gaps": "",
-      "note": "Stage 5: the World Bank counts 191,335 refugees holding a Fayda digital ID in March 2026, which answers registration, access and the count. GSMA's 2026 account of refugee women registering SIMs in others' names is a barrier, not a bar.",
-      "as_at": "2026-12-14"
+      "gaps": "No source found shows that half or more of the adult refugees or displaced people have a registered SIM, a mobile money or bank account, or a national digital ID.",
+      "note": "Stage 5: the World Bank counts 191,335 refugees holding a Fayda digital ID in March 2026, which answers registration, access and the count. GSMA's 2026 account of refugee women registering SIMs in others' names is a barrier, not a bar. On the stage 5 standard (R210) this is 4: Doubtful: sample overstates phone ownership by 5-10% so half is not established; script got 403, opened by web_fetch_exa: 'Roughly two thirds of phone owners reported that their SIM Card was registered in their own name (62% of refugees'.",
+      "as_at": "2026-12-31"
     }
   ]
 }

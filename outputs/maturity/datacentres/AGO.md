@@ -8,4 +8,4 @@
 
 ***Also on file***. [Paratus Angola Tier IV data centre (DC3)](<https://paratus.africa/blog/paratus-group-secures-funding-for-infrastructure-expansion-projects/>). [Paratus Angola DC3](<https://www.datacenterdynamics.com/en/news/paratus-group-to-build-third-angola-data-center/>). [Data Center da Imprensa Nacional](<https://correiokianda.info/imprensa-nacional-deixa-de-depender-do-exterior-para-documentos-de-alta-seguranca/>). [Data Center e Cloud do Governo](<https://angop.ao/noticias/economia/imprensa-nacional-inaugura-data-center/>). [ZAP Fibra data centre, Lobito](<https://angop.ao/noticias/tecnologia/ministro-mario-oliveira-inaugura-zap-fibra-em-benguela/>). [Backup Data Center do INFOSI](<https://angop.ao/noticias/economia/requalificacao-do-data-center-reforca-soberania-digital-ministro/>).
 
-***Not found***. No source found says a global cloud provider sells its services from a cloud region in the country.
+***Not found***. No source found shows that 30 per cent or more of the country's internet content or traffic is served from data centres in the country.

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "land",
-      "stage": "5",
+      "stage": "4",
       "register": "inservice",
       "national": "nationwide",
       "online": "online",
       "cap": "",
       "flags": "",
       "stage_sources": "TUN-007;TUN-008;TUN-009",
-      "gaps": "",
-      "note": "The minister says ONPF's IT system has been extended to all its regional offices, and ownership certificates are issued online through cpf.gov.tn (May 2025). National coverage is stated by its own source.",
-      "as_at": "2026-11-11"
+      "gaps": "No source found shows that half or more of the country's land parcels are in the digital register.",
+      "note": "The minister says ONPF's IT system has been extended to all its regional offices, and ownership certificates are issued online through cpf.gov.tn (May 2025). National coverage is stated by its own source. On the stage 5 standard (R210) this is 4: 1,864,345 titles held (2022) but no total of parcels; 95% of titles digitised is from May 2020.",
+      "as_at": "2026-12-31"
     }
   ]
 }

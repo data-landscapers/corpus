@@ -14,4 +14,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. How many regulations are in force under the Code is not stated, nor when the Code commenced. The 2025 figures come from a newspaper's account, not the APDP's report itself. No ratification of the Malabo Convention is stated.
+***Not found***. No source found shows that the law has been applied repeatedly in the past two years: four or more dated decisions, sanctions or judgments, or an official count of them.

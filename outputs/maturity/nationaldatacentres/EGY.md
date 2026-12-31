@@ -10,4 +10,4 @@
 
 ***Also on file***. [Huawei Cloud Cairo Region](<https://www.huaweicloud.com/intl/en-us/news/20240523155312706.html>). [Orange Egypt New Administrative Capital data centre](<https://www.datacenterdynamics.com/en/news/orange-and-huawei-launch-huawei-cloud-services-in-egypt/>). [Orange Egypt Alexandria data centre](<https://www.datacenterdynamics.com/en/news/orange-and-huawei-launch-huawei-cloud-services-in-egypt/>). [GPX Cairo 1](<https://www.datacenterdynamics.com/en/news/gxp-global-systems-plans-4x-expansion-of-data-center-in-cairo-egypt/>). [GPX Cairo 2](<https://www.datacenterdynamics.com/en/news/gxp-global-systems-plans-4x-expansion-of-data-center-in-cairo-egypt/>). [Orange Alexandria data center](<https://www.orange.eg/en/about/media-center/press-kit/orange-business-cloud-computing-data-center-181-event>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the government's systems are hosted in nationally owned data centres in the country.

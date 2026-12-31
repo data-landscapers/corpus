@@ -10,4 +10,4 @@
 
 ***Also on file***. [Unified National Registry (UNR)](<https://www.worldbank.org/en/results/2024/05/28/promoting-inclusive-human-capital-development-and-building-resilience-in-egypt-through-cash-transfer-programs>).
 
-***Not found***. No source found since October 2023 says what share of Takaful and Karama payments go to cards. None says whether the other programmes using the registry pay digitally.
+***Not found***. No source found shows that the registry holds half or more of the households living in poverty, and is linked to the national ID.

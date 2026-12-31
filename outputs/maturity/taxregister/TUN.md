@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No link between the tax number and the national ID has been found.
+***Not found***. No source found shows that half or more of active taxpayer numbers are the national ID number or have been checked against it.

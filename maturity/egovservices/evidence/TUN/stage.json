@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "eservices",
-      "stage": "5",
+      "stage": "4",
       "services": "inservice",
       "gateway": "single",
       "usage": "published",
       "cap": "",
       "flags": "",
       "stage_sources": "TUN-004;TUN-003;TUN-030",
-      "gaps": "No count of users or transactions through the citizen portal later than June 2024 is found.",
-      "note": "The citizen portal e-bawaba reaches services of many ministries with one digital identity. A communication technologies ministry spokeswoman said in June 2024 that more than 100,000 civil-status extracts had been obtained online through it, which publishes its use.",
-      "as_at": "2026-12-27"
+      "gaps": "No source found shows that half or more of government services can be completed through one national portal, and its use is reported.",
+      "note": "The citizen portal e-bawaba reaches services of many ministries with one digital identity. A communication technologies ministry spokeswoman said in June 2024 that more than 100,000 civil-status extracts had been obtained online through it, which publishes its use. On the stage 5 standard (R210) this is 4: AfDB report citing the ICT ministry, held: '560 services, dont 120 ... transactionnels'.",
+      "as_at": "2026-12-31"
     }
   ]
 }

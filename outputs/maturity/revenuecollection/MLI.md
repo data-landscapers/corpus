@@ -10,4 +10,4 @@
 
 ***Also on file***. [Sigtas](<https://www.maliweb.net/interview/hamadou-fall-dianka-dg-des-impots-le-montant-des-recettes-electroniques-a-atteint-300-milliards-de-fcfa-en-2024-3111560.html>); [SIF/GUF](<https://fr.apanews.net/technologies/mali-quatre-nouvelles-plateformes-accelerent-la-digitalisation-de-ladministration/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows electronic filing and payment in service for the main taxes and for customs duties.

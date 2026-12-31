@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "justice",
-      "stage": "5",
+      "stage": "4",
       "cases": "inservice",
       "filing": "online",
       "public": "open",
       "cap": "",
       "flags": "",
       "stage_sources": "TZA-006;TZA-005",
-      "gaps": "",
-      "note": "The electronic case management system is in service from the Court of Appeal to district courts (TZA-003, TZA-004), litigants file cases online (TZA-005), and they can track a case's progress online (TZA-006). Every step is met, so stage 5, as Uganda and Zimbabwe on the same kind of fact.",
-      "as_at": "2026-11-11"
+      "gaps": "No source found shows that half or more of the country's courts, or of the year's new cases, are handled in the electronic case system.",
+      "note": "The electronic case management system is in service from the Court of Appeal to district courts (TZA-003, TZA-004), litigants file cases online (TZA-005), and they can track a case's progress online (TZA-006). Every step is met, so stage 5, as Uganda and Zimbabwe on the same kind of fact. On the stage 5 standard (R210) this is 4: No share of courts or cases in the case system. Primary courts (962; 72.5% of 2025 filings) use a separate platform per Daily News; a 2025 legal aid report says the electronic system is not fully operational there.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -10,4 +10,4 @@
 
 ***Also on file***. [Artificial Intelligence Institution](<https://www.mofed.gov.et/media/filer_public/09/7d/097d0421-91ff-466f-9239-1f735b2f96be/2018_e_c_budget_year_goe_federal_budget_proclamation_part_two.xlsx>).
 
-***Not found***. No source found gives the number of the AI UniPod's GPUs. None counts its users beyond the November 2026 residency.
+***Not found***. No source found shows that half or more of the country's public universities or research institutes use its national AI computing, models or datasets.

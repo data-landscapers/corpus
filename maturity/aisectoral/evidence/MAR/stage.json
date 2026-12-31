@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "sectorai",
-      "stage": "5",
+      "stage": "4",
       "use": "inservice",
       "sectors": "several",
       "results": "reported",
       "cap": "",
       "flags": "",
       "stage_sources": "MAR-013;MAR-012;MAR-008;MAR-009;MAR-014;MAR-005;MAR-032",
-      "gaps": "No source found since October 2023 reports measured results of AI outside customs.",
-      "note": "Customs and tax had AI in service by September 2024, and health regulation and agriculture tools bring the sectors to three or more. Customs reported a measured result for 2024, and press sources reported another in December 2026, so stage 5.",
-      "as_at": "2026-12-27"
+      "gaps": "No source found shows that AI tools are in routine use in three or more of the African Union's four core sectors (agriculture, education, health, climate), with a figure for the use in each.",
+      "note": "Customs and tax had AI in service by September 2024, and health regulation and agriculture tools bring the sectors to three or more. Customs reported a measured result for 2024, and press sources reported another in December 2026, so stage 5. On the stage 5 standard (R210) this is 4: No use figure for AI in all of three of the four sectors.",
+      "as_at": "2026-12-31"
     }
   ]
 }

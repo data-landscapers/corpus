@@ -43,7 +43,7 @@ Asked in order. Each is answered with a date and a link.
 | 2 Under way | Yes to 1 |
 | 3 Online | Yes to 2 |
 | 4 Shared number | Yes to 3 |
-| 5 Beneficial owners | Yes to 4 |
+| 5 Mature | Half or more of registered firms hold a digital identity or certificate they use with government. *(R210)* |
 
 **Settled as worded** *(Bill, 2026-10-23)*: question 4 needs one number shared with tax or social security, not one procedure registering with each; question 5 needs the business register itself to hold beneficial owners, not another government register.
 

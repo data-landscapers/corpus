@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "BEN-003;BEN-004",
-      "gaps": "No source found shows statistics from three administrative sources, each published twice in the last three years.",
+      "gaps": "No source found shows that half or more of the administrative sources named in the national statistics strategy yield statistics published every year.",
       "note": "The civil-status yearbook for 2024, of November 2025, is drawn from the ANIP register, and INStaD states it schedules one every year: a stated series with one edition dated counts as two, so one source is shown twice. The health yearbook of July 2023 falls before the window, so no three sources and 4.",
       "as_at": "2026-11-27"
     }

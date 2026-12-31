@@ -1,6 +1,6 @@
 # Open data policy: national open data policy
 
-*As at 2026-10-23.*
+*As at 2026-11-11.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The African Commission on Human and Peoples' Rights' Declaration of Principles o
 | 2 Preparing | Yes to 1: a policy being written, or one that has run out with no successor adopted |
 | 3 Establishing | Yes to 1 and 2: a policy adopted and still running |
 | 4 Operating | Yes to 1, 2 and 3: a government portal is running under it |
-| 5 Mature | Yes to all four: public bodies have published data under it in the last three years |
+| 5 Mature | Half or more of ministries have released data under the policy. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 1 |
-| 4 Operating | 2 |
+| 5 Mature | 0 |
+| 4 Operating | 3 |
 | 3 Established | 4 |
 | 2 Nascent | 11 |
 | 1 Absent | 1 |
@@ -29,14 +29,6 @@ The African Commission on Human and Peoples' Rights' Declaration of Principles o
 | No evidence | 5 |
 
 ## Countries
-
-### Tunisia: 5 Mature
-
-Tunisia's 2021 open data decree is in force and its portal carried data from 23 public producers in 2024; the follow-on strategy is not adopted.
-
-- Government decree no. 2021-3 of 6 January 2021, issued by the Head of Government after deliberation of the Council of Ministers, organises the publication of public data under the open-by-default principle for public bodies; the document states no end or replacement ([source, 2021-01-06](https://legislation-securite.tn/latest-laws/decret-gouvernemental-n-2021-3-du-6-janvier-2021-relatif-aux-donnees-publiques-ouvertes/)).
-- The IRM 2021-2023 results text says a new version of the national open data portal, built to the decree's specifications, was launched in early March 2023 ([source, 2023-03](https://www.opengovpartnership.org/fr/members/tunisia/commitments/TN0053/)).
-- The IRM text says the portal carried datasets from 23 data producers across 6 themes (consulted April 2024), and that the e-government unit reported about 296 datasets identified by over 40 public entities in the inventory system by end 2023 ([source, 2024-04](https://www.opengovpartnership.org/fr/members/tunisia/commitments/TN0053/)).
 
 ### Mauritius: 4 Operating
 
@@ -51,6 +43,14 @@ Nigeria issued an open data policy in 2018 with a national data catalogue; no so
 
 - The policy says Data.gov.ng has been developed as the national catalogue of open data, requires agencies to link their datasets to it and to post a Rolling Release Schedule on it; the document does not name who runs the portal, and ties it to the policy; it names no publishing ministry and gives no dataset count (document published 2018-07) ([source, 2018-07](https://nipc.gov.ng/assets/resources/nigeria-open-data-policy/nigeria-open-data-policy.pdf)).
 - The Federal Ministry of Communications issued the Nigeria Open Data Policy in July 2018, applying to all federal ministries, departments and agencies and requiring them to release data open by default ([source, 2018-07](https://nipc.gov.ng/assets/resources/nigeria-open-data-policy/nigeria-open-data-policy.pdf)).
+
+### Tunisia: 4 Operating
+
+Tunisia's 2021 open data decree is in force and its portal carried data from 23 public producers in 2024; the follow-on strategy is not adopted.
+
+- Government decree no. 2021-3 of 6 January 2021, issued by the Head of Government after deliberation of the Council of Ministers, organises the publication of public data under the open-by-default principle for public bodies; the document states no end or replacement ([source, 2021-01-06](https://legislation-securite.tn/latest-laws/decret-gouvernemental-n-2021-3-du-6-janvier-2021-relatif-aux-donnees-publiques-ouvertes/)).
+- The IRM 2021-2023 results text says a new version of the national open data portal, built to the decree's specifications, was launched in early March 2023 ([source, 2023-03](https://www.opengovpartnership.org/fr/members/tunisia/commitments/TN0053/)).
+- The IRM text says the portal carried datasets from 23 data producers across 6 themes (consulted April 2024), and that the e-government unit reported about 296 datasets identified by over 40 public entities in the inventory system by end 2023 ([source, 2024-04](https://www.opengovpartnership.org/fr/members/tunisia/commitments/TN0053/)).
 
 ### Egypt: 3 Established
 

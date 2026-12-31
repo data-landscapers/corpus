@@ -90,9 +90,9 @@
     "A data centre in service has a secured power supply: two grid feeds, its own substation or line, or its own power plant.",
     "Power is set aside for data centres: a signed supply contract, a plant built for them, or a tariff or zone in force.",
     "A data centre in service states a power usage effectiveness (PUE) of 1.6 or less, from the past three years.",
-    "A data centre in service publishes its water use, or states that its cooling uses no water, from the past three years."
+    "Half or more of the data centres for hire publish a measured power usage effectiveness of 1.6 or less."
    ],
-   "criteria_of": "e0fdbf019f44"
+   "criteria_of": "91667e4da01f"
   }
  ],
  "classes": [

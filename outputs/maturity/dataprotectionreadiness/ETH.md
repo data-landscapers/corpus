@@ -12,4 +12,4 @@
 
 ***Also on file***. [Personal Data Protection Proclamation](<https://shega.co/news/one-year-on-ethiopia-s-personal-data-protection-law-faces-a-slow-path-to-enforcement>). [Ethiopian Communications Authority](<https://shega.co/news/one-year-on-ethiopia-s-personal-data-protection-law-faces-a-slow-path-to-enforcement>). [ECA data controller and processor registration portal](<https://shega.co/news/one-year-on-ethiopia-s-personal-data-protection-law-faces-a-slow-path-to-enforcement>). [Personal Data Protection Proclamation No. 1321/2024](<https://www.aln.africa/ethiopia-new-data-protection-law>).
 
-***Not found***. No ruling of the authority against a named organisation in the last three years has been found.
+***Not found***. No source found shows that half or more of the organisations the law requires to register or notify have done so, on the authority's own count.

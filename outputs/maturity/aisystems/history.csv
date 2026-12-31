@@ -243,3 +243,9 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-26,NAM,tech.ai--development-of-national-regional-ai-systems,fact,2,4,NAM-247;NAM-246,"A 2024 presentation at NUST describes PARAM !ARUB with a Tesla V100 GPU, offered as a service."
 2026-12-26,STP,tech.ai--development-of-national-regional-ai-systems,fact,no evidence,2,STP-002,"A 2025 memorandum names a planned AI Factory, the first source found on AI built in the country."
 2026-12-26,UGA,tech.ai--development-of-national-regional-ai-systems,fact,3,3,UGA-002;UGA-012,"Sunbird AI reports more than 3,500 users of its open SALT tools; without AI computing in the country the stage holds."
+2026-12-31,ETH,tech.ai--development-of-national-regional-ai-systems,ladder,5,4,ETH-010;ETH-011;ETH-012,Stage 5 standard (R210): Not AI-specific and no count of public universities; UNDP says only a few universities have GPU servers.
+2026-12-31,KEN,tech.ai--development-of-national-regional-ai-systems,ladder,5,4,KEN-038;KEN-036,Stage 5 standard (R210): No count of public universities using KENET's GPU cluster or national models.
+2026-12-31,NGA,tech.ai--development-of-national-regional-ai-systems,ladder,5,4,NGA-002;NGA-011;NGA-025,"Stage 5 standard (R210): No count of universities using national AI computing, models or datasets."
+2026-12-31,SEN,tech.ai--development-of-national-regional-ai-systems,ladder,5,4,SEN-008;SEN-007;SEN-009,Stage 5 standard (R210): Hundreds of users trained and use still moderate; no count of universities using it.
+2026-12-31,TUN,tech.ai--development-of-national-regional-ai-systems,ladder,5,4,TUN-010;TUN-011,Stage 5 standard (R210): El Khawarizmi supercomputer opened 23 July 2026 for researchers; no count of universities using it.
+2026-12-31,ZAF,tech.ai--development-of-national-regional-ai-systems,ladder,5,4,ZAF-012;ZAF-013,Stage 5 standard (R210): 19 use the national HPC centre as a whole; no figure for its GPU or AI use.

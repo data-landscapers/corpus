@@ -10,4 +10,4 @@
 
 ***Also on file***. [Ghana National Household Registry](<http://leap.mogcsp.gov.gh/background.php>); [GhIPSS](<http://leap.mogcsp.gov.gh/background.php>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of government payments to people (transfers, salaries and pensions) are made digitally.

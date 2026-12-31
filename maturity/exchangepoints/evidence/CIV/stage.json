@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "exchange",
-      "stage": "4",
+      "stage": "5",
       "exchange": "growing",
       "reach": "none",
       "cap": "",
       "flags": "",
-      "stage_sources": "CIV-011;CIV-012",
-      "gaps": "No second city: Grand-Bassam is a resort beside Abidjan, and no operators from other countries are named.",
-      "note": "Restaged 2026-11-09 on Bill's ruling (message 79): ARTCI's period averages, 20 Gbps in 2020-2024 and 36 Gbps in 2025-2026, show growth, and Akamai and Netflix are connected. The Grand-Bassam point of presence is beside Abidjan, not in a second city.",
-      "as_at": "2026-11-09"
+      "stage_sources": "CIV-014;CIV-015;CIV-004",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): Counted from rows: Orange, MTN, VIPNET, GVA and Dataconnect are on CIVIX's 2024 member list, five of the nine providers the regulator named in March 2026. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

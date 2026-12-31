@@ -8,4 +8,4 @@
 
 ***Also on file***. [PAIX Djibouti](<https://african.business/2025/04/dossier/carrier-neutral-data-centre-service-comes-to-djibouti>). [PAIX Djibouti (JIB1)](<https://w.media/paix-partners-with-djiboutis-sovereign-fund-to-build-data-centers>). [AMS-IX Djibouti](<http://africadca.org/en/wingu-africa-secures-60-million-to-super-charge-east-africas-digital-future>). [Afridata-Park](<https://african.business/2025/04/long-reads/djibouti-telecom-at-a-crossroads>). [TO7 Network and Wingu Africa hosting](<https://african.business/2025/04/long-reads/djibouti-telecom-at-a-crossroads>). [The PAIX, FSD and Djibouti Telecom data project](<https://african.business/2025/04/long-reads/djibouti-telecom-at-a-crossroads>).
 
-***Not found***. No source found says a global cloud provider sells its services from a cloud region in the country.
+***Not found***. No source found shows that 30 per cent or more of the country's internet content or traffic is served from data centres in the country.

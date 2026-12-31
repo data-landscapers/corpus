@@ -10,4 +10,4 @@
 
 ***Also on file***. [Integrated Geographic Information System](<https://dailynews.gov.bw/news-detail/89882>).
 
-***Not found***. No source found since October 2023 says land can be searched or registered online.
+***Not found***. No source found shows that half or more of the country's land parcels are in the digital register.

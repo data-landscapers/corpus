@@ -10,4 +10,4 @@
 
 ***Also on file***. [Fouta](<https://leconomie.info/congo-le-paiement-des-impots-et-taxes-bascule-en-ligne/>).
 
-***Not found***. No source found since October 2023 says customs exchanges data through a system open to its whole regional community.
+***Not found***. No source found shows that half or more of import and export declarations or permits go through the single window.

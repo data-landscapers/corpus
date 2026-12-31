@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source found since October 2023 says a local research institution holds a standing advisory role in digital policy.
+***Not found***. No source found shows that half or more of the digital laws, policies and strategies adopted in the past three years drew on a study or evidence from a named local research institution.

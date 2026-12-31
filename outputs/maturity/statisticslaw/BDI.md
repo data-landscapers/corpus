@@ -8,4 +8,4 @@
 
 ***Also on file***. [Système Statistique National (SSN)](<https://amategeko.gov.bi/wp-content/uploads/2021/07/BOB_No5BIS-2021.pdf>); [Comité National de l'Information Statistique (CNIS)](<https://amategeko.gov.bi/wp-content/uploads/2021/07/BOB_No5BIS-2021.pdf>); [Comité Technique de l'Information Statistique (CTIS)](<https://amategeko.gov.bi/wp-content/uploads/2021/07/BOB_No5BIS-2021.pdf>).
 
-***Not found***. No source found shows a penalty under the law.
+***Not found***. No source found shows that the law has been used repeatedly in the past three years by acts that make no rule: four or more dated appointments, meetings, standards, survey approvals or penalties under it, or an official count.

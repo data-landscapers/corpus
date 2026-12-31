@@ -83,3 +83,8 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-11-15,LSO,dpi.mis--education,fact,2,2,LSO-002;LSO-003;LSO-004,All 365 secondary schools report through LEMIS (Oct 2026); no census or national statistics through it shown; stays 2
 2026-11-15,ZWE,dpi.mis--education,fact,3,3,ZWE-003;ZWE-001,"Ministry sends enrolment compiled through the revised EMIS to Finance, 12,324 schools equipped (Nov 2026); no learner records; stays 3"
 2026-11-21,TUN,dpi.mis--education,fact,no evidence,2,TUN-001,School-life system described to parliament 18 Nov 2026 (Al Chourouk): a national ministry system holding pupils' marks; no school census through it; no evidence to 2
+2026-12-31,MAR,dpi.mis--education,ladder,5,4,MAR-004;MAR-005;MAR-001,Stage 5 standard (R210): No figure for pupils holding Massar records since 2022.
+2026-12-31,SWZ,dpi.mis--education,ladder,5,4,SWZ-004,"Stage 5 standard (R210): Search result of the 2024/25 ministry report gives about 400,000 learner and teacher records while the individual app was still rolling out; no share of pupils."
+2026-12-31,TZA,dpi.mis--education,ladder,5,4,TZA-004;TZA-003;TZA-005,"Stage 5 standard (R210): SIS keys pupils by PReM number and connects 28,000+ schools; no count or share of pupils held."
+2026-12-31,UGA,dpi.mis--education,ladder,5,4,UGA-004,Stage 5 standard (R210): Baseline Education Census 2025: most learners did not possess a Learner Identification Number. EMIS 2025 holds 11.8m primary learners against 9.1m counted present.
+2026-12-31,ZAF,dpi.mis--education,ladder,4,5,ZAF-004;ZAF-007;ZAF-005,"Stage 5 standard (R210): LURITS held learner-level records for 13,596,869 learners in 2025; 99.9% of functional ordinary schools had uploaded in 2024, and DataFirst confirms national coverage."

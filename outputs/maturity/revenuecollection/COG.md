@@ -10,4 +10,4 @@
 
 ***Also on file***. [E-Tax](<https://leconomie.info/congo-le-paiement-des-impots-et-taxes-bascule-en-ligne/>); [Sydonia](<https://leconomie.info/congo-le-paiement-des-impots-et-taxes-bascule-en-ligne/>); [DigiTransfer](<https://www.wearetech.africa/en/fils-uk/news/tech/belmoney-digipay-launch-instant-transfer-app-for-congo-and-drc>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of tax and customs revenue is paid electronically.

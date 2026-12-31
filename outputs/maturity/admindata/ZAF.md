@@ -10,4 +10,4 @@
 
 ***Also on file***. [Crime Administration System (CAS)/Investigate Case Docket Management System (ICDMS)](<https://pmg.org.za/committee-question/35281/>). [Residential Property Price Index (P0160)](<https://www.statssa.gov.za/publications/Report%2001-60-00/Report%2001-60-002026.pdf>). [Export and Import Unit Value Indices](<https://www.statssa.gov.za/publications/Report-01-42-07/Report-01-42-072026.pdf>).
 
-***Not found***. No source found shows statistics from three administrative sources, each published twice in the last three years.
+***Not found***. No source found shows that half or more of the administrative sources named in the national statistics strategy yield statistics published every year.

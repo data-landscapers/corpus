@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "electoral",
-      "stage": "5",
+      "stage": "4",
       "roll": "inservice",
       "checked": "open",
       "linked": "linked",
       "cap": "",
       "flags": "",
       "stage_sources": "MLI-003;MLI-002;MLI-006",
-      "gaps": "",
-      "note": "Reassessed 2026-11-04, 3 to 5: the electoral lists are drawn from the biometric civil-status database, with the NINA as each voter's identifier, a 2026 report says. A later yes answers the earlier questions.",
-      "as_at": "2026-11-04"
+      "gaps": "No source found shows that the voters' roll holds 90 per cent or more of the people of voting age.",
+      "note": "Reassessed 2026-11-04, 3 to 5: the electoral lists are drawn from the biometric civil-status database, with the NINA as each voter's identifier, a 2026 report says. A later yes answers the earlier questions. On the stage 5 standard (R210) this is 4: Roll of June 2023 against 9,812,538 aged 18+ in the 2022 census: 86 per cent.",
+      "as_at": "2026-12-31"
     }
   ]
 }

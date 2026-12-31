@@ -8,4 +8,4 @@
 
 ***Also on file***. [National Strategy for the Development of Statistics 2021-2030 (SNDS30)](<https://www.afristat.org/wp-content/uploads/2023/06/SNDS30_Cameroun.pdf>).
 
-***Not found***. No statistical visa, release calendar or penalty under the law has been found.
+***Not found***. No source found shows that the law has been used repeatedly in the past three years by acts that make no rule: four or more dated appointments, meetings, standards, survey approvals or penalties under it, or an official count.

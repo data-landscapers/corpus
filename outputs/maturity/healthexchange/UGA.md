@@ -10,4 +10,4 @@
 
 ***Also on file***. [DHIS2](<https://news.mak.ac.ug/2026/04/mak-transitions-100-million-digital-health-systems-assets-to-health-ministry/>). [UgandaEMR](<https://news.mak.ac.ug/2026/04/mak-transitions-100-million-digital-health-systems-assets-to-health-ministry/>). [National Data Warehouse](<https://news.mak.ac.ug/2026/04/mak-transitions-100-million-digital-health-systems-assets-to-health-ministry/>). [eIDSR](<https://news.mak.ac.ug/2026/04/mak-transitions-100-million-digital-health-systems-assets-to-health-ministry/>). [Viral Load Information System](<https://library.health.go.ug/file-download/download/public/1883>). [mTrac](<https://library.health.go.ug/file-download/download/public/1883>).
 
-***Not found***. No source found says patient records are linked through the national ID or a national health identifier.
+***Not found***. No source found shows that half or more of patients' records are linked across systems through the national ID or a national health identifier.

@@ -9,10 +9,10 @@
       "switch": "national",
       "cap": "",
       "flags": "",
-      "stage_sources": "TCD-017;TCD-005",
+      "stage_sources": "TCD-032;TCD-031;TCD-005",
       "gaps": "",
-      "note": "GIMACPAY, the CEMAC regional switch, connects banks and mobile money wallets in each member state, and 2026 sources show it still carrying payments for them, so 5 (Bill, 2026-12-01, message 201).",
-      "as_at": "2026-12-06"
+      "note": "Stage 5 standard (R210): GIMAC lists nine banks, Airtel Money and Moov Money; BEAC's country table leaves ten banks for Chad, by subtraction from 53, and all e-money operators live. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

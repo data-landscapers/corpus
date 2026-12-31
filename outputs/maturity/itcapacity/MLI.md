@@ -12,4 +12,4 @@
 
 ***Also on file***. [Single-window portal of public services](<https://lessor.ml/posts/cyber-espace-le-mali-renforce-sa-viabilite-avec-le-point-ml-69538f175e535>); [Government messaging system](<https://lessor.ml/posts/cyber-espace-le-mali-renforce-sa-viabilite-avec-le-point-ml-69538f175e535>); [Administration intranet network](<https://www.malipages.com/appel-offre/plan-de-passation-des-marches-2026-agetic/>); [COCCASFR platform](<https://www.malipages.com/appel-offre/plan-de-passation-des-marches-2026-agetic/>); [Point ML](<https://www.malipages.com/appel-offre/plan-de-passation-des-marches-2026-agetic/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are built, run or maintained by the government's own staff.

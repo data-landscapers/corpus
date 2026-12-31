@@ -10,4 +10,4 @@
 
 ***Also on file***. [N-ATLAS language model](<https://techcabal.com/2026/10/26/government-ai-adoption-in-africa/>); [Domestic and Sexual Violence Case Management System (DSVCMS)](<https://www.wearetech.africa/en/fils-uk/news/tech/nigeria-launches-ai-chatbot-and-self-reporting-portal-for-domestic-violence-survivors>).
 
-***Not found***. No source found reports rules or a register for the government's own use of AI.
+***Not found***. No source found shows that half or more of ministries have an AI system in service.

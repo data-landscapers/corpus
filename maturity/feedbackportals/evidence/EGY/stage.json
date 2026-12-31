@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "feedback",
-      "stage": "5",
+      "stage": "4",
       "channel": "inservice",
       "reach": "wide",
       "results": "published",
       "cap": "",
       "flags": "",
       "stage_sources": "EGY-003",
-      "gaps": "",
-      "note": "The Cabinet's report for September 2025 gives complaints resolved per ministry, a yes to question 4. The system logged 195,000 items that month and routed them to ministries and governorates.",
-      "as_at": "2026-11-04"
+      "gaps": "No source found shows that half or more of the complaints received through the national channel are resolved.",
+      "note": "The Cabinet's report for September 2025 gives complaints resolved per ministry, a yes to question 4. The system logged 195,000 items that month and routed them to ministries and governorates. On the stage 5 standard (R210) this is 4: one source only, the second could not be brought in: 84% of 766,000 referred complaints settled or answered; still over two thirds of all 936,000 received.",
+      "as_at": "2026-12-31"
     }
   ]
 }

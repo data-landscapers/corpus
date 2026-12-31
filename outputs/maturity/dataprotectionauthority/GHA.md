@@ -8,4 +8,4 @@
 
 ***Also on file***. [Data Protection Act, 2012 (Act 843)](<https://superlawgh.com/judgements/justice-noah-adade-vrs-bolt-ghana-limited/>).
 
-***Not found***. No source found publishes a yearly count of the Commission's decisions, fines or complaints settled.
+***Not found***. No source found shows that the authority has settled half or more of the complaints it received, for a quarter or more ending within the past two years.

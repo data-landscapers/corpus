@@ -6,7 +6,7 @@
 
 **Between providers.** Airtel Money and Moov Money [interoperate through GIMACPAY across the CEMAC zone](<https://tchadinfos.com/2026/09/04/monnaie-electronique-entre-engouement-frais-eleves-et-espoir-de-concurrence/>). On 29 July 2026 [the CEMAC QR code standard was launched in six states, Chad among them](<https://leconomie.info/article/paiement-numerique-le-gimac-officialise-la-norme-qr-code-interoperable-de-la-cemac>). A client of any bank, wallet or microfinance account pays by scan.
 
-**National switch.** AfricaNenda says [GIMACPAY connects banks and mobile money wallets for instant payments in each CEMAC state](<https://www.africanenda.org/uploads/files/SIIPS2023_CaseStudy_CEMAC.pdf>), Chad included.
+**National switch.** AfricaNenda says [GIMACPAY connects banks and mobile money wallets for instant payments in each CEMAC state](<https://www.africanenda.org/uploads/files/SIIPS2023_CaseStudy_CEMAC.pdf>), Chad included. GIMAC's undated members page, retrieved in December 2026, [lists nine banks and two mobile money operators, Airtel Money and Moov Money, as members in Chad](<https://gimac-afr.com/nos-membres/>). The regional central bank, BEAC, reported that [all e-money operators were in production on GIMACPAY in 2023](<https://www.beac.int/wp-content/uploads/2016/10/RAPPORT-SUR-LES-SERVICES-DE-PAIEMENT-DANS-LA-CEMAC2.pdf>). Its count of 95 participants at the end of that year covers the whole CEMAC zone.
 
 ***Also on file***. [GIMACPAY](<https://tchadinfos.com/2026/09/04/monnaie-electronique-entre-engouement-frais-eleves-et-espoir-de-concurrence/>).
 

@@ -9,10 +9,10 @@
       "survey": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "BWA-003;BWA-004;BWA-002",
-      "gaps": "No source found says whether the census figures are preliminary or final results.",
-      "note": "Statistics Botswana's annual report gives the 2022 census count, and results of its 2024 household ICT survey were presented in 2026. Every step is met, so 5.",
-      "as_at": "2026-12-30"
+      "stage_sources": "BWA-002;BWA-004;BWA-001",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): 2022 census count published; household survey labour force results published March 2026, though preliminary. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

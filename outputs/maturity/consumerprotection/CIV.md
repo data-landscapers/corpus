@@ -10,4 +10,4 @@
 
 ***Also on file***. [My Signal](<https://news.abidjan.net/articles/748737/cote-divoire-lunion-federale-des-consommateurs-lance-my-signal-une-plateforme-numerique-pour-renforcer-la-protection-des-consommateurs>); [OQSF CI (Observatoire de la Qualité des Services Financiers)](<https://apif.finances.gouv.ci/index.php?Itemid=230&catid=5&id=320&option=com_content&view=article>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that official figures from the past three years show half or more of complaints about digital financial services resolved.

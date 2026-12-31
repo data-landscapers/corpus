@@ -10,4 +10,4 @@
 
 ***Also on file***. [FlashApp](<https://techafricanews.com/2026/07/14/mastercard-and-flash-partner-to-expand-digital-financial-inclusion-in-drc/>).
 
-***Not found***. No source found since October 2023 gives a figure for the country's cross-border digital payments.
+***Not found***. No source found shows that half or more of the country's banks send payments through a system linking African states, and a year's volume or value is published.

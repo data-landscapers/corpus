@@ -10,4 +10,4 @@
 
 ***Also on file***. [TITA mobile app](<https://www.kerrfatou.com/gambias-higher-education-ministry-launches-innovative-tita-mobile-app-to-modernize-tertiary-institutions/>).
 
-***Not found***. No source found since October 2023 says the government has issued rules or a register for its own use of AI.
+***Not found***. No source found shows that half or more of ministries have an AI system in service.

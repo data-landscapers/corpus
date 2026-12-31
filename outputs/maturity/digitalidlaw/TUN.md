@@ -8,4 +8,4 @@
 
 ***Also on file***. [Biometric national identity card](<https://www.zawya.com/en/economy/north-africa/tunisia-biometric-id-card-and-passport-usage-to-begin-in-h1-2025-bn9vuol5>); [National identity card with electronic chip](<https://legislation-securite.tn/latest-laws/loi-organique-n-2024-22-du-11-mars-2024-modifiant-et-completant-la-loi-n-93-27-du-22-mars-1993-relative-a-la-carte-nationale-didentite/>).
 
-***Not found***. No regulation or decree applying the law has been found from the last three years. Nor has any rule made under it that others must check identity against the system.
+***Not found***. No source found shows that the law has been applied repeatedly in the past three years, four or more cases or an official count, and one case at least recognises an identity issued by another African state.

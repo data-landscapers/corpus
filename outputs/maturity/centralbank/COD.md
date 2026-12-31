@@ -10,4 +10,4 @@
 
 ***Also on file***. [PAPSS](<https://www.standardmedia.co.ke/business/article/2001558316/drc-joins-pan-african-payment-system-as-central-bank-governors-elect-interim-chair>); [EAC currency convertibility MoU](<https://actualite.cd/2026/09/21/eac-papss-ia-la-bcc-accelere-lintegration-de-la-rdc-dans-lecosysteme-financier-africain>); [FlashApp](<https://techafricanews.com/2026/07/14/mastercard-and-flash-partner-to-expand-digital-financial-inclusion-in-drc/>); [Paycode Fintech Congo platform](<https://actualite.cd/2026/04/16/rdc-le-projet-transforme-appuie-la-digitalisation-des-imf-et-coopec>); [Mosolo card](<https://actualite.cd/2026/04/16/rdc-le-projet-transforme-appuie-la-digitalisation-des-imf-et-coopec>).
 
-***Not found***. No source found says Congolese banks or payment providers send or receive payments through PAPSS.
+***Not found***. No source found shows that half or more of the licensed payment providers that are not banks connect to the national payment system on the same terms as banks.

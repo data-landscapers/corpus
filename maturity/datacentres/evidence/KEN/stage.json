@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "datacentre",
-      "stage": "5",
+      "stage": "4",
       "centre": "two",
       "cloud": "region",
       "cap": "",
       "flags": "",
       "stage_sources": "KEN-011;KEN-033;KEN-028",
-      "gaps": "A July 2024 statement that Kenya had no hyperscale cloud (KEN-072) predates the Oracle region reported in September 2026.",
-      "note": "Two Tier III data centres for hire (KEN-011, KEN-033) and Oracle's public cloud region at iXAfrica's Nairobi campus (KEN-028). The newer report stands over the 2024 statement that no hyperscale cloud had arrived.",
-      "as_at": "2026-11-10"
+      "gaps": "No source found shows that 30 per cent or more of the country's internet content or traffic is served from data centres in the country.",
+      "note": "Two Tier III data centres for hire (KEN-011, KEN-033) and Oracle's public cloud region at iXAfrica's Nairobi campus (KEN-028). The newer report stands over the 2024 statement that no hyperscale cloud had arrived. On the stage 5 standard (R210) this is 4: Proxy: counts popular websites reachable on a local server or cache, not the share of traffic or content.",
+      "as_at": "2026-12-31"
     }
   ]
 }

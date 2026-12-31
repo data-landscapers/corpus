@@ -1,6 +1,6 @@
 # Customs: customs
 
-*As at 2026-12-19.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The AfCFTA Protocol on Trade in Goods asks for customs automation, a single wind
 | 2 Under way | Yes to 1 |
 | 3 Automated | Yes to 2 |
 | 4 Single window | Yes to 3 |
-| 5 Regional exchange | Yes to 4 |
+| 5 Mature | Half or more of import and export declarations or permits go through the single window. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 8 |
-| 4 Operating | 27 |
+| 5 Mature | 1 |
+| 4 Operating | 34 |
 | 3 Established | 18 |
 | 2 Nascent | 1 |
 | 1 Absent | 0 |
@@ -30,62 +30,15 @@ The AfCFTA Protocol on Trade in Goods asks for customs automation, a single wind
 
 ## Countries
 
-### Benin: 5 Mature
+### Morocco: 5 Mature
 
-Customs is automated beside a single window, and 8,269 transit documents were issued for Benin through West Africa's system in 2019 to 2023.
+The PortNet single window processed 191,388 customs declarations in June 2026, against more than two million customs declarations in all of 2024.
 
-- Togo's revenue office (OTR) reports that through SIGMAT, the ECOWAS interconnected customs transit system, 8,269 T1 transit documents were issued for Benin from April 2019 to December 2023, with 8,244 exits and 857 arrivals recorded ([source, 2023-12-31](https://tfadatabase.org/en/uploads/thematicdiscussiondocument/presentation_sigmat_experience_du_togo.pdf)).
-- Webb Fontaine's Benin director lists the foreign trade single window (GUCE) among the operational solutions deployed in Benin ([source, 2025-04-30](https://web.archive.org/web/20250724143448/https://lepotentiel.bj/2025/04/30/interview-avec-anicet-houngbo-acteur-cle-de-la-transformation-numerique-le-benin-un-modele-numerique-pour-lafrique-de-louest/)).
-
-### Burkina Faso: 5 Mature
-
-Customs is automated beside a single window, and 315,722 transit documents were issued through West Africa's system in 2019 to 2023.
-
-- Togo's revenue office (OTR) reports that through SIGMAT, the ECOWAS interconnected customs transit system, 315,722 T1 transit documents were issued for Burkina Faso from April 2019 to December 2023, with 314,597 exits and 306,560 arrivals recorded ([source, 2023-12-31](https://tfadatabase.org/en/uploads/thematicdiscussiondocument/presentation_sigmat_experience_du_togo.pdf)).
-- ECOWAS says Burkina Faso was connected to the SIGMAT goods-in-transit data exchange system for its customs administration in July 2024 ([source, 2024-07](https://www.ecowas.int/for-better-knowledge-and-understanding-of-the-interconnected-system-for-the-management-of-goods-in-transit-sigmat/)).
-
-### Cote d'Ivoire: 5 Mature
-
-Customs joined West Africa's regional transit data exchange in 2024 and used it with Mali in 2026, beside a single window.
-
-- Douanes Ivoiriennes report that Cote d Ivoire and Mali teams met on 24-25 September 2026 to assess SIGMAT in its operating phase on the Abidjan-Bamako transit corridor, sharing information between the two administrations ([source, 2026-09-25](https://apps.douanes.ci/info/cooperation-bilaterale)).
-- GIZ describes customs officers at the Elubo crossing between Ghana and Cote d'Ivoire now receiving cargo information ahead of arrival through the ECOWAS SIGMAT transit system, with a single digital declaration shared across borders ([source, 2025-12-11](https://www.giz.de/en/regions/africa/nigeria/news/sigmat-connecting-corridors-unlocking-futures)).
-
-### Ghana: 5 Mature
-
-Ghana processes customs declarations electronically, has a single window, and received cargo data ahead of arrival at Elubo in 2025.
-
-- The government told the World Bank's GovTech survey (2025) that Ghana has a customs online portal that is a single window, linked to the ICUMS external login; no year is given, so the survey round's year is used ([source, 2025](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset)).
-- Graphic Online reports ICUMS is the main interface used for declarations, classification, valuation and clearing of goods at Ghana's ports of entry ([source, 2026-03-30](https://www.graphic.com.gh/business/business-news/freight-forwarders-importers-raise-concern-over-publican-ai-o-system-flags-only-values-lower-than-minimum-global-average-ministry-of-finance.html)).
-- GIZ describes customs officers at the Elubo crossing between Ghana and Cote d'Ivoire now receiving cargo information ahead of arrival through the ECOWAS SIGMAT transit system, with a single digital declaration shared across borders ([source, 2025-12-11](https://www.giz.de/en/regions/africa/nigeria/news/sigmat-connecting-corridors-unlocking-futures)).
-
-### Kenya: 5 Mature
-
-Customs exchanged data electronically with another country in 2025.
-
-- Business Daily says under the EAC single customs territory, the importing country's revenue authority submits import documents electronically and the exporting country's authority issues a road manifest against them ([source, 2025-08-25](https://www.businessdailyafrica.com/bd/economy/kra-in-major-customs-income-tax-systems-upgrade-after-snags-5167392)).
-- A KRA officer writing in WCO News says the EAC Single Customs Territory Centralized Platform, built for Burundi, Kenya, Rwanda, Uganda, Tanzania and South Sudan, has shared customs declarations and scanned-cargo images since July 2024, with Kenya sending over 20,000 images to Uganda ([source, 2024-07](https://mag.wcoomd.org/magazine/wco-news-106-issue-1-2025/kenya-uganda-exchanging-images-scanned-cargo/)).
-
-### Niger: 5 Mature
-
-Niger customs is automated beside a single window, and 25,782 transit documents were issued through West Africa's system in 2019 to 2023.
-
-- Togo's revenue office (OTR) reports that through SIGMAT, the ECOWAS interconnected customs transit system, 25,782 T1 transit documents were issued for Niger from April 2019 to December 2023, with 25,382 exits and 23,390 arrivals recorded ([source, 2023-12-31](https://tfadatabase.org/en/uploads/thematicdiscussiondocument/presentation_sigmat_experience_du_togo.pdf)).
-- ECOWAS says Niger was connected to the SIGMAT goods-in-transit data exchange system for its customs administration in July 2024 ([source, 2024-07](https://www.ecowas.int/for-better-knowledge-and-understanding-of-the-interconnected-system-for-the-management-of-goods-in-transit-sigmat/)).
-
-### Togo: 5 Mature
-
-Togo's customs is automated, with a foreign-trade single window, and it exchanged transit documents through West Africa's transit system up to 2025.
-
-- Togo's revenue office (OTR) reports that through SIGMAT, the ECOWAS interconnected customs transit system, 351,146 T1 transit documents were issued from April 2019 to December 2023 for Burkina Faso, Niger, Benin and Ghana, with 349,579 exits and 330,832 arrivals recorded ([source, 2023-12-31](https://tfadatabase.org/en/uploads/thematicdiscussiondocument/presentation_sigmat_experience_du_togo.pdf)).
-- Interministerial order 011 of 14 October 2026 treats the GUCE foreign-trade single window as Togo's current principal system for goods formalities, with the GUFORD maritime single window beside it, until a Port Community System replaces both ([source, 2026-10-14](https://jo-togo.darkaa.com/pdf/276c685934b81a97bb4a3505ef600423866f472505389054f82a695dcf4a0bf0.pdf)).
-
-### Uganda: 5 Mature
-
-Customs has shared declarations with East African partners through a regional platform since 2024, beside a single window joining 22 agencies.
-
-- A KRA officer writing in WCO News says the EAC Single Customs Territory Centralized Platform, built for six partner states, has shared customs declarations and scanned-cargo images since July 2024, with Uganda sending over 8,000 images to Kenya ([source, 2024-07](https://mag.wcoomd.org/magazine/wco-news-106-issue-1-2025/kenya-uganda-exchanging-images-scanned-cargo/)).
-- TradeMark Africa reports that the customs systems of Kenya, Uganda, Tanzania, Rwanda and Burundi are interconnected through the East African Community Single Customs Territory Centralised Platform, with scanner image sharing first implemented between Kenya and Uganda in 2024 ([source, 2025-01-27](https://trademarkafrica.com/one-stop-border-posts-save-eac-over-63m-annually/)).
+- PortNet's monthly report says it processed 191,388 Single Goods Declarations (DUM) in June 2026, 115,180 import and 76,208 export declarations ([source, 2026-06](https://en.7news.ma/portnet-processes-more-nearly-200000-customs-declarations-in-june/)).
+- The customs administration (ADII) says in its 2024-2028 strategic plan that 102 of 114 catalogued documents from 25 bodies, 90% of the physical documents identified, are exchanged electronically through PortNet; it counts documents, not declarations ([source, 2023](https://www.douane.gov.ma/dms/loadDocument?documentId=83554)).
+- The customs administration's (ADII) 2024 activity report says customs declarations (DUM) passed two million for the first time in 2024, up 7.1% on 2023 ([source, 2024](https://www.douane.gov.ma/dms/loadDocument?documentId=96312)).
+- The ADII 2024 activity report says the number of customs declarations rose 7.1% to pass two million for the first time, processed through its BADR system ([source, 2024](https://fr.hespress.com/438610-adii-2024-plus-de-recettes-plus-de-fluidite-plus-de-technologie.html)).
+- Challenge.ma states that PortNet, Morocco's foreign-trade single window, covers more than 95% of the country's trade flows (a share of flows, not of declarations; the article attributes the figure to no body) ([source, 2026-06-14](https://www.challenge.ma/le-nouveau-portnet-une-avancee-majeure-dans-la-transformation-digitale-du-commerce-exterieur-321133/)).
 
 ### Algeria: 4 Operating
 
@@ -94,12 +47,26 @@ A single window joined customs and the trade ministry in 2026; no source found r
 - TSA Algerie reports a customs notice of 18 August 2026 saying the electronic single window module of ALCES was put in service, with Commerce Ministry authorisations now filed through it in parallel with paper and several other bodies to be covered ([source, 2026-08-18](https://www.tsa-algerie.com/importations-les-douanes-algeriennes-lancent-le-guichet-electronique-unique-ce-qui-change/)).
 - Finance Minister Abdelkrim Bouzred says the customs information system launched in early November 2023 is generalised to all customs offices, with electronic processing of customs files at all land, sea and air centres, and 23,402 traders registered by end March 2025 ([source, 2025-05-25](https://algerie-eco.com/2025/05/25/douanes-plus-de-23-000-inscrits-sur-le-systeme-dinformation/)).
 
+### Benin: 4 Operating
+
+Customs is automated beside a single window, and 8,269 transit documents were issued for Benin through West Africa's system in 2019 to 2023.
+
+- Togo's revenue office (OTR) reports that through SIGMAT, the ECOWAS interconnected customs transit system, 8,269 T1 transit documents were issued for Benin from April 2019 to December 2023, with 8,244 exits and 857 arrivals recorded ([source, 2023-12-31](https://tfadatabase.org/en/uploads/thematicdiscussiondocument/presentation_sigmat_experience_du_togo.pdf)).
+- Webb Fontaine's Benin director lists the foreign trade single window (GUCE) among the operational solutions deployed in Benin ([source, 2025-04-30](https://web.archive.org/web/20250724143448/https://lepotentiel.bj/2025/04/30/interview-avec-anicet-houngbo-acteur-cle-de-la-transformation-numerique-le-benin-un-modele-numerique-pour-lafrique-de-louest/)).
+
 ### Botswana: 4 Operating
 
 BURS took customs declarations and ran a single window in 2024; exchange through a system open to the region is not known.
 
 - A BURS general manager said the BURS Single Window System provides a single point to submit standardised information and documents to meet import, export and customs-transit requirements ([source, 2024-04-29](https://dailynews.gov.bw/news-detail/79286)).
 - A Botswana Unified Revenue Service (BURS) general manager said the BURS Single Window System was created to process customs clearance of traded goods and that travellers can use it to process documents before reaching the port of entry ([source, 2024-04-29](https://dailynews.gov.bw/news-detail/79286)).
+
+### Burkina Faso: 4 Operating
+
+Customs is automated beside a single window, and 315,722 transit documents were issued through West Africa's system in 2019 to 2023.
+
+- Togo's revenue office (OTR) reports that through SIGMAT, the ECOWAS interconnected customs transit system, 315,722 T1 transit documents were issued for Burkina Faso from April 2019 to December 2023, with 314,597 exits and 306,560 arrivals recorded ([source, 2023-12-31](https://tfadatabase.org/en/uploads/thematicdiscussiondocument/presentation_sigmat_experience_du_togo.pdf)).
+- ECOWAS says Burkina Faso was connected to the SIGMAT goods-in-transit data exchange system for its customs administration in July 2024 ([source, 2024-07](https://www.ecowas.int/for-better-knowledge-and-understanding-of-the-interconnected-system-for-the-management-of-goods-in-transit-sigmat/)).
 
 ### Burundi: 4 Operating
 
@@ -127,6 +94,13 @@ Customs ran on an automated system and a trade single window was deployed by 202
 A trade single window joined customs and other trade actors in 2025; no source found reports exchange open to the whole regional community.
 
 - The Congolese finance ministry says the Guichet unique des operations transfrontalieres (GUOT), with 78 staff, provides IT services for data exchange in dematerialised foreign-trade procedures and ensures interoperability of all trade actors' systems across ports, airports and land borders ([source, 2025-07-04](https://www.finances.gouv.cg/fr/articles/visite-du-guichet-unique-des-op%C3%A9rations-transfrontali%C3%A8res-guot)).
+
+### Cote d'Ivoire: 4 Operating
+
+Customs joined West Africa's regional transit data exchange in 2024 and used it with Mali in 2026, beside a single window.
+
+- Douanes Ivoiriennes report that Cote d Ivoire and Mali teams met on 24-25 September 2026 to assess SIGMAT in its operating phase on the Abidjan-Bamako transit corridor, sharing information between the two administrations ([source, 2026-09-25](https://apps.douanes.ci/info/cooperation-bilaterale)).
+- GIZ describes customs officers at the Elubo crossing between Ghana and Cote d'Ivoire now receiving cargo information ahead of arrival through the ECOWAS SIGMAT transit system, with a single digital declaration shared across borders ([source, 2025-12-11](https://www.giz.de/en/regions/africa/nigeria/news/sigmat-connecting-corridors-unlocking-futures)).
 
 ### DR Congo: 4 Operating
 
@@ -163,12 +137,27 @@ A trade single window joined customs and other agencies in 2026; no source found
 - The president of the clearing and forwarding agents association says the Gambia National Single Window has helped improve vessel turnaround and clearance time ([source, 2026-09-30](https://thepoint.gm/africa/gambia/national-news/govt-promises-duty-waiver-decision-in-72-hrs-with-new-digital-system)).
 - The Gambia Revenue Authority states that strides in implementing the National Single Window have improved inter-agency coordination and reduced the time and cost of doing business ([source, 2026-03-04](https://www.gra.gm/news/26fd4242-17b6-11f1-b086-029254d29bb1)).
 
+### Ghana: 4 Operating
+
+Ghana processes customs declarations electronically, has a single window, and received cargo data ahead of arrival at Elubo in 2025.
+
+- The government told the World Bank's GovTech survey (2025) that Ghana has a customs online portal that is a single window, linked to the ICUMS external login; no year is given, so the survey round's year is used ([source, 2025](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset)).
+- Graphic Online reports ICUMS is the main interface used for declarations, classification, valuation and clearing of goods at Ghana's ports of entry ([source, 2026-03-30](https://www.graphic.com.gh/business/business-news/freight-forwarders-importers-raise-concern-over-publican-ai-o-system-flags-only-values-lower-than-minimum-global-average-ministry-of-finance.html)).
+- GIZ describes customs officers at the Elubo crossing between Ghana and Cote d'Ivoire now receiving cargo information ahead of arrival through the ECOWAS SIGMAT transit system, with a single digital declaration shared across borders ([source, 2025-12-11](https://www.giz.de/en/regions/africa/nigeria/news/sigmat-connecting-corridors-unlocking-futures)).
+
 ### Guinea: 4 Operating
 
 Guinea's single window joins banks and port bodies in 2026, and a West African transit exchange was launched in 2025; messages exchanged are not known.
 
 - Webb Fontaine reports that after seven years of operation the Guinean Single Window for Foreign Trade (GUCEG) connects commercial banks, the Central Bank, Customs, port authorities, land border posts and economic operators ([source, 2026-06-26](https://webbfontaine.com/news/guceg-impact-360-highlights-seven-years-of-digital-trade-transformation-in-guinea)).
 - Africa Guinee reports Guinea's customs use the SYDONIA customs platform, on which System FIRST Guinea will issue and manage the electronic cargo tracking note under a 28 August 2025 agreement ([source, 2025-08-28](https://www.africaguinee.com/securite-et-transparence-les-douanes-guineennes-modernisent-la-gestion-des-cargaisons/)).
+
+### Kenya: 4 Operating
+
+Customs exchanged data electronically with another country in 2025.
+
+- Business Daily says under the EAC single customs territory, the importing country's revenue authority submits import documents electronically and the exporting country's authority issues a road manifest against them ([source, 2025-08-25](https://www.businessdailyafrica.com/bd/economy/kra-in-major-customs-income-tax-systems-upgrade-after-snags-5167392)).
+- A KRA officer writing in WCO News says the EAC Single Customs Territory Centralized Platform, built for Burundi, Kenya, Rwanda, Uganda, Tanzania and South Sudan, has shared customs declarations and scanned-cargo images since July 2024, with Kenya sending over 20,000 images to Uganda ([source, 2024-07](https://mag.wcoomd.org/magazine/wco-news-106-issue-1-2025/kenya-uganda-exchanging-images-scanned-cargo/)).
 
 ### Lesotho: 4 Operating
 
@@ -195,19 +184,19 @@ Customs declarations and a national single window were in use by 2023; no source
 
 - The study says the TradeLink national single window was fully rolled out, letting it measure the time other government agencies take on permits and clearances, with CMS checking their clearances; sample period July 2023 ([source, 2023-07](https://www.mra.mu/download/MauritiusTRS.pdf)).
 
-### Morocco: 4 Operating
-
-A trade single window joined customs, ports and banks in 2026; no source found reports exchange open to the whole regional community.
-
-- The 7News report describes PortNet as Morocco's National Single Window for Foreign Trade, connecting customs, ports, banks and businesses, with 95,753 active users in June 2026 ([source, 2026-06](https://en.7news.ma/portnet-processes-more-nearly-200000-customs-declarations-in-june/)).
-- PortNet's monthly report says it processed 191,388 Single Goods Declarations (DUM) in June 2026, 115,180 import and 76,208 export declarations ([source, 2026-06](https://en.7news.ma/portnet-processes-more-nearly-200000-customs-declarations-in-june/)).
-
 ### Mozambique: 4 Operating
 
 Customs clearance ran through an electronic single window in 2025, with breakdowns and paper steps; exchange with the regional community is not known.
 
 - The Centro de Integridade Pública says the current Janela Unica Electronica (electronic single window), implemented by MCNet under a concession, is in operation, though with frequent breakdowns and hybrid digital and paper procedures ([source, 2025-11-24](https://www.cipmoz.org/wp-content/uploads/2025/11/Ajuste-Directo-da-JUE-Estaria-o-Governo-a-Legitimar-Carteis-que-Lesam-o-Estado-2.pdf)).
 - Mozambique's economy and finance minister told parliament in March 2024 that MCNET is concessionaire of the single electronic system for customs clearance (Janela Unica Electronica), operating since 2010 ([source, 2024-03](https://clubofmozambique.com/news/mozambique-state-collected-2-billion-meticais-from-kudumba-since-2006-carta/)).
+
+### Niger: 4 Operating
+
+Niger customs is automated beside a single window, and 25,782 transit documents were issued through West Africa's system in 2019 to 2023.
+
+- Togo's revenue office (OTR) reports that through SIGMAT, the ECOWAS interconnected customs transit system, 25,782 T1 transit documents were issued for Niger from April 2019 to December 2023, with 25,382 exits and 23,390 arrivals recorded ([source, 2023-12-31](https://tfadatabase.org/en/uploads/thematicdiscussiondocument/presentation_sigmat_experience_du_togo.pdf)).
+- ECOWAS says Niger was connected to the SIGMAT goods-in-transit data exchange system for its customs administration in July 2024 ([source, 2024-07](https://www.ecowas.int/for-better-knowledge-and-understanding-of-the-interconnected-system-for-the-management-of-goods-in-transit-sigmat/)).
 
 ### Nigeria: 4 Operating
 
@@ -258,6 +247,20 @@ Tanzania's customs is automated and a single window joined the port and regulato
 
 - Daily News reports the Tanzania Ports Authority saying the port and TRA systems are fully connected through the TANESW single window, which links TRA, TBS, TMDA and GCLA on one platform ([source, 2025-09](https://dailynews.co.tz/port-customs-system-upgrade-speed-up-cargo-clearance/)).
 - The Tanzania Revenue Authority's delegation head says Tansis is the software used in Tanzania for declaring and clearing goods, with its data shared directly to the TECTS and RECTS cargo tracking systems ([source, 2026-09-22](https://www.obr.bi/index.php/en/actualites/2617-l-interfacage-des-systemes-de-suivi-electronique-des-cargos-pour-la-securite-et-la-surete-des-biens-ou-des-marchandises)).
+
+### Togo: 4 Operating
+
+Togo's customs is automated, with a foreign-trade single window, and it exchanged transit documents through West Africa's transit system up to 2025.
+
+- Togo's revenue office (OTR) reports that through SIGMAT, the ECOWAS interconnected customs transit system, 351,146 T1 transit documents were issued from April 2019 to December 2023 for Burkina Faso, Niger, Benin and Ghana, with 349,579 exits and 330,832 arrivals recorded ([source, 2023-12-31](https://tfadatabase.org/en/uploads/thematicdiscussiondocument/presentation_sigmat_experience_du_togo.pdf)).
+- Interministerial order 011 of 14 October 2026 treats the GUCE foreign-trade single window as Togo's current principal system for goods formalities, with the GUFORD maritime single window beside it, until a Port Community System replaces both ([source, 2026-10-14](https://jo-togo.darkaa.com/pdf/276c685934b81a97bb4a3505ef600423866f472505389054f82a695dcf4a0bf0.pdf)).
+
+### Uganda: 4 Operating
+
+Customs has shared declarations with East African partners through a regional platform since 2024, beside a single window joining 22 agencies.
+
+- A KRA officer writing in WCO News says the EAC Single Customs Territory Centralized Platform, built for six partner states, has shared customs declarations and scanned-cargo images since July 2024, with Uganda sending over 8,000 images to Kenya ([source, 2024-07](https://mag.wcoomd.org/magazine/wco-news-106-issue-1-2025/kenya-uganda-exchanging-images-scanned-cargo/)).
+- TradeMark Africa reports that the customs systems of Kenya, Uganda, Tanzania, Rwanda and Burundi are interconnected through the East African Community Single Customs Territory Centralised Platform, with scanner image sharing first implemented between Kenya and Uganda in 2024 ([source, 2025-01-27](https://trademarkafrica.com/one-stop-border-posts-save-eac-over-63m-annually/)).
 
 ### Zambia: 4 Operating
 

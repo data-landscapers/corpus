@@ -8,4 +8,4 @@
 
 ***Also on file***. [African Digital Corridor](<https://www.wearetech.africa/en/fils-uk/news/tech/nigeria-cape-verde-launch-african-digital-corridor-to-boost-tech-and-trade-cooperation>); [Digital Africa Corridor](<https://www.anacao.cv/noticia/2025/09/02/cabo-verde-representado-no-government-leadership-and-ai-summit-na-nigeria/>).
 
-***Not found***. No source found gives figures of roaming use. None records a decision of a joint body or a review of what an agreement delivered.
+***Not found***. No source found shows that half or more of the digital measures the country has agreed in its region are in force there, on the regional body's own count or an independent review.

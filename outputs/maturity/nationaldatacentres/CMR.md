@@ -10,4 +10,4 @@
 
 ***Also on file***. [Orange Cameroun Data Center, Makepe, Douala](<https://cio-mag.com/elisabeth-medou-badang-dg-orange-cameroun-les-data-centers-un-des-prealables-de-la-transformation-digitale-des-economies/>). [Orange Cameroun Data Center, Douala](<https://www.datacenterdynamics.com/en/news/orange-opens-data-center-in-cameroon/>). [Cybastion Douala AI data center (planned)](<https://www.businessincameroon.com/public-management/0709-16693-us-firm-cybastion-plans-75-million-ai-data-center-and-power-plant-in-douala>). [DOUALA-IX](<https://datacenterpost.com/st-digital-achieves-dc-oix-2-certification-pioneering-central-africas-data-center-landscape/>). [MTN data center, Cameroon](<https://www.datacenterdynamics.com/en/news/orange-opens-data-center-in-cameroon/>). [Campost data center](<https://www.datacenterdynamics.com/en/news/orange-opens-data-center-in-cameroon/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the government's systems are hosted in nationally owned data centres in the country.

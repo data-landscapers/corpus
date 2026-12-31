@@ -10,4 +10,4 @@
 
 ***Also on file***. [Marco Nacional de Garantía de Calidad (MNGC) de las Estadísticas Oficiales](<https://ahoraeg.com/politica/2026/08/25/el-gobierno-afianza-la-disciplina-fiscal-y-la-transparencia-en-el-quinto-consejo-interministerial-del-2026/>). [Catálogo Nacional de Indicadores](<https://www.guineaecuatorialpress.com/noticias/tecnicos_de_distintos_sectores_participan_en_un_seminario_taller_en_la_elaboracion_del_primer_catalogo_nacional_de_indicadores>). [Proyecto de implementación del SCN 2008 y cambio del año base](<https://www.guineaecuatorialpress.com/noticias/el_comite_tecnico_impulsa_la_implementacion_del_scn_2008_y_la_actualizacion_del_a%C3%B1o_base_de_las_cuentas_nacionales>).
 
-***Not found***. No source found reports an evaluation of the strategy completed in the last three years.
+***Not found***. No source found shows that an evaluation or official report shows half or more of the strategy's actions or targets carried out.

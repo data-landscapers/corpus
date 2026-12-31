@@ -8,4 +8,4 @@
 
 ***Also on file***. [Nouaceur AI data centre (Naver Cloud, Nvidia, Nexus Core Systems)](<https://theconversation.com/le-maroc-futur-leader-continental-africain-des-data-centers-et-de-lia-288658>). [Dakhla green data centre](<https://theconversation.com/le-maroc-futur-leader-continental-africain-des-data-centers-et-de-lia-288658>). [Oracle Settat region (planned)](<https://www.datacenterdynamics.com/en/news/oracle-launches-cloud-region-in-casablanca-morocco/>). [Iozera Tetouan data centre (planned)](<https://dabafinance.com/en/news/morocco-data-centers-ai-energy-europe>). [Naver Tetouan project (announced)](<https://dabafinance.com/en/news/morocco-data-centers-ai-energy-europe>). [Inwi Technopolis Rabat data centre](<https://www.vertiv.com/4aeb69/globalassets/documents/case-studies/vertiv-inwi-scales-cooling-performance-cs-en-emea-web.pdf>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that 30 per cent or more of the country's internet content or traffic is served from data centres in the country.

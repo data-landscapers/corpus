@@ -1,6 +1,6 @@
 # National strategy for development of statistics: statistics strategy
 
-*As at 2026-11-10.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The African Charter on Statistics (2009) and the Strategy for the Harmonisation 
 | 2 Preparing | Yes to 1 only: a strategy in preparation, or one adopted in the last three years whose period has ended |
 | 3 Adopted | Yes to 2: a current strategy |
 | 4 Reviewed | Yes to 3: its progress reviewed |
-| 5 Evaluated | Yes to 4: an evaluation completed |
+| 5 Mature | An evaluation or official report shows half or more of the strategy's actions or targets carried out. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 2 |
-| 4 Operating | 4 |
+| 5 Mature | 1 |
+| 4 Operating | 5 |
 | 3 Established | 27 |
 | 2 Nascent | 13 |
 | 1 Absent | 0 |
@@ -30,21 +30,21 @@ The African Charter on Statistics (2009) and the Strategy for the Harmonisation 
 
 ## Countries
 
-### Burundi: 5 Mature
+### Tanzania: 5 Mature
+
+Tanzania's 2022/23-2026/27 statistical master plan was 92.5% implemented by December 2026, the finance ministry's Permanent Secretary said.
+
+- Tanzania's National Bureau of Statistics reports that at the fifth Joint Steering Committee meeting of TSMP II on 8 December 2026 the Finance Permanent Secretary said implementation since 2022/23 had reached 92.5 percent, with 77.5 percent of disbursement-linked results completed and the rest averaging 72.5 percent ([source, 2026-12-08](https://www.nbs.go.tz/news/dkt-mwamba-asisitiza-uimarishwaji-wa-uwekezaji-mifumo-ya-takwimu-rasmi-nchini)).
+- The fourth meeting of the TSMP II Steering Committee, chaired by the Ministry of Finance Permanent Secretary, met on 15 July 2026 and reviewed implementation for 2025/26, reporting 88.9% implementation since 2022/23, and approved the 2026/27 work plan and budget ([source, 2026-07-15](https://www.nbs.go.tz/index.php/events/kamati-ya-uongozi-mof-yapitia-utekelezaji-mradi-wa-tsmp-ii-kupitisha-bajeti-mwaka-wa-fedha-2026-2027)).
+- The Statistician General says 80 per cent of year-two TSMP II activities are done, at a seven-day NBS and World Bank meeting assessing implementation ([source, 2024-03](https://dailynews.co.tz/statistical-master-plan-implementation-on-track/)).
+
+### Burundi: 4 Operating
 
 The 2022-2026 statistics strategy is current, its steering group reviewed it in July 2026 and its mid-term evaluation had reported.
 
 - PARIS21's January 2026 NSDS status table lists the strategy as implementing (adopted): NSDS 2022-2026 ([source, 2026-01](https://www.paris21.org/sites/default/files/media/document/2026-02/nsds_summary_table_2026.pdf)).
 - INSBU reports that the statutory Groupe Sectoriel Statistique held its second-quarter 2026 meeting on 28 July 2026 and discussed the recommendations of the SNDS-III mid-term evaluation, a meeting of the statistical system's coordinating body on how the strategy is being carried out ([source, 2026-07-28](https://www.insbu.bi/actualitesEtEvenements)).
 - The statutory Groupe Sectoriel Statistique meeting of 28 July 2026 discussed the recommendations of the mid-term evaluation of the SNDS-III, which shows that evaluation had reported; the completion date is not given, so the meeting date is used ([source, 2026-07-28](https://www.insbu.bi/actualitesEtEvenements)).
-
-### Mali: 5 Mature
-
-SDS IV was reviewed in 2026 and the plan before it was evaluated in 2025; formal adoption of its 2026-2030 action plan is not known.
-
-- INSTAT reports that two specialised commissions of the National Statistics Council validated the final evaluation report of the third Schema Directeur de la Statistique (SDS 2020-2024) on 6-7 February 2025 ([source, 2025-02-07](https://www.instat-mali.org/fr/actualites-et-evenements/atelier-de-validation-du-rapport-devaluation-du-3eme-schema-directeur-de-la-statistique-sds-2020-2024)).
-- INSTAT held the 17th technical session of the annual review of the Schema Directeur de la Statistique on 13-14 August 2026 in Bamako, assessing statistical activities and the implementation of the 2025 review's recommendations ([source, 2026-08-13](https://instat-mali.org/fr/actualites-et-evenements/dix-septieme-session-technique-de-la-revue-annuelle-du-schema-directeur-de-la-statistique)).
-- INSTAT describes the Schema Directeur de la Statistique (SDS IV) as the roadmap guiding the national statistical system, in force in February 2026; the document gives no period ([source, 2026-02-17](https://instat-mali.org/fr/actualites-et-evenements/session-ordinaire-du-conseil-national-de-la-statistique-cns-)).
 
 ### Cameroon: 4 Operating
 
@@ -70,12 +70,13 @@ Progress on the ENDE was reviewed in 2026; no completed evaluation is known.
 - The Statistical Programmes Committee (CPE), chaired by INEGE's director general, held its seventh ordinary session in Malabo and took the 2025 implementation report of the ENDE and the ENDE 2026 annual action plan ([source, 2026-04-08](https://inege.org/?p=16157)).
 - PARIS21's January 2026 NSDS status table lists the strategy as implementing (adopted): SNDS 2022-2026 ([source, 2026-01](https://www.paris21.org/sites/default/files/media/document/2026-02/nsds_summary_table_2026.pdf)).
 
-### Tanzania: 4 Operating
+### Mali: 4 Operating
 
-Progress on the TSMP II 2022/23-2026/27 was reviewed in 2026; no completed evaluation is known.
+SDS IV was reviewed in 2026 and the plan before it was evaluated in 2025; formal adoption of its 2026-2030 action plan is not known.
 
-- The fourth meeting of the TSMP II Steering Committee, chaired by the Ministry of Finance Permanent Secretary, met on 15 July 2026 and reviewed implementation for 2025/26, reporting 88.9% implementation since 2022/23, and approved the 2026/27 work plan and budget ([source, 2026-07-15](https://www.nbs.go.tz/index.php/events/kamati-ya-uongozi-mof-yapitia-utekelezaji-mradi-wa-tsmp-ii-kupitisha-bajeti-mwaka-wa-fedha-2026-2027)).
-- The document states the Tanzania Statistical Master Plan Phase Two (TSMP II) has been under implementation since 2022/23 and will end in June 2027; it is dated to the document's publication date as it states the plan in force ([source, 2026-07-15](https://www.nbs.go.tz/index.php/events/kamati-ya-uongozi-mof-yapitia-utekelezaji-mradi-wa-tsmp-ii-kupitisha-bajeti-mwaka-wa-fedha-2026-2027)).
+- INSTAT reports that two specialised commissions of the National Statistics Council validated the final evaluation report of the third Schema Directeur de la Statistique (SDS 2020-2024) on 6-7 February 2025 ([source, 2025-02-07](https://www.instat-mali.org/fr/actualites-et-evenements/atelier-de-validation-du-rapport-devaluation-du-3eme-schema-directeur-de-la-statistique-sds-2020-2024)).
+- INSTAT held the 17th technical session of the annual review of the Schema Directeur de la Statistique on 13-14 August 2026 in Bamako, assessing statistical activities and the implementation of the 2025 review's recommendations ([source, 2026-08-13](https://instat-mali.org/fr/actualites-et-evenements/dix-septieme-session-technique-de-la-revue-annuelle-du-schema-directeur-de-la-statistique)).
+- INSTAT describes the Schema Directeur de la Statistique (SDS IV) as the roadmap guiding the national statistical system, in force in February 2026; the document gives no period ([source, 2026-02-17](https://instat-mali.org/fr/actualites-et-evenements/session-ordinaire-du-conseil-national-de-la-statistique-cns-)).
 
 ### Botswana: 3 Established
 

@@ -14,14 +14,14 @@ The African Union's Digital Transformation Strategy sets a target of digital leg
 | 2 Preparing | Yes to 1: a bill, or a system run on a decree alone, and no law in force |
 | 3 Establishing | Yes to 1 and 2: a law in force |
 | 4 Operating | Yes to 1, 2 and 3: the law in force provides for a digital identity |
-| 5 Mature | Yes to all four: rules have been made under that law in the last three years |
+| 5 Mature | The question in `lookups/maturity-stage-5.csv` *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 6 |
-| 4 Operating | 27 |
+| 5 Mature | 0 |
+| 4 Operating | 33 |
 | 3 Established | 6 |
 | 2 Nascent | 8 |
 | 1 Absent | 0 |
@@ -29,55 +29,6 @@ The African Union's Digital Transformation Strategy sets a target of digital leg
 | No evidence | 7 |
 
 ## Countries
-
-### Ghana: 5 Mature
-
-Ghana's identity Acts of 2006 and 2008 are in force; 2026 regulations require biometric verification against the national register.
-
-- The Interior Minister says L.I. 2523, signed 2 March 2026, gazetted 27 March 2026 and effective 9 June 2026, requires organisations offering services under Regulation 7 of L.I. 2111 to verify identity through the NIA biometric verification system or approved match-on-card devices ([source, 2026-03-27](https://web.archive.org/web/20260812113355/https://www.mint.gov.gh/government-strengthens-identification-verification-system/)).
-- The NIA says L.I. 2523 was signed and gazetted on 27 March 2026 under Section 73(1) of Act 750 and came into effect on 9 June 2026, requiring institutions that verify identity to use real-time biometric verification against the NIA database via the IVSP ([source, 2026-03-27](https://www.facebook.com/officialNIAGH/posts/press-releasegovernment-makes-biometric-verification-mandatory-for-ghana-card-ve/1522136326623174/)).
-- L.I. 2523, made under the National Identity Register Act, 2008 (Act 750), requires identity to be verified biometrically and in real time against the National Identification Authority's database, so the law in force provides for an identity that can be checked electronically ([source, 2026-03-27](https://web.archive.org/web/20260812113355/https://www.mint.gov.gh/government-strengthens-identification-verification-system/)).
-- The Interior Ministry says the National Identity Register Regulations (L.I. 2111) are amended by L.I. 2523, a legislative instrument (regulations) made under the identity register law, in effect from 9 June 2026 ([source, 2026-06-09](https://web.archive.org/web/20260812113355/https://www.mint.gov.gh/government-strengthens-identification-verification-system/)).
-
-### Guinea: 5 Mature
-
-Guinea's 2023 identification law is in force, and an April 2025 decree applying it set up a biometric register with an identification number.
-
-- Decree D/2025/052/PRG/CNRD/SGG, signed 14 April 2025 and effective on signature, fixes the rules for entering persons in and keeping the national register of natural persons, in application of Law L/2023/019/CNT ([source, 2025-04-14](https://guineelex.com/decrets-arretes/decret-d-2025-052-prg-cnrd-sgg)).
-- Law L/2023/019/CNT of 25 October 2023 on the identification of natural persons is the law under which decree D/2025/052 is made, and the decree sets up a register of biometric and biographic data with a personal identification number ([source, 2023-10-25](https://guineelex.com/decrets-arretes/decret-d-2025-052-prg-cnrd-sgg)).
-- The territorial administration minister's declaration of 10 August 2026 lists among achievements the adoption and dissemination of the laws on the identification of physical persons and on civil status; no number, promulgation date or instrument kind is given, and the date is that of the statement ([source, 2026-08-10](https://mediaguinee.com/2026/08/decentralisation-et-etat-civil-la-guinee-accelere-sa-transformation-avec-un-taux-denregistrement-des-naissances-passe-a-72-ministre)).
-
-### Mauritius: 5 Mature
-
-Mauritius's 1985 identity card law is in force; 2024 regulations under it set a new card with a digital seal and fingerprints.
-
-- The National Identity Card Regulations 2024 (Government Notice No. 29 of 2024), made by the Minister on 16 February 2024 under section 10 of the National Identity Card Act, set the new identity card, its digital seal and fingerprint-based application, and revoke the National Identity Card Regulations 2013 ([source, 2024-02-16](https://paps.mnis.govmu.org/wp-content/uploads/2025/05/29_The-National-IC-Reg-2024-.pdf)).
-- The National Identity Card Regulations 2024, made under section 10 of the National Identity Card Act, set an identity card with a digital seal applied for with fingerprints, so the Act in force provides for a biometric, electronically checkable identity ([source, 2024-02-16](https://paps.mnis.govmu.org/wp-content/uploads/2025/05/29_The-National-IC-Reg-2024-.pdf)).
-- The Mauritius National Identity Card Unit's page lists the National Identity Card Act, No. 60 of 1985 (an Act of Parliament) as the law behind the identity card system, with the new MNIC 3.0 card operational since 19 February 2024; the page is dated 2024-02-19 and gives no other date for the state of the law ([source, 2024-02-19](https://mnis.govmu.org/)).
-
-### Somalia: 5 Mature
-
-Somalia's 2023 identification law is in force; a 2024 regulation applies it and sets rules for banks and phone companies checking identity.
-
-- Implementing Regulation Lr. 158 of 8 June 2024, made under Law No. 009 of 2023, applies the law and sets rules for relying parties (banks, phone companies and public bodies) on certification, consent, and acceptance of other proof of identity while the system is not fully rolled out ([source, 2024-06-08](https://www.osagsomalia.com/media/documents/bulletins-contents/cabinet-decisions/2024/Xeer-nidaamiyaha_Sharciga_Aqoonsiga_Diiwaan-galinta_Dadwaynaha.pdf)).
-- The regulation defines the Digital National Identification System as the system established by the Public Identification and Registration Law and provides for biometric data (10 fingerprints, face or iris), an 11-digit identity number unique to each person for life, and electronic verification of the card by relying parties ([source, 2024-06-08](https://www.osagsomalia.com/media/documents/bulletins-contents/cabinet-decisions/2024/Xeer-nidaamiyaha_Sharciga_Aqoonsiga_Diiwaan-galinta_Dadwaynaha.pdf)).
-- The Prime Minister signed Implementing Regulation (Xeer Ra'iisal Wasaare Lr. 158) on 8 June 2024, after Council of Ministers decision SHGW.19.76.06.24 of 6 June 2024, taking effect on signature and made under the Public Identification and Registration Law, Law No. 009 of 20 March 2023, which shows that law is in force ([source, 2024-06-08](https://www.osagsomalia.com/media/documents/bulletins-contents/cabinet-decisions/2024/Xeer-nidaamiyaha_Sharciga_Aqoonsiga_Diiwaan-galinta_Dadwaynaha.pdf)).
-
-### South Sudan: 5 Mature
-
-South Sudan's 2018 Civil Registry Act and 2024 regulations provide for a personal identification number; the World Bank calls them under-implemented.
-
-- The Civil Registration and National Identity Regulations, 2024, made under sections 33 and 39 of the Civil Registry Act, regulate the issuance of legal documents and the registers, set the national identity cards (NIC, Residence Permit Card, Refugee Identity Card), PIN use and data protection measures; the document gives the year only ([source, 2024](https://documents1.worldbank.org/curated/en/099053126171570627/pdf/P502463-0c06abde-be3d-4f83-b9e1-eca068e7bc1e.pdf)).
-- The World Bank diagnostic says the Civil Registry Act (2018) and the 2024 Regulations under it lay the foundation for an interoperable digital ID ecosystem based on a Personal Identification Number tied to biometrically deduplicated IDs, with national identity cards, and a civil registry as national data source; implementation is extremely limited. Published date used, no date of the statement being given ([source, 2026-05](https://documents1.worldbank.org/curated/en/099053126171570627/pdf/P502463-0c06abde-be3d-4f83-b9e1-eca068e7bc1e.pdf)).
-- The World Bank diagnostic says South Sudan's Civil Registry Act (2018), with the Nationality Act (2011), is the legal foundation of its identification system, and that the Civil Registration and National Identity Regulations (2024), drafted under the Act's sections 33 and 39, build on it; it calls the framework under-implemented, not absent ([source, 2026-05](https://documents1.worldbank.org/curated/en/099053126171570627/pdf/P502463-0c06abde-be3d-4f83-b9e1-eca068e7bc1e.pdf)).
-
-### Uganda: 5 Mature
-
-Uganda's 2015 Registration of Persons Act provides a unique number and biometric register; regulations were made under it in August 2024.
-
-- The Registration of Persons (Amendment) Regulations, 2024 (S.I. No. 67 of 2024), made 12 August 2024 under the Act, amend regulation 19 of the Registration of Persons Regulations, 2015 so a national identification card is valid for eleven years, deemed in force from 20 November 2015 ([source, 2024-08-12](https://ulii.org/akn/ug/act/si/2024/67/eng@2024-08-12/source)).
-- The NIRA statement of 3 June 2026 says that under section 72 of the Registration of Persons Act, CAP 332, registered foreigners are allocated a unique identification number, with an alien identification card issued under section 73 ([source, 2026-06-03](https://www.newvision.co.ug/category/news/nira-kicks-off-first-registration-of-foreigne-NV_234932_062026)).
-- The Parliament of Uganda news release of 20 August 2026 states that under the Registration of Persons Act, 2015, NIRA is mandated to create and run the National Identification Register and issue national identification cards (an Act of Parliament) ([source, 2026-08-20](https://www.parliament.go.ug/news/4571/new-id-system-faces-questions-over-digital-verification)).
 
 ### Algeria: 4 Operating
 
@@ -167,6 +118,23 @@ Ethiopia's 2023 Digital Identification Proclamation sets up a biometric identity
 - Proclamation No. 1284/2023 sets up a Digital Identification System that collects demographic and biometric data in a central database (Article 2), issues each registrant a unique, permanent, non-repeating Unique Number (Article 11), and provides for authentication online or offline against that database (Articles 2 and 16) ([source, 2023-04-18](https://ethiodata.et/wp-content/uploads/2023/09/Ethiopian-Digital-Identification-Proclamation-No.-1284_2023-1.pdf)).
 - The document is the full text of the Ethiopian Digital Identification Proclamation No. 1284/2023, a proclamation signed by the President on 18 April 2023 and in force from its publication in the Federal Negarit Gazette (Article 26) ([source, 2023-04-18](https://ethiodata.et/wp-content/uploads/2023/09/Ethiopian-Digital-Identification-Proclamation-No.-1284_2023-1.pdf)).
 
+### Ghana: 4 Operating
+
+Ghana's identity Acts of 2006 and 2008 are in force; 2026 regulations require biometric verification against the national register.
+
+- The Interior Minister says L.I. 2523, signed 2 March 2026, gazetted 27 March 2026 and effective 9 June 2026, requires organisations offering services under Regulation 7 of L.I. 2111 to verify identity through the NIA biometric verification system or approved match-on-card devices ([source, 2026-03-27](https://web.archive.org/web/20260812113355/https://www.mint.gov.gh/government-strengthens-identification-verification-system/)).
+- The NIA says L.I. 2523 was signed and gazetted on 27 March 2026 under Section 73(1) of Act 750 and came into effect on 9 June 2026, requiring institutions that verify identity to use real-time biometric verification against the NIA database via the IVSP ([source, 2026-03-27](https://www.facebook.com/officialNIAGH/posts/press-releasegovernment-makes-biometric-verification-mandatory-for-ghana-card-ve/1522136326623174/)).
+- L.I. 2523, made under the National Identity Register Act, 2008 (Act 750), requires identity to be verified biometrically and in real time against the National Identification Authority's database, so the law in force provides for an identity that can be checked electronically ([source, 2026-03-27](https://web.archive.org/web/20260812113355/https://www.mint.gov.gh/government-strengthens-identification-verification-system/)).
+- The Interior Ministry says the National Identity Register Regulations (L.I. 2111) are amended by L.I. 2523, a legislative instrument (regulations) made under the identity register law, in effect from 9 June 2026 ([source, 2026-06-09](https://web.archive.org/web/20260812113355/https://www.mint.gov.gh/government-strengthens-identification-verification-system/)).
+
+### Guinea: 4 Operating
+
+Guinea's 2023 identification law is in force, and an April 2025 decree applying it set up a biometric register with an identification number.
+
+- Decree D/2025/052/PRG/CNRD/SGG, signed 14 April 2025 and effective on signature, fixes the rules for entering persons in and keeping the national register of natural persons, in application of Law L/2023/019/CNT ([source, 2025-04-14](https://guineelex.com/decrets-arretes/decret-d-2025-052-prg-cnrd-sgg)).
+- Law L/2023/019/CNT of 25 October 2023 on the identification of natural persons is the law under which decree D/2025/052 is made, and the decree sets up a register of biometric and biographic data with a personal identification number ([source, 2023-10-25](https://guineelex.com/decrets-arretes/decret-d-2025-052-prg-cnrd-sgg)).
+- The territorial administration minister's declaration of 10 August 2026 lists among achievements the adoption and dissemination of the laws on the identification of physical persons and on civil status; no number, promulgation date or instrument kind is given, and the date is that of the statement ([source, 2026-08-10](https://mediaguinee.com/2026/08/decentralisation-et-etat-civil-la-guinee-accelere-sa-transformation-avec-un-taux-denregistrement-des-naissances-passe-a-72-ministre)).
+
 ### Lesotho: 4 Operating
 
 Lesotho's 2011 identity cards law, in force since 2013, sets up a biometric register and unique number. No rules since 2023 are known.
@@ -210,6 +178,14 @@ Mauritania's civil status code, amended in February 2025, provides for a nationa
 - The amended Civil Status Code, in new article 31, provides for the Registre National Biométrique des Populations, whose data changes are authorised by the structure named in article 6 of the 2011 Code, and new article 15 provides for secure-title applications and digital civil status acts through adopted information systems ([source, 2025-02-24](https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/117696/MRT-117696.pdf)).
 - Law no. 2025-011 of 24 February 2025, promulgated by the President after adoption by the National Assembly, replaces articles 15, 31 and 34 of the Civil Status Code (law no. 2011-003 of 12 January 2011), an ordinary law that covers the national biometric population register and secure identity documents ([source, 2025-02-24](https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/117696/MRT-117696.pdf)).
 
+### Mauritius: 4 Operating
+
+Mauritius's 1985 identity card law is in force; 2024 regulations under it set a new card with a digital seal and fingerprints.
+
+- The National Identity Card Regulations 2024 (Government Notice No. 29 of 2024), made by the Minister on 16 February 2024 under section 10 of the National Identity Card Act, set the new identity card, its digital seal and fingerprint-based application, and revoke the National Identity Card Regulations 2013 ([source, 2024-02-16](https://paps.mnis.govmu.org/wp-content/uploads/2025/05/29_The-National-IC-Reg-2024-.pdf)).
+- The National Identity Card Regulations 2024, made under section 10 of the National Identity Card Act, set an identity card with a digital seal applied for with fingerprints, so the Act in force provides for a biometric, electronically checkable identity ([source, 2024-02-16](https://paps.mnis.govmu.org/wp-content/uploads/2025/05/29_The-National-IC-Reg-2024-.pdf)).
+- The Mauritius National Identity Card Unit's page lists the National Identity Card Act, No. 60 of 1985 (an Act of Parliament) as the law behind the identity card system, with the new MNIC 3.0 card operational since 19 February 2024; the page is dated 2024-02-19 and gives no other date for the state of the law ([source, 2024-02-19](https://mnis.govmu.org/)).
+
 ### Morocco: 4 Operating
 
 Morocco's 2020 law creates a population register against which identity is checked online. No rules made under it since 2023 are known.
@@ -248,6 +224,14 @@ Senegal's 2016 law institutes a biometric identity card; a bill to extend card v
 - The article names the law in force as the 2016 law instituting the ECOWAS biometric identity card ([source, 2016](https://senegaldirect.com/cartes-didentite-mouhamadou-moukhtar-cisse-explique-la-prorogation-exceptionnelle/)).
 - The National Assembly was examining bill n°21/2026, which amends the existing law instituting the ECOWAS biometric identity card, in plenary on 2026-09-29 after committee adoption; no year is given for the law itself and the date is the story's ([source, 2026-09-29](https://www.vipeoples.net/Passeports-et-cartes-d-identite-Vers-la-fin-du-contrat-avec-l-operateur-malaisien-et-le-recours-a-l-expertise-nationale_a184204.html)).
 
+### Somalia: 4 Operating
+
+Somalia's 2023 identification law is in force; a 2024 regulation applies it and sets rules for banks and phone companies checking identity.
+
+- Implementing Regulation Lr. 158 of 8 June 2024, made under Law No. 009 of 2023, applies the law and sets rules for relying parties (banks, phone companies and public bodies) on certification, consent, and acceptance of other proof of identity while the system is not fully rolled out ([source, 2024-06-08](https://www.osagsomalia.com/media/documents/bulletins-contents/cabinet-decisions/2024/Xeer-nidaamiyaha_Sharciga_Aqoonsiga_Diiwaan-galinta_Dadwaynaha.pdf)).
+- The regulation defines the Digital National Identification System as the system established by the Public Identification and Registration Law and provides for biometric data (10 fingerprints, face or iris), an 11-digit identity number unique to each person for life, and electronic verification of the card by relying parties ([source, 2024-06-08](https://www.osagsomalia.com/media/documents/bulletins-contents/cabinet-decisions/2024/Xeer-nidaamiyaha_Sharciga_Aqoonsiga_Diiwaan-galinta_Dadwaynaha.pdf)).
+- The Prime Minister signed Implementing Regulation (Xeer Ra'iisal Wasaare Lr. 158) on 8 June 2024, after Council of Ministers decision SHGW.19.76.06.24 of 6 June 2024, taking effect on signature and made under the Public Identification and Registration Law, Law No. 009 of 20 March 2023, which shows that law is in force ([source, 2024-06-08](https://www.osagsomalia.com/media/documents/bulletins-contents/cabinet-decisions/2024/Xeer-nidaamiyaha_Sharciga_Aqoonsiga_Diiwaan-galinta_Dadwaynaha.pdf)).
+
 ### South Africa: 4 Operating
 
 The Identification Act, 1997 sets up a population register with identity numbers and fingerprints; no rule applying it lately is shown.
@@ -255,6 +239,14 @@ The Identification Act, 1997 sets up a population register with identity numbers
 - The Identification Act, 1997 provides for a population register holding an identity number for every citizen and permanent resident, plus a photograph and fingerprints from age 16, with the identity card carrying the fingerprint ([source, 1997-11-26](https://www.gov.za/sites/default/files/gcis_document/201409/a68-97.pdf)).
 - The Identification Act, 1997 (Act No. 68 of 1997), assented to 26 November 1997 and gazetted 3 December 1997, requires the Director-General of Home Affairs to compile a population register, assign identity numbers and issue identity cards; commencement is by presidential proclamation, and the text as published is the original enactment ([source, 1997-11-26](https://www.gov.za/sites/default/files/gcis_document/201409/a68-97.pdf)).
 - The Minister of Home Affairs made the Fourteenth Amendment of the Regulations under section 22 of the Identification Act, 1997 (Act No. 68 of 1997), an Act of Parliament, on 23 June 2025, in operation from 1 July 2025, so the Act is in force ([source, 2025-06-23](https://www.dha.gov.za/images/gazettes/gazette-52893-230625-dha.pdf)).
+
+### South Sudan: 4 Operating
+
+South Sudan's 2018 Civil Registry Act and 2024 regulations provide for a personal identification number; the World Bank calls them under-implemented.
+
+- The Civil Registration and National Identity Regulations, 2024, made under sections 33 and 39 of the Civil Registry Act, regulate the issuance of legal documents and the registers, set the national identity cards (NIC, Residence Permit Card, Refugee Identity Card), PIN use and data protection measures; the document gives the year only ([source, 2024](https://documents1.worldbank.org/curated/en/099053126171570627/pdf/P502463-0c06abde-be3d-4f83-b9e1-eca068e7bc1e.pdf)).
+- The World Bank diagnostic says the Civil Registry Act (2018) and the 2024 Regulations under it lay the foundation for an interoperable digital ID ecosystem based on a Personal Identification Number tied to biometrically deduplicated IDs, with national identity cards, and a civil registry as national data source; implementation is extremely limited. Published date used, no date of the statement being given ([source, 2026-05](https://documents1.worldbank.org/curated/en/099053126171570627/pdf/P502463-0c06abde-be3d-4f83-b9e1-eca068e7bc1e.pdf)).
+- The World Bank diagnostic says South Sudan's Civil Registry Act (2018), with the Nationality Act (2011), is the legal foundation of its identification system, and that the Civil Registration and National Identity Regulations (2024), drafted under the Act's sections 33 and 39, build on it; it calls the framework under-implemented, not absent ([source, 2026-05](https://documents1.worldbank.org/curated/en/099053126171570627/pdf/P502463-0c06abde-be3d-4f83-b9e1-eca068e7bc1e.pdf)).
 
 ### Sudan: 4 Operating
 
@@ -277,6 +269,14 @@ Tunisia's organic law of March 2024 provides for a biometric identity card with 
 
 - Organic Law No. 2024-22 of 2024 provides that the identity card carries an encrypted secure electronic chip holding the card number and fingerprint and photo, and an electronic certificate allowing identity verification and electronic signature; it leaves the card model to a decree and the certificate rules to a joint ministerial order, with no such instrument dated in the document ([source, 2024-03-11](https://legislation-securite.tn/latest-laws/loi-organique-n-2024-22-du-11-mars-2024-modifiant-et-completant-la-loi-n-93-27-du-22-mars-1993-relative-a-la-carte-nationale-didentite/)).
 - A ministerial session on 2024-04-22 decided to start using the biometric national identity card in H1 2025 following approval of Organic Law No. 22 of 2024 on the biometric identity card; the document gives no promulgation date and does not say the law is not yet in force ([source, 2024-04-22](https://www.zawya.com/en/economy/north-africa/tunisia-biometric-id-card-and-passport-usage-to-begin-in-h1-2025-bn9vuol5)).
+
+### Uganda: 4 Operating
+
+Uganda's 2015 Registration of Persons Act provides a unique number and biometric register; regulations were made under it in August 2024.
+
+- The Registration of Persons (Amendment) Regulations, 2024 (S.I. No. 67 of 2024), made 12 August 2024 under the Act, amend regulation 19 of the Registration of Persons Regulations, 2015 so a national identification card is valid for eleven years, deemed in force from 20 November 2015 ([source, 2024-08-12](https://ulii.org/akn/ug/act/si/2024/67/eng@2024-08-12/source)).
+- The NIRA statement of 3 June 2026 says that under section 72 of the Registration of Persons Act, CAP 332, registered foreigners are allocated a unique identification number, with an alien identification card issued under section 73 ([source, 2026-06-03](https://www.newvision.co.ug/category/news/nira-kicks-off-first-registration-of-foreigne-NV_234932_062026)).
+- The Parliament of Uganda news release of 20 August 2026 states that under the Registration of Persons Act, 2015, NIRA is mandated to create and run the National Identification Register and issue national identification cards (an Act of Parliament) ([source, 2026-08-20](https://www.parliament.go.ug/news/4571/new-id-system-faces-questions-over-digital-verification)).
 
 ### Gambia: 3 Established
 

@@ -10,4 +10,4 @@
 
 ***Also on file***. [National Payment Systems Advisory Committee (NPSAC)](<https://www.gamswitch.com/press-release/the-gambia-launches-national-payment-systems-advisory-committee-npsac-to-strengthen-payment-system-governance>); [PAPSS](<https://papss.com/wp-content/uploads/2026/03/PAPSS-LIST-OF-LIVE-COMMERCIAL-BANKS_APRIL2026.pdf>); [BANTABA 2.0](<https://thepoint.gm/africa/gambia/headlines/gambia-launches-bantaba-2-0-first-real-time-interoperable-payment-system>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the licensed payment providers that are not banks connect to the national payment system on the same terms as banks.

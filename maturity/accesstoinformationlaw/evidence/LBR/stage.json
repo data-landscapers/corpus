@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "5",
+      "stage": "4",
       "standing": "in-force",
       "reach": "applied",
       "cap": "",
       "flags": "",
       "stage_sources": "LBR-013;LBR-002;LBR-001",
-      "gaps": "Nothing on the four questions.",
-      "note": "The Independent Information Commission ordered the Environmental Protection Agency in October 2026 to release requested records and fined it, a dated order and penalty on a request, so every rung is met.",
-      "as_at": "2026-12-07"
+      "gaps": "No source found shows that the law has been applied repeatedly in the past three years: four or more dated decisions, orders or penalties by a court or the oversight body on named requests or public bodies, or an official count of requests or complaints decided.",
+      "note": "The Independent Information Commission ordered the Environmental Protection Agency in October 2026 to release requested records and fined it, a dated order and penalty on a request, so every rung is met. On the stage 5 standard (R210) this is 4: Official says 18 complaints received, not how many decided. CNDRA ruling seen only in a search result.",
+      "as_at": "2026-12-31"
     }
   ]
 }

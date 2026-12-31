@@ -12,4 +12,4 @@
 
 ***Also on file***. [SIGASPE](<https://www.cloud.gov.bf/>); [RESINA](<https://lefaso.net/spip.php?article148338>); [G-Cloud](<https://lefaso.net/spip.php?article148338>); [PACTDIGITAL](<https://budgetouvert.wordpress.com/wp-content/uploads/2026/01/loi-de-finances-pour-lexecution-du-budget-de-letat-exercice-2026.pdf>); [data.gov.bf](<https://www.opengovpartnership.org/fr/members/burkina-faso/commitments/BF0011/>); [eBurkina shared digital platform](<https://d-portal.iatistandard.org/ctrack.html#view=act&aid=44000-P155645>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are built, run or maintained by the government's own staff.

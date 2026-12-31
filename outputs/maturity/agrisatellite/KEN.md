@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source counts farmers, extension workers or districts reached by the drought early warning bulletins.
+***Not found***. No source found shows that half or more of farmers, or of farming districts, receive advice, alerts or insurance based on the service's satellite data.

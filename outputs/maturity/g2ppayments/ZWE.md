@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source found since October 2023 says government payments are checked against the national ID or a social registry.
+***Not found***. No source found shows that half or more of government payments to people (transfers, salaries and pensions) are made digitally.

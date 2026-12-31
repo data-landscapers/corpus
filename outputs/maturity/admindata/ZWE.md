@@ -10,4 +10,4 @@
 
 ***Also on file***. [CRVS-Health interoperability platform](<https://apai-crvs.uneca.org/sites/default/files/resourceuploads/day-2-interoperability-zimbabwe.pdf>); [Zimbabwe civil registration and vital statistics system](<https://www.unicef.org/zimbabwe/press-releases/birth-registration-steadily-increases-worldwide-150-million-children-still-invisible>); [2025 Annual Gross Domestic Product figures](<https://zimstat.co.zw/zimstat-releases-2025-annual-gross-domestic-product-gdp-figures/>).
 
-***Not found***. No source found shows statistics from three administrative sources, each published twice since November 2023.
+***Not found***. No source found shows that half or more of the administrative sources named in the national statistics strategy yield statistics published every year.

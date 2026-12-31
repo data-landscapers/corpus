@@ -10,4 +10,4 @@
 
 ***Also on file***. [National Digital Literacy Framework](<https://techtrends.africa/why-the-digital-skills-gap-in-african-governments-is-now-a-national-security-issue/>).
 
-***Not found***. The shares given are for the federal civil service; nothing found gives the share for state civil services.
+***Not found***. No source found shows that half or more of the civil service has completed digital-skills training.

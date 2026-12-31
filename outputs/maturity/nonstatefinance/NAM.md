@@ -10,4 +10,4 @@
 
 ***Also on file***. [Central Securities Depository (CSD)](<https://www.namibiansun.com/mw-main/n250m-bond-moves-online-NMH017110-3015-21006>); [Telecom Namibia social loan, 2026](<https://www.nampa.org/text/22896359>).
 
-***Not found***. No public-private partnership, concession or joint venture since 2024 has been found with a named private amount for a public digital project. No state fund that private investors paid into has been found either.
+***Not found***. No source found shows that from 2024 on, 10 per cent or more of the finance for the country's public digital programmes came from private investors or its own capital market.

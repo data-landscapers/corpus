@@ -1,6 +1,6 @@
 # Meteorological use of satellite data: satellite data in weather services
 
-*As at 2026-12-24.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -20,8 +20,8 @@ The Integrated African Strategy on Meteorology asks for sustained access to geos
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 2 |
-| 4 Operating | 14 |
+| 5 Mature | 1 |
+| 4 Operating | 15 |
 | 3 Established | 30 |
 | 2 Nascent | 8 |
 | 1 Absent | 0 |
@@ -30,17 +30,13 @@ The Integrated African Strategy on Meteorology asks for sustained access to geos
 
 ## Countries
 
-### Cote d'Ivoire: 5 Mature
-
-The weather service issued warnings from satellite nowcasts in 2024 and reported ISO 9001 certification for all activities in 2026.
-
-- Konaté says an orange alert was issued when unprecedented rainfall was predicted in Abidjan in June 2024, on early warning platforms underpinned by Meteosat nowcasts ([source, 2024-06](https://www.preventionweb.net/news/towards-early-warnings-all-africa)).
-- SODEXAM, which houses the national meteorology service, says Bureau Veritas has granted it ISO 9001:2015 certification for all its activities, with five minor non-conformities to be corrected within 28 days ([source, 2026-06](https://sodexam.com/wp-content/uploads/2026/06/A_82ok-compressed.pdf)).
-
 ### Rwanda: 5 Mature
 
 The weather service used satellite data in warnings in 2026 and holds a quality certificate covering its public forecasts.
 
+- The UNDP/Neuralio feasibility study says METEO RWANDA receives satellite data from EUMETSAT's Meteosat Second and Third Generation via EUMETCast, with imagery as often as every 15 minutes, used mainly as static images (JPEG cloud maps) by forecasters ([source, 2026-07-13](https://www.undp.org/sites/g/files/zskgke326/files/2026-09/sh-tracked-d4_final_report_ai_and_ml_integration.pdf)).
+- The FMI peer review says Rwanda accesses EUMETSAT satellite products through a ground-based satellite receiver, and that Meteo Rwanda's forecasting draws on EUMETSAT satellite imagery alongside a C-band radar ([source, 2023-10](https://alliancehydromet.org/wp-content/uploads/2025/03/Rwanda_CHD-Report_20231021_signed.pdf)).
+- Meteo Rwanda's deck says it runs PUMA-2025 reception stations giving real-time processing and visualisation of MTG satellite data alongside its radar network ([source, 2026-05](https://www-cdn.eumetsat.int/files/2026-05/9%20-RWANDA_MTG_and_Radar_Synergy_PDF.pdf)).
 - Meteo Rwanda says its severe thunderstorm warning lead time rose from 15 minutes in 2021 to a projected 60 minutes in 2026, with a significant jump since MTG start, and describes impact-based flash flood and storm warnings ([source, 2026-05](https://www-cdn.eumetsat.int/files/2026-05/9%20-RWANDA_MTG_and_Radar_Synergy_PDF.pdf)).
 - The Rwanda Standards Board's directory lists the Rwanda Meteorology Agency's quality management certificate as valid to 2028, with a scope that takes in daily to seasonal forecasts to the public ([source, 2025-09](https://www.rsb.gov.rw/certifications/directories/qms-certified-companies)).
 
@@ -57,6 +53,14 @@ The weather service used satellite data in forecasts and warnings in 2025; wheth
 
 - ANAM states that the PUMA 2025 and CLIMSA stations strengthen its forecasting capacity and that the higher-resolution satellite images raise the precision of its short- and medium-term forecasts ([source, 2025-08](https://meteoburkina.bf/news/lanam-poursuit-la-modernisation-de-ses-infrastructures-des-stations-de-derni%C3%A8re-g%C3%A9n%C3%A9ration-pour-mieux-servir-le-burkina-faso/)).
 - ANAM states that the 10-minute satellite data reception is decisive for tracking fast weather events and for issuing more responsive early alerts, and that the images help early detection of violent storms ([source, 2025-08](https://meteoburkina.bf/news/lanam-poursuit-la-modernisation-de-ses-infrastructures-des-stations-de-derni%C3%A8re-g%C3%A9n%C3%A9ration-pour-mieux-servir-le-burkina-faso/)).
+
+### Cote d'Ivoire: 4 Operating
+
+The weather service issued warnings from satellite nowcasts in 2024 and reported ISO 9001 certification for all activities in 2026.
+
+- Daouda Konaté, director of Côte d'Ivoire's national meteorology service, says Meteosat data enable forecasters to deliver the nowcasts that underpin its early warning platforms ([source, 2024](https://www.preventionweb.net/news/towards-early-warnings-all-africa)).
+- Konaté says an orange alert was issued when unprecedented rainfall was predicted in Abidjan in June 2024, on early warning platforms underpinned by Meteosat nowcasts ([source, 2024-06](https://www.preventionweb.net/news/towards-early-warnings-all-africa)).
+- SODEXAM, which houses the national meteorology service, says Bureau Veritas has granted it ISO 9001:2015 certification for all its activities, with five minor non-conformities to be corrected within 28 days ([source, 2026-06](https://sodexam.com/wp-content/uploads/2026/06/A_82ok-compressed.pdf)).
 
 ### Egypt: 4 Operating
 

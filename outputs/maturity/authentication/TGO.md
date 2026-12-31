@@ -10,4 +10,4 @@
 
 ***Also on file***. [Identification systématique et obligatoire des abonnés (SIM registration)](<https://web.archive.org/web/20250603100407/https://jo.gouv.tg/sites/default/files/JO/JOS_23_04_2025%20-70%20E%20ANNEE%20N%C2%B044%20BIS.pdf>); [NIU / carte d'identification unique](<https://web.archive.org/web/20250603100407/https://jo.gouv.tg/sites/default/files/JO/JOS_23_04_2025%20-70%20E%20ANNEE%20N%C2%B044%20BIS.pdf>); [e-ID Togo](<https://levisionnaire.tg/e-id-togo-plus-de-6-millions-de-personnes-enregistrees-la-region-de-la-kara-prochaine-etape/>); [MOSIP-based digital ID](<https://www.biometricupdate.com/202605/why-decentralized-digital-identity-looks-different-in-every-country>).
 
-***Not found***. No source found says a mobile ID, ID wallet or signed credential is in service. The use figures are ANID's own.
+***Not found***. No source found shows that half or more of the government's online services check the user through the national authentication service.

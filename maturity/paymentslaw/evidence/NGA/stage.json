@@ -9,7 +9,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "NGA-003;NGA-002",
-      "gaps": "No source found names a rule requiring mobile money providers and banks to connect to each other or to a national switch.",
+      "gaps": "No source found shows that the rule that opens payment infrastructure to providers that are not banks has been applied repeatedly in the past three years: four or more cases, or an official count.",
       "note": "Restaged by hand 2026-11-11 (housekeeping 57): OPay's October 2026 filing names the CBN's licensing frameworks for payment service banks and mobile money operators as in force (NGA-003), and operators say the CBN licenses them (NGA-002); no connection rule is held, so 4.",
       "as_at": "2026-11-11"
     }

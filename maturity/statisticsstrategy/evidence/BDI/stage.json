@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "strategy",
-      "stage": "5",
+      "stage": "4",
       "standing": "adopted",
       "review": "reviewed",
       "evaluation": "evaluated",
       "cap": "",
       "flags": "",
       "stage_sources": "BDI-003;BDI-004;BDI-002",
-      "gaps": "",
-      "note": "Counted from the four questions by study-ladder-statisticsstrategy.py.",
-      "as_at": "2026-11-10"
+      "gaps": "No source found shows that an evaluation or official report shows half or more of the strategy's actions or targets carried out.",
+      "note": "Counted from the four questions by study-ladder-statisticsstrategy.py. On the stage 5 standard (R210) this is 4: one source only: 77 of 116 activities fully carried out, from the statistics institute's final evaluation; no second source found.",
+      "as_at": "2026-12-31"
     }
   ]
 }

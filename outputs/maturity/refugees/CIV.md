@@ -10,4 +10,4 @@
 
 ***Also on file***. [National Register of Physical Persons (RNPP)](<https://data.unhcr.org/en/documents/download/116174>).
 
-***Not found***. No source says how many refugees hold a national identification number, a SIM card or an account.
+***Not found***. No source found shows that half or more of the adult refugees or displaced people have a registered SIM, a mobile money or bank account, or a national digital ID.

@@ -1,6 +1,6 @@
 # B2B and B2G functionality: b2b and b2g functionality
 
-*As at 2026-12-14.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -20,8 +20,8 @@ The AfCFTA Digital Trade Protocol asks states to enable electronic transactions,
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 3 |
-| 4 Operating | 11 |
+| 5 Mature | 2 |
+| 4 Operating | 12 |
 | 3 Established | 15 |
 | 2 Nascent | 18 |
 | 1 Absent | 0 |
@@ -30,23 +30,23 @@ The AfCFTA Digital Trade Protocol asks states to enable electronic transactions,
 
 ## Countries
 
-### Ethiopia: 5 Mature
-
-Figures for government e-procurement were reported in 2025.
-
-- The Authority said 308.75 billion Birr of procurement went through the electronic system in EFY 2017 (300 billion by bidding, 8.75 billion by price quotation), after 65 percent of procurement in 2016 ([source, 2025-08-11](https://www.ena.et/web/eng/w/eng_7113934)).
-
 ### Mauritius: 5 Mature
 
 Figures for government e-procurement were reported in 2024.
 
+- The Electronic Bidding System Regulations, consolidated at 3 October 2024, require public bodies to post open advertised procurements on the e-procurement system and every bid to be submitted through it ([source, 2024-10-03](https://ppo.govmu.org/Documents/Legislations/(Electronic%20Bidding%20System)%20Regulations%202015-03.10.2024.pdf)).
+- The Electronic Bidding System Regulations, consolidated at 3 October 2024, require public bodies to prepare bidding documents and notices, award contracts and send letters of acceptance through the e-procurement system ([source, 2024-10-03](https://ppo.govmu.org/Documents/Legislations/(Electronic%20Bidding%20System)%20Regulations%202015-03.10.2024.pdf)).
+- The directive gives effect to mandatory use of the e-Procurement System by all public bodies, with other bodies to be fully on board by 31 December 2020, and paper only for exceptions such as minor works ([source, 2020-08-21](https://ppo.govmu.org/Documents/Directives/Directives%202020/Directive%20No%2047.pdf)).
 - The Procurement Policy Office reports that in 2023/24 public bodies published 7,681 electronic invitations for bids, received 18,599 electronic bid submissions, and awarded 4,938 contracts above Rs 100,000 through the e-PS against 3,819 paper-based ([source, 2024-06](https://ppo.govmu.org/Documents/Annual%20Reports/Annual%20Report%202023-2024.pdf)).
 
 ### Rwanda: 5 Mature
 
 About 89% of public tenders ran through the government e-procurement system in 2026.
 
+- The Ministry of Finance told the Public Accounts Committee that public tenders are run on the Umucyo e-Procurement system, with about 270 procuring entities and some 17,700 bidders ([source, 2026-02-17](https://umuryango.rw/amakuru/mu-rwanda/article/amasoko-ya-leta-angana-na-89-atangirwa-mu-ikoranabuhanga)).
 - Umuryango reports that the new public procurement law requires all public tenders to go through the Umucyo e-Procurement System unless the Rwanda Public Procurement Authority grants a specific exemption ([source, 2026-02-20](https://umuryango.rw/amakuru/mu-rwanda/article/amasoko-ya-leta-angana-na-89-atangirwa-mu-ikoranabuhanga)).
+- Open Contracting Partnership reports that Umucyo's e-contracts module and payments through its e-invoicing module mean the full procurement process is now electronic ([source, 2024-06-03](https://www.open-contracting.org/2024/06/03/strengthening-public-procurement-in-africa-a-conversation-with-joyeuse-uwingeneye/)).
+- The Minister of State for Public Finance says 89% of public tenders are run through Umucyo, with the other 11% held back by donor contract conditions ([source, 2026-02-17](https://umuryango.rw/amakuru/mu-rwanda/article/amasoko-ya-leta-angana-na-89-atangirwa-mu-ikoranabuhanga)).
 - The finance ministry, the procurement authority and RISA say the e-procurement system now handles about 89 percent of tenders ([source, 2026-04-02](https://allafrica.com/stories/202604030280.html)).
 
 ### Cameroon: 4 Operating
@@ -63,6 +63,14 @@ Contracting bodies were required to use the procurement portal in 2026; no sourc
 
 - The Government of Cabo Verde states that electronic public procurement has existed since 2020, with Central State Administration procedures progressively carried out through the official public purchasing portal ([source, 2026-03-19](https://www.governo.cv/nota-de-esclarecimento-publico-plataforma-eletronica-de-contratacao-publica/)).
 - The procurement regulator ARAP says the public procurement portal, where 86 contracting bodies had published annual purchase plans in the third quarter of 2026, is mandatory for contracting bodies under the Public Procurement Code ([source, 2026-09](https://arap.cv/images/informacao/boletim_informativo/InfoARAP_Setembro_2026.pdf.pdf)).
+
+### Ethiopia: 4 Operating
+
+Figures for government e-procurement were reported in 2025.
+
+- The Authority says the e-GP system automates bidding, evaluation, contract signing and payment ([source, 2026-07-30](https://birrmetrics.com/public-procurement-authority-reports-597bn-birr-in-digital-transactions/)).
+- The Public Procurement and Property Authority states that e-GP runs fully automated end-to-end procurement, with all procurement methods and procedures digitalised and the system integrated with IFMIS and payment gateways ([source, 2025-04](https://www.ppa.gov.et/wp-content/uploads/2026/05/World-Bank-Forum.pdf)).
+- The Authority said 308.75 billion Birr of procurement went through the electronic system in EFY 2017 (300 billion by bidding, 8.75 billion by price quotation), after 65 percent of procurement in 2016 ([source, 2025-08-11](https://www.ena.et/web/eng/w/eng_7113934)).
 
 ### Ghana: 4 Operating
 

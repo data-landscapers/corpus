@@ -43,7 +43,7 @@ Asked in order. Each is answered with a date and a link.
 | 2 Under way | Yes to 1 |
 | 3 In service | Yes to 2 |
 | 4 Nationwide | Yes to 3 |
-| 5 Online | Yes to 4 |
+| 5 Mature | Half or more of the country's land parcels are in the digital register. *(R210)* |
 
 **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114; method §3.3)*. `study.json` holds this as three aspects: `register` (`inservice`, `underway`, `none`) for stage 1 and questions 1 and 2, `national` (`nationwide`) for 3 and `online` (`online`) for 4.
 

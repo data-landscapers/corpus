@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "authentication",
-      "stage": "5",
+      "stage": "4",
       "service": "inservice",
       "reach": "several",
       "remote": "wallet",
       "cap": "",
       "flags": "",
       "stage_sources": "UGA-030;UGA-028;UGA-029;UGA-022;UGA-050",
-      "gaps": "The UgPass counts are NITA-U's own.",
-      "note": "The UgPass app verifies users of e-services without passwords, with over 10 million subscribers claimed and more than 35 public bodies, and its listing and NITA-U describe an identity wallet with verifiable credentials. Top rung.",
-      "as_at": "2026-12-27"
+      "gaps": "No source found shows that half or more of the government's online services check the user through the national authentication service.",
+      "note": "The UgPass app verifies users of e-services without passwords, with over 10 million subscribers claimed and more than 35 public bodies, and its listing and NITA-U describe an identity wallet with verifiable credentials. Top rung. On the stage 5 standard (R210) this is 4: UgPass integrated into four systems; same plan says 62% of priority services are online. Held in evidence store.",
+      "as_at": "2026-12-31"
     }
   ]
 }

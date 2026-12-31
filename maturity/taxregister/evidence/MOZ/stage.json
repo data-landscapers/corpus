@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "MOZ-003;MOZ-002",
-      "gaps": "No source found since October 2023 says the taxpayer number is tied to the national ID.",
+      "gaps": "No source found shows that half or more of active taxpayer numbers are the national ID number or have been checked against it.",
       "note": "CEDSIF lists a NUIT registration module in the e-Tributação tax system in September 2026, so numbers come from a computerised register, and the NUIT is the number used for customs duties and licensing. Nothing ties it to the national ID, so not 5.",
       "as_at": "2026-11-11"
     }

@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "4",
+      "stage": "5",
       "standing": "in-force",
       "reach": "non-bank",
       "cap": "",
       "flags": "",
-      "stage_sources": "GIN-005;GIN-004;GIN-003",
-      "gaps": "No rule held requires mobile money providers and banks to connect to each other or to a national or regional switch.",
-      "note": "Counted from the four questions by study-ladder-paymentslaw.py.",
-      "as_at": "2026-10-13"
+      "stage_sources": "GIN-012;GIN-011;GIN-013",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): The central bank licensed three e-money institutions in 2025 and Digital Wallet Guinee in 2024, four cases, and officially counts 12 licensed. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -3,7 +3,7 @@
   "cells": [
     {
       "sub_indicator": "inhouse",
-      "stage": "5",
+      "stage": "4",
       "inhouse": "yes",
       "agency": "operating",
       "built": "live",
@@ -11,9 +11,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "BEN-017;BEN-016;BEN-015;BEN-006;BEN-010;BEN-008",
-      "gaps": "",
-      "note": "ASIN built its signature and secure-messaging tools, the Justice Ministry's IT directorate the instant criminal-record service and Dassa-Zoumè town hall's IT directorate Progicom, none naming a contractor, so 5. Rung 5 was reworded on 2026-11-27 (R185): a system government staff built counts, with no need for a source to rule out every outside hand.",
-      "as_at": "2026-11-27"
+      "gaps": "No source found shows that half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are built, run or maintained by the government's own staff.",
+      "note": "ASIN built its signature and secure-messaging tools, the Justice Ministry's IT directorate the instant criminal-record service and Dassa-Zoumè town hall's IT directorate Progicom, none naming a contractor, so 5. Rung 5 was reworded on 2026-11-27 (R185): a system government staff built counts, with no need for a source to rule out every outside hand. On the stage 5 standard (R210) this is 4: Budget system built in-house; customs is a vendor's; payroll, civil register and ID not established.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -176,9 +176,9 @@
         "A bill or draft exists: published, validated, out for consultation, before cabinet or parliament, or passed and not yet promulgated. A law that is only announced, planned or called for does not count.",
         "An access to information law is in force, however old: an act, ordinance or decree with the force of law that gives a right to ask public bodies for information.",
         "The law has been put to work: a decree, regulation or order made under it, or its information commission or commissioner set up, or an existing body it names taking up the oversight.",
-        "The law has been applied in the past three years: a dated decision, order or penalty by a court or the oversight body on a named request or public body, or figures of requests or complaints from the oversight body's own report or the government's official return. A count spoken at an event, a body since closed, a rule made under the law or training does not reach this stage."
+        "The law has been applied repeatedly in the past three years: four or more dated decisions, orders or penalties by a court or the oversight body on named requests or public bodies, or an official count of requests or complaints decided."
       ],
-      "criteria_of": "a6c9ffdb26ab"
+      "criteria_of": "53d5f0b8e2bb"
     }
   ],
   "classes": [

@@ -14,4 +14,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No yearly count of cases settled has been published. No source found says whether regulations have been made under the Act.
+***Not found***. No source found shows that the law has been applied repeatedly in the past two years: four or more dated decisions, sanctions or judgments, or an official count of them.

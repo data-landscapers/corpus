@@ -95,9 +95,9 @@
     "National operation of the ID system is a stated goal, or a transfer of skills is announced, while a supplier still runs it.",
     "The national authority operates the ID system day to day, even on a platform built abroad.",
     "The authority's own staff or a national company maintain and upgrade the ID system, or the foreign contract has ended.",
-    "The ID system in service runs on code the state owns: built in-house, on open source such as MOSIP, or with the code handed over."
+    "All the main parts of the ID system in service (enrolment, matching, and card or credential) run on code the state owns or on open source."
    ],
-   "criteria_of": "76daf3c0cacc"
+   "criteria_of": "28439e5807ce"
   }
  ],
  "classes": [
@@ -153,7 +153,7 @@
   "counter": "first",
   "sub": "maintenance",
   "gaps": {
-   "4": "No source found since October 2023 says the system runs on code the state owns.",
+   "4": "No source found shows that all the main parts of the ID system in service (enrolment, matching, and card or credential) run on code the state owns or on open source.",
    "3": "No source found since October 2023 says national staff maintain the system or the foreign contract has ended.",
    "2": "No source found since October 2023 says: does a national authority run it day to day.",
    "1": "No source found since October 2023 says: is national operation under way.",

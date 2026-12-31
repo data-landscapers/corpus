@@ -9,10 +9,10 @@
       "linked": "linked;paid",
       "cap": "",
       "flags": "",
-      "stage_sources": "RWA-004;RWA-003;RWA-012;RWA-013;RWA-014",
-      "gaps": "Nothing on the five questions.",
-      "note": "Imibereho is linked to ID (RWA-004, RWA-013) and serves several programmes (RWA-003). Government co-funded cash transfers select families from it and are sent by mobile money (RWA-014), to more than 100,000 families in 2026, so 5.",
-      "as_at": "2026-12-23"
+      "stage_sources": "RWA-015;RWA-016;RWA-009;RWA-012",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): World Bank puts registry coverage above 95% of all households, which settles half of poor households, and says it is anchored in the national ID system. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

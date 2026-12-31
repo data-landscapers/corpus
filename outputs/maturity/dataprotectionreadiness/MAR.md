@@ -12,4 +12,4 @@
 
 ***Also on file***. [CNDP](<https://www.cndp.ma/la-cndp-publie-de-nouvelles-deliberations/>); [Loi 09-08](<https://fnh.ma/article/actualite-economique/protection-donnes-confiance-moteur-economique-numerique>).
 
-***Not found***. No ruling of the authority against a named organisation in the last three years has been found.
+***Not found***. No source found shows that half or more of the organisations the law requires to register or notify have done so, on the authority's own count.

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "hub",
-      "stage": "5",
+      "stage": "4",
       "hubs": "inservice",
       "cities": "several",
       "park": "tenants",
       "cap": "",
       "flags": "",
       "stage_sources": "TUN-013;TUN-010;TUN-008;TUN-009",
-      "gaps": "How many of the technoparks' tenants are startups is not stated.",
-      "note": "Stage 4c 2026-11-15: Orange Fab's cohort in Tunis (TUN-013) beside Sousse Innovation Hub's fifty startups (TUN-010) is hubs with programmes in two cities, and the Sfax, El Ghazela and Manouba technoparks host companies (TUN-008, TUN-009), so 3 to 5.",
-      "as_at": "2026-11-15"
+      "gaps": "No source found shows that A technology park or hub with programmes is in service in half or more of the country's regions or provinces.",
+      "note": "Stage 4c 2026-11-15: Orange Fab's cohort in Tunis (TUN-013) beside Sousse Innovation Hub's fifty startups (TUN-010) is hubs with programmes in two cities, and the Sfax, El Ghazela and Manouba technoparks host companies (TUN-008, TUN-009), so 3 to 5. On the stage 5 standard (R210) this is 4: Parks are counted, not governorates; the number of governorates served was inferred.",
+      "as_at": "2026-12-31"
     }
   ]
 }

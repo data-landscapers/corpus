@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "maintenance",
-      "stage": "5",
+      "stage": "4",
       "operation": "national",
       "maintenance": "national",
       "ownership": "owned",
       "cap": "",
       "flags": "",
       "stage_sources": "MLI-004;MLI-002;MLI-001",
-      "gaps": "",
-      "note": "Malian engineers built Mali Kura Biometrie in 2023 and national experts hold its source code. No foreign provider is on its maintenance contract.",
-      "as_at": "2026-11-07"
+      "gaps": "No source found shows that all the main parts of the ID system in service (enrolment, matching, and card or credential) run on code the state owns or on open source.",
+      "note": "Malian engineers built Mali Kura Biometrie in 2023 and national experts hold its source code. No foreign provider is on its maintenance contract. On the stage 5 standard (R210) this is 4: State holds Mali Kura enrolment code (2024); nothing shows card production and matching run on state-owned or open code.",
+      "as_at": "2026-12-31"
     }
   ]
 }

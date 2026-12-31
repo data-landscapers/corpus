@@ -8,4 +8,4 @@
 
 ***Also on file***. [LINX Mombasa](<https://www.icolo.io/news/locations/mba1/>); [NBOX1](<https://developingtelecoms.com/telecom-technology/data-centres-networks/18059-ixafrica-unveils-first-phase-of-nbox1-data-centre-with-new-kixp-pop.html>); [PAIX NBO-1 extension](<https://dcnnmagazine.com/data-centres/linx-nairobi-network-expands-to-paix-data-centres-kenya/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the country's licensed internet providers exchange traffic at its exchanges.

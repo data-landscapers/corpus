@@ -10,4 +10,4 @@
 
 ***Also on file***. [Trade Information Portal](<https://tfadatabase.org/es/uploads/thematicdiscussiondocument/wto_ncs_digitalization_in_nigeria_customs_service_2025.03.12.pdf>).
 
-***Not found***. No source found since October 2023 says customs exchanges data electronically with another country.
+***Not found***. No source found shows that half or more of import and export declarations or permits go through the single window.

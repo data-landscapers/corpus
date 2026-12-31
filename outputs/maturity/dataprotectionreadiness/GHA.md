@@ -12,4 +12,4 @@
 
 ***Also on file***. The [Data Protection Commission](<https://gna.org.gh/2026/10/dpc-begins-checks-on-data-protection-compliance/>). The [Data Protection Act, 2012 (Act 843)](<https://www.africadataprotection.org/Ghana-AI-Strategy-2025-2035.pdf>). A [proposed Data Protection Authority](<https://www.africadataprotection.org/Ghana-AI-Strategy-2025-2035.pdf>), an upgrade of the Commission. The [National Data Sharing Policy](<https://www.africadataprotection.org/Ghana-AI-Strategy-2025-2035.pdf>). The [Electronic Communications Act 2025 amendments](<https://digitalpolicyalert.org/blog/data-protection-in-africa-roundup>). The [Cybersecurity (Amendment) Bill](<https://digitalpolicyalert.org/blog/data-protection-in-africa-roundup>).
 
-***Not found***. Any count the Commission has published of its rulings, and any fine it has imposed on a named organisation.
+***Not found***. No source found shows that half or more of the organisations the law requires to register or notify have done so, on the authority's own count.

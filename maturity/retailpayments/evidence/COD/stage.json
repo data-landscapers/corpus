@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "COD-009;COD-011",
-      "gaps": "No source found since October 2023 says a national switch connects wallets and bank accounts.",
+      "gaps": "No source found shows that half or more of the country's banks and wallet providers are connected to one switch that moves money between wallets and bank accounts, or half or more of its adults, wallets or digital payments use it.",
       "note": "Ladder reread: payments between providers or with banks are in service, but no one switch is shown joining wallets and bank accounts, so 4.",
       "as_at": "2026-12-06"
     }

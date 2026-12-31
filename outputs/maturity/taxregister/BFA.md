@@ -10,4 +10,4 @@
 
 ***Also on file***. [eSintax](<https://dgi.bf/faq-immatriculation-des-contribuables/>).
 
-***Not found***. No source found since November 2023 ties the taxpayer number to the national ID. None restates the 2023 FAQ.
+***Not found***. No source found shows that half or more of active taxpayer numbers are the national ID number or have been checked against it.

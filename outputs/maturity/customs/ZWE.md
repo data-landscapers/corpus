@@ -10,4 +10,4 @@
 
 ***Also on file***. [COMESA Electronic Single Window System](<https://www.comesa.int/trade-customs-division-2/>); [COMESA Electronic Certificate of Origin (e-CO)](<https://www.comesa.int/trade-customs-division-2/>).
 
-***Not found***. No source found since October 2023 says customs exchanges data electronically with another country.
+***Not found***. No source found shows that half or more of import and export declarations or permits go through the single window.

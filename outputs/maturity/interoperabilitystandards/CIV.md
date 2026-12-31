@@ -8,4 +8,4 @@
 
 ***Also on file***. [UXP (Unified eXchange Platform)](<https://www.biometricupdate.com/202510/cybernetica-to-provide-interoperability-layer-for-digital-government-in-cote-divoire>). [Plateforme d'interoperabilite de l'administration publique (UXP)](<https://www.fratmat.info/article/2637074/economie/amelioration-de-la-qualite-des-services-publics-kalil-konate-met-en-place-la-plateforme-dinteroperabilite-de-ladministration>).
 
-***Not found***. Nothing found from the last three years names a public body, system or product checked against the standards. That covers testing, audit and certification.
+***Not found***. No source found shows that half or more of ministries and agencies have a system checked against the standards and found to meet them.

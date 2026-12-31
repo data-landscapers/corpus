@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "5",
+      "stage": "4",
       "standing": "in-force",
       "reach": "connect",
       "cap": "",
       "flags": "",
       "stage_sources": "SSD-007;SSD-006;SSD-005",
-      "gaps": "Nothing on the four questions. The National Payment System Bill, 2025 was still being validated in August 2026.",
-      "note": "The Electronic Money Regulation 2017 Amendment 2025 is in force, licenses non-bank e-money issuers and requires every digital payment platform to connect to the National Payment System through a licensed switch. That rule answers all four questions.",
-      "as_at": "2026-10-18"
+      "gaps": "No source found shows that the rule that opens payment infrastructure to providers that are not banks has been applied repeatedly in the past three years: four or more cases, or an official count.",
+      "note": "The Electronic Money Regulation 2017 Amendment 2025 is in force, licenses non-bank e-money issuers and requires every digital payment platform to connect to the National Payment System through a licensed switch. That rule answers all four questions. On the stage 5 standard (R210) this is 4: E-money amendment in effect August 2026 requires switch connection; no cases or count of its application.",
+      "as_at": "2026-12-31"
     }
   ]
 }

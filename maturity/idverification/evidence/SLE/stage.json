@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "SLE-016;SLE-015;SLE-019",
-      "gaps": "No source found since October 2023 gives a figure for verifications or counts the services relying on the ID.",
+      "gaps": "No source found shows that half or more of the ministries, or of the banks, check people against the national ID, and the checks are counted.",
       "note": "NCRA's central verification system checks people against the NIN for banks, social security, payroll and SIM registration (2024), and operators have cross-checked subscribers against its database in real time since 2025: several sectors, so 4. No figure for checks or count of relying institutions is held, so not 5.",
       "as_at": "2026-11-08"
     }

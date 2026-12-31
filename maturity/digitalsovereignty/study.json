@@ -91,9 +91,9 @@
     "The government adopted, published or announced a strategy, plan or draft rule to keep government data or systems under national control.",
     "A law, decree or policy in force classifies government data or requires government or state data to be held in the country; a rule on personal data in general, banks or payment firms does not count.",
     "With such a rule in force, government data or a core system is hosted in a government or nationally owned data centre or cloud in the country.",
-    "With stage 4 met, a government contract or agreement with a foreign provider or partner includes terms on data jurisdiction, portability, exit or handing over source code."
+    "Half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are hosted in the country, under terms that let the state move its data or change supplier."
    ],
-   "criteria_of": "c9075c103f16"
+   "criteria_of": "8faa5a5f3d09"
   }
  ],
  "classes": [
@@ -150,7 +150,7 @@
   "counter": "first",
   "sub": "sovereignty",
   "gaps": {
-   "4": "No source found since October 2023 says a government contract carries terms on data jurisdiction, portability or exit.",
+   "4": "No source found shows that half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are hosted in the country, under terms that let the state move its data or change supplier.",
    "3": "No source found since October 2023 says government data or a core system is hosted in a national data centre or cloud.",
    "2": "No source found since October 2023 says: is a rule on state data in force.",
    "1": "No source found since October 2023 says: is control of state data a stated goal.",

@@ -10,4 +10,4 @@
 
 ***Also on file***. [Bilhete de Identidade (BI)](<https://mznews.co.mz/en/governo-alarga-emissao-gratuita-de-bilhetes-de-identidade-ate-2027/>); [National identity card (DNIC)](<https://www.biometricupdate.com/202607/mozambique-approves-new-national-id-framework-to-speed-card-issuance>); [Centro Pronto](<https://clubofmozambique.com/news/mozambique-centro-pronto-document-application-service-to-expand-to-diaspora/>).
 
-***Not found***. No source found since October 2023 says a mobile ID, ID wallet or signed credential is in service.
+***Not found***. No source found shows that half or more of the government's online services check the user through the national authentication service.

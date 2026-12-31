@@ -43,7 +43,7 @@ Asked in order. Each is answered with a date and a link.
 | 2 Stated goal | Yes to 1 |
 | 3 Rule in force | Yes to 2: the rule names government or state data. A rule binding only personal data in general, banks, payment firms or credit bureaux is not one. A rule in force also answers 1 |
 | 4 Hosted nationally | Stage 3 met, and yes to 3. Hosting with no rule in force places nothing |
-| 5 Contract terms | Stage 4 met, and yes to 4. Contract terms below stage 4 place nothing |
+| 5 Mature | Half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are hosted in the country, under terms that let the state move its data or change supplier. *(R210)* |
 
 **Every lower stage is shown by its own evidence** *(Bill, 2026-10-31, messages-for-bill 51)*: a later yes does not answer the earlier ones (`study.json` → `"later_yes": false`). Hosting or contract terms without a goal or rule on state data place nothing. `study.json` holds this as three aspects: `rule` (`inservice`, `underway`, `none`) for stage 1 and questions 1 and 2, `hosted` (`national`) for 3 and `terms` (`carried`) for 4.
 

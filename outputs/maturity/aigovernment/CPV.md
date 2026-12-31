@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. None names rules or a register for the government's own use of AI.
+***Not found***. No source found shows that half or more of ministries have an AI system in service.

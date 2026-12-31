@@ -1,6 +1,6 @@
 # Citizen feedback portals: citizen feedback channel
 
-*As at 2026-11-05.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The AU Charter on Decentralisation asks that ICT be used so residents can give f
 | 2 Under way | Yes to 1 |
 | 3 In service | Yes to 2 |
 | 4 Across government | Yes to 3 |
-| 5 Results published | Yes to 4 |
+| 5 Mature | Half or more of the complaints received through the national channel are resolved. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 5 |
-| 4 Operating | 1 |
+| 5 Mature | 1 |
+| 4 Operating | 5 |
 | 3 Established | 4 |
 | 2 Nascent | 28 |
 | 1 Absent | 0 |
@@ -30,7 +30,15 @@ The AU Charter on Decentralisation asks that ICT be used so residents can give f
 
 ## Countries
 
-### Algeria: 5 Mature
+### South Africa: 5 Mature
+
+The Presidential Hotline reported resolving 59 per cent of complaints from April to October 2025.
+
+- The Department of Planning, Monitoring and Evaluation told an NCOP committee that the Presidential Hotline's overall resolution rate from April to October 2025 was 59% (provinces 63%, national departments 58%), and that it was aiming for 70% ([source, 2025-10](https://pmg.org.za/committee-meeting/41889/)).
+- The reply says 991 of 1,832 complaints were resolved in the first quarter of 2025/26, a 55 per cent resolution rate ([source, 2025-06](https://pmg.org.za/committee-question/32718/)).
+- DPME says 234,752 of 242,636 complaints (96.7%) were resolved as at 17 December 2024 and that quarterly, mid-year and annual hotline reports are available ([source, 2024-12-17](https://static.pmg.org.za/RCW727-2025-01-06.pdf)).
+
+### Algeria: 4 Operating
 
 The national mediator's complaints portal reached all administrations and published its share of cases closed in 2024; later figures are not known.
 
@@ -38,32 +46,26 @@ The national mediator's complaints portal reached all administrations and publis
 - The portal serves all administrations and public establishments, with 43,870 accounts created for 21,953 public administrations, the director said ([source, 2024-04-22](https://www.dknews-dz.com/flash/4133-mediature-de-la-republique-plus-de-40000-doleances-traitees-par-linstance.html)).
 - The mediator's office said 40,145 of 52,262 grievances were handled and closed, 76.81 per cent, between October 2023 and 22 April 2024 ([source, 2024-04-22](https://www.dknews-dz.com/flash/4133-mediature-de-la-republique-plus-de-40000-doleances-traitees-par-linstance.html)).
 
-### Egypt: 5 Mature
+### Egypt: 4 Operating
 
 Results of the national complaints channel were published in 2025.
 
 - The monthly report to the Prime Minister gives complaints resolved per ministry and body, for example 15.1 thousand in health and 13.6 thousand at the Interior Ministry, for September and earlier periods ([source, 2025-09](https://www.almasryalyoum.com/news/details/3569705)).
 
-### Morocco: 5 Mature
+### Morocco: 4 Operating
 
 Results of the national complaints channel were published in 2025.
 
 - Morocco World News reports Chikaya.ma processed 66.14% of 2025 complaints, with a 58.69% satisfaction rate, an average processing time of 16 days and more than 14,000 cases reopened ([source, 2025](https://www.moroccoworldnews.com/2026/01/273688/moroccan-citizens-filed-163694-complaints-against-public-administrations-in-2025/)).
 - Chikaya.ma statistics give 1,406,000 complaints processed (65.46%), an average processing time of 12 days and 60.94% positive feedback ([source, 2025-09-03](https://aujourdhui.ma/societe/chikaya-ma-plus-de-16-million-de-plaintes-deposees-jusqua-present)).
 
-### Nigeria: 5 Mature
+### Nigeria: 4 Operating
 
 A national complaints website published cases resolved per federal agency in 2024; resolution figures for the newer national platform are not known.
 
 - ReportGov.ng, described as Nigeria's official public service complaint website, recorded complaints against agencies in November 2024, for example eight for FRSC and four for FAAN ([source, 2024-11](https://nairametrics.com/2024/12/01/nitda-bpp-and-frsc-emerge-worst-agencies-for-customer-complaints-resolution-in-november-2024/)).
 - ReportGov.ng's monthly report covers complaints about many federal agencies, including NITDA, BPP, FRSC, NPA, FAAN and Customs ([source, 2024-11](https://nairametrics.com/2024/12/01/nitda-bpp-and-frsc-emerge-worst-agencies-for-customer-complaints-resolution-in-november-2024/)).
 - ReportGov.ng's monthly report gives complaints received and resolved per agency for November 2024, for example FAAN four of four and NITDA none of two ([source, 2024-11](https://nairametrics.com/2024/12/01/nitda-bpp-and-frsc-emerge-worst-agencies-for-customer-complaints-resolution-in-november-2024/)).
-
-### South Africa: 5 Mature
-
-Results of the national complaints channel were published in 2024.
-
-- DPME says 234,752 of 242,636 complaints (96.7%) were resolved as at 17 December 2024 and that quarterly, mid-year and annual hotline reports are available ([source, 2024-12-17](https://static.pmg.org.za/RCW727-2025-01-06.pdf)).
 
 ### Tanzania: 4 Operating
 

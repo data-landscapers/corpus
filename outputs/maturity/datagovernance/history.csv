@@ -27,3 +27,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-16,CAF,gov.policy--data-governance-policy,fact,no evidence,2,CAF-001,A July 2026 World Bank report says a national data governance strategy has been drafted and is being validated.
 2026-12-16,ETH,gov.policy--data-governance-policy,fact,2,2,ETH-004,"December 2026 reports mention a framework but name no approval or launch of the strategy, which was still being designed."
 2026-12-27,LBY,gov.policy--data-governance-policy,fact,3,3,LBY-001;LBY-003,"The government data governance policy is now dated to December 2022. No body named to carry it out has been found, so the stage holds."
+2026-12-31,DZA,gov.policy--data-governance-policy,ladder,5,4,DZA-009;DZA-004;DZA-006;DZA-005,Stage 5 standard (R210): No count of ministries or agencies applying the classification rules.

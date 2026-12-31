@@ -10,4 +10,4 @@
 
 ***Also on file***. [Ghana National Household Registry (GNHR)](<https://www.mogcsp.gov.gh/?mdocs-file=8618>). [Livelihood Empowerment Against Poverty (LEAP)](<https://www.mogcsp.gov.gh/?mdocs-file=8618>). [Social Protection Single Window Citizens Service (SWCES)](<https://www.mogcsp.gov.gh/?mdocs-file=8618>). [Social Protection Monitoring and Evaluation Management Information System (SP MEMIS)](<https://www.mogcsp.gov.gh/?mdocs-file=8618>). [Social Welfare Information Management System (SWIMS)](<https://www.mogcsp.gov.gh/?mdocs-file=8618>). [National Identification Authority (NIA) Database](<https://www.mogcsp.gov.gh/?mdocs-file=8618>).
 
-***Not found***. How much data the registry exchanges with each authority is not stated.
+***Not found***. No source found shows that half or more of the country's social protection programmes draw on the registry, and it is linked to the national ID.

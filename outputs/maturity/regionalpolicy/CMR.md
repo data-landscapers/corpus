@@ -8,4 +8,4 @@
 
 ***Also on file***. [Korea-Africa ministerial meeting / Korea digital partnership](<https://leconomie.info/cooperation-numerique-yaounde-plaide-pour-un-renforcement-du-partenariat-technologique-a-seoul/>). Also [World Artificial Intelligence Cooperation (WAICO)](<https://art.cm/en/article/cameroon-joins-founding-states-waico-strategic-step-toward-global-ai-governance>).
 
-***Not found***. No source found gives figures of roaming use or a review of it.
+***Not found***. No source found shows that half or more of the digital measures the country has agreed in its region are in force there, on the regional body's own count or an independent review.

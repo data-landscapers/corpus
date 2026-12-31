@@ -1,6 +1,6 @@
 # Data interoperability framework / roadmap: government interoperability framework
 
-*As at 2026-10-30.*
+*As at 2026-09-30.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The African Union's Digital Transformation Strategy asks for a framework, with i
 | 2 Preparing | Yes to 1: a framework being written, or one that has ended with no successor adopted |
 | 3 Establishing | Yes to 1 and 2: a framework adopted and published |
 | 4 Operating | Yes to 1, 2 and 3: public bodies are required to follow it |
-| 5 Mature | Yes to all four: public bodies are following it |
+| 5 Mature | Half or more of ministries and agencies exchange data under the framework. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 1 |
-| 4 Operating | 4 |
+| 5 Mature | 0 |
+| 4 Operating | 5 |
 | 3 Established | 17 |
 | 2 Nascent | 19 |
 | 1 Absent | 1 |
@@ -30,20 +30,20 @@ The African Union's Digital Transformation Strategy asks for a framework, with i
 
 ## Countries
 
-### Benin: 5 Mature
-
-Benin's interoperability framework, instituted by decree in 2020 and supervised by a national committee, governed more than 120 connected systems in 2025.
-
-- Benin's deck shows the PNI governed under an 'XROAD Interoperability Framework' with a National Interoperability Committee, and reports more than 120 systems integrated through it ([source, 2025-05](https://www.id4africa.com/2025/files/T1-P2-S1-1_BENIN-final.pdf)).
-- ASIN's July 2026 legal note treats Benin's interoperability framework as in place, setting registration, technical and contractual conditions for connecting to the Xroad-BJ exchange platform, with the Comité national d'interopérabilité supervising; the note's date is the published date, 2026-07-28, no event date being given ([source, 2026-07-28](https://asin.bj/doc/142/download)).
-- Benin's Cadre d'interopérabilité, published by ASIN, is instituted by décret n° 2020-209 of 18 March 2020 and sets four levels (juridical, organisational, semantic, technical) and five common infrastructure components; the document carries no publication date, so 2020-03-18 is the instituting decree's date ([source, 2020-03-18](https://api.xroad.bj/documents/10/download)).
-
 ### Algeria: 4 Operating
 
 Algeria's decree of December 2025 makes a national interoperability system the only route for data exchange between public bodies; use is not yet reported.
 
 - The decree makes the national interoperability system the exclusive framework for data exchange between public institutions and administrations (art. 10), requires each body to classify and catalogue its data under the references to access it (art. 12), and puts the system's setup and administration under the Haut commissariat à la numérisation (art. 17), with the national information systems security council ruling on its operation (art. 14); national defence, security and judicial exchanges are excluded (art. 18) ([source, 2025-12-30](https://www.joradp.dz/FTP/JO-FRANCAIS/2025/F2025087.pdf)).
 - El Moudjahid reports that presidential decree 25-320, published in the Journal officiel of 30 December 2025, sets up a national data governance scheme with rules for data classification, cataloguing of sources and secure interoperability between administrations (article dated early January 2026, month precision) ([source, 2025-12-30](https://www.elmoudjahid.dz/fr/actualite/decret-sur-la-gouvernance-des-donnees-un-socle-technique-prometteur-245982)).
+
+### Benin: 4 Operating
+
+Benin's interoperability framework, instituted by decree in 2020 and supervised by a national committee, governed more than 120 connected systems in 2025.
+
+- Benin's deck shows the PNI governed under an 'XROAD Interoperability Framework' with a National Interoperability Committee, and reports more than 120 systems integrated through it ([source, 2025-05](https://www.id4africa.com/2025/files/T1-P2-S1-1_BENIN-final.pdf)).
+- ASIN's July 2026 legal note treats Benin's interoperability framework as in place, setting registration, technical and contractual conditions for connecting to the Xroad-BJ exchange platform, with the Comité national d'interopérabilité supervising; the note's date is the published date, 2026-07-28, no event date being given ([source, 2026-07-28](https://asin.bj/doc/142/download)).
+- Benin's Cadre d'interopérabilité, published by ASIN, is instituted by décret n° 2020-209 of 18 March 2020 and sets four levels (juridical, organisational, semantic, technical) and five common infrastructure components; the document carries no publication date, so 2020-03-18 is the instituting decree's date ([source, 2020-03-18](https://api.xroad.bj/documents/10/download)).
 
 ### Kenya: 4 Operating
 

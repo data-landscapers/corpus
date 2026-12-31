@@ -8,4 +8,4 @@
 
 ***Also on file***. [UNESCO Data Governance Toolkit](<https://spikedmedia.co.zw/one-voice-for-africas-data-inside-harares-push-to-harmonise-the-rules-of-the-digital-age/>).
 
-***Not found***. No source found from the last three years gives figures of use. None records a decision of a joint body or a review of what an agreement has delivered.
+***Not found***. No source found shows that half or more of the digital measures the country has agreed in its region are in force there, on the regional body's own count or an independent review.

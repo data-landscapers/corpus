@@ -10,4 +10,4 @@
 
 ***Also on file***. [Digital Egypt](<https://www.technotime.net/17658>); [biometric electronic-verification (digital identity) system](<https://www.elmydannews.com/251837>).
 
-***Not found***. Use of Digital Egypt service by service.
+***Not found***. No source found shows that half or more of government services can be completed through one national portal, and its use is reported.

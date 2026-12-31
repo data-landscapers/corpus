@@ -1,16 +1,17 @@
 {
- "iso3": "MLI",
- "cells": [
-  {
-   "sub_indicator": "law",
-   "stage": "5",
-   "standing": "in-force",
-   "reach": "connect",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "MLI-001;MLI-008;MLI-003;MLI-002",
-   "gaps": "Nothing on the four questions.",
-   "note": "Counted from the four questions by study-ladder-paymentslaw.py."
-  }
- ]
+  "iso3": "MLI",
+  "cells": [
+    {
+      "sub_indicator": "law",
+      "stage": "5",
+      "standing": "in-force",
+      "reach": "connect",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "MLI-005;MLI-025;MLI-027;MLI-023",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): Seven cases: InTouch and Cauridor licensed in 2025, and Orange, Moov Money, Sama Money, Baobab and Cofina admitted to the central bank switch by 30 September 2026. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
+    }
+  ]
 }

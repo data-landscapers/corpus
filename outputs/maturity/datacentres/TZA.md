@@ -8,4 +8,4 @@
 
 ***Also on file***. [Azure Stack HCI (Liquid Tanzania)](<https://liquid.tech/about-us/news/liquid-intelligent-technologies-introduces-tanzanias-second-azure-stack-further-accelerating-the-local-digital-transformation/>). [Government AI data centres (planned)](<https://dailynews.co.tz/tanzania-plans-ai-data-centres/>). [Raxio Tanzania data centre (under development)](<https://itweb.africa/article/raxio-raises-data-centre-funding/8OKdWMDX2zVMbznQ>). [Raxio Tanzania data centre (planned)](<https://www.raxiogroup.com/raxio-tops-us380-million-in-committed-capital-as-roha-and-meridiam-boost-stakes-amid-sixfold-growth-surge-for-its-african-data-centres/>). [Public data centres Dodoma and Zanzibar](<https://cioafrica.co/liquid-tanzania-government-align-on-digital-transformation-agenda/>). [Public data centres (four, per TCRA)](<https://dailynews.co.tz/communications-sector-surges-400pc/>).
 
-***Not found***. No source found says a global cloud provider sells its services from a cloud region in the country.
+***Not found***. No source found shows that 30 per cent or more of the country's internet content or traffic is served from data centres in the country.

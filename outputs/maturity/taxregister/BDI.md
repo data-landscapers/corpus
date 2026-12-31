@@ -10,4 +10,4 @@
 
 ***Also on file***. [easybusiness.bi](<https://abpinfo.bi/2026/08/06/e-kori-toutes-les-nouvelles-demandes-dimmatriculation-desormais-en-ligne-a-partir-du-4-aout/>); [Easy Business](<https://obr.bi/index.php/e-kori>).
 
-***Not found***. No source found since November 2023 says the taxpayer number is tied to the national ID.
+***Not found***. No source found shows that half or more of active taxpayer numbers are the national ID number or have been checked against it.

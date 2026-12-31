@@ -9,10 +9,10 @@
       "survey": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "LSO-008;LSO-013;LSO-012",
+      "stage_sources": "LSO-014;LSO-013;LSO-015;LSO-008",
       "gaps": "",
-      "note": "The Bureau of Statistics released preliminary results of the 2026 census on 17 December 2026 (LSO-013), which also shows the count was taken (LSO-012), and its page lists the 2024 Labour Force Survey indicators for download (LSO-008). Each step is met, so 5.",
-      "as_at": "2026-12-18"
+      "note": "Stage 5 standard (R210): 2026 census, preliminary results December 2026; Labour Force Survey 2024 indicators published. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

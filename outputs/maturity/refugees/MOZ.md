@@ -10,4 +10,4 @@
 
 ***Also on file***. [CRVS](<https://www.child-identity.org/wp-content/uploads/2025/06/Arnaldo-ENglish-Reuniao-de-Lanc%C2%B8amento-Regional-do-Quadro-de-Programa-Estrate%C2%B4gico-para-o-Fortalecimento-do-RCEV-ENGL-1-002-en-GB.pdf>).
 
-***Not found***. No source since October 2023 counts refugees or displaced people with a SIM card, an account or a digital ID.
+***Not found***. No source found shows that half or more of the adult refugees or displaced people have a registered SIM, a mobile money or bank account, or a national digital ID.

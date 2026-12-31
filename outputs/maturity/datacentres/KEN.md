@@ -8,4 +8,4 @@
 
 ***Also on file***. [Hercules (Amaco, Mombasa)](<https://www.businessdailyafrica.com/bd/corporate/technology/greek-firm-amaco-mombasa-data-centre-5590230>). [Microsoft/G42 Nakuru data centre](<https://www.businessdailyafrica.com/bd/corporate/technology/greek-firm-amaco-mombasa-data-centre-5590230>). [Oracle Nairobi cloud region (with iXAfrica)](<https://cioafrica.co/nobus-opens-nairobi-availability-zone/>). [Airtel Kenya Nairobi data centre](<https://cioafrica.co/nobus-opens-nairobi-availability-zone/>). [Amaco Hercules offshore AI data centre (proposal)](<https://econews.co.ke/2026/08/18/amaco-mombasa-ai-data-centre-kenya/>). [Nxtra Tatu City (under construction)](<https://econews.co.ke/2026/08/18/amaco-mombasa-ai-data-centre-kenya/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that 30 per cent or more of the country's internet content or traffic is served from data centres in the country.

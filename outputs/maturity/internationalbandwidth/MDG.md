@@ -8,4 +8,4 @@
 
 ***Also on file***. [DARE1 extension](<https://2424.mg/infrastructures-le-cable-sous-marin-djiboutien-dare1-setend-a-madagascar/>); [2Africa](<https://siliconcanals.com/i-traced-who-owns-the-undersea-cables/>).
 
-***Not found***. No source found says other operators buy capacity at the landing station or on the cable.
+***Not found***. No source found shows that two independent routes are in service, and half or more of the country's internet providers buy capacity on them on open-access or regulated wholesale terms.

@@ -9,10 +9,10 @@
       "completeness": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "RWA-002",
+      "stage_sources": "RWA-015;RWA-002",
       "gaps": "",
-      "note": "DHIS2 covers 700+ facilities and is integrated with eLMIS, CRVS and medical records, and completeness of 95% is published.",
-      "as_at": "2026-11-05"
+      "note": "Stage 5 standard (R210): National DHIS2 reporting completeness was 93% in 2024, down from about 97%; the Digital Public Goods Alliance report gives 95%. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -8,4 +8,4 @@
 
 ***Also on file***. [Data Protection and Privacy Act, Cap 97](<https://www.mmaks.co.ug/articles/2026/08/21/examination-scripts-are-personal-data-high-court-sets-aside-order-compelling>).
 
-***Not found***. No source found names an information commission for the Act or gives published figures of requests.
+***Not found***. No source found gives four or more dated decisions under the law in the past three years, or an official count of requests or complaints decided.

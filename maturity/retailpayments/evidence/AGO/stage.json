@@ -9,10 +9,10 @@
       "switch": "national",
       "cap": "",
       "flags": "",
-      "stage_sources": "AGO-004;AGO-007",
+      "stage_sources": "AGO-030;AGO-006;AGO-009;AGO-027",
       "gaps": "",
-      "note": "Ladder reread: one switch in service joins wallets and bank accounts, so 5.",
-      "as_at": "2026-12-06"
+      "note": "Stage 5 standard (R210): The central bank counts 19 of 28 potential participants on KWiK in December 2024 (68%); sixteen banks and the wallets were transferring through it in February 2026. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

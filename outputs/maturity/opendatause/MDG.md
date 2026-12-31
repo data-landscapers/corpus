@@ -8,4 +8,4 @@
 
 ***Also on file***. [OpenData Madagascar](<https://opendata.mg/>); [INSTAT microdata sharing platform](<https://microdata.instat.mg/>).
 
-***Not found***. No source found since November 2024 names or counts four or more public bodies publishing data.
+***Not found***. No source found shows that half or more of the ministries publish data for download in an open format.

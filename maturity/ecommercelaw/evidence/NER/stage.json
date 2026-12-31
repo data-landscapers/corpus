@@ -9,7 +9,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "NER-001;NER-002;NER-003",
-      "gaps": "No source found dates an accreditation, licence, registration or penalty under the law in the last three years.",
+      "gaps": "No source found shows that the law has been applied repeatedly in the past three years: four or more providers of electronic signatures or online sellers licensed or registered under it, orders or penalties, or an official count.",
       "note": "The minister names implementing decree 2024-715 of 15 November 2024 under Law 2019-03, which meets stage 4. Nothing shows the law applied to a provider or seller, so not stage 5.",
       "as_at": "2026-11-03"
     }

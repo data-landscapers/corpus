@@ -1,6 +1,6 @@
 # National data exchange system: national data exchange system
 
-*As at 2026-10-28.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The African Union's Digital Transformation Strategy and its interoperability fra
 | 2 Under way | Yes to 1 |
 | 3 In service | Yes to 2 |
 | 4 Wide | Yes to 3 |
-| 5 Use reported | Yes to 4 |
+| 5 Mature | Half or more of ministries and agencies exchange data through the platform in routine use. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 6 |
-| 4 Operating | 2 |
+| 5 Mature | 0 |
+| 4 Operating | 8 |
 | 3 Established | 8 |
 | 2 Nascent | 26 |
 | 1 Absent | 3 |
@@ -30,49 +30,12 @@ The African Union's Digital Transformation Strategy and its interoperability fra
 
 ## Countries
 
-### Benin: 5 Mature
+### Benin: 4 Operating
 
 Use of the government data exchange platform was reported in 2026.
 
 - The dashboard reports 138,174,337 total requests and 57,322,278 requests in the last 12 months, statistics updated 11 July 2026 ([source, 2026-07-11](https://statistiques.xroad.bj/)).
 - The dashboard says the instance has 73 members, 176 information systems and 512 services, with ANATT, ANIP and DGI the top providers ([source, 2026-07-11](https://statistiques.xroad.bj/)).
-
-### Madagascar: 5 Mature
-
-Madagascar's national data exchange system connected 14 institutions in April 2026 and had recorded more than 162,000 exchanges.
-
-- The Système d'échange national (SEN), run by the Unité de gouvernance digitale, already interconnects 14 institutions and supports services including Orinasa, Lucy, Hetra Online, the RNCS and the SRNE, per the 2424.mg report of the April 2026 launch ([source, 2026-04](https://2424.mg/modernisation-de-letat-14-institutions-deja-interconnectees-via-le-systeme-dechange-national-et-extension-vers-des-secteurs-vitaux-en-perspective/)).
-- 14 institutions are connected to the Système d'échange national, according to 2424.mg ([source, 2026-04](https://2424.mg/modernisation-de-letat-14-institutions-deja-interconnectees-via-le-systeme-dechange-national-et-extension-vers-des-secteurs-vitaux-en-perspective/)).
-- The Programme de réformes pour l'efficacité de l'administration (PREA) reports more than 162,000 exchanges recorded through the SEN to date ([source, 2026-04](https://2424.mg/modernisation-de-letat-14-institutions-deja-interconnectees-via-le-systeme-dechange-national-et-extension-vers-des-secteurs-vitaux-en-perspective/)).
-
-### Morocco: 5 Mature
-
-Use of the government data exchange platform was reported in 2024.
-
-- The ADD says GISRE processed more than 95 million transactions in 2024, affecting 18 million citizens ([source, 2024](https://www.lavieeco.com/tech/add-silence-on-digitalise/)).
-- The ADD says more than 76 organisations are connected to GISRE ([source, 2025-04](https://www.lavieeco.com/tech/add-silence-on-digitalise/)).
-
-### Sudan: 5 Mature
-
-Sudan's exchange platform counted over 48 institutions and 265,785 transactions in November 2026, 148 of them between government bodies.
-
-- The Ministry of Digital Transformation and Communications describes Baldna as the national unified platform for data exchange and government transactions, live with 4 government-to-government services ([source, 2026-11-11](https://baldna.gov.sd/)).
-- The Baldna home page counts 48+ government institutions and 141+ digital services on the platform ([source, 2026-11-11](https://baldna.gov.sd/)).
-- The Baldna home page reports 265,785+ completed transactions, of which 148 are government-to-government ([source, 2026-11-11](https://baldna.gov.sd/)).
-
-### Uganda: 5 Mature
-
-Use of the government data exchange platform was reported in 2024.
-
-- DIAL reports over 90 million transactions conducted through UGhub, as reported by NITA-U ([source, 2024-04-11](https://dial.global/data-exchange-key-to-africas-digital-future-uganda-learnings/)).
-- NITA-U reports 168 organisations, 70 public institutions and 98 private sector entities, exchange information through the Government interoperability platform ([source, 2026-07-02](https://ict.go.ug/media/news/familiarisation-visit-highlights-nita-us-digital-progress)).
-
-### Zambia: 5 Mature
-
-The government data exchange platform hosted 532 services in 2026 and recorded 1.2 million transactions in 2025.
-
-- Minister Mutati said the Government Service Bus recorded 1.2 million transactions last year ([source, 2025](https://www.zambiamonitor.com/world-bank-calls-on-zambia-to-step-up-investment-in-digital-infrastructure-skills/)).
-- Minister Mutati said the Government Service Bus currently hosts 532 services ([source, 2026-11-09](https://www.zambiamonitor.com/world-bank-calls-on-zambia-to-step-up-investment-in-digital-infrastructure-skills/)).
 
 ### Egypt: 4 Operating
 
@@ -81,12 +44,49 @@ Ten or more bodies or systems were connected to the government exchange platform
 - Minister Hindy said 105 government bodies are connected through the Government Digital Transformer, with integration to more than 100 government databases ([source, 2026-07-27](https://almalnews.com/2126687/)).
 - The ICT minister said 105 government bodies are linked through the government digital switch project, and 100 national databases have been linked under a data integration system in development ([source, 2026-07-19](https://gate.ahram.org.eg/News/5813424.aspx)).
 
+### Madagascar: 4 Operating
+
+Madagascar's national data exchange system connected 14 institutions in April 2026 and had recorded more than 162,000 exchanges.
+
+- The Système d'échange national (SEN), run by the Unité de gouvernance digitale, already interconnects 14 institutions and supports services including Orinasa, Lucy, Hetra Online, the RNCS and the SRNE, per the 2424.mg report of the April 2026 launch ([source, 2026-04](https://2424.mg/modernisation-de-letat-14-institutions-deja-interconnectees-via-le-systeme-dechange-national-et-extension-vers-des-secteurs-vitaux-en-perspective/)).
+- 14 institutions are connected to the Système d'échange national, according to 2424.mg ([source, 2026-04](https://2424.mg/modernisation-de-letat-14-institutions-deja-interconnectees-via-le-systeme-dechange-national-et-extension-vers-des-secteurs-vitaux-en-perspective/)).
+- The Programme de réformes pour l'efficacité de l'administration (PREA) reports more than 162,000 exchanges recorded through the SEN to date ([source, 2026-04](https://2424.mg/modernisation-de-letat-14-institutions-deja-interconnectees-via-le-systeme-dechange-national-et-extension-vers-des-secteurs-vitaux-en-perspective/)).
+
+### Morocco: 4 Operating
+
+Use of the government data exchange platform was reported in 2024.
+
+- The ADD says GISRE processed more than 95 million transactions in 2024, affecting 18 million citizens ([source, 2024](https://www.lavieeco.com/tech/add-silence-on-digitalise/)).
+- The ADD says more than 76 organisations are connected to GISRE ([source, 2025-04](https://www.lavieeco.com/tech/add-silence-on-digitalise/)).
+
+### Sudan: 4 Operating
+
+Sudan's exchange platform counted over 48 institutions and 265,785 transactions in November 2026, 148 of them between government bodies.
+
+- The Ministry of Digital Transformation and Communications describes Baldna as the national unified platform for data exchange and government transactions, live with 4 government-to-government services ([source, 2026-11-11](https://baldna.gov.sd/)).
+- The Baldna home page counts 48+ government institutions and 141+ digital services on the platform ([source, 2026-11-11](https://baldna.gov.sd/)).
+- The Baldna home page reports 265,785+ completed transactions, of which 148 are government-to-government ([source, 2026-11-11](https://baldna.gov.sd/)).
+
 ### Tanzania: 4 Operating
 
 More than 180 public institutions were connected to the government data exchange platform in 2025; its use is not reported.
 
 - e-GA reports that more than 180 public institutions are connected to GovESB and more than 200 systems exchange data through it ([source, 2025-06-23](https://www.ega.go.tz/news/waziri-mkuu-azindua-mfumo-wa-govesb)).
 - Officials cite the Government Enterprise Service Bus (GovESB) as the backbone for secure data exchange across ministries, and the e-Government Authority's Director General urges institutions to ensure systems are connected through it; no count of connected systems or figure for its traffic is given ([source, 2026-01-26](https://www.monitor.co.ug/uganda/news/national/tanzania-s-govtech-success)).
+
+### Uganda: 4 Operating
+
+Use of the government data exchange platform was reported in 2024.
+
+- DIAL reports over 90 million transactions conducted through UGhub, as reported by NITA-U ([source, 2024-04-11](https://dial.global/data-exchange-key-to-africas-digital-future-uganda-learnings/)).
+- NITA-U reports 168 organisations, 70 public institutions and 98 private sector entities, exchange information through the Government interoperability platform ([source, 2026-07-02](https://ict.go.ug/media/news/familiarisation-visit-highlights-nita-us-digital-progress)).
+
+### Zambia: 4 Operating
+
+The government data exchange platform hosted 532 services in 2026 and recorded 1.2 million transactions in 2025.
+
+- Minister Mutati said the Government Service Bus recorded 1.2 million transactions last year ([source, 2025](https://www.zambiamonitor.com/world-bank-calls-on-zambia-to-step-up-investment-in-digital-infrastructure-skills/)).
+- Minister Mutati said the Government Service Bus currently hosts 532 services ([source, 2026-11-09](https://www.zambiamonitor.com/world-bank-calls-on-zambia-to-step-up-investment-in-digital-infrastructure-skills/)).
 
 ### Algeria: 3 Established
 

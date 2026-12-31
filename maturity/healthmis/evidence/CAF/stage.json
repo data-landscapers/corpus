@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "hmis",
-      "stage": "5",
+      "stage": "4",
       "system": "inservice",
       "linked": "linked",
       "completeness": "published",
       "cap": "",
       "flags": "",
       "stage_sources": "CAF-003",
-      "gaps": "",
-      "note": "DHIS2 is the national system in all 35 districts and its report completeness, over 85% in 2025, is published. The e-SENI hospital record reports into it automatically.",
-      "as_at": "2026-11-05"
+      "gaps": "No source found shows that the national system receives 90 per cent or more of the reports due from health facilities.",
+      "note": "DHIS2 is the national system in all 35 districts and its report completeness, over 85% in 2025, is published. The e-SENI hospital record reports into it automatically. On the stage 5 standard (R210) this is 4: Ministry authors: national completeness of expected monthly reports 74-86% 2023-2025, 84% in 2025 by the table; a DHIS2 poster says over 85%; both under 90.",
+      "as_at": "2026-12-31"
     }
   ]
 }

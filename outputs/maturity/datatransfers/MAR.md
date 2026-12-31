@@ -12,4 +12,4 @@
 
 ***Also on file***. A [2021 law on sensitive data](<https://en.hespress.com/112805-morocco-overtakes-south-africa-as-africas-top-data-center-hub.html>) is reported to require local storage. The report names no law.
 
-***Not found***. No source found says Morocco has ratified the Malabo Convention or treats an African partner's protection as adequate.
+***Not found***. No source found shows that official figures or four or more cases show data moving to African states with a data protection law, with no case-by-case permit.

@@ -8,4 +8,4 @@
 
 ***Also on file***. [NADPA draft Model Policy on Cross-Border Data Transfers](<https://gna.org.gh/2026/09/data-protection-boss-calls-for-connected-regulators-to-tackle-big-tech-power/>). [AfCFTA Digital Trade Protocol](<https://www.africannewspage.net/2026/07/nigeria-takes-afcfta-council-chair/>). [Digital Trade Corridor](<https://www.africannewspage.net/2026/07/nigeria-takes-afcfta-council-chair/>). [Smart Africa Data Exchange (SADX)](<https://data-landscapers.com/2026/05/28/building-same-road-twice/>). [ADAPT](<https://data-landscapers.com/2026/05/28/building-same-road-twice/>).
 
-***Not found***. No source gives figures of use or a joint body's decision. No review of what an agreement delivered is found.
+***Not found***. No source found shows that half or more of the digital measures the country has agreed in its region are in force there, on the regional body's own count or an independent review.

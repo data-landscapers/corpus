@@ -10,4 +10,4 @@
 
 ***Also on file***. [Houwiyeti](<https://techrek.info/fr/houwiyeti-de-nouveau-operationnelle-de-la-maintenance-periodique-a-la-question-de-la-souverainete-numerique/>), also named [Houwiyati](<https://ami.mr/fr/archives/276019>) and [e-ID Mauritania](<https://www.biometricupdate.com/202408/mauritania-launches-digital-id-app-to-boost-access-to-services-and-improve-governance>). [National diploma verification via Houwiyeti](<https://ami.mr/fr/archives/292005>). [Digital consular services platform](<https://www.ami.mr/archives/254850>). [Operator biometric identification of SIM subscribers](<https://www.ecofinagency.com/news-digital/1601-51999-mauritania-steps-up-pressure-on-telecom-operators-over-biometric-identification>).
 
-***Not found***. No source found since October 2023 gives a figure for verifications or counts the services relying on the ID.
+***Not found***. No source found shows that half or more of the ministries, or of the banks, check people against the national ID, and the checks are counted.

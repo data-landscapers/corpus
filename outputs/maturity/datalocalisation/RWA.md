@@ -8,4 +8,4 @@
 
 ***Also on file***. [AWS Outposts](<https://www.montjalinews.org/2026/04/17/amazon-web-services-launches-outposts-in-rwanda/>).
 
-***Not found***. No source from the last three years names an organisation ordered, penalised or exempted under the rule. None counts those that have moved data to comply.
+***Not found***. No source found shows that the rule has been applied repeatedly in the past three years: four or more organisations ordered, penalised, exempted or moved under it, or an official count.

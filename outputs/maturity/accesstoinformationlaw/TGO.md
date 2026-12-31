@@ -8,4 +8,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source found dates a decision, order or penalty on a request in the last three years. No source found dates published figures of requests, or a rule made under the law, in that period.
+***Not found***. No source found gives four or more dated decisions under the law in the past three years, or an official count of requests or complaints decided.

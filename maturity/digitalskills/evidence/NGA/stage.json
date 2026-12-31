@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "publicskills",
-      "stage": "5",
+      "stage": "4",
       "training": "inservice",
       "measured": "measured",
       "half": "half",
       "cap": "",
       "flags": "",
-      "stage_sources": "NGA-008;NGA-007;NGA-018;NGA-019",
-      "gaps": "The survey's measure is adults able to perform at least one of eight digital tasks; the eight tasks are not listed in the source held.",
-      "note": "NITDA's dashboard counts about 2.76 million people trained across all states, so a programme is in service and counted. NITDA's Nigeria Tech Outlook Report 2026, from a survey of 2,147 households, finds 77.5 per cent of adults able to perform at least one of eight digital tasks, a measured share above half.",
-      "as_at": "2026-12-02"
+      "stage_sources": "NGA-038;NGA-012;NGA-018;NGA-019",
+      "gaps": "Stage 5 is not shown: half-skilled test failed: 77.5% is self-reported ability to do one of eight unnamed tasks, which the source does not call basic digital skills.",
+      "note": "NITDA's dashboard counts about 2.76 million people trained across all states, so a programme is in service and counted. NITDA's Nigeria Tech Outlook Report 2026, from a survey of 2,147 households, finds 77.5 per cent of adults able to perform at least one of eight digital tasks, a measured share above half. On the stage 5 standard (R210) this is 4: Half-skilled test failed: 77.5% is self-reported ability to do one of eight unnamed tasks, which the source does not call basic digital skills.",
+      "as_at": "2026-12-31"
     }
   ]
 }

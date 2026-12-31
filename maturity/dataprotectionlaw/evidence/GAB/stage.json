@@ -11,10 +11,10 @@
       "last12": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "GAB-012;GAB-013;GAB-014;GAB-016",
-      "gaps": "No source states whether regulations under Loi n°025/2023 are issued or not. Nothing dated in the twelve months sets last12: the November 2026 Port-Gentil awareness campaign (GAB-036) is activity and neither strengthens nor weakens the law.",
-      "note": "Restaged under Bill's ruling of 2026-10-31 (stage 5 needs no regulation): the law is in force, the Citibank sanction (GAB-012) is applied and the president's 2025 review counts 12 sanctions for that year (GAB-016), a reported year inside two years, so stage 5. No regulation under the law is held, which no longer bars it.",
-      "as_at": "2026-11-12"
+      "stage_sources": "GAB-016;GAB-021",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): The authority's president counted 12 administrative and financial sanctions in 2025, and in December 2025 he demanded suspension of a social security data-sharing operation. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

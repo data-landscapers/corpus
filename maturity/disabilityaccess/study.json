@@ -59,9 +59,9 @@
     "A government body has drafted, launched or is preparing a law, policy, standard or programme to make information or digital services accessible to persons with disabilities.",
     "A law, regulation, policy or standard in force requires public information, websites or digital services to be accessible to persons with disabilities.",
     "A government body delivered accessible digital services, assistive technology or devices to persons with disabilities, or made public websites or broadcasts accessible.",
-    "The results of an audit or survey of how accessible public websites or digital services are to persons with disabilities are published."
+    "An audit or survey finds half or more of public websites or digital services accessible to persons with disabilities."
    ],
-   "criteria_of": "7f4a170611ea"
+   "criteria_of": "565696413395"
   }
  ],
  "classes": [
@@ -116,7 +116,7 @@
   "counter": "first",
   "sub": "accessibility",
   "gaps": {
-   "4": "No source found since October 2023 gives the results of an accessibility audit of public websites or digital services.",
+   "4": "No source found shows that an audit or survey finds half or more of public websites or digital services accessible to persons with disabilities.",
    "3": "No source found since October 2023 says accessible digital services or assistive technology were delivered.",
    "2": "No source found since October 2023 says: is a rule in force.",
    "1": "No source found since October 2023 says: is digital accessibility under way.",

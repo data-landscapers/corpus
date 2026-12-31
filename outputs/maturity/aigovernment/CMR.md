@@ -10,4 +10,4 @@
 
 ***Also on file***. [AIGLES](<https://www.minfopra.gov.cm/index.php/fr/a-la-une/2368-cooperation-sud-sud-le-cameroun-et-le-maroc-s-unissent-pour-une-administration-publique-digitale-et-securisee>).
 
-***Not found***. No source found reports rules or a register for the government's own use of AI.
+***Not found***. No source found shows that half or more of ministries have an AI system in service.

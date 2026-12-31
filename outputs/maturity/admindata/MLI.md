@@ -10,4 +10,4 @@
 
 ***Also on file***. The [SNISI](<https://snisi.sante.gov.ml/about>), the [INSTAT microdata catalogue (NADA)](<https://microdata.instat.ml/index.php/catalog/>) and the [sante.gov.ml portal](<https://techgriot.co/english/african-tech/2026/07/mali-launches-a-national-digital-portal-to-modernize-healthcare-access/>) are on file. So are [EMOP](<https://web.archive.org/web/20260720033606/https://www.instat-mali.org/storage/345/ranuel25_eq.pdf>), the [Système d'Information et de Gestion de l'Éducation (SIGE)](<https://www.unesco.org/fr/articles/lunesco-appuie-le-ministere-de-leducation-nationale-pour-la-production-des-statistiques-en-sante>) and [Mali en chiffres 2023](<https://www.instat-mali.org/storage/353/khideux53_pub.pdf>).
 
-***Not found***. No source found shows a second edition of health, social or education statistics since November 2023.
+***Not found***. No source found shows that half or more of the administrative sources named in the national statistics strategy yield statistics published every year.

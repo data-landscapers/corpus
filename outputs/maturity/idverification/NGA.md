@@ -10,4 +10,4 @@
 
 ***Also on file***. [Bank Verification Number (BVN)](<https://www.vanguardngr.com/2026/07/nin-contradiction-high-cost-of-false-integration/>); [NINAuth](<https://techmoonshot.com/2026/10/05/nimcs-ninauth-mandate-and-nigerias-180m-nin-push/>); [NIMC identity verification platform](<https://techcabal.com/2025/07/03/sim-registration-halted-as-nimc-migrates/>); [PAPSS](<https://thedailycircular.ng/2026/09/18/part-2-papss-notes-from-a-briefing/>); [MANSA](<https://thedailycircular.ng/2026/09/18/part-2-papss-notes-from-a-briefing/>); [Lebara Nigeria remote KYC (My LebaraNG app)](<https://techcabal.com/2026/09/14/lebara-launches-nigerias-second-commercial-mvno-network/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the ministries, or of the banks, check people against the national ID, and the checks are counted.

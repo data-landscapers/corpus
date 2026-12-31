@@ -8,4 +8,4 @@
 
 ***Also on file***. [Free roaming across the AES](<https://lefaso.net/spip.php?article149528>) and the [Niger-Algeria trans-Saharan fibre-optic link](<https://mcnti.gouv.ne/souverainete-et-integration-numerique-lancement-de-lexploitation-de-la-liaison-transsaharienne-en-fibre-optique-niger-algerie-a-assamaka/>). Also the [African Union Convention on Cyber Security and Personal Data Protection](<https://www.lesahel.org/entretien-avec-le-president-de-la-haute-autorite-de-protection-des-donnees-a-caractere-personnel-hapdp/>) and the [Global Privacy Assembly](<https://www.lesahel.org/entretien-avec-le-president-de-la-haute-autorite-de-protection-des-donnees-a-caractere-personnel-hapdp/>).
 
-***Not found***. No source found gives figures of the Sahel free roaming's use, or a review of it.
+***Not found***. No source found shows that half or more of the digital measures the country has agreed in its region are in force there, on the regional body's own count or an independent review.

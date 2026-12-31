@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "protection",
-      "stage": "5",
+      "stage": "4",
       "rules": "inforce",
       "redress": "redress",
       "enforced": "enforced",
       "cap": "",
       "flags": "",
       "stage_sources": "SEN-005;SEN-004;SEN-001",
-      "gaps": "",
-      "note": "Rung 5: the finance minister banned two unlicensed online lenders in January 2024, on top of the 2026 fee-cap rule and the mediating observatory.",
-      "as_at": "2026-12-01"
+      "gaps": "No source found shows that official figures from the past three years show half or more of complaints about digital financial services resolved.",
+      "note": "Rung 5: the finance minister banned two unlicensed online lenders in January 2024, on top of the 2026 fee-cap rule and the mediating observatory. On the stage 5 standard (R210) this is 4: No resolution rate for digital financial service complaints. OQSF bank mediation success 64% in 2025 covers all banking disputes.",
+      "as_at": "2026-12-31"
     }
   ]
 }

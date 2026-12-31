@@ -10,4 +10,4 @@
 
 ***Also on file***. [Kenya CRVS-National ID integration](<https://apai-crvs.uneca.org/sites/default/files/resourceuploads/day-2-interoperability-kenya.pdf>). [IPRS](<https://apai-crvs.uneca.org/sites/default/files/resourceuploads/day-2-interoperability-kenya.pdf>). [Social Health Authority (SHA) system](<https://www.biometricupdate.com/202606/kenya-expands-digital-id-program-to-minors-through-health-sector-rollout>). [Maisha Namba](<https://www.biometricupdate.com/202606/kenya-expands-digital-id-program-to-minors-through-health-sector-rollout>). [SIM card registration](<https://usajili.go.ke/refugees-can-now-register-sim-cards-using-refugee-id-new-telecom-regulations-affirm>). [Maisha Integrated Database eKYC layer](<https://id4africa.com/2024/ps1/PS1-2-Kenya-Final.pdf>).
 
-***Not found***. No source found since October 2023 says a mobile ID, ID wallet or signed credential is in service.
+***Not found***. No source found shows that half or more of the government's online services check the user through the national authentication service.

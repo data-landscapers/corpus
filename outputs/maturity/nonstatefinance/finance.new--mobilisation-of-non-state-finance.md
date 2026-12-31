@@ -14,7 +14,7 @@ Agenda 2063, Goal 20, asks that Africa pay for its own development and that its 
 | 2 Preparing | Yes to 1: private money has been put in |
 | 3 Establishing | Yes to 1 and 2: and in more than one year |
 | 4 Operating | Yes to 1, 2 and 3: and some of it was raised at home |
-| 5 Mature | Yes to all four: and the government brought private money into a public project |
+| 5 Mature | From 2024 on, 10 per cent or more of the finance for the country's public digital programmes came from private investors or its own capital market. *(R210)* |
 
 ## Countries by stage
 

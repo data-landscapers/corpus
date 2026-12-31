@@ -10,4 +10,4 @@
 
 ***Also on file***. [Open Data Portal (ODP 1.0 / ODP 2.0)](<https://web.archive.org/web/20260503042449/https://inseed.tg/atelier-national-de-formation-sur-la-modelisation-sdmx-et-la-mise-en-place-dune-plateforme-odp2-0-au-profit-des-points-focaux-du-togo>); [Annuaire national 2025-2026](<https://planifeducation.gouv.tg/index.php/liste-des-annuaires-nationals/>).
 
-***Not found***. No source found shows statistics from three administrative sources, each published twice since October 2023.
+***Not found***. No source found shows that half or more of the administrative sources named in the national statistics strategy yield statistics published every year.

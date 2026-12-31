@@ -3,7 +3,7 @@
   "cells": [
     {
       "sub_indicator": "inhouse",
-      "stage": "5",
+      "stage": "4",
       "inhouse": "yes",
       "agency": "operating",
       "built": "live",
@@ -11,9 +11,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "CIV-018;CIV-019;CIV-020;CIV-015;CIV-004;CIV-010",
-      "gaps": "",
-      "note": "Counted from the four questions by study-ladder-itcapacity.py. The state company SNDI built SIGFIP, SIGOMAP and the CEPICI one-stop system, naming no contractor (June 2026), and SIGOMAP has replaced SIGMAP, so every rung to 5 is shown.",
-      "as_at": "2026-11-27"
+      "gaps": "No source found shows that half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are built, run or maintained by the government's own staff.",
+      "note": "Counted from the four questions by study-ladder-itcapacity.py. The state company SNDI built SIGFIP, SIGOMAP and the CEPICI one-stop system, naming no contractor (June 2026), and SIGOMAP has replaced SIGMAP, so every rung to 5 is shown. On the stage 5 standard (R210) this is 4: In-house work shown for budget (dgbf.ci/dsib), payroll (https://www.dgbf.ci/reecriture-du-systeme-de-remuneration-des-fonctionnaires-et-agents-de-letat-la-dsib-presente-le-nouveau-module-de-gestion-de-la-paie-a-la-direction-de-la-solde/) and customs (FratMat, 2023-01), but the customs evidence is over two years older than the payroll one.",
+      "as_at": "2026-12-31"
     }
   ]
 }

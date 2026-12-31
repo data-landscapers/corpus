@@ -9,9 +9,9 @@
       "survey": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "SEN-003;SEN-012;SEN-013",
-      "gaps": "No source found reports final results of the 2023 census.",
-      "note": "The statistics agency published provisional results of the 2023 census in July 2024, and household survey results since. Every step is met, so 5.",
+      "stage_sources": "SEN-012;SEN-013;SEN-011",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): 2023 census, provisional results July 2024; national employment survey Q4 2025 published. The blind second reader puts it at 5 too.",
       "as_at": "2026-12-31"
     }
   ]

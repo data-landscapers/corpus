@@ -8,4 +8,4 @@
 
 ***Also on file***. [Guinea national data centre (Tier 3)](<https://www.wearetech.africa/en/fils-uk/news/tech/guinea-reviews-2025-digital-sector-gains-targets-faster-rollout-in-2026>); [Internet Exchange Point](<https://www.wearetech.africa/en/fils-uk/news/tech/guinea-reviews-2025-digital-sector-gains-targets-faster-rollout-in-2026>); [Réseau métropolitain de Conakry](<https://mediaguinee.com/2025/12/la-ministre-pricemou-lance-un-vaste-projet-de-connexion-numerique-pour-17-universites-et-institut/>).
 
-***Not found***. No source found says other operators buy capacity on the backbone. None says it runs on open-access or wholesale terms.
+***Not found***. No source found shows that the backbone reaches every province or region, and half or more of the licensed operators buy capacity on it.

@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "5",
+      "stage": "4",
       "standing": "in-force",
       "reach": "applied",
       "cap": "",
       "flags": "",
       "stage_sources": "TGO-004;TGO-007;TGO-001",
-      "gaps": "Nothing on the four questions.",
-      "note": "Counted from the four questions by study-ladder-statisticslaw.py.",
-      "as_at": "2026-12-20"
+      "gaps": "No source found shows that the law has been used repeatedly in the past three years by acts that make no rule: four or more dated appointments, meetings, standards, survey approvals or penalties under it, or an official count.",
+      "note": "Counted from the four questions by study-ladder-statisticslaw.py. On the stage 5 standard (R210) this is 4: Three dated acts found, not four: DG appointment withdrawn 23 August 2024 (decree 2024-043, Journal officiel), interim DG July 2025, 13th CNS session 30 June 2026. No official count.",
+      "as_at": "2026-12-31"
     }
   ]
 }

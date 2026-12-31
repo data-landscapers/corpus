@@ -10,4 +10,4 @@
 
 ***Also on file***. [Système intégré de gestion des finances publiques (SIGFIP)](<https://lendjampost.com/tchad-la-digitalisation-de-ladministration-face-au-defi-de-lelectricite-et-de-la-connectivite/>); [Moov Money](<https://journaldutchad.com/tchad-le-gouvernement-accelere-lintegration-du-paiement-mobile-des-services-publics/>); [Airtel Money](<https://journaldutchad.com/tchad-le-gouvernement-accelere-lintegration-du-paiement-mobile-des-services-publics/>); [Konoom](<https://journaldutchad.com/tchad-le-gouvernement-accelere-lintegration-du-paiement-mobile-des-services-publics/>); [Cashi Tchad](<https://journaldutchad.com/tchad-le-gouvernement-accelere-lintegration-du-paiement-mobile-des-services-publics/>); [SIGFIP](<https://lendjampost.com/budget-2026-au-tchad-zero-cash-zero-papier-zero-facture-fantome/>).
 
-***Not found***. No source found since October 2023 gives a figure for revenue paid electronically.
+***Not found***. No source found shows that half or more of tax and customs revenue is paid electronically.

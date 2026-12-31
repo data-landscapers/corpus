@@ -465,6 +465,12 @@ try:
                                             "note": "Counted from the four questions by study-ladder-t.py."}])
         check("a cell staged by hand is kept as it stands",
               json.load(open(path, encoding="utf-8"))["cells"][0], hand)
+        adopted = next(r["study"] for r in study_lib.read_csv(os.path.join(os.path.join(os.path.dirname(os.path.dirname(os.path.realpath(__file__))), "lookups"), "maturity-stage-5.csv"))
+                       if r["adopted"] and r["test"] != "stands")
+        five = os.path.join(d, adopted, "evidence", "KEN", "stage.json")
+        study_lib.write_stage(five, "KEN", [{"sub_indicator": "law", "stage": "5", "gaps": ""}])
+        cell = json.load(open(five, encoding="utf-8"))["cells"][0]
+        check("a ladder never counts to 5 on the stage 5 standard", (cell["stage"], bool(cell["gaps"])), ("4", True))
         counted = {"sub_indicator": "law", "stage": "2", "note": "First pass: counted from the four questions by x."}
         open(path, "w", encoding="utf-8").write(json.dumps({"iso3": "KEN", "cells": [counted]}))
         study_lib.write_stage(path, "KEN", [dict(counted, stage="4")])

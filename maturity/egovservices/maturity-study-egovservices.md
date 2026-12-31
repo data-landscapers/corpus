@@ -43,7 +43,7 @@ Asked in order. Each is answered with a date and a link.
 | 2 Going online | Yes to 1 |
 | 3 Ten or more | Yes to 2 |
 | 4 Single gateway | Yes to 3 |
-| 5 Use published | Yes to 4 |
+| 5 Mature | Half or more of government services can be completed through one national portal, and its use is reported. *(R210)* |
 
 **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114; method §3.3)*. `study.json` holds this as three aspects: `services` (`inservice`, `underway`, `none`) for stage 1 and questions 1 and 2, `gateway` (`single`) for 3 and `usage` (`published`) for 4.
 

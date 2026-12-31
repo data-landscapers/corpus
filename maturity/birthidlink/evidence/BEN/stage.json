@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "link",
-      "stage": "5",
+      "stage": "4",
       "link": "inservice",
       "events": "both",
       "reported": "reported",
       "cap": "",
       "flags": "",
       "stage_sources": "BEN-009;BEN-011",
-      "gaps": "The only figure held comes from the ten-facility birth-desk pilot, not the national exchange.",
-      "note": "ANIP says births declared to the RNPP register automatically in the civil status file and a declared death sets the deceased status in the ID system (2026). Its birth-desk pilot reported 30,160 number updates in the RNPP (2026).",
-      "as_at": "2026-10-23"
+      "gaps": "No source found shows that half or more of the births registered in a year create or update a record in the ID system.",
+      "note": "ANIP says births declared to the RNPP register automatically in the civil status file and a declared death sets the deceased status in the ID system (2026). Its birth-desk pilot reported 30,160 number updates in the RNPP (2026). On the stage 5 standard (R210) this is 4: Held. ANIP officer: 'le taux d'enregistrement des naissances déclarées se situait autour de 22 %' in 2025; the 76% is ten pilot facilities.",
+      "as_at": "2026-12-31"
     }
   ]
 }

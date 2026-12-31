@@ -10,4 +10,4 @@
 
 ***Also on file***. [registre des doléances des citoyens](<https://www.aps.dz/fr/algerie/developpement/mpjv5j1x-la-numerisation-du-registre-des-doleances-des-citoyens-un-pas-qualitatif-vers-la-modernisation-de-l-administration>), [Morafikcom](<https://www.algerie360.com/plateforme-tawassol-signalement-commercant-prix/>), [Tabligh](<https://www.algerie360.com/plateforme-tawassol-signalement-commercant-prix/>).
 
-***Not found***. No resolution figures newer than April 2024 have been found.
+***Not found***. No source found shows that half or more of the complaints received through the national channel are resolved.

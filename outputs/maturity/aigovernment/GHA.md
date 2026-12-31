@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. The text of the directive on AI purchases, or a register of the government's AI systems.
+***Not found***. No source found shows that half or more of ministries have an AI system in service.

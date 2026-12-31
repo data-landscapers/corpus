@@ -10,4 +10,4 @@
 
 ***Also on file***. [KW-IRS online payment platform](<https://von.gov.ng/kwara-government-launches-digital-land-administration-process/>).
 
-***Not found***. Only Kwara State's system is shown linked to tax, and nothing says the federal repository is in service.
+***Not found***. No source found shows that the land system holds half or more of the country's registered parcels, and land tax, duty or rates are assessed or paid from it.

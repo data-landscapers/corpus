@@ -8,4 +8,4 @@
 
 ***Also on file***. [2Africa West](<https://www.mobileeurope.co.uk/csquared-boosts-internet-resilence-integrating-with-2africa-west/>); [Equiano](<https://www.mobileeurope.co.uk/csquared-boosts-internet-resilence-integrating-with-2africa-west/>); [Umoja](<https://developingtelecoms.com/telecom-technology/data-centres-networks/19091-google-plans-to-build-four-subsea-cable-connectivity-hubs-for-africa.html>); [MainOne](<https://www.appolonia.com.gh/news/mainone-data-centre-opens/>); [MDXi Appolonia City data centre](<https://www.appolonia.com.gh/news/mainone-data-centre-opens/>); [Main One](<https://www.afdb.org/en/news-and-events/afdb-supports-submarine-fiber-optic-cable-for-western-africa-4710>).
 
-***Not found***. No source found says other operators buy capacity at the landing station or on the cable.
+***Not found***. No source found shows that two independent routes are in service, and half or more of the country's internet providers buy capacity on them on open-access or regulated wholesale terms.

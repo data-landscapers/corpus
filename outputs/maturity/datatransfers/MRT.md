@@ -12,4 +12,4 @@
 
 ***Also on file***. The authority's [meeting of 29 April 2026](<https://www.apd.mr/fr/reunion-mensuelle-ordinaire-de-lautorite-de-protection-des-donnees-a-caractere-personnel-16/>) listed amendments to deliberations 004/2025 and 005/2025. The outcome is not shown.
 
-***Not found***. No source found shows the outcome of the April 2026 amendments.
+***Not found***. No source found shows that official figures or four or more cases show data moving to African states with a data protection law, with no case-by-case permit.

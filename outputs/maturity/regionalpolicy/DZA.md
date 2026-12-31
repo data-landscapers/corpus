@@ -8,4 +8,4 @@
 
 ***Also on file***. [Niger-Algeria trans-Saharan fibre optic link (Assamaka)](<https://mcnti.gouv.ne/souverainete-et-integration-numerique-lancement-de-lexploitation-de-la-liaison-transsaharienne-en-fibre-optique-niger-algerie-a-assamaka/>).
 
-***Not found***. No source from the last three years gives figures of use or a decision of a joint body. None reviews what an agreement has delivered.
+***Not found***. No source found shows that half or more of the digital measures the country has agreed in its region are in force there, on the regional body's own count or an independent review.

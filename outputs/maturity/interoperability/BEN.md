@@ -8,4 +8,4 @@
 
 ***Also on file***. [Xroad-BJ](<https://asin.bj/doc/142/download>); [Politique de développement et d'intégration des applications de l'État (PDAIE)](<https://lanation.bj/actualites/transformation-numerique-de-letat-un-cadre-commun-pour-ses-systemes-dinformation-en-preparation>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of ministries and agencies exchange data under the framework.

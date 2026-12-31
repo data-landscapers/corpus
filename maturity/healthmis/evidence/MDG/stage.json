@@ -9,10 +9,10 @@
       "completeness": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "MDG-001;MDG-006",
+      "stage_sources": "MDG-006;MDG-007",
       "gaps": "",
-      "note": "Countdown 2030 publishes monthly facility reporting completeness of 98% for 2024 and 2025 from the national DHIS2. With the national system and the CommCare link shown, the cell takes stage 5.",
-      "as_at": "2026-11-07"
+      "note": "Stage 5 standard (R210): Monthly facility reporting was 98% complete in 2024 and 2025; the ministry's yearbook gives 97.45% for basic health centres in 2024. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

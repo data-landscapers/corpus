@@ -43,7 +43,7 @@ Asked in order. Each is answered with a date and a link.
 | 2 Under way | Yes to 1 |
 | 3 In service | Yes to 2 |
 | 4 Nationwide | Yes to 3 |
-| 5 Used by services | Yes to 4 |
+| 5 Mature | Half or more of the country's households or buildings have an address in the system, and the post, emergency services or utilities use it. *(R210)* |
 
 **A later yes no longer answers the earlier ones** *(Bill, 2026-10-23; method §3.3 switched off here, `study.json` → `"later_yes": false`)*: a stage needs every lower rung shown by its own evidence, so a city system in use is stage 3 unless a source says addressing covers the country. Question 2 still answers question 1. **Settled as worded** *(Bill, 2026-10-23)*: a draft bill or a presented project is *under way*, and a city or regional system in use is *used*. `study.json` holds this as three aspects: `addressing` (`inservice`, `underway`, `none`) for stage 1 and questions 1 and 2, `national` (`nationwide`) for 3 and `used` (`used`) for 4.
 

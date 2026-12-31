@@ -8,4 +8,4 @@
 
 ***Also on file***. [ADDIX](<http://africadca.org/en/wingu-africa-secures-60-million-to-super-charge-east-africas-digital-future>). [Sun Data World](<https://www.datacenterdynamics.com/en/news/raxio-launches-data-center-in-addis-ababa-ethiopia/>). [ScutiX](<https://www.datacenterdynamics.com/en/news/raxio-launches-data-center-in-addis-ababa-ethiopia/>). [Safaricom Ethiopia ICT Park data centre (planned, Tier-III quality)](<https://www.datacenterdynamics.com/en/news/safaricom-to-build-data-center-in-addis-ababa-ethiopia/>). [Ethio Telecom Huawei modular data centre](<https://www.datacenterdynamics.com/en/news/safaricom-to-build-data-center-in-addis-ababa-ethiopia/>). [Safaricom Ethiopia Akaki-Qality data centre](<https://addisfortune.news/safaricom-ethiopia-to-build-data-centre-in-ict-park>).
 
-***Not found***. No source found says a global cloud provider sells its services from a cloud region in the country.
+***Not found***. No source found shows that 30 per cent or more of the country's internet content or traffic is served from data centres in the country.

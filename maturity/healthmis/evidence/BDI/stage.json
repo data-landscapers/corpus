@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "hmis",
-      "stage": "5",
+      "stage": "4",
       "system": "inservice",
       "linked": "linked",
       "completeness": "published",
       "cap": "",
       "flags": "",
       "stage_sources": "BDI-004",
-      "gaps": "",
-      "note": "The Annuaire 2024 publishes a national completeness of 99.6% for community reports in DHIS2, the system every facility reports into. The SIDAInfo HIV record feeds DHIS2, so every question is answered.",
-      "as_at": "2026-11-05"
+      "gaps": "No source found shows that the national system receives 90 per cent or more of the reports due from health facilities.",
+      "note": "The Annuaire 2024 publishes a national completeness of 99.6% for community reports in DHIS2, the system every facility reports into. The SIDAInfo HIV record feeds DHIS2, so every question is answered. On the stage 5 standard (R210) this is 4: one source only, the second could not be brought in: 96% in 2025; the ministry's regional averages run 95% to 97%.",
+      "as_at": "2026-12-31"
     }
   ]
 }

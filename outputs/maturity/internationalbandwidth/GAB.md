@@ -8,4 +8,4 @@
 
 ***Also on file***. [Medusa](<https://tmafrica.co.ug/news/gabon-builds-digital-state-shrinking-oil-base>); [Lopé/national terrestrial backbone](<https://tmafrica.co.ug/news/gabon-builds-digital-state-shrinking-oil-base>); [Backbone National Gabonais (BNG)](<https://spin.ga/alliance-historique-numerique-gabon-guinee-equatoriale/>).
 
-***Not found***. No source found says other operators buy capacity on Gabon's international routes. None says they run on open-access or wholesale terms.
+***Not found***. No source found shows that two independent routes are in service, and half or more of the country's internet providers buy capacity on them on open-access or regulated wholesale terms.

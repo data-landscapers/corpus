@@ -10,4 +10,4 @@
 
 ***Also on file***. [M-Pesa](<https://techreviewafrica.com/news/7081/m-pesa-maximo-microbanco-and-cedsif-open-formal-credit-access-to-380000-mozambican-civil-servants>); [Adianta-La](<https://techreviewafrica.com/news/7081/m-pesa-maximo-microbanco-and-cedsif-open-formal-credit-access-to-380000-mozambican-civil-servants>); [M-Mola](<https://bancomoc.mz/media/ofiltvbv/dsc_comunicado_estati-sticas-das-reclamac-o-es-recebidas-no-banco-de-moc-ambique-contra-instituic-o-es-financeiras-no-i-semestre-de-2026_v01_en.pdf>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that official figures from the past three years show half or more of complaints about digital financial services resolved.

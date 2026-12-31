@@ -8,4 +8,4 @@
 
 ***Also on file***. [Public Key Infrastructure (ASIN)](<https://www.biometricupdate.com/202509/benin-boosts-digital-inclusion>).
 
-***Not found***. No accreditation, licence or penalty under the code in the last three years has been found.
+***Not found***. No source found shows that the law has been applied repeatedly in the past three years: four or more providers of electronic signatures or online sellers licensed or registered under it, orders or penalties, or an official count.

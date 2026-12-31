@@ -14,4 +14,4 @@
 
 ***Also on file***. [ASYCUDA](<https://www.zimra.co.zw/public-notices?download=4062%3Apublic-notice-69-of-2024-tarms-release-3>); [FDMS](<https://www.zimra.co.zw/public-notices?download=4062%3Apublic-notice-69-of-2024-tarms-release-3>); [Self Service Portal (mytaxselfservice.zimra.co.zw)](<https://www.zimra.co.zw/public-notices?download=4079%3Apublic-notice-73-tarms-release-3-go-live>); [Local Authorities Digital System (LADS)](<https://www.clgf.org.uk/whats-new/news/digital-transformation-of-zimbabwe-local-government/>); [E-Taxes](<https://www.zimra.co.zw/news/2239:e-taxes-online-platform-2>); [E-Services](<https://www.zimra.co.zw/news/2239:e-taxes-online-platform-2>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of public bodies run both their finances and their payroll on the government's core systems.

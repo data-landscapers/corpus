@@ -9,7 +9,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "MDG-002;MDG-001;MDG-003",
-      "gaps": "No source found since November 2024 names or counts four or more public bodies publishing data.",
+      "gaps": "No source found shows that half or more of the ministries publish data for download in an open format.",
       "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), stays 4: the National Assembly publishes under Licence Ouverte (MDG-002) and the finance ministry runs PortES (MDG-003), two bodies. No other body is shown.",
       "as_at": "2026-11-29"
     }

@@ -3,7 +3,7 @@
   "cells": [
     {
       "sub_indicator": "system",
-      "stage": "5",
+      "stage": "4",
       "law": "in-force",
       "treaty": "signed",
       "authority": "appointed",
@@ -11,9 +11,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "BWA-002;BWA-005;BWA-003",
-      "gaps": "Nothing on the four questions.",
-      "note": "Counted from the four questions by study-ladder-dataprotectionreadiness.py.",
-      "as_at": "2026-12-02"
+      "gaps": "No source found shows that half or more of the organisations the law requires to register or notify have done so, on the authority's own count.",
+      "note": "Counted from the four questions by study-ladder-dataprotectionreadiness.py. On the stage 5 standard (R210) this is 4: No count of registrations; DLA Piper and others say no registration method is prescribed.",
+      "as_at": "2026-12-31"
     }
   ]
 }

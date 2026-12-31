@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. How many startups are tenants of the technoparks, and whether the Khemisset technopark has opened, is not stated.
+***Not found***. No source found shows that A technology park or hub with programmes is in service in half or more of the country's regions or provinces.

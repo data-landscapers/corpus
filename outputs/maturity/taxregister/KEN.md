@@ -10,4 +10,4 @@
 
 ***Also on file***. [Kenya Investment Single Window (KISW)](<https://www.kra.go.ke/images/publications/ITAX-ENHANCEMENTS-NOV-DEC-2025.pdf>).
 
-***Not found***. No source found since November 2023 says the taxpayer number is the national ID number or is checked against the national ID.
+***Not found***. No source found shows that half or more of active taxpayer numbers are the national ID number or have been checked against it.

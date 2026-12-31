@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "justice",
-      "stage": "5",
+      "stage": "4",
       "cases": "inservice",
       "filing": "online",
       "public": "open",
       "cap": "",
       "flags": "",
       "stage_sources": "UGA-009;UGA-008",
-      "gaps": "",
-      "note": "ECCMIS is in more than 56 courts (UGA-010), cases are filed and fees paid online (UGA-008), and litigants check their case files on it by phone (UGA-009). Every step is met, so stage 5.",
-      "as_at": "2026-11-11"
+      "gaps": "No source found shows that half or more of the country's courts, or of the year's new cases, are handled in the electronic case system.",
+      "note": "ECCMIS is in more than 56 courts (UGA-010), cases are filed and fees paid online (UGA-008), and litigants check their case files on it by phone (UGA-009). Every step is met, so stage 5. On the stage 5 standard (R210) this is 4: ECCMIS in 31 courts; 271 operational courts (FY2024/25 report). Court Case Administration System is in 104 courts, overlap not stated.",
+      "as_at": "2026-12-31"
     }
   ]
 }

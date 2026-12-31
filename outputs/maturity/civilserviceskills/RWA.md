@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source found since October 2023 gives the share of the civil service trained in digital skills.
+***Not found***. No source found shows that half or more of the civil service has completed digital-skills training.

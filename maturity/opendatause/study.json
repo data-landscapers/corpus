@@ -72,9 +72,9 @@
     "A public body publishes data online for anyone to download, on a portal or its own site, in the past three years. A dashboard with nothing to download, or a portal only planned, does not count.",
     "That data is published under an open licence or terms that let anyone reuse it, such as Creative Commons or the Licence Ouverte.",
     "Two or more public bodies publish data for download, named together or each by its own source from the past three years; the open licence need be shown for one of them only.",
-    "Four or more public bodies publish data for download, named together or each by its own source, every source from the past two years."
+    "Half or more of the ministries publish data for download in an open format."
    ],
-   "criteria_of": "16fa8704bf2c"
+   "criteria_of": "cf2fd54bef9a"
   }
  ],
  "classes": [

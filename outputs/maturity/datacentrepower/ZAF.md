@@ -10,4 +10,4 @@
 
 ***Also on file***. [Africa Data Centres](<https://www.itweb.co.za/article/sa-data-centre-operators-push-back-amid-sustainability-probe/5yONP7EroNQMXWrb>). [Teraco Data Environments Johannesburg data centre](<https://www.sundaytimes.timeslive.co.za/news/2026-07-22-south-africas-data-centre-gold-rush-risks-resource-crunch/>). [Teraco JB7](<https://techtrends.africa/africas-data-centre-boom/>). [Africa Data Centres CPT1, Cape Town](<https://techtrends.africa/africas-data-centre-boom/>). [Africa Data Centres CPT2, Cape Town](<https://techtrends.africa/africas-data-centre-boom/>). [Africa Data Centres (Johannesburg, Cape Town)](<https://www.dailymaverick.co.za/article/2026-02-09-major-sa-data-centre-expansion-plans-emerge-set-to-more-than-double-current>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the data centres for hire publish a measured power usage effectiveness of 1.6 or less.

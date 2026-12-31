@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "electoral",
-      "stage": "5",
+      "stage": "4",
       "roll": "inservice",
       "checked": "open",
       "linked": "linked",
       "cap": "",
       "flags": "",
       "stage_sources": "ZWE-001;ZWE-004;ZWE-005;ZWE-003",
-      "gaps": "",
-      "note": "Reassessed 2026-11-12, 3 to 5: in August 2025 ZEC told voters to check their registration online or by *265# (ZWE-005), a yes to question 3. ZEC cleans the roll against the Registrar-General's population database (ZWE-003), a yes to 4.",
-      "as_at": "2026-11-12"
+      "gaps": "No source found shows that the voters' roll holds 90 per cent or more of the people of voting age.",
+      "note": "Reassessed 2026-11-12, 3 to 5: in August 2025 ZEC told voters to check their registration online or by *265# (ZWE-005), a yes to question 3. ZEC cleans the roll against the Registrar-General's population database (ZWE-003), a yes to 4. On the stage 5 standard (R210) this is 4: 6,623,511 registered; under 90 per cent. No later roll total found.",
+      "as_at": "2026-12-31"
     }
   ]
 }

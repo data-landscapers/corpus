@@ -10,4 +10,4 @@
 
 ***Also on file***. [eTIMS](<https://nation.africa/kenya/business/frustration-as-kra-s-ecitizen-service-suffers-outage-for-days--5577546>).
 
-***Not found***. A count of transactions through eCitizen in 2026.
+***Not found***. No source found shows that half or more of government services can be completed through one national portal, and its use is reported.

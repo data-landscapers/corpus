@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "electoral",
-      "stage": "4",
+      "stage": "5",
       "roll": "inservice",
       "checked": "open",
       "linked": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "GHA-001;GHA-002",
-      "gaps": "No source since October 2023 says the roll is drawn from or checked against the ID or civil register.",
-      "note": "Reassessed 2026-11-03: the EC exhibited the biometric register in 2026. Nothing links it to the ID register.",
-      "as_at": "2026-11-03"
+      "stage_sources": "GHA-009;GHA-010;GHA-002;GHA-008",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): The Electoral Commission puts 18.7 million registered at 97% of those eligible in November 2024; African Union observers give the same roll size. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

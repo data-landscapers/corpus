@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "use",
-      "stage": "5",
+      "stage": "4",
       "access": "licensed",
       "breadth": "many",
       "cap": "",
       "flags": "",
       "stage_sources": "BFA-007;BFA-005",
-      "gaps": "",
-      "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), stays 5: CITADEL's portal carries data from more than five national agencies (BFA-007, June 2026), and INSD's licence (BFA-005) answers question 2.",
-      "as_at": "2026-11-29"
+      "gaps": "No source found shows that half or more of the ministries publish data for download in an open format.",
+      "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), stays 5: CITADEL's portal carries data from more than five national agencies (BFA-007, June 2026), and INSD's licence (BFA-005) answers question 2. On the stage 5 standard (R210) this is 4: No count of ministries publishing open-format data since 2022; a 2019 World Bank count of 40 public institutions is too old.",
+      "as_at": "2026-12-31"
     }
   ]
 }

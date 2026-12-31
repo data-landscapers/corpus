@@ -8,4 +8,4 @@
 
 ***Also on file***. [Umoja](<https://developingtelecoms.com/telecom-technology/data-centres-networks/19091-google-plans-to-build-four-subsea-cable-connectivity-hubs-for-africa.html>); [Starlink](<https://techcabal.com/2026/06/26/how-starlinks-growth-is-changing-africa-telcos-playbook/>).
 
-***Not found***. No source found says other operators buy capacity at the landing station or on the cable.
+***Not found***. No source found shows that two independent routes are in service, and half or more of the country's internet providers buy capacity on them on open-access or regulated wholesale terms.

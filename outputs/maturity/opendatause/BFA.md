@@ -8,4 +8,4 @@
 
 ***Also on file***. [Initiative Open Data du Burkina (BODI)](<https://eiti.org/sites/default/files/attachments/arrete_initiative_open_databurkinafaso.pdf>). [Burkina Open Data Initiative (BODI)](<https://lefaso.net/spip.php?article148338>). [INSD dissemination platforms and open data](<https://lefaso.net/spip.php?article149178>). [eBurkina central government portal and open data output](<https://d-portal.iatistandard.org/ctrack.html#view=act&aid=44000-P155645>). [Open Data Portal ODP 2.0 (AfDB initiative)](<https://www.insd.bf/fr/node/2169>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the ministries publish data for download in an open format.

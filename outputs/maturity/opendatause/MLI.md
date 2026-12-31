@@ -8,4 +8,4 @@
 
 ***Also on file***. [Système Intégré de Suivi-Evaluation de l'Action Gouvernementale](<https://gouvernement.ml/communique-du-conseil-des-ministres-cm-n2026-30-sgg/>).
 
-***Not found***. No source since October 2024 names or counts four or more public bodies publishing.
+***Not found***. No source found shows that half or more of the ministries publish data for download in an open format.

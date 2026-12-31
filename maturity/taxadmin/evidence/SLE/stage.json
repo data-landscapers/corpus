@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "taxsystem",
-      "stage": "5",
+      "stage": "4",
       "filing": "inservice",
       "payment": "electronic",
       "uptake": "most",
       "cap": "",
       "flags": "",
-      "stage_sources": "SLE-006;SLE-004;SLE-002",
-      "gaps": "No legal mandate or share statistic is held; the claim is an official statement for income tax and GST filers.",
-      "note": "Ladder reworded 2026-12-17: the NRA Commissioner General says everyone filing income tax and GST files on ITAS with no manual filing (SLE-006, SLE-004), which covers all filers of two core taxes, so 5. Payment by mobile money through ITAS (SLE-002) meets the rung below.",
-      "as_at": "2026-12-17"
+      "stage_sources": "SLE-001;SLE-002;SLE-004;SLE-006;SLE-010",
+      "gaps": "Stage 5 is not shown: uptake test failed: 100% digital filing rests only on the revenue authority head's interview; no filing statistics, mandate or outside confirmation.",
+      "note": "Ladder reworded 2026-12-17: the NRA Commissioner General says everyone filing income tax and GST files on ITAS with no manual filing (SLE-006, SLE-004), which covers all filers of two core taxes, so 5. Payment by mobile money through ITAS (SLE-002) meets the rung below. On the stage 5 standard (R210) this is 4: Uptake test failed: 100% digital filing rests only on the revenue authority head's interview; no filing statistics, mandate or outside confirmation.",
+      "as_at": "2026-12-31"
     }
   ]
 }

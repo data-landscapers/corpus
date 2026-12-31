@@ -10,4 +10,4 @@
 
 ***Also on file***. [SIGMAT](<https://thepoint.gm/africa/gambia/headlines/gra-senegalese-customs-agree-to-eliminate-transit-impediments-through-ict>).
 
-***Not found***. No source found since October 2023 says customs exchanges data through a system open to its whole regional community.
+***Not found***. No source found shows that half or more of import and export declarations or permits go through the single window.

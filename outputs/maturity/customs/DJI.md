@@ -10,4 +10,4 @@
 
 ***Also on file***. [Djibouti Port Community System (DPCS)](<https://www.journalofficiel.dj/texte-juridique/decret-n2023-216-pr-mdeni-portant-instauration-de-la-plateforme-djibouti-port-community-system/>).
 
-***Not found***. No source found since October 2023 says customs exchanges data through a system open to its whole regional community.
+***Not found***. No source found shows that half or more of import and export declarations or permits go through the single window.

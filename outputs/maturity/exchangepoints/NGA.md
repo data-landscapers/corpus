@@ -8,4 +8,4 @@
 
 ***Also on file***. Data centres: [MDXi Lagos](<https://www.submarinenetworks.com/en/stations/africa/nigeria>), [OADC Lagos LOS1](<https://www.submarinenetworks.com/en/stations/africa/nigeria>), [Rack Centre](<https://rack-centre.com/wp-content/uploads/2024/05/rack-centre-spec-sheet-and-QR-code.pdf>) and [Kasi Cloud](<https://www.submarinenetworks.com/en/stations/africa/nigeria>). Submarine cables: [MainOne, SAT-3, GLO-2, ACE, WACS, Equiano, 2Africa and NCSCS](<https://www.submarinenetworks.com/en/stations/africa/nigeria>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the country's licensed internet providers exchange traffic at its exchanges.

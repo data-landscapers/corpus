@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "justice",
-      "stage": "5",
+      "stage": "4",
       "cases": "inservice",
       "filing": "online",
       "public": "open",
       "cap": "",
       "flags": "",
       "stage_sources": "DZA-002;DZA-003;DZA-001",
-      "gaps": "",
-      "note": "Reassessed 2026-11-12, 3 to 5: electronic exchange of civil requests and briefs is compulsory for lawyers at the courts of justice from January 2026 (DZA-003), a yes to question 3. The national window's case tracking and judgments (DZA-001) then answer 4.",
-      "as_at": "2026-11-12"
+      "gaps": "No source found shows that half or more of the country's courts, or of the year's new cases, are handled in the electronic case system.",
+      "note": "Reassessed 2026-11-12, 3 to 5: electronic exchange of civil requests and briefs is compulsory for lawyers at the courts of justice from January 2026 (DZA-003), a yes to question 3. The national window's case tracking and judgments (DZA-001) then answer 4. On the stage 5 standard (R210) this is 4: All administrative courts have the case system; no recent statement covers ordinary courts or new cases.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "use",
-      "stage": "5",
+      "stage": "4",
       "access": "licensed",
       "breadth": "many",
       "cap": "",
       "flags": "",
       "stage_sources": "LBR-007;LBR-002;LBR-003;LBR-008;LBR-009;LBR-004",
-      "gaps": "No source found counts all the public bodies publishing data.",
-      "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), 4 to 5: bodies now count across sources, and within two years LISGIS (LBR-007, CC BY 4.0), LEITI (LBR-002), the mines ministry (LBR-003), the finance ministry (LBR-008) and the procurement commission (LBR-009) publish data for download, five bodies.",
-      "as_at": "2026-11-29"
+      "gaps": "No source found shows that half or more of the ministries publish data for download in an open format.",
+      "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), 4 to 5: bodies now count across sources, and within two years LISGIS (LBR-007, CC BY 4.0), LEITI (LBR-002), the mines ministry (LBR-003), the finance ministry (LBR-008) and the procurement commission (LBR-009) publish data for download, five bodies. On the stage 5 standard (R210) this is 4: No source found shows that half or more of the ministries publish data for download in an open format.",
+      "as_at": "2026-12-31"
     }
   ]
 }

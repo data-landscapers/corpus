@@ -20,8 +20,8 @@ The Digital Transformation Strategy asks for 300 million Africans a year trained
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 1 |
-| 4 Operating | 3 |
+| 5 Mature | 0 |
+| 4 Operating | 4 |
 | 3 Established | 21 |
 | 2 Nascent | 23 |
 | 1 Absent | 0 |
@@ -29,15 +29,6 @@ The Digital Transformation Strategy asks for 300 million Africans a year trained
 | No evidence | 3 |
 
 ## Countries
-
-### Nigeria: 5 Mature
-
-A 2026 national survey found 77.5 per cent of adults could do at least one of eight digital tasks; which tasks is not known.
-
-- NITDA's National Digital Literacy Dashboard records about 2.76 million training achievements from 248 reporting organisations since January 2022, across all 36 states and the FCT, per the NITDA Director-General ([source, 2026-10-20](https://von.gov.ng/agency-unveils-dashboard-to-track-national-digital-literacy-progress/)).
-- NITDA's National Digital Literacy Dashboard records 2,769,512 reported digital-literacy training achievements from 252 reporting organisations over three years, across all 774 local government areas, per Tech Africa News ([source, 2026-10-21](https://techafricanews.com/2026/10/21/nitda-digital-literacy-dashboard-2-7-million-training-achievements/)).
-- NITDA's Nigeria Tech Outlook Report 2026, from a survey of 2,147 households, says 77.5 per cent of adults can perform at least one of eight identified digital tasks ([source, 2026-11-11](https://von.gov.ng/nitda-unveils-nigeria-tech-outlook-report/)).
-- The same report puts the share of adults able to perform at least one of eight digital tasks at 77.5 per cent, above half ([source, 2026-11-11](https://von.gov.ng/nitda-unveils-nigeria-tech-outlook-report/)).
 
 ### Lesotho: 4 Operating
 
@@ -51,6 +42,15 @@ A 2024 statistics office study found 1.4 per cent of Malawians had digital skill
 
 - A study by Malawi's National Statistical Office with MACRA found only 1.4% of Malawians possess digital skills ([source, 2024-05-29](https://mbc.mw/1-4-malawians-possess-digital-expertise-nso-macra/)).
 - The Secretary for Information and Digitalization says 10 tech hubs under the World Bank-funded Digital Malawi Project have taught digital skills to over 19,000 youths, women and elderly people ([source, 2024-08-09](https://digmap.pppc.mw/digital-malawi-project-a-game-changer-for-malawis-digital-transformation/)).
+
+### Nigeria: 4 Operating
+
+A 2026 national survey found 77.5 per cent of adults could do at least one of eight digital tasks; which tasks is not known.
+
+- NITDA, with the TechBridge Foundation, trained 5,000 women in digital skills across Katsina, Jigawa, Adamawa, Zamfara and Bauchi states through its SheCan initiative under the Digital Literacy for All programme ([source, 2026-12-22](https://techafricanews.com/2026/12/22/nitda-trains-5000-women-digital-skills-five-nigerian-states/)).
+- President Tinubu said on 11 December 2025 that the 3MTT programme, launched in 2023 by the communications ministry, had drawn over 1.8 million applications from every local government, reached all 36 states and the FCT, and trained 30,000 young Nigerians ([source, 2025-12-11](https://statehouse.gov.ng/president-tinubu-we-are-laying-the-foundation-for-a-digital-workforce-to-power-nigerias-economic-transformation/)).
+- NITDA's Nigeria Tech Outlook Report 2026, from a survey of 2,147 households, says 77.5 per cent of adults can perform at least one of eight identified digital tasks ([source, 2026-11-11](https://von.gov.ng/nitda-unveils-nigeria-tech-outlook-report/)).
+- The same report puts the share of adults able to perform at least one of eight digital tasks at 77.5 per cent, above half ([source, 2026-11-11](https://von.gov.ng/nitda-unveils-nigeria-tech-outlook-report/)).
 
 ### Zimbabwe: 4 Operating
 

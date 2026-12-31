@@ -10,4 +10,4 @@
 
 ***Also on file***. [Egyptian Responsible AI Center](<https://gate.ahram.org.eg/News/5670246.aspx>).
 
-***Not found***. No source found since October 2023 gives an enforcement or redress decision about a harm from AI.
+***Not found***. No source found shows that people have been protected from harms of AI repeatedly in the past three years: four or more enforcement, audit, penalty or redress decisions, or an official count.

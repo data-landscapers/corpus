@@ -8,4 +8,4 @@
 
 ***Also on file***. [SADC regional internet exchange](<https://itweb.africa/article/botswana-seeks-to-host-sadc-internet-exchange/j5alr7QALmK7pYQk>); [SITA RFB 2728/2022 colocation with internet exchange points (tender)](<https://www.etenders.gov.za/home/Download/?blobName=b1887305-908d-4086-8faf-edb0e4363c8c.pdf&downloadedFileName=RFB2728-2022++-Invitation+letter.pdf>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the country's licensed internet providers exchange traffic at its exchanges.

@@ -9,7 +9,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "TZA-005;TZA-003;TZA-002",
-      "gaps": "No source found since November 2024 names or counts four or more public bodies publishing data.",
+      "gaps": "No source found shows that half or more of the ministries publish data for download in an open format.",
       "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), stays 4: the procurement authority publishes under CC BY-SA 4.0 (TZA-005), and the statistics bureau and the Chief Government Statistician's office run TISP (TZA-002), three bodies. No fourth is shown.",
       "as_at": "2026-11-29"
     }

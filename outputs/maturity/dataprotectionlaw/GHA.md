@@ -14,4 +14,4 @@
 
 ***Also on file***. [Electronic Communications Act 2025 amendments](<https://digitalpolicyalert.org/blog/data-protection-in-africa-roundup>); [National Identity Register Regulations, 2012 (L.I. 2111), as amended 2026](<https://www.graphic.com.gh/news/general-news/photocopying-ghana-card-now-attracts-fines-of-up-to-ghc24-000.html>); [National Data Sharing Policy](<https://www.africadataprotection.org/Ghana-AI-Strategy-2025-2035.pdf>).
 
-***Not found***. No regulation made under the Act has been found, and no source says there is none. No published count of decisions, sanctions or complaints settled in a stated year has been found. The 2026 figures given are registrations and training.
+***Not found***. No source found shows that the law has been applied repeatedly in the past two years: four or more dated decisions, sanctions or judgments, or an official count of them.

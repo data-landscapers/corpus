@@ -10,4 +10,4 @@
 
 ***Also on file***. Logipenal; [e-Tariff](<https://www.douanes.gov.mg/la-douane-malagasy-a-la-foire-internationale-de-madagascar-cap-sur-la-digitalisation-et-lintelligence-artificielle-avec-le-tariff-et-le-chatbot-douanier/>).
 
-***Not found***. No source found reports rules or a register for the government's own use of AI.
+***Not found***. No source found shows that half or more of ministries have an AI system in service.

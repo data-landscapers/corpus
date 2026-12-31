@@ -9,7 +9,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "UGA-008;UGA-007;UGA-006",
-      "gaps": "No source found since November 2024 names or counts four or more public bodies publishing data.",
+      "gaps": "No source found shows that half or more of the ministries publish data for download in an open format.",
       "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), stays 4: the procurement authority publishes under an open licence (UGA-008), and the statistics bureau hosts the SDG portal (UGA-006), two bodies. No other body is shown within two years.",
       "as_at": "2026-11-29"
     }

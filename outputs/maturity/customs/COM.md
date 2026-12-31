@@ -10,4 +10,4 @@
 
 ***Also on file***. [SIGIT](<https://www.lagazettedescomores.com/economie/interconnexion-sigit-/-sydonia-vers-la-modernisation-et-la-s%C3%A9curisation-de-la-gestion-fiscale-.html>).
 
-***Not found***. No source found since October 2023 says the customs system exchanges declaration or transit data with another country's customs.
+***Not found***. No source found shows that half or more of import and export declarations or permits go through the single window.

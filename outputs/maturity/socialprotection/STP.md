@@ -10,4 +10,4 @@
 
 ***Also on file***. [Unique Social Registry](<https://documents1.worldbank.org/curated/en/099091725161547918/txt/BOSIB-92986af7-9307-44ac-b3b9-5f75cb4949c8.txt>).
 
-***Not found***. No source found since October 2023 says one information system serves several social programmes.
+***Not found***. No source found shows that one information system serves half or more of the country's social programmes.

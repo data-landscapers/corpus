@@ -10,4 +10,4 @@
 
 ***Also on file***. [DHIS2 for Education](<https://education.dhis2.org/implementation/senegal/>).
 
-***Not found***. Nothing found names a separate system exchanging data with the national system.
+***Not found***. No source found shows that the national system receives 90 per cent or more of the reports due from health facilities.

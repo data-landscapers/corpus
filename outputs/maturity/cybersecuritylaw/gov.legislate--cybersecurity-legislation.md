@@ -1,6 +1,6 @@
 # Cybersecurity legislation: cybercrime and cybersecurity law
 
-*As at 2026-12-12.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -32,41 +32,61 @@ The Malabo Convention's third chapter commits each party to legal measures again
 
 ### Cote d'Ivoire: 5 Mature
 
-The 2013 cybercrime law is in force and in regular use, with several sextortion sentences reported in 2026.
+The 2013 cybercrime law is in force, with fraud and hacking cases brought under it and nine men sentenced for sextortion in 2026.
 
-- The PLCC arrested a man for online sexual blackmail and fraud totalling 9,432,000 FCFA and presented him to the prosecutor under law no. 2013-451 ([source, 2025-11-07](https://www.aip.ci/cote-divoire-aip-la-plcc-demantele-un-reseau-de-chantage-sexuel-en-ligne-impliquant-un-faux-profil-feminin/)).
+- ANSSI Cote d'Ivoire's catalogue of national laws lists law no. 2013-451 of 19 June 2013 on the fight against cybercrime, published in the Journal Officiel, defining computer offences and penalties, as amended by law no. 2023-593 of 7 June 2023 that raises penalties ([source, 2023-06-07](https://www.anssi.gouv.ci/reglementations/textes-nationaux/lois/)).
 - AIP reports the PLCC arrested a marabout, who was presented to the prosecutor and prosecuted for threatening to spread sexual images and e-wallet fraud under loi n°2013-451 and the Penal Code ([source, 2025-10-31](https://www.aip.ci/cote-divoire-aip-cybercriminalite-un-marabout-arrete-pour-arnaque-et-chantage-sur-son-ami-a-abidjan/)).
+- The PLCC arrested a man for online sexual blackmail and fraud totalling 9,432,000 FCFA and presented him to the prosecutor under law no. 2013-451 ([source, 2025-11-07](https://www.aip.ci/cote-divoire-aip-la-plcc-demantele-un-reseau-de-chantage-sexuel-en-ligne-impliquant-un-faux-profil-feminin/)).
 - The US Department of Justice states that Alpha Ba and Kanaga Lazeni Edmond Coulibaly were each sentenced to 10 years in prison in Côte d'Ivoire in June 2026 for sextortion, Ivorian defendants being prosecuted under Ivorian cybercrime statutes ([source, 2026-06](https://www.justice.gov/opa/pr/ivorian-and-nigerian-men-arrested-and-prosecuted-international-financially-motivated)).
 - The US Department of Justice states that Rodrigue Herbert Koffi, Bali Jean Michel Daboue and Diawara Mohamed Dit Douba were sentenced to 10 years in prison in Côte d'Ivoire on 24 July 2026 for sextortion, Ivorian defendants being prosecuted under Ivorian cybercrime statutes ([source, 2026-07-24](https://www.justice.gov/opa/pr/ivorian-and-nigerian-men-arrested-and-prosecuted-international-financially-motivated)).
 - The US Department of Justice states that on 22 October Alfred Kassi, Moussa Diaby and Oumar Cisse were each sentenced to 20 years and Oumarou Ouédraogo to 10 years in prison in Côte d'Ivoire over a sextortion network, Ivorian defendants being prosecuted under Ivorian cybercrime statutes ([source, 2026-10-22](https://www.justice.gov/opa/pr/ivorian-and-nigerian-men-arrested-and-prosecuted-international-financially-motivated)).
+- The Plateforme de lutte contre la cybercriminalité reported that a man it arrested for hacking his ex-partner's WhatsApp account and spreading intimate videos was brought before the prosecutor and is being prosecuted under law n°2013-451 on cybercrime ([source, 2026-08-14](https://www.aip.ci/cote-divoire-aip-la-plcc-interpelle-un-individu-pour-diffusion-dune-video-intime-de-son-ex-compagne/)).
+- Côte d'Ivoire's cybercrime police (PLCC) arrested K.P. over fictitious furniture sales on Facebook, and the suspect was brought before the prosecutor for fraudulent use of a person's identification data and internet fraud under Law 2013-451 of 19 June 2013 on cybercrime ([source, 2026-06-12](https://inforelayeur.net/article/2270-cote-divoire-il-escroquait-ses-victimes-sur-facebook-en-vendant-des-meubles-fictifs-un-cybercriminel-interpelle)).
 
 ### Eswatini: 5 Mature
 
 The 2022 Computer Crime and Cybercrime Act is in force, and courts took five or more cases under it from 2025 to October 2026.
 
+- The Computer Crime and Cybercrime Act, 2022 (Act No. 6 of 2022) was published in the Government Gazette Extraordinary on 4 March 2022 and by section 1(2) came into operation on the date of publication ([source, 2022-03-04](https://www.gov.sz/images/ICT/COMPUTER-CRIME--CYBERCRIME-ACT.pdf)).
+- Eswatini Daily News reports two accused appeared in Manzini Magistrates Court facing 30 fraud charges including under the Computer Crime and Cybercrime Act 6 of 2022 ([source, 2025-09-02](https://swazidailynews.com/2537/national/two-alleged-facata-scammers-arrested-for-defrauding-victims-over-e80-000/)).
 - Four suspects, arrested on 22 October 2026, appeared in Manzini Magistrate's Court on 26 October charged with four counts under the Computer Crime and Cybercrime Act over an E396,152 SIM-swap theft from a pensioner, and were remanded ([source, 2026-10-26](https://www.eswatiniobserver.com/standard-bank-employee-faces-4-charges/)).
-- Minister Maziya cited the Computer Crime and Cybercrime Act as part of Eswatini's framework governing cybercrime ([source, 2026-10-29](https://eswatinipositivenews.online/eswatinis-cybersecurity-score-quadruples/)).
+- The Eswatini Observer reports that a 19-year-old was convicted at the Manzini Magistrate's Court on four counts under Section 11 of the Computer Crime and Cybercrime Act (plus four money laundering counts) over mobile-money fraud in July 2026, after pleading guilty, with sentences totalling 12 years or fines of E24 000 ([source, 2026-10-03](https://www.eswatiniobserver.com/facata-teen-jailed-12-years/)).
+- Times of Eswatini reported that the 'facata' mobile money fraud suspects, arrested on 2025-06-24, face 225 charges including contravening the Computer Crime and Cybercrime Act 6/2022, and that the DPP obtained a court order preserving a BMW as suspected proceeds ([source, 2025-06-24](https://times.co.sz/32308/news/state-moves-to-recover-facata-proceeds-through-asset-seizure/)).
+- The Eswatini Observer reports that two arrested men appeared before the Mbabane Principal Magistrate charged under the Computer Crime and Cybercrime Act with unauthorised access to MTN Eswatini's airtime allocation system and unlawful alteration of its data, over E10,257,000 in airtime ([source, 2026-04-10](https://www.eswatiniobserver.com/e10m-airtime-theft-mtn-suspects-charges/)).
 
 ### Ghana: 5 Mature
 
 The 2020 Cybersecurity Act is in force; in 2026 the regulator reported 22 penalties and police made arrests under it.
 
+- The Cyber Security Authority sanctioned bodies under Section 92 of the Cybersecurity Act, 2020 (Act 1038), which the article treats as the law in force; the document gives no other date, so as_of is its published date ([source, 2026-08-13](https://www.graphic.com.gh/news/general-news/office-of-registrar-of-companies-and-service-provider-fined-ghc240-000-for-breaches-cybersecurity-directive-breaches.html)).
 - The regulator's count is 22 penalties on unlicensed providers under Act 1038, as stated by the Minister in Parliament ([source, 2026-11-28](https://www.gbcghanaonline.com/general/csa-imposes-gh%C2%A21-08m-penalty-on-22-unlicensed-cybersecurity-service-providers/2026/)).
-- Techmoonshot says Ghanaian businesses today answer to the Cybersecurity Act of 2020, with a Cybersecurity (Amendment) Bill among the 15 digital bills now before Cabinet and Parliament ([source, 2026-12-01](https://techmoonshot.com/2026/12/01/ghana-digital-bills-11-of-15-reach-cabinet-mps-briefed/)).
+- The Cyber Security Authority said it arrested two people in Accra on 13 and 15 November 2026 who face sextortion charges under section 66(2) of the Cybersecurity Act, 2020 (Act 1038) ([source, 2026-11-15](https://3news.com/news/crime/csa-sextortion-warning-two-arrests-accra)).
+- A man arrested by the Cyber Security Authority on 6 March 2026 was charged before the Adenta Circuit Court with an indecent image of a child contrary to section 62 of the Cybersecurity Act, 2020, and remanded, per the Ghana News Agency ([source, 2026-03-09](https://gna.org.gh/2026/03/court-remands-pastor-over-alleged-child-abuse-images/)).
+- The Cyber Security Authority states that it imposed a GH₵360,000 administrative penalty and a cease-and-desist directive on Ernst & Young Ghana under Act 1038 for providing cybersecurity services without a licence, including to owners of Critical Information Infrastructure ([source, 2026-08-18](https://www.csa.gov.gh/resources/CSA%20Sanctions%20EY%20GHANA%20(18%20AUGUST%202026)v2%20-%20Simplified.pdf)).
 
 ### Kenya: 5 Mature
 
 The 2018 cybercrime law is in regular use against fraud and hacking, with charges in 2026; it is also used against speech.
 
+- The Daily Nation reports the Court of Appeal struck down sections 22 and 23 of the Computer Misuse and Cybercrimes Act, 2018, but upheld sections 16, 17, 27, 28, 37 and investigative powers under sections 48 to 53, so the Act stands ([source, 2026-03-06](https://nation.africa/kenya/news/major-victory-as-court-declares-illegal-sections-of-cybercrimes-law-used-to-hunt-down-bloggers-activists-5382142)).
 - The Standard reports that an Equity Bank employee, arrested on 21 October 2026, was charged before a Milimani magistrate with unauthorised access to the bank's computer system contrary to section 14(1) of the Computer Misuse and Cybercrimes Act, by duplicating two Finacle user profiles with intent to commit theft ([source, 2026-10-23](https://www.standardmedia.co.ke/crime-and-justice/article/2001560752/equity-bank-employee-charged-over-alleged-plot-to-steal-through-duplicated-system-profiles)).
-- The Daily Nation reports Kirinyaga Woman Representative Njeri Maina as saying that Kenya has enacted laws to address cybercrime and gender-based violence, but that weak enforcement leaves victims exposed ([source, 2026-12-06](https://nation.africa/kenya/news/gender/the-price-of-political-ambition-cyberbullying-and-deepfakes-emerge-as-threats-to-women-aspirants-in-kenya-11239844)).
+- Court Helicopter reports that on 22 October 2026 a man was charged at the Milimani Law Courts under sections 14(1) and 18(2) of the Computer Misuse and Cybercrimes Act with unauthorised access to Premier Bank Kenya's computer systems and possession of illegal devices and access codes ([source, 2026-10-22](https://courthelicopter.co.ke/man-charged-with-unauthorised-access-to-premier-bank-computer-systems/)).
+- The DCI says Albert Komen Kipkechem was charged in March 2026 with access with intent to commit a further offence and computer fraud under the Computer Misuse and Cybercrimes Act No. 5 of 2018, over losses of more than Ksh52 million at a payment service provider, a bank and a SACCO, and is now wanted on court warrants ([source, 2026-03-03](https://nairobileo.co.ke/news/article/30318/wanted-dci-seeks-help-in-arresting-man-linked-to-ksh52-million-bank-and-sacco-fraud)).
+- On 18 June 2026 the High Court of Kenya dismissed Geoffrey Amenya Nyanchoka's appeal and affirmed his child pornography convictions under section 24(1)(b) and (d) of the Computer Misuse and Cybercrimes Act No. 5 of 2018, handed down by the Kibera Chief Magistrate's Court on 25 September 2025 for recording the abuse of a 12-year-old child ([source, 2026-06-18](https://sheriahub.com/cases/ke/caselaw/nyanchoka-v-republic-2026-kehc-8478-klr)).
+- The Office of the Director of Public Prosecutions says a university student, arrested on 14 April 2026, was charged in a Mombasa court with unauthorised access under section 14(1) and access with intent to commit a further offence under section 15 of the Computer Misuse and Cybercrimes Act, 2018, over the hacking of a journalist's WhatsApp account to commit theft ([source, 2026-04-17](https://citizen.digital/article/mombasa-university-student-charged-with-hacking-journalists-whatsapp-account-n380946)).
+- The Nakuru magistrates' court on 15 July 2025 sentenced two accused, convicted on their own pleas of unauthorised access to a computer system under the Computer Misuse and Cybercrimes Act 2018 (136 M-Kopa accounts) and of cheating, to fines of Kshs 1,500,000 each on the access count, with prison in default ([source, 2025-07-15](https://sheriahub.com/cases/ke/caselaw/republic-v-orinda-another-2025-kemc-157-klr)).
 
 ### South Africa: 5 Mature
 
 The 2020 Cybercrimes Act is in force, and courts and police acted on it in six or more cases from June 2025 to November 2026.
 
+- The Acting Minister of Police's reply to Parliament says the Cybercrimes Act 19 of 2020 has been operational since 2021, though sections 48 to 52 on mutual legal assistance are not yet in force ([source, 2026-11-25](https://pmg.org.za/committee-question/42038/)).
+- The Directorate for Priority Crime Investigation reports, in the police minister's reply, that 136 accused persons have been arrested and prosecuted since the Cybercrimes Act 19 of 2020 became operational in 2021 ([source, 2026-11-25](https://pmg.org.za/committee-question/42038/)).
+- Clyde & Co says the Bellville Specialised Commercial Crimes Court on 3 June 2025 convicted Lucky Erasmus on 17 Cybercrimes Act charges and sentenced him to eight years, three suspended ([source, 2025-06-03](https://connectedworld.clydeco.com/post/102kdeu/cybercrime-crackdown-south-african-court-issues-landmark-sentence)).
 - A Durban man was sentenced on 20 July 2026 to an effective 20 years including eight years for four counts of contravening the Cybercrimes Act 19 of 2020, over online threats to a judge and prosecutors, per The Post ([source, 2026-07-20](https://thepost.co.za/news/2026-11-18-avinash-ramkistan-denied-urgent-bail-bid-after-20-year-sentence/)).
-- The Lesotho Times, citing a SADC Parliamentary Forum and Equality Now brief, says South Africa's Cybercrimes Act makes sharing intimate images without consent a crime ([source, 2026-10](https://lestimes.com/?p=91977)).
+- South African police arrested a 46-year-old man on 13 November 2026 for threatening messages to the Western Cape Premier and charged him with intimidation and contraventions of the Cybercrimes Act, 19 of 2020 ([source, 2026-11-13](https://www.sabcnews.com/sabcnews/man-to-appear-in-court-for-allegedly-threatening-to-shoot-wc-premier/)).
+- The Gqeberha Specialised Commercial Crimes Court sentenced a man to five years after he pleaded guilty to 246 counts of contravening the Cybercrimes Act over cloned fleet cards, per the National Prosecuting Authority ([source, 2026-10-21](https://iol.co.za/news/crime-and-courts/2026-10-21-false-number-plates-and-cloned-cards-how-a-r286000-diesel-theft-scheme-worked/)).
+- The Durban District Court sentenced a woman after she pleaded guilty to several counts of contravening the Cybercrimes Act over a vishing scam of about R24,000, reported by the National Prosecuting Authority ([source, 2026-01-08](https://risingsunnewspapers.co.za/320499/woman-convicted-for-vishing-scam/)).
 
 ### Algeria: 4 Operating
 

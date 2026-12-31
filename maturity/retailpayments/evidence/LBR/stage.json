@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "LBR-002;LBR-027;LBR-028;LBR-046",
-      "gaps": "No source found shows the switch moving money between wallets and bank accounts. Four of 24 institutions, three of them banks, were live on Pay Na-Na by 18 December 2026 (LBR-046), and the National Electronic Payment Switch is due in January 2027.",
+      "gaps": "No source found shows that half or more of the country's banks and wallet providers are connected to one switch that moves money between wallets and bank accounts, or half or more of its adults, wallets or digital payments use it.",
       "note": "The instant payment system has connected the two mobile money networks since December 2025, so 4. Three banks were live on it in December 2026 (LBR-046), but no source shows money moving between banks and wallets through it, so not 5.",
       "as_at": "2026-12-19"
     }

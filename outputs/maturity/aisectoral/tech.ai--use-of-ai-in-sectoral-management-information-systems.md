@@ -1,6 +1,6 @@
 # Use of AI in sectoral management information systems: AI in sector systems
 
-*As at 2026-12-05.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The Continental AI Strategy asks for AI adopted in the core sectors, with nation
 | 2 Under way | Yes to 1: a pilot, test or build, or a tool released with its outputs to come |
 | 3 In service | Yes to 2: a public body uses the tool in its sector's work and it gives outputs |
 | 4 Several sectors | Yes to 3: AI in service in two or more sectors, counted across sources |
-| 5 Results reported | Yes to 4: a measured result of a tool in service, and AI in service in three or more sectors |
+| 5 Mature | AI tools are in routine use in three or more of the African Union's four core sectors (agriculture, education, health, climate), with a figure for the use in each. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 10 |
-| 4 Operating | 10 |
+| 5 Mature | 0 |
+| 4 Operating | 20 |
 | 3 Established | 20 |
 | 2 Nascent | 9 |
 | 1 Absent | 0 |
@@ -30,7 +30,7 @@ The Continental AI Strategy asks for AI adopted in the core sectors, with nation
 
 ## Countries
 
-### Algeria: 5 Mature
+### Algeria: 4 Operating
 
 Algeria uses AI in trade checks, customs and university choice, and its trade checks flagged 1,013 operators in 2026.
 
@@ -39,7 +39,7 @@ Algeria uses AI in trade checks, customs and university choice, and its trade ch
 - The Ministry of Finance says the customs information system ALCES, used at all customs offices and posts, covers risk management that relies on AI techniques to analyse risks in imports and exports ([source, 2025-02-06](https://www.mf.gov.dz/index.php/ar/documentation-ar/grands-dossiers-ar/2174-2025-02-06-14-39-01)).
 - On 29 April 2024 the Minister of Higher Education and Scientific Research launched a digital platform using artificial intelligence and data mining that simulates study-field choices for new baccalaureate holders from their subject marks and gives estimated efficiency rates ([source, 2024-04-29](https://www.mesrs.dz/en/2024/04/the-launch-of-a-new-digital-platform-to-assist-new-baccalaureate-holders/)).
 
-### Angola: 5 Mature
+### Angola: 4 Operating
 
 Angola's tax authority and a space programme office ran AI in several sectors in 2026, with measured results reported.
 
@@ -48,81 +48,6 @@ Angola's tax authority and a space programme office ran AI in several sectors in
 - AGT project coordinator Cynthia Ratle says the ASY5 customs system launched at Luanda port introduces AI-based risk management that analyses cargo from manifest submission, and AGT chair José Leiria says it uses AI and machine learning to check origin, value and consistency ([source, 2026-06-29](https://angop.ao/noticias/economia/agt-expande-sistema-automatizado-ao-porto-de-luanda/)).
 - MINTTICS says the national space programme office GGPEN developed AI platforms in use, including Tech Minas supporting and monitoring mining activity and Tech Ecologia detecting and alerting on offshore oil spills ([source, 2026-04-30](https://minttics.gov.ao/ao/noticias/minttics-destaca-potencial-do-data-center-e-cloud-nacional-para-reforcar-a-adopcao-da-ia-no-pais/)).
 - MINTTICS says GGPEN's AI platforms serve mining (Tech Minas), offshore oil (Tech Ecologia) and agriculture (Tech Agro, analysing fields from satellite and drone data) ([source, 2026-04-30](https://minttics.gov.ao/ao/noticias/minttics-destaca-potencial-do-data-center-e-cloud-nacional-para-reforcar-a-adopcao-da-ia-no-pais/)).
-
-### Egypt: 5 Mature
-
-Egypt runs AI in six sectors, and its court transcription reported over 96% accuracy in 2025; results in other sectors are not known.
-
-- The council's first-half 2026 report lists the launch of a smart judicial assistant among achievements ([source, 2026-06](https://techafricanews.com/2026/09/25/egypt-ai-council-national-ai-strategy-quantum-computing/)).
-- Customs head Ahmed Amoy said Egypt has begun running three smart systems on the Nafeza platform, including automated tariff classification using AI algorithms, automated valuation against past records, and a risk system that scores each shipment before arrival ([source, 2025-11-07](https://www.elwatannews.com/news/details/8169196)).
-- Dr Mohamed Fawzy, adviser to the Minister of Health and Population for radiology, said AI applications are used daily in some hospitals and institutes to diagnose breast, prostate and brain tumours, with expansion to other devices under way ([source, 2025-09-06](https://www.masrtimes.com/587268)).
-- The ICT and Justice ministers launched the remote criminal litigation system at East Alexandria Court, using AI speech-to-text to turn hearings into written minutes ([source, 2025-08-13](https://www.technotime.net/10747)).
-- The ICT Minister said the AI speech-to-text has achieved an accuracy rate exceeding 96% ([source, 2025-08-13](https://www.technotime.net/10747)).
-
-### Ethiopia: 5 Mature
-
-Ethiopia's AI institute said in 2026 that AI is deployed in justice, public administration and health, and the fertiliser advisory's yield gains are reported.
-
-- ENA reports Ethiopian AI Institute director general Worku Gachena saying AI technologies are being widely deployed in the justice sector, government service delivery, public administration and healthcare ([source, 2026-07-25](https://www.ena.et/web/eng/w/eng_9274852)).
-- CGIAR reports that the HaFAS fertilizer advisory system, run by Ethiopia's Ministry of Agriculture and EIAR and using AI and machine learning analytics, gave farm-specific recommendations to 49,000 farmers in 2025 and is being adopted in the national extension system ([source, 2025](https://www.cgiar.org/news-events/news/how-ethiopia-built-national-digital-fertilizer-advisory-system)).
-- IDinsight says HEP Assist, built by Last Mile Health with Ethiopia's Ministry of Health, is launched in five regions and operating, with call agents using an LLM assistant to answer health extension workers' clinical queries ([source, 2025](https://www.idinsight.org/project/building-an-ai-powered-clinical-advisor-to-strengthen-frontline-healthcare-in-ethiopia/)).
-- Addis Fortune reports that the Ministry of Revenues and the Ethiopian Customs Commission unveiled an AI-powered Passenger Risk Management System among eight digital systems on 12 October 2025 ([source, 2025-10-12](https://addisfortune.news/revenue-customs-launch-eight-new-tech-systems)).
-
-### Ghana: 5 Mature
-
-Ghana uses AI in customs, tax and maternal health, and the customs tool's results were reported in 2026.
-
-- The Ministry of Finance said that since its introduction on 11 March 2026 Publican Trade Solution had endorsed clearing of 75.3 percent of customs declarations and flagged 24.7 percent as below accepted global values ([source, 2026-03-30](https://www.graphic.com.gh/business/business-news/freight-forwarders-importers-raise-concern-over-publican-ai-o-system-flags-only-values-lower-than-minimum-global-average-ministry-of-finance.html)).
-- The Ministry of Finance and Ghana Revenue Authority said Publican Trade Solution, an AI-based tool helping customs officers value and classify imports, was fully rolled out at ports of entry on 11 March 2026 beside ICUMS ([source, 2026-03-11](https://www.graphic.com.gh/business/business-news/freight-forwarders-importers-raise-concern-over-publican-ai-o-system-flags-only-values-lower-than-minimum-global-average-ministry-of-finance.html)).
-- GRA Deputy Commissioner Elsie Appau-Klu says the Ghana Revenue Authority is using AI and machine learning to identify anomalies in tax filings, expose suspicious trade activities and trigger targeted audits ([source, 2025-05-22](https://www.ghanaweb.com/GhanaHomePage/business/GRA-doubles-down-on-AI-ML-to-combat-tax-leakages-1984925)).
-- Ghana Health Service and Jacaranda Health launched the AI-powered PROMPTS (Nurse Mary) maternal health platform, which sorts mothers' SMS questions by urgency and refers emergencies to facilities, with over 7,000 mothers enrolled at Greater Accra Regional Hospital ([source, 2026-07-14](https://gna.org.gh/2026/07/ghs-jacaranda-deploy-ai-tool-for-maternal-care/)).
-
-### Kenya: 5 Mature
-
-The health insurer's AI blocked Sh12.7 billion of claims by 2026, and AI serves education, farming and health; no source found says how widely.
-
-- Duale said the digital gatekeeper had flagged, rejected and left unpaid Sh12.7 billion of claims by late February 2026, with 1,188 fraudulent files sent to the DCI, 26 suspects charged and 248 facilities under probe ([source, 2026-02-27](https://www.the-star.co.ke/news/2026-02-27-duale-ai-blocked-sh127bn-fake-claims-at-sha)).
-- Health CS Aden Duale said investigations had uncovered irregular payments of Sh10.6 billion, credited to new safeguards embedded in the SHA system ([source, 2025-12-04](https://www.the-star.co.ke/news/2025-12-04-ai-system-flaws-push-sha-into-chaos-mps)).
-- Tuko reports President Ruto said Kenya uses AI for education-funding means testing, for distributing fertiliser to farmers and for identifying universal health coverage beneficiaries ([source, 2024-09](https://www.tuko.co.ke/business-economy/563190-william-ruto-attempts-woo-tech-giants-invest-kenya-using-ai/)).
-
-### Malawi: 5 Mature
-
-Malawi uses AI in HIV register transcription, tax stamps and crop advice, and the transcription's error rates are reported.
-
-- The preprint reports that ScanForm's error rate fell from 1.6% to 0.4% over 24 months, errors and deviations fell 58%, 99.8% of mandatory data elements were complete and about 94.6% of records were submitted on time ([source, 2025-09](https://www.medrxiv.org/content/10.64898/2026.01.08.26343708v1)).
-- The medRxiv preprint reports that ScanForm, which transcribes handwritten HIV testing register pages with AI, reached 853 of 867 HIV testing facilities (98%) nationwide by September 2024 and captured 9,082,891 testing encounters to September 2025 ([source, 2024-09](https://www.medrxiv.org/content/10.64898/2026.01.08.26343708v1)).
-- The Malawi Revenue Authority's Kalondola digital excise tax stamp platform is supported by analytics and artificial intelligence to detect anomalies and flag risks, as reported by Nation Online on 22 July 2026 ([source, 2026-07-22](https://mwnation.com/digital-tax-stamps-enhance-revenue-compliance-mra/)).
-- Nation Online reports lead farmers have used the AI PlantVillage app since 2023 to photograph crops and get written pest advisories, with data monitored by government experts through an AI observatory at the Department of Agriculture Extension Services and the Dedza district office ([source, 2026-08-06](https://mwnation.com/ai-bridges-extension-gap/)).
-
-### Morocco: 5 Mature
-
-Customs and tax have used AI since 2024, and customs targeting found 34 million dirhams of evasion; results in other sectors are not known.
-
-- Minister Faouzi Lekjaa described AI in use in both customs (clearance and fraud analysis) and tax (chatbots and fraud detection) ([source, 2024-09-02](https://en.hespress.com/90558-moroccan-ministry-of-finance-eyes-ai-to-boost-efficiency.html)).
-- Minister Faouzi Lekjaa said the Administration of Customs and Indirect Taxes uses data analysis and machine learning algorithms for predictive analysis in customs clearance and fraud detection, and is testing a smart system that adapts to evolving fraud patterns ([source, 2024-09-02](https://en.hespress.com/90558-moroccan-ministry-of-finance-eyes-ai-to-boost-efficiency.html)).
-- Morocco's customs administration (ADII) reports that in 2024 its BADR system, described as applied artificial intelligence, processed 1,540 fraud alerts and was enriched by 434 new rules and 199 updates, alongside predictive algorithms for targeting ([source, 2024](https://fr.hespress.com/438610-adii-2024-plus-de-recettes-plus-de-fluidite-plus-de-technologie.html)).
-- The ADII 2024 activity report says algorithm-based targeting detected 34 MDH of evaded duties and taxes (24 MDH in 2023), of which 20 MDH was recovered and 14 MDH levied as fines ([source, 2024](https://fr.hespress.com/438610-adii-2024-plus-de-recettes-plus-de-fluidite-plus-de-technologie.html)).
-- The Pôle Digital says its agrometeorological dashboard takes crop maps made from satellite imagery with machine learning and deep learning, with use cases in 2024 and 2025 in Tassaout, Sidi Kacem, R'mel and Sebt El Guerdane, and that the geoservices are now integrated in the digital system it operates ([source, 2025](https://poledigital.ma/satellite-et-intelligence-artificielle-pour-le-developpementde-geoservices-agricoles-foncier-cultures-eau/)).
-- Maroc.ma (MAP) reports the Moroccan Medicines and Health Products Agency launched the Tarkhiss platform on 31 March 2026, which includes AI-based analysis tools to process files, starting with cosmetics and body-hygiene products for about 3,500 operators ([source, 2026-03-31](https://maroc.ma/fr/actualites/lancement-de-la-plateforme-tarkhiss-pour-accelerer-la-transformation-digitale-du-secteur-de-la-sante)).
-- Assabah reports that more than 4,000 suspect import declarations were sent for value review by the AI-supported customs system and that the review led to claims for MAD 2 billion in additional duties and taxes ([source, 2026-12-26](https://assabah.ma/973464.html)).
-
-### Tanzania: 5 Mature
-
-Tanzania uses AI in health surveillance, tax stamps and procurement, and the triage and stamp results are reported.
-
-- DHIS2 reports the Ministry of Health's AI triage tool reduced average time to triage for the majority of submitted alerts from 36 hours to almost instantaneous ([source, 2025-03](https://dhis2.org/ai-driven-alert-triage-tanzania/)).
-- Tanzania's Ministry of Health has introduced an AI-based triage tool in its DHIS2 event-based surveillance system, which per DHIS2 cut average time to triage for most alerts from 36 hours to almost instantaneous ([source, 2025-03](https://dhis2.org/ai-driven-alert-triage-tanzania/)).
-- The Tanzania Revenue Authority says an AI system, adopted in November 2023 on its electronic tax stamp platform, notifies it when a stamp code is scanned in different locations, flagging duplicated codes ([source, 2025-05-28](https://dailynews.co.tz/ai-transforms-tras-measures-to-curb-falsified-electronic-stamps/)).
-- The World Bank says NeST, Tanzania's public procurement system run by PPRA since July 2023, uses AI-driven red flags and real-time KPI reporting across the procurement cycle ([source, 2026-05-11](https://www.worldbank.org/en/news/feature/2026/05/11/from-bureaucracy-to-bytes-digitalization-reshaping-tanzania-s-procurement-future-for-economic-growth)).
-
-### Uganda: 5 Mature
-
-Uganda uses AI in tax, TB screening and the courts, and recovered revenue and screening accuracy are reported.
-
-- Musinguzi said URA recovered 200 billion shillings in revenue leakages uncovered through the use of AI in the previous year ([source, 2024](https://ura.go.ug/en/ura-cg-launches-university-ai-and-robotics-laboratory/)).
-- Uganda Revenue Authority Commissioner General John Rujoki Musinguzi said URA used AI to identify tax evasion such as undeclared imports and false VAT claims ([source, 2024](https://ura.go.ug/en/ura-cg-launches-university-ai-and-robotics-laboratory/)).
-- The Uganda Catholic Medical Bureau authors state that Uganda uses AI-assisted chest X-ray screening (CAD4TB) in TB screening, applying a national threshold of 50 to identify presumptive TB cases ([source, 2025-11-24](https://doi.org/10.37432/jieph-confpro6-00043)).
-- The Observer reports that Ugandan judicial officers now use AI-enabled platforms for legal research and case analysis, including a ULII feature that summarises judgments ([source, 2026-03](https://observer.ug/news/judiciary-goes-paperless-rolls-out-ai-systems/)).
 
 ### Cameroon: 4 Operating
 
@@ -154,12 +79,57 @@ Djibouti runs AI for road defects and weather warnings, with road detections cou
 - DPCR says its CorridorVision AI, which detects road defects in vehicle video, is in deployment and calibration and has covered over 844 km on its 642 km corridor network ([source, 2026-01-15](https://dpcr.dj/2026/01/15/corridorvision-ai-ai-powered-road-condition-monitoring-for-djiboutis-trade-corridors/)).
 - The article says the Chinese Meteorological Administration supplied Djibouti an AI early-warning system, put in service in December 2025, and handed over MAZU-Djibouti 2.0 on 17 July 2026 to the authorities, with forecasts at 3 km resolution and a three-day horizon, updated every six hours ([source, 2025-12](https://www.wearetech.africa/fr/fils/actualites/tech/djibouti-deploie-une-nouvelle-version-de-son-systeme-d-alerte-meteo-fonde-sur-l-ia)).
 
+### Egypt: 4 Operating
+
+Egypt runs AI in six sectors, and its court transcription reported over 96% accuracy in 2025; results in other sectors are not known.
+
+- The council's first-half 2026 report lists the launch of a smart judicial assistant among achievements ([source, 2026-06](https://techafricanews.com/2026/09/25/egypt-ai-council-national-ai-strategy-quantum-computing/)).
+- Customs head Ahmed Amoy said Egypt has begun running three smart systems on the Nafeza platform, including automated tariff classification using AI algorithms, automated valuation against past records, and a risk system that scores each shipment before arrival ([source, 2025-11-07](https://www.elwatannews.com/news/details/8169196)).
+- Dr Mohamed Fawzy, adviser to the Minister of Health and Population for radiology, said AI applications are used daily in some hospitals and institutes to diagnose breast, prostate and brain tumours, with expansion to other devices under way ([source, 2025-09-06](https://www.masrtimes.com/587268)).
+- The ICT and Justice ministers launched the remote criminal litigation system at East Alexandria Court, using AI speech-to-text to turn hearings into written minutes ([source, 2025-08-13](https://www.technotime.net/10747)).
+- The ICT Minister said the AI speech-to-text has achieved an accuracy rate exceeding 96% ([source, 2025-08-13](https://www.technotime.net/10747)).
+
+### Ethiopia: 4 Operating
+
+Ethiopia's AI institute said in 2026 that AI is deployed in justice, public administration and health, and the fertiliser advisory's yield gains are reported.
+
+- ENA reports Ethiopian AI Institute director general Worku Gachena saying AI technologies are being widely deployed in the justice sector, government service delivery, public administration and healthcare ([source, 2026-07-25](https://www.ena.et/web/eng/w/eng_9274852)).
+- CGIAR reports that the HaFAS fertilizer advisory system, run by Ethiopia's Ministry of Agriculture and EIAR and using AI and machine learning analytics, gave farm-specific recommendations to 49,000 farmers in 2025 and is being adopted in the national extension system ([source, 2025](https://www.cgiar.org/news-events/news/how-ethiopia-built-national-digital-fertilizer-advisory-system)).
+- IDinsight says HEP Assist, built by Last Mile Health with Ethiopia's Ministry of Health, is launched in five regions and operating, with call agents using an LLM assistant to answer health extension workers' clinical queries ([source, 2025](https://www.idinsight.org/project/building-an-ai-powered-clinical-advisor-to-strengthen-frontline-healthcare-in-ethiopia/)).
+- Addis Fortune reports that the Ministry of Revenues and the Ethiopian Customs Commission unveiled an AI-powered Passenger Risk Management System among eight digital systems on 12 October 2025 ([source, 2025-10-12](https://addisfortune.news/revenue-customs-launch-eight-new-tech-systems)).
+
 ### Gambia: 4 Operating
 
 The Gambia had AI in service in tax audits and university timetabling in 2025 and 2026; no measured results have been found.
 
 - The Gambia Revenue Authority now uses the Rental Tax Compliance System's ML-estimated rental values and compliance risk scores to prioritise property owner records for audit and visit, per the DIAL case study ([source, 2026-05-01](https://dial.global/wp-content/uploads/2026/05/AI-x-DPI-Case-study-The-Gambia.pdf)).
 - The Ministry of Higher Education unveiled the TITA mobile app on 2025-04-24 in Banjul, whose admin panel uses AI to generate institution-wide academic timetables automatically for tertiary institutions ([source, 2025-04-24](https://www.kerrfatou.com/gambias-higher-education-ministry-launches-innovative-tita-mobile-app-to-modernize-tertiary-institutions/)).
+
+### Ghana: 4 Operating
+
+Ghana uses AI in customs, tax and maternal health, and the customs tool's results were reported in 2026.
+
+- The Ministry of Finance said that since its introduction on 11 March 2026 Publican Trade Solution had endorsed clearing of 75.3 percent of customs declarations and flagged 24.7 percent as below accepted global values ([source, 2026-03-30](https://www.graphic.com.gh/business/business-news/freight-forwarders-importers-raise-concern-over-publican-ai-o-system-flags-only-values-lower-than-minimum-global-average-ministry-of-finance.html)).
+- The Ministry of Finance and Ghana Revenue Authority said Publican Trade Solution, an AI-based tool helping customs officers value and classify imports, was fully rolled out at ports of entry on 11 March 2026 beside ICUMS ([source, 2026-03-11](https://www.graphic.com.gh/business/business-news/freight-forwarders-importers-raise-concern-over-publican-ai-o-system-flags-only-values-lower-than-minimum-global-average-ministry-of-finance.html)).
+- GRA Deputy Commissioner Elsie Appau-Klu says the Ghana Revenue Authority is using AI and machine learning to identify anomalies in tax filings, expose suspicious trade activities and trigger targeted audits ([source, 2025-05-22](https://www.ghanaweb.com/GhanaHomePage/business/GRA-doubles-down-on-AI-ML-to-combat-tax-leakages-1984925)).
+- Ghana Health Service and Jacaranda Health launched the AI-powered PROMPTS (Nurse Mary) maternal health platform, which sorts mothers' SMS questions by urgency and refers emergencies to facilities, with over 7,000 mothers enrolled at Greater Accra Regional Hospital ([source, 2026-07-14](https://gna.org.gh/2026/07/ghs-jacaranda-deploy-ai-tool-for-maternal-care/)).
+
+### Kenya: 4 Operating
+
+The health insurer's AI blocked Sh12.7 billion of claims by 2026, and AI serves education, farming and health; no source found says how widely.
+
+- Duale said the digital gatekeeper had flagged, rejected and left unpaid Sh12.7 billion of claims by late February 2026, with 1,188 fraudulent files sent to the DCI, 26 suspects charged and 248 facilities under probe ([source, 2026-02-27](https://www.the-star.co.ke/news/2026-02-27-duale-ai-blocked-sh127bn-fake-claims-at-sha)).
+- Health CS Aden Duale said investigations had uncovered irregular payments of Sh10.6 billion, credited to new safeguards embedded in the SHA system ([source, 2025-12-04](https://www.the-star.co.ke/news/2025-12-04-ai-system-flaws-push-sha-into-chaos-mps)).
+- Tuko reports President Ruto said Kenya uses AI for education-funding means testing, for distributing fertiliser to farmers and for identifying universal health coverage beneficiaries ([source, 2024-09](https://www.tuko.co.ke/business-economy/563190-william-ruto-attempts-woo-tech-giants-invest-kenya-using-ai/)).
+
+### Malawi: 4 Operating
+
+Malawi uses AI in HIV register transcription, tax stamps and crop advice, and the transcription's error rates are reported.
+
+- The preprint reports that ScanForm's error rate fell from 1.6% to 0.4% over 24 months, errors and deviations fell 58%, 99.8% of mandatory data elements were complete and about 94.6% of records were submitted on time ([source, 2025-09](https://www.medrxiv.org/content/10.64898/2026.01.08.26343708v1)).
+- The medRxiv preprint reports that ScanForm, which transcribes handwritten HIV testing register pages with AI, reached 853 of 867 HIV testing facilities (98%) nationwide by September 2024 and captured 9,082,891 testing encounters to September 2025 ([source, 2024-09](https://www.medrxiv.org/content/10.64898/2026.01.08.26343708v1)).
+- The Malawi Revenue Authority's Kalondola digital excise tax stamp platform is supported by analytics and artificial intelligence to detect anomalies and flag risks, as reported by Nation Online on 22 July 2026 ([source, 2026-07-22](https://mwnation.com/digital-tax-stamps-enhance-revenue-compliance-mra/)).
+- Nation Online reports lead farmers have used the AI PlantVillage app since 2023 to photograph crops and get written pest advisories, with data monitored by government experts through an AI observatory at the Department of Agriculture Extension Services and the Dedza district office ([source, 2026-08-06](https://mwnation.com/ai-bridges-extension-gap/)).
 
 ### Mauritania: 4 Operating
 
@@ -168,6 +138,18 @@ Mauritania had AI in service in weather warnings and health insurance by 2026; n
 - The director general of the National Health Insurance Fund (CNAM) said the services launched include an application using artificial intelligence to quickly identify faults, errors and inaccuracies, easing the work of a directorate that handles thousands of files daily ([source, 2025-11-28](https://ami.mr/fr/archives/284154)).
 - PANEOTECH says HydroMet AI, an LSTM and SWAT early warning system, is in production for UNDP Mauritania with the National Meteorological Office and Civil Security, producing graded WARNING or CRITICAL risk scores for floods, droughts, heatwaves and storms in the Senegal River Valley ([source, 2026-02-13](https://paneo.tech/projects/mr-hydromet-ai)).
 - The Office National de la Météorologie and UNDP run an AI-based agrometeorological early warning system whose services already benefit 20 women's cooperatives in Rosso, AMI reports; UNDP's sustainable development unit head says it supports yield estimates, climate risk forecasting and early crop disease diagnosis ([source, 2026-01-14](https://ami.mr/fr/archives/287234)).
+
+### Morocco: 4 Operating
+
+Customs and tax have used AI since 2024, and customs targeting found 34 million dirhams of evasion; results in other sectors are not known.
+
+- Minister Faouzi Lekjaa described AI in use in both customs (clearance and fraud analysis) and tax (chatbots and fraud detection) ([source, 2024-09-02](https://en.hespress.com/90558-moroccan-ministry-of-finance-eyes-ai-to-boost-efficiency.html)).
+- Minister Faouzi Lekjaa said the Administration of Customs and Indirect Taxes uses data analysis and machine learning algorithms for predictive analysis in customs clearance and fraud detection, and is testing a smart system that adapts to evolving fraud patterns ([source, 2024-09-02](https://en.hespress.com/90558-moroccan-ministry-of-finance-eyes-ai-to-boost-efficiency.html)).
+- Morocco's customs administration (ADII) reports that in 2024 its BADR system, described as applied artificial intelligence, processed 1,540 fraud alerts and was enriched by 434 new rules and 199 updates, alongside predictive algorithms for targeting ([source, 2024](https://fr.hespress.com/438610-adii-2024-plus-de-recettes-plus-de-fluidite-plus-de-technologie.html)).
+- The ADII 2024 activity report says algorithm-based targeting detected 34 MDH of evaded duties and taxes (24 MDH in 2023), of which 20 MDH was recovered and 14 MDH levied as fines ([source, 2024](https://fr.hespress.com/438610-adii-2024-plus-de-recettes-plus-de-fluidite-plus-de-technologie.html)).
+- The Pôle Digital says its agrometeorological dashboard takes crop maps made from satellite imagery with machine learning and deep learning, with use cases in 2024 and 2025 in Tassaout, Sidi Kacem, R'mel and Sebt El Guerdane, and that the geoservices are now integrated in the digital system it operates ([source, 2025](https://poledigital.ma/satellite-et-intelligence-artificielle-pour-le-developpementde-geoservices-agricoles-foncier-cultures-eau/)).
+- Maroc.ma (MAP) reports the Moroccan Medicines and Health Products Agency launched the Tarkhiss platform on 31 March 2026, which includes AI-based analysis tools to process files, starting with cosmetics and body-hygiene products for about 3,500 operators ([source, 2026-03-31](https://maroc.ma/fr/actualites/lancement-de-la-plateforme-tarkhiss-pour-accelerer-la-transformation-digitale-du-secteur-de-la-sante)).
+- Assabah reports that more than 4,000 suspect import declarations were sent for value review by the AI-supported customs system and that the review led to claims for MAD 2 billion in additional duties and taxes ([source, 2026-12-26](https://assabah.ma/973464.html)).
 
 ### Nigeria: 4 Operating
 
@@ -190,6 +172,24 @@ South Africa had AI in service in tax and TB screening by 2026, with results rep
 - The Global Fund says the National Department of Health has adopted digital chest X-ray with AI computer-aided detection for TB screening, deployed since 2020 with Global Fund support in 15 movable containers and 23 mobile vans ([source, 2025-11](https://www.theglobalfund.org/media/x1dh0ls4/publication_south-africa-digital-health_casestudy_en.pdf)).
 - SARS says its artificial intelligence fraud-risk detection and verification work in tax refunds is operating, with the report crediting it with preventing the outflow of over R417 billion in impermissible refunds since 2020 ([source, 2025-03](https://www.sars.gov.za/wp-content/uploads/Docs/StratAnnualPerfplans/Strategic-Plan-End-Term-Report-2020-2025.pdf)).
 - Sars says machine-learning models in its compliance operations rank cases by collection probability and flag taxpayers to register or under-declaring income, passing risk signals to case selection ([source, 2026-06-18](https://techcentral.co.za/ai-is-now-hunting-tax-cheats-in-south-africa/282852/)).
+
+### Tanzania: 4 Operating
+
+Tanzania uses AI in health surveillance, tax stamps and procurement, and the triage and stamp results are reported.
+
+- DHIS2 reports the Ministry of Health's AI triage tool reduced average time to triage for the majority of submitted alerts from 36 hours to almost instantaneous ([source, 2025-03](https://dhis2.org/ai-driven-alert-triage-tanzania/)).
+- Tanzania's Ministry of Health has introduced an AI-based triage tool in its DHIS2 event-based surveillance system, which per DHIS2 cut average time to triage for most alerts from 36 hours to almost instantaneous ([source, 2025-03](https://dhis2.org/ai-driven-alert-triage-tanzania/)).
+- The Tanzania Revenue Authority says an AI system, adopted in November 2023 on its electronic tax stamp platform, notifies it when a stamp code is scanned in different locations, flagging duplicated codes ([source, 2025-05-28](https://dailynews.co.tz/ai-transforms-tras-measures-to-curb-falsified-electronic-stamps/)).
+- The World Bank says NeST, Tanzania's public procurement system run by PPRA since July 2023, uses AI-driven red flags and real-time KPI reporting across the procurement cycle ([source, 2026-05-11](https://www.worldbank.org/en/news/feature/2026/05/11/from-bureaucracy-to-bytes-digitalization-reshaping-tanzania-s-procurement-future-for-economic-growth)).
+
+### Uganda: 4 Operating
+
+Uganda uses AI in tax, TB screening and the courts, and recovered revenue and screening accuracy are reported.
+
+- Musinguzi said URA recovered 200 billion shillings in revenue leakages uncovered through the use of AI in the previous year ([source, 2024](https://ura.go.ug/en/ura-cg-launches-university-ai-and-robotics-laboratory/)).
+- Uganda Revenue Authority Commissioner General John Rujoki Musinguzi said URA used AI to identify tax evasion such as undeclared imports and false VAT claims ([source, 2024](https://ura.go.ug/en/ura-cg-launches-university-ai-and-robotics-laboratory/)).
+- The Uganda Catholic Medical Bureau authors state that Uganda uses AI-assisted chest X-ray screening (CAD4TB) in TB screening, applying a national threshold of 50 to identify presumptive TB cases ([source, 2025-11-24](https://doi.org/10.37432/jieph-confpro6-00043)).
+- The Observer reports that Ugandan judicial officers now use AI-enabled platforms for legal research and case analysis, including a ULII feature that summarises judgments ([source, 2026-03](https://observer.ug/news/judiciary-goes-paperless-rolls-out-ai-systems/)).
 
 ### Zimbabwe: 4 Operating
 

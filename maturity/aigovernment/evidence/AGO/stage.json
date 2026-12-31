@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "AGO-004;AGO-006",
-      "gaps": "No source found shows rules or a register for the government's own use of AI.",
+      "gaps": "No source found shows that half or more of ministries have an AI system in service.",
       "note": "Restaged 2026-11-11 on Bill's ruling (message 121): a parliament counts as a government body. INACOM's portal chatbot (AGO-004) and the National Assembly's AI transcription of plenaries (AGO-006) are in service in two bodies, so stage 4.",
       "as_at": "2026-11-11"
     }

@@ -8,4 +8,4 @@
 
 ***Also on file***. [UJ Connect (Uganda-Japan ICT Industry Promotion Project)](<https://techreviewafrica.com/news/7522/uganda-japan-discuss-expanding-ict-cooperation-through-uj-connect>); [Partner-state-owned communications satellite feasibility study](<https://chimpreports.com/east-african-states-open-bank-account-to-fund-joint-communications-satellite-study/>).
 
-***Not found***. Nothing on the four questions.
+***Not found***. No source found shows that half or more of the digital measures the country has agreed in its region are in force there, on the regional body's own count or an independent review.

@@ -10,4 +10,4 @@
 
 ***Also on file***. [Intouch Guinee-Bissau](<https://www.bceao.int/sites/default/files/inline-files/4%20-%20Liste%20Guin%C3%A9e-Bissau_2026.pdf>); [Finances Mobiles Bissau](<https://www.bceao.int/sites/default/files/inline-files/4%20-%20Liste%20Guin%C3%A9e-Bissau_2026.pdf>); [INTOUCH Guinée-Bissau SARL](<https://www.bceao.int/sites/default/files/2025-09/LISTE_DES_ETABLISSEMENTS_DE_PAIEMENT_AGREES_15_septembre_2025.pdf>); [PI-SPI](<https://www.forbesafrica.com/current-affairs/2026/10/07/interoperability-not-truly-free-fintech-experts-on-west-africas-instant-payments-rollout>); [PAPSS](<https://papss.com/wp-content/uploads/2026/06/PAPSS-PAYMENTS-NETWORK-COVERAGE_JUNE2026-5.pdf>).
 
-***Not found***. No source found since October 2023 says the country is live on PAPSS.
+***Not found***. No source found shows that half or more of the licensed payment providers that are not banks connect to the national payment system on the same terms as banks.

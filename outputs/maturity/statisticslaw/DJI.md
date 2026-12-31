@@ -8,4 +8,4 @@
 
 ***Also on file***. [Stratégie Nationale de Développement de la Statistique (adopted by Loi n°123 of 20 July 2011)](<https://www.journalofficiel.dj/texte-juridique/arrete-n2026-041-pr-mefi-portant-approbation-du-projet-de-budget-previsionnel-de-linstitut-de-la-statistique-de-djibouti-instad-pour-lexercice-2026/>).
 
-***Not found***. No source found shows the board or council meeting under the law since 2023. No standard, survey approval or penalty under it has been found.
+***Not found***. No source found shows that the law has been used repeatedly in the past three years by acts that make no rule: four or more dated appointments, meetings, standards, survey approvals or penalties under it, or an official count.

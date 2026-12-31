@@ -10,4 +10,4 @@
 
 ***Also on file***. [unified social registry](<https://english.ahram.org.eg/News/547276.aspx>); [TKP social registry](<https://www.worldbank.org/en/results/2024/05/28/promoting-inclusive-human-capital-development-and-building-resilience-in-egypt-through-cash-transfer-programs>); [Unified National Registry](<https://www.worldbank.org/en/results/2024/05/28/promoting-inclusive-human-capital-development-and-building-resilience-in-egypt-through-cash-transfer-programs>).
 
-***Not found***. No source found since October 2023 says one information system serves several social programmes.
+***Not found***. No source found shows that one information system serves half or more of the country's social programmes.

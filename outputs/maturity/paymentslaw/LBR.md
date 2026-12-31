@@ -8,4 +8,4 @@
 
 ***Also on file***. [Pay Na-Na](<https://www.cbl.org.lr/sites/default/files/documents/MobileMoneyRegulations.pdf>).
 
-***Not found***. No rule requiring mobile money providers and banks to connect to each other or to a switch has been found.
+***Not found***. No source found gives the dates on which the nine fintechs were licensed.

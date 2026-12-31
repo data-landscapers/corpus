@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "use",
-      "stage": "5",
+      "stage": "4",
       "use": "inservice",
       "sectors": "several",
       "usage": "reported",
       "cap": "",
       "flags": "",
       "stage_sources": "TZA-007;TZA-018;TZA-017",
-      "gaps": "",
-      "note": "Tax registration, bank KYC, health insurance and pensions check people against NIDA's system, which had 147 connected institutions in April 2026. Every rung is shown.",
-      "as_at": "2026-11-08"
+      "gaps": "No source found shows that half or more of the ministries, or of the banks, check people against the national ID, and the checks are counted.",
+      "note": "Tax registration, bank KYC, health insurance and pensions check people against NIDA's system, which had 147 connected institutions in April 2026. Every rung is shown. On the stage 5 standard (R210) this is 4: 157 institutions connected to NIDA; no count of ministries or banks among them and no count of their checks.",
+      "as_at": "2026-12-31"
     }
   ]
 }

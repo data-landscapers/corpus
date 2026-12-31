@@ -8,4 +8,4 @@
 
 ***Also on file***. [National register and district registers of citizens (identity cards)](<https://web.archive.org/web/20260809012130/https://botswanalaws.com/consolidated-statutes/principle-legislation/national-registration>). [Omang (National Identity Card)](<https://dailynews.gov.bw/news-detail/92439>). [Electronic Identification System / Digital ID project](<https://dailynews.gov.bw/news-detail/90334>). [Biometric Omang system](<https://dailynews.gov.bw/news-detail/90334>).
 
-***Not found***. Any rule made under the Act since October 2023. Any rule that others must check identity against the register.
+***Not found***. No source found shows that the law has been applied repeatedly in the past three years, four or more cases or an official count, and one case at least recognises an identity issued by another African state.

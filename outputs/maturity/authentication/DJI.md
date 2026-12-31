@@ -10,4 +10,4 @@
 
 ***Also on file***. [carte nationale d'identité biométrique](<https://www.lanation.dj/notre-vision-est-de-faire-de-la-direction-generale-de-la-population-et-de-la-famille-une-administration-entierement-modernisee-interconnectee-et-proche-des-citoyens-abdi-abdillahi-obsie/>); [ID Mobile](<https://www.lanation.dj/notre-vision-est-de-faire-de-la-direction-generale-de-la-population-et-de-la-famille-une-administration-entierement-modernisee-interconnectee-et-proche-des-citoyens-abdi-abdillahi-obsie/>); [système d'interopérabilité (DGPF)](<https://www.lanation.dj/notre-vision-est-de-faire-de-la-direction-generale-de-la-population-et-de-la-famille-une-administration-entierement-modernisee-interconnectee-et-proche-des-citoyens-abdi-abdillahi-obsie/>).
 
-***Not found***. No figure has been found for how many people use the app to prove who they are online.
+***Not found***. No source found shows that half or more of the government's online services check the user through the national authentication service.

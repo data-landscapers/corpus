@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "emis",
-      "stage": "5",
+      "stage": "4",
       "system": "inservice",
       "learners": "individual",
       "linked": "linked",
       "cap": "",
       "flags": "",
       "stage_sources": "UGA-004",
-      "gaps": "",
-      "note": "Reassessed in the rebuild: an April 2026 brief says DHIS2-Ed is linked to the health ministry's eIDSR platform, and every learner holds a LIN (June 2026). Staged on the ladder as worded: an exchange of data with another government system.",
-      "as_at": "2026-11-02"
+      "gaps": "No source found shows that the system holds individual records for 90 per cent or more of the country's school pupils.",
+      "note": "Reassessed in the rebuild: an April 2026 brief says DHIS2-Ed is linked to the health ministry's eIDSR platform, and every learner holds a LIN (June 2026). Staged on the ladder as worded: an exchange of data with another government system. On the stage 5 standard (R210) this is 4: Baseline Education Census 2025: most learners did not possess a Learner Identification Number. EMIS 2025 holds 11.8m primary learners against 9.1m counted present.",
+      "as_at": "2026-12-31"
     }
   ]
 }

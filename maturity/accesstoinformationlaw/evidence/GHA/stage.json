@@ -8,10 +8,10 @@
       "reach": "applied",
       "cap": "",
       "flags": "",
-      "stage_sources": "GHA-003;GHA-005;GHA-001",
-      "gaps": "Nothing on the four questions.",
-      "note": "Counted from the four questions by study-ladder-accesstoinformationlaw.py.",
-      "as_at": "2026-12-07"
+      "stage_sources": "GHA-034;GHA-021;GHA-024;GHA-035",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): The commission resolved 57 of 119 reviews in 2025 and issued 7 determinations, and fined four institutions in February 2026 and the finance ministry in April 2026. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

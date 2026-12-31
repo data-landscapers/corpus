@@ -9,10 +9,10 @@
       "survey": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "TGO-005;TGO-002",
+      "stage_sources": "TGO-001;TGO-002;TGO-005;TGO-010",
       "gaps": "",
-      "note": "Counted from the four questions by study-ladder-censuses.py.",
-      "as_at": "2026-10-25"
+      "note": "Stage 5 standard (R210): November 2022 census, definitive results 2023; EHCVM-2 detailed results presented December 2024. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -10,4 +10,4 @@
 
 ***Also on file***. [Djibouti Ports Community System](<https://www.lanation.dj/intelligence-artificielle-ou-en-est-reellement-djibouti/>); [DPCS Foresight](<https://www.dawan.africa/news/djibouti-unveils-ai-tools-to-modernize-ports-and-logistics>).
 
-***Not found***. AI is found in service in road transport and weather only; no source shows it in a third sector.
+***Not found***. No source found shows that AI tools are in routine use in three or more of the African Union's four core sectors (agriculture, education, health, climate), with a figure for the use in each.

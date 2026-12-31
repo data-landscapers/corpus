@@ -10,4 +10,4 @@
 
 ***Also on file***. [KRA AI-powered risk engines](<https://www.kra.go.ke/news-center/press-release/2329-president-ruto-hails-kra%E2%80%99s-ai-led-reforms,-honours-taxpayers-for-upholding-compliancepresident-ruto-hails-kra%E2%80%99s-ai-led-reforms,-honours-taxpayers-for-upholding-compliance>).
 
-***Not found***. No source found gives rules for how government bodies use or buy AI. None shows a register of the government's AI systems.
+***Not found***. No source found shows that half or more of ministries have an AI system in service.

@@ -72,7 +72,7 @@ status: CC's proposal, run on Bill's word of 2026-10-11; staged, written and on 
 | 2 Preparing | `announced`, `drafting`, `tabled` or `passed` | Any | Any |
 | 3 Establishing | `enacted`, `transition` or `in-force` | Any | Any |
 | 4 Operating | `in-force` | Any | `applied` or `reported`, dated within three years |
-| 5 Mature | `in-force` | Any | `reported`, for a year ending within two years |
+| 5 Mature | The law has been applied repeatedly in the past two years: four or more dated decisions, sanctions or judgments, or an official count of them. *(R210)* |
 
 **A noted class never places a country.** A country holding sectoral or constitutional provisions and no general law or bill is unplaced and flagged *sectoral only*, unless a dated source states the absence.
 

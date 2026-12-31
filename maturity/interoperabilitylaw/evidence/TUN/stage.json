@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "4",
+      "stage": "5",
       "standing": "in-force",
       "duty": "required",
       "cap": "",
       "flags": "",
-      "stage_sources": "TUN-002;TUN-006;TUN-004",
-      "gaps": "No regulation, decree or order made under it, and no public body named as exchanging data because it requires them to, dated in the last three years, is held.",
-      "note": "Counted from the four questions by study-ladder-interoperabilitylaw.py.",
-      "as_at": "2026-10-17"
+      "stage_sources": "TUN-008;TUN-009;TUN-002",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): The national operator counts 362,820,963 exchanges in the last year across 160 services and 40 bodies, exchanges the 2020 decree requires of public bodies. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

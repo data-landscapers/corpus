@@ -64,9 +64,9 @@
     "A national addressing policy is adopted, or street naming, numbering or digital addressing is under way in some cities.",
     "An address register or digital addressing system is in service.",
     "The addressing system covers the whole country, rural areas included.",
-    "The post, emergency services, utilities or other registers use the address system."
+    "Half or more of the country's households or buildings have an address in the system, and the post, emergency services or utilities use it."
    ],
-   "criteria_of": "1790fcff0c80"
+   "criteria_of": "0acf0208282f"
   }
  ],
  "classes": [
@@ -122,7 +122,7 @@
   "counter": "first",
   "sub": "address",
   "gaps": {
-   "4": "No source found since October 2023 says other services use the address system.",
+   "4": "No source found shows that half or more of the country's households or buildings have an address in the system, and the post, emergency services or utilities use it.",
    "3": "No source found since October 2023 says the addressing system covers the whole country.",
    "2": "No source found since October 2023 says: is an address register or digital addressing system in service.",
    "1": "No source found since October 2023 says: is an addressing system under way.",

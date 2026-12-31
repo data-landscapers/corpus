@@ -8,4 +8,4 @@
 
 ***Also on file***. [ONATEL metropolitan network (MAN)](<https://web.archive.org/web/20251017131354/https://arct.gov.bi/wp-content/uploads/2025/08/RAPPORT-DES-INDICATEURS-DU-SECTEUR-DES-TIC-EDITION-2024-VALIDE-ET-PUBLIE-1.pdf>).
 
-***Not found***. No source found says other operators buy capacity on the backbone. None says it runs on open-access or wholesale terms.
+***Not found***. No source found shows that the backbone reaches every province or region, and half or more of the licensed operators buy capacity on it.

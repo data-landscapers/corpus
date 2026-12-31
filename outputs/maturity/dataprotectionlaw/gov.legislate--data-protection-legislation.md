@@ -1,6 +1,6 @@
 # Data protection legislation: general law
 
-*As at 2026-10-30.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -14,7 +14,7 @@ The norm is the African Union's Malabo Convention: Article 8(1) commits each par
 | 2 Preparing | `announced`, `drafting`, `tabled` or `passed` | Any | Any |
 | 3 Establishing | `enacted`, `transition` or `in-force` | Any | Any |
 | 4 Operating | `in-force` | Any | `applied` or `reported`, dated within three years |
-| 5 Mature | `in-force` | Any | `reported`, for a year ending within two years |
+| 5 Mature | The law has been applied repeatedly in the past two years: four or more dated decisions, sanctions or judgments, or an official count of them. *(R210)* |
 
 ## Countries by stage
 
@@ -32,17 +32,97 @@ The norm is the African Union's Malabo Convention: Article 8(1) commits each par
 
 ### Angola: 5 Mature
 
-Angola's 2011 data protection law has regulations and its agency counts fines: three in 2025, six by August 2026; no source found dates the revision.
+Angola's 2011 data protection law is in force, and its agency's register lists three fines in 2025 and six in 2026.
 
 *Under revision; Advancing.*
 
-- The APD's 19 July 2024 notice fines two organisations for violating the personal data protection rules of Law 22/11 of 17 June, showing the law in force ([source, 2024-07-19](https://www.rapdp.org/en/node/215)).
-- The APD's Board sanctioned a controller under the Lei de Protecção de Dados Pessoais by Deliberação n.º 006/2026 of 10 August 2026, applying the law's articles 30 and 31 ([source, 2026-08-10](https://sapo.pt/artigo/agencia-de-proteccao-de-dados-de-angola-multa-hotel-diamante-em-115-mil-dolares-6a857707bf642b2fcc16d93b)).
-- Decreto Presidencial n.º 60/21 of 10 March 2021 approves the Regulamento das Taxas a Cobrar pela APD, made under the legislation on personal data protection, setting fees for registering files and authorising personal data processing, with 60% of receipts to the APD and 40% to the Treasury single account ([source, 2021-03-10](https://lex.ao/docs/presidente-da-republica/2021/decreto-presidencial-n-o-60-21-de-10-de-marco/)).
-- PTI, citing the authority's map of infringement cases, says the authority imposed three fines totalling USD 250,000 in 2025 and five totalling USD 600,000 in 2024 ([source, 2025](https://pti.ao/apd-ja-aplicou-mais-de-1-milhao-de-dolares-em-multas-este-ano/)).
-- The APD's Conselho de Administração took the sanction decision of 10 August 2026, so the authority was acting ([source, 2026-08-10](https://sapo.pt/artigo/agencia-de-proteccao-de-dados-de-angola-multa-hotel-diamante-em-115-mil-dolares-6a857707bf642b2fcc16d93b)).
+- The APD's register lists 15 fines under Lei 22/11 for the years 2022 to 2026 (2022: 1, 2023: 1, 2024: 4, 2025: 3, 2026: 6), from US$75,000 to US$525,000 each, with year only and no day given ([source, 2026](https://apd.ao/ao/gca/index.php?id=218&preview=1)).
+- The authority fined Empresa Publica de Aguas de Luanda the equivalent of USD 150,000 on 14 July 2026 for breaching data protection duties ([source, 2026-07-14](https://www.expansao.co.ao/empresas/detalhe/agencia-de-proteccao-de-dados-ja-aplicou-multas-de-25-milhoes-usd-desde-2022-73575.html)).
+- Angola's Agência de Protecção de Dados fined Lizíria, Lda. (owner of Hotel Diamante) the kwanza equivalent of USD 115,000 under Deliberação n.º 006/2026 of 10 August 2026 for breaching articles 30 and 31 of the Lei de Protecção de Dados Pessoais ([source, 2026-08-10](https://sapo.pt/artigo/agencia-de-proteccao-de-dados-de-angola-multa-hotel-diamante-em-115-mil-dolares-6a857707bf642b2fcc16d93b)).
+- PTI, citing the authority's map of infringement cases, reports that the APD had fined six entities since the start of 2026, a total of USD 1.107 million in kwanza equivalent ([source, 2026-08-17](https://pti.ao/apd-ja-aplicou-mais-de-1-milhao-de-dolares-em-multas-este-ano/)).
+- Valor Económico reported on 26 June 2026 that the APD fined Crescer Tech about USD 505,000 (c. 549 million kwanzas) for no notification or prior authorisation and an unauthorised international transfer to foreign cloud servers, and Fast Digital Center USD 112,000 (c. 110 million kwanzas) for inadequate security measures and no notification; deliberation dates are not given, so the publication date is used ([source, 2026-06-26](https://valoreconomico.co.ao/artigo/apd-aplica-multas-milionarias-a-empresas-por-armazenarem-informacoes-pessoais-sem-autorizacao)).
 
-### Benin: 5 Mature
+### Eswatini: 5 Mature
+
+Eswatini has a Data Protection Act of 2022, and its authority issued four enforcement notices in the year to 31 March 2026.
+
+- ESCCOM's annual report says the Eswatini Data Protection Authority issued four enforcement notices in the year to 31 March 2026, and received seven complaints from individuals and 20 data breach notifications ([source, 2026-03-31](https://esccom.org.sz/wp-content/uploads/2026/10/ESCCOM-Annual-Report-2026_Final_30.10.2026-Compressed.pdf)).
+- The authority imposed a warning on the Royal Science Technology Park for breaching sections 14 and 17 of the Act after an email disclosed three data subjects' personal data to seven people ([source, 2025-03](https://edpa.org.sz/assets/documents/RSTP%20ENFORCEMENT.pdf)).
+
+### Gabon: 5 Mature
+
+Gabon's 2023 data protection law is in force and its authority reported 12 sanctions in 2025.
+
+- Gabonreview reports the APDPVP president's 2025 tally of 12 administrative and pecuniary sanctions on non-compliant controllers, alongside 178 conformity declarations and 16 opinions on draft government texts ([source, 2025](https://www.gabonreview.com/journee-mondiale-de-la-protection-des-donnees-le-gabon-affirme-sa-strategie-face-aux-defis-du-numerique/)).
+- ACTPOL says Gabon's Law No. 025/2023 of 12 July 2023 created the APDPVP, whose president in December 2025 demanded the immediate suspension of a data-sharing operation between the national social security fund, the national health insurance fund and the national digital infrastructure agency launched without referral to it ([source, 2025-12-10](https://www.actpol.org/research/central-africa-laws-before-regulators-cameroon)).
+
+### Kenya: 5 Mature
+
+Kenya's 2019 Data Protection Act is in force, and its commissioner had issued 357 determinations by January 2026.
+
+*Advancing.*
+
+- Data Commissioner Immaculate Kassait said the ODPC had issued 357 determinations, 134 enforcement notices and 20 penalty notices on complaints; Capital FM also reports 184 compensation orders since the 2019 Act and 9,061 complaints received ([source, 2026-01-26](https://capitalfm.africa/odpc-issues-184-compensation-orders-to-data-protection-complainants/)).
+- The Office of the Data Protection Commissioner's register of 2025 determinations lists more than 100 distinct complaint numbers with their parties, among them complaints against Wananchi Group (Zuku) and Platinum Credit; the captured page gives no decision dates, outcomes or total ([source, 2025](https://www.odpc.go.ke/2025-determinations/)).
+- In a determination of 5 January 2026 the Data Protection Commissioner ordered Brainstorm Insurance Brokers to pay three people a combined Sh1,012,500 for using their identities without authorisation, with an enforcement notice ([source, 2026-01-05](https://nation.africa/kenya/life-and-style/the-data-privacy-violations-that-cost-firms-millions-in-2026--11264350)).
+- The ODPC ordered Platinum Credit Limited to pay KES 400,000 and issued an enforcement notice under the Data Protection Act, 2019 ([source, 2025-12-04](https://capitalfm.africa/odpc-platinum-credit-fined-400k-unlawful-data-use/)).
+
+### Mauritius: 5 Mature
+
+Mauritius has the Data Protection Act 2017, and its office's register lists 24 complaint decisions dated in 2025.
+
+*Under revision; Advancing.*
+
+- The Data Protection Office's register of complaint decisions, counted here, lists 24 decisions dated in 2025, from 13 January to 3 November 2025 ([source, 2025](https://dataprotection.govmu.org/Pages/Decisions/Decisions-on-Complaints.aspx)).
+- The Data Protection Office's annual report says it received 244 new complaints from January to December 2025 and closed 39 complaints in 2025 ([source, 2025](https://dataprotection.govmu.org/Documents/2026/2699-26-AR.pdf)).
+
+### Nigeria: 5 Mature
+
+Nigeria's 2023 Data Protection Act is in force, applied through a fine on Multichoice in 2025 and court judgments in July 2026.
+
+*Under revision; Advancing; Regressing.*
+
+- The NDPC fined Multichoice Nigeria N766,242,500 for violating the NDP Act after an investigation begun in Q2 2024 into subscriber privacy and cross-border transfers ([source, 2025-07-06](https://www.rapdp.org/index.php/en/node/222)).
+- Premium Times reports the Commission fined Meta $32.8 million under the Act on 18 February 2025, for unauthorised data transfers abroad, unsolicited advertising and an unfiled audit ([source, 2025-02-18](https://www.premiumtimesng.com/news/headlines/832580-32-8-million-fine-dispute-meta-settles-with-nigerian-govt-out-of-court.html)).
+- On 29 July 2026 the FCT High Court (suit CVI2190/25) ordered Stanbic IBTC Bank to pay N15 million in general damages and N500,000 costs to two former customers, to erase data it is not legally required to retain, and granted a perpetual injunction against further processing, finding violation of the Act, Section 37 of the Constitution and the Federal Competition and Consumer Protection Act, 2018 ([source, 2026-07-29](https://saharareporters.com/2026/08/01/court-slams-stanbicibtc-over-data-privacy-breach-awards-ex-customers-n15million-orders)).
+- The Federal High Court dismissed a challenge by Emmanuel Harunna seeking a declaration that PoS agents are not Data Controllers or Processors of Major Importance and an injunction against their registration, upholding the NDPC's registration power; the judgment date is not given and the article is dated 29 July 2026 ([source, 2026-07-29](https://leadership.ng/court-strengthens-ndpc-oversight-of-pos-agents-banks-telcos-data-controllers/)).
+- The Imo State High Court on 21 July 2026 dismissed a $25 million fundamental-rights suit against Meta that alleged breaches of the Nigeria Data Protection Act 2023, for failure of proof once the NDPC order was set aside, and held that personal data falls within the Section 37 constitutional right to privacy ([source, 2026-07-21](https://www.premiumtimesng.com/news/top-news/913097-court-dismisses-25-million-privacy-suit-against-meta-in-imo.html)).
+
+### Senegal: 5 Mature
+
+Senegal's 2008 data protection law is in force, and its authority rejected four files that did not meet it in July to September 2026.
+
+*Under revision; Advancing.*
+
+- The CDP's third-quarter 2026 report says its plenary session rejected four files whose declared processing did not meet Law 2008-12, among them a facial-recognition video-surveillance system of Sénégal Auchan Store ([source, 2026-09](https://sppsyrftszniuaicadvk.supabase.co/storage/v1/object/public/public_docs/avis-trimestriels/avis-trimestriel-1795183821285.pdf)).
+- The CDP published its quarterly opinion for April-June 2026: 195 files handled (154 declarations, 41 authorisation requests), 153 declaration receipts and 39 authorisations issued, 2 decisions deferred, 1 processing rejected, 2 controllers heard, and 8 complaints and 1 report received and handled ([source, 2026-06](https://www.seneweb.com/fr/news/Societe/donnees-personnelles-plus-de-190-dossiers-traites-par-la-cdp-entre-avril-et-juin_n_503047.html)).
+- In its fourth-quarter 2025 report the CDP deferred three video-surveillance files, naming Hotel Novotel Dakar, Clinique Dabia and Senediis Sarl, and set corrective requirements for each ([source, 2025](https://www.dakaractu.com/Collecte-et-traitement-des-donnees-personnelles-la-CDP-publie-son-rapport-du-4%E1%B5%89-trimestre-2025_a269095.html?print=1)).
+
+### South Africa: 5 Mature
+
+South Africa's Protection of Personal Information Act, 2013 has been in force since 2021 and is applied; no source found reports the planned amendment's text.
+
+*Under revision; Advancing.*
+
+- The Information Regulator says it issued POPIA enforcement notices on 30 November 2026 to Shoprite Checkers, SASSA and Parliament, finding failures to secure personal information ([source, 2026-11-30](https://inforegulator.org.za/wp-content/uploads/2026/12/MEDIA-STATEMENT-ENFORCEMENT-NOTICES-AGAINST-SHOPRITE-SASSA-PARLIAMENT.pdf)).
+- The Information Regulator fined Central Johannesburg TVET College R500,000 for non-compliance with its 22 May 2026 POPIA enforcement notice and First National Bank R1 million for a section 105 offence over section 19 security safeguards ([source, 2026-10-26](https://inforegulator.org.za/wp-content/uploads/2026/10/MEDIA-STATEMENT-REGULATOR-FINES-CJC-AND-FNB-FOR-POPIA-CONTRAVENTION.pdf)).
+- An enforcement notice dated 22 May 2026 found Central Johannesburg TVET College had contravened POPIA and directed corrective actions ([source, 2026-05-22](https://www.inforegulator.org.za/wp-content/uploads/2026/06/MEDIA-STATEMENT-INFORMATION-REGULATOR-ISSUES-ENFORCEMENT-NOTICES-FOR-THE-CONTRAVENTIONS-OF-POPIA-AND-PAIA-BY-PUBLIC-AND-PRIVATE-BODIES.pdf)).
+- The Regulator issued the South African Bureau of Standards an enforcement notice the week before 31 August 2026 over its 2024 ransomware attack, finding POPIA conditions for lawful processing violated and giving it 90 days to revise policies, run impact assessments and implement security measures ([source, 2026-08](https://www.itweb.co.za/article/inforeg-concerned-by-alarming-rate-of-data-breaches/rxP3jqBE2ZLMA2ye)).
+- ITWeb reports the Information Regulator issued First National Bank an infringement notice and a R1 million fine under POPIA after 88 home loan applicants' data was exposed to 696 unauthorised individuals ([source, 2026-10-26](https://www.itweb.co.za/article/fnb-issued-with-r1m-fine-for-popia-violation/O2rQGqAEWwBqd1ea)).
+
+### Uganda: 5 Mature
+
+Uganda's Data Protection and Privacy Act is in force, applied in 2025 and 2026 through rulings on Google and WhatsApp and two convictions.
+
+*Advancing.*
+
+- The Personal Data Protection Office decided complaint no. 08/11/24/6683 (Ssekamwa Frank and 3 others v Google LLC) on 18 July 2025, finding Google LLC a data controller and collector in breach of the Act's registration duty (section 29) and cross-border transfer duty (section 19), and ordering it to register and to document its transfer compliance within 30 days ([source, 2025-07-18](https://pdpo.go.ug/media/2025/07/Ssekamwa-Frank-3-Ors-vs-Google-LLC-PDPO-Decision-18th-July-2024.pdf)).
+- The PDPO's decision of 20 February 2026 partly upheld a complaint against WhatsApp LLC and Meta Platforms, Inc. and ordered, within 90 days, a revised Uganda privacy policy, separation of core and ancillary processing with opt-in, a Regulation 30 adequacy assessment, an intra-group DPIA and a legitimate-interests assessment ([source, 2026-02-20](https://adlegalug.com/wp-content/uploads/2026/02/PDPO-Decision-in-Ad-legal-International-Ltd-v-WhatsApp-LLC-Meta-Platforms-Inc.pdf)).
+- On 3 December 2025 the finance manager of Vuka Africa Ltd pleaded guilty before Grade One Magistrate Geoffrey Akena to failing to register with the PDPO and was fined five currency points (sh100,000) or two months' imprisonment ([source, 2025-12-03](https://www.newvision.co.ug/category/news/kampala-data-collection-company-prosecuted-ov-NV_224311_032026)).
+- A Makindye court convicted Ronald Mugulusi of Nano Loans Microfinance, operator of the Quickloan app, for failing to register with the PDPO and fined him Shs300,000, after a guilty plea on 10 July 2025 ([source, 2025-07](https://www.monitor.co.ug/uganda/business/technology/uganda-s-data-protection-law-takes-effect-first-ever-conviction-5129964)).
+- The PDPO decided Complaint PDPO 061/2024 against Chipper Technologies Uganda Limited on 12 March 2025, finding no infringement but directing it to amend its privacy notice to require explicit consent beyond regulatory compliance ([source, 2025-03-12](https://pdpo.go.ug/media/2025/08/Complaint-Against-Chipper-Technologies-U-Ltd-1.pdf)).
+
+### Benin: 4 Operating
 
 Benin's data protection law is in its 2018 digital code and was applied in 2025; no source found says how many regulations are in force.
 
@@ -52,92 +132,6 @@ Benin's data protection law is in its 2018 digital code and was applied in 2025;
 - The APDP's published 2025 report, as relayed by La Nation, gives 907 files examined and 793 validated (606 authorisations, 187 declarations), 782 cases handled by its control and litigation service, 64 inspection missions, 20 complaints treated and 75 compliance certificates issued ([source, 2025](https://www.lanation.bj/numerique/protection-des-donnees-personnelles-en-2025-au-benin-lapdp-dresse-un-bilan-sous-le-signe-de-la-conformite)).
 - The decree of 16 February 2022 is taken under the code du numérique, law n° 2017-20 of 20 April 2018 as amended by law n° 2020-35 of 6 January 2021, which it cites as its legal basis and applies to the processing it authorises ([source, 2022-02-16](https://sgg.gouv.bj/doc/decret-2022-107/)).
 - Seventeen officers of Benin's data protection authority (APDP) were sworn in before the Court of First Instance of Cotonou on 14 September 2026 under Article 468(2) of the Digital Code, on the instruction of the APDP president ([source, 2026-09-14](https://techreviewafrica.com/news/7230/17-apdp-benin-officers-sworn-in-to-strengthen-commitment-to-personal-data-protection)).
-
-### Gabon: 5 Mature
-
-Gabon's 2023 data protection law is in force and its authority reported 12 sanctions in 2025.
-
-- The APDPVP plenary, by deliberation n°073 of 25 April 2024 on a complaint of 27 November 2023, imposed a pecuniary sanction of 90,000,000 FCFA on Citibank Gabon S.A. for diverting employee data from its declared purpose and processing ethnic-origin data, with a two-month formal notice ([source, 2024-04-25](https://www.apdpvp.ga/wp-content/uploads/2024/11/SANCTION-CITIBANK-25-AVRIL-2024.pdf)).
-- The deliberation applies loi n°025/2023 of 12 July 2023, amending loi n°001/2011 on personal data protection, as law in force, citing its articles 43, 75, 203 and 204 ([source, 2024-04-25](https://www.apdpvp.ga/wp-content/uploads/2024/11/SANCTION-CITIBANK-25-AVRIL-2024.pdf)).
-- The APDPVP sat in plenary on 25 April 2024 with a named president, vice-president and six other permanent commissioners, appointed by a Council of Ministers decision of 12 July 2023 and with a bureau elected on 6 September 2023 ([source, 2024-04-25](https://www.apdpvp.ga/wp-content/uploads/2024/11/SANCTION-CITIBANK-25-AVRIL-2024.pdf)).
-- Gabonreview reports the APDPVP president's 2025 tally of 12 administrative and pecuniary sanctions on non-compliant controllers, alongside 178 conformity declarations and 16 opinions on draft government texts ([source, 2025](https://www.gabonreview.com/journee-mondiale-de-la-protection-des-donnees-le-gabon-affirme-sa-strategie-face-aux-defis-du-numerique/)).
-
-### Kenya: 5 Mature
-
-Kenya's 2019 Data Protection Act is in force and its commissioner issued 51 determinations in 2024; no later yearly count is known.
-
-*Advancing.*
-
-- TechTrendsKE reports organisations in Kenya face growing compliance demands under the Data Protection Act, 2019, which requires those handling personal data to put safeguards in place ([source, 2026-10-15](https://techtrendske.co.ke/2026/10/15/dama-kenya-launch-train-10000-data-professionals/)).
-- TechTrends KE describes the Data Protection Act, 2019 as the framework under which the ODPC regulates the processing of personal information, without giving a commencement date; dated by the article's published date ([source, 2026-09-30](https://techtrendske.co.ke/2026/09/30/kenya-data-protection-commissioner-shortlist/)).
-- The Star reports the Data Protection (Registration of Data Controllers and Data Processors) Regulations, 2021 are in force under the Act, setting 24-month registration certificates and making processing on an expired certificate an offence ([source, 2026-08-28](https://www.the-star.co.ke/news/2026-08-28-odpc-gives-data-handlers-14-days-to-renew-expired-certificates)).
-- Cadmus Cyber Solutions states that, as at September 2024, the ODPC had fined at least nine businesses a total of KES 26,275,000 under the Data Protection Act and Regulations, including Oppo Kenya (2022, KES 5m) and SBM Bank (2024, KES 450,000) ([source, 2024-09](https://www.cadmuscyber.com/public/insight/kenyan-businesses-fined-over-kes-26-million-for-data-privacy-violations)).
-- Amnesty Kenya says in February 2026 the ODPC ordered St Luke's Orthopaedic Hospital to compensate patients and ordered an events company to pay KES 300,000 for using a woman's photograph without consent ([source, 2026-02](https://www.amnestykenya.org/kenyas-digital-rights-journey-half-year-scorecard/)).
-- TechTrendsKE reports an April 2025 analysis counting 51 ODPC determinations in 2024 ([source, 2024](https://techtrendske.co.ke/2026/11/13/kenya-data-protection-law-ai-regulation/)).
-- The ODPC bulletin states that as of March 2025 the Office had received 7,128 complaints and resolved 97 percent, issued 215 determinations, imposed penalties on 10 entities, issued 103 compensations and settled 39 other cases through ADR (a cumulative count, no single year stated) ([source, 2025-03](https://www.odpc.go.ke/wp-content/uploads/2025/04/ODPC-Data-Bulletin-12th-Edition.pdf)).
-- TechTrends KE reports the Office of the Data Protection Commissioner was established under the Data Protection Act, 2019, with inaugural commissioner Immaculate Kassait in office since 2020 and a Senior Deputy Data Commissioner serving; the Public Service Commission shortlisted 13 of 152 applicants to succeed her ([source, 2026-09-30](https://techtrendske.co.ke/2026/09/30/kenya-data-protection-commissioner-shortlist/)).
-- The ODPC established under the Data Protection Act 2019 is operating, with Kassait as outgoing commissioner and a successor nominated on 10 November 2026 ([source, 2026-11-10](https://techtrendske.co.ke/2026/11/13/kenya-data-protection-law-ai-regulation/)).
-
-### Mali: 5 Mature
-
-Mali has a 2013 data protection law, applied by its authority with fines and complaints handled in 2025; no source found gives its commencement date.
-
-*Advancing.*
-
-- The APDP president, opening the authority's second ordinary session on 2026-08-03, cited Law no. 2013-015 of 21 May 2013 (as amended) as the basis for the authority's sanctions ([source, 2026-08-03](https://orbiteinfo.com/mali-lapdp-ouvre-sa-2e-session-2026-avec-1-000-dossiers-au-programme/)).
-- Decree no. 2024-0300/PT-RM of 14 May 2024 sets the fees payable to the APDP: 100,000 F CFA per declaration and 200,000 per authorisation for legal persons, 25,000 and 50,000 for individuals, and 2,000,000 for certification and 10,000,000 for approval of certification bodies; non-profit public services are exempt ([source, 2024-05-14](https://sgg-mali.ml/JO/2024/mali-jo-2024-11.pdf)).
-- Sahel Tribune, summarising the APDP 2025 annual report, says the authority issued about 1,000 formal notices (989 controllers), fines totalling 22 million FCFA (up to 7 million each), and received 51 complaints of which 28 were handled and four referred to the cybercrime prosecutor, for January-December 2025 ([source, 2025](https://saheltribune.com/donnees-personnelles-lalerte-du-regulateur-malien/)).
-- The APDP held its second ordinary session on 2026-08-03 under president Pr Mamoudou Samassekou with all commissioners present ([source, 2026-08-03](https://orbiteinfo.com/mali-lapdp-ouvre-sa-2e-session-2026-avec-1-000-dossiers-au-programme/)).
-
-### Mauritius: 5 Mature
-
-Mauritius has the Data Protection Act 2017, and its office reported complaints closed and transfers decided in 2024; no source found reports figures for 2025.
-
-*Under revision; Advancing.*
-
-- Commissioner Madhub says Mauritius adopted a new data protection regime in 2017, after a first law in 2004 partly implemented in 2009, and describes it as the country's current law ([source, 2026-05-27](https://www.biometricupdate.com/202605/theres-no-digital-id-without-data-protection-mauritius-privacy-chief)).
-- The Data Protection Office reports on its enforcement in 2024 of the Data Protection Act 2017, citing its sections on complaints, transfers, registration, certification and appeals; the report is dated 2024 by year only ([source, 2024](https://dataprotection.govmu.org/AnnualReports/265-26-DPO%20AR%202024-SOFT%20COPY.pdf)).
-- Registration of controllers and processors is carried out under the Data Protection (Fees) Regulations 2020; the report says registrations since 01 August 2020 reached 21,219 controllers and 1,157 processors by 31 December 2024 ([source, 2020](https://dataprotection.govmu.org/AnnualReports/265-26-DPO%20AR%202024-SOFT%20COPY.pdf)).
-- The Data Protection Office reports for January to December 2024: 179 new complaints (158 on CCTV), 39 complaints closed, 105 personal data breaches notified, 112 cross-border transfers authorised and 12 rejected under section 36, 10 impact assessments received, and four compliance inspections ([source, 2024](https://dataprotection.govmu.org/AnnualReports/265-26-DPO%20AR%202024-SOFT%20COPY.pdf)).
-
-### Morocco: 5 Mature
-
-Morocco's 2009 data protection law is in force and courts decided 80 criminal data protection cases in 2024.
-
-*Under revision; Advancing.*
-
-- WalawPress reports the CNDP communiqué of 2026-08-28 restating obligations under Law 09-08 'en vigueur', including prior notification (article 12) and explicit consent for political-opinion data (article 21) ([source, 2026-08](https://fr.walaw.press/country/cirdi/QWSP/articles/legislatives_2026_la_cndp_encadre_l_usage_des_donnees_personnelles_et_de_l_ia_pendant_la_campagne/GPFLSXGWQQFM)).
-- Maroc.ma/MAP reports the CNDP calling on parties to comply with Law 09-08 'dispositions légales en vigueur', citing articles 3, 10, 12, 15, 18, 21, 23, 25, 43 and 44 ([source, 2026-08-29](https://maroc.ma/fr/actualites/elections-legislatives-la-cndp-fixe-les-imperatifs-respecter-dans-le-traitement-des-donnees-caractere)).
-- The Supreme Council of the Judicial Power said courts handled 153 personal data cases in 2024, 109 of them in criminal courts with 80 decided ([source, 2024](https://madar21.com/315419.html)).
-- The Nador first instance court convicted a person in 2024 for placing a complainant's photo and name on a student group statement without consent ([source, 2024](https://madar21.com/315419.html)).
-- The CNDP issued a communiqué dated 2026-08-28 to political parties and voters on their duties under Law 09-08 for the 23 September 2026 legislative elections, and opened a 3020 information line ([source, 2026-08-28](https://fr.walaw.press/country/cirdi/QWSP/articles/legislatives_2026_la_cndp_encadre_l_usage_des_donnees_personnelles_et_de_l_ia_pendant_la_campagne/GPFLSXGWQQFM)).
-- Upsilon Consulting cites articles 28 and 48 of decree no. 2-09-165 as setting the CNDP's two-month authorisation procedure for transfers under Law 09-08 ([source, 2026-04-03](https://www.upsilon-consulting.com/transfert-international-donnees-personnelles-maroc/)).
-
-### Senegal: 5 Mature
-
-Senegal's 2008 data protection law is in force and its authority publishes quarterly counts of decisions, most recently July to September 2026.
-
-*Under revision; Advancing.*
-
-- The CDP issued receipts, authorisations and a rejection under law 2008-12 in April-June 2026, so the law is applied and in force ([source, 2026-06](https://www.seneweb.com/fr/news/Societe/donnees-personnelles-plus-de-190-dossiers-traites-par-la-cdp-entre-avril-et-juin_n_503047.html)).
-- The CDP reported 214 files treated from July to September 2026, 139 declarations and 75 authorisation requests, plus 13 complaints examined and five inspection missions finding shortcomings ([source, 2026-09](https://aps.sn/la-cdp-mise-sur-la-formation-et-la-sensibilisation-pour-promouvoir-la-protection-des-donnees-personnelles/)).
-- The CDP published its quarterly opinion for April-June 2026: 195 files handled (154 declarations, 41 authorisation requests), 153 declaration receipts and 39 authorisations issued, 2 decisions deferred, 1 processing rejected, 2 controllers heard, and 8 complaints and 1 report received and handled ([source, 2026-06](https://www.seneweb.com/fr/news/Societe/donnees-personnelles-plus-de-190-dossiers-traites-par-la-cdp-entre-avril-et-juin_n_503047.html)).
-- The CDP, created by law 2008-12, is described as the acting independent administrative authority, holding two plenary sessions in April-June 2026 and issuing decisions ([source, 2026-06](https://www.seneweb.com/fr/news/Societe/donnees-personnelles-plus-de-190-dossiers-traites-par-la-cdp-entre-avril-et-juin_n_503047.html)).
-
-### South Africa: 5 Mature
-
-South Africa's Protection of Personal Information Act, 2013 has been in force since 2021 and is applied; no source found reports the planned amendment's text.
-
-*Under revision; Advancing.*
-
-- ITWeb reports that the Regulator's enforcement powers came into force on 1 July 2021 after a year-long compliance grace period, and that POPIA provides fines up to R10 million and up to 10 years' imprisonment ([source, 2021-07-01](https://www.itweb.co.za/article/popia-grace-period-limits-regulators-fines/P3gQ2qGAlAk7nRD1)).
-- The Information Regulator's Enforcement Committee applied POPIA sections 8, 15, 19 and 22 to a responsible party in a notice published on 20 May 2026 ([source, 2026-05-20](https://www.mondaq.com/southafrica/data-protection/1796688/information-regulators-first-enforcement-notice-for-2026)).
-- The Information Regulator, through its Enforcement Committee, issued the POPIA enforcement notice of 20 May 2026 and runs an eServices Portal on which information officers are registered ([source, 2026-05-20](https://www.mondaq.com/southafrica/data-protection/1796688/information-regulators-first-enforcement-notice-for-2026)).
-- Regulations relating to the Processing of Data Subjects' Health Information by Certain Responsible Parties, 2026, made under section 112(2)(c) of POPIA, were published in Government Gazette 54268 on 6 March 2026 and commence on publication ([source, 2026-03-06](https://www.gov.za/sites/default/files/gcis_document/202603/54268gon7198.pdf)).
-- The Information Regulator's annual report for the year ended 31 March 2025 states it is an independent body established under section 39 of POPIA, with a chairperson and members who held 4 ordinary and 40 special meetings in 2024/25 ([source, 2025-03-31](https://inforegulator.org.za/wp-content/uploads/2025/11/Information-Regulator-Annual-Report-2025-210mm-x-260mm-1.pdf)).
-- The Information Regulator reports that in 2024/25 it received 1355 POPIA complaints, up 30 percent on the year before, and that 745 of them were resolved ([source, 2025-03-31](https://inforegulator.org.za/wp-content/uploads/2025/11/Information-Regulator-Annual-Report-2025-210mm-x-260mm-1.pdf)).
-- The Information Regulator says it issued POPIA enforcement notices on 30 November 2026 to Shoprite Checkers, SASSA and Parliament, finding failures to secure personal information ([source, 2026-11-30](https://inforegulator.org.za/wp-content/uploads/2026/12/MEDIA-STATEMENT-ENFORCEMENT-NOTICES-AGAINST-SHOPRITE-SASSA-PARLIAMENT.pdf)).
-- The Information Regulator ordered Shoprite Checkers to carry out an impact assessment, fix password controls and notify data subjects naming the attacker, within 31 days, for breaches of POPIA sections 19 and 22 ([source, 2026-11-30](https://inforegulator.org.za/wp-content/uploads/2026/12/SHOPRITE-CHECKERS-ENFORCEMENT-NOTICE.pdf)).
 
 ### Botswana: 4 Operating
 
@@ -190,15 +184,6 @@ Egypt's 2020 data protection law is in force and a court applied it in a 2025 da
 - Baker McKenzie says the Personal Data Protection Center (PDPC) officially launched its electronic portal in early October 2026 to receive and process applications for accreditation, licences and permits ([source, 2026-10](https://www.bakermckenzie.com/en/insight/publications/2026/10/egypt-personal-data-protection-law-update)).
 - Al-Ahram Gate reports that the Personal Data Protection Center (PDPC) was run by an acting chief executive, Soussan El-Okbawy, who chaired a Cairo ICT session on 16 November 2025 and called Law No. 151 of 2020 the foundation for regulating personal data protection ([source, 2025-11-16](https://gate.ahram.org.eg/News/5335073.aspx)).
 
-### Eswatini: 4 Operating
-
-Eswatini has a Data Protection Act of 2022, applied through enforcement notices in 2024 and 2025; no source found reports the number of decisions made.
-
-- The article says the Data Protection Act, 2022 regulates the collection, processing, disclosure and protection of personal data and is relevant to publishing personal information online (date is the article's publication date) ([source, 2026-08-16](https://www.eswatiniobserver.com/baby-daddy-shaming-could-attract-e100-000-fine/)).
-- The Eswatini Data Protection Authority lists an enforcement notice under section 41 of the Data Protection Act 2022 issued to the Royal Science Technology Park (RSTP) in March 2025 ([source, 2025-03](https://www.edpa.org.sz/enforcement.html)).
-- The Authority lists enforcement notices under section 41 of the Act issued in June 2024 to MTN Eswatini and to Liberty Life Swaziland Limited ([source, 2024-06](https://www.edpa.org.sz/enforcement.html)).
-- EDPA Notice No. 1/2024, a final decision on registration of data controllers and processors, was issued in February 2024 under the Act and took effect on 1 March 2024 ([source, 2024-02](https://edpa.org.sz/assets/documents/EDPA%20NOTICE%201%202024%20-%20FINAL%20DECISION%20ON%20THE%20REGISTRATION%20OF%20DATA%20CONTROLLERS%20AND%20DATA%20PROCESSORS.pdf)).
-
 ### Ghana: 4 Operating
 
 Ghana's 2012 Data Protection Act was applied by a court in 2024 and against named companies in 2026; no source found reports regulations under it.
@@ -212,22 +197,29 @@ Ghana's 2012 Data Protection Act was applied by a court in 2024 and against name
 - The court found Bolt Holdings OU, a named data processor and controller, in breach of sections 20, 21, 28 and 30 of Act 843 over a driver profile registered with the plaintiff's stolen identity, and awarded GHC1,900,000 compensation under section 43(1) plus GHC20,000 costs ([source, 2024-09-18](https://superlawgh.com/judgements/justice-noah-adade-vrs-bolt-ghana-limited/)).
 - Circuit Court 2, Adentan, Accra applied the Data Protection Act, 2012 (Act 843) in a judgment of 18 September 2024, treating its sections 17 to 30 and 43 as binding on a data processor ([source, 2024-09-18](https://superlawgh.com/judgements/justice-noah-adade-vrs-bolt-ghana-limited/)).
 
-### Nigeria: 4 Operating
+### Mali: 4 Operating
 
-Nigeria's Data Protection Act of 2023 is in force and applied through fines and court orders; no source found counts decisions since mid-2024.
+Mali has a 2013 data protection law, applied by its authority with fines and complaints handled in 2025; no source found gives its commencement date.
 
-*Under revision; Advancing; Regressing.*
+*Advancing.*
 
-- The article states President Tinubu signed the Nigeria Data Protection Act on 12 June 2023, converting the Nigeria Data Protection Bureau into the NDPC, which is mandated to supervise implementation of the Act ([source, 2023-06-12](https://www.digitalbusiness.africa/donnees-nigeria-letat-reprend-la-ndpc-apres-plus-de-9-millions-de-recettes-generees-en-3-ans/)).
-- The communications minister's office, speaking at an NGF-NDPC workshop, said the Nigeria Data Protection Act 2023 provides the legal foundation for data governance across all tiers of government and urged states to implement it ([source, 2026-08-20](https://thesun.ng/fg-ngf-to-states-implement-data-protection-act-or-risk-trust-investment/)).
-- The High Court of the Federal Capital Territory applied the Nigeria Data Protection Act, 2023 in a judgment delivered on 29 July 2026 (Justice Kayode Agunloye), holding Stanbic IBTC's retention and processing of two former customers' data unlawful for want of a lawful basis under the Act ([source, 2026-07-29](https://saharareporters.com/2026/08/01/court-slams-stanbicibtc-over-data-privacy-breach-awards-ex-customers-n15million-orders)).
-- The minister's office cited the General Application and Implementation Directive (GAID) 2025 as the operational framework for data governance under the Act across all tiers of government ([source, 2025](https://thesun.ng/fg-ngf-to-states-implement-data-protection-act-or-risk-trust-investment/)).
-- Premium Times reports that the NDPC issued a Final Order against Meta finding violations of the data rights of over 60 million Nigerians and imposing a $32.8 million fine, later set aside when the Federal High Court in Abuja adopted a Meta-NDPC settlement; the settlement date is not given, so the report date 2026-09-28 is used ([source, 2026-09-28](https://www.premiumtimesng.com/news/top-news/913097-court-dismisses-25-million-privacy-suit-against-meta-in-imo.html)).
-- On 29 July 2026 the FCT High Court (suit CVI2190/25) ordered Stanbic IBTC Bank to pay N15 million in general damages and N500,000 costs to two former customers, to erase data it is not legally required to retain, and granted a perpetual injunction against further processing, finding violation of the Act, Section 37 of the Constitution and the Federal Competition and Consumer Protection Act, 2018 ([source, 2026-07-29](https://saharareporters.com/2026/08/01/court-slams-stanbicibtc-over-data-privacy-breach-awards-ex-customers-n15million-orders)).
-- The document states the NDPC recently imposed a N766.2 million fine on Multichoice Nigeria, the largest single penalty so far; no date is given, so the document's published date is used ([source, 2025-08-25](https://techafricanews.com/2025/08/25/nigeria-probes-1369-organizations-in-major-data-privacy-crackdown/)).
-- The NDPC fined Multichoice Nigeria N766,242,500 for violating the NDP Act after an investigation begun in Q2 2024 into subscriber privacy and cross-border transfers ([source, 2025-07-06](https://www.rapdp.org/index.php/en/node/222)).
-- At a press session on 11 June 2024, the NDPC National Commissioner said the Commission had earned N400 million in remediation fees from sanctions on seven firms for data breaches, with four major investigations finalised, out of over 1,000 breach reports received since it started about a year earlier ([source, 2024-06-11](https://nairametrics.com/2024/06/12/seven-firms-pay-n400-million-to-ndpc-as-sanction-for-data-breach/)).
-- The Nigeria Data Protection Commission is reported as having issued a Final Order and as party to a court-adopted settlement with Meta, so it is acting; the dates are not given, so the report date 2026-09-28 is used ([source, 2026-09-28](https://www.premiumtimesng.com/news/top-news/913097-court-dismisses-25-million-privacy-suit-against-meta-in-imo.html)).
+- The APDP president, opening the authority's second ordinary session on 2026-08-03, cited Law no. 2013-015 of 21 May 2013 (as amended) as the basis for the authority's sanctions ([source, 2026-08-03](https://orbiteinfo.com/mali-lapdp-ouvre-sa-2e-session-2026-avec-1-000-dossiers-au-programme/)).
+- Decree no. 2024-0300/PT-RM of 14 May 2024 sets the fees payable to the APDP: 100,000 F CFA per declaration and 200,000 per authorisation for legal persons, 25,000 and 50,000 for individuals, and 2,000,000 for certification and 10,000,000 for approval of certification bodies; non-profit public services are exempt ([source, 2024-05-14](https://sgg-mali.ml/JO/2024/mali-jo-2024-11.pdf)).
+- Sahel Tribune, summarising the APDP 2025 annual report, says the authority issued about 1,000 formal notices (989 controllers), fines totalling 22 million FCFA (up to 7 million each), and received 51 complaints of which 28 were handled and four referred to the cybercrime prosecutor, for January-December 2025 ([source, 2025](https://saheltribune.com/donnees-personnelles-lalerte-du-regulateur-malien/)).
+- The APDP held its second ordinary session on 2026-08-03 under president Pr Mamoudou Samassekou with all commissioners present ([source, 2026-08-03](https://orbiteinfo.com/mali-lapdp-ouvre-sa-2e-session-2026-avec-1-000-dossiers-au-programme/)).
+
+### Morocco: 4 Operating
+
+Morocco's 2009 data protection law is in force and courts decided 80 criminal data protection cases in 2024.
+
+*Under revision; Advancing.*
+
+- WalawPress reports the CNDP communiqué of 2026-08-28 restating obligations under Law 09-08 'en vigueur', including prior notification (article 12) and explicit consent for political-opinion data (article 21) ([source, 2026-08](https://fr.walaw.press/country/cirdi/QWSP/articles/legislatives_2026_la_cndp_encadre_l_usage_des_donnees_personnelles_et_de_l_ia_pendant_la_campagne/GPFLSXGWQQFM)).
+- Maroc.ma/MAP reports the CNDP calling on parties to comply with Law 09-08 'dispositions légales en vigueur', citing articles 3, 10, 12, 15, 18, 21, 23, 25, 43 and 44 ([source, 2026-08-29](https://maroc.ma/fr/actualites/elections-legislatives-la-cndp-fixe-les-imperatifs-respecter-dans-le-traitement-des-donnees-caractere)).
+- The Supreme Council of the Judicial Power said courts handled 153 personal data cases in 2024, 109 of them in criminal courts with 80 decided ([source, 2024](https://madar21.com/315419.html)).
+- The Nador first instance court convicted a person in 2024 for placing a complainant's photo and name on a student group statement without consent ([source, 2024](https://madar21.com/315419.html)).
+- The CNDP issued a communiqué dated 2026-08-28 to political parties and voters on their duties under Law 09-08 for the 23 September 2026 legislative elections, and opened a 3020 information line ([source, 2026-08-28](https://fr.walaw.press/country/cirdi/QWSP/articles/legislatives_2026_la_cndp_encadre_l_usage_des_donnees_personnelles_et_de_l_ia_pendant_la_campagne/GPFLSXGWQQFM)).
+- Upsilon Consulting cites articles 28 and 48 of decree no. 2-09-165 as setting the CNDP's two-month authorisation procedure for transfers under Law 09-08 ([source, 2026-04-03](https://www.upsilon-consulting.com/transfert-international-donnees-personnelles-maroc/)).
 
 ### Seychelles: 4 Operating
 
@@ -251,18 +243,6 @@ Tanzania's Personal Data Protection Act 2022, in force since 2023, was applied i
 - FB Attorneys reports the Commission's ruling of 19 August 2025 in Complaint No. PDPC/CMP/002/2025 against an Instagram business-page respondent (not named in the article): TZS 20 million damages to the complainant, a TZS 5 million fine payable to the Commission, and deletion of a newborn's photos within 14 days ([source, 2025-08-19](https://fbattorneys.co.tz/instagram-photo-triggers-payment-of-fine/)).
 - The PDPC found in preliminary assessments limited understanding of obligations, inaccurate registration data and unlawful data transfers abroad, and listed rectification directives, warning letters and fines as remedies; no sanction is named ([source, 2026-08-28](https://www.thecitizen.co.tz/tanzania/news/national/data-protection-regulator-begins-compliance-crackdown-5574710)).
 - PDPC reports that on 8 January 2026 the Minister of Communication and Information Technology gave institutions not yet registered with the PDPC a final three-month grace period to register, with no decision or sanction yet ([source, 2026-01-08](https://www.pdpc.go.tz/core/en/minister-kairuki-issues-final-three-month-ultimatum-on-personal-data-registration2026-02-02-133701/)).
-
-### Uganda: 4 Operating
-
-Uganda's Data Protection and Privacy Act is in force and was applied in decisions of 2025 and 2026; no source found reports yearly decision counts.
-
-*Advancing.*
-
-- The PDPO director says the Data Protection and Privacy Act requires registration of data collectors and processors and makes failure to register a criminal offence ([source, 2026-08-18](https://www.monitor.co.ug/uganda/news/national/over-35-000-entities-unregistered-as-regulator-cracks-down-on-data-privacy-violations-5563326)).
-- The decision is rendered under the Data Protection and Privacy Regulations, 2021, applying Regulation 30 on adequacy, Regulation 45(2) and (3) on decisions and enforcement notices, Regulation 46 on appeal and Regulation 48 on offences ([source, 2026-02-20](https://adlegalug.com/wp-content/uploads/2026/02/PDPO-Decision-in-Ad-legal-International-Ltd-v-WhatsApp-LLC-Meta-Platforms-Inc.pdf)).
-- The PDPO's decision of 20 February 2026 partly upheld the AdLegal International complaint and issued five corrective orders to WhatsApp LLC, with Meta joined for implementation only; no fine was imposed ([source, 2026-02-20](https://businesstimesug.com/whatsapp-updates-privacy-policies-after-uganda-data-protection-enforcement/)).
-- The PDPO's decision of 20 February 2026 partly upheld a complaint against WhatsApp LLC and Meta Platforms, Inc. and ordered, within 90 days, a revised Uganda privacy policy, separation of core and ancillary processing with opt-in, a Regulation 30 adequacy assessment, an intra-group DPIA and a legitimate-interests assessment ([source, 2026-02-20](https://adlegalug.com/wp-content/uploads/2026/02/PDPO-Decision-in-Ad-legal-International-Ltd-v-WhatsApp-LLC-Meta-Platforms-Inc.pdf)).
-- The Personal Data Protection Office, established under the Data Protection and Privacy Act, is headed by director Baker Birikujja, who addressed an ISACA Kampala breakfast on 18 August 2026 ([source, 2026-08-18](https://www.monitor.co.ug/uganda/news/national/over-35-000-entities-unregistered-as-regulator-cracks-down-on-data-privacy-violations-5563326)).
 
 ### Zimbabwe: 4 Operating
 

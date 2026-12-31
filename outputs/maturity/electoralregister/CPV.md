@@ -10,4 +10,4 @@
 
 ***Also on file***. [SNIAC](<https://dgape.cv/rediaspora/>); [Portal Consular](<https://dgape.cv/rediaspora/>).
 
-***Not found***. No source says the national roll is drawn from the ID register; the link found covers voters abroad.
+***Not found***. No source found shows that the voters' roll holds 90 per cent or more of the people of voting age.

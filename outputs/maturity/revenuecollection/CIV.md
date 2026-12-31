@@ -10,4 +10,4 @@
 
 ***Also on file***. [PI-SPI](<https://www.bceao.int/fr/communique-presse/connexion-des-tresors-publics-la-plateforme-interoperable-du-systeme-de-paiement>); [Facture normalisée électronique (FNE)](<https://www.aip.ci/cote-divoire-aip-la-fenacci-cree-un-observatoire-pour-accompagner-la-transition-vers-la-facture-normalisee-electronique/>); [Reçu numérique électronique (RNE)](<https://www.aip.ci/cote-divoire-aip-la-fenacci-cree-un-observatoire-pour-accompagner-la-transition-vers-la-facture-normalisee-electronique/>); [TresorPay](<https://www.fratmat.info/article/2640916/societe/collectivites-territoriales-clotchor-secongo-developpe-un-systeme-pour-digitaliser-les-services>).
 
-***Not found***. No source found since October 2023 says the main taxes and customs duties are filed and paid electronically.
+***Not found***. No source found shows electronic filing and payment in service for the main taxes and for customs duties.

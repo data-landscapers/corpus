@@ -1,6 +1,6 @@
 # Regional legal harmonisation: regional digital law taken into national law
 
-*As at 2026-11-15.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The African Union's Digital Transformation Strategy for Africa (2020 to 2030) as
 | 2 Preparing | Yes to 1: signed or bound, and nothing more on record |
 | 3 Establishing | Yes to 1 and 2: ratified |
 | 4 Operating | Yes to 1, 2 and 3: a national law or rule gives effect to it |
-| 5 Mature | Yes to all four: reported applied across a border in the last three years |
+| 5 Mature | The question in `lookups/maturity-stage-5.csv` *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 1 |
-| 4 Operating | 1 |
+| 5 Mature | 0 |
+| 4 Operating | 2 |
 | 3 Established | 24 |
 | 2 Nascent | 12 |
 | 1 Absent | 16 |
@@ -30,7 +30,7 @@ The African Union's Digital Transformation Strategy for Africa (2020 to 2030) as
 
 ## Countries
 
-### Cape Verde: 5 Mature
+### Cape Verde: 4 Operating
 
 Cape Verde ratified the African Union cyber convention in 2020, enacted an ECOWAS cybersecurity directive in 2021, and met ECOWAS roaming tariffs in 2024.
 

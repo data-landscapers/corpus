@@ -10,4 +10,4 @@
 
 ***Also on file***. [Sistema Integrado de Gestão Tributária](<https://aimnews.org/2026/07/22/governo-avanca-com-sistema-integrado-para-modernizar-gestao-tributaria/>); [e-SISTAFE](<https://aimnews.org/2026/07/22/governo-avanca-com-sistema-integrado-para-modernizar-gestao-tributaria/>).
 
-***Not found***. No source found since October 2023 says the taxpayer number is tied to the national ID.
+***Not found***. No source found shows that half or more of active taxpayer numbers are the national ID number or have been checked against it.

@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "use",
-      "stage": "5",
+      "stage": "4",
       "access": "licensed",
       "breadth": "many",
       "cap": "",
       "flags": "",
       "stage_sources": "LBY-006;LBY-002;LBY-004;LBY-005;LBY-003",
-      "gaps": "",
-      "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), stays 5: nine government entities publish on the platform (LBY-003, February 2026), and its terms allow reuse (LBY-006).",
-      "as_at": "2026-11-29"
+      "gaps": "No source found shows that half or more of the ministries publish data for download in an open format.",
+      "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), stays 5: nine government entities publish on the platform (LBY-003, February 2026), and its terms allow reuse (LBY-006). On the stage 5 standard (R210) this is 4: Ten ministries or ministry information centres with datasets on the platform; the 27-ministry count is from a GINC search result not fetched. Short of half on any count above 20.",
+      "as_at": "2026-12-31"
     }
   ]
 }

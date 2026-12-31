@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "hub",
-      "stage": "4",
+      "stage": "5",
       "hubs": "inservice",
       "cities": "several",
       "park": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "RWA-004;RWA-005;RWA-001",
-      "gaps": "No source found since October 2023 says a science or technology park is in service with tenants.",
-      "note": "RISA's Hanga Hubs run a nine-month incubation cohort and sit in seven districts, and an ICT Chamber fellowship accelerates eight startups, so hubs with programmes run in several cities. Kigali Innovation City is still being built, so not stage 5.",
-      "as_at": "2026-11-10"
+      "stage_sources": "RWA-021;RWA-005;RWA-018;RWA-016",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): Hanga Hubs ran the 2025 incubation programme in six named districts across all four provinces outside Kigali, and Carnegie Mellon Africa incubates in Kigali (provinces assigned by me). The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

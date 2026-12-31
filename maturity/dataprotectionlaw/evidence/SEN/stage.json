@@ -11,10 +11,10 @@
       "last12": "advancing",
       "cap": "",
       "flags": "under revision;advancing",
-      "stage_sources": "SEN-003;SEN-035;SEN-001;SEN-002",
-      "gaps": "No row states whether implementing regulations under law 2008-12 are issued or not; regulations is empty. A replacement bill is reported as drafting or in the circuit, with no stage given.",
-      "note": "Law 2008-12 is in force (SEN-003) and the CDP publishes quarterly counts of files, authorisations and complaints handled, the newest for July-September 2026 (SEN-035), so stage 5 under Bill's ruling of 2026-10-31 that stage 5 needs no regulation. SEN-014 (named controller notice, 2024-04-20) is applied.",
-      "as_at": "2026-11-22"
+      "stage_sources": "SEN-055;SEN-001;SEN-022",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): The commission's quarterly reports count four files refused under Law 2008-12 in July to September 2026 and one in April to June, with three deferred in late 2025. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

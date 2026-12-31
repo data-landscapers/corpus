@@ -8,4 +8,4 @@
 
 ***Also on file***. [Kenya Digital Economy Acceleration Project](<https://www.businessdailyafrica.com/bd/economy/ict-allocation-drops-to-sh8-6-billion-in-budget-5493262>).
 
-***Not found***. No review or report from the last three years giving figures against the plan's own targets is held.
+***Not found***. No official or independent report found shows half or more of the plan's targets met.

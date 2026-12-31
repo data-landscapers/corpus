@@ -8,4 +8,4 @@
 
 ***Also on file***. [National Payment Switch](<https://documents1.worldbank.org/curated/en/099062323115036589/pdf/P16660104d3ecf01808eca0b695fa306106.pdf>); [Orange Money](<https://owlpress-sl.com/dont-call-meeting-inside-whatsapp-scam-emptying-orange-money/>).
 
-***Not found***. Nothing on the four questions.
+***Not found***. No source found shows that the rule that opens payment infrastructure to providers that are not banks has been applied repeatedly in the past three years: four or more cases, or an official count.

@@ -12,4 +12,4 @@
 
 ***Also on file***. [Data Protection Act](<https://lusakastar.com/news/data-protection-act-faces-enforcement-hurdles>). [Office of the Data Protection Commissioner](<https://techafricanews.com/2026/05/18/zambia-advances-digital-identity-agenda-through-multi-sectoral-engagement/>). [Data Protection Commission of Zambia](<https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00461498>). [Cyber Security Act and Cyber Crimes Act](<https://bloggersofzambia.org/6th-state-of-digital-rights-report/>).
 
-***Not found***. No ruling of the authority against a named organisation in the last three years has been found.
+***Not found***. No source found shows that half or more of the organisations the law requires to register or notify have done so, on the authority's own count.

@@ -3,7 +3,7 @@
   "cells": [
     {
       "sub_indicator": "inhouse",
-      "stage": "5",
+      "stage": "4",
       "inhouse": "yes",
       "agency": "operating",
       "built": "live",
@@ -11,9 +11,9 @@
       "cap": "",
       "flags": "",
       "stage_sources": "MRT-007;MRT-008;MRT-009;MRT-002;MRT-003;MRT-004",
-      "gaps": "",
-      "note": "AMI (December 2026) names systems the population register agency runs itself, the integrated registration system, electronic visas and border control, with no contractor, beside the Houwiyeti app its engineers built. Three or more named systems, so stage 5.",
-      "as_at": "2026-12-29"
+      "gaps": "No source found shows that half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are built, run or maintained by the government's own staff.",
+      "note": "AMI (December 2026) names systems the population register agency runs itself, the integrated registration system, electronic visas and border control, with no contractor, beside the Houwiyeti app its engineers built. Three or more named systems, so stage 5. On the stage 5 standard (R210) this is 4: No source says who runs the six core systems.",
+      "as_at": "2026-12-31"
     }
   ]
 }

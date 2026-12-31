@@ -10,4 +10,4 @@
 
 ***Also on file***. [National ICT Infrastructure Spatial Data Store (NISDS)](<https://ict.go.ug/media/news/uganda-to-advance-digital-transformation-with-a-national-ict-infrastructure-platform>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of ministries and agencies exchange data through the platform in routine use.

@@ -10,4 +10,4 @@
 
 ***Also on file***. [CEMAC/UMAC payment regulations](<https://www.beac.int/systemes-paiement/instructions-circulaires-reglements/>); [Moov Money Tchad](<https://leconomie.info/tchad-moov-money-rejoint-le-club-restreint-des-etablissements-de-paiement-agrees/>); [Airtel Money](<https://leconomie.info/tchad-moov-money-rejoint-le-club-restreint-des-etablissements-de-paiement-agrees/>); [Konoom](<https://leconomie.info/tchad-moov-money-rejoint-le-club-restreint-des-etablissements-de-paiement-agrees/>); [GIMACPAY](<https://www.africanenda.org/uploads/files/SIIPS2023_CaseStudy_CEMAC.pdf>); [Moov Money](<https://tchadinfos.com/2026/09/04/monnaie-electronique-entre-engouement-frais-eleves-et-espoir-de-concurrence/>).
 
-***Not found***. No source found since October 2023 says the country is live on PAPSS.
+***Not found***. No source found shows that half or more of the licensed payment providers that are not banks connect to the national payment system on the same terms as banks.

@@ -12,4 +12,4 @@
 
 ***Also on file***. [Autorité de Protection des Données à Caractère Personnel (APD)](<https://www.apd.mr/fr/>). [Loi n° 2017-020 relative à la protection des données à caractère personnel](<https://www.apd.mr/fr/>). [Délibération n° 005/2025](<https://www.apd.mr/%d8%a7%d9%84%d9%85%d8%af%d8%a7%d9%88%d9%84%d8%a9-%d8%b1%d9%82%d9%85-005-2025-%d8%aa%d8%aa%d8%b9%d9%84%d9%91%d9%82-%d8%a8%d8%a7%d9%84%d8%b4%d8%b1%d9%88%d8%b7-%d8%a7%d9%84%d8%af%d9%86%d9%8a%d8%a7-%d8%a7/>).
 
-***Not found***. No ruling of the authority against a named organisation in the last three years has been found.
+***Not found***. No source found shows that half or more of the organisations the law requires to register or notify have done so, on the authority's own count.

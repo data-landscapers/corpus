@@ -10,4 +10,4 @@
 
 ***Also on file***. [National Identity Database (NIN)](<https://techcabal.com/2026/01/12/nigeria-crypto-tax-tin-nin/>); [National Payment Stack](<https://www.thisdaylive.com/2026/02/02/how-strategic-shift-of-nibss-is-rewiring-nigerias-payments-system/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of active taxpayer numbers are the national ID number or have been checked against it.

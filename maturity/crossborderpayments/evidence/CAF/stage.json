@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "crossborder",
-      "stage": "5",
+      "stage": "4",
       "corridor": "inservice",
       "regional": "regional",
       "reported": "reported",
       "cap": "",
       "flags": "",
       "stage_sources": "CAF-001;CAF-005;CAF-013",
-      "gaps": "",
-      "note": "GIMACPAY carries the Central African Republic's regional payments, a regional system in service. The BEAC gives the Central African Republic's 2023 transfers outside CEMAC as 8,021 sent worth CFA 90 billion and 7,924 received worth CFA 101 billion (CAF-013), a figure for the country.",
-      "as_at": "2026-11-30"
+      "gaps": "No source found shows that half or more of the country's banks send payments through a system linking African states, and a year's volume or value is published.",
+      "note": "GIMACPAY carries the Central African Republic's regional payments, a regional system in service. The BEAC gives the Central African Republic's 2023 transfers outside CEMAC as 8,021 sent worth CFA 90 billion and 7,924 received worth CFA 101 billion (CAF-013), a figure for the country. On the stage 5 standard (R210) this is 4: network membership is not sending; the volume given is the region's, not the country's.",
+      "as_at": "2026-12-31"
     }
   ]
 }

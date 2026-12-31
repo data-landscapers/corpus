@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "electoral",
-      "stage": "5",
+      "stage": "4",
       "roll": "inservice",
       "checked": "open",
       "linked": "linked",
       "cap": "",
       "flags": "",
       "stage_sources": "NGA-003",
-      "gaps": "",
-      "note": "Reassessed 2026-11-03: INEC used National Identification Numbers from NIMC to audit and clean the register in 2026.",
-      "as_at": "2026-11-03"
+      "gaps": "No source found shows that the voters' roll holds 90 per cent or more of the people of voting age.",
+      "note": "Reassessed 2026-11-03: INEC used National Identification Numbers from NIMC to audit and clean the register in 2026. On the stage 5 standard (R210) this is 4: About 80-82%; voting-age estimate is Worldometer's, from https://thepinnacleng.com/politics/2027-elections-why-millions-of-eligible-nigerians-may-not-vote.",
+      "as_at": "2026-12-31"
     }
   ]
 }

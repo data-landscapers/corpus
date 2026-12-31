@@ -10,4 +10,4 @@
 
 ***Also on file***. [Electronic Invoicing System (EIS)](<https://malawi24.com/2026/07/20/mras-eis-gains-momentum/>); [Malawi National Single Window](<https://satcp.mw/2025/05/23/ict-projects-running-at-satcp/>).
 
-***Not found***. No source found since October 2023 says customs exchanges data through a system open to its whole regional community.
+***Not found***. No source found shows that half or more of import and export declarations or permits go through the single window.

@@ -10,4 +10,4 @@
 
 ***Also on file***. [Fisheries Information System (FIS)](<https://lexpress.mu/node/561717>); [computerised system at the Civil Status Division](<https://statsmauritius.govmu.org/Documents/Statistics/ESI/2026/EI1949/Pop_Vital_Midyr26_280826.pdf>).
 
-***Not found***. No source found shows statistics from three administrative sources, each published twice since November 2023.
+***Not found***. No source found shows that half or more of the administrative sources named in the national statistics strategy yield statistics published every year.

@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "policy",
-      "stage": "5",
+      "stage": "4",
       "standing": "adopted",
       "use": "moved",
       "cap": "",
       "flags": "",
       "stage_sources": "NGA-032;NGA-031;NGA-030",
-      "gaps": "No source found counts the ministries or agencies that have moved onto Galaxy Backbone beyond NIPOST.",
-      "note": "The August 2026 National Digital Cloud Policy names Galaxy Backbone as government's cloud provider, and NIPOST says in November 2026 that its postcode database is hosted and managed there under that policy, a named agency on the named hosting, so stage 5.",
-      "as_at": "2026-11-11"
+      "gaps": "No source found shows that half or more of ministries and agencies have moved onto the hosting the policy names.",
+      "note": "The August 2026 National Digital Cloud Policy names Galaxy Backbone as government's cloud provider, and NIPOST says in November 2026 that its postcode database is hosted and managed there under that policy, a named agency on the named hosting, so stage 5. On the stage 5 standard (R210) this is 4: Over 300 MDAs on shared email and collaboration services; not stated as the policy's hosting, and no current total of MDAs.",
+      "as_at": "2026-12-31"
     }
   ]
 }

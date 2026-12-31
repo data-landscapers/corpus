@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No resolution figures for ReportGov.ng newer than November 2024 have been found, and none for the SERVICOM platform.
+***Not found***. No source found shows that half or more of the complaints received through the national channel are resolved.

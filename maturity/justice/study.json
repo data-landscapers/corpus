@@ -63,9 +63,9 @@
     "A case management or e-justice system is procured, piloted in some courts or being built.",
     "A case management system is in service in some courts or one tier.",
     "Lawyers or litigants can file cases or documents with the courts online.",
-    "Court decisions are published online or the public can look up a case's status online."
+    "Half or more of the country's courts, or of the year's new cases, are handled in the electronic case system."
    ],
-   "criteria_of": "b4a8b7c0af46"
+   "criteria_of": "61d9746dbe70"
   }
  ],
  "classes": [
@@ -121,7 +121,7 @@
   "counter": "first",
   "sub": "justice",
   "gaps": {
-   "4": "No source found since October 2023 says judgments are published or case status can be looked up online.",
+   "4": "No source found shows that half or more of the country's courts, or of the year's new cases, are handled in the electronic case system.",
    "3": "No source found since October 2023 says cases can be filed with the courts online.",
    "2": "No source found since October 2023 says: do courts manage cases electronically.",
    "1": "No source found since October 2023 says: is a court case management system under way.",

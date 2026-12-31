@@ -8,4 +8,4 @@
 
 ***Also on file***. [CERTINUM](<https://artci.ci/lartci-invite-les-entreprises-a-privilegier-la-plateforme-certinum/>), the data authorisation platform run by ARTCI.
 
-***Not found***. No count of the authority's decisions, fines or complaints settled for a recent period has been found.
+***Not found***. No source found shows that the authority has settled half or more of the complaints it received, for a quarter or more ending within the past two years.

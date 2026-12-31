@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "customs",
-      "stage": "5",
+      "stage": "4",
       "system": "inservice",
       "window": "window",
       "exchange": "exchange",
       "cap": "",
       "flags": "",
       "stage_sources": "CIV-011;CIV-018",
-      "gaps": "",
-      "note": "SIGMAT was in operation on the Abidjan-Bamako corridor in September 2026 and officers at Elubo received cargo information ahead of arrival in December 2025, so stage 5. GUCE CI takes declarations and agencies' formalities online.",
-      "as_at": "2026-12-19"
+      "gaps": "No source found shows that half or more of import and export declarations or permits go through the single window.",
+      "note": "SIGMAT was in operation on the Abidjan-Bamako corridor in September 2026 and officers at Elubo received cargo information ahead of arrival in December 2025, so stage 5. GUCE CI takes declarations and agencies' formalities online. On the stage 5 standard (R210) this is 4: operator's own statement of March 2022; no independent count of declarations.",
+      "as_at": "2026-12-31"
     }
   ]
 }

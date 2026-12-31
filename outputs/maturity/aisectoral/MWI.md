@@ -10,4 +10,4 @@
 
 ***Also on file***. [Smart City Surveillance Initiative](<https://itweb.africa/article/malawi-backs-ai-crime-cameras/G98Yd7LGnmzvX2PD>).
 
-***Not found***. No measured results have been found for the crop advisory app or the excise stamps.
+***Not found***. No source found shows that AI tools are in routine use in three or more of the African Union's four core sectors (agriculture, education, health, climate), with a figure for the use in each.

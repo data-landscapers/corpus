@@ -10,4 +10,4 @@
 
 ***Also on file***. [Tabaakoum](<https://www.wearetech.africa/en/fils-uk/news/finance/algeria-moves-business-registration-stamp-duties-online>).
 
-***Not found***. No source found says the register holds the beneficial owners of all companies.
+***Not found***. No source found shows that half or more of registered firms hold a digital identity or certificate they use with government.

@@ -82,9 +82,9 @@
         "A law names a data protection authority. No source says its head or members have been appointed.",
         "The authority's head or members are appointed, or an existing body given the job is doing it. No ruling against a named organisation is on record in the past three years.",
         "The authority has ruled against a named organisation in the past three years: a decision, fine or order. A court's judgment does not count.",
-        "The authority publishes a count of its decisions, fines or complaints settled, for a period of a quarter or more ending within the past two years."
+        "The authority has settled half or more of the complaints it received, for a quarter or more ending within the past two years."
       ],
-      "criteria_of": "af76ac7490ec"
+      "criteria_of": "3dd2d3b4582a"
     }
   ],
   "classes": [

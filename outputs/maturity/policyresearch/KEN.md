@@ -10,4 +10,4 @@
 
 ***Also on file***. [CIPESA](<https://cipesa.org/2026/09/cipesa-weighs-in-on-kenyas-draft-guidance-notes-on-ai-and-emerging-technologies/>).
 
-***Not found***. No source found since October 2023 says a local research institution holds a standing advisory role in digital policy.
+***Not found***. No source found shows that half or more of the digital laws, policies and strategies adopted in the past three years drew on a study or evidence from a named local research institution.

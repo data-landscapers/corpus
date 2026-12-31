@@ -12,4 +12,4 @@
 
 ***Also on file***. [Gotera Cloud (G-Cloud)](<https://www.linkedin.com/posts/information-network-security-administration_digitalethiopia2030-insa-ethiopia-activity-7446822764042293248-2bIo>); [Information Network Security Administration (INSA)](<https://www.linkedin.com/posts/information-network-security-administration_insa-digitalethiopia2030-cybersecurity-activity-7453356614822277120-hb2m>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that the national body reports half or more of the incidents reported to it as closed, for a quarter or more ending within the past year.

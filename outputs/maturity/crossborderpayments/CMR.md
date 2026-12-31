@@ -10,4 +10,4 @@
 
 ***Also on file***. [Gimacpay](<https://lejour.cm/mobile-money-gimacpay-franchit-la-barre-des-600-milliards-fcfa-de-transactions/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the country's banks send payments through a system linking African states, and a year's volume or value is published.

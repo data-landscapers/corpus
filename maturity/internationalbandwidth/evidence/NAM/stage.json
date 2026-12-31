@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "routes",
-      "stage": "5",
+      "stage": "4",
       "routes": "independent",
       "access": "open",
       "cap": "",
       "flags": "",
       "stage_sources": "NAM-015;NAM-003;NAM-004;NAM-006",
-      "gaps": "",
-      "note": "Paratus runs a Trans-Kalahari land route to Johannesburg beside the two cables landed at Swakopmund, so a cable and a land link share no landing station (NAM-015). Operators other than the cable's owner hold capacity on Equiano, and Angola Telecom contracted 1 Tbps on it in June 2026, so stage 5. Question 3a: Equiano (NAM-003).",
-      "as_at": "2026-10-30"
+      "gaps": "No source found shows that two independent routes are in service, and half or more of the country's internet providers buy capacity on them on open-access or regulated wholesale terms.",
+      "note": "Paratus runs a Trans-Kalahari land route to Johannesburg beside the two cables landed at Swakopmund, so a cable and a land link share no landing station (NAM-015). Operators other than the cable's owner hold capacity on Equiano, and Angola Telecom contracted 1 Tbps on it in June 2026, so stage 5. Question 3a: Equiano (NAM-003). On the stage 5 standard (R210) this is 4: 39 class comprehensive telecom licences; no share buying cable capacity or its terms.",
+      "as_at": "2026-12-31"
     }
   ]
 }

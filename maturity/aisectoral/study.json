@@ -51,9 +51,9 @@
         "A public body is piloting, testing or building an AI tool for its sector's work, such as health, education, agriculture, tax or customs.",
         "A public body uses an AI tool in its sector's work, producing outputs such as diagnoses, risk scores, forecasts or gradings.",
         "AI tools are in service in two or more sectors, counted across sources.",
-        "A measured result of a sectoral AI tool in service is reported, such as cases detected or revenue recovered, and AI tools are in service in three or more sectors."
+        "AI tools are in routine use in three or more of the African Union's four core sectors (agriculture, education, health, climate), with a figure for the use in each."
       ],
-      "criteria_of": "a47a6ca64cce"
+      "criteria_of": "f8335927a53e"
     }
   ],
   "classes": [

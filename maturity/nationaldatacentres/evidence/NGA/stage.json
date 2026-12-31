@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "national",
-      "stage": "5",
+      "stage": "4",
       "centre": "two",
       "owner": "national",
       "state": "hosted",
       "cap": "",
       "flags": "",
       "stage_sources": "NGA-015;NGA-006;NGA-121",
-      "gaps": "",
-      "note": "Counted from the four questions by study-ladder-nationaldatacentres.py.",
-      "as_at": "2026-10-17"
+      "gaps": "No source found shows that half or more of the government's systems are hosted in nationally owned data centres in the country.",
+      "note": "Counted from the four questions by study-ladder-nationaldatacentres.py. On the stage 5 standard (R210) this is 4: No share of government systems or ministries hosted.",
+      "as_at": "2026-12-31"
     }
   ]
 }

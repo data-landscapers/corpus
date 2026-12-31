@@ -10,4 +10,4 @@
 
 ***Also on file***. [Unified Social Registry](<https://openimis.org/blog/burundis-growing-social-protection-system-now-runs-openimis>); [Registre social unique (RSU)](<https://lerenouveau.bi/projet-merankabandi-ii-bilan-a-mis-parcours/>).
 
-***Not found***. No source found since October 2023 says one information system serves several social programmes.
+***Not found***. No source found shows that one information system serves half or more of the country's social programmes.

@@ -8,4 +8,4 @@
 
 ***Also on file***. [Free roaming across the AES](<https://lefaso.net/spip.php?article149528>).
 
-***Not found***. No source found gives figures of roaming use. None records a decision of a joint body or a review of what an agreement delivered.
+***Not found***. No source found shows that half or more of the digital measures the country has agreed in its region are in force there, on the regional body's own count or an independent review.

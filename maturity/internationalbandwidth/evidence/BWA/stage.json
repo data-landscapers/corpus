@@ -9,7 +9,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "BWA-002;BWA-001",
-      "gaps": "No source found says other operators buy capacity at the landing station or on the international routes, or that they run on open-access or wholesale terms.",
+      "gaps": "No source found shows that two independent routes are in service, and half or more of the country's internet providers buy capacity on them on open-access or regulated wholesale terms.",
       "note": "Counted from the four questions by study-ladder-internationalbandwidth.py.",
       "as_at": "2026-10-30"
     }

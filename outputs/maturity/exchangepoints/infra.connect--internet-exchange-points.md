@@ -1,6 +1,6 @@
 # Internet exchange points: exchange points keeping traffic local
 
-*As at 2026-11-05.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The African Union's Digital Transformation Strategy 2020–2030 and its African 
 | 2 Preparing | Yes to 1: an exchange point in service |
 | 3 Establishing | Yes to 2: a global content network serving from it |
 | 4 Operating | Yes to 3: its traffic shown growing |
-| 5 Mature | Yes to 4: a second city, or networks from other countries peering there |
+| 5 Mature | Half or more of the country's licensed internet providers exchange traffic at its exchanges. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 5 |
-| 4 Operating | 3 |
+| 5 Mature | 1 |
+| 4 Operating | 7 |
 | 3 Established | 7 |
 | 2 Nascent | 31 |
 | 1 Absent | 5 |
@@ -30,7 +30,15 @@ The African Union's Digital Transformation Strategy 2020–2030 and its African 
 
 ## Countries
 
-### DR Congo: 5 Mature
+### Cote d'Ivoire: 5 Mature
+
+Five of the nine internet providers authorised in 2026 are on the national exchange point's 2024 member list.
+
+- CIVIX's 2024 annual report lists 16 connected actors, among them Orange CI, MTN-CI, OOV-CI, VIPNET, GVA and Dataconnect, with Netflix and Ediattah added in 2024 ([source, 2024](https://www.civix.ci/images/CIVIX/Rapport_dactivit_annuel_CIVIX_2024.pdf)).
+- Digital Mag reports that the regulator ARTCI said on 19 March 2026 that nine internet providers are officially authorised: Moov Africa, MTN, Orange, Konnect Africa, Quantis, Dataconnect, VIPNET, Cote d'Ivoire Data and Groupe Vivendi Africa (GVA) ([source, 2026-03-19](https://digitalmag.ci/telecom-lartci-intensifie-la-lutte-contre-le-phenomene-d-internet-araignee/)).
+- CIVIX, the national exchange point created in July 2013, has 14 connected operators and providers, per ARTCI at its first peering forum in Abidjan ([source, 2025-08-05](https://www.fratmat.info/article/2635918/economie/forum-sur-le-peering-en-cote-divoire-lartci-impulse-une-dynamique-nouvelle-pour-linterconnexion-locale)).
+
+### DR Congo: 4 Operating
 
 An exchange point in service by 2026, with a global content network, traffic growing and reach beyond one city.
 
@@ -39,7 +47,14 @@ An exchange point in service by 2026, with a global content network, traffic gro
 - ISPA-DRC says its KINIX exchange, launched November 2012, had 23 peers and an 84 Gbps traffic peak in August 2024 ([source, 2024-08](https://www.afpif.org/wp-content/uploads/2024/08/RDC-Cache-Fill-Strategies.pdf)).
 - Internet Society says ISPA-DRC launched a second IXP in Lubumbashi (LUBIX) in 2019 and a third in Goma (GOMIX), operating since 2021 ([source, 2021](https://www.internetsociety.org/blog/2024/02/the-decade-that-changed-the-democratic-republic-of-congos-internet/)).
 
-### Egypt: 5 Mature
+### Djibouti: 4 Operating
+
+Content networks serve from Djibouti's exchange, where peak traffic had quadrupled in a year by 2024; no foreign members are known.
+
+- AMS-IX says peak traffic growth at DjIX is attributed to increased traffic by several content delivery networks located at AMS-IX Djibouti, none named ([source, 2024-09-12](https://www.ams-ix.net/ams/news/the-wingu-groups-partnership-with-ams-ix-in-djibouti-is-now-live-as-the-djibouti-internet-exchange-becomes-ams-ix-djibouti)).
+- AMS-IX says DjIX's peak traffic is currently four times that of a year ago ([source, 2024-09-12](https://www.ams-ix.net/ams/news/the-wingu-groups-partnership-with-ams-ix-in-djibouti-is-now-live-as-the-djibouti-internet-exchange-becomes-ams-ix-djibouti)).
+
+### Egypt: 4 Operating
 
 An exchange point in service by 2026, with a global content network, traffic growing and reach beyond one city.
 
@@ -47,7 +62,7 @@ An exchange point in service by 2026, with a global content network, traffic gro
 - AMS-IX says EG-IX peak traffic reached 945 Gb/s by Q3 2026, against 338 Gb/s in 2025 and 89 Gb/s in 2023 ([source, 2026-09](https://www.ams-ix.net/ams/news/eg-ix-strengthening-regional-connectivity-from-cairo)).
 - Two Jordanian carriers, Jordan Telecommunications (AS8697) and Al Bahrainia al Urdunia Liltaknia (AS9038), are members at EG-IX in Cairo, alongside global content networks and ICANN's L-root ([source, 2026-09-07](https://tech.africa/eg-ix-cairo-18-members/)).
 
-### Kenya: 5 Mature
+### Kenya: 4 Operating
 
 An exchange point in service by 2026, with a global content network, traffic growing and reach beyond one city.
 
@@ -55,7 +70,7 @@ An exchange point in service by 2026, with a global content network, traffic gro
 - The companies say combined traffic across the two Kenyan LINX exchange points rose twentyfold over the past year, reaching a peak above 330 Gbps (no starting figure given) ([source, 2026-07-10](https://itweb.africa/article/linx-expands-kenya-peering-network/5yONP7ErXpRMXWrb)).
 - LINX operates two interconnected exchange points in Kenya, Nairobi and Mombasa; a cloud provider connected to Mombasa in 2025 and to Nairobi in 2026, and both are described as providing routing options ([source, 2026-07-10](https://itweb.africa/article/linx-expands-kenya-peering-network/5yONP7ErXpRMXWrb)).
 
-### Nigeria: 5 Mature
+### Nigeria: 4 Operating
 
 Google, Meta, Microsoft and TikTok peer at the exchange, its peak traffic rose to 1.7 Tbps in 2025, and it reaches Abuja and Enugu.
 
@@ -63,27 +78,13 @@ Google, Meta, Microsoft and TikTok peer at the exchange, its peak traffic rose t
 - IXPN aggregate peak traffic grew from 4 Gbps in 2015 to 1.7 Tbps in 2025, a 42,400% increase over ten years, per IT Pulse Nigeria ([source, 2025](https://itpulse.com.ng/how-local-peering-grew-ixpns-traffic-from-4-gbps-in-2015-to-1-7-tbps-in-2025/)).
 - IXPN has regional connectivity in Abuja and Enugu as well as multiple points of presence in Lagos, per TechTV Network; Digital Realty announced a new IXPN point of presence at its Ibeju-Lekki data centre in April 2026 (Lagos) ([source, 2026-10-03](https://techtvnetwork.ng/post/ixpn-at-20-how-nigerias-internet-exchange-point-has-transformed-local-internet-connectivity)).
 
-### South Africa: 5 Mature
+### South Africa: 4 Operating
 
 An exchange point in service by 2026, with a global content network, traffic growing and reach beyond one city.
 
 - Teraco says Akamai, Amazon, Cloudflare, Google, Meta, Microsoft, Netflix and TikTok are at NAPAfrica, and Netflix Open Connect is hosted in Cape Town and Durban ([source, 2025-11-11](https://www.teraco.co.za/news/napafrica-and-teraco-acx-growing-africas-digital-community-as-napafrica-hits-6tbps/)).
 - Teraco says NAPAfrica traffic peaked at 100 Gbps in 2016, 500 Gbps in 2018, 2 Tbps in 2021, over 4 Tbps in 2023 and 5 Tbps in February 2025 ([source, 2025-02](https://www.teraco.co.za/news/napafrica-internet-exchange-achieves-5tbps-traffic-milestone-driving-africas-digital-transformation/)).
 - Teraco says NAPAfrica operates in Johannesburg, Cape Town and Durban, with 680 members from over 50 countries ([source, 2025-11-11](https://www.teraco.co.za/news/napafrica-and-teraco-acx-growing-africas-digital-community-as-napafrica-hits-6tbps/)).
-
-### Cote d'Ivoire: 4 Operating
-
-An exchange point in service, with a global content network and traffic growing, but none beyond Abidjan.
-
-- ARTCI says Akamai was integrated into the CIVIX exchange point, in service since October 2013, and that Netflix and PCH now connect there alongside local operators ([source, 2026-06-15](https://fr.apanews.net/technologies/peering-day-2026-la-rci-vise-des-ports-internet-de-100-gbps/)).
-- ARTCI gives CIVIX average daily traffic of 4 Mbps in 2013, 10 Gbps in 2019, 20 Gbps in 2020-2024 and 36 Gbps in 2025-2026 ([source, 2026-06-15](https://fr.apanews.net/technologies/peering-day-2026-la-rci-vise-des-ports-internet-de-100-gbps/)).
-
-### Djibouti: 4 Operating
-
-Content networks serve from Djibouti's exchange, where peak traffic had quadrupled in a year by 2024; no foreign members are known.
-
-- AMS-IX says peak traffic growth at DjIX is attributed to increased traffic by several content delivery networks located at AMS-IX Djibouti, none named ([source, 2024-09-12](https://www.ams-ix.net/ams/news/the-wingu-groups-partnership-with-ams-ix-in-djibouti-is-now-live-as-the-djibouti-internet-exchange-becomes-ams-ix-djibouti)).
-- AMS-IX says DjIX's peak traffic is currently four times that of a year ago ([source, 2024-09-12](https://www.ams-ix.net/ams/news/the-wingu-groups-partnership-with-ams-ix-in-djibouti-is-now-live-as-the-djibouti-internet-exchange-becomes-ams-ix-djibouti)).
 
 ### Uganda: 4 Operating
 

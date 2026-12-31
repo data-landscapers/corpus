@@ -10,4 +10,4 @@
 
 ***Also on file***. [The National Population Registration System](<https://mhaiss.gov.na/documents/292728/537582/HAI+Annual+Report+2019-2020+web-+23+November+2023-1.pdf/36f0e050-9a59-a5db-7c2a-13373d1502a2?download=true&t=1701160032086>).
 
-***Not found***. No source counts refugees with a SIM, an account or a national ID. Nothing found covers enrolment in the national ID.
+***Not found***. No source found shows that half or more of the adult refugees or displaced people have a registered SIM, a mobile money or bank account, or a national digital ID.

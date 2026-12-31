@@ -9,10 +9,10 @@
       "survey": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZMB-007;ZMB-004",
+      "stage_sources": "ZMB-003;ZMB-004;ZMB-002",
       "gaps": "",
-      "note": "Counted from the four questions by study-ladder-censuses.py.",
-      "as_at": "2026-10-18"
+      "note": "Stage 5 standard (R210): 2022 census, final figures June 2024; DHS 2024 final report November 2025. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

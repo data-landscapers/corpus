@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "justice",
-      "stage": "5",
+      "stage": "4",
       "cases": "inservice",
       "filing": "online",
       "public": "open",
       "cap": "",
       "flags": "",
       "stage_sources": "TGO-001;TGO-003",
-      "gaps": "",
-      "note": "The Lome commercial court runs SYSCOM for its cases (TGO-002, TGO-004), lawyers file pleadings through it online (TGO-003), and since July 2026 the Lome high court's portal lets parties follow procedures remotely (TGO-001). Every step is met, so stage 5.",
-      "as_at": "2026-11-11"
+      "gaps": "No source found shows that half or more of the country's courts, or of the year's new cases, are handled in the electronic case system.",
+      "note": "The Lome commercial court runs SYSCOM for its cases (TGO-002, TGO-004), lawyers file pleadings through it online (TGO-003), and since July 2026 the Lome high court's portal lets parties follow procedures remotely (TGO-001). Every step is met, so stage 5. On the stage 5 standard (R210) this is 4: Only the Lome commercial court and Court of Appeal commercial chambers found on an electronic case system; no share of courts or new cases.",
+      "as_at": "2026-12-31"
     }
   ]
 }

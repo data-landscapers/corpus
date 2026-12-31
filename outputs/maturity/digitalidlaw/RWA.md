@@ -8,4 +8,4 @@
 
 ***Also on file***. [e-Indangamuntu (digital national ID)](<https://www.newtimes.co.rw/article/34090/>); [Single Digital ID (SDID)](<https://www.newtimes.co.rw/article/34398/news/technology/govt-sets-2027-deadline-for-full-shift-to-digital-id>).
 
-***Not found***. No source found reports a regulation or decree applying the law in the last three years. None reports a rule made under it that others must check identity against the system.
+***Not found***. No source found shows that the law has been applied repeatedly in the past three years, four or more cases or an official count, and one case at least recognises an identity issued by another African state.

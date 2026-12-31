@@ -8,4 +8,4 @@
 
 ***Also on file***. [NIBSS Instant Payment](<https://iafrikan.com/tomorrow-west-africas-central-bank-finds-out-who-really-runs-its-payments-market>).
 
-***Not found***. No source found names a rule requiring mobile money providers and banks to connect to a national switch.
+***Not found***. No source found shows that the rule that opens payment infrastructure to providers that are not banks has been applied repeatedly in the past three years: four or more cases, or an official count.

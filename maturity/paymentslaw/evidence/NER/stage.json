@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "5",
+      "stage": "4",
       "standing": "in-force",
       "reach": "connect",
       "cap": "",
       "flags": "",
       "stage_sources": "NER-001;NER-003;NER-002",
-      "gaps": "Nothing on the four questions.",
-      "note": "Counted from the four questions by study-ladder-paymentslaw.py.",
-      "as_at": "2026-11-09"
+      "gaps": "No source found shows that the rule that opens payment infrastructure to providers that are not banks has been applied repeatedly in the past three years: four or more cases, or an official count.",
+      "note": "Counted from the four questions by study-ladder-paymentslaw.py. On the stage 5 standard (R210) this is 4: No count of four cases under the rule in Niger; two non-banks (Airtel Money, i-FUTUR) are on the instant payment switch.",
+      "as_at": "2026-12-31"
     }
   ]
 }

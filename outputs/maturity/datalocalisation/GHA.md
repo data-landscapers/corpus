@@ -8,4 +8,4 @@
 
 ***Also on file***. [Digital Realty ACR2 data center, Accra](<https://www.graphic.com.gh/news/general-news/digital-realty-opens-ghanas-largest-data-center-in-accra.html>); [Huawei-built data centers in Ghana](<https://africachinainitiative.georgetown.edu/research-working-group/blog-posts/huawei-helping-or-hindering-african-countries-secure-their-data-sovereignty-2/>).
 
-***Not found***. No source from the last three years names an organisation ordered, penalised or exempted under the directive.
+***Not found***. No source found shows that the rule has been applied repeatedly in the past three years: four or more organisations ordered, penalised, exempted or moved under it, or an official count.

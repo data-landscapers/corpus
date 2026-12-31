@@ -8,10 +8,10 @@
       "rulings": "reported",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZAF-014;ZAF-028;ZAF-069;ZAF-070",
-      "gaps": "Nothing on the four questions.",
-      "note": "The Regulator is constituted and publishes a count of complaints resolved for 2024/25, so stage 5. Its enforcement notices of 30 November 2026 to Shoprite Checkers, SASSA and Parliament (ZAF-069, ZAF-070) add rulings against named organisations.",
-      "as_at": "2026-12-05"
+      "stage_sources": "ZAF-094;ZAF-014",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): The regulator completed investigations into 1,322 of 2,296 complaints in 2025/26, 58 percent, and resolved 745 of 1,355 in 2024/25, 55 percent. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

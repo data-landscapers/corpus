@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that an audit or survey finds half or more of public websites or digital services accessible to persons with disabilities.

@@ -8,4 +8,4 @@
 
 ***Also on file***. [Instant Payment Programme](<https://www.namibiansun.com/mw-main/namibia-moves-closer-to-instant-payments-NMH014446-3015-17893>); [Namibia Interbank Settlement System (NISS)](<https://www.namibiansun.com/mw-main/namibia-moves-closer-to-instant-payments-NMH014446-3015-17893>); [Instant Payment Solution (IPS) / Instant Payment Platform (IPP)](<https://www.marketwatch.com.na/market-watch/fact-sheet-namibias-instant-payment-solution-ips-nmh012158-3015-14760>); [NamPay](<https://www.lac.org.na/laws/2025/8816.pdf>).
 
-***Not found***. Nothing on the four questions.
+***Not found***. No source found shows that the rule that opens payment infrastructure to providers that are not banks has been applied repeatedly in the past three years: four or more cases, or an official count.

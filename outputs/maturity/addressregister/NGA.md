@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No use of the postcode by another public service is recorded.
+***Not found***. No source found shows that half or more of the country's households or buildings have an address in the system, and the post, emergency services or utilities use it.

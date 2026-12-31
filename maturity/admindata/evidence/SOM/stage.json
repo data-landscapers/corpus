@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "SOM-001;SOM-002",
-      "gaps": "No source found shows statistics from three administrative sources, each published twice in the last three years.",
+      "gaps": "No source found shows that half or more of the administrative sources named in the national statistics strategy yield statistics published every year.",
       "note": "The quarterly health bulletin of December 2023, from facility data in DHIS2, is issued every quarter: one edition dated in a stated series counts as two. The statistical abstract of November 2024 is a first edition, so no three sources and 4.",
       "as_at": "2026-11-27"
     }

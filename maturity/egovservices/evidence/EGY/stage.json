@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "eservices",
-      "stage": "5",
+      "stage": "4",
       "services": "inservice",
       "gateway": "single",
       "usage": "published",
       "cap": "",
       "flags": "",
       "stage_sources": "EGY-011;EGY-013;EGY-001",
-      "gaps": "",
-      "note": "One Digital Egypt account, opened with the national ID, reaches civil status, traffic, real estate, court and commercial registry services (EGY-013), and the platform carries more than 240 services (EGY-001). The assistant ICT minister put its users at about 13.5 million in October 2026 (EGY-011), which meets stage 5.",
-      "as_at": "2026-11-04"
+      "gaps": "No source found shows that half or more of government services can be completed through one national portal, and its use is reported.",
+      "note": "One Digital Egypt account, opened with the national ID, reaches civil status, traffic, real estate, court and commercial registry services (EGY-013), and the platform carries more than 240 services (EGY-001). The assistant ICT minister put its users at about 13.5 million in October 2026 (EGY-011), which meets stage 5. On the stage 5 standard (R210) this is 4: 270 services on Digital Egypt with use reported; no total of government services found.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -10,4 +10,4 @@
 
 ***Also on file***. [National Data Centre](<https://times.co.sz/44621/news/national-data-centre-hit-by-incident/>); [Health Information Exchange](<https://independentnews.co.sz/43652/news/critical-state-information-at-risk-in-9-govt-ministries/>).
 
-***Not found***. How many use the Government in Your Hand app.
+***Not found***. No source found shows that half or more of government services can be completed through one national portal, and its use is reported.

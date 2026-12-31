@@ -38,11 +38,10 @@ last_reviewed: 2026-12-31
 
 **A stage 5 whose figure has left the window falls at the next rebuild** *(R238)*. Below stage 5, age alone moves nothing.
 
-## Where the restaging stands
+## The restaging of 31 December 2026
 
-*(31 December 2026.)* The questions are searched and every "yes" was judged a second time, by Opus. `prep/stage-5/decisions.csv` holds the 1,133 verdicts: 319 cells fall from 5 to 4, 94 stay, 44 would rise. `prep/stage-5/gate/second.csv` holds the 46 cells of the eight studies whose question stood: CPV `civilregister`, NGA `digitalskills`, ZAF `domesticfinancing`, CIV `metsatellite`, SLE `taxadmin` and ETH `businesspayments` fall to 4.
+**Done: 373 cells moved, and stage 5 went from 489 cells to 184.** 333 fell from 5 to 4 and 34 rose. Six in `revenuecollection` fell to 3, since its `later_yes` had let a figure stand in for stage 4.
 
-- **Restage from those two files; do not judge again.** A source ingest refused takes its cell to 4.
-- **The 138 at 5 still need the blind second drafter**, on `evidence.csv` once the new rows are in.
-- **Seven studies with nothing at 4 or 5 took the new question on 31 December**; their ladder scripts still code the old rule for 5 until the next rebuild.
-- **All studies restage together, on 1 January 2027 after the night's ingest**; a cell whose source is still unread waits. The site changes once, with R214's change-log entry and methodology paragraph.
+- **A script never counts to 5.** In a study with `adopted` set, `study_lib.write_stage` writes a count of 4 or 5 as 4, and `lint-study.py` reads the two as agreeing.
+- **A new 5 is a judgement**: the note says what shows it, `stage_sources` names two addresses, the `second-drafter` puts it at 5 blind, and that goes in `agreement.csv`. Until then the cell is 4.
+- **The blind reader refused 24 of 138**, and three more had only the press behind an official figure. Eight came back when a reader searched `raw/` for cases nobody had filed. Look there before failing a law.

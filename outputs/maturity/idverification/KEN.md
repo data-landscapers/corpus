@@ -10,4 +10,4 @@
 
 ***Also on file***. [SIM registration (KYC)](<https://nation.africa/kenya/business/sim-deactivation-now-backed-by-law-ca-says-5622384>). [The Maisha Integrated Population Register](<https://web.archive.org/web/20260510014831/https://usajili.go.ke/integrated-population-registration-service>). [The Huduma card](<https://humanglemedia.com/nigerias-disharmonised-digital-system-leaving-low-income-farmers-behind/>). [The national digital registry for farmers](<https://humanglemedia.com/nigerias-disharmonised-digital-system-leaving-low-income-farmers-behind/>). [National Population Data Management, formerly IPRS](<https://usajili.go.ke/national-population-data-management-npdm-formerly-iprs>).
 
-***Not found***. No count of individual checks against the ID has been found.
+***Not found***. No source found shows that half or more of the ministries, or of the banks, check people against the national ID, and the checks are counted.

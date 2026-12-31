@@ -10,4 +10,4 @@
 
 ***Also on file***. [HUBIYE](<https://www.biometricupdate.com/202505/somalia-unveils-dpi-tools-for-biometric-verification-id-issuance-and-service-access>). [eAqoonsi app](<https://www.biometricupdate.com/202505/somalia-unveils-dpi-tools-for-biometric-verification-id-issuance-and-service-access>). [Certificate Delivery System (CDS)](<https://www.biometricupdate.com/202505/somalia-unveils-dpi-tools-for-biometric-verification-id-issuance-and-service-access>). [Government payroll and Somali Financial Management Information System (SFMIS)](<https://en.goobjoog.com/somalia-to-link-government-payroll-system-with-national-id-database/>). [National identification system](<https://en.goobjoog.com/somalia-to-link-government-payroll-system-with-national-id-database/>). [High School Certificate System (HSC)](<https://govstack.global/showcase/somalia-hsc/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the government's online services check the user through the national authentication service.

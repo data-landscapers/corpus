@@ -10,4 +10,4 @@
 
 ***Also on file***. [Flooz](<https://www.otr.tg/index.php/en/1619-la-plateforme-de-declaration-et-de-paiement-en-ligne-de-la-taxe-professionnelle-unique-e-tpu-officiellement-lancee.html>); [Mixx by Yas](<https://www.otr.tg/index.php/en/1619-la-plateforme-de-declaration-et-de-paiement-en-ligne-de-la-taxe-professionnelle-unique-e-tpu-officiellement-lancee.html>); [certified electronic invoicing](<https://www.togofirst.com/en/economic-governance/1409-20049-togo-s-tax-authority-employers-discuss-certified-e-invoicing-reform>); [facture electronique certifiee](<https://www.togofirst.com/fr/gouvernance-economique/0701-17922-togo-quelques-innovations-fiscales-de-la-loi-de-finances-2026>); [PI-SPI](<https://www.togofirst.com/en/itc/1811-17593-bceao-launches-developer-sandbox-for-instant-payments>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows electronic filing and payment in service for the main taxes and for customs duties.

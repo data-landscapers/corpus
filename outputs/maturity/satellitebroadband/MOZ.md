@@ -8,4 +8,4 @@
 
 ***Also on file***. [Starlink](<https://clubofmozambique.com/news/starlink-vodacom-bring-hope-to-flood-hit-mozambique/>); [Starlink Direct-to-Cell](<https://www.techinafrica.com/starlink-partners-airtel-vodacom-rival-ally/>); [Globalstar](<https://itweb.africa/article/amazons-9bn-satellite-deal-set-to-benefit-africa/kLgB17ezwwgM59N4>); [ANGOSAT-2](<https://www.itweb.africa/article/tmcel-begins-angosat-2-satellite-trials/JN1gPvOAwolMjL6m>).
 
-***Not found***. No regulator's count of satellite broadband subscribers has been found.
+***Not found***. No source found shows that the regulator's figures show satellite broadband subscribers in half or more of the country's regions or provinces.

@@ -10,4 +10,4 @@
 
 ***Also on file***. [www.ralemali.ml](<https://mali24.info/mali-la-revision-annuelle-des-listes-electorales-de-2025-prevue-du-1er-octobre-au-31-decembre/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that the voters' roll holds 90 per cent or more of the people of voting age.

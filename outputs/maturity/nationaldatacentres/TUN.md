@@ -10,4 +10,4 @@
 
 ***Also on file***. [Syntys Tunisia data centres](<https://www.ooredoo.com/wp-content/uploads/2025/11/Data-centres_Syntys.pdf>). [Syntys Tunisia data centre](<https://www.ooredoo.com/wp-content/uploads/2025/11/Digital-Infrastructure-and-Platforms-1.pdf>). [Data Center Kairouan](<https://www.tekiano.com/2017/07/11/tunisie-telecom-dote-kairouan-dun-data-center-denvergure/>). [Atlax](<https://www.thd.tn/pourquoi-meninx-a-change-le-nom-de-son-data-center-d-enfidha-et-a-cree-deux-nouvelles-entreprises/>). [Tunisian sovereign cloud](<https://www.lapresse.tn/2026/09/29/telehealth-connect-tunisia-2026-la-tunisie-veut-faire-du-numerique-un-levier-dequite-en-sante/>). [Fully Tunisian cloud solutions (Ministry of Health plan)](<https://iafrica.com/tunisia-advances-digital-health-reform-with-ai-and-national-cloud-strategy/>).
 
-***Not found***. Both Tier ratings are the operators' own. No certifier is named for Orange's centre.
+***Not found***. No source found shows that half or more of the government's systems are hosted in nationally owned data centres in the country.

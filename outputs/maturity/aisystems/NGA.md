@@ -10,4 +10,4 @@
 
 ***Also on file***. [AFRIDATA data centres](<https://techcabal.com/2026/10/26/infragora-1-billion-data-centres/>).
 
-***Not found***. No user of national AI computing is named or counted. The N-ATLAS figures carry no date range.
+***Not found***. No source found shows that half or more of the country's public universities or research institutes use its national AI computing, models or datasets.

@@ -8,4 +8,4 @@
 
 ***Also on file***. [2Africa](<https://www.linkedin.com/posts/wiocc_carrier-ip-transit-wiocc-leading-ipt-activity-7495434940877197313-B4on>); [Equiano](<https://www.linkedin.com/posts/wiocc_carrier-ip-transit-wiocc-leading-ipt-activity-7495434940877197313-B4on>); [WACS](<https://www.linkedin.com/posts/wiocc_carrier-ip-transit-wiocc-leading-ipt-activity-7495434940877197313-B4on>); [EASSy](<https://www.linkedin.com/posts/wiocc_carrier-ip-transit-wiocc-leading-ipt-activity-7495434940877197313-B4on>); [2Africa West](<https://www.mobileeurope.co.uk/csquared-boosts-internet-resilence-integrating-with-2africa-west/>); [Via Africa](<https://techcabal.com/2026/05/23/orange-backed-subsea-cable-to-connect-nigeria-19-other-countries/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that two independent routes are in service, and half or more of the country's internet providers buy capacity on them on open-access or regulated wholesale terms.

@@ -10,4 +10,4 @@
 
 ***Also on file***. [National Misinformation and Disinformation Response Centre (NMDRC)](<https://grts.gm/news-article-details/news/gambia-launches-west-africas-first-ai-centre-to-fight-fake-news>).
 
-***Not found***. No source found since October 2023 reports measured results of a sectoral AI system.
+***Not found***. No source found shows that AI tools are in routine use in three or more of the African Union's four core sectors (agriculture, education, health, climate), with a figure for the use in each.

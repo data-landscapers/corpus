@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "eservices",
-      "stage": "5",
+      "stage": "4",
       "services": "inservice",
       "gateway": "single",
       "usage": "published",
       "cap": "",
       "flags": "",
       "stage_sources": "BEN-016;BEN-023;BEN-019",
-      "gaps": "",
-      "note": "Restaged by hand 2026-11-11 (housekeeping 57): users sign in to one account on service-public.bj to submit and track requests (BEN-023), and over 50 institutions offer services through it (BEN-012), so one sign-in reaches several ministries; its published request counts give 5.",
-      "as_at": "2026-11-11"
+      "gaps": "No source found shows that half or more of government services can be completed through one national portal, and its use is reported.",
+      "note": "Restaged by hand 2026-11-11 (housekeeping 57): users sign in to one account on service-public.bj to submit and track requests (BEN-023), and over 50 institutions offer services through it (BEN-012), so one sign-in reaches several ministries; its published request counts give 5. On the stage 5 standard (R210) this is 4: 'over 210 fully online'; portal home page showed 131 of 1,208 in November 2026.",
+      "as_at": "2026-12-31"
     }
   ]
 }

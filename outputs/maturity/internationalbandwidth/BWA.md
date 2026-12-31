@@ -8,4 +8,4 @@
 
 ***Also on file***. [Digital Delta Data Centre](<https://www.bofinet.co.bw/uploads/571/01M07F2TQ2HE6M06GD31SSDFZG.pdf>); [EASSy](<https://data-landscapers.com/lab/2026/06/03/cable-factsheet/>); [WACS](<https://data-landscapers.com/lab/2026/06/03/cable-factsheet/>); [Equiano](<https://data-landscapers.com/lab/2026/06/03/cable-factsheet/>); [2Africa](<https://data-landscapers.com/lab/2026/06/03/cable-factsheet/>); [WIOCC](<https://www.trade.gov/country-commercial-guides/botswana-telecommunications>).
 
-***Not found***. No source found says other operators buy capacity at the landing station or on the cable.
+***Not found***. No source found shows that two independent routes are in service, and half or more of the country's internet providers buy capacity on them on open-access or regulated wholesale terms.

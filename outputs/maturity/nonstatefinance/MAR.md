@@ -10,4 +10,4 @@
 
 ***Also on file***. [Bidra Innovation Ventures](<https://techtrends.africa/the-rise-of-african-corporate-venture-capital/>), the venture arm of the fertiliser group OCP. The [Startup Catalytic Fund](<https://themoroccopost.com/morocco-targets-258-million-in-startup-financing-through-new-venture-capital-mechanism/>), run by the digital ministry and managed by Tamwilcom.
 
-***Not found***. No source found from 2024 on shows the state bringing private money into a public digital project.
+***Not found***. No source found shows that from 2024 on, 10 per cent or more of the finance for the country's public digital programmes came from private investors or its own capital market.

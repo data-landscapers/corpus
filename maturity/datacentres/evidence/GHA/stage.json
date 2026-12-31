@@ -9,7 +9,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "GHA-027;GHA-029",
-      "gaps": "No source found says a global cloud provider sells its services from a cloud region in the country.",
+      "gaps": "No source found shows that 30 per cent or more of the country's internet content or traffic is served from data centres in the country.",
       "note": "Stage 4c 2026-11-12: NITA's certified Tier 3 data centre serves public institutions and private businesses (GHA-029, 2024), a second facility for hire at Tier III beside Onix Accra (GHA-027). No cloud region is stated, so not 5.",
       "as_at": "2026-11-12"
     }

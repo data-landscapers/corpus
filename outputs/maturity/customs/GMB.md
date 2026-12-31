@@ -10,4 +10,4 @@
 
 ***Also on file***. [Single Window Registry](<https://easybusiness.gov.gm/>); [Duty Waiver Application System](<https://thepoint.gm/africa/gambia/national-news/govt-promises-duty-waiver-decision-in-72-hrs-with-new-digital-system>); [Gambia National Single Window E-Tracking System](<https://www.gra.gm/news/107bbe18-78bb-11ee-9b31-029254d29bb1>).
 
-***Not found***. No source found since October 2023 says customs exchanges data electronically with another country.
+***Not found***. No source found shows that half or more of import and export declarations or permits go through the single window.

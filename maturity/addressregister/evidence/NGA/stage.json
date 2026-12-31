@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "NGA-001;NGA-007;NGA-006",
-      "gaps": "No use of the postcode by another public service is recorded. NIMC and NIPOST signed a memorandum in July 2026 to put postcode retrieval on the NIN platform; nothing found says it is live.",
+      "gaps": "No source found shows that half or more of the country's households or buildings have an address in the system, and the post, emergency services or utilities use it.",
       "note": "The postcode is in service and codes every addressable building, so nationwide. The July 2026 NIMC memorandum describes an integration users would soon reach, which is not use, so not stage 5.",
       "as_at": "2026-11-23"
     }

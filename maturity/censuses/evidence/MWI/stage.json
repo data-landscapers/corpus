@@ -9,10 +9,10 @@
       "survey": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "MWI-009;MWI-010;MWI-002",
-      "gaps": "No source found says whether the census figures are preliminary or final results.",
-      "note": "Figures from the 2018 census report are cited, and the statistics office published household survey reports in December 2025 and June 2026. Every step is met, so 5.",
-      "as_at": "2026-12-30"
+      "stage_sources": "MWI-002;MWI-010;MWI-008;MWI-009",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): 2018 census report published; DHS 2024 and sixth Integrated Household Survey published. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

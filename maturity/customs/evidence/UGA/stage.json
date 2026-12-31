@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "customs",
-      "stage": "5",
+      "stage": "4",
       "system": "inservice",
       "window": "window",
       "exchange": "exchange",
       "cap": "",
       "flags": "",
       "stage_sources": "UGA-006;UGA-010",
-      "gaps": "",
-      "note": "A KRA officer writing for the WCO says the EAC Single Customs Territory Centralized Platform has carried Uganda's declarations and scanned-cargo images since July 2024, so stage 5. The Uganda Electronic Single Window had 22 agencies operational in June 2024.",
-      "as_at": "2026-12-19"
+      "gaps": "No source found shows that half or more of import and export declarations or permits go through the single window.",
+      "note": "A KRA officer writing for the WCO says the EAC Single Customs Territory Centralized Platform has carried Uganda's declarations and scanned-cargo images since July 2024, so stage 5. The Uganda Electronic Single Window had 22 agencies operational in June 2024. On the stage 5 standard (R210) this is 4: No share of declarations or permits. A 2022 donor evaluation says all trade transactions go through the single window while only 10 of 20 agencies were interfaced.",
+      "as_at": "2026-12-31"
     }
   ]
 }

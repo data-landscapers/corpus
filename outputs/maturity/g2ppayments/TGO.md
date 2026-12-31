@@ -10,4 +10,4 @@
 
 ***Also on file***. [PayHub](<https://actu-togo.tg/2026/08/04/togo-paiements-des-allocations-de-retraite-les-beneficiaires-invites-a-utiliser-le-numero-vert-8220/>). [PI-SPI](<https://www.togofirst.com/en/itc/1811-17593-bceao-launches-developer-sandbox-for-instant-payments>). [Mixx by Yas](<https://www.republiquetogolaise.tg/social/1606-11993-pensions-de-retraite-la-crt-met-fin-aux-paiements-en-especes>). [Flooz](<https://www.republiquetogolaise.tg/social/1606-11993-pensions-de-retraite-la-crt-met-fin-aux-paiements-en-especes>).
 
-***Not found***. No source shows civil service salaries paid digitally.
+***Not found***. No source found shows that half or more of government payments to people (transfers, salaries and pensions) are made digitally.

@@ -8,4 +8,4 @@
 
 ***Also on file***. [GIMACPAY](<https://leconomie.info/article/paiements-numeriques-gimacpay-enregistre-203-millions-de-transactions-pour-863-milliards-de-fcfa-en-2025>); [ARTF digital platform and electronic payment terminals (TPE)](<https://www.adiac-congo.com/content/transfert-de-fonds-lusage-des-terminaux-de-paiement-electronique-entrera-en-vigueur-des>); [ARTF digital platform](<https://www.aci.cg/congo-finances-vers-la-digitalisation-du-secteur-des-transferts-de-fonds-pour-une-meilleure-transparence/>); [FOUTA](<https://sgg.cg/JO/2026/congo-jo-2026-24-2.pdf>).
 
-***Not found***. No rule has been found that makes mobile money providers and banks connect. None has been found for a national or regional switch.
+***Not found***. No source found shows that the rule that opens payment infrastructure to providers that are not banks has been applied repeatedly in the past three years: four or more cases, or an official count.

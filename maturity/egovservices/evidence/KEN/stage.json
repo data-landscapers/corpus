@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "eservices",
-      "stage": "5",
+      "stage": "4",
       "services": "inservice",
       "gateway": "single",
       "usage": "published",
       "cap": "",
       "flags": "",
       "stage_sources": "KEN-021;KEN-008;KEN-014",
-      "gaps": "No 2026 count of transactions through eCitizen has been found.",
-      "note": "eCitizen carries services of more than 350 agencies on one account linked to the national registers (KEN-002, KEN-008). A May 2026 government presentation gives over 15 million active accounts (KEN-021), a published use figure, so stage 5 stands.",
-      "as_at": "2026-11-09"
+      "gaps": "No source found shows that half or more of government services can be completed through one national portal, and its use is reported.",
+      "note": "eCitizen carries services of more than 350 agencies on one account linked to the national registers (KEN-002, KEN-008). A May 2026 government presentation gives over 15 million active accounts (KEN-021), a published use figure, so stage 5 stands. On the stage 5 standard (R210) this is 4: Operator's own count of services onboarded, not completed online; the audit found about a fifth active.",
+      "as_at": "2026-12-31"
     }
   ]
 }

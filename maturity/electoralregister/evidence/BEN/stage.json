@@ -9,10 +9,10 @@
       "linked": "linked",
       "cap": "",
       "flags": "",
-      "stage_sources": "BEN-006;BEN-008",
+      "stage_sources": "BEN-016;BEN-017",
       "gaps": "",
-      "note": "Reassessed 2026-11-03: ANIP says the electoral list is extracted from the civil register that also issues ID cards, and a death in the RNPP removes the voter.",
-      "as_at": "2026-11-03"
+      "note": "Stage 5 standard (R210): Counted from rows: 7,897,287 electors in April 2026 against a voting-age population of 7,599,871, about 104%. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

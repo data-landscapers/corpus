@@ -12,4 +12,4 @@
 
 ***Also on file***. [Ghana Electronic Document Wallet (GEDW)](<https://nita.gov.gh/gedw-stakeholder-engagement/>); [G-Cloud](<https://imaniafrica.org/2026/10/the-missing-plumbing-of-the-state-why-ghanas-next-digital-leap-depends-on-a-whole-of-government-data-exchange/>).
 
-***Not found***. No sources found since November 2023 name three systems that government staff built, run or maintain.
+***Not found***. No source found shows that half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are built, run or maintained by the government's own staff.

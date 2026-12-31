@@ -8,4 +8,4 @@
 
 ***Also on file***. [Data Protection Act No. 18 of 2024](<https://www.mmegi.bw/news/govt-e-payslip-fails-data-protection-compliance-test/news>).
 
-***Not found***. No count of the authority's decisions, fines or settled complaints for the last two years has been found.
+***Not found***. No source found shows that the authority has settled half or more of the complaints it received, for a quarter or more ending within the past two years.

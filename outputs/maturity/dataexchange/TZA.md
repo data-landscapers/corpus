@@ -10,4 +10,4 @@
 
 ***Also on file***. [GePG](<https://www.monitor.co.ug/uganda/news/national/tanzania-s-govtech-success>); [Jamii Namba](<https://www.mawasiliano.go.tz/news/hakikisheni-mnapata-namba-ya-nida-jamii-namba-waziri-mkuu-majaliwa>); [Jamii Portal](<https://www.mawasiliano.go.tz/news/hakikisheni-mnapata-namba-ya-nida-jamii-namba-waziri-mkuu-majaliwa>); [NaPA](<https://www.mawasiliano.go.tz/news/hakikisheni-mnapata-namba-ya-nida-jamii-namba-waziri-mkuu-majaliwa>); [Jamii Kadi](<https://www.mawasiliano.go.tz/news/mfumo-wa-jamii-x-change-kuunganisha-mifumo-ya-tehama-ya-kisekta>); [Jamii Malipo](<https://www.mawasiliano.go.tz/news/mfumo-wa-jamii-x-change-kuunganisha-mifumo-ya-tehama-ya-kisekta>).
 
-***Not found***. No source found since October 2023 gives a figure for the exchanges through the platform.
+***Not found***. No source found shows that half or more of ministries and agencies exchange data through the platform in routine use.

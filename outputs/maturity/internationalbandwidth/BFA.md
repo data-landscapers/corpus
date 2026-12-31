@@ -8,4 +8,4 @@
 
 ***Also on file***. [2Africa West](<https://www.mobileeurope.co.uk/csquared-boosts-internet-resilence-integrating-with-2africa-west/>); [CSquared terrestrial backbone](<https://www.mobileeurope.co.uk/csquared-boosts-internet-resilence-integrating-with-2africa-west/>). [Nigeria connectivity link via Niger and Benin](<https://www.agenceecofin.com/actualites-numerique/1708-140913-le-burkina-faso-se-tourne-vers-le-nigeria-pour-son-acces-a-la-connectivite-internationale>); [Project Pont (Nigeria 90,000 km open-access national fibre network)](<https://burkina24.com/2026/08/12/cooperation-numerique-sous-regionale-le-burkina-faso-et-le-nigeria-sallient-pour-accelerer-leur-transformation-digitale/>).
 
-***Not found***. No source found says other operators buy capacity at the landing station or on the international routes. No source found says they run on open-access or wholesale terms.
+***Not found***. No source found shows that two independent routes are in service, and half or more of the country's internet providers buy capacity on them on open-access or regulated wholesale terms.

@@ -1,6 +1,6 @@
 # International internet bandwidth: fibre routes to the rest of the world
 
-*As at 2026-11-09.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The African Union's Digital Transformation Strategy 2020–2030 asks every membe
 | 2 Preparing | Yes to 1: one route |
 | 3 Establishing | Yes to 2: two or more routes, sharing one landing station or one neighbour, or with no high-capacity cable |
 | 4 Operating | Yes to 3 and 3a: two independent routes, and a high-capacity cable carries the country's traffic |
-| 5 Mature | Yes to 4: two independent routes, a high-capacity cable, and capacity sold to other operators |
+| 5 Mature | Two independent routes are in service, and half or more of the country's internet providers buy capacity on them on open-access or regulated wholesale terms. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 11 |
-| 4 Operating | 10 |
+| 5 Mature | 0 |
+| 4 Operating | 21 |
 | 3 Established | 23 |
 | 2 Nascent | 8 |
 | 1 Absent | 1 |
@@ -30,94 +30,13 @@ The African Union's Digital Transformation Strategy 2020–2030 asks every membe
 
 ## Countries
 
-### Angola: 5 Mature
+### Angola: 4 Operating
 
 Angola has cables landing at two Luanda stations and a land link to Namibia (2026), and capacity is sold wholesale on SACS.
 
 - Yuri Silva says a terrestrial fibre link already exists between Santa Clara in Angola and Ondjiva in Namibia, over which the two operators provide services in both directions, besides the submarine cables landing at Sangano and Cacuaco in Luanda ([source, 2026-07](https://pti.ao/angola-telecom-preve-operacao-do-cabo-submarino-sarssy-ate-2027/)).
 - The minister listed among Angola's sector investments the entry into operation of the 2Africa submarine cable, besides the SACS and WACS systems, i.e. three submarine systems in service; no landing stations are named and the date is the article's date ([source, 2026-04-28](https://angop.ao/noticias/tecnologia/centro-de-dados-do-governo-representa-afirmacao-da-soberania-digital-de-angola-ministro/)).
 - Ciena states Angola Cables sells wholesale capacity on its SACS and MONET cables to hyperscale, cloud, wholesale, content and enterprise customers, from a single 100 Gbps to a full fibre pair, including spectrum ([source, 2026-09-29](https://www.ciena.com/about/newsroom/press-releases/angola-cables-boosts-capacity-across-monet-and-sacs-submarine-cable-systems-with-ciena-technology)).
-
-### DR Congo: 5 Mature
-
-Two independent fibre routes abroad by 2026, and other operators buy capacity on them.
-
-- Paratus Group (press release republished by ITWeb Africa) says it switched on on 2026-02-09 the 2,000km protected terrestrial G2M fibre route from Goma in eastern DRC via Kigali (Rwanda), Kampala (Uganda) and Nairobi (Kenya) to Mombasa on the coast, now live and carrying traffic, linking DRC to coastal subsea cable capacity ([source, 2026-02-09](https://itweb.africa/article/paratus-lights-up-new-east-africa-fibre-highway-linking-goma-to-mombasa/wbrpOqg2aJQMDLZn)).
-- Airtel Congo RDC SA says it became the first operator in DRC to put the first phase of the 2Africa submarine cable into service, activating an initial 200 Gbps on 2025-12-18; the document names no landing station ([source, 2025-12-18](https://fr.linkedin.com/posts/airteldrc_airtel-congo-rdc-sa-1er-r%C3%A9seau-%C3%A0-mettre-activity-7407828782549655552-0p5z)).
-- Paratus says the G2M Goma-Mombasa route is already carrying traffic for its first wholesale customers and is designed for carriers, ISPs and enterprises, i.e. operators other than the owner buy capacity on it ([source, 2026-02-09](https://itweb.africa/article/paratus-lights-up-new-east-africa-fibre-highway-linking-goma-to-mombasa/wbrpOqg2aJQMDLZn)).
-
-### Djibouti: 5 Mature
-
-Two independent routes and a high-capacity cable by 2024, with over 50 operators buying capacity at the landing stations; open-access terms are not known.
-
-- Djibouti Telecom operates two landing stations: YAC A (AAE1, ADEN-DJIBOUTI, SEACOM, SMW3, DARE1) and Haramous (EIG, EASSy, SMW5), 8 submarine systems in service, plus terrestrial cables to Ethiopia and Somalia ([source, 2021-10-18](https://www.submarinenetworks.com/en/nv/news/djibouti-telecom-builds-a-new-cable-landing-station-in-djibouti-city)).
-- DCD states Djibouti City is a landing station for several cable systems including 2Africa, Seacom, Sea-Me-We-6, AAE-1 and DARE (Djibouti Africa Regional Express), all at the one city (not recorded as independent) ([source, 2026-02](https://www.datacenterdynamics.com/en/news/ethio-telecom-djibouti-telecom-and-sudatel-group-sign-strategic-fiber-agreement/)).
-- Djibouti Telecom says its cable infrastructure serves more than 50 telecom operators with connections to more than 90 countries, who can switch between cables there ([source, 2024-05](https://magazinedelafrique.com/african-business/vers-un-hub-numerique-mondial/)).
-
-### Egypt: 5 Mature
-
-Two independent fibre routes abroad by 2025, and other operators buy capacity on them.
-
-- Telecom Egypt's brochure says it owns and operates 10 in-service subsea landing stations (Abu Talat 1, Abu Talat 2, Alexandria, Hod el Dars, Port Said 1, Ras Ghareb, Sidi Kerir, Suez, Zafarana 1, Zafarana 2) and its network connects 12 subsea systems from the East and 14 from the West, so routes land at different stations on the Red Sea and Mediterranean coasts; brochure dated 2025-01-10 (PDF creation date) ([source, 2025-01](https://te.eg/interactivemap/assets/downloads/Telecom_Egypt_The_Digital_Hub.pdf)).
-- Telecom Egypt says the 2Africa cable lands in Egypt at Ras Ghareb on the Red Sea and Port Said on the Mediterranean, joined by two trans-Egypt terrestrial routes, and its core infrastructure is complete; as_of is the press release date ([source, 2025-11-19](https://ir.te.eg/en/CorporateNews/PressRelease/232/The-Completion-of-2Africa-A-Consortium-Milestone-for-Global-Connectivity)).
-- Telecom Egypt describes WeConnect as an open, neutral, transparent ecosystem for cross-connecting subsea cable systems landing at different Egyptian stations, with international operators, local ISPs and cloud/OTT players listed as clients, and describes its Smart Village data hub as open access; brochure dated 2025-01-10 ([source, 2025-01](https://te.eg/interactivemap/assets/downloads/Telecom_Egypt_The_Digital_Hub.pdf)).
-
-### Mozambique: 5 Mature
-
-Two independent fibre routes abroad by 2025, and other operators buy capacity on them.
-
-- Submarine Networks (31 July 2025) states 2Africa has two Mozambique landing points, Maputo and Nacala, and that EASSy and SEACOM both land in Maputo, so a cable in service at Nacala is separate from those at Maputo ([source, 2025-07](https://www.submarinenetworks.com/en/systems/asia-europe-africa/2africa/wiocc-and-tmcel-partner-to-boost-2africa-connectivity-in-mozambique)).
-- SDxCentral (15 August 2023) reports Vodacom said the 2Africa cable officially launched in Mozambique at Nacala-Porto, after landing in Maputo in February 2023; Vodacom is the project partner ([source, 2023-08](https://www.sdxcentral.com/news/east-africa-portion-of-2africa-cable-goes-live-in-mozambique-and-tanzania/)).
-- WIOCC and Tmcel signed a framework agreement on 23 July 2025 in Maputo under which WIOCC delivers capacity on the 2Africa East subsea cable and terrestrial routes into South Africa to Tmcel, as reported by Submarine Networks ([source, 2025-07-23](https://www.submarinenetworks.com/en/systems/asia-europe-africa/2africa/wiocc-and-tmcel-partner-to-boost-2africa-connectivity-in-mozambique)).
-
-### Namibia: 5 Mature
-
-Namibia has two submarine cables and a land route to Johannesburg (2026), and other operators buy capacity on the Equiano cable.
-
-- Paratus Namibia says it is the landing partner for the Equiano submarine cable in Namibia, also has access to WACS, and runs its own Trans-Kalahari fibre route from Windhoek to Johannesburg as another route out of the country ([source, 2026-10-29](https://paratus.africa/namibia/news/paratus-namibia-continues-to-reshape-the-connectivity-landscape/)).
-- Telecom Namibia states that Namibia has two subsea cables in service, the existing WACS and Equiano, which it activated on 31 July 2024 at its new Equiano Cable Station in Swakopmund (100G Swakopmund-Johannesburg link); the WACS landing station is not named ([source, 2024-07-31](https://www.telecom.na/media-centre/797-telecom-namibia-celebrates-32-years-with-historic-inauguration-of-the-%E2%80%9Ctelecom-namibia-equiano-cable-station%E2%80%9D-and-activation-of-capacity-on-equiano-subsea-cable)).
-- Telecom Namibia states Equiano was co-landed at Swakopmund alongside Paratus, so a second operator (Paratus) holds its own capacity on the cable (minister's remark on collaborative co-landing) ([source, 2024-07-31](https://www.telecom.na/media-centre/797-telecom-namibia-celebrates-32-years-with-historic-inauguration-of-the-%E2%80%9Ctelecom-namibia-equiano-cable-station%E2%80%9D-and-activation-of-capacity-on-equiano-subsea-cable)).
-- Per Telecom Namibia's own release, Telecom Namibia (landing party at its Swakopmund landing station) will give Angola Telecom, another operator, an initial dedicated 1 Tbps of capacity on the Equiano cable and host Angola Telecom's equipment there, under a master service agreement signed 12 June 2026 ([source, 2026-06-12](https://telecom.na/media-centre/910-telecom-namibia,-angola-telecom,-and-satcab-sign-landmark-sarssy-and-equiano-submarine-cable-systems-master-service-agreement-in-angola)).
-
-### Nigeria: 5 Mature
-
-Two independent fibre routes abroad by 2025, and other operators buy capacity on them.
-
-- Nigeria's international cables land at two stations: most at Lagos, and 2Africa at Qua Iboe, Akwa Ibom, the first landing outside Lagos, with PR1 Port Harcourt providing an alternate route when Lagos is disrupted (TechCabal) ([source, 2025-12](https://techcabal.com/2026/02/09/equinix-opens-first-south-south-data-centre/)).
-- TechAfrica News says the 2Africa cable was declared complete and activated in late 2025, with MTN GlobalConnect (Bayobab) leading the landing in Nigeria ([source, 2025](https://techafricanews.com/2026/02/12/2africa-is-here-how-africa-can-capture-the-full-potential-of-the-subsea-cable/)).
-- Equinix/MainOne provides the 2Africa landing facilities, middle-mile fibre and carrier-neutral data centre PR1 so network operators, cloud providers and enterprises can plug into the capacity; the cable itself belongs to a consortium (TechCabal) ([source, 2026-02](https://techcabal.com/2026/02/09/equinix-opens-first-south-south-data-centre/)).
-
-### Senegal: 5 Mature
-
-A land route and several cables, among them 2Africa, carried traffic abroad by 2025, and other operators reach the cables at a neutral facility.
-
-- Phase 3 Telecom says it and Sonatel have activated a 3,500 km terrestrial fibre route from Lagos to Dakar via Benin, Togo and Ghana, as a land alternative to subsea cables ([source, 2025-05-06](https://www.phase3telecom.com/phase-3-and-sonatel-unveils-3500km-terrestrial-fibre-route/)).
-- Sonatel's own press release says the 2Africa cable, in service since December 2025 with 180 Tbit/s nominal capacity, lands in Senegal at a station Sonatel built ([source, 2025-12](https://sonatel.sn/sonatel-annonce-la-mise-en-service-du-cable-sous-marin-2africa-le-plus-performant-jamais-deploye-en-afrique/)).
-- Onix, quoted by DCD, says its neutral colocation facility at the 2Africa landing station in Dakar lets customers connect to all submarine cables in Senegal in a wholesale environment ([source, 2023-02-16](https://www.datacenterdynamics.com/en/news/onix-data-centers-expands-into-dakar-senegal/)).
-
-### Somalia: 5 Mature
-
-Two independent fibre routes abroad by 2022, and other operators buy capacity on them.
-
-- DatacenterDynamics lists Somalia's current landings as DARE1 at Mogadishu and Bosaso and Gulf2Africa (G2A) at Bosaso and Berbera, so two cables land at different stations ([source, 2022-11-02](https://www.datacenterdynamics.com/en/news/hormuud-telecom-cable-landing-station-construction-completed-in-somalia/)).
-- The Star reports Somcable Submarine Network (Somaliland-based) operates two international subsea landings, 2Africa and PEACE, at the Port of Berbera, which its CTO calls two physically diverse routes ([source, 2026-09-14](https://www.the-star.co.ke/news/2026-09-14-kenyas-digital-future-takes-shape-as-data-giants-converge-in-nairobi)).
-- DatacenterDynamics reports Hormuud Telecom's newly completed Somali cable landing station (location undisclosed) is open-access and will accommodate various submarine cables ([source, 2022-11-02](https://www.datacenterdynamics.com/en/news/hormuud-telecom-cable-landing-station-construction-completed-in-somalia/)).
-
-### South Africa: 5 Mature
-
-Two independent fibre routes abroad by 2024, and other operators buy capacity on them.
-
-- The Conversation Africa (Jess Auerbach Jahajeeah) says southern Africa's internet comes largely through the landing stations at Melkbosstrand near Cape Town and Mtunzini in northern KwaZulu-Natal, both in South Africa; no cables are named ([source, 2024-03-15](https://theconversation.com/undersea-cables-for-africas-internet-retrace-history-225912)).
-- Bayobab (MTN Group) says the 2Africa West route is open for business with South African landings at Yzerfontein and Duynefontein ([source, 2025-12-04](https://bayobab.africa/2africa-west-seamless-connectivity-at-scale/)).
-- Xalam Analytics states South Africa's wholesale fibre regulatory regime is the most open in Africa, with highly competitive terrestrial fibre and international bandwidth markets ([source, 2026-01](https://cms.d4dhub.eu/assets/Initiatives/Data-Governance-in-Africa/Digital-Investment-Facility/Data-Center-Market-Briefs-South-Africa-2026.pdf)).
-
-### Tunisia: 5 Mature
-
-Two independent fibre routes abroad by 2026, and other operators buy capacity on them.
-
-- The US ITA commercial guide says Tunisie Telecom, the leading international connectivity provider, manages three sub-sea cables, including a Kelibia (Tunisia) to Mazara (Italy) cable; the other two are not named ([source, 2026-02-26](https://www.trade.gov/country-commercial-guides/tunisia-telecommunications-equipment-services)).
-- La Presse reports Orange Tunisie announced on 24 June 2026 that MEDUSA is in operational service via the Bizerte landing station, carrying its first international traffic; four fibre pairs of 24 Tbps each ([source, 2026-06-24](https://www.lapresse.tn/2026/06/24/le-cable-medusa-desormais-operationnel-la-tunisie-renforce-sa-connectivite-internationale/)).
-- Medusa describes its system as carrier-neutral, and Tunisie Telecom's CEO says the Bizerte landing raises Tunisie Telecom's international capacity eightfold, while Orange Tunisia hosts the landing ([source, 2025-10-31](https://medusascs.com/news/medusa-submarine-cable-system-lands-in-bizerte/)).
 
 ### Benin: 4 Operating
 
@@ -145,6 +64,30 @@ Congo has two submarine cables and fibre links to five neighbours (2025); whethe
 
 - Minister Léon Juste Ibombo said on 14 May 2025 that Congo is interconnected by fibre optic cable with DRC, Gabon, Central African Republic, Cameroon and Angola, and has landed the 2Africa submarine cable off Pointe-Noire ([source, 2025-05-14](https://labreveonline.com/osiane-le-congo-et-5-pays-voisins-desormais-interconnectes-par-fibre-optique/)).
 - DCD reports President Sassou N'Guesso activated Congo's connection to the 2Africa cable at Pointe-Noire on 28 February 2024 ([source, 2024-02-28](https://www.datacenterdynamics.com/en/news/republic-of-congo-launches-data-center-in-pointe-noire-for-2africa-cable)).
+
+### DR Congo: 4 Operating
+
+Two independent fibre routes abroad by 2026, and other operators buy capacity on them.
+
+- Paratus Group (press release republished by ITWeb Africa) says it switched on on 2026-02-09 the 2,000km protected terrestrial G2M fibre route from Goma in eastern DRC via Kigali (Rwanda), Kampala (Uganda) and Nairobi (Kenya) to Mombasa on the coast, now live and carrying traffic, linking DRC to coastal subsea cable capacity ([source, 2026-02-09](https://itweb.africa/article/paratus-lights-up-new-east-africa-fibre-highway-linking-goma-to-mombasa/wbrpOqg2aJQMDLZn)).
+- Airtel Congo RDC SA says it became the first operator in DRC to put the first phase of the 2Africa submarine cable into service, activating an initial 200 Gbps on 2025-12-18; the document names no landing station ([source, 2025-12-18](https://fr.linkedin.com/posts/airteldrc_airtel-congo-rdc-sa-1er-r%C3%A9seau-%C3%A0-mettre-activity-7407828782549655552-0p5z)).
+- Paratus says the G2M Goma-Mombasa route is already carrying traffic for its first wholesale customers and is designed for carriers, ISPs and enterprises, i.e. operators other than the owner buy capacity on it ([source, 2026-02-09](https://itweb.africa/article/paratus-lights-up-new-east-africa-fibre-highway-linking-goma-to-mombasa/wbrpOqg2aJQMDLZn)).
+
+### Djibouti: 4 Operating
+
+Two independent routes and a high-capacity cable by 2024, with over 50 operators buying capacity at the landing stations; open-access terms are not known.
+
+- Djibouti Telecom operates two landing stations: YAC A (AAE1, ADEN-DJIBOUTI, SEACOM, SMW3, DARE1) and Haramous (EIG, EASSy, SMW5), 8 submarine systems in service, plus terrestrial cables to Ethiopia and Somalia ([source, 2021-10-18](https://www.submarinenetworks.com/en/nv/news/djibouti-telecom-builds-a-new-cable-landing-station-in-djibouti-city)).
+- DCD states Djibouti City is a landing station for several cable systems including 2Africa, Seacom, Sea-Me-We-6, AAE-1 and DARE (Djibouti Africa Regional Express), all at the one city (not recorded as independent) ([source, 2026-02](https://www.datacenterdynamics.com/en/news/ethio-telecom-djibouti-telecom-and-sudatel-group-sign-strategic-fiber-agreement/)).
+- Djibouti Telecom says its cable infrastructure serves more than 50 telecom operators with connections to more than 90 countries, who can switch between cables there ([source, 2024-05](https://magazinedelafrique.com/african-business/vers-un-hub-numerique-mondial/)).
+
+### Egypt: 4 Operating
+
+Two independent fibre routes abroad by 2025, and other operators buy capacity on them.
+
+- Telecom Egypt's brochure says it owns and operates 10 in-service subsea landing stations (Abu Talat 1, Abu Talat 2, Alexandria, Hod el Dars, Port Said 1, Ras Ghareb, Sidi Kerir, Suez, Zafarana 1, Zafarana 2) and its network connects 12 subsea systems from the East and 14 from the West, so routes land at different stations on the Red Sea and Mediterranean coasts; brochure dated 2025-01-10 (PDF creation date) ([source, 2025-01](https://te.eg/interactivemap/assets/downloads/Telecom_Egypt_The_Digital_Hub.pdf)).
+- Telecom Egypt says the 2Africa cable lands in Egypt at Ras Ghareb on the Red Sea and Port Said on the Mediterranean, joined by two trans-Egypt terrestrial routes, and its core infrastructure is complete; as_of is the press release date ([source, 2025-11-19](https://ir.te.eg/en/CorporateNews/PressRelease/232/The-Completion-of-2Africa-A-Consortium-Milestone-for-Global-Connectivity)).
+- Telecom Egypt describes WeConnect as an open, neutral, transparent ecosystem for cross-connecting subsea cable systems landing at different Egyptian stations, with international operators, local ISPs and cloud/OTT players listed as clients, and describes its Smart Village data hub as open access; brochure dated 2025-01-10 ([source, 2025-01](https://te.eg/interactivemap/assets/downloads/Telecom_Egypt_The_Digital_Hub.pdf)).
 
 ### Gabon: 4 Operating
 
@@ -176,12 +119,69 @@ Two independent fibre routes abroad by 2021; no source found says whether other 
 - Afribone Mali says its international links run over optical fibre through Dakar and Abidjan to the ACE and MainOne submarine cables ([source, 2021](https://afribone.com/a-propos/)).
 - Agence Ecofin reports SMTD-SA and Senegal Numerique commissioned on 5 October 2026 a fibre link at Kidira-Diboli joining the Malian and Senegalese backbones, giving landlocked Mali a route to submarine cables (2Africa, ACE, SAT-3 landing in Senegal) and described as an additional corridor to a pre-existing terrestrial axis it does not name ([source, 2026-10-05](https://www.agenceecofin.com/actualites-numerique/0810-142240-le-mali-ouvre-une-nouvelle-route-vers-l-internet-mondial-par-le-senegal)).
 
+### Mozambique: 4 Operating
+
+Two independent fibre routes abroad by 2025, and other operators buy capacity on them.
+
+- Submarine Networks (31 July 2025) states 2Africa has two Mozambique landing points, Maputo and Nacala, and that EASSy and SEACOM both land in Maputo, so a cable in service at Nacala is separate from those at Maputo ([source, 2025-07](https://www.submarinenetworks.com/en/systems/asia-europe-africa/2africa/wiocc-and-tmcel-partner-to-boost-2africa-connectivity-in-mozambique)).
+- SDxCentral (15 August 2023) reports Vodacom said the 2Africa cable officially launched in Mozambique at Nacala-Porto, after landing in Maputo in February 2023; Vodacom is the project partner ([source, 2023-08](https://www.sdxcentral.com/news/east-africa-portion-of-2africa-cable-goes-live-in-mozambique-and-tanzania/)).
+- WIOCC and Tmcel signed a framework agreement on 23 July 2025 in Maputo under which WIOCC delivers capacity on the 2Africa East subsea cable and terrestrial routes into South Africa to Tmcel, as reported by Submarine Networks ([source, 2025-07-23](https://www.submarinenetworks.com/en/systems/asia-europe-africa/2africa/wiocc-and-tmcel-partner-to-boost-2africa-connectivity-in-mozambique)).
+
+### Namibia: 4 Operating
+
+Namibia has two submarine cables and a land route to Johannesburg (2026), and other operators buy capacity on the Equiano cable.
+
+- Paratus Namibia says it is the landing partner for the Equiano submarine cable in Namibia, also has access to WACS, and runs its own Trans-Kalahari fibre route from Windhoek to Johannesburg as another route out of the country ([source, 2026-10-29](https://paratus.africa/namibia/news/paratus-namibia-continues-to-reshape-the-connectivity-landscape/)).
+- Telecom Namibia states that Namibia has two subsea cables in service, the existing WACS and Equiano, which it activated on 31 July 2024 at its new Equiano Cable Station in Swakopmund (100G Swakopmund-Johannesburg link); the WACS landing station is not named ([source, 2024-07-31](https://www.telecom.na/media-centre/797-telecom-namibia-celebrates-32-years-with-historic-inauguration-of-the-%E2%80%9Ctelecom-namibia-equiano-cable-station%E2%80%9D-and-activation-of-capacity-on-equiano-subsea-cable)).
+- Telecom Namibia states Equiano was co-landed at Swakopmund alongside Paratus, so a second operator (Paratus) holds its own capacity on the cable (minister's remark on collaborative co-landing) ([source, 2024-07-31](https://www.telecom.na/media-centre/797-telecom-namibia-celebrates-32-years-with-historic-inauguration-of-the-%E2%80%9Ctelecom-namibia-equiano-cable-station%E2%80%9D-and-activation-of-capacity-on-equiano-subsea-cable)).
+- Per Telecom Namibia's own release, Telecom Namibia (landing party at its Swakopmund landing station) will give Angola Telecom, another operator, an initial dedicated 1 Tbps of capacity on the Equiano cable and host Angola Telecom's equipment there, under a master service agreement signed 12 June 2026 ([source, 2026-06-12](https://telecom.na/media-centre/910-telecom-namibia,-angola-telecom,-and-satcab-sign-landmark-sarssy-and-equiano-submarine-cable-systems-master-service-agreement-in-angola)).
+
+### Nigeria: 4 Operating
+
+Two independent fibre routes abroad by 2025, and other operators buy capacity on them.
+
+- Nigeria's international cables land at two stations: most at Lagos, and 2Africa at Qua Iboe, Akwa Ibom, the first landing outside Lagos, with PR1 Port Harcourt providing an alternate route when Lagos is disrupted (TechCabal) ([source, 2025-12](https://techcabal.com/2026/02/09/equinix-opens-first-south-south-data-centre/)).
+- TechAfrica News says the 2Africa cable was declared complete and activated in late 2025, with MTN GlobalConnect (Bayobab) leading the landing in Nigeria ([source, 2025](https://techafricanews.com/2026/02/12/2africa-is-here-how-africa-can-capture-the-full-potential-of-the-subsea-cable/)).
+- Equinix/MainOne provides the 2Africa landing facilities, middle-mile fibre and carrier-neutral data centre PR1 so network operators, cloud providers and enterprises can plug into the capacity; the cable itself belongs to a consortium (TechCabal) ([source, 2026-02](https://techcabal.com/2026/02/09/equinix-opens-first-south-south-data-centre/)).
+
+### Senegal: 4 Operating
+
+A land route and several cables, among them 2Africa, carried traffic abroad by 2025, and other operators reach the cables at a neutral facility.
+
+- Phase 3 Telecom says it and Sonatel have activated a 3,500 km terrestrial fibre route from Lagos to Dakar via Benin, Togo and Ghana, as a land alternative to subsea cables ([source, 2025-05-06](https://www.phase3telecom.com/phase-3-and-sonatel-unveils-3500km-terrestrial-fibre-route/)).
+- Sonatel's own press release says the 2Africa cable, in service since December 2025 with 180 Tbit/s nominal capacity, lands in Senegal at a station Sonatel built ([source, 2025-12](https://sonatel.sn/sonatel-annonce-la-mise-en-service-du-cable-sous-marin-2africa-le-plus-performant-jamais-deploye-en-afrique/)).
+- Onix, quoted by DCD, says its neutral colocation facility at the 2Africa landing station in Dakar lets customers connect to all submarine cables in Senegal in a wholesale environment ([source, 2023-02-16](https://www.datacenterdynamics.com/en/news/onix-data-centers-expands-into-dakar-senegal/)).
+
+### Somalia: 4 Operating
+
+Two independent fibre routes abroad by 2022, and other operators buy capacity on them.
+
+- DatacenterDynamics lists Somalia's current landings as DARE1 at Mogadishu and Bosaso and Gulf2Africa (G2A) at Bosaso and Berbera, so two cables land at different stations ([source, 2022-11-02](https://www.datacenterdynamics.com/en/news/hormuud-telecom-cable-landing-station-construction-completed-in-somalia/)).
+- The Star reports Somcable Submarine Network (Somaliland-based) operates two international subsea landings, 2Africa and PEACE, at the Port of Berbera, which its CTO calls two physically diverse routes ([source, 2026-09-14](https://www.the-star.co.ke/news/2026-09-14-kenyas-digital-future-takes-shape-as-data-giants-converge-in-nairobi)).
+- DatacenterDynamics reports Hormuud Telecom's newly completed Somali cable landing station (location undisclosed) is open-access and will accommodate various submarine cables ([source, 2022-11-02](https://www.datacenterdynamics.com/en/news/hormuud-telecom-cable-landing-station-construction-completed-in-somalia/)).
+
+### South Africa: 4 Operating
+
+Two independent fibre routes abroad by 2024, and other operators buy capacity on them.
+
+- The Conversation Africa (Jess Auerbach Jahajeeah) says southern Africa's internet comes largely through the landing stations at Melkbosstrand near Cape Town and Mtunzini in northern KwaZulu-Natal, both in South Africa; no cables are named ([source, 2024-03-15](https://theconversation.com/undersea-cables-for-africas-internet-retrace-history-225912)).
+- Bayobab (MTN Group) says the 2Africa West route is open for business with South African landings at Yzerfontein and Duynefontein ([source, 2025-12-04](https://bayobab.africa/2africa-west-seamless-connectivity-at-scale/)).
+- Xalam Analytics states South Africa's wholesale fibre regulatory regime is the most open in Africa, with highly competitive terrestrial fibre and international bandwidth markets ([source, 2026-01](https://cms.d4dhub.eu/assets/Initiatives/Data-Governance-in-Africa/Digital-Investment-Facility/Data-Center-Market-Briefs-South-Africa-2026.pdf)).
+
 ### Tanzania: 4 Operating
 
 Two independent fibre routes abroad by 2025; no source found says whether other operators buy capacity on them.
 
 - The Horohoro redundancy route launched with Kenya gives Tanzania a land path to eight undersea cables via Kenya, alongside its three marine cable connections in Dar es Salaam, per Minister Silaa ([source, 2025-07-20](https://dailynews.co.tz/new-fibre-link-to-boost-east-africas-digital-resilience/)).
 - Airtel Tanzania activated the 2Africa subsea cable landing station at Mbezi, Dar es Salaam, reported 24 September 2024 (officials spoke 23 September; activation date between June and September 2024 per source note) ([source, 2024-09](https://dailynews.co.tz/airtel-subsea-cable-to-boost-digital-sector-growth/)).
+
+### Tunisia: 4 Operating
+
+Two independent fibre routes abroad by 2026, and other operators buy capacity on them.
+
+- The US ITA commercial guide says Tunisie Telecom, the leading international connectivity provider, manages three sub-sea cables, including a Kelibia (Tunisia) to Mazara (Italy) cable; the other two are not named ([source, 2026-02-26](https://www.trade.gov/country-commercial-guides/tunisia-telecommunications-equipment-services)).
+- La Presse reports Orange Tunisie announced on 24 June 2026 that MEDUSA is in operational service via the Bizerte landing station, carrying its first international traffic; four fibre pairs of 24 Tbps each ([source, 2026-06-24](https://www.lapresse.tn/2026/06/24/le-cable-medusa-desormais-operationnel-la-tunisie-renforce-sa-connectivite-internationale/)).
+- Medusa describes its system as carrier-neutral, and Tunisie Telecom's CEO says the Bizerte landing raises Tunisie Telecom's international capacity eightfold, while Orange Tunisia hosts the landing ([source, 2025-10-31](https://medusascs.com/news/medusa-submarine-cable-system-lands-in-bizerte/)).
 
 ### Zambia: 4 Operating
 

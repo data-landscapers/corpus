@@ -10,4 +10,4 @@
 
 ***Also on file***. [Bilhete de Identidade](<https://angop.ao/noticias/politica/impressao-do-bi-abrange-todas-as-provincias-do-pais/>). [Bilhete de Identidade (BI)](<https://angolanewswire.com/angolan-government-issues-more-than-17-million-citizens-identity-cards/>). [Bilhete de Identidade / Numero Unico do Cidadao (NUC)](<https://apai-crvs.uneca.org/sites/default/files/resourceuploads/day-2-digitisation-angola.pdf>). [Bilhete de Identidade (civil identity database)](<https://executivedigest.sapo.pt/servicos-de-informacoes-angolanos-acedem-a-dados-biometricos-sem-controlo-judicial-relatorio/>).
 
-***Not found***. No source found since October 2023 gives a figure for records exchanged between the two.
+***Not found***. No source found shows that half or more of the births registered in a year create or update a record in the ID system.

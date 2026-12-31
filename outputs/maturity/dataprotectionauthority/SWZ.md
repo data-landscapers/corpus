@@ -8,4 +8,4 @@
 
 ***Also on file***. The [Data Protection Act, 2022 (No. 5 of 2022)](<https://times.co.sz/40740/news/new-regulations-to-crack-whip-on-online-media/>).
 
-***Not found***. No count of the authority's decisions, fines or settled complaints for the last two years has been found.
+***Not found***. No source found shows that the authority has settled half or more of the complaints it received, for a quarter or more ending within the past two years.

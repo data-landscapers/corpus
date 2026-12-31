@@ -8,4 +8,4 @@
 
 ***Also on file***. [Africa Accelerator for Digital Public Infrastructure (AA4DPI)](<https://www.undp.org/africa/press-releases/undps-aa4dpi-programme-deepens-south-south-cooperation-digital-public-infrastructure>). [2026 Abuja Declaration on Meaningful Connectivity for Africa](<https://techafricanews.com/2026/07/27/atu-conference-adopts-abuja-declaration-to-advance-meaningful-connectivity-across-africa/>). [2026 Abuja Declaration on Meaningful Connectivity](<https://thesun.ng/africa-commits-to-affordable-connectivity-cybersecurity-under-new-abuja-declaration/>).
 
-***Not found***. No source found from the last three years gives figures of use. None records a decision of a joint body or a review of what an agreement has delivered.
+***Not found***. No source found shows that half or more of the digital measures the country has agreed in its region are in force there, on the regional body's own count or an independent review.

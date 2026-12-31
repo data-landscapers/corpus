@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. How many people hold accounts on Baldna. A count of transactions by year.
+***Not found***. No source found shows that half or more of government services can be completed through one national portal, and its use is reported.

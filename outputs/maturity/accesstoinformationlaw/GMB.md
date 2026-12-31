@@ -8,4 +8,4 @@
 
 ***Also on file***. [Personal Data Protection and Privacy Act, 2025](<https://media2.mofo.com/v3/assets/blt5775cc69c999c255/blt7a10e6071e9d3fad/69d554b553df724b615c685d/personal-data-protection-and-privacy-act-2025.pdf>).
 
-***Not found***. No decision, order or penalty on a request has been found.
+***Not found***. No source found gives four or more dated decisions under the law in the past three years, or an official count of requests or complaints decided.

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "national",
-      "stage": "5",
+      "stage": "4",
       "centre": "two",
       "owner": "national",
       "state": "hosted",
       "cap": "",
       "flags": "",
       "stage_sources": "SEN-010;SEN-024;SEN-027",
-      "gaps": "",
-      "note": "Stage 4c 2026-11-12: state agencies have moved their data to the Diamniadio national data centre since November 2023 (SEN-027), so the state's data is hosted nationally beside two centres at Tier III (SEN-010, SEN-024); stage 5.",
-      "as_at": "2026-11-12"
+      "gaps": "No source found shows that half or more of the government's systems are hosted in nationally owned data centres in the country.",
+      "note": "Stage 4c 2026-11-12: state agencies have moved their data to the Diamniadio national data centre since November 2023 (SEN-027), so the state's data is hosted nationally beside two centres at Tier III (SEN-010, SEN-024); stage 5. On the stage 5 standard (R210) this is 4: 176 bodies have hosted data at SENUM; no total of government systems or ministries. BOAD project targets over 80%.",
+      "as_at": "2026-12-31"
     }
   ]
 }

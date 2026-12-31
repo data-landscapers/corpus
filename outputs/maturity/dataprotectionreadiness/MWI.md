@@ -12,4 +12,4 @@
 
 ***Also on file***. [Data Protection Act, 2024](<https://cyrilla.org/api/files/1714974153599cf41tfelimj.pdf>); [Data Protection Authority](<https://www.dpa.mw/download/guidelines-on-personal-data-breach-notifications-and-communications/?wpdmdl=8818>).
 
-***Not found***. No ruling of the authority against a named organisation in the last three years has been found.
+***Not found***. No source found shows that half or more of the organisations the law requires to register or notify have done so, on the authority's own count.

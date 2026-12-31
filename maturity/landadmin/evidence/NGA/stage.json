@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "landmis",
-      "stage": "5",
+      "stage": "4",
       "system": "inservice",
       "joined": "joined",
       "tax": "linked",
       "cap": "",
       "flags": "",
       "stage_sources": "NGA-003;NGA-001",
-      "gaps": "Only Kwara State's system is shown linked to tax; Lagos and Cross River systems are joined to maps, and the federal repository is still being built.",
-      "note": "Kwara State's KW-GIS system registers land, maps parcels and takes land payments through the state revenue service, so stage 5 on one state. Lagos and Cross River run state systems joined to survey maps.",
-      "as_at": "2026-11-12"
+      "gaps": "No source found shows that the land system holds half or more of the country's registered parcels, and land tax, duty or rates are assessed or paid from it.",
+      "note": "Kwara State's KW-GIS system registers land, maps parcels and takes land payments through the state revenue service, so stage 5 on one state. Lagos and Cross River run state systems joined to survey maps. On the stage 5 standard (R210) this is 4: Under 5% of land formally titled; no share of registered parcels in a land system linked to tax.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -14,14 +14,14 @@ The African Union's Protocol on Social Protection asks for an integrated social 
 | 2 Under way | Yes to 1 |
 | 3 In service | Yes to 2 |
 | 4 Paid electronically | Yes to 3 |
-| 5 Several programmes | Yes to 4 |
+| 5 Mature | One information system serves half or more of the country's social programmes. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 1 |
-| 4 Operating | 15 |
+| 5 Mature | 0 |
+| 4 Operating | 16 |
 | 3 Established | 15 |
 | 2 Nascent | 4 |
 | 1 Absent | 1 |
@@ -29,12 +29,6 @@ The African Union's Protocol on Social Protection asks for an integrated social 
 | No evidence | 10 |
 
 ## Countries
-
-### Kenya: 5 Mature
-
-One information system served several social programmes in 2025.
-
-- The document says KSEIP 2 strengthens cash transfer delivery through the CCTP-MIS, and that the CCTP comprises the Older Persons, Orphans and Vulnerable Children, and Severe Disabilities cash transfers ([source, 2025-08](https://web.archive.org/web/20260508095132/https://socialprotection.go.ke/sites/default/files/Downloads/ESMP%20Template-August%202025%20(3).pdf)).
 
 ### Burundi: 4 Operating
 
@@ -74,6 +68,12 @@ A social programme's system paid beneficiaries electronically in 2025; no source
 A social programme's system paid beneficiaries electronically in 2023; no source found reports one system serving several programmes.
 
 - ANIES reports that under the Nafa project it opened electronic wallet accounts for women household heads, issued phones and SIM cards, and pays them monthly through five contracted payment operators, and plans to keep this mobile-money payment arrangement for the Food Shock Window transfers ([source, 2023](https://anies.gov.gn/wp-content/uploads/2024/03/Rapp_Activites_mai_sept2023_ANIES_GCA.pdf)).
+
+### Kenya: 4 Operating
+
+One information system served several social programmes in 2025.
+
+- The document says KSEIP 2 strengthens cash transfer delivery through the CCTP-MIS, and that the CCTP comprises the Older Persons, Orphans and Vulnerable Children, and Severe Disabilities cash transfers ([source, 2025-08](https://web.archive.org/web/20260508095132/https://socialprotection.go.ke/sites/default/files/Downloads/ESMP%20Template-August%202025%20(3).pdf)).
 
 ### Malawi: 4 Operating
 

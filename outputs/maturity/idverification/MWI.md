@@ -10,4 +10,4 @@
 
 ***Also on file***. [Nzika Digital ID Wallet](<https://malawi24.com/2026/09/26/nzika-wallet-controversy-who-holds-the-keys-to-malawis-multibillion-digital-identity/>). [Bomalathu data-sharing platform](<https://malawi24.com/2026/09/26/nzika-wallet-controversy-who-holds-the-keys-to-malawis-multibillion-digital-identity/>). [National Registration and Identification System (NRIS)](<https://malawi24.com/2026/09/26/nzika-wallet-controversy-who-holds-the-keys-to-malawis-multibillion-digital-identity/>). [Bomalathu data exchange platform](<https://api.pppc.mw/storage/687/Cleared_DMAP_Revised_TORs_-_Data_Centre_Cloud_Architect_250625.pdf>). [Biometric national ID (NRIS)](<https://www.apc.org/en/news/malawi-dragging-its-feet-filling-legal-gaps-prevent-human-rights-violations>). [Domestic eKYC framework/platform](<https://finmark.org.za/knowledge-hub/blog/building-a-cross-border-dpi-for-financial-inclusion-in-sadc>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the ministries, or of the banks, check people against the national ID, and the checks are counted.

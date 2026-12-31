@@ -10,10 +10,10 @@
       "own": "entire",
       "cap": "",
       "flags": "",
-      "stage_sources": "TZA-010;TZA-011;TZA-012",
+      "stage_sources": "TZA-036;TZA-037;TZA-028",
       "gaps": "",
-      "note": "Rung 5 rewritten (Bill, 2026-10-26, message 31): Msaada AI, NeST, M-Kilimo and iNDLS are built or maintained by the e-Government Authority, PPRA and the Library Services Board, no contractor named; four systems built or run by government staff.",
-      "as_at": "2026-11-27"
+      "note": "Stage 5 standard (R210): The audit office lists the budget (CBMS), salary payment (GSPP) and tax (ITAX, IDRAS) systems as internally developed: three of six; e-GA says local experts build and run government systems. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

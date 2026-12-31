@@ -10,4 +10,4 @@
 
 ***Also on file***. [ONECI](<https://filetsociaux-ci.org/atelier-sur-linteroperabilite-des-systemes-dinformation-pour-renforcer-la-protection-sociale-en-cote-divoire/>).
 
-***Not found***. No source found since October 2023 names the programmes that select from the registry. None says benefits are paid digitally.
+***Not found***. No source found shows that the registry holds half or more of the households living in poverty, and is linked to the national ID.

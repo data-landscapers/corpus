@@ -43,7 +43,7 @@ Asked in order. Each is answered with a date and a link.
 | 2 Preparing | Yes to 1 only: a strategy in preparation, or one adopted in the last three years whose period has ended |
 | 3 Adopted | Yes to 2: a current strategy |
 | 4 Reviewed | Yes to 3: its progress reviewed |
-| 5 Evaluated | Yes to 4: an evaluation completed |
+| 5 Mature | An evaluation or official report shows half or more of the strategy's actions or targets carried out. *(R210)* |
 
 - **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114)*: a review of a strategy no longer shows it was adopted.
 - **A strategy counts for its stated period.** One with no stated period counts for five years from adoption. A successor in preparation after one expires is stage 2.

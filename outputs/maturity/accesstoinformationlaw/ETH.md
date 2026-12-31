@@ -8,4 +8,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. Nothing found names rules made under the proclamation. No request figures or decisions from the last three years have been found. Nothing found says the 2026 proclamation has been published.
+***Not found***. No source found gives four or more dated decisions under the law in the past three years, or an official count of requests or complaints decided.

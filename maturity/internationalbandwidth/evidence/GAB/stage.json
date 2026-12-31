@@ -9,7 +9,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "GAB-006;GAB-002;GAB-005",
-      "gaps": "No source found says other operators buy capacity at the landing station or on the international routes, or that they run on open-access or wholesale terms.",
+      "gaps": "No source found shows that two independent routes are in service, and half or more of the country's internet providers buy capacity on them on open-access or regulated wholesale terms.",
       "note": "Reassessed 2026-11-09: the ACE landing and backbone links to Cameroon, Equatorial Guinea and Congo share no landing station (GAB-006), and the minister's four cables in service (GAB-005) are the four TM Africa names, 2Africa among them (GAB-002), the reading Djibouti's 2Africa rests on. Nothing says capacity is sold to other operators, so not 5.",
       "as_at": "2026-11-09"
     }

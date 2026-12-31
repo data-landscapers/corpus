@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "civil",
-      "stage": "5",
+      "stage": "4",
       "births": "inservice",
       "deaths": "digital",
       "coverage": "target",
       "cap": "",
       "flags": "",
-      "stage_sources": "CPV-003;CPV-004;CPV-001",
-      "gaps": "",
-      "note": "Restaged by hand 2026-11-11 (housekeeping 57): INE's 2023 vital statistics come from the RNI's registration database, computerised with NOSi since 2004, births and deaths alike (CPV-003, CPV-004); with birth registration at 99% in 2026 (CPV-001), every step is met.",
-      "as_at": "2026-11-11"
+      "stage_sources": "CPV-003;CPV-004;CPV-001;CPV-002",
+      "gaps": "Stage 5 is not shown: 90% test failed: 99% is the registry's own approximate claim; the statistics office's report behind CPV-003 puts 2023 births registered at 77.6%.",
+      "note": "Restaged by hand 2026-11-11 (housekeeping 57): INE's 2023 vital statistics come from the RNI's registration database, computerised with NOSi since 2004, births and deaths alike (CPV-003, CPV-004); with birth registration at 99% in 2026 (CPV-001), every step is met. On the stage 5 standard (R210) this is 4: 90% test failed: 99% is the registry's own approximate claim; the statistics office's report behind CPV-003 puts 2023 births registered at 77.6%.",
+      "as_at": "2026-12-31"
     }
   ]
 }

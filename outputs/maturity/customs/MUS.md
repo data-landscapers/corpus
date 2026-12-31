@@ -10,4 +10,4 @@
 
 ***Also on file***. [MauPass](<https://oecd-opsi.org/innovations/maupass/>); [Cargo Community System (CCS)](<https://www.mra.mu/download/MauritiusTRS.pdf>).
 
-***Not found***. No source found since October 2023 says customs exchanges data through a system open to its whole regional community.
+***Not found***. No source found shows that half or more of import and export declarations or permits go through the single window.

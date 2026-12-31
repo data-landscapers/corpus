@@ -8,4 +8,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. Nothing found from the last three years names a public body, system or product checked against the standards. That covers testing, audit and certification.
+***Not found***. No source found shows that half or more of ministries and agencies have a system checked against the standards and found to meet them.

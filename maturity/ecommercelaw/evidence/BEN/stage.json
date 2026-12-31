@@ -9,7 +9,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "BEN-003;BEN-002",
-      "gaps": "No source found dates an accreditation, licence, registration or penalty under the law in the last three years.",
+      "gaps": "No source found shows that the law has been applied repeatedly in the past three years: four or more providers of electronic signatures or online sellers licensed or registered under it, orders or penalties, or an official count.",
       "note": "Counted from the four questions by study-ladder-ecommercelaw.py.",
       "as_at": "2026-10-20"
     }

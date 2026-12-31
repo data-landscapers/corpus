@@ -8,4 +8,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No decision or penalty on a request, and no published figures of requests or complaints, have been found.
+***Not found***. No source found gives four or more dated decisions under the law in the past three years, or an official count of requests or complaints decided.

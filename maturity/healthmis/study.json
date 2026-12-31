@@ -53,9 +53,9 @@
     "The health ministry procured, piloted or is rolling out a health management information system, or one is in use in some districts.",
     "A national health management information system is in service, with facilities or districts across the country reporting through it.",
     "The system is linked to, or exchanges data with, disease surveillance, the medicines supply chain, or a patient or immunisation register.",
-    "The reporting completeness or timeliness of the national system is published."
+    "The national system receives 90 per cent or more of the reports due from health facilities."
    ],
-   "criteria_of": "740a9927bcf4"
+   "criteria_of": "ce3b485ca659"
   }
  ],
  "classes": [
@@ -110,7 +110,7 @@
   "counter": "first",
   "sub": "hmis",
   "gaps": {
-   "4": "No source found since October 2023 gives the system's reporting completeness or timeliness.",
+   "4": "No source found shows that the national system receives 90 per cent or more of the reports due from health facilities.",
    "3": "No source found since October 2023 says the system is linked to surveillance, supply chain or a register.",
    "2": "No source found since October 2023 says: is a national one in service.",
    "1": "No source found since October 2023 says: is a health information system under way.",

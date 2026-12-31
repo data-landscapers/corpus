@@ -10,4 +10,4 @@
 
 ***Also on file***. [Records Management System (Dukwi Refugee Camp)](<https://www.botswanaspeaks.gov.bw/media/COMMITTEE%20OF%20SUPPPLY%20SPEECHES/Final%20MJCS%20Committee%20of%20Supply%20Speech-2900.pdf>); [SIM registration](<https://thepatriot.co.bw/hope-for-refugees/>).
 
-***Not found***. No source says refugees have been issued the Omang under the 2024 bill. None gives a number of refugees with a SIM card or account.
+***Not found***. No source found shows that half or more of the adult refugees or displaced people have a registered SIM, a mobile money or bank account, or a national digital ID.

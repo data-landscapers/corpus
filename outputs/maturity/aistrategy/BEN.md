@@ -8,4 +8,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source from the last three years names public money allocated to the strategy.
+***Not found***. No official or independent report found shows half or more of the strategy's actions carried out.

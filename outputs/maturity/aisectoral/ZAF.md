@@ -10,4 +10,4 @@
 
 ***Also on file***. [Lwazi](<https://www.sars.gov.za/wp-content/uploads/Docs/StratAnnualPerfplans/SARS-AR-31-%E2%80%93-Annual-Report-%E2%80%93-2025-2026.pdf>).
 
-***Not found***. No source found since October 2023 shows AI in service in a third sector.
+***Not found***. No source found shows that AI tools are in routine use in three or more of the African Union's four core sectors (agriculture, education, health, climate), with a figure for the use in each.

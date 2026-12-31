@@ -10,4 +10,4 @@
 
 ***Also on file***. [National Registration and Identification System](<https://www.undp.org/malawi/news/malawi-earns-global-recognition-digital-innovation-e-government>); [National Identity Card](<https://malawi24.com/2026/09/16/malawi-drops-expiry-dates-on-national-ids/>); [Nzika Digital ID Wallet](<https://malawi24.com/2026/09/16/malawi-drops-expiry-dates-on-national-ids/>).
 
-***Not found***. No source found since October 2023 gives a figure from checking a register against the ID.
+***Not found***. No source found shows that three or more of the five registers have each had half or more of their records checked against the ID.

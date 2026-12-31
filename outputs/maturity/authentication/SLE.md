@@ -10,4 +10,4 @@
 
 ***Also on file***. [NCRA eKYC platform](<https://sierraloaded.sl/news/ncra-urges-identity-approach-sierra-leones/>). [National Biometric Identity Management System](<https://sierraloaded.sl/news/ncra-urges-identity-approach-sierra-leones/>). [Telecom and bank connections to national ID](<https://blogs.worldbank.org/en/africacan/unlocking-opportunity-how-digital-id-can-transform-lives-in-sierra-leone>). [Digital farmer registry](<https://blogs.worldbank.org/en/africacan/unlocking-opportunity-how-digital-id-can-transform-lives-in-sierra-leone>). [Sierra Leone instant payments switch](<https://blogs.worldbank.org/en/africacan/unlocking-opportunity-how-digital-id-can-transform-lives-in-sierra-leone>). [National ID number (NIN) requirement in other services](<https://www.biometricupdate.com/202506/sierra-leone-reaches-93-percent-national-id-coverage-80-percent-services-digitized>).
 
-***Not found***. No source found since October 2023 says a mobile ID, ID wallet or signed credential is in service.
+***Not found***. No source found shows that half or more of the government's online services check the user through the national authentication service.

@@ -10,4 +10,4 @@
 
 ***Also on file***. [Electronic Medical Records (EMR) system](<https://mohs.gov.sl/emr-system-to-improve-health-care-delivery-in-sierra-leone/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that the national system receives 90 per cent or more of the reports due from health facilities.

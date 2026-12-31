@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source found shows statistics from three administrative sources, each published twice in the last three years.
+***Not found***. No source found shows that half or more of the administrative sources named in the national statistics strategy yield statistics published every year.

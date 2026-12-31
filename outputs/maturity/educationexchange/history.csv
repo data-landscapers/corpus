@@ -64,3 +64,4 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-11-09,MRT,dpi.exchange--interoperability-of-education-systems,ladder,5,unplaced,,"Each step of the ladder must be met to progress (Bill, 2026-11-09, message 114): 5 to unplaced."
 2026-11-09,SOM,dpi.exchange--interoperability-of-education-systems,ladder,5,3,SOM-003,"Each step of the ladder must be met to progress (Bill, 2026-11-09, message 114): 5 to 3."
 2026-11-09,SWZ,dpi.exchange--interoperability-of-education-systems,ladder,5,unplaced,,"Each step of the ladder must be met to progress (Bill, 2026-11-09, message 114): 5 to unplaced."
+2026-12-31,NGA,dpi.exchange--interoperability-of-education-systems,ladder,5,4,NGA-003;NGA-002,"Stage 5 standard (R210): Over 4m learners with LINs against nearly 80m learners (ministry, July 2026); the ministry's May 2026 report says all D-NEMIS records are NIN-linked but covers 21 states."

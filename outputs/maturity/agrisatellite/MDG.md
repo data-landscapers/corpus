@@ -10,4 +10,4 @@
 
 ***Also on file***. [Cimopolée](<https://www.spaceclimateobservatory.org/cimopolee-fully-operational>).
 
-***Not found***. No source found since October 2023 counts farmers or districts reached by satellite-based advice or alerts.
+***Not found***. No source found shows that half or more of farmers, or of farming districts, receive advice, alerts or insurance based on the service's satellite data.

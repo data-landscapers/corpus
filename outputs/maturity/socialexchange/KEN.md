@@ -10,4 +10,4 @@
 
 ***Also on file***. [Integrated Population Registration Service (IPRS)](<https://www.kenyans.co.ke/news/127262-govt-moves-link-sha-nssf-social-protection-database>); [Single Registry](<https://web.archive.org/web/20260508084001/https://socialprotection.go.ke/sites/default/files/Downloads/Final-Enhanced%20Grievance%20and%20Case%20Management%20Operations%20Guidelines%20-17.11.2025%20-%20cleared%20%26%20clean%20Copy%20(1).pdf>); [Enhanced Grievance and Case Management (EGCM) system](<https://web.archive.org/web/20260508084001/https://socialprotection.go.ke/sites/default/files/Downloads/Final-Enhanced%20Grievance%20and%20Case%20Management%20Operations%20Guidelines%20-17.11.2025%20-%20cleared%20%26%20clean%20Copy%20(1).pdf>); [HSNP MIS](<https://chasp.co.ke/wp-content/uploads/2026/03/Feb-Newsletter.pdf>).
 
-***Not found***. A link between the registry and the national ID is not established.
+***Not found***. No source found shows that half or more of the country's social protection programmes draw on the registry, and it is linked to the national ID.

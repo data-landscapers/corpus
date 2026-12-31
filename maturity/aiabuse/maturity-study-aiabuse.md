@@ -43,7 +43,7 @@ Asked in order. Each is answered with a date and a link.
 | 2 Draft | Yes to 1 |
 | 3 Rule in force | Yes to 2 |
 | 4 Authority | Yes to 3 |
-| 5 Enforced | Yes to 4 |
+| 5 Mature | People have been protected from harms of AI repeatedly in the past three years: four or more enforcement, audit, penalty or redress decisions, or an official count. A case over speech about a leader or official never counts. *(R210)* |
 
 **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114; method §3.3)*. `study.json` holds this as three aspects: `rule` (`inforce`, `draft`, `none`) for stage 1 and questions 1 and 2, `authority` (`designated`) for 3 and `enforced` (`applied`) for 4.
 

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "localai",
-      "stage": "5",
+      "stage": "4",
       "build": "inservice",
       "compute": "compute",
       "shared": "",
       "cap": "",
       "flags": "",
       "stage_sources": "KEN-038;KEN-036",
-      "gaps": "No count of the users of KENET's GPU cluster has been found; one outside user is named.",
-      "note": "KENET's CHUI GPU cluster, launched in March 2026, is free to researchers (KEN-038), and KENET names a Technical University of Kenya team that trained a model on its cluster (KEN-036). Stage 5 is the top rung.",
-      "as_at": "2026-12-25"
+      "gaps": "No source found shows that half or more of the country's public universities or research institutes use its national AI computing, models or datasets.",
+      "note": "KENET's CHUI GPU cluster, launched in March 2026, is free to researchers (KEN-038), and KENET names a Technical University of Kenya team that trained a model on its cluster (KEN-036). Stage 5 is the top rung. On the stage 5 standard (R210) this is 4: No count of public universities using KENET's GPU cluster or national models.",
+      "as_at": "2026-12-31"
     }
   ]
 }

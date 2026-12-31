@@ -1,6 +1,6 @@
 # Tax: tax
 
-*As at 2026-12-17.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -20,8 +20,8 @@ TADAT asks for electronic filing and payment of all core taxes, filing mandatory
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 4 |
-| 4 Operating | 35 |
+| 5 Mature | 3 |
+| 4 Operating | 36 |
 | 3 Established | 4 |
 | 2 Nascent | 8 |
 | 1 Absent | 0 |
@@ -34,31 +34,31 @@ TADAT asks for electronic filing and payment of all core taxes, filing mandatory
 
 In 2022/23 almost all tax returns were filed online, and individuals and every company must file and pay electronically.
 
-- The MRA's 2022/23 integrated annual report says it reached e-filing of tax returns in almost all cases ([source, 2023](https://www.mra.mu/download/AnnualReport22-23.pdf)).
+- The Mauritius Revenue Authority says companies file returns (corporate tax, VAT, PAYE, APS, TDS) electronically ([source, 2025-04](https://www.mra.mu/download/TaxBasicsForNewlyIncorporatedCompanies.pdf)).
+- The MRA says companies pay tax electronically with their returns and may use direct debit ([source, 2025-04](https://www.mra.mu/download/TaxBasicsForNewlyIncorporatedCompanies.pdf)).
+- The MRA says individuals can pay income tax on its website ([source, 2026-08-28](https://www.mra.mu/download/ComFilng280826.pdf)).
 - The MRA states it is now a legal obligation for individuals to submit income tax returns and pay electronically, due 15 October 2025 ([source, 2025-01-01](https://www.mra.mu/download/IndividualeFilingGuide.pdf)).
 - The MRA says every company is required to file its return of income and pay tax electronically ([source, 2025-04](https://www.mra.mu/download/TaxBasicsForNewlyIncorporatedCompanies.pdf)).
+- The MRA's 2022/23 integrated annual report says it reached e-filing of tax returns in almost all cases ([source, 2023](https://www.mra.mu/download/AnnualReport22-23.pdf)).
 
 ### Morocco: 5 Mature
 
 In December 2025 online filing was mandatory for all taxpayers and over 90% of tax declarations were made digitally, the IMF review reported.
 
+- The DGI says SIMPL lets taxpayers file returns online, with 5,031,004 e-filed returns in 2025 ([source, 2025](https://fr.le360.ma/economie/impots-914-des-recettes-fiscales-encaissees-par-telepaiement-en-2025_UYH2TYM6ENA5HCQIPRGMWZML44/)).
+- The DGI says SIMPL lets taxpayers pay taxes electronically, with 91.4% of tax revenue tele-paid in 2025 ([source, 2025](https://fr.le360.ma/economie/impots-914-des-recettes-fiscales-encaissees-par-telepaiement-en-2025_UYH2TYM6ENA5HCQIPRGMWZML44/)).
 - Morocco World News reports the DGI's online portal SIMPL mandates electronic filing for all taxpayers, per the IMF review ([source, 2025-12-26](https://www.moroccoworldnews.com/2025/12/273037/moroccos-tax-administration-advances-yet-faces-key-hurdles-imf-finds/)).
-- Morocco World News reports SIMPL processes over 90% of tax declarations and payments digitally, per the IMF review ([source, 2025-12-26](https://www.moroccoworldnews.com/2025/12/273037/moroccos-tax-administration-advances-yet-faces-key-hurdles-imf-finds/)).
 - Morocco World News reports SIMPL mandates electronic filing for all taxpayers and processes over 90% of tax declarations digitally, per the IMF review ([source, 2025-12-26](https://www.moroccoworldnews.com/2025/12/273037/moroccos-tax-administration-advances-yet-faces-key-hurdles-imf-finds/)).
+- The tax administration (DGI) says in its 2024 activity report that online returns rose 7% between 2023 and 2024, across company tax, income tax and VAT, and that 91.2% of its revenue was paid online in 2024; it gives no share of returns ([source, 2024](https://www.tax.gov.ma/wps/wcm/connect/09296157-c83d-4bf7-8f0f-b8f71a0b7d6c/Rapport+d%27activit%C3%A9+2024.pdf?MOD=AJPERES)).
 
 ### Rwanda: 5 Mature
 
 Rwanda reported 96 to 100 percent of main-tax filings made electronically in 2023/24, with payment by mobile money and online banking.
 
+- The Rwanda Revenue Authority's 2025 Tax Handbook says taxpayers declare taxes online or by phone using E-Tax, M-Declaration and the Local Government Taxes (LGT) system, and that E-Tax was introduced in 2012 ([source, 2025](https://www.rra.gov.rw/fileadmin/Folder_for_2025/RRA_Tax_Handbook_2025_Final.pdf)).
+- The Rwanda Revenue Authority's 2025 Tax Handbook says that after declaring, taxes are paid using E-Payment, Online Banking, MTN Mobile Money and Mobicash ([source, 2025](https://www.rra.gov.rw/fileadmin/Folder_for_2025/RRA_Tax_Handbook_2025_Final.pdf)).
+- The Rwanda Revenue Authority's 7th edition tax statistics report electronic filing, defined as all filing made online or via the internet, for excise, corporate income tax, PAYE, personal income tax and VAT in 2023/24 ([source, 2024](https://www.rra.gov.rw/fileadmin/user_upload/RRA_Tax_Statistics_2023-2024.pdf)).
 - The Rwanda Revenue Authority's 7th edition tax statistics put the share of filings made electronically at about 96 to 100 percent across excise, corporate income tax, PAYE, personal income tax and VAT in 2020/21 to 2023/24 ([source, 2024](https://www.rra.gov.rw/fileadmin/user_upload/RRA_Tax_Statistics_2023-2024.pdf)).
-
-### Sierra Leone: 5 Mature
-
-In 2025 all income tax and GST returns were filed online, and taxes could be paid electronically; no legal mandate is known.
-
-- The NRA Commissioner General says all income tax and GST filers file digitally and there is no more manual filing ([source, 2025-08-22](https://awokonewspapersl.com/nra-hits-100-digital-tax-filing-compliance-as-sierra-leones-revenue-reforms-accelerate/)).
-- The NRA Commissioner General says everyone who files income tax and GST does so digitally on ITAS, fully operational since 2021, with no manual filing ([source, 2025-08-22](https://awokonewspapersl.com/nra-hits-100-digital-tax-filing-compliance-as-sierra-leones-revenue-reforms-accelerate/)).
-- NRA Commissioner General Jeneba Bangura said that through ITAS taxpayers can pay electronically, and that wallet money and mobile money now allow payments to be made electronically ([source, 2025-12](https://sierraloaded.sl/news/nra-digital-tax-mobile-payments-modernise/)).
 
 ### Algeria: 4 Operating
 
@@ -290,6 +290,16 @@ Since 2026 large and Dakar medium firms must file and pay taxes online; the shar
 
 - The DGID says SENTAX is its online platform for tax filing (télédéclaration), replacing ETAX for large-enterprise taxpayers ([source, 2026-09-01](https://www.dgid.sn/sentax)).
 - The DGID says SENTAX handles online payment (télépaiement) of taxes and levies ([source, 2026-09-01](https://www.dgid.sn/sentax)).
+
+### Sierra Leone: 4 Operating
+
+In 2025 Sierra Leone took tax returns and payments online, and the revenue authority said all income tax and GST filers used the system.
+
+- NRA Commissioner General Jeneba Bangura said that through the Integrated Tax Administration System (ITAS) taxpayers can now file returns electronically ([source, 2025-12](https://sierraloaded.sl/news/nra-digital-tax-mobile-payments-modernise/)).
+- NRA Commissioner General Jeneba Bangura said that through ITAS taxpayers can pay electronically, and that wallet money and mobile money now allow payments to be made electronically ([source, 2025-12](https://sierraloaded.sl/news/nra-digital-tax-mobile-payments-modernise/)).
+- The NRA Commissioner General says everyone who files income tax and GST does so digitally on ITAS, fully operational since 2021, with no manual filing ([source, 2025-08-22](https://awokonewspapersl.com/nra-hits-100-digital-tax-filing-compliance-as-sierra-leones-revenue-reforms-accelerate/)).
+- The NRA Commissioner General says all income tax and GST filers file digitally and there is no more manual filing ([source, 2025-08-22](https://awokonewspapersl.com/nra-hits-100-digital-tax-filing-compliance-as-sierra-leones-revenue-reforms-accelerate/)).
+- Bangura says all income tax and GST filings are done electronically with no manual submissions ([source, 2025-08-22](https://sierraloaded.sl/news/nra-achieves-digital-tax-filing-compliance/)).
 
 ### South Africa: 4 Operating
 

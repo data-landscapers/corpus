@@ -1,18 +1,18 @@
 {
- "iso3": "ZMB",
- "cells": [
-  {
-   "sub_indicator": "system",
-   "stage": "4",
-   "law": "in-force",
-   "treaty": "ratified",
-   "authority": "appointed",
-   "practice": "implementing",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "ZMB-007;ZMB-014;ZMB-003",
-   "gaps": "No ruling of the authority against a named organisation in the last three years has been found.",
-   "note": "Counted from the four questions by study-ladder-dataprotectionreadiness.py."
-  }
- ]
+  "iso3": "ZMB",
+  "cells": [
+    {
+      "sub_indicator": "system",
+      "stage": "4",
+      "law": "in-force",
+      "treaty": "ratified",
+      "authority": "appointed",
+      "practice": "implementing",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "ZMB-007;ZMB-014;ZMB-003",
+      "gaps": "No source found shows that half or more of the organisations the law requires to register or notify have done so, on the authority's own count.",
+      "note": "Counted from the four questions by study-ladder-dataprotectionreadiness.py."
+    }
+  ]
 }

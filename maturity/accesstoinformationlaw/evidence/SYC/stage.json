@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "5",
+      "stage": "4",
       "standing": "in-force",
       "reach": "applied",
       "cap": "",
       "flags": "",
       "stage_sources": "SYC-006;SYC-008;SYC-001",
-      "gaps": "Nothing on the four questions.",
-      "note": "The Information Commission found the Agriculture Department in breach of the Act in a case closed on 15 November 2024, and ordered the Planning Authority to give full access in 2024. Dated orders inside three years meet the top rung.",
-      "as_at": "2026-12-07"
+      "gaps": "No source found shows that the law has been applied repeatedly in the past three years: four or more dated decisions, orders or penalties by a court or the oversight body on named requests or public bodies, or an official count of requests or complaints decided.",
+      "note": "The Information Commission found the Agriculture Department in breach of the Act in a case closed on 15 November 2024, and ordered the Planning Authority to give full access in 2024. Dated orders inside three years meet the top rung. On the stage 5 standard (R210) this is 4: one source only: Information Commission yearly count: 770 granted, 12 refused, 7 in part; no second address confirmed.",
+      "as_at": "2026-12-31"
     }
   ]
 }

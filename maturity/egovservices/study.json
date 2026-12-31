@@ -59,9 +59,9 @@
     "The government launched a services portal or app, or piloted a service that can be applied for or paid online.",
     "Ten or more government services can be completed online.",
     "One national portal or app carries services of several ministries, with sign-in by the national ID or one shared account.",
-    "A number of users, applications or transactions through the national portal is published."
+    "Half or more of government services can be completed through one national portal, and its use is reported."
    ],
-   "criteria_of": "5f817b6d639b"
+   "criteria_of": "19194c3c2854"
   }
  ],
  "classes": [
@@ -117,7 +117,7 @@
   "counter": "first",
   "sub": "eservices",
   "gaps": {
-   "4": "No source found since October 2023 gives users, applications or transactions through the national portal.",
+   "4": "No source found shows that half or more of government services can be completed through one national portal, and its use is reported.",
    "3": "No source found since October 2023 says one national portal carries several ministries' services with shared sign-in.",
    "2": "No source found since October 2023 says: are ten or more services online.",
    "1": "No source found since October 2023 says: are government services going online.",

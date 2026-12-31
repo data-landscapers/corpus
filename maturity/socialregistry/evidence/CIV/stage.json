@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "CIV-001;CIV-002",
-      "gaps": "No source found says a programme drawing on the registry pays benefits digitally, or which programmes select from it.",
+      "gaps": "No source found shows that the registry holds half or more of the households living in poverty, and is linked to the national ID.",
       "note": "Rebuild: the April 2026 convention interconnects the RSU with ONECI's databases (CIV-001), a link, so 4 on the study's ladder; the shared counter reads 3. No digital payment, so not 5.",
       "as_at": "2026-11-13"
     }

@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "policy",
-      "stage": "5",
+      "stage": "4",
       "standing": "adopted",
       "use": "issued",
       "cap": "",
       "flags": "",
       "stage_sources": "DZA-009;DZA-004;DZA-006;DZA-005",
-      "gaps": "The decision issuing the classification and indexing references is described (DZA-009) but its date and text are not held; no count of ministries that have classified their data.",
-      "note": "Decree 25-320 is the policy, a commission and the High Commission are named to carry it out, and the classification reference it called for is in use with ministries told to classify (DZA-009). Every rung is met, so stage 5.",
-      "as_at": "2026-10-29"
+      "gaps": "No source found shows that half or more of ministries and agencies apply the policy's rules, on an official or independent count.",
+      "note": "Decree 25-320 is the policy, a commission and the High Commission are named to carry it out, and the classification reference it called for is in use with ministries told to classify (DZA-009). Every rung is met, so stage 5. On the stage 5 standard (R210) this is 4: No count of ministries or agencies applying the classification rules.",
+      "as_at": "2026-12-31"
     }
   ]
 }

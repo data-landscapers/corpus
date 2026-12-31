@@ -12,4 +12,4 @@
 
 ***Also on file***. [Loi n2013-015 du 21 mai 2013 (modifiee)](<https://orbiteinfo.com/mali-lapdp-ouvre-sa-2e-session-2026-avec-1-000-dossiers-au-programme/>); [Autorité de Protection des Données à Caractère Personnel (APDP)](<https://primature.ml/apdp-autorite-de-protection-des-donnees-a-caractere-personnel/>).
 
-***Not found***. Nothing further on the four questions is held.
+***Not found***. No source found shows that half or more of the organisations the law requires to register or notify have done so, on the authority's own count.

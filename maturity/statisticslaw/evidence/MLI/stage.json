@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "4",
+      "stage": "5",
       "standing": "in-force",
       "reach": "rules",
       "cap": "",
       "flags": "",
-      "stage_sources": "MLI-003;MLI-001",
-      "gaps": "No source found dates an act done under the law in the last three years beyond a decree: its council or board appointed or meeting, a standard, calendar or statistical visa issued, or a penalty.",
-      "note": "Counted from the four questions by study-ladder-statisticslaw.py.",
-      "as_at": "2026-12-20"
+      "stage_sources": "MLI-008;MLI-009;MLI-007;MLI-010;MLI-006",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): Five dated meetings of the statistics council or its commissions, in June, August and November 2024, February 2025 and February 2026; a sixth in May 2025. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

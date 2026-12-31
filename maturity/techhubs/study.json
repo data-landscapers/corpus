@@ -65,9 +65,9 @@
     "A technology hub, incubator or park is being built, or one is open with no programme on record.",
     "A hub or incubator in service runs an incubation or acceleration programme with a cohort of startups.",
     "Hubs with programmes are in service in two or more cities.",
-    "A science or technology park is in service with companies or startups as tenants."
+    "A technology park or hub with programmes is in service in half or more of the country's regions or provinces."
    ],
-   "criteria_of": "47c5cd2e595c"
+   "criteria_of": "c9791364af3d"
   }
  ],
  "classes": [
@@ -123,7 +123,7 @@
   "counter": "first",
   "sub": "hub",
   "gaps": {
-   "4": "No source found since October 2023 says a science or technology park is in service with tenants.",
+   "4": "No source found shows that A technology park or hub with programmes is in service in half or more of the country's regions or provinces.",
    "3": "No source found since October 2023 says hubs with programmes are in service in two or more cities.",
    "2": "No source found since October 2023 says: does a hub run programmes for startups.",
    "1": "No source found since October 2023 says: is a hub or technology park under way.",

@@ -10,4 +10,4 @@
 
 ***Also on file***. [Management Information System (MIS)](<https://blogs.worldbank.org/en/africacan/a-strong-foundation-for-adaptive-social-protection-in-liberia>).
 
-***Not found***. No source found since October 2023 says the social registry is linked to the national ID.
+***Not found***. No source found shows that the registry holds half or more of the households living in poverty, and is linked to the national ID.

@@ -10,4 +10,4 @@
 
 ***Also on file***. [Multilingual translation for national unity pilot](<https://mtnima.gov.mr/fr/un-stand-du-mtnima-sur-lia-en-marge-de-la-conference-des-femmes-creatives-du-monde-arabe-et-dafrique/>).
 
-***Not found***. No source found reports measured results of a sectoral AI system.
+***Not found***. No source found shows that AI tools are in routine use in three or more of the African Union's four core sectors (agriculture, education, health, climate), with a figure for the use in each.

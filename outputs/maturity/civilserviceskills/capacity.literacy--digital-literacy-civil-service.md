@@ -1,6 +1,6 @@
 # Digital literacy (civil service): civil service digital skills
 
-*As at 2026-10-26.*
+*As at 2026-09-30.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The AU Charter on the Principles of Public Service and Administration asks for s
 | 2 Under way | Yes to 1 |
 | 3 Programme | Yes to 2 |
 | 4 Across government | Yes to 3 |
-| 5 Share published | Yes to 4 |
+| 5 Mature | Half or more of the civil service has completed digital-skills training. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 1 |
-| 4 Operating | 4 |
+| 5 Mature | 0 |
+| 4 Operating | 5 |
 | 3 Established | 8 |
 | 2 Nascent | 40 |
 | 1 Absent | 0 |
@@ -29,13 +29,6 @@ The AU Charter on the Principles of Public Service and Administration asks for s
 | No evidence | 0 |
 
 ## Countries
-
-### Nigeria: 5 Mature
-
-Federal civil servants were required in 2025 to take a digital-literacy course; about 79% enrolled and over 40% completed by 2026.
-
-- NITDA's director general says the 54,377 civil servants enrolled in DL4ALL represent nearly 79 per cent participation, with over 40 per cent having completed ([source, 2026-02](https://nitda.gov.ng/digital-literacy-a-catalyst-for-strengthening-public-service-capacity/9342/)).
-- Punch reports DL4ALL enrolments cover an estimated 65 to 75 per cent of the federal civil service workforce, with completion of 38.1 to 44.6 per cent across the four modules ([source, 2026-02](https://punchng.com/fg-trains-civil-servants-in-digital-skills/)).
 
 ### Cameroon: 4 Operating
 
@@ -55,6 +48,13 @@ The government committed in 2025 to train 200,000 civil servants in digital skil
 
 - Communication Minister Samuel Nartey George announced an initiative to train 200,000 civil servants in AI, digital governance and coding under the One Million Coders Programme ([source, 2025-07](https://ghanaiantimes.com.gh/embrace-digital-reforms-for-rapid-technological-advancement-communication-minister/)).
 - Graphic Online reports that 520 public and civil servants (262 officers, 207 managers, 51 leaders) from 53 ministries, departments and agencies graduated from the DigSMART Scale-Up programme, a four-month course from February to May 2024 run by the Ministry of Communications and Digitalisation ([source, 2024-07](https://www.graphic.com.gh/news/general-news/520-public-sector-staff-trained-in-digsmart.html)).
+
+### Nigeria: 4 Operating
+
+Federal civil servants were required in 2025 to take a digital-literacy course; about 79% enrolled and over 40% completed by 2026.
+
+- NITDA's director general says the 54,377 civil servants enrolled in DL4ALL represent nearly 79 per cent participation, with over 40 per cent having completed ([source, 2026-02](https://nitda.gov.ng/digital-literacy-a-catalyst-for-strengthening-public-service-capacity/9342/)).
+- Punch reports DL4ALL enrolments cover an estimated 65 to 75 per cent of the federal civil service workforce, with completion of 38.1 to 44.6 per cent across the four modules ([source, 2026-02](https://punchng.com/fg-trains-civil-servants-in-digital-skills/)).
 
 ### Rwanda: 4 Operating
 

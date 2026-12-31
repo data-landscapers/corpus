@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No local body with a standing advisory role in digital policy has been found. No national research agenda on digital transformation has been found.
+***Not found***. No source found shows that half or more of the digital laws, policies and strategies adopted in the past three years drew on a study or evidence from a named local research institution.

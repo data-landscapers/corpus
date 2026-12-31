@@ -8,4 +8,4 @@
 
 ***Also on file***. [Fayda](<https://birrmetrics.com/cbe-gives-customers-until-november-9-to-link-bank-accounts-with-fayda-id/>); [Digital Identification System](<https://ethiodata.et/wp-content/uploads/2023/09/Ethiopian-Digital-Identification-Proclamation-No.-1284_2023-1.pdf>); [Fayda digital ID](<https://capitalethiopia.com/2025/12/10/nbe/>); [VeriFayda 2](<https://capitalethiopia.com/2025/12/10/nbe/>).
 
-***Not found***. No source found reports a regulation or decree applying the law in the last three years. None reports a rule made under it that others must check identity against the system.
+***Not found***. No source found shows that the law has been applied repeatedly in the past three years, four or more cases or an official count, and one case at least recognises an identity issued by another African state.

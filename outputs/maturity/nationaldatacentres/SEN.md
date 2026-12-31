@@ -10,4 +10,4 @@
 
 ***Also on file***. [STELLARIX Senegal data centre](<https://techafricanews.com/2026/10/02/stellarix-senegal-expands-data-centre-capacity-to-support-ai-and-digital-growth/>). [STELLARIX Senegal data centre, Diamniadio](<https://aps.sn/transformation-digitale-une-plateforme-specialisee-devoile-son-datacenter-dedie-aux-etablissements-financiers/>). [N+ONE campus in Senegal](<https://aiimafrica.com/media/media-centre/aiim-invests-usd90-million-in-new-joint-venture-with-nplusone-datacenters/>). [Onix Data Centre Dakar (Almadies 2Africa CLS)](<https://onixdatacentres.com/2023/05/11/tier-3-facility-in-dakar-2023-completion/>). [Onix Data Centre Dakar (2Africa CLS)](<https://www.datacenterdynamics.com/en/news/onix-data-centers-expands-into-dakar-senegal/>). [Onix Dakar data centre](<https://data-landscapers.com/2026/06/11/sovereign-infrastructure/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the government's systems are hosted in nationally owned data centres in the country.

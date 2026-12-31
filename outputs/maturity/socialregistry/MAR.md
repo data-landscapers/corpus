@@ -10,4 +10,4 @@
 
 ***Also on file***. [Registre national de la population (RNP)](<https://aujourdhui.ma/actualite/operation-extension-de-lidentifiant-digital-civil-et-social>); [Minhaty](<https://lematin.ma/enseignement/bac-2026-les-demandes-de-bourse-sur-minhaty-sont-ouvertes/356597>).
 
-***Not found***. No source found since October 2023 says the social registry is linked to the national ID.
+***Not found***. No source found shows that the registry holds half or more of the households living in poverty, and is linked to the national ID.

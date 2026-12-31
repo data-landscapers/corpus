@@ -8,4 +8,4 @@
 
 ***Also on file***. [Unique Personal Identification Number (UPIN)](<https://www.biometricupdate.com/202510/cameroon-partners-with-liber-technologies-to-pursue-crvs-reforms>); [new biometric national ID](<https://www.biometricupdate.com/202510/cameroon-partners-with-liber-technologies-to-pursue-crvs-reforms>); [national civil-status database](<https://www.lawjournal.digital/jour/article/view/507>).
 
-***Not found***. No regulation or decree applying the law has been found since September 2023. Nor has any rule that others must check identity against the system.
+***Not found***. No source found shows that the law has been applied repeatedly in the past three years, four or more cases or an official count, and one case at least recognises an identity issued by another African state.

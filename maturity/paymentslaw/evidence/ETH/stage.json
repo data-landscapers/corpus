@@ -8,10 +8,10 @@
       "reach": "connect",
       "cap": "",
       "flags": "",
-      "stage_sources": "ETH-006;ETH-005;ETH-002;ETH-004",
+      "stage_sources": "ETH-014;ETH-013",
       "gaps": "",
-      "note": "The National Bank's revised issuer directive of May 2025 makes mobile wallets interoperable and obliges financial institutions to join the Ethiopian Instant Payment System, a rule to connect on top of non-bank licensing. All four questions are answered yes.",
-      "as_at": "2026-11-12"
+      "note": "Stage 5 standard (R210): The central bank's register lists 15 licences to payment operators and issuers dated October 2024 to November 2025; its stability report counts 21 licensed non-banks at June 2025. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

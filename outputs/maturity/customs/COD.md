@@ -10,4 +10,4 @@
 
 ***Also on file***. [Guichet Unique de Création d'Entreprise (GUCE)](<https://congoguardian.com/2026/07/29/rdc-mukoko-samba-evalue-les-reformes-du-guichet-unique-de-creation-dentreprise/>); [Electronic Cargo Tracking System (ECTS)](<https://trademarkafrica.com/trademark-africa-and-drc-customs-authority-discuss-pathways-for-cargo-tracking-systems-integration/>).
 
-***Not found***. No source found since October 2023 says customs exchanges data electronically with another country.
+***Not found***. No source found shows that half or more of import and export declarations or permits go through the single window.

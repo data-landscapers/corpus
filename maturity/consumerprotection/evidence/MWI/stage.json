@@ -9,10 +9,10 @@
       "enforced": "enforced",
       "cap": "",
       "flags": "",
-      "stage_sources": "MWI-003;MWI-005",
+      "stage_sources": "MWI-012;MWI-003;MWI-002",
       "gaps": "",
-      "note": "Stage 4c 2026-10-26: The Reserve Bank of Malawi counts complaints linked to failed digital financial services in 2024 and digital payment complaints to March 2024, which answers question 4.",
-      "as_at": "2026-11-30"
+      "note": "Stage 5 standard (R210): Institutions resolved 71,883 of 74,906 complaints in 2024; 46,969 concerned digital services, so even if all 3,023 unresolved were digital, over 90 percent were resolved. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -8,4 +8,4 @@
 
 ***Also on file***. [Switch mobile (interbank mobile payment)](<https://www.elmoudjahid.dz/fr/economie/assia-benchabla-queiroz-directrice-du-gie-de-nombreux-obstacles-entravent-le-paiement-electronique-en-algerie-236510>); [CIB card](<https://www.elmoudjahid.dz/fr/economie/assia-benchabla-queiroz-directrice-du-gie-de-nombreux-obstacles-entravent-le-paiement-electronique-en-algerie-236510>).
 
-***Not found***. No rule found requires mobile money providers and banks to connect to each other. None requires them to connect to a national or regional switch.
+***Not found***. No source found shows that the rule that opens payment infrastructure to providers that are not banks has been applied repeatedly in the past three years: four or more cases, or an official count.

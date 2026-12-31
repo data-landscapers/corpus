@@ -10,4 +10,4 @@
 
 ***Also on file***. [iXAfrica NBOX1](<https://cioafrica.co/tcs-sovereign-cloud-goes-live-in-nairobi/>); [iXAfrica Nairobi data centre](<https://techafricanews.com/2026/05/22/ixafrica-data-centres-and-baobab-cloud-services-launch-sovereign-public-cloud-platform-in-kenya/>); [iXAfrica Data Centres Nairobi One](<https://techafricanews.com/2025/07/17/touchnet-brings-sovereign-ai-cloud-to-kenya-hosted-at-ixafrica-data-centre/>); [NBO2](<https://techtrendske.co.ke/2026/09/15/kenya-ai-data-centre-investment-race/>); [IColo 1](<https://www.linkedin.com/feed/update/urn:li:activity:7505075985294434304/?utm_source=share&utm_medium=member_ios&rcm=ACoAAADrIaQBj_D6yLy8ZJ35cxBYqrSFsC-K6p0>); [Digital Realty NBO2 (Nairobi Two)](<https://www.businessdailyafrica.com/bd/corporate/technology/greek-firm-amaco-mombasa-data-centre-5590230>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the government's systems are hosted in nationally owned data centres in the country.

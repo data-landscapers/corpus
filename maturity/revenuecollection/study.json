@@ -1,7 +1,7 @@
 {
  "id": "revenuecollection",
  "study_file": "maturity-study-revenuecollection.md",
- "later_yes": true,
+ "later_yes": false,
  "must_show": [1, 2],
  "pass": "first",
  "window_from": "2023-10-01",
@@ -98,9 +98,9 @@
     "Electronic payment of a tax or fee is piloted or contracted, or e-filing is announced.",
     "Electronic payment is in service for some taxes or fees.",
     "Electronic filing and payment are in service for the main taxes and for customs duties.",
-    "A source from the past three years gives a figure for revenue paid electronically: a share or an amount."
+    "Half or more of tax and customs revenue is paid electronically."
    ],
-   "criteria_of": "69229ad06451"
+   "criteria_of": "1ad84204ee92"
   }
  ],
  "classes": [
@@ -157,7 +157,7 @@
   "counter": "first",
   "sub": "revenue",
   "gaps": {
-   "4": "No source found since October 2023 gives a figure for revenue paid electronically.",
+   "4": "No source found shows that half or more of tax and customs revenue is paid electronically.",
    "3": "No source found since October 2023 says the main taxes and customs duties are filed and paid electronically.",
    "2": "No source found since October 2023 says: can some taxes or fees be paid electronically.",
    "1": "No source found since October 2023 says: is electronic payment of taxes or fees under way.",

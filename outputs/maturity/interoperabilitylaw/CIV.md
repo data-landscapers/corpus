@@ -8,4 +8,4 @@
 
 ***Also on file***. [MaPoste](<https://www.biometricupdate.com/202601/cote-divoire-digitizes-postal-services-with-mobile-app-launch>); [RNPP](<https://www.biometricupdate.com/202601/cote-divoire-digitizes-postal-services-with-mobile-app-launch>); [Plateforme d'interopérabilité des e-services](<https://anssi.gouv.ci/documents/22/Ordonnance_2017-500_02_ao%C3%BBt_2017_sur_les_eservices.pdf>); [Référentiel général d'interopérabilité](<https://anssi.gouv.ci/documents/22/Ordonnance_2017-500_02_ao%C3%BBt_2017_sur_les_eservices.pdf>).
 
-***Not found***. No regulation, decree or order made under it in the last three years has been found. No public body has been found in that period exchanging data because it requires it.
+***Not found***. No source found shows that the law has been applied repeatedly in the past three years: four or more orders, agreements or exchanges made because it requires them, or an official count.

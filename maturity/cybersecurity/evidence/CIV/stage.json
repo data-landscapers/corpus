@@ -11,7 +11,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "CIV-024;CIV-032;CIV-035",
-      "gaps": "No source found says the national body published how it dealt with incidents in the past year.",
+      "gaps": "No source found shows that the national body reports half or more of the incidents reported to it as closed, for a quarter or more ending within the past year.",
       "note": "Rung 5 rewritten 2026-10-30 (a count recorded is not incidents dealt with; window one year). ANSSI's 12,100 cybercrime cases for 2024 is a count recorded.",
       "as_at": "2026-10-30"
     }

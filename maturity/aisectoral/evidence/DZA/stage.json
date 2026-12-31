@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "sectorai",
-      "stage": "5",
+      "stage": "4",
       "use": "inservice",
       "sectors": "several",
       "results": "reported",
       "cap": "",
       "flags": "",
       "stage_sources": "DZA-006;DZA-005;DZA-009;DZA-007",
-      "gaps": "",
-      "note": "Trade (DZA-005), customs (DZA-009) and higher education (DZA-007) each have AI in service, three sectors read across sources (ruling 170), and the trade ministry's cross-checking flagged 1,013 operators (DZA-006), a measured result. Every rung is met, so 5.",
-      "as_at": "2026-12-05"
+      "gaps": "No source found shows that AI tools are in routine use in three or more of the African Union's four core sectors (agriculture, education, health, climate), with a figure for the use in each.",
+      "note": "Trade (DZA-005), customs (DZA-009) and higher education (DZA-007) each have AI in service, three sectors read across sources (ruling 170), and the trade ministry's cross-checking flagged 1,013 operators (DZA-006), a measured result. Every rung is met, so 5. On the stage 5 standard (R210) this is 4: Only university placement (education) has a use figure; nothing comparable found for agriculture, health or climate.",
+      "as_at": "2026-12-31"
     }
   ]
 }

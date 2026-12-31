@@ -10,4 +10,4 @@
 
 ***Also on file***. [Civil registration computer applications](<https://data.unicef.org/crvs/cabo-verde/>).
 
-***Not found***. No source found shows statistics from three administrative sources, each published twice in the last three years.
+***Not found***. No source found shows that half or more of the administrative sources named in the national statistics strategy yield statistics published every year.

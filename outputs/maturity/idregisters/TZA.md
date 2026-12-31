@@ -10,4 +10,4 @@
 
 ***Also on file***. [Jamii Namba](<https://www.ippmedia.co.tz/nipashe/habari/kitaifa/read/nida-yako-kuwa-jamii-namba-huduma-9-kuunganishwa-2026-09-17-152047>); [NIDA National Identification Number](<https://ippmedia.co.tz/the-guardian/business/read/tanzanias-financial-inclusion-expands-but-usage-gap-is-becoming-the-next-challenge-2026-07-28-120905>); [NIDA national ID](<https://dailynews.co.tz/nida-mulls-child-registration/>).
 
-***Not found***. No source found since October 2023 gives a figure from checking a register against the ID.
+***Not found***. No source found shows that three or more of the five registers have each had half or more of their records checked against the ID.

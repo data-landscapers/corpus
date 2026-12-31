@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "retail",
-      "stage": "5",
+      "stage": "4",
       "service": "inservice",
       "interop": "interop",
       "switch": "national",
       "cap": "",
       "flags": "",
       "stage_sources": "SDN-025;SDN-024;SDN-013",
-      "gaps": "EBS's switch role for wallets rests on one wallet provider's own account (SDN-025); no other source names wallets on it.",
-      "note": "Cashi, a wallet provider, describes EBS as the national payment switch through which bank accounts and its wallets exchange transfers, with Bank of Khartoum and Faisal Islamic Bank top-ups routed over it (SDN-025, SDN-024, October 2026), so 5.",
-      "as_at": "2026-12-07"
+      "gaps": "No source found shows that half or more of the country's banks and wallet providers are connected to one switch that moves money between wallets and bank accounts, or half or more of its adults, wallets or digital payments use it.",
+      "note": "Cashi, a wallet provider, describes EBS as the national payment switch through which bank accounts and its wallets exchange transfers, with Bank of Khartoum and Faisal Islamic Bank top-ups routed over it (SDN-025, SDN-024, October 2026), so 5. On the stage 5 standard (R210) this is 4: The platform is described as interbank transfers only; no source shows wallet providers connected to it as a group.",
+      "as_at": "2026-12-31"
     }
   ]
 }

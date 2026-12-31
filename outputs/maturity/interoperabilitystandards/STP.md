@@ -8,4 +8,4 @@
 
 ***Also on file***. [SEP 2.0 (Sistema de Emissao de Passaporte)](<https://rstp.st/2026/04/15/stp-lanca-novo-sistema-de-emissao-de-passaportes-2-0-para-reforco-da-seguranca-e-eficiencia/>). [Janela Unica Portuaria](<https://www.telanon.info/economia/2026/01/25/51525/stp-prepara-salto-tecnologico-no-comercio-externo-com-novas-plataformas-apoiadas-pela-onu/>).
 
-***Not found***. Nothing found from the last three years names a public body, system or product checked against the standards. That covers testing, audit and certification.
+***Not found***. No source found shows that half or more of ministries and agencies have a system checked against the standards and found to meet them.

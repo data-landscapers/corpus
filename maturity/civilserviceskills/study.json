@@ -57,9 +57,9 @@
     "A government body has launched, piloted or is preparing a digital-skills programme for civil servants, or held digital-skills courses for officials.",
     "A government digital-skills programme, academy or learning platform for civil servants is in service and has trained a stated number of public servants.",
     "The programme is open to or required of civil servants in all ministries, or has trained staff across most of government.",
-    "The share of the civil service that has completed digital-skills training is published, or the number trained beside the civil-service headcount."
+    "Half or more of the civil service has completed digital-skills training."
    ],
-   "criteria_of": "7de1aac90e11"
+   "criteria_of": "cc37e9d6cfd4"
   }
  ],
  "classes": [
@@ -115,7 +115,7 @@
   "counter": "first",
   "sub": "csskills",
   "gaps": {
-   "4": "No source found since October 2023 gives the share of the civil service trained in digital skills.",
+   "4": "No source found shows that half or more of the civil service has completed digital-skills training.",
    "3": "No source found since October 2023 says digital-skills training reaches civil servants across government.",
    "2": "No source found since October 2023 says: is a standing programme in service.",
    "1": "No source found since October 2023 says: is digital-skills training for civil servants under way.",

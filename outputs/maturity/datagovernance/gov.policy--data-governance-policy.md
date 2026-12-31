@@ -1,6 +1,6 @@
 # Data governance policy: national data policy
 
-*As at 2026-10-29.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The African Union's Data Policy Framework, endorsed by the Executive Council in 
 | 2 Preparing | Yes to 1: a policy being written, or one that has run out with no successor adopted |
 | 3 Establishing | Yes to 1 and 2: a policy adopted and still running |
 | 4 Operating | Yes to 1, 2 and 3: a body is named to carry it out |
-| 5 Mature | Yes to all four: a rule or standard the policy called for has been issued |
+| 5 Mature | Half or more of ministries and agencies apply the policy's rules, on an official or independent count. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 1 |
-| 4 Operating | 4 |
+| 5 Mature | 0 |
+| 4 Operating | 5 |
 | 3 Established | 8 |
 | 2 Nascent | 21 |
 | 1 Absent | 0 |
@@ -30,7 +30,7 @@ The African Union's Data Policy Framework, endorsed by the Executive Council in 
 
 ## Countries
 
-### Algeria: 5 Mature
+### Algeria: 4 Operating
 
 Algeria set up a national data governance framework by decree in December 2025, named bodies to run it, and ministries began classifying data in 2026.
 

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "landmis",
-      "stage": "5",
+      "stage": "4",
       "system": "inservice",
       "joined": "joined",
       "tax": "linked",
       "cap": "",
       "flags": "",
       "stage_sources": "UGA-010;UGA-003;UGA-001",
-      "gaps": "The tax link rests on one IGAD account of February 2024; nothing says how stamp duty is paid.",
-      "note": "UgNLIS runs registration and transfers through 22 zonal offices, joined to surveys and valuation, and IGAD says in 2024 it integrates land records with the Uganda Revenue Authority, so stage 5.",
-      "as_at": "2026-11-12"
+      "gaps": "No source found shows that the land system holds half or more of the country's registered parcels, and land tax, duty or rates are assessed or paid from it.",
+      "note": "UgNLIS runs registration and transfers through 22 zonal offices, joined to surveys and valuation, and IGAD says in 2024 it integrates land records with the Uganda Revenue Authority, so stage 5. On the stage 5 standard (R210) this is 4: Titles in the system are counted; no share of registered parcels is stated.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -83,9 +83,9 @@
     "A data centre owned by the state, a state enterprise or a company owned in the country rents space, power or computing to others.",
     "One such nationally owned data centre is Tier III or above.",
     "Two or more nationally owned data centres for hire are Tier III or above.",
-    "Two at Tier III or above, and the government's own systems or data are hosted in a nationally owned data centre in the country."
+    "Half or more of the government's systems are hosted in nationally owned data centres in the country."
    ],
-   "criteria_of": "216c8e277fbb"
+   "criteria_of": "649f8a7b95d3"
   }
  ],
  "classes": [

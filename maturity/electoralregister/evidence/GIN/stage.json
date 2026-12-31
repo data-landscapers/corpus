@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "electoral",
-      "stage": "5",
+      "stage": "4",
       "roll": "inservice",
       "checked": "open",
       "linked": "linked",
       "cap": "",
       "flags": "",
       "stage_sources": "GIN-003;GIN-005",
-      "gaps": "",
-      "note": "Reassessed 2026-11-03: a January 2026 convention makes the population register the single official source of the biometric voter lists, and the 2025 civil registration drive built it to extract the file.",
-      "as_at": "2026-11-03"
+      "gaps": "No source found shows that the voters' roll holds 90 per cent or more of the people of voting age.",
+      "note": "Reassessed 2026-11-03: a January 2026 convention makes the population register the single official source of the biometric voter lists, and the 2025 civil registration drive built it to extract the file. On the stage 5 standard (R210) this is 4: Roll of April 2026 against 8,979,923 in the persons register figures of July 2025 (de.ambaguinee.org/?p=96263, search result only): about 77%.",
+      "as_at": "2026-12-31"
     }
   ]
 }

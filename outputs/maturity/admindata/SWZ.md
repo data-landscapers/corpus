@@ -10,4 +10,4 @@
 
 ***Also on file***. [Swaziland Annual Health Sector Report 2015](<https://measureevaluation.cpc.unc.edu/his-strengthening-resource-center/country-profiles-1/swaziland.html>); [Mchumanisi (proposed National Data Exchange Platform)](<https://eswatinipositivenews.online/mchumanisi-system-to-give-emaswati-one-stop-access-to-government-services/>); [Community-Based Health Information System (CBHIS)](<https://www.ihmafrica.org/?page_id=1854>).
 
-***Not found***. No source found shows statistics from three administrative sources, each published twice since October 2023.
+***Not found***. No source found shows that half or more of the administrative sources named in the national statistics strategy yield statistics published every year.

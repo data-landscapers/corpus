@@ -12,4 +12,4 @@
 
 ***Also on file***. [Votaquotes e-procurement](<https://www.itweb.co.za/article/top-ict-tenders-sita-sees-activity-surge/lwrKx73YyZRqmg1o>). [National opt-out registry system (OORS)](<https://www.itweb.co.za/article/top-ict-tenders-sita-sees-activity-surge/lwrKx73YyZRqmg1o>). [Free State provincial VPN](<https://www.itweb.co.za/article/top-ict-tenders-iec-targets-tech-upgrades-renewals/Pero3MZ31YYqQb6m>). [Server-based electronic records management system](<https://emfuleni.gov.za/wp-content/uploads/2026/02/Procurement-Plan-Reporting-Q2-2025-2026.pdf>). [Electronic deeds registration system](<https://www.sita.co.za/sites/default/files/Annual%20Report%202024%20-%202025_0.pdf>). [Navy secure information portal](<https://www.sita.co.za/sites/default/files/Annual%20Report%202024%20-%202025_0.pdf>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are built, run or maintained by the government's own staff.

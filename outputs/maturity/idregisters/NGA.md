@@ -10,4 +10,4 @@
 
 ***Also on file***. [National Identity Number (NIN)](<https://fmino.gov.ng/at-agrow-dialogue-in-abuja-kyari-calls-for-national-digital-farmers-register-to-end-duplication-target-support-to-real-farmers/>); [CoopID / Cooperative Verification Number](<https://www.nationalaccordnewspaper.com/fg-signs-mou-for-national-cooperative-digital-id-begins-6-month-revalidation/>); [NIMC national identity and biometric-enabled G2PS card](<https://www.thisdaylive.com/2025/03/08/nimc-nelfund-data-mining-sign-mou-on-biometric-enabled-cards>).
 
-***Not found***. No figure from checking a register against the ID has been found. No count of tax records keyed on the NIN is given.
+***Not found***. No source found shows that three or more of the five registers have each had half or more of their records checked against the ID.

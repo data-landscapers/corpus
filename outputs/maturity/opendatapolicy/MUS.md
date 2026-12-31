@@ -8,4 +8,4 @@
 
 ***Also on file***. [MauStats](<https://www.undp.org/mauritius-seychelles/news/undp-and-statistics-mauritius-launch-maustats-platform-world-statistics-day>).
 
-***Not found***. No recent source names a ministry releasing data under the policy. None counts its datasets.
+***Not found***. No source found shows that half or more of ministries have released data under the policy.

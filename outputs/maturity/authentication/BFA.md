@@ -10,4 +10,4 @@
 
 ***Also on file***. [SIM and cybercafe subscriber identification](<https://www.burkina24.com/wp-content/uploads/2019/09/D%C3%A9cret-2018-1270-PRES-PM-MDENP-MSECU-portant-identification-des-abonn%C3%A9s.pdf>); [Office National d'Identification database](<https://www.burkina24.com/wp-content/uploads/2019/09/D%C3%A9cret-2018-1270-PRES-PM-MDENP-MSECU-portant-identification-des-abonn%C3%A9s.pdf>); [Office national d'identification](<https://www.journalduniger.com/niger-burkina-cooperation-identite-numerique-biometrie/>); [Carte d'identité biométrique AES (CIB-AES)](<https://www.sidwaya.info/carte-didentite-biometrique-aes-au-burkina-faso-le-capitaine-ibrahim-traore-pour-commencer/>).
 
-***Not found***. No source found since October 2023 says a mobile ID, ID wallet or signed credential is in service.
+***Not found***. No source found shows that half or more of the government's online services check the user through the national authentication service.

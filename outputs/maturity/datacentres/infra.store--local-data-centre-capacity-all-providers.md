@@ -14,14 +14,14 @@ The African Union's Digital Transformation Strategy 2020–2030 asks that 30 % o
 | 2 Preparing | Yes to 1: a data centre for hire in service |
 | 3 Establishing | Yes to 2: one at Tier III or above |
 | 4 Operating | Yes to 3: two at Tier III or above |
-| 5 Mature | Yes to 4: a global cloud region |
+| 5 Mature | 30 per cent or more of the country's internet content or traffic is served from data centres in the country. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 4 |
-| 4 Operating | 18 |
+| 5 Mature | 0 |
+| 4 Operating | 22 |
 | 3 Established | 14 |
 | 2 Nascent | 14 |
 | 1 Absent | 1 |
@@ -29,37 +29,6 @@ The African Union's Digital Transformation Strategy 2020–2030 asks that 30 % o
 | No evidence | 3 |
 
 ## Countries
-
-### Egypt: 5 Mature
-
-Two data centres for hire at Tier III or above by 2026, and a global cloud region in the country.
-
-- Fintech Gate reports Telecom Egypt's RDH1, in service since 2021, holds several Tier III certificates (issuer and date not given; the article's date 2026-08-28 is used) ([source, 2026-08-28](https://www.fintechgate.net/250173)).
-- Africa50 says Raya Data Center currently operates two Tier III data centres in Cairo; the stated basis is the release itself, with no certifier named and the facilities not named individually (dated by the 2024-12-10 release) ([source, 2024-12](https://www.africa50.com/media/news/article/africa50-announces-usd15-million-investment-in-raya-data-center/)).
-- The document states that Huawei has managed Egypt's first public cloud region since 2024 (region not named beyond that); the date is the document's own stated year ([source, 2024](https://thecuberesearch.com/sovereignty-just-acquired-a-pyramid-shaped-target/)).
-
-### Kenya: 5 Mature
-
-Two data centres for hire at Tier III or above by 2026, and a global cloud region in the country.
-
-- Africa Data Centres states its NBO1 Nairobi facility has four data halls certified Uptime Institute Tier III, with 7.5 MW available site capacity; no certification date is given, so the 2026 published year is used ([source, 2026](https://www.africadatacentres.com/nairobi/)).
-- The article describes iXAfrica's Nairobi data centre infrastructure as Tier III (operator and partners' statement, no certifying body named; article date used) ([source, 2026-05-22](https://techafricanews.com/2026/05/22/ixafrica-data-centres-and-baobab-cloud-services-launch-sovereign-public-cloud-platform-in-kenya/)).
-- The article states iXAfrica's NBOX1 campus hosts Oracle's Kenya public cloud region, in present tense with no launch date; date taken from the published date 2026-09-28 ([source, 2026-09-28](https://cioafrica.co/tcs-sovereign-cloud-goes-live-in-nairobi/)).
-
-### Morocco: 5 Mature
-
-Two data centres for hire at Tier III or above by 2025, and a global cloud region in the country.
-
-- Orange Maroc states its Casablanca data centre hosting the AWS Wavelength zone meets Tier III Design and Facilities standards (operator statement; no certifier named); date is the article's publication date ([source, 2025-02-14](https://telquel.ma/2025/02/14/cloud-souverain-orange-maroc-sallie-a-amazon-web-services_1918035)).
-- Forci News reports DXC Technology Morocco, a DXC and CDG joint venture, obtained Uptime Institute Tier III Tier Certification of Constructed Facility (TCCF) for its DXC-CDG data centre, which it says serves current and future customers ([source, 2024-07-18](https://www.forcinews.com/dxc-technology-morocco-obtient-certification-tccf-tier-iii-par-luptime-institute/)).
-- Aujourd'hui le Maroc states that Oracle has opened its first cloud region in Casablanca and is preparing a second at Settat ([source, 2026-09-01](https://aujourdhui.ma/economie/data-centers-avec-quelle-electricite)).
-
-### South Africa: 5 Mature
-
-Two data centres for hire at Tier III or above by 2018, and a global cloud region in the country.
-
-- Africa Data Centres states that its in-service SADC Johannesburg and SADC Cape Town facilities are built to Tier III standards (operator statement, not an Uptime Institute certification; the document names Uptime Tier III certification only for its Nairobi facility) ([source, 2018-02-02](https://www.africadatacentres.com/africa-data-centres-opens-newly-expanded-carrier-grade-facilities-in-johannesburg-and-cape-town/)).
-- AWS says 154 services are available in its Cape Town cloud region (AWS Summit Johannesburg, reported 2026-09-10, no event date given), so the region is live ([source, 2026-09-10](https://www.itweb.co.za/article/aws-puts-23bn-behind-africas-cloud-ai-future/PmxVE7KEYWxqQY85)).
 
 ### Angola: 4 Operating
 
@@ -109,6 +78,14 @@ Two data centres for hire at Tier III or above in service by 2024.
 - The operator, Wingu.Africa, describes the newly launched T07 Technology Park data centre in Djibouti as a Tier 3 certified data centre; the certifying body is not named ([source, 2024-11-26](https://africa.hyperscalers.news/news/wingu-africa-launches-tier-iii-data-center-in-djibouti/)).
 - Djibouti Telecom's own page, as summarised in the capture's header, describes a Tier-3 data centre (DDC) with colocation, operator-stated rather than certified; the page body shown names the Ras Dika data centre; no opening date, so the page date is used ([source, 2024-07](https://international.djiboutitelecom.dj/)).
 
+### Egypt: 4 Operating
+
+Two data centres for hire at Tier III or above by 2026, and a global cloud region in the country.
+
+- Fintech Gate reports Telecom Egypt's RDH1, in service since 2021, holds several Tier III certificates (issuer and date not given; the article's date 2026-08-28 is used) ([source, 2026-08-28](https://www.fintechgate.net/250173)).
+- Africa50 says Raya Data Center currently operates two Tier III data centres in Cairo; the stated basis is the release itself, with no certifier named and the facilities not named individually (dated by the 2024-12-10 release) ([source, 2024-12](https://www.africa50.com/media/news/article/africa50-announces-usd15-million-investment-in-raya-data-center/)).
+- The document states that Huawei has managed Egypt's first public cloud region since 2024 (region not named beyond that); the date is the document's own stated year ([source, 2024](https://thecuberesearch.com/sovereignty-just-acquired-a-pyramid-shaped-target/)).
+
 ### Ethiopia: 4 Operating
 
 Two data centres for hire at Tier III or above in service by 2026.
@@ -123,11 +100,27 @@ Two data centres for hire are at Tier III or above, Onix Accra and the state IT 
 - Onix Data Centres says its Accra facility is Tier IV certified by the Uptime Institute ([source, 2026](https://onixdatacentres.com/home/infrastructure/)).
 - NITA says its certified Tier 3 data centre, managed by its private partner Smart Infraco, serves all public institutions and private businesses and runs a locally hosted cloud in Ghana ([source, 2024-08-31](https://techfocus24.com/nita-gets-three-iso-certifications-at-a-go/)).
 
+### Kenya: 4 Operating
+
+Two data centres for hire at Tier III or above by 2026, and a global cloud region in the country.
+
+- Africa Data Centres states its NBO1 Nairobi facility has four data halls certified Uptime Institute Tier III, with 7.5 MW available site capacity; no certification date is given, so the 2026 published year is used ([source, 2026](https://www.africadatacentres.com/nairobi/)).
+- The article describes iXAfrica's Nairobi data centre infrastructure as Tier III (operator and partners' statement, no certifying body named; article date used) ([source, 2026-05-22](https://techafricanews.com/2026/05/22/ixafrica-data-centres-and-baobab-cloud-services-launch-sovereign-public-cloud-platform-in-kenya/)).
+- The article states iXAfrica's NBOX1 campus hosts Oracle's Kenya public cloud region, in present tense with no launch date; date taken from the published date 2026-09-28 ([source, 2026-09-28](https://cioafrica.co/tcs-sovereign-cloud-goes-live-in-nairobi/)).
+
 ### Mauritius: 4 Operating
 
 Two data centres for hire at Tier III or above in service by 2025.
 
 - The article names two operating Mauritian data centres as Tier III or IV, Harel Mallac Technologies (Tier III) and Bhumishq (Tier IV-designed), without naming a certifier ([source, 2025-07-16](https://www.telecomreviewafrica.com/articles/features/12397-sublime-seas-to-storage-sphere-mauritius-expands-hyperscale-data-hub/)).
+
+### Morocco: 4 Operating
+
+Two data centres for hire at Tier III or above by 2025, and a global cloud region in the country.
+
+- Orange Maroc states its Casablanca data centre hosting the AWS Wavelength zone meets Tier III Design and Facilities standards (operator statement; no certifier named); date is the article's publication date ([source, 2025-02-14](https://telquel.ma/2025/02/14/cloud-souverain-orange-maroc-sallie-a-amazon-web-services_1918035)).
+- Forci News reports DXC Technology Morocco, a DXC and CDG joint venture, obtained Uptime Institute Tier III Tier Certification of Constructed Facility (TCCF) for its DXC-CDG data centre, which it says serves current and future customers ([source, 2024-07-18](https://www.forcinews.com/dxc-technology-morocco-obtient-certification-tccf-tier-iii-par-luptime-institute/)).
+- Aujourd'hui le Maroc states that Oracle has opened its first cloud region in Casablanca and is preparing a second at Settat ([source, 2026-09-01](https://aujourdhui.ma/economie/data-centers-avec-quelle-electricite)).
 
 ### Mozambique: 4 Operating
 
@@ -162,6 +155,13 @@ Two data centres for hire at Tier III or above in service by 2026.
 
 - Afcom describes its Sierra Leone data center as a Tier III facility, concurrently maintainable, in its own words ([source, 2026-10-16](http://afcom.sl/corporate/afcom-data-center-colocation/)).
 - The Ministry of Finance's DFMST page says it operates a Tier III data centre providing co-location services for a number of institutions in Sierra Leone's financial sector ([source, 2026-10-16](https://mof.gov.sl/dfmst/)).
+
+### South Africa: 4 Operating
+
+Two data centres for hire at Tier III or above by 2018, and a global cloud region in the country.
+
+- Africa Data Centres states that its in-service SADC Johannesburg and SADC Cape Town facilities are built to Tier III standards (operator statement, not an Uptime Institute certification; the document names Uptime Tier III certification only for its Nairobi facility) ([source, 2018-02-02](https://www.africadatacentres.com/africa-data-centres-opens-newly-expanded-carrier-grade-facilities-in-johannesburg-and-cape-town/)).
+- AWS says 154 services are available in its Cape Town cloud region (AWS Summit Johannesburg, reported 2026-09-10, no event date given), so the region is live ([source, 2026-09-10](https://www.itweb.co.za/article/aws-puts-23bn-behind-africas-cloud-ai-future/PmxVE7KEYWxqQY85)).
 
 ### Tanzania: 4 Operating
 

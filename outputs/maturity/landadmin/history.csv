@@ -99,3 +99,8 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-13,CAF,dpi.mis--land,fact,no evidence,2,CAF-001,"A framework agreement signed with the company Amini in September 2026 covers digitising the land cadastre, with a scoping mission due from January 2027. No system is yet in service."
 2026-12-20,GAB,dpi.mis--land,fact,no evidence,2,GAB-001,"Gabon's Ministry of Housing signed a memorandum in September 2026 for a land and cadastral database and held talks in December 2026 on linking land systems. The cell moves from no evidence to stage 2, a system under way."
 2026-12-23,MLI,dpi.mis--land,fact,2,3,MLI-002,"Mali's one-stop land window, announced in service in December 2026, takes and tracks land-title applications online in nine circles and Bamako."
+2026-12-31,ETH,dpi.mis--land,ladder,5,4,ETH-003;ETH-001,Stage 5 standard (R210): Parcel share is met but no tax assessed or paid from that registry (NRLAIS) is shown; tax link only for eLand in a few cities.
+2026-12-31,KEN,dpi.mis--land,ladder,5,4,KEN-007;KEN-010,Stage 5 standard (R210): Auditor-General via The Standard (web_fetch_exa): 2 of 83 land registries fully digitised in FY2023/24; no parcel share.
+2026-12-31,NGA,dpi.mis--land,ladder,5,4,NGA-003;NGA-001,Stage 5 standard (R210): Under 5% of land formally titled; no share of registered parcels in a land system linked to tax.
+2026-12-31,RWA,dpi.mis--land,ladder,5,4,RWA-002;RWA-001,"Stage 5 standard (R210): The system holds nearly all parcels, but property tax is self-assessed in a separate, linked revenue system; no row shows tax assessed or paid from the land system."
+2026-12-31,UGA,dpi.mis--land,ladder,5,4,UGA-010;UGA-003;UGA-001,Stage 5 standard (R210): Titles in the system are counted; no share of registered parcels is stated.

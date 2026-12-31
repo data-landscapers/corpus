@@ -1,17 +1,18 @@
 {
- "iso3": "MUS",
- "cells": [
-  {
-   "sub_indicator": "national",
-   "stage": "5",
-   "centre": "two",
-   "owner": "national",
-   "state": "hosted",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "MUS-014;MUS-003;MUS-017",
-   "gaps": "",
-   "note": "Counted from the four questions by study-ladder-nationaldatacentres.py."
-  }
- ]
+  "iso3": "MUS",
+  "cells": [
+    {
+      "sub_indicator": "national",
+      "stage": "4",
+      "centre": "two",
+      "owner": "national",
+      "state": "hosted",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "MUS-014;MUS-003;MUS-017",
+      "gaps": "No source found shows that half or more of the government's systems are hosted in nationally owned data centres in the country.",
+      "note": "Counted from the four questions by study-ladder-nationaldatacentres.py. On the stage 5 standard (R210) this is 4: The Government Online Centre hosts the portal with all ministries' web sites and ministries' back-office applications; no share of government systems is stated. Held.",
+      "as_at": "2026-12-31"
+    }
+  ]
 }

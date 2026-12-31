@@ -10,4 +10,4 @@
 
 ***Also on file***. [EFRIS](<https://ura.go.ug/en/ura-trains-customs-agents-ahead-of-export-fiscalisation-roll-out/>); [RECTS](<https://ura.go.ug/en/rects/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of import and export declarations or permits go through the single window.

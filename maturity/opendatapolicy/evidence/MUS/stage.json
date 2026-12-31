@@ -9,7 +9,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "MUS-002;MUS-001",
-      "gaps": "No source from the last three years naming a ministry or agency that has released data under the policy, or counting the datasets or the bodies publishing, is held.",
+      "gaps": "No source found shows that half or more of ministries have released data under the policy.",
       "note": "Counted from the four questions by study-ladder-opendatapolicy.py.",
       "as_at": "2026-11-11"
     }

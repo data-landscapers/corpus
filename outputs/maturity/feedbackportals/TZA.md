@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source found since October 2023 gives resolution rates, response times or a report of the cases handled.
+***Not found***. No source found shows that half or more of the complaints received through the national channel are resolved.

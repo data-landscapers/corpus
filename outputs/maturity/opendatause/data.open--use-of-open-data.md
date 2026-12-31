@@ -1,6 +1,6 @@
 # Use of open data: use of open data
 
-*As at 2026-11-29.*
+*As at 2026-12-11.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The African Union's Data Policy Framework (2022) asks states to open government 
 | 2 Published | Yes to 1: data published for download, no open licence on record |
 | 3 Licensed | Yes to 2: data published under an open licence |
 | 4 Several bodies | Yes to 3: two or more public bodies publish data for download, named together or each by its own source |
-| 5 Four or more bodies | Yes to 4: four or more public bodies publish data for download, named together or each by its own source, every source from the last two years |
+| 5 Mature | Half or more of the ministries publish data for download in an open format. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 6 |
-| 4 Operating | 8 |
+| 5 Mature | 0 |
+| 4 Operating | 14 |
 | 3 Established | 5 |
 | 2 Nascent | 30 |
 | 1 Absent | 0 |
@@ -30,63 +30,6 @@ The African Union's Data Policy Framework (2022) asks states to open government 
 
 ## Countries
 
-### Burkina Faso: 5 Mature
-
-More than five national agencies published open-licensed data on one portal in 2026.
-
-- CITADEL says its portal holds more than 145 datasets from more than 5 national agencies and official portals ([source, 2026-06-17](https://data.citadel.bf/)).
-- Burkina Faso's INSD states it grants a worldwide, free, non-exclusive licence to copy, modify and distribute its data, including for commercial use, with attribution, for data on its website and open data portal ([source, 2026-10-16](https://www.insd.bf/fr/licence-data-insd)).
-
-### DR Congo: 5 Mature
-
-Four public bodies published data for download by 2026, the environment ministry's under an open licence.
-
-- ITIE-RDC, the DR Congo's extractive industries transparency body, publishes extractive revenue, mining production, mining-rights and contract datasets for download in CSV, Excel and JSON, with a public API ([source, 2026-11-12](https://www.itierdc.net/open-data/)).
-- The Ministry of Environment and Sustainable Development's MNV open-data page publishes the greenhouse gas inventory (1,027 records, 2000-2016) and climate indicators as CSV and a keyless public API under a CC BY 4.0 licence, allowing commercial reuse ([source, 2026-11](https://mnv.medd.gouv.cd/rapports/donnees-ouvertes)).
-- The national statistics institute INS of the DR Congo runs a statistical portal offering 15 searchable indicators that users can explore and export, the newest dated February 2026 ([source, 2026-02](https://www.ins.gouv.cd/portail-statistique)).
-- The DRC Ministry of Mines publishes validated mining statistics files for 2017 to 2025 on its statistics page, each stated to be open-access and downloadable, with no licence named ([source, 2025](https://www.mines.gouv.cd/public/statistique/pdf)).
-
-### Liberia: 5 Mature
-
-The statistics office put its data under an open licence in 2026, and six public bodies publish data for download.
-
-- LISGIS notice LISGIS/DG/ODL/2026/001, effective 8 June 2026, names CC BY 4.0 as its licence standard and grants a worldwide royalty-free licence to use and redistribute its data, including data on its open data portal, commercially and non-commercially with attribution ([source, 2026-06-08](https://liberia.opendataforafrica.org/atrwrfc)).
-- The EITI validation report says LEITI's online Data Portal has significantly improved the openness of extractive data, and that the LEITI Data Warehouse provides production and export data disaggregated by company; no dataset count or licence is stated. The date is the report's own (2026-07-23), as it describes the portal at work ([source, 2026-07-23](https://eiti.org/documents/liberia-2026-validation-report)).
-- The EITI validation report names two public data sources providing production and export data by company, the LEITI Data Warehouse and the Ministry of Mines and Energy's online cadastre. The date is the report's own (2026-07-23) ([source, 2026-07-23](https://eiti.org/documents/liberia-2026-validation-report)).
-- ODI Global says the Liberia Development Dashboard, run by the Ministry of Finance and Development Planning on government servers, has all its data publicly available and downloadable in various formats, with no licence stated ([source, 2025-11-27](https://odi.org/en/insights/improving-development-outcomes-in-liberia-the-liberia-development-dashboard/)).
-- Liberia's Public Procurement and Concessions Commission publishes open contracting data from its e-procurement system, downloadable in JSON, Excel or CSV, per the Open Contracting Partnership registry; no licence is stated in the page text ([source, 2025-08](https://data.open-contracting.org/en/publication/156)).
-- The LISGIS microdata catalogue lists the anonymised Liberia Annual Agricultural Survey 2024 household dataset as a Public Use File accessible to all for statistical and research purposes, released as version 1.0 (record last modified 1 July 2026); redistribution needs LISGIS written agreement, so no open licence is stated ([source, 2026-07-01](https://microdata.lisgislr.org/index.php/catalog/43)).
-
-### Libya: 5 Mature
-
-Nine government bodies published on the national open data platform in 2026, under terms that let anyone reuse the data.
-
-- The General Information Authority's open data platform terms allow lawful use of its datasets and republication with attribution to the platform and dataset name, with data supplied as is and no named standard licence ([source, 2026-11-11](https://opendata.gia.gov.ly/terms.html)).
-- The GIA, which runs the platform, launched the Open Government Data Platform at opendata.gia.gov.ly on 27 November 2025, simultaneously with the draft national open data policy, with first-phase datasets, APIs and indicators but no dataset count or named publishing bodies ([source, 2025-11-27](https://www.gia.gov.ly/en/2025/11/27/the-general-authority-for-information-launches-the-open-government-data-platform/)).
-- The General Authority for Communications and Informatics lists the 2025 gender comparison dataset as an XLSX resource with a download option on its open-data platform, created 29 September 2026 ([source, 2026-09-29](https://opendata.gia.gov.ly/dashboard/dataset/987456)).
-- The General Authority for Communications and Informatics lists its 2025 ICT workforce indicator as a downloadable XLSX dataset on its open data platform, created 2026-09-29 ([source, 2026-09-29](https://opendata.gia.gov.ly/dashboard/dataset/432987)).
-- The GIA, which runs the platform at opendata.gia.gov.ly, reported statistics to February 2026 of 91 datasets, 9 active government entities participating and 8 sectors covered; the document does not tie the platform to an open data policy ([source, 2026-02-10](https://www.gia.gov.ly/en/2026/02/11/includes-91-datasets-the-general-authority-for-information-launches-new-indicators-through-the-open-data-platform/)).
-
-### South Africa: 5 Mature
-
-Four public bodies, among them National Treasury under an open licence, published data in 2025 and 2026; no count of publishing bodies has been found.
-
-- South Africa's National Treasury transparency portal offers monthly eTender procurement data from May 2021 for download in OCDS CSV, JSON and Excel under a Creative Commons BY 4.0 licence, with a JSON API ([source, 2026-11-11](https://data.etenders.gov.za/home/index)).
-- The National Treasury's Office of the Chief Procurement Officer publishes eTenders procurement data from February 2017 to September 2026 for download in JSON, Excel and CSV under the Open Data Commons PDDL licence, with 35,309 tenders and 9,551 awards ([source, 2026-09](https://data.open-contracting.org/en/publication/143)).
-- The South African National Biodiversity Institute publishes its 2025 national species checklist (99,254 accepted names) for download under a CC-BY 4.0 licence ([source, 2025-09-17](https://web.archive.org/web/20251012074552/https://ipt.sanbi.org.za/resource?r=zanationaltaxon)).
-- South Africa's Department of Forestry, Fisheries and the Environment offers free downloadable geospatial data on its EGIS page, with quarterly releases scheduled for 2026/27 and no licence stated ([source, 2026-05-08](https://www.dffe.gov.za/egis)).
-- Pollicy says South Africa's National Data Portal (data.gov.za), led by the Department of Public Service and Administration, is a government open data portal ([source, 2025](https://pollicy.org/wp-content/uploads/2025/04/Policy-brief-13-Mar.pdf)).
-
-### Togo: 5 Mature
-
-Data from 23 ministries was on the national geoportal in 2025, and the open data portal put its data under an open licence by 2026.
-
-- The terms of use of opendata.gouv.tg, run by Agence Togo Digital, say data published on the platform is accessible under an open licence unless indicated otherwise, without naming a specific licence ([source, 2026-11-11](https://opendata.gouv.tg/pages/legal/cgu)).
-- La Voix de la Nation reports that the Open Data portal (opendata.gouv.tg) and the Geoportail (geodata.gouv.tg) were officially launched in December 2024 by the digital ministry through its operational arm, the Agence Togo Digital; the article names no open data policy ([source, 2024-12](https://lavoixdelanation.tg/index.php/2025/01/08/democratisation-de-lacces-aux-donnees-publiques-au-togo/)).
-- INSEED reports that in April 2026 a national workshop in Lome trained about thirty statistical-system staff to migrate datasets from Togo's existing Open Data Portal 1.0 to ODP 2.0, the national open data platform for INSEED and sector ministries; no dataset count or licence is stated ([source, 2026-04](https://web.archive.org/web/20260503042449/https://inseed.tg/atelier-national-de-formation-sur-la-modelisation-sdmx-et-la-mise-en-place-dune-plateforme-odp2-0-au-profit-des-points-focaux-du-togo)).
-- The article states the Geoportail centralises data from 23 ministries and more than 550 administrative units, drawn from a 2021-2022 collection under the PRISE project; the article is dated 2025-01-08 and gives no date for the figure, so that date is used ([source, 2025-01-08](https://lavoixdelanation.tg/index.php/2025/01/08/democratisation-de-lacces-aux-donnees-publiques-au-togo/)).
-- CIOMAG reports the Ministry of Digital Economy launched the geoportail.gouv.tg government geoportal on 6 May 2025 with an open-data version, geodata.gouv.tg, for the public, researchers and investors; no open licence is mentioned ([source, 2025-05-06](https://cio-mag.com/au-togo-le-ministere-de-leconomie-numerique-lance-une-plateforme-geoportail/)).
-
 ### Benin: 4 Operating
 
 Several public bodies published data, and a government speech dataset was openly licensed in 2026; four recent publishers are not shown.
@@ -94,6 +37,13 @@ Several public bodies published data, and a government speech dataset was openly
 - Kevin Degila reports that the Government of Benin's J'aime ma langue Fongbe speech data, announced as open source by the Minister of Digital Transformation and Innovation, is free to download on Hugging Face under CC BY-SA 4.0, with 342 hours available now ([source, 2026-12-02](https://www.linkedin.com/feed/update/urn:li:activity:7533886686876061697)).
 - The SIG ODD download page lists export files for 2024 data from 23 ministries and bodies, including the national statistics institute, and from 77 communes ([source, 2024](https://www.sigodd.gouv.bj/fr/download)).
 - The document says the Direction generale du Budget (Ministry of Economy and Finance) runs a public, unauthenticated open-data API at opendata.budgetbenin.bj serving budget classification data (113 aggregates, held extract 5,351 rows across seven datasets, covering 2008-2024 and some 2025); the date is the document's published date, 2026-07-25, when it was retrieved ([source, 2026-07-25](https://backdata.budgetbenin.bj/public/api/agregats)).
+
+### Burkina Faso: 4 Operating
+
+More than five national agencies published open-licensed data on one portal in 2026.
+
+- CITADEL says its portal holds more than 145 datasets from more than 5 national agencies and official portals ([source, 2026-06-17](https://data.citadel.bf/)).
+- Burkina Faso's INSD states it grants a worldwide, free, non-exclusive licence to copy, modify and distribute its data, including for commercial use, with attribution, for data on its website and open data portal ([source, 2026-10-16](https://www.insd.bf/fr/licence-data-insd)).
 
 ### Central African Republic: 4 Operating
 
@@ -110,6 +60,36 @@ The forest ministry published open-licensed datasets in 2024 and the statistics 
 - The SYNA-MNV programme states its datasets are published under an open licence, with reuse requiring the credit 'Source : SYNA-MNV - Republique du Congo' ([source, 2024](https://syna-mnv.cg/donnees-ouvertes)).
 - The SYNA-MNV programme of Congo's forest economy ministry publishes five datasets for download on its open data page, the newest dated 2024 ([source, 2024](https://syna-mnv.cg/donnees-ouvertes)).
 - The director general of the Institut national de la statistique said on 5 June 2026 that the Open Data Portal is at work and anyone can access and download data from it in Excel, PDF and Word formats ([source, 2026-06-05](https://www.vox.cg/le-congo-et-ses-partenaires-signent-un-accord-de-partenariat-pour-capitaliser-les-donnees-statistiques/)).
+
+### DR Congo: 4 Operating
+
+Four public bodies published data for download by 2026, the environment ministry's under an open licence.
+
+- ITIE-RDC, the DR Congo's extractive industries transparency body, publishes extractive revenue, mining production, mining-rights and contract datasets for download in CSV, Excel and JSON, with a public API ([source, 2026-11-12](https://www.itierdc.net/open-data/)).
+- The Ministry of Environment and Sustainable Development's MNV open-data page publishes the greenhouse gas inventory (1,027 records, 2000-2016) and climate indicators as CSV and a keyless public API under a CC BY 4.0 licence, allowing commercial reuse ([source, 2026-11](https://mnv.medd.gouv.cd/rapports/donnees-ouvertes)).
+- The national statistics institute INS of the DR Congo runs a statistical portal offering 15 searchable indicators that users can explore and export, the newest dated February 2026 ([source, 2026-02](https://www.ins.gouv.cd/portail-statistique)).
+- The DRC Ministry of Mines publishes validated mining statistics files for 2017 to 2025 on its statistics page, each stated to be open-access and downloadable, with no licence named ([source, 2025](https://www.mines.gouv.cd/public/statistique/pdf)).
+
+### Liberia: 4 Operating
+
+The statistics office put its data under an open licence in 2026, and six public bodies publish data for download.
+
+- LISGIS notice LISGIS/DG/ODL/2026/001, effective 8 June 2026, names CC BY 4.0 as its licence standard and grants a worldwide royalty-free licence to use and redistribute its data, including data on its open data portal, commercially and non-commercially with attribution ([source, 2026-06-08](https://liberia.opendataforafrica.org/atrwrfc)).
+- The EITI validation report says LEITI's online Data Portal has significantly improved the openness of extractive data, and that the LEITI Data Warehouse provides production and export data disaggregated by company; no dataset count or licence is stated. The date is the report's own (2026-07-23), as it describes the portal at work ([source, 2026-07-23](https://eiti.org/documents/liberia-2026-validation-report)).
+- The EITI validation report names two public data sources providing production and export data by company, the LEITI Data Warehouse and the Ministry of Mines and Energy's online cadastre. The date is the report's own (2026-07-23) ([source, 2026-07-23](https://eiti.org/documents/liberia-2026-validation-report)).
+- ODI Global says the Liberia Development Dashboard, run by the Ministry of Finance and Development Planning on government servers, has all its data publicly available and downloadable in various formats, with no licence stated ([source, 2025-11-27](https://odi.org/en/insights/improving-development-outcomes-in-liberia-the-liberia-development-dashboard/)).
+- Liberia's Public Procurement and Concessions Commission publishes open contracting data from its e-procurement system, downloadable in JSON, Excel or CSV, per the Open Contracting Partnership registry; no licence is stated in the page text ([source, 2025-08](https://data.open-contracting.org/en/publication/156)).
+- The LISGIS microdata catalogue lists the anonymised Liberia Annual Agricultural Survey 2024 household dataset as a Public Use File accessible to all for statistical and research purposes, released as version 1.0 (record last modified 1 July 2026); redistribution needs LISGIS written agreement, so no open licence is stated ([source, 2026-07-01](https://microdata.lisgislr.org/index.php/catalog/43)).
+
+### Libya: 4 Operating
+
+Nine government bodies published on the national open data platform in 2026, under terms that let anyone reuse the data.
+
+- The General Information Authority's open data platform terms allow lawful use of its datasets and republication with attribution to the platform and dataset name, with data supplied as is and no named standard licence ([source, 2026-11-11](https://opendata.gia.gov.ly/terms.html)).
+- The GIA, which runs the platform, launched the Open Government Data Platform at opendata.gia.gov.ly on 27 November 2025, simultaneously with the draft national open data policy, with first-phase datasets, APIs and indicators but no dataset count or named publishing bodies ([source, 2025-11-27](https://www.gia.gov.ly/en/2025/11/27/the-general-authority-for-information-launches-the-open-government-data-platform/)).
+- The General Authority for Communications and Informatics lists the 2025 gender comparison dataset as an XLSX resource with a download option on its open-data platform, created 29 September 2026 ([source, 2026-09-29](https://opendata.gia.gov.ly/dashboard/dataset/987456)).
+- The General Authority for Communications and Informatics lists its 2025 ICT workforce indicator as a downloadable XLSX dataset on its open data platform, created 2026-09-29 ([source, 2026-09-29](https://opendata.gia.gov.ly/dashboard/dataset/432987)).
+- The GIA, which runs the platform at opendata.gia.gov.ly, reported statistics to February 2026 of 91 datasets, 9 active government entities participating and 8 sectors covered; the document does not tie the platform to an open data policy ([source, 2026-02-10](https://www.gia.gov.ly/en/2026/02/11/includes-91-datasets-the-general-authority-for-information-launches-new-indicators-through-the-open-data-platform/)).
 
 ### Madagascar: 4 Operating
 
@@ -135,6 +115,16 @@ The statistics agency put its data under an open licence by 2026, and two bodies
 - FAO says Senegal's agricultural statistics directorate DAPSA released the 2024-25 annual agricultural survey data, with open data tables on the Senegal Data Portal and microdata on the ANADS catalogue ([source, 2026-06-19](https://www.fao.org/in-action/agrisurvey/news/news-detail/senegal-advances-agricultural-statistics-with-release-of-eaa-2024-25-data/en)).
 - The Géoportail carries data from at least two public bodies, the Centre de suivi écologique (bushfire areas 2023) and ANSD (school locations 2023); the article carries no date, so the site's news date is used ([source, 2025-11](https://www.geosenegal.gouv.sn/une-nouvelle-ere-pour-l-information-geospatiale-au-senegal.html)).
 
+### South Africa: 4 Operating
+
+Four public bodies, among them National Treasury under an open licence, published data in 2025 and 2026; no count of publishing bodies has been found.
+
+- South Africa's National Treasury transparency portal offers monthly eTender procurement data from May 2021 for download in OCDS CSV, JSON and Excel under a Creative Commons BY 4.0 licence, with a JSON API ([source, 2026-11-11](https://data.etenders.gov.za/home/index)).
+- The National Treasury's Office of the Chief Procurement Officer publishes eTenders procurement data from February 2017 to September 2026 for download in JSON, Excel and CSV under the Open Data Commons PDDL licence, with 35,309 tenders and 9,551 awards ([source, 2026-09](https://data.open-contracting.org/en/publication/143)).
+- The South African National Biodiversity Institute publishes its 2025 national species checklist (99,254 accepted names) for download under a CC-BY 4.0 licence ([source, 2025-09-17](https://web.archive.org/web/20251012074552/https://ipt.sanbi.org.za/resource?r=zanationaltaxon)).
+- South Africa's Department of Forestry, Fisheries and the Environment offers free downloadable geospatial data on its EGIS page, with quarterly releases scheduled for 2026/27 and no licence stated ([source, 2026-05-08](https://www.dffe.gov.za/egis)).
+- Pollicy says South Africa's National Data Portal (data.gov.za), led by the Department of Public Service and Administration, is a government open data portal ([source, 2025](https://pollicy.org/wp-content/uploads/2025/04/Policy-brief-13-Mar.pdf)).
+
 ### Tanzania: 4 Operating
 
 The procurement authority published open-licensed data in 2026, and two statistics offices ran a data portal; four or more publishing bodies have not been found.
@@ -142,6 +132,16 @@ The procurement authority published open-licensed data in 2026, and two statisti
 - The Public Procurement Regulatory Authority publishes daily open contracting data on the NeST Open Contracting Data Portal under a CC BY-SA 4.0 licence ([source, 2026-02](https://data.open-contracting.org/en/publication/152)).
 - The Public Procurement Regulatory Authority publishes procurement data from procuring entities through the NeST Open Contracting Data Portal (data.nest.go.tz), updated daily with bulk JSON, CSV and Excel downloads updated weekly; the date is the policy's 2025 copyright year ([source, 2025](https://data.nest.go.tz/assets/docs/OCDS_Publication_Policy_PPRA.pdf)).
 - The National Bureau of Statistics and the Office of the Chief Government Statistician run the Tanzania Integrated Statistical Portal, which lets users explore and analyse administrative, demographic and survey data; no dataset count or open licence is stated, and the date is the document's publication date ([source, 2026-08-28](https://tisp.nbs.go.tz/)).
+
+### Togo: 4 Operating
+
+Data from 23 ministries was on the national geoportal in 2025, and the open data portal put its data under an open licence by 2026.
+
+- The terms of use of opendata.gouv.tg, run by Agence Togo Digital, say data published on the platform is accessible under an open licence unless indicated otherwise, without naming a specific licence ([source, 2026-11-11](https://opendata.gouv.tg/pages/legal/cgu)).
+- La Voix de la Nation reports that the Open Data portal (opendata.gouv.tg) and the Geoportail (geodata.gouv.tg) were officially launched in December 2024 by the digital ministry through its operational arm, the Agence Togo Digital; the article names no open data policy ([source, 2024-12](https://lavoixdelanation.tg/index.php/2025/01/08/democratisation-de-lacces-aux-donnees-publiques-au-togo/)).
+- INSEED reports that in April 2026 a national workshop in Lome trained about thirty statistical-system staff to migrate datasets from Togo's existing Open Data Portal 1.0 to ODP 2.0, the national open data platform for INSEED and sector ministries; no dataset count or licence is stated ([source, 2026-04](https://web.archive.org/web/20260503042449/https://inseed.tg/atelier-national-de-formation-sur-la-modelisation-sdmx-et-la-mise-en-place-dune-plateforme-odp2-0-au-profit-des-points-focaux-du-togo)).
+- The article states the Geoportail centralises data from 23 ministries and more than 550 administrative units, drawn from a 2021-2022 collection under the PRISE project; the article is dated 2025-01-08 and gives no date for the figure, so that date is used ([source, 2025-01-08](https://lavoixdelanation.tg/index.php/2025/01/08/democratisation-de-lacces-aux-donnees-publiques-au-togo/)).
+- CIOMAG reports the Ministry of Digital Economy launched the geoportail.gouv.tg government geoportal on 6 May 2025 with an open-data version, geodata.gouv.tg, for the public, researchers and investors; no open licence is mentioned ([source, 2025-05-06](https://cio-mag.com/au-togo-le-ministere-de-leconomie-numerique-lance-une-plateforme-geoportail/)).
 
 ### Uganda: 4 Operating
 

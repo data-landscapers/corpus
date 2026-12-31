@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "feedback",
-      "stage": "5",
+      "stage": "4",
       "channel": "inservice",
       "reach": "wide",
       "results": "published",
       "cap": "",
       "flags": "",
       "stage_sources": "DZA-005;DZA-006;DZA-007",
-      "gaps": "No resolution figures newer than April 2024 have been found.",
-      "note": "The Mediator's grievance-register portal had taken 52,262 grievances from all administrations by April 2024, and 76.81% were handled and closed, a yes to question 4. That answers the earlier questions.",
-      "as_at": "2026-11-05"
+      "gaps": "No source found shows that half or more of the complaints received through the national channel are resolved.",
+      "note": "The Mediator's grievance-register portal had taken 52,262 grievances from all administrations by April 2024, and 76.81% were handled and closed, a yes to question 4. That answers the earlier questions. On the stage 5 standard (R210) this is 4: Only wilaya-level mediator figures for 2025 found (treatment, not resolution); no national figure.",
+      "as_at": "2026-12-31"
     }
   ]
 }

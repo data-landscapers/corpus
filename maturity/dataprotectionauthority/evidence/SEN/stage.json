@@ -1,16 +1,17 @@
 {
- "iso3": "SEN",
- "cells": [
-  {
-   "sub_indicator": "body",
-   "stage": "5",
-   "standing": "constituted",
-   "rulings": "reported",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "SEN-024;SEN-001;SEN-008;SEN-031",
-   "gaps": "Nothing on the four questions.",
-   "note": "Counted from the four questions by study-ladder-dataprotectionauthority.py."
-  }
- ]
+  "iso3": "SEN",
+  "cells": [
+    {
+      "sub_indicator": "body",
+      "stage": "5",
+      "standing": "constituted",
+      "rulings": "reported",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "SEN-034;SEN-024;SEN-001",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): The commission closed 8 of 13 complaints in July to September 2026, 62 percent, with four still under examination and one sent to the prosecutor. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
+    }
+  ]
 }

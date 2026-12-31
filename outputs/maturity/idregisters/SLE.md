@@ -10,4 +10,4 @@
 
 ***Also on file***. [National Biometric Identity Management System / NIN](<https://sierraloaded.sl/news/ncra-urges-identity-approach-sierra-leones/>); [National Identification Number and National ID card](<https://thecalabashnewspaper.com/archives/64446>).
 
-***Not found***. No source found since October 2023 gives a figure from checking a register against the ID.
+***Not found***. No source found shows that three or more of the five registers have each had half or more of their records checked against the ID.

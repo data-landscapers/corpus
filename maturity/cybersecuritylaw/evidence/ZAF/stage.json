@@ -1,17 +1,17 @@
 {
- "iso3": "ZAF",
- "cells": [
-  {
-   "sub_indicator": "law",
-   "stage": "5",
-   "standing": "in-force",
-   "use": "regular",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "ZAF-020;ZAF-004",
-   "gaps": "Nothing further is asked of this indicator.",
-   "note": "Reassessed on ZAF-020 and the cases beside it: sentences in June 2025, January, July and October 2026 and charges in November 2026 under the Act are six or more separate cases in two years. Four or more cases is regular use, so 5.",
-   "as_at": "2026-12-12"
-  }
- ]
+  "iso3": "ZAF",
+  "cells": [
+    {
+      "sub_indicator": "law",
+      "stage": "5",
+      "standing": "in-force",
+      "use": "regular",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "ZAF-030;ZAF-031;ZAF-008;ZAF-020;ZAF-021;ZAF-023;ZAF-026",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): Act in force; police count of 136 arrested and prosecuted, and five separate cases since June 2025. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
+    }
+  ]
 }

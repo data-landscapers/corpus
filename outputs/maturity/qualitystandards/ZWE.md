@@ -8,4 +8,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source from the last three years names a public body certified against a national standard on information technology or data. Certification by the standards body or by a certifier accredited in the country was looked for.
+***Not found***. No source found shows that half or more of ministries, or of the state bodies holding national registers, are certified against such a standard.

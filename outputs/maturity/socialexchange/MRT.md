@@ -10,4 +10,4 @@
 
 ***Also on file***. [GIMTEL](<https://www.ami.mr/archives/261586>); [TEKAVOUL](<https://faolex.fao.org/docs/pdf/mau229659.pdf>); [Houwiyeti](<https://faolex.fao.org/docs/pdf/mau229659.pdf>); [Elmaouna](<https://www.worldbank.org/en/news/feature/2024/09/05/afw-transforming-lives-in-mauritania-through-adaptive-social-protection>); [Tekavoul Social Transfer Program](<https://documents1.worldbank.org/curated/en/099033125121012030/txt/P171125-e7d2d9de-2891-420a-ac6a-0645e0ccb9c8.txt>); [Elmaouna program](<https://documents1.worldbank.org/curated/en/099033125121012030/txt/P171125-e7d2d9de-2891-420a-ac6a-0645e0ccb9c8.txt>).
 
-***Not found***. No source found since October 2023 says the registry is linked to the national ID and to another sector.
+***Not found***. No source found shows that half or more of the country's social protection programmes draw on the registry, and it is linked to the national ID.

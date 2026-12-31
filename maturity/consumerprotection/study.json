@@ -93,9 +93,9 @@
     "Consumer-protection rules for digital financial services are being drafted.",
     "Consumer-protection or conduct rules covering digital financial services or digital lending are in force.",
     "A financial ombudsman or a regulator's complaints unit takes complaints about digital financial services.",
-    "A source from the past three years reports a fine, suspension, licence withdrawal or closure against a digital financial service provider or digital lender, licensed or not, or complaint figures for digital financial services. Figures across all financial services do not count."
+    "Official figures from the past three years show half or more of complaints about digital financial services resolved."
    ],
-   "criteria_of": "e2dd04c9d961"
+   "criteria_of": "4c5217c47306"
   }
  ],
  "classes": [
@@ -153,7 +153,7 @@
   "counter": "first",
   "sub": "protection",
   "gaps": {
-   "4": "No source found since October 2023 reports a fine, sanction or complaint figures.",
+   "4": "No source found shows that official figures from the past three years show half or more of complaints about digital financial services resolved.",
    "3": "No source found since October 2023 says a financial ombudsman or complaints unit takes complaints.",
    "2": "No source found since October 2023 says: are such rules in force.",
    "1": "No source found since October 2023 says: are consumer rules for digital finance being drafted.",

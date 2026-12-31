@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source found reports a fine, sanction, licence withdrawal or complaint figures for digital financial services.
+***Not found***. No source found shows that official figures from the past three years show half or more of complaints about digital financial services resolved.

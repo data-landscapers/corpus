@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "localai",
-      "stage": "5",
+      "stage": "4",
       "build": "inservice",
       "compute": "compute",
       "shared": "shared",
       "cap": "",
       "flags": "",
       "stage_sources": "ZAF-012;ZAF-013",
-      "gaps": "The CHPC user count is from its 2024 service catalogue and covers the whole cluster, not its GPU nodes alone.",
-      "note": "The national CHPC lists an HPC and GPU cluster with 30 Nvidia V100 nodes, free to academic users, used by over 2,000 users. That meets the sharing rung.",
-      "as_at": "2026-12-25"
+      "gaps": "No source found shows that half or more of the country's public universities or research institutes use its national AI computing, models or datasets.",
+      "note": "The national CHPC lists an HPC and GPU cluster with 30 Nvidia V100 nodes, free to academic users, used by over 2,000 users. That meets the sharing rung. On the stage 5 standard (R210) this is 4: 19 use the national HPC centre as a whole; no figure for its GPU or AI use.",
+      "as_at": "2026-12-31"
     }
   ]
 }

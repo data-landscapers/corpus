@@ -12,4 +12,4 @@
 
 ***Also on file***. [e-GP Madagascar](<https://web.archive.org/web/20250910052151/https://digital.gov.mg/2025/08/14/avis-demande-propositions-egp>); [i-Fanagna](<https://www.2424.mg/news/lutte-contre-la-corruption-le-bianco-lance-i-fanagna-une-plateforme-numerique-de-declaration-de-patrimoine>); [e-Pasipaoro](<https://www.2424.mg/administration-le-site-de-demande-de-passeport-en-ligne-en-cours-de-test-selon-le-ministere-en-charge-du-developpement-numerique/>).
 
-***Not found***. No source found since November 2023 names three systems that government staff built, run or maintain.
+***Not found***. No source found shows that half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are built, run or maintained by the government's own staff.

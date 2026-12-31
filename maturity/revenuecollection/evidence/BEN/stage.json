@@ -9,10 +9,10 @@
       "reported": "reported",
       "cap": "",
       "flags": "",
-      "stage_sources": "BEN-010;BEN-009",
-      "gaps": "No source found since October 2023 says the main taxes and customs duties are filed and paid electronically.",
-      "note": "Reassessed 2026-11-15: a March 2026 release says nearly a third of state revenue is collected through digital channels (BEN-010), which answers question 4, and BEN-009 shows taxes declared and paid online. Under the later-yes rule that is stage 5, though customs duties are not shown.",
-      "as_at": "2026-11-15"
+      "stage_sources": "BEN-014;BEN-015;BEN-012",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): World Bank report puts 77% of total tax revenue collected digitally at 31 December 2023; tax directorate figures for 2025 show electronic payment above 96% for the main taxes. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

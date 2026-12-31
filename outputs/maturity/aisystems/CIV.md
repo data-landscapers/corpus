@@ -10,4 +10,4 @@
 
 ***Also on file***. [Projet d'appui au renforcement de l'administration electronique (PARAE)](<https://digitalmag.ci/services-publics-financements-bad-des-projets-numeriques-en-cote-divoire-appels-doffres-et-avis-a-manifestation-dinteret/>).
 
-***Not found***. No source found since October 2023 says national AI computing, models or datasets are open to named users.
+***Not found***. No source found shows that half or more of the country's public universities or research institutes use its national AI computing, models or datasets.

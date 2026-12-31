@@ -10,4 +10,4 @@
 
 ***Also on file***. [NINAuth](<https://techmoonshot.com/2026/10/05/nimcs-ninauth-mandate-and-nigerias-180m-nin-push/>). [POSSAP](<https://techmoonshot.com/2026/10/05/nimcs-ninauth-mandate-and-nigerias-180m-nin-push/>). [FRSC contactless licensing system](<https://techmoonshot.com/2026/10/05/nimcs-ninauth-mandate-and-nigerias-180m-nin-push/>). [NIS passport renewal app](<https://techmoonshot.com/2026/10/05/nimcs-ninauth-mandate-and-nigerias-180m-nin-push/>). [NIMC identity verification API](<https://techcabal.com/2026/10/14/nimc-identity-database-locally-hosted/>). [NIMC real-time verification platform (NIN authentication platform)](<https://www.vanguardngr.com/2026/07/nin-contradiction-high-cost-of-false-integration/>).
 
-***Not found***. No figure has been found for how many people hold or use the NINAuth app.
+***Not found***. No source found shows that half or more of the government's online services check the user through the national authentication service.

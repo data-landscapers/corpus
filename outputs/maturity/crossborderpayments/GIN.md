@@ -10,4 +10,4 @@
 
 ***Also on file***. [PAPSS](<https://www.ecofinagency.com/news-digital/2807-57779-guinea-launches-nimbapay-its-national-instant-payment-system>).
 
-***Not found***. No source found since October 2023 gives a figure for Guinea's own corridors; Cauridor's figure covers its whole network.
+***Not found***. No source found shows that half or more of the country's banks send payments through a system linking African states, and a year's volume or value is published.

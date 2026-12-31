@@ -57,9 +57,9 @@
     "A national AI model, dataset or AI computing facility is being built, piloted, or planned with a named builder, funder or site.",
     "An AI model or dataset that a source shows was built in the country, by a maker it places there, is released or in use, or AI computing is in service there.",
     "GPU servers or other AI accelerators are in service at a site in the country; one server counts, desktop AI computers, workstations and computing with no accelerator named do not.",
-    "National AI computing, models or datasets are open to researchers, startups or other countries, with outside users named or counted; government use and downloads do not count."
+    "Half or more of the country's public universities or research institutes use its national AI computing, models or datasets."
    ],
-   "criteria_of": "4484c63efb17"
+   "criteria_of": "b39d7d1be07c"
   }
  ],
  "classes": [
@@ -114,7 +114,7 @@
   "counter": "first",
   "sub": "localai",
   "gaps": {
-   "4": "No source found since October 2023 says national AI computing, models or datasets are open to named users.",
+   "4": "No source found shows that half or more of the country's public universities or research institutes use its national AI computing, models or datasets.",
    "3": "No source found since October 2023 says a facility with GPUs or AI accelerators is in service in the country.",
    "2": "No source found since October 2023 shows an AI model or dataset built in the country, or AI computing there, in service.",
    "1": "No source found since October 2023 says a national AI model, dataset or computing facility is under way.",

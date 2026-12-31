@@ -8,4 +8,4 @@
 
 ***Also on file***. [Carrier-Neutral Green Centre](<https://lexpress.mu/node/561649>). [Mauritius Telecom Tier IV data centres (planned)](<https://www.mauritiustimes.com/mt/why-mauritius-must-build-an-ai-ecosystem-before-an-ai-infrastructure/>). [Government Online Centre (GOC), Ebene](<https://lexpress.mu/node/552966>). [IBL Ltd on-premises data centre](<https://northbaysolutions.com/case-studies/data-center-migration-from-on-premises-to-aws-cloud-for-ibl-ltd/>). [My.t Cloud](<https://www.lemauricien.com/le-mauricien/communication-nouvelles-technologies-mtius-telecom-ouvre-son-data-centre-et-lance-ses-services-cloud/628948/>). [AWS partnership (training)](<https://sundaytimesmauritius.com/interview-veemal-gungadin-ceo-of-mauritius-telecom-our-core-objective-through-our-partnership-with-aws-is-to-create-high-skilled-jobs-for-young-professionals/>).
 
-***Not found***. No source found says a global cloud provider sells its services from a cloud region in the country.
+***Not found***. No source found shows that 30 per cent or more of the country's internet content or traffic is served from data centres in the country.

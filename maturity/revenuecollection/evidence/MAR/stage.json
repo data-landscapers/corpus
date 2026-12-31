@@ -9,10 +9,10 @@
       "reported": "reported",
       "cap": "",
       "flags": "",
-      "stage_sources": "MAR-013;MAR-004;MAR-018",
-      "gaps": "No share of customs duties paid electronically has been found; the 91.4% figure covers tax revenue.",
-      "note": "Tax revenue paid by tele-payment was 91.4% in 2025 (MAR-013), and customs duties are payable online through B@DR (MAR-018), so the main taxes and duties are electronic and a share is reported. Stage 5 is the top rung.",
-      "as_at": "2026-12-19"
+      "stage_sources": "MAR-019;MAR-013;MAR-004",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): Tele-payment took 91.4% of tax directorate revenue in 2025; my division of TADAT's 2024 table gives about 55% of all tax including customs, counting no customs payment as electronic. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

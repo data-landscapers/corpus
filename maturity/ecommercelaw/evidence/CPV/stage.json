@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "5",
+      "stage": "4",
       "standing": "in-force",
       "reach": "applied",
       "cap": "",
       "flags": "",
       "stage_sources": "CPV-005;CPV-006;CPV-007",
-      "gaps": "Nothing on the four questions.",
-      "note": "The regulator approved regulations for qualified trust service providers in February 2025 under the electronic signature law, and in October 2026 granted SISP qualified status under it. The law is therefore in force, has rules made under it and has been applied.",
-      "as_at": "2026-12-27"
+      "gaps": "No source found shows that the law has been applied repeatedly in the past three years: four or more providers of electronic signatures or online sellers licensed or registered under it, orders or penalties, or an official count.",
+      "note": "The regulator approved regulations for qualified trust service providers in February 2025 under the electronic signature law, and in October 2026 granted SISP qualified status under it. The law is therefore in force, has rules made under it and has been applied. On the stage 5 standard (R210) this is 4: Only SISP decisions of October 2026 found; no count of providers.",
+      "as_at": "2026-12-31"
     }
   ]
 }

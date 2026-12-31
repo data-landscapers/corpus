@@ -8,4 +8,4 @@
 
 ***Also on file***. [Digital Business Boost for Africa (DBBA)](<https://aden.cg/2026/07/23/programme-dbba-la-banque-publique-de-developpement-de-pologne-et-laden-explorent-de-nouvelles-perspectives-de-cooperation-numerique/>). Also the [Smart Africa Digital Academy](<https://www.unesco.org/en/articles/empowering-congolese-judicial-operators-ai-and-rule-law-training-brazzaville>). And the [Conférence régionale des agences de cybersécurité d'Afrique centrale](<https://www.adiac-congo.com/content/afrique-centrale-brazzaville-abritera-en-juin-la-premiere-conference-sur-la-cybersecurite>).
 
-***Not found***. Nothing on the four questions.
+***Not found***. No source found shows that half or more of the digital measures the country has agreed in its region are in force there, on the regional body's own count or an independent review.

@@ -10,4 +10,4 @@
 
 ***Also on file***. [SASSA grant client identification](<https://www.citizen.co.za/news/south-africa/new-id-verification-process-sassa-grants-which-recipients>) and [SASSA WhatsApp self-service](<https://www.citizen.co.za/alberton-record/news-headlines/local-news/2026/08/28/sassa-rolls-out-whatsapp-self-service-for-grant-beneficiaries/>). The [South African Digital ID (MyMzansi wallet)](<https://www.biometricupdate.com/202610/south-africa-unveils-digital-id-prototype-issues-first-credential>). The [Instarc compliance platform](<https://techafricanews.com/2026/09/02/instarc-secures-1-25-million-to-scale-compliance-platform-in-south-africa/>) and [iiDENTIFii](<https://itweb.africa/article/iidentifii-appoints-marco-wagener-as-ceo/DZQ587V83lBqzXy2>). The [biometric case management system (BCMS)](<https://www.biometricupdate.com/202607/south-africa-tenders-biometric-case-management-system-for-migration-enforcement>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the ministries, or of the banks, check people against the national ID, and the checks are counted.

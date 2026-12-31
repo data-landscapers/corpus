@@ -10,4 +10,4 @@
 
 ***Also on file***. [AI-powered survey dashboard](<https://www.ena.et/web/eng/w/eng_8870155>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that AI tools are in routine use in three or more of the African Union's four core sectors (agriculture, education, health, climate), with a figure for the use in each.

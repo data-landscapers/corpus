@@ -9,10 +9,10 @@
       "online": "online",
       "cap": "",
       "flags": "",
-      "stage_sources": "RWA-002;RWA-003;RWA-004",
+      "stage_sources": "RWA-008;RWA-009;RWA-006",
       "gaps": "",
-      "note": "The Ministry of Environment says every land record has been kept in a digital registry since nationwide regularisation, and transactions that need no notary run fully online through Irembo. National coverage is stated by its own source.",
-      "as_at": "2026-11-11"
+      "note": "Stage 5 standard (R210): Nationwide registration put 10.4 to 11 million parcels on record, and the Ministry says every land record is now in the digital registry. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

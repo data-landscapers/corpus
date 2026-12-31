@@ -10,4 +10,4 @@
 
 ***Also on file***. The [University of Zimbabwe has a high-performance computer](<https://www.techzim.co.zw/2026/04/econet-ai-is-here-and-its-more-than-those-yamurai-ads-weve-been-seeing/>).
 
-***Not found***. No source found since October 2023 names or counts users of national AI computing, models or datasets.
+***Not found***. No source found shows that half or more of the country's public universities or research institutes use its national AI computing, models or datasets.

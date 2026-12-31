@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "law",
-      "stage": "5",
+      "stage": "4",
       "standing": "in-force",
       "reach": "applied",
       "cap": "",
       "flags": "",
       "stage_sources": "CMR-006;CMR-005;CMR-002",
-      "gaps": "Nothing on the four questions.",
-      "note": "Decree 2021/690 (CMR-001) and decree 2025/00534/PM (CMR-005) are rules made under the 2020 law (CMR-002). The National Statistical Information Council, part of the system the law sets up, held its first session on 13 November 2025 (CMR-006), an act under the law inside three years, so 5.",
-      "as_at": "2026-12-20"
+      "gaps": "No source found shows that the law has been used repeatedly in the past three years by acts that make no rule: four or more dated appointments, meetings, standards, survey approvals or penalties under it, or an official count.",
+      "note": "Decree 2021/690 (CMR-001) and decree 2025/00534/PM (CMR-005) are rules made under the 2020 law (CMR-002). The National Statistical Information Council, part of the system the law sets up, held its first session on 13 November 2025 (CMR-006), an act under the law inside three years, so 5. On the stage 5 standard (R210) this is 4: Sessions of 13 Nov 2025 and 7 Apr 2026 (Cameroon Tribune) and the component list signed 15 May 2026; no count of four.",
+      "as_at": "2026-12-31"
     }
   ]
 }

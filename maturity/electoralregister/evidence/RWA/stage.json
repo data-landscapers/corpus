@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "electoral",
-      "stage": "5",
+      "stage": "4",
       "roll": "inservice",
       "checked": "open",
       "linked": "linked",
       "cap": "",
       "flags": "",
       "stage_sources": "RWA-003",
-      "gaps": "",
-      "note": "Reassessed 2026-11-03: every national ID holder aged 18 or over is entered on the voters' list automatically, a 2024 source says.",
-      "as_at": "2026-11-03"
+      "gaps": "No source found shows that the voters' roll holds 90 per cent or more of the people of voting age.",
+      "note": "Reassessed 2026-11-03: every national ID holder aged 18 or over is entered on the voters' list automatically, a 2024 source says. On the stage 5 standard (R210) this is 4: Roll (lead 1) is 116% of the projected voting-age population, so the count cannot be read as coverage; on its face it is over 90%. Restage to judge.",
+      "as_at": "2026-12-31"
     }
   ]
 }

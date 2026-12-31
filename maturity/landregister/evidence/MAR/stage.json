@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "land",
-      "stage": "5",
+      "stage": "4",
       "register": "inservice",
       "national": "nationwide",
       "online": "online",
       "cap": "",
       "flags": "",
       "stage_sources": "MAR-002;MAR-008",
-      "gaps": "",
-      "note": "Nationwide shown by its own evidence (Bill, 2026-10-23): ANCFCC's key-figures page, held since January 2026, says its digital cadastral maps cover the whole national territory. Dated only to 2026, the ladder reads it as after the as-at; it was published before it.",
-      "as_at": "2026-10-23"
+      "gaps": "No source found shows that half or more of the country's land parcels are in the digital register.",
+      "note": "Nationwide shown by its own evidence (Bill, 2026-10-23): ANCFCC's key-figures page, held since January 2026, says its digital cadastral maps cover the whole national territory. Dated only to 2026, the ladder reads it as after the as-at; it was published before it. On the stage 5 standard (R210) this is 4: 4.6m titles and 13m of 120m hectares registered; no share of parcels.",
+      "as_at": "2026-12-31"
     }
   ]
 }

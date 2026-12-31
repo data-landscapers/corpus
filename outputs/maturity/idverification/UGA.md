@@ -10,4 +10,4 @@
 
 ***Also on file***. [NIRA information-exchange module](<https://businessfocus.co.ug/nira-on-spot-as-new-national-ids-fail-to-work-for-sim-registration-banks-and-driving-permits/>); [Tahaluf AI smart gate system](<https://www.newvision.co.ug/category/news/tahaluf-to-showcase-ai-border-control-systems-NV_241119_092026>); [SIM card registration](<https://itweb.africa/article/uganda-steps-up-crackdown-on-telecoms-vandalism/dgp45MaB8lZqX9l8>); [National ID (NIRA)](<https://ntv.co.ug/news/national-news/government-launches-integration-of-national-id-tax-identification-systems>); [National ID QR-code verification](<https://www.independent.co.ug/new-id-rollout-hits-qr-code-verification-hurdle/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the ministries, or of the banks, check people against the national ID, and the checks are counted.

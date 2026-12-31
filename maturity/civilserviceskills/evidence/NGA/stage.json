@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "csskills",
-      "stage": "5",
+      "stage": "4",
       "training": "inservice",
       "reach": "wide",
       "share": "published",
       "cap": "",
       "flags": "",
       "stage_sources": "NGA-009;NGA-012",
-      "gaps": "The shares given are for the federal civil service; nothing found gives the share for state civil services.",
-      "note": "Stage 4c 2026-10-26: DL4ALL is required of all federal civil servants, and NITDA and Punch publish the share enrolled and the share completed, which answers question 4. The shares are for the federal service only.",
-      "as_at": "2026-10-26"
+      "gaps": "No source found shows that half or more of the civil service has completed digital-skills training.",
+      "note": "Stage 4c 2026-10-26: DL4ALL is required of all federal civil servants, and NITDA and Punch publish the share enrolled and the share completed, which answers question 4. The shares are for the federal service only. On the stage 5 standard (R210) this is 4: NITDA figures (held); no state civil service share found.",
+      "as_at": "2026-12-31"
     }
   ]
 }

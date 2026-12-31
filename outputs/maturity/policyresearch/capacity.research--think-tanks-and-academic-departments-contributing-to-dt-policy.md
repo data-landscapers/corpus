@@ -14,7 +14,7 @@ STISA-2034 and Agenda 2063's second ten-year plan ask for research systems funde
 | 2 Begun | Yes to 1 |
 | 3 Publishing | Yes to 2 |
 | 4 Feeding policy | Yes to 3 |
-| 5 Standing role | Yes to 4 |
+| 5 Mature | Half or more of the digital laws, policies and strategies adopted in the past three years drew on a study or evidence from a named local research institution. *(R210)* |
 
 ## Countries by stage
 

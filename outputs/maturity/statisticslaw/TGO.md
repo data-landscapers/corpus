@@ -8,4 +8,4 @@
 
 ***Also on file***. [INSEED](<https://inseed.tg/a-propos-de-linseed/>); [Conseil national de la statistique (CNS)](<https://inseed.tg/a-propos-de-linseed/>); [Stratégie Nationale de Développement de la Statistique (2009-2013)](<https://inseed.tg/a-propos-de-linseed/>).
 
-***Not found***. No source found shows a penalty under the law. The law's own text is not held.
+***Not found***. No source found shows that the law has been used repeatedly in the past three years by acts that make no rule: four or more dated appointments, meetings, standards, survey approvals or penalties under it, or an official count.

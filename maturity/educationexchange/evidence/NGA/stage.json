@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "exchange",
-      "stage": "5",
+      "stage": "4",
       "exchange": "inservice",
       "learnerid": "shared",
       "linked": "linked",
       "cap": "",
       "flags": "",
       "stage_sources": "NGA-003;NGA-002",
-      "gaps": "",
-      "note": "Rebuild 2026-11-02: the education minister said in July 2026 that the learner identification number is integrated with the national identification number through NEMIS. That later yes answers the earlier questions.",
-      "as_at": "2026-11-02"
+      "gaps": "No source found shows that half or more of learner records are linked to the national ID, civil registration, health or social protection.",
+      "note": "Rebuild 2026-11-02: the education minister said in July 2026 that the learner identification number is integrated with the national identification number through NEMIS. That later yes answers the earlier questions. On the stage 5 standard (R210) this is 4: Over 4m learners with LINs against nearly 80m learners (ministry, July 2026); the ministry's May 2026 report says all D-NEMIS records are NIN-linked but covers 21 states.",
+      "as_at": "2026-12-31"
     }
   ]
 }

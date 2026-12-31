@@ -9,10 +9,10 @@
       "usage": "reported",
       "cap": "",
       "flags": "",
-      "stage_sources": "SOM-019;SOM-018;SOM-009",
+      "stage_sources": "SOM-009;SOM-003;SOM-017;SOM-011",
       "gaps": "",
-      "note": "All commercial banks verify customers against the NIRA ID since September 2025, education and business registration also check it, and over 23,000 electronic verifications were counted by March 2026. Every rung is shown.",
-      "as_at": "2026-11-08"
+      "note": "Stage 5 standard (R210): The central bank says all banks are integrated and UNDP says the whole commercial banking sector; over 23,000 verifications were counted by March 2026. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

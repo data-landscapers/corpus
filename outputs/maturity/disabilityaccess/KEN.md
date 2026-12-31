@@ -10,4 +10,4 @@
 
 ***Also on file***. [Digital Platform for Gender-Based Violence and Persons with Disabilities Case Management and Reporting](<https://www.nakuru.go.ke/new-digital-platform-launched-in-nakuru-county-to-improve-support-for-survivors-of-gender-based-violence-and-persons-with-disabilities/>).
 
-***Not found***. No audit results on how accessible public websites or services are have been found since October 2023.
+***Not found***. No source found shows that an audit or survey finds half or more of public websites or digital services accessible to persons with disabilities.

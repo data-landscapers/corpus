@@ -10,4 +10,4 @@
 
 ***Also on file***. [E-Social Security](<https://www.wearetech.africa/en/fils-uk/news/public-management/mauritius-bets-on-digital-transformation-to-improve-welfare-system-efficiency>); [e-Social Security System](<https://www.tcil.net.in/tender/pdf/25h225_1.pdf>).
 
-***Not found***. No source found since October 2023 says the registry is linked to the national ID and to another sector.
+***Not found***. No source found shows that half or more of the country's social protection programmes draw on the registry, and it is linked to the national ID.

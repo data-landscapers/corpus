@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "MUS-004;MUS-007;MUS-001",
-      "gaps": "No source found shows statistics from three administrative sources, each published twice in the last three years.",
+      "gaps": "No source found shows that half or more of the administrative sources named in the national statistics strategy yield statistics published every year.",
       "note": "Annual vital statistics from registered events were published in March 2024 and March 2026, with a half-year issue in August 2026: one source shown repeatedly. Road transport statistics from vehicle registrations are shown once, in March 2026, so not 5.",
       "as_at": "2026-11-29"
     }

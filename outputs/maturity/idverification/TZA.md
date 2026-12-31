@@ -10,4 +10,4 @@
 
 ***Also on file***. [National Identification Authority (NIDA) system](<https://dailynews.co.tz/unclaimed-ids-law-in-offing/>); [Creditinfo fraud, identity verification and KYC solution](<https://www.thecitizen.co.tz/tanzania/business/bank-of-tanzania-backs-creditinfo-s-locally-operated-fraud-identity-solutions-5586696>); [SIM card registration](<https://www.biometricupdate.com/202609/digital-inclusion-for-refugee-women-must-go-beyond-connectivity-gsma>); [Jamii Namba](<https://www.biometricupdate.com/202604/tanzania-itu-innovation-center-to-drive-digital-transformation-set-for-launch>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the ministries, or of the banks, check people against the national ID, and the checks are counted.

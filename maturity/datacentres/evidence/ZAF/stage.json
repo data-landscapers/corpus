@@ -1,16 +1,17 @@
 {
- "iso3": "ZAF",
- "cells": [
-  {
-   "sub_indicator": "datacentre",
-   "stage": "5",
-   "centre": "two",
-   "cloud": "region",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "ZAF-145;ZAF-151",
-   "gaps": "",
-   "note": "Counted from the four questions by study-ladder-datacentres.py."
-  }
- ]
+  "iso3": "ZAF",
+  "cells": [
+    {
+      "sub_indicator": "datacentre",
+      "stage": "4",
+      "centre": "two",
+      "cloud": "region",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "ZAF-145;ZAF-151",
+      "gaps": "No source found shows that 30 per cent or more of the country's internet content or traffic is served from data centres in the country.",
+      "note": "Counted from the four questions by study-ladder-datacentres.py. On the stage 5 standard (R210) this is 4: one source only: 66% of popular web content by bytes is served inside the country; the same body's website count is not a second source.",
+      "as_at": "2026-12-31"
+    }
+  ]
 }

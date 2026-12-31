@@ -101,3 +101,6 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-29,BEN,dpi.registry--tax-register,fact,3,5,BEN-004;BEN-011;BEN-005,"A January 2025 press account shows the tax number obtained while registering a business online, which with online issue and the tie to the national ID meets every step."
 2026-12-29,SOM,dpi.registry--tax-register,fact,2,2,SOM-001;SOM-002;SOM-003,Somalia introduced a taxpayer identification number in November 2026; nothing yet shows it is issued from a computerised register in service.
 2026-12-31,BDI,dpi.registry--tax-register,fact,3,4,BDI-002;BDI-006,"The Burundi Development Agency's online company registration was found to issue the tax number from the revenue office, so the number is issued at business registration."
+2026-12-31,BEN,dpi.registry--tax-register,ladder,5,4,BEN-004;BEN-011;BEN-005,"Stage 5 standard (R210): Share is of registered taxpayers, not active ones, and is a programme baseline."
+2026-12-31,GHA,dpi.registry--tax-register,ladder,5,4,GHA-001;GHA-002;GHA-004,"Stage 5 standard (R210): Counts registered, not active, taxpayers; 2023 annual report (held) has 19.76m registered TIN holders."
+2026-12-31,NGA,dpi.registry--tax-register,ladder,5,4,NGA-002;NGA-003;NGA-001,"Stage 5 standard (R210): Individual Tax IDs are derived from the NIN by design, but no share of active taxpayer numbers is stated."

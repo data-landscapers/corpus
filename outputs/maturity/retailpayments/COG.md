@@ -10,4 +10,4 @@
 
 ***Also on file***. [DigiTransfer](<https://www.wearetech.africa/en/fils-uk/news/tech/belmoney-digipay-launch-instant-transfer-app-for-congo-and-drc>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows half or more of the banks and wallet providers connected to one switch, or half or more of adults, wallets or digital payments using it.

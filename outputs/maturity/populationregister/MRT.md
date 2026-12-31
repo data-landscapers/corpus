@@ -10,4 +10,4 @@
 
 ***Also on file***. [Registre National des Documents Sécurisés](<https://kassataya.com/ministre-de-linterieur-lenrolement-de-la-population-est-devenu-un-service-public-permanent-qui-garantit-le-droit-de-tous-les-citoyens-a-lenregistrement/>); [Registre biométrique national (ANRPTS)](<https://procedures.gov.mr/fr/procedure/1105>).
 
-***Not found***. No source found since October 2023 says other registers or services take people's records from the population register.
+***Not found***. No source found shows that the population register holds 90 per cent or more of the population, and other registers take people's records from it.

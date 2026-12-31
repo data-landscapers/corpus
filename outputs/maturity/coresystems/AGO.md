@@ -14,4 +14,4 @@
 
 ***Also on file***. [AGT in-house artificial-intelligence risk-profiling system](<https://correiokianda.info/inteligencia-artificial-coloca-incumpridores-sob-analise-reforcada-da-agt/>); [Data Center e Cloud do Governo (Camama)](<https://angop.ao/noticias/economia/requalificacao-do-data-center-reforca-soberania-digital-ministro/>).
 
-***Not found***. No source found says the government has published an enterprise architecture or an inventory of its systems.
+***Not found***. No source found shows that half or more of public bodies run both their finances and their payroll on the government's core systems.

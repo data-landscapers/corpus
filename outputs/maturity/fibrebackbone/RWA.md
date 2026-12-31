@@ -8,4 +8,4 @@
 
 ***Also on file***. [Project East2West](<https://www.africa50.com/media/news/article/africa50-and-mtn-globalconnect-announce-a-partnership-to-develop-a-us320-million-pan-african-terrestrial-fibre-optic-cable-connecting-10-countries-project-east2west/>); [National Data Center](<https://rwandalii.org/akn/rw/act/min/2012/1/eng@2012-03-12>); [GovNet](<https://www.newtimes.co.rw/article/27947/news/technology/inside-rwandas-plan-to-fast-track-digital-transformation-by-2026>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that the backbone reaches every province or region, and half or more of the licensed operators buy capacity on it.

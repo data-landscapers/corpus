@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "MAR-003;MAR-015;MAR-016",
-      "gaps": "The RSU is crossed with the RNP (2025, 2026), but no source names a link to civil registration, health, education or tax records.",
+      "gaps": "No source found shows that half or more of the country's social protection programmes draw on the registry, and it is linked to the national ID.",
       "note": "The RSU is the reference register for social support programmes (2025) and is checked against the RNP (2026). No source names a link to civil registration, health, education or tax records, so rung 5 is not met.",
       "as_at": "2026-11-08"
     }

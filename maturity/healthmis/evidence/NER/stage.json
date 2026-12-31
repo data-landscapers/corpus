@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "hmis",
-      "stage": "4",
+      "stage": "5",
       "system": "inservice",
       "linked": "linked",
       "completeness": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "NER-004;NER-006",
-      "gaps": "No source found since October 2023 gives the system's reporting completeness or timeliness.",
-      "note": "Facilities and districts enter data weekly into the national DHIS2, and the Estelab surveillance platform transfers data to it automatically. No reporting rate is held, so it stops at 4.",
-      "as_at": "2026-11-05"
+      "stage_sources": "NER-008;NER-007",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): The ministry's 2024 yearbook gives 97% of expected forms received; Countdown gives 100% of expected monthly reports in 2024 and 2025. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

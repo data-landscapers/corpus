@@ -9,7 +9,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "BWA-003;BWA-005",
-      "gaps": "No source found gives a subscriber count for satellite broadband published by the regulator in the last three years.",
+      "gaps": "No source found shows that the regulator's figures show satellite broadband subscribers in half or more of the country's regions or provinces.",
       "note": "Counted from the four questions by study-ladder-satellitebroadband.py.",
       "as_at": "2026-10-18"
     }

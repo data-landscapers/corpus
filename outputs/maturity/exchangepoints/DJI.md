@@ -8,4 +8,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source found names a second city, or networks from other countries peering at the exchange.
+***Not found***. No source found shows that half or more of the country's licensed internet providers exchange traffic at its exchanges.

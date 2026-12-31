@@ -9,7 +9,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "MLI-002;MLI-006",
-      "gaps": "No source from the last two years names four or more public bodies publishing.",
+      "gaps": "No source found shows that half or more of the ministries publish data for download in an open format.",
       "note": "Restaged under the rewritten rungs 4 and 5 (2026-11-29), stays 4: INSTAT licenses its data openly (MLI-002), and INSTAT and CPS/SDR publish on the national portal (MLI-006), two bodies. No other body is shown.",
       "as_at": "2026-11-29"
     }

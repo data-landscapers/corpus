@@ -10,4 +10,4 @@
 
 ***Also on file***. [Interbank Payment and Settlement System](<https://ramdiet.com/writing/digital-payments-everyday-use>); [Real-Time Gross Settlement (RTGS)](<https://cajnewsafrica.com/2026/05/20/south-sudan-platform-to-digitise-economy-pays-off/>).
 
-***Not found***. No source found since October 2023 says the country takes part in PAPSS.
+***Not found***. No source found shows that half or more of the licensed payment providers that are not banks connect to the national payment system on the same terms as banks.

@@ -12,4 +12,4 @@
 
 ***Also on file***. [Loi n° 2008-12 du 25 janvier 2008](<https://aps.sn/donnees-personnelles-la-legislation-senegalaise-doit-etre-modernisee-et-adaptee-aux-enjeux-de-lia-expert/>); [Commission de protection des données personnelles (CDP)](<https://www.mondaq.com/data-protection/693598/data-security-and-cybercrime-in-senegal>).
 
-***Not found***. Nothing on the four questions is outstanding.
+***Not found***. No source found shows that half or more of the organisations the law requires to register or notify have done so, on the authority's own count.

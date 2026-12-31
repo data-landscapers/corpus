@@ -10,4 +10,4 @@
 
 ***Also on file***. [Government Online Centre (GOC), Ebene](<https://lexpress.mu/node/552966>); [My.t Cloud](<https://www.lemauricien.com/le-mauricien/communication-nouvelles-technologies-mtius-telecom-ouvre-son-data-centre-et-lance-ses-services-cloud/628948/>); [Africa50-backed 30 MW build](<https://www.mordorintelligence.com/industry-reports/mauritius-data-center-market>); [Mauritius Telecom Tier IV data centre expansion](<https://techafricanews.com/2025/12/08/mauritius-telecom-expands-fibre-ai-and-financial-services-across-region/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the government's systems are hosted in nationally owned data centres in the country.

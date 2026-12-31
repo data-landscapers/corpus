@@ -8,4 +8,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source from the last three years names a ministry or agency that has released data under the policy. None counts the datasets or the bodies publishing.
+***Not found***. No source found shows that half or more of ministries have released data under the policy.

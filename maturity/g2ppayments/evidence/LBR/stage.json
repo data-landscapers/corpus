@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "LBR-001;LBR-005;LBR-006",
-      "gaps": "No source found says government payments are checked against the national ID; enrolment from the social registry is not a check of the payment.",
+      "gaps": "No source found shows that half or more of government payments to people (transfers, salaries and pensions) are made digitally.",
       "note": "Restaged 2026-11-09 on Bill's ruling (message 88): social cash transfers by mobile money and salaries pushed to wallets are two main streams, so 4. The social registry supplies enrolment, but no source refers to the national ID, so not 5.",
       "as_at": "2026-11-09"
     }

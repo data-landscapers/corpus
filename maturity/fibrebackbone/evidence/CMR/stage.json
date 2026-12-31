@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "backbone",
-      "stage": "5",
+      "stage": "4",
       "reach": "every-region",
       "access": "open",
       "cap": "",
       "flags": "",
       "stage_sources": "CMR-007;CMR-008;CMR-003",
-      "gaps": "",
-      "note": "Fact 2026-11-05: the regulator ART reports that in 2024 Camtel's backbone served all ten regional capitals (CMR-007), and that mobile operators and internet providers buy bandwidth on its transport network (CMR-008, CMR-003). Every region reached and capacity sold, so stage 5.",
-      "as_at": "2026-11-05"
+      "gaps": "No source found shows that the backbone reaches every province or region, and half or more of the licensed operators buy capacity on it.",
+      "note": "Fact 2026-11-05: the regulator ART reports that in 2024 Camtel's backbone served all ten regional capitals (CMR-007), and that mobile operators and internet providers buy bandwidth on its transport network (CMR-008, CMR-003). Every region reached and capacity sold, so stage 5. On the stage 5 standard (R210) this is 4: Coverage of all regions stated by CAMTEL; share of licensed operators buying capacity not found.",
+      "as_at": "2026-12-31"
     }
   ]
 }

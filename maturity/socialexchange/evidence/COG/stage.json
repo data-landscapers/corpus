@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "exchange",
-      "stage": "5",
+      "stage": "4",
       "exchange": "inservice",
       "registry": "shared",
       "linked": "linked",
       "cap": "",
       "flags": "",
       "stage_sources": "COG-003",
-      "gaps": "",
-      "note": "Rebuild: the 2024 arrete says the RSU holds civil-status and ID-number data (COG-003) and in April 2026 the minister said three programmes draw on it (COG-001). Every rung is met, so 5 holds.",
-      "as_at": "2026-11-13"
+      "gaps": "No source found shows that half or more of the country's social protection programmes draw on the registry, and it is linked to the national ID.",
+      "note": "Rebuild: the 2024 arrete says the RSU holds civil-status and ID-number data (COG-003) and in April 2026 the minister said three programmes draw on it (COG-001). Every rung is met, so 5 holds. On the stage 5 standard (R210) this is 4: Minister named three programmes using the registry; total number of programmes not found.",
+      "as_at": "2026-12-31"
     }
   ]
 }

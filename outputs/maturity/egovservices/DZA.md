@@ -10,4 +10,4 @@
 
 ***Also on file***. [Bawabatak](<https://www.telecomreviewafrica.com/articles/reports-and-coverage/4665-75-of-algeria-s-digital-projects-to-focus-on-modernizing-public-services/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of government services can be completed through one national portal, and its use is reported.

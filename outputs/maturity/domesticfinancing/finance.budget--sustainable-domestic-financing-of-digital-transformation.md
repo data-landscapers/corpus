@@ -1,6 +1,6 @@
 # Sustainable domestic financing of digital transformation: state money for digital programmes
 
-*As at 2026-11-01.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -20,8 +20,8 @@ Agenda 2063, Goal 20, and the African Union's Digital Transformation Strategy 20
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 3 |
-| 4 Operating | 16 |
+| 5 Mature | 2 |
+| 4 Operating | 17 |
 | 3 Established | 12 |
 | 2 Nascent | 21 |
 | 1 Absent | 0 |
@@ -32,28 +32,25 @@ Agenda 2063, Goal 20, and the African Union's Digital Transformation Strategy 20
 
 ### DR Congo: 5 Mature
 
-The universal service fund signed its first rural subsidies in 2026 and 2025 digital spending is published; how much was paid out is not known.
+The universal service fund signed its first rural subsidies in 2026, and the digital economy section paid out 51.7 per cent of its 2025 credit.
 
+- The document states Section 71 rose from FC 60,627,481,411 in 2025 to FC 226,713,223,741 in 2026 (+274%), all sources; the domestic share rose from FC 60,627,481,411 to FC 81,698,223,741; the document adds that part of the jump is a transfer of mandate from Section 52 ([source, 2025-12-29](https://www.budget.gouv.cd/wp-content/uploads/budget2026/lf_2026_depenses_final.pdf)).
+- The document gives Section 52 as FC 132,595,229,324 in 2024 and FC 145,650,630,007 in 2025 (all sources), a rise; the domestic share went from FC 37,082,955,600 to FC 40,138,356,283 ([source, 2025-06-28](https://www.budget.gouv.cd/wp-content/uploads/budget2025/budget2025_rect/lf_2025_depenses.pdf)).
+- Loi de finances n°25/060 appropriates FC 53,840,917,417 of domestic state money to section 52 Postes et Télécommunications for 2026 (section total FC 55,095,958,006 less FC 1,255,040,589 external investment); the section is multi-purpose and the NTIC mandate was moved out of it ([source, 2025-12-29](https://www.budget.gouv.cd/wp-content/uploads/budget2026/lf_2026_depenses_final.pdf)).
+- Loi de finances n°25/060 of 29 December 2025 appropriates FC 81,698,223,741 of domestic state money for Section 71, Economie Numerique, for budget year 2026 (section total FC 226,713,223,741 less FC 145,015,000,000 external investment) ([source, 2025-12-29](https://www.budget.gouv.cd/wp-content/uploads/budget2026/lf_2026_depenses_final.pdf)).
+- The FDSU says it made operational the direct collection of the universal service levy, mobilising resources for project financing, and had its 2024 and 2025 accounts certified ([source, 2026-07-23](https://actu7.cd/2026/07/23/rdc-un-an-apres-la-nomination-de-ses-dirigeants-le-fdsu-revendique-son-passage-au-statut-dacteur-operationnel-de-linclusion-numerique/)).
+- The Universal Service Development Fund signed subsidy agreements of about USD 4.18 million with Airtel, Orange, Vodacom and Africell on 8 August 2026 for rural network investment, and its first site has been inaugurated ([source, 2026-08-08](https://www.wearetech.africa/fr/fils/actualites/telecom/rd-congo-le-gouvernement-ambitionne-3-000-sites-telecoms-en-zones-rurales-d-ici-2030)).
 - The Situation provisoire de l'exécution du budget au 31 décembre 2025 shows Section 71 paid (paiements) FC 31,358,784,468 against a voted credit of FC 60,627,481,411 (51.7%), with FC 68,278,687,329 ordonnanced; the ministry's line, no collections ([source, 2026-04-01](https://www.budget.gouv.cd/wp-content/uploads/budget2025/budget2025_rect/lf_2025_depenses.pdf)).
-- The FDSU signed its first subsidy conventions with Vodacom, Airtel, Africell and Orange on 8 August 2026, mobilising universal service resources to fund 40 pilot sites in underserved areas ([source, 2026-08-08](https://www.fdsu.cd/blog/rdc-le-fdsu-passe-du-diagnostic-a-laction-avec-les-premieres-conventions-de-subvention-pour-la-connectivite-universelle)).
-- Section 71 rose from FC 60,627,481,411 in 2025 to FC 226,713,223,741 in 2026 (+274%), which the document says is substantially a transfer of the ICT mandate from section 52, not new money ([source, 2025-12-29](https://www.budget.gouv.cd/wp-content/uploads/budget2026/lf_2026_depenses_final.pdf)).
-
-### South Africa: 5 Mature
-
-The digital lines held for both years rose 5.2 per cent for 2026/27, and the universal service fund spent 1.09 billion rand in 2025/26.
-
-- The fund's actual expenditure in 2025/26 was R1,087.904 million against R54.987 million DCDT drawdown and R1,685 million rollover funds, leaving about R652.083 million unspent; both collections and spending are given, the spending figure supplied by USAASA ([source, 2026](https://pmg.org.za/committee-question/41023/)).
-- ICASA collected R1,287,583,749 for the Universal Service and Access Fund over 2021/22 to 2025/26, R281,177,935 in 2025/26 and R251,411,657 in 2024/25, per the Minister's oral reply to question 763; USAASA administers the spending ([source, 2026](https://pmg.org.za/committee-question/41023/)).
-- The same subprogramme rises from R742.9m (2025/26 adjusted) to R767.2m (2026/27), and to R801.1m and R833.3m in the two years after; the line includes the R595.5m postal subsidy ([source, 2026-02-25](https://www.treasury.gov.za/documents/National%20Budget/2026/ene/Vote%2030%20Communications%20and%20Digital%20Technologies.pdf)).
 
 ### Uganda: 5 Mature
 
-In 2026/27 the ICT ministry's budget rises to 144.7 billion shillings and a levy-funded universal access fund pays out; nothing further is unknown.
+The levy-funded universal access fund spent 68.07 billion shillings in 2024/25, and the ICT ministry's budget rises to 144.7 billion for 2026/27.
 
-- The Auditor General's FY 2024/25 audit of the Uganda Communications Universal Service and Access Fund gives UGX 68.07 billion spent against an approved budget of UGX 66.18 billion, 103 per cent ([source, 2025-12-22](https://www.oag.go.ug/storage/reports/ICT_FIIT_AGCY_2024_25_1775882812.pdf)).
-- The Uganda Communications Commission re-advertised on 2026-09-29, through UCUSAF, which draws on levies paid by telecom operators, a call for one implementing partner to run Phase III of the National e-Booster Programme planned for FY2026/27; the document does not name the law that sets up the levy ([source, 2026-09-29](https://pmldaily.com/news/2026/09/ucc-seeks-partner-to-accelerate-local-ict-innovations-under-third-e-booster-phase.html)).
-- ATC Uganda paid UGX 20.9 billion to the Uganda Communications Commission as its statutory 2% of gross annual revenue under the Uganda Communications Act, 2013, to finance UCUSAF; the UCC Executive Director said half goes to the Consolidated Fund and half is retained by UCC for UCUSAF; no event date is given, so the document's published date is used ([source, 2026-08-05](https://techafricanews.com/2026/08/05/atc-uganda-contributes-ugx-20-9-billion-to-advance-digital-inclusion/)).
+- The Ministry of ICT and National Guidance (Vote 020) policy statement budgets its Programme 11 Digital Transformation at UGX 96.580 billion recurrent plus UGX 46.426 billion development (GoU-funded, external financing zero) for FY2026/27, UGX 143.006 billion in all ([source, 2026](https://budget.finance.go.ug/sites/default/files/Sector%20Spending%20Agency%20Budgets%20and%20Performance/Ministry%20of%20ICT%20and%20National%20Guidance_26.pdf)).
 - The Ministry of ICT and National Guidance vote total (GoU, excluding arrears) is UGX 144.696 billion for FY2026/27 against an approved UGX 105.963 billion for FY2025/26, which is higher; both figures are the ministry's own and external financing is zero in both years ([source, 2026](https://budget.finance.go.ug/sites/default/files/Sector%20Spending%20Agency%20Budgets%20and%20Performance/Ministry%20of%20ICT%20and%20National%20Guidance_26.pdf)).
+- UCC says licensed operators must pay 2% of annual gross revenue into the Uganda Communications Universal Service and Access Fund (UCUSAF), and on 23 June 2026 MTN Uganda handed UCC a cheque for UGX 54.27 billion, up from UGX 50.55 billion in 2025; UCC says half goes to the Consolidated Fund and the balance retained by UCC supports UCUSAF; the document gives no spending figure and does not name the Act's section ([source, 2026-06-23](https://www.ucc.co.ug/mtn-contributes-ugx-54-27bn-to-support-digital-inclusion/)).
+- Daily Monitor reports that operators pay a statutory levy of 2 per cent of gross annual revenue, of which the regulator says 47 per cent goes directly to the Universal Service and Access Fund, which pays for rural communications projects ([source, 2026-12-29](https://www.monitor.co.ug/uganda/news/national/audit-exposes-gaps-in-rural-connectivity-fund-11263408)).
+- The Auditor General's FY 2024/25 audit of the Uganda Communications Universal Service and Access Fund gives UGX 68.07 billion spent against an approved budget of UGX 66.18 billion, 103 per cent ([source, 2025-12-22](https://www.oag.go.ug/storage/reports/ICT_FIIT_AGCY_2024_25_1775882812.pdf)).
 
 ### Algeria: 4 Operating
 
@@ -163,6 +160,16 @@ Senegal's digital budget rose to 31.1 billion CFA francs in 2025 and the univers
 
 - Decree 593/2019 requires 0.75% of sums recovered from operators to go to the FDSUT, which built ten new sites in 2025, though the union says the Treasury has never paid over the full amount ([source, 2025](https://www.dakaractu.com/Service-universel-le-FDSUT-denonce-le-non-versement-integral-des-fonds-destines-aux-zones-blanches_a269304.html)).
 - The digital sector's budget rose 93.2% from CFA 16.1bn in 2024 to CFA 31.1bn in 2025 ([source, 2024-12-17](https://www.digitalbusiness.africa/senegal-le-ministere-charge-du-numerique-a-un-budget-de-584-milliards-fcfa-en-2025-contre-427-milliards-fcfa-en-2024/)).
+
+### South Africa: 4 Operating
+
+Digital budget lines rose 5.2 per cent for 2026/27; audited statements show the universal service fund paid 521.2 million rand in 2025/26.
+
+- Budget tables: the 62 digital line(s) held in both 2025/26 and 2026/27 total 8,082,167,000 ZAR for 2026/27, higher than the same lines for 2025/26, +5.2 per cent; 78 lines are held for 2026/27. Dated by the budget document ([source, 2026-02-25](https://www.treasury.gov.za/documents/National%20Budget/2026/ene/FullENE.pdf)).
+- ICASA collected R1,287,583,749 for the Universal Service and Access Fund over 2021/22 to 2025/26, R281,177,935 in 2025/26 and R251,411,657 in 2024/25, per the Minister's oral reply to question 763; USAASA administers the spending ([source, 2026](https://pmg.org.za/committee-question/41023/)).
+- Per audited statements the Universal Service and Access Fund paid R521.2 million in the year to 31 March 2026 for broadband and digital migration projects ([source, 2026-03](https://pmg.org.za/committee-question/40233/)).
+- The fund's actual expenditure in 2025/26 was R1,087.904 million against R54.987 million DCDT drawdown and R1,685 million rollover funds, leaving about R652.083 million unspent; both collections and spending are given, the spending figure supplied by USAASA ([source, 2026](https://pmg.org.za/committee-question/41023/)).
+- The fund's actual expenditure in 2024/25 was R769.092 million against R52.629 million DCDT drawdown and R1,270 million rollover funds, per the Minister's reply; collections for the year were R251.4 million ([source, 2025](https://pmg.org.za/committee-question/41023/)).
 
 ### Tunisia: 4 Operating
 

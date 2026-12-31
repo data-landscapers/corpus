@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "revenue",
-      "stage": "5",
+      "stage": "3",
       "payment": "inservice",
-      "main": "main",
-      "reported": "reported",
+      "main": "",
+      "reported": "",
       "cap": "",
       "flags": "",
       "stage_sources": "TGO-003",
-      "gaps": "",
-      "note": "First pass: counted from the four questions by study-ladder-revenuecollection.py.",
-      "as_at": "2026-10-18"
+      "gaps": "No source found shows electronic filing and payment in service for the main taxes and for customs duties.",
+      "note": "First pass: counted from the four questions by study-ladder-revenuecollection.py. On the stage 5 standard (R210) this is 3: OTR's 2023-2025 plan reports 73.0% of revenue collected by electronic payment in 2021, too old to use; a World Bank baseline gives 17% of three taxes (December 2021), and the 2026-2030 plan still lists electronic payment at customs as an action. Read again for stage 4, which is not shown either: no source found shows electronic filing and payment in service for the main taxes and for customs duties.",
+      "as_at": "2026-12-31"
     }
   ]
 }

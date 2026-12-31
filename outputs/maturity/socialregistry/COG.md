@@ -10,4 +10,4 @@
 
 ***Also on file***. [Registre général des bénéficiaires](<https://fr.allafrica.com/stories/202601290559.html>).
 
-***Not found***. No source found since October 2023 says a programme drawing on the registry pays benefits digitally.
+***Not found***. No source found shows that the registry holds half or more of the households living in poverty, and is linked to the national ID.

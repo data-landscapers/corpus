@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. Measured results are found for court transcription only; none for the customs, health, social protection, tax or farming systems.
+***Not found***. No source found shows that AI tools are in routine use in three or more of the African Union's four core sectors (agriculture, education, health, climate), with a figure for the use in each.

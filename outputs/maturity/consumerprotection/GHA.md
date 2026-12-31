@@ -10,4 +10,4 @@
 
 ***Also on file***. [mobile money](<https://www.graphic.com.gh/news/general-news/ghana-news-bog-to-leverage-digital-transaction-data-to-support-smes.html>); [e-cedi](<https://www.graphic.com.gh/news/general-news/ghana-news-bog-to-leverage-digital-transaction-data-to-support-smes.html>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that official figures from the past three years show half or more of complaints about digital financial services resolved.

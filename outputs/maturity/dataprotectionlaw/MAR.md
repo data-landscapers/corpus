@@ -14,4 +14,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No sanction by the CNDP on a named controller has been found. No source found says what a 2023 amendment to the law changed.
+***Not found***. No source found shows that the law has been applied repeatedly in the past two years: four or more dated decisions, sanctions or judgments, or an official count of them.

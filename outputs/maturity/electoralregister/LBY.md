@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source says the check against the civil registry has been carried out.
+***Not found***. No source found shows that the voters' roll holds 90 per cent or more of the people of voting age.

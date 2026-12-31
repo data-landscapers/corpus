@@ -240,6 +240,15 @@ def systems_problems(study: dict, rows: list[dict], countries: dict) -> list[str
 # Cells whose published stage stands on a ruling the ladder script does not count, or waits on
 # one (housekeeping 73). A held cell the script now agrees with fails as stale: strike it here.
 LADDER_HELD = {
+    ("revenuecollection", "BEN"): "R210: judged 5 on 77% of tax revenue; the count wants one row naming customs",
+    ("revenuecollection", "MAR"): "R210: judged 5 on 91.4% of tax revenue, with customs payable online (MAR-018)",
+    ("revenuecollection", "MRT"): "message 136: separate sources add up, taxes in MRT-012 and customs in MRT-013",
+    ("civilregister", "CPV"): "R210, 31 December 2026: the blind second reader puts it at 4; the count reads a figure, not whether it passes",
+    ("digitalskills", "NGA"): "R210, 31 December 2026: the blind second reader puts it at 4; the count reads a figure, not whether it passes",
+    ("domesticfinancing", "ZAF"): "R210, 31 December 2026: the blind second reader puts it at 4; the count reads a figure, not whether it passes",
+    ("metsatellite", "CIV"): "R210, 31 December 2026: the blind second reader puts it at 4; the count reads a figure, not whether it passes",
+    ("taxadmin", "SLE"): "R210, 31 December 2026: the blind second reader puts it at 4; the count reads a figure, not whether it passes",
+    ("businesspayments", "ETH"): "R210, 31 December 2026: the blind second reader puts it at 4; the count reads a figure, not whether it passes",
     ("g2ppayments", "LBY"): "Bill, message 199: a stage 4 resting on salaries needs a social protection register in service; LBY's is at 2",
     ("civilserviceskills", "CMR"): "Bill, message 32: a programme open to all civil servants reaches across government",
     ("educationexchange", "SEN"): "Bill, message 68: SEN unplaced",
@@ -262,6 +271,12 @@ LADDER_HELD = {
     ("paymentslaw", "SOM"): "message 35: a provider licensing regime answers question 3",
     ("refugees", "LSO"): "Bill, 2026-12-14, when in doubt go low: the refugee ID-card freeze in force since July 2025 holds Lesotho at 1",
 }
+
+
+def judged(sid: str, got: str, pub: str) -> bool:
+    """A study on the stage 5 standard counts to 4 and judges 5 *(R210)*: 4 and 5 agree here, and
+    `gate_problems` holds the 5."""
+    return {got, pub} <= {"4", "5"} and study_lib.stage_five(sid) is not None
 
 
 def own_ladder_problems(sid: str, path: str, rows: list[dict]) -> list[str]:
@@ -295,6 +310,8 @@ def own_ladder_problems(sid: str, path: str, rows: list[dict]) -> list[str]:
         got = str(fn(ev, study_lib.counted_at(sp, as_at))["stage"])
         pub = str(cell.get("stage", "(none)"))
         held = LADDER_HELD.get((sid, iso))
+        if judged(sid, got, pub):
+            continue
         if got != pub and not held:
             out.append(f"{iso}: the ladder counts {got}, the page says {pub}")
         elif got == pub and held:
@@ -345,6 +362,8 @@ def ladder_problems(sid: str, study: dict, rows: list[dict]) -> list[str]:
         got = str(stager(study, sfl.carried(ev, cell), at, gaps, empty, unplaced)["stage"])
         pub = str((cell or {}).get("stage", "(none)"))
         held = LADDER_HELD.get((sid, iso))
+        if judged(sid, got, pub):
+            continue
         if got != pub and not held:
             out.append(f"{iso} at {at}: the ladder counts {got}, the page says {pub}")
         elif got == pub and held:

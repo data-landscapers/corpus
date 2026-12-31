@@ -10,4 +10,4 @@
 
 ***Also on file***. [SIGU](<http://www.app.impots.gov.bf/doc/cadgi22/docs/DOC_ATELIER_1_CA-DGI_2022.pdf>).
 
-***Not found***. Nothing says land or property tax is assessed or paid through SYC@D.
+***Not found***. No source found shows that the land system holds half or more of the country's registered parcels, and land tax, duty or rates are assessed or paid from it.

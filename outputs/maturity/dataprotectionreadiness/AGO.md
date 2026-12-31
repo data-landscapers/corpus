@@ -12,4 +12,4 @@
 
 ***Also on file***. [Lei n.º 22/11 de 17 de Junho](<https://lex.ao/docs/assembleia-nacional/2011/lei-n-o-22-11-de-17-de-junho/>). [Agência de Protecção de Dados (APD)](<https://apd.ao/ao/perguntas-frequentes/questoes-sobre-proteccao-de-dados/>). [Decreto Presidencial n.º 214/16, the APD's organic statute](<https://lex.ao/docs/presidente-da-republica/2016/decreto-presidencial-n-o-214-16-de-10-de-outubro/>). [Lei n.º 23/11 on electronic communications](<https://www.plmj.com/pt/conhecimento/notas-informativas/Angola-Dados-Pessoais-e-Ciber-seguranca-em-Angola/33477/>).
 
-***Not found***. No gap is recorded against the four questions.
+***Not found***. No source found shows that half or more of the organisations the law requires to register or notify have done so, on the authority's own count.

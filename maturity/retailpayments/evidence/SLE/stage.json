@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "retail",
-      "stage": "5",
+      "stage": "4",
       "service": "inservice",
       "interop": "interop",
       "switch": "national",
       "cap": "",
       "flags": "",
       "stage_sources": "SLE-004",
-      "gaps": "",
-      "note": "Ladder reread: one switch in service joins wallets and bank accounts, so 5.",
-      "as_at": "2026-12-06"
+      "gaps": "No source found shows that half or more of the country's banks and wallet providers are connected to one switch that moves money between wallets and bank accounts, or half or more of its adults, wallets or digital payments use it.",
+      "note": "Ladder reread: one switch in service joins wallets and bank accounts, so 5. On the stage 5 standard (R210) this is 4: one source only, the second could not be brought in: Central bank counts twelve banks and the mobile-money operators; UNCDF says all 13 banks are connected.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -8,4 +8,4 @@
 
 ***Also on file***. [Décret on security audit, control and certification of information systems used in electronic transactions](<https://guineenews.org/2026/05/21/cybersecurite-la-guinee-durcit-le-controle-des-transactions-electroniques-avec-un-nouveau-decret-presidentiel/>). It was read on national television on 21 May 2026.
 
-***Not found***. No source found dates an accreditation, licence, registration or penalty under the law in the last three years.
+***Not found***. No source found shows that the law has been applied repeatedly in the past three years: four or more providers of electronic signatures or online sellers licensed or registered under it, orders or penalties, or an official count.

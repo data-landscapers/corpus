@@ -9,10 +9,10 @@
       "survey": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "TUN-006;TUN-005",
+      "stage_sources": "TUN-010;TUN-005;TUN-011;TUN-006",
       "gaps": "",
-      "note": "Counted from the four questions by study-ladder-censuses.py.",
-      "as_at": "2026-10-25"
+      "note": "Stage 5 standard (R210): 2024 census, official results May 2025; MICS 2023 results presented February 2024. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

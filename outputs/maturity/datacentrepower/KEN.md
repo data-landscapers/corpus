@@ -10,4 +10,4 @@
 
 ***Also on file***. [TCS Sovereign Secure Cloud](<https://cioafrica.co/tcs-sovereign-cloud-goes-live-in-nairobi/>). [IXAfrica second hyperscale facility, Nairobi](<https://techtrends.africa/africas-data-centre-boom/>). [Olkaria EcoCLOUD Data Centre](<https://www.citizen.digital/news/geothermal-powered-data-centre-launched-in-olkaria-n326497>). [Microsoft and G42 Naivasha data centre (planned)](<https://techtrends.africa/africas-green-data-centre-opportunity-solar-powered-server-farms/>).
 
-***Not found***. No source from the past three years says a data centre in service publishes its water use. None says one cools without water.
+***Not found***. No source found shows that half or more of the data centres for hire publish a measured power usage effectiveness of 1.6 or less.

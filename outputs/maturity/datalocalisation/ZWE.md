@@ -8,4 +8,4 @@
 
 ***Also on file***. [Huawei-built data centre (Zimbabwe)](<https://africachinainitiative.georgetown.edu/research-working-group/blog-posts/huawei-helping-or-hindering-african-countries-secure-their-data-sovereignty-2/>); [Project Pangolin (National AI and Data Platform)](<https://misa.org/blog/implications-of-zimbabwes-national-ai-strategy-on-freedom-of-expression-privacy-and-access-to-information/>); [Sovereign National Cloud](<https://technomag.co.zw/new-ai-strategy-mandates-local-storage-for-national-data/>).
 
-***Not found***. No organisation ordered, penalised or exempted under the rule has been found from the last three years. No count of those that have moved data to comply has been found.
+***Not found***. No source found shows that the rule has been applied repeatedly in the past three years: four or more organisations ordered, penalised, exempted or moved under it, or an official count.

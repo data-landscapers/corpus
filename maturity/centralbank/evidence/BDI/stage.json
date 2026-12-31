@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "centralbank",
-      "stage": "5",
+      "stage": "4",
       "mandate": "licensing",
       "switch": "overseen",
       "regional": "live",
       "cap": "",
       "flags": "",
       "stage_sources": "BDI-003;BDI-005;BDI-014",
-      "gaps": "",
-      "note": "The BRB licenses e-money issuers and launched BurundiPay, the national instant payment system, in April 2026. PAPSS's November 2026 coverage sheet lists Burundi among countries with live send-and-receive participants: stage 5.",
-      "as_at": "2026-11-29"
+      "gaps": "No source found shows that half or more of the licensed payment providers that are not banks connect to the national payment system on the same terms as banks.",
+      "note": "The BRB licenses e-money issuers and launched BurundiPay, the national instant payment system, in April 2026. PAPSS's November 2026 coverage sheet lists Burundi among countries with live send-and-receive participants: stage 5. On the stage 5 standard (R210) this is 4: 2 payment institutions live on BurundiPay against 12 listed payment establishments (brb.bi/node/2928); national switch had 2 of 4 called (BRB annual report 2025).",
+      "as_at": "2026-12-31"
     }
   ]
 }

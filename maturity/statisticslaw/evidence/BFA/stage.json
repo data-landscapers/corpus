@@ -8,10 +8,10 @@
       "reach": "applied",
       "cap": "",
       "flags": "",
-      "stage_sources": "BFA-004;BFA-003;BFA-002",
-      "gaps": "Nothing on the four questions.",
-      "note": "Counted from the four questions by study-ladder-statisticslaw.py.",
-      "as_at": "2026-12-20"
+      "stage_sources": "BFA-004;BFA-009;BFA-008",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): The official strategy document behind BFA-004 counts 18 statistical visas and 10 council sessions under the 2021-2025 plan; council sessions are dated July 2024 and September 2026. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

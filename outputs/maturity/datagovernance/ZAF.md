@@ -8,4 +8,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No rule or standard issued under either policy has been found. Nothing found says whether departments have set up the committees and chief data officers the directive requires.
+***Not found***. No source found shows that half or more of ministries and agencies apply the policy's rules, on an official or independent count.

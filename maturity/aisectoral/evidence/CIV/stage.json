@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "CIV-003;CIV-001;CIV-002",
-      "gaps": "No source found since October 2023 reports measured results of a sectoral AI system in service.",
+      "gaps": "No source found shows that AI tools are in routine use in three or more of the African Union's four core sectors (agriculture, education, health, climate), with a figure for the use in each.",
       "note": "Tax segmentation (CIV-001), BNETD's land-cover map for the cocoa strategy (CIV-002) and mHealth One for community health workers (CIV-003) put AI in service in three sectors, read across sources (ruling 170). No measured results are reported, so not 5.",
       "as_at": "2026-12-05"
     }

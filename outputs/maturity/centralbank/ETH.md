@@ -10,4 +10,4 @@
 
 ***Also on file***. [Instant Payment System](<https://web.archive.org/web/20251209213039/https://www.ena.et/web/eng/w/eng_7884567>); [ZooryaPay](<https://capitalethiopia.com/2026/10/07/ethiopias-commerce-goes-contactless-with-new-visa-and-etta-infrastructure-agreement/>); [National switch](<https://capitalethiopia.com/2026/10/07/ethiopias-commerce-goes-contactless-with-new-visa-and-etta-infrastructure-agreement/>); [Unified Government Payment Platform](<https://addisfortune.news/fed-tests-a-payment-window-for-the-whole-government-starting-with-health>); [PAPSS](<https://www.itweb.africa/article/ethiopia-modernises-cross-border-payments-via-papss/RgeVDMPR3w9vKJN3>).
 
-***Not found***. No source found says Ethiopian banks or payment providers send and receive payments through PAPSS.
+***Not found***. No source found shows that half or more of the licensed payment providers that are not banks connect to the national payment system on the same terms as banks.

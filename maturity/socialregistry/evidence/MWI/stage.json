@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "social",
-      "stage": "4",
+      "stage": "5",
       "registry": "inservice",
       "programmes": "several",
       "linked": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MWI-003",
-      "gaps": "No source found since November 2023 says the social registry is linked to the national ID, or that a programme drawing on it pays benefits digitally.",
-      "note": "Rebuild: five programmes used the Unified Beneficiary Registry for targeting in March 2025 (MWI-003), so 4. No ID link or digital payment held, so not 5.",
-      "as_at": "2026-11-13"
+      "stage_sources": "MWI-006;MWI-005;MWI-002",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): Registry holds 4.2 million households, about 82% of the population, so half of poor households follows unless poverty is under 36%; 75% of records are linked to the national ID. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

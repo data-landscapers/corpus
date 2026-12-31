@@ -8,4 +8,4 @@
 
 ***Also on file***. [LYPay](<https://libyaherald.com/2026/03/aldabaiba-government-and-cbl-take-further-actions-to-encourage-increased-e-payments-use-cbl-reduces-new-fx-bureaux-commission>).
 
-***Not found***. No rule held requires mobile money providers and banks to join a common switch.
+***Not found***. No source found shows that the rule that opens payment infrastructure to providers that are not banks has been applied repeatedly in the past three years: four or more cases, or an official count.

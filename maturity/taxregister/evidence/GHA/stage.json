@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "taxpayers",
-      "stage": "5",
+      "stage": "4",
       "register": "inservice",
       "shared": "shared",
       "nationalid": "linked",
       "cap": "",
       "flags": "",
       "stage_sources": "GHA-001;GHA-002;GHA-004",
-      "gaps": "No source says what share of taxpayers hold a Ghana Card PIN as their tax number.",
-      "note": "GRA issues TINs from a computerised system in service (GHA-001) and at business registration through its TIN Centre at the Registrar-General's Department (GHA-002). In September 2025 the NIA's Executive Secretary said the Ghana Card serves as the Taxpayer Identification Number (GHA-004), so stage 5.",
-      "as_at": "2026-11-03"
+      "gaps": "No source found shows that half or more of active taxpayer numbers are the national ID number or have been checked against it.",
+      "note": "GRA issues TINs from a computerised system in service (GHA-001) and at business registration through its TIN Centre at the Registrar-General's Department (GHA-002). In September 2025 the NIA's Executive Secretary said the Ghana Card serves as the Taxpayer Identification Number (GHA-004), so stage 5. On the stage 5 standard (R210) this is 4: Counts registered, not active, taxpayers; 2023 annual report (held) has 19.76m registered TIN holders.",
+      "as_at": "2026-12-31"
     }
   ]
 }

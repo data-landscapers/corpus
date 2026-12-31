@@ -1,17 +1,18 @@
 {
- "iso3": "UGA",
- "cells": [
-  {
-   "sub_indicator": "census",
-   "stage": "5",
-   "census": "taken",
-   "results": "final",
-   "survey": "published",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "UGA-001;UGA-006",
-   "gaps": "",
-   "note": "Counted from the four questions by study-ladder-censuses.py."
-  }
- ]
+  "iso3": "UGA",
+  "cells": [
+    {
+      "sub_indicator": "census",
+      "stage": "5",
+      "census": "taken",
+      "results": "final",
+      "survey": "published",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "UGA-005;UGA-006;UGA-001;UGA-014",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): May 2024 census, final report December 2024; national household survey findings May 2025. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
+    }
+  ]
 }

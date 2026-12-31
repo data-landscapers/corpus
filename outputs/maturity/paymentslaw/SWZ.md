@@ -8,4 +8,4 @@
 
 ***Also on file***. [Eswatini Payment Switch (EPS) fast payments](<https://www.eswatiniobserver.com/eswatini-payment-system-enters-new-era/>).
 
-***Not found***. Nothing on the four questions.
+***Not found***. No source found shows that the rule that opens payment infrastructure to providers that are not banks has been applied repeatedly in the past three years: four or more cases, or an official count.

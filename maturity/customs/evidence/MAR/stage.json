@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "customs",
-      "stage": "4",
+      "stage": "5",
       "system": "inservice",
       "window": "window",
       "exchange": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MAR-007;MAR-006",
-      "gaps": "No source found since October 2023 says customs exchanges data through a system open to its whole regional community.",
-      "note": "PortNet, Morocco's national single window, connects customs, ports, banks and businesses and processed 191,388 declarations in June 2026, so stage 4. No source shows exchange through a system open to the regional community.",
-      "as_at": "2026-12-19"
+      "stage_sources": "MAR-006;MAR-016;MAR-017;MAR-010;MAR-015",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): The single window processed 191,388 declarations in June 2026, against just over two million a year on the customs administration's count; customs says 90% of catalogued documents pass through it. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

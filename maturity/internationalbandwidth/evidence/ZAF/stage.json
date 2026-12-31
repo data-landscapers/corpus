@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "routes",
-      "stage": "5",
+      "stage": "4",
       "routes": "independent",
       "access": "open",
       "cap": "",
       "flags": "",
       "stage_sources": "ZAF-014;ZAF-001;ZAF-019",
-      "gaps": "",
-      "note": "Counted from the four questions by study-ladder-internationalbandwidth.py.",
-      "as_at": "2026-10-30"
+      "gaps": "No source found shows that two independent routes are in service, and half or more of the country's internet providers buy capacity on them on open-access or regulated wholesale terms.",
+      "note": "Counted from the four questions by study-ladder-internationalbandwidth.py. On the stage 5 standard (R210) this is 4: Several cables in service; no share of licensed providers buying capacity on open-access or regulated terms.",
+      "as_at": "2026-12-31"
     }
   ]
 }

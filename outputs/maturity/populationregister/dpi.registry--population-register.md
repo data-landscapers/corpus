@@ -1,6 +1,6 @@
 # Population register: population register
 
-*As at 2026-11-12.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The African Union's Digital Transformation Strategy puts an electronic populatio
 | 2 Under way | Yes to 1 |
 | 3 In service | Yes to 2 |
 | 4 Updated from vital events | Yes to 3 |
-| 5 Source for others | Yes to 4 |
+| 5 Mature | The population register holds 90 per cent or more of the population, and other registers take people's records from it. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 8 |
-| 4 Operating | 3 |
+| 5 Mature | 1 |
+| 4 Operating | 10 |
 | 3 Established | 12 |
 | 2 Nascent | 7 |
 | 1 Absent | 0 |
@@ -30,59 +30,27 @@ The African Union's Digital Transformation Strategy puts an electronic populatio
 
 ## Countries
 
-### Algeria: 5 Mature
+### Benin: 5 Mature
+
+Benin's population register held more than 13.41 million people in 2025, 98% of projected population, and supplies the electoral list, identity cards and passports.
+
+- The deck reports more than 13.41 million people enrolled in the national register of natural persons (RNPP), 98% of the 2026 population projection ([source, 2025](https://www.id4africa.com/2025/files/PS5A-S1-2-Benin_FINAL.pdf)).
+- ANIP's director general said the electoral list is extracted directly from the national register of natural persons ([source, 2025-02-21](https://www.gouv.bj/article/2994/inquietudes-autour-fiabilite-liste-electorale-informatisee-benin-anip-reaffirme-credibilite-grace-systeme-mise-jour-continue/)).
+- ANIP says nearly 13.8 million people are enrolled in the RNPP, the national population register, as at 6 May 2026 ([source, 2026-05-06](https://id4africa.com/2026/files/T1-2-2-Benin-FINAL.pdf)).
+- Banouto reports ANIP's eServices tool returns name and birth-date statistics drawn from the Registre National des Personnes Physiques 2026, covering about 14 million inhabitants ([source, 2026-09-18](https://www.banouto.bj/societe/article/20260918-anip-voici-comment-decouvrir-combien-de-beninois-partagent-votre-nom-prenom-ou-date-de-naissance)).
+- ANIP says the RNPP is the only source for identity cards, passports and driving licences, and that phone SIM acquisition and public service platforms authenticate against the NPI ([source, 2026-05](https://id4africa.com/2026/files/T1-2-2-Benin-FINAL.pdf)).
+
+### Algeria: 4 Operating
 
 The civil-status register, holding births and deaths from every commune, was in use in 2025, and 23 ministries and bodies drew on it.
 
 - The Interior Ministry says 23 ministries and public bodies drew on Registre national de l'Etat civil data in 2023, nearly 111 million consultations ([source, 2023](https://www.lnr-dz.com/2024/01/18/merad-senquiert-de-letat-davancement-des-projets-de-modernisation/)).
 
-### Benin: 5 Mature
-
-Other systems drew on the population register in 2026.
-
-- Banouto reports the ANIP eServices portal's Explorez votre identite service takes its data from the RNPP ([source, 2026-09-18](https://www.banouto.bj/societe/article/20260918-anip-voici-comment-decouvrir-combien-de-beninois-partagent-votre-nom-prenom-ou-date-de-naissance)).
-- ANIP says the RNPP is the only source for identity cards, passports and driving licences, and that phone SIM acquisition and public service platforms authenticate against the NPI ([source, 2026-05](https://id4africa.com/2026/files/T1-2-2-Benin-FINAL.pdf)).
-
-### Cote d'Ivoire: 5 Mature
+### Cote d'Ivoire: 4 Operating
 
 The national register of persons was in service in 2026, fed from the digitised civil-status registers and drawn on by the social registry.
 
 - BCPFS and ONECI signed a convention on 2 April 2026 interconnecting the Registre Social Unique with ONECI's databases, so beneficiaries are identified through the Registre National des Personnes Physiques run by ONECI ([source, 2026-04-02](https://filetsociaux-ci.org/registre-social-unique-des-menages-pauvres-et-vulnerables-rsu-signature-dune-convention-entre-le-bureau-de-coordination-du-programme-filets-sociaux-bcpfs-et-loffice-nation/)).
-
-### Kenya: 5 Mature
-
-Other systems drew on the population register in 2026.
-
-- The State Department for Immigration and Citizen Services says public and private entities with a signed MOU access the register for identity verification, at a Ksh. 20 fee per hit ([source, 2026-08-30](https://web.archive.org/web/20260510014831/https://usajili.go.ke/integrated-population-registration-service)).
-
-### Namibia: 5 Mature
-
-The population register was in service in 2026, fed by electronic birth and death notices from 135 health facilities and used to verify grant recipients.
-
-- The Auditor General's report says social grant recipients on the Integrated Social Assistance System were checked against records in the National Population Registration System ([source, 2026-10-15](https://neweralive.na/n44m-paid-to-ghost-grant-beneficiaries/)).
-- Namibia's Chief Registrar said all applicants for the Covid-19 Emergency Income Grant were verified against the NPRS, and social protection verifies live status against it ([source, 2026-07-18](https://apai-crvs.uneca.org/sites/default/files/resourceuploads/day-2-interoperability-namibia.pdf)).
-
-### South Africa: 5 Mature
-
-Other systems drew on the population register in 2026.
-
-- In the demonstration a verifier app requested the population register details linked to the minister's ID, which appeared on the official's phone after he approved sharing ([source, 2026-10-01](https://techcentral.co.za/south-africa-digital-id-schreiber-demo/286764/)).
-- Banks, mobile operators and insurers verify customers' identities in real time against the National Population Register through the Online Verification System, at ZAR 10 a check since 1 July 2025 ([source, 2025-07-01](https://weetracker.com/2026/01/27/south-africa-id-verification-fee-court-case/)).
-
-### Tunisia: 5 Mature
-
-Other systems drew on the population register in 2026.
-
-- The playbook says the register is the pivot for sectoral identifiers and that its data are exchanged with state structures through the national interoperability platform ([source, 2026-05](https://id4africa.com/2026/files/T1-3-2-Tunisia-FINAL.pdf)).
-
-### Zimbabwe: 5 Mature
-
-The population register was updated on registered deaths and linked to the immigration border system in 2026, the minister said.
-
-- Minister Kazembe says the system updates automatically and in real time on death registration and when citizens reach voting age ([source, 2026-02](https://www.heraldonline.co.zw/registrar-general-to-get-voters-roll-custody/)).
-- The Herald reports ZPRS has been integrated with the Department of Immigration's fully operational Online Border Management System (OBMS), and that linking it to police is under way, per the minister ([source, 2026-07](https://www.heraldonline.co.zw/zims-digital-population-registry-sets-benchmark-for-africa/)).
-- The Herald reports that the Zimbabwe Population Registration System (ZPRS) is a centralised database storing citizens' demographic information, described by Minister Kazembe at a July 2026 registrars' meeting ([source, 2026-07](https://www.heraldonline.co.zw/zims-digital-population-registry-sets-benchmark-for-africa/)).
-- Biometric Update reports that Zimbabwe upgraded its national population registry in a reform begun around 2023 and concluded by mid-2025 ([source, 2025-07](https://www.biometricupdate.com/202507/zimbabwe-looks-forward-to-digital-id-rollout-after-population-registry-reform)).
 
 ### Eswatini: 4 Operating
 
@@ -90,6 +58,12 @@ Births and deaths registered in 2025 went into the National Population Register;
 
 - Eswatini's Home Affairs ministry says its mopping exercise, registering births and deaths and converting manual birth certificates in Manzini and Hhohho in the second quarter of 2025/26, has improved the National Population Register ([source, 2025-10-27](https://swazidailynews.com/4842/future/mopping-exercise-brings-government-closer-to-the-people/)).
 - Eswatini's Home Affairs ministry says births and deaths registered in its 2025 mopping exercise in Manzini and Hhohho have improved the National Population Register ([source, 2025-10-27](https://swazidailynews.com/4842/future/mopping-exercise-brings-government-closer-to-the-people/)).
+
+### Kenya: 4 Operating
+
+Other systems drew on the population register in 2026.
+
+- The State Department for Immigration and Citizen Services says public and private entities with a signed MOU access the register for identity verification, at a Ksh. 20 fee per hit ([source, 2026-08-30](https://web.archive.org/web/20260510014831/https://usajili.go.ke/integrated-population-registration-service)).
 
 ### Mauritania: 4 Operating
 
@@ -99,12 +73,41 @@ The population register held over 5.1 million citizens in 2026 and enrols childr
 - A magistrates' club official refers to civil-status facts recorded in the population register, which the national population register and secure documents agency runs ([source, 2025-03](https://ami.mr/fr/archives/267622)).
 - The interior minister told the National Assembly that the Registre national de la population grew from 3.4 million registered citizens in 2019 to over 5.1 million, with enrolment now a permanent public service ([source, 2026-06-18](https://kassataya.com/ministre-de-linterieur-lenrolement-de-la-population-est-devenu-un-service-public-permanent-qui-garantit-le-droit-de-tous-les-citoyens-a-lenregistrement/)).
 
+### Namibia: 4 Operating
+
+The population register was in service in 2026, fed by electronic birth and death notices from 135 health facilities and used to verify grant recipients.
+
+- The Auditor General's report says social grant recipients on the Integrated Social Assistance System were checked against records in the National Population Registration System ([source, 2026-10-15](https://neweralive.na/n44m-paid-to-ghost-grant-beneficiaries/)).
+- Namibia's Chief Registrar said all applicants for the Covid-19 Emergency Income Grant were verified against the NPRS, and social protection verifies live status against it ([source, 2026-07-18](https://apai-crvs.uneca.org/sites/default/files/resourceuploads/day-2-interoperability-namibia.pdf)).
+
+### South Africa: 4 Operating
+
+Other systems drew on the population register in 2026.
+
+- In the demonstration a verifier app requested the population register details linked to the minister's ID, which appeared on the official's phone after he approved sharing ([source, 2026-10-01](https://techcentral.co.za/south-africa-digital-id-schreiber-demo/286764/)).
+- Banks, mobile operators and insurers verify customers' identities in real time against the National Population Register through the Online Verification System, at ZAR 10 a check since 1 July 2025 ([source, 2025-07-01](https://weetracker.com/2026/01/27/south-africa-id-verification-fee-court-case/)).
+
 ### Sudan: 4 Operating
 
 The civil registry database, which records births and deaths, was restored and serving in 2026; no system is known to draw on it.
 
 - Sudanow reports that the Civil Registry has fully recovered its database despite war damage in Khartoum, Al Jazirah and Sennar states, and continues to serve citizens ([source, 2026-11-16](https://sudanow-magazine.net/page.php?Id=2229&subId=31)).
 - The Civil Registry's IT director says the registry is a continuing project whose database grows with births and deaths ([source, 2024-11-07](https://alhilbnews.net/2024/11/07/%D8%A7%D9%84%D8%B3%D8%AC%D9%84-%D8%A7%D9%84%D9%85%D8%AF%D9%86%D9%8A-%D9%8A%D8%B3%D8%AA%D8%B9%D9%8A%D8%AF-%D8%A3%D9%83%D8%AB%D8%B1-%D9%85%D9%86-120-%D9%85%D9%84%D9%8A%D9%88%D9%86-%D9%85%D9%86-%D8%A7/)).
+
+### Tunisia: 4 Operating
+
+Other systems drew on the population register in 2026.
+
+- The playbook says the register is the pivot for sectoral identifiers and that its data are exchanged with state structures through the national interoperability platform ([source, 2026-05](https://id4africa.com/2026/files/T1-3-2-Tunisia-FINAL.pdf)).
+
+### Zimbabwe: 4 Operating
+
+The population register was updated on registered deaths and linked to the immigration border system in 2026, the minister said.
+
+- Minister Kazembe says the system updates automatically and in real time on death registration and when citizens reach voting age ([source, 2026-02](https://www.heraldonline.co.zw/registrar-general-to-get-voters-roll-custody/)).
+- The Herald reports ZPRS has been integrated with the Department of Immigration's fully operational Online Border Management System (OBMS), and that linking it to police is under way, per the minister ([source, 2026-07](https://www.heraldonline.co.zw/zims-digital-population-registry-sets-benchmark-for-africa/)).
+- The Herald reports that the Zimbabwe Population Registration System (ZPRS) is a centralised database storing citizens' demographic information, described by Minister Kazembe at a July 2026 registrars' meeting ([source, 2026-07](https://www.heraldonline.co.zw/zims-digital-population-registry-sets-benchmark-for-africa/)).
+- Biometric Update reports that Zimbabwe upgraded its national population registry in a reform begun around 2023 and concluded by mid-2025 ([source, 2025-07](https://www.biometricupdate.com/202507/zimbabwe-looks-forward-to-digital-id-rollout-after-population-registry-reform)).
 
 ### Burkina Faso: 3 Established
 

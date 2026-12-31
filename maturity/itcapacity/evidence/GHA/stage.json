@@ -11,7 +11,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "GHA-005;GHA-002;GHA-004",
-      "gaps": "Only one system, the Bank of Ghana's ECOMS, is named as built or run by government staff with no contractor named; question 4 needs three.",
+      "gaps": "No source found shows that half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are built, run or maintained by the government's own staff.",
       "note": "Fact 2026-11-28: the Bank of Ghana built ECOMS entirely in-house (November 2026), one named system; the GRA and NITA built CitizenApp, live from October 2024, and NITA runs the government cloud, so 4 holds.",
       "as_at": "2026-11-28"
     }

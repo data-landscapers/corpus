@@ -43,7 +43,7 @@ Asked in order. Each is answered with a date and a link.
 | 2 Under way | Yes to 1: a pilot, test or build, or a tool released with its outputs to come |
 | 3 In service | Yes to 2: a public body uses the tool in its sector's work and it gives outputs |
 | 4 Several sectors | Yes to 3: AI in service in two or more sectors, counted across sources |
-| 5 Results reported | Yes to 4: a measured result of a tool in service, and AI in service in three or more sectors |
+| 5 Mature | AI tools are in routine use in three or more of the African Union's four core sectors (agriculture, education, health, climate), with a figure for the use in each. *(R210)* |
 
 **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114; method §3.3)*. `study.json` holds this as three aspects: `use` (`inservice`, `underway`, `none`) for stage 1 and questions 1 and 2, `sectors` (`several`) for 3 and `results` (`reported`) for 4.
 

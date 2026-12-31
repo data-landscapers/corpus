@@ -10,4 +10,4 @@
 
 ***Also on file***. In September 2026 the minister [held a consultation on digital public services for persons with disabilities](<https://lenew.ma/inclusion-numerique-le-gouvernement-mise-sur-les-jeunes-les-femmes-et-les-personnes-en-situation-de-handicap/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that an audit or survey finds half or more of public websites or digital services accessible to persons with disabilities.

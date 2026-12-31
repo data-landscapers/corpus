@@ -10,4 +10,4 @@
 
 ***Also on file***. [Responsible Digital Finance Ecosystem (RDFE) pilot](<https://www.ktpress.rw/2025/12/new-survey-reveals-consumer-digital-fraud-risks-in-rwanda/>); [eKash](<https://african.business/2026/07/innov-africa-deals/rwanda-unifies-digital-payments-with-national-launch-of-ekash>).
 
-***Not found***. No source found since October 2023 reports a fine, sanction or complaint figures.
+***Not found***. No source found shows that official figures from the past three years show half or more of complaints about digital financial services resolved.

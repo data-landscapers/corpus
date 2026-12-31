@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "UGA-003;UGA-001",
-      "gaps": "No source found says patient records are linked through the national ID or a national health identifier.",
+      "gaps": "No source found shows that half or more of patients' records are linked across systems through the national ID or a national health identifier.",
       "note": "The ministry's repository links all laboratory information systems to the national data warehouse (UGA-003): three or more systems, 4. No identifier links patient records, so not 5.",
       "as_at": "2026-11-05"
     }

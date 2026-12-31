@@ -10,7 +10,7 @@
       "cap": "",
       "flags": "",
       "stage_sources": "ERI-002;ERI-003",
-      "gaps": "No source found shows statistics from three administrative sources, each published twice in the last three years.",
+      "gaps": "No source found shows that half or more of the administrative sources named in the national statistics strategy yield statistics published every year.",
       "note": "The basic education statistics of December 2024, from school censuses, call themselves the 26th annual report: one edition dated in a stated series counts as two. The health activity report is dated only to 2022, so 4.",
       "as_at": "2026-11-27"
     }

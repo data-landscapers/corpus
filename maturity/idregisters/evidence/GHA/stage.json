@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "registers",
-      "stage": "5",
+      "stage": "4",
       "register": "inservice",
       "several": "several",
       "matching": "reported",
       "cap": "",
       "flags": "",
       "stage_sources": "GHA-003;GHA-004;GHA-009",
-      "gaps": "The matching figures are the then Vice-President's own, for SSNIT and the National Service Scheme in 2024; no audited figure for the civil service payroll is held. No electoral or business register is found using the number.",
-      "note": "The payroll, the tax number and SSNIT use the Ghana Card (stage 4), and in September 2024 checks against it removed 29,000 ghost names at SSNIT and 44,000 at the National Service Scheme, a matching figure: stage 5.",
-      "as_at": "2026-11-08"
+      "gaps": "No source found shows that three or more of the five registers have each had half or more of their records checked against the ID.",
+      "note": "The payroll, the tax number and SSNIT use the Ghana Card (stage 4), and in September 2024 checks against it removed 29,000 ghost names at SSNIT and 44,000 at the National Service Scheme, a matching figure: stage 5. On the stage 5 standard (R210) this is 4: SIM test covered about 2.3m of nearly 40m; SSNIT 1.98m and NHIS 6m linked (2023) without totals.",
+      "as_at": "2026-12-31"
     }
   ]
 }

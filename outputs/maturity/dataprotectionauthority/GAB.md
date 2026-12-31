@@ -8,4 +8,4 @@
 
 ***Also on file***. [Loi sur la protection des données à caractère personnel](<https://union.sonapresse.com/fr/joel-dominique-ledaga-pour-echanger-directement-avec-meta-tiktok-ou-instagram-il-faut-une-reponse>), the country's own name for the law.
 
-***Not found***. The authority has published no count of its decisions, fines or complaints settled for a recent period.
+***Not found***. No source found shows that the authority has settled half or more of the complaints it received, for a quarter or more ending within the past two years.

@@ -10,4 +10,4 @@
 
 ***Also on file***. [ANPFI](<https://web.archive.org/web/20260729074730/https://www.aib.media/guiriko-lanpfi-et-wave-burkina-lancent-une-campagne-de-formation-au-profit-des-consommateurs-des-services-financiers/>); [Observatoire de la qualité des services financiers](<https://lefaso.net/spip.php?article148215>); [Faso Arzêka](<https://www.wearetech.africa/en/fils-uk/solutions/burkina-faso-launches-digital-payment-platform-to-streamline-government-services>); [Arzêka Money](<https://www.wearetech.africa/en/fils-uk/solutions/burkina-faso-launches-digital-payment-platform-to-streamline-government-services>).
 
-***Not found***. No source found reports a fine, a sanction or complaint figures for any year after 2022.
+***Not found***. No source found shows that official figures from the past three years show half or more of complaints about digital financial services resolved.

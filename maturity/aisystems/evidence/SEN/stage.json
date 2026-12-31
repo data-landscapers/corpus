@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "localai",
-      "stage": "5",
+      "stage": "4",
       "build": "inservice",
       "compute": "compute",
       "shared": "shared",
       "cap": "",
       "flags": "",
       "stage_sources": "SEN-008;SEN-007;SEN-009",
-      "gaps": "The Taouey supercomputer's GPU cell is often idled by power instability, and its named users worked on CPU resources.",
-      "note": "Taouey, with a GPU cell, is in service and has been free and open to all, with more than a hundred users and named university users. Its GPU cell runs part-time.",
-      "as_at": "2026-12-25"
+      "gaps": "No source found shows that half or more of the country's public universities or research institutes use its national AI computing, models or datasets.",
+      "note": "Taouey, with a GPU cell, is in service and has been free and open to all, with more than a hundred users and named university users. Its GPU cell runs part-time. On the stage 5 standard (R210) this is 4: Hundreds of users trained and use still moderate; no count of universities using it.",
+      "as_at": "2026-12-31"
     }
   ]
 }

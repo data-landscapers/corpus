@@ -8,4 +8,4 @@
 
 ***Also on file***. [Freedom of Information (General) Regulations 2021, SI 229 of 2021](<https://cipesa.org/wp-content/files/Zimbabwe_UPR_Review.pdf>); [Cyber and Data Protection Act](<https://cipesa.org/wp-content/files/Zimbabwe_UPR_Review.pdf>).
 
-***Not found***. No dated decision by the Commission or a court on a request under the Act has been found. No figures of requests from the Commission have been found.
+***Not found***. No source found gives four or more dated decisions under the law in the past three years, or an official count of requests or complaints decided.

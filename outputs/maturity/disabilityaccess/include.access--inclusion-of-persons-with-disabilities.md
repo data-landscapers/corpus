@@ -1,6 +1,6 @@
 # Inclusion of persons with disabilities: digital accessibility
 
-*As at 2026-11-10.*
+*As at 2026-11-01.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The AU Disability Protocol asks for public information in accessible formats and
 | 2 Under way | Yes to 1 |
 | 3 Rule in force | Yes to 2 |
 | 4 Delivered | Yes to 3 |
-| 5 Audited | Yes to 4 |
+| 5 Mature | An audit or survey finds half or more of public websites or digital services accessible to persons with disabilities. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 3 |
-| 4 Operating | 10 |
+| 5 Mature | 0 |
+| 4 Operating | 13 |
 | 3 Established | 5 |
 | 2 Nascent | 17 |
 | 1 Absent | 4 |
@@ -29,27 +29,6 @@ The AU Disability Protocol asks for public information in accessible formats and
 | No evidence | 11 |
 
 ## Countries
-
-### Morocco: 5 Mature
-
-Morocco's regulator required accessible election broadcasts in 2026, the Idarati portal was redesigned for accessibility, and a 2026 diagnostic audited public institutions.
-
-- A joint study by the Mediator institution, the ONDH and the Secretariat of State for Social Inclusion, presented in March 2026, found only 47.5% of public institutions offer inclusive digital solutions and 25% of administrations are inclusive overall ([source, 2026-03-31](https://fr.le360.ma/societe/personnes-en-situation-de-handicap-seules-25-des-administrations-marocaines-sont-inclusives-le_IH7JZFEDLJHUTK5V2MM3YSNIFY/)).
-
-### Nigeria: 5 Mature
-
-An audit of how accessible public digital services are was published in 2026.
-
-- An assessment presented to NITDA by researcher Tracy Onabis Agbamu found only 47% of about 30 government digital platforms met the accessibility threshold ([source, 2026-09-16](https://www.itweb.africa/article/nigerian-govt-platforms-fail-access-test/KA3Ww7dzPjkqrydZ)).
-- Research by the Centre for Inclusive Development, presented by Tracy Onabis Agbamu, assessed about 30 government digital platforms and found only 47 per cent met the required accessibility threshold ([source, 2026-09-16](https://techafricanews.com/2026/09/16/nitda-strengthens-digital-accessibility-persons-with-disabilities/)).
-
-### Rwanda: 5 Mature
-
-The education board broadcast accessible lessons in 2024, and a 2026 audit found barriers on government online services.
-
-- An accessibility audit commissioned by OIPPA of Irembo, the public-service recruitment portal and RRA e-Services, against WCAG 2.1, found barriers including incompatibility with assistive devices ([source, 2026](https://cipesa.org/2026/12/how-persons-with-disabilities-in-rwanda-are-claiming-their-place-in-a-digital-society/)).
-- GPE reports the Rwanda Basic Education Board's edutainment episodes (96 recorded by September 2024) carry sign language for deaf children and audio for blind children, broadcast on radio and TV and online ([source, 2024-09](https://www.globalpartnership.org/results/country-journeys/rwanda-education-goes-digital)).
-- The Rwanda Information Society Authority's Government of Rwanda Websites Guideline states that all government websites must meet or exceed WCAG 2.2, with semantic HTML and ARIA roles supporting assistive technologies, keyboard access and captions ([source, 2025](https://guidelines.risa.gov.rw/books/government-of-rwanda-websites-guideline/page/accessibility)).
 
 ### Cote d'Ivoire: 4 Operating
 
@@ -90,6 +69,27 @@ Mauritius's 2026 Digital Service Framework requires digital services to meet WCA
 
 - The AI Unit's government website offers built-in accessibility tools including read-aloud, text scaling from 80% to 200%, high contrast, a dyslexia-friendly font, keyboard navigation and a simple language mode ([source, 2026-05](https://aim.govmu.org/aim/accessibility)).
 - The ICT ministry's Digital Service Framework, first released in August 2026, says ministries must adhere to it and that all digital services must comply with WCAG 2.1 Level AA ([source, 2026-08](https://mitci.govmu.org/mitci/wp-content/uploads/2026/08/Digital-Service-Framework.pdf)).
+
+### Morocco: 4 Operating
+
+Morocco's regulator required accessible election broadcasts in 2026, the Idarati portal was redesigned for accessibility, and a 2026 diagnostic audited public institutions.
+
+- A joint study by the Mediator institution, the ONDH and the Secretariat of State for Social Inclusion, presented in March 2026, found only 47.5% of public institutions offer inclusive digital solutions and 25% of administrations are inclusive overall ([source, 2026-03-31](https://fr.le360.ma/societe/personnes-en-situation-de-handicap-seules-25-des-administrations-marocaines-sont-inclusives-le_IH7JZFEDLJHUTK5V2MM3YSNIFY/)).
+
+### Nigeria: 4 Operating
+
+An audit of how accessible public digital services are was published in 2026.
+
+- An assessment presented to NITDA by researcher Tracy Onabis Agbamu found only 47% of about 30 government digital platforms met the accessibility threshold ([source, 2026-09-16](https://www.itweb.africa/article/nigerian-govt-platforms-fail-access-test/KA3Ww7dzPjkqrydZ)).
+- Research by the Centre for Inclusive Development, presented by Tracy Onabis Agbamu, assessed about 30 government digital platforms and found only 47 per cent met the required accessibility threshold ([source, 2026-09-16](https://techafricanews.com/2026/09/16/nitda-strengthens-digital-accessibility-persons-with-disabilities/)).
+
+### Rwanda: 4 Operating
+
+The education board broadcast accessible lessons in 2024, and a 2026 audit found barriers on government online services.
+
+- An accessibility audit commissioned by OIPPA of Irembo, the public-service recruitment portal and RRA e-Services, against WCAG 2.1, found barriers including incompatibility with assistive devices ([source, 2026](https://cipesa.org/2026/12/how-persons-with-disabilities-in-rwanda-are-claiming-their-place-in-a-digital-society/)).
+- GPE reports the Rwanda Basic Education Board's edutainment episodes (96 recorded by September 2024) carry sign language for deaf children and audio for blind children, broadcast on radio and TV and online ([source, 2024-09](https://www.globalpartnership.org/results/country-journeys/rwanda-education-goes-digital)).
+- The Rwanda Information Society Authority's Government of Rwanda Websites Guideline states that all government websites must meet or exceed WCAG 2.2, with semantic HTML and ARIA roles supporting assistive technologies, keyboard access and captions ([source, 2025](https://guidelines.risa.gov.rw/books/government-of-rwanda-websites-guideline/page/accessibility)).
 
 ### South Africa: 4 Operating
 

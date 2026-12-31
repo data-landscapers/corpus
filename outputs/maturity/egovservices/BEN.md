@@ -10,4 +10,4 @@
 
 ***Also on file***. [plateforme e-services de la DGI](<https://beninwebtv.bj/benin-limpot-en-ligne-arrive-a-parakou-come-et-lokossa/>); [e-Foncier Benin](<https://lanation.bj/actualites/reforme-du-e-foncier-au-benin-plus-de-491-000-parcelles-enregistrees-dans-12-communes>); [e-services Bénin (e-services.impots.bj)](<https://www.digitalbusiness.africa/le-benin-permet-desormais-aux-contribuables-et-aux-particuliers-de-declarer-et-de-payer-leurs-impots-en-ligne/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of government services can be completed through one national portal, and its use is reported.

@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source found says FAEN or another public fund has financed labelled startups, with investments named.
+***Not found***. No source found shows that half or more of the startups labelled or registered under the act or strategy have received its finance or tax measures.

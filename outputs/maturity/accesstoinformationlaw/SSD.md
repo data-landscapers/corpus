@@ -8,4 +8,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source found since October 2023 gives a decision, order or penalty under the Act. None gives figures of requests or complaints.
+***Not found***. No source found gives four or more dated decisions under the law in the past three years, or an official count of requests or complaints decided.

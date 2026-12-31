@@ -8,4 +8,4 @@
 
 ***Also on file***. [Starlink](<https://www.tiatanindrazana.mg/actualites/fifandraisan-davitra-sy-ny-nomerika-67990.php>); [Starlink Direct-to-Cell (SCS)](<https://spaceinafrica.com/2026/05/19/madagascar-set-to-launch-starlink-direct-to-cell-services/>); [Starlink Direct-to-Cell](<https://www.telecomreviewafrica.com/articles/features/29151-the-rise-of-non-terrestrial-networks-integrating-leo-satellites-into-core-telecom-strategy/>); [Starlink Direct to Cell](<https://www.telecomreviewafrica.com/articles/general-news/28982-madagascar-conducts-first-direct-to-cell-satellite-trial-advancing-digital-inclusion/>).
 
-***Not found***. No source found gives a subscriber count for satellite broadband published by the regulator in the last three years.
+***Not found***. No source found shows that the regulator's figures show satellite broadband subscribers in half or more of the country's regions or provinces.

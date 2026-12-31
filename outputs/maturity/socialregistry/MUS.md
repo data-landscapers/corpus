@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source found since October 2023 links the register to the national ID.
+***Not found***. No source found shows that the registry holds half or more of the households living in poverty, and is linked to the national ID.

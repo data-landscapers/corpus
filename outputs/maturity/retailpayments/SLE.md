@@ -10,4 +10,4 @@
 
 ***Also on file***. [Flot](<https://owlpress-sl.com/fintech-firm-open-hub-launches-flot-platform-boost-digital-payments-sierra-leone/>); [Instant Payment Switch](<https://sierraloaded.sl/business/afrimoney-prepaid-visa-card-launched-sierra-leone/>); [Orange Money Mastercard](<https://techafricanews.com/2026/03/31/orange-money-launches-mastercard-in-sierra-leone-with-zenith-bank-and-mastercard-partnership/>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows half or more of the banks and wallet providers connected to one switch, or half or more of adults, wallets or digital payments using it.

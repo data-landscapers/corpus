@@ -8,4 +8,4 @@
 
 ***Also on file***. [Equinix King Air Industria, Cape Town](<https://www.dailymaverick.co.za/article/2026-10-12-data-centres/>). [Vexa Coega SEZ hyperscale AI/cloud campus](<https://www.theherald.co.za/news/2026-08-29-power-play-as-company-eyes-ai-data-hub-at-coega/>). [Equinix Cape Town data centre](<https://www.sundaytimes.timeslive.co.za/news/2026-07-22-south-africas-data-centre-gold-rush-risks-resource-crunch/>). [Equinix King Air Industria data centres, Cape Town](<https://www.moneyweb.co.za/news/ai/giant-data-centres-get-the-first-green-light-from-cape-town-tribunal/>). [Visa data centre, South Africa](<https://www.ifc.org/en/insights-reports/2026/risks-and-opportunities-in-data-center-and-ai-investment-in-ems>). [Visa Johannesburg data centre](<https://www.itweb.co.za/article/visa-makes-sa-gateway-for-its-first-africa-data-centre/wbrpOqg2ZN6MDLZn>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that 30 per cent or more of the country's internet content or traffic is served from data centres in the country.

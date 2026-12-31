@@ -12,4 +12,4 @@
 
 ***Also on file***. [Information Commission Seychelles](<https://www.nationalassembly.sc/publications/reports/information-commission-seychelles-annual-report-2025>); [Data Protection Act, 2023](<https://www.infocom.sc/data-protection/>).
 
-***Not found***. No ruling of the authority against a named organisation in the last three years has been found.
+***Not found***. No source found shows that half or more of the organisations the law requires to register or notify have done so, on the authority's own count.

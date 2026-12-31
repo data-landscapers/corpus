@@ -9,10 +9,10 @@
       "used": "source",
       "cap": "",
       "flags": "",
-      "stage_sources": "BEN-006;BEN-012",
+      "stage_sources": "BEN-020;BEN-030;BEN-010;BEN-005;BEN-012",
       "gaps": "",
-      "note": "Stage 5: the RNPP holds 13.8 million people, takes births and deaths, and feeds 19 public services. Every question of the ladder is met inside the window.",
-      "as_at": "2026-11-12"
+      "note": "Stage 5 standard (R210): ANIP, the state agency, puts 13.41 million people, 98% of projected population, in the register; the electoral list is extracted from it, and identity cards and passports draw on it. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

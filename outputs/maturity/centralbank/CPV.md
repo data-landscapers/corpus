@@ -10,4 +10,4 @@
 
 ***Also on file***. [SPEED](<https://vozdoarchipelago.cv/noticias/bcv-anuncia-spid-o-novo-sistema-de-transferencias-instantaneas/>); [SGDL](<https://www.bcv.cv/SiteCollectionDocuments/2025/Relat%C3%B3rio%20de%20Sistema%20de%20Pagamentos%202024.pdf>); [SICIL](<https://www.bcv.cv/SiteCollectionDocuments/2025/Relat%C3%B3rio%20de%20Sistema%20de%20Pagamentos%202024.pdf>); [Vinti4](<https://www.bcv.cv/SiteCollectionDocuments/2025/Relat%C3%B3rio%20de%20Sistema%20de%20Pagamentos%202024.pdf>); [STII](<https://www.bcv.cv/SiteCollectionDocuments/2025/Relat%C3%B3rio%20de%20Sistema%20de%20Pagamentos%202024.pdf>); [SIGMA](<https://www.bcv.cv/pt/SistemadePagamentos/Paginas/SistemadePagamentos.aspx>).
 
-***Not found***. No source found since October 2023 says the country takes part in PAPSS or a regional payment system.
+***Not found***. No source found shows that half or more of the licensed payment providers that are not banks connect to the national payment system on the same terms as banks.

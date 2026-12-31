@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "use",
-      "stage": "5",
+      "stage": "4",
       "use": "inservice",
       "sectors": "several",
       "usage": "reported",
       "cap": "",
       "flags": "",
       "stage_sources": "ZAF-006;ZAF-005;ZAF-011",
-      "gaps": "",
-      "note": "Banks, insurers, mobile operators, SASSA and the justice cluster check people against the National Population Register, the justice cluster alone over 180,000 transactions a day (July 2025). Every rung is shown.",
-      "as_at": "2026-11-08"
+      "gaps": "No source found shows that half or more of the ministries, or of the banks, check people against the national ID, and the checks are counted.",
+      "note": "Banks, insurers, mobile operators, SASSA and the justice cluster check people against the National Population Register, the justice cluster alone over 180,000 transactions a day (July 2025). Every rung is shown. On the stage 5 standard (R210) this is 4: Checks are counted (justice cluster 180,000 a day) and banks verify, but no count of banks or ministries connected; seven banks signed new master agreements.",
+      "as_at": "2026-12-31"
     }
   ]
 }

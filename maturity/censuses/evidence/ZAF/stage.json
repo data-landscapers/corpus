@@ -9,10 +9,10 @@
       "survey": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZAF-002;ZAF-004",
+      "stage_sources": "ZAF-003;ZAF-004;ZAF-002;ZAF-008",
       "gaps": "",
-      "note": "Counted from the four questions by study-ladder-censuses.py.",
-      "as_at": "2026-10-25"
+      "note": "Stage 5 standard (R210): 2022 census results October 2023; Quarterly Labour Force Survey published through November 2026. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

@@ -1,16 +1,17 @@
 {
- "iso3": "MUS",
- "cells": [
-  {
-   "sub_indicator": "standards",
-   "stage": "5",
-   "standing": "published",
-   "certification": "public-body",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "MUS-004;MUS-002",
-   "gaps": "All four questions are answered.",
-   "note": "Counted from the four questions by study-ladder-qualitystandards.py."
-  }
- ]
+  "iso3": "MUS",
+  "cells": [
+    {
+      "sub_indicator": "standards",
+      "stage": "4",
+      "standing": "published",
+      "certification": "public-body",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "MUS-004;MUS-002",
+      "gaps": "No source found shows that half or more of ministries, or of the state bodies holding national registers, are certified against such a standard.",
+      "note": "Counted from the four questions by study-ladder-qualitystandards.py. On the stage 5 standard (R210) this is 4: ISO 27001 holders are units (CERT-Mu, CISD, Police IT, Passport and Immigration, MRA server room, National Sanctions Secretariat), far short of half of ministries. Held.",
+      "as_at": "2026-12-31"
+    }
+  ]
 }

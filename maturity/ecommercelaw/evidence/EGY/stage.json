@@ -1,16 +1,17 @@
 {
- "iso3": "EGY",
- "cells": [
-  {
-   "sub_indicator": "law",
-   "stage": "4",
-   "standing": "in-force",
-   "reach": "rules",
-   "cap": "",
-   "flags": "",
-   "stage_sources": "EGY-003;EGY-005;EGY-001",
-   "gaps": "No source found dates an accreditation, licence, registration or penalty under the law in the last three years.",
-   "note": "Counted from the four questions by study-ladder-ecommercelaw.py."
-  }
- ]
+  "iso3": "EGY",
+  "cells": [
+    {
+      "sub_indicator": "law",
+      "stage": "5",
+      "standing": "in-force",
+      "reach": "rules",
+      "cap": "",
+      "flags": "",
+      "stage_sources": "EGY-015;EGY-016",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): ITIDA's 2026 list and the ministry's March 2025 notice each name four e-signature providers licensed under Law 15/2004; licence dates are not given. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
+    }
+  ]
 }

@@ -12,4 +12,4 @@
 
 ***Also on file***. [Regime Jurídico Geral de Protecção de Dados](<https://expressodasilhas.cv/pais/2025/02/02/a-ia-ou-o-big-data-nao-podem-por-em-causa-os-direitos-das-pessoas/95448>). [Comissão Nacional de Protecção de Dados (CNPD)](<https://www.dlapiperdataprotection.com/?c=CV&t=law>). [Lei de Proteção de Dados (2001/2021)](<https://expressodasilhas.cv/opiniao/2025/04/07/revolucao-tecnologica/96431>).
 
-***Not found***. No ruling of the authority against a named organisation in the last three years has been found.
+***Not found***. No source found shows that half or more of the organisations the law requires to register or notify have done so, on the authority's own count.

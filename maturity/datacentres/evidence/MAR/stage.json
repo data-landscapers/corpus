@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "datacentre",
-      "stage": "5",
+      "stage": "4",
       "centre": "two",
       "cloud": "region",
       "cap": "",
       "flags": "",
       "stage_sources": "MAR-025;MAR-005;MAR-029",
-      "gaps": "",
-      "note": "Counted from the four questions by study-ladder-datacentres.py.",
-      "as_at": "2026-10-17"
+      "gaps": "No source found shows that 30 per cent or more of the country's internet content or traffic is served from data centres in the country.",
+      "note": "Counted from the four questions by study-ladder-datacentres.py. On the stage 5 standard (R210) this is 4: Internet Society Pulse: 20% of top 1000 sites served from in-country server or cache (24% on the French page); read from search result.",
+      "as_at": "2026-12-31"
     }
   ]
 }

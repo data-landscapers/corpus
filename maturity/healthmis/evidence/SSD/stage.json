@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "hmis",
-      "stage": "5",
+      "stage": "4",
       "system": "inservice",
       "linked": "linked",
       "completeness": "published",
       "cap": "",
       "flags": "",
       "stage_sources": "SSD-005",
-      "gaps": "",
-      "note": "DHIS2 is the national system across states and counties, interoperable with the mSupply eLMIS, and the 2025 maturity assessment published completeness of 62%.",
-      "as_at": "2026-11-05"
+      "gaps": "No source found shows that the national system receives 90 per cent or more of the reports due from health facilities.",
+      "note": "DHIS2 is the national system across states and counties, interoperable with the mSupply eLMIS, and the 2025 maturity assessment published completeness of 62%. On the stage 5 standard (R210) this is 4: Mean of ANC, delivery and immunization reporting; WHO 2025 audit found 44.3%; threshold 90%.",
+      "as_at": "2026-12-31"
     }
   ]
 }

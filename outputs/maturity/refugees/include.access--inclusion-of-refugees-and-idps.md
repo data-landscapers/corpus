@@ -1,6 +1,6 @@
 # Inclusion of refugees and IDPs: refugees and displaced people
 
-*As at 2026-12-14.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The Kampala Convention asks for registers and documents for internally displaced
 | 2 Under way | Yes to 1 |
 | 3 Registered | Yes to 2 |
 | 4 Digital access | Yes to 3 |
-| 5 Counted | Yes to 4 |
+| 5 Mature | Half or more of the adult refugees or displaced people have a registered SIM, a mobile money or bank account, or a national digital ID. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 9 |
-| 4 Operating | 13 |
+| 5 Mature | 3 |
+| 4 Operating | 19 |
 | 3 Established | 23 |
 | 2 Nascent | 3 |
 | 1 Absent | 5 |
@@ -32,76 +32,28 @@ The Kampala Convention asks for registers and documents for internally displaced
 
 ### Burkina Faso: 5 Mature
 
-UNHCR counts 40% of refugees and 67% of displaced people with a bank or mobile money account in 2024.
+UNHCR counts 72% of displaced people as financially included and 50% of refugees with a bank or mobile money account in 2025.
 
-- UNHCR's Annual Results Report 2024 says 40,411 refugees and asylum-seekers were registered in Burkina Faso at December 2024 (38,884 at December 2023), a registration rate of 94% ([source, 2024-12](https://www.unhcr.org/sites/default/files/2025-06/burkina_faso_arr_2024.pdf)).
-- UNHCR says Burkina Faso's legal and policy framework supports refugees' financial inclusion, with refugee identity cards officially recognised by financial service providers for opening bank accounts and registering for mobile money services ([source, 2024](https://www.unhcr.org/sites/default/files/2025-06/burkina_faso_arr_2024.pdf)).
-- UNHCR, citing the 2024 refugee monitoring survey, says only 40% of refugees had access to a bank account or mobile money service in 2024, down 27% on 2023; its indicator table gives 57.68% for refugees and asylum-seekers ([source, 2024](https://www.unhcr.org/sites/default/files/2025-06/burkina_faso_arr_2024.pdf)).
-
-### Cameroon: 5 Mature
-
-UNHCR counts 32.35% of refugees with a bank or mobile money account in 2024; government refugee cards reach only some of them.
-
-- UNHCR's results report says 97% (426,537) of refugees and asylum-seekers in Cameroon were registered on an individual basis in 2024, and that UNHCR identified and registered 15,999 people that year ([source, 2024](https://www.unhcr.org/sites/default/files/2025-06/cameroon_mco_arr_2024.pdf)).
-- UNHCR's results report says the government biometric refugee cards issued in Cameroon in 2024 gave refugees access to banking and telecommunications services ([source, 2024](https://www.unhcr.org/sites/default/files/2025-06/cameroon_mco_arr_2024.pdf)).
-- UNHCR's indicator 13.1 puts the share of refugees and asylum-seekers in Cameroon with an account at a bank or other financial institution or a mobile-money provider at 32.35% in 2024, down from 59.04% at baseline ([source, 2024](https://www.unhcr.org/sites/default/files/2025-06/cameroon_mco_arr_2024.pdf)).
-
-### Djibouti: 5 Mature
-
-Refugees were registered and issued documents in 2025, and 158 refugee teachers opened bank accounts in 2024; a wider count is not known.
-
-- UNHCR, with ONARS, registered 24 new-arrival households (29 people) in the period reviewed and issued 199 certificates and 14 identity cards in the Holl-Holl camps and Djibouti-ville ([source, 2025-03-06](https://reliefweb.int/attachments/01518b42-d753-4211-95f6-39df80609195/Operational%20Update_06%2003%202025.pdf)).
-- UNHCR reports MENFOP helped 158 refugee teachers in Ali Addeh and Holl-Holl open bank accounts at East Africa Bank ([source, 2024-03](https://reliefweb.int/attachments/cdde8002-a416-4ea1-a6f9-05412c05d89c/HCR%20Djibouti_Operational%20Update_Mars%202024%20.pdf)).
-- UNHCR reports 158 refugee teachers were helped to open East Africa Bank accounts ([source, 2024-03](https://reliefweb.int/attachments/cdde8002-a416-4ea1-a6f9-05412c05d89c/HCR%20Djibouti_Operational%20Update_Mars%202024%20.pdf)).
-
-### Ethiopia: 5 Mature
-
-The number of refugees or displaced people using digital services was published in 2026.
-
-- The World Bank ISR reports 191,335 refugees had received a Fayda ID by 23 March 2026, up from 120,765 at 30 September 2025 ([source, 2026-03-23](https://documents1.worldbank.org/curated/en/099051826154014658/pdf/P179040-a6dcbb64-0dbc-48cc-9c1d-eecfc41d1d44.pdf)).
-- The World Bank ISR reports refugees holding Fayda IDs, 191,335 by 23 March 2026 ([source, 2026-03-23](https://documents1.worldbank.org/curated/en/099051826154014658/pdf/P179040-a6dcbb64-0dbc-48cc-9c1d-eecfc41d1d44.pdf)).
-- The World Bank ISR gives 191,335 refugees with a Fayda ID at 23 March 2026 ([source, 2026-03-23](https://documents1.worldbank.org/curated/en/099051826154014658/pdf/P179040-a6dcbb64-0dbc-48cc-9c1d-eecfc41d1d44.pdf)).
-
-### Mauritania: 5 Mature
-
-The number of refugees or displaced people using digital services was published in 2023.
-
-- UNHCR states around 185,000 refugees were registered in the national population registry by December 2025 ([source, 2025-12](https://reliefweb.int/attachments/a6553726-0803-553f-8c28-d41f409e0d65/UNHCR%20Mauritania_Hodh%20Chargui%20Factsheet%20-%20January%202026%20%281%29.pdf)).
-- UNHCR states refugees in the camp have access to financial products including bank accounts ([source, 2023](https://reliefweb.int/attachments/f7061047-915e-4e87-a705-a8682c49a725/Mauritania%20Factsheet%20-%20March%202024%20%281%29.pdf)).
-- UNHCR states the number of refugees in the camp with access to financial products, including bank accounts, rose from 2,400 in 2022 to 5,600 in 2023 ([source, 2023](https://reliefweb.int/attachments/f7061047-915e-4e87-a705-a8682c49a725/Mauritania%20Factsheet%20-%20March%202024%20%281%29.pdf)).
-
-### Nigeria: 5 Mature
-
-The number of refugees or displaced people using digital services was published in 2026.
-
-- NIMC's director-general says over 206,000 refugees and internally displaced persons have been enrolled into the national identity database ([source, 2026-05-15](https://www.vanguardngr.com/2026/05/nimc-enrolls-206000-refugees-idps-32000-inmates/)).
-- NIMC's director-general says refugees and internally displaced persons have been enrolled into the national identity database so that no one is left behind ([source, 2026-05-15](https://www.vanguardngr.com/2026/05/nimc-enrolls-206000-refugees-idps-32000-inmates/)).
-- NIMC's director-general puts refugees and internally displaced persons enrolled in the national identity database at over 206,000 ([source, 2026-05-15](https://www.vanguardngr.com/2026/05/nimc-enrolls-206000-refugees-idps-32000-inmates/)).
+- UNHCR's Annual Results Report 2025 for Burkina Faso says financial inclusion among internally displaced people improved significantly to 72 per cent in 2025, below target ([source, 2025](https://www.unhcr.org/sites/default/files/2026-06/unhcr-annual-results-report-2025-burkina-faso.pdf)).
+- UNHCR's Annual Results Report 2025 gives 50.31 per cent of refugees and asylum-seekers in Burkina Faso with an account at a bank or other financial institution or with a mobile money provider in 2025, against 57.68 per cent at baseline ([source, 2025](https://www.unhcr.org/sites/default/files/2026-06/unhcr-annual-results-report-2025-burkina-faso.pdf)).
+- UNHCR says 67% of internally displaced people in Burkina Faso reported owning a bank account in 2024, a slight increase on 2023 ([source, 2024](https://www.unhcr.org/sites/default/files/2025-06/burkina_faso_arr_2024.pdf)).
 
 ### Rwanda: 5 Mature
 
 In 2024, 76% of adult refugees held a registered mobile money account, and refugees may enrol in the digital ID.
 
-- MINEMA, citing the Government's GRF pledge updates, says 93% of eligible refugees in Rwanda have been issued refugee identity cards and 99% of refugees born in Rwanda have had their births registered, with nearly 140,000 refugees hosted ([source, 2026-06-30](https://www.minema.gov.rw/news-detail/rwanda-reaffirms-commitment-to-refugee-inclusion-and-durable-solutions-during-grf-progress-review-meeting)).
-- NIDA says the national digital ID registration exercise covers refugees, with camp refugees registering at camp level and urban refugees at sector or cell offices, on presenting a refugee ID or proof of registration ([source, 2026-02-07](https://www.newtimes.co.rw/article/33156/news/technology/digital-id-nearly-15m-enrolled-registration-reaches-kigali)).
 - The FinScope 2024 refugees report, presented by Access to Finance Rwanda, says 76 percent of adult refugees own registered mobile money accounts and 37 percent use bank accounts ([source, 2025-06-20](https://afr.rw/new-report-99-percent-refugees-in-rwanda-are-financially-included/)).
+- UNHCR's Annual Results Report 2025 gives 52 per cent of refugees and asylum-seekers in Rwanda with an account at a bank or other financial institution or with a mobile money provider in 2025, against a 99 per cent baseline; its narrative says 50 per cent held accounts with formal financial institutions, consistent with 2024 ([source, 2025](https://www.unhcr.org/sites/default/files/2026-06/unhcr-annual-results-report-2025-rwanda.pdf)).
+- Biometric Update, citing SOS Media Burundi, says refugees who have received their ID cards have been able to open bank accounts and buy SIM cards ([source, 2026-06](https://www.biometricupdate.com/202606/rwandas-digital-id-rollout-expands-access-for-refugees)).
 
-### Somalia: 5 Mature
+### Uganda: 5 Mature
 
-The number of refugees or displaced people using digital services was published in 2026.
+UNHCR's 2024 survey estimates that 61.5% of refugees had an account or used mobile money; refugees cannot get the national ID.
 
-- NIRA launched a National ID Registration Initiative for IDPs so they can obtain the National Identity Card, funded by Switzerland and implemented with the Norwegian Refugee Council ([source, 2026-06-25](https://nira.gov.so/news/nira-launches-national-id-registration-initiative-for-internally-displaced-persons-in-somalia)).
-- UNDP says the Baidoa pilot registered 38,026 IDPs with biometric technology, against a target of 25,000, and they obtained the national ID ([source, 2026-01-13](https://undpsom.medium.com/baidoas-fast-tracked-cost-effective-and-scalable-legal-id-model-for-idps-0dbb909900eb)).
-- UNDP says IDPs in Baidoa could enrol in the national ID free of charge, the $5 registration fee being waived ([source, 2026-01-13](https://undpsom.medium.com/baidoas-fast-tracked-cost-effective-and-scalable-legal-id-model-for-idps-0dbb909900eb)).
-- UNDP says 38,026 IDPs were enrolled in the national ID in Baidoa, of over 500,000 IDPs there ([source, 2026-01-13](https://undpsom.medium.com/baidoas-fast-tracked-cost-effective-and-scalable-legal-id-model-for-idps-0dbb909900eb)).
-
-### Zambia: 5 Mature
-
-In 2023, 58% of displaced people had mobile money accounts and 3.3% bank accounts; refugees may open both.
-
-- UNHCR's Zambia results report says 11,798 individuals were newly registered and documented in 2024, bringing displaced people hosted to 106,770, and that 1,361 alien cards and 175 convention travel documents were processed or issued ([source, 2024](https://www.unhcr.org/sites/default/files/2025-06/Zambia%20ARR%202024.pdf)).
-- UNHCR's report says refugees in Zambia have the ability to open bank accounts and hold SIM cards with mobile money accounts ([source, 2024](https://www.unhcr.org/sites/default/files/2025-06/Zambia%20ARR%202024.pdf)).
-- The Bank of Zambia survey report, citing NFIS II, says that as of 2023 only 3.3 percent of forcibly displaced people in Zambia had bank accounts and 58 percent had mobile money accounts ([source, 2023](https://www.boz.zm/sites/default/files/2026-03/Survey_Report_on_Access_to_Finance_by_Forcibly_Displaced_People_2024.pdf)).
+- UNHCR's Results Monitoring Survey 2024 puts the share of refugees and asylum-seekers in Uganda with an account at a bank or other financial institution or who used a mobile money service in the past 12 months at 61.5 per cent (survey estimate, 1,363 households unweighted), about the same as host communities at 61.6 per cent ([source, 2024](https://reliefweb.int/attachments/67607995-5769-5342-93b5-d37f91ba2009/Results%20Monitoring%20Surveys%202024%20Uganda%20-%20Final.pdf)).
+- ConnectRefugee reports a Uganda Communications Commission notice giving a six-month extension to SIM cards registered with Refugee Identification Documents or Attestation Letters issued by the Office of the Prime Minister, which MTN and Airtel must not cut for document expiry alone ([source, 2026-09-01](https://connectrefugee.kreativecampus.org/ucc-extends-refugee-sim-card-validity/)).
+- An op-ed by the head of the Association of Refugees with Disability says a refugee identity card is recognised in Uganda when opening a bank account or registering a SIM card ([source, 2026-12-10](https://ubc.go.ug/2026/12/10/uganda-must-open-economic-empowerment-programmes-to-refugees-with-disabilities/)).
+- U-Learn Uganda's Cash Deep Dive, a survey of refugees and hosts in 12 districts, found 75 per cent of male and 59 per cent of female refugees owned a mobile money account, and 17 per cent of refugees had a bank account ([source, 2021-11](https://ulearn-uganda.org/wp-content/uploads/2022/01/Cash-Deep-Dive_V8_Final-Feb-22.pdf)).
 
 ### Botswana: 4 Operating
 
@@ -116,6 +68,14 @@ Refugees received documents in 2026 and re-registered SIM cards in 2025; how man
 
 - ONPRA and UNHCR Burundi announced completion of level-2 biometric registration of 54,343 Congolese refugees at the Busuma site ([source, 2026-07-06](https://data.unhcr.org/en/documents/details/123171)).
 - Connecting Africa reports Burundi's mandatory SIM and eSIM registration, begun in mid-June 2026, requires identification documents from nationals, foreigners, tourists, refugees and asylum seekers alike, each presenting papers at a registration point ([source, 2026-06](https://www.connectingafrica.com/regulation/burundi-sim-registration-process-faces-challenges-scams-persist)).
+
+### Cameroon: 4 Operating
+
+UNHCR counts 32.35% of refugees with a bank or mobile money account in 2024; government refugee cards reach only some of them.
+
+- UNHCR's results report says 97% (426,537) of refugees and asylum-seekers in Cameroon were registered on an individual basis in 2024, and that UNHCR identified and registered 15,999 people that year ([source, 2024](https://www.unhcr.org/sites/default/files/2025-06/cameroon_mco_arr_2024.pdf)).
+- UNHCR's results report says the government biometric refugee cards issued in Cameroon in 2024 gave refugees access to banking and telecommunications services ([source, 2024](https://www.unhcr.org/sites/default/files/2025-06/cameroon_mco_arr_2024.pdf)).
+- UNHCR's indicator 13.1 puts the share of refugees and asylum-seekers in Cameroon with an account at a bank or other financial institution or a mobile-money provider at 32.35% in 2024, down from 59.04% at baseline ([source, 2024](https://www.unhcr.org/sites/default/files/2025-06/cameroon_mco_arr_2024.pdf)).
 
 ### Chad: 4 Operating
 
@@ -133,11 +93,27 @@ Refugees were enrolled for national identification numbers from December 2024; h
 - Semlex states that 1,885 refugees were involved in ONECI's biometric enrolment operation, run from December 2024, and will receive biometric refugee cards ([source, 2025-01](https://www.semlex.com/en/2025/02/25/mise-en-production-des-cartes-de-refugie/)).
 - Semlex states that ONECI's enrolment of refugees assigns them a National Identification Number and registers them in the National Register of Physical Persons ([source, 2025-01](https://www.semlex.com/en/2025/02/25/mise-en-production-des-cartes-de-refugie/)).
 
+### Djibouti: 4 Operating
+
+Refugees were registered and issued documents in 2025, and 158 refugee teachers opened bank accounts in 2024; a wider count is not known.
+
+- UNHCR, with ONARS, registered 24 new-arrival households (29 people) in the period reviewed and issued 199 certificates and 14 identity cards in the Holl-Holl camps and Djibouti-ville ([source, 2025-03-06](https://reliefweb.int/attachments/01518b42-d753-4211-95f6-39df80609195/Operational%20Update_06%2003%202025.pdf)).
+- UNHCR reports MENFOP helped 158 refugee teachers in Ali Addeh and Holl-Holl open bank accounts at East Africa Bank ([source, 2024-03](https://reliefweb.int/attachments/cdde8002-a416-4ea1-a6f9-05412c05d89c/HCR%20Djibouti_Operational%20Update_Mars%202024%20.pdf)).
+- UNHCR reports 158 refugee teachers were helped to open East Africa Bank accounts ([source, 2024-03](https://reliefweb.int/attachments/cdde8002-a416-4ea1-a6f9-05412c05d89c/HCR%20Djibouti_Operational%20Update_Mars%202024%20.pdf)).
+
 ### Eswatini: 4 Operating
 
 Refugees or displaced people could use SIM cards, mobile money or digital ID in 2026; how many do is not counted.
 
 - The Ministry of Home Affairs says refugee status permits let holders obtain personal identification numbers, national identity cards and access to government and financial services ([source, 2026-06](https://times.co.sz/40500/news/eswatini-issues-77-refugees-passports-for-global-travel/)).
+
+### Ethiopia: 4 Operating
+
+By March 2026, 191,335 refugees had received Ethiopia's national digital ID; the share of adult refugees this covers has not been found.
+
+- The World Bank ISR reports 191,335 refugees had received a Fayda ID by 23 March 2026, up from 120,765 at 30 September 2025 ([source, 2026-03-23](https://documents1.worldbank.org/curated/en/099051826154014658/pdf/P179040-a6dcbb64-0dbc-48cc-9c1d-eecfc41d1d44.pdf)).
+- The World Bank ISR reports refugees holding Fayda IDs, 191,335 by 23 March 2026 ([source, 2026-03-23](https://documents1.worldbank.org/curated/en/099051826154014658/pdf/P179040-a6dcbb64-0dbc-48cc-9c1d-eecfc41d1d44.pdf)).
+- The World Bank ISR gives 191,335 refugees with a Fayda ID at 23 March 2026 ([source, 2026-03-23](https://documents1.worldbank.org/curated/en/099051826154014658/pdf/P179040-a6dcbb64-0dbc-48cc-9c1d-eecfc41d1d44.pdf)).
 
 ### Ghana: 4 Operating
 
@@ -154,6 +130,14 @@ Over 650,000 refugees held identity cards in 2024 and may register SIMs since 20
 - The Commissioner of Refugee Affairs said 12,750 refugee identity cards lay uncollected at centres including Dadaab (6,099) and Kakuma and Kalobeyei (2,302), among over 650,000 registered refugees and asylum-seekers, reports The Eastleigh Voice ([source, 2024-02-16](https://eastleighvoice.co.ke/news/18991/refugees-given-30-days-to-collect-unclaimed-id-cards)).
 - GSMA reports that on 30 May 2025 the Kenyan government enacted Legal Notice No. 90, formally recognising Refugee Identity Cards for SIM card registration for the first time, opening mobile connectivity and financial services to refugees ([source, 2025-05-30](https://www.gsma.com/solutions-and-impact/connectivity-for-good/mobile-for-development/gsma_resources/connecting-refugees-in-kenya-overcoming-policy-barriers-to-accessing-digital-services/)).
 
+### Mauritania: 4 Operating
+
+The number of refugees or displaced people using digital services was published in 2023.
+
+- UNHCR states around 185,000 refugees were registered in the national population registry by December 2025 ([source, 2025-12](https://reliefweb.int/attachments/a6553726-0803-553f-8c28-d41f409e0d65/UNHCR%20Mauritania_Hodh%20Chargui%20Factsheet%20-%20January%202026%20%281%29.pdf)).
+- UNHCR states refugees in the camp have access to financial products including bank accounts ([source, 2023](https://reliefweb.int/attachments/f7061047-915e-4e87-a705-a8682c49a725/Mauritania%20Factsheet%20-%20March%202024%20%281%29.pdf)).
+- UNHCR states the number of refugees in the camp with access to financial products, including bank accounts, rose from 2,400 in 2022 to 5,600 in 2023 ([source, 2023](https://reliefweb.int/attachments/f7061047-915e-4e87-a705-a8682c49a725/Mauritania%20Factsheet%20-%20March%202024%20%281%29.pdf)).
+
 ### Mozambique: 4 Operating
 
 Displaced people were registered in 2025, and the M-PESA terms of 2024 let refugees open a mobile money account on their identity card.
@@ -167,6 +151,23 @@ Refugees at Osire camp could register for mobile money in 2025; how many hold ac
 
 - UNHCR's External Relations Officer says the registration process for mobile money was open to all refugees at Osire Refugee Camp, though eligibility for cash assistance was later restricted for lack of funding ([source, 2025-10-09](https://informante.web.na/?p=383523)).
 - FNB Namibia says its initiative at Osire Refugee Camp gives residents, home to about 5,000 refugees, access to bank accounts, with deposits and withdrawals through cardless transactions and e-wallet services via Cashplus agents ([source, 2025-09-09](https://www.firstrandnamibia.com.na/media/news-media/banking-the-unbanked-fnb-namibia-ushers-in-a-new-era-of-financial-inclusion-at-osire-refugee-camp.pdf)).
+
+### Nigeria: 4 Operating
+
+The number of refugees or displaced people using digital services was published in 2026.
+
+- NIMC's director-general says over 206,000 refugees and internally displaced persons have been enrolled into the national identity database ([source, 2026-05-15](https://www.vanguardngr.com/2026/05/nimc-enrolls-206000-refugees-idps-32000-inmates/)).
+- NIMC's director-general says refugees and internally displaced persons have been enrolled into the national identity database so that no one is left behind ([source, 2026-05-15](https://www.vanguardngr.com/2026/05/nimc-enrolls-206000-refugees-idps-32000-inmates/)).
+- NIMC's director-general puts refugees and internally displaced persons enrolled in the national identity database at over 206,000 ([source, 2026-05-15](https://www.vanguardngr.com/2026/05/nimc-enrolls-206000-refugees-idps-32000-inmates/)).
+
+### Somalia: 4 Operating
+
+The number of refugees or displaced people using digital services was published in 2026.
+
+- NIRA launched a National ID Registration Initiative for IDPs so they can obtain the National Identity Card, funded by Switzerland and implemented with the Norwegian Refugee Council ([source, 2026-06-25](https://nira.gov.so/news/nira-launches-national-id-registration-initiative-for-internally-displaced-persons-in-somalia)).
+- UNDP says the Baidoa pilot registered 38,026 IDPs with biometric technology, against a target of 25,000, and they obtained the national ID ([source, 2026-01-13](https://undpsom.medium.com/baidoas-fast-tracked-cost-effective-and-scalable-legal-id-model-for-idps-0dbb909900eb)).
+- UNDP says IDPs in Baidoa could enrol in the national ID free of charge, the $5 registration fee being waived ([source, 2026-01-13](https://undpsom.medium.com/baidoas-fast-tracked-cost-effective-and-scalable-legal-id-model-for-idps-0dbb909900eb)).
+- UNDP says 38,026 IDPs were enrolled in the national ID in Baidoa, of over 500,000 IDPs there ([source, 2026-01-13](https://undpsom.medium.com/baidoas-fast-tracked-cost-effective-and-scalable-legal-id-model-for-idps-0dbb909900eb)).
 
 ### South Sudan: 4 Operating
 
@@ -189,12 +190,13 @@ Refugee cards were accepted for bank services as of 2024; a source that year sai
 - CNAR states a decentralised operation from 22 May to 16 July 2025 produced and distributed 10,972 refugee identity cards in the Savanes region, produced by the DGDN ([source, 2025-07-16](https://cnar-togo.tg/2025/08/09/mission-de-delivrance-des-cartes-didentite-de-refugie-dans-la-region-des-savanes-un-pas-decisif-vers-linclusion-et-la-protection-des-burkinabe-refugies-au-togo/)).
 - ANID's e-ID Togo FAQ states that refugees and asylum-seekers residing in Togo are eligible to be enrolled in the e-ID and receive the unique identification number (NIU); the page gives no date, so the 2025-01-01 publication proxy is used ([source, 2025](https://anid.gouv.tg/faq/)).
 
-### Uganda: 4 Operating
+### Zambia: 4 Operating
 
-Refugees can register SIM cards on refugee documents as of 2026 but cannot get the national ID.
+In 2023, 58% of displaced people had mobile money accounts and 3.3% bank accounts; refugees may open both.
 
-- ConnectRefugee reports a Uganda Communications Commission notice giving a six-month extension to SIM cards registered with Refugee Identification Documents or Attestation Letters issued by the Office of the Prime Minister, which MTN and Airtel must not cut for document expiry alone ([source, 2026-09-01](https://connectrefugee.kreativecampus.org/ucc-extends-refugee-sim-card-validity/)).
-- An op-ed by the head of the Association of Refugees with Disability says a refugee identity card is recognised in Uganda when opening a bank account or registering a SIM card ([source, 2026-12-10](https://ubc.go.ug/2026/12/10/uganda-must-open-economic-empowerment-programmes-to-refugees-with-disabilities/)).
+- UNHCR's Zambia results report says 11,798 individuals were newly registered and documented in 2024, bringing displaced people hosted to 106,770, and that 1,361 alien cards and 175 convention travel documents were processed or issued ([source, 2024](https://www.unhcr.org/sites/default/files/2025-06/Zambia%20ARR%202024.pdf)).
+- UNHCR's report says refugees in Zambia have the ability to open bank accounts and hold SIM cards with mobile money accounts ([source, 2024](https://www.unhcr.org/sites/default/files/2025-06/Zambia%20ARR%202024.pdf)).
+- The Bank of Zambia survey report, citing NFIS II, says that as of 2023 only 3.3 percent of forcibly displaced people in Zambia had bank accounts and 58 percent had mobile money accounts ([source, 2023](https://www.boz.zm/sites/default/files/2026-03/Survey_Report_on_Access_to_Finance_by_Forcibly_Displaced_People_2024.pdf)).
 
 ### Algeria: 3 Established
 

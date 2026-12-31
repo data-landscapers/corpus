@@ -8,4 +8,4 @@
 
 ***Also on file***. [Estratégia nacional de desenvolvimento da estatística](<https://angop.ao/noticias/economia/ine-inicia-recolha-de-contribuicoes-para-nova-lei-estatistica/>); [Conselho Nacional de Estatística](<https://lex.ao/docs/presidente-da-republica/2026/decreto-presidencial-n-o-43-26-de-10-de-marco/>).
 
-***Not found***. No council meeting, statistical visa or penalty under the law has been found in the last three years. The board named in March 2026 is created by the 2026 statute, so it is not counted as an act under the law.
+***Not found***. No source found shows that the law has been used repeatedly in the past three years by acts that make no rule: four or more dated appointments, meetings, standards, survey approvals or penalties under it, or an official count.

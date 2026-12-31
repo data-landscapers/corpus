@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "hub",
-      "stage": "4",
+      "stage": "5",
       "hubs": "inservice",
       "cities": "several",
       "park": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZAF-012;ZAF-014",
-      "gaps": "No source found since October 2023 says a science or technology park is in service with tenants.",
-      "note": "Parent check 2026-11-15: Le Shift Lab's first cohort at Wits University's Tshimologong precinct in Johannesburg (ZAF-012) beside The Innovation Hub's incubator graduates in Tshwane (ZAF-014) is hubs with programmes in two cities, so 3 to 4; the eKasiLabs township hubs name no cohort (ZAF-015). The Innovation Hub's new building is under way and no source names a park's tenants, so not 5.",
-      "as_at": "2026-11-15"
+      "stage_sources": "ZAF-019;ZAF-014;ZAF-016",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): Twenty funded innovation centres offering incubation operate in five of nine provinces in 2025/26, and Gauteng's Innovation Hub makes six (nine is my denominator). The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

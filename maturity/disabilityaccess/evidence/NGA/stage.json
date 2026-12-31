@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "accessibility",
-      "stage": "5",
+      "stage": "4",
       "rule": "inforce",
       "delivered": "delivered",
       "audit": "published",
       "cap": "",
       "flags": "",
       "stage_sources": "NGA-001;NGA-003",
-      "gaps": "",
-      "note": "Reassessed 2026-11-01: a 2026 assessment of about 30 government platforms, presented to NITDA, publishes its result, which answers every earlier question. NITDA's website guidelines requiring WCAG are the rule beneath it.",
-      "as_at": "2026-11-01"
+      "gaps": "No source found shows that an audit or survey finds half or more of public websites or digital services accessible to persons with disabilities.",
+      "note": "Reassessed 2026-11-01: a 2026 assessment of about 30 government platforms, presented to NITDA, publishes its result, which answers every earlier question. NITDA's website guidelines requiring WCAG are the rule beneath it. On the stage 5 standard (R210) this is 4: Nearly 90% of 151 sites not adequately accessible (CITAD); a smaller assessment found 47% of about 30 platforms met its threshold (held, ITWeb Africa 2026-09-16).",
+      "as_at": "2026-12-31"
     }
   ]
 }

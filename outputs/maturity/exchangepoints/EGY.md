@@ -8,4 +8,4 @@
 
 ***Also on file***. [Amazon CloudFront edge location Cairo](<https://aws.amazon.com/about-aws/whats-new/2024/05/new-edge-location-egypt>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the country's licensed internet providers exchange traffic at its exchanges.

@@ -10,4 +10,4 @@
 
 ***Also on file***. The AI Unit says [its website is working to meet WCAG 2.2 Level AA](<https://aim.govmu.org/aim/accessibility>).
 
-***Not found***. No source found since October 2023 gives the results of an accessibility audit of public websites or digital services.
+***Not found***. No source found shows that an audit or survey finds half or more of public websites or digital services accessible to persons with disabilities.

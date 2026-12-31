@@ -10,4 +10,4 @@
 
 ***Also on file***. [MaDigiPaie](<https://leconomie.info/article/paiement-numerique-le-gimac-officialise-la-norme-qr-code-interoperable-de-la-cemac>); [CEMAC interoperable QR code](<https://www.gabonreview.com/cemac-moins-de-cash-plus-de-numerique-la-beac-deploie-le-qr-code-interoperable/>); [PAPSS](<https://www.agenceecofin.com/actualites-finance/1007-140077-les-banques-de-la-cemac-seront-integrees-au-systeme-de-paiement-papss-d-ici-fin-2026>); [GIMAC QR code](<https://www.gabonreview.com/gabon-madigipaie-fait-de-taxigab-le-fer-de-lance-du-paiement-numerique/>); [GIMACPAY](<https://www.africanenda.org/uploads/files/SIIPS2023_CaseStudy_CEMAC.pdf>).
 
-***Not found***. No source found since October 2023 says the country is live on PAPSS.
+***Not found***. No source found shows that half or more of the licensed payment providers that are not banks connect to the national payment system on the same terms as banks.

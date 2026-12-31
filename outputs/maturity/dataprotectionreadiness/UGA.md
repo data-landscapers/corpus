@@ -12,4 +12,4 @@
 
 ***Also on file***. [Personal Data Protection Office (PDPO)](<https://www.newvision.co.ug/category/news/google-declared-in-breach-of-ugandas-data-pro-NV_214858_032026>).
 
-***Not found***. The director names no case taken to court.
+***Not found***. No source found shows that half or more of the organisations the law requires to register or notify have done so, on the authority's own count.

@@ -1,6 +1,6 @@
 # Sufficient energy and water for data centres: power and water for data centres
 
-*As at 2026-09-30.*
+*As at 2026-10-28.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The Smart Africa Data Center and Cloud Blueprint names PUE as the efficiency mea
 | 2 Preparing | Yes to 1: a data centre in service on a secured supply |
 | 3 Establishing | Yes to 2: power set aside for data centres |
 | 4 Operating | Yes to 3: a data centre states a PUE of 1.6 or less |
-| 5 Mature | Yes to 4: a data centre publishes its water use, or cools without water |
+| 5 Mature | Half or more of the data centres for hire publish a measured power usage effectiveness of 1.6 or less. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 1 |
-| 4 Operating | 1 |
+| 5 Mature | 0 |
+| 4 Operating | 2 |
 | 3 Established | 0 |
 | 2 Nascent | 14 |
 | 1 Absent | 1 |
@@ -30,20 +30,20 @@ The Smart Africa Data Center and Cloud Blueprint names PUE as the efficiency mea
 
 ## Countries
 
-### South Africa: 5 Mature
-
-A data centre on secured power by 2026, with a PUE of 1.6 or less and its water use published.
-
-- Africa Data Centres says it procures clean electricity under a 20-year power purchase agreement for a 12MW solar farm that wheels energy to its Cape Town and Johannesburg facilities; the document gives no signing date, so the published date 2026-08-28 is used ([source, 2026-08-28](https://www.itweb.co.za/article/sa-data-centre-operators-push-back-amid-sustainability-probe/5yONP7EroNQMXWrb)).
-- Teraco's CEO reported an average annual power usage effectiveness of 1.43 for 2025 across its South African data centres (eight data centres on five campuses) ([source, 2025](https://www.itweb.co.za/article/sa-data-centre-operators-push-back-amid-sustainability-probe/5yONP7EroNQMXWrb)).
-- Equinix South Africa's MD states its local facilities' closed-loop cooling maintains an average water usage effectiveness of 0.1 L/kWh; the document gives no date for the figure, so the published date 2026-08-28 is used ([source, 2026-08-28](https://www.itweb.co.za/article/sa-data-centre-operators-push-back-amid-sustainability-probe/5yONP7EroNQMXWrb)).
-
 ### Kenya: 4 Operating
 
 A geothermal park opened direct power supply to data centres in 2026, beside dual-fed sites with low PUE; recent water use is not known.
 
 - KenGen's CEO said on 2026-02-12 that, with EPRA pre-clearance, the Olkaria green energy park now has provisions for data centres to establish operations and receive power directly from the generator ([source, 2026-02-12](https://www.the254report.co.ke/p/kengen-extraordinary-general-meeting-egm)).
 - The article reports that iXAfrica's NBOX1 campus on Mombasa Road, in service and hosting the TCS sovereign cloud, operates at a power usage effectiveness of 1.25, in a description attributed to the company ([source, 2026-09-28](https://cioafrica.co/tcs-sovereign-cloud-goes-live-in-nairobi/)).
+
+### South Africa: 4 Operating
+
+A data centre on secured power by 2026, with a PUE of 1.6 or less and its water use published.
+
+- Africa Data Centres says it procures clean electricity under a 20-year power purchase agreement for a 12MW solar farm that wheels energy to its Cape Town and Johannesburg facilities; the document gives no signing date, so the published date 2026-08-28 is used ([source, 2026-08-28](https://www.itweb.co.za/article/sa-data-centre-operators-push-back-amid-sustainability-probe/5yONP7EroNQMXWrb)).
+- Teraco's CEO reported an average annual power usage effectiveness of 1.43 for 2025 across its South African data centres (eight data centres on five campuses) ([source, 2025](https://www.itweb.co.za/article/sa-data-centre-operators-push-back-amid-sustainability-probe/5yONP7EroNQMXWrb)).
+- Equinix South Africa's MD states its local facilities' closed-loop cooling maintains an average water usage effectiveness of 0.1 L/kWh; the document gives no date for the figure, so the published date 2026-08-28 is used ([source, 2026-08-28](https://www.itweb.co.za/article/sa-data-centre-operators-push-back-amid-sustainability-probe/5yONP7EroNQMXWrb)).
 
 ### Algeria: 2 Nascent
 

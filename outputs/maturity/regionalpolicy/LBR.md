@@ -8,4 +8,4 @@
 
 ***Also on file***. [Revenue Collection Dashboard](<https://thepoint.gm/africa/gambia/headlines/gra-and-liberia-revenue-authority-sign-deal-to-deepen-digital-cooperation>). [E-Procurement platform](<https://techafricanews.com/2026/08/12/liberia-and-sierra-leone-deepen-cooperation-on-digital-transformation-and-e-governance/>). [Western Africa Regional Digital Integration Program (WARDIP)](<https://techafricanews.com/2026/03/13/world-bank-launches-137m-initiative-to-expand-broadband-and-digital-jobs-in-west-africa>).
 
-***Not found***. No source found gives figures of roaming use. None records a decision of a joint body or a review of what an agreement delivered.
+***Not found***. No source found shows that half or more of the digital measures the country has agreed in its region are in force there, on the regional body's own count or an independent review.

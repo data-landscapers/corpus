@@ -9,10 +9,10 @@
       "survey": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "GMB-005;GMB-004",
+      "stage_sources": "GMB-010;GMB-004;GMB-001",
       "gaps": "",
-      "note": "Restaged on the widened rung 4 (Bill, 2026-10-25): preliminary results published answer it as well as final ones.",
-      "as_at": "2026-10-25"
+      "note": "Stage 5 standard (R210): 2024 census, preliminary report September 2024; labour force survey 2026 published July 2026. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

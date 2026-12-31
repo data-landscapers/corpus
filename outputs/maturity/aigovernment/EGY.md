@@ -10,4 +10,4 @@
 
 ***Also on file***. None found.
 
-***Not found***. No source found since October 2023 reports a register of the government's AI systems.
+***Not found***. No source found shows that half or more of ministries have an AI system in service.

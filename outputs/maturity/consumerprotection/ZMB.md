@@ -10,4 +10,4 @@
 
 ***Also on file***. [CIPS](<https://www.zambiamonitor.com/zambia-says-rmb-payment-system-can-cut-trade-costs-deepen-china-investment/>).
 
-***Not found***. No source found since October 2023 reports a fine or sanction under the e-money directives. None gives complaint figures for digital financial services alone.
+***Not found***. No source found shows that official figures from the past three years show half or more of complaints about digital financial services resolved.

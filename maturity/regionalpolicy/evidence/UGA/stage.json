@@ -3,15 +3,15 @@
   "cells": [
     {
       "sub_indicator": "cooperation",
-      "stage": "5",
+      "stage": "4",
       "part": "active",
       "effect": "in-use",
       "cap": "",
       "flags": "",
       "stage_sources": "UGA-005;UGA-009",
-      "gaps": "Nothing on the four questions.",
-      "note": "Counted from the four questions by study-ladder-regionalpolicy.py.",
-      "as_at": "2026-11-28"
+      "gaps": "No source found shows that half or more of the digital measures the country has agreed in its region are in force there, on the regional body's own count or an independent review.",
+      "note": "Counted from the four questions by study-ladder-regionalpolicy.py. On the stage 5 standard (R210) this is 4: No count of agreed measures in force; a 2025 review covers one measure (One Network Area), held.",
+      "as_at": "2026-12-31"
     }
   ]
 }

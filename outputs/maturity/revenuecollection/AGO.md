@@ -10,4 +10,4 @@
 
 ***Also on file***. [Electronic invoicing (Decreto Presidencial 71/25)](<https://angop.ao/en/noticias/economia/mais-de-50-mil-contribuintes-aderem-a-facturacao-electronica-em-angola/>); [KWiK](<https://angop.ao/noticias/economia/operacoes-no-kwik-registam-crescimento-acima-dos-100/>); [SPTR](<https://angop.ao/noticias/economia/bna-conclui-migracao-para-padrao-internacional-iso-20022/>).
 
-***Not found***. No source found since October 2023 says the main taxes and customs duties are filed and paid electronically.
+***Not found***. No source found shows electronic filing and payment in service for the main taxes and for customs duties.

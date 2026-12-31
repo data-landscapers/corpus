@@ -4,7 +4,7 @@
 
 ## The norm
 
-The African Union's Continental AI Strategy, adopted in 2024, says member states must develop national AI strategies, with strategies and governance structures in its first phase to 2026. This study asks whether a strategy exists, is adopted, has a body to carry it out and has money behind it; it does not measure the strategy's content or its ethics rules.
+The African Union's Continental AI Strategy, adopted in 2024, says member states must develop national AI strategies, with strategies and governance structures in its first phase to 2026. This study does not measure the strategy's content or its ethics rules.
 
 ## The ladder
 
@@ -14,14 +14,14 @@ The African Union's Continental AI Strategy, adopted in 2024, says member states
 | 2 Preparing | Yes to 1: a strategy being written, or one that has run out with no successor adopted |
 | 3 Establishing | Yes to 1 and 2: a strategy the government has adopted, still running |
 | 4 Operating | Yes to 1, 2 and 3: a body is named to carry it out |
-| 5 Mature | Yes to all four: public money has gone into carrying it out |
+| 5 Mature | An official or independent report shows half or more of the strategy's actions carried out. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 1 |
-| 4 Operating | 7 |
+| 5 Mature | 0 |
+| 4 Operating | 8 |
 | 3 Established | 4 |
 | 2 Nascent | 32 |
 | 1 Absent | 1 |
@@ -29,13 +29,6 @@ The African Union's Continental AI Strategy, adopted in 2024, says member states
 | No evidence | 4 |
 
 ## Countries
-
-### Zimbabwe: 5 Mature
-
-Zimbabwe launched a national AI strategy for 2026 to 2030 in March 2026, with an implementation office and regulator-funded grants under it in 2026.
-
-- TechnoMag reports POTRAZ's AI4I Challenge, the implementation framework for the strategy's AI Grand Challenge, offers selected teams up to USD 80,000 in milestone-based grant funding, with 16 winners considered for POTRAZ incubation ([source, 2026-06-29](https://technomag.co.zw/zimbabwe-launches-2026-ai-for-impact-challenge-ai4i-to-drive-national-innovation/)).
-- MISA Zimbabwe, in a piece published 2026-09-28, refers to the Zimbabwe National AI Strategy (2026-2030) as in place; no event date is given ([source, 2026-09-28](https://zimbabwe.misa.org/2026/09/28/access-to-information-and-information-integrity-inseparable-in-the-digital-age/)).
 
 ### Benin: 4 Operating
 
@@ -89,6 +82,13 @@ Seychelles' Cabinet adopted a digital and AI strategy to 2031 in October 2026, w
 
 - Seychelles' Cabinet approved the Seychelles Digital & AI Strategy 2026-2031 on 28 October 2026 as the national framework for digital and AI transformation through 2031 ([source, 2026-10-28](https://statehouse.gov.sc/news/7318/cabinet-business-wednesday-28-october-2026)).
 - Cabinet approved establishing an Inter-Ministerial Digital and AI Coordination Committee, chaired by the Minister responsible for ICT, with focal points in Ministries to support implementation of the strategy ([source, 2026-10-28](https://statehouse.gov.sc/news/7318/cabinet-business-wednesday-28-october-2026)).
+
+### Zimbabwe: 4 Operating
+
+Zimbabwe launched a national AI strategy for 2026 to 2030 in March 2026, with an implementation office and regulator-funded grants under it in 2026.
+
+- TechnoMag reports POTRAZ's AI4I Challenge, the implementation framework for the strategy's AI Grand Challenge, offers selected teams up to USD 80,000 in milestone-based grant funding, with 16 winners considered for POTRAZ incubation ([source, 2026-06-29](https://technomag.co.zw/zimbabwe-launches-2026-ai-for-impact-challenge-ai4i-to-drive-national-innovation/)).
+- MISA Zimbabwe, in a piece published 2026-09-28, refers to the Zimbabwe National AI Strategy (2026-2030) as in place; no event date is given ([source, 2026-09-28](https://zimbabwe.misa.org/2026/09/28/access-to-information-and-information-integrity-inseparable-in-the-digital-age/)).
 
 ### Ghana: 3 Established
 

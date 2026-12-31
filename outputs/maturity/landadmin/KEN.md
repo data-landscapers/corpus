@@ -10,4 +10,4 @@
 
 ***Also on file***. [Ardhipay](<https://lands.go.ke/state-department-lands-rolls-out-nsdm-countrywide-making-land-transactions-faster-and-transparent>).
 
-***Not found***. Ardhisasa is still being rolled out section by section, so not every county's transactions are on it.
+***Not found***. No source found shows that the land system holds half or more of the country's registered parcels, and land tax, duty or rates are assessed or paid from it.

@@ -8,4 +8,4 @@
 
 ***Also on file***. [DARE1](<https://techafricanews.com/2025/09/01/djibouti-telecom-expands-dare1-cable-to-connect-east-and-southern-africa/>); [AmLight-SACS](<https://africarxiv.ubuntunet.net/bitstreams/9427cb02-feef-4b3f-b03b-84cb4efea3cb/download>); [DARE1 extension](<https://www.connectingafrica.com/connectivity/dare1-subsea-cable-to-link-kenya-to-south-africa>); [Vodacom Matola data centre](<https://www.datacenterdynamics.com/en/news/vodacom-opens-data-center-in-maputo-mozambique>); [iColo MPM1 Maputo](<https://www.icolo.io/news/icolo-announces-opening-of-mpm1-data-center-in-maputo/>); [2Africa](<https://www.trade.gov/market-intelligence/mozambiques-digital-transformation>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that two independent routes are in service, and half or more of the country's internet providers buy capacity on them on open-access or regulated wholesale terms.

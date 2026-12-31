@@ -10,4 +10,4 @@
 
 ***Also on file***. [Airtel Money](<https://www.connectingafrica.com/mobile-money/airtel-money-pawapay-enable-remittances-for-seven-african-countries>); [Bank of Uganda remittance dashboard](<https://bou.or.ug/uploads/Bank_of_Uganda_and_IFAD_launch_Remittance_Dashboard_to_strengthen_transparency_and_financial_inclusion_4843a57817.pdf>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the country's banks send payments through a system linking African states, and a year's volume or value is published.

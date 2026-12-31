@@ -8,4 +8,4 @@
 
 ***Also on file***. [Digital Realty Nigeria](<https://punchng.com/nigeria-targets-fourfold-data-centre-capacity-increase/>). [AFRIDATA Nigeria data centres (Lagos, Delta)](<https://ustda.gov/business_opp_oversea/afridata-nigeria-data-center-feasibility-study/>). [Nigeria Data Centre 1 (NDC1)](<https://lifestyleandtech.co.za/ai-cloud/article/2026-09-09/digital-parks-africa-expands-african-footprint-with-new-nigerian-data-centre-facility>). [Nxtra Lagos hyperscale data centre](<https://thewillnews.com/vertiv-agrees-2-6-billion-ai-power-deal-as-airtel-africa-builds-nigerian-data-centre/>). [Kasi Cloud Lekki campus](<https://techmoonshot.com/2026/02/26/lagos-is-getting-a-250-million-hyperscale-data-center/>). [Equinix LG3](<https://techmoonshot.com/2026/02/26/lagos-is-getting-a-250-million-hyperscale-data-center/>).
 
-***Not found***. No source found says a global cloud provider sells its services from a cloud region in the country.
+***Not found***. No source found shows that 30 per cent or more of the country's internet content or traffic is served from data centres in the country.

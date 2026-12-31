@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "emis",
-      "stage": "5",
+      "stage": "4",
       "system": "inservice",
       "learners": "individual",
       "linked": "linked",
       "cap": "",
       "flags": "",
       "stage_sources": "MAR-004;MAR-005;MAR-001",
-      "gaps": "No figure for pupils holding the digital identifier or for records drawn from the civil status register.",
-      "note": "Reassessed 2026-11-04: the 2024 circular says Massar gives each pupil a digital identifier nationally, which shows question 3 on its own evidence, and its enrolment services draw on the civil status register through digital identity, which answers question 4. So stage 5.",
-      "as_at": "2026-11-04"
+      "gaps": "No source found shows that the system holds individual records for 90 per cent or more of the country's school pupils.",
+      "note": "Reassessed 2026-11-04: the 2024 circular says Massar gives each pupil a digital identifier nationally, which shows question 3 on its own evidence, and its enrolment services draw on the civil status register through digital identity, which answers question 4. So stage 5. On the stage 5 standard (R210) this is 4: No figure for pupils holding Massar records since 2022.",
+      "as_at": "2026-12-31"
     }
   ]
 }

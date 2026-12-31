@@ -8,4 +8,4 @@
 
 ***Also on file***. [National Identity Number](<https://businessandtransport.com/how-nimc-emerges-nigerias-national-trust-authority-under-new-act-2026/>); [National Public Key Infrastructure](<https://punchng.com/pros-cons-of-amended-nimc-act/>); [Nigeria Digital Identification for Development Project](<https://reportcircle.com/34579-2/>); [NINAuth](<https://nigeriacommunicationsweek.com.ng/2026/09/23/nimc-unveils-consent-based-nin-verification-to-authenticate-identity>); [NIMC digital identity infrastructure](<https://www.thisdaylive.com/2026/07/20/alake-nimc-partner-to-deploy-digital-identity-against-illegal-mining/>).
 
-***Not found***. No source found reports a regulation or decree applying the law in the last three years. None reports a rule made under it that others must check identity against the system.
+***Not found***. No source found shows that the law has been applied repeatedly in the past three years, four or more cases or an official count, and one case at least recognises an identity issued by another African state.

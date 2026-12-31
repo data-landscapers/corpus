@@ -1,6 +1,6 @@
 # Justice: justice
 
-*As at 2026-11-12.*
+*As at 2026-12-31.*
 
 ## The norm
 
@@ -14,14 +14,14 @@ The African Commission's Fair Trial Principles ask for systems recording proceed
 | 2 Under way | Yes to 1 |
 | 3 In service | Yes to 2 |
 | 4 Online filing | Yes to 3 |
-| 5 Open online | Yes to 4 |
+| 5 Mature | Half or more of the country's courts, or of the year's new cases, are handled in the electronic case system. *(R210)* |
 
 ## Countries by stage
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 7 |
-| 4 Operating | 7 |
+| 5 Mature | 3 |
+| 4 Operating | 11 |
 | 3 Established | 8 |
 | 2 Nascent | 21 |
 | 1 Absent | 1 |
@@ -30,56 +30,40 @@ The African Commission's Fair Trial Principles ask for systems recording proceed
 
 ## Countries
 
-### Algeria: 5 Mature
+### Kenya: 5 Mature
+
+Case tracking runs in all court stations and tribunals by the Judiciary's 2024/25 report, and all courts have taken filings online since 2024.
+
+- A World Bank JUPITER assessment says Kenya's Judiciary has rolled out the Case Tracking System, which tracks a case from filing to disposition, and e-filing in all Magistrates' Courts and High Courts ([source, 2026-03-30](https://documents1.worldbank.org/curated/en/099033026110024800/pdf/P500649-40235fb6-1922-407e-aeb2-56b90f2484cc.pdf)).
+- The Judiciary of Kenya's State of the Judiciary report for 2024/25 says its Case Tracking System, which automates registry operations including case registration, is fully operational across all court stations and tribunals ([source, 2025-06](https://judiciary.go.ke/wp-content/uploads/2025/12/SOJAR-2024-2025-Final-Dec-12.pdf)).
+- The Judiciary of Kenya launched e-filing in all courts nationwide on 11 March 2024, extending it from 17 counties to the other 34, so litigants can file cases online at any hour ([source, 2024-03-11](https://web.archive.org/web/20240421110532/https://judiciary.go.ke/judiciary-launches-e-filing-in-all-courts-data-tracking-dashboard-and-causelist-portal-portal/)).
+
+### Rwanda: 5 Mature
+
+Courts handle cases electronically from filing to conclusion, by the Judiciary's 2024/25 report; public case lookup has not been found.
+
+- The Rwanda Judiciary's annual report for 2024/25 says technology is now used along the whole path of a case, from filing in court until the case is concluded, and that the Integrated Electronic Case Management System (IECMS) was upgraded from IDM7 to IDM8 during the year ([source, 2025-06](https://www.judiciary.gov.rw/fileadmin/user_upload/Judiciary/Publication/Reports/Judicial_Annual_Report/2024-2025_Annual_Report_VF.pdf)).
+- The Rwanda Judiciary's Strategic Plan 2018-2024 says the Integrated Electronic Case Management System, covering case filing, adjudication and execution and deployed from January 2016 in three phases, is now used in all courts in the country ([source, 2018](https://e-ihuriro.rcsprwanda.org/wp-content/uploads/2023/05/8.JUDICIAL_STRATEGIC_PLAN_2018_-_2024.pdf)).
+- Certa Foundation says the updated Integrated Electronic Case Management System (IECMS) manages cases from investigation to execution, with case tracking and a block on duplicate registrations ([source, 2025-01-23](https://www.certafoundation.rw/resource/enhancing-legal-practice-through-iecms-cja-staff-and-pro-bono-lawyers-training)).
+- Certa Foundation says lawyers trained on 23 January 2025 create IECMS accounts and file civil and criminal cases and submit documents digitally ([source, 2025-01-23](https://www.certafoundation.rw/resource/enhancing-legal-practice-through-iecms-cja-staff-and-pro-bono-lawyers-training)).
+
+### Zimbabwe: 5 Mature
+
+The superior courts and magistrates' courts in eight provinces ran on the electronic case system by October 2026, with online filing and case tracking.
+
+- Judicial Service Commission secretary Walter Chikwanha said the Integrated Electronic Case Management System rollout to magistrates' courts has fully digitised eight provinces, leaving Harare and Bulawayo, which have the most litigation, targeted for 31 December 2026 (New Ziana) ([source, 2026-10-26](https://www.newziana.co.zw/iecms-nears-full-coverage-as-harare-bulawayo-come-on-board/)).
+- The Herald reports a Judicial Service Commission notice that the Integrated Electronic Case Management System will be rolled out to 13 magistrates' courts in Harare and Bulawayo provinces from 1 January 2027 ([source, 2026-12-24](https://www.heraldonline.co.zw/thirteen-local-courts-to-go-digital-from-january-next-year/)).
+- CITE reports Deputy Chief Justice Gwaunza saying the IECMS has been in use since May 2022 in the Constitutional, Supreme and High Courts' divisions and the Labour and Administrative Courts, with 23,623 users by January 2024 ([source, 2024-01-08](https://cite.org.zw/courts-will-not-return-to-ineffective-manual-system/)).
+- Masvingo Mirror reports Chief Justice Gwaunza launched Phase 4.3 of the IECMS in Mashonaland East and Manicaland, extending it to 16 magistrates' courts after four other provinces, with proceedings electronically recorded and transcribed ([source, 2026-06-08](https://www.masvingomirror.com/justice-gwaunza-launches-phase-4-3-iecms/)).
+- The Ministry of Justice's Integrated Electronic Case Management System (IECMS) was introduced in the Chipinge and Chimanimani districts on 13 January 2026, with all court records kept in digital form, per Post On Sunday ([source, 2026-01-13](https://postonsunday.co.zw/2026/01/22/a-new-electronic-court-system-can-bridge-the-divide-for-people-in-the-countryside/)).
+
+### Algeria: 4 Operating
 
 Algerian lawyers filed civil briefs online from 2026, and administrative court parties could track cases and read judgments online.
 
 - The Minister of Justice said on 22 September 2026 that the national electronic window lets litigants and their lawyers follow the progress of their cases from any administrative court or administrative court of appeal in the country ([source, 2026-09-22](https://www.lejourdalgerie.com/extension-des-services-du-guichet-electronique-national-aux-cours-administratives-dappel-et-au-conseil-detat/)).
 - Fildalgerie reports that the Ministry of Justice is making electronic exchange of civil requests and reply briefs exclusive for lawyers at the Cours de justice from 18 January 2026, after wide uptake by lawyers ([source, 2025-12-18](https://fildalgerie.dz/justice-numerique-lechange-electronique-des-documents-et-le-paiement-en-ligne-obligatoires-des-janvier-2026/)).
 - Algeria's Minister of Justice announced on 22 September 2026 that the national electronic window for administrative jurisdictions now covers the administrative courts of appeal and the Council of State, letting litigants and their lawyers consult and track their cases and read the operative parts of judgments and decisions online from any administrative jurisdiction ([source, 2026-09-22](https://www.lejourdalgerie.com/extension-des-services-du-guichet-electronique-national-aux-cours-administratives-dappel-et-au-conseil-detat/)).
-
-### Kenya: 5 Mature
-
-All courts took filings online from 2024, and anyone can look up when a case is heard.
-
-- The Judiciary launched a Causelist Portal on 11 March 2024 on which anyone, in Kenya or abroad, can find when and where a case is scheduled to be heard ([source, 2024-03-11](https://web.archive.org/web/20240421110532/https://judiciary.go.ke/judiciary-launches-e-filing-in-all-courts-data-tracking-dashboard-and-causelist-portal-portal/)).
-- The Judiciary of Kenya's SOJAR 2023-24 says the e-filing system, piloted in Nairobi courts in July 2020, was rolled out to all courts nationwide in March 2024, letting court users file documents from their computers, with user accounts rising from 7,152 to 51,729 ([source, 2024-03](https://www.judiciary.go.ke/wp-content/uploads/2024/11/POPULAR-VERSION-SOJAR-REPORT-FY-2023_24.pdf)).
-
-### Morocco: 5 Mature
-
-Lawyers filed online and the public could track court files on Mahakim in 2026.
-
-- Morocco's justice minister says lawyers can now file requests, briefs and appeal acts through a dedicated platform ([source, 2025-01](https://telquel.ma/instant-t/2025/01/30/justice-voici-les-grandes-lignes-du-projet-du-dossier-judiciaire-electronique_1915535/)).
-- Justice Minister Abdellatif Ouahbi told a parliamentary committee that a national enforcement platform, letting enforcement files be processed nationally and not only in Casablanca, has entered implementation and is being extended to all courts ([source, 2026-11-04](https://www.hespress.com/%d9%88%d9%87%d8%a8%d9%8a-%d9%8a%d9%87%d8%a7%d8%ac%d9%85-%d8%a7%d9%84%d8%a8%d9%86%d9%88%d9%83-%d8%a8%d8%b3%d8%a8%d8%a8-%d8%b1%d9%81%d8%b6-%d8%a7%d8%b9%d8%aa%d9%85%d8%a7%d8%af-%d8%a7%d9%84%d8%a3%d8%af-1834575.html)).
-- The Mahakim file-tracking service lets the public follow civil and criminal files, notifications, enforcement and recovery files, and hearing dates by entering the file number at the court ([source, 2026](https://mahakim.ma/)).
-
-### Tanzania: 5 Mature
-
-All courts ran electronic case management in 2026, and litigants filed and tracked cases online.
-
-- The Chief Court Administrator said in February 2026 that the electronic case management system lets litigants track the progress of their cases and see which magistrate is assigned ([source, 2026-02-19](https://dailynews.co.tz/courts-adopt-ai-integrated-data-systems/)).
-- Chief Court Administrator Elisante Ole Gabriel said litigants can now file cases online from anywhere and track case progress ([source, 2026-02-19](https://dailynews.co.tz/courts-adopt-ai-integrated-data-systems/)).
-
-### Togo: 5 Mature
-
-Commercial courts ran cases and online filing, and from 2026 parties could follow cases online.
-
-- The justice ministry says the new online portal of the Tribunal de Grande Instance de Lomé, launched 2 July 2026, lets litigants, lawyers and bailiffs follow the progress of procedures remotely ([source, 2026-07-02](https://justice.gouv.tg/les-services-du-tribunal-de-grande-instance-de-lome-passent-en-mode-paiement-numerique/)).
-- The Lomé commercial court's president states SYSCOM has been open since December 2019 to lawyers, bailiffs and to some extent individuals, with an online module for external users to enrol summonses, submit requests and file pleadings and documents ([source, 2025-02-04](https://web.archive.org/web/20250319095710/https://tribunaldecommercedelome.tg/actualites/le-tribunal-de-commerce-de-lome-innove-avec-syscom)).
-
-### Uganda: 5 Mature
-
-Over 56 courts ran an electronic case system in 2026, with online filing and case tracking.
-
-- The Judiciary describes a litigant at Jinja High Court checking updates on her case file on her phone through ECCMIS ([source, 2026-06](https://judiciary.go.ug/files/publications/doc_1783075331_341.pdf)).
-- The Judiciary says ECCMIS gave litigants 24-hour access to e-filing and that cases are filed and fees paid online, per the Permanent Secretary to the Judiciary ([source, 2026-06](https://judiciary.go.ug/files/publications/doc_1783075331_341.pdf)).
-
-### Zimbabwe: 5 Mature
-
-The higher courts ran an electronic case system in 2026, with online filing and case tracking.
-
-- The Minister says IECMS incorporates case tracking for litigants, and the JSC says court users can monitor cases electronically ([source, 2026-09-26](https://www.heraldonline.co.zw/electronic-case-management-system-iecms-brings-justice-closer-to-gweru-residents/)).
-- The Minister of State for Midlands and the JSC say IECMS includes electronic filing so litigants and legal practitioners can file documents electronically, with e-filing offices and internet hubs set up to help users ([source, 2026-09-26](https://www.heraldonline.co.zw/electronic-case-management-system-iecms-brings-justice-closer-to-gweru-residents/)).
 
 ### Burkina Faso: 4 Operating
 
@@ -111,6 +95,14 @@ Attorneys filed online at the Commercial Division and the Children's Court had a
 - The list of operational systems names a 'Case Management System for Children's Court' and a Supreme Court registry system under the Judiciary ([source, 2024-11](https://cib.govmu.org/Documents/Reports/List%20of%20Operational%20Systems.pdf)).
 - The Mauritius Judiciary's notices say attorneys at the Commercial Division must file written submissions online through the e-filing system and apply online for subpoenas, new features introduced from 11 January 2021 ([source, 2021-01-11](https://ejudiciary.govmu.org/)).
 
+### Morocco: 4 Operating
+
+Lawyers filed online and the public could track court files on Mahakim in 2026.
+
+- Morocco's justice minister says lawyers can now file requests, briefs and appeal acts through a dedicated platform ([source, 2025-01](https://telquel.ma/instant-t/2025/01/30/justice-voici-les-grandes-lignes-du-projet-du-dossier-judiciaire-electronique_1915535/)).
+- Justice Minister Abdellatif Ouahbi told a parliamentary committee that a national enforcement platform, letting enforcement files be processed nationally and not only in Casablanca, has entered implementation and is being extended to all courts ([source, 2026-11-04](https://www.hespress.com/%d9%88%d9%87%d8%a8%d9%8a-%d9%8a%d9%87%d8%a7%d8%ac%d9%85-%d8%a7%d9%84%d8%a8%d9%86%d9%88%d9%83-%d8%a8%d8%b3%d8%a8%d8%a8-%d8%b1%d9%81%d8%b6-%d8%a7%d8%b9%d8%aa%d9%85%d8%a7%d8%af-%d8%a7%d9%84%d8%a3%d8%af-1834575.html)).
+- The Mahakim file-tracking service lets the public follow civil and criminal files, notifications, enforcement and recovery files, and hearing dates by entering the file number at the court ([source, 2026](https://mahakim.ma/)).
+
 ### Nigeria: 4 Operating
 
 The Supreme Court's case system took counsel's uploads from 2026; public case lookup is not on record.
@@ -118,19 +110,33 @@ The Supreme Court's case system took counsel's uploads from 2026; public case lo
 - The Supreme Court's 2026 practice directions, in force from 1 July 2026, require counsel to upload electronic copies of processes and records of appeal to the NCMS, starting with appeals set for hearing from September 2026 ([source, 2026-07-01](https://tribuneonlineng.com/supreme-court-launches-digital-case-management-system/)).
 - The Chief Justice of Nigeria launched the Nigerian Case Management System at the Supreme Court on 1 July 2026, with phase one requiring counsel to upload electronic copies of processes and records for pending appeals set for hearing September to December 2026 ([source, 2026-07-01](https://tribuneonlineng.com/supreme-court-launches-digital-case-management-system/)).
 
-### Rwanda: 4 Operating
-
-Courts ran an integrated case system with online filing in 2026; public case lookup is not on record.
-
-- The 13th Rwanda Governance Scorecard (RGB, 22 October 2026) scored electronic court filing services at 65.40% satisfaction, down 13.60 points on the previous assessment ([source, 2026-10-22](https://rwandadispatch.com/rwandans-report-lower-satisfaction-with-public-services-new-scorecard-shows/)).
-- The New Times reports that from January 2025 Rwanda's justice sector and its stakeholders will begin using an upgraded Integrated Electronic Case Management System (IECMS) ([source, 2025-01](https://www.newtimes.co.rw/article/22773/news/law/justice-whats-new-in-upgraded-integrated-case-management-system)).
-
 ### South Africa: 4 Operating
 
 Nineteen High Courts ran an online case system with e-filing in 2025; public case lookup is not on record.
 
 - The directive requires process to be uploaded for issuing on Court Online and supporting documents uploaded once the case number is allocated, by legal practitioners and litigants ([source, 2026-06](https://www.judiciary.org.za/images/Directives/Directives_2026/KZN%20Court%20Online%20Directives%20(Final%20June%202026).pdf)).
 - Nel said Court Online, now live for the Eastern Cape High Court, is powered by Microsoft for e-filing and case management ([source, 2025-07-16](https://justice.gov.za/m_speeches/2025/20250716-CourtOnline-DMin.html)).
+
+### Tanzania: 4 Operating
+
+All courts ran electronic case management in 2026, and litigants filed and tracked cases online.
+
+- The Chief Court Administrator said in February 2026 that the electronic case management system lets litigants track the progress of their cases and see which magistrate is assigned ([source, 2026-02-19](https://dailynews.co.tz/courts-adopt-ai-integrated-data-systems/)).
+- Chief Court Administrator Elisante Ole Gabriel said litigants can now file cases online from anywhere and track case progress ([source, 2026-02-19](https://dailynews.co.tz/courts-adopt-ai-integrated-data-systems/)).
+
+### Togo: 4 Operating
+
+Commercial courts ran cases and online filing, and from 2026 parties could follow cases online.
+
+- The justice ministry says the new online portal of the Tribunal de Grande Instance de Lomé, launched 2 July 2026, lets litigants, lawyers and bailiffs follow the progress of procedures remotely ([source, 2026-07-02](https://justice.gouv.tg/les-services-du-tribunal-de-grande-instance-de-lome-passent-en-mode-paiement-numerique/)).
+- The Lomé commercial court's president states SYSCOM has been open since December 2019 to lawyers, bailiffs and to some extent individuals, with an online module for external users to enrol summonses, submit requests and file pleadings and documents ([source, 2025-02-04](https://web.archive.org/web/20250319095710/https://tribunaldecommercedelome.tg/actualites/le-tribunal-de-commerce-de-lome-innove-avec-syscom)).
+
+### Uganda: 4 Operating
+
+Over 56 courts ran an electronic case system in 2026, with online filing and case tracking.
+
+- The Judiciary describes a litigant at Jinja High Court checking updates on her case file on her phone through ECCMIS ([source, 2026-06](https://judiciary.go.ug/files/publications/doc_1783075331_341.pdf)).
+- The Judiciary says ECCMIS gave litigants 24-hour access to e-filing and that cases are filed and fees paid online, per the Permanent Secretary to the Judiciary ([source, 2026-06](https://judiciary.go.ug/files/publications/doc_1783075331_341.pdf)).
 
 ### Cape Verde: 3 Established
 

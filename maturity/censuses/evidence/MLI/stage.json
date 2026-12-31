@@ -9,10 +9,10 @@
       "survey": "published",
       "cap": "",
       "flags": "",
-      "stage_sources": "MLI-005;MLI-013;MLI-001",
-      "gaps": "No source found says whether the census figures are preliminary or final results.",
-      "note": "A 2025 government presentation gives a birth registration rate from the 2022 census, and the 2025 household survey report was published in 2026. Every step is met, so 5.",
-      "as_at": "2026-12-30"
+      "stage_sources": "MLI-002;MLI-007;MLI-013;MLI-005;MLI-011",
+      "gaps": "",
+      "note": "Stage 5 standard (R210): 2022 census, its birth registration figures published; EMOP 2025 and seventh DHS reports published. The blind second reader puts it at 5 too.",
+      "as_at": "2026-12-31"
     }
   ]
 }

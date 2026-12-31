@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "maintenance",
-      "stage": "5",
+      "stage": "4",
       "operation": "national",
       "maintenance": "national",
       "ownership": "owned",
       "cap": "",
       "flags": "",
       "stage_sources": "ETH-010;ETH-008;ETH-005",
-      "gaps": "",
-      "note": "Stage 4c 2026-11-08: Fayda runs on the open-source MOSIP platform (ETH-008, August 2026), and the programme says local engineering teams provide its technical solutions (ETH-010). A later yes answers the earlier questions.",
-      "as_at": "2026-11-08"
+      "gaps": "No source found shows that all the main parts of the ID system in service (enrolment, matching, and card or credential) run on code the state owns or on open source.",
+      "note": "Stage 4c 2026-11-08: Fayda runs on the open-source MOSIP platform (ETH-008, August 2026), and the programme says local engineering teams provide its technical solutions (ETH-010). A later yes answers the earlier questions. On the stage 5 standard (R210) this is 4: Vendor's word that Fayda uses T5-OmniMatch ABIS; TECH5 also supplies credential issuance (T5-IDencode), so 1 of 3 is possible. No later replacement found.",
+      "as_at": "2026-12-31"
     }
   ]
 }

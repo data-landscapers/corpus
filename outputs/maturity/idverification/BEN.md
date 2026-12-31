@@ -10,4 +10,4 @@
 
 ***Also on file***. [SIM card registration](<https://www.agenceecofin.com/actualites-numerique/2202-126066-benin-les-cartes-sim-non-enregistrees-seront-desactivees-des-le-30-avril-2025>); [PAPSS](<https://thedailycircular.ng/2026/09/18/part-2-papss-notes-from-a-briefing/>); [C'est Moi card / NPI](<https://www.worldbank.org/en/news/feature/2026/05/20/transforming-lives-in-benin-a-unique-identification-system>); [eservices.anip.bj](<https://www.wearetech.africa/en/fils-uk/news/tech/benin-advances-e-government-with-mass-digital-id-adoption>); [ANIP BJ mobile app](<https://www.wearetech.africa/en/fils-uk/news/tech/benin-advances-e-government-with-mass-digital-id-adoption>); [Certificat NPI/fID (C'est moi)](<https://blogs.worldbank.org/en/nasikiliza/identification-system-in-benin-increasing-access-to-services>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No source found shows that half or more of the ministries, or of the banks, check people against the national ID, and the checks are counted.

@@ -10,4 +10,4 @@
 
 ***Also on file***. [Port Community System (PCS)](<https://webbfontaine.com/news/guceg-impact-360-highlights-seven-years-of-digital-trade-transformation-in-guinea>).
 
-***Not found***. No transit message exchanged through SIGMAT has been found since its deployment was launched.
+***Not found***. No source found shows that half or more of import and export declarations or permits go through the single window.

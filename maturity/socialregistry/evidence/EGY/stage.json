@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "social",
-      "stage": "5",
+      "stage": "4",
       "registry": "inservice",
       "programmes": "several",
       "linked": "linked;paid",
       "cap": "",
       "flags": "",
       "stage_sources": "EGY-004;EGY-005",
-      "gaps": "No source found says what share of Takaful and Karama payments go to cards, or whether the other programmes using the registry pay digitally.",
-      "note": "The registry is linked to 27 databases by national ID number in November 2026 (EGY-004), and Takaful and Karama, which selects from it, pays through Meeza cards (EGY-005), so 5.",
-      "as_at": "2026-11-14"
+      "gaps": "No source found shows that the registry holds half or more of the households living in poverty, and is linked to the national ID.",
+      "note": "The registry is linked to 27 databases by national ID number in November 2026 (EGY-004), and Takaful and Karama, which selects from it, pays through Meeza cards (EGY-005), so 5. On the stage 5 standard (R210) this is 4: Registry holds 13 million households, about half of all households, linked by national ID, but no row gives the share of poor households in it.",
+      "as_at": "2026-12-31"
     }
   ]
 }
