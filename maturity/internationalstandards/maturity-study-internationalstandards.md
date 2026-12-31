@@ -43,7 +43,7 @@ Asked in order. Each is answered with a date and a link.
 | 2 Preparing | Yes to 1: the standards body is a member |
 | 3 Establishing | Yes to 1 and 2: an international standard on information technology or data is a national standard |
 | 4 Operating | Yes to 1, 2 and 3: public bodies must meet a named international standard |
-| 5 Mature | Half or more of the country's standards on information technology or data are adoptions of international standards, on the standards body's own catalogue. *(R210, 31 December 2026; the script's own rule for 5 is the old one until the next rebuild, and no cell stands on it.)* |
+| 5 Mature | Half or more of the country's standards on information technology or data are adoptions of international standards, on the standards body's own catalogue. *(R210)* |
 
 - **Each question must be met on its own evidence** *(Bill, 2026-11-09, message 112; `"later_yes": false`)*: a committee seat or a rule does not show adoption, nor an adopted standard membership.
 - **Questions 1 to 3 have no time limit**: a membership, a standard and a rule stand, with their year, until a dated source says they have gone. Question 4 counts for three years.

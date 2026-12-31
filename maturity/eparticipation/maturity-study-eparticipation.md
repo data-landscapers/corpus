@@ -43,7 +43,7 @@ Asked in order. Each is answered with a date and a link.
 | 2 Asked online | Yes to 1 |
 | 3 Standing channel | Yes to 2 |
 | 4 Answers published | Yes to 3 |
-| 5 Mature | Half or more of the laws and regulations adopted in a year were put online for public comment first. *(R210, 31 December 2026; the script's own rule for 5 is the old one until the next rebuild, and no cell stands on it.)* |
+| 5 Mature | Half or more of the laws and regulations adopted in a year were put online for public comment first. *(R210)* |
 
 **What question 2 does not count** *(rewritten 2026-12-22 to take Bill's rulings of 2026-10-26 and 2026-12-21)*:
 

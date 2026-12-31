@@ -77,7 +77,7 @@ Staged as at 2026-09-30: 18 at stage 3, 27 at 2, 2 at 1, 5 unplaced, 2 with no e
 | 2 Preparing | `announced`, `drafting` or `validated`; or `adopted` | For an adopted strategy: not public | Or ended, with a successor in preparation | Any | Any |
 | 3 Establishing | `adopted` | `public` | Not ended, or `open` | Any | Any |
 | 4 Operating | `adopted` | `public` | Not ended | `costed` or `actions` | `results` or `results-all`, published within three years |
-| 5 Mature | An official or independent report shows half or more of the strategy's targets met. *(R210, 31 December 2026; the script's own rule for 5 is the old one until the next rebuild, and no cell stands on it.)* |
+| 5 Mature | An official or independent report shows half or more of the strategy's targets met. *(R210)* |
 
 **A noted class never places a country above stage 1.** A country holding only noted classes is unplaced.
 
