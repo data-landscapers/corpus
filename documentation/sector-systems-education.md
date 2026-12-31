@@ -23,7 +23,7 @@ A system is `Education management (EMIS)` only if a source shows both:
    - learning outcomes: marks, assessments, examination results
    - pupil movement: transfers, repetition, dropping out
 
-Anything else is typed by what it does: a yearly count is `Annual education census`, a list of named pupils is `Learner register`.
+Anything else is typed by what it does: a yearly count is `Annual education census`, a pupil register or attendance tool standing alone is `Learner and school records`.
 
 - **Not evidence of regular updating**: the name, being online, dashboards that are read daily, tablets for the census, or a claim of "real-time data" about a system not yet running.
 - **Two counts a year of enrolment alone are a census.** So is a termly return of enrolment alone; `update_frequency` records the difference.
@@ -44,7 +44,7 @@ From facts already in the `educationmis` and `educationexchange` studies; the re
 | SLE | EMIS | Census reports; attendance, teachers and results kept in separate systems; a hub is being built to join them | Census; the hub, by its specification |
 | GMB | EMIS on DHIS2 | Daily attendance reporting, learner records, census | EMIS and census |
 | RWA | SDMS | Enrolment and attendance for each pupil | EMIS |
-| ZAF | LURITS | Named learners linked across years | Learner register |
+| ZAF | LURITS | Named learners linked across years; frequency not shown | Open: EMIS if updated each term, with SA-SAMS, which feeds it |
 | KEN | KEMIS | Consolidates learner records and checks them against examination databases; attendance and frequency not shown | Open |
 | UGA | EMIS | Said to have replaced the census in 2022, yet a census ran in 2025 | Open |
 | SWZ | EMIS on DHIS2 | A termly reporting tool; what it covers is not shown | Open |
@@ -55,9 +55,7 @@ From facts already in the `educationmis` and `educationexchange` studies; the re
 |---|---|---|
 | Annual education census | A yearly count of schools, pupils and staff, and the statistics compiled from it, whatever it is called. StatEduc is usually this | Anything updated through the year that passes the EMIS test |
 | Education management (EMIS) | Regular and broad, by the test above, at any level of education | A census called an EMIS; one school's own software |
-| Learner register | Named pupils or students, each with a permanent number; enrolment is the main job | One that also keeps attendance or results: EMIS |
-| School administration | Software for running a school (classes, marks, timetables, fees, messages to parents) that a public body chose for many schools | A product sold to schools one by one |
-| Attendance monitoring | A separately named tool for pupil or teacher attendance | Attendance as part of an EMIS |
+| Learner and school records | A separately named system that does part of an EMIS's work and fails its test: a register giving pupils permanent numbers, an attendance tool, software a public body chose for many schools to run themselves | The same functions inside an EMIS, which get no row; a product sold to schools one by one |
 | Examinations and assessment | Candidate registration, marking, results, national learning assessments | A page that only displays results |
 | Admissions and placement | Applying for and allocating places in schools, colleges and universities | One university's own admissions |
 | Teacher management | Registration, posting, training or payroll of teachers | General civil service payroll |
@@ -67,7 +65,7 @@ From facts already in the `educationmis` and `educationexchange` studies; the re
 | Inspection and licensing | Inspection, quality checks, registering and licensing schools | Teacher licensing: Teacher management |
 | School supplies and meals | Textbooks, equipment, school feeding | One donor's own stock system |
 
-**Thirteen types, against twelve in health.** Three of them (census, EMIS, learner register) divide what sources call "the EMIS", and a country can have all three.
+**Eleven types, against twelve in health.** Learner registers, school administration and attendance were three types in the first draft. They are regular features of an EMIS *(Bill, 2026-12-31)*, so inside one they are recorded in `data_held` and `record_level`, not as rows or second types. The one type kept for them is for countries where such a system stands alone, as a pupil number can without any EMIS behind it. If it later grows to pass the test, its type changes to EMIS.
 
 **Out**: learning platforms and digital content, online teaching, library systems, research data portals, dashboards that only display another system's data, exchanges between systems (the `educationexchange` study), national ID, and paper systems.
 
