@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Datasets — metadata — Data Landscapers</title>
-<meta name="description" content="What each column in the Data Landscapers datasets means: data centres, institution hosting, cyber incidents, internet shutdowns, the AfCFTA digital trade protocol, health information systems, non-state finance, national budgets and the catalogue.">
+<meta name="description" content="What each column in the Data Landscapers datasets means: data centres, institution hosting, cyber incidents, internet shutdowns, the AfCFTA digital trade protocol, health and education information systems, non-state finance, national budgets and the catalogue.">
 <link rel="canonical" href="https://corpus.data-landscapers.io/datasets/metadata/">
 <link rel="stylesheet" href="../../assets/css/main.css?v=c7777c77">
 <link rel="stylesheet" href="../../assets/css/corpus.css?v=592d7d90">
@@ -67,6 +67,7 @@
                 <li><a href="https://corpus.data-landscapers.io/datasets/internet-shutdowns/">Shutdowns &amp; Outages</a></li>
                 <li><a href="https://corpus.data-landscapers.io/datasets/digital-trade-protocol/">Digital trade protocol</a></li>
                 <li><a href="https://corpus.data-landscapers.io/datasets/sector-systems/">Health systems</a></li>
+                <li><a href="https://corpus.data-landscapers.io/datasets/sector-systems-education/">Education systems</a></li>
               </ul>
             </li>
             <li><a href="https://corpus.data-landscapers.io/whos-who/">Who&#x27;s Who</a></li>
@@ -164,6 +165,8 @@
       <a href="#digital-trade-protocol">Digital trade protocol</a>
       <span class="article-toc__sep" aria-hidden="true">&middot;</span>
       <a href="#health-systems">Health systems</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="#education-systems">Education systems</a>
       <span class="article-toc__sep" aria-hidden="true">&middot;</span>
       <a href="#non-state-finance">Non-state finance</a>
       <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -1203,6 +1206,255 @@
       <td>Record reach</td>
       <td>One facility; Same network or programme; Any connected facility; Nationwide</td>
       <td>Where a patient's record can be opened. Patient records only.</td>
+      </tr>
+      <tr>
+      <td>product</td>
+      <td>Product</td>
+      <td>product from lookups/system-products.csv; |-separated</td>
+      <td>Software it is built on.</td>
+      </tr>
+      <tr>
+      <td>developer</td>
+      <td>Developer</td>
+      <td></td>
+      <td>Who develops the product.</td>
+      </tr>
+      <tr>
+      <td>developer_country</td>
+      <td>Developer country</td>
+      <td></td>
+      <td>Country of the developer.</td>
+      </tr>
+      <tr>
+      <td>licence_type</td>
+      <td>Licence type</td>
+      <td></td>
+      <td>Open source, proprietary or other.</td>
+      </tr>
+      <tr>
+      <td>software_basis</td>
+      <td>Software basis</td>
+      <td>Open source product; Licensed product; Custom built; Unknown</td>
+      <td>How the software was obtained.</td>
+      </tr>
+      <tr>
+      <td>hosting_type</td>
+      <td>Hosting</td>
+      <td>Government data centre; Facility servers; Commercial, in country; Commercial, abroad; Unknown</td>
+      <td>Where the data is held.</td>
+      </tr>
+      <tr>
+      <td>hosting_country</td>
+      <td>Hosted in</td>
+      <td>ISO3; |-separated</td>
+      <td>Country holding the data.</td>
+      </tr>
+      <tr>
+      <td>owner</td>
+      <td>Owner</td>
+      <td>|-separated</td>
+      <td>Has the legal or stated right to the system.</td>
+      </tr>
+      <tr>
+      <td>manager</td>
+      <td>Manager</td>
+      <td>|-separated</td>
+      <td>Runs it day to day.</td>
+      </tr>
+      <tr>
+      <td>supplier</td>
+      <td>Supplier</td>
+      <td>|-separated</td>
+      <td>Provides or builds the software.</td>
+      </tr>
+      <tr>
+      <td>supplier_country</td>
+      <td>Supplier country</td>
+      <td>ISO3; |-separated, in the order of supplier</td>
+      <td>Where each supplier is registered.</td>
+      </tr>
+      <tr>
+      <td>implementer</td>
+      <td>Implementer</td>
+      <td>|-separated</td>
+      <td>Installs it and trains users.</td>
+      </tr>
+      <tr>
+      <td>funder</td>
+      <td>Funder</td>
+      <td>|-separated</td>
+      <td>Pays for it.</td>
+      </tr>
+      <tr>
+      <td>deal_ids</td>
+      <td>Finance records</td>
+      <td>deal_id; |-separated</td>
+      <td>Matching rows in Corpus's finance data.</td>
+      </tr>
+      <tr>
+      <td>confidence</td>
+      <td>Confidence</td>
+      <td>High; Medium; Low</td>
+      <td>How well the row is supported.</td>
+      </tr>
+      <tr>
+      <td>comments</td>
+      <td>Comments</td>
+      <td></td>
+      <td>Conflicts, competing figures, caveats.</td>
+      </tr>
+      <tr>
+      <td>source_urls</td>
+      <td>Sources</td>
+      <td>|-separated URLs</td>
+      <td>Every source the row rests on.</td>
+      </tr>
+      <tr>
+      <td>raw_slugs</td>
+      <td>Catalogue records</td>
+      <td>|-separated catalogue slugs</td>
+      <td>Catalogue records among those sources.</td>
+      </tr>
+      <tr>
+      <td>last_checked</td>
+      <td>Last checked</td>
+      <td>YYYY-MM-DD</td>
+      <td>Date last searched for news.</td>
+      </tr>
+      </tbody>
+      </table>
+      <h2 id="education-systems">Education systems</h2>
+      <p class="lookup-csv"><a class="btn btn--sm" href="../../metadata/sector-systems-education-metadata.csv" download>&darr; CSV</a></p>
+
+      <table>
+      <thead>
+      <tr>
+      <th>column</th>
+      <th>label</th>
+      <th>values</th>
+      <th>definition</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>system_id</td>
+      <td>ID</td>
+      <td>ISO3-NNN</td>
+      <td>Permanent identifier.</td>
+      </tr>
+      <tr>
+      <td>country</td>
+      <td>ISO3</td>
+      <td>ISO3 from lookups/countries.csv</td>
+      <td>Country where it is used.</td>
+      </tr>
+      <tr>
+      <td>country_name</td>
+      <td>Country</td>
+      <td></td>
+      <td>Country name.</td>
+      </tr>
+      <tr>
+      <td>sector</td>
+      <td>Sector</td>
+      <td>sector_id from lookups/finance-sectors.csv</td>
+      <td>Sector it serves.</td>
+      </tr>
+      <tr>
+      <td>system_name</td>
+      <td>System</td>
+      <td></td>
+      <td>Name used in the country.</td>
+      </tr>
+      <tr>
+      <td>other_names</td>
+      <td>Other names</td>
+      <td>|-separated</td>
+      <td>Acronyms, former names, translations.</td>
+      </tr>
+      <tr>
+      <td>system_type</td>
+      <td>Type</td>
+      <td>system_type from lookups/system-types.csv; |-separated</td>
+      <td>What it does.</td>
+      </tr>
+      <tr>
+      <td>description</td>
+      <td>What it does</td>
+      <td></td>
+      <td>What it does and for whom.</td>
+      </tr>
+      <tr>
+      <td>status</td>
+      <td>Status</td>
+      <td>Planned; Pilot; Rolling out; In use; Discontinued; Unconfirmed</td>
+      <td>Where it stands now.</td>
+      </tr>
+      <tr>
+      <td>latest_evidence</td>
+      <td>Latest evidence</td>
+      <td>YYYY-MM-DD, YYYY-MM or YYYY</td>
+      <td>Date of the most recent evidence for status.</td>
+      </tr>
+      <tr>
+      <td>start_year</td>
+      <td>Started</td>
+      <td>YYYY</td>
+      <td>Year first used with real data.</td>
+      </tr>
+      <tr>
+      <td>end_year</td>
+      <td>Stopped</td>
+      <td>YYYY</td>
+      <td>Year it stopped.</td>
+      </tr>
+      <tr>
+      <td>replaced_by</td>
+      <td>Replaced by</td>
+      <td>system_id of another row</td>
+      <td>System that took over.</td>
+      </tr>
+      <tr>
+      <td>scale</td>
+      <td>Scale</td>
+      <td>One site; Some sites; Most sites nationally; All intended sites</td>
+      <td>How widely it is used.</td>
+      </tr>
+      <tr>
+      <td>sites_connected</td>
+      <td>Sites connected</td>
+      <td>Sites</td>
+      <td>Sites using it.</td>
+      </tr>
+      <tr>
+      <td>sites_date</td>
+      <td>Sites as of</td>
+      <td>YYYY-MM-DD, YYYY-MM or YYYY</td>
+      <td>Date of sites_connected.</td>
+      </tr>
+      <tr>
+      <td>education_level</td>
+      <td>Level</td>
+      <td>Pre-primary; Primary; Secondary; Technical and vocational; Higher</td>
+      <td>Levels of education it covers.</td>
+      </tr>
+      <tr>
+      <td>update_frequency</td>
+      <td>Updated</td>
+      <td>Once a year; Twice a year; Each term; Monthly or more often</td>
+      <td>How often schools or offices update it, as routine.</td>
+      </tr>
+      <tr>
+      <td>data_held</td>
+      <td>Data held</td>
+      <td>Administration; Attendance; Learning outcomes; Pupil movement</td>
+      <td>Kinds of data kept in it.</td>
+      </tr>
+      <tr>
+      <td>record_level</td>
+      <td>Record level</td>
+      <td>School totals; Named individuals</td>
+      <td>Whether it holds totals for each school or a record for each person.</td>
       </tr>
       <tr>
       <td>product</td>

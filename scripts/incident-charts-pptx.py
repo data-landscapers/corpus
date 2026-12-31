@@ -400,9 +400,12 @@ def education():
         if any(r["status"] in RUN for r in mine): return 1
         if any(r["country"] == k and r["status"] in RUN and CENSUS in vals(r, "system_type") for r in rows): return 2
         return 3
-    GROUPS = [("An EMIS covering most or all of its schools", "0F3D66"), ("An EMIS in part of the country, or its reach not stated", SKY),
+    GROUPS = [("An EMIS covering most or all schools it is meant for", "0F3D66"), ("An EMIS in part of the country, or its reach not stated", SKY),
               ("No working EMIS found: only a yearly census", RED), ("Neither found running", "A8A79E")]
     at = {k: place(k) for k in by_country}
+    pupils = {r["country"] for r in rows if r["status"] in RUN and "Learner and school records" in vals(r, "system_type")}
+    if {k for k in at if at[k] == 3} <= pupils:
+        GROUPS[3] = ("Neither found running, but a register of pupils is", "A8A79E")
     n = collections.Counter(at.values())
 
     # map

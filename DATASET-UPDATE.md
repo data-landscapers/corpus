@@ -56,6 +56,8 @@ Commit the master, `considered.txt` and the log.
 ```bash
 python scripts/system-pieces.py --nightly   # takes last night's answers, sends tonight's records to Haiku; never waits
 python scripts/system-pieces.py --offers    # cells a session could fill
+python scripts/system-pieces.py --sector education --nightly
+python scripts/system-pieces.py --sector education --offers
 ```
 
-For each offer, open the record and set `reader` in `pieces.csv` to `confirmed` or `refused`; then `--join`. Commit the folder and the log; the build renders the page.
+For each offer, open the record and set `reader` in `pieces.csv` to `confirmed` or `refused`; then `--join`, with `--sector education` for education's. Commit the folder and the log; the build renders the page.

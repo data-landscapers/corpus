@@ -192,7 +192,33 @@ It covers national systems, and others that a public programme relies on across 
 
 Confidence says how well the row is supported. High needs two independent sources, one of them from 2024 or later. Low means one source, or only the supplier's word.
 
-Click a row to see the full record and its sources. The Charts button opens charts of what the systems do, which countries have them, the software they share and who has paid. Health is the first sector; others will follow.
+Click a row to see the full record and its sources. The Charts button opens charts of what the systems do, which countries have them, the software they share and who has paid. [Education systems](/datasets/sector-systems-education/) has a table of its own; other sectors will follow.
+
+
+## Education systems
+
+Public education runs on information systems: software that counts schools and pupils, keeps their records, registers exam candidates, allocates places, manages teachers and pays grants. This table lists them by name, one row per system in each country. It says what each does, whether it is in use, and who is behind it.
+
+It covers national systems, and others that a public programme relies on across several schools. One school's or university's own software is left out. So are learning platforms, digital textbooks and online teaching.
+
+**Many systems called an EMIS are only a yearly school census.** We list a system as an education management information system only if sources show two things, whatever its name:
+
+- **It is updated regularly**: schools or local offices put data in at least once a term. A ministry's standing order to do so counts, and the row says when that is all we found.
+- **It holds two or more kinds of data**: administration, attendance, learning outcomes, and pupil movement such as transfers and dropping out.
+
+A system that fails is listed by what it does, usually as an **annual education census**. A register of pupils or an attendance tool standing alone is **learner and school records**. Inside an EMIS these get no row of their own. Some systems pass the test without being called an EMIS.
+
+An EMIS may reach only some schools, or one state of a federal country. The full record gives its scale where a source does.
+
+**Whether it is in use.** "In use" and "Rolling out" need evidence from 2020 or later that the system works with real data. "Pilot" is a trial, however many schools it has. "Planned" includes systems ordered or launched without proof of use. "Unconfirmed" means it once ran and nothing since 2020 shows that it still does. "Discontinued" needs a source saying that it stopped.
+
+**Who is behind it.** The owner has the stated right to the system, and the manager runs it day to day. The supplier provides the software, the implementer installs it and trains staff, and the funder pays. We fill each only where a source says so.
+
+**A blank means we found no source, not "no".** A missing row does not mean the country has no such system, and a country may update its system more often than our sources say. Some countries publish far more than others, so the number of rows is a poor guide to how digital a school service is.
+
+Confidence says how well the row is supported. High needs two independent sources, one of them from 2024 or later. Low means one source, or only the supplier's word.
+
+Click a row to see the full record and its sources. The Charts button opens a map of which countries have a working EMIS, and charts of what the systems hold and do.
 
 
 ## Institution hosting

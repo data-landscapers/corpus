@@ -49,6 +49,8 @@
       url: https://corpus.data-landscapers.io/datasets/digital-trade-protocol/
     - label: Health systems
       url: https://corpus.data-landscapers.io/datasets/sector-systems/
+    - label: Education systems
+      url: https://corpus.data-landscapers.io/datasets/sector-systems-education/
 - label: Who's Who
   url: https://corpus.data-landscapers.io/whos-who/
 - label: Catalogue

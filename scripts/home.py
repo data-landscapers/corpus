@@ -319,6 +319,7 @@ SECTIONS = (
         ("Cyber incidents", "datasets/cyber-incidents/", "Who was hit, and what officials did."),
         ("Shutdowns & Outages", "datasets/internet-shutdowns/", "Where, when and who ordered them."),
         ("Health systems", "datasets/sector-systems/", "The software that runs public health."),
+        ("Education systems", "datasets/sector-systems-education/", "Who has a working EMIS, and who a census."),
         ("Digital trade protocol", "datasets/digital-trade-protocol/", "Who is close to ratifying."),
         ("Data dictionary", "datasets/metadata/", "What every column means."),
     )),

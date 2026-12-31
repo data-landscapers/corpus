@@ -30,6 +30,10 @@ An anchor that *states* `target="_self"` on an outbound link is honoured for the
 same reason `external_links()` honours it: an emitter that says so should be
 believed, and a linter that overrode it would make the attribute meaningless.
 
+**The ⓘ panel is the exception**: every link in it opens a new tab, our own pages too
+*(Bill, 2026-10-21)*, so the reader keeps the page the panel explains. An on-site link
+inside `<div class="info-pop">` must therefore carry a target, and one without is a finding.
+
 **The URL test runs before the template test, and the order is the whole of it.**
 Written the other way round, a first draft of this file skipped any href holding a
 `+` or an apostrophe as JavaScript — and 221 published source links have one, from
@@ -53,6 +57,7 @@ CORPUS = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(CORPUS / "scripts"))
 from chrome_lib import INTERNAL_HOSTS  # noqa: E402
 
+PANEL = re.compile(r'<div class="info-pop".*?</div>', re.S)
 A_TAG = re.compile(r"<a\b[^>]*>", re.I)
 HREF = re.compile(r"""\bhref\s*=\s*(?:"([^"]*)"|'([^']*)')""", re.I)
 TARGET = re.compile(r"\btarget\s*=", re.I)
@@ -100,7 +105,10 @@ def check_pages(site: Path) -> tuple[list[str], int, int]:
             rel = page.as_posix()
         bare: list[str] = []
         tabbed: list[str] = []
-        for m in A_TAG.finditer(page.read_text(encoding="utf-8", errors="replace")):
+        same: list[str] = []
+        text = page.read_text(encoding="utf-8", errors="replace")
+        panels = [p.span() for p in PANEL.finditer(text)]
+        for m in A_TAG.finditer(text):
             tag = m.group(0)
             h = HREF.search(tag)
             if h is None:
@@ -114,7 +122,10 @@ def check_pages(site: Path) -> tuple[list[str], int, int]:
                     bare.append(url)
             elif kind == "internal":
                 internal += 1
-                if has:
+                if any(s <= m.start() < e for s, e in panels):
+                    if not has:
+                        same.append(url)
+                elif has:
                     tabbed.append(url)
         if bare:
             problems.append(f"{rel}: {len(bare)} outbound link(s) with no target — "
@@ -122,6 +133,9 @@ def check_pages(site: Path) -> tuple[list[str], int, int]:
         if tabbed:
             problems.append(f"{rel}: {len(tabbed)} link(s) that stay on the site open a "
                             f"new tab — first is {tabbed[0][:90]}")
+        if same:
+            problems.append(f"{rel}: {len(same)} link(s) in the info panel that replace the "
+                            f"page — first is {same[0][:90]}")
     return problems, ext, internal
 
 
@@ -170,7 +184,7 @@ def main() -> int:
     for p in problems:
         print(f"  WRONG  {p}")
     if not problems and not a.quiet:
-        print("  ok — every outbound link opens a new tab, every on-site link does not")
+        print("  ok — every outbound link opens a new tab, every on-site link outside the info panel does not")
     return 1 if problems else 0
 
 

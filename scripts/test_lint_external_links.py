@@ -85,6 +85,15 @@ check("the main site counts as on-site here too", rc, 1)
 rc, out = run('<a href="index.html" target="_blank">next</a>')
 check("so does a relative link", rc, 1)
 
+rc, out = run('<div class="info-pop" id="i"><a href="/finance/">F</a></div>')
+check("an on-site link in the info panel with no target exits 1", rc, 1)
+
+rc, _ = run('<div class="info-pop" id="i"><a href="/finance/" target="_blank">F</a></div><a href="/x/">x</a>')
+check("...and with one passes", rc, 0)
+
+rc, _ = run('<div class="info-pop" id="i"><p>x</p></div><a href="/x/" target="_blank">x</a>')
+check("a link after the panel is judged as usual", rc, 1)
+
 print()
 print("a page that keeps it passes")
 rc, _ = run('<a href="https://itweb.africa/a" target="_blank" rel="noopener">s</a>'

@@ -3,12 +3,12 @@ type: design-note
 reader: cc
 title: sector-systems-education.md — the system types for education
 last_reviewed: 2026-12-31
-status: design, scoped 31 December 2026; waits for Bill's agreement to the types, nothing collected
+status: published 31 December 2026, 526 systems in 54 countries
 ---
 
 # Sector systems: education types
 
-Extends `sector-systems.md`, whose rules on rows, status, owner, pieces and collecting stand. This note settles what is different about education. Nothing here is in `lookups/system-types.csv` yet: `system-pieces.py` accepts any type in that file, so education rows there would let health records be filed under them.
+Extends `sector-systems.md`, whose rules on rows, status, owner, pieces and collecting stand. This note settles what is different about education. It has its own master, `outputs/datasets/sector-systems-education/`, and its own page, Education systems, because its columns differ from health's. IDs run on from health's in each country, so the two files can be joined.
 
 ## An EMIS is not a census
 
@@ -32,24 +32,6 @@ Anything else is typed by what it does: a yearly count is `Annual education cens
 - **An EMIS that also carries the census** takes both types, EMIS first.
 - **In doubt, census.** Where a running system is called an EMIS and no source shows how often it is updated, it is `Annual education census` if it produces the yearbook, with `confidence` Low and the gap stated in `comments`. If it produces no yearbook and holds named pupils, it is `Learner and school records`.
 - **A planned system** is typed by what its contract or project paper says it will hold and how often. Where no source says, a planned system called an EMIS keeps that type at `confidence` Low, with the gap in `comments`: planned systems are in no country count. The census it is to replace keeps its own row.
-
-### The test against evidence held
-
-From facts already in the `educationmis` and `educationexchange` studies; the records were not reopened, so these show that the test divides the cases and are not rulings.
-
-| Country | System | Fact held | Type |
-|---|---|---|---|
-| NAM | EMIS | Two collections a year, the Fifteenth School Day Report and the Annual Education Census | Census |
-| TCD | SIGE | Yearbook produced annually | Census |
-| MWI | EMIS | Statistics report is a product of the Annual School Census | Census |
-| TGO | StatEduc with DHIS2 | Annual census, with dashboards on it | Census |
-| SLE | EMIS | Census reports; attendance, teachers and results kept in separate systems; a hub is being built to join them | Census; the hub, by its specification |
-| GMB | EMIS on DHIS2 | Daily attendance reporting, learner records, census | EMIS and census |
-| RWA | SDMS | Enrolment and attendance for each pupil | EMIS |
-| ZAF | LURITS | Named learners linked across years; frequency not shown | Open: EMIS if updated each term, with SA-SAMS, which feeds it |
-| KEN | KEMIS | Consolidates learner records and checks them against examination databases; attendance, marks, transfers and frequency not shown | Learner and school records |
-| UGA | EMIS | The ministry sets update deadlines each term; named learners, staff and transfers | EMIS and census |
-| SWZ | EMIS on DHIS2 | A termly reporting tool; what it covers is not shown | Open |
 
 ## The types
 
@@ -75,7 +57,7 @@ From facts already in the `educationmis` and `educationexchange` studies; the re
 
 ## Four new columns
 
-Blank for health. Each is evidence for the type, so a reader can apply a stricter or looser test than ours.
+Education's file only. Each is evidence for the type, so a reader can apply a stricter or looser test than ours.
 
 | Column | Values |
 |---|---|
@@ -86,21 +68,17 @@ Blank for health. Each is evidence for the type, so a reader can apply a stricte
 
 `dataset-systems.py` then enforces the test: a running system typed EMIS needs `update_frequency` of Each term or more often and two values in `data_held`, each with a quote in the evidence file. `record_reach` stays for patient records only.
 
-## Size
+## What was found
 
-Held `dpi.mis` records whose title or summary is about education: **854**, against 1,836 for health. Of these, 557 name an EMIS or SIGE, and every one of the 54 countries has at least three. Words suggesting regular updating appear in 371, attendance in 240, a school census in 233. These are word counts, not readings: a record saying "real-time" may be announcing a plan.
+**26 countries have an EMIS in use or rolling out; in 27 only a census was found, often one called an EMIS.** Kenya has neither: it keeps a register of pupils. Of the 26, 13 cover most or all of the schools the system is meant for.
 
-**Cost, scaled from health**: about US$0.30 for Haiku to read the 854, and about US$3.20 a country at list price to collect and second-read, so about US$175 for the 54. Education has fewer held records, so more may fall to web search.
+- **Closest calls**: Eswatini (termly returns are shown, what they contain is not), South Sudan's SAMS (no sign of reports arriving after March 2026), Tunisia's Madrassati (few primary schools upload absences) and Tanzania's PReM (a pupil register that also holds results). Each row's `comments` give the doubt.
+- **State systems**: Nigeria's EMIS rows are states'; the federal system is a census.
+- **StatEduc is a census product**: it is in nine countries, and none of them passes on the strength of it.
 
-## Order of work
+## Keeping it up
 
-1. Bill agrees the types and the test.
-2. `system-pieces.py` takes a sector: its own candidate pattern, brief, types and holding file. Education types join `lookups/system-types.csv` in the same commit.
-3. Columns and the EMIS check go into the metadata and `dataset-systems.py`. The published health file does not gain blank columns until education joins it.
-4. `lookups/system-products.csv` gains StatEduc and OpenEMIS. DHIS2 is there already.
-5. Haiku reads the 854 for pieces.
-6. **Five countries first**: GMB, KEN, NAM, SLE and UGA, which between them test every edge above. Then the types are fixed.
-7. The other 49, then publish all 54 (R204).
+`system-pieces.py --sector education --nightly` reads new `dpi.mis` records about education, as for health (`DATASET-UPDATE.md` → *Sector systems*). It offers pieces and fills nothing until a session confirms them. Country drafts, evidence quotes and second readers' verdicts are in `prep/sector-systems-education/`, which is not in git.
 
 ## What this leaves alone
 
