@@ -53,7 +53,7 @@ Asked in order. Each is answered with a date and a link.
   - the President or Prime Minister launched or unveiled it;
   - the Cabinet or head of government set up or named a body to carry it out;
   - a minister told Parliament, or a government communiqué states, that the government or the country has approved or validated it.
-- **What does not adopt it, and leaves it a draft**: a minister's, ministry's or agency's launch, presentation or publication *(Bill, messages-for-bill 132, 2026-11-16)*; its own saying elsewhere that the strategy is adopted, naming no government act; a validation by a workshop, conference or experts, or a ceremony after which it is still to go to Cabinet; approval of a draft for consultation, or a government validation with Council of Ministers adoption still to come; a report that only cites it as existing, in force or being carried out.
+- **What does not adopt it, and leaves it a draft**: a minister's, ministry's or agency's launch, presentation or publication *(Bill, 2026-11-16)*; its own saying elsewhere that the strategy is adopted, naming no government act; a validation by a workshop, conference or experts, or a ceremony after which it is still to go to Cabinet; approval of a draft for consultation, or a government validation with Council of Ministers adoption still to come; a report that only cites it as existing, in force or being carried out.
 - **An earlier adoption stands** when a later source mentions a successor being drafted, until it is ended, replaced or withdrawn.
 - **The ministry that wrote the strategy being responsible for it in general is not a yes to question 3.** The source must name the body or unit given the job.
 - **A body counts for question 3, and money for question 4, only where the source ties it to the strategy.** An AI centre, hub or fund with no strategy behind it is noted. A donor's or company's AI project is noted.
@@ -66,7 +66,7 @@ Asked in order. Each is answered with a date and a link.
 
 ## 4. The norm
 
-The African Union's Continental AI Strategy, adopted in 2024, says member states must develop national AI strategies, with strategies and governance structures in its first phase to 2026. This study asks whether a strategy exists, is adopted, has a body to carry it out and has money behind it; it does not measure the strategy's content or its ethics rules.
+The African Union's Continental AI Strategy, adopted in 2024, says member states must develop national AI strategies, with strategies and governance structures in its first phase to 2026. This study does not measure the strategy's content or its ethics rules.
 
 ## 5. What the run reads
 
@@ -102,4 +102,4 @@ The African Union's Continental AI Strategy, adopted in 2024, says member states
 
 ## Boundary
 
-Nothing here writes to `C:\OSINT` or to `raw/`.
+Nothing here writes to `C:\OSINT`.
