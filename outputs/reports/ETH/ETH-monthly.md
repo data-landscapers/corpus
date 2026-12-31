@@ -1,11 +1,11 @@
 ---
 title: Ethiopia — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+compiled: 2026-12-31
+period: 2026-11-01 to 2026-12-31
 place: ETH
-ledger_rows: 94
+ledger_rows: 104
 not_held: 4
-record: bf3372e0878e
+record: a4b0620190fe
 ---
 
 # News, Nov – Dec 2026
@@ -425,6 +425,22 @@ Safaricom's net income rose 35.9% to KES 58.2 billion in the six months to 30 Se
 **[Ethiopia: connectivity down 30%](https://geocables.com/cable-news/ethiopia-connectivity-drop-20261227)** — GeoCables, 27 December 2026
 
 GeoCables measured a drop of about 30% in Ethiopia's connectivity from 09:30 UTC on 27 December 2026. The fall had lasted seven hours at the time of capture, with some networks unreachable from outside.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopia: connectivity down 27% for 10 h](https://geocables.com/cable-news/ethiopia-connectivity-drop-20261229)** — GeoCables, 29 December 2026
+
+Answering networks down 27% for 10 hours from 22:55 UTC, measured by GeoCables; no cause established.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopia: connectivity down 30% for 9 h](https://geocables.com/cable-news/ethiopia-connectivity-drop-20261231)** — GeoCables, 31 December 2026
+
+Network measurements show answering networks down 30% for nine hours from midnight UTC; no cause given.
 
 </div>
 
@@ -990,6 +1006,20 @@ Addis Ababa's transport bureau said in December 2026 that it is preparing one sm
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Ethiopian Securities Exchange trading system and Neway mobile app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Stock Exchange Earns Nearly 11 Times More from Bank Deposits than Trading Fees](https://www.thereporterethiopia.com/54330/)** — The Reporter, 29 December 2026
+
+Ethiopian exchange's annual report: Fayda and securities-depository integration delays held back repo market.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Addis Ababa public transport smart payment card</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -1062,6 +1092,90 @@ Ethiopia's Ministry of Revenues is expected to launch its digital excise tax sta
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic invoice management system (revenue ministry)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Implementation Status and Results Report: Governance Modernization to Enable Efficient Service Delivery Project (P178808), Seq No 4](https://documents1.worldbank.org/curated/en/099121326151525351/pdf/P178808-9c1645c2-073e-4588-a6eb-e0067df6c9e3.pdf)** — World Bank, 13 December 2026
+
+99.7% of federal budget on IFMIS, e-GP at 37.8% of procurement value; ratings downgraded.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated Budget and Expenditure System (IBEX)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Implementation Status and Results Report: Governance Modernization to Enable Efficient Service Delivery Project (P178808), Seq No 4](https://documents1.worldbank.org/curated/en/099121326151525351/pdf/P178808-9c1645c2-073e-4588-a6eb-e0067df6c9e3.pdf)** — World Bank, 13 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated Civil Service Management Information System (ICSMIS)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Implementation Status and Results Report: Governance Modernization to Enable Efficient Service Delivery Project (P178808), Seq No 4](https://documents1.worldbank.org/curated/en/099121326151525351/pdf/P178808-9c1645c2-073e-4588-a6eb-e0067df6c9e3.pdf)** — World Bank, 13 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated Financial Management Information System (IFMIS)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Implementation Status and Results Report: Governance Modernization to Enable Efficient Service Delivery Project (P178808), Seq No 4](https://documents1.worldbank.org/curated/en/099121326151525351/pdf/P178808-9c1645c2-073e-4588-a6eb-e0067df6c9e3.pdf)** — World Bank, 13 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Revenue ministry e-tax system</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Implementation Status and Results Report: Governance Modernization to Enable Efficient Service Delivery Project (P178808), Seq No 4](https://documents1.worldbank.org/curated/en/099121326151525351/pdf/P178808-9c1645c2-073e-4588-a6eb-e0067df6c9e3.pdf)** — World Bank, 13 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tax database warehouse</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Implementation Status and Results Report: Governance Modernization to Enable Efficient Service Delivery Project (P178808), Seq No 4](https://documents1.worldbank.org/curated/en/099121326151525351/pdf/P178808-9c1645c2-073e-4588-a6eb-e0067df6c9e3.pdf)** — World Bank, 13 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -1073,6 +1187,14 @@ Ethiopia's Ministry of Revenues is expected to launch its digital excise tax sta
 **[Addis Abeba Charges Bidders for E-tender Files](https://addisfortune.news/addis-abeba-charges-bidders-for-e-tender-files)** — Addis Fortune, 1 November 2026
 
 Addis Ababa's city administration now charges bidders 200 to 2,000 birr to download tender documents from its electronic procurement platform. The documents were free during a year-long pilot. The platform runs in 60 institutions, and 54 more are expected to join this fiscal year.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Implementation Status and Results Report: Governance Modernization to Enable Efficient Service Delivery Project (P178808), Seq No 4](https://documents1.worldbank.org/curated/en/099121326151525351/pdf/P178808-9c1645c2-073e-4588-a6eb-e0067df6c9e3.pdf)** — World Bank, 13 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
 
 </div>
 
@@ -1115,6 +1237,20 @@ Ethiopia's Accounting and Auditing Board is moving professional licence renewals
 **[Germany’s KfW Moves to Overhaul Ethiopia’s DBE Credit System amid IMF Reforms](https://www.thereporterethiopia.com/53946/)** — The Reporter Ethiopia, 10 December 2026
 
 Germany's KfW is recruiting consultants to redesign credit processes at the Development Bank of Ethiopia and build a new loan origination system. The Reporter said on 10 December 2026 that the budget has not been disclosed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Governance modernisation project</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Implementation Status and Results Report: Governance Modernization to Enable Efficient Service Delivery Project (P178808), Seq No 4](https://documents1.worldbank.org/curated/en/099121326151525351/pdf/P178808-9c1645c2-073e-4588-a6eb-e0067df6c9e3.pdf)** — World Bank, 13 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
 
 </div>
 
@@ -1356,6 +1492,20 @@ Summarised under [Standards](#standards).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI Institute memoranda with four institutions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ethiopian AI Institute signs collaboration agreements with four institutions to strengthen national AI ecosystem](https://techreviewafrica.com/news/9089/ethiopian-ai-institute-signs-collaboration-agreements-with-four-institutions-to-strengthen-national-ai-ecosystem)** — Tech Review Africa, 31 December 2026
+
+MoUs with Addis Media Network, Sadar, NetApp Network and Yagout Pay; no values, terms or signing date given.
+
+</div>
+
+</div>
+
 ### ICT Industry
 
 <div class="monthly-story" markdown="1">
@@ -1461,8 +1611,26 @@ Ethiopia's innovation minister set out five startup priorities for the next five
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
+<a href="#training-and-skills">Training and skills</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#research-institutions">Research institutions</a>
 </nav>
+
+### Training and skills
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Civil-service learning management system</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Implementation Status and Results Report: Governance Modernization to Enable Efficient Service Delivery Project (P178808), Seq No 4](https://documents1.worldbank.org/curated/en/099121326151525351/pdf/P178808-9c1645c2-073e-4588-a6eb-e0067df6c9e3.pdf)** — World Bank, 13 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+</div>
 
 ### Research institutions
 
