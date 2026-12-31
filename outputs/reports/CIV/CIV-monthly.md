@@ -1,11 +1,11 @@
 ---
 title: Cote d'Ivoire — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+compiled: 2026-12-31
+period: 2026-11-01 to 2026-12-31
 place: CIV
-ledger_rows: 123
+ledger_rows: 126
 not_held: 9
-record: d40b10ed92eb
+record: cf3262c48a33
 ---
 
 # News, Nov – Dec 2026
@@ -1032,6 +1032,20 @@ Côte d'Ivoire's commerce ministry estimates e-commerce at about CFA 248 billion
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Finance ministry warning against CinetPay SAS</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Communiqué relatif à l’exercice illégal d’activités de services de paiement par la structure dénommée « CINETPAY SAS »](https://www.fratmat.info/article/2647556/communiques-documents/communique-relatif-a-lexercice-illegal-dactivites-de-services-de-paiement-par-la-structure-denommee-cinetpay-sas-)** — Fraternite Matin, 30 December 2026
+
+Finance ministry: CinetPay SAS offers payment services unlicensed, using a licensed firm's name and branding.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -1093,6 +1107,20 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 **[Côte d’Ivoire : Les startups numériques ont désormais leur portail](https://cadreco.media/numerique/2026/cote-divoire-les-startups-numeriques-ont-desormais-leur-portail)** — CADRECO, 26 December 2026
 
 Côte d'Ivoire's digital startup portal is online. It gives a single window for the startup label and for registration on the national register set up under a November 2023 law.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National motorcycle identification operation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sécurité routière : Oumar Sacko décoré](https://www.fratmat.info/article/2647538/societe/securite-routiere-oumar-sacko-decore)** — Fraternite Matin, 30 December 2026
+
+Digitised registration handled over 200,000 files in ten months; 68,000 motorbikes recorded since 7 December.
 
 </div>
 
@@ -1256,6 +1284,14 @@ Côte d'Ivoire's single window for vehicles reported on 17 December 2026 that mo
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Sécurité routière : Oumar Sacko décoré](https://www.fratmat.info/article/2647538/societe/securite-routiere-oumar-sacko-decore)** — Fraternite Matin, 30 December 2026
+
+Summarised under [Registries](#registries).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1323,6 +1359,20 @@ Côte d'Ivoire's justice ministry reports 1,718,097 validated requests on its e-
 **[Hadj 2027 : les pèlerins de la diaspora pourront préparer leur pèlerinage en ligne dès le 9 janvier](https://www.linfodrome.com/societe/129261-hadj-2027-les-pelerins-de-la-diaspora-pourront-preparer-leur-pelerinage-en-ligne-des-le-9-janvier)** — Linfodrome, 28 December 2026
 
 Côte d'Ivoire's Hajj Commission has introduced a free online training platform for diaspora pilgrims on the state quota (December 2026). Courses start on 9 January 2027, with nine modules and some material in Dioula.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic voting in the National Assembly</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Assemblée nationale : Patrick Achi dresse le bilan d’une première année de législature marquée par 42 textes adoptés](https://www.fratmat.info/article/2647574/politique/assemblee-nationale-patrick-achi-dresse-le-bilan-dune-premiere-annee-de-legislature-marquee-par-42-textes-adoptes)** — Fraternite Matin, 31 December 2026
+
+42 texts adopted in first year; AI use and possible electronic voting named among modernisation priorities.
 
 </div>
 
