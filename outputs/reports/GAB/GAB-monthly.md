@@ -1,11 +1,11 @@
 ---
 title: Gabon — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+compiled: 2026-12-31
+period: 2026-11-01 to 2026-12-31
 place: GAB
-ledger_rows: 61
+ledger_rows: 66
 not_held: 9
-record: 02d70735f0bc
+record: d571b67053e8
 ---
 
 # News, Nov – Dec 2026
@@ -14,6 +14,8 @@ record: 02d70735f0bc
 
 <nav class="article-toc monthly-toc" aria-label="Sections in this report">
 <a href="#governance">Governance</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#finance">Finance</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -180,6 +182,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Customs taxation of imported and downloaded software</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Taxation des logiciels : Camille Lendeme alerte sur les risques d’une application sans cadre adapté](https://www.gabonreview.com/taxation-des-logiciels-camille-lendeme-alerte-sur-les-risques-dune-application-sans-cadre-adapte/)** — GabonReview, 30 December 2026
+
+Customs expert says Gabon's 2026 levy on downloaded software cannot be applied without implementing texts.
+
+</div>
+
+</div>
+
 ### Data protection
 
 <div class="monthly-story" markdown="1">
@@ -321,6 +337,28 @@ In December 2026 the spokesperson of Gabon's communication professionals' associ
 **[Éric Otsetse et Gide Ondo Ndong : une incarcération qui enflamme la toile](https://union.sonapresse.com/fr/eric-otsetse-et-gide-ondo-ndong-une-incarceration-qui-enflamme-la-toile)** — L'Union - Sonapresse, 5 December 2026
 
 Online activist Éric Otsetse and Gide Ondo Ndong were placed in ten-day provisional detention in Libreville on 30 November 2026. The case follows a 9 November video questioning Housing Minister Mays Mouissi, including about his property. The detention has reopened debate on freedom of expression online.
+
+</div>
+
+</div>
+
+## Finance
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
+<a href="#domestic-budget-appropriations-and-expenditure">Domestic budget appropriations and expenditure</a>
+</nav>
+
+### Domestic budget appropriations and expenditure
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital economy ministry 2027 budget request</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Voeux du Président de la République à la Nation](https://union.sonapresse.com/fr/voeux-du-president-de-la-republique-la-nation)** — L'Union - Sonapresse, 31 December 2026
+
+Gabon's New Year address ties public-finance modernisation and digitalisation to transparency.
 
 </div>
 
@@ -504,6 +542,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National transport company (CNT) ticketing and top-up application</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Transports : la CNT entre en activité avec 223 véhicules](https://union.sonapresse.com/fr/transports-la-cnt-entre-en-activite-avec-223-vehicules)** — L'Union - Sonapresse, 31 December 2026
+
+New state bus company sells daily electronic pass, app top-up and real-time fleet monitoring.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -515,6 +567,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[Guide de la Formalisation des Entreprises au Gabon](https://www.investingabon.ga/mediatheque/download/19)** — ANPI-Gabon, 1 November 2026
 
 Gabon's investment promotion agency, ANPI-Gabon, published a November 2026 guide to business formalisation, from registration to deregistration. It sets a target of registering a business within 48 hours when the file is complete. It also shows which files can be handled on the online investment desk.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Land titles issued</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Voeux du Président de la République à la Nation](https://union.sonapresse.com/fr/voeux-du-president-de-la-republique-la-nation)** — L'Union - Sonapresse, 31 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
 
 </div>
 
@@ -1047,6 +1113,20 @@ Gabon's social affairs minister met World Bank representatives in Libreville on 
 **[SNDS 2026-2030 : Deuxième mission de l'expert international Alain Brilleau à l'INSTAT Gabon](https://new.instatgabon.org/fr/actualite/snds-2026-2030-deuxieme-mission-de-l-expert-international-alain-brilleau-a-l-instat-gabon)** — INSTAT Gabon, 1 November 2026
 
 International expert Alain Brilleau held a second mission at Gabon's statistics institute in Libreville from 1 to 13 November 2026. It prepares three documents: an evaluation of the 2023-2025 strategy, a diagnosis of the national statistical system, and strategic orientations for 2026-2030. The work falls under the World Bank-financed regional statistics project.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National statistical system and its governing law</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le Conseil d'administration tient sa session ordinaire](https://new.instatgabon.org/fr/actualite/instat-gabon-le-conseil-d-administration-tient-sa-session-ordinaire)** — INSTAT Gabon, 4 December 2026
+
+INSTAT Gabon board approves 2027 budget and senior recruitment; statistics directorate assets still moving over.
 
 </div>
 
