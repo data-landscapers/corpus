@@ -110,6 +110,7 @@ python scripts/study-update.py next           # any other cycle
 
     ```bash
     python scripts/study-update.py done {id} {key} --minutes <n> --tokens <M> --staged <n>
+    python scripts/search-yield.py --write   # which earlier searches moved a cell
     python scripts/log-line.py rebuild "{id} {key}: <n> cells reassessed, <n> moved; <n> searched, <n> staged; <M>M tokens — ok"
     ```
 

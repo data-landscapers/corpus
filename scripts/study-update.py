@@ -61,7 +61,8 @@ import study_lib  # noqa: E402
 
 ROTATION = os.path.join(study_lib.CORPUS, "corpus-logs", "maturity-review.csv")
 ROTATION_FIELDS = ["study", "key", "indicator_id", "last_reviewed", "minutes", "tokens", "staged",
-                   "agreement", "rulings"]
+                   "agreement", "rulings",
+                   "searched", "search_admitted", "search_moved"]   # search-yield.py (R220)
 COST_FIELDS = ["minutes", "tokens", "staged"]
 AGREE_FLOOR = 70           # per cent: a ladder read two ways this often is rewritten (R185)
 RULINGS_CAP = 3            # rulings since the ladder was last rewritten (R185)

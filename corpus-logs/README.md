@@ -21,7 +21,7 @@ One line a file or folder, read by `scripts/inventory.py` as its purpose (R168).
 - `link-check.csv`: every outbound source link, its state and its archive copy.
 - `link-dead/`: each day's newly dead links, for repair.
 - `manifests/`: the OSINT cycle manifests Corpus has read, kept for the cost and freshness history.
-- `maturity-review.csv`: per maturity study, its last review, cost, second-drafter agreement and rulings.
+- `maturity-review.csv`: per maturity study, its last review, cost, second-drafter agreement and rulings; and of its last search, countries searched, documents admitted and searches that moved a cell (R220).
 - `mirror-ffs/`: FreeFileSync's reports from the nightly mirror.
 - `mirror_log.md`: one line per nightly mirror run.
 - `osint-backup.json`: the state of the second copy of OSINT's git-ignored files.
