@@ -116,3 +116,9 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-12-27,MDG,dpi.id--authentication,fact,2,2,MDG-003;MDG-002;MDG-001,"Government systems sign the messages they exchange with national certificates. This does not confirm a person's identity, so the stage does not change."
 2026-12-27,UGA,dpi.id--authentication,fact,5,5,UGA-030;UGA-028;UGA-029;UGA-022;UGA-050,The UGPass app listing and the IT authority describe an identity wallet with verifiable credentials. This confirms the top rung the cell already held.
 2026-12-27,ZMB,dpi.id--authentication,fact,3,4,ZMB-019;ZMB-016;ZMB-001,"The government's mobile app signs people in and signs documents across public services, with over 50,000 downloads. No source yet shows it used to prove identity to others."
+2026-12-31,DJI,dpi.id--authentication,ruling,5,4,DJI-003,The top stage needs a published figure for use of the digital ID; an app in service with no figure is not volume.
+2026-12-31,EGY,dpi.id--authentication,ruling,5,4,EGY-016;EGY-035,The top stage needs a published figure for use of the digital ID; an app in service with no figure is not volume.
+2026-12-31,GHA,dpi.id--authentication,ruling,5,4,GHA-034,The top stage needs a published figure for use of the digital ID; an app in service with no figure is not volume.
+2026-12-31,MRT,dpi.id--authentication,ruling,5,4,MRT-002,The top stage needs a published figure for use of the digital ID; an app in service with no figure is not volume.
+2026-12-31,MUS,dpi.id--authentication,ruling,5,4,MUS-009,The top stage needs a published figure for use of the digital ID; an app in service with no figure is not volume.
+2026-12-31,SDN,dpi.id--authentication,ruling,5,4,SDN-011,The top stage needs a published figure for use of the digital ID; an app in service with no figure is not volume.

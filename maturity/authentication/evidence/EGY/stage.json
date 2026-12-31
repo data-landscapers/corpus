@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "authentication",
-      "stage": "5",
+      "stage": "4",
       "service": "inservice",
       "reach": "several",
-      "remote": "wallet",
+      "remote": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "EGY-031;EGY-030;EGY-005;EGY-007;EGY-013",
-      "gaps": "How many people use the digital identity app is not stated.",
-      "note": "Reassessed 2026-11-12: from 7 November 2026 citizens prove identity in the digital identity app by face scan to get a remote power of attorney (EGY-031, EGY-030), which answers question 4 over the October statement that the checks were still being developed. The Digital Egypt identity serving several bodies holds the rungs below.",
-      "as_at": "2026-11-12"
+      "stage_sources": "EGY-016;EGY-035",
+      "gaps": "No figure found for how many people use the app to prove who they are online.",
+      "note": "Authentication is used across services. The digital ID app in service has no published figure for use, and an app in service is not volume, so not 5.",
+      "as_at": "2026-12-31"
     }
   ]
 }

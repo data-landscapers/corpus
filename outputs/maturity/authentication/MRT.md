@@ -10,4 +10,4 @@
 
 ***Also on file***. [Houwiyeti](<https://techrek.info/fr/houwiyeti-de-nouveau-operationnelle-de-la-maintenance-periodique-a-la-question-de-la-souverainete-numerique/>); [Khadamati](<https://techrek.info/fr/houwiyeti-de-nouveau-operationnelle-de-la-maintenance-periodique-a-la-question-de-la-souverainete-numerique/>); [Private financial applications (unnamed)](<https://techrek.info/fr/houwiyeti-de-nouveau-operationnelle-de-la-maintenance-periodique-a-la-question-de-la-souverainete-numerique/>); [Government e-services portal](<https://idtechwire.com/mauritania-launches-digital-id-for-e-services-built-on-tech5-platform>); [SIGPTS](<https://www.biometricupdate.com/202505/african-nations-making-digital-id-gains-in-the-face-of-common-challenges>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No figure has been found for how many people use the app to prove who they are online.

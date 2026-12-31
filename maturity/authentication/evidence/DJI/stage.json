@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "authentication",
-      "stage": "5",
+      "stage": "4",
       "service": "inservice",
       "reach": "several",
-      "remote": "wallet",
+      "remote": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "DJI-004;DJI-003;DJI-014",
-      "gaps": "The supplier describes Mobile ID as still in a pilot phase ahead of full rollout (DJI-016), against the Interior Ministry's and ANSIE's accounts of it in service. No figure for users is held.",
-      "note": "The Interior Ministry and the national information systems agency describe Mobile ID in service for online authentication, which outweighs the supplier's undated statement that it is still a pilot.",
-      "as_at": "2026-12-27"
+      "stage_sources": "DJI-003",
+      "gaps": "No figure found for how many people use the app to prove who they are online. The supplier describes Mobile ID as in a pilot phase ahead of full rollout (DJI-016), against the Interior Ministry's and ANSIE's accounts of it in service.",
+      "note": "Authentication is used across services. The digital ID app in service has no published figure for use, and an app in service is not volume, so not 5.",
+      "as_at": "2026-12-31"
     }
   ]
 }

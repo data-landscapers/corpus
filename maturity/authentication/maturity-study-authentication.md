@@ -31,7 +31,7 @@ Asked in order. Each is answered with a date and a link.
 | 1 | Is an authentication service under way? | A source from the last three years says an authentication, e-signature or PKI service is authorised, contracted or piloted |
 | 2 | Is one in service? | A source from the last three years says one is in use: a certification authority operating, or an online check of the ID for one system |
 | 3 | Do several services or channels use it? | A source from the last three years says authentication is used across services or channels: licensed trust service providers, a verification service used by several bodies, mobile ID |
-| 4 | Can people prove who they are remotely with a digital ID? | A source from the last three years says a mobile ID app, digital ID wallet or signed digital credential is in service for people to prove their identity online |
+| 4 | Can people prove who they are remotely with a digital ID? | A source from the last three years says a mobile ID app, digital ID wallet or signed digital credential is in service for people to prove their identity online, and a source gives a figure for its users, downloads, sign-ups or checks |
 
 ## 3. The ladders
 
@@ -47,6 +47,7 @@ Asked in order. Each is answered with a date and a link.
 
 **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114; method §3.3)*. **State acceptance applies to every rung** *(Bill, 2026-10-23)*: an authentication service, e-signature, mobile ID or digital wallet counts toward a rung only where the state accepts it, by recognising it in law, running it or having it run for a state body, or accepting it for access to state services. A private or vendor app the authorities do not recognise counts for nothing. `study.json` holds this as three aspects: `service` (`inservice`, `underway`, `none`) for stage 1 and questions 1 and 2, `reach` (`several`) for 3 and `remote` (`wallet`) for 4.
 
+- **An app in service is not volume** *(Bill, 2026-12-31, message 233; his rule of 2026-12-14)*: question 4 needs a figure for use. Djibouti, Egypt, Ghana, Mauritania, Mauritius and Sudan, with an app in service and no figure, fall 5→4; Seychelles stays at 4.
 - **Banks checking IDs against the register are one service** *(Bill, 2026-11-09, message 111)*: several banks and lenders are not several bodies for rung 4. Lesotho and Eswatini stay at 3.
 
 ## 4. The norm

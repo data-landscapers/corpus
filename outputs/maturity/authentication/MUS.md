@@ -10,4 +10,4 @@
 
 ***Also on file***. [MauPass](<https://oecd-opsi.org/innovations/maupass/>); [MoKloud digital safe](<https://oecd-opsi.org/innovations/maupass/>); [Central Population Database](<https://oecd-opsi.org/innovations/maupass/>); [Acuant Trusted Identity Platform](<https://oecd-opsi.org/innovations/maupass/>); [Central KYC system](<https://www.bom.mu/sites/default/files/opening_remarks_governor_harvesh_seegolam_signing_of_mous_15_april_2022.pdf>); [InfoHighway](<https://www.bom.mu/sites/default/files/opening_remarks_governor_harvesh_seegolam_signing_of_mous_15_april_2022.pdf>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No figure has been found for how many people use the app to prove who they are online.

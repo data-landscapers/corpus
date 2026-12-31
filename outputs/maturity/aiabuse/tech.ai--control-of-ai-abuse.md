@@ -22,9 +22,9 @@ The Continental AI Strategy asks for risk-based regulation, an independent overs
 |---|---|
 | 5 Mature | 0 |
 | 4 Operating | 5 |
-| 3 Established | 15 |
+| 3 Established | 14 |
 | 2 Nascent | 13 |
-| 1 Absent | 10 |
+| 1 Absent | 11 |
 | Unplaced | 1 |
 | No evidence | 10 |
 
@@ -100,13 +100,6 @@ A rule addressing a harm from AI was in force in 2026; a designated authority is
 
 - MyJoyOnline says Ghana's Cybersecurity Act, 2020 (Act 1038), covering impersonation, fraud and other cyber offences, can be applied to AI-assisted crimes such as voice cloning and manipulated videos used in scams, though it does not regulate AI itself ([source, 2026-06-30](https://www.myjoyonline.com/when-ai-lies-the-rising-danger-of-deepfakes-ai-cloning/)).
 
-### Guinea: 3 Established
-
-A rule addressing a harm from AI was in force in 2026; a designated authority is not on record.
-
-- The Haute Autorité de la Communication's decision N°016/HAC/P/2026 of 25 April 2026, effective immediately, has article 17 strictly forbidding AI-manipulated deceptive content and deepfakes in private media coverage of the 31 May 2026 elections, with sanctions up to suspension from the campaign ([source, 2026-04-25](https://topafrica.org/elections-2026-en-guinee-la-hac-encadre-la-couverture-mediatique-des-medias-prives/)).
-- On 28 November 2025 the HAC president announced a formal ban on all media, including their social-media channels, broadcasting AI-generated speech or images during the 28 December presidential campaign, to prevent manipulation; no sanctions schedule is stated ([source, 2025-11-28](https://guineematin.com/2025/11/28/campagne-electorale-la-hac-interdit-aux-medias-de-publier-des-contenus-generes-par-lintelligence-artificielle/)).
-
 ### Kenya: 3 Established
 
 A 2019 data protection act is reported to regulate automated decisions; an AI Commissioner is only in a 2026 bill a Senate committee opposed.
@@ -119,7 +112,6 @@ A 2019 data protection act is reported to regulate automated decisions; an AI Co
 A 2026 law and broadcast decision address AI election content; no body designated by law over AI harms has been found.
 
 - EuroMedAI says Organic Law No. 53.25, promulgated by Dahir No. 1.25.70 on 16 January 2026, names AI tools among the means of electoral offences, including a new Article 51 bis on fabricated content, with penalties of 2 to 5 years and MAD 50,000-100,000 ([source, 2026-01-16](https://euromedai.org/en/ai-morocco-2026-elections-legal-framework/)).
-- The Leveraged Years says article 6 of CSCA decision 50-26, deliberated on 16 June 2026, bars licensed radio and television from broadcasting AI-generated or AI-transformed election content liable to mislead the public or harm the integrity of the electoral debate, with a narrow labelled exception, for the election period from 15 August 2026 ([source, 2026-06-16](https://www.theleveragedyears.com/ai-regulation-news/morocco-haca-decision-50-26-electoral-ai-content-2026)).
 - A TelQuel opinion article states that Morocco's data-protection Law 09-08 applies to AI-era processing, its article 11 restricting decisions with legal effects based solely on certain automated profiling and its article 7 giving a right to know the logic of automated processing ([source, 2026-12-13](https://telquel.ma/instant-t/2026/12/13/proteger-les-donnees-a-lere-de-lia-le-maroc-peut-il-encore-se-contenter-de-sa-loi-de-2009_2022818/)).
 
 ### Niger: 3 Established
@@ -139,7 +131,7 @@ A rule addressing a harm from AI was in force in 2025; a designated authority is
 A rule addressing a harm from AI was in force in 2026; a designated authority is not on record.
 
 - SAPS Free State says section 68 of Act 68 of 1995 prohibits falsely presenting oneself as a police member or implying a connection to the service, and warns this can apply to AI-generated and face-swapped images in SAPS uniform ([source, 2026-09-07](https://www.itweb.co.za/article/saps-sounds-alarm-over-ai-generated-police-images/lwrKx73YyNOqmg1o)).
-- The Electoral Commission of South Africa promulgated the Electoral Code of Conduct Countering Disinformation on 4 September 2026 under section 88(a) of the Municipal Electoral Act, in force immediately until the election results, requiring parties and candidates to label AI-generated content clearly, with the Electoral Code of Conduct's sanctions ([source, 2026-09-04](https://www.gov.za/news/media-statements/electoral-commission-introduces-new-disinformation-code-ahead-2026-local)).
+- Cliffe Dekker Hofmeyr says section 16 of the Cybercrimes Act 19 of 2020 criminalises disclosing intimate images without consent and extends to simulated images, so a deepfake is not exempt, and the Electoral Act 73 of 1998 prohibits publishing false information meant to influence elections ([source, 2026-03-18](https://www.cliffedekkerhofmeyr.com/en/news/publications/2026/South-Africa/Technology-Communications/corporate-and-commercial-and-technology-and-communications-alert-18-march-Social-media-and-AI-Legal-risks-and-South-Africas-response)).
 
 ### Uganda: 3 Established
 
@@ -268,6 +260,12 @@ A 2026 source says nothing addresses harms from AI.
 A 2026 source says nothing addresses harms from AI.
 
 - Levellers states that as of June 2026 Eritrea has no dedicated AI law, no AI oversight body and no statutory right not to be subject to automated decision-making ([source, 2026-06-08](https://www.levellers.ai/what-is/ai-regulation-eritrea)).
+
+### Guinea: 1 Absent
+
+In 2025 a senior official said Guinea has no law on AI; bans on AI content since then covered single election campaigns.
+
+- The ministry's secretary-general says Guinea has no legislative or regulatory framework on AI and has adopted no AI-specific law ([source, 2025-10-14](https://lepunch.net/2025/10/14/intelligence-artificielle-la-guinee-sengage-vers-une-strategie-nationale-via-un-atelier-diagnostic/)).
 
 ### Lesotho: 1 Absent
 

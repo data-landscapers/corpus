@@ -9,9 +9,9 @@
       "enforced": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "ZAF-001;ZAF-003",
+      "stage_sources": "ZAF-001;ZAF-006",
       "gaps": "No source found since October 2023 says a body is designated with a mandate over AI.",
-      "note": "The Electoral Commission's code of 4 September 2026 binds parties to label AI content and bars deceptive synthetic content, a rule in force that meets question 2. The Commission applies it as the electoral body, with no designation over AI.",
+      "note": "The police say section 68 of the SAPS Act can apply to AI-generated images, and section 16 of the Cybercrimes Act covers simulated intimate images: rules in force that meet question 2. No body is designated over AI. The Electoral Commission code lapses with the 2026 results and does not count.",
       "as_at": "2026-11-24"
     }
   ]

@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "authentication",
-      "stage": "5",
+      "stage": "4",
       "service": "inservice",
       "reach": "several",
-      "remote": "wallet",
+      "remote": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MRT-007;MRT-002",
-      "gaps": "",
-      "note": "Rebuild: the Houwiyeti app holds a phone-stored digital ID verified by selfie for e-government login (MRT-007), and public and private services verify users through it (MRT-002). Top rung.",
-      "as_at": "2026-10-22"
+      "stage_sources": "MRT-002",
+      "gaps": "No figure found for how many people use the app to prove who they are online.",
+      "note": "Authentication is used across services. The digital ID app in service has no published figure for use, and an app in service is not volume, so not 5.",
+      "as_at": "2026-12-31"
     }
   ]
 }

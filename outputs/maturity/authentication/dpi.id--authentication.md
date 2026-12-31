@@ -20,8 +20,8 @@ The African Union's interoperability framework and the AfCFTA Digital Trade Prot
 
 | Stage | Countries |
 |---|---|
-| 5 Mature | 14 |
-| 4 Operating | 15 |
+| 5 Mature | 8 |
+| 4 Operating | 21 |
 | 3 Established | 8 |
 | 2 Nascent | 11 |
 | 1 Absent | 0 |
@@ -37,24 +37,6 @@ People could prove who they are online with a digital ID in 2024.
 - The page says citizens holding the National ID Card can obtain the CMDCV online and authenticate with a PIN plus a one-time code received by SMS or through the CMDCV mobile application, with a qualified electronic signature ([source, 2024](https://portal-autentika.gov.cv/en/cabo-verde-mobile-digital-key)).
 - IMIJ states SNIAC supplies identification and authentication (e-ID) data and services to dozens of public and private bodies, including banks and insurers, through more than 134 configured services/APIs and over 30 million requests ([source, 2026-01-12](https://imij.gov.cv/noticias/cms-noticia-24)).
 
-### Djibouti: 5 Mature
-
-People could prove who they are online with a digital ID in 2026.
-
-- The Interior Ministry says Mobile ID, a smartphone digital identity, lets citizens carry out administrative procedures remotely ([source, 2026-02-10](https://interieur.gouv.dj/forum-sur-lidentite-numerique-et-lancement-du-projet-mobile-id/)).
-- The Interior Ministry says partner administrations use Mobile ID's authentication services, without direct access to the databases ([source, 2026-02-10](https://interieur.gouv.dj/forum-sur-lidentite-numerique-et-lancement-du-projet-mobile-id/)).
-- ANSIE's help page says residents holding a national ID can use the Djibouti Mobile ID app, activated at a registration office, to authenticate to online services ([source, 2026](https://mobileid.dj/help)).
-
-### Egypt: 5 Mature
-
-From November 2026 citizens proved who they are online in a state identity app for a justice service; how many use it is not known.
-
-- Vetogate reports that citizens prove identity online in the digital identity app by a face scan matched to the biometric record in state databases, to obtain a remote power of attorney through the Digital Egypt platform from 7 November 2026 ([source, 2026-11-07](https://www.vetogate.com/5767586)).
-- Vetogate reports that the Ministries of Justice and of Communications launched on 7 November 2026 a remote power of attorney service that verifies identity through the digital identity app and completes it with an approved electronic signature ([source, 2026-11-07](https://www.vetogate.com/5767586)).
-- Egypt's Public Prosecution announced on 10 September 2026 that access to its electronic portal's personal-status document copy services is limited to users whose identity is verified through the Digital Egypt portal's digital identity ([source, 2026-09-10](https://www.youm7.com/story/2026/9/10/%D8%A7%D9%84%D9%86%D9%8A%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D8%AA%D8%B7%D9%84%D9%82-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D8%B3%D8%AA%D8%AE%D8%B1%D8%A7%D8%AC-%D9%88%D8%AB%D8%A7%D8%A6%D9%82-%D8%A7%D9%84%D8%AD%D8%A7%D9%84%D8%A9-%D8%A7%D9%84%D8%B4%D8%AE%D8%B5%D9%8A%D8%A9-%D8%B9%D8%A8%D8%B1-%D8%A8%D9%88%D8%A7%D8%A8%D8%AA%D9%87%D8%A7/7541763)).
-- The Ministry of Social Solidarity launched on 29 August 2026 phase one of its digital foster-family services system, which the ICT ministry says is linked to the digital identity system so citizens can sign in securely ([source, 2026-08-29](https://www.youm7.com/story/2026/8/29/التضامن-تطلق-أولى-مراحل-منظومة-الخدمات-الرقمية-الخاصة-بالأسر-البديلة/7529204)).
-- The Public Prosecution says its criminal-judgment enquiry service is provided through the enquirer's digital identity system, with the Ministry of Communications and IT, to verify the identity of the person asking ([source, 2026-07-27](https://gate.ahram.org.eg/News/5838334.aspx)).
-
 ### Ethiopia: 5 Mature
 
 In 2026 people opened bank accounts remotely with their national digital ID; no source found says how many use its wallet.
@@ -63,14 +45,6 @@ In 2026 people opened bank accounts remotely with their national digital ID; no 
 - Biometric Update reports Dashen Bank lets customers open accounts remotely with a mobile number and Fayda credentials, linking account opening to the national biometric identity database ([source, 2026-04-07](https://www.biometricupdate.com/202604/dashen-bank-launches-ethiopias-first-digital-id-based-accounts)).
 - One hundred and fifty enterprises have integrated Fayda to carry out biometric KYC checks, per the article ([source, 2026-08-04](https://www.biometricupdate.com/202608/faydaverse-officially-enters-africas-dpi-market)).
 
-### Ghana: 5 Mature
-
-A government app launched in 2024 creates a digital ID from the Ghana Card for public services; no source found reports its use since.
-
-- Biometric Update describes the CADIS mobile app as providing digital ID, with users verifying their identity in the app by Ghana Card scan and phone number to create a digital ID ([source, 2024-10-07](https://www.biometricupdate.com/202410/ghana-launches-citizenapp-to-facilitate-access-to-digital-govt-services)).
-- Biometric Update reports that on 7 October 2024 Ghana launched CADIS, which verifies identity by scanning the Ghana Card and entering a phone number, with biometric single sign-on drawing on National Identification Authority data ([source, 2024-10-07](https://www.biometricupdate.com/202410/ghana-launches-citizenapp-to-facilitate-access-to-digital-govt-services)).
-- The NIA chief says GRA, NHIS, the Passport Office and commercial banks all use NIA biometric verification, with the first three owing $457 million for it ([source, 2025-09-21](https://myrepubliconline.com/nia-threatens-service-cut-over-gra-nhia-and-passport-office-457m-debt/)).
-
 ### Malawi: 5 Mature
 
 People could prove who they are online with a digital ID in 2026.
@@ -78,21 +52,6 @@ People could prove who they are online with a digital ID in 2026.
 - The Homeland Security Minister said citizens can adopt a digital credential through the Nzika Digital ID Wallet as an option alongside the physical card ([source, 2026-09-16](https://malawi24.com/2026/09/17/digital-gap-challenges-nzika-id-rollout/)).
 - The Nzika Wallet lets citizens present verified credentials digitally and can be used to access services before receiving a physical card, per the Homeland Security Minister ([source, 2026-09-16](https://mwnation.com/national-ids-to-last-a-lifetime/)).
 - The 2026 NRB fee regulations name e-KYC verification charges for mobile money subscribers, SIM card holders, bank account holders and utility services, per Malawi24 ([source, 2026-07-31](https://malawi24.com/2026/08/17/nrb-hikes-registration-fees/)).
-
-### Mauritania: 5 Mature
-
-People could prove who they are online with a digital ID in 2024.
-
-- TECH5 says a digital ID is created from a passport or ID card, stored on the holder's phone and verified by selfie to log in to the eGovernment portal; the app has been released ([source, 2024-08-15](https://tech5.ai/mauritania-digital-id-undp-funding/)).
-- Tech Rek states Houwiyeti is the gateway public and private services use to verify citizens' identity, with private financial apps using the identity verification system at user registration alongside the public Khadamati services (as_of is the published date) ([source, 2026-08](https://techrek.info/fr/houwiyeti-de-nouveau-operationnelle-de-la-maintenance-periodique-a-la-question-de-la-souverainete-numerique/)).
-
-### Mauritius: 5 Mature
-
-People could prove who they are online with a digital ID in 2024.
-
-- Biometric Update says Mauritius launched a mobile digital ID system in 2024 ([source, 2024](https://www.biometricupdate.com/202605/theres-no-digital-id-without-data-protection-mauritius-privacy-chief)).
-- L'Express reports that since 29 September 2026 licence holders (about 884,000) can view their digital driving licence on the KOREK! app, with MauPass providing the identification and authentication and police systems the data ([source, 2026-09-29](https://lexpress.mu/node/563226)).
-- The Unit says MauPass gives access to government services online, and registered public and private entities will be authorised to read card and mobile ID data ([source, 2024-02-19](https://mnis.govmu.org/)).
 
 ### Morocco: 5 Mature
 
@@ -118,14 +77,6 @@ People could prove who they are online with a digital ID in 2026.
 - NIRA's eAqoonsi app, on Google Play and the Apple app store, lets citizens carry their national ID on a smartphone as a digital credential with the same legal validity as the physical card; it has passed 50,000 downloads ([source, 2026-08](https://www.biometricupdate.com/202608/somalia-pushes-for-stronger-adoption-of-eaqoonsi-digital-id-app)).
 - A Mogadishu user said she obtained a valid digital ID at home through the eAqoonsi app without revisiting a NIRA center; Google Play shows over 50,000 downloads ([source, 2026-04](https://www.hiiraan.com/news4/2026/Apr/204974/somalias_eaqoonsi_app_shows_progress_gaps_in_digital_public_infrastructure_dpi_push.aspx)).
 - NIRA says 100+ services are integrated with the national ID, among them the Accountant General's online signature services, banks, telecoms SIM registration and the education, transport and civil service bodies ([source, 2026](https://id4africa.com/2026/files/T1-3-3-Somalia-FINAL.pdf)).
-
-### Sudan: 5 Mature
-
-People could prove who they are online with a digital ID in 2026.
-
-- The Sudanese Digital Identity application for smartphones lets a user hold an account and sign electronic transactions that are valid and binding with evidential power before courts ([source, 2026-05-21](https://sudapass.gov.sd/terms?lang=en)).
-- Digital identity is issued through certifiers licensed by the National Electronic Authentication Authority and gives access to governmental and commercial services ([source, 2026-05-21](https://sudapass.gov.sd/terms?lang=en)).
-- SUNA reports Omdurman National Bank became the first bank in Sudan to activate the link, so customers inside and outside Sudan update their data on its digital channels with SudaPass verifying their identity ([source, 2026-09-26](https://www.suna.sd/posts/bnk-am-drman-alotny-aol-bnk-ytyh-thdyth-byanat-alaamlaaa-rkmya-bastkhdam-sodabas)).
 
 ### Tunisia: 5 Mature
 
@@ -185,6 +136,25 @@ Authentication was used across services in 2026; state ID apps exist, but no sou
 - ANSSI CI states the national PKI is the trust base for all certification authorities operating in Cote d'Ivoire and supports the national electronic trust service providers ([source, 2026-07-24](https://www.anssi.ci/)).
 - ONECI says MyONECI+ allows secure sharing of information with administrations and public services (police, town halls) and lets businesses and service providers verify customers' identity ([source, 2025-04-23](https://www.oneci.ci/actualites/1745532937)).
 
+### Djibouti: 4 Operating
+
+A state mobile ID app let residents use online services in 2026; no figure for its users has been found.
+
+- The Interior Ministry says partner administrations use Mobile ID's authentication services, without direct access to the databases ([source, 2026-02-10](https://interieur.gouv.dj/forum-sur-lidentite-numerique-et-lancement-du-projet-mobile-id/)).
+
+### Egypt: 4 Operating
+
+From November 2026 citizens proved who they are online in a state identity app; how many use it is not known.
+
+- Masr Times reports the verification infrastructure is open to the four licensed mobile operators and integrates licensed e-signature firms, with services varying by operator during the pilot ([source, 2026-08](https://www.masrtimes.com/743184)).
+- Egypt's State Information Service says ITIDA regulates, licenses and monitors providers of electronic signature and seal services, and Egypt keeps a trusted list of digital trust service providers ([source, 2026-11-13](https://sis.gov.eg/en/media-center/news/egypt-becomes-1st-non-european-country-to-achieve-technical-compatibility-with-eu-electronic-signature-standards/)).
+
+### Ghana: 4 Operating
+
+The Ghana Card is checked by about 284 institutions; a government ID app launched in 2024 has no figure for use.
+
+- The NIA chief says GRA, NHIS, the Passport Office and commercial banks all use NIA biometric verification, with the first three owing $457 million for it ([source, 2025-09-21](https://myrepubliconline.com/nia-threatens-service-cut-over-gra-nhia-and-passport-office-457m-debt/)).
+
 ### Kenya: 4 Operating
 
 Authentication was used across services in 2026; no mobile ID or ID wallet in use to prove identity online has been found.
@@ -199,6 +169,18 @@ In 2025 financial institutions and the civil service used the national ID verifi
 
 - The Civil Service Agency uses the NIR's e-verification portal under a May 2024 MOU, per NIR media relations head Sargbe ([source, 2024-05](https://frontpageafricaonline.com/news/liberia-national-identification-registry-drives-digital-transformation-with-strategic-partnerships-and-enrollment-growth/)).
 - National Identification Registry head Andrew Peters says financial institutions are now fully integrated with the Know Your Customer verification system, as the registry deploys secure APIs for authorised institutions to verify data in real time through a national e-verification platform ([source, 2025-07-09](https://frontpageafricaonline.com/liberia-president-boakai-appoints-kofi-woods-to-lead-biometric-id-rollout-committee-sets-april-2026-as-new-deadline/)).
+
+### Mauritania: 4 Operating
+
+Public and private services check identity with a state digital ID app; no figure for its users has been found.
+
+- Tech Rek states Houwiyeti is the gateway public and private services use to verify citizens' identity, with private financial apps using the identity verification system at user registration alongside the public Khadamati services (as_of is the published date) ([source, 2026-08](https://techrek.info/fr/houwiyeti-de-nouveau-operationnelle-de-la-maintenance-periodique-a-la-question-de-la-souverainete-numerique/)).
+
+### Mauritius: 4 Operating
+
+A government login and a mobile ID launched in 2024 serve public services; no figure for the mobile ID's use has been found.
+
+- The Unit says MauPass gives access to government services online, and registered public and private entities will be authorised to read card and mobile ID data ([source, 2024-02-19](https://mnis.govmu.org/)).
 
 ### Mozambique: 4 Operating
 
@@ -239,6 +221,12 @@ Authentication was used across services in 2026; no source found reports remote 
 - Home Affairs says the service supports social grant payments (SASSA), policing and justice, banking and insurance, for government and private-sector users ([source, 2025-07-01](https://www.gov.za/news/media-statements/home-affairs-launch-world-class-new-identity-verification-service-and-cost)).
 - The article names banks (TymeBank, Capitec), mobile networks (Vodacom, MTN) and insurers as users of the NPR verification check ([source, 2026-01-27](https://weetracker.com/2026/01/27/south-africa-id-verification-fee-court-case/)).
 - The document says mobile network operators verify identities against the Home Affairs database and that Home Affairs verification systems are already used by banks, so telecoms and banking both check against it ([source, 2026-07-20](https://techcabal.com/2026/07/20/south-africa-wants-every-sim-card-to-become-a-trusted-digital-id/)).
+
+### Sudan: 4 Operating
+
+A state digital ID app served government and a bank in 2026; no figure for its users has been found.
+
+- Digital identity is issued through certifiers licensed by the National Electronic Authentication Authority and gives access to governmental and commercial services ([source, 2026-05-21](https://sudapass.gov.sd/terms?lang=en)).
 
 ### Tanzania: 4 Operating
 

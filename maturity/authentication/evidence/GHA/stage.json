@@ -3,16 +3,16 @@
   "cells": [
     {
       "sub_indicator": "authentication",
-      "stage": "5",
+      "stage": "4",
       "service": "inservice",
       "reach": "several",
-      "remote": "wallet",
+      "remote": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "GHA-042;GHA-041;GHA-034",
-      "gaps": "Nothing found after October 2024 says the CitizenApp is still in use; the Ghana Card e-wallet is to be activated in phases.",
-      "note": "The CitizenApp (CADIS), launched on 7 October 2024, creates a digital ID from the Ghana Card and NIA data with biometric sign-on to public services (GHA-042, GHA-041), and NIA verification serves GRA, NHIS, the Passport Office and banks (GHA-034). Top rung.",
-      "as_at": "2026-10-23"
+      "stage_sources": "GHA-034",
+      "gaps": "No figure found for how many people use the app to prove who they are online. Nothing found after October 2024 says the CitizenApp is still in use; the Ghana Card e-wallet is to be activated in phases.",
+      "note": "Authentication is used across services. The digital ID app in service has no published figure for use, and an app in service is not volume, so not 5.",
+      "as_at": "2026-12-31"
     }
   ]
 }

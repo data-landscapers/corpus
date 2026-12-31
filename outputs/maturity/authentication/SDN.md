@@ -10,4 +10,4 @@
 
 ***Also on file***. [SudaPass](<https://www.suna.sd/posts/bnk-am-drman-alotny-aol-bnk-ytyh-thdyth-byanat-alaamlaaa-rkmya-bastkhdam-sodabas>). [Omdurman National Bank digital channels](<https://www.suna.sd/posts/bnk-am-drman-alotny-aol-bnk-ytyh-thdyth-byanat-alaamlaaa-rkmya-bastkhdam-sodabas>). [Baldna platform](<https://allafrica.com/stories/202608210135.html>). [SudaPass banking eKYC integration](<https://www.biometricupdate.com/202608/sudan-integrates-sudapass-digital-id-with-banking-sector-for-ekyc>). [Bank account opening with national number](<https://cbos.gov.sd/ar/news/%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D8%A7%D9%84%D8%B1%D9%82%D9%85-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A>). [Civil Registry system (General Administration of Civil Registry)](<https://cbos.gov.sd/ar/news/%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D8%A7%D9%84%D8%B1%D9%82%D9%85-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A>).
 
-***Not found***. Nothing further is asked of this indicator.
+***Not found***. No figure has been found for how many people use the app to prove who they are online.
