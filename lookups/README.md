@@ -25,6 +25,7 @@ One line a file, read by `scripts/inventory.py` as the file's purpose (R168). A 
 - `indicator-implication-exceptions.csv`: indicator pairs whose implication rule is broken on purpose, skipped by `lint-maturity.py` (bill-notes 200).
 - `indicators.csv`: the indicator frame that Maturity, Status, Methodology and the topic pages read.
 - `maturity-measures.csv`: the measured figures and cuts that cap a maturity stage.
+- `languages.csv`: the language codes the catalogue uses, and their names, in the filter's order.
 - `maturity-norms.csv`: the African Union or other instrument each maturity ladder takes its norm from.
 - `maturity-quintiles.csv`: quintile cuts for indicators staged by rank among the 54.
 - `maturity-rubric.csv`: each indicator's anchor text at each of the five stages.

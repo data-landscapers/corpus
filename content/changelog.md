@@ -1,3 +1,7 @@
+## 31 December 2026
+
+- The [catalogue](/catalogue/) has a Language filter and a `language` column in its download, and the [Statistics page](/methodology/statistics/) counts every document by source, year, country and language. Readers can find the French, Portuguese, Arabic and Swahili sources directly, and see where the corpus is thin.
+
 ## 22 December 2026
 
 - The 54 country status reports now cite the 2026 Ibrahim Index of African Governance in place of the 2024 edition. Scores and ranks are for 2025 and changes run from 2016 to 2025, and sentences the new figures no longer support were rewritten or cut.

@@ -37,6 +37,8 @@ REFERRERS = CORPUS / "corpus-logs" / "site-analytics-referrers.csv"
 LINKEDIN = CORPUS / "corpus-logs" / "site-analytics-linkedin.csv"
 COUNTRIES = CORPUS / "lookups" / "countries.csv"
 TAXONOMY = CORPUS / "lookups" / "taxonomy.csv"
+SOURCE_KINDS = CORPUS / "lookups" / "source-kinds.csv"
+LANGUAGES = CORPUS / "lookups" / "languages.csv"
 CITATIONS = Path(EXCHANGE) / "citations.csv"
 
 SITE_START = date(2026, 10, 1)     # the specification's "starting Oct 2026"
@@ -183,6 +185,55 @@ def acquired_topics(data: Data) -> str:
     return month_table("Topic", data.tally("topics", names), data.window(6))
 
 
+def grid(first: str, heads: list[str], rows: list[tuple[str, list[int]]]) -> str:
+    """Every row given, a total then one column a head. A zero is a dash, so a gap shows."""
+    head = '<th class="num">Total</th>' + "".join(f'<th class="num">{escape(h)}</th>' for h in heads)
+    body = "".join(f'<tr><td>{escape(name)}</td><td class="num stat-total">{sum(v):,}</td>'
+                   + "".join(f'<td class="num">{n:,}</td>' if n else '<td class="num">–</td>' for n in v) + "</tr>"
+                   for name, v in rows)
+    return (f'<div class="stat-table"><table><thead><tr><th>{escape(first)}</th>{head}</tr></thead>'
+            f"<tbody>{body}</tbody></table></div>")
+
+
+def kinds() -> dict[str, str]:
+    return {r["source_kind"]: r["label"] for r in rows_of(SOURCE_KINDS)}
+
+
+def coverage_years(data: Data) -> str:
+    """Records held by kind of source and year of publication (review 9, R222)."""
+    data.items
+    now = int(data.last_ingest()[:4])
+    years = [str(y) for y in range(now, now - 7, -1)]
+    n = collections.Counter()
+    for i in data.every_item:
+        y = (i.get("published") or "")[:4]
+        n[(i.get("source_kind"), y if y in years else "")] += 1
+    return grid("Source", years + ["Earlier"], [(label, [n[(k, y)] for y in years + [""]]) for k, label in kinds().items()])
+
+
+def coverage_countries(data: Data) -> str:
+    """Records held by country and kind of source: all 54, so a thin country shows."""
+    data.items
+    n = collections.Counter((p, i.get("source_kind")) for i in data.every_item for p in set(i.get("places") or []))
+    short = {"dataset": "Data", "trade": "Trade", "press": "Press", "document": "Documents"}   # seven columns fit
+    return grid("Country", [short.get(k, label) for k, label in kinds().items()],
+                [(name, [n[(iso, k)] for k in kinds()]) for iso, name in sorted(country_names().items(), key=lambda c: c[1])])
+
+
+def coverage_languages(data: Data) -> str:
+    """Records by the language of the held text. Under ten records a language, they share a row."""
+    data.items
+    names = {r["code"]: r["language"] for r in rows_of(LANGUAGES)}
+    n = collections.Counter(i.get("language") or "" for i in data.every_item)
+    total = sum(n.values())
+    big = [(names.get(k, k), v) for k, v in n.most_common() if k and v >= 10]
+    rows = big + [("Other languages", sum(v for k, v in n.items() if k and v < 10)), ("Not established", n[""])]
+    body = "".join(f'<tr><td>{escape(name)}</td><td class="num">{v:,}</td><td class="num">{escape(pct(v, total))}</td></tr>'
+                   for name, v in rows if v)
+    return ('<div class="stat-table"><table><thead><tr><th>Language</th><th class="num">Documents</th>'
+            f'<th class="num">Share</th></tr></thead><tbody>{body}</tbody></table></div>')
+
+
 def weekly(data: Data, column: int, label: str) -> str:
     last = max(max(data.access), date.today())   # the week running at build time, even before its first day's figures
     start = SITE_START + timedelta(days=(7 - SITE_START.weekday()) % 7)
@@ -305,7 +356,8 @@ def linkedin(data: Data) -> str:
 BLOCKS = {"monthly": monthly, "acquired-countries": acquired_countries,
           "acquired-topics": acquired_topics, "site-users": site_users, "site-pages": site_pages,
           "site-countries": site_countries, "referrers": referrer_sources, "linkedin": linkedin,
-          "citations": citations}
+          "citations": citations, "coverage-years": coverage_years,
+          "coverage-countries": coverage_countries, "coverage-languages": coverage_languages}
 
 
 def fill(text: str) -> str:

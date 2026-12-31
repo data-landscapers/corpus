@@ -75,19 +75,19 @@ if (rows.length !== D.n) throw new Error('the chunks hold ' + rows.length + ' of
 const PUBS = D.pubs, DATES = D.dates, PLK = D.placekeys, TPK = D.topickeys,
       COMP = D.comp, ENTS = D.ents;
 const cDate = D.date, cPub = D.pub, cPl = D.pl, cTp = D.tp, cEn = D.en, cCmp = D.cmp,
-      SKK = D.skkeys, cSk = D.sk;
+      SKK = D.skkeys, cSk = D.sk, LGK = D.lgkeys, cLg = D.lg;
 
 const api = new Function('CSVCOLS', 'PUBS', 'DATES', 'PLK', 'TPK', 'COMP', 'ENTS',
-                         'cDate', 'cPub', 'cPl', 'cTp', 'cEn', 'cCmp', 'SKK', 'cSk',
+                         'cDate', 'cPub', 'cPl', 'cTp', 'cEn', 'cCmp', 'SKK', 'cSk', 'LGK', 'cLg',
   grab('itemOf') + '\n' + grab('csvCell') + '\n' + grab('toCSV') +
   '\nreturn {itemOf, toCSV};')(D.cols, PUBS, DATES, PLK, TPK, COMP, ENTS,
-                              cDate, cPub, cPl, cTp, cEn, cCmp, SKK, cSk);
+                              cDate, cPub, cPl, cTp, cEn, cCmp, SKK, cSk, LGK, cLg);
 
 // Every record, rebuilt from the payload the page fetches, keyed on the chunk's own
 // slug field — field 2 of CHUNK_FIELDS. The export itself has carried no slug since
 // 2026-09-09, so the key has to come from the payload rather than from the record the
 // page builds out of it; the page still holds it because `rowOf` reassembles a row of
-// thirteen fields whether it draws them all or not.
+// fourteen fields whether it draws them all or not.
 const built = {};
 for (let i = 0; i < D.n; i++){
   const it = api.itemOf(i, rows[i]), slug = rows[i][2];

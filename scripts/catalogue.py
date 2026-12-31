@@ -55,6 +55,15 @@ ENTITY_NAMES = CORPUS / "lookups" / "entity-names.csv"
 SOURCE_KINDS = CORPUS / "lookups" / "source-kinds.csv"
 
 
+LANGUAGES = CORPUS / "lookups" / "languages.csv"
+
+
+def languages() -> dict:
+    """{code: name} for the language facet (`record_language.py`), in the lookup's order."""
+    with open(LANGUAGES, encoding="utf-8-sig", newline="") as fh:
+        return {r["code"]: r["language"] for r in csv.DictReader(fh)}
+
+
 def source_kinds() -> dict:
     """{kind: label} in the vocabulary's order, which is the facet's order."""
     with open(SOURCE_KINDS, encoding="utf-8-sig", newline="") as fh:
@@ -453,6 +462,8 @@ def first_screen(rows, ents, places, regions, topics, cats, torder, entlabel) ->
     place_cnt, topic_cnt, year_cnt = Counter(), Counter(), Counter()
     sk_cnt = Counter(r[12] for r in rows if r[12])
     skinds = source_kinds()
+    lg_cnt = Counter(r[13] for r in rows if r[13])
+    langs = languages()
     year_lab = {}
     for r in rows:
         place_cnt.update(r[3])
@@ -499,6 +510,8 @@ def first_screen(rows, ents, places, regions, topics, cats, torder, entlabel) ->
                                 cats, None, True)
                    + facet_html("kinds", "Source", [k for k in skinds if sk_cnt.get(k)],
                                 skinds, sk_cnt)
+                   + facet_html("langs", "Language", [k for k in langs if lg_cnt.get(k)],
+                                langs, lg_cnt)
                    + facet_html("years", "Year published", year_keys, year_lab, year_cnt)),
         "results": "".join(row_html(r, places, topics, entlabel, ents)
                            for r in rows[:SHOWN]),
@@ -572,6 +585,8 @@ def pack_rows(cdir: Path):
         i.get("catalogue_hero") or "",
         # Field 12: the kind of source (`source_kind.py`), a facet (Bill, 2026-11-25).
         i.get("source_kind") or "",
+        # Field 13: the language of the held text (`record_language.py`), a facet (R222).
+        i.get("language") or "",
     ] for i in items]
     # The download's own columns, in `CHUNK_FIELDS` order from index 4 on. They are
     # sorted alongside the rows rather than after them, because a chunk and a row have
@@ -659,12 +674,14 @@ def split(rows, extra, ents, places, topics) -> tuple[dict, list]:
     tpi = {k: n for n, k in enumerate(tpk)}
     skk = list(source_kinds()) + sorted({r[12] for r in rows} - set(source_kinds()))
     ski = {k: n for n, k in enumerate(skk)}
+    lgk = list(languages()) + sorted({r[13] for r in rows} - set(languages()))
+    lgi = {k: n for n, k in enumerate(lgk)}
     comp = sorted({r[8] for r in rows})
     cmi = {v: n for n, v in enumerate(comp)}
 
     cols = {
         "dates": list(dates), "pubs": list(pubs),
-        "placekeys": plk, "topickeys": tpk, "comp": comp, "skkeys": skk,
+        "placekeys": plk, "topickeys": tpk, "comp": comp, "skkeys": skk, "lgkeys": lgk,
         "date": [dates[r[2]] for r in rows],
         "pub": [pubs[r[1]] for r in rows],
         "pl": [[pli[p] for p in r[3]] for r in rows],
@@ -673,6 +690,7 @@ def split(rows, extra, ents, places, topics) -> tuple[dict, list]:
         "art": [r[7] for r in rows],
         "cmp": [cmi[r[8]] for r in rows],
         "sk": [ski[r[12]] for r in rows],
+        "lg": [lgi[r[13]] for r in rows],
         "doc": [r[10] for r in rows],
         "az": az_ranks(rows),
     }
@@ -808,7 +826,7 @@ SCRIPT = r"""
   var D = null, N = 0, CH = 500;
   // The columns, once D is in: dictionaries first, then one entry per row.
   var DATES, PUBS, PUBSLC, PLK, TPK, COMP, ENTSEARCH,
-      cDate, cPub, cPl, cTp, cEn, cArt, cCmp, cDoc, cAz, cSk, SKK,
+      cDate, cPub, cPl, cTp, cEn, cArt, cCmp, cDoc, cAz, cSk, SKK, cLg, LGK,
       PLI, TPI, ENI, YEAR, YL, YO, PG, PGN, PORDER;
   // Region labels come from the place vocabulary itself — every region code is a
   // row in `countries.csv` with its own name — rather than from a hand-kept map
@@ -816,8 +834,8 @@ SCRIPT = r"""
   // XAF and XSS differently from the way the rest of the site does).
   function regionName(code){ return D.places[code] || code; }
   // Lens and Named actor are gone from the sidebar (prep/catalogue.md §6, §7).
-  var state = {q:'', places:[], topics:[], years:[], ents:[], kinds:[], sort:'new', shown:100};
-  var FACETS = ['places','topics','ents','kinds','years'];   // every filter the state carries
+  var state = {q:'', places:[], topics:[], years:[], ents:[], kinds:[], langs:[], sort:'new', shown:100};
+  var FACETS = ['places','topics','ents','kinds','langs','years'];   // every filter the state carries
   var PRE = '<2020';                                  // the pre-2020 year bucket
 
   // Entity slugs arrive dictionary-encoded (field 10 = offsets into D.ents).
@@ -848,6 +866,7 @@ SCRIPT = r"""
     cDate = D.date; cPub = D.pub; cPl = D.pl; cTp = D.tp; cEn = D.en;
     cArt = D.art; cCmp = D.cmp; cDoc = D.doc; cAz = D.az;
     SKK = D.skkeys || []; cSk = D.sk || [];      // the source kind, one per row
+    LGK = D.lgkeys || []; cLg = D.lg || [];      // the language, one per row
     PLI = index(PLK); TPI = index(TPK); ENI = index(ENTS);
 
     // **The search blob is gone.** It used to be one lowercased string per record —
@@ -912,7 +931,7 @@ SCRIPT = r"""
             cTp[i].map(function(k){ return TPK[k]; }),
             t[1], t[2], cArt[i], COMP[cCmp[i]],
             cEn[i].map(function(k){ return ENTS[k]; }),
-            cDoc[i], t[3], SKK[cSk[i]]];
+            cDoc[i], t[3], SKK[cSk[i]], LGK[cLg[i]]];
   }
 
   // ---- the prefix-shard indexes ----------------------------------------------
@@ -1066,7 +1085,7 @@ SCRIPT = r"""
       topics: cTp[i].map(function(k){ return TPK[k]; }),
       entities: cEn[i].map(function(k){ return ENTS[k]; }),
       ingested: t[6], url: t[1], catalogue_hero: t[3],
-      source_kind: SKK[cSk[i]]
+      source_kind: SKK[cSk[i]], language: LGK[cLg[i]]
     };
   }
 
@@ -1262,6 +1281,7 @@ SCRIPT = r"""
     if (skip !== 'ents'   && selEn.length && !anyOf(cEn[i], selEn)) return false;
     if (skip !== 'years'  && state.years.length && state.years.indexOf(YEAR[i]) === -1) return false;
     if (skip !== 'kinds'  && state.kinds.length && state.kinds.indexOf(SKK[cSk[i]]) === -1) return false;
+    if (skip !== 'langs'  && state.langs.length && state.langs.indexOf(LGK[cLg[i]]) === -1) return false;
     return true;
   }
   function counts(field, idx){
@@ -1270,6 +1290,7 @@ SCRIPT = r"""
       if (!passes(i, field)) continue;
       if (idx === 'y'){ v = YEAR[i]; if (v) c[v] = (c[v]||0)+1; continue; }
       if (idx === 'k'){ v = SKK[cSk[i]]; if (v) c[v] = (c[v]||0)+1; continue; }
+      if (idx === 'l'){ v = LGK[cLg[i]]; if (v) c[v] = (c[v]||0)+1; continue; }
       vals = idx === 3 ? cPl[i] : cTp[i];
       key  = idx === 3 ? PLK : TPK;
       for (j = 0; j < vals.length; j++){ v = key[vals[j]]; c[v] = (c[v]||0)+1; }
@@ -1384,6 +1405,7 @@ SCRIPT = r"""
       facetHTML('places','Country', 3, D.places, PG, PGN, true, 0, PORDER, term('places')) +
       facetHTML('topics','Topic', 4, D.topics, D.cats, null, true, 0, D.torder, term('topics')) +
       facetHTML('kinds','Source', 'k', D.skinds, null, null, false, 0, Object.keys(D.skinds), '') +
+      facetHTML('langs','Language', 'l', D.langnames, null, null, false, 0, Object.keys(D.langnames), '') +
       facetHTML('years','Year published', 'y', YL, null, null, false, 0, YO, '');
     // The inputs are new elements, so what a reader had typed goes back into them.
     // The options were rendered against it above, so this restores the text and not
@@ -1400,6 +1422,7 @@ SCRIPT = r"""
     state.topics.forEach(function(v){ add('topics','Topic', v, D.topics[v]||v); });
     state.ents.forEach(function(v){ add('ents','Actor', v, ENTLABEL[v]||v); });
     state.kinds.forEach(function(v){ add('kinds','Source', v, D.skinds[v]||v); });
+    state.langs.forEach(function(v){ add('langs','Language', v, D.langnames[v]||v); });
     state.years.forEach(function(v){ add('years','Year', v, v === PRE ? 'before 2020' : v); });
     // `state.q` arrives from the URL fragment via readHash, so it is attacker-supplied
     // on a public page and must be escaped before it reaches innerHTML.
@@ -1797,7 +1820,7 @@ def main() -> int:
 
     head = {"n": len(rows), "chunk": CHUNK,
             "places": places, "regions": regions, "topics": topics, "cats": cats,
-            "torder": torder, "skinds": source_kinds(),
+            "torder": torder, "skinds": source_kinds(), "langnames": languages(),
             "ents": ents, "entnames": derived, "entpretty": pretty,
             "names": payload_names, "titles": payload_titles,
             # The words a shard is never keyed on. The page has to skip exactly the

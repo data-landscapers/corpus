@@ -55,6 +55,7 @@ from collections import Counter
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import vault_lib as V                                                # noqa: E402
 import source_kind                                                   # noqa: E402
+import record_language                                               # noqa: E402
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -65,6 +66,9 @@ CSV_PATH = os.path.join(OUT_DIR, "raw-catalogue.csv")
 # The same rows with the slug on them, for the scripts that resolve a citation or key a
 # store by it. Internal: nothing copies it into `site/` and nothing links it. See
 # `INTERNAL_COLS` below for why it exists at all.
+# Records by country, kind of source and year (review 9, R222): where the store is thin. Internal;
+# the Statistics page draws its two margins, and the backfill queue (R226) reads the cells.
+COVERAGE_PATH = os.path.join(OUT_DIR, "coverage.csv")
 INTERNAL_CSV_PATH = os.path.join(OUT_DIR, "catalogue-internal.csv")
 # What the catalogue was built from, so a later stage can tell whether it still holds.
 # The report layer resolves its citations here rather than against `index/` (2026-08-14),
@@ -117,9 +121,10 @@ def entity_names():
 # one line: **anything that needs the key reads the internal table; the download is the
 # public one.**
 # `source_kind` joined on 2026-11-25 *(Bill)*: the kind of source the record was read from
-# (`source_kind.py`), published and a filter on the catalogue page.
+# (`source_kind.py`), published and a filter on the catalogue page. `language` joined on
+# 2026-12-31 (review 9, R222): the language the held text is in (`record_language.py`).
 CSV_COLS = ["title", "publisher", "author", "published", "date_precision",
-            "places", "topics", "entities", "ingested", "url", "source_kind"]
+            "places", "topics", "entities", "ingested", "url", "source_kind", "language"]
 
 INTERNAL_COLS = ["slug"] + CSV_COLS + ["url_note"]
 
@@ -139,6 +144,7 @@ def listed(row) -> bool:
 
 def items(rows):
     out = []
+    langs = record_language.languages(rows)
     # Every free-text field a reader sees, de-wikilinked. Frontmatter is the wiki's own
     # prose and carries its cross-reference syntax; the catalogue is a published view and
     # must not (`vault_lib.dewiki`).
@@ -175,6 +181,7 @@ def items(rows):
             # tell it from a field nobody filled in (see the module docstring).
             "url_note": txt(fm.get("url_note")),
             "source_kind": source_kind.classify(fm.get("url") if isinstance(fm.get("url"), str) else "")[0],
+            "language": langs.get(d["slug"], ""),
             "places": V.as_list(fm.get("places")),
             "topics": V.as_list(fm.get("topics")),
             "entities": V.as_list(fm.get("entities")),
@@ -291,6 +298,11 @@ def write(all_rows, meta, stamp):
             if listed(r):
                 wp.writerow(flat)
             wi.writerow(flat)
+    cells = Counter((p, r["source_kind"], (r["published"] or "")[:4]) for r in rows for p in set(r["places"]))
+    with open(COVERAGE_PATH, "w", encoding="utf-8", newline="") as fh:
+        w = csv.writer(fh, lineterminator="\n")
+        w.writerow(["place", "source_kind", "year", "records"])
+        w.writerows([*k, n] for k, n in sorted(cells.items()))
     return doc
 
 

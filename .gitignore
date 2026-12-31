@@ -132,6 +132,11 @@ outputs/catalogue/raw-catalogue.csv
 outputs/catalogue/raw-catalogue.json
 outputs/catalogue/catalogue-internal.csv
 
+# The two night files beside them (review 9, R222): each record's detected language, and the
+# country, source and year counts. Rebuilt whole with the catalogue.
+outputs/catalogue/record-language.csv
+outputs/catalogue/coverage.csv
+
 # A filler run's own scratch: the slice tallies its sub-agents write back through, named
 # with a leading dot by the sessions themselves. The run CSVs beside them are the record
 # (PROGRESS-FILLER §7) and are tracked; these are working material for one run and are

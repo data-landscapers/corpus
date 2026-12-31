@@ -16,6 +16,24 @@ Documents in the corpus by month of publication. Documents dated only to a year 
 
 <!-- stat: monthly -->
 
+## Holdings by source and year
+
+Every document in the catalogue, by kind of source and year of publication.
+
+<!-- stat: coverage-years -->
+
+## Holdings by country
+
+Every document about each country, by kind of source. A document about several countries counts under each.
+
+<!-- stat: coverage-countries -->
+
+## Holdings by language
+
+The language of the text held.
+
+<!-- stat: coverage-languages -->
+
 ## Country acquisitions
 
 Top 15 countries by documents published over six months. A document about several countries counts under each. Documents dated only to a year are left out.

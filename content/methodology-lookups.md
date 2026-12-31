@@ -21,6 +21,9 @@ Many of the decisions made by Corpus are based on the various lookup tables list
 ## Source kinds
 <!-- table: lookups/source-kinds.csv | source_kind as Kind, label as Label, definition as Definition -->
 
+## Languages
+<!-- table: lookups/languages.csv | code as Code, language as Language -->
+
 ## Daily journals
 <!-- table: outputs/vocab/sweep-daily.csv -->
 

@@ -9,6 +9,10 @@ title: The statistics page, /methodology/statistics/
 A bar chart covering the past 12 months (rolling) with the number of monthly acquisitions. 
 x-axis = months; y-axis = number of acquisitions
 
+## Holdings by source and year, by country, by language *(review 9, R222)*
+
+Three tables over the whole catalogue: source kind by year; all 54 countries by source kind; language. A zero prints as a dash. The full cells are `outputs/catalogue/coverage.csv`.
+
 ## Country acquisitions
 
 A table of the top 15 countries' acquisitions over past six months. 
