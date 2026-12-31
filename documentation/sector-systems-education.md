@@ -27,6 +27,7 @@ Anything else is typed by what it does: a yearly count is `Annual education cens
 
 - **Not evidence of regular updating**: the name, being online, dashboards that are read daily, tablets for the census, or a claim of "real-time data" about a system not yet running.
 - **What shows regular updating without the word "termly"**: a ministry's standing instruction to schools to update a running system during the year (say in `comments` that it is the requirement, and any source on compliance), or schools recording admissions, transfers, attendance or marks in it as they happen.
+- **What it was built for does not matter, meals apart**: Cameroon's SchoolMap, built to take fees, passes. A school meals tool counts pupils to plan food and stays `School supplies and meals`.
 - **Two counts a year of enrolment alone are a census.** So is a termly return of enrolment alone; `update_frequency` records the difference.
 - **An EMIS that also carries the census** takes both types, EMIS first.
 - **In doubt, census.** Where a running system is called an EMIS and no source shows how often it is updated, it is `Annual education census` if it produces the yearbook, with `confidence` Low and the gap stated in `comments`. If it produces no yearbook and holds named pupils, it is `Learner and school records`.
@@ -47,7 +48,7 @@ From facts already in the `educationmis` and `educationexchange` studies; the re
 | RWA | SDMS | Enrolment and attendance for each pupil | EMIS |
 | ZAF | LURITS | Named learners linked across years; frequency not shown | Open: EMIS if updated each term, with SA-SAMS, which feeds it |
 | KEN | KEMIS | Consolidates learner records and checks them against examination databases; attendance, marks, transfers and frequency not shown | Learner and school records |
-| UGA | EMIS | Said to have replaced the census in 2022, yet a census ran in 2025 | Open |
+| UGA | EMIS | The ministry sets update deadlines each term; named learners, staff and transfers | EMIS and census |
 | SWZ | EMIS on DHIS2 | A termly reporting tool; what it covers is not shown | Open |
 
 ## The types
