@@ -1,11 +1,11 @@
 ---
 title: Senegal — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+compiled: 2026-12-31
+period: 2026-11-01 to 2026-12-31
 place: SEN
-ledger_rows: 140
+ledger_rows: 144
 not_held: 2
-record: 1754131dcbeb
+record: 8ce6733c3d5f
 ---
 
 # News, Nov – Dec 2026
@@ -20,6 +20,8 @@ record: 1754131dcbeb
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digitalisation">Digitalisation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -317,6 +319,20 @@ A Senegalese National Assembly committee unanimously adopted the social protecti
 **[DOUANES : La digitalisation, un levier de mobilisation des recettes](https://lesoleil.sn/actualites/douanes-la-digitalisation-un-levier-de-mobilisation-des-recettes/)** — Le Soleil, 27 December 2026
 
 Senegal's customs director general said on 23 December 2026 that its Gaindé system exchanges data with tax, land, Treasury and central bank systems. A customs code reform is to give paperless procedures a legal basis.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Decree 2026-1257 on the pay of the telecoms regulator's director general</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Amende de 3,8 milliards infligée par l’ARTP : Les travailleurs de Sonatel interpellent les autorités](https://www.seneweb.com/fr/news/Societe/amende-de-38-milliards-infligee-par-lartp-les-travailleurs-de-sonatel-interpellent-les-autorites_n_999007820.html)** — Seneweb, 30 December 2026
+
+Sonatel unions contest ARTP fine and query decree said to tie regulator chief's bonus to fines recovered.
 
 </div>
 
@@ -948,6 +964,20 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Quickpay criminal complaint over the KPay intrusion</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cybercriminalité financière : Quickpay porte plainte après le piratage de ses comptes agents](https://www.dakarposte.com/Cybercriminalite-financiere-Quickpay-porte-plainte-apres-le-piratage-de-ses-comptes-agents_a88967.html)** — Dakarposte, 29 December 2026
+
+14.6m FCFA diverted via KPay app on 22-23 December; 5.76m frozen or recovered; complaint filed with DSC.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -1454,6 +1484,14 @@ Senegal's investment agency APIX launched two online platforms on 29 December 20
 
 <div class="bulletin-item" markdown="1">
 
+**[L’Apix mise sur le numérique pour doper l’investissement productif](https://lesoleil.sn/actualites/lapix-mise-sur-le-numerique-pour-doper-linvestissement-productif/)** — Le Soleil, 30 December 2026
+
+19,577 firms registered to 30 November, above all of 2025; APIX to publish real processing times by region.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[Senegal launches digital platforms to ease investment procedures](https://apanews.net/senegal-launches-digital-platforms-to-ease-investment-procedures/)** — APAnews, 30 December 2026
 
 Senegal's investment agency, APIX, launched online platforms for business registration and investment approval on 29 December 2026. Both operate from 4 January 2027, starting in Dakar and extending nationwide during 2027. The World Bank and African Development Bank are supporting them.
@@ -1636,6 +1674,14 @@ Senegal's health ministry has given staff withholding routine health data until 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Données sanitaires : Éviter le dialogue de sourds (Par Eugène KALY)](https://lesoleil.sn/actualites/sante/donnees-sanitaires-eviter-le-dialogue-de-sourds-par-eugene-kaly/)** — Le Soleil, 31 December 2026
+
+Column on health-data strike; F2S union says it will stop all reporting from 1 January 2027.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1788,6 +1834,14 @@ Summarised under [Registries](#registries).
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
+**[L’Apix mise sur le numérique pour doper l’investissement productif](https://lesoleil.sn/actualites/lapix-mise-sur-le-numerique-pour-doper-linvestissement-productif/)** — Le Soleil, 30 December 2026
+
+Summarised under [Registries](#registries).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
 **[Senegal launches digital platforms to ease investment procedures](https://apanews.net/senegal-launches-digital-platforms-to-ease-investment-procedures/)** — APAnews, 30 December 2026
 
 Summarised under [Registries](#registries).
@@ -1833,6 +1887,28 @@ Senegal's planning directorate has set up an online platform where ministries re
 **[Journée de la Région de Dakar à la FIDAK 2026 : Sous le signe de la digitalisation et de l’innovation](https://www.igfm.sn/Journee-de-la-region-de-dakar-a-la-fidak-2026-sous-le-signe-de-la-digitalisation-et-de-l-innovation)** — iGFM, 30 December 2026
 
 The Dakar Chamber of Commerce says it has digitised truck weighing at the Port Autonome de Dakar. It reported this at the Dakar Region day of the FIDAK trade fair on 29 December 2026.
+
+</div>
+
+</div>
+
+## Digitalisation
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
+<a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
+</nav>
+
+### Digitalisation of sub-national government
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Local development agency strategic plan 2027-2031 (ADL)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ADL : Abdoulaye Pouye prend les rênes](https://lesoleil.sn/actualites/adl-abdoulaye-pouye-prend-les-renes/)** — Le Soleil, 30 December 2026
+
+New ADL chief Abdoulaye Pouye; 2027-2031 plan puts digital inclusion and territorial data in first axis.
 
 </div>
 
@@ -1993,6 +2069,20 @@ South Korea's aid agency KOICA is starting a USD 14.5m grant project for an AI t
 **[Innovations, conformité et gouvernance : la CIF couronne le champion régional du Hackathon d’innovations et adopte ses orientations 2027 à Lomé](https://croissanceafrique.com/innovations-conformite-et-gouvernance-la-cif-couronne-le-champion-regional-du-hackathon-dinnovations-et-adopte-ses-orientations-2027-a-lome/)** — Croissance Afrique, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a>
 
 The cooperative finance confederation CIF gave its regional hackathon prize to Yodi Score, a Togolese AI credit-scoring tool for microfinance. It is due a six-month pilot in Togo, Benin and Mali. Burkina Faso and Senegal would follow.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Senegal country node for AI-enabled health surveillance (WHO Regional Office for Africa)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Hybrid, sovereignty-respecting data infrastructure for AI-enabled public health surveillance in Africa: a perspective from the World Health Organization Regional Office for Africa](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.2075115/abstract)** — Frontiers in Digital Health, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+WHO Africa paper: raw surveillance data stays in country; infrastructure, not algorithms, is the limit.
 
 </div>
 
