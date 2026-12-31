@@ -1,11 +1,11 @@
 ---
 title: Africa — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+compiled: 2026-12-31
+period: 2026-11-01 to 2026-12-31
 place: XAF
-ledger_rows: 256
-not_held: 3
-record: 7331839f3a90
+ledger_rows: 267
+not_held: 2
+record: f86b7949c05a
 ---
 
 # News, Nov – Dec 2026
@@ -272,6 +272,20 @@ BTW Media reports that AFRINIC's 2027 budget gives two operating totals US$100,0
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">AfCFTA Protocol on Digital Trade</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Initiative for a Digital Africa calls for ratification of the AfCFTA Protocol on Digital Trade before the end of 2026](https://www.siia.net/wp-content/uploads/2026/11/IDA-Letter-re-AfCFTA-Protocol-on-Digital-Trade-Ratification-27-Nov-2026.pdf)** — Initiative for a Digital Africa, 27 November 2026
+
+Industry coalition asks for ratification before end-2026, free data flows and no localisation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">African Continental Health Data Governance Framework</p>
 
 <div class="bulletin-item" markdown="1">
@@ -279,6 +293,20 @@ BTW Media reports that AFRINIC's 2027 budget gives two operating totals US$100,0
 **[The Addis Commitments](https://africacdc.org/download/the-addis-commitments/)** — Africa CDC, 27 November 2026
 
 Africa CDC published the outcome of its Addis Ababa public health conference on 27 November 2026. It launches the African Continental Health Data Governance Framework, for endorsement at the 2027 African Union Summit. It sets a target of 90% digitalised primary health care facilities by 2035. Forty-two Member States agreed to add a digital health budget line.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ratifications and domestication of the AfCFTA Protocol on Digital Trade</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Initiative for a Digital Africa calls for ratification of the AfCFTA Protocol on Digital Trade before the end of 2026](https://www.siia.net/wp-content/uploads/2026/11/IDA-Letter-re-AfCFTA-Protocol-on-Digital-Trade-Ratification-27-Nov-2026.pdf)** — Initiative for a Digital Africa, 27 November 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
@@ -689,6 +717,20 @@ AFRINIC demanded on 29 October 2026 that Cloud Innovation be removed from its Ma
 **[AFRINIC’s Empty Seat at the NRO EC](https://btw.media/en/afrinic-nro-ec-seat-observer)** — BTW Media, 29 December 2026
 
 BTW Media reports that 2026 minutes of the Number Resource Organisation's Executive Council list AFRINIC among observers, with no AFRINIC council member. The outlet asks whether the registry can vote on decisions taken there.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Billing-system incident on AFRINIC's status page</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AFRINIC billing issue: 16 days at 'Investigating'](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-billing-system-investigating-tm691-v2)** — BTW Media, 30 December 2026
+
+Status page still 'Investigating' on 30 December, with no cause, affected functions, workaround or fix date.
 
 </div>
 
@@ -1564,6 +1606,20 @@ A TechTrends Africa explainer reviews AI image tools that spot crop disease from
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Hybrid data infrastructure for AI-enabled health surveillance (WHO Regional Office for Africa)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Hybrid, sovereignty-respecting data infrastructure for AI-enabled public health surveillance in Africa: a perspective from the World Health Organization Regional Office for Africa](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.2075115/abstract)** — Frontiers in Digital Health, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
+
+WHO Africa paper: raw surveillance data stays in country; infrastructure, not algorithms, is the limit.
+
+</div>
+
+</div>
+
 ### Open data
 
 <div class="monthly-story" markdown="1">
@@ -2202,6 +2258,20 @@ Sumsub's 2026-2027 fraud report records a 1,205% rise in deepfake activity in Al
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Growth in cyberattacks on Mastercard Cyber Insights</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Afrique: des cyberattaques en hausse de 420% entre 2016 et 2025, selon une plateforme de veille stratégique](https://www.rfi.fr/fr/afrique/20261231-afrique-des-cyberattaques-en-hausse-de-420-entre-2016-et-2025-selon-une-plateforme-de-veille-strat%C3%A9gique)** — RFI, 31 December 2026
+
+Mastercard mapping: cyberattacks in Africa up over 420% in 2016-2025, against 307% globally.
+
+</div>
+
+</div>
+
 ### Data Exchange
 
 <div class="monthly-story" markdown="1">
@@ -2671,6 +2741,20 @@ A La Presse feature puts exports among COMESA countries at about $14.6 billion i
 **[Yearender: Booming mobile payments reshape Africa's financial landscape](https://english.news.cn/africa/20261228/b3cb853f12ec42bb9f608d19b4d4b27a/c.html)** — Xinhua, 28 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
 A Xinhua year-end feature reviews the growth of mobile payments in Africa. It cites AfricaNenda's 2026 report, which counts 71.4 billion instant payment transactions worth US$1.8 trillion in 2025.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cost of sending money from Ghana to Nigeria (World Bank)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Africa Has AfCFTA. Can a Small Business Complete the Sale?](https://www.ictworks.org/africa-has-afcfta-can-a-small-business-complete-the-sale/)** — ICTworks, 31 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+
+Ghana-Nigeria transfers cost 12-14% in August 2025; no published price for what a small seller receives.
 
 </div>
 
@@ -3224,6 +3308,20 @@ AdLegal asked the COMESA competition authority on 9 November 2026 to suspend Met
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Jobs cut by African technology companies</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[2026 in review: What did Africa actually do with AI?](https://techcabal.com/2026/12/31/2026-in-review-what-did-africa-do-with-ai/)** — TechCabal, 31 December 2026
+
+Africa's 2026 in AI: pilots widespread, enterprise scale and audited revenue still scarce.
+
+</div>
+
+</div>
+
 ### Innovation ecosystem
 
 <div class="monthly-story" markdown="1">
@@ -3723,6 +3821,20 @@ Summarised under [Research institutions](#research-institutions).
 **[ECA and African Universities Chart 2027–2030 Action Plan to Accelerate Innovation and Entrepreneurship](https://www.uneca.org/stories/eca-and-african-universities-chart-2027-2030-action-plan-accelerate-innovation-and)** — United Nations Economic Commission for Africa, 22 December 2026
 
 The Economic Commission for Africa and an alliance of entrepreneurial universities called for adoption of a costed 2027–2030 action plan. The proposal has seven priorities and two university–industry pilots.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Afreximbank-Edordu Research Competition</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Afreximbank announces winners of inaugural Edordu Research Competition](https://www.afreximbank.com/press-news/afreximbank-announces-winners-of-inaugural-edordu-research-competition-18685)** — African Export-Import Bank, 30 December 2026
+
+Top two papers cover blockchain-PAPSS royalty tokenisation and the AfCFTA payment-adoption gap; 190+ entries.
 
 </div>
 
@@ -4461,6 +4573,48 @@ TechCabal set out ten questions for African technology in 2027. They cover capit
 **[Development Banks are now leading African startup funding rounds](https://thecondia.com/insight/development-banks-african-startup-funding/)** — Condia, 27 December 2026
 
 Development finance institutions led 32 African startup funding rounds worth USD 854m in 2026, 26% of the year's total. In 2022 they led three rounds, or 3% of funding. Mobility and clean energy received 59% of their money.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African start-ups raising US$100,000 to US$1m, on Africa: The Big Deal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Where African tech investors will put their money in 2027](https://techcabal.com/2026/12/31/african-tech-investment-trends-2027/)** — TechCabal, 31 December 2026
+
+African tech startups raised USD 3.28bn in January to November 2026, with fewer first cheques and active investors.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Angel investors and networks, on the African Business Angel Network's estimate</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Why Africa’s startup funding system needs angel investors to take the first risk](https://techcabal.com/2026/12/31/angel-investors-africa-funding-landscape/)** — TechCabal, 31 December 2026
+
+Angel cheques open many African funding histories but rarely carry startups to institutional rounds.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Named equity investors active in African start-ups, on Africa: The Big Deal</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Where African tech investors will put their money in 2027](https://techcabal.com/2026/12/31/african-tech-investment-trends-2027/)** — TechCabal, 31 December 2026
+
+Summarised under [New investments](#new-investments).
 
 </div>
 
