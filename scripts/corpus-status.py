@@ -9,6 +9,8 @@ only; nothing of OSINT's beyond the mirror freshness lint already reads.
 **The tally is the queues** — work waiting to start, each with who clears it:
 
 - **bill-notes**   open blocks in the share's `bill-notes.md`. Bill clears.
+- **cells-to-mark** maturity cells in the share's `cells-to-mark.md` with neither box ticked, his
+                   reminder to go on marking *(Bill, 2026-12-31)*. Bill clears; Monday brings twenty more.
 - **fetch**        unstruck lines in the share's `fetch-list.md`, documents only Bill's browser
                    can get. Bill clears.
 - **corpus-housekeeping** open jobs in `corpus-housekeeping.md`. A `/poll` cycle works one a night.
@@ -96,6 +98,11 @@ def messages() -> int:
     text = read(os.path.join(SHARE, "bill-notes.md"))
     body = text.split(MARKER, 1)[1] if MARKER in text else ""
     return len(re.findall(r"^## ", body, re.M))
+
+
+def unmarked() -> int:
+    cells = re.split(r"^## \d+\. ", read(os.path.join(SHARE, "cells-to-mark.md")), flags=re.M)[1:]
+    return sum(not re.search(r"^\s*- \[[^\]\s]\] (right|wrong)", c, re.M) for c in cells)
 
 
 def entries(folder: str) -> int:
@@ -221,6 +228,7 @@ def stage_5() -> int:
 def tally() -> str:
     counts = [
         ("bill-notes", messages()),
+        ("cells-to-mark", unmarked()),
         ("fetch", len(NUMBERED.findall(read(os.path.join(SHARE, "fetch-list.md"))))),
         ("corpus-housekeeping", len(JOB.findall(read(os.path.join(SHARE, "corpus-housekeeping.md"))))),
         ("prepared", entries("prepared")),
