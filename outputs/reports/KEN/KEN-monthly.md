@@ -1,11 +1,11 @@
 ---
 title: Kenya — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+compiled: 2026-12-31
+period: 2026-11-01 to 2026-12-31
 place: KEN
-ledger_rows: 262
+ledger_rows: 270
 not_held: 5
-record: ccdec1c363de
+record: ff188245819d
 ---
 
 # News, Nov – Dec 2026
@@ -706,6 +706,20 @@ Summarised under [Data protection](#data-protection).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">High Court order against facial recognition at the Kenya Broadcasting Corporation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya’s plan to link the national ID database to CCTV facial recognition invites abuse](https://hapakenya.com/2026/12/31/kenyas-plan-to-link-the-national-id-database-to-cctv-facial-recognition-invites-abuse/)** — HapaKenya, 31 December 2026
+
+Ksh22-25bn plan to match street cameras to ID photos; asks for warrants, audits and parliamentary debate first.
+
+</div>
+
+</div>
+
 ### Regional collaboration
 
 <div class="monthly-story" markdown="1">
@@ -1037,6 +1051,38 @@ President Ruto backed Kenya's electoral commission in a dispute over engaging Mi
 **['Out of the question': Gachagua rejects IEBC talks after MIRU tender ruling](https://www.standardmedia.co.ke/politics/article/2001565066/out-of-the-question-gachagua-rejects-iebc-talks-after-miru-tender-ruling)** — The Standard, 29 December 2026
 
 Kenyan opposition leader Rigathi Gachagua has ruled out talks the electoral commission proposed for 12 January 2027. This follows a review board ruling that lets the commission proceed with Miru Systems' election technology tender. The United Opposition will meet on 5 January.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Sifuna warns IEBC against 2027 vote theft, vows to defend victory](https://www.standardmedia.co.ke/politics/article/2001565048/sifuna-warns-iebc-against-2027-vote-theft-vows-to-defend-victory)** — The Standard, 29 December 2026
+
+Proposed use of Miru Systems for the 2027 polls is contested; free lede only.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[IEBC tender cleared, new hurdles emerge: Why battle over 2027 election technology is far from over](https://nation.africa/kenya/news/iebc-tender-cleared-battle-2027-election-technology-far-over-11264134)** — Daily Nation, 30 December 2026
+
+Voter registration from 11 January tests Miru award; TNA demands evaluation reports and independent tech audits.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Court stops IEBC from signing Sh14.3bn Miru Systems election technology deal](https://www.standardmedia.co.ke/national/article/2001565174/court-stops-iebc-from-signing-sh143bn-miru-systems-election-technology-deal)** — The Standard, 31 December 2026
+
+Justice Orina's directions: responses in seven days, 10-page submissions; Gachagua alleges pressure to backdate.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[IEBC to opposition: Respect the board decision on election technology tender](https://nation.africa/kenya/news/politics/iebc-to-opposition-respect-the-board-decision-on-election-technology-tender-11264412)** — Daily Nation, 31 December 2026
+
+Ethekon tells opposition to take the Miru award to the High Court, not the streets; commission will proceed.
 
 </div>
 
@@ -1878,6 +1924,20 @@ Kenya's ICT Principal Secretary, John Tanui, launched the SecureKE/Konza Soverei
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Safaricom View360 SIM-swap checks</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[How Communications Authority is fighting SIM swap fraud in Kenya](https://peopledaily.digital/news/how-communications-authority-is-fighting-sim-swap-fraud-in-kenya)** — People Daily, 11 November 2026
+
+Safaricom adds 18 automated SIM-swap pre-checks; regulator tightens oversight of SIM registration and replacement.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Government Security Operations Centre (GOVSOC)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2251,6 +2311,42 @@ Kenya launched automated e-gates at Jomo Kenyatta International Airport's Termin
 **[UK, Kenya and Canada expand airport biometrics as 2027 approaches](https://www.biometricupdate.com/202612/uk-kenya-and-canada-expand-airport-biometrics-as-2027-approaches)** — Biometric Update, 17 December 2026
 
 Biometric Update reported on 17 December 2026 on airport biometric deployments in the UK, Kenya and Canada. In Kenya, SITA has installed ten automated border gates at Jomo Kenyatta International Airport, Terminal 1A. In the first phase they are open to enrolled Kenyan citizens aged 16 to 60 with chip-enabled passports.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National identity cards issued</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[8 million Gen Z not yet registered as voters ahead of 2027 polls](https://nation.africa/kenya/news/8-million-gen-z-not-registered-voters-ahead-of-2027-polls--11252240)** — Daily Nation, 17 December 2026
+
+Kenya's voter register stood at 25,442,749 on 8 December 2026, with 3.3 million added since 2022.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Eastleigh national identity card drive</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Aadan Ducaale oo sheegay in Soomaalida Kenya ay taageeri doonaan Ruto doorashada 2027-ka](https://www.hiiraan.com/news/2026/Dec/wararka_maanta30-195992.htm)** — Hiiraan Online, 30 December 2026
+
+Health minister Duale says recent ID recipients in his region are Kenyans and officials should not be pressured.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Aden Duale tells critics of Somali ID drive to go to hell](https://mountkenyatimes.co.ke/duale-somali-id-cards-eastleigh/)** — The Mt Kenya Times, 30 December 2026
+
+Health minister defends Eastleigh ID queues; says Ruto scrapped discriminatory vetting.
 
 </div>
 
@@ -2802,6 +2898,20 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Airtel service disruptions reported by a payment aggregator</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Kenya Airtel services](https://status.pawapay.io/incidents/mb1vm4mxtfsw)** — pawaPay (status page), 31 December 2026
+
+Instability on Airtel Kenya identified 31 December 2026 and escalated to the operator; open at capture.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -2908,6 +3018,20 @@ Kenya has enacted a law creating a National Qualifications Database to help veri
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Registered voters aged 18 to 35</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[8 million Gen Z not yet registered as voters ahead of 2027 polls](https://nation.africa/kenya/news/8-million-gen-z-not-registered-voters-ahead-of-2027-polls--11252240)** — Daily Nation, 17 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">National Land Commission process automation</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2973,6 +3097,14 @@ The Health Cabinet Secretary announced a National Intelligence and Analytics Cen
 **[Ghost students? Puzzle of 2 million primary school learners missing from ministry records](https://nation.africa/kenya/news/education/ghost-students-puzzle-of-2-million-primary-school-learners-missing-from-ministry-records-5667184)** — Daily Nation, 12 November 2026
 
 As at 10 November 2026, KEMIS held about 5.06 million primary learners against an expected 7.2 million. A ministry official said some registered schools show no learners, and the ministry is investigating why. Senior schools hold 3.26 million of an expected 3.5 million, and junior schools 3.18 million. The ministry has warned that schools not entering learners in KEMIS risk their capitation funding.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghost schools, learners scandal: Senior education officials face arrests](https://nation.africa/kenya/news/education/ghost-schools-learners-senior-education-officials-face-arrests-11265658)** — Daily Nation, 31 December 2026
+
+Audit found about 800,000 ghost learners and nearly 200 paper schools; KEMIS holds 5.05m of 7.2m primary.
 
 </div>
 
@@ -3144,6 +3276,14 @@ Kenya's Social Health Authority told health facilities on 21 December 2026 to si
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Inside the paperwork mountain at the centre of SHA hospital contracts standoff](https://nation.africa/kenya/health/sha-hospital-contracts-standoff-11265112)** — Daily Nation, 30 December 2026
+
+SHA contracts require a data-protection certificate; facilities lacking it get one-year conditional terms.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -3167,6 +3307,20 @@ Kenya's High Court refused on 21 December 2026 to suspend the revenue authority'
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[High Court clears way for KRA to continue eTIMS rollout as petrol stations challenge tax system](https://techtrendske.co.ke/2026/12/26/etims-fuel-station-system/)** — TechTrendsKE, 26 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National verification of school enrolment records</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Ghost schools, learners scandal: Senior education officials face arrests](https://nation.africa/kenya/news/education/ghost-schools-learners-senior-education-officials-face-arrests-11265658)** — Daily Nation, 31 December 2026
 
 Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
 
@@ -3321,6 +3475,38 @@ Summarised under [Public debate and participation in policymaking](#public-debat
 **[IEBC cleared to proceed with Sh14.3bn election tech tender to Miru](https://nation.africa/kenya/news/iebc-cleared-to-proceed-with-sh14-3bn-election-tech-tender-to-miru--11263424)** — Daily Nation, 29 December 2026
 
 Kenya's procurement review board has dismissed challenges by Smartmatic and Laxton to an election technology award. It directed the electoral commission to proceed with the Sh14.3 billion tender awarded to Miru Systems.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[IEBC tender cleared, new hurdles emerge: Why battle over 2027 election technology is far from over](https://nation.africa/kenya/news/iebc-tender-cleared-battle-2027-election-technology-far-over-11264134)** — Daily Nation, 30 December 2026
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Long road to 2027 election technology provider: Inside five legal battles over Sh14.3bn bid](https://nation.africa/kenya/news/2027-election-technology-legal-battles-over-sh14-3bn-bid--11264348)** — Daily Nation, 30 December 2026
+
+Five challenges since August put IEBC about three months behind on its Sh14.3bn election kit tender.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Court stops IEBC from signing Sh14.3bn Miru Systems election technology deal](https://www.standardmedia.co.ke/national/article/2001565174/court-stops-iebc-from-signing-sh143bn-miru-systems-election-technology-deal)** — The Standard, 31 December 2026
+
+Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Six legal battles later, IEBC’s Sh14.3bn elections technology deal faces fresh hurdle](https://nation.africa/kenya/news/politics/iebc-2027-elections-technology-deal-faces-fresh-hurdle-11266024)** — Daily Nation, 31 December 2026
+
+Stay on contract signing pending Smartmatic's review; IEBC to show progress; mention set for 12 January 2027.
 
 </div>
 
@@ -4159,6 +4345,20 @@ Kenyan start-up Agrails has raised US$3.2 million in seed funding for climate in
 **[Why young people are struggling to make a living from agritech](https://nation.africa/kenya/climate/why-young-people-are-struggling-to-make-a-living-from-agritech-11258350)** — Daily Nation, 22 December 2026
 
 A Heifer International Kenya study finds that a financing gap holds back youth-led agritech firms. The study mapped more than 60 such ventures.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">miGuy services marketplace</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Skilled but struggling: Can digital platforms help Kenyans find more work?](https://www.standardmedia.co.ke/business/article/2001565067/skilled-but-struggling-can-digital-platforms-help-kenyans-find-more-work)** — The Standard, 29 December 2026
+
+Asazia's miGuy app lists 2,500+ services in five Kenyan towns; informal sector employed 18.1m in 2025.
 
 </div>
 
