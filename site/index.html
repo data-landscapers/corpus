@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://corpus.data-landscapers.io/">
 <link rel="stylesheet" href="assets/css/main.css?v=c7777c77">
 <link rel="stylesheet" href="assets/css/corpus.css?v=592d7d90">
-<link rel="stylesheet" href="assets/css/home.css?v=007affab">
+<link rel="stylesheet" href="assets/css/home.css?v=68d5ba8e">
 <link rel="icon" href="https://data-landscapers.io/assets/favicon.svg" type="image/svg+xml">
 <meta property="og:title" content="Corpus — Data Landscapers">
 <meta property="og:description" content="Real-time research on African digital transformation.">
@@ -115,109 +115,69 @@
   <main id="main" class="map">
 
     <header class="map__head">
-      <h1 class="map__title">Corpus</h1>
-      <p class="map__sub">Real-time research on African digital transformation</p>
+      <div>
+        <h1 class="map__title">Corpus</h1>
+        <p class="map__sub">Real-time research on African digital transformation</p>
+      </div>
+      <div class="pick">
+        <select id="pick-country" aria-label="Country"><option value="">Choose a country</option><option value="DZA">Algeria</option><option value="AGO">Angola</option><option value="BEN">Benin</option><option value="BWA">Botswana</option><option value="BFA">Burkina Faso</option><option value="BDI">Burundi</option><option value="CMR">Cameroon</option><option value="CPV">Cape Verde</option><option value="CAF">Central African Republic</option><option value="TCD">Chad</option><option value="COM">Comoros</option><option value="COG">Congo</option><option value="CIV">Côte d&#x27;Ivoire</option><option value="DJI">Djibouti</option><option value="COD">DR Congo</option><option value="EGY">Egypt</option><option value="GNQ">Equatorial Guinea</option><option value="ERI">Eritrea</option><option value="SWZ">Eswatini</option><option value="ETH">Ethiopia</option><option value="GAB">Gabon</option><option value="GMB">Gambia</option><option value="GHA">Ghana</option><option value="GIN">Guinea</option><option value="GNB">Guinea-Bissau</option><option value="KEN">Kenya</option><option value="LSO">Lesotho</option><option value="LBR">Liberia</option><option value="LBY">Libya</option><option value="MDG">Madagascar</option><option value="MWI">Malawi</option><option value="MLI">Mali</option><option value="MRT">Mauritania</option><option value="MUS">Mauritius</option><option value="MAR">Morocco</option><option value="MOZ">Mozambique</option><option value="NAM">Namibia</option><option value="NER">Niger</option><option value="NGA">Nigeria</option><option value="RWA">Rwanda</option><option value="STP">São Tomé and Príncipe</option><option value="SEN">Senegal</option><option value="SYC">Seychelles</option><option value="SLE">Sierra Leone</option><option value="SOM">Somalia</option><option value="ZAF">South Africa</option><option value="SSD">South Sudan</option><option value="SDN">Sudan</option><option value="TZA">Tanzania</option><option value="TGO">Togo</option><option value="TUN">Tunisia</option><option value="UGA">Uganda</option><option value="ZMB">Zambia</option><option value="ZWE">Zimbabwe</option></select>
+        <div class="pick__go"><a data-for="country" data-page="status">Status</a><a data-for="country" data-page="monthly">News</a><a data-for="country" data-page="finance">Finance</a><a data-for="country" data-page="hosting">Hosting</a></div>
+        <select id="pick-topic" aria-label="Topic"><option value="">Choose a topic</option><option value="include-access">Access to services</option><option value="tech-ai">AI</option><option value="geopol-china">China activities</option><option value="infra-connect">Connectivity</option><option value="infra-cybersec">Cybersecurity</option><option value="dpi-exchange">Data Exchange</option><option value="gov-protect">Data protection</option><option value="infra-store">Data Storage</option><option value="include-divides">Digital divides</option><option value="dpi-id">Digital Identity and CRVS</option><option value="dpi-pay">Digital Payments and Fintech</option><option value="geopol-sovereignty">Digital sovereignty</option><option value="digital-localgov">Digitalisation of sub-national government</option><option value="finance-budget">Domestic budget appropriations and expenditure</option><option value="infra-energy">Energy</option><option value="geopol-eu">EU activities</option><option value="finance-sustain">Financial sustainability</option><option value="data-geospatial">Geospatial data</option><option value="geopol-gulf">Gulf/UAE activities</option><option value="tech-industry">ICT Industry</option><option value="geopol-india">India activities</option><option value="tech-innovate">Innovation ecosystem</option><option value="gov-legislate">Legislation and regulation</option><option value="capacity-literacy">Literacy</option><option value="finance-mou">MoUs and other agreements</option><option value="data-statistics">National statistics</option><option value="finance-new">New investments</option><option value="data-open">Open data</option><option value="dpi-govtech">Other GovTech and e-Gov</option><option value="gov-discourse">Public debate and participation in policymaking</option><option value="gov-regional">Regional collaboration</option><option value="dpi-registry">Registries</option><option value="capacity-research">Research institutions</option><option value="digital-rural">Rural digital data capture</option><option value="dpi-mis">Sectoral management information systems</option><option value="gov-standards">Standards</option><option value="gov-policy">Strategies, plans and policies</option><option value="infra-capacity">Technical Capacity</option><option value="capacity-training">Training and skills</option><option value="geopol-usa">US / hyperscaler activities</option></select>
+        <div class="pick__go"><a data-for="topic" data-page="monthly">News</a></div>
+      </div>
     </header>
 
-    <div class="map__cols">
+    <section class="band" aria-labelledby="sec-news">
+      <h2 class="band__title" id="sec-news">News</h2>
+      <div class="cards">
+        <a class="card" href="https://corpus.data-landscapers.io/bulletin/"><span class="card__name">Bulletin</span><span class="card__text">Yesterday’s stories.</span></a>
+        <a class="card" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html"><span class="card__name">Country &amp; region news</span><span class="card__text">Since last month began, by place.</span></a>
+        <a class="card" href="https://corpus.data-landscapers.io/topics/gov-policy/gov-policy-monthly.html"><span class="card__name">Topic news</span><span class="card__text">The same stories, by topic.</span></a>
+        <a class="card" href="https://corpus.data-landscapers.io/alerts/"><span class="card__name">Custom alerts</span><span class="card__text">Your topics by email or RSS.</span></a>
+      </div>
+    </section>
 
-      <section class="col" aria-labelledby="col-news">
-        <h2 class="col__title" id="col-news">News</h2>
-        <a class="card" href="https://corpus.data-landscapers.io/bulletin/">
-          <span class="card__name">Bulletin</span>
-          <span class="card__text">Yesterday&rsquo;s news stories, collected overnight.</span>
-        </a>
-        <a class="card" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html">
-          <span class="card__name">Country &amp; region</span>
-          <span class="card__text">Every story published since the start of last month: a report for each country and region, grouped by topic and story.</span>
-        </a>
-        <a class="card" href="https://corpus.data-landscapers.io/topics/gov-policy/gov-policy-monthly.html">
-          <span class="card__name">Topic</span>
-          <span class="card__text">The same stories, in a report for each of the 40 topics, grouped by country.</span>
-        </a>
-        <a class="card" href="https://corpus.data-landscapers.io/alerts/">
-          <span class="card__name">Custom alerts</span>
-          <span class="card__text">Weekly emails or RSS feeds built from your own choice of countries and topics.</span>
-        </a>
-      </section>
+    <section class="band" aria-labelledby="sec-reports">
+      <h2 class="band__title" id="sec-reports">Reports and indexes</h2>
+      <div class="cards">
+        <a class="card" href="https://corpus.data-landscapers.io/reports/AGO/AGO-status.html"><span class="card__name">Status</span><span class="card__text">Each country’s digital state of play.</span></a>
+        <a class="card" href="https://corpus.data-landscapers.io/maturity/#gov.policy--digital-transformation-strategy"><span class="card__name">Maturity Assessment</span><span class="card__text">Every country, by indicator.</span></a>
+        <a class="card" href="https://corpus.data-landscapers.io/catalogue/"><span class="card__name">Catalogue</span><span class="card__text">Search over 50,000 sources.</span></a>
+        <a class="card" href="https://corpus.data-landscapers.io/whos-who/"><span class="card__name">Who’s Who</span><span class="card__text">Who held which post, and where.</span></a>
+      </div>
+    </section>
 
-      <section class="col col--compact" aria-labelledby="col-reports">
-        <h2 class="col__title" id="col-reports">Reports</h2>
-        <a class="card" href="https://corpus.data-landscapers.io/reports/AGO/AGO-status.html">
-          <span class="card__name">Status</span>
-          <span class="card__text">An overall assessment of each country&rsquo;s digital transformation.</span>
-        </a>
-        <a class="card" href="https://corpus.data-landscapers.io/maturity/#gov.policy--digital-transformation-strategy">
-          <span class="card__name">Maturity Assessment</span>
-          <span class="card__text">Every country compared, by topic and indicator.</span>
-        </a>
-        <h2 class="col__title col__title--sub" id="col-indexes">Indexes</h2>
-        <a class="card" href="https://corpus.data-landscapers.io/catalogue/">
-          <span class="card__name">Catalogue</span>
-          <span class="card__text">A searchable index of over 50,000 news stories and other documents held in Corpus.</span>
-        </a>
-        <a class="card" href="https://corpus.data-landscapers.io/whos-who/">
-          <span class="card__name">Who&rsquo;s Who</span>
-          <span class="card__text">Who held which position at which organisation, with the source that says so.</span>
-        </a>
-      </section>
-
-      <section class="col" aria-labelledby="col-data">
-        <h2 class="col__title" id="col-data">Datasets</h2>
-        <a class="card" href="https://corpus.data-landscapers.io/finance/all/">
-          <span class="card__name">Finance</span>
-          <span class="card__text">The financing of digital transformation.</span>
-        </a>
-        <a class="card" href="https://corpus.data-landscapers.io/datasets/data-centres/">
-          <span class="card__name">Data centres</span>
-          <span class="card__text">Who operates and controls them.</span>
-        </a>
-        <a class="card" href="https://corpus.data-landscapers.io/datasets/cyber-incidents/">
-          <span class="card__name">Cyber incidents</span>
-          <span class="card__text">Who was hit, how, and what officials did.</span>
-        </a>
-        <a class="card" href="https://corpus.data-landscapers.io/datasets/internet-shutdowns/">
-          <span class="card__name">Shutdowns &amp; Outages</span>
-          <span class="card__text">Where, when, why and who ordered them.</span>
-        </a>
-        <a class="card" href="https://corpus.data-landscapers.io/datasets/digital-trade-protocol/">
-          <span class="card__name">Digital trade protocol</span>
-          <span class="card__text">How close each country is to ratifying.</span>
-        </a>
-        <a class="card" href="https://corpus.data-landscapers.io/datasets/sector-systems/">
-          <span class="card__name">Health systems</span>
-          <span class="card__text">The software that runs public health.</span>
-        </a>
-        <a class="card" href="https://corpus.data-landscapers.io/datasets/institution-hosting/">
-          <span class="card__name">Hosting</span>
-          <span class="card__text">Where state websites and email are hosted.</span>
-        </a>
-      </section>
-
-    </div>
+    <section class="band" aria-labelledby="sec-datasets">
+      <h2 class="band__title" id="sec-datasets">Datasets</h2>
+      <div class="cards">
+        <a class="card" href="https://corpus.data-landscapers.io/finance/all/"><span class="card__name">Finance</span><span class="card__text">Who pays, for what, and how much.</span></a>
+        <a class="card" href="https://corpus.data-landscapers.io/datasets/data-centres/"><span class="card__name">Data centres</span><span class="card__text">Who operates and controls them.</span></a>
+        <a class="card" href="https://corpus.data-landscapers.io/datasets/institution-hosting/"><span class="card__name">Hosting</span><span class="card__text">Where state websites and email sit.</span></a>
+        <a class="card" href="https://corpus.data-landscapers.io/datasets/cyber-incidents/"><span class="card__name">Cyber incidents</span><span class="card__text">Who was hit, and what officials did.</span></a>
+        <a class="card" href="https://corpus.data-landscapers.io/datasets/internet-shutdowns/"><span class="card__name">Shutdowns &amp; Outages</span><span class="card__text">Where, when and who ordered them.</span></a>
+        <a class="card" href="https://corpus.data-landscapers.io/datasets/sector-systems/"><span class="card__name">Health systems</span><span class="card__text">The software that runs public health.</span></a>
+        <a class="card" href="https://corpus.data-landscapers.io/datasets/digital-trade-protocol/"><span class="card__name">Digital trade protocol</span><span class="card__text">Who is close to ratifying.</span></a>
+        <a class="card" href="https://corpus.data-landscapers.io/datasets/metadata/"><span class="card__name">Data dictionary</span><span class="card__text">What every column means.</span></a>
+      </div>
+    </section>
 
     <p class="map__foot">Corpus is a public good for all analysts, planners and practitioners working towards the digital transformation of Africa.</p>
 
   </main>
   <script>
-    // The vh-scaled sizes fit most screens; this catches the rest by stepping the
-    // map's font size down until it no longer overflows (floor 75%); the masthead keeps its size.
+    // A choice in the banner turns its buttons into links; with none made they lead nowhere.
     (function () {
-      var map = document.getElementById('main'), cols = document.querySelectorAll('.col');
-      function over() {
-        for (var i = 0; i < cols.length; i++) if (cols[i].scrollHeight > cols[i].clientHeight + 1) return true;
-        return false;
+      var dirs = { country: 'reports', topic: 'topics' };
+      function update() {
+        document.querySelectorAll('.pick__go a').forEach(function (a) {
+          var v = document.getElementById('pick-' + a.dataset.for).value;
+          if (v) a.href = 'https://corpus.data-landscapers.io/' + dirs[a.dataset.for] + '/' + v + '/' + v + '-' + a.dataset.page + '.html';
+          else a.removeAttribute('href');
+        });
       }
-      function fit() {
-        map.style.fontSize = '';
-        if (getComputedStyle(document.querySelector('.site-wrap')).overflow !== 'hidden') return;
-        for (var pct = 100; pct > 75 && over(); pct -= 2.5) {
-          map.style.fontSize = pct - 2.5 + '%';
-        }
-      }
-      fit();
-      addEventListener('resize', fit);
-      if (document.fonts) document.fonts.ready.then(fit);
+      document.querySelectorAll('.pick select').forEach(function (s) { s.addEventListener('change', update); });
+      addEventListener('pageshow', update);   // the browser restores a choice on the way back
+      update();
     })();
   </script>
 

@@ -6,8 +6,9 @@
                              ->  site/topics/index.html      (the taxonomy matrix)
 
 **The home page is one screen mapping the site** *(Bill, 2026-10-20)*: the
-masthead and Corpus nav row, a banner, then News, Reports and Datasets
-as rounded boxes of links (`TEMPLATE`, styled by `home.css`). It replaced the
+masthead and Corpus nav row, a banner with a country and a topic picker, then
+News, Reports and indexes, and Datasets as bands of boxes (`SECTIONS`, styled by
+`home.css`; Bill, 2026-12-31). It replaced the
 stat bar and the run of section intros that stood there since 2026-08-11.
 
 **The country and topic matrices are now a heading, an intro and a link**
@@ -44,6 +45,7 @@ import csv
 import html
 import json
 import re
+import unicodedata
 from collections import Counter
 from datetime import date
 import sys
@@ -294,7 +296,38 @@ def topic_grid(by_topic: dict[str, int]) -> str:
 # stat bar and the run of section intros; the Corpus nav row stays above it.
 # The sample links (Algeria's news, Angola's status) are Bill's choice; Benin's progress card
 # became Benin's maturity page when Progress retired (R164, 2026-11-29).
-# Each Datasets description fits on one line (Bill, 2026-12-21).
+# **Three bands of boxes, four across, under a banner with a country and a topic picker**
+# *(Bill, 2026-12-31)*. Every description is one line at full width: about 36 characters.
+# A new dataset goes in before the data dictionary, which stays last.
+SECTIONS = (
+    ("News", (
+        ("Bulletin", "bulletin/", "Yesterday’s stories."),
+        ("Country & region news", "reports/DZA/DZA-monthly.html", "Since last month began, by place."),
+        ("Topic news", "topics/gov-policy/gov-policy-monthly.html", "The same stories, by topic."),
+        ("Custom alerts", "alerts/", "Your topics by email or RSS."),
+    )),
+    ("Reports and indexes", (
+        ("Status", "reports/AGO/AGO-status.html", "Each country’s digital state of play."),
+        ("Maturity Assessment", "maturity/#gov.policy--digital-transformation-strategy", "Every country, by indicator."),
+        ("Catalogue", "catalogue/", "Search over {catalogue_n} sources."),
+        ("Who’s Who", "whos-who/", "Who held which post, and where."),
+    )),
+    ("Datasets", (
+        ("Finance", "finance/all/", "Who pays, for what, and how much."),
+        ("Data centres", "datasets/data-centres/", "Who operates and controls them."),
+        ("Hosting", "datasets/institution-hosting/", "Where state websites and email sit."),
+        ("Cyber incidents", "datasets/cyber-incidents/", "Who was hit, and what officials did."),
+        ("Shutdowns & Outages", "datasets/internet-shutdowns/", "Where, when and who ordered them."),
+        ("Health systems", "datasets/sector-systems/", "The software that runs public health."),
+        ("Digital trade protocol", "datasets/digital-trade-protocol/", "Who is close to ratifying."),
+        ("Data dictionary", "datasets/metadata/", "What every column means."),
+    )),
+)
+
+# The picker has room for the names the matrix shortens.
+PICKER_NAMES = {"CAF": "Central African Republic", "COD": "DR Congo", "GNQ": "Equatorial Guinea",
+                "STP": "São Tomé and Príncipe"}
+
 TEMPLATE = """<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -318,109 +351,37 @@ TEMPLATE = """<!DOCTYPE html>
   <main id="main" class="map">
 
     <header class="map__head">
-      <h1 class="map__title">Corpus</h1>
-      <p class="map__sub">Real-time research on African digital transformation</p>
+      <div>
+        <h1 class="map__title">Corpus</h1>
+        <p class="map__sub">Real-time research on African digital transformation</p>
+      </div>
+      <div class="pick">
+        <select id="pick-country" aria-label="Country"><option value="">Choose a country</option>{country_options}</select>
+        <div class="pick__go"><a data-for="country" data-page="status">Status</a><a data-for="country" data-page="monthly">News</a><a data-for="country" data-page="finance">Finance</a><a data-for="country" data-page="hosting">Hosting</a></div>
+        <select id="pick-topic" aria-label="Topic"><option value="">Choose a topic</option>{topic_options}</select>
+        <div class="pick__go"><a data-for="topic" data-page="monthly">News</a></div>
+      </div>
     </header>
 
-    <div class="map__cols">
-
-      <section class="col" aria-labelledby="col-news">
-        <h2 class="col__title" id="col-news">News</h2>
-        <a class="card" href="{base}/bulletin/">
-          <span class="card__name">Bulletin</span>
-          <span class="card__text">Yesterday&rsquo;s news stories, collected overnight.</span>
-        </a>
-        <a class="card" href="{base}/reports/DZA/DZA-monthly.html">
-          <span class="card__name">Country &amp; region</span>
-          <span class="card__text">Every story published since the start of last month: a report for each country and region, grouped by topic and story.</span>
-        </a>
-        <a class="card" href="{base}/topics/gov-policy/gov-policy-monthly.html">
-          <span class="card__name">Topic</span>
-          <span class="card__text">The same stories, in a report for each of the {ntopics} topics, grouped by country.</span>
-        </a>
-        <a class="card" href="{base}/alerts/">
-          <span class="card__name">Custom alerts</span>
-          <span class="card__text">Weekly emails or RSS feeds built from your own choice of countries and topics.</span>
-        </a>
-      </section>
-
-      <section class="col col--compact" aria-labelledby="col-reports">
-        <h2 class="col__title" id="col-reports">Reports</h2>
-        <a class="card" href="{base}/reports/AGO/AGO-status.html">
-          <span class="card__name">Status</span>
-          <span class="card__text">An overall assessment of each country&rsquo;s digital transformation.</span>
-        </a>
-        <a class="card" href="{base}/maturity/#gov.policy--digital-transformation-strategy">
-          <span class="card__name">Maturity Assessment</span>
-          <span class="card__text">Every country compared, by topic and indicator.</span>
-        </a>
-        <h2 class="col__title col__title--sub" id="col-indexes">Indexes</h2>
-        <a class="card" href="{base}/catalogue/">
-          <span class="card__name">Catalogue</span>
-          <span class="card__text">A searchable index of over {catalogue_n} news stories and other documents held in Corpus.</span>
-        </a>
-        <a class="card" href="{base}/whos-who/">
-          <span class="card__name">Who&rsquo;s Who</span>
-          <span class="card__text">Who held which position at which organisation, with the source that says so.</span>
-        </a>
-      </section>
-
-      <section class="col" aria-labelledby="col-data">
-        <h2 class="col__title" id="col-data">Datasets</h2>
-        <a class="card" href="{base}/finance/all/">
-          <span class="card__name">Finance</span>
-          <span class="card__text">The financing of digital transformation.</span>
-        </a>
-        <a class="card" href="{base}/datasets/data-centres/">
-          <span class="card__name">Data centres</span>
-          <span class="card__text">Who operates and controls them.</span>
-        </a>
-        <a class="card" href="{base}/datasets/cyber-incidents/">
-          <span class="card__name">Cyber incidents</span>
-          <span class="card__text">Who was hit, how, and what officials did.</span>
-        </a>
-        <a class="card" href="{base}/datasets/internet-shutdowns/">
-          <span class="card__name">Shutdowns &amp; Outages</span>
-          <span class="card__text">Where, when, why and who ordered them.</span>
-        </a>
-        <a class="card" href="{base}/datasets/digital-trade-protocol/">
-          <span class="card__name">Digital trade protocol</span>
-          <span class="card__text">How close each country is to ratifying.</span>
-        </a>
-        <a class="card" href="{base}/datasets/sector-systems/">
-          <span class="card__name">Health systems</span>
-          <span class="card__text">The software that runs public health.</span>
-        </a>
-        <a class="card" href="{base}/datasets/institution-hosting/">
-          <span class="card__name">Hosting</span>
-          <span class="card__text">Where state websites and email are hosted.</span>
-        </a>
-      </section>
-
-    </div>
+{sections}
 
     <p class="map__foot">Corpus is a public good for all analysts, planners and practitioners working towards the digital transformation of Africa.</p>
 
   </main>
   <script>
-    // The vh-scaled sizes fit most screens; this catches the rest by stepping the
-    // map's font size down until it no longer overflows (floor 75%); the masthead keeps its size.
+    // A choice in the banner turns its buttons into links; with none made they lead nowhere.
     (function () {{
-      var map = document.getElementById('main'), cols = document.querySelectorAll('.col');
-      function over() {{
-        for (var i = 0; i < cols.length; i++) if (cols[i].scrollHeight > cols[i].clientHeight + 1) return true;
-        return false;
+      var dirs = {{ country: 'reports', topic: 'topics' }};
+      function update() {{
+        document.querySelectorAll('.pick__go a').forEach(function (a) {{
+          var v = document.getElementById('pick-' + a.dataset.for).value;
+          if (v) a.href = '{base}/' + dirs[a.dataset.for] + '/' + v + '/' + v + '-' + a.dataset.page + '.html';
+          else a.removeAttribute('href');
+        }});
       }}
-      function fit() {{
-        map.style.fontSize = '';
-        if (getComputedStyle(document.querySelector('.site-wrap')).overflow !== 'hidden') return;
-        for (var pct = 100; pct > 75 && over(); pct -= 2.5) {{
-          map.style.fontSize = pct - 2.5 + '%';
-        }}
-      }}
-      fit();
-      addEventListener('resize', fit);
-      if (document.fonts) document.fonts.ready.then(fit);
+      document.querySelectorAll('.pick select').forEach(function (s) {{ s.addEventListener('change', update); }});
+      addEventListener('pageshow', update);   // the browser restores a choice on the way back
+      update();
     }})();
   </script>
 
@@ -644,16 +605,37 @@ def build_topics() -> Path:
     return out / "index.html"
 
 
+def section_html(catalogue_n: str) -> str:
+    out = []
+    for name, cards in SECTIONS:
+        sid = "sec-" + name.split()[0].lower()
+        boxes = "\n".join(
+            f'        <a class="card" href="{SITE_BASE}/{path}"><span class="card__name">{e(title)}</span>'
+            f'<span class="card__text">{e(text.format(catalogue_n=catalogue_n))}</span></a>'
+            for title, path, text in cards)
+        out.append(f'    <section class="band" aria-labelledby="{sid}">\n'
+                   f'      <h2 class="band__title" id="{sid}">{e(name)}</h2>\n'
+                   f'      <div class="cards">\n{boxes}\n      </div>\n    </section>')
+    return "\n\n".join(out)
+
+
+def options(pairs: list[tuple[str, str]]) -> str:
+    """`<option>`s in the order a reader looks for them, accents ignored."""
+    def key(p):
+        return unicodedata.normalize("NFKD", p[1]).encode("ascii", "ignore").lower()
+    return "".join(f'<option value="{v}">{e(label)}</option>' for v, label in sorted(pairs, key=key))
+
+
 def build() -> Path:
     s = load_stats()
     # Floored to the ten thousand, so the box does not move with every night's ingest.
     catalogue_n = f"{s['documents'] // 10_000 * 10_000:,}"
-    ntopics = sum(1 for slug in taxonomy_lib.keys()
-                  if (OUTPUTS / "topics" / slug.replace(".", "-")
-                      / f"{slug.replace('.', '-')}-monthly.md").exists())
+    countries = [(c, PICKER_NAMES.get(c, n)) for c, n in COUNTRY_NAMES.items()
+                 if (OUTPUTS / "reports" / c / f"{c}-status.md").exists()]
+    topics = [(k.replace(".", "-"), taxonomy_lib.label(k)) for k in taxonomy_lib.keys() if topic_href(k)]
     doc = TEMPLATE.format(
         base=SITE_BASE, favicon=f"{MAIN_SITE}/assets/favicon.svg",
-        catalogue_n=catalogue_n, ntopics=ntopics,
+        sections=section_html(catalogue_n), country_options=options(countries), topic_options=options(topics),
         chrome=chrome(None, depth=0), foot=foot(depth=0),
         styles=styles(0, "home.css"), ga=ga(),
     )
