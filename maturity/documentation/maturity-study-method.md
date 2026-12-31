@@ -43,10 +43,10 @@ Output: `systems.csv`, one row per named thing per country.
 1. **Stage 1 needs a cited, dated statement that the thing is absent.**
 2. **Each yes, in order, is one stage**: one yes is stage 2, four is stage 5. A study with fewer questions says which stages it cannot reach.
 3. **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114)*: every question is shown by its own evidence, and a later yes does not answer an earlier one. A higher value of the same thing still answers a lower one: a system in service answers one under way, a law in force answers a law. A study whose higher yes truly shows a lower one sets `"later_yes": true` in `study.json` and says why.
-4. **A yes carries its year and a window**, three years unless the study says otherwise. Outside the window it is not a yes.
+4. **A yes carries its year and a window**, three years unless the study says otherwise. Outside the window it is not a yes. Once staged, age alone moves only a stage 5.
 5. **Answers are as at the as-at date**: a later dated source that reverses a yes, reverses it.
 6. **An unanswered question stops the count**; the short summary names it. A country with no answer at all is *No evidence*.
-7. **The top stage is reachable**: its question is a published fact, never a statement of alignment with a norm.
+7. **Stage 5 is the norm's end state, shown** *(Bill, R198, 2026-12-31)*: [`stage-5-standard.md`](stage-5-standard.md).
 8. **A statement of intent reaches stage 2 at most** *(Bill, 2026-10-25)*: a plan, an announcement or a promise answers a preparing rung, and stage 3 needs concrete evidence of action, such as a system built and in service, money spent or sites counted as delivering.
 9. **The questions are fixed when the study file is written.** One that drafters read two ways is reworded during the run, the study file says so, and every country is restaged.
 
