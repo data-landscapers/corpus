@@ -1,6 +1,6 @@
 """dataset-systems-quotes.py — test each quote in a sector systems country draft against its source.
 
-    python scripts/dataset-systems-quotes.py GHA
+    python scripts/dataset-systems-quotes.py GHA [education]
 
 Reads prep/sector-systems/{ISO3}-evidence.csv. A source held in C:\\OSINT\\raw is read there, by its
 `url:`; any other is fetched once and cached in prep/sector-systems/cache/. A quote matches when its
@@ -61,7 +61,10 @@ def fetch(url):
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
+    global PREP
     iso = sys.argv[1]
+    if len(sys.argv) > 2:
+        PREP = PREP.with_name(f"sector-systems-{sys.argv[2]}")
     (PREP / "cache").mkdir(exist_ok=True)
     with open(PREP / f"{iso}-evidence.csv", encoding="utf-8-sig", newline="") as f:
         ev = list(csv.DictReader(f))

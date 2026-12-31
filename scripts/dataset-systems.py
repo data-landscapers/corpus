@@ -15,13 +15,16 @@ import argparse, collections, csv, json, pathlib, re, sys
 
 import datasets_lib as D
 
-NAME = "sector-systems"
+NAME = "sector-systems"          # `--sector education` works on sector-systems-education, built apart (R204)
 LOOK = D.ROOT / "lookups"
 REQUIRED = ["country", "sector", "system_name", "system_type", "status", "latest_evidence", "confidence",
             "source_urls", "last_checked"]
 DERIVED = ["country_name", "developer", "developer_country", "licence_type"]
 LIST_COLS = {"hosting_type": {"Government data centre", "Facility servers", "Commercial, in country",
-                              "Commercial, abroad", "Unknown"}}
+                              "Commercial, abroad", "Unknown"},
+             "education_level": {"Pre-primary", "Primary", "Secondary", "Technical and vocational", "Higher"},
+             "data_held": {"Administration", "Attendance", "Learning outcomes", "Pupil movement"}}
+EMIS, REGULAR = "Education management (EMIS)", {"Each term", "Monthly or more often"}
 DATES = ["latest_evidence", "sites_date", "last_checked"]
 COUNTED = {"In use", "Rolling out"}
 
@@ -91,6 +94,9 @@ def check(rows, countries, products, types, sectors):
         if r.get("record_reach") and "Patient records" not in parts(r["system_type"]) \
                 and "Hospital administration" not in parts(r["system_type"]):
             bad("record_reach is for patient records")
+        if EMIS in parts(r["system_type"]) and r["status"] != "Planned" and (
+                r.get("update_frequency") not in REGULAR or len(set(parts(r.get("data_held", "")))) < 2):
+            bad("an EMIS is updated each term or more often and holds two kinds of data (sector-systems-education.md)")
         n = len(parts(r.get("supplier", "")))
         if r.get("supplier_country") and len(parts(r["supplier_country"])) != n:
             bad("supplier_country does not match supplier one for one")
@@ -123,16 +129,21 @@ def check(rows, countries, products, types, sectors):
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()
+    ap.add_argument("--sector", choices=["health", "education"], default="health")
     ap.add_argument("--apply")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--refill", action="store_true")
     ap.add_argument("--counts", action="store_true")
     a = ap.parse_args()
+    global NAME
+    if a.sector != "health":
+        NAME = f"sector-systems-{a.sector}"
     with open(LOOK / "countries.csv", encoding="utf-8-sig", newline="") as f:
         countries = {r["iso-3"]: r["country-name"] for r in csv.DictReader(f)}
     products = lookup("system-products.csv", "product")
     with open(LOOK / "system-types.csv", encoding="utf-8-sig", newline="") as f:
         types = {(r["sector"], r["system_type"]) for r in csv.DictReader(f)}
+    types = {t for t in types if t[0] == a.sector}
     sectors = lookup("finance-sectors.csv", "sector_id")
     rows = D.read(NAME) if D.master_path(NAME).exists() else []
     new = []

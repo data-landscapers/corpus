@@ -25,8 +25,8 @@ stands. The holding file keeps every piece, joined or not, so each filled cell h
 read the record changes its `reader` from `haiku` to `confirmed`, and the next `--join` fills the row, or
 to `refused`, and the offer is dropped.
 
-A record is a candidate if it carries `dpi.mis` and its title or summary is about health, the one sector
-being collected (R204). It is read once: `considered.txt` holds what has been read.
+A record is a candidate if it carries `dpi.mis` and its title or summary is about the sector: health, or
+`--sector education`, which has its own dataset folder, brief and holding file until it is published (R204). It is read once: `considered.txt` holds what has been read.
 """
 import argparse, collections, csv, datetime, json, os, pathlib, random, re, sys
 
@@ -36,22 +36,34 @@ import datasets_lib as dl  # noqa: E402
 import haiku_lib as hl  # noqa: E402
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
-NAME = "sector-systems"
-BASE = dl.DATASETS / NAME
-HELD = BASE / "pieces.csv"
-SEEN = BASE / "considered.txt"
+SECTOR = "health"          # `--sector` changes it, and with it everything use() sets
 ALIASES = dl.ROOT / "lookups" / "system-aliases.csv"
 REGISTERS = dl.ROOT / "lookups" / "system-registers.csv"
 WORK = dl.ROOT / "prep" / "system-pieces"
-BRIEF = dl.ROOT / "lookups" / "system-pieces-brief.md"
 FACTS = ["system_type", "status", "sites_connected", "sites_date", "product", "owner", "manager", "supplier",
          "implementer", "funder", "start_year"]
-HEAD = ["slug", "published", "country", "system_name", "other_names"] + FACTS + ["reader", "system_id", "filled", "offered", "differs"]
+EDUCATION_FACTS = ["education_level", "update_frequency", "data_held", "record_level"]
 HEALTH = re.compile(r"health|hospital|clinic|patient|dhis|openmrs|\bhmis|santé|sanitaire|saúde|sanitári|medical|medicin|"
                     r"médic|pharma|vaccin|disease|maladie|\bhiv|\be[mh]r\b|e-?health|esanté|صح", re.I)
+EDUCATION = re.compile(r"\beducation|\bschools?\b|pupil|student|learner|teacher|universit|\bexams?\b|examination|scolaire|éducation|élève|"
+                       r"enseign|étudiant|\bescola|educação|\balunos?\b|estudant|ensino|\bN?EMIS\b|\bSIGE\b|educación|تعليم|مدرس|"
+                       r"تلاميذ|طلاب|جامع", re.I)
 NEAR = re.compile(r"\b(systems?|système|sistema|platforms?|plateforme|plataforma|software|logiciel|DHIS ?2?|OpenMRS|"
-                  r"e?LMIS|HMIS|EMR|EHR|registry|registre|dashboard|portal|digiti[sz]ed|module|interoperab\w+|نظام|منصة)\b")
+                  r"e?LMIS|HMIS|EMR|EHR|\w*EMIS|SIGE|StatEduc|registry|registre|dashboard|portal|digiti[sz]ed|module|interoperab\w+|نظام|منصة)\b")
 WHOLE, WINDOW = 9000, 450
+
+
+def use(sector):
+    """A sector's own files, brief and record pattern: it is built apart from the published ones (R204)."""
+    global SECTOR, NAME, BASE, HELD, SEEN, BRIEF, FACTS, HEAD, SUBJECT, NIGHTLY, PREP
+    health = sector == "health"
+    SECTOR, NAME = sector, "sector-systems" if health else f"sector-systems-{sector}"
+    BASE, PREP = dl.DATASETS / NAME, dl.ROOT / "prep" / NAME
+    HELD, SEEN = BASE / "pieces.csv", BASE / "considered.txt"
+    BRIEF = dl.ROOT / "lookups" / ("system-pieces-brief.md" if health else f"system-pieces-brief-{sector}.md")
+    SUBJECT, NIGHTLY = (HEALTH, "nightly-") if health else (EDUCATION, f"{sector}-nightly-")
+    FACTS = FACTS + ([] if health else EDUCATION_FACTS)
+    HEAD = ["slug", "published", "country", "system_name", "other_names"] + FACTS + ["reader", "system_id", "filled", "offered", "differs"]
 
 
 def norm(s):
@@ -71,7 +83,7 @@ def records():
             continue
         if str(fm.get("origin_status") or "").strip().lower() == "hold":
             continue
-        if HEALTH.search(f"{fm.get('title', '')} {fm.get('hub_line') or ''} {fm.get('catalogue_hero') or ''}"):
+        if SUBJECT.search(f"{fm.get('title', '')} {fm.get('hub_line') or ''} {fm.get('catalogue_hero') or ''}"):
             out[d.get("slug") or pathlib.Path(r["path"]).stem] = (r["path"], fm)
     return out
 
@@ -187,13 +199,16 @@ def checked(name):
     recs, slugs = records(), set((WORK / name / "slugs.txt").read_text(encoding="utf-8").splitlines())
     with open(dl.ROOT / "lookups" / "countries.csv", encoding="utf-8-sig") as f:
         isos = {r["iso-3"] for r in csv.DictReader(f)}
-    types = {r["system_type"] for r in rows_of(dl.ROOT / "lookups" / "system-types.csv")}
-    status = {v.strip() for m in dl.metadata(NAME) if m["column"] == "status" for v in m["values"].split(";")}
+    types = {r["system_type"] for r in rows_of(dl.ROOT / "lookups" / "system-types.csv") if r["sector"] == SECTOR}
+    values = {m["column"]: {v.strip() for v in m["values"].split(";")} for m in dl.metadata(NAME)}
+    status = values["status"]
     good, bad, bodies = [], [], {}
     for p in load(name):
         s, who = p.get("slug", ""), f"{p.get('slug')} | {p.get('system_name')}"
         p = {k: str(p.get(k) or "").strip() for k in HEAD + ["quote"]}
         p["system_type"] = "|".join(x for x in p["system_type"].split("|") if x in types)
+        for c in EDUCATION_FACTS if SECTOR == "education" else []:
+            p[c] = "|".join(x for x in p[c].split("|") if x in values[c])
         p["reader"] = "haiku" if (hl.WORK / name / "batches.txt").exists() else "sonnet"
         why = ("record not in this batch" if s not in slugs else "unknown field value" if p["status"] and p["status"] not in status
                else "country" if p["country"] not in isos or p["country"][0] == "X"
@@ -297,7 +312,7 @@ def take(name, good, dry=False):
 def nightly(a):
     """One night behind by design: a batch can take hours, and no stage waits for it."""
     waiting = False
-    for p in sorted(WORK.glob("nightly-*/slugs.txt")):
+    for p in sorted(WORK.glob(f"{NIGHTLY}*/slugs.txt")):
         slugs = set(p.read_text(encoding="utf-8").splitlines())
         if not slugs - seen():
             continue
@@ -311,7 +326,7 @@ def nightly(a):
         else:
             waiting = True
             print(f"{name}: not answered yet")
-    a.haiku = f"nightly-{datetime.date.today().isoformat()}"
+    a.haiku = f"{NIGHTLY}{datetime.date.today().isoformat()}"
     if waiting or (WORK / a.haiku).exists():
         return
     if set(records()) - seen():
@@ -352,13 +367,14 @@ def country(isos):
             out.append("")
         out.append("## Registers")
         out += [f"- {r['register']} ({r['url']}): {r['note']}" for r in rows_of(REGISTERS) if iso in r["country_codes"].split("|")]
-        (dl.ROOT / "prep" / "sector-systems" / f"{iso}-pieces.md").write_text("\n".join(out) + "\n", encoding="utf-8")
+        (PREP / f"{iso}-pieces.md").write_text("\n".join(out) + "\n", encoding="utf-8")
         print(iso, len(groups), end="; ")
     print()
 
 
 def main():
     ap = argparse.ArgumentParser()
+    ap.add_argument("--sector", choices=["health", "education"], default="health")
     ap.add_argument("--packet", action="store_true")
     ap.add_argument("--sample", type=int)
     ap.add_argument("--size", type=int, default=50)
@@ -372,6 +388,7 @@ def main():
     ap.add_argument("--offers", action="store_true")
     ap.add_argument("--country", nargs="+")
     a = ap.parse_args()
+    use(a.sector)
     if a.nightly:
         nightly(a)
     elif a.country:
@@ -393,7 +410,7 @@ def main():
     else:
         recs, have = records(), seen()
         held = rows_of(HELD)
-        print(f"{len(recs)} health record(s), {sum(s not in have for s in recs)} unread; {len(held)} piece(s), "
+        print(f"{len(recs)} {SECTOR} record(s), {sum(s not in have for s in recs)} unread; {len(held)} piece(s), "
               f"{sum(not p['system_id'] for p in held)} without a row")
 
 

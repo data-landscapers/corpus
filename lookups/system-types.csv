@@ -11,3 +11,14 @@ health,Laboratory,"Samples, tests and results",Laboratories outside health,2.10
 health,Facility registry,Maintained official list of facilities with unique codes,A PDF list,3.7.1
 health,Health insurance and claims,"Membership, claims and payment",Billing inside one hospital,3.5
 health,Disease programme case management,"Named patients followed by one programme (TB, HIV)",Programme totals,2.2.1
+education,Annual education census,"A yearly count of schools, pupils and staff, and the statistics compiled from it, whatever it is called",A system updated through the year that passes the EMIS test,
+education,Education management (EMIS),"Updated at least each term, and holding two or more of administration, attendance, learning outcomes and pupil movement; any level of education",A yearly census called an EMIS; one school's own software,
+education,Learner and school records,"A separately named system that does part of an EMIS's work and fails its test: a pupil register, an attendance tool, school software a public body chose for many schools",The same functions inside an EMIS; a product sold to schools one by one,
+education,Examinations and assessment,"Candidate registration, marking, results, national learning assessments",A page that only displays results,
+education,Admissions and placement,"Applying for and allocating places in schools, colleges and universities",One university's own admissions,
+education,Teacher management,"Registration, posting, training or payroll of teachers",General civil service payroll,
+education,Student finance,"Scholarships, bursaries, loans, and grants paid by pupil numbers",General treasury systems,
+education,Qualifications and certificates,Registers of qualifications; checking a certificate is genuine,Examination results before a certificate is issued,
+education,School registry and mapping,Maintained official list of schools with codes or map positions,A PDF list; a one-off survey,
+education,Inspection and licensing,"Inspection, quality checks, registering and licensing schools",Teacher licensing,
+education,School supplies and meals,"Textbooks, equipment, school feeding",One donor's own stock system,
