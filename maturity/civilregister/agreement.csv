@@ -4,6 +4,7 @@ BWA,dpi.registry--civil-register,2
 CIV,dpi.registry--civil-register,4
 COG,dpi.registry--civil-register,2
 COM,dpi.registry--civil-register,1
+CPV,dpi.registry--civil-register,4
 DZA,dpi.registry--civil-register,4
 GNB,dpi.registry--civil-register,2
 KEN,dpi.registry--civil-register,2
@@ -15,6 +16,7 @@ MRT,dpi.registry--civil-register,2
 MWI,dpi.registry--civil-register,4
 NAM,dpi.registry--civil-register,4
 NGA,dpi.registry--civil-register,4
+RWA,dpi.registry--civil-register,5
 SLE,dpi.registry--civil-register,2
 STP,dpi.registry--civil-register,4
 SWZ,dpi.registry--civil-register,unplaced
