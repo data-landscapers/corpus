@@ -30,6 +30,12 @@ evidence under `maturity/{id}/evidence/`, and holds them to what the method prom
 - **The ladder agrees** (housekeeping 73, 104). The study's ladder script gives each country the published stage, counted at the cell's own
   as-at, save the cells `LADDER_HELD` names with the ruling they stand on.
 
+- **The stage 5 gate** (R211), once `lookups/maturity-stage-5.csv` says the study has adopted the
+  standard: a stage 5 cell names two evidence rows from two addresses, one of them from a public
+  authority, an international agency, a university, an NGO or a think tank, and the second drafter
+  put it at 5 too in `agreement.csv`. A press release on an official site passes here; the stager
+  judges whether the body speaking runs the thing it describes.
+
 Prose quality is not counted here: `house-style.md` and `AI-speak.md` are a reader's job.
 
 Runs from the workroot, because *held in `raw/`* is read from Corpus's own index.
@@ -45,6 +51,7 @@ import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import maturity_words  # noqa: E402
+import source_kind  # noqa: E402
 import status_lib  # noqa: E402
 import study_lib   # noqa: E402
 import vault_lib   # noqa: E402
@@ -345,6 +352,37 @@ def ladder_problems(sid: str, study: dict, rows: list[dict]) -> list[str]:
     return out
 
 
+STANDARD = os.path.join(os.path.dirname(os.path.dirname(os.path.realpath(__file__))), "lookups", "maturity-stage-5.csv")
+WEIGHTY = {"government", "igo", "academic", "ngo", "thinktank"}   # kinds in `publications.csv`
+
+
+def gate_problem(row: dict, evidence: list[dict]) -> str:
+    """Why a stage 5 cell's sources do not carry it, or an empty string."""
+    at = {r["row_id"]: r["url"] for r in evidence}
+    urls = {at[i] for i in (s.strip() for s in row["stage_sources"].split(";")) if i in at}
+    if len(urls) < 2:
+        return "one source"
+    if not any(source_kind.publisher_kind(source_kind.split(u)[0]) in WEIGHTY for u in urls):
+        return "no official or independent source"
+    return ""
+
+
+def gate_problems(sid: str, rows: list[dict], evidence: dict[str, list[dict]]) -> list[str]:
+    adopted = {r["indicator_id"] for r in study_lib.read_csv(STANDARD) if r["study"] == sid and r["adopted"]}
+    second = {(r["iso3"], r["indicator_id"]): r["second_stage"]
+              for r in study_lib.read_csv(os.path.join(study_lib.study_dir(sid), "agreement.csv"))}
+    out = []
+    for r in rows:
+        if r["stage"] != "5" or r["indicator_id"] not in adopted:
+            continue
+        why = gate_problem(r, evidence.get(r["iso3"], []))
+        if not why and second.get((r["iso3"], r["indicator_id"])) != "5":
+            why = "the second drafter has not put it at 5"
+        if why:
+            out.append(f"{r['iso3']} {r['indicator_id']}: stage 5 on {why}")
+    return out
+
+
 def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description="A maturity study's outputs, held to the method.")
     ap.add_argument("study")
@@ -408,6 +446,7 @@ def main(argv=None) -> int:
     problems += systems_problems(study, study_lib.read_csv(os.path.join(out_dir, "systems.csv")),
                                  countries)
     problems += ladder_problems(a.study, study, rows)
+    problems += gate_problems(a.study, rows, evidence)
 
     for p in problems:
         print(f"lint-study: FAIL - {p}")

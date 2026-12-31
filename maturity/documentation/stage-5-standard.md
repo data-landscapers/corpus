@@ -23,13 +23,16 @@ last_reviewed: 2026-12-31
 
 ## Adopting it in a study
 
-**Payments, identity and data transfers take their questions from** `documentation/digital-trade-protocol.md`.
+**`lookups/maturity-stage-5.csv` holds every study's new question** and what it is counted against, written on 31 December 2026; 19 of the 104 rungs already met the standard. `adopted` dates the study's change.
 
-**Search first, then restage.** In R209's trial 51 of 61 falls were for a question nobody had asked.
+**Search first, then restage.** In R209's trial 51 of 61 falls were for a question nobody had asked. `scripts/stage-5-search.py` asks them by country, for every cell at 4 or 5, and holds the answers in `prep/stage-5/`.
 
-1. On the study's rebuild night, reword rung 5 in the study file, and put its question and its denominator to every searcher: how many banks, ministries, facilities or services there are.
-2. Three nights later at the earliest, once ingest has read what came back, restage every cell at 4 or 5, `--kind ladder`. Until then the cells stand as published.
-3. A cell that falls says in its note which test it failed.
+1. Three nights at the earliest after the search is delivered, once ingest has read it, put the criterion in `study.json` and the study file, and restage every cell at 4 or 5, `--kind ladder`, from the study's rows and `answers.csv`. Until then the cells stand as published.
+2. A cell that falls says in its note which test it failed.
+
+## The gate
+
+*(R211.)* **A stage 5 needs two sources from two addresses, one official or independent of the operator, and the second drafter's 5.** `lint-study.py` fails a cell without them once its study has adopted the standard, so every stage 5 goes into `agreement.csv`, beside the draw. An operator's press release on an official site passes the script: the stager refuses it. `top-rungs.py --gate` lists the cells that would fail: 231 of 489 on 31 December 2026.
 
 ## Age
 

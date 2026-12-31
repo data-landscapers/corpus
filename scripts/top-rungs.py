@@ -4,6 +4,7 @@ r"""top-rungs.py — what each maturity ladder's stage 5 asks for, and how many 
     python scripts/top-rungs.py            the tally by kind, and any row the ladder has moved under
     python scripts/top-rungs.py --stamp    after re-reading a moved rung, record its new digest
     python scripts/top-rungs.py --cells    one line a sub-indicator with a stage 5 cell, most first
+    python scripts/top-rungs.py --gate     stage 5 cells whose sources would fail R211's gate, by study
 
 `lookups/maturity-top-rungs.csv` holds the reading, made by hand from the fifth of `study.json`'s
 `criteria`; the counts are read from the published assessments and never stored. `requires` is one of:
@@ -63,6 +64,25 @@ def cells() -> dict[str, collections.Counter]:
     return out
 
 
+def gate() -> None:
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("lint_study", os.path.join(ROOT, "scripts", "lint-study.py"))
+    lint = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(lint)
+    why = collections.Counter()
+    for sid in sorted({s for s, _ in rungs().values()}):
+        ev = lint.study_lib.evidence(sid)
+        bad = []
+        for r in lint.study_lib.read_csv(os.path.join(ROOT, "outputs", "maturity", sid, "assessment.csv")):
+            w = lint.gate_problem(r, ev.get(r["iso3"], [])) if r["stage"] == "5" else ""
+            if w:
+                why[w] += 1
+                bad.append(r["iso3"])
+        if bad:
+            print(f"{len(bad):3} {sid}: {' '.join(bad)}")
+    print(f"gate: {sum(why.values())} cells would fail, {dict(why)}")
+
+
 def main(argv=None) -> int:
     argv = sys.argv[1:] if argv is None else argv
     with open(LOOKUP, encoding="utf-8-sig", newline="") as f:
@@ -81,6 +101,8 @@ def main(argv=None) -> int:
         for r in sorted(rows, key=lambda r: -five(r["indicator_id"])):
             if five(r["indicator_id"]):
                 print(f"{five(r['indicator_id']):3} {r['requires']:8} {r['study']}")
+    if "--gate" in argv:
+        gate()
     print(f"{'requires':9} rungs  at 5  staged  share   empty")
     for k in KINDS + ("all",):
         ids = [r["indicator_id"] for r in rows if k in (r["requires"], "all")]
