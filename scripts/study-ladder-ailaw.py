@@ -37,8 +37,8 @@ import study_lib  # noqa: E402
 STUDY = "ailaw"
 GAPS = {
     "5": "Nothing on the four questions.",
-    "4": "No regulation or order made under the law, and no registration, licence, decision or "
-         "penalty by the body it names, dated in the last three years, is held.",
+    "4": "No source found shows four or more registrations, licences, decisions or penalties by "
+         "the body the law names in the last three years, or an official count.",
     "3": "No source found says a law on AI itself, applying across sectors, is in force.",
     "2": "No source found says a law, decree or regulation that sets a rule for AI is in force.",
     "1": "",

@@ -41,9 +41,8 @@ import study_lib  # noqa: E402
 STUDY = "internationalstandards"
 GAPS = {
     "5": "All four questions are answered.",
-    "4": "No source from the last three years naming the standards body or a public body as "
-         "a participating member, chair or secretariat of an ISO or IEC committee on "
-         "information technology or data is held.",
+    "4": "No source found says half or more of the country's standards on information "
+         "technology or data are adoptions of international standards.",
     "3": "No source found names a law, decree, regulation, directive or circular requiring "
          "public bodies to meet a named international standard on information technology or data.",
     "2": "No source found names an international standard on information technology or data "

@@ -37,7 +37,7 @@ import study_lib  # noqa: E402
 STUDY = "offsitebackup"
 GAPS = {
     "5": "",
-    "4": "No source found says the government's main data centre and its backup site are both Tier III or above.",
+    "4": "No source found says half or more of the government's core systems are backed up at the site, with a failover tested in the past three years.",
     "3": "No source found from the past three years states a recovery plan or test for the government's backup site.",
     "2": "No source found says a backup site 200 km or more away serves the government's shared systems.",
     "1": "",

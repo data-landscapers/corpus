@@ -43,7 +43,7 @@ Asked in order. Each is answered with a date and a link.
 | 2 Preparing | Yes to 1: a bill or draft text exists, whether a ministry is writing or holding it, it is published, or it is before cabinet or parliament, and no binding rule is in force |
 | 3 Establishing | Yes to 1 and 2: a binding rule on AI in force, for one sector or one use |
 | 4 Operating | Yes to 1, 2 and 3: a law on AI itself in force |
-| 5 Mature | Yes to all four: that law has been applied in the last three years |
+| 5 Mature | The law has been applied repeatedly in the past three years: four or more registrations, licences, decisions or penalties by the body it names, or an official count. *(R210, 31 December 2026; the script's own rule for 5 is the old one until the next rebuild, and no cell stands on it.)* |
 
 - **Each step of the ladder must be met to progress** *(Bill, 2026-11-09, message 114)*; an AI law in force answers question 2.
 - **Questions 1 to 3 have no time limit**; a law stands, with its year, until a dated source says it is repealed, replaced or struck down.

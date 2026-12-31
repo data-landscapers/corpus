@@ -45,8 +45,8 @@ STUDY = "opendiscussion"
 ASPECTS = ("debate", "connection", "penalty")
 GAPS = {
     "5": "All four questions are answered.",
-    "4": "No law, ruling of the country's own court or undertaking given in court in the last "
-         "three years bars the government from cutting the internet.",
+    "4": "No source found shows four or more rulings in the last three years protecting people who "
+         "criticised or published against public authorities, or an official count.",
     "3": "No source from the last three years says a law that punishes speech was repealed or "
          "struck down.",
     "2 no": "A person was arrested, charged or jailed, or an outlet suspended or closed, for "

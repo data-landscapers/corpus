@@ -61,7 +61,7 @@
     "A ministry, parliament or regulator posted a named draft law, policy or regulation online for public comment, or ran an online consultation or survey on one.",
     "A government portal or e-petition system open to the public takes comments or petitions on the site itself, on more than one draft or question; comment by email does not count.",
     "The government published the comments it received in an online consultation, a report of one, or its answer to them.",
-    "A consultation was held online because a law, decree or published procedure requires drafts to be put online for public comment."
+    "Half or more of the laws and regulations adopted in a year were put online for public comment first."
    ],
    "criteria_of": "7ac83f61826c"
   }
@@ -120,7 +120,7 @@
   "counter": "first",
   "sub": "eparticipation",
   "gaps": {
-   "4": "No source found since October 2023 says a rule requires drafts to be put online for public comment.",
+   "4": "No source found says half or more of the laws and regulations adopted in a year were put online for public comment first.",
    "3": "No source found since October 2023 says the government published what it was told in an online consultation.",
    "2": "No source found since October 2023 says: is a standing online channel in service.",
    "1": "No source found since October 2023 says: has the government asked the public for views online.",

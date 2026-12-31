@@ -5,7 +5,7 @@ admindata,data.statistics--statistics-from-administrative-data,share,Half or mor
 agrisatellite,data.geospatial--agricultural-use-of-satellite-data,share,"Half or more of farmers, or of farming districts, receive advice, alerts or insurance based on the service's satellite data.",farmers; farming districts,
 aiabuse,tech.ai--control-of-ai-abuse,law,"People have been protected from harms of AI repeatedly in the past three years: four or more enforcement, audit, penalty or redress decisions, or an official count. A case over speech about a leader or official never counts.",,
 aigovernment,tech.ai--use-of-ai-in-government-administration,share,Half or more of ministries have an AI system in service.,ministries,
-ailaw,gov.legislate--ai-legislation-regulations,law,"The law has been applied repeatedly in the past three years: four or more registrations, licences, decisions or penalties by the body it names, or an official count.",,
+ailaw,gov.legislate--ai-legislation-regulations,law,"The law has been applied repeatedly in the past three years: four or more registrations, licences, decisions or penalties by the body it names, or an official count.",,2026-12-31
 aisectoral,tech.ai--use-of-ai-in-sectoral-management-information-systems,share,"AI tools are in routine use in three or more of the African Union's four core sectors (agriculture, education, health, climate), with a figure for the use in each.",the four sectors,
 aistrategy,gov.policy--ai-strategy,share,An official or independent report shows half or more of the strategy's actions carried out.,the strategy's actions,
 aisystems,tech.ai--development-of-national-regional-ai-systems,share,"Half or more of the country's public universities or research institutes use its national AI computing, models or datasets.",public universities,
@@ -34,11 +34,11 @@ dataprotectionauthority,gov.protect--data-protection-authority,share,"The author
 dataprotectionlaw,gov.legislate--data-protection-legislation,law,"The law has been applied repeatedly in the past two years: four or more dated decisions, sanctions or judgments, or an official count of them.",,
 dataprotectionreadiness,gov.protect--national-data-protection-readiness,share,"Half or more of the organisations the law requires to register or notify have done so, on the authority's own count.",organisations required to register,
 datatransfers,gov.regional--cross-border-data-transfers,law,"Official figures or four or more cases show data moving to African states with a data protection law, with no case-by-case permit.",,
-digitaldivides,include.divides--bridging-of-digital-divides,stands,,,
+digitaldivides,include.divides--bridging-of-digital-divides,stands,,,2026-12-31
 digitalidlaw,gov.legislate--legislation-covering-digital-id,law,"The law has been applied repeatedly in the past three years, four or more cases or an official count, and one case at least recognises an identity issued by another African state.",,
 digitalskills,capacity.literacy--digital-literacy-general-population,stands,,,
 digitalsovereignty,geopol.sovereignty--digital-sovereignty,share,"Half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are hosted in the country, under terms that let the state move its data or change supplier.",the six core systems,
-digitalstrategy,gov.policy--digital-transformation-strategy,share,An official or independent report shows half or more of the strategy's targets met.,the strategy's targets,
+digitalstrategy,gov.policy--digital-transformation-strategy,share,An official or independent report shows half or more of the strategy's targets met.,the strategy's targets,2026-12-31
 disabilityaccess,include.access--inclusion-of-persons-with-disabilities,share,An audit or survey finds half or more of public websites or digital services accessible to persons with disabilities.,public websites or services audited,
 domesticfinancing,finance.budget--sustainable-domestic-financing-of-digital-transformation,stands,,,
 ecommercelaw,gov.legislate--e-commerce-legislation,law,"The law has been applied repeatedly in the past three years: four or more providers of electronic signatures or online sellers licensed or registered under it, orders or penalties, or an official count.",,
@@ -46,23 +46,23 @@ educationexchange,dpi.exchange--interoperability-of-education-systems,share,"Hal
 educationmis,dpi.mis--education,share,The system holds individual records for 90 per cent or more of the country's school pupils.,school pupils,
 egovservices,dpi.govtech--e-government-services,share,"Half or more of government services can be completed through one national portal, and its use is reported.",government services,
 electoralregister,dpi.registry--electoral-register,share,The voters' roll holds 90 per cent or more of the people of voting age.,people of voting age,
-eparticipation,include.access--citizen-participation-in-policy,share,Half or more of the laws and regulations adopted in a year were put online for public comment first.,laws and regulations a year,
+eparticipation,include.access--citizen-participation-in-policy,share,Half or more of the laws and regulations adopted in a year were put online for public comment first.,laws and regulations a year,2026-12-31
 exchangepoints,infra.connect--internet-exchange-points,share,Half or more of the country's licensed internet providers exchange traffic at its exchanges.,licensed internet providers,
 feedbackportals,include.access--citizen-feedback-portals,share,Half or more of the complaints received through the national channel are resolved.,complaints received,
 fibrebackbone,infra.connect--national-fibre-backbone,share,"The backbone reaches every province or region, and half or more of the licensed operators buy capacity on it.",licensed operators,
 g2ppayments,dpi.pay--g2p-functionality,share,"Half or more of government payments to people (transfers, salaries and pensions) are made digitally.",government payments to people,
-health,digital.rural--digitalisation-of-rural-health-clinics-hmis,stands,,,
-health,digital.rural--digitalisation-of-rural-health-clinics-emr,stands,,,
+health,digital.rural--digitalisation-of-rural-health-clinics-hmis,stands,,,2026-12-31
+health,digital.rural--digitalisation-of-rural-health-clinics-emr,stands,,,2026-12-31
 healthexchange,dpi.exchange--interoperability-of-health-systems,share,Half or more of patients' records are linked across systems through the national ID or a national health identifier.,"patients registered, or population",
 healthmis,dpi.mis--health,share,The national system receives 90 per cent or more of the reports due from health facilities.,reports due,
-ictstrategy,gov.policy--ict-strategy,share,An official or independent report shows half or more of the policy's targets met.,the policy's targets,
-idfrombirth,dpi.id--digital-id-from-birth,stands,,,
+ictstrategy,gov.policy--ict-strategy,share,An official or independent report shows half or more of the policy's targets met.,the policy's targets,2026-12-31
+idfrombirth,dpi.id--digital-id-from-birth,stands,,,2026-12-31
 idmaintenance,dpi.id--national-maintenance-of-id-and-credentials-systems,share,"All the main parts of the ID system in service (enrolment, matching, and card or credential) run on code the state owns or on open source.",the three parts,
 idregisters,dpi.id--use-by-other-systems,share,Three or more of the five registers have each had half or more of their records checked against the ID.,records in each register,
-idrobustness,dpi.id--robustness-of-system,stands,,,
+idrobustness,dpi.id--robustness-of-system,stands,,,2026-12-31
 idverification,dpi.exchange--use-of-digital-id-in-other-systems,share,"Half or more of the ministries, or of the banks, check people against the national ID, and the checks are counted.",ministries; banks,
 internationalbandwidth,infra.connect--international-internet-bandwidth,share,"Two independent routes are in service, and half or more of the country's internet providers buy capacity on them on open-access or regulated wholesale terms.",licensed internet providers,
-internationalstandards,gov.standards--adoption-of-international-standards,share,"Half or more of the country's standards on information technology or data are adoptions of international standards, on the standards body's own catalogue.",national IT and data standards,
+internationalstandards,gov.standards--adoption-of-international-standards,share,"Half or more of the country's standards on information technology or data are adoptions of international standards, on the standards body's own catalogue.",national IT and data standards,2026-12-31
 interoperability,gov.policy--data-interoperability-framework-roadmap,share,Half or more of ministries and agencies exchange data under the framework.,ministries and agencies,
 interoperabilitylaw,gov.legislate--legislation-enabling-data-interoperability,law,"The law has been applied repeatedly in the past three years: four or more orders, agreements or exchanges made because it requires them, or an official count.",,
 interoperabilitystandards,gov.standards--national-interoperability-standards,share,Half or more of ministries and agencies have a system checked against the standards and found to meet them.,ministries and agencies,
@@ -70,30 +70,30 @@ itcapacity,infra.capacity--local-capacity-to-maintain-manage-and-develop-governm
 justice,dpi.mis--justice,share,"Half or more of the country's courts, or of the year's new cases, are handled in the electronic case system.",courts; new cases a year,
 landadmin,dpi.mis--land,share,"The land system holds half or more of the country's registered parcels, and land tax, duty or rates are assessed or paid from it.",registered parcels,
 landregister,dpi.registry--land-register,share,Half or more of the country's land parcels are in the digital register.,land parcels,
-localgov,digital.localgov--ict-infrastructure-for-local-government,stands,,,
-localrecords,digital.localgov--digitalisation-of-local-government-records,stands,,,
+localgov,digital.localgov--ict-infrastructure-for-local-government,stands,,,2026-12-31
+localrecords,digital.localgov--digitalisation-of-local-government-records,stands,,,2026-12-31
 metsatellite,data.geospatial--meteorological-use-of-satellite-data,stands,,,
 nationaldatacentres,infra.store--local-data-centre-capacity-national-providers,share,Half or more of the government's systems are hosted in nationally owned data centres in the country.,"government systems, or ministries",
 nonstatefinance,finance.new--mobilisation-of-non-state-finance,share,"From 2024 on, 10 per cent or more of the finance for the country's public digital programmes came from private investors or its own capital market.",finance for public digital programmes,
-offsitebackup,infra.store--off-site-backup-capacity,share,"Half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are backed up at the site, with a failover tested in the past three years.",the six core systems,
+offsitebackup,infra.store--off-site-backup-capacity,share,"Half or more of the government's core systems (budget, tax, customs, payroll, civil register, national ID) are backed up at the site, with a failover tested in the past three years.",the six core systems,2026-12-31
 opendatapolicy,gov.policy--open-data-policy,share,Half or more of ministries have released data under the policy.,ministries,
 opendatause,data.open--use-of-open-data,share,Half or more of the ministries publish data for download in an open format.,ministries,
-opendiscussion,gov.discourse--open-discussion-of-government-policy,law,"In the past three years courts of the country have repeatedly protected people who criticised or published against public authorities: four or more rulings, or an official count.",,
+opendiscussion,gov.discourse--open-discussion-of-government-policy,law,"In the past three years courts of the country have repeatedly protected people who criticised or published against public authorities: four or more rulings, or an official count.",,2026-12-31
 paymentslaw,gov.legislate--digital-payments-legislation,law,"The rule that opens payment infrastructure to providers that are not banks has been applied repeatedly in the past three years: four or more cases, or an official count.",,
-police,digital.rural--digitalisation-of-rural-police-stations,stands,,,
+police,digital.rural--digitalisation-of-rural-police-stations,stands,,,2026-12-31
 policyresearch,capacity.research--think-tanks-and-academic-departments-contributing-to-dt-policy,share,"Half or more of the digital laws, policies and strategies adopted in the past three years drew on a study or evidence from a named local research institution.","digital laws, policies and strategies adopted",
 populationregister,dpi.registry--population-register,share,"The population register holds 90 per cent or more of the population, and other registers take people's records from it.",population,
 publicconsultation,gov.discourse--non-governmental-contribution-to-national-policy,share,Half or more of the digital laws and policies adopted in the past three years were consulted on because a rule requires it.,digital laws and policies adopted,
 qualitystandards,gov.standards--national-quality-standards,share,"Half or more of ministries, or of the state bodies holding national registers, are certified against such a standard.",ministries; registers,
 refugees,include.access--inclusion-of-refugees-and-idps,share,"Half or more of the adult refugees or displaced people have a registered SIM, a mobile money or bank account, or a national digital ID.",adult refugees; displaced people,
-regionalinfrastructure,gov.regional--shared-regional-infrastructure,stands,,,
+regionalinfrastructure,gov.regional--shared-regional-infrastructure,stands,,,2026-12-31
 regionallaw,gov.regional--regional-legal-harmonisation,law,"The shared law has been applied across a border repeatedly in the past three years: four or more cases, or an official count.",,
 regionalpolicy,gov.regional--regional-policy-collaboration,share,"Half or more of the digital measures the country has agreed in its region are in force there, on the regional body's own count or an independent review.",measures agreed,
-registry,digital.rural--digitalisation-of-rural-registry-offices,stands,,,
+registry,digital.rural--digitalisation-of-rural-registry-offices,stands,,,2026-12-31
 retailpayments,dpi.pay--p2p-p2g-and-p2b-functionality,share,"Half or more of the country's banks and wallet providers are connected to one switch that moves money between wallets and bank accounts, or half or more of its adults, wallets or digital payments use it.",banks; mobile money and e-money providers; adults,
 revenuecollection,dpi.pay--revenue-collection,share,Half or more of tax and customs revenue is paid electronically.,tax and customs revenue,
 satellitebroadband,infra.connect--satellite-broadband-licensing-and-availability,share,The regulator's figures show satellite broadband subscribers in half or more of the country's regions or provinces.,regions or provinces,
-schools,digital.rural--digitalisation-of-rural-primary-schools,stands,,,
+schools,digital.rural--digitalisation-of-rural-primary-schools,stands,,,2026-12-31
 socialexchange,dpi.exchange--interoperability-of-social-protection-systems,share,"Half or more of the country's social protection programmes draw on the registry, and it is linked to the national ID.",social protection programmes,
 socialprotection,dpi.mis--social-protection,share,One information system serves half or more of the country's social programmes.,social protection programmes,
 socialregistry,dpi.registry--social-protection-register,share,"The registry holds half or more of the households living in poverty, and is linked to the national ID.",households living in poverty,
