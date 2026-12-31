@@ -1,11 +1,11 @@
 ---
 title: DR Congo — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+compiled: 2026-12-31
+period: 2026-11-01 to 2026-12-31
 place: COD
-ledger_rows: 89
+ledger_rows: 95
 not_held: 4
-record: 25de02b510ca
+record: 91c0c74c901d
 ---
 
 # News, Nov – Dec 2026
@@ -44,6 +44,8 @@ record: 25de02b510ca
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
 ### Strategies, plans and policies
@@ -280,6 +282,20 @@ A Public Citizen review examines the data sharing agreements 17 countries signed
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Prosecution of offences committed through social media</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : quatre ans et six mois de prison requis contre Denise Dusauchoy, sa défense dénonce l’absence de preuves](https://actualite.cd/2026/12/30/rdc-quatre-ans-et-six-mois-de-prison-requis-contre-denise-dusauchoy-sa-defense-denonce)** — ACTUALITE.CD, 30 December 2026
+
+Prosecutors seek four and a half years, including for online false news; defence says no proof.
+
+</div>
+
+</div>
+
 ### Regional collaboration
 
 <div class="monthly-story" markdown="1">
@@ -291,6 +307,22 @@ A Public Citizen review examines the data sharing agreements 17 countries signed
 **[DR Congo Telecoms Ministry defends José Mpanda against allegations, cites sector reforms and international achievements](https://techreviewafrica.com/news/9070/dr-congo-telecoms-ministry-defends-jos-mpanda-against-allegations-cites-sector-reforms-and-international-achievements)** — Tech Review Africa, 30 December 2026
 
 DR Congo's telecoms ministry rejected allegations against Minister José Mpanda on 29 December 2026, including interference with the telecoms regulator. It says the institutional dispute stems from Constitutional Court proceedings brought by the government.
+
+</div>
+
+</div>
+
+### Public debate and participation in policymaking
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Media regulator's ban on content about the FRN</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : RSF dénonce le durcissement des restrictions du CSAC sur la couverture de la guerre dans l’Est](https://actualite.cd/2026/12/31/rdc-rsf-denonce-le-durcissement-des-restrictions-du-csac-sur-la-couverture-de-la-guerre)** — ACTUALITE.CD, 31 December 2026
+
+Regulator listed about a hundred social media accounts and says some 2,000 were reported to platforms.
 
 </div>
 
@@ -557,6 +589,20 @@ The Democratic Republic of the Congo's digital economy minister, Augustin Kibass
 **[Économie numérique : Augustin Kibassa Maliba encourage les agents en formation à prendre leurs responsabilités dans la gestion du futur Cloud souverain - Augustin Kibassa](https://augustinkibassa.cd/2026/12/12/economie-numerique-augustin-kibassa-maliba-encourage-les-agents-en-formation-a-prendre-leurs-responsabilites-dans-la-gestion-du-futur-cloud-souverain/)** — Augustin Kibassa, 12 December 2026
 
 DR Congo's digital economy minister visited staff training at Huawei's centre on 10 December 2026 to run the government's sovereign cloud. The cloud is due to enter service at the end of December. BUROTOP IRIS is supplying data-centre equipment under a project backed by the World Bank and the French Development Agency.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Hosting.CD, the state operator's web-hosting platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[La SCPT annonce une perturbation de ses services d’hébergement Internet](https://mwinmedias.com/scpt-annonce-perturbation-services-hebergement-internet/)** — Mwin Médias, 30 December 2026
+
+Hosting services disrupted from about 11 a.m.; cause and customers affected not disclosed.
 
 </div>
 
@@ -996,6 +1042,34 @@ DR Congo's interior minister opened a seven-day workshop on a General Population
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">DHIS2 report completeness and timeliness</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rapport biennal 2024-2025 OMS-RDC](https://fliphtml5.com/eljvw/vwdn/)** — WHO DRC, 1 November 2026
+
+WHO reports DHIS2 report completeness of 98.4% and timeliness of 90.7% in the DRC.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital community surveillance of maternal and perinatal deaths</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Rapport biennal 2024-2025 OMS-RDC](https://fliphtml5.com/eljvw/vwdn/)** — WHO DRC, 1 November 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Justice sector information systems</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1349,6 +1423,20 @@ DR Congo's land-affairs ministry launched MIMPA, an AI virtual assistant on land
 **[RDC : plus de 1,8 million de dossiers fonciers identifiés, seulement 14,8 % numérisés](https://www.congojournal.com/articles/13827/rdc-plus-de-1-8-million-de-dossiers-fonciers-identifies-seulement-14-8-numerises)** — Congo Journal, 23 November 2026
 
 Summarised under [Registries](#registries).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Google Planetary Prediction Engine, Ebola forecast test</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[DR Congo's disease modelers already had an Ebola spread forecast. An early test suggests Google's AI may add a little.](https://aiforkind.org/stories/google-earth-ai-outbreak-resilience/)** — AI for Kind, 29 December 2026
+
+INRB-led Ebola spread model caught about 73% of newly hit zones; Google's test tool 15 of 18, unconfirmed.
 
 </div>
 
