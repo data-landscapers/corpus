@@ -1,11 +1,11 @@
 ---
 title: Ghana — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+compiled: 2026-12-31
+period: 2026-11-01 to 2026-12-31
 place: GHA
-ledger_rows: 185
+ledger_rows: 199
 not_held: 9
-record: c44f89d97c87
+record: ac96ff92afd8
 ---
 
 # News, Nov – Dec 2026
@@ -195,6 +195,20 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[Build first, open later: Ghana’s digital trade gains depend on the rules it writes at home](https://thebftonline.com/article/build-first-open-later-ghana-s-digital-trade-gains-depend-on-the-rules-it-writes-at-home)** — Business & Financial Times, 22 December 2026
 
 A GIMPA law thesis argues that Ghana should open digital trade only as domestic reforms are made. It points to gaps including a stalled Competition Bill and no rule on moving data across borders.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Digital Education Agency Bill</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Education Ministry highlights 15 interventions in 2026, targets end to double-track system](https://www.myjoyonline.com/education-ministry-highlights-15-interventions-in-2026-targets-end-to-double-track-system/)** — MyJoyOnline, 30 December 2026
+
+Digital Education Agency Bill before Cabinet; school placement portal now also handles enrolment.
 
 </div>
 
@@ -591,6 +605,8 @@ The Ghana Journalists Association and the Media Foundation for West Africa will 
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-storage">Data Storage</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#energy">Energy</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technical-capacity">Technical Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
@@ -808,6 +824,14 @@ Ghana's communications minister, Samuel Nartey George, said on 19 December 2026 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[MTN Ghana becomes first approved operator to begin nationwide 5G trials](https://www.myjoyonline.com/mtn-ghana-becomes-first-approved-operator-to-begin-nationwide-5g-trials/)** — MyJoyOnline, 30 December 2026
+
+Test phase from 30 Dec 2026, not a commercial launch; existing data bundles apply.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -874,6 +898,20 @@ Summarised under [Connectivity](#connectivity).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">SafoTel internet calling platform (Kantanka Group)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kantanka Group targets Ghana’s telecommunications market with SafoTel](https://www.myjoyonline.com/kantanka-group-targets-ghanas-telecommunications-market-with-safotel/)** — MyJoyOnline, 31 December 2026
+
+Internet calling service reaching mobile and landline numbers; needs NCA licence or interconnection approval first.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -913,6 +951,22 @@ The Finance Minister said the National AI Centre will not compete with China or 
 **[‘We don’t care who it is that’s trespassing’ —  Environment Minister vows to protect CSIR lands](https://www.myjoyonline.com/we-dont-care-who-it-is-thats-trespassing-environment-minister-vows-to-protect-csir-lands/)** — MyJoyOnline, 28 December 2026
 
 Ghana's Council for Scientific and Industrial Research broke ground on a US$13 million headquarters in Accra (December 2026). Its council chairman said the complex would complement a planned data centre and artificial intelligence laboratory.
+
+</div>
+
+</div>
+
+### Energy
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Gazetted electricity tariffs</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[16 changes, including bans and tariff hikes, taking effect in Ghana from January 2027](https://www.myjoyonline.com/16-changes-including-bans-and-tariff-hikes-taking-effect-in-ghana-from-january-2027/)** — MyJoyOnline, 30 December 2026
+
+From January: MoMo balances insured to GH¢2,000, cashless property rates, 20% levies on foreign apps taken at payment.
 
 </div>
 
@@ -1496,6 +1550,20 @@ Ghana's new radio-tagged number plates will cost GH¢400 from 1 February 2027, t
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ghana Card as a travel document</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[16 changes, including bans and tariff hikes, taking effect in Ghana from January 2027](https://www.myjoyonline.com/16-changes-including-bans-and-tariff-hikes-taking-effect-in-ghana-from-january-2027/)** — MyJoyOnline, 30 December 2026
+
+Summarised under [Energy](#energy).
+
+</div>
+
+</div>
+
 ### Digital Payments and Fintech
 
 <div class="monthly-story" markdown="1">
@@ -1940,6 +2008,48 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ghana Deposit Protection (Amendment) Act 2026</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[16 changes, including bans and tariff hikes, taking effect in Ghana from January 2027](https://www.myjoyonline.com/16-changes-including-bans-and-tariff-hikes-taking-effect-in-ghana-from-january-2027/)** — MyJoyOnline, 30 December 2026
+
+Summarised under [Energy](#energy).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cost of sending money from Ghana to Nigeria</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Africa Has AfCFTA. Can a Small Business Complete the Sale?](https://www.ictworks.org/africa-has-afcfta-can-a-small-business-complete-the-sale/)** — ICTworks, 31 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Ghana-Nigeria transfers cost 12-14% in August 2025; no published price for what a small seller receives.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">eGotickets event ticketing on the Telecel Play App</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Telecel Cash expands digital lifestyle offering with eGotickets on Telecel Play App](https://www.myjoyonline.com/telecel-cash-expands-digital-lifestyle-offering-with-egotickets-on-telecel-play-app/)** — MyJoyOnline, 31 December 2026
+
+eGotickets event tickets bought with Telecel Cash inside the Telecel Play app.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -2048,6 +2158,22 @@ Ghana's Chief Justice said at the internal launch of the E-Justice Plus software
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[16 changes, including bans and tariff hikes, taking effect in Ghana from January 2027](https://www.myjoyonline.com/16-changes-including-bans-and-tariff-hikes-taking-effect-in-ghana-from-january-2027/)** — MyJoyOnline, 30 December 2026
+
+Summarised under [Energy](#energy).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghana's top courts prepare to go paperless on 2 January](https://newsghana.com.gh/ghanas-top-courts-prepare-to-go-paperless-on-2-january/)** — NewsGhana, 30 December 2026
+
+84,858 High Court e-filings since 2019 against a 67,000 target; appeals courts go online 2 Jan 2027.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2101,6 +2227,50 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 **[Ghana’s Pre-Tertiary Education Under Review: Policy, Politics, Law and Institutional Accountability in 2026](https://www.myjoyonline.com/ghanas-pre-tertiary-education-under-review-policy-politics-law-and-institutional-accountability-in-2026/)** — MyJoyOnline, 29 December 2026
 
 In a review of Ghana's school sector in 2026, education policy specialist Lawrence Segbefia argues that wider access has not guaranteed quality. He points to disputes over secondary school placement and safeguarding at a school in Obuasi.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Education Ministry highlights 15 interventions in 2026, targets end to double-track system](https://www.myjoyonline.com/education-ministry-highlights-15-interventions-in-2026-targets-end-to-double-track-system/)** — MyJoyOnline, 30 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">eJustice court case management system</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Ghana's top courts prepare to go paperless on 2 January](https://newsghana.com.gh/ghanas-top-courts-prepare-to-go-paperless-on-2-january/)** — NewsGhana, 30 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Real-Time VAT on cross-border digital services (RTVAT)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[16 changes, including bans and tariff hikes, taking effect in Ghana from January 2027](https://www.myjoyonline.com/16-changes-including-bans-and-tariff-hikes-taking-effect-in-ghana-from-january-2027/)** — MyJoyOnline, 30 December 2026
+
+Summarised under [Energy](#energy).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[More revenue, no new taxes: What Ghana achieved together in 2026](https://www.myjoyonline.com/more-revenue-no-new-taxes-what-ghana-achieved-together-in-2026/)** — MyJoyOnline, 30 December 2026
+
+GH¢185.5bn collected to October 2026; Publican AI customs tool, ITAS live, e-VAT on foreign platforms awaiting approval.
 
 </div>
 
@@ -2218,6 +2388,14 @@ Ghana Immigration Service said in December 2026 that evisa.immigration.gov.gh is
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Foreign Affairs Ministry lists 55 achievements in 2026](https://www.myjoyonline.com/foreign-affairs-ministry-lists-55-achievements-in-2026/)** — MyJoyOnline, 31 December 2026
+
+Year-end list includes first e-Visa system, 30% lower passport fees and a project-tracking dashboard for the presidency.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2289,6 +2467,70 @@ Ghana's police have begun testing drones to watch crowded markets in Accra, incl
 **[Ghana records over 1.1m international arrivals, 1.25m domestic visits in nine months](https://www.myjoyonline.com/ghana-records-over-1-1m-international-arrivals-1-25m-domestic-visits-in-nine-months/)** — MyJoyOnline, 27 December 2026
 
 Ghana had 1.12 million international arrivals from January to September 2026, up 19% year on year. The tourism authority urged operators to register and license through its online information system.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[GTA to introduce electronic licensing for selected tourism businesses in 2027](https://www.myjoyonline.com/gta-to-introduce-electronic-licensing-for-selected-tourism-businesses-in-2027/)** — MyJoyOnline, 31 December 2026
+
+Mandatory from 2027 for tour operators, travel agencies, car rentals, rated hotels, top restaurants, venues and cinemas.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fiscal electronic device policy</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[More revenue, no new taxes: What Ghana achieved together in 2026](https://www.myjoyonline.com/more-revenue-no-new-taxes-what-ghana-achieved-together-in-2026/)** — MyJoyOnline, 30 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Integrated Tax Administration System</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[More revenue, no new taxes: What Ghana achieved together in 2026](https://www.myjoyonline.com/more-revenue-no-new-taxes-what-ghana-achieved-together-in-2026/)** — MyJoyOnline, 30 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NACOC Intelline public drug-trafficking reporting platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NACOC to launch ‘NACOC Intelline’ platform to boost public participation in fight against drug trafficking](https://www.myjoyonline.com/nacoc-to-launch-nacoc-intelline-platform-to-boost-public-participation-in-fight-against-drug-trafficking/)** — MyJoyOnline, 30 December 2026
+
+Ghana's Narcotics Control Commission plans NACOC Intelline, a platform for public tips on drug trafficking.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Foreign ministry project tracking dashboard</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Foreign Affairs Ministry lists 55 achievements in 2026](https://www.myjoyonline.com/foreign-affairs-ministry-lists-55-achievements-in-2026/)** — MyJoyOnline, 31 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 </div>
 
@@ -2383,6 +2625,14 @@ Ghana's police say road crashes fell 29.6% year on year in November 2026, from 1
 **[Traffitech to start arresting drink driving, wrong parking, road worthiness, no insurance and other offences from 2027 after successful over-speeding, red light arrests - Muntaka](https://www.graphic.com.gh/news/general-news/traffitech-to-start-arresting-drink-driving-wrong-parking-road-worthiness-no-insurance-and-other-offences-from-2027-after-successful-over-speeding-red-light-arrests-muntaka.html)** — Graphic Online, 23 December 2026
 
 Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[16 changes, including bans and tariff hikes, taking effect in Ghana from January 2027](https://www.myjoyonline.com/16-changes-including-bans-and-tariff-hikes-taking-effect-in-ghana-from-january-2027/)** — MyJoyOnline, 30 December 2026
+
+Summarised under [Energy](#energy).
 
 </div>
 
@@ -2609,6 +2859,28 @@ Ghana has inaugurated a 13-classroom smart block at Navrongo Senior High School.
 **[Afriyie-Ankrah opens Memorial ICT Centre, calls for Greater Investment In Digital Education](https://www.graphic.com.gh/news/general-news/afriyie-ankrah-opens-memorial-ict-centre-calls-for-greater-investment-in-digital-education.html)** — Graphic Online, 21 December 2026
 
 A memorial ICT centre funded by the Ampofo-Ankrah family and partners opened at Ahenema Kokoben in Ghana's Ashanti Region, Graphic Online reported on 21 December 2026. It will teach young people coding, AI, robotics and digital entrepreneurship.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Revised basic-education curriculum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI, robotics and languages: IFEST urges teacher preparation ahead of curriculum rollout](https://www.myjoyonline.com/ai-robotics-and-languages-ifest-urges-teacher-preparation-ahead-of-curriculum-rollout/)** — MyJoyOnline, 30 December 2026
+
+IFEST: proposed primary curriculum adds AI literacy and coding, but teachers and materials are not ready.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Education Ministry highlights 15 interventions in 2026, targets end to double-track system](https://www.myjoyonline.com/education-ministry-highlights-15-interventions-in-2026-targets-end-to-double-track-system/)** — MyJoyOnline, 30 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
