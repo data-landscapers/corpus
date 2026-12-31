@@ -25,6 +25,8 @@ opened: 2026-12-11
 
 **The log lines could not show this.** Each reading was one whole percent, written at the end of a run, and nested runs (BUDGET-EXTRACT inside BUILD) overlapped. So the BUDGET-EXTRACT line read as 7 points when it cost under 0.1. Since 2026-12-11 every line carries `(start→end%)`. The BUILD sub-lines were also misfiled that night: `scope` took stage 4's 1h18m because its mark came late, and BUILD.md now says to mark in order.
 
+**By the week, with Exa** *(R216, 2026-12-31)*: `python scripts/weekly-spend.py` prints points, Exa calls and records admitted by process, and the cycle's close adds each finished week to `corpus-manage/weekly-spend.csv`. From 7 to 27 December Exa cost about $70 a week at list: country-deep $18, the maturity rebuild $17, regional $15, financiers $11. An admitted record cost 5 cents by country-deep, 13 by regional and 22 by financiers, so fifteen quiet funders moved to a weekly brief. Until 2026-12-31 `night-spend.py` had no price for the 5.6 models and left their work out without saying so; it now names any model it cannot price.
+
 ## The levers
 
 **Tune by model choice and efficiency, never by skipping work; stage 4 stays on Opus** *(Bill, 2026-12-05 and 2026-12-07)*. So the rebuild study and stage 4's model are not levers.
