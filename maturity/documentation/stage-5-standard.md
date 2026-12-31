@@ -40,9 +40,9 @@ last_reviewed: 2026-12-31
 
 ## Where the restaging stands
 
-*(31 December 2026.)* The questions are searched and every "yes" was judged a second time, by Opus. `prep/stage-5/decisions.csv` holds the 1,133 verdicts: 309 cells fall from 5 to 4, 104 stay, 46 would rise. `prep/stage-5/gate/second.csv` holds the 46 cells of the eight studies whose question stood: CPV `civilregister`, NGA `digitalskills`, ZAF `domesticfinancing`, CIV `metsatellite`, SLE `taxadmin` and ETH `businesspayments` fall to 4.
+*(31 December 2026.)* The questions are searched and every "yes" was judged a second time, by Opus. `prep/stage-5/decisions.csv` holds the 1,133 verdicts: 319 cells fall from 5 to 4, 94 stay, 44 would rise. `prep/stage-5/gate/second.csv` holds the 46 cells of the eight studies whose question stood: CPV `civilregister`, NGA `digitalskills`, ZAF `domesticfinancing`, CIV `metsatellite`, SLE `taxadmin` and ETH `businesspayments` fall to 4.
 
 - **Restage from those two files; do not judge again.** A source ingest refused takes its cell to 4.
-- **The 150 at 5 still need the blind second drafter**, on `evidence.csv` once the new rows are in.
+- **The 138 at 5 still need the blind second drafter**, on `evidence.csv` once the new rows are in.
 - **Seven studies with nothing at 4 or 5 took the new question on 31 December**; their ladder scripts still code the old rule for 5 until the next rebuild.
 - **All studies restage together**, so the site changes once, with R214's change-log entry and methodology paragraph.
