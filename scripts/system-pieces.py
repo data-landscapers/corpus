@@ -172,8 +172,9 @@ def haiku(a):
         out.mkdir(parents=True, exist_ok=True)
         (out / "slugs.txt").write_text("\n".join(slugs) + "\n", encoding="utf-8")
     text = {"type": "string"}
-    piece = {"type": "object", "additionalProperties": False, "required": ["system_name", "country", "quote"],
-             "properties": {k: text for k in ["system_name", "country", "other_names"] + FACTS + ["quote"]}}
+    piece = {"type": "object", "additionalProperties": False, "properties": {k: text for k in ["system_name", "country", "other_names"] + FACTS + ["quote"]}}
+    # the API refuses a schema with many optional fields as too complex: education, with four more, requires all
+    piece["required"] = ["system_name", "country", "quote"] if SECTOR == "health" else list(piece["properties"])
     schema = {"type": "object", "additionalProperties": False, "required": ["pieces"],
               "properties": {"pieces": {"type": "array", "items": piece}}}
     brief = BRIEF.read_text(encoding="utf-8")
