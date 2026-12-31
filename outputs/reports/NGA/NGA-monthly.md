@@ -1,11 +1,11 @@
 ---
 title: Nigeria — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+compiled: 2026-12-31
+period: 2026-11-01 to 2026-12-31
 place: NGA
-ledger_rows: 285
+ledger_rows: 297
 not_held: 7
-record: 3f34fa2d18ed
+record: 831d215ea61a
 ---
 
 # News, Nov – Dec 2026
@@ -284,6 +284,22 @@ Nigeria's central bank will enforce its 1 January 2027 deadline for keeping paym
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[CBN shifts local data storage deadline for banks, fintechs to September 2027](https://thesun.ng/cbn-shifts-local-data-storage-deadline-for-banks-fintechs-to-september-2027)** — The Sun Nigeria, 31 December 2026
+
+Payment-data localisation deadline moved nine months to 30 September 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria Keeps Jan. 1 Local Data Deadline Despite Readiness Concerns](https://www.ecofinagency.com/news-digital/3112-62193-nigeria-keeps-jan-1-local-data-deadline-despite-readiness-concerns)** — Ecofin Agency, 31 December 2026
+
+15 of 44 institutions doubted meeting the payment-data deadline in an October NITDA survey.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -505,6 +521,34 @@ Nigerians won seven of ten reported data privacy rulings in 2026, according to I
 **[Otedola: Group Knocks AGF over Cybercrime Charge against Nestoil Boss, Obiejesi](https://www.thisdaylive.com/2026/12/28/otedola-group-knocks-agf-over-cybercrime-charge-against-nestoil-boss-obiejesi/)** — ThisDay, 28 December 2026
 
 An Abuja court restrained police and the Attorney-General over Femi Otedola's petition against Nestoil's chief executive. ThisDay reported the order in December 2026. The court will first settle constitutional questions. An advocacy group has criticised the related cybercrime charge.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">FCT High Court judgment on ATM-card indemnities for blind customers (Odaudu v. UBA)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UBA can’t demand indemnity from blind customers before issuing ATM cards, Nigeria court rules](https://techcabal.com/2026/12/31/uba-to-pay-5m-blind-customer-atm-card/)** — TechCabal, 31 December 2026
+
+17 December ruling bars blanket indemnity for blind cardholders; UBA ordered to pay N5m damages.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Penalties for vandalising telecoms infrastructure (NCC regulations)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Telcos assure smooth take off CBN’s data localisation policy](https://thenationonlineng.net/telcos-assure-smooth-take-off-cbns-data-localisation-policy/)** — The Nation, 31 December 2026
+
+Operators' year review: 44,678 fibre cuts to September, record data use and 5,000 new sites.
 
 </div>
 
@@ -1144,6 +1188,20 @@ Seventeen of Nigeria's 26 largest internet address holders could not vote in AFR
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ziki guide to election candidates</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[whyVote Launches Ziki to Provide Voter Information on Over 15,000 Candidates Ahead of 2027 Elections](https://www.thisdaylive.com/2026/12/30/whyvote-launches-ziki-to-provide-voter-information-on-over-15000-candidates-ahead-of-2027-elections/)** — ThisDay, 30 December 2026
+
+whyVote's Ziki profiles more than 15,000 candidates in Nigeria's 2027 elections, with sourced facts.
+
+</div>
+
+</div>
+
 ## Finance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
@@ -1248,9 +1306,25 @@ The link between Digital Realty's Medallion data centre and Equinix in Lagos has
 
 <div class="bulletin-item" markdown="1">
 
+**[IXP Tracker: Internet Exchange Point of Nigeria, IXPN Lagos](https://pulse.internetsociety.org/en/ixp-tracker/ixp/248/)** — Internet Society Pulse, 1 December 2026
+
+85 of 126 members use RPKI; 19 networks joined and 3 left in 12 months to December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[Fastly joins IXPN Lagos with two 100G peering ports](https://tech.africa/fastly-ixpn-lagos/)** — tech.africa, 29 December 2026
 
 Fastly, a US content delivery network, joined the Internet Exchange Point of Nigeria in Lagos on 21 December 2026 with two 100 Gbps ports. The exchange's member list shows 147 networks with active ports there.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Telcos assure smooth take off CBN’s data localisation policy](https://thenationonlineng.net/telcos-assure-smooth-take-off-cbns-data-localisation-policy/)** — The Nation, 31 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -1762,6 +1836,20 @@ A TechTrends Africa analysis says shared networks between African operators can 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Digital switch-over of television broadcasting</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[For two significant industries, always an unfinished story, by Okoh Aihe](https://www.vanguardngr.com/2026/12/for-two-significant-industries-always-an-unfinished-story-by-okoh-aihe/)** — Vanguard, 29 December 2026
+
+Columnist: digital switch-over still unfinished six months after June 2026 launch; telecom service quality poor.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Licensed ISP market</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1769,6 +1857,56 @@ A TechTrends Africa analysis says shared networks between African operators can 
 **[How Starlink went from 11,000 subscribers to Nigeria’s biggest ISP in three years](https://techcabal.com/2026/12/30/ncc-data-starlink-tops-nigeria-isp-market/)** — TechCabal, 30 December 2026
 
 Starlink was Nigeria's largest licensed internet service provider in the third quarter of 2026, with 108,072 active subscribers. Spectranet had 83,615. The regulator's figures exclude mobile operators.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Extension of spectrum licences from 10 to 15 years</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Telcos assure smooth take off CBN’s data localisation policy](https://thenationonlineng.net/telcos-assure-smooth-take-off-cbns-data-localisation-policy/)** — The Nation, 31 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Monthly mobile data consumption</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Internet Data Consumption Hits 1.8m Terabytes as Telecoms Contribution to GDP Drops to 8.37%](https://www.thisdaylive.com/2026/12/31/internet-data-consumption-hits-1-8m-terabytes-as-telecoms-contribution-to-gdp-drops-to-8-37/)** — ThisDay, 31 December 2026
+
+NCC: data use 1.8m TB in October 2026; telecoms share of GDP 8.37% in Q3.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Telcos assure smooth take off CBN’s data localisation policy](https://thenationonlineng.net/telcos-assure-smooth-take-off-cbns-data-localisation-policy/)** — The Nation, 31 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Study of competition in the telecommunications industry</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[How Fibre Cuts, Policy Implementation Shaped Telecoms Sector in 2026](https://www.thisdaylive.com/2026/12/31/how-fibre-cuts-policy-implementation-shaped-telecoms-sector-in-2026/)** — ThisDay, 31 December 2026
+
+Year review: NCC-commissioned PwC competition study at preliminary findings; MTN's 'Data on Trial' on depletion.
 
 </div>
 
@@ -2378,6 +2516,22 @@ Nigeria's electoral commission chairman says he will be responsible for any tech
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[‘Rig and die’: Nigeria’s controversial campaign against voter fraud](https://clubofmozambique.com/news/rig-and-die-nigerias-controversial-campaign-against-voter-fraud/)** — Club of Mozambique, 30 December 2026
+
+Nigeria's 'rig and die' election slogan tops 200,000 mentions on X and draws warnings of violence.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[NDC to INEC: Publish BVAS Directive, Name 11 States Now](https://www.thisdaylive.com/2026/12/31/ndc-to-inec-publish-bvas-directive-name-11-states-now/)** — ThisDay, 31 December 2026
+
+Opposition demands the directive behind a reported BVAS reconfiguration in 11 states.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2431,6 +2585,14 @@ The Norwegian Refugee Council's Abuja office opened a national tender on 30 Nove
 **[Statement of the National Democratic Institute Pre-Election Assessment Mission ahead of Nigeria 2027 General Elections](https://ndi.org/sites/default/files/2026-12/FINAL-Nigeria-2026-PEAM-Statement.pdf)** — National Democratic Institute, 5 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[INEC Extends PVC Collection to Jan 7, Opens Downloadable Option Till Eve of Election](https://www.thisdaylive.com/2026/12/30/inec-extends-pvc-collection-to-jan-7-opens-downloadable-option-till-eve-of-election/)** — ThisDay, 30 December 2026
+
+INEC extends voter card collection to 7 January 2027; downloadable cards stay open to 15 January.
 
 </div>
 
@@ -2859,6 +3021,48 @@ Nigerian payments company Oneremit said it processed more than $200 million in o
 **[Interswitch, Irinajo Mobility and GCA Partners Launch Tech-Enabled Bus Financing Model in Nigeria](https://campusbusiness.com.ng/interswitch-irinajo-mobility-and-gca-partners-launch-tech-enabled-bus-financing-model-in-nigeria/)** — Campus Business, 28 December 2026
 
 Interswitch, Irinajo Mobility and GCA Partners have launched a Nigerian financing model that recovers the cost of buses from digital ticketing revenue. One electric bus has been financed so far.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central bank payments system circular</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[CBN shifts local data storage deadline for banks, fintechs to September 2027](https://thesun.ng/cbn-shifts-local-data-storage-deadline-for-banks-fintechs-to-september-2027)** — The Sun Nigeria, 31 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ghana-Nigeria remittance corridor cost</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Africa Has AfCFTA. Can a Small Business Complete the Sale?](https://www.ictworks.org/africa-has-afcfta-can-a-small-business-complete-the-sale/)** — ICTworks, 31 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+Ghana-Nigeria transfers cost 12-14% in August 2025; no published price for what a small seller receives.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Global Standing Instruction loan-recovery framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Your fintech account could automatically repay your bank loan in 2027](https://techcabal.com/2026/12/31/cbn-fintechs-bank-loan-recovery/)** — TechCabal, 31 December 2026
+
+CBN 2027 outlook would let lenders debit defaulters' fintech and neobank accounts; bad loans put at 8.86%.
 
 </div>
 
@@ -3469,6 +3673,14 @@ Cadrell Advocacy Centre has served Nigeria's electoral commission with a pre-act
 **[As Pressure Mounts on INEC over Credible Voter Register](https://www.thisdaylive.com/2026/12/27/as-pressure-mounts-on-inec-over-credible-voter-register/)** — ThisDay, 27 December 2026
 
 Nigeria's electoral commission told legislators that the Electoral Act 2026 does not expressly provide for form EEC8A. It called the form an administrative safeguard against over-voting. It was tested in the Ekiti and Osun elections.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[House Minority Caucus Rejects INEC’s e-EC8A, Warns Against Threat to 2027 Elections](https://www.thisdaylive.com/2026/12/30/house-minority-caucus-rejects-inecs-e-ec8a-warns-against-threat-to-2027-elections/)** — ThisDay, 30 December 2026
+
+Nigeria's House minority caucus rejects INEC's electronic e-EC8A result form and warns of AI rigging in 2027.
 
 </div>
 
@@ -4582,6 +4794,20 @@ Kasi Cloud says its data centre in Lagos will take customers from the first quar
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Intelligent Capacity Building Model (ICBM) digital-skills programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SBTS, DBI graduate digital skills trainees, target 50,000 Nigerians](https://www.vanguardngr.com/2026/12/sbts-dbi-graduate-digital-skills-trainees-target-50000-nigerians/)** — Vanguard, 29 December 2026
+
+First two ICBM cohorts graduate in Abuja; 50,000 digital-job target, national rollout planned for 2027.
+
+</div>
+
+</div>
+
 ### Research institutions
 
 <div class="monthly-story" markdown="1">
@@ -4639,6 +4865,20 @@ Nigeria's Humanitarian Affairs ministry, UNHCR and Germany handed mobile one-sto
 **[Doro Launches Mobile One-Stop Shop, Hands Over 10 Vehicles To States, Appreciates Germany's Support For Vulnerable Nigerians - Federal Ministry of Information and National Orientation](https://fmino.gov.ng/doro-launches-mobile-one-stop-shop-hands-over-10-vehicles-to-states-appreciates-germanys-support-for-vulnerable-nigerians/)** — Federal Ministry of Information and National Orientation, 11 November 2026
 
 Nigeria's humanitarian affairs minister, Bernard Doro, handed ten Mobile One-Stop Shop vehicles to state governments in Abuja on 11 November 2026. The units, provided through UNHCR with German funding, offer NIN enrolment, birth, SIM and BVN registration, and bank accounts. Bernard Doro said the scheme should later reach all 36 states and the Federal Capital Territory.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Accessibility of public digital platforms</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CITAD on website accessibility](https://www.thisdaylive.com/2026/12/10/citad-urges-govs-to-make-websites-accessible-to-persons-with-disabilities/)** — THISDAY, 10 December 2026
+
+151 government websites average 57.3% on accessibility; 149 have screen-reader faults.
 
 </div>
 
