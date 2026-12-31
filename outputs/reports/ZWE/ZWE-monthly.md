@@ -1,11 +1,11 @@
 ---
 title: Zimbabwe — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+compiled: 2026-12-31
+period: 2026-11-01 to 2026-12-31
 place: ZWE
-ledger_rows: 83
+ledger_rows: 85
 not_held: 5
-record: 17906f0ca73c
+record: 5285ad55f01b
 ---
 
 # News, Nov – Dec 2026
@@ -758,6 +758,20 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Financial Sector Development Strategy 2026-2030</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Zimbabwe Wants Our Money, but Has it Built a Financial System Worth Using?](https://www.newzimbabwe.com/zimbabwe-wants-our-money-but-has-it-built-a-financial-system-worth-using/)** — NewZimbabwe, 31 December 2026
+
+Mugova: IMTT makes a US$500 ZIPIT transfer dearer than cash withdrawal; proposes a savings account for diaspora.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -1003,6 +1017,20 @@ Zimbabwe says its AI-supported traffic management system has detected over six m
 **[You can now skip the Clerk and petition Parliament online](https://news-days.com/you-can-now-skip-the-clerk-and-petition-parliament-online/)** — NewsDay, 29 December 2026
 
 Zimbabwe's Parliament now accepts public petitions through an online portal, with email verification and a reference number. Only the petitioner and the officers handling a petition can see it.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fully online passport application</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Online passport application portal goes live, Registry says it’s fake](https://news-days.com/zimbabwe-online-passport-portal-goes-live-but-only-for-uk-and-gaborone/)** — NewsDay, 30 December 2026
+
+Registrar-General calls a .gov.zw passport application portal fake; NewsDay doubts the denial.
 
 </div>
 
