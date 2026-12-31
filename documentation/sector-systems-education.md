@@ -55,11 +55,11 @@ From facts already in the `educationmis` and `educationexchange` studies; the re
 |---|---|---|
 | Annual education census | A yearly count of schools, pupils and staff, and the statistics compiled from it, whatever it is called. StatEduc is usually this | Anything updated through the year that passes the EMIS test |
 | Education management (EMIS) | Regular and broad, by the test above, at any level of education | A census called an EMIS; one school's own software |
-| Learner and school records | A separately named system that does part of an EMIS's work and fails its test: a register giving pupils permanent numbers, an attendance tool, software a public body chose for many schools to run themselves | The same functions inside an EMIS, which get no row; a product sold to schools one by one |
+| Learner and school records | A separately named system that does part of an EMIS's work and fails its test: a register giving pupils permanent numbers, an attendance tool, software a public body chose for many schools to run themselves, tracking of graduates | The same functions inside an EMIS, which get no row; a product sold to schools one by one |
 | Examinations and assessment | Candidate registration, marking, results, national learning assessments | A page that only displays results |
 | Admissions and placement | Applying for and allocating places in schools, colleges and universities | One university's own admissions |
 | Teacher management | Registration, posting, training or payroll of teachers | General civil service payroll |
-| Student finance | Scholarships, bursaries, loans, and grants paid by pupil numbers | General treasury systems |
+| Student finance | Scholarships, bursaries, loans, grants paid by pupil numbers, and school fees paid through a public platform | General treasury systems |
 | Qualifications and certificates | Registers of qualifications; checking a certificate is genuine | Examination results before a certificate is issued |
 | School registry and mapping | Maintained official list of schools with codes or map positions | A PDF list; a one-off survey |
 | Inspection and licensing | Inspection, quality checks, registering and licensing schools | Teacher licensing: Teacher management |
