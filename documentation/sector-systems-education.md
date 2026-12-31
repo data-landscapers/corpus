@@ -62,7 +62,7 @@ From facts already in the `educationmis` and `educationexchange` studies; the re
 | Teacher management | Registration, posting, training or payroll of teachers | General civil service payroll |
 | Student finance | Scholarships, bursaries, loans, grants paid by pupil numbers, and school fees paid through a public platform | General treasury systems |
 | Qualifications and certificates | Registers of qualifications; checking a certificate is genuine | Examination results before a certificate is issued |
-| School registry and mapping | Maintained official list of schools with codes or map positions | A PDF list; a one-off survey |
+| School registry and mapping | Maintained official list of schools with codes or map positions; tracking of school buildings and their construction | A PDF list; a one-off survey |
 | Inspection and licensing | Inspection, quality checks, registering and licensing schools | Teacher licensing: Teacher management |
 | School supplies and meals | Textbooks, equipment, school feeding | One donor's own stock system |
 
