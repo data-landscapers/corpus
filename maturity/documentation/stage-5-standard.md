@@ -27,7 +27,7 @@ last_reviewed: 2026-12-31
 
 **Search first, then restage.** In R209's trial 51 of 61 falls were for a question nobody had asked. `scripts/stage-5-search.py` asks them by country, for every cell at 4 or 5, and holds the answers in `prep/stage-5/`.
 
-1. Three nights at the earliest after the search is delivered, once ingest has read it, put the criterion in `study.json` and the study file, and restage every cell at 4 or 5, `--kind ladder`, from the study's rows and `answers.csv`. Until then the cells stand as published.
+1. Once ingest has read what the search delivered, put the criterion in `study.json` and the study file, and restage every cell at 4 or 5, `--kind ladder`, from the study's rows and `answers.csv`. Until then the cells stand as published.
 2. A cell that falls says in its note which test it failed.
 
 ## The gate
@@ -45,4 +45,4 @@ last_reviewed: 2026-12-31
 - **Restage from those two files; do not judge again.** A source ingest refused takes its cell to 4.
 - **The 138 at 5 still need the blind second drafter**, on `evidence.csv` once the new rows are in.
 - **Seven studies with nothing at 4 or 5 took the new question on 31 December**; their ladder scripts still code the old rule for 5 until the next rebuild.
-- **All studies restage together**, so the site changes once, with R214's change-log entry and methodology paragraph.
+- **All studies restage together, on 1 January 2027 after the night's ingest**; a cell whose source is still unread waits. The site changes once, with R214's change-log entry and methodology paragraph.
