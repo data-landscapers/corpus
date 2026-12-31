@@ -480,7 +480,7 @@ def cmd_packets(a):
     by = defaultdict(list)
     for r in csv.DictReader(open(SECTION_LOG, encoding="utf-8")):
         if r["verdict"] not in ("supported", "not judgeable") and not r["repaired"]:
-            by[r["where"][8:11]].append(r)
+            by[r["where"][8:11] if r["where"].startswith("reports/") else r["where"].split()[1]].append(r)   # a maturity row names its country second
     os.makedirs(REPAIR, exist_ok=True)
     for unit, rows in sorted(by.items()):
         w = [f"# {unit}: {len(rows)} flagged sentences", "", f"Report: `outputs/reports/{unit}/{unit}-status.md`", ""]
