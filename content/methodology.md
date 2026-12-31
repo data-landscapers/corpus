@@ -116,6 +116,7 @@ National budget figures come from the state's own documents: estimates, appropri
 The [Maturity assessment](../maturity/) places each country on five stages for each of {indicators} indicators.
 
 - **One indicator, 54 countries, one ladder.** Each indicator is studied across all 54 countries at once against five stages whose criteria come from a norm in an African Union instrument, so a stage means the same thing in every country.
+- **The top stage is the norm's end state, shown.** *Mature* needs a published figure at scale, such as half or more of ministries or, for a law, four or more decisions, in working use, from two sources, one of them official or independent. A second reader who has not seen the first result must agree. The stage was redefined this way on 31 December 2026: most of the assessments that fell from it that day did so because nobody publishes the figure, not because the country went backwards.
 - **Every night's arrivals are read for it.** A new document stating a dated fact that could move a country's stage has the stage reassessed.
 - **Two indicators are rebuilt whole each night.** All 54 countries are reassessed and searched for what the study does not yet hold, so each indicator is rebuilt about every two months.
 - **Each stage is explained in one paragraph**: what exists, dated and linked; what changed in the past twelve months; what the next stage would need. The evidence behind it sits below.

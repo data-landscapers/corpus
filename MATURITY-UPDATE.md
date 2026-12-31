@@ -29,7 +29,7 @@ python scripts/study-arrivals.py plan --cap 20     # shared calls; exit 0 with 0
 python scripts/study-arrivals.py prompts {dir}     # one drafter file per call
 ```
 
-Start one Sonnet drafter per call file, then `study-arrivals.py fan`: an arrival stating nothing closes `nothing`. Levels 1 and 2 below work the arrivals left open, a country's together; step 1's reading is the drafter's.
+Start one Sonnet drafter per call file, then `study-arrivals.py fan`: an arrival stating nothing closes `nothing`. Levels 1 and 2 work the arrivals left open, a country's together.
 
 ### Level 1 — add the fact
 
@@ -42,7 +42,7 @@ Start one Sonnet drafter per call file, then `study-arrivals.py fan`: an arrival
 
 **It does when it bears on what set the stage**: a coverage aspect of a studied sub-indicator, the qualifier the cap rule reads, or a dated event inside the last twelve months. A fact that only adds a source to a position already held does not.
 
-5. **Reassess the cell** under the stager brief, from every row the country now holds on that sub-indicator, not from the new row alone. Rewrite its entry in `evidence/{ISO3}/stage.json`: the stage, each aspect's value, `cap`, `flags`, `stage_sources`, `gaps` and `note`.
+5. **Reassess the cell** under the stager brief, from every row the country now holds on that sub-indicator, not from the new row alone. Rewrite its entry in `evidence/{ISO3}/stage.json`: the stage, each aspect's value, `cap`, `flags`, `stage_sources`, `gaps` and `note`. **5 only through the gate in `stage-5-standard.md`.**
 6. **Log it, whether or not the stage moved**:
 
    ```bash

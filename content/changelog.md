@@ -1,5 +1,6 @@
 ## 31 December 2026
 
+- The top stage of the maturity assessment was redefined for 78 indicators: Mature now asks for the end state in the African Union norm, such as half or more of ministries or four or more decisions under a law, shown by two sources. 339 country assessments fall, all but six of them from 5 to 4, and 34 rise from 4 to 5; the standard changed and the countries did not go backwards, so all are marked as reassessed, not as movement.
 - [Health systems](/datasets/sector-systems/) is a new dataset: 926 information systems that run public health in the 54 countries, with what each does, whether it is in use, and who owns, supplies and pays for it. A blank means no source was found, and other sectors will follow.
 - [Digital trade protocol](/datasets/digital-trade-protocol/) is a new dataset: how far each of the 54 countries has got towards ratifying the AfCFTA Protocol on Digital Trade. No other country-by-country list was found, and it is updated as steps are reported.
 - The sweeps now follow the bodies behind African trade rules: tralac, the UN's African Trade Policy Centre and the national AfCFTA committees, beside the AfCFTA Secretariat already covered. Readers should see steps on the digital trade protocol soon after they are reported.
