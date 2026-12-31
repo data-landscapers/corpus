@@ -68,6 +68,8 @@ This repo holds the Phase 3 public site: design record, prototypes, and whatever
 
 **Opus is the default for a session** *(Bill, 2026-12-04, reversing 2026-11-30's Sonnet default)*; what follows on step-ups describes the poll's tabs. `.claude/settings.json` sets the default and `scripts/poll-loop.py` names the model on each tab it opens: **routine jobs run on Sonnet** *(Bill, 2026-12-05)*, the cycle tab and OSINT's sweep tab included, and the sweep steps only ingest's drop check up to Opus (`C:\OSINT\SWEEP-CYCLE.md` → *Model*; Bill, 2026-12-11). The step-ups are the agents in `.claude/agents/` — stage 4's report prose, the maturity paragraphs, the unit review and the maturity second drafter — and nothing else: a delegated whole build, cycle or stage never steps up. Bill steps the work tab up with `/model opus`.
 
+**Haiku proposes and never disposes** *(Bill, 2026-12-31, R202)*: it may screen, flag, extract or sort; it never drops a record, sets a stage or writes a published sentence; and it is admitted to a step only on a measured trial.
+
 ## Editions
 
 **A published file is never revised.** `documentation/design.md` §9 is the full rule and the scripts implement it: the dated CSVs and PDFs under `site/` are citable artefacts, so a rebuild that rewrites one in place has broken something even when the content is identical. `RENDER.md` → *The finance tables* carries the trap this most often springs through — line endings under a Cowork build.

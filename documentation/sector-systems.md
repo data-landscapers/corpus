@@ -2,13 +2,15 @@
 type: design-note
 reader: cc
 title: sector-systems.md — the sector management information systems dataset
-last_reviewed: 2026-12-21
+last_reviewed: 2026-12-31
 status: design; three countries collected (Ghana, Kenya, Zambia), not published
 ---
 
 # Sector systems
 
 **Question it answers:** which management information systems run public sectors in Africa, where is each in use, and who owns, supplies, runs and pays for them? Health first; other sectors follow in the same structure.
+
+**One sector at a time, published only when all 54 countries are collected** *(Bill, 2026-12-31, R204)*. Once health is live, the next sector is built in files of its own beside the published ones, and moves in when its 54 are complete: the nightly update and the page read the published files alone.
 
 Fields: `outputs/datasets/sector-systems/metadata.csv`. Types: `lookups/system-types.csv`. Products: `lookups/system-products.csv`. Rows are checked and applied by `scripts/dataset-systems.py`. The preparatory work, and its unread first-pass country lists, are in `C:\Research\projects\sector-mis`.
 
