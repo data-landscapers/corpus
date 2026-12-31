@@ -519,7 +519,8 @@ def cmd_rate(a):
     for key in ("doc_type", "language"):
         g = defaultdict(Counter)
         for r in rows:
-            g[r[key]][r["verdict"]] += 1
+            if key == "doc_type" or r["doc_type"] != "cell":   # Bill's marks are of chosen cells, not a random draw
+                g[r[key]][r["verdict"]] += 1
         print(f"by {key}:")
         for k, c in sorted(g.items()):
             n = sum(c.values())

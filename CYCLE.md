@@ -50,6 +50,7 @@ last_reviewed: 2026-10-03
 7. **Run `python scripts/r2-sync.py --mirror-down --weekly`** — the editions' second copy, idle within a week of its last clean pull. `python scripts/log-line.py --start copy` first; log a pull: `python scripts/log-line.py copy "<the R2 copy line>"`. Exit 1 is a message to Bill.
 7a. **`python scripts/country-reference.py --quarterly`**; `DUE` lines → `documentation/country-reference.md`.
 7a. **Run `inventory.py`, `lint-inventory.py` and `lint-concordance.py`** *(R166, R168, R183)*. Commit `corpus-manage/inventory/inventory-corpus.*` by path and push; a failure is a housekeeping job.
+7b. **Run `python scripts/cells-to-mark.py`** *(R213)*, idle but on Mondays. Restage each cell it prints as `WRONG`, `--kind ruling`. Commit `corpus-logs/claim-audit.csv` and the share's `cells-to-mark.md`.
 8. **Rebuild Research's search index, last and alone** *(Bill, 2026-10-29)* `C:\Research\handovers\index-build-for-corpus.md` is the procedure; `log-line.py --start index` first, log it as `log-line.py index`. Each failure is a new block to Bill *(message 102)*.
 9. **Then usage**: `weekly-spend.py --write` (idle until a week ends), then `usage.py end`; commit, push. A failure is a log line.
 
