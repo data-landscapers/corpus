@@ -1,11 +1,11 @@
 ---
 title: Morocco — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+compiled: 2026-12-31
+period: 2026-11-01 to 2026-12-31
 place: MAR
-ledger_rows: 164
+ledger_rows: 175
 not_held: 11
-record: 7cab65213e02
+record: 4c84b11a1267
 ---
 
 # News, Nov – Dec 2026
@@ -282,6 +282,14 @@ Morocco's interior minister told the House of Councillors that the electoral bil
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[لفتيت لـ “بيجيدي”: “ما كاين لاش تجيو”](https://assabah.ma/974126.html)** — Assabah, 30 December 2026
+
+Deputies' interior committee passes five election bills, 32 to 6, with controls on AI-fabricated content.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -418,6 +426,14 @@ Police in Agadir are putting two AI-equipped patrol vehicles, Amane and Madar, i
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[فاس تحت المراقبة الذكية لتأمين احتفالات “رأس السنة”](https://assabah.ma/974800.html)** — Assabah, 31 December 2026
+
+'Madar' patrol car with 360-degree facial recognition and plate readers, plus a drone, deployed from 28 December.
+
+</div>
+
 </div>
 
 ### Regional collaboration
@@ -468,6 +484,20 @@ The central banks of Sudan and Morocco signed a memorandum of understanding in R
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Approved trust service providers under law 43-20</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Certificat électronique marchés publics : l'obtenir](https://businesshub.ma/blog/certificat-signature-electronique-marches-publics-maroc)** — BusinessHub, 11 November 2026
+
+Public bids need a qualified e-signature certificate; DGSSI lists three approved providers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Government interoperability platform</p>
 
 <div class="bulletin-item" markdown="1">
@@ -515,6 +545,14 @@ A Moroccan transport organisation said it had complained to the chief public pro
 **[طاكسيات تحتج ضد "تطبيقات البيضاء"](https://www.hespress.com/%d8%b7%d8%a7%d9%83%d8%b3%d9%8a%d8%a7%d8%aa-%d8%aa%d8%ad%d8%aa%d8%ac-%d8%b6%d8%af-%d8%aa%d8%b7%d8%a8%d9%8a%d9%82%d8%a7%d8%aa-%d8%a7%d9%84%d8%a8%d9%8a%d8%b6%d8%a7%d8%a1-1863087.html)** — Hespress, 29 December 2026
 
 Casablanca taxi drivers protested on 28 December 2026 against unlicensed app-based transport. They asked the authorities to act, Hespress reported.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[القضاء يحسم ملف الاعتداء على "سائق تطبيق ذكي" بمدينة الدار البيضاء](https://www.hespress.com/%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d8%a1-%d9%8a%d8%ad%d8%b3%d9%85-%d9%85%d9%84%d9%81-%d8%a7%d9%84%d8%a7%d8%b9%d8%aa%d8%af%d8%a7%d8%a1-%d8%b9%d9%84%d9%89-%d8%b3%d8%a7%d8%a6%d9%82-%d8%aa%d8%b7%d8%a8%d9%8a-1864882.html)** — Hespress, 31 December 2026
+
+Six months for assaulting a ride-app driver; earlier ruling cleared the app company's manager of unlicensed carriage.
 
 </div>
 
@@ -784,6 +822,20 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Orange internet outages in Zagora</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[“أورونج” تخدل زبناءها في «البوناني».. زاكورة بدون إنترنت تزامنا مع رأس السنة](https://kech24.com/%d8%a3%d9%88%d8%b1%d9%88%d9%86%d8%ac-%d8%aa%d8%ae%d8%af%d9%84-%d8%b2%d8%a8%d9%86%d8%a7%d8%a1%d9%87%d8%a7-%d9%81%d9%8a-%d8%a7%d9%84%d8%a8%d9%88%d9%86%d8%a7%d9%86%d9%8a-%d8%b2%d8%a7%d9%83%d9%88%d8%b1%d8%a9-%d8%a8%d8%af%d9%88%d9%86-%d8%a5%d9%86%d8%aa%d8%b1%d9%86%d8%aa-%d8%aa%d8%b2%d8%a7%d9%85%d9%86%d8%a7-%d9%85%d8%b9-%d8%b1%d8%a3%d8%b3-%d8%a7%d9%84%d8%b3%d9%86%d8%a9.html)** — Kech24, 31 December 2026
+
+Users report another Orange internet cut in Zagora over New Year; no cause or duration given.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -817,6 +869,42 @@ Aleria has agreed to take at least 80 MW at Nexus Core Systems' planned AI facil
 **[Réunion du Comité stratégique dans le cadre de la mise en œuvre du Programme « Igoudar Numérique de Dakhla»](https://mmsp.gov.ma/fr/actualites/r%C3%A9union-du-comit%C3%A9-strat%C3%A9gique-dans-le-cadre-de-la-mise-en-%C5%93uvre-du-programme-%C2%AB-igoudar-num%C3%A9rique-de-dakhla%C2%BB-tigmia)** — Ministère de la Transition numérique (Maroc), 15 December 2026
 
 Morocco's strategic committee for the Igoudar Numérique programme met on 15 December 2026. It reviewed a study of a green data-centre campus at Dakhla, with a 500 MW target. It called for a national data-centre offer to be drawn up alongside.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data centres at public universities (survey of 15 institutions)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Data Centers, the Backbone of the Information System at the Moroccan Public Universities: An Assessment of the Facilities' Current State, Challenges and Recommendations](https://www.ijettjournal.org/Volume-74/Issue-12/IJETT-V74I12P110.pdf)** — International Journal of Engineering Trends and Technology, 16 December 2026
+
+Study of data centres at Moroccan public universities: facilities still developing as service digitisation grows.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[دراسة تكشف تحديات رقمنة الجامعات](https://www.hespress.com/%d8%af%d8%b1%d8%a7%d8%b3%d8%a9-%d8%aa%d9%83%d8%b4%d9%81-%d8%aa%d8%ad%d8%af%d9%8a%d8%a7%d8%aa-%d8%b1%d9%82%d9%85%d9%86%d8%a9-%d8%a7%d9%84%d8%ac%d8%a7%d9%85%d8%b9%d8%a7%d8%aa-1863419.html)** — Hespress, 30 December 2026
+
+Study of public university data centres flags rising power, cooling and service demands.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Server memory load at the higher-education ministry's Rabat data centres</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[دراسة تكشف تحديات رقمنة الجامعات](https://www.hespress.com/%d8%af%d8%b1%d8%a7%d8%b3%d8%a9-%d8%aa%d9%83%d8%b4%d9%81-%d8%aa%d8%ad%d8%af%d9%8a%d8%a7%d8%aa-%d8%b1%d9%82%d9%85%d9%86%d8%a9-%d8%a7%d9%84%d8%ac%d8%a7%d9%85%d8%b9%d8%a7%d8%aa-1863419.html)** — Hespress, 30 December 2026
+
+Summarised under [Data Storage](#data-storage).
 
 </div>
 
@@ -1011,6 +1099,28 @@ Sumsub's 2026-2027 fraud report records a 1,205% rise in deepfake activity in Al
 **[شبح “الهاكرز” يعزل مقاطعات البيضاء رقميا](https://assabah.ma/973966.html)** — Assabah, 29 December 2026
 
 Casablanca's city council told districts it was suspending internet access on their computers as a precaution against hackers. Interior ministry services also suspended some district platforms, and no restoration date was given.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Claimed breach of the Ministry of Industry and Trade</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cyberattaque présumée contre le ministère du Commerce : qui est AnkaTeam, le collectif derrière la revendication ?](https://www.maroc-hebdo.com/article/cyberattaque-presumee-contre-le-ministere-du-commerce-qui-est-ankateam-le-collectif-derriere-la-revendication)** — Maroc Hebdo, 30 December 2026
+
+Unverified claim of 5.2m records from Morocco's commerce ministry, and the Turkish group behind it.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Maroc : le ministère du Commerce dit n'avoir détecté aucune intrusion après la revendication d'AnkaTeam](https://fr.madar.mr/actualites/maghreb/morocco-commerce-ministry-ankateam-hack-claim-5-2-million-records-no-intrusion-found-investigation-20261231)** — Madar, 31 December 2026
+
+Ministry reports no evidence of intrusion and doubts the database's authenticity; inquiry continues.
 
 </div>
 
@@ -1230,6 +1340,14 @@ Morocco's House of Representatives passed the 2027 finance bill on second readin
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[المقاول الذاتي في المغرب .. تحفيزات ضريبية لتفادي توقف آلاف الأنشطة](https://www.hespress.com/%d8%a7%d9%84%d9%85%d9%82%d8%a7%d9%88%d9%84-%d8%a7%d9%84%d8%b0%d8%a7%d8%aa%d9%8a-%d9%81%d9%8a-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d8%aa%d8%ad%d9%81%d9%8a%d8%b2%d8%a7%d8%aa-%d8%b6%d8%b1%d9%8a%d8%a8-1863651.html)** — Hespress, 30 December 2026
+
+Morocco's 2027 finance law halves the taxable base on auto-entrepreneurs' electronically collected turnover.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1313,6 +1431,20 @@ Morocco's land conservation agency, ANCFCC, has opened an online service for own
 **[إطلاق المنصة الوطنية «Sijil Coop» لرقمنة المساطر القانونية للتعاونيات وتعزيز الحكامة الرقمية للقطاع التعاوني بالمغرب](https://mtaess.gov.ma/ar/%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-sijil-coop-%D9%84%D8%B1%D9%82%D9%85%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%B3/)** — Ministère délégué chargé de l'Artisanat et de l'Économie sociale et solidaire (Maroc), 28 November 2026
 
 Morocco launched Sijil Coop on 28 November 2026, a national platform for cooperatives. It moves their legal steps online, from name certification and court registration to year-end filings and deregistration. The crafts and social economy ministry built it with the justice ministry and the Office du Développement de la Coopération. More than 150 people attended the launch.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Birth registration of children under five (national health survey)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Enquête Nationale sur la Population et la Santé Familiale 2025-2026 : synthèse des principaux résultats](https://www.unicef.org/morocco/media/5071/file/Principaux%20r%C3%A9sultats%20ENPSF%202025-2026.pdf.pdf)** — Ministère de la Santé et de la Protection Sociale, 1 December 2026
+
+2025-26 MICS: 98.1% of under-fives registered at birth; 83% of households have home internet.
 
 </div>
 
@@ -1990,6 +2122,20 @@ Morocco's customs administration plans to replace its public portal, last rebuil
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NARSA vehicle-trade teleservices platform (W18 cards)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ابتداء من يناير 2027.. “نارسا” ترقمن طلب وتجديد بطاقات W18](https://assabah.ma/974324.html)** — Assabah, 30 December 2026
+
+W18 trade-plate applications move online from 1 January 2027, handled by NARSA's regional directorates.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -2023,6 +2169,14 @@ A Fez-Meknes summit proposed a regional micro data centre, a digital health lab,
 **[الرقمنة تجمد مداخيل الجماعات](https://assabah.ma/965422.html)** — Assabah, 26 November 2026
 
 Faults in the Treasury-General's integrated expenditure and revenue management system held up revenue collection in Moroccan communes, Assabah reported on 26 November 2026. Commune staff blamed the faults on delays in developing the system's software.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[خلل يشل نظم تدبير الجماعات](https://assabah.ma/974338.html)** — Assabah, 31 December 2026
+
+Communes' spending and revenue systems down over a week at year-end; sources blame urgent access hardening.
 
 </div>
 
@@ -2157,6 +2311,20 @@ Summarised under [Digitalisation of sub-national government](#digitalisation-of-
 **[تحديث كاميرات مراقبة ترامواي الدار البيضاء يكلف زهاء 38 مليون درهم](https://www.hespress.com/%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7%d8%aa-%d9%85%d8%b1%d8%a7%d9%82%d8%a8%d8%a9-%d8%aa%d8%b1%d8%a7%d9%85%d9%88%d8%a7%d9%8a-%d8%a7%d9%84%d8%af%d8%a7%d8%b1-%d8%a7%d9%84-1863545.html)** — Hespress, 29 December 2026
 
 Casa Transports chose a bid of about MAD 37.98 million to replace analogue video surveillance on tram line T1. The work covers 560 digital cameras and a network upgrade, and the bid is 16.59% above the estimate.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GID integrated expenditure management system for local authorities</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[خلل يشل نظم تدبير الجماعات](https://assabah.ma/974338.html)** — Assabah, 31 December 2026
+
+Summarised under [Digitalisation of sub-national government](#digitalisation-of-sub-national-government).
 
 </div>
 
@@ -2738,6 +2906,20 @@ Summarised under [AI](#ai).
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Court staff trained in digitisation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[كتابة الضبط… احتقان وإكراهات بشرية ورقمية](https://assabah.ma/973858.html)** — Assabah, 29 December 2026
+
+300 staff from 79 courts trained in digitisation; 160 million files; 446 retirements due in 2027 against 300 posts.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Digischool digital-skills programme (education ministry and Huawei)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2769,6 +2951,28 @@ Researchers at Hassan II University of Casablanca published an AI model for clas
 **[ابتكار مغربي يرصد اعتلال الشبكية](https://www.hespress.com/%d8%a7%d8%a8%d8%aa%d9%83%d8%a7%d8%b1-%d9%85%d8%ba%d8%b1%d8%a8%d9%8a-%d9%8a%d8%b1%d8%b5%d8%af-%d8%a7%d8%b9%d8%aa%d9%84%d8%a7%d9%84-%d8%a7%d9%84%d8%b4%d8%a8%d9%83%d9%8a%d8%a9-1862390.html)** — Hespress, 28 December 2026
 
 Hassan II University researchers have built CoAtt-SF, Hespress reported in December 2026. The AI model detects and grades eye disease from retinal images. It scored above 95% accuracy on research datasets. It has not been tested in hospitals.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MedSAM medical-imaging adaptation (Sidi Mohamed Ben Abdellah University, Fès)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lightweight Adaptation of Frozen MedSAM for Volumetric Medical Images: A Controlled Study of Task Adaptation and Inter-Slice Context](https://www.mdpi.com/2673-7426/7/1/2)** — BioMedInformatics (MDPI), 28 December 2026
+
+Moroccan researchers adapt MedSAM to volumetric scans, raising Dice by 0.083 on brain and 0.144 on liver tumours.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[مغاربة يحسنون رصد الورم الدماغي](https://www.hespress.com/%d9%85%d8%ba%d8%a7%d8%b1%d8%a8%d8%a9-%d9%8a%d8%ad%d8%b3%d9%86%d9%88%d9%86-%d8%b1%d8%b5%d8%af-%d8%a7%d9%84%d9%88%d8%b1%d9%85-%d8%a7%d9%84%d8%af%d9%85%d8%a7%d8%ba%d9%8a-1863625.html)** — Hespress, 30 December 2026
+
+Fez researchers adapt the MedSAM model to outline brain and liver tumours more precisely.
 
 </div>
 
@@ -2827,6 +3031,20 @@ Summarised under [Rural digital data capture](#rural-digital-data-capture).
 </div>
 
 ### Digital divides
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Household ICT access and women's internet use (national health survey)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Enquête Nationale sur la Population et la Santé Familiale 2025-2026 : synthèse des principaux résultats](https://www.unicef.org/morocco/media/5071/file/Principaux%20r%C3%A9sultats%20ENPSF%202025-2026.pdf.pdf)** — Ministère de la Santé et de la Protection Sociale, 1 December 2026
+
+Summarised under [Registries](#registries).
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
