@@ -14,7 +14,7 @@ status: run on Bill's word of 2026-10-12; staged, written and on the soft-launch
 
 **The government's own plan for artificial intelligence in the country**, whatever it is called: a national AI strategy, an AI policy, an AI roadmap or action plan, or the AI part of a larger strategy where a source says that part sets out the government's aims and actions for AI.
 
-The study redraws `gov.policy--ai-strategy`, which as at 2026-08-31 puts 26 countries at stage 2, 14 at stage 3 and six at stage 1, none at 4 or 5, and leaves eight unplaced. It touches no other row.
+The study redraws `gov.policy--ai-strategy`, which as at 2026-08-31 puts 26 countries at stage 2, 14 at stage 3 and six at stage 1, none at 4 or 5, and leaves eight unplaced.
 
 | Sub-indicator | Indicator text | Id |
 |---|---|---|
@@ -47,7 +47,7 @@ Asked in order. Each is answered with a date and a link.
 
 - **Questions 1 to 3 have no time limit**: an adopted strategy stands, with its year, until its end date passes or a dated source says it has been replaced or withdrawn.
 - **A statement that there is no strategy counts for three years.**
-- **AI named as a priority in a digital strategy places nothing.** The source must say the strategy's AI part sets out the government's aims and actions for AI, or that an AI strategy is being written. This is the one change from the row as it stands, whose stage 2 counts AI as a section of a digital strategy.
+- **AI named as a priority in a digital strategy places nothing.** The source must say the strategy's AI part sets out the government's aims and actions for AI, or that an AI strategy is being written.
 - **What adopts a strategy** *(rewritten 2026-12-23, R185)*. Any one of these, whoever reports it:
   - the Cabinet, Council of Ministers or Parliament approved, adopted or validated it;
   - the President or Prime Minister launched or unveiled it;
@@ -72,19 +72,19 @@ The African Union's Continental AI Strategy, adopted in 2024, says member states
 
 - **Read first**: **411 news stories about a national AI strategy**, across 51 countries. No study has read them. Comoros, Guinea-Bissau and Niger have none.
 - **Then, for every country those leave short of an answer**: the news stories its current cell cites, 132 across 48 countries.
-- **Then, only for a country still short of an answer to question 1 or 2**: the newest held news that names an AI strategy, one call a country, from at most 948 stories across 54 countries.
+- **Then, only for a country still short on question 1 or 2**: the newest held news that names an AI strategy, one call a country.
 - **Not read**: the texts of the strategies and long reports, 855 of them. A strategy's text is opened only for a country with nothing else.
 - A question nothing answers is printed as *Not held*.
 
 ## 6. Token ceiling
 
-**60 million.** The run checks after every fan-out and again after the writing step, and stops and reports if it reaches it. The interoperability study, with 73 stories to read first and 143 cited, spent 45.3 million against 50. This one reads five times as many first, so the cited stories are read only for a country the first read leaves short, the third read is one call a country, and the summaries are written by the parent. No earlier study holds facts on an AI strategy, so nothing is carried.
+**60 million.** The run checked after every fan-out and after the writing step. No earlier study held facts on an AI strategy, so nothing was carried.
 
 ## 7. Tasks, in order
 
 - [x] **D0. Prepare**: this file and `study.json`, 2026-10-12.
 - [x] **D1. Bill's word**: run on it, 2026-10-12.
-- [x] **D2. Read**: the 411 `about` stories, in 108 calls, which used 38 of the 60 million; then, for the ten countries those left with nothing, the cited news and one call of the newest held news each. The other countries' cited news and the strategies' texts were not read. 287 facts.
+- [x] **D2. Read**: the 411 `about` stories, in 108 calls, which used 38 of the 60 million; then, for the ten countries those left with nothing, the cited news and one call of the newest held news each. 287 facts.
 - [x] **D3. Staged**: one at stage 5, seven at 4, eight at 3, 24 at 2, two at 1, 12 with no evidence, as at 2026-09-30; 35 corrections by the parent; agreement 20 of 20.
 - [x] **D4. Written, rendered and linted**; on the soft-launch map. **D5. Reported to Bill**, 2026-10-12.
 
@@ -99,7 +99,6 @@ The African Union's Continental AI Strategy, adopted in 2024, says member states
 - **A source saying a strategy is needed, planned or recommended does not say there is none** (Mali, Madagascar, Eswatini, Chad, Togo): five stage 1 claims removed.
 - **A body created for a strategy still in draft lifts nothing** (Mozambique).
 - **A list of countries "still developing" a strategy is a yes to question 1** (Guinea) **unless a later source contradicts it** (Mali).
-- **The summaries were written by the parent, not by writers**.
 
 ## Boundary
 

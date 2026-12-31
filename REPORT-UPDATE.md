@@ -7,7 +7,7 @@ last_reviewed: 2026-10-03
 
 # The report update — BUILD stage 4 — runbook for Claude Code
 
-*(Stage 4 of `BUILD.md`, which runs it for each unit in the work order; moved here word for word on 2026-10-03 so that file fits its cap. `BUILD.md` → *Running unattended* governs here as there: no check stops a finished run. `documentation/build.md` is why.)*
+*(Stage 4 of `BUILD.md`, which runs it for each unit in the work order. `BUILD.md` → *Running unattended* governs here as there: no check stops a finished run. `documentation/build.md` is why.)*
 
 ## The update, per unit
 
@@ -17,7 +17,7 @@ last_reviewed: 2026-10-03
 
 `documentation/report-layer.md` is the spec. This stage reads only the sources the ledger has **not** yet considered — a set difference over slugs, so **an item already considered is never reopened** (striking its line from the unit's `considered.txt` is the only way to undo a mark). The work order (from `--all`, or `rebuild.py --scan`) lists each initialised unit and its unconsidered count. For **each** unit:
 
-1. **Read the new slugs** in the packet (from `scripts/.workroot/`); `--slugs {ISO3}` lists them bare.
+1. **Read the new slugs** in the packet.
 
 2. **Decide per source, against `outputs/reports/{ISO3}/ledger.csv`** (`report-layer.md` §1 for the row test, §3 for the vocabularies) — four outcomes:
    - *moves a row* — set `movement`, put the slug **first** in `sources`, and set `published` to the record's publication date, the date at the front of its slug;
@@ -25,16 +25,18 @@ last_reviewed: 2026-10-03
    - *settles a **Not held** row* — strike it from `gaps.csv`, give it a status;
    - *default: nothing moves* — most sources report activity, not movement. Do **not** attach a slug to a row that did not move.
 
-   **"Nothing moves" is about a position the ledger already holds, not about the source** *(corrected 2026-09-10)*. Where the ledger holds **no** position on the thing a source names, the outcome is *mints a row* with `movement: Baseline not held`. **The test is the row test of `report-layer.md` §1 and nothing else** — could a reader name the thing, and could its position be different next quarter — never "did this change in the window".
+   **"Nothing moves" is about a position the ledger already holds, not about the source**. Where the ledger holds **no** position on the thing a source names, the outcome is *mints a row* with `movement: Baseline not held`. **The test is the row test of `report-layer.md` §1 and nothing else** — could a reader name the thing, and could its position be different next quarter — never "did this change in the window".
 
 3. **Ask the same source the baseline question** — see *Maintaining the status baseline*. Asked of the record already open, independent of step 2.
 
-4. **Mark every slug read**, moved or not: `python scripts/report-scan.py --mark {ISO3} $(python scripts/report-scan.py --slugs {ISO3})` — citing does not shrink the list, and `--mark` records every slug the ledger cites too. (Sources on `origin_status: hold` are left out of `--slugs` until the hold clears.)
+4. **Mark every slug read**, moved or not: `python scripts/report-scan.py --mark {ISO3} $(python scripts/report-scan.py --slugs {ISO3})`. (Sources on `origin_status: hold` are left out until the hold clears.)
 
    **Then ask whether the pile is due a whole re-read** (countries only): `python scripts/report-scan.py --sections {ISO3}`. If it names sub-sections, re-read each whole against the ledger and the unit's held sources, as `UNIT-REVIEW.md` step 3 reads a status sub-section, and revise under *Maintaining the status baseline*. Then run `python scripts/report-scan.py --sections-read {ISO3}` and count the sub-sections revised in the run's log line. `report-layer.md` §2 holds the rule.
 
-5. **Rebuild the unit's documents**: `python scripts/report-render.py --unit {ISO3} --doc all --render`. The renderer decides which documents a unit issues, so this line is the same on every unit; a build that changes nothing prints `unchanged`. The monthly is rendered whole from the ledger and the bulletin's summaries and carries no prose to write. **Read the prose sheet, `C:\CORPUS\documentation\prose-style.md`, last, before writing any narrative block.** Three rules govern the prose that is written, beside it:
+5. **Rebuild the unit's documents**: `python scripts/report-render.py --unit {ISO3} --doc all --render`. A build that changes nothing prints `unchanged`. The monthly carries no prose to write. **Read the prose sheet, `C:\CORPUS\documentation\prose-style.md`, last, before writing any narrative block.** Five rules govern every sentence written, here and in the status baseline, beside it:
    - **No fact without a source, on the sentence carrying the fact.** Only three kinds of sentence rightly carry no link: a statement of what the base does **not** hold, a qualification of a fact cited in the same sentence, and the single connecting sentence the register allows. **In published prose the collection is *the repository*, never *the base*** *(Bill, 2026-09-11)*.
+   - **A plan is written as a plan** *(R234: the claim audit's commonest fault)*. *Aims to*, *calls for*, *is to* and *designed to* stay so; a draft is called a draft and a pilot a pilot; what one speaker, district or session is said to have done is never widened to all.
+   - **Nothing is added that the source does not say** *(R234: the second)*. An article's date is not the event's, nor a retrieval date the page's. A cause, a nationality, a *second*, a *joint* rank or a *not published* needs a source that says it, or comes out.
    - **A source in scope does not make every fact in it in scope.** The window selects *rows*, not facts; where the standing position is all a row offers, leave it out of the prose and let the ledger carry it.
    - **Moving a window on is an editing job.** The renderer carries every narrative block across; BUILD removes what has aged out and writes in what has arrived.
 
@@ -49,7 +51,7 @@ last_reviewed: 2026-10-03
 
    **A failing check is work, and BUILD does it in the same pass.** G, I, J and M are mechanical, each with one repair; L is authoring work — write the sentence or remove the section (*Narrative integrity*). Where a check cannot be cleared the fallback is a finished outcome: an unsourceable position is ***Not held*** with a `gaps.csv` line, and a link resolving to nothing is struck along with the claim standing on it.
 
-   **Residue is outcomes converted, never work deferred**, and **there is no "note it and move along"**: a finding that needs more than a run goes in `C:\CORPUS\corpus-manage\bill-notes.md`. **A finding is not scoped out because the run did not create it** — the check runs over the unit, not over the diff.
+   **Residue is outcomes converted, never work deferred**: a finding that needs more than a run goes in `C:\CORPUS\corpus-manage\bill-notes.md`. **A finding is not scoped out because the run did not create it** — the check runs over the unit, not over the diff.
 
    **The register check reports and BUILD rules.** A hit inside quoted source text stands; a hit in BUILD's own prose is rewritten. Message Bill only if clearing a hit would drop a fact the report needs.
 
@@ -84,6 +86,6 @@ Commit the moved ledgers, `considered.txt`, `sections-read.txt`, `gaps.csv` and 
 
 ## Narrative integrity — BUILD owns what is fit to publish
 
-**No document may leave BUILD carrying an unwritten narrative block.** Where a block has no prose, BUILD does one of two things, never a third: **remove the section**, or **write the sentence that explains why there is no suitable narrative**. Stating the absence is evidence-led reporting, the same discipline as publishing a *Not held* count.
+**No document may leave BUILD carrying an unwritten narrative block.** Where a block has no prose, BUILD does one of two things, never a third: **remove the section**, or **write the sentence that explains why there is no suitable narrative**.
 
 The renderer mints no placeholder and clears nothing; `report-render.py --check` counts empty blocks (check L) so BUILD can see the work. **RENDER does not check this and must not.**
