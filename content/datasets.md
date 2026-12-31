@@ -10,7 +10,7 @@ The Institution Hosting blocks have to make two things clear: a row is an instit
 
 Every `dataset-*` block, and `all-finance-dataset`, is not shown on the page. It is the description in the `Dataset` block in the head, which is what a dataset search shows before anyone clicks. It has to stand on its own, and it must stay between 50 and 5,000 characters.
 
-The finance pages' explanation is the ⓘ, from `info.md` → Finance (Bill, 2026-10-22). What stays here for them is their dataset descriptions and the lines a place with nothing held shows: `budget-intro`, `budget-none-counted` and `finance-all-none`. `finance-slides-intro` heads `/finance/all/slides/` (`finance-slides.py`), and `data-centres-slides-intro` heads `/datasets/data-centres/slides/` (`data-centres-slides.py`), and the two `*-charts-intro` blocks head the incident datasets' charts pages (`incident-slides.py`).
+The finance pages' explanation is the ⓘ, from `info.md` → Finance (Bill, 2026-10-22). What stays here for them is their dataset descriptions and the lines a place with nothing held shows: `budget-intro`, `budget-none-counted` and `finance-all-none`. `finance-slides-intro` heads `/finance/all/slides/` (`finance-slides.py`), and `data-centres-slides-intro` heads `/datasets/data-centres/slides/` (`data-centres-slides.py`), and the four `*-charts-intro` blocks head the other datasets' charts pages (`incident-slides.py`).
 
 ## index-intro
 
@@ -129,3 +129,11 @@ Charts of the [cyber incidents table](../), redrawn whenever it changes. They co
 ## internet-shutdowns-charts-intro
 
 Charts of the [shutdowns and outages table](../), redrawn whenever it changes. They count what our sources reported, not every loss of service. Each image keeps its address, so a link to one always shows the latest data, and its footer gives the date. Reuse them freely under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Data Landscapers.
+
+## sector-systems-charts-intro
+
+Charts of the [health systems table](../), redrawn whenever it changes. They count the systems our sources name, not every system there is, and some countries publish far more than others. Each image keeps its address, so a link to one always shows the latest data, and its footer gives the date. Reuse them freely under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Data Landscapers.
+
+## digital-trade-protocol-charts-intro
+
+Charts of the [digital trade protocol table](../), redrawn whenever it changes. They show the steps our sources report, so a country may have gone further than its colour says. Each image keeps its address, so a link to one always shows the latest data, and its footer gives the date. Reuse them freely under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), crediting Data Landscapers.

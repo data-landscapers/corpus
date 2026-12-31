@@ -150,24 +150,49 @@ Click a row to see the full record and its sources. Sort on any column, filter w
 
 ## Digital trade protocol
 
-One row per country, showing how close it is to being bound by the [Protocol on Digital Trade](https://au.int/en/treaties/protocol-agreement-establishing-african-continental-free-trade-area-digital-trade) of the African Continental Free Trade Area (AfCFTA). The African Union adopted the protocol in February 2024 and its eight annexes in February 2025. They set common rules for data transfers, digital identity, payments and online safety. **It enters into force 30 days after 22 countries have deposited their instruments with the African Union Commission.** The African Union asked countries to ratify by the end of 2026.
+The African Continental Free Trade Area (AfCFTA) is an agreement to trade across Africa under one set of rules. Its [Protocol on Digital Trade](https://au.int/en/treaties/protocol-agreement-establishing-african-continental-free-trade-area-digital-trade) adds rules for trade done online: how data may cross borders, how one country recognises another's digital identities, how payment systems connect, and how people are kept safe online. The African Union adopted the protocol in February 2024 and its eight annexes, which hold the detail, in February 2025.
 
-A country may be said to have ratified when only its cabinet or parliament has approved. Here it counts only once the instrument is deposited. "None found" means no source we hold reports a step. It does not prove that none was taken.
+This table has one row per country and shows how close each is to being bound by it. **The protocol enters into force 30 days after 22 countries have deposited their instruments of ratification with the African Union Commission.** After that, the countries bound by it have five years to bring their laws into line. The African Union asked countries to ratify by the end of 2026.
 
-We found no other country-by-country list of this protocol's status. The African Union publishes one for the main agreement, [tralac](https://www.tralac.org/) reports on progress, and the [Nextrade Group](https://www.nextradegroupllc.com/afcfta-digital-protocol-implementation) scored countries' readiness in 2024.
+**The stages**
 
-Click a row to see the full record and its sources.
+- **Assessment:** national law has been, or is being, compared with the protocol. This is useful preparation, and not a legal requirement.
+- **Cabinet approval:** the government has agreed to ratify.
+- **Parliament:** the protocol has been tabled or approved there. The Parliament field says which.
+- **Deposited:** the instrument has been lodged with the African Union Commission. Only this step binds a country.
+- **Domesticated:** after the deposit, national law has been brought into line.
+
+The table shows the furthest stage a source reports, and the dates of each step are in the full record. A country may be said to have ratified when only its cabinet or parliament has approved. Here it counts only once the instrument is deposited. A country must also be bound by the main AfCFTA agreement first, and a few are not.
+
+**"None found" means no source we hold reports a step.** It does not prove that none was taken.
+
+We found no other country-by-country list of this protocol's status. The African Union publishes one for the main agreement, [tralac](https://www.tralac.org/) reports on progress, and the [Nextrade Group](https://www.nextradegroupllc.com/afcfta-digital-protocol-implementation) scored countries' readiness in 2024. We search new sources every night and update a row when a step is reported.
+
+Click a row to see the full record and its sources. The Charts button opens a map, the steps taken so far, and a comparison with how fast the main agreement was ratified.
 
 
 ## Health systems
 
-One row per named information system in public health: what it does, whether it is in use, and who owns, runs, supplies and pays for it. It covers national systems, and others that a public programme relies on across several facilities. The software of a single private hospital is left out. So are birth and death registration, vaccination registries, blood banks and telemedicine.
+Public health runs on information systems: software that counts cases, holds patient records, orders medicines, registers health workers and pays claims. This table lists them by name, one row per system in each country. It says what each does, whether it is in use, how widely, and who is behind it.
 
-**A blank means we found no source, not "no".** A missing row does not mean the country has no such system. Some countries publish far more than others, so the number of rows is a poor guide to how digital a health service is.
+It covers national systems, and others that a public programme relies on across several facilities. The software of a single private hospital is left out. So are birth and death registration, vaccination registries, blood banks and telemedicine.
 
-"In use" and "Rolling out" need evidence from 2020 or later that the system works with real data. "Planned" includes systems ordered or launched without proof of use. "Unconfirmed" means it once ran and nothing since 2020 shows that it still does. Confidence says how well the row is supported: high needs two independent sources, one of them from 2024 or later.
+**What a system does.** Each has one or more of twelve types. Some are easily confused:
 
-Click a row to see the full record and its sources. Health is the first sector; others will follow.
+- **Routine health statistics** are the totals each facility reports. **Patient records** follow one person.
+- **Disease programme case management** also follows named patients, but for one programme, such as HIV or tuberculosis.
+- **Hospital administration** runs a hospital's beds, bills and stock. A system that also holds patient records is listed under both only if other facilities can open them.
+- **Disease surveillance** raises the alarm about outbreaks. It is separate from the monthly totals.
+
+**Whether it is in use.** "In use" and "Rolling out" need evidence from 2020 or later that the system works with real data. "Pilot" is a trial, however many sites it has. "Planned" includes systems ordered or launched without proof of use. "Unconfirmed" means it once ran and nothing since 2020 shows that it still does. "Discontinued" needs a source saying that it stopped.
+
+**Who is behind it.** The owner has the stated right to the system, and the manager runs it day to day. The supplier provides the software, the implementer installs it and trains staff, and the funder pays. We fill each only where a source says so. A ministry that uses a system is not assumed to own it. The product is the software underneath: many systems with local names are built on the same one, such as DHIS2.
+
+**A blank means we found no source, not "no".** A missing row does not mean the country has no such system. Some countries publish far more than others, so the number of rows is a poor guide to how digital a health service is. State funding is probably undercounted, because donors tend to publish what they pay for.
+
+Confidence says how well the row is supported. High needs two independent sources, one of them from 2024 or later. Low means one source, or only the supplier's word.
+
+Click a row to see the full record and its sources. The Charts button opens charts of what the systems do, which countries have them, the software they share and who has paid. Health is the first sector; others will follow.
 
 
 ## Institution hosting

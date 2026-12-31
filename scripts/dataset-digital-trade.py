@@ -57,7 +57,6 @@ def template() -> str:
         ("{records} incidents &nbsp;·&nbsp; {countries} countries &nbsp;·&nbsp; 2026", "{countries} countries"),
         ("No incident matches", "No country matches"),
         ('data-sort="date:desc"', 'data-sort="stage_date:desc"'),
-        ('        <a class="btn btn--sm" href="charts/">Charts</a>\n', ""),    # the page's own chart is the only one
         ("../metadata/#cyber-incidents", "../metadata/#digital-trade-protocol"),
     ):
         t = c.swap(t, old, new)

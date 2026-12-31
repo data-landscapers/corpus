@@ -245,8 +245,7 @@
     {
       "@type": "DataDownload",
       "encodingFormat": "text/csv",
-      "contentUrl": "https://corpus.data-landscapers.io/datasets/sector-systems/sector-systems-2026-12-31.csv",
-      "contentSize": "777 KB"
+      "contentUrl": "https://corpus.data-landscapers.io/datasets/sector-systems/sector-systems-2026-12-31.csv"
     }
   ],
   "size": {
@@ -378,10 +377,20 @@
     </div>
     <div class="info-pop" id="info-health-systems" popover>
 <button type="button" class="info-pop__close" popovertarget="info-health-systems" popovertargetaction="hide" aria-label="Close">&times;</button>
-<p>One row per named information system in public health: what it does, whether it is in use, and who owns, runs, supplies and pays for it. It covers national systems, and others that a public programme relies on across several facilities. The software of a single private hospital is left out. So are birth and death registration, vaccination registries, blood banks and telemedicine.</p>
-<p><strong>A blank means we found no source, not "no".</strong> A missing row does not mean the country has no such system. Some countries publish far more than others, so the number of rows is a poor guide to how digital a health service is.</p>
-<p>"In use" and "Rolling out" need evidence from 2020 or later that the system works with real data. "Planned" includes systems ordered or launched without proof of use. "Unconfirmed" means it once ran and nothing since 2020 shows that it still does. Confidence says how well the row is supported: high needs two independent sources, one of them from 2024 or later.</p>
-<p>Click a row to see the full record and its sources. Health is the first sector; others will follow.</p>
+<p>Public health runs on information systems: software that counts cases, holds patient records, orders medicines, registers health workers and pays claims. This table lists them by name, one row per system in each country. It says what each does, whether it is in use, how widely, and who is behind it.</p>
+<p>It covers national systems, and others that a public programme relies on across several facilities. The software of a single private hospital is left out. So are birth and death registration, vaccination registries, blood banks and telemedicine.</p>
+<p><strong>What a system does.</strong> Each has one or more of twelve types. Some are easily confused:</p>
+<ul>
+<li><strong>Routine health statistics</strong> are the totals each facility reports. <strong>Patient records</strong> follow one person.</li>
+<li><strong>Disease programme case management</strong> also follows named patients, but for one programme, such as HIV or tuberculosis.</li>
+<li><strong>Hospital administration</strong> runs a hospital's beds, bills and stock. A system that also holds patient records is listed under both only if other facilities can open them.</li>
+<li><strong>Disease surveillance</strong> raises the alarm about outbreaks. It is separate from the monthly totals.</li>
+</ul>
+<p><strong>Whether it is in use.</strong> "In use" and "Rolling out" need evidence from 2020 or later that the system works with real data. "Pilot" is a trial, however many sites it has. "Planned" includes systems ordered or launched without proof of use. "Unconfirmed" means it once ran and nothing since 2020 shows that it still does. "Discontinued" needs a source saying that it stopped.</p>
+<p><strong>Who is behind it.</strong> The owner has the stated right to the system, and the manager runs it day to day. The supplier provides the software, the implementer installs it and trains staff, and the funder pays. We fill each only where a source says so. A ministry that uses a system is not assumed to own it. The product is the software underneath: many systems with local names are built on the same one, such as DHIS2.</p>
+<p><strong>A blank means we found no source, not "no".</strong> A missing row does not mean the country has no such system. Some countries publish far more than others, so the number of rows is a poor guide to how digital a health service is. State funding is probably undercounted, because donors tend to publish what they pay for.</p>
+<p>Confidence says how well the row is supported. High needs two independent sources, one of them from 2024 or later. Low means one source, or only the supplier's word.</p>
+<p>Click a row to see the full record and its sources. The Charts button opens charts of what the systems do, which countries have them, the software they share and who has paid. Health is the first sector; others will follow.</p>
 </div>
 
 
@@ -422,6 +431,7 @@
         <span class="dt-title">Africa &mdash; health systems</span>
         <span class="dt-count">926 rows</span>
         <a class="btn btn--sm" href="sector-systems-2026-12-31.csv" download>&darr; CSV</a>
+        <a class="btn btn--sm" href="charts/">Charts</a>
         <a class="btn btn--sm" href="../metadata/#health-systems">Metadata</a>
       </div>
       <noscript>

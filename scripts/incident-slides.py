@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
-"""incident-slides.py — the charts pages of the two incident datasets:
-`/datasets/cyber-incidents/charts/` and `/datasets/internet-shutdowns/charts/`.
+"""incident-slides.py — the charts pages of four datasets, each at `/datasets/{name}/charts/`:
+cyber-incidents, internet-shutdowns, sector-systems (Health systems) and digital-trade-protocol.
 
     python scripts/incident-slides.py [--force]
 
-RENDER.md Step 6, after the two dataset pages. The decks are `incident-charts-pptx.py`;
-`gallery_lib.py` draws and publishes them, and holds the rules. `CYBER-CHARTS: held` or
-`SHUTDOWN-CHARTS: held` is a housekeeping job (RENDER.md).
+RENDER.md Step 6, after the four dataset pages. The decks are `incident-charts-pptx.py`;
+`gallery_lib.py` draws and publishes them, and holds the rules. A `-CHARTS: held` line is a housekeeping job (RENDER.md).
 """
 import argparse, sys
 from pathlib import Path
@@ -25,6 +24,13 @@ PAGES = {
                            "Charts of internet shutdowns, blocked platforms and network outages in African countries in 2026: where, when, why and for how long.",
                            [("Where service was lost", "where"), ("Shutdowns and blocked platforms", "shutdown-timeline"),
                             ("What caused them", "causes"), ("How long", "how-long"), ("What stopped working", "services")]),
+    "sector-systems": ("HEALTH-CHARTS", "Health systems",
+                       "Charts of the information systems that run public health in 54 African countries: what they do, which are in use, the software they share and who pays.",
+                       [("What the systems do", "types-and-status"), ("Which kinds of system", "country-by-type"),
+                        ("The software many", "products"), ("What countries use DHIS2", "dhis2"), ("Who has paid", "funders")]),
+    "digital-trade-protocol": ("TRADE-CHARTS", "Digital trade protocol",
+                               "Charts of how far African countries have got towards ratifying the AfCFTA Protocol on Digital Trade, and how that compares with the main agreement.",
+                               [("How far each country", "where"), ("The steps taken", "steps"), ("Deposits since adoption", "deposits")]),
 }
 
 if __name__ == "__main__":

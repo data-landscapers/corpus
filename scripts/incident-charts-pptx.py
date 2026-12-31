@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""incident-charts-pptx.py — the chart decks of the two incident datasets, from the masters alone.
+"""incident-charts-pptx.py — the chart decks of the four small datasets, from the masters alone.
 
-    python scripts/incident-charts-pptx.py cyber-incidents|internet-shutdowns [--src CSV] [--out PPTX]
+    python scripts/incident-charts-pptx.py NAME [--src CSV] [--out PPTX]
 
-Bill asked for them on 2026-12-21, after the data centres deck. `incident-slides.py` publishes each
+NAME: cyber-incidents, internet-shutdowns (Bill, 2026-12-21), sector-systems, digital-trade-protocol
+(Bill, 2026-12-31). `incident-slides.py` publishes each
 as its dataset's charts page. Reads `outputs/datasets/{name}/{name}.csv` and, for the maps,
 `site/maturity/data/africa.json`.
 
@@ -11,11 +12,14 @@ Cyber incidents: where; what happened to whom (sector by type); what was harmed;
 South Africa against the rest; what officials did.
 Shutdowns & Outages: where; every deliberate cut and platform block on a 2026 timeline; the causes;
 how long losses lasted; which services stopped.
+Health systems: types by status; countries by type; shared products; what DHIS2 does; funders.
+Digital trade protocol: a map by stage; the steps each country has taken; deposits since adoption,
+against the main agreement's.
 
-Neither deck charts incidents by month: the dataset pages do, and the count follows how closely
+Neither incident deck charts incidents by month: the dataset pages do, and the count follows how closely
 the news was swept. Every subtitle is computed, so new rows cannot falsify one.
 """
-import argparse, calendar, collections, csv, datetime, io, sys
+import argparse, calendar, collections, csv, datetime, io, re, sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -26,7 +30,7 @@ from pptx.enum.text import PP_ALIGN, MSO_ANCHOR  # noqa: E402
 from pptx.enum.shapes import MSO_SHAPE  # noqa: E402
 
 ap = argparse.ArgumentParser()
-ap.add_argument("name", choices=("cyber-incidents", "internet-shutdowns"))
+ap.add_argument("name", choices=("cyber-incidents", "internet-shutdowns", "sector-systems", "digital-trade-protocol"))
 ap.add_argument("--src")
 ap.add_argument("--out")
 a = ap.parse_args()
@@ -63,8 +67,9 @@ def legend(s, x, y, items, size=13):
         x += 0.26 + len(lbl) * 0.082 * size / 13 + 0.4
 
 
-def bars(s, x, y, w, rowh, items, cols, lblw, size=14, vmax=None):
-    """Horizontal stacked bars: items = [(label, [value per colour])], the total at each bar's end."""
+def bars(s, x, y, w, rowh, items, cols, lblw, size=14, vmax=None, inside=True):
+    """Horizontal stacked bars: items = [(label, [value per colour])], the total at each bar's end.
+    `inside=False` where each bar is one colour, so its number is not printed twice."""
     vmax = vmax or max(sum(v) for _, v in items)
     for i, (lbl, vs) in enumerate(items):
         yy, xx = y + i * rowh, x + lblw
@@ -73,7 +78,7 @@ def bars(s, x, y, w, rowh, items, cols, lblw, size=14, vmax=None):
             if not v: continue
             bw = (w - lblw - 0.6) * v / vmax
             box(s, xx, yy + rowh * 0.18, bw, rowh * 0.64, c, line=PAPER)
-            if bw > 0.3 and len(cols) > 1:
+            if inside and bw > 0.3 and len(cols) > 1:
                 text(s, xx, yy, bw, rowh, f"{v}", size - 2, color=ink(c), bold=True, align=CENTRE, anchor=MID)
             xx += bw
         text(s, xx + 0.1, yy, 0.6, rowh, f"{sum(vs)}", size, color=INK2, bold=True, anchor=MID)
@@ -336,6 +341,261 @@ def shutdowns():
     bars(s, 0.6, 2.6, 12.1, 0.72, [(k, [sv[k][t] for t in TYPES]) for k in order], TCOL, 3.2, 15)
 
 
-cyber() if a.name == "cyber-incidents" else shutdowns()
+# Funders are named as each source names them, so they are grouped by pattern, first match wins.
+# A name that fits none is counted under "Other": foundations, companies, charities, pooled funds.
+FUNDERS = [
+    ("US government", r"^US\b|USAID|PEPFAR|^U\.S\.|United States|^CDC$|President's Emergency"),
+    ("Global Fund", r"Global Fund"),
+    ("World Bank", r"World Bank"),
+    ("Gates Foundation", r"Gates Foundation"),
+    ("Gavi", r"^Gavi"),
+    ("European Union", r"European Union|^ECHO$"),
+    ("UN agencies", r"UNICEF|UNFPA|UNDP|^WHO$|World Health Organization|United Nations|^UN "),
+    ("Other governments", r"Enabel|KOICA|Korea|Japan|JICA|GIZ|BMZ|Sida|Belgium|Netherlands|Canada|^UK |Swiss|AECID|"
+                          r"fran[cç]aise de d|Expertise France|TaiwanICDF|Exim Bank of India"),
+    ("The country’s own state", r"^Government of |Ministry|Department of Health|National Health Insurance|Social Health "
+                                r"Authority|^CNAS$|^PADS$|National Trust Fund"),
+]
+
+
+def funder_group(name):
+    return next((g for g, p in FUNDERS if re.search(p, name, re.I)), "Other")
+
+
+def health():
+    src = "Health systems table"
+    seen = f"Public health systems recorded to {TODAY.day} {TODAY:%B %Y}."
+    fair = "A gap means no source was found, not that there is no system."
+    live = [r for r in rows if r["status"] in ("In use", "Rolling out")]
+    places = len(by_country)
+    STAT = [("In use", ["In use"], RED), ("Rolling out", ["Rolling out"], SHADES[1]), ("Pilot", ["Pilot"], AMBER),
+            ("Planned", ["Planned"], SKY), ("Unconfirmed or stopped", ["Unconfirmed", "Discontinued"], "A8A79E")]
+
+    # types by status
+    s = slide()
+    kinds = collections.defaultdict(collections.Counter)
+    for r in rows:
+        for t in vals(r, "system_type"): kinds[t][r["status"]] += 1
+    order = sorted(kinds, key=lambda k: (-sum(kinds[k].values()), k))
+    plan = max(order, key=lambda k: kinds[k]["Planned"])
+    frame(s, "What the systems do, and which are in use",
+          f"{len(live)} of {N} systems are in use or rolling out. The most still only planned are for {low(plan)}: "
+          f"{kinds[plan]['Planned']} of {sum(kinds[plan].values())}.",
+          f"{seen} A system that does two jobs is counted in both. In use and rolling out need evidence from 2020 or later. "
+          "Unconfirmed: it once ran, and nothing since 2020 shows that it still does.", src)
+    legend(s, 0.6, 1.85, [(n_, c) for n_, _, c in STAT])
+    bars(s, 0.6, 2.35, 12.1, 4.15 / len(order), [(k, [sum(kinds[k][v] for v in vs) for _, vs, _ in STAT]) for k in order],
+         [c for _, _, c in STAT], 3.6, 13)
+
+    # countries by type
+    s = slide()
+    LEVEL = [("In use or rolling out", ("In use", "Rolling out"), RED), ("Pilot only", ("Pilot",), AMBER), ("Planned only", ("Planned",), SKY)]
+    held = collections.defaultdict(set)
+    for r in rows:
+        for t in vals(r, "system_type"): held[(t, r["country"])].add(r["status"])
+    def level(t, k): return next((i for i, (_, ss, _) in enumerate(LEVEL) if held[(t, k)] & set(ss)), None)
+    run = {t: sum(level(t, k) == 0 for k in by_country) for t in kinds}
+    order = sorted(kinds, key=lambda t: (-run[t], t))
+    frame(s, "Which kinds of system each country has",
+          f"Most widespread: {low(order[0])}, in use or rolling out in {run[order[0]]} of {places} countries. "
+          f"Least: {low(order[-1])}, in {run[order[-1]]}.",
+          f"{seen} {fair} Some countries publish far more than others. Pale: none found, or only a system that has stopped or cannot be confirmed.", src)
+    legend(s, 0.6, 1.6, [(n_, c) for n_, _, c in LEVEL] + [("None found running or planned", "E6E3DC")], 12)
+    cols = sorted(by_country, key=lambda k: NAME[k])
+    x0, y0 = 3.35, 3.2
+    cw, rh = 8.85 / len(cols), 3.3 / len(order)
+    for j, k in enumerate(cols):
+        tb = text(s, x0 + (j + 0.5) * cw - 0.65, y0 - 0.05 - 0.65 - cw / 2, 1.3, cw, NAME[k], 9, color=INK2, anchor=MID)
+        tb.rotation, tb.text_frame.word_wrap = 270, False
+    for i, t in enumerate(order):
+        y = y0 + i * rh
+        text(s, 0.4, y, x0 - 0.52, rh, t, 11.5, align=RIGHT, anchor=MID)
+        for j, k in enumerate(cols):
+            v = level(t, k)
+            box(s, x0 + j * cw, y, cw, rh, "E6E3DC" if v is None else LEVEL[v][2], line=PAPER)
+        text(s, x0 + len(cols) * cw + 0.08, y, 0.45, rh, str(run[t]), 12, color=INK2, bold=True, anchor=MID)
+
+    # products
+    s = slide()
+    where, free = collections.defaultdict(set), {}
+    for r in live:
+        for p in vals(r, "product"): where[p].add(r["country"])
+    for r in rows:                                              # a licence is the row's only where it names one product
+        if len(vals(r, "product")) == 1 and r["licence_type"]: free[vals(r, "product")[0]] = r["licence_type"]
+    top = sorted((p for p in where if len(where[p]) >= 4), key=lambda p: (-len(where[p]), p.lower()))[:16]
+    named = sum(bool(r["product"]) for r in live)
+    frame(s, "The software many countries share",
+          f"{top[0]} is in use or rolling out in {len(where[top[0]])} of {places} countries. "
+          f"The next most widespread, {top[1]}, is in {len(where[top[1]])}.",
+          f"{seen} Products in four or more countries. A source names the product for {named} of the {len(live)} systems "
+          "in use or rolling out; the rest are custom built or not known.", src)
+    def lic(p): return 0 if free.get(p) == "Open source" else 1
+    legend(s, 0.6, 1.9, [("Open source", RED), ("Other licence, or not known", "A8A79E")])
+    head(s, 11.7, 1.93, "Countries", 1.1)
+    bars(s, 0.6, 2.4, 12.1, 4.1 / len(top), [(p, [len(where[p]), 0] if not lic(p) else [0, len(where[p])]) for p in top], [RED, "A8A79E"], 3.0, 14, inside=False)
+
+    # what DHIS2 does
+    s = slide()
+    jobs, pil = collections.defaultdict(set), collections.defaultdict(set)
+    for r in rows:
+        if "DHIS2" not in vals(r, "product"): continue
+        for t in vals(r, "system_type"):
+            if r["status"] in LEVEL[0][1]: jobs[t].add(r["country"])
+            elif r["status"] in ("Pilot", "Planned"): pil[t].add(r["country"])
+    every = sorted(set(jobs) | set(pil), key=lambda t: (-len(jobs[t]), -len(pil[t] - jobs[t]), t))
+    more = {k for t in jobs if t != "Routine health statistics" for k in jobs[t]}
+    frame(s, "What countries use DHIS2 for",
+          f"Free software from the University of Oslo, built to compile routine statistics. {len(more)} countries use it for something else.",
+          f"{seen} {fair} Countries are counted once for each job. Systems whose source does not name DHIS2 are left out.", src)
+    legend(s, 0.6, 2.0, [("In use or rolling out", RED), ("Pilot or planned only", SHADES[1])])
+    head(s, 11.7, 2.03, "Countries", 1.1)
+    bars(s, 0.6, 2.5, 12.1, min(0.5, 4.0 / len(every)), [(t, [len(jobs[t]), len(pil[t] - jobs[t])]) for t in every], [RED, SHADES[1]], 3.6, 14)
+
+    # funders
+    s = slide()
+    sysn, ctry = collections.Counter(), collections.defaultdict(set)
+    paid = [r for r in live if vals(r, "funder")]
+    for r in paid:
+        for g in {funder_group(v) for v in vals(r, "funder")}: sysn[g] += 1; ctry[g].add(r["country"])
+    order = sorted(sysn, key=lambda g: (g == "Other", -sysn[g], g))
+    own = "The country’s own state"
+    frame(s, "Who has paid for the systems",
+          f"{order[0]} money is behind {sysn[order[0]]} of the {len(paid)} systems whose funder is known. "
+          f"The country’s own state is named for {sysn[own]}.",
+          f"{seen} Systems in use or rolling out. No funder was found for {len(live) - len(paid)} of {len(live)}. Donors tend to publish what they pay for, "
+          "so state money is probably undercounted. A system with several funders counts for each; some of the funding has ended.", src)
+    text(s, 3.6, 1.95, 3, 0.3, "Systems", 12, color=FAINT, bold=True)
+    text(s, 11.3, 1.95, 1.4, 0.3, "Countries", 12, color=FAINT, bold=True, align=RIGHT)
+    rh = 4.1 / len(order)
+    bars(s, 0.6, 2.35, 10.7, rh, [(g, [sysn[g], 0] if g != own else [0, sysn[g]]) for g in order], [RED, BLUE], 3.0, 15, inside=False)
+    for i, g in enumerate(order):
+        text(s, 11.3, 2.35 + i * rh, 1.4, rh, str(len(ctry[g])), 15, color=INK2, align=RIGHT, anchor=MID)
+
+
+def trade():
+    src = "Digital trade protocol table"
+    seen = f"Position found to {TODAY.day} {TODAY:%B %Y}."
+    NEEDED = 22                                                  # Protocol art. 47(2), Agreement art. 23(2)
+    STAGES = [("Domesticated", "In national law", "0F3D66"), ("Deposited", "Ratification deposited", BLUE), ("Parliament", "In parliament", "8E2F1B"),
+              ("Cabinet approval", "Cabinet approval", RED), ("Assessment", "National law reviewed or under review", SHADES[1])]
+    by = {r["country"]: r for r in rows}
+    bound = [r for r in rows if r["deposit_date"] or r["stage"] in ("Deposited", "Domesticated")]
+    out_ = [r for r in rows if r["stage"] == "None found" and r["agreement"] != "In force"]
+    none = [r for r in rows if r["stage"] == "None found" and r["agreement"] == "In force"]
+    moved = [r for r in rows if r["stage"] != "None found"]
+    n_bound = f"{len(bound) or 'No'} {'country has' if len(bound) == 1 else 'countries have' if bound else 'country has'}"
+
+    # map
+    s = slide()
+    frame(s, "How far each country has got",
+          f"{n_bound} deposited a ratification of the AfCFTA Protocol on Digital Trade. {NEEDED} are needed. "
+          f"{len(moved)} of {N} have taken a step.",
+          f"{seen} The furthest step a source shows. No step found is not proof that none was taken. Only the deposit binds a country; "
+          "a country must be bound by the main AfCFTA agreement first.", src)
+    col = {st: c for st, _, c in STAGES}
+    def shade(k):
+        r = by.get(k)
+        if not r: return None
+        return col.get(r["stage"]) or ("A8A79E" if r["agreement"] != "In force" else "E6E3DC")
+    africa(s, shade, 0.6, 1.85, 4.6)
+    y = 2.0
+    groups = [(lbl, c, [r for r in rows if r["stage"] == st]) for st, lbl, c in STAGES]
+    groups += [("No step found", "E6E3DC", none), ("Not yet bound by the main agreement", "A8A79E", out_)]
+    for lbl, c, rs in groups:
+        swatch(s, 6.0, y + 0.05, c, 0.22)
+        text(s, 6.4, y, 5.6, 0.32, lbl, 15, bold=True)
+        text(s, 11.9, y, 0.8, 0.32, str(len(rs)), 15, bold=True, align=RIGHT)
+        names = ", ".join(sorted(NAME[r["country"]] for r in rs)) if len(rs) <= 14 else ""
+        if names: text(s, 6.4, y + 0.3, 5.5, 0.5, names, 12, color=INK2)
+        y += 0.42 if not names else 0.68 if len(names) < 75 else 0.88
+
+    # steps taken
+    s = slide()
+    rank = {st: i for i, (st, _, _) in enumerate(STAGES)}
+    moved.sort(key=lambda r: (rank[r["stage"]], r["assessment"] != "Completed", NAME[r["country"]]))
+    def when(d):
+        p = d.split("-")
+        return p[0] if len(p) == 1 else f"{calendar.month_name[int(p[1])][:3]} {p[0]}"
+    def cell(r, k):
+        """(text, colour) for one step, or None where no source shows it."""
+        past = rank[r["stage"]]
+        if k == 0:
+            if r["assessment"] in ("", "None found"): return None
+            d = f", {when(r['assessment_date'])}" if r["assessment_date"] else ""
+            return r["assessment"] + d, RED if r["assessment"] == "Completed" else SHADES[0]
+        if k == 1:
+            if r["cabinet_date"]: return f"Approved, {when(r['cabinet_date'])}", RED
+            return ("Approved, date not held", RED) if "cabinet approval" in r["summary"].lower() and past < rank["Cabinet approval"] else None
+        if k == 2:
+            if not r["parliament"]: return None
+            d = f", {when(r['parliament_date'])}" if r["parliament_date"] else ""
+            return r["parliament"] + d, RED if r["parliament"] == "Approved" else SHADES[0]
+        return (f"Deposited, {when(r['deposit_date'])}", RED) if r["deposit_date"] else None
+    done = sum(r["assessment"] == "Completed" for r in moved)
+    frame(s, "The steps taken so far",
+          f"{len(moved)} countries have started. {done} have finished reviewing their law against the protocol; "
+          f"{sum(bool(cell(r, 1)) for r in moved)} have cabinet approval.",
+          f"{seen} Countries with no step found are left out. Empty: no source shows the step. A country need not review its law before it ratifies. "
+          "Reviews are dated by when they were validated, published or last reported.", src)
+    legend(s, 0.6, 1.75, [("Step completed", RED), ("Under way or in part", SHADES[0]), ("No source found", "F0EDE6")])
+    x0, y0, cw = 2.7, 2.65, 2.5
+    rh = min(0.4, 3.85 / max(len(moved), 1))
+    for k, t in enumerate(("Review of national law", "Cabinet", "Parliament", "Deposit with the AU")):
+        text(s, x0 + k * cw, y0 - 0.35, cw, 0.3, t, 13, color=INK2, bold=True, align=CENTRE)
+    for i, r in enumerate(moved):
+        y = y0 + i * rh
+        text(s, 0.6, y, x0 - 0.75, rh, NAME[r["country"]], 13, align=RIGHT, anchor=MID)
+        for k in range(4):
+            c = cell(r, k)
+            box(s, x0 + k * cw, y, cw, rh, c[1] if c else "F0EDE6", line=PAPER)
+            if c: text(s, x0 + k * cw, y, cw, rh, c[0], 12, color=ink(c[1]), align=CENTRE, anchor=MID)
+
+    # deposits since adoption, against the main agreement
+    s = slide()
+    D = datetime.date
+    main0, prot0, annex = D(2018, 3, 21), D(2024, 2, 18), D(2025, 2, 16)      # adoption: AU treaty pages
+    def months(a_, b_): return (b_ - a_).days / 30.4375
+    # the Sahrawi Republic is a party and not among the 54: the 22nd deposit was its own (AU, 29 April 2019)
+    md = sorted([months(main0, D.fromisoformat(r["agreement_date"])) for r in rows if r["agreement_date"]] + [months(main0, D(2019, 4, 30))])
+    pd = sorted(months(prot0, D.fromisoformat(r["deposit_date"])) for r in rows if r["deposit_date"])
+    now = months(prot0, TODAY)
+    then = sum(m <= now for m in md)
+    frame(s, "Deposits since adoption, against the main agreement",
+          f"The main AfCFTA agreement had its {NEEDED}nd deposit {int(md[NEEDED - 1])} months after it was adopted, and {then} after {int(now)} months. "
+          f"The digital trade protocol, {int(now)} months on, has {len(pd) or 'none'}.",
+          "Main agreement adopted 21 March 2018, protocol 18 February 2024. Deposit dates are from the African Union’s status list. The main agreement’s "
+          "count includes the Sahrawi Republic, which is not among the 54 countries in the table.", src)
+    span = max(48, 12 * (int(now) // 12 + 1))
+    ymax = 10 * (sum(m <= span for m in md) // 10 + 1)
+    px, py, pw, ph = 1.2, 2.1, 9.0, 3.85
+    def X(m): return px + pw * m / span
+    def Y(v): return py + ph * (1 - v / ymax)
+    for v in range(0, ymax + 1, 10):
+        box(s, px, Y(v), pw, 0.008, RULE)
+        text(s, px - 0.55, Y(v) - 0.12, 0.45, 0.24, str(v), 12, color=FAINT, align=RIGHT, anchor=MID)
+    for m in range(0, span + 1, 6):
+        text(s, X(m) - 0.3, py + ph + 0.06, 0.6, 0.24, str(m), 12, color=FAINT, align=CENTRE)
+    text(s, px, py + ph + 0.3, pw, 0.26, "Months since adoption", 12, color=FAINT, align=CENTRE)
+    for i in range(60): box(s, px + pw * i / 60, Y(NEEDED) - 0.008, pw / 110, 0.016, INK2)
+    text(s, px + pw + 0.15, Y(NEEDED) - 0.3, 2.5, 0.6, f"{NEEDED} deposits: enters into force 30 days later", 12, color=INK2, anchor=MID)
+    def steps(ms, end, c):
+        th, prev, v = 0.045, 0, 0
+        for m in [m for m in ms if m <= end] + [None]:
+            x1 = X(end if m is None else m)
+            box(s, X(prev), Y(v) - th / 2, x1 - X(prev) + th / 2, th, c)
+            if m is None: break
+            box(s, x1 - th / 2, Y(v + 1) - th / 2, th, Y(v) - Y(v + 1) + th, c)
+            prev, v = m, v + 1
+        return v
+    a_, b_ = steps(md, span, "A8A79E"), steps(pd, now, RED)
+    text(s, px + pw + 0.15, Y(a_) - 0.3, 2.2, 0.6, f"Main agreement: {a_} after {span} months", 14, color=INK2, bold=True, anchor=MID)
+    swatch(s, X(now) - 0.08, Y(b_) - 0.08, RED, 0.16, oval=True)
+    text(s, X(now) - 2.6, Y(b_) - 0.45, 3.4, 0.3, f"Digital trade protocol, now: {b_}", 14, color=RED, bold=True)
+    ax = X(months(prot0, annex))
+    box(s, ax, Y(0) - 0.4, 0.012, 0.4, RED)
+    text(s, ax + 0.08, Y(0) - 0.42, 1.5, 0.36, "Annexes adopted", 11, color=RED, anchor=MID)
+
+
+{"cyber-incidents": cyber, "internet-shutdowns": shutdowns, "sector-systems": health, "digital-trade-protocol": trade}[a.name]()
 prs.save(out)
 print(f"{len(prs.slides)} charts -> {out}")
