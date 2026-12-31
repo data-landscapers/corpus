@@ -37,3 +37,11 @@ last_reviewed: 2026-12-31
 ## Age
 
 **A stage 5 whose figure has left the window falls at the next rebuild** *(R238)*. Below stage 5, age alone moves nothing.
+
+## Where the restaging stands
+
+*(31 December 2026.)* The questions are searched and every "yes" was judged a second time, by Opus. `prep/stage-5/decisions.csv` holds the 1,133 verdicts: 309 cells fall from 5 to 4, 104 stay, 46 would rise. `prep/stage-5/gate/second.csv` holds the 46 cells of the eight studies whose question stood: CPV `civilregister`, NGA `digitalskills`, ZAF `domesticfinancing`, CIV `metsatellite`, SLE `taxadmin` and ETH `businesspayments` fall to 4.
+
+- **Restage from those two files; do not judge again.** A source ingest refused takes its cell to 4.
+- **The 150 at 5 still need the blind second drafter**, on `evidence.csv` once the new rows are in.
+- **All studies restage together**, so the site changes once, with R214's change-log entry and methodology paragraph.
