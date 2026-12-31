@@ -1,11 +1,11 @@
 ---
 title: Tunisia — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+compiled: 2026-12-31
+period: 2026-11-01 to 2026-12-31
 place: TUN
-ledger_rows: 103
+ledger_rows: 107
 not_held: 4
-record: 5574fbf8ca57
+record: 68c8a910b0c3
 ---
 
 # News, Nov – Dec 2026
@@ -103,6 +103,20 @@ Tunisia's social affairs minister said on 4 December 2026 that a draft law on di
 **[لإدماج القطاع الموازي..   إجراءات جديدة بداية من غرة جانفي 2027](https://www.assabahnews.tn/ar/%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d8%a8%d8%a7%d8%ad/1128619-%d9%84%d8%a5%d8%af%d9%85%d8%a7%d8%ac-%d8%a7%d9%84%d9%82%d8%b7%d8%a7%d8%b9-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%b2%d9%8a-%d8%a5%d8%ac%d8%b1%d8%a7%d8%a1%d8%a7%d8%aa-%d8%ac%d8%af%d9%8a%d8%af%d8%a9/)** — Assabah News, 15 December 2026
 
 Tunisia's 2027 finance law sets digital measures aimed at the informal sector from 1 January 2027. Delivery and platform providers must report suppliers to tax services every six months. Smartphone customs duty falls to 10%, and e-payment terminals are exempt from duty and VAT.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bill on freelance work and electronic payment (2026/036)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ودع 2026 بحصيلة تشريعية ورقابية.. البرلمان يستقبل سنة 2027 بملفات ساخنة واستحقاقات كبرى](https://www.assabahnews.tn/ar/%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d8%a8%d8%a7%d8%ad/1131731-%d9%88%d8%af%d8%b9-2026-%d8%a8%d8%ad%d8%b5%d9%8a%d9%84%d8%a9-%d8%aa%d8%b4%d8%b1%d9%8a%d8%b9%d9%8a%d8%a9-%d9%88%d8%b1%d9%82%d8%a7%d8%a8%d9%8a%d8%a9-%d8%a7%d9%84%d8%a8%d8%b1%d9%84%d9%85%d8%a7%d9%86/)** — Assabah News, 31 December 2026
+
+Tunisia's 2027 legislative agenda: freelance and e-payment proposal 2026/036 among bills still pending.
 
 </div>
 
@@ -550,6 +564,20 @@ Tunisia's insurers' federation, Customs and the National IT Centre signed an agr
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National interoperability portal (CNI)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[البوابة الوطنية للترابط البيني](https://interop.tunisia.gov.tn/)** — Centre National de l’Informatique (Tunisia), 31 December 2026
+
+40 bodies, 160 services, 362,820,963 exchanges in the last year, read 31 December 2026.
+
+</div>
+
+</div>
+
 ### Digital Identity and CRVS
 
 <div class="monthly-story" markdown="1">
@@ -879,6 +907,20 @@ The Sfax branch of Tunisia's digital hospital has launched remote consultations 
 **[APII to launch new information system](https://www.nessma.tv/en/tunisia/actu/apii-to-launch-new-information-system/613584)** — Nessma, 28 December 2026
 
 Tunisia's industry and innovation promotion agency, APII, is running final tests on a new information system, reported in December 2026. No launch date was given.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NAJDA emergency care platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[نابل: رئيس الجمهورية في زيارة غير معلنة إلى المستشفى الجامعي الطاهر المعموري](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1131390-%d9%86%d8%a7%d8%a8%d9%84-%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d8%ac%d9%85%d9%87%d9%88%d8%b1%d9%8a%d8%a9-%d9%81%d9%8a-%d8%b2%d9%8a%d8%a7%d8%b1%d8%a9-%d8%ba%d9%8a%d8%b1-%d9%85%d8%b9%d9%84%d9%86%d8%a9/)** — Assabah News, 29 December 2026
+
+Nabeul hospital treats its first stroke patient by thrombolysis using the NAJDA AVC digital platform.
 
 </div>
 
@@ -1429,6 +1471,20 @@ Summarised under [AI](#ai).
 **[الرئيس المدير العام للوكالة العقارية الصناعية لـ"الصباح نيوز ": نعمل على أن تكون المناطق الصناعية ذكية ومستدامة](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d8%ac%d9%87%d8%a7%d8%aa/1130022-%d8%a7%d9%84%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d9%85%d8%af%d9%8a%d8%b1-%d8%a7%d9%84%d8%b9%d8%a7%d9%85-%d9%84%d9%84%d9%88%d9%83%d8%a7%d9%84%d8%a9-%d8%a7%d9%84%d8%b9%d9%82%d8%a7%d8%b1%d9%8a%d8%a9-4/)** — Assabah News, 22 December 2026
 
 Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tunisie Telecom dividend to the state budget</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[اتصالات تونس : ثلاث تتويجات بارزة ومساهمة كبرى في موارد الدولة](https://www.alchourouk.com/article/%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D9%88%D9%86%D8%B3-%D8%AB%D9%84%D8%A7%D8%AB-%D8%AA%D8%AA%D9%88%D9%8A%D8%AC%D8%A7%D8%AA-%D8%A8%D8%A7%D8%B1%D8%B2%D8%A9-%D9%88%D9%85%D8%B3%D8%A7%D9%87%D9%85%D8%A9-%D9%83%D8%A8%D8%B1%D9%89-%D9%81%D9%8A-%D9%85%D9%88%D8%A7%D8%B1%D8%AF-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9)** — Al Chourouk, 30 December 2026
+
+TND 49.7m dividend for 2025, 46.1% of the state-enterprise total in the 2027 finance bill annex.
 
 </div>
 
