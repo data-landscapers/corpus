@@ -1,11 +1,11 @@
 ---
 title: Mozambique — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+compiled: 2026-12-31
+period: 2026-11-01 to 2026-12-31
 place: MOZ
-ledger_rows: 96
+ledger_rows: 99
 not_held: 13
-record: 295d466febd6
+record: b9a7f0b130a8
 ---
 
 # News, Nov – Dec 2026
@@ -1282,6 +1282,20 @@ Mozambique's president said on 21 December 2026 that the electronic visa platfor
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Driving Schools Portal (INATRO)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[INATRO regista restrições na habilitação de novos condutores](https://www.jornalnoticias.co.mz/destaque/inatro-regista-restricoes-na-habilitacao-de-novos-condutores/)** — Jornal Noticias, 30 December 2026
+
+Platform migration disrupts learner registration, learner licences, exam booking and results.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -1342,6 +1356,8 @@ Mozambique's meteorological institute and partners launched a WhatsApp forecasti
 <a href="#ai">AI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-industry">ICT Industry</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
 
 ### AI
@@ -1427,6 +1443,36 @@ Ten African states are founding members of the World Artificial Intelligence Coo
 **[Mozambique: New postal security regulation takes effect in February — here’s what to expect](https://clubofmozambique.com/news/mozambique-new-postal-security-regulation-takes-effect-in-february-heres-what-to-expect/)** — Club of Mozambique, 18 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+### Innovation ecosystem
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Abraço Digital incubation programme (ATDI)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Centros de Inovação](https://startups.mocambique.app/ecossistema/centros?tipo=incubadora)** — Moz Startup Hub, 1 November 2026
+
+Directory of 22 Mozambican incubators, 13 marked active, as at November 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Incubators listed in a national start-up directory</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Centros de Inovação](https://startups.mocambique.app/ecossistema/centros?tipo=incubadora)** — Moz Startup Hub, 1 November 2026
+
+Summarised under [Innovation ecosystem](#innovation-ecosystem).
 
 </div>
 
