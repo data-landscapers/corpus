@@ -1,0 +1,367 @@
+#!/usr/bin/env python3
+"""system-pieces.py — read held records for pieces of public sector systems (documentation/sector-systems.md → *Pieces*).
+
+Run from `scripts/.workroot/`.
+
+    python scripts/system-pieces.py --nightly               # take last night's answers, send tonight's records
+    python scripts/system-pieces.py --offers                # what a session could confirm
+    python scripts/system-pieces.py                         # records unread, by batch and in all
+    python scripts/system-pieces.py --packet [--sample N] [--size 50] [--name NAME]
+                                                            # prep/system-pieces/{NAME}/packet-NN.md
+    python scripts/system-pieces.py --haiku NAME [--sample N]   # the unread records to Haiku, one a request; again, to read the answers
+    python scripts/system-pieces.py --check NAME            # test pieces-NN.json against the records
+    python scripts/system-pieces.py --take NAME             # add checked pieces to the holding file, mark read
+    python scripts/system-pieces.py --join [--dry-run]      # retry every held piece against the rows
+
+A **piece** is one system named in one record: name, country and whatever else that record says of it,
+with the words that say so. The words stay in `prep/system-pieces/`: this repository is public. It joins a row when its country and one of its names match the row's
+`system_name`, `other_names`, or an alias in `lookups/system-aliases.csv`. A joined piece fills only
+cells that are blank; where it disagrees with a filled cell the disagreement is recorded and the cell
+stands. The holding file keeps every piece, joined or not, so each filled cell has its own source:
+`outputs/datasets/sector-systems/pieces.csv`, `system_id` blank until it joins, `filled` naming the cells.
+
+**A piece Haiku read fills nothing** (R202): what it could fill is named in `offered`. A session that has
+read the record changes its `reader` from `haiku` to `confirmed`, and the next `--join` fills the row, or
+to `refused`, and the offer is dropped.
+
+A record is a candidate if it carries `dpi.mis` and its title or summary is about health, the one sector
+being collected (R204). It is read once: `considered.txt` holds what has been read.
+"""
+import argparse, collections, csv, datetime, json, os, pathlib, random, re, sys
+
+HERE = pathlib.Path(os.path.dirname(os.path.abspath(__file__)))   # not resolve(): the junction must stand
+sys.path.insert(0, str(HERE))
+import datasets_lib as dl  # noqa: E402
+import haiku_lib as hl  # noqa: E402
+
+sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+NAME = "sector-systems"
+BASE = dl.DATASETS / NAME
+HELD = BASE / "pieces.csv"
+SEEN = BASE / "considered.txt"
+ALIASES = dl.ROOT / "lookups" / "system-aliases.csv"
+WORK = dl.ROOT / "prep" / "system-pieces"
+BRIEF = dl.ROOT / "lookups" / "system-pieces-brief.md"
+FACTS = ["system_type", "status", "sites_connected", "sites_date", "product", "owner", "manager", "supplier",
+         "implementer", "funder", "start_year"]
+HEAD = ["slug", "published", "country", "system_name", "other_names"] + FACTS + ["reader", "system_id", "filled", "offered", "differs"]
+HEALTH = re.compile(r"health|hospital|clinic|patient|dhis|openmrs|\bhmis|santé|sanitaire|saúde|sanitári|medical|medicin|"
+                    r"médic|pharma|vaccin|disease|maladie|\bhiv|\be[mh]r\b|e-?health|esanté|صح", re.I)
+NEAR = re.compile(r"\b(systems?|système|sistema|platforms?|plateforme|plataforma|software|logiciel|DHIS ?2?|OpenMRS|"
+                  r"e?LMIS|HMIS|EMR|EHR|registry|registre|dashboard|portal|digiti[sz]ed|module|interoperab\w+|نظام|منصة)\b")
+WHOLE, WINDOW = 9000, 450
+
+
+def norm(s):
+    return re.sub(r"[^a-z0-9؀-ۿ]+", "", str(s).lower())
+
+
+def flat(s):
+    return re.sub(r"[\s*_>|\\]+", " ", s.replace("’", "'").replace("‘", "'").replace("“", '"').replace("”", '"')).lower()
+
+
+def records():
+    import vault_lib
+    out = {}
+    for r in vault_lib.load_index(quiet=True):
+        d, fm = r.get("d") or {}, r.get("fm") or {}
+        if d.get("kind") != "source" or d.get("folder") != "raw" or "dpi.mis" not in str(fm.get("topics") or ""):
+            continue
+        if str(fm.get("origin_status") or "").strip().lower() == "hold":
+            continue
+        if HEALTH.search(f"{fm.get('title', '')} {fm.get('hub_line') or ''} {fm.get('catalogue_hero') or ''}"):
+            out[d.get("slug") or pathlib.Path(r["path"]).stem] = (r["path"], fm)
+    return out
+
+
+def body(path):
+    t = open(path, encoding="utf-8", errors="replace").read()
+    return t.split("\n---", 1)[1].lstrip("-\n") if t.startswith("---") and "\n---" in t else t
+
+
+def cut(t):
+    """The record whole, or the passages round each word that can name a system, up to WHOLE characters."""
+    if len(t) <= WHOLE:
+        return t.strip()
+    spans = []
+    for m in NEAR.finditer(t):
+        a, b = max(0, m.start() - WINDOW), min(len(t), m.end() + WINDOW)
+        if spans and a <= spans[-1][1]:
+            spans[-1][1] = b
+        else:
+            spans.append([a, b])
+    # the densest passages first, then back in page order
+    spans.sort(key=lambda s: -len(NEAR.findall(t[s[0]:s[1]])) / (s[1] - s[0]))
+    keep, n = [], 0
+    for a, b in spans:
+        b = min(b, a + 2500)
+        if n + b - a > WHOLE:
+            break
+        keep.append((a, b))
+        n += b - a
+    return "\n[…]\n".join(t[a:b].strip() for a, b in sorted(keep)) or t[:WHOLE]
+
+
+def seen():
+    return set(SEEN.read_text(encoding="utf-8").splitlines()) if SEEN.exists() else set()
+
+
+def rows_of(p):
+    if not p.exists():
+        return []
+    with open(p, encoding="utf-8-sig", newline="") as f:
+        return list(csv.DictReader(f))
+
+
+def packet(a):
+    have = seen()
+    todo = {s: r for s, r in sorted(records().items()) if s not in have}
+    slugs = list(todo)
+    if a.sample:
+        slugs = sorted(random.Random(236).sample(slugs, min(a.sample, len(slugs))))
+    out = WORK / a.name
+    out.mkdir(parents=True, exist_ok=True)
+    total = 0
+    for i in range(0, len(slugs), a.size):
+        part = []
+        for s in slugs[i:i + a.size]:
+            path, fm = todo[s]
+            part.append(f"\n\n===== {s}\n{fm.get('title', '')} | {fm.get('publisher', '')} | {fm.get('published', '')} | "
+                        f"{fm.get('places', '')}\n\n{re.sub(chr(10) + '{2,}', chr(10), cut(body(path)))}")
+        text = "".join(part)
+        total += len(text)
+        (out / f"packet-{i // a.size + 1:02d}.md").write_text(text.strip() + "\n", encoding="utf-8")
+    (out / "slugs.txt").write_text("\n".join(slugs) + "\n", encoding="utf-8")
+    print(f"{out.relative_to(dl.ROOT)}: {len(slugs)} record(s), {total:,} characters, about {total // 4:,} tokens")
+
+
+def haiku(a):
+    """Send the set, or read its answers into pieces-01.json. Haiku extracts; --check tests every quote (R202)."""
+    out = WORK / a.haiku
+    if (hl.WORK / a.haiku / "batches.txt").exists():
+        slugs = (out / "slugs.txt").read_text(encoding="utf-8").splitlines()
+        ans = hl.collect(a.haiku, wait=True)
+        ps = [dict(p, slug=slugs[int(i[1:])]) for i, v in ans.items() for p in v["pieces"]]
+        (out / "pieces-01.json").write_text(json.dumps(ps, ensure_ascii=False, indent=1), encoding="utf-8")
+        short = [s for n, s in enumerate(slugs) if f"r{n}" not in ans]
+        print(f"{len(ps)} piece(s) from {len(ans)} record(s); {len(short)} record(s) unanswered")
+        if short:                                    # an unanswered record was not read
+            (out / "slugs.txt").write_text("\n".join(s for s in slugs if s not in short) + "\n", encoding="utf-8")
+        return
+    recs = records()
+    if (out / "slugs.txt").exists():
+        slugs = (out / "slugs.txt").read_text(encoding="utf-8").splitlines()
+    else:
+        slugs = sorted(set(recs) - seen())
+        if a.sample:
+            slugs = sorted(random.Random(236).sample(slugs, min(a.sample, len(slugs))))
+        out.mkdir(parents=True, exist_ok=True)
+        (out / "slugs.txt").write_text("\n".join(slugs) + "\n", encoding="utf-8")
+    text = {"type": "string"}
+    piece = {"type": "object", "additionalProperties": False, "required": ["system_name", "country", "quote"],
+             "properties": {k: text for k in ["system_name", "country", "other_names"] + FACTS + ["quote"]}}
+    schema = {"type": "object", "additionalProperties": False, "required": ["pieces"],
+              "properties": {"pieces": {"type": "array", "items": piece}}}
+    brief = BRIEF.read_text(encoding="utf-8")
+
+    def made():
+        for n, s in enumerate(slugs):
+            path, fm = recs[s]
+            yield hl.request(f"r{n}", brief, f"{fm.get('title', '')} | {fm.get('publisher', '')} | {fm.get('published', '')} | "
+                             f"{fm.get('places', '')}\n\n{cut(body(path))}", schema, effort="medium", max_tokens=12000)
+    hl.write(a.haiku, made())
+    hl.submit(a.haiku)
+
+
+def load(name):
+    out = []
+    for p in sorted((WORK / name).glob("pieces-*.json")):
+        out += json.loads(p.read_text(encoding="utf-8"))
+    return out
+
+
+def checked(name):
+    """The pieces that pass, and a line for each that does not."""
+    recs, slugs = records(), set((WORK / name / "slugs.txt").read_text(encoding="utf-8").splitlines())
+    with open(dl.ROOT / "lookups" / "countries.csv", encoding="utf-8-sig") as f:
+        isos = {r["iso-3"] for r in csv.DictReader(f)}
+    types = {r["system_type"] for r in rows_of(dl.ROOT / "lookups" / "system-types.csv")}
+    status = {v.strip() for m in dl.metadata(NAME) if m["column"] == "status" for v in m["values"].split(";")}
+    good, bad, bodies = [], [], {}
+    for p in load(name):
+        s, who = p.get("slug", ""), f"{p.get('slug')} | {p.get('system_name')}"
+        p = {k: str(p.get(k) or "").strip() for k in HEAD + ["quote"]}
+        p["system_type"] = "|".join(x for x in p["system_type"].split("|") if x in types)
+        p["reader"] = "haiku" if (hl.WORK / name / "batches.txt").exists() else "sonnet"
+        why = ("record not in this batch" if s not in slugs else "unknown field value" if p["status"] and p["status"] not in status
+               else "country" if p["country"] not in isos or p["country"][0] == "X"
+               else "no name or quote" if not p["system_name"] or len(p["quote"]) < 15
+               else "sites not a number" if p["sites_connected"] and not p["sites_connected"].isdigit() else "")
+        if not why:
+            if s not in bodies:
+                bodies[s] = flat(body(recs[s][0]))
+            if any(flat(q).strip(" .") not in bodies[s] for q in p["quote"].split("[…]") if q.strip()):
+                why = "quote not in the record"
+            elif not any(norm(n) and norm(n) in norm(bodies[s]) for n in [p["system_name"]] + p["other_names"].split("|")):
+                why = "name not in the record"
+        if why:
+            bad.append(f"{why}: {who}")
+        else:
+            p["published"] = str(recs[s][1].get("published") or "")
+            good.append(p)
+    return good, bad
+
+
+def matcher(rows):
+    key = collections.defaultdict(set)
+    for r in rows:
+        for n in [r["system_name"]] + r["other_names"].split("|"):
+            if norm(n):
+                key[r["country"], norm(n)].add(r["system_id"])
+    for x in rows_of(ALIASES):
+        key[x["country"], norm(x["alias"])] |= key.get((x["country"], norm(x["name"])), set())
+    return key
+
+
+def join(held, dry):
+    rows = dl.read(NAME)
+    by, key = {r["system_id"]: r for r in rows}, matcher(rows)
+    joined, fills = 0, collections.defaultdict(list)
+    for p in sorted(held, key=lambda p: p["published"], reverse=True):      # the newest record fills a blank first
+        if p["reader"] == "refused":
+            p["offered"] = ""
+        if p["system_id"] and p["reader"] == "haiku":      # an offer lapses once the cell is filled
+            p["offered"] = "|".join(c for c in p["offered"].split("|") if c and not by[p["system_id"]][c])
+        if p["system_id"] and not (p["offered"] and p["reader"] != "haiku"):
+            continue
+        ids = set()
+        for n in [p["system_name"]] + p["other_names"].split("|"):
+            ids |= key.get((p["country"], norm(n)), set())
+        if len(ids) != 1:      # none, or a name two rows share
+            continue
+        r = by[ids.pop()]
+        p["system_id"] = r["system_id"]
+        joined += 1
+        filled, offered, differs = [], [], []
+        for c in FACTS:
+            if not p[c] or c == "sites_date":
+                continue
+            if not r[c] and p["reader"] == "haiku":
+                offered.append(c)
+            elif not r[c]:
+                r[c] = p[c]
+                filled.append(c)
+                if c == "sites_connected":
+                    r["sites_date"] = p["sites_date"] or p["published"]
+            elif norm(p[c]) not in norm(r[c]) and norm(r[c]) not in norm(p[c]):
+                differs.append(f"{c}: {p[c]}")
+        p["filled"], p["offered"], p["differs"] = "|".join(filled), "|".join(offered), "|".join(differs)
+        if filled:
+            fills[r["system_id"]].append((p, filled))
+    print(f"{joined} piece(s) joined, {sum(len(f) for v in fills.values() for _, f in v)} cell(s) filled in "
+          f"{len(fills)} row(s), {sum(bool(p['offered']) for p in held)} piece(s) with an offer to confirm; {sum(not p['system_id'] for p in held)} held without a row")
+    if dry:
+        return
+    urls = {s: str(fm.get("url") or "") for s, (_, fm) in records().items()} if fills else {}
+    for i, ps in fills.items():
+        r = by[i]
+        for p, _ in ps:
+            r["source_urls"] = "|".join(dict.fromkeys([x for x in r["source_urls"].split("|") if x] + [urls.get(p["slug"], "")])).strip("|")
+            r["raw_slugs"] = "|".join(dict.fromkeys([x for x in r["raw_slugs"].split("|") if x] + [p["slug"]]))
+        words = ", ".join(dict.fromkeys(c for _, f in ps for c in f))
+        dl.log(NAME, i, "modify", f"filled from pieces: {words}", " | ".join(urls.get(p["slug"], "") for p, _ in ps),
+               summary=f"{r['system_name']}: {words.replace('_', ' ')} added.")
+    if fills:
+        dl.write(NAME, rows)
+    with open(HELD, "w", encoding="utf-8", newline="") as f:
+        w = csv.DictWriter(f, HEAD, lineterminator="\n", extrasaction="ignore")
+        w.writeheader()
+        w.writerows(sorted(held, key=lambda p: (p["country"], norm(p["system_name"]), p["slug"])))
+
+
+def take(name, good, dry=False):
+    """Add the checked pieces to the holding file, retry every held piece, and mark the set's records read."""
+    held = rows_of(HELD)
+    have = {(p["slug"], p["country"], norm(p["system_name"])) for p in held}
+    held += [p for p in good if (p["slug"], p["country"], norm(p["system_name"])) not in have]
+    join(held, dry)
+    if not dry:
+        read = (WORK / name / "slugs.txt").read_text(encoding="utf-8").splitlines()
+        have = seen()
+        with open(SEEN, "a", encoding="utf-8", newline="\n") as f:
+            f.writelines(s + "\n" for s in read if s not in have)
+
+
+def nightly(a):
+    """One night behind by design: a batch can take hours, and no stage waits for it."""
+    waiting = False
+    for p in sorted(WORK.glob("nightly-*/slugs.txt")):
+        slugs = set(p.read_text(encoding="utf-8").splitlines())
+        if not slugs - seen():
+            continue
+        name = p.parent.name
+        if (hl.WORK / name / "batches.txt").exists() and hl.ended(name):
+            a.haiku = name
+            haiku(a)
+            good, bad = checked(name)
+            print(f"{name}: {len(good)} piece(s) pass, {len(bad)} do not")
+            take(name, good)
+        else:
+            waiting = True
+            print(f"{name}: not answered yet")
+    a.haiku = f"nightly-{datetime.date.today().isoformat()}"
+    if waiting or (WORK / a.haiku).exists():
+        return
+    if set(records()) - seen():
+        haiku(a)
+    else:
+        print("no unread record")
+
+
+def offers():
+    rows = {r["system_id"]: r for r in dl.read(NAME)}
+    for p in rows_of(HELD):
+        if p["offered"] and p["reader"] == "haiku":
+            print(f"{p['system_id']} {rows[p['system_id']]['system_name']}: "
+                  + "; ".join(f"{c} = {p[c]}" for c in p["offered"].split("|")) + f"  [{p['slug']}]")
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--packet", action="store_true")
+    ap.add_argument("--sample", type=int)
+    ap.add_argument("--size", type=int, default=50)
+    ap.add_argument("--name", default=datetime.date.today().isoformat())
+    ap.add_argument("--haiku")
+    ap.add_argument("--check")
+    ap.add_argument("--take")
+    ap.add_argument("--join", action="store_true")
+    ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--nightly", action="store_true")
+    ap.add_argument("--offers", action="store_true")
+    a = ap.parse_args()
+    if a.nightly:
+        nightly(a)
+    elif a.offers:
+        offers()
+    elif a.packet:
+        packet(a)
+    elif a.haiku:
+        haiku(a)
+    elif a.check or a.take:
+        good, bad = checked(a.check or a.take)
+        print("\n".join(bad[:40]))
+        print(f"{len(good)} piece(s) pass, {len(bad)} do not")
+        if a.take:
+            take(a.take, good, a.dry_run)
+    elif a.join:
+        join(rows_of(HELD), a.dry_run)
+    else:
+        recs, have = records(), seen()
+        held = rows_of(HELD)
+        print(f"{len(recs)} health record(s), {sum(s not in have for s in recs)} unread; {len(held)} piece(s), "
+              f"{sum(not p['system_id'] for p in held)} without a row")
+
+
+if __name__ == "__main__":
+    main()

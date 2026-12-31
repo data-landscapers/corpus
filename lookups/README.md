@@ -46,6 +46,8 @@ One line a file, read by `scripts/inventory.py` as the file's purpose (R168). A 
 - `source-kinds.csv`: the source kinds, with labels and definitions.
 - `system-products.csv`: software products used by sector systems in more than one country, with developer, country and licence.
 - `system-types.csv`: the types of sector management information system, by sector.
+- `system-aliases.csv`: other names of a sector system, by country, for `scripts/system-pieces.py`.
+- `system-pieces-brief.md`: the brief Haiku reads a record under.
 - `taxonomy.csv`: the chapters and topics, in order, with their labels.
 - `whos-who-deny.csv`: words that mark a sentence as unfit for a Who's Who position.
 - `whos-who-gov-stems.csv`: slug stems that mark an organisation as government.

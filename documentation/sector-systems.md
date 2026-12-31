@@ -3,7 +3,7 @@ type: design-note
 reader: cc
 title: sector-systems.md — the sector management information systems dataset
 last_reviewed: 2026-12-31
-status: design; three countries collected (Ghana, Kenya, Zambia), not published
+status: three countries collected (Ghana, Kenya, Zambia), 51 seeded with pieces, not published
 ---
 
 # Sector systems
@@ -57,3 +57,27 @@ A lookup, not a dataset: a product joins it when a second country uses it, is co
 5. Never infer the owner from the user, nor the supplier from the product's developer.
 6. Keep `prep/sector-systems/{ISO3}-checklist.md`: each of the 12 types, what was searched, what was found or not.
 7. `scripts/dataset-systems-quotes.py {ISO3}` tests every quote in the evidence file against its source. A second reader opens the pages it cannot, and settles whether the words support the claim, before `--apply`.
+
+## Pieces
+
+A **piece** is one system named in one held record, with whatever else that record says of it. `scripts/system-pieces.py` finds them, tests each quote against the record, and joins a piece to a row by country and name; `lookups/system-aliases.csv` adds names a row does not carry. A joined piece fills only blank cells. All pieces stay in `outputs/datasets/sector-systems/pieces.csv`, so each filled cell keeps its own source. The quotes stay in `prep/`, since this repository is public.
+
+**Haiku reads, a session confirms.** What a Haiku piece could fill waits in `offered` until a session has opened the record and set `reader` to `confirmed` or `refused`.
+
+**The pilot and the backlog, 31 December 2026** *(R236)*. The candidates are the 1,836 `dpi.mis` records whose title or summary is about health; the class holds 5,265, the rest other sectors.
+
+| | Records | Pieces kept | Cost |
+|---|---|---|---|
+| Sonnet, a random 300 | 300 | 301 | about 1M session tokens |
+| Haiku, the same 300, blind | 300 | 316 | $0.11 |
+| Haiku, all the others | 1,536 | 1,543 | $0.55 |
+
+Haiku found 84% of Sonnet's pieces and 71 that Sonnet had not; some of those are not health systems. That is good enough to extract, not to fill.
+
+- **The three collected countries gained five cells**: searching had already found nearly everything. Of 17 first offers, 10 were refused and 4 confirmed: a strategy's start year read as the system's, "the Agency" as a manager.
+- **The other 51 countries have 1,729 pieces**, from Burundi's 70 to Seychelles' 3. They are where collection starts: read a country's pieces before searching.
+- A name two rows share joins neither. A generic name, "HMIS", is left unjoined.
+
+## A new row from pieces
+
+Pieces do not make a row by themselves. Whoever collects the country groups its pieces by system, reads the records, and writes the row under the rules above. **A partial row is allowed**: name, country, type, status and one source, the rest blank.

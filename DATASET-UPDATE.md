@@ -47,4 +47,15 @@ Commit the master, `considered.txt` and the log.
 
 ## Digital trade protocol
 
-`documentation/digital-trade-tracker.md` holds the rules; every night, last. The same steps with `scripts/digital-trade-scan.py` and `prep/digital-trade-scan/`. The 54 rows are fixed, so a decision is an update (keyed by `country`) or nothing. **A report that a country has "ratified" is not a deposit**: open it, and set the step it shows.
+`documentation/digital-trade-tracker.md` holds the rules; every night, after Internet shutdowns. The same steps with `scripts/digital-trade-scan.py` and `prep/digital-trade-scan/`. The 54 rows are fixed, so a decision is an update (keyed by `country`) or nothing. **A report that a country has "ratified" is not a deposit**: open it, and set the step it shows.
+
+## Sector systems
+
+`documentation/sector-systems.md` → *Pieces* holds the rules; every night, after Digital trade protocol. From `scripts/.workroot/`:
+
+```bash
+python scripts/system-pieces.py --nightly   # takes last night's answers, sends tonight's records to Haiku; never waits
+python scripts/system-pieces.py --offers    # cells a session could fill
+```
+
+For each offer, open the record and set `reader` in `pieces.csv` to `confirmed` or `refused`; then `--join`. Commit the folder and the log. The dataset is not published, so nothing renders.
