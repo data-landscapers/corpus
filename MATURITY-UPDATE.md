@@ -84,12 +84,12 @@ python scripts/study-update.py next           # any other cycle
 
 **Exit 0 names tonight's indicator, exit 1 none.** It runs in `CYCLE.md` after the unit review, skipped with it. Work steps 1 to 10.
 
-**Measure each one** *(Bill, 2026-10-17)*. Before step 1 run `python scripts/log-line.py --start rebuild` and `python scripts/study-tokens.py --total`, and keep the figure; step 10 takes the difference.
+**Measure each one** *(Bill, 2026-10-17)*: before step 1 run `python scripts/log-line.py --start rebuild` and `python scripts/study-tokens.py --total`, and keep the figure; step 10 takes the difference.
 
 ### Reassess
 
 0. **Adopt any `redesign.md` first** *(Bill, 2026-11-07)*: every cell `--kind ladder`.
-1. **Read the indicator whole**: the study file's ladder and its rules, then every country's rows for this sub-indicator in `evidence.csv`, its cell in `stage.json` and its row of `assessment.csv`. Read the 54 cells as a table before judging one.
+1. **Read the indicator whole**: the study file's ladder and its rules, then every country's rows for this sub-indicator in `evidence.csv`, its cell in `stage.json` and its row of `assessment.csv`. Read the 54 as a table first.
 2. **Ask of each cell whether the ladder, applied as to its neighbours, still puts it there**: the same evidence staged two ways in two countries, `stage_sources` that no longer support the rung, a cap or flag whose 36 or 12 months have run out.
 3. **Age does not expire a stage, and it can lower one** *(Bill)*. A cell is not moved because a window has closed. But where the only evidence for a rung is old enough that it no longer shows the country is there now, the reassessment may lower the stage, as a judgement, and says so in the note. The short summary of any cell resting on a fact older than three years prints its year.
 4. **Restage what fails** under the stager brief, and **log every cell reassessed, moved or not**, with `--kind review`. A cell read and left alone is not logged; the indicator's `done` covers it.
@@ -110,7 +110,7 @@ python scripts/study-update.py next           # any other cycle
 
     ```bash
     python scripts/study-update.py done {id} {key} --minutes <n> --tokens <M> --staged <n>
-    python scripts/search-yield.py --write   # which earlier searches moved a cell
+    python scripts/search-yield.py --write
     python scripts/log-line.py rebuild "{id} {key}: <n> cells reassessed, <n> moved; <n> searched, <n> staged; <M>M tokens — ok"
     ```
 
