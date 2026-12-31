@@ -30,7 +30,7 @@ Anything else is typed by what it does: a yearly count is `Annual education cens
 - **Two counts a year of enrolment alone are a census.** So is a termly return of enrolment alone; `update_frequency` records the difference.
 - **An EMIS that also carries the census** takes both types, EMIS first.
 - **In doubt, census.** Where a running system is called an EMIS and no source shows how often it is updated, it is `Annual education census` if it produces the yearbook, with `confidence` Low and the gap stated in `comments`. If it produces no yearbook and holds named pupils, it is `Learner and school records`.
-- **A planned system** is typed by what its contract or project paper says it will hold and how often. The census it is to replace keeps its own row.
+- **A planned system** is typed by what its contract or project paper says it will hold and how often. Where no source says, a planned system called an EMIS keeps that type at `confidence` Low, with the gap in `comments`: planned systems are in no country count. The census it is to replace keeps its own row.
 
 ### The test against evidence held
 
