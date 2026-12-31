@@ -18,7 +18,7 @@ UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"}
 
 def words(s):
     s = unicodedata.normalize("NFKD", html.unescape(s))
-    return " ".join(re.findall(r"[a-z0-9]+", "".join(c for c in s if not unicodedata.combining(c)).lower()))
+    return " ".join(re.findall(r"[^\W_]+", "".join(c for c in s if not unicodedata.combining(c)).lower()))
 
 
 def norm(u):

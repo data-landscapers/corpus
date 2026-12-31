@@ -16,6 +16,7 @@ only; nothing of OSINT's beyond the mirror freshness lint already reads.
 - **osint-new-queue**    items in `C:/OSINT/osint-new-queue/`, awaiting OSINT's ingest.
 - **budget**       follow-ups in `corpus-logs/budget-followups.md`; most wait on a document or a ruling.
 - **held-facts**   `held:` lines across `maturity/*/refused.csv`, facts that would move a stage.
+- **stage-5**      studies still to adopt the stage 5 standard (R210), `lookups/maturity-stage-5.csv`.
 - **dead-links** catalogue links `link-check.py` has confirmed dead and not yet sent to OSINT.
                    The cycle's step 1b sends them.
 - **commits**      uncommitted paths, Corpus, share and `C:/OSINT`. A job commits what it changed. The share's
@@ -212,6 +213,11 @@ def dead_links() -> int:
     return int(m.group(1)) if m else 0
 
 
+def stage_5() -> int:
+    with open(os.path.join(ROOT, "lookups", "maturity-stage-5.csv"), encoding="utf-8", newline="") as f:
+        return len({r["study"] for r in csv.DictReader(f) if not r["adopted"]})
+
+
 def tally() -> str:
     counts = [
         ("bill-notes", messages()),
@@ -221,6 +227,7 @@ def tally() -> str:
         ("osint-new-queue", entries("osint-new-queue")),
         ("budget", len(FOLLOWUP.findall(read(os.path.join(ROOT, "corpus-logs", "budget-followups.md"))))),
         ("held-facts", held_facts()),
+        ("stage-5", stage_5()),
         ("dead-links", dead_links()),
         ("commits", git_count(ROOT, "status", "--porcelain") + git_count(SHARE, "status", "--porcelain")
                     + git_count(HANDOVER, "status", "--porcelain", "--", ".", ":!osint-new-queue")),
