@@ -1,0 +1,4 @@
+register,url,read,country_codes,note
+DHIS2 country list (UNESCO Digital Innovation Hub),https://www.unesco.org/en/unesco-digital-innovation-hub/dhis2,2026-12-31,AGO|BDI|BEN|BFA|BWA|CIV|CMR|COD|COM|CPV|DJI|DZA|ERI|ETH|GAB|GHA|GIN|GMB|GNB|KEN|LBR|LBY|LSO|MAR|MDG|MLI|MOZ|MRT|MUS|MWI|NAM|NER|NGA|RWA|SDN|SEN|SLE|SOM|SSD|STP|TCD|TGO|TZA|UGA|ZAF|ZMB|ZWE,Says where DHIS2 is used; no system name; status or sector
+OpenMRS around the world,https://openmrs.org/around-the-world/,2026-12-31,BDI|BWA|CIV|CMR|COD|COG|EGY|ETH|GAB|GHA|GIN|GMB|KEN|LBR|LBY|LSO|MDG|MLI|MOZ|MUS|MWI|NAM|NGA|RWA|SDN|SEN|SLE|SSD|SWZ|TUN|TZA|UGA|ZAF|ZMB|ZWE,At least one implementation of any size recorded or reported
+OpenMRS 3 production sites,https://openmrs.atlassian.net/wiki/spaces/docs/pages/282624121/OpenMRS+Around+the+World,2026-12-31,BFA|CMR|COD|ETH|KEN|MLI|MOZ|NAM|NGA|RWA|SLE|SSD|TCD|UGA,Names KenyaEMR 3.x; UgandaEMR+; Ethiohri; P-Tracker; most of the rest are ICRC clinics

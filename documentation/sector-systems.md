@@ -78,6 +78,12 @@ Haiku found 84% of Sonnet's pieces and 71 that Sonnet had not; some of those are
 - **The other 51 countries have 1,729 pieces**, from Burundi's 70 to Seychelles' 3. They are where collection starts: read a country's pieces before searching.
 - A name two rows share joins neither. A generic name, "HMIS", is left unjoined.
 
+## Registers and cost
+
+*(R232, 31 December 2026.)* `lookups/system-registers.csv` holds what the public registers say, by country. **They add little.** DHIS2's list names 47 of the 54 and OpenMRS's 35, without saying which system or sector. OpenMRS's list of version 3 sites names four national systems. GovTech asks for the names of finance, tax, payroll, customs and procurement systems, none in health: it is the seed for those sectors. DPI Map covers identity, payments and data exchange only. OpenMRS's Atlas needs a login, and WHO's Digital Health Atlas did not answer.
+
+**Three countries cost US$9.70 at list price, US$3.20 each**: about US$1.75 for the collector, US$0.60 for the second reader and the rest for the session that ran them. The other 51 would cost about US$165, some 8 points of a week's allowance.
+
 ## A new row from pieces
 
 Pieces do not make a row by themselves. Whoever collects the country groups its pieces by system, reads the records, and writes the row under the rules above. **A partial row is allowed**: name, country, type, status and one source, the rest blank.

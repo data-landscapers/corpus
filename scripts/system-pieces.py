@@ -5,6 +5,7 @@ Run from `scripts/.workroot/`.
 
     python scripts/system-pieces.py --nightly               # take last night's answers, send tonight's records
     python scripts/system-pieces.py --offers                # what a session could confirm
+    python scripts/system-pieces.py --country ISO3 ...      # prep/sector-systems/ISO3-pieces.md, what a collector starts from
     python scripts/system-pieces.py                         # records unread, by batch and in all
     python scripts/system-pieces.py --packet [--sample N] [--size 50] [--name NAME]
                                                             # prep/system-pieces/{NAME}/packet-NN.md
@@ -40,6 +41,7 @@ BASE = dl.DATASETS / NAME
 HELD = BASE / "pieces.csv"
 SEEN = BASE / "considered.txt"
 ALIASES = dl.ROOT / "lookups" / "system-aliases.csv"
+REGISTERS = dl.ROOT / "lookups" / "system-registers.csv"
 WORK = dl.ROOT / "prep" / "system-pieces"
 BRIEF = dl.ROOT / "lookups" / "system-pieces-brief.md"
 FACTS = ["system_type", "status", "sites_connected", "sites_date", "product", "owner", "manager", "supplier",
@@ -326,6 +328,35 @@ def offers():
                   + "; ".join(f"{c} = {p[c]}" for c in p["offered"].split("|")) + f"  [{p['slug']}]")
 
 
+def country(isos):
+    """Every piece of a country, grouped by name, with its words and the record's path; then the registers."""
+    recs, held = records(), rows_of(HELD)
+    words = {}
+    for p in WORK.glob("*/pieces-*.json"):
+        for x in json.loads(p.read_text(encoding="utf-8")):
+            words[x.get("slug"), x.get("country"), norm(x.get("system_name"))] = x.get("quote", "")
+    for iso in isos:
+        groups = collections.defaultdict(list)
+        for p in held:
+            if p["country"] == iso:
+                keys = [norm(n) for n in [p["system_name"]] + p["other_names"].split("|") if norm(n)]
+                groups[next((k for k in keys if k in groups), keys[0])].append(p)
+        out = [f"# {iso}: {sum(map(len, groups.values()))} pieces, {len(groups)} names", ""]
+        for ps in sorted(groups.values(), key=lambda g: -len(g)):
+            out.append(f"## {ps[0]['system_name']}" + (f" ({ps[0]['other_names']})" if ps[0]["other_names"] else ""))
+            for p in sorted(ps, key=lambda p: p["published"], reverse=True):
+                path, fm = recs.get(p["slug"], ("", {}))
+                facts = "; ".join(f"{c}={p[c]}" for c in FACTS if p[c])
+                out += [f"- {p['published']} `{p['slug']}` {fm.get('url', '')}", f"  {p['system_name']}; {facts}",
+                        f"  \"{words.get((p['slug'], iso, norm(p['system_name'])), '')}\"", f"  C:/OSINT/{path}"]
+            out.append("")
+        out.append("## Registers")
+        out += [f"- {r['register']} ({r['url']}): {r['note']}" for r in rows_of(REGISTERS) if iso in r["country_codes"].split("|")]
+        (dl.ROOT / "prep" / "sector-systems" / f"{iso}-pieces.md").write_text("\n".join(out) + "\n", encoding="utf-8")
+        print(iso, len(groups), end="; ")
+    print()
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--packet", action="store_true")
@@ -339,9 +370,12 @@ def main():
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--nightly", action="store_true")
     ap.add_argument("--offers", action="store_true")
+    ap.add_argument("--country", nargs="+")
     a = ap.parse_args()
     if a.nightly:
         nightly(a)
+    elif a.country:
+        country(a.country)
     elif a.offers:
         offers()
     elif a.packet:
