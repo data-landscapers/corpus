@@ -1,11 +1,11 @@
 ---
 title: Egypt — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+compiled: 2026-12-31
+period: 2026-11-01 to 2026-12-31
 place: EGY
-ledger_rows: 206
-not_held: 26
-record: 8705d289bace
+ledger_rows: 245
+not_held: 25
+record: 217dec7a6220
 ---
 
 # News, Nov – Dec 2026
@@ -552,6 +552,14 @@ The Egyptian House ICT committee recommended barring the promotion and sale of G
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[رئيس اتصالات النواب يطالب الحكومة بالإسراع فى إرسال مشروع قانون السلامة الرقمية](https://www.youm7.com/story/2026/12/29/رئيس-اتصالات-النواب-يطالب-الحكومة-بالإسراع-فى-إرسال-مشروع-قانون/7673335)** — Youm7, 29 December 2026
+
+Digital safety bill still not tabled after nine hearings; government had indicated December.
+
+</div>
+
 </div>
 
 ### Data protection
@@ -601,6 +609,34 @@ Amnesty International reported in December 2026 that US firm Kryptos Logic suppl
 **[The Spyware Supply Chain: behind Intellexa's zero-day arsenal](https://securitylab.amnesty.org/latest/2026/12/the-spyware-supply-chain-behind-intellexas-zero-day-arsenal)** — Amnesty International Security Lab, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
 
 Amnesty International's Security Lab reported in December 2026 that the US firm Kryptos Logic supplied hacking exploits to the spyware company Intellexa. It says they were used against targets including the Egyptian activist Ahmed Eltantawy. Kryptos Logic replied that it stopped working with Intellexa after the US Treasury designation of March 2024.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Prosecution referral over lines registered without consent</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ملف الخطوط الوهمية.. رئيس اتصالات النواب يكشف الشركات المتورطة ونتائج التحقيقات](https://www.youm7.com/story/2026/12/29/ملف-الخطوط-الوهمية-رئيس-اتصالات-النواب-يكشف-الشركات-المتورطة-ونتائج/7673325)** — Youm7, 29 December 2026
+
+Committee chair asks regulator to publish results of prosecution referrals over falsely registered SIM lines.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Regulator's letter to Amazon on photographing identity cards</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[رئيس اتصالات النواب: تصوير مندوبي أمازون بطاقات المواطنين مخالفه](https://www.youm7.com/story/2026/12/29/رئيس-اتصالات-النواب-تصوير-مندوبي-أمازون-بطاقات-المواطنين-مخالفه/7673290)** — Youm7, 29 December 2026
+
+Couriers, Amazon's among them, photographing national ID cards breaches Law 151 of 2020, committee chair says.
 
 </div>
 
@@ -739,6 +775,20 @@ Egypt's statistics agency CAPMAS won the post of third vice-chair of the bureau 
 **[Bahrain, Egypt sign two agreements in ICT and Islamic finance, seek to double $315 million bilateral trade](https://economymiddleeast.com/news/bahrain-egypt-sign-two-agreements-in-ict-and-islamic-finance-seek-to-double-315-million-bilateral-trade/)** — Economy Middle East, 28 December 2026
 
 Egypt and Bahrain signed an ICT memorandum covering AI, digital skills and data centres. They also launched Bareedi, a digital mail service from Egypt Post and Beyon Connect.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Egypt's seat on the ITU Council</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الاتصالات المصرية في 2026.. عام التوسع الرقمي واختبار تحويل التكنولوجيا إلى قوة اقتصادية.. نمو 19.3% وصادرات رقمية بـ8.67 مليار دولار.. 12 مليون هاتف محلي و800 ألف متدرب و270 خدمة حكومية](https://www.youm7.com/story/2026/12/31/الاتصالات-المصرية-في-2026-عام-التوسع-الرقمي-واختبار-تحويل-التكنولوجيا/7675328)** — Youm7, 31 December 2026
+
+Ministry figures: ICT grew 19.3% in FY2025/26, digital exports $8.67bn, 270 services, AI governance framework.
 
 </div>
 
@@ -905,6 +955,14 @@ Summarised under [Public debate and participation in policymaking](#public-debat
 **[توصيات عاجلة لاتصالات النواب بشأن 6 GTA: تكثيف الرقابة على محلات بيع البلاي ستيشن](https://www.youm7.com/story/2026/12/29/%D8%AA%D9%88%D8%B5%D9%8A%D8%A7%D8%AA-%D8%B9%D8%A7%D8%AC%D9%84%D8%A9-%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-%D8%A8%D8%B4%D8%A3%D9%86-6-GTA-%D8%AA%D9%83%D8%AB%D9%8A%D9%81-%D8%A7%D9%84%D8%B1%D9%82%D8%A7%D8%A8%D8%A9-%D8%B9%D9%84%D9%89/7673349)** — Youm7, 29 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[تنظيم الاتصالات: دراسة التعامل الفنى مع GTA 6 ولا قرار بحجب اللعبة حاليا](https://www.youm7.com/story/2026/12/30/تنظيم-الاتصالات-دراسة-التعامل-الفنى-مع-GTA-6-ولا-قرار/7673905)** — Youm7, 30 December 2026
+
+Regulator studying technical handling of GTA 6; no blocking decision; disc play needs no internet.
 
 </div>
 
@@ -1255,6 +1313,48 @@ Egypt's telecoms regulator found call-quality problems in 10 areas for WE, nine 
 **[وي وفودافون واتصالات وأورنج.. مقارنة سرعة الإنترنت بين شركات المحمول الأربع](https://www.youm7.com/story/2026/12/27/وي-وفودافون-واتصالات-وأورنج-مقارنة-سرعة-الإنترنت-بين-شركات-المحمول/7670339)** — Youm7, 27 December 2026
 
 All four Egyptian mobile operators raised average download speeds in the third quarter of 2026, the telecoms regulator reported. WE averaged 82 Mbps, Vodafone 70, Etisalat 67 and Orange 52.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">120-day exemption for phones brought by Egyptians living abroad</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[تنظيم الاتصالات: استخدام الشريحة المصرية بالخارج لا ينطبق عليه مهلة الـ120 يوما](https://www.youm7.com/story/2026/12/31/تنظيم-الاتصالات-استخدام-الشريحة-المصرية-بالخارج-لا-ينطبق-عليه-مهلة/7675606)** — Youm7, 31 December 2026
+
+Regulator says roaming on an Egyptian eSIM abroad starts no 120-day phone-duty clock and draws no tax.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Active international submarine cable systems landing in Egypt</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[الاتصالات المصرية في 2026.. عام التوسع الرقمي واختبار تحويل التكنولوجيا إلى قوة اقتصادية.. نمو 19.3% وصادرات رقمية بـ8.67 مليار دولار.. 12 مليون هاتف محلي و800 ألف متدرب و270 خدمة حكومية](https://www.youm7.com/story/2026/12/31/الاتصالات-المصرية-في-2026-عام-التوسع-الرقمي-واختبار-تحويل-التكنولوجيا/7675328)** — Youm7, 31 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Average fixed broadband speed</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[الاتصالات المصرية في 2026.. عام التوسع الرقمي واختبار تحويل التكنولوجيا إلى قوة اقتصادية.. نمو 19.3% وصادرات رقمية بـ8.67 مليار دولار.. 12 مليون هاتف محلي و800 ألف متدرب و270 خدمة حكومية](https://www.youm7.com/story/2026/12/31/الاتصالات-المصرية-في-2026-عام-التوسع-الرقمي-واختبار-تحويل-التكنولوجيا/7675328)** — Youm7, 31 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
@@ -1706,6 +1806,34 @@ Egypt's investment authority and Egypt Post have signed a protocol to move offic
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital trust services, e-signature and e-seal</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[الاتصالات المصرية في 2026.. عام التوسع الرقمي واختبار تحويل التكنولوجيا إلى قوة اقتصادية.. نمو 19.3% وصادرات رقمية بـ8.67 مليار دولار.. 12 مليون هاتف محلي و800 ألف متدرب و270 خدمة حكومية](https://www.youm7.com/story/2026/12/31/الاتصالات-المصرية-في-2026-عام-التوسع-الرقمي-واختبار-تحويل-التكنولوجيا/7675328)** — Youm7, 31 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government digital switch</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[الاتصالات المصرية في 2026.. عام التوسع الرقمي واختبار تحويل التكنولوجيا إلى قوة اقتصادية.. نمو 19.3% وصادرات رقمية بـ8.67 مليار دولار.. 12 مليون هاتف محلي و800 ألف متدرب و270 خدمة حكومية](https://www.youm7.com/story/2026/12/31/الاتصالات-المصرية-في-2026-عام-التوسع-الرقمي-واختبار-تحويل-التكنولوجيا/7675328)** — Youm7, 31 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
 ### Digital Identity and CRVS
 
 <div class="monthly-story" markdown="1">
@@ -1766,6 +1894,52 @@ Egypt's Financial Regulatory Authority approved four companies in December 2026 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Remote biometric verification for telecom services</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[تأكيدا لليوم السابع.. الاتصالات تدرس باقات إنترنت مخفضة للمصريين بالخارج لاستخدام تطبيقات البنوك](https://www.youm7.com/story/2026/12/30/تأكيدا-لليوم-السابع-الاتصالات-تدرس-باقات-إنترنت-مخفضة-للمصريين-بالخارج/7674403)** — Youm7, 30 December 2026
+
+Remote eSIM with biometric digital-ID checks and cheaper data bundles under study for Egyptians abroad.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزارة الاتصالات تتيح للمصريين بالخارج الحصول على شرائح eSIM دون العودة إلى مصر](https://www.youm7.com/story/2026/12/30/وزارة-الاتصالات-تتيح-للمصريين-بالخارج-الحصول-على-شرائح-eSIM-دون/7674411)** — Youm7, 30 December 2026
+
+Names National Bank of Egypt, Banque Misr and CIB as limiting app access from abroad to Egyptian SIMs.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[الأولى في قطاع الاتصالات.. أورنچ تتيح إصدار وتفعيل شرائح eSIM لجميع المصريين بالخارج عبر تطبيق أورنچ سوبر آب Max it](https://www.youm7.com/story/2026/12/31/الأولى-في-قطاع-الاتصالات-أورنچ-تتيح-إصدار-وتفعيل-شرائح-eSIM/7675988)** — Youm7, 31 December 2026
+
+Max it app issues and activates eSIMs for Egyptians abroad with SayShield eKYC; Orange claims a national first.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[الاتصالات المصرية في 2026.. عام التوسع الرقمي واختبار تحويل التكنولوجيا إلى قوة اقتصادية.. نمو 19.3% وصادرات رقمية بـ8.67 مليار دولار.. 12 مليون هاتف محلي و800 ألف متدرب و270 خدمة حكومية](https://www.youm7.com/story/2026/12/31/الاتصالات-المصرية-في-2026-عام-التوسع-الرقمي-واختبار-تحويل-التكنولوجيا/7675328)** — Youm7, 31 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[تنظيم الاتصالات: إتاحة استخدام تطبيقات البنوك للمصريين بالخارج مجاناً](https://www.youm7.com/story/2026/12/31/تنظيم-الاتصالات-إتاحة-استخدام-تطبيقات-البنوك-للمصريين-بالخارج-مجاناً/7675858)** — Youm7, 31 December 2026
+
+Free roaming access to bank apps over eSIMs issued remotely with digital-ID checks, regulator spokesperson says.
+
+</div>
+
+</div>
+
 ### Digital Payments and Fintech
 
 <div class="monthly-story" markdown="1">
@@ -1777,6 +1951,14 @@ Egypt's Financial Regulatory Authority approved four companies in December 2026 
 **[President El-Sisi Meets the Prime Minister and the Minister of Planning and Economic Development](https://www.presidency.eg/en/%D9%82%D8%B3%D9%85-%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D8%B1%D8%A6%D8%A7%D8%B3%D9%8A%D8%A9/news15112026/)** — Presidency of the Arab Republic of Egypt, 15 November 2026
 
 Egypt's planning minister Ahmed Rustom presented President El-Sisi with a plan to introduce and expand electronic payment tools for public services, open to citizens at home and abroad. The plan follows the outcomes of Egypt Forum 2026. The president directed an immediate study and development of digital tools to automate citizen services.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**["سهل" تتيح خدمات تطبيقها للمصريين بالخارج بكفاءة عالية](https://www.youm7.com/story/2026/12/31/سهل-تتيح-خدمات-تطبيقها-للمصريين-بالخارج-بكفاءة-عالية/7675501)** — Youm7, 31 December 2026
+
+Payments app usable from abroad for phone, utility, school and government fees and microfinance instalments.
 
 </div>
 
@@ -1828,6 +2010,20 @@ The central banks of Sudan and Egypt signed a memorandum of understanding in Cai
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Instant Payment Network and InstaPay</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Egypt's financial inclusion reaches 79% as digital payments expand](https://egyptian-gazette.com/egypt/egypts-financial-inclusion-reaches-79-as-digital-payments-expand/)** — Egyptian Gazette, 8 December 2026
+
+Cabinet report: 18.9% of Egyptian adults got government payments into accounts in 2024, on Findex data.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Egypt Post customers' access to InstaPay</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1835,6 +2031,96 @@ The central banks of Sudan and Egypt signed a memorandum of understanding in Cai
 **[«اقتصادية النواب» تناقش ضم عملاء البريد إلى «إنستا باى».. وتمنح مهلة أسبوع للرد النهائي](https://www.youm7.com/story/2026/12/14/«اقتصادية-النواب»-تناقش-ضم-عملاء-البريد-إلى-«إنستا-باى»-وتمنح/7655386)** — Youm7, 14 December 2026
 
 A committee of Egypt's House of Representatives asked why post office customers are excluded from the InstaPay instant payment system. It gave the central bank and Egypt Post a week to answer. An MP put those affected at about 25 million people.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Egyptian-SIM requirement for banking apps used abroad</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وكيل اتصالات النواب تطالب بباقة تجوال مخفضة للمصريين بالخارج لمتابعة التطبيقات البنكية](https://www.youm7.com/story/2026/12/29/وكيل-اتصالات-النواب-تطالب-بباقة-تجوال-مخفضة-للمصريين-بالخارج-لمتابعة/7673631)** — Youm7, 29 December 2026
+
+Banks admit Egyptians abroad to accounts only via an Egyptian SIM; MP seeks cheap roaming bundle.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[حماية حسابات عملاء «مصر» و«الأهلی» من الاحتيال الإلكترونى](https://gate.ahram.org.eg/daily/News/205818/136/1040301/%D9%85%D8%AA%D8%A7%D8%A8%D8%B9%D8%A7%D8%AA/%D8%AD%D9%85%D8%A7%D9%8A%D8%A9-%D8%AD%D8%B3%D8%A7%D8%A8%D8%A7%D8%AA-%D8%B9%D9%85%D9%84%D8%A7%D8%A1-%C2%AB%D9%85%D8%B5%D8%B1%C2%BB-%D9%88%C2%AB%D8%A7%D9%84%D8%A3%D9%87%D9%84%DB%8C%C2%BB-%D9%85%D9%86-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D9%84-%D8%A7%D9%84%D8%A5.aspx)** — Al-Ahram, 30 December 2026
+
+Two state banks tie app use to being in Egypt or on a roaming Egyptian SIM.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[خبير أمن سيبراني: إجراءات البنك الأهلي الجديدة تحمي حسابات ملايين العملاء](https://www.youm7.com/story/2026/12/30/خبير-أمن-سيبراني-إجراءات-البنك-الأهلي-الجديدة-تحمي-حسابات-ملايين/7673534)** — Youm7, 30 December 2026
+
+Adviser backs limiting bank apps to Egyptian SIMs; cites central bank cybersecurity framework of 388 controls.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[وزارة الاتصالات تتيح للمصريين بالخارج الحصول على شرائح eSIM دون العودة إلى مصر](https://www.youm7.com/story/2026/12/30/وزارة-الاتصالات-تتيح-للمصريين-بالخارج-الحصول-على-شرائح-eSIM-دون/7674411)** — Youm7, 30 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Free data for Egyptian banking apps used abroad</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[WE تتيح استخدام تطبيق بنك مصر مجانًا للمصريين بالخارج](https://www.youm7.com/story/2026/12/30/WE-تتيح-استخدام-تطبيق-بنك-مصر-مجانًا-للمصريين-بالخارج/7674892)** — Youm7, 30 December 2026
+
+WE customers abroad use Banque Misr's BM Online app without data charges from 31 December, limited period.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[فودافون تتعاون مع 3 بنوك لإتاحة تطبيقاتها للمصريين فى الخارج دون رسوم تجوال](https://www.youm7.com/story/2026/12/30/فودافون-تتعاون-مع-3-بنوك-لإتاحة-تطبيقاتها-للمصريين-فى-الخارج/7674796)** — Youm7, 30 December 2026
+
+CIB, National Bank of Egypt and Banque Misr apps usable abroad without roaming charges from 31 December.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[الأولى في قطاع الاتصالات.. أورنچ تتيح إصدار وتفعيل شرائح eSIM لجميع المصريين بالخارج عبر تطبيق أورنچ سوبر آب Max it](https://www.youm7.com/story/2026/12/31/الأولى-في-قطاع-الاتصالات-أورنچ-تتيح-إصدار-وتفعيل-شرائح-eSIM/7675988)** — Youm7, 31 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[تنظيم الاتصالات: إتاحة استخدام تطبيقات البنوك للمصريين بالخارج مجاناً](https://www.youm7.com/story/2026/12/31/تنظيم-الاتصالات-إتاحة-استخدام-تطبيقات-البنوك-للمصريين-بالخارج-مجاناً/7675858)** — Youm7, 31 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central bank rules on alternative data in digital credit scoring</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[اقتصادية الشيوخ تناقش مقترح التوسع فى التقييم الائتمانى بالبيانات البديلة](https://www.youm7.com/story/2026/12/31/اقتصادية-الشيوخ-تناقش-مقترح-التوسع-فى-التقييم-الائتمانى-بالبيانات-البديلة/7675319)** — Youm7, 31 December 2026
+
+Senator's proposal to score SMEs on e-invoices, sales and digital transactions; committee to take it up.
 
 </div>
 
@@ -1879,6 +2165,28 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[Cooperation protocol to develop commercial register system and boost digital transformation](https://ictbusiness.org/en/cooperation-protocol-to-develop-commercial-register-system-and-boost-digital/)** — ICT Business, 24 December 2026
 
 Egypt's supply and communications ministries signed a protocol to complete the commercial register system. Its services will go on the Digital Egypt portal. The work includes e-signature, digital identity and links to other government bodies.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[منصة مصر الرقمية تتيح قيد الأفراد بالسجل التجارى](https://www.youm7.com/story/2026/12/31/‎منصة-مصر-الرقمية-تتيح-قيد-الأفراد-بالسجل-التجارى/7675108)** — Youm7, 31 December 2026
+
+Individuals can file on Digital Egypt with biometric identity checks, without visiting the registry authority.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Unified environmental data registry for industrial facilities</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[منال عوض: نقلة نوعية فى رقمنة خدمات البيئة.. ومنظومات ذكية لتسريع الخدمات](https://www.youm7.com/story/2026/12/30/منال-عوض-نقلة-نوعية-فى-رقمنة-خدمات-البيئة-ومنظومات-ذكية/7674193)** — Youm7, 30 December 2026
+
+Ministry's 2026 report lists digital impact assessment, industrial environmental data registry and waste system.
 
 </div>
 
@@ -2048,6 +2356,48 @@ Egypt's labour ministry launched an online Labour Market Information System on 2
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Central air-quality monitoring system</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[منال عوض: نقلة نوعية فى رقمنة خدمات البيئة.. ومنظومات ذكية لتسريع الخدمات](https://www.youm7.com/story/2026/12/30/منال-عوض-نقلة-نوعية-فى-رقمنة-خدمات-البيئة-ومنظومات-ذكية/7674193)** — Youm7, 30 December 2026
+
+Summarised under [Registries](#registries).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National waste information management system (WIMS)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[منال عوض: نقلة نوعية فى رقمنة خدمات البيئة.. ومنظومات ذكية لتسريع الخدمات](https://www.youm7.com/story/2026/12/30/منال-عوض-نقلة-نوعية-فى-رقمنة-خدمات-البيئة-ومنظومات-ذكية/7674193)** — Youm7, 30 December 2026
+
+Summarised under [Registries](#registries).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Real-time water-quality monitoring system</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[منال عوض: نقلة نوعية فى رقمنة خدمات البيئة.. ومنظومات ذكية لتسريع الخدمات](https://www.youm7.com/story/2026/12/30/منال-عوض-نقلة-نوعية-فى-رقمنة-خدمات-البيئة-ومنظومات-ذكية/7674193)** — Youm7, 30 December 2026
+
+Summarised under [Registries](#registries).
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -2128,6 +2478,14 @@ Prime Minister Mostafa Madbouly opened Cairo ICT 2026 on 7 November 2026. ICT Mi
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[الاتصالات المصرية في 2026.. عام التوسع الرقمي واختبار تحويل التكنولوجيا إلى قوة اقتصادية.. نمو 19.3% وصادرات رقمية بـ8.67 مليار دولار.. 12 مليون هاتف محلي و800 ألف متدرب و270 خدمة حكومية](https://www.youm7.com/story/2026/12/31/الاتصالات-المصرية-في-2026-عام-التوسع-الرقمي-واختبار-تحويل-التكنولوجيا/7675328)** — Youm7, 31 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2139,6 +2497,14 @@ Prime Minister Mostafa Madbouly opened Cairo ICT 2026 on 7 November 2026. ICT Mi
 **[Prime Minister Opens the 30th Cairo ICT as Egypt Sets Out Its AI Targets for 2030](https://cairoict.com/news/prime-minister-opens-the-30th-cairo-ict-as-egypt-sets-out-its-ai-targets)** — Cairo ICT 2026 (Tradefairs International), 10 November 2026
 
 Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[الاتصالات المصرية في 2026.. عام التوسع الرقمي واختبار تحويل التكنولوجيا إلى قوة اقتصادية.. نمو 19.3% وصادرات رقمية بـ8.67 مليار دولار.. 12 مليون هاتف محلي و800 ألف متدرب و270 خدمة حكومية](https://www.youm7.com/story/2026/12/31/الاتصالات-المصرية-في-2026-عام-التوسع-الرقمي-واختبار-تحويل-التكنولوجيا/7675328)** — Youm7, 31 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
@@ -2189,6 +2555,14 @@ The transport minister announced that Egypt's maritime safety authority would of
 **[Egypt to launch unified digital platform for economic entities in 2027](https://sis.gov.eg/en/media-center/news/egypt-to-launch-unified-digital-platform-for-economic-entities-in-2027/)** — State Information Service (Egypt), 26 November 2026
 
 Egypt's investment minister spoke to Turkish investors. He said a single digital platform for business approvals and licences will launch in 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[منصات رقمية جديدة لوزارة الاستثمار.. ربط 90 جهة حكومية وتيسير تراخيص 468 نشاطا اقتصاديا.. المنصات تتيح للمستثمر التعرف على الإجراءات المطلوبة لكل نشاط.. والمدد الزمنية للموافقات ومتابعة موقف طلباته إلكترونيا](https://www.youm7.com/story/2026/12/31/منصات-رقمية-جديدة-لوزارة-الاستثمار-ربط-90-جهة-حكومية-وتيسير/7675106)** — Youm7, 31 December 2026
+
+Planned economic-entities platform to link 90 government bodies and cover licensing for 468 activities.
 
 </div>
 
@@ -2484,10 +2858,110 @@ Youm7 reported in December 2026 that electronic services have eased crowding at 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public Prosecution services on the Ana Vodafone app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[حصاد 2026.. النيابة العامة تطلق خدماتها الرقمية عبر تطبيق أنا فودافون](https://www.youm7.com/story/2026/12/30/حصاد-2026-النيابة-العامة-تطلق-خدماتها-الرقمية-عبر-تطبيق-أنا/7674690)** — Youm7, 30 December 2026
+
+Prosecution services offered through the Ana Vodafone mobile app since July 2026, with MCIT and e-finance.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Financial Regulatory Authority carbon-footprint reporting platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**["الرقابة المالية" تطلق منصة تقارير البصمة الكربونية للقطاع المالي غير المصرفي](https://www.youm7.com/story/2026/12/31/الرقابة-المالية-تطلق-منصة-تقارير-البصمة-الكربونية-للقطاع-المالي-غير/7675543)** — Youm7, 31 December 2026
+
+Decision 249 of 2026 moves 2025 carbon reports to 31 March 2027; firms above EGP 100m capital covered.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Investment authority digital portal</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[منصات رقمية جديدة لوزارة الاستثمار.. ربط 90 جهة حكومية وتيسير تراخيص 468 نشاطا اقتصاديا.. المنصات تتيح للمستثمر التعرف على الإجراءات المطلوبة لكل نشاط.. والمدد الزمنية للموافقات ومتابعة موقف طلباته إلكترونيا](https://www.youm7.com/story/2026/12/31/منصات-رقمية-جديدة-لوزارة-الاستثمار-ربط-90-جهة-حكومية-وتيسير/7675106)** — Youm7, 31 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Investment authority self-service kiosks</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[منصات رقمية جديدة لوزارة الاستثمار.. ربط 90 جهة حكومية وتيسير تراخيص 468 نشاطا اقتصاديا.. المنصات تتيح للمستثمر التعرف على الإجراءات المطلوبة لكل نشاط.. والمدد الزمنية للموافقات ومتابعة موقف طلباته إلكترونيا](https://www.youm7.com/story/2026/12/31/منصات-رقمية-جديدة-لوزارة-الاستثمار-ربط-90-جهة-حكومية-وتيسير/7675106)** — Youm7, 31 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Investor care and complaints platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[منصات رقمية جديدة لوزارة الاستثمار.. ربط 90 جهة حكومية وتيسير تراخيص 468 نشاطا اقتصاديا.. المنصات تتيح للمستثمر التعرف على الإجراءات المطلوبة لكل نشاط.. والمدد الزمنية للموافقات ومتابعة موقف طلباته إلكترونيا](https://www.youm7.com/story/2026/12/31/منصات-رقمية-جديدة-لوزارة-الاستثمار-ربط-90-جهة-حكومية-وتيسير/7675106)** — Youm7, 31 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Unified Digital Justice Strategy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير العدل من قنا: رقمنة المحاكم بالكامل بحلول 2030.. فيديو](https://www.youm7.com/story/2026/12/31/وزير-العدل-من-قنا-رقمنة-المحاكم-بالكامل-بحلول-2030-فيديو/7675646)** — Youm7, 31 December 2026
+
+Minister states 2030 target for digitising courts nationwide, citing a presidential instruction.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Unified service window in courts</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير العدل يتابع تطبيق الشباك الموحد بمحكمة الأقصر.. ويؤكد تيسير الإجراءات](https://www.youm7.com/story/2026/12/31/وزير-العدل-يتابع-تطبيق-الشباك-الموحد-بمحكمة-الأقصر-ويؤكد-تيسير/7675210)** — Youm7, 31 December 2026
+
+Minister inspects single-window system at Luxor Primary Court, meant to cut paper procedures and waiting time.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
 <a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#rural-digital-data-capture">Rural digital data capture</a>
 </nav>
 
 ### Digitalisation of sub-national government
@@ -2593,6 +3067,22 @@ Egypt's communications minister and the New Valley governor began a pilot of a d
 **[محافظ الشرقية يشيد بأرشفة وحفظ أكثر من 119 ألف ملف إلكتروني خلال 2026](http://sharkia.gov.eg/DispNews.aspx?ID=195)** — Sharqia Governorate, 17 December 2026
 
 Egypt's Sharqia Governorate says it archived 119,476 files electronically during 2026. Its total since 2021 stands at 871,220.
+
+</div>
+
+</div>
+
+### Rural digital data capture
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Decent Life rural fibre programme</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[الاتصالات المصرية في 2026.. عام التوسع الرقمي واختبار تحويل التكنولوجيا إلى قوة اقتصادية.. نمو 19.3% وصادرات رقمية بـ8.67 مليار دولار.. 12 مليون هاتف محلي و800 ألف متدرب و270 خدمة حكومية](https://www.youm7.com/story/2026/12/31/الاتصالات-المصرية-في-2026-عام-التوسع-الرقمي-واختبار-تحويل-التكنولوجيا/7675328)** — Youm7, 31 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
@@ -2862,6 +3352,62 @@ Egypt's Dar al-Ifta launched Hosn, a fatwa reference platform drawing on what it
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Map of jobs exposed to artificial intelligence, senator's proposal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[النائب حازم الجندى: الذكاء الاصطناعي يعيد تشكيل سوق العمل.. والحكومة مطالبة بخطة لحماية الوظائف](https://www.youm7.com/story/2026/12/30/النائب-حازم-الجندى-الذكاء-الاصطناعي-يعيد-تشكيل-سوق-العمل-والحكومة/7673929)** — Youm7, 30 December 2026
+
+Senator wants a map of jobs exposed to AI, retraining programmes and duties on firms that automate.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Egyptian Climate Insights Platform (ECIP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[دراسة حول دور الذكاء الاصطناعي في تعزيز قدرة مصر على مواجهة تغيرات المناخ](https://www.youm7.com/story/2026/12/31/دراسة-حول-دور-الذكاء-الاصطناعي-في-تعزيز-قدرة-مصر-على/7675239)** — Youm7, 31 December 2026
+
+Study names scattered data, compute and skills as gaps; Egyptian Climate Insights Platform in development.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Global Index on Responsible AI rank</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[الاتصالات المصرية في 2026.. عام التوسع الرقمي واختبار تحويل التكنولوجيا إلى قوة اقتصادية.. نمو 19.3% وصادرات رقمية بـ8.67 مليار دولار.. 12 مليون هاتف محلي و800 ألف متدرب و270 خدمة حكومية](https://www.youm7.com/story/2026/12/31/الاتصالات-المصرية-في-2026-عام-التوسع-الرقمي-واختبار-تحويل-التكنولوجيا/7675328)** — Youm7, 31 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Karnak Arabic large language model</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[الاتصالات المصرية في 2026.. عام التوسع الرقمي واختبار تحويل التكنولوجيا إلى قوة اقتصادية.. نمو 19.3% وصادرات رقمية بـ8.67 مليار دولار.. 12 مليون هاتف محلي و800 ألف متدرب و270 خدمة حكومية](https://www.youm7.com/story/2026/12/31/الاتصالات-المصرية-في-2026-عام-التوسع-الرقمي-واختبار-تحويل-التكنولوجيا/7675328)** — Youm7, 31 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
 ### ICT Industry
 
 <div class="monthly-story" markdown="1">
@@ -2962,6 +3508,14 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[الاتصالات المصرية في 2026.. عام التوسع الرقمي واختبار تحويل التكنولوجيا إلى قوة اقتصادية.. نمو 19.3% وصادرات رقمية بـ8.67 مليار دولار.. 12 مليون هاتف محلي و800 ألف متدرب و270 خدمة حكومية](https://www.youm7.com/story/2026/12/31/الاتصالات-المصرية-في-2026-عام-التوسع-الرقمي-واختبار-تحويل-التكنولوجيا/7675328)** — Youm7, 31 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2984,6 +3538,14 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[الاتصالات المصرية في 2026.. عام التوسع الرقمي واختبار تحويل التكنولوجيا إلى قوة اقتصادية.. نمو 19.3% وصادرات رقمية بـ8.67 مليار دولار.. 12 مليون هاتف محلي و800 ألف متدرب و270 خدمة حكومية](https://www.youm7.com/story/2026/12/31/الاتصالات-المصرية-في-2026-عام-التوسع-الرقمي-واختبار-تحويل-التكنولوجيا/7675328)** — Youm7, 31 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -3003,6 +3565,14 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[وزير الاتصالات: نستهدف زيادة عدد خدمات «مصر الرقمية» إلى 500 خدمة](https://www.almasryalyoum.com/news/details/4447499)** — Al-Masry Al-Youm, 24 December 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[الاتصالات المصرية في 2026.. عام التوسع الرقمي واختبار تحويل التكنولوجيا إلى قوة اقتصادية.. نمو 19.3% وصادرات رقمية بـ8.67 مليار دولار.. 12 مليون هاتف محلي و800 ألف متدرب و270 خدمة حكومية](https://www.youm7.com/story/2026/12/31/الاتصالات-المصرية-في-2026-عام-التوسع-الرقمي-واختبار-تحويل-التكنولوجيا/7675328)** — Youm7, 31 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
@@ -3155,6 +3725,20 @@ Egypt's communications and IT ministry describes its programme for a national AI
 **[الداخلية وتعليم الكبار توقعان ملحق بروتوكول تعاون لمحو الأمية الرقمية](https://www.youm7.com/story/2026/12/29/%D8%A7%D9%84%D8%AF%D8%A7%D8%AE%D9%84%D9%8A%D8%A9-%D9%88%D8%AA%D8%B9%D9%84%D9%8A%D9%85-%D8%A7%D9%84%D9%83%D8%A8%D8%A7%D8%B1-%D8%AA%D9%88%D9%82%D8%B9%D8%A7%D9%86-%D9%85%D9%84%D8%AD%D9%82-%D8%A8%D8%B1%D9%88%D8%AA%D9%88%D9%83%D9%88%D9%84-%D8%AA%D8%B9%D8%A7%D9%88%D9%86-%D9%84%D9%85%D8%AD%D9%88-%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9/7673537)** — Youm7, 29 December 2026
 
 Egypt's Interior Ministry and the General Authority for Adult Education added digital literacy to their cooperation protocol on 27 December 2026. The literacy training covered includes conscripts.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Waey.net online-safety platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[الاتصالات المصرية في 2026.. عام التوسع الرقمي واختبار تحويل التكنولوجيا إلى قوة اقتصادية.. نمو 19.3% وصادرات رقمية بـ8.67 مليار دولار.. 12 مليون هاتف محلي و800 ألف متدرب و270 خدمة حكومية](https://www.youm7.com/story/2026/12/31/الاتصالات-المصرية-في-2026-عام-التوسع-الرقمي-واختبار-تحويل-التكنولوجيا/7675328)** — Youm7, 31 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
@@ -3330,10 +3914,54 @@ Egypt's Court of Cassation, ICT ministry and National Training Academy began an 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Egyptian-African telecom regulation training centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[جهاز تنظيم الاتصالات يعقد دورة تدريبية حول الترابط البيني من خلال المركز المصري الأفريقي](https://www.youm7.com/story/2026/12/29/جهاز-تنظيم-الاتصالات-يعقد-دورة-تدريبية-حول-الترابط-البيني-من/7673275)** — Youm7, 29 December 2026
+
+32 trainees from 15 countries took NTRA's online interconnection and wholesale course, 15–16 December.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Arab Talents Initiative</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Arab Talents Initiative to Train Young People in Technology and Entrepreneurship](https://menastartupdigest.com/arab-talents-initiative-to-train-young-people-in-technology-and-entrepreneurship/)** — MENA Startup Digest, 31 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XNA/XNA-monthly.html" title="XNA">North Africa</a>
+
+Free tech training for ages 5-18, announced at Arab League headquarters; incubation and university links.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Enrolment and graduate numbers for the named national training programmes</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[الاتصالات المصرية في 2026.. عام التوسع الرقمي واختبار تحويل التكنولوجيا إلى قوة اقتصادية.. نمو 19.3% وصادرات رقمية بـ8.67 مليار دولار.. 12 مليون هاتف محلي و800 ألف متدرب و270 خدمة حكومية](https://www.youm7.com/story/2026/12/31/الاتصالات-المصرية-في-2026-عام-التوسع-الرقمي-واختبار-تحويل-التكنولوجيا/7675328)** — Youm7, 31 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
 ## Inclusion
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
 <a href="#access-to-services">Access to services</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#digital-divides">Digital divides</a>
 </nav>
 
 ### Access to services
@@ -3420,6 +4048,14 @@ Summarised under [Data Exchange](#data-exchange).
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[الاتصالات المصرية في 2026.. عام التوسع الرقمي واختبار تحويل التكنولوجيا إلى قوة اقتصادية.. نمو 19.3% وصادرات رقمية بـ8.67 مليار دولار.. 12 مليون هاتف محلي و800 ألف متدرب و270 خدمة حكومية](https://www.youm7.com/story/2026/12/31/الاتصالات-المصرية-في-2026-عام-التوسع-الرقمي-واختبار-تحويل-التكنولوجيا/7675328)** — Youm7, 31 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -3436,6 +4072,64 @@ Egyptian National Railways opened online and app booking in December 2026 to pas
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Postal service digital services and post-office digitisation</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[الاتصالات المصرية في 2026.. عام التوسع الرقمي واختبار تحويل التكنولوجيا إلى قوة اقتصادية.. نمو 19.3% وصادرات رقمية بـ8.67 مليار دولار.. 12 مليون هاتف محلي و800 ألف متدرب و270 خدمة حكومية](https://www.youm7.com/story/2026/12/31/الاتصالات-المصرية-في-2026-عام-التوسع-الرقمي-واختبار-تحويل-التكنولوجيا/7675328)** — Youm7, 31 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Wasel sign-language interpretation app</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[الاتصالات المصرية في 2026.. عام التوسع الرقمي واختبار تحويل التكنولوجيا إلى قوة اقتصادية.. نمو 19.3% وصادرات رقمية بـ8.67 مليار دولار.. 12 مليون هاتف محلي و800 ألف متدرب و270 خدمة حكومية](https://www.youm7.com/story/2026/12/31/الاتصالات-المصرية-في-2026-عام-التوسع-الرقمي-واختبار-تحويل-التكنولوجيا/7675328)** — Youm7, 31 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+### Digital divides
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Gender gap in digital payments</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Egypt's financial inclusion reaches 79% as digital payments expand](https://egyptian-gazette.com/egypt/egypts-financial-inclusion-reaches-79-as-digital-payments-expand/)** — Egyptian Gazette, 8 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Presidential initiative on digital accessibility of government websites</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[الاتصالات المصرية في 2026.. عام التوسع الرقمي واختبار تحويل التكنولوجيا إلى قوة اقتصادية.. نمو 19.3% وصادرات رقمية بـ8.67 مليار دولار.. 12 مليون هاتف محلي و800 ألف متدرب و270 خدمة حكومية](https://www.youm7.com/story/2026/12/31/الاتصالات-المصرية-في-2026-عام-التوسع-الرقمي-واختبار-تحويل-التكنولوجيا/7675328)** — Youm7, 31 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
@@ -3445,6 +4139,20 @@ Egyptian National Railways opened online and app booking in December 2026 to pas
 </nav>
 
 ### National statistics
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Quarterly foreign direct investment returns by companies</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[محمد فريد: الإفصاح عن بيانات الاستثمار الأجنبي المباشر وتقديم القوائم المالية التزام قانوني](https://www.youm7.com/story/2026/12/30/محمد-فريد-الإفصاح-عن-بيانات-الاستثمار-الأجنبي-المباشر-وتقديم-القوائم/7674229)** — Youm7, 30 December 2026
+
+Minister: firms with foreign holdings must report FDI data quarterly; auditors asked to check compliance.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -3535,8 +4243,26 @@ Egypt's irrigation ministry says it uses AI and satellite imagery to detect encr
 ## Geopolitics
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
+<a href="#us-hyperscaler-activities">US / hyperscaler activities</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#eu-activities">EU activities</a>
 </nav>
+
+### US / hyperscaler activities
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Google AI Pro free student subscriptions</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[الاتصالات المصرية في 2026.. عام التوسع الرقمي واختبار تحويل التكنولوجيا إلى قوة اقتصادية.. نمو 19.3% وصادرات رقمية بـ8.67 مليار دولار.. 12 مليون هاتف محلي و800 ألف متدرب و270 خدمة حكومية](https://www.youm7.com/story/2026/12/31/الاتصالات-المصرية-في-2026-عام-التوسع-الرقمي-واختبار-تحويل-التكنولوجيا/7675328)** — Youm7, 31 December 2026
+
+Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
 
 ### EU activities
 
