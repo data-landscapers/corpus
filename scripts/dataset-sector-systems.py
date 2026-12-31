@@ -1,12 +1,13 @@
 #!/usr/bin/env python3
 """dataset-sector-systems.py — publish the sector systems dataset (documentation/sector-systems.md).
 
-    python scripts/dataset-sector-systems.py        -> site/datasets/sector-systems/ (table, dated CSV, changes
-                                                       CSV) and site/metadata/sector-systems-metadata.csv
+    python scripts/dataset-sector-systems.py        -> site/datasets/sector-systems/ (Health systems: table, dated CSV,
+                                                       changes CSV) and site/metadata/sector-systems-metadata.csv;
+                                                       the same for sector-systems-education (Education systems)
     python scripts/dataset-sector-systems.py --check   says what would stop it, writes nothing
 
 The Cyber incidents page with this dataset's columns, through dataset-cyber.py's `publish()`; the chart is its
-own, because the rows are systems and not events. **It refuses to run until every country in
+own, because the rows are systems and not events. Each sector has a page of its own, since the columns differ. **It refuses to run until every country in
 lookups/countries.csv has a row in every sector the master holds** (Bill, 2026-12-31, R204): a sector is
 published whole. A country where no system was found needs that said, so it stops here too.
 """
@@ -19,7 +20,19 @@ c = importlib.util.module_from_spec(_s)
 _s.loader.exec_module(c)
 
 NAME = "sector-systems"
-TITLE = "Health systems"
+EDUCATION = "sector-systems-education"
+# name -> (title, what the chart counts, page title, heading, meta description, metadata anchor, keywords)
+PAGES = {
+    NAME: ("Health systems", "health system", "Health information systems in Africa", "health systems",
+           "The information systems that run public health in 54 African countries: what each does, where it is in use, "
+           "and who owns, supplies and pays for it. Searchable and downloadable.", "health-systems",
+           ("Digital health", "Health information systems")),
+    EDUCATION: ("Education systems", "education system", "Education information systems in Africa", "education systems",
+                "The information systems that run public education in 54 African countries: which have a working EMIS and which "
+                "only a yearly school census, what each system holds, and who runs, supplies and pays for it. "
+                "Searchable and downloadable.", "education-systems",
+                ("Education management information systems", "School census")),
+}
 COLS = ("country", "system_name", "system_type", "status", "scale", "product", "owner", "supplier", "funder",
         "latest_evidence", "confidence")
 FILTERS = ("country", "status", "system_type", "product", "licence_type", "confidence")
@@ -28,6 +41,15 @@ DETAIL = ("description", "other_names", "start_year", "end_year", "replaced_by",
           "hosting_country", "manager", "supplier_country", "implementer", "comments", "source_urls",
           "last_checked", "system_id")
 LIVE = ("In use", "Rolling out")
+
+
+def shape(name: str) -> tuple:
+    """The columns, filters and detail of one sector's table."""
+    if name == NAME:
+        return COLS, FILTERS, DETAIL
+    cols = tuple(x for c_ in COLS for x in ((c_, "update_frequency", "data_held") if c_ == "status" else (c_,)) if x != "scale")
+    filters = ("country", "status", "system_type", "update_frequency", "data_held", "education_level", "product", "confidence")
+    return cols, filters, tuple(x for c_ in DETAIL for x in (("scale", "education_level", "record_level") if c_ == "record_reach" else (c_,)))
 
 
 def missing(rows: list[dict]) -> list[str]:
@@ -40,7 +62,7 @@ def missing(rows: list[dict]) -> list[str]:
     return [f"{s}: no row for {', '.join(sorted(every - have))}" for s, have in sorted(held.items()) if every - have]
 
 
-def type_chart(rows: list[dict]) -> str:
+def type_chart(rows: list[dict], what: str) -> str:
     """Countries with each type of system in use or rolling out, and those with a pilot only. Plain HTML."""
     live, pilot = defaultdict(set), defaultdict(set)
     for r in rows:
@@ -64,40 +86,47 @@ def type_chart(rows: list[dict]) -> str:
     return "\n".join([
         '    <style>.mat-movement-page .mat-move-wrap > .dl-datatable { margin-top: .5rem; }</style>',
         '    <figure style="margin:.5rem 0 0;padding-bottom:.5rem;border-bottom:2px solid var(--accent)">',
-        f'      <figcaption style="font-weight:700;margin-bottom:.4rem">Countries, of {total}, where we found each type of health system in use or rolling out (paler: a pilot only)</figcaption>',
+        f'      <figcaption style="font-weight:700;margin-bottom:.4rem">Countries, of {total}, where we found each type of {what} in use or rolling out (paler: a pilot only)</figcaption>',
         '      <ol style="list-style:none;margin:0;padding:0">', *items, '      </ol>', '    </figure>'])
 
 
-def template() -> str:
+def template(name: str) -> str:
+    _, _, head, crumb, about, anchor, _ = PAGES[name]
     t = c.template()
     start, end = t.index('<meta name="description"'), t.index('<link rel="canonical"')
-    t = t[:start] + ('<meta name="description" content="The information systems that run public health in 54 African '
-                     'countries: what each does, where it is in use, and who owns, supplies and pays for it. '
-                     'Searchable and downloadable.">\n') + t[end:]
+    t = t[:start] + f'<meta name="description" content="{about}">\n' + t[end:]
     for old, new in (
-        ("<title>Cyber incidents in Africa", "<title>Health information systems in Africa"),
-        ("/datasets/cyber-incidents/", f"/datasets/{NAME}/"),
-        ("Africa &mdash; cyber incidents", "Africa &mdash; health systems"),
+        ("<title>Cyber incidents in Africa", f"<title>{head}"),
+        ("/datasets/cyber-incidents/", f"/datasets/{name}/"),
+        ("Africa &mdash; cyber incidents", f"Africa &mdash; {crumb}"),
         ("{records} incidents &nbsp;·&nbsp; {countries} countries &nbsp;·&nbsp; 2026",
          "{records} systems &nbsp;·&nbsp; {countries} countries"),
         ("No incident matches", "No system matches"),
         ('data-sort="date:desc"', 'data-sort="country:asc"'),
-        ("../metadata/#cyber-incidents", "../metadata/#health-systems"),
-        ('      data-numeric="', '      data-multi="system_type,other_names,product,owner,manager,supplier,supplier_country,implementer,funder,hosting_type,hosting_country,developer_country"\n      data-numeric="'),
+        ("../metadata/#cyber-incidents", f"../metadata/#{anchor}"),
+        ('      data-numeric="', '      data-multi="system_type,education_level,data_held,other_names,product,owner,manager,supplier,supplier_country,implementer,funder,hosting_type,hosting_country,developer_country"\n      data-numeric="'),
     ):
         t = c.swap(t, old, new)
     return t
 
 
 def main() -> None:
-    rows = c.d.dl.read(NAME)
-    stop = missing(rows) + c.d.dl.check(NAME, rows)
-    if "--check" in sys.argv or stop:
-        print("\n".join(stop) or f"{NAME}: {len(rows)} rows, ready to publish")
-        print(dict(Counter(r["status"] for r in rows)))
-        raise SystemExit(1 if stop else 0)
-    c.publish(NAME, TITLE, "system_name", "System", COLS, FILTERS, DETAIL, template(),
-              ("Digital health", "Health information systems"), id_col="system_id", chart=type_chart(rows))
+    code = 0
+    for name, (title, what, *_, keywords) in PAGES.items():
+        rows = c.d.dl.read(name)
+        if not rows:
+            print(f"{name}: nothing collected yet")
+            continue
+        stop = missing(rows) + c.d.dl.check(name, rows)
+        if "--check" in sys.argv or stop:
+            print("\n".join(stop) or f"{name}: {len(rows)} rows, ready to publish")
+            print(dict(Counter(r["status"] for r in rows)))
+            code |= bool(stop)
+            continue
+        cols, filters, detail = shape(name)
+        c.publish(name, title, "system_name", "System", cols, filters, detail, template(name), keywords,
+                  id_col="system_id", chart=type_chart(rows, what))
+    raise SystemExit(code)
 
 
 if __name__ == "__main__":

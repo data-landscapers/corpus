@@ -146,6 +146,8 @@ def main():
     types = {t for t in types if t[0] == a.sector}
     sectors = lookup("finance-sectors.csv", "sector_id")
     rows = D.read(NAME) if D.master_path(NAME).exists() else []
+    # One run of numbers a country across the sectors' files, so an ID names one system wherever it is read.
+    others = [r for n in ("sector-systems", "sector-systems-education") if n != NAME for r in D.read(n) + D.retired(n)]
     new = []
     if a.apply:
         cols = set(D.columns(NAME))
@@ -154,7 +156,7 @@ def main():
             if extra or set(d) & set(DERIVED + ["system_id"]):
                 sys.exit(f"{d.get('system_name')}: columns not for a draft: {sorted(extra) or 'derived or ID'}")
             r = {c: str(d.get(c, "") if d.get(c) is not None else "") for c in D.columns(NAME)}
-            r["system_id"] = D.next_id(rows + new, r["country"], "system_id", NAME)
+            r["system_id"] = D.next_id(rows + new + others, r["country"], "system_id", NAME)
             new.append(r)
         by_name = {(r["country"], r["system_name"]): r["system_id"] for r in rows + new}
         for r in new:
