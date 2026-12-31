@@ -35,6 +35,9 @@ opened: 2026-12-11
 |---|---|---|
 | Ingest Phase A on Sonnet, with Opus re-judging its drops | ~2 | **Done** *(Bill, 2026-12-11)*: the trial failed on false drops, so they are checked |
 | Fewer calls per Opus agent: batched paragraph packets, three small units a report call, few-call briefs | ~1.5–2.5 | **Done**; measured by housekeeping 261 |
+| Agents that carry only their own tools *(R221, 2026-12-31)* | ~1, to be measured | **Done**: `reader` for general-purpose, a `tools:` line on the four writers |
 | Even the Day 1 / Day 2 sweep lists | 0 on average, ±4 a night | CC: it flattens the peaks only |
 
-The input side of the bill is context, not writing. Input took 74% of ingest's cost, 79% of stage 4's and 72% of the paragraph writers'. Together they bring the 15.7 mean to about 11–12. Calls matter more than reading: a stage 4 writer starts on 39k of context and re-reads all of it on every one of a median 33 turns.
+The input side of the bill is context, not writing. Input took 74% of ingest's cost, 79% of stage 4's and 72% of the paragraph writers'. Together they bring the 15.7 mean to about 11–12. Calls matter more than reading: a stage 4 writer started on 39k of context and re-read all of it on every one of a median 33 turns.
+
+**Turns have fallen and starting context had not** *(R221, 2026-12-31)*. `python scripts/agent-context.py [from to]` reads both from the transcripts. A stage 4 writer went from 31 turns (8–12 December) to 13 (24–31 December), a paragraph writer from 7 to 6; both still started on 40k. The unused tools were 12–18k of that. Measured on a one-word task, a paragraph writer now starts on 16k against 34k, and `reader` on 21k against 33k. About 1,650 general-purpose agents ran in those eight days. Housekeeping 322 measures the nights that follow.

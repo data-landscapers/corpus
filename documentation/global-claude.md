@@ -33,6 +33,10 @@ Cowork and Claude Code have read/write on Corpus and Data-landscapers. **`C:\OSI
 
 **Every CSV either site publishes starts with a UTF-8 BOM** *(Bill, 2026-11-20)*, files and in-browser downloads alike, so Excel reads accented names. Corpus writers call `chrome_lib.with_bom` and `scripts/lint-csv-bom.py` fails the render on a miss.
 
+## Sub-agents
+
+**Spawn `reader`, not general-purpose** *(2026-12-31, R221)*, for reading, searching, triage and extraction: it carries only the tools that work uses and starts on 21k of context against 33k. General-purpose is for work that needs a browser, a connector or agents of its own. The named writers keep their own types.
+
 ## Committing
 
 **Commit after every change, not at the end of a session** *(Bill, 2026-08-06)*. One commit per coherent change, with a terse subject saying what changed. An uncommitted working tree is the one state that is not reversible, and a session that batches its commits leaves everything since the last one at risk together.
