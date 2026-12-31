@@ -39,6 +39,7 @@ COUNTRIES = CORPUS / "lookups" / "countries.csv"
 TAXONOMY = CORPUS / "lookups" / "taxonomy.csv"
 SOURCE_KINDS = CORPUS / "lookups" / "source-kinds.csv"
 LANGUAGES = CORPUS / "lookups" / "languages.csv"
+RECALL = CORPUS / "lookups" / "recall-test.csv"
 CITATIONS = Path(EXCHANGE) / "citations.csv"
 
 SITE_START = date(2026, 10, 1)     # the specification's "starting Oct 2026"
@@ -234,6 +235,23 @@ def coverage_languages(data: Data) -> str:
             f'<th class="num">Share</th></tr></thead><tbody>{body}</tbody></table></div>')
 
 
+def recall(data: Data) -> str:
+    """Of the African sources ten independent reports cite, how many the store holds (R224)."""
+    names = {"law": "Laws and regulations", "strategy": "Policies and strategies", "regulator": "Regulators, central banks, statistics offices",
+             "web": "Organisations' own pages", "research": "Research", "funder": "Funders and multilaterals", "news": "News"}
+    n, held = collections.Counter(), collections.Counter()
+    for r in rows_of(RECALL):
+        k = r["class"] if r["class"] in names else "funder"      # one evaluation
+        n[k] += 1
+        held[k] += int(r["held"])
+    rows = [(names[k], held[k], n[k]) for k in sorted(names, key=lambda k: -held[k] / n[k])]
+    rows.append(("All", sum(held.values()), sum(n.values())))
+    body = "".join(f'<tr><td>{escape(a)}</td><td class="num">{c:,}</td><td class="num">{h:,}</td>'
+                   f'<td class="num stat-total">{escape(pct(h, c))}</td></tr>' for a, h, c in rows)
+    return ('<div class="stat-table"><table><thead><tr><th>Source</th><th class="num">Cited</th><th class="num">Held</th>'
+            f'<th class="num">Share</th></tr></thead><tbody>{body}</tbody></table></div>')
+
+
 def weekly(data: Data, column: int, label: str) -> str:
     last = max(max(data.access), date.today())   # the week running at build time, even before its first day's figures
     start = SITE_START + timedelta(days=(7 - SITE_START.weekday()) % 7)
@@ -356,7 +374,7 @@ def linkedin(data: Data) -> str:
 BLOCKS = {"monthly": monthly, "acquired-countries": acquired_countries,
           "acquired-topics": acquired_topics, "site-users": site_users, "site-pages": site_pages,
           "site-countries": site_countries, "referrers": referrer_sources, "linkedin": linkedin,
-          "citations": citations, "coverage-years": coverage_years,
+          "citations": citations, "coverage-years": coverage_years, "recall": recall,
           "coverage-countries": coverage_countries, "coverage-languages": coverage_languages}
 
 

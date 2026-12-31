@@ -13,6 +13,10 @@ x-axis = months; y-axis = number of acquisitions
 
 Three tables over the whole catalogue: source kind by year; all 54 countries by source kind; language. A zero prints as a dash. The full cells are `outputs/catalogue/coverage.csv`.
 
+## What is missing *(review 9, R224)*
+
+The recall test by class, from `lookups/recall-test.csv`. Method, reports and limits: `documentation/recall-test.md`.
+
 ## Country acquisitions
 
 A table of the top 15 countries' acquisitions over past six months. 
