@@ -1,11 +1,11 @@
 ---
 title: South Africa — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+compiled: 2026-12-31
+period: 2026-11-01 to 2026-12-31
 place: ZAF
-ledger_rows: 212
+ledger_rows: 223
 not_held: 14
-record: fafd93d2ef68
+record: 7fb2cd1db957
 ---
 
 # News, Nov – Dec 2026
@@ -415,6 +415,20 @@ South Africa's regulator ICASA seized Jozi FM's broadcasting equipment under a c
 **[Icasa seizes Jozi FM equipment in compliance crackdown](https://www.timeslive.co.za/tshisa-live/2026-12-21-icasa-seizes-jozi-fm-equipment-in-compliance-crackdown/)** — TimesLIVE (Sunday Times), 21 December 2026
 
 ICASA seized Jozi FM's equipment on 21 December 2026, using a court order obtained on 18 December. The regulator had announced on 12 December that it would act over continuing compliance failures. The station keeps its licence.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AfCFTA Digital Trade Protocol ratification and domestication</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Media Statement: Parliament's 2026 Year-End Statement](https://www.parliament.gov.za/press-releases/media-statement-parliaments-2026-year-end-statement)** — Parliament of the Republic of South Africa, 22 December 2026
+
+National Assembly approved the AfCFTA Digital Trade Protocol in 2026; e-Petitions platform launched in November.
 
 </div>
 
@@ -1890,6 +1904,34 @@ An attacker breached Pepkor's +MORE loyalty platform in South Africa on 17 Decem
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Citadel client portal breach</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Major South African wealth manager warns customers after data breach exposes ID and phone numers](https://mybroadband.co.za/news/security/684481-major-south-african-wealth-manager-warns-customers-after-data-breach-exposes-id-and-phone-numers.html)** — MyBroadband, 30 December 2026
+
+Names, phone numbers, emails and ID numbers possibly exposed on client portal on 27 December; regulator to be told.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nedbank Avo app data exposure</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[We found 130 banks caught up in cyberattacks, and yours could be next](https://tech-ish.com/2026/12/31/banks-caught-up-in-cyberattacks-2026/)** — Tech-ish, 31 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+130 banks in 42 countries hit or shut down, October-December 2026; money taken at 14.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -1898,6 +1940,8 @@ An attacker breached Pepkor's +MORE loyalty platform in South Africa on 17 Decem
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#registries">Registries</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -1929,6 +1973,20 @@ The South African Revenue Service said it signed an agreement with the Zambia Re
 **[Updated Guide: Single Window Portal](https://www.sars.gov.za/latest-news/updated-guide-single-window-portal/)** — South African Revenue Service, 4 December 2026
 
 The South African Revenue Service revised its Single Window Portal guide on 4 December 2026. The update covers declaration alerts, resending customs status messages, supporting documents for provisional payments and booking goods inspections.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">One-stop border posts and digitised border systems</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Media Statement: Parliament's 2026 Year-End Statement](https://www.parliament.gov.za/press-releases/media-statement-parliaments-2026-year-end-statement)** — Parliament of the Republic of South Africa, 22 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -2008,6 +2066,20 @@ The South African Revenue Service began the next phase of facial biometric ident
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Birth registration within 30 days</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Recorded live births, 2025](https://www.statssa.gov.za/publications/P0305/P03052025.pdf)** — Statistics South Africa, 14 December 2026
+
+814,636 births registered for 2025; 84.7% within 30 days, completeness held at 90%.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Government Printing Works e-passport production system</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2073,6 +2145,36 @@ Vodacom South Africa and Absa Group have announced a partnership to co-develop c
 **[National Payment System Framework and Strategy: Vision Update](https://www.resbank.co.za/en/home/publications/publication-detail-pages/other-publications/2026/nps-vision-update)** — South African Reserve Bank, 26 November 2026
 
 The South African Reserve Bank updated its National Payment System Framework and Strategy on 26 November 2026. It sets three years of priorities under five pillars. Of 106 Vision 2025 actions, 53 are complete, 44 in progress, 2 on hold and 7 cancelled. It names five trends to watch, including tokenisation and agentic AI, and expects a new vision in 2029.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Common Monetary Area low-value cross-border EFT directive (Directive 1 of 2025)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Amendment of the definitions in the Directive in respect of the execution of low-value cross-border electronic funds transfers within the Common Monetary Area](https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/regulation-oversight-and-supervision/designation-notices/notice-amendmenttodirective1of2025.pdf)** — South African Reserve Bank, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+SARB notice: CMA low-value item limit revised from R5m to R100,000, effective on gazetting 4 December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[National Payment System Act: Amendment of the definitions in Directive No. 1 of 2025 (Government Gazette 55841, General Notice 8251)](https://www.gov.za/sites/default/files/gcis_document/202612/55841gon8251.pdf)** — Government Gazette (South Africa), 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Gazette 55841 cuts the CMA low-value cross-border EFT limit from R5 million to R100,000.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[SARB cuts E5m cross-border payments threshold to E100 000](https://times.co.sz/51400/business/sarb-cuts-e5m-cross-border-payments-threshold-to-e100-000/)** — Times of Eswatini, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a>
+
+Low-value CMA transfer limit cut from R5m to R100,000; TCIB migration deadline 31 March 2027.
 
 </div>
 
@@ -2311,6 +2413,36 @@ African Bank restored PayShap on 29 December 2026 with temporary caps of R24,999
 **[Johannesburg mayor’s debt crackdown comes with a payment terminal](https://techcabal.com/2026/12/30/johannesburg-speedpoint-debt-collection/)** — TechCabal, 30 December 2026
 
 Johannesburg officials are taking card payments on portable terminals during visits to debtors, in a drive launched on 8 December 2026. The city then reported R78 billion in outstanding debt.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GoTyme Bank results</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[The companies that made money from South Africa’s digital economy in 2026](https://techcabal.com/2026/12/31/south-african-digital-economy-winners/)** — TechCabal, 31 December 2026
+
+2026 results: MTN 70.3m MoMo users, Takealot's first trading profit, Sixty60 sales R25.5bn.
+
+</div>
+
+</div>
+
+### Registries
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">General Laws anti-money-laundering amendment bill</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Media Statement: Parliament's 2026 Year-End Statement](https://www.parliament.gov.za/press-releases/media-statement-parliaments-2026-year-end-statement)** — Parliament of the Republic of South Africa, 22 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -3158,6 +3290,34 @@ Summarised under [ICT Industry](#ict-industry).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Shoprite Sixty60 sales</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[The companies that made money from South Africa’s digital economy in 2026](https://techcabal.com/2026/12/31/south-african-digital-economy-winners/)** — TechCabal, 31 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Takealot Group results</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[The companies that made money from South Africa’s digital economy in 2026](https://techcabal.com/2026/12/31/south-african-digital-economy-winners/)** — TechCabal, 31 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
+
 ### Innovation ecosystem
 
 <div class="monthly-story" markdown="1">
@@ -3673,6 +3833,20 @@ Six southern African countries drew up 12-month plans to use mobile phone data i
 **[MEDIA STATEMENT: Information Regulator and Stats SA join hands to advance data collaboration](https://www.statssa.gov.za/?p=20204)** — Statistics South Africa, 11 December 2026
 
 South Africa's Information Regulator and Stats SA signed a five-year memorandum of understanding on data collaboration on 11 December 2026. It covers data exchange, capacity building, case-management analytics and joint policy work on big data, AI and data scraping.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Vital statistics releases from civil registration</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Recorded live births, 2025](https://www.statssa.gov.za/publications/P0305/P03052025.pdf)** — Statistics South Africa, 14 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 </div>
 
