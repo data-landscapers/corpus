@@ -1,11 +1,11 @@
 ---
 title: Tanzania — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+compiled: 2026-12-31
+period: 2026-11-01 to 2026-12-31
 place: TZA
-ledger_rows: 113
+ledger_rows: 115
 not_held: 1
-record: b175b0515217
+record: 72b5700fb117
 ---
 
 # News, Nov – Dec 2026
@@ -87,6 +87,20 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 **[FCC yataka sera ya taifa biashara mtandaoni](https://habarileo.co.tz/fcc-yataka-sera-ya-taifa-biashara-mtandaoni/)** — habarileo.co.tz, 14 December 2026
 
 Tanzania's Fair Competition Commission has proposed a national e-commerce policy, as reported in December 2026. Its research found several bodies regulating online trade, without a policy, operating guidance or adequate coordination.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Replacement for the 2003 media policy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[“Give It Time”: Rioba Insists Government Will Obey X Ruling In Tanzania but Offers No Date](https://panafricanvisions.com/2026/12/give-it-time-rioba-insists-government-will-obey-x-ruling-in-tanzania-but-offers-no-date/)** — Pan African Visions, 15 December 2026
+
+Sh3.15bn Culture Fund payout to creators and online media cited; X access reported patchy after ruling.
 
 </div>
 
@@ -353,6 +367,14 @@ The Southern Africa Litigation Centre commented on 30 November 2026 on Tanzania'
 **[Why Tanzania won't lift the ban on X just yet](https://www.theeastafrican.co.ke/tea/news/east-africa/why-tanzania-won-t-lift-the-ban-on-x-just-yet--11243904)** — The EastAfrican, 8 December 2026
 
 Tanzania's government has filed notice of appeal against the High Court ruling of 24 November 2026 that the national block on X is unconstitutional. X remained blocked on 8 December.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[“Give It Time”: Rioba Insists Government Will Obey X Ruling In Tanzania but Offers No Date](https://panafricanvisions.com/2026/12/give-it-time-rioba-insists-government-will-obey-x-ruling-in-tanzania-but-offers-no-date/)** — Pan African Visions, 15 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -1203,6 +1225,30 @@ Payments company pawaPay reported instability in Yas and Vodacom Tanzania servic
 **[Performance degradation affecting Tanzania Yas/Vodacom services](https://status.pawapay.io/incidents/3bdbk4l3xprb)** — pawaPay (status page), 27 December 2026
 
 Payments company pawaPay reported an outage in its Yas and Vodacom remittance gateways in Tanzania on 27 December 2026. The incident was still open when captured.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Tanzania Yas services](https://status.pawapay.io/incidents/nhtzb40k4g9h)** — pawaPay (status page), 30 December 2026
+
+pawaPay reported instability on Tanzania's Yas services on 30 December 2026, escalated to the operator.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[TZS MoMo Downtime](https://status.rafiki.com/incidents/01MB4F8HE05R64TAN02Y20SSHR)** — Rafiki (status page), 30 December 2026
+
+TIPS maintenance cuts Airtel, Mixx by Yas and Halotel money services; M-Pesa stays up.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Tanzania Airtel services](https://status.pawapay.io/incidents/c5vf6k2vvm4z)** — pawaPay (status page), 31 December 2026
+
+Airtel Tanzania outage from 21:11 UTC on 31 December 2026, still under investigation at capture.
 
 </div>
 
@@ -2107,6 +2153,20 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 </nav>
 
 ### National statistics
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tanzania Statistical Master Plan phase two</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Dkt. Mwamba asisitiza uimarishwaji wa uwekezaji mifumo ya takwimu rasmi nchini](https://www.nbs.go.tz/news/dkt-mwamba-asisitiza-uimarishwaji-wa-uwekezaji-mifumo-ya-takwimu-rasmi-nchini)** — National Bureau of Statistics, 8 December 2026
+
+Tanzania's second statistical master plan 92.5% implemented at December 2026.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
