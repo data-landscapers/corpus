@@ -23,6 +23,8 @@ last_reviewed: 2026-12-31
 
 ## Adopting it in a study
 
+**Payments, identity and data transfers take their questions from** `documentation/digital-trade-protocol.md`.
+
 **Search first, then restage.** In R209's trial 51 of 61 falls were for a question nobody had asked.
 
 1. On the study's rebuild night, reword rung 5 in the study file, and put its question and its denominator to every searcher: how many banks, ministries, facilities or services there are.

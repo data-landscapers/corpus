@@ -40,6 +40,7 @@ One line a file, read by `scripts/inventory.py` as the file's purpose (R168). A 
 - `person-rulings.csv`: rulings that two person records are the same person, or different.
 - `poll-window.csv`: nights when the automatic poll's hours differ from the default.
 - `position-glossary.csv`: job titles in other languages and their English renderings.
+- `dtp-obligations.csv`: each obligation in the AfCFTA digital trade protocol and its annexes, and the indicators it binds (R229; `documentation/digital-trade-protocol.md`).
 - `recall-test.csv`: the African sources ten independent reports cite, and whether `raw/` holds each (R224).
 - `source-kind-rules.csv`: pattern rules that assign a source its kind.
 - `source-kinds.csv`: the source kinds, with labels and definitions.

@@ -1,0 +1,76 @@
+instrument,article,obligation,force,indicator_ids,coverage
+Protocol,6(1),No customs duty on digital products from other parties,shall,,none
+Protocol,7,Digital products of other parties treated no less favourably,shall,,none
+Protocol,8; 9,"Electronic signatures, seals, time stamps and documents not denied legal effect",shall,gov.legislate--e-commerce-legislation,part
+Protocol,10,Electronic trade administration documents accepted as equal to paper,shall,dpi.mis--customs,part
+Protocol,11(5),National addressing and postal systems kept up for last-mile delivery,encouraged,dpi.registry--address-register,bound
+Protocol,12; 16,Law allowing electronic contracts and governing electronic transactions,shall,gov.legislate--e-commerce-legislation,bound
+Protocol,13(1),Law accepting electronic invoices as equal to paper,shall,gov.legislate--e-commerce-legislation;dpi.pay--revenue-collection,part
+Protocol,13(2),Electronic invoicing works with the systems of other parties,shall,,none
+Protocol,14(1),Digital identity systems for both people and companies,shall,dpi.id--registration-of-entire-population;dpi.registry--business-register,bound
+Protocol,15(2)(a),"Payment rules, licensing requirements and technical standards published",shall,gov.legislate--digital-payments-legislation,part
+Protocol,17,Mechanisms for electronic transferable records,shall,,none
+Protocol,18,"Digital infrastructure, universal access and shared regional facilities promoted",endeavour,gov.regional--shared-regional-infrastructure;infra.connect--mobile-affordability;infra.connect--internet-usage,bound
+Protocol,19(1),"Certification for mutual recognition of e-authentication, certificates, identities, signatures and invoices",shall,dpi.id--authentication;gov.regional--regional-legal-harmonisation,part
+Protocol,20(1),"Data, personal data included, may cross borders for digital trade",shall,gov.regional--cross-border-data-transfers,bound
+Protocol,21,"Legal framework protecting personal data, published, with a remedy",shall,gov.legislate--data-protection-legislation,bound
+Protocol,21(6),National data protection authority set up and its capacity built,endeavour,gov.protect--data-protection-authority,bound
+Protocol,22(1),No requirement to locate computing facilities in the country,shall,gov.policy--data-localisation-policies,bound
+Protocol,22(3),Local computing facilities encouraged,shall,infra.store--local-data-centre-capacity-all-providers,bound
+Protocol,25,Measures for cybersecurity and against cybercrime,shall,gov.legislate--cybersecurity-legislation;infra.cybersec--national-cybersecurity-readiness,bound
+Protocol,26,Consumers can reach the applications and services of their choice,endeavour,,none
+Protocol,27,Law against misleading and fraudulent online selling; refund and return,shall,gov.legislate--e-commerce-legislation,part
+Protocol,28,"Consent or opt-out for commercial messages, with recourse",shall,,none
+Protocol,30; 33,"Inclusion of women, rural people, people with disabilities; digital skills policies",shall,include.divides--bridging-of-digital-divides;include.access--gender-equity;include.access--inclusion-of-persons-with-disabilities;capacity.literacy--digital-literacy-general-population,bound
+Protocol,31; 32,Small firms in digital trade; innovation hubs and finance for start-ups,shall,tech.innovate--technology-hubs;tech.innovate--tech-startup-ecosystem,bound
+Protocol,34(2),Governance frameworks for ethical and safe use of emerging technology,shall,gov.legislate--ai-legislation-regulations;tech.ai--control-of-ai-abuse,bound
+Protocol,38,"Laws, measures, fees and rulings on digital trade published",shall,gov.discourse--open-discussion-of-government-policy,part
+Protocol,39,"Open government information in machine-readable, reusable form, updated","shall, to the extent possible",gov.policy--open-data-policy;data.open--use-of-open-data,bound
+Protocol,48(4),National laws aligned with the Protocol within five years of its entry into force,shall,gov.regional--regional-legal-harmonisation,part
+Annex: Rules of Origin,3-7,"Which products, firms and platforms count as African, for preference",shall,,none
+Annex: Rules of Origin,8,"Support for African content, firms and platforms; the .africa domain",encouraged,tech.innovate--tech-startup-ecosystem,part
+Annex: Source Code,3-5,"Source code demanded only for listed public interests, and protected",shall,,none
+Annex: Source Code,6,"Decision within three months, with review and appeal",shall,,none
+Annex: Online Safety and Security,4,"Law protecting critical infrastructure, on a risk basis",shall,gov.legislate--cybersecurity-legislation;infra.cybersec--national-cybersecurity-readiness,bound
+Annex: Online Safety and Security,5,Law requiring platforms to counter illegal content and protect children; protected speech not restricted,shall,,none
+Annex: Online Safety and Security,6,"Competent authority for online safety, resourced, able to block and remove",shall,,none
+Annex: Cross-Border Data Transfers,4-10,"Data protection law meeting listed principles, rights, security and remedies",shall,gov.legislate--data-protection-legislation,bound
+Annex: Cross-Border Data Transfers,11,"Competent authority, impartial, resourced, cooperating across borders",shall,gov.protect--data-protection-authority,bound
+Annex: Cross-Border Data Transfers,12,Those processing personal data publish their policies,shall,gov.protect--national-data-protection-readiness,bound
+Annex: Cross-Border Data Transfers,14,No demand for personal data as a condition of trade,shall,,none
+Annex: Cross-Border Data Transfers,15(3),Data protection laws harmonised with the Annex,shall,gov.regional--regional-legal-harmonisation,bound
+Annex: Cross-Border Data Transfers,16(1); 16(4),No restriction on transfers to a party whose law meets Articles 5 to 14,shall,gov.regional--cross-border-data-transfers,end state
+Annex: Cross-Border Data Transfers,19,"Mechanisms for transfer: certification, recognised outcomes, regional data centres",shall,gov.regional--cross-border-data-transfers;gov.regional--shared-regional-infrastructure,bound
+Annex: Cross-Border Data Transfers,22,Open data standards; data shared and used for public decisions,shall,gov.legislate--legislation-enabling-data-interoperability;data.open--use-of-open-data,bound
+Annex: Cross-Border Data Transfers,26,Sensitive data: transfer allowed on listed grounds,shall,gov.regional--cross-border-data-transfers,bound
+Annex: Emerging and Advanced Technologies,4(2),Law that fosters use of emerging technology,shall,gov.legislate--ai-legislation-regulations,bound
+Annex: Emerging and Advanced Technologies,9,"Research and development, with institutions for it",shall,capacity.research--think-tanks-and-academic-departments-contributing-to-dt-policy;tech.ai--development-of-national-regional-ai-systems,bound
+Annex: Emerging and Advanced Technologies,10,Regulatory sandboxes for emerging technology,endeavour,,none
+Annex: Emerging and Advanced Technologies,12,"Risk-based standards and rules, reviewed regularly and harmonised",shall,gov.legislate--ai-legislation-regulations;tech.ai--control-of-ai-abuse,bound
+Annex: Digital Identities,4,"Digital identity systems for people and companies, with enrolment, issue and management",shall,dpi.id--robustness-of-system;dpi.registry--business-register,end state
+Annex: Digital Identities,5,Mechanisms to validate and authenticate digital identities,shall,dpi.id--authentication;dpi.exchange--use-of-digital-id-in-other-systems,end state
+Annex: Digital Identities,6,Identity systems and issuing bodies notified; breaches notified,shall,dpi.id--robustness-of-system,part
+Annex: Digital Identities,9,Data protection Articles apply to identity systems,shall,gov.legislate--legislation-covering-digital-id,bound
+Annex: Digital Identities,10,Technical rules for identity harmonised and interoperable,shall,gov.standards--adoption-of-international-standards;gov.standards--national-interoperability-standards,bound
+Annex: Digital Identities,11(1),Digital identities issued by other parties legally recognised,shall,gov.legislate--legislation-covering-digital-id,end state
+Annex: Digital Identities,13,"An AfCFTA Digital Identity, accepted voluntarily",shall,,none
+Annex: Cross-Border Digital Payments,4(1),Payments law that does not discriminate against non-bank providers in access to infrastructure,shall,gov.legislate--digital-payments-legislation;dpi.pay--governance-role-of-central-bank,end state
+Annex: Cross-Border Digital Payments,4(2),Non-bank providers may issue and serve without a partner bank,endeavour,gov.legislate--digital-payments-legislation,bound
+Annex: Cross-Border Digital Payments,5(1),Regulatory sandboxes for payments,shall,,none
+Annex: Cross-Border Digital Payments,5(4),"Instant, low-cost and offline retail payments; payments literacy",shall,dpi.pay--p2p-p2g-and-p2b-functionality;dpi.pay--population-uptake,bound
+Annex: Cross-Border Digital Payments,6(1),"Digital currencies adopted as a medium of exchange, under national law",shall,,none
+Annex: Cross-Border Digital Payments,7,African local currencies used in cross-border settlement,shall,dpi.pay--cross-border-functionality,part
+Annex: Cross-Border Digital Payments,9; 14(1),"National, regional and continental payment systems interoperate",shall,dpi.pay--cross-border-functionality;dpi.pay--b2b-and-b2g-functionality,end state
+Annex: Cross-Border Digital Payments,10(1),Payment systems and instruments of other parties recognised,shall,dpi.pay--cross-border-functionality,bound
+Annex: Cross-Border Digital Payments,11,Cross-border payments can be authenticated,shall,dpi.id--authentication,part
+Annex: Cross-Border Digital Payments,12,"No restriction on payments needed for digital trade, save listed emergencies",shall,dpi.pay--cross-border-functionality,part
+Annex: Cross-Border Digital Payments,13(1),Providers required by law to publish their fees,shall,dpi.pay--consumer-protection,part
+Annex: Cross-Border Digital Payments,16; 17; 19,"Law on cyber threats, money laundering and fraud in payments, binding on providers",shall,gov.legislate--digital-payments-legislation;gov.legislate--cybersecurity-legislation,bound
+Annex: Cross-Border Digital Payments,20,"Fees, rates and dispute routes clear to consumers; effective dispute resolution",shall,dpi.pay--consumer-protection,end state
+Annex: Cross-Border Digital Payments,21,National or sectoral emergency response team for payments,shall,infra.cybersec--national-cybersecurity-readiness,part
+Annex: Financial Technology,4; 5(2),"Law letting fintech firms provide financial services, no less favourably if foreign",shall,gov.legislate--digital-payments-legislation,part
+Annex: Financial Technology,5(4),Licences that passport across parties,shall,,none
+Annex: Financial Technology,7,"Open finance law, data shared with customer consent","shall, as appropriate",,none
+Annex: Financial Technology,8,Regulatory sandbox for fintech,endeavour,,none
+Annex: Financial Technology,11-14,"Law binding fintech firms on cyber threats, laundering, data and fraud",shall,gov.legislate--digital-payments-legislation;gov.legislate--data-protection-legislation;gov.legislate--cybersecurity-legislation,bound
+Annex: Financial Technology,15,"Law protecting consumers of fintech, with redress",shall,dpi.pay--consumer-protection,bound
