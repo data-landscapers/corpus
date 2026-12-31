@@ -209,7 +209,11 @@ def table_html(a: dict[str, str], headers: list[str], rows: list[list[str]]) -> 
     badges = {find(c): m for c, m in _json(a.get("data-badges")).items() if find(c) > -1}
     icons = {find(c): m for c, m in _json(a.get("data-link-icons")).items() if find(c) > -1}
 
+    multi = {i for i in (find(c) for c in names(a.get("data-multi"))) if i > -1}
+
     def display(ci: int, v: str) -> str:
+        if ci in multi and "|" in v:
+            return "; ".join(display(ci, p) for p in v.split("|"))
         if ci in grouped and _PLAIN_NUMBER.match(v):
             return thousands(v)
         return dewiki(labels.get(ci, {}).get(v) or v)

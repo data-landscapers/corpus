@@ -16,6 +16,8 @@
           data-src="data-centres-v2-display.csv"   the CSV to fetch (required)
           data-cols="a,b,c"                        visible columns, in order (default: all)
           data-filters="country_name,sector"       columns to give a dropdown
+          data-multi="system_type"                 cells holding several values, "a|b": shown
+                                                   "a; b", and a filter offers each value once
           data-numeric="commitment_usd_m,year"     sort these as numbers
           data-thousands="budget_usd"              show these with thousand separators
           data-filter-all='{"aid":"Aid and non-aid"}'  a filter's unfiltered option
@@ -590,9 +592,20 @@
         list(container.dataset.thousands).forEach(function (c) {
           var i = findCol(headers, c); if (i > -1) thousands[i] = true;
         });
+        /* Columns `data-multi` names hold several values in a cell, parted by "|". */
+        var multi = {};
+        list(container.dataset.multi).forEach(function (c) {
+          var i = findCol(headers, c); if (i > -1) multi[i] = true;
+        });
+        function parts(ci, v) { return multi[ci] ? (v || '').split('|') : [v]; }
+        function holds(ci, v, want) { return multi[ci] ? parts(ci, v).indexOf(want) > -1 : v === want; }
+
         /* One place decides what a value looks like, so the cells, the filter
            options, the sort keys and the search all agree about it. */
         function display(ci, v) {
+          if (multi[ci] && v && v.indexOf('|') > -1) {
+            return v.split('|').map(function (p) { return display(ci, p); }).join('; ');
+          }
           if (thousands[ci] && /^-?\d+(\.\d+)?$/.test(v)) return Number(v).toLocaleString('en-US');
           return dewiki((labelFor[ci] && labelFor[ci][v]) || v);
         }
@@ -637,7 +650,7 @@
           new URLSearchParams(location.search).forEach(function (v, k) {
             var ci = findCol(headers, k);
             if (ci > -1 && filterState.hasOwnProperty(ci)
-                && rows.some(function (r) { return r[ci] === v; })) {
+                && rows.some(function (r) { return holds(ci, r[ci], v); })) {
               filterState[ci] = v;
             }
           });
@@ -647,8 +660,9 @@
         function uniq(ci) {
           var seen = {}, out = [];
           rows.forEach(function (r) {
-            var v = r[ci];
-            if (v && !seen[v]) { seen[v] = 1; out.push(v); }
+            parts(ci, r[ci]).forEach(function (v) {
+              if (v && !seen[v]) { seen[v] = 1; out.push(v); }
+            });
           });
           return out.sort(function (a, b) {
             return display(ci, a).localeCompare(display(ci, b));
@@ -677,9 +691,9 @@
           var present = {};
           rows.forEach(function (r) {
             for (var ci in filterState) {
-              if (+ci !== f.ci && filterState[ci] && r[ci] !== filterState[ci]) return;
+              if (+ci !== f.ci && filterState[ci] && !holds(ci, r[ci], filterState[ci])) return;
             }
-            present[r[f.ci]] = 1;
+            parts(f.ci, r[f.ci]).forEach(function (v) { present[v] = 1; });
           });
           var chosen = filterState[f.ci];
           f.sel.innerHTML = '<option value="">'
@@ -754,7 +768,7 @@
           var q = search.trim().toLowerCase();
           return rows.filter(function (r) {
             for (var ci in filterState) {
-              if (filterState[ci] && r[ci] !== filterState[ci]) return false;
+              if (filterState[ci] && !holds(ci, r[ci], filterState[ci])) return false;
             }
             if (!q) return true;
             for (var i = 0; i < headers.length; i++) {        // search every field,
