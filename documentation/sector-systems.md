@@ -12,7 +12,7 @@ status: health published 31 December 2026, 54 countries and 926 rows, at /datase
 
 **One sector at a time, published only when all 54 countries are collected** *(Bill, 2026-12-31, R204)*. Once health is live, the next sector is built in files of its own beside the published ones, and moves in when its 54 are complete: the nightly update and the page read the published files alone.
 
-Fields: `outputs/datasets/sector-systems/metadata.csv`. Types: `lookups/system-types.csv`. Products: `lookups/system-products.csv`. Rows are checked and applied by `scripts/dataset-systems.py`. The preparatory work, and its unread first-pass country lists, are in `C:\Research\projects\sector-mis`.
+Fields: `outputs/datasets/sector-systems/metadata.csv`. Types: `lookups/system-types.csv`. Education's types, scoped and not yet agreed: `sector-systems-education.md`. Products: `lookups/system-products.csv`. Rows are checked and applied by `scripts/dataset-systems.py`. The preparatory work, and its unread first-pass country lists, are in `C:\Research\projects\sector-mis`.
 
 ## Rows
 
