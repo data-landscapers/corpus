@@ -161,6 +161,7 @@ python scripts/data-centres-slides.py  # -> site/datasets/data-centres/slides/
 python scripts/dataset-cyber.py   # -> site/datasets/cyber-incidents/
 python scripts/dataset-shutdowns.py   # -> site/datasets/internet-shutdowns/
 python scripts/dataset-digital-trade.py
+python scripts/dataset-sector-systems.py
 python scripts/incident-slides.py
 ```
 

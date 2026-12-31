@@ -1,5 +1,6 @@
 ## 31 December 2026
 
+- [Health systems](/datasets/sector-systems/) is a new dataset: 926 information systems that run public health in the 54 countries, with what each does, whether it is in use, and who owns, supplies and pays for it. A blank means no source was found, and other sectors will follow.
 - [Digital trade protocol](/datasets/digital-trade-protocol/) is a new dataset: how far each of the 54 countries has got towards ratifying the AfCFTA Protocol on Digital Trade. No other country-by-country list was found, and it is updated as steps are reported.
 - The sweeps now follow the bodies behind African trade rules: tralac, the UN's African Trade Policy Centre and the national AfCFTA committees, beside the AfCFTA Secretariat already covered. Readers should see steps on the digital trade protocol soon after they are reported.
 - The [catalogue](/catalogue/) has a Language filter and a `language` column in its download, and the [Statistics page](/methodology/statistics/) counts every document by source, year, country and language. Readers can find the French, Portuguese, Arabic and Swahili sources directly, and see where the corpus is thin.

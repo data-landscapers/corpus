@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Health information systems in Africa — Data Landscapers</title>
+<meta name="description" content="The information systems that run public health in 54 African countries: what each does, where it is in use, and who owns, supplies and pays for it. Searchable and downloadable.">
+<link rel="canonical" href="https://corpus.data-landscapers.io/datasets/sector-systems/">
+<meta name="dl-artefact" content="sector-systems|2026-12-31|3c44474a706c">
+<link rel="stylesheet" href="../../assets/css/main.css?v=c7777c77">
+<link rel="stylesheet" href="../../assets/css/corpus.css?v=592d7d90">
+<link rel="stylesheet" href="../../assets/css/country.css?v=8ad99761">
+<link rel="stylesheet" href="../../assets/css/datatable.css?v=284d32e1">
+<link rel="stylesheet" href="../../assets/css/maturity.css?v=6387aab7">
+<link rel="icon" href="https://data-landscapers.io/assets/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Dataset",
+  "@id": "https://corpus.data-landscapers.io/datasets/sector-systems/#dataset",
+  "name": "Data Landscapers health systems — Africa",
+  "description": "The management information systems that run public health in 54 African countries, one row per system: what it does, whether it is in use, how widely, the software it is built on, where the data is held, and who owns, runs, supplies and funds it, with sources.",
+  "url": "https://corpus.data-landscapers.io/datasets/sector-systems/",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "isAccessibleForFree": true,
+  "creator": {
+    "@type": "Organization",
+    "name": "Data Landscapers",
+    "url": "https://data-landscapers.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://data-landscapers.io/assets/logo.png"
+    }
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Data Landscapers",
+    "url": "https://data-landscapers.io/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://data-landscapers.io/assets/logo.png"
+    }
+  },
+  "includedInDataCatalog": {
+    "@type": "DataCatalog",
+    "name": "Data Landscapers Corpus",
+    "url": "https://corpus.data-landscapers.io/"
+  },
+  "inLanguage": "en",
+  "keywords": [
+    "Digital transformation",
+    "Digital public infrastructure",
+    "Data governance",
+    "Digital health",
+    "Health information systems",
+    "Africa"
+  ],
+  "spatialCoverage": {
+    "@type": "Place",
+    "name": "Africa"
+  },
+  "variableMeasured": [
+    {
+      "@type": "PropertyValue",
+      "name": "system_id",
+      "description": "Permanent identifier."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "country",
+      "description": "Country where it is used."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "country_name",
+      "description": "Country name."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "sector",
+      "description": "Sector it serves."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "system_name",
+      "description": "Name used in the country."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "other_names",
+      "description": "Acronyms, former names, translations."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "system_type",
+      "description": "What it does."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "description",
+      "description": "What it does and for whom."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "status",
+      "description": "Where it stands now."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "latest_evidence",
+      "description": "Date of the most recent evidence for status."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "start_year",
+      "description": "Year first used with real data."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "end_year",
+      "description": "Year it stopped."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "replaced_by",
+      "description": "System that took over."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "scale",
+      "description": "How widely it is used."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "sites_connected",
+      "description": "Sites using it."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "sites_date",
+      "description": "Date of sites_connected."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "record_reach",
+      "description": "Where a patient's record can be opened. Patient records only."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "product",
+      "description": "Software it is built on."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "developer",
+      "description": "Who develops the product."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "developer_country",
+      "description": "Country of the developer."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "licence_type",
+      "description": "Open source, proprietary or other."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "software_basis",
+      "description": "How the software was obtained."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "hosting_type",
+      "description": "Where the data is held."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "hosting_country",
+      "description": "Country holding the data."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "owner",
+      "description": "Has the legal or stated right to the system."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "manager",
+      "description": "Runs it day to day."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "supplier",
+      "description": "Provides or builds the software."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "supplier_country",
+      "description": "Where each supplier is registered."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "implementer",
+      "description": "Installs it and trains users."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "funder",
+      "description": "Pays for it."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "deal_ids",
+      "description": "Matching rows in Corpus's finance data."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "confidence",
+      "description": "How well the row is supported."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "comments",
+      "description": "Conflicts, competing figures, caveats."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "source_urls",
+      "description": "Every source the row rests on."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "raw_slugs",
+      "description": "Catalogue records among those sources."
+    },
+    {
+      "@type": "PropertyValue",
+      "name": "last_checked",
+      "description": "Date last searched for news."
+    }
+  ],
+  "distribution": [
+    {
+      "@type": "DataDownload",
+      "encodingFormat": "text/csv",
+      "contentUrl": "https://corpus.data-landscapers.io/datasets/sector-systems/sector-systems-2026-12-31.csv",
+      "contentSize": "777 KB"
+    }
+  ],
+  "size": {
+    "@type": "QuantitativeValue",
+    "unitText": "records",
+    "value": 926
+  },
+  "dateModified": "2026-12-31",
+  "version": "2026-12-31",
+  "datePublished": "2026-12-31"
+}
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BF3X4N6YML"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-BF3X4N6YML');
+</script>
+</head>
+<body class="mat-movement-page">
+<div class="site-wrap">
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="https://data-landscapers.io/" class="site-logo">
+        <img src="../../assets/logo.png" alt="Data Landscapers" class="site-logo__img">
+        <span class="site-logo__text">Data Landscapers
+          <span class="site-logo__sub">Mapping Africa&rsquo;s data landscape</span>
+        </span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="https://corpus.data-landscapers.io/" class="active">Corpus</a>
+        <a href="https://data-landscapers.io/writing/">Work in progress</a>
+        <a href="https://data-landscapers.io/portfolio/">Portfolio</a>
+        <a href="https://data-landscapers.io/about/">About</a>
+      </nav>
+      <details class="site-menu" id="site-menu">
+        <summary aria-label="Menu"><span></span><span></span><span></span></summary>
+        <nav class="site-menu__panel" aria-label="Site menu">
+          <ul>
+            <li><a href="https://data-landscapers.io/writing/">Work in progress</a></li>
+            <li><a href="https://data-landscapers.io/portfolio/">Portfolio</a></li>
+            <li><a href="https://data-landscapers.io/about/">About</a></li>
+            <li><a href="https://corpus.data-landscapers.io/">Corpus</a></li>
+            <li><a href="https://corpus.data-landscapers.io/bulletin/">Bulletin</a></li>
+            <li><a href="https://corpus.data-landscapers.io/maturity/">Maturity</a>
+              <ul>
+                <li><a href="https://corpus.data-landscapers.io/maturity/">Map</a></li>
+                <li><a href="https://corpus.data-landscapers.io/maturity/movement/">Movement</a></li>
+              </ul>
+            </li>
+            <li><a href="https://corpus.data-landscapers.io/countries/">Countries</a></li>
+            <li><a href="https://corpus.data-landscapers.io/topics/">Topics</a></li>
+            <li><a href="https://corpus.data-landscapers.io/finance/">Finance</a>
+              <ul>
+                <li><a href="https://corpus.data-landscapers.io/finance/">Non-state finance</a></li>
+                <li><a href="https://corpus.data-landscapers.io/finance/budgets/">Budgets</a></li>
+                <li><a href="https://corpus.data-landscapers.io/finance/all/">All finance</a></li>
+              </ul>
+            </li>
+            <li><a href="https://corpus.data-landscapers.io/datasets/data-centres/">Datasets</a>
+              <ul>
+                <li><a href="https://corpus.data-landscapers.io/datasets/data-centres/">Data Centres</a></li>
+                <li><a href="https://corpus.data-landscapers.io/datasets/institution-hosting/">Institution Hosting</a></li>
+                <li><a href="https://corpus.data-landscapers.io/datasets/cyber-incidents/">Cyber incidents</a></li>
+                <li><a href="https://corpus.data-landscapers.io/datasets/internet-shutdowns/">Shutdowns &amp; Outages</a></li>
+                <li><a href="https://corpus.data-landscapers.io/datasets/digital-trade-protocol/">Digital trade protocol</a></li>
+                <li><a href="https://corpus.data-landscapers.io/datasets/sector-systems/">Health systems</a></li>
+              </ul>
+            </li>
+            <li><a href="https://corpus.data-landscapers.io/whos-who/">Who&#x27;s Who</a></li>
+            <li><a href="https://corpus.data-landscapers.io/catalogue/">Catalogue</a></li>
+            <li><a href="https://corpus.data-landscapers.io/methodology/">Methodology</a>
+              <ul>
+                <li><a href="https://corpus.data-landscapers.io/methodology/document-lifecycle/">Document Lifecycle</a></li>
+                <li><a href="https://corpus.data-landscapers.io/methodology/quality-assurance/">Quality Assurance</a></li>
+                <li><a href="https://corpus.data-landscapers.io/methodology/process-inventory/">Process Inventory</a></li>
+                <li><a href="https://corpus.data-landscapers.io/methodology/lookups/">Process Lookups</a></li>
+                <li><a href="https://corpus.data-landscapers.io/methodology/maturity/">Maturity Assessment</a></li>
+                <li><a href="https://corpus.data-landscapers.io/methodology/statistics/">Statistics</a></li>
+                <li><a href="https://corpus.data-landscapers.io/methodology/changelog/">Change Log</a></li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+      </details>
+      <script>
+        (function () {
+          var m = document.getElementById('site-menu');
+          document.addEventListener('click', function (e) { if (m.open && !m.contains(e.target)) { m.open = false; } });
+          document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && m.open) { m.open = false; m.querySelector('summary').focus(); } });
+        })();
+      </script>
+    </div>
+  </header>
+
+  <nav class="corpus-nav" aria-label="Corpus navigation">
+    <div class="corpus-nav__inner">
+      <a href="https://corpus.data-landscapers.io/bulletin/">Bulletin</a>
+      <a href="https://corpus.data-landscapers.io/maturity/">Maturity</a>
+      <a href="https://corpus.data-landscapers.io/countries/">Countries</a>
+      <a href="https://corpus.data-landscapers.io/topics/">Topics</a>
+      <a href="https://corpus.data-landscapers.io/finance/">Finance</a>
+      <a href="https://corpus.data-landscapers.io/datasets/data-centres/" class="active">Datasets</a>
+      <a href="https://corpus.data-landscapers.io/whos-who/">Who's Who</a>
+      <a href="https://corpus.data-landscapers.io/catalogue/">Catalogue</a>
+      <a href="https://corpus.data-landscapers.io/methodology/">Methodology</a>
+    </div>
+  </nav>
+
+  <main id="main">
+  <div class="mat-move-wrap">
+
+    <style>.mat-move-wrap > .byline { margin-top: 0; margin-bottom: .5rem; padding: 0; border: 0; }
+      .mat-move-wrap .mat-tabs { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; }
+      .ds-kicker { margin: 0 0 -.4rem; padding-top: .25rem; font: 500 .72rem var(--mono); text-transform: uppercase; letter-spacing: .1em; color: var(--accent); }</style>
+    <div class="report-head mat-move-head" data-dt-above>
+    <p class="ds-kicker">Datasets</p>
+    <div class="mat-head">
+      <div class="mat-titlebar">
+        <h1 class="mat-title">Health systems<button type="button" class="info-btn" popovertarget="info-health-systems" aria-label="About this page">i</button></h1>
+        <nav class="mat-tabs" aria-label="Datasets"><a href="https://corpus.data-landscapers.io/finance/">Finance</a> <a href="https://corpus.data-landscapers.io/datasets/data-centres/">Data centres</a> <a href="https://corpus.data-landscapers.io/datasets/institution-hosting/">Institution hosting</a> <a href="https://corpus.data-landscapers.io/datasets/cyber-incidents/">Cyber incidents</a> <a href="https://corpus.data-landscapers.io/datasets/internet-shutdowns/">Shutdowns &amp; Outages</a> <a href="https://corpus.data-landscapers.io/datasets/digital-trade-protocol/">Digital trade protocol</a></nav>
+      </div>
+      <div class="mat-buttons">
+        <a class="feedback-ask" href="mailto:info@data-landscapers.io?subject=Corpus%20feedback%20%E2%80%94%20Health%20systems&amp;body=Page%3A%20https%3A//corpus.data-landscapers.io/datasets/sector-systems/%0A%0AWrong%2C%20missing%2C%20or%20useful%20%E2%80%94%20and%20if%20you%20used%20it%2C%20what%20for%3A%0A%0A">Useful? Wrong? Tell us</a>
+      </div>
+    </div>
+    </div>
+    <div class="info-pop" id="info-health-systems" popover>
+<button type="button" class="info-pop__close" popovertarget="info-health-systems" popovertargetaction="hide" aria-label="Close">&times;</button>
+<p>One row per named information system in public health: what it does, whether it is in use, and who owns, runs, supplies and pays for it. It covers national systems, and others that a public programme relies on across several facilities. The software of a single private hospital is left out. So are birth and death registration, vaccination registries, blood banks and telemedicine.</p>
+<p><strong>A blank means we found no source, not "no".</strong> A missing row does not mean the country has no such system. Some countries publish far more than others, so the number of rows is a poor guide to how digital a health service is.</p>
+<p>"In use" and "Rolling out" need evidence from 2020 or later that the system works with real data. "Planned" includes systems ordered or launched without proof of use. "Unconfirmed" means it once ran and nothing since 2020 shows that it still does. Confidence says how well the row is supported: high needs two independent sources, one of them from 2024 or later.</p>
+<p>Click a row to see the full record and its sources. Health is the first sector; others will follow.</p>
+</div>
+
+
+
+    <div class="byline">926 systems &nbsp;·&nbsp; 54 countries</div>
+
+    <style>.mat-movement-page .mat-move-wrap > .dl-datatable { margin-top: .5rem; }</style>
+    <figure style="margin:.5rem 0 0;padding-bottom:.5rem;border-bottom:2px solid var(--accent)">
+      <figcaption style="font-weight:700;margin-bottom:.4rem">Countries, of 54, where we found each type of health system in use or rolling out (paler: a pilot only)</figcaption>
+      <ol style="list-style:none;margin:0;padding:0">
+        <li title="Routine health statistics: in use or rolling out in 52 countries" style="display:grid;grid-template-columns:minmax(8rem,16rem) 1fr;gap:.6rem;align-items:center;margin:3px 0"><span style="font:13px var(--mono);color:var(--ink-light);text-align:right">Routine health statistics</span><span style="display:flex;align-items:center;gap:2px"><span style="width:80.9%;height:18px;background:var(--accent)"></span><span style="width:0.0%;height:18px;background:var(--accent);opacity:.35"></span><span style="font:13px var(--mono);color:var(--ink-light);padding-left:.4rem">52</span></span></li>
+        <li title="Supply chain and logistics: in use or rolling out in 49 countries, pilot only in 3 more" style="display:grid;grid-template-columns:minmax(8rem,16rem) 1fr;gap:.6rem;align-items:center;margin:3px 0"><span style="font:13px var(--mono);color:var(--ink-light);text-align:right">Supply chain and logistics</span><span style="display:flex;align-items:center;gap:2px"><span style="width:76.2%;height:18px;background:var(--accent)"></span><span style="width:4.7%;height:18px;background:var(--accent);opacity:.35"></span><span style="font:13px var(--mono);color:var(--ink-light);padding-left:.4rem">49 + 3</span></span></li>
+        <li title="Disease surveillance: in use or rolling out in 45 countries, pilot only in 2 more" style="display:grid;grid-template-columns:minmax(8rem,16rem) 1fr;gap:.6rem;align-items:center;margin:3px 0"><span style="font:13px var(--mono);color:var(--ink-light);text-align:right">Disease surveillance</span><span style="display:flex;align-items:center;gap:2px"><span style="width:70.0%;height:18px;background:var(--accent)"></span><span style="width:3.1%;height:18px;background:var(--accent);opacity:.35"></span><span style="font:13px var(--mono);color:var(--ink-light);padding-left:.4rem">45 + 2</span></span></li>
+        <li title="Disease programme case management: in use or rolling out in 36 countries, pilot only in 2 more" style="display:grid;grid-template-columns:minmax(8rem,16rem) 1fr;gap:.6rem;align-items:center;margin:3px 0"><span style="font:13px var(--mono);color:var(--ink-light);text-align:right">Disease programme case management</span><span style="display:flex;align-items:center;gap:2px"><span style="width:56.0%;height:18px;background:var(--accent)"></span><span style="width:3.1%;height:18px;background:var(--accent);opacity:.35"></span><span style="font:13px var(--mono);color:var(--ink-light);padding-left:.4rem">36 + 2</span></span></li>
+        <li title="Medicines regulation: in use or rolling out in 36 countries, pilot only in 2 more" style="display:grid;grid-template-columns:minmax(8rem,16rem) 1fr;gap:.6rem;align-items:center;margin:3px 0"><span style="font:13px var(--mono);color:var(--ink-light);text-align:right">Medicines regulation</span><span style="display:flex;align-items:center;gap:2px"><span style="width:56.0%;height:18px;background:var(--accent)"></span><span style="width:3.1%;height:18px;background:var(--accent);opacity:.35"></span><span style="font:13px var(--mono);color:var(--ink-light);padding-left:.4rem">36 + 2</span></span></li>
+        <li title="Patient records: in use or rolling out in 36 countries, pilot only in 4 more" style="display:grid;grid-template-columns:minmax(8rem,16rem) 1fr;gap:.6rem;align-items:center;margin:3px 0"><span style="font:13px var(--mono);color:var(--ink-light);text-align:right">Patient records</span><span style="display:flex;align-items:center;gap:2px"><span style="width:56.0%;height:18px;background:var(--accent)"></span><span style="width:6.2%;height:18px;background:var(--accent);opacity:.35"></span><span style="font:13px var(--mono);color:var(--ink-light);padding-left:.4rem">36 + 4</span></span></li>
+        <li title="Laboratory: in use or rolling out in 34 countries" style="display:grid;grid-template-columns:minmax(8rem,16rem) 1fr;gap:.6rem;align-items:center;margin:3px 0"><span style="font:13px var(--mono);color:var(--ink-light);text-align:right">Laboratory</span><span style="display:flex;align-items:center;gap:2px"><span style="width:52.9%;height:18px;background:var(--accent)"></span><span style="width:0.0%;height:18px;background:var(--accent);opacity:.35"></span><span style="font:13px var(--mono);color:var(--ink-light);padding-left:.4rem">34</span></span></li>
+        <li title="Health workforce: in use or rolling out in 33 countries, pilot only in 2 more" style="display:grid;grid-template-columns:minmax(8rem,16rem) 1fr;gap:.6rem;align-items:center;margin:3px 0"><span style="font:13px var(--mono);color:var(--ink-light);text-align:right">Health workforce</span><span style="display:flex;align-items:center;gap:2px"><span style="width:51.3%;height:18px;background:var(--accent)"></span><span style="width:3.1%;height:18px;background:var(--accent);opacity:.35"></span><span style="font:13px var(--mono);color:var(--ink-light);padding-left:.4rem">33 + 2</span></span></li>
+        <li title="Health insurance and claims: in use or rolling out in 32 countries, pilot only in 2 more" style="display:grid;grid-template-columns:minmax(8rem,16rem) 1fr;gap:.6rem;align-items:center;margin:3px 0"><span style="font:13px var(--mono);color:var(--ink-light);text-align:right">Health insurance and claims</span><span style="display:flex;align-items:center;gap:2px"><span style="width:49.8%;height:18px;background:var(--accent)"></span><span style="width:3.1%;height:18px;background:var(--accent);opacity:.35"></span><span style="font:13px var(--mono);color:var(--ink-light);padding-left:.4rem">32 + 2</span></span></li>
+        <li title="Community health: in use or rolling out in 26 countries, pilot only in 10 more" style="display:grid;grid-template-columns:minmax(8rem,16rem) 1fr;gap:.6rem;align-items:center;margin:3px 0"><span style="font:13px var(--mono);color:var(--ink-light);text-align:right">Community health</span><span style="display:flex;align-items:center;gap:2px"><span style="width:40.4%;height:18px;background:var(--accent)"></span><span style="width:15.6%;height:18px;background:var(--accent);opacity:.35"></span><span style="font:13px var(--mono);color:var(--ink-light);padding-left:.4rem">26 + 10</span></span></li>
+        <li title="Hospital administration: in use or rolling out in 26 countries, pilot only in 6 more" style="display:grid;grid-template-columns:minmax(8rem,16rem) 1fr;gap:.6rem;align-items:center;margin:3px 0"><span style="font:13px var(--mono);color:var(--ink-light);text-align:right">Hospital administration</span><span style="display:flex;align-items:center;gap:2px"><span style="width:40.4%;height:18px;background:var(--accent)"></span><span style="width:9.3%;height:18px;background:var(--accent);opacity:.35"></span><span style="font:13px var(--mono);color:var(--ink-light);padding-left:.4rem">26 + 6</span></span></li>
+        <li title="Facility registry: in use or rolling out in 24 countries, pilot only in 1 more" style="display:grid;grid-template-columns:minmax(8rem,16rem) 1fr;gap:.6rem;align-items:center;margin:3px 0"><span style="font:13px var(--mono);color:var(--ink-light);text-align:right">Facility registry</span><span style="display:flex;align-items:center;gap:2px"><span style="width:37.3%;height:18px;background:var(--accent)"></span><span style="width:1.6%;height:18px;background:var(--accent);opacity:.35"></span><span style="font:13px var(--mono);color:var(--ink-light);padding-left:.4rem">24 + 1</span></span></li>
+      </ol>
+    </figure>
+    <div class="dl-datatable"
+      data-src="sector-systems-2026-12-31.csv"
+      data-cols="country, system_name, system_type, status, scale, product, owner, supplier, funder, latest_evidence, confidence"
+      data-filters="country, status, system_type, product, licence_type, confidence"
+      data-multi="system_type,other_names,product,owner,manager,supplier,supplier_country,implementer,funder,hosting_type,hosting_country,developer_country"
+      data-numeric=""
+      data-labels="{&quot;country&quot;: {&quot;AGO&quot;: &quot;Angola&quot;, &quot;BDI&quot;: &quot;Burundi&quot;, &quot;BEN&quot;: &quot;Benin&quot;, &quot;BFA&quot;: &quot;Burkina Faso&quot;, &quot;BWA&quot;: &quot;Botswana&quot;, &quot;CAF&quot;: &quot;Central African Republic&quot;, &quot;CIV&quot;: &quot;Cote d&#x27;Ivoire&quot;, &quot;CMR&quot;: &quot;Cameroon&quot;, &quot;COD&quot;: &quot;DR Congo&quot;, &quot;COG&quot;: &quot;Congo&quot;, &quot;COM&quot;: &quot;Comoros&quot;, &quot;CPV&quot;: &quot;Cape Verde&quot;, &quot;DJI&quot;: &quot;Djibouti&quot;, &quot;DZA&quot;: &quot;Algeria&quot;, &quot;EGY&quot;: &quot;Egypt&quot;, &quot;ERI&quot;: &quot;Eritrea&quot;, &quot;ETH&quot;: &quot;Ethiopia&quot;, &quot;GAB&quot;: &quot;Gabon&quot;, &quot;GHA&quot;: &quot;Ghana&quot;, &quot;GIN&quot;: &quot;Guinea&quot;, &quot;GMB&quot;: &quot;Gambia&quot;, &quot;GNB&quot;: &quot;Guinea-Bissau&quot;, &quot;GNQ&quot;: &quot;Equatorial Guinea&quot;, &quot;KEN&quot;: &quot;Kenya&quot;, &quot;LBR&quot;: &quot;Liberia&quot;, &quot;LBY&quot;: &quot;Libya&quot;, &quot;LSO&quot;: &quot;Lesotho&quot;, &quot;MAR&quot;: &quot;Morocco&quot;, &quot;MDG&quot;: &quot;Madagascar&quot;, &quot;MLI&quot;: &quot;Mali&quot;, &quot;MOZ&quot;: &quot;Mozambique&quot;, &quot;MRT&quot;: &quot;Mauritania&quot;, &quot;MUS&quot;: &quot;Mauritius&quot;, &quot;MWI&quot;: &quot;Malawi&quot;, &quot;NAM&quot;: &quot;Namibia&quot;, &quot;NER&quot;: &quot;Niger&quot;, &quot;NGA&quot;: &quot;Nigeria&quot;, &quot;RWA&quot;: &quot;Rwanda&quot;, &quot;SDN&quot;: &quot;Sudan&quot;, &quot;SEN&quot;: &quot;Senegal&quot;, &quot;SLE&quot;: &quot;Sierra Leone&quot;, &quot;SOM&quot;: &quot;Somalia&quot;, &quot;SSD&quot;: &quot;South Sudan&quot;, &quot;STP&quot;: &quot;Sao Tome and Principe&quot;, &quot;SWZ&quot;: &quot;Eswatini&quot;, &quot;SYC&quot;: &quot;Seychelles&quot;, &quot;TCD&quot;: &quot;Chad&quot;, &quot;TGO&quot;: &quot;Togo&quot;, &quot;TUN&quot;: &quot;Tunisia&quot;, &quot;TZA&quot;: &quot;Tanzania&quot;, &quot;UGA&quot;: &quot;Uganda&quot;, &quot;ZAF&quot;: &quot;South Africa&quot;, &quot;ZMB&quot;: &quot;Zambia&quot;, &quot;ZWE&quot;: &quot;Zimbabwe&quot;}}"
+      data-tips="{&quot;system_id&quot;: &quot;Permanent identifier.&quot;, &quot;country&quot;: &quot;Country where it is used.&quot;, &quot;country_name&quot;: &quot;Country name.&quot;, &quot;sector&quot;: &quot;Sector it serves.&quot;, &quot;system_name&quot;: &quot;Name used in the country.&quot;, &quot;other_names&quot;: &quot;Acronyms, former names, translations.&quot;, &quot;system_type&quot;: &quot;What it does.&quot;, &quot;description&quot;: &quot;What it does and for whom.&quot;, &quot;status&quot;: &quot;Where it stands now.&quot;, &quot;latest_evidence&quot;: &quot;Date of the most recent evidence for status.&quot;, &quot;start_year&quot;: &quot;Year first used with real data.&quot;, &quot;end_year&quot;: &quot;Year it stopped.&quot;, &quot;replaced_by&quot;: &quot;System that took over.&quot;, &quot;scale&quot;: &quot;How widely it is used.&quot;, &quot;sites_connected&quot;: &quot;Sites using it.&quot;, &quot;sites_date&quot;: &quot;Date of sites_connected.&quot;, &quot;record_reach&quot;: &quot;Where a patient&#x27;s record can be opened. Patient records only.&quot;, &quot;product&quot;: &quot;Software it is built on.&quot;, &quot;developer&quot;: &quot;Who develops the product.&quot;, &quot;developer_country&quot;: &quot;Country of the developer.&quot;, &quot;licence_type&quot;: &quot;Open source, proprietary or other.&quot;, &quot;software_basis&quot;: &quot;How the software was obtained.&quot;, &quot;hosting_type&quot;: &quot;Where the data is held.&quot;, &quot;hosting_country&quot;: &quot;Country holding the data.&quot;, &quot;owner&quot;: &quot;Has the legal or stated right to the system.&quot;, &quot;manager&quot;: &quot;Runs it day to day.&quot;, &quot;supplier&quot;: &quot;Provides or builds the software.&quot;, &quot;supplier_country&quot;: &quot;Where each supplier is registered.&quot;, &quot;implementer&quot;: &quot;Installs it and trains users.&quot;, &quot;funder&quot;: &quot;Pays for it.&quot;, &quot;deal_ids&quot;: &quot;Matching rows in Corpus&#x27;s finance data.&quot;, &quot;confidence&quot;: &quot;How well the row is supported.&quot;, &quot;comments&quot;: &quot;Conflicts, competing figures, caveats.&quot;, &quot;source_urls&quot;: &quot;Every source the row rests on.&quot;, &quot;raw_slugs&quot;: &quot;Catalogue records among those sources.&quot;, &quot;last_checked&quot;: &quot;Date last searched for news.&quot;}"
+      data-badges="{}"
+      data-detail="description, other_names, start_year, end_year, replaced_by, sites_connected, sites_date, record_reach, developer, developer_country, licence_type, software_basis, hosting_type, hosting_country, manager, supplier_country, implementer, comments, source_urls, last_checked, system_id"
+      data-sort="country:asc"
+      data-empty="No system matches those filters.">
+      <div class="dt-controls">
+        <span class="dt-title">Africa &mdash; health systems</span>
+        <span class="dt-count">926 rows</span>
+        <a class="btn btn--sm" href="sector-systems-2026-12-31.csv" download>&darr; CSV</a>
+        <a class="btn btn--sm" href="../metadata/#health-systems">Metadata</a>
+      </div>
+      <noscript>
+        <p>The first 100 of 926 rows. <a href="sector-systems-2026-12-31.csv">Download the CSV</a> for every row and field.</p>
+      </noscript>
+      <div class="dt-baked"><table class="data-table" style="width:1899px"><colgroup><col style="width:118px"><col style="width:278px"><col style="width:234px"><col style="width:111px"><col style="width:98px"><col style="width:118px"><col style="width:132px"><col style="width:214px"><col style="width:397px"><col style="width:96px"><col style="width:103px"></colgroup><thead><tr><th class="sort-asc">country</th><th>system_​name</th><th>system_​type</th><th>status</th><th>scale</th><th>product</th><th>owner</th><th>supplier</th><th>funder</th><th>latest_​evidence</th><th>confidence</th></tr></thead>
+<tbody>
+<tr><td><span class="dt-cell">Algeria</span></td><td><span class="dt-cell">Dossier médical électronique (DME)</span></td><td><span class="dt-cell">Patient records</span></td><td><span class="dt-cell">In use</span></td><td><span class="dt-cell">Most sites nationally</span></td><td></td><td></td><td><span class="dt-cell">Ministry of Health, Directorate of Information Systems and Informatics</span></td><td><span class="dt-cell">Government of Algeria</span></td><td><span class="dt-cell">2026-12-29</span></td><td><span class="dt-cell">High</span></td></tr>
+<tr><td><span class="dt-cell">Algeria</span></td><td><span class="dt-cell">Logiciel Patient</span></td><td><span class="dt-cell">Hospital administration</span></td><td><span class="dt-cell">In use</span></td><td><span class="dt-cell">Most sites nationally</span></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2022</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Algeria</span></td><td><span class="dt-cell">DEMDZ</span></td><td><span class="dt-cell">Patient records</span></td><td><span class="dt-cell">Unconfirmed</span></td><td><span class="dt-cell">Some sites</span></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2019-04</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Algeria</span></td><td><span class="dt-cell">Système Chifa</span></td><td><span class="dt-cell">Health insurance and claims</span></td><td><span class="dt-cell">In use</span></td><td><span class="dt-cell">All intended sites</span></td><td></td><td></td><td><span class="dt-cell">Gemalto</span></td><td><span class="dt-cell">CNAS</span></td><td><span class="dt-cell">2025-05-22</span></td><td><span class="dt-cell">High</span></td></tr>
+<tr><td><span class="dt-cell">Algeria</span></td><td><span class="dt-cell">DHIS2, Ministère de la Santé</span></td><td><span class="dt-cell">Routine health statistics</span></td><td><span class="dt-cell">Rolling out</span></td><td></td><td><span class="dt-cell">DHIS2</span></td><td></td><td></td><td></td><td><span class="dt-cell">2024</span></td><td><span class="dt-cell">Medium</span></td></tr>
+<tr><td><span class="dt-cell">Algeria</span></td><td><span class="dt-cell">Plateforme de déclaration des maladies à déclaration obligatoire</span></td><td><span class="dt-cell">Disease surveillance</span></td><td><span class="dt-cell">Planned</span></td><td></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2026-03-10</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Algeria</span></td><td><span class="dt-cell">Réseau des registres du cancer (CanReg5)</span></td><td><span class="dt-cell">Disease surveillance</span></td><td><span class="dt-cell">In use</span></td><td><span class="dt-cell">Some sites</span></td><td><span class="dt-cell">CanReg5</span></td><td></td><td></td><td></td><td><span class="dt-cell">2024</span></td><td><span class="dt-cell">Medium</span></td></tr>
+<tr><td><span class="dt-cell">Algeria</span></td><td><span class="dt-cell">Go.Data, camps de réfugiés sahraouis</span></td><td><span class="dt-cell">Disease surveillance</span></td><td><span class="dt-cell">In use</span></td><td></td><td><span class="dt-cell">Go.Data</span></td><td></td><td></td><td></td><td><span class="dt-cell">2021</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Algeria</span></td><td><span class="dt-cell">Plateforme de commandes et de suivi des stocks de la PCH</span></td><td><span class="dt-cell">Supply chain and logistics</span></td><td><span class="dt-cell">In use</span></td><td><span class="dt-cell">Most sites nationally</span></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2025-09-23</span></td><td><span class="dt-cell">High</span></td></tr>
+<tr><td><span class="dt-cell">Algeria</span></td><td><span class="dt-cell">Système national de veille et d'alerte pour l'approvisionnement en produits pharmaceutiques</span></td><td><span class="dt-cell">Supply chain and logistics</span></td><td><span class="dt-cell">Planned</span></td><td></td><td></td><td></td><td><span class="dt-cell">Haut-Commissariat à la numérisation</span></td><td></td><td><span class="dt-cell">2025-01-26</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Algeria</span></td><td><span class="dt-cell">Système d'information pharmaceutique national</span></td><td><span class="dt-cell">Supply chain and logistics</span></td><td><span class="dt-cell">In use</span></td><td></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2021</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Algeria</span></td><td><span class="dt-cell">e-Tasjil</span></td><td><span class="dt-cell">Medicines regulation</span></td><td><span class="dt-cell">In use</span></td><td></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2025-09-25</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Algeria</span></td><td><span class="dt-cell">VigiFlow, Centre national de pharmacovigilance et de matériovigilance</span></td><td><span class="dt-cell">Medicines regulation</span></td><td><span class="dt-cell">In use</span></td><td></td><td><span class="dt-cell">VigiFlow</span></td><td></td><td><span class="dt-cell">Uppsala Monitoring Centre</span></td><td></td><td><span class="dt-cell">2025-01</span></td><td><span class="dt-cell">Medium</span></td></tr>
+<tr><td><span class="dt-cell">Algeria</span></td><td><span class="dt-cell">Plateforme nationale de rendez-vous de radiothérapie</span></td><td><span class="dt-cell">Hospital administration</span></td><td><span class="dt-cell">Planned</span></td><td></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2026-12-29</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Algeria</span></td><td><span class="dt-cell">Plateforme des ressources humaines de la santé</span></td><td><span class="dt-cell">Health workforce</span></td><td><span class="dt-cell">Planned</span></td><td></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2026-07-28</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Angola</span></td><td><span class="dt-cell">DHIS2 (national health information system, SIS Angola)</span></td><td><span class="dt-cell">Routine health statistics</span></td><td><span class="dt-cell">In use</span></td><td></td><td><span class="dt-cell">DHIS2</span></td><td></td><td></td><td></td><td><span class="dt-cell">2026-07</span></td><td><span class="dt-cell">High</span></td></tr>
+<tr><td><span class="dt-cell">Angola</span></td><td><span class="dt-cell">SIS-C (national community health information system)</span></td><td><span class="dt-cell">Community health</span></td><td><span class="dt-cell">In use</span></td><td></td><td><span class="dt-cell">DHIS2</span></td><td></td><td></td><td></td><td><span class="dt-cell">2023-02</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Angola</span></td><td><span class="dt-cell">SIS-C HIV (community HIV information system)</span></td><td><span class="dt-cell">Community health</span></td><td><span class="dt-cell">In use</span></td><td></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2023-02</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Angola</span></td><td><span class="dt-cell">DHIS2 malaria case-based tracker</span></td><td><span class="dt-cell">Disease surveillance</span></td><td><span class="dt-cell">Pilot</span></td><td></td><td><span class="dt-cell">DHIS2</span></td><td></td><td></td><td><span class="dt-cell">Global Fund</span></td><td><span class="dt-cell">2023-09</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Angola</span></td><td><span class="dt-cell">Tuberculosis electronic medical record (Luanda)</span></td><td><span class="dt-cell">Patient records; Disease programme case management</span></td><td><span class="dt-cell">Pilot</span></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">Italian Agency for Development Cooperation</span></td><td><span class="dt-cell">2023-02</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Angola</span></td><td><span class="dt-cell">eSURV Companion</span></td><td><span class="dt-cell">Disease surveillance</span></td><td><span class="dt-cell">Rolling out</span></td><td></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2026-09-28</span></td><td><span class="dt-cell">High</span></td></tr>
+<tr><td><span class="dt-cell">Angola</span></td><td><span class="dt-cell">SIGRH (health human resources information and management system)</span></td><td><span class="dt-cell">Health workforce</span></td><td><span class="dt-cell">In use</span></td><td></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2026-02-03</span></td><td><span class="dt-cell">High</span></td></tr>
+<tr><td><span class="dt-cell">Angola</span></td><td><span class="dt-cell">IOTA (Issue Order Transfer Application)</span></td><td><span class="dt-cell">Supply chain and logistics</span></td><td><span class="dt-cell">In use</span></td><td></td><td><span class="dt-cell">IOTA</span></td><td></td><td><span class="dt-cell">Logistimo</span></td><td></td><td><span class="dt-cell">2026-02</span></td><td><span class="dt-cell">High</span></td></tr>
+<tr><td><span class="dt-cell">Angola</span></td><td><span class="dt-cell">ARMED digital licensing platform</span></td><td><span class="dt-cell">Medicines regulation</span></td><td><span class="dt-cell">In use</span></td><td></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2026-11-25</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Angola</span></td><td><span class="dt-cell">Apolo laboratory information system</span></td><td><span class="dt-cell">Laboratory</span></td><td><span class="dt-cell">In use</span></td><td></td><td><span class="dt-cell">Apolo</span></td><td></td><td></td><td><span class="dt-cell">US CDC (PEPFAR)</span></td><td><span class="dt-cell">2024</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Angola</span></td><td><span class="dt-cell">Teramed hospital management and appointment booking system</span></td><td><span class="dt-cell">Hospital administration</span></td><td><span class="dt-cell">Rolling out</span></td><td></td><td><span class="dt-cell">Baika+Saúde</span></td><td></td><td><span class="dt-cell">Teramed Sistemas de Saúde</span></td><td></td><td><span class="dt-cell">2026-12-05</span></td><td><span class="dt-cell">Medium</span></td></tr>
+<tr><td><span class="dt-cell">Angola</span></td><td><span class="dt-cell">National health system platform with clinical history repository</span></td><td><span class="dt-cell">Patient records</span></td><td><span class="dt-cell">Planned</span></td><td></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2024-07</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Benin</span></td><td><span class="dt-cell">Système National d'Information et de Gestion Sanitaires (SNIGS)</span></td><td><span class="dt-cell">Routine health statistics</span></td><td><span class="dt-cell">In use</span></td><td><span class="dt-cell">Most sites nationally</span></td><td><span class="dt-cell">DHIS2</span></td><td></td><td></td><td><span class="dt-cell">Enabel</span></td><td><span class="dt-cell">2025-10</span></td><td><span class="dt-cell">High</span></td></tr>
+<tr><td><span class="dt-cell">Benin</span></td><td><span class="dt-cell">Plateforme de surveillance SIMR (DHIS2)</span></td><td><span class="dt-cell">Disease surveillance</span></td><td><span class="dt-cell">In use</span></td><td><span class="dt-cell">Most sites nationally</span></td><td><span class="dt-cell">DHIS2</span></td><td></td><td></td><td></td><td><span class="dt-cell">2025</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Benin</span></td><td><span class="dt-cell">eSIGL</span></td><td><span class="dt-cell">Supply chain and logistics</span></td><td><span class="dt-cell">In use</span></td><td><span class="dt-cell">Most sites nationally</span></td><td></td><td></td><td><span class="dt-cell">Chemonics International</span></td><td><span class="dt-cell">USAID</span></td><td><span class="dt-cell">2025-06</span></td><td><span class="dt-cell">High</span></td></tr>
+<tr><td><span class="dt-cell">Benin</span></td><td><span class="dt-cell">SIIL (OpenLMIS)</span></td><td><span class="dt-cell">Supply chain and logistics</span></td><td><span class="dt-cell">In use</span></td><td><span class="dt-cell">Some sites</span></td><td><span class="dt-cell">OpenLMIS</span></td><td></td><td></td><td><span class="dt-cell">USAID</span></td><td><span class="dt-cell">2021-09</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Benin</span></td><td><span class="dt-cell">AlafiaComm</span></td><td><span class="dt-cell">Community health</span></td><td><span class="dt-cell">In use</span></td><td><span class="dt-cell">Most sites nationally</span></td><td><span class="dt-cell">CommCare</span></td><td><span class="dt-cell">Ministry of Health</span></td><td></td><td><span class="dt-cell">USAID</span></td><td><span class="dt-cell">2026-03</span></td><td><span class="dt-cell">High</span></td></tr>
+<tr><td><span class="dt-cell">Benin</span></td><td><span class="dt-cell">Système d'Information Hospitalier (SIH)</span></td><td><span class="dt-cell">Patient records</span></td><td><span class="dt-cell">Planned</span></td><td></td><td></td><td><span class="dt-cell">Ministry of Health</span></td><td></td><td></td><td><span class="dt-cell">2026-11-17</span></td><td><span class="dt-cell">Medium</span></td></tr>
+<tr><td><span class="dt-cell">Benin</span></td><td><span class="dt-cell">E-tracker VIH</span></td><td><span class="dt-cell">Disease programme case management</span></td><td><span class="dt-cell">In use</span></td><td></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2023-04</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Benin</span></td><td><span class="dt-cell">Système d'information de l'assurance maladie ARCH</span></td><td><span class="dt-cell">Health insurance and claims</span></td><td><span class="dt-cell">In use</span></td><td></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2020</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Benin</span></td><td><span class="dt-cell">iHRIS</span></td><td><span class="dt-cell">Health workforce</span></td><td><span class="dt-cell">Discontinued</span></td><td><span class="dt-cell">Some sites</span></td><td><span class="dt-cell">iHRIS</span></td><td></td><td></td><td><span class="dt-cell">Enabel</span></td><td><span class="dt-cell">2026-09</span></td><td><span class="dt-cell">Medium</span></td></tr>
+<tr><td><span class="dt-cell">Benin</span></td><td><span class="dt-cell">Système d'Information et de Gestion des Ressources Humaines en Santé (SIGRHS)</span></td><td><span class="dt-cell">Health workforce</span></td><td><span class="dt-cell">Planned</span></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">Enabel</span></td><td><span class="dt-cell">2026-09</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Benin</span></td><td><span class="dt-cell">VigiFlow</span></td><td><span class="dt-cell">Medicines regulation</span></td><td><span class="dt-cell">In use</span></td><td></td><td><span class="dt-cell">VigiFlow</span></td><td></td><td></td><td></td><td><span class="dt-cell">2025</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Benin</span></td><td><span class="dt-cell">LabBook</span></td><td><span class="dt-cell">Laboratory</span></td><td><span class="dt-cell">Unconfirmed</span></td><td></td><td><span class="dt-cell">LabBook</span></td><td></td><td></td><td></td><td><span class="dt-cell">2019</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Benin</span></td><td><span class="dt-cell">Géoregistre des formations sanitaires (IASO)</span></td><td><span class="dt-cell">Facility registry</span></td><td><span class="dt-cell">In use</span></td><td></td><td><span class="dt-cell">IASO</span></td><td></td><td></td><td></td><td><span class="dt-cell">2026-03</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Botswana</span></td><td><span class="dt-cell">DHIS2, Ministry of Health</span></td><td><span class="dt-cell">Routine health statistics; Disease surveillance</span></td><td><span class="dt-cell">In use</span></td><td></td><td><span class="dt-cell">DHIS2</span></td><td></td><td></td><td></td><td><span class="dt-cell">2025-11-20</span></td><td><span class="dt-cell">High</span></td></tr>
+<tr><td><span class="dt-cell">Botswana</span></td><td><span class="dt-cell">Integrated Patient Management System (IPMS)</span></td><td><span class="dt-cell">Patient records; Hospital administration; Laboratory</span></td><td><span class="dt-cell">In use</span></td><td></td><td><span class="dt-cell">MEDITECH</span></td><td></td><td><span class="dt-cell">MEDITECH South Africa</span></td><td></td><td><span class="dt-cell">2025-11-20</span></td><td><span class="dt-cell">High</span></td></tr>
+<tr><td><span class="dt-cell">Botswana</span></td><td><span class="dt-cell">Patient Information Management System (PIMS)</span></td><td><span class="dt-cell">Patient records</span></td><td><span class="dt-cell">In use</span></td><td></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2025-11-20</span></td><td><span class="dt-cell">High</span></td></tr>
+<tr><td><span class="dt-cell">Botswana</span></td><td><span class="dt-cell">Botswana EMR, Ministry of Health</span></td><td><span class="dt-cell">Patient records</span></td><td><span class="dt-cell">Rolling out</span></td><td><span class="dt-cell">Some sites</span></td><td><span class="dt-cell">OpenMRS</span></td><td></td><td><span class="dt-cell">IntelliSOFT Consulting</span></td><td><span class="dt-cell">Government of Botswana; World Bank</span></td><td><span class="dt-cell">2026-03-05</span></td><td><span class="dt-cell">High</span></td></tr>
+<tr><td><span class="dt-cell">Botswana</span></td><td><span class="dt-cell">Hospital Electronic Health Record, Ministry of Health</span></td><td><span class="dt-cell">Patient records</span></td><td><span class="dt-cell">Planned</span></td><td></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2026-03-05</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Botswana</span></td><td><span class="dt-cell">e-Pulse</span></td><td><span class="dt-cell">Supply chain and logistics</span></td><td><span class="dt-cell">Rolling out</span></td><td></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2025-11-20</span></td><td><span class="dt-cell">Medium</span></td></tr>
+<tr><td><span class="dt-cell">Botswana</span></td><td><span class="dt-cell">Warehouse management system, Central Medical Stores</span></td><td><span class="dt-cell">Supply chain and logistics</span></td><td><span class="dt-cell">In use</span></td><td></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2025-09</span></td><td><span class="dt-cell">Medium</span></td></tr>
+<tr><td><span class="dt-cell">Botswana</span></td><td><span class="dt-cell">Botswana Regulatory Information Management System (BRIMS)</span></td><td><span class="dt-cell">Medicines regulation</span></td><td><span class="dt-cell">In use</span></td><td></td><td><span class="dt-cell">iRIMS</span></td><td></td><td></td><td><span class="dt-cell">World Bank</span></td><td><span class="dt-cell">2026-02-06</span></td><td><span class="dt-cell">High</span></td></tr>
+<tr><td><span class="dt-cell">Botswana</span></td><td><span class="dt-cell">eIDSR</span></td><td><span class="dt-cell">Disease surveillance</span></td><td><span class="dt-cell">Planned</span></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">World Bank</span></td><td><span class="dt-cell">2025-10-30</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Botswana</span></td><td><span class="dt-cell">Health Facility Registry, Ministry of Health</span></td><td><span class="dt-cell">Facility registry</span></td><td><span class="dt-cell">Planned</span></td><td></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2026-03-05</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Botswana</span></td><td><span class="dt-cell">iHRIS, Ministry of Health</span></td><td><span class="dt-cell">Health workforce</span></td><td><span class="dt-cell">In use</span></td><td></td><td><span class="dt-cell">iHRIS</span></td><td></td><td></td><td><span class="dt-cell">USAID</span></td><td><span class="dt-cell">2024</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Botswana</span></td><td><span class="dt-cell">Digital community health information system, DHIS2 Tracker</span></td><td><span class="dt-cell">Community health</span></td><td><span class="dt-cell">Rolling out</span></td><td><span class="dt-cell">Some sites</span></td><td><span class="dt-cell">DHIS2</span></td><td></td><td></td><td></td><td><span class="dt-cell">2025-02</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Botswana</span></td><td><span class="dt-cell">OpenMRS tuberculosis records, Ministry of Health</span></td><td><span class="dt-cell">Disease programme case management</span></td><td><span class="dt-cell">Unconfirmed</span></td><td></td><td><span class="dt-cell">OpenMRS</span></td><td></td><td></td><td></td><td><span class="dt-cell">2019-10</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Botswana</span></td><td><span class="dt-cell">National Data Warehouse, Ministry of Health</span></td><td><span class="dt-cell">Disease surveillance</span></td><td><span class="dt-cell">In use</span></td><td></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2021-10-01</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Botswana</span></td><td><span class="dt-cell">National Health Intelligence Centre</span></td><td><span class="dt-cell">Routine health statistics</span></td><td><span class="dt-cell">Planned</span></td><td></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2026-03-05</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Burkina Faso</span></td><td><span class="dt-cell">Endos-BF</span></td><td><span class="dt-cell">Routine health statistics</span></td><td><span class="dt-cell">In use</span></td><td><span class="dt-cell">All intended sites</span></td><td><span class="dt-cell">DHIS2</span></td><td></td><td></td><td></td><td><span class="dt-cell">2026-07</span></td><td><span class="dt-cell">High</span></td></tr>
+<tr><td><span class="dt-cell">Burkina Faso</span></td><td><span class="dt-cell">Registre électronique de consultation (REC)</span></td><td><span class="dt-cell">Patient records</span></td><td><span class="dt-cell">In use</span></td><td><span class="dt-cell">Most sites nationally</span></td><td><span class="dt-cell">CommCare</span></td><td></td><td><span class="dt-cell">Dimagi</span></td><td><span class="dt-cell">Novartis Foundation</span></td><td><span class="dt-cell">2025-01</span></td><td><span class="dt-cell">High</span></td></tr>
+<tr><td><span class="dt-cell">Burkina Faso</span></td><td><span class="dt-cell">eSanteCom</span></td><td><span class="dt-cell">Community health</span></td><td><span class="dt-cell">Rolling out</span></td><td><span class="dt-cell">Some sites</span></td><td><span class="dt-cell">CommCare</span></td><td></td><td></td><td></td><td><span class="dt-cell">2025-09-08</span></td><td><span class="dt-cell">High</span></td></tr>
+<tr><td><span class="dt-cell">Burkina Faso</span></td><td><span class="dt-cell">PGA (Plateforme de Gestion des ASBC)</span></td><td><span class="dt-cell">Health workforce</span></td><td><span class="dt-cell">In use</span></td><td></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2025-09-08</span></td><td><span class="dt-cell">Medium</span></td></tr>
+<tr><td><span class="dt-cell">Burkina Faso</span></td><td><span class="dt-cell">LogRH</span></td><td><span class="dt-cell">Health workforce</span></td><td><span class="dt-cell">Discontinued</span></td><td></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2021</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Burkina Faso</span></td><td><span class="dt-cell">NetSIGL 2.0</span></td><td><span class="dt-cell">Supply chain and logistics</span></td><td><span class="dt-cell">In use</span></td><td><span class="dt-cell">Most sites nationally</span></td><td><span class="dt-cell">DHIS2</span></td><td></td><td></td><td><span class="dt-cell">USAID</span></td><td><span class="dt-cell">2026-09</span></td><td><span class="dt-cell">High</span></td></tr>
+<tr><td><span class="dt-cell">Burkina Faso</span></td><td><span class="dt-cell">NetSIGL-SMT</span></td><td><span class="dt-cell">Supply chain and logistics</span></td><td><span class="dt-cell">Pilot</span></td><td><span class="dt-cell">Some sites</span></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2024-08</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Burkina Faso</span></td><td><span class="dt-cell">SIGRAMU</span></td><td><span class="dt-cell">Health insurance and claims</span></td><td><span class="dt-cell">Rolling out</span></td><td></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2026-11-27</span></td><td><span class="dt-cell">Medium</span></td></tr>
+<tr><td><span class="dt-cell">Burkina Faso</span></td><td><span class="dt-cell">E-Gratuité</span></td><td><span class="dt-cell">Health insurance and claims</span></td><td><span class="dt-cell">In use</span></td><td><span class="dt-cell">All intended sites</span></td><td><span class="dt-cell">DHIS2</span></td><td></td><td></td><td></td><td><span class="dt-cell">2024-01</span></td><td><span class="dt-cell">Medium</span></td></tr>
+<tr><td><span class="dt-cell">Burkina Faso</span></td><td><span class="dt-cell">Facture Individuelle de Soins (FIS)</span></td><td><span class="dt-cell">Health insurance and claims</span></td><td><span class="dt-cell">Rolling out</span></td><td><span class="dt-cell">Some sites</span></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2024-04-30</span></td><td><span class="dt-cell">Medium</span></td></tr>
+<tr><td><span class="dt-cell">Burkina Faso</span></td><td><span class="dt-cell">E-flux financier</span></td><td><span class="dt-cell">Hospital administration</span></td><td><span class="dt-cell">Pilot</span></td><td><span class="dt-cell">Some sites</span></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2024-01</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Burkina Faso</span></td><td><span class="dt-cell">OpenClinic GA (hospitals)</span></td><td><span class="dt-cell">Hospital administration</span></td><td><span class="dt-cell">Pilot</span></td><td><span class="dt-cell">Some sites</span></td><td><span class="dt-cell">OpenClinic GA</span></td><td></td><td></td><td></td><td><span class="dt-cell">2025-07-18</span></td><td><span class="dt-cell">High</span></td></tr>
+<tr><td><span class="dt-cell">Burkina Faso</span></td><td><span class="dt-cell">Tracker TB/VIH</span></td><td><span class="dt-cell">Disease programme case management</span></td><td><span class="dt-cell">In use</span></td><td></td><td><span class="dt-cell">DHIS2</span></td><td></td><td></td><td></td><td><span class="dt-cell">2024-07</span></td><td><span class="dt-cell">High</span></td></tr>
+<tr><td><span class="dt-cell">Burkina Faso</span></td><td><span class="dt-cell">ESOPE</span></td><td><span class="dt-cell">Disease programme case management; Patient records</span></td><td><span class="dt-cell">Unconfirmed</span></td><td></td><td></td><td></td><td><span class="dt-cell">Epiconcept</span></td><td></td><td><span class="dt-cell">2015-05</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Burkina Faso</span></td><td><span class="dt-cell">MS-Surveillance</span></td><td><span class="dt-cell">Disease surveillance</span></td><td><span class="dt-cell">In use</span></td><td></td><td><span class="dt-cell">DHIS2</span></td><td></td><td></td><td></td><td><span class="dt-cell">2025-01</span></td><td><span class="dt-cell">Medium</span></td></tr>
+<tr><td><span class="dt-cell">Burkina Faso</span></td><td><span class="dt-cell">Plateforme électronique One Health</span></td><td><span class="dt-cell">Disease surveillance</span></td><td><span class="dt-cell">In use</span></td><td><span class="dt-cell">Some sites</span></td><td><span class="dt-cell">DHIS2</span></td><td></td><td></td><td><span class="dt-cell">USAID</span></td><td><span class="dt-cell">2024</span></td><td><span class="dt-cell">Medium</span></td></tr>
+<tr><td><span class="dt-cell">Burkina Faso</span></td><td><span class="dt-cell">STELAB</span></td><td><span class="dt-cell">Laboratory</span></td><td><span class="dt-cell">In use</span></td><td></td><td></td><td></td><td><span class="dt-cell">Davycas International</span></td><td><span class="dt-cell">WHO; CDC; USAID</span></td><td><span class="dt-cell">2023</span></td><td><span class="dt-cell">Medium</span></td></tr>
+<tr><td><span class="dt-cell">Burkina Faso</span></td><td><span class="dt-cell">LabBook</span></td><td><span class="dt-cell">Laboratory</span></td><td><span class="dt-cell">Rolling out</span></td><td></td><td><span class="dt-cell">LabBook</span></td><td></td><td></td><td><span class="dt-cell">Fondation Mérieux</span></td><td><span class="dt-cell">2022-09-20</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Burkina Faso</span></td><td><span class="dt-cell">ANRP regulatory information system (iRIMS)</span></td><td><span class="dt-cell">Medicines regulation</span></td><td><span class="dt-cell">Planned</span></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">AUDA-NEPAD</span></td><td><span class="dt-cell">2025-05</span></td><td><span class="dt-cell">Medium</span></td></tr>
+<tr><td><span class="dt-cell">Burkina Faso</span></td><td><span class="dt-cell">Med Safety</span></td><td><span class="dt-cell">Medicines regulation</span></td><td><span class="dt-cell">In use</span></td><td></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2022-12-31</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Burkina Faso</span></td><td><span class="dt-cell">Liste maîtresse des formations sanitaires (MFL)</span></td><td><span class="dt-cell">Facility registry</span></td><td><span class="dt-cell">Rolling out</span></td><td></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2025-09-08</span></td><td><span class="dt-cell">Medium</span></td></tr>
+<tr><td><span class="dt-cell">Burkina Faso</span></td><td><span class="dt-cell">Répertoire des données du paludisme (ReDoP-BF)</span></td><td><span class="dt-cell">Routine health statistics</span></td><td><span class="dt-cell">In use</span></td><td></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2025-01</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Burundi</span></td><td><span class="dt-cell">SNIS</span></td><td><span class="dt-cell">Routine health statistics; Disease surveillance</span></td><td><span class="dt-cell">In use</span></td><td></td><td><span class="dt-cell">DHIS2</span></td><td></td><td></td><td><span class="dt-cell">Belgium; U.S. Department of State</span></td><td><span class="dt-cell">2026-06-18</span></td><td><span class="dt-cell">High</span></td></tr>
+<tr><td><span class="dt-cell">Burundi</span></td><td><span class="dt-cell">SIDAInfo</span></td><td><span class="dt-cell">Patient records; Disease programme case management</span></td><td><span class="dt-cell">In use</span></td><td><span class="dt-cell">Most sites nationally</span></td><td></td><td></td><td></td><td><span class="dt-cell">PEPFAR; U.S. Department of State</span></td><td><span class="dt-cell">2026-06-18</span></td><td><span class="dt-cell">High</span></td></tr>
+<tr><td><span class="dt-cell">Burundi</span></td><td><span class="dt-cell">IBIPIMO</span></td><td><span class="dt-cell">Laboratory</span></td><td><span class="dt-cell">In use</span></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">PEPFAR; U.S. Department of State</span></td><td><span class="dt-cell">2026-06-18</span></td><td><span class="dt-cell">High</span></td></tr>
+<tr><td><span class="dt-cell">Burundi</span></td><td><span class="dt-cell">eLMIS Medexis</span></td><td><span class="dt-cell">Supply chain and logistics</span></td><td><span class="dt-cell">In use</span></td><td><span class="dt-cell">All intended sites</span></td><td></td><td></td><td></td><td><span class="dt-cell">Netherlands; U.S. Department of State</span></td><td><span class="dt-cell">2026-06-25</span></td><td><span class="dt-cell">High</span></td></tr>
+<tr><td><span class="dt-cell">Burundi</span></td><td><span class="dt-cell">OpenClinic</span></td><td><span class="dt-cell">Hospital administration</span></td><td><span class="dt-cell">In use</span></td><td><span class="dt-cell">Some sites</span></td><td><span class="dt-cell">OpenClinic GA</span></td><td></td><td></td><td><span class="dt-cell">Belgium; European Union</span></td><td><span class="dt-cell">2025</span></td><td><span class="dt-cell">High</span></td></tr>
+<tr><td><span class="dt-cell">Burundi</span></td><td><span class="dt-cell">Quick Soft</span></td><td><span class="dt-cell">Hospital administration</span></td><td><span class="dt-cell">In use</span></td><td><span class="dt-cell">Some sites</span></td><td><span class="dt-cell">Quick Soft</span></td><td></td><td></td><td></td><td><span class="dt-cell">2025</span></td><td><span class="dt-cell">Medium</span></td></tr>
+<tr><td><span class="dt-cell">Burundi</span></td><td><span class="dt-cell">LabWare</span></td><td><span class="dt-cell">Laboratory</span></td><td><span class="dt-cell">In use</span></td><td><span class="dt-cell">One site</span></td><td><span class="dt-cell">LabWare</span></td><td></td><td></td><td></td><td><span class="dt-cell">2023-03</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Burundi</span></td><td><span class="dt-cell">OpenRBF</span></td><td><span class="dt-cell">Health insurance and claims</span></td><td><span class="dt-cell">In use</span></td><td><span class="dt-cell">Most sites nationally</span></td><td><span class="dt-cell">OpenRBF</span></td><td></td><td></td><td></td><td><span class="dt-cell">2023-03</span></td><td><span class="dt-cell">Medium</span></td></tr>
+<tr><td><span class="dt-cell">Burundi</span></td><td><span class="dt-cell">Système d'Information de la MFP</span></td><td><span class="dt-cell">Health insurance and claims</span></td><td><span class="dt-cell">In use</span></td><td></td><td></td><td></td><td><span class="dt-cell">ITEC</span></td><td></td><td><span class="dt-cell">2023-11-24</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Burundi</span></td><td><span class="dt-cell">Computerised Carte d'Assistance Médicale</span></td><td><span class="dt-cell">Health insurance and claims</span></td><td><span class="dt-cell">Pilot</span></td><td><span class="dt-cell">Some sites</span></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2023-03</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Burundi</span></td><td><span class="dt-cell">Carte sanitaire dynamique</span></td><td><span class="dt-cell">Facility registry</span></td><td><span class="dt-cell">In use</span></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">UNDP</span></td><td><span class="dt-cell">2025-03-18</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Burundi</span></td><td><span class="dt-cell">SIARP</span></td><td><span class="dt-cell">Disease surveillance</span></td><td><span class="dt-cell">In use</span></td><td></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2023-03</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Burundi</span></td><td><span class="dt-cell">e-Surv Compagnon</span></td><td><span class="dt-cell">Disease surveillance</span></td><td><span class="dt-cell">In use</span></td><td></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2024</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Burundi</span></td><td><span class="dt-cell">DHIS2 Tracker surveillance platform</span></td><td><span class="dt-cell">Disease surveillance</span></td><td><span class="dt-cell">Planned</span></td><td></td><td><span class="dt-cell">DHIS2</span></td><td></td><td></td><td><span class="dt-cell">U.S. Department of State</span></td><td><span class="dt-cell">2026-02-06</span></td><td><span class="dt-cell">Medium</span></td></tr>
+<tr><td><span class="dt-cell">Burundi</span></td><td><span class="dt-cell">Pharmacovigilance reporting by ODK</span></td><td><span class="dt-cell">Medicines regulation</span></td><td><span class="dt-cell">Planned</span></td><td></td><td><span class="dt-cell">ODK</span></td><td></td><td></td><td></td><td><span class="dt-cell">2021-07-14</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Burundi</span></td><td><span class="dt-cell">ABREMA-RIMS</span></td><td><span class="dt-cell">Medicines regulation</span></td><td><span class="dt-cell">Planned</span></td><td></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2026</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Burundi</span></td><td><span class="dt-cell">ABREMA module of the electronic single window</span></td><td><span class="dt-cell">Medicines regulation</span></td><td><span class="dt-cell">In use</span></td><td></td><td><span class="dt-cell">ASYCUDA</span></td><td></td><td></td><td></td><td><span class="dt-cell">2026-02-17</span></td><td><span class="dt-cell">Medium</span></td></tr>
+<tr><td><span class="dt-cell">Burundi</span></td><td><span class="dt-cell">Sage Ligne 100, CAMEBU</span></td><td><span class="dt-cell">Supply chain and logistics</span></td><td><span class="dt-cell">Unconfirmed</span></td><td></td><td><span class="dt-cell">Sage</span></td><td></td><td></td><td><span class="dt-cell">U.S. Department of State</span></td><td><span class="dt-cell">2019</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Burundi</span></td><td><span class="dt-cell">CHANEL</span></td><td><span class="dt-cell">Supply chain and logistics</span></td><td><span class="dt-cell">Unconfirmed</span></td><td></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2019</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Burundi</span></td><td><span class="dt-cell">Kira Mama</span></td><td><span class="dt-cell">Community health</span></td><td><span class="dt-cell">In use</span></td><td><span class="dt-cell">Some sites</span></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2023-03</span></td><td><span class="dt-cell">Medium</span></td></tr>
+<tr><td><span class="dt-cell">Burundi</span></td><td><span class="dt-cell">Gestion des intrants de l'iCCM</span></td><td><span class="dt-cell">Community health</span></td><td><span class="dt-cell">Pilot</span></td><td></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2023-03</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Burundi</span></td><td><span class="dt-cell">Connecting with Sarah</span></td><td><span class="dt-cell">Community health</span></td><td><span class="dt-cell">In use</span></td><td><span class="dt-cell">Some sites</span></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2023-03</span></td><td><span class="dt-cell">Low</span></td></tr>
+<tr><td><span class="dt-cell">Burundi</span></td><td><span class="dt-cell">M-Health, World Vision</span></td><td><span class="dt-cell">Community health</span></td><td><span class="dt-cell">Discontinued</span></td><td></td><td></td><td></td><td></td><td></td><td><span class="dt-cell">2023-03</span></td><td><span class="dt-cell">Low</span></td></tr>
+</tbody></table></div>
+    </div>
+
+    <div class="colophon">
+      <strong>About this table</strong>
+      <dl>
+        <dt>Built</dt><dd class="mono">2026-12-31</dd>
+        <dt>Edition</dt><dd class="mono">2026-12-31</dd>
+        <dt>This file</dt><dd><a href="sector-systems-2026-12-31.csv">sector-systems-2026-12-31.csv</a> &mdash; a dated edition, kept as published and never revised</dd>
+        <dt>Fields</dt><dd><a href="../metadata/#health-systems">What each column means</a> and its allowed values &mdash; also as <a href="../../metadata/sector-systems-metadata.csv">sector-systems-metadata.csv</a></dd>
+        <dt>Changes</dt><dd>Every addition and correction is logged, with its sources. The latest are below; all of them are in <a href="sector-systems-changes.csv">sector-systems-changes.csv</a></dd>
+        <dt>Licence</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></dd>
+      </dl>
+    </div>
+
+    <h2 class="section-heading" id="changes">Recent changes</h2>
+    <p class="table-note">The latest 1 of 1 change. <a class="btn btn--sm" href="sector-systems-changes.csv" download>&darr; All changes (CSV)</a></p>
+
+    <div class="table-scroll"><table class="data-table">
+      <thead><tr><th>Date</th><th>System</th><th>Change</th><th>What changed</th></tr></thead>
+      <tbody>
+        <tr><td class="mono">2026-12-31</td><td>All records</td><td>Imported</td><td>First edition: 926 health information systems in 54 countries.</td></tr>
+      </tbody>
+    </table></div>
+
+  </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p class="site-footer__copy"><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> 2026 Data Landscapers Ltd &nbsp;·&nbsp; Registered in the UK · Co. No. 16040544</p>
+    </div>
+  </footer>
+
+</div>
+<script src="../../assets/js/report-head.js?v=0441905f"></script>
+<script src="../../assets/js/datatable.js?v=d56b35d3"></script>
+<script>
+/* The table is drawn after load and is tens of thousands of pixels tall, so a jump to an anchor
+   below it (#changes) lands before the table exists and is then pushed off screen. Re-seat the
+   anchor as the table grows, until the reader scrolls for themselves or five seconds pass. */
+(function () {
+  var t = document.querySelector('.dl-datatable');
+  if (!t || !window.ResizeObserver) return;
+  var ro = new ResizeObserver(function () {
+    var h = location.hash && document.getElementById(location.hash.slice(1));
+    if (h && (t.compareDocumentPosition(h) & Node.DOCUMENT_POSITION_FOLLOWING)) h.scrollIntoView();
+  });
+  ro.observe(t);
+  function stop() { ro.disconnect(); }
+  ['wheel', 'touchstart', 'keydown'].forEach(function (e) { addEventListener(e, stop, { once: true, passive: true }); });
+  addEventListener('hashchange', function () { var h = document.getElementById(location.hash.slice(1)); if (h) h.scrollIntoView(); });
+  setTimeout(stop, 5000);
+})();
+</script>
+</body>
+</html>

@@ -40,6 +40,10 @@ Internet and phone shutdowns, social media blocks and network outages in African
 
 How far each African country has got towards ratifying the AfCFTA Protocol on Digital Trade, which sets common rules for data transfers, digital identity and payments.
 
+## index-sector-systems
+
+The information systems that run public health in each African country: what each does, where it is in use, and who owns, supplies and pays for it.
+
 ## index-catalogue
 
 A searchable index of all sources stored in the repository. While the full text of these sources cannot be shared for copyright reasons, they can all be accessed using the links provided.
@@ -105,6 +109,10 @@ Internet and phone shutdowns, social media blocks and network outages in force i
 ## dataset-digital-trade-protocol
 
 The position of all 54 African countries on the AfCFTA Protocol on Digital Trade: the furthest step each has taken, from a review of national law through cabinet and parliament to deposit of the instrument, with dates and sources.
+
+## dataset-sector-systems
+
+The management information systems that run public health in 54 African countries, one row per system: what it does, whether it is in use, how widely, the software it is built on, where the data is held, and who owns, runs, supplies and funds it, with sources.
 
 ## finance-slides-intro
 

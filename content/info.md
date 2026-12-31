@@ -159,6 +159,17 @@ We found no other country-by-country list of this protocol's status. The African
 Click a row to see the full record and its sources.
 
 
+## Health systems
+
+One row per named information system in public health: what it does, whether it is in use, and who owns, runs, supplies and pays for it. It covers national systems, and others that a public programme relies on across several facilities. The software of a single private hospital is left out. So are birth and death registration, vaccination registries, blood banks and telemedicine.
+
+**A blank means we found no source, not "no".** A missing row does not mean the country has no such system. Some countries publish far more than others, so the number of rows is a poor guide to how digital a health service is.
+
+"In use" and "Rolling out" need evidence from 2020 or later that the system works with real data. "Planned" includes systems ordered or launched without proof of use. "Unconfirmed" means it once ran and nothing since 2020 shows that it still does. Confidence says how well the row is supported: high needs two independent sources, one of them from 2024 or later.
+
+Click a row to see the full record and its sources. Health is the first sector; others will follow.
+
+
 ## Institution hosting
 
 This dataset shows who hosts the public internet services of Africa's strategic institutions, and how much of that hosting is with US cloud companies. It covers the presidency, ministries, regulators, security services, the largest banks and the payment systems in 54 countries, one row per institution. Each row splits the institution's working addresses between US cloud (Amazon, Microsoft, Google, Oracle), US online services such as Microsoft 365, shields such as Cloudflare that hide the real host, government or the institution's own systems, African data centres, telecoms networks and other foreign hosts. **The shares add up to 100 and are as of the scan date.** The scan sees websites, mail and name servers only, not where databases, payroll or core banking systems run.

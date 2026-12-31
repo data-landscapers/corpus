@@ -463,6 +463,9 @@ INDEX_PAGE = """<!DOCTYPE html>
     <h2 class="section-heading"><a href="digital-trade-protocol/">Digital trade protocol</a></h2>
 {digital_trade}
 
+    <h2 class="section-heading"><a href="sector-systems/">Health systems</a></h2>
+{systems}
+
     <h2 class="section-heading"><a href="../catalogue/">Catalogue</a></h2>
 {catalogue}
 
@@ -505,7 +508,7 @@ def build_metadata() -> None:
         feedback=feedback("Datasets — metadata", canonical),
         h1="Metadata", title="Datasets — metadata",
         description="What each column in the Data Landscapers datasets means: data centres, "
-                    "institution hosting, cyber incidents, internet shutdowns, the AfCFTA digital trade protocol, non-state finance, national budgets and the catalogue.",
+                    "institution hosting, cyber incidents, internet shutdowns, the AfCFTA digital trade protocol, health information systems, non-state finance, national budgets and the catalogue.",
         canonical=canonical, base=SITE_BASE, main=MAIN_SITE, body_class="",
         chrome=chrome("datasets", depth=2), foot=foot(depth=2),
         styles=styles(2, "methodology.css"), ga=ga(),
@@ -671,6 +674,7 @@ def main() -> int:
         cyber=indent(copy("datasets", "index-cyber-incidents")),
         shutdowns=indent(copy("datasets", "index-internet-shutdowns")),
         digital_trade=indent(copy("datasets", "index-digital-trade-protocol")),
+        systems=indent(copy("datasets", "index-sector-systems")),
         catalogue=indent(copy("datasets", "index-catalogue")),
         edition=edition, **counts)), encoding="utf-8")
     print(f"datasets: {NAME} {len(rows)} rows, edition {edition} -> site/datasets/")

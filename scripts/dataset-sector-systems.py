@@ -83,7 +83,7 @@ def template() -> str:
         ("No incident matches", "No system matches"),
         ('data-sort="date:desc"', 'data-sort="country:asc"'),
         ('        <a class="btn btn--sm" href="charts/">Charts</a>\n', ""),
-        ("../metadata/#cyber-incidents", "../metadata/#sector-systems"),
+        ("../metadata/#cyber-incidents", "../metadata/#health-systems"),
         ('      data-numeric="', '      data-multi="system_type,other_names,product,owner,manager,supplier,supplier_country,implementer,funder,hosting_type,hosting_country,developer_country"\n      data-numeric="'),
     ):
         t = c.swap(t, old, new)

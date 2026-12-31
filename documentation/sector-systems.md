@@ -3,7 +3,7 @@ type: design-note
 reader: cc
 title: sector-systems.md — the sector management information systems dataset
 last_reviewed: 2026-12-31
-status: three countries collected (Ghana, Kenya, Zambia), 51 seeded with pieces, not published
+status: health published 31 December 2026, 54 countries and 926 rows, at /datasets/sector-systems/
 ---
 
 # Sector systems
@@ -75,14 +75,15 @@ A **piece** is one system named in one held record, with whatever else that reco
 Haiku found 84% of Sonnet's pieces and 71 that Sonnet had not; some of those are not health systems. That is good enough to extract, not to fill.
 
 - **The three collected countries gained five cells**: searching had already found nearly everything. Of 17 first offers, 10 were refused and 4 confirmed: a strategy's start year read as the system's, "the Agency" as a manager.
-- **The other 51 countries have 1,729 pieces**, from Burundi's 70 to Seychelles' 3. They are where collection starts: read a country's pieces before searching.
+- Collection starts from the pieces: read a country's pieces before searching.
+- **Join before the second read, never after.** On 31 December a join run last put back five values the second reader had just removed; they were taken out by hand.
 - A name two rows share joins neither. A generic name, "HMIS", is left unjoined.
 
 ## Registers and cost
 
 *(R232, 31 December 2026.)* `lookups/system-registers.csv` holds what the public registers say, by country. **They add little.** DHIS2's list names 47 of the 54 and OpenMRS's 35, without saying which system or sector. OpenMRS's list of version 3 sites names four national systems. GovTech asks for the names of finance, tax, payroll, customs and procurement systems, none in health: it is the seed for those sectors. DPI Map covers identity, payments and data exchange only. OpenMRS's Atlas needs a login, and WHO's Digital Health Atlas did not answer.
 
-**Three countries cost US$9.70 at list price, US$3.20 each**: about US$1.75 for the collector, US$0.60 for the second reader and the rest for the session that ran them. The other 51 would cost about US$165, some 8 points of a week's allowance.
+**Three countries cost US$9.70 at list price, US$3.20 each**: about US$1.75 for the collector, US$0.60 for the second reader and the rest for the session that ran them. The other 51 followed on 31 December 2026, each with a second read.
 
 ## A new row from pieces
 

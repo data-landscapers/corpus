@@ -14578,11 +14578,12 @@ date,page,rows,bytes_gz,elements
 2026-12-31,countries/ZWE/all-finance.html,198,17330,2438
 2026-12-31,countries/ZWE/budgets.html,112,23925,2671
 2026-12-31,countries/ZWE/finance.html,86,17154,2347
-2026-12-31,datasets/cyber-incidents/index.html,178,46638,2241
-2026-12-31,datasets/data-centres/index.html,681,551570,2945
-2026-12-31,datasets/digital-trade-protocol/index.html,54,2988,993
-2026-12-31,datasets/institution-hosting/index.html,1830,58327,2664
-2026-12-31,datasets/internet-shutdowns/index.html,93,26495,2098
+2026-12-31,datasets/cyber-incidents/index.html,178,46638,2247
+2026-12-31,datasets/data-centres/index.html,681,551570,2951
+2026-12-31,datasets/digital-trade-protocol/index.html,54,2988,996
+2026-12-31,datasets/institution-hosting/index.html,1830,58327,2667
+2026-12-31,datasets/internet-shutdowns/index.html,93,26495,2104
+2026-12-31,datasets/sector-systems/index.html,926,230718,2628
 2026-12-31,finance/all/index.html,14109,1284119,2735
 2026-12-31,finance/budgets/index.html,12651,1271802,2760
 2026-12-31,finance/index.html,6103,1571252,2949

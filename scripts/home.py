@@ -387,6 +387,10 @@ TEMPLATE = """<!DOCTYPE html>
           <span class="card__name">Digital trade protocol</span>
           <span class="card__text">How close each country is to ratifying.</span>
         </a>
+        <a class="card" href="{base}/datasets/sector-systems/">
+          <span class="card__name">Health systems</span>
+          <span class="card__text">The software that runs public health.</span>
+        </a>
         <a class="card" href="{base}/datasets/institution-hosting/">
           <span class="card__name">Hosting</span>
           <span class="card__text">Where state websites and email are hosted.</span>

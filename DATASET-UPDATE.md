@@ -58,4 +58,4 @@ python scripts/system-pieces.py --nightly   # takes last night's answers, sends 
 python scripts/system-pieces.py --offers    # cells a session could fill
 ```
 
-For each offer, open the record and set `reader` in `pieces.csv` to `confirmed` or `refused`; then `--join`. Commit the folder and the log. The dataset is not published, so nothing renders.
+For each offer, open the record and set `reader` in `pieces.csv` to `confirmed` or `refused`; then `--join`. Commit the folder and the log; the build renders the page.
