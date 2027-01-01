@@ -182,7 +182,7 @@ In February 2021 [an inter-ministerial committee was created under the Prime Min
 ### Digital Identity and CRVS
 <!-- dpi.id -->
 
-In June 2024 Gabon [issued its first electronic national identity card](https://www.wearetech.africa/en/fils-uk/news/tech/gabon-launches-electronic-national-identity-card). On 2 June 2026 the interior minister told the National Assembly that [335,384 people had enrolled, 164,944 cards had been produced and 147,224 collected](https://web.archive.org/web/20260608142348/https://africacoeurnews.com/2026/06/03/gabon-17720-cartes-didentite-electroniques-toujours-non-retirees/). [Another 92,614 files were in processing and 78,500 were classed as disputed](https://web.archive.org/web/20260608142348/https://africacoeurnews.com/2026/06/03/gabon-17720-cartes-didentite-electroniques-toujours-non-retirees/) (June 2026).
+In June 2024 Gabon [launched an electronic national identity card](https://www.wearetech.africa/en/fils-uk/news/tech/gabon-launches-electronic-national-identity-card). On 2 June 2026 the interior minister told the National Assembly that [335,384 people had enrolled, 164,944 cards had been produced and 147,224 collected](https://web.archive.org/web/20260608142348/https://africacoeurnews.com/2026/06/03/gabon-17720-cartes-didentite-electroniques-toujours-non-retirees/). [Another 92,614 files were in processing and 78,500 were classed as disputed](https://web.archive.org/web/20260608142348/https://africacoeurnews.com/2026/06/03/gabon-17720-cartes-didentite-electroniques-toujours-non-retirees/) (June 2026).
 
 <!-- derived -->
 Fewer than half of those enrolled hold a card: collections come to about 44% of enrolments (June 2026). Disputed files amount to roughly 23% of everything enrolled to June 2026.
