@@ -1,14 +1,14 @@
 ---
-title: Burundi — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Burundi — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: BDI
-ledger_rows: 29
+ledger_rows: 12
 not_held: 6
-record: 1a82c0a367e2
+record: b58fa5133af9
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -23,13 +23,7 @@ record: 1a82c0a367e2
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digitalisation">Digitalisation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#technology">Technology</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#data">Data</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#geopolitics">Geopolitics</a>
 </nav>
 
 ## Governance
@@ -41,20 +35,6 @@ record: 1a82c0a367e2
 </nav>
 
 ### Data protection
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Data protection authority</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burundi faces data protection test as EAC advances regional rules](https://www.burunditimes.com/burundi-faces-data-protection-test-as-eac-advances-regional-rules/)** — Burundi Times, 24 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
-
-Burundi's Council of Ministers approved on 18 November 2026, subject to adjustments, a draft decree setting up the Personal Data Protection Agency under Law No. 1/03 of 10 March 2026. EAC experts met in Moshi on 17-21 November to draft a regional bill on cross-border data flows. The bill is due for consolidation by 15 February 2027.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -74,20 +54,6 @@ A Public Citizen review examines the data sharing agreements 17 countries signed
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">EAC bill on cross-border data flows and data protection</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Burundi faces data protection test as EAC advances regional rules](https://www.burunditimes.com/burundi-faces-data-protection-test-as-eac-advances-regional-rules/)** — Burundi Times, 24 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
-
-Summarised under [Data protection](#data-protection).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">EAC One Network Area and Regional Digital Integration protocol</p>
 
 <div class="bulletin-item" markdown="1">
@@ -103,26 +69,8 @@ A committee of the East African Legislative Assembly visited Burundi on 2-6 Nove
 ## Finance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
-<a href="#mous-and-other-agreements">MoUs and other agreements</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#new-investments">New investments</a>
 </nav>
-
-### MoUs and other agreements
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Memorandum on tax-administration cooperation with Russia's Federal Tax Service</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[FTS of Russia and Burundi’s Ministry of Finance, Budget and Digital Economy Sign Memorandum of Understanding and Technical Cooperation](https://www.nalog.gov.ru/eng/media/news/16679221/)** — Federal Tax Service of Russia, 26 November 2026
-
-Burundi's finance and digital economy ministry signed a memorandum with Russia's Federal Tax Service on 26 November 2026. It names three priorities: tax digitalisation, technical assistance and training. Russian VAT, cash-register and civil register systems were shown to the Burundian delegation.
-
-</div>
-
-</div>
 
 ### New investments
 
@@ -145,10 +93,6 @@ The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#data-storage">Data Storage</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#energy">Energy</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#technical-capacity">Technical Capacity</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
@@ -168,53 +112,7 @@ Burundi moved to 4 January 2027 the deadline for bids to supply equipment for th
 
 </div>
 
-### Energy
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Powering of mobile base stations</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Econet Burundi Invests $6.5 Million in Solar-Powered Telecom Network](https://techafricanews.com/2026/11/09/econet-burundi-invests-6-5-million-in-solar-powered-telecom-network/)** — Tech Africa News, 9 November 2026
-
-Econet Wireless Burundi broke ground in Bujumbura on 5 November 2026 on solar power for its network. The USD 2.5 million first phase of a USD 6.5 million programme covers about a third of its sites by July 2027. GEFI Solutions SEZ arranged the financing under a CRDB Bank guarantee. The company targets renewable power across the network by December 2028.
-
-</div>
-
-</div>
-
-### Technical Capacity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Government network, servers and shared services</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burundi : Le nouveau Système Intégré de Gestion des Finances publiques installé](https://www.digitalbusiness.africa/burundi-le-nouveau-systeme-integre-de-gestion-des-finances-publiques-installe/)** — Digital Business Africa, 18 November 2026
-
-Burundi's finance ministry validated the installation of a new integrated public financial management system on 17 November 2026. It replaces SIGEFI. The SNDI MediaBox consortium is delivering it over 18 months, aligned with the World Bank-financed PAFEN project.
-
-</div>
-
-</div>
-
 ### Cybersecurity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National computer incident response team</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burundi Digital Foundations Project — Invitation for Bids OP00479796: ARCT: Acquisition des équipements, applications, matériel et logiciels pour le CERT national afin de permettre des capacités de renseignement sur les menaces, de prévention, d'atténuation, de défense et de réponse](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00479796)** — World Bank (procurement notice issued by PAFEN / SETIC, Burundi), 8 November 2026
-
-Burundi invited bids, in three lots, for equipment and software for the national computer emergency response team, financed by the World Bank's International Development Association. The notice of 8 November 2026 set a deadline of 21 December.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -233,10 +131,6 @@ UNHCR said on 4 December 2026 that an external actor exploited a vulnerability i
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
-<a href="#data-exchange">Data Exchange</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
@@ -244,67 +138,7 @@ UNHCR said on 4 December 2026 that an external actor exploited a vulnerability i
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
 
-### Data Exchange
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Connection to the COMESA electronic certificate of origin (eCO)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burundi begins groundwork for paperless COMESA trade certificates](https://lionweek.com/burundi-begins-groundwork-for-paperless-comesa-trade-certificates/)** — LIONWEEK, 11 November 2026
-
-Burundi and the COMESA secretariat met in Bujumbura on 9–12 November 2026 to prepare Burundi's connection to the regional electronic certificate of origin platform. The meeting feeds a national implementation action plan. No timetable or cost has been published.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National data exchange layer</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burundi Digital Foundations Project — Invitation for Bids OP00482177: Acquisition d'une plateforme d'interopérabilité gouvernementale (GIP) intégrant un système PKI](https://projects.banquemondiale.org/fr/projects-operations/procurement-detail/OP00482177)** — World Bank (procurement notice issued by PAFEN / SETIC, Burundi), 18 November 2026
-
-The World Bank published an invitation for bids on 18 November 2026 under the Burundi Digital Foundations Project. It seeks a government interoperability platform based on X-Road and a national public key infrastructure. Bids close on 11 January 2027, and the funding is from the International Development Association.
-
-</div>
-
-</div>
-
-### Digital Identity and CRVS
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Sovereign national public key infrastructure (PKI_BI)</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Burundi Digital Foundations Project — Invitation for Bids OP00482177: Acquisition d'une plateforme d'interopérabilité gouvernementale (GIP) intégrant un système PKI](https://projects.banquemondiale.org/fr/projects-operations/procurement-detail/OP00482177)** — World Bank (procurement notice issued by PAFEN / SETIC, Burundi), 18 November 2026
-
-Summarised under [Data Exchange](#data-exchange).
-
-</div>
-
-</div>
-
 ### Digital Payments and Fintech
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National card switch activity</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Rapport annuel sur les systèmes et moyens de paiement et leur surveillance 2025](https://www.brb.bi/sites/default/files/2026-11/RAPPORT%20ANNUEL%20SUR%20LES%20SYSTEMES%20ET%20MOYENS%20DE%20PAIEMENT%20ET%20LEUR%20SURVEILLANCE%202025.pdf)** — Banque de la République du Burundi, 1 November 2026
-
-The Bank of the Republic of Burundi posted its annual report on payment systems and their oversight for 2025 in November 2026. It records national switch volume down 31.7% and 7 of 15 banks connected. It lists ISO 20022 and instant-payment go-lives as planned for 2026.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -335,20 +169,6 @@ A Burundi central bank spokesperson gave figures on the BurundiPay instant-payme
 </div>
 
 ### Sectoral management information systems
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SIGFP_BI integrated public finance management system</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Burundi : Le nouveau Système Intégré de Gestion des Finances publiques installé](https://www.digitalbusiness.africa/burundi-le-nouveau-systeme-integre-de-gestion-des-finances-publiques-installe/)** — Digital Business Africa, 18 November 2026
-
-Summarised under [Technical Capacity](#technical-capacity).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -398,8 +218,6 @@ Since 18 December 2026, Burundi's state petroleum company has required vehicles 
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
 <a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#rural-digital-data-capture">Rural digital data capture</a>
 </nav>
 
 ### Digitalisation of sub-national government
@@ -426,44 +244,6 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 </div>
 
-### Rural digital data capture
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Satellite school connectivity under the ITU Partner2Connect coalition</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[SES expands rural school connectivity](https://itweb.africa/article/ses-expands-rural-school-connectivity/WnpNgq21E5EMVrGd)** — ITWeb Africa, 17 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a>
-
-SES and the ITU's Partner2Connect coalition plan to connect 30 rural schools in Malawi, Burundi, Zambia and Zimbabwe by satellite by the end of 2026. The schools have an estimated 20,000 to 30,000 students and teachers. The schools form part of SES's pledge to connect 100 schools worldwide.
-
-</div>
-
-</div>
-
-## Technology
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
-<a href="#innovation-ecosystem">Innovation ecosystem</a>
-</nav>
-
-### Innovation ecosystem
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ICANZO TECH incubation programme, KIT Digital Innovation Hub</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Turning Entrepreneurial Potential into Lasting Impact.](https://www.linkedin.com/posts/kit-digital-innovation-hub_icanzotech-kithub-sharktankburundi-activity-7525403169837883392-1SXg)** — KIT- Digital Innovation HUB, 9 November 2026
-
-KIT Digital Innovation Hub in Burundi said 13 startups from Shark Tank Burundi have entered incubation under its ICANZO TECH programme, supported by LM International. The startups work in fintech, agritech, health and other sectors. The hub has visited and interviewed them to assess their needs before training and follow-up.
-
-</div>
-
-</div>
-
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
@@ -481,82 +261,6 @@ KIT Digital Innovation Hub in Burundi said 13 startups from Shark Tank Burundi h
 **[Africa Prioritizes Human Connection in Education in the Age of AI](https://www.ecofinagency.com/news-services/0812-61610-africa-prioritizes-human-connection-in-education-in-the-age-of-ai)** — Ecofin Agency, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 The Association for the Development of Education in Africa has joined the Global Commission for Human Connection, launched on 4 December 2026. The commission studies relationships in education in the age of AI. Related work includes AI competency frameworks for Benin, Burundi, Côte d'Ivoire and Senegal.
-
-</div>
-
-</div>
-
-## Data
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Data">
-<a href="#national-statistics">National statistics</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#geospatial-data">Geospatial data</a>
-</nav>
-
-### National statistics
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Decree creating an order of statistics professionals</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Renforcement du système statistique national au Burundi](https://burundi-news.com/articles/fr/renforcement-du-systeme-statistique-national-au-burundi.html)** — burundi-news.com, 9 November 2026
-
-Burundi's national statistical information council held its 13th session in Bujumbura on 6 November 2026, chaired by Prime Minister Nestor Ntahontuye. It reviewed progress on recommendations from its June 2024 session and national accounts for 2017-2024. It also discussed two draft decrees, one classifying firms as small, medium or large and one creating an order of statistics professionals.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National accounts on the 2008 System of National Accounts</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Renforcement du système statistique national au Burundi](https://burundi-news.com/articles/fr/renforcement-du-systeme-statistique-national-au-burundi.html)** — burundi-news.com, 9 November 2026
-
-Summarised under [National statistics](#national-statistics).
-
-</div>
-
-</div>
-
-### Geospatial data
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Satellite data in meteorology and early warning</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Alertes](https://www.igebu.bi/alerte/)** — Institut Géographique du Burundi (IGEBU), 4 November 2026
-
-Burundi's meteorological institute, IGEBU, issued a moderate-severity heavy rain alert on 4 November 2026 for parts of the country, including Mugamba and Buyenzi. It had issued a similar alert on 27 October 2026. Both appear on its page as expired.
-
-</div>
-
-</div>
-
-## Geopolitics
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
-<a href="#gulfuae-activities">Gulf/UAE activities</a>
-</nav>
-
-### Gulf/UAE activities
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Gulf digital and data engagements</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burundi seeks Saudi support for digital ID and data centre at Doha telecoms summit](https://lionweek.com/burundi-seeks-saudi-support-for-digital-id-and-data-centre-at-doha-telecoms-summit/)** — LIONWEEK, 11 November 2026
-
-Burundi's finance and digital economy minister, Alain Ndikumana, asked Saudi Arabia to consider backing a national digital ID card and data centre, Lionweek reported on 11 November 2026. The talks took place in Doha on the sidelines of ITU PP-26, and the ministry's statement mentions no agreement, pledge or timetable. Both projects sit in the World Bank's US$92m PAFEN project, 61% committed by March 2026. The biometric card still awaits a law on its use.
 
 </div>
 

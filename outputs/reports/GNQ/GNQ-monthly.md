@@ -1,14 +1,14 @@
 ---
-title: Equatorial Guinea — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+title: Equatorial Guinea — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: GNQ
-ledger_rows: 28
+ledger_rows: 16
 not_held: 6
-record: f32d3ddf4808
+record: 912786157a9d
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -20,8 +20,6 @@ record: f32d3ddf4808
 <a href="#dpi">DPI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#data">Data</a>
 </nav>
 
 ## Governance
@@ -31,86 +29,6 @@ record: f32d3ddf4808
 </nav>
 
 ### Legislation and regulation
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Reform of the Ley de Prensa y Medios Audiovisuales (1997)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Aprobación del Proyecto de Ley Reguladora de los Servicios de Imprenta, Comunicación Audiovisual y Digital](https://www.guineaecuatorialpress.com/noticias/aprobacion_del_proyecto_de_ley_reguladora_de_los_servicios_de_imprenta_comunicacion_audiovisual_y_digital)** — Oficina de Información y Prensa de Guinea Ecuatorial, 9 November 2026
-
-Equatorial Guinea's Chamber of Deputies unanimously passed a digital communication bill and a copyright bill on 9 November 2026. The government says the first sets obligations for digital platforms and protects minors online. The second covers computer programs and databases and creates a collective-management body.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cybersecurity bill</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[El Gobierno aprueba 15 iniciativas económicas, legislativas y de modernización institucional](https://ahoraeg.com/politica/2026/11/24/el-gobierno-aprueba-15-iniciativas-economicas-legislativas-y-de-modernizacion)** — AHORAEG, 24 November 2026
-
-Equatorial Guinea's Interministerial Council approved draft instruments on electronic communications, digital services, and cybersecurity and information security on 23 November 2026. It also approved a draft decree on shared access to public and private electronic-communications infrastructure. The same session approved the creation of a foreign-trade single window (VUCE) and a draft law for a maritime single window (VUMAR).
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[S.E. Obiang Nguema Mbasogo preside el quinto Consejo de Ministros de 2026](https://www.guineaecuatorialpress.com/noticias/se_obiang_nguema_mbasogo_preside_el_quinto_consejo_de_ministros_de_2026)** — Oficina de Información y Prensa de Guinea Ecuatorial, 4 December 2026
-
-Equatorial Guinea's Council of Ministers met under President Obiang Nguema Mbasogo on 4 December 2026. The reported agenda included an Electronic Communications Law, a Digital Services Law, a Cybersecurity and Information Security Law, a decree on shared access to telecoms infrastructure and the VUMAR maritime single window. The texts were presented, not adopted.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital services draft instrument</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[El Gobierno aprueba 15 iniciativas económicas, legislativas y de modernización institucional](https://ahoraeg.com/politica/2026/11/24/el-gobierno-aprueba-15-iniciativas-economicas-legislativas-y-de-modernizacion)** — AHORAEG, 24 November 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[S.E. Obiang Nguema Mbasogo preside el quinto Consejo de Ministros de 2026](https://www.guineaecuatorialpress.com/noticias/se_obiang_nguema_mbasogo_preside_el_quinto_consejo_de_ministros_de_2026)** — Oficina de Información y Prensa de Guinea Ecuatorial, 4 December 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic communications draft instrument</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[El Gobierno aprueba 15 iniciativas económicas, legislativas y de modernización institucional](https://ahoraeg.com/politica/2026/11/24/el-gobierno-aprueba-15-iniciativas-economicas-legislativas-y-de-modernizacion)** — AHORAEG, 24 November 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[S.E. Obiang Nguema Mbasogo preside el quinto Consejo de Ministros de 2026](https://www.guineaecuatorialpress.com/noticias/se_obiang_nguema_mbasogo_preside_el_quinto_consejo_de_ministros_de_2026)** — Oficina de Información y Prensa de Guinea Ecuatorial, 4 December 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -142,6 +60,48 @@ Equatorial Guinea's Head of State sanctioned Law 14/2026 on press freedom and jo
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cybersecurity bill</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[S.E. Obiang Nguema Mbasogo preside el quinto Consejo de Ministros de 2026](https://www.guineaecuatorialpress.com/noticias/se_obiang_nguema_mbasogo_preside_el_quinto_consejo_de_ministros_de_2026)** — Oficina de Información y Prensa de Guinea Ecuatorial, 4 December 2026
+
+Equatorial Guinea's Council of Ministers met under President Obiang Nguema Mbasogo on 4 December 2026. The reported agenda included an Electronic Communications Law, a Digital Services Law, a Cybersecurity and Information Security Law, a decree on shared access to telecoms infrastructure and the VUMAR maritime single window. The texts were presented, not adopted.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital services draft instrument</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[S.E. Obiang Nguema Mbasogo preside el quinto Consejo de Ministros de 2026](https://www.guineaecuatorialpress.com/noticias/se_obiang_nguema_mbasogo_preside_el_quinto_consejo_de_ministros_de_2026)** — Oficina de Información y Prensa de Guinea Ecuatorial, 4 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic communications draft instrument</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[S.E. Obiang Nguema Mbasogo preside el quinto Consejo de Ministros de 2026](https://www.guineaecuatorialpress.com/noticias/se_obiang_nguema_mbasogo_preside_el_quinto_consejo_de_ministros_de_2026)** — Oficina de Información y Prensa de Guinea Ecuatorial, 4 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
@@ -154,43 +114,7 @@ Equatorial Guinea's Head of State sanctioned Law 14/2026 on press freedom and jo
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Internet and communications blackout on Annobón</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[The Internet Society records 838 days of a blackout that keeps Annobón isolated](https://ambolegadu.com/en/annobon-internet-society-registra-838-dias-de-un-apagon-que-mantiene-aislada-a-la-isla/)** — Ambô Legadu, 5 November 2026
-
-On 5 November 2026, Ambô Legadu reported 838 days on the Internet Society's count of the Annobón internet outage, which began on 20 July 2024. That record says the authorities had published no document explaining the cut.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">GETESA network modernisation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[El Vicepresidente exige resultados inmediatos para mejorar la red de telecomunicaciones](https://www.guineaecuatorialpress.com/noticias/el_vicepresidente_exige_resultados_inmediatos_para_mejorar_la_red_de_telecomunicaciones)** — Vicepresidencia de la República de Guinea Ecuatorial, 23 November 2026
-
-Equatorial Guinea's Vice-President Nguema Obiang Mangue gave GETESA until February 2027 to finish optimising its network. At a meeting on 23 November 2026, the government said coverage, calls and internet had worsened. He ordered CYBERTEQ to audit the works, whose first phase had been paid.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Decree on shared access to electronic-communications infrastructure</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[El Gobierno aprueba 15 iniciativas económicas, legislativas y de modernización institucional](https://ahoraeg.com/politica/2026/11/24/el-gobierno-aprueba-15-iniciativas-economicas-legislativas-y-de-modernizacion)** — AHORAEG, 24 November 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
@@ -205,20 +129,6 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 **[El presidente de la República sanciona cinco leyes y siete decretos en materias económicas, instituciones y energéticas](https://ahoraeg.com/politica/2026/12/23/el-presidente-de-la-republica-sanciona-cinco-leyes-y-siete-decretos-en-materias-economicas-instituciones-y-energeticas/)** — AHORAEG, 23 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Block on Facebook and TikTok with throttled bandwidth</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Equatorial Guinea Restores Access to Facebook, TikTok After Nearly Three-Month Ban](https://newspotng.com/equatorial-guinea-restores-access-to-facebook-tiktok-after-nearly-three-month-ban/)** — Newspot Nigeria (AFP), 30 November 2026
-
-Equatorial Guinea restored direct access to Facebook and TikTok on 30 November 2026. Authorities had throttled speeds and blocked both platforms since 2 September. Users in Malabo and Bata still reported intermittent outages. AFP reported that the ban followed a viral video accusing the vice president of corruption. Authorities gave no explanation for the restoration.
 
 </div>
 
@@ -285,8 +195,6 @@ Equatorial Guinea's CNIAPGE board reviewed a plan to reactivate e-government for
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#sectoral-management-information-systems">Sectoral management information systems</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
 
@@ -294,29 +202,7 @@ Equatorial Guinea's CNIAPGE board reviewed a plan to reactivate e-government for
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Foreign trade single window</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[El Gobierno aprueba 15 iniciativas económicas, legislativas y de modernización institucional](https://ahoraeg.com/politica/2026/11/24/el-gobierno-aprueba-15-iniciativas-economicas-legislativas-y-de-modernizacion)** — AHORAEG, 24 November 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Maritime single window (VUMAR)</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[El Gobierno aprueba 15 iniciativas económicas, legislativas y de modernización institucional](https://ahoraeg.com/politica/2026/11/24/el-gobierno-aprueba-15-iniciativas-economicas-legislativas-y-de-modernizacion)** — AHORAEG, 24 November 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
@@ -343,20 +229,6 @@ Equatorial Guinea opened a Credit Information Office, run by Creditinfo Central 
 </div>
 
 ### Digital Identity and CRVS
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Modernisation of the document centre's identity and passport technology</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[El Ejecutivo aprueba la segunda propuesta para la modernización integral de CNEDOGE](https://www.guineaecuatorialpress.com/noticias/el_ejecutivo_aprueba_la_segunda_propuesta_para_la_modernizacion_integral_de_cnedoge)** — Oficina de Información y Prensa de Guinea Ecuatorial, 12 November 2026
-
-Equatorial Guinea's government approved on 11 November 2026 the second of three investment options to modernise CNEDOGE, which issues national identity documents and passports. The plan renews servers, storage, security, networks, power supply and biometric capture and issuing equipment, much of it in service since 2017. The initial invoice was revised 40% downward; the amount is not stated.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -388,79 +260,7 @@ Rosa Money customers in Bata, Equatorial Guinea, say they have been unable to wi
 
 </div>
 
-### Sectoral management information systems
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">CONTFIN integrated financial management information system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Equatorial Guinea Economic Update 2026](https://documents1.worldbank.org/curated/en/099110226133018790/pdf/P512960-28d629a6-e6d1-4082-a028-96444ca40529.pdf)** — World Bank, 2 November 2026
-
-The World Bank published its fourth Equatorial Guinea Economic Update, with data as of 20 October 2026. It reports that CONTFIN, the integrated financial management system, is operational on Bioko. CONTFIN covers 10 to 15 percent of total spending. Expansion to the mainland is planned for 2026. A Treasury Single Account is being set up under a decree the Senate approved in November 2023.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National health information system on DHIS2</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[El Ministerio de Sanidad e Infraestructuras Sanitarias refuerza su gestión digital con las plataformas TRANSDOC y DHIS2](https://www.undp.org/es/equatorial-guinea/noticias/el-ministerio-de-sanidad-e-infraestructuras-sanitarias-refuerza-su-gestion-digital-con-las-plataformas-transdoc-y-dhis2)** — UNDP Equatorial Guinea, 16 November 2026
-
-Equatorial Guinea's Ministry of Health and UNDP launched the TRANSDOC document-management system on 16 November 2026. They also handed over a DHIS2 health information platform covering 18 health districts. UNDP asked the government to budget for the platforms' internet costs from 1 January 2027, when the joint health-system programme ends.
-
-</div>
-
-</div>
-
 ### Other GovTech and e-Gov
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Securiport border-control modernisation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[El Gobierno avanza en las negociaciones con Securiport para la modernización del sistema de control fronterizo](https://www.guineaecuatorialpress.com/noticias/el_gobierno_avanza_en_las_negociaciones_con_securiport_para_la_modernizacion_del_sistema_de_control_fronterizo)** — Government of Equatorial Guinea, 5 November 2026
-
-Equatorial Guinea's Vice-President chaired a government review on 3 November 2026 of the fees US firm Securiport proposed to modernise border control. He asked for its earlier contracts to compare terms. He recommended a pilot at the Malabo and Bata airports before any wider extension.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SIGF civil-service management system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Guinea Ecuatorial prepara un registro único y biométrico para los funcionarios del Estado](https://www.guineaecuatorialpress.com/noticias/guinea_ecuatorial_prepara_un_registro_unico_y_biometrico_para_los_funcionarios_del_estado)** — Oficina de Información y Prensa de Guinea Ecuatorial, 9 November 2026
-
-Equatorial Guinea's Treasury presented the SIGEF civil-servant management system on 9 November 2026. Built with Morocco's M2M, it rests on a single biometric register of state employees. A multiservice identity card can also carry payroll payment, to help control the wage bill.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">TRANSDOC document management system, health ministry</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[El Ministerio de Sanidad e Infraestructuras Sanitarias refuerza su gestión digital con las plataformas TRANSDOC y DHIS2](https://www.undp.org/es/equatorial-guinea/noticias/el-ministerio-de-sanidad-e-infraestructuras-sanitarias-refuerza-su-gestion-digital-con-las-plataformas-transdoc-y-dhis2)** — UNDP Equatorial Guinea, 16 November 2026
-
-Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -521,28 +321,6 @@ Summarised under [Technical Capacity](#technical-capacity).
 **[CEIBA Intercontinental moderniza su sistema de venta de billetes y gestión operativa mediante una alianza estratégica con Hitit](https://ahoraeg.com/economia/empresa/2026/12/09/ceiba-intercontinental-moderniza-su-sistema-de-venta-de-billetes-y-gestion-operativa-mediante-una-alianza-estrategica-con-hitit/)** — AHORAEG, 9 December 2026
 
 Equatorial Guinea's national airline, CEIBA Intercontinental, has moved reservations, ticketing and accounting onto Hitit's Crane platform. The agreement runs for five years.
-
-</div>
-
-</div>
-
-## Data
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Data">
-<a href="#national-statistics">National statistics</a>
-</nav>
-
-### National statistics
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">CEMAC informal cross-border trade survey</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Guinea Ecuatorial impulsa la estadística del comercio fronterizo informal](https://mofuen.com/2026/11/13/guinea-ecuatorial-impulsa-la-estadistica-del-comercio-fronterizo-informal/)** — Periódico Digital Mofueñ, 13 November 2026
-
-The statistics institute INEGE launched a World Bank-funded survey of informal cross-border trade. The CEMAC Commission coordinates it across six states. It measures land-border trade with Cameroon and Gabon that customs do not record.
 
 </div>
 

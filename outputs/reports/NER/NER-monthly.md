@@ -1,14 +1,14 @@
 ---
-title: Niger — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Niger — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: NER
-ledger_rows: 30
+ledger_rows: 24
 not_held: 1
-record: 867cf51b03cb
+record: 09153c5d445c
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -33,30 +33,12 @@ record: 867cf51b03cb
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
-<a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 </nav>
-
-### Strategies, plans and policies
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital transformation, AI and data sovereignty programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Transformation numérique, IA et souveraineté des données](https://www.f2in.ne/opportunites/transformation-numerique-ia-souverainete-donnees/)** — F2IN (Gouvernement du Niger, MCNTI), 24 November 2026
-
-Niger's communications ministry seeks FCFA 16.896 billion, about USD 28 million, for AI governance and digital services. The 48-month project, listed for the F2IN investment forum of 24-26 November 2026, includes a sovereign cloud. It plans over 20 e-services, with UNDP named as integrator.
-
-</div>
-
-</div>
 
 ### Legislation and regulation
 
@@ -116,58 +98,6 @@ Niger's Council of Ministers met on 1 December 2026. It adopted a draft decree r
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Confederation of Sahel States Year II digital roadmap</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Numérique dans l’espace AES: la feuille de route de l’An II adoptée](https://www.sidwaya.info/2026/11/05/numerique-dans-lespace-aes-la-feuille-de-route-de-lan-ii-adoptee/)** — Sidwaya, 5 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-The Alliance of Sahel States adopted the digital deliverables of its Confederation's Year II roadmap in Ouagadougou on 5 November 2026. Sixteen of 18 deliverables were finalised. A confederal network operations centre is due by 31 December 2028. Interconnection legal and tariff frameworks are to be harmonised by 30 June 2027. National cybersecurity response teams are to be funded from universal-service funds and regulatory fees.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Confederation of Sahel States framework convention on digital and postal cooperation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AES : Le Burkina Faso, le Mali et le Niger valident une convention de coopération dans le numérique et la poste](https://burkina24.com/2026/11/27/aes-le-burkina-faso-le-mali-et-le-niger-valident-une-convention-de-cooperation-dans-le-numerique-et-la-poste/)** — Burkina24, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-Ministers for digital affairs and posts of Burkina Faso, Mali and Niger validated a draft framework convention on cooperation in these fields in Ouagadougou on 27 November 2026. It would give the three Alliance of Sahel States members a legal framework for cooperation. It aims at interconnecting their digital and postal platforms and building a secure digital space.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[AES : Les ministres du numérique valident une convention-cadre de coopération entre les trois pays](https://lefaso.net/spip.php?article151103=)** — leFaso.net, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-The digital ministers of Burkina Faso, Mali and Niger approved a draft digital and postal cooperation agreement in Ouagadougou on 27 November 2026. It covers shared infrastructure, cybersecurity, joint purchasing and joint talks with firms such as Starlink. The Sahel States' heads of state are to sign it.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[L'AES se dotent d’un cadre commun de coopération dans le Numérique et les Postes](https://www.wakatsera.com/laes-se-dotent-dun-cadre-commun-de-cooperation-dans-le-numerique-et-les-postes/)** — Wakat Séra, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-The digital ministers of Burkina Faso, Mali and Niger approved a draft framework convention on digital and postal cooperation in Ouagadougou on 27 November 2026; the heads of state are still to sign it. It covers shared digital infrastructure, connectivity, cybersecurity, e-government, AI and training. It also covers postal network interconnection and the PosTransfer money-transfer platform. A technical committee of the Alliance of Sahel States is to prepare implementing conventions.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Communiqué final de la troisième session ordinaire du Collège des Chefs d'État de la Confédération des États du Sahel](https://aconews.net/confederation-aes-le-communique-final-de-la-troisieme-session-ordinaire-du-college-des-chefs-detat/)** — Aconews, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a>
-
-At their summit in Ouagadougou on 23 December 2026, the leaders of Mali, Burkina Faso and Niger welcomed free mobile roaming and draft instruments on ICT and postal cooperation. They urged ministers to speed their signature and ratification.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Identification-agency study visit to Togo's e-ID programme</p>
 
 <div class="bulletin-item" markdown="1">
@@ -184,11 +114,11 @@ A delegation from Niger's national identification agency visited Lomé in the we
 
 <p class="monthly-story__name">AES free-roaming protocol</p>
 
-<div class="bulletin-item bulletin-item--xref" markdown="1">
+<div class="bulletin-item" markdown="1">
 
 **[Communiqué final de la troisième session ordinaire du Collège des Chefs d'État de la Confédération des États du Sahel](https://aconews.net/confederation-aes-le-communique-final-de-la-troisieme-session-ordinaire-du-college-des-chefs-detat/)** — Aconews, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a>
 
-Summarised under [Regional collaboration](#regional-collaboration).
+At their summit in Ouagadougou on 23 December 2026, the leaders of Mali, Burkina Faso and Niger welcomed free mobile roaming and draft instruments on ICT and postal cooperation. They urged ministers to speed their signature and ratification.
 
 </div>
 
@@ -197,6 +127,20 @@ Summarised under [Regional collaboration](#regional-collaboration).
 **[Sommet de Ouagadougou : L’AES dégage 15 grandes priorités pour bâtir la fédération](https://www.linfodrome.com/international/129153-sommet-de-ouagadougou-l-aes-degage-15-grandes-priorites-pour-batir-la-federation)** — Linfodrome, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a>
 
 Burkina Faso, Mali and Niger adopted 15 priorities at the Alliance of Sahel States summit in Ouagadougou on 23 December 2026. They include ending mobile roaming charges between members, developing confederal media and acting against disinformation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Confederation of Sahel States framework convention on digital and postal cooperation</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Communiqué final de la troisième session ordinaire du Collège des Chefs d'État de la Confédération des États du Sahel](https://aconews.net/confederation-aes-le-communique-final-de-la-troisieme-session-ordinaire-du-college-des-chefs-detat/)** — Aconews, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
@@ -296,20 +240,6 @@ Algeria has proposed inviting Benin, Burkina Faso, Cameroon, the Central African
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National Cybersecurity Centre with a SOC and CERT</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cybersécurité : le Niger sollicite l’expérience du Burkina Faso pour son SOC national](https://www.wearetech.africa/fr/fils/actualites/tech/cybersecurite-le-niger-sollicite-l-experience-du-burkina-faso-pour-son-soc-national)** — wearetech.africa, 3 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a>
-
-A Nigerien delegation led by Mohamed Ghadfi, deputy secretary-general of the communications ministry, visited Burkina Faso's information-security agency ANSSI-BF from 2 to 6 November 2026. The study mission prepares Niger's national Security Operations Centre. Niger's government created its Centre national de cybersécurité by decree in October 2025.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">National strategy for protecting critical digital infrastructure 2027-2031</p>
 
 <div class="bulletin-item" markdown="1">
@@ -350,42 +280,6 @@ Niger's agriculture ministry and the IFDC-led Soil Values programme validated a 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">PI-SPI interoperable instant payment platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[COMMUNIQUÉ | iMoney est désormais connecté à PI-SPI BCEAO](https://fr.linkedin.com/posts/i-futur_imoney-ifutur-pispi-activity-7524048900295450625-CH76)** — iFUTUR, 5 November 2026
-
-iFUTUR announced that its iMoney services have been connected to the BCEAO instant payment platform PI-SPI since 2 November 2026. Users of the iMoney Finance app can send money to bank accounts and mobile money wallets in Niger and across the eight UEMOA countries. Person-to-person transfers carry no fee, and users create an alias in the app.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Monnaie électronique : avec Coris Money, la gratuité est sans limite sur les transferts via PI-SPI de la BCEAO](https://www.actuniger.com/societe/monnaie-electronique-avec-coris-money-la-gratuite-est-sans-limite-sur-les-transferts-via-pi-spi-de-la-bceao.html)** — ActuNiger, 21 December 2026
-
-Coris Money in Niger said it has removed all fees on PI-SPI transfers, both sent and received. PI-SPI is the West African instant payment system.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Mobile-money payment at the vehicle one-stop shop</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digitalisation des services : SONILOGA s’associe à Amana pour élargir les options de paiement numérique au GUAN](https://actuniger.com/societe/digitalisation-des-services-soniloga-sassocie-a-amana-pour-elargir-les-options-de-paiement-numerique-au-guan.html)** — Actu Niger, 13 November 2026
-
-Niger's SONILOGA signed a convention with Amana Transfert d'Argent on 12 November 2026. Users of the Guichet unique automobile (GUAN) can now pay its fees remotely through the AmanaTa app. SONILOGA says this traces payments and secures state revenue from vehicle import, clearance and registration.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">CCP Mobile postal financial service</p>
 
 <div class="bulletin-item" markdown="1">
@@ -407,6 +301,20 @@ Niger's Minister of Communication, Hamani Kargné, made his first official visit
 **[Niger : Sako simplifie les transferts d’argent entre la diaspora et l’Afrique](https://www.wearetech.africa/fr/fils/solutions/niger-sako-simplifie-les-transferts-d-argent-entre-la-diaspora-et-l-afrique)** — We Are Tech, 16 December 2026
 
 Sako is a Nigerien fintech founded in 2025. Its app lets people abroad send money to mobile money and other payout channels in Niger, and it reports more than 5,000 downloads from the Play Store.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">PI-SPI interoperable instant payment platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Monnaie électronique : avec Coris Money, la gratuité est sans limite sur les transferts via PI-SPI de la BCEAO](https://www.actuniger.com/societe/monnaie-electronique-avec-coris-money-la-gratuite-est-sans-limite-sur-les-transferts-via-pi-spi-de-la-bceao.html)** — ActuNiger, 21 December 2026
+
+Coris Money in Niger said it has removed all fees on PI-SPI transfers, both sent and received. PI-SPI is the West African instant payment system.
 
 </div>
 
@@ -460,28 +368,6 @@ Algeria and Niger have opened talks on linking their start-up ecosystems. Their 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Digital skills programme for artisans and tourism workers</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Niger : 350 artisans de trois régions à l'école de l'utilisation du numérique dans leurs métiers](https://anp.ne/niger-350-artisans-de-trois-regions-a-lecole-de-lutilisation-du-numerique-dans-leurs-metiers/)** — Agence Nigérienne de Presse, 17 November 2026
-
-Niger's tourism and crafts minister launched a 72-hour digital skills course on 17 November 2026 for 350 artisans from Niamey, Dosso and Tillaberi. UNDP funds it. It is the first phase of a planned 900, and a computer room is to be built at the Wadata craft village.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Région de Niamey : Quelques 250 jeunes filles artisanes à l’école de l'usage du numérique](https://anp.ne/region-de-niamey-quelques-250-jeunes-filles-artisanes-a-lecole-de-lusage-du-numerique/)** — Agence Nigérienne de Presse, 23 December 2026
-
-Niger has begun digital training for 250 young women artisans in Niamey. The programme includes an online sales platform, three months of support and computers from UNDP.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Niger Digital Day skills caravan</p>
 
 <div class="bulletin-item" markdown="1">
@@ -517,6 +403,20 @@ Niger's vocational training ministry signed a three-year, renewable agreement wi
 **[Marketing digital et Intelligence Artificielle : Le MCNTI accompagne les PME nigériennes dans leur transformation numérique](https://mcnti.gouv.ne/marketing-digital-et-intelligence-artificielle-le-mcnti-accompagne-les-pme-nigeriennes-dans-leur-transformation-numerique/)** — MCNTI (Niger), 22 December 2026
 
 Niger's communications ministry opened training in AI for digital marketing for small and medium firms in Niamey. The AI community CoNIA runs it with support from the FONAP fund.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital skills programme for artisans and tourism workers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Région de Niamey : Quelques 250 jeunes filles artisanes à l’école de l'usage du numérique](https://anp.ne/region-de-niamey-quelques-250-jeunes-filles-artisanes-a-lecole-de-lusage-du-numerique/)** — Agence Nigérienne de Presse, 23 December 2026
+
+Niger has begun digital training for 250 young women artisans in Niamey. The programme includes an online sales platform, three months of support and computers from UNDP.
 
 </div>
 
@@ -567,34 +467,6 @@ Summarised under [Training and skills](#training-and-skills).
 </nav>
 
 ### National statistics
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National statistical yearbook</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Annuaire statistique 2021-2025, édition 2026](https://www.stat-niger.org/wp-content/uploads/annuaire_bulletin/annuaire/annuaire_statistique_ins_2021_2025_vf.pdf)** — Institut National de la Statistique (INS), 1 November 2026
-
-Niger's National Institute of Statistics published its statistical yearbook for 2021 to 2025, 2026 edition. It compiles ministry statistics, institute data and central bank figures, and records validation by its quality committee on 22 October 2026 and amendments on 29 October 2026. Publication is dated to November 2026 by inference.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Statistics institute reorganisation order</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Célébration à Niamey de la 36è édition de la Journée Africaine de la Statistique - Agence Nigérienne de Presse](https://anp.ne/celebration-a-niamey-de-la-36e-edition-de-la-journee-africaine-de-la-statistique/)** — Agence Nigérienne de Presse, 19 November 2026
-
-On African Statistics Day, 18 November 2026, Niger's National Institute of Statistics announced a reorganisation under a signed order. It creates three new central directorates, including one for research, data science and innovation. The national nutrition information platform is to become a central directorate.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 

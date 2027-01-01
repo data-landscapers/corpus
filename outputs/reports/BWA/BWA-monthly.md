@@ -1,21 +1,19 @@
 ---
-title: Botswana — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Botswana — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: BWA
-ledger_rows: 50
+ledger_rows: 29
 not_held: 5
-record: ecc05878b541
+record: fed1a082f864
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
 <nav class="article-toc monthly-toc" aria-label="Sections in this report">
 <a href="#governance">Governance</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#finance">Finance</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -29,34 +27,14 @@ record: ecc05878b541
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
-<a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#standards">Standards</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
-
-### Strategies, plans and policies
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Data Strategy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Botswana moves to establish National Data Exchange Hub](https://dailynews.gov.bw/news-detail/94332)** — Botswana Press Agency (BOPA) / Daily News, 26 November 2026
-
-Botswana opened validation of its draft National Data Policy and National Data Strategy 2027-2032 in Gaborone on 25 November 2026. An assistant minister said a National Data Exchange Hub would let institutions find, verify and share data. He asked institutions to appoint chief data officers.
-
-</div>
-
-</div>
 
 ### Legislation and regulation
 
@@ -156,30 +134,6 @@ In a Mmegi opinion piece on 21 December 2026, Dr Uko Ogba urges Botswana to rati
 
 </div>
 
-### Standards
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ITU Radio Regulations Board seat</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ICASA welcomes South Africa's re-election to the ITU Council](https://www.icasa.org.za/news/2026/icasa-welcomes-south-africas-re-election-to-the-itu-council)** — Independent Communications Authority of South Africa, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
-
-South Africa was re-elected to the ITU Council in Doha, ICASA said on 16 November 2026. Basebi Mosinyi of Botswana's regulator, BOCRA, won a Radio Regulations Board seat. The term is 2027-2030.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Votes for governance and regulatory bodies close elections for key positions to advance global digital telecommunications](https://www.itu.int/en/mediacentre/Pages/PR-2026-11-16-RRB-Council-Election.aspx)** — International Telecommunication Union, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-The ITU Plenipotentiary Conference in Doha elected 13 African countries to the ITU Council on 16 November 2026. They are Algeria, Côte d'Ivoire, Egypt, Ghana, Kenya, Mauritius, Morocco, Nigeria, Rwanda, Senegal, South Africa, Tanzania and Tunisia. The term is 2027-2030. Ghana, Botswana and Morocco won Africa's three Radio Regulations Board seats.
-
-</div>
-
-</div>
-
 ### Public debate and participation in policymaking
 
 <div class="monthly-story" markdown="1">
@@ -196,83 +150,15 @@ Botswana's government told Parliament on 1 December 2026 that it has no law requ
 
 </div>
 
-## Finance
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
-<a href="#mous-and-other-agreements">MoUs and other agreements</a>
-</nav>
-
-### MoUs and other agreements
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Orange Botswana and Huawei memorandum of understanding</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Huawei, Orange partner to accelerate digital transformation](https://www.mmegi.bw/ampArticle/124593)** — Mmegi Online, 4 November 2026
-
-Orange Botswana and Huawei Technologies Botswana signed a memorandum of understanding that extends their cooperation to intelligent networks, AI, cloud, enterprise solutions and data infrastructure. It builds on Orange Botswana's Tier III-certified data centre. No sum is stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">BoFiNet and EIMC smart schools memorandum</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[BoFiNet, EIMC accelerate development of smart schools](https://www.mmegi.bw/ampArticle/124743)** — Mmegi, 18 November 2026
-
-Botswana Fibre Networks and the Education Infrastructure and Management Company signed a memorandum on smart school infrastructure the week before 18 November 2026. It covers school connectivity, campus networks, hosting, cybersecurity and maintenance, under a joint working committee. It includes UPICtv, a streaming platform hosted in Botswana that BoFiNet says keeps data under national jurisdiction.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[BoFINET, EIMC Partner To Digitise Public Schools](https://na.co.bw/bofinet-eimc-partner-to-digitise-public-schools/)** — News&All Botswana, 23 November 2026
-
-Botswana Fibre Networks signed a memorandum with EIMC on 11 November 2026 to digitise public schools. It covers fibre links, campus networks, cloud services and cybersecurity, plus curriculum videos on the UPICtv platform. A joint working committee will oversee the work.
-
-</div>
-
-</div>
-
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-storage">Data Storage</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
 ### Connectivity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">BTC Satellite direct-to-mobile service (with Starlink)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[BTC Partners Starlink to Launch Direct-to-Mobile Satellite Service in Botswana](https://techafricanews.com/2026/11/20/btc-starlink-direct-to-mobile-satellite-service-botswana/)** — Tech Africa News, 20 November 2026
-
-Botswana Telecommunications Corporation announced on 20 November 2026 a partnership with Starlink for BTC Satellite, a direct-to-mobile service for compatible phones where terrestrial coverage is limited. No launch date, pricing or supported devices had been announced.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Starlink brings satellite-to-mobile to Botswana](https://itweb.africa/article/starlink-brings-satellite-to-mobile-to-botswana/Gb3BwMWaGzDv2k6V)** — ITWeb Africa, 20 November 2026
-
-Botswana Telecommunications Corporation and Starlink plan to launch a satellite-to-mobile service, BTC Satellite, commercially in early 2027, ITWeb Africa reported on 20 November 2026. The company says it will cover the whole country for standard 4G smartphones. The Democratic Republic of the Congo launched a similar service after an August 2026 partnership between Airtel Africa and SpaceX.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -426,41 +312,9 @@ Mascom Wireless launched Mascom Cloud in Botswana, offering infrastructure, plat
 
 </div>
 
-### Cybersecurity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Air Botswana ransomware incident</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Air Botswana probes suspected cyberattack](https://www.itweb.africa/article/air-botswana-probes-suspected-cyberattack/GxwQDq1DLy8MlPVo)** — ITWeb Africa, 5 November 2026
-
-Air Botswana activated incident-response procedures after a suspected ransomware attack on 3 November 2026. Unauthorised access reached internal systems holding employee information. The airline said booking and flight-operations systems were unaffected and that it had begun meeting its Data Protection Act 2024 obligations.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Child online protection guidelines</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Children demand safer Digital Space](https://dailynews.gov.bw/news-detail/94230)** — Botswana Press Agency (BOPA) / DailyNews, 21 November 2026
-
-Botswana's communications regulator is drafting Child Online Protection Guidelines with children and other stakeholders. It said so on 21 November 2026, World Children's Day. The child welfare minister called online protection a duty shared by parents, government, schools and communities.
-
-</div>
-
-</div>
-
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
-<a href="#data-exchange">Data Exchange</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
@@ -471,22 +325,6 @@ Botswana's communications regulator is drafting Child Online Protection Guidelin
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
-
-### Data Exchange
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Data Exchange Hub</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Botswana moves to establish National Data Exchange Hub](https://dailynews.gov.bw/news-detail/94332)** — Botswana Press Agency (BOPA) / Daily News, 26 November 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
 
 ### Digital Identity and CRVS
 
@@ -505,62 +343,6 @@ SekoTech published an explainer on the UN E-Government Survey 2026 on 4 December
 </div>
 
 ### Digital Payments and Fintech
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic funds transfer clearing enhancement</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[State of the Nation Address to the First Meeting of the Third Session of the Thirteenth Parliament: The Steady Path Continues](https://drive.google.com/file/d/1y84D7XstYzs9eN9oJJRdr_reZhaSLIZI/view)** — Office of the President, Republic of Botswana (President Duma Gideon Boko), 9 November 2026
-
-Botswana's President Duma Boko delivered the State of the Nation Address to Parliament on 9 November 2026. He reported that a second payment clearing window had processed P66.92 billion of transactions from February to October 2026. He also announced a fee-free basic bank account for people earning under P4,000 a month.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Direct access to China's Cross-Border Interbank Payment System (CIPS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[RMB cross-border transactions system launched in Botswana](https://www.thestar.com.my/news/world/2026/11/18/rmb-cross-border-transactions-system-launched-in-botswana)** — The Star (Xinhua), 18 November 2026
-
-Stanbic Bank Botswana launched direct access to China's Cross-Border Interbank Payment System on 17 November 2026. It is the first bank in Botswana to do so. Renminbi payments settle through Standard Bank South Africa's participation, cutting the number of intermediary banks.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Code of Good Banking Conduct and Banking Charter</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Launch of the Code of Good Banking Conduct and the Charter](https://bankofbotswana.bw/sites/default/files/speech-documents/Governor%20Speech%20-%20Code%20of%20Good%20Banking%20and%20The%20Charter%202026.pdf)** — Bank of Botswana, 23 November 2026
-
-The Bank of Botswana governor launched a revised Code of Good Banking Conduct and a charter on 23 November 2026. The new code covers digital channels. It replaces the 2011 code.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">PayPal withdrawals to Mukuru Wallet</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mukuru Partners PayPal to Enable Direct Withdrawals to Wallets in Botswana](https://techafricanews.com/2026/11/26/mukuru-partners-paypal-direct-withdrawals-wallets-botswana/)** — Tech Africa News, 26 November 2026
-
-Mukuru and PayPal said on 26 November 2026 that eligible customers in Botswana can now move PayPal balances into a Mukuru Wallet. The service is aimed at freelancers and others paid from abroad. The wallet can be linked to a Mukuru Card. The 2024 FinScope survey cited found 94% of adults use financial products, and about four in ten have no bank account.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -646,42 +428,6 @@ Botswana's lands and agriculture minister and South Korea's interior minister si
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Lekgetho Live</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Public Notice: Value Added Tax Reverse Charged Supplies Reporting](https://www.burs.org.bw/images/Value%20Added%20Tax%20Reverse%20Charged%20Supplies.jpg)** — Botswana Unified Revenue Service, 3 November 2026
-
-On 3 November 2026 the Botswana Unified Revenue Service said an extended VAT 002 return is available. The new return covers reverse-charged supplies. Taxpayers who filed for the period ending October 2026 have until 28 November to amend their returns.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Botswana Tax Agency Issues Public Notice on VAT System Improvements for Remote Services, Reverse-Charging](https://news.bloombergtax.com/daily-tax-report-international/botswana-tax-agency-issues-public-notice-on-vat-system-improvements-for-remote-services-reverse-charging)** — Bloomberg Tax, 6 November 2026
-
-Bloomberg Tax reports a public notice from the Botswana Unified Revenue Service dated 3 November 2026. It covers changes to the Lekgetho Live VAT system, in effect from 1 November. Taxpayers can now file and pay VAT on remote services and on reverse-charged supplies. Those who filed for October 2026 have until 28 November to amend.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Central Medical Stores digitalisation</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[State of the Nation Address to the First Meeting of the Third Session of the Thirteenth Parliament: The Steady Path Continues](https://drive.google.com/file/d/1y84D7XstYzs9eN9oJJRdr_reZhaSLIZI/view)** — Office of the President, Republic of Botswana (President Duma Gideon Boko), 9 November 2026
-
-Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">National Fuel Management System</p>
 
 <div class="bulletin-item" markdown="1">
@@ -695,20 +441,6 @@ Botswana's minerals ministry is refusing to pay P28.9 million claimed for a nati
 </div>
 
 ### Other GovTech and e-Gov
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">LEA-CEDA joint SMME digital portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[LEA, CEDA launch single digital portal to unlock 10,000 jobs for struggling SMMEs](https://www.sundaystandard.info/lea-ceda-launch-single-digital-portal-to-unlock-10000-jobs-for-struggling-smmes/)** — Sunday Standard, 30 November 2026
-
-Botswana's LEA and CEDA agreed a three-year pact and a joint digital one-stop portal for citizen-owned small, medium and micro enterprises, reported on 30 November 2026. One shared digital profile is to replace separate applications. The target is 10,000 jobs by 2029.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -727,62 +459,8 @@ Botswana operates a SCADA control centre at the Mmamashia plant near Gaborone fo
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
-<a href="#ai">AI</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-industry">ICT Industry</a>
 </nav>
-
-### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Artificial Intelligence Policy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Botswana - PP-26: Policy statement](https://pp.itu.int/2026/en/itu_policy_statements/botswana/)** — ITU, 1 November 2026
-
-Botswana told the ITU Plenipotentiary Conference in 2026 that it has passed data protection, cybersecurity and digital services laws since 2022. It said it is still developing an AI policy.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Southern Africa’s AI ambitions face reality check](https://itweb.africa/article/southern-africas-ai-ambitions-face-reality-check/KWEBbvyLd4mqmRjO)** — ITWeb Africa, 3 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
-
-A 2026 skills survey by South Africa's IITPSA attributes 24% of the reported skills gap to missing workplace experience and 20% to education and training. ICT body presidents from five countries discussed it in Johannesburg. In Botswana, 60% of unemployed graduates are reported to hold ICT degrees.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Placing on the Ayre Index of AI readiness</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Botswana’s AI Paradox: Rich in Connectivity, Poor in Opportunity - Weekend Post](https://weekendpost.co.bw/botswanas-ai-paradox-rich-in-connectivity-poor-in-opportunity/)** — Weekend Post, 10 November 2026
-
-The Ayre Index of youth AI readiness was launched at the November 2026 Commonwealth Heads of Government Meeting. It ranks Botswana 45th of 56 Commonwealth states, scoring 38.9 out of 100 against a benchmark of 53. Botswana scores 7.2 of 10 for access to technology and 2.9 for decent work and enterprise. Weekend Post reported the study's moderate estimate of AI's possible GDP gain after ten years: USD 289 million.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Geological archives digitisation and Kanzi mining-intelligence platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Amini wants to turn Africa’s paper archives into data for AI ](https://techcabal.com/2026/11/25/amini-africa-paper-archives-data-ai/)** — TechCabal, 25 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Amini released Soma-1X Lite, an open-weight model with two billion parameters that converts scanned paper records into machine-readable data, as reported on 25 November 2026. The company is digitising Botswana's geological archives with the Ministry of Minerals and Energy. The Central African Republic is to follow.
-
-</div>
-
-</div>
 
 ### ICT Industry
 
@@ -862,47 +540,9 @@ Summarised under [Connectivity](#connectivity).
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
 <a href="#national-statistics">National statistics</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#open-data">Open data</a>
 </nav>
 
 ### National statistics
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Statistical Data Platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Botswana’s Next Diamond May Not Be Beneath the Ground. It May Be in Its Data.](https://www.linkedin.com/pulse/botswanas-next-diamond-may-beneath-ground-its-data-ohuruogu-phd-aladc/)** — LinkedIn Pulse, 1 November 2026
-
-A panellist from a global data partnership writes on the launch of the statistics office's 2026–2030 plan. The Acting President called data the country's next diamond. The plan proposes a national statistical data platform to link data sources. No design, budget or date is given.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Statistics Botswana Corporate Strategic Plan 2026-2030</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Reliable statistics essential for growth](https://dailynews.gov.bw/news-detail/94087)** — Botswana Press Agency (BOPA) / Daily News, 11 November 2026
-
-Acting President Ndaba Gaolathe launched Statistics Botswana's 2026–2030 corporate strategic plan in Tlokweng, the Daily News reported on 11 November 2026. The plan has four pillars: statistical excellence and leadership, data use and impact, institutional resilience, and innovation. The Acting President tied it to monitoring the Botswana Economic Transformation Programme.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Botswana positions data as diamonds](https://www.itweb.africa/article/botswana-positions-data-as-diamonds/xnklOqz1Xx3M4Ymz)** — ITWeb Africa, 12 November 2026
-
-Statistics Botswana launched its Corporate Strategic Plan 2026-2030 in Gaborone, ITWeb reported on 12 November 2026; the launch date is not stated. The plan, themed 'From Data Producer to Data Leader', covers data governance, modernised information systems and the use of AI and machine learning. Vice President and Finance Minister Ndaba Gaolathe launched it.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -913,22 +553,6 @@ Statistics Botswana launched its Corporate Strategic Plan 2026-2030 in Gaborone,
 **[From workshops to pipelines: Southern Africa advances the use of mobile phone data for official statistics](https://blogs.worldbank.org/en/opendata/from-workshops-to-pipelines--southern-africa-advances-the-use-of)** — World Bank, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/STP/STP-monthly.html" title="STP">São Tomé</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
 Six southern African countries drew up 12-month plans to use mobile phone data in official statistics, the World Bank reports. The plans, made at an October 2026 workshop in Gaborone, include finalising data access agreements with mobile operators. Several countries had already tabled drafts.
-
-</div>
-
-</div>
-
-### Open data
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Statistics Botswana interactive statistics dashboard</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[National Statistics are no longer locked away in dense PDF reports](https://www.linkedin.com/posts/statistics-botswana_openaccessweek-costofknowledge-statisticsbotswana-activity-7528040024047693824-8brg)** — Statistics Botswana (LinkedIn), 1 November 2026
-
-Statistics Botswana launched an interactive statistics dashboard during Open Access Week 2026, in a LinkedIn post from November 2026. The post says active users of its data portal rose 60.8% in a year.
 
 </div>
 
