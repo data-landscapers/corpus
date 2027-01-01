@@ -5,14 +5,14 @@
       "sub_indicator": "exchange",
       "stage": "2",
       "exchange": "underway",
-      "learnerid": "",
+      "learnerid": "shared",
       "linked": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "MLI-001",
-      "gaps": "Nothing found says the JIGITUGU link to the SIGE is in service, that one learner identifier is used across education systems, or that learner records are linked to the national ID or another sector.",
-      "note": "A June 2025 call for a consultant to build a module syncing the JIGITUGU attendance and results tool with the ministry's education portal shows a link being built. Nothing found says it is in use, so not stage 3.",
-      "as_at": "2026-11-03"
+      "stage_sources": "MLI-001;MLI-002",
+      "gaps": "Nothing found says any of the links is in service, or that learner records are linked to the national ID or another sector. CENOU's identifier for 2025 university entrants cannot stand in for a link.",
+      "note": "A June 2025 call to sync the JIGITUGU tool with the ministry's education portal, and a September 2025 announcement of a university system to link with other platforms, show links being built. Nothing found says one is in use, so not stage 3.",
+      "as_at": "2027-01-01"
     }
   ]
 }

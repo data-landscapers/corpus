@@ -9,3 +9,5 @@ UGA,005,exchange,underway,revalued: underway,"Rebuild 2026-11-02: the eIDSR link
 SEN,001,learnerid,shared,removed,"Bill, 2026-11-03, messages-for-bill 68: question 3 needs a source naming two systems that use the identifier; the GREEN guide names only GREEN"
 MAR,001,exchange,inservice,removed,"Stage 4c 2026-11-04: Massar fetching civil status register data is a link to another sector, held as MAR-002 (linked); the civil register is not an education system"
 KEN,008,linked,linked,removed,"Stage 4c 2026-11-15: a birth certificate required to register on NEMIS is a document check at enrolment, not learner records linked to civil registration"
+GIN,001,exchange,underway,removed,"Housekeeping 298: the story is Mali's, not Guinea's; held as MLI-002 and MLI-003"
+GIN,002,learnerid,shared,removed,"Housekeeping 298: the story is Mali's, not Guinea's; held as MLI-002 and MLI-003"

@@ -23,9 +23,9 @@ The African Union's Digital Education Strategy asks for an individual, identifie
 | 5 Mature | 0 |
 | 4 Operating | 1 |
 | 3 Established | 7 |
-| 2 Nascent | 14 |
+| 2 Nascent | 13 |
 | 1 Absent | 2 |
-| Unplaced | 8 |
+| Unplaced | 9 |
 | No evidence | 22 |
 
 ## Countries
@@ -123,12 +123,6 @@ A 2024 ministry dashboard interface takes data from agencies; no source found sa
 
 - The Ministry of Education's PMDV Dashboard API documentation lists endpoints serving EMIS school statistics, enrolment rates, schools and NST test scores, and a POST endpoint that takes data from agencies by agency code into MongoDB, with development and production base URLs; it does not say which systems feed it or that it is in service ([source, 2024](https://pmdv.moedatadashboard.com/api_documentation)).
 
-### Guinea: 2 Nascent
-
-Guinea announced a university management system linked to other education platforms in 2025; two education systems exchanging data in service is not known.
-
-- The Minister of Higher Education announced the Système Intégré de Gestion des Universités (SIGU) as a centralised digital tool interconnected with other national platforms, named as ANSAE, the National Education Ministry's Porte Educ platform and SIGOU ([source, 2025-09-09](https://guineejet.info/lancement-de-latelier-national-dimmatriculation-des-bacheliers-de-2025/)).
-
 ### Malawi: 2 Nascent
 
 An education data portal joining ministry and partner datasets was being built in 2026; no link in service has been found.
@@ -137,9 +131,10 @@ An education data portal joining ministry and partner datasets was being built i
 
 ### Mali: 2 Nascent
 
-In 2025 a donor project began linking a school attendance and results tool to the ministry's education system; whether the link works is not known.
+In 2025 links from a school results tool to the ministry's system, and from a planned university system, were announced; none is known to work.
 
 - EUMC's call for expressions of interest of 5 June 2025 seeks a consultant to build a module syncing the JIGITUGU attendance and performance solution with the ministry's education portal (API or webhook) ([source, 2025-06-05](https://www.malipages.com/appel-offre/acquisition-et-dotation-en-materiels-informatique/)).
+- The Minister of Higher Education announced the Système Intégré de Gestion des Universités (SIGU) as a centralised digital tool interconnected with other national platforms, named as ANSAE, the National Education Ministry's Porte Educ platform and SIGOU ([source, 2025-09-09](https://guineejet.info/lancement-de-latelier-national-dimmatriculation-des-bacheliers-de-2025/)).
 
 ### Rwanda: 2 Nascent
 
@@ -198,6 +193,12 @@ Not established: No source found since October 2023 says a link between educatio
 A 2012 law gives each learner a unique number; nothing found since 2023 shows it in use, so no stage is set.
 
 Not established: Nothing found since October 2023 names education systems exchanging data.
+
+### Guinea: Unplaced
+
+In 2021 education bodies passed files by personal email and USB key; no source since 2023 says whether the systems now exchange data.
+
+Not established: No source found in the last three years says the EMIS exchanges data with another education system, at any stage, or that it does not.
 
 ### Libya: Unplaced
 
