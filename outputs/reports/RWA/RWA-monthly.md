@@ -1,14 +1,14 @@
 ---
-title: Rwanda — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Rwanda — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: RWA
-ledger_rows: 77
+ledger_rows: 63
 not_held: 7
-record: 9c0d510828ee
+record: 56693b3b876a
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -82,34 +82,6 @@ A Public Citizen review examines the data sharing agreements 17 countries signed
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Five-year local-governance memorandum with Liberia</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Liberia and Rwanda Sign Five-Year Deal to Bring Services Closer to Citizens](https://www.cooperation.rw/updates/newsroom-1/news-detail/liberia-and-rwanda-sign-five-year-deal-to-bring-services-closer-to-citizens)** — Rwanda Cooperation, 10 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a>
-
-Rwanda Cooperation and Liberia's Ministry of Local Government signed a five-year memorandum of understanding in Kigali on 10 November 2026. Its first area is digitising Liberia's 15 County Service Centers, drawing on Rwanda's Irembo experience; it also covers local revenue administration and tax registries. Focal persons are due within 30 days and a joint implementation plan within 90.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Six-country digital trade accord</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria expects six-country African digital trade accord this month, minister says](https://www.cnbcafrica.com/2026/nigeria-expects-six-country-african-digital-trade-accord-this-month-minister-says)** — CNBC Africa (Reuters), 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
-
-Nigeria's trade minister, Jumoke Oduwole, told Reuters on 16 November 2026 that Nigeria expects to sign a digital-services accord this month. The other parties are Ghana, Rwanda, Kenya, South Africa and Egypt. It would ease expansion by digital-service firms across those markets. She gave no terms.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">COMESA model digital inclusion policy and regulatory framework</p>
 
 <div class="bulletin-item" markdown="1">
@@ -168,34 +140,6 @@ West Africa's regional exchange, BRVM, and the Rwanda Stock Exchange signed a me
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Rwanda National DPI Guidelines, Version 1.0</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Rwanda National DPI Guidelines, Version 1.0]()** — Ministry of ICT and Innovation (MINICT) and Rwanda Information Society Authority (RISA), 1 November 2026
-
-Rwanda's ICT ministry and RISA published the National DPI Guidelines, Version 1.0, in November 2026. The RISA-owned guidelines set a DPI classification framework and the Rwanda Stack building blocks. They cover interoperability, registries, identity, consent and procurement, with a seven-step roadmap ending in mandated instruments.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ITU Council seat</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Votes for governance and regulatory bodies close elections for key positions to advance global digital telecommunications](https://www.itu.int/en/mediacentre/Pages/PR-2026-11-16-RRB-Council-Election.aspx)** — International Telecommunication Union, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-The ITU Plenipotentiary Conference in Doha elected 13 African countries to the ITU Council on 16 November 2026. They are Algeria, Côte d'Ivoire, Egypt, Ghana, Kenya, Mauritius, Morocco, Nigeria, Rwanda, Senegal, South Africa, Tanzania and Tunisia. The term is 2027-2030. Ghana, Botswana and Morocco won Africa's three Radio Regulations Board seats.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Mobile and fixed network quality-of-service regulation</p>
 
 <div class="bulletin-item" markdown="1">
@@ -243,14 +187,6 @@ A draft Rwandan media action plan for 2027 to 2031 proposes an annual scorecard 
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">African Development Bank loans for the Centre of Excellence for Biomedical Engineering and E-Health, Phase 2</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Communiqué of the Cabinet Meeting of 26 November 2026](https://www.primature.gov.rw/fileadmin/user_upload/Primature/Publications/Cabinet_Decisions/English/2026_Cabinet_Resolutions/Cabinet_Communique_26.11.2026.pdf)** — Office of the Prime Minister (Rwanda), 26 November 2026
-
-Rwanda's Cabinet was briefed on 26 November 2026 on mobile number portability, which includes mobile money wallets. It approved draft laws ratifying African Development Fund and AfDB loans for the Centre of Excellence for Biomedical Engineering and E-Health.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -316,44 +252,6 @@ The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Mobile number portability</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Communiqué of the Cabinet Meeting of 26 November 2026](https://www.primature.gov.rw/fileadmin/user_upload/Primature/Publications/Cabinet_Decisions/English/2026_Cabinet_Resolutions/Cabinet_Communique_26.11.2026.pdf)** — Office of the Prime Minister (Rwanda), 26 November 2026
-
-Summarised under [New investments](#new-investments).
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Telecom Market Faces a New Test as Customers Gain Power to Walk Away](https://www.ktpress.rw/2026/11/telecom-market-faces-a-new-test-as-customers-gain-power-to-walk-away/)** — KT Press, 26 November 2026
-
-Rwanda's Cabinet decided on 26 November 2026 that subscribers may change operator and keep their number and mobile money account. Under RURA's August 2025 regulation, operators may not charge for the transfer. MTN held 65.8% and Airtel 34.2% of 14.5 million subscriptions in June 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Why govt will allow users to switch networks without changing numbers](https://www.newtimes.co.rw/article/40855/news/technology/why-govt-will-allow-users-to-switch-networks-without-changing-numbers/amp)** — The New Times, 30 November 2026
-
-The Rwanda Utilities Regulatory Authority said on 30 November 2026 that subscribers will be able to switch operators and keep their numbers from January 2027. End-to-end testing is complete. Porting is free. A subscriber must present a National ID, or a TIN for companies, at the new operator's service point. The subscriber then confirms by sending 'PORT' to 4444 and receives a new SIM.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[MoMo na Airtel Money: Ibyo wamenya kuri *186# na *189# zigiye kwiyongera kuri *182#](https://igihe.com/ikoranabuhanga/article/momo-na-airtel-money-ibyo-wamenya-kuri-186-na-189-zigiye-kwiyongera-kuri-182)** — IGIHE, 12 December 2026
-
-Rwanda will introduce new mobile money codes from 27 January 2027, when number portability opens. Users who change operator between MTN and Airtel will keep access to their existing wallet through a dedicated code.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Fixed broadband subscriptions</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -403,6 +301,20 @@ Summarised under [Standards](#standards).
 **[Annual Report for the Year 2025-2026](https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Annual_reports/Annual_Report_for_the_Year_2025-2026.pdf)** — Rwanda Utilities Regulatory Authority, 8 December 2026
 
 Summarised under [Standards](#standards).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile number portability</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[MoMo na Airtel Money: Ibyo wamenya kuri *186# na *189# zigiye kwiyongera kuri *182#](https://igihe.com/ikoranabuhanga/article/momo-na-airtel-money-ibyo-wamenya-kuri-186-na-189-zigiye-kwiyongera-kuri-182)** — IGIHE, 12 December 2026
+
+Rwanda will introduce new mobile money codes from 27 January 2027, when number portability opens. Users who change operator between MTN and Airtel will keep access to their existing wallet through a dedicated code.
 
 </div>
 
@@ -502,20 +414,6 @@ UNHCR said on 4 December 2026 that an external actor exploited a vulnerability i
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Digital health policy action roadmap</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[timbuktoo Africa develops policy roadmap to accelerate digital health innovation in Rwanda](https://techreviewafrica.com/news/8478/timbuktoo-africa-develops-policy-roadmap-to-accelerate-digital-health-innovation)** — Tech Review Africa, 25 November 2026
-
-The timbuktoo HealthTech Hub said in November 2026 that it is drafting a policy action roadmap for Rwanda's digital health systems, through roundtables with firms, hubs, academics, development partners and public bodies. The roadmap covers how health products connect to national systems, use health data, gain approval, run pilots and enter public procurement. No completion date was given.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Social registry interoperability</p>
 
 <div class="bulletin-item" markdown="1">
@@ -529,20 +427,6 @@ GiveDirectly said it is working with Rwanda's government to give one-time cash t
 </div>
 
 ### Digital Identity and CRVS
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital identity enrolment</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digital ID registration resumes in all districts](https://www.newtimes.co.rw/article/40514/news/technology/digital-id-registration-resumes-in-all-districts)** — The New Times, 17 November 2026
-
-Rwanda's national identity agency NIDA resumed Single Digital ID registration in all districts on 17 November 2026, for people who missed the first exercise. Registration runs to 16 January 2027. It had been suspended on 7 October. Irembo staff assist with self-service verification at sector level, and NIDA photography is free.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -573,28 +457,6 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 </div>
 
 ### Digital Payments and Fintech
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">eKash-Bakong remittance link with Cambodia</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Press Release on the Proof of Concept of Cross-Border Remittance Services between the Kingdom of Cambodia and the Republic of Rwanda](https://www.bnr.rw/documents/Joint_PR_Cross_border_payment_between_Cambodia_and_Rwanda.pdf)** — National Bank of Rwanda and National Bank of Cambodia, 15 November 2026
-
-The National Bank of Rwanda and the National Bank of Cambodia launched a proof-of-concept payment link on 15 November 2026 in Phnom Penh. It connects Cambodia's Bakong system with Rwanda's eKash, operated by R-Switch. Customers in Cambodia can send money to Rwandan bank accounts and wallets through ACLEDA Bank and I&M Bank Rwanda. The release gives no fees, limits, reverse-transfer service or public-access date.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Rwanda and Cambodia Launched eKash-Bakong Trial for Faster Money Transfers](https://radiotv10.rw/en/rwanda-and-cambodia-launched-ekash-bakong-trial-for-faster-money-transfers/)** — RadioTV10, 15 November 2026
-
-The National Bank of Rwanda and the National Bank of Cambodia launched a proof-of-concept link between Cambodia's Bakong and Rwanda's eKash in Phnom Penh on 15 November 2026. Cambodian institutions can send money to Rwandan bank accounts and wallets through ACLEDA Bank and I&M Bank Rwanda. Reverse transfers, fees, limits and a public-access date were not stated.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -816,34 +678,6 @@ Rwanda's Chamber of Deputies asked the trade ministry on 17 December 2026 for a 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">ICT ministry memorandum with RES Synesis</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[RES Synesis and Rwanda’s MINICT sign an agreement on digital transformation - Gruppo RES](https://res-group.eu/en/news-eng/res-synesis-and-rwanda-digital-transformation-agreement/)** — Gruppo RES, 3 November 2026
-
-RES Synesis, part of Gruppo RES, signed a memorandum with Rwanda's ICT ministry. It covers IT modernisation, AI, cybersecurity and training. The memorandum is exploratory, and any project needs a separate agreement.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Rwanda Economy Digitalisation Programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Rwanda reviews progress of economy digitalisation programme](https://techreviewafrica.com/news/8577/rwanda-reviews-progress-of-economy-digitalisation-programme)** — Tech Review Africa, 30 November 2026
-
-Rwanda's ICT ministry and the Mastercard Foundation reviewed the second phase of the Rwanda Economy Digitalisation Programme on 24 November 2026. Cenfri presented results on data use in policy. Its examples were agriculture, food security, social protection and industry.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Engineer certification codes on the Kubaka permit platform</p>
 
 <div class="bulletin-item" markdown="1">
@@ -867,34 +701,6 @@ The Institute of Engineering Rwanda set out plans in December 2026. It would lin
 </nav>
 
 ### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Agentic AI proofs of concept on government platforms</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[RAIA seeks firms for agentic AI proofs of concept on Mbaza, IremboAI and Kubaka](https://www.updatesrw.tech/posts/5e8fc595-42bb-43e2-92c8-1cdae355fe51)** — Updaterw, 8 November 2026
-
-The Rwanda AI Agency invited bids for agentic-AI proofs of concept on three government platforms, as reported on 8 November 2026. They are Mbaza for complaints, IremboAI for licensing and Kubaka for building permits. The World Bank finances the work, due to start in late March 2027.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Chidi AI learning companion and educator AI training pilot</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Rwanda tests AI education tool](https://itweb.africa/article/rwanda-tests-ai-education-tool/kLgB17ezQr2M59N4)** — ITWeb Africa, 27 November 2026
-
-One year into a partnership between ALX, Anthropic and Rwanda's Ministry of Education, 85% of a first cohort of 146 teachers had completed AI Career Essentials training. Up to 2,000 educators are to follow. Findings from the pilot are to inform Rwanda's national policy on AI in education.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -980,6 +786,14 @@ Rwanda's statistics institute reported in December 2026 that information and com
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[A closer look at the sectors driving economic growth](https://www.newtimes.co.rw/article/41553/news/economy/a-closer-look-at-the-sectors-driving-economic-growth)** — The New Times, 29 December 2026
+
+Information and communication services up 24% over first nine months of 2026, adding 0.6 points to GDP growth.
+
+</div>
+
 </div>
 
 ### Innovation ecosystem
@@ -1007,42 +821,6 @@ Kigali bus operator Ecofleet Solutions opened live bus tracking to all passenger
 </nav>
 
 ### Training and skills
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Coding academy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Rwanda Coding Academy opens new campus](https://www.newtimes.co.rw/article/40618/news/education/rwanda-coding-academy-opens-new-campus)** — The New Times (Rwanda), 20 November 2026
-
-Rwanda's Ministry of Education inaugurated a new Rwanda Coding Academy campus in Nyabihu District on 20 November 2026. It has laboratories for software, cybersecurity and embedded systems, and dormitories. The record says the Korean agency KOICA built it; no cost was reported.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[코이카, 르완다 코딩 아카데미 새 캠퍼스 준공](https://koica.go.kr/bbs/koica_kr/151/391677/artclView.do)** — Korea International Cooperation Agency (KOICA), 23 November 2026
-
-The Korea International Cooperation Agency and the Rwanda TVET Board held a ceremony on 20 November 2026. The ceremony was for the new Rwanda Coding Academy campus in Nyabihu. The agency said its support project ran from 2021 to 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Basic education board e-learning platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[From Investments to Integration: Building a Resilient Digital Learning System in Rwanda](https://www.worldbank.org/en/news/feature/2026/11/24/building-resilient-digital-learning-system-rwanda-mastercard-fdn)** — World Bank, 24 November 2026
-
-The World Bank reported on 24 November 2026 that Rwanda's Basic Education Board upgraded its Moodle e-learning platform. The new version adds a mobile app and serves English training across 16 Teacher Training Colleges. A pilot in six model schools includes AI literacy training for teachers.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1159,20 +937,6 @@ The Rwanda Space Agency, the University of Rwanda and STAR.VISION Aerospace sign
 </nav>
 
 ### Access to services
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Registered refugee and asylum-seeker population</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Rwanda - Population Dashboard: Overview of Refugees and Asylum-seekers](https://reliefweb.int/attachments/a43851dc-4907-5b3c-8a0f-c46cc3ddea63/2026.pdf)** — UNHCR, 30 November 2026
-
-UNHCR's dashboard records 140,972 refugees, asylum seekers and others of concern in Rwanda as at 30 November 2026. It shows about 107,000 people, or 88.8%, with biometric enrolment.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
