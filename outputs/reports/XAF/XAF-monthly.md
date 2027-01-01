@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: XAF
 ledger_rows: 191
 not_held: 2
-record: af063cb524d6
+record: b7f0b4465102
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -2272,6 +2272,22 @@ South Africa's Competition Tribunal approved MTN's US$2.2 billion purchase of th
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[IHS Holding and MTN Extend Merger Deadline to January 2027](https://techafricanews.com/2026/12/17/ihs-holding-mtn-extend-merger-deadline-january-2027/)** — Tech Africa News, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+IHS Holding and MTN Group extended the end date of their merger agreement from 17 December 2026 to 15 January 2027. They did so by a letter agreement of 17 December. It is the second extension, after one from 17 November. Closing remains subject to regulatory approvals and other conditions.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[MTN’s IHS deal heads into extra time](https://www.itweb.co.za/article/mtns-ihs-deal-heads-into-extra-time/kYbe97XbJ6PqAWpG)** — ITWeb South Africa, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
+
+MTN and IHS agreed to extend the deadline for MTN's USD 2.2 billion purchase of the 75.3 per cent of IHS it does not own. The new deadline is 15 January, ITWeb reported on 17 December 2026. The extension gives the parties more time to meet the outstanding closing conditions. MTN had sold at least 19,500 towers to IHS between 2014 and 2022.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2421,6 +2437,30 @@ TechTrends Africa examined the shortage of follow-on funding for African startup
 **[Data Sharing Agreements Under Trump’s Bilateral Global Health Deals: A 17-Country Review](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/)** — Public Citizen, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a>
 
 A Public Citizen review examines the data sharing agreements 17 countries signed under bilateral health deals with the United States. It finds that 12 give the US government access to privileged national health data systems. Five expressly allow access to de-identified data on individuals.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[High Court nullifies Kenya US health data agreement](https://khusoko.com/2026/12/08/kenya-us-health-data-agreement-nullified/)** — Khusoko, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Kenya's High Court voided the health cooperation framework with the United States and its data-sharing agreement on 8 December 2026. It found no public participation or demonstrated Cabinet decision, and no data protection impact assessment for the data agreement. The Ministry of Health said it will appeal.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[The State Department's new global health strategy: What is it, and how can it be optimized?](https://www.brookings.edu/articles/the-state-departments-new-global-health-strategy-what-is-it-and-how-can-it-be-optimized/)** — Brookings Institution Africa Growth Initiative, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+A Brookings brief examines the health memorandums the United States negotiated with 36 governments between December 2025 and October 2026. It puts their combined value above US$26 billion over five years. It asks Congress to require regular reporting and public hearings on them.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Court rejects govt bid to suspend ruling nullifying Sh325bn US health deal](https://www.capitalfm.africa/court-rejects-govt-bid-to-suspend-ruling-nullifying-sh325bn-us-health-deal/)** — Capital FM, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Kenya's Court of Appeal refused on 22 December 2026 to suspend a ruling that nullified the Kenya-US health framework and data sharing agreement. The government's appeal is due to be heard in March 2027.
 
 </div>
 
@@ -3052,6 +3092,14 @@ The European Investment Bank announced on 1 December 2026 a EUR 433 million pack
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Télécoms : où vont les 433 millions d’euros annoncés pour Vodafone en Afrique ?](https://afriquematin.info/economie/vodafone-afrique-bei-433-millions-telecoms-2026/)** — Afrique Matin, 6 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+AfriqueMatin sets out the European Investment Bank's country loans within the EUR 433 million Vodafone programme. South Africa has EUR 121 million, Egypt EUR 100.8 million and Ethiopia EUR 94.6 million. Mozambique has EUR 19.6 million and Tanzania EUR 14 million. The bank dates the signatures to 9 October 2026. The documents give no country split for the EUR 83 million European Commission grant.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -3274,7 +3322,7 @@ Development finance institutions led 32 African startup funding rounds worth USD
 
 **[Where African tech investors will put their money in 2027](https://techcabal.com/2026/12/31/african-tech-investment-trends-2027/)** — TechCabal, 31 December 2026
 
-An outlook on African tech investment reports that startups raised $3.28 billion in the first 11 months of 2026, slightly less than a year earlier. Capital concentrated in large deals while fewer young companies received early funding.
+An outlook on African tech investment reports that startups raised $3.28 billion in the first 11 months of 2026. Capital concentrated in large deals while fewer young companies received early funding.
 
 </div>
 

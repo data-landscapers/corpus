@@ -1715,7 +1715,7 @@ In a TechCabal opinion column, a voice AI founder rejects the claim that African
 
 **[Where African tech investors will put their money in 2027](https://techcabal.com/2026/12/31/african-tech-investment-trends-2027/)** — TechCabal, 31 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-An outlook on African tech investment reports that startups raised $3.28 billion in the first 11 months of 2026, slightly less than a year earlier. Capital concentrated in large deals while fewer young companies received early funding. <span class="bulletin-item__also">*Also under [Innovation ecosystem](#innovation-ecosystem).*</span>
+An outlook on African tech investment reports that startups raised $3.28 billion in the first 11 months of 2026. Capital concentrated in large deals while fewer young companies received early funding. <span class="bulletin-item__also">*Also under [Innovation ecosystem](#innovation-ecosystem).*</span>
 
 </div>
 
