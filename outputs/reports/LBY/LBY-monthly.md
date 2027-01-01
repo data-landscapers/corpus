@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: LBY
 ledger_rows: 63
 not_held: 3
-record: 2ef5d58d3be5
+record: 5651fa184101
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -158,7 +158,7 @@ A Tunisian, Algerian and Libyan summit on smart security and crisis management o
 
 **[قمة تونسية - ليبية - جزائرية توصي بإنشاء مرصد مغاربي في مجال الأمن السيبراني](https://alwasat.ly/news/490262)** — Alwasat (Bawabat Al-Wasat), 31 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XNA/XNA-monthly.html" title="XNA">North Africa</a>
 
-Academics meeting in Hammamet propose a Tunisian-Libyan-Algerian early-warning observatory for cyber threats.
+Academics and experts from Tunisia, Libya and Algeria recommended a Maghreb early-warning observatory for cyber threats. The proposal came from a meeting in Hammamet, not from governments.
 
 </div>
 
@@ -286,7 +286,7 @@ Libya's communications authority put internet use at 91.8% of individuals in 202
 
 **[Tolmeta (Libya): one operator's network at the LFON (Libyan Fiber Optic Network) cable landing stopped responding](https://geocables.com/cable-news/lfon-libyan-fiber-optic-network-landing-not-answering-20261231)** — GeoCables, 31 December 2026
 
-One operator largely unreachable from 07:15 UTC while the Al Bayda end of the cable answers; unresolved at capture.
+GeoCables measurements show most of one operator's network at Tolmeta, Libya, not responding from the morning of 31 December. The town is a cable landing point, and no cause was given.
 
 </div>
 
@@ -448,7 +448,7 @@ The Central Bank of Libya called commercial bank managers to discuss the 2027 ho
 
 **[«المركزي»: منظومة مخصصات أرباب الأسر للعام 2027 جاهزة للإطلاق](https://alwasat.ly/news/490302)** — Alwasat (Bawabat Al-Wasat), 31 December 2026
 
-Applications for 2027 household-head allocations open after banks close their 2026 accounts.
+Libya's central bank says its system for 2027 foreign exchange allocations to household heads is ready. Applications will open once commercial banks close their 2026 accounts.
 
 </div>
 
@@ -714,7 +714,7 @@ Libya's health minister discussed a national system for tracking medicines and m
 
 **[القريو يبحث مع المجلس الاستشاري تطوير التعليم وتعزيز التحول الرقمي](https://alwasat.ly/news/490035)** — Alwasat (Bawabat Al-Wasat), 29 December 2026
 
-Indicators, Droosi and inspection platforms to be activated; 2027–2031 sector plans due in early 2027.
+The education minister in Libya's Government of National Unity discussed activating the ministry's data platforms with its advisory council, including one for education indicators. Five-year sector plans for 2027 to 2031 are due to launch in early 2027.
 
 </div>
 
@@ -728,7 +728,7 @@ Indicators, Droosi and inspection platforms to be activated; 2027–2031 sector 
 
 **[«العمل» تستعرض مبادرة لحماية أجور العاملين بالقطاع الخاص في ليبيا](https://alwasat.ly/news/490297)** — Alwasat (Bawabat Al-Wasat), 31 December 2026
 
-Proposed wage system would link ministry, central bank, banks and employers over a 12-month plan.
+Libya's labour ministry reviewed a proposal for a wage protection system for private sector workers. It would link the ministry, the central bank, commercial banks and employers digitally, under a 12-month plan.
 
 </div>
 
@@ -1144,7 +1144,7 @@ The World Meteorological Organization announced a US$1.9 million project in Liby
 
 **[«إدارة الطوارئ» توقّع 3 مذكرات تفاهم لتعزيز منظومة الإنذار المبكر للأحوال الجوية](https://alwasat.ly/news/490295)** — Alwasat (Bawabat Al-Wasat), 31 December 2026
 
-Data-sharing MoUs tie water ministry, met office and remote-sensing centre into multi-hazard early warning.
+Libya's emergency and disaster management centre signed early-warning memoranda with the water ministry, the meteorological centre and the remote-sensing centre. The water agreement covers exchange of data on floods and dam risks.
 
 </div>
 
@@ -1182,7 +1182,7 @@ Congress has passed an export bill that would require firms from eight African c
 
 **[What's in the chip bill that Trump says he won't sign?](https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/)** — CBS News, 30 December 2026
 
-Trump's 27 December post lets the bill become law unsigned on 1 January; penalties $1.2m, 10-year limit.
+A US bill barring licences for advanced AI processors to China and other countries of concern is set to become law without President Trump's signature. Both chambers of Congress passed it unanimously.
 
 </div>
 

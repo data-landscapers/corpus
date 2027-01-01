@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: BEN
 ledger_rows: 62
 not_held: 4
-record: a6b2f1722158
+record: 60693a064f57
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -288,7 +288,7 @@ Benin signed the United Nations Convention against Cybercrime on 28 December 202
 
 **[Numérique au Bénin en 2026 : une année portée par l’accélération de la transformation digitale](https://lanation.bj/actualites/numerique-au-benin-en-2026-une-annee-portee-par-lacceleration-de-la-transformation-digitale)** — La Nation, 31 December 2026
 
-Benin's 2026 digital year, with ASIN counting 456 vulnerabilities and 23 incidents for 2025.
+La Nation reviews Benin's digital year in 2026. It covers work on a digital strategy to 2031, artificial intelligence, cybersecurity and the move of public services online.
 
 </div>
 

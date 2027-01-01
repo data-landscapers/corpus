@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: SWZ
 ledger_rows: 26
 not_held: 2
-record: 8391e00dd3ac
+record: 98d10477ebbb
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -296,7 +296,7 @@ Eswatini's ICT minister told the Senate on 30 November 2026 that no data was com
 
 **[Amendment of the definitions in the Directive in respect of the execution of low-value cross-border electronic funds transfers within the Common Monetary Area](https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/regulation-oversight-and-supervision/designation-notices/notice-amendmenttodirective1of2025.pdf)** — South African Reserve Bank, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-SARB notice: CMA low-value item limit revised from R5m to R100,000, effective on gazetting 4 December 2026.
+The South African Reserve Bank announced an amendment lowering the item limit for low-value cross-border transfers within the Common Monetary Area from R5 million to R100,000. It cited risks from faster payments, including fraud and illicit funds.
 
 </div>
 
@@ -304,7 +304,7 @@ SARB notice: CMA low-value item limit revised from R5m to R100,000, effective on
 
 **[National Payment System Act: Amendment of the definitions in Directive No. 1 of 2025 (Government Gazette 55841, General Notice 8251)](https://www.gov.za/sites/default/files/gcis_document/202612/55841gon8251.pdf)** — Government Gazette (South Africa), 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-Gazette 55841 cuts the CMA low-value cross-border EFT limit from R5 million to R100,000.
+The South African Reserve Bank has amended its directive on electronic transfers within the Common Monetary Area. The line between low-value and large-value cross-border transfers falls from R5 million to R100,000.
 
 </div>
 
@@ -312,7 +312,7 @@ Gazette 55841 cuts the CMA low-value cross-border EFT limit from R5 million to R
 
 **[SARB cuts E5m cross-border payments threshold to E100 000](https://times.co.sz/51400/business/sarb-cuts-e5m-cross-border-payments-threshold-to-e100-000/)** — Times of Eswatini, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
 
-Low-value CMA transfer limit cut from R5m to R100,000; TCIB migration deadline 31 March 2027.
+The South African Reserve Bank cut the limit for low-value cross-border transfers within the Common Monetary Area from R5 million to R100,000. The amendment to its 2025 directive cites fraud and illicit-funds risks.
 
 </div>
 

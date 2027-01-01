@@ -1,14 +1,14 @@
 ---
-title: Cote d'Ivoire — News, Nov – Dec 2026
-compiled: 2026-12-31
-period: 2026-11-01 to 2026-12-31
+title: Cote d'Ivoire — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: CIV
-ledger_rows: 126
+ledger_rows: 89
 not_held: 9
-record: cf3262c48a33
+record: 499be2df8015
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -35,10 +35,6 @@ record: cf3262c48a33
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
-<a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#legislation-and-regulation">Legislation and regulation</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
@@ -48,95 +44,7 @@ record: cf3262c48a33
 <a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
-### Strategies, plans and policies
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National access-to-information strategy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire-AIP/ Six nouveaux commissaires prennent fonction à la CAIDP](https://www.aip.ci/cote-divoire-aip-six-nouveaux-commissaires-prennent-fonction-a-la-caidp/)** — Agence Ivoirienne de Presse, 9 November 2026
-
-Cote d'Ivoire's access to information commission, the CAIDP, installed six new commissioners on 9 November 2026. Their predecessors' six-year terms had ended. Its president, Anne-Marie Konan-Payne, said the next council meeting would consider terms of reference for a strategic retreat.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National AI strategy 2026-2030</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire-AIP/ Les sénateurs formés aux enjeux et aux applications de l’intelligence artificielle à Yamoussoukro - AIP - Agence Ivoirienne de Presse](https://www.aip.ci/cote-divoire-aip-les-senateurs-formes-aux-enjeux-et-aux-applications-de-lintelligence-artificielle-a-yamoussoukro/)** — Agence Ivoirienne de Presse (AIP), 24 November 2026
-
-The digital-transition ministry ran an AI session for Côte d'Ivoire's senators in Yamoussoukro on 24 November 2026. The course covers AI assistants in parliamentary work, bias and error risks, and human control of decisions. The report says Futur Africa is helping the ministry draft a national AI strategy for 2026-2030.
-
-</div>
-
-</div>
-
-### Legislation and regulation
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Any Ivorian artificial-intelligence statute</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Intelligence artificielle en entreprise : à Abidjan, les experts appellent à encadrer les usages](https://www.linfodrome.com/high-tech/127109-intelligence-artificielle-en-entreprise-a-abidjan-les-experts-appellent-a-encadrer)** — Linfodrome, 1 November 2026
-
-An official of Côte d'Ivoire's Ministry of Digital Transition said on 27 October 2026 that the ministry is drafting a text to regulate the use of artificial intelligence. He said it would complement the existing personal-data protection rules. No draft or timetable was given.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Banking regulation bill bringing financial technology firms into the perimeter</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Banques, FinTech, monnaie électronique : la Côte d’Ivoire prépare une nouvelle réglementation](https://www.linfodrome.com/economie/127262-banques-fintech-monnaie-electronique-la-cote-d-ivoire-prepare-une-nouvelle-reglementation)** — Linfodrome, 5 November 2026
-
-The National Assembly's economic and finance committee unanimously adopted a banking-regulation bill on 4 November 2026. It brings FinTechs and electronic-money operators into the banking law for the first time. The 258-article text also covers Islamic finance, BCEAO licensing powers, customer protection and bank resolution.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Law 2013-867 on access to information of public interest</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Côte d’Ivoire-AIP/ Six nouveaux commissaires prennent fonction à la CAIDP](https://www.aip.ci/cote-divoire-aip-six-nouveaux-commissaires-prennent-fonction-a-la-caidp/)** — Agence Ivoirienne de Presse, 9 November 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
-
 ### Data protection
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ARTCI on-site data-protection inspections and inspection reference framework</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire-AIP/ Données personnelles: l’ARTCI passe à la phase des contrôles de terrain en janvier 2027](https://www.aip.ci/cote-divoire-aip-donnees-personnelles-lartci-passe-a-la-phase-des-controles-de-terrain-en-janvier-2027/)** — Agence Ivoirienne de Presse (AIP), 29 November 2026
-
-Côte d'Ivoire's regulator ARTCI will start on-site data protection inspections in January 2027, reported on 29 November 2026. It held a workshop in Grand-Bassam from 25 to 27 November on its inspection framework, with 42 participants from 35 bodies. The report also notes the CERTINUM platform, launched on 2 July 2026, for processing authorisation requests.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -167,34 +75,6 @@ Afrobarometer found that 46% of Ivorians worry about data protection and online 
 </div>
 
 ### Regional collaboration
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Candidacy for the ITU Council</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Votes for governance and regulatory bodies close elections for key positions to advance global digital telecommunications](https://www.itu.int/en/mediacentre/Pages/PR-2026-11-16-RRB-Council-Election.aspx)** — International Telecommunication Union, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-The ITU Plenipotentiary Conference in Doha elected 13 African countries to the ITU Council on 16 November 2026. They are Algeria, Côte d'Ivoire, Egypt, Ghana, Kenya, Mauritius, Morocco, Nigeria, Rwanda, Senegal, South Africa, Tanzania and Tunisia. The term is 2027-2030. Ghana, Botswana and Morocco won Africa's three Radio Regulations Board seats.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Network of African Data Protection Authorities membership</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire and Morocco strengthen cooperation on personal data protection](https://techreviewafrica.com/news/8576/c-te-divoire-and-morocco-strengthen-cooperation-on-personal-data-protection)** — Tech Review Africa, 30 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
-
-Côte d'Ivoire's data-protection authority ARTCI and Morocco's CNDP discussed institutional cooperation on personal-data protection, reported on 30 November 2026. Both belong to the RAPDP-NADPA network, where Morocco holds the secretariat and Côte d'Ivoire the first vice-presidency.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -306,20 +186,6 @@ Côte d'Ivoire's and Benin's telecoms regulators signed a memorandum to apply th
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Fibre deployment standards and fixed-network quality-of-service protocol</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d'Ivoire : un cadre en préparation pour encadrer les réseaux de fibre optique](https://www.wearetech.africa/fr/fils/actualites/tech/cote-divoire-un-cadre-en-preparation-pour-encadrer-les-reseaux-de-fibre-optique)** — wearetech.africa, 10 November 2026
-
-Côte d'Ivoire's regulator ARTCI drafted fibre-optic deployment standards and a quality-of-service measurement protocol for fixed networks at a seminar in Assinie on 4–6 November 2026. A third draft sets conditions for activating VoLTE and VoWiFi. The three drafts go to the ARTCI regulatory council for adoption, WeAreTech reported.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Pre-deployment 5G electromagnetic-exposure measurements</p>
 
 <div class="bulletin-item" markdown="1">
@@ -364,20 +230,6 @@ Côte d'Ivoire's frequency management agency, AIGF, set out on 18 December 2026 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Press regulator and cybersecurity agency roadmap against disinformation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[L’ANP et l’ANSSI s’accordent sur une feuille de route contre la désinformation](https://www.aip.ci/cote-divoire-aip-lanp-et-lanssi-saccordent-sur-une-feuille-de-route-contre-la-desinformation/)** — Agence Ivoirienne de Presse, 4 November 2026
-
-Côte d'Ivoire's press regulator ANP and cybersecurity agency ANSSI agreed on 21 October 2026 to prepare a joint roadmap against disinformation and digital threats. It covers prevention capacity and the protection of the ANP's information systems.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Civil-society digital rights and online safety initiative</p>
 
 <div class="bulletin-item" markdown="1">
@@ -409,8 +261,6 @@ The UN Development Programme trained about 80 young people from eleven Sahel and
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
 <a href="#domestic-budget-appropriations-and-expenditure">Domestic budget appropriations and expenditure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#mous-and-other-agreements">MoUs and other agreements</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#new-investments">New investments</a>
 </nav>
 
@@ -418,29 +268,7 @@ The UN Development Programme trained about 80 young people from eleven Sahel and
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">FY2025 digital ministry budget execution</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Présentation du projet de budget 2027 — Ministère de la Transition numérique et de l'Innovation technologique](https://telecom.gouv.ci/uploads/publications/179457122271.pdf)** — Ministère de la Transition numérique et de l'Innovation technologique, 13 November 2026
-
-The digital ministry requests 120.72 billion FCFA for 2027 across five programmes. Its 2025 budget was 65.43 billion FCFA, 98.76% executed.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Digital ministry appropriation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire-AIP/ L’Assemblée nationale adopte le budget 2027 du ministère de la Transition numérique arrêté à 120,72 milliards FCFA - AIP - Agence Ivoirienne de Presse](https://www.aip.ci/cote-divoire-aip-lassemblee-nationale-adopte-le-budget-2027-du-ministere-de-la-transition-numerique-arrete-a-12072-milliards-fcfa/)** — Agence Ivoirienne de Presse, 14 November 2026
-
-The National Assembly's finance committee adopted the 2027 budget of Côte d'Ivoire's Ministry of Digital Transition on 13 November 2026, at 120.72 billion FCFA. The 2026 budget was 83.3 billion FCFA. It includes 27.5 billion for the World Bank-financed PADCI and a first dedicated programme of 1.8 billion for the cybersecurity agency ANSSI.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -452,49 +280,11 @@ On 10 December 2026 a Senate committee in Côte d'Ivoire unanimously adopted the
 
 </div>
 
-### MoUs and other agreements
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AI cooperation memorandum with AI Skills and Compute Africa (AISCA)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire signs AI cooperation agreement with AISCA to strengthen skills and research](https://www.techreviewafrica.com/news/8351/cote-divoire-signs-ai-cooperation-agreement-with-aisca-to-strengthen-skills-and-research)** — Tech Review Africa, 16 November 2026
-
-Côte d'Ivoire's ministry of digital transition signed a memorandum of understanding with the AI Skills and Compute Africa Foundation during Ivoire Tech Forum 2026, as reported on 16 November 2026. It covers AI skills, sovereign computing access for researchers, AI research and priority use cases, the data ecosystem and AI policy dialogue. No computing capacity or funding was stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital-cooperation memorandum with the European Bank for Reconstruction and Development</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[IA, start-up, infrastructures : la Côte d’Ivoire élargit sa coopération numérique avec la BERD](https://www.wearetech.africa/fr/fils/actualites/tech/ia-start-up-infrastructures-la-cote-d-ivoire-elargit-sa-cooperation-numerique-avec-la-berd)** — wearetech.africa, 24 November 2026
-
-Côte d'Ivoire and the EBRD signed a digital-cooperation memorandum in Abidjan on 23 November 2026. It covers technical help, project finance and start-up support for the national AI strategy to 2030. No amount was disclosed. The public-service digitisation programme targets 700 services, of which 620 are identified and 59 ranked high priority.
-
-</div>
-
-</div>
-
 ### New investments
 
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">AFRIGREEN facility for NuRAN rural site energy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AFRIGREEN Debt Impact Fund — NuRAN Wireless Côte d'Ivoire rural site energy facility, 2026](https://techafricanews.com/2026/12/01/stronger-site-economics-have-not-yet-closed-the-financing-gap-for-rural-4g/)** — AFRIGREEN Debt Impact Fund, 27 November 2026
-
-The investment committee of the AFRIGREEN Debt Impact Fund approved on 27 November 2026 a senior secured facility of up to EUR 10 million for NuRAN Wireless. It finances solar and storage systems at rural telecom sites in Côte d'Ivoire that serve MTN. Signing is targeted for January 2027. The record gives the commitment as US$11,625,000.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -513,54 +303,10 @@ NuRAN Wireless reported in a Form 6-K of 12 November 2026 that rural 2G-to-4G up
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#energy">Energy</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#technical-capacity">Technical Capacity</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
 ### Connectivity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National broadband network (RNHD)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gilles Thierry Beugré, DG de l'ANSUT : ''Chaque franc engagé doit produire un résultat mesurable''](https://www.sikafinance.com/marches/gilles-thierry-beugre-dg-de-lansut-chaque-franc-engage-doit-produire-un-resultat-mesurable_65587)** — Sikafinance, 9 November 2026
-
-In an interview published on 9 November 2026, the director general of Côte d'Ivoire's universal service agency ANSUT described its operating framework. It rests on connecting, equipping and training. It covers fibre, satellite, universal access points and subsidised devices.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Programme national de connectivite rurale</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Connectivité rurale : les satellites Leo et les réseaux mobiles envisagés pour connecter les zones reculées](https://www.linfodrome.com/economie/127576-connectivite-rurale-les-satellites-leo-et-les-reseaux-mobiles-envisages-pour-connecter-les-zones-reculees)** — Linfodrome, 13 November 2026
-
-Côte d'Ivoire's rural connectivity programme (PNCR) and universal-service agency ANSUT have begun a feasibility study on satellite solutions for localities that operators will not serve. The study covers how financing would be split between the state, satellite providers and operators, a panel at the Ivoire Tech Forum heard on 12 November 2026. The PNCR built about 578 radio sites in 2024-2025. They cover some 684 localities and about 900,000 people.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Third-party damage to telecommunications cables</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Destruction des câbles télécoms sur des chantiers / ISOC CI interpelle les autorités](https://www.infosdivoire.net/news/post/destruction-des-cables-telecoms-sur-des-chantiers-isoc-ci-interpelle-les-autorites)** — Infos d'Ivoire, 30 November 2026
-
-Internet Society Côte d'Ivoire asked the authorities on 5 November 2026 to stop roadworks cutting telecom cables. It cited two incidents at Angré Djorobité that interrupted service to more than 2,600 subscribers.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -628,51 +374,7 @@ Côte d'Ivoire's mobile operators warned that unstable power could keep disrupti
 
 </div>
 
-### Technical Capacity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National mini-supercomputer</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire : l’accès au calcul, nouveau chantier de la stratégie nationale sur l’IA](https://www.wearetech.africa/fr/fils/actualites/tech/cote-d-ivoire-l-acces-au-calcul-nouveau-chantier-de-la-strategie-nationale-sur-l-ia)** — We are Tech, 17 November 2026
-
-Côte d'Ivoire's digital transition ministry announced an agreement on 16 November 2026 with the AI Skills and Compute Africa foundation. It provides for access to computing capacity for researchers and innovators, with terms and beneficiaries still to be discussed.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Supercomputer at the national computing centre (CNCCI)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Intelligence artificielle : sous-exploité depuis 2018, le supercalculateur ivoirien à 7 milliards de FCFA est-il déjà dépassé ?](https://connectionivoirienne.net/2026/11/27/intelligence-artificielle-sous-exploite-depuis-2018-le-supercalculateur-ivoirien-a-7-milliards-de-fcfa-est-il-deja-depasse/)** — Connection Ivoirienne, 27 November 2026
-
-Côte d'Ivoire's supercomputer, installed in 2018 at a cost of about 7 billion CFA francs, still has the 322.56 teraflops announced then. Its director put utilisation at 18 per cent in December 2022. Connectionivoirienne asks what the investment has produced for researchers and companies.
-
-</div>
-
-</div>
-
 ### Cybersecurity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cybastion and Cisco regional security operations centre, Abidjan</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cybersécurité : Abidjan devient le QG américain pour sécuriser l'Afrique de l'Ouest](https://www.linfodrome.com/societe/127288-cybersecurite-abidjan-devient-le-qg-americain-pour-securiser-l-afrique-de-l-ouest)** — Linfodrome, 5 November 2026
-
-Cybastion and Cisco inaugurated a Security Operations Centre in Abidjan on 5 November 2026, described as a regional hub for West Africa. A related programme aims to train 200,000 learners in cybersecurity, networking and AI by 2030. A US State Department official attended and cited USD 170 million of new US investment in Côte d'Ivoire in 2026.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -758,20 +460,6 @@ West and Central African port officials drafted port cybersecurity roadmaps at a
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">GUCE foreign-trade single window</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d'Ivoire-AIP/Commerce extérieur : le gouvernement digitalise la délivrance des autorisations d'exportation des produits vivriers](https://www.aip.ci/cote-divoire-aip-commerce-exterieur-le-gouvernement-digitalise-la-delivrance-des-autorisations-dexportation-des-produits-vivriers/)** — Agence Ivoirienne de Presse, 19 November 2026
-
-Côte d'Ivoire's trade ministry launched online issuance of prior export authorisations for food crops on 19 November 2026, through the GUCE CI single window. Requests rose from 245 in 2022 to 421 in 2025. Exported volumes rose from 3,230 to 10,413 tonnes over the same period.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">CICMU health-claims data concentrator and MIRKA Lite electronic care form</p>
 
 <div class="bulletin-item" markdown="1">
@@ -799,34 +487,6 @@ AfCFTA Secretary-General Wamkele Mene visited Côte d'Ivoire's commerce ministry
 </div>
 
 ### Digital Identity and CRVS
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">CI Identité app on the national register of natural persons</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[DPI Map (2026-11-12)](https://dpimap.org/data/)** — UCL Institute for Innovation and Public Purpose (IIPP), 6 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ERI/ERI-monthly.html" title="ERI">Eritrea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GAB/GAB-monthly.html" title="GAB">Gabon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNQ/GNQ-monthly.html" title="GNQ">Eq. Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/STP/STP-monthly.html" title="STP">São Tomé</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-UCL's Institute for Innovation and Public Purpose released its DPI Map dataset on 6 November 2026. The African extract holds 1,843 indicator rows on digital ID, payments and data exchange across 54 states. Each row carries its own check date, from October 2024 to October 2026, and a source link.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Identity card enrolment from age 5</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Réforme de la CNI : L’ONECI ouvre ses accès aux enfants de 5 ans](https://www.linfodrome.com/societe/127887-reforme-de-la-cni-l-oneci-ouvre-ses-acces-aux-enfants-de-5-ans)** — Linfodrome, 21 November 2026
-
-Cote d'Ivoire's civil registration and identification office, ONECI, now enrols children from age 5 for the national identity card. The file needs an original nationality certificate and a birth extract under two years old. It also needs a copy of a parent's identity document and an enrolment stamp of FCFA 5,000.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -874,45 +534,7 @@ At a media workshop, Côte d'Ivoire's national identity office, ONECI, described
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Regional instant-payment interoperability mandate</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[West Africa’s Unified Payments Network Is Off to a Rocky Start](https://launchbaseafrica.com/2026/11/03/failed-transfers-hidden-fees-and-phantom-aliases-inside-the-messy-birth-of-west-africas-unified-payments-network/)** — Launch Base Africa, 3 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-From 2 November 2026 the BCEAO required interoperable e-money transfers across WAEMU to route through its PI-SPI platform. In the first days, users in Senegal and Côte d'Ivoire reported Orange Money-to-Wave transfers debited but not credited, and alias conflicts. Wave added a 1% cash-withdrawal fee, outside the BCEAO's transfer-fee cap; the BCEAO had not commented.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Wave précise l'accès à PI-SPI au Sénégal et en Côte d'Ivoire](https://bifinances.com/actualites/wave-precise-lacces-a-pi-spi-au-senegal-et-en-cote-divoire)** — BiFinances, 9 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
-
-Wave announced on 6 November 2026 that its customers in Senegal and Côte d'Ivoire can use the PI-SPI instant-payment system from its app. Sending is free up to 8,000 FCFA a day and costs 0.8% plus taxes above that. Receiving is free. Withdrawing PI-SPI funds at an agent costs 1%.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Paiement instantané dans l’UEMOA : la CAPI veut accélérer la révolution numérique](https://www.fratmat.info/article/2647317/economie/paiement-instantane-dans-luemoa-la-capi-veut-accelerer-la-revolution-numerique)** — Fraternite Matin, 19 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-A coalition to promote the West African central bank's PI-SPI instant payment platform was launched in Abidjan on 18 December 2026. By 17 December, 175 participants were connected and had carried 10.3 million transactions worth 603 billion CFA francs.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Homologated PI-SPI business APIs in Côte d'Ivoire</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Liste des API Business PI-SPI homologuées par la BCEAO (novembre 2026)](https://www.bceao.int/sites/default/files/2026-11/liste_des_api-business_pi-spi_homologuees_Nov_2026-11-09.pdf)** — BCEAO, 9 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-The Central Bank of West African States listed 34 participants with homologated Business APIs on the PI-SPI platform. The list was updated on 9 November 2026. Côte d'Ivoire and Senegal have 11 each. Burkina Faso, Mali and Niger have three each, and Benin, Guinea-Bissau and Togo have one each.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -942,13 +564,13 @@ The BCEAO's list showed 52 approved PI-SPI business interfaces at 15 December 20
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Ecobank Rapid Transfer corridor into Ghanaian mobile money wallets</p>
+<p class="monthly-story__name">Coalition for the adoption of instant payments (CAPI)</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Ecobank, Mobile Money Fintech Ltd launch cross-border MoMo transfers between Ghana and Côte d’Ivoire](https://www.myjoyonline.com/ecobank-mobile-money-fintech-ltd-launch-cross-border-momo-transfers-between-ghana-and-cote-divoire/)** — MyJoyOnline, 25 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
+**[Paiement instantané dans l’UEMOA : la CAPI veut accélérer la révolution numérique](https://www.fratmat.info/article/2647317/economie/paiement-instantane-dans-luemoa-la-capi-veut-accelerer-la-revolution-numerique)** — Fraternite Matin, 19 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-Ecobank Ghana and Mobile Money Fintech Limited launched a cross-border service on Ecobank Rapid Transfer. Senders in Cote d'Ivoire can pay straight into Ghanaian MoMo wallets. The Bank of Ghana approved it, and more corridors are planned.
+A coalition to promote the West African central bank's PI-SPI instant payment platform was launched in Abidjan on 18 December 2026. By 17 December, 175 participants were connected and had carried 10.3 million transactions worth 603 billion CFA francs.
 
 </div>
 
@@ -956,7 +578,7 @@ Ecobank Ghana and Mobile Money Fintech Limited launched a cross-border service o
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Coalition for the adoption of instant payments (CAPI)</p>
+<p class="monthly-story__name">Regional instant-payment interoperability mandate</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
@@ -1040,7 +662,7 @@ Côte d'Ivoire's commerce ministry estimates e-commerce at about CFA 248 billion
 
 **[Communiqué relatif à l’exercice illégal d’activités de services de paiement par la structure dénommée « CINETPAY SAS »](https://www.fratmat.info/article/2647556/communiques-documents/communique-relatif-a-lexercice-illegal-dactivites-de-services-de-paiement-par-la-structure-denommee-cinetpay-sas-)** — Fraternite Matin, 30 December 2026
 
-Finance ministry: CinetPay SAS offers payment services unlicensed, using a licensed firm's name and branding.
+Côte d'Ivoire's finance ministry has warned that CinetPay SAS is offering payment services without a licence. It says the firm uses the name and branding of CinetPay Africa SA, which the BCEAO has licensed.
 
 </div>
 
@@ -1120,7 +742,7 @@ Côte d'Ivoire's digital startup portal is online. It gives a single window for 
 
 **[Sécurité routière : Oumar Sacko décoré](https://www.fratmat.info/article/2647538/societe/securite-routiere-oumar-sacko-decore)** — Fraternite Matin, 30 December 2026
 
-Digitised registration handled over 200,000 files in ten months; 68,000 motorbikes recorded since 7 December.
+Côte d'Ivoire's digitised vehicle registration handled more than 200,000 files in ten months. Police now have a mobile app to check registrations, and an identification drive has recorded 68,000 motorcycles.
 
 </div>
 
@@ -1193,34 +815,6 @@ Côte d'Ivoire finished training asset managers on the asset-tracking module of 
 </div>
 
 ### Other GovTech and e-Gov
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Senate digitised procedures and electronic voting</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire-AIP/ Le vote électronique fait ses premiers pas au Sénat - AIP - Agence Ivoirienne de Presse](https://www.aip.ci/cote-divoire-aip-le-vote-electronique-fait-ses-premiers-pas-au-senat/)** — Agence Ivoirienne de Presse (AIP), 5 November 2026
-
-Côte d'Ivoire's Senate voted electronically for the first time on 5 November 2026, on four bills in Yamoussoukro. Digital attendance and tallying replaced the roll call, and results were declared in under three minutes.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital one-stop window for tourism and leisure (SGAT)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Administration touristique : Les opérateurs pourront désormais effectuer leurs démarches en ligne](https://www.linfodrome.com/societe/127482-administration-touristique-les-operateurs-pourront-desormais-effectuer-leurs-demarches-en-ligne)** — Linfodrome, 11 November 2026
-
-Côte d'Ivoire's Ministry of Tourism and Leisure launched a digital one-stop shop for tourism operators on 10 November 2026. Operators can file and pay for administrative procedures online and track them against a 45-day maximum processing time. It is the first component of the tourism activity management system, piloted in four regional directorates (Linfodrome, 11 November 2026).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1372,7 +966,7 @@ Côte d'Ivoire's Hajj Commission has introduced a free online training platform 
 
 **[Assemblée nationale : Patrick Achi dresse le bilan d’une première année de législature marquée par 42 textes adoptés](https://www.fratmat.info/article/2647574/politique/assemblee-nationale-patrick-achi-dresse-le-bilan-dune-premiere-annee-de-legislature-marquee-par-42-textes-adoptes)** — Fraternite Matin, 31 December 2026
 
-42 texts adopted in first year; AI use and possible electronic voting named among modernisation priorities.
+At the close of the session, the president of Côte d'Ivoire's National Assembly named digital transformation among its priorities. He cited the use of artificial intelligence and the prospect of electronic voting.
 
 </div>
 
@@ -1453,28 +1047,6 @@ Côte d'Ivoire's Treasury opened a three-day workshop at Grand-Bassam on 16 Dece
 </nav>
 
 ### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National AI and innovation centre feasibility study</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cabinet national Étude de faisabilité Volet 2- Options de calcul, d’hébergement](https://www.ungm.org/Public/Notice/322258)** — UNDP (via UNGM), 11 November 2026
-
-UNDP in Côte d'Ivoire tendered on 11 November 2026 for a national firm to run lot 2 of a feasibility study for a national AI and innovation centre. The lot covers computing, hosting and connectivity options, cybersecurity and the technical requirements of the centre's first IT purchase. A first lot covers the centre's positioning and governance.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cabinet national Étude de faisabilité Volet1- Positionnement, hub virtuel](https://www.ungm.org/Public/Notice/322234)** — UNDP (via UNGM), 11 November 2026
-
-UNDP in Côte d'Ivoire tendered on 11 November 2026 for a national firm to run lot 1 of a feasibility study for a national AI and innovation centre. The lot covers the centre's positioning, service offer, virtual hub, use cases, institutional model and data governance. The tender documents require a UNDP supplier login.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1580,86 +1152,6 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Startup accelerator cohorts</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire-AIP/ Le ministre Djibril Ouattara annonce 24 mois d’accompagnement de l’État pour 32 entreprises du secteur du numérique - AIP - Agence Ivoirienne de Presse](https://www.aip.ci/cote-divoire-aip-le-ministre-djibril-ouattara-annonce-24-mois-daccompagnement-de-letat-pour-32-entreprises-du-secteur-du-numerique/)** — Agence Ivoirienne de Presse (AIP), 5 November 2026
-
-Côte d'Ivoire named 32 digital firms on 4 November 2026 for 24 months of state support: 14 start-ups and 18 small and medium enterprises. Each is bound by a performance contract measured on revenue, jobs and regional expansion.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Programme to receive and analyse 1,000 digital projects, 2027-2030</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AIP/ Ivoire Tech Forum: Beugré Mambé appelle à faire des technologies émergentes un moteur de croissance](https://www.aip.ci/aip-ivoire-tech-forum-beugre-mambe-appelle-a-faire-des-technologies-emergentes-un-moteur-de-croissance/)** — Agence Ivoirienne de Presse (AIP), 12 November 2026
-
-Côte d'Ivoire's Prime Minister, Robert Beugré Mambé, spoke at the opening of the second Ivoire Tech Forum in Abidjan on 12 November 2026. He called for wider mastery of artificial intelligence and data processing. Digital minister Djibril Ouattara announced support for 1,000 digital projects in 2027-2030. The aim is nearly 500 firms, over 5,000 jobs and 150 billion FCFA in turnover.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ivoire Tech Forum 2026 : le Premier Ministre appelle à faire du numérique et de l'intelligence artificielle les moteurs de la croissance inclusive](https://primature.ci/actualite/ivoire-tech-forum-2026-le-premier-ministre-appelle-a-faire-du-numerique-et-de-lintelligence-artificielle-les-moteurs-de-la-croissance-inclusive)** — Cabinet du Premier Ministre (Côte d'Ivoire), 12 November 2026
-
-The Prime Minister's office reported that Robert Beugré Mambé opened the second Côte d'Ivoire Tech Forum in Abidjan on 12 November 2026. He urged that artificial intelligence and data processing drive all economic sectors. Digital minister Djibril Ouattara announced a target for 2027-2030. It is to receive and analyse 1,000 digital projects from young people, women and entrepreneurs.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire : L’État vise 1 000 projets numériques pour faire émerger 500 start-up d’ici 2030](https://www.linfodrome.com/economie/127572-cote-d-ivoire-l-etat-vise-1-000-projets-numeriques-pour-faire-emerger-500-start-up-d-ici-2030)** — Linfodrome, 13 November 2026
-
-Côte d'Ivoire's minister for digital transition, Djibril Ouattara, announced on 12 November 2026 a target to receive and support 1,000 digital projects by 2030. The projects would come from young people, women and businesses, and the stated aim is 500 start-ups. He spoke at the opening of the second Ivoire Tech Forum, attended by Prime Minister Robert Beugré Mambé.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire targets 500 digital companies by 2031 under new startup initiative](https://techreviewafrica.com/news/8328/c-te-d-ivoire-targets-500-digital-companies-by-2031-under-new-startup-initiative)** — Tech Review Africa, 14 November 2026
-
-A second account of the Ivoire Tech Forum 2026 opening, where Côte d'Ivoire's digital transition minister Djibril Ouattara set a target of about 500 digital companies by 2031. The government plans to review 1,000 digital projects between 2027 and 2029. See the Ivoire Tech Forum entry for the full account.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Djassao tender-alert platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire : via sa plateforme web, Djassao facilite l'accès des PME aux appels d'offres](https://www.wearetech.africa/fr/fils/solutions/cote-d-ivoire-via-sa-plateforme-web-djassao-facilite-lacces-des-pme-aux-appels-doffres)** — wearetech.africa, 16 November 2026
-
-Djassao, a web platform from the Ivorian company Cedihome, gathers public and private tenders in one place and sends alerts to suppliers whose field matches. It was launched in October 2026 by Cédric Gnan. Buyers can also post their needs, and suppliers can respond and list their services.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Faba Finance credit-matching platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire : Ivana Valera numérise le scoring et l'octroi de crédits](https://www.wearetech.africa/fr/fils/tech-stars/cote-d-ivoire-ivana-valera-numerise-le-scoring-et-loctroi-de-credits)** — wearetech.africa, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
-
-Ivana Valera founded Faba Finance in Abidjan in 2025. Its mobile application lets individuals and small businesses simulate a loan and send the application remotely to partner banks and financial institutions. It targets slow and document-heavy credit procedures in West Africa.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Orange Digital Centers</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1748,64 +1240,6 @@ Summarised under [Registries](#registries).
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">MTN QG Digital university centres</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[MTN Côte d’Ivoire inaugure un centre numérique à l’Université Félix Houphouët-Boigny](https://intellivoire.net/mtn-ci-inaugure-centre-numerique-universite-fhb/)** — Intellivoire, 4 November 2026
-
-MTN Côte d'Ivoire opened its first QG Digital centre at Université Félix Houphouët-Boigny on 30 October 2026. It is the first of the digital spaces planned at 20 Ivorian universities under a FCFA 500 million programme.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Strengthening the reliability of information in West Africa (GIZ)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[West Africa disinformation project: 4 more years](https://www.socialnetlink.org/2026/11/21/giz-west-africa-information-reliability-project-new-phase-senegal-hub/)** — Socialnetlink, 21 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
-
-GIZ's project on the reliability of information in Senegal and Côte d'Ivoire is to enter a four-year regional phase, with Senegal as hub. Germany and the Netherlands, supported by the European Union, have committed to extending it. The launch is set for 8 December 2026 in Dakar, and the budget for the new phase has not been disclosed.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AI training for public decision-makers</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire-AIP/ Intelligence artificielle: les membres du CESEC outillés pour relever les défis de la transformation numérique - AIP - Agence Ivoirienne de Presse](https://www.aip.ci/cote-divoire-aip-intelligence-artificielle-les-membres-du-cesec-outilles-pour-relever-les-defis-de-la-transformation-numerique/)** — Agence Ivoirienne de Presse (AIP), 24 November 2026
-
-On 23 November 2026, members of Côte d'Ivoire's Economic, Social, Environmental and Cultural Council (CESEC) received AI training. The session, run by the school aivancity, falls under the digital ministry's national ADOPT IA programme. It covered AI in agriculture, health, education and public services, and data-protection risks.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Côte d’Ivoire-AIP/ Les sénateurs formés aux enjeux et aux applications de l’intelligence artificielle à Yamoussoukro - AIP - Agence Ivoirienne de Presse](https://www.aip.ci/cote-divoire-aip-les-senateurs-formes-aux-enjeux-et-aux-applications-de-lintelligence-artificielle-a-yamoussoukro/)** — Agence Ivoirienne de Presse (AIP), 24 November 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire : Le ministre Djibril Ouattara veut former plus de 3 830 décideurs et élus à l’intelligence artificielle](https://www.koaci.com/article/2026/11/27/cote-divoire/technologie/cote-divoire-le-ministre-djibril-ouattara-veut-former-plus-de-3-830-decideurs-et-elus-a-lintelligence-artificielle_203124.html)** — KOACI, 27 November 2026
-
-Cote d'Ivoire's digital-transition ministry trained the heads and boards of its supervised bodies in AI in Abidjan on 26 November 2026. The session belongs to a national leaders' AI programme run with aivancity. The programme aims to reach more than 3,830 decision-makers and elected officials. It sits within the 2026-2028 digital roadmap.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Innovation and culture centres in schools</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1849,20 +1283,6 @@ Côte d'Ivoire's 28th Maison digitale opened in Guiglo on 15 December 2026. The 
 </div>
 
 ### Training and skills
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital Farmer School at INP-HB</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digitalisation de l'Agriculture : Bruno Koné appelle à former des techniciens](https://www.fratmat.info/article/2645581/economie/digitalisation-de-lagriculture-bruno-kone-appelle-a-former-des-techniciens)** — Fraternite Matin, 1 November 2026
-
-Côte d'Ivoire opened a Digital Farmer School at the INP-HB technopole in Yamoussoukro on 31 October 2026. Agriculture Minister Bruno Nabagné Koné said the country has too few technicians trained in both farming and digital tools. He called for data on rainfall, vegetation, production, infrastructure and yields to be linked to guide decisions.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1957,64 +1377,6 @@ In Côte d'Ivoire, 107 trainees graduated on 11 December 2026 from the Tremplin 
 </nav>
 
 ### Access to services
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Subsidised smartphone access programme (PASS)</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Gilles Thierry Beugré, DG de l'ANSUT : ''Chaque franc engagé doit produire un résultat mesurable''](https://www.sikafinance.com/marches/gilles-thierry-beugre-dg-de-lansut-chaque-franc-engage-doit-produire-un-resultat-mesurable_65587)** — Sikafinance, 9 November 2026
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ivoire Tech Forum 2026 : l’ANSUT lance un programme pour faciliter l’accès aux smartphones](https://www.linfodrome.com/economie/127653-ivoire-tech-forum-2026-l-ansut-lance-un-programme-pour-faciliter-l-acces-aux-smartphones)** — Linfodrome, 15 November 2026
-
-The national universal service agency ANSUT launched Côte d'Ivoire's subsidised smartphone access programme (PASS) on 12 November 2026, at Ivoire Tech Forum. Its director-general said the aim is to raise smartphone penetration from about 40% to 80% by 2030. No subsidy terms, prices or beneficiary numbers were given.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digitisation of the national public-service quality barometer</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[RESULTS ACCELERATION PROGRAM FOR INCLUSIVE DIGITALIZATION IN CÔTE D'IVOIRE - PHASE 1: recrutement d'un cabinet pour la digitalisation du Baromètre national de la qualité du service public](https://projects.banquemondiale.org/fr/projects-operations/procurement-detail/OP00480535)** — World Bank / Ministère de la Transition numérique et de l'Innovation technologique (Côte d'Ivoire), 10 November 2026
-
-Côte d'Ivoire's digital ministry seeks a firm to digitise its National Public Service Quality Barometer, in a call closing 17 November 2026. The work falls under the World Bank-financed PADCI project. The barometer's 2024–2025 survey was run largely by hand. PADCI targets 12 public dashboards and 80% user satisfaction by 2030.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Smartphone affordability memorandum with the GSMA</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[MWC Doha 26: Côte d’Ivoire and GSMA sign MoU to improve smartphone affordability](https://techreviewafrica.com/news/8242/x)** — Tech Review Africa, 10 November 2026
-
-Côte d'Ivoire and the GSMA signed a memorandum of understanding on smartphone affordability at MWC Doha 2026, Tech Review Africa reported on 10 November 2026. The universal-service agency ANSUT will lead implementation under the GSMA Handset Affordability Coalition. The report gives no targets, prices or funding, and no signing date.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire : un programme pour rendre les smartphones accessibles à 25 USD](https://www.agenceecofin.com/actualites-numerique/1211-143364-cote-d-ivoire-un-programme-pour-rendre-les-smartphones-accessibles-a-25-usd)** — Agence Ecofin, 12 November 2026
-
-Côte d'Ivoire and the GSMA signed a memorandum of understanding on smartphone affordability on 10 November 2026 at the Mobile World Congress in Doha. The national programme aims at devices costing about 15,000 FCFA. It also aims at smartphone penetration of 80% by end-2027, against no more than 40% now. Subsidy terms and timetable are not yet set.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 

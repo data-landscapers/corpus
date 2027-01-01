@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: AGO
 ledger_rows: 50
 not_held: 6
-record: a8aebb0d9313
+record: 65121f5c869d
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -558,7 +558,7 @@ Angola's President authorised a simplified procurement to renew the licence for 
 
 **[Executivo prepara contratação de serviços para os portais e correios electrónicos do Estado](https://correiokianda.info/executivo-prepara-contratacao-de-servicos-para-os-portais-e-correios-electronicos-do-estado/)** — Correio Kianda, 4 December 2026
 
-Presidential Despacho 437/26 opens procurement of licensing for government domain, e-mail and portal platform.
+Angola's President authorised spending and a simplified procurement for licensing a platform to manage government domains, email and portals. The director-general of the Institute for Administrative Modernisation is delegated to run the process.
 
 </div>
 

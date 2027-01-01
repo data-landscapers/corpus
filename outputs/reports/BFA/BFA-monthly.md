@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: BFA
 ledger_rows: 59
 not_held: 5
-record: c17cd8b0ac44
+record: cd14ace7fd43
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -82,7 +82,7 @@ Burkina Faso's digital transition ministry reported 83% physical execution of it
 
 **[Burkina Faso : Compte rendu du Conseil des ministres du jeudi 31 décembre 2026](https://lefaso.net/Burkina-Faso-Compte-rendu-du-Conseil-des-ministres-du-jeudi-31-decembre-2026)** — leFaso.net, 31 December 2026
 
-Social media bill, passenger data decree, ministry reorganisation and AI roadmap, 31 December 2026.
+Burkina Faso's Council of Ministers sent the legislature a bill regulating content on platforms and social media and adopted a decree on air passenger data. It also heard a draft 2026-2030 AI roadmap costed at CFA 30 billion.
 
 </div>
 
@@ -128,7 +128,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Le gouvernement a adopté un projet de loi pour encadrer les réseaux sociaux et les plateformes numériques](https://www.sidwaya.info/2026/12/31/le-gouvernement-a-adopte-un-projet-de-loi-pour-encadrer-les-reseaux-sociaux-et-les-plateformes-numeriques/)** — Sidwaya, 31 December 2026
 
-Bill sets platform and user duties, content reporting, child protection and sanctions; regulator's powers widened.
+Burkina Faso's Council of Ministers has adopted a bill to regulate social networks and digital platforms. It sets duties for platforms and users, covers content reporting and child protection, and provides for sanctions.
 
 </div>
 
@@ -404,7 +404,7 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Souveraineté numérique : Plus de 50 % des données hébergées à l’étranger rapatriées au Burkina Faso](https://lefaso.net/Souverainete-numerique-Plus-de-50-des-donnees-hebergees-a-l-etranger-rapatriees)** — leFaso.net, 31 December 2026
 
-Over half of Burkina Faso's data hosted abroad reported moved to two government data centres.
+Burkina Faso's digital transition ministry reports on data previously hosted abroad. It says more than half has moved to two public administration data centres.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: XAF
 ledger_rows: 191
 not_held: 2
-record: 22ebc7cd37e6
+record: af063cb524d6
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -564,7 +564,7 @@ BTW Media reports that 2026 minutes of the Number Resource Organisation's Execut
 
 **[AFRINIC billing issue: 16 days at 'Investigating'](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-billing-system-investigating-tm691-v2)** — BTW Media, 30 December 2026
 
-Status page still 'Investigating' on 30 December, with no cause, affected functions, workaround or fix date.
+AFRINIC's billing system incident, opened on 14 December, was still marked as under investigation on 30 December. The registry had published no cause, affected functions or workaround.
 
 </div>
 
@@ -1184,7 +1184,7 @@ A TechTrends Africa explainer reviews AI image tools that spot crop disease from
 
 **[Hybrid, sovereignty-respecting data infrastructure for AI-enabled public health surveillance in Africa: a perspective from the World Health Organization Regional Office for Africa](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.2075115/abstract)** — Frontiers in Digital Health, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
 
-WHO Africa paper: raw surveillance data stays in country; infrastructure, not algorithms, is the limit.
+A paper from the World Health Organization's African regional office proposes keeping raw health surveillance data in national nodes linked to a regional cloud hub. It reports that Senegal's first node supports malaria forecasting.
 
 </div>
 
@@ -1634,7 +1634,7 @@ Sumsub's 2026-2027 fraud report records a 1,205% rise in deepfake activity in Al
 
 **[Afrique: des cyberattaques en hausse de 420% entre 2016 et 2025, selon une plateforme de veille stratégique](https://www.rfi.fr/fr/afrique/20261231-afrique-des-cyberattaques-en-hausse-de-420-entre-2016-et-2025-selon-une-plateforme-de-veille-strat%C3%A9gique)** — RFI, 31 December 2026
 
-Mastercard mapping: cyberattacks in Africa up over 420% in 2016-2025, against 307% globally.
+RFI reports a Mastercard mapping of cyber attacks. It shows them up more than 420% in Africa between 2016 and 2025. The global rise was 307%.
 
 </div>
 
@@ -1916,7 +1916,7 @@ A Xinhua year-end feature reviews the growth of mobile payments in Africa. It ci
 
 **[Africa Has AfCFTA. Can a Small Business Complete the Sale?](https://www.ictworks.org/africa-has-afcfta-can-a-small-business-complete-the-sale/)** — ICTworks, 31 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
-Ghana-Nigeria transfers cost 12-14% in August 2025; no published price for what a small seller receives.
+An ICTworks opinion piece argues that a small seller still cannot learn what a cross-border payment will cost, despite continental digital trade rules. It uses a sale from Nigeria to Ghana as the test.
 
 </div>
 
@@ -2310,7 +2310,7 @@ AdLegal asked the COMESA competition authority on 9 November 2026 to suspend Met
 
 **[2026 in review: What did Africa actually do with AI?](https://techcabal.com/2026/12/31/2026-in-review-what-did-africa-do-with-ai/)** — TechCabal, 31 December 2026
 
-Africa's 2026 in AI: pilots widespread, enterprise scale and audited revenue still scarce.
+A year-in-review article says AI in Africa moved beyond experiments into parts of business and public services during 2026. It argues that adoption outpaced commercial returns and asks how much of the value the continent captures.
 
 </div>
 
@@ -2450,7 +2450,7 @@ The US House passed the Export Controls Modernization Act by 331 votes to nil on
 
 **[What's in the chip bill that Trump says he won't sign?](https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/)** — CBS News, 30 December 2026
 
-Trump's 27 December post lets the bill become law unsigned on 1 January; penalties $1.2m, 10-year limit.
+A US bill barring licences for advanced AI processors to China and other countries of concern is set to become law without President Trump's signature. Both chambers of Congress passed it unanimously.
 
 </div>
 
@@ -2700,7 +2700,7 @@ The Economic Commission for Africa and an alliance of entrepreneurial universiti
 
 **[Afreximbank announces winners of inaugural Edordu Research Competition](https://www.afreximbank.com/press-news/afreximbank-announces-winners-of-inaugural-edordu-research-competition-18685)** — African Export-Import Bank, 30 December 2026
 
-Top two papers cover blockchain-PAPSS royalty tokenisation and the AfCFTA payment-adoption gap; 190+ entries.
+Afreximbank named the winners of its first Edordu Research Competition for postgraduate researchers. The top two papers address tokenising creative royalties through the PAPSS payment system and closing a payments adoption gap in continental trade.
 
 </div>
 
@@ -3274,7 +3274,7 @@ Development finance institutions led 32 African startup funding rounds worth USD
 
 **[Where African tech investors will put their money in 2027](https://techcabal.com/2026/12/31/african-tech-investment-trends-2027/)** — TechCabal, 31 December 2026
 
-African tech startups raised USD 3.28bn in January to November 2026, with fewer first cheques and active investors.
+An outlook on African tech investment reports that startups raised $3.28 billion in the first 11 months of 2026, slightly less than a year earlier. Capital concentrated in large deals while fewer young companies received early funding.
 
 </div>
 
@@ -3288,7 +3288,7 @@ African tech startups raised USD 3.28bn in January to November 2026, with fewer 
 
 **[Why Africa’s startup funding system needs angel investors to take the first risk](https://techcabal.com/2026/12/31/angel-investors-africa-funding-landscape/)** — TechCabal, 31 December 2026
 
-Angel cheques open many African funding histories but rarely carry startups to institutional rounds.
+A TechCabal analysis finds that angel investors often provide African startups' first funding round but rarely enough to carry them to institutional finance. It suggests pooled syndicates and co-investment with funds and accelerators.
 
 </div>
 

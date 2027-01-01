@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: DJI
 ledger_rows: 51
 not_held: 9
-record: 8cc82af13e33
+record: bd74272b87b1
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -198,7 +198,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[Rapport annuel 2025](https://banque-centrale.dj/wp-content/uploads/2026/12/RA-a-publier.pdf)** — Banque Centrale de Djibouti, 1 December 2026
 
-E-money accounts reached 639,605 in 2025, up 60%, and the manual cheque clearing house closed on 31 December.
+Djibouti's central bank reports that e-money accounts rose 60% to 639,605 in 2025. It also records the end of manual cheque clearing on 31 December 2025.
 
 </div>
 
@@ -560,7 +560,7 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 **[Registre souverain du carbone : Djibouti confirme son ambition de devenir une référence en matière de gouvernance climatique](https://www.lanation.dj/registre-souverain-du-carbone-djibouti-confirme-son-ambition-de-devenir-une-reference-en-matiere-de-gouvernance-climatique/)** — La Nation, 31 December 2026
 
-AmSpec verification of first half 2026 asks for better data traceability and justification of some sea distances.
+AmSpec has reported on its verification of Djibouti's Sovereign Carbon Registry for the first half of 2026. It recommends better data traceability and justification of some maritime distances.
 
 </div>
 

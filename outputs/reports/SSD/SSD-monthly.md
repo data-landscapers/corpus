@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: SSD
 ledger_rows: 26
 not_held: 9
-record: a5244e44194e
+record: 2aa455948bbb
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -508,7 +508,7 @@ Congress has passed an export bill that would require firms from eight African c
 
 **[What's in the chip bill that Trump says he won't sign?](https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/)** — CBS News, 30 December 2026
 
-Trump's 27 December post lets the bill become law unsigned on 1 January; penalties $1.2m, 10-year limit.
+A US bill barring licences for advanced AI processors to China and other countries of concern is set to become law without President Trump's signature. Both chambers of Congress passed it unanimously.
 
 </div>
 

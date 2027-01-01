@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: COG
 ledger_rows: 28
 not_held: 6
-record: c5e039f364ec
+record: d3d8f60e8cda
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -72,7 +72,7 @@ A workshop in Brazzaville from 9 to 12 December 2026 pre-validated recommendatio
 
 **[Message de vœux à la nation de son excellence M. Denis Sassou N’Guesso, à l’occasion du Nouvel An 2027](https://www.adiac-congo.com/content/message-de-voeux-la-nation-de-son-excellence-m-denis-sassou-nguesso-loccasion-du-nouvel-2027)** — Les Depeches de Brazzaville, 31 December 2026
 
-President ties public-service discipline to digitalising the administration as the 2027-2031 plan opens.
+In his New Year address, President Denis Sassou Nguesso listed digitalisation of the public administration among public-service reforms. The speech came as the 2027-2031 National Development Plan opens.
 
 </div>
 
@@ -290,7 +290,7 @@ Congo's finance ministry issued a circular on 24 December 2026 that voids the ol
 
 **[Incident affecting AirtelMoney in CONGO-BRAZZAVILLE](https://status.rafiki.com/incidents/01MB2K5WT3S898322EN3Y5ZPAM)** — Rafiki (status page), 30 December 2026
 
-Rafiki reported a full AirtelMoney outage in Congo-Brazzaville on 30 December 2026, with disbursements later restored.
+Rafiki reported a full outage of AirtelMoney in Congo-Brazzaville on 30 December. It later said disbursements were working again while it continued to monitor the service.
 
 </div>
 

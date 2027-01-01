@@ -1,14 +1,14 @@
 ---
-title: Ethiopia — News, Nov – Dec 2026
-compiled: 2026-12-31
-period: 2026-11-01 to 2026-12-31
+title: Ethiopia — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: ETH
-ledger_rows: 104
+ledger_rows: 72
 not_held: 4
-record: a4b0620190fe
+record: 6d919a41cdef
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -43,11 +43,7 @@ record: a4b0620190fe
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#regional-collaboration">Regional collaboration</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#standards">Standards</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
 ### Strategies, plans and policies
@@ -84,20 +80,6 @@ Ethiopia's innovation ministry told parliament on 9 December 2026 that its third
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Addis Ababa Government Procurement Implementation Directive No. 197/2019 (E.C.)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Addis Ababa Bars Former Bid Officials From Public Tenders](https://birrmetrics.com/addis-ababa-bars-former-bid-officials-from-public-tenders/)** — Birr Metrics, 17 November 2026
-
-The directive bars anyone involved in preparing a bid from taking part in that tender. Other former employees of the procuring office must wait more than one year. It requires paperless procurement and beneficial-owner disclosure. The city plans to cover all its administrative structures within five years.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Income tax on digital content creators (Proclamation 1395/2025 and Regulation 597/2026)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -114,44 +96,6 @@ The Reporter described Ethiopia's creator economy in December 2026. Digital cont
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Ethiopian Airlines ShebaMiles breach of November 2026</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ethiopian Airlines reports cyberattack a week after Air Botswana](https://techcabal.com/2026/11/18/ethiopian-airlines-reports-cyberattack/)** — TechCabal, 18 November 2026
-
-Ethiopian Airlines told ShebaMiles frequent-flyer members on 18 November 2026 that some of their information may have been exposed in a cyberattack. It gave no date, data or numbers, and said it had no evidence that financial information was accessed. Air Botswana suffered a ransomware attack on 3 November.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Hackers Breach ShebaMiles, Not Its Miles, Airline Says](https://addisfortune.news/news-alert/hackers-breach-shebamiles-not-its-miles-airline-says)** — Addis Fortune, 19 November 2026
-
-Ethiopian Airlines told members on 18 November 2026 of a cybersecurity incident at its ShebaMiles loyalty programme, detected on 17 November. Its chief commercial officer said thousands of accounts were reached and nothing was altered. The airline had not said whether it had notified the Ethiopian Communications Authority, as the 2024 law requires within 72 hours.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ethiopian Airlines Breach Puts 72-Hour Data Reporting Rule Under Scrutiny](https://cioafrica.co/ethiopian-airlines-breach-puts-72-hour-data-reporting-rule-under-scrutiny/)** — CIO Africa, 20 November 2026
-
-Ethiopian Airlines told ShebaMiles members on 18 November 2026 that unauthorised access to customer information had occurred. Addis Fortune reported on 19 November that fewer than 8,000 accounts were reached. Proclamation 1321/2024 requires notice to the Communications Authority within 72 hours, and the airline had not said whether it gave notice.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[ShebaMiles Breach Tests Ethiopia's 72-hour Data Rule](https://addisfortune.news/shebamiles-breach-tests-ethiopias-72-hour-data-rule)** — Addis Fortune, 21 November 2026
-
-Hackers reached thousands of the 5.38 million accounts in Ethiopian Airlines' ShebaMiles programme. The airline spotted them on 17 November 2026. It notified the Ethiopian Communications Authority in writing that day and told members on 18 November. Ethiopia's data protection law requires a breach to be reported to the authority within 72 hours. The airline said it had found no evidence that financial information was accessed.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Data sharing arrangement under the health memorandum</p>
 
 <div class="bulletin-item" markdown="1">
@@ -159,22 +103,6 @@ Hackers reached thousands of the 5.38 million accounts in Ethiopian Airlines' Sh
 **[Data Sharing Agreements Under Trump’s Bilateral Global Health Deals: A 17-Country Review](https://www.citizen.org/article/global-health-data-sharing-agreements-17-country-review/)** — Public Citizen, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 A Public Citizen review examines the data sharing agreements 17 countries signed under bilateral health deals with the United States. It finds that 12 give the US government access to privileged national health data systems. Five expressly allow access to de-identified data on individuals.
-
-</div>
-
-</div>
-
-### Regional collaboration
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">African Union AI and Digital Health Championship</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[CPHIA 2026 Opens with Focus on Health Sovereignty and Action](https://africacdc.org/news-item/cphia-2026-opens-with-focus-on-health-sovereignty-and-action/)** — Africa CDC, 24 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Africa CDC and Ethiopia opened the Fifth International Conference on Public Health in Africa in Addis Ababa on 23 November 2026. It runs to 27 November. Ethiopia presented its African Union AI and Digital Health Championship, with a film on its electronic health records and AI work. An AU roadmap on maternal and child health for 2026-2030 was also launched.
 
 </div>
 
@@ -210,36 +138,6 @@ Shega reported in December 2026 that Ethiopia's use of AI medical tools is runni
 
 </div>
 
-### Public debate and participation in policymaking
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Media authority licensing of independent outlets</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ethiopia suspends The Reporter indefinitely in escalating assault on independent media](https://cpj.org/2026/11/ethiopia-suspends-the-reporter-indefinitely-in-escalating-assault-on-independent-media/)** — Committee to Protect Journalists, 5 November 2026
-
-Ethiopia's Media Authority suspended the publisher of The Reporter indefinitely on 2 November 2026, covering its print editions and digital platforms. The regulator cited reports harming national interests but named no specific article, CPJ reported on 5 November. CPJ called for the suspension to be lifted.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Communications disruption in Tigray</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Safaricom Restores 250 Ethiopia Network Sites After Tigray Conflict Disruption](https://sableafrica.com/safaricom-restores-250-ethiopia-network-sites-after-tigray-conflict-disruption/)** — Sable, 6 November 2026
-
-Safaricom Ethiopia has restored about 250 network sites in Tigray. They were shut for about a week in late September 2026 during fighting. Its chief executive told investors on 5 November that the impact was now very limited. The situation remained somewhat volatile.
-
-</div>
-
-</div>
-
 ## Finance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
@@ -247,56 +145,6 @@ Safaricom Ethiopia has restored about 250 network sites in Tigray. They were shu
 </nav>
 
 ### New investments
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">IFC investment in Kifiya Financial Technology</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[IFC Invests in Kifiya’s AI Infrastructure to Connect Capital to Africa’s Real Economy - Kifiya Financial Technology](https://kifiya.com/2026/11/05/ifc-invests-in-kifiyas-ai-infrastructure-to-connect-capital-to-africas-real-economy/)** — Kifiya Financial Technology, 5 November 2026
-
-Kifiya Financial Technology announced on 4 November 2026, at the Africa Financial Summit in Luanda, an investment agreement with IFC, its first investment in the company. The release says it will scale Kifiya's agricultural fintech and rural reach work. No amount was disclosed.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">EU Global Gateway green and digital trade action for the Horn of Africa</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[EU, Ethiopia, Djibouti, Somalia and TradeMark Africa launch four-year Global Gateway partnership](https://trademarkafrica.com/eu-commits-e20-million-to-green-and-digital-trade-across-ethiopia-djibouti-and-somalia/)** — TradeMark Africa, 23 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a>
-
-On 23 November 2026 the European Union signed a EUR 20 million trade programme with Ethiopia, Djibouti and Somalia. TradeMark Africa will run it over four years, covering digital trade and transport systems and greener freight. It builds on a EUR 32 million EU corridor programme between Djibouti and Ethiopia.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[EU commits €20 million to green and digital trade across Ethiopia, Djibouti and Somalia](https://borkena.com/eu-commits-e20-million-to-green-and-digital-trade-across-ethiopia-djibouti-and-somalia/)** — Borkena, 25 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a>
-
-The EU committed €20 million in Addis Ababa on 25 November 2026 to a four-year Global Gateway programme with Ethiopia, Djibouti, Somalia and TradeMark Africa. It covers digital and green trade and transport systems. It extends the existing €32 million Djibouti–Ethiopia corridor programme.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Eastern Africa Regional Digital Integration Project, second phase (Djibouti and Ethiopia)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ethiopia and World Bank Review Regional Digital Integration Project](https://techafricanews.com/2026/11/25/ethiopia-world-bank-review-regional-digital-integration-project/)** — TechAfrica News, 25 November 2026
-
-Ethiopia and the World Bank agreed a joint review of the Eastern Africa Regional Digital Integration Project, reported on 25 November 2026. The review is to examine whether to restructure activities and how to speed up implementation. It comes as the Ethiopia Digital Foundations Project closes.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -354,22 +202,6 @@ The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health 
 
 <div class="bulletin-item" markdown="1">
 
-**[Ethio telecom and ZTE Deploy Ethiopia’s First Pre-Commercial AI RAN Solution](https://techafricanews.com/2026/11/05/ethio-telecom-zte-deploy-ethiopias-first-pre-commercial-ai-ran-solution/)** — Tech Africa News, 5 November 2026
-
-Ethio telecom and ZTE announced on 5 November 2026 a pre-commercial AI-driven radio access network in Ethiopia, which they describe as the first. They report 11% more 4G capacity and 40% higher peak-hour user throughput than the conventional solution. The deployment date was not stated.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ethio telecom extends 5G services to 43 cities in Ethiopia](https://techreviewafrica.com/news/8468/ethio-telecom-extends-5g-services-to-43-cities-in-ethiopia)** — Tech Review Africa, 24 November 2026
-
-Ethio telecom has extended 5G to 10 more cities, bringing coverage to 43 Ethiopian cities as reported on 24 November 2026. The state-owned operator launched commercial 5G at 145 sites in Addis Ababa on 9 September 2023.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Ethio Telecom Extends 4G LTE Advanced Coverage to 17 Towns](https://techafricanews.com/2026/12/01/ethio-telecom-extends-4g-lte-advanced-coverage-to-17-towns/)** — Tech Africa News, 1 December 2026
 
 Ethio telecom extended 4G LTE Advanced coverage to 17 more towns in southern and central Ethiopia, reported on 1 December 2026. Its 2026/27 plan raises 4G sites from 6,924 to 11,014. It also raises population coverage from 82.23 percent to 95 percent.
@@ -404,20 +236,6 @@ Ethio telecom has extended 4G LTE-Advanced to 18 more towns in Oromia, including
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Safaricom Ethiopia second network</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Safaricom H1 profit jumps 36% to $448m](https://www.itweb.africa/article/safaricom-h1-profit-jumps-36-to-448m/wbrpO7g2eJOvDLZn)** — ITWeb Africa, 5 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
-
-Safaricom's net income rose 35.9% to KES 58.2 billion in the six months to 30 September 2026. M-PESA revenue grew 13.6% to KES 100.1 billion. Safaricom Ethiopia raised service revenue 71.6% and narrowed its EBITDA loss to KES 434.4 million.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">National connectivity drops (GeoCables measurement)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -432,7 +250,7 @@ GeoCables measured a drop of about 30% in Ethiopia's connectivity from 09:30 UTC
 
 **[Ethiopia: connectivity down 27% for 10 h](https://geocables.com/cable-news/ethiopia-connectivity-drop-20261229)** — GeoCables, 29 December 2026
 
-Answering networks down 27% for 10 hours from 22:55 UTC, measured by GeoCables; no cause established.
+GeoCables measurements showed the share of answering networks in Ethiopia down 27% for about ten hours from 29 December 2026. No cause was established.
 
 </div>
 
@@ -440,27 +258,13 @@ Answering networks down 27% for 10 hours from 22:55 UTC, measured by GeoCables; 
 
 **[Ethiopia: connectivity down 30% for 9 h](https://geocables.com/cable-news/ethiopia-connectivity-drop-20261231)** — GeoCables, 31 December 2026
 
-Network measurements show answering networks down 30% for nine hours from midnight UTC; no cause given.
+GeoCables measurements showed internet connectivity in Ethiopia down 30% from 00:00 UTC on 31 December 2026. It returned after nine hours, and no cause was given.
 
 </div>
 
 </div>
 
 ### Data Storage
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Cloud Data Center at the ICT Park (innovation ministry)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ethiopia presses public institutions to consolidate infrastructure under national cloud strategy](https://techreviewafrica.com/news/8212/x)** — Tech Review Africa, 10 November 2026
-
-Ethiopia's Innovation and Technology Minister, Frehiwot Tamru, ordered faster completion of the National Cloud Data Center at the Addis Ababa ICT Park, Tech Review Africa reported on 10 November 2026. She repeated federal directives that public institutions move from their own server rooms onto shared national infrastructure. The centre is still under construction.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -515,20 +319,6 @@ Ethio telecom said in December 2026 that it runs five electric-vehicle charging 
 </div>
 
 ### Cybersecurity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cyberattacks recorded by the security agency</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ethiopia must move beyond using technology to creating and owning it – INSA Deputy Director General](https://techreviewafrica.com/news/8559/ethiopia-must-move-beyond-using-technology-to-creating-and-owning-it-insa-deputy-director-general)** — Tech Review Africa, 28 November 2026
-
-Ethiopia's Information Network Security Administration (INSA) and the University of Gondar agreed a partnership in Gondar on 23 November 2026. It covers cybersecurity skills, joint research and domestic technology. INSA said it detected and dealt with over 71,000 cyberattack attempts on Ethiopian institutions last fiscal year.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -658,14 +448,6 @@ EthSwitch told its annual meeting on 10 December 2026 that interoperable person-
 
 <div class="bulletin-item" markdown="1">
 
-**[FaydaVerse Expands Beyond National ID Registration](https://capitalethiopia.com/2026/11/01/faydaverse-expands-beyond-national-id-registration/)** — Capital Newspaper, 1 November 2026
-
-Ethiopia's national ID programme has renamed itself FaydaVerse and joined Ethiopian Investment Holdings, its stakeholder engagement director told Capital on 1 November 2026. He said more than 52 million citizens have registered, registration machines have grown from under 100 to 15,000, and 150 institutions work with the programme. Other countries have asked it for digital public infrastructure services.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Experts call for shared standards to connect Africa’s digital public infrastructure](https://www.biometricupdate.com/202612/experts-call-for-shared-standards-to-connect-africas-digital-public-infrastructure)** — Biometric Update, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Experts at a UN Economic Commission for Africa webinar on 30 November 2026 reviewed a draft report on Africa's digital public infrastructure. They called for shared standards linking identity, payment and data exchange systems across countries. Panellists proposed mapping existing projects and a technical working group. One said the core problem is systems that do not work together.
@@ -677,48 +459,6 @@ Experts at a UN Economic Commission for Africa webinar on 30 November 2026 revie
 **[Ethiopia’s banks turn to Fayda digital ID for customer verification](https://www.biometricupdate.com/202612/ethiopias-banks-turn-to-fayda-digital-id-for-customer-verification)** — Biometric Update, 7 December 2026
 
 All 30 Ethiopian banks have integrated the Fayda digital ID, a Faydaverse representative told a webinar reported in December 2026. He cited more than 55.5 million registrations and 218 million authentications. Sector-specific tokens are being introduced so banks can verify customers without storing full Fayda numbers.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Faydaverse digital identity wallet</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[FaydaPass seeks to bring government documents into digital wallet](https://capitalethiopia.com/2026/11/22/faydapass-seeks-to-bring-government-documents-into-digital-wallet/)** — Capital Newspaper, 22 November 2026
-
-Faydaverse staff told the Capital newspaper, in a report of 22 November 2026, that nine government institutions have joined its FaydaPass digital wallet, including bodies for trade and transport. Education, agriculture and land administration institutions are in discussion. Electronic signatures, delegated access and consent management are planned, and citizens reach the free service with their Fayda digital ID.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Fayda enrolment of returning migrants at the Addis Ababa transit centre</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ethiopia’s Returnee Support Model Emerges as Regional Benchmark, Says IOM Officer](https://www.ena.et/web/eng/w/eng_9982178)** — Ethiopian News Agency (ENA), 25 November 2026
-
-Every returnee passing through the IOM transit centre in Addis Ababa now leaves with a Fayda digital ID and access to banking. The centre receives about 7,000 returnees a year, and many used to leave without identity documents.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Refugee and asylum-seeker registration</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sudan Situation: UNHCR Monthly External Update #124 - October 2026](https://data.unhcr.org/en/documents/download/125047)** — UNHCR, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
-
-UNHCR's October 2026 update says Sudan began issuing refugee identity cards in White Nile, where nearly 2,900 refugees received foreigner numbers. It also reports biometric registration in Chad and Fayda digital ID issuance at Ethiopia's Ura refugee site.
 
 </div>
 
@@ -739,28 +479,6 @@ Simprints won an OpenAI Foundation grant for three years of research on offline 
 </div>
 
 ### Digital Payments and Fintech
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Pan-African Payment and Settlement System membership</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PAPSS Sets 80,000 Birr Transaction Limit on Incoming Payments to Ethiopia](https://birrmetrics.com/papss-sets-80000-birr-transaction-limit/)** — Birr Metrics, 27 November 2026
-
-PAPSS's November 2026 coverage report sets a cap of 80,000 birr per incoming payment to Ethiopia. That is the lowest of the five limits disclosed. The report lists 28 banks as reachable.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Seven Banks Queue for Continental Payment, None Connected Yet](https://addisfortune.news/seven-banks-queue-for-continental-payment-none-connected-yet)** — Addis Fortune, 28 November 2026
-
-Addis Fortune reported on 28 November 2026 that PAPSS expects its first transactions with Ethiopian banks in the first quarter of 2027. Seven unnamed banks are preparing to join, and none is integrated yet. The National Bank of Ethiopia joined PAPSS on 15 October 2026.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1012,7 +730,7 @@ Addis Ababa's transport bureau said in December 2026 that it is preparing one sm
 
 **[Stock Exchange Earns Nearly 11 Times More from Bank Deposits than Trading Fees](https://www.thereporterethiopia.com/54330/)** — The Reporter, 29 December 2026
 
-Ethiopian exchange's annual report: Fayda and securities-depository integration delays held back repo market.
+The Ethiopian Securities Exchange's annual report says integration delays held back its repo market and the second phase of its trading system in 2025/26. The delays involved the Fayda digital ID and the central securities depository.
 
 </div>
 
@@ -1066,20 +784,6 @@ Addis Ababa's land registration agency has found irregularities in at least 112,
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Oromia Supreme Court smart court tools</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Oromia Supreme Court partners Ethiopian AI Institute to modernise judicial services](https://techreviewafrica.com/news/8120/oromia-supreme-court-partners-ethiopian-ai-institute-to-modernise-judicial-services)** — Tech Review Africa, 4 November 2026
-
-The Oromia Supreme Court and the Ethiopian Artificial Intelligence Institute reviewed their joint projects on 4 November 2026. The Institute is building Smart Court systems for the court's operations. The two bodies set frameworks to extend the partnership.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Digital excise stamp and track-and-trace system</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1100,7 +804,7 @@ Ethiopia's Ministry of Revenues is expected to launch its digital excise tax sta
 
 **[Implementation Status and Results Report: Governance Modernization to Enable Efficient Service Delivery Project (P178808), Seq No 4](https://documents1.worldbank.org/curated/en/099121326151525351/pdf/P178808-9c1645c2-073e-4588-a6eb-e0067df6c9e3.pdf)** — World Bank, 13 December 2026
 
-99.7% of federal budget on IFMIS, e-GP at 37.8% of procurement value; ratings downgraded.
+The World Bank downgraded Ethiopia's governance modernisation project to moderately satisfactory. It reports 99.7% of the federal budget on the government financial system and electronic procurement covering 37.8% of public procurement value.
 
 </div>
 
@@ -1180,42 +884,6 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Electronic Government Procurement (e-GP) system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Addis Abeba Charges Bidders for E-tender Files](https://addisfortune.news/addis-abeba-charges-bidders-for-e-tender-files)** — Addis Fortune, 1 November 2026
-
-Addis Ababa's city administration now charges bidders 200 to 2,000 birr to download tender documents from its electronic procurement platform. The documents were free during a year-long pilot. The platform runs in 60 institutions, and 54 more are expected to join this fiscal year.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Implementation Status and Results Report: Governance Modernization to Enable Efficient Service Delivery Project (P178808), Seq No 4](https://documents1.worldbank.org/curated/en/099121326151525351/pdf/P178808-9c1645c2-073e-4588-a6eb-e0067df6c9e3.pdf)** — World Bank, 13 December 2026
-
-Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Ethiopian e-Services portal (eservices.gov.et)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ethiopian Government Electronic Services](https://www.eservices.gov.et/en)** — Government of Ethiopia, eServices portal, 1 November 2026
-
-Ethiopia's government eServices portal, captured in November 2026, offers public services through a single account. Users sign in with national ID authentication. They can pay online and download certificates.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Accounting and Auditing Board online licensing and services platform</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1237,6 +905,20 @@ Ethiopia's Accounting and Auditing Board is moving professional licence renewals
 **[Germany’s KfW Moves to Overhaul Ethiopia’s DBE Credit System amid IMF Reforms](https://www.thereporterethiopia.com/53946/)** — The Reporter Ethiopia, 10 December 2026
 
 Germany's KfW is recruiting consultants to redesign credit processes at the Development Bank of Ethiopia and build a new loan origination system. The Reporter said on 10 December 2026 that the budget has not been disclosed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic Government Procurement (e-GP) system</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Implementation Status and Results Report: Governance Modernization to Enable Efficient Service Delivery Project (P178808), Seq No 4](https://documents1.worldbank.org/curated/en/099121326151525351/pdf/P178808-9c1645c2-073e-4588-a6eb-e0067df6c9e3.pdf)** — World Bank, 13 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
 
 </div>
 
@@ -1274,33 +956,9 @@ Addis Ababa's anti-corruption commission says 422 public services in the city ar
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
 <a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#rural-digital-data-capture">Rural digital data capture</a>
 </nav>
 
 ### Digitalisation of sub-national government
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">MESOB one-stop service centres</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mekelle City Set to Join Ethiopia’s MESOB One-Stop Service Network as Preparations Advance](https://www.fanamc.com/english/mekelle-city-set-to-join-ethiopias-mesob-one-stop-service-network-as-preparations-advance/)** — Fana Media Corporation, 2 November 2026
-
-Ethiopia's MESOB chief executive said preparations have begun to open a one-stop service centre in Mekelle. There are 114 such centres nationally, which have served more than 2.7 million citizens. A head for the Mekelle centre has been appointed from 27 October 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Alto índice de satisfacción ciudadana centros de servicios en Etiopía](https://www.prensa-latina.cu/2026/12/07/alto-indice-de-satisfaccion-ciudadana-centros-de-servicios-en-etiopia/)** — Prensa Latina, 7 December 2026
-
-Ethiopia's civil service commissioner reported 129 Mesob one-stop service centres in operation. He put citizen satisfaction with them at 95%, against 40-50% for conventional channels. About 3,596 public services have been identified for integration into the system.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1311,6 +969,20 @@ Ethiopia's civil service commissioner reported 129 Mesob one-stop service centre
 **[Ethio Telecom Partners Harari Bureau to Expand Digital Payments in Ethiopia](https://techafricanews.com/2026/12/04/ethio-telecom-harari-digital-payments-ethiopia/)** — Tech Africa News, 4 December 2026
 
 Ethio telecom signed a partnership with the Harari Urban Development and Construction Bureau, reported on 4 December 2026. It will take municipal service payments onto its telebirr platform. The plan includes linking telebirr to the Harari Smart Land Management System. That system covers land administration, property registration, construction permits and government housing.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MESOB one-stop service centres</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Alto índice de satisfacción ciudadana centros de servicios en Etiopía](https://www.prensa-latina.cu/2026/12/07/alto-indice-de-satisfaccion-ciudadana-centros-de-servicios-en-etiopia/)** — Prensa Latina, 7 December 2026
+
+Ethiopia's civil service commissioner reported 129 Mesob one-stop service centres in operation. He put citizen satisfaction with them at 95%, against 40-50% for conventional channels. About 3,596 public services have been identified for integration into the system.
 
 </div>
 
@@ -1330,22 +1002,6 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 </div>
 
-### Rural digital data capture
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Farmer Profile Initiative</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ethiopia targets four million farmers for digital registration by 2028](https://capitalethiopia.com/2026/11/08/ethiopia-targets-four-million-farmers-for-digital-registration-by-2028/)** — Capital Newspaper (Ethiopia), 8 November 2026
-
-Ethiopia's Agricultural Transformation Institute has enrolled nearly one million farmers in its Fayda-linked profile register, Capital reported on 8 November 2026. It targets four million by 2028, out of about 20 million farmers. Data is shared with lenders only with the farmer's consent.
-
-</div>
-
-</div>
-
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -1357,48 +1013,6 @@ Ethiopia's Agricultural Transformation Institute has enrolled nearly one million
 </nav>
 
 ### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Addis Ababa University AI models in eight Ethiopian languages</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[በኢትዮጵያ የተጀመረው ሰው ሠራሽ አስተውሎት በ 8 አገር በቀል ቋንቋዎች የማሰልጠን ሥራ](https://www.bbc.com/amharic/articles/cmn8en5nyql6o)** — BBC News አማርኛ, 6 November 2026
-
-Addis Ababa University is training AI models in eight Ethiopian languages, including Amharic, Oromo, Tigrinya, Somali and Ge'ez, BBC Amharic reported in November 2026. A separate project, Leyu, says it has gathered more than 500 hours of Amharic speech.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Leyu speech dataset (Giro Solutions, formerly iCog)</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[በኢትዮጵያ የተጀመረው ሰው ሠራሽ አስተውሎት በ 8 አገር በቀል ቋንቋዎች የማሰልጠን ሥራ](https://www.bbc.com/amharic/articles/cmn8en5nyql6o)** — BBC News አማርኛ, 6 November 2026
-
-Summarised under [AI](#ai).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Addis AI speech and language models</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Avec Addis AI, l’Ethiopien Biniyam Daniel transcrit et vocalise sept langues africaines](https://www.wearetech.africa/fr/fils/tech-stars/avec-addis-ai-l-ethiopien-biniyam-daniel-transcrit-et-vocalise-sept-langues-africaines)** — wearetech.africa, 24 November 2026
-
-Ethiopia's Addis AI, founded in 2023, builds speech and text models for seven African languages. They include Amharic, Afaan Oromo, Tigrinya, Swahili, Hausa, Sidama and Wolaytta. Its tools transcribe speech, voice text with 56 synthetic voices and generate Amharic and Afaan Oromo text.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1500,27 +1114,13 @@ Summarised under [Standards](#standards).
 
 **[Ethiopian AI Institute signs collaboration agreements with four institutions to strengthen national AI ecosystem](https://techreviewafrica.com/news/9089/ethiopian-ai-institute-signs-collaboration-agreements-with-four-institutions-to-strengthen-national-ai-ecosystem)** — Tech Review Africa, 31 December 2026
 
-MoUs with Addis Media Network, Sadar, NetApp Network and Yagout Pay; no values, terms or signing date given.
+Ethiopia's AI Institute signed four cooperation memoranda. The partners are Addis Media Network, Sadar Technology, NetApp Network Technologies and Yagout Pay.
 
 </div>
 
 </div>
 
 ### ICT Industry
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Vodacom change of control over Safaricom</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Vodafone Group Plc, H1 FY27 Results (six months ended 30 September 2026)](https://www.vodafone.com/~/media/Files/V/vodafone/corp/results-and-presentations/vodafone-h1-fy27-results-announcement.pdf)** — Vodafone Group Plc, 10 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
-
-Vodafone's H1 FY27 results say Kenya's Court of Appeal ordered on 13 October 2026 that the Safaricom stake stay as it is pending appeal. Vodafone Kenya holds the 15% bought from the Government for KES 204 billion. Vodafone expects an appeal date by end-December 2026 and has received KES 9 billion in contested dividends.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1537,34 +1137,6 @@ Djibouti's MERAS and Ethiopia's SantimPay opened an assembly line for payment te
 </div>
 
 ### Innovation ecosystem
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Bank regulatory sandbox directive (FS/01/2026)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Regulatory Sandbox — Directive No. FS/01/2026](https://www.nbe.gov.et/wp-content/uploads/2026/11/FS-01-2026-Regulatory-Sandbox-Directive.pdf)** — National Bank of Ethiopia, 1 November 2026
-
-The National Bank of Ethiopia issued a regulatory sandbox directive, in force from 17 November 2026. It sets who may apply, how applicants are admitted and how long testing lasts, up to 12 months with extension. It also sets consumer-protection and data-privacy safeguards and the rules for suspension and exit.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">KAMA open-innovation programme (Ethiopian Investment Holdings)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[EIH to invest $10 million in startups that solve problems at state enterprises](https://www.ethiopianbusinessreview.net/eih-to-invest-10-million-in-startups-that-solve-problems-at-state-enterprises/)** — Ethiopian Business Review, 26 November 2026
-
-Ethiopian Investment Holdings launched KAMA with ALX Africa on 26 November 2026. Startups can respond to challenge briefs from eight state-owned enterprises, with US$10 million of equity for those that succeed. Applications close on 7 January 2027.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1612,8 +1184,6 @@ Ethiopia's innovation minister set out five startup priorities for the next five
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
 <a href="#training-and-skills">Training and skills</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#research-institutions">Research institutions</a>
 </nav>
 
 ### Training and skills
@@ -1632,45 +1202,13 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 
 </div>
 
-### Research institutions
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Medemer University of Artificial Intelligence</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ethiopia Targets to Become Africa’s Leading AI Innovation Hub by 2030: EAII Director General](https://www.ena.et/web/eng/w/eng_9899270)** — Ethiopian News Agency (ENA), 9 November 2026
-
-Ethiopia's AI Institute opened a residency for 51 AI start-up founders from 12 African countries on 9 November 2026, ENA reported. Its director general set a goal of a leading African AI hub by 2030. Japan's ambassador put Japanese support for the Addis Ababa AI UniPod at about US$1m a year.
-
-</div>
-
-</div>
-
 ## Inclusion
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
 <a href="#access-to-services">Access to services</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#digital-divides">Digital divides</a>
 </nav>
 
 ### Access to services
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Mobile connections and internet penetration</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digital 2027: Ethiopia](https://datareportal.com/reports/digital-2027-ethiopia)** — DataReportal (Simon Kemp), 5 November 2026
-
-DataReportal published its Digital 2027 report for Ethiopia on 5 November 2026. It counts 31.1 million internet users at the end of 2026, a penetration of 22.3 per cent. It also counts 105 million mobile connections, equal to 75.3 per cent of the population, and 10.2 million social media identities.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1686,36 +1224,6 @@ Ethiopost signed a preliminary memorandum of understanding with the Gamo Develop
 
 </div>
 
-### Digital divides
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">8028 farmer hotline</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[De-Sludging Digital Public Service Delivery: A Data Analytics Approach](https://dil.uchicago.edu/working-papers/de-sludging-digital-public-service-delivery-a-data-analytics-approach/)** — Development Innovation Lab, University of Chicago, 13 November 2026
-
-A paper reported on 13 November 2026 analyses Ethiopia's 8028 farmer hotline, an interactive voice response service for agricultural advice. Funnel analysis and A/B tests of seven modifications found that three reduced attrition. Removing a multi-step registration process raised access to agricultural advice by 18%, and the government then dropped the data collection requirements.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AIRADE digital agricultural finance project</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Building the digital foundations for agricultural finance in Ethiopia](https://www.uncdf.org/article/9369/building-the-digital-foundations-for-agricultural-finance-in-ethiopia)** — UN Capital Development Fund, 13 November 2026
-
-UNCDF's AIRADE project published a baseline of its pilot regions on 13 November 2026. It runs with Ethiopia's Ministry of Agriculture and the Agricultural Transformation Institute and is funded by the Gates Foundation. It found that 96% of 389 surveyed farmers finance farming wholly from savings. Only 6% have obtained a loan, and 2 of 48 cooperatives have computers. UNCDF states grants of USD 1.8 million to the ministry and institute and USD 490,000 to Lersha. It plans links to Fayda and OpenAgriNet before the project closes in December 2026.
-
-</div>
-
-</div>
-
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
@@ -1725,70 +1233,6 @@ UNCDF's AIRADE project published a baseline of its pilot regions on 13 November 
 </nav>
 
 ### National statistics
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National accounts rebased to 2024/25</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[2017 EFY GDP Rebasing: High Level Report](https://gdp.mons.gov.et/rebased-gdp-report-2017-efy.pdf)** — Ministry of National Strategy, Ethiopia, 1 November 2026
-
-Ethiopia's Ministry of National Strategy reported in November 2026 that rebasing raised 2024/25 nominal GDP by 59.21%, to ETB 24.03 trillion. The new series counts digital financial services for the first time.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ethiopia’s GDP Rebase Captures Growth in Digital Financial Services](https://techafricanews.com/2026/11/09/ethiopia-gdp-rebase-captures-growth-in-digital-financial-services/)** — Tech Africa News, 9 November 2026
-
-Ethiopia's rebased national accounts put 2024/25 GDP at 24.03 trillion birr, against 15.09 trillion under the previous series, Tech Africa News reported on 9 November 2026. The reference year moved from 2015/16 to 2024/25 with IMF technical assistance, and digital financial services and ride-hailing platforms entered the count. Preliminary 2025/26 GDP is 31.86 trillion birr.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Integrated Household Survey (NIHS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Project Appraisal Document on a Proposed Credit to the Federal Democratic Republic of Ethiopia for a Modernizing Ethiopia's Statistical System Project](https://documents1.worldbank.org/curated/en/099111826134042877/pdf/BOSIB-6ed54105-72b0-4f7d-a4fb-5eeb757d2156.pdf)** — World Bank, 16 November 2026
-
-The World Bank's appraisal document of November 2026 proposes an IDA credit of SDR 36.9 million (US$50 million) to modernise Ethiopia's statistical system. It cites Statistics Proclamation 1435/2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Statistical Business Register</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Project Appraisal Document on a Proposed Credit to the Federal Democratic Republic of Ethiopia for a Modernizing Ethiopia's Statistical System Project](https://documents1.worldbank.org/curated/en/099111826134042877/pdf/BOSIB-6ed54105-72b0-4f7d-a4fb-5eeb757d2156.pdf)** — World Bank, 16 November 2026
-
-Summarised under [National statistics](#national-statistics).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Statistical release calendar</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Project Appraisal Document on a Proposed Credit to the Federal Democratic Republic of Ethiopia for a Modernizing Ethiopia's Statistical System Project](https://documents1.worldbank.org/curated/en/099111826134042877/pdf/BOSIB-6ed54105-72b0-4f7d-a4fb-5eeb757d2156.pdf)** — World Bank, 16 November 2026
-
-Summarised under [National statistics](#national-statistics).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1853,14 +1297,6 @@ Ethiopia's third Earth observation satellite, ET-RSS2, is being assembled and te
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Unisound AI token site in Ethiopia</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Unisound AI Technology: Inside Information — Business Update for the Third Quarter of 2026](https://ir.unisound.com/file/2026/11/23/20261123094632_8611.pdf)** — Unisound AI Technology Co., Ltd., 23 November 2026
-
-The Hong Kong-listed company reports third-quarter 2026 revenue of about RMB 344 million, up 53.3% on the year. It says it served an Ethiopian e-commerce firm with China Mobile. It plans overseas token sites in Malaysia and Ethiopia, with no date given.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 

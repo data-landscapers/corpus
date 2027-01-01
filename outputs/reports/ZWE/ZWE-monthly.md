@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: ZWE
 ledger_rows: 59
 not_held: 5
-record: da05f8e1dfda
+record: ba6339e6a8b6
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -576,7 +576,7 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 **[Zimbabwe Wants Our Money, but Has it Built a Financial System Worth Using?](https://www.newzimbabwe.com/zimbabwe-wants-our-money-but-has-it-built-a-financial-system-worth-using/)** — NewZimbabwe, 31 December 2026
 
-Mugova: IMTT makes a US$500 ZIPIT transfer dearer than cash withdrawal; proposes a savings account for diaspora.
+In an opinion article, a finance lecturer argues that Zimbabwe's tax on electronic transfers and high bank charges discourage diaspora saving. He proposes a tax-exempt savings and investment account and gradual removal of the tax from ordinary payments.
 
 </div>
 
@@ -712,7 +712,7 @@ Zimbabwe's Parliament now accepts public petitions through an online portal, wit
 
 **[Online passport application portal goes live, Registry says it’s fake](https://news-days.com/zimbabwe-online-passport-portal-goes-live-but-only-for-uk-and-gaborone/)** — NewsDay, 30 December 2026
 
-Registrar-General calls a .gov.zw passport application portal fake; NewsDay doubts the denial.
+Zimbabwe's Registrar-General says an online passport application site on a government web address is fake. The office said the genuine portal was still being built.
 
 </div>
 
@@ -1102,7 +1102,7 @@ Congress has passed an export bill that would require firms from eight African c
 
 **[What's in the chip bill that Trump says he won't sign?](https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/)** — CBS News, 30 December 2026
 
-Trump's 27 December post lets the bill become law unsigned on 1 January; penalties $1.2m, 10-year limit.
+A US bill barring licences for advanced AI processors to China and other countries of concern is set to become law without President Trump's signature. Both chambers of Congress passed it unanimously.
 
 </div>
 

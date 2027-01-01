@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: ZMB
 ledger_rows: 57
 not_held: 26
-record: a949895bf2a2
+record: f69362a9120c
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -644,7 +644,7 @@ Payments company pawaPay reported instability in MTN Zambia services on 26 Decem
 
 **[Performance degradation affecting Zambia NFS services](https://status.pawapay.io/incidents/30zsn9x6q6w5)** — pawaPay (status page), 29 December 2026
 
-Zambia NFS outage from 22:18 UTC on 29 December, resolved 05:32 on 30 December 2026; no cause given.
+Payment firm pawaPay reported an outage of Zambia's NFS services late on 29 December. It marked the incident resolved early the next morning and gave no cause.
 
 </div>
 
@@ -652,7 +652,7 @@ Zambia NFS outage from 22:18 UTC on 29 December, resolved 05:32 on 30 December 2
 
 **[Performance degradation affecting Zambia Airtel services](https://status.pawapay.io/incidents/pm52m9rjkd4c)** — pawaPay (status page), 30 December 2026
 
-pawaPay reported degraded Zambia Airtel performance on the afternoon of 30 December 2026, later resolved.
+PawaPay reported degraded performance on Airtel services in Zambia on 30 December. The incident was later marked resolved, and no cause was given.
 
 </div>
 
@@ -660,7 +660,7 @@ pawaPay reported degraded Zambia Airtel performance on the afternoon of 30 Decem
 
 **[Performance degradation affecting Zambia Airtel services](https://status.pawapay.io/incidents/g61x0w37612s)** — pawaPay (status page), 30 December 2026
 
-pawaPay reported brief instability on Zambia Airtel services on the morning of 30 December 2026.
+Payments firm pawaPay reported brief instability on Airtel services in Zambia on the morning of 30 December. It later marked the incident resolved and gave no cause.
 
 </div>
 

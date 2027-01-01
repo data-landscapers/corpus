@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: MRT
 ledger_rows: 42
 not_held: 2
-record: 54f2be3cf80b
+record: 6e5373fd6a89
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -98,7 +98,7 @@ Mauritania's government said in December 2026 that the President ordered its blo
 
 **[Ouverture des travaux de l’atelier de validation de la stratégie nationale de l’Observatoire national de l’environnement et du littoral](https://ami.mr/category/Activit%C3%A9s-gouvernementales/article/209854-Ouverture-des-travaux-de-l%E2%80%99atelier-de-validation-de-la-strat%C3%A9gie-nationale-de-l%E2%80%99)** — Agence Mauritanienne d'Information (AMI), 29 December 2026
 
-Draft 2026-2030 strategy under validation sets up a national environmental and coastal information system.
+Mauritania's environment minister opened a workshop to validate the 2026 to 2030 strategy of the national environment and coastal observatory. The draft includes setting up a national environmental information system.
 
 </div>
 
@@ -294,7 +294,7 @@ Mauritania's telecoms regulator gave Mauritel, Mattel and Chinguitel 30 days on 
 
 **[Minister of Culture Inaugurates Rehabilitated Regional Station of Radio Mauritania in Zouérate](https://ami.mr/category/Government-activities/article/209920-Minister-of-Culture-Inaugurates-Rehabilitated-Regional-Station-of-Radio-Mauritan)** — Agence Mauritanienne d'Information (AMI), 31 December 2026
 
-Rehabilitated Zouérate station opens; antenna range about 90 km, network now 40 radio channels.
+Radio Mauritania has opened its rehabilitated regional station in Zouérate, which broadcasts over about 90 km. The work falls under a radio network programme for 2026 to 2029.
 
 </div>
 
@@ -630,7 +630,7 @@ Mauritania's digital transformation ministry has opened Kitab, an electronic pla
 
 **[Réunion technique consacrée à la présentation du système numérique de gestion des demandes de nationalité mauritanienne](https://ami.mr/category/Activit%C3%A9s-gouvernementales/article/209926-R%C3%A9union-technique-consacr%C3%A9e-%C3%A0-la-pr%C3%A9sentation-du-syst%C3%A8me-num%C3%A9rique-de-gestion-de)** — Agence Mauritanienne d'Information (AMI), 31 December 2026
 
-Web platform for naturalisation, reintegration and renunciation files; ANRPTS link planned for later phases.
+Mauritania's justice and digital ministries reviewed a new web system for nationality applications. It offers online filing and tracking, with a link to the population registry agency to follow.
 
 </div>
 

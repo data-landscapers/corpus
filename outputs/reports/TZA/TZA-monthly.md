@@ -1,14 +1,14 @@
 ---
-title: Tanzania — News, Nov – Dec 2026
-compiled: 2026-12-31
-period: 2026-11-01 to 2026-12-31
+title: Tanzania — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: TZA
-ledger_rows: 115
+ledger_rows: 83
 not_held: 1
-record: 72b5700fb117
+record: b52be5b2819a
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -40,8 +40,6 @@ record: 72b5700fb117
 <a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#legislation-and-regulation">Legislation and regulation</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -100,7 +98,7 @@ Tanzania's Fair Competition Commission has proposed a national e-commerce policy
 
 **[“Give It Time”: Rioba Insists Government Will Obey X Ruling In Tanzania but Offers No Date](https://panafricanvisions.com/2026/12/give-it-time-rioba-insists-government-will-obey-x-ruling-in-tanzania-but-offers-no-date/)** — Pan African Visions, 15 December 2026
 
-Sh3.15bn Culture Fund payout to creators and online media cited; X access reported patchy after ruling.
+Tanzania's chief government spokesman, Ayoub Rioba, asked for patience over a High Court order to restore access to X immediately. He said the government could not violate a court order but gave no date for complying.
 
 </div>
 
@@ -124,20 +122,6 @@ Tanzania's education ministry said it has drawn up separate guidelines on using 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National Payment Systems Act and its consumer rules</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[From Abu Dhabi to Dar es Salaam: Lessons on payments, open finance and supervision — UNCDF Policy Accelerator](https://policyaccelerator.uncdf.org/whats-new/from-abu-dhabi-to-dar-es-salaam-lessons-on-payments-open-finance-supervision)** — UNCDF Policy Accelerator, 9 November 2026
-
-The Bank of Tanzania is reviewing its National Payment System regulatory framework, UNCDF reported in November 2026. In October 2026 it sent a ten-member delegation to the Central Bank of the UAE for a peer exchange. Further sessions, including on tiered licensing for payment providers, are planned.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Service licensing under the Electronic and Postal Communications Act (Cap. 306)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -150,51 +134,7 @@ Tanzania's communications regulator, TCRA, warned on 11 December 2026 that selli
 
 </div>
 
-### Data protection
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Permits to transfer personal data abroad</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tanzania strengthens personal data protection to support investment climate](https://www.therespondents.co.tz/2026/11/tanzania-strengthens-personal-data.html)** — The Respondent, 3 November 2026
-
-Tanzania's Personal Data Protection Commission reports that by October 2026 more than 15,000 institutions had registered with it. It had received over 445 complaints and issued 121 permits to transfer data abroad. The commission was set up on 1 May 2023 under the 2022 data protection act.
-
-</div>
-
-</div>
-
 ### Regional collaboration
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Ratification of the AU Convention on Cyber Security and Personal Data Protection</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bunge laridhia azimio la Tanzania kujiunga na Mkataba wa Usalama Angamtandao (Mkataba wa Malabo)](https://www.mawasiliano.go.tz/news/bunge-laridhia-azimio-la-tanzania-kujiunga-na-mkataba-wa-usalama-angamtandao-mkataba-wa-malabo)** — Wizara ya Mawasiliano na Teknolojia ya Habari, 5 November 2026
-
-Parliament approved a resolution for Tanzania to join the African Union convention on cyber security and personal data protection. The ICT minister, Angellah Kairuki, tabled it. The infrastructure committee backed it. The ministry published the report on 5 November 2026 and gives no sitting date.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ITU Council seat</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Votes for governance and regulatory bodies close elections for key positions to advance global digital telecommunications](https://www.itu.int/en/mediacentre/Pages/PR-2026-11-16-RRB-Council-Election.aspx)** — International Telecommunication Union, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-The ITU Plenipotentiary Conference in Doha elected 13 African countries to the ITU Council on 16 November 2026. They are Algeria, Côte d'Ivoire, Egypt, Ghana, Kenya, Mauritius, Morocco, Nigeria, Rwanda, Senegal, South Africa, Tanzania and Tunisia. The term is 2027-2030. Ghana, Botswana and Morocco won Africa's three Radio Regulations Board seats.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -340,30 +280,6 @@ India and Tanzania launched a United Nations Group of Friends for Digital Public
 
 <div class="bulletin-item" markdown="1">
 
-**[Tito Elia Magoti and Kumbusho Dawson Kagine v Minister of Communications and Information Technology, TCRA and Attorney General (High Court of Tanzania, judgment of 24 November 2026)](https://emaktaba.judiciary.go.tz/uploads/judgment-ecms-114374.pdf)** — Judiciary of Tanzania, 24 November 2026
-
-Tanzania's High Court ruled on 24 November 2026 that restricting access to X from May 2025 was unlawful and unconstitutional. It found no law allowing a whole platform to be blocked, and ordered all blocks and throttling lifted at once. The regulator may still act lawfully against specific prohibited content.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Relief as Tanzania court orders state to lift X blockade](https://www.theeastafrican.co.ke/tea/news/east-africa/relief-as-tanzania-court-orders-state-to-lift-x-blockade-5688044)** — The EastAfrican, 29 November 2026
-
-Tanzania's High Court ruled on 24 November 2026 that the nationwide block on X is unconstitutional. A three-judge panel ordered the government to lift all blocking and throttling. The block began on 20 May 2025. The court held that the online content regulations allow action against specific content, not against a whole platform. It also found that users were not heard before the restrictions were imposed. Tito Magoti and Kumbusho Dawson brought the petition.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tanzania High Court strikes down X ban: freedom of expression cannot be switched off](https://www.southernafricalitigationcentre.org/tanzania-high-court-strikes-down-x-ban-freedom-of-expression-cannot-be-switched-off/)** — Southern Africa Litigation Centre, 30 November 2026
-
-The Southern Africa Litigation Centre commented on 30 November 2026 on Tanzania's High Court ruling on X. In Magoti v Minister for Communications and Information Technology, three judges held the government had no lawful power to block a whole platform. The block exceeded the regulator's powers and breached four articles of the Constitution. The centre called for compliance. It urged governments in the region to end platform blocking.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Why Tanzania won't lift the ban on X just yet](https://www.theeastafrican.co.ke/tea/news/east-africa/why-tanzania-won-t-lift-the-ban-on-x-just-yet--11243904)** — The EastAfrican, 8 December 2026
 
 Tanzania's government has filed notice of appeal against the High Court ruling of 24 November 2026 that the national block on X is unconstitutional. X remained blocked on 8 December.
@@ -397,64 +313,10 @@ Representatives of national and regional internet governance forums met in Nairo
 ## Finance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
-<a href="#mous-and-other-agreements">MoUs and other agreements</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#new-investments">New investments</a>
 </nav>
 
-### MoUs and other agreements
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">E-services cooperation with Estonia</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tanzania na Estonia kuimarisha ushirikiano katika teknolojia za kidijitali](https://www.mawasiliano.go.tz/news/tanzania-na-estonia-kuimarisha-ushirikiano-katika-teknolojia-za-kidijitali)** — Ministry of Communication and Information Technology, Tanzania, 17 November 2026
-
-Tanzania and Estonia agreed on 17 November 2026 to deepen cooperation on e-services and digital systems. Estonia accepted Tanzania's proposal for a specific joint project. Ministers Kairuki and Pakosta held the talks on the sidelines of the ITU Plenipotentiary Conference in Doha.
-
-</div>
-
-</div>
-
 ### New investments
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Concessional loan for an AI and digital technology training institute</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tanzania secures 441/-bn Korean loan for advanced ICT and AI University](https://businessinsider.co.tz/tanzania-secures-441-bn-korean-loan-for-advanced-ict-and-ai-university/)** — Business Insider Tanzania, 4 November 2026
-
-Tanzania's Ministry of Finance and Korea Eximbank signed a concessional loan of US$167.4 million (TSh441.12 billion) on 3 November 2026, from Korea's Economic Development Cooperation Fund. It finances a technology institute in Dodoma offering advanced training, including in AI. Korea Eximbank said it was the first EDCF project approved in 2026 and the first with support for AI.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">German financing commitment 2026 with a new Digital Transformation Centre phase</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Germany commits €116m to Tanzania’s infrastructure and business reforms](https://www.thecitizen.co.tz/tanzania/news/national/germany-commits-116m-to-tanzania-s-infrastructure-and-business-reforms-5681412)** — The Citizen, 23 November 2026
-
-The Citizen reported that Germany committed EUR 116 million to Tanzania at government negotiations in Berlin on 18 and 19 November 2026. The money is mostly loans for water and energy plus technical cooperation grants. It includes a new phase of the Digital Transformation Centre, with no amount stated.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Foreign investment backs digital economy ambitions](https://www.thecitizen.co.tz/tanzania/news/national/foreign-investment-backs-digital-economy-ambitions-11242878)** — The Citizen, 8 December 2026
-
-Germany committed EUR 5.5 million to Tanzania's digital economy agenda at a forum in Dar es Salaam on 7 December 2026. The Citizen also reports a EUR 14 million European Investment Bank loan within a wider Vodafone connectivity package. Tanzania's embassy in Brussels says it will bring fibre to 136,462 households.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -475,6 +337,20 @@ The European Investment Bank announced on 1 December 2026 a EUR 433 million pack
 AfriqueMatin sets out the European Investment Bank's country loans within the EUR 433 million Vodafone programme. South Africa has EUR 121 million, Egypt EUR 100.8 million and Ethiopia EUR 94.6 million. Mozambique has EUR 19.6 million and Tanzania EUR 14 million. The bank dates the signatures to 9 October 2026. The documents give no country split for the EUR 83 million European Commission grant.
 
 </div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Foreign investment backs digital economy ambitions](https://www.thecitizen.co.tz/tanzania/news/national/foreign-investment-backs-digital-economy-ambitions-11242878)** — The Citizen, 8 December 2026
+
+Germany committed EUR 5.5 million to Tanzania's digital economy agenda at a forum in Dar es Salaam on 7 December 2026. The Citizen also reports a EUR 14 million European Investment Bank loan within a wider Vodafone connectivity package. Tanzania's embassy in Brussels says it will bring fibre to 136,462 households.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">German financing commitment 2026 with a new Digital Transformation Centre phase</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
@@ -505,126 +381,10 @@ KCB Group said on 22 December 2026 that it had completed the purchase of a minor
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#data-storage">Data Storage</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
 ### Connectivity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">5G deployment</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[TCRA Communications Sector Performance Report, Quarter ending September 2026](https://www.tcra.go.tz/tovuti/2026/mamlaka-website/documents/quarterly-statistics/Communications_Sector_performance_report_September_17112026_c2a82b1dd3.pdf)** — Tanzania Communications Regulatory Authority, 13 November 2026
-
-Tanzania's communications regulator (TCRA) reported 123.2 million telecom subscriptions in the quarter to September 2026, up 5.35%. Internet subscriptions rose to 64.7 million and mobile money accounts to 93.9 million. Reported fraud attempts rose 7.81% from the June quarter, to 7,907.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tanzania’s 2026 tech breakthroughs: $90 million startup funding, first satellite and AI push](https://www.thecitizen.co.tz/tanzania/news/national/tech-investments-that-reshaped-tanzania-s-digital-space-in-2026-11264020)** — The Citizen (Tanzania), 30 December 2026
-
-A year-end review lists Tanzania's 2026 technology developments, including $90 million in startup funding and work on a first satellite, TanSat-1. In October 2026 the government also signed a space cooperation agreement with Russia. Affordability, device access and local expertise remain challenges.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Active mobile subscriptions and penetration</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[TCRA Communications Sector Performance Report, Quarter ending September 2026](https://www.tcra.go.tz/tovuti/2026/mamlaka-website/documents/quarterly-statistics/Communications_Sector_performance_report_September_17112026_c2a82b1dd3.pdf)** — Tanzania Communications Regulatory Authority, 13 November 2026
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Broadband population coverage</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tanzania - PP-26: Policy statement](https://pp.itu.int/2026/en/itu_policy_statements/tanzania/)** — International Telecommunication Union (statement by Tanzania), 13 November 2026
-
-In its policy statement to the ITU Plenipotentiary Conference 2026, Tanzania said broadband coverage had grown from 77% to over 94% of the population since 2022. It said its universal access fund and operators had built 758 towers. These connected 1,301 villages and about 8.5 million people. Tanzania asked the ITU to prioritise meaningful connectivity.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tanzania urges shift from telecom coverage to meaningful digital access](https://www.thecitizen.co.tz/tanzania/news/national/tanzania-urges-shift-from-telecom-coverage-to-meaningful-digital-access-5669436)** — The Citizen (Tanzania), 13 November 2026
-
-Tanzania's communications minister, Angellah Kairuki, told the ITU Plenipotentiary Conference in Doha that broadband coverage exceeds 94% of the population. She said 758 new towers had connected over 1,301 villages and about 8.5 million people, and urged the ITU to prioritise affordability and innovative financing. Tanzania is seeking re-election to the ITU Council.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Savanna fibre-to-the-home network</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Savanna Targets One Million New Fibre Connections in East Africa](https://nilepost.co.ug/businesses/388110/savanna-targets-one-million-new-fibre-connections-in-east-africa)** — Nile Post, 17 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
-
-Savanna Telecom announced plans on 17 November 2026 for one million more fibre home passes across Uganda, Tanzania and Kenya in 2027. This would double its coverage to over two million homes. It reports over 250,000 active fibre-to-the-home subscribers, 16,000km of fibre built and 8,000km under construction. FiberHome is its equipment partner.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Airtel Tanzania home and business fibre</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Airtel Tanzania Partners Huawei to Expand High-Speed Fibre Internet](https://techafricanews.com/2026/11/26/airtel-tanzania-partners-huawei-to-expand-high-speed-fibre-internet/)** — Tech Africa News, 26 November 2026
-
-Airtel Tanzania has partnered with Huawei to expand fibre internet for homes and businesses in Dar es Salaam and Arusha, with 100 Mbps and 200 Mbps plans. Coverage includes named Dar es Salaam neighbourhoods such as Mikocheni, Mbezi Beach and Kigamboni, and Moshono in Arusha. The article gives no investment figure or rollout date.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Yas Tanzania subscribers</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AXIAN Telecom Revenue Rises 23% to $1.5 Billion in Nine Months](https://techafricanews.com/2026/11/26/axian-telecom-revenue-rises-23-percent-to-1-5-billion/)** — Tech Africa News, 26 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
-
-AXIAN Telecom reported unaudited revenue of $1.505 billion for the nine months to September 2026, up 23% from $1.224 billion, and adjusted EBITDA of $626 million, up 20%. Digital and mobile financial services grew 38%. Nine-month profit fell to $41 million from $196 million, partly from a fair-value loss on its Jumia investment. Subscribers rose 11% to 47.8 million.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Smartphone users and penetration</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Smart Devices Drive Automation in Tanzania](https://www.tcra.go.tz/news/smart-devices-drive-automation-in-tanzania)** — Tanzania Communications Regulatory Authority, 30 November 2026
-
-The Tanzania Communications Regulatory Authority's July-September 2026 statistics show WLAN devices on mobile networks up 295% between September 2024 and September 2026. Smartphone penetration was 47.9% in September 2026, against 33.9% in September 2024. IoT devices rose 55%, modems 45% and tablets 16.10%. Feature phone penetration fell from 84.84% to 83.76%.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -696,45 +456,21 @@ Tanzania's TTCL is laying fibre to connect Ukerewe island to the national broadb
 
 </div>
 
-### Data Storage
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Government data centre at Kijitonyama, run by TTCL</p>
+<p class="monthly-story__name">5G deployment</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Serikali yaimarisha uwezo wa Kituo cha Taifa cha Kuhifadhi Data](https://www.mawasiliano.go.tz/news/serikali-yaimarisha-uwezo-wa-kituo-cha-taifa-cha-kuhifadhi-data)** — Ministry of Communication and Information Technology, Tanzania, 17 November 2026
+**[Tanzania’s 2026 tech breakthroughs: $90 million startup funding, first satellite and AI push](https://www.thecitizen.co.tz/tanzania/news/national/tech-investments-that-reshaped-tanzania-s-digital-space-in-2026-11264020)** — The Citizen (Tanzania), 30 December 2026
 
-Tanzania's ICT minister told a parliamentary committee on 17 November 2026 about funding for the National Internet Data Centre. The government has allocated TSh 39 billion in 2026/27 to equip and expand it. TSh 10 billion is for a first phase. That phase adds 42 equipment racks and replaces equipment at the end of its life.
+A year-end review lists Tanzania's 2026 technology developments, including $90 million in startup funding and work on a first satellite, TanSat-1. In October 2026 the government also signed a space cooperation agreement with Russia. Affordability, device access and local expertise remain challenges.
 
 </div>
 
 </div>
 
 ### Cybersecurity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Reported mobile fraud and online scam cases</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[TCRA Communications Sector Performance Report, Quarter ending September 2026](https://www.tcra.go.tz/tovuti/2026/mamlaka-website/documents/quarterly-statistics/Communications_Sector_performance_report_September_17112026_c2a82b1dd3.pdf)** — Tanzania Communications Regulatory Authority, 13 November 2026
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[How loopholes in SIM registration are fuelling phone scams](https://www.thecitizen.co.tz/tanzania/news/national/how-loopholes-in-sim-registration-are-fuelling-phone-scams-5681696)** — The Citizen, 23 November 2026
-
-On 18 November 2026 Tanzania's home affairs minister told operators to deactivate SIMs not linked to national ID records. A registration agent alleged some agents reuse customers' fingerprints to register extra SIMs without their knowledge. The communications regulator logged 7,907 fraud attempts in the quarter to September 2026, up 7.81%.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -842,56 +578,6 @@ Zanzibar received two assessments of its digital government on 2 December 2026. 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">New-generation national identity card</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tanzania unveils new national ID with integrated personal records, cross-border travel features](https://www.thecitizen.co.tz/tanzania/news/national/tanzania-unveils-new-national-id-with-integrated-personal-records-cross-border-travel-features-5675656)** — The Citizen, 18 November 2026
-
-Tanzania launched a 2026 national identity card on 18 November 2026, with eight information sections against four before. It adds birth certificate, health insurance, taxpayer number, blood group, driving licence and marital status, and serves for travel to partner countries. NIDA's system links 157 institutions; more than 1.2 million cards remain uncollected.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Processed identity cards uncollected</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Tanzania unveils new national ID with integrated personal records, cross-border travel features](https://www.thecitizen.co.tz/tanzania/news/national/tanzania-unveils-new-national-id-with-integrated-personal-records-cross-border-travel-features-5675656)** — The Citizen, 18 November 2026
-
-Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">NIDA Wallet</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tanzania Unveils New National ID Card And NIDA Wallet](https://cioafrica.co/tanzania-unveils-new-national-id-card-and-nida-wallet/)** — CIO Africa, 19 November 2026
-
-Tanzania's National Identification Authority unveiled a new national ID card and a phone-based NIDA Wallet on 18 November 2026, with EMPTECH as technology partner. The card has eight information sections, against four before. As at 29 October 2026, 27,648,911 people were registered and 1,832,683 printed cards had not been collected.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tanzania unveils next-generation national eID and NIDA wallet](https://identityweek.net/tanzania-unveils-next-generation-national-eid-and-nida-wallet/)** — Identity Week, 30 November 2026
-
-Tanzania's National Identification Authority unveiled a next-generation national eID card and the NIDA Wallet, reported on 30 November 2026. Prime Minister Mwigulu Nchemba attended the ceremony. EMPTECH is the technology partner. NIDA cites five personalisation machines producing 2,800 cards an hour. Wallet integration of health insurance, driving licences and transport is to be phased in.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Zanzibar shehia digital resident verification</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -961,34 +647,6 @@ Singida's water authority has told eWATER card users to re-register with their n
 </div>
 
 ### Digital Payments and Fintech
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Active mobile money subscriptions</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[TCRA Communications Sector Performance Report, Quarter ending September 2026](https://www.tcra.go.tz/tovuti/2026/mamlaka-website/documents/quarterly-statistics/Communications_Sector_performance_report_September_17112026_c2a82b1dd3.pdf)** — Tanzania Communications Regulatory Authority, 13 November 2026
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Airtel Money mobile-money platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Airtel Money Upgrades Mobile Money Platform in Malawi and Tanzania](https://techafricanews.com/2026/11/20/airtel-money-upgrades-mobile-money-platform-malawi-tanzania/)** — Tech Africa News, 20 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a>
-
-Airtel Money moved its Malawi and Tanzania mobile-money platforms onto Comviva's mobiquity Pay, according to a company release reported on 20 November 2026. The upgrade includes a rebuilt USSD menu. The release says the platform can support digital lending, insurance and government disbursements.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1232,7 +890,7 @@ Payments company pawaPay reported an outage in its Yas and Vodacom remittance ga
 
 **[Performance degradation affecting Tanzania Yas services](https://status.pawapay.io/incidents/nhtzb40k4g9h)** — pawaPay (status page), 30 December 2026
 
-pawaPay reported instability on Tanzania's Yas services on 30 December 2026, escalated to the operator.
+Payment firm pawaPay reported instability on Yas services in Tanzania on 30 December and escalated it to the operator. It marked the incident resolved later that day.
 
 </div>
 
@@ -1240,7 +898,7 @@ pawaPay reported instability on Tanzania's Yas services on 30 December 2026, esc
 
 **[TZS MoMo Downtime](https://status.rafiki.com/incidents/01MB4F8HE05R64TAN02Y20SSHR)** — Rafiki (status page), 30 December 2026
 
-TIPS maintenance cuts Airtel, Mixx by Yas and Halotel money services; M-Pesa stays up.
+Rafiki told clients that TIPS maintenance would make Airtel, Mixx by Yas and Halotel mobile money temporarily unavailable in Tanzania, while M-Pesa stayed operational. The notice is marked resolved.
 
 </div>
 
@@ -1248,7 +906,7 @@ TIPS maintenance cuts Airtel, Mixx by Yas and Halotel money services; M-Pesa sta
 
 **[Performance degradation affecting Tanzania Airtel services](https://status.pawapay.io/incidents/c5vf6k2vvm4z)** — pawaPay (status page), 31 December 2026
 
-Airtel Tanzania outage from 21:11 UTC on 31 December 2026, still under investigation at capture.
+Payment firm pawaPay reported an outage of Airtel services in Tanzania late on 31 December. The company said it was investigating.
 
 </div>
 
@@ -1326,14 +984,6 @@ CRDB Bank had received 300 formal complaints about SimBanking app disruptions, i
 
 <div class="bulletin-item" markdown="1">
 
-**[Watoa huduma za malazi, chakula na utalii wajengewa uwezo wa kutumia mifumo ya kidijitali kunufaika na AFCON 2027](https://www.mawasiliano.go.tz/news/watoa-huduma-za-malazi-chakula-na-utalii-wajengewa-uwezo-wa-kutumia-mifumo-ya-kidijitali-kunufaika-na-afcon-2027)** — Ministry of Communication and Information Technology (Tanzania), 24 November 2026
-
-Tanzania's ICT ministry trained accommodation, food and tourism businesses in Dar es Salaam ahead of AFCON 2027. The sessions covered registering on the NaPA addressing system and trading through Jamii Apps.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Tanzania moves to digitise delivery of social welfare services](https://dailynews.co.tz/tanzania-moves-to-digitise-delivery-of-social-welfare-services/)** — Daily News (Tanzania), 28 December 2026
 
 Tanzania's community development ministry is testing two social welfare systems, JamiiWezesha and Jamii Jumuishi. The ministry says they are integrated with the national identity, business registration and civil registration agencies and the TAUSI portal.
@@ -1343,70 +993,6 @@ Tanzania's community development ministry is testing two social welfare systems,
 </div>
 
 ### Sectoral management information systems
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">M-Mama emergency maternal referral platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[How Tanzania Cut Emergency Referral Costs with Community Drivers and Mobile Money](https://techafricanews.com/2026/11/06/dispatch-economics-behind-africas-digital-health-system-acceleration/)** — Tech Africa News, 6 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a>
-
-Tech Africa News reported on 6 November 2026 on Tanzania's M-Mama emergency referral platform, which the African Union Commission has cited as an example. It gives a cost of USD 170.40 per referral with community drivers. State ambulances alone cost USD 472, from a PLOS Global Public Health study of a pilot in Shinyanga. Drivers are paid by mobile money once delivery is verified.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Health Insurance Fund digital claims processing</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digital transformation cuts NHIF claims payment period to 50 days](https://www.thecitizen.co.tz/tanzania/news/national/digital-transformation-cuts-nhif-claims-payment-period-to-50-days-5661158)** — The Citizen, 6 November 2026
-
-Tanzania's National Health Insurance Fund cut its average claims settlement time from 120 to 50 days in FY2024/25, according to its briefing of 6 November 2026. It credits digitised claims processing and AI. It reports paper claim forms down 75% and card costs down 80%, with systems linked to NIDA and RITA.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Health facilities with facility-wide electronic systems</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tanzania leads Africa in health systems, but gaps remain](https://www.thecitizen.co.tz/tanzania/news/national/tanzania-leads-africa-in-health-systems-but-gaps-remain-5684938)** — The Citizen, 26 November 2026
-
-WHO's 2026 assessment gave Tanzania 93% for health information system maturity, against a regional average of 59%. Only 2% of its health facilities have facility-wide electronic systems, and HIS financing scored 53%.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Attorney General's Legal Sector Management Information System (LSMIS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Attorney General launches digital systems and strategic documents toward the implementation of Vision 2050](https://www.oag.go.tz/news/attorney-general-launches-digital-systems-and-strategic-documents-toward-the-implementation-of-vision-2050)** — Office of the Attorney General (Tanzania), 27 November 2026
-
-Tanzania's Office of the Attorney General launched three items in Arusha on 26 November 2026. They are a Legal Sector Management Information System, an electronic library system and its 2026/27-2030/31 Strategic Plan. It also signed a memorandum of understanding with the Public Procurement Regulatory Authority. The memorandum covers oversight of public procurement.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digital shift set to reshape government legal services](https://dailynews.co.tz/digital-shift-set-to-reshape-government-legal-services/)** — Daily News (Tanzania), 26 December 2026
-
-Tanzania's Attorney General's office is training users on an 11-module system for government legal work. The office plans to keep control in-house and to consider AI only after legal files are digitised.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1464,71 +1050,21 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Attorney General's Legal Sector Management Information System (LSMIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digital shift set to reshape government legal services](https://dailynews.co.tz/digital-shift-set-to-reshape-government-legal-services/)** — Daily News (Tanzania), 26 December 2026
+
+Tanzania's Attorney General's office is training users on an 11-module system for government legal work. The office plans to keep control in-house and to consider AI only after legal files are digitised.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">M-Kilimo and e-Kilimo farmer services</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tanzania’s smallholder farmers struggle to benefit from digital agriculture](https://www.aljazeera.com/economy/2026/11/6/tanzanias-smallholder-farmers-struggle-to-benefit-from-digital-agriculture)** — Al Jazeera, 6 November 2026
-
-Smallholders in Dodoma region told Al Jazeera on 6 November 2026 that they have not registered for, or get late answers from, the agriculture ministry's M-Kilimo and e-Kilimo services. A 2024 study counted about 7.2 million registered M-Kilimo farmers and some 400,000 incomplete registrations. The ministry did not respond.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">NeST internal procurement audit module</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PPRA introduces digital tool to detect procurement risks early](https://dailynews.co.tz/ppra-introduces-digital-tool-to-detect-procurement-risks-early/)** — Daily News (Tanzania), 13 November 2026
-
-Tanzania's Public Procurement Regulatory Authority (PPRA) began user acceptance testing of a NeST module for standardised quarterly procurement audit reports on 12 November 2026. The module implements Regulation 92 and is meant to take reports from more than 1,000 public institutions. Over 50 institutions took part in the two-day test in Dodoma.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">FCC Automation system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[FCC banks on its automation digital system to advance efficiency in public service delivery - Daily News](https://dailynews.co.tz/fcc-banks-on-its-automation-digital-system-to-advance-efficiency-in-public-service-delivery/)** — Daily News, 19 November 2026
-
-Tanzania's Fair Competition Commission is running user acceptance testing of FCC Automation, a web system for online registration, merger filings and other applications. Development began about two years ago. The Commission expects to complete the system in June 2027, according to the Daily News of 19 November 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Tanzania Posts Corporation digital modernisation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Govt injects 4.3bn/- into TPC digital overhaul](https://www.ippmedia.co.tz/the-guardian/news/local-news/read/govt-injects-43bn-into-tpc-digital-overhaul-2026-11-28-152814)** — The Guardian (Tanzania), 28 November 2026
-
-Tanzania's Universal Communications Service Access Fund has committed TSh 4.3bn to modernising the Tanzania Posts Corporation, reported on 28 November 2026. Of this, TSh 2.5bn was spent on ICT equipment over four years and TSh 1.8bn is allocated for 2026/27. Work has begun on 31 postal service centres in underserved areas, and staff have been issued handheld devices.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[MKAMA: TEHAMA NI CHACHU YA KUBORESHA HUDUMA ZA POSTA NCHINI](https://www.mawasiliano.go.tz/news/mkama-tehama-ni-chachu-ya-kuboresha-huduma-za-posta-nchini)** — Ministry of Communication and Information Technology (Tanzania), 28 November 2026
-
-Tanzania's Deputy Minister of Communication and Information Technology spoke on 26 November 2026 at the handover of ICT equipment from the Universal Communications Service Access Fund to the Tanzania Posts Corporation. He said postal operators worldwide are becoming hubs for digital services, e-commerce, financial services and e-government. He asked the corporation to use the equipment well.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1712,8 +1248,6 @@ Summarised under [Registries](#registries).
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
 <a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#rural-digital-data-capture">Rural digital data capture</a>
 </nav>
 
 ### Digitalisation of sub-national government
@@ -1732,28 +1266,10 @@ Tanzania's local government ministry said in December 2026 that it uses artifici
 
 </div>
 
-### Rural digital data capture
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Universal service fund and agricultural research institute connectivity memorandum</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Five-year deal to bring digital technology closer to farmers](https://www.thecitizen.co.tz/tanzania/news/national/five-year-deal-to-bring-digital-technology-closer-to-farmers-5683386)** — The Citizen, 25 November 2026
-
-Tanzania's Universal Communications Service Access Fund and the Tanzania Agricultural Research Institute signed a five-year memorandum of understanding on 24 November 2026. It covers connectivity and digital tools for the institute's 21 research centres and 25 sub-centres. The stated aim is for research findings and crop-disease warnings to reach rural farmers faster.
-
-</div>
-
-</div>
-
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
 <a href="#ai">AI</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#ict-industry">ICT Industry</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
@@ -1894,37 +1410,7 @@ EDLENS AI, a locally built lesson planning tool, was reported in December 2026 a
 
 </div>
 
-### ICT Industry
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Listing requirement for telecoms companies on the Dar es Salaam Stock Exchange</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Serikali yaimarisha uwezo wa Kituo cha Taifa cha Kuhifadhi Data](https://www.mawasiliano.go.tz/news/serikali-yaimarisha-uwezo-wa-kituo-cha-taifa-cha-kuhifadhi-data)** — Ministry of Communication and Information Technology, Tanzania, 17 November 2026
-
-Summarised under [Data Storage](#data-storage).
-
-</div>
-
-</div>
-
 ### Innovation ecosystem
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">develoPPP Ventures</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Call for applications Ventures – develoPPP](https://www.developpp.de/en/application/ventures/)** — develoPPP (BMZ programme), 15 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
-
-The develoPPP Ventures call runs from 15 November to 31 December 2026 in Egypt, Kenya, Nigeria, Rwanda, South Africa and Tanzania. Egyptian start-ups can apply for the first time, for 100,000 euros in catalytic funding. Applicants need initial revenues and a scalable model with development relevance.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2002,31 +1488,9 @@ Summarised under [Connectivity](#connectivity).
 
 <div class="bulletin-item" markdown="1">
 
-**[Tanzania accelerates digital transformation](https://dailynews.co.tz/tanzania-accelerates-digital-transformation/)** — Daily News Tanzania, 4 November 2026
-
-Tanzania's Universal Communications Service Access Fund (UCSAF) and the Tanzania Institute of Education signed a memorandum of understanding in October 2026. It covers investment in digital educational content and training for teachers. Daily News gives no signing day, terms or sum.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Fursa za teknolojia kwenye elimu zikumbatie wasichana](https://www.mwananchi.co.tz/mw/habari/makala/elimu/fursa-za-teknolojia-kwenye-elimu-zikumbatie-wasichana-11250164)** — Mwananchi, 15 December 2026
 
 A Mwananchi article argues that girls in Tanzania may not benefit equally from technology in schools. It cites shared devices and the cost of equipment, power and data. It calls for fair access to computers, practical training and online safety support.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Tech Knowledge Hub IT professional training</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sustainability Plan and 2030 Vision](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=XM-DAC-7-PPR-260002019)** — Ministry of Foreign Affairs of the Netherlands, 12 November 2026
-
-The Dutch foreign ministry reports a EUR 20,000 grant to train IT professionals through Tech Knowledge Hub Tanzania. It runs from 2026 to 2027. The hub aims to graduate 75 professionals a year without needing further grants.
 
 </div>
 
@@ -2065,42 +1529,10 @@ Google.org announced US$1 million for CultureSEEDS on 15 December 2026, a cohort
 ## Inclusion
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
-<a href="#access-to-services">Access to services</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-divides">Digital divides</a>
 </nav>
 
-### Access to services
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Universal service fund rural site programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[UCSAF to improve mobile network coverage on SGR](https://www.thecitizen.co.tz/tanzania/news/national/ucsaf-to-improve-mobile-network-coverage-on-sgr-5657830)** — The Citizen, 4 November 2026
-
-Tanzania's UCSAF said on 3 November 2026 that it is preparing a project to fix mobile coverage along the Dar es Salaam-Dodoma railway within a year. Of 2,324 planned towers, 2,199 are complete, reaching 2,053 of 2,306 targeted wards. A further 82 sites are due for tender in January-February 2027.
-
-</div>
-
-</div>
-
 ### Digital divides
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Adult internet use, Afrobarometer survey</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AD1251: Tanzania’s changing news landscape: Gains in digital media still leave many without access](https://www.afrobarometer.org/publication/ad1251-tanzanias-changing-news-landscape-gains-in-digital-media-still-leave-many-without-access/)** — Afrobarometer, 18 November 2026
-
-Afrobarometer published Dispatch 1251 on 18 November 2026, using its 2024 survey in Tanzania. It found that 30% of respondents own a phone that can reach the internet, and 64% never go online. 23% get no regular news.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2162,7 +1594,7 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 **[Dkt. Mwamba asisitiza uimarishwaji wa uwekezaji mifumo ya takwimu rasmi nchini](https://www.nbs.go.tz/news/dkt-mwamba-asisitiza-uimarishwaji-wa-uwekezaji-mifumo-ya-takwimu-rasmi-nchini)** — National Bureau of Statistics, 8 December 2026
 
-Tanzania's second statistical master plan 92.5% implemented at December 2026.
+Tanzania's Finance Ministry permanent secretary called for stronger investment in the systems that produce official statistics. She was opening a steering committee meeting on the second Tanzania Statistical Master Plan, and described such spending as strategic for development.
 
 </div>
 

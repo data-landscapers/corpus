@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: MLI
 ledger_rows: 43
 not_held: 1
-record: 9e9b1db2327c
+record: c4b3e41926a9
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -392,7 +392,7 @@ SAMA Money, a Malian fintech, is offering a free virtual Visa card for online pu
 
 **[Performance degradation affecting Mali Orange services](https://status.pawapay.io/incidents/3z15rvvpwtw2)** — pawaPay (status page), 31 December 2026
 
-Second Orange Mali disruption of 31 December 2026, instability from 16:26 to 18:36 UTC.
+Payments firm pawaPay reported instability on Orange services in Mali for about two hours on 31 December. It later marked the incident resolved.
 
 </div>
 
@@ -400,7 +400,7 @@ Second Orange Mali disruption of 31 December 2026, instability from 16:26 to 18:
 
 **[Performance degradation affecting Mali Orange services](https://status.pawapay.io/incidents/yccgjbvnz1qx)** — pawaPay (status page), 31 December 2026
 
-Orange Mali outage from 00:42 UTC on 31 December 2026, resolved 02:25 after an operator fix.
+PawaPay reported an outage of Orange services in Mali on 31 December. The incident was marked resolved after Mali Orange deployed a fix.
 
 </div>
 
@@ -502,7 +502,7 @@ Mali's health insurance fund has a 2027 draft budget of more than FCFA 132.749 b
 
 **[Université Kurukanfuga de Bamako : Des initiatives pour renforcer l’insertion professionnelle des étudiants](https://lessor.ml/posts/universite-kurukanfuga-de-bamako-des-initiatives-pour-renforcer-linsertion-professionnelle-des-etudiants-6b34db343001c)** — L'Essor, 30 December 2026
 
-Sygu Woloni and Sygu UKB platforms for teaching and finance procedures; anti-plagiarism and anti-AI software.
+The rector of Bamako's Université Kurukanfuga reported that teaching and financial procedures are being digitised through the Sygu Woloni and Sygu UKB platforms. The university has also acquired anti-plagiarism and anti-AI software.
 
 </div>
 
@@ -684,7 +684,7 @@ Kabakoo Academies opened the fourth Bamako.ai with Mali's digital economy minist
 
 **[Adresse à la nation de son excellence, le Général d’Armée Assimi Goita, Président de la Transition, Chef de l’État, à l’occasion du nouvel an 2027](https://lessor.ml/posts/adresse-a-la-nation-de-son-excellence-le-general-darmee-assimi-goita-president-de-la-transition-chef-de-letat-a-loccasion-du-nouvel-an-2027-6b36bee9c81df)** — L'Essor, 31 December 2026
 
-Goita's New Year address lists a digital hub among the 2027 training construction works.
+Mali's transition president gave his New Year address. Works planned for 2027 include a digital hub and six vocational training institutes.
 
 </div>
 

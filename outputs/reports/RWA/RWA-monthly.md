@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: RWA
 ledger_rows: 63
 not_held: 7
-record: 56693b3b876a
+record: 60cf28c64457
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -790,7 +790,7 @@ Rwanda's statistics institute reported in December 2026 that information and com
 
 **[A closer look at the sectors driving economic growth](https://www.newtimes.co.rw/article/41553/news/economy/a-closer-look-at-the-sectors-driving-economic-growth)** — The New Times, 29 December 2026
 
-Information and communication services up 24% over first nine months of 2026, adding 0.6 points to GDP growth.
+National statistics data show construction, trade and information and communication services among Rwanda's fastest-growing activities in the first nine months of 2026. Information and communication added 0.6 points to GDP growth.
 
 </div>
 

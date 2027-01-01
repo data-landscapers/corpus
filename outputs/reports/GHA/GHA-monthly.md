@@ -1,14 +1,14 @@
 ---
-title: Ghana — News, Nov – Dec 2026
-compiled: 2026-12-31
-period: 2026-11-01 to 2026-12-31
+title: Ghana — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: GHA
-ledger_rows: 199
+ledger_rows: 139
 not_held: 9
-record: ac96ff92afd8
+record: 32a094b50e5d
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -52,20 +52,6 @@ record: ac96ff92afd8
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National Emergency Telecommunications Plan</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ghana calls for stronger digital infrastructure resilience at ITU PP-26](https://www.citinewsroom.com/2026/11/ghana-calls-for-stronger-digital-infrastructure-resilience-at-itu-pp-26/)** — Citi Newsroom, 11 November 2026
-
-Ghana's proposed Dig Once Policy is before Cabinet, minister Samuel Nartey George told an ITU session in Doha. Citi Newsroom reported the remarks on 11 November 2026. A National Emergency Telecommunications Plan is being developed. Ghana proposed an ITU Programme of Action on Resilience with timelines and measurable indicators.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">National EdTech Strategy</p>
 
 <div class="bulletin-item" markdown="1">
@@ -79,84 +65,6 @@ The World Bank says Ghana's National EdTech Strategy has still to be costed and 
 </div>
 
 ### Legislation and regulation
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Ghana Space Agency</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ghana moves to establish space agency to strengthen local geospatial intelligence](https://techreviewafrica.com/news/8398/x)** — Tech Review Africa, 19 November 2026
-
-A Ghanaian science ministry official said at the Africa Geospatial Leadership Forum that Cabinet has approved a Ghana Space Agency, reported on 19 November 2026. It would grow out of the Ghana Space Science and Technology Institute. Drafting instructions for the enabling law are with the Attorney-General's Department. The approval date is not stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Right to Information applications</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Right To Information Commission at six](https://www.graphic.com.gh/features/opinion/ghana-news-right-to-information-commission-at-six.html)** — Graphic Online, 20 November 2026
-
-Graphic Online marked six years since Ghana's Right to Information Commission was established in October 2019. The catalogue entry gives 819 applications in 2025, 75% from men, and 57 of 119 review cases resolved. It also says the regulations under the Right to Information Act 2019 are still pending.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Right to Information regulations (Legislative Instrument)</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Right To Information Commission at six](https://www.graphic.com.gh/features/opinion/ghana-news-right-to-information-commission-at-six.html)** — Graphic Online, 20 November 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Statistical Service Act 2019 (Act 1003)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Data Forum urges government to expedite Statistics Bill and National Statistics Fund](https://www.graphic.com.gh/business/business-news/data-forum-urges-government-to-expedite-statistics-bill-and-national-statistics-fund.html)** — Graphic Online, 20 November 2026
-
-Ghana's Annual Forum for Data Producers, Users and Enhancers met in Accra on 17 November 2026. It urged the government to speed up the Statistics Bill and a National Statistics Fund. Three of nine priority actions agreed in 2025 are in place and six are in progress. Ministries and local assemblies were asked to set budget lines for statistics.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Government Statistician urges Parliament to pass Statistics Bill in 2027](https://www.citinewsroom.com/2026/12/government-statistician-urges-parliament-to-pass-statistics-bill-in-2027/)** — Citi Newsroom, 30 December 2026
-
-Ghana's Government Statistician asked Parliament in December 2026 to pass the Statistics Bill swiftly once it is tabled in 2027. His service reports signing 33 data-sharing agreements in 2026. It also plans to rebase GDP and price indices.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Fifteen-bill digital legislative reform package</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ghana Proposes 15 Bills to Reform Digital Ecosystem Laws](https://techafricanews.com/2026/11/30/ghana-proposes-15-bills-to-reform-digital-ecosystem-laws/)** — Tech Africa News, 30 November 2026
-
-Ghana's Communications Ministry presented 15 proposed digital-ecosystem bills to Parliament's Select Committee on Information and Communications. The four-day residential engagement opened on 27 November 2026. Eleven of the bills have been submitted to Cabinet, and they cover cybersecurity, data protection, e-commerce, digital infrastructure and regulatory restructuring.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -208,49 +116,27 @@ A GIMPA law thesis argues that Ghana should open digital trade only as domestic 
 
 **[Education Ministry highlights 15 interventions in 2026, targets end to double-track system](https://www.myjoyonline.com/education-ministry-highlights-15-interventions-in-2026-targets-end-to-double-track-system/)** — MyJoyOnline, 30 December 2026
 
-Digital Education Agency Bill before Cabinet; school placement portal now also handles enrolment.
+Ghana's Education Ministry says in its 2026 review that a bill for a National Digital Education Agency is before Cabinet. It also says the school placement portal now handles both admission and enrolment.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Statistical Service Act 2019 (Act 1003)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government Statistician urges Parliament to pass Statistics Bill in 2027](https://www.citinewsroom.com/2026/12/government-statistician-urges-parliament-to-pass-statistics-bill-in-2027/)** — Citi Newsroom, 30 December 2026
+
+Ghana's Government Statistician asked Parliament in December 2026 to pass the Statistics Bill swiftly once it is tabled in 2027. His service reports signing 33 data-sharing agreements in 2026. It also plans to rebase GDP and price indices.
 
 </div>
 
 </div>
 
 ### Data protection
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Data Protection Act 2012</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Government moves to review Data Protection Act](https://www.myjoyonline.com/government-moves-to-review-data-protection-act/)** — MyJoyOnline, 27 November 2026
-
-Ghana's Communications Minister Samuel Nartey George said on 26 November 2026 that the government will review the Data Protection Act. He spoke at the 8th Privacy Symposium Africa in Accra. The review will involve Parliament's Select Committee on Communication. The Data Protection Commission set 2027 targets for stronger enforcement and legislative reform.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sam George Warns Ministries and State Agencies of Strict Sanctions Over Data Breaches](https://gitficonline.com/sam-george-warns-ministries-and-state-agencies-of-strict-sanctions-over-data-breaches/)** — GITFiConline, 27 November 2026
-
-Ghana's Communications Minister Sam George said on 27 November 2026 that public institutions face sanctions for data breaches. He said the Data Protection Commission may penalise state bodies. He cited cautions already issued to the Ministry of Foreign Affairs and to Parliament. He said the Data Protection Act, 2012 is being updated with Parliament and the Commission.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Private Members' Bill on cross-border health-data transfers</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[6 members of Parliament initiate private bill to tighten protection of Ghana’s health data](https://www.graphic.com.gh/news/politics/6-members-of-parliament-initiate-private-bill-to-tighten-protection-of-ghanas-health-data.html)** — Graphic Online, 30 November 2026
-
-Six MPs on Ghana's Parliamentary Committee on Human Rights initiated a Private Members' Bill on 30 November 2026. It would amend the Data Protection Act, 2012 (Act 843) and the Public Health Act, 2012 (Act 851). Identifiable medical records could not be transferred abroad without parliamentary approval.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -309,42 +195,6 @@ Ghana's government supports stronger digital privacy but prefers amending laws s
 </div>
 
 ### Regional collaboration
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ITU Council seat (Region D)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ghana - PP-26: Policy statement](https://pp.itu.int/2026/en/itu_policy_statements/ghana/)** — International Telecommunication Union (statement by Ghana), 10 November 2026
-
-Ghana's communications minister, Samuel Nartey George, addressed the ITU Plenipotentiary Conference in Doha in November 2026. He said 5G will reach more than 70% of Ghanaians by March 2027. He cited 2,016 rural telephony sites being completed, 5G spectrum licensing and a National AI Compute Centre under construction. Ghana is standing for re-election to the ITU Council and has nominated NCA Director-General Edmund Yirenkyi Fianko for the Radio Regulations Board.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Votes for governance and regulatory bodies close elections for key positions to advance global digital telecommunications](https://www.itu.int/en/mediacentre/Pages/PR-2026-11-16-RRB-Council-Election.aspx)** — International Telecommunication Union, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-The ITU Plenipotentiary Conference in Doha elected 13 African countries to the ITU Council on 16 November 2026. They are Algeria, Côte d'Ivoire, Egypt, Ghana, Kenya, Mauritius, Morocco, Nigeria, Rwanda, Senegal, South Africa, Tanzania and Tunisia. The term is 2027-2030. Ghana, Botswana and Morocco won Africa's three Radio Regulations Board seats.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Six-country digital trade accord</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria expects six-country African digital trade accord this month, minister says](https://www.cnbcafrica.com/2026/nigeria-expects-six-country-african-digital-trade-accord-this-month-minister-says)** — CNBC Africa (Reuters), 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
-
-Nigeria's trade minister, Jumoke Oduwole, told Reuters on 16 November 2026 that Nigeria expects to sign a digital-services accord this month. The other parties are Ghana, Rwanda, Kenya, South Africa and Egypt. It would ease expansion by digital-service firms across those markets. She gave no terms.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -470,34 +320,6 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Cabinet directive on NITA certification of state technology</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ghana state bodies must get NITA clearance before deploying technology, says Sam George](https://ghanaguardian.com/ghana-state-bodies-must-get-nita-clearance-before-deploying-technology-says-sam-george/)** — GhanaGuardian, 25 November 2026
-
-Ghana's communications minister, Sam George, said a Cabinet directive requires every state institution to obtain technical certification from NITA before deploying a technology solution, as reported on 25 November 2026. The certification covers security, data protection and data-sovereignty compliance.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Health Data and Health Records Strategy and Operational Guidelines</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ghana validates new Health Data and Health Records Strategy and Operational Guidelines to strengthen patient data protection and security](https://afro.who.int/countries/ghana/news/ghana-validates-new-health-data-and-health-records-strategy-and-operational-guidelines-strengthen)** — WHO Regional Office for Africa, 25 November 2026
-
-Ghana Health Service validated the new strategy and guidelines on 24 November 2026. They replace the 2017 policy. They cover patient access to records, approval for secondary use of data and breach procedures. Management approval is still awaited.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Government data exchange hub</p>
 
 <div class="bulletin-item" markdown="1">
@@ -550,20 +372,6 @@ Ghana's Securities and Exchange Commission issued guidelines in December 2026 re
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Supreme Court challenge to the false-news provisions of Act 29 and Act 775</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Afenyo-Markin calls for repeal of Section 208 of Criminal Offences Act](https://gna.org.gh/2026/11/afenyo-markin-calls-for-repeal-of-section-208-of-criminal-offences-act/)** — Ghana News Agency, 8 November 2026
-
-Minority Leader Alexander Afenyo-Markin called for repeal of Section 208 of Ghana's Criminal Offences Act on 7 November 2026, GNA reported. The section covers false news likely to cause alarm. The Minority is also weighing repeal of Section 76 of the Electronic Communications Act. The Minority Leader said defamation should be handled through civil action.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Ghanaian address holders on AFRINIC's 2025 voter register</p>
 
 <div class="bulletin-item" markdown="1">
@@ -613,48 +421,6 @@ The Ghana Journalists Association and the Media Foundation for West Africa will 
 </nav>
 
 ### Connectivity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">5G population coverage target</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Ghana - PP-26: Policy statement](https://pp.itu.int/2026/en/itu_policy_statements/ghana/)** — International Telecommunication Union (statement by Ghana), 10 November 2026
-
-Summarised under [Regional collaboration](#regional-collaboration).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">5G spectrum request for applications</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mahama to launch Ghana’s 5G network before end of 2026 – Sam George](https://www.citinewsroom.com/2026/11/mahama-to-launch-ghanas-5g-network-before-end-of-2026-sam-george/)** — Citi Newsroom, 24 November 2026
-
-Ghana's communications minister told Parliament the revised 5G policy had raised $240 million from spectrum sales. He said President Mahama would launch 5G before the end of 2026, with service from early 2027. The bands sold were 700 MHz, 2.3 GHz and 3 GHz (reported 24 November 2026).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Shared 5G wholesale network</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Mahama to launch Ghana’s 5G network before end of 2026 – Sam George](https://www.citinewsroom.com/2026/11/mahama-to-launch-ghanas-5g-network-before-end-of-2026-sam-george/)** — Citi Newsroom, 24 November 2026
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -828,7 +594,7 @@ Ghana's communications minister, Samuel Nartey George, said on 19 December 2026 
 
 **[MTN Ghana becomes first approved operator to begin nationwide 5G trials](https://www.myjoyonline.com/mtn-ghana-becomes-first-approved-operator-to-begin-nationwide-5g-trials/)** — MyJoyOnline, 30 December 2026
 
-Test phase from 30 Dec 2026, not a commercial launch; existing data bundles apply.
+MTN Ghana began nationwide 5G trials and says it is the first approved operator to start testing. The company says this is not a commercial launch.
 
 </div>
 
@@ -906,41 +672,13 @@ Summarised under [Connectivity](#connectivity).
 
 **[Kantanka Group targets Ghana’s telecommunications market with SafoTel](https://www.myjoyonline.com/kantanka-group-targets-ghanas-telecommunications-market-with-safotel/)** — MyJoyOnline, 31 December 2026
 
-Internet calling service reaching mobile and landline numbers; needs NCA licence or interconnection approval first.
+Ghana's Kantanka Group is seeking to enter telecoms with SafoTel, an internet calling platform that also reaches ordinary phone numbers. It needs authorisation from the communications regulator before full commercial operation.
 
 </div>
 
 </div>
 
 ### Data Storage
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">G-Cloud national cloud platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sensitive Data Must Be Hosted on Secure Infrastructure – Sam George](https://thevaultznews.com/2026/11/02/sensitive-data-must-be-hosted-on-secure-infrastructure-sam-george/)** — The Vaultz News, 2 November 2026
-
-Ghana's communications minister, Sam George, spoke at the Africa Virtual Asset Summit 2026. He said providers licensed under the Virtual Asset Service Providers Act, 2025 (Act 1154) should verify customers biometrically against the NIA register. Sensitive data, he said, must sit on secure sovereign infrastructure such as G-Cloud. He put One Million Coders at more than 140,000 registered and over 10,000 trained.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National AI Compute Centre</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ghana's $250m AI centre to focus on practical applications, not rival US, China – Ato Forson](https://www.citinewsroom.com/2026/11/ghanas-250m-ai-centre-to-focus-on-practical-applications-not-rival-us-china-ato-forson/)** — Citi Newsroom, 13 November 2026
-
-The Finance Minister said the National AI Centre will not compete with China or the United States. It will build applications for local needs, starting with healthcare. The 2027 Budget set aside US$300 million for 2027 and 2028, shared with a rural 4G upgrade.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -966,27 +704,13 @@ Ghana's Council for Scientific and Industrial Research broke ground on a US$13 m
 
 **[16 changes, including bans and tariff hikes, taking effect in Ghana from January 2027](https://www.myjoyonline.com/16-changes-including-bans-and-tariff-hikes-taking-effect-in-ghana-from-january-2027/)** — MyJoyOnline, 30 December 2026
 
-From January: MoMo balances insured to GH¢2,000, cashless property rates, 20% levies on foreign apps taken at payment.
+From 1 January 2027, Ghana's deposit protection covers mobile money balances up to GH¢2,000. Cashless payment of property rates and collection of levies on foreign digital services at the point of payment also start.
 
 </div>
 
 </div>
 
 ### Technical Capacity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Central bank Enterprise Currency Operations Management Software (ECOMS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bank of Ghana unveils homegrown currency management software](https://www.myjoyonline.com/bank-of-ghana-unveils-homegrown-currency-management-software/)** — MyJoyOnline, 12 November 2026
-
-The Bank of Ghana has launched ECOMS, a currency-operations system built by its own staff. The governor said other central banks want to learn from it.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1006,81 +730,7 @@ Ghana's National Communications Authority said on 15 December 2026 that it will 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Financial Industry Command Security Operations Centre (FICSOC)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Address by Dr Johnson P. Asiama, Governor, Bank of Ghana, at the Chartered Institute of Bankers Ghana 30th National Banking and Ethics Conference](https://www.bog.gov.gh/wp-content/uploads/2026/11/Speech-by-Dr-Johnson-P-Asiama-at-Chartered-Institute-of-Bankers-Ghana-30th-National-Banking-and-Ethics-Conference.pdf)** — Bank of Ghana, 10 November 2026
-
-Bank of Ghana Governor Johnson Asiama addressed the 30th National Banking and Ethics Conference, held 9–10 November 2026. Communications Director Bernard Otabil delivered the text. It said the bank's security operations centre, FICSOC, supplies threat intelligence to 23 banks. It also said AI in credit assessment needs safeguards against bias and unfair outcomes.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**['Agent swarm': BoG reveals the sophisticated cyber-attack behind banking disruptions](https://www.graphic.com.gh/business/business-news/agent-swarm-bog-reveals-the-sophisticated-cyber-attack-behind-banking-disruptions.html)** — Graphic Online, 30 November 2026
-
-The article explains the AI agent attacks the Bank of Ghana blamed for banking app and USSD disruptions. The Bank has told banks to deploy fraud monitoring tools and set up a 24-hour emergency response team. It has extended its security operations centre to about 900 institutions.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cybersecurity Act licensing enforcement</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[CSA imposes GH¢1.08M penalty on 22 unlicensed Cybersecurity Service Providers](https://www.gbcghanaonline.com/general/csa-imposes-gh%C2%A21-08m-penalty-on-22-unlicensed-cybersecurity-service-providers/2026/)** — GBC Ghana Online, 28 November 2026
-
-Ghana's communications minister, Samuel Nartey George, told Parliament that the Cyber Security Authority has imposed penalties totalling GH¢1.08 million on 22 unlicensed cybersecurity service providers. GH¢600,000 has been recovered, about 55.6 per cent. The authority is pursuing the remaining GH¢480,000. The penalties fall under the Cybersecurity Act, 2020 (Act 1038). The authority has begun arrangements to publish an updated list of licensed providers.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[CSA, ORC resolve dispute over cybersecurity service licensing](https://www.myjoyonline.com/csa-orc-resolve-dispute-over-cybersecurity-service-licensing/)** — MyJoyOnline, 24 December 2026
-
-Ghana's Cyber Security Authority and company registrar said they have settled a dispute. It concerned licence fees and related requirements for cybersecurity services.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Licensing and accreditation of cybersecurity providers, establishments and professionals</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[CSA imposes GH¢1.08M penalty on 22 unlicensed Cybersecurity Service Providers](https://www.gbcghanaonline.com/general/csa-imposes-gh%C2%A21-08m-penalty-on-22-unlicensed-cybersecurity-service-providers/2026/)** — GBC Ghana Online, 28 November 2026
-
-Summarised under [Cybersecurity](#cybersecurity).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Banking and Finance Sector Incident Investigation Task Force</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Investigate cyber attacks on financial institutions and submit report in 7 days - President Mahama directs](https://www.graphic.com.gh/news/general-news/investigate-cyber-attacks-on-financial-institutions-and-submit-report-in-7-days-president-mahama-directs.html)** — Graphic Online, 30 November 2026
-
-On 30 November 2026 President Mahama directed a multi-agency task force to investigate the cyber attacks on Ghana's financial sector. The Cyber Security Authority chairs it, with members from the Bank of Ghana, GhIPSS, mobile money operators and security agencies. A preliminary report is due within seven days of its constitution.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[‘We have the situation under control’ – CSA assures public over financial sector cyberattacks](https://www.myjoyonline.com/we-have-the-situation-under-control-csa-assures-public-over-financial-sector-cyberattacks/)** — MyJoyOnline, 30 November 2026
-
-Ghana's Cyber Security Authority said on 30 November 2026 that it has the attacks on the financial sector largely under control. It has asked banks to suspend online platforms while teams work internally. It noted that banks are designated critical information infrastructure, bound by audit and penetration-testing directives.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -1118,56 +768,6 @@ Ghana's Cyber Security Authority said on 5 December 2026 that, as far as is know
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Central bank 24-hour cyber emergency response team</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[BoG directs banks to deploy smart fraud monitoring tools amid rising cyber-attacks](https://www.myjoyonline.com/bog-directs-banks-to-deploy-smart-fraud-monitoring-tools-amid-rising-cyber-attacks/)** — MyJoyOnline, 30 November 2026
-
-Governor Johnson Pandit Asiama said, as reported on 30 November 2026, that the Bank of Ghana directs banks and payment service providers to deploy smart fraud monitoring tools immediately. He announced a 24-hour cyber emergency response team. Branches are allowed to open on Saturdays and Sundays.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Critical information infrastructure designation</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[‘We have the situation under control’ – CSA assures public over financial sector cyberattacks](https://www.myjoyonline.com/we-have-the-situation-under-control-csa-assures-public-over-financial-sector-cyberattacks/)** — MyJoyOnline, 30 November 2026
-
-Summarised under [Cybersecurity](#cybersecurity).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Ghana Establishes Task Force to Strengthen Financial Sector Cybersecurity](https://techafricanews.com/2026/12/02/ghana-establishes-task-force-strengthen-financial-sector-cybersecurity/)** — Tech Africa News, 2 December 2026
-
-Summarised under [Cybersecurity](#cybersecurity).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Directive to deploy fraud monitoring tools</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[BoG directs banks to deploy smart fraud monitoring tools amid rising cyber-attacks](https://www.myjoyonline.com/bog-directs-banks-to-deploy-smart-fraud-monitoring-tools-amid-rising-cyber-attacks/)** — MyJoyOnline, 30 November 2026
-
-Summarised under [Cybersecurity](#cybersecurity).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Operation Unified Shield</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -1183,6 +783,20 @@ Summarised under [Cybersecurity](#cybersecurity).
 **[Cyberattacks keep Ghana’s over GH¢90bn-a-month payment channels partly offline](https://www.myjoyonline.com/cyberattacks-keep-ghanas-over-gh%c2%a29bn-a-month-payment-channels-partly-offline/)** — MyJoyOnline, 2 December 2026
 
 Parts of Ghana's digital payment system were still offline on 2 December 2026, nearly a week after cyberattacks began. The Bank of Ghana has cut daily transaction limits and set limits for mobile money agents for the first time. The Communications Minister told Parliament the government knew who was behind the attacks, and did not name anyone.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Critical information infrastructure designation</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Ghana Establishes Task Force to Strengthen Financial Sector Cybersecurity](https://techafricanews.com/2026/12/02/ghana-establishes-task-force-strengthen-financial-sector-cybersecurity/)** — Tech Africa News, 2 December 2026
+
+Summarised under [Cybersecurity](#cybersecurity).
 
 </div>
 
@@ -1310,6 +924,20 @@ Ghana's Civil Aviation Authority said in December 2026 that a cyberattack affect
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cybersecurity Act licensing enforcement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CSA, ORC resolve dispute over cybersecurity service licensing](https://www.myjoyonline.com/csa-orc-resolve-dispute-over-cybersecurity-service-licensing/)** — MyJoyOnline, 24 December 2026
+
+Ghana's Cyber Security Authority and company registrar said they have settled a dispute. It concerned licence fees and related requirements for cybersecurity services.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -1327,20 +955,6 @@ Ghana's Civil Aviation Authority said in December 2026 that a cyberattack affect
 </nav>
 
 ### Data Exchange
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Credit bureau coverage</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Turn GH¢4.99trn MoMo data into credit for informal sector – BoG](https://gna.org.gh/2026/11/turn-gh%c2%a24-99trn-momo-data-into-credit-for-informal-sector-bog-2/)** — Ghana News Agency, 25 November 2026
-
-Ghana recorded 1.093 billion mobile money transactions worth GH¢552.1 billion in October 2026. The Bank of Ghana asked credit data providers to design products for informal traders. Credit bureau coverage rose from 33.2% in 2019 to 60% in December 2025.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1379,62 +993,6 @@ An Africa Briefing feature describes mobile money providers using merchant payme
 </div>
 
 ### Digital Identity and CRVS
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Ghana Card photocopy ban and verification service</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[NIA Taskforce launches nationwide crackdown on Ghana card photocopying from November 2](https://www.graphic.com.gh/news/general-news/nia-taskforce-launches-nationwide-crackdown-on-ghana-card-photocopying-from-november-2.html)** — Graphic Online, 1 November 2026
-
-Ghana's National Identification Authority began nationwide enforcement of L.I. 2523 on 2 November 2026 through a Biometric Verification Taskforce. Photocopying or visually inspecting a Ghana Card for a transaction is now an offence; institutions must verify through the authority's verification platform. Fines run from GH¢6,000 to GH¢24,000 for organisations and GH¢600 to GH¢6,000 for individuals.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Ghana Card</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[FALSE! 91% of Ghanaians have not received their Ghana Cards](https://ghana.dubawa.org/false-91-of-ghanaians-have-not-received-their-ghana-cards/)** — Dubawa Ghana, 5 November 2026
-
-Dubawa Ghana rated false, on 5 November 2026, the Communication Minister's claim that 91% of Ghanaians hold a Ghana Card. National Identification Authority data at 30 October 2026 show 20,610,948 enrolled and 19,575,078 cards issued. That is about 57% of the projected 2026 population.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Ghana Card date-of-birth updates</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[National Identification Authority](https://nia.gov.gh/)** — National Identification Authority, 11 November 2026
-
-Ghana's National Identification Authority says L.I. 2523 ends the practice of photocopying or scanning the Ghana Card. Institutions must now verify identity biometrically against the National Identity Register under a direct service agreement with the Authority, and a taskforce has begun monitoring compliance.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Ghana Card enrolment for children aged 6 to 14</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[National Identification Authority](https://nia.gov.gh/)** — National Identification Authority, 11 November 2026
-
-Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1565,194 +1123,6 @@ Summarised under [Energy](#energy).
 </div>
 
 ### Digital Payments and Fintech
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital credit service provider regime</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Notice No. BG/GOV/SEC/2026/40: Unlicensed Digital Credit Services Providers](https://www.bog.gov.gh/wp-content/uploads/2026/11/Notice-No.40-BOG-SEC-GOV-2026-UNLICENSED-DIGITAL-CREDIT-SERVICES-PROVIDERS-1.pdf)** — Bank of Ghana, 2 November 2026
-
-On 2 November 2026 the Bank of Ghana issued a notice to licensed financial institutions about unlicensed digital credit providers. The notice names unlicensed digital loan apps. The Cyber Security Authority is involved.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bank of Ghana Notice No. BG/GOV/SEC/2026/45: Unlicensed Digital Credit Services Providers](https://www.bog.gov.gh/wp-content/uploads/2026/11/Notice-No.45-BOG-SEC-GOV-2026-Notice-PUBLICATION-OF-UNLICENSED-DIGITAL-CREDIT-SERVICE-PROVIDERS-ON-THE-BANKS-WEBSITE-SOCIAL-MEDIA-PLATFORMS-AND-OTHER-COMM-CHANNELS-1.pdf)** — Bank of Ghana, 17 November 2026
-
-On 17 November 2026 the Bank of Ghana named 19 more unlicensed mobile loan apps, among them Cedi Trust, SikaPadi and SoarCredit. The notice was issued with the Cyber Security Authority. It says the apps breach the September 2025 digital credit directive. It cautions banks and payment providers against processing their transactions.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Payment Systems Advisory Committee</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Opening Remarks by Governor Dr Johnson Pandit Asiama at the 11th Meeting of the Payment Systems Advisory Committee](https://www.bog.gov.gh/wp-content/uploads/2026/11/Opening-Remarks-by-Governor-Dr-Johnson-Pandit-Asiama-at-the-11th-Meeting-of-the-Payment-Systems-Advisory-Committee-PSAC-021126.pdf)** — Bank of Ghana, 2 November 2026
-
-Bank of Ghana Governor Johnson Pandit Asiama opened the reconstituted Payment Systems Advisory Committee on 2 November 2026. He named low GhQR adoption, no agent interoperability and growing bilateral arrangements as sources of fragmentation. He put GhIPSS volumes at about 530 million transactions worth over GH¢1.73 trillion in 2025.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Project DESFT digital trade credentials proof of concept</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Press Release – Bank of Ghana Announces Successful Completion of Cross-Border Trade Using Digital Credentials](https://www.bog.gov.gh/news/press-release-bank-of-ghana-announces-successful-completion-of-cross-border-trade-using-digital-credentials/)** — Bank of Ghana, 5 November 2026
-
-The Bank of Ghana said on 5 November 2026 that it and the Monetary Authority of Singapore had completed the first proof of concept under Project DESFT (Digital Economy Semi-Fungible Token). The bank says the pilot demonstrated digital credentials for international trade and cross-border payment. The one-paragraph release names no participants, scope or next phase.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Regulatory Framework for Systemically Important Payment Systems and Service Providers</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Designation of Systemically Important Payment Systems and Payment Service Providers in Ghana (Notice No. BG/GOV/SEC/2026/41)](https://www.bog.gov.gh/wp-content/uploads/2026/11/Notice-No.41-BOG-SEC-GOV-2026-Regulatory-Framework-for-Dedicated-Electronic-Money-Issuers.pdf)** — Bank of Ghana, 5 November 2026
-
-The Bank of Ghana issued Notice BG/GOV/SEC/2026/41 on 5 November 2026. It designates GIS as a systemically important payment system. It designates GhIPSS and MobileMoney Fintech as systemically important payment service providers. The designations are to be reviewed at least every two years.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ECOWAS regional payment system, backup site</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria, Ghana proposed as hosts for ECOWAS regional payment system](https://nairametrics.com/2026/11/18/nigeria-ghana-proposed-as-hosts-for-ecowas-regional-payment-system/)** — Nairametrics, 18 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-A consultant to the ECOWAS regional payment initiative has proposed that Nigeria host instant payments, the BCEAO real-time gross settlement and Ghana the backup. Central Bank of Liberia Governor Henry Saamoi described the proposal in Balaclava, Mauritius, on 18 November 2026 and backed it. The settlement currency and operating details have not been decided.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Open banking framework</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[BoG develops open banking framework to facilitate customer data sharing](https://gna.org.gh/2026/11/bog-develops-open-banking-framework-to-facilitate-customer-data-sharing/)** — Ghana News Agency, 18 November 2026
-
-Bank of Ghana Governor Johnson Pandit Asiama told the Invest Ghana Summit on 17 November 2026 that the Bank is advancing an open banking framework. It would let authorised providers share customer data with consent. A separate legal framework for fintechs and fintech innovation hubs is also being developed. The framework text had not been published by 18 November 2026.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[BoG directs banks to deploy smart fraud monitoring tools amid rising cyber-attacks](https://www.myjoyonline.com/bog-directs-banks-to-deploy-smart-fraud-monitoring-tools-amid-rising-cyber-attacks/)** — MyJoyOnline, 30 November 2026
-
-Summarised under [Cybersecurity](#cybersecurity).
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[BoG prepares Open Banking framework to give customers control over financial data](https://www.myjoyonline.com/bog-prepares-open-banking-framework-to-give-customers-control-over-financial-data/)** — MyJoyOnline, 30 November 2026
-
-Governor Asiama told the Governor's Day Bankers Dinner in Accra on 28 November 2026 that the Bank of Ghana is preparing an Open Banking framework. It would let customers share financial data across authorised institutions. He also cited virtual-asset rules under the Virtual Asset Service Providers Act, 2025 (Act 1154) and an Innovation Hub planned for 2027.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">E-money monthly transaction limits</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[MoMo announces revised wallet limits in compliance with Bank of Ghana’s financial stability agenda](https://techreviewafrica.com/news/8493/momo-announces-revised-wallet-limits-in-compliance-with-bank-of-ghana-s-financia)** — Tech Review Africa, 25 November 2026
-
-MobileMoney Fintech set new monthly limits from 24 November 2026: GHS 150,000 for Medium KYC customers and GHS 300,000 for Enhanced KYC. The change follows a review covering all of Ghana's dedicated e-money issuers. It is in line with the Bank of Ghana's financial stability agenda.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Check your new Telecel Cash limits: Subscribers, merchants and agents](https://www.graphic.com.gh/business/business-news/check-your-new-telecel-cash-limits-subscribers-merchants-and-agents.html)** — Graphic Online, 28 December 2026
-
-Telecel Cash in Ghana changed wallet limits from 24 November 2026 under a Bank of Ghana directive. Graphic Online reported the change in December. Medium and enhanced KYC subscribers now face monthly limits. Merchant and agent limits have also changed.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Ecobank Rapid Transfer corridor from Côte d'Ivoire into mobile money wallets</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ecobank, Mobile Money Fintech Ltd launch cross-border MoMo transfers between Ghana and Côte d’Ivoire](https://www.myjoyonline.com/ecobank-mobile-money-fintech-ltd-launch-cross-border-momo-transfers-between-ghana-and-cote-divoire/)** — MyJoyOnline, 25 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
-
-Ecobank Ghana and Mobile Money Fintech Limited launched a cross-border service on Ecobank Rapid Transfer. Senders in Cote d'Ivoire can pay straight into Ghanaian MoMo wallets. The Bank of Ghana approved it, and more corridors are planned.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Mobile money transaction value</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Turn GH¢4.99trn MoMo data into credit for informal sector – BoG](https://gna.org.gh/2026/11/turn-gh%c2%a24-99trn-momo-data-into-credit-for-informal-sector-bog-2/)** — Ghana News Agency, 25 November 2026
-
-Summarised under [Data Exchange](#data-exchange).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Temporary transaction limits after the November 2026 cyber attacks</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bank of Ghana Cuts Transaction Limits After Cyber Attacks Disrupt Banking Services](https://techafricanews.com/2026/11/30/bank-of-ghana-cuts-transaction-limits-cyber-attacks/)** — Tech Africa News, 30 November 2026
-
-The Bank of Ghana confirmed on 29 November 2026 that cyber attacks had hit financial institutions. It cut daily limits on mobile money wallets and bank accounts at once. It also set limits for mobile money agents and extended bank hours. It said nothing suggested deposits were compromised.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cyber attacks force Bank of Ghana to cap daily transfers](https://www.itweb.africa/article/cyber-attacks-force-bank-of-ghana-to-cap-daily-transfers/RgeVDvPR2DDMKJN3)** — ITWeb Africa, 30 November 2026
-
-ITWeb Africa reported on 30 November 2026 that disruptions began on 27 November and hit GCB, Fidelity, Stanbic, Access and First Atlantic banks. It cites 3,876 incidents recorded by the Cyber Security Authority from January to July 2026, about 47 per cent of them online fraud. The Bank of Ghana says nothing suggests deposits were compromised.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Investigate cyber attacks on financial institutions and submit report in 7 days - President Mahama directs](https://www.graphic.com.gh/news/general-news/investigate-cyber-attacks-on-financial-institutions-and-submit-report-in-7-days-president-mahama-directs.html)** — Graphic Online, 30 November 2026
-
-Summarised under [Cybersecurity](#cybersecurity).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2010,6 +1380,20 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">E-money monthly transaction limits</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Check your new Telecel Cash limits: Subscribers, merchants and agents](https://www.graphic.com.gh/business/business-news/check-your-new-telecel-cash-limits-subscribers-merchants-and-agents.html)** — Graphic Online, 28 December 2026
+
+Telecel Cash in Ghana changed wallet limits from 24 November 2026 under a Bank of Ghana directive. Graphic Online reported the change in December. Medium and enhanced KYC subscribers now face monthly limits. Merchant and agent limits have also changed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Ghana Deposit Protection (Amendment) Act 2026</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -2030,7 +1414,7 @@ Summarised under [Energy](#energy).
 
 **[Africa Has AfCFTA. Can a Small Business Complete the Sale?](https://www.ictworks.org/africa-has-afcfta-can-a-small-business-complete-the-sale/)** — ICTworks, 31 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Ghana-Nigeria transfers cost 12-14% in August 2025; no published price for what a small seller receives.
+An ICTworks opinion piece argues that a small seller still cannot learn what a cross-border payment will cost, despite continental digital trade rules. It uses a sale from Nigeria to Ghana as the test.
 
 </div>
 
@@ -2044,55 +1428,13 @@ Ghana-Nigeria transfers cost 12-14% in August 2025; no published price for what 
 
 **[Telecel Cash expands digital lifestyle offering with eGotickets on Telecel Play App](https://www.myjoyonline.com/telecel-cash-expands-digital-lifestyle-offering-with-egotickets-on-telecel-play-app/)** — MyJoyOnline, 31 December 2026
 
-eGotickets event tickets bought with Telecel Cash inside the Telecel Play app.
+Telecel Cash customers in Ghana can now buy event tickets from eGotickets inside the Telecel Play app.
 
 </div>
 
 </div>
 
 ### Registries
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National household registry</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gender Ministry swears in Data Review Committee to strengthen household registry](https://www.myjoyonline.com/gender-ministry-swears-in-data-review-committee-to-strengthen-household-registry/)** — MyJoyOnline, 3 November 2026
-
-Ghana's Ministry of Gender, Children and Social Protection swore in a Data Review Committee for the Ghana National Household Registry. The committee will review and validate the registry's analytical reports before they go to stakeholders and the public. The registry holds about three million enrolled households across all 16 regions.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Birth registration coverage</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Only 61% of Ghanaian children have birth certificates](https://3news.com/news/birth-certificates-ghana-children-unicef)** — 3News, 6 November 2026
-
-About 61% of Ghanaian children hold a birth certificate, UNICEF's representative Andy Brooks said on 4-5 November 2026, 3News reported. He partly blamed weak telecommunications and digital registration that remote communities find hard to use. The Births and Deaths Registry registered 588,972 births by the end of 2025. That is 73.4% of the expected total for the year.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Land Use Planning and Management Information System</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Beyond Flood Prevention: How Decentralisation & Spatial Planning Strengthen Local Governance in Ghana](https://www.giz.de/en/regions/africa/ghana/news/beyond-flood-prevention-how-decentralisation-spatial-planning-strengthen-local-governance-ghana)** — GIZ, 19 November 2026
-
-GIZ reported on 19 November 2026 on its PAIReD local-governance programme, which works with 60 district assemblies in Ghana. The planning authority has revised the national zoning guidelines and planning standards, with 1,589 participants in working sessions. The land-use information system LUPMIS is being rebuilt as a web platform; a prototype was shown in November 2025.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2117,64 +1459,6 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 </div>
 
 ### Sectoral management information systems
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Ghana Integrated Financial Management Information System (GIFMIS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Government to relaunch GIFMIS | Ghana News Agency](https://gna.org.gh/2026/11/government-to-relaunch-gifmis/)** — Ghana News Agency, 20 November 2026
-
-Ghana's finance minister is overseeing a relaunch of the Integrated Financial Management Information System (GIFMIS), first launched in 2009. Seth Terkper, the President's economic adviser, urged on 20 November 2026 that auditors join its quality assurance.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Health management information system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Health Minister directs integration of DHIMS and GHIMS to unify health data systems](https://www.myjoyonline.com/health-minister-directs-integration-of-dhims-and-ghims-to-unify-health-data-systems/)** — MyJoyOnline, 24 November 2026
-
-Ghana's Health Minister told Parliament on 24 November 2026 that he had ordered DHIMS and GHIMS merged into one health information system. The state now owns its health-information software and middleware, he said. An earlier dispute with the vendor remains under security investigation.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">E-Justice Plus electronic filing, authentication and service</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[The Supreme Court and the Court of Appeal go paperless on 2 January](https://3news.com/news/supreme-court-paperless-2027)** — 3News, 28 November 2026
-
-Ghana's Chief Justice said at the internal launch of the E-Justice Plus software on 26 November 2026 that filing, authentication and service at the Supreme Court and Court of Appeal will be paperless from 2 January 2027. A pilot began on 22 November. The High Court is to follow.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[16 changes, including bans and tariff hikes, taking effect in Ghana from January 2027](https://www.myjoyonline.com/16-changes-including-bans-and-tariff-hikes-taking-effect-in-ghana-from-january-2027/)** — MyJoyOnline, 30 December 2026
-
-Summarised under [Energy](#energy).
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ghana's top courts prepare to go paperless on 2 January](https://newsghana.com.gh/ghanas-top-courts-prepare-to-go-paperless-on-2-january/)** — NewsGhana, 30 December 2026
-
-84,858 High Court e-filings since 2019 against a 67,000 target; appeals courts go online 2 Jan 2027.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2242,6 +1526,28 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">E-Justice Plus electronic filing, authentication and service</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[16 changes, including bans and tariff hikes, taking effect in Ghana from January 2027](https://www.myjoyonline.com/16-changes-including-bans-and-tariff-hikes-taking-effect-in-ghana-from-january-2027/)** — MyJoyOnline, 30 December 2026
+
+Summarised under [Energy](#energy).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghana's top courts prepare to go paperless on 2 January](https://newsghana.com.gh/ghanas-top-courts-prepare-to-go-paperless-on-2-january/)** — NewsGhana, 30 December 2026
+
+Ghana's Supreme Court and Court of Appeal are due to start using an expanded electronic case management system on 2 January 2027. It covers filing, service of process and fee payment, not a move to online hearings.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">eJustice court case management system</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -2270,83 +1576,13 @@ Summarised under [Energy](#energy).
 
 **[More revenue, no new taxes: What Ghana achieved together in 2026](https://www.myjoyonline.com/more-revenue-no-new-taxes-what-ghana-achieved-together-in-2026/)** — MyJoyOnline, 30 December 2026
 
-GH¢185.5bn collected to October 2026; Publican AI customs tool, ITAS live, e-VAT on foreign platforms awaiting approval.
+The Ghana Revenue Authority partly credits its 2026 collections to an AI customs tool and a new tax administration system. It reported GH¢185.5 billion by the end of October, against a GH¢184.4 billion target.
 
 </div>
 
 </div>
 
 ### Other GovTech and e-Gov
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Ghana.gov services portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Contract Award: Design, Development, Operations and Maintenance of the eGovernment Digital Services Platform (GH-MOCDTI-535504-NC-RFB), Ghana Digital Acceleration Project P176126](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00478518)** — World Bank (procurement notice OP00478518, for the Ministry of Communication, Digital Technology and Innovations, Ghana), 1 November 2026
-
-A World Bank notice records that the contract for Ghana's eGovernment digital services platform was awarded on 21 October 2026. C-BRAINS A/S, with Omni Strategies, won at GHS 76,103,721.44. Tata was evaluated at GHS 96.1 million. The project is the Ghana Digital Acceleration Project.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Mandatory online health declaration for arriving travellers</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Travelling to Ghana? New mandatory health declaration rule takes effect next week](https://www.graphic.com.gh/news/general-news/travelling-to-ghana-new-mandatory-health-declaration-rule-takes-effect-next-week.html)** — Graphic Online, 7 November 2026
-
-Ghana will require every arriving traveller to file an online Mandatory Health Declaration Form from 12 November 2026, Graphic Online reported on 7 November. Travellers must complete it on the Ghana Health Service portal before embarking, for public-health surveillance. The announcement says nothing on how the data are kept, shared or protected.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Petroleum Commission digital permit application platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ghana Petroleum Commission introduces Digital Permit Platform to improve oil sector operations](https://www.myjoyonline.com/ghana-petroleum-commission-introduces-digital-permit-platform-to-improve-oil-sector-operations/)** — MyJoyOnline, 11 November 2026
-
-Ghana's Petroleum Commission introduced a Digital Permit Application Platform to replace paper permit applications in the upstream petroleum sector. Chief executive Emeafa Hardcastle announced it at the Commission's 2026 Local Content Conference in Takoradi (MyJoyOnline, 11 November 2026).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">IMANI public portal scorecard</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digitising the Till While Leaving the Rulebook in the Dark](https://imaniafrica.org/2026/11/digitising-the-till-while-leaving-the-rulebook-in-the-dark/)** — IMANI Africa, 12 November 2026
-
-The think tank IMANI Africa published an audit in November 2026 of 20 Ghanaian government and assembly portals. They were scored out of 12.0 on six digital public infrastructure pillars. The Food and Drugs Authority ranked highest at 11.5. The author argues that agencies have digitised fee collection while leaving laws and procedures poorly published.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Non-Tariff Barriers Reporting and Resolution Platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Trade Minister launches digital platform to tackle trade barriers in Ghana](https://www.myjoyonline.com/trade-minister-launches-digital-platform-to-tackle-trade-barriers-in-ghana/)** — MyJoyOnline, 26 November 2026
-
-Ghana's Trade Minister, Elizabeth Ofosu-Adjare, launched the National Non-Tariff Barriers Reporting and Resolution Platform. Traders can report barriers by web portal, WhatsApp, social media and USSD, and the platform uses AI to process complaints. She also inaugurated an NTB Resolution Committee and thanked TradeMark Africa, the African Development Bank and the European Union for support.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2392,7 +1628,7 @@ Ghana Immigration Service said in December 2026 that evisa.immigration.gov.gh is
 
 **[Foreign Affairs Ministry lists 55 achievements in 2026](https://www.myjoyonline.com/foreign-affairs-ministry-lists-55-achievements-in-2026/)** — MyJoyOnline, 31 December 2026
 
-Year-end list includes first e-Visa system, 30% lower passport fees and a project-tracking dashboard for the presidency.
+Ghana's Foreign Affairs Ministry has listed 55 achievements for 2026. They include a first e-Visa system and a live dashboard that tracks bilateral and multilateral projects.
 
 </div>
 
@@ -2474,7 +1710,7 @@ Ghana had 1.12 million international arrivals from January to September 2026, up
 
 **[GTA to introduce electronic licensing for selected tourism businesses in 2027](https://www.myjoyonline.com/gta-to-introduce-electronic-licensing-for-selected-tourism-businesses-in-2027/)** — MyJoyOnline, 31 December 2026
 
-Mandatory from 2027 for tour operators, travel agencies, car rentals, rated hotels, top restaurants, venues and cinemas.
+The Ghana Tourism Authority says selected tourism businesses will have to use electronic licensing from 2027. It will register them on the Ghana Tourism Information System.
 
 </div>
 
@@ -2516,7 +1752,7 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 
 **[NACOC to launch ‘NACOC Intelline’ platform to boost public participation in fight against drug trafficking](https://www.myjoyonline.com/nacoc-to-launch-nacoc-intelline-platform-to-boost-public-participation-in-fight-against-drug-trafficking/)** — MyJoyOnline, 30 December 2026
 
-Ghana's Narcotics Control Commission plans NACOC Intelline, a platform for public tips on drug trafficking.
+Ghana's Narcotics Control Commission plans to launch NACOC Intelline, a platform for the public to report suspected drug trafficking. Details of the launch and how it will work are still to be announced.
 
 </div>
 
@@ -2570,23 +1806,57 @@ Ghana will accept property rates for 2027 only through approved electronic platf
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">AI Hub Ghana</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI Hub Ghana faces test to turn talent into lasting business value](https://ghanaguardian.com/ai-hub-ghana-faces-test-to-turn-talent-into-lasting-business-value)** — Ghana Guardian, 1 December 2026
+
+AI Hub Ghana was launched in Accra on 24 November 2026 to connect Ghanaian AI developers with customers in Germany and Europe. A Ghanaian outlet says its success depends on paid work, clear intellectual property terms and a progress report after six months. The development agency GIZ outlined a two-phase plan.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UN AI health outcomes project</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Giving communities a voice in Ghana's digital health future](https://afro.who.int/countries/ghana/news/giving-communities-voice-ghanas-digital-health-future)** — WHO Regional Office for Africa, 4 December 2026
+
+The WHO Africa regional office reported on 4 December 2026 that Ghana's Cyber Security Authority, with WHO and UNDP support, has held community discussions in the Western Region in 2026. The topics were digital health literacy, digital rights and responsible AI use. The sessions are part of a project on using AI to improve health outcomes.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNDP and WHO assess Ghana’s digital health readiness for artificial intelligence integration](https://techreviewafrica.com/news/8982/undp-and-who-assess-ghana-s-digital-health-readiness-for-artificial-intelligence-integration)** — Tech Review Africa, 23 December 2026
+
+UNDP and the World Health Organization are testing how ready Ghana's health system is for AI. The review covers governance, data, infrastructure, staff and financing. A UN trust fund pays for it.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI Collaborative: Health (AIC:H)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Google and Gates-backed initiative puts $40M into AI for health in Africa](https://www.devex.com/news/google-and-gates-backed-initiative-puts-40m-into-ai-for-health-in-africa-114065)** — Devex, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a>
+
+Emerson Collective, Google.org, the Global Fund and the Gates Foundation launched AI Collaborative: Health, a USD 40 million fund. It pays for AI tools aimed at problems set by health workers and officials. The health ministries of Ghana and Malawi are partners.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Automated road-traffic enforcement</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ghana : la police déploie des caméras connectées pour automatiser le contrôle routier](https://www.wearetech.africa/fr/fils/actualites/tech/ghana-la-police-deploie-des-cameras-connectees-pour-automatiser-le-controle-routier)** — wearetech.africa, 2 November 2026
-
-Ghana Police's TraffiTech-GH camera enforcement system went live on 1 November 2026, starting with speeding on crash-prone routes. The Motor Traffic and Transport Department reviews offences captured by fixed, vehicle-mounted and laser devices and notifies drivers by SMS. Drivers have 14 days to pay by mobile money or card, or to contest the fine.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Traffitech records 13,699 offences, GH¢4m fines in first week – Interior Minister](https://www.myjoyonline.com/traffitech-records-13699-offences-gh%c2%a24m-fines-in-first-week-interior-minister/)** — MyJoyOnline, 26 November 2026
-
-Ghana's interior minister said the TraffiTech-GH system recorded 13,699 offences in its first week, with fines of nearly GH¢4 million. He reported fewer road crashes. The system enforces speed limits only at present.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -2633,70 +1903,6 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 **[16 changes, including bans and tariff hikes, taking effect in Ghana from January 2027](https://www.myjoyonline.com/16-changes-including-bans-and-tariff-hikes-taking-effect-in-ghana-from-january-2027/)** — MyJoyOnline, 30 December 2026
 
 Summarised under [Energy](#energy).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">FEF-AI4SD project (French Embassy, KNUST, Ghana Atomic Energy Commission)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[FEF-AI4SD Project Closes After Two Years of Transformative Impact](https://rail.knust.edu.gh/fef-ai4sd-project-closes-after-two-years-of-transformative-impact/)** — Responsible Artificial Intelligence Lab, KNUST, 17 November 2026
-
-KNUST's Responsible AI Lab reported in November 2026 that a two-year AI project backed by France had ended. It produced assistive technologies for people with disabilities, as well as tools for crop disease detection and electricity demand forecasting.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AI Hub Ghana</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AI Hub Ghana faces test to turn talent into lasting business value](https://ghanaguardian.com/ai-hub-ghana-faces-test-to-turn-talent-into-lasting-business-value)** — Ghana Guardian, 1 December 2026
-
-AI Hub Ghana was launched in Accra on 24 November 2026 to connect Ghanaian AI developers with customers in Germany and Europe. A Ghanaian outlet says its success depends on paid work, clear intellectual property terms and a progress report after six months. The development agency GIZ outlined a two-phase plan.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">UN AI health outcomes project</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Giving communities a voice in Ghana's digital health future](https://afro.who.int/countries/ghana/news/giving-communities-voice-ghanas-digital-health-future)** — WHO Regional Office for Africa, 4 December 2026
-
-The WHO Africa regional office reported on 4 December 2026 that Ghana's Cyber Security Authority, with WHO and UNDP support, has held community discussions in the Western Region in 2026. The topics were digital health literacy, digital rights and responsible AI use. The sessions are part of a project on using AI to improve health outcomes.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[UNDP and WHO assess Ghana’s digital health readiness for artificial intelligence integration](https://techreviewafrica.com/news/8982/undp-and-who-assess-ghana-s-digital-health-readiness-for-artificial-intelligence-integration)** — Tech Review Africa, 23 December 2026
-
-UNDP and the World Health Organization are testing how ready Ghana's health system is for AI. The review covers governance, data, infrastructure, staff and financing. A UN trust fund pays for it.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AI Collaborative: Health (AIC:H)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Google and Gates-backed initiative puts $40M into AI for health in Africa](https://www.devex.com/news/google-and-gates-backed-initiative-puts-40m-into-ai-for-health-in-africa-114065)** — Devex, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a>
-
-Emerson Collective, Google.org, the Global Fund and the Gates Foundation launched AI Collaborative: Health, a USD 40 million fund. It pays for AI tools aimed at problems set by health workers and officials. The health ministries of Ghana and Malawi are partners.
 
 </div>
 
@@ -2798,20 +2004,6 @@ Ghana's government is considering artificial intelligence to locate gold deposit
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Kosmos Innovation Center AgriTech Challenge</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ghana Awards $100,000 to Ten Agritech Startups to Expand Agricultural Businesses](https://www.businesstechafrica.co.za/article/ghana-awards-100-000-to-ten-agritech-startups-to-expand-agricultural-businesses)** — Business Tech Africa, 9 November 2026
-
-The Kosmos Innovation Center and the Mastercard Foundation awarded a combined US$100,000 in seed funding to ten Ghanaian agribusinesses in the 2026 AgriTech Challenge Pro. The winners were chosen from 15 finalists at a pitching event on 29 October 2026. They now enter the centre's incubation programme.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Ladder personal finance platform</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2872,7 +2064,7 @@ A memorial ICT centre funded by the Ampofo-Ankrah family and partners opened at 
 
 **[AI, robotics and languages: IFEST urges teacher preparation ahead of curriculum rollout](https://www.myjoyonline.com/ai-robotics-and-languages-ifest-urges-teacher-preparation-ahead-of-curriculum-rollout/)** — MyJoyOnline, 30 December 2026
 
-IFEST: proposed primary curriculum adds AI literacy and coding, but teachers and materials are not ready.
+A revised Ghanaian curriculum for kindergarten to Primary 6, adding AI literacy, computational thinking and coding, awaits approval. The think tank IFEST warned that teachers and materials are not ready.
 
 </div>
 
@@ -2887,70 +2079,6 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 </div>
 
 ### Training and skills
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Google DeepMind and Fab AI teacher tools partnership</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Empowering Educators and Learners in Sub-Saharan Africa](https://blog.google/intl/en-africa/company-news/outreach-and-initiatives/empowering-educators-and-learners-in-sub-saharan-africa-2026/)** — Google, 4 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
-
-Google DeepMind and Fab AI will build open Gemma-based AI tools for teachers in Kenya, Ghana and South Africa, Google announced. Google.org and the Gates Foundation fund the work, which first targets up to 500 teachers and 15,000 students. Google also opened its AI Educator Series in South Africa with SACE.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Google and Gates bet $6M on offline AI for African classrooms](https://www.devex.com/news/google-and-gates-bet-6m-on-offline-ai-for-african-classrooms-114082)** — Devex, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
-
-Google.org and the Gates Foundation are putting nearly US$6 million into offline AI for teachers, Devex reported on 16 December 2026. Fab AI will test apps in Ghana, Kenya and South Africa. The first aim is to reach up to 500 teachers.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ICC-TikTok Digital Commerce Labs</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ghana launches ICC-TikTok Digital Commerce Labs to equip young entrepreneurs with digital skills](https://techreviewafrica.com/news/8363/ghana-launches-icc-tiktok-digital-commerce-labs-to-equip-young-entrepreneurs-with-digital)** — Tech Review Africa, 17 November 2026
-
-The ICC-TikTok Digital Commerce Labs were launched in Ghana, reported on 17 November 2026, to train young entrepreneurs and small businesses. Topics include digital marketing, social commerce, digital payments and financial literacy. Deputy minister Mohammed Adams Sukparu asked partners for an impact-measurement framework. No participant numbers or funding were stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Ghana Remote Online Work (GROW) initiative</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Generation Ghana targets 50,000 jobs for young people in five years](https://www.myjoyonline.com/generation-ghana-targets-50000-jobs-for-young-people-in-five-years/)** — MyJoyOnline, 18 November 2026
-
-Generation Ghana said on 18 November 2026 that it aims to place 50,000 young people in jobs within five years. Its GROW digital-skills programme, run with the Mastercard Foundation, has supported over 2,500 people in three years. It reports 70% placed within 90 days of graduating.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Google and Elba Hope Foundation AI initiative for creators</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Google and Elba Hope Foundation Launch $1 Million AI Initiative for African Creators](https://www.techinafrica.com/google-and-elba-hope-foundation-launch-1-million-ai-initiative-for-african-creators/)** — Tech In Africa, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a>
-
-Google and the Elba Hope Foundation launched a USD 1 million initiative, Tech In Africa reported on 27 November 2026. About 1,000 creative professionals get access to the Gemini assistant and other AI tools. They are in Nigeria, Ghana, Kenya, South Africa and Sierra Leone. It was announced at Google's Africa Cloud Summit in Johannesburg, on a date not stated.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -3025,6 +2153,20 @@ KOICA's procurement plan of 15 December 2026 lists a KRW 2.76 billion app-develo
 **[가나 디지털 기초교육 역량강화 프로그램 STEM 학습을 위한 앱 개발 용역(PC) 제안요청서](https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316373&fileType=BFDTL&fileSeq=2)** — Korea International Cooperation Agency (KOICA), 16 December 2026
 
 A KOICA request for proposals invites bids to develop a learning app. The app is for mathematics and science in the first year of Ghana's junior high school. The ceiling is US$2 million. The contract runs 12 months. The app is to carry 500 game activities.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Google DeepMind and Fab AI teacher tools partnership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Google and Gates bet $6M on offline AI for African classrooms](https://www.devex.com/news/google-and-gates-bet-6m-on-offline-ai-for-african-classrooms-114082)** — Devex, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+Google.org and the Gates Foundation are putting nearly US$6 million into offline AI for teachers, Devex reported on 16 December 2026. Fab AI will test apps in Ghana, Kenya and South Africa. The first aim is to reach up to 500 teachers.
 
 </div>
 
@@ -3119,48 +2261,6 @@ A UN-backed consultation in Abuja on 17 December 2026 opened a three-month mappi
 </nav>
 
 ### Access to services
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Second National Financial Inclusion and Development Strategy 2027-2031</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Financial inclusion expands, but economic well-being remains low at 22%](https://www.citinewsroom.com/2026/11/financial-inclusion-expands-but-economic-well-being-remains-low-at-22/)** — Citi Newsroom, 6 November 2026
-
-Ghana's Ministry of Finance inaugurated a National Technical Working Committee on 5 November 2026. It will draft the second National Financial Inclusion and Development Strategy for 2027 to 2031. Launch is targeted for the first half of 2027, and a Financial Inclusion Council is proposed. The deputy minister cited account ownership above 80% (Global Findex 2025). He also cited 22% of adults financially healthy (FinScope 2021).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Adult account ownership</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Eight in 10 Ghanaian adults have an account, but only 22% are financially healthy](https://3news.com/economy/ghana-financial-health-inclusion-strategy)** — 3News, 7 November 2026
-
-Ghana's Ministry of Finance opened work on a 2027–2031 financial inclusion strategy on 5 November 2026, 3News reported. Deputy Finance Minister Thomas Nyarko Ampem cited 81% account ownership in 2024, from the Global Findex. The 2021 FinScope survey found 22% of adults financially healthy. The ministry expects to launch the strategy in the first half of 2027.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">TAHMO flood early-warning alerts, Kumasi</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[More than 7,600 Kumasi residents receive flood alerts under TAHMO project | Ghana News Agency](https://gna.org.gh/2026/11/more-than-7600-kumasi-residents-receive-flood-alerts-under-tahmo-project/)** — Ghana News Agency, 23 November 2026
-
-A flood early-warning project led by the Trans-African Hydro-Meteorological Observatory (TAHMO) has enrolled over 7,600 Kumasi residents. Farmerline Ghana sends the alerts by voice message, WhatsApp and interactive voice response. About 5,893 people received messages in 2026, the Ghana News Agency reported on 23 November 2026.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -3292,39 +2392,9 @@ Four community Wi-Fi poles have been installed in Kpembe, in Ghana's Savannah Re
 <a href="#national-statistics">National statistics</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#open-data">Open data</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#geospatial-data">Geospatial data</a>
 </nav>
 
 ### National statistics
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Administrative data-sharing agreements with ministries and agencies</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Data Forum urges government to expedite Statistics Bill and National Statistics Fund](https://www.graphic.com.gh/business/business-news/data-forum-urges-government-to-expedite-statistics-bill-and-national-statistics-fund.html)** — Graphic Online, 20 November 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Strategy for the Development of Statistics III</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Data Forum urges government to expedite Statistics Bill and National Statistics Fund](https://www.graphic.com.gh/business/business-news/data-forum-urges-government-to-expedite-statistics-bill-and-national-statistics-fund.html)** — Graphic Online, 20 November 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -3434,73 +2504,11 @@ Ghana's Environmental Protection Authority launched a national air quality data 
 
 </div>
 
-### Geospatial data
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Meteorological agency Common Alerting Protocol warnings</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Weather Warning: Thunderstorms approaching the coastal and middle sectors](https://www.meteo.gov.gh/alerts/weather-warning-thunderstorms-approaching-the-coastal-and-middle-sectors/)** — Ghana Meteorological Agency, 3 November 2026
-
-Ghana's Meteorological Agency issued a moderate thunderstorm warning on 3 November 2026. It covered Greater Accra, Volta, Central, Eastern, Western and Ashanti. The alert followed the Common Alerting Protocol format.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Meteorological agency central forecasting office</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[GMet commissions modern operational block to improve weather forecasting, alerting](https://gna.org.gh/2026/11/gmet-commissions-modern-operational-block-to-improve-weather-forecasting-alerting/)** — Ghana News Agency, 26 November 2026
-
-The Ghana Meteorological Agency commissioned a refurbished and expanded operational building in Accra on 26 November 2026. Work on it began in the 1980s and stayed unfinished for more than four decades. It houses the forecasting units and a central forecasting office with satellite receiving stations, and has space for the Ghana Hydrological Authority and NADMO.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Weather radar network</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[GMet commissions modern operational block to improve weather forecasting, alerting](https://gna.org.gh/2026/11/gmet-commissions-modern-operational-block-to-improve-weather-forecasting-alerting/)** — Ghana News Agency, 26 November 2026
-
-Summarised under [Geospatial data](#geospatial-data).
-
-</div>
-
-</div>
-
 ## Geopolitics
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
-<a href="#us-hyperscaler-activities">US / hyperscaler activities</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-sovereignty">Digital sovereignty</a>
 </nav>
-
-### US / hyperscaler activities
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">USTDA-funded Vanu base-station feasibility study</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[U.S. Challenges China's Dominance in African Telecom Markets](https://insidetowers.com/u-s-challenges-chinas-dominance-in-african-telecom-markets/)** — Inside Towers, 19 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
-
-The US is backing rivals to Huawei and ZTE in African telecoms, Inside Towers reported on 19 November 2026, citing African Business. In May 2026 the US Trade and Development Agency began funding a feasibility study. It covers about 1,500 Vanu base stations for Benin, Côte d'Ivoire, Ghana and Nigeria. The article also cites a USD 100 million US loan to Africell in September.
-
-</div>
-
-</div>
 
 ### Digital sovereignty
 

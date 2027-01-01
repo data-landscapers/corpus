@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: COD
 ledger_rows: 64
 not_held: 4
-record: 9f343840e784
+record: 4cdccb4c09cd
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -232,7 +232,7 @@ A Public Citizen review examines the data sharing agreements 17 countries signed
 
 **[RDC : quatre ans et six mois de prison requis contre Denise Dusauchoy, sa défense dénonce l’absence de preuves](https://actualite.cd/2026/12/30/rdc-quatre-ans-et-six-mois-de-prison-requis-contre-denise-dusauchoy-sa-defense-denonce)** — ACTUALITE.CD, 30 December 2026
 
-Prosecutors seek four and a half years, including for online false news; defence says no proof.
+Prosecutors in the Democratic Republic of Congo asked for four and a half years in prison for Denise Mukendi, known as Dusauchoy. The charges include spreading false information online, and the Kinshasa court has yet to rule.
 
 </div>
 
@@ -264,7 +264,7 @@ DR Congo's telecoms ministry rejected allegations against Minister José Mpanda 
 
 **[RDC : RSF dénonce le durcissement des restrictions du CSAC sur la couverture de la guerre dans l’Est](https://actualite.cd/2026/12/31/rdc-rsf-denonce-le-durcissement-des-restrictions-du-csac-sur-la-couverture-de-la-guerre)** — ACTUALITE.CD, 31 December 2026
 
-Regulator listed about a hundred social media accounts and says some 2,000 were reported to platforms.
+Reporters Without Borders criticised the DRC media regulator, CSAC. It says CSAC is tightening limits on coverage of the war in the east. It cites a December list of about a hundred social media accounts. It also cites reports of some 2,000 to platforms.
 
 </div>
 
@@ -474,7 +474,7 @@ DR Congo's digital economy minister visited staff training at Huawei's centre on
 
 **[La SCPT annonce une perturbation de ses services d’hébergement Internet](https://mwinmedias.com/scpt-annonce-perturbation-services-hebergement-internet/)** — Mwin Médias, 30 December 2026
 
-Hosting services disrupted from about 11 a.m.; cause and customers affected not disclosed.
+SCPT, the DRC's state operator, reported a fault in its internet hosting services on 30 December. It expected to restore them in about 36 hours, and gave no cause or count of affected customers.
 
 </div>
 
@@ -970,7 +970,7 @@ Kinshasa's provincial government is introducing electronic payment of city taxes
 
 **[DR Congo's disease modelers already had an Ebola spread forecast. An early test suggests Google's AI may add a little.](https://aiforkind.org/stories/google-earth-ai-outbreak-resilience/)** — AI for Kind, 29 December 2026
 
-INRB-led Ebola spread model caught about 73% of newly hit zones; Google's test tool 15 of 18, unconfirmed.
+A team led by DR Congo's national health institutes built its own Ebola spread forecast. It used anonymised mobile-phone movement data. An experimental Google AI tool scored slightly higher in a small test. There were too few events to be sure it is better.
 
 </div>
 
@@ -1220,7 +1220,7 @@ Congress has passed an export bill that would require firms from eight African c
 
 **[What's in the chip bill that Trump says he won't sign?](https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/)** — CBS News, 30 December 2026
 
-Trump's 27 December post lets the bill become law unsigned on 1 January; penalties $1.2m, 10-year limit.
+A US bill barring licences for advanced AI processors to China and other countries of concern is set to become law without President Trump's signature. Both chambers of Congress passed it unanimously.
 
 </div>
 

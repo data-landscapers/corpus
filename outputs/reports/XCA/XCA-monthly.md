@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: XCA
 ledger_rows: 18
 not_held: 0
-record: 48ec70ff29c5
+record: fb988890476d
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -310,7 +310,7 @@ A regulation from the Central African banking commission makes 23 basic services
 
 **[Communiqué de presse : Incident de cybersécurité affectant la plateforme mobile GIMACPAY](https://gimac-afr.com/2026/12/31/communique-urgent/)** — GIMAC, 30 December 2026
 
-Funds diverted from participating institutions on 24 December; service returning from 31 December.
+GIMAC said a malicious cyber incident on its GIMACPAY mobile platform on 24 December 2026 diverted funds from several participating institutions. It said service would return progressively from 31 December.
 
 </div>
 
@@ -318,7 +318,7 @@ Funds diverted from participating institutions on 24 December; service returning
 
 **[CEMAC : GimacPay redémarre après un incident de cybersécurité](https://ecomatin.net/cemac-gimacpay-redemarre-apres-un-incident-de-cybersecurite)** — EcoMatin, 31 December 2026
 
-Restart after six days; no sum or victim count given; Cameroon-Gabon is 56% of cross-border volume.
+GimacPay, Central Africa's interoperable payment platform, was due to resume gradually from 31 December after a six-day suspension. A cybersecurity incident had caused losses at several member institutions; no amount has been given.
 
 </div>
 

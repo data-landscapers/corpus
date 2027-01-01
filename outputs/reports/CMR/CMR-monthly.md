@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: CMR
 ledger_rows: 59
 not_held: 4
-record: 2ece51a648eb
+record: b419c40de702
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -1134,7 +1134,7 @@ Smobilpay reported instability in Orange Money cash-in services in Cameroon on 2
 
 **[Perfomance degradataion affecting MTN Momo Disbursement services](https://smobilpay.statuspage.io/incidents/68q8p3my7krf)** — Smobilpay (status page), 31 December 2026
 
-Aggregator reports MTN MoMo disbursement instability on 31 December 2026, resolved same morning.
+Smobilpay reported instability in its MTN MoMo disbursement services in Cameroon on 31 December. The incident was resolved the same morning.
 
 </div>
 

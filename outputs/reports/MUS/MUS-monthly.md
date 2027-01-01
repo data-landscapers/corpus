@@ -1,14 +1,14 @@
 ---
-title: Mauritius — News, Nov – Dec 2026
-compiled: 2026-12-31
-period: 2026-11-01 to 2026-12-31
+title: Mauritius — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: MUS
-ledger_rows: 82
+ledger_rows: 67
 not_held: 6
-record: f4cb49199114
+record: cc02afdcf47a
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -106,49 +106,13 @@ Mauritius's public service ministry launched an electronic scheme of service sys
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Cybersecurity, cybercrime and ICT Act amendments</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Campagne nationale : Pas de censure des réseaux sociaux, jure l’État, qui revoit la loi](https://lexpress.mu/node/564465)** — L'Express (Maurice), 7 November 2026
-
-Mauritius's ICT ministry and regulator ICTA launched a three-month campaign on social-media use on 6 November 2026, L'Express reported. Amendments to the Cybersecurity and Cybercrime Act 2021 have gone to the State Law Office, the ministry said. New regulations are being prepared under the ICT Act. CERT-MU recorded 5,754 incident reports between 1 January and 5 November 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Framework agreement with Meta on online safety</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Campagne nationale : Pas de censure des réseaux sociaux, jure l’État, qui revoit la loi](https://lexpress.mu/node/564465)** — L'Express (Maurice), 7 November 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
 **[U.S.-Africa Business Summit 2026 : Mauritius advances digital cooperation and AI Sovereignty](https://gis.govmu.org/gis/?page_id=4042&id=3259)** — Government Information Service (Mauritius), 8 December 2026
 
 Mauritius signed an agreement with Google on 8 December 2026 covering 5,000 free career certificates and AI training for public officers. The government also announced online safety work with Meta. It presented a non-binding joint statement on data and AI sovereignty.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AI Act</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mauritius launches National AI Learning Portal to strengthen AI skills across the population](https://mitci.govmu.org/mitci/mauritius-launches-national-ai-learning-portal-to-strengthen-ai-skills-across-the-population/)** — Ministry of Information Technology, Communication and Innovation, 30 November 2026
-
-Mauritius's information technology ministry launched the AI4AI national learning portal on 30 November 2026. It gathers existing learning platforms in one place and offers courses in Creole. Infosys supplies the platform. The ministry also announced an AI Act.
 
 </div>
 
@@ -304,14 +268,6 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 <div class="bulletin-item" markdown="1">
 
-**[Cloud Innovation Statement on AFRINIC Member Rights](https://cloudinnovation.org/newsroom/afrinic-must-respect-members-rights/)** — Cloud Innovation, 1 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Cloud Innovation rejected AFRINIC's demand, made through the receiver's notice of 29 October 2026, to remove it from the company register. It cites a Mauritius Supreme Court order of 11 June 2025 directing AFRINIC to record it as a member. It asks that every resource member be entered in the register with the rights company law gives members.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[AFRINIC issues deepen as Cloud Innovation sues directors, seeks $5m damages over appointments](https://www.itrealms.com.ng/2026/12/afrinic-issues-deepen-as-cloud.html)** — ITREALMS, 6 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Cloud Innovation has filed a new suit in the Supreme Court of Mauritius, listed on 27 November 2026, challenging the appointment of AFRINIC directors. It claims US$5 million from eight defendants. The claim has not been decided.
@@ -394,7 +350,7 @@ Cloud Innovation says it has sued over AFRINIC's appointment of a chief executiv
 
 **[Africa's internet registry is due a new chief executive on 1 January, with a court appeal pending](https://www.panafricanewsmedia.com/news/africa-s-internet-registry-is-due-a-new-chief-executive-on-1-january-w-459d07/)** — Pan African News Media, 31 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Silber due 1 January 2027; Number Resource Society says appointment unlawful while appeal is pending.
+AFRINIC says Mike Silber becomes chief executive on 1 January 2027 while Cloud Innovation's appeal over the board election and receiver's discharge is pending. The Number Resource Society says the appointment is not lawful.
 
 </div>
 
@@ -440,20 +396,6 @@ The OECD Global Forum's list, updated on 15 December 2026, gives South Africa an
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Cassava and Mauritius Telecom AI memorandum</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cassava Technologies and Mauritius Telecom Partner to Expand AI Services Across Africa](https://techafricanews.com/2026/11/18/cassava-and-mauritius-telecom-partner-to-expand-ai-services-across-africa/)** — Tech Africa News, 18 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
-
-Cassava Technologies and Mauritius Telecom signed a memorandum of understanding at Africa Tech Festival in Cape Town. Mauritius Telecom is to explore using Cassava's Cape Town AI Factory and CAIMEx models as on-demand compute. They will also assess its myt Learn AI tutor for South African schools; no sum was disclosed.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Transport cooperation protocol with Russia</p>
 
 <div class="bulletin-item" markdown="1">
@@ -479,34 +421,6 @@ Mauritius and Russia have signed a transport cooperation protocol that provides 
 </nav>
 
 ### Connectivity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ICTA committee on mobile mast deployment</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Couverture mobile : l’ICTA met en place un comité pour accélérer l’installation des antennes-relais](https://defimedia.info/couverture-mobile-licta-met-en-place-un-comite-pour-accelerer-linstallation-des-antennes-relais)** — Defimedia, 25 November 2026
-
-Mauritius's ICTA set up a multi-stakeholder committee to speed up mobile mast installation, in a communiqué of 24 November 2026. Its first priorities are revising the PPG7 planning guidance for telecom infrastructure and new sites at Salazie and Pont-Bon-Dieu. Mauritius Telecom, Emtel and MTML are among its members.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Households on the incumbent's residential fibre packages</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mauritius Telecom Upgrades Fibre Internet Speeds for 300,000 Households](https://techafricanews.com/2026/11/26/mauritius-telecom-upgrades-fibre-internet-speeds-for-300000-households/)** — Tech Africa News, 26 November 2026
-
-Mauritius Telecom announced on 25 November 2026 that it had raised speeds on its residential fibre packages at no extra charge, reaching nearly 300,000 households. Some packages are two to three times faster. Customers on higher-speed packages also receive faster uploads and larger data allowances. The upgrades took effect on 25 November.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -582,14 +496,6 @@ Summarised under [Connectivity](#connectivity).
 
 <div class="bulletin-item" markdown="1">
 
-**[Veemal Gungadin, CEO de Mauritius Telecom : « L’IA, nouveau moteur de croissance pour MT »](https://www.lemauricien.com/le-mauricien/veemal-gungadin-ceo-de-mauritius-telecom-lia-nouveau-moteur-de-croissance-pour-mt/723262/)** — Le Mauricien, 15 November 2026
-
-Mauritius Telecom's chief executive Veemal Gungadin said the operator is committing over Rs 1 billion to AI computing. This includes NVIDIA H200 and B300 platforms. The My.TLearn AI tutor is planned for a first large rollout in 2027, from Grade 9. 5G covers about 93% of the population.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[U.S.-Africa Business Summit 2026: Questions à… Veemal Gungadin: «Renforcer la résilience de notre connectivité et le positionnement de Maurice entre les continents»](https://lexpress.mu/node/565446)** — L'Express (Maurice), 4 December 2026
 
 Mauritius Telecom's chief executive, Veemal Gungadin, told L'Express on 4 December 2026 of a Rs 20 billion, three-year investment programme. It covers submarine cables, fibre, 5G-Advanced, AI compute, sovereign cloud and start-ups. New submarine-cable investment is a priority for 2027.
@@ -632,42 +538,6 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Cybercrime memorandum with India's Ministry of Home Affairs</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Highlights of Cabinet Meeting - Friday 06 November 2026](https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting%20Friday%2006%20November%202026.pdf)** — Prime Minister's Office, Mauritius, 6 November 2026
-
-Mauritius's Cabinet agreed on 6 November 2026 that the ICT ministry will sign a cybercrime memorandum with India's Ministry of Home Affairs. It covers removal of unlawful content, legal cooperation, operational support and threats to critical information infrastructure. Cabinet also approved an Indian memorandum on a cell-broadcast disaster early-warning system, to be deployed by C-DOT.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cybercrime reports against investigator numbers</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Campagne nationale : Pas de censure des réseaux sociaux, jure l’État, qui revoit la loi](https://lexpress.mu/node/564465)** — L'Express (Maurice), 7 November 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Avinash Ramtohul, ministre des TIC : « Nous ne pouvons pas combattre les crimes de demain avec les outils d’hier »](https://www.lemauricien.com/le-mauricien/avinash-ramtohul-ministre-des-tic-nous-ne-pouvons-pas-combattre-les-crimes-de-demain-avec-les-outils-dhier/725341/)** — Le Mauricien, 10 December 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Cyber@86999 cybercrime reporting unit</p>
 
 <div class="bulletin-item" markdown="1">
@@ -691,6 +561,20 @@ Mauritius launched Cyber@86999 on 10 December 2026 for reporting cybercrime and 
 **[Cybercriminalité : une nouvelle plateforme pour signaler les incidents et aider les victimes](https://defimedia.info/cybercriminalite-une-nouvelle-plateforme-pour-signaler-les-incidents-et-aider-les-victimes)** — Defimedia, 10 December 2026
 
 Mauritius launched Cyber@86999, a cybercrime reporting platform and hotline that replaces MAUCORS+, on 10 December 2026. The ICT ministry counts 6,254 cybercrime complaints so far in 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cybercrime reports against investigator numbers</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Avinash Ramtohul, ministre des TIC : « Nous ne pouvons pas combattre les crimes de demain avec les outils d’hier »](https://www.lemauricien.com/le-mauricien/avinash-ramtohul-ministre-des-tic-nous-ne-pouvons-pas-combattre-les-crimes-de-demain-avec-les-outils-dhier/725341/)** — Le Mauricien, 10 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -762,7 +646,7 @@ CIM Financial Services in Mauritius disclosed in December 2026 that client data 
 
 **[Cim Finance: Cybersecurity Incident, frequently asked questions](https://www.cimfinance.mu/en/news/item/cybersecurity-incident/)** — Cim Finance, 29 December 2026
 
-Cim Finance says client names, ID and passport numbers were extracted from a provider system on 21-22 December.
+Cim Finance says client data held by a service provider was taken without authorisation. This happened on 21 and 22 December. The data include names, identity numbers and phone numbers. No bank passwords or PINs were involved.
 
 </div>
 
@@ -803,20 +687,6 @@ Mauritius's Financial Services Commission told licensees on 24 December 2026 to 
 </nav>
 
 ### Data Exchange
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Education system data infrastructure</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Analysis, Design, Implementation and Commissioning of a Higher Education Data Lake: Addendum No 2](https://publicprocurement.govmu.org/publicprocurement/wp-content/uploads/2026/11/Addendum_No_2__Data_Lake_19_11_2026.pdf)** — Higher Education Commission, Mauritius, 19 November 2026
-
-The Higher Education Commission of Mauritius issued Addendum No 2 on 19 November 2026 to its data lake tender, answering 120 bidder queries. Hosting outside Mauritius needs the Commission's prior written approval and compliance with section 36 of the Data Protection Act 2017. The Commission provides no inventory of its systems, so bidders price from stated planning assumptions.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -940,78 +810,6 @@ A confidential Mauritian audit report found that the e-Health system permits una
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Ki Pri price-checking app</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Highlights of Cabinet Meeting - Friday 06 November 2026](https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting%20Friday%2006%20November%202026.pdf)** — Prime Minister's Office, Mauritius, 6 November 2026
-
-Summarised under [Cybersecurity](#cybersecurity).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Bus fleet management system (GPS tracking)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Transport : Osman Mahomed mise sur la modernisation et la sécurité routière](https://lexpress.mu/node/564547)** — L'Express (Maurice), 9 November 2026
-
-Mauritius awarded the overhaul of the National Land Transport Authority's IT system to State Informatics Ltd. The land transport minister's second annual report says so (reported 9 November 2026). GPS tracking of about 2,000 buses was delayed by an Independent Review Panel challenge and re-evaluation. Bids for a cashless e-ticketing consultancy were still under evaluation.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Osman Mahomed : Des réformes engagées, du chemin à parcourir aussi](https://lexpress.mu/s/osman-mahomed-des-reformes-engagees-du-chemin-a-parcourir-aussi-565884)** — L'Express (Maurice), 16 December 2026
-
-Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Land Transport Authority IT system overhaul</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Transport : Osman Mahomed mise sur la modernisation et la sécurité routière](https://lexpress.mu/node/564547)** — L'Express (Maurice), 9 November 2026
-
-Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic Document Management System (e-DMS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Fonction publique : Raj Pentiah fixe au 30 novembre la date butoir pour numériser les documents de son ministère](https://www.topfm.mu/actualites/fonction-publique-raj-pentiah-fixe-au-30-novembre-la-date-butoir-pour-numeriser-les-documents-de-son)** — Top FM Mauritius, 29 November 2026
-
-Mauritius's public service minister, Raj Pentiah, said on 29 November 2026 that his ministry must finish digitising its documents by 30 November. He spoke at the Public Service Kermesse in Vacoas. He presented an e-filing system and a Grievance Desk open 24 hours a day. He said e-filing would extend to all ministries, with a shared database.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Bilan des ministères | Raj Pentiah : Des outils lancés, des réformes encore attendues](https://lexpress.mu/s/raj-pentiah-des-outils-lances-des-reformes-encore-attendues-566244)** — L’Express, 28 December 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Traffic Branch E-Appointment portal for driving-licence procedures</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1076,6 +874,20 @@ Mauritius began testing cell broadcast disaster alerts to mobile phones on 11 De
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Bus fleet management system (GPS tracking)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Osman Mahomed : Des réformes engagées, du chemin à parcourir aussi](https://lexpress.mu/s/osman-mahomed-des-reformes-engagees-du-chemin-a-parcourir-aussi-565884)** — L'Express (Maurice), 16 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Online motor vehicle licence and road tax system</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -1091,6 +903,20 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 **[Minister Mahomed announces major changes to NLTA services](https://govmu.org/EN/newsgov/SitePages/Minister-Mahomed-announces-major-changes-to-NLTA-services.aspx)** — Government Information Service (Mauritius), 29 December 2026
 
 Mauritius's land transport minister said in December 2026 that planters, taxi drivers and others can pay declarations online from 1 January 2027. The National Land Transport Authority recorded 213,885 online declarations paid between December 2024 and late December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic Document Management System (e-DMS)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Bilan des ministères | Raj Pentiah : Des outils lancés, des réformes encore attendues](https://lexpress.mu/s/raj-pentiah-des-outils-lances-des-reformes-encore-attendues-566244)** — L’Express, 28 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -1116,39 +942,9 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 <a href="#ai">AI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-industry">ICT Industry</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
 
 ### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AI-powered personalised learning platform for the education sector</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Expression of Interest (EOI) for the project "AI-Powered Personalised Learning Platform for the Education Sector"](https://education.govmu.org/Communique/2026/Press%20Communique%20EOI%20AI.pdf)** — Ministry of Education and Human Resource, 6 November 2026
-
-Mauritius's education ministry invited expressions of interest on 6 November 2026 for an AI-powered personalised learning platform. Technology firms and foreign providers with authorised local representatives could respond by 20 November 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">My.TLearn AI tutor for secondary pupils</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Veemal Gungadin, CEO de Mauritius Telecom : « L’IA, nouveau moteur de croissance pour MT »](https://www.lemauricien.com/le-mauricien/veemal-gungadin-ceo-de-mauritius-telecom-lia-nouveau-moteur-de-croissance-pour-mt/723262/)** — Le Mauricien, 15 November 2026
-
-Summarised under [Data Storage](#data-storage).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1228,7 +1024,7 @@ A consultant argues that AI can make compliance look rigorous without improving 
 
 **[Personnalités 2026 (Technologies de l’information et de la Communication) : Veemal Gungadin : le maillon fort](https://lexpress.mu/s/veemal-gungadin-le-maillon-fort-566321)** — L'Express (Maurice), 30 December 2026
 
-L'Express names Mauritius Telecom's CEO an ICT figure of 2026: MAAC cable, cloud tie-ups and a Creole AI voice agent.
+L'Express profiles Mauritius Telecom chief executive Veemal Gungadin as a 2026 figure in information technology. It highlights the planned Mauritius Africa-Asia Cable with Google, an AI and cybersecurity training portal and a Creole voice agent.
 
 </div>
 
@@ -1264,22 +1060,6 @@ Summarised under [ICT Industry](#ict-industry).
 
 </div>
 
-### Innovation ecosystem
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">La Turbine incubator</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[La Turbine Innovation Challenge 2026: Seven Start-ups Present Their Solutions](https://platformafrica.com/2026/11/04/la-turbine-innovation-challenge-2026-seven-start-ups-present-their-solutions/)** — Platform Africa, 4 November 2026
-
-La Turbine, the incubator of ER Group in Mauritius, ran its 2026 Innovation Challenge on artificial intelligence and sustainable innovation from 17 September. Seven startups were to pitch to a jury at a final event on 12 November 2026. The two-month programme gave them mentoring and support.
-
-</div>
-
-</div>
-
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
@@ -1293,30 +1073,6 @@ La Turbine, the incubator of ER Group in Mauritius, ran its 2026 Innovation Chal
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">AI Learning Portal (AI for All and Inclusion, AI4AI)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Highlights of Cabinet Meeting – Friday 27 November 2026](https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting-%20Friday%2027%20NOVEMBER%20%202026.pdf)** — Prime Minister's Office, Mauritius, 27 November 2026
-
-Mauritius's Cabinet noted on 27 November 2026 the launch of a free AI Learning Portal under the AI for All Inclusive initiative. The portal offers AI and digital courses in English, French and Kreol Morisien on Springboard. It includes a foundation course for people with no prior AI knowledge, and some courses carry certification.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Mauritius launches National AI Learning Portal to strengthen AI skills across the population](https://mitci.govmu.org/mitci/mauritius-launches-national-ai-learning-portal-to-strengthen-ai-skills-across-the-population/)** — Ministry of Information Technology, Communication and Innovation, 30 November 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[National AI Learning Platform : des formations gratuites et accessibles en kreol](https://prod.defimedia.info/national-ai-learning-platform-des-formations-gratuites-et-accessibles-en-kreol)** — Defimedia, 30 November 2026
-
-Mauritius's ICT minister, Avinash Ramtohul, launched the National AI Learning Platform on 30 November 2026. It aims to train 50,000 Mauritians, under measures in the 2026-2027 Budget. Courses are free at ai.govmu.org and run from 30 minutes to five hours. The minister said the courses are available in Kreol.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -1374,34 +1130,6 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">myt Learning Hub free digital and AI skills portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mauritius Telecom launches free digital and AI skills training platform](https://techreviewafrica.com/news/8162/mauritius-telecom-launches-free-digital-and-ai-skills-training-platform)** — Tech Review Africa, 6 November 2026
-
-Mauritius Telecom and AWS launched the myt Learning Hub, a free online portal for digital and AI skills, reported on 6 November 2026. It opens with 16 courses. It forms part of the government's target to train 50,000 Mauritians.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National AI training programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Plateforme nationale d'apprentissage : L'IA désormais accessible en KM](https://lexpress.mu/s/lia-desormais-accessible-en-km-565282)** — L'Express (Maurice), 30 November 2026
-
-Mauritius launched the free AI4AI national learning platform in English, French and Kreol Morisien, according to a report of 30 November 2026. The platform aims to train 50,000 citizens in AI.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Google Career Certificates memorandum</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1454,7 +1182,7 @@ Mauritius's KOREK! government app will work without mobile data or phone credit 
 
 **[«Citizen Support Unit» : Vers une obligation de résultats dans le traitement des doléances](https://lexpress.mu/s/vers-une-obligation-de-resultats-dans-le-traitement-des-doleances-566356)** — L'Express (Maurice), 31 December 2026
 
-2027 plan adds AI, geolocation and multilingual features to the complaints portal, with monthly performance reviews.
+Mauritius's Citizen Support Unit plans to add AI, data analytics and geolocation to its complaints portal in 2027. It also plans monthly reviews of how public bodies handle grievances.
 
 </div>
 
@@ -1493,26 +1221,8 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
-<a href="#open-data">Open data</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geospatial-data">Geospatial data</a>
 </nav>
-
-### Open data
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Freedom of Information Bill</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Programme 2025-2029 : ces grandes promesses pas encore tenues](https://defimedia.info/programme-2025-2029-ces-grandes-promesses-pas-encore-tenues)** — Defimedia, 10 November 2026
-
-Defi Media listed commitments in the Mauritian government's 2025-2029 programme that it says are unmet at November 2026. They include a Freedom of Information Act and a law on political party financing. Another is a stronger legal basis for appointing the Independent Broadcasting Authority's members. It reported that the Constitutional Review Commission was set up over six months late.
-
-</div>
-
-</div>
 
 ### Geospatial data
 
@@ -1561,14 +1271,6 @@ Summarised under [Data Storage](#data-storage).
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Cell-broadcast early warning system with India</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Highlights of Cabinet Meeting - Friday 06 November 2026](https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting%20Friday%2006%20November%202026.pdf)** — Prime Minister's Office, Mauritius, 6 November 2026
-
-Summarised under [Cybersecurity](#cybersecurity).
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 

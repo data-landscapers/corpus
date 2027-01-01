@@ -1,14 +1,14 @@
 ---
-title: Kenya — News, Nov – Dec 2026
-compiled: 2026-12-31
-period: 2026-11-01 to 2026-12-31
+title: Kenya — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: KEN
-ledger_rows: 270
+ledger_rows: 194
 not_held: 5
-record: ff188245819d
+record: 9693a68f5aaa
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -98,37 +98,7 @@ Kenya's High Court refused to abolish manual voting in December 2026. It ordered
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Competition (Amendment) Bill 2026</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Regulators need to talk to one another about data](https://nation.africa/kenya/blogs-opinion/blogs/regulators-need-to-talk-to-one-another-about-data-5657210)** — Daily Nation, 4 November 2026
-
-An opinion piece argues that Kenya's competition and data protection regulators should coordinate on mergers where data is the main asset. It cites the Competition Authority of Kenya's approach to data segregation, which would keep an acquirer from reading rivals' information on a shared payments platform. It refers to the Competition (Amendment) Bill 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Online Safety Bill 2026</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya proposes tougher social media rules](https://www.itweb.africa/article/kenya-proposes-tougher-social-media-rules/O2rQGqAEWWzqd1ea)** — ITWeb Africa, 6 November 2026
-
-ITWeb reported on 6 November 2026 that Kenya's Information and Communications (Amendment) Bill 2026 would add a Section 85C. It would require online platforms serving Kenyan users, foreign ones included, to register with the Communications Authority and report unlawful activity. A separate draft Online Safety Bill 2026 proposes a duty of care, parental consent for children and age verification. Its fines run up to KES 500 million or 10% of global turnover.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sh500m fines, parental consent: MPs' tough new rules for children, social media giants](https://nation.africa/kenya/news/sh500m-fines-parental-consent-mps-tough-new-rules-for-children-social-media-giants-5662440)** — Daily Nation, 8 November 2026
-
-The Daily Nation reported on 8 November 2026 that Embakasi West MP Mark Mwenje tabled the Online Safety Bill, 2026 in the National Assembly. The bill requires parental consent for under-18s and age verification on regulated services. Fines reach KES 500 million or 10 per cent of turnover.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -143,100 +113,6 @@ KICTANet asked Kenya's National Assembly in December 2026 for 16 changes to the 
 **[AI speeds online abuse of women, panel warns](https://www.kictanet.or.ke/ai-speeds-online-abuse-of-women-panel-warns/)** — KICTANet, 3 December 2026
 
 Speakers at a KICTANet webinar on 2 December 2026 warned that AI makes fake images and voices of women quick to produce. Kenya's 2025/26 health survey found 26% of women aged 15 to 49 had experienced technology-facilitated violence.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Central Bank of Kenya (Non-Deposit Taking Credit Providers) Regulations, 2026</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Parliament to CBK: Pause new credit rules for mobile digital lenders](https://www.pulse.co.ke/story/parliament-to-cbk-pause-new-credit-rules-for-mobile-digital-lenders-2026111317212276980)** — Pulse Kenya, 13 November 2026
-
-Kenya's parliamentary Committee on Delegated Legislation met on 12 November 2026. It told the Central Bank of Kenya to suspend new digital credit rules and review provisions MPs questioned. The rules, Legal Notice 191 of 29 September 2026, replaced the 2022 regulations and allow penalties up to 2 million Kenyan shillings.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Press Release: Licensing and Registration of Non-Deposit Taking Credit Providers](https://centralbank.go.ke/wp-content/uploads/comm_12749/Press-Release-Licensing-and-Registration-of-Non-Deposit-Taking-Credit-Providers-December-23-2026.pdf)** — Central Bank of Kenya, 23 December 2026
-
-The Central Bank of Kenya licensed seven non-deposit-taking credit providers and registered 37 on 23 December 2026, bringing the regulated total to 325. It said licensed providers had granted 8.8 million loans worth KSh165.5 billion as of November 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya Adds 44 Lenders to Its Oversight in Booming Digital Credit Market](https://www.ecofinagency.com/news-finances/3012-62171-kenya-adds-44-lenders-to-its-oversight-in-booming-digital-credit-market)** — Ecofin Agency, 30 December 2026
-
-Kenya's central bank announced on 23 December 2026 that it had licensed seven more non-deposit-taking credit providers and registered 37. The supervised total is now 325. Licensed providers had issued 8.8 million loans worth KES165.5 billion by November 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Virtual Asset Service Providers Regulations 2026</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Public Notice: Gazettement of the Virtual Asset Service Providers Regulations, 2026 (joint CBK and CMA notice)](https://www.centralbank.go.ke/wp-content/uploads/2026/11/CBK-CMA-Public-Notice-Operationalisation-of-the-VASP-Regulations-2026-.pdf)** — Central Bank of Kenya and Capital Markets Authority, 13 November 2026
-
-The VASP Act has been in operation since Legal Notice 134 of 22 July 2026. All virtual asset providers must apply to the Central Bank or the Capital Markets Authority for a licence.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya enforces mandatory crypto licensing](https://itweb.africa/article/kenya-enforces-mandatory-crypto-licensing/DZQ587V8WxkqzXy2)** — ITWeb Africa, 16 November 2026
-
-The Central Bank of Kenya and the Capital Markets Authority require every virtual-asset business to apply for a licence. Their joint notice is dated 13 November 2026. It confirms the VASP Regulations 2026 were gazetted on 22 July 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic Equipment Disposal, Recycling and Reuse Bill 2025</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[The Senate (13th Parliament), Bills Tracker updated as at 27th November, 2026](https://www.parliament.go.ke/sites/default/files/2026-11/Bills%20Tracker%20updated%20as%20at%2027.11.2026.pdf)** — Parliament of Kenya, The Senate, 27 November 2026
-
-The Kenyan Senate's bills tracker, updated on 27 November 2026, lists each bill with its sponsor and readings. It records the Artificial Intelligence Bill, 2026, as awaiting second reading. Senator Karen Nyamu sponsors it, and an ICT committee report was tabled on 7 October 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Kenya Information and Communications (Amendment) Bill 2026, ministry draft</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ICT Sector Law Review Gathers Momentum With Stakeholder Validation Workshop](https://www.ca.go.ke/ict-sector-law-review-gathers-momentum-stakeholder-validation-workshop)** — Communications Authority of Kenya, 30 November 2026
-
-More than 100 stakeholders validated the Kenya Information and Communications (Amendment) Bill, 2026 at a virtual workshop on 25 November 2026. The Ministry of Information, Communications and the Digital Economy convened it. The review covers nine reform areas. Comments are to be consolidated before the bill goes to the National Assembly. The Act was previously amended in 2009, 2013, 2015 and 2018.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Taxation of imported mobile phones</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya Government and Private Sector Agree on Actions to Advance Digital Economy](https://techafricanews.com/2026/11/30/kenya-government-private-sector-actions-advance-digital-economy/)** — Tech Africa News, 30 November 2026
-
-Kenya's ICT ministry and the ICT Sector Board of the Kenya Private Sector Alliance agreed a set of actions, reported on 30 November 2026. They include a working group on the taxation of imported mobile phones and a roadmap for EU data adequacy. They also agreed a roadmap for a Digital One-Stop Centre.
 
 </div>
 
@@ -308,6 +184,28 @@ Kenya now requires publishers to deposit digital copies of books, under an amend
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Central Bank of Kenya (Non-Deposit Taking Credit Providers) Regulations, 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Press Release: Licensing and Registration of Non-Deposit Taking Credit Providers](https://centralbank.go.ke/wp-content/uploads/comm_12749/Press-Release-Licensing-and-Registration-of-Non-Deposit-Taking-Credit-Providers-December-23-2026.pdf)** — Central Bank of Kenya, 23 December 2026
+
+The Central Bank of Kenya licensed seven non-deposit-taking credit providers and registered 37 on 23 December 2026, bringing the regulated total to 325. It said licensed providers had granted 8.8 million loans worth KSh165.5 billion as of November 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya Adds 44 Lenders to Its Oversight in Booming Digital Credit Market](https://www.ecofinagency.com/news-finances/3012-62171-kenya-adds-44-lenders-to-its-oversight-in-booming-digital-credit-market)** — Ecofin Agency, 30 December 2026
+
+Kenya's central bank announced on 23 December 2026 that it had licensed seven more non-deposit-taking credit providers and registered 37. The supervised total is now 325. Licensed providers had issued 8.8 million loans worth KES165.5 billion by November 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Mumia v Central Bank of Kenya ruling on dismissal over social media posts</p>
 
 <div class="bulletin-item" markdown="1">
@@ -360,53 +258,7 @@ TechCabal's year review says many narrow rules raised the cost of running Africa
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Communications Authority escalated consumer complaints</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Quarter 1 FY 2026/2027 Consumer Complaints Report (complaints escalated to the Authority, July - September 2026)](https://www.ca.go.ke/sites/default/files/2026-11/Consumer%20Complaints%20Report%20for%20Q1%20FY%202026-2027.pdf)** — Communications Authority of Kenya, 5 November 2026
-
-The Communications Authority of Kenya reported 479 consumer complaints escalated to it between July and September 2026. It resolved 422, a rate of 88.1%, and 57 remain under follow-up. Data services drew 140 complaints (29.2%), and the authority also logged 47 on fraud and scams and 49 on cybercrime.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Where did my bundles go? Data tops telco complaints](https://nation.africa/kenya/business/where-did-my-bundles-go-data-tops-telco-complaints-5664676)** — Daily Nation, 10 November 2026
-
-Data services drew 140 of the 479 consumer complaints escalated to the Communications Authority of Kenya in July to September 2026, or 29.2%, Daily Nation reported on 10 November 2026. Mobile money followed with 57. Billing and premature bundle depletion made up 44 complaints, of which the authority resolved 37.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Data Protection Commissioner succession</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya Nominates Lydia Sitienei as Second Data Commissioner](https://techafricanews.com/2026/11/10/kenya-nominates-lydia-sitienei-second-data-commissioner/)** — Tech Africa News, 10 November 2026
-
-President Ruto nominated Lydia Sitienei, director of legal services at the Communications Authority of Kenya, as the country's second Data Commissioner, Tech Africa News reported on 10 November 2026. The nomination has gone to the National Assembly for approval. She would succeed Immaculate Kassait, the first commissioner, at the end of her six-year term.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kassait calls for reforms, central data pool as she exits data protection office](https://www.kbc.co.ke/kassait-calls-for-reforms-central-data-pool-as-she-exits-data-protection-office/)** — Kenya Broadcasting Corporation, 13 November 2026
-
-Immaculate Kassait leaves office as Kenya's first Data Commissioner on 16 November 2026 after six years at the Office of the Data Protection Commissioner. She says Kenya should establish a central anonymised data pool to support innovation. She also points to reforms to the office and ratification of the Malabo Convention.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Data Commissioner nominee pledges stronger privacy enforcement](https://www.the-star.co.ke/news/2026-11-25-data-commissioner-nominee-pledges-stronger-privacy-enforcement)** — The Star (Kenya), 25 November 2026
-
-Kenya's nominee for Data Commissioner, Lydia Sitienei Chelagat, appeared for vetting before the National Assembly communications committee, reported on 25 November 2026. She pledged stronger enforcement of the Data Protection Act, publication of determinations and local awareness campaigns. The committee will report its recommendation to the House.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -421,112 +273,6 @@ Kenya's Parliament has approved Lydia Sitienei as the new Data Commissioner. She
 **[Ruto appoints Lydia Sitieinei as new data commissioner](https://the-star.co.ke/news/2026-12-19-ruto-appoints-lydia-sitieinei-as-new-data-commissioner)** — The Star (Kenya), 19 December 2026
 
 Kenya's President appointed Lydia Sitieinei as Data Commissioner for a single six-year term in Gazette Notice 19485 of 18 December 2026. She succeeds Immaculate Kassait, the first commissioner, who was appointed in November 2020.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ODPC enforcement caseload and penalties</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Six years after its creation, Kenya’s data protection watchdog faces a more complex digital economy](https://techtrendske.co.ke/2026/11/13/kenya-data-protection-law-ai-regulation/)** — TechTrendsKE, 13 November 2026
-
-Outgoing Kenyan Data Commissioner Immaculate Kassait says the Data Protection Act, 2019 needs amendments on artificial intelligence, sensitive personal information and penalties. She also wants stronger powers to investigate organisations outside Kenya and more time to determine complaints. President William Ruto nominated Lydia Sitienei Chelagat to succeed her on 10 November 2026. The ODPC has handled about 13,000 complaints and 459 determinations.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Data Commissioner's compensation awards</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[High Court questions ODPC's authority to award compensation for data privacy violations](https://techtrendske.co.ke/2026/11/15/odpc-compensation-powers/)** — TechTrendsKE, 15 November 2026
-
-Kenya's High Court set aside a KSh1.25 million compensation award made by the Data Protection Commissioner. Justice Francis Andayi found that the Data Protection Act does not expressly empower the Commissioner to award damages. The complaint, about CCTV in a clinic examination room, was returned to the Office of the Data Protection Commissioner, and Regulation 14(3)(e) stands.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Judge cancels KES 1.25m award to woman who found CCTV facing ultrasound table](https://tech-ish.com/2026/12/25/new-data-commissioner-kenya-data-leak-complaint/)** — tech-ish, 25 December 2026
-
-Kenya's High Court has set aside a KES 1.25 million award to a woman who found a CCTV camera facing a clinic's examination table. The judge sent the complaint back for a hearing and questioned the Data Commissioner's power to order compensation. The order to remove the camera stands.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Data Commissioner's investigation of the Business Registration Service breach</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Inside the regulatory decision that spared BRS a financial penalty after its massive data breach](https://techtrendske.co.ke/2026/11/17/brs-data-breach-odpc-investigation)** — TechTrends Media, 17 November 2026
-
-Kenya's Data Protection Commissioner closed its own-motion investigation into the Business Registration Service breach without a penalty notice, reported on 17 November 2026. It said the service had implemented the enforcement notice and no data subject had sought compensation. A deletion agreement was reached with Moldova's B2bhint.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Data Commissioner's investigation of Meta and Sama over smart-glasses footage</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Meta’s privacy scandal leaves Kenya chasing the wrong defendants](https://techcabal.com/2026/11/24/meta-and-sama-privacy-probe-kenya/)** — TechCabal, 24 November 2026
-
-Kenya's data protection regulator is investigating Meta and two Sama companies over footage from Ray-Ban glasses. A witness statement in the case became public on 16 November 2026. Sama's US parent is winding down, with about USD 1 million in assets against USD 17 million in liabilities. Kenyan law caps a penalty at KES 5 million or 1% of turnover, whichever is lower.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ODPC Guidance Note on Artificial Intelligence</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Guidance Note on Artificial Intelligence](https://www.odpc.go.ke/wp-content/uploads/2026/11/GUIDANCE-NOTE-ON-ARTIFICIAL-INTELLIGENCE-.pdf)** — Office of the Data Protection Commissioner (Kenya), 24 November 2026
-
-Kenya's Office of the Data Protection Commissioner issued final Guidance Notes on Artificial Intelligence, Emerging Technologies and Privacy-Enhancing Technologies in November 2026. Each carries a foreword by Data Commissioner Immaculate Kassait dated 11 November 2026. They are the issued versions of drafts put out for comment in July 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ODPC Guidance Note on Emerging Technologies</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Guidance Note on Emerging Technologies](https://www.odpc.go.ke/wp-content/uploads/2026/11/GUIDANCE-NOTE-ON-EMERGING-TECHNOLOGIES.pdf)** — Office of the Data Protection Commissioner (Kenya), 24 November 2026
-
-Kenya's Office of the Data Protection Commissioner issued a Guidance Note on Emerging Technologies in November 2026. It applies the Data Protection Act's principles to new technologies. It has sections on risk classification, children and vulnerable persons, and non-discrimination.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ODPC Guidance Note on Privacy-Enhancing Technologies</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Guidance Notes on Privacy-Enhancing Technologies](https://www.odpc.go.ke/wp-content/uploads/2026/11/GUIDANCE-NOTE-ON-PRIVACY-ENHANCING-TECHNOLOGIES.pdf)** — Office of the Data Protection Commissioner (Kenya), 24 November 2026
-
-Kenya's Office of the Data Protection Commissioner issued its Guidance Notes on Privacy-Enhancing Technologies in November 2026, one of three notes issued together. They cover anonymisation and pseudonymisation, encryption and differential privacy, including the risk of re-identification.
 
 </div>
 
@@ -680,6 +426,20 @@ In an opinion piece in the Daily Nation on 16 December 2026, France's ambassador
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Data Commissioner's compensation awards</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Judge cancels KES 1.25m award to woman who found CCTV facing ultrasound table](https://tech-ish.com/2026/12/25/new-data-commissioner-kenya-data-leak-complaint/)** — tech-ish, 25 December 2026
+
+Kenya's High Court has set aside a KES 1.25 million award to a woman who found a CCTV camera facing a clinic's examination table. The judge sent the complaint back for a hearing and questioned the Data Commissioner's power to order compensation. The order to remove the camera stands.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Constitutional Petition E095 of 2026</p>
 
 <div class="bulletin-item" markdown="1">
@@ -714,27 +474,13 @@ Summarised under [Data protection](#data-protection).
 
 **[Kenya’s plan to link the national ID database to CCTV facial recognition invites abuse](https://hapakenya.com/2026/12/31/kenyas-plan-to-link-the-national-id-database-to-cctv-facial-recognition-invites-abuse/)** — HapaKenya, 31 December 2026
 
-Ksh22-25bn plan to match street cameras to ID photos; asks for warrants, audits and parliamentary debate first.
+A HapaKenya article questions an Interior Ministry plan. The plan would match street camera footage to national ID photographs by facial recognition. Rights groups fear it would formalise covert surveillance. The article notes earlier court limits on biometric schemes.
 
 </div>
 
 </div>
 
 ### Regional collaboration
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Six-country digital trade accord</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria expects six-country African digital trade accord this month, minister says](https://www.cnbcafrica.com/2026/nigeria-expects-six-country-african-digital-trade-accord-this-month-minister-says)** — CNBC Africa (Reuters), 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
-
-Nigeria's trade minister, Jumoke Oduwole, told Reuters on 16 November 2026 that Nigeria expects to sign a digital-services accord this month. The other parties are Ghana, Rwanda, Kenya, South Africa and Egypt. It would ease expansion by digital-service firms across those markets. She gave no terms.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -936,28 +682,6 @@ A privately organised AI summit for developing countries is due at the UN's Nair
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Central bank guidance note on AI for the banking sector</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AI Governance Fragmentation Cause For Concern](https://cioafrica.co/ai-governance-fragmentation-cause-for-concern/)** — CIO Africa, 12 November 2026
-
-Lawyers at Bowmans, writing in CIO Africa on 12 November 2026, warn that Kenya's AI rules risk overlapping mandates. They list the National AI Strategy of March 2025 and a draft AI policy published for comment in July 2026. A draft data governance policy and a private member's AI Bill are also in play. The Central Bank of Kenya published draft guidance on AI in banking in September 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Governing AI in Kenya's Banking Sector: Inside CBK's Draft Guidance Notes on Artificial Intelligence](https://cipit.strathmore.edu/governing-ai-in-kenyas-banking-sector-inside-cbks-draft-guidance-notes-on-artificial-intelligence/)** — CIPIT, Strathmore University, 18 November 2026
-
-Linda Omondi of CIPIT analysed the Central Bank of Kenya's draft AI guidance for banks, issued for comment on 10 September 2026. The draft makes boards answerable for AI and requires CBK approval before deployment. Omondi faults its exclusion of payment service providers and a consent rule at odds with the Data Protection Act.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Minimum features and technical specifications for imported mobile devices</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1058,7 +782,7 @@ Kenyan opposition leader Rigathi Gachagua has ruled out talks the electoral comm
 
 **[Sifuna warns IEBC against 2027 vote theft, vows to defend victory](https://www.standardmedia.co.ke/politics/article/2001565048/sifuna-warns-iebc-against-2027-vote-theft-vows-to-defend-victory)** — The Standard, 29 December 2026
 
-Proposed use of Miru Systems for the 2027 polls is contested; free lede only.
+Nairobi senator Edwin Sifuna warned Kenya's electoral commission against interference ahead of the 2027 elections. He said his movement and the Opposition were ready to engage it over the proposed use of Miru Systems technology.
 
 </div>
 
@@ -1066,7 +790,7 @@ Proposed use of Miru Systems for the 2027 polls is contested; free lede only.
 
 **[IEBC tender cleared, new hurdles emerge: Why battle over 2027 election technology is far from over](https://nation.africa/kenya/news/iebc-tender-cleared-battle-2027-election-technology-far-over-11264134)** — Daily Nation, 30 December 2026
 
-Voter registration from 11 January tests Miru award; TNA demands evaluation reports and independent tech audits.
+Kenya's procurement review board dismissed challenges by Smartmatic and Laxton, clearing the electoral commission to proceed with Miru Systems' Sh14.3 billion election technology tender. Opposition leaders question the process and have threatened protests unless the deal is dropped.
 
 </div>
 
@@ -1074,7 +798,7 @@ Voter registration from 11 January tests Miru award; TNA demands evaluation repo
 
 **[Court stops IEBC from signing Sh14.3bn Miru Systems election technology deal](https://www.standardmedia.co.ke/national/article/2001565174/court-stops-iebc-from-signing-sh143bn-miru-systems-election-technology-deal)** — The Standard, 31 December 2026
 
-Justice Orina's directions: responses in seven days, 10-page submissions; Gachagua alleges pressure to backdate.
+Kenya's High Court has stopped the electoral commission from signing its Sh14.3 billion election technology contract with Miru Systems. The order holds while the court hears Smartmatic's challenge to the award.
 
 </div>
 
@@ -1082,7 +806,7 @@ Justice Orina's directions: responses in seven days, 10-page submissions; Gachag
 
 **[IEBC to opposition: Respect the board decision on election technology tender](https://nation.africa/kenya/news/politics/iebc-to-opposition-respect-the-board-decision-on-election-technology-tender-11264412)** — Daily Nation, 31 December 2026
 
-Ethekon tells opposition to take the Miru award to the High Court, not the streets; commission will proceed.
+Kenya's electoral commission told the United Opposition to challenge the election technology tender ruling in the High Court instead of protesting. Its chairman said the commission will proceed to award the tender to Miru Systems.
 
 </div>
 
@@ -1128,50 +852,6 @@ Women were the target in 78% of 444 online abuse cases documented by KICTANet's 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">EU-Kenya Digital Partnership</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[EU and Kenya hold successful digital dialogue](https://digital-strategy.ec.europa.eu/en/news/eu-and-kenya-hold-successful-digital-dialogue)** — European Commission (DG CONNECT), 24 November 2026
-
-The EU and Kenya held their Digital Dialogue in Brussels on 23-24 November 2026 and launched a cooperation roadmap. They agreed AI Factories partnerships on language diversity and agriculture. Technical work on digital identity will follow the EU Digital Identity Framework. Team Europe's pipeline is to bring aerial fibre to 3,000 schools, health centres and digital hubs.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Joint Communiqué — EU-Kenya Digital Dialogue (Brussels, 23-24 November 2026)](https://ec.europa.eu/newsroom/dae/redirection/document/135283)** — European Commission and Government of Kenya, 24 November 2026
-
-The EU and Kenya met in Brussels on 23 and 24 November 2026 for their digital dialogue. The communique says adequacy talks have concluded, the first such EU agreement in Africa. It also covers AI Factories, 3,000 km of aerial fibre and the Blue Raman cable.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya–EU Digital Dialogue Concludes with a Joint Communiqué](https://ict.go.ke/kenya-eu-digital-dialogue-concludes-joint-communique)** — Ministry of Information, Communications and the Digital Economy, 25 November 2026
-
-Kenya's ICT ministry reports that the EU digital dialogue closed adequacy talks. It lists EUR 10 million of EU support for AI, 3,000 km of aerial fibre and Wi-Fi for 400 communities.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Korea Economic Development Cooperation Fund framework (US$1bn)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya Welcomes Korea's Extension of $1bn EDCF as Ties Elevated to Strategic Level](https://www.dawan.africa/news/kenya-welcomes-koreas-extension-of-dollar1bn-edcf-as-ties-elevated-to-strategic-level)** — Dawan Africa, 26 November 2026
-
-Kenya welcomed South Korea's decision to extend its USD 1 billion EDCF loan framework beyond December 2026. The framework ran 2022 to 2026. The term, ceiling and projects of the extension were not stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Luno-Circle memorandum on stablecoins and onchain finance</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1207,34 +887,6 @@ Circle and the Nairobi Securities Exchange signed a memorandum of understanding 
 </div>
 
 ### New investments
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Kenya Water and Health Asset Reliability grant (RVO)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya Water & Health Asset Reliability](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=NL-KVK-27378529-CIC26KES13)** — Netherlands Enterprise Agency (RVO), 18 November 2026
-
-The Netherlands Enterprise Agency has granted EUR 439,773 to a consortium led by Impacto B.V. in Kenya. The project applies data-driven asset management to water systems and health-facility sanitation at sites in Homa Bay, Kisumu and near Mombasa.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Sea Freight Horti Hub Kenya grant (RVO)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sea Freight Horti Hub Kenya](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=NL-KVK-27378529-CIC26KES08)** — Netherlands Enterprise Agency (RVO), 23 November 2026
-
-The Netherlands Enterprise Agency has committed EUR 408,674 to a Dutch-Kenyan cluster working on sea freight for Kenyan flowers and avocados. It combines cold-chain monitoring with traceability and residue-compliance data for European Union buyers.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1287,156 +939,10 @@ Kenya's World Bank-backed Digital Economy Acceleration Project has issued more t
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#energy">Energy</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#technical-capacity">Technical Capacity</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
 ### Connectivity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Bayobab East to West Connectivity Project (Northern Route 1)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bayobab East to West Connectivity Project: fibre laid](https://tech.africa/bayobab-east-west-fibre-south-sudan/)** — TechAfrica, 3 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a>
-
-Bayobab, an MTN Group company, said on 22 October 2026 that civil works and fibre deployment are complete on the Kenya and South Sudan segments of Northern Route 1 of its East-to-West Connectivity Project. The segments carry 2,038km of fibre, and service activation is the next step. The company gave no activation date, customers or cost.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Namelok Wireless community network, Kimuka</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Namelok Wireless Launches Community Internet Network in Kimuka, Kenya](https://techafricanews.com/2026/11/04/namelok-wireless-launches-community-internet-network-in-kimuka-kenya/)** — Tech Africa News, 4 November 2026
-
-Namelok Wireless announced on 4 November 2026 a community internet network in Kimuka, on Kenya's Ngong-Suswa Road. It serves public schools, government offices, health facilities and small businesses. No subscriber, coverage or price figures were published.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Lake Victoria Basin Connectivity and Development Project</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[General Procurement Notice: Lake Victoria Basin Connectivity and Development Project (LVBCDP), P520201](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00479589)** — Kenya National Highways Authority (World Bank procurement notice OP00479589), 6 November 2026
-
-Kenya intends to seek USD 1 billion of World Bank financing for a Lake Victoria Basin connectivity project. KeNHA's notice of 6 November 2026 covers about 815 km of road upgrades with fibre-optic cable along them. The roads fall into five design-build packages across eight counties.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Government seeks Sh129.92 billion World Bank loan to upgrade 815km of roads in eight counties | The Eastleigh Voice](https://eastleighvoice.co.ke/news/421770/government-seeks-sh12992-billion-world-bank-loan-to-upgrade-815km-of-roads-in-eight-counties)** — The Eastleigh Voice, 10 November 2026
-
-Kenya's KeNHA issued a procurement notice for the Lake Victoria Basin Connectivity and Development Project, The Eastleigh Voice reported on 10 November 2026. It seeks US$1bn (Sh129.92bn) in IDA financing. The money covers about 815 km of roads and a similar length of fibre across eight counties. Procurement is expected in October–December 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Seacom Africa-Asia subsea cable</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya’s AI ambitions face infrastructure test as $2 billion subsea cable takes shape](https://www.the-star.co.ke/news/africa/2026-11-06-kenyas-ai-ambitions-face-infrastructure-test-as-subsea-cable-takes-shape)** — The Star (Kenya), 6 November 2026
-
-The Star reported on 6 November 2026 that Seacom's chief technology officer, Prenesh Padayachee, expects its US$2 billion Africa-to-Asia subsea cable to be complete in 2030. He spoke on BBC Africa Enterprise. Mombasa is a key landing point for East African traffic. Seacom is also exploring post-quantum encryption for data in transit.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Savanna fibre-to-the-home network</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Savanna Targets One Million New Fibre Connections in East Africa](https://nilepost.co.ug/businesses/388110/savanna-targets-one-million-new-fibre-connections-in-east-africa)** — Nile Post, 17 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
-
-Savanna Telecom announced plans on 17 November 2026 for one million more fibre home passes across Uganda, Tanzania and Kenya in 2027. This would double its coverage to over two million homes. It reports over 250,000 active fibre-to-the-home subscribers, 16,000km of fibre built and 8,000km under construction. FiberHome is its equipment partner.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Kenya Power power-line fibre network</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Request for Expression of Interest: Strategic Partnerships for Nationwide Fibre Infrastructure Commercialisation, Wholesale Connectivity and Digital Inclusion (KP1/1/3A/4/1/EOI/001/26-27)](https://kplc.co.ke/storage/01M86WRBCWRA7Z2XTND2NPVEQR.pdf)** — Kenya Power and Lighting Company Plc, 24 November 2026
-
-Kenya Power has invited expressions of interest in dark fibre, wholesale capacity and colocation on its network of over 8,000 km of power-line fibre. The notice, dated 24 November 2026 on its procurement listing, seeks to establish demand by route and area. Responses are due on 16 December.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya Power eyes more companies to lease fibre capacity](https://www.businessdailyafrica.com/bd/corporate/technology/kenya-power-eyes-more-companies-to-lease-fibre-capacity-11242500)** — Business Daily (Kenya), 7 December 2026
-
-Kenya Power is inviting more internet service providers to lease capacity on its 8,000 km of fibre, Business Daily reported on 7 December 2026. Proposals are due by 16 December. Its revenue from leasing fibre and poles fell from KES 1.48 billion to KES 1.39 billion in the year to June 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Who Gets to Sell Utility Fibre? Kenya and South Africa Take Different Routes](https://techafricanews.com/2026/12/16/who-gets-to-sell-utility-fibre-kenya-and-south-africa-take-different-routes/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
-
-This explainer compares how power utilities in Kenya and South Africa sell fibre. Kenya Power sells direct, and its fibre lease revenue fell 14.8% to KSh 797.1 million in the year to June 2026. Eskom sells through the state firm Broadband Infraco, whose lease agreements are still being renewed.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Zuku fixed internet (Wananchi Group)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cheaper Zuku wins back customers, but losses continue under Axian](https://techcabal.com/2026/11/26/zuku-wins-back-customers-under-axian/)** — TechCabal, 26 November 2026
-
-Wananchi Group, which owns Kenyan internet provider Zuku, reported a $2 million loss on $11.5 million revenue in the third quarter of 2026, a year after Axian Telecom bought it for $69.4 million. Losses since January total $8.1 million. Zuku doubled fibre speeds in May without raising prices and cut monthly rates three months later. The article reports fixed-internet subscriptions up 10.4% in the first half.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cable deployment and infrastructure-sharing guidelines</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Kenya Government and Private Sector Agree on Actions to Advance Digital Economy](https://techafricanews.com/2026/11/30/kenya-government-private-sector-actions-advance-digital-economy/)** — Tech Africa News, 30 November 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Who Gets to Sell Utility Fibre? Kenya and South Africa Take Different Routes](https://techafricanews.com/2026/12/16/who-gets-to-sell-utility-fibre-kenya-and-south-africa-take-different-routes/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1514,6 +1020,28 @@ The Communications Authority of Kenya met Garissa County security officials, con
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Kenya Power power-line fibre network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya Power eyes more companies to lease fibre capacity](https://www.businessdailyafrica.com/bd/corporate/technology/kenya-power-eyes-more-companies-to-lease-fibre-capacity-11242500)** — Business Daily (Kenya), 7 December 2026
+
+Kenya Power is inviting more internet service providers to lease capacity on its 8,000 km of fibre, Business Daily reported on 7 December 2026. Proposals are due by 16 December. Its revenue from leasing fibre and poles fell from KES 1.48 billion to KES 1.39 billion in the year to June 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Who Gets to Sell Utility Fibre? Kenya and South Africa Take Different Routes](https://techafricanews.com/2026/12/16/who-gets-to-sell-utility-fibre-kenya-and-south-africa-take-different-routes/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+This explainer compares how power utilities in Kenya and South Africa sell fibre. Kenya Power sells direct, and its fibre lease revenue fell 14.8% to KSh 797.1 million in the year to June 2026. Eskom sells through the state firm Broadband Infraco, whose lease agreements are still being renewed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">ALINET solar-powered community network, Sipili</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1563,6 +1091,20 @@ Summarised under [Connectivity](#connectivity).
 **[Why Life-Saving Cell Broadcast Warnings Still Fail to Reach African Phones](https://techafricanews.com/2026/12/10/cell-broadcast-africa-public-warning-system/)** — Tech Africa News, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Summarised under [Standards](#standards).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cable deployment and infrastructure-sharing guidelines</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Who Gets to Sell Utility Fibre? Kenya and South Africa Take Different Routes](https://techafricanews.com/2026/12/16/who-gets-to-sell-utility-fibre-kenya-and-south-africa-take-different-routes/)** — Tech Africa News, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
@@ -1740,34 +1282,6 @@ Summarised under [Connectivity](#connectivity).
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Offshore artificial-intelligence data centre at Mombasa</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AMACO and ARISE IIP Advance US$700 Million Power and AI Infrastructure Project in Mombasa](https://www.kenyaengineer.co.ke/amaco-and-arise-iip-advance-us700-million-power-and-ai-infrastructure-project-in-mombasa/)** — Kenya Engineer, 6 November 2026
-
-Kenya Engineer reported on 6 November 2026 that AMACO Energy and ARISE IIP Kenya signed an MoU on HERCULES. It is a proposed power and AI data centre project at Dongo Kundu, Mombasa. AMACO puts the investment at a minimum of US$700 million, with about 250 MW of LNG-based generation rising to 1 GW.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Safaricom data-centre expansion to 35MW</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Vodafone to triple Safaricom's data center footprint to 35MW](https://www.datacenterdynamics.com/en/news/vodafone-to-triple-safaricoms-data-center-footprint-to-35mw/)** — Data Center Dynamics, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
-
-Vodafone said in its H1 FY2027 results that it plans to raise Safaricom's data-centre capacity from 9.1MW, across six facilities in Kenya and Ethiopia, to 35MW in two central data centres. The capacity is to offer sovereign AI and GPU-as-a-service. Vodafone gave no project details and no split between the two countries.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Kenya-owned data embassies in East African Community states</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1868,69 +1382,17 @@ Kenya is looking at public-private partnerships to give Konza Technopolis its ow
 
 </div>
 
-### Technical Capacity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Kenya National Open Source Programme Office</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya's Accession to the Digital Public Goods Alliance and the 50-in-5 Campaign](https://www.ict.go.ke/kenyas-accession-digital-public-goods-alliance-and-50-5-campaign)** — Ministry of Information, Communications and the Digital Economy (Kenya), 17 November 2026
-
-The ICT ministry announced on 17 November 2026 that Kenya had joined the Digital Public Goods Alliance and the 50-in-5 campaign. Kenya committed to design, launch and scale digital identity, payments and data exchange. A national digital public infrastructure roadmap is in development.
-
-</div>
-
-</div>
-
 ### Cybersecurity
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National Cybersecurity Agency</p>
+<p class="monthly-story__name">Breach of UNHCR's refugee health information system (iRHIS)</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[State to strengthen cybersecurity as threats surge, says Murkomen](https://www.kbc.co.ke/state-to-strengthen-cybersecurity-as-threats-surge-says-murkomen/)** — KBC Digital, 2 November 2026
+**[UNHCR's statement on cybersecurity incident involving the Integrated Refugee Health Information System](https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee)** — UNHCR, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
-Kenya's National Cybersecurity Agency Board, chaired by Martin Koyabe, was inaugurated at Harambee House. Interior Cabinet Secretary Kipchumba Murkomen directed it to build the real-time detection and response capacity of the National Cybersecurity Operations Centre. Communications Authority data put DDoS attacks at 72.16 million in the year to June 2026, up 114.3%.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Murkomen on cyber attacks, why he’d gladly meet Sebo again, lessons from two years as Interior CS](https://nation.africa/kenya/weekly-review/murkomen-cyber-attacks-sebo-lessons-two-years-interior-cs-11255264)** — Daily Nation, 20 December 2026
-
-Interior minister Kipchumba Murkomen said a police technology purchase would finish that week. It covers station CCTV and a digital occurrence book. The interview was published on 20 December 2026. He also said the new National Cyber Security Agency is recruiting a chief executive and officers.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SecureKE/Konza Sovereign Security Operations Centre</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Launch of the SecureKE/Konza Sovereign Security Operations Centre (SOC)](https://ict.go.ke/launch-securekekonza-sovereign-security-operations-centre-soc)** — Ministry of Information, Communications and the Digital Economy (Kenya), 10 November 2026
-
-Kenya's ICT Principal Secretary, John Tanui, launched the SecureKE/Konza Sovereign Security Operations Centre, reported on 10 November 2026. The centre is a partnership between the Konza Technopolis Development Authority and SecureKE. It offers public and private institutions continuous monitoring, threat detection, incident investigation and coordinated response, according to the ICT ministry.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Safaricom View360 SIM-swap checks</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[How Communications Authority is fighting SIM swap fraud in Kenya](https://peopledaily.digital/news/how-communications-authority-is-fighting-sim-swap-fraud-in-kenya)** — People Daily, 11 November 2026
-
-Safaricom adds 18 automated SIM-swap pre-checks; regulator tightens oversight of SIM registration and replacement.
+UNHCR said on 4 December 2026 that an external actor exploited a vulnerability in its Integrated Refugee Health Information System and reached personal data of about 660,000 people in 11 countries. About 140,000 of them had sensitive health data held. The countries include South Sudan, Kenya, Ethiopia, the DRC, Rwanda and Tanzania. UNHCR took the platform offline and fixed the flaw, and the attacker is unidentified.
 
 </div>
 
@@ -1942,83 +1404,9 @@ Safaricom adds 18 automated SIM-swap pre-checks; regulator tightens oversight of
 
 <div class="bulletin-item" markdown="1">
 
-**[ICT Authority Specific Procurement Notice: RFP KE-ICTA-571743-NC-RFP, Government Security Operations Center (KDEAP)](https://gaa.go.ke/sites/default/files/2026-11/ICTA%20Request%20For%20Proposals%20Without%20Prequalification%20for%20Supply%2C%20Delivery%2C%20Integration%2C%20Support%2C%20Capacity%20Building%20and%20Maintenance%20Support%20of%20Hardware%2C%20Analyst%20Compute%2C%20SOC-Security%20Software%20and%20Technology%20Tools.pdf)** — Information and Communications Technology Authority (Kenya), 17 November 2026
-
-Kenya's ICT Authority issued a request for proposals on 17 November 2026 for hardware, security software, support and training for a Government Security Operations Centre. The World Bank finances it through the Kenya Digital Economy Acceleration Project.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Kenya Tenders World Bank-Funded Government Cyber Defence Hub](https://siliconafrica.org/kenya-icta-govsoc-tender/)** — Silicon Africa, 5 December 2026
 
 Kenya's ICT Authority issued a World Bank-funded request for proposals on 17 November 2026 for a Government Security Operations Centre at Telposta Towers, Nairobi. Proposals close on 7 January 2027, and the contract value is not public.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Investigation of the claimed eCitizen data breach</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Probe after hackers allegedly breach eCitizen, steal millions of personal data](https://citizen.digital/article/probe-after-hackers-allegedly-breach-ecitizen-steal-millions-of-personal-data-n394464)** — Citizen Digital, 24 November 2026
-
-On 24 November 2026, Kenya's immigration and citizen services department said it was investigating a reported eCitizen breach. A threat actor named ByteToBreach claims to have taken about 740GB, including millions of identity records. The government had not confirmed the theft, and eCitizen services stayed available.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[What data is at risk in the alleged 740GB eCitizen data breach?](https://www.pulse.co.ke/story/what-data-is-at-risk-in-the-alleged-740gb-ecitizen-data-breach-2026112418263354796)** — Pulse Kenya, 24 November 2026
-
-On 24 November 2026, ByteToBreach claimed about 600GB of identity documents from Kenya's eCitizen platform. It also claims 100GB of database content and 40GB of source code. The report also flags risks to linked single sign-on services and duties under the Data Protection Act.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya investigates 740GB breach claim](https://www.itweb.africa/article/kenya-investigates-740gb-breach-claim/KA3WwqdzbEw7rydZ)** — ITWeb Africa, 25 November 2026
-
-Kenya's Ministry of Interior said in November 2026 that it is investigating a hacker's claim, posted on 22 November, to have taken 740GB of data from the eCitizen government portal. The unverified claim includes about 600GB of identity documents and access to eCitizen's single sign-on. The government said eCitizen remained online and urged users to change reused passwords.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[eCitizen hackers begin leaking data of 32 million Kenyans on dark web](https://www.nation.africa/kenya/news/ecitizen-hackers-begin-leaking-data-of-32-million-kenyans-on-dark-web-5687214)** — Daily Nation, 28 November 2026
-
-Data stolen from Kenya's eCitizen platform began appearing on the dark web, the Daily Nation reported on 28 November 2026. Files it reviewed hold records of 32,128,394 Kenyans, including passport copies, ID numbers, KRA PINs, fingerprints and Social Health Authority IDs. The group ByteToBreach claimed the attack, and the government said it was investigating.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Integrated National AI-Cyber Resilience Framework</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Multi-Agency Committee Proposes Measures to Strengthen Kenya’s Cybersecurity Against AI-Enabled Threats](https://www.ict.go.ke/multi-agency-committee-proposes-measures-strengthen-kenyas-cybersecurity-against-ai-enabled-threats)** — Ministry of Information, Communications and the Digital Economy (Kenya), 30 November 2026
-
-A Multi-Agency Technical Committee chaired by ICT Principal Secretary John Tanui proposed an Integrated National AI-Cyber Resilience Framework for Kenya. The ministry reported the proposal on 30 November 2026. The committee also proposed risk assessments and security audits of critical information infrastructure. It recommended stronger verification of official communications against deepfakes and impersonation.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Breach of UNHCR's refugee health information system (iRHIS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[UNHCR's statement on cybersecurity incident involving the Integrated Refugee Health Information System](https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee)** — UNHCR, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
-
-UNHCR said on 4 December 2026 that an external actor exploited a vulnerability in its Integrated Refugee Health Information System and reached personal data of about 660,000 people in 11 countries. About 140,000 of them had sensitive health data held. The countries include South Sudan, Kenya, Ethiopia, the DRC, Rwanda and Tanzania. UNHCR took the platform offline and fixed the flaw, and the attacker is unidentified.
 
 </div>
 
@@ -2140,6 +1528,20 @@ Summarised under [Cybersecurity](#cybersecurity).
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">National Cybersecurity Agency</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Murkomen on cyber attacks, why he’d gladly meet Sebo again, lessons from two years as Interior CS](https://nation.africa/kenya/weekly-review/murkomen-cyber-attacks-sebo-lessons-two-years-interior-cs-11255264)** — Daily Nation, 20 December 2026
+
+Interior minister Kipchumba Murkomen said a police technology purchase would finish that week. It covers station CCTV and a digital occurrence book. The interview was published on 20 December 2026. He also said the new National Cyber Security Agency is recruiting a chief executive and officers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Unauthorised access attempt on Bank of India's Kenya mobile app</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -2232,48 +1634,6 @@ The Standard reported on 17 December 2026 that Kenya's Public Service Commission
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Digital birth-notification system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Birth registration e-service reduces admin from months to days](https://identityweek.net/birth-registration-e-service-reduces-admin-from-months-to-days/)** — Identity Week, 2 November 2026
-
-Kenya's online birth registration service won gold at the Estonian Design Awards. Nearly 300,000 births had been registered through it by October 2026. Estonia's development agency ESTDEV funded the service, and one in five Kenyan births is currently unregistered each year.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Uncollected national identity cards</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[State turns to chiefs, e-Citizen to trace owners of uncollected IDs](https://nation.africa/kenya/news/state-turns-to-chiefs-e-citizen-to-trace-owners-of-uncollected-ids-5660290)** — Daily Nation, 6 November 2026
-
-The Daily Nation reported that Kenya's immigration department told a National Assembly committee on 5 November 2026 that at least 557,000 national ID cards are uncollected. Nearly 400,000 have waited over ten years. Chiefs and e-Citizen text alerts will be used to trace owners before voter registration opens in January 2027.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Huduma Namba (National Integrated Identity Management System)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya's Evolution from Digital ID to DPI (Grace Mutung'u), chapter 7 of Biometric Digital ID in Africa](https://doi.org/10.5040/9781350593923)** — Bloomsbury Academic, 16 November 2026
-
-Grace Mutung'u wrote chapter 7 of Biometric Digital ID in Africa (Bloomsbury, 2026), on Kenya. It traces the country's identification systems over the last century and the move from single-purpose digital ID systems in public agencies to digital public infrastructure. The chapter sets this against the 2010 Constitution and the funding that development agencies have given to ID systems.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Adults holding a Maisha Number (After Access survey)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2324,7 +1684,7 @@ Biometric Update reported on 17 December 2026 on airport biometric deployments i
 
 **[8 million Gen Z not yet registered as voters ahead of 2027 polls](https://nation.africa/kenya/news/8-million-gen-z-not-registered-voters-ahead-of-2027-polls--11252240)** — Daily Nation, 17 December 2026
 
-Kenya's voter register stood at 25,442,749 on 8 December 2026, with 3.3 million added since 2022.
+Daily Nation reports that close to eight million eligible young Kenyans have not registered to vote. The electoral commission has added 3.3 million new voters, against its projection of 6.3 million before the August 2027 election.
 
 </div>
 
@@ -2338,7 +1698,7 @@ Kenya's voter register stood at 25,442,749 on 8 December 2026, with 3.3 million 
 
 **[Aadan Ducaale oo sheegay in Soomaalida Kenya ay taageeri doonaan Ruto doorashada 2027-ka](https://www.hiiraan.com/news/2026/Dec/wararka_maanta30-195992.htm)** — Hiiraan Online, 30 December 2026
 
-Health minister Duale says recent ID recipients in his region are Kenyans and officials should not be pressured.
+Kenya's Health Minister, Aden Duale, defended the issuing of national ID cards in the region, saying recent recipients are genuine Kenyan citizens. He also rejected Rigathi Gachagua's alleged targeting of Somali officials and predicted community support for President Ruto.
 
 </div>
 
@@ -2346,171 +1706,13 @@ Health minister Duale says recent ID recipients in his region are Kenyans and of
 
 **[Aden Duale tells critics of Somali ID drive to go to hell](https://mountkenyatimes.co.ke/duale-somali-id-cards-eastleigh/)** — The Mt Kenya Times, 30 December 2026
 
-Health minister defends Eastleigh ID queues; says Ruto scrapped discriminatory vetting.
+Kenya's health cabinet secretary, Aden Duale, answered critics of the national ID drive in Eastleigh, Nairobi. He said the Somali Kenyans queuing there are citizens with the same rights as others.
 
 </div>
 
 </div>
 
 ### Digital Payments and Fintech
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Kenswitch 3-D Secure access control server</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenswitch Partners with PayU's Wibmo to Strengthen Online Card Security in Kenya](https://www.business-standard.com/content/press-releases-ani/kenswitch-partners-with-payu-s-wibmo-to-strengthen-online-card-security-in-kenya-126110200460_1.html)** — Business Standard (ANI press release), 2 November 2026
-
-Kenswitch, Kenya's domestic payment switch, announced on 2 November 2026 a partnership with Wibmo, a PayU company. Banks connected to Kenswitch gain an EMV 3-D Secure access control server for online card payments. It checks risk in real time and may ask for a one-time password, biometrics or a push approval.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">PesaLink</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Postbank opens 600 agent points to other banks via Pesalink](https://techtrendske.co.ke/2026/11/04/postbank-opens-600-agent-points-to-other-banks-via-pesalink/)** — TechTrends Kenya, 4 November 2026
-
-Kenya's Postbank joined the Pesalink network, reported on 4 November 2026, so customers of other participating banks can deposit cash at its more than 600 agent and branch points. Withdrawals are not yet available.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Why lower transfer fees cannot easily break M-PESA’s mobile money dominance](https://techcabal.com/2026/11/10/pricing-gaps-m-pesa-pesalink-kenya/)** — TechCabal, 10 November 2026
-
-Postbank's entry to PesaLink brings Kenya's interbank payments network to 80 institutions, including all 38 licensed commercial banks. PesaLink says it processes an average of KES 4 billion a day, up 24% on a year earlier. TechCabal compares bank tariffs, with 19 banks on a flat KES 20 fee, and asks whether lower fees can draw users from M-PESA.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Airtel Kenya Partners Pesalink to Expand Money Transfers to 30 Financial Institutions](https://techafricanews.com/2026/11/11/airtel-kenya-pesalink-money-transfers-30-financial-institutions/)** — Tech Africa News, 11 November 2026
-
-Airtel Kenya and Integrated Payment Systems Limited, which operates Pesalink, signed an agreement on 10 November 2026. It lets Airtel Money users send funds from their wallets to accounts at 30 banks, SACCOs and microfinance banks on the Pesalink network. An account-confirmation check runs before each transfer (reported 11 November 2026).
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[PesaLink wants cheaper payments, but cannot tell banks what to charge](https://techcabal.com/2026/11/19/pesalink-kenya-on-cheaper-payments/)** — TechCabal, 19 November 2026
-
-The chief executive of PesaLink's operator said on 18 November 2026 that person-to-merchant till, paybill and QR payments had gone live, starting with Equity Bank and SBM at Quickmart. Half of PesaLink payments start or end at a business. He expects every bank to adopt the KES 20 flat transfer fee before the end of 2027.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Telkom Kenya and Pesalink Enable Bank-to-Wallet Transfers for T-Kash Users](https://techafricanews.com/2026/12/08/telkom-kenya-pesalink-bank-to-wallet-transfers-t-kash/)** — Tech Africa News, 8 December 2026
-
-Telkom Kenya and Pesalink have enabled transfers from bank accounts into T-Kash mobile wallets, piloted with 12 banks. It complements the wallet-to-bank link set up in 2021.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">M-PESA</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Safaricom H1 profit jumps 36% to $448m](https://www.itweb.africa/article/safaricom-h1-profit-jumps-36-to-448m/wbrpO7g2eJOvDLZn)** — ITWeb Africa, 5 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
-
-Safaricom's net income rose 35.9% to KES 58.2 billion in the six months to 30 September 2026. M-PESA revenue grew 13.6% to KES 100.1 billion. Safaricom Ethiopia raised service revenue 71.6% and narrowed its EBITDA loss to KES 434.4 million.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Redtech Kenya-Nigeria payments corridor</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Redtech Plans a Kenya-Nigeria Payments Corridor With Kenyan Launch in 2027](https://techweez.com/2026/11/07/redtech-plans-a-kenya-nigeria-payments-corridor-with-kenyan-launch-in-2027/)** — Techweez, 7 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
-
-Redtech, a Nigerian payments company, plans a payments link between Nigeria and Kenya, its chief executive Emmanuel Ojo told Techweez in a report of 7 November 2026. A Kenyan launch is planned by the first quarter of 2027, through partners. Ojo says some African markets settle within 24 hours while others take three or four days.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Kenyan bank participation in PAPSS</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PAPSS bets on local currencies to unlock Kenya’s Africa trade](https://capitalfm.africa/papss-bets-on-local-currencies-to-unlock-kenyas-africa-trade/)** — Capital FM, 12 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-PAPSS chief executive Mike Ogbalu told Capital FM on 12 November 2026 that the system operates in 31 African countries with over 220 commercial banks and 17 payment switches. It targets 37 countries by the end of 2026 and at least 50 in 2027. Infrastructure fees average about 0.1% of value. Kenya's KCB and Equity Bank are connected; transaction volumes and trade impact have not been disclosed.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Verve card acceptance through Interswitch</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Interswitch Partners UBA Kenya to Expand Verve Card Acceptance](https://techafricanews.com/2026/11/16/interswitch-partners-uba-kenya-expand-verve-card-acceptance/)** — Tech Africa News, 16 November 2026
-
-Interswitch East Africa has partnered with UBA Kenya, as reported on 16 November 2026. UBA Kenya customers can now use Verve cards for payments and cash withdrawals at more than 2,000 Interswitch-connected ATMs and merchant locations in Kenya. Interswitch says eligible domestic transactions settle in local currency.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">BitLipa stablecoin settlement network</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Stablecoins promised to fix cross-border payments. Fragmentation is getting in the way.](https://techcabal.com/2026/11/17/fragmentation-hurts-stablecoins-africa/)** — TechCabal, 17 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-TechCabal reported on 17 November 2026 that stablecoins can move dollar value across borders in seconds but do not guarantee a local-currency payout. A payment from Kenya to South Africa still needs counterparties willing to supply rand at the destination. Where that local liquidity is missing, the blockchain transfer succeeds and the recipient is not paid.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Payaza payment gateway authorisation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Payaza secures digital payment licence from Central Bank of Kenya](https://www.wearetech.africa/fr/fils/breves/breves-simple/payaza-decroche-une-licence-de-paiement-numerique-aupres-de-la-banque-centrale-du-kenya)** — wearetech.africa, 17 November 2026
-
-Payaza, a payment-gateway fintech, obtained Central Bank of Kenya authorisation after nearly four years of applications, reported on 17 November 2026. The company runs cross-border transaction infrastructure linking East, West and Southern Africa.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">M-PESA Shiriki Pay</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Safaricom Reports 3.7 Million Opt-Ins for M-PESA Shiriki Pay](https://techafricanews.com/2026/11/24/safaricom-shiriki-pay-records-3-7-million-customer-opt-ins/)** — Tech Africa News, 24 November 2026
-
-Safaricom reported over 3.7 million customer opt-ins for M-PESA Shiriki Pay as at 24 November 2026. The service lets an account holder authorise up to five beneficiaries to pay from the wallet, each capped at KES 20,000 a month. Beneficiaries cannot withdraw cash or see the balance.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2621,6 +1823,20 @@ Treasury Cabinet Secretary John Mbadi supported stablecoin company Circle's prop
 **[Safaricom and GoPay take another swing at Matatu fares 13 years later](https://techcabal.com/2026/12/08/safaricom-and-gopay-matatu-fares/)** — TechCabal, 8 December 2026
 
 Safaricom and the Kenyan start-up GoPay have launched an M-PESA fare collection and fleet management platform for matatu cooperatives. A wallet for each vehicle splits fares between the cooperative, owner and crew. It is live on more than 900 minibuses.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">PesaLink</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Telkom Kenya and Pesalink Enable Bank-to-Wallet Transfers for T-Kash Users](https://techafricanews.com/2026/12/08/telkom-kenya-pesalink-bank-to-wallet-transfers-t-kash/)** — Tech Africa News, 8 December 2026
+
+Telkom Kenya and Pesalink have enabled transfers from bank accounts into T-Kash mobile wallets, piloted with 12 banks. It complements the wallet-to-bank link set up in 2021.
 
 </div>
 
@@ -2906,63 +2122,13 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 **[Performance degradation affecting Kenya Airtel services](https://status.pawapay.io/incidents/mb1vm4mxtfsw)** — pawaPay (status page), 31 December 2026
 
-Instability on Airtel Kenya identified 31 December 2026 and escalated to the operator; open at capture.
+Payment firm pawaPay reported instability on Airtel services in Kenya on 31 December. It said it had escalated the problem to the operator.
 
 </div>
 
 </div>
 
 ### Registries
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Waiver of birth and death certificate fees</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[How Kenya's digital birth registration system will work](https://nation.africa/kenya/news/how-kenya-s-digital-birth-registration-system-will-work--5663174)** — Daily Nation, 9 November 2026
-
-Immigration PS Belio Kipsang told Kenyan MPs that birth and death certificate fees will be waived by Gazette notice, the Daily Nation reported on 9 November 2026. Within 30 days, civil registration is to link to the hospital system. Every newborn would then get a Unique Personal Identifier. Electronic birth notification is piloted in Nairobi and Bomet and is due to reach over 7,500 public hospitals.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Marriage, divorce and adoption registration system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya moves to digitize marriage, divorce and adoption services](https://www.pulse.co.ke/story/kenya-moves-to-digitize-marriage-divorce-and-adoption-services-2026111718492406540)** — Pulse Kenya, 17 November 2026
-
-Kenya's ICT Authority issued an international tender on 17 November 2026. The system would cover marriage registration, divorce case records, licensing of ministers of faith and adoption services. It is to exchange data with eCitizen, IPRS, the Judiciary and the Registrar of Societies. The World Bank's KDEAP funds it. Bids close on 14 January 2027.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Kenya launches Ksh. 26B digital push to modernize courts, marriage registration & prisons](https://hapakenya.com/2026/12/22/kenya-launches-ksh-26b-digital-push-to-modernize-courts-marriage-registration-prisons/)** — HapaKenya, 22 December 2026
-
-Summarised under [New investments](#new-investments).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Independent assessment of the Ardhisasa land system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Consultancy Services for the Comprehensive Assessment of the National Land Information Management System (Ardhisasa)](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00484656)** — World Bank (Kenya State Department for Lands and Physical Planning), 30 November 2026
-
-Kenya's State Department for Lands published a request for expressions of interest on 30 November 2026. It seeks an independent assessment of the Ardhisasa land information system. The assessment covers architecture, interoperability, workflows, data, infrastructure and cybersecurity. The World Bank-financed HOFLASI project (P513352) pays for it. The notice states no sum.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -3032,6 +2198,20 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Marriage, divorce and adoption registration system</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Kenya launches Ksh. 26B digital push to modernize courts, marriage registration & prisons](https://hapakenya.com/2026/12/22/kenya-launches-ksh-26b-digital-push-to-modernize-courts-marriage-registration-prisons/)** — HapaKenya, 22 December 2026
+
+Summarised under [New investments](#new-investments).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">National Land Commission process automation</p>
 
 <div class="bulletin-item" markdown="1">
@@ -3059,112 +2239,6 @@ Summarised under [Registries](#registries).
 </div>
 
 ### Sectoral management information systems
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic Community Health Information System (eCHIS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digitizing health campaigns: lessons from Benin, DRC, Kenya, and Nigeria](https://www.clintonhealthaccess.org/report/digitizing-health-campaigns/)** — Clinton Health Access Initiative, 1 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
-
-The Clinton Health Access Initiative reports on digitising health campaigns in Benin, the DRC, Kenya and Nigeria between 2021 and 2025. It says 24 million people were reached, and that in Kano the cost per person fell from US$0.20 to US$0.12. The report closes with five lessons.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Intelligence and Analytics Centre (health)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Africa Health Data Forum Opens in Nairobi with Focus on Strengthening Health Systems Through Data](https://www.health.go.ke/africa-health-data-forum-opens-nairobi-focus-strengthening-health-systems-through-data)** — Ministry of Health (Kenya), 10 November 2026
-
-The Health Cabinet Secretary announced a National Intelligence and Analytics Centre under the Digital Health Agency. He opened the first Africa Health Data Forum in Nairobi. Over 33 million Kenyans have registered with the Social Health Authority through Afya Yangu.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Kenya Education Management Information System</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ghost students? Puzzle of 2 million primary school learners missing from ministry records](https://nation.africa/kenya/news/education/ghost-students-puzzle-of-2-million-primary-school-learners-missing-from-ministry-records-5667184)** — Daily Nation, 12 November 2026
-
-As at 10 November 2026, KEMIS held about 5.06 million primary learners against an expected 7.2 million. A ministry official said some registered schools show no learners, and the ministry is investigating why. Senior schools hold 3.26 million of an expected 3.5 million, and junior schools 3.18 million. The ministry has warned that schools not entering learners in KEMIS risk their capitation funding.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ghost schools, learners scandal: Senior education officials face arrests](https://nation.africa/kenya/news/education/ghost-schools-learners-senior-education-officials-face-arrests-11265658)** — Daily Nation, 31 December 2026
-
-Audit found about 800,000 ghost learners and nearly 200 paper schools; KEMIS holds 5.05m of 7.2m primary.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Migration of contracted health facilities from the insurer's provider portal to the health management information system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Who switched off Murang'a health portal? State agencies distance themselves from move](https://nation.africa/kenya/counties/muranga/who-switched-off-murang-a-health-portal--5674470)** — Daily Nation, 18 November 2026
-
-In affidavits reported on 18 November 2026, three Kenyan health bodies told the High Court they neither own nor control Murang'a County's Afya.KE system. They are the ministry, the Digital Health Agency and the Social Health Authority. They said they did not switch it off. The agency said Afya.KE was never submitted for certification. The court has yet to determine who disabled the platform.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Murang'a county AfyaKE medical records system</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Who switched off Murang'a health portal? State agencies distance themselves from move](https://nation.africa/kenya/counties/muranga/who-switched-off-murang-a-health-portal--5674470)** — Daily Nation, 18 November 2026
-
-Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SHA Oncology Module</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Government streamlines cancer treatment with single SHA approval](https://www.kenyanews.go.ke/government-streamlines-cancer-treatment-with-single-sha-approval/)** — Kenya News Agency, 20 November 2026
-
-Kenya's Health Cabinet Secretary announced on 20 November 2026 that cancer patients no longer need Social Health Authority approval for each treatment cycle. One approval covers a care plan at any contracted hospital. The reform runs through the Digital Health Agency's SHA Oncology Module for 54,465 patients.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Integrated Correctional Management Information System</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya prisons, probation services set for digital overhaul](https://www.kbc.co.ke/kenya-prisons-probation-services-set-for-digital-overhaul/)** — Kenya Broadcasting Corporation, 23 November 2026
-
-Kenya's State Department for Correctional Services is fast-tracking an Integrated Correctional Management Information System. The World Bank funds it under the Kenya Digital Economy Acceleration Project. Principal Secretary Salome Beacco said the aim is one digital platform for prisons and probation within the current financial year.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -3280,7 +2354,7 @@ Kenya's Social Health Authority told health facilities on 21 December 2026 to si
 
 **[Inside the paperwork mountain at the centre of SHA hospital contracts standoff](https://nation.africa/kenya/health/sha-hospital-contracts-standoff-11265112)** — Daily Nation, 30 December 2026
 
-SHA contracts require a data-protection certificate; facilities lacking it get one-year conditional terms.
+Kenya's Social Health Authority listed a data protection commissioner's certificate among hospital contracting documents. It offered one-year conditional contracts to facilities lacking it or any of four others, and 779 facilities had yet to return contracts.
 
 </div>
 
@@ -3316,6 +2390,20 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Kenya Education Management Information System</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ghost schools, learners scandal: Senior education officials face arrests](https://nation.africa/kenya/news/education/ghost-schools-learners-senior-education-officials-face-arrests-11265658)** — Daily Nation, 31 December 2026
+
+Kenya's Education Cabinet Secretary said findings on inflated school enrolment have gone to criminal investigators, and some principals and officials are suspended. An audit found more than 800,000 non-existent learners on government records.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">National verification of school enrolment records</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -3332,63 +2420,13 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Copyright royalty collection on eCitizen</p>
+<p class="monthly-story__name">Digital Transformation Centre II programme</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[E-citizen royalty system fully operational as MPs seeks accountability](https://sports.thestar.ke/news/2026-11-04-e-citizen-royalty-system-fully-operational-as-mps-seeks-accountability)** — The Star (Kenya), 4 November 2026
+**[Kenya & EU partners launch Phase II of Digital Transformation Center to accelerate inclusive digital economy](https://hapakenya.com/2026/12/02/kenya-eu-partners-launch-phase-ii-of-digital-transformation-center-to-accelerate-inclusive-digital-economy/)** — HapaKenya, 2 December 2026
 
-Kenya's Directorate of eCitizen told the National Assembly's Sports and Culture Committee that copyright royalty collection now runs fully through eCitizen. The National Treasury remits collections twice a week to licensed collective management organisations, split 70% royalties and 30% administration. PAVRISK was named the only fully compliant organisation; the hearing date is not stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">e-Government Procurement system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[IPF and Treasury Review Kenya’s Electronic Government Procurement (e-GP) Progress as Reform enters Second Year - Institute of Public Finance](https://ipfglobal.or.ke/ipf-and-treasury-review-kenyas-electronic-government-procurement-e-gp-progress-as-reform-enters-second-year/)** — Institute of Public Finance Kenya, 4 November 2026
-
-Treasury Cabinet Secretary John Mbadi told a partners' meeting with the Institute of Public Finance on 4 November 2026 that Kenya's eGP system has onboarded over 1,500 procuring entities and 45,000 suppliers. Contracts worth about KSh 18.3 billion have been processed through it. He set four priorities for the next phase of the reform.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Alarm as 95pc State entities shun e-procurement system](https://www.businessdailyafrica.com/bd/economy/alarm-as-95pc-state-entities-shun-e-procurement-system-11215870)** — Business Daily, 15 November 2026
-
-More than 95% of Kenyan state entities have not taken up the electronic system for tendering, Business Daily reported. National Treasury data showed 1,546 procuring entities on the platform at the end of June 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Membership of the Digital Public Goods Alliance and the 50-in-5 campaign</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Kenya's Accession to the Digital Public Goods Alliance and the 50-in-5 Campaign](https://www.ict.go.ke/kenyas-accession-digital-public-goods-alliance-and-50-5-campaign)** — Ministry of Information, Communications and the Digital Economy (Kenya), 17 November 2026
-
-Summarised under [Technical Capacity](#technical-capacity).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Kenya Sovereign Open Source Digital Stack (KenStack)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya Joins the Digital Public Goods Alliance](https://www.digitalpublicgoods.net/blog/kenya-joins-the-digital-public-goods-alliance)** — Digital Public Goods Alliance, 18 November 2026
-
-Kenya's Ministry of Information, Communications and the Digital Economy joined the Digital Public Goods Alliance, announced in Paris on 18 November 2026. Its roadmap raises open-source training from 70 to over 200 civil servants. It deploys the KenStack sovereign open-source stack at the Konza National Data Centre. It nominates two homegrown solutions for assessment against the DPG Standard.
+Phase II of the Digital Transformation Center in Kenya was launched with Germany, France, Estonia and the European Union, with the Cabinet Secretary for Information, Communications and the Digital Economy officiating. The phase runs from 2026 to 2029 and covers AI and data governance, digital jobs and digital public infrastructure. GIZ, ESTDEV and Expertise France are the implementers.
 
 </div>
 
@@ -3397,14 +2435,6 @@ Kenya's Ministry of Information, Communications and the Digital Economy joined t
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Election technology tender award to Miru Systems</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya court asked to block Smartmatic election tech award](https://www.biometricupdate.com/202611/kenya-court-asked-to-block-smartmatic-election-tech-award)** — Biometric Update, 26 November 2026
-
-Kenya's High Court agreed to hear urgently a petition against the IEBC's award of a KSh 17.6 billion (USD 136 million) election technology contract to Smartmatic. The petition cites a US bribery indictment and a rival bid KSh 3 billion lower. Directions are set for 30 November.
-
-</div>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
@@ -3490,7 +2520,7 @@ Summarised under [Public debate and participation in policymaking](#public-debat
 
 **[Long road to 2027 election technology provider: Inside five legal battles over Sh14.3bn bid](https://nation.africa/kenya/news/2027-election-technology-legal-battles-over-sh14-3bn-bid--11264348)** — Daily Nation, 30 December 2026
 
-Five challenges since August put IEBC about three months behind on its Sh14.3bn election kit tender.
+Kenya's electoral commission has faced five challenges to its Sh14.3 billion election technology tender, leaving procurement about three months behind. The procurement review board has cleared it to proceed with Miru Systems.
 
 </div>
 
@@ -3506,57 +2536,7 @@ Summarised under [Public debate and participation in policymaking](#public-debat
 
 **[Six legal battles later, IEBC’s Sh14.3bn elections technology deal faces fresh hurdle](https://nation.africa/kenya/news/politics/iebc-2027-elections-technology-deal-faces-fresh-hurdle-11266024)** — Daily Nation, 31 December 2026
 
-Stay on contract signing pending Smartmatic's review; IEBC to show progress; mention set for 12 January 2027.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">High Court petition on eCitizen collections (HCCHRPET/E015/2026)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[High Court orders banks, agencies to preserve eCitizen records in Sh9.4 billion probe](https://eastleighvoice.co.ke/news/428879/high-court-orders-banks-agencies-to-preserve-ecitizen-records-in-sh94-billion-probe)** — The Eastleigh Voice, 27 November 2026
-
-Kenya's High Court ordered agencies, banks and private entities linked to eCitizen to preserve the platform's collection, settlement and disbursement records on 26 November 2026. A petition queries about KSh 9.4 billion, including KSh 6.3 billion through Pesaflow and Equity Bank accounts. The hearing is set for 16 December 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital One-Stop Centre (investment promotion)</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Kenya Government and Private Sector Agree on Actions to Advance Digital Economy](https://techafricanews.com/2026/11/30/kenya-government-private-sector-actions-advance-digital-economy/)** — Tech Africa News, 30 November 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital Transformation Centre II programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Second Phase of the Digital Transformation Centre (DTC) Kenya Officially Launched](https://ict.go.ke/second-phase-digital-transformation-centre-dtc-kenya-officially-launched)** — Kenya Ministry of Information, Communications and the Digital Economy, 30 November 2026
-
-Kenya's Cabinet Secretary for Information, Communications and the Digital Economy, William Kabogo Gitau, launched the second phase of the Digital Transformation Centre on 30 November 2026. Envoys of the European Union, France, Estonia and Germany attended. Phase one began in May 2023 with three partners.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya & EU partners launch Phase II of Digital Transformation Center to accelerate inclusive digital economy](https://hapakenya.com/2026/12/02/kenya-eu-partners-launch-phase-ii-of-digital-transformation-center-to-accelerate-inclusive-digital-economy/)** — HapaKenya, 2 December 2026
-
-Phase II of the Digital Transformation Center in Kenya was launched with Germany, France, Estonia and the European Union, with the Cabinet Secretary for Information, Communications and the Digital Economy officiating. The phase runs from 2026 to 2029 and covers AI and data governance, digital jobs and digital public infrastructure. GIZ, ESTDEV and Expertise France are the implementers.
+Kenya's High Court stopped the electoral commission signing its Sh14.3 billion election technology contract with Miru Systems. The stay holds while Smartmatic's judicial review is pending, with a mention set for 12 January 2027.
 
 </div>
 
@@ -3838,34 +2818,6 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Vihiga County Land Information System</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[From paper files to fingertips Vihiga unleashes digital revolution](https://www.kenyanews.go.ke/from-paper-files-to-fingertips-vihiga-unleashes-digital-revolution/)** — Kenya News Agency, 6 November 2026
-
-Vihiga County held its first ICT Day and Digital Innovation Expo, reported on 6 November 2026. Governor Wilber Ottichilo said procurement, job applications and payments are now fully online and that the health workforce is integrated into digital systems. He said the county Land Information System is 70 percent complete.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Konza-Makueni emergency response memorandum</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Konza Technopolis to Deploy Smart Technologies for Emergency Management](https://techafricanews.com/2026/11/23/konza-technopolis-to-deploy-smart-technologies-for-emergency-management/)** — Tech Africa News, 23 November 2026
-
-Kenya's Technopolis Development Authority and Makueni County signed a memorandum of understanding on emergency response at Konza Technopolis, reported on 23 November 2026. It provides for firefighting and ambulance services, training for emergency staff and community safety awareness. The agreement also covers IoT sensors, real-time monitoring and data analytics for early warning and coordination.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Nairobi electronic construction permitting system</p>
 
 <div class="bulletin-item" markdown="1">
@@ -3906,41 +2858,13 @@ Kenya's counties paid Sh1.13 billion through manual payrolls from July to Septem
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Google DeepMind and Fab AI teacher tools partnership</p>
+<p class="monthly-story__name">Kenya AI and Other Emerging Technologies Policy 2026</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Empowering Educators and Learners in Sub-Saharan Africa](https://blog.google/intl/en-africa/company-news/outreach-and-initiatives/empowering-educators-and-learners-in-sub-saharan-africa-2026/)** — Google, 4 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+**[Comesa races to harmonise AI rules as technology outpaces readiness](https://www.the-star.co.ke/business/markets/2026-12-03-comesa-races-to-harmonise-ai-rules-as-technology-outpaces-readiness)** — The Star (Kenya), 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Google DeepMind and Fab AI will build open Gemma-based AI tools for teachers in Kenya, Ghana and South Africa, Google announced. Google.org and the Gates Foundation fund the work, which first targets up to 500 teachers and 15,000 students. Google also opened its AI Educator Series in South Africa with SACE.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">WayaWaya Banking</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya's WayaWaya partners with Choice Bank to launch AI-powered banking services](https://techcabal.com/2026/11/06/wayawaya-partners-choice-bank/)** — TechCabal, 6 November 2026
-
-Kenyan fintech WayaWaya announced a partnership with Choice Bank on 6 November 2026 to offer AI-personalised banking. The microfinance bank provides the regulated accounts, multi-currency holding and transfers. WayaWaya's AI reads customers' transaction patterns to shape the interface.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">High Court petition on the absence of AI regulation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Court puts State on notice over use of AI in public services](https://nation.africa/kenya/news/court-puts-state-on-notice-over-use-of-ai-in-public-services--5671740)** — Daily Nation, 15 November 2026
-
-Kenya's High Court gave the government six months to complete a national policy and legal framework for the use of artificial intelligence. Justice Edward Muriithi declined to order Parliament to enact legislation within 90 days.
+Comesa is drafting a regional AI strategy, model policy guidelines and a regulatory framework. They would cover its 21 member states. A workshop in Nairobi from 2 to 4 December 2026 is reviewing the drafts. They then go to Comesa's policy organs. The Star reports that Kenya's AI and Emerging Technologies Policy awaits Cabinet approval. Its launch is set for February 2027.
 
 </div>
 
@@ -3956,27 +2880,13 @@ Kenya's government plans to start drafting an AI bill in January 2027, Innovatio
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Mahakama AI judicial research tool</p>
+<p class="monthly-story__name">Privacy-preserving AI training for the national AI accelerator (UNDP and FLock.io)</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Mahakama AI: Judiciary pilots AI tool to tackle chronic case backlog](https://www.the-star.co.ke/news/2026-11-19-judiciary-pilots-ai-tool-to-tackle-case-backlog)** — The Star, 19 November 2026
+**[UNDP announces third cohort of the SDG Blockchain Accelerator](https://innovation.eurasia.undp.org/undp-announces-third-cohort-of-the-sdg-blockchain-accelerator/)** — UNDP Innovation for Development, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
-In November 2026 Kenya's Judiciary reported piloting Mahakama AI, an internal legal research tool for judges. By end-June 2026, 579,954 cases were pending, 341,412 of them for over three years. It had 244 legal researchers in post against an approved 650.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">African Next Voices Kenyan speech corpus</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Why Does Voice AI Still Struggle With Kenyans' Speech?](https://spectrum.ieee.org/swahili-speech-recognition)** — IEEE Spectrum, 24 November 2026
-
-A March 2026 preprint put the word-error rate for read Swahili speech at 3.24%. Models make more errors when Kenyans mix Swahili and English, use Sheng slang or speak amid noise. New datasets cited include African Next Voices, with 9,000 hours, and Google's Waxal, with 11,000.
+UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerator. The teams work on payments, digital identity, supply-chain traceability, data privacy, and AI and decentralised cloud. Projects include a programme tracker for 22 municipalities with the UN Joint Office in Cabo Verde and a privacy-preserving AI training pilot in Kenya. Pilots run from December 2026 to June 2027.
 
 </div>
 
@@ -3985,14 +2895,6 @@ A March 2026 preprint put the word-error rate for read Swahili speech at 3.24%. 
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Kenya Artificial Intelligence Bill 2026</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[The Senate (13th Parliament), Bills Tracker updated as at 27th November, 2026](https://www.parliament.go.ke/sites/default/files/2026-11/Bills%20Tracker%20updated%20as%20at%2027.11.2026.pdf)** — Parliament of Kenya, The Senate, 27 November 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -4007,100 +2909,6 @@ The Senate's ICT committee tabled a report on 7 October 2026. It recommends that
 **[Kenya’s AI law has a court deadline, an election and no draft](https://innovation-village.com/kenyas-ai-law-has-a-court-deadline-an-election-and-no-draft/)** — Innovation Village, 22 December 2026
 
 Summarised under [AI](#ai).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Government AI Bill</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Govt admits Kenya has no dedicated AI budget despite growing risks](https://peopledaily.digital/news/govt-admits-kenya-has-no-dedicated-ai-budget-despite-growing-risks)** — People Daily (Kenya), 28 November 2026
-
-Kenya's ICT ministry told MPs on 27 November 2026 that the 2026/27 national budget has no dedicated allocation for AI. It plans to send the draft AI and Other Emerging Technologies Policy to Cabinet by December 2026. It plans to begin work on an AI Bill with the Attorney-General in January 2027.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Kenya’s AI law has a court deadline, an election and no draft](https://innovation-village.com/kenyas-ai-law-has-a-court-deadline-an-election-and-no-draft/)** — Innovation Village, 22 December 2026
-
-Summarised under [AI](#ai).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Kenya AI and Other Emerging Technologies Policy 2026</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Govt admits Kenya has no dedicated AI budget despite growing risks](https://peopledaily.digital/news/govt-admits-kenya-has-no-dedicated-ai-budget-despite-growing-risks)** — People Daily (Kenya), 28 November 2026
-
-Summarised under [AI](#ai).
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Comesa races to harmonise AI rules as technology outpaces readiness](https://www.the-star.co.ke/business/markets/2026-12-03-comesa-races-to-harmonise-ai-rules-as-technology-outpaces-readiness)** — The Star (Kenya), 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Comesa is drafting a regional AI strategy, model policy guidelines and a regulatory framework. They would cover its 21 member states. A workshop in Nairobi from 2 to 4 December 2026 is reviewing the drafts. They then go to Comesa's policy organs. The Star reports that Kenya's AI and Emerging Technologies Policy awaits Cabinet approval. Its launch is set for February 2027.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Kenya’s AI law has a court deadline, an election and no draft](https://innovation-village.com/kenyas-ai-law-has-a-court-deadline-an-election-and-no-draft/)** — Innovation Village, 22 December 2026
-
-Summarised under [AI](#ai).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AI-assisted chest X-ray screening for tuberculosis</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AI budget gap raises election preparedness fears](https://www.standardmedia.co.ke/national/article/2001563284/ai-budget-gap-raises-election-preparedness-fears)** — The Standard, 29 November 2026
-
-Kenya's ICT ministry told MPs the 2026/27 budget has no dedicated allocation for AI, The Standard reported on 29 November 2026. The draft AI policy is due at Cabinet by December 2026. Work on an AI Bill is to start in January 2027.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AI-assisted rainfall forecasting, Kenya Meteorological Department</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[AI budget gap raises election preparedness fears](https://www.standardmedia.co.ke/national/article/2001563284/ai-budget-gap-raises-election-preparedness-fears)** — The Standard, 29 November 2026
-
-Summarised under [AI](#ai).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Privacy-preserving AI training for the national AI accelerator (UNDP and FLock.io)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[UNDP announces third cohort of the SDG Blockchain Accelerator](https://innovation.eurasia.undp.org/undp-announces-third-cohort-of-the-sdg-blockchain-accelerator/)** — UNDP Innovation for Development, 3 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerator. The teams work on payments, digital identity, supply-chain traceability, data privacy, and AI and decentralised cloud. Projects include a programme tracker for 22 municipalities with the UN Joint Office in Cabo Verde and a privacy-preserving AI training pilot in Kenya. Pilots run from December 2026 to June 2027.
 
 </div>
 
@@ -4158,6 +2966,34 @@ The Kenya AI Accelerator Programme showcased 20 AI use cases from local develope
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Government AI Bill</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Kenya’s AI law has a court deadline, an election and no draft](https://innovation-village.com/kenyas-ai-law-has-a-court-deadline-an-election-and-no-draft/)** — Innovation Village, 22 December 2026
+
+Summarised under [AI](#ai).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">High Court petition on the absence of AI regulation</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Kenya’s AI law has a court deadline, an election and no draft](https://innovation-village.com/kenyas-ai-law-has-a-court-deadline-an-election-and-no-draft/)** — Innovation Village, 22 December 2026
+
+Summarised under [AI](#ai).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">NeuralSight AI radiology tool</p>
 
 <div class="bulletin-item" markdown="1">
@@ -4188,34 +3024,6 @@ A Novara Consulting Group critique found no public evidence that anyone checked 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Government sale of a 15% stake in the largest telco</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Vodafone Group Plc, H1 FY27 Results (six months ended 30 September 2026)](https://www.vodafone.com/~/media/Files/V/vodafone/corp/results-and-presentations/vodafone-h1-fy27-results-announcement.pdf)** — Vodafone Group Plc, 10 November 2026
-
-Vodafone's H1 FY27 results say Kenya's Court of Appeal ordered on 13 October 2026 that the Safaricom stake stay as it is pending appeal. Vodafone Kenya holds the 15% bought from the Government for KES 204 billion. Vodafone expects an appeal date by end-December 2026 and has received KES 9 billion in contested dividends.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ICT sector contribution to the economy</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Kenya Government and Private Sector Agree on Actions to Advance Digital Economy](https://techafricanews.com/2026/11/30/kenya-government-private-sector-actions-advance-digital-economy/)** — Tech Africa News, 30 November 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Telkom Kenya repositioning as an infrastructure company</p>
 
 <div class="bulletin-item" markdown="1">
@@ -4229,20 +3037,6 @@ Telkom Kenya's chief executive said the company is shifting from retail mobile t
 </div>
 
 ### Innovation ecosystem
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">develoPPP Ventures</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Call for applications Ventures – develoPPP](https://www.developpp.de/en/application/ventures/)** — develoPPP (BMZ programme), 15 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
-
-The develoPPP Ventures call runs from 15 November to 31 December 2026 in Egypt, Kenya, Nigeria, Rwanda, South Africa and Tanzania. Egyptian start-ups can apply for the first time, for 100,000 euros in catalytic funding. Applicants need initial revenues and a scalable model with development relevance.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -4358,7 +3152,7 @@ A Heifer International Kenya study finds that a financing gap holds back youth-l
 
 **[Skilled but struggling: Can digital platforms help Kenyans find more work?](https://www.standardmedia.co.ke/business/article/2001565067/skilled-but-struggling-can-digital-platforms-help-kenyans-find-more-work)** — The Standard, 29 December 2026
 
-Asazia's miGuy app lists 2,500+ services in five Kenyan towns; informal sector employed 18.1m in 2025.
+Kenyan firm Asazia Technologies has launched miGuy, an app that connects customers with skilled workers and businesses. It lists more than 2,500 services and targets five markets, including Nairobi and Mombasa.
 
 </div>
 
@@ -4413,20 +3207,6 @@ Kenya asked the China-led World AI Cooperation Organization for help, CIO Africa
 </div>
 
 ### Training and skills
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">NYOTA AGPO Digital Training Programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Government launches NYOTA AGPO Digital Training for 600,000 entrepreneurs](https://www.kbc.co.ke/government-launches-nyota-agpo-digital-training-for-600000-entrepreneurs/)** — KBC Digital, 4 November 2026
-
-Kenya's State Department for MSMEs launched the NYOTA AGPO Digital Training Programme, reported on 4 November 2026. The free 10-week self-paced course targets more than 600,000 young entrepreneurs and teaches registration and bidding on the government's IFMIS and e-GP procurement systems. Enrolment is by USSD, with a subsidised Safaricom data bundle.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -4602,20 +3382,6 @@ Some 130 residents of Tiaty, half of them women, completed a two-week digital sk
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">UNESCO Chair on Ethical Artificial Intelligence, Rongo University</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Rongo University awarded UNESCO chair on ethical artificial intelligence](https://www.standardmedia.co.ke/health/tech-innovation/article/2001562593/rongo-university-awarded-unesco-chair-on-ethical-artificial-intelligence)** — The Standard, 19 November 2026
-
-Rongo University was awarded a UNESCO Chair on Ethical Artificial Intelligence for 2027 to 2031, reported on 19 November 2026. It will run the chair with Germany's RWTH Aachen University under the UNESCO/UNITWIN programme. Prof Fredrick Ogenga is chairholder. Research covers ethical AI for climate action and digital peacebuilding.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Research on alternative media and election misinformation</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -4637,34 +3403,6 @@ Summarised under [Public debate and participation in policymaking](#public-debat
 </nav>
 
 ### Access to services
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AbiliSpace</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Group raises alarm over digital exclusion in pastoralist counties](https://www.standardmedia.co.ke/national/article/2001561441/group-raises-alarm-over-digital-exclusion-in-pastoralist-counties)** — The Standard, 3 November 2026
-
-The Grassroots Disability Agenda launched a survey report in Nairobi on digital exclusion of persons with disabilities in Garissa, Kajiado and Marsabit counties. It cites device and data costs, inaccessible services, limited skills, online safety risks and weak policy implementation. The report sets out ten policy actions for government, regulators and technology providers.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Fuliza overdraft disbursement</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Safaricom makes more from M-PESA overdrafts as borrower numbers surge](https://techcabal.com/2026/11/05/safaricom-fuliza-m-pesa-revenue-rise/)** — TechCabal, 5 November 2026
-
-Safaricom said Fuliza, its M-PESA overdraft service, earned KES 4.9 billion in the six months to September 2026, up 86%. Borrowers reached 17.2 million, while the average advance fell 24.6% to KES 192. Fuliza supplied about 71% of revenue from Safaricom's six lending products.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -4769,28 +3507,8 @@ Samsung said over two million people bought its phones in Kenya on instalment pl
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
-<a href="#national-statistics">National statistics</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#open-data">Open data</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#geospatial-data">Geospatial data</a>
 </nav>
-
-### National statistics
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">2029 Population and Housing Census</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PS Makokha Seeks Ksh 18.6B for Preparations Ahead of 2029 National Census](https://www.kenyans.co.ke/news/129690-ps-makokha-seeks-ksh-186b-preparations-ahead-2029-national-census)** — Kenyans.co.ke, 26 November 2026
-
-Kenya's State Department for Economic Planning told MPs it needs KSh19.147 billion in 2027/28 to prepare for the 2029 census. Only KSh500 million is proposed. MPs questioned the request, citing low spending of the department's current budget.
-
-</div>
-
-</div>
 
 ### Open data
 
@@ -4808,32 +3526,12 @@ Mzalendo Trust's 2026 Parliamentary Scorecard, released on 6 December, reports g
 
 </div>
 
-### Geospatial data
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Earth Observation Innovation Labs</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Data Governance in Africa – Supporting development-oriented and human-centric data regulation, use and infrastructure in Africa](https://www.expertisefrance.fr/en/projects/data-governance-africa-supporting-development-oriented-and-human-centric-data-regulation)** — Expertise France, 17 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Expertise France's project page describes its part in the Data Governance in Africa Initiative. The EU funds the programme with EUR 60 million under its Global Gateway strategy. Expertise France supports Earth Observation labs with the Kenya Space Agency and AI work for agritech startups. It also builds data and AI tools for customs and tax authorities in Benin, Côte d'Ivoire and Senegal.
-
-</div>
-
-</div>
-
 ## Geopolitics
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
 <a href="#us-hyperscaler-activities">US / hyperscaler activities</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#china-activities">China activities</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#eu-activities">EU activities</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#digital-sovereignty">Digital sovereignty</a>
 </nav>
 
 ### US / hyperscaler activities
@@ -4880,29 +3578,7 @@ Kenya and the United States signed a bilateral strategic framework in December 2
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Proposed Chinese grant for the Eldoret AI Cloud Data Project</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya seeks Chinese support for digital economy and AI development](https://www.kbc.co.ke/kenya-seeks-chinese-support-for-digital-economy-and-ai-development/)** — Kenya Broadcasting Corporation, 5 November 2026
-
-Kenya's ICT Cabinet Secretary William Kabogo and Chinese Ambassador Guo Haiyan discussed a proposed US$180 million grant for Phase One of an AI Cloud Data Project in Eldoret, reported on 5 November 2026. They also discussed AI capacity building and faster government digitisation. The grant was under discussion and not committed.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">World Artificial Intelligence Cooperation Organization agreement</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Kenya seeks Chinese support for digital economy and AI development](https://www.kbc.co.ke/kenya-seeks-chinese-support-for-digital-economy-and-ai-development/)** — Kenya Broadcasting Corporation, 5 November 2026
-
-Summarised under [China activities](#china-activities).
-
-</div>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
@@ -4925,46 +3601,6 @@ Kenya is one of ten African founding members of the World Artificial Intelligenc
 **[WAICO AI council: Kenya and nine African states are founders](https://meatechwatch.com/ten-african-states-among-waico-founders-as-ai-council-meets-in-shanghai/)** — MEA Tech Watch, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 Ten African states are founding members of the World Artificial Intelligence Cooperation Organisation, whose first council plenary closed in Shanghai on 19 December 2026. Kenya listed skills, digital infrastructure, responsible governance and public-service uses as its areas for cooperation.
-
-</div>
-
-</div>
-
-### EU activities
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">European data-adequacy decision</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Joint press statement by Commissioner McGrath and Data Commissioner of Kenya Kassait: EU-Kenya adequacy negotiations concluded](https://commission.europa.eu/news-and-media/news/joint-press-statement-michael-mcgrath-commissioner-democracy-justice-rule-law-and-consumer-2026-11-16_en)** — European Commission, DG Justice and Consumers, 16 November 2026
-
-The European Commission and Kenya's Office of the Data Protection Commissioner announced on 16 November 2026 that their negotiations on a mutual adequacy arrangement have concluded. Talks began in 2024. Each side will now start its own procedure to adopt an adequacy decision, which would be the first such arrangement between the EU and an African country.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya and EU Advance Digital Partnership Talks to Unlock Investment Opportunities](https://techafricanews.com/2026/11/16/kenya-eu-digital-partnership-investment-opportunities/)** — TechAfrica News, 16 November 2026
-
-Kenya's ICT Principal Secretary expects technical talks on an EU data-adequacy decision to end positively. He spoke on 13 November 2026 before the EU-Kenya Digital Dialogue. The meeting also covered digital public infrastructure, AI, digital identity and cybersecurity.
-
-</div>
-
-</div>
-
-### Digital sovereignty
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AI Middle Powers (AIM) initiative</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya advances AI Middle Powers initiative to strengthen shared sovereignty and trusted interdependence](https://techreviewafrica.com/news/8550/kenya-advances-ai-middle-powers-initiative-to-strengthen-shared-sovereignty-and-trusted-interdependence)** — Tech Review Africa, 27 November 2026
-
-Kenya's Special Envoy on Technology, Philip Thigo, described the AI Middle Powers initiative at Chatham House in London. He presented it as a plurilateral effort aimed at strategic autonomy, with shared sovereignty as its organising principle. He said countries can cooperate on financing, infrastructure and capacity and diversify technology supply chains.
 
 </div>
 

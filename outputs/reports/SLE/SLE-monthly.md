@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: SLE
 ledger_rows: 37
 not_held: 3
-record: 0fd8253d4065
+record: 5d750b9066c5
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -254,7 +254,7 @@ Sierra Leone's 2025 Auditor-General's report found US$114.27m of importer debts 
 
 **[NCRA Director General Announces Passport-Free Regional Travel for Sierra Leoneans with ECOWAS Biometric ID Cards from January 1, 2027](https://thecalabashnewspaper.com/archives/67490)** — The Calabash Newspaper, 31 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-NCRA: ECOWAS ID card replaces passport in region from 1 January 2027; 93% of population holds a NIN.
+Sierra Leone's civil registration authority says holders of the ECOWAS biometric ID card may travel within the bloc without a passport from 1 January 2027. It puts the share of people with a National Identification Number at about 93%.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: GIN
 ledger_rows: 50
 not_held: 2
-record: 0dd1ac66a7e3
+record: 9bdba61694b1
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -236,7 +236,7 @@ Three young women were arrested in Guinea's Siguiri prefecture on 12 December 20
 
 **[Siguiri : après avoir été pardonnés par le chef de l’État, les quatre mineurs de Danaya regagnent leur village sous escorte officielle](https://mediaguinee.com/2026/12/siguiri-apres-avoir-ete-pardonnes-par-le-chef-de-letat-les-quatre-mineurs-de-danaya-regagnent-leur-village-sous-escorte-officielle/)** — Mediaguinee, 30 December 2026
 
-Four Danaya teenagers held over social-media remarks about the president freed 29 December after pardon.
+Four adolescents held over social media remarks judged insulting to Guinea's head of state were freed on 29 December. Their release followed a presidential pardon.
 
 </div>
 
@@ -744,7 +744,7 @@ Guinea's advertising office says it is setting up a digital platform that gives 
 
 **[Fêtes de fin d’année : la SNG déploie un dispositif spécial pour desservir les îles de Kassa, Soro et Room](https://mediaguinee.com/2026/12/fetes-de-fin-dannee-la-sng-deploie-un-dispositif-special-pour-desservir-les-iles-de-kassa-soro-et-room/)** — Mediaguinee, 30 December 2026
 
-Conakry island ferry tickets go online via billetfacile for the festive season to cut terminal crowding.
+Guinea's national shipping company, SNG, is taking island ferry bookings and ticket sales online through the billetfacile platform. The arrangement covers the festive season from 24 December 2026 to 4 January 2027.
 
 </div>
 
@@ -758,7 +758,7 @@ Conakry island ferry tickets go online via billetfacile for the festive season t
 
 **[Guinée : le METPS présente son bilan 2026, lance « Walibhankhi » et dévoile ses ambitions pour 2027](https://mediaguinee.com/2026/12/guinee-le-metps-presente-son-bilan-2026-lance-walibhankhi-et-devoile-ses-ambitions-pour-2027/)** — Mediaguinee, 31 December 2026
 
-Walibhankhi launched 30 December for jobseekers, employers and workers; 2027 labour-law revision promised.
+Guinea's employment, labour and social protection ministry launched Walibhankhi, a Maison du Travail platform. It is meant to give job seekers, employers and workers access to services and information.
 
 </div>
 

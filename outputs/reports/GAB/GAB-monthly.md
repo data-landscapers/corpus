@@ -1,14 +1,14 @@
 ---
-title: Gabon — News, Nov – Dec 2026
-compiled: 2026-12-31
-period: 2026-11-01 to 2026-12-31
+title: Gabon — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: GAB
-ledger_rows: 66
+ledger_rows: 49
 not_held: 9
-record: d571b67053e8
+record: 6b5b8c107c55
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -26,8 +26,6 @@ record: d571b67053e8
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -52,15 +50,35 @@ record: d571b67053e8
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National artificial-intelligence strategy</p>
+<p class="monthly-story__name">Presidential mission letter setting digital priorities for 2027</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Gabon/Intelligence artificielle : la Stratégie nationale 2026-2030 entre en phase de consolidation](https://agpgabon.ga/gabon-intelligence-artificielle-la-strategie-nationale-2026-2030-entre-en-phase-de-consolidation/)** — Agence Gabonaise de Presse, 28 November 2026
+**[CAP SUR 2027 : CINQ PRIORITÉS POUR ACCÉLÉRER LA TRANSFORMATION NUMÉRIQUE DU GABON](https://economie-numerique.gouv.ga/cap-sur-2027-cinq-priorites-pour-accelerer-la-transformation-numerique-du-gabon/)** — Ministère de l'Économie numérique, de la Digitalisation, de l'Innovation et des Nouvelles Technologies (Gabon), 4 December 2026
 
-Gabon's digital economy ministry and UNDP held a working session on 27 November 2026 on the National AI Strategy for 2026-2030. They set the timetable for its adoption. Review by experts and administrations, re-reading workshops and consultation of the private sector come next. The strategy has five pillars, from data, compute and security to trust, ethics and regulation.
+Gabon's digital economy ministry reported that its technical committee met on 2 December 2026. The committee reviewed five priorities for 2027, set by the president in a mission letter. They cover digital public administration and 4G, 5G and fibre coverage. They also cover national data centres and cybersecurity, startups, and a national digital-skills hub.
 
 </div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Digitalisation and Innovation Strategy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Communiqué final du Conseil des ministres du 15 décembre 2026](https://agpgabon.ga/wp-content/uploads/2026/12/Communique-final-du-15-decembre-2026-JAL-.pdf)** — Présidence de la République gabonaise, 15 December 2026
+
+Gabon's Council of Ministers of 15 December 2026 adopted a decree on the Trésorpay revenue-and-payments platform with the GADIWA citizen wallet. It examined a bill approving a national digitalisation strategy. It also authorised direct negotiation of a public-private partnership for an interoperability platform and single services portal.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National artificial-intelligence strategy</p>
 
 <div class="bulletin-item" markdown="1">
 
@@ -83,34 +101,6 @@ Gabon's digital economy minister presented work on a 2026-2030 national AI strat
 **[IA au Gabon : un usage réel, mais au petit trot](https://union.sonapresse.com/fr/ia-au-gabon-un-usage-reel-mais-au-petit-trot)** — L'Union - Sonapresse, 29 December 2026
 
 Microsoft data put AI use at 15.7% of Gabon's working-age population in the second quarter of 2026, L'Union reports. That is below the world average of 18.8%. The government presented a 2026-2030 national strategy on 18 December.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Presidential mission letter setting digital priorities for 2027</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[CAP SUR 2027 : CINQ PRIORITÉS POUR ACCÉLÉRER LA TRANSFORMATION NUMÉRIQUE DU GABON](https://economie-numerique.gouv.ga/cap-sur-2027-cinq-priorites-pour-accelerer-la-transformation-numerique-du-gabon/)** — Ministère de l'Économie numérique, de la Digitalisation, de l'Innovation et des Nouvelles Technologies (Gabon), 4 December 2026
-
-Gabon's digital economy ministry reported that its technical committee met on 2 December 2026. The committee reviewed five priorities for 2027, set by the president in a mission letter. They cover digital public administration and 4G, 5G and fibre coverage. They also cover national data centres and cybersecurity, startups, and a national digital-skills hub.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Digitalisation and Innovation Strategy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Communiqué final du Conseil des ministres du 15 décembre 2026](https://agpgabon.ga/wp-content/uploads/2026/12/Communique-final-du-15-decembre-2026-JAL-.pdf)** — Présidence de la République gabonaise, 15 December 2026
-
-Gabon's Council of Ministers of 15 December 2026 adopted a decree on the Trésorpay revenue-and-payments platform with the GADIWA citizen wallet. It examined a bill approving a national digitalisation strategy. It also authorised direct negotiation of a public-private partnership for an interoperability platform and single services portal.
 
 </div>
 
@@ -190,27 +180,13 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Taxation des logiciels : Camille Lendeme alerte sur les risques d’une application sans cadre adapté](https://www.gabonreview.com/taxation-des-logiciels-camille-lendeme-alerte-sur-les-risques-dune-application-sans-cadre-adapte/)** — GabonReview, 30 December 2026
 
-Customs expert says Gabon's 2026 levy on downloaded software cannot be applied without implementing texts.
+A regional customs expert warned that Gabon cannot apply the 2026 finance law's tax on downloaded software. He cited missing tariff lines, valuation rules, clearance procedures and implementing texts.
 
 </div>
 
 </div>
 
 ### Data protection
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Data protection authority activity</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Données personnelles : L'APDPVP sensibilise à Port-Gentil](https://www.union.sonapresse.com/fr/donnees-personnelles-lapdpvp-sensibilise-port-gentil)** — L'Union - Sonapresse, 12 November 2026
-
-Gabon's data protection authority, the APDPVP, held an awareness day in Port-Gentil on Tuesday 10 November 2026. Only 24 of about 300 businesses in the city are compliant with the data protection law. The authority's president, Joël Dominique Ledaga, reminded controllers of their obligations and citizens of their rights of access, rectification, objection and erasure.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -241,34 +217,6 @@ Gabon's data protection authority, APDPVP, announced on 7 December 2026 an on-si
 </div>
 
 ### Regional collaboration
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">United Nations Convention on Negotiable Cargo Documents (Accra Convention)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gabon : la modernisation documentaire s'impose dans la stratégie de compétitivité du commerce extérieur](https://www.agenceecofin.com/actualites-numerique/0311-143054-gabon-la-modernisation-documentaire-simpose-dans-la-strategie-de-competitivite-du-commerce-exterieur)** — Agence Ecofin, 3 November 2026
-
-Gabon signed the United Nations convention on negotiable cargo documents in Accra on 26 October 2026. The convention covers paper and electronic documents. Agence Ecofin reports that ratification, legal adaptation and connection to a planned foreign-trade single window are still needed.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Candidacy for the International Telecommunication Union Council</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Votes for governance and regulatory bodies close elections for key positions to advance global digital telecommunications](https://www.itu.int/en/mediacentre/Pages/PR-2026-11-16-RRB-Council-Election.aspx)** — International Telecommunication Union, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-The ITU Plenipotentiary Conference in Doha elected 13 African countries to the ITU Council on 16 November 2026. They are Algeria, Côte d'Ivoire, Egypt, Ghana, Kenya, Mauritius, Morocco, Nigeria, Rwanda, Senegal, South Africa, Tanzania and Tunisia. The term is 2027-2030. Ghana, Botswana and Morocco won Africa's three Radio Regulations Board seats.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -358,7 +306,7 @@ Online activist Éric Otsetse and Gide Ondo Ndong were placed in ten-day provisi
 
 **[Voeux du Président de la République à la Nation](https://union.sonapresse.com/fr/voeux-du-president-de-la-republique-la-nation)** — L'Union - Sonapresse, 31 December 2026
 
-Gabon's New Year address ties public-finance modernisation and digitalisation to transparency.
+In his New Year address, Gabon's president said modernising public finance management and digitalisation will help. He expects them to make public action more transparent, traceable and effective.
 
 </div>
 
@@ -371,20 +319,6 @@ Gabon's New Year address ties public-finance modernisation and digitalisation to
 </nav>
 
 ### Connectivity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National backbone concession</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Fibre optique : le Gabon confie l’exploitation du réseau Lambaréné–Mouila à Gabon Fiber](https://techies.ga/article/fibre-optique-le-gabon-confie-lexploitation-du-reseau-lambarenemouila-a-gabon-fiber)** — Techies, 16 November 2026
-
-Gabon Fiber took over operation, maintenance and sales of the Lambaréné–Fougamou–Mouila fibre section on 16 November 2026, under a partnership concluded on 14 September 2026. Digital-economy minister Mark-Alexandre Doumba said the Moov Africa Gabon Telecom partnership raised FCFA 3 billion without state budget funds. It is meant to extend the national backbone from 1,782 to 3,433 km.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -550,27 +484,13 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 **[Transports : la CNT entre en activité avec 223 véhicules](https://union.sonapresse.com/fr/transports-la-cnt-entre-en-activite-avec-223-vehicules)** — L'Union - Sonapresse, 31 December 2026
 
-New state bus company sells daily electronic pass, app top-up and real-time fleet monitoring.
+Gabon's new national transport company, CNT, has started operating with 223 vehicles. Its services include a daily electronic pass, top-up by mobile app and a real-time operations room.
 
 </div>
 
 </div>
 
 ### Registries
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Guichet Numérique de l'Investissement (GNI)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Guide de la Formalisation des Entreprises au Gabon](https://www.investingabon.ga/mediatheque/download/19)** — ANPI-Gabon, 1 November 2026
-
-Gabon's investment promotion agency, ANPI-Gabon, published a November 2026 guide to business formalisation, from registration to deregistration. It sets a target of registering a business within 48 hours when the file is complete. It also shows which files can be handled on the online investment desk.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -590,20 +510,6 @@ Summarised under [Domestic budget appropriations and expenditure](#domestic-budg
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">AGRI-TRACK 241 agricultural data platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gabon/Agriculture : AGRI-TRACK 241, une plateforme numérique pour accompagner la filière avicole](https://agpgabon.ga/gabon-agriculture-agri-track-241-une-plateforme-numerique-pour-accompagner-la-filiere-avicole/)** — Agence Gabonaise de Presse, 7 November 2026
-
-Gabon's agriculture and digital-economy ministries signed a cooperation protocol on 3 November 2026 to deploy AGRI-TRACK 241, a platform for agricultural data. AGP reported it on 7 November 2026. Its first module, SYSTEP, will support 150 poultry farms, starting with a cohort of 79. This is ahead of a halt to broiler imports set for 1 January 2027.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Fichier unique de reference (FUR) civil-service HR and payroll system</p>
 
 <div class="bulletin-item" markdown="1">
@@ -620,43 +526,13 @@ Gabon's civil service ministry reviewed work on its Single Reference File for pu
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">CPPF BAANA portal for the school allowance</p>
+<p class="monthly-story__name">Electronic monitoring of offenders</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Allocation de rentrée scolaire 2027-2028 : la CPPF accélère sa révolution numérique](https://www.gabonreview.com/allocation-de-rentree-scolaire-2027-2028-la-cppf-accelere-sa-revolution-numerique/)** — GabonReview, 6 November 2026
+**[Surpopulation carcérale et bracelet électronique : le Gabon prépare l’exécution des peines hors de prison](https://www.gabonreview.com/surpopulation-carcerale-et-bracelet-electronique-le-gabon-prepare-lexecution-des-peines-hors-de-prison/)** — GabonReview, 6 December 2026
 
-Gabon's civil-service pension and family fund (CPPF) opened collection of school certificates for the 2027-2028 school allowance on 5 November 2026. Parents and heads enter them online on the BAANA platform. Greater Libreville goes paperless, and the campaign closes on 1 February 2027. The previous round covered 71,412 beneficiaries and XAF 4.36 billion.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gabon/Prestations familiales/Mouila : la CPPF sensibilise les agents publics au nouveau mode de gestion des certificats de scolarité - AGP - Agence Gabonaise de Presse](https://agpgabon.ga/gabon-prestations-familiales-mouila-la-cppf-sensibilise-les-agents-publics-au-nouveau-mode-de-gestion-des-certificats-de-scolarite/)** — AGP - Agence Gabonaise de Presse, 17 November 2026
-
-The state employees' pension and family benefits fund (CPPF) held a briefing in Mouila on 17 November 2026 on its Baana platform. School certificates must be completed online, and the platform was launched nationwide on 16 November 2026. A provincial official said no manual certificate would be approved for Mouila pupils this year.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gabon/Prestations familiales/Koulamoutou : la CPPF prépare la digitalisation du paiement des frais de rentrée scolaire dès 2027 - AGP - Agence Gabonaise de Presse](https://agpgabon.ga/gabon-prestations-familiales-koulamoutou-la-cppf-prepare-la-digitalisation-du-paiement-des-frais-de-rentree-scolaire-des-2027/)** — AGP - Agence Gabonaise de Presse, 18 November 2026
-
-The pensions and family benefits fund CPPF briefed school heads in Koulamoutou on 18 November 2026. From 2027, school-start fees for pensioners' children are to be paid digitally. Parents and schools in areas with internet coverage must register on the Baana platform.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National monitoring and evaluation guide on SNISE</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Le Gabon se dote d’un Guide national de suivi-évaluation des projets de développement](https://www.gabonews.com/fr/actus/infrastructures/article/le-gabon-se-dote-d-un-guide-national-de-suivi)** — Gabonews, 13 November 2026
-
-Gabon's Commissariat général au Plan presented a national monitoring-and-evaluation guide for policies, programmes and projects on 11 November 2026, prepared with UNDP. The guide is to run on SNISE, a module of the SIGIP public-investment management system. Field data would be collected digitally on tablets using KoboToolbox.
+The Gabonese Electronic Monitoring Centre presented a national electronic tagging scheme for offenders to the justice minister on 4 December 2026. A commission is drafting the enabling law. The plan involves a CFA 3 billion operator investment, a Libreville pilot and transfer to the state after ten years.
 
 </div>
 
@@ -668,45 +544,9 @@ Gabon's Commissariat général au Plan presented a national monitoring-and-evalu
 
 <div class="bulletin-item" markdown="1">
 
-**[Projet Gabon Digital : Le Ministère de la Fonction Publique et la Banque mondiale examinent les avancées et les perspectives de mise en œuvre du SIGRH](https://fonction-publique.gouv.ga/projet-gabon-digital-le-ministere-de-la-fonction-publique-et-la-banque-mondiale-examinent-les-avancees-et-les-perspectives-de-mise-en-oeuvre-du-sigrh/)** — Ministère de la Fonction publique et du Renforcement des capacités (Gabon), 19 November 2026
-
-Gabon's civil-service minister, Laurence Ndong, met the World Bank's representative in Libreville on 19 November 2026, during its mid-term review of Gabon Digital. She asked to start building the integrated HR system SIGRH in December 2026. She wants a pilot from March 2027 and operation by the end of 2027.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Digitalisation de l'Administration publique : Le Gouvernement accélère la mise en œuvre du SIGRH et mise sur les jeunes talents gabonais](https://fonction-publique.gouv.ga/digitalisation-de-ladministration-publique-le-gouvernement-accelere-la-mise-en-oeuvre-du-sigrh-et-mise-sur-les-jeunes-talents-gabonais/)** — Ministère de la Fonction publique (Gabon), 10 December 2026
 
 Gabon's civil service and digital economy ministers set 2027 for the World Bank-funded public service human resources system to go live. A planned hackathon is to recruit 12 IT staff from 200 young candidates.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">REGULATOUR platform for artisans' procedures</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gabon/Digitalisation : « REGULATOUR », une solution numérique pour moderniser le secteur artisanal](https://agpgabon.ga/gabon-digitalisation-regulatour-une-solution-numerique-pour-moderniser-le-secteur-artisanal/)** — Agence Gabonaise de Presse, 28 November 2026
-
-Gabon's ministers for the digital economy and for tourism and crafts presented REGULATOUR on 27 November 2026. The platform, built by the national digital infrastructure agency, is meant to simplify artisans' administrative procedures. The date and venue of its official launch have not been announced.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic monitoring of offenders</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Surpopulation carcérale et bracelet électronique : le Gabon prépare l’exécution des peines hors de prison](https://www.gabonreview.com/surpopulation-carcerale-et-bracelet-electronique-le-gabon-prepare-lexecution-des-peines-hors-de-prison/)** — GabonReview, 6 December 2026
-
-The Gabonese Electronic Monitoring Centre presented a national electronic tagging scheme for offenders to the justice minister on 4 December 2026. A commission is drafting the enabling law. The plan involves a CFA 3 billion operator investment, a Libreville pilot and transfer to the state after ten years.
 
 </div>
 
@@ -767,40 +607,8 @@ Gabon's ports office commissioned a vessel traffic system at Owendo port on 17 D
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
-<a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#rural-digital-data-capture">Rural digital data capture</a>
 </nav>
-
-### Digitalisation of sub-national government
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Libreville municipal revenue platform (e-Taxe municipale)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[E-Tax : la Mairie de Libreville dresse un premier bilan de la collecte numérique des taxes de marché](https://medias241.ga/e-tax-la-mairie-de-libreville-dresse-un-premier-bilan-de-la-collecte-numerique-des-taxes-de-marche/)** — Medias241, 1 November 2026
-
-Libreville's town hall reviewed its E-Tax market tax platform on 30 October 2026, more than three months after launch on 12 June 2026. Mayor Eugène M'ba chaired the session. Nearly 2,000 traders are enrolled, 15 markets are covered and over 4,000 transactions are recorded. Gabonreview reports about 200 million FCFA collected through Airtel Money and 10 million through Moov.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Libreville digital census and enrolment of market traders</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gabon/Recensement numérique : la mairie de Libreville part à la rencontre des commerçants](https://agpgabon.ga/gabon-recensement-numerique-la-mairie-de-libreville-part-a-la-rencontre-des-commercants/)** — AGP - Agence Gabonaise de Presse, 25 November 2026
-
-The mayor of Libreville launched a pilot digital enrolment of traders at the Mont-Bouet, Nkembo and Nzeng-Ayong markets on 24 November 2026. The city's information systems directorate built and runs the application.
-
-</div>
-
-</div>
 
 ### Rural digital data capture
 
@@ -843,28 +651,6 @@ Gabon's digital economy ministry is hosting an exploratory visit by Zipline, a c
 </nav>
 
 ### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Obone AI Fang-language translation platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[DIPLOMATIE CULTURELLE : OBONE AI valorise la langue fang à l’OIF](https://diplomatie.gouv.ga/diplomatie-culturelle-obone-ai-valorise-la-langue-fang-a-loif/)** — Ministère des Affaires Etrangeres et de la Coopération, Chargé de l'Intégration et de la Diaspora, 9 November 2026
-
-Gabon presented OBONE AI at an OIF workshop on language models in November 2026. The tool understands and answers in Fang. Backed by the Gabonese Scientific Committee for AI Research, it translates French and English content.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gabon's Melba Orlie Nzang Meyo Develops AI Interpreter for Fang Language Speakers](https://www.wearetech.africa/en/fils-uk/tech-stars/gabons-melba-orlie-nzang-meyo-develops-ai-interpreter-for-fang-language-speakers)** — We are Tech, 18 November 2026
-
-Gabonese start-up ZAIA offers Obone AI, which translates between French, English and Fang in text and speech. Melba Orlie Nzang Meyo founded the company. The tool, launched in 2025, is meant to help Fang speakers reach health, education and government information.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -935,20 +721,6 @@ Gabon's digital economy minister received a Meta delegation in Libreville on 9 D
 </div>
 
 ### Training and skills
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Talent Training Centre (ST DIGITAL and Huawei)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gabon Taps Huawei, ST DIGITAL to Build Digital Skills Training Centre](https://www.wearetech.africa/en/fils-uk/news/tech/gabon-taps-huawei-st-digital-to-build-digital-skills-training-centre)** — We Are Tech, 6 November 2026
-
-ST DIGITAL Gabon and Huawei Technologies Gabon signed a memorandum of understanding in Shanghai on 4 November 2026 to set up a National Talent Training Centre. It will train Gabonese technicians and instructors in networking, cybersecurity, cloud computing, AI, 4G mobile networks and fibre optics. The signing took place during President Oligui Nguema's visit to China.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1072,51 +844,13 @@ In Gabon, 300 young people from Libreville and Port-Gentil completed the D-Clic 
 
 </div>
 
-## Inclusion
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
-<a href="#access-to-services">Access to services</a>
-</nav>
-
-### Access to services
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Registre social unifie du Gabon</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Aides sociales : le Registre social unique attendu au plus tard en avril 2028](https://www.gabonreview.com/aides-sociales-le-registre-social-unique-attendu-au-plus-tard-en-avril-2028/)** — GabonReview, 22 November 2026
-
-Gabon's social affairs minister met World Bank representatives in Libreville on 19 November 2026 to review the single social registry. Its national coordinator said the IT developer should be recruited by February 2027 and the registry in service by April 2028. The registry aims to digitise about 90% of non-contributory social protection services.
-
-</div>
-
-</div>
-
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
 <a href="#national-statistics">National statistics</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#open-data">Open data</a>
 </nav>
 
 ### National statistics
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Third national strategy for the development of statistics</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[SNDS 2026-2030 : Deuxième mission de l'expert international Alain Brilleau à l'INSTAT Gabon](https://new.instatgabon.org/fr/actualite/snds-2026-2030-deuxieme-mission-de-l-expert-international-alain-brilleau-a-l-instat-gabon)** — INSTAT Gabon, 1 November 2026
-
-International expert Alain Brilleau held a second mission at Gabon's statistics institute in Libreville from 1 to 13 November 2026. It prepares three documents: an evaluation of the 2023-2025 strategy, a diagnosis of the national statistical system, and strategic orientations for 2026-2030. The work falls under the World Bank-financed regional statistics project.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1126,7 +860,7 @@ International expert Alain Brilleau held a second mission at Gabon's statistics 
 
 **[Le Conseil d'administration tient sa session ordinaire](https://new.instatgabon.org/fr/actualite/instat-gabon-le-conseil-d-administration-tient-sa-session-ordinaire)** — INSTAT Gabon, 4 December 2026
 
-INSTAT Gabon board approves 2027 budget and senior recruitment; statistics directorate assets still moving over.
+The board of Gabon's statistics institute, INSTAT, approved its 2027 budget and the process for recruiting senior managers. It also reviewed the transfer of the former statistics directorate's assets to the institute.
 
 </div>
 
@@ -1168,22 +902,6 @@ Gabon's water and energy ministry held a workshop towards an integrated informat
 
 </div>
 
-### Open data
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">OCTET open research-data platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Pourquoi un étudiant gabonais doit-il télécharger les données d'un autre pays pour étudier le sien ?](https://fr.linkedin.com/posts/chantry-olanda-eyiba-53828a275_gabon-opendata-openscience-activity-7529220938840694784-b--A)** — Chantry Olanda-Eyiba (LinkedIn), 19 November 2026
-
-AI engineer Chantry Olanda-Eyiba presented OCTET, an open platform for research data produced in Gabon, on 19 November 2026. A corpus of 10,000 Mbede numerals is already online under a CC-BY 4.0 licence.
-
-</div>
-
-</div>
-
 ## Geopolitics
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
@@ -1193,28 +911,6 @@ AI engineer Chantry Olanda-Eyiba presented OCTET, an open platform for research 
 </nav>
 
 ### China activities
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Government-Huawei memoranda signed at Shanghai, November 2026</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gabon/Technologie : trois protocoles d’accord signés avec Huawei à Shanghai - AGP - Agence Gabonaise de Presse](https://agpgabon.ga/gabon-technologie-trois-protocoles-daccord-signes-avec-huawei-a-shanghai/)** — Agence Gabonaise de Presse, 5 November 2026
-
-Gabon's government and Huawei signed three memoranda of understanding and a donation agreement in Shanghai on 4 November 2026, with President Oligui Nguema present, AGP reported. The memoranda cover public security, digital infrastructure and teaching platforms in public universities. The donation is AI teaching equipment for the university named after the president.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gabon : Huawei et l’État concluent trois accords pour accélérer la transformation numérique du pays](https://gaboninfos.com/gabon-huawei-etat-concluent-trois-accords-accelerer-transformation-numerique-pays/)** — Gabon Infos, 9 November 2026
-
-Gabon Infos reported on 9 November 2026 three memoranda between the Gabonese state and Huawei, signed in Shanghai. They cover fibre, Wi-Fi 6 and 5G for public universities, and AI training centres. The security accord covers smart urban surveillance, border-zone systems and linked security infrastructure.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 

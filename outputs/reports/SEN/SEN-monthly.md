@@ -1,14 +1,14 @@
 ---
-title: Senegal — News, Nov – Dec 2026
-compiled: 2026-12-31
-period: 2026-11-01 to 2026-12-31
+title: Senegal — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: SEN
-ledger_rows: 144
+ledger_rows: 106
 not_held: 2
-record: 8ce6733c3d5f
+record: 48f08bddf7d0
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -37,122 +37,16 @@ record: 8ce6733c3d5f
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
-<a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#standards">Standards</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
-### Strategies, plans and policies
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National data strategy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[RESTIC warns of delays in Senegal’s data strategy](https://www.socialnetlink.org/2026/11/27/restic-senegal-national-data-strategy-delays/)** — Socialnetlink, 27 November 2026
-
-Senegal's ICT business grouping RESTIC called in November 2026 for an urgent review of the National Data Strategy 2023-2028. It says the data-governance authority, the data-sharing platform, data-centre upgrades and data repatriation are behind schedule. It also says no framework law on sovereign data or data-centre regulation exists. It names no missed milestone.
-
-</div>
-
-</div>
-
 ### Legislation and regulation
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital health bill</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Santé numérique, le vide juridique qui fragilise la protection des données des patients](https://www.seneplus.com/article/sante-numerique-le-vide-juridique-qui-fragilise-la-protection-des-donnees-des-patients)** — SenePlus, 4 November 2026
-
-A Transform Health Senegal consultation found 65.8% of respondents unaware that Senegal has no specific health data law. The non-representative sample also found 44.7% saying their consent is never sought before their medical data is shared. A draft digital health bill remains under government review, the coalition says.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Startup Act and labelling process</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Projet de budget 2027 — Rapport de présentation, Ministère des Télécommunications et du Numérique](https://www.vie-publique.sn/docs/20af2016-38f3-422b-b9a2-c95a8bc51add/rapport-presentation-projet-budget-2027-mtn-senegal.pdf)** — Ministère des Télécommunications et du Numérique (Sénégal), 6 November 2026
-
-Senegal's digital ministry presented its 2027 draft budget to the National Assembly finance committee on 6 November 2026. It seeks FCFA 64.97 billion in payment credits across four programmes, down 3.8% on 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">2026 amending finance law (LFR 2026)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Décret n° 2026-2416 mettant en vigueur le projet de loi de finances rectificative pour l'année 2026](https://www.vie-publique.sn/docs/f1333d2a-06f6-434f-8fbe-ab40b26f01aa/decret-2026-2416-mise-en-vigueur-loi-finances-rectificative-lfr-2026.pdf)** — Présidence de la République du Sénégal, 19 November 2026
-
-Senegal put its 2026 amending finance bill into force by presidential decree on 19 November 2026. The National Assembly had rejected the bill on 3 November, and the decree enacts the text deposited on 18 September.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[UEMOA : la nouvelle fiscalité des opérateurs menace-t-elle l’accessibilité des paiements numériques ?](https://croissanceafrique.com/uemoa-la-nouvelle-fiscalite-des-operateurs-menace-t-elle-laccessibilite-des-paiements-numeriques/)** — Croissance Afrique, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
-
-Croissance Afrique examines Senegal's switch from levies on mobile money transactions to a charge of 8% to 10% on operators' turnover. It asks how this fits with central bank rules requiring free small transfers across networks.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Extension of the validity of the 2016 ECOWAS biometric identity cards</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Assemblée nationale : L’annonce inattendue pour nos cartes d’identité biométriques](https://www.senenews.com/actualites/assemblee-nationale-lannonce-inattendue-pour-nos-cartes-didentite-biometriques_607132.html)** — SeneNews, 21 November 2026
-
-SeneNews reported that a Senegalese National Assembly committee sitting on bill 21/2026 was cancelled at the last minute on 20 November 2026. The bill would allow an exceptional extension of ECOWAS biometric ID card validity. The 2016 cards also serve as voter cards.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Critical-infrastructure protection legal framework</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cybersécurité : publication de la loi n° 2026-20 sur la sécurité numérique](https://www.osiris.sn/cybersecurite-publication-de-la-loi-no-2026-20-sur-la-securite-numerique.html)** — OSIRIS, 27 November 2026
-
-Senegal published Law No. 2026-20 on digital security in its Journal officiel. It sets up a National Cybersecurity Authority. Operators of critical infrastructure must name information-security officers, run audits and continuity plans, and notify incidents within 24 hours. Cybersecurity providers working on critical infrastructure are to be licensed.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[SIPEN 2026 : décrets sur les infrastructures critiques bientôt prêts](https://www.socialnetlink.org/2026/12/21/sipen-2026-infrastructures-critiques-decrets-dcssi/)** — SocialNetLink, 21 December 2026
-
-Senegal's cybersecurity directorate said on 18 December 2026 that draft decrees under the critical information infrastructure law are weeks from completion. They are still to go to the ministry and then the private sector.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -216,6 +110,20 @@ Senegal's Supreme Court held a panel on AI, art and intellectual property on 16 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Critical-infrastructure protection legal framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SIPEN 2026 : décrets sur les infrastructures critiques bientôt prêts](https://www.socialnetlink.org/2026/12/21/sipen-2026-infrastructures-critiques-decrets-dcssi/)** — SocialNetLink, 21 December 2026
+
+Senegal's cybersecurity directorate said on 18 December 2026 that draft decrees under the critical information infrastructure law are weeks from completion. They are still to go to the ministry and then the private sector.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Telecoms regulator penalty on Sonatel over an unapproved promotion</p>
 
 <div class="bulletin-item" markdown="1">
@@ -239,6 +147,20 @@ Senegal's telecoms regulator ARTP fined Sonatel 3.7 billion CFA francs, 0.63% of
 **[Sanction financière de L'ARTP : La réaction de Sonatel](https://www.seneweb.com/fr/news/Telecommunication/sanction-financiere-de-lartp-la-reaction-de-sonatel_n_999007597.html)** — Seneweb, 28 December 2026
 
 Sonatel contested a fine from Senegal's regulator ARTP over its offer of 24 GB for 3,000 FCFA. It said on 27 December 2026 that the offer ran for four days. It reserved its right of appeal.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">2026 amending finance law (LFR 2026)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UEMOA : la nouvelle fiscalité des opérateurs menace-t-elle l’accessibilité des paiements numériques ?](https://croissanceafrique.com/uemoa-la-nouvelle-fiscalite-des-operateurs-menace-t-elle-laccessibilite-des-paiements-numeriques/)** — Croissance Afrique, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+
+Croissance Afrique examines Senegal's switch from levies on mobile money transactions to a charge of 8% to 10% on operators' turnover. It asks how this fits with central bank rules requiring free small transfers across networks.
 
 </div>
 
@@ -332,7 +254,7 @@ Senegal's customs director general said on 23 December 2026 that its Gaindé sys
 
 **[Amende de 3,8 milliards infligée par l’ARTP : Les travailleurs de Sonatel interpellent les autorités](https://www.seneweb.com/fr/news/Societe/amende-de-38-milliards-infligee-par-lartp-les-travailleurs-de-sonatel-interpellent-les-autorites_n_999007820.html)** — Seneweb, 30 December 2026
 
-Sonatel unions contest ARTP fine and query decree said to tie regulator chief's bonus to fines recovered.
+Sonatel's unions contested a penalty imposed by Senegal's telecoms regulator. They also queried a decree that they say ties part of the director general's performance bonus to fines recovered.
 
 </div>
 
@@ -353,34 +275,6 @@ Senegal's culture minister said the private-copying levy is now before the Prime
 </div>
 
 ### Data protection
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Data protection commission caseload</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Avis trimestriel N°03-2026 (Juillet - Août - Septembre)](https://sppsyrftszniuaicadvk.supabase.co/storage/v1/object/public/public_docs/avis-trimestriels/avis-trimestriel-1795183821285.pdf)** — Commission de Protection des Données Personnelles (CDP), 20 November 2026
-
-Senegal's data protection commission released its third-quarter 2026 notice on 20 November. It handled 214 files from July to September and rejected four requests, including facial-recognition video surveillance at an Auchan Senegal store. Of 13 complaints, one went to the public prosecutor, and five inspections were carried out.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Data protection commission strategic development plan 2026-2028</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[La CDP lance à Saly le deuxième atelier d'élaboration de son Plan stratégique de développement 2026-2028](https://www.cdp.sn/actualites/cfae8f7e-ec98-46e1-b0b5-2f52f31e635f)** — Commission de Protection des Données Personnelles (Sénégal), 30 November 2026
-
-Senegal's data protection authority, the CDP, opened the second workshop on its 2026-2028 strategic development plan at Saly on 30 November 2026. The workshop runs three days, with support from the Bureau Organisation et Méthodes. The CDP held a first workshop on 4-6 June 2026 and set up a steering committee on 7 July 2025. The plan is meant to serve as a results-based management tool.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -520,22 +414,6 @@ The Comoros regulator ANRTIC and Senegal's ARTP signed a memorandum of understan
 
 </div>
 
-### Standards
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ITU Council seat</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Votes for governance and regulatory bodies close elections for key positions to advance global digital telecommunications](https://www.itu.int/en/mediacentre/Pages/PR-2026-11-16-RRB-Council-Election.aspx)** — International Telecommunication Union, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-The ITU Plenipotentiary Conference in Doha elected 13 African countries to the ITU Council on 16 November 2026. They are Algeria, Côte d'Ivoire, Egypt, Ghana, Kenya, Mauritius, Morocco, Nigeria, Rwanda, Senegal, South Africa, Tanzania and Tunisia. The term is 2027-2030. Ghana, Botswana and Morocco won Africa's three Radio Regulations Board seats.
-
-</div>
-
-</div>
-
 ### Public debate and participation in policymaking
 
 <div class="monthly-story" markdown="1">
@@ -604,38 +482,6 @@ Diplo's digest of day three of IGF 2026 covers child safety online, AI governanc
 
 <p class="monthly-story__name">Telecommunications ministry 2027 budget bill</p>
 
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Projet de budget 2027 — Rapport de présentation, Ministère des Télécommunications et du Numérique](https://www.vie-publique.sn/docs/20af2016-38f3-422b-b9a2-c95a8bc51add/rapport-presentation-projet-budget-2027-mtn-senegal.pdf)** — Ministère des Télécommunications et du Numérique (Sénégal), 6 November 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sénégal : le numérique et la Poste au cœur du budget 2027 des Télécommunications](https://fr.apanews.net/technologies/senegal-le-numerique-et-la-poste-au-coeur-du-budget-2027/)** — APAnews, 13 November 2026
-
-Senegal's Ministry of Telecommunications and Digital Affairs presented a 2027 budget of FCFA 64.97 billion in payment credits. It presented it to the National Assembly finance committee on 13 November 2026. It said about FCFA 37 billion comes from partners including the World Bank, KfW and BOAD. It said FCFA 20 billion in commitments goes to digital identity, interconnection of public services and dematerialisation.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Senegal MPs reject 2027 digital ministry budget](https://www.socialnetlink.org/2026/11/15/senegal-2027-budget-telecommunications-digital-ministry-mps/)** — Socialnetlink, 15 November 2026
-
-Committees of Senegal's National Assembly declined on 13 November 2026 to approve the 2027 draft budget of the Ministry of Telecommunications and Digital Affairs. MPs questioned the consistency of the forecasts behind FCFA 64.97 billion in payment appropriations. A committee rejection is not final, and the bill continues through parliamentary procedure.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Budget 2027 du numérique : la plénière de vendredi est bloquée, et 65 milliards de FCFA de projets attendent leur sort](https://novotech.blog/article/budget-2027-du-numerique-la-pleniere-de-vendredi-est-bloquee-et-65-milliards-de)** — NovoTech, 25 November 2026
-
-Senegal's FCFA 64.97 billion 2027 digital ministry budget cannot go to its 27 November plenary, NovoTech reported on 25 November 2026. The National Assembly rejected the first part of the finance bill on 18 November, and its president said that bars debate on ministry credits. The minister's report shows the PAENS programme spent under 10% of its 2026 funds. None of over 400 Startup Act registrants had been labelled by 30 June 2026.
-
-</div>
-
 <div class="bulletin-item" markdown="1">
 
 **[Conseil des ministres du 16 décembre 2026](https://www.primature.sn/publications/conseil-des-ministres/conseil-des-ministres-du-16-decembre-2026)** — Primature du Sénégal, 16 December 2026
@@ -647,28 +493,6 @@ Senegal's Council of Ministers on 16 December 2026 appointed Aly Ka to head the 
 </div>
 
 ### MoUs and other agreements
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">State-Sonatel New Deal Technologique partnership</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[New Deal technologique : Sonatel annonce 600 milliards de FCFA d'investissements et s'engage sur 16 projets prioritaires](https://www.osiris.sn/new-deal-technologique-sonatel-annonce-600-milliards-de-fcfa-d-investissements.html)** — OSIRIS, 27 November 2026
-
-Senegal's telecoms ministry and Sonatel held the first follow-up committee of their three-year New Deal Technologique partnership on 27 November 2026. They selected 16 of the programme's 63 projects, including digital identity, X-Road interoperability and a single window. Sonatel said its network investment will exceed FCFA 600 billion by 2030.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sénégal : Sonatel renforce son implication dans le New Deal Technologique](https://www.wearetech.africa/fr/fils/actualites/tech/senegal-sonatel-renforce-son-implication-dans-le-new-deal-technologique)** — wearetech.africa, 30 November 2026
-
-Senegal's Ministry of Telecommunications and Digital Affairs and Sonatel signed a three-year memorandum of understanding on 27 November 2026. It covers the four strategic axes of the New Deal Technologique and a fifth on valorising public digital assets. Sonatel is to help mobilise financing.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -727,68 +551,10 @@ The African Development Bank approved a EUR 300 million loan to Senegal, announc
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#data-storage">Data Storage</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
 ### Connectivity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SENUM partnership with Univers Telecom Group</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[SENUM and Univers Telecom Group sign strategic partnership to accelerate Senegal’s digital transformation](https://techreviewafrica.com/news/8155/senum-and-univers-telecom-group-sign-strategic-partnership-to-accelerate-senegal-s-digital-transformation)** — Tech Review Africa, 6 November 2026
-
-Senegal's state digital company SENUM signed a partnership agreement with Univers Telecom Group, reported on 6 November 2026. The stated aims are a more resilient state digital infrastructure and the digitisation of the administration. The work is already under way through the PRODAP programme on the national backbone.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Starlink fixed satellite internet licence</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Starlink suspended in Senegal](https://thepoint.gm/africa/gambia/headlines/starlink-suspended-in-senegal)** — The Point, 11 November 2026
-
-Senegal's Supreme Court rejected the State's appeal on 3 November 2026. The suspension of Starlink's licence stays in place. It is the State's second loss in the case in two months. A final ruling is still to come (The Point, 11 November 2026).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">PASSANT territorial digital-planning project</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PASSANT project: dismissals and audit at SENUM SA](https://www.socialnetlink.org/2026/11/16/passant-project-senum-sa-managers-dismissed-fibre/)** — Socialnetlink, 16 November 2026
-
-Senegal's state IT company SENUM SA dismissed three managers over the stalled PASSANT government fibre project. The contract was worth CFA 50,000,838,369 and was awarded to Spain's Liteyca in 2019 by unsolicited bid. SENUM puts the loss at CFA 24 billion, based on a second audit that has not been published. A November 2024 audit by the procurement regulator ARCOP found the execution unsatisfactory, with about CFA 5 billion in penalties unapplied.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Active mobile and internet lines</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Senegal’s ARTP pushes integration of geospatial and mobile data](https://techreviewafrica.com/news/8504/senegal-s-artp-pushes-integration-of-geospatial-and-mobile-data)** — Tech Review Africa, 26 November 2026
-
-Senegal's telecoms regulator ARTP called for geospatial and mobile data to feed national statistics. It spoke at the International Data Forum run by the statistics agency ANSD. Director General Cheikh Tidiane Sarr cited 23.9 million active mobile lines at the end of December 2025. ARTP said use of the data depends on its reliability and on personal data protection.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -804,73 +570,7 @@ The EBRD completed a €50 million loan syndication for the telecoms group Yas i
 
 </div>
 
-### Data Storage
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National cloud infrastructure</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Alibaba Brings Cloud and AI to the First Youth Olympic Games in Africa](https://www.alibabagroup.com/en-US/document-2054013976894767104)** — Alibaba Group, 2 November 2026
-
-Alibaba said on 2 November 2026 that the Dakar 2026 Youth Olympic Games run on a private cloud built on its Apsara Stack. The cloud hosts ticketing and e-visa processing. It is to pass to Senegal after the Games as a national cloud platform. The ticketing system covers over one million tickets across seven venues.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Le cloud des JOJ deviendra une plateforme nationale après les Jeux (communiqué) - APS](https://aps.sn/le-cloud-des-joj-deviendra-une-plateforme-nationale-apres-les-jeux-communique/)** — Agence de Presse Sénégalaise (APS), 13 November 2026
-
-Senegal Numerique SA (SENUM) said on 13 November 2026 that the Alibaba Cloud Apsara Stack infrastructure will become a national cloud platform. It was built for the Dakar 2026 Youth Olympic Games; SENUM will run it afterwards. It is hosted in SENUM's Diamniadio data centre and will provide sovereign hosting for administration applications. The partnership includes training 200 cloud engineers, and no storage capacity is stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Health data hosting infrastructure</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Protection des données personnelles, vers la création d'une structure pour sécuriser les informations médicales des patients](https://www.seneplus.com/article/protection-des-donnees-personnelles-vers-la-creation-dune-structure-pour-securiser-les)** — SenePlus, 5 November 2026
-
-Senegal's digital and health ministries said on 4 November 2026 that they are jointly setting up an infrastructure to secure and host patients' health data, SenePlus reported. They spoke at a Digital Health Week meeting, where Enabel described its digital-health support. No timetable was given.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Diamniadio national data centre</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Where is Senegal’s data stored? A state data centre at 31% capacity, everyday apps hosted abroad and a 2008 privacy law](https://novotech.blog/en/article/where-is-senegal-s-data-stored-a-state-data-centre-at-31-capacity-everyday-apps)** — NovoTech, 16 November 2026
-
-A NovoTech analysis reports that Senegal's state data centre at Diamniadio is 31% used. SENUM SA gives 81% and 93% for the state's two older sites. Wave and Orange Money do not disclose where customer data is stored. The 2008 personal data law has not been reformed. Decrees for the 2026 law on local storage of public data have not been published.
-
-</div>
-
-</div>
-
 ### Cybersecurity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National single window for cybersecurity incident reporting</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[LA DCSSI LANCE SON NOUVEAU PORTAIL NUMÉRIQUE](https://stcc-ssi.sn/la-dcssi-lance-son-nouveau-portail-numerique/)** — Direction générale du Chiffre et de la Sécurité des Systèmes d’Information (DCSSI), 2 November 2026
-
-Senegal's cybersecurity directorate, the DCSSI, put online a new institutional portal. It incorporates the national single window for reporting cybersecurity incidents. The portal is open to administrations, businesses, organisations and citizens at jokkocyber-dcssi.sn.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -972,7 +672,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Cybercriminalité financière : Quickpay porte plainte après le piratage de ses comptes agents](https://www.dakarposte.com/Cybercriminalite-financiere-Quickpay-porte-plainte-apres-le-piratage-de-ses-comptes-agents_a88967.html)** — Dakarposte, 29 December 2026
 
-14.6m FCFA diverted via KPay app on 22-23 December; 5.76m frozen or recovered; complaint filed with DSC.
+Senegalese e-money firm Quickpay filed a criminal complaint after intruders diverted 14.6 million FCFA through its KPay app. It says 5,760,100 FCFA was frozen or recovered.
 
 </div>
 
@@ -995,20 +695,6 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 </nav>
 
 ### Data Exchange
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Interconnection of the APPEL procurement platform with the SYSBUDGED budget systems</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ARTICULATION ENTRE PLANIFICATION DES MARCHÉS ET PROGRAMMATION BUDGÉTAIRE : Les modalités d’interconnexion entre APPEL et SYSBUDGED mobilisent plusieurs services de l’administration budgétaire](https://arcop.sn/2026/11/24/articulation-entre-planification-des-marches-et-programmation-budgetaire-les-modalites-dinterconnexion-entre-appel-et-sysbudged-mobilisent-plusieurs-services-de-ladministration-bud/)** — Autorite de Regulation de la Commande Publique (ARCOP), 24 November 2026
-
-On 17 November 2026, Senegal's procurement regulator ARCOP met budget officials on linking its APPEL platform to SYSBUDGED. The workshop mapped procurement plans held on APPEL to in-year budget programming tools. Data security and traceability were discussed; implementation terms remain to be set.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1096,14 +782,6 @@ Senegal's telecommunications ministry held a workshop on 16 and 17 December 2026
 
 <div class="bulletin-item" markdown="1">
 
-**[État civil : 77 % des 629 centres déjà équipés du logiciel de gestion, selon le directeur général de l’ANEC - APS](https://aps.sn/etat-civil-77-des-629-centres-deja-equipes-du-logiciel-de-gestion-selon-le-directeur-general-de-lanec/)** — Agence de Presse Sénégalaise (APS), 16 November 2026
-
-Senegal's civil registry agency ANEC said on 16 November 2026 that its certified civil-status software is in 77% of the 629 centres at home. It will extend to consular posts abroad from early 2027, and the diaspora function is built and awaiting tests. National consultations on civil status are set for 5 to 12 December 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Fraude à l’état civil : « Un enjeu de souveraineté nationale », alerte le directeur général de l’ANEC](https://www.seneweb.com/fr/news/Societe/fraude-a-letat-civil-un-enjeu-de-souverainete-nationale-alerte-le-directeur-general-de-lanec_n_999005754.html)** — Seneweb, 7 December 2026
 
 The head of Senegal's civil registration agency, ANEC, said on 5 December 2026 that civil registration fraud can harm national security. Among ten priorities for 2027, he listed wider use of the agency's registry software and the Sama État Civil platform, and links with other state systems. National consultations on civil registration are due on 10 and 11 December.
@@ -1179,140 +857,6 @@ Senegal's telecoms and digital ministry said on 15 December 2026 that a digital 
 </div>
 
 ### Digital Payments and Fintech
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Instant payment platform participation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bank to Wallet et Wallet to Bank : la BCEAO chamboule les règles du jeu](https://lesoleil.sn/actualites/economie/bank-to-wallet-et-wallet-to-bank-la-bceao-chamboule-les-regles-du-jeu/)** — Le Soleil, 2 November 2026
-
-Banks in Senegal stopped their bank-to-wallet and wallet-to-bank services from 2 November 2026, Le Soleil reported. They sent customers to the BCEAO's PI-SPI instead. Customers, told a few days ahead, said no reason was given. Using PI-SPI requires an updated banking app and an alias. Its transfers are instant and cannot be reversed.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[West Africa’s Unified Payments Network Is Off to a Rocky Start](https://launchbaseafrica.com/2026/11/03/failed-transfers-hidden-fees-and-phantom-aliases-inside-the-messy-birth-of-west-africas-unified-payments-network/)** — Launch Base Africa, 3 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-From 2 November 2026 the BCEAO required interoperable e-money transfers across WAEMU to route through its PI-SPI platform. In the first days, users in Senegal and Côte d'Ivoire reported Orange Money-to-Wave transfers debited but not credited, and alias conflicts. Wave added a 1% cash-withdrawal fee, outside the BCEAO's transfer-fee cap; the BCEAO had not commented.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Wave précise l'accès à PI-SPI au Sénégal et en Côte d'Ivoire](https://bifinances.com/actualites/wave-precise-lacces-a-pi-spi-au-senegal-et-en-cote-divoire)** — BiFinances, 9 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
-
-Wave announced on 6 November 2026 that its customers in Senegal and Côte d'Ivoire can use the PI-SPI instant-payment system from its app. Sending is free up to 8,000 FCFA a day and costs 0.8% plus taxes above that. Receiving is free. Withdrawing PI-SPI funds at an agent costs 1%.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[PI-SPI: Des usagers réclament le droit de choisir](https://lesoleil.sn/actualites/economie/pi-spi-des-usagers-reclament-le-droit-de-choisir/)** — Le Soleil, 30 November 2026
-
-Bank-to-Wallet and Wallet-to-Bank transfers in Senegal were switched off on 2 November 2026 in favour of PI-SPI. One month later, bank customers reported failed transfers, unclear complaint channels and a return to cash withdrawals, according to Le Soleil on 30 November 2026. They called for the old transfers to run alongside the new platform.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[PI-SPI : 52 API homologuées, dont 30 en Côte d’Ivoire et au Sénégal](https://app.bankfinancemag.com/articles/pi-spi-52-api-business/)** — Bank Finance Mag, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-The BCEAO's list showed 52 approved PI-SPI business interfaces at 15 December 2026. Côte d'Ivoire had 16 and Senegal 14; Burkina Faso, Mali and Niger had five each.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Union participation in the Pan-African Payment and Settlement System (PAPSS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AFIS 2026 : la BCEAO présente ses initiatives pour améliorer les paiements transfrontaliers](https://lemarche.finance/afis-2026-la-bceao-presente-ses-initiatives-pour-ameliorer-les-paiements-transfrontaliers/)** — lemarche.finance, 10 November 2026
-
-The BCEAO governor spoke at AFIS 2026 on 4 November. He covered the regional instant-payment platform PI-SPI and a favourable Council opinion on PAPSS dated 2 October 2026. He also mentioned talks on crypto-assets.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Economic solidarity contribution on money-transfer and e-money operators</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Décret n° 2026-2416 mettant en vigueur le projet de loi de finances rectificative pour l'année 2026](https://www.vie-publique.sn/docs/f1333d2a-06f6-434f-8fbe-ab40b26f01aa/decret-2026-2416-mise-en-vigueur-loi-finances-rectificative-lfr-2026.pdf)** — Présidence de la République du Sénégal, 19 November 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire-AIP/ Fiscalité du mobile money : un journaliste économiste dénonce une charge persistante sur les utilisateurs](https://www.aip.ci/cote-divoire-aip-fiscalite-du-mobile-money-un-journaliste-economiste-denonce-une-charge-persistante-sur-les-utilisateurs/)** — Agence Ivoirienne de Presse, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
-
-Economics journalist Fiacre Kakpo argues that removing mobile money taxes does not guarantee cheaper services. Senegal replaced its transaction levies with a charge on operators' turnover, while Kenya kept its 15% excise on transfer fees.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[UEMOA : la nouvelle fiscalité des opérateurs menace-t-elle l’accessibilité des paiements numériques ?](https://croissanceafrique.com/uemoa-la-nouvelle-fiscalite-des-operateurs-menace-t-elle-laccessibilite-des-paiements-numeriques/)** — Croissance Afrique, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Tax on money transfers</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Décret n° 2026-2416 mettant en vigueur le projet de loi de finances rectificative pour l'année 2026](https://www.vie-publique.sn/docs/f1333d2a-06f6-434f-8fbe-ab40b26f01aa/decret-2026-2416-mise-en-vigueur-loi-finances-rectificative-lfr-2026.pdf)** — Présidence de la République du Sénégal, 19 November 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Côte d’Ivoire-AIP/ Fiscalité du mobile money : un journaliste économiste dénonce une charge persistante sur les utilisateurs](https://www.aip.ci/cote-divoire-aip-fiscalite-du-mobile-money-un-journaliste-economiste-denonce-une-charge-persistante-sur-les-utilisateurs/)** — Agence Ivoirienne de Presse, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
-
-Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[UEMOA : la nouvelle fiscalité des opérateurs menace-t-elle l’accessibilité des paiements numériques ?](https://croissanceafrique.com/uemoa-la-nouvelle-fiscalite-des-operateurs-menace-t-elle-laccessibilite-des-paiements-numeriques/)** — Croissance Afrique, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">PosteFinances digital banking app (PaySky)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Senegal’s PosteFinances Selects PaySky to Build Digital Banking Platform](https://techafricanews.com/2026/11/30/senegal-postefinances-selects-paysky-digital-banking-platform/)** — Tech Africa News, 30 November 2026
-
-PosteFinances Senegal selected PaySky to build a single digital banking app, according to a report of 30 November 2026. The app is to cover payments, transfers, savings, micro-insurance and micro-investment, and to reach customers through branches in all 45 departments. No contract value or launch date was stated.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1404,6 +948,20 @@ Rafiki reported a full outage on its Orange payout route in Senegal on 28 Decemb
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Instant payment platform participation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[PI-SPI : 52 API homologuées, dont 30 en Côte d’Ivoire et au Sénégal](https://app.bankfinancemag.com/articles/pi-spi-52-api-business/)** — Bank Finance Mag, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+The BCEAO's list showed 52 approved PI-SPI business interfaces at 15 December 2026. Côte d'Ivoire had 16 and Senegal 14; Burkina Faso, Mali and Niger had five each.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Wave biometric customer authentication</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1411,6 +969,50 @@ Rafiki reported a full outage on its Orange payout route in Senegal on 28 Decemb
 **[Cybercriminalité et Mobile Money : Le casse-tête de la sécurité des données face aux arnaques](https://www.lejecos.com/Cybercriminalite-et-Mobile-Money-Le-casse-tete-de-la-securite-des-donnees-face-aux-arnaques_a32077.html)** — Lejecos, 21 December 2026
 
 A Senegalese panel on mobile money fraud heard that police receive thousands of complaints about electronic scams. A representative of Wave said about 20% of rural Africans have no identity document.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Economic solidarity contribution on money-transfer and e-money operators</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Côte d’Ivoire-AIP/ Fiscalité du mobile money : un journaliste économiste dénonce une charge persistante sur les utilisateurs](https://www.aip.ci/cote-divoire-aip-fiscalite-du-mobile-money-un-journaliste-economiste-denonce-une-charge-persistante-sur-les-utilisateurs/)** — Agence Ivoirienne de Presse, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Economics journalist Fiacre Kakpo argues that removing mobile money taxes does not guarantee cheaper services. Senegal replaced its transaction levies with a charge on operators' turnover, while Kenya kept its 15% excise on transfer fees.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[UEMOA : la nouvelle fiscalité des opérateurs menace-t-elle l’accessibilité des paiements numériques ?](https://croissanceafrique.com/uemoa-la-nouvelle-fiscalite-des-operateurs-menace-t-elle-laccessibilite-des-paiements-numeriques/)** — Croissance Afrique, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tax on money transfers</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Côte d’Ivoire-AIP/ Fiscalité du mobile money : un journaliste économiste dénonce une charge persistante sur les utilisateurs](https://www.aip.ci/cote-divoire-aip-fiscalite-du-mobile-money-un-journaliste-economiste-denonce-une-charge-persistante-sur-les-utilisateurs/)** — Agence Ivoirienne de Presse, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[UEMOA : la nouvelle fiscalité des opérateurs menace-t-elle l’accessibilité des paiements numériques ?](https://croissanceafrique.com/uemoa-la-nouvelle-fiscalite-des-operateurs-menace-t-elle-laccessibilite-des-paiements-numeriques/)** — Croissance Afrique, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -1448,15 +1050,57 @@ Senegal's Treasury announced on 23 December 2026 a switch to the Sigif integrate
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">APIX one-stop business creation office</p>
+<p class="monthly-story__name">Decree creating the land administration directorate-general (DGCAF)</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Sénégal : la Justice accélère la digitalisation des entreprises](https://fr.apanews.net/technologies/senegal-la-justice-accelere-la-digitalisation-des-entreprises/)** — APAnews, 10 November 2026
+**[Administration foncière : les Domaines et le Cadastre détachés de la DGID](https://lesoleil.sn/actualites/economie/administration-fonciere-les-domaines-et-le-cadastre-detaches-de-la-dgid/)** — Le Soleil, 5 December 2026
 
-Senegal's Justice Minister, Moussa Sarr, agreed on 10 November 2026 to deploy APIX's online company-creation platform in the courts, APAnews reports. The court registries that keep the RCCM trade and movable-credit register would be interconnected with other agencies, so that a company can be created in hours. He asked for a governance framework that brings together the institutions involved.
+Senegal's President signed a decree, reported in December 2026, creating a directorate for state land and the cadastre, separate from the tax directorate. Land databases and applications move to the new body under the finance ministry. It must run a digital system for tracking complaints.
 
 </div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Titres fonciers, hypothèques et guichet unique : les enjeux économiques de la nouvelle administration des terres au Sénégal](https://www.seneweb.com/fr/news/Economie/titres-fonciers-hypotheques-et-guichet-unique-les-enjeux-economiques-de-la-nouvelle-administration-des-terres-au-senegal_n_999005894.html)** — Seneweb, 8 December 2026
+
+A Senegalese decree of 4 December 2026 creates a Directorate General of State Lands, Cadastre and Land Affairs, separating land services from the tax administration. The new body will have units for land disputes, information systems and investment support.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bill on computerising civil-status management</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Entretien avec… Matar Ndao, Directeur général de l’Agence nationale de l’état civil (Anec) : «Notre ambition est d’atteindre 100% de digitalisation des centres d’état civil»](https://lequotidien.sn/entretien-avec-matar-ndao-directeur-general-de-lagence-nationale-de-letat-civil-anec-notre-ambition-est-datteindre-100-de-digitalisation-des-centres-d/)** — Le Quotidien, 10 December 2026
+
+The head of Senegal's civil registry agency says a lack of funds in 2026 stalled full digitisation of civil status centres. The consular pilot planned for August 2026 moved to the first quarter of 2027. He says national use of the Sama État Civil platform needs a modernising law.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Civil-status software extension to consular posts</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Entretien avec… Matar Ndao, Directeur général de l’Agence nationale de l’état civil (Anec) : «Notre ambition est d’atteindre 100% de digitalisation des centres d’état civil»](https://lequotidien.sn/entretien-avec-matar-ndao-directeur-general-de-lagence-nationale-de-letat-civil-anec-notre-ambition-est-datteindre-100-de-digitalisation-des-centres-d/)** — Le Quotidien, 10 December 2026
+
+Summarised under [Registries](#registries).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">APIX one-stop business creation office</p>
 
 <div class="bulletin-item" markdown="1">
 
@@ -1486,7 +1130,7 @@ Senegal's investment agency APIX launched two online platforms on 29 December 20
 
 **[L’Apix mise sur le numérique pour doper l’investissement productif](https://lesoleil.sn/actualites/lapix-mise-sur-le-numerique-pour-doper-linvestissement-productif/)** — Le Soleil, 30 December 2026
 
-19,577 firms registered to 30 November, above all of 2025; APIX to publish real processing times by region.
+Senegal's investment promotion agency, Apix, launched e-Bce for online business creation and e-Agrément for Investment Code applications. Both are due to operate from 4 January, e-Bce initially as a pilot in Dakar.
 
 </div>
 
@@ -1495,78 +1139,6 @@ Senegal's investment agency APIX launched two online platforms on 29 December 20
 **[Senegal launches digital platforms to ease investment procedures](https://apanews.net/senegal-launches-digital-platforms-to-ease-investment-procedures/)** — APAnews, 30 December 2026
 
 Senegal's investment agency, APIX, launched online platforms for business registration and investment approval on 29 December 2026. Both operate from 4 January 2027, starting in Dakar and extending nationwide during 2027. The World Bank and African Development Bank are supporting them.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Physical and biometric audit of local-government staff</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Les instances de gouvernance de l’audit physique et biométrique des agents territoriaux installées - APS](https://aps.sn/les-instances-de-gouvernance-de-laudit-physique-et-biometrique-des-agents-territoriaux-installees/)** — Agence de presse sénégalaise (APS), 10 November 2026
-
-Senegal launched a physical and biometric audit of local-government staff on 10 November 2026, installing the bodies that will govern it, APS reported. The aim is a secure database of agents, interoperable with territorial HR information systems, with lists certified by local executives. Minister Moussa Balla Fofana cited a 2022 diagnostic counting 18,716 agents in 601 local authorities.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Civil-status software extension to consular posts</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[État civil : 77 % des 629 centres déjà équipés du logiciel de gestion, selon le directeur général de l’ANEC - APS](https://aps.sn/etat-civil-77-des-629-centres-deja-equipes-du-logiciel-de-gestion-selon-le-directeur-general-de-lanec/)** — Agence de Presse Sénégalaise (APS), 16 November 2026
-
-Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Entretien avec… Matar Ndao, Directeur général de l’Agence nationale de l’état civil (Anec) : «Notre ambition est d’atteindre 100% de digitalisation des centres d’état civil»](https://lequotidien.sn/entretien-avec-matar-ndao-directeur-general-de-lagence-nationale-de-letat-civil-anec-notre-ambition-est-datteindre-100-de-digitalisation-des-centres-d/)** — Le Quotidien, 10 December 2026
-
-The head of Senegal's civil registry agency says a lack of funds in 2026 stalled full digitisation of civil status centres. The consular pilot planned for August 2026 moved to the first quarter of 2027. He says national use of the Sama État Civil platform needs a modernising law.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Decree creating the land administration directorate-general (DGCAF)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Administration foncière : les Domaines et le Cadastre détachés de la DGID](https://lesoleil.sn/actualites/economie/administration-fonciere-les-domaines-et-le-cadastre-detaches-de-la-dgid/)** — Le Soleil, 5 December 2026
-
-Senegal's President signed a decree, reported in December 2026, creating a directorate for state land and the cadastre, separate from the tax directorate. Land databases and applications move to the new body under the finance ministry. It must run a digital system for tracking complaints.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Titres fonciers, hypothèques et guichet unique : les enjeux économiques de la nouvelle administration des terres au Sénégal](https://www.seneweb.com/fr/news/Economie/titres-fonciers-hypotheques-et-guichet-unique-les-enjeux-economiques-de-la-nouvelle-administration-des-terres-au-senegal_n_999005894.html)** — Seneweb, 8 December 2026
-
-A Senegalese decree of 4 December 2026 creates a Directorate General of State Lands, Cadastre and Land Affairs, separating land services from the tax administration. The new body will have units for land disputes, information systems and investment support.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Bill on computerising civil-status management</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Entretien avec… Matar Ndao, Directeur général de l’Agence nationale de l’état civil (Anec) : «Notre ambition est d’atteindre 100% de digitalisation des centres d’état civil»](https://lequotidien.sn/entretien-avec-matar-ndao-directeur-general-de-lagence-nationale-de-letat-civil-anec-notre-ambition-est-datteindre-100-de-digitalisation-des-centres-d/)** — Le Quotidien, 10 December 2026
-
-Summarised under [Registries](#registries).
 
 </div>
 
@@ -1620,20 +1192,6 @@ Summarised under [Registries](#registries).
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Livestock animal-flow digitalisation project (FAO, with Morocco)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Appui à la modernisation des systèmes d'abattage et digitalisation des flux d'animaux dans la filière bétail-viande à travers la coopération Sud-Sud Sénégal–Maroc](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=XM-DAC-41301-765881)** — Food and Agriculture Organization (FAO), 1 November 2026
-
-FAO committed US$400,000 in November 2026 to modernise slaughtering in Senegal and put livestock movements on digital systems. Morocco is the South-South partner. The activity record does not say how much goes to the digital part.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Shared patient record (dossier patient partage)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1678,7 +1236,7 @@ Senegal's health ministry has given staff withholding routine health data until 
 
 **[Données sanitaires : Éviter le dialogue de sourds (Par Eugène KALY)](https://lesoleil.sn/actualites/sante/donnees-sanitaires-eviter-le-dialogue-de-sourds-par-eugene-kaly/)** — Le Soleil, 31 December 2026
 
-Column on health-data strike; F2S union says it will stop all reporting from 1 January 2027.
+A signed column urges dialogue over Senegalese health unions withholding routine data. The health minister has warned contract staff of non-renewal, while one union federation plans to stop all reporting from January 2027.
 
 </div>
 
@@ -1741,48 +1299,6 @@ Senegal's agriculture minister said digital distribution of farm inputs will gra
 </div>
 
 ### Other GovTech and e-Gov
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Integrated mining-sector data platform (PIDSM)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sénégal : une plateforme numérique pour dématérialiser les procédures minières](https://lemarche.finance/senegal-une-plateforme-numerique-pour-dematerialiser-les-procedures-minieres/)** — Le Marché Finance, 10 November 2026
-
-Senegal's Ministry of Mines and Geology validated its integrated mining-sector data platform, PIDSM, Le Marché Finance reported on 10 November 2026; the workshop date is not given. The one-stop portal shows mining perimeters in real time, publishes geological data and takes title applications online. It links LandFolio, SIGEOS, E-Gouv, SenTax and SenTrésor through APIs.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Secure consular card issuance and tracking system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Diaspora : Vers un nouveau système sécurisé de délivrance des cartes consulaires sénégalaises](https://www.seneweb.com/fr/news/Societe/diaspora-towards-a-new-secure-system-for-issuing-senegalese-consular-cards_n_999003334.html)** — Seneweb, 11 November 2026
-
-Senegal's foreign ministry (MIAAESE) and the Caisse des Dépôts et Consignations signed a convention on 9 November 2026 to build a secure system for issuing and tracking consular cards for Senegalese abroad, Seneweb reported. The CDC's digital subsidiary, Synapsys Conseil, will deliver it. The stated aim is simpler procedures and traceable, authentic consular documents.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">e-Sénégal single-window portal</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Sénégal : le numérique et la Poste au cœur du budget 2027 des Télécommunications](https://fr.apanews.net/technologies/senegal-le-numerique-et-la-poste-au-coeur-du-budget-2027/)** — APAnews, 13 November 2026
-
-Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1908,7 +1424,7 @@ The Dakar Chamber of Commerce says it has digitised truck weighing at the Port A
 
 **[ADL : Abdoulaye Pouye prend les rênes](https://lesoleil.sn/actualites/adl-abdoulaye-pouye-prend-les-renes/)** — Le Soleil, 30 December 2026
 
-New ADL chief Abdoulaye Pouye; 2027-2031 plan puts digital inclusion and territorial data in first axis.
+Abdoulaye Pouye has taken over as head of Senegal's Local Development Agency. He said its 2027 to 2031 strategic plan includes support for territorial information and digital inclusion.
 
 </div>
 
@@ -1925,90 +1441,6 @@ New ADL chief Abdoulaye Pouye; 2027-2031 plan puts digital inclusion and territo
 </nav>
 
 ### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Data protection commission position on manipulated media</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Escroqueries par intelligence artificielle : la CDP appelle à la vigilance face au clonage de voix et aux deepfakes](https://cdp.sn/actualites/52517c7a-0431-45a3-b40b-48f28bc2e965)** — Commission de Protection des Données Personnelles (Senegal), 5 November 2026
-
-Senegal's data protection commission (CDP) warned on 5 November 2026 of rising AI scams using voice cloning and deepfakes. It says a person's voice and image are personal data under Law 2008-12. Copying them with AI without consent is unlawful processing, it says. It advises people to call back on a known number.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Statistics agency machine-learning targeting of poor households</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Why Africa's data future depends on NSO leadership](https://www.data4sdgs.org/blog/why-africas-data-future-depends-nso-leadership)** — Global Partnership for Sustainable Development Data, 11 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Heads of national statistics offices at the tenth Statistical Commission for Africa, held in Addis Ababa in October 2026, welcomed a proposed African NSO Leadership Exchange Platform. They agreed to build it into the STATAFRIC and PARIS21 leadership programmes. Ghana Statistical Service reported data-sharing agreements with 25 ministries, departments and agencies.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National framework for anticipating AI in the world of work</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mamadou Lamine Dianté suggère un cadre d’anticipation et d’accompagnement de l’IA - APS](https://aps.sn/mamadou-lamine-diante-suggere-un-cadre-danticipation-et-daccompagnement-de-lia/)** — Agence de presse sénégalaise (APS), 12 November 2026
-
-Senegal's Minister of the Civil Service, Mamadou Lamine Dianté, proposed on 12 November 2026 that the State, employers and unions draw up a national framework on AI at work, APS reported. The minister made the proposal at a workshop held with the Konrad Adenauer Foundation. The framework would cover changes in jobs and skills, training and workers' rights.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Tax and customs data-science use cases (Data Governance in Africa)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Data Governance in Africa – Supporting development-oriented and human-centric data regulation, use and infrastructure in Africa](https://www.expertisefrance.fr/en/projects/data-governance-africa-supporting-development-oriented-and-human-centric-data-regulation)** — Expertise France, 17 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Expertise France's project page describes its part in the Data Governance in Africa Initiative. The EU funds the programme with EUR 60 million under its Global Gateway strategy. Expertise France supports Earth Observation labs with the Kenya Space Agency and AI work for agritech startups. It also builds data and AI tools for customs and tax authorities in Benin, Côte d'Ivoire and Senegal.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Orange open-weight Wolof language models</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Orange Releases Five Open-Weight AI Models for Wolof Language](https://techafricanews.com/2026/11/18/orange-releases-five-open-weight-ai-models-for-wolof-language/)** — Tech Africa News, 18 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-Orange released five open-weight large language models for Wolof on Hugging Face, in five sizes, free for non-commercial use. They were trained on public datasets machine-translated into Wolof, with no Orange corporate data. Orange said it will join a coalition of more than 60 organisations working on linguistic diversity in AI.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Sprout AI climate-information chatbot (ANACIM)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[L’ANACIM renforce l’accès à l’information climatique grâce aux outils numériques](https://anacim.sn/spip.php?article2121=)** — ANACIM, 24 November 2026
-
-Senegal's meteorological agency held a workshop on 24 November 2026, under a Mercy Corps project, on two digital tools. One is a data platform for agriculture and climate information. The other is an AI chatbot on WhatsApp for farmers and herders.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2082,7 +1514,7 @@ The cooperative finance confederation CIF gave its regional hackathon prize to Y
 
 **[Hybrid, sovereignty-respecting data infrastructure for AI-enabled public health surveillance in Africa: a perspective from the World Health Organization Regional Office for Africa](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.2075115/abstract)** — Frontiers in Digital Health, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-WHO Africa paper: raw surveillance data stays in country; infrastructure, not algorithms, is the limit.
+A paper from the World Health Organization's African regional office proposes keeping raw health surveillance data in national nodes linked to a regional cloud hub. It reports that Senegal's first node supports malaria forecasting.
 
 </div>
 
@@ -2149,48 +1581,6 @@ Enabel opened a EUR 200,000 call for programmes supporting circular economy busi
 </div>
 
 ### Innovation ecosystem
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AIMS Jëmmal Incubator</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AIMS Jëmmal Incubator : la première cohorte franchit la ligne d'arrivée](https://aims-senegal.org/aims-jemmal-incubator-la-premiere-cohorte-franchit-la-ligne-darrivee/)** — AIMS Sénégal, 1 November 2026
-
-The AIMS Jëmmal Incubator at the AIMS campus in Dakar closed its first cohort on 30 October 2026. Thirteen startups from seven sectors, including agritech, health, education and finance, took their projects from idea to prototype between March and September. The cohort ended with a demo day for the public and partners.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital technology park at Diamniadio</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Diamniadio : la BAD fâchée par le projet de Parc des technologies numériques](https://www.seneweb.com/fr/news/Economie/diamniadio-la-bad-fachee-par-le-projet-de-parc-des-technologies-numeriques_n_999004173.html)** — Seneweb, 20 November 2026
-
-The African Development Bank rated Senegal's Diamniadio Digital Technology Park unsatisfactory in a report dated 10 November 2026, according to Libération via Seneweb. It puts works at 86.4% complete across the four main contracts. The training centre is about 55% complete, and delivery of the data centre's IT equipment is unconfirmed.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Goin' Digital incubation programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Goin’ Digital Demo Day: 21 Senegalese start-ups in Dakar](https://www.socialnetlink.org/2026/11/20/goin-digital-demo-day-21-senegalese-startups/)** — Socialnetlink, 20 November 2026
-
-Senegal's digital economy ministry announced a demo day in Dakar on 24 November 2026. It closes an incubation programme for 21 start-ups run from May to October. The ministry reports that 47.6% are women-led and EUR 100,000 in seed funding has been disbursed.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2296,28 +1686,6 @@ Summarised under [Innovation ecosystem](#innovation-ecosystem).
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Strengthening the reliability of information in West Africa (GIZ project)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[West Africa disinformation project: 4 more years](https://www.socialnetlink.org/2026/11/21/giz-west-africa-information-reliability-project-new-phase-senegal-hub/)** — Socialnetlink, 21 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
-
-GIZ's project on the reliability of information in Senegal and Côte d'Ivoire is to enter a four-year regional phase, with Senegal as hub. Germany and the Netherlands, supported by the European Union, have committed to extending it. The launch is set for 8 December 2026 in Dakar, and the budget for the new phase has not been disclosed.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Lutte contre la désinformation en Afrique de l’Ouest : à Dakar, les partenaires européens prolongent leur programme pour quatre ans avec le Sénégal comme hub régional](https://www.impact.sn/Lutte-contre-la-desinformation-en-Afrique-de-l-Ouest-a-Dakar-les-partenaires-europeens-prolongent-leur-programme-pour_a60138.html)** — Impact.sn, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-The German agency GIZ launched a four-year regional programme on reliable information in West Africa in Dakar on 8 December 2026. Germany, the Netherlands and the EU co-finance it, with Senegal as the hub. Its work includes fact-checking, media literacy and tracking disinformation.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Financial education manual for women-led small businesses</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2339,6 +1707,20 @@ Senegal's financial inclusion rate rose from 15% to 76% between 2014 and 2024, a
 **[Africa Prioritizes Human Connection in Education in the Age of AI](https://www.ecofinagency.com/news-services/0812-61610-africa-prioritizes-human-connection-in-education-in-the-age-of-ai)** — Ecofin Agency, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 The Association for the Development of Education in Africa has joined the Global Commission for Human Connection, launched on 4 December 2026. The commission studies relationships in education in the age of AI. Related work includes AI competency frameworks for Benin, Burundi, Côte d'Ivoire and Senegal.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Strengthening the reliability of information in West Africa (GIZ project)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lutte contre la désinformation en Afrique de l’Ouest : à Dakar, les partenaires européens prolongent leur programme pour quatre ans avec le Sénégal comme hub régional](https://www.impact.sn/Lutte-contre-la-desinformation-en-Afrique-de-l-Ouest-a-Dakar-les-partenaires-europeens-prolongent-leur-programme-pour_a60138.html)** — Impact.sn, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
+
+The German agency GIZ launched a four-year regional programme on reliable information in West Africa in Dakar on 8 December 2026. Germany, the Netherlands and the EU co-finance it, with Senegal as the hub. Its work includes fact-checking, media literacy and tracking disinformation.
 
 </div>
 
@@ -2471,26 +1853,10 @@ A three-year EPFL research project has reported on digital inequality among youn
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
 <a href="#national-statistics">National statistics</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#open-data">Open data</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geospatial-data">Geospatial data</a>
 </nav>
 
 ### National statistics
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Statistics development fund</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Allocution du Premier Ministre Ahmadou Alhaminou Mohamed LO à l'occasion de l’ouverture des travaux du Forum international sur les données](https://primature.sn/publications/actualites/allocution-du-premier-ministre-ahmadou-alhaminou-mohamed-lo-loccasion-de)** — Primature du Senegal, 23 November 2026
-
-Senegal's Prime Minister, Ahmadou Alhaminou Mohamed Lo, opened an international data forum on 23 November 2026. His speech called for African guidelines on official statisticians' access to private big data. It also proposed a trust pact with technology firms on protecting personal data.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2520,51 +1886,7 @@ Senegal began drafting a second Inclusive Data Charter plan, for 2027 to 2029. A
 
 </div>
 
-### Open data
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Statistics agency open data licence</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Accord de licence de données ouvertes — ODP de l'ANSD du Sénégal](https://nso-senegal.opendataforafrica.org/hiwidxb)** — Agence Nationale de la Statistique et de la Démographie (ANSD), Sénégal, 11 November 2026
-
-The open data licence of Senegal's national statistics agency, ANSD, grants a free, worldwide, non-exclusive licence to copy, adapt and distribute its data, including commercially. Users must carry a prescribed source statement (checked 11 November 2026).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Statistics agency data access centres in university libraries</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ziguinchor : un centre d’accès des données statistiques inauguré à la bibliothèque de l’Université Assane Seck](https://aps.sn/ziguinchor-un-centre-dacces-des-donnees-statistiques-inaugure-a-la-bibliotheque-de-luniversite-assane-seck/)** — APS, 18 November 2026
-
-Senegal's statistics agency ANSD opened a data access centre in the Assane Seck University library in Ziguinchor on 18 November 2026. Students and researchers get free, secure access to national survey and census microdata. It is the agency's second centre in a university library, after Dakar.
-
-</div>
-
-</div>
-
 ### Geospatial data
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Ag Data Hub agroclimatic data platform (ANACIM)</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[L’ANACIM renforce l’accès à l’information climatique grâce aux outils numériques](https://anacim.sn/spip.php?article2121=)** — ANACIM, 24 November 2026
-
-Summarised under [AI](#ai).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2674,8 +1996,6 @@ Senegal's environment ministry said on 29 December 2026 that it wants an environ
 <a href="#china-activities">China activities</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#eu-activities">EU activities</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#gulfuae-activities">Gulf/UAE activities</a>
 </nav>
 
 ### China activities
@@ -2683,14 +2003,6 @@ Senegal's environment ministry said on 29 December 2026 that it wants an environ
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Sovereign cloud built with Alibaba</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Alibaba Brings Cloud and AI to the First Youth Olympic Games in Africa](https://www.alibabagroup.com/en-US/document-2054013976894767104)** — Alibaba Group, 2 November 2026
-
-Summarised under [Data Storage](#data-storage).
-
-</div>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
@@ -2713,22 +2025,6 @@ Summarised under [Data protection](#data-protection).
 **[Senegal and Germany explore space cooperation through SPACE4DEV Initiative](https://techreviewafrica.com/news/8907/senegal-and-germany-explore-space-cooperation-through-space4dev-initiative)** — Tech Review Africa, 18 December 2026
 
 Senegal's space studies agency, ASES, sought partners in Germany from 14 to 17 December 2026 under the SPACE4DEV initiative. The areas discussed include smart farming, satellite engineering, water management and climate resilience.
-
-</div>
-
-</div>
-
-### Gulf/UAE activities
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Memorandum with Presight on AI, remote identity verification and sovereign cloud</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Senegal signs MoU with Presight on AI and sovereign cloud](https://www.socialnetlink.org/2026/11/27/senegal-uae-presight-mou-ai-sovereign-cloud/)** — Socialnetlink, 27 November 2026
-
-Senegal's telecoms and digital ministry signed a memorandum of understanding with the Emirati AI firm Presight in Dakar on 24 November 2026. It was signed at the third Senegal-UAE Joint Cooperation Commission. It covers simpler administrative procedures, remote identity verification, civil-servant training, sovereign cloud and SME e-commerce. No sum was stated.
 
 </div>
 

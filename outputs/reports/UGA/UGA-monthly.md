@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: UGA
 ledger_rows: 77
 not_held: 9
-record: ee9837f1c33c
+record: 1e719143a28d
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -716,7 +716,7 @@ pawaPay reported instability in MTN services in Uganda from 17:26 UTC on 21 Dece
 
 **[Incident affecting MTN in UGANDA](https://status.rafiki.com/incidents/01MB4Z9KSWM1EBJ7CNZ91XBZ38)** — Rafiki (status page), 31 December 2026
 
-MTN Uganda payout route in full outage on 31 December 2026, 02:36 to 05:56 UTC, partner fault.
+Payments firm Rafiki reported a full outage of disbursements through MTN in Uganda on 31 December, attributed to a partner. The service was later restored.
 
 </div>
 

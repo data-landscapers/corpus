@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: STP
 ledger_rows: 13
 not_held: 5
-record: 449377d41eb0
+record: 70f22d3abe01
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -102,7 +102,7 @@ São Tomé and Príncipe's internet connectivity fell by 32% for 78 minutes on 2
 
 **[São Tomé & Príncipe: connectivity down 31% for 78 min](https://geocables.com/cable-news/sao-tome-principe-connectivity-drop-20261229)** — GeoCables, 29 December 2026
 
-Answering networks down 31% for 78 minutes on 29 December, measured by GeoCables; no cause established.
+GeoCables measurements show connectivity in São Tomé and Príncipe falling for 78 minutes on 29 December, with 31% fewer networks answering. No cause has been established.
 
 </div>
 

@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: GMB
 ledger_rows: 26
 not_held: 2
-record: d533e31726f3
+record: 2e591376851b
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -104,7 +104,7 @@ Representatives of national and regional internet governance forums met in Nairo
 
 **[Presidential Media Dinner: Barrow calls for positive image as GPU demands progress](https://thepoint.gm/africa/gambia/headlines/presidential-media-dinner-barrow-calls-for-positive-image-as-gpu-demands-progress)** — The Point, 31 December 2026
 
-Press union asks what annual talks changed; Chief of Staff warns AI can fabricate voices and video.
+The Gambia held its presidential media dinner. The Press Union asked what three years of these dinners had changed. President Barrow urged the media to project a positive image. His Chief of Staff warned that AI can fake voices and video.
 
 </div>
 
@@ -206,7 +206,7 @@ The Gambia Immigration Department confirmed that its new national ID system coul
 
 **[The youth factor: estimating the size of The Gambia's under-35 electorate ahead of the 2026 presidential election](https://standard.gm/the-youth-factor-estimating-the-size-of-the-gambias-under-35-electorate-ahead-of-the-2026-presidential-election/)** — The Standard, 2 December 2026
 
-Final register holds 1,146,474 voters; author estimates about 646,000 are aged 18-34.
+A signed opinion piece estimates that about 646,000 of The Gambia's 1,146,474 registered voters are aged 18 to 34. The author derives this from 2024 census age shares, because the published register gives no full age breakdown.
 
 </div>
 
@@ -250,7 +250,7 @@ The Gambia's Medicines Control Agency launched the MedSafety App, a national mob
 
 **[Informal workers in CRR, LRR rush to join SSHFC Taye Sama](https://thepoint.gm/africa/gambia/headlines/informal-workers-in-crr-lrr-rush-to-join-sshfc-taye-sama)** — The Point, 30 December 2026
 
-Informal-sector pension pilot takes Wave mobile money contributions; 85.8% of workforce is informal (2026).
+The Gambia's social security corporation is piloting Taye Sama, a savings scheme for informal workers with contributions payable through Wave mobile money. It registered members in the Central and Lower River regions.
 
 </div>
 
@@ -460,7 +460,7 @@ The Innova3 project, led by Proexca, held its launch meeting on 17 December 2026
 
 **[China renders D38M aid to establish state-of-the-art Luban workshop at USET](https://thepoint.gm/africa/gambia/headlines/china-renders-d38m-aid-to-establish-state-of-the-art-luban-workshop-at-uset)** — The Point, 30 December 2026
 
-RMB 3.5m Chinese grant for equipment and training at USET's Brikama campus, accepted 24 December 2026.
+China is granting The Gambia RMB 3.5 million in equipment and training for a Luban Workshop at USET's Brikama campus. The higher education minister accepted the grant.
 
 </div>
 

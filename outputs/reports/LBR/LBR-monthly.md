@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: LBR
 ledger_rows: 44
 not_held: 6
-record: ed5a7dffb243
+record: 3bec2970d881
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -518,7 +518,7 @@ Liberia's medicines regulator has set out plans for integrated regulatory and la
 
 **[Liberia: Instant Bank Transfers, Phone Tax Payments as Pay Na-Na Grows](https://liberianinvestigator.com/pay-na-na-banks-join/)** — Liberian Investigator, 18 December 2026
 
-Pay Na-Na first year: 7.9m transactions; banks, fintechs and tax authority sign on; full switch due Jan 2027.
+The Central Bank of Liberia signed up 10 commercial banks, nine fintech firms and government agencies to its Pay Na-Na instant payment system. It plans to launch the full national payment switch in January 2027.
 
 </div>
 
@@ -712,7 +712,7 @@ The Liberia Revenue Authority is targeting about US$1.6 billion in collections f
 
 **[“Clean Up or Face Demolition” —MCC Warns Property Owners, Businesses](https://www.liberianobserver.com/news/clean-up-or-face-demolition/article_e69f8c52-c013-436b-b7c0-495acd15ab22.html)** — Liberian Observer, 30 December 2026
 
-Mayor plans digital revenue collection; landfill and transfer-station fees via mobile money or bank only.
+Monrovia City Corporation said it plans to digitise municipal revenue collection. The mayor directed that waste site fees be paid only to designated mobile money numbers and official bank accounts.
 
 </div>
 
@@ -726,7 +726,7 @@ Mayor plans digital revenue collection; landfill and transfer-station fees via m
 
 **[Liberia, Kuwait Fund Advance US$19.5 Million for Greater Monrovia Water Supply](https://frontpageafricaonline.com/liberia-kuwait-fund-advance-us19-5-million-for-greater-monrovia-water-supply/)** — FrontPage Africa, 30 December 2026
 
-Draft US$19.5m Kuwait Fund loan would add about 10,000 prepaid smart water meters in Monrovia.
+Liberia and the Kuwait Fund initialled a draft loan of about US$19.5 million for Monrovia's water supply, including about 10,000 prepaid smart meters. Approval and signature are still to come.
 
 </div>
 

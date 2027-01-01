@@ -1,14 +1,14 @@
 ---
-title: Morocco — News, Nov – Dec 2026
-compiled: 2026-12-31
-period: 2026-11-01 to 2026-12-31
+title: Morocco — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: MAR
-ledger_rows: 175
+ledger_rows: 138
 not_held: 11
-record: 4c84b11a1267
+record: d402454bdae7
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -142,70 +142,6 @@ A Casablanca forum run by Dell on 15 December 2026 announced a consultation on A
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Law 05-20 on cybersecurity</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cybersécurité au Maroc : 15 centres de surveillance en préparation, la loi en cours de révision](https://lematin.ma/nation/cybersecurite-15-centres-de-surveillance-prevus-la-loi-en-revision/376014)** — Le Matin, 16 November 2026
-
-Morocco's national information-security directorate, the DGSSI, is preparing 15 security operations centres, funded from the defence administration budget. Minister Abdeltif Loudyi told the House of Representatives that the cybersecurity law is under revision. Of 72 public web applications assessed in 2026, 31 had critical vulnerabilities.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital health bill 52.26</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Santé numérique : une même donnée, deux usages](https://telquel.ma/2026/11/17/sante-numerique-une-meme-donnee-deux-usages_2018589)** — TelQuel, 17 November 2026
-
-Morocco's government council adopted draft law 52-26 on the integrated national health information system on 22 July 2026. It is before the House of Representatives' social sectors committee. The text would create a shared medical record, a health identifier and interoperability between systems. A dedicated agency would lead. TelQuel notes that one clinical act serves both patient care and insurance reimbursement. A commentator asks that the two purposes be kept distinct.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Without Digitalization, Healthcare Reform Moves Blindly](https://medias24.com/2026/12/28/without-digitalization-healthcare-reform-moves-blindly-1805586/)** — Médias24, 28 December 2026
-
-A commentary argues that Morocco's health reform depends on reliable, centralised data. It says the health digitalisation bill has not advanced since it went to a parliamentary committee on 4 November 2026. A recent tender seeks to digitalise the national medicines observatory.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital X.0 framework bill</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[L'encadrement de l'IA au Maroc : ce qui a été annoncé, ce qui existe sur le papier](https://cybercloud.ma/articles/morocco-ai-law)** — CyberCloud.ma, 23 November 2026
-
-CyberCloud.ma reported on 23 November 2026 that it found no government AI bill in the official records it consulted. A committee of the Chamber of Councillors passed a members' proposal for a national AI agency on 9 June 2026. Existing data protection and cybersecurity laws already apply.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Private member's bill no 53 on a national artificial-intelligence agency</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[L'encadrement de l'IA au Maroc : ce qui a été annoncé, ce qui existe sur le papier](https://cybercloud.ma/articles/morocco-ai-law)** — CyberCloud.ma, 23 November 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Government artificial-intelligence framework bill</p>
 
 <div class="bulletin-item" markdown="1">
@@ -286,7 +222,7 @@ Morocco's interior minister told the House of Councillors that the electoral bil
 
 **[لفتيت لـ “بيجيدي”: “ما كاين لاش تجيو”](https://assabah.ma/974126.html)** — Assabah, 30 December 2026
 
-Deputies' interior committee passes five election bills, 32 to 6, with controls on AI-fabricated content.
+The interior committee of Morocco's Chamber of Representatives passed five election bills by 32 votes to 6. They include controls on misleading digital campaigning and AI-fabricated content.
 
 </div>
 
@@ -320,35 +256,21 @@ Morocco's justice minister has won support for a full new penal code, according 
 
 </div>
 
-### Data protection
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Global Privacy Assembly resolution on privacy-enhancing technologies</p>
+<p class="monthly-story__name">Digital health bill 52.26</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[La CNDP fait adopter une résolution internationale sur la protection de la vie privée à Bruxelles](https://fr.al3omk.com/44902.html)** — Al Oamk, 18 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+**[Without Digitalization, Healthcare Reform Moves Blindly](https://medias24.com/2026/12/28/without-digitalization-healthcare-reform-moves-blindly-1805586/)** — Médias24, 28 December 2026
 
-The Global Privacy Assembly adopted a resolution on privacy-enhancing technologies put forward by Morocco's CNDP at its 48th annual conference in Brussels on 17 November 2026. Nine other authorities supported it. The CNDP also joined a meeting of the NADPA-RAPDP network, whose secretariat Morocco holds, on its strategic plan and the harmonisation of national data-protection laws.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">CNDP decision on artificial intelligence and personal data</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[L'encadrement de l'IA au Maroc : ce qui a été annoncé, ce qui existe sur le papier](https://cybercloud.ma/articles/morocco-ai-law)** — CyberCloud.ma, 23 November 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
+A commentary argues that Morocco's health reform depends on reliable, centralised data. It says the health digitalisation bill has not advanced since it went to a parliamentary committee on 4 November 2026. A recent tender seeks to digitalise the national medicines observatory.
 
 </div>
 
 </div>
+
+### Data protection
 
 <div class="monthly-story" markdown="1">
 
@@ -430,41 +352,13 @@ Police in Agadir are putting two AI-equipped patrol vehicles, Amane and Madar, i
 
 **[فاس تحت المراقبة الذكية لتأمين احتفالات “رأس السنة”](https://assabah.ma/974800.html)** — Assabah, 31 December 2026
 
-'Madar' patrol car with 360-degree facial recognition and plate readers, plus a drone, deployed from 28 December.
+Police in Fez deployed a smart patrol vehicle for the New Year period. It reads faces and number plates. A drone was deployed with it.
 
 </div>
 
 </div>
 
 ### Regional collaboration
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Morocco-France declaration of intent on cybercrime</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Le Maroc et la France associent leurs efforts contre la criminalité numérique](https://www.wearetech.africa/fr/fils/actualites/tech/le-maroc-et-la-france-associent-leurs-efforts-contre-la-criminalite-numerique)** — wearetech.africa, 20 November 2026
-
-Morocco's public prosecution authority and France's Justice Ministry signed a declaration of intent in Rabat on 19 November 2026. It extends their judicial cooperation to cybercrime and AI in criminal investigations, with information exchange, magistrate training and shared infrastructure for secure data exchange. Cited DGSN data put Moroccan cybercrime cases at 8,333 in 2024, against 5,969 in 2023.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Permanent secretariat of the African data-protection authorities network (RAPDP)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire and Morocco strengthen cooperation on personal data protection](https://techreviewafrica.com/news/8576/c-te-divoire-and-morocco-strengthen-cooperation-on-personal-data-protection)** — Tech Review Africa, 30 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
-
-Côte d'Ivoire's data-protection authority ARTCI and Morocco's CNDP discussed institutional cooperation on personal-data protection, reported on 30 November 2026. Both belong to the RAPDP-NADPA network, where Morocco holds the secretariat and Côte d'Ivoire the first vice-presidency.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -481,20 +375,6 @@ The central banks of Sudan and Morocco signed a memorandum of understanding in R
 </div>
 
 ### Standards
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Approved trust service providers under law 43-20</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Certificat électronique marchés publics : l'obtenir](https://businesshub.ma/blog/certificat-signature-electronique-marches-publics-maroc)** — BusinessHub, 11 November 2026
-
-Public bids need a qualified e-signature certificate; DGSSI lists three approved providers.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -552,7 +432,7 @@ Casablanca taxi drivers protested on 28 December 2026 against unlicensed app-bas
 
 **[القضاء يحسم ملف الاعتداء على "سائق تطبيق ذكي" بمدينة الدار البيضاء](https://www.hespress.com/%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d8%a1-%d9%8a%d8%ad%d8%b3%d9%85-%d9%85%d9%84%d9%81-%d8%a7%d9%84%d8%a7%d8%b9%d8%aa%d8%af%d8%a7%d8%a1-%d8%b9%d9%84%d9%89-%d8%b3%d8%a7%d8%a6%d9%82-%d8%aa%d8%b7%d8%a8%d9%8a-1864882.html)** — Hespress, 31 December 2026
 
-Six months for assaulting a ride-app driver; earlier ruling cleared the app company's manager of unlicensed carriage.
+A Casablanca court sentenced a driver to six months in prison for assaulting a driver who worked through a ride app. An earlier ruling gave the app driver a two-month suspended term and did not convict the company's manager.
 
 </div>
 
@@ -567,34 +447,6 @@ Six months for assaulting a ride-app driver; earlier ruling cleared the app comp
 </nav>
 
 ### Domestic budget appropriations and expenditure
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital ministry 2026 budget execution</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[وزارة الذكاء الاصطناعي تراهن على توفير نماذج مغربية ومنصة سيادية](https://www.hespress.com/%d9%88%d8%b2%d8%a7%d8%b1%d8%a9-%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d8%aa%d8%b1%d8%a7%d9%87%d9%86-%d8%b9%d9%84%d9%89-%d8%aa%d9%88%d9%81%d9%8a-1840366.html)** — Hespress, 16 November 2026
-
-Morocco's AI and digital minister, Ahmed Rahhou, set out his ministry's 2027 programme to parliament, Hespress reported on 16 November 2026. It includes national language models for Darija and Amazigh. It also includes a sovereign AI platform. By mid-October the ministry had committed 6.31% of its 2026 budget.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Public administration modernisation and digital transition fund</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AI & digital strategy: Ahmed Rahhou’s pragmatic blueprint](https://telquel.ma/2026/11/27/ai-digital-strategy-ahmed-rahhous-pragmatic-blueprint_2020171)** — TelQuel, 27 November 2026
-
-Morocco's Minister of Artificial Intelligence and Digital Transformation, Ahmed Rahhou, addressed the House of Representatives on 16 November 2026. He said Morocco will not compete with the firms building AI platforms, and will choose the stages where sovereignty is attainable. The AI Made in Morocco roadmap and Morocco Digital 2030 remain the framework. The January targets set by his predecessor were absent from his remarks.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -619,50 +471,6 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 </div>
 
 ### New investments
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">EBRD financing for the airports operator's digital transformation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[EBRD Project Summary Document 55857 — ONDA's digital transformation](https://www.ebrd.com/home/work-with-us/projects/psd/55857.html)** — European Bank for Reconstruction and Development, 23 November 2026
-
-The EBRD project summary describes a EUR 100 million programme for the Moroccan airports office ONDA, with EUR 80 million from the bank. It has a board date of 2 December 2026. The summary lists passenger-data protection and e-gate accessibility tests.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Aéroports : La BERD envisage un financement de 80 millions d’euros pour la digitalisation de l’ONDA](https://fnh.ma/articles/aeroports-la-berd-envisage-un-financement-de-80-millions-d-euros-pour-la-digitalisation-de-l-onda)** — Finances News Hebdo, 25 November 2026
-
-The EBRD is due to consider EUR 80 million for the digital transformation of Morocco's airports operator ONDA on 2 December 2026. The EUR 100 million programme covers 24 airports, with e-gates, cybersecurity and personal-data protection.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Direct Social Benefit project, social safety nets (World Bank)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Procurement Plan: Support to the Strengthening of Social Safety Nets for Human Development in Morocco Project (P507373), National Agency for Social Support](https://documents1.worldbank.org/curated/en/099112526082010201/pdf/P507373-9d05559a-da8c-4343-961f-bf2c47052308.pdf)** — World Bank, 25 November 2026
-
-The World Bank published a procurement plan for Morocco's National Social Support Agency. Its tables were revised on 25 November 2026. Purchases include IT equipment, Oracle database infrastructure, security and data-loss tools, and works on local offices.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[صفقات “غري أغري” بوكالة الدعم الاجتماعي](https://assabah.ma/968531.html)** — Assabah, 7 December 2026
-
-Assabah reported on 7 December 2026 that Morocco's National Social Support Agency had programmed MAD 40.1 million in purchases under a World Bank-published plan. A call centre awarded by direct contracting accounts for MAD 20.3 million. The plan also covers security monitoring, data-loss prevention, a security operations centre and cloud hosting.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -706,94 +514,6 @@ A project company at Casablanca Finance City announced a plan in December 2026 t
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Casablanca internet connectivity during the power cut of 11 November 2026</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Panne d’électricité à Casablanca : la SRM invoque les intempéries, aucun délai de rétablissement annoncé](https://telquel.ma/2026/11/11/panne-delectricite-a-casablanca-la-srm-invoque-les-intemperies-aucun-delai-de-retablissement-annonce_2017785)** — TelQuel, 11 November 2026
-
-The utility SRM Casablanca-Settat blamed a power cut on 11 November 2026 on wind and storms hitting very-high-voltage lines on the national grid. Some neighbourhoods also lost internet connections, and the company gave no time for full restoration.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Électricité : coupure géante à Casablanca suite aux intempéries, les travaux de rétablissement sont en cours - Médias24 - Numéro un de l'information économique marocaine](https://medias24.com/2026/11/11/electricite-des-coupures-a-casa-suite-aux-intemperies-les-travaux-de-retablissement-sont-en-cours-1790060/)** — Médias24, 11 November 2026
-
-Bad weather cut electricity across large parts of Casablanca and its outskirts on 11 November 2026 after damaging a supply line. Médias24 reported that power was fully back at about 22:00.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Casablanca internet drops to 67% amid a major power outage](https://krakobit.com/news/casablanca-internet-power-outage/)** — KRAKOBIT, 12 November 2026
-
-NetBlocks recorded internet connectivity in Casablanca at 67% of ordinary levels during a major power cut, KRAKOBIT reported on 12 November 2026. The utility SRM Casablanca-Settat attributed the cut to strong winds and storms.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National roaming service</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Lors de la séance des questions orales tenue à la Chambre des représentants, M. Ahmed Rahhou a présenté les principales actions engagées par son département en matière de développement de l’intelligence artificielle ...](https://www.mmsp.gov.ma/fr/actualites/lors-de-la-s%C3%A9ance-des-questions-orales-tenue-%C3%A0-la-chambre-des-repr%C3%A9sentants-m-ahmed-rahhou-pr%C3%A9sent%C3%A9-les-principales-actions-engag%C3%A9es-par-son-d%C3%A9partement-en-mati%C3%A8re-de-d%C3%A9veloppement-de-l%E2%80%99intelligence-artificielle)** — Ministry of Artificial Intelligence, Digital Transformation and Administrative Reform, 16 November 2026
-
-Morocco's digital transition minister Ahmed Rahhou spoke to the House of Representatives on 16 November 2026. Phase two of the national broadband plan will cover 2,000 under-served rural zones. He cited a MAD 2.5 billion start-up financing target under the AI Made in Morocco roadmap. He also named national roaming across 7,000 zones and faster data exchange between administrations.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Morocco Plans Automatic National Roaming to Improve Telecom Coverage](https://www.telecomreviewafrica.com/articles/reports-and-coverage/29497-morocco-plans-automatic-national-roaming-to-improve-telecom-coverage/)** — Africa Telecom Review, 18 November 2026
-
-Minister Ahmed Rahhou told parliament on 16 November 2026 that national roaming, available in over 7,000 zones, will become automatic. An operator alone in a zone will have to open its network to rivals' subscribers. He named Starlink and Kuiper for white zones and plans to turn about 20,000 telecom shops into service points.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Principaux axes - Rapport annuel de la Cour des comptes au titre de 2025-2026](https://www.courdescomptes.ma/wp-content/uploads/2026/12/Axes-principaux_Rapport-annuel-Cour-des-comptes-2025-2026.pdf)** — Cour des comptes (Morocco), 8 December 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Mobile coverage of the road network</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Morocco Plans Automatic National Roaming to Improve Telecom Coverage](https://www.telecomreviewafrica.com/articles/reports-and-coverage/29497-morocco-plans-automatic-national-roaming-to-improve-telecom-coverage/)** — Africa Telecom Review, 18 November 2026
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Mobile and internet subscriptions</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Morocco’s mobile subscriptions reach 61.66 million by end of September 2026](https://en.hespress.com/149548-moroccos-mobile-subscriptions-reach-61-66-million-by-end-of-september-2026.html)** — Hespress, 20 November 2026
-
-Morocco had 61.66 million mobile subscriptions and 44.3 million internet subscriptions at the end of September 2026, according to ANRT data reported on 20 November 2026. Mobile penetration stood at 165.5%, against 166% a year earlier. Fibre to the home rose 27.2% in a year to 1.65 million, and ADSL fell to 1.30 million.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Rural coverage programme of the national high-speed plan</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -824,13 +544,27 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">National roaming service</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Principaux axes - Rapport annuel de la Cour des comptes au titre de 2025-2026](https://www.courdescomptes.ma/wp-content/uploads/2026/12/Axes-principaux_Rapport-annuel-Cour-des-comptes-2025-2026.pdf)** — Cour des comptes (Morocco), 8 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Orange internet outages in Zagora</p>
 
 <div class="bulletin-item" markdown="1">
 
 **[“أورونج” تخدل زبناءها في «البوناني».. زاكورة بدون إنترنت تزامنا مع رأس السنة](https://kech24.com/%d8%a3%d9%88%d8%b1%d9%88%d9%86%d8%ac-%d8%aa%d8%ae%d8%af%d9%84-%d8%b2%d8%a8%d9%86%d8%a7%d8%a1%d9%87%d8%a7-%d9%81%d9%8a-%d8%a7%d9%84%d8%a8%d9%88%d9%86%d8%a7%d9%86%d9%8a-%d8%b2%d8%a7%d9%83%d9%88%d8%b1%d8%a9-%d8%a8%d8%af%d9%88%d9%86-%d8%a5%d9%86%d8%aa%d8%b1%d9%86%d8%aa-%d8%aa%d8%b2%d8%a7%d9%85%d9%86%d8%a7-%d9%85%d8%b9-%d8%b1%d8%a3%d8%b3-%d8%a7%d9%84%d8%b3%d9%86%d8%a9.html)** — Kech24, 31 December 2026
 
-Users report another Orange internet cut in Zagora over New Year; no cause or duration given.
+Kech24 reports that some Orange customers in Zagora lost internet service again over the New Year period. Users said the cut disrupted business and transactions; the report gives no cause or duration.
 
 </div>
 
@@ -841,14 +575,6 @@ Users report another Orange internet cut in Zagora over New Year; no cause or du
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Nexus artificial-intelligence compute platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nexus Core Systems annonce le début des travaux de sa plateforme d'IA](https://telquel.ma/instant-t/2026/11/25/nexus-core-systems-annonce-le-debut-des-travaux-de-sa-plateforme-dia_2019760/)** — Telquel, 25 November 2026
-
-Construction began on an AI computing campus at Nouaceur on 25 November 2026. The first 20 MW are due in the third quarter of 2027, and 180 MW by 2028. The investment is 12 billion dirhams. In April the first phase was planned at 36 MW.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -882,7 +608,7 @@ Morocco's strategic committee for the Igoudar Numérique programme met on 15 Dec
 
 **[Data Centers, the Backbone of the Information System at the Moroccan Public Universities: An Assessment of the Facilities' Current State, Challenges and Recommendations](https://www.ijettjournal.org/Volume-74/Issue-12/IJETT-V74I12P110.pdf)** — International Journal of Engineering Trends and Technology, 16 December 2026
 
-Study of data centres at Moroccan public universities: facilities still developing as service digitisation grows.
+A journal study finds data centres at Moroccan public universities still developing as services are digitised, with rising demand for power and cooling. The authors surveyed 150 staff across fifteen institutions and propose a phased upgrade plan.
 
 </div>
 
@@ -890,7 +616,7 @@ Study of data centres at Moroccan public universities: facilities still developi
 
 **[دراسة تكشف تحديات رقمنة الجامعات](https://www.hespress.com/%d8%af%d8%b1%d8%a7%d8%b3%d8%a9-%d8%aa%d9%83%d8%b4%d9%81-%d8%aa%d8%ad%d8%af%d9%8a%d8%a7%d8%aa-%d8%b1%d9%82%d9%85%d9%86%d8%a9-%d8%a7%d9%84%d8%ac%d8%a7%d9%85%d8%b9%d8%a7%d8%aa-1863419.html)** — Hespress, 30 December 2026
 
-Study of public university data centres flags rising power, cooling and service demands.
+Moroccan researchers say university digitisation is raising demands on public universities' data centres. The pressure is on power, cooling and technical capacity.
 
 </div>
 
@@ -911,62 +637,6 @@ Summarised under [Data Storage](#data-storage).
 </div>
 
 ### Cybersecurity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Central bank directive on digital operational resilience (Directive 1/W/2026)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Directive n° 1/W/2026 fixant les règles minimales en matière de résilience opérationnelle numérique](https://www.bkam.ma/content/download/854882/9212653/Directive%20n%C2%B01%20W%202026%20-%20R%C3%A8gles%20minimales%20en%20mati%C3%A8re%20de%20r%C3%A9silience%20op%C3%A9rationnelle%20num%C3%A9rique%20des%20ECOA.pdf)** — Bank Al-Maghrib, 5 November 2026
-
-Bank Al-Maghrib issued Directive 1/W/2026 on 5 November 2026, setting minimum digital resilience rules for credit institutions. A major ICT incident must be first notified within four hours of classification, and within 24 hours of detection. The rules take effect 18 months after signature.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Security audits and sector cyber-maturity assessments by the security directorate</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[المغرب يرصد "ثغرات سيبرانية حرجة" ويعزز حماية المنصات الرقمية](https://www.hespress.com/%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d8%b1%d8%b5%d8%af-%d8%ab%d8%ba%d8%b1%d8%a7%d8%aa-%d8%b3%d9%8a%d8%a8%d8%b1%d8%a7%d9%86%d9%8a%d8%a9-%d8%ad%d8%b1%d8%ac%d8%a9-%d9%88%d9%8a%d8%b9%d8%b2%d8%b2-1839739.html)** — Hespress, 14 November 2026
-
-Morocco's information systems security directorate (DGSSI) has begun cyber-maturity assessments of banks, transport and energy. Minister Delegate Abdeltif Loudiyi told a parliamentary committee on 14 November 2026 that it audited 24 ministries and strategic bodies in 2026. An urgent review covered 144 online platforms of 45 bodies. Some systems were suspended until their flaws were fixed.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Critical vulnerabilities in audited public web applications</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Cybersécurité au Maroc : 15 centres de surveillance en préparation, la loi en cours de révision](https://lematin.ma/nation/cybersecurite-15-centres-de-surveillance-prevus-la-loi-en-revision/376014)** — Le Matin, 16 November 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Security operations centres for public and strategic bodies</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Cybersécurité au Maroc : 15 centres de surveillance en préparation, la loi en cours de révision](https://lematin.ma/nation/cybersecurite-15-centres-de-surveillance-prevus-la-loi-en-revision/376014)** — Le Matin, 16 November 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1112,7 +782,7 @@ Casablanca's city council told districts it was suspending internet access on th
 
 **[Cyberattaque présumée contre le ministère du Commerce : qui est AnkaTeam, le collectif derrière la revendication ?](https://www.maroc-hebdo.com/article/cyberattaque-presumee-contre-le-ministere-du-commerce-qui-est-ankateam-le-collectif-derriere-la-revendication)** — Maroc Hebdo, 30 December 2026
 
-Unverified claim of 5.2m records from Morocco's commerce ministry, and the Turkish group behind it.
+A group called AnkaTeam claims to have taken more than 5.2 million records from Morocco's Industry and Commerce Ministry. Maroc Hebdo traces the group to the Turkish hacker community TurkHackTeam and says the leak remains unverified.
 
 </div>
 
@@ -1120,7 +790,7 @@ Unverified claim of 5.2m records from Morocco's commerce ministry, and the Turki
 
 **[Maroc : le ministère du Commerce dit n'avoir détecté aucune intrusion après la revendication d'AnkaTeam](https://fr.madar.mr/actualites/maghreb/morocco-commerce-ministry-ankateam-hack-claim-5-2-million-records-no-intrusion-found-investigation-20261231)** — Madar, 31 December 2026
 
-Ministry reports no evidence of intrusion and doubts the database's authenticity; inquiry continues.
+Morocco's industry and trade ministry said technical checks found no evidence of the intrusion claimed by the AnkaTeam collective. It doubted the authenticity of the database and was still investigating.
 
 </div>
 
@@ -1143,20 +813,6 @@ Ministry reports no evidence of intrusion and doubts the database's authenticity
 </nav>
 
 ### Data Exchange
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Pension fund and public-sector mutuals beneficiary data-exchange platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Protection sociale : la CMR et trois mutuelles s’allient pour simplifier les démarches des bénéficiaires](https://lenew.ma/protection-sociale-cmr-mutuelles-simplification-demarches/)** — LeNew.ma, 26 November 2026
-
-Morocco's civil pension fund CMR signed agreements with three mutual insurers under ACAPS supervision. Beneficiary data will pass directly between them, so members no longer need to supply a pension certificate. Services start in March 2027.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1288,20 +944,6 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Samsung Pay on Mastercard tokenisation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Samsung Pay Launches in Morocco with Mastercard Tokenization Technology](https://techafricanews.com/2026/11/05/samsung-pay-launches-in-morocco-with-mastercard-tokenization-technology/)** — Tech Africa News, 5 November 2026
-
-Samsung Pay launched in Morocco on 5 November 2026 using Mastercard's tokenisation service. Eligible Mastercard cardholders at participating banks can pay with compatible Samsung devices. The banks were not named.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">UnionPay contactless acceptance through the interbank card centre</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1344,7 +986,7 @@ Morocco's House of Representatives passed the 2027 finance bill on second readin
 
 **[المقاول الذاتي في المغرب .. تحفيزات ضريبية لتفادي توقف آلاف الأنشطة](https://www.hespress.com/%d8%a7%d9%84%d9%85%d9%82%d8%a7%d9%88%d9%84-%d8%a7%d9%84%d8%b0%d8%a7%d8%aa%d9%8a-%d9%81%d9%8a-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d8%aa%d8%ad%d9%81%d9%8a%d8%b2%d8%a7%d8%aa-%d8%b6%d8%b1%d9%8a%d8%a8-1863651.html)** — Hespress, 30 December 2026
 
-Morocco's 2027 finance law halves the taxable base on auto-entrepreneurs' electronically collected turnover.
+Morocco's 2027 finance law halves the taxable base on auto-entrepreneurs' turnover received by electronic payment. The relief runs from 1 January 2027 to the end of 2031.
 
 </div>
 
@@ -1410,41 +1052,13 @@ Barid Cash showed card payment terminals and its SoftPOS phone app to artisans i
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Land agency online services</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Morocco is making property paperwork a little less complicated](https://lnt.ma/morocco-is-making-property-paperwork-a-little-less-complicated/)** — La Nouvelle Tribune, 11 November 2026
-
-Morocco's land conservation agency, ANCFCC, has opened an online service for ownership certificates (reported 11 November 2026). Owners of registered property can request and download them without visiting a registry office. The agency says it aims to cut waiting times and protect personal information.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Sijil Coop national cooperatives platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[إطلاق المنصة الوطنية «Sijil Coop» لرقمنة المساطر القانونية للتعاونيات وتعزيز الحكامة الرقمية للقطاع التعاوني بالمغرب](https://mtaess.gov.ma/ar/%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A7%D9%84%D9%85%D9%86%D8%B5%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9-sijil-coop-%D9%84%D8%B1%D9%82%D9%85%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%B3/)** — Ministère délégué chargé de l'Artisanat et de l'Économie sociale et solidaire (Maroc), 28 November 2026
-
-Morocco launched Sijil Coop on 28 November 2026, a national platform for cooperatives. It moves their legal steps online, from name certification and court registration to year-end filings and deregistration. The crafts and social economy ministry built it with the justice ministry and the Office du Développement de la Coopération. More than 150 people attended the launch.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Birth registration of children under five (national health survey)</p>
 
 <div class="bulletin-item" markdown="1">
 
 **[Enquête Nationale sur la Population et la Santé Familiale 2025-2026 : synthèse des principaux résultats](https://www.unicef.org/morocco/media/5071/file/Principaux%20r%C3%A9sultats%20ENPSF%202025-2026.pdf.pdf)** — Ministère de la Santé et de la Protection Sociale, 1 December 2026
 
-2025-26 MICS: 98.1% of under-fives registered at birth; 83% of households have home internet.
+Morocco's health ministry published the main results of its seventh national population and family health survey. Fieldwork ran from October 2025 to February 2026 and followed the international MICS method, covering the well-being of women and children.
 
 </div>
 
@@ -1482,44 +1096,6 @@ Morocco's land registry agency reported 2026 turnover of 12.2 billion dirhams, u
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Court case management and judicial platforms</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[وزير العدل يستعرض بمجلس النواب أولويات إصلاح منظومة العدالة ويؤكد التلازم بين مكافحة الفساد وحماية الحقوق والحريات](https://justice.gov.ma/2026/11/03/16889/)** — Ministère de la Justice (Maroc), 3 November 2026
-
-Morocco's justice minister told parliament on 2 November 2026 that about MAD 2.5 billion is needed to finish digitising the courts. He named the electronic case file, digital notification and an enforcement platform among the priorities.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ouahbi : 8 millions de dossiers judiciaires répertoriés en trois ans](https://fr.hespress.com/495109-ouahbi-8-millions-de-dossiers-judiciaires-repertories-en-trois-ans.html)** — Hespress FR, 4 November 2026
-
-Morocco's justice minister told a House of Representatives committee on 4 November 2026 that about 8 million of some 160 million court files had been indexed in three years. He said the ministry and the judicial authority had each funded similar software. They have since agreed a single digitisation budget with the finance ministry.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[وهبي يهاجم البنوك بسبب رفض اعتماد الأداء الإلكتروني للمستحقات القضائية](https://www.hespress.com/%d9%88%d9%87%d8%a8%d9%8a-%d9%8a%d9%87%d8%a7%d8%ac%d9%85-%d8%a7%d9%84%d8%a8%d9%86%d9%88%d9%83-%d8%a8%d8%b3%d8%a8%d8%a8-%d8%b1%d9%81%d8%b6-%d8%a7%d8%b9%d8%aa%d9%85%d8%a7%d8%af-%d8%a7%d9%84%d8%a3%d8%af-1834575.html)** — Hespress, 4 November 2026
-
-Morocco's justice minister criticised the banks on 4 November 2026 for not responding to a ministry proposal to pay court dues electronically. He said court cashiers leave with sums of up to millions of dirhams in cash. Payment would instead go through the Caisse de Dépôt et de Gestion. Most banks have not responded; one or two raised no objection.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Principaux axes - Rapport annuel de la Cour des comptes au titre de 2025-2026](https://www.courdescomptes.ma/wp-content/uploads/2026/12/Axes-principaux_Rapport-annuel-Cour-des-comptes-2025-2026.pdf)** — Cour des comptes (Morocco), 8 December 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Judicial ICT deployment and use indices (Council of Europe CEPEJ)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1549,6 +1125,20 @@ Hespress reports Council of Europe findings on Morocco's courts for 2025. First-
 **[CEPEJ Evaluation Report: Morocco country profile (2025 data)](https://cepej-report.coe.int/en/morocco1.html)** — Council of Europe, European Commission for the Efficiency of Justice (CEPEJ), 7 December 2026
 
 Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Court case management and judicial platforms</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Principaux axes - Rapport annuel de la Cour des comptes au titre de 2025-2026](https://www.courdescomptes.ma/wp-content/uploads/2026/12/Axes-principaux_Rapport-annuel-Cour-des-comptes-2025-2026.pdf)** — Cour des comptes (Morocco), 8 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -1625,100 +1215,6 @@ Fès's provincial education directorate is moving to a digital platform to recor
 </div>
 
 ### Other GovTech and e-Gov
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Epolice criminal-record certificates for Moroccans abroad</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Moroccans abroad can now apply online for criminal record certificates](https://en.hespress.com/148811-moroccans-abroad-can-now-apply-online-for-criminal-record-certificates.html)** — Hespress, 9 November 2026
-
-Morocco's General Directorate of National Security opened its Epolice portal on 9 November 2026 to Moroccans abroad applying online for criminal-record certificates. Each request can be tracked online and the certificate is collected at the chosen diplomatic mission. The Ministry of Foreign Affairs, African Cooperation and Moroccan Expatriates built the service with the directorate.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Bilan annuel de la Direction Générale de la Sûreté Nationale au titre de l’année 2026](https://www.mapexpress.ma/actualite/societe-et-regions/bilan-annuel-direction-generale-surete-nationale-au-titre-lannee-2026/)** — MAP Express, 22 December 2026
-
-Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Carte d’identité électronique : la DGSN prépare le lancement du renouvellement à distance](https://lematin.ma/nation/carte-didentite-electroniquela-dgsn-prepare-le-renouvellement-a-distance/382505)** — Le Matin, 22 December 2026
-
-Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Telecom points of sale as local digital service spaces</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Morocco Plans Automatic National Roaming to Improve Telecom Coverage](https://www.telecomreviewafrica.com/articles/reports-and-coverage/29497-morocco-plans-automatic-national-roaming-to-improve-telecom-coverage/)** — Africa Telecom Review, 18 November 2026
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Watiqa civil-status document portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[عطب «وثيقة» مستمر ... حين تتعطل الرقمنة ويعود المواطن إلى الطوابير](https://marsad.app/news/6afe277050f276281706ef9c/)** — Marsad (Hiba Press), 18 November 2026
-
-Morocco's Watiqa portal for civil-status documents was still down on 18 November 2026, after several days. No official explanation was given. Days earlier, digital transition minister Ahmed Rahhou had told MPs that repeated platform outages were unacceptable.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">UN e-government index position</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digital Morocco 2030 : Acquis et lacunes après deux années de mise en œuvre](https://medias24.com/chronique/digital-morocco-2030-acquis-et-lacunes-apres-deux-annees-de-mise-en-oeuvre/)** — Médias24, 23 November 2026
-
-A Médias24 columnist reviewed Morocco's Digital Morocco 2030 strategy two years after its adoption in September 2024. Digital export revenue of MAD 27.08 billion in 2025 exceeded the 2026 target of MAD 25 billion. 5G coverage reached 52.6% against a 25% target.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Administration électronique : le DG de l'ADD partage l'expérience marocaine avec les pays de la région arabe](https://2m.ma/fr/news/Administration-%C3%A9lectronique-le-DG-de-l-ADD-partage-l-exp%C3%A9rience-20261224)** — 2M.ma, 24 December 2026
-
-Morocco's Digital Development Agency told an ESCWA meeting in December 2026 that the national data-exchange platform carries 18 use cases. It said over 1,840 administrations are on the Chikaya complaints platform. The open-data portal holds 760 datasets.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">E-ROKHSATI driving-licence platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Présentation à Rabat de 'E-ROKHSATI', une plateforme de dématérialisation des procédures de renouvellement des permis de conduire](https://maroc.ma/fr/actualites/presentation-rabat-de-e-rokhsati-une-plateforme-de-dematerialisation-des-procedures-de-renouvellement)** — Maroc.ma, 24 November 2026
-
-On 24 November 2026, Morocco's road-safety agency NARSA presented E-ROKHSATI for renewing driving licences online. Applicants verify identity through Mon Identité Numérique and receive a QR-coded provisional receipt. Morocco has over 11 million licences, and registration centres handle over 4,000 certificates a day.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1940,6 +1436,28 @@ Morocco's finance ministry plans to add Tamazight to the Treasury's new web port
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Epolice criminal-record certificates for Moroccans abroad</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Bilan annuel de la Direction Générale de la Sûreté Nationale au titre de l’année 2026](https://www.mapexpress.ma/actualite/societe-et-regions/bilan-annuel-direction-generale-surete-nationale-au-titre-lannee-2026/)** — MAP Express, 22 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Carte d’identité électronique : la DGSN prépare le lancement du renouvellement à distance](https://lematin.ma/nation/carte-didentite-electroniquela-dgsn-prepare-le-renouvellement-a-distance/382505)** — Le Matin, 22 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Police online services and reporting portals</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -2070,6 +1588,20 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 <p class="monthly-story__name">Digital mail office for administrations (Bureau d'ordre numérique)</p>
 
+<div class="bulletin-item" markdown="1">
+
+**[Administration électronique : le DG de l'ADD partage l'expérience marocaine avec les pays de la région arabe](https://2m.ma/fr/news/Administration-%C3%A9lectronique-le-DG-de-l-ADD-partage-l-exp%C3%A9rience-20261224)** — 2M.ma, 24 December 2026
+
+Morocco's Digital Development Agency told an ESCWA meeting in December 2026 that the national data-exchange platform carries 18 use cases. It said over 1,840 administrations are on the Chikaya complaints platform. The open-data portal holds 760 datasets.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mawiidi appointments platform</p>
+
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[Administration électronique : le DG de l'ADD partage l'expérience marocaine avec les pays de la région arabe](https://2m.ma/fr/news/Administration-%C3%A9lectronique-le-DG-de-l-ADD-partage-l-exp%C3%A9rience-20261224)** — 2M.ma, 24 December 2026
@@ -2082,7 +1614,7 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Mawiidi appointments platform</p>
+<p class="monthly-story__name">UN e-government index position</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
@@ -2130,7 +1662,7 @@ Morocco's customs administration plans to replace its public portal, last rebuil
 
 **[ابتداء من يناير 2027.. “نارسا” ترقمن طلب وتجديد بطاقات W18](https://assabah.ma/974324.html)** — Assabah, 30 December 2026
 
-W18 trade-plate applications move online from 1 January 2027, handled by NARSA's regional directorates.
+Morocco's road safety agency, NARSA, is moving applications and renewals for W18 cards to its online services platform from 1 January 2027. Its regional directorates will process them in place of central departments.
 
 </div>
 
@@ -2145,42 +1677,6 @@ W18 trade-plate applications move online from 1 January 2027, handled by NARSA's
 </nav>
 
 ### Digitalisation of sub-national government
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Fès-Meknès regional digital sovereignty projects</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Fez-Meknes summit sets out roadmap for regional digital sovereignty](https://en.le360.ma/economy/fez-meknes-summit-sets-out-roadmap-for-regional-digital-sovereignty_3B2LMR5YIBDU5JURKZ5P4USFFI/)** — Le360, 14 November 2026
-
-A Fez-Meknes summit proposed a regional micro data centre, a digital health lab, a regional security operations centre and an AI lab. Partnership agreements were signed.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">GIR-CT local-authority revenue management system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[الرقمنة تجمد مداخيل الجماعات](https://assabah.ma/965422.html)** — Assabah, 26 November 2026
-
-Faults in the Treasury-General's integrated expenditure and revenue management system held up revenue collection in Moroccan communes, Assabah reported on 26 November 2026. Commune staff blamed the faults on delays in developing the system's software.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[خلل يشل نظم تدبير الجماعات](https://assabah.ma/974338.html)** — Assabah, 31 December 2026
-
-Communes' spending and revenue systems down over a week at year-end; sources blame urgent access hardening.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2320,6 +1816,20 @@ Casa Transports chose a bid of about MAD 37.98 million to replace analogue video
 
 <p class="monthly-story__name">GID integrated expenditure management system for local authorities</p>
 
+<div class="bulletin-item" markdown="1">
+
+**[خلل يشل نظم تدبير الجماعات](https://assabah.ma/974338.html)** — Assabah, 31 December 2026
+
+Morocco's communes had been unable to use the integrated expenditure and revenue systems, GID and GIR, for more than a week. Assabah's sources attributed this to urgent access-security measures on General Treasury platforms.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GIR-CT local-authority revenue management system</p>
+
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[خلل يشل نظم تدبير الجماعات](https://assabah.ma/974338.html)** — Assabah, 31 December 2026
@@ -2360,136 +1870,6 @@ The Digital Cooperation Organization's Digital Economy Navigator 2026 ranks Moro
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">AI Morocco programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Morocco’s 2027 Finance Bill: AI moves from strategy to government action](https://telquel.ma/2026/11/05/morocco-bets-big-on-artificial-intelligence-in-its-2027-finance-bill_2016335)** — TelQuel, 5 November 2026
-
-Morocco's 2027 budget papers give the artificial intelligence ministry 1.34 billion dirhams, TelQuel reported. Plans include Darija and Amazigh models and a sovereign cloud. A 50 MW data centre is also listed.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Tax directorate AI assistant for auditors</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Morocco’s 2027 Finance Bill: AI moves from strategy to government action](https://telquel.ma/2026/11/05/morocco-bets-big-on-artificial-intelligence-in-its-2027-finance-bill_2016335)** — TelQuel, 5 November 2026
-
-Summarised under [AI](#ai).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Customs big-data and AI project with the Korea Customs Service</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Morocco, Korea Advance Customs Cooperation on AI, Digitalization](https://www.moroccoworldnews.com/2026/11/345265/morocco-korea-advance-customs-cooperation-on-ai-digitalization/)** — Morocco World News, 6 November 2026
-
-Morocco World News reported on 6 November 2026 that Moroccan customs (ADII) and the Korea Customs Service have entered the final phase of a joint project. It began in May 2026 and is run by the Korean firm Okestro. It covers big data and AI for revenue management and digital governance, according to an ADII statement.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Sovereign AI data and public-services programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ahmed Rahhou annonce une IA en darija en commission parlementaire](https://telquel.ma/instant-t/2026/11/10/ahmed-rahou-annonce-une-ia-en-darija-en-commission-parlementaire_2017563/)** — TelQuel, 10 November 2026
-
-Morocco's minister for AI, digital transition and administrative reform, Ahmed Rahhou, presented his department's AI projects to a parliamentary committee on 10 November 2026. Reports by Al3omk and Alyaoum24, relayed by TelQuel, list voice services in Darija, a first open-source national language model and a speech-recognition model built with Mistral. The ministry expects to launch the programme in 2027.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Morocco develops national AI roadmap as government seeks to regulate technology use](https://en.hespress.com/148882-morocco-develops-national-ai-roadmap-as-government-seeks-to-regulate-technology-use.html)** — Hespress English, 10 November 2026
-
-Morocco's AI, Digital Transition and Administrative Reform Ministry presented its 2027 budget to the House of Representatives' Interior Committee on 10 November 2026. For sovereign AI services, it is structuring about 2,800 administrative procedures, nearly 10,000 legal texts and a first national corpus of 85,000 documents. Its data programme covers 10,000 hours of transcribed Darija audio and the roughly 90,000-text Adala legal base. It has opened four Jazari institutes.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[بـ”الدارجة” ولجميع المغاربة.. الحكومة توظف الذكاء الاصطناعي لتبسيط 2800 مسطرة إدارية](https://al3omk.com/1208688.html)** — Al3omk, 10 November 2026
-
-Ahmed Rahhou is Morocco's Minister of AI, Digital Transition and Administrative Reform. On 10 November 2026 he presented his ministry's 2027 sub-budget to the House of Representatives' Interior Committee. He said the ministry is using AI to find which of about 2,800 administrative procedures can be simplified. Al3omk reports he also said the 1918–2026 Official Gazette archive will be opened to AI tools to speed legal drafting and research.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[لتحديث إدارته.. المغرب يراهن على إصدار أول نموذج لغوي وطني مفتوح المصدر](https://ar.telquel.ma/%d9%84%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d8%a5%d8%af%d8%a7%d8%b1%d8%aa%d9%87-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d8%b1%d8%a7%d9%87%d9%86-%d8%b9%d9%84%d9%89-%d8%a5%d8%b5%d8%af%d8%a7%d8%b1-%d8%a3/)** — TelQuel Arabi, 6 December 2026
-
-Morocco's digital transition ministry plans to release the country's first national open-source language model in 2027, according to its draft budget presented to a parliamentary committee. The plan also includes a voice version of the Idarati administrative portal. Investment appropriations for 2027 are about MAD 1.079 billion.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[الذكاء الاصطناعي.. إطلاق برنامج وطني لتأهيل المهن ومواكبة التحولات التكنولوجية في مختلف القطاعات](https://maroc.ma/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D9%88%D8%B7%D9%86%D9%8A-%D9%84%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%87%D9%86-%D9%88%D9%85%D9%88%D8%A7%D9%83%D8%A8%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%AE%D8%AA%D9%84%D9%81-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9%D8%A7%D8%AA)** — Maroc.ma, 23 December 2026
-
-Morocco's government plans a national programme of AI-assisted professions, including health, education and justice. The responsible minister said it includes training 5,000 trainers. An assistant called Idarati is being tested.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Financial intelligence authority AI-assistant platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Renseignement financier : L'ANRF intègre l'IA pour améliorer son capital informationnel](https://aujourdhui.ma/economie/renseignement-financier-lanrf-integre-lia-pour-ameliorer-son-capital-informationnel)** — Aujourd'hui le Maroc, 11 November 2026
-
-Morocco's National Financial Intelligence Authority (ANRF) launched a tender, reported on 11 November 2026, for a secure AI-assistant platform. It must work in Arabic, French and English and include a legal assistant from launch. The authority wants control of its data and models, and capacity for at least 100 simultaneous users.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Capital-market authority artificial-intelligence strategy (AMMC)</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[L'encadrement de l'IA au Maroc : ce qui a été annoncé, ce qui existe sur le papier](https://cybercloud.ma/articles/morocco-ai-law)** — CyberCloud.ma, 23 November 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Judicial council circular 26/49 on AI use in courts</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Morocco’s Judicial Council issues guidelines on AI use in courts, warns against reliance on automated decisions](https://en.hespress.com/150253-moroccos-judicial-council-issues-guidelines-on-ai-use-in-courts-warns-against-reliance-on-automated-decisions.html)** — Hespress English, 30 November 2026
-
-Morocco's Supreme Council of the Judiciary issued circular 26/49 on the use of AI in courts on 30 November 2026. The circular says AI must remain an assistive tool and must not replace judges. It stresses verification of outputs and protection of personal data and the confidentiality of files. The council is working with the public prosecution and the justice ministry on an integrated information system with a national judicial database. The circular coincided with a study day held with UNESCO and CEPEJ.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">DGSSI guide to secure use of artificial intelligence</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2519,6 +1899,28 @@ Morocco's cybersecurity authority has published a guide to using AI in public ad
 **[الذكاء الاصطناعي يواكب كشف السرطان](https://www.hespress.com/%d8%a7%d9%84%d8%b0%d9%83%d8%a7%d8%a1-%d8%a7%d9%84%d8%a7%d8%b5%d8%b7%d9%86%d8%a7%d8%b9%d9%8a-%d9%8a%d9%88%d8%a7%d9%83%d8%a8-%d9%83%d8%b4%d9%81-%d8%a7%d9%84%d8%b3%d8%b1%d8%b7%d8%a7%d9%86-1850770.html)** — Hespress, 5 December 2026
 
 Morocco's Lalla Salma Foundation and the International Agency for Research on Cancer plan a breast cancer study. It will test portable ultrasound and AI for early detection. A May 2026 assessment found 2.6% of screened women referred for diagnosis. The expected range was 5% to 7%.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sovereign AI data and public-services programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[لتحديث إدارته.. المغرب يراهن على إصدار أول نموذج لغوي وطني مفتوح المصدر](https://ar.telquel.ma/%d9%84%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d8%a5%d8%af%d8%a7%d8%b1%d8%aa%d9%87-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d8%b1%d8%a7%d9%87%d9%86-%d8%b9%d9%84%d9%89-%d8%a5%d8%b5%d8%af%d8%a7%d8%b1-%d8%a3/)** — TelQuel Arabi, 6 December 2026
+
+Morocco's digital transition ministry plans to release the country's first national open-source language model in 2027, according to its draft budget presented to a parliamentary committee. The plan also includes a voice version of the Idarati administrative portal. Investment appropriations for 2027 are about MAD 1.079 billion.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[الذكاء الاصطناعي.. إطلاق برنامج وطني لتأهيل المهن ومواكبة التحولات التكنولوجية في مختلف القطاعات](https://maroc.ma/ar/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1/%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%A5%D8%B7%D9%84%D8%A7%D9%82-%D8%A8%D8%B1%D9%86%D8%A7%D9%85%D8%AC-%D9%88%D8%B7%D9%86%D9%8A-%D9%84%D8%AA%D8%A3%D9%87%D9%8A%D9%84-%D8%A7%D9%84%D9%85%D9%87%D9%86-%D9%88%D9%85%D9%88%D8%A7%D9%83%D8%A8%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D9%88%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%AA%D9%83%D9%86%D9%88%D9%84%D9%88%D8%AC%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D8%AE%D8%AA%D9%84%D9%81-%D8%A7%D9%84%D9%82%D8%B7%D8%A7%D8%B9%D8%A7%D8%AA)** — Maroc.ma, 23 December 2026
+
+Morocco's government plans a national programme of AI-assisted professions, including health, education and justice. The responsible minister said it includes training 5,000 trainers. An assistant called Idarati is being tested.
 
 </div>
 
@@ -2575,20 +1977,6 @@ Morocco's customs administration uses AI risk analysis to select import declarat
 </div>
 
 ### ICT Industry
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital offshoring employment and export revenue</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Présentation du projet de budget sectoriel 2027 du ministère de l’Intelligence artificielle, de la Transformation numérique et de la Réforme de l’administration devant la Chambre des conseillers](https://mmsp.gov.ma/fr/actualites/pr%C3%A9sentation-du-projet-de-budget-sectoriel-2027-du-minist%C3%A8re-de-l%E2%80%99intelligence-artificielle-de-la-transformation-num%C3%A9rique-et-de-la-r%C3%A9forme-de-l%E2%80%99administration-devant-la-chambre-des-conseillers)** — Ministère de l'Intelligence artificielle, de la Transformation numérique et de la Réforme de l'Administration, 24 November 2026
-
-On 24 November 2026, Morocco's AI and digital ministry presented its 2027 budget to the House of Councillors. Its 2027 plans include open-source national language models, more Jazari institutes and a 'Cloud First' policy. It put 2025 offshoring export receipts at MAD 27.08 billion, with 167,000 jobs.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2772,20 +2160,6 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Netherlands Knowledge Empowers You (KEY) technical-talent programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Government invests in technical talent in partner countries](https://www.government.nl/latest/news/2026/11/20/government-invests-in-technical-talent-in-partner-countries)** — Ministry of Foreign Affairs (Netherlands), 20 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
-
-The Dutch Ministry of Foreign Affairs announced on 20 November 2026 a EUR 150 million programme, Knowledge Empowers You, for 2027 to 2031. It trains technical talent, with a chip-sector focus, in seven initial countries including Egypt, Morocco and Nigeria. No allocation per country is stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Lower-secondary teachers who have used AI in their work (TALIS)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2912,7 +2286,7 @@ Summarised under [AI](#ai).
 
 **[كتابة الضبط… احتقان وإكراهات بشرية ورقمية](https://assabah.ma/973858.html)** — Assabah, 29 December 2026
 
-300 staff from 79 courts trained in digitisation; 160 million files; 446 retirements due in 2027 against 300 posts.
+Assabah reports that about 300 Moroccan court staff from 79 courts took digitisation courses in 2026. Court registries hold some 160 million files and expect about 446 retirements in 2027, against 300 announced posts.
 
 </div>
 
@@ -2964,7 +2338,7 @@ Hassan II University researchers have built CoAtt-SF, Hespress reported in Decem
 
 **[Lightweight Adaptation of Frozen MedSAM for Volumetric Medical Images: A Controlled Study of Task Adaptation and Inter-Slice Context](https://www.mdpi.com/2673-7426/7/1/2)** — BioMedInformatics (MDPI), 28 December 2026
 
-Moroccan researchers adapt MedSAM to volumetric scans, raising Dice by 0.083 on brain and 0.144 on liver tumours.
+Moroccan researchers added a lightweight module to the MedSAM model. They report better segmentation of brain and liver tumours in 3D scans. Most of the gain came from adapting the model to the task. Context between image slices added less.
 
 </div>
 
@@ -2972,7 +2346,7 @@ Moroccan researchers adapt MedSAM to volumetric scans, raising Dice by 0.083 on 
 
 **[مغاربة يحسنون رصد الورم الدماغي](https://www.hespress.com/%d9%85%d8%ba%d8%a7%d8%b1%d8%a8%d8%a9-%d9%8a%d8%ad%d8%b3%d9%86%d9%88%d9%86-%d8%b1%d8%b5%d8%af-%d8%a7%d9%84%d9%88%d8%b1%d9%85-%d8%a7%d9%84%d8%af%d9%85%d8%a7%d8%ba%d9%8a-1863625.html)** — Hespress, 30 December 2026
 
-Fez researchers adapt the MedSAM model to outline brain and liver tumours more precisely.
+Researchers at a Fez university published an adaptation of the MedSAM medical imaging model that improved brain tumour outlining on reference data. It has not been tested in a clinical trial.
 
 </div>
 
@@ -2987,20 +2361,6 @@ Fez researchers adapt the MedSAM model to outline brain and liver tumours more p
 </nav>
 
 ### Access to services
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Foreign residents and refugees in the registers</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Réfugiés au Maroc : Analyse des derniers chiffres du HCR Maroc](https://enass.ma/refugies-au-maroc-analyse-des-derniers-chiffres-du-hcr-maroc/)** — ENASS, 25 November 2026
-
-UNHCR had 21,580 people registered in Morocco at 30 September 2026, down from 22,370 in December 2025, ENASS reported. The agency said the total had risen again to 21,934 by 23 November.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -3110,8 +2470,6 @@ Summarised under [Rural digital data capture](#rural-digital-data-capture).
 <a href="#national-statistics">National statistics</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#open-data">Open data</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#geospatial-data">Geospatial data</a>
 </nav>
 
 ### National statistics
@@ -3199,22 +2557,6 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 **[Les régions veulent des données plus fines pour mieux piloter leur développement](https://lematin.ma/economie/les-regions-veulent-des-donnees-plus-fines-pour-piloter-leur-developpement/381384)** — Le Matin, 16 December 2026
 
 Summarised under [Digitalisation of sub-national government](#digitalisation-of-sub-national-government).
-
-</div>
-
-</div>
-
-### Geospatial data
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Meteorological directorate ISO 9001 certification</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Evaluation du système de management de la qualité de la Direction Générale de la Météorologie en vue du renouvellement de sa certification selon la norme ISO 9001 version 2015 (Marché à tranches conditionnelles).](https://www.marches-maroc.com/appels-d-offres/81924-93-2026-dgm-evaluation-du-systeme-de-management-de-la-qualite-de-la-direction-generale-de)** — Marchés-Maroc, 13 November 2026
-
-Morocco's national meteorology directorate has put out an open tender. The tender is for an assessment of its quality-management system, ahead of renewing its ISO 9001:2015 certification. The notice is listed on the Marchés-Maroc aggregator. It gives an estimated budget of 239,700 dirhams. The bid deadline is 7 December 2026.
 
 </div>
 

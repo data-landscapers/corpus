@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: SDN
 ledger_rows: 55
 not_held: 5
-record: 4b39e8d5d1af
+record: 08d9a1bdc853
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -414,7 +414,7 @@ Sudan's human resources and interior ministers agreed on 21 December 2026 that a
 
 **[حصاد 2026 وخارطة 2027.. وزير الموارد البشرية يكشف عن دعم نقدي لـ 332 ألف أسرة وعودة 77 ألف مواطن طوعاً ومساعٍ لرفع الرواتب](https://www.suna.sd/posts/tkryr-354)** — Sudan News Agency (SUNA), 31 December 2026
 
-332,906 households got SDG 64.6bn via bank and e-channels in 2026; social registry due 2027.
+Sudan's human resources and social welfare minister reported cash support to 332,906 households in 2026 through banking and electronic channels. His 2027 priorities include launching a unified social registry.
 
 </div>
 
@@ -422,7 +422,7 @@ Sudan's human resources and interior ministers agreed on 21 December 2026 that a
 
 **[وزير الموارد البشرية والتنمية الاجتماعية:5 أولويات لعمل الوزارة خلال العام 2027](https://www.suna.sd/posts/ozyr-almoard-albshry-oaltnmy-alagtmaaay5-aoloyat-laaml-alozar-khlal-alaaam-2027)** — Sudan News Agency (SUNA), 31 December 2026
 
-Unified social registry due 2027; Bayan civil-service platform to link states and federal units.
+Sudan's human resources and social welfare minister said a unified social registry will be launched in 2027. He also expects the Bayan civil service digitisation platform to be linked to states and federal units that year.
 
 </div>
 
@@ -464,7 +464,7 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 **[قيادة الجوازات تتفقد مراكز الإصدار وتؤكد استمرار العمل على مدار الساعة](https://www.suna.sd/posts/kyad-algoazat-ttfkd-mrakz-alasdar-otokd-astmrar-alaaml-aal-mdar-alsaaa)** — Sudan News Agency (SUNA), 30 December 2026
 
-Police inspect e-passport centres: round-the-clock issuing, crowding at some, printing to be completed.
+Senior police officials in Sudan inspected electronic passport centres, where issuing windows operate around the clock despite crowding at some sites. They said all pending passports would be printed and delivered.
 
 </div>
 
@@ -1020,7 +1020,7 @@ Congress has passed an export bill that would require firms from eight African c
 
 **[What's in the chip bill that Trump says he won't sign?](https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/)** — CBS News, 30 December 2026
 
-Trump's 27 December post lets the bill become law unsigned on 1 January; penalties $1.2m, 10-year limit.
+A US bill barring licences for advanced AI processors to China and other countries of concern is set to become law without President Trump's signature. Both chambers of Congress passed it unanimously.
 
 </div>
 

@@ -1,14 +1,14 @@
 ---
-title: Nigeria — News, Nov – Dec 2026
-compiled: 2026-12-31
-period: 2026-11-01 to 2026-12-31
+title: Nigeria — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: NGA
-ledger_rows: 297
+ledger_rows: 223
 not_held: 7
-record: 831d215ea61a
+record: bb7fc6947bdc
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -51,78 +51,6 @@ record: 831d215ea61a
 </nav>
 
 ### Strategies, plans and policies
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SRAP 2.0 Digital Transformation Dashboard</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[NITDA Unveils Digital Dashboard To Track Nigeria’s Transformation Progress - Matrix News](https://matrixngr.com/2026/11/09/nitda-unveils-digital-dashboard-to-track-nigerias-transformation-progress/)** — Matrix News, 9 November 2026
-
-Nigeria's NITDA launched a public dashboard tracking its Strategic Roadmap and Action Plan 2.0, as reported on 9 November 2026. It shows implementation updates and digital-economy indicators. GIZ's Digital Transformation Center Nigeria built it, with co-funding from the EU and Denmark.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">NITDA Strategic Roadmap and Action Plan 2024-2027 (SRAP 2.0)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[NITDA Seeks Stakeholders Input to Review Digital Strategy](https://von.gov.ng/nitda-seeks-stakeholders-input-to-review-digital-strategy/)** — Voice of Nigeria, 11 November 2026
-
-Nigeria's NITDA opened a stakeholder review of its Strategic Roadmap and Action Plan 2.0 (2024–2026), Voice of Nigeria reported on 11 November 2026. The review, held at DNICE in Abuja, prepares a new strategy for 2027. SRAP 2.0 has eight pillars, 37 aggregate success indicators and about 78 initiatives.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National EdTech Strategy 2026-2030</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria National EdTech Strategy (2026-2030)](https://education.gov.ng/wp-content/uploads/2026/11/Nigeria_National_EdTech_Strategy_FINAL_PRINT-V1.pdf)** — Federal Ministry of Education, Nigeria, 13 November 2026
-
-The Federal Ministry of Education's National EdTech Strategy for 2026 to 2030 sets five pillars: data and interoperability, infrastructure, technology and procurement, teacher transformation, and governance. It says it will strengthen existing systems rather than create parallel programmes. The roadmap moves from mobilisation in late 2026 and 2027 to scale-up in 2028. The ministry's data platform, NEDI, is already collecting education data.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria Launches National EdTech Strategy to Improve Learning Outcomes](https://techafricanews.com/2026/11/18/nigeria-launches-national-edtech-strategy-improve-learning-outcomes/)** — Tech Africa News, 18 November 2026
-
-Communications minister Bosun Tijani announced the launch of Nigeria's National EdTech Strategy, reported on 18 November 2026 without a launch date. It is a framework to align government, business, civil society and development partners, drawn up with the education ministry, the Mastercard Foundation and the World Bank. Tijani named implementation as the next priority.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">e-Government Master Plan 2.0</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria Moves to Integrate MDAs Under New Digital Governance Plan](https://www.thisdaylive.com/2026/11/14/nigeria-moves-to-integrate-mdas-under-new-digital-governance-plan/)** — ThisDay, 14 November 2026
-
-KOICA handed Nigeria's e-Government Master Plan 2.0 for 2026 to 2030 to the communications ministry in November 2026. It consolidates the first plan's 25 initiatives into 10 under five pillars, and awaits formal adoption. KOICA's 2022 to 2026 project also delivered 572 NIN registration devices.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria Approves 42 Digital Economy Policy Proposals](https://von.gov.ng/nigeria-approves-42-digital-economy-policy-proposals/)** — Voice of Nigeria, 19 December 2026
-
-Nigeria's national council on communications and digital economy approved e-Government Master Plan 2.0 for 2026–2030 in December 2026. It was one of 42 memoranda, which also adopted a sector cyber resilience framework.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -176,6 +104,20 @@ Nigeria's National Council on Communications, Innovation and Digital Economy hel
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">e-Government Master Plan 2.0</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria Approves 42 Digital Economy Policy Proposals](https://von.gov.ng/nigeria-approves-42-digital-economy-policy-proposals/)** — Voice of Nigeria, 19 December 2026
+
+Nigeria's national council on communications and digital economy approved e-Government Master Plan 2.0 for 2026–2030 in December 2026. It was one of 42 memoranda, which also adopted a sector cyber resilience framework.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Permanent coordination platform for federal heads of ICT</p>
 
 <div class="bulletin-item" markdown="1">
@@ -197,124 +139,6 @@ Nigeria's NITDA proposed in December 2026 a permanent platform for heads of ICT 
 </div>
 
 ### Legislation and regulation
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Payment Data Protection and Sovereignty Commission Bill</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Banks, Fintechs Face N1bn Fine for Exporting Payment Data Under New Bill](https://businesspost.ng/banking/banks-fintechs-face-n1bn-fine-for-exporting-payment-data-under-new-bill/)** — Business Post Nigeria, 2 November 2026
-
-A bill before Nigeria's House of Representatives, sponsored by Lanre Okunlola, would set up a National Payment Data Protection and Sovereignty Commission. Institutions moving payment data abroad would face a minimum fine of N1 billion. Individuals would face 10 years in prison and a minimum fine of N500 million.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Digital Economy and E-Governance Bill</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria is rewriting its cyber laws, but can it secure its systems against hackers?](https://techcabal.com/2026/11/06/nigeria-is-rewriting-its-cyber-laws/)** — TechCabal, 6 November 2026
-
-TechCabal reported on 6 November 2026 that Nigeria is reviewing its cybersecurity laws. It is considering a national cybersecurity architecture with baseline standards. It says the Cybercrimes Act of 2015 was amended in February 2024 and the 2021 national strategy is due for review. A House committee chair gave January to June 2027 as the expected enactment window for the bills.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[NASS to pass Digital Economy Bill in March, backs data infrastructure](https://guardian.ng/business-services/nass-to-pass-digital-economy-bill-in-march-backs-data-infrastructure/)** — The Guardian (Nigeria), 10 December 2026
-
-The chair of Nigeria's House committee on digital technology said the Digital Economy Bill will pass before the end of March 2027. He said overlaps between the information and digital economy ministries had been resolved.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Bill on systemically important fintechs (SB. 959)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Senate Passes Bill to Regulate Systemically Important Fintechs](https://naltf.gov.ng/senate-passes-bill-to-regulate-systemically-important-fintechs/)** — National Assembly Library Trust Fund (NALTF), 10 November 2026
-
-Nigeria's Senate passed SB. 959 on third reading on 10 November 2026. The bill amends the Banks and Other Financial Institutions Act 2020 so the Central Bank can designate and register fintechs and other non-bank institutions as Systemically Important Institutions. It requires stress tests, data-integrity assessments, cybersecurity safeguards and a public register of designated institutions.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">CBN payments data-localisation directive</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Frequently Asked Questions and Answers on the Data Localisation Circular Issued on June 15, 2026](https://www.cbn.gov.ng/Out/2026/CCD/FAQ%20Data%20Localisation%20Updated%2004-11-2026.pdf)** — Central Bank of Nigeria, 11 November 2026
-
-The Central Bank of Nigeria published FAQs on 11 November 2026 on its data localisation circular of 15 June 2026. They rule out phased compliance and any grace period after the 1 January 2027 deadline, and bar processing, backups and disaster-recovery sites for payment transaction data outside Nigeria. Remote vendor support requires the bank's approval.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[CBN Reiterates January Date For Data Localisation Directive](https://newtelegraphng.com/cbn-reiterates-january-date-for-data-localisation-directive/)** — New Telegraph, 12 November 2026
-
-New Telegraph reported that the Central Bank of Nigeria's FAQ document of 11 November 2026 confirms the 1 January 2027 date for its data localisation directive. The bank said phased, risk-based compliance is not permitted and that the circular provides no automatic grace period. It also set out the datasets in scope, including production databases, backups and disaster-recovery environments.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[CBN, NITDA, NIBSS assess local data centres ahead of January 1 deadline](https://thesun.ng/cbn-nitda-nibss-assess-local-data-centres-ahead-of-january-1-deadline/)** — The Sun (Nigeria), 22 December 2026
-
-Nigeria's central bank, IT agency and interbank settlement company inspected Lagos data centres on 22 December 2026. The 1 January 2027 deadline for storing payment data locally stands. The IT agency plans to extend the rule to other sectors.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria’s Payment Data Deadline: Lagos Isn’t Enough](https://cioafrica.co/nigerias-payment-data-deadline-lagos-isnt-enough/)** — CIO Africa, 27 December 2026
-
-Nigeria's central bank will enforce its 1 January 2027 deadline for keeping payment data in the country, with no extension. Its guidance says a primary database in Lagos needs backup in another Nigerian city.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[CBN shifts local data storage deadline for banks, fintechs to September 2027](https://thesun.ng/cbn-shifts-local-data-storage-deadline-for-banks-fintechs-to-september-2027)** — The Sun Nigeria, 31 December 2026
-
-Payment-data localisation deadline moved nine months to 30 September 2027.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria Keeps Jan. 1 Local Data Deadline Despite Readiness Concerns](https://www.ecofinagency.com/news-digital/3112-62193-nigeria-keeps-jan-1-local-data-deadline-despite-readiness-concerns)** — Ecofin Agency, 31 December 2026
-
-15 of 44 institutions doubted meeting the payment-data deadline in an October NITDA survey.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Osun State Digital Economy Agency Bill</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Osun, UK partner to strengthen digital economy](https://tribuneonlineng.com/osun-uk-partner-to-strengthen-digital-economy/amp/)** — Tribune Online, 21 November 2026
-
-The UK Foreign, Commonwealth and Development Office said at a workshop in Osogbo on 19 November 2026 that it would work with Osun State on digital policy and institutional reform. An Osun commissioner said the state plans about 10 technology hubs, and the UK-funded programme's implementer welcomed progress on the state's Digital Economy Agency Bill. No sum was stated.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -420,6 +244,20 @@ On 7 December 2026 the head of the Nigeria Customs Service asked the National As
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">National Digital Economy and E-Governance Bill</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NASS to pass Digital Economy Bill in March, backs data infrastructure](https://guardian.ng/business-services/nass-to-pass-digital-economy-bill-in-march-backs-data-infrastructure/)** — The Guardian (Nigeria), 10 December 2026
+
+The chair of Nigeria's House committee on digital technology said the Digital Economy Bill will pass before the end of March 2027. He said overlaps between the information and digital economy ministries had been resolved.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Presidential Executive Order on Virtual Assets Coordination</p>
 
 <div class="bulletin-item" markdown="1">
@@ -500,6 +338,44 @@ The competition commission is running a market inquiry on the Nigerian Press Org
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">CBN payments data-localisation directive</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CBN, NITDA, NIBSS assess local data centres ahead of January 1 deadline](https://thesun.ng/cbn-nitda-nibss-assess-local-data-centres-ahead-of-january-1-deadline/)** — The Sun (Nigeria), 22 December 2026
+
+Nigeria's central bank, IT agency and interbank settlement company inspected Lagos data centres on 22 December 2026. The 1 January 2027 deadline for storing payment data locally stands. The IT agency plans to extend the rule to other sectors.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria’s Payment Data Deadline: Lagos Isn’t Enough](https://cioafrica.co/nigerias-payment-data-deadline-lagos-isnt-enough/)** — CIO Africa, 27 December 2026
+
+Nigeria's central bank will enforce its 1 January 2027 deadline for keeping payment data in the country, with no extension. Its guidance says a primary database in Lagos needs backup in another Nigerian city.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[CBN shifts local data storage deadline for banks, fintechs to September 2027](https://thesun.ng/cbn-shifts-local-data-storage-deadline-for-banks-fintechs-to-september-2027)** — The Sun Nigeria, 31 December 2026
+
+Nigeria's central bank moved its deadline for storing payment transaction data in the country from 1 January to 30 September 2027. The localisation requirement itself is unchanged.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria Keeps Jan. 1 Local Data Deadline Despite Readiness Concerns](https://www.ecofinagency.com/news-digital/3112-62193-nigeria-keeps-jan-1-local-data-deadline-despite-readiness-concerns)** — Ecofin Agency, 31 December 2026
+
+The Central Bank of Nigeria had ruled out a blanket extension of its 1 January 2027 deadline for storing payment data locally. It was reviewing institutions' readiness reports individually.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Private enforcement of data-protection rights</p>
 
 <div class="bulletin-item" markdown="1">
@@ -534,7 +410,7 @@ An Abuja court restrained police and the Attorney-General over Femi Otedola's pe
 
 **[UBA can’t demand indemnity from blind customers before issuing ATM cards, Nigeria court rules](https://techcabal.com/2026/12/31/uba-to-pay-5m-blind-customer-atm-card/)** — TechCabal, 31 December 2026
 
-17 December ruling bars blanket indemnity for blind cardholders; UBA ordered to pay N5m damages.
+Nigeria's FCT High Court ruled that UBA may not require blind customers to sign an indemnity before receiving ATM cards. It awarded ₦5 million in damages under disability discrimination law.
 
 </div>
 
@@ -548,93 +424,13 @@ An Abuja court restrained police and the Attorney-General over Femi Otedola's pe
 
 **[Telcos assure smooth take off CBN’s data localisation policy](https://thenationonlineng.net/telcos-assure-smooth-take-off-cbns-data-localisation-policy/)** — The Nation, 31 December 2026
 
-Operators' year review: 44,678 fibre cuts to September, record data use and 5,000 new sites.
+Nigerian telecom operators counted 44,678 fibre cuts in the first nine months of 2026, according to ATCON, citing regulator data. The assessment also reports more than 5,000 new network sites during the year.
 
 </div>
 
 </div>
 
 ### Data protection
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Licensed data protection compliance organisations</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Data Protection: NDPC Trains DPCOs, Warns Against Sharp Practices](https://www.thisdaylive.com/2026/11/13/data-protection-ndpc-trains-dpcos-warns-against-sharp-practices/)** — ThisDay, 13 November 2026
-
-Nigeria's Data Protection Commission held its first practical audit training for licensed compliance organisations in Abuja on 10 and 11 November 2026, with Meta. The commission warned that it will revoke the licences of organisations that file false or misleading audit reports. It put the number of licensed organisations at 367.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electoral commission's compliance record under the Data Protection Act</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[2027: Experts accuse INEC of failing data transparency test](https://guardian.ng/politics/2027-experts-accuse-inec-of-failing-data-transparency-test/)** — The Guardian Nigeria, 16 November 2026
-
-The Digital Rights Lawyers Initiative said on 16 November 2026 that Nigeria's electoral commission has not disclosed how it handles voters' data. It has also not said who runs its BVAS and IReV platforms. The data protection commission listed INEC as compliant for one past year only. The initiative has gone to court.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Voter Privacy and Umpires' Transparency: An Assessment of The Electoral Bodies' Compliance With The Nigeria Data Protection Act (NDPA) 2023](https://thenigerialawyer.com/wp-content/uploads/2026/11/Voter-Privacy-and-Umpires-Olumide-Babalola-and-Solomon-Okedara-Edt.pdf)** — Digital Rights Lawyers Initiative (DRLI), 17 November 2026
-
-The Digital Rights Lawyers Initiative assessed whether Nigeria's electoral commission and the 36 state electoral commissions comply with the Nigeria Data Protection Act 2023. It found no privacy policy at the state commissions. It found no audit by the data protection commission on record.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Voters’ data at risk as INEC, state electoral commissions fall short on privacy safeguards – Report | The ICIR- Latest News, Politics, Governance, Elections, Investigation, Factcheck, Covid-19](https://www.icirnigeria.org/voters-data-at-risk-as-inec-state-electoral-commissions-fall-short-on-privacy-safeguards-report/)** — ICIR, 2 December 2026
-
-The Digital Rights Lawyers Initiative assessed Nigeria's electoral bodies against the 2023 data protection law ahead of the 2027 elections. It found significant gaps at the national commission and all 36 state commissions. No state commission had published a privacy policy. Most had no working website.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SERAP suit on voter-register data (FHC/ABJ/CS/2863/2026)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[SERAP sues NDPC, INEC over alleged AI manipulation of voters' register](https://serap-nigeria.org/2026/11/22/serap-sues-ndpc-inec-over-alleged-ai-manipulation-of-voters-register/)** — Socio-Economic Rights and Accountability Project (SERAP), 22 November 2026
-
-SERAP has sued Nigeria's Data Protection Commission and Independent National Electoral Commission at the Federal High Court in Abuja. It wants the data commission ordered to investigate suspected AI-generated photographs in the preliminary voters' register. It also asks for a decision on whether the Data Protection Act 2023 was breached. The electoral commission had said its biometric system flagged 268 records.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Court Orders SERAP To Push For Probe Into Suspected AI-Generated Images In INEC Voters’ Register](https://nigerianobservernews.com/2026/12/court-orders-serap-to-push-for-probe-into-suspected-ai-generated-images-in-inec-voters-register/)** — The Nigerian Observer, 13 December 2026
-
-Nigeria's Federal High Court told the rights group SERAP on 9 December 2026 to file its case within seven days. SERAP wants the data protection commission to investigate suspected AI-generated photographs in the preliminary voters' register.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">General Application and Implementation Directive 2025</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[The Emerging $1 Trillion Economy Bottleneck](https://www.thisdaylive.com/2026/11/30/the-emerging-1-trillion-economy-bottleneck/)** — ThisDay, 30 November 2026
-
-An opinion piece of 30 November 2026 says unclear rules on cross-border data flows hold back Nigeria's goal of a $1 trillion economy. Delays over customer data protection can cost Nigerian firms export contracts, it argues. It notes that the European Commission and Kenya concluded talks on mutual data adequacy on 16 November 2026.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -653,6 +449,20 @@ The Nigeria Data Protection Commission held a Regulatory Sandbox Co-Creation Wor
 **[French Embassy backs NDPC regulatory sandbox to drive responsible digital innovation in Nigeria](https://businessday.ng/bd-weekender/article/french-embassy-backs-ndpc-regulatory-sandbox-to-drive-responsible-digital-innovation-in-nigeria/)** — BusinessDay NG, 5 December 2026
 
 The French Embassy and the Nigeria Data Protection Commission held a workshop in Lagos on 30 November 2026 to design a data protection regulatory sandbox. An Expertise France specialist led it, drawing on European Union and CNIL practice.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electoral commission's compliance record under the Data Protection Act</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Voters’ data at risk as INEC, state electoral commissions fall short on privacy safeguards – Report | The ICIR- Latest News, Politics, Governance, Elections, Investigation, Factcheck, Covid-19](https://www.icirnigeria.org/voters-data-at-risk-as-inec-state-electoral-commissions-fall-short-on-privacy-safeguards-report/)** — ICIR, 2 December 2026
+
+The Digital Rights Lawyers Initiative assessed Nigeria's electoral bodies against the 2023 data protection law ahead of the 2027 elections. It found significant gaps at the national commission and all 36 state commissions. No state commission had published a privacy policy. Most had no working website.
 
 </div>
 
@@ -688,6 +498,20 @@ Nigeria's human rights commission moved to coordinate the response to digital ri
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">SERAP suit on voter-register data (FHC/ABJ/CS/2863/2026)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Court Orders SERAP To Push For Probe Into Suspected AI-Generated Images In INEC Voters’ Register](https://nigerianobservernews.com/2026/12/court-orders-serap-to-push-for-probe-into-suspected-ai-generated-images-in-inec-voters-register/)** — The Nigerian Observer, 13 December 2026
+
+Nigeria's Federal High Court told the rights group SERAP on 9 December 2026 to file its case within seven days. SERAP wants the data protection commission to investigate suspected AI-generated photographs in the preliminary voters' register.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Lagos High Court judgment on CCTV footage as personal data (Araoye v. Adigun)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -704,43 +528,21 @@ A Lagos State High Court awarded N10 million against a woman whose CCTV cameras 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Chad-Nigeria digital cooperation</p>
+<p class="monthly-story__name">Trans-Saharan fibre backbone</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Doha : le ministre renforce les partenariats numériques avec le Nigeria et la France](https://mten.gouv.td/doha-le-ministre-renforce-les-partenariats-numeriques-avec-le-nigeria-et-la-france/)** — Ministère des Télécommunications, de l’Économie numérique et de la Digitalisation (Tchad), 12 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
+**[De Dakar à Khartoum, l’Algérie veut étendre sa toile numérique en Afrique](https://maghrebemergent.news/fr/cable-transsaharien-algerie-extension-reseau-afrique/)** — Maghreb Emergent, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a>
 
-Chad's telecommunications and digital economy minister, Haliki Choua Mahamat, held bilateral meetings with Nigeria and France, reported on 12 November 2026. The meetings were on the margins of the ITU Plenipotentiary Conference in Doha. Chad backed Nigeria's candidacy for the ITU Council, and a visit to Nigeria is expected to finalise cooperation accords. Chad also sought French support for its own bid in 2030.
+Algeria proposed on 10 December 2026 inviting six more countries onto the Trans-Saharan fibre project's liaison committee. It reported its own 2,632 km section complete. The link with Niger has run at 100 Gbit/s since 6 October.
 
 </div>
 
 <div class="bulletin-item" markdown="1">
 
-**[Coopération numérique : le Tchad et le Nigeria sollicitent la Banque mondiale pour une interconnexion en fibre optique | CamerPressAgency](https://camerpressagency.com/cooperation-numerique-le-tchad-et-le-nigeria-sollicitent-la-banque-mondiale-pour-une-interconnexion-en-fibre-optique/)** — Camer Press Agency, 13 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
+**[Dorsale transsaharienne à fibre optique : le projet enregistre des avancées tangibles](https://news.radioalgerie.dz/fr/node/101144)** — Radio Algérienne (APS), 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a>
 
-The digital ministers of Chad and Nigeria signed a joint letter of expression of interest in Doha on 13 November 2026, asking the World Bank to support an open-access cross-border fibre link. The link would join Nigeria's national backbone to Chad's, extending Nigeria's BRIDGE and Chad's CARDIP projects. Focal points are to scope route and financing with Bank experts.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">PAPSS participation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[CBN reforms boost adoption of Africa's cross-border payment system, says PAPSS](https://businessday.ng/news/article/cbn-reforms-boost-adoption-of-africas-cross-border-payment-system-says-papss/)** — BusinessDay Nigeria, 12 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-PAPSS deputy chief executive John Sebabi said on 12 November 2026 that transaction volumes had grown about 1,000% on average during the year. He credited Nigeria's central bank for waiving extra documentation on eligible PAPSS transactions below a threshold and approving fintech participants. PAPSS reports presence in 32 countries and more than 280 banks, with a China corridor planned.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[OPay, PalmPay Now Support PAPSS, Letting Nigerians Send Money to 14 African Countries Without Dollars](https://campusbusiness.com.ng/opay-palmpay-now-support-papss-letting-nigerians-send-money-to-14-african-countries-without-dollars/)** — Campus Business, 18 December 2026
-
-OPay and PalmPay have added the Pan-African Payment and Settlement System to their apps, Campus Business reported in December 2026. Nigerian users can send local-currency payments to 14 African countries.
+Algeria's telecommunications minister reported progress on the trans-Saharan fibre backbone at a ministerial meeting in Algiers. The Algeria–Niger link entered service on 6 October 2026, and Niger and Chad completed provisional technical acceptance of theirs on 2 December.
 
 </div>
 
@@ -749,14 +551,6 @@ OPay and PalmPay have added the Pan-African Payment and Settlement System to the
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Nigeria-Benin-Cameroon customs border modernisation (Trilateral Strategic Steering Committee)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria Customs pilots joint digital system to boost West African trade](https://guardian.ng/business-services/nigeria-customs-pilots-joint-digital-system-to-boost-west-african-trade/)** — The Guardian Nigeria, 14 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-Nigeria Customs said on 14 November 2026 that it is piloting a joint digital customs system with Benin and Cameroon. A declaration cleared in Nigeria becomes the receiving country's manifest, with AI translation between English and French. The ECOWAS Commission pledged support for a joint border post at Seme-Krake.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -786,56 +580,6 @@ Nigeria Customs says it aims to open a one-stop border post with Cameroon in the
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Six-country digital trade accord</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria expects six-country African digital trade accord this month, minister says](https://www.cnbcafrica.com/2026/nigeria-expects-six-country-african-digital-trade-accord-this-month-minister-says)** — CNBC Africa (Reuters), 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
-
-Nigeria's trade minister, Jumoke Oduwole, told Reuters on 16 November 2026 that Nigeria expects to sign a digital-services accord this month. The other parties are Ghana, Rwanda, Kenya, South Africa and Egypt. It would ease expansion by digital-service firms across those markets. She gave no terms.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">West African subsea cable resilience protocol</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[FG pushes regional deal to prevent internet disruptions](https://punchng.com/fg-pushes-regional-deal-to-prevent-internet-disruptions/)** — The PUNCH, 17 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-Nigeria's communications ministry proposed a shared West African protocol to protect submarine cables, reroute traffic and coordinate repairs, in a statement of 16 November 2026. It advanced the proposal at the ITU Plenipotentiary Conference in Doha. Nigeria was also re-elected to the ITU Council for 2027 to 2030.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Trans-Saharan fibre backbone</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[De Dakar à Khartoum, l’Algérie veut étendre sa toile numérique en Afrique](https://maghrebemergent.news/fr/cable-transsaharien-algerie-extension-reseau-afrique/)** — Maghreb Emergent, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a>
-
-Algeria proposed on 10 December 2026 inviting six more countries onto the Trans-Saharan fibre project's liaison committee. It reported its own 2,632 km section complete. The link with Niger has run at 100 Gbit/s since 6 October.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Dorsale transsaharienne à fibre optique : le projet enregistre des avancées tangibles](https://news.radioalgerie.dz/fr/node/101144)** — Radio Algérienne (APS), 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a>
-
-Algeria's telecommunications minister reported progress on the trans-Saharan fibre backbone at a ministerial meeting in Algiers. The Algeria–Niger link entered service on 6 October 2026, and Niger and Chad completed provisional technical acceptance of theirs on 2 December.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">GEOCONTROL II joint Cameroon-Nigeria customs geospatial operation</p>
 
 <div class="bulletin-item" markdown="1">
@@ -843,6 +587,20 @@ Algeria's telecommunications minister reported progress on the trans-Saharan fib
 **[Cameroon, Nigeria to Use Satellite Data to Combat Cross-Border Trade Fraud](https://www.businessincameroon.com/cooperation/1812-17427-cameroon-nigeria-to-use-satellite-data-to-combat-cross-border-trade-fraud)** — Business in Cameroon, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
 
 Cameroon Customs announced on 17 December 2026 a joint operation with Nigeria, GEOCONTROL II, to start in the coming days. It will use satellite imagery and digital mapping to detect smuggling along the northern border.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">PAPSS participation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[OPay, PalmPay Now Support PAPSS, Letting Nigerians Send Money to 14 African Countries Without Dollars](https://campusbusiness.com.ng/opay-palmpay-now-support-papss-letting-nigerians-send-money-to-14-african-countries-without-dollars/)** — Campus Business, 18 December 2026
+
+OPay and PalmPay have added the Pan-African Payment and Settlement System to their apps, Campus Business reported in December 2026. Nigerian users can send local-currency payments to 14 African countries.
 
 </div>
 
@@ -863,78 +621,6 @@ A ThisDay editorial of 24 December 2026 urges Nigeria to complete ratification o
 </div>
 
 ### Standards
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Nigeria Government Enterprise Architecture</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigerian Government Enterprise Architecture (NGEA), Version 2.0](https://nitda.gov.ng/wp-content/uploads/2026/11/NIGERIAN-GOVERNMENT-ENTERPRISE-ARCHITECTURE-NGEA_v2_2026.pdf)** — National Information Technology Development Agency (NITDA), 1 November 2026
-
-The National Information Technology Development Agency published Version 2.0 of the Nigerian Government Enterprise Architecture in November 2026. It replaces Version 1.0 of March 2019. It uses the National Identification Number as the main identity anchor and requires in-country primary hosting for classified data. It also requires clearance of IT projects and annual compliance checks.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Device Checker for type-approved handsets</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Why unverified phones could affect consumers, networks](https://www.vanguardngr.com/2026/11/why-unverified-phones-could-affect-consumers-networks/)** — Vanguard, 5 November 2026
-
-Nigeria's Communications Commission urged buyers to check a phone on its Device Checker platform before paying, Vanguard reported on 5 November 2026. The NCC says about 231 million devices already on Nigerian networks were verified automatically before the framework took effect in October 2026. Zonal Controller Tunji Jimoh said the platform reads no personal data. The technical presentation, however, described linking a device's IMEI to subscriber identification.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria’s new phone checker flags 1.75 million fake devices](https://techcabal.com/2026/11/30/phone-checker-flags-1-75m-fake-devices/)** — TechCabal, 30 November 2026
-
-Nigeria's NCC Device Checker has flagged about 1.75 million fake or cloned phones since going live on 7 October 2026, the regulator said on 27 November 2026. It is a national IMEI database checked against GSMA records. It targets counterfeit, illegally imported and stolen handsets.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Why NCC’s Device Checker could make life difficult for phone thieves, fake phone dealers](https://www.vanguardngr.com/2026/12/why-nccs-device-checker-could-make-life-difficult-for-phone-thieves-fake-phone-dealers/)** — Vanguard, 9 December 2026
-
-Nigeria's communications regulator said it restricted more than 3.5 million device and SIM connections tied to fake, invalid or cloned handset identity numbers between 1 and 24 November 2026. Its screening of importers' uploads also detected 10,721 fake numbers.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ITU Council seat</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Votes for governance and regulatory bodies close elections for key positions to advance global digital telecommunications](https://www.itu.int/en/mediacentre/Pages/PR-2026-11-16-RRB-Council-Election.aspx)** — International Telecommunication Union, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-The ITU Plenipotentiary Conference in Doha elected 13 African countries to the ITU Council on 16 November 2026. They are Algeria, Côte d'Ivoire, Egypt, Ghana, Kenya, Mauritius, Morocco, Nigeria, Rwanda, Senegal, South Africa, Tanzania and Tunisia. The term is 2027-2030. Ghana, Botswana and Morocco won Africa's three Radio Regulations Board seats.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Telemedicine Guidelines (2026)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[National Council on Health approves 2026 national telemedicine guidelines](https://fmino.gov.ng/national-council-on-health-approves-2026-national-telemedicine-guidelines/)** — Federal Ministry of Information and National Orientation, 23 November 2026
-
-Nigeria's federal health ministry, states and the FCT are to adopt national telemedicine guidelines approved in November 2026. The National Council on Health approved them at its 67th meeting in Nasarawa, held 16-20 November 2026. The council named gaps in governance, interoperability, data protection and cybersecurity, and recommended budget lines.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -967,6 +653,20 @@ ThisDay reports that the Nigerian Communications Commission has published busine
 **[FG Launches Nigerian Design System to Make Government Digital Services Simpler and More Consistent](https://fmcide.gov.ng/fg-launches-nigerian-design-system-to-make-government-digital-services-simpler-and-more-consistent/)** — Federal Ministry of Communications, Innovation and Digital Economy, 7 December 2026
 
 Nigeria launched a design system for government websites and digital services in Abuja on 7 December 2026. It gives public bodies shared standards, reusable components and starter kits. The launch also covered an index scoring government websites and an AI-powered directory of official sites.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Device Checker for type-approved handsets</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Why NCC’s Device Checker could make life difficult for phone thieves, fake phone dealers](https://www.vanguardngr.com/2026/12/why-nccs-device-checker-could-make-life-difficult-for-phone-thieves-fake-phone-dealers/)** — Vanguard, 9 December 2026
+
+Nigeria's communications regulator said it restricted more than 3.5 million device and SIM connections tied to fake, invalid or cloned handset identity numbers between 1 and 24 November 2026. Its screening of importers' uploads also detected 10,721 fake numbers.
 
 </div>
 
@@ -1065,34 +765,6 @@ Nigeria's digital economy council approved frameworks on verifying mobile phone 
 </div>
 
 ### Public debate and participation in policymaking
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Code of conduct for independent tabulation of election results</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[INEC backs code for independent tabulation of 2027 election results](https://www.vanguardngr.com/2026/11/inec-backs-code-for-independent-tabulation-of-2027-election-results/)** — Vanguard, 19 November 2026
-
-The Independent National Electoral Commission endorsed a voluntary code of conduct for independent tabulation of 2027 election results. It did so at a Yiaga Africa roundtable in Abuja on 19 November 2026. The code sets six principles, including data security and error accountability. Independent tallies must not be presented as official results.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Nigeria AI Governance Forum advisory council</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[NIGERIA AI GOVERNANCE FORUM LAUNCHED AT ABUJA TECH WEEK 2026: A STRATEGIC CALL TO SHAPE NIGERIA'S AI FUTURE | Newspot Nigeria](https://newspotng.com/nigeria-ai-governance-forum-launched-at-abuja-tech-week-2026-a-strategic-call-to-shape-nigerias-ai-future/)** — Newspot Nigeria, 25 November 2026
-
-The Nigeria AI Governance Forum launched at Abuja Tech Week on 24 November 2026. An open letter to President Tinubu makes seven proposals on coordination under Pillar 5 of the national AI strategy.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1196,7 +868,7 @@ Seventeen of Nigeria's 26 largest internet address holders could not vote in AFR
 
 **[whyVote Launches Ziki to Provide Voter Information on Over 15,000 Candidates Ahead of 2027 Elections](https://www.thisdaylive.com/2026/12/30/whyvote-launches-ziki-to-provide-voter-information-on-over-15000-candidates-ahead-of-2027-elections/)** — ThisDay, 30 December 2026
 
-whyVote's Ziki profiles more than 15,000 candidates in Nigeria's 2027 elections, with sourced facts.
+whyVote launched Ziki, a free guide to more than 15,000 candidates in Nigeria's 2027 elections. Its developer says every fact links to a source.
 
 </div>
 
@@ -1205,26 +877,8 @@ whyVote's Ziki profiles more than 15,000 candidates in Nigeria's 2027 elections,
 ## Finance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
-<a href="#mous-and-other-agreements">MoUs and other agreements</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#new-investments">New investments</a>
 </nav>
-
-### MoUs and other agreements
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SMEDAN and Mastercard memorandum on small-business digitalisation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[FG, Mastercard partner to accelerate digital transformation of SMEs](https://www.vanguardngr.com/2026/11/fg-mastercard-partner-to-accelerate-digital-transformation-of-smes/)** — Vanguard, 18 November 2026
-
-Mastercard and Nigeria's small business agency SMEDAN signed an MoU, announced at the SMEDAN MSME Growth Forum in Lagos and reported on 18 November 2026. It sets a framework to explore digital tools, skills and payment support for small firms. No funding is stated.
-
-</div>
-
-</div>
 
 ### New investments
 
@@ -1264,51 +918,13 @@ ThriveAgric and the International Finance Corporation signed an investment and a
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Savanna Fibre Nigeria fibre-to-the-home network, Abuja</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Savanna Telecom (Africa) — Savanna Fibre Nigeria, Abuja fibre-to-the-home first phase, 2026](https://punchng.com/savanna-enters-nigerian-market-with-16-million-investment-to-connect-138000-homes-in-abuja/)** — Savanna Telecom (Africa) Limited, 1 November 2026
-
-Savanna Telecom (Africa) announced in November 2026 a US$16 million first phase of home fibre in Abuja. It is aimed at 138,000 homes and funded by committed equity and debt. Commercial service is expected in early 2027.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Savanna Enters Nigerian Market with $16 Million Investment to Connect 138,000 Homes in Abuja](https://punchng.com/savanna-enters-nigerian-market-with-16-million-investment-to-connect-138000-homes-in-abuja/)** — Punch, 4 December 2026
-
-Savanna Telecom (Africa) announced in November 2026 a US$16 million first phase of fibre to 138,000 homes in Abuja, its entry into Nigeria. The company says funding and licences are in place. It expects to start service in early 2027.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Internet Exchange Point of Nigeria traffic</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria targets 90% local Internet traffic, regional hub power](https://guardian.ng/technology/tech/nigeria-targets-90-local-internet-traffic-regional-hub-power/)** — The Guardian Nigeria, 4 November 2026
-
-The Internet Exchange Point of Nigeria (IXPN) marked its 20th year with a goal of 90% local traffic by 2046. Chief executive Muhammed Rudman said up to 70% of traffic is now local, against 1% in 2006. The exchange has over 130 connected networks and plans 1.6T capacity trials in 2033-2036.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria’s internet capacity expands as data centre links hit 1Tbps - Businessday NG](https://businessday.ng/technology/article/nigerias-internet-capacity-expands-as-data-centre-links-hit-1tbps/)** — BusinessDay Nigeria, 8 November 2026
-
-The link between Digital Realty's Medallion data centre and Equinix in Lagos has reached 1 terabit per second. Medallion's link to Rack Centre runs at 500 gigabits per second. Muhammed Rudman, head of the Internet Exchange Point of Nigeria, gave the figures at its 20th anniversary event. BusinessDay reported them on 8 November 2026.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
 **[IXP Tracker: Internet Exchange Point of Nigeria, IXPN Lagos](https://pulse.internetsociety.org/en/ixp-tracker/ixp/248/)** — Internet Society Pulse, 1 December 2026
 
-85 of 126 members use RPKI; 19 networks joined and 3 left in 12 months to December 2026.
+Internet Society Pulse shows 85 of 126 members of the IXPN Lagos internet exchange using routing security certificates. In the previous 12 months, 19 networks joined the exchange and three left.
 
 </div>
 
@@ -1332,157 +948,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Lagos State cable clean-up enforcement against internet service providers</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Lagos Directs ISPs to Clean Up Telecom Infrastructure in Three Areas Ahead of Enforcement](https://techafricanews.com/2026/11/06/lagos-directs-isps-to-clean-up-telecom-infrastructure-in-three-areas-ahead-of-enforcement/)** — Tech Africa News, 6 November 2026
-
-The Lagos State Infrastructure Maintenance and Regulatory Agency told internet service providers in three areas of Lagos, in a notice dated 2 November 2026, to clear and secure their cables and installations. Enforcement begins on 9 November 2026, with possible sanctions. General Manager Prince Oyekanmi Elegushi signed the notice. See the Lagos regulator entry for the full account.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Lagos orders ISPs to secure cables](https://www.itweb.africa/article/lagos-orders-isps-to-secure-cables/nWJad7bNRRE7bjO1)** — ITWeb Africa, 6 November 2026
-
-Lagos State's infrastructure regulator LASIMRA ordered internet service providers to rearrange dangling fibre cables, secure loose installations and clear obstructions in Ilasan/Ikate, Allen Avenue and the Customs Office area of Ikeja. The notice is dated 2 November 2026, and enforcement with sanctions begins on 9 November 2026. The Nigerian Communications Commission regulates the sector federally.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Operators' suit against the House of Representatives' network-quality probe</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria’s telecom operators sue federal lawmakers over service-quality probe](https://techcabal.com/2026/11/09/nigerian-telecom-operators-sue-reps/)** — TechCabal, 9 November 2026
-
-ALTON and four Nigerian operators filed a summons at the Federal High Court in Abuja on 4 November 2026, TechCabal reported. They ask whether the Constitution lets the House of Representatives investigate their network quality and summon their chiefs. The House says each operator holds its own licence and must account for its performance.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Mobile and broadband subscriber base</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria’s active telecom lines hit 200m as 5G share crosses 5%](https://www.vanguardngr.com/2026/11/nigerias-active-telecom-lines-hit-200m-as-5g-share-crosses-5/)** — Vanguard, 10 November 2026
-
-Nigeria's active telecom subscriptions passed 200 million for the first time since the 2024 NIN-SIM disconnections, reaching 200,337,097 in September 2026, on data from the Nigerian Communications Commission. Teledensity stood at 92.41% and broadband subscriptions at 128 million, or 59.05% penetration. 5G made up 5.05% of mobile connections.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria’s active mobile subscriptions hit 200 million after NIN-SIM purge](https://techcabal.com/2026/11/11/nigerias-mobile-subscriptions/)** — TechCabal, 11 November 2026
-
-Nigeria's active mobile subscriptions reached 200.3 million in September 2026, Nigerian Communications Commission data show. That is up 29 per cent in two years. MTN had 104.6 million and Airtel 68 million, about 86 per cent of the total. In 2024 lines fell from 224.7 million to 164.9 million when SIMs without a verified NIN were cut off.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria’s broadband penetration hits 60%, missing 70% target by nearly a year](https://techcabal.com/2026/12/02/nigeria-broadband-penetration-hits-60/)** — TechCabal, 2 December 2026
-
-Nigeria's broadband penetration reached 60.08% in October 2026, according to Nigerian Communications Commission statistics. It stood at 49.89% in October 2025. The National Broadband Plan 2020-2025 had set a target of 70% by the end of 2025, so the country remains almost 10 percentage points short.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Incentive-Based Spectrum Investment Framework</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Consultation Paper on an Investment-Oriented Spectrum Management in Nigeria: Exploring an Incentive-Based Spectrum Investment Framework (IBSIF)](https://www.ncc.gov.ng/media/8669/view)** — Nigerian Communications Commission, 12 November 2026
-
-The NCC's consultation paper ties spectrum incentives to verifiable extra network investment. Mobile data use has grown 3.2 times since 2023. Comments are due by 30 November 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[NCC considers 15-year spectrum licences to boost broadband investment](https://techcabal.com/2026/11/13/ncc-considers-15-year-spectrum-licences/)** — TechCabal, 13 November 2026
-
-The Nigerian Communications Commission said on 12 November 2026 that it is developing a framework. The framework could extend spectrum licences from 10 to 15 years in return for additional, verified broadband investment. A consultation paper is to follow. No eligibility rules, incentive level or start date have been set.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[NCC plans spectrum incentives to push telecom operators into more network investment](https://nationaldailyng.com/ncc-plans-spectrum-incentives-to-push-telecom-operators-into-more-network-investment/)** — National Daily Newspaper, 15 November 2026
-
-The Nigerian Communications Commission is considering an Incentive-Based Spectrum Investment Framework. Operators would receive spectrum incentives for measurable commitments on coverage, capacity and quality. Monthly data use rose from about 518,000 terabytes in January 2023 to 1.73 million in September 2026.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Maida: We're cleaning up spectrum, betting on fibre for 2027](https://guardian.ng/technology/maida-were-cleaning-up-spectrum-betting-on-fibre-for-2027/)** — The Guardian (Nigeria), 23 December 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[MTN Nigeria to pay $540 million for MAFAB’s spectrum](https://techcabal.com/2026/12/28/mtn-nigeria-acquires-mafab-spectrum/)** — TechCabal, 28 December 2026
-
-MTN Nigeria says the telecoms regulator has given final approval for it to take over Mafab Communications' 2.1GHz and 3.5GHz spectrum. MTN will pay up to ₦754 billion across 2026 and 2027.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Airtel gets NCC approval to acquire ntel spectrum](https://punchng.com/airtel-gets-ncc-approval-to-acquire-mtel-spectrum/)** — Punch, 30 December 2026
-
-Airtel Nigeria says the Nigerian Communications Commission has given final approval for it to acquire 20MHz of ntel spectrum. The holding is split between the 900MHz and 1800MHz bands. The company also has provisional approval to extend its 3.5GHz licence.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Universal communication access tower deployment</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria Activates Two NUCAP Connectivity Towers in Delta State](https://techafricanews.com/2026/11/18/nigeria-activates-two-nucap-connectivity-towers-delta-state/)** — Tech Africa News, 18 November 2026
-
-Nigeria switched on two NUCAP connectivity towers at Ogheye and Oboghoro in Warri North, Delta State, the first of 34 sites planned in the state. The towers came with devices for 50 students in each community, phones for 100 women and 100 laptops for Odokun Secondary School. The community medical centre gained remote diagnostics.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[With China's Industrial Bank tower deal, FG advances connectivity to millions, says Permanent Secretary](https://extraordinairepeople.com/2026/12/14/with-chinas-industrial-bank-tower-deal-fg-advances-connectivity-to-millions-perm-sec/)** — Extraordinaire People News, 14 December 2026
-
-Nigeria's communications ministry and China's Industrial Bank have agreed a deal for at least 1,000 rural tower sites under the NUCAP programme, reported in December 2026. No value, terms or signing date were given.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Project BRIDGE national open-access fibre</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[World Bank awards EY ₦315m contract for Nigeria’s $2bn Project BRIDGE fibre plan](https://businessamlive.com/world-bank-awards-ey-%E2%82%A6315m-contract-for-nigerias-2bn-project-bridge-fibre-plan/)** — BusinessAM Live, 19 November 2026
-
-The World Bank awarded EY Nigeria and Kennedia Consulting a six-month contract worth NGN 315.23 million, with notice issued on 30 September 2026. They will advise on the special purpose vehicle for Nigeria's planned 90,000-kilometre fibre backbone under Project BRIDGE. The consortium ranked first of four bidders, with a combined score of 85.02.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -1560,36 +1026,6 @@ Work began in Bauchi on the North-East phase of Nigeria's Project BRIDGE fibre p
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Regulator's Major Outages Portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[9Mobile - INC-20261130-00000001 Major outage](https://ncc.gov.ng/node/7775)** — Nigerian Communications Commission, 30 November 2026
-
-The Nigerian Communications Commission logged a major 9mobile outage, dated 30 November 2026, which it attributed to vandalism. Voice, SMS, USSD and data services were affected in locations across the country, and the incident is marked resolved.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[9Mobile - INC-20261221-00000009 ---- Nationwide data network downtime](https://ncc.gov.ng/node/7928)** — Nigerian Communications Commission, 21 December 2026
-
-Nigeria's communications regulator logged a major 9mobile outage on 21 December 2026, caused by a power failure. It affected USSD and data services in all states. The entry showed the fault as identified, not resolved.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria’s NCC Logs 23 Telecom Incident Records for 14 to 20 December](https://www.okaynews.com/nigeria-telecom-outage-report-december-14-20-2026/)** — Okay News, 21 December 2026
-
-Okay News counted 23 incident records on the Nigerian regulator's outage portal starting between 14 and 20 December 2026. Eight, all for Backbone Connectivity Network in Abuja, had no confirmed end time on 21 December. The figures count portal entries, not verified separate outages.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Guidelines on Spectrum Trading 2026</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1605,6 +1041,20 @@ Nigeria's communications regulator replaced its 2022 spectrum trading rules on 2
 **[NCC scraps 70% spectrum sale tax ahead of year-end deadline, easing path for Mafab-MTN 5G deal](https://businessday.ng/technology/article/ncc-scraps-70-spectrum-sale-tax-ahead-of-year-end-deadline-easing-path-for-mafab-mtn-5g-deal/)** — BusinessDay (Nigeria), 5 December 2026
 
 Nigeria's communications regulator has waived its 70% charge on spectrum sale proceeds where the seller originally paid an auction-equivalent price. A 1% administrative charge remains. The change affects a proposed transfer of Mafab's 5G spectrum to MTN before a 31 December 2026 deadline for using assigned frequencies.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile and broadband subscriber base</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria’s broadband penetration hits 60%, missing 70% target by nearly a year](https://techcabal.com/2026/12/02/nigeria-broadband-penetration-hits-60/)** — TechCabal, 2 December 2026
+
+Nigeria's broadband penetration reached 60.08% in October 2026, according to Nigerian Communications Commission statistics. It stood at 49.89% in October 2025. The National Broadband Plan 2020-2025 had set a target of 70% by the end of 2025, so the country remains almost 10 percentage points short.
 
 </div>
 
@@ -1640,6 +1090,20 @@ Lagos State set a target on 3 December 2026 to double the technology sector's co
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Savanna Fibre Nigeria fibre-to-the-home network, Abuja</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Savanna Enters Nigerian Market with $16 Million Investment to Connect 138,000 Homes in Abuja](https://punchng.com/savanna-enters-nigerian-market-with-16-million-investment-to-connect-138000-homes-in-abuja/)** — Punch, 4 December 2026
+
+Savanna Telecom (Africa) announced in November 2026 a US$16 million first phase of fibre to 138,000 homes in Abuja, its entry into Nigeria. The company says funding and licences are in place. It expects to start service in early 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Transfer of unused spectrum and the review of underused holdings</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -1658,11 +1122,11 @@ Nigeria's communications regulator gave provisional approval for Airtel to acqui
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" markdown="1">
+<div class="bulletin-item" markdown="1">
 
 **[MTN Nigeria to pay $540 million for MAFAB’s spectrum](https://techcabal.com/2026/12/28/mtn-nigeria-acquires-mafab-spectrum/)** — TechCabal, 28 December 2026
 
-Summarised under [Connectivity](#connectivity).
+MTN Nigeria says the telecoms regulator has given final approval for it to take over Mafab Communications' 2.1GHz and 3.5GHz spectrum. MTN will pay up to ₦754 billion across 2026 and 2027.
 
 </div>
 
@@ -1674,11 +1138,11 @@ Nigeria's communications regulator has approved MTN Nigeria's purchase of Mafab 
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" markdown="1">
+<div class="bulletin-item" markdown="1">
 
 **[Airtel gets NCC approval to acquire ntel spectrum](https://punchng.com/airtel-gets-ncc-approval-to-acquire-mtel-spectrum/)** — Punch, 30 December 2026
 
-Summarised under [Connectivity](#connectivity).
+Airtel Nigeria says the Nigerian Communications Commission has given final approval for it to acquire 20MHz of ntel spectrum. The holding is split between the 900MHz and 1800MHz bands. The company also has provisional approval to extend its 3.5GHz licence.
 
 </div>
 
@@ -1752,6 +1216,20 @@ Nigerian device maker Imose Technologies launched Imose Mobile in December 2026.
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Universal communication access tower deployment</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[With China's Industrial Bank tower deal, FG advances connectivity to millions, says Permanent Secretary](https://extraordinairepeople.com/2026/12/14/with-chinas-industrial-bank-tower-deal-fg-advances-connectivity-to-millions-perm-sec/)** — Extraordinaire People News, 14 December 2026
+
+Nigeria's communications ministry and China's Industrial Bank have agreed a deal for at least 1,000 rural tower sites under the NUCAP programme, reported in December 2026. No value, terms or signing date were given.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Regulated wholesale access framework for fibre</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1808,6 +1286,58 @@ Nigeria's electoral commission asked the communications regulator on 21 December
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Regulator's Major Outages Portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[9Mobile - INC-20261221-00000009 ---- Nationwide data network downtime](https://ncc.gov.ng/node/7928)** — Nigerian Communications Commission, 21 December 2026
+
+Nigeria's communications regulator logged a major 9mobile outage on 21 December 2026, caused by a power failure. It affected USSD and data services in all states. The entry showed the fault as identified, not resolved.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria’s NCC Logs 23 Telecom Incident Records for 14 to 20 December](https://www.okaynews.com/nigeria-telecom-outage-report-december-14-20-2026/)** — Okay News, 21 December 2026
+
+Okay News counted 23 incident records on the Nigerian regulator's outage portal starting between 14 and 20 December 2026. Eight, all for Backbone Connectivity Network in Abuja, had no confirmed end time on 21 December. The figures count portal entries, not verified separate outages.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Incentive-Based Spectrum Investment Framework</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Maida: We're cleaning up spectrum, betting on fibre for 2027](https://guardian.ng/technology/maida-were-cleaning-up-spectrum-betting-on-fibre-for-2027/)** — The Guardian (Nigeria), 23 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[MTN Nigeria to pay $540 million for MAFAB’s spectrum](https://techcabal.com/2026/12/28/mtn-nigeria-acquires-mafab-spectrum/)** — TechCabal, 28 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Airtel gets NCC approval to acquire ntel spectrum](https://punchng.com/airtel-gets-ncc-approval-to-acquire-mtel-spectrum/)** — Punch, 30 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">FlexMobile virtual mobile network</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1842,7 +1372,7 @@ A TechTrends Africa analysis says shared networks between African operators can 
 
 **[For two significant industries, always an unfinished story, by Okoh Aihe](https://www.vanguardngr.com/2026/12/for-two-significant-industries-always-an-unfinished-story-by-okoh-aihe/)** — Vanguard, 29 December 2026
 
-Columnist: digital switch-over still unfinished six months after June 2026 launch; telecom service quality poor.
+Columnist Okoh Aihe argues that Nigeria's broadcasting and telecommunications industries end the year with unfinished business. He points to confusion over completing the digital switch-over and persistent poor telecom service quality ahead of the election.
 
 </div>
 
@@ -1884,7 +1414,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Internet Data Consumption Hits 1.8m Terabytes as Telecoms Contribution to GDP Drops to 8.37%](https://www.thisdaylive.com/2026/12/31/internet-data-consumption-hits-1-8m-terabytes-as-telecoms-contribution-to-gdp-drops-to-8-37/)** — ThisDay, 31 December 2026
 
-NCC: data use 1.8m TB in October 2026; telecoms share of GDP 8.37% in Q3.
+Regulator figures show Nigerians used 1.8 million terabytes of internet data in October 2026, up from 1.38 million in January. Telecoms' share of GDP fell from 9.72% in the second quarter to 8.37% in the third.
 
 </div>
 
@@ -1906,63 +1436,13 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[How Fibre Cuts, Policy Implementation Shaped Telecoms Sector in 2026](https://www.thisdaylive.com/2026/12/31/how-fibre-cuts-policy-implementation-shaped-telecoms-sector-in-2026/)** — ThisDay, 31 December 2026
 
-Year review: NCC-commissioned PwC competition study at preliminary findings; MTN's 'Data on Trial' on depletion.
+ThisDay's review of 2026 says fibre cuts were among the telecoms sector's biggest problems in Nigeria. It also covers policy changes and a harsh business environment that it links to some company exits.
 
 </div>
 
 </div>
 
 ### Data Storage
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Sovereign Cloud Initiative</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nitda, Cbn Partner To Strengthen Nigeria’S Digital Sovereignty Through National Sovereign Cloud Initiative](https://nitda.gov.ng/nitda-cbn-partner-to-strengthen-nigerias-digital-sovereignty-through-national-sovereign-cloud-initiative/9944/)** — NITDA, 12 November 2026
-
-NITDA and the Central Bank of Nigeria held a dialogue on the National Sovereign Cloud Initiative, NITDA reported on 12 November 2026. Director General Kashifu Inuwa said the two bodies want the financial sector to comply first.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Nigeria-Togo data park</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria and Togo Sign Memorandum of Understanding to Develop Twinned Data Park](https://fmcide.gov.ng/nigeria-and-togo-sign-memorandum-of-understanding-to-develop-twinned-data-park/)** — Federal Ministry of Communications, Innovation and Digital Economy (Nigeria), 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a>
-
-Nigeria and Togo signed a memorandum of understanding in Lagos on 26 November 2026 to develop twinned data parks. Nigeria's would sit on land beside Egbin Power Station, and Togo's would serve as a backup and disaster-recovery site. A joint special purpose vehicle with government and private equity would own them. The World Bank is engaged on assessment and structuring.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria, Togo Target $50m Data Parks To Retain West Africa's Digital Economy](https://leadership.ng/nigeria-togo-target-50m-data-parks-to-retain-west-africas-digital-economy/)** — Leadership, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a>
-
-Nigeria and Togo signed an agreement in Lagos on 26 November 2026 to develop interconnected data parks. The first phase is estimated at between $30 million and $50 million, with initial milestones targeted for the second quarter of 2027, subject to funding. The two governments plan a joint special purpose vehicle. The World Bank took part in the discussions.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AFRIDATA Nigeria data centres, Lagos and Delta</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[INFRAGORA picks Lagos Free Zone as site for $1bn data center](https://businessday.ng/news/article/infragora-picks-lagos-free-zone-as-site-for-1bn-data-center/)** — BusinessDay NG, 29 November 2026
-
-INFRAGORA Global Capital named Lagos Free Zone as the first site for its AFRIDATA Nigeria data centre, under non-binding heads of terms reported on 29 November 2026. It puts the full build, with a second campus in Asaba, at USD 650 million to 1 billion and up to 100 MW. First capacity is targeted for 2028. Equity amounts and financing sources were not disclosed.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2152,34 +1632,6 @@ Data centre and cloud providers in Nigeria have formed a 15-member coalition. It
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Public breach disclosure regime</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cyberattack alert: What Nigerian banks must tell customers](https://techcabal.com/2026/11/16/what-banks-must-show-after-a-cyberattack/)** — TechCabal, 16 November 2026
-
-The article sets out that in Nigeria reporting a cyberattack to the Central Bank, notifying affected customers and making a public announcement are separate duties. Banks must tell those affected where a personal-data breach is likely to create a high risk to individuals. CBN figures show N134.48 billion lost to fraud from 2020 to 2025. NIBSS figures put payment fraud losses at N25.85 billion in 2025, down from N52.26 billion.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">DNSSEC on the .ng domain</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Stakeholders Seek Investment in Indigenous Technology - Voice of Nigeria](https://von.gov.ng/stakeholders-seek-investment-in-indigenous-technology/)** — Voice of Nigeria, 19 November 2026
-
-Speakers at the 2026 Nigeria Internet Governance Forum in Abuja called for investment in indigenous technology, stronger digital infrastructure and effective regulation. A NITDA representative said growing use of AI makes trust critical. The forum date is not stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Immigration service Integrated Operations Centre</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2296,50 +1748,6 @@ AltSchool Africa's chief executive estimates that attackers have taken over $3 m
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National Single Window</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Export processing on National Single Window begins December 14 - Businessday NG](https://businessday.ng/news/article/export-processing-on-national-single-window-begins-december-14/)** — BusinessDay NG, 10 November 2026
-
-Nigeria's National Single Window will open export processing on 14 December 2026, its secretariat said on 10 November 2026. A first group of permit-issuing agencies goes live then: NAQS, SON, NAFDAC, NACCIMA, FPIS and REX. CBN, Customs, NEPZA and four ministries follow in the first quarter of 2027. Customs' regulatory HS-code list is due by 1 December 2026 and will be enforced from 1 January 2027.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Senate backs Single Window for 1tr dollar economy](https://www.vanguardngr.com/2026/12/senate-backs-single-window-for-1tr-dollar-economy/)** — Vanguard, 14 December 2026
-
-The chairman of Nigeria's Senate finance committee pledged legislative support for the National Single Window for trade. The export phase's first batch, covering regulatory approvals, is now live. A second batch is planned for March 2027.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[FG Targets 48-hour Export Clearance as Single Window Goes Live](https://www.thisdaylive.com/2026/12/15/fg-targets-48-hour-export-clearance-as-single-window-goes-live/)** — ThisDay, 15 December 2026
-
-Nigeria activated the export track of its National Single Window on 14 December 2026, starting with export permit agencies. Banks, inspection agents and Customs are due to join in the first quarter of 2027. The target is clearance within 24 to 48 hours.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National labour data exchange (Labour Force Intelligence working group)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[FG moves to integrate national labour data to address skills-employment gap](https://guardian.ng/news/fg-moves-to-integrate-national-labour-data-to-address-skills-employment-gap/)** — The Guardian Nigeria, 25 November 2026
-
-Nigeria's government inaugurated a technical working group on a national labour force intelligence system. NECA leads it, with the National Bureau of Statistics and UNDP. It is to build an interoperable labour data exchange linking federal and state systems.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Centralised Interior Management and Administration System (CMAS)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2375,6 +1783,28 @@ Lagos State's health commissioner said its Smart Health Information Platform has
 **[NCDC Launches Digital Public Health Intelligence Platform to Strengthen Disease Surveillance](https://healthandscienceafrica.org/ncdc-launches-digital-public-health-intelligence-platform-to-strengthen-disease-surveillance/)** — Health & Science Africa, 13 December 2026
 
 Nigeria's disease control centre set up a community of practice for digital public health intelligence. It aims to make surveillance systems work together and keep them under national ownership. An assessment had found fragmented systems, dependence on vendors and undocumented software code.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Single Window</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Senate backs Single Window for 1tr dollar economy](https://www.vanguardngr.com/2026/12/senate-backs-single-window-for-1tr-dollar-economy/)** — Vanguard, 14 December 2026
+
+The chairman of Nigeria's Senate finance committee pledged legislative support for the National Single Window for trade. The export phase's first batch, covering regulatory approvals, is now live. A second batch is planned for March 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[FG Targets 48-hour Export Clearance as Single Window Goes Live](https://www.thisdaylive.com/2026/12/15/fg-targets-48-hour-export-clearance-as-single-window-goes-live/)** — ThisDay, 15 December 2026
+
+Nigeria activated the export track of its National Single Window on 14 December 2026, starting with export permit agencies. Banks, inspection agents and Customs are due to join in the first quarter of 2027. The target is clearance within 24 to 48 hours.
 
 </div>
 
@@ -2426,130 +1856,6 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">NIMC Identity Crime Enforcement Unit</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[NIN fraud: Arrests, data scandal renew security concerns](https://thesun.ng/nin-fraud-arrests-data-scandal-renew-security-concerns/)** — The Sun Nigeria, 4 November 2026
-
-NIMC's Identity Crime Enforcement Unit arrested suspected illegal NIN enrolment operators in Gwagwalada, Abuja, and elsewhere, and seized their equipment. The investigations covered illegal enrolment, unauthorised changes to identity records and extortion. NIMC has not said how many people were arrested or whether any records were affected; the arrest date is not stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">V-Pass airport identity verification</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria sets December 31 deadline for airlines to adopt V-Pass biometric checks](https://www.biometricupdate.com/202611/nigeria-sets-december-31-deadline-for-airlines-to-adopt-v-pass-biometric-checks)** — Biometric Update, 17 November 2026
-
-Nigeria's aviation ministry unveiled the V-Pass facial-verification system, linked to the national identity number, for domestic flights in Lagos on 16 November 2026. Airlines have until 31 December 2026 to integrate it. Verxid delivers it under a concession with FAAN, starting at the Lagos and Abuja domestic terminals. From 1 January 2027, passengers without a valid number are to be denied boarding.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[NITDA to write FAAN over v-Pass implementation](https://www.vanguardngr.com/2026/12/nitda-to-write-faan-over-v-pass-implementation/)** — Vanguard, 9 December 2026
-
-Nigeria's IT agency, NITDA, said the airports authority had not sought required IT clearance for its V-Pass biometric boarding system. NITDA will write to the authority for details. Airlines must comply by 31 December 2026, after which domestic passengers need a valid national identity number.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[FAAN Introduces Mandatory Biometric Verification, Including Facial Recognition, For Domestic Air Passengers In Nigeria From January 1](https://saharareporters.com/2026/12/30/faan-introduces-mandatory-biometric-verification-including-facial-recognition-domestic)** — Sahara Reporters, 30 December 2026
-
-Nigeria's airports authority, FAAN, says domestic air passengers must register for vPASS facial verification from 1 January 2027. Airlines will receive only the last six digits of the national identity number. Security agencies will be alerted to travellers on watch lists.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Passport Booklet Manufacturing Centre</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria targets May for local passport production](https://www.vanguardngr.com/2026/11/nigeria-targets-may-for-local-passport-production/)** — Vanguard, 20 November 2026
-
-Nigeria broke ground on a National Passport Booklet Manufacturing Centre in Abuja on 20 November 2026. The vendor Iris Smart is financing the plant, at about $70m, with no government money. The interior minister said it would make 6 million e-passport booklets a year from May 2027, against national demand of 1.8 to 2 million, and serve ECOWAS.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">NIN integration with health insurance records</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Why NIMC is linking Nigerians' identities across govt institutions](https://thesun.ng/why-nimc-is-linking-nigerians-identities-across-govt-institutions-coker-odusote-dg/)** — The Sun Nigeria, 27 November 2026
-
-In an interview published on 27 November 2026, the Director-General of Nigeria's National Identity Management Commission said the health insurance numbers of 147 million NIN holders have been linked to their NIN. Tax identification numbers are being linked next. She said WhatsApp pre-enrolment is due the following week and that the commission has over 34,000 enrolment agents.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Biometric voter accreditation system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[2027: INEC Tests BVAS, IReV in Mock Election, Vows No Repeat of 2023 Glitch](https://www.thisdaylive.com/2026/11/28/2027-inec-tests-bvas-irev-in-mock-election-vows-no-repeat-of-2023-glitch/)** — ThisDay, 28 November 2026
-
-Nigeria's electoral commission INEC held a nationwide mock accreditation and electronic result transmission exercise in 17,676 polling units on 28 November 2026. It tested upgraded BVAS devices, the IReV results portal and a new result form, Form eEC8A, with built-in validation rules. INEC says it bought 57,000 new BVAS devices for the elections of 16 January 2027.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Amupitan: Hold Me, INEC Responsible for Any Glitch in 2027 Elections](https://www.thisdaylive.com/2026/12/29/amupitan-hold-me-inec-responsible-for-any-glitch-in-2027-elections/)** — ThisDay, 29 December 2026
-
-Nigeria's electoral commission chairman says he will be responsible for any technical failure in transmitting 2027 results. He said the commission has replaced voter accreditation device batteries and cut the number of voters per device from 1,250 to 850.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[‘Rig and die’: Nigeria’s controversial campaign against voter fraud](https://clubofmozambique.com/news/rig-and-die-nigerias-controversial-campaign-against-voter-fraud/)** — Club of Mozambique, 30 December 2026
-
-Nigeria's 'rig and die' election slogan tops 200,000 mentions on X and draws warnings of violence.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[NDC to INEC: Publish BVAS Directive, Name 11 States Now](https://www.thisdaylive.com/2026/12/31/ndc-to-inec-publish-bvas-directive-name-11-states-now/)** — ThisDay, 31 December 2026
-
-Opposition demands the directive behind a reported BVAS reconfiguration in 11 states.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Jigawa State Residents Identity Management Agency (JISRIMA)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Jigawa launches database campaign to capture residents' identity](https://thesun.ng/jigawa-launches-database-campaign-to-capture-residents-identity/)** — The Sun Nigeria, 29 November 2026
-
-Jigawa State in Nigeria launched a 90-day National Identification Number enrolment campaign with the national identity commission, reported on 29 November 2026. The state's residents identity agency says it has recorded 1,742,133 additional enrolments since 2024. The campaign prepares for a state residents registration project.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">National identity-linked credit card</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2592,7 +1898,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[INEC Extends PVC Collection to Jan 7, Opens Downloadable Option Till Eve of Election](https://www.thisdaylive.com/2026/12/30/inec-extends-pvc-collection-to-jan-7-opens-downloadable-option-till-eve-of-election/)** — ThisDay, 30 December 2026
 
-INEC extends voter card collection to 7 January 2027; downloadable cards stay open to 15 January.
+Nigeria's electoral commission, INEC, has moved the deadline for collecting voter cards from 31 December 2026 to 7 January 2027. Voters with transfers or replacements can print downloadable cards until 15 January.
 
 </div>
 
@@ -2621,6 +1927,28 @@ Nigeria's identity commission, NIMC, said its public key infrastructure will be 
 **[NIMC Secures Triple ISO Certification, Strengthens Nigeria's Digital ID System](https://nationalperiscope.com/2026/12/09/nimc-secures-triple-iso-certification-strengthens-nigerias-digital-id-system/)** — National Periscope, 9 December 2026
 
 Nigeria's National Identity Management Commission says it has gained certification to three ISO standards. They cover information security, business continuity and privacy management. It says it is the first organisation in the country certified for all three as one integrated system.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">V-Pass airport identity verification</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NITDA to write FAAN over v-Pass implementation](https://www.vanguardngr.com/2026/12/nitda-to-write-faan-over-v-pass-implementation/)** — Vanguard, 9 December 2026
+
+Nigeria's IT agency, NITDA, said the airports authority had not sought required IT clearance for its V-Pass biometric boarding system. NITDA will write to the authority for details. Airlines must comply by 31 December 2026, after which domestic passengers need a valid national identity number.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[FAAN Introduces Mandatory Biometric Verification, Including Facial Recognition, For Domestic Air Passengers In Nigeria From January 1](https://saharareporters.com/2026/12/30/faan-introduces-mandatory-biometric-verification-including-facial-recognition-domestic)** — Sahara Reporters, 30 December 2026
+
+Nigeria's airports authority, FAAN, says domestic air passengers must register for vPASS facial verification from 1 January 2027. Airlines will receive only the last six digits of the national identity number. Security agencies will be alerted to travellers on watch lists.
 
 </div>
 
@@ -2668,157 +1996,37 @@ The police commissioner for Nigeria's Federal Capital Territory ordered hotels a
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Biometric voter accreditation system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Amupitan: Hold Me, INEC Responsible for Any Glitch in 2027 Elections](https://www.thisdaylive.com/2026/12/29/amupitan-hold-me-inec-responsible-for-any-glitch-in-2027-elections/)** — ThisDay, 29 December 2026
+
+Nigeria's electoral commission chairman says he will be responsible for any technical failure in transmitting 2027 results. He said the commission has replaced voter accreditation device batteries and cut the number of voters per device from 1,250 to 850.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[‘Rig and die’: Nigeria’s controversial campaign against voter fraud](https://clubofmozambique.com/news/rig-and-die-nigerias-controversial-campaign-against-voter-fraud/)** — Club of Mozambique, 30 December 2026
+
+Nigeria's "rig and die" election slogan drew warnings that it could incite violence. Brandwatch counted more than 200,000 mentions on X. The electoral commission rejected claims that its BVAS devices can be logged out remotely.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[NDC to INEC: Publish BVAS Directive, Name 11 States Now](https://www.thisdaylive.com/2026/12/31/ndc-to-inec-publish-bvas-directive-name-11-states-now/)** — ThisDay, 31 December 2026
+
+A Nigerian opposition party asked the electoral commission to publish the directive behind a reported reconfiguration of voter accreditation devices in 11 states. The request came ahead of the January 2027 presidential election.
+
+</div>
+
+</div>
+
 ### Digital Payments and Fintech
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Emergency Relief and Stabilisation Intervention (NERSI) grant</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[How FG selects beneficiaries for N50,000 relief](https://punchng.com/how-fg-selects-beneficiaries-for-n50000-relief/)** — Punch, 4 November 2026
-
-The Federal Government says beneficiaries of the N50,000 relief under NERSI are chosen from verified national identity records and the National Social Register. The register holds data on more than 70 million people. Enrolment in both is required, payment goes to a mobile wallet linked to the NIN, and people cannot apply to be added.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Licensing regime for fiat-collateralised stablecoins</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Regulations for the Operations of Non-Security Virtual Assets in Nigeria](https://www.cbn.gov.ng/Out/2026/CCD/REGULATIONS%20FOR%20THE%20OPERATIONS%20OF%20NON-SECURITY%20VIRTUAL%20ASSETS%20IN%20NIGERIA.pdf)** — Central Bank of Nigeria, 5 November 2026
-
-The Central Bank of Nigeria issued regulations for non-security virtual assets on 5 November 2026. Issuers of naira-referenced stablecoins need NGN 10bn of paid-up capital and foreign-currency-referenced issuers NGN 15bn, through Nigerian-incorporated entities. Algorithmic stablecoins are banned, other virtual-asset services need NGN 1bn, and the commencement date is not yet set.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria sets $11.16 million capital requirement for foreign stablecoin issuers](https://techcabal.com/2026/11/06/cbn-new-rules-foreign-stablecoin-issuers/)** — TechCabal, 6 November 2026
-
-The Central Bank of Nigeria released regulations on non-security virtual assets on the evening of 5 November 2026. Issuers of foreign-currency stablecoins must set up a licensed Nigerian entity with at least ₦15 billion in paid-up capital, and issuers of naira-backed stablecoins need ₦10 billion. Algorithmic stablecoins are banned, and existing operators have 180 days from the effective date to apply for a licence. See the Nigeria regulations entry for the full account.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria's Central Bank wants every crypto P2P payment linked to a bank transaction](https://techcabal.com/2026/11/06/cbn-tightens-crypto-p2p-rules/)** — TechCabal, 6 November 2026
-
-The Central Bank of Nigeria's regulations of 5 November 2026 require peer-to-peer crypto platforms to route naira payments through banks or approved channels. Platforms must also verify traders' identities. A platform may not release a token until the name and Bank Verification Number on the paying account match its verified customer. Platforms must keep records linking each payment to its token transfer. Travel Rule information is required for transfers of $1,000 or more. See the Nigeria regulations entry for the full account.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria's crypto firms face $744,000 capital rule as CBN, SEC divide oversight](https://techcabal.com/2026/11/06/cbn-sec-divide-crypto-oversight/)** — TechCabal, 6 November 2026
-
-Under the Central Bank of Nigeria's regulations released on 5 November 2026, the bank oversees stablecoins used for payments, transfers and settlement. The Securities and Exchange Commission keeps trading and securities. A firm licensed by the Commission needs a separate central bank authorisation. It also needs at least ₦1 billion in additional capital for payment services, and the same capital cannot count twice. The Commission has raised the minimum capital for digital asset exchanges from ₦500 million to ₦2 billion. June 2027 is the deadline for existing operators. See the Nigeria regulations entry for the full account.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Paga Direct Debit on Paga Engine</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Paga expands Direct Debit access for businesses beyond its network](https://techcabal.com/2026/11/05/paga-engine-expands-direct-debit-access/)** — TechCabal, 5 November 2026
-
-Paga now lets businesses collect direct debits from customers of other Nigerian financial institutions through Paga Engine, using existing interbank rails. TechCabal reported it on 5 November 2026. Central Bank of Nigeria data show 157.4 million direct-debit transactions worth about ₦23.3 trillion in 2024.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Redtech Kenya-Nigeria payments corridor</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Redtech Plans a Kenya-Nigeria Payments Corridor With Kenyan Launch in 2027](https://techweez.com/2026/11/07/redtech-plans-a-kenya-nigeria-payments-corridor-with-kenyan-launch-in-2027/)** — Techweez, 7 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
-
-Redtech, a Nigerian payments company, plans a payments link between Nigeria and Kenya, its chief executive Emmanuel Ojo told Techweez in a report of 7 November 2026. A Kenyan launch is planned by the first quarter of 2027, through partners. Ojo says some African markets settle within 24 hours while others take three or four days.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Financial institutions' readiness for payments data localisation</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Nitda, Cbn Partner To Strengthen Nigeria’S Digital Sovereignty Through National Sovereign Cloud Initiative](https://nitda.gov.ng/nitda-cbn-partner-to-strengthen-nigerias-digital-sovereignty-through-national-sovereign-cloud-initiative/9944/)** — NITDA, 12 November 2026
-
-Summarised under [Data Storage](#data-storage).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">cNGN naira stablecoin</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[The cost of making stablecoins work in Nigeria](https://techcabal.com/2026/11/16/the-cost-of-making-stablecoins-work-in-nigeria/)** — TechCabal, 16 November 2026
-
-A TechCabal article of 16 November 2026 describes the Central Bank of Nigeria's new rules recognising stablecoins as payment and settlement instruments. They split tokens into naira-referenced and foreign-currency-referenced types. Issuers of the second type must hold up to ₦15 billion in minimum capital and issuers of the first ₦10 billion, and holders cannot earn interest.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ECOWAS regional payment and settlement system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria, Ghana proposed as hosts for ECOWAS regional payment system](https://nairametrics.com/2026/11/18/nigeria-ghana-proposed-as-hosts-for-ecowas-regional-payment-system/)** — Nairametrics, 18 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-A consultant to the ECOWAS regional payment initiative has proposed that Nigeria host instant payments, the BCEAO real-time gross settlement and Ghana the backup. Central Bank of Liberia Governor Henry Saamoi described the proposal in Balaclava, Mauritius, on 18 November 2026 and backed it. The settlement currency and operating details have not been decided.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Revenue service VASP Tax Portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria gives crypto firms until November 30 to submit tax registration](https://techcabal.com/2026/11/19/nigeria-gives-crypto-firms-tax-deadline/)** — TechCabal, 19 November 2026
-
-The Nigerian Revenue Service has set deadlines for virtual asset service providers, TechCabal reported on 19 November 2026. They must register on its VASP Tax Portal by 30 November 2026 and integrate their systems by 31 December. The notice cites section 79 of the Nigeria Tax Administration Act 2025. Missed deadlines carry penalties.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AfriGO domestic card scheme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AfriTech 6.0: AfriGO Urges Shift From Bank Account Expansion To Active Digital Transactions](https://independent.ng/afritech-6-0-afrigo-urges-shift-from-bank-account-expansion-to-active-digital-transactions/)** — Independent Newspaper Nigeria, 21 November 2026
-
-AfriGO, the domestic card scheme, said at the AfriTech 6.0 conference that it is nearing 10 million issued cards after less than two years of core operations. It is integrating the national identity commission's multipurpose ID card with its payment infrastructure. AfriGO's executive director said the next task for financial inclusion is usage rather than access.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -3048,7 +2256,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 **[Africa Has AfCFTA. Can a Small Business Complete the Sale?](https://www.ictworks.org/africa-has-afcfta-can-a-small-business-complete-the-sale/)** — ICTworks, 31 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Ghana-Nigeria transfers cost 12-14% in August 2025; no published price for what a small seller receives.
+An ICTworks opinion piece argues that a small seller still cannot learn what a cross-border payment will cost, despite continental digital trade rules. It uses a sale from Nigeria to Ghana as the test.
 
 </div>
 
@@ -3062,7 +2270,7 @@ Ghana-Nigeria transfers cost 12-14% in August 2025; no published price for what 
 
 **[Your fintech account could automatically repay your bank loan in 2027](https://techcabal.com/2026/12/31/cbn-fintechs-bank-loan-recovery/)** — TechCabal, 31 December 2026
 
-CBN 2027 outlook would let lenders debit defaulters' fintech and neobank accounts; bad loans put at 8.86%.
+The Central Bank of Nigeria's 2027 outlook proposes bringing payment service providers and neobanks into its Global Standing Instruction loan-recovery framework. The proposal is not yet in force.
 
 </div>
 
@@ -3073,30 +2281,6 @@ CBN 2027 outlook would let lenders debit defaulters' fintech and neobank account
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">National register of voters</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[INEC blames registration officers, but AI photos are the least of its worries](https://techcabal.com/2026/11/02/inecs-ai-photo-problem-runs-deeper/)** — TechCabal, 2 November 2026
-
-An analysis of Nigeria's preliminary voter register, which lists more than 103 million voters against about 93 million in 2023. On 30 October 2026 the Independent National Electoral Commission's ICT director said registration officers with authorised access had entered some suspect records, including AI-generated photographs. The final register is due on 15 December 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Suspected AI-generated photos, duplicates trigger Nigeria biometric election cleanup](https://www.biometricupdate.com/202611/suspected-ai-generated-photos-duplicate-records-trigger-nigeria-biometric-election-cleanup)** — Biometric Update, 10 November 2026
-
-Nigeria's electoral commission, INEC, said it had removed more than 1.6 million invalid voter records after screening with its automated biometric identification system. Biometric Update reported this on 10 November 2026. Of 268,000 records adjudicated, 217,722 were confirmed invalid. INEC also identified 54 staff in 10 states implicated in registration irregularities, including AI-generated photographs, ahead of certifying the final register on 15 December 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[INEC’s voter register cleanup raises questions about staff oversight](https://techcabal.com/2026/11/17/inec-cut-fake-photos-but-not-the-problem/)** — TechCabal, 17 November 2026
-
-INEC said on 11 November 2026 that it had flagged 54 registration personnel in 10 states for possible disciplinary action over voter-register irregularities, including AI-generated photographs. It is replacing external webcam uploads with in-app photo capture. Its chairman put invalid registrations removed at 1,608,660. TechCabal reports that INEC's AI policy remained unpublished.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -3119,20 +2303,6 @@ Nigeria's electoral commission presented a final register of 100,679,324 voters 
 **[2027: No shifting of elections, INEC chair insists](https://www.vanguardngr.com/2026/12/2027-no-postponement-of-elections-inec-chairman-insists/)** — Vanguard, 29 December 2026
 
 Nigeria's electoral commission chairman, Joash Amupitan, has ruled out postponing the 2027 elections. He also rejected an independent forensic audit of the voter register, citing risks to voters' personal data and the commission's systems.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">UNHCR Digital Gateway for refugees and asylum-seekers</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[The Government of Nigeria and UNHCR launch the Digital Gateway to expand access to services for displaced and stateless people](https://www.unhcr.org/africa/news/press-releases/government-nigeria-and-unhcr-launch-digital-gateway-expand-access-services)** — UNHCR, 23 November 2026
-
-UNHCR announced on 23 November 2026 that Nigeria and UNHCR launched the Digital Gateway. It is an online service for refugee and asylum-seeker pre-registration, appointments and record updates. It starts in Abuja with the national refugee commission.
 
 </div>
 
@@ -3189,104 +2359,6 @@ Nigeria's maritime agency NIMASA will end manual ship registration for new appli
 </div>
 
 ### Sectoral management information systems
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">HeliumMum AI maternal-health tool</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Google.org backs Helium Health with $2.5 million grant to scale AI-powered maternal healthcare in Nigeria](https://techreviewafrica.com/news/8126/google-org-backs-helium-health-with-2-5-million-grant-to-scale-ai-powered-maternal-healthcare-in-nigeria)** — Tech Review Africa, 4 November 2026
-
-Google.org gave Nigerian health-technology firm Helium Health a US$2.5 million grant to scale HeliumMum, its AI maternal-health tool. The aim is to digitise 150 health facilities and enrol 300,000 women. Helium Health is one of 15 recipients of Google.org's US$30 million AI for Government Innovation Impact Challenge; the award date is not stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">REV360 tax administration platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Rev360: Reimagining tax administration for a digital Nigeria](https://guardian.ng/opinion/rev360-reimagining-tax-administration-for-a-digital-nigeria-2/)** — The Guardian Nigeria, 9 November 2026
-
-In a Guardian opinion piece of 9 November 2026, Emmanuel Jonathan describes Rev360, the Nigeria Revenue Service's digital tax platform, which went live on 30 April 2026. It has separate portals for taxpayers, tax consultants, government agencies and software developers, and a workspace for staff. The piece argues that adoption now matters more than the launch.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Avian Influenza Decision Support Tool (AI-DST)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigerian Government Deploys Predictive Tool To Prevent Avian Influenza](https://von.gov.ng/nigerian-government-deploys-predictive-tool-to-prevent-avian-influenza/)** — Voice of Nigeria, 12 November 2026
-
-Nigeria is piloting a tool to predict avian influenza outbreaks. The pilot is in Kano and Lagos, with support from the Food and Agriculture Organisation. The chief veterinary officer spoke on 9 November 2026. He said patchy reporting of bird deaths could weaken its accuracy.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Health Management Information System (DHIS2)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[JAR: Stakeholders Resolve To Strengthen Health Financing, Workforce Management](https://nannews.ng/jar-stakeholders-resolve-to-strengthen-health-financing-workforce-management/)** — News Agency of Nigeria, 12 November 2026
-
-The 2026 Joint Annual Review made DHIS2 the single national health-data platform. It adopted 12 resolutions over 10 to 12 November 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">PlanFeld digital immunisation microplanning</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[How eHealth Africa is using tech to close immunisation gaps](https://techcabal.com/2026/11/12/ehealth-africa-using-tech-to-close-gaps/)** — TechCabal, 12 November 2026
-
-TechCabal profiles eHealth Africa, a non-profit that maps settlements and plans and tracks vaccination campaigns in Nigeria. Its 2026 Mid-Year Report says campaigns it supported reached over 23 million children in the first half of 2026. In Kebbi State, missed settlements fell from over 20% to about 6% with a digital microplan, eHealth Africa says.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Customs Electronic Cargo Tracking System</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[NCS reviews B’Odogwu, plans to replace 200 obsolete electronic seals](https://guardian.ng/business-services/maritime/ncs-reviews-bodogwu-plans-to-replace-200-obsolete-electronic-seals/)** — The Guardian Nigeria, 18 November 2026
-
-The Nigeria Customs Service held a three-day review of its B'Odogwu customs management system in Lisbon, reported on 18 November 2026. Trade Modernisation Project Limited and CB-XP representatives took part. Resolutions included upgrading the electronic cargo tracking system and strengthening bond and transit management. Participants also reviewed plans to replace 200 obsolete electronic seals with 2,000 newly procured units.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">NIN verification of agricultural programme beneficiaries</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[FG moves to build unified digital agric architecture](https://businessaffairs.com.ng/fg-moves-to-build-unified-digital-agric-architecture/)** — Business Affairs, 26 November 2026
-
-Nigeria's agriculture minister inaugurated a joint technical committee on digital agriculture architecture on 26 November 2026, under the AGROW project. It is to inventory farmer data systems and set rules for registries and data sharing.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -3359,34 +2431,6 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 </div>
 
 ### Other GovTech and e-Gov
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Customs electronic currency declaration platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Customs process 9,195 PAARs, 99,839 SGDs in 2 months, highlights anti-money laundering efforts](https://businessaffairs.com.ng/customs-process-9195-paars-99839-sgds-in-2-months-highlights-anti-money-laundering-efforts/)** — Business Affairs, 13 November 2026
-
-The Nigeria Customs Service said it processed 9,195 pre-arrival assessment reports and 99,839 goods declarations in September and October 2026. It reported ₦1.42 trillion in revenue for the two months. It also cited its move to an electronic platform for currency declarations.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">INEC Result Viewing (IReV) portal</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[2027: INEC Tests BVAS, IReV in Mock Election, Vows No Repeat of 2023 Glitch](https://www.thisdaylive.com/2026/11/28/2027-inec-tests-bvas-irev-in-mock-election-vows-no-repeat-of-2023-glitch/)** — ThisDay, 28 November 2026
-
-Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -3680,7 +2724,7 @@ Nigeria's electoral commission told legislators that the Electoral Act 2026 does
 
 **[House Minority Caucus Rejects INEC’s e-EC8A, Warns Against Threat to 2027 Elections](https://www.thisdaylive.com/2026/12/30/house-minority-caucus-rejects-inecs-e-ec8a-warns-against-threat-to-2027-elections/)** — ThisDay, 30 December 2026
 
-Nigeria's House minority caucus rejects INEC's electronic e-EC8A result form and warns of AI rigging in 2027.
+The minority caucus in Nigeria's House of Representatives rejected the electoral commission's planned electronic result form, saying the law recognises only paper. It also called opposition parties to a meeting on AI manipulation.
 
 </div>
 
@@ -3796,81 +2840,9 @@ A Washington lobbying firm linked to Atiku Abubakar says it will seek free Starl
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
 <a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#rural-digital-data-capture">Rural digital data capture</a>
 </nav>
 
 ### Digitalisation of sub-national government
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SPRIRET state digital reform programme in Osun</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Osun State Enters Partnership with UK on Digital Transformation Drive](https://www.osunstate.gov.ng/2026/11/osun-state-enters-partnership-with-uk-on-digital-transformation-drive/)** — osunstate.gov.ng, 10 November 2026
-
-The Osun State governor's office announced on 10 November 2026 an agreement on SPRIRET, a project of the UK-funded Digital Access Programme. It covers digital-economy policy, connectivity, digital public infrastructure and civic technology, and will be implemented by the Initiative for Digital Inclusion. No amount was stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Yobe State ban on cash revenue payments</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Yobe govt bans payments of revenue in cash, manual issuance of receipts](https://dailypost.ng/2026/11/12/yobe-govt-bans-payments-of-revenue-in-cash-manual-issuance-of-receipts/)** — Daily Post Nigeria, 12 November 2026
-
-The Yobe State Internal Revenue Service has banned cash payment of any tax, levy or fee, Daily Post reported on 12 November 2026. Payments must go through approved electronic channels into the state's revenue account. Only electronic receipts now count as proof of payment.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Anambra NORA AI assistant and Digital Anambra Handbook</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Anambra Unveils Digital Handbook, AI Assistant for Residents](https://von.gov.ng/anambra-unveils-digital-handbook-ai-assistant-for-residents/)** — Voice of Nigeria, 13 November 2026
-
-The Anambra State ICT Agency in Nigeria launched a Digital Anambra Handbook 2026 and an AI assistant called NORA in Awka. The handbook links residents to 35 platforms, 29 ministry and agency websites and 14 service areas. NORA was built in-house at no cost to the state.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Local Government Websites Pilot</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ICPC Recovers ₦5.3bn, Targets 774 Councils With Digital Transparency Drive](https://von.gov.ng/icpc-recovers-%E2%82%A65-3bn-targets-774-councils-with-digital-transparency-drive/)** — Voice of Nigeria, 13 November 2026
-
-Nigeria's anti-corruption commission ICPC and the IT agency NITDA launched a pilot in Nasarawa State. It requires councils to publish budgets, allocations, revenue, spending, audits, debts and procurement online. NITDA is to register domains and host sites for all 774 local government areas. ICPC said it had recovered over N5.3 billion from council accounts in seven states and the capital territory.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Kogi State ONE-GOV ERP platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ododo Launches ONE-GOV ERP, Sets New Standard for Digital Governance in Kogi Governor Directs MDAs to Adopt Platform, Distributes Thousands of Laptops, iPads to Officials — Kogi State Government](https://kogistate.gov.ng/ododo-launches-one-gov-erp-sets-new-standard-for-digital-governance-in-kogi-governor-directs-mdas-to-adopt-platform-distributes-thousands-of-laptops-ipads-to-officials/)** — Kogi State Government, 18 November 2026
-
-Kogi State Governor Ahmed Usman Ododo launched the ONE-GOV ERP platform in Lokoja on 17 November 2026. He directed all state ministries, departments and agencies to record their transactions and projects on it. It covers finance, staff, project monitoring and performance evaluation. Laptops and iPads were issued to officials.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -3970,22 +2942,6 @@ The Gombe State Judiciary in Nigeria introduced an electronic affidavit platform
 
 </div>
 
-### Rural digital data capture
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AgroPass farmer platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[FCMB and Mastercard Launch AgroPass to Expand Finance Access for Nigerian Farmers](https://techafricanews.com/2026/11/02/fcmb-mastercard-launch-agropass-expand-finance-access-nigerian-farmers/)** — Tech Africa News, 2 November 2026
-
-First City Monument Bank (FCMB) and Mastercard launched AgroPass in Lagos, built on Mastercard's Community Pass. It links Nigerian smallholder farmers to input suppliers, buyers and lenders and builds a digital record of their business activity. FCMB said it provided more than ₦364.6 billion in agricultural financing last year and supported over 196,000 smallholders.
-
-</div>
-
-</div>
-
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -3997,48 +2953,6 @@ First City Monument Bank (FCMB) and Mastercard launched AgroPass in Lagos, built
 </nav>
 
 ### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National AI Glossary Project</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Google Opens New Opportunity for Nigerians to Teach AI Yoruba, Igbo, Hausa and Pidgin](https://www.nigeriastartupact.ng/google-opens-new-opportunity-for-nigerians-to-teach-ai-yoruba-igbo-hausa-and-pidgin/)** — Nigeria Startup Act, 10 November 2026
-
-Data Science Nigeria, with Google support, opened registration for contributors to a National AI Glossary Project, reported on 10 November 2026. The project builds AI language resources in Yoruba, Igbo, Hausa and Nigerian Pidgin. The call states no payment or grant.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">N-ATLAS sovereign multilingual model</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[NITDA Seeks Stakeholders Input to Review Digital Strategy](https://von.gov.ng/nitda-seeks-stakeholders-input-to-review-digital-strategy/)** — Voice of Nigeria, 11 November 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Ubini Edo-language corpus</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[From tonal markings to XML files: How Ubini is teaching machines to speak Edo language](https://techcabal.com/2026/11/17/ubini-teaching-machines-to-understand-edo/)** — TechCabal, 17 November 2026
-
-Ubini, a bootstrapped Nigerian company founded in 2024, is building a digital corpus of Edo oral histories, recipes and cultural heritage. It has interviewed about 20 people and transcribed more than 20 hours of recordings. The aim is machine-readable data for language technology. TechCabal notes that few of Africa's more than 2,000 languages have the digital resources needed for AI.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -4242,78 +3156,6 @@ Wellahealth, a Nigerian health technology company, says it became profitable in 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Anambra Solution Innovation District</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria advised to adopt UAE’s approach to AI accountability - Businessday NG](https://businessday.ng/news/article/nigeria-advised-to-adopt-uaes-approach-to-ai-accountability/)** — BusinessDay, 18 November 2026
-
-BusinessDay reported on 18 November 2026 commentary urging Nigeria to learn from the UAE's approach to AI. Analyst Toye Apampa proposed an accountable AI and data officer in every government ministry, department and agency. The Anambra State ICT Agency said its innovation district in Awka was about 80% complete.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">iDICE Startup Bridge</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[FG backs eight startups through iDICE Growth Lab to access N1bn in equity funding](https://businessday.ng/news/article/fg-backs-eight-startups-through-idice-growth-lab-to-access-n1bn-in-equity-funding/)** — BusinessDay (Nigeria), 19 November 2026
-
-Nigeria's iDICE Startup Bridge began its Growth Lab with eight startups, BusinessDay reported on 19 November 2026. Each is to receive $100,000 in equity, about N134 million. The Bank of Industry implements the programme, co-financed by the African Development Bank, Agence Française de Développement and the Islamic Development Bank.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[iDICE Awards ₦66.5m Grants to Five Young Nigerian Innovators](https://techeconomy.ng/idice-awards-66-5m-grants-to-five-innovators)** — Techeconomy, 23 December 2026
-
-Nigeria's iDICE programme awarded ₦66.5 million in equity-free grants to five innovators at a demo day in Abuja. It also opened applications for the third cohort of its Founders Lab.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">C.R.E.A.M. creator platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Afreximbank’s CANEX Creations Inc. completes a strategic equity investment in Afrobeats star D’Banj’s C.R.E.A.M. Platform](https://www.afreximbank.com/press-news/afreximbank-s-canex-18568)** — Afreximbank, 20 November 2026
-
-Afreximbank said on 20 November 2026 that its subsidiary CANEX Creations had completed an equity investment in C.R.E.A.M., a Nigerian platform for creators to distribute and monetise content. The platform was founded by the musician D'Banj.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Afreximbank’s CANEX Closes Its Equity Stake in D’banj’s CREAM, 17 Months After the Term Sheet](https://techcocoon.org/blog/afreximbanks-canex-closes-its-equity-stake-in-dbanjs-cream-17-months-after-the-term-sheet/)** — TechCocoon, 13 December 2026
-
-CANEX Creations, an Afreximbank investment company, completed an equity investment in the Nigerian creator platform C.R.E.A.M., 17 months after signing a term sheet. The size and price were not disclosed.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Ambassador Babagana Kingibe Innovation Hub, Maiduguri</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria Opens Innovation Hub to Boost Digital Skills and Employment in Borno](https://techafricanews.com/2026/11/25/nigeria-innovation-hub-digital-skills-employment-borno/)** — Tech Africa News, 25 November 2026
-
-Nigeria commissioned the Ambassador Babagana Kingibe Innovation Hub in Maiduguri, Borno State, with IHS Towers, as reported on 25 November 2026. It is a base for the state's 3MTT fellows. Under NUCAP, 89 rural towers in Borno are prioritised for about 230,000 unconnected people. Deployment is due from December 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">GETAccelerated deeptech accelerator (Grooming Endowment Trust)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -4349,6 +3191,20 @@ UNDP and Nigeria's Tertiary Education Trust Fund held a workshop in Abuja from 1
 **[WarAID introduces digital tool to prevent rape, protect children](https://www.vanguardngr.com/2026/12/waraid-introduces-digital-tool-to-prevent-rape-protect-children/)** — Vanguard, 12 December 2026
 
 The WarAID Foundation introduced a digital platform against rape and child abuse. The launch was in Badagry, Lagos State, on 10 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">C.R.E.A.M. creator platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Afreximbank’s CANEX Closes Its Equity Stake in D’banj’s CREAM, 17 Months After the Term Sheet](https://techcocoon.org/blog/afreximbanks-canex-closes-its-equity-stake-in-dbanjs-cream-17-months-after-the-term-sheet/)** — TechCocoon, 13 December 2026
+
+CANEX Creations, an Afreximbank investment company, completed an equity investment in the Nigerian creator platform C.R.E.A.M., 17 months after signing a term sheet. The size and price were not disclosed.
 
 </div>
 
@@ -4398,6 +3254,20 @@ Nigerian clean energy platform Synafare has announced a move into electric mobil
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">iDICE Startup Bridge</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[iDICE Awards ₦66.5m Grants to Five Young Nigerian Innovators](https://techeconomy.ng/idice-awards-66-5m-grants-to-five-innovators)** — Techeconomy, 23 December 2026
+
+Nigeria's iDICE programme awarded ₦66.5 million in equity-free grants to five innovators at a demo day in Abuja. It also opened applications for the third cohort of its Founders Lab.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Startup funding raised</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -4435,20 +3305,6 @@ A TechTrends Africa opinion piece says Nigeria's 2022 Startup Act gave founders 
 </nav>
 
 ### Literacy
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National study of teenagers' online risks</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Google commits $600,000 to map online risks facing Nigerian teenagers - Businessday NG](https://businessday.ng/technology/article/google-commits-600000-to-map-online-risks-facing-nigerian-teenagers/)** — BusinessDay NG, 11 November 2026
-
-Google.org committed US$600,000 to the TechSocietal Development Foundation for Nigeria's first nationwide study of teenagers' online risks, Businessday reported on 11 November 2026. The sum is US$550,000 in funding and US$50,000 in Ad Grants. The study will survey 2,000 adolescents and train 5,000 teachers, alongside a child online-safety pilot in four states.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -4496,67 +3352,7 @@ Nigeria's information technology agency, NITDA, ranked Jigawa State first for di
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Data-protection officer certification pipeline</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria Data Protection Commission calls for stronger public-private partnerships at Data Protection Africa Summit 2026](https://techreviewafrica.com/news/8144/nigeria-data-protection-commission-calls-for-stronger-public-private-partnerships-at-data-protection-africa-summit-2026)** — Tech Review Africa, 6 November 2026
-
-Vincent Olatunji, head of the Nigeria Data Protection Commission, opened the 8th Data Protection Africa Summit in Lagos on 6 November 2026. He urged data protection authorities to form public-private partnerships. He said the approach had helped the Commission create more than 27,000 jobs and raise certified data protection officers from under 1,000 to over 10,000 (his figures).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Three-million technology talent programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Federal Ministry Opens 3MTT Delivery Network, with N4 Billion in Partner Funding to Train Nigerians for Real Economic Opportunities | The Federal Ministry of Communications, Innovation and Digital Economy](https://fmcide.gov.ng/federal-ministry-opens-3mtt-delivery-network-with-n4-billion-in-partner-funding-to-train-nigerians-for-real-economic-opportunities/)** — Federal Ministry of Communications, Innovation & Digital Economy, 11 November 2026
-
-Nigeria's digital economy ministry opened the 3MTT Delivery Network to training organisations and experts on 11 November 2026. About ₦4 billion is earmarked for results-based funding of Cohorts 5 and 6, and applications close on 30 November 2026. The EU and Denmark fund Cohort 5 through GIZ, HAUS and ESTDEV, with a MacArthur Foundation grant.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria Opens ₦4 Billion Funding Applications for 3MTT Cohort 5 Delivery Partners](https://techafricanews.com/2026/11/11/nigeria-3mtt-cohort-5-opens-4-billion-funding-applications/)** — Tech Africa News, 11 November 2026
-
-Nigeria opened applications on 11 November 2026 for about ₦4 billion of outcome-linked funding for delivery partners of 3MTT Cohort 5. The EU and Denmark fund it through GIZ, HAUS and ESTDEV, with a MacArthur Foundation grant. Applications close on 30 November 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[FG, Google announce 100,000 AI, tech scholarships under 3MTT from January 2027](https://nairametrics.com/2026/12/14/fg-google-announce-100000-ai-tech-scholarships-under-3mtt-from-january-2027/)** — Nairametrics, 14 December 2026
-
-Nigeria's communications ministry and Google announced 100,000 funded Google Career Certificate scholarships under the 3MTT programme. Distribution starts in January 2027.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Tinubu, Obi, and Atiku pitch rival visions for Nigerian tech](https://techcabal.com/2026/12/30/tinubu-obi-atiku-election-tech-policies/)** — TechCabal, 30 December 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">iDICE Skills-to-Jobs programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[FG recruits 50,000 young Nigerians for digital and creative skills training under iDICE](https://techcabal.com/2026/11/13/fg-recruits-50000-young-nigerians-for-digital-and-creative-skills-training-under-idice/)** — TechCabal, 13 November 2026
-
-Nigeria's federal government recruited 50,000 young people in seven North-West states between 1 September and 9 October 2026 for digital and creative skills training under the iDICE initiative. Training of 10 to 18 weeks starts on 16 November 2026.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -4571,98 +3367,6 @@ Nigeria has mobilised 50,000 young people in the North-Central region for the iD
 **[Del-York, iDICE target 50,000 South-East youths for paid work](https://businessday.ng/news/article/del-york-idice-target-50000-south-east-youths-for-paid-work/)** — BusinessDay NG, 4 December 2026
 
 Nigeria's iDICE programme and Del-York Group began training more than 50,000 selected young people in the South-East on 30 November 2026. They were chosen from over 70,000 applications across 87 local government areas in five states, and 53.8% are women. The programme targets at least 80% in verified paid work.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Teachers Digital Competency Framework</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[34m Learners, 700,000 Teachers Now on Nation’s Digital Education Database, Says FG](https://www.thisdaylive.com/2026/11/16/34m-learners-700000-teachers-now-on-nations-digital-education-database-says-fg/)** — ThisDay, 16 November 2026
-
-Nigeria's Federal Ministry of Education said on 16 November 2026 that its Nigerian Education Data Infrastructure now holds records of more than 34 million learners and 700,000 teachers. The data was collected from schools on digital devices. The ministry said it will launch a National EdTech Strategy with five pillars, phased from late 2026 to 2030.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Netherlands Knowledge Empowers You (KEY) technical-talent programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Government invests in technical talent in partner countries](https://www.government.nl/latest/news/2026/11/20/government-invests-in-technical-talent-in-partner-countries)** — Ministry of Foreign Affairs (Netherlands), 20 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
-
-The Dutch Ministry of Foreign Affairs announced on 20 November 2026 a EUR 150 million programme, Knowledge Empowers You, for 2027 to 2031. It trains technical talent, with a chip-sector focus, in seven initial countries including Egypt, Morocco and Nigeria. No allocation per country is stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Foundation-funded digital skills programmes, 2026 intake</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[C'River Opens Digital Doors For 2,500 Young Women](https://news.crossriverstate.gov.ng/criver-opens-digital-doors-for-2-500-young-women/)** — Cross River State Government, Ministry of Information, 26 November 2026
-
-Cross River State will train 2,500 young women in ICT skills under an MoU with the Mastercard Foundation's TTS programme. It guarantees job placements for 2,000. Ten per cent of places go to women with disabilities and 5% to internally displaced women.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mastercard Foundation Opens Free Skills Applications for 30,000 Nigerian Women With Job Opportunities](https://www.nigeriastartupact.ng/mastercard-foundation-opens-free-skills-applications-for-30000-nigerian-women-with-job-opportunities/)** — Nigeria Startup Act, 27 November 2026
-
-Applications opened for the Mastercard Foundation Technology Talent Services programme in Nigeria. It aims to give free skills training to 30,000 women and connect at least 25,000 to jobs. A consortium led by Tech4Dev runs the 18-month pilot in 12 states. Courses include software engineering, customer service, AI and data operations.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Google and Elba Hope Foundation AI initiative for creators</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Google and Elba Hope Foundation Launch $1 Million AI Initiative for African Creators](https://www.techinafrica.com/google-and-elba-hope-foundation-launch-1-million-ai-initiative-for-african-creators/)** — Tech In Africa, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a>
-
-Google and the Elba Hope Foundation launched a USD 1 million initiative, Tech In Africa reported on 27 November 2026. About 1,000 creative professionals get access to the Gemini assistant and other AI tools. They are in Nigeria, Ghana, Kenya, South Africa and Sierra Leone. It was announced at Google's Africa Cloud Summit in Johannesburg, on a date not stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Google Play, Unity and GameUp Academy game-development programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Google’s $1m African gaming investment targets new generation of developers](https://guardian.ng/news/googles-1m-african-gaming-investment-targets-new-generation-of-developers/)** — The Guardian Nigeria, 28 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
-
-Google Play, Unity and GameUp Academy opened a free five-month game development and certification programme for aspiring developers in Nigeria, Kenya and South Africa, reported on 28 November 2026. Applications close on 13 December 2026 and training starts on 15 January 2027. It follows Google's USD 1m Indie Games Fund for Africa, which selected ten studios.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Technology Talent Services (TTS) Nigeria initiative</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Niger Targets 35,000 Jobs For Vulnerable Groups](https://leadership.ng/niger-targets-35000-jobs-for-vulnerable-groups/)** — Leadership News, 28 November 2026
-
-Niger State in Nigeria set a target of 35,000 remote jobs on 28 November 2026. The TTS Nigeria initiative is led by Tech4Dev with Mastercard Foundation support. Of the jobs, 80 per cent are for women, 20 per cent for people with disabilities and 40 per cent for rural residents. The state IT agency says the first phase, an outsourcing policy framework, has begun.
 
 </div>
 
@@ -4705,6 +3409,28 @@ A career centre at the National Festival of Arts and Culture in Enugu ran from 2
 **[Anambra launches digital skills programme for 1m people](https://www.vanguardngr.com/2026/12/anambra-launches-digital-skills-programme-for-1m-people/)** — Vanguard, 6 December 2026
 
 Anambra State in Nigeria has launched the second phase of a digital skills programme that targets one million people, Vanguard reported on 6 December 2026. This cohort will train 5,000 participants, with AI compulsory. Training lasts four months, followed by two months of mentorship.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Three-million technology talent programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[FG, Google announce 100,000 AI, tech scholarships under 3MTT from January 2027](https://nairametrics.com/2026/12/14/fg-google-announce-100000-ai-tech-scholarships-under-3mtt-from-january-2027/)** — Nairametrics, 14 December 2026
+
+Nigeria's communications ministry and Google announced 100,000 funded Google Career Certificate scholarships under the 3MTT programme. Distribution starts in January 2027.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Tinubu, Obi, and Atiku pitch rival visions for Nigerian tech](https://techcabal.com/2026/12/30/tinubu-obi-atiku-election-tech-policies/)** — TechCabal, 30 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -4802,7 +3528,7 @@ Kasi Cloud says its data centre in Lagos will take customers from the first quar
 
 **[SBTS, DBI graduate digital skills trainees, target 50,000 Nigerians](https://www.vanguardngr.com/2026/12/sbts-dbi-graduate-digital-skills-trainees-target-50000-nigerians/)** — Vanguard, 29 December 2026
 
-First two ICBM cohorts graduate in Abuja; 50,000 digital-job target, national rollout planned for 2027.
+SBTS Group and the Digital Bridge Institute graduated the first two cohorts of a digital skills programme in Abuja. The programme aims to train 50,000 Nigerians and plans to expand nationally in 2027.
 
 </div>
 
@@ -4850,69 +3576,19 @@ Nigeria's Federal Ministry of Education announced the National Academic Publicat
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Identity enrolment of refugees and displaced people</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[10 states get mobile centres to tackle documentation crisis among 3.7m displaced Nigerians](https://www.vanguardngr.com/2026/11/10-states-get-mobile-centres-to-tackle-documentation-crisis-among-3-7m-displaced-nigerians/)** — Vanguard, 11 November 2026
-
-Nigeria's Humanitarian Affairs ministry, UNHCR and Germany handed mobile one-stop-shop vehicles to 10 states (reported 11 November 2026). The vehicles bring NIN enrolment, birth registration, BVN and SIM registration to displaced people. Nigeria has 3.7 million of them.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Doro Launches Mobile One-Stop Shop, Hands Over 10 Vehicles To States, Appreciates Germany's Support For Vulnerable Nigerians - Federal Ministry of Information and National Orientation](https://fmino.gov.ng/doro-launches-mobile-one-stop-shop-hands-over-10-vehicles-to-states-appreciates-germanys-support-for-vulnerable-nigerians/)** — Federal Ministry of Information and National Orientation, 11 November 2026
-
-Nigeria's humanitarian affairs minister, Bernard Doro, handed ten Mobile One-Stop Shop vehicles to state governments in Abuja on 11 November 2026. The units, provided through UNHCR with German funding, offer NIN enrolment, birth, SIM and BVN registration, and bank accounts. Bernard Doro said the scheme should later reach all 36 states and the Federal Capital Territory.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Accessibility of public digital platforms</p>
 
 <div class="bulletin-item" markdown="1">
 
 **[CITAD on website accessibility](https://www.thisdaylive.com/2026/12/10/citad-urges-govs-to-make-websites-accessible-to-persons-with-disabilities/)** — THISDAY, 10 December 2026
 
-151 government websites average 57.3% on accessibility; 149 have screen-reader faults.
+The Centre for Information Technology and Development assessed 151 Nigerian government and public-institution websites for access by people with disabilities. It found nearly 90% were not adequately accessible, with an average score of 57.3%.
 
 </div>
 
 </div>
 
 ### Digital divides
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AGENDA-WINNIG women's digital entrepreneurship project</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[CITAD trains 51 women, girls in digital entrepreneurship in Bauchi](https://citadradio.com.ng/2026/11/16/citad-trains-51-women-girls-in-digital-entrepreneurship-in-bauchi/)** — CITAD Radio, 16 November 2026
-
-CITAD trained 51 women and girls in digital entrepreneurship in Jama'are, Bauchi State, on 8 and 9 November 2026. It is the first batch of a Gates Foundation-backed project, with a target of 5,000 across Kano and Bauchi. The programme runs under CARE's SheConnects Digital Accelerator.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Device affordability</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[African smartphone shipments plunge 40%](https://www.itweb.africa/article/african-smartphone-shipments-plunge-40/xA9POvNEnGVqo4J8)** — ITWeb Africa, 23 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Omdia reported that African smartphone shipments fell 40% year on year in the third quarter of 2026. They fell to 13.7 million units from 22.8 million. Omdia forecasts a 23% fall for 2026.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -4964,45 +3640,7 @@ A Lagos charity, the Street Child Care and Welfare Initiative, plans to upgrade 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Nigeria Tech Outlook Report and Dashboard</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria Tech Outlook Report: First Edition 2026](https://nitda.gov.ng/wp-content/uploads/2026/11/NITDA26-NG-TECH-OUTLOOK-compressed.pdf)** — National Information Technology Development Agency (NITDA), with the National Bureau of Statistics (NBS), 1 November 2026
-
-A baseline survey of 2,147 households found 40.6% use smartphones. 55.7% of urban and 29.5% of rural residents are online. 17.9% use e-government services.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[NITDA Unveils Nigeria Tech Outlook Report](https://von.gov.ng/nitda-unveils-nigeria-tech-outlook-report/)** — Voice of Nigeria, 11 November 2026
-
-NITDA launched the Nigeria Tech Outlook Report 2026 as an annual digital-economy baseline, Voice of Nigeria reported on 11 November 2026. The report finds that 86.5% of adults hold a financial account and 12% used digital credit. It finds 40.6% personally use a smartphone and 17.9% used government services online in the previous 12 months.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[NITDA and NBS Launch Nigeria Tech Outlook Report to Support Digital Economy Growth](https://techafricanews.com/2026/11/12/nitda-and-nbs-launch-nigeria-tech-outlook-report-to-support-digital-economy-growth/)** — Tech Africa News, 12 November 2026
-
-NITDA and the National Bureau of Statistics launched the Nigeria Tech Outlook Report at Digital Nigeria 2026 in Abuja, Tech Africa News reported on 12 November 2026. The two bodies present it as a source of technology-sector data for policy and investment. The account gives none of the report's figures.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Digital platform for the Sub-National Fiscal Survey</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigerian Central Bank Digitalises Fiscal Data Collection - Voice of Nigeria](https://von.gov.ng/nigerian-central-bank-digitalises-fiscal-data-collection/)** — Voice of Nigeria, 10 November 2026
-
-The Central Bank of Nigeria is moving its Sub-National Fiscal Survey of the 36 states, the FCT and 774 local governments from paper to a digital platform. Its Statistics Department said returns will be quarterly instead of twice a year. Training had reached 16 states by 6 November 2026. The remaining states are due by 4 December, and the FCT on 9 and 10 December 2026.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -5084,86 +3722,6 @@ A Vanguard column of 25 December 2026 proposes printing the local price range an
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Starlink Nigeria service</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ground Segment](https://ncc.gov.ng/ground-segment)** — Nigerian Communications Commission, 13 November 2026
-
-Nigeria's communications regulator lists the licensed ground segment operators for satellite services. Starlink Internet Services Nigeria holds 19 gateway earth station licences, each effective from July 2022. Capacity from OneWeb, Yahsat, Avanti and Rascom is also listed. The latest entry is effective 2 September 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Internet Service Provider Data](https://www.ncc.gov.ng/market-data-reports/internet-service-provider-data)** — Nigerian Communications Commission, 13 November 2026
-
-Nigeria's communications regulator lists subscribers for each internet service provider. For the second quarter of 2026, Spectranet shows 111,384 and Starlink 98,642. The page also carries third quarter 2026 fibre figures, led by MTN with 242,916.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[How Starlink went from 11,000 subscribers to Nigeria’s biggest ISP in three years](https://techcabal.com/2026/12/30/ncc-data-starlink-tops-nigeria-isp-market/)** — TechCabal, 30 December 2026
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">CropWatch satellite crop monitoring</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[NIGERIA CROPWATCH | JULY–SEPTEMBER 2026](https://www.linkedin.com/posts/esther-shupel-ibrahim-phd-05152b40_nigeria-cropwatch-julyseptember-2026-activity-7527671690990907392-MmWG)** — Esther Shupel Ibrahim (LinkedIn), 15 November 2026
-
-A post on NASRDA's CropWatch satellite monitoring covers July to September 2026. It reports a 44% rainfall deficit in Nigeria. Temperatures ran 1.5°C above the 15-year average. Rainfall fell 73% in the Sahel Savannah. The humid south recorded 18–27% above average.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Agro-Productivity System (NAPS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[FG deploys AI to track Jigawa crops, farmland](https://punchng.com/fg-deploys-ai-to-track-jigawa-crops-farmland/)** — Punch, 17 November 2026
-
-Nigeria's Presidency said on 16 November 2026 that it had begun field operations of the National Agro-Productivity System. The AI platform tracks farmland using satellite imagery. It deployed 25 extension agents across 59 communities in Jigawa State.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ECOWAS ECOSAT-1 regional Earth observation satellite</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ECOWAS ADVANCES REGIONAL SPACE AMBITIONS WITH TECHNICAL VALIDATION MEETING ON ECOSAT-1 SATELLITE](https://www.ecowas.int/ecowas-advances-regional-space-ambitions-with-technical-validation-meeting-on-ecosat-1-satellite/)** — ECOWAS Commission, 19 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-ECOWAS convened a technical meeting in Abuja from 18 to 20 November 2026 to validate the architecture and specifications of its ECOSAT-1 satellite. Nigeria's space agency NASRDA prepared the study. After validation it goes to the region's science, technology and innovation ministers for adoption.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[NASRDA backs ECOWAS plans for West Africa’s first regional Earth observation satellite](https://www.techreviewafrica.com/news/8400/nasrda-backs-ecowas-plans-for-west-africas-first-regional-earth-observation-satellite)** — Tech Review Africa, 19 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-Nigeria's space agency NASRDA said it would support ECOSAT-1, a planned ECOWAS Earth observation satellite, after an ECOWAS technical experts' meeting, reported on 19 November 2026. Its director-general linked the project to data sovereignty, disaster response, agriculture and environmental monitoring. No decision or figure was reported, and the meeting date is not stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">NiMet-GeoSphere Austria hydrometeorological cooperation memorandum</p>
 
 <div class="bulletin-item" markdown="1">
@@ -5213,6 +3771,20 @@ Summarised under [Open data](#open-data).
 **[NiMet and TAHMO develop framework to strengthen weather intelligence sharing across West Africa](https://techreviewafrica.com/news/9028/nimet-and-tahmo-develop-framework-to-strengthen-weather-intelligence-sharing-across-west-africa)** — Tech Review Africa, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 Nigeria's Meteorological Agency and TAHMO discussed in December 2026 a West African framework for sharing weather observations, forecasts and early warnings. Data-sharing terms and a timeline have yet to be agreed.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Starlink Nigeria service</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[How Starlink went from 11,000 subscribers to Nigeria’s biggest ISP in three years](https://techcabal.com/2026/12/30/ncc-data-starlink-tops-nigeria-isp-market/)** — TechCabal, 30 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 

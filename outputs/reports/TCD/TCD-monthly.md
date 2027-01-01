@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: TCD
 ledger_rows: 36
 not_held: 18
-record: 891f63285781
+record: ba39b35059ed
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -568,7 +568,7 @@ Chad opened a workshop on 28 December 2026 to validate its first national AI str
 
 **[Tchad : Moov Africa lance son service d’intelligence artificielle accessible sans Internet](https://tchadinfos.com/2026/12/31/tchad-moov-africa-lance-son-service-dintelligence-artificielle-accessible-sans-internet/)** — Tchadinfos, 31 December 2026
 
-MIA assistant over USSD and SMS, French and Arabic, packages from 25 FCFA, no internet needed.
+Moov Africa Tchad launched an AI assistant that works without an internet connection. Users reach it by dialling *773# or by SMS, in French and Arabic, from 25 FCFA.
 
 </div>
 

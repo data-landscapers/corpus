@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: XNA
 ledger_rows: 16
 not_held: 0
-record: 0c3febea29ea
+record: 8be39403d1de
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -176,7 +176,7 @@ A Tunisian, Algerian and Libyan summit on smart security and crisis management o
 
 **[قمة تونسية - ليبية - جزائرية توصي بإنشاء مرصد مغاربي في مجال الأمن السيبراني](https://alwasat.ly/news/490262)** — Alwasat (Bawabat Al-Wasat), 31 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a>
 
-Academics meeting in Hammamet propose a Tunisian-Libyan-Algerian early-warning observatory for cyber threats.
+Academics and experts from Tunisia, Libya and Algeria recommended a Maghreb early-warning observatory for cyber threats. The proposal came from a meeting in Hammamet, not from governments.
 
 </div>
 
@@ -298,7 +298,7 @@ The EU's ambassador to Tunisia stressed the value of e-commerce for small firms.
 
 **[Arab Talents Initiative to Train Young People in Technology and Entrepreneurship](https://menastartupdigest.com/arab-talents-initiative-to-train-young-people-in-technology-and-entrepreneurship/)** — MENA Startup Digest, 31 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
 
-Free tech training for ages 5-18, announced at Arab League headquarters; incubation and university links.
+The Arab Council for Development announced an Arab Talents Initiative in Cairo. It offers free technology and digital-transformation training to people aged 5 to 18 across the Arab world.
 
 </div>
 

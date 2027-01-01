@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: DZA
 ledger_rows: 79
 not_held: 6
-record: b08fbb0ed1b2
+record: 6d72f87f7de6
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -154,7 +154,7 @@ Algeria's post and telecommunications minister set out 17 workstreams for 2027 t
 
 **[تخفيض ضريبي بنسبة 10 بالمئة مقابل استغلال وسائل الدفع الإلكترونية](https://www.echoroukonline.com/%d8%aa%d8%ae%d9%81%d9%8a%d8%b6-%d8%b6%d8%b1%d9%8a%d8%a8%d9%8a-%d8%a8%d9%86%d8%b3%d8%a8%d8%a9-10-%d8%a8%d8%a7%d9%84%d9%85%d8%a6%d8%a9-%d9%85%d9%82%d8%a7%d8%a8%d9%84-%d8%a7%d8%b3%d8%aa%d8%ba%d9%84%d8%a7)** — Echorouk El Yawmi, 31 December 2026
 
-10% tax cut if half of receipts are collected electronically; operations of 2027–2028.
+Algeria's 2027 finance law cuts flat-rate and non-commercial-profit income tax by 10% for taxpayers who collect at least half their turnover electronically. It applies to operations from 2027 to the end of 2028.
 
 </div>
 
@@ -1312,7 +1312,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[حصيلة ميدانية ثقيلة لقطاع التضامن الوطني في 2026](https://www.echoroukonline.com/%d8%ad%d8%b5%d9%8a%d9%84%d8%a9-%d9%85%d9%8a%d8%af%d8%a7%d9%86%d9%8a%d8%a9-%d8%ab%d9%82%d9%8a%d9%84%d8%a9-%d9%84%d9%82%d8%b7%d8%a7%d8%b9-%d8%a7%d9%84%d8%aa%d8%b6%d8%a7%d9%85%d9%86-%d8%a7%d9%84%d9%88)** — Echorouk El Yawmi, 30 December 2026
 
-Year review reports a first e-card for people with disabilities and remote filing online.
+Algeria's national solidarity ministry reports introducing an electronic card for people with disabilities, with applications tracked through the national services portal. It also opened a space for parents on its Murafiqukum platform.
 
 </div>
 

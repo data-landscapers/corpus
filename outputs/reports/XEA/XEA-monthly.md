@@ -1,14 +1,14 @@
 ---
-title: East Africa — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: East Africa — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: XEA
-ledger_rows: 46
+ledger_rows: 35
 not_held: 0
-record: 08afb846233a
+record: 5fb590136f76
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -31,34 +31,6 @@ record: 08afb846233a
 </nav>
 
 ### Regional collaboration
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">EAC Protocol on ICT Networks</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Uganda MPs push EALA to pressure EAC states on ICT protocol ratification](https://horneconomicreview.com/2026/11/02/uganda-mps-push-eala-to-pressure-eac-states-on-ict-protocol-ratification/)** — Horn Economic Review, 2 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
-
-Uganda's parliamentary Committee on Foreign Affairs said only Uganda and Rwanda have both signed and ratified the EAC Protocol on ICT Networks, Horn Economic Review reported on 2 November 2026. The protocol was adopted in 2013. The committee asked Uganda's members of the East African Legislative Assembly to press the other partner states to ratify it. It covers infrastructure sharing, cross-border connectivity, cybersecurity and common ICT policy.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Enhanced EAC Regional Roaming Regulation 2026</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[EAC moves to slash cross-border call, data charges](https://www.the-star.co.ke/news/2026-11-03-eac-moves-to-slash-cross-border-call-data-charges)** — The Star (Kenya), 3 November 2026
-
-A proposed EAC regulation would cut the retail voice roaming cap from 10 to 5.9 US cents a minute. Retail data would be capped at US$2.72 per GB. The Council of Ministers has yet to approve it. Six of the eight Partner States apply the 2014 One Network Area framework; DRC and Somalia do not.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -192,29 +164,7 @@ Nine Bank of South Sudan officials completed four days of training at the Bank o
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">EAC e-Health and Telemedicine Implementation Framework</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[EAC Council of Ministers Gives Policy Direction to Expand Opportunities Across East Africa](https://www.eac.int/press-releases/3639-eac-council-of-ministers-gives-policy-direction-to-expand-opportunities-across-east-africa)** — East African Community Secretariat, 30 November 2026
-
-The EAC Council of Ministers met for the 48th time on 30 November 2026. It adopted a Regional Digital Transformation Strategy and a Regional AI Strategy, both for 2026-2031. It also took up an e-health and telemedicine framework and a youth agribusiness portal.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">EAC Regional Digital Transformation Strategy (2026-2031)</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[EAC Council of Ministers Gives Policy Direction to Expand Opportunities Across East Africa](https://www.eac.int/press-releases/3639-eac-council-of-ministers-gives-policy-direction-to-expand-opportunities-across-east-africa)** — East African Community Secretariat, 30 November 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -276,28 +226,6 @@ Parliamentarians discussed the effects of AI on children in Nairobi on 17 Decemb
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">EAC single digital market — cross-border data-flow and protection rules</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[East African nations eye closer data transfer ties with each other - and perhaps Europe](https://www.mlex.com/mlex/articles/2552913/east-african-nations-eye-closer-data-transfer-ties-with-each-other-and-perhaps-europe)** — MLex, 20 November 2026
-
-An East African Community official told data protection regulators in Brussels in the week of 16 November 2026 that the community is drafting one data protection law. It covers eight Partner States and is expected for review in early 2027. The official said it could let the community negotiate EU data-transfer adequacy as a group.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[EAC Advances Regional Framework for Trusted Cross-Border Data Flows and Data Protection](https://www.eac.int/eadrip-news-updates/eardrip-press-releases/3625-eac-advances-regional-framework-for-trusted-cross-border-data-flows-and-data-protection)** — East African Community, 23 November 2026
-
-The East African Community reported that legislative drafters and data protection experts from Partner States met in Moshi from 17 to 21 November 2026. They produced a legislative scheme for a proposed regional bill on cross-border data flows. The Secretariat aims to consolidate the bill by 15 February 2027.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">IGAD regional mechanism for cross-border data transfers (standard contractual clauses)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -314,29 +242,7 @@ The Intergovernmental Authority on Development will bring together data protecti
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">EAC AI Foundational Module</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[EAC Council of Ministers Gives Policy Direction to Expand Opportunities Across East Africa](https://www.eac.int/press-releases/3639-eac-council-of-ministers-gives-policy-direction-to-expand-opportunities-across-east-africa)** — East African Community Secretariat, 30 November 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">EAC Regional Artificial Intelligence Strategy (2026-2031)</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[EAC Council of Ministers Gives Policy Direction to Expand Opportunities Across East Africa](https://www.eac.int/press-releases/3639-eac-council-of-ministers-gives-policy-direction-to-expand-opportunities-across-east-africa)** — East African Community Secretariat, 30 November 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
@@ -408,8 +314,6 @@ The East African Community launched its regional digital transformation and AI s
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#rural-digital-data-capture">Rural digital data capture</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#geospatial-data">Geospatial data</a>
 </nav>
 
 ### Connectivity
@@ -486,72 +390,6 @@ Kenya's ICT minister told Semafor the country is in advanced talks with East Afr
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">EAC CERT/CSIRT Cooperation Forum</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Terms of Reference, framework contract: Cybersecurity Expert, EU-EAC DEEP Programme (SO5)](https://expertise-france.gestmax.fr/_expertise_france/public_files/tor-framework-contract-cps-ei-cybersecurity-expert-so-deep.pdf)** — Expertise France, 12 November 2026
-
-Expertise France issued terms of reference on 12 November 2026 for a cybersecurity expert. The post sits under the EU-EAC DEEP programme. It covers regional drills, a CERT forum and payment-system simulations. The ceiling is EUR 39,000 up to March 2029.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[L’Afrique de l’Est envisage des exercices régionaux pour tester la réponse aux cyberattaques](https://www.agenceecofin.com/actualites-numerique/1812-144575-lafrique-de-lest-envisage-des-exercices-regionaux-pour-tester-la-reponse-aux-cyberattaques)** — Agence Ecofin, 18 December 2026
-
-Planning documents for the EU–EAC DEEP programme envisage regional cybersecurity exercises, possibly including attacks on payment systems (reported 18 December 2026). The East African Community and Expertise France signed a cooperation agreement on 15 December. No exercise dates are set.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">EAC Cybersecurity Technical Working Group (CTWG)</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Terms of Reference, framework contract: Cybersecurity Expert, EU-EAC DEEP Programme (SO5)](https://expertise-france.gestmax.fr/_expertise_france/public_files/tor-framework-contract-cps-ei-cybersecurity-expert-so-deep.pdf)** — Expertise France, 12 November 2026
-
-Summarised under [Cybersecurity](#cybersecurity).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[L’Afrique de l’Est envisage des exercices régionaux pour tester la réponse aux cyberattaques](https://www.agenceecofin.com/actualites-numerique/1812-144575-lafrique-de-lest-envisage-des-exercices-regionaux-pour-tester-la-reponse-aux-cyberattaques)** — Agence Ecofin, 18 December 2026
-
-Summarised under [Cybersecurity](#cybersecurity).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">EAC regional cyber exercises</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Terms of Reference, framework contract: Cybersecurity Expert, EU-EAC DEEP Programme (SO5)](https://expertise-france.gestmax.fr/_expertise_france/public_files/tor-framework-contract-cps-ei-cybersecurity-expert-so-deep.pdf)** — Expertise France, 12 November 2026
-
-Summarised under [Cybersecurity](#cybersecurity).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[L’Afrique de l’Est envisage des exercices régionaux pour tester la réponse aux cyberattaques](https://www.agenceecofin.com/actualites-numerique/1812-144575-lafrique-de-lest-envisage-des-exercices-regionaux-pour-tester-la-reponse-aux-cyberattaques)** — Agence Ecofin, 18 December 2026
-
-Summarised under [Cybersecurity](#cybersecurity).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">IGAD Regional Information Sharing and Analysis Center (ISAC)</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -610,6 +448,34 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">EAC CERT/CSIRT Cooperation Forum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[L’Afrique de l’Est envisage des exercices régionaux pour tester la réponse aux cyberattaques](https://www.agenceecofin.com/actualites-numerique/1812-144575-lafrique-de-lest-envisage-des-exercices-regionaux-pour-tester-la-reponse-aux-cyberattaques)** — Agence Ecofin, 18 December 2026
+
+Planning documents for the EU–EAC DEEP programme envisage regional cybersecurity exercises, possibly including attacks on payment systems (reported 18 December 2026). The East African Community and Expertise France signed a cooperation agreement on 15 December. No exercise dates are set.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EAC regional cyber exercises</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[L’Afrique de l’Est envisage des exercices régionaux pour tester la réponse aux cyberattaques](https://www.agenceecofin.com/actualites-numerique/1812-144575-lafrique-de-lest-envisage-des-exercices-regionaux-pour-tester-la-reponse-aux-cyberattaques)** — Agence Ecofin, 18 December 2026
+
+Summarised under [Cybersecurity](#cybersecurity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">IGAD violent-extremism strategy 2026-2030, digital and cybersecurity measures</p>
 
 <div class="bulletin-item" markdown="1">
@@ -623,20 +489,6 @@ Writing for GNET, Brenda Mwale assesses the cyber pillar in IGAD's 2026–2030 s
 </div>
 
 ### Digital Identity and CRVS
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">EAC travel-document and passport harmonisation (NCIP national-ID travel, EAC e-Passport)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Somalia to Begin Issuing East African Community E-Passport in January 2027](https://www.eac.int/press-releases/148-immigration-and-labour/3632-somalia-to-begin-issuing-east-african-community-e-passport-in-january-2027)** — East African Community, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a>
-
-Somalia will start issuing the East African Community e-Passport in January 2027, its Chief of Immigration said in Kampala on 26 November 2026. The passport will be linked to the national ID system, now required for a passport. Burundi, Kenya, Rwanda, Uganda and Tanzania already issue it.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -738,13 +590,13 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">HUSIKA early-warning communication platform (ICPAC)</p>
+<p class="monthly-story__name">EAC Youth in Agribusiness Portal (YASE)</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Built to Evolve: What HUSIKA Shows About Modular Digital Infrastructure](https://govstack.global/news/built-to-evolve-what-husika-shows-about-modular-digital-infrastructure/)** — GovStack, 9 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a>
+**[EAC launches Regional Youth in Agribusiness Portal to connect young people to markets and opportunities](https://thecooperator.news/eac-launches-regional-youth-in-agribusiness-portal-to-connect-young-people-to-markets-and-opportunities/)** — The Cooperator News, 3 December 2026
 
-GovStack published an account on 9 November 2026 of HUSIKA, a platform that passes climate and early-warning information from producing institutions to media, authorities and communities. It lists active deployments in 11 countries, across web, SMS and Telegram. South Sudan's Meteorological Service used it in a journalist training and an official said it replaced door-to-door printed posters.
+The East African Community launched a portal for young people in agribusiness in Kampala in December 2026. Built with AGRA, it offers jobs, training, mentoring and a marketplace. It targets 10,000 users by mid-2027.
 
 </div>
 
@@ -753,14 +605,6 @@ GovStack published an account on 9 November 2026 of HUSIKA, a platform that pass
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">EU-EAC DEEP programme (digital-trade and DPI technical-assistance tenders)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[EAC and ESTDEV sign cooperation agreement to advance the development of regional cross-border public e-services](https://www.estdev.ee/en/articles/eac-and-estdev-sign-cooperation-agreement-advance-development-regional-cross-border-public)** — Estonian Centre for International Development (ESTDEV), 18 November 2026
-
-The EAC Secretariat and Estonia's ESTDEV signed a cooperation agreement under the EU-EAC DEEP Programme, announced by ESTDEV on 18 November 2026 without a signing date. ESTDEV is to develop use cases for cross-border data exchange and digital identity, and regulatory frameworks for cross-border public e-services. DEEP is co-funded by the EU, Germany, France and Estonia.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -775,28 +619,6 @@ The East African Community launched regional strategies on digital transformatio
 **[EAC and Expertise France Sign Cooperation Agreement to Advance Regional Cybersecurity and Digital Governance](https://www.eac.int/eadrip-news-updates/eardip-press-releases/3717-eac-and-expertise-france-sign-cooperation-agreement-to-advance-regional-cybersecurity-and-digital-governance%20)** — East African Community, 15 December 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">EAC Youth in Agribusiness Portal (YASE)</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[EAC Council of Ministers Gives Policy Direction to Expand Opportunities Across East Africa](https://www.eac.int/press-releases/3639-eac-council-of-ministers-gives-policy-direction-to-expand-opportunities-across-east-africa)** — East African Community Secretariat, 30 November 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[EAC launches Regional Youth in Agribusiness Portal to connect young people to markets and opportunities](https://thecooperator.news/eac-launches-regional-youth-in-agribusiness-portal-to-connect-young-people-to-markets-and-opportunities/)** — The Cooperator News, 3 December 2026
-
-The East African Community launched a portal for young people in agribusiness in Kampala in December 2026. Built with AGRA, it offers jobs, training, mentoring and a marketplace. It targets 10,000 users by mid-2027.
 
 </div>
 
@@ -840,22 +662,6 @@ Summarised under [Rural digital data capture](#rural-digital-data-capture).
 
 </div>
 
-### Geospatial data
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">EA-READY regional flood early-warning dashboard</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[El Niño zieht auf: Können geteilte Daten fast eine Million Menschen schützen?](https://www.bmz-digital.global/el-nino-zieht-auf-koennen-geteilte-daten-fast-eine-million-menschen-schuetzen/)** — BMZ Digital.Global, 16 November 2026
-
-UNEP and the EU-BMZ Data Economy initiative built EA-READY, a prototype flood early-warning dashboard. It pools river and rainfall data from the Tana, Kagera, Mara and Ruvu basins across Kenya, Rwanda, Tanzania and Uganda. Consultations with 44 stakeholders found the data held in separate institutions under incompatible formats and access rules. The demonstration covers about 980,000 people.
-
-</div>
-
-</div>
-
 ## Capacity and inclusion
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity and inclusion">
@@ -884,20 +690,6 @@ Stockholm University decided on 17 December 2026 to sign iPRIS training agreemen
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">COMESA Regional Digital Inclusion Strategy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Regional Digital Inclusion Strategy and Action Plan Validated](https://web.archive.org/web/20261110103543/https://www.comesa.int/regional-digital-inclusion-strategy-and-action-plan-validated/)** — COMESA, 10 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
-
-Fifteen COMESA member states validated a Regional Digital Inclusion Strategy and Action Plan, with a Situational Analysis Report, at a workshop in Lusaka on 3–5 November 2026. Zambia hosted the workshop, with World Bank support under the IDEA programme. COMESA said on 10 November 2026 that the outcomes will guide the documents' finalisation, adoption and implementation.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Regional digital access gap</p>
 
 <div class="bulletin-item" markdown="1">
@@ -917,20 +709,6 @@ The East African Community's new digital and AI strategies raise questions about
 </nav>
 
 ### New investments
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">EU Horn of Africa green and digital trade corridor programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[European Union — TradeMark Africa, Horn of Africa green and digital trade corridor action, 2026](https://trademarkafrica.com/eu-commits-e20-million-to-green-and-digital-trade-across-ethiopia-djibouti-and-somalia/)** — European Union, 1 November 2026
-
-The European Union committed EUR 20 million in 2026 to a four-year Horn of Africa trade programme. TradeMark Africa implements it with Ethiopia, Djibouti and Somalia, covering digital trade systems and greener freight.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 

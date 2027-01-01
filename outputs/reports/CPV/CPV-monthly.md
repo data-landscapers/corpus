@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: CPV
 ledger_rows: 33
 not_held: 19
-record: a2ed83798df3
+record: 6c0b98e17f18
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -196,7 +196,7 @@ The Banco de Cabo Verde issued a statement on 5 December 2026 on a security inci
 
 **[Cabo Verde. Possível ataque cibernético ao Cadastro Social Único](https://africa.rtp.pt/noticias-africa/cabo-verde-possivel-ataque-cibernetico-ao-cadastro-social-unico/)** — RTP África, 30 December 2026
 
-Data protection commission investigating the registry incident; hosting in Portugal no bar.
+Cabo Verde lost access to the services and data application of its Single Social Registry after a computer incident. The data protection commission's president said the case is being investigated.
 
 </div>
 

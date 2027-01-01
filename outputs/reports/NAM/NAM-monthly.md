@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: NAM
 ledger_rows: 42
 not_held: 8
-record: ed34a1556ba1
+record: 82044fa41855
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -540,7 +540,7 @@ Summarised under [Connectivity](#connectivity).
 
 **[Amendment of the definitions in the Directive in respect of the execution of low-value cross-border electronic funds transfers within the Common Monetary Area](https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/regulation-oversight-and-supervision/designation-notices/notice-amendmenttodirective1of2025.pdf)** — South African Reserve Bank, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-SARB notice: CMA low-value item limit revised from R5m to R100,000, effective on gazetting 4 December 2026.
+The South African Reserve Bank announced an amendment lowering the item limit for low-value cross-border transfers within the Common Monetary Area from R5 million to R100,000. It cited risks from faster payments, including fraud and illicit funds.
 
 </div>
 
@@ -548,7 +548,7 @@ SARB notice: CMA low-value item limit revised from R5m to R100,000, effective on
 
 **[National Payment System Act: Amendment of the definitions in Directive No. 1 of 2025 (Government Gazette 55841, General Notice 8251)](https://www.gov.za/sites/default/files/gcis_document/202612/55841gon8251.pdf)** — Government Gazette (South Africa), 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-Gazette 55841 cuts the CMA low-value cross-border EFT limit from R5 million to R100,000.
+The South African Reserve Bank has amended its directive on electronic transfers within the Common Monetary Area. The line between low-value and large-value cross-border transfers falls from R5 million to R100,000.
 
 </div>
 
