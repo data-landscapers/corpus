@@ -3,9 +3,9 @@ title: Mali — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: MLI
-ledger_rows: 43
+ledger_rows: 46
 not_held: 1
-record: c4b3e41926a9
+record: ade1253338d8
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -138,6 +138,20 @@ Burkina Faso, Mali and Niger adopted 15 priorities at the Alliance of Sahel Stat
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mali-Guinea consultation framework on migration data</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Communiqué du conseil des ministres du jeudi 31 décembre 2026: CM N°2026-51/SGG](https://malijet.com/conseil_des_ministres_du_mali/313513-communique-du-conseil-des-ministres-du-jeudi-31-decembre-20.html)** — Malijet, 31 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a>
+
+Mali sought a standing Mali-Guinea framework on migration data; population directorate staffing plan adopted.
+
+</div>
+
+</div>
+
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
@@ -215,6 +229,20 @@ Moov Africa Malitel plans to move further into data hosting, satellite services 
 **[Télécoms : Moov Africa Malitel prépare sa mutation numérique et mise sur la fibre, le Mobile Money et le cloud en 2027](https://croissanceafrique.com/telecoms-moov-africa-malitel-prepare-sa-mutation-numerique-et-mise-sur-la-fibre-le-mobile-money-et-le-cloud-en-2027/)** — Croissance Afrique, 28 December 2026
 
 Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">State transmission company (SMTD-SA) commercial objectives met</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mali’s SMTD-SA achieves 102% of 2026 commercial targets](https://techreviewafrica.com/news/9098/malis-smtd-sa-achieves-102-of-2026-commercial-targets)** — Tech Review Africa, 31 December 2026
+
+State transmission company says it reached 102% of its 2026 commercial targets as of 30 December.
 
 </div>
 
@@ -709,6 +737,20 @@ Mali's transition president gave his New Year address. Works planned for 2027 in
 **[Amélioration de la Participation des Jeunes aux processus de Gouvernance et de prise de décision politique : La Ministre Oumou SALL SECK lance un projet dédié](https://gouvernement.ml/amelioration-de-la-participation-des-jeunes-aux-processus-de-gouvernance-et-de-prise-de-decision-politique-la-ministre-oumou-sall-seck-lance-un-projet-dedie/)** — Information Gouvernementale du Mali (COM-CIGMA), 4 December 2026
 
 Mali's Ministry of National Entrepreneurship, Employment and Vocational Training launched a youth governance project in Bamako on 2 December 2026, with the Alliance for a Green Revolution in Africa. It covers training for youth organisations on national policies. Two digital platforms and market information systems are among the planned components.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Refugee biometric identity card</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Protection des réfugiés : les acteurs sensibilisés pour une meilleure reconnaissance des documents identités](https://amap.ml/2026/12/19/protection-des-refugies-les-acteurs-sensibilises-pour-une-meilleure-reconnaissance-des-documents-identites/)** — AMAP, 18 December 2026
+
+Refugee ID card issuance launched nationwide February 2026; services and telcos briefed on accepting the documents.
 
 </div>
 
