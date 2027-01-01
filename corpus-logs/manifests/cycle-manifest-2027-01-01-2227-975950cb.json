@@ -1,0 +1,220 @@
+{
+ "schema": 4,
+ "written_utc": "2027-01-01 22:27",
+ "pass": "sweep cycle",
+ "head": "975950cb160beb8335a343a52de9308f5cff078e",
+ "head_committed_utc": "2027-01-01 22:27",
+ "collection": {
+  "last_admission": "2027-01-01 22:04",
+  "sweep_closed": "2027-01-01 21:21",
+  "ingest_started": "2027-01-01 21:23"
+ },
+ "rotation": {
+  "days": 2,
+  "newest_close": {
+   "day": "2",
+   "jobs": [
+    "SWEEP-FINANCIERS",
+    "SWEEP-IATI",
+    "SWEEP-COUNTRY-DEEP"
+   ],
+   "start": "2027-01-01 21:05",
+   "end": "2027-01-01 22:25",
+   "duration": "1:20",
+   "skipped": false,
+   "in_progress": false
+  },
+  "in_progress": []
+ },
+ "counts": {
+  "items_in": 214,
+  "admitted": 186,
+  "dropped": 27,
+  "screened": 685,
+  "screen_dropped": 481,
+  "pages_over_line": 95,
+  "awaiting_ingest": 0,
+  "raw_sources": 63532
+ },
+ "usage": {
+  "start": {
+   "time_utc": "2027-01-01 21:04",
+   "seven_day": 17.0,
+   "five_hour": null
+  },
+  "sweep": {
+   "time_utc": "2027-01-01 21:21",
+   "seven_day": 17.0,
+   "five_hour": null
+  },
+  "ingest": {
+   "time_utc": "2027-01-01 21:37",
+   "seven_day": 18.0,
+   "five_hour": null
+  },
+  "lint": {
+   "time_utc": "2027-01-01 22:25",
+   "seven_day": 18.0,
+   "five_hour": null
+  },
+  "close": {
+   "time_utc": "2027-01-01 22:26",
+   "seven_day": 18.0,
+   "five_hour": null
+  },
+  "rules": {
+   "time_utc": "2027-01-01 22:26",
+   "seven_day": 18.0,
+   "five_hour": null
+  },
+  "end": {
+   "time_utc": "2027-01-01 22:27",
+   "seven_day": 18.0,
+   "five_hour": null
+  }
+ },
+ "drops": {
+  "night": "2027-01-01",
+  "ingest_coded": true,
+  "sweeps": {
+   "acquire": {
+    "sweep": {},
+    "ingest": {
+     "off-topic": 1
+    },
+    "admitted": 16,
+    "ingest_drop_rate": 0.059
+   },
+   "country-deep": {
+    "sweep": {
+     "already-seen": 119,
+     "already-held": 71,
+     "inadmissible-origin": 52,
+     "no-development": 24,
+     "off-topic": 11,
+     "out-of-window": 11,
+     "date-unestablished": 8,
+     "syndicated-copy": 7,
+     "fetch-blocked": 5,
+     "duplicate-in-run": 3,
+     "headline-only-stub": 3,
+     "no-value": 2,
+     "fails-record-test": 1,
+     "url-dead": 1
+    },
+    "ingest": {
+     "already-held": 17,
+     "no-value": 4
+    },
+    "admitted": 140,
+    "ingest_drop_rate": 0.13
+   },
+   "daily": {
+    "sweep": {
+     "already-seen": 37,
+     "out-of-window": 11,
+     "off-topic": 9,
+     "off-place": 2,
+     "no-development": 1
+    },
+    "ingest": {},
+    "admitted": 6,
+    "ingest_drop_rate": 0.0
+   },
+   "drop-audit": {
+    "sweep": {},
+    "ingest": {
+     "no-value": 2
+    },
+    "admitted": 1,
+    "ingest_drop_rate": 0.667
+   },
+   "financiers": {
+    "sweep": {
+     "already-seen": 11,
+     "already-held": 5,
+     "inadmissible-origin": 5,
+     "no-development": 3,
+     "off-topic": 3,
+     "out-of-window": 3,
+     "headline-only-stub": 2,
+     "syndicated-copy": 2,
+     "url-dead": 1
+    },
+    "ingest": {
+     "syndicated-copy": 1
+    },
+    "admitted": 12,
+    "ingest_drop_rate": 0.077
+   },
+   "maturity-study-refugees": {
+    "sweep": {},
+    "ingest": {
+     "already-held": 7,
+     "already-seen": 1
+    },
+    "admitted": 85,
+    "ingest_drop_rate": 0.086
+   },
+   "off-list": {
+    "sweep": {
+     "already-seen": 32,
+     "already-held": 17,
+     "inadmissible-origin": 6,
+     "fetch-blocked": 4,
+     "off-place": 3,
+     "off-topic": 3,
+     "out-of-window": 3,
+     "no-development": 2,
+     "date-unestablished": 1,
+     "duplicate-in-run": 1,
+     "url-dead": 1
+    },
+    "ingest": {
+     "no-value": 2
+    },
+    "admitted": 9,
+    "ingest_drop_rate": 0.182
+   },
+   "progress-filler-missing-sources": {
+    "sweep": {},
+    "ingest": {},
+    "admitted": 21,
+    "ingest_drop_rate": 0.0
+   },
+   "progress-filler-recall-test": {
+    "sweep": {},
+    "ingest": {},
+    "admitted": 138,
+    "ingest_drop_rate": 0.0
+   },
+   "reconcile": {
+    "sweep": {},
+    "ingest": {},
+    "admitted": 3,
+    "ingest_drop_rate": 0.0
+   },
+   "status-acquire-stage4": {
+    "sweep": {},
+    "ingest": {},
+    "admitted": 1,
+    "ingest_drop_rate": 0.0
+   }
+  },
+  "admitted": 432,
+  "already_held_share": 0.686
+ },
+ "classify": {
+  "records": 30,
+  "place_agree": 0.9,
+  "subject_agree": 0.633
+ },
+ "hygiene": {
+  "housekeeping_next": 336,
+  "trims_rows": 10301,
+  "housekeeping_registered": 0,
+  "words_trimmed": 0,
+  "pages_rewritten": 0,
+  "since": "2027-01-01 22:26"
+ }
+}
