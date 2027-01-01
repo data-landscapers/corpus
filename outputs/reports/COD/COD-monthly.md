@@ -3,9 +3,9 @@ title: DR Congo — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: COD
-ledger_rows: 64
+ledger_rows: 73
 not_held: 4
-record: 4cdccb4c09cd
+record: 1c6f451611dc
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -314,6 +314,20 @@ The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">DRC Digital Transformation Project (PTN), World Bank and AFD</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[DRC Digital Transformation Project (P180495): Implementation Status & Results Report, December 2026](https://documents1.worldbank.org/curated/en/099123026124524248/txt/P180495-61702bd9-3561-4ebe-8711-7e1768eaa00e.txt)** — World Bank, 30 December 2026
+
+USD 50m IDA cancellation being finalised; 12% of IDA and 7% of AFD money disbursed at 30 September 2026.
+
+</div>
+
+</div>
+
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
@@ -322,6 +336,8 @@ The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health 
 <a href="#data-storage">Data Storage</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#energy">Energy</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#technical-capacity">Technical Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
@@ -442,6 +458,48 @@ The Democratic Republic of Congo aims to build 3,000 rural connectivity sites an
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National digital transformation project fibre backbone</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[DRC Digital Transformation Project (P180495): Implementation Status & Results Report, December 2026](https://documents1.worldbank.org/curated/en/099123026124524248/txt/P180495-61702bd9-3561-4ebe-8711-7e1768eaa00e.txt)** — World Bank, 30 December 2026
+
+Summarised under [New investments](#new-investments).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Pre-purchase of internet capacity for public agencies in Kinshasa</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[DRC Digital Transformation Project (P180495): Implementation Status & Results Report, December 2026](https://documents1.worldbank.org/curated/en/099123026124524248/txt/P180495-61702bd9-3561-4ebe-8711-7e1768eaa00e.txt)** — World Bank, 30 December 2026
+
+Summarised under [New investments](#new-investments).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Rural mobile broadband extension (digital transformation project)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[DRC Digital Transformation Project (P180495): Implementation Status & Results Report, December 2026](https://documents1.worldbank.org/curated/en/099123026124524248/txt/P180495-61702bd9-3561-4ebe-8711-7e1768eaa00e.txt)** — World Bank, 30 December 2026
+
+Summarised under [New investments](#new-investments).
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -461,6 +519,14 @@ The Democratic Republic of the Congo's digital economy minister, Augustin Kibass
 **[Économie numérique : Augustin Kibassa Maliba encourage les agents en formation à prendre leurs responsabilités dans la gestion du futur Cloud souverain - Augustin Kibassa](https://augustinkibassa.cd/2026/12/12/economie-numerique-augustin-kibassa-maliba-encourage-les-agents-en-formation-a-prendre-leurs-responsabilites-dans-la-gestion-du-futur-cloud-souverain/)** — Augustin Kibassa, 12 December 2026
 
 DR Congo's digital economy minister visited staff training at Huawei's centre on 10 December 2026 to run the government's sovereign cloud. The cloud is due to enter service at the end of December. BUROTOP IRIS is supplying data-centre equipment under a project backed by the World Bank and the French Development Agency.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[DRC Digital Transformation Project (P180495): Implementation Status & Results Report, December 2026](https://documents1.worldbank.org/curated/en/099123026124524248/txt/P180495-61702bd9-3561-4ebe-8711-7e1768eaa00e.txt)** — World Bank, 30 December 2026
+
+Summarised under [New investments](#new-investments).
 
 </div>
 
@@ -496,6 +562,22 @@ The Democratic Republic of the Congo's FOREC and rural electrification agency AN
 
 </div>
 
+### Technical Capacity
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Implementation capacity of the digital transformation project</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[DRC Digital Transformation Project (P180495): Implementation Status & Results Report, December 2026](https://documents1.worldbank.org/curated/en/099123026124524248/txt/P180495-61702bd9-3561-4ebe-8711-7e1768eaa00e.txt)** — World Bank, 30 December 2026
+
+Summarised under [New investments](#new-investments).
+
+</div>
+
+</div>
+
 ### Cybersecurity
 
 <div class="monthly-story" markdown="1">
@@ -507,6 +589,20 @@ The Democratic Republic of the Congo's FOREC and rural electrification agency AN
 **[UNHCR's statement on cybersecurity incident involving the Integrated Refugee Health Information System](https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee)** — UNHCR, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
 UNHCR said on 4 December 2026 that an external actor exploited a vulnerability in its Integrated Refugee Health Information System and reached personal data of about 660,000 people in 11 countries. About 140,000 of them had sensitive health data held. The countries include South Sudan, Kenya, Ethiopia, the DRC, Rwanda and Tanzania. UNHCR took the platform offline and fixed the flaw, and the attacker is unidentified.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government Security Operations Center (GovSOC) pilot</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[DRC Digital Transformation Project (P180495): Implementation Status & Results Report, December 2026](https://documents1.worldbank.org/curated/en/099123026124524248/txt/P180495-61702bd9-3561-4ebe-8711-7e1768eaa00e.txt)** — World Bank, 30 December 2026
+
+Summarised under [New investments](#new-investments).
 
 </div>
 
@@ -950,6 +1046,20 @@ Kinshasa's provincial government is introducing electronic payment of city taxes
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Connectivity of governorate and territory administrative buildings</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[DRC Digital Transformation Project (P180495): Implementation Status & Results Report, December 2026](https://documents1.worldbank.org/curated/en/099123026124524248/txt/P180495-61702bd9-3561-4ebe-8711-7e1768eaa00e.txt)** — World Bank, 30 December 2026
+
+Summarised under [New investments](#new-investments).
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -1061,6 +1171,34 @@ DR Congo's higher education ministry signed a memorandum with Huawei on 15 Decem
 **[Maï-Ndombe : un plaidoyer demande le financement du programme de formation aux métiers du numérique](https://nzadinews.net/nzadi-20261224-inongo/)** — Nzadi News, 24 December 2026
 
 DR Congo's digital-skills programme with Cisco and Cybastion had not started training young people by 23 December 2026. The Congolese Press Agency reported that the 2,500-person pilot still awaited budget approval and partner funds.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Pilot master's programmes in AI, data science, robotics and cybersecurity, Kinshasa and Lubumbashi</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[DRC Digital Transformation Project (P180495): Implementation Status & Results Report, December 2026](https://documents1.worldbank.org/curated/en/099123026124524248/txt/P180495-61702bd9-3561-4ebe-8711-7e1768eaa00e.txt)** — World Bank, 30 December 2026
+
+Summarised under [New investments](#new-investments).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital campus equipment, Kinshasa (Enabel)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Marché public de fournitures relatif à “l’acquisition, livraison, installation et mise en service d’équipements informatiques et audiovisuels à Kinshasa”](https://www.enabel.be/fr/tenders/marche-public-de-fournitures-relatif-a-lacquisition-livraison-installation-et-mise-en-service-dequipements-informatiques-et-audiovisuels-a-kinshasa/)** — Enabel, 31 December 2026
+
+Open tender for IT and audiovisual gear for a Kinshasa public institution's digital campus, closes 11 Feb 2027.
 
 </div>
 
