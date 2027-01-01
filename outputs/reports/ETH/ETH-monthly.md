@@ -3,9 +3,9 @@ title: Ethiopia — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: ETH
-ledger_rows: 72
+ledger_rows: 73
 not_held: 4
-record: 6d919a41cdef
+record: 6c04dae26c09
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -947,6 +947,20 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 **[Digital Transformation Strengthens Anti-Corruption Drive, Improves Public Service](https://www.ena.et/web/eng/w/eng_10153099)** — Ethiopian News Agency, 27 December 2026
 
 Addis Ababa's anti-corruption commission says 422 public services in the city are now delivered with technology support. Its deputy commissioner told ENA on 27 December 2026 that less direct contact with officials reduces openings for bribery. Nearly 172,000 officials and employees have registered their assets.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Addis Ababa digital driver's licence</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Addis Ababa Begins Issuing Digital Driver’s Licenses](https://ethionegari.com/2026/12/31/addis-ababa-begins-issuing-digital-drivers-licenses/)** — Ethio Negari, 31 December 2026
+
+QR-coded cards verify holders against the authority's database; 20,000 received so far.
 
 </div>
 
