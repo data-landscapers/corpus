@@ -1,14 +1,14 @@
 ---
-title: Benin — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Benin — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: BEN
-ledger_rows: 100
+ledger_rows: 62
 not_held: 4
-record: d95b2fec61c8
+record: a6b2f1722158
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -20,8 +20,6 @@ record: d95b2fec61c8
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#digitalisation">Digitalisation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -47,70 +45,6 @@ record: d95b2fec61c8
 </nav>
 
 ### Strategies, plans and policies
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Programme d'action du gouvernement 2026-2033</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Compte rendu du Conseil des Ministres du 04 nov. 2026](https://sgg.gouv.bj/cm/2026-11-04/)** — Secrétariat général du Gouvernement, République du Bénin, 4 November 2026
-
-Benin's Council of Ministers authorised a pilot of two "Innobox" innovation houses, in Parakou and Porto-Novo, on 4 November 2026, according to the government secretariat's record. The houses are modular centres for fabrication and experimentation, intended in time for every commune. Each is to collect national-language corpora for artificial intelligence, as a local relay of the national AI strategy.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Pag 2026-2033: Le gouvernement Wadagni définit sa feuille de route](https://lanation.bj/actualites/pag-2026-2033-le-gouvernement-wadagni-definit-sa-feuille-de-route)** — La Nation, 6 November 2026
-
-Benin's Council of Ministers approved the government action programme (PAG) for 2026-2033 on 4 November 2026, La Nation reported. The programme names technology one of two cross-cutting levers. It is to modernise public services, raise productivity and widen market access. The programme targets 7.7% average real growth with 55% private financing. Its projects, overall cost and monitoring indicators were not presented.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National action plan for education and skills data</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Benin Develops National Action Plan to Strengthen Education Data Production and Use](https://www.adeanet.org/en/news/benin-develops-national-action-plan-strengthen-education-data-production-use)** — ADEA, 6 November 2026
-
-ADEA and the Mastercard Foundation held an action-planning workshop in Cotonou on 3 and 4 November 2026 for the three Beninese ministries responsible for education. Participants set three priorities: data governance and policy, staff capacity, and digital platforms. Proposals include a National Education and Skills Data Commission, digitised school census tools and dashboards on the EducMaster platform.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National trade facilitation strategy (SNFE)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Transit, transport et digitalisation : le Bénin engage quatre chantiers pour moderniser ses échanges commerciaux - LE MATINAL](https://lematinal.bj/transit-transport-et-digitalisation-le-benin-engage-quatre-chantiers-pour-moderniser-ses-echanges-commerciaux/)** — Le Matinal, 12 November 2026
-
-Benin's National Trade Facilitation Committee opened its first ordinary session of 2026 in Cotonou on 11 November 2026. The session focused on transit, transport and their digitalisation. It set four priorities, including follow-up of World Trade Organization Trade Facilitation Agreement commitments and a single customs transit guarantee. They also include a link between the foreign-trade single window and the customs system.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National digital health strategy (2026)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Soigner plus vite, sauver davantage : le pari numérique dans la santé au Bénin](https://www.agenceecofin.com/actualites-numerique/1711-143501-soigner-plus-vite-sauver-davantage-le-pari-numerique-dans-la-sante-au-benin)** — Agence Ecofin, 17 November 2026
-
-Benin's health minister Benjamin Hounkpatin set out a digital health roadmap at the Cyber Africa Forum on 17 November 2026. It includes a hospital information system with an electronic patient record keyed to a QR code. Platforms for emergency referral, blood products, dialysis and maternal and neonatal deaths are to be consolidated over 18 to 36 months. He said health data must be hosted in Benin.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -188,36 +122,6 @@ Benin launched its Digital and Artificial Intelligence Pact 2026–2033 in Coton
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Digital Code Article 550 on harassment through electronic communications</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Décision DCC 26-053 du 12 novembre 2026](https://courconstitutionnelle.bj/files/decisions/DCC26-053_12_novembre_2026.pdf)** — Cour constitutionnelle du Bénin, 12 November 2026
-
-Benin's Constitutional Court ruled on 12 November 2026 that a challenge to Article 550 of the Digital Code was inadmissible. The petitioner said the article restricted online expression. The court held that it had already declared the whole law constitutional in March 2018.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bénin : l’article 550 du Code du numérique contesté devant la Cour constitutionnelle](https://beninwebtv.bj/benin-article-550-code-numerique-conteste-cour-constitutionnelle/)** — Bénin Web TV, 13 November 2026
-
-A challenge to Article 550 of the digital code was on the Constitutional Court's roll on 12 November 2026. The article covers online harassment and false information about a person. The case was filed almost 23 months earlier; no ruling is reported.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bénin : la Cour constitutionnelle déclare irrecevable le recours contre l’article 550 du Code du numérique](https://beninwebtv.bj/benin-article-550-code-numerique-recours-irrecevable-decision-dcc-26-053/)** — Bénin Web TV, 10 December 2026
-
-Benin's Constitutional Court ruled inadmissible a challenge to Article 550 of the Digital Code, which the applicant said restricts free expression. The 12 November 2026 decision relies on the court's 2018 ruling that the whole code is constitutional. It did not re-examine the complaint.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">ASIN review of the Code du numerique</p>
 
 <div class="bulletin-item" markdown="1">
@@ -258,29 +162,21 @@ Benin's National Assembly unanimously adopted the 2027 finance law on 8 December
 
 </div>
 
-### Data protection
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Data protection authority</p>
+<p class="monthly-story__name">Digital Code Article 550 on harassment through electronic communications</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Les nouveaux membres de l’APDP prêtent serment](https://www.24haubenin.info/?Les-nouveaux-membres-de-l-APDP-pretent-serment=)** — 24 Heures au Bénin, 9 November 2026
+**[Bénin : la Cour constitutionnelle déclare irrecevable le recours contre l’article 550 du Code du numérique](https://beninwebtv.bj/benin-article-550-code-numerique-recours-irrecevable-decision-dcc-26-053/)** — Bénin Web TV, 10 December 2026
 
-The eight members of Benin's data protection authority (APDP) took their oath before the Supreme Court on 6 November 2026. The swearing-in opens the authority's fourth term. The members then re-elected Luciano Hounkponou as president unanimously.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Dr Luciano Hounkponou re-elected President of Benin’s Data Protection Authority](https://techreviewafrica.com/news/8202/x)** — Tech Review Africa, 10 November 2026
-
-The eight councillors of Benin's Personal Data Protection Authority (APDP) were sworn in before the Supreme Court. At their first elective plenary of the authority's fourth term, they unanimously re-elected Luciano Hounkponou as president. Tech Review Africa reported this on 10 November 2026.
+Benin's Constitutional Court ruled inadmissible a challenge to Article 550 of the Digital Code, which the applicant said restricts free expression. The 12 November 2026 decision relies on the court's 2018 ruling that the whole code is constitutional. It did not re-examine the complaint.
 
 </div>
 
 </div>
+
+### Data protection
 
 <div class="monthly-story" markdown="1">
 
@@ -386,21 +282,13 @@ Benin signed the United Nations Convention against Cybercrime on 28 December 202
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Guide for information-security officers (Guide du RSSI)</p>
+<p class="monthly-story__name">National vulnerability report</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Guide du Responsable de la sécurité des systèmes d'information (RSSI) : Gouvernance, responsabilités et pilotage de la cybersécurité dans les organisations](https://www.asin.bj/doc/167/download)** — Agence des Systèmes d'Information et du Numérique (ASIN), Bénin, 1 November 2026
+**[Numérique au Bénin en 2026 : une année portée par l’accélération de la transformation digitale](https://lanation.bj/actualites/numerique-au-benin-en-2026-une-annee-portee-par-lacceleration-de-la-transformation-digitale)** — La Nation, 31 December 2026
 
-This 152-page guide for chief information security officers was written for Benin's digital agency. It covers the role's mandate, its place in an organisation, risk and reporting. It also sets out Benin's legal framework for cybersecurity.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Benin’s ASIN launches CISO guide to strengthen cybersecurity governance across Africa](https://techreviewafrica.com/news/8499/benin-s-asin-launches-ciso-guide-to-strengthen-cybersecurity-governance-across-africa)** — Tech Review Africa, 26 November 2026
-
-Benin's digital agency ASIN presented a guide for chief information security officers at its Africa CISO Forum, held alongside Cyber Africa Forum 2026 in Cotonou. The guide gives benchmarks on security governance, risk management and cyber crisis response. CISOs from Benin and other African countries attended. The presentation date is not stated.
+Benin's 2026 digital year, with ASIN counting 456 vulnerabilities and 23 incidents for 2025.
 
 </div>
 
@@ -411,40 +299,10 @@ Benin's digital agency ASIN presented a guide for chief information security off
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
 <a href="#domestic-budget-appropriations-and-expenditure">Domestic budget appropriations and expenditure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#mous-and-other-agreements">MoUs and other agreements</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#new-investments">New investments</a>
 </nav>
 
 ### Domestic budget appropriations and expenditure
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital ministry budget allocation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Etude du projet de budget 2027 à l'Assemblée nationale: 11,59 milliards F Cfa pour accélérer la transformation digitale](https://lanation.bj/actualites/etude-du-projet-de-budget-2027-a-lassemblee-nationale-1159-milliards-f-cfa-pour-accelerer-la-transformation-digitale)** — La Nation, 18 November 2026
-
-Benin's digital ministry presented a 2027 draft budget of FCFA 11.59 billion, 29.29 per cent below 2026's FCFA 16.48 billion. The fall follows the exit of the externally financed PITN2R project, which had FCFA 6.5 billion in 2026. Priorities include voice access to public services in national languages and 12 more university sites on RBER.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Quarterly budget execution reports (RAPEX)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Rapport d'exécution au 30 septembre du budget de l'État, gestion 2026 (Bénin)](https://budgetbenin.bj/wp-content/uploads/2026/11/RAPPORT-DEXECUTION-AU-30-SEPTEMBRE-DU-BUDGET-DE-LETAT-GESTION-2026.pdf)** — Ministère de l'Économie et des Finances, chargé du Budget et de la Fonction publique (Bénin), 26 November 2026
-
-Benin's Ministry of Economy and Finance published its budget execution report to 30 September 2026 in November 2026. It puts budget revenue and financing resources at FCFA 3,315.8 billion, 79.9% of the revised annual forecast. Spending authorised for payment reached FCFA 2,802.1 billion, 67.5% of the revised forecast.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -460,37 +318,7 @@ Benin's draft finance bill for 2027 allocates 1,077,277,000 CFA francs to the Pe
 
 </div>
 
-### MoUs and other agreements
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">UNICEF and MTN Benin Foundation digital education framework agreement</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[UNICEF Bénin et la Fondation MTN Bénin unissent leurs forces pour promouvoir l'éducation numérique, l'autonomisation des jeunes et la protection des enfants en ligne](https://www.unicef.org/benin/communiqu%C3%A9s-de-presse/unicef-b%C3%A9nin-et-la-fondation-mtn-b%C3%A9nin-unissent-leurs-forces-pour-promouvoir)** — UNICEF Bénin, 17 November 2026
-
-UNICEF Benin and the MTN Benin Foundation signed a two-year framework agreement on 17 November 2026. The foundation will provide internet for 55 school digital rooms for nine months, valued at about FCFA 180 million. The agreement also covers youth digital skills and child online protection.
-
-</div>
-
-</div>
-
 ### New investments
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">PPMEC II national cadastre scale-up project (Netherlands)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[TERRA BÉNIN et PPMEC II pour accélérer la sécurisation foncière](https://fraternite.bj/terra-benin-et-ppmec-ii-pour-accelerer-la-securisation-fonciere/)** — Fraternite, 7 November 2026
-
-Benin's land agency ANDF launched the TERRA BÉNIN and PPMEC II programmes in Cotonou on 6 November 2026, Fraternité reported. They extend the national cadastre, which holds 643,993 registered parcels in 12 communes. TERRA BÉNIN's first phase (2025-2030) has USD 100 million from the World Bank and targets 1.5 million parcels in 14 communes. PPMEC II (2026-2031) has EUR 20 million from the Netherlands. It covers six more communes and the e-Foncier Bénin platform.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -515,20 +343,6 @@ The Dutch foreign ministry reports a EUR 778,132 grant to Benin's small business
 </nav>
 
 ### Connectivity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">New mobile sites in isolated areas</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bénin / Budget 2027 : 11,59 milliards pour un Bénin numérique utile à tous](https://matinlibre.com/2026/11/19/benin-budget-2027-1159-milliards-pour-un-benin-numerique-utile-a-tous/)** — Matin Libre, 19 November 2026
-
-Benin's Minister of Digital Transformation and Innovation presented a 2027 ministry budget of 11.59 billion FCFA to deputies, reported on 19 November 2026. On domestic resources, 71.3 per cent of 2026 credits were committed and 68.5 per cent authorised at 30 September 2026. He cited a 16 per cent rise in domestic effort.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -663,12 +477,6 @@ La Poste du Bénin plans to build a data centre, according to a report of 17 Dec
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
 <a href="#data-exchange">Data Exchange</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#registries">Registries</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
@@ -690,153 +498,7 @@ Benin extended the electronic waybill to all national and international road fre
 
 </div>
 
-### Digital Identity and CRVS
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Biometric proof of life for pensioners</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ouverture d'une période complémentaire d'enrôlement pour la preuve de vie](https://travail.gouv.bj/communiques/ouverture-dune-periode-complementaire-denrolement-pour-la-preuve-de-vie-6b0d42e21e18f)** — Ministère du Budget et de la Fonction Publique (Bénin), 30 November 2026
-
-Benin's budget and civil service ministry announced on 30 November 2026 a supplementary enrolment period for digitalised proof of life. It applies to pensioners of the national pension fund FNRB, in Benin and abroad. Enrolment runs to 11 December 2026. Pensioners who struggle online can get help from the treasury directorate DGTCP.
-
-</div>
-
-</div>
-
-### Digital Payments and Fintech
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Regional instant payment rail</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Communiqué de MTN Mobile Money Bénin](https://www.24haubenin.info/?Communique-de-MTN-Mobile-Money-Benin=)** — 24 Heures au Bénin, 2 November 2026
-
-MTN Mobile Money Bénin said its interoperable e-money transactions run through the BCEAO's PI-SPI from 2 November 2026. National interoperable transfers are free up to FCFA 8,000 a day. Above that they cost 0.5%. The wallet ceiling rises from FCFA 2 million to 4 million. The cap on an interoperable transfer rises from FCFA 500,000 to 2 million.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Financial Inclusion Platform (PNIF)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bénin : la PNIF propose des crédits de 50 000 à 50 millions de FCFA en ligne](https://beninwebtv.bj/cest-possible-en-48h-lancement-officiel-de-la-pnif-permettant-dobtenir-un-microcredit-en-ligne/)** — Bénin Web TV, 24 November 2026
-
-Benin opened its National Financial Inclusion Platform (PNIF) on 24 November 2026 for online microfinance loans. Clients of 14 partner institutions can borrow FCFA 50,000 to 50 million, signing in with their ID number. Funds reach a bank or mobile-money account within 48 hours of signing.
-
-</div>
-
-</div>
-
-### Registries
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Birth registration</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Modernisation des services d’identification au Bénin : l’ANIP accélère sa révolution numérique](https://lematinal.bj/modernisation-des-services-didentification-au-benin-lanip-accelere-sa-revolution-numerique/)** — Le Matinal, 3 November 2026
-
-Benin's national identification agency says 98% of the population is enrolled. It delivered 10.5 million services in 2025, 75% of them remotely. A pilot for late birth registration starts on 2 November 2026, and 165 more tablets are going to local districts.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">e-Foncier national land cadastre</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[TERRA BÉNIN et PPMEC II pour accélérer la sécurisation foncière](https://fraternite.bj/terra-benin-et-ppmec-ii-pour-accelerer-la-securisation-fonciere/)** — Fraternite, 7 November 2026
-
-Summarised under [New investments](#new-investments).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">TERRA land governance programme</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[TERRA BÉNIN et PPMEC II pour accélérer la sécurisation foncière](https://fraternite.bj/terra-benin-et-ppmec-ii-pour-accelerer-la-securisation-fonciere/)** — Fraternite, 7 November 2026
-
-Summarised under [New investments](#new-investments).
-
-</div>
-
-</div>
-
 ### Sectoral management information systems
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">E-justice information system and court interconnection project</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Justice au Bénin : les États-Unis mobilisent 2,3 millions de dollars pour moderniser les tribunaux](https://lanouvelletribune.info/2026/11/justice-au-benin-les-etats-unis-mobilisent-23-millions-de-dollars-pour-moderniser-les-tribunaux/)** — La Nouvelle Tribune, 8 November 2026
-
-Benin's justice ministry received equipment worth $2.3 million funded by the United States in Cotonou on 6 November 2026. The equipment is meant to modernise courts in the north of the country. Minister Yvon Détchénou said the criminal record certificate has been available online in three clicks since 1 November and that all jurisdictions are connected to the internet.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Hospital information system (SIH)</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Soigner plus vite, sauver davantage : le pari numérique dans la santé au Bénin](https://www.agenceecofin.com/actualites-numerique/1711-143501-soigner-plus-vite-sauver-davantage-le-pari-numerique-dans-la-sante-au-benin)** — Agence Ecofin, 17 November 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Maternal and neonatal death reporting platform</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Soigner plus vite, sauver davantage : le pari numérique dans la santé au Bénin](https://www.agenceecofin.com/actualites-numerique/1711-143501-soigner-plus-vite-sauver-davantage-le-pari-numerique-dans-la-sante-au-benin)** — Agence Ecofin, 17 November 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SIGIBé integrated tax management system and e-services portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[One platform for all? What Benin's e-tax rollout to small businesses can tell us about inclusive digital public infrastructure | ICTD](https://ictd.ac/general/benins-e-tax-rollout-small-businesses-digital-public-infrastructure/)** — International Centre for Tax and Development (ICTD), 19 November 2026
-
-Researchers at the International Centre for Tax and Development reported on 19 November 2026 on an October visit to small-business tax centres in Cotonou. Registration on the SIGIBé platform now requires the national identification number, and confirmation codes go by email. Many small taxpayers lack an email address, so help desks file for them.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -906,41 +568,13 @@ Benin's human resources managers met on 21 December 2026 to prepare the switch t
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Online criminal record certificate under the "Tell us once" directive</p>
+<p class="monthly-story__name">Customs strategic plan 2027-2029</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Digitization in Benin: Criminal records now issued instantly and without supporting documents](https://beninwebtv.bj/en/digitization-in-benin-criminal-records-now-issued-instantly-and-without-supporting-documents/)** — Bénin Web TV, 2 November 2026
+**[Coopération douanière internationale : le Secrétaire général de l'OMD salue les avancées de la Douane béninoise](https://douanes.gouv.bj/cooperation-douaniere-internationale-le-secretaire-general-de-lomd-salue-les-avancees-de-la-douane-beninoise/)** — Direction Générale des Douanes, 2 December 2026
 
-Benin's Ministry of Justice and Legislation is the first ministry to apply the government's "Tell us once" directive. Since 1 November 2026 a criminal record certificate is issued instantly on service-public.bj with no supporting documents, for a fee of FCFA 1,900. The applicant's identity is checked against the personal identification number and civil-registry records.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Portail national des services publics</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bénin : le portail des services publics fait peau neuve avec de nouvelles fonctionnalités](https://lanouvelletribune.info/2026/11/benin-le-portail-des-services-publics-fait-peau-neuve-avec-de-nouvelles-fonctionnalites/)** — La Nouvelle Tribune, 14 November 2026
-
-The digital agency ASIN announced a new version of the service-public.bj portal on 13 November 2026. It adds the Yémi AI assistant, a business space and direct sign-in. The administration will reuse data it already holds.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">PCATNAP (project to consolidate and accelerate the digital transformation of public administration)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Etude du projet de budget 2027 à l'Assemblée nationale: Les grands chantiers pour moderniser l'administration publique](https://www.lanation.bj/actualites/etude-du-projet-de-budget-2027-a-lassemblee-nationale-les-grands-chantiers-pour-moderniser-ladministration-publique)** — La Nation, 18 November 2026
-
-On 17 November 2026 Benin's budget and civil service ministry presented a 2027 draft budget of FCFA 18.61bn to the Assembly's budget committee. This is 51.40% above the 2026 revised finance law. The increase goes to four investment projects, including PCATNAP for digital transformation of public administration and the P3MAP modernisation project.
+The World Customs Organization's secretary general visited Benin Customs on 30 November 2026. The administration presented its digital modernisation, including AI checks for anomalies in its customs system.
 
 </div>
 
@@ -952,95 +586,9 @@ On 17 November 2026 Benin's budget and civil service ministry presented a 2027 d
 
 <div class="bulletin-item" markdown="1">
 
-**[United Nations E-Government Survey 2026: From Digital Government to Agentic Government (25th Anniversary Edition)](https://desapublications.un.org/file/23141/download)** — United Nations Department of Economic and Social Affairs, 19 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-The UN Department of Economic and Social Affairs published the full 2026 E-Government Survey report on 19 November 2026. It finds 151 of 194 countries in the high or very high groups of the E-Government Development Index and 1.95 billion people in countries below the global average. It has a chapter on agentic government.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[EGDI 2026 : le Bénin entre dans le groupe des pays à « e-gouvernement » élevé](https://innovation.gouv.bj/actualites/265)** — Ministère de la Transformation Digitale et de l’Innovation (Bénin), 3 December 2026
 
 Benin's digital ministry reported on 3 December 2026 that the country joined the high group in the UN E-Government Survey. Its index rose from 0.4578 in 2024 to 0.5594, and its rank improved from 146th to 142nd of 194 countries. Its online-services index was 0.7304, sixth in Africa.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Administrative Simplification Prize</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Prix national de la simplification administrative : Les travaux d’évaluation des propositions lancés | Gouvernement de la République du Bénin](https://www.gouv.bj/article/3753/)** — Gouvernement de la République du Bénin, 24 November 2026
-
-Benin's evaluation commissions began reviewing over 5,000 proposals for the National Administrative Simplification Prize on 23 November 2026. The proposals came from 14 sectors between 29 October and 12 November 2026. The review runs to 4 December, towards a goal of all procedures online by 2030.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Online declaration of cash carried by travellers (CUSTOMS WEBB)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Note circulaire n° 181/DGD/DBP/DLC/SP du 26.11.2026 relative à la dématérialisation de la déclaration des espèces transportées par les voyageurs sur la plateforme CUSTOMS WEBB](https://douanes.gouv.bj/wp-content/uploads/2026/11/NOTE-CIRCULAIRE-N°181-DU-26.11.2026-RELATIVE-A-LA-DEMATERIALISATION-DE-LA-DECLARATION-DES-ESPECES-EN-LIGNE-PAR-LES-VOYAGEURS_0001.pdf)** — Direction Générale des Douanes (Bénin), 26 November 2026
-
-Benin's customs directorate signed Circular Note No. 181 on 26 November 2026. It moves travellers' cash declarations onto the CUSTOMS WEBB platform. The circular sets thresholds of 5 million CFAF for trips outside WAMU and 10 million CFAF within it, while the platform guide gives a single 5 million threshold. A declaration is validated within five days.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[La douane fait déclarer en ligne les grosses sommes en espèces](https://entreprendre.bj/actu/declaration-especes-voyageurs-customs-webb/)** — Entreprendre.bj, 27 November 2026
-
-Entreprendre.bj reported on 27 November 2026 that from 1 December 2026 travellers entering or leaving Benin with banknotes above the BCEAO threshold must declare them on the CUSTOMS WEBB platform. Filing is free, and the declaration must be validated at the border office within five days. The thresholds are 5 million CFAF outside WAMU and 10 million within it.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Finance ministry electronic mail management platform (GEC)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nearly zero paper goal: Finance Ministry agents trained in electronic mail management](https://beninwebtv.bj/en/nearly-zero-paper-goal-finance-ministry-agents-trained-in-electronic-mail-management/)** — Bénin Web TV, 27 November 2026
-
-Benin's Ministry of Economy and Finance held a training workshop from 24 to 26 November 2026 on its Electronic Mail Management platform. The Directorate of Digital Transformation and Innovation ran it for staff from all the ministry's structures. It supports the stated aim of nearly zero paper.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Social security fund online employer services</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bénin : la CNSS impose les démarches en ligne pour les attestations d’immatriculation et les cotisations](https://fraternite.bj/benin-la-cnss-impose-les-demarches-en-ligne-pour-les-attestations-dimmatriculation-et-les-cotisations/)** — Fraternite, 27 November 2026
-
-Benin's social security fund, the CNSS, said on 27 November 2026 that it will go online-only from 1 December 2026. Employers must request registration certificates and pay contributions through service-public.bj. Its counters will no longer take paper requests.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Customs strategic plan 2027-2029</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Coopération douanière internationale : le Secrétaire général de l'OMD salue les avancées de la Douane béninoise](https://douanes.gouv.bj/cooperation-douaniere-internationale-le-secretaire-general-de-lomd-salue-les-avancees-de-la-douane-beninoise/)** — Direction Générale des Douanes, 2 December 2026
-
-The World Customs Organization's secretary general visited Benin Customs on 30 November 2026. The administration presented its digital modernisation, including AI checks for anomalies in its customs system.
 
 </div>
 
@@ -1110,56 +658,6 @@ Benin plans to digitise fuel procurement for public administrations from 2027 to
 
 </div>
 
-## Digitalisation
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
-<a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
-</nav>
-
-### Digitalisation of sub-national government
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Integrated communal software package (PIAC)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Numérique dans les mairies : l’Ancb mise sur la mutualisation](https://www.lanation.bj/decentralisation/numerique-dans-les-mairies-lancb-mise-sur-la-mutualisation)** — La Nation, 9 November 2026
-
-Benin's association of communes, ANCB, counted 35 software applications from 27 providers across 13 functional areas in municipal administrations. Its digital commission reported this at a session in Dassa-Zoumè on 5 and 6 November 2026, citing interconnection failures, duplication and maintenance costs. It weighed the integrated communal software package PIAC as the remedy.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital observatory of the communes</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[DSI Awards 2026 : administrations, entreprises et experts mobilisés pour des territoires connectés](https://fraternite.bj/dsi-awards-2026-administrations-entreprises-et-experts-mobilises-pour-des-territoires-connectes/)** — Fraternite, 29 November 2026
-
-The sixth DSI Awards opened on 27 November 2026 in Benin. The decentralisation minister outlined a 2026-2028 local-governance roadmap. It covers the 77 communes, a municipal data observatory and smart communes.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Smart communes programme</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[DSI Awards 2026 : administrations, entreprises et experts mobilisés pour des territoires connectés](https://fraternite.bj/dsi-awards-2026-administrations-entreprises-et-experts-mobilises-pour-des-territoires-connectes/)** — Fraternite, 29 November 2026
-
-Summarised under [Digitalisation of sub-national government](#digitalisation-of-sub-national-government).
-
-</div>
-
-</div>
-
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -1174,13 +672,13 @@ Summarised under [Digitalisation of sub-national government](#digitalisation-of-
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">esacode Fon speech-recognition model (reco-fon)</p>
+<p class="monthly-story__name">AI inconsistency detection in the customs system</p>
 
-<div class="bulletin-item" markdown="1">
+<div class="bulletin-item bulletin-item--xref" markdown="1">
 
-**[Fon (Fongbe) speech recognition (esacode)](https://huggingface.co/esacodeorg/reco-fon)** — esacode, 1 November 2026
+**[Coopération douanière internationale : le Secrétaire général de l'OMD salue les avancées de la Douane béninoise](https://douanes.gouv.bj/cooperation-douaniere-internationale-le-secretaire-general-de-lomd-salue-les-avancees-de-la-douane-beninoise/)** — Direction Générale des Douanes, 2 December 2026
 
-In November 2026, esacode listed a tone-aware speech-to-text model for Fon, spoken in Benin, on Hugging Face. The developer reports a 16.0% word error rate, and access is granted on request.
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 </div>
 
@@ -1189,22 +687,6 @@ In November 2026, esacode listed a tone-aware speech-to-text model for Fon, spok
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">National-language voice data collection</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[J'aime Ma Langue — Bâtir les infrastructures vocales (bilan, novembre 2026)](https://www.jaimemalangue.bj/papers/bilan-jml-2026.pdf)** — ASIN · IIDiA, 1 November 2026
-
-The progress report covers a project to build voice services in Benin's languages. Its executors report 700 hours of Fongbe speech from 2,507 contributors. Their speech recognition reaches a 13.7% word error rate. They list 19 voice-service prototypes.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Benin opens up its "J'aime ma langue" AI project, with 1,000 hours of data in Fon, Dendi, Bariba and Yoruba](https://iconiqafrique.com/en/ia/benin-ia-jaime-ma-langue-open-source/)** — ICONIQ Afrique, 20 November 2026
-
-The minister announced on 18 November 2026 that the project is now open source. It has collected 1,000 hours of data in Fon, Dendi, Bariba and Yoruba. Developers and researchers are invited to extend these resources.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -1218,63 +700,13 @@ Benin's J'aime ma langue project has collected 695 hours of Fongbe speech from 2
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Yèmi AI assistant on the national services portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bénin : comment fonctionne le portail numérique des services publics ?](https://www.nasuba.info/politique-societe/benin-comment-fonctionne-le-portail-numerique-des-services-publics/)** — Nasuba, 2 November 2026
-
-Nasuba described Benin's national services portal, service-public.bj, as it stood on 2 November 2026. Its home page showed 1,208 listed services, 131 of them online, and over 2.5 million requests. Services are grouped by life event, theme and administration. Online ones include criminal-record extracts, tax certificates and first vehicle registration. The portal shows a new business mode and an AI assistant, Yèmi; a mobile app is to follow.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Artificial Intelligence Institute for Higher Education</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Benin Targets 2027 Launch of Higher Education Artificial Intelligence Institute](https://www.wearetech.africa/en/fils-uk/news/tech/benin-targets-2027-launch-of-higher-education-artificial-intelligence-institute)** — wearetech.africa, 9 November 2026
-
-Benin's higher education minister, Sèdami Medegan Fagla, said Benin plans an AI Institute for Higher Education by 2027. She spoke at the rectors' conference in Cotonou on 5-6 November 2026. The institute is to offer dual degrees with partner universities.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Technical advisers on artificial intelligence in ministries</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bénin : des conseillers en intelligence artificielle bientôt au cœur des ministères](https://africaho.bj/article/benin-des-conseillers-en-intelligence-artificielle-bientot-au-coeur-des-ministeres/)** — Africaho, 22 November 2026
-
-Benin's digital minister Mahuna Akplogan told the Cyber Africa Forum in Cotonou that AI technical advisers are being placed in several ministries. The Council of Ministers of 4 November 2026 named advisers in the commerce, energy, small business, finance and digital ministries. Their task is to identify needs, use ministry data and design applications. The report describes this as speeding up the 2023 to 2027 national AI strategy, not a new policy.
-
-</div>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
 **[Compte rendu du Conseil des Ministres du 02 déc. 2026](https://sgg.gouv.bj/cm/2026-12-02)** — Secrétariat Général du Gouvernement du Bénin, 2 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AI inconsistency detection in the customs system</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Coopération douanière internationale : le Secrétaire général de l'OMD salue les avancées de la Douane béninoise](https://douanes.gouv.bj/cooperation-douaniere-internationale-le-secretaire-general-de-lomd-salue-les-avancees-de-la-douane-beninoise/)** — Direction Générale des Douanes, 2 December 2026
-
-Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 </div>
 
@@ -1317,20 +749,6 @@ The cooperative finance confederation CIF gave its regional hackathon prize to Y
 </div>
 
 ### ICT Industry
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">E-GATE e-commerce pilot for small businesses</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[E-GATE in West Africa | Helping Small Businesses Access Digital Markets](https://www.worldbank.org/en/brief/2026/11/13/e-gate-in-west-africa-helping-small-businesses-access-digital-markets)** — World Bank Group, 13 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-The World Bank Group announced on 13 November 2026 that its E-GATE e-commerce programme will extend to Benin, The Gambia and Guinea. The 2026 to 2028 pilot is for up to 100 small and medium-sized enterprises. The China-World Bank Partnership Facility supports it. No amount is stated.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1430,34 +848,6 @@ Summarised under [Connectivity](#connectivity).
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Innobox community innovation houses</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Compte rendu du Conseil des Ministres du 04 nov. 2026](https://sgg.gouv.bj/cm/2026-11-04/)** — Secrétariat général du Gouvernement, République du Bénin, 4 November 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Entrepreneurship support organisations counted</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Benin Plans Digital Fabrication Hubs to Boost Local Innovation](https://www.ecofinagency.com/news-digital/0511-60528-benin-plans-digital-fabrication-hubs-to-boost-local-innovation)** — Ecofin Agency, 5 November 2026
-
-Benin's Council of Ministers approved on 4 November 2026 a pilot to build two digital fabrication hubs, called Innobox, in Parakou and Porto-Novo. The hubs will offer equipment for prototyping, robotics and artificial intelligence work. The government plans to extend them to other municipalities after assessing the pilot.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">iPME platform for small-business support (ADPME)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1470,6 +860,20 @@ Benin's communication minister said the media's legal framework must adapt to di
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UniPod Bénin innovation hub (Université d'Abomey-Calavi)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Numérique au Bénin en 2026 : une année portée par l’accélération de la transformation digitale](https://lanation.bj/actualites/numerique-au-benin-en-2026-une-annee-portee-par-lacceleration-de-la-transformation-digitale)** — La Nation, 31 December 2026
+
+Summarised under [Standards](#standards).
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
@@ -1477,28 +881,6 @@ Benin's communication minister said the media's legal framework must adapt to di
 </nav>
 
 ### Training and skills
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SNAEIA AI skills pilot</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Intelligence artificielle et Innovation : Le Bénin désigné premier pays pilote de l'initiative du réseau consacrée à l'IA | Gouvernement de la République du Bénin](https://www.gouv.bj/article/3738/intelligence-artificielle-innovation-benin-designe-premier-pays-pilote-initiative-reseau-consacree-ia/)** — Gouvernement de la République du Bénin, 13 November 2026
-
-Benin signed a memorandum with the Sino-North Africa Education Innovation Association in Wuhan on 11 November 2026. With UNESCO support, it is the first pilot country of the network's AI initiative. The programme trains young people in AI and digital skills.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[IA : le Bénin s'appuie sur la Chine pour renforcer les compétences de sa jeunesse](https://www.wearetech.africa/fr/fils/actualites/tech/ia-le-benin-sappuie-sur-la-chine-pour-renforcer-les-competences-de-sa-jeunesse)** — We Are Tech Africa, 16 November 2026
-
-Benin was named the first pilot country of a UNESCO-backed AI initiative at a China-Africa education forum in Wuhan on 11 November 2026. Its higher-education ministry also signed a memorandum with the Sino-North Africa Education Innovation Association to link Beninese institutions with Chinese universities, training centres and firms. No timetable or number of beneficiaries was given.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1563,34 +945,6 @@ Benin's digital agency ASIN trained 48 pupils in cybersecurity at a secondary sc
 </nav>
 
 ### Access to services
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Identity documentation of refugees and asylum-seekers</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Modernisation des services d’identification au Bénin : l’ANIP accélère sa révolution numérique](https://lematinal.bj/modernisation-des-services-didentification-au-benin-lanip-accelere-sa-revolution-numerique/)** — Le Matinal, 3 November 2026
-
-Summarised under [Registries](#registries).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digikiosk rural digital access points</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[DSI Awards 2026 : administrations, entreprises et experts mobilisés pour des territoires connectés](https://fraternite.bj/dsi-awards-2026-administrations-entreprises-et-experts-mobilises-pour-des-territoires-connectes/)** — Fraternite, 29 November 2026
-
-Summarised under [Digitalisation of sub-national government](#digitalisation-of-sub-national-government).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
