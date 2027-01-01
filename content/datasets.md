@@ -42,7 +42,7 @@ How far each African country has got towards ratifying the AfCFTA Protocol on Di
 
 ## index-sector-systems
 
-The information systems that run public health, education, and identity and civil registration in each African country: what each does, where it is in use, and who runs, supplies and pays for it. Other sectors will follow.
+The information systems that run public health, education, identity and civil registration, and agriculture and land in each African country: what each does, where it is in use, and who runs, supplies and pays for it. Other sectors will follow.
 
 ## index-catalogue
 
@@ -112,7 +112,7 @@ The position of all 54 African countries on the AfCFTA Protocol on Digital Trade
 
 ## dataset-sector-systems
 
-The management information systems that run public health, education, and identity and civil registration in 54 African countries, one row per system: its sector, what it does, whether it is in use, how widely, the software it is built on, what data it holds and where, and who owns, runs, supplies and funds it, with sources.
+The management information systems that run public health, education, identity and civil registration, and agriculture and land in 54 African countries, one row per system: its sector, what it does, whether it is in use, how widely, the software it is built on, what data it holds and where, and who owns, runs, supplies and funds it, with sources.
 
 ## finance-slides-intro
 

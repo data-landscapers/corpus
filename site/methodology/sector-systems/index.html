@@ -169,8 +169,8 @@
     <article class="article-body">
       <p>This page gives the rules behind the <a href="../../datasets/sector-systems/">Sector systems</a> dataset: what counts as a system, how each is classified, how its status is decided and how a country is collected. The first section applies to every sector; the others add each sector's system types and tests. They are our own working notes, without the detail of how the work is run.</p>
       <h2 id="rules-for-every-sector">Rules for every sector</h2>
-      <p><em>Status: health, education and identity published in one table since 1 January 2027, at /datasets/sector-systems/.</em></p>
-      <p><strong>Question it answers:</strong> which management information systems run public sectors in Africa, where is each in use, and who owns, supplies, runs and pays for them? Health, education and identity; other sectors follow in the same structure.</p>
+      <p><em>Status: health, education, identity and agriculture published in one table since 1 January 2027, at /datasets/sector-systems/.</em></p>
+      <p><strong>Question it answers:</strong> which management information systems run public sectors in Africa, where is each in use, and who owns, supplies, runs and pays for them? Health, education, identity, and agriculture and land; other sectors follow in the same structure.</p>
       <p><strong>One sector at a time, published only when all 54 countries are collected</strong>.</p>
       <h3 id="rules-for-every-sector-one-table">One table</h3>
       <p>One master, one page and one charts page for every published sector, with a <code>sector</code> column.</p>
@@ -733,10 +733,10 @@
       <p>Collected and read a second time on 1 January 2027: 726 systems, 558 in use or rolling out. In use or rolling out: passports in all 54 countries, national ID in 52 (not Burundi or DR Congo), civil registration in 47, a service by which others can check identity in 34, a population register in 18. Biometric matching has two rows, both South African: elsewhere matching sits inside another system. Supplier is named for 210 of the 558, funder for 107.</p>
       <p>Second readers most often removed a manager or owner inferred from a launch or a law, a contract year given as a start year, and a publication date given as latest evidence.</p>
       <h2 id="agriculture-and-land">Agriculture and land</h2>
-      <p><em>Status: design — types proposed 1 January 2027; nothing collected.</em></p>
+      <p><em>Status: 809 rows in all 54 countries, in the one published table since 1 January 2027.</em></p>
       <p>Extends <a href="#rules-for-every-sector">Rules for every sector</a>, whose rules on rows, status, owner, pieces and collecting stand. It takes in fisheries and irrigation.</p>
       <p><strong>What belongs</strong>: a public system whose main job is to record land and the rights to it, or to support, count, trace or regulate farming, livestock and fishing.</p>
-      <p><strong>One sector, not two.</strong> One ministry often holds both, and farmer registers increasingly carry plots. <code>system_type</code> keeps them apart, and the charts page can show the land types and the farming types as two groups.</p>
+      <p><strong>One sector, not two.</strong> One ministry often holds both, and farmer registers increasingly carry plots. <code>system_type</code> keeps them apart.</p>
       <h3 id="agriculture-and-land-the-types">The types</h3>
       <table>
       <thead>
@@ -823,7 +823,7 @@
       <tr>
       <td>Plant health and farm inputs control</td>
       <td>Regulation and inspection</td>
-      <td>Plant health certificates (ePhyto), seed certification, pesticide and fertiliser licensing</td>
+      <td>Plant health certificates (ePhyto), seed certification, pesticide and fertiliser licensing, licensing of crop traders and exporters by an agricultural regulator</td>
       <td>A trade single window that only passes the certificate on</td>
       </tr>
       <tr>
@@ -879,7 +879,12 @@
       <li><strong><code>people_registered</code></strong>: farmers, for farmer registries. Never a count of parcels.</li>
       <li><strong>One shared set added: <code>items_registered</code>, <code>items_unit</code>, <code>items_date</code>.</strong> How many titles, parcels, animals or vessels a system holds is the fact readers will want, and no present column can say it. It suits vehicles and school or clinic registers later, so it belongs to no one sector.</li>
       </ul>
-      <h3 id="agriculture-and-land-what-is-already-held">What is already held</h3>
+      <h3 id="agriculture-and-land-what-was-found">What was found</h3>
+      <p>Collected and read a second time on 1 January 2027: 809 systems, 533 in use or rolling out. In use or rolling out: land registration in 40 countries, fisheries in 38, prices and markets in 34, a cadastre in 32, a farmer register in 28, irrigation in 7. Nigeria has 64 rows, most of them one state's land system. Supplier is named for 106 of the 533, funder for 146, and the World Bank is the funder named most.</p>
+      <p><strong>A farm project hides its system.</strong> The funder's papers name the project, and the system under it often has no name of its own. Where a source named a project as the payer, we looked up who finances the project.</p>
+      <p><strong>Least found</strong>: farm credit and insurance, produce traceability and irrigation. Each may be run by a bank, an exporter or a scheme that publishes little.</p>
+      <p>Second readers most often removed a manager inferred from a launch, a training or a partner's support, a publication date given as latest evidence, and high confidence resting on one source. They also lowered systems from in use to planned where a source showed only a launch.</p>
+      <h3 id="agriculture-and-land-what-was-held-before-collecting">What was held before collecting</h3>
       <p>Counted on 1 January 2027 by words in the title and summary of the records we hold, kept only where the text also suggests a system. The word lists are rough, so these show where evidence is, not how many systems exist.</p>
       <table>
       <thead>
@@ -968,9 +973,9 @@
       </tbody>
       </table>
       <p>862 records in all. <strong>Land is two thirds of it.</strong> Two maturity studies on land also hold 335 system names across all 54 countries, with repeats, and some are mining or permit systems. The study of satellite data in farming holds 362 names, mostly satellites and research products that fail the test above.</p>
-      <p><strong>No study has asked about farmers, subsidies, livestock, fisheries or plant health</strong>, so every country needs web searching for each.</p>
-      <h3 id="agriculture-and-land-outside-lists-to-start-from">Outside lists to start from</h3>
-      <p>Found by search on 1 January 2027; none yet read in full.</p>
+      <p><strong>No study had asked about farmers, subsidies, livestock, fisheries or plant health</strong>, so every country was searched on the web for each.</p>
+      <h3 id="agriculture-and-land-outside-lists-used-as-leads">Outside lists used as leads</h3>
+      <p>Found by search on 1 January 2027; none read in full.</p>
       <ul>
       <li><strong>ePhyto</strong>: the IPPC publishes who is exchanging certificates. Its updates name Angola, Somalia and Ethiopia as live, and Liberia, Sierra Leone, Botswana, Malawi, Mauritius, Namibia and Zimbabwe as preparing (September 2026).</li>
       <li><strong>Land</strong>: World Bank working paper 11100 (April 2025), a survey of registries with 25 African answers. It finds five African countries with a digital registry of national scope.</li>

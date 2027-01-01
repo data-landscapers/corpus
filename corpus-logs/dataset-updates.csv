@@ -1,4 +1,5 @@
 dataset,date,record,action,details,sources,summary
+sector-systems,2027-01-01,ALL,import,"agriculture: 809 rows, 54 countries, collected and second-read under documentation/sector-systems-agriculture.md",,Agriculture and land added: 809 systems in 54 countries.
 sector-systems,2027-01-01,COM-019,modify,filled from pieces: funder,https://www.undp.org/fr/comoros/projets/projet-dappui-la-modernisation-du-fichier-electoral-de-lunion-des-comores,Fichier électoral biométrique: funder added.
 sector-systems,2027-01-01,ETH-050,modify,filled from pieces: service_level,https://www.unhcr.org/africa/news/news-releases/ethiopia-rolls-out-new-biometric-system-enhance-registration-refugees,"proGres, UNHCR Ethiopia: service level added."
 sector-systems,2027-01-01,UGA-044,modify,filled from pieces: service_level,http://documents.worldbank.org/curated/en/921761542144309171/pdf/132011-REVISED-PUBLIC-ID4D-Uganda-Diagnostic-12282018.pdf,Central Registration Information Management System (CRIMS): service level added.

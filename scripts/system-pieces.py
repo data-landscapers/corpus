@@ -36,7 +36,7 @@ import datasets_lib as dl  # noqa: E402
 import haiku_lib as hl  # noqa: E402
 
 sys.stdout.reconfigure(encoding="utf-8", errors="replace")
-PUBLISHED = ("health", "education", "identity")     # as in dataset-systems.py
+PUBLISHED = ("health", "education", "identity", "agriculture")     # as in dataset-systems.py
 SECTOR = "health"          # `--sector` changes it, and with it everything use() sets
 ALIASES = dl.ROOT / "lookups" / "system-aliases.csv"
 REGISTERS = dl.ROOT / "lookups" / "system-registers.csv"

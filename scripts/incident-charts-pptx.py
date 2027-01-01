@@ -351,12 +351,13 @@ FUNDERS = [
     ("Global Fund", r"Global Fund"),
     ("World Bank", r"World Bank"),
     ("Gates Foundation", r"Gates Foundation"),
+    ("African Development Bank", r"^African Development Bank"),
     ("Gavi", r"^Gavi"),
     ("European Union", r"European Union|^ECHO$"),
-    ("UN agencies", r"UNHCR|UN Refugee|Organi[sz]ation for Migration|^IOM$|UNICEF|UNFPA|UNDP|^WHO$|World Health Organization|United Nations|^UN "),
+    ("UN agencies", r"UNHCR|UN Refugee|Organi[sz]ation for Migration|^IOM$|UNICEF|UNFPA|UNDP|^WHO$|World Health Organization|United Nations|^UN |^FAO$|World Food Programme|^IFAD$|^IAEA$"),
     ("Other governments", r"Enabel|KOICA|Korea|Japan|JICA|GIZ|BMZ|Sida|Belgium|Netherlands|Canada|^UK |Swiss|AECID|"
                           r"Germany|German |Ireland|Norway|Denmark|Government of France|French Development|Portugal|Camões|Italian|Hungarian|"
-                          r"United Kingdom|Brussels|Switzerland|Government of Pakistan|Emirates|fran[cç]aise de d|Expertise France|TaiwanICDF|Exim Bank of India"),
+                          r"United Kingdom|Brussels|Switzerland|Government of Pakistan|Emirates|Sweden|Finland|Luxembourg|of China|Export-Import Bank|Spain|Jersey|T[uü]rki?y?e|fran[cç]aise de d|Expertise France|TaiwanICDF|Exim Bank of India"),
     ("Global Partnership for Education", r"Global Partnership for Education|^GPE"),
     ("The country’s own state", r"^Government of |Ministry|Department of Health|National Health Insurance|Social Health "
                                 r"Authority|^CNAS$|^PADS$|National Trust Fund"),
@@ -385,7 +386,8 @@ def dhis2(src, seen, fair, LEVEL):
     bars(s, 0.6, 2.5, 12.1, min(0.5, 4.0 / len(every)), [(t, [len(jobs[t]), len(pil[t] - jobs[t])]) for t in every], [RED, SHADES[1]], 3.6, 14)
 
 
-SECTORS = [("health", "Health", RED), ("education", "Education", BLUE), ("identity", "Identity", AMBER)]
+SECTORS = [("health", "Health", RED), ("education", "Education", BLUE), ("identity", "Identity", AMBER),
+           ("agriculture", "Agriculture and land", "5E7F3A")]
 
 
 def sectors():
@@ -400,15 +402,17 @@ def sectors():
             if r["status"] in ("In use", "Rolling out"): held[f, r["sector"]].add(r["country"])
     def n(f, k): return len(held[f, k])
     order = sorted(kinds, key=lambda f: (-sum(n(f, k) for k, _, _ in SECTORS), f))
-    both = [f for f in order if len(kinds[f]) == len(SECTORS)]
-    def ends(f): return max(SECTORS, key=lambda x: n(f, x[0])), min(SECTORS, key=lambda x: n(f, x[0]))
+    both = [f for f in order if len(kinds[f]) > 1]
+    def ends(f):                                                # among the sectors that record the function at all
+        k = [x for x in SECTORS if x[0] in kinds[f]]
+        return max(k, key=lambda x: n(f, x[0])), min(k, key=lambda x: n(f, x[0]))
     gap = max(both, key=lambda f: n(f, ends(f)[0][0]) - n(f, ends(f)[1][0]))
     (h, hl, _), (e, el, _) = ends(gap)
     frame(s, "What each sector has running",
           f"The widest difference is in {low(gap)}: in use or rolling out in {n(gap, h)} countries for {low(hl)} and {n(gap, e)} for {low(el)}.",
           f"Public systems recorded to {TODAY.day} {TODAY:%B %Y}. A gap means no source was found, not that there is no system. "
-          "No bar: not a type we record for that sector. Administration is running hospitals, or an EMIS. Registers are official lists: of sites, of qualifications, of births and deaths. "
-          "Service delivery is work of the sector’s own, such as laboratory tests, examinations or passports.", src)
+          "No bar: not a type we record for that sector. Administration is running hospitals, or an EMIS. Registers are official lists: of sites, of qualifications, of births and deaths, of land. "
+          "Service delivery is work of the sector’s own, such as laboratory tests, examinations, passports or advice to farmers.", src)
     legend(s, 0.6, 1.85, [(lbl, c) for _, lbl, c in SECTORS])
     head(s, 11.7, 1.9, "Countries", 1.1)
     y, x, rh = 2.3, 3.6, 4.2 / len(order)
@@ -424,7 +428,7 @@ def sectors():
     for key, _, _ in SECTORS:
         rows = [r for r in every if r["sector"] == key]
         N, by_country = len(rows), collections.Counter(r["country"] for r in rows)
-        {"health": health, "education": education, "identity": identity}[key](src)
+        {"health": health, "education": education, "identity": identity, "agriculture": agriculture}[key](src)
 
 
 def health(src):
@@ -530,6 +534,54 @@ def identity(src):
     systems(src, seen, 2, "identity")
 
 
+def agriculture(src):
+    seen = f"Public agriculture and land systems recorded to {TODAY.day} {TODAY:%B %Y}."
+    RUN = ("In use", "Rolling out")
+    def runs(k, t): return any(r["country"] == k and r["status"] in RUN and t in vals(r, "system_type") for r in rows)
+    GROUPS = [("Both a land register and a farmer register", "0F3D66"), ("A land register only", SKY),
+              ("A farmer register only", AMBER), ("Neither found running", "A8A79E")]
+    at = {k: 3 - 2 * runs(k, "Land registration") - runs(k, "Farmer registry") for k in by_country}
+    at = {k: v if v in (0, 3) else 1 if runs(k, "Land registration") else 2 for k, v in at.items()}
+    n = collections.Counter(at.values())
+    s = slide()
+    frame(s, "Where land and farmers are on a computer register",
+          f"{n[0] + n[1]} of {len(by_country)} countries have a land registration system in use or rolling out, {n[0] + n[2]} a farmer register, and {n[0]} both.",
+          f"{seen} A system counts even where it covers a few districts or one state. A farmer register outlasts one project and serves more than one programme. "
+          "A gap means no source was found, not that there is no system.", src)
+    africa(s, lambda k: GROUPS[at[k]][1] if k in at else None, 0.6, 1.85, 4.6)
+    y = 1.95
+    for i, (lbl, c) in enumerate(GROUPS):
+        names = ", ".join(sorted(NAME[k] for k in at if at[k] == i))
+        if not names: continue
+        swatch(s, 6.0, y + 0.05, c, 0.22)
+        text(s, 6.4, y, 5.6, 0.32, lbl, 15, bold=True)
+        text(s, 11.9, y, 0.8, 0.32, str(n[i]), 15, bold=True, align=RIGHT)
+        lines = -(-len(names) // 82)
+        text(s, 6.4, y + 0.32, 5.9, 0.2 * lines + 0.1, names, 12, color=INK2)
+        y += 0.62 + 0.2 * lines
+
+    # farmers on the registers: the largest register of each country, since two may hold the same people
+    s = slide()
+    best = {}
+    for r in rows:
+        if r["status"] in RUN and "Farmer registry" in vals(r, "system_type") and r["people_registered"]:
+            if r["country"] not in best or int(r["people_registered"]) > int(best[r["country"]]["people_registered"]): best[r["country"]] = r
+    top = sorted(best.values(), key=lambda r: -int(r["people_registered"]))[:15]
+    def size(v): return f"{v / 1e6:.1f} million" if v >= 1e6 else f"{v:,}"
+    frame(s, "How many farmers are registered",
+          f"{NAME[top[0]['country']]}’s register is the largest with a published figure: {size(int(top[0]['people_registered']))} farmers.",
+          f"{seen} The largest register in each country, in use or rolling out, and the year of its figure. {len(best)} countries have one; "
+          "the largest are shown. Registers differ in who counts as a farmer: some list households, some one crop.", src)
+    peak, rh = int(top[0]["people_registered"]), 4.5 / len(top)
+    for i, r in enumerate(top):
+        v, y = int(r["people_registered"]), 1.95 + i * rh
+        text(s, 0.6, y, 3.0, rh, f"{NAME[r['country']]}, {r['people_date'][:4]}", 14, align=RIGHT, anchor=MID)
+        w = 7.4 * v / peak
+        box(s, 3.75, y + rh * 0.14, max(w, 0.02), rh * 0.72, RED, line=PAPER)
+        text(s, 3.83 + w, y, 1.6, rh, size(v), 13, color=INK2, bold=True, anchor=MID)
+    systems(src, seen, 2, "agriculture")
+
+
 def systems(src, seen, fewest, sector):
     """The slides the sectors share; `fewest` is how many countries a product needs to be shown."""
     fair = "A gap means no source was found, not that there is no system."
@@ -592,8 +644,10 @@ def systems(src, seen, fewest, sector):
     top = sorted((p for p in where if len(where[p]) >= fewest), key=lambda p: (-len(where[p]), p.lower()))[:16]
     named = sum(bool(r["product"]) for r in live)
     frame(s, f"The {sector} software many countries share",
-          f"{top[0]} is in use or rolling out in {len(where[top[0]])} of {places} countries. "
-          f"The next most widespread, {top[1]}, is in {len(where[top[1]])}.",
+          (f"{top[0]} and {top[1]} are each in use or rolling out in {len(where[top[0]])} of {places} countries."
+           if len(where[top[0]]) == len(where[top[1]]) else
+           f"{top[0]} is in use or rolling out in {len(where[top[0]])} of {places} countries. "
+           f"The next most widespread, {top[1]}, is in {len(where[top[1]])}."),
           f"{seen} Products in {"four" if fewest == 4 else "two"} or more countries. A source names the product for {named} of the {len(live)} systems "
           "in use or rolling out; the rest are custom built or not known.", src)
     def lic(p): return 0 if free.get(p) == "Open source" else 1

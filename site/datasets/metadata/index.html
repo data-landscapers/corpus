@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Datasets — metadata — Data Landscapers</title>
-<meta name="description" content="What each column in the Data Landscapers datasets means: data centres, institution hosting, cyber incidents, internet shutdowns, the AfCFTA digital trade protocol, health, education and identity information systems, non-state finance, national budgets and the catalogue.">
+<meta name="description" content="What each column in the Data Landscapers datasets means: data centres, institution hosting, cyber incidents, internet shutdowns, the AfCFTA digital trade protocol, health, education, identity and agriculture information systems, non-state finance, national budgets and the catalogue.">
 <link rel="canonical" href="https://corpus.data-landscapers.io/datasets/metadata/">
 <link rel="stylesheet" href="../../assets/css/main.css?v=c7777c77">
 <link rel="stylesheet" href="../../assets/css/corpus.css?v=592d7d90">
@@ -1145,7 +1145,7 @@
       <tr>
       <td>sector</td>
       <td>Sector</td>
-      <td>health; education; identity</td>
+      <td>agriculture; health; education; identity</td>
       <td>Sector it serves.</td>
       </tr>
       <tr>
@@ -1230,7 +1230,7 @@
       <td>people_registered</td>
       <td>People registered</td>
       <td>People</td>
-      <td>People with a record in it. Collected for identity only; not yet for health or education.</td>
+      <td>People with a record in it. Collected for identity, and for farmers in agriculture; not yet for health or education.</td>
       </tr>
       <tr>
       <td>people_date</td>
@@ -1239,9 +1239,27 @@
       <td>Date of people_registered.</td>
       </tr>
       <tr>
+      <td>items_registered</td>
+      <td>Items registered</td>
+      <td>Items</td>
+      <td>Things with a record in it: titles, parcels, animals, vessels. Collected for agriculture only.</td>
+      </tr>
+      <tr>
+      <td>items_unit</td>
+      <td>Item counted</td>
+      <td>Land titles or rights; Land parcels; Animals; Herds or holdings; Vessels; Licences or certificates</td>
+      <td>What items_registered counts.</td>
+      </tr>
+      <tr>
+      <td>items_date</td>
+      <td>Items as of</td>
+      <td>YYYY-MM-DD, YYYY-MM or YYYY</td>
+      <td>Date of items_registered.</td>
+      </tr>
+      <tr>
       <td>service_level</td>
       <td>Service level</td>
-      <td>Education: Pre-primary; Primary; Secondary; Technical and vocational; Higher. Health: Community; Clinic; Hospital. Identity: Local office; Health facility; National office; Abroad</td>
+      <td>Agriculture: Farm or community; Local office; National office; Border or port; Market or warehouse. Education: Pre-primary; Primary; Secondary; Technical and vocational; Higher. Health: Community; Clinic; Hospital. Identity: Local office; Health facility; National office; Abroad</td>
       <td>Levels of the service it covers.</td>
       </tr>
       <tr>
@@ -1253,14 +1271,14 @@
       <tr>
       <td>data_held</td>
       <td>Data held</td>
-      <td>Education: Administration; Attendance; Learning outcomes; Pupil movement. Health: Service counts; Case reports; Clinical records; Stock; Staff; Facilities; Insurance members; Payments; Licences. Identity: Personal details; Biometrics; Vital events; Documents issued; Crossings; Identity checks; Vehicles</td>
+      <td>Agriculture: Land rights; Parcels; Farmers; Animals; Vessels; Crops and production; Inputs; Prices; Disease and pest reports; Certificates and licences; Payments. Education: Administration; Attendance; Learning outcomes; Pupil movement. Health: Service counts; Case reports; Clinical records; Stock; Staff; Facilities; Insurance members; Payments; Licences. Identity: Personal details; Biometrics; Vital events; Documents issued; Crossings; Identity checks; Vehicles</td>
       <td>Kinds of data kept in it.</td>
       </tr>
       <tr>
       <td>record_level</td>
       <td>Record level</td>
-      <td>Site totals; Named individuals</td>
-      <td>Whether it holds totals for each site, such as a school or clinic, or a record for each person.</td>
+      <td>Site totals; Named individuals; Individual items</td>
+      <td>Whether it holds totals for each site, such as a school or clinic, a record for each person, or a record for each thing, such as a parcel, an animal or a vessel.</td>
       </tr>
       <tr>
       <td>record_reach</td>

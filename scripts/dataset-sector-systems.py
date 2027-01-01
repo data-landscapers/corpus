@@ -25,18 +25,18 @@ d = c.d
 
 NAME = "sector-systems"
 TITLE = "Sector systems"
-ABOUT = ("The information systems that run public health, education and identity in 54 African countries: what each does, where it is "
+ABOUT = ("The information systems that run public health, education, identity, and agriculture and land in 54 African countries: what each does, where it is "
          "in use, and who runs, supplies and pays for it. Searchable and downloadable.")
 # sector -> (label, the day its first edition was published). The log names no row of a
 # first edition, so a row it never names is new on that day.
 SECTORS = {"health": ("Health", "2026-12-31"), "education": ("Education", "2026-12-31"),
-           "identity": ("Identity", "2027-01-01")}
+           "identity": ("Identity", "2027-01-01"), "agriculture": ("Agriculture and land", "2027-01-01")}
 COLS = ("country", "sector", "last_updated", "update_reason", "system_name", "system_type", "status", "product",
         "manager", "funder", "confidence")   # one more column puts the page over lint-page-weight.py's ceiling
 FILTERS = ("sector", "country", "status", "function", "system_type", "service_level", "update_frequency", "data_held",
            "product", "licence_type", "confidence")
 DETAIL = ("revision_details", "description", "other_names", "function", "latest_evidence", "start_year", "end_year", "replaced_by",
-          "scale", "sites_connected", "sites_date", "people_registered", "people_date", "service_level", "update_frequency", "data_held", "record_level", "record_reach",
+          "scale", "sites_connected", "sites_date", "people_registered", "people_date", "items_registered", "items_unit", "items_date", "service_level", "update_frequency", "data_held", "record_level", "record_reach",
           "developer", "developer_country", "licence_type", "software_basis", "hosting_type", "hosting_country", "owner",
           "supplier", "supplier_country", "implementer", "comments", "source_urls", "last_checked", "system_id")
 MULTI = ("system_type,function,service_level,data_held,other_names,product,developer,licence_type,owner,manager,supplier,supplier_country,"
@@ -112,7 +112,7 @@ def template() -> str:
         ("Africa &mdash; cyber incidents", "Africa &mdash; sector systems"),
         ("{records} incidents &nbsp;·&nbsp; {countries} countries &nbsp;·&nbsp; 2026",
          "{records} systems &nbsp;·&nbsp; {countries} countries &nbsp;·&nbsp; "
-         + " and ".join(label.lower() for label, *_ in SECTORS.values())),
+         + ", ".join(label.lower() for label, *_ in SECTORS.values())),
         ("No incident matches", "No system matches"),
         ('data-sort="date:desc"', 'data-sort="last_updated:desc"'),
         ("../metadata/#cyber-incidents", f"../metadata/#{NAME}"),
@@ -139,7 +139,7 @@ def main() -> None:
         raise SystemExit(bool(stop))
     meta = d.with_updates(d.dl.metadata(NAME), lambda m: m["column"], UPDATE_META)
     c.publish(NAME, TITLE, "system_name", "System", COLS, FILTERS, DETAIL, template(),
-              ("Digital health", "Health information systems", "Education management information systems", "School census", "Digital ID", "Civil registration"),
+              ("Digital health", "Health information systems", "Education management information systems", "School census", "Digital ID", "Civil registration", "Land registries", "Farmer registries"),
               id_col="system_id", chart="", labels={"sector": {s: v[0] for s, v in SECTORS.items()}},
               body=download(rows, meta), meta=meta)
     forward()

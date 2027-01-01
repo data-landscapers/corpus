@@ -318,7 +318,7 @@ SECTIONS = (
         ("Hosting", "datasets/institution-hosting/", "Where state websites and email sit."),
         ("Cyber incidents", "datasets/cyber-incidents/", "Who was hit, and what officials did."),
         ("Shutdowns & Outages", "datasets/internet-shutdowns/", "Where, when and who ordered them."),
-        ("Sector systems", "datasets/sector-systems/", "The software that runs health, education and ID."),
+        ("Sector systems", "datasets/sector-systems/", "The software that runs health, education, ID and farming."),
         ("Digital trade protocol", "datasets/digital-trade-protocol/", "Who is close to ratifying."),
         ("Data dictionary", "datasets/metadata/", "What every column means."),
     )),

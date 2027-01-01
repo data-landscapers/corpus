@@ -3,12 +3,12 @@ type: design-note
 reader: cc
 title: sector-systems.md — the sector management information systems dataset
 last_reviewed: 2027-01-01
-status: health, education and identity published in one table since 1 January 2027, at /datasets/sector-systems/
+status: health, education, identity and agriculture published in one table since 1 January 2027, at /datasets/sector-systems/
 ---
 
 # Sector systems
 
-**Question it answers:** which management information systems run public sectors in Africa, where is each in use, and who owns, supplies, runs and pays for them? Health, education and identity; other sectors follow in the same structure.
+**Question it answers:** which management information systems run public sectors in Africa, where is each in use, and who owns, supplies, runs and pays for them? Health, education, identity, and agriculture and land; other sectors follow in the same structure.
 
 **One sector at a time, published only when all 54 countries are collected** *(Bill, 2026-12-31, R204)*.<!-- internal --> The next sector is built in `outputs/datasets/sector-systems-{sector}/`, with a copy of the metadata, and joins when its 54 are complete (*One table*, below).<!-- /internal -->
 

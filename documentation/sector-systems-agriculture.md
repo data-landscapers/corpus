@@ -3,7 +3,7 @@ type: design-note
 reader: cc
 title: sector-systems-agriculture.md — the system types for agriculture and land
 last_reviewed: 2027-01-01
-status: design — types proposed 1 January 2027; nothing collected
+status: 809 rows in all 54 countries, in the one published table since 1 January 2027
 ---
 
 # Sector systems: agriculture and land types
@@ -12,7 +12,7 @@ Extends `sector-systems.md`, whose rules on rows, status, owner, pieces and coll
 
 **What belongs**: a public system whose main job is to record land and the rights to it, or to support, count, trace or regulate farming, livestock and fishing.
 
-**One sector, not two.** One ministry often holds both, and farmer registers increasingly carry plots. `system_type` keeps them apart, and the charts page can show the land types and the farming types as two groups.
+**One sector, not two.** One ministry often holds both, and farmer registers increasingly carry plots. `system_type` keeps them apart.
 
 ## The types
 
@@ -74,7 +74,19 @@ No column belongs to one sector, so these are values added and one shared set.
 - **`people_registered`**: farmers, for farmer registries. Never a count of parcels.
 - **One shared set added: `items_registered`, `items_unit`, `items_date`.** How many titles, parcels, animals or vessels a system holds is the fact readers will want, and no present column can say it. It suits vehicles and school or clinic registers later, so it belongs to no one sector.<!-- internal --> The page shows it in the row's detail, so page weight is little affected.<!-- /internal -->
 
-## What is already held
+## What was found
+
+Collected and read a second time on 1 January 2027: 809 systems, 533 in use or rolling out. In use or rolling out: land registration in 40 countries, fisheries in 38, prices and markets in 34, a cadastre in 32, a farmer register in 28, irrigation in 7. Nigeria has 64 rows, most of them one state's land system. Supplier is named for 106 of the 533, funder for 146, and the World Bank is the funder named most.
+
+**A farm project hides its system.** The funder's papers name the project, and the system under it often has no name of its own. Where a source named a project as the payer, we looked up who finances the project.
+
+**Least found**: farm credit and insurance, produce traceability and irrigation. Each may be run by a bank, an exporter or a scheme that publishes little.
+
+Second readers most often removed a manager inferred from a launch, a training or a partner's support, a publication date given as latest evidence, and high confidence resting on one source. They also lowered systems from in use to planned where a source showed only a launch.<!-- internal --> A training workshop in ARIS, EMA-i or GeNS is not use of it: several rows fell on that.
+
+`prep/sector-systems-agriculture/` holds the briefs, each country's evidence and both readers' verdicts. Windows treats `missed.md` and `MISSED.md` as one file: one overwrote the other.<!-- /internal -->
+
+## What was held before collecting
 
 Counted on 1 January 2027 by words in the title and summary of the records we hold, kept only where the text also suggests a system. The word lists are rough, so these show where evidence is, not how many systems exist.
 
@@ -98,27 +110,16 @@ Counted on 1 January 2027 by words in the title and summary of the records we ho
 
 862 records in all. **Land is two thirds of it.** Two maturity studies on land<!-- internal --> (`landregister`, `landadmin`)<!-- /internal --> also hold 335 system names across all 54 countries, with repeats, and some are mining or permit systems. The study of satellite data in farming<!-- internal --> (`agrisatellite`)<!-- /internal --> holds 362 names, mostly satellites and research products that fail the test above.
 
-**No study has asked about farmers, subsidies, livestock, fisheries or plant health**, so every country needs web searching for each.
+**No study had asked about farmers, subsidies, livestock, fisheries or plant health**, so every country was searched on the web for each.
 
 <!-- internal -->
-**The nightly reader needs its own feed.** Only 142 of the 862 carry `dpi.mis`; land is filed under `dpi.registry`. `system-pieces.py --sector agriculture` should take any record whose title or summary is about the sector, whatever its class, with a word list stricter than identity's on "land" and "food".
+**The nightly reader has its own feed.** Only 142 of the 862 carry `dpi.mis`; land is filed under `dpi.registry`. `system-pieces.py --sector agriculture` takes any record whose title or summary is about the sector, whatever its class.
 <!-- /internal -->
 
-## Outside lists to start from
+## Outside lists used as leads
 
-Found by search on 1 January 2027; none yet read in full.
+Found by search on 1 January 2027; none read in full.
 
 - **ePhyto**: the IPPC publishes who is exchanging certificates. Its updates name Angola, Somalia and Ethiopia as live, and Liberia, Sierra Leone, Botswana, Malawi, Mauritius, Namibia and Zimbabwe as preparing (September 2026).
 - **Land**: World Bank working paper 11100 (April 2025), a survey of registries with 25 African answers. It finds five African countries with a digital registry of national scope.
 - **Farming**: FAO and ITU, *Status of digital agriculture in 47 sub-Saharan African countries* (2022); FAO on farmer registries in North Africa (2025).
-
-<!-- internal -->
-## Order of work
-
-1. Add the types to `lookups/system-types.csv`, and a copy of the metadata with the new values to `outputs/datasets/sector-systems-agriculture/`.
-2. Add the sector to `system-pieces.py` with its brief; read the held records with Haiku.
-3. Write the collector's brief from identity's, naming the errors its second readers found most: an owner or manager inferred from a launch or law, a contract year given as a start year, a publication date given as latest evidence.
-4. **Collect four countries first**: Kenya, Nigeria, Senegal and Lesotho. They test a full set, state systems, a French civil law land register and a small country. Settle the types on what they show.
-5. Collect the other 50, each with a second read, every agent in its own folder.
-6. Join, by `sector-systems.md` → *One table*. Then open the offers.
-<!-- /internal -->
