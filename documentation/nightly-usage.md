@@ -27,6 +27,17 @@ opened: 2026-12-11
 
 **By the week, with Exa** *(R216, 2026-12-31)*: `python scripts/weekly-spend.py` prints points, Exa calls and records admitted by process, and the cycle's close adds each finished week to `corpus-manage/weekly-spend.csv`. From 7 to 27 December Exa cost about $70 a week at list: country-deep $18, the maturity rebuild $17, regional $15, financiers $11. An admitted record cost 5 cents by country-deep, 13 by regional and 22 by financiers, so fifteen quiet funders moved to a weekly brief. Until 2026-12-31 `night-spend.py` had no price for the 5.6 models and left their work out without saying so; it now names any model it cannot price.
 
+## The holiday offer: 21 December to 3 January
+
+**`usage.csv` reads about half its true weight on these nights** *(Bill, 2027-01-01)*. Anthropic [counts usage at half](https://support.claude.com/en/articles/19096155-holiday-2026-usage-promotion) against the plan from 21 December, 11:00 Pacific, to 3 January, 16:00 Pacific, which is midnight UTC on the 4th, mid-poll.
+
+| Nights | Logged points | List-price dollars | Dollars a point |
+|---|---|---|---|
+| 12–20 December | 11.0 | $216 | $19.6 |
+| 21–31 December | 5.7 | $207 | $36.2 |
+
+**The work barely fell.** At the usual weight the later nights cost about 10.6 points, on target and with nothing to spare. `night-spend.py` and `weekly-spend.csv` price from dollars, so their points need no correction. **Never recalibrate `POINT_USD` on these nights.** The first whole week at the usual weight opens on 7 January.
+
 ## The levers
 
 **Tune by model choice and efficiency, never by skipping work; stage 4 stays on Opus** *(Bill, 2026-12-05 and 2026-12-07)*. So the rebuild study and stage 4's model are not levers.
