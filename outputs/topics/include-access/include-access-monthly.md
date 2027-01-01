@@ -1,13 +1,13 @@
 ---
-title: Access to services — News, November – December 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Access to services — News, December 2026 – January 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 subject: include.access
-places: DZA; AGO; BEN; BFA; CPV; CAF; TCD; COM; CIV; DJI; COD; EGY; SWZ; ETH; GAB; GMB; GHA; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NGA; RWA; SYC; SLE; ZAF; SSD; TZA; TUN; UGA; ZMB; ZWE
-record: fe7de56fb761
+places: DZA; AGO; BEN; BFA; TCD; COM; CIV; DJI; COD; EGY; SWZ; ETH; GMB; GHA; KEN; LBR; MDG; MWI; MLI; MRT; MUS; MOZ; NGA; RWA; SLE; ZAF; SSD; UGA; ZWE
+record: 40c539e8d2dd
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#algeria">Algeria</a>
@@ -17,10 +17,6 @@ record: fe7de56fb761
 <a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#cape-verde">Cape Verde</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#central-african-republic">Central African Republic</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -38,8 +34,6 @@ record: fe7de56fb761
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#gabon">Gabon</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gambia">Gambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
@@ -47,8 +41,6 @@ record: fe7de56fb761
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#liberia">Liberia</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#libya">Libya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -60,15 +52,11 @@ record: fe7de56fb761
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritius">Mauritius</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#morocco">Morocco</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mozambique">Mozambique</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#rwanda">Rwanda</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#seychelles">Seychelles</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sierra-leone">Sierra Leone</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -76,13 +64,7 @@ record: fe7de56fb761
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-sudan">South Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#tanzania">Tanzania</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#tunisia">Tunisia</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#uganda">Uganda</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#zambia">Zambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zimbabwe">Zimbabwe</a>
 </nav>
@@ -104,20 +86,6 @@ Algeria's operator Djezzy and the entrepreneurship agency NESDA signed a framewo
 </div>
 
 ## Angola
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Public computer rooms and free internet points</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Governo prevê aumentar para 391 os pontos de acesso gratuito à Internet até 2027](https://pti.ao/governo-preve-aumentar-para-391-os-pontos-de-acesso-gratuito-a-internet-ate-2027/)** — Portal de T.I., 25 November 2026
-
-Angola's 2027 budget proposal would raise its Angola Online free internet points from 182 to 391, Portal de T.I. reported on 25 November 2026. The points sit under a Kz 45.7 billion line for the National Broadband Network project.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -167,22 +135,6 @@ MTN Mobile Money Bénin held its first customer dialogue in Cotonou on 10 Decemb
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Lafiako health complaints platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burkina/Santé : 'Lafiako', une plateforme numérique pour traiter les plaintes dans le système de santé](https://lefaso.net/spip.php?article150463)** — leFaso.net, 2 November 2026
-
-Burkina Faso's Ministry of Health has launched Lafiako, a digital platform for complaints, information requests and suggestions, leFaso.net reported on 2 November 2026. It covers public and private health facilities. Each request is logged and passed to the responsible body, with a target of an answer within ten days. The platform works alongside 108 reception services, the toll-free line 3535 and a WhatsApp number.
-
-</div>
-
-</div>
-
-
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Complaints received by the consumer league</p>
 
 <div class="bulletin-item" markdown="1">
@@ -190,46 +142,6 @@ Burkina Faso's Ministry of Health has launched Lafiako, a digital platform for c
 **[Protection des consommateurs : Plus de 700 plaintes enregistrées en 2026 auprès de la Ligue des consommateurs du Burkina](https://lefaso.net/Protection-des-consommateurs-Plus-de-700-plaintes-enregistrees-en-2026-aupres)** — leFaso.net, 21 December 2026
 
 Burkina Faso's consumer league logged more than 700 complaints in 2026, most of them about mobile telephony. Orange users reported failed transactions, poor networks and unwanted subscriptions. The league wrote to two operators on 17 December demanding stronger security and compensation.
-
-</div>
-
-</div>
-
-## Cape Verde
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Labour inspectorate portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nova plataforma digital da IGT permite apresentar queixas laborais e solicitar serviços on-line – ministra](https://www.inforpress.cv/en/nova-plataforma-digital-da-igt-permite-apresentar-queixas-laborais-e-solicitar-servicos-on-line-ministra)** — Inforpress, 3 November 2026
-
-Cabo Verde launched an online portal for its labour inspectorate on 3 November 2026. Workers and employers can file complaints, request interventions and submit declarations on it. The minister said the portal includes AI features and accessibility tools.
-
-</div>
-
-</div>
-
-## Central African Republic
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Refugee registration and feedback systems</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mise à jour opérationnelle, juillet - septembre 2026](https://reliefweb.int/attachments/d84bd20e-ae66-5d3f-859f-27fd708d527d/2026_HCR_RCA_Mise_a_jour_operationnelle_septembre_FINAL.pdf)** — HCR RCA, 1 November 2026
-
-UNHCR counted 62,634 refugees and asylum seekers in the Central African Republic at 30 September 2026, most of them Sudanese. It reported that 3,602 Chadian refugees were registered biometrically at Betoko between July and September.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sudan Situation: UNHCR Monthly External Update #124 - October 2026](https://data.unhcr.org/en/documents/download/125047)** — UNHCR, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
-
-UNHCR's October 2026 update says Sudan began issuing refugee identity cards in White Nile, where nearly 2,900 refugees received foreigner numbers. It also reports biometric registration in Chad and Fayda digital ID issuance at Ethiopia's Ura refugee site.
 
 </div>
 
@@ -285,57 +197,6 @@ Comoros's Interior Ministry denied on 1 December 2026 that its handling of migra
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Subsidised smartphone access programme (PASS)</p>
-
-
-<div class="bulletin-item" markdown="1">
-
-**[Ivoire Tech Forum 2026 : l’ANSUT lance un programme pour faciliter l’accès aux smartphones](https://www.linfodrome.com/economie/127653-ivoire-tech-forum-2026-l-ansut-lance-un-programme-pour-faciliter-l-acces-aux-smartphones)** — Linfodrome, 15 November 2026
-
-The national universal service agency ANSUT launched Côte d'Ivoire's subsidised smartphone access programme (PASS) on 12 November 2026, at Ivoire Tech Forum. Its director-general said the aim is to raise smartphone penetration from about 40% to 80% by 2030. No subsidy terms, prices or beneficiary numbers were given.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digitisation of the national public-service quality barometer</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[RESULTS ACCELERATION PROGRAM FOR INCLUSIVE DIGITALIZATION IN CÔTE D'IVOIRE - PHASE 1: recrutement d'un cabinet pour la digitalisation du Baromètre national de la qualité du service public](https://projects.banquemondiale.org/fr/projects-operations/procurement-detail/OP00480535)** — World Bank / Ministère de la Transition numérique et de l'Innovation technologique (Côte d'Ivoire), 10 November 2026
-
-Côte d'Ivoire's digital ministry seeks a firm to digitise its National Public Service Quality Barometer, in a call closing 17 November 2026. The work falls under the World Bank-financed PADCI project. The barometer's 2024–2025 survey was run largely by hand. PADCI targets 12 public dashboards and 80% user satisfaction by 2030.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Smartphone affordability memorandum with the GSMA</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[MWC Doha 26: Côte d’Ivoire and GSMA sign MoU to improve smartphone affordability](https://techreviewafrica.com/news/8242/x)** — Tech Review Africa, 10 November 2026
-
-Côte d'Ivoire and the GSMA signed a memorandum of understanding on smartphone affordability at MWC Doha 2026, Tech Review Africa reported on 10 November 2026. The universal-service agency ANSUT will lead implementation under the GSMA Handset Affordability Coalition. The report gives no targets, prices or funding, and no signing date.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire : un programme pour rendre les smartphones accessibles à 25 USD](https://www.agenceecofin.com/actualites-numerique/1211-143364-cote-d-ivoire-un-programme-pour-rendre-les-smartphones-accessibles-a-25-usd)** — Agence Ecofin, 12 November 2026
-
-Côte d'Ivoire and the GSMA signed a memorandum of understanding on smartphone affordability on 10 November 2026 at the Mobile World Congress in Doha. The national programme aims at devices costing about 15,000 FCFA. It also aims at smartphone penetration of 80% by end-2027, against no more than 40% now. Subsidy terms and timetable are not yet set.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Home identity-card enrolment for people aged 60 and over</p>
 
 <div class="bulletin-item" markdown="1">
@@ -382,20 +243,6 @@ The World Bank's Global Findex 2025 found that 39.2% of adults in the Democratic
 </div>
 
 ## Egypt
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Executive regulations of the foreigners asylum law</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Egypt’s new asylum law: will refugees be left in legal limbo?](https://www.developmentaid.org/news-stream/post/214638/egypt-new-asylum-law)** — DevelopmentAid, 11 November 2026
-
-Egypt's 2024 asylum law, phased in from August 2026, moves refugee registration and status decisions from UNHCR to a government committee. In a DevelopmentAid report, a legal researcher said the committee had not started work nearly two months after the June 2026 regulations. Critics point to broad grounds for exclusion and unclear treatment of people UNHCR has already recognised.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -462,20 +309,6 @@ The US Embassy and Eswatini's ICT ministry renewed their American Corners agreem
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Mobile connections and internet penetration</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digital 2027: Ethiopia](https://datareportal.com/reports/digital-2027-ethiopia)** — DataReportal (Simon Kemp), 5 November 2026
-
-DataReportal published its Digital 2027 report for Ethiopia on 5 November 2026. It counts 31.1 million internet users at the end of 2026, a penetration of 22.3 per cent. It also counts 105 million mobile connections, equal to 75.3 per cent of the population, and 10.2 million social media identities.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Ethiopost memorandum with the Gamo Development Association</p>
 
 <div class="bulletin-item" markdown="1">
@@ -483,22 +316,6 @@ DataReportal published its Digital 2027 report for Ethiopia on 5 November 2026. 
 **[Ethiopost signs preliminary agreement with Gamo Development Association to expand postal and digital services](https://techreviewafrica.com/news/8588/x)** — Tech Review Africa, 1 December 2026
 
 Ethiopost signed a preliminary memorandum of understanding with the Gamo Development Association, reported on 1 December 2026. It covers virtual post-office boxes, e-commerce linkages and digital addresses tied to phone numbers.
-
-</div>
-
-</div>
-
-## Gabon
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Registre social unifie du Gabon</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Aides sociales : le Registre social unique attendu au plus tard en avril 2028](https://www.gabonreview.com/aides-sociales-le-registre-social-unique-attendu-au-plus-tard-en-avril-2028/)** — GabonReview, 22 November 2026
-
-Gabon's social affairs minister met World Bank representatives in Libreville on 19 November 2026 to review the single social registry. Its national coordinator said the IT developer should be recruited by February 2027 and the registry in service by April 2028. The registry aims to digitise about 90% of non-contributory social protection services.
 
 </div>
 
@@ -521,48 +338,6 @@ An international seminar in The Gambia in December 2026 is working on the spelli
 </div>
 
 ## Ghana
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Second National Financial Inclusion and Development Strategy 2027-2031</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Financial inclusion expands, but economic well-being remains low at 22%](https://www.citinewsroom.com/2026/11/financial-inclusion-expands-but-economic-well-being-remains-low-at-22/)** — Citi Newsroom, 6 November 2026
-
-Ghana's Ministry of Finance inaugurated a National Technical Working Committee on 5 November 2026. It will draft the second National Financial Inclusion and Development Strategy for 2027 to 2031. Launch is targeted for the first half of 2027, and a Financial Inclusion Council is proposed. The deputy minister cited account ownership above 80% (Global Findex 2025). He also cited 22% of adults financially healthy (FinScope 2021).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Adult account ownership</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Eight in 10 Ghanaian adults have an account, but only 22% are financially healthy](https://3news.com/economy/ghana-financial-health-inclusion-strategy)** — 3News, 7 November 2026
-
-Ghana's Ministry of Finance opened work on a 2027–2031 financial inclusion strategy on 5 November 2026, 3News reported. Deputy Finance Minister Thomas Nyarko Ampem cited 81% account ownership in 2024, from the Global Findex. The 2021 FinScope survey found 22% of adults financially healthy. The ministry expects to launch the strategy in the first half of 2027.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">TAHMO flood early-warning alerts, Kumasi</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[More than 7,600 Kumasi residents receive flood alerts under TAHMO project | Ghana News Agency](https://gna.org.gh/2026/11/more-than-7600-kumasi-residents-receive-flood-alerts-under-tahmo-project/)** — Ghana News Agency, 23 November 2026
-
-A flood early-warning project led by the Trans-African Hydro-Meteorological Observatory (TAHMO) has enrolled over 7,600 Kumasi residents. Farmerline Ghana sends the alerts by voice message, WhatsApp and interactive voice response. About 5,893 people received messages in 2026, the Ghana News Agency reported on 23 November 2026.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -607,34 +382,6 @@ The one-time access code required for Ghana's Free Primary Healthcare is keeping
 </div>
 
 ## Kenya
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AbiliSpace</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Group raises alarm over digital exclusion in pastoralist counties](https://www.standardmedia.co.ke/national/article/2001561441/group-raises-alarm-over-digital-exclusion-in-pastoralist-counties)** — The Standard, 3 November 2026
-
-The Grassroots Disability Agenda launched a survey report in Nairobi on digital exclusion of persons with disabilities in Garissa, Kajiado and Marsabit counties. It cites device and data costs, inaccessible services, limited skills, online safety risks and weak policy implementation. The report sets out ten policy actions for government, regulators and technology providers.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Fuliza overdraft disbursement</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Safaricom makes more from M-PESA overdrafts as borrower numbers surge](https://techcabal.com/2026/11/05/safaricom-fuliza-m-pesa-revenue-rise/)** — TechCabal, 5 November 2026
-
-Safaricom said Fuliza, its M-PESA overdraft service, earned KES 4.9 billion in the six months to September 2026, up 86%. Borrowers reached 17.2 million, while the average advance fell 24.6% to KES 192. Fuliza supplied about 71% of revenue from Safaricom's six lending products.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -694,36 +441,6 @@ Liberia's Independent Information Commission surveyed 403 people in Bomi County.
 
 </div>
 
-## Libya
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Security registration card for Sudanese refugees, Alkufra</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sudan Situation: UNHCR Monthly External Update #124 - October 2026](https://data.unhcr.org/en/documents/download/125047)** — UNHCR, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
-
-UNHCR's October 2026 update says Sudan began issuing refugee identity cards in White Nile, where nearly 2,900 refugees received foreigner numbers. It also reports biometric registration in Chad and Fayda digital ID issuance at Ethiopia's Ura refugee site.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital accessibility policy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[إمكانية الوصول الرقمي لذوي الإعاقة محور ندوة علمية في بنغازي](https://www.lananews.com/ar/?p=516638)** — صحيفة الأنباء الليبية, 28 November 2026
-
-A seminar in Benghazi on 28 November 2026 discussed digital access for people with disabilities. The National Centre for Disability Research organised it with the Arab University of Science and Technology. An official of Libya's General Information Authority said the national digital accessibility policy was issued around the end of 2024. It is being updated. Recommendations included applying the international web accessibility guidelines.
-
-</div>
-
-</div>
-
 ## Madagascar
 
 <div class="monthly-story" markdown="1">
@@ -744,20 +461,6 @@ Ambohitrimanjaka has opened the first digital library among the communes of Ambo
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Parametric insurance pilot for refugees</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Insuring the Excluded: Lessons from Malawi’s Parametric Insurance Pilot for Refugees](https://www.refugeesinternational.org/reports-briefs/insuring-the-excluded-lessons-from-malawis-parametric-insurance-pilot-for-refugees/)** — Refugees International, 1 November 2026
-
-Refugees International reviews a UNHCR pilot of parametric drought insurance for refugees in Malawi. The African Risk Capacity policy paid out after the 2023/24 El Niño drought, mainly in Dzaleka camp. About 2,160 households got around US$100 each. SIM registration rules keep many refugees off mobile money.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">MBC Plus app</p>
 
 <div class="bulletin-item" markdown="1">
@@ -771,20 +474,6 @@ The Malawi Broadcasting Corporation launched the MBC Plus mobile app in Blantyre
 </div>
 
 ## Mali
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Mobile data basket cost as a share of income</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mali : 98,3 millions $ pour connecter une population freinée par le coût d’Internet](https://www.agenceecofin.com/actualites-numerique/3011-143900-mali-98-3-millions-pour-connecter-une-population-freinee-par-le-cout-d-internet)** — Agence Ecofin, 30 November 2026
-
-The board of Mali's universal access fund agency, AGEFAU, adopted a 2027 budget of FCFA 58.75 billion on 26 November 2026. Agence Ecofin converts this to about US$98.33 million. The programme extends network coverage to 162 localities and opens 48 universal access centres in secondary schools. It also trains 1,000 job seekers. ITU data show a 5 GB mobile data basket cost 9.38% of monthly GNI per capita in 2025. AGEFAU's 2026 budget was cut by 32%.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -832,17 +521,15 @@ Mauritius's KOREK! government app will work without mobile data or phone credit 
 
 </div>
 
-## Morocco
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Foreign residents and refugees in the registers</p>
+<p class="monthly-story__name">Citizen support and reporting channels</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Réfugiés au Maroc : Analyse des derniers chiffres du HCR Maroc](https://enass.ma/refugies-au-maroc-analyse-des-derniers-chiffres-du-hcr-maroc/)** — ENASS, 25 November 2026
+**[«Citizen Support Unit» : Vers une obligation de résultats dans le traitement des doléances](https://lexpress.mu/s/vers-une-obligation-de-resultats-dans-le-traitement-des-doleances-566356)** — L'Express (Maurice), 31 December 2026
 
-UNHCR had 21,580 people registered in Morocco at 30 September 2026, down from 22,370 in December 2025, ENASS reported. The agency said the total had risen again to 21,934 by 23 November.
+Mauritius's Citizen Support Unit plans to add AI, data analytics and geolocation to its complaints portal in 2027. It also plans monthly reviews of how public bodies handle grievances.
 
 </div>
 
@@ -853,14 +540,6 @@ UNHCR had 21,580 people registered in Morocco at 30 September 2026, down from 22
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Regulator and FSDMoc digital and financial inclusion memorandum</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[INCM e FSDMoç reforçam parceria para impulsionar inclusão digital e financeira](https://www.incm.gov.mz/2026/11/30/incm-e-fsdmoc-reforcam-parceria-para-inclusao-digital/)** — INCM (Mozambique), 30 November 2026
-
-Mozambique's communications regulator INCM and the FSDMoç foundation signed a three-year memorandum of understanding in Maputo on 30 November 2026. It covers digital and financial inclusion, consumer protection and universal access. It is linked to the universal access service fund. It continues cooperation first formalised in November 2019.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -941,41 +620,19 @@ Movitel in Mozambique switched off automatic package renewal for affected custom
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Identity enrolment of refugees and displaced people</p>
+<p class="monthly-story__name">Accessibility of public digital platforms</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[10 states get mobile centres to tackle documentation crisis among 3.7m displaced Nigerians](https://www.vanguardngr.com/2026/11/10-states-get-mobile-centres-to-tackle-documentation-crisis-among-3-7m-displaced-nigerians/)** — Vanguard, 11 November 2026
+**[CITAD on website accessibility](https://www.thisdaylive.com/2026/12/10/citad-urges-govs-to-make-websites-accessible-to-persons-with-disabilities/)** — THISDAY, 10 December 2026
 
-Nigeria's Humanitarian Affairs ministry, UNHCR and Germany handed mobile one-stop-shop vehicles to 10 states (reported 11 November 2026). The vehicles bring NIN enrolment, birth registration, BVN and SIM registration to displaced people. Nigeria has 3.7 million of them.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Doro Launches Mobile One-Stop Shop, Hands Over 10 Vehicles To States, Appreciates Germany's Support For Vulnerable Nigerians - Federal Ministry of Information and National Orientation](https://fmino.gov.ng/doro-launches-mobile-one-stop-shop-hands-over-10-vehicles-to-states-appreciates-germanys-support-for-vulnerable-nigerians/)** — Federal Ministry of Information and National Orientation, 11 November 2026
-
-Nigeria's humanitarian affairs minister, Bernard Doro, handed ten Mobile One-Stop Shop vehicles to state governments in Abuja on 11 November 2026. The units, provided through UNHCR with German funding, offer NIN enrolment, birth, SIM and BVN registration, and bank accounts. Bernard Doro said the scheme should later reach all 36 states and the Federal Capital Territory.
+The Centre for Information Technology and Development assessed 151 Nigerian government and public-institution websites for access by people with disabilities. It found nearly 90% were not adequately accessible, with an average score of 57.3%.
 
 </div>
 
 </div>
 
 ## Rwanda
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Registered refugee and asylum-seeker population</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Rwanda - Population Dashboard: Overview of Refugees and Asylum-seekers](https://reliefweb.int/attachments/a43851dc-4907-5b3c-8a0f-c46cc3ddea63/2026.pdf)** — UNHCR, 30 November 2026
-
-UNHCR's dashboard records 140,972 refugees, asylum seekers and others of concern in Rwanda as at 30 November 2026. It shows about 107,000 people, or 88.8%, with biometric enrolment.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1063,38 +720,7 @@ Rwanda plans to upgrade its MBAZA digital complaints platform in 2027. The platf
 
 </div>
 
-## Seychelles
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Government E-Participation Portal (proposed third OGP action plan commitment)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Open Government Reform: Seychelles Advances Plans to Strengthen Food Security, Citizen Participation and Public Accountability](https://www.statehouse.gov.sc/news/7387/open-government-reform-seychelles-advances-plans-to-strengthen-food-security-citizen-participation-and-public-accountability)** — Office of the President (State House Seychelles), 26 November 2026
-
-Seychelles stakeholders validated three commitments for the Third OGP National Action Plan on 20 November 2026. They cover an e-participation portal, an agriculture council and a National Integrity Coalition. Cabinet approval is next.
-
-</div>
-
-
-</div>
-
 ## Sierra Leone
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Gender-responsive budgeting</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Government of Sierra Leone FY2027 Gender Budget Statement](https://mof.gov.sl/wp-content/uploads/2026/11/FY2027_Gender_Budget_Statement.pdf)** — Ministry of Finance (Sierra Leone), 1 November 2026
-
-The statement sets out gender-responsive budgets for fifteen ministries and agencies for FY2027. The communications and technology ministry has a gender budget of SLe 900,000. This includes SLe 300,000 of donor funds to connect 100 schools, and SLe 100,000 for a cyber desk on online harassment.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1184,91 +810,7 @@ MTN South Sudan renewed its in-kind partnership with UNICEF. The arrangement con
 
 </div>
 
-## Tanzania
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Universal service fund rural site programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[UCSAF to improve mobile network coverage on SGR](https://www.thecitizen.co.tz/tanzania/news/national/ucsaf-to-improve-mobile-network-coverage-on-sgr-5657830)** — The Citizen, 4 November 2026
-
-Tanzania's UCSAF said on 3 November 2026 that it is preparing a project to fix mobile coverage along the Dar es Salaam-Dodoma railway within a year. Of 2,324 planned towers, 2,199 are complete, reaching 2,053 of 2,306 targeted wards. A further 82 sites are due for tender in January-February 2027.
-
-</div>
-
-</div>
-
-## Tunisia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Account ownership and bank accounts</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Account ownership at a financial institution or with a mobile-money-service provider, female (% of population ages 15+) - Tunisia (Global Findex Database)](https://api.worldbank.org/v2/country/TUN/indicator/FX.OWN.TOTL.FE.ZS?format=json)** — World Bank (Global Findex Database), 11 November 2026
-
-The World Bank's Global Findex series shows that 26.6% of Tunisian women aged 15 and over held an account at a financial institution or mobile-money provider in 2024. The share was 28.7% in 2021, 28.4% in 2017 and 20.7% in 2014. The World Bank updated the series on 11 November 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bancarisation en Tunisie : moins de comptes, plus d'agences, quel cap ?](https://www.challenges.tn/economie/bancarisation-en-tunisie-moins-de-comptes-plus-dagences-quel-cap/)** — Challenges TN, 11 November 2026
-
-The Central Bank of Tunisia's banking supervision report shows bank accounts fell 1.8% in 2025 to 10.5 million, Challenges TN reported on 11 November 2026. The branch network grew by 17, from 2,064 to 2,081. Special savings accounts fell 5.9% and current accounts rose 1.2%; the Global Findex puts adult account ownership at 37.8% in 2024.
-
-</div>
-
-</div>
-
 ## Uganda
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Telecentre connectivity in refugee-hosting regions</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Request for Bids | Small Works (One-Envelope Bidding Process) · National Information Technology Authority- Uganda (NITA-U) · TenderPilot](https://tenderpilotug.com/t/gu-110198)** — TenderPilot (NITA-U notice), 9 November 2026
-
-Uganda's NITA-U invited bids on 9 November 2026 for telecentre infrastructure and connectivity in refugee-host communities. The contract, under the World Bank-financed Uganda Digital Acceleration Project, has three regional lots. Bids close on 3 December 2026.
-
-</div>
-
-</div>
-
-
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Buy-now-pay-later smartphone financing</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[MTN Uganda Teams Up with MOGO to Offer Smartphone Financing Plans](https://www.telecomreviewafrica.com/articles/telecom-operators/29523-mtn-uganda-teams-up-with-mogo-to-offer-smartphone-financing-plans/)** — Africa Telecom Review, 27 November 2026
-
-MTN Uganda and MOGO launched instalment financing for TECNO, Infinix and itel smartphones. Repayment runs up to 52 weeks, with 3GB of monthly data for three months. MOGO says it has financed more than 300,000 smartphones in Uganda since April 2025. It says only 38% of internet-capable devices in Uganda are smartphones.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Refugee Documentation Information Pack for Uganda</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Why govt has developed refugees' information pack](https://www.newvision.co.ug/category/news/why-govt-has-developed-refugees-information-p-NV_245066_112026)** — New Vision, 29 November 2026
-
-Uganda's Office of the Prime Minister and the International Rescue Committee launched a guide to refugee documents in Kampala in November 2026. It explains how to get and replace papers, open bank accounts and work. At the launch, an official said registration of refugees' phone numbers had resumed after the communications regulator suspended it.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1363,22 +905,6 @@ Uganda's communications regulator said in December 2026 that the cost of devices
 **[Ugandan app that reads banknotes aloud enters pilot phase](https://www.ugstandard.com/ugandan-app-that-reads-banknotes-aloud-enters-pilot-phase/)** — UG Standard, 26 December 2026
 
 A Ugandan app called Soma Sente, which reads banknote values aloud for visually impaired people, is in pilot. It works offline in English, Luganda and Lusoga, and is funded through the Uganda Communications Commission's universal access fund.
-
-</div>
-
-</div>
-
-## Zambia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Target of 10 million additional smartphones</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Zambia Plans 10 Million More Smartphones in Five-Year Digital Push](https://www.ecofinagency.com/news-digital/0611-60555-zambia-plans-10-million-more-smartphones-in-five-year-digital-push)** — Ecofin Agency, 6 November 2026
-
-Zambia's Technology and Science Minister Felix Mutati set a target of 10 million additional smartphones over five years, towards broadband access for 80% of the population. He spoke at a meeting with Airtel Zambia on 5 November 2026. Airtel cited ZICTA figures of 12.4 million smartphone connections out of about 27 million (reported 6 November 2026).
 
 </div>
 

@@ -1,13 +1,13 @@
 ---
-title: Financial sustainability — News, November – December 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Financial sustainability — News, December 2026 – January 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 subject: finance.sustain
 places: MWI
-record: a452fc06e95c
+record: 704247e695f6
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#malawi">Malawi</a>

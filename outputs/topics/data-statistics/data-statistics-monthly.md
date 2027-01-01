@@ -1,17 +1,15 @@
 ---
-title: National statistics — News, November – December 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: National statistics — News, December 2026 – January 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 subject: data.statistics
-places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; COG; CIV; COD; EGY; GNQ; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MOZ; NAM; NER; NGA; STP; SEN; SYC; SLE; ZAF; TZA; TUN; UGA; ZMB; ZWE
-record: 6cdf8733d6ec
+places: AGO; BEN; BWA; BFA; CMR; CPV; CAF; COM; COG; CIV; COD; EGY; ETH; GAB; GHA; GIN; LSO; LBY; MDG; MWI; MLI; MRT; MOZ; NER; NGA; STP; SEN; SYC; SLE; ZAF; TZA; ZMB
+record: 1b698a41f474
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
-<a href="#algeria">Algeria</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#angola">Angola</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#benin">Benin</a>
@@ -26,8 +24,6 @@ record: 6cdf8733d6ec
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#central-african-republic">Central African Republic</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#chad">Chad</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#comoros">Comoros</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#congo">Congo</a>
@@ -38,10 +34,6 @@ record: 6cdf8733d6ec
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#equatorial-guinea">Equatorial Guinea</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#eswatini">Eswatini</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gabon">Gabon</a>
@@ -49,8 +41,6 @@ record: 6cdf8733d6ec
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#guinea">Guinea</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#lesotho">Lesotho</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -65,8 +55,6 @@ record: 6cdf8733d6ec
 <a href="#mauritania">Mauritania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mozambique">Mozambique</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#namibia">Namibia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#niger">Niger</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -84,30 +72,8 @@ record: 6cdf8733d6ec
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#tunisia">Tunisia</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#uganda">Uganda</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zambia">Zambia</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#zimbabwe">Zimbabwe</a>
 </nav>
-
-## Algeria
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Ministries' statistics on the High Commission for Digitalisation platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Full Text of the Council of Ministers Meeting Statement](http://news.radioalgerie.dz/en/node/98524)** — Algerian Radio, 8 November 2026
-
-At the Council of Ministers on 8 November 2026, President Abdelmadjid Tebboune told ministers to load their statistics onto a national digital platform. The platform belongs to the High Commission for Digitization. The meeting also ordered a statistics department for agriculture.
-
-</div>
-
-</div>
 
 ## Angola
 
@@ -156,42 +122,6 @@ Benin scored 65.65 out of 100 in the World Bank's 2025 Statistical Performance I
 </div>
 
 ## Botswana
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Statistical Data Platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Botswana’s Next Diamond May Not Be Beneath the Ground. It May Be in Its Data.](https://www.linkedin.com/pulse/botswanas-next-diamond-may-beneath-ground-its-data-ohuruogu-phd-aladc/)** — LinkedIn Pulse, 1 November 2026
-
-A panellist from a global data partnership writes on the launch of the statistics office's 2026–2030 plan. The Acting President called data the country's next diamond. The plan proposes a national statistical data platform to link data sources. No design, budget or date is given.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Statistics Botswana Corporate Strategic Plan 2026-2030</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Reliable statistics essential for growth](https://dailynews.gov.bw/news-detail/94087)** — Botswana Press Agency (BOPA) / Daily News, 11 November 2026
-
-Acting President Ndaba Gaolathe launched Statistics Botswana's 2026–2030 corporate strategic plan in Tlokweng, the Daily News reported on 11 November 2026. The plan has four pillars: statistical excellence and leadership, data use and impact, institutional resilience, and innovation. The Acting President tied it to monitoring the Botswana Economic Transformation Programme.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Botswana positions data as diamonds](https://www.itweb.africa/article/botswana-positions-data-as-diamonds/xnklOqz1Xx3M4Ymz)** — ITWeb Africa, 12 November 2026
-
-Statistics Botswana launched its Corporate Strategic Plan 2026-2030 in Gaborone, ITWeb reported on 12 November 2026; the launch date is not stated. The plan, themed 'From Data Producer to Data Leader', covers data governance, modernised information systems and the use of AI and machine learning. Vice President and Finance Minister Ndaba Gaolathe launched it.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -307,22 +237,6 @@ The Central African Republic's statistics institute is creating a data administr
 
 </div>
 
-## Chad
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Harmonising and Improving Statistics in West and Central Africa (HISWACA, PHASAOC)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tchad : la Banque mondiale évalue les avancées du système statistique national](https://tchadinfos.com/2026/11/19/tchad-la-banque-mondiale-evalue-les-avancees-du-systeme-statistique-national/)** — Tchadinfos, 19 November 2026
-
-The World Bank's division director for Chad, Nicola Pontara, visited the statistics institute INSEED on 19 November 2026 to review the PHASAOC project. The Bank finances the project at USD 105 million. INSEED's director-general said work under way includes the third population census, an enterprise census and a consumption survey.
-
-</div>
-
-</div>
-
 ## Comoros
 
 <div class="monthly-story" markdown="1">
@@ -348,35 +262,6 @@ Comoros' statistics institute is training staff for the pilot of its fifth popul
 </div>
 
 ## Congo
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Statistics institute and MTN digitalisation working group</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[L’Ins et Mtn Télécom s’unissent pour digitaliser les statistiques nationales](https://labreveonline.com/lins-et-mtn-tlcom-sunissent-pour-digitaliser-les-statistiques-nationales/)** — La Brève Online, 8 November 2026
-
-Congo's statistics institute and MTN Congo agreed to form a joint working group, La Breve Online reported on 8 November 2026. The group is to diagnose the institute's digitalisation needs and draft a roadmap for a memorandum. Its scope includes SIM-based field collection, data-centre hosting and SMS dissemination, under SDMX standards.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Fifth general population and housing census (RGPH-5)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ANATOLE COLLINET MAKOSSO OFFICIALISE LA PUBLICATION DES RÉSULTATS DU RGPH-5](https://www.primature.gouv.cg/2026/11/11/anatole-collinet-makosso-officialise-la-publication-des-resultats-du-rgph-5/)** — Primature, 11 November 2026
-
-Congo's Prime Minister released final census results on 10 November 2026. They give 6,650,650 inhabitants in 2026. He told officials to use them for policy, budgets and the 2027-2031 development plan.
-
-</div>
-
-</div>
-
 
 <div class="monthly-story" markdown="1">
 
@@ -492,6 +377,20 @@ DR Congo's planning minister expects census mapping to start in about two months
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Quarterly foreign direct investment returns by companies</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[محمد فريد: الإفصاح عن بيانات الاستثمار الأجنبي المباشر وتقديم القوائم المالية التزام قانوني](https://www.youm7.com/story/2026/12/30/محمد-فريد-الإفصاح-عن-بيانات-الاستثمار-الأجنبي-المباشر-وتقديم-القوائم/7674229)** — Youm7, 30 December 2026
+
+Egypt's investment minister said companies with foreign shareholders must file foreign direct investment data every quarter under Investment Law 72 of 2017. He asked auditors to check compliance, saying gaps weaken the measurement of inflows.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Statistics agency release programme and publication calendar</p>
 
 <div class="bulletin-item" markdown="1">
@@ -504,64 +403,7 @@ Egypt's statistics agency CAPMAS issued the 117th edition of its Statistical Yea
 
 </div>
 
-## Equatorial Guinea
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">CEMAC informal cross-border trade survey</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Guinea Ecuatorial impulsa la estadística del comercio fronterizo informal](https://mofuen.com/2026/11/13/guinea-ecuatorial-impulsa-la-estadistica-del-comercio-fronterizo-informal/)** — Periódico Digital Mofueñ, 13 November 2026
-
-The statistics institute INEGE launched a World Bank-funded survey of informal cross-border trade. The CEMAC Commission coordinates it across six states. It measures land-border trade with Cameroon and Gabon that customs do not record.
-
-</div>
-
-</div>
-
-## Eswatini
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">TDT trade-statistics processing platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Turning raw data into trusted statistics: a new open-source tool for countries](https://www.un.org/en/desa/turning-raw-data-into-trusted-statistics-a-new-open-source-tool-for-countries)** — United Nations Department of Economic and Social Affairs (UN DESA), 30 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-UN DESA's Statistics Division and Eurostat released TDT, an open-source platform for statistical data processing, on 30 November 2026. Its first implementation covers international merchandise trade statistics. It was prototyped and tested in Eswatini and Guyana, followed by a regional workshop in Tunis in July 2026. Pilots in Papua New Guinea and Saint Lucia used actual country data.
-
-</div>
-
-</div>
-
 ## Ethiopia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National accounts rebased to 2024/25</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[2017 EFY GDP Rebasing: High Level Report](https://gdp.mons.gov.et/rebased-gdp-report-2017-efy.pdf)** — Ministry of National Strategy, Ethiopia, 1 November 2026
-
-Ethiopia's Ministry of National Strategy reported in November 2026 that rebasing raised 2024/25 nominal GDP by 59.21%, to ETB 24.03 trillion. The new series counts digital financial services for the first time.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ethiopia’s GDP Rebase Captures Growth in Digital Financial Services](https://techafricanews.com/2026/11/09/ethiopia-gdp-rebase-captures-growth-in-digital-financial-services/)** — Tech Africa News, 9 November 2026
-
-Ethiopia's rebased national accounts put 2024/25 GDP at 24.03 trillion birr, against 15.09 trillion under the previous series, Tech Africa News reported on 9 November 2026. The reference year moved from 2015/16 to 2024/25 with IMF technical assistance, and digital financial services and ride-hailing platforms entered the count. Preliminary 2025/26 GDP is 31.86 trillion birr.
-
-</div>
-
-</div>
-
-
-
 
 <div class="monthly-story" markdown="1">
 
@@ -603,13 +445,13 @@ Ethiopia's state broadcaster published a commentary in Amharic. It follows a sta
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Third national strategy for the development of statistics</p>
+<p class="monthly-story__name">National statistical system and its governing law</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[SNDS 2026-2030 : Deuxième mission de l'expert international Alain Brilleau à l'INSTAT Gabon](https://new.instatgabon.org/fr/actualite/snds-2026-2030-deuxieme-mission-de-l-expert-international-alain-brilleau-a-l-instat-gabon)** — INSTAT Gabon, 1 November 2026
+**[Le Conseil d'administration tient sa session ordinaire](https://new.instatgabon.org/fr/actualite/instat-gabon-le-conseil-d-administration-tient-sa-session-ordinaire)** — INSTAT Gabon, 4 December 2026
 
-International expert Alain Brilleau held a second mission at Gabon's statistics institute in Libreville from 1 to 13 November 2026. It prepares three documents: an evaluation of the 2023-2025 strategy, a diagnosis of the national statistical system, and strategic orientations for 2026-2030. The work falls under the World Bank-financed regional statistics project.
+The board of Gabon's statistics institute, INSTAT, approved its 2027 budget and the process for recruiting senior managers. It also reviewed the transfer of the former statistics directorate's assets to the institute.
 
 </div>
 
@@ -685,22 +527,6 @@ Guinea opened a workshop on 9 December 2026 to validate an ILO-supported diagnos
 **[Comptes nationaux du troisième trimestre 2026 : avec une croissance de 8,7 %, Ismaël Nabé met en avant le dynamisme de l’économie guinéenne](https://mediaguinee.com/2026/12/comptes-nationaux-du-troisieme-trimestre-2026-avec-une-croissance-de-87-ismael-nabe-met-en-avant-le-dynamisme-de-leconomie-guineenne/)** — Mediaguinee, 28 December 2026
 
 Guinea's planning ministry reported provisional real GDP growth of 8.7% year on year for the third quarter of 2026. Growth was 10.2% in the second quarter. Extractive industries, including iron ore from Simandou, led the rise (December 2026).
-
-</div>
-
-</div>
-
-## Kenya
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">2029 Population and Housing Census</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PS Makokha Seeks Ksh 18.6B for Preparations Ahead of 2029 National Census](https://www.kenyans.co.ke/news/129690-ps-makokha-seeks-ksh-186b-preparations-ahead-2029-national-census)** — Kenyans.co.ke, 26 November 2026
-
-Kenya's State Department for Economic Planning told MPs it needs KSh19.147 billion in 2027/28 to prepare for the 2029 census. Only KSh500 million is proposed. MPs questioned the request, citing low spending of the department's current budget.
 
 </div>
 
@@ -785,23 +611,21 @@ A Libyan health ministry report published in December 2026 puts the population a
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Mobile phone data for official statistics</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[From workshops to pipelines: Southern Africa advances the use of mobile phone data for official statistics](https://blogs.worldbank.org/en/opendata/from-workshops-to-pipelines--southern-africa-advances-the-use-of)** — World Bank, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/STP/STP-monthly.html" title="STP">São Tomé</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Six southern African countries drew up 12-month plans to use mobile phone data in official statistics, the World Bank reports. The plans, made at an October 2026 workshop in Gaborone, include finalising data access agreements with mobile operators. Several countries had already tabled drafts.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Fourth general population and housing census (RGPH-4)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[RGPH-4 : L'INSTAT et l'UNFPA renforcent la concertation autour de la mobilisation des ressources](https://www.instat.mg/p/plan-daction-pour-la-mobilisation-des-ressources-du-rgph-4)** — INSTAT, 5 November 2026
-
-Madagascar's statistics institute and UNFPA met on 5-6 November 2026 to plan census funding. The plan is to set shares for the state, partners and business. Enumeration is planned for 2028.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Appui de la CEA pour renforcer l'utilisation des outils numériques de suivi et de contrôle qualité du RGPH-4](https://www.instat.mg/p/appui-de-la-cea-pour-renforcer-lutilisation-des-outils-numeriques-de-suivi-et-de-controle-qualite-du-rgph-4)** — INSTAT Madagascar, 29 November 2026
-
-Madagascar's statistics institute INSTAT held a five-day workshop in Antananarivo from 16 to 20 November 2026, with UNECA technical support and UNFPA funding. It trained census teams on digital tools for the fourth population and housing census, including quality-control dashboards, tablet-based collection and data security. INSTAT says this will be the country's first census run entirely with digital tools.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -815,13 +639,13 @@ Madagascar's statistics institute is preparing the 2028 population census with a
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Mobile phone data for official statistics</p>
+<p class="monthly-story__name">Ocean accounting project (IHSM, Toliara)</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[From workshops to pipelines: Southern Africa advances the use of mobile phone data for official statistics](https://blogs.worldbank.org/en/opendata/from-workshops-to-pipelines--southern-africa-advances-the-use-of)** — World Bank, 7 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/STP/STP-monthly.html" title="STP">São Tomé</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+**[TOLIARA - Les ressources marines à faire peser sur le PIB](https://www.lexpress.mg/2026/12/toliara-les-ressources-marines-faire.html)** — L'Express de Madagascar, 29 December 2026
 
-Six southern African countries drew up 12-month plans to use mobile phone data in official statistics, the World Bank reports. The plans, made at an October 2026 workshop in Gaborone, include finalising data access agreements with mobile operators. Several countries had already tabled drafts.
+Madagascar's marine sciences institute in Toliara plans to start applying ocean accounting from 2027. It is working with economists to turn marine data into decision tools and to weigh marine resources in GDP.
 
 </div>
 
@@ -847,20 +671,6 @@ Six southern African countries drew up 12-month plans to use mobile phone data i
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Agricultural situation survey (Enquête Agricole de Conjoncture)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mali releases 2023–24 agricultural data under the 50x2030 Initiative](https://www.fao.org/in-action/agrisurvey/news/news-detail/mali-releases-2023-24-agricultural-data-under-the-50x2030-initiative/en)** — FAO, 3 November 2026
-
-FAO reported on 3 November 2026 that Mali published results of its 2023–24 agricultural survey, the first under the 50x2030 Initiative. The survey puts cultivated area at about 7.45 million hectares and cereal output at 8.84 million tonnes. Interactive tables are on Mali's national open data portal.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Employment and training information system (ONEF)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -874,20 +684,6 @@ The board of Mali's national employment and training observatory met to review 2
 </div>
 
 ## Mauritania
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Household living conditions survey 2025-2026 (EPCV)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ouverture d’un atelier de présentation des résultats définitifs de l’Enquête permanente sur les conditions de vie des ménages 2025-2026](https://ami.mr/fr/archives/305446)** — Agence mauritanienne d'information, 2 November 2026
-
-Mauritania's statistics agency ANSADE has its final 2025-2026 household survey results. The economy minister said monetary poverty fell from 28.2% in 2019 to 25.7% in 2025. Extreme poverty fell from 12.8% to 11.2%.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -921,22 +717,6 @@ Mauritania's digital transformation ministry and UNDP opened a regional training
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National household and individual ICT survey</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Levantamento Nacional Vai Identificar Desigualdades No Acesso Às Tic’S E Orientar Políticas De Inclusão Digital](https://intic.gov.mz/levantamento-nacional-vai-identificar-desigualdades-no-acesso-as-tics-e-orientar-politicas-de-inclusao-digital/)** — INTIC (Mozambique), 30 November 2026
-
-INTIC took part in the formal kick-off of Mozambique's national household and individual ICT survey, reported on 30 November 2026. The national statistics institute INE, the regulator INCM and PADIM are also involved. The sample is estimated at 4,844 households and up to 9,688 individuals, interviewed by tablet. Expected outputs are a validated dataset, an indicator matrix and an analytical report.
-
-</div>
-
-</div>
-
-
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">AML CONNECT national statistics system for money laundering and terrorist financing</p>
 
 <div class="bulletin-item" markdown="1">
@@ -949,51 +729,7 @@ Mozambique has approved AML CONNECT, a national system for statistics on money l
 
 </div>
 
-## Namibia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Global SDG indicators reported</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ngurare demands data accountability as country launches SDG portal](https://neweralive.na/ngurare-demands-data-accountability-as-country-launches-sdg-portal/)** — New Era, 19 November 2026
-
-The Namibia Statistics Agency launched its SDG Indicator Framework Report and an online SDG portal on 18 November 2026, opened by Prime Minister Elijah Ngurare. He asked government bodies to publish their data on the portal. The agency said 176 of 248 global indicators were reported in 2025, a reporting rate up from 66% to 71%.
-
-</div>
-
-</div>
-
 ## Niger
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National statistical yearbook</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Annuaire statistique 2021-2025, édition 2026](https://www.stat-niger.org/wp-content/uploads/annuaire_bulletin/annuaire/annuaire_statistique_ins_2021_2025_vf.pdf)** — Institut National de la Statistique (INS), 1 November 2026
-
-Niger's National Institute of Statistics published its statistical yearbook for 2021 to 2025, 2026 edition. It compiles ministry statistics, institute data and central bank figures, and records validation by its quality committee on 22 October 2026 and amendments on 29 October 2026. Publication is dated to November 2026 by inference.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Statistics institute reorganisation order</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Célébration à Niamey de la 36è édition de la Journée Africaine de la Statistique - Agence Nigérienne de Presse](https://anp.ne/celebration-a-niamey-de-la-36e-edition-de-la-journee-africaine-de-la-statistique/)** — Agence Nigérienne de Presse, 19 November 2026
-
-On African Statistics Day, 18 November 2026, Niger's National Institute of Statistics announced a reorganisation under a signed order. It creates three new central directorates, including one for research, data science and innovation. The national nutrition information platform is to become a central directorate.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1013,45 +749,7 @@ Niger's statistics institute showed digital maps from the fifth population censu
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Nigeria Tech Outlook Report and Dashboard</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria Tech Outlook Report: First Edition 2026](https://nitda.gov.ng/wp-content/uploads/2026/11/NITDA26-NG-TECH-OUTLOOK-compressed.pdf)** — National Information Technology Development Agency (NITDA), with the National Bureau of Statistics (NBS), 1 November 2026
-
-A baseline survey of 2,147 households found 40.6% use smartphones. 55.7% of urban and 29.5% of rural residents are online. 17.9% use e-government services.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[NITDA Unveils Nigeria Tech Outlook Report](https://von.gov.ng/nitda-unveils-nigeria-tech-outlook-report/)** — Voice of Nigeria, 11 November 2026
-
-NITDA launched the Nigeria Tech Outlook Report 2026 as an annual digital-economy baseline, Voice of Nigeria reported on 11 November 2026. The report finds that 86.5% of adults hold a financial account and 12% used digital credit. It finds 40.6% personally use a smartphone and 17.9% used government services online in the previous 12 months.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[NITDA and NBS Launch Nigeria Tech Outlook Report to Support Digital Economy Growth](https://techafricanews.com/2026/11/12/nitda-and-nbs-launch-nigeria-tech-outlook-report-to-support-digital-economy-growth/)** — Tech Africa News, 12 November 2026
-
-NITDA and the National Bureau of Statistics launched the Nigeria Tech Outlook Report at Digital Nigeria 2026 in Abuja, Tech Africa News reported on 12 November 2026. The two bodies present it as a source of technology-sector data for policy and investment. The account gives none of the report's figures.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Digital platform for the Sub-National Fiscal Survey</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigerian Central Bank Digitalises Fiscal Data Collection - Voice of Nigeria](https://von.gov.ng/nigerian-central-bank-digitalises-fiscal-data-collection/)** — Voice of Nigeria, 10 November 2026
-
-The Central Bank of Nigeria is moving its Sub-National Fiscal Survey of the 36 states, the FCT and 774 local governments from paper to a digital platform. Its Statistics Department said returns will be quarterly instead of twice a year. Training had reached 16 states by 6 November 2026. The remaining states are due by 4 December, and the FCT on 9 and 10 December 2026.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -1080,20 +778,6 @@ Six southern African countries drew up 12-month plans to use mobile phone data i
 </div>
 
 ## Senegal
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Statistics development fund</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Allocution du Premier Ministre Ahmadou Alhaminou Mohamed LO à l'occasion de l’ouverture des travaux du Forum international sur les données](https://primature.sn/publications/actualites/allocution-du-premier-ministre-ahmadou-alhaminou-mohamed-lo-loccasion-de)** — Primature du Senegal, 23 November 2026
-
-Senegal's Prime Minister, Ahmadou Alhaminou Mohamed Lo, opened an international data forum on 23 November 2026. His speech called for African guidelines on official statisticians' access to private big data. It also proposed a trust pact with technology firms on protecting personal data.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1241,6 +925,7 @@ South Africa's Information Regulator and Stats SA signed a five-year memorandum 
 
 </div>
 
+
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">National Strategic Hub (municipal data and planning platform)</p>
@@ -1259,6 +944,20 @@ South Africa's Department of Cooperative Governance runs the National Strategic 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Tanzania Statistical Master Plan phase two</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Dkt. Mwamba asisitiza uimarishwaji wa uwekezaji mifumo ya takwimu rasmi nchini](https://www.nbs.go.tz/news/dkt-mwamba-asisitiza-uimarishwaji-wa-uwekezaji-mifumo-ya-takwimu-rasmi-nchini)** — National Bureau of Statistics, 8 December 2026
+
+Tanzania's Finance Ministry permanent secretary called for stronger investment in the systems that produce official statistics. She was opening a steering committee meeting on the second Tanzania Statistical Master Plan, and described such spending as strategic for development.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Zanzibar statistics office partnership with the Zanzibar Research Centre (ZRCP)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1266,66 +965,6 @@ South Africa's Department of Cooperative Governance runs the National Strategic 
 **[Zanzibar launches five-year plan to use data to tackle development challenges](https://www.thecitizen.co.tz/tanzania/zanzibar/zanzibar-launches-five-year-plan-to-use-data-to-tackle-development-challenges-11245820)** — The Citizen, 10 December 2026
 
 Zanzibar's statistics office renewed a five-year partnership with ZRCP on 10 December 2026 to apply official statistics to policy. The digital economy and e-commerce are among five priority areas.
-
-</div>
-
-</div>
-
-## Tunisia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Quarterly employment and unemployment indicators (INS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Indicateurs de l’emploi et du chômage, troisième trimestre 2026](https://www.ins.tn/publication/indicateurs-de-lemploi-et-du-chomage-troisieme-trimestre-2026)** — Institut National de la Statistique, 15 November 2026
-
-Tunisia's National Institute of Statistics put unemployment at 15% in the third quarter of 2026, against 14.9% in the second. The rate was 22.1% for women, 11.8% for men and 37.2% for people aged 15 to 24.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">General agricultural census</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Recensement agricole : la Tunisie mise sur le numérique pour actualiser ses données](https://www.webmanagercenter.com/2026/11/24/577870/recensement-agricole-la-tunisie-mise-sur-le-numerique-pour-actualiser-ses-donnees/)** — Webmanagercenter, 24 November 2026
-
-Tunisia's general agricultural census is being collected on tablets using the World Bank's Survey Solutions platform. It uses geolocation and GIS, according to a report of 24 November 2026. A World Bank team checked fieldwork in Zaghouan governorate.
-
-</div>
-
-</div>
-
-## Uganda
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Women's digital entrepreneurship barometer (AEDIB 2.0)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Technical Assistance for Capacity Building in Gender-Disaggregated Data Collection on Women's Entrepreneurship and Digitalization and Development of a Women's Digital Entrepreneurship Barometer Methodology (TZA25001-10032)](https://www.enabel.be/app/uploads/2026/11/TZA25001-10032_Tender-Specifications.pdf)** — Enabel, 6 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
-
-Enabel published tender TZA25001-10032 on 6 November 2026 for technical assistance on gender-disaggregated data on women's entrepreneurship and digitalisation. The work includes a women's digital entrepreneurship barometer methodology for Tanzania and Uganda, under a 730-day contract. Bids close on 27 November 2026 at 16:00 East Africa Time.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">UBOS Service Delivery Standards</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[UBOS Unveils New Data Strategy to Support Uganda's Tenfold Economic Growth Ambition](https://nilepost.co.ug/news/387592/ubos-unveils-new-data-strategy-to-support-ugandas-tenfold-economic-growth-ambition)** — Nile Post, 15 November 2026
-
-The Uganda Bureau of Statistics launched its Fourth Plan for National Statistical Development, Strategic Plan IV and new Service Delivery Standards during Africa Statistics Week 2026. The standards set response times for users' data requests. State Minister Lugoloobi said data use in decision-making remains inadequate.
 
 </div>
 
@@ -1392,36 +1031,6 @@ The Bank of Zambia and partner institutions signed an agreement in December 2026
 **[Zambia Formalizes Data Sharing to Improve Balance-of-Payments Statistics](https://www.ecofinagency.com/news-services/2812-62135-zambia-formalizes-data-sharing-to-improve-balance-of-payments-statistics)** — Ecofin Agency, 28 December 2026
 
 The Bank of Zambia and nine other institutions signed a data-sharing agreement on 21 December 2026 for balance-of-payments statistics. They will meet quarterly to reconcile and check figures.
-
-</div>
-
-</div>
-
-## Zimbabwe
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ZIMSTAT chatbot, WhatsApp and toll-free lines</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ZIMSTAT opens a direct line to the people as Africa marks Statistics Day](https://www.heraldonline.co.zw/zimstat-opens-a-direct-line-to-the-people-as-africa-marks-statistics-day/)** — The Herald, 19 November 2026
-
-The Zimbabwe National Statistics Agency launched a chatbot, a WhatsApp line and a toll-free line on 18 November 2026, African Statistics Day. The public can use them to query statistics, verify survey enumerators and give feedback.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Zimbabwe Labour Market Information System (ZLMIS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Government launches system to improve labour market planning](https://www.heraldonline.co.zw/government-launches-system-to-improve-labour-market-planning/)** — The Herald, 25 November 2026
-
-Zimbabwe launched the Zimbabwe Labour Market Information System, a portal combining ZIMSTAT, NSSA and other agencies' data on jobs, wages, productivity, social security and skills, The Herald reported on 25 November 2026. The ICT ministry hosts it at the National Data Centre. The system is meant to strengthen Zimbabwe's part in the SADC Labour Market Observatory.
 
 </div>
 

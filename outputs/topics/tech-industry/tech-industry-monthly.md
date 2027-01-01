@@ -1,13 +1,13 @@
 ---
-title: ICT Industry — News, November – December 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: ICT Industry — News, December 2026 – January 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 subject: tech.industry
-places: DZA; BEN; BWA; CMR; CPV; CIV; COD; EGY; GNQ; SWZ; ETH; GMB; GIN; KEN; MDG; MRT; MAR; NAM; NGA; RWA; SEN; SLE; ZAF; TGO; TUN; ZMB; ZWE
-record: 5ca74b65bbe4
+places: DZA; BEN; BWA; CMR; CIV; COD; EGY; GNQ; SWZ; ETH; GMB; GIN; KEN; MDG; MRT; MAR; NAM; NGA; RWA; SEN; ZAF; TGO; TUN; ZWE
+record: a8ed11902531
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#algeria">Algeria</a>
@@ -17,8 +17,6 @@ record: 5ca74b65bbe4
 <a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cameroon">Cameroon</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#cape-verde">Cape Verde</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -52,15 +50,11 @@ record: 5ca74b65bbe4
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#sierra-leone">Sierra Leone</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#togo">Togo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tunisia">Tunisia</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#zambia">Zambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zimbabwe">Zimbabwe</a>
 </nav>
@@ -129,20 +123,6 @@ Algeria's state electronics firm ENIE has made more than 122,000 electronic paym
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">E-GATE e-commerce pilot for small businesses</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[E-GATE in West Africa | Helping Small Businesses Access Digital Markets](https://www.worldbank.org/en/brief/2026/11/13/e-gate-in-west-africa-helping-small-businesses-access-digital-markets)** — World Bank Group, 13 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-The World Bank Group announced on 13 November 2026 that its E-GATE e-commerce programme will extend to Benin, The Gambia and Guinea. The 2026 to 2028 pilot is for up to 100 small and medium-sized enterprises. The China-World Bank Partnership Facility supports it. No amount is stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Access suspension of foreign digital platforms for tax default</p>
 
 <div class="bulletin-item" markdown="1">
@@ -199,22 +179,6 @@ Botswana Telecommunications Corporation could soon ask shareholders to consider 
 **[Port de Douala : INNOVENDI s’allie au vietnamien Viettel pour les équipements du Smart Port](https://leconomie.info/article/port-de-douala-innovendi-sallie-au-vietnamien-viettel-pour-les-equipements-du-smart-port)** — Le quotidien L'Economie, 14 December 2026
 
 Innovendi signed a protocol with Vietnam's Viettel High Tech on 11 December 2026 for the Port of Douala's smart port project. It covers private 4G and 5G networks and digital infrastructure. Innovendi had arranged CFA 7 billion in financing in May 2026.
-
-</div>
-
-</div>
-
-## Cape Verde
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Technology park operating-model review</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Missão do Grupo de Apoio Orçamental a Cabo Verde](https://www.mf.gov.cv/web/mf/-/miss%C3%A3o-do-grupo-de-apoio-or%C3%A7amental-a-cabo-verde-23-30-de-novembro-de-2026)** — Ministerio das Financas (Cabo Verde), 30 November 2026
-
-The Budget Support Group, co-chaired by Cabo Verde and Luxembourg, held a mission in Praia from 23 to 30 November 2026. It welcomed progress under the National AI and Data Strategy. It urged modernisation of the inter-island submarine cables and completion of the Tech-Park operating-model review. It also noted the move of all public bodies onto the e-procurement platform.
 
 </div>
 
@@ -298,56 +262,6 @@ DR Congo's Council of Ministers approved on 18 December 2026 a project to assemb
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">MNT-Halan listing on the Egyptian Exchange</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[MNT-Halan Lists Egyptian Business on Cairo Stock Exchange in Major IPO](https://techafricanews.com/2026/11/12/mnt-halan-lists-egyptian-business-cairo-stock-exchange-ipo/)** — Tech Africa News, 12 November 2026
-
-MNT-Halan listed its Egyptian business on the Cairo Stock Exchange, Egypt's largest IPO since 2021, Tech Africa News reported on 12 November 2026. The retail tranche was more than 43 times oversubscribed and the institutional tranche more than 19 times. Norfund says the fintech grew from 400,000 customers in 2018 to 10 million across four countries.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Norfund-backed fund helps drive MNT-Halan’s rise from Egyptian startup to regional fintech leader](https://innovation-village.com/norfund-backed-fund-helps-drive-mnt-halans-rise-from-egyptian-startup-to-regional-fintech-leader/)** — Innovation Village, 12 November 2026
-
-MNT-Halan listed its Egyptian business on the Cairo Stock Exchange in Egypt's largest IPO since 2021, Innovation Village reported on 12 November 2026. The retail tranche was more than 43 times oversubscribed and the institutional tranche more than 19 times. Norfund committed USD 40m in 2019 to the DPI fund that invested in MNT-Halan in 2021.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Telecom Egypt revenue and profit</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Telecom Egypt Revenue Rises 19% to EGP 93.6 Billion in 9M 2026](https://techafricanews.com/2026/11/13/telecom-egypt-revenue-rises-19-percent-egp-93-6-billion-9m-2026/)** — Tech Africa News, 13 November 2026
-
-Telecom Egypt's revenue for the first nine months of 2026 rose 19% year on year to EGP 93.6 billion, and net profit rose 44% to EGP 24.4 billion. Data revenue grew 30% and international incoming calls 25%, and cash capex was EGP 26.3 billion. The chief executive credited NTRA-approved tariff adjustments for part of the data growth.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">iQor delivery centre, New Cairo</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Egypt’s ICT Minister inaugurates iQor delivery centre as company plans $100m investment](https://techreviewafrica.com/news/8513/egypt-s-ict-minister-inaugurates-iqor-delivery-centre-as-company-plans-100m-investment)** — Tech Review Africa, 26 November 2026
-
-Egypt's ICT minister, Raafat Hendy, inaugurated a delivery centre in New Cairo run by US outsourcing firm iQor. The centre employs about 500 people serving clients in eight languages. iQor says it plans a further $100 million investment over five to seven years, after $15 million committed in 2025 and 2026. The inauguration date is not stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Noventiq Cairo office</p>
 
 <div class="bulletin-item" markdown="1">
@@ -388,6 +302,7 @@ Egypt's communications minister set out sector targets for 2030 at the launch of
 </div>
 
 
+
 </div>
 
 ## Equatorial Guinea
@@ -426,20 +341,6 @@ Eswatini's ICT activity grew by 55.6% year on year in the second quarter of 2026
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Vodacom change of control over Safaricom</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Vodafone Group Plc, H1 FY27 Results (six months ended 30 September 2026)](https://www.vodafone.com/~/media/Files/V/vodafone/corp/results-and-presentations/vodafone-h1-fy27-results-announcement.pdf)** — Vodafone Group Plc, 10 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
-
-Vodafone's H1 FY27 results say Kenya's Court of Appeal ordered on 13 October 2026 that the Safaricom stake stay as it is pending appeal. Vodafone Kenya holds the 15% bought from the Government for KES 204 billion. Vodafone expects an appeal date by end-December 2026 and has received KES 9 billion in contested dividends.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">MERAS and SantimPay payment-terminal assembly line, Addis Ababa</p>
 
 <div class="bulletin-item" markdown="1">
@@ -453,20 +354,6 @@ Djibouti's MERAS and Ethiopia's SantimPay opened an assembly line for payment te
 </div>
 
 ## Gambia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">E-GATE e-commerce programme for small businesses</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[E-GATE in West Africa | Helping Small Businesses Access Digital Markets](https://www.worldbank.org/en/brief/2026/11/13/e-gate-in-west-africa-helping-small-businesses-access-digital-markets)** — World Bank Group, 13 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-The World Bank Group announced on 13 November 2026 that its E-GATE e-commerce programme will extend to Benin, The Gambia and Guinea. The 2026 to 2028 pilot is for up to 100 small and medium-sized enterprises. The China-World Bank Partnership Facility supports it. No amount is stated.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -522,14 +409,6 @@ Comium Gambia said in a paid statement that Sonatel has completed its purchase o
 
 <div class="bulletin-item" markdown="1">
 
-**[E-GATE in West Africa | Helping Small Businesses Access Digital Markets](https://www.worldbank.org/en/brief/2026/11/13/e-gate-in-west-africa-helping-small-businesses-access-digital-markets)** — World Bank Group, 13 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-The World Bank Group announced on 13 November 2026 that its E-GATE e-commerce programme will extend to Benin, The Gambia and Guinea. The 2026 to 2028 pilot is for up to 100 small and medium-sized enterprises. The China-World Bank Partnership Facility supports it. No amount is stated.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Conakry : Le ministre Fana Soumah lance le programme E-Gate](https://agpguinee.com/conakry-le-ministre-fana-soumah-lance-le-programme-e-gate/)** — Agence Guinéenne de Presse, 2 December 2026
 
 Guinea's digital-economy ministry launched the World Bank's E-GATE e-commerce programme in Conakry on 1 December 2026. It aims to bring Guinean small businesses onto platforms including Alibaba.com and Jumia and to train entrepreneurs. The minister, Fana Soumah, first received a World Bank delegation.
@@ -539,21 +418,6 @@ Guinea's digital-economy ministry launched the World Bank's E-GATE e-commerce pr
 </div>
 
 ## Kenya
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Government sale of a 15% stake in the largest telco</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Vodafone Group Plc, H1 FY27 Results (six months ended 30 September 2026)](https://www.vodafone.com/~/media/Files/V/vodafone/corp/results-and-presentations/vodafone-h1-fy27-results-announcement.pdf)** — Vodafone Group Plc, 10 November 2026
-
-Vodafone's H1 FY27 results say Kenya's Court of Appeal ordered on 13 October 2026 that the Safaricom stake stay as it is pending appeal. Vodafone Kenya holds the 15% bought from the Government for KES 204 billion. Vodafone expects an appeal date by end-December 2026 and has received KES 9 billion in contested dividends.
-
-</div>
-
-</div>
-
 
 <div class="monthly-story" markdown="1">
 
@@ -616,20 +480,6 @@ ELDMA Groupe opened Soko, a multi-shop online marketplace, in Nouakchott on 26 D
 </div>
 
 ## Morocco
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital offshoring employment and export revenue</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Présentation du projet de budget sectoriel 2027 du ministère de l’Intelligence artificielle, de la Transformation numérique et de la Réforme de l’administration devant la Chambre des conseillers](https://mmsp.gov.ma/fr/actualites/pr%C3%A9sentation-du-projet-de-budget-sectoriel-2027-du-minist%C3%A8re-de-l%E2%80%99intelligence-artificielle-de-la-transformation-num%C3%A9rique-et-de-la-r%C3%A9forme-de-l%E2%80%99administration-devant-la-chambre-des-conseillers)** — Ministère de l'Intelligence artificielle, de la Transformation numérique et de la Réforme de l'Administration, 24 November 2026
-
-On 24 November 2026, Morocco's AI and digital ministry presented its 2027 budget to the House of Councillors. Its 2027 plans include open-source national language models, more Jazari institutes and a 'Cloud First' policy. It put 2025 offshoring export receipts at MAD 27.08 billion, with 167,000 jobs.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -819,6 +669,14 @@ Rwanda's statistics institute reported in December 2026 that information and com
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[A closer look at the sectors driving economic growth](https://www.newtimes.co.rw/article/41553/news/economy/a-closer-look-at-the-sectors-driving-economic-growth)** — The New Times, 29 December 2026
+
+National statistics data show construction, trade and information and communication services among Rwanda's fastest-growing activities in the first nine months of 2026. Information and communication added 0.6 points to GDP growth.
+
+</div>
+
 </div>
 
 ## Senegal
@@ -881,78 +739,7 @@ Enabel opened a EUR 200,000 call for programmes supporting circular economy busi
 
 </div>
 
-## Sierra Leone
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Unique Group mobile phone and electronics assembly plant</p>
-
-
-<div class="bulletin-item" markdown="1">
-
-**[Government and Unique Group Partner to Advance Local Mobile Phone Assembly, Digital Inclusion and Job Creation in Sierra Leone](https://mocti.gov.sl/government-and-unique-group-partner-to-advance-local-mobile-phone-assembly-digital-inclusion-and-job-creation-in-sierra-leone/)** — Ministry of Communication, Technology and Innovation (Sierra Leone), 20 November 2026
-
-Sierra Leone's communications ministry signed an MoU with The Gambia's Unique Group, announced on 20 November 2026. They will explore a phone and electronics assembly facility at an indicative US$21.9 million, with a technical training centre. The ministry names smartphone cost as a barrier to mobile internet use.
-
-</div>
-
-</div>
-
 ## South Africa
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Proposed MTN acquisition of Telkom</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Four years after walking away, MTN is back for Telkom](https://techcabal.com/2026/11/16/mtn-reopens-talks-to-acquire-telkom/)** — TechCabal, 16 November 2026
-
-TechCabal reported on 16 November 2026 that MTN has returned to talks to acquire Telkom, as both companies confirmed in cautionary announcements that day, four years after its previous attempt collapsed. MTN is contemplating a cash offer with a share option for Telkom shareholders. The article notes a higher valuation, a state shareholder and likely regulatory hurdles.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[MTN Group Limited - Cautionary Announcement](https://www.businessday.co.za/sens/566320/)** — MTN Group Limited (JSE SENS), 16 November 2026
-
-MTN and Telkom announced on 16 November 2026, through the Johannesburg Stock Exchange news service, that they are in early-stage discussions. If they succeed, MTN will offer for the entire issued share capital of Telkom, with cash and a share alternative contemplated. Terms remain under negotiation and a deal is not certain.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[MTN reignites plans to acquire Telkom SA](https://www.connectingafrica.com/investment/mtn-reignites-plans-to-acquire-telkom-sa)** — Connecting Africa, 16 November 2026
-
-MTN and Telkom South Africa each issued cautionary announcements on 16 November 2026 confirming early-stage discussions. If they succeed, MTN would offer for all of Telkom's issued shares, paid in cash with a share alternative for Telkom shareholders. Terms are under negotiation, and the talks followed an approach by MTN.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[MTN targets Telkom in renewed takeover talks](https://www.itweb.co.za/article/mtn-targets-telkom-in-renewed-takeover-talks/raYAyMormbO7J38N)** — ITWeb Africa, 16 November 2026
-
-ITWeb reported on 16 November 2026 that MTN Group and Telkom have entered discussions about MTN acquiring all of Telkom's issued shares. Both companies issued cautionary announcements that day, after an approach by MTN. Payment is expected in cash, with an MTN-share option, and both say talks are at an early stage with no certainty of a transaction.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Telkom SA SOC Limited - Cautionary Announcement: Discussions between Telkom and MTN Group Limited](https://www.businessday.co.za/sens/566318/)** — Telkom SA SOC Limited (JSE SENS), 16 November 2026
-
-Telkom SA issued a cautionary announcement on 16 November 2026 telling shareholders it had entered discussions with MTN Group after an approach by MTN. If they succeed, MTN would offer for all of Telkom's shares, with cash consideration and a share alternative contemplated. Terms are subject to negotiation, discussions are at an early stage and no transaction is certain.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Telkom, MTN takeover discussions remain ongoing](https://www.itweb.co.za/article/telkom-mtn-takeover-discussions-remain-ongoing/xA9PO7NEBZRvo4J8)** — ITWeb South Africa, 30 December 2026
-
-Telkom renewed its cautionary announcement on 30 December 2026, saying talks on a possible MTN offer for all its shares continue. A transaction is not certain, and no value or timeline was disclosed.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1010,29 +797,24 @@ Hubtiger, co-founded by South African Stuart Blyth in 2018, sells software to eq
 
 </div>
 
-## Togo
+
+
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Digital toolbox for very small and medium enterprises</p>
+<p class="monthly-story__name">Proposed MTN acquisition of Telkom</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[BoD-TPME : les start-up togolaises peuvent déposer leur logiciel](https://actulome.com/bod-tpme-appel-startups-solutions-numeriques/)** — ActuLome, 21 November 2026
+**[Telkom, MTN takeover discussions remain ongoing](https://www.itweb.co.za/article/telkom-mtn-takeover-discussions-remain-ongoing/xA9PO7NEBZRvo4J8)** — ITWeb South Africa, 30 December 2026
 
-Togo has invited start-ups and developers to list locally built software on BoD-TPME, its public digital toolbox for small businesses, ActuLome reported on 21 November 2026. The call opened in the week of 20 November. No selection criteria or closing date have been published, and the catalogue had mainly listed international open-source tools.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Togo Opens Software Platform to Local Developers](https://www.togofirst.com/en/itc/2311-20728-togo-opens-software-platform-to-local-developers)** — Togo First, 23 November 2026
-
-Togo opened a call on 20 November 2026 for local developers to list software on the BoD-TPME platform. Applications close on 8 January 2027; small businesses buying listed tools may receive subsidies. Agence Togo Digital developed the platform, a digital toolkit for small businesses launched in Kara in June 2026.
+Telkom renewed its cautionary announcement on 30 December 2026, saying talks on a possible MTN offer for all its shares continue. A transaction is not certain, and no value or timeline was disclosed.
 
 </div>
 
 </div>
+
+## Togo
 
 <div class="monthly-story" markdown="1">
 
@@ -1093,17 +875,16 @@ The Tunis stock exchange announced that a new version of its Optiq electronic tr
 
 </div>
 
-## Zambia
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Startup ERP platform for small businesses (Infratel and Probase)</p>
+<p class="monthly-story__name">Tunisie Telecom dividend to the state budget</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Government Backs MSME Digitalisation Drive](https://www.lusakatimes.com/2026/11/25/government-backs-msme-digitalisation-drive/)** — Lusaka Times, 25 November 2026
+**[اتصالات تونس : ثلاث تتويجات بارزة ومساهمة كبرى في موارد الدولة](https://www.alchourouk.com/article/%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D9%88%D9%86%D8%B3-%D8%AB%D9%84%D8%A7%D8%AB-%D8%AA%D8%AA%D9%88%D9%8A%D8%AC%D8%A7%D8%AA-%D8%A8%D8%A7%D8%B1%D8%B2%D8%A9-%D9%88%D9%85%D8%B3%D8%A7%D9%87%D9%85%D8%A9-%D9%83%D8%A8%D8%B1%D9%89-%D9%81%D9%8A-%D9%85%D9%88%D8%A7%D8%B1%D8%AF-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9)** — Al Chourouk, 30 December 2026
 
-Zambia's Minister of Small and Medium Enterprise Development, Lackson Sichone, spoke at the 2026 Infratel MSME Digital Open Day, reported on 25 November 2026. Infratel and the fintech Probase presented Startup ERP, a tiered business system. Its invoicing meets Zambia Revenue Authority requirements, with a one-month trial. The minister urged lenders to design finance for digitally run small firms.
+Tunisie Telecom paid the largest state enterprise dividend to Tunisia's budget for 2025. A report annexed to the 2027 finance bill puts it at TND 49.7 million, 46.1% of the recorded total.
 
 </div>
 

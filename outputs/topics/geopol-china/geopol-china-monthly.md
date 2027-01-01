@@ -1,13 +1,13 @@
 ---
-title: China activities — News, November – December 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: China activities — News, December 2026 – January 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 subject: geopol.china
-places: AGO; DJI; ETH; GAB; KEN; RWA; TZA; TGO; TUN; ZMB
-record: 88279998481b
+places: AGO; DJI; ETH; GAB; KEN; RWA; TZA; TUN; ZMB
+record: 01ffdab144bb
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#angola">Angola</a>
@@ -23,8 +23,6 @@ record: 88279998481b
 <a href="#rwanda">Rwanda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tanzania">Tanzania</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#togo">Togo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tunisia">Tunisia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -71,14 +69,6 @@ Djibouti's ruling party and the Chinese Communist Party said they plan a memoran
 
 <div class="bulletin-item" markdown="1">
 
-**[Unisound AI Technology: Inside Information — Business Update for the Third Quarter of 2026](https://ir.unisound.com/file/2026/11/23/20261123094632_8611.pdf)** — Unisound AI Technology Co., Ltd., 23 November 2026
-
-The Hong Kong-listed company reports third-quarter 2026 revenue of about RMB 344 million, up 53.3% on the year. It says it served an Ethiopian e-commerce firm with China Mobile. It plans overseas token sites in Malaysia and Ethiopia, with no date given.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Chinese AI Firm Unisound Eyes Ethiopia for Overseas Expansion](https://www.thereporterethiopia.com/53820/)** — The Reporter, 2 December 2026
 
 The Chinese AI company Unisound said in a voluntary filing on its third-quarter 2026 results that it plans an AI token resource site in Ethiopia. The filing gave no capital outlay, Ethiopian partners or timeline. It also lists overseas sites planned in Malaysia and elsewhere.
@@ -113,28 +103,6 @@ Ethiopia's AI Institute attended the first council meeting of the World AI Coope
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Government-Huawei memoranda signed at Shanghai, November 2026</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gabon/Technologie : trois protocoles d’accord signés avec Huawei à Shanghai - AGP - Agence Gabonaise de Presse](https://agpgabon.ga/gabon-technologie-trois-protocoles-daccord-signes-avec-huawei-a-shanghai/)** — Agence Gabonaise de Presse, 5 November 2026
-
-Gabon's government and Huawei signed three memoranda of understanding and a donation agreement in Shanghai on 4 November 2026, with President Oligui Nguema present, AGP reported. The memoranda cover public security, digital infrastructure and teaching platforms in public universities. The donation is AI teaching equipment for the university named after the president.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gabon : Huawei et l’État concluent trois accords pour accélérer la transformation numérique du pays](https://gaboninfos.com/gabon-huawei-etat-concluent-trois-accords-accelerer-transformation-numerique-pays/)** — Gabon Infos, 9 November 2026
-
-Gabon Infos reported on 9 November 2026 three memoranda between the Gabonese state and Huawei, signed in Shanghai. They cover fibre, Wi-Fi 6 and 5G for public universities, and AI training centres. The security accord covers smart urban surveillance, border-zone systems and linked security infrastructure.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Gabon-China agreements of November 2026, interministerial follow-up</p>
 
 <div class="bulletin-item" markdown="1">
@@ -152,7 +120,6 @@ A Gabonese minister said most accords signed with China in November 2026 are alr
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">World Artificial Intelligence Cooperation Organization agreement</p>
-
 
 
 <div class="bulletin-item" markdown="1">
@@ -233,22 +200,6 @@ Tanzania's communications minister went to Shanghai for the World Artificial Int
 
 </div>
 
-## Togo
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Ecobank and CIPS memorandum of understanding</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Estelle Komlan, Managing Director of Ecobank Togo: 'With CIPS, We Want to Make Payments to China Faster and Cheaper'](https://www.togofirst.com/en/banking/0211-20515-estelle-komlan-managing-director-of-ecobank-togo-with-cips-we-want-to-make-payments-to-china-faster-and-cheaper)** — Togo First, 2 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Ecobank signed an agreement with China's CIPS payment system in Beijing on 10 October 2026. The head of Ecobank Togo says the aim is direct access across its 34 African markets, with renminbi payments through fewer banks. Guinea has had indirect access via Bank of China since March 2026.
-
-</div>
-
-</div>
-
 ## Tunisia
 
 <div class="monthly-story" markdown="1">
@@ -269,22 +220,7 @@ Tunisia's National School of Administration signed a cooperation agreement with 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Zambia-China digital cooperation talks</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ZAMBIA AND CHINA DEEPEN COOPERATION IN ARTIFICIAL INTELLIGENCE AND DIGITAL TECHNOLOGY](https://www.mots.gov.zm/?p=8085)** — Zambia Ministry of Technology and Science, 9 November 2026
-
-Zambia's Ministry of Technology and Science asked China, including Huawei, to help build an AI-enabled data centre on 9 November 2026. It said existing Chinese-built data centres were designed for storage. The two sides agreed to meet again within weeks on a roadmap.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">World Artificial Intelligence Cooperation Organization (founding membership)</p>
-
 
 <div class="bulletin-item" markdown="1">
 

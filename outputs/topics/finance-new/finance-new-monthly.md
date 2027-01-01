@@ -1,17 +1,15 @@
 ---
-title: New investments — News, November – December 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: New investments — News, December 2026 – January 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 subject: finance.new
-places: DZA; AGO; BEN; BFA; BDI; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; SWZ; ETH; GMB; KEN; LSO; MDG; MWI; MLI; MRT; MAR; MOZ; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA
-record: c78cc087832b
+places: AGO; BEN; BFA; BDI; CPV; TCD; COM; CIV; COD; EGY; SWZ; ETH; KEN; LSO; MDG; MWI; MRT; MAR; MOZ; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; TZA; TGO; TUN; UGA
+record: 2eb052747a4d
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
-<a href="#algeria">Algeria</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#angola">Angola</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#benin">Benin</a>
@@ -26,11 +24,7 @@ record: c78cc087832b
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#comoros">Comoros</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#congo">Congo</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#djibouti">Djibouti</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dr-congo">DR Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -40,8 +34,6 @@ record: c78cc087832b
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#gambia">Gambia</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#lesotho">Lesotho</a>
@@ -49,8 +41,6 @@ record: c78cc087832b
 <a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#malawi">Malawi</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#mali">Mali</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritania">Mauritania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -72,8 +62,6 @@ record: c78cc087832b
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#sudan">Sudan</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#togo">Togo</a>
@@ -82,22 +70,6 @@ record: c78cc087832b
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#uganda">Uganda</a>
 </nav>
-
-## Algeria
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">World Bank start-up financing initiative</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[الجزائر في محادثات متقدمة مع البنك الدولي لتمويل الشركات الناشئة](https://asharqbusiness.com/financing-and-investment/155010/%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D9%81%D9%8A-%D9%85%D8%AD%D8%A7%D8%AF%D8%AB%D8%A7%D8%AA-%D9%85%D8%B9-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D9%8A-%D9%84%D8%AA%D9%85%D9%88%D9%8A%D9%84-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A7%D9%84%D9%86%D8%A7%D8%B4%D8%A6%D8%A9/)** — Asharq Bloomberg (الشرق بلومبرغ), 8 November 2026
-
-Algeria is in advanced talks with the World Bank on a start-up financing initiative, minister Noureddine Ouadah told Asharq Bloomberg on 8 November 2026. Launch is planned at the African Start-up Conference in Algiers on 5–7 December. Some Algerian start-ups are to raise over US$10m each. The minister said a 2026 research levy now has implementing texts: 1% of profits for firms with revenue above DZD 2bn.
-
-</div>
-
-</div>
 
 ## Angola
 
@@ -141,20 +113,6 @@ The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">PPMEC II national cadastre scale-up project (Netherlands)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[TERRA BÉNIN et PPMEC II pour accélérer la sécurisation foncière](https://fraternite.bj/terra-benin-et-ppmec-ii-pour-accelerer-la-securisation-fonciere/)** — Fraternite, 7 November 2026
-
-Benin's land agency ANDF launched the TERRA BÉNIN and PPMEC II programmes in Cotonou on 6 November 2026, Fraternité reported. They extend the national cadastre, which holds 643,993 registered parcels in 12 communes. TERRA BÉNIN's first phase (2025-2030) has USD 100 million from the World Bank and targets 1.5 million parcels in 14 communes. PPMEC II (2026-2031) has EUR 20 million from the Netherlands. It covers six more communes and the e-Foncier Bénin platform.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Netherlands grant for the ePME small-business platform (ADPME)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -172,14 +130,6 @@ The Dutch foreign ministry reports a EUR 778,132 grant to Benin's small business
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Digital acceleration project</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Disclosable Restructuring Paper - Burkina Faso Digital Acceleration Project (P177022)](https://documents1.worldbank.org/curated/en/099110226121071399/pdf/P177022-b6978c25-fc5b-4285-867e-1f5ecad3c2a0.pdf)** — World Bank, 2 November 2026
-
-A World Bank restructuring paper proposes moving EUR 20.2 million within Burkina Faso's digital credit to rural connectivity subsidies. The target would double from 500 to 1,000 underserved localities, with the credit total and the 2028 closing date unchanged. The paper puts disbursement at 12.5% and cites delays in procurement and other work.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -293,35 +243,11 @@ The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health 
 
 </div>
 
-## Congo
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital acceleration project</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Congo/Numérique : Le budget 2027 du Patn arrêté à plus de 18 milliards de Fcfa](https://www.aci.cg/congo-numerique-le-budget-2027-du-patn-arrete-a-plus-de-18-milliards-de-fcfa/)** — Agence Congolaise d'information (ACI), 21 November 2026
-
-The steering committee of Congo's digital acceleration project (PATN) approved a 2027 work plan and budget of FCFA 18.369 billion on 18 November 2026. The 2026 budget is FCFA 8.240 billion, revised down from more than FCFA 21 billion. The project is due to close in December 2027, and the E-Gouv platform is its main expected result.
-
-</div>
-
-</div>
-
 ## Cote d'Ivoire
 
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">AFRIGREEN facility for NuRAN rural site energy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AFRIGREEN Debt Impact Fund — NuRAN Wireless Côte d'Ivoire rural site energy facility, 2026](https://techafricanews.com/2026/12/01/stronger-site-economics-have-not-yet-closed-the-financing-gap-for-rural-4g/)** — AFRIGREEN Debt Impact Fund, 27 November 2026
-
-The investment committee of the AFRIGREEN Debt Impact Fund approved on 27 November 2026 a senior secured facility of up to EUR 10 million for NuRAN Wireless. It finances solar and storage systems at rural telecom sites in Côte d'Ivoire that serve MTN. Signing is targeted for January 2027. The record gives the commitment as US$11,625,000.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -333,59 +259,7 @@ NuRAN Wireless reported in a Form 6-K of 12 November 2026 that rural 2G-to-4G up
 
 </div>
 
-## Djibouti
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Public finance reform support project (AREFIP, French Development Agency)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Signature d'une convention de financement de 5 millions d'euros entre la République de Djibouti et l'Agence Française de Développement pour l'appui à la réforme des finances publiques — Djiblive — Agence & Média](https://news.djiblive.dj/fr/articles/signature-dune-convention-de-financement-de-5-millions-deuros-entre-la-republique-de-djibouti-et-lag)** — Djiblive, 21 November 2026
-
-Djiblive reported that Djibouti and the French Development Agency signed a EUR 5 million financing agreement on 21 November 2026. It funds a four-year public finance reform project.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">EU Global Gateway green and digital trade action for the Horn of Africa</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[EU, Ethiopia, Djibouti, Somalia and TradeMark Africa launch four-year Global Gateway partnership](https://trademarkafrica.com/eu-commits-e20-million-to-green-and-digital-trade-across-ethiopia-djibouti-and-somalia/)** — TradeMark Africa, 23 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a>
-
-On 23 November 2026 the European Union signed a EUR 20 million trade programme with Ethiopia, Djibouti and Somalia. TradeMark Africa will run it over four years, covering digital trade and transport systems and greener freight. It builds on a EUR 32 million EU corridor programme between Djibouti and Ethiopia.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[EU commits €20 million to green and digital trade across Ethiopia, Djibouti and Somalia](https://borkena.com/eu-commits-e20-million-to-green-and-digital-trade-across-ethiopia-djibouti-and-somalia/)** — Borkena, 25 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a>
-
-The EU committed €20 million in Addis Ababa on 25 November 2026 to a four-year Global Gateway programme with Ethiopia, Djibouti, Somalia and TradeMark Africa. It covers digital and green trade and transport systems. It extends the existing €32 million Djibouti–Ethiopia corridor programme.
-
-</div>
-
-</div>
-
 ## DR Congo
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Public-finance governance support, phase IV (AFD)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[RDC : adoption de trois projets de loi de ratification d’accords de financement (Conseil des ministres) - ACP](https://acp.cd/nation/rdc-adoption-de-trois-projets-de-loi-de-ratification-daccords-de-financement-conseil-des-ministres/)** — Agence Congolaise de Presse, 21 November 2026
-
-The Democratic Republic of the Congo's Council of Ministers adopted a bill ratifying credit CCD 120503Y from the French Development Agency. The credit is worth EUR 70 million for a project supporting computerised resource mobilisation.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -424,28 +298,6 @@ The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health 
 </div>
 
 ## Egypt
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">IFC equity investment in Nawy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[IFC — Nawy proptech equity investment, 2026](https://www.technotime.net/19568)** — IFC, 12 November 2026
-
-IFC approved up to US$20 million in equity for Nawy, an Egyptian property technology platform, on 12 November 2026. The agreements had not then been signed.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[IFC Approves $20 Million Equity Investment in Egypt's Proptech Platform Nawy](https://www.technotime.net/19568)** — Techno Time, 18 December 2026
-
-The International Finance Corporation approved up to US$20 million in equity for Egyptian property platform Nawy on 12 November 2026. Its disclosure still lists the investment as pending signature.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -511,6 +363,20 @@ Egypt's Bokra raised a US$7.4 million pre-Series A round led by Sawari Ventures,
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">IFC equity investment in Nawy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[IFC Approves $20 Million Equity Investment in Egypt's Proptech Platform Nawy](https://www.technotime.net/19568)** — Techno Time, 18 December 2026
+
+The International Finance Corporation approved up to US$20 million in equity for Egyptian property platform Nawy on 12 November 2026. Its disclosure still lists the investment as pending signature.
+
+</div>
+
+</div>
+
 ## Eswatini
 
 <div class="monthly-story" markdown="1">
@@ -561,56 +427,6 @@ Eswatini's state post and telecoms company plans to turn post offices into one-s
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">IFC investment in Kifiya Financial Technology</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[IFC Invests in Kifiya’s AI Infrastructure to Connect Capital to Africa’s Real Economy - Kifiya Financial Technology](https://kifiya.com/2026/11/05/ifc-invests-in-kifiyas-ai-infrastructure-to-connect-capital-to-africas-real-economy/)** — Kifiya Financial Technology, 5 November 2026
-
-Kifiya Financial Technology announced on 4 November 2026, at the Africa Financial Summit in Luanda, an investment agreement with IFC, its first investment in the company. The release says it will scale Kifiya's agricultural fintech and rural reach work. No amount was disclosed.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">EU Global Gateway green and digital trade action for the Horn of Africa</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[EU, Ethiopia, Djibouti, Somalia and TradeMark Africa launch four-year Global Gateway partnership](https://trademarkafrica.com/eu-commits-e20-million-to-green-and-digital-trade-across-ethiopia-djibouti-and-somalia/)** — TradeMark Africa, 23 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a>
-
-On 23 November 2026 the European Union signed a EUR 20 million trade programme with Ethiopia, Djibouti and Somalia. TradeMark Africa will run it over four years, covering digital trade and transport systems and greener freight. It builds on a EUR 32 million EU corridor programme between Djibouti and Ethiopia.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[EU commits €20 million to green and digital trade across Ethiopia, Djibouti and Somalia](https://borkena.com/eu-commits-e20-million-to-green-and-digital-trade-across-ethiopia-djibouti-and-somalia/)** — Borkena, 25 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a>
-
-The EU committed €20 million in Addis Ababa on 25 November 2026 to a four-year Global Gateway programme with Ethiopia, Djibouti, Somalia and TradeMark Africa. It covers digital and green trade and transport systems. It extends the existing €32 million Djibouti–Ethiopia corridor programme.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Eastern Africa Regional Digital Integration Project, second phase (Djibouti and Ethiopia)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ethiopia and World Bank Review Regional Digital Integration Project](https://techafricanews.com/2026/11/25/ethiopia-world-bank-review-regional-digital-integration-project/)** — TechAfrica News, 25 November 2026
-
-Ethiopia and the World Bank agreed a joint review of the Eastern Africa Regional Digital Integration Project, reported on 25 November 2026. The review is to examine whether to restructure activities and how to speed up implementation. It comes as the Ethiopia Digital Foundations Project closes.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">EIB loan and EU grant for Vodafone network expansion</p>
 
 <div class="bulletin-item" markdown="1">
@@ -645,59 +461,7 @@ The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health 
 
 </div>
 
-## Gambia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AfDB digital government project</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[EOI - Gambia - Capacity Development to Effectively Perform Oversight Functions Over Fintech - DIGEST](https://www.afdb.org/en/documents/eoi-gambia-capacity-development-effectively-98329)** — African Development Bank, 6 November 2026
-
-The African Development Bank posted an expression of interest on 6 November 2026 for a consultancy to build the capacity of Gambian institutions to oversee fintech. The assignment follows the Gambia's validated fintech policy. No award has been announced.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[EOI - Gambia - Digital Literacy Policy and Strategy Formulation - DIGEST](https://www.afdb.org/en/documents/eoi-gambia-digital-literacy-policy-strategy-98330)** — African Development Bank, 6 November 2026
-
-The African Development Bank posted an expression of interest on 6 November 2026 for a consultancy to formulate a National Digital Literacy Policy and a five-year strategy plan for the Gambia, covering 2027 to 2032. The scope includes an implementation roadmap, a financing plan and a monitoring framework. No award has been announced.
-
-</div>
-
-</div>
-
 ## Kenya
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Kenya Water and Health Asset Reliability grant (RVO)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya Water & Health Asset Reliability](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=NL-KVK-27378529-CIC26KES13)** — Netherlands Enterprise Agency (RVO), 18 November 2026
-
-The Netherlands Enterprise Agency has granted EUR 439,773 to a consortium led by Impacto B.V. in Kenya. The project applies data-driven asset management to water systems and health-facility sanitation at sites in Homa Bay, Kisumu and near Mombasa.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Sea Freight Horti Hub Kenya grant (RVO)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sea Freight Horti Hub Kenya](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=NL-KVK-27378529-CIC26KES08)** — Netherlands Enterprise Agency (RVO), 23 November 2026
-
-The Netherlands Enterprise Agency has committed EUR 408,674 to a Dutch-Kenyan cluster working on sea freight for Kenyan flowers and avocados. It combines cold-chain monitoring with traceability and residue-compliance data for European Union buyers.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -817,53 +581,7 @@ A Xinhua review dated December 2026 says Malawi and China signed a 300 million y
 
 </div>
 
-## Mali
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Netherlands-funded UNDP equipment grant to the justice ministry (PROSMED)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Modernisation de la justice, renforcement de l’État de droit : Le PNUD offre des équipements et des codes au département de la Justice](https://www.maliweb.net/economie/developpement/modernisation-de-la-justice-renforcement-de-letat-de-droit-le-pnud-3121305.html)** — Le Challenger via Maliweb, 9 November 2026
-
-Mali's Justice Minister, Mamoudou Kassogué, said on 5 November 2026 that an e-justice platform is going into operation. Its first services are digital criminal-record extracts and nationality certificates. UNDP handed over equipment and penal codes worth USD 493,193 under its Netherlands-supported PROSMED programme.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Netherlands (DGIS) via UNDP — Mali Ministry of Justice, e-justice IT equipment and penal codes (PROSMED), 2026](https://www.maliweb.net/economie/developpement/modernisation-de-la-justice-renforcement-de-letat-de-droit-le-pnud-3121305.html)** — Le Challenger via Maliweb, 9 November 2026
-
-UNDP handed Mali's Ministry of Justice IT equipment and new penal codes worth USD 493,193 on 5 November 2026. The Netherlands supports the PROSMED programme behind the gift. Laptops, tablets and internet modems are to equip the ministry's e-justice platform.
-
-</div>
-
-</div>
-
 ## Mauritania
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">WARDIP digital transformation programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[La commission des affaires économiques de l’Assemblée nationale examine deux projets de loi](https://ami.mr/fr/archives/306260)** — Agence mauritanienne d'information (AMI), 13 November 2026
-
-A National Assembly committee examined ratification of additional WARDIP financing. It also examined an IDA credit for social resilience.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[الجمعية الوطنية تصادق على مشروعي قانونين يتعلقان باتفاقيتي تمويل للصمود وشبكات الأمان والتحول الرقمي](https://web.archive.org/web/20261116235219/https://www.ami.mr/archives/273211)** — Agence Mauritanienne d'Information (AMI), 16 November 2026
-
-Mauritania's National Assembly adopted two bills on 16 November 2026 ratifying financing agreements with the International Development Association. One covers a social safety-net and resilience operation. The other is additional financing, signed on 16 September 2026, for the Digital Transformation in Africa project under the West Africa Regional Digital Integration Programme.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -918,50 +636,6 @@ Mauritania's public procurement regulator launched a three-year, US$2.11 million
 </div>
 
 ## Morocco
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">EBRD financing for the airports operator's digital transformation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[EBRD Project Summary Document 55857 — ONDA's digital transformation](https://www.ebrd.com/home/work-with-us/projects/psd/55857.html)** — European Bank for Reconstruction and Development, 23 November 2026
-
-The EBRD project summary describes a EUR 100 million programme for the Moroccan airports office ONDA, with EUR 80 million from the bank. It has a board date of 2 December 2026. The summary lists passenger-data protection and e-gate accessibility tests.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Aéroports : La BERD envisage un financement de 80 millions d’euros pour la digitalisation de l’ONDA](https://fnh.ma/articles/aeroports-la-berd-envisage-un-financement-de-80-millions-d-euros-pour-la-digitalisation-de-l-onda)** — Finances News Hebdo, 25 November 2026
-
-The EBRD is due to consider EUR 80 million for the digital transformation of Morocco's airports operator ONDA on 2 December 2026. The EUR 100 million programme covers 24 airports, with e-gates, cybersecurity and personal-data protection.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Direct Social Benefit project, social safety nets (World Bank)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Procurement Plan: Support to the Strengthening of Social Safety Nets for Human Development in Morocco Project (P507373), National Agency for Social Support](https://documents1.worldbank.org/curated/en/099112526082010201/pdf/P507373-9d05559a-da8c-4343-961f-bf2c47052308.pdf)** — World Bank, 25 November 2026
-
-The World Bank published a procurement plan for Morocco's National Social Support Agency. Its tables were revised on 25 November 2026. Purchases include IT equipment, Oracle database infrastructure, security and data-loss tools, and works on local offices.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[صفقات “غري أغري” بوكالة الدعم الاجتماعي](https://assabah.ma/968531.html)** — Assabah, 7 December 2026
-
-Assabah reported on 7 December 2026 that Morocco's National Social Support Agency had programmed MAD 40.1 million in purchases under a World Bank-published plan. A call centre awarded by direct contracting accounts for MAD 20.3 million. The plan also covers security monitoring, data-loss prevention, a security operations centre and cloud hosting.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1044,14 +718,6 @@ ThriveAgric and the International Finance Corporation signed an investment and a
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">African Development Bank loans for the Centre of Excellence for Biomedical Engineering and E-Health, Phase 2</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Communiqué of the Cabinet Meeting of 26 November 2026](https://www.primature.gov.rw/fileadmin/user_upload/Primature/Publications/Cabinet_Decisions/English/2026_Cabinet_Resolutions/Cabinet_Communique_26.11.2026.pdf)** — Office of the Prime Minister (Rwanda), 26 November 2026
-
-Rwanda's Cabinet was briefed on 26 November 2026 on mobile number portability, which includes mobile money wallets. It approved draft laws ratifying African Development Fund and AfDB loans for the Centre of Excellence for Biomedical Engineering and E-Health.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -1191,34 +857,6 @@ The World Bank reported on 16 December 2026 that Somalia's SCALED-UP project had
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Yoco Capital merchant-financing credit facility</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[South Africa’s Yoco Secures $100 Million Credit Facility to Expand SME Financing](https://techafricanews.com/2026/11/10/south-africa-yoco-secures-100-million-credit-facility-sme-financing/)** — Tech Africa News, 10 November 2026
-
-South African fintech Yoco secured a US$100 million credit facility from Victory Park Capital Advisors to expand its Yoco Capital merchant financing, Tech Africa News reported on 10 November 2026. Offers are pre-approved on merchants' sales data and repaid from daily takings. Yoco says it has provided more than R6.5 billion to over 40,000 merchants since 2018.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">UK FCDO grant for the AI Institute of South Africa and its hubs</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Southern Africa Bilateral - Building Sustainable AI Innovation Hubs](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=GB-GOV-1-400199-413)** — UK FCDO, 11 November 2026
-
-The UK Foreign, Commonwealth and Development Office reports in its IATI file a commitment of GBP 150,000 for South Africa. The grant sustains the AI Institute of South Africa and its four university AI hubs, at the request of the Department of Communications and Digital Technologies. It covers 2026 to 2030.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">EIB loan and EU grant for Vodafone network expansion</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1273,52 +911,7 @@ A list of ten South African fintechs to watch in 2027 has been published. It inc
 
 </div>
 
-## Sudan
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Proparco investment in Cashi</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Proparco partners with Cashi to expand access to essential financial services in Sudan](https://www.proparco.fr/en/news/proparco-partners-cashi-expand-access-essential-financial-services-sudan)** — Proparco, 9 November 2026
-
-Proparco announced on 9 November 2026 a EUR 600,000 investment in Cashi, a fintech serving Sudan. It is Proparco's first financing in Sudan. Proparco says Cashi's MyCashi wallet has 2.2 million registered users.
-
-</div>
-
-</div>
-
 ## Tanzania
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Concessional loan for an AI and digital technology training institute</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tanzania secures 441/-bn Korean loan for advanced ICT and AI University](https://businessinsider.co.tz/tanzania-secures-441-bn-korean-loan-for-advanced-ict-and-ai-university/)** — Business Insider Tanzania, 4 November 2026
-
-Tanzania's Ministry of Finance and Korea Eximbank signed a concessional loan of US$167.4 million (TSh441.12 billion) on 3 November 2026, from Korea's Economic Development Cooperation Fund. It finances a technology institute in Dodoma offering advanced training, including in AI. Korea Eximbank said it was the first EDCF project approved in 2026 and the first with support for AI.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">German financing commitment 2026 with a new Digital Transformation Centre phase</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Germany commits €116m to Tanzania’s infrastructure and business reforms](https://www.thecitizen.co.tz/tanzania/news/national/germany-commits-116m-to-tanzania-s-infrastructure-and-business-reforms-5681412)** — The Citizen, 23 November 2026
-
-The Citizen reported that Germany committed EUR 116 million to Tanzania at government negotiations in Berlin on 18 and 19 November 2026. The money is mostly loans for water and energy plus technical cooperation grants. It includes a new phase of the Digital Transformation Centre, with no amount stated.
-
-</div>
-
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1342,6 +935,7 @@ AfriqueMatin sets out the European Investment Bank's country loans within the EU
 
 
 </div>
+
 
 <div class="monthly-story" markdown="1">
 
@@ -1390,20 +984,6 @@ The African Development Bank approved a US$500,000 technical assistance grant to
 </div>
 
 ## Uganda
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Land Facility scoping for land-boundary spatial data (FCDO)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Buy-in for Land Facility - Uganda 26/27](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=GB-GOV-1-300555-425)** — UK Foreign, Commonwealth & Development Office (FCDO), 12 November 2026
-
-The UK Foreign, Commonwealth and Development Office has committed GBP 50,000 to Uganda's Ministry of Water and Environment. The money funds scoping work on spatial data for land boundaries, to support planning and natural-resource management.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 

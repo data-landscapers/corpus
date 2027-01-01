@@ -1,13 +1,13 @@
 ---
-title: Digital divides — News, November – December 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Digital divides — News, December 2026 – January 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 subject: include.divides
-places: AGO; BFA; CPV; CAF; TCD; CIV; COD; ERI; ETH; GHA; KEN; LBR; MLI; MUS; NAM; NGA; SEN; ZAF; SSD; SDN; TZA; ZWE
-record: cc8fe83e27a6
+places: AGO; BFA; CPV; CAF; TCD; CIV; COD; GHA; KEN; MLI; MUS; NGA; SEN; ZAF; SSD; SDN; TZA; ZWE
+record: b0e7be2fad59
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#angola">Angola</a>
@@ -24,21 +24,13 @@ record: cc8fe83e27a6
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dr-congo">DR Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#eritrea">Eritrea</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#ethiopia">Ethiopia</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#liberia">Liberia</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mali">Mali</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritius">Mauritius</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#namibia">Namibia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -56,21 +48,6 @@ record: cc8fe83e27a6
 </nav>
 
 ## Angola
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Commercial satellite access programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Angola seeks stronger technology, investment ties with Qatar: Minister](https://thepeninsulaqatar.com/article/10/11/2026/angola-seeks-stronger-technology-investment-ties-with-qatar-minister)** — The Peninsula Qatar, 10 November 2026
-
-Angola's minister Mário Oliveira invited Qatari investors into Angola's technology sector in November 2026. He spoke in an interview at the ITU Plenipotentiary Conference in Doha, The Peninsula reported. He said the Conecta Angola programme involves 71 small internet service providers, and ANGOSAT-2 serves Mozambique, Namibia, Zambia and South Africa. He added that the SADC Shared Satellite Programme, led by Angola, has secured eight ITU orbital positions.
-
-</div>
-
-</div>
-
 
 <div class="monthly-story" markdown="1">
 
@@ -218,52 +195,6 @@ DR Congo's universal service fund opened its first rural connectivity site at Nk
 
 </div>
 
-## Eritrea
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Active mobile connections (DataReportal)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digital 2027: Eritrea](https://datareportal.com/reports/digital-2027-eritrea)** — DataReportal (Kepios), 5 November 2026
-
-DataReportal's Digital 2027 report for Eritrea counts 741,000 internet users at the end of 2026, a penetration of 20.0%. It records 933,000 active cellular mobile connections, equal to 25.2% of the population. Social media user identities numbered 22,500 in October 2026, or 0.6% of the population.
-
-</div>
-
-</div>
-
-## Ethiopia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">8028 farmer hotline</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[De-Sludging Digital Public Service Delivery: A Data Analytics Approach](https://dil.uchicago.edu/working-papers/de-sludging-digital-public-service-delivery-a-data-analytics-approach/)** — Development Innovation Lab, University of Chicago, 13 November 2026
-
-A paper reported on 13 November 2026 analyses Ethiopia's 8028 farmer hotline, an interactive voice response service for agricultural advice. Funnel analysis and A/B tests of seven modifications found that three reduced attrition. Removing a multi-step registration process raised access to agricultural advice by 18%, and the government then dropped the data collection requirements.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AIRADE digital agricultural finance project</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Building the digital foundations for agricultural finance in Ethiopia](https://www.uncdf.org/article/9369/building-the-digital-foundations-for-agricultural-finance-in-ethiopia)** — UN Capital Development Fund, 13 November 2026
-
-UNCDF's AIRADE project published a baseline of its pilot regions on 13 November 2026. It runs with Ethiopia's Ministry of Agriculture and the Agricultural Transformation Institute and is funded by the Gates Foundation. It found that 96% of 389 surveyed farmers finance farming wholly from savings. Only 6% have obtained a loan, and 2 of 48 cooperatives have computers. UNCDF states grants of USD 1.8 million to the ministry and institute and USD 490,000 to Lersha. It plans links to Fayda and OpenAgriNet before the project closes in December 2026.
-
-</div>
-
-</div>
-
 ## Ghana
 
 <div class="monthly-story" markdown="1">
@@ -378,22 +309,6 @@ Samsung said over two million people bought its phones in Kenya on instalment pl
 
 </div>
 
-## Liberia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Internet penetration</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digital 2027: Liberia](https://datareportal.com/reports/digital-2027-liberia)** — DataReportal (Simon Kemp), 5 November 2026
-
-DataReportal published its Digital 2027 report for Liberia on 5 November 2026. It counts 1.90 million internet users at the end of 2026, a penetration of 32.2 per cent. It also counts 5.88 million mobile connections, equal to 99.9 per cent of the population, and 1.20 million social media identities.
-
-</div>
-
-</div>
-
 ## Mali
 
 <div class="monthly-story" markdown="1">
@@ -426,51 +341,7 @@ Mauritius launched the Assisted Digital Access Scheme at Montagne Blanche on 2 D
 
 </div>
 
-## Namibia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">MSME technology adoption survey</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[MSMEs are Connected, but the Digital Divide Remains](https://www.thevillager.com.na/national/2026/msmes-are-connected-but-the-digital-divide-remains/)** — The Villager (Namibia), 22 November 2026
-
-A national survey by Konrad-Adenauer-Stiftung and Survey Warehouse interviewed 688 Namibian micro, small and medium businesses. It found that 86% use smartphones, 21% use accounting software and 18% use cloud storage. The cost of equipment and software was the leading barrier for 56% of respondents, and about 24% said they use some form of AI.
-
-</div>
-
-</div>
-
 ## Nigeria
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AGENDA-WINNIG women's digital entrepreneurship project</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[CITAD trains 51 women, girls in digital entrepreneurship in Bauchi](https://citadradio.com.ng/2026/11/16/citad-trains-51-women-girls-in-digital-entrepreneurship-in-bauchi/)** — CITAD Radio, 16 November 2026
-
-CITAD trained 51 women and girls in digital entrepreneurship in Jama'are, Bauchi State, on 8 and 9 November 2026. It is the first batch of a Gates Foundation-backed project, with a target of 5,000 across Kano and Bauchi. The programme runs under CARE's SheConnects Digital Accelerator.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Device affordability</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[African smartphone shipments plunge 40%](https://www.itweb.africa/article/african-smartphone-shipments-plunge-40/xA9POvNEnGVqo4J8)** — ITWeb Africa, 23 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Omdia reported that African smartphone shipments fell 40% year on year in the third quarter of 2026. They fell to 13.7 million units from 22.8 million. Omdia forecasts a 23% fall for 2026.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -598,20 +469,6 @@ The Central Bank of Sudan said on 7 December 2026 that it had agreed with the Ce
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Adult internet use, Afrobarometer survey</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AD1251: Tanzania’s changing news landscape: Gains in digital media still leave many without access](https://www.afrobarometer.org/publication/ad1251-tanzanias-changing-news-landscape-gains-in-digital-media-still-leave-many-without-access/)** — Afrobarometer, 18 November 2026
-
-Afrobarometer published Dispatch 1251 on 18 November 2026, using its 2024 survey in Tanzania. It found that 30% of respondents own a phone that can reach the internet, and 64% never go online. 23% get no regular news.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Digital Futures programme for young people with disabilities</p>
 
 <div class="bulletin-item" markdown="1">
@@ -639,35 +496,6 @@ Enabel opened a call for proposals for grants of EUR 50,000 to 75,000 for girls'
 </div>
 
 ## Zimbabwe
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Customs duty on cellular phones</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Budget cuts duty on cellphones, electric vehicles](https://www.heraldonline.co.zw/budget-cuts-duty-on-cellphones-electric-vehicles/)** — The Herald, 19 November 2026
-
-Finance Minister Mthuli Ncube proposed on 19 November 2026 cutting customs duty on cellular phones from 25% to zero, in a ZiG358.3 billion budget. The Herald reports the duty on electric vehicles falls from 25% to 10%. The measures are budget proposals and are not yet enacted.
-
-</div>
-
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Smartphone ownership among mobile phone users</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Zimbabwe scraps mobile customs duty](https://itweb.africa/article/zimbabwe-scraps-mobile-customs-duty/kYbe9MXbBAnvAWpG)** — ITWeb Africa, 20 November 2026
-
-Zimbabwe's finance minister proposed in the 2027 National Budget to cut customs duty on mobile phones from 25% to zero. The ICT minister backs the measure, saying device cost is a barrier to digital inclusion. The budget gives the ICT ministry ZiG1 billion, double its 2026 allocation.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 

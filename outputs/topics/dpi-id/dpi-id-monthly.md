@@ -1,18 +1,16 @@
 ---
-title: Digital Identity and CRVS — News, November – December 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Digital Identity and CRVS — News, December 2026 – January 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 subject: dpi.id
-places: AGO; BEN; BWA; BFA; CPV; CAF; COM; COG; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MAR; MOZ; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: e91dc04b0dd1
+places: AGO; BWA; BFA; CPV; CAF; COM; COG; CIV; COD; EGY; GNQ; ETH; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MWI; MLI; MAR; MOZ; NGA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; UGA; ZMB; ZWE
+record: f6b3a70f77d4
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#angola">Angola</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -50,23 +48,15 @@ record: e91dc04b0dd1
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#libya">Libya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#madagascar">Madagascar</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mali">Mali</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#mauritania">Mauritania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mozambique">Mozambique</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#rwanda">Rwanda</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#sao-tome-and-principe">Sao Tome and Principe</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -84,8 +74,6 @@ record: e91dc04b0dd1
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#togo">Togo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#tunisia">Tunisia</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#uganda">Uganda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zambia">Zambia</a>
@@ -97,34 +85,6 @@ record: e91dc04b0dd1
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Civil and criminal identification bill</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[La nouvelle loi sur l'identification civile et criminelle consacre la carte d'identité comme document unique](https://fr.allafrica.com/stories/202611280192.html)** — Angola Press Agency (ANGOP), via AllAfrica, 27 November 2026
-
-Angola's National Assembly adopted the Law on Civil and Criminal Identification unanimously on 27 November 2026. The identity card becomes the single mandatory identification document, free on first issue. The law sets principles of legality, proportionality, minimisation and traceability for data in the identification database. It awaits publication in the official gazette.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Registo Eleitoral Oficioso 2026-2027</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Governo começa esta sexta-feira a preparar o registo eleitoral oficioso no exterior](https://www.novojornal.co.ao/politica/detalhe/governo-comeca-esta-sexta-feira-a-preparar-o-registo-eleitoral-oficioso-no-exterior-76331.html)** — Novo Jornal, 27 November 2026
-
-Angola's government began preparing the official electoral registration of citizens abroad on 27 November 2026, at a meeting of heads of diplomatic and consular missions in Luanda. The government says over five million adults have updated their registration since 15 June through 648 one-stop counters. It targets about 16 million by 31 March 2027.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Biometric electronic passport</p>
 
 <div class="bulletin-item" markdown="1">
@@ -132,22 +92,6 @@ Angola's government began preparing the official electoral registration of citiz
 **[Passaporte electrónico emitido nos consulados de Angola em Lisboa e São Paulo](https://opais.ao/politica/passaporte-electronico-emitido-nos-consulados-de-angola-em-lisboa-e-sao-paulo/)** — OPaís, 18 December 2026
 
 Angola's migration service said on 17 December 2026 that electronic passports will be issued at consulates once systems are installed. The first are Lisbon, Porto, Paris, São Paulo and Johannesburg. The service is to extend gradually to 85 missions.
-
-</div>
-
-</div>
-
-## Benin
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Biometric proof of life for pensioners</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ouverture d'une période complémentaire d'enrôlement pour la preuve de vie](https://travail.gouv.bj/communiques/ouverture-dune-periode-complementaire-denrolement-pour-la-preuve-de-vie-6b0d42e21e18f)** — Ministère du Budget et de la Fonction Publique (Bénin), 30 November 2026
-
-Benin's budget and civil service ministry announced on 30 November 2026 a supplementary enrolment period for digitalised proof of life. It applies to pensioners of the national pension fund FNRB, in Benin and abroad. Enrolment runs to 11 December 2026. Pensioners who struggle online can get help from the treasury directorate DGTCP.
 
 </div>
 
@@ -173,52 +117,6 @@ SekoTech published an explainer on the UN E-Government Survey 2026 on 4 December
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Unique electronic identifier</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Opération d’enregistrement de masse de l’identifiant unique : Le Capitaine Ibrahim TRAORÉ lance l’opération d’enrôlement](https://www.sidwaya.info/2026/11/11/operation-denregistrement-de-masse-de-lidentifiant-unique-le-capitaine-ibrahim-traore-lance-loperation-denrolement/)** — Sidwaya, 11 November 2026
-
-Burkina Faso's President launched mass enrolment in the electronic unique identifier register in Ouagadougou on 11 November 2026. Each person receives a free, random 12-digit number after photograph, fingerprint and iris capture at 160 sites and by mobile teams. The digital transition ministry says it replaces no existing identity document.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Registre de l'identifiant unique : Le Burkina Faso engage l'identification de sa population](https://lefaso.net/spip.php?article150706=)** — leFaso.net, 11 November 2026
-
-Burkina Faso launched mass enrolment in its Unique Identifier Register on 11 November 2026, Lefaso.net reported. Every resident, including foreigners in transit, is to receive an electronic identifier. Enrolment captures ten fingerprints and both irises. A pilot enrolled over 16,000 people, and a first count is due at the end of December 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burkina Faso – Enrôlement biométrique de masse : 2 400 agents déployés sur près de 12 000 sites](https://africa24tv.com/burkina-faso-enrolement-biometrique-de-masse-2-400-agents-deployes-sur-pres-de-12-000-sites/)** — Africa24 TV, 22 November 2026
-
-Burkina Faso began a mass biometric enrolment on 11 November 2026 to give each resident from age 5 a free twelve-digit unique identifier. The government is deploying 2,400 enrolment agents across about 12,000 planned sites, with a first batch of 966 biometric kits. A pilot had registered more than 16,000 people. Officials said the data will be hosted in the country.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burkina : 1 449 volontaires formés pour réussir l'enrôlement national](https://libreinfo.net/burkina-1-449-volontaires-formes-pour-reussir-lenrolement-national/)** — Libreinfo.net, 23 November 2026
-
-Burkina Faso's digital transition ministry began training 1,449 volunteers on 19 November 2026 for the national unique identifier enrolment, with the course running to 27 November. They are 483 supervisors and 966 kit operators recruited through the national volunteer programme. Minister Aminata Zerbo visited the training on 22 November.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burkina/Registre de l'identifiant unique : Le Nando ouvre la marche des opérations d'enrôlement](https://lefaso.net/spip.php?article151223)** — leFaso.net, 2 December 2026
-
-On 2 December 2026 Burkina Faso opened mass enrolment in the unique identifier register in the Nando region. The digital transition minister, Aminata Zerbo, chaired the ceremony in Koudougou. The president launched the national enrolment in Ouagadougou on 11 November 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Birth certificate as a condition of primary-school enrolment</p>
 
 <div class="bulletin-item" markdown="1">
@@ -231,19 +129,25 @@ The Norwegian Refugee Council published a briefing note on legal identity for di
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Unique electronic identifier</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina/Registre de l'identifiant unique : Le Nando ouvre la marche des opérations d'enrôlement](https://lefaso.net/spip.php?article151223)** — leFaso.net, 2 December 2026
+
+On 2 December 2026 Burkina Faso opened mass enrolment in the unique identifier register in the Nando region. The digital transition minister, Aminata Zerbo, chaired the ceremony in Koudougou. The president launched the national enrolment in Ouagadougou on 11 November 2026.
+
+</div>
+
+</div>
+
 ## Cape Verde
 
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">SISP remote electronic-signature status</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Deliberação n.º 46/CA/2026](https://boe.incv.cv/Bulletins/DownloadAct?id=114931)** — Agência Reguladora Multissetorial da Economia (ARME), 26 November 2026
-
-Cabo Verde's regulator ARME granted qualified status to SISP's remote electronic signature service. The status is valid for three years.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -272,20 +176,6 @@ Cabo Verde's regulator authorised SISP to manage remote electronic signatures, a
 </div>
 
 ## Comoros
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Identity requirement for MVola mobile-money accounts</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Conditions Générales d'Utilisation du Service TELCO MONEY (MVola)](https://www.mvola.km/wp-content/uploads/2026/11/Conditions-Generales-Utilisation.pdf)** — TELCO MONEY S.A., 1 November 2026
-
-Telco Money, the operator of the MVola mobile money service in the Comoros, published its general terms of use dated 1 November 2026. Checks scale with risk. Individuals provide an identity document and a phone check, and firms declare their beneficial owners. Records are kept for 10 years.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -318,34 +208,6 @@ Congo's finance ministry issued a circular on 24 December 2026 that voids the ol
 </div>
 
 ## Cote d'Ivoire
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">CI Identité app on the national register of natural persons</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[DPI Map (2026-11-12)](https://dpimap.org/data/)** — UCL Institute for Innovation and Public Purpose (IIPP), 6 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COM/COM-monthly.html" title="COM">Comoros</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CPV/CPV-monthly.html" title="CPV">Cape Verde</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ERI/ERI-monthly.html" title="ERI">Eritrea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GAB/GAB-monthly.html" title="GAB">Gabon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNQ/GNQ-monthly.html" title="GNQ">Eq. Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/STP/STP-monthly.html" title="STP">São Tomé</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-UCL's Institute for Innovation and Public Purpose released its DPI Map dataset on 6 November 2026. The African extract holds 1,843 indicator rows on digital ID, payments and data exchange across 54 states. Each row carries its own check date, from October 2024 to October 2026, and a source link.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Identity card enrolment from age 5</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Réforme de la CNI : L’ONECI ouvre ses accès aux enfants de 5 ans](https://www.linfodrome.com/societe/127887-reforme-de-la-cni-l-oneci-ouvre-ses-acces-aux-enfants-de-5-ans)** — Linfodrome, 21 November 2026
-
-Cote d'Ivoire's civil registration and identification office, ONECI, now enrols children from age 5 for the national identity card. The file needs an original nationality certificate and a birth extract under two years old. It also needs a copy of a parent's identity document and an enrolment stamp of FCFA 5,000.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -462,21 +324,6 @@ Civil registry offices in government-held North Kivu had been unable to issue bi
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Electronic customer identification checks in non-bank finance</p>
-
-
-<div class="bulletin-item" markdown="1">
-
-**[الرقابة المالية : طفرة في استخدام التحقق الإلكتروني «e-KYC».. والتوسع في الهوية الرقمية يدعم تقديم الخدمات المالية غير المصرفي](https://www.fintechgate.net/256737)** — بوابة التكنولوجيا المالية, 7 November 2026
-
-Fintechgate reported on 7 November 2026 that the head of Egypt's Financial Regulatory Authority, Islam Azzam, cited over 1.727 million e-KYC verifications and about 862,000 digital contracts by the end of October 2026. The figures compare with 354,000 verifications and 190,000 contracts at the end of 2025. He spoke at Cairo ICT 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">ePassport chip-read eKYC trial in the financial regulator's sandbox (Lumin Soft and Azimut Egypt)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -511,21 +358,46 @@ Egypt's Financial Regulatory Authority approved four companies in December 2026 
 
 </div>
 
-## Equatorial Guinea
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Modernisation of the document centre's identity and passport technology</p>
+<p class="monthly-story__name">Remote biometric verification for telecom services</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[El Ejecutivo aprueba la segunda propuesta para la modernización integral de CNEDOGE](https://www.guineaecuatorialpress.com/noticias/el_ejecutivo_aprueba_la_segunda_propuesta_para_la_modernizacion_integral_de_cnedoge)** — Oficina de Información y Prensa de Guinea Ecuatorial, 12 November 2026
+**[تأكيدا لليوم السابع.. الاتصالات تدرس باقات إنترنت مخفضة للمصريين بالخارج لاستخدام تطبيقات البنوك](https://www.youm7.com/story/2026/12/30/تأكيدا-لليوم-السابع-الاتصالات-تدرس-باقات-إنترنت-مخفضة-للمصريين-بالخارج/7674403)** — Youm7, 30 December 2026
 
-Equatorial Guinea's government approved on 11 November 2026 the second of three investment options to modernise CNEDOGE, which issues national identity documents and passports. The plan renews servers, storage, security, networks, power supply and biometric capture and issuing equipment, much of it in service since 2017. The initial invoice was revised 40% downward; the amount is not stated.
+Egypt's communications ministry told the telecom regulator to ease bank access for Egyptians abroad after banks restricted some services to Egyptian SIMs. Measures include remote eSIMs with biometric checks, while special data bundles are under study.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزارة الاتصالات تتيح للمصريين بالخارج الحصول على شرائح eSIM دون العودة إلى مصر](https://www.youm7.com/story/2026/12/30/وزارة-الاتصالات-تتيح-للمصريين-بالخارج-الحصول-على-شرائح-eSIM-دون/7674411)** — Youm7, 30 December 2026
+
+Egypt's ICT ministry says citizens abroad can now obtain an eSIM through mobile operators' apps, with biometric checks against the digital ID system. The step follows some banks limiting access to certain services to Egyptian mobile lines.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[الأولى في قطاع الاتصالات.. أورنچ تتيح إصدار وتفعيل شرائح eSIM لجميع المصريين بالخارج عبر تطبيق أورنچ سوبر آب Max it](https://www.youm7.com/story/2026/12/31/الأولى-في-قطاع-الاتصالات-أورنچ-تتيح-إصدار-وتفعيل-شرائح-eSIM/7675988)** — Youm7, 31 December 2026
+
+Orange Egypt began issuing and activating eSIMs remotely for Egyptians abroad through its Max it app. This lets them keep using banking and other services tied to Egyptian numbers.
+
+</div>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[تنظيم الاتصالات: إتاحة استخدام تطبيقات البنوك للمصريين بالخارج مجاناً](https://www.youm7.com/story/2026/12/31/تنظيم-الاتصالات-إتاحة-استخدام-تطبيقات-البنوك-للمصريين-بالخارج-مجاناً/7675858)** — Youm7, 31 December 2026
+
+A spokesperson for Egypt's telecom regulator explained arrangements for free use of banking apps by Egyptians abroad, after some banks limited access to Egyptian SIMs. He said a digital identity system lets them obtain an eSIM remotely.
 
 </div>
 
 </div>
+
+## Equatorial Guinea
 
 <div class="monthly-story" markdown="1">
 
@@ -549,14 +421,6 @@ Equatorial Guinea's consulate in Houston has received the first ordinary passpor
 
 <div class="bulletin-item" markdown="1">
 
-**[FaydaVerse Expands Beyond National ID Registration](https://capitalethiopia.com/2026/11/01/faydaverse-expands-beyond-national-id-registration/)** — Capital Newspaper, 1 November 2026
-
-Ethiopia's national ID programme has renamed itself FaydaVerse and joined Ethiopian Investment Holdings, its stakeholder engagement director told Capital on 1 November 2026. He said more than 52 million citizens have registered, registration machines have grown from under 100 to 15,000, and 150 institutions work with the programme. Other countries have asked it for digital public infrastructure services.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Experts call for shared standards to connect Africa’s digital public infrastructure](https://www.biometricupdate.com/202612/experts-call-for-shared-standards-to-connect-africas-digital-public-infrastructure)** — Biometric Update, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Experts at a UN Economic Commission for Africa webinar on 30 November 2026 reviewed a draft report on Africa's digital public infrastructure. They called for shared standards linking identity, payment and data exchange systems across countries. Panellists proposed mapping existing projects and a technical working group. One said the core problem is systems that do not work together.
@@ -568,48 +432,6 @@ Experts at a UN Economic Commission for Africa webinar on 30 November 2026 revie
 **[Ethiopia’s banks turn to Fayda digital ID for customer verification](https://www.biometricupdate.com/202612/ethiopias-banks-turn-to-fayda-digital-id-for-customer-verification)** — Biometric Update, 7 December 2026
 
 All 30 Ethiopian banks have integrated the Fayda digital ID, a Faydaverse representative told a webinar reported in December 2026. He cited more than 55.5 million registrations and 218 million authentications. Sector-specific tokens are being introduced so banks can verify customers without storing full Fayda numbers.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Faydaverse digital identity wallet</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[FaydaPass seeks to bring government documents into digital wallet](https://capitalethiopia.com/2026/11/22/faydapass-seeks-to-bring-government-documents-into-digital-wallet/)** — Capital Newspaper, 22 November 2026
-
-Faydaverse staff told the Capital newspaper, in a report of 22 November 2026, that nine government institutions have joined its FaydaPass digital wallet, including bodies for trade and transport. Education, agriculture and land administration institutions are in discussion. Electronic signatures, delegated access and consent management are planned, and citizens reach the free service with their Fayda digital ID.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Fayda enrolment of returning migrants at the Addis Ababa transit centre</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ethiopia’s Returnee Support Model Emerges as Regional Benchmark, Says IOM Officer](https://www.ena.et/web/eng/w/eng_9982178)** — Ethiopian News Agency (ENA), 25 November 2026
-
-Every returnee passing through the IOM transit centre in Addis Ababa now leaves with a Fayda digital ID and access to banking. The centre receives about 7,000 returnees a year, and many used to leave without identity documents.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Refugee and asylum-seeker registration</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sudan Situation: UNHCR Monthly External Update #124 - October 2026](https://data.unhcr.org/en/documents/download/125047)** — UNHCR, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
-
-UNHCR's October 2026 update says Sudan began issuing refugee identity cards in White Nile, where nearly 2,900 refugees received foreigner numbers. It also reports biometric registration in Chad and Fayda digital ID issuance at Ethiopia's Ura refugee site.
 
 </div>
 
@@ -662,38 +484,6 @@ The Gambia Immigration Department confirmed that its new national ID system coul
 </div>
 
 ## Ghana
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Ghana Card photocopy ban and verification service</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[NIA Taskforce launches nationwide crackdown on Ghana card photocopying from November 2](https://www.graphic.com.gh/news/general-news/nia-taskforce-launches-nationwide-crackdown-on-ghana-card-photocopying-from-november-2.html)** — Graphic Online, 1 November 2026
-
-Ghana's National Identification Authority began nationwide enforcement of L.I. 2523 on 2 November 2026 through a Biometric Verification Taskforce. Photocopying or visually inspecting a Ghana Card for a transaction is now an offence; institutions must verify through the authority's verification platform. Fines run from GH¢6,000 to GH¢24,000 for organisations and GH¢600 to GH¢6,000 for individuals.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Ghana Card</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[FALSE! 91% of Ghanaians have not received their Ghana Cards](https://ghana.dubawa.org/false-91-of-ghanaians-have-not-received-their-ghana-cards/)** — Dubawa Ghana, 5 November 2026
-
-Dubawa Ghana rated false, on 5 November 2026, the Communication Minister's claim that 91% of Ghanaians hold a Ghana Card. National Identification Authority data at 30 October 2026 show 20,610,948 enrolled and 19,575,078 cards issued. That is about 57% of the projected 2026 population.
-
-</div>
-
-</div>
-
-
-
-
 
 <div class="monthly-story" markdown="1">
 
@@ -809,48 +599,6 @@ Guinean officials closed a three-day workshop on 19 December 2026 to validate a 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Digital birth-notification system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Birth registration e-service reduces admin from months to days](https://identityweek.net/birth-registration-e-service-reduces-admin-from-months-to-days/)** — Identity Week, 2 November 2026
-
-Kenya's online birth registration service won gold at the Estonian Design Awards. Nearly 300,000 births had been registered through it by October 2026. Estonia's development agency ESTDEV funded the service, and one in five Kenyan births is currently unregistered each year.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Uncollected national identity cards</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[State turns to chiefs, e-Citizen to trace owners of uncollected IDs](https://nation.africa/kenya/news/state-turns-to-chiefs-e-citizen-to-trace-owners-of-uncollected-ids-5660290)** — Daily Nation, 6 November 2026
-
-The Daily Nation reported that Kenya's immigration department told a National Assembly committee on 5 November 2026 that at least 557,000 national ID cards are uncollected. Nearly 400,000 have waited over ten years. Chiefs and e-Citizen text alerts will be used to trace owners before voter registration opens in January 2027.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Huduma Namba (National Integrated Identity Management System)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya's Evolution from Digital ID to DPI (Grace Mutung'u), chapter 7 of Biometric Digital ID in Africa](https://doi.org/10.5040/9781350593923)** — Bloomsbury Academic, 16 November 2026
-
-Grace Mutung'u wrote chapter 7 of Biometric Digital ID in Africa (Bloomsbury, 2026), on Kenya. It traces the country's identification systems over the last century and the move from single-purpose digital ID systems in public agencies to digital public infrastructure. The chapter sets this against the 2010 Constitution and the funding that development agencies have given to ID systems.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Adults holding a Maisha Number (After Access survey)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -893,6 +641,42 @@ Biometric Update reported on 17 December 2026 on airport biometric deployments i
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National identity cards issued</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[8 million Gen Z not yet registered as voters ahead of 2027 polls](https://nation.africa/kenya/news/8-million-gen-z-not-registered-voters-ahead-of-2027-polls--11252240)** — Daily Nation, 17 December 2026
+
+Daily Nation reports that close to eight million eligible young Kenyans have not registered to vote. The electoral commission has added 3.3 million new voters, against its projection of 6.3 million before the August 2027 election.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Eastleigh national identity card drive</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Aadan Ducaale oo sheegay in Soomaalida Kenya ay taageeri doonaan Ruto doorashada 2027-ka](https://www.hiiraan.com/news/2026/Dec/wararka_maanta30-195992.htm)** — Hiiraan Online, 30 December 2026
+
+Kenya's Health Minister, Aden Duale, defended the issuing of national ID cards in the region, saying recent recipients are genuine Kenyan citizens. He also rejected Rigathi Gachagua's alleged targeting of Somali officials and predicted community support for President Ruto.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Aden Duale tells critics of Somali ID drive to go to hell](https://mountkenyatimes.co.ke/duale-somali-id-cards-eastleigh/)** — The Mt Kenya Times, 30 December 2026
+
+Kenya's health cabinet secretary, Aden Duale, answered critics of the national ID drive in Eastleigh, Nairobi. He said the Somali Kenyans queuing there are citizens with the same rights as others.
+
+</div>
+
+</div>
+
 ## Liberia
 
 <div class="monthly-story" markdown="1">
@@ -901,71 +685,9 @@ Biometric Update reported on 17 December 2026 on airport biometric deployments i
 
 <div class="bulletin-item" markdown="1">
 
-**[Liberia: LRRRC Sets November 4 For Launch Of Biometric Registration For Burkinabe Migrants in Four Counties - FrontPageAfrica](https://frontpageafricaonline.com/liberia-lrrrc-sets-november-4-for-launch-of-biometric-registration-for-burkinabe-migrants-in-four-counties/)** — FrontPageAfrica, 2 November 2026
-
-Liberia's refugee commission, the National Identification Registry and Immigration Service will register undocumented migrants, mainly Burkinabe nationals, in four counties. A launch ceremony is set for 4 November 2026, and registration runs from 5 November to 31 December. Enrolment is into the national biometric ID system.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[NIR Documents Burkinabè Migrants - Min. Sando Cites National Security, Electoral Integrity](https://analystliberiaonline.com/nir-documents-burkinabe-migrants-min-sando-cites-national-security-electoral-integrity/)** — The Analyst (Liberia), 1 December 2026
 
 Liberia's Deputy Information Minister Daniel Otis Sando toured enrolment centres in Grand Gedeh County on 29 November 2026. The National Identification Registry is enrolling Burkinabe migrants in four counties, taking fingerprints, photographs and personal information. He said the exercise is for security and electoral integrity and is not a prelude to deportation. A migrant representative said rumours kept some people away.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National identification system concession</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[US$52M ID Deal Faces Fresh Scrutiny](https://www.newerainquirer.com/article/29a1a5b7-1ba2-4dde-a435-3dae7102b0f6)** — The Inquirer (Liberia), 13 November 2026
-
-A House joint committee closed its third hearing on the US$52 million ID concession with OeSD International. The registry holds about 740,000 records after nine years, its director said. The committee awaits Justice Ministry answers before reporting.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[House Rejects US$52M National ID Deal](https://www.liberianobserver.com/news/house-rejects-us-52m-national-id-deal/article_ecd65d31-e686-4b92-9626-4d2fee6c9358.html)** — Liberian Observer, 18 November 2026
-
-Liberia's House of Representatives voted unanimously to reject a US$52 million biometric ID concession with OeSD International GmbH. It acted on an adverse joint committee report on procurement, revenue sharing, local participation and control of biometric data. The Biometric Update entry gives the committee's findings in more detail.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Liberian Parliament rejects $52M national digital ID contract proposal](https://www.biometricupdate.com/202611/liberian-parliament-rejects-52m-national-digital-id-contract-proposal)** — Biometric Update, 18 November 2026
-
-Liberia's House sent a $52 million biometric ID concession with Austria's OeSD International back to the president for renegotiation. A joint committee listed more than 40 deficiencies, including a PPCC order for open international bidding that was ignored. Minutes of a June meeting record World Bank officials' view that the existing ID system was a cheaper route.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Liberia: OeSD Concession Faces Senate Scrutiny as Lawmakers Weigh House Rejection](https://frontpageafricaonline.com/liberia-oesd-concession-faces-senate-scrutiny-as-lawmakers-weigh-house-rejection/)** — FrontPage Africa, 4 December 2026
-
-Liberian Senate committees examined the national ID concession with OeSD International on 2 December 2026, after the House rejected it in November. Senators questioned the single-sourcing, a data-centre charge of about US$19 million and enrolment costs left to government.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[House Makes U-Turn](https://www.liberianobserver.com/news/house-makes-u-turn/article_aa476732-a709-404e-99d7-e8c32313f273.html)** — Liberian Observer, 11 December 2026
-
-Liberia's House of Representatives voted unanimously on 10 December 2026 to approve a US$52 million national identification card concession with OeSD International GmbH. About three weeks earlier, lawmakers had rejected the agreement.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Senate passes OESD International national identification concession](https://verityonlinenews.com/senate-passes-oesd-international-national-identification-concession/)** — Verity News, 18 December 2026
-
-Liberia's Senate has passed a concession with OESD International for a national identity and civil registration system, Verity News reported on 18 December 2026. The vote was 20 in favour, three against and one abstention. The deal is structured as build, operate and transfer.
 
 </div>
 
@@ -994,6 +716,36 @@ Liberia's House held Contec Global in contempt on 3 December 2026 and ordered a 
 **[House Imposes Stringent Punishments On Contec Global Over Alleged False Claims](https://lina.micat.gov.lr/house-imposes-stringent-punishments-on-contec-global-over-alleged-false-claims/)** — Liberia News Agency, 4 December 2026
 
 Liberia's House of Representatives imposed contempt sanctions on Contec Global on 3 December 2026 and ordered the firm to publish apologies. The House had summoned it over national-security and financial concerns about its role in processing Liberian identification and official documents. The firm had claimed it was refused entry to the chamber.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National identification system concession</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liberia: OeSD Concession Faces Senate Scrutiny as Lawmakers Weigh House Rejection](https://frontpageafricaonline.com/liberia-oesd-concession-faces-senate-scrutiny-as-lawmakers-weigh-house-rejection/)** — FrontPage Africa, 4 December 2026
+
+Liberian Senate committees examined the national ID concession with OeSD International on 2 December 2026, after the House rejected it in November. Senators questioned the single-sourcing, a data-centre charge of about US$19 million and enrolment costs left to government.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[House Makes U-Turn](https://www.liberianobserver.com/news/house-makes-u-turn/article_aa476732-a709-404e-99d7-e8c32313f273.html)** — Liberian Observer, 11 December 2026
+
+Liberia's House of Representatives voted unanimously on 10 December 2026 to approve a US$52 million national identification card concession with OeSD International GmbH. About three weeks earlier, lawmakers had rejected the agreement.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Senate passes OESD International national identification concession](https://verityonlinenews.com/senate-passes-oesd-international-national-identification-concession/)** — Verity News, 18 December 2026
+
+Liberia's Senate has passed a concession with OESD International for a national identity and civil registration system, Verity News reported on 18 December 2026. The vote was 20 in favour, three against and one abstention. The deal is structured as build, operate and transfer.
 
 </div>
 
@@ -1029,52 +781,7 @@ Libya's Civil Registry Authority said on 21 December 2026 that the national numb
 
 </div>
 
-## Madagascar
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Izaho tokana 2.0 mass biometric registration</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[IDENTITÉ NUMÉRIQUE – Près de sept millions de personnes enrôlées dans le cadre du projet “Izaho Tokana”](https://www.2424.mg/identite-numerique-pres-de-sept-millions-de-personnes-enrolees-dans-le-cadre-du-projet-izaho-tokana)** — 2424.mg, 4 November 2026
-
-Madagascar's interior minister said on national television on 1 November 2026 that just under seven million adults have completed biometric enrolment under Izaho Tokana, the unique digital identifier project. Phase 2.0 resumed in September 2026 under the DECIM project, after PRODIGY closed in June. It begins in 16 districts and aims for 10 million enrolled by July 2027.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Digital Trust Authority (ANCN) and accreditation of trust service providers</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Webinaire Officiel ANCN | La signature électronique à Madagascar](https://fr.linkedin.com/posts/ugd-mg_confiancenum%C3%A9rique-esignature-pkimg-activity-7530955892696158208-uWTF)** — Unité de Gouvernance Digitale, 24 November 2026
-
-Madagascar's Digital Governance Unit, the national trust authority, announced a webinar for 1 December 2026 on electronic signatures. It invited institutions and would-be providers to hear the rules, the roadmap and the conditions for becoming a provider.
-
-</div>
-
-</div>
-
 ## Malawi
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Nzika Wallet mobile digital ID</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Malawi’s Nzika digital ID bounced at the bank](https://malawi24.com/2026/11/09/malawis-nzika-digital-id-bounced-at-the-bank/)** — Malawi24, 9 November 2026
-
-Some Malawian banks are refusing the Nzika digital ID wallet, Zodiak Online reported on 9 November 2026. The wallet launched on 16 September 2026. The Bankers Association of Malawi says it is still a pilot with one bank. The National Registration Bureau promised it the card's validity but set no compliance deadline.
-
-</div>
-
-</div>
-
 
 <div class="monthly-story" markdown="1">
 
@@ -1134,22 +841,6 @@ Securiport said on 16 December 2026 that Mali had extended its contract for avia
 
 </div>
 
-## Mauritania
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Refugee registration and biometric identity card</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Economic inclusion in Mauritania](https://reliefweb.int/attachments/2f094836-9a8d-55f7-ada8-d40d22df0fcd/UNHCR%20Mauritania%20-%20Economic%20Inclusion%20Factsheet.pdf)** — UNHCR, 1 November 2026
-
-A UNHCR factsheet of November 2026 says 68% of refugees in Mauritania use no formal financial service. Without a national identification number they cannot open a bank or mobile money account, or obtain a SIM card. The central bank first cited the refugee card as acceptable identification in December 2025.
-
-</div>
-
-</div>
-
 ## Morocco
 
 <div class="monthly-story" markdown="1">
@@ -1172,20 +863,6 @@ Morocco's finance minister defended the Hoyati identity app for pension members 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Single civil identification number</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mozambique: Registries and Notary Services' online portal offers criminal record certificates, vehicle and company registration services](https://clubofmozambique.com/news/mozambique-registries-and-notary-services-online-portal-offers-criminal-record-certificates-vehicle-and-company-registration-services/)** — Club of Mozambique, 30 November 2026
-
-Mozambique's Registries and Notary Services portal now issues criminal record certificates online, according to an announcement of 30 November 2026. It also offers vehicle registration, and covers over 75 per cent of legal-entity procedures.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Malawi–Mozambique electronic border pass</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1199,114 +876,6 @@ In April 2026 the government set 30 April as the deadline to clear half the pass
 </div>
 
 ## Nigeria
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">NIMC Identity Crime Enforcement Unit</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[NIN fraud: Arrests, data scandal renew security concerns](https://thesun.ng/nin-fraud-arrests-data-scandal-renew-security-concerns/)** — The Sun Nigeria, 4 November 2026
-
-NIMC's Identity Crime Enforcement Unit arrested suspected illegal NIN enrolment operators in Gwagwalada, Abuja, and elsewhere, and seized their equipment. The investigations covered illegal enrolment, unauthorised changes to identity records and extortion. NIMC has not said how many people were arrested or whether any records were affected; the arrest date is not stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">V-Pass airport identity verification</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria sets December 31 deadline for airlines to adopt V-Pass biometric checks](https://www.biometricupdate.com/202611/nigeria-sets-december-31-deadline-for-airlines-to-adopt-v-pass-biometric-checks)** — Biometric Update, 17 November 2026
-
-Nigeria's aviation ministry unveiled the V-Pass facial-verification system, linked to the national identity number, for domestic flights in Lagos on 16 November 2026. Airlines have until 31 December 2026 to integrate it. Verxid delivers it under a concession with FAAN, starting at the Lagos and Abuja domestic terminals. From 1 January 2027, passengers without a valid number are to be denied boarding.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[NITDA to write FAAN over v-Pass implementation](https://www.vanguardngr.com/2026/12/nitda-to-write-faan-over-v-pass-implementation/)** — Vanguard, 9 December 2026
-
-Nigeria's IT agency, NITDA, said the airports authority had not sought required IT clearance for its V-Pass biometric boarding system. NITDA will write to the authority for details. Airlines must comply by 31 December 2026, after which domestic passengers need a valid national identity number.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[FAAN Introduces Mandatory Biometric Verification, Including Facial Recognition, For Domestic Air Passengers In Nigeria From January 1](https://saharareporters.com/2026/12/30/faan-introduces-mandatory-biometric-verification-including-facial-recognition-domestic)** — Sahara Reporters, 30 December 2026
-
-Nigeria's airports authority, FAAN, says domestic air passengers must register for vPASS facial verification from 1 January 2027. Airlines will receive only the last six digits of the national identity number. Security agencies will be alerted to travellers on watch lists.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Passport Booklet Manufacturing Centre</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria targets May for local passport production](https://www.vanguardngr.com/2026/11/nigeria-targets-may-for-local-passport-production/)** — Vanguard, 20 November 2026
-
-Nigeria broke ground on a National Passport Booklet Manufacturing Centre in Abuja on 20 November 2026. The vendor Iris Smart is financing the plant, at about $70m, with no government money. The interior minister said it would make 6 million e-passport booklets a year from May 2027, against national demand of 1.8 to 2 million, and serve ECOWAS.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">NIN integration with health insurance records</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Why NIMC is linking Nigerians' identities across govt institutions](https://thesun.ng/why-nimc-is-linking-nigerians-identities-across-govt-institutions-coker-odusote-dg/)** — The Sun Nigeria, 27 November 2026
-
-In an interview published on 27 November 2026, the Director-General of Nigeria's National Identity Management Commission said the health insurance numbers of 147 million NIN holders have been linked to their NIN. Tax identification numbers are being linked next. She said WhatsApp pre-enrolment is due the following week and that the commission has over 34,000 enrolment agents.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Biometric voter accreditation system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[2027: INEC Tests BVAS, IReV in Mock Election, Vows No Repeat of 2023 Glitch](https://www.thisdaylive.com/2026/11/28/2027-inec-tests-bvas-irev-in-mock-election-vows-no-repeat-of-2023-glitch/)** — ThisDay, 28 November 2026
-
-Nigeria's electoral commission INEC held a nationwide mock accreditation and electronic result transmission exercise in 17,676 polling units on 28 November 2026. It tested upgraded BVAS devices, the IReV results portal and a new result form, Form eEC8A, with built-in validation rules. INEC says it bought 57,000 new BVAS devices for the elections of 16 January 2027.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Amupitan: Hold Me, INEC Responsible for Any Glitch in 2027 Elections](https://www.thisdaylive.com/2026/12/29/amupitan-hold-me-inec-responsible-for-any-glitch-in-2027-elections/)** — ThisDay, 29 December 2026
-
-Nigeria's electoral commission chairman says he will be responsible for any technical failure in transmitting 2027 results. He said the commission has replaced voter accreditation device batteries and cut the number of voters per device from 1,250 to 850.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Jigawa State Residents Identity Management Agency (JISRIMA)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Jigawa launches database campaign to capture residents' identity](https://thesun.ng/jigawa-launches-database-campaign-to-capture-residents-identity/)** — The Sun Nigeria, 29 November 2026
-
-Jigawa State in Nigeria launched a 90-day National Identification Number enrolment campaign with the national identity commission, reported on 29 November 2026. The state's residents identity agency says it has recorded 1,742,133 additional enrolments since 2024. The campaign prepares for a state residents registration project.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1336,6 +905,20 @@ The Norwegian Refugee Council's Abuja office opened a national tender on 30 Nove
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Downloadable digital replacement voter card</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[INEC Extends PVC Collection to Jan 7, Opens Downloadable Option Till Eve of Election](https://www.thisdaylive.com/2026/12/30/inec-extends-pvc-collection-to-jan-7-opens-downloadable-option-till-eve-of-election/)** — ThisDay, 30 December 2026
+
+Nigeria's electoral commission, INEC, has moved the deadline for collecting voter cards from 31 December 2026 to 7 January 2027. Voters with transfers or replacements can print downloadable cards until 15 January.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1360,6 +943,28 @@ Nigeria's identity commission, NIMC, said its public key infrastructure will be 
 **[NIMC Secures Triple ISO Certification, Strengthens Nigeria's Digital ID System](https://nationalperiscope.com/2026/12/09/nimc-secures-triple-iso-certification-strengthens-nigerias-digital-id-system/)** — National Periscope, 9 December 2026
 
 Nigeria's National Identity Management Commission says it has gained certification to three ISO standards. They cover information security, business continuity and privacy management. It says it is the first organisation in the country certified for all three as one integrated system.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">V-Pass airport identity verification</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NITDA to write FAAN over v-Pass implementation](https://www.vanguardngr.com/2026/12/nitda-to-write-faan-over-v-pass-implementation/)** — Vanguard, 9 December 2026
+
+Nigeria's IT agency, NITDA, said the airports authority had not sought required IT clearance for its V-Pass biometric boarding system. NITDA will write to the authority for details. Airlines must comply by 31 December 2026, after which domestic passengers need a valid national identity number.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[FAAN Introduces Mandatory Biometric Verification, Including Facial Recognition, For Domestic Air Passengers In Nigeria From January 1](https://saharareporters.com/2026/12/30/faan-introduces-mandatory-biometric-verification-including-facial-recognition-domestic)** — Sahara Reporters, 30 December 2026
+
+Nigeria's airports authority, FAAN, says domestic air passengers must register for vPASS facial verification from 1 January 2027. Airlines will receive only the last six digits of the national identity number. Security agencies will be alerted to travellers on watch lists.
 
 </div>
 
@@ -1407,33 +1012,31 @@ The police commissioner for Nigeria's Federal Capital Territory ordered hotels a
 
 </div>
 
-## Rwanda
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Digital identity enrolment</p>
+<p class="monthly-story__name">Biometric voter accreditation system</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Digital ID registration resumes in all districts](https://www.newtimes.co.rw/article/40514/news/technology/digital-id-registration-resumes-in-all-districts)** — The New Times, 17 November 2026
+**[Amupitan: Hold Me, INEC Responsible for Any Glitch in 2027 Elections](https://www.thisdaylive.com/2026/12/29/amupitan-hold-me-inec-responsible-for-any-glitch-in-2027-elections/)** — ThisDay, 29 December 2026
 
-Rwanda's national identity agency NIDA resumed Single Digital ID registration in all districts on 17 November 2026, for people who missed the first exercise. Registration runs to 16 January 2027. It had been suspended on 7 October. Irembo staff assist with self-service verification at sector level, and NIDA photography is free.
-
-</div>
+Nigeria's electoral commission chairman says he will be responsible for any technical failure in transmitting 2027 results. He said the commission has replaced voter accreditation device batteries and cut the number of voters per device from 1,250 to 850.
 
 </div>
-
-## Sao Tome and Principe
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Biometric identity enrolment at five embassies</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Serviços de Identificação Civil vão ser emitidos em cinco embaixadas de STP na diáspora](https://www.glebatv.st/todas-noticias/servicos-de-identificacao-civil-vao-ser-emitidos-em-cinco-embaixadas-de-stp-na-diaspora)** — Gleba TV, 13 November 2026
+**[‘Rig and die’: Nigeria’s controversial campaign against voter fraud](https://clubofmozambique.com/news/rig-and-die-nigerias-controversial-campaign-against-voter-fraud/)** — Club of Mozambique, 30 December 2026
 
-The registry directorate handed over biometric enrolment kits for missions in Gabon, Cabo Verde, Equatorial Guinea, Morocco and China. Diaspora citizens will get ID cards and passports abroad. Installation starts in December 2026 under the World Bank-financed STP Digital project.
+Nigeria's "rig and die" election slogan drew warnings that it could incite violence. Brandwatch counted more than 200,000 mentions on X. The electoral commission rejected claims that its BVAS devices can be logged out remotely.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[NDC to INEC: Publish BVAS Directive, Name 11 States Now](https://www.thisdaylive.com/2026/12/31/ndc-to-inec-publish-bvas-directive-name-11-states-now/)** — ThisDay, 31 December 2026
+
+A Nigerian opposition party asked the electoral commission to publish the directive behind a reported reconfiguration of voter accreditation devices in 11 states. The request came ahead of the January 2027 presidential election.
 
 </div>
 
@@ -1444,14 +1047,6 @@ The registry directorate handed over biometric enrolment kits for missions in Ga
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Emergency plan to strengthen civil-status management</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[État civil : 77 % des 629 centres déjà équipés du logiciel de gestion, selon le directeur général de l’ANEC - APS](https://aps.sn/etat-civil-77-des-629-centres-deja-equipes-du-logiciel-de-gestion-selon-le-directeur-general-de-lanec/)** — Agence de Presse Sénégalaise (APS), 16 November 2026
-
-Senegal's civil registry agency ANEC said on 16 November 2026 that its certified civil-status software is in 77% of the 629 centres at home. It will extend to consular posts abroad from early 2027, and the diaspora function is built and awaiting tests. National consultations on civil status are set for 5 to 12 December 2026.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -1513,13 +1108,13 @@ Senegal's telecoms and digital ministry said on 15 December 2026 that a digital 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Mandatory linking of bank accounts to a TIN or NIN</p>
+<p class="monthly-story__name">ECOWAS biometric identity card (ENBIC), Sierra Leone issue</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Government of Sierra Leone to Require Bank Accounts to Be Linked to TIN or National ID Numbers](https://sierraloaded.sl/news/govt-require-bank-accounts-linked-tin-id/)** — Sierraloaded, 28 November 2026
+**[NCRA Director General Announces Passport-Free Regional Travel for Sierra Leoneans with ECOWAS Biometric ID Cards from January 1, 2027](https://thecalabashnewspaper.com/archives/67490)** — The Calabash Newspaper, 31 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-Sierra Leone's FY2027 budget statement proposes that bank accounts be linked to a Taxpayer Identification Number or National Identification Number, reported on 28 November 2026. The aim is to compare transaction data with tax returns. The statement also proposes that e-commerce operators register with the National Revenue Authority. It gives no implementation process or deadline.
+Sierra Leone's civil registration authority says holders of the ECOWAS biometric ID card may travel within the bloc without a passport from 1 January 2027. It puts the share of people with a National Identification Number at about 93%.
 
 </div>
 
@@ -1529,69 +1124,19 @@ Sierra Leone's FY2027 budget statement proposes that bank accounts be linked to 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">HUBIYE consent-based verification platform</p>
+<p class="monthly-story__name">National ID requirement for students and teachers</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Somalia puts Hubiye national ID verification platform into operation](https://www.biometricupdate.com/202611/somalia-puts-hubiye-national-id-verification-platform-into-operation)** — Biometric Update, 2 November 2026
+**[Soomaaliya oo qorshaynaysa in maaddooyinka imtixaanka dugsiga sare laga dhigo sagaal](https://www.hiiraan.com/news/2026/Dec/wararka_maanta31-196005.htm)** — Hiiraan Online, 31 December 2026
 
-Somalia's National Identification and Registration Authority announced in late October 2026 that its Hubiye ID verification platform is in operation. Service providers check credentials against the national database by one-time-password consent. Integration is free for now, though the authority says some providers may eventually pay. UNDP put Hubiye at 25 integrated services and about 1.2 million citizens in May 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National passport</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Somalia Unveils New EAC-Aligned Passport In Uganda](https://www.dawan.africa/news/somalia-unveils-new-eac-aligned-passport-in-uganda)** — Dawan Africa, 26 November 2026
-
-Somalia showed samples of its new third-generation electronic passport to EAC immigration heads in Kampala. It is made of polycarbonate to ICAO standards and comes in ordinary, service and diplomatic types. Somalia proposes its ID card as an EAC travel document. No launch date was given.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Somalia to Begin Issuing East African Community E-Passport in January 2027](https://www.eac.int/press-releases/148-immigration-and-labour/3632-somalia-to-begin-issuing-east-african-community-e-passport-in-january-2027)** — East African Community, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
-
-Somalia will start issuing the East African Community e-Passport in January 2027, its Chief of Immigration said in Kampala on 26 November 2026. The passport will be linked to the national ID system, now required for a passport. Burundi, Kenya, Rwanda, Uganda and Tanzania already issue it.
+A Somali national examinations conference recommended linking student registration and certificates to national ID. It also recommended digital systems for exam numbering and marking, and a question bank.
 
 </div>
 
 </div>
 
 ## South Africa
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">RICA section 40 SIM-registration amendment</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Fake SIMS hold SA to ransom](https://www.citizen.co.za/news/opinion/fake-sims-hold-sa-to-ransom/)** — The Citizen, 3 November 2026
-
-In The Citizen, Johan van Graan argued that SIM cards registered in bulk to false identities hamper police work on ransom kidnappings. Justice Minister Mmamoloko Kubayi promised tougher RICA enforcement from 1 July 2026; by 9 October no results had been reported, he wrote. He cites 27 SIM-crime investigations since 2020, with one arrest.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Passport requirement for foreign nationals' SIM registration</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Government working on legislation to deactivate some phones in SA](https://www.citizen.co.za/news/kubayi-says-legislation-to-deactivate-some-phones-in-sa/)** — The Citizen, 19 November 2026
-
-South Africa's Inter-Ministerial Committee on Migration said on 19 November 2026 that legislation is coming to deactivate untraceable basic phones. Mobile operators have until the end of November 2026 to bring SIM registration into RICA compliance. The committee also named a cap on SIMs registered per person and enforcement through Operation Shanela.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1637,6 +1182,20 @@ The South African Revenue Service began the next phase of facial biometric ident
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Birth registration within 30 days</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Recorded live births, 2025](https://www.statssa.gov.za/publications/P0305/P03052025.pdf)** — Statistics South Africa, 14 December 2026
+
+Statistics South Africa has published its release on live births recorded in 2025. It counts 814,636 births registered for the year, 84.7% of them within 30 days, and puts completeness at 90%.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Government Printing Works e-passport production system</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1653,20 +1212,6 @@ South Africa's Government Printing Works is tendering for a new system to produc
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Refugee and returnee registration and identity documents</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sudan Situation: UNHCR Monthly External Update #124 - October 2026](https://data.unhcr.org/en/documents/download/125047)** — UNHCR, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
-
-UNHCR's October 2026 update says Sudan began issuing refugee identity cards in White Nile, where nearly 2,900 refugees received foreigner numbers. It also reports biometric registration in Chad and Fayda digital ID issuance at Ethiopia's Ura refugee site.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Simprints research on face recognition for young children</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1680,56 +1225,6 @@ Simprints won an OpenAI Foundation grant for three years of research on offline 
 </div>
 
 ## Sudan
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Foreign Number system for refugees</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[معتمدية اللاجئين تعكف على إصدار بطاقات اللجوء تمهيدا لتسليمها للاجئين بولاية النيل الأبيض](https://almasarnews.com/33203-2/)** — المسار نيوز, 8 November 2026
-
-Sudan's refugee commission said on 8 November 2026 that it had resumed asylum cards in White Nile State. It began printing more than 2,800 for registered refugees who hold foreigner identification numbers.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sudan Situation: UNHCR Monthly External Update #124 - October 2026](https://data.unhcr.org/en/documents/download/125047)** — UNHCR, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
-
-UNHCR's October 2026 update says Sudan began issuing refugee identity cards in White Nile, where nearly 2,900 refugees received foreigner numbers. It also reports biometric registration in Chad and Fayda digital ID issuance at Ethiopia's Ura refugee site.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Smart identity card upgrade (Mühlbauer)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[مدير السجل المدني بالإنابة يبحث مع شركة مولباور ألالمانية تسريع تطوير البطاقة الشخصية](https://almasarnews.com/39227-2/)** — المسار نيوز, 16 November 2026
-
-Sudan's acting civil registry director met the German company Mühlbauer and representatives of CDS about upgrading the smart personal identity card. The meeting reviewed progress and the company's plan, and discussed how to speed up the work.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">E-passport production centre, Sudanese embassy in Doha</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[رئيس الوزراء يدشن مركز إنتاج الجواز الإلكتروني بالسفارة السودانية بالدوحة ويوجّه بتسهيل الإجراءات للمواطنين](https://sudan.gov.sd/%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d9%88%d8%b2%d8%b1%d8%a7%d8%a1-%d9%8a%d8%af%d8%b4%d9%86-%d9%85%d8%b1%d9%83%d8%b2-%d8%a5%d9%86%d8%aa%d8%a7%d8%ac-%d8%a7%d9%84%d8%ac%d9%88%d8%a7%d8%b2-%d8%a7%d9%84/)** — Government of the Republic of the Sudan, 30 November 2026
-
-Sudan's prime minister, Kamil Idris, inaugurated an e-passport production centre at the Sudanese embassy in Doha on 30 November 2026. The centre also processes the national number for Sudanese abroad. He ordered simpler procedures and shorter waiting times.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1759,6 +1254,28 @@ Sudan's telecoms regulator and the Bar Association agreed on 2 December 2026 to 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fee exemption for displaced people reissuing lost national numbers</p>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[حصاد 2026 وخارطة 2027.. وزير الموارد البشرية يكشف عن دعم نقدي لـ 332 ألف أسرة وعودة 77 ألف مواطن طوعاً ومساعٍ لرفع الرواتب](https://www.suna.sd/posts/tkryr-354)** — Sudan News Agency (SUNA), 31 December 2026
+
+Sudan's human resources and social welfare minister reported cash support to 332,906 households in 2026 through banking and electronic channels. His 2027 priorities include launching a unified social registry.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الموارد البشرية والتنمية الاجتماعية:5 أولويات لعمل الوزارة خلال العام 2027](https://www.suna.sd/posts/ozyr-almoard-albshry-oaltnmy-alagtmaaay5-aoloyat-laaml-alozar-khlal-alaaam-2027)** — Sudan News Agency (SUNA), 31 December 2026
+
+Sudan's human resources and social welfare minister said a unified social registry will be launched in 2027. He also expects the Bayan civil service digitisation platform to be linked to states and federal units that year.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1774,30 +1291,22 @@ Sudan's police launched an identity card for foreign nationals of Sudanese origi
 
 </div>
 
-## Tanzania
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">NIDA Wallet</p>
+<p class="monthly-story__name">Electronic passport issuance</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Tanzania Unveils New National ID Card And NIDA Wallet](https://cioafrica.co/tanzania-unveils-new-national-id-card-and-nida-wallet/)** — CIO Africa, 19 November 2026
+**[قيادة الجوازات تتفقد مراكز الإصدار وتؤكد استمرار العمل على مدار الساعة](https://www.suna.sd/posts/kyad-algoazat-ttfkd-mrakz-alasdar-otokd-astmrar-alaaml-aal-mdar-alsaaa)** — Sudan News Agency (SUNA), 30 December 2026
 
-Tanzania's National Identification Authority unveiled a new national ID card and a phone-based NIDA Wallet on 18 November 2026, with EMPTECH as technology partner. The card has eight information sections, against four before. As at 29 October 2026, 27,648,911 people were registered and 1,832,683 printed cards had not been collected.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tanzania unveils next-generation national eID and NIDA wallet](https://identityweek.net/tanzania-unveils-next-generation-national-eid-and-nida-wallet/)** — Identity Week, 30 November 2026
-
-Tanzania's National Identification Authority unveiled a next-generation national eID card and the NIDA Wallet, reported on 30 November 2026. Prime Minister Mwigulu Nchemba attended the ceremony. EMPTECH is the technology partner. NIDA cites five personalisation machines producing 2,800 cards an hour. Wallet integration of health insurance, driving licences and transport is to be phased in.
+Senior police officials in Sudan inspected electronic passport centres, where issuing windows operate around the clock despite crowding at some sites. They said all pending passports would be printed and delivered.
 
 </div>
 
 </div>
 
+## Tanzania
 
 <div class="monthly-story" markdown="1">
 
@@ -1899,115 +1408,7 @@ WACREN, Eko-Konnect and DAASI International have started work on BonafID. It is 
 
 </div>
 
-## Tunisia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National identity card (version 01001)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PRADO: Tunisia - National Identity Card (TUN-BO-01001)](https://www.consilium.europa.eu/prado/en/TUN-BO-01001/index.html)** — Council of the European Union, 16 November 2026
-
-The Council of the EU's PRADO register lists Tunisia's national identity card as document TUN-BO-01001, first issued in 2008 and valid indefinitely. The entry describes a card of 86 by 54 millimetres, with a green fluorescent overprint visible only under ultraviolet light. It records the exact first-issue date of this model as not known.
-
-</div>
-
-</div>
-
 ## Uganda
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">NIRA disaster-recovery and business-continuity site</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Report of the Public Accounts Committee (Commissions, Statutory Authorities and State Enterprises) on the Report of the Auditor General on the Audited Accounts of the National Identification and Registration Authority for the Audit Year Ended December 2025](https://www.parliamentwatch.ug/media/OSASE1-26__Report_on_NIRA_Audited_Accounts_for_2025.pdf)** — Parliament of Uganda, 1 November 2026
-
-Uganda's parliamentary accounts committee reported in November 2026 on the identification authority's 2025 audit. The Auditor General had found about 17 million applicants still without cards in October 2025, and 4.3 million new applicants without identity numbers. The authority has no disaster-recovery site, and its move to the MOSIP platform stood at 40 per cent.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Nationwide refugee verification exercise, 2026</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PS Kakooza assesses refugee verification progress in Kiryandongo](https://opm.go.ug/ps-kakooza-assesses-refugee-verification-progress-in-kiryandongo/)** — Office of the Prime Minister, 3 November 2026
-
-Uganda's Office of the Prime Minister reported in November 2026 that biometric verification had reached 15.24% of refugees and asylum seekers at Kiryandongo settlement. The government runs the national exercise with UNHCR every two years.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sudan Situation: UNHCR Monthly External Update #124 - October 2026](https://data.unhcr.org/en/documents/download/125047)** — UNHCR, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a>
-
-UNHCR's October 2026 update says Sudan began issuing refugee identity cards in White Nile, where nearly 2,900 refugees received foreigner numbers. It also reports biometric registration in Chad and Fayda digital ID issuance at Ethiopia's Ura refugee site.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National identification number and the taxpayer number</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[NIN is TIN](https://ura.go.ug/en/nin-is-tin/)** — Uganda Revenue Authority, 10 November 2026
-
-The Uganda Revenue Authority explains that the National Identification Number now serves as the Tax Identification Number for individual taxpayers. Cabinet approved the change on 31 August 2026, following an amendment to the Tax Procedures Code Act in 2025/26. The authority says separate identifiers had left duplicate and fragmented taxpayer records.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Bank verification of borrowers' marital status with NIRA</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Matrimonial property loan disputes: Banks turn to NIRA](https://www.monitor.co.ug/uganda/news/national/matrimonial-property-loan-disputes-banks-turn-to-nira-5669142)** — Daily Monitor, 13 November 2026
-
-Banks and NIRA are working on a way for lenders to check borrowers' marital status before approving loans. Banks have lost court cases over matrimonial property pledged without both spouses' consent.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Secure Identification System</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Uganda: New National Identification and Registration Authority (NIRA) system set to tighten security in banking transactions](https://www.africa-newsroom.com/press/uganda-new-national-identification-and-registration-authority-nira-system-set-to-tighten-security-in-banking-transactions)** — Parliament of Uganda, 18 November 2026
-
-Internal Affairs Minister Ephraim Kamuntu told Parliament on 18 November 2026 that banks must integrate the National Security Information System of the national ID authority NIRA. Customer data is then retrieved from the NIRA database by ID number. As at 28 October 2026, 10 of 107 partner institutions were transacting on it. MPs objected to the cost to customers of the interim letter.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Uganda National Root Certification Authority</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Uganda Establishes National Root Certification Authority for Secure Digital Services](https://techafricanews.com/2026/11/19/uganda-establishes-national-root-certification-authority/)** — Tech Africa News, 19 November 2026
-
-Uganda's National Information Technology Authority completed the key-generation and signing ceremony for its national public key infrastructure, reported on 19 November 2026. The ceremony created a National Root Certification Authority and an issuing authority under the UDAP-GovNet project. It is the basis for verifiable electronic signatures. The ceremony date is not stated.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 

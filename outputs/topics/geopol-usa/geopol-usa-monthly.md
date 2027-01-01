@@ -1,13 +1,13 @@
 ---
-title: US / hyperscaler activities — News, November – December 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: US / hyperscaler activities — News, December 2026 – January 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 subject: geopol.usa
-places: CPV; CAF; COD; ERI; SWZ; GHA; KEN; LBY; MDG; MOZ; NGA; SOM; ZAF; SSD; SDN; ZMB; ZWE
-record: 66487ab9858f
+places: CPV; CAF; COD; ERI; SWZ; KEN; LBY; MOZ; NGA; SOM; ZAF; SSD; SDN; ZMB; ZWE
+record: 3bb782d90a5a
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#cape-verde">Cape Verde</a>
@@ -20,13 +20,9 @@ record: 66487ab9858f
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#eswatini">Eswatini</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#ghana">Ghana</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#libya">Libya</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mozambique">Mozambique</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -75,6 +71,14 @@ Congress has passed an export bill that would require firms from eight African c
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[What's in the chip bill that Trump says he won't sign?](https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/)** — CBS News, 30 December 2026
+
+A US bill barring licences for advanced AI processors to China and other countries of concern is set to become law without President Trump's signature. Both chambers of Congress passed it unanimously.
+
+</div>
+
 </div>
 
 ## DR Congo
@@ -99,6 +103,14 @@ Congress has passed an export bill that would require firms from eight African c
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[What's in the chip bill that Trump says he won't sign?](https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/)** — CBS News, 30 December 2026
+
+A US bill barring licences for advanced AI processors to China and other countries of concern is set to become law without President Trump's signature. Both chambers of Congress passed it unanimously.
+
+</div>
+
 </div>
 
 ## Eritrea
@@ -115,6 +127,14 @@ Congress has passed an export bill that would require firms from eight African c
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[What's in the chip bill that Trump says he won't sign?](https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/)** — CBS News, 30 December 2026
+
+A US bill barring licences for advanced AI processors to China and other countries of concern is set to become law without President Trump's signature. Both chambers of Congress passed it unanimously.
+
+</div>
+
 </div>
 
 ## Eswatini
@@ -128,22 +148,6 @@ Congress has passed an export bill that would require firms from eight African c
 **[‘Google political rift almost cost us Nvidia deal’](https://www.eswatiniobserver.com/eswatini-google-dispute-nvidia-investment-khumalo/)** — Eswatini Observer, 20 December 2026
 
 Eswatini's commerce minister, Manqoba Khumalo, said on 20 December 2026 that the dispute over the Google agreement nearly cost the country its Nvidia partnership. Nvidia's representatives asked whether they would be treated the same way. A week earlier the ICT minister had said an agreement with Nvidia to upgrade the national data centre was signed.
-
-</div>
-
-</div>
-
-## Ghana
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">USTDA-funded Vanu base-station feasibility study</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[U.S. Challenges China's Dominance in African Telecom Markets](https://insidetowers.com/u-s-challenges-chinas-dominance-in-african-telecom-markets/)** — Inside Towers, 19 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
-
-The US is backing rivals to Huawei and ZTE in African telecoms, Inside Towers reported on 19 November 2026, citing African Business. In May 2026 the US Trade and Development Agency began funding a feasibility study. It covers about 1,500 Vanu base stations for Benin, Côte d'Ivoire, Ghana and Nigeria. The article also cites a USD 100 million US loan to Africell in September.
 
 </div>
 
@@ -211,33 +215,11 @@ Congress has passed an export bill that would require firms from eight African c
 
 </div>
 
-</div>
-
-## Madagascar
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Judicial cooperation agreement with the United States against cybercrime</p>
-
 <div class="bulletin-item" markdown="1">
 
-**[CYBERCRIMINALITÉ - Les États-Unis renforcent la coopération judiciaire](https://www.lexpress.mg/2026/11/cybercriminalite-les-etats-unis.html)** — L'Express de Madagascar, 9 November 2026
+**[What's in the chip bill that Trump says he won't sign?](https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/)** — CBS News, 30 December 2026
 
-Madagascar and the United States signed a judicial cooperation agreement against cybercrime on 6 November 2026 in Washington. Madagascar's justice minister signed with Jeanine Pirro, US prosecutor for the District of Columbia. Pirro heads the Scam Center Strike Force. A US Justice Department report credited FBI cooperation with dismantling 13 scam centres in Madagascar.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">US extradition request in the Madagascar NFT scam-centre case</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Le ministère de la Justice affirme ne pas avoir engagé de poursuites contre les cinq Africains réclamés par Washington avant la demande d’extradition](https://www.2424.mg/cyberescroquerie-le-ministere-de-la-justice-affirme-navoir-jamais-engage-de-poursuites-contre-les-cinq-africains-recherches-par-washington)** — 2424.mg, 13 November 2026
-
-Madagascar's Ministry of Justice said on 13 November 2026 that it had brought no proceedings against five Africans wanted by Washington before the extradition request. It said two had never entered the country and three arrived in January 2025. A Malaysian described as the network's leader is in prison there.
+A US bill barring licences for advanced AI processors to China and other countries of concern is set to become law without President Trump's signature. Both chambers of Congress passed it unanimously.
 
 </div>
 
@@ -303,6 +285,14 @@ Congress has passed an export bill that would require firms from eight African c
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[What's in the chip bill that Trump says he won't sign?](https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/)** — CBS News, 30 December 2026
+
+A US bill barring licences for advanced AI processors to China and other countries of concern is set to become law without President Trump's signature. Both chambers of Congress passed it unanimously.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -358,6 +348,14 @@ Congress has passed an export bill that would require firms from eight African c
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[What's in the chip bill that Trump says he won't sign?](https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/)** — CBS News, 30 December 2026
+
+A US bill barring licences for advanced AI processors to China and other countries of concern is set to become law without President Trump's signature. Both chambers of Congress passed it unanimously.
+
+</div>
+
 </div>
 
 ## Sudan
@@ -371,6 +369,14 @@ Congress has passed an export bill that would require firms from eight African c
 **[Zimbabwe, Sudan and six other African countries may need a US licence for AI chips](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/)** — Innovation Village, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ERI/ERI-monthly.html" title="ERI">Eritrea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a>
 
 Congress has passed an export bill that would require firms from eight African countries under US arms embargoes to hold a licence to rent advanced AI chips. President Trump said on 24 December that he would sign it. Commerce Department rules would follow within 60 days of enactment.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[What's in the chip bill that Trump says he won't sign?](https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/)** — CBS News, 30 December 2026
+
+A US bill barring licences for advanced AI processors to China and other countries of concern is set to become law without President Trump's signature. Both chambers of Congress passed it unanimously.
 
 </div>
 
@@ -403,6 +409,14 @@ USNN World News analysed released USAID correspondence on funding sought for inf
 **[Zimbabwe, Sudan and six other African countries may need a US licence for AI chips](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/)** — Innovation Village, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ERI/ERI-monthly.html" title="ERI">Eritrea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a>
 
 Congress has passed an export bill that would require firms from eight African countries under US arms embargoes to hold a licence to rent advanced AI chips. President Trump said on 24 December that he would sign it. Commerce Department rules would follow within 60 days of enactment.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[What's in the chip bill that Trump says he won't sign?](https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/)** — CBS News, 30 December 2026
+
+A US bill barring licences for advanced AI processors to China and other countries of concern is set to become law without President Trump's signature. Both chambers of Congress passed it unanimously.
 
 </div>
 

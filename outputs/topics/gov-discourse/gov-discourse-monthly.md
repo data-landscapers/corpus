@@ -1,18 +1,16 @@
 ---
-title: Public debate and participation in policymaking — News, November – December 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Public debate and participation in policymaking — News, December 2026 – January 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 subject: gov.discourse
-places: DZA; AGO; BWA; BFA; CMR; CPV; CAF; TCD; COM; CIV; EGY; ETH; GAB; GMB; GHA; GIN; GNB; KEN; MWI; MRT; MAR; NGA; RWA; SEN; SYC; SOM; SSD; TZA; TUN; ZMB; ZWE
-record: fb249e655d3c
+places: DZA; BWA; BFA; CMR; CPV; CAF; TCD; COM; CIV; COD; EGY; GAB; GMB; GHA; GIN; KEN; MDG; MRT; MAR; NGA; RWA; SEN; SYC; SOM; SSD; TZA; ZMB; ZWE
+record: 06214b53a87e
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#algeria">Algeria</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#angola">Angola</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -30,9 +28,9 @@ record: fb249e655d3c
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#egypt">Egypt</a>
+<a href="#dr-congo">DR Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#ethiopia">Ethiopia</a>
+<a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gabon">Gabon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -42,11 +40,9 @@ record: fb249e655d3c
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#guinea">Guinea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#guinea-bissau">Guinea-Bissau</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#malawi">Malawi</a>
+<a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritania">Mauritania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -66,8 +62,6 @@ record: fb249e655d3c
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tanzania">Tanzania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#tunisia">Tunisia</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zambia">Zambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zimbabwe">Zimbabwe</a>
@@ -84,22 +78,6 @@ record: fb249e655d3c
 **[Algeria: Securing civic space in the digital age](https://www.article19.org/resources/algeria-securing-civic-space-in-the-digital-age/)** — ARTICLE 19, 18 December 2026
 
 Algeria is building digital institutions without matching rights safeguards, ARTICLE 19 said in December 2026. It cites prosecutions for online posts. It also points to broad state exemptions from data protection and no full AI framework.
-
-</div>
-
-</div>
-
-## Angola
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Capital-markets regulator's online consultation system (SICCP)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[COMUNICADO](https://www.cmc.ao/pt-pt/node/2615)** — Comissão do Mercado de Capitais, 1 November 2026
-
-Angola's Capital Markets Commission opened a consultation on a draft regulation for derivatives and trade repositories, from 24 November to 18 December 2026. Comments could be sent only through its online consultation system.
 
 </div>
 
@@ -285,20 +263,6 @@ A court in Comoros freed Facebook page administrator Tavel Le Mzé on 23 Decembe
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Press regulator and cybersecurity agency roadmap against disinformation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[L’ANP et l’ANSSI s’accordent sur une feuille de route contre la désinformation](https://www.aip.ci/cote-divoire-aip-lanp-et-lanssi-saccordent-sur-une-feuille-de-route-contre-la-desinformation/)** — Agence Ivoirienne de Presse, 4 November 2026
-
-Côte d'Ivoire's press regulator ANP and cybersecurity agency ANSSI agreed on 21 October 2026 to prepare a joint roadmap against disinformation and digital threats. It covers prevention capacity and the protection of the ANP's information systems.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Civil-society digital rights and online safety initiative</p>
 
 <div class="bulletin-item" markdown="1">
@@ -325,36 +289,23 @@ The UN Development Programme trained about 80 young people from eleven Sahel and
 
 </div>
 
+## DR Congo
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Media regulator's ban on content about the FRN</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RDC : RSF dénonce le durcissement des restrictions du CSAC sur la couverture de la guerre dans l’Est](https://actualite.cd/2026/12/31/rdc-rsf-denonce-le-durcissement-des-restrictions-du-csac-sur-la-couverture-de-la-guerre)** — ACTUALITE.CD, 31 December 2026
+
+Reporters Without Borders criticised the DRC media regulator, CSAC. It says CSAC is tightening limits on coverage of the war in the east. It cites a December list of about a hundred social media accounts. It also cites reports of some 2,000 to platforms.
+
+</div>
+
+</div>
+
 ## Egypt
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Council of State digital transformation plan</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[رئيس مجلس الدولة: التوسع في التقاضي الإلكتروني يستهدف تحقيق عدالة إدارية ناجزة](https://www.youm7.com/story/2026/11/8/%D8%B1%D8%A6%D9%8A%D8%B3-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D8%AF%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D8%AA%D9%88%D8%B3%D8%B9-%D9%81%D9%8A-%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B6%D9%8A-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%AA%D8%AD%D9%82%D9%8A%D9%82-%D8%B9%D8%AF%D8%A7%D9%84%D8%A9/7610749)** — اليوم السابع, 8 November 2026
-
-Mahmoud Ibrahim Abu al-Dahab, president of Egypt's Council of State, said on 8 November 2026 that the electronic litigation pilot is widening. It will now cover the administrative court for education and its annexes, and the disciplinary court for health. The announcement came during a session of the administrative judiciary court's ninth circuit.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Prosecutions over online expression, rights-group count</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[التقرير النصف سنوي: أنماط الملاحقة بسبب التعبير الرقمي في مصر خلال النصف الأول من 2026](https://tbian.org/%d8%a7%d9%84%d8%aa%d9%82%d8%b1%d9%8a%d8%b1-%d8%a7%d9%84%d9%86%d8%b5%d9%81-%d8%b3%d9%86%d9%88%d9%8a-%d8%a3%d9%86%d9%85%d8%a7%d8%b7-%d8%a7%d9%84%d9%85%d9%84%d8%a7%d8%ad%d9%82%d8%a9-%d8%a8%d8%b3%d8%a8/)** — تبيان, 16 November 2026
-
-The Tibyan Foundation recorded 458 prosecutions over digital expression in Egypt in the first half of 2026. They covered activists, people posting about prices or police abuses, and content creators accused of breaching family values. The foundation asked parliament to narrow the laws used.
-
-</div>
-
-</div>
-
 
 <div class="monthly-story" markdown="1">
 
@@ -412,31 +363,18 @@ Egypt's Minister of Local Development said on 20 December 2026 that a single pla
 
 </div>
 
-## Ethiopia
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Media authority licensing of independent outlets</p>
+<p class="monthly-story__name">Media regulator's review of Grand Theft Auto 6</p>
+
+
 
 <div class="bulletin-item" markdown="1">
 
-**[Ethiopia suspends The Reporter indefinitely in escalating assault on independent media](https://cpj.org/2026/11/ethiopia-suspends-the-reporter-indefinitely-in-escalating-assault-on-independent-media/)** — Committee to Protect Journalists, 5 November 2026
+**[تنظيم الاتصالات: دراسة التعامل الفنى مع GTA 6 ولا قرار بحجب اللعبة حاليا](https://www.youm7.com/story/2026/12/30/تنظيم-الاتصالات-دراسة-التعامل-الفنى-مع-GTA-6-ولا-قرار/7673905)** — Youm7, 30 December 2026
 
-Ethiopia's Media Authority suspended the publisher of The Reporter indefinitely on 2 November 2026, covering its print editions and digital platforms. The regulator cited reports harming national interests but named no specific article, CPJ reported on 5 November. CPJ called for the suspension to be lifted.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Communications disruption in Tigray</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Safaricom Restores 250 Ethiopia Network Sites After Tigray Conflict Disruption](https://sableafrica.com/safaricom-restores-250-ethiopia-network-sites-after-tigray-conflict-disruption/)** — Sable, 6 November 2026
-
-Safaricom Ethiopia has restored about 250 network sites in Tigray. They were shut for about a week in late September 2026 during fighting. Its chief executive told investors on 5 November that the impact was now very limited. The situation remained somewhat volatile.
+Egypt's telecom regulator said it has not decided to block the game GTA 6 and is studying technical options. It noted that the game can be played from discs without an internet connection.
 
 </div>
 
@@ -502,21 +440,21 @@ Representatives of national and regional internet governance forums met in Nairo
 
 </div>
 
-## Ghana
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Supreme Court challenge to the false-news provisions of Act 29 and Act 775</p>
+<p class="monthly-story__name">World Press Freedom Index position</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Afenyo-Markin calls for repeal of Section 208 of Criminal Offences Act](https://gna.org.gh/2026/11/afenyo-markin-calls-for-repeal-of-section-208-of-criminal-offences-act/)** — Ghana News Agency, 8 November 2026
+**[Presidential Media Dinner: Barrow calls for positive image as GPU demands progress](https://thepoint.gm/africa/gambia/headlines/presidential-media-dinner-barrow-calls-for-positive-image-as-gpu-demands-progress)** — The Point, 31 December 2026
 
-Minority Leader Alexander Afenyo-Markin called for repeal of Section 208 of Ghana's Criminal Offences Act on 7 November 2026, GNA reported. The section covers false news likely to cause alarm. The Minority is also weighing repeal of Section 76 of the Electronic Communications Act. The Minority Leader said defamation should be handled through civil action.
+The Gambia held its presidential media dinner. The Press Union asked what three years of these dinners had changed. President Barrow urged the media to project a positive image. His Chief of Staff warned that AI can fake voices and video.
+
+</div>
 
 </div>
 
-</div>
+## Ghana
 
 <div class="monthly-story" markdown="1">
 
@@ -586,6 +524,28 @@ Guinea's culture ministry announced on 10 December 2026 measures against online 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Proceedings against four adolescents at Danaya over social-media remarks about the president</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Siguiri : trois jeunes filles interpellées pour des propos jugés offensants envers le Chef de l’État sur les réseaux sociaux](https://mediaguinee.com/2026/12/siguiri-trois-jeunes-filles-interpellees-pour-des-propos-juges-offensants-envers-le-chef-de-letat-sur-les-reseaux-sociaux/)** — Mediaguinee, 13 December 2026
+
+Three young women were arrested in Guinea's Siguiri prefecture on 12 December 2026 over social media posts about the President. A prosecutor general had instructed that proceedings be brought.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Siguiri : après avoir été pardonnés par le chef de l’État, les quatre mineurs de Danaya regagnent leur village sous escorte officielle](https://mediaguinee.com/2026/12/siguiri-apres-avoir-ete-pardonnes-par-le-chef-de-letat-les-quatre-mineurs-de-danaya-regagnent-leur-village-sous-escorte-officielle/)** — Mediaguinee, 30 December 2026
+
+Four adolescents held over social media remarks judged insulting to Guinea's head of state were freed on 29 December. Their release followed a presidential pardon.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Communication authority suspension of three artists' social-media accounts</p>
 
 <div class="bulletin-item" markdown="1">
@@ -623,22 +583,6 @@ Guinea's media regulator banned live broadcasting of people arrested or question
 **[Réseaux sociaux : la HAC interdit la diffusion en direct d’images de personnes interpellées ou entendues par la justice](https://mediaguinee.com/2026/12/reseaux-sociaux-la-hac-interdit-la-diffusion-en-direct-dimages-de-personnes-interpellees-ou-entendues-par-la-justice/)** — Mediaguinee, 18 December 2026
 
 Guinea's media regulator banned live broadcasts of people under arrest or questioning on 18 December 2026. It warned that offending pages could be blocked nationwide. Telecoms regulators and internet providers would help.
-
-</div>
-
-</div>
-
-## Guinea-Bissau
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Public consultation on the Air Code amendments</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[consulta pública do projeto de alterações ao Código Aéreo da Guiné-Bissau](https://www.aacgb.gw/artigo.php?id=22)** — Autoridade de Aviação Civil da Guiné-Bissau, 11 November 2026
-
-Guinea-Bissau's civil aviation authority opened draft amendments to the Air Code for public suggestions. The period ran for 15 working days from 11 November 2026.
 
 </div>
 
@@ -706,6 +650,38 @@ Kenyan opposition leader Rigathi Gachagua has ruled out talks the electoral comm
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Sifuna warns IEBC against 2027 vote theft, vows to defend victory](https://www.standardmedia.co.ke/politics/article/2001565048/sifuna-warns-iebc-against-2027-vote-theft-vows-to-defend-victory)** — The Standard, 29 December 2026
+
+Nairobi senator Edwin Sifuna warned Kenya's electoral commission against interference ahead of the 2027 elections. He said his movement and the Opposition were ready to engage it over the proposed use of Miru Systems technology.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[IEBC tender cleared, new hurdles emerge: Why battle over 2027 election technology is far from over](https://nation.africa/kenya/news/iebc-tender-cleared-battle-2027-election-technology-far-over-11264134)** — Daily Nation, 30 December 2026
+
+Kenya's procurement review board dismissed challenges by Smartmatic and Laxton, clearing the electoral commission to proceed with Miru Systems' Sh14.3 billion election technology tender. Opposition leaders question the process and have threatened protests unless the deal is dropped.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Court stops IEBC from signing Sh14.3bn Miru Systems election technology deal](https://www.standardmedia.co.ke/national/article/2001565174/court-stops-iebc-from-signing-sh143bn-miru-systems-election-technology-deal)** — The Standard, 31 December 2026
+
+Kenya's High Court has stopped the electoral commission from signing its Sh14.3 billion election technology contract with Miru Systems. The order holds while the court hears Smartmatic's challenge to the award.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[IEBC to opposition: Respect the board decision on election technology tender](https://nation.africa/kenya/news/politics/iebc-to-opposition-respect-the-board-decision-on-election-technology-tender-11264412)** — Daily Nation, 31 December 2026
+
+Kenya's electoral commission told the United Opposition to challenge the election technology tender ruling in the High Court instead of protesting. Its chairman said the commission will proceed to award the tender to Miru Systems.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -736,17 +712,17 @@ Women were the target in 78% of 444 online abuse cases documented by KICTANet's 
 
 </div>
 
-## Malawi
+## Madagascar
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Open Government Partnership National Action Plan 2025-2028</p>
+<p class="monthly-story__name">National Concertation digital platform and fokontany tablets</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[MALAWI LAUNCHES 2026–2029 OPEN GOVERNMENT PARTNERSHIP NATIONAL ACTION PLAN](https://www.malawivoice.com/2026/11/18/malawi-launches-2026-2029-open-government-partnership-national-action-plan/)** — Malawi Voice, 18 November 2026
+**[Concertation nationale : Les tablettes destinées aux consultations à la base désormais au complet](https://midi-madagasikara.mg/concertation-nationale-les-tablettes-destinees-aux-consultations-a-la-base-desormais-au-complet/?utm_source=rss&utm_medium=rss&utm_campaign=concertation-nationale-les-tablettes-destinees-aux-consultations-a-la-base-desormais-au-complet)** — Midi Madagasikara, 31 December 2026
 
-Malawi launched its 2026-2029 Open Government Partnership National Action Plan in Lilongwe on 18 November 2026. Justice Minister Charles Mhango presented it. It has 11 commitments across five areas, including anti-corruption, fiscal openness and digital governance.
+Madagascar has received the last state-supplied tablets for its national consultation on a new constitution. They will send citizens' proposals from local neighbourhoods to a national centre for processing.
 
 </div>
 
@@ -806,37 +782,17 @@ Casablanca taxi drivers protested on 28 December 2026 against unlicensed app-bas
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[القضاء يحسم ملف الاعتداء على "سائق تطبيق ذكي" بمدينة الدار البيضاء](https://www.hespress.com/%d8%a7%d9%84%d9%82%d8%b6%d8%a7%d8%a1-%d9%8a%d8%ad%d8%b3%d9%85-%d9%85%d9%84%d9%81-%d8%a7%d9%84%d8%a7%d8%b9%d8%aa%d8%af%d8%a7%d8%a1-%d8%b9%d9%84%d9%89-%d8%b3%d8%a7%d8%a6%d9%82-%d8%aa%d8%b7%d8%a8%d9%8a-1864882.html)** — Hespress, 31 December 2026
+
+A Casablanca court sentenced a driver to six months in prison for assaulting a driver who worked through a ride app. An earlier ruling gave the app driver a two-month suspended term and did not convict the company's manager.
+
+</div>
+
 </div>
 
 ## Nigeria
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Code of conduct for independent tabulation of election results</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[INEC backs code for independent tabulation of 2027 election results](https://www.vanguardngr.com/2026/11/inec-backs-code-for-independent-tabulation-of-2027-election-results/)** — Vanguard, 19 November 2026
-
-The Independent National Electoral Commission endorsed a voluntary code of conduct for independent tabulation of 2027 election results. It did so at a Yiaga Africa roundtable in Abuja on 19 November 2026. The code sets six principles, including data security and error accountability. Independent tallies must not be presented as official results.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Nigeria AI Governance Forum advisory council</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[NIGERIA AI GOVERNANCE FORUM LAUNCHED AT ABUJA TECH WEEK 2026: A STRATEGIC CALL TO SHAPE NIGERIA'S AI FUTURE | Newspot Nigeria](https://newspotng.com/nigeria-ai-governance-forum-launched-at-abuja-tech-week-2026-a-strategic-call-to-shape-nigerias-ai-future/)** — Newspot Nigeria, 25 November 2026
-
-The Nigeria AI Governance Forum launched at Abuja Tech Week on 24 November 2026. An open letter to President Tinubu makes seven proposals on coordination under Pillar 5 of the national AI strategy.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -927,6 +883,20 @@ Airtel holds 32.7% of Nigeria's internet addresses but had no vote in AFRINIC's 
 **[AFRINIC election excludes holders of 57% of Nigeria's internet addresses](https://itpulse.com.ng/afrinic-election-excludes-holders-of-57-of-nigerias-internet-addresses/)** — ITPulse.com.ng, 19 December 2026
 
 Seventeen of Nigeria's 26 largest internet address holders could not vote in AFRINIC's September 2025 board election, ITPulse reported on 19 December 2026. The Number Resource Society analysis says they hold 57% of the country's addresses. Airtel was the largest absentee, while MTN voted.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ziki guide to election candidates</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[whyVote Launches Ziki to Provide Voter Information on Over 15,000 Candidates Ahead of 2027 Elections](https://www.thisdaylive.com/2026/12/30/whyvote-launches-ziki-to-provide-voter-information-on-over-15000-candidates-ahead-of-2027-elections/)** — ThisDay, 30 December 2026
+
+whyVote launched Ziki, a free guide to more than 15,000 candidates in Nigeria's 2027 elections. Its developer says every fact links to a source.
 
 </div>
 
@@ -1058,35 +1028,12 @@ South Sudan's Human Rights Commission supports the hybrid digital elections set 
 
 <div class="bulletin-item" markdown="1">
 
-**[Tito Elia Magoti and Kumbusho Dawson Kagine v Minister of Communications and Information Technology, TCRA and Attorney General (High Court of Tanzania, judgment of 24 November 2026)](https://emaktaba.judiciary.go.tz/uploads/judgment-ecms-114374.pdf)** — Judiciary of Tanzania, 24 November 2026
-
-Tanzania's High Court ruled on 24 November 2026 that restricting access to X from May 2025 was unlawful and unconstitutional. It found no law allowing a whole platform to be blocked, and ordered all blocks and throttling lifted at once. The regulator may still act lawfully against specific prohibited content.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Relief as Tanzania court orders state to lift X blockade](https://www.theeastafrican.co.ke/tea/news/east-africa/relief-as-tanzania-court-orders-state-to-lift-x-blockade-5688044)** — The EastAfrican, 29 November 2026
-
-Tanzania's High Court ruled on 24 November 2026 that the nationwide block on X is unconstitutional. A three-judge panel ordered the government to lift all blocking and throttling. The block began on 20 May 2025. The court held that the online content regulations allow action against specific content, not against a whole platform. It also found that users were not heard before the restrictions were imposed. Tito Magoti and Kumbusho Dawson brought the petition.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tanzania High Court strikes down X ban: freedom of expression cannot be switched off](https://www.southernafricalitigationcentre.org/tanzania-high-court-strikes-down-x-ban-freedom-of-expression-cannot-be-switched-off/)** — Southern Africa Litigation Centre, 30 November 2026
-
-The Southern Africa Litigation Centre commented on 30 November 2026 on Tanzania's High Court ruling on X. In Magoti v Minister for Communications and Information Technology, three judges held the government had no lawful power to block a whole platform. The block exceeded the regulator's powers and breached four articles of the Constitution. The centre called for compliance. It urged governments in the region to end platform blocking.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Why Tanzania won't lift the ban on X just yet](https://www.theeastafrican.co.ke/tea/news/east-africa/why-tanzania-won-t-lift-the-ban-on-x-just-yet--11243904)** — The EastAfrican, 8 December 2026
 
 Tanzania's government has filed notice of appeal against the High Court ruling of 24 November 2026 that the national block on X is unconstitutional. X remained blocked on 8 December.
 
 </div>
+
 
 </div>
 
@@ -1104,45 +1051,7 @@ Representatives of national and regional internet governance forums met in Nairo
 
 </div>
 
-## Tunisia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Bill no. 27/2023 on associations</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tunisia Civic Freedom Monitor](https://www.icnl.org/resources/civic-freedom-monitor/tunisia)** — International Center for Not-for-Profit Law, 14 November 2026
-
-The International Center for Not-for-Profit Law updated its Tunisia civic freedom profile in November 2026. It records a September 2026 amendment to Decree-Law 54 that replaced prison terms with fines for some first false-information offences.
-
-</div>
-
-</div>
-
 ## Zambia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Prosecution of online speech under the cyber crimes laws</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Police charge Kasonso for alleged breach of Cyber Crimes law, seditious practices](https://www.zambiamonitor.com/police-charge-kasonso-for-alleged-breach-of-cyber-crimes-law-seditious-practices/)** — Zambia Monitor, 5 November 2026
-
-The Zambia Police Service charged Newton Kasonso, 49, with three offences. They are use of a computer system for an offence, use of insulting language and seditious practices. The charges cite section 20 of the Cyber Crimes Act No. 4 of 2025 and the Penal Code, and relate to a social media post of 18 August 2026. Police said he was detained on 27 October 2026 on arriving in Zambia.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[I was drunk, forgive me daddy HH, TikToker pleads as court jails him](https://diggers.news/courts/2026/11/26/i-was-drunk-forgive-me-daddy-hh-tiktoker-pleads-as-court-jails-him/)** — News Diggers, 26 November 2026
-
-A Zambian court sentenced TikToker Kennedy Mwansa, 39, to two months and two weeks in prison. Chief Resident Magistrate Nthandose Chabala passed the sentence. Mwansa pleaded guilty to using a computer system for an offence under the Cyber Crimes Act. The charge concerned remarks insulting President Hakainde Hichilema in a TikTok live broadcast between 1 and 8 September 2026. Only an excerpt of the report was captured.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 

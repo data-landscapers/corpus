@@ -1,13 +1,13 @@
 ---
-title: Literacy — News, November – December 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Literacy — News, December 2026 – January 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 subject: capacity.literacy
-places: BFA; CPV; COG; CIV; COD; EGY; GAB; GMB; GHA; GIN; KEN; LBR; MDG; MWI; MUS; MOZ; NGA; SEN; SLE; ZAF; SDN; TGO; TUN; UGA; ZMB
-record: 089f33ece78d
+places: BFA; CPV; COG; CIV; EGY; GAB; GHA; GIN; KEN; MDG; MUS; NGA; SEN; ZAF; TUN; UGA; ZMB
+record: adc428e36da7
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#burkina-faso">Burkina Faso</a>
@@ -18,13 +18,9 @@ record: 089f33ece78d
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#dr-congo">DR Congo</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gabon">Gabon</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#gambia">Gambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -32,27 +28,15 @@ record: 089f33ece78d
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#liberia">Liberia</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#malawi">Malawi</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritius">Mauritius</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#mozambique">Mozambique</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#sierra-leone">Sierra Leone</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#sudan">Sudan</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#togo">Togo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tunisia">Tunisia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -127,57 +111,6 @@ The association EF2C said it had taught more than 420 pupils at two Brazzaville 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">MTN QG Digital university centres</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[MTN Côte d’Ivoire inaugure un centre numérique à l’Université Félix Houphouët-Boigny](https://intellivoire.net/mtn-ci-inaugure-centre-numerique-universite-fhb/)** — Intellivoire, 4 November 2026
-
-MTN Côte d'Ivoire opened its first QG Digital centre at Université Félix Houphouët-Boigny on 30 October 2026. It is the first of the digital spaces planned at 20 Ivorian universities under a FCFA 500 million programme.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Strengthening the reliability of information in West Africa (GIZ)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[West Africa disinformation project: 4 more years](https://www.socialnetlink.org/2026/11/21/giz-west-africa-information-reliability-project-new-phase-senegal-hub/)** — Socialnetlink, 21 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
-
-GIZ's project on the reliability of information in Senegal and Côte d'Ivoire is to enter a four-year regional phase, with Senegal as hub. Germany and the Netherlands, supported by the European Union, have committed to extending it. The launch is set for 8 December 2026 in Dakar, and the budget for the new phase has not been disclosed.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AI training for public decision-makers</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire-AIP/ Intelligence artificielle: les membres du CESEC outillés pour relever les défis de la transformation numérique - AIP - Agence Ivoirienne de Presse](https://www.aip.ci/cote-divoire-aip-intelligence-artificielle-les-membres-du-cesec-outilles-pour-relever-les-defis-de-la-transformation-numerique/)** — Agence Ivoirienne de Presse (AIP), 24 November 2026
-
-On 23 November 2026, members of Côte d'Ivoire's Economic, Social, Environmental and Cultural Council (CESEC) received AI training. The session, run by the school aivancity, falls under the digital ministry's national ADOPT IA programme. It covered AI in agriculture, health, education and public services, and data-protection risks.
-
-</div>
-
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire : Le ministre Djibril Ouattara veut former plus de 3 830 décideurs et élus à l’intelligence artificielle](https://www.koaci.com/article/2026/11/27/cote-divoire/technologie/cote-divoire-le-ministre-djibril-ouattara-veut-former-plus-de-3-830-decideurs-et-elus-a-lintelligence-artificielle_203124.html)** — KOACI, 27 November 2026
-
-Cote d'Ivoire's digital-transition ministry trained the heads and boards of its supervised bodies in AI in Abidjan on 26 November 2026. The session belongs to a national leaders' AI programme run with aivancity. The programme aims to reach more than 3,830 decision-makers and elected officials. It sits within the 2026-2028 digital roadmap.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Innovation and culture centres in schools</p>
 
 <div class="bulletin-item" markdown="1">
@@ -215,22 +148,6 @@ ANSUT handed over a Community Digital Centre at Lycée Moderne 1 in Odienné, C�
 **[Guiglo : Une 28e maison digitale ouvre ses portes pour renforcer l'autonomie des femmes.](https://inforelayeur.net/article/3439-guiglo-une-28e-maison-digitale-ouvre-ses-portes-pour-renforcerlautonomie-des-femmes)** — InfoRelayeur, 16 December 2026
 
 Côte d'Ivoire's 28th Maison digitale opened in Guiglo on 15 December 2026. The Fondation Orange space offers women digital literacy and financial education, with 21 tablets and five computers. It is part of the DigiGreen et Agri project, backed by the EU and BMZ and implemented by GIZ.
-
-</div>
-
-</div>
-
-## DR Congo
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Njia ya Ujuzi mobile digital classroom</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Haut-Katanga : une classe mobile pour rapprocher les jeunes des métiers d’avenir](https://open.enabel.be/en/update/id/3814)** — Enabel (Open.Enabel), 11 November 2026
-
-Enabel, GIZ and the Centre de Ressources du Haut-Katanga presented a mobile digital classroom, Njia ya Ujuzi, to provincial authorities in Lubumbashi, Enabel reported on 11 November 2026. The truck carries computers and an internet connection under the Edubase project. It will travel the Lobito corridor offering digital-skills training, ICB certification preparation and solar-technology courses.
 
 </div>
 
@@ -282,23 +199,6 @@ Gabon's digital economy minister received a Meta delegation in Libreville on 9 D
 
 </div>
 
-## Gambia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">GICTA digital-engineering training for government ICT staff (WARDIP)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[GICTA, WARDIP Launch Digital Engineering Training for Government ICT Personnel - senigambia](https://senigambia.com/gicta-wardip-launch-digital-engineering-training-for-government-ict-personnel/)** — Senigambia, 16 November 2026
-
-GICTA opened a two-week training programme in AI and software engineering for government ICT staff, financed by the World Bank's WARDIP project. It aims to produce in-house government systems, including a cabinet management system. Director General Abdou Karim Jallow said it should be built locally so that sensitive cabinet documents stay off external platforms.
-
-</div>
-
-
-</div>
-
 ## Ghana
 
 <div class="monthly-story" markdown="1">
@@ -326,6 +226,21 @@ Ghana has inaugurated a 13-classroom smart block at Navrongo Senior High School.
 A memorial ICT centre funded by the Ampofo-Ankrah family and partners opened at Ahenema Kokoben in Ghana's Ashanti Region, Graphic Online reported on 21 December 2026. It will teach young people coding, AI, robotics and digital entrepreneurship.
 
 </div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Revised basic-education curriculum</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI, robotics and languages: IFEST urges teacher preparation ahead of curriculum rollout](https://www.myjoyonline.com/ai-robotics-and-languages-ifest-urges-teacher-preparation-ahead-of-curriculum-rollout/)** — MyJoyOnline, 30 December 2026
+
+A revised Ghanaian curriculum for kindergarten to Primary 6, adding AI literacy, computational thinking and coding, awaits approval. The think tank IFEST warned that teachers and materials are not ready.
+
+</div>
+
 
 </div>
 
@@ -377,22 +292,6 @@ Kenya asked the China-led World AI Cooperation Organization for help, CIO Africa
 
 </div>
 
-## Liberia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Elementary-school financial literacy curriculum</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[CBL Outlines Four Priorities to Transform Liberia’s Digital Payment System](https://www.liberianobserver.com/business/cbl-outlines-four-priorities-to-transform-liberia-s-digital-payment-system/article_39f669bb-c385-4c6e-a854-e9f6581fc1e6.html)** — Liberian Observer, 20 November 2026
-
-Central Bank of Liberia Governor Henry Saamoi set four priorities for the Pay Na-Na payment platform for the next 12 months, at a panel on 19 November 2026. They are onboarding banks and fintechs, interoperability, merchant payments and wider adoption through lower person-to-person charges. A financial-literacy curriculum is being developed with the Ministry of Education.
-
-</div>
-
-</div>
-
 ## Madagascar
 
 <div class="monthly-story" markdown="1">
@@ -409,44 +308,11 @@ Madagascar's Manampy project, launched at the Iavoloha state palace two days bef
 
 </div>
 
-## Malawi
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Adult Literacy Programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digital economy with literacy problems in Malawi](https://www.mojaafrica.net/en/magazine/digital-economy-with-literacy-problems-in-malawi-2)** — MOJA (Nation Publications Limited), 8 November 2026
-
-A Malawian magazine article says access to phones does not mean people can use them. It puts adult literacy at about 68% and smartphone ownership at 25%. The adult literacy programme carries no digital skills component.
-
-</div>
-
-</div>
-
 ## Mauritius
 
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">AI Learning Portal (AI for All and Inclusion, AI4AI)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Highlights of Cabinet Meeting – Friday 27 November 2026](https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting-%20Friday%2027%20NOVEMBER%20%202026.pdf)** — Prime Minister's Office, Mauritius, 27 November 2026
-
-Mauritius's Cabinet noted on 27 November 2026 the launch of a free AI Learning Portal under the AI for All Inclusive initiative. The portal offers AI and digital courses in English, French and Kreol Morisien on Springboard. It includes a foundation course for people with no prior AI knowledge, and some courses carry certification.
-
-</div>
-
-
-<div class="bulletin-item" markdown="1">
-
-**[National AI Learning Platform : des formations gratuites et accessibles en kreol](https://prod.defimedia.info/national-ai-learning-platform-des-formations-gratuites-et-accessibles-en-kreol)** — Defimedia, 30 November 2026
-
-Mauritius's ICT minister, Avinash Ramtohul, launched the National AI Learning Platform on 30 November 2026. It aims to train 50,000 Mauritians, under measures in the 2026-2027 Budget. Courses are free at ai.govmu.org and run from 30 minutes to five hours. The minister said the courses are available in Kreol.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -486,37 +352,7 @@ Mauritius will extend its certified Digital Proficiency Course to Rodrigues and 
 
 </div>
 
-## Mozambique
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital Ambassadors national digital literacy programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Technical assistance services for the Digital Ambassadors Program (DAP) and implementation of large-scale training in digital skills at the CMCs](https://freetender.net/tender/technical-assistance-services-for-the-digital-ambassadors-program-dap-and-implementation-o-op00482393)** — Ministry of Communications and Digital Transformation (Mozambique Digital Acceleration Project), via FreeTender, 20 November 2026
-
-Mozambique's communications ministry asked consultants on 20 November 2026 to express interest in running its Digital Ambassadors Programme. It plans 966 ambassadors across 152 districts and training for 58,880 people at community centres in 2027-28. Expressions of interest close on 4 December 2026.
-
-</div>
-
-</div>
-
 ## Nigeria
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National study of teenagers' online risks</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Google commits $600,000 to map online risks facing Nigerian teenagers - Businessday NG](https://businessday.ng/technology/article/google-commits-600000-to-map-online-risks-facing-nigerian-teenagers/)** — BusinessDay NG, 11 November 2026
-
-Google.org committed US$600,000 to the TechSocietal Development Foundation for Nigeria's first nationwide study of teenagers' online risks, Businessday reported on 11 November 2026. The sum is US$550,000 in funding and US$50,000 in Ad Grants. The study will survey 2,000 adolescents and train 5,000 teachers, alongside a child online-safety pilot in four states.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -564,28 +400,6 @@ Nigeria's information technology agency, NITDA, ranked Jigawa State first for di
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Strengthening the reliability of information in West Africa (GIZ project)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[West Africa disinformation project: 4 more years](https://www.socialnetlink.org/2026/11/21/giz-west-africa-information-reliability-project-new-phase-senegal-hub/)** — Socialnetlink, 21 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
-
-GIZ's project on the reliability of information in Senegal and Côte d'Ivoire is to enter a four-year regional phase, with Senegal as hub. Germany and the Netherlands, supported by the European Union, have committed to extending it. The launch is set for 8 December 2026 in Dakar, and the budget for the new phase has not been disclosed.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Lutte contre la désinformation en Afrique de l’Ouest : à Dakar, les partenaires européens prolongent leur programme pour quatre ans avec le Sénégal comme hub régional](https://www.impact.sn/Lutte-contre-la-desinformation-en-Afrique-de-l-Ouest-a-Dakar-les-partenaires-europeens-prolongent-leur-programme-pour_a60138.html)** — Impact.sn, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-The German agency GIZ launched a four-year regional programme on reliable information in West Africa in Dakar on 8 December 2026. Germany, the Netherlands and the EU co-finance it, with Senegal as the hub. Its work includes fact-checking, media literacy and tracking disinformation.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Financial education manual for women-led small businesses</p>
 
 <div class="bulletin-item" markdown="1">
@@ -612,17 +426,15 @@ The Association for the Development of Education in Africa has joined the Global
 
 </div>
 
-## Sierra Leone
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Household ICT ownership and adult ICT use and skills (MICS)</p>
+<p class="monthly-story__name">Strengthening the reliability of information in West Africa (GIZ project)</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Sierra Leone Multiple Indicator Cluster Survey 2025-26, Statistical Snapshots of Key Findings](https://www.unicef.org/sierraleone/media/4271/file/MICS-SL-2026-Snapshots%20final%20web.pdf.pdf)** — Statistics Sierra Leone, 1 November 2026
+**[Lutte contre la désinformation en Afrique de l’Ouest : à Dakar, les partenaires européens prolongent leur programme pour quatre ans avec le Sénégal comme hub régional](https://www.impact.sn/Lutte-contre-la-desinformation-en-Afrique-de-l-Ouest-a-Dakar-les-partenaires-europeens-prolongent-leur-programme-pour_a60138.html)** — Impact.sn, 9 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
-Statistics Sierra Leone published snapshots of its 2025-26 household survey, run with UNICEF. They report that 72% of households own a mobile phone and 8% own a computer. 37% of people aged 15 to 49 had done one of 11 listed computer activities.
+The German agency GIZ launched a four-year regional programme on reliable information in West Africa in Dakar on 8 December 2026. Germany, the Netherlands and the EU co-finance it, with Senegal as the hub. Its work includes fact-checking, media literacy and tracking disinformation.
 
 </div>
 
@@ -639,38 +451,6 @@ Statistics Sierra Leone published snapshots of its 2025-26 household survey, run
 **[TikTok boosts teen safety tools](https://www.itweb.co.za/article/tiktok-boosts-teen-safety-tools/wbrpOqg249VMDLZn)** — ITWeb South Africa, 15 December 2026
 
 TikTok announced teen safety measures for South Africa on 9 December 2026. They include changes to Family Pairing, a guide for educators and a renewed schools partnership with Moxii Africa.
-
-</div>
-
-</div>
-
-## Sudan
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">UNDP digital financial literacy assessment</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digital finance skills urgently needed to keep economic transactions going and protect individual incomes during Sudan's war, UNDP assessment finds](https://www.undp.org/arab-states/press-releases/digital-finance-skills-urgently-needed-keep-economic-transactions-going-and-protect-individual-incomes-during-sudans-war)** — United Nations Development Programme, 12 November 2026
-
-UNDP published an assessment of digital financial literacy in Sudan on 5 November 2026. It surveyed 152 people in River Nile, Kassala and Gedaref; the sample is not nationally representative. Of these, 78% own a phone but only 44% have a bank account, 36% a mobile payment app and 10% a digital wallet. UNDP found that wallets from different providers often cannot pay one another.
-
-</div>
-
-</div>
-
-## Togo
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Basic digital skills programme for 20,000 civil servants</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[20.000 fonctionnaires formés au numérique](https://www.republicoftogo.com/toutes-les-rubriques/developpement/20.000-fonctionnaires-formes-au-numerique)** — Republique Togolaise, 18 November 2026
-
-The government's Agence Togo Digital announced on 18 November 2026 a pilot programme to train 20,000 civil servants in basic digital skills. Training is designed to work on weak connections, so staff can learn at their own pace from the workplace. No start date is given.
 
 </div>
 
@@ -693,20 +473,6 @@ Tunisia's National School of Administration plans remote training for public bod
 </div>
 
 ## Uganda
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Third National Strategy for Financial Literacy 2026-2031</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Financial services must go beyond deposits and withdrawals, says BoU](https://www.monitor.co.ug/uganda/news/national/financial-services-must-go-beyond-deposits-and-withdrawals-says-bou-5668828)** — Daily Monitor (Uganda), 12 November 2026
-
-Bank of Uganda Deputy Governor Augustus Nuwagaba spoke at the Annual Financial Inclusion and Financial Literacy Forum in Kampala on 12 November 2026. He cited an overall inclusion rate of 81% from the FinScope 2023 survey. He named three priorities. They were financial literacy and consumer protection, digital innovation and inclusive infrastructure, and financing for productive growth.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 

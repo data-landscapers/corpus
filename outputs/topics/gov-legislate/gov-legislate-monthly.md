@@ -1,13 +1,13 @@
 ---
-title: Legislation and regulation — News, November – December 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Legislation and regulation — News, December 2026 – January 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 subject: gov.legislate
-places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: e8c40b5e39a9
+places: DZA; AGO; BEN; BWA; BFA; CMR; CPV; TCD; COG; DJI; COD; EGY; GNQ; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SYC; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 0fb319fe41cc
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#algeria">Algeria</a>
@@ -27,8 +27,6 @@ record: e8c40b5e39a9
 <a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#congo">Congo</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#djibouti">Djibouti</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -54,8 +52,6 @@ record: e8c40b5e39a9
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#libya">Libya</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#malawi">Malawi</a>
@@ -76,19 +72,13 @@ record: e8c40b5e39a9
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#rwanda">Rwanda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#sao-tome-and-principe">Sao Tome and Principe</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#seychelles">Seychelles</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#sierra-leone">Sierra Leone</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#somalia">Somalia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#south-sudan">South Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sudan">Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -106,45 +96,6 @@ record: e8c40b5e39a9
 </nav>
 
 ## Algeria
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Draft joint order on address plates and plans</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[مشروع وطني لتوحيد العناوين و ترقيم مداخل العمارات](https://www.aljazairalyoum.dz/%d9%85%d8%b4%d8%b1%d9%88%d8%b9-%d9%88%d8%b7%d9%86%d9%8a-%d9%84%d8%aa%d9%88%d8%ad%d9%8a%d8%af-%d8%a7%d9%84%d8%b9%d9%86%d8%a7%d9%88%d9%8a%d9%86-%d9%88-%d8%aa%d8%b1%d9%82%d9%8a%d9%85-%d9%85%d8%af%d8%a7/)** — الجزائر اليوم, 5 November 2026
-
-Al Jazair Al Youm reported, citing sources, that Algerian authorities have drafted a joint ministerial order on address signs. It would standardise street name plates, building entrance numbering and municipal addressing plans. The draft follows a government meeting on the national addressing strategy to 2030.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Prime Minister’s decision No. 482 on accepting portal documents</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Dzair Digital Services : Plus de 900 000 documents délivrés en quatre mois](https://www.jeune-independant.net/dzair-digital-services-plus-de-900-000-documents-delivres-en-quatre-mois/)** — Le Jeune Indépendant, 10 November 2026
-
-Algeria's High Commissioner for Digitalisation said in November 2026 that users had downloaded over 900,000 electronically signed documents in four months. The documents came from the Dzair Digital Services portal, launched on 5 July 2026, which offers 68 services.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Portail national des services numériques : les documents délivrés sont acceptés et reconnus dans les démarches administratives](https://news.radioalgerie.dz/fr/node/98725)** — Radio Algérienne, 11 November 2026
-
-Algeria's digitalisation high commissioner said administrations accept documents issued through the national digital services portal. She put the services on offer at 68, up from 21 at the July 2026 launch, with more than two million registered users.
-
-</div>
-
-</div>
-
-
-
 
 <div class="monthly-story" markdown="1">
 
@@ -174,21 +125,21 @@ Algeria's post and telecommunications minister set out 17 workstreams for 2027 t
 
 </div>
 
-## Angola
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Electronic signature and certification regime</p>
+<p class="monthly-story__name">2027 finance law, e-payment and digital-platform provisions</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Assinatura electrónica já tem lei, mas ainda falta criar condições para funcionar](https://www.expansao.co.ao/angola/detalhe/assinatura-electronica-ja-tem-lei-mas-ainda-falta-criar-condicoes-para-funcionar-75895.html)** — Expansão, 9 November 2026
+**[تخفيض ضريبي بنسبة 10 بالمئة مقابل استغلال وسائل الدفع الإلكترونية](https://www.echoroukonline.com/%d8%aa%d8%ae%d9%81%d9%8a%d8%b6-%d8%b6%d8%b1%d9%8a%d8%a8%d9%8a-%d8%a8%d9%86%d8%b3%d8%a8%d8%a9-10-%d8%a8%d8%a7%d9%84%d9%85%d8%a6%d8%a9-%d9%85%d9%82%d8%a7%d8%a8%d9%84-%d8%a7%d8%b3%d8%aa%d8%ba%d9%84%d8%a7)** — Echorouk El Yawmi, 31 December 2026
 
-Angola's Presidential Legislative Decree 14/26 of 29 October 2026 sets rules for electronic signatures and digital certification. Expansão reports that operators, prices and a start date are still unset, and that certification requires minimum capital of 150 million kwanzas.
+Algeria's 2027 finance law cuts flat-rate and non-commercial-profit income tax by 10% for taxpayers who collect at least half their turnover electronically. It applies to operations from 2027 to the end of 2028.
+
+</div>
 
 </div>
 
-</div>
+## Angola
 
 <div class="monthly-story" markdown="1">
 
@@ -219,36 +170,6 @@ Angola's first National Cybersecurity Centre is due from 2027, Diário 94 report
 </div>
 
 ## Benin
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital Code Article 550 on harassment through electronic communications</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Décision DCC 26-053 du 12 novembre 2026](https://courconstitutionnelle.bj/files/decisions/DCC26-053_12_novembre_2026.pdf)** — Cour constitutionnelle du Bénin, 12 November 2026
-
-Benin's Constitutional Court ruled on 12 November 2026 that a challenge to Article 550 of the Digital Code was inadmissible. The petitioner said the article restricted online expression. The court held that it had already declared the whole law constitutional in March 2018.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bénin : l’article 550 du Code du numérique contesté devant la Cour constitutionnelle](https://beninwebtv.bj/benin-article-550-code-numerique-conteste-cour-constitutionnelle/)** — Bénin Web TV, 13 November 2026
-
-A challenge to Article 550 of the digital code was on the Constitutional Court's roll on 12 November 2026. The article covers online harassment and false information about a person. The case was filed almost 23 months earlier; no ruling is reported.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bénin : la Cour constitutionnelle déclare irrecevable le recours contre l’article 550 du Code du numérique](https://beninwebtv.bj/benin-article-550-code-numerique-recours-irrecevable-decision-dcc-26-053/)** — Bénin Web TV, 10 December 2026
-
-Benin's Constitutional Court ruled inadmissible a challenge to Article 550 of the Digital Code, which the applicant said restricts free expression. The 12 November 2026 decision relies on the court's 2018 ruling that the whole code is constitutional. It did not re-examine the complaint.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -287,6 +208,20 @@ Benin's Council of Ministers adopted a once-only decree on 2 December 2026. An a
 **[Vote à l’unanimité du projet de loi des Finances à l’Assemblée Nationale : 4 757,029 milliards de Fcfa, premier budget, premier coup de maître pour Wadagni](https://fraternite.bj/vote-a-lunanimite-du-projet-de-loi-des-finances-a-lassemblee-nationale-4-757029-milliards-de-fcfa-premier-budget-premier-coup-de-maitre-pour-wadagni/)** — Fraternite, 9 December 2026
 
 Benin's National Assembly unanimously adopted the 2027 finance law on 8 December 2026, balanced at 4,757.029 billion CFA francs. It provides for a national social benefits platform and extends the GSM levy to all electronic communications. Approved local e-commerce orders up to 300,000 CFA francs are exempt from VAT and customs duty.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Code Article 550 on harassment through electronic communications</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bénin : la Cour constitutionnelle déclare irrecevable le recours contre l’article 550 du Code du numérique](https://beninwebtv.bj/benin-article-550-code-numerique-recours-irrecevable-decision-dcc-26-053/)** — Bénin Web TV, 10 December 2026
+
+Benin's Constitutional Court ruled inadmissible a challenge to Article 550 of the Digital Code, which the applicant said restricts free expression. The 12 November 2026 decision relies on the court's 2018 ruling that the whole code is constitutional. It did not re-examine the complaint.
 
 </div>
 
@@ -336,29 +271,18 @@ Burkina Faso's bill-vetting committee received a preliminary draft law on social
 
 </div>
 
-</div>
-
-## Cameroon
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Fintech reporting of foreign-trade payments to customs (2027 finance law, article 13)</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Les fintechs devront communiquer chaque mois aux Douanes camerounaises les données financières liées au commerce extérieur](https://www.digitalbusiness.africa/les-fintechs-devront-communiquer-chaque-mois-aux-douanes-camerounaises-les-donnees-financieres-liees-au-commerce-exterieur/)** — Digital Business Africa, 30 November 2026
+**[Le gouvernement a adopté un projet de loi pour encadrer les réseaux sociaux et les plateformes numériques](https://www.sidwaya.info/2026/12/31/le-gouvernement-a-adopte-un-projet-de-loi-pour-encadrer-les-reseaux-sociaux-et-les-plateformes-numeriques/)** — Sidwaya, 31 December 2026
 
-Cameroon's draft 2027 Finance Bill, in its version of 19 November 2026, would oblige fintechs to send customs data on foreign-trade payments. The data would be due by the 15th of each month. Fintechs would also have to demand customs documents for import and export settlements. The stated aims are to fight customs fraud, money laundering and terrorist financing. The bill has not been enacted.
-
-</div>
-
-
-
-
+Burkina Faso's Council of Ministers has adopted a bill to regulate social networks and digital platforms. It sets duties for platforms and users, covers content reporting and child protection, and provides for sanctions.
 
 </div>
 
+</div>
 
+## Cameroon
 
 <div class="monthly-story" markdown="1">
 
@@ -377,6 +301,7 @@ Cameroon's draft 2027 finance law would raise the excise duty on electronic comm
 
 
 </div>
+
 
 <div class="monthly-story" markdown="1">
 
@@ -437,20 +362,6 @@ Cameroon's tax directorate must collect CFA 431.4 billion more in 2027. That mee
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Third amendment to the foreigners' entry, stay and exit decree-law</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cabo Verde altera regime de entrada e permanência de estrangeiros e prevê pedidos de vistos por via digital - Forbes África Lusofona](https://forbesafricalusofona.com/cabo-verde-altera-regime-de-entrada-e-permanencia-de-estrangeiros-e-preve-pedidos-de-vistos-por-via-digital/)** — Forbes Africa Lusófona, 2 November 2026
-
-Cabo Verde's interim President promulgated the third amendment to the decree-law on the entry, stay, exit and expulsion of foreigners. Nationals of countries that need a prior visa may now apply through a digital platform. The amendment also changes the Airport Security Tax and its exemptions for the diaspora.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">ARME regulation on identification and signage of fixed radiocommunication stations</p>
 
 <div class="bulletin-item" markdown="1">
@@ -483,20 +394,6 @@ Chad's 2027 finance law requires mobile operators to withhold 7% of the commissi
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">General access-to-information law</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[CONGO/DROIT À L’INFORMATION: LE FOSSÉ QUI MAINTIENT LA LUTTE CONTRE LA CORRUPTION À QUAI EN AFRIQUE CENTRALE](https://www.groupecongomedias.com/congo-droit-a-linformation-le-fosse-qui-maintient-la-lutte-contre-la-corruption-a-quai-en-afrique-centrale/)** — Groupe Congo Médias, 20 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
-
-The Congolese group RPDH presented a report with Transparency International in Brazzaville on 20 November 2026 on access to information and anti-corruption in Central Africa. It calls on states in the region to enshrine access to information in general laws and enforce them. According to the catalogue entry, Angola alone in the region has such a law.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Organic law 27-2022 extending the press-freedom council to social media</p>
 
 <div class="bulletin-item" markdown="1">
@@ -524,36 +421,6 @@ Congo's parliament has passed a law ending entry visas for African nationals fro
 
 </div>
 
-## Cote d'Ivoire
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Any Ivorian artificial-intelligence statute</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Intelligence artificielle en entreprise : à Abidjan, les experts appellent à encadrer les usages](https://www.linfodrome.com/high-tech/127109-intelligence-artificielle-en-entreprise-a-abidjan-les-experts-appellent-a-encadrer)** — Linfodrome, 1 November 2026
-
-An official of Côte d'Ivoire's Ministry of Digital Transition said on 27 October 2026 that the ministry is drafting a text to regulate the use of artificial intelligence. He said it would complement the existing personal-data protection rules. No draft or timetable was given.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Banking regulation bill bringing financial technology firms into the perimeter</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Banques, FinTech, monnaie électronique : la Côte d’Ivoire prépare une nouvelle réglementation](https://www.linfodrome.com/economie/127262-banques-fintech-monnaie-electronique-la-cote-d-ivoire-prepare-une-nouvelle-reglementation)** — Linfodrome, 5 November 2026
-
-The National Assembly's economic and finance committee unanimously adopted a banking-regulation bill on 4 November 2026. It brings FinTechs and electronic-money operators into the banking law for the first time. The 258-article text also covers Islamic finance, BCEAO licensing powers, customer protection and bank resolution.
-
-</div>
-
-</div>
-
 ## Djibouti
 
 <div class="monthly-story" markdown="1">
@@ -571,43 +438,6 @@ Djibouti's state news agency reported that betting on 1xBit persists despite the
 </div>
 
 ## DR Congo
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Bill amending the Code du numérique on minors' access to social platforms</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sénat : examen mercredi des amendements sur la proposition de loi modifiant Code numérique](https://acp.cd/nation/senat-examen-mercredi-des-amendements-sur-la-proposition-de-loi-modifiant-code-numerique/)** — ACP (Agence Congolaise de Presse), 2 November 2026
-
-The DRC Senate adopted on 31 October 2026 the joint committee report on a bill amending the 2023 digital code to protect minors online. Twenty-two senators' amendments go to the joint committee, which has 72 hours to examine them before the sitting of 4 November. Senators raised age bands for minors, access to digital content and age verification.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sénat : adoption d’une proposition de loi protégeant les mineurs sur les réseaux sociaux - ACP](https://acp.cd/nation/senat-adoption-dune-proposition-de-loi-protegeant-les-mineurs-sur-les-reseaux-sociaux/)** — Agence Congolaise de Presse (ACP), 25 November 2026
-
-The DRC Senate voted 76 to none on 24 November 2026 to adopt a bill amending the Code du numérique of 13 March 2023 to protect minors on social networks, after adopting 23 joint-committee amendments. The text gives roles to the digital regulator, the data-protection authority and the national cybersecurity agency. It now goes to the National Assembly.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cybersecurity implementing orders (seven arrêtés)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cybersécurité : un atelier de validation de sept arrêtés lancé à Kinshasa](https://acp.cd/economie/cybersecurite-un-atelier-de-validation-de-sept-arretes-lance-a-kinshasa/)** — Agence congolaise de presse, 3 November 2026
-
-The DRC digital economy ministry and the telecoms regulator ARPTC opened a workshop on 3 November 2026 to validate seven ministerial orders on cybersecurity. The orders cover incident notification, audits, registers for AI systems and critical infrastructure. The workshop runs to 5 November.
-
-</div>
-
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -724,127 +554,6 @@ Baromètre constitutionnel tracks the case lists of DR Congo's Constitutional Co
 </div>
 
 ## Egypt
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Bill on classifying, circulating and making available data between government sectors</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[رئيس «اتصالات النواب»: الحكومة ستتقدم بمشروع قانون تصنيف وتداول وإتاحة البيانات بين القطاعات الحكومية خلال أسابيع](https://www.almasryalyoum.com/news/details/4400426)** — Al-Masry Al-Youm, 3 November 2026
-
-Egypt's government will send parliament a bill on classifying and sharing data between state bodies within weeks, the chair of the ICT committee said on 3 November 2026. It will be the first law the committee studies. He tied it to the one-stop service file.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Bill to amend MSME Development Law 152 of 2020 for start-ups</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[تفاصيل مشروع تعديل قانون تنمية المشروعات المتوسطة والصغيرة](https://www.parlgate.com/96556)** — بوابة البرلمان, 3 November 2026
-
-On 3 November 2026 the speaker of Egypt's House of Representatives referred a bill amending Law 152 of 2020 to the small enterprises committee. Committee chair Mohamed El-Garhy tabled it with the signatures of a tenth of members. It would update the financial limits that classify enterprises and propose a legal framework for startups.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Financial Regulatory Authority technology sandbox</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cairo ICT 2026: FRA Chairman Highlights Digital Transformation in Non-Banking Finance](https://fra.gov.eg/en/fra_news/%d8%ae%d9%84%d8%a7%d9%84-%d9%85%d8%b4%d8%a7%d8%b1%d9%83%d8%a9-%d8%A7%d9%84%d9%87%d9%8A%d8%A6%d8%A9-%d8%A7%d9%84%d8%b9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D8%B1%D9%82%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D9%85/)** — Financial Regulatory Authority (Egypt), 7 November 2026
-
-Egypt's Financial Regulatory Authority reported over 1.727 million e-KYC verifications in non-bank finance by late October 2026, against 354,000 at the end of 2025. It put registered digital contracts at 862,000, against 190,000. Presenting at Cairo ICT 2026 on 7 November 2026, it said its sandbox had taken 67 applications and moved two to live testing.
-
-</div>
-
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Draft law on national health databases</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Health Minister at Cairo ICT: New Health Data Law, Faster Treatment Decisions](https://cairoict.com/news/health-minister-at-cairo-ict-new-health-data-law-faster-treatment-decisions)** — Cairo ICT 2026 (Tradefairs International), 10 November 2026
-
-Egypt's health ministry will send parliament a draft law bringing health databases into one system, minister Khaled Abdel Ghaffar said on 8 November 2026. The minister spoke at Cairo ICT 2026. The Nephro Egypt platform follows about 60,000 dialysis patients. Automated state-funded treatment decisions now take at most 24 hours.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">PDPL Executive Regulations, Decree 816 of 2025</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Hyperscalers want clear rules before they build data centers in Egypt](https://enterpriseam.com/ai/2026/11/12/hyperscalers-want-clear-rules-before-they-build-data-centers-in-egypt/)** — Enterprise (EnterpriseAM), 12 November 2026
-
-Lawyers quoted by Enterprise say Egypt's data rules deter hyperscalers. Each transfer of data abroad needs its own permit, and limits on state access are unclear. Egypt has an estimated 15-60 MW of installed data-centre capacity against an ambition of 400-500 MW. The government plans a national data-centre strategy by the end of 2026 but has set no date for new rules.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Freedom of information bills</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[«الحق في الحصول على المعلومات».. تفاصيل مذكرة القومي لحقوق الإنسان إلى الحكومة والبرلمان](https://www.almasryalyoum.com/news/details/4415446)** — المصري اليوم, 20 November 2026
-
-Egypt's National Council for Human Rights sent a memorandum to the cabinet, the information ministry and both parliamentary chambers. It sets out guarantees it says any law on access to information should contain. The council cited Article 68 of the constitution and said the memo followed more than two years of consultation.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[رئيس الوزراء يستعرض مُسودة مشروع قانون تنظيم وإتاحة البيانات وتداول المعلومات](https://sis.gov.eg/ar/%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%A5%D8%B9%D9%84%D8%A7%D9%85%D9%8A/%D8%A7%D9%84%D8%A3%D8%AE%D8%A8%D8%A7%D8%B1-%D9%88%D8%A7%D9%84%D8%AA%D9%82%D8%A7%D8%B1%D9%8A%D8%B1/%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%88%D8%B2%D8%B1%D8%A7%D8%A1-%D9%8A%D8%B3%D8%AA%D8%B9%D8%B1%D8%B6-%D9%85-%D8%B3%D9%88%D8%AF%D8%A9-%D9%85%D8%B4%D8%B1%D9%88%D8%B9-%D9%82%D8%A7%D9%86%D9%88%D9%86-%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D9%88%D8%A5%D8%AA%D8%A7%D8%AD%D8%A9-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D9%88%D8%AA%D8%AF%D8%A7%D9%88%D9%84-%D8%A7%D9%84%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA/)** — State Information Service, 29 November 2026
-
-Egypt's Prime Minister Mostafa Madbouly met four ministers on 29 November 2026 to review a draft law on data and information. The law would regulate data and make it available. The cabinet spokesman said ministries are working towards a final text for the Cabinet.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Standard consumer-finance contracts</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[FRA Sets New Standard Consumer Finance Contract](https://fra.gov.eg/en/fra_news/%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d9%85%d8%a7%d9%84%d9%8a%d8%a9-%d8%a8%d8%b1%d8%a6%d8%a7%d8%b3%d8%a9-%d8%af-%d8%a5%d8%b3%d9%84%d8%a7%d9%85-%d8%b9%d8%b2%d8%a7%d9%85-%d8%aa-7/)** — Financial Regulatory Authority, 22 November 2026
-
-Egypt's Financial Regulatory Authority set a standard consumer finance contract on 22 November 2026. It is mandatory for financing one or several purchases, or a commercial payment card. It sets credit-score checks, a 50% income cap and a late-fee cap, and clients receive a digital copy.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Moratorium on new fintech consumer-finance licences (FRA Resolution 43 of 2026)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[الرقابة المالية تمنح الموافقة لشركتين لمزاولة النشاط باستخدام التكنولوجيا المالية](https://fra.gov.eg/fra_news/%d8%a7%d9%84%d8%b1%d9%82%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d9%85%d8%a7%d9%84%d9%8a%d8%a9-%d8%aa%d9%85%d9%86%d8%ad-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d9%81%d9%82%d8%a9-%d9%84%d8%b4%d8%b1%d9%83%d8%aa%d9%8a-2/)** — Financial Regulatory Authority, 29 November 2026
-
-Egypt's Financial Regulatory Authority announced on 29 November 2026 that it granted Flend a final licence for fintech-based SME finance and Lucky a temporary licence for fintech-based consumer finance. Lucky applied before Board Decision No. 43 of 2026 stopped new applications of that kind. Both firms handle electronic customer identification and contracting through named providers.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -971,6 +680,7 @@ An Egyptian MP filed a draft law on digital healthcare and telehealth, the MP sa
 </div>
 
 
+
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Bill on digital biometric registration of newborns</p>
@@ -1019,26 +729,17 @@ The Egyptian House ICT committee recommended barring the promotion and sale of G
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[رئيس اتصالات النواب يطالب الحكومة بالإسراع فى إرسال مشروع قانون السلامة الرقمية](https://www.youm7.com/story/2026/12/29/رئيس-اتصالات-النواب-يطالب-الحكومة-بالإسراع-فى-إرسال-مشروع-قانون/7673335)** — Youm7, 29 December 2026
+
+The chair of Egypt's House ICT committee urged the government to send parliament its delayed digital safety bill. He noted that the committee had held nine hearings and that the government had earlier pointed to December.
+
+</div>
+
 </div>
 
 ## Equatorial Guinea
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Reform of the Ley de Prensa y Medios Audiovisuales (1997)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Aprobación del Proyecto de Ley Reguladora de los Servicios de Imprenta, Comunicación Audiovisual y Digital](https://www.guineaecuatorialpress.com/noticias/aprobacion_del_proyecto_de_ley_reguladora_de_los_servicios_de_imprenta_comunicacion_audiovisual_y_digital)** — Oficina de Información y Prensa de Guinea Ecuatorial, 9 November 2026
-
-Equatorial Guinea's Chamber of Deputies unanimously passed a digital communication bill and a copyright bill on 9 November 2026. The government says the first sets obligations for digital platforms and protects minors online. The second covers computer programs and databases and creates a collective-management body.
-
-</div>
-
-</div>
-
-
-
 
 <div class="monthly-story" markdown="1">
 
@@ -1087,20 +788,6 @@ Eswatini enacted mandatory e-invoicing for specified suppliers through five tax 
 </div>
 
 ## Ethiopia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Addis Ababa Government Procurement Implementation Directive No. 197/2019 (E.C.)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Addis Ababa Bars Former Bid Officials From Public Tenders](https://birrmetrics.com/addis-ababa-bars-former-bid-officials-from-public-tenders/)** — Birr Metrics, 17 November 2026
-
-The directive bars anyone involved in preparing a bid from taking part in that tender. Other former employees of the procuring office must wait more than one year. It requires paperless procurement and beneficial-owner disclosure. The city plans to cover all its administrative structures within five years.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1160,21 +847,22 @@ Gabon's Council of Ministers adopted a bill on 15 December 2026 amending the hea
 
 </div>
 
-## Gambia
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Statistics Act 2005</p>
+<p class="monthly-story__name">Customs taxation of imported and downloaded software</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Gambia’s 20-Year-Old Statistics Law Can’t Handle AI and Data Revolution, GBoS Warns](https://alkambatimes.com/gambias-20-year-old-statistics-law-cant-handle-ai-and-data-revolution-gbos-warns/)** — The Alkamba Times, 19 November 2026
+**[Taxation des logiciels : Camille Lendeme alerte sur les risques d’une application sans cadre adapté](https://www.gabonreview.com/taxation-des-logiciels-camille-lendeme-alerte-sur-les-risques-dune-application-sans-cadre-adapte/)** — GabonReview, 30 December 2026
 
-The Gambia Bureau of Statistics said at a national forum opened on 18 November 2026 that the Statistics Act 2005 is no longer fit for purpose. It wants a revised law in place next year. It says the Act sets no clear duty to share data and no common standards across ministries. The National Statistics Council asked for stable budget funding for the Bureau.
+A regional customs expert warned that Gabon cannot apply the 2026 finance law's tax on downloaded software. He cited missing tariff lines, valuation rules, clearance procedures and implementing texts.
+
+</div>
 
 </div>
 
-</div>
+## Gambia
 
 <div class="monthly-story" markdown="1">
 
@@ -1208,60 +896,6 @@ The Gambia Press Union has asked President Barrow to withhold assent to a parlia
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Ghana Space Agency</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ghana moves to establish space agency to strengthen local geospatial intelligence](https://techreviewafrica.com/news/8398/x)** — Tech Review Africa, 19 November 2026
-
-A Ghanaian science ministry official said at the Africa Geospatial Leadership Forum that Cabinet has approved a Ghana Space Agency, reported on 19 November 2026. It would grow out of the Ghana Space Science and Technology Institute. Drafting instructions for the enabling law are with the Attorney-General's Department. The approval date is not stated.
-
-</div>
-
-</div>
-
-
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Statistical Service Act 2019 (Act 1003)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Data Forum urges government to expedite Statistics Bill and National Statistics Fund](https://www.graphic.com.gh/business/business-news/data-forum-urges-government-to-expedite-statistics-bill-and-national-statistics-fund.html)** — Graphic Online, 20 November 2026
-
-Ghana's Annual Forum for Data Producers, Users and Enhancers met in Accra on 17 November 2026. It urged the government to speed up the Statistics Bill and a National Statistics Fund. Three of nine priority actions agreed in 2025 are in place and six are in progress. Ministries and local assemblies were asked to set budget lines for statistics.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Government Statistician urges Parliament to pass Statistics Bill in 2027](https://www.citinewsroom.com/2026/12/government-statistician-urges-parliament-to-pass-statistics-bill-in-2027/)** — Citi Newsroom, 30 December 2026
-
-Ghana's Government Statistician asked Parliament in December 2026 to pass the Statistics Bill swiftly once it is tabled in 2027. His service reports signing 33 data-sharing agreements in 2026. It also plans to rebase GDP and price indices.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Fifteen-bill digital legislative reform package</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ghana Proposes 15 Bills to Reform Digital Ecosystem Laws](https://techafricanews.com/2026/11/30/ghana-proposes-15-bills-to-reform-digital-ecosystem-laws/)** — Tech Africa News, 30 November 2026
-
-Ghana's Communications Ministry presented 15 proposed digital-ecosystem bills to Parliament's Select Committee on Information and Communications. The four-day residential engagement opened on 27 November 2026. Eleven of the bills have been submitted to Cabinet, and they cover cybersecurity, data protection, e-commerce, digital infrastructure and regulatory restructuring.
-
-</div>
-
-</div>
-
-
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Competition Bill</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1274,21 +908,35 @@ A GIMPA law thesis argues that Ghana should open digital trade only as domestic 
 
 </div>
 
-## Guinea
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Electronic signature implementing texts</p>
+<p class="monthly-story__name">National Digital Education Agency Bill</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Confiance numérique en Guinée : après quatre jours de travaux, une feuille de route élaborée pour l’opérationnalisation de la signature électronique](https://mediaguinee.com/2026/11/confiance-numerique-en-guinee-apres-quatre-jours-de-travaux-une-feuille-de-route-elaboree-pour-loperationnalisation-de-la-signature-electronique/)** — Mediaguinee, 20 November 2026
+**[Education Ministry highlights 15 interventions in 2026, targets end to double-track system](https://www.myjoyonline.com/education-ministry-highlights-15-interventions-in-2026-targets-end-to-double-track-system/)** — MyJoyOnline, 30 December 2026
 
-Guinea's digital agency ANDE closed a four-day review of the national digital-trust framework on 20 November 2026. It announced a two-month mission to draft a three-year roadmap and a 100-day action plan on electronic signature, time-stamping and archiving. The facilitator reported no major flaws in the PKI and e-signature platforms and recommended a pilot.
+Ghana's Education Ministry says in its 2026 review that a bill for a National Digital Education Agency is before Cabinet. It also says the school placement portal now handles both admission and enrolment.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Statistical Service Act 2019 (Act 1003)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Government Statistician urges Parliament to pass Statistics Bill in 2027](https://www.citinewsroom.com/2026/12/government-statistician-urges-parliament-to-pass-statistics-bill-in-2027/)** — Citi Newsroom, 30 December 2026
+
+Ghana's Government Statistician asked Parliament in December 2026 to pass the Statistics Bill swiftly once it is tabled in 2027. His service reports signing 33 data-sharing agreements in 2026. It also plans to rebase GDP and price indices.
 
 </div>
 
 </div>
+
+## Guinea
 
 <div class="monthly-story" markdown="1">
 
@@ -1330,22 +978,6 @@ A decree of 19 August 2026 sets the rules for applying the civil code's article 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Electronic Transactions Bill 2025</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Governo analisa novas leis sobre economia digital e proteção social no país](https://ang.gw/governo-analisa-novas-leis-sobre-economia-digital-e-proteccao-social-no-pais/)** — Agência de Notícias da Guiné (ANG), 18 November 2026
-
-Guinea-Bissau's Council of Ministers examined a draft Electronic Transactions Law on 17 November 2026. Its communiqué says the law is to update the legal framework for electronic operations and make digital transactions more secure and trusted. No adoption has been reported.
-
-</div>
-
-
-</div>
-
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Ratification of the cybercrime and data protection conventions</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1370,37 +1002,7 @@ Guinea-Bissau's Council of Ministers adopted the African Union's Malabo Conventi
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Competition (Amendment) Bill 2026</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Regulators need to talk to one another about data](https://nation.africa/kenya/blogs-opinion/blogs/regulators-need-to-talk-to-one-another-about-data-5657210)** — Daily Nation, 4 November 2026
-
-An opinion piece argues that Kenya's competition and data protection regulators should coordinate on mergers where data is the main asset. It cites the Competition Authority of Kenya's approach to data segregation, which would keep an acquirer from reading rivals' information on a shared payments platform. It refers to the Competition (Amendment) Bill 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Online Safety Bill 2026</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya proposes tougher social media rules](https://www.itweb.africa/article/kenya-proposes-tougher-social-media-rules/O2rQGqAEWWzqd1ea)** — ITWeb Africa, 6 November 2026
-
-ITWeb reported on 6 November 2026 that Kenya's Information and Communications (Amendment) Bill 2026 would add a Section 85C. It would require online platforms serving Kenyan users, foreign ones included, to register with the Communications Authority and report unlawful activity. A separate draft Online Safety Bill 2026 proposes a duty of care, parental consent for children and age verification. Its fines run up to KES 500 million or 10% of global turnover.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sh500m fines, parental consent: MPs' tough new rules for children, social media giants](https://nation.africa/kenya/news/sh500m-fines-parental-consent-mps-tough-new-rules-for-children-social-media-giants-5662440)** — Daily Nation, 8 November 2026
-
-The Daily Nation reported on 8 November 2026 that Embakasi West MP Mark Mwenje tabled the Online Safety Bill, 2026 in the National Assembly. The bill requires parental consent for under-18s and age verification on regulated services. Fines reach KES 500 million or 10 per cent of turnover.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -1415,100 +1017,6 @@ KICTANet asked Kenya's National Assembly in December 2026 for 16 changes to the 
 **[AI speeds online abuse of women, panel warns](https://www.kictanet.or.ke/ai-speeds-online-abuse-of-women-panel-warns/)** — KICTANet, 3 December 2026
 
 Speakers at a KICTANet webinar on 2 December 2026 warned that AI makes fake images and voices of women quick to produce. Kenya's 2025/26 health survey found 26% of women aged 15 to 49 had experienced technology-facilitated violence.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Central Bank of Kenya (Non-Deposit Taking Credit Providers) Regulations, 2026</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Parliament to CBK: Pause new credit rules for mobile digital lenders](https://www.pulse.co.ke/story/parliament-to-cbk-pause-new-credit-rules-for-mobile-digital-lenders-2026111317212276980)** — Pulse Kenya, 13 November 2026
-
-Kenya's parliamentary Committee on Delegated Legislation met on 12 November 2026. It told the Central Bank of Kenya to suspend new digital credit rules and review provisions MPs questioned. The rules, Legal Notice 191 of 29 September 2026, replaced the 2022 regulations and allow penalties up to 2 million Kenyan shillings.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Press Release: Licensing and Registration of Non-Deposit Taking Credit Providers](https://centralbank.go.ke/wp-content/uploads/comm_12749/Press-Release-Licensing-and-Registration-of-Non-Deposit-Taking-Credit-Providers-December-23-2026.pdf)** — Central Bank of Kenya, 23 December 2026
-
-The Central Bank of Kenya licensed seven non-deposit-taking credit providers and registered 37 on 23 December 2026, bringing the regulated total to 325. It said licensed providers had granted 8.8 million loans worth KSh165.5 billion as of November 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya Adds 44 Lenders to Its Oversight in Booming Digital Credit Market](https://www.ecofinagency.com/news-finances/3012-62171-kenya-adds-44-lenders-to-its-oversight-in-booming-digital-credit-market)** — Ecofin Agency, 30 December 2026
-
-Kenya's central bank announced on 23 December 2026 that it had licensed seven more non-deposit-taking credit providers and registered 37. The supervised total is now 325. Licensed providers had issued 8.8 million loans worth KES165.5 billion by November 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Virtual Asset Service Providers Regulations 2026</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Public Notice: Gazettement of the Virtual Asset Service Providers Regulations, 2026 (joint CBK and CMA notice)](https://www.centralbank.go.ke/wp-content/uploads/2026/11/CBK-CMA-Public-Notice-Operationalisation-of-the-VASP-Regulations-2026-.pdf)** — Central Bank of Kenya and Capital Markets Authority, 13 November 2026
-
-The VASP Act has been in operation since Legal Notice 134 of 22 July 2026. All virtual asset providers must apply to the Central Bank or the Capital Markets Authority for a licence.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya enforces mandatory crypto licensing](https://itweb.africa/article/kenya-enforces-mandatory-crypto-licensing/DZQ587V8WxkqzXy2)** — ITWeb Africa, 16 November 2026
-
-The Central Bank of Kenya and the Capital Markets Authority require every virtual-asset business to apply for a licence. Their joint notice is dated 13 November 2026. It confirms the VASP Regulations 2026 were gazetted on 22 July 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic Equipment Disposal, Recycling and Reuse Bill 2025</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[The Senate (13th Parliament), Bills Tracker updated as at 27th November, 2026](https://www.parliament.go.ke/sites/default/files/2026-11/Bills%20Tracker%20updated%20as%20at%2027.11.2026.pdf)** — Parliament of Kenya, The Senate, 27 November 2026
-
-The Kenyan Senate's bills tracker, updated on 27 November 2026, lists each bill with its sponsor and readings. It records the Artificial Intelligence Bill, 2026, as awaiting second reading. Senator Karen Nyamu sponsors it, and an ICT committee report was tabled on 7 October 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Kenya Information and Communications (Amendment) Bill 2026, ministry draft</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ICT Sector Law Review Gathers Momentum With Stakeholder Validation Workshop](https://www.ca.go.ke/ict-sector-law-review-gathers-momentum-stakeholder-validation-workshop)** — Communications Authority of Kenya, 30 November 2026
-
-More than 100 stakeholders validated the Kenya Information and Communications (Amendment) Bill, 2026 at a virtual workshop on 25 November 2026. The Ministry of Information, Communications and the Digital Economy convened it. The review covers nine reform areas. Comments are to be consolidated before the bill goes to the National Assembly. The Act was previously amended in 2009, 2013, 2015 and 2018.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Taxation of imported mobile phones</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya Government and Private Sector Agree on Actions to Advance Digital Economy](https://techafricanews.com/2026/11/30/kenya-government-private-sector-actions-advance-digital-economy/)** — Tech Africa News, 30 November 2026
-
-Kenya's ICT ministry and the ICT Sector Board of the Kenya Private Sector Alliance agreed a set of actions, reported on 30 November 2026. They include a working group on the taxation of imported mobile phones and a roadmap for EU data adequacy. They also agreed a roadmap for a Digital One-Stop Centre.
 
 </div>
 
@@ -1580,6 +1088,28 @@ Kenya now requires publishers to deposit digital copies of books, under an amend
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Central Bank of Kenya (Non-Deposit Taking Credit Providers) Regulations, 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Press Release: Licensing and Registration of Non-Deposit Taking Credit Providers](https://centralbank.go.ke/wp-content/uploads/comm_12749/Press-Release-Licensing-and-Registration-of-Non-Deposit-Taking-Credit-Providers-December-23-2026.pdf)** — Central Bank of Kenya, 23 December 2026
+
+The Central Bank of Kenya licensed seven non-deposit-taking credit providers and registered 37 on 23 December 2026, bringing the regulated total to 325. It said licensed providers had granted 8.8 million loans worth KSh165.5 billion as of November 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya Adds 44 Lenders to Its Oversight in Booming Digital Credit Market](https://www.ecofinagency.com/news-finances/3012-62171-kenya-adds-44-lenders-to-its-oversight-in-booming-digital-credit-market)** — Ecofin Agency, 30 December 2026
+
+Kenya's central bank announced on 23 December 2026 that it had licensed seven more non-deposit-taking credit providers and registered 37. The supervised total is now 325. Licensed providers had issued 8.8 million loans worth KES165.5 billion by November 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Mumia v Central Bank of Kenya ruling on dismissal over social media posts</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1628,50 +1158,11 @@ TechCabal's year review says many narrow rules raised the cost of running Africa
 
 </div>
 
-## Libya
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Law No. 5 of 2022 on combating cybercrimes</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[اللجنة المشكلة بقرار رئيس مجلس النواب رقم (115) لسنة 2025، بشأن دراسة وبحث القوانين المتعلقة بالاتصالات والفضاء الرقمي لمناقشة قانون الجرائم الإلكترونية](https://parliament.ly/%D8%A7%D9%84%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%B4%D9%83%D9%84%D8%A9-%D8%A8%D9%82%D8%B1%D8%A7%D8%B1-%D8%B1%D8%A6%D9%8A%D8%B3-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-7/)** — مجلس النواب الليبي, 15 November 2026
-
-A committee of Libya's House of Representatives met in Tripoli on 15 November 2026 to discuss gaps in the cybercrime law. Judicial, police and academic representatives gave their views.
-
-</div>
-
-</div>
-
 ## Madagascar
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Access to information bill (projet de loi n 017/2025)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Accès à l'information publique : le ministère de la Communication peine toujours à convaincre – Madagascar-Tribune.com](https://www.madagascar-tribune.com/Acces-a-l-information-publique-le-ministere-de-la-Communication-peine-toujours.html)** — Madagascar-Tribune, 14 November 2026
-
-Madagascar's National Assembly put off the vote on access-to-public-information bill 17/2025, set for 13 November 2026, with no new date. A parliamentary source said some provisions still need discussion. Civil society has sought the law since 2008.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Bill on electronic communications and digital infrastructure</p>
-
-
-<div class="bulletin-item" markdown="1">
-
-**[Projet de loi n°052/2026 du 30 novembre 2026 sur les communications électroniques et les infrastructures numériques (Madagascar), texte déposé](https://pub-7e0d3a35c1b949698a7ced344fa56252.r2.dev/textes/052/2026/PL-052-2026_PRINCIPAL_FR.pdf)** — Assemblée nationale de Madagascar, 30 November 2026
-
-Madagascar's bill 052/2026, as tabled, would replace the 2005 telecommunications law. It ends monopolies and exclusive rights, lets operators negotiate interconnection prices and tightens oversight of data centres. Operators would have to be established in the country.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -1703,7 +1194,6 @@ Madagascar's National Assembly adopted the electronic communications bill on 10 
 
 <p class="monthly-story__name">Cybercrime bill overhauling the 2014 law</p>
 
-
 <div class="bulletin-item" markdown="1">
 
 **[LUTTE CONTRE LA CYBERCRIMINALITÉ : UNE RÉFORME DU CADRE JURIDIQUE EN VIGUEUR](https://www.assemblee-nationale.mg/fr/article/lutte-contre-la-cybercriminalite-une-reforme-du-cadre-juridique-en-vigueur/)** — Assemblée nationale de Madagascar, 10 December 2026
@@ -1724,20 +1214,6 @@ Madagascar's National Assembly adopted a law replacing the 2014 cybercrime law, 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">E-commerce bill</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[E-COMMERCE – Un projet de loi attendu d’ici un an pour encadrer les ventes en ligne, selon le ministère du Commerce et de la consommation](https://www.2424.mg/e-commerce-un-projet-de-loi-attendu-dici-un-an-pour-encadrer-les-ventes-en-ligne-selon-le-ministere-du-commerce-et-de-la-consommation)** — 2424.mg, 26 November 2026
-
-Madagascar's commerce ministry held consultations on 25 and 26 November 2026 on an e-commerce law. The MCI / XPR Digital consortium drafted it under the World Bank-backed PIC3 project. A bill is targeted within a year.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Voice call termination fee cut (ARTEC decision of 30 November 2026)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1751,20 +1227,6 @@ Madagascar's telecoms regulator will cut the voice termination fee from 1.25 to 
 </div>
 
 ## Malawi
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Regulatory framework against online audiovisual piracy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[MACRA Develops New Regulatory Framework to Tackle Online Audiovisual Piracy](https://techafricanews.com/2026/11/18/malawi-develops-new-regulatory-framework-to-tackle-online-audiovisual-piracy/)** — Tech Africa News, 18 November 2026
-
-Malawi's regulator MACRA has begun work on a framework against online audiovisual piracy, based on blocking by IP address, URL and domain name. It follows a stakeholder meeting held with technical help from MultiChoice and CANAL+, and a task force has been set up to refine it. No draft has been published.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1830,26 +1292,11 @@ The head of Mali's data protection authority has called for a law specific to ar
 
 <p class="monthly-story__name">Framework agreement with Meta on online safety</p>
 
-
 <div class="bulletin-item" markdown="1">
 
 **[U.S.-Africa Business Summit 2026 : Mauritius advances digital cooperation and AI Sovereignty](https://gis.govmu.org/gis/?page_id=4042&id=3259)** — Government Information Service (Mauritius), 8 December 2026
 
 Mauritius signed an agreement with Google on 8 December 2026 covering 5,000 free career certificates and AI training for public officers. The government also announced online safety work with Meta. It presented a non-binding joint statement on data and AI sovereignty.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AI Act</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mauritius launches National AI Learning Portal to strengthen AI skills across the population](https://mitci.govmu.org/mitci/mauritius-launches-national-ai-learning-portal-to-strengthen-ai-skills-across-the-population/)** — Ministry of Information Technology, Communication and Innovation, 30 November 2026
-
-Mauritius's information technology ministry launched the AI4AI national learning portal on 30 November 2026. It gathers existing learning platforms in one place and offers courses in Creole. Infosys supplies the platform. The ministry also announced an AI Act.
 
 </div>
 
@@ -1953,44 +1400,6 @@ A year-end review says Mauritius's ICT ministry moved from strategy to delivery 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Law 05-20 on cybersecurity</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cybersécurité au Maroc : 15 centres de surveillance en préparation, la loi en cours de révision](https://lematin.ma/nation/cybersecurite-15-centres-de-surveillance-prevus-la-loi-en-revision/376014)** — Le Matin, 16 November 2026
-
-Morocco's national information-security directorate, the DGSSI, is preparing 15 security operations centres, funded from the defence administration budget. Minister Abdeltif Loudyi told the House of Representatives that the cybersecurity law is under revision. Of 72 public web applications assessed in 2026, 31 had critical vulnerabilities.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital health bill 52.26</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Santé numérique : une même donnée, deux usages](https://telquel.ma/2026/11/17/sante-numerique-une-meme-donnee-deux-usages_2018589)** — TelQuel, 17 November 2026
-
-Morocco's government council adopted draft law 52-26 on the integrated national health information system on 22 July 2026. It is before the House of Representatives' social sectors committee. The text would create a shared medical record, a health identifier and interoperability between systems. A dedicated agency would lead. TelQuel notes that one clinical act serves both patient care and insurance reimbursement. A commentator asks that the two purposes be kept distinct.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Without Digitalization, Healthcare Reform Moves Blindly](https://medias24.com/2026/12/28/without-digitalization-healthcare-reform-moves-blindly-1805586/)** — Médias24, 28 December 2026
-
-A commentary argues that Morocco's health reform depends on reliable, centralised data. It says the health digitalisation bill has not advanced since it went to a parliamentary committee on 4 November 2026. A recent tender seeks to digitalise the national medicines observatory.
-
-</div>
-
-</div>
-
-
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Government artificial-intelligence framework bill</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2067,6 +1476,14 @@ Morocco's interior minister told the House of Councillors that the electoral bil
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[لفتيت لـ “بيجيدي”: “ما كاين لاش تجيو”](https://assabah.ma/974126.html)** — Assabah, 30 December 2026
+
+The interior committee of Morocco's Chamber of Representatives passed five election bills by 32 votes to 6. They include controls on misleading digital campaigning and AI-fabricated content.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2097,87 +1514,21 @@ Morocco's justice minister has won support for a full new penal code, according 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital health bill 52.26</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Without Digitalization, Healthcare Reform Moves Blindly](https://medias24.com/2026/12/28/without-digitalization-healthcare-reform-moves-blindly-1805586/)** — Médias24, 28 December 2026
+
+A commentary argues that Morocco's health reform depends on reliable, centralised data. It says the health digitalisation bill has not advanced since it went to a parliamentary committee on 4 November 2026. A recent tender seeks to digitalise the national medicines observatory.
+
+</div>
+
+</div>
+
 ## Mozambique
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Revised law on the organisation and functioning of the Public Administration</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Parlamento aprova revisão da lei que regula organização e funcionamento da Administração Pública](https://mznews.co.mz/parlamento-aprova-revisao-da-lei-que-regula-organizacao-e-funcionamento-da-administracao-publica/)** — MZNews, 13 November 2026
-
-Mozambique's Assembleia da República approved a revision of the law on the organisation and functioning of the Public Administration, reported on 13 November 2026. The text has about 142 articles in 12 chapters and adds provisions on digital transition, citizen oversight of services and transparency. It replaces a law in force for 14 years.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Serviços públicos moçambicanos obrigados a digitalização e a melhorar atendimento](https://www.rtp.pt/noticias/economia/servicos-publicos-mocambicanos-obrigados-a-digitalizacao-e-a-melhorar-atendimento_n1784203)** — RTP (Lusa), 9 December 2026
-
-A new Mozambican law on public administration has been in force since 1 December 2026. It requires public bodies to put procedures online, digitise physical archives and publish legislation, forms and activity reports electronically.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Regulation of the Cadastro Social Único</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Executivo Aprova Regulamento do Cadastro Social Único Para Organizar Informação da Protecção Social • Diário Económico](https://www.diarioeconomico.co.mz/2026/11/18/economia/desenvolvimento/executivo-aprova-regulamento-do-cadastro-social-unico-para-organizar-informacao-da-proteccao-social/)** — Diário Económico, 18 November 2026
-
-Mozambique's Council of Ministers approved the regulation of the single social registry on 17 November 2026. It sets rules for managing, updating, sharing and protecting the registry's data. The communiqué gives no timetable, managing institution or number of beneficiaries.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Postal Security Regulation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Novo decreto reforça a segurança dos envios postais em Moçambique](https://pt.linkedin.com/posts/marroquim-nkutumula-macia-%26-associados---sociedade-de-advogados_novodecretorefor%C3%A7aaseguran%C3%A7adosenvios-activity-7531776302534651905-SWWR)** — Marroquim Advogados, 26 November 2026
-
-Mozambique's Decree 86/2026 of 26 November 2026 approves a Postal Security Regulation, Marroquim Advogados reports. From 24 February 2027, postal operators must track every item from acceptance to delivery. Failing to report a security incident immediately carries a fine of 20 civil service minimum salaries.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mozambique: New postal security regulation takes effect in February — here’s what to expect](https://clubofmozambique.com/news/mozambique-new-postal-security-regulation-takes-effect-in-february-heres-what-to-expect/)** — Club of Mozambique, 18 December 2026
-
-Mozambique's new Postal Security Regulation takes effect on 24 February 2027. Licensed operators must trace parcels, keep security plans and officers, meet cybersecurity rules and report incidents.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital Certification System regulation (Decree 59/2019)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[A Avaliação Da Prontidão Da Autoridade Certificadora (Ac) Raiz Do Estado E O Reforço Das Capacidades Técnicas Nacionais Para Acelerar A Operacionalização Do Sistema De Certificação Digital De Moçambique (Scdm) Constituem Os Principais Objectivos Da Missão De Especialistas Do Instituto Nacional De Tecnologia Da Informação (Iti) Do Brasil, Que Se Encontram Em Moçambique, De 28 De Novembro A 5 De Dezembro De 2026, No Quadro Da Cooperação Técnica Com O Instituto Nacional De Tecnologias De Informação E Comunicação (Intic, Ip).](https://intic.gov.mz/cooperacao-com-o-brasil-reforca-preparacao-do-sistema-de-certificacao-digital-de-mocambique/)** — INTIC (Mozambique), 30 November 2026
-
-Experts from Brazil's ITI are in Mozambique from 28 November to 5 December 2026. They are assessing the readiness of the State Root Certification Authority and training staff of INTIC. The mission includes a technical visit and an internal audit. The two institutes formalised their cooperation in February 2026. About 40 public bodies already use INTIC's e-signature tools.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Intic Debate O Lançamento Do Sistema De Certificação Digital De Moçambique, Passo Para Serviços Electrónicos Mais Seguros](https://intic.gov.mz/intic-debate-o-lancamento-do-sistema-de-certificacao-digital-de-mocambique-passo-para-servicos-electronicos-mais-seguros/)** — INTIC (Mozambique), 30 November 2026
-
-The technical committee of Mozambique's Digital Certification System held its fifth ordinary session in Maputo on 27 November 2026. INTIC reported the meeting on 30 November. The committee reviewed a proposed revision of Decree 59/2019. It heard a plan for an external audit of the State root authority. It also considered a programme for the system's launch, planned for December 2026.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2203,6 +1554,20 @@ Mozambique's Council of Ministers approved the Regulation of the Interoperabilit
 **[Mozambique: Tax Authority sets withholding rules for digital goods and services](https://clubofmozambique.com/news/mozambique-tax-authority-sets-withholding-rules-for-digital-goods-and-services/)** — Club of Mozambique, 4 December 2026
 
 Mozambique's Tax Authority issued rules on 4 December 2026 requiring payment intermediaries to withhold tax on digital goods and services. The rates are 16% for value added tax and 10% for income taxes. Cryptocurrencies, cloud and streaming are covered.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Revised law on the organisation and functioning of the Public Administration</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Serviços públicos moçambicanos obrigados a digitalização e a melhorar atendimento](https://www.rtp.pt/noticias/economia/servicos-publicos-mocambicanos-obrigados-a-digitalizacao-e-a-melhorar-atendimento_n1784203)** — RTP (Lusa), 9 December 2026
+
+A new Mozambican law on public administration has been in force since 1 December 2026. It requires public bodies to put procedures online, digitise physical archives and publish legislation, forms and activity reports electronically.
 
 </div>
 
@@ -2240,6 +1605,20 @@ Mozambique's Assembly gave final approval on 15 December 2026 to a telecom law t
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Postal Security Regulation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Mozambique: New postal security regulation takes effect in February — here’s what to expect](https://clubofmozambique.com/news/mozambique-new-postal-security-regulation-takes-effect-in-february-heres-what-to-expect/)** — Club of Mozambique, 18 December 2026
+
+Mozambique's new Postal Security Regulation takes effect on 24 February 2027. Licensed operators must trace parcels, keep security plans and officers, meet cybersecurity rules and report incidents.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Cyber Security Law implementing regulations</p>
 
 
@@ -2270,20 +1649,6 @@ President Daniel Chapo has promulgated Mozambique's crowdfunding law. It sets ru
 </div>
 
 ## Namibia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Communications regulator's regulatory sandbox framework</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[CRAN develops regulatory framework for AI, satellite internet and blockchain](https://thebrief.com.na/2026/11/cran-develops-regulatory-framework-for-ai-satellite-internet-and-blockchain/)** — The Brief (Namibia), 12 November 2026
-
-Namibia's Communications Regulatory Authority is developing a regulatory sandbox, The Brief reported on 12 November 2026. It would let operators, start-ups, universities and government projects test AI, satellite broadband, direct-to-cell, drones, blockchain and digital-identity services under set conditions. A steering committee would recommend changes to regulation; the framework is still at stakeholder consultation.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2338,108 +1703,6 @@ Niger installed the members of its National Statistics Council in Niamey on 29 D
 </div>
 
 ## Nigeria
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Payment Data Protection and Sovereignty Commission Bill</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Banks, Fintechs Face N1bn Fine for Exporting Payment Data Under New Bill](https://businesspost.ng/banking/banks-fintechs-face-n1bn-fine-for-exporting-payment-data-under-new-bill/)** — Business Post Nigeria, 2 November 2026
-
-A bill before Nigeria's House of Representatives, sponsored by Lanre Okunlola, would set up a National Payment Data Protection and Sovereignty Commission. Institutions moving payment data abroad would face a minimum fine of N1 billion. Individuals would face 10 years in prison and a minimum fine of N500 million.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Digital Economy and E-Governance Bill</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria is rewriting its cyber laws, but can it secure its systems against hackers?](https://techcabal.com/2026/11/06/nigeria-is-rewriting-its-cyber-laws/)** — TechCabal, 6 November 2026
-
-TechCabal reported on 6 November 2026 that Nigeria is reviewing its cybersecurity laws. It is considering a national cybersecurity architecture with baseline standards. It says the Cybercrimes Act of 2015 was amended in February 2024 and the 2021 national strategy is due for review. A House committee chair gave January to June 2027 as the expected enactment window for the bills.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[NASS to pass Digital Economy Bill in March, backs data infrastructure](https://guardian.ng/business-services/nass-to-pass-digital-economy-bill-in-march-backs-data-infrastructure/)** — The Guardian (Nigeria), 10 December 2026
-
-The chair of Nigeria's House committee on digital technology said the Digital Economy Bill will pass before the end of March 2027. He said overlaps between the information and digital economy ministries had been resolved.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Bill on systemically important fintechs (SB. 959)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Senate Passes Bill to Regulate Systemically Important Fintechs](https://naltf.gov.ng/senate-passes-bill-to-regulate-systemically-important-fintechs/)** — National Assembly Library Trust Fund (NALTF), 10 November 2026
-
-Nigeria's Senate passed SB. 959 on third reading on 10 November 2026. The bill amends the Banks and Other Financial Institutions Act 2020 so the Central Bank can designate and register fintechs and other non-bank institutions as Systemically Important Institutions. It requires stress tests, data-integrity assessments, cybersecurity safeguards and a public register of designated institutions.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">CBN payments data-localisation directive</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Frequently Asked Questions and Answers on the Data Localisation Circular Issued on June 15, 2026](https://www.cbn.gov.ng/Out/2026/CCD/FAQ%20Data%20Localisation%20Updated%2004-11-2026.pdf)** — Central Bank of Nigeria, 11 November 2026
-
-The Central Bank of Nigeria published FAQs on 11 November 2026 on its data localisation circular of 15 June 2026. They rule out phased compliance and any grace period after the 1 January 2027 deadline, and bar processing, backups and disaster-recovery sites for payment transaction data outside Nigeria. Remote vendor support requires the bank's approval.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[CBN Reiterates January Date For Data Localisation Directive](https://newtelegraphng.com/cbn-reiterates-january-date-for-data-localisation-directive/)** — New Telegraph, 12 November 2026
-
-New Telegraph reported that the Central Bank of Nigeria's FAQ document of 11 November 2026 confirms the 1 January 2027 date for its data localisation directive. The bank said phased, risk-based compliance is not permitted and that the circular provides no automatic grace period. It also set out the datasets in scope, including production databases, backups and disaster-recovery environments.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[CBN, NITDA, NIBSS assess local data centres ahead of January 1 deadline](https://thesun.ng/cbn-nitda-nibss-assess-local-data-centres-ahead-of-january-1-deadline/)** — The Sun (Nigeria), 22 December 2026
-
-Nigeria's central bank, IT agency and interbank settlement company inspected Lagos data centres on 22 December 2026. The 1 January 2027 deadline for storing payment data locally stands. The IT agency plans to extend the rule to other sectors.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria’s Payment Data Deadline: Lagos Isn’t Enough](https://cioafrica.co/nigerias-payment-data-deadline-lagos-isnt-enough/)** — CIO Africa, 27 December 2026
-
-Nigeria's central bank will enforce its 1 January 2027 deadline for keeping payment data in the country, with no extension. Its guidance says a primary database in Lagos needs backup in another Nigerian city.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Osun State Digital Economy Agency Bill</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Osun, UK partner to strengthen digital economy](https://tribuneonlineng.com/osun-uk-partner-to-strengthen-digital-economy/amp/)** — Tribune Online, 21 November 2026
-
-The UK Foreign, Commonwealth and Development Office said at a workshop in Osogbo on 19 November 2026 that it would work with Osun State on digital policy and institutional reform. An Osun commissioner said the state plans about 10 technology hubs, and the UK-funded programme's implementer welcomed progress on the state's Digital Economy Agency Bill. No sum was stated.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2545,6 +1808,20 @@ On 7 December 2026 the head of the Nigeria Customs Service asked the National As
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">National Digital Economy and E-Governance Bill</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NASS to pass Digital Economy Bill in March, backs data infrastructure](https://guardian.ng/business-services/nass-to-pass-digital-economy-bill-in-march-backs-data-infrastructure/)** — The Guardian (Nigeria), 10 December 2026
+
+The chair of Nigeria's House committee on digital technology said the Digital Economy Bill will pass before the end of March 2027. He said overlaps between the information and digital economy ministries had been resolved.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Presidential Executive Order on Virtual Assets Coordination</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2625,6 +1902,44 @@ The competition commission is running a market inquiry on the Nigerian Press Org
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">CBN payments data-localisation directive</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CBN, NITDA, NIBSS assess local data centres ahead of January 1 deadline](https://thesun.ng/cbn-nitda-nibss-assess-local-data-centres-ahead-of-january-1-deadline/)** — The Sun (Nigeria), 22 December 2026
+
+Nigeria's central bank, IT agency and interbank settlement company inspected Lagos data centres on 22 December 2026. The 1 January 2027 deadline for storing payment data locally stands. The IT agency plans to extend the rule to other sectors.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria’s Payment Data Deadline: Lagos Isn’t Enough](https://cioafrica.co/nigerias-payment-data-deadline-lagos-isnt-enough/)** — CIO Africa, 27 December 2026
+
+Nigeria's central bank will enforce its 1 January 2027 deadline for keeping payment data in the country, with no extension. Its guidance says a primary database in Lagos needs backup in another Nigerian city.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[CBN shifts local data storage deadline for banks, fintechs to September 2027](https://thesun.ng/cbn-shifts-local-data-storage-deadline-for-banks-fintechs-to-september-2027)** — The Sun Nigeria, 31 December 2026
+
+Nigeria's central bank moved its deadline for storing payment transaction data in the country from 1 January to 30 September 2027. The localisation requirement itself is unchanged.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria Keeps Jan. 1 Local Data Deadline Despite Readiness Concerns](https://www.ecofinagency.com/news-digital/3112-62193-nigeria-keeps-jan-1-local-data-deadline-despite-readiness-concerns)** — Ecofin Agency, 31 December 2026
+
+The Central Bank of Nigeria had ruled out a blanket extension of its 1 January 2027 deadline for storing payment data locally. It was reviewing institutions' readiness reports individually.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Private enforcement of data-protection rights</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2651,6 +1966,34 @@ An Abuja court restrained police and the Attorney-General over Femi Otedola's pe
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">FCT High Court judgment on ATM-card indemnities for blind customers (Odaudu v. UBA)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UBA can’t demand indemnity from blind customers before issuing ATM cards, Nigeria court rules](https://techcabal.com/2026/12/31/uba-to-pay-5m-blind-customer-atm-card/)** — TechCabal, 31 December 2026
+
+Nigeria's FCT High Court ruled that UBA may not require blind customers to sign an indemnity before receiving ATM cards. It awarded ₦5 million in damages under disability discrimination law.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Penalties for vandalising telecoms infrastructure (NCC regulations)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Telcos assure smooth take off CBN’s data localisation policy](https://thenationonlineng.net/telcos-assure-smooth-take-off-cbns-data-localisation-policy/)** — The Nation, 31 December 2026
+
+Nigerian telecom operators counted 44,678 fibre cuts in the first nine months of 2026, according to ATCON, citing regulator data. The assessment also reports more than 5,000 new network sites during the year.
+
+</div>
+
+</div>
+
 ## Rwanda
 
 <div class="monthly-story" markdown="1">
@@ -2667,109 +2010,7 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 
 </div>
 
-## Sao Tome and Principe
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic signature decree</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[São Tomé and Príncipe: Ministério dos Negócios Estrangeiros, Cooperação e Comunidades (MNECC) Lança Plataformas Digitais para Modernizar a Gestão Documental e a Emissão de Passaportes Oficiais](https://www.africa-newsroom.com/press/sao-tome-and-principe-ministerio-dos-negocios-estrangeiros-cooperacao-e-comunidades-mnecc-lanca-plataformas-digitais-para-modernizar-a-gestao-documental-e-a-emissao-de-passaportes-oficiais?lang=pt)** — MNECC São Tomé e Príncipe (via APO Group), 6 November 2026
-
-São Tomé and Príncipe's foreign ministry launched SYDOC, an electronic document-management system built by the Agência de Gestão e Administração. It also launched SYDOC-PASS for diplomatic and service passport requests (ministry release, 6 November 2026). The minister said a digital-signature legal framework, digital identity and a Citizen Portal are still to come.
-
-</div>
-
-</div>
-
 ## Senegal
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital health bill</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Santé numérique, le vide juridique qui fragilise la protection des données des patients](https://www.seneplus.com/article/sante-numerique-le-vide-juridique-qui-fragilise-la-protection-des-donnees-des-patients)** — SenePlus, 4 November 2026
-
-A Transform Health Senegal consultation found 65.8% of respondents unaware that Senegal has no specific health data law. The non-representative sample also found 44.7% saying their consent is never sought before their medical data is shared. A draft digital health bill remains under government review, the coalition says.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Startup Act and labelling process</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Projet de budget 2027 — Rapport de présentation, Ministère des Télécommunications et du Numérique](https://www.vie-publique.sn/docs/20af2016-38f3-422b-b9a2-c95a8bc51add/rapport-presentation-projet-budget-2027-mtn-senegal.pdf)** — Ministère des Télécommunications et du Numérique (Sénégal), 6 November 2026
-
-Senegal's digital ministry presented its 2027 draft budget to the National Assembly finance committee on 6 November 2026. It seeks FCFA 64.97 billion in payment credits across four programmes, down 3.8% on 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">2026 amending finance law (LFR 2026)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Décret n° 2026-2416 mettant en vigueur le projet de loi de finances rectificative pour l'année 2026](https://www.vie-publique.sn/docs/f1333d2a-06f6-434f-8fbe-ab40b26f01aa/decret-2026-2416-mise-en-vigueur-loi-finances-rectificative-lfr-2026.pdf)** — Présidence de la République du Sénégal, 19 November 2026
-
-Senegal put its 2026 amending finance bill into force by presidential decree on 19 November 2026. The National Assembly had rejected the bill on 3 November, and the decree enacts the text deposited on 18 September.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[UEMOA : la nouvelle fiscalité des opérateurs menace-t-elle l’accessibilité des paiements numériques ?](https://croissanceafrique.com/uemoa-la-nouvelle-fiscalite-des-operateurs-menace-t-elle-laccessibilite-des-paiements-numeriques/)** — Croissance Afrique, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
-
-Croissance Afrique examines Senegal's switch from levies on mobile money transactions to a charge of 8% to 10% on operators' turnover. It asks how this fits with central bank rules requiring free small transfers across networks.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Extension of the validity of the 2016 ECOWAS biometric identity cards</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Assemblée nationale : L’annonce inattendue pour nos cartes d’identité biométriques](https://www.senenews.com/actualites/assemblee-nationale-lannonce-inattendue-pour-nos-cartes-didentite-biometriques_607132.html)** — SeneNews, 21 November 2026
-
-SeneNews reported that a Senegalese National Assembly committee sitting on bill 21/2026 was cancelled at the last minute on 20 November 2026. The bill would allow an exceptional extension of ECOWAS biometric ID card validity. The 2016 cards also serve as voter cards.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Critical-infrastructure protection legal framework</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cybersécurité : publication de la loi n° 2026-20 sur la sécurité numérique](https://www.osiris.sn/cybersecurite-publication-de-la-loi-no-2026-20-sur-la-securite-numerique.html)** — OSIRIS, 27 November 2026
-
-Senegal published Law No. 2026-20 on digital security in its Journal officiel. It sets up a National Cybersecurity Authority. Operators of critical infrastructure must name information-security officers, run audits and continuity plans, and notify incidents within 24 hours. Cybersecurity providers working on critical infrastructure are to be licensed.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[SIPEN 2026 : décrets sur les infrastructures critiques bientôt prêts](https://www.socialnetlink.org/2026/12/21/sipen-2026-infrastructures-critiques-decrets-dcssi/)** — SocialNetLink, 21 December 2026
-
-Senegal's cybersecurity directorate said on 18 December 2026 that draft decrees under the critical information infrastructure law are weeks from completion. They are still to go to the ministry and then the private sector.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2833,6 +2074,20 @@ Senegal's Supreme Court held a panel on AI, art and intellectual property on 16 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Critical-infrastructure protection legal framework</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SIPEN 2026 : décrets sur les infrastructures critiques bientôt prêts](https://www.socialnetlink.org/2026/12/21/sipen-2026-infrastructures-critiques-decrets-dcssi/)** — SocialNetLink, 21 December 2026
+
+Senegal's cybersecurity directorate said on 18 December 2026 that draft decrees under the critical information infrastructure law are weeks from completion. They are still to go to the ministry and then the private sector.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Telecoms regulator penalty on Sonatel over an unapproved promotion</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2856,6 +2111,20 @@ Senegal's telecoms regulator ARTP fined Sonatel 3.7 billion CFA francs, 0.63% of
 **[Sanction financière de L'ARTP : La réaction de Sonatel](https://www.seneweb.com/fr/news/Telecommunication/sanction-financiere-de-lartp-la-reaction-de-sonatel_n_999007597.html)** — Seneweb, 28 December 2026
 
 Sonatel contested a fine from Senegal's regulator ARTP over its offer of 24 GB for 3,000 FCFA. It said on 27 December 2026 that the offer ran for four days. It reserved its right of appeal.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">2026 amending finance law (LFR 2026)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UEMOA : la nouvelle fiscalité des opérateurs menace-t-elle l’accessibilité des paiements numériques ?](https://croissanceafrique.com/uemoa-la-nouvelle-fiscalite-des-operateurs-menace-t-elle-laccessibilite-des-paiements-numeriques/)** — Croissance Afrique, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+
+Croissance Afrique examines Senegal's switch from levies on mobile money transactions to a charge of 8% to 10% on operators' turnover. It asks how this fits with central bank rules requiring free small transfers across networks.
 
 </div>
 
@@ -2923,6 +2192,20 @@ Senegal's customs director general said on 23 December 2026 that its Gaindé sys
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Decree 2026-1257 on the pay of the telecoms regulator's director general</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Amende de 3,8 milliards infligée par l’ARTP : Les travailleurs de Sonatel interpellent les autorités](https://www.seneweb.com/fr/news/Societe/amende-de-38-milliards-infligee-par-lartp-les-travailleurs-de-sonatel-interpellent-les-autorites_n_999007820.html)** — Seneweb, 30 December 2026
+
+Sonatel's unions contested a penalty imposed by Senegal's telecoms regulator. They also queried a decree that they say ties part of the director general's performance bonus to fines recovered.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Decree on remuneration for private copying</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2939,30 +2222,6 @@ Senegal's culture minister said the private-copying levy is now before the Prime
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Companies and Registration of Business Names (Amendment) Bills 2026</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bill No. 20 - Companies (Amendment) Bill 2026](https://www.gazette.sc/sites/default/files/2026-11/Bill%20No.%2020%20-%20Companies%20%28Amendment%29%20Bill%202026.pdf)** — Official Gazette, Republic of Seychelles, 3 November 2026
-
-Seychelles gazetted a bill on 3 November 2026 that adds section 10A to the Companies Act. It allows electronic filing, service, record-keeping and fee payment at the Registrar. Regulations are to follow.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bill No. 21 - Registration of Business Names (Amendment) Bill 2026](https://www.gazette.sc/sites/default/files/2026-11/Bill%20No.%2021%20-%20Registration%20of%20Business%20Names%20%28Amendment%29%20Bill%202026.pdf)** — Official Gazette, Republic of Seychelles, 3 November 2026
-
-Seychelles gazetted a bill on 3 November 2026 that adds section 6(1A) to (1D) to the business names law. It allows electronic filing, records and fee payment for business names. Regulations are to follow.
-
-</div>
-
-</div>
-
-
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Seychelles Pension Fund Act amendments 2026 (mandatory electronic payroll submission)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2975,81 +2234,7 @@ Seychelles' National Assembly approved pension amendments on 15 December 2026. E
 
 </div>
 
-## Sierra Leone
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Records and Archives Bill 2026</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Information Minister Tables Two Major Bills in Parliament](https://sierraloaded.sl/news/information-tables-data-protection-bills/)** — SierraLoaded, 6 November 2026
-
-Sierra Leone's Minister of Information tabled two bills in Parliament, SierraLoaded reported on 6 November 2026. They are the Data Protection and Right to Access Information Bill, 2026 and the National Records and Archives Bill, 2026. Both have completed Introduction and First Reading and go next to Second Reading.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital Governance Bill</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Government Budget and Statement of Economic and Financial Policies for the Financial Year 2027 (Sierra Leone)](https://mof.gov.sl/wp-content/uploads/2026/11/Budget-Speech-November-2026.pdf)** — Ministry of Finance (Sierra Leone), 27 November 2026
-
-Sierra Leone's Minister of Finance delivered the Government Budget and Statement of Economic and Financial Policies for FY2027 in Parliament on 27 November 2026. It sets domestic revenue at NLe27.1 billion and spending at NLe32.7 billion. It lists a Digital Governance Bill for 2027.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Public Procurement Bill 2026</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[500 Firms Join Sierra Leone’s E-Procurement Drive](https://awokonewspapersl.com/500-firms-join-sierra-leones-e-procurement-drive/)** — Awoko Newspaper SL, 30 November 2026
-
-More than 500 firms have registered on Sierra Leone's electronic procurement system since January 2026. The FY2027 Budget presented to Parliament reports this. The system is to extend to all ministries and agencies in 2027, with a link to the financial management system. A Procurement Bill is pending.
-
-</div>
-
-</div>
-
 ## Somalia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cybersecurity Law</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Somali Upper House Approves Cybersecurity Bill to Strengthen Digital Security](https://sonna.so/en/article/Somali-Upper-House-Approves-Cybersecurity-Bill-to-Strengthen-Digital-Security)** — Somali National News Agency (SONNA), 28 November 2026
-
-Somalia's Upper House of the Federal Parliament approved the Cybersecurity Bill, according to a report of 28 November 2026. The communications and technology minister attended the session. He said the bill supports protection of citizens' data, digital systems and critical infrastructure.
-
-</div>
-
-
-</div>
-
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital Transactions Bill</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Electronic Transactions Bill Goes Before Somalia's Senate](https://somaliprobe.com/electronic-transactions-bill-somalia/)** — Somali Probe, 30 November 2026
-
-Somalia's communications minister presented an Electronic Transactions Bill to the Senate, reported on 29 November 2026. It has 10 chapters and 51 articles. It would give legal force to electronic records and signatures, put mobile money under the central bank, and add data protection and anti-fraud provisions.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -3084,88 +2269,6 @@ Somaliland's central bank consulted commercial banks and mobile money providers 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Dedicated Artificial Intelligence Act</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Calls grow for dedicated AI laws in South Africa](https://www.ecr.co.za/news/news/calls-grow-for-dedicated-ai-laws-in-south-africa/)** — ECR, 18 November 2026
-
-In November 2026 a position paper presented to Parliament's communications committee called for a dedicated South African AI Act. Researcher Khanyisani Xulu said existing law and policy do not fully address the auditability of AI decisions.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Media and Digital Platforms Market Inquiry remedies</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Commission Settles with X Corp. and Concludes Voluntary Undertaking with X.AI](https://www.compcom.co.za/wp-content/uploads/2026/11/Media-Statement-Commission-reaches-settlement-agreement-with-XCorp-and-undertaking-with-XAI-18-November-2026.pdf)** — Competition Commission of South Africa, 18 November 2026
-
-South Africa's Competition Commission announced on 18 November 2026 a settlement with X Corp. and a voluntary undertaking from X.AI. Both companies withdrew their Competition Tribunal appeals against the media inquiry's remedies. X Corp's publisher support and digital literacy duties become two-year commitments. X.AI will train publishers twice a year on Grok settings.
-
-</div>
-
-</div>
-
-
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">High Court interim order against a pseudonymous Facebook account (Kubayi)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Government welcomes High Court ruling against pseudonymous Facebook account](https://www.gov.za/news/media-statements/government-welcomes-high-court-ruling-against-pseudonymous-facebook-account)** — South African Government, 26 November 2026
-
-On 24 November 2026 the High Court in Tshwane granted Justice Minister Mmamoloko Kubayi an interim order against the Facebook account "Baas Kruger". Its operators must remove specified posts. Meta must remove or restrict the content in South Africa until a final ruling. Government welcomed the order on 26 November.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">POPIA enforcement notices</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Parliament of the Republic of South Africa Enforcement Notice in terms of Section 95 of the Protection of Personal Information Act 4 of 2013](https://inforegulator.org.za/wp-content/uploads/2026/12/PARLIAMENT-OF-THE-RSA-ENFORCEMENT-NOTICE.pdf)** — Information Regulator (South Africa), 30 November 2026
-
-South Africa's Information Regulator issued an enforcement notice to Parliament on 30 November 2026. It followed an assessment the regulator opened on its own initiative. The regulator found breaches of the conditions for lawful processing. It also found breaches of the duties to notify security compromises and to keep information confidential. The notice also faults Parliament's privacy policy, its handling of requests and its risk identification.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Shoprite Checkers Proprietary Limited Enforcement Notice in terms of Section 95 of the Protection of Personal Information Act 4 of 2013](https://inforegulator.org.za/wp-content/uploads/2026/12/SHOPRITE-CHECKERS-ENFORCEMENT-NOTICE.pdf)** — Information Regulator (South Africa), 30 November 2026
-
-South Africa's Information Regulator signed an enforcement notice against Shoprite Checkers on 30 November 2026. It followed the regulator's own assessment of a 2022 data breach. The notice finds that a shared password on a cloud storage bucket was never changed. It also finds that the attacker was withheld from customers. Shoprite must carry out an impact assessment, set up a risk register and strengthen password rules within 31 days.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[South African Social Security Agency (SASSA) Enforcement Notice in terms of Section 95 of the Protection of Personal Information Act 4 of 2013 (Ref. OIA-12-24)](https://inforegulator.org.za/wp-content/uploads/2026/12/SASSA-ENFORCEMENT-NOTICE.pdf)** — Information Regulator (South Africa), 30 November 2026
-
-South Africa's Information Regulator issued a formal notice to the Social Security Agency on 30 November 2026. The notice is under the personal information law. It found only two staff on the security programme. It also found no incident response plan. The regulator gave the agency 90 days to comply.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Media Statement: Information Regulator issues three enforcement notices following assessments of Shoprite Checkers, SASSA and Parliament](https://inforegulator.org.za/wp-content/uploads/2026/12/MEDIA-STATEMENT-ENFORCEMENT-NOTICES-AGAINST-SHOPRITE-SASSA-PARLIAMENT.pdf)** — Information Regulator (South Africa), 4 December 2026
-
-South Africa's Information Regulator announced on 4 December 2026 that it had issued enforcement notices on 30 November. They went to Shoprite Checkers, the Social Security Agency and Parliament, under the personal information law. At Shoprite the notice concerns an unimplemented password policy. At the agency it concerns weaknesses in the grant system. At Parliament it concerns a gap between policy and practice.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Domestic crypto-asset reporting regulations (domestic CARF)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -3181,6 +2284,20 @@ On 4 December 2026, SARS published draft rules for crypto-asset service provider
 **[Sars wants to know when you buy a coffee with bitcoin](https://www.citizen.co.za/business/sars-wants-to-know-when-you-buy-a-coffee-with-bitcoin/)** — The Citizen, 9 December 2026
 
 Draft SARS rules would require crypto providers to report each transaction by South African tax residents, however small. Industry commentators say it is unclear which intermediary must report a given payment. Comments close on 29 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">POPIA enforcement notices</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Media Statement: Information Regulator issues three enforcement notices following assessments of Shoprite Checkers, SASSA and Parliament](https://inforegulator.org.za/wp-content/uploads/2026/12/MEDIA-STATEMENT-ENFORCEMENT-NOTICES-AGAINST-SHOPRITE-SASSA-PARLIAMENT.pdf)** — Information Regulator (South Africa), 4 December 2026
+
+South Africa's Information Regulator announced on 4 December 2026 that it had issued enforcement notices on 30 November. They went to Shoprite Checkers, the Social Security Agency and Parliament, under the personal information law. At Shoprite the notice concerns an unimplemented password policy. At the agency it concerns weaknesses in the grant system. At Parliament it concerns a gap between policy and practice.
 
 </div>
 
@@ -3334,6 +2451,20 @@ ICASA seized Jozi FM's equipment on 21 December 2026, using a court order obtain
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">AfCFTA Digital Trade Protocol ratification and domestication</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Media Statement: Parliament's 2026 Year-End Statement](https://www.parliament.gov.za/press-releases/media-statement-parliaments-2026-year-end-statement)** — Parliament of the Republic of South Africa, 22 December 2026
+
+South Africa's Parliament says in its year-end statement that the National Assembly approved the AfCFTA Protocol on Digital Trade during 2026. The statement gives no date and reports no vote in the National Council of Provinces.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Operator association exemption to share infrastructure planning data</p>
 
 <div class="bulletin-item" markdown="1">
@@ -3346,51 +2477,7 @@ A TechTrends Africa analysis says shared networks between African operators can 
 
 </div>
 
-## South Sudan
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ICT Authority</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ICT Minister Updates President Kiir On Plans To Strengthen South Sudan’s Digital Capacity](https://ssbc.gov.ss/news-detail.php?cat=news&id=1095)** — South Sudan Broadcasting Corporation (SSBC), 30 November 2026
-
-South Sudan's caretaker ICT minister, Ateny Wek Ateny, briefed President Salva Kiir on plans for a national ICT Authority. He said talks were under way on memoranda with international organisations covering digital infrastructure and technical capacity.
-
-</div>
-
-</div>
-
 ## Sudan
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Draft Digital Transformation Law of 2026</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[مجلس الوزراء يدين الاعتداءات المتكررة على المنشآت الخدمية عبر المسيرات التي تنطلق دولة إثيوبيا](https://suna.sd/posts/mgls-alozraaa-ydyn-alaaatdaaaat-almtkrr-aal-almnshat-alkhdmy-aabr-almsyrat-alty-tntlk-mn-dakhl-dol-athyobya)** — Sudan News Agency (SUNA), 1 November 2026
-
-Sudan's Council of Ministers approved three draft laws from the Ministry of Digital Transformation and Communications on 1 November 2026. They are a Cybersecurity Regulation Bill, a Data and Artificial Intelligence Regulation Bill and a Digital Transformation Regulation Bill. The bill texts were not published.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cybercrime law prosecutions for speech</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sudanese Journalists' Syndicate documents 673 violations and calls for end to impunity](https://www.dabangasudan.org/en/all-news/article/sudanese-journalists-syndicate-documents-673-violations-and-calls-for-end-to-impunity)** — Dabanga Radio TV Online, 2 November 2026
-
-The Sudanese Journalists' Syndicate counted 673 violations against journalists from April 2023 to end June 2026, including 34 killings. It recorded 64 prosecutions, among them Cybercrime Act complaints against 47 journalists and outlets, after which 18 were declared wanted. The syndicate demanded repeal of restrictive laws, Dabanga reported on 2 November 2026.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -3410,20 +2497,6 @@ Sudan's commercial registrar said all registry services moved to the Baladna pla
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National Payment Systems Act and its consumer rules</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[From Abu Dhabi to Dar es Salaam: Lessons on payments, open finance and supervision — UNCDF Policy Accelerator](https://policyaccelerator.uncdf.org/whats-new/from-abu-dhabi-to-dar-es-salaam-lessons-on-payments-open-finance-supervision)** — UNCDF Policy Accelerator, 9 November 2026
-
-The Bank of Tanzania is reviewing its National Payment System regulatory framework, UNCDF reported in November 2026. In October 2026 it sent a ten-member delegation to the Central Bank of the UAE for a peer exchange. Further sessions, including on tiered licensing for payment providers, are planned.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Service licensing under the Electronic and Postal Communications Act (Cap. 306)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -3437,22 +2510,6 @@ Tanzania's communications regulator, TCRA, warned on 11 December 2026 that selli
 </div>
 
 ## Togo
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cybersecurity and cybercrime statute and its 2022 amendments</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[The Shrinking Civic Space in Togo: A Situational Report on Freedom of Expression, Press Freedom and Digital Rights in Togo, September 2025 – September 2026](https://mfwa.org/wp-content/uploads/2026/11/Togo-FoE-Annual-Report_2025-2026-designed-2.pdf)** — Media Foundation for West Africa, 1 November 2026
-
-The Media Foundation for West Africa reviewed free expression in Togo to September 2026. It covers the previous twelve months. Prosecutors treated social media posts as security offences. Some detainees waited ten days to see a judge.
-
-</div>
-
-</div>
-
-
 
 <div class="monthly-story" markdown="1">
 
@@ -3512,33 +2569,25 @@ Tunisia's 2027 finance law sets digital measures aimed at the informal sector fr
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bill on freelance work and electronic payment (2026/036)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ودع 2026 بحصيلة تشريعية ورقابية.. البرلمان يستقبل سنة 2027 بملفات ساخنة واستحقاقات كبرى](https://www.assabahnews.tn/ar/%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d8%a8%d8%a7%d8%ad/1131731-%d9%88%d8%af%d8%b9-2026-%d8%a8%d8%ad%d8%b5%d9%8a%d9%84%d8%a9-%d8%aa%d8%b4%d8%b1%d9%8a%d8%b9%d9%8a%d8%a9-%d9%88%d8%b1%d9%82%d8%a7%d8%a8%d9%8a%d8%a9-%d8%a7%d9%84%d8%a8%d8%b1%d9%84%d9%85%d8%a7%d9%86/)** — Assabah News, 31 December 2026
+
+Assabah News lists texts Tunisia's parliament has still to decide in 2027. They include a proposed law on freelance work and electronic payment.
+
+</div>
+
+</div>
+
 ## Uganda
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National Startup Act and startup policy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Startup policies are underway, but what about funding for the young innovators?](https://www.monitor.co.ug/uganda/news/national/startup-policies-are-underway-but-what-about-funding-for-the-young-innovators--5654650)** — Daily Monitor, 1 November 2026
-
-Uganda's trade ministry is finalising a startup policy, the Daily Monitor reported on 1 November 2026. It goes to cabinet next. Startup Uganda, an association of support organisations, plans to use Uganda Innovation Week to bring investors and innovators together.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">UCC enforcement against unlicensed public Wi-Fi</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Over 4500 WiFi providers rush to register for licensing as deadline nears](https://www.pulse.ug/story/uganda-wifi-providers-licensing-ucc-deadline-2026111517375025991)** — Pulse Uganda, 15 November 2026
-
-Over 4,500 public Wi-Fi operators have sought community internet licences or agent status with licensed providers, the Uganda Communications Commission said. It extended the deadline for unlicensed operators after they petitioned Parliament. It promised licences within 14 days of a complete application.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -3601,14 +2650,6 @@ Two advocates have written to Uganda's Chief Justice asking for faster roll-out 
 
 <div class="bulletin-item" markdown="1">
 
-**[2027 Budget Address by Honourable Dr. Situmbeko Musokotwane, MP, Minister of Finance and National Planning, Delivered to the National Assembly on Friday, 6th November, 2026](https://www.parliament.gov.zm/sites/default/files/images/publication_docs/2027%20Budget%20Speech_Final.pdf)** — National Assembly of Zambia (Ministry of Finance and National Planning), 6 November 2026
-
-Zambia's 2027 budget address sets spending at K284.8bn, 28.4% of GDP. It carries lines for digital ID and government digitalisation, and says 572 services have been onboarded to date.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Yochosela, high mobile money levies threaten cashless agenda - Association](https://diggers.news/business/2026/12/04/yochosela-high-mobile-money-levies-threaten-cashless-agenda-association/)** — News Diggers, 4 December 2026
 
 Zambia's Mobile Money Business Association warned in December 2026 that a proposed doubling of the mobile money levy could push users back to cash. The increase, in the 2027 budget, applies to every transaction band.
@@ -3626,35 +2667,7 @@ Zambia's government plans to bring nine Bills for first reading between 7 and 18
 
 </div>
 
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Dedicated artificial-intelligence legislation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mutati Hails Absa Innovation Hub for Empowering Young Entrepreneurs in Livingstone](https://efficacynews.africa/2026/11/19/mutati-hails-absa-innovation-hub-for-empowering-young-entrepreneurs-in-livingstone/)** — Efficacy News, 19 November 2026
-
-Zambia's Minister of Technology and Science, Felix Mutati, visited the Absa Innovation Hub in Livingstone, reported on 19 November 2026. He said government is developing an AI policy and law and reviewing data protection towards a Data Management Act. He also described plans with the private sector for an AI-enabled data centre.
-
-</div>
-
-</div>
-
 ## Zimbabwe
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Virtual asset service provider rules (S.I. 190 of 2026)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Securities and Exchange (Virtual Asset Service Providers) Rules, 2026 (S.I. 190 of 2026)](https://zilslib.co.zw/wp-content/uploads/2026/11/S.I.-190-of-2026-Securities-and-Exchange-Virtual-Asset-Service-Providers-Rules-2026-NOM.pdf)** — Government of Zimbabwe (Government Gazette supplement), 20 November 2026
-
-Zimbabwe gazetted rules for virtual asset service providers on 20 November 2026. A business needs a securities commission licence in one of five classes, or approval as an issuer. The rules require notice of major cyber incidents within 24 hours, and give existing operators six months to apply.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 

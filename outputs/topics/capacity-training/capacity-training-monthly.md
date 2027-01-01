@@ -1,28 +1,22 @@
 ---
-title: Training and skills — News, November – December 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Training and skills — News, December 2026 – January 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 subject: capacity.training
-places: DZA; AGO; BEN; BFA; BDI; CMR; CPV; TCD; COG; CIV; DJI; COD; EGY; SWZ; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 8db80072c2c6
+places: DZA; BEN; BDI; CMR; TCD; COG; CIV; DJI; COD; EGY; SWZ; GAB; GMB; GHA; GIN; KEN; LBR; LBY; MDG; MLI; MRT; MUS; MAR; MOZ; NER; NGA; RWA; STP; SEN; SLE; ZAF; SSD; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 4d68883a5c3c
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#algeria">Algeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#angola">Angola</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#benin">Benin</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burundi">Burundi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cameroon">Cameroon</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#cape-verde">Cape Verde</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -54,8 +48,6 @@ record: 8db80072c2c6
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#malawi">Malawi</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mali">Mali</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritania">Mauritania</a>
@@ -78,8 +70,6 @@ record: 8db80072c2c6
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sierra-leone">Sierra Leone</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#somalia">Somalia</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-sudan">South Sudan</a>
@@ -98,28 +88,6 @@ record: 8db80072c2c6
 </nav>
 
 ## Algeria
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AfDB-financed studies for a digital vocational-training model and multi-centre pilot</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Contract Awards - Study 1: Digital Transformation of Vocational Training in Algeria - Governance, Technical Frameworks, LMS Prototype and Cost Modelling - AHHD](https://www.afdb.org/en/documents/contract-awards-study-1-digital-transformation-98629)** — African Development Bank Group, 17 November 2026
-
-The African Development Bank posted contract awards on 17 November 2026 for two studies on digital vocational training in Algeria. The first covers governance, interoperability, cybersecurity and data-protection frameworks, an LMS prototype and cost modelling. The second covers hybrid skills modules and a multi-centre pilot. Awardees and amounts are not on the pages.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Contract Awards - Study 2: Development of Hybrid Transversal Skills Modules and Operational Preparation of a Multi-Centre Pilot in Algeria - AHHD](https://www.afdb.org/en/documents/contract-awards-study-2-development-hybrid-98630)** — African Development Bank Group, 17 November 2026
-
-The African Development Bank posted a contract award on 17 November 2026 for a study on hybrid transversal-skills modules for Algeria. The study also prepares the operational framework for a multi-centre digital vocational training pilot. It is the second of two studies, described with the first in the Algeria vocational training entry.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -143,45 +111,7 @@ Algeria's vocational training minister announced new cybersecurity courses from 
 
 </div>
 
-## Angola
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">STEM share of accredited higher-education courses</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cursos de STEM representam menos de 30% da oferta formativa](https://expansao.co.ao/universidade/detalhe/cursos-de-stem-representam-menos-de-30-da-oferta-formativa-76019.html)** — Expansão, 1 November 2026
-
-Angola's higher education ministry lists 900 accredited university courses for 2026/27, of which 242, or 27%, are in science, technology, engineering and mathematics, Expansão reported in November 2026. Humanities, arts and social sciences account for 320 courses. Of 218,544 graduates between 2014 and 2024, 10% were in STEM fields.
-
-</div>
-
-</div>
-
 ## Benin
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SNAEIA AI skills pilot</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Intelligence artificielle et Innovation : Le Bénin désigné premier pays pilote de l'initiative du réseau consacrée à l'IA | Gouvernement de la République du Bénin](https://www.gouv.bj/article/3738/intelligence-artificielle-innovation-benin-designe-premier-pays-pilote-initiative-reseau-consacree-ia/)** — Gouvernement de la République du Bénin, 13 November 2026
-
-Benin signed a memorandum with the Sino-North Africa Education Innovation Association in Wuhan on 11 November 2026. With UNESCO support, it is the first pilot country of the network's AI initiative. The programme trains young people in AI and digital skills.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[IA : le Bénin s'appuie sur la Chine pour renforcer les compétences de sa jeunesse](https://www.wearetech.africa/fr/fils/actualites/tech/ia-le-benin-sappuie-sur-la-chine-pour-renforcer-les-competences-de-sa-jeunesse)** — We Are Tech Africa, 16 November 2026
-
-Benin was named the first pilot country of a UNESCO-backed AI initiative at a China-Africa education forum in Wuhan on 11 November 2026. Its higher-education ministry also signed a memorandum with the Sino-North Africa Education Innovation Association to link Beninese institutions with Chinese universities, training centres and firms. No timetable or number of beneficiaries was given.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -239,22 +169,6 @@ Benin's digital agency ASIN trained 48 pupils in cybersecurity at a secondary sc
 
 </div>
 
-## Burkina Faso
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Public-finance training programme (DISMEFIP)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burkina/Économie : La DGI renforce les capacités de ses agents pour accélérer sa digitalisation](https://lefaso.net/spip.php?article150547)** — leFaso.net, 5 November 2026
-
-Burkina Faso's tax directorate began training more than 400 agents on 4 November 2026 in three digital systems: e-filing, certified e-invoicing and the online cadastre. Sessions are held in four cities. The DISMEFIP project, co-funded by Swiss cooperation and the government, pays for it.
-
-</div>
-
-</div>
-
 ## Burundi
 
 <div class="monthly-story" markdown="1">
@@ -295,22 +209,6 @@ Cameroon's civil service minister and South Korea's ambassador discussed delays 
 
 </div>
 
-## Cape Verde
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National citizenship and digital-safety education programme for schools, 2027-2031</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ministério da Educação anuncia Programa Nacional de Educação para Cidadania e Segurança Digital](https://radioeducativa.gov.cv/noticias/401)** — Rádio Educativa (Cabo Verde), 27 November 2026
-
-Cabo Verde's education ministry announced a national programme of citizenship and digital-safety education in schools for 2027-2031. It was announced at the launch of a national cybersecurity campaign, reported on 27 November 2026. Its five priorities include digital literacy, responsible AI use, preventing cyberbullying and fraud, teacher training and reporting mechanisms. Each school is encouraged to draw up its own digital-safety plan.
-
-</div>
-
-</div>
-
 ## Chad
 
 <div class="monthly-story" markdown="1">
@@ -345,20 +243,6 @@ Chad's digital transformation support project opened a five-day workshop for wom
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Youth employability skills programme (PDCEJ)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Congo/Emploi : Le gouvernement lance un programme pour former un million de jeunes en cinq ans](https://www.aci.cg/congo-emploi-le-gouvernement-lance-un-programme-pour-former-un-million-de-jeunes-en-cinq-ans/)** — Agence Congolaise d'information, 3 November 2026
-
-The Congolese employment ministry presented a five-year youth skills programme in Brazzaville on 3 November 2026. It aims to train one million people aged 16 to 35 in all 15 departments. Digital trades are among the priorities, and agreements with MTN Congo were announced.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Fonea and Congo Digital Services training course</p>
 
 <div class="bulletin-item" markdown="1">
@@ -372,20 +256,6 @@ Congo's employability fund, Fonea, began a six-month course on 28 December 2026 
 </div>
 
 ## Cote d'Ivoire
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital Farmer School at INP-HB</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digitalisation de l'Agriculture : Bruno Koné appelle à former des techniciens](https://www.fratmat.info/article/2645581/economie/digitalisation-de-lagriculture-bruno-kone-appelle-a-former-des-techniciens)** — Fraternite Matin, 1 November 2026
-
-Côte d'Ivoire opened a Digital Farmer School at the INP-HB technopole in Yamoussoukro on 31 October 2026. Agriculture Minister Bruno Nabagné Koné said the country has too few technicians trained in both farming and digital tools. He called for data on rainfall, vegetation, production, infrastructure and yields to be linked to guide decisions.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -491,20 +361,6 @@ The steering committee of Djibouti's E-Skills project met for the first time on 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Empowering DRC Digital Talent training programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Plus de 19.000 Congolais déjà formés au numérique](https://acp.cd/nation/plus-de-19-000-congolais-deja-formes-au-numerique/)** — ACP, 9 November 2026
-
-The Kadea training programme reported on 9 November 2026 that 19,073 Congolese were trained in digital trades in 2025 and 2026. Most took short courses. A further phase for 2027 to 2028 is planned with European Union support, focused on the Lobito Corridor.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Higher-education ministry partnership with Huawei</p>
 
 <div class="bulletin-item" markdown="1">
@@ -532,20 +388,6 @@ DR Congo's digital-skills programme with Cisco and Cybastion had not started tra
 </div>
 
 ## Egypt
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Netherlands Knowledge Empowers You (KEY) technical-talent programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Government invests in technical talent in partner countries](https://www.government.nl/latest/news/2026/11/20/government-invests-in-technical-talent-in-partner-countries)** — Ministry of Foreign Affairs (Netherlands), 20 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
-
-The Dutch Ministry of Foreign Affairs announced on 20 November 2026 a EUR 150 million programme, Knowledge Empowers You, for 2027 to 2031. It trains technical talent, with a chip-sector focus, in seven initial countries including Egypt, Morocco and Nigeria. No allocation per country is stated.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -675,21 +517,35 @@ Egypt's Court of Cassation, ICT ministry and National Training Academy began an 
 
 </div>
 
-## Eswatini
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Udacity Coding Programme</p>
+<p class="monthly-story__name">Egyptian-African telecom regulation training centre</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[UAE-FUNDED CODERS ESWATINI TARGETS 300 000 EMASWATI – ICT MINISTER - Eswatini Positive News](https://eswatinipositivenews.online/uae-funded-coders-eswatini-targets-300-000-emaswati-ict-minister/)** — Eswatini Positive News, 25 November 2026
+**[جهاز تنظيم الاتصالات يعقد دورة تدريبية حول الترابط البيني من خلال المركز المصري الأفريقي](https://www.youm7.com/story/2026/12/29/جهاز-تنظيم-الاتصالات-يعقد-دورة-تدريبية-حول-الترابط-البيني-من/7673275)** — Youm7, 29 December 2026
 
-Eswatini's Ministry of ICT handed Udacity scholarships under the UAE-funded Coders Eswatini Programme to the Ministry of Education and Training, as reported on 25 November 2026. ICT minister Savannah Maziya asked that teachers be the main beneficiaries of the courses in AI, data science, programming and Android development. The programme targets 300,000 emaSwati.
+Egypt's telecoms regulator ran an online course on interconnection and wholesale services on 15 and 16 December. It drew 32 trainees from 15 countries.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Arab Talents Initiative</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Arab Talents Initiative to Train Young People in Technology and Entrepreneurship](https://menastartupdigest.com/arab-talents-initiative-to-train-young-people-in-technology-and-entrepreneurship/)** — MENA Startup Digest, 31 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XNA/XNA-monthly.html" title="XNA">North Africa</a>
+
+The Arab Council for Development announced an Arab Talents Initiative in Cairo. It offers free technology and digital-transformation training to people aged 5 to 18 across the Arab world.
 
 </div>
 
 </div>
+
+## Eswatini
 
 <div class="monthly-story" markdown="1">
 
@@ -706,22 +562,6 @@ Unicef and health ministry staff wrote that Eswatini has cut mother-to-child HIV
 </div>
 
 ## Gabon
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Talent Training Centre (ST DIGITAL and Huawei)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gabon Taps Huawei, ST DIGITAL to Build Digital Skills Training Centre](https://www.wearetech.africa/en/fils-uk/news/tech/gabon-taps-huawei-st-digital-to-build-digital-skills-training-centre)** — We Are Tech, 6 November 2026
-
-ST DIGITAL Gabon and Huawei Technologies Gabon signed a memorandum of understanding in Shanghai on 4 November 2026 to set up a National Talent Training Centre. It will train Gabonese technicians and instructors in networking, cybersecurity, cloud computing, AI, 4G mobile networks and fibre optics. The signing took place during President Oligui Nguema's visit to China.
-
-</div>
-
-</div>
-
-
 
 <div class="monthly-story" markdown="1">
 
@@ -800,83 +640,19 @@ In Gabon, 300 young people from Libreville and Port-Gentil completed the D-Clic 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National Labour Digital Skill programme</p>
+<p class="monthly-story__name">Luban Workshop at the University of Science, Engineering and Technology, Brikama</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Gov't launches D40M digital skills programme for 1,280 youths](https://thepoint.gm/africa/gambia/headlines/govt-launches-d40m-digital-skills-programme-for-1280-youths)** — The Point (The Gambia), 6 November 2026
+**[China renders D38M aid to establish state-of-the-art Luban workshop at USET](https://thepoint.gm/africa/gambia/headlines/china-renders-d38m-aid-to-establish-state-of-the-art-luban-workshop-at-uset)** — The Point, 30 December 2026
 
-The Point reported on 6 November 2026 that The Gambia launched a D40 million digital skills programme under the World Bank-funded WARDIP. Contracts were signed with three training institutions to train 1,280 young people over three years. Courses include software development, cybersecurity and data analytics, and the programme includes three-month internships.
+China is granting The Gambia RMB 3.5 million in equipment and training for a Luban Workshop at USET's Brikama campus. The higher education minister accepted the grant.
 
 </div>
 
 </div>
 
 ## Ghana
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Google DeepMind and Fab AI teacher tools partnership</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Empowering Educators and Learners in Sub-Saharan Africa](https://blog.google/intl/en-africa/company-news/outreach-and-initiatives/empowering-educators-and-learners-in-sub-saharan-africa-2026/)** — Google, 4 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
-
-Google DeepMind and Fab AI will build open Gemma-based AI tools for teachers in Kenya, Ghana and South Africa, Google announced. Google.org and the Gates Foundation fund the work, which first targets up to 500 teachers and 15,000 students. Google also opened its AI Educator Series in South Africa with SACE.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Google and Gates bet $6M on offline AI for African classrooms](https://www.devex.com/news/google-and-gates-bet-6m-on-offline-ai-for-african-classrooms-114082)** — Devex, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
-
-Google.org and the Gates Foundation are putting nearly US$6 million into offline AI for teachers, Devex reported on 16 December 2026. Fab AI will test apps in Ghana, Kenya and South Africa. The first aim is to reach up to 500 teachers.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ICC-TikTok Digital Commerce Labs</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ghana launches ICC-TikTok Digital Commerce Labs to equip young entrepreneurs with digital skills](https://techreviewafrica.com/news/8363/ghana-launches-icc-tiktok-digital-commerce-labs-to-equip-young-entrepreneurs-with-digital)** — Tech Review Africa, 17 November 2026
-
-The ICC-TikTok Digital Commerce Labs were launched in Ghana, reported on 17 November 2026, to train young entrepreneurs and small businesses. Topics include digital marketing, social commerce, digital payments and financial literacy. Deputy minister Mohammed Adams Sukparu asked partners for an impact-measurement framework. No participant numbers or funding were stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Ghana Remote Online Work (GROW) initiative</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Generation Ghana targets 50,000 jobs for young people in five years](https://www.myjoyonline.com/generation-ghana-targets-50000-jobs-for-young-people-in-five-years/)** — MyJoyOnline, 18 November 2026
-
-Generation Ghana said on 18 November 2026 that it aims to place 50,000 young people in jobs within five years. Its GROW digital-skills programme, run with the Mastercard Foundation, has supported over 2,500 people in three years. It reports 70% placed within 90 days of graduating.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Google and Elba Hope Foundation AI initiative for creators</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Google and Elba Hope Foundation Launch $1 Million AI Initiative for African Creators](https://www.techinafrica.com/google-and-elba-hope-foundation-launch-1-million-ai-initiative-for-african-creators/)** — Tech In Africa, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a>
-
-Google and the Elba Hope Foundation launched a USD 1 million initiative, Tech In Africa reported on 27 November 2026. About 1,000 creative professionals get access to the Gemini assistant and other AI tools. They are in Nigeria, Ghana, Kenya, South Africa and Sierra Leone. It was announced at Google's Africa Cloud Summit in Johannesburg, on a date not stated.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -938,6 +714,20 @@ KOICA's procurement plan of 15 December 2026 lists a KRW 2.76 billion app-develo
 **[가나 디지털 기초교육 역량강화 프로그램 STEM 학습을 위한 앱 개발 용역(PC) 제안요청서](https://www.g2b.go.kr/pn/pnz/pnza/UntyAtchFile/downloadFile.do?bfSpecRegNo=R26BD00316373&fileType=BFDTL&fileSeq=2)** — Korea International Cooperation Agency (KOICA), 16 December 2026
 
 A KOICA request for proposals invites bids to develop a learning app. The app is for mathematics and science in the first year of Ghana's junior high school. The ceiling is US$2 million. The contract runs 12 months. The app is to carry 500 game activities.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Google DeepMind and Fab AI teacher tools partnership</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Google and Gates bet $6M on offline AI for African classrooms](https://www.devex.com/news/google-and-gates-bet-6m-on-offline-ai-for-african-classrooms-114082)** — Devex, 16 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+Google.org and the Gates Foundation are putting nearly US$6 million into offline AI for teachers, Devex reported on 16 December 2026. Fab AI will test apps in Ghana, Kenya and South Africa. The first aim is to reach up to 500 teachers.
 
 </div>
 
@@ -1016,20 +806,6 @@ Université Mercure International opened its second Digital Summit in Conakry on
 </div>
 
 ## Kenya
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">NYOTA AGPO Digital Training Programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Government launches NYOTA AGPO Digital Training for 600,000 entrepreneurs](https://www.kbc.co.ke/government-launches-nyota-agpo-digital-training-for-600000-entrepreneurs/)** — KBC Digital, 4 November 2026
-
-Kenya's State Department for MSMEs launched the NYOTA AGPO Digital Training Programme, reported on 4 November 2026. The free 10-week self-paced course targets more than 600,000 young entrepreneurs and teaches registration and bidding on the government's IFMIS and e-GP procurement systems. Enrolment is by USSD, with a subsidised Safaricom data bundle.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1204,20 +980,6 @@ Libya's General Information Authority and UNDP launched the country's seventh hu
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Regional Digital Centers (DECIM)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Madagascar mise sur les Digital Centers pour renforcer les compétences numériques des jeunes](https://www.wearetech.africa/fr/fils/actualites/tech/madagascar-mise-sur-les-digital-centers-pour-renforcer-les-competences-numeriques-des-jeunes)** — wearetech.africa, 30 November 2026
-
-Construction of a Digital Center funded by the World Bank's DECIM project began in Antsiranana on 28 November 2026, two weeks after Mahajanga. Four more centres are in preparation. The report cites the World Bank estimate that 230 million jobs in Africa will need digital skills by 2030.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Ampela Online digital-skills programme for women entrepreneurs (Yas)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1225,22 +987,6 @@ Construction of a Digital Center funded by the World Bank's DECIM project began 
 **[Ampela Online : 150 femmes entrepreneures formées au numérique pour développer leurs activités](https://midi-madagasikara.mg/ampela-online-150-femmes-entrepreneures-formees-au-numerique-pour-developper-leurs-activites/)** — Midi Madagasikara, 4 December 2026
 
 Yas Madagascar certified the first 150 women entrepreneurs from its free digital-skills course on 3 December 2026. The two-month Ampela Online programme covers digital business, social media promotion and customer relations.
-
-</div>
-
-</div>
-
-## Malawi
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">MHUB Going Beyond programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[MHUB graduates 40 youth leaders under Going Beyond programme](https://thetruthmw.com/2026/11/28/mhub-graduates-40-youth-leaders-under-going-beyond-programme/)** — The Truth (Malawi), 28 November 2026
-
-MHUB graduated 40 youth leaders from the third cohort of its Going Beyond programme, reported on 28 November 2026. Graduates train other young people in digital business skills, with support from Digital Opportunity Trust and the Mastercard Foundation. MHUB says the three cohorts have reached more than 7,500 young people. Competitive seed grants of up to USD 500 are available.
 
 </div>
 
@@ -1257,6 +1003,20 @@ MHUB graduated 40 youth leaders from the third cohort of its Going Beyond progra
 **[Bamako.AI : la saison 4 ‘Balanzan’ promet des merveilles](https://www.maliweb.net/societe/artculture/bamakoai-la-saison-4-balanzan-promet-des-merveilles-3122874.html)** — Maliweb, 18 December 2026
 
 Kabakoo Academies opened the fourth Bamako.ai with Mali's digital economy ministry on 17 December 2026. Their joint Kabakoo Sira programme then had 1,500 of a planned 15,000 young people in training.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital hub planned for 2027</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Adresse à la nation de son excellence, le Général d’Armée Assimi Goita, Président de la Transition, Chef de l’État, à l’occasion du nouvel an 2027](https://lessor.ml/posts/adresse-a-la-nation-de-son-excellence-le-general-darmee-assimi-goita-president-de-la-transition-chef-de-letat-a-loccasion-du-nouvel-an-2027-6b36bee9c81df)** — L'Essor, 31 December 2026
+
+Mali's transition president gave his New Year address. Works planned for 2027 include a digital hub and six vocational training institutes.
 
 </div>
 
@@ -1311,34 +1071,6 @@ Mauritania's vocational training and digital transformation ministries formed a 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">myt Learning Hub free digital and AI skills portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mauritius Telecom launches free digital and AI skills training platform](https://techreviewafrica.com/news/8162/mauritius-telecom-launches-free-digital-and-ai-skills-training-platform)** — Tech Review Africa, 6 November 2026
-
-Mauritius Telecom and AWS launched the myt Learning Hub, a free online portal for digital and AI skills, reported on 6 November 2026. It opens with 16 courses. It forms part of the government's target to train 50,000 Mauritians.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National AI training programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Plateforme nationale d'apprentissage : L'IA désormais accessible en KM](https://lexpress.mu/s/lia-desormais-accessible-en-km-565282)** — L'Express (Maurice), 30 November 2026
-
-Mauritius launched the free AI4AI national learning platform in English, French and Kreol Morisien, according to a report of 30 November 2026. The platform aims to train 50,000 citizens in AI.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Google Career Certificates memorandum</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1353,20 +1085,6 @@ The Mauritius Cabinet agreed on 4 December 2026 to endorse a non-binding Joint S
 </div>
 
 ## Morocco
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Netherlands Knowledge Empowers You (KEY) technical-talent programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Government invests in technical talent in partner countries](https://www.government.nl/latest/news/2026/11/20/government-invests-in-technical-talent-in-partner-countries)** — Ministry of Foreign Affairs (Netherlands), 20 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
-
-The Dutch Ministry of Foreign Affairs announced on 20 November 2026 a EUR 150 million programme, Knowledge Empowers You, for 2027 to 2031. It trains technical talent, with a chip-sector focus, in seven initial countries including Egypt, Morocco and Nigeria. No allocation per country is stated.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1414,6 +1132,20 @@ Morocco's vocational training office OFPPT and Tianjin College of Commerce made 
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Court staff trained in digitisation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[كتابة الضبط… احتقان وإكراهات بشرية ورقمية](https://assabah.ma/973858.html)** — Assabah, 29 December 2026
+
+Assabah reports that about 300 Moroccan court staff from 79 courts took digitisation courses in 2026. Court registries hold some 160 million files and expect about 446 retirements in 2027, against 300 announced posts.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1480,28 +1212,6 @@ Mozambique's ICT institute INTIC signed an agreement on 17 December 2026 with TR
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Digital skills programme for artisans and tourism workers</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Niger : 350 artisans de trois régions à l'école de l'utilisation du numérique dans leurs métiers](https://anp.ne/niger-350-artisans-de-trois-regions-a-lecole-de-lutilisation-du-numerique-dans-leurs-metiers/)** — Agence Nigérienne de Presse, 17 November 2026
-
-Niger's tourism and crafts minister launched a 72-hour digital skills course on 17 November 2026 for 350 artisans from Niamey, Dosso and Tillaberi. UNDP funds it. It is the first phase of a planned 900, and a computer room is to be built at the Wadata craft village.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Région de Niamey : Quelques 250 jeunes filles artisanes à l’école de l'usage du numérique](https://anp.ne/region-de-niamey-quelques-250-jeunes-filles-artisanes-a-lecole-de-lusage-du-numerique/)** — Agence Nigérienne de Presse, 23 December 2026
-
-Niger has begun digital training for 250 young women artisans in Niamey. The programme includes an online sales platform, three months of support and computers from UNDP.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Niger Digital Day skills caravan</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1542,64 +1252,25 @@ Niger's communications ministry opened training in AI for digital marketing for 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital skills programme for artisans and tourism workers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Région de Niamey : Quelques 250 jeunes filles artisanes à l’école de l'usage du numérique](https://anp.ne/region-de-niamey-quelques-250-jeunes-filles-artisanes-a-lecole-de-lusage-du-numerique/)** — Agence Nigérienne de Presse, 23 December 2026
+
+Niger has begun digital training for 250 young women artisans in Niamey. The programme includes an online sales platform, three months of support and computers from UNDP.
+
+</div>
+
+</div>
+
 ## Nigeria
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Data-protection officer certification pipeline</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria Data Protection Commission calls for stronger public-private partnerships at Data Protection Africa Summit 2026](https://techreviewafrica.com/news/8144/nigeria-data-protection-commission-calls-for-stronger-public-private-partnerships-at-data-protection-africa-summit-2026)** — Tech Review Africa, 6 November 2026
-
-Vincent Olatunji, head of the Nigeria Data Protection Commission, opened the 8th Data Protection Africa Summit in Lagos on 6 November 2026. He urged data protection authorities to form public-private partnerships. He said the approach had helped the Commission create more than 27,000 jobs and raise certified data protection officers from under 1,000 to over 10,000 (his figures).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Three-million technology talent programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Federal Ministry Opens 3MTT Delivery Network, with N4 Billion in Partner Funding to Train Nigerians for Real Economic Opportunities | The Federal Ministry of Communications, Innovation and Digital Economy](https://fmcide.gov.ng/federal-ministry-opens-3mtt-delivery-network-with-n4-billion-in-partner-funding-to-train-nigerians-for-real-economic-opportunities/)** — Federal Ministry of Communications, Innovation & Digital Economy, 11 November 2026
-
-Nigeria's digital economy ministry opened the 3MTT Delivery Network to training organisations and experts on 11 November 2026. About ₦4 billion is earmarked for results-based funding of Cohorts 5 and 6, and applications close on 30 November 2026. The EU and Denmark fund Cohort 5 through GIZ, HAUS and ESTDEV, with a MacArthur Foundation grant.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria Opens ₦4 Billion Funding Applications for 3MTT Cohort 5 Delivery Partners](https://techafricanews.com/2026/11/11/nigeria-3mtt-cohort-5-opens-4-billion-funding-applications/)** — Tech Africa News, 11 November 2026
-
-Nigeria opened applications on 11 November 2026 for about ₦4 billion of outcome-linked funding for delivery partners of 3MTT Cohort 5. The EU and Denmark fund it through GIZ, HAUS and ESTDEV, with a MacArthur Foundation grant. Applications close on 30 November 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[FG, Google announce 100,000 AI, tech scholarships under 3MTT from January 2027](https://nairametrics.com/2026/12/14/fg-google-announce-100000-ai-tech-scholarships-under-3mtt-from-january-2027/)** — Nairametrics, 14 December 2026
-
-Nigeria's communications ministry and Google announced 100,000 funded Google Career Certificate scholarships under the 3MTT programme. Distribution starts in January 2027.
-
-</div>
-
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">iDICE Skills-to-Jobs programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[FG recruits 50,000 young Nigerians for digital and creative skills training under iDICE](https://techcabal.com/2026/11/13/fg-recruits-50000-young-nigerians-for-digital-and-creative-skills-training-under-idice/)** — TechCabal, 13 November 2026
-
-Nigeria's federal government recruited 50,000 young people in seven North-West states between 1 September and 9 October 2026 for digital and creative skills training under the iDICE initiative. Training of 10 to 18 weeks starts on 16 November 2026.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -1614,98 +1285,6 @@ Nigeria has mobilised 50,000 young people in the North-Central region for the iD
 **[Del-York, iDICE target 50,000 South-East youths for paid work](https://businessday.ng/news/article/del-york-idice-target-50000-south-east-youths-for-paid-work/)** — BusinessDay NG, 4 December 2026
 
 Nigeria's iDICE programme and Del-York Group began training more than 50,000 selected young people in the South-East on 30 November 2026. They were chosen from over 70,000 applications across 87 local government areas in five states, and 53.8% are women. The programme targets at least 80% in verified paid work.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Teachers Digital Competency Framework</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[34m Learners, 700,000 Teachers Now on Nation’s Digital Education Database, Says FG](https://www.thisdaylive.com/2026/11/16/34m-learners-700000-teachers-now-on-nations-digital-education-database-says-fg/)** — ThisDay, 16 November 2026
-
-Nigeria's Federal Ministry of Education said on 16 November 2026 that its Nigerian Education Data Infrastructure now holds records of more than 34 million learners and 700,000 teachers. The data was collected from schools on digital devices. The ministry said it will launch a National EdTech Strategy with five pillars, phased from late 2026 to 2030.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Netherlands Knowledge Empowers You (KEY) technical-talent programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Government invests in technical talent in partner countries](https://www.government.nl/latest/news/2026/11/20/government-invests-in-technical-talent-in-partner-countries)** — Ministry of Foreign Affairs (Netherlands), 20 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
-
-The Dutch Ministry of Foreign Affairs announced on 20 November 2026 a EUR 150 million programme, Knowledge Empowers You, for 2027 to 2031. It trains technical talent, with a chip-sector focus, in seven initial countries including Egypt, Morocco and Nigeria. No allocation per country is stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Foundation-funded digital skills programmes, 2026 intake</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[C'River Opens Digital Doors For 2,500 Young Women](https://news.crossriverstate.gov.ng/criver-opens-digital-doors-for-2-500-young-women/)** — Cross River State Government, Ministry of Information, 26 November 2026
-
-Cross River State will train 2,500 young women in ICT skills under an MoU with the Mastercard Foundation's TTS programme. It guarantees job placements for 2,000. Ten per cent of places go to women with disabilities and 5% to internally displaced women.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mastercard Foundation Opens Free Skills Applications for 30,000 Nigerian Women With Job Opportunities](https://www.nigeriastartupact.ng/mastercard-foundation-opens-free-skills-applications-for-30000-nigerian-women-with-job-opportunities/)** — Nigeria Startup Act, 27 November 2026
-
-Applications opened for the Mastercard Foundation Technology Talent Services programme in Nigeria. It aims to give free skills training to 30,000 women and connect at least 25,000 to jobs. A consortium led by Tech4Dev runs the 18-month pilot in 12 states. Courses include software engineering, customer service, AI and data operations.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Google and Elba Hope Foundation AI initiative for creators</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Google and Elba Hope Foundation Launch $1 Million AI Initiative for African Creators](https://www.techinafrica.com/google-and-elba-hope-foundation-launch-1-million-ai-initiative-for-african-creators/)** — Tech In Africa, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a>
-
-Google and the Elba Hope Foundation launched a USD 1 million initiative, Tech In Africa reported on 27 November 2026. About 1,000 creative professionals get access to the Gemini assistant and other AI tools. They are in Nigeria, Ghana, Kenya, South Africa and Sierra Leone. It was announced at Google's Africa Cloud Summit in Johannesburg, on a date not stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Google Play, Unity and GameUp Academy game-development programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Google’s $1m African gaming investment targets new generation of developers](https://guardian.ng/news/googles-1m-african-gaming-investment-targets-new-generation-of-developers/)** — The Guardian Nigeria, 28 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
-
-Google Play, Unity and GameUp Academy opened a free five-month game development and certification programme for aspiring developers in Nigeria, Kenya and South Africa, reported on 28 November 2026. Applications close on 13 December 2026 and training starts on 15 January 2027. It follows Google's USD 1m Indie Games Fund for Africa, which selected ten studios.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Technology Talent Services (TTS) Nigeria initiative</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Niger Targets 35,000 Jobs For Vulnerable Groups](https://leadership.ng/niger-targets-35000-jobs-for-vulnerable-groups/)** — Leadership News, 28 November 2026
-
-Niger State in Nigeria set a target of 35,000 remote jobs on 28 November 2026. The TTS Nigeria initiative is led by Tech4Dev with Mastercard Foundation support. Of the jobs, 80 per cent are for women, 20 per cent for people with disabilities and 40 per cent for rural residents. The state IT agency says the first phase, an outsourcing policy framework, has begun.
 
 </div>
 
@@ -1750,6 +1329,21 @@ A career centre at the National Festival of Arts and Culture in Enugu ran from 2
 Anambra State in Nigeria has launched the second phase of a digital skills programme that targets one million people, Vanguard reported on 6 December 2026. This cohort will train 5,000 participants, with AI compulsory. Training lasts four months, followed by two months of mentorship.
 
 </div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Three-million technology talent programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[FG, Google announce 100,000 AI, tech scholarships under 3MTT from January 2027](https://nairametrics.com/2026/12/14/fg-google-announce-100000-ai-tech-scholarships-under-3mtt-from-january-2027/)** — Nairametrics, 14 December 2026
+
+Nigeria's communications ministry and Google announced 100,000 funded Google Career Certificate scholarships under the 3MTT programme. Distribution starts in January 2027.
+
+</div>
+
 
 </div>
 
@@ -1837,43 +1431,21 @@ Kasi Cloud says its data centre in Lagos will take customers from the first quar
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Intelligent Capacity Building Model (ICBM) digital-skills programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SBTS, DBI graduate digital skills trainees, target 50,000 Nigerians](https://www.vanguardngr.com/2026/12/sbts-dbi-graduate-digital-skills-trainees-target-50000-nigerians/)** — Vanguard, 29 December 2026
+
+SBTS Group and the Digital Bridge Institute graduated the first two cohorts of a digital skills programme in Abuja. The programme aims to train 50,000 Nigerians and plans to expand nationally in 2027.
+
+</div>
+
+</div>
+
 ## Rwanda
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Coding academy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Rwanda Coding Academy opens new campus](https://www.newtimes.co.rw/article/40618/news/education/rwanda-coding-academy-opens-new-campus)** — The New Times (Rwanda), 20 November 2026
-
-Rwanda's Ministry of Education inaugurated a new Rwanda Coding Academy campus in Nyabihu District on 20 November 2026. It has laboratories for software, cybersecurity and embedded systems, and dormitories. The record says the Korean agency KOICA built it; no cost was reported.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[코이카, 르완다 코딩 아카데미 새 캠퍼스 준공](https://koica.go.kr/bbs/koica_kr/151/391677/artclView.do)** — Korea International Cooperation Agency (KOICA), 23 November 2026
-
-The Korea International Cooperation Agency and the Rwanda TVET Board held a ceremony on 20 November 2026. The ceremony was for the new Rwanda Coding Academy campus in Nyabihu. The agency said its support project ran from 2021 to 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Basic education board e-learning platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[From Investments to Integration: Building a Resilient Digital Learning System in Rwanda](https://www.worldbank.org/en/news/feature/2026/11/24/building-resilient-digital-learning-system-rwanda-mastercard-fdn)** — World Bank, 24 November 2026
-
-The World Bank reported on 24 November 2026 that Rwanda's Basic Education Board upgraded its Moodle e-learning platform. The new version adds a mobile app and serves English training across 16 Teacher Training Colleges. A pilot in six model schools includes AI literacy training for teachers.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2059,20 +1631,6 @@ Sonatel and Schneider Electric agreed in Dakar on 18 December 2026 to train youn
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Google and Elba Hope Foundation AI initiative for creators</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Google and Elba Hope Foundation Launch $1 Million AI Initiative for African Creators](https://www.techinafrica.com/google-and-elba-hope-foundation-launch-1-million-ai-initiative-for-african-creators/)** — Tech In Africa, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
-
-Google and the Elba Hope Foundation launched a USD 1 million initiative, Tech In Africa reported on 27 November 2026. About 1,000 creative professionals get access to the Gemini assistant and other AI tools. They are in Nigeria, Ghana, Kenya, South Africa and Sierra Leone. It was announced at Google's Africa Cloud Summit in Johannesburg, on a date not stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Learn2Earn digital freelancing programme</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2085,130 +1643,7 @@ Sierra Leone's Learn2Earn digital freelancing programme has graduated 120 univer
 
 </div>
 
-## Somalia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AI Academy, Mogadishu</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Somalia to establish AI Academy](https://www.connectingafrica.com/ai/somalia-to-establish-ai-academy)** — Connecting Africa, 5 November 2026
-
-Tabaarak ICT Solutions and the Somali National Artificial Intelligence Centre signed an agreement to set up an AI academy in Mogadishu. It is to offer continuous training, courses, research and internships. No funding, start date or intake has been stated.
-
-</div>
-
-</div>
-
 ## South Africa
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Didi Mobile Academy (WhatsApp digital-skills course)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digify Africa brings digital training to unemployed youth via WhatsApp](https://www.itweb.co.za/article/digify-africa-brings-digital-training-to-unemployed-youth-via-whatsapp/RgeVDvPR3x3MKJN3)** — ITWeb South Africa, 5 November 2026
-
-Digify Africa launched the Didi Mobile Academy, a WhatsApp digital-skills course for South Africans aged 18 to 35. The Trevor Noah Foundation's R50 million Kulaninati Innovation Fund pays for it. The first course has five modules of about 15 minutes each.
-
-</div>
-
-</div>
-
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AI Research Foundations lecturer programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[South Africa launches continent-wide drive to expand advanced AI education](https://www.ednews.africa/p/south-africa-launches-continent-wide)** — ednews.africa, 11 November 2026
-
-AI Research Foundations, a Google.org-funded programme training lecturers to teach advanced AI, launched at Stellenbosch University on 9 November 2026. It targets 30 universities in Ghana, Kenya, Nigeria and South Africa, ten of them South African, and aims to reach 30,000 students. FATE Foundation holds the grant and AIMS South Africa is the academic partner, ednews.africa reported.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Proposed AI Talent Development and Innovation Centre with China</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[South Africa and China advance plans for Artificial Intelligence Talent Development and Innovation Centre](https://techreviewafrica.com/news/8273)** — Tech Review Africa, 12 November 2026
-
-South Africa and China are advancing plans for an AI Talent Development and Innovation Centre in South Africa, Tech Review Africa reported on 12 November 2026. Deputy Minister Nomalungelo Gina and Vice Minister Zhang Guangjun discussed it at a China-Africa innovation forum in Wuhan. A Chinese technical team is to visit for a preliminary assessment.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Northlink College digitalisation hub</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[SASSETA invests R15m in Northlink College digitalisation hub](https://www.itweb.co.za/article/sasseta-invests-r15m-in-northlink-college-digitalisation-hub/KWEBb7yL2jZvmRjO)** — ITWeb South Africa, 13 November 2026
-
-South Africa's sector training authority SASSETA invested R15 million in a digitalisation hub at Northlink College. The hub offers training in cyber security, cloud computing, AI, data analysis and software development. It was launched with Higher Education Minister Buti Manamela.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">CAPEability AI (Western Cape)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Microsoft, WCape to prepare residents for AI economy](https://www.itweb.co.za/article/microsoft-wcape-to-prepare-residents-for-ai-economy/5yONP7Erj8QMXWrb)** — ITWeb South Africa, 18 November 2026
-
-The Western Cape Government and Microsoft launched CAPEability AI, a programme of AI and digital-skills training for residents aged 18 to 35. It runs through Microsoft Elevate at 83 e-Centres and 375 public library service points. The programme is tied to the province's Growth for Jobs strategy for 2023 to 2035.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Western Cape Government partners with Microsoft to prepare residents for the AI economy](https://www.westerncape.gov.za/department-premier/article/western-cape-government-partners-microsoft-prepare-residents-ai-economy)** — Western Cape Government, 19 November 2026
-
-The Western Cape Government and Microsoft launched CAPEability AI on 17 November 2026, with Microsoft Elevate. It offers AI and digital-skills training, job-readiness support and routes to entrepreneurship for residents aged 18 to 35. It will run through 83 provincial eCentres and 375 public library service points.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Google and Elba Hope Foundation AI initiative for creators</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Google and Elba Hope Foundation Launch $1 Million AI Initiative for African Creators](https://www.techinafrica.com/google-and-elba-hope-foundation-launch-1-million-ai-initiative-for-african-creators/)** — Tech In Africa, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a>
-
-Google and the Elba Hope Foundation launched a USD 1 million initiative, Tech In Africa reported on 27 November 2026. About 1,000 creative professionals get access to the Gemini assistant and other AI tools. They are in Nigeria, Ghana, Kenya, South Africa and Sierra Leone. It was announced at Google's Africa Cloud Summit in Johannesburg, on a date not stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Google Play, Unity and GameUp Academy game-development programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Google’s $1m African gaming investment targets new generation of developers](https://guardian.ng/news/googles-1m-african-gaming-investment-targets-new-generation-of-developers/)** — The Guardian Nigeria, 28 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
-
-Google Play, Unity and GameUp Academy opened a free five-month game development and certification programme for aspiring developers in Nigeria, Kenya and South Africa, reported on 28 November 2026. Applications close on 13 December 2026 and training starts on 15 January 2027. It follows Google's USD 1m Indie Games Fund for Africa, which selected ten studios.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2343,31 +1778,9 @@ Rumbek University of Science and Technology in South Sudan plans programmes in A
 
 <div class="bulletin-item" markdown="1">
 
-**[Tanzania accelerates digital transformation](https://dailynews.co.tz/tanzania-accelerates-digital-transformation/)** — Daily News Tanzania, 4 November 2026
-
-Tanzania's Universal Communications Service Access Fund (UCSAF) and the Tanzania Institute of Education signed a memorandum of understanding in October 2026. It covers investment in digital educational content and training for teachers. Daily News gives no signing day, terms or sum.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Fursa za teknolojia kwenye elimu zikumbatie wasichana](https://www.mwananchi.co.tz/mw/habari/makala/elimu/fursa-za-teknolojia-kwenye-elimu-zikumbatie-wasichana-11250164)** — Mwananchi, 15 December 2026
 
 A Mwananchi article argues that girls in Tanzania may not benefit equally from technology in schools. It cites shared devices and the cost of equipment, power and data. It calls for fair access to computers, practical training and online safety support.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Tech Knowledge Hub IT professional training</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sustainability Plan and 2030 Vision](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=XM-DAC-7-PPR-260002019)** — Ministry of Foreign Affairs of the Netherlands, 12 November 2026
-
-The Dutch foreign ministry reports a EUR 20,000 grant to train IT professionals through Tech Knowledge Hub Tanzania. It runs from 2026 to 2027. The hub aims to graduate 75 professionals a year without needing further grants.
 
 </div>
 
@@ -2388,21 +1801,6 @@ Four days of ICT training, including on artificial intelligence, opened in Kibah
 </div>
 
 ## Togo
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SIFA digital skills programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PROGRAMME SIFA : 1 000 jeunes formés aux compétences numériques au Togo](https://www.education.gouv.tg/programme-sifa-1-000-jeunes-formes-aux-competences-numeriques-au-togo/)** — Ministère de l'Education Nationale, 3 November 2026
-
-Togo's education ministry reported that 1,000 young people have been trained in digital skills under the African Union's Skills Initiative for Africa. AUDA-NEPAD runs the programme with German funding through KfW, and the firm SAYNA operates it in Togo. Training covers ten digital trades and is delivered through 15 public and private hubs in all five regions.
-
-</div>
-
-</div>
-
 
 <div class="monthly-story" markdown="1">
 
@@ -2504,20 +1902,6 @@ Uganda's Auditor General and Poland's Supreme Audit Office began a three-year EU
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">University facilities and qualification recognition</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[The AI Confucius Institute: A New Chapter in Chinese Language and Digital-Intelligence Education in Zambia](https://zm.china-embassy.gov.cn/eng/dshdyjh/202611/t20261116_12060498.htm)** — Embassy of the People’s Republic of China in Zambia, 16 November 2026
-
-Mulungushi University and Communication University of Zhejiang launched an AI Confucius Institute, which China's ambassador described as the first in Africa focused on AI. He said it would extend from Chinese teaching into digital education, media and AI applications linked to the TAZARA corridor. The article, dated 16 November 2026, does not give the launch date.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Digital Futures programme for young people with disabilities</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2545,21 +1929,6 @@ Zambia's Vice-President launched a five-year programme to train 100,000 informal
 </div>
 
 ## Zimbabwe
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital Logistics Youth Training Programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[DHL, Zimbabwe train digital youth](https://itweb.africa/article/dhl-zimbabwe-train-digital-youth/mYZRXM9gKGAvOgA8)** — ITWeb Africa, 13 November 2026
-
-Zimbabwe's ICT ministry and DHL's Ubuntu Academy launched a three-month Digital Logistics Youth Training Programme for young people. Training covers logistics, AI and robotics, and is delivered through Zimpost digital centres with laptops from the regulator POTRAZ.
-
-</div>
-
-</div>
-
 
 <div class="monthly-story" markdown="1">
 

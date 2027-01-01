@@ -1,13 +1,13 @@
 ---
-title: Regional collaboration — News, November – December 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Regional collaboration — News, December 2026 – January 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 subject: gov.regional
-places: DZA; BEN; BWA; BFA; BDI; CMR; CAF; TCD; COM; COG; CIV; DJI; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TUN; UGA; ZMB; ZWE
-record: 5db7e0f1232b
+places: DZA; BEN; BWA; BFA; BDI; CMR; CAF; TCD; COM; COG; CIV; DJI; COD; EGY; SWZ; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; SEN; SOM; ZAF; SSD; SDN; TZA; TUN; UGA; ZMB; ZWE
+record: 3095b02a0f7f
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#algeria">Algeria</a>
@@ -39,8 +39,6 @@ record: 5db7e0f1232b
 <a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#eswatini">Eswatini</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gabon">Gabon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -79,8 +77,6 @@ record: 5db7e0f1232b
 <a href="#rwanda">Rwanda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#sierra-leone">Sierra Leone</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#somalia">Somalia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -239,73 +235,6 @@ In a Mmegi opinion piece on 21 December 2026, Dr Uko Ogba urges Botswana to rati
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Confederation of Sahel States Year II digital roadmap</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Numérique dans l’espace AES: la feuille de route de l’An II adoptée](https://www.sidwaya.info/2026/11/05/numerique-dans-lespace-aes-la-feuille-de-route-de-lan-ii-adoptee/)** — Sidwaya, 5 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-The Alliance of Sahel States adopted the digital deliverables of its Confederation's Year II roadmap in Ouagadougou on 5 November 2026. Sixteen of 18 deliverables were finalised. A confederal network operations centre is due by 31 December 2028. Interconnection legal and tariff frameworks are to be harmonised by 30 June 2027. National cybersecurity response teams are to be funded from universal-service funds and regulatory fees.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">WAEMU feasibility study of a regional satellite network</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Télécommunication dans l’espace UEMOA : les acteurs réfléchissent sur les enjeux de la digitalisation](https://www.sidwaya.info/2026/11/23/telecommunication-dans-lespace-uemoa-les-acteurs-reflechissent-sur-les-enjeux-de-la-digitalisation/)** — Sidwaya, 23 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-Telecom operators of the West African Economic and Monetary Union (UEMOA) met in Ouagadougou on 23-26 November 2026. The 17th COFTEL conference focused on low-orbit (LEO) satellite networks and digital sovereignty. A UEMOA commissioner said a firm will be hired in 2027 to study a regional satellite network.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Télécommunications dans l’UEMOA : Les acteurs plaident pour une intégration encadrée des satellites en orbite basse](https://lequotidien.mr/telecommunications-dans-luemoa-les-acteurs-plaident-pour-une-integration-encadree-des-satellites-en-orbite-basse/)** — Le Quotidien (Mauritania), 24 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-The WAEMU Commission plans to hire consultants from early 2027 to study a satellite network of its own. The plan was reported at COFTEL's general assembly in Ouagadougou, 23-26 November 2026. Operators and regulators there asked that low-orbit satellite operators carry the same licensing, tax and data-protection duties as local ones.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Confederation of Sahel States framework convention on digital and postal cooperation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AES : Le Burkina Faso, le Mali et le Niger valident une convention de coopération dans le numérique et la poste](https://burkina24.com/2026/11/27/aes-le-burkina-faso-le-mali-et-le-niger-valident-une-convention-de-cooperation-dans-le-numerique-et-la-poste/)** — Burkina24, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-Ministers for digital affairs and posts of Burkina Faso, Mali and Niger validated a draft framework convention on cooperation in these fields in Ouagadougou on 27 November 2026. It would give the three Alliance of Sahel States members a legal framework for cooperation. It aims at interconnecting their digital and postal platforms and building a secure digital space.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[AES : Les ministres du numérique valident une convention-cadre de coopération entre les trois pays](https://lefaso.net/spip.php?article151103=)** — leFaso.net, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-The digital ministers of Burkina Faso, Mali and Niger approved a draft digital and postal cooperation agreement in Ouagadougou on 27 November 2026. It covers shared infrastructure, cybersecurity, joint purchasing and joint talks with firms such as Starlink. The Sahel States' heads of state are to sign it.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[L'AES se dotent d’un cadre commun de coopération dans le Numérique et les Postes](https://www.wakatsera.com/laes-se-dotent-dun-cadre-commun-de-cooperation-dans-le-numerique-et-les-postes/)** — Wakat Séra, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-The digital ministers of Burkina Faso, Mali and Niger approved a draft framework convention on digital and postal cooperation in Ouagadougou on 27 November 2026; the heads of state are still to sign it. It covers shared digital infrastructure, connectivity, cybersecurity, e-government, AI and training. It also covers postal network interconnection and the PosTransfer money-transfer platform. A technical committee of the Alliance of Sahel States is to prepare implementing conventions.
-
-</div>
-
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Trans-Saharan fibre backbone liaison committee membership</p>
 
 <div class="bulletin-item" markdown="1">
@@ -413,42 +342,6 @@ President Touadéra announced on 22 December 2026 that the Central African Repub
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Chad-Nigeria digital cooperation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Doha : le ministre renforce les partenariats numériques avec le Nigeria et la France](https://mten.gouv.td/doha-le-ministre-renforce-les-partenariats-numeriques-avec-le-nigeria-et-la-france/)** — Ministère des Télécommunications, de l’Économie numérique et de la Digitalisation (Tchad), 12 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
-
-Chad's telecommunications and digital economy minister, Haliki Choua Mahamat, held bilateral meetings with Nigeria and France, reported on 12 November 2026. The meetings were on the margins of the ITU Plenipotentiary Conference in Doha. Chad backed Nigeria's candidacy for the ITU Council, and a visit to Nigeria is expected to finalise cooperation accords. Chad also sought French support for its own bid in 2030.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Coopération numérique : le Tchad et le Nigeria sollicitent la Banque mondiale pour une interconnexion en fibre optique | CamerPressAgency](https://camerpressagency.com/cooperation-numerique-le-tchad-et-le-nigeria-sollicitent-la-banque-mondiale-pour-une-interconnexion-en-fibre-optique/)** — Camer Press Agency, 13 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
-
-The digital ministers of Chad and Nigeria signed a joint letter of expression of interest in Doha on 13 November 2026, asking the World Bank to support an open-access cross-border fibre link. The link would join Nigeria's national backbone to Chad's, extending Nigeria's BRIDGE and Chad's CARDIP projects. Focal points are to scope route and financing with Bank experts.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Chad-Rwanda digital cooperation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ITU PP-26 Doha: Chad and Rwanda explore stronger digital cooperation at ITU PP-26](https://www.techreviewafrica.com/news/8254/itu-pp-26-doha-chad-and-rwanda-explore-stronger-digital-cooperation-at-itu-pp-26)** — TechReviewAfrica, 12 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
-
-Chad's telecoms minister, Haliki Choua Mahamat, met Rwanda's ICT minister at ITU PP-26 in Doha on 10 November 2026. The Chadian minister asked ADETIC and ARCEP Chad to prepare a study mission to Rwanda. ARCEP Chad is looking at cooperation with RURA on spectrum management, quality of service, competition and consumer protection.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Rwanda Biomedical Centre and public health institute cooperation memorandum</p>
 
 <div class="bulletin-item" markdown="1">
@@ -546,34 +439,6 @@ Ten African states are founding members of the World Artificial Intelligence Coo
 </div>
 
 ## Cote d'Ivoire
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Candidacy for the ITU Council</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Votes for governance and regulatory bodies close elections for key positions to advance global digital telecommunications](https://www.itu.int/en/mediacentre/Pages/PR-2026-11-16-RRB-Council-Election.aspx)** — International Telecommunication Union, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-The ITU Plenipotentiary Conference in Doha elected 13 African countries to the ITU Council on 16 November 2026. They are Algeria, Côte d'Ivoire, Egypt, Ghana, Kenya, Mauritius, Morocco, Nigeria, Rwanda, Senegal, South Africa, Tanzania and Tunisia. The term is 2027-2030. Ghana, Botswana and Morocco won Africa's three Radio Regulations Board seats.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Network of African Data Protection Authorities membership</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire and Morocco strengthen cooperation on personal data protection](https://techreviewafrica.com/news/8576/c-te-divoire-and-morocco-strengthen-cooperation-on-personal-data-protection)** — Tech Review Africa, 30 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
-
-Côte d'Ivoire's data-protection authority ARTCI and Morocco's CNDP discussed institutional cooperation on personal-data protection, reported on 30 November 2026. Both belong to the RAPDP-NADPA network, where Morocco holds the secretariat and Côte d'Ivoire the first vice-presidency.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -685,15 +550,35 @@ Côte d'Ivoire's and Benin's telecoms regulators signed a memorandum to apply th
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">African Forum of Official Journals (FAJO)</p>
+<p class="monthly-story__name">IGAD regional digital-integration instruments</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Djibouti veut doter l'Afrique d'un réseau permanent des journaux officiels](https://www.adi.dj/article/139127)** — Agence djiboutienne d'information (ADI), 21 November 2026
+**[Corne de l’Afrique : l’IGAD veut faire tomber ses frontières numériques](https://www.adi.dj/article/139181)** — Agence Djiboutienne d’Information, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
-Djibouti will host the second African Forum of Official Gazettes on 16 and 17 December 2026, the national news agency reported on 21 November. Organisers plan a cooperation charter, a Djibouti Declaration and a permanent secretariat. The forum is to discuss common publication standards and interoperability between national gazette platforms.
+IGAD ministers meeting in Djibouti closed a World Bank-financed regional digital integration project with four instruments. They cover spectrum management, licensing and infrastructure sharing, alignment of cybersecurity laws and a regional information-sharing centre. A roadmap runs from 2027 to 2029, and each state must still write the reforms into national law.
 
 </div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National AfCFTA implementation roadmap</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Djibouti lance sa feuille de route pour tirer profit du libre-échange africain](https://adi.dj/article/139201)** — Agence Djiboutienne d’Information, 14 December 2026
+
+Djibouti launched a roadmap for the African Continental Free Trade Area, reported in December 2026. Digitising customs is one of its three priorities.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African Forum of Official Journals (FAJO)</p>
 
 <div class="bulletin-item" markdown="1">
 
@@ -729,34 +614,6 @@ Djibouti's Council of Ministers approved a 2027 budget of FDJ 433.8 million for 
 
 </div>
 
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">IGAD regional digital-integration instruments</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Corne de l’Afrique : l’IGAD veut faire tomber ses frontières numériques](https://www.adi.dj/article/139181)** — Agence Djiboutienne d’Information, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
-
-IGAD ministers meeting in Djibouti closed a World Bank-financed regional digital integration project with four instruments. They cover spectrum management, licensing and infrastructure sharing, alignment of cybersecurity laws and a regional information-sharing centre. A roadmap runs from 2027 to 2029, and each state must still write the reforms into national law.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National AfCFTA implementation roadmap</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Djibouti lance sa feuille de route pour tirer profit du libre-échange africain](https://adi.dj/article/139201)** — Agence Djiboutienne d’Information, 14 December 2026
-
-Djibouti launched a roadmap for the African Continental Free Trade Area, reported in December 2026. Digitising customs is one of its three priorities.
-
-</div>
-
-</div>
-
 ## DR Congo
 
 <div class="monthly-story" markdown="1">
@@ -774,34 +631,6 @@ DR Congo's telecoms ministry rejected allegations against Minister José Mpanda 
 </div>
 
 ## Egypt
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Six-country digital trade accord</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria expects six-country African digital trade accord this month, minister says](https://www.cnbcafrica.com/2026/nigeria-expects-six-country-african-digital-trade-accord-this-month-minister-says)** — CNBC Africa (Reuters), 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
-
-Nigeria's trade minister, Jumoke Oduwole, told Reuters on 16 November 2026 that Nigeria expects to sign a digital-services accord this month. The other parties are Ghana, Rwanda, Kenya, South Africa and Egypt. It would ease expansion by digital-service firms across those markets. She gave no terms.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">COMESA regional AI strategy and model regulatory framework</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[مصر تشارك في إعداد استراتيجية إقليمية للذكاء الاصطناعي بدول الكوميسا](https://www.youm7.com/story/2026/11/30/%D9%85%D8%B5%D8%B1-%D8%AA%D8%B4%D8%A7%D8%B1%D9%83-%D9%81%D9%8A-%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D8%A5%D9%82%D9%84%D9%8A%D9%85%D9%8A%D8%A9-%D9%84%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D8%A8%D8%AF%D9%88%D9%84-%D8%A7%D9%84%D9%83%D9%88%D9%85%D9%8A%D8%B3%D8%A7/7637937)** — Youm7, 30 November 2026
-
-Egypt's communications ministry is taking part in a COMESA workshop in Nairobi from 2 to 4 December 2026. It considers a draft regional AI strategy, model policy guidelines and a model regulatory framework. The COMESA Secretariat runs it with the Kenyan government and StrateJAI. The World Bank funds it.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -845,6 +674,20 @@ Egypt and Bahrain signed an ICT memorandum covering AI, digital skills and data 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Egypt's seat on the ITU Council</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الاتصالات المصرية في 2026.. عام التوسع الرقمي واختبار تحويل التكنولوجيا إلى قوة اقتصادية.. نمو 19.3% وصادرات رقمية بـ8.67 مليار دولار.. 12 مليون هاتف محلي و800 ألف متدرب و270 خدمة حكومية](https://www.youm7.com/story/2026/12/31/الاتصالات-المصرية-في-2026-عام-التوسع-الرقمي-واختبار-تحويل-التكنولوجيا/7675328)** — Youm7, 31 December 2026
+
+Egypt's communications ministry reports 19.3% ICT sector growth in 2025/26 and digital exports of about US$8.67 billion in 2026, against US$7.4 billion in 2025. Its review also lists an AI governance framework and new mobile spectrum.
+
+</div>
+
+</div>
+
 ## Eswatini
 
 <div class="monthly-story" markdown="1">
@@ -870,51 +713,7 @@ UNICEF said children from seven Southern African countries presented recommendat
 
 </div>
 
-## Ethiopia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">African Union AI and Digital Health Championship</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[CPHIA 2026 Opens with Focus on Health Sovereignty and Action](https://africacdc.org/news-item/cphia-2026-opens-with-focus-on-health-sovereignty-and-action/)** — Africa CDC, 24 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Africa CDC and Ethiopia opened the Fifth International Conference on Public Health in Africa in Addis Ababa on 23 November 2026. It runs to 27 November. Ethiopia presented its African Union AI and Digital Health Championship, with a film on its electronic health records and AI work. An AU roadmap on maternal and child health for 2026-2030 was also launched.
-
-</div>
-
-</div>
-
 ## Gabon
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">United Nations Convention on Negotiable Cargo Documents (Accra Convention)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gabon : la modernisation documentaire s'impose dans la stratégie de compétitivité du commerce extérieur](https://www.agenceecofin.com/actualites-numerique/0311-143054-gabon-la-modernisation-documentaire-simpose-dans-la-strategie-de-competitivite-du-commerce-exterieur)** — Agence Ecofin, 3 November 2026
-
-Gabon signed the United Nations convention on negotiable cargo documents in Accra on 26 October 2026. The convention covers paper and electronic documents. Agence Ecofin reports that ratification, legal adaptation and connection to a planned foreign-trade single window are still needed.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Candidacy for the International Telecommunication Union Council</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Votes for governance and regulatory bodies close elections for key positions to advance global digital telecommunications](https://www.itu.int/en/mediacentre/Pages/PR-2026-11-16-RRB-Council-Election.aspx)** — International Telecommunication Union, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-The ITU Plenipotentiary Conference in Doha elected 13 African countries to the ITU Council on 16 November 2026. They are Algeria, Côte d'Ivoire, Egypt, Ghana, Kenya, Mauritius, Morocco, Nigeria, Rwanda, Senegal, South Africa, Tanzania and Tunisia. The term is 2027-2030. Ghana, Botswana and Morocco won Africa's three Radio Regulations Board seats.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -959,42 +758,6 @@ Gabon's data protection authority signed a cooperation agreement with AFAPDP, th
 </div>
 
 ## Ghana
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ITU Council seat (Region D)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ghana - PP-26: Policy statement](https://pp.itu.int/2026/en/itu_policy_statements/ghana/)** — International Telecommunication Union (statement by Ghana), 10 November 2026
-
-Ghana's communications minister, Samuel Nartey George, addressed the ITU Plenipotentiary Conference in Doha in November 2026. He said 5G will reach more than 70% of Ghanaians by March 2027. He cited 2,016 rural telephony sites being completed, 5G spectrum licensing and a National AI Compute Centre under construction. Ghana is standing for re-election to the ITU Council and has nominated NCA Director-General Edmund Yirenkyi Fianko for the Radio Regulations Board.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Votes for governance and regulatory bodies close elections for key positions to advance global digital telecommunications](https://www.itu.int/en/mediacentre/Pages/PR-2026-11-16-RRB-Council-Election.aspx)** — International Telecommunication Union, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-The ITU Plenipotentiary Conference in Doha elected 13 African countries to the ITU Council on 16 November 2026. They are Algeria, Côte d'Ivoire, Egypt, Ghana, Kenya, Mauritius, Morocco, Nigeria, Rwanda, Senegal, South Africa, Tanzania and Tunisia. The term is 2027-2030. Ghana, Botswana and Morocco won Africa's three Radio Regulations Board seats.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Six-country digital trade accord</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria expects six-country African digital trade accord this month, minister says](https://www.cnbcafrica.com/2026/nigeria-expects-six-country-african-digital-trade-accord-this-month-minister-says)** — CNBC Africa (Reuters), 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
-
-Nigeria's trade minister, Jumoke Oduwole, told Reuters on 16 November 2026 that Nigeria expects to sign a digital-services accord this month. The other parties are Ghana, Rwanda, Kenya, South Africa and Egypt. It would ease expansion by digital-service firms across those markets. She gave no terms.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1091,20 +854,6 @@ Benin and Guinea named civil registration and personal identification as priorit
 </div>
 
 ## Kenya
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Six-country digital trade accord</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria expects six-country African digital trade accord this month, minister says](https://www.cnbcafrica.com/2026/nigeria-expects-six-country-african-digital-trade-accord-this-month-minister-says)** — CNBC Africa (Reuters), 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
-
-Nigeria's trade minister, Jumoke Oduwole, told Reuters on 16 November 2026 that Nigeria expects to sign a digital-services accord this month. The other parties are Ghana, Rwanda, Kenya, South Africa and Egypt. It would ease expansion by digital-service firms across those markets. She gave no terms.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1267,36 +1016,6 @@ A privately organised AI summit for developing countries is due at the UN's Nair
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Proposed international framework for AI-ready unstructured and fragmented data</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Lesotho - PP-26 policy statement](https://pp.itu.int/2026/en/itu_policy_statements/lesotho-2/)** — ITU Plenipotentiary Conference 2026, Ministry of Information, Communications, Science, Technology and Innovation, 1 November 2026
-
-Lesotho's minister told the ITU conference that the country adopted an AI policy in 2025 and a data policy in April 2026. A compute roadmap is in its first phase. She asked the Union to back shared regional compute and data infrastructure for small states.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Joint Action Plan on border modernisation with South Africa</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Reform by numbers: How Lesotho and South Africa's joint TRS opened the path to better land border management](https://mag.wcoomd.org/magazine/wco-news-111-issue-3-2026/lesotho-and-south-africas-joint-trs/)** — WCO News, 16 November 2026
-
-WCO News published an account by Revenue Services Lesotho of a joint time release study with the South African Revenue Service. The two bodies decided in 2025 to run it at the Maseru Bridge and Ficksburg Bridge border posts. The study ran in May and June 2025 and merged manual timestamps with customs system data. The two posts contribute about 80% of Lesotho's import tax revenue. The study fed the planned conversion of both into one-stop border posts.
-
-</div>
-
-</div>
-
-
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Maseru Declaration on child online protection</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1351,20 +1070,6 @@ South Africa has widened its passport-stamp waiver for frequent crossers of the 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Memorandum with Rwanda Cooperation on local government service delivery</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Liberia and Rwanda Sign Five-Year Deal to Bring Services Closer to Citizens](https://www.cooperation.rw/updates/newsroom-1/news-detail/liberia-and-rwanda-sign-five-year-deal-to-bring-services-closer-to-citizens)** — Rwanda Cooperation, 10 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
-
-Rwanda Cooperation and Liberia's Ministry of Local Government signed a five-year memorandum of understanding in Kigali on 10 November 2026. Its first area is digitising Liberia's 15 County Service Centers, drawing on Rwanda's Irembo experience; it also covers local revenue administration and tax registries. Focal persons are due within 30 days and a joint implementation plan within 90.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">ECOWAS national biometric identity card</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1400,34 +1105,6 @@ The Gambia Revenue Authority says its telecom revenue assurance system began in 
 </div>
 
 ## Libya
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Libya-Tunisia memoranda on telecommunications, radiocommunications and broadcasting</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[هيئة الاتصالات تشارك في الاجتماعات التحضيرية للجنة العليا الليبية التونسية المشتركة](https://lana.gov.ly/post.php?id=370104&lang=ar)** — وكالة الأنباء الليبية, 15 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
-
-Libya's communications authority joined senior officials' talks in Tunis before the 23rd Libyan-Tunisian Joint Higher Committee. The two sides agreed three draft memoranda of understanding. They cover telecommunications, radiocommunications and broadcasting, for signature at the committee.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Candidacy for the ITU Council</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Votes for governance and regulatory bodies close elections for key positions to advance global digital telecommunications](https://www.itu.int/en/mediacentre/Pages/PR-2026-11-16-RRB-Council-Election.aspx)** — International Telecommunication Union, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-The ITU Plenipotentiary Conference in Doha elected 13 African countries to the ITU Council on 16 November 2026. They are Algeria, Côte d'Ivoire, Egypt, Ghana, Kenya, Mauritius, Morocco, Nigeria, Rwanda, Senegal, South Africa, Tanzania and Tunisia. The term is 2027-2030. Ghana, Botswana and Morocco won Africa's three Radio Regulations Board seats.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1499,6 +1176,14 @@ A Tunisian, Algerian and Libyan summit on smart security and crisis management o
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[قمة تونسية - ليبية - جزائرية توصي بإنشاء مرصد مغاربي في مجال الأمن السيبراني](https://alwasat.ly/news/490262)** — Alwasat (Bawabat Al-Wasat), 31 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XNA/XNA-monthly.html" title="XNA">North Africa</a>
+
+Academics and experts from Tunisia, Libya and Algeria recommended a Maghreb early-warning observatory for cyber threats. The proposal came from a meeting in Hammamet, not from governments.
+
+</div>
+
 </div>
 
 ## Madagascar
@@ -1553,65 +1238,6 @@ Nine southern African countries signed the Maseru Declaration on protecting chil
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Confederation of Sahel States Year II digital roadmap</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Numérique dans l’espace AES: la feuille de route de l’An II adoptée](https://www.sidwaya.info/2026/11/05/numerique-dans-lespace-aes-la-feuille-de-route-de-lan-ii-adoptee/)** — Sidwaya, 5 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-The Alliance of Sahel States adopted the digital deliverables of its Confederation's Year II roadmap in Ouagadougou on 5 November 2026. Sixteen of 18 deliverables were finalised. A confederal network operations centre is due by 31 December 2028. Interconnection legal and tariff frameworks are to be harmonised by 30 June 2027. National cybersecurity response teams are to be funded from universal-service funds and regulatory fees.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Sahel confederation frequency coordination agreement</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AES-fréquences militaires : Des experts de la Confédération en conclave à Bamako](https://www.maliweb.net/economie/developpement/aes-frequences-militaires-des-experts-de-la-confederation-en-conclave-3121278.html)** — Maliweb, 8 November 2026
-
-Maliweb reported on 8 November 2026 that Bamako hosted the second coordination meeting on military frequencies at the borders of the Alliance of Sahel States, to 4 November. Mali's telecoms regulator AMRTP organised it, with delegations from Burkina Faso and Niger. Mali's deputy defence minister, General Oumar Diarra, chaired the opening.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Confederation of Sahel States framework convention on digital and postal cooperation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AES : Le Burkina Faso, le Mali et le Niger valident une convention de coopération dans le numérique et la poste](https://burkina24.com/2026/11/27/aes-le-burkina-faso-le-mali-et-le-niger-valident-une-convention-de-cooperation-dans-le-numerique-et-la-poste/)** — Burkina24, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-Ministers for digital affairs and posts of Burkina Faso, Mali and Niger validated a draft framework convention on cooperation in these fields in Ouagadougou on 27 November 2026. It would give the three Alliance of Sahel States members a legal framework for cooperation. It aims at interconnecting their digital and postal platforms and building a secure digital space.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[AES : Les ministres du numérique valident une convention-cadre de coopération entre les trois pays](https://lefaso.net/spip.php?article151103=)** — leFaso.net, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-The digital ministers of Burkina Faso, Mali and Niger approved a draft digital and postal cooperation agreement in Ouagadougou on 27 November 2026. It covers shared infrastructure, cybersecurity, joint purchasing and joint talks with firms such as Starlink. The Sahel States' heads of state are to sign it.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[L'AES se dotent d’un cadre commun de coopération dans le Numérique et les Postes](https://www.wakatsera.com/laes-se-dotent-dun-cadre-commun-de-cooperation-dans-le-numerique-et-les-postes/)** — Wakat Séra, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-The digital ministers of Burkina Faso, Mali and Niger approved a draft framework convention on digital and postal cooperation in Ouagadougou on 27 November 2026; the heads of state are still to sign it. It covers shared digital infrastructure, connectivity, cybersecurity, e-government, AI and training. It also covers postal network interconnection and the PosTransfer money-transfer platform. A technical committee of the Alliance of Sahel States is to prepare implementing conventions.
-
-</div>
-
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Sahel confederation free roaming</p>
 
 
@@ -1646,14 +1272,6 @@ The heads of the Mauritanian and Moroccan education councils met in Rabat on 21 
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">AFRINIC board and receivership</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cloud Innovation Statement on AFRINIC Member Rights](https://cloudinnovation.org/newsroom/afrinic-must-respect-members-rights/)** — Cloud Innovation, 1 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Cloud Innovation rejected AFRINIC's demand, made through the receiver's notice of 29 October 2026, to remove it from the company register. It cites a Mauritius Supreme Court order of 11 June 2025 directing AFRINIC to record it as a member. It asks that every resource member be entered in the register with the rights company law gives members.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -1735,37 +1353,17 @@ Cloud Innovation says it has sued over AFRINIC's appointment of a chief executiv
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Africa's internet registry is due a new chief executive on 1 January, with a court appeal pending](https://www.panafricanewsmedia.com/news/africa-s-internet-registry-is-due-a-new-chief-executive-on-1-january-w-459d07/)** — Pan African News Media, 31 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
+
+AFRINIC says Mike Silber becomes chief executive on 1 January 2027 while Cloud Innovation's appeal over the board election and receiver's discharge is pending. The Number Resource Society says the appointment is not lawful.
+
+</div>
+
 </div>
 
 ## Morocco
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Morocco-France declaration of intent on cybercrime</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Le Maroc et la France associent leurs efforts contre la criminalité numérique](https://www.wearetech.africa/fr/fils/actualites/tech/le-maroc-et-la-france-associent-leurs-efforts-contre-la-criminalite-numerique)** — wearetech.africa, 20 November 2026
-
-Morocco's public prosecution authority and France's Justice Ministry signed a declaration of intent in Rabat on 19 November 2026. It extends their judicial cooperation to cybercrime and AI in criminal investigations, with information exchange, magistrate training and shared infrastructure for secure data exchange. Cited DGSN data put Moroccan cybercrime cases at 8,333 in 2024, against 5,969 in 2023.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Permanent secretariat of the African data-protection authorities network (RAPDP)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire and Morocco strengthen cooperation on personal data protection](https://techreviewafrica.com/news/8576/c-te-divoire-and-morocco-strengthen-cooperation-on-personal-data-protection)** — Tech Review Africa, 30 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
-
-Côte d'Ivoire's data-protection authority ARTCI and Morocco's CNDP discussed institutional cooperation on personal-data protection, reported on 30 November 2026. Both belong to the RAPDP-NADPA network, where Morocco holds the secretariat and Côte d'Ivoire the first vice-presidency.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1782,20 +1380,6 @@ The central banks of Sudan and Morocco signed a memorandum of understanding in R
 </div>
 
 ## Mozambique
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SADC Regional Working Group on Data Protection membership</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Moçambique integra Grupo de Trabalho Regional da SADC sobre Protecção de Dados](https://intic.gov.mz/mocambique-integra-grupo-de-trabalho-regional-da-sadc-sobre-proteccao-de-dados/)** — Instituto Nacional de Tecnologias de Informação e Comunicação (INTIC), 27 November 2026
-
-The SADC Data Protection Working Group met virtually on 24 November 2026 and chose Mauritius as chair and Zimbabwe as vice-chair. It agreed to draft terms of reference for ministers to approve, expected in June 2027. Mozambique's data protection agency said the country's personal data protection bill is scheduled for the current Assembly session.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1859,20 +1443,6 @@ Mozambique attended the UN Global Mechanism's first thematic meetings on ICT sec
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Chair of the Regional Centre for Mapping of Resources for Development Governing Council</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Namibia calls for greater use of geospatial technology](https://neweralive.na/namibia-calls-for-greater-use-of-geospatial-technology/)** — New Era, 18 November 2026
-
-Namibia's agriculture minister Inge Zaamwani called for wider use of geospatial technology and AI. She spoke at the 14th Conference of Ministers of the Regional Centre for Mapping of Resources for Development in Swakopmund.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Identity-card crossings at the Botswana border</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1911,51 +1481,6 @@ UNICEF said children from seven Southern African countries presented recommendat
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Confederation of Sahel States Year II digital roadmap</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Numérique dans l’espace AES: la feuille de route de l’An II adoptée](https://www.sidwaya.info/2026/11/05/numerique-dans-lespace-aes-la-feuille-de-route-de-lan-ii-adoptee/)** — Sidwaya, 5 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-The Alliance of Sahel States adopted the digital deliverables of its Confederation's Year II roadmap in Ouagadougou on 5 November 2026. Sixteen of 18 deliverables were finalised. A confederal network operations centre is due by 31 December 2028. Interconnection legal and tariff frameworks are to be harmonised by 30 June 2027. National cybersecurity response teams are to be funded from universal-service funds and regulatory fees.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Confederation of Sahel States framework convention on digital and postal cooperation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AES : Le Burkina Faso, le Mali et le Niger valident une convention de coopération dans le numérique et la poste](https://burkina24.com/2026/11/27/aes-le-burkina-faso-le-mali-et-le-niger-valident-une-convention-de-cooperation-dans-le-numerique-et-la-poste/)** — Burkina24, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-Ministers for digital affairs and posts of Burkina Faso, Mali and Niger validated a draft framework convention on cooperation in these fields in Ouagadougou on 27 November 2026. It would give the three Alliance of Sahel States members a legal framework for cooperation. It aims at interconnecting their digital and postal platforms and building a secure digital space.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[AES : Les ministres du numérique valident une convention-cadre de coopération entre les trois pays](https://lefaso.net/spip.php?article151103=)** — leFaso.net, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-The digital ministers of Burkina Faso, Mali and Niger approved a draft digital and postal cooperation agreement in Ouagadougou on 27 November 2026. It covers shared infrastructure, cybersecurity, joint purchasing and joint talks with firms such as Starlink. The Sahel States' heads of state are to sign it.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[L'AES se dotent d’un cadre commun de coopération dans le Numérique et les Postes](https://www.wakatsera.com/laes-se-dotent-dun-cadre-commun-de-cooperation-dans-le-numerique-et-les-postes/)** — Wakat Séra, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-The digital ministers of Burkina Faso, Mali and Niger approved a draft framework convention on digital and postal cooperation in Ouagadougou on 27 November 2026; the heads of state are still to sign it. It covers shared digital infrastructure, connectivity, cybersecurity, e-government, AI and training. It also covers postal network interconnection and the PosTransfer money-transfer platform. A technical committee of the Alliance of Sahel States is to prepare implementing conventions.
-
-</div>
-
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Identification-agency study visit to Togo's e-ID programme</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1987,43 +1512,21 @@ Burkina Faso, Mali and Niger adopted 15 priorities at the Alliance of Sahel Stat
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Chad-Nigeria digital cooperation</p>
+<p class="monthly-story__name">Trans-Saharan fibre backbone</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Doha : le ministre renforce les partenariats numériques avec le Nigeria et la France](https://mten.gouv.td/doha-le-ministre-renforce-les-partenariats-numeriques-avec-le-nigeria-et-la-france/)** — Ministère des Télécommunications, de l’Économie numérique et de la Digitalisation (Tchad), 12 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
+**[De Dakar à Khartoum, l’Algérie veut étendre sa toile numérique en Afrique](https://maghrebemergent.news/fr/cable-transsaharien-algerie-extension-reseau-afrique/)** — Maghreb Emergent, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a>
 
-Chad's telecommunications and digital economy minister, Haliki Choua Mahamat, held bilateral meetings with Nigeria and France, reported on 12 November 2026. The meetings were on the margins of the ITU Plenipotentiary Conference in Doha. Chad backed Nigeria's candidacy for the ITU Council, and a visit to Nigeria is expected to finalise cooperation accords. Chad also sought French support for its own bid in 2030.
+Algeria proposed on 10 December 2026 inviting six more countries onto the Trans-Saharan fibre project's liaison committee. It reported its own 2,632 km section complete. The link with Niger has run at 100 Gbit/s since 6 October.
 
 </div>
 
 <div class="bulletin-item" markdown="1">
 
-**[Coopération numérique : le Tchad et le Nigeria sollicitent la Banque mondiale pour une interconnexion en fibre optique | CamerPressAgency](https://camerpressagency.com/cooperation-numerique-le-tchad-et-le-nigeria-sollicitent-la-banque-mondiale-pour-une-interconnexion-en-fibre-optique/)** — Camer Press Agency, 13 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a>
+**[Dorsale transsaharienne à fibre optique : le projet enregistre des avancées tangibles](https://news.radioalgerie.dz/fr/node/101144)** — Radio Algérienne (APS), 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a>
 
-The digital ministers of Chad and Nigeria signed a joint letter of expression of interest in Doha on 13 November 2026, asking the World Bank to support an open-access cross-border fibre link. The link would join Nigeria's national backbone to Chad's, extending Nigeria's BRIDGE and Chad's CARDIP projects. Focal points are to scope route and financing with Bank experts.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">PAPSS participation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[CBN reforms boost adoption of Africa's cross-border payment system, says PAPSS](https://businessday.ng/news/article/cbn-reforms-boost-adoption-of-africas-cross-border-payment-system-says-papss/)** — BusinessDay Nigeria, 12 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-PAPSS deputy chief executive John Sebabi said on 12 November 2026 that transaction volumes had grown about 1,000% on average during the year. He credited Nigeria's central bank for waiving extra documentation on eligible PAPSS transactions below a threshold and approving fintech participants. PAPSS reports presence in 32 countries and more than 280 banks, with a China corridor planned.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[OPay, PalmPay Now Support PAPSS, Letting Nigerians Send Money to 14 African Countries Without Dollars](https://campusbusiness.com.ng/opay-palmpay-now-support-papss-letting-nigerians-send-money-to-14-african-countries-without-dollars/)** — Campus Business, 18 December 2026
-
-OPay and PalmPay have added the Pan-African Payment and Settlement System to their apps, Campus Business reported in December 2026. Nigerian users can send local-currency payments to 14 African countries.
+Algeria's telecommunications minister reported progress on the trans-Saharan fibre backbone at a ministerial meeting in Algiers. The Algeria–Niger link entered service on 6 October 2026, and Niger and Chad completed provisional technical acceptance of theirs on 2 December.
 
 </div>
 
@@ -2032,14 +1535,6 @@ OPay and PalmPay have added the Pan-African Payment and Settlement System to the
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Nigeria-Benin-Cameroon customs border modernisation (Trilateral Strategic Steering Committee)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria Customs pilots joint digital system to boost West African trade](https://guardian.ng/business-services/nigeria-customs-pilots-joint-digital-system-to-boost-west-african-trade/)** — The Guardian Nigeria, 14 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-Nigeria Customs said on 14 November 2026 that it is piloting a joint digital customs system with Benin and Cameroon. A declaration cleared in Nigeria becomes the receiving country's manifest, with AI translation between English and French. The ECOWAS Commission pledged support for a joint border post at Seme-Krake.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -2069,56 +1564,6 @@ Nigeria Customs says it aims to open a one-stop border post with Cameroon in the
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Six-country digital trade accord</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria expects six-country African digital trade accord this month, minister says](https://www.cnbcafrica.com/2026/nigeria-expects-six-country-african-digital-trade-accord-this-month-minister-says)** — CNBC Africa (Reuters), 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
-
-Nigeria's trade minister, Jumoke Oduwole, told Reuters on 16 November 2026 that Nigeria expects to sign a digital-services accord this month. The other parties are Ghana, Rwanda, Kenya, South Africa and Egypt. It would ease expansion by digital-service firms across those markets. She gave no terms.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">West African subsea cable resilience protocol</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[FG pushes regional deal to prevent internet disruptions](https://punchng.com/fg-pushes-regional-deal-to-prevent-internet-disruptions/)** — The PUNCH, 17 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-Nigeria's communications ministry proposed a shared West African protocol to protect submarine cables, reroute traffic and coordinate repairs, in a statement of 16 November 2026. It advanced the proposal at the ITU Plenipotentiary Conference in Doha. Nigeria was also re-elected to the ITU Council for 2027 to 2030.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Trans-Saharan fibre backbone</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[De Dakar à Khartoum, l’Algérie veut étendre sa toile numérique en Afrique](https://maghrebemergent.news/fr/cable-transsaharien-algerie-extension-reseau-afrique/)** — Maghreb Emergent, 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a>
-
-Algeria proposed on 10 December 2026 inviting six more countries onto the Trans-Saharan fibre project's liaison committee. It reported its own 2,632 km section complete. The link with Niger has run at 100 Gbit/s since 6 October.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Dorsale transsaharienne à fibre optique : le projet enregistre des avancées tangibles](https://news.radioalgerie.dz/fr/node/101144)** — Radio Algérienne (APS), 10 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MRT/MRT-monthly.html" title="MRT">Mauritania</a>
-
-Algeria's telecommunications minister reported progress on the trans-Saharan fibre backbone at a ministerial meeting in Algiers. The Algeria–Niger link entered service on 6 October 2026, and Niger and Chad completed provisional technical acceptance of theirs on 2 December.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">GEOCONTROL II joint Cameroon-Nigeria customs geospatial operation</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2126,6 +1571,20 @@ Algeria's telecommunications minister reported progress on the trans-Saharan fib
 **[Cameroon, Nigeria to Use Satellite Data to Combat Cross-Border Trade Fraud](https://www.businessincameroon.com/cooperation/1812-17427-cameroon-nigeria-to-use-satellite-data-to-combat-cross-border-trade-fraud)** — Business in Cameroon, 18 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a>
 
 Cameroon Customs announced on 17 December 2026 a joint operation with Nigeria, GEOCONTROL II, to start in the coming days. It will use satellite imagery and digital mapping to detect smuggling along the northern border.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">PAPSS participation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[OPay, PalmPay Now Support PAPSS, Letting Nigerians Send Money to 14 African Countries Without Dollars](https://campusbusiness.com.ng/opay-palmpay-now-support-papss-letting-nigerians-send-money-to-14-african-countries-without-dollars/)** — Campus Business, 18 December 2026
+
+OPay and PalmPay have added the Pan-African Payment and Settlement System to their apps, Campus Business reported in December 2026. Nigerian users can send local-currency payments to 14 African countries.
 
 </div>
 
@@ -2146,34 +1605,6 @@ A ThisDay editorial of 24 December 2026 urges Nigeria to complete ratification o
 </div>
 
 ## Rwanda
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Five-year local-governance memorandum with Liberia</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Liberia and Rwanda Sign Five-Year Deal to Bring Services Closer to Citizens](https://www.cooperation.rw/updates/newsroom-1/news-detail/liberia-and-rwanda-sign-five-year-deal-to-bring-services-closer-to-citizens)** — Rwanda Cooperation, 10 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a>
-
-Rwanda Cooperation and Liberia's Ministry of Local Government signed a five-year memorandum of understanding in Kigali on 10 November 2026. Its first area is digitising Liberia's 15 County Service Centers, drawing on Rwanda's Irembo experience; it also covers local revenue administration and tax registries. Focal persons are due within 30 days and a joint implementation plan within 90.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Six-country digital trade accord</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria expects six-country African digital trade accord this month, minister says](https://www.cnbcafrica.com/2026/nigeria-expects-six-country-african-digital-trade-accord-this-month-minister-says)** — CNBC Africa (Reuters), 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
-
-Nigeria's trade minister, Jumoke Oduwole, told Reuters on 16 November 2026 that Nigeria expects to sign a digital-services accord this month. The other parties are Ghana, Rwanda, Kenya, South Africa and Egypt. It would ease expansion by digital-service firms across those markets. She gave no terms.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2285,53 +1716,7 @@ The Comoros regulator ANRTIC and Senegal's ARTP signed a memorandum of understan
 
 </div>
 
-## Sierra Leone
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Regional data embassy framework proposed at ECOWAS</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AfDB Approves $750,000 to Develop ECOWAS Data Embassy in Sierra Leone](https://sierraloaded.sl/news/afdb-approve-750000-funding-for-sierra-leone/)** — SierraLoaded, 18 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-The African Development Bank approved a $750,000 seed grant, with technical assistance, to prepare an ECOWAS Data Embassy in Sierra Leone. Communications minister Salima Monorma Bah announced it at WAIIS 2026 in Lungi on 18 November 2026. The grant pays for experts to structure the project before AfDB construction financing, which has not been quantified.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[African Development Bank Backs Sierra Leone’s bid to host regional data embassy with $750,000 grant](https://www.afdb.org/en/news-and-events/press-releases/african-development-bank-backs-sierra-leones-bid-98898)** — African Development Bank, 24 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-The African Development Bank has granted US$750,000 from the KOAFEC Trust Fund to study whether Sierra Leone can host the ECOWAS Regional Data Embassy. The grant was announced at the West Africa Integration and Investment Summit in Lungi, 16-18 November 2026. ECOWAS heads of state have approved the initiative. Regional technical consultations are set for late November 2026.
-
-</div>
-
-</div>
-
 ## Somalia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">EU Global Gateway green and digital trade programme, Horn of Africa</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[EU, Ethiopia, Djibouti, Somalia and TradeMark Africa launch four-year Global Gateway partnership](https://trademarkafrica.com/eu-commits-e20-million-to-green-and-digital-trade-across-ethiopia-djibouti-and-somalia/)** — TradeMark Africa, 23 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a>
-
-On 23 November 2026 the European Union signed a EUR 20 million trade programme with Ethiopia, Djibouti and Somalia. TradeMark Africa will run it over four years, covering digital trade and transport systems and greener freight. It builds on a EUR 32 million EU corridor programme between Djibouti and Ethiopia.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[EU commits €20 million to green and digital trade across Ethiopia, Djibouti and Somalia](https://borkena.com/eu-commits-e20-million-to-green-and-digital-trade-across-ethiopia-djibouti-and-somalia/)** — Borkena, 25 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a>
-
-The EU committed €20 million in Addis Ababa on 25 November 2026 to a four-year Global Gateway programme with Ethiopia, Djibouti, Somalia and TradeMark Africa. It covers digital and green trade and transport systems. It extends the existing €32 million Djibouti–Ethiopia corridor programme.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2362,50 +1747,6 @@ The director general of the Mogadishu Port Authority argued in December 2026 tha
 </div>
 
 ## South Africa
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ITU Council seat</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[South Africa participates in the 2026 International Telecommunication Union Plenipotentiary Conference in Doha, Qatar](https://www.gov.za/news/media-statements/communications-and-digital-technologies-hosts-2026-international)** — South African Government, 9 November 2026
-
-South Africa is seeking re-election to the ITU Council at the Plenipotentiary Conference in Doha, which runs from 9 to 27 November 2026. Its delegation is led by the Department of Communications and Digital Technologies. For the 2027-2030 term it pledges to support digital public infrastructure, submarine-cable resilience and the safe use of AI.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[ICASA welcomes South Africa's re-election to the ITU Council](https://www.icasa.org.za/news/2026/icasa-welcomes-south-africas-re-election-to-the-itu-council)** — Independent Communications Authority of South Africa, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a>
-
-South Africa was re-elected to the ITU Council in Doha, ICASA said on 16 November 2026. Basebi Mosinyi of Botswana's regulator, BOCRA, won a Radio Regulations Board seat. The term is 2027-2030.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Votes for governance and regulatory bodies close elections for key positions to advance global digital telecommunications](https://www.itu.int/en/mediacentre/Pages/PR-2026-11-16-RRB-Council-Election.aspx)** — International Telecommunication Union, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-The ITU Plenipotentiary Conference in Doha elected 13 African countries to the ITU Council on 16 November 2026. They are Algeria, Côte d'Ivoire, Egypt, Ghana, Kenya, Mauritius, Morocco, Nigeria, Rwanda, Senegal, South Africa, Tanzania and Tunisia. The term is 2027-2030. Ghana, Botswana and Morocco won Africa's three Radio Regulations Board seats.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Six-country digital-services accord (Nigeria-led)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria expects six-country African digital trade accord this month, minister says](https://www.cnbcafrica.com/2026/nigeria-expects-six-country-african-digital-trade-accord-this-month-minister-says)** — CNBC Africa (Reuters), 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
-
-Nigeria's trade minister, Jumoke Oduwole, told Reuters on 16 November 2026 that Nigeria expects to sign a digital-services accord this month. The other parties are Ghana, Rwanda, Kenya, South Africa and Egypt. It would ease expansion by digital-service firms across those markets. She gave no terms.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2507,20 +1848,6 @@ Nine Bank of South Sudan officials completed four days of training at the Bank o
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Central bank memorandum with the Central Bank of Egypt</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[محافظ بنك السودان المركزي توقع مذكرة تفاهم مع محافظ البنك المركزي المصري](https://cbos.gov.sd/ar/news/%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%AA%D9%88%D9%82%D8%B9-%D9%85%D8%B0%D9%83%D8%B1%D8%A9-%D8%AA%D9%81%D8%A7%D9%87%D9%85-%D9%85%D8%B9-%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D8%A7%D9%84%D8%A8%D9%86%D9%83-%D8%A7%D9%84%D9%85%D8%B1%D9%83%D8%B2%D9%8A-%D8%A7%D9%84%D9%85%D8%B5%D8%B1%D9%8A)** — Central Bank of Sudan, 26 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
-
-The central banks of Sudan and Egypt signed a memorandum of understanding in Cairo on 26 November 2026. It covers settlement of trade payments, exchange of supervisory data and cooperation on payment systems.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Trans-Saharan Fibre Backbone liaison committee membership</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2548,35 +1875,6 @@ The central banks of Sudan and Morocco signed a memorandum of understanding in R
 </div>
 
 ## Tanzania
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Ratification of the AU Convention on Cyber Security and Personal Data Protection</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bunge laridhia azimio la Tanzania kujiunga na Mkataba wa Usalama Angamtandao (Mkataba wa Malabo)](https://www.mawasiliano.go.tz/news/bunge-laridhia-azimio-la-tanzania-kujiunga-na-mkataba-wa-usalama-angamtandao-mkataba-wa-malabo)** — Wizara ya Mawasiliano na Teknolojia ya Habari, 5 November 2026
-
-Parliament approved a resolution for Tanzania to join the African Union convention on cyber security and personal data protection. The ICT minister, Angellah Kairuki, tabled it. The infrastructure committee backed it. The ministry published the report on 5 November 2026 and gives no sitting date.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ITU Council seat</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Votes for governance and regulatory bodies close elections for key positions to advance global digital telecommunications](https://www.itu.int/en/mediacentre/Pages/PR-2026-11-16-RRB-Council-Election.aspx)** — International Telecommunication Union, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-The ITU Plenipotentiary Conference in Doha elected 13 African countries to the ITU Council on 16 November 2026. They are Algeria, Côte d'Ivoire, Egypt, Ghana, Kenya, Mauritius, Morocco, Nigeria, Rwanda, Senegal, South Africa, Tanzania and Tunisia. The term is 2027-2030. Ghana, Botswana and Morocco won Africa's three Radio Regulations Board seats.
-
-</div>
-
-</div>
-
 
 <div class="monthly-story" markdown="1">
 
@@ -2613,20 +1911,6 @@ India and Tanzania launched a United Nations Group of Friends for Digital Public
 </div>
 
 ## Tunisia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Telecommunications, radiocommunications and broadcasting memoranda with Libya</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[هيئة الاتصالات تشارك في الاجتماعات التحضيرية للجنة العليا الليبية التونسية المشتركة](https://lana.gov.ly/post.php?id=370104&lang=ar)** — وكالة الأنباء الليبية, 15 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
-
-Libya's communications authority joined senior officials' talks in Tunis before the 23rd Libyan-Tunisian Joint Higher Committee. The two sides agreed three draft memoranda of understanding. They cover telecommunications, radiocommunications and broadcasting, for signature at the committee.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2674,64 +1958,6 @@ An essay published in Tunisia examines how courts can prove cybercrimes. It argu
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">EAC Protocol on ICT Networks</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Uganda MPs push EALA to pressure EAC states on ICT protocol ratification](https://horneconomicreview.com/2026/11/02/uganda-mps-push-eala-to-pressure-eac-states-on-ict-protocol-ratification/)** — Horn Economic Review, 2 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
-
-Uganda's parliamentary Committee on Foreign Affairs said only Uganda and Rwanda have both signed and ratified the EAC Protocol on ICT Networks, Horn Economic Review reported on 2 November 2026. The protocol was adopted in 2013. The committee asked Uganda's members of the East African Legislative Assembly to press the other partner states to ratify it. It covers infrastructure sharing, cross-border connectivity, cybersecurity and common ICT policy.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">EAC Cross-Border Payment System Masterplan, Ugandan participation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Regional payments rail carries fewer, larger Ugandan transfers](https://www.ceo.co.ug/regional-payments-rail-carries-fewer-larger-ugandan-transfers/)** — CEO East Africa, 4 November 2026
-
-In the year to June 2026, payments to and from Uganda on the East African Payment System fell 12.5% to 21,648. Their value in shillings rose 60.5%. The system links the central-bank settlement platforms of Uganda, Kenya, Tanzania and Rwanda, and customers cannot use it directly from a mobile wallet.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ITU Council seat</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Uganda - PP-26: Policy statement](https://pp.itu.int/2026/en/itu_policy_statements/uganda/)** — International Telecommunication Union (statement by Uganda), 11 November 2026
-
-Uganda's ICT minister told the ITU Plenipotentiary Conference in Doha on 11 November 2026 that network coverage reached 96% of the population (GSMA, 2025). The minister cited digital-skills training for over 100,000 young people in three years and over 10,000 free smartphones in a trial. Uganda stood for re-election to the ITU Council for 2027–2030.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[UGANDA HIGHLIGHTS DIGITAL TRANSFORMATION AGENDA AT ITU CONFERENCE](https://www.ucc.co.ug/uganda-highlights-digital-transformation-agenda-at-itu-conference/)** — Uganda Communications Commission, 11 November 2026
-
-The Uganda Communications Commission reported that ICT minister Justine Kasule Lumumba delivered Uganda's policy statement at the ITU Plenipotentiary Conference in Doha on 11 November 2026. The minister cited 96% population network coverage (GSMA, 2025) and digital-skills training for over 100,000 young people in three years. The minister also cited the UCC's e-Booster Programme for homegrown ICT solutions.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Votes for governance and regulatory bodies close elections for key positions to advance global digital telecommunications](https://www.itu.int/en/mediacentre/Pages/PR-2026-11-16-RRB-Council-Election.aspx)** — International Telecommunication Union, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-The ITU Plenipotentiary Conference in Doha elected 13 African countries to the ITU Council on 16 November 2026. They are Algeria, Côte d'Ivoire, Egypt, Ghana, Kenya, Mauritius, Morocco, Nigeria, Rwanda, Senegal, South Africa, Tanzania and Tunisia. The term is 2027-2030. Ghana, Botswana and Morocco won Africa's three Radio Regulations Board seats.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">EAC data protection and cross-border data flows bill</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2759,20 +1985,6 @@ COMESA is developing a regional platform to coordinate shared investment in road
 </div>
 
 ## Zambia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">COMESA Regional Digital Inclusion Strategy and Action Plan</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Zambia: First Regional Validation Workshop on Digital Inclusion](https://www.africa-newsroom.com/press/zambia-first-regional-validation-workshop-on-digital-inclusion?lang=en)** — Africa Newsroom (Ministry of Technology and Science, Zambia), 4 November 2026
-
-Zambia, COMESA and the World Bank held the first regional validation workshop of the IDEA programme in Chongwe on 3-5 November 2026. Member states reviewed a draft regional digital inclusion strategy and action plan; validation is not reported. Zambia put its fibre backbone at over 42,000 km, against about 15,000 km in 2021.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 

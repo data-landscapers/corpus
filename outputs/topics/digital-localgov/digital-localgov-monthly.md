@@ -1,26 +1,16 @@
 ---
-title: Digitalisation of sub-national government — News, November – December 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Digitalisation of sub-national government — News, December 2026 – January 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 subject: digital.localgov
-places: AGO; BEN; BFA; BDI; CMR; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; MDG; MWI; MLI; MRT; MAR; MOZ; NAM; NGA; SOM; ZAF; SDN; TZA; UGA
-record: bd04c9901e71
+places: BDI; COM; CIV; COD; EGY; SWZ; ETH; GHA; GIN; KEN; LBR; MDG; MLI; MRT; MAR; MOZ; NAM; NGA; SEN; SOM; ZAF; SDN; TZA
+record: b835a4c8ffe6
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
-<a href="#angola">Angola</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#benin">Benin</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#burkina-faso">Burkina Faso</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burundi">Burundi</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#cameroon">Cameroon</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#comoros">Comoros</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -34,17 +24,15 @@ record: bd04c9901e71
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#gabon">Gabon</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#guinea">Guinea</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#madagascar">Madagascar</a>
+<a href="#liberia">Liberia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#malawi">Malawi</a>
+<a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mali">Mali</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -58,6 +46,8 @@ record: bd04c9901e71
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#senegal">Senegal</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#somalia">Somalia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
@@ -65,57 +55,7 @@ record: bd04c9901e71
 <a href="#sudan">Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tanzania">Tanzania</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#uganda">Uganda</a>
 </nav>
-
-## Angola
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Benguela prepaid smart water meters</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PR aprova investimento de 88,5 milhões USD para modernizar gestão da água em Benguela com recurso a linha de crédito da Gemcorp](https://www.novojornal.co.ao/politica/detalhe/pr-aprova-investimento-de-885-milhoes-usd-para-modernizar-gestao-da-agua-em-benguela-com-recurso-a-linha-de-credito-da-gemcorp-76310.html)** — Novo Jornal, 26 November 2026
-
-Novo Jornal reported on 26 November 2026 that Angola's President approved a direct award of USD 88.4 million for the Benguela provincial water utility, using the Gemcorp credit line. Works account for USD 85.9 million and supervision for USD 2.5 million. About USD 23 million is for smart prepaid meters.
-
-</div>
-
-</div>
-
-## Benin
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Integrated communal software package (PIAC)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Numérique dans les mairies : l’Ancb mise sur la mutualisation](https://www.lanation.bj/decentralisation/numerique-dans-les-mairies-lancb-mise-sur-la-mutualisation)** — La Nation, 9 November 2026
-
-Benin's association of communes, ANCB, counted 35 software applications from 27 providers across 13 functional areas in municipal administrations. Its digital commission reported this at a session in Dassa-Zoumè on 5 and 6 November 2026, citing interconnection failures, duplication and maintenance costs. It weighed the integrated communal software package PIAC as the remedy.
-
-</div>
-
-</div>
-
-## Burkina Faso
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Maisons du citoyen (Zama Tchè)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Transformation numérique : les postes africaines se réinventent en relais des services publics](https://www.agenceecofin.com/actualites-numerique/2911-143883-transformation-numerique-les-postes-africaines-se-reinventent-en-relais-des-services-publics)** — Agence Ecofin, 29 November 2026
-
-Burkina Faso's minister for digital transition, Aminata Zerbo/Sabané, announced on 25 November 2026 a first phase of 50 Zama Tche citizen houses in 50 communes. She spoke at the 2027 budget hearing before the finance committee of the National Assembly. The houses are meant to turn post offices into access points for digital public and financial services. Agence Ecofin cites the GSM Association: 416 million people used mobile internet in Africa in 2024, 28% of the population.
-
-</div>
-
-</div>
 
 ## Burundi
 
@@ -131,38 +71,6 @@ Burundi's SETIC gave four provinces and 34 communes official websites and profes
 
 </div>
 
-
-</div>
-
-## Cameroon
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Douala urban-planning acts platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cameroun – Innovation technologique : la Communauté urbaine de Douala lance une plateforme numérique pour les actes d'urbanisme](https://direct-info.net/cameroun-innovation-technologique-la-communaute-urbaine-de-douala-lance-une-plateforme-numerique-pour-les-actes-durbanisme/)** — Direct Info, 18 November 2026
-
-Douala's urban community launched an online platform for urban-planning applications on 17 November 2026. Applicants can file and track dossiers online. Those found eligible must still deposit paper copies for verification of signatures. The system is in a transitional phase.
-
-</div>
-
-</div>
-
-## Chad
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">NEXUS HDP decision-support platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ouaddaï : la plateforme NEXUS HDP pour renforcer la coordination des interventions - Tchadinfos](https://tchadinfos.com/2026/11/19/ouaddai-la-plateforme-nexus-hdp-pour-renforcer-la-coordination-des-interventions/)** — Tchadinfos, 19 November 2026
-
-Chad's Ouaddai provincial council opened a workshop in Abeche on 17 November 2026 on NEXUS HDP, a digital decision-support platform built with UNDP technical support. It maps local needs, tracks projects and locates humanitarian, development and peace interventions. It will be used to monitor the provincial development plan.
-
-</div>
 
 </div>
 
@@ -215,42 +123,6 @@ Côte d'Ivoire's Treasury opened a three-day workshop at Grand-Bassam on 16 Dece
 </div>
 
 ## DR Congo
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Maniema digitalised property and taxpayer census, Kindu</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Lancement du recensement fiscal digitalisé des propriétés immobilières à Kindu](https://www.radiookapi.net/2026/11/09/actualite/societe/lancement-du-recensement-fiscal-digitalise-des-proprietes-immobilieres)** — Radio Okapi, 9 November 2026
-
-Maniema province in the DRC began a digitalised census of plots in Kindu on 9 November 2026, Radio Okapi reported. The firm THE WIN is building a provincial taxpayer file for land, rental-income and vehicle taxes. Payments are due to start in January 2027.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Kinshasa biometric identification of professional motorcyclists</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kinshasa : les « Wewa » entrent dans le fichier biométrique, clients y compris](https://rdc-monde.com/kinshasa-les-wewa-entrent-dans-le-fichier-biometrique-clients-y-compris/)** — Magazine RD CONGO-MONDE, 17 November 2026
-
-The city of Kinshasa began biometric identification of all professional motorcyclists on 16 November 2026. Taxi-moto riders, couriers and company riders must hold a biometric card and an identification vest. When a moratorium ends, on a date not yet set, police are to sanction unregistered riders and their passengers, and registered riders gain access to accident insurance.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Courtoisie routière à Kinshasa : Bumba apaise les « wewa » avec une trêve jusqu’en janvier 2027, Kantu chargé de traquer les tracasseries](https://rdc-monde.com/courtoisie-routiere-a-kinshasa-bumba-apaise-les-wewa-avec-une-treve-jusquen-janvier-2027-kantu-charge-de-traquer-les-tracasseries/)** — Magazine RD CONGO-MONDE, 19 November 2026
-
-On 18 November 2026 Kinshasa governor Daniel Bumba granted motorcycle-taxi riders a road-tolerance period until January 2027 while keeping their digital identification in place. Riders had raised its modalities, costs and abuses at checks. A joint commission under police commissioner Israël Kantu will examine complaints of road harassment.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -366,28 +238,6 @@ Mbabane's municipal council set out a Vision 2035 smart city agenda, with digita
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">MESOB one-stop service centres</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mekelle City Set to Join Ethiopia’s MESOB One-Stop Service Network as Preparations Advance](https://www.fanamc.com/english/mekelle-city-set-to-join-ethiopias-mesob-one-stop-service-network-as-preparations-advance/)** — Fana Media Corporation, 2 November 2026
-
-Ethiopia's MESOB chief executive said preparations have begun to open a one-stop service centre in Mekelle. There are 114 such centres nationally, which have served more than 2.7 million citizens. A head for the Mekelle centre has been appointed from 27 October 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Alto índice de satisfacción ciudadana centros de servicios en Etiopía](https://www.prensa-latina.cu/2026/12/07/alto-indice-de-satisfaccion-ciudadana-centros-de-servicios-en-etiopia/)** — Prensa Latina, 7 December 2026
-
-Ethiopia's civil service commissioner reported 129 Mesob one-stop service centres in operation. He put citizen satisfaction with them at 95%, against 40-50% for conventional channels. About 3,596 public services have been identified for integration into the system.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Telebirr payment for Harari municipal and land services</p>
 
 <div class="bulletin-item" markdown="1">
@@ -400,31 +250,15 @@ Ethio telecom signed a partnership with the Harari Urban Development and Constru
 
 </div>
 
-## Gabon
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Libreville municipal revenue platform (e-Taxe municipale)</p>
+<p class="monthly-story__name">MESOB one-stop service centres</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[E-Tax : la Mairie de Libreville dresse un premier bilan de la collecte numérique des taxes de marché](https://medias241.ga/e-tax-la-mairie-de-libreville-dresse-un-premier-bilan-de-la-collecte-numerique-des-taxes-de-marche/)** — Medias241, 1 November 2026
+**[Alto índice de satisfacción ciudadana centros de servicios en Etiopía](https://www.prensa-latina.cu/2026/12/07/alto-indice-de-satisfaccion-ciudadana-centros-de-servicios-en-etiopia/)** — Prensa Latina, 7 December 2026
 
-Libreville's town hall reviewed its E-Tax market tax platform on 30 October 2026, more than three months after launch on 12 June 2026. Mayor Eugène M'ba chaired the session. Nearly 2,000 traders are enrolled, 15 markets are covered and over 4,000 transactions are recorded. Gabonreview reports about 200 million FCFA collected through Airtel Money and 10 million through Moov.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Libreville digital census and enrolment of market traders</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gabon/Recensement numérique : la mairie de Libreville part à la rencontre des commerçants](https://agpgabon.ga/gabon-recensement-numerique-la-mairie-de-libreville-part-a-la-rencontre-des-commercants/)** — AGP - Agence Gabonaise de Presse, 25 November 2026
-
-The mayor of Libreville launched a pilot digital enrolment of traders at the Mont-Bouet, Nkembo and Nzeng-Ayong markets on 24 November 2026. The city's information systems directorate built and runs the application.
+Ethiopia's civil service commissioner reported 129 Mesob one-stop service centres in operation. He put citizen satisfaction with them at 95%, against 40-50% for conventional channels. About 3,596 public services have been identified for integration into the system.
 
 </div>
 
@@ -466,34 +300,6 @@ Guinea plans to pilot a new local revenue system in 100 communes from 2027, with
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Vihiga County Land Information System</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[From paper files to fingertips Vihiga unleashes digital revolution](https://www.kenyanews.go.ke/from-paper-files-to-fingertips-vihiga-unleashes-digital-revolution/)** — Kenya News Agency, 6 November 2026
-
-Vihiga County held its first ICT Day and Digital Innovation Expo, reported on 6 November 2026. Governor Wilber Ottichilo said procurement, job applications and payments are now fully online and that the health workforce is integrated into digital systems. He said the county Land Information System is 70 percent complete.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Konza-Makueni emergency response memorandum</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Konza Technopolis to Deploy Smart Technologies for Emergency Management](https://techafricanews.com/2026/11/23/konza-technopolis-to-deploy-smart-technologies-for-emergency-management/)** — Tech Africa News, 23 November 2026
-
-Kenya's Technopolis Development Authority and Makueni County signed a memorandum of understanding on emergency response at Konza Technopolis, reported on 23 November 2026. It provides for firefighting and ambulance services, training for emergency staff and community safety awareness. The agreement also covers IoT sensors, real-time monitoring and data analytics for early warning and coordination.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Nairobi electronic construction permitting system</p>
 
 <div class="bulletin-item" markdown="1">
@@ -520,6 +326,36 @@ Kenya's counties paid Sh1.13 billion through manual payrolls from July to Septem
 
 </div>
 
+## Liberia
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Monrovia City Corporation revenue digitisation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[“Clean Up or Face Demolition” —MCC Warns Property Owners, Businesses](https://www.liberianobserver.com/news/clean-up-or-face-demolition/article_e69f8c52-c013-436b-b7c0-495acd15ab22.html)** — Liberian Observer, 30 December 2026
+
+Monrovia City Corporation said it plans to digitise municipal revenue collection. The mayor directed that waste site fees be paid only to designated mobile money numbers and official bank accounts.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Prepaid smart water meters for Greater Monrovia (Liberia Water and Sewer Corporation)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liberia, Kuwait Fund Advance US$19.5 Million for Greater Monrovia Water Supply](https://frontpageafricaonline.com/liberia-kuwait-fund-advance-us19-5-million-for-greater-monrovia-water-supply/)** — FrontPage Africa, 30 December 2026
+
+Liberia and the Kuwait Fund initialled a draft loan of about US$19.5 million for Monrovia's water supply, including about 10,000 prepaid smart meters. Approval and signature are still to come.
+
+</div>
+
+</div>
+
 ## Madagascar
 
 <div class="monthly-story" markdown="1">
@@ -536,40 +372,7 @@ Madagascar's 120 districts received Starlink kits, handed to the Interior and De
 
 </div>
 
-## Malawi
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic payment system at Nsungwi Market, Lilongwe</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Lilongwe turns to Japan for roads, digital services boost](https://www.nyasatimes.com/lilongwe-turns-to-japan-for-roads-digital-services-boost/)** — Nyasa Times, 30 November 2026
-
-Lilongwe City Council submitted proposals to the Japanese government, reported on 30 November 2026. They cover cyber security and digital resilience, citizen engagement and an electronic payment system at Nsungwi Market. They also cover road congestion on the city's bypasses. Japan's ambassador, Naito Yasushi, signalled willingness to support the city.
-
-</div>
-
-</div>
-
 ## Mali
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Civil-registration digitisation set-ups in Bamako Communes IV and V</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[DIGITALISATION DE L’ETAT CIVIL : La commune IV en tête du peloton avec 60 à 200 actes de naissance par jour](https://gouvernement.ml/digitalisation-de-letat-civil-la-commune-iv-en-tete-du-peloton-avec-60-a-200-actes-de-naissance-par-jour/)** — Information Gouvernementale du Mali, 25 November 2026
-
-Bamako's Commune IV received UNDP-backed equipment for digitising civil registration on 24 November 2026. The territorial administration ministry expects daily output of birth certificates to rise from about 60 to about 200. The same equipment, with solar power, was also installed in Commune V.
-
-</div>
-
-</div>
-
-
-
 
 <div class="monthly-story" markdown="1">
 
@@ -616,34 +419,6 @@ Mauritania's digital transformation ministry has opened a digital centre in Kiff
 </div>
 
 ## Morocco
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Fès-Meknès regional digital sovereignty projects</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Fez-Meknes summit sets out roadmap for regional digital sovereignty](https://en.le360.ma/economy/fez-meknes-summit-sets-out-roadmap-for-regional-digital-sovereignty_3B2LMR5YIBDU5JURKZ5P4USFFI/)** — Le360, 14 November 2026
-
-A Fez-Meknes summit proposed a regional micro data centre, a digital health lab, a regional security operations centre and an AI lab. Partnership agreements were signed.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">GIR-CT local-authority revenue management system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[الرقمنة تجمد مداخيل الجماعات](https://assabah.ma/965422.html)** — Assabah, 26 November 2026
-
-Faults in the Treasury-General's integrated expenditure and revenue management system held up revenue collection in Moroccan communes, Assabah reported on 26 November 2026. Commune staff blamed the faults on delays in developing the system's software.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -776,76 +551,6 @@ Swakopmund launched a municipal camera network with number plate reading at the 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">SPRIRET state digital reform programme in Osun</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Osun State Enters Partnership with UK on Digital Transformation Drive](https://www.osunstate.gov.ng/2026/11/osun-state-enters-partnership-with-uk-on-digital-transformation-drive/)** — osunstate.gov.ng, 10 November 2026
-
-The Osun State governor's office announced on 10 November 2026 an agreement on SPRIRET, a project of the UK-funded Digital Access Programme. It covers digital-economy policy, connectivity, digital public infrastructure and civic technology, and will be implemented by the Initiative for Digital Inclusion. No amount was stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Yobe State ban on cash revenue payments</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Yobe govt bans payments of revenue in cash, manual issuance of receipts](https://dailypost.ng/2026/11/12/yobe-govt-bans-payments-of-revenue-in-cash-manual-issuance-of-receipts/)** — Daily Post Nigeria, 12 November 2026
-
-The Yobe State Internal Revenue Service has banned cash payment of any tax, levy or fee, Daily Post reported on 12 November 2026. Payments must go through approved electronic channels into the state's revenue account. Only electronic receipts now count as proof of payment.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Anambra NORA AI assistant and Digital Anambra Handbook</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Anambra Unveils Digital Handbook, AI Assistant for Residents](https://von.gov.ng/anambra-unveils-digital-handbook-ai-assistant-for-residents/)** — Voice of Nigeria, 13 November 2026
-
-The Anambra State ICT Agency in Nigeria launched a Digital Anambra Handbook 2026 and an AI assistant called NORA in Awka. The handbook links residents to 35 platforms, 29 ministry and agency websites and 14 service areas. NORA was built in-house at no cost to the state.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Local Government Websites Pilot</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ICPC Recovers ₦5.3bn, Targets 774 Councils With Digital Transparency Drive](https://von.gov.ng/icpc-recovers-%E2%82%A65-3bn-targets-774-councils-with-digital-transparency-drive/)** — Voice of Nigeria, 13 November 2026
-
-Nigeria's anti-corruption commission ICPC and the IT agency NITDA launched a pilot in Nasarawa State. It requires councils to publish budgets, allocations, revenue, spending, audits, debts and procurement online. NITDA is to register domains and host sites for all 774 local government areas. ICPC said it had recovered over N5.3 billion from council accounts in seven states and the capital territory.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Kogi State ONE-GOV ERP platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ododo Launches ONE-GOV ERP, Sets New Standard for Digital Governance in Kogi Governor Directs MDAs to Adopt Platform, Distributes Thousands of Laptops, iPads to Officials — Kogi State Government](https://kogistate.gov.ng/ododo-launches-one-gov-erp-sets-new-standard-for-digital-governance-in-kogi-governor-directs-mdas-to-adopt-platform-distributes-thousands-of-laptops-ipads-to-officials/)** — Kogi State Government, 18 November 2026
-
-Kogi State Governor Ahmed Usman Ododo launched the ONE-GOV ERP platform in Lokoja on 17 November 2026. He directed all state ministries, departments and agencies to record their transactions and projects on it. It covers finance, staff, project monitoring and performance evaluation. Laptops and iPads were issued to officials.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Lagos State Security Trust Fund surveillance drones</p>
 
 <div class="bulletin-item" markdown="1">
@@ -937,6 +642,22 @@ Osun State's governor has ordered electronic registration of all commercial tran
 **[Gombe judiciary introduces E-affidavit platform to end queues, curb fraud](https://www.vanguardngr.com/2026/12/gombe-judiciary-introduces-e-affidavit-platform-to-end-queues-curb-fraud/)** — Vanguard, 25 December 2026
 
 The Gombe State Judiciary in Nigeria introduced an electronic affidavit platform in December 2026. Accredited law firms and business centres start applications, Commissioners for Oaths approve them remotely, and QR codes allow verification.
+
+</div>
+
+</div>
+
+## Senegal
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Local development agency strategic plan 2027-2031 (ADL)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[ADL : Abdoulaye Pouye prend les rênes](https://lesoleil.sn/actualites/adl-abdoulaye-pouye-prend-les-renes/)** — Le Soleil, 30 December 2026
+
+Abdoulaye Pouye has taken over as head of Senegal's Local Development Agency. He said its 2027 to 2031 strategic plan includes support for territorial information and digital inclusion.
 
 </div>
 
@@ -1170,22 +891,5 @@ Khartoum's Bahri locality has launched a networked system for internal correspon
 Tanzania's local government ministry said in December 2026 that it uses artificial intelligence to check vehicle registration numbers in its TAUSI council system. The aim is to charge parking fees that match the vehicle category.
 
 </div>
-
-</div>
-
-## Uganda
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">District local government website template</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[NITA-U revamps district websites to bring services closer to citizens](https://www.monitor.co.ug/uganda/news/national/nita-u-revamps-district-websites-to-bring-services-closer-to-citizens-5684672)** — Daily Monitor, 26 November 2026
-
-NITA-U began training IT officers from 145 districts on a new district website template. District officers cited unfunded IT units and districts not yet connected to the national backbone.
-
-</div>
-
 
 </div>

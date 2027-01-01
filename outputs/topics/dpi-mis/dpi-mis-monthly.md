@@ -1,13 +1,13 @@
 ---
-title: Sectoral management information systems — News, November – December 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Sectoral management information systems — News, December 2026 – January 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 subject: dpi.mis
-places: DZA; BEN; BWA; BFA; BDI; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: bfe27ea02373
+places: DZA; BEN; BWA; BFA; BDI; CMR; CPV; COG; CIV; DJI; COD; EGY; ETH; GAB; GMB; GHA; GIN; KEN; LSO; LBR; LBY; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: d265f922781c
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#algeria">Algeria</a>
@@ -24,10 +24,6 @@ record: bfe27ea02373
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cape-verde">Cape Verde</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#chad">Chad</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#comoros">Comoros</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#congo">Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
@@ -37,12 +33,6 @@ record: bfe27ea02373
 <a href="#dr-congo">DR Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#egypt">Egypt</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#equatorial-guinea">Equatorial Guinea</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#eritrea">Eritrea</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#eswatini">Eswatini</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -61,8 +51,6 @@ record: bfe27ea02373
 <a href="#liberia">Liberia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#libya">Libya</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#malawi">Malawi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -112,36 +100,6 @@ record: bfe27ea02373
 </nav>
 
 ## Algeria
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Customs operations centre for real-time monitoring</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[المديرية العامة للجمارك تتدعم بمركز عمليات مخصص للمتابعة الآنية للأنشطة الجمركية](https://news.radioalgerie.dz/ar/node/99005)** — Radio Algérienne, 14 November 2026
-
-Algeria's customs directorate opened an operations centre in Algiers on 14 November 2026 to monitor customs activity in real time. It collects data round the clock from regional operations centres and issues intelligence bulletins to senior officials. An application for tracking customs operational teams was also presented.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National agricultural information system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Aides agricoles : les satellites vérifient désormais ce que déclarent les agriculteurs d'El Oued](https://maghrebemergent.news/fr/aides-agricoles-les-satellites-verifient-desormais-ce-que-declarent-les-agriculteurs-del-oued/)** — Maghreb Emergent, 21 November 2026
-
-Maghreb Emergent reported in November 2026 that Algeria's NAIS farm monitoring platform had entered operational use, notably in El Oued. It combines satellite imagery, drones and field surveys to identify crops and estimate production. The data is also meant to strengthen checks on public farm support.
-
-</div>
-
-</div>
-
-
 
 <div class="monthly-story" markdown="1">
 
@@ -253,37 +211,6 @@ Algeria's social insurance fund for salaried workers, CNAS, began training staff
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">E-justice information system and court interconnection project</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Justice au Bénin : les États-Unis mobilisent 2,3 millions de dollars pour moderniser les tribunaux](https://lanouvelletribune.info/2026/11/justice-au-benin-les-etats-unis-mobilisent-23-millions-de-dollars-pour-moderniser-les-tribunaux/)** — La Nouvelle Tribune, 8 November 2026
-
-Benin's justice ministry received equipment worth $2.3 million funded by the United States in Cotonou on 6 November 2026. The equipment is meant to modernise courts in the north of the country. Minister Yvon Détchénou said the criminal record certificate has been available online in three clicks since 1 November and that all jurisdictions are connected to the internet.
-
-</div>
-
-</div>
-
-
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SIGIBé integrated tax management system and e-services portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[One platform for all? What Benin's e-tax rollout to small businesses can tell us about inclusive digital public infrastructure | ICTD](https://ictd.ac/general/benins-e-tax-rollout-small-businesses-digital-public-infrastructure/)** — International Centre for Tax and Development (ICTD), 19 November 2026
-
-Researchers at the International Centre for Tax and Development reported on 19 November 2026 on an October visit to small-business tax centres in Cotonou. Registration on the SIGIBé platform now requires the national identification number, and confirmation codes go by email. Many small taxpayers lack an email address, so help desks file for them.
-
-</div>
-
-</div>
-
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Wendiya Faaba apprenticeship tracking platform</p>
 
 <div class="bulletin-item" markdown="1">
@@ -333,29 +260,6 @@ Benin's human resources managers met on 21 December 2026 to prepare the switch t
 </div>
 
 ## Botswana
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Lekgetho Live</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Public Notice: Value Added Tax Reverse Charged Supplies Reporting](https://www.burs.org.bw/images/Value%20Added%20Tax%20Reverse%20Charged%20Supplies.jpg)** — Botswana Unified Revenue Service, 3 November 2026
-
-On 3 November 2026 the Botswana Unified Revenue Service said an extended VAT 002 return is available. The new return covers reverse-charged supplies. Taxpayers who filed for the period ending October 2026 have until 28 November to amend their returns.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Botswana Tax Agency Issues Public Notice on VAT System Improvements for Remote Services, Reverse-Charging](https://news.bloombergtax.com/daily-tax-report-international/botswana-tax-agency-issues-public-notice-on-vat-system-improvements-for-remote-services-reverse-charging)** — Bloomberg Tax, 6 November 2026
-
-Bloomberg Tax reports a public notice from the Botswana Unified Revenue Service dated 3 November 2026. It covers changes to the Lekgetho Live VAT system, in effect from 1 November. Taxpayers can now file and pay VAT on remote services and on reverse-charged supplies. Those who filed for October 2026 have until 28 November to amend.
-
-</div>
-
-</div>
-
 
 <div class="monthly-story" markdown="1">
 
@@ -463,38 +367,6 @@ Cabo Verde has started adding youth and adult education to its school management
 
 </div>
 
-## Chad
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Technical committee for monitoring digital health development</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Santé Numérique au Tchad : Un comité technique mobilisé pour accélérer la transformation du système sanitaire - MEDD TV INFO](https://meddtvinfo.com/sante-numerique-au-tchad-un-comite-technique-mobilise-pour-accelerer-la-transformation-du-systeme-sanitaire/)** — MEDD TV INFO, 9 November 2026
-
-Chad's technical committee on digital health met in N'Djamena on 9 November 2026, MEDD TV INFO reported. A recent ministerial order widened its members and missions, including patient records and telemedicine. It works under the 2025-2030 digital health plan and is to meet every two months.
-
-</div>
-
-</div>
-
-## Comoros
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SYDONIA electronic manifest</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[DOUANES – SYNACO : vers un partenariat renforcé au service du commerce comorien](http://douane.gov.km/douane-comorienne/actualites/article.php?slug=douanes-synaco-vers-un-partenariat-renforce-au-service-du-commerce-comorien)** — Direction Générale des Douanes, Union des Comores, 13 November 2026
-
-On 13 November 2026 the Comoros customs director general, Djaanfar Salim Allaoui, received the newly elected board of the national traders' union SYNACO. He set out five commitments. They are wider use of the SYDONIA electronic manifest, home clearance for approved operators, risk-based targeting of controls, stronger post-clearance audit and a permanent consultation framework. Customs and SYNACO are to meet on the first Thursday of each month.
-
-</div>
-
-</div>
-
 ## Congo
 
 <div class="monthly-story" markdown="1">
@@ -568,21 +440,6 @@ Côte d'Ivoire finished training asset managers on the asset-tracking module of 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Gender-based violence information management system (GBVIMS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Le chef de l’Etat préside les travaux de la 15e séance du Conseil des ministres](https://www.adi.dj/public/article/139144)** — Agence Djiboutienne d’Information (ADI), 25 November 2026
-
-Djibouti's Council of Ministers heard that gender-based violence cases recorded by GBVIMS rose 25% to 971 in 2025. It reviewed the 2027 budget at FDJ 188 billion, and a minister reported on the ITU Plenipotentiary Conference.
-
-</div>
-
-</div>
-
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Computerised patient record at the university hospital (CHU)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -596,48 +453,6 @@ Djibouti's Council of Ministers took up 2027 budgets for public bodies at its la
 </div>
 
 ## DR Congo
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Justice sector information systems</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[RDC: l’UE et le PNUD accompagnent la digitalisation de la justice pour renforcer la transparence et améliorer les services aux justiciables](https://actualite.cd/2026/11/05/rdc-lue-et-le-pnud-accompagnent-la-digitalisation-de-la-justice-pour-renforcer-la)** — ACTUALITE.CD, 5 November 2026
-
-DR Congo's Ministry of Justice launched digital collection of court fees on 5 November 2026, with the courts, prosecutors' offices and prisons to be interconnected. UNDP provides technical support and the EU funds it. The first digital nationality certificate was issued at the launch, and a second phase is planned for early 2027.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Etoile Bleue emergency medical response system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[RDC : un système connecté pour mieux organiser les interventions médicales](https://www.wearetech.africa/fr/fils/actualites/tech/rdc-un-systeme-connecte-pour-mieux-organiser-les-interventions-medicales)** — wearetech.africa, 9 November 2026
-
-The DR Congo Ministry of Health announced on 8 November 2026 that the Etoile Bleue emergency medical response system will be inaugurated by the President, after a postponement in June 2026. It starts in Kinshasa and Matadi with a free 199 number, a mobile app, a regulation centre, 130 ambulances and 300 medical motorbikes. No launch date was given.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Social security fund health-centre management software</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Santé : la CNSS engage 1,5 million $ pour digitaliser la gestion de ses centres](https://bankable.africa/en/actualites/2111-4050-sante-la-cnss-engage-1-5-million-pour-digitaliser-la-gestion-de-ses-centres)** — Bankable, 21 November 2026
-
-The Democratic Republic of the Congo's social security fund, the CNSS, provisionally selected Nazounki Global Medical Network. The contract is worth USD 1.499 million to supply management software for its health centres. The public procurement regulator published the minutes on 20 November 2026.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -707,53 +522,6 @@ DR Congo's finance ministry has agreed a public-private partnership with PAYMETR
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Takaful and Karama unified social registry</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[التضامن: ربط بيانات 13 مليون أسرة بـ27 قاعدة حكومية لتعزيز دقة استهداف مستحقي الدعم](https://almessa.gomhuriaonline.com/764443/)** — جريدة المساء, 6 November 2026
-
-Assabah reported on 6 November 2026 that Egypt's national social registry holds 13 million households, about half the country's total. Raafat Shafik, assistant to the social solidarity minister, said it links to 27 government databases. He spoke at an Arab conference in Tunisia and described its use in the Takaful and Karama cash programme.
-
-</div>
-
-</div>
-
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Universal Health Insurance system enrolment and digital architecture</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[From Digital Records to Home-Grown Medical AI: Cairo ICT Panel Maps the Future of Egyptian Healthcare](https://cairoict.com/news/from-digital-records-to-home-grown-medical-ai)** — Cairo ICT 2026 (Tradefairs International), 10 November 2026
-
-A Cairo ICT 2026 panel on 9 November 2026 discussed medical AI in Egypt. Health Care Authority chairman Ahmed El Sobky cited about 6.2 million electronic health files. Hospital automation in the authority exceeds 85%, the chairman said. Noha Adly of the Applied Innovation Center called for sensitive health data to stay in Egypt.
-
-</div>
-
-
-</div>
-
-
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Educational Republic platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Egypt signs cooperation protocol to establish AI-powered Educational Republic platform](https://techreviewafrica.com/news/8527/egypt-signs-cooperation-protocol-to-establish-ai-powered-educational-republic-platform)** — Tech Review Africa, 26 November 2026
-
-Egypt's Ministry of Communications and Information Technology and the National Press Authority signed a cooperation protocol to build the Educational Republic learning platform, with the publisher Dar Al-Tahrir. The platform will use AI and data analysis to offer lessons, question banks and quizzes. The ministry will supply cloud, AI and data analysis technology and apply cybersecurity and data protection standards. The signing date is not stated.
-
-</div>
-
-</div>
-
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Egyptian Health Council Trainee Information System</p>
 
 <div class="bulletin-item" markdown="1">
@@ -808,83 +576,7 @@ Egypt's labour ministry launched an online Labour Market Information System on 2
 
 </div>
 
-## Equatorial Guinea
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">CONTFIN integrated financial management information system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Equatorial Guinea Economic Update 2026](https://documents1.worldbank.org/curated/en/099110226133018790/pdf/P512960-28d629a6-e6d1-4082-a028-96444ca40529.pdf)** — World Bank, 2 November 2026
-
-The World Bank published its fourth Equatorial Guinea Economic Update, with data as of 20 October 2026. It reports that CONTFIN, the integrated financial management system, is operational on Bioko. CONTFIN covers 10 to 15 percent of total spending. Expansion to the mainland is planned for 2026. A Treasury Single Account is being set up under a decree the Senate approved in November 2023.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National health information system on DHIS2</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[El Ministerio de Sanidad e Infraestructuras Sanitarias refuerza su gestión digital con las plataformas TRANSDOC y DHIS2](https://www.undp.org/es/equatorial-guinea/noticias/el-ministerio-de-sanidad-e-infraestructuras-sanitarias-refuerza-su-gestion-digital-con-las-plataformas-transdoc-y-dhis2)** — UNDP Equatorial Guinea, 16 November 2026
-
-Equatorial Guinea's Ministry of Health and UNDP launched the TRANSDOC document-management system on 16 November 2026. They also handed over a DHIS2 health information platform covering 18 health districts. UNDP asked the government to budget for the platforms' internet costs from 1 January 2027, when the joint health-system programme ends.
-
-</div>
-
-</div>
-
-## Eritrea
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National List of Medicines offline mobile application</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Integrating Skills for Digitalized Future to improve Healthcare Service](https://shabait.com/2026/11/04/integrating-skills-for-digitalized-future-to-improve-healthcare-service/)** — Eritrea Ministry of Information (Shabait), 4 November 2026
-
-Shabait, the Eritrean information ministry's outlet, published an interview on 4 November 2026 with pharmacist Nuru Abdu Ahmed and computer engineer Bilal Adem Shelogay. The two have developed an Android application for healthcare and describe it and their plans. Ahmed works on the national formulary at the Ministry of Health.
-
-</div>
-
-</div>
-
-## Eswatini
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Client Management Information System</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[The rollout of the CMIS Inpatient and Maternity Module continues to gain momentum!](https://www.linkedin.com/posts/hmis-eswatini_cmis-digitalhealth-ehealth-activity-7524018051923750913-Gq_z)** — HMIS Eswatini (Ministry of Health), 5 November 2026
-
-Nhlangano is the first end-user site for the inpatient and maternity module, with go-live set for 9 November 2026. Staff were given iPads. Connectivity was flagged as a concern.
-
-</div>
-
-</div>
-
 ## Ethiopia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Oromia Supreme Court smart court tools</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Oromia Supreme Court partners Ethiopian AI Institute to modernise judicial services](https://techreviewafrica.com/news/8120/oromia-supreme-court-partners-ethiopian-ai-institute-to-modernise-judicial-services)** — Tech Review Africa, 4 November 2026
-
-The Oromia Supreme Court and the Ethiopian Artificial Intelligence Institute reviewed their joint projects on 4 November 2026. The Institute is building Smart Court systems for the court's operations. The two bodies set frameworks to extend the partnership.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -901,20 +593,6 @@ Ethiopia's Ministry of Revenues is expected to launch its digital excise tax sta
 </div>
 
 ## Gabon
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AGRI-TRACK 241 agricultural data platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gabon/Agriculture : AGRI-TRACK 241, une plateforme numérique pour accompagner la filière avicole](https://agpgabon.ga/gabon-agriculture-agri-track-241-une-plateforme-numerique-pour-accompagner-la-filiere-avicole/)** — Agence Gabonaise de Presse, 7 November 2026
-
-Gabon's agriculture and digital-economy ministries signed a cooperation protocol on 3 November 2026 to deploy AGRI-TRACK 241, a platform for agricultural data. AGP reported it on 7 November 2026. Its first module, SYSTEP, will support 150 poultry farms, starting with a cohort of 79. This is ahead of a halt to broiler imports set for 1 January 2027.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -946,49 +624,21 @@ The Gambia's Medicines Control Agency launched the MedSafety App, a national mob
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Taye Sama informal-sector social security system (ISMIS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Informal workers in CRR, LRR rush to join SSHFC Taye Sama](https://thepoint.gm/africa/gambia/headlines/informal-workers-in-crr-lrr-rush-to-join-sshfc-taye-sama)** — The Point, 30 December 2026
+
+The Gambia's social security corporation is piloting Taye Sama, a savings scheme for informal workers with contributions payable through Wave mobile money. It registered members in the Central and Lower River regions.
+
+</div>
+
+</div>
+
 ## Ghana
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Ghana Integrated Financial Management Information System (GIFMIS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Government to relaunch GIFMIS | Ghana News Agency](https://gna.org.gh/2026/11/government-to-relaunch-gifmis/)** — Ghana News Agency, 20 November 2026
-
-Ghana's finance minister is overseeing a relaunch of the Integrated Financial Management Information System (GIFMIS), first launched in 2009. Seth Terkper, the President's economic adviser, urged on 20 November 2026 that auditors join its quality assurance.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Health management information system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Health Minister directs integration of DHIMS and GHIMS to unify health data systems](https://www.myjoyonline.com/health-minister-directs-integration-of-dhims-and-ghims-to-unify-health-data-systems/)** — MyJoyOnline, 24 November 2026
-
-Ghana's Health Minister told Parliament on 24 November 2026 that he had ordered DHIMS and GHIMS merged into one health information system. The state now owns its health-information software and middleware, he said. An earlier dispute with the vendor remains under security investigation.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">E-Justice Plus electronic filing, authentication and service</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[The Supreme Court and the Court of Appeal go paperless on 2 January](https://3news.com/news/supreme-court-paperless-2027)** — 3News, 28 November 2026
-
-Ghana's Chief Justice said at the internal launch of the E-Justice Plus software on 26 November 2026 that filing, authentication and service at the Supreme Court and Court of Appeal will be paperless from 2 January 2027. A pilot began on 22 November. The High Court is to follow.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1031,23 +681,27 @@ In a review of Ghana's school sector in 2026, education policy specialist Lawren
 
 </div>
 
+
 </div>
 
-## Guinea
+
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">ADAMS Guinee road-accident data system</p>
+<p class="monthly-story__name">Real-Time VAT on cross-border digital services (RTVAT)</p>
+
 
 <div class="bulletin-item" markdown="1">
 
-**[Accidents de la circulation : l’AGUISER renforce le dispositif de collecte des données - Refletguinee](https://www.refletguinee.com/accidents-de-la-circulation-laguiser-renforce-le-dispositif-de-collecte-des-donnees/)** — Reflet Guinée, 24 November 2026
+**[More revenue, no new taxes: What Ghana achieved together in 2026](https://www.myjoyonline.com/more-revenue-no-new-taxes-what-ghana-achieved-together-in-2026/)** — MyJoyOnline, 30 December 2026
 
-Guinea's road-safety agency AGUISER trained police, gendarmes, civil-protection and health staff on 24-25 November 2026. The training covered ADAMS Guinée, its digital system for recording road accidents on phones and tablets. The system maps accident black spots and follows victims through health services.
+The Ghana Revenue Authority partly credits its 2026 collections to an AI customs tool and a new tax administration system. It reported GH¢185.5 billion by the end of October, against a GH¢184.4 billion target.
+
+</div>
 
 </div>
 
-</div>
+## Guinea
 
 <div class="monthly-story" markdown="1">
 
@@ -1079,81 +733,6 @@ Guinea's tax directorate reported a 72% rise in cash receipts over 2024-2026. It
 </div>
 
 ## Kenya
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic Community Health Information System (eCHIS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digitizing health campaigns: lessons from Benin, DRC, Kenya, and Nigeria](https://www.clintonhealthaccess.org/report/digitizing-health-campaigns/)** — Clinton Health Access Initiative, 1 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
-
-The Clinton Health Access Initiative reports on digitising health campaigns in Benin, the DRC, Kenya and Nigeria between 2021 and 2025. It says 24 million people were reached, and that in Kano the cost per person fell from US$0.20 to US$0.12. The report closes with five lessons.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Intelligence and Analytics Centre (health)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Africa Health Data Forum Opens in Nairobi with Focus on Strengthening Health Systems Through Data](https://www.health.go.ke/africa-health-data-forum-opens-nairobi-focus-strengthening-health-systems-through-data)** — Ministry of Health (Kenya), 10 November 2026
-
-The Health Cabinet Secretary announced a National Intelligence and Analytics Centre under the Digital Health Agency. He opened the first Africa Health Data Forum in Nairobi. Over 33 million Kenyans have registered with the Social Health Authority through Afya Yangu.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Kenya Education Management Information System</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ghost students? Puzzle of 2 million primary school learners missing from ministry records](https://nation.africa/kenya/news/education/ghost-students-puzzle-of-2-million-primary-school-learners-missing-from-ministry-records-5667184)** — Daily Nation, 12 November 2026
-
-As at 10 November 2026, KEMIS held about 5.06 million primary learners against an expected 7.2 million. A ministry official said some registered schools show no learners, and the ministry is investigating why. Senior schools hold 3.26 million of an expected 3.5 million, and junior schools 3.18 million. The ministry has warned that schools not entering learners in KEMIS risk their capitation funding.
-
-</div>
-
-</div>
-
-
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SHA Oncology Module</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Government streamlines cancer treatment with single SHA approval](https://www.kenyanews.go.ke/government-streamlines-cancer-treatment-with-single-sha-approval/)** — Kenya News Agency, 20 November 2026
-
-Kenya's Health Cabinet Secretary announced on 20 November 2026 that cancer patients no longer need Social Health Authority approval for each treatment cycle. One approval covers a care plan at any contracted hospital. The reform runs through the Digital Health Agency's SHA Oncology Module for 54,465 patients.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Integrated Correctional Management Information System</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya prisons, probation services set for digital overhaul](https://www.kbc.co.ke/kenya-prisons-probation-services-set-for-digital-overhaul/)** — Kenya Broadcasting Corporation, 23 November 2026
-
-Kenya's State Department for Correctional Services is fast-tracking an Integrated Correctional Management Information System. The World Bank funds it under the Kenya Digital Economy Acceleration Project. Principal Secretary Salome Beacco said the aim is one digital platform for prisons and probation within the current financial year.
-
-</div>
-
-</div>
-
-
-
 
 <div class="monthly-story" markdown="1">
 
@@ -1223,6 +802,14 @@ Kenya's Social Health Authority told health facilities on 21 December 2026 to si
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Inside the paperwork mountain at the centre of SHA hospital contracts standoff](https://nation.africa/kenya/health/sha-hospital-contracts-standoff-11265112)** — Daily Nation, 30 December 2026
+
+Kenya's Social Health Authority listed a data protection commissioner's certificate among hospital contracting documents. It offered one-year conditional contracts to facilities lacking it or any of four others, and 779 facilities had yet to return contracts.
+
+</div>
+
 </div>
 
 ## Lesotho
@@ -1245,42 +832,6 @@ Lesotho told the IOM Council, meeting on 9 to 11 December 2026, that assessments
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Facility-level electronic medical records</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[MOH, Sand Technologies Assess Digital Health Progress Ahead of December EMR Deployment](http://moh.gov.lr/news/2026/moh-sand-technologies-assess-digital-health-progress-ahead-of-december-emr-deployment/)** — Ministry of Health, Republic of Liberia, 17 November 2026
-
-Liberia's Ministry of Health and Sand Technologies held a mission on 11 and 12 November 2026. It reviewed facility readiness for electronic medical records, planned for December 2026, and expansion of the National Health Intelligence Center. The ministry said Liberia must keep ownership of its digital health infrastructure.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[UNFPA Donates ICT Equipment, Starlink Internet to MOH](https://www.womenvoicesnewspaper.org/unfpa-donates-ict-equipment-starlink-internet-to-moh/)** — Women Voices Newspaper, 10 December 2026
-
-UNFPA gave Liberia's health ministry computer equipment and a Starlink kit on 8 December 2026. They will support electronic medical records at Careysburg Health Center, with a local server and DHIS2 reporting.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic fiscal devices and e-invoicing</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[LRA Reports US$1.26 Billion Revenue, Surpasses Domestic Target; Seeks Five Percent Operational Allocation](https://www.liberianobserver.com/business/lra-reports-us-1-26-billion-revenue-surpasses-domestic-target-seeks-five-percent-operational-allocation/article_05cc90f4-31d9-43af-af2c-5398c734600a.html)** — Liberian Observer, 24 November 2026
-
-The Liberia Revenue Authority told the House of Representatives on 23 November 2026 that it had collected US$1.26 billion by 21 November. That is 97% of the FY2026 target of US$1.302 billion. Domestic revenue was US$1.181 billion, above its own full-year target. Customs reached 105% of its target and the Domestic Tax Department 99%. The authority also asked for five percent of tax revenue collected to fund its operations.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">ASYCUDA World customs management system</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1295,6 +846,20 @@ Liberia's revenue chief told senators on 7 December 2026 that tax exemptions rea
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Facility-level electronic medical records</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNFPA Donates ICT Equipment, Starlink Internet to MOH](https://www.womenvoicesnewspaper.org/unfpa-donates-ict-equipment-starlink-internet-to-moh/)** — Women Voices Newspaper, 10 December 2026
+
+UNFPA gave Liberia's health ministry computer equipment and a Starlink kit on 8 December 2026. They will support electronic medical records at Careysburg Health Center, with a local server and DHIS2 reporting.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Medicines regulator regulatory and laboratory information systems</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1302,6 +867,20 @@ Liberia's revenue chief told senators on 7 December 2026 that tax exemptions rea
 **[LMHRA Introduces New Regulatory Reforms To Boost Medicines And Health Products In Liberia](https://frontpageafricaonline.com/lmhra-introduces-new-regulatory-reforms-to-boost-medicines-and-health-products-in-liberia/)** — FrontPage Africa, 15 December 2026
 
 Liberia's medicines regulator has set out plans for integrated regulatory and laboratory information systems. The plans also cover electronic payment and product tracing using GS1 QR codes. They were presented on 10 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic fiscal devices and e-invoicing</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Liberia: Instant Bank Transfers, Phone Tax Payments as Pay Na-Na Grows](https://liberianinvestigator.com/pay-na-na-banks-join/)** — Liberian Investigator, 18 December 2026
+
+The Central Bank of Liberia signed up 10 commercial banks, nine fintech firms and government agencies to its Pay Na-Na instant payment system. It plans to launch the full national payment switch in January 2027.
 
 </div>
 
@@ -1323,20 +902,6 @@ Liberia's Justice Ministry has trained corrections officers in Gbarpolu to manag
 </div>
 
 ## Libya
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Judicial and prosecution case records</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[المحامي العام ورئيس مكتب التفتيش القضائي بمكتب النائب العام الليبي لـ "فيتو": الاشتباه في تزوير 34 ألف قيد بالأحوال المدنية في ليبيا.. وإدراج 1.2 مليون قضية بمنظومة التحول الرقمي](https://www.vetogate.com/5764136)** — فيتو, 4 November 2026
-
-Khalifa Ashour coordinates the Libyan Public Prosecution's digital transformation unit. Ashour told Vetogate on 4 November 2026 that 34,000 civil registry entries are suspected of forgery. Ashour said 1.2 million cases have been entered into the digital system. The remarks came at the third Public Prosecution international book fair in Tripoli.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1402,17 +967,29 @@ Libya's health minister discussed a national system for tracking medicines and m
 
 </div>
 
-## Madagascar
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Water, sanitation and hygiene monitoring and evaluation system (SE&AM)</p>
+<p class="monthly-story__name">Ishraf education inspection platform</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Madagascar: Secteur EAH - Les données pour mieux piloter les investissements](https://fr.allafrica.com/stories/202611190323.html)** — Midi Madagasikara via allAfrica, 19 November 2026
+**[القريو يبحث مع المجلس الاستشاري تطوير التعليم وتعزيز التحول الرقمي](https://alwasat.ly/news/490035)** — Alwasat (Bawabat Al-Wasat), 29 December 2026
 
-Madagascar's Ministry of Water, Sanitation and Hygiene launched a monitoring and evaluation system for the sector in Antananarivo on 18 November 2026. The World Bank finances it through a drinking-water access project. It is to hold dashboards, infrastructure maps and financing data, collected and validated from village level up to national level.
+The education minister in Libya's Government of National Unity discussed activating the ministry's data platforms with its advisory council, including one for education indicators. Five-year sector plans for 2027 to 2031 are due to launch in early 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Wage protection system for private-sector workers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[«العمل» تستعرض مبادرة لحماية أجور العاملين بالقطاع الخاص في ليبيا](https://alwasat.ly/news/490297)** — Alwasat (Bawabat Al-Wasat), 31 December 2026
+
+Libya's labour ministry reviewed a proposal for a wage protection system for private sector workers. It would link the ministry, the central bank, commercial banks and employers digitally, under a 12-month plan.
 
 </div>
 
@@ -1544,36 +1121,21 @@ Mali's health insurance fund has a 2027 draft budget of more than FCFA 132.749 b
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sygu Woloni and Sygu UKB university platforms</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Université Kurukanfuga de Bamako : Des initiatives pour renforcer l’insertion professionnelle des étudiants](https://lessor.ml/posts/universite-kurukanfuga-de-bamako-des-initiatives-pour-renforcer-linsertion-professionnelle-des-etudiants-6b34db343001c)** — L'Essor, 30 December 2026
+
+The rector of Bamako's Université Kurukanfuga reported that teaching and financial procedures are being digitised through the Sygu Woloni and Sygu UKB platforms. The university has also acquired anti-plagiarism and anti-AI software.
+
+</div>
+
+</div>
+
 ## Mauritania
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">University of Nouakchott blockchain diploma verification platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[L’Université de Nouakchott lance une plateforme numérique de certification et d’authentification des diplômes et attestations basée sur la technologie blockchain](https://ami.mr/fr/archives/305997)** — AMI, 10 November 2026
-
-Université de Nouakchott launched a blockchain-based platform on 10 November 2026 to issue and verify its diplomas and certificates electronically. It was built with UNDP support and the Tunisian firm Kalis. AMI reports that it is meant to curb forgery and let employers and institutions in Mauritania and abroad check qualifications.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Siraj (SIRAGE) education platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[تيكنت تحتضن ورشة لتقييم نتائج مسابقة دخول الإعدادية ومراجعة التسجيل عبر منصة «سراج»](https://ainmauritanie.net/archives/4884)** — عين موريتانيا, 11 November 2026
-
-Mauritania's education ministry opened a workshop in Tekant on 11 November 2026. It reviews the 2026 results of the entrance competition for first-year lower secondary school. It also assesses candidate registration for national exams on the Siraj platform, ahead of the 2027 round. The workshop runs until 15 November.
-
-</div>
-
-</div>
-
 
 <div class="monthly-story" markdown="1">
 
@@ -1704,37 +1266,6 @@ A confidential Mauritian audit report found that the e-Health system permits una
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Court case management and judicial platforms</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[وزير العدل يستعرض بمجلس النواب أولويات إصلاح منظومة العدالة ويؤكد التلازم بين مكافحة الفساد وحماية الحقوق والحريات](https://justice.gov.ma/2026/11/03/16889/)** — Ministère de la Justice (Maroc), 3 November 2026
-
-Morocco's justice minister told parliament on 2 November 2026 that about MAD 2.5 billion is needed to finish digitising the courts. He named the electronic case file, digital notification and an enforcement platform among the priorities.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ouahbi : 8 millions de dossiers judiciaires répertoriés en trois ans](https://fr.hespress.com/495109-ouahbi-8-millions-de-dossiers-judiciaires-repertories-en-trois-ans.html)** — Hespress FR, 4 November 2026
-
-Morocco's justice minister told a House of Representatives committee on 4 November 2026 that about 8 million of some 160 million court files had been indexed in three years. He said the ministry and the judicial authority had each funded similar software. They have since agreed a single digitisation budget with the finance ministry.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[وهبي يهاجم البنوك بسبب رفض اعتماد الأداء الإلكتروني للمستحقات القضائية](https://www.hespress.com/%d9%88%d9%87%d8%a8%d9%8a-%d9%8a%d9%87%d8%a7%d8%ac%d9%85-%d8%a7%d9%84%d8%a8%d9%86%d9%88%d9%83-%d8%a8%d8%b3%d8%a8%d8%a8-%d8%b1%d9%81%d8%b6-%d8%a7%d8%b9%d8%aa%d9%85%d8%a7%d8%af-%d8%a7%d9%84%d8%a3%d8%af-1834575.html)** — Hespress, 4 November 2026
-
-Morocco's justice minister criticised the banks on 4 November 2026 for not responding to a ministry proposal to pay court dues electronically. He said court cashiers leave with sums of up to millions of dirhams in cash. Payment would instead go through the Caisse de Dépôt et de Gestion. Most banks have not responded; one or two raised no objection.
-
-</div>
-
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Judicial ICT deployment and use indices (Council of Europe CEPEJ)</p>
 
 
@@ -1747,6 +1278,7 @@ Hespress reports Council of Europe findings on Morocco's courts for 2025. First-
 </div>
 
 </div>
+
 
 
 <div class="monthly-story" markdown="1">
@@ -1810,23 +1342,6 @@ Fès's provincial education directorate is moving to a digital platform to recor
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Advanced Data Analytics Platform (PAAD) for immunisation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[How AI is helping Mozambique to boost vaccine decision-making](https://www.gavi.org/vaccineswork/how-ai-helping-mozambique-boost-vaccine-decision-making)** — Gavi VaccinesWork, 4 November 2026
-
-Mozambique announced in September 2026 that it is extending its PAAD immunisation analytics platform from 15 districts to more than 80 across six provinces. The Ministry of Health and Zenysis developed it with Gavi support. It links more than a dozen health systems without replacing them.
-
-</div>
-
-</div>
-
-
-
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">National Biodiversity Information, Data and Monitoring Platform</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1856,104 +1371,6 @@ Namibia's health ministry assessed the DIGIT-HCM campaign workflow, with GIS tra
 </div>
 
 ## Nigeria
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">HeliumMum AI maternal-health tool</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Google.org backs Helium Health with $2.5 million grant to scale AI-powered maternal healthcare in Nigeria](https://techreviewafrica.com/news/8126/google-org-backs-helium-health-with-2-5-million-grant-to-scale-ai-powered-maternal-healthcare-in-nigeria)** — Tech Review Africa, 4 November 2026
-
-Google.org gave Nigerian health-technology firm Helium Health a US$2.5 million grant to scale HeliumMum, its AI maternal-health tool. The aim is to digitise 150 health facilities and enrol 300,000 women. Helium Health is one of 15 recipients of Google.org's US$30 million AI for Government Innovation Impact Challenge; the award date is not stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">REV360 tax administration platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Rev360: Reimagining tax administration for a digital Nigeria](https://guardian.ng/opinion/rev360-reimagining-tax-administration-for-a-digital-nigeria-2/)** — The Guardian Nigeria, 9 November 2026
-
-In a Guardian opinion piece of 9 November 2026, Emmanuel Jonathan describes Rev360, the Nigeria Revenue Service's digital tax platform, which went live on 30 April 2026. It has separate portals for taxpayers, tax consultants, government agencies and software developers, and a workspace for staff. The piece argues that adoption now matters more than the launch.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Avian Influenza Decision Support Tool (AI-DST)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigerian Government Deploys Predictive Tool To Prevent Avian Influenza](https://von.gov.ng/nigerian-government-deploys-predictive-tool-to-prevent-avian-influenza/)** — Voice of Nigeria, 12 November 2026
-
-Nigeria is piloting a tool to predict avian influenza outbreaks. The pilot is in Kano and Lagos, with support from the Food and Agriculture Organisation. The chief veterinary officer spoke on 9 November 2026. He said patchy reporting of bird deaths could weaken its accuracy.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Health Management Information System (DHIS2)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[JAR: Stakeholders Resolve To Strengthen Health Financing, Workforce Management](https://nannews.ng/jar-stakeholders-resolve-to-strengthen-health-financing-workforce-management/)** — News Agency of Nigeria, 12 November 2026
-
-The 2026 Joint Annual Review made DHIS2 the single national health-data platform. It adopted 12 resolutions over 10 to 12 November 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">PlanFeld digital immunisation microplanning</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[How eHealth Africa is using tech to close immunisation gaps](https://techcabal.com/2026/11/12/ehealth-africa-using-tech-to-close-gaps/)** — TechCabal, 12 November 2026
-
-TechCabal profiles eHealth Africa, a non-profit that maps settlements and plans and tracks vaccination campaigns in Nigeria. Its 2026 Mid-Year Report says campaigns it supported reached over 23 million children in the first half of 2026. In Kebbi State, missed settlements fell from over 20% to about 6% with a digital microplan, eHealth Africa says.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Customs Electronic Cargo Tracking System</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[NCS reviews B’Odogwu, plans to replace 200 obsolete electronic seals](https://guardian.ng/business-services/maritime/ncs-reviews-bodogwu-plans-to-replace-200-obsolete-electronic-seals/)** — The Guardian Nigeria, 18 November 2026
-
-The Nigeria Customs Service held a three-day review of its B'Odogwu customs management system in Lisbon, reported on 18 November 2026. Trade Modernisation Project Limited and CB-XP representatives took part. Resolutions included upgrading the electronic cargo tracking system and strengthening bond and transit management. Participants also reviewed plans to replace 200 obsolete electronic seals with 2,000 newly procured units.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">NIN verification of agricultural programme beneficiaries</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[FG moves to build unified digital agric architecture](https://businessaffairs.com.ng/fg-moves-to-build-unified-digital-agric-architecture/)** — Business Affairs, 26 November 2026
-
-Nigeria's agriculture minister inaugurated a joint technical committee on digital agriculture architecture on 26 November 2026, under the AGROW project. It is to inventory farmer data systems and set rules for registries and data sharing.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2047,20 +1464,6 @@ The EU-funded Mais Igual project consulted institutions in São Tomé and Prínc
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Livestock animal-flow digitalisation project (FAO, with Morocco)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Appui à la modernisation des systèmes d'abattage et digitalisation des flux d'animaux dans la filière bétail-viande à travers la coopération Sud-Sud Sénégal–Maroc](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=XM-DAC-41301-765881)** — Food and Agriculture Organization (FAO), 1 November 2026
-
-FAO committed US$400,000 in November 2026 to modernise slaughtering in Senegal and put livestock movements on digital systems. Morocco is the South-South partner. The activity record does not say how much goes to the digital part.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Shared patient record (dossier patient partage)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2098,6 +1501,14 @@ Senegal's And Gueusseum health union announced a new action plan on 19 December 
 **[Rétention des données sanitaires : le ministère de la Santé menace de ne pas renouveler des contrats](https://www.seneweb.com/fr/news/Sante/retention-des-donnees-sanitaires-le-ministere-de-la-sante-menace-de-ne-pas-renouveler-des-contrats_n_999007046.html)** — Seneweb, 21 December 2026
 
 Senegal's health ministry has given staff withholding routine health data until 24 December 2026 to send their reports. Contract staff who do not will not have their contracts renewed. Some had withheld data as part of an industrial dispute.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Données sanitaires : Éviter le dialogue de sourds (Par Eugène KALY)](https://lesoleil.sn/actualites/sante/donnees-sanitaires-eviter-le-dialogue-de-sourds-par-eugene-kaly/)** — Le Soleil, 31 December 2026
+
+A signed column urges dialogue over Senegalese health unions withholding routine data. The health minister has warned contract staff of non-renewal, while one union federation plans to stop all reporting from January 2027.
 
 </div>
 
@@ -2180,37 +1591,6 @@ The Seychelles judiciary is drafting a policy on responsible use of AI in legal 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Agribusiness enterprise information system (FAO TCP/SIL/4104)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Strengthening Agribusiness Information Systems and Institutional Capacity for Evidence-Based Agribusiness Development in Sierra Leone](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=XM-DAC-41301-764604)** — Food and Agriculture Organization (FAO), 1 November 2026
-
-FAO committed a USD 150,000 grant in November 2026 to a digital system for registering and monitoring Sierra Leone's agribusinesses. The project is planned to run to 2028.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">School feeding programme monitoring data system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[EU and WFP Support Strengthened Data Systems for Sierra Leone’s School Feeding Programme | World Food Programme](https://www.wfp.org/news/eu-and-wfp-support-strengthened-data-systems-sierra-leones-school-feeding-programme)** — World Food Programme, 9 November 2026
-
-The EU is giving EUR 2 million over two years through WFP for Sierra Leone's school feeding data, WFP said on 9 November 2026. More than 80 government staff are to be trained in monitoring and evaluation. Open Data Kit and School Connect are being introduced for school-feeding data.
-
-</div>
-
-</div>
-
-
-
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">PReSTrack pregnancy registration and tracking app</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2227,34 +1607,6 @@ Sierra Leone's deputy health minister said hospitals and community health centre
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Data Analysis Centre for security data</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Somalia Plans Central Security Data System to Fill Reporting Gaps](https://www.dawan.africa/news/somalia-plans-central-security-data-system-to-fill-reporting-gaps)** — Dawan Africa, 11 November 2026
-
-Somalia's internal security ministry has begun designing a Data Analysis Centre to pool police, intelligence and immigration data, Dawan Africa reported on 11 November 2026. Director General Mohamed Shire said the system will replace paper filing. The ministry did not say who funds it, when it will operate or how personal data will be protected.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Integrated Tax Administration System</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Feisal Mohamed Hashi: The Vision Behind Somalia's Revenue Reforms](https://www.hiiraan.com/op4/2026/Nov/206761/feisal_mohamed_hashi_the_vision_behind_somalias_revenue_reforms.aspx)** — Hiiraan Online, 13 November 2026
-
-Somalia's Council of Ministers appointed Feisal Mohamed Hashi on 12 November 2026 as Director General of the new Somali Revenue Authority, Hiiraan Online reported. He had been Director General of Revenue at the Ministry of Finance since May 2023. The article is a profile of his career.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Somaliland Fisheries Data Management System</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2268,50 +1620,6 @@ An analyst argues that Somaliland needs better fisheries data before AI can help
 </div>
 
 ## South Africa
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Integrated Financial Management System</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Question to the Minister of Public Service and Administration - NW5534 | PMG](https://pmg.org.za/committee-question/41761/)** — Parliamentary Monitoring Group (PMG), 10 November 2026
-
-South Africa's public service minister told Parliament on 10 November 2026 that no central portal stores job applicants' data (reply NW5534). A shared HR system depends on National Treasury's IFMS project, now in abeyance. The department and the CPSI are exploring links between existing recruitment platforms.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cigarette track-and-trace system (SARS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Joint media statement between South African Revenue Service and National Consumer Commission on Track and Trace System](https://www.sars.gov.za/media-release/joint-media-statement-between-south-african-revenue-service-and-national-consumer-commission-on-track-and-trace-system/)** — South African Revenue Service, 12 November 2026
-
-South Africa's revenue service (SARS) and the National Consumer Commission agreed on 12 November 2026 a coordinated approach to legislating for and procuring a Track and Trace system against illicit trade. SARS's request for proposals for a cigarette track-and-trace capability is described as imminent. The two bodies are aligning technical standards and information-sharing.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[SARS advances Track and Trace to enhance modernisation](https://www.sars.gov.za/media-release/sars-advances-track-and-trace-to-enhance-modernisation/)** — South African Revenue Service, 10 December 2026
-
-The South African Revenue Service plans a track and trace system for excisable goods, starting with cigarettes. Unique markings would record their movement from manufacture or import through distribution. A request for proposals is to follow.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Six years after scrapping cigarette tracking tender, Sars tries again](https://www.citizen.co.za/business/six-years-after-scrapping-cigarette-tracking-tender-sars-tries-again/)** — The Citizen, 15 December 2026
-
-The South African Revenue Service plans unique identification markings to trace cigarettes through the supply chain, later extending them to alcohol and fuel. It has not yet set the technology, start date or cost.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2349,6 +1657,28 @@ South Africa's National Health Laboratory Service put an electronic test-orderin
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cigarette track-and-trace system (SARS)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SARS advances Track and Trace to enhance modernisation](https://www.sars.gov.za/media-release/sars-advances-track-and-trace-to-enhance-modernisation/)** — South African Revenue Service, 10 December 2026
+
+The South African Revenue Service plans a track and trace system for excisable goods, starting with cigarettes. Unique markings would record their movement from manufacture or import through distribution. A request for proposals is to follow.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Six years after scrapping cigarette tracking tender, Sars tries again](https://www.citizen.co.za/business/six-years-after-scrapping-cigarette-tracking-tender-sars-tries-again/)** — The Citizen, 15 December 2026
+
+The South African Revenue Service plans unique identification markings to trace cigarettes through the supply chain, later extending them to alcohol and fuel. It has not yet set the technology, start date or cost.
+
+</div>
+
+</div>
+
 ## South Sudan
 
 <div class="monthly-story" markdown="1">
@@ -2366,22 +1696,6 @@ South Sudan's finance ministry said on 1 December 2026 that its financial manage
 </div>
 
 ## Sudan
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic invoice system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ديوان الضرائب يعلن انتهاء التعامل بالفاتورة الورقية وبداية التعامل بالفاتورة الإلكترونية](https://www.suna.sd/posts/dyoan-aldrayb-yaaln-anthaaa-altaaaml-balfator-alorky-obday-altaaaml-balfator-alalktrony)** — Sudan News Agency (SUNA), 15 November 2026
-
-Sudan's Taxation Chamber ended paper invoices on 15 November 2026, after a three-month grace period, and made the electronic invoice mandatory in private-sector dealings with government at federal and state level. Registration runs through the Baladna platform. An offline mode covers areas without network coverage.
-
-</div>
-
-</div>
-
-
 
 <div class="monthly-story" markdown="1">
 
@@ -2430,70 +1744,6 @@ Sudan's health minister wants one digital system for the national blood transfus
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">M-Mama emergency maternal referral platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[How Tanzania Cut Emergency Referral Costs with Community Drivers and Mobile Money](https://techafricanews.com/2026/11/06/dispatch-economics-behind-africas-digital-health-system-acceleration/)** — Tech Africa News, 6 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a>
-
-Tech Africa News reported on 6 November 2026 on Tanzania's M-Mama emergency referral platform, which the African Union Commission has cited as an example. It gives a cost of USD 170.40 per referral with community drivers. State ambulances alone cost USD 472, from a PLOS Global Public Health study of a pilot in Shinyanga. Drivers are paid by mobile money once delivery is verified.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Health Insurance Fund digital claims processing</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digital transformation cuts NHIF claims payment period to 50 days](https://www.thecitizen.co.tz/tanzania/news/national/digital-transformation-cuts-nhif-claims-payment-period-to-50-days-5661158)** — The Citizen, 6 November 2026
-
-Tanzania's National Health Insurance Fund cut its average claims settlement time from 120 to 50 days in FY2024/25, according to its briefing of 6 November 2026. It credits digitised claims processing and AI. It reports paper claim forms down 75% and card costs down 80%, with systems linked to NIDA and RITA.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Health facilities with facility-wide electronic systems</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tanzania leads Africa in health systems, but gaps remain](https://www.thecitizen.co.tz/tanzania/news/national/tanzania-leads-africa-in-health-systems-but-gaps-remain-5684938)** — The Citizen, 26 November 2026
-
-WHO's 2026 assessment gave Tanzania 93% for health information system maturity, against a regional average of 59%. Only 2% of its health facilities have facility-wide electronic systems, and HIS financing scored 53%.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Attorney General's Legal Sector Management Information System (LSMIS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Attorney General launches digital systems and strategic documents toward the implementation of Vision 2050](https://www.oag.go.tz/news/attorney-general-launches-digital-systems-and-strategic-documents-toward-the-implementation-of-vision-2050)** — Office of the Attorney General (Tanzania), 27 November 2026
-
-Tanzania's Office of the Attorney General launched three items in Arusha on 26 November 2026. They are a Legal Sector Management Information System, an electronic library system and its 2026/27-2030/31 Strategic Plan. It also signed a memorandum of understanding with the Public Procurement Regulatory Authority. The memorandum covers oversight of public procurement.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digital shift set to reshape government legal services](https://dailynews.co.tz/digital-shift-set-to-reshape-government-legal-services/)** — Daily News (Tanzania), 26 December 2026
-
-Tanzania's Attorney General's office is training users on an 11-module system for government legal work. The office plans to keep control in-house and to consider AI only after legal files are digitised.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Fingerprint identification for HIV care</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2520,21 +1770,23 @@ Zanzibar has launched an information system that records blue economy projects, 
 
 </div>
 
-## Togo
+
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Budget and accounting information system (SIBC)</p>
+<p class="monthly-story__name">Attorney General's Legal Sector Management Information System (LSMIS)</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Togo : le gouvernement prépare une refonte de son système de gestion budgétaire et comptable](https://www.togofirst.com/fr/finance/1311-20643-togo-le-gouvernement-prepare-une-refonte-de-son-systeme-de-gestion-budgetaire-et-comptable)** — Togo First, 13 November 2026
+**[Digital shift set to reshape government legal services](https://dailynews.co.tz/digital-shift-set-to-reshape-government-legal-services/)** — Daily News (Tanzania), 26 December 2026
 
-Togo's Ministry of Finance issued a call for expressions of interest, reported on 13 November 2026. It seeks a firm to diagnose the state's budget and accounting information system. The firm is to propose a modernisation strategy and roadmap. It is also to propose a prioritised and costed action plan.
+Tanzania's Attorney General's office is training users on an 11-module system for government legal work. The office plans to keep control in-house and to consider AI only after legal files are digitised.
+
+</div>
 
 </div>
 
-</div>
+## Togo
 
 <div class="monthly-story" markdown="1">
 
@@ -2551,48 +1803,6 @@ Togo's chemical weapons authority, ANIAC, reported on 22 December 2026 on its ye
 </div>
 
 ## Tunisia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Selim e-justice system of the Administrative Court</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Justice : le Tribunal administratif passe à l'audience électronique avec le système « Sélim »](https://www.lapresse.tn/2026/11/04/justice-le-tribunal-administratif-passe-a-laudience-electronique-avec-le-systeme-selim/)** — La Presse de Tunisie, 4 November 2026
-
-Tunisia's Administrative Tribunal held its first pleading hearings in the central first-instance chambers on the Sélim electronic justice system (reported 4 November 2026). The tribunal says Sélim already runs in the regional first-instance chambers. It now covers all chambers and every stage of procedure.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digitisation of the state property inventory</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Terres domaniales : 11.000 hectares mis à la disposition des sociétés communautaires](https://www.lapresse.tn/2026/11/07/terres-domaniales-11-000-hectares-mis-a-la-disposition-des-societes-communautaires/)** — La Presse de Tunisie, 7 November 2026
-
-Tunisia's minister of state domains, Wajdi Hedhili, briefed a joint parliamentary committee on 6 November 2026. Hedhili said 24 state farmland plots, over 11,000 hectares, have been given to community companies. 3,000 hectares are reserved for renewable energy projects, and a second list of plots is in preparation. State farmland totals 500,000 hectares, 38% of it leased.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">School life platform (viescolaire.education.tn)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[وزير التربية: معطيات منصة الحياة المدرسية محفوظة في مقر سيادي](https://www.alchourouk.com/article/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%AA%D8%B1%D8%A8%D9%8A%D8%A9-%D9%85%D8%B9%D8%B7%D9%8A%D8%A7%D8%AA-%D9%85%D9%86%D8%B5%D8%A9-%D8%A7%D9%84%D8%AD%D9%8A%D8%A7%D8%A9-%D8%A7%D9%84%D9%85%D8%AF%D8%B1%D8%B3%D9%8A%D8%A9-%D9%85%D8%AD%D9%81%D9%88%D8%B8%D8%A9-%D9%81%D9%8A-%D9%85%D9%82%D8%B1-%D8%B3%D9%8A%D8%A7%D8%AF%D9%8A)** — جريدة الشروق التونسية, 18 November 2026
-
-On 18 November 2026 Tunisia's education minister told parliament that school-life platform data is hosted by the state in a sovereign site. He denied any contract outside the official framework. He said the ministry built the system with the communication technologies ministry. He said it will extend to national exams.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2696,6 +1906,20 @@ Tunisia's industry and innovation promotion agency, APII, is running final tests
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">NAJDA emergency care platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[نابل: رئيس الجمهورية في زيارة غير معلنة إلى المستشفى الجامعي الطاهر المعموري](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1131390-%d9%86%d8%a7%d8%a8%d9%84-%d8%b1%d8%a6%d9%8a%d8%b3-%d8%a7%d9%84%d8%ac%d9%85%d9%87%d9%88%d8%b1%d9%8a%d8%a9-%d9%81%d9%8a-%d8%b2%d9%8a%d8%a7%d8%b1%d8%a9-%d8%ba%d9%8a%d8%b1-%d9%85%d8%b9%d9%84%d9%86%d8%a9/)** — Assabah News, 29 December 2026
+
+Mohamed Tahar Maamouri university hospital in Nabeul carried out its first clot-dissolving treatment for ischaemic stroke using the NAJDA AVC digital platform. Its staff coordinated with neurologists in Tunis.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Tunisian Land Information System (TLIS)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2740,22 +1964,6 @@ Uganda's Chief Justice said on 17 December 2026 that the electronic court case m
 </div>
 
 ## Zambia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Judiciary electronic case management system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[CHIEF JUSTICE OPENS TRAINING AHEAD OF DIGITAL COURT SYSTEM ROLLOUT](https://diamondtvzambia.com/chief-justice-opens-training-ahead-of-digital-court-system-rollout/)** — Diamond Media, 2 November 2026
-
-Chief Justice Mumba Malila opened a training-of-trainers workshop for Zambia's Electronic Case Management System, Diamond Media reported on 2 November 2026. Malila said the system should allow electronic filing, real-time case tracking and remote access for lawyers. Malila added that some litigants had travelled long distances only to learn their files could not be found.
-
-</div>
-
-</div>
-
-
 
 <div class="monthly-story" markdown="1">
 
@@ -2858,57 +2066,6 @@ S4D Consulting is hiring an engineer in Lusaka to design Zambia's National Healt
 </div>
 
 ## Zimbabwe
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Education management information system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Data systems transform Zimbabwe's schools](https://www.globalpartnership.org/blog/data-systems-transform-zimbabwes-schools)** — Global Partnership for Education, 11 November 2026
-
-UNICEF Zimbabwe reported on 11 November 2026 that schools such as Masvingo Government Primary now capture and validate data electronically in the revised EMIS. The deputy head says this helps track enrolment, teacher allocation and dropouts. GPE provided US$2.9 million for 2023 to 2026, with UNICEF supporting implementation.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ZIMRA e-TRACE transaction monitoring system</p>
-
-
-<div class="bulletin-item" markdown="1">
-
-**[ZIMRA to buy e-TRACE system to track digital payments](https://www.techzim.co.zw/2026/11/zimra-to-buy-e-trace-system-to-track-digital-payments/)** — Techzim, 19 November 2026
-
-The 2027 Budget Statement, presented on 19 November 2026, says ZIMRA will buy an e-TRACE system by competitive tender. It is to record and monitor electronic transactions by digital service providers, to support the digital services withholding tax. Techzim reports the Statement gives no budget, timeline or data-protection terms.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Health Data Warehouse</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[TA to Develop National Health Data Ingestion, FHIR Integration and ETL/ELT](https://www.ungm.org/Public/Notice/323610)** — UNDP Zimbabwe (via UN Global Marketplace), 25 November 2026
-
-UNDP Zimbabwe opened a request for proposals on national health data ingestion on 25 November 2026, closing 30 November. The contractor is to build FHIR and REST ingestion and ETL/ELT pipelines into the National Health Data Warehouse. Priority health systems are to link through the national health information exchange. Documentation and ministry training are due within 28 days.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[TA to Develop National Health Data Warehouse, Data Marts and Analytics](https://www.ungm.org/Public/Notice/323611)** — UNDP Zimbabwe (via UN Global Marketplace), 25 November 2026
-
-UNDP Zimbabwe opened a request for proposals on 25 November 2026, closing 30 November, to build the National Health Data Warehouse (UNDP-ZWE-02224). The work covers the warehouse, domain data marts and a secure analytics and reporting platform, with health ministry training and handover within 28 calendar days. Data ingestion is to be contracted separately.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 

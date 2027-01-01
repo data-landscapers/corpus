@@ -1,13 +1,13 @@
 ---
-title: Other GovTech and e-Gov — News, November – December 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Other GovTech and e-Gov — News, December 2026 – January 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 subject: dpi.govtech
-places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 821ab1f56131
+places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; CPV; TCD; COM; COG; CIV; DJI; COD; EGY; GNQ; ERI; SWZ; ETH; GAB; GMB; GHA; GIN; GNB; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; STP; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 0ba303805c03
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#algeria">Algeria</a>
@@ -98,8 +98,6 @@ record: 821ab1f56131
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#south-sudan">South Sudan</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sudan">Sudan</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tanzania">Tanzania</a>
@@ -119,69 +117,7 @@ record: 821ab1f56131
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Electronic verification of documents issued through the national portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[High Commission for Digitization Trains Officials in Electronic Verification](https://dzwatch.dz/en/algeria/high-commission-for-digitization-trains-officials-in-electronic-verification)** — DZ Watch, 3 November 2026
-
-Algeria's High Commission for Digitization trained information system officials in verifying documents issued through the national government services portal. Administrations can then accept those documents without asking citizens for new paper copies.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[تحريات في صحة الوثائق الإلكترونية بقطاع التربية](https://www.echoroukonline.com/تحريات-في-صحة-الوثائق-الإلكترونية-بقط)** — Echorouk El Yawmi, 6 December 2026
-
-Education directorates in Algeria's wilayas have told school heads to appoint agents to verify electronically issued administrative documents, Echorouk reported on 6 December 2026. The deadline was 8 December. Agents need accounts on the national government digital services portal to use the verification platform.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[On refuse encore vos documents numériques au guichet ? Ce nouveau mécanisme de l’État écarte toute excuse](https://www.algerie360.com/dzair-digital-services-documents-numeriques-benmouloud/)** — Algérie360, 18 December 2026
-
-Algeria's High Commissioner for Digitisation says each document from the Dzair Digital Services portal now carries its own national number (reported 18 December 2026). Officials can use it to check the original. Citizens' complaints about refused documents are visible to the administrations concerned and centrally.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Dzair Digital Services national portal (single window)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Portail numérique: Les documents en ligne désormais reconnus](https://www.echoroukonline.com/portail-numerique-les-documents-en-ligne-desormais-reconnus)** — Echorouk El Yawmi, 11 November 2026
-
-Algeria's High Commission for Digitisation said all public administrations now accept documents issued on the Dzair Digital Services portal. A decision of Prime Minister Sifi Ghrieb requires it. The portal has grown from 21 services at its July 2026 launch to 68. It had over two million registered users on 10 November 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tourisme et artisanat: 20 services sur Dzair Digital Services](https://www.algerie360.com/dzair-digital-services-tourisme-artisanat-nouveaux-services/)** — Algerie360, 16 November 2026
-
-Algeria's High Commission for Digitalisation added 20 services on 16 November 2026, with the Ministry of Tourism and Handicrafts. Six serve tourism businesses and training, and 11 serve artisans, including craft-register enrolment and artisan-card renewal.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[مليونا مواطن مسجلون في البوابة الوطنية للخدمات الرقمية مع توفير 91 خدمة | الإذاعة الجزائرية](https://news.radioalgerie.dz/ar/node/99407)** — الإذاعة الجزائرية, 19 November 2026
-
-An expert of Algeria's High Commission for Digitisation said on 19 November 2026 that the national digital services portal offered 91 services. He gave about two million registered users and about 11 million visits. The 15 November account gave 71 services. The commission's target is 100 services by the end of 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Dzair Digital Services: Integration of 14 New CASNOS Digital Services | Algerian Radio](https://news.radioalgerie.dz/en/node/99841)** — Radio Algérienne, 25 November 2026
-
-Algeria's High Commission for Digitalization put 14 CASNOS services on the Dzair Digital Services portal on 24 November 2026. CASNOS is the social security fund for the self-employed. The services run from appeals and pension certificates to contribution declarations, online payment and appointments.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -203,28 +139,6 @@ Algeria added Higher Youth Council elections to its government services portal i
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">E-Government Development Index position</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[United Nations E-Government Survey 2026: From Digital Government to Agentic Government (25th Anniversary Edition)](https://desapublications.un.org/file/23141/download)** — United Nations Department of Economic and Social Affairs, 19 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-The UN Department of Economic and Social Affairs published the full 2026 E-Government Survey report on 19 November 2026. It finds 151 of 194 countries in the high or very high groups of the E-Government Development Index and 1.95 billion people in countries below the global average. It has a chapter on agentic government.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[الجزائر المنتصرة.. مؤشّرات خضراء للجاهزية الرقمية](https://www.ech-chaab.com/2026/12/20/%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%B5%D8%B1%D8%A9-%D9%85%D8%A4%D8%B4%D9%91%D8%B1%D8%A7%D8%AA-%D8%AE%D8%B6%D8%B1%D8%A7%D8%A1-%D9%84%D9%84%D8%AC%D8%A7%D9%87/)** — Ech Chaab, 20 December 2026
-
-An Algerian researcher reviewed the 2026 UN e-government survey, which ranks Algeria 117th of 194 countries. He said the online services score rose from 0.332 to 0.436.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Digitised processing of postal-account transfers in the treasuries</p>
 
 <div class="bulletin-item" markdown="1">
@@ -232,6 +146,28 @@ An Algerian researcher reviewed the 2026 UN e-government survey, which ranks Alg
 **[Rencontre régionale sur la numérisation et la sécurisation du traitement des virements financiers](https://www.lnr-dz.com/2026/12/05/rencontre-regionale-sur-la-numerisation-et-la-securisation-du-traitement-des-virements-financiers/)** — La Nouvelle République Algérie, 5 December 2026
 
 Algeria's treasury held a regional meeting in Tlemcen on digitising and securing financial transfers, reported on 5 December 2026. It presented the new process for postal-account (CCP) transfers to public accountants and hospital directors. Four wilayas took part: Tlemcen, Naâma, Sidi Bel Abbès and Aïn Témouchent. The wali tied the change to budget and accounting reforms.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic verification of documents issued through the national portal</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[تحريات في صحة الوثائق الإلكترونية بقطاع التربية](https://www.echoroukonline.com/تحريات-في-صحة-الوثائق-الإلكترونية-بقط)** — Echorouk El Yawmi, 6 December 2026
+
+Education directorates in Algeria's wilayas have told school heads to appoint agents to verify electronically issued administrative documents, Echorouk reported on 6 December 2026. The deadline was 8 December. Agents need accounts on the national government digital services portal to use the verification platform.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[On refuse encore vos documents numériques au guichet ? Ce nouveau mécanisme de l’État écarte toute excuse](https://www.algerie360.com/dzair-digital-services-documents-numeriques-benmouloud/)** — Algérie360, 18 December 2026
+
+Algeria's High Commissioner for Digitisation says each document from the Dzair Digital Services portal now carries its own national number (reported 18 December 2026). Officials can use it to check the original. Citizens' complaints about refused documents are visible to the administrations concerned and centrally.
 
 </div>
 
@@ -268,6 +204,20 @@ Algeria's labour minister told a parliamentary committee that the sector now off
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">E-Government Development Index position</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[الجزائر المنتصرة.. مؤشّرات خضراء للجاهزية الرقمية](https://www.ech-chaab.com/2026/12/20/%D8%A7%D9%84%D8%AC%D8%B2%D8%A7%D8%A6%D8%B1-%D8%A7%D9%84%D9%85%D9%86%D8%AA%D8%B5%D8%B1%D8%A9-%D9%85%D8%A4%D8%B4%D9%91%D8%B1%D8%A7%D8%AA-%D8%AE%D8%B6%D8%B1%D8%A7%D8%A1-%D9%84%D9%84%D8%AC%D8%A7%D9%87/)** — Ech Chaab, 20 December 2026
+
+An Algerian researcher reviewed the 2026 UN e-government survey, which ranks Algeria 117th of 194 countries. He said the online services score rose from 0.332 to 0.436.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Religious affairs ministry recruitment portal</p>
 
 <div class="bulletin-item" markdown="1">
@@ -284,57 +234,6 @@ Algeria's Ministry of Religious Affairs and Endowments has launched a portal for
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Mandatory electronic invoicing</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AGT pretende integrar dois milhões de contribuintes no sistema de facturação electrónica em 2027](https://rna.ao/rna.ao/2026/11/04/agt-pretende-integrar-dois-milhoes-de-contribuintes-no-sistema-de-facturacao-electronica-em-2027/)** — RNA, 4 November 2026
-
-Angola's tax administration AGT aims to bring two million taxpayers onto electronic invoicing in 2027. More than 80,000 already issue e-invoices. On 4 November 2026 AGT met taxpayers and specialists in Luanda to assess the system before its second phase.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Angola regista 184 milhões de facturas electrónicas reportadas à AGT até Novembro](https://forbesafricalusofona.com/angola-regista-184-milhoes-de-facturas-electronicas-reportadas-a-agt-ate-novembro/)** — Forbes África Lusófona, 11 December 2026
-
-Angola's tax administration had received about 184 million electronic invoices by the end of November 2026. They came from more than 93,000 taxpayers. A secretary of state gave the figures on 11 December.
-
-</div>
-
-</div>
-
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Online border-visa applications (migration service)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Visto de fronteira em Angola passa a ser digital no SME - Diário 94](https://www.diario94.com/noticia/sme-digitaliza-pedidos-de-visto-de-fronteira-em-angola-621c)** — Diário 94, 21 November 2026
-
-Angola's Serviço de Migração e Estrangeiros has made border-visa applications fully digital, ending paper submission, according to Diário 94 on 21 November 2026. Applicants register at sme.gov.ao and profiles are activated within 48 hours. A validated request receives a RUPE payment reference.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">O Meu Parlamento app and National Assembly portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Parlamento inaugura nova era de proximidade digital](https://www.parlamento.ao/noticias/72506)** — Assembleia Nacional de Angola, 27 November 2026
-
-Angola's National Assembly launched the O Meu Parlamento mobile app and a redesigned web portal on 26 November 2026. Citizens can follow the work of deputies and committees, consult laws and submit petitions, complaints and concerns. Both are available in Portuguese, English and French.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Integrated government domains, e-mail and portals platform</p>
 
 <div class="bulletin-item" markdown="1">
@@ -342,6 +241,14 @@ Angola's National Assembly launched the O Meu Parlamento mobile app and a redesi
 **[Governo vai renovar licenças de portais e e-mails do Estado por 1,3 milhões USD](https://www.novojornal.co.ao/politica/detalhe/governo-vai-renovar-licencas-de-portais-e-e-mails-do-estado-por-13-milhoes-usd-76429.html)** — Novo Jornal, 3 December 2026
 
 Angola's President authorised a simplified procurement to renew the licence for the government's integrated platform of domains, e-mail and portals, run by the Institute of Administrative Modernisation (IMA). The contract is worth USD 1.3 million, according to a presidential order seen by Novo Jornal on 3 December 2026. The newspaper found the government's official website offline that morning.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Executivo prepara contratação de serviços para os portais e correios electrónicos do Estado](https://correiokianda.info/executivo-prepara-contratacao-de-servicos-para-os-portais-e-correios-electronicos-do-estado/)** — Correio Kianda, 4 December 2026
+
+Angola's President authorised spending and a simplified procurement for licensing a platform to manage government domains, email and portals. The director-general of the Institute for Administrative Modernisation is delegated to run the process.
 
 </div>
 
@@ -375,6 +282,20 @@ Two public hospitals in Luanda are introducing online requests for outpatient ap
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mandatory electronic invoicing</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Angola regista 184 milhões de facturas electrónicas reportadas à AGT até Novembro](https://forbesafricalusofona.com/angola-regista-184-milhoes-de-facturas-electronicas-reportadas-a-agt-ate-novembro/)** — Forbes África Lusófona, 11 December 2026
+
+Angola's tax administration had received about 184 million electronic invoices by the end of November 2026. They came from more than 93,000 taxpayers. A secretary of state gave the figures on 11 December.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -444,41 +365,13 @@ Angola's interior minister said on 16 December 2026 that the migration service w
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Online criminal record certificate under the "Tell us once" directive</p>
+<p class="monthly-story__name">Customs strategic plan 2027-2029</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Digitization in Benin: Criminal records now issued instantly and without supporting documents](https://beninwebtv.bj/en/digitization-in-benin-criminal-records-now-issued-instantly-and-without-supporting-documents/)** — Bénin Web TV, 2 November 2026
+**[Coopération douanière internationale : le Secrétaire général de l'OMD salue les avancées de la Douane béninoise](https://douanes.gouv.bj/cooperation-douaniere-internationale-le-secretaire-general-de-lomd-salue-les-avancees-de-la-douane-beninoise/)** — Direction Générale des Douanes, 2 December 2026
 
-Benin's Ministry of Justice and Legislation is the first ministry to apply the government's "Tell us once" directive. Since 1 November 2026 a criminal record certificate is issued instantly on service-public.bj with no supporting documents, for a fee of FCFA 1,900. The applicant's identity is checked against the personal identification number and civil-registry records.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Portail national des services publics</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bénin : le portail des services publics fait peau neuve avec de nouvelles fonctionnalités](https://lanouvelletribune.info/2026/11/benin-le-portail-des-services-publics-fait-peau-neuve-avec-de-nouvelles-fonctionnalites/)** — La Nouvelle Tribune, 14 November 2026
-
-The digital agency ASIN announced a new version of the service-public.bj portal on 13 November 2026. It adds the Yémi AI assistant, a business space and direct sign-in. The administration will reuse data it already holds.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">PCATNAP (project to consolidate and accelerate the digital transformation of public administration)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Etude du projet de budget 2027 à l'Assemblée nationale: Les grands chantiers pour moderniser l'administration publique](https://www.lanation.bj/actualites/etude-du-projet-de-budget-2027-a-lassemblee-nationale-les-grands-chantiers-pour-moderniser-ladministration-publique)** — La Nation, 18 November 2026
-
-On 17 November 2026 Benin's budget and civil service ministry presented a 2027 draft budget of FCFA 18.61bn to the Assembly's budget committee. This is 51.40% above the 2026 revised finance law. The increase goes to four investment projects, including PCATNAP for digital transformation of public administration and the P3MAP modernisation project.
+The World Customs Organization's secretary general visited Benin Customs on 30 November 2026. The administration presented its digital modernisation, including AI checks for anomalies in its customs system.
 
 </div>
 
@@ -490,95 +383,9 @@ On 17 November 2026 Benin's budget and civil service ministry presented a 2027 d
 
 <div class="bulletin-item" markdown="1">
 
-**[United Nations E-Government Survey 2026: From Digital Government to Agentic Government (25th Anniversary Edition)](https://desapublications.un.org/file/23141/download)** — United Nations Department of Economic and Social Affairs, 19 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-The UN Department of Economic and Social Affairs published the full 2026 E-Government Survey report on 19 November 2026. It finds 151 of 194 countries in the high or very high groups of the E-Government Development Index and 1.95 billion people in countries below the global average. It has a chapter on agentic government.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[EGDI 2026 : le Bénin entre dans le groupe des pays à « e-gouvernement » élevé](https://innovation.gouv.bj/actualites/265)** — Ministère de la Transformation Digitale et de l’Innovation (Bénin), 3 December 2026
 
 Benin's digital ministry reported on 3 December 2026 that the country joined the high group in the UN E-Government Survey. Its index rose from 0.4578 in 2024 to 0.5594, and its rank improved from 146th to 142nd of 194 countries. Its online-services index was 0.7304, sixth in Africa.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Administrative Simplification Prize</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Prix national de la simplification administrative : Les travaux d’évaluation des propositions lancés | Gouvernement de la République du Bénin](https://www.gouv.bj/article/3753/)** — Gouvernement de la République du Bénin, 24 November 2026
-
-Benin's evaluation commissions began reviewing over 5,000 proposals for the National Administrative Simplification Prize on 23 November 2026. The proposals came from 14 sectors between 29 October and 12 November 2026. The review runs to 4 December, towards a goal of all procedures online by 2030.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Online declaration of cash carried by travellers (CUSTOMS WEBB)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Note circulaire n° 181/DGD/DBP/DLC/SP du 26.11.2026 relative à la dématérialisation de la déclaration des espèces transportées par les voyageurs sur la plateforme CUSTOMS WEBB](https://douanes.gouv.bj/wp-content/uploads/2026/11/NOTE-CIRCULAIRE-N°181-DU-26.11.2026-RELATIVE-A-LA-DEMATERIALISATION-DE-LA-DECLARATION-DES-ESPECES-EN-LIGNE-PAR-LES-VOYAGEURS_0001.pdf)** — Direction Générale des Douanes (Bénin), 26 November 2026
-
-Benin's customs directorate signed Circular Note No. 181 on 26 November 2026. It moves travellers' cash declarations onto the CUSTOMS WEBB platform. The circular sets thresholds of 5 million CFAF for trips outside WAMU and 10 million CFAF within it, while the platform guide gives a single 5 million threshold. A declaration is validated within five days.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[La douane fait déclarer en ligne les grosses sommes en espèces](https://entreprendre.bj/actu/declaration-especes-voyageurs-customs-webb/)** — Entreprendre.bj, 27 November 2026
-
-Entreprendre.bj reported on 27 November 2026 that from 1 December 2026 travellers entering or leaving Benin with banknotes above the BCEAO threshold must declare them on the CUSTOMS WEBB platform. Filing is free, and the declaration must be validated at the border office within five days. The thresholds are 5 million CFAF outside WAMU and 10 million within it.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Finance ministry electronic mail management platform (GEC)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nearly zero paper goal: Finance Ministry agents trained in electronic mail management](https://beninwebtv.bj/en/nearly-zero-paper-goal-finance-ministry-agents-trained-in-electronic-mail-management/)** — Bénin Web TV, 27 November 2026
-
-Benin's Ministry of Economy and Finance held a training workshop from 24 to 26 November 2026 on its Electronic Mail Management platform. The Directorate of Digital Transformation and Innovation ran it for staff from all the ministry's structures. It supports the stated aim of nearly zero paper.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Social security fund online employer services</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bénin : la CNSS impose les démarches en ligne pour les attestations d’immatriculation et les cotisations](https://fraternite.bj/benin-la-cnss-impose-les-demarches-en-ligne-pour-les-attestations-dimmatriculation-et-les-cotisations/)** — Fraternite, 27 November 2026
-
-Benin's social security fund, the CNSS, said on 27 November 2026 that it will go online-only from 1 December 2026. Employers must request registration certificates and pay contributions through service-public.bj. Its counters will no longer take paper requests.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Customs strategic plan 2027-2029</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Coopération douanière internationale : le Secrétaire général de l'OMD salue les avancées de la Douane béninoise](https://douanes.gouv.bj/cooperation-douaniere-internationale-le-secretaire-general-de-lomd-salue-les-avancees-de-la-douane-beninoise/)** — Direction Générale des Douanes, 2 December 2026
-
-The World Customs Organization's secretary general visited Benin Customs on 30 November 2026. The administration presented its digital modernisation, including AI checks for anomalies in its customs system.
 
 </div>
 
@@ -652,20 +459,6 @@ Benin plans to digitise fuel procurement for public administrations from 2027 to
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">LEA-CEDA joint SMME digital portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[LEA, CEDA launch single digital portal to unlock 10,000 jobs for struggling SMMEs](https://www.sundaystandard.info/lea-ceda-launch-single-digital-portal-to-unlock-10000-jobs-for-struggling-smmes/)** — Sunday Standard, 30 November 2026
-
-Botswana's LEA and CEDA agreed a three-year pact and a joint digital one-stop portal for citizen-owned small, medium and micro enterprises, reported on 30 November 2026. One shared digital profile is to replace separate applications. The target is 10,000 jobs by 2029.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Water Utilities Corporation SCADA control of the North-South Carrier</p>
 
 <div class="bulletin-item" markdown="1">
@@ -679,21 +472,6 @@ Botswana operates a SCADA control centre at the Mmamashia plant near Gaborone fo
 </div>
 
 ## Burkina Faso
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Administrative procedures live online</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Innovation et technologie : la 21e édition de la Semaine du numérique ouverte](https://www.sidwaya.info/2026/11/25/innovation-et-technologie-la-21e-edition-de-la-semaine-du-numerique-ouverte/)** — Sidwaya, 25 November 2026
-
-Burkina Faso's Prime Minister opened the 21st Semaine du numérique in Ouagadougou on 24 November 2026, under the theme of technological sovereignty. He said two modular government data centres were completed in 2025, 146 of 272 platforms launched since 2023 are operational, and 3,114 public sites are connected to the RESINA network. Ministers from Mali and Niger attended.
-
-</div>
-
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -835,35 +613,6 @@ Since 18 December 2026, Burundi's state petroleum company has required vehicles 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Single portal for public services</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[servicepublic.gov.cm: Cameroon's public services move towards a digital future](https://www.minfopra.gov.cm/index.php/fr/a-la-une/2400-servicepublic-gov-cm-cameroon-s-public-services-move-towards-a-digital-future)** — MINFOPRA, 11 November 2026
-
-Cameroon's civil service ministry held a validation meeting on 10 November 2026 for its national public service portal. The portal lists about 1,250 procedures from 40 institutions in 25 categories. ADWA SARL built it, CAMTEL hosts it, and launch is set for 18 December 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Pridesoft integrated public-procurement management system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Marchés publics : 20 acteurs du Littoral mis au numérique](https://www.cameroon-tribune.cm/article.html/82737/fr.html/marches-publics-20-acteurs-du-littoral-mis-au-numerique)** — Cameroon Tribune, 18 November 2026
-
-The Littoral regional centre of Cameroon's public procurement regulator began training 20 procurement actors in Douala on 16 November 2026. The course covers the Pridesoft e-procurement system, with the aim of better tracking of procedures and stronger transparency.
-
-</div>
-
-</div>
-
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Chartered accountants' QR-code document verification (myONECCA DF)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -990,20 +739,6 @@ Cape Verde has made electronic booking compulsory for vehicle inspections, under
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Education and health platforms built by SONEMIC and ADETIC (Td-connect, E-Santé, E-éducation, Td-scolar)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Éducation et Santé : la SONEMIC offre du matériel informatique](https://tchadinfos.com/2026/11/17/education-et-sante-la-sonemic-offre-du-materiel-informatique/)** — Tchadinfos, 17 November 2026
-
-Chad's state mining company SONEMIC handed servers, interconnection equipment and security infrastructure to the education ministry and the national digital health programme on 17 November 2026. SONEMIC paid for the equipment itself. It is meant to host platforms including Td-connect, E-Santé, E-éducation and Td-scolar, built with engineers from the ICT agency ADETIC.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Fully online business creation</p>
 
 
@@ -1072,7 +807,6 @@ The steering committee of the Comoros E-administration project met on 26 Novembe
 
 <p class="monthly-story__name">Digital roadmap priority services</p>
 
-
 <div class="bulletin-item" markdown="1">
 
 **[Anatole Collinet Makosso exhorte les administrations à intégrer la cybersécurité dès la conception de leurs projets numériques](https://www.vox.cg/anatole-collinet-makosso-exhorte-les-administrations-a-integrer-la-cybersecurite-des-la-conception-de-leurs-projets-numeriques/)** — Vox Congo, 9 December 2026
@@ -1083,20 +817,6 @@ Opening Congo Cybersecurity Week on 8 December 2026, the Prime Minister asked al
 
 </div>
 
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Public-administration digitalisation task force</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Compte rendu du Conseil des ministres du mercredi 25 novembre 2026](https://sgg.cg/ccm/compte-rendu-cm-25-novembre-2026.pdf)** — Secrétariat général du Gouvernement (République du Congo), 25 November 2026
-
-Congo's Council of Ministers met on 25 November 2026. It heard that about 100 public services are listed for digitalisation. E-Visa is a priority. The meeting also covered the rebasing of national accounts to SNA 2008. Congo is a founding state of WAICO.
-
-</div>
-
-
-</div>
 
 
 
@@ -1116,34 +836,6 @@ Blanche-Gomes mother and child hospital in Brazzaville received a digital portal
 </div>
 
 ## Cote d'Ivoire
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Senate digitised procedures and electronic voting</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire-AIP/ Le vote électronique fait ses premiers pas au Sénat - AIP - Agence Ivoirienne de Presse](https://www.aip.ci/cote-divoire-aip-le-vote-electronique-fait-ses-premiers-pas-au-senat/)** — Agence Ivoirienne de Presse (AIP), 5 November 2026
-
-Côte d'Ivoire's Senate voted electronically for the first time on 5 November 2026, on four bills in Yamoussoukro. Digital attendance and tallying replaced the roll call, and results were declared in under three minutes.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital one-stop window for tourism and leisure (SGAT)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Administration touristique : Les opérateurs pourront désormais effectuer leurs démarches en ligne](https://www.linfodrome.com/societe/127482-administration-touristique-les-operateurs-pourront-desormais-effectuer-leurs-demarches-en-ligne)** — Linfodrome, 11 November 2026
-
-Côte d'Ivoire's Ministry of Tourism and Leisure launched a digital one-stop shop for tourism operators on 10 November 2026. Operators can file and pay for administrative procedures online and track them against a 45-day maximum processing time. It is the first component of the tourism activity management system, piloted in four regional directorates (Linfodrome, 11 November 2026).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1207,6 +899,7 @@ Côte d'Ivoire's single window for vehicles reported on 17 December 2026 that mo
 
 </div>
 
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1266,35 +959,21 @@ Côte d'Ivoire's Hajj Commission has introduced a free online training platform 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic voting in the National Assembly</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Assemblée nationale : Patrick Achi dresse le bilan d’une première année de législature marquée par 42 textes adoptés](https://www.fratmat.info/article/2647574/politique/assemblee-nationale-patrick-achi-dresse-le-bilan-dune-premiere-annee-de-legislature-marquee-par-42-textes-adoptes)** — Fraternite Matin, 31 December 2026
+
+At the close of the session, the president of Côte d'Ivoire's National Assembly named digital transformation among its priorities. He cited the use of artificial intelligence and the prospect of electronic voting.
+
+</div>
+
+</div>
+
 ## Djibouti
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Court of Accounts information-system modernisation (PAIC-GEP)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AMI - Djibouti - Assistance technique a la transformation et a la modernisation des systemes de gouvernance, de controle et de management de la cour des comptes - PAIC-GEP](https://www.afdb.org/en/documents/ami-djibouti-assistance-technique-transformation-98145)** — African Development Bank Group, 2 November 2026
-
-The African Development Bank issued a call for expressions of interest on 2 November 2026 from firms to advise Djibouti's Cour des Comptes. The work covers internal control and risk management, and the digitisation and modernisation of its control processes and information systems. It falls under the PAIC-GEP project.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Memorandum with ASAN Service on public-service digitisation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Administration numérique : Djibouti mise sur l’expérience de l’Azerbaïdjan](https://www.wearetech.africa/fr/fils/actualites/tech/administration-numerique-djibouti-mise-sur-l-experience-de-l-azerbaidjan)** — wearetech.africa, 9 November 2026
-
-Djibouti's Ministry of Labour signed an MoU with Azerbaijan's ASAN Service in Baku on 5 November 2026 on sharing expertise in digitalising public services on ASAN's one-stop-centre model. It follows a September 2025 study visit and an October 2025 inventory in which Djibouti listed 503 administrative procedures. Of these, 83 were prioritised for first-phase digitalisation.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1349,56 +1028,6 @@ Djibouti's state daily La Nation is testing eNation, a digital platform for the 
 </div>
 
 ## DR Congo
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Online tax filing (télédéclaration)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[i-impôts DGI RDC : déclarer et payer ses impôts en ligne (guide 2026)](https://lepoint.cd/i-impots-dgi-rdc-declarer-payer-impots-en-ligne/)** — Le Point (lepoint.cd), 13 November 2026
-
-Le Point (lepoint.cd) published a guide on 13 November 2026 to i-impôts, the DR Congo's online tax filing platform. Companies use it to file and pay VAT, payroll tax and corporate tax. On 11 November its sign-up page for individuals was still under development.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">E-Services RDC public-services portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Modernisation de l’administration publique : le Président Tshisekedi demande de renforcer la relation État-administrés - ACP](https://acp.cd/nation/modernisation-de-ladministration-publique-le-president-tshisekedi-demande-de-renforcer-la-relation-etat-administres/)** — Agence Congolaise de Presse (ACP), 19 November 2026
-
-President Tshisekedi opened the second annual public-service conference in Kinshasa on 19 November 2026. He asked for a civil service judged on results and said the new E-Services RDC platform should shorten delays. He asked the government to set responsibilities, means and deadlines for the conference's recommendations.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[RDC : le Gouvernement annonce la création de la plateforme numérique « E-Services RDC » - ACP](https://acp.cd/nation/rdc-le-gouvernement-annonce-la-creation-de-la-plateforme-numerique-e-services-rdc/)** — Agence Congolaise de Presse (ACP), 19 November 2026
-
-On 19 November 2026 the Deputy Prime Minister for the civil service announced E-Services RDC in Kinshasa. The portal publishes the procedures and official fees of public services, in four national languages, French and English. It is available through the Mbulamatari app and is also to list public-sector job openings.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Foreign ministry digital master plan</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[RDC : le numérique doit renforcer la souveraineté nationale, sans créer de nouvelles dépendances (Ministre d’Etat Kayikwamba)](https://acp.cd/nation/rdc-le-numerique-doit-renforcer-la-souverainete-nationale-sans-creer-de-nouvelles-dependances-ministre-detat-kayikwamba/)** — Agence congolaise de presse (ACP), 26 November 2026
-
-The DR Congo foreign ministry moved the deadline of its EU-supported digital master plan from 2030 to 2028, the minister said on 26 November 2026. The roadmap has 27 initiatives on four axes. Electronic mail management is live, and control of data is a priority.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1477,132 +1106,6 @@ DR Congo's state news agency ACP launched a digital newswire in Kinshasa on 30 D
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Integrated digital environmental impact assessment system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Egypt launches digital environmental impact assessment system, ends paper-based applications](https://sis.gov.eg/en/media-center/news/egypt-launches-digital-environmental-impact-assessment-system-ends-paper-based-applications/)** — State Information Service (Egypt), 1 November 2026
-
-Egypt made its digital environmental impact assessment system, IDEIA, mandatory from 1 November 2026. Paper applications have ended, and all files must be submitted and tracked on the platform. Minister Manal Awad presented it as the response to investor complaints about delays and about not knowing a file's status.
-
-</div>
-
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Unified National System for International Cooperation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Foreign Minister: First phase of unified system for int'l cooperation completed ahead of official launch](https://sis.gov.eg/en/media-center/news/foreign-minister-first-phase-of-unified-system-for-intl-cooperation-completed-ahead-of-official-launch/)** — State Information Service, 4 November 2026
-
-Egypt's foreign ministry said on 4 November 2026 that the first phase of the Unified National System for International Cooperation is complete and its official launch is being prepared. The e-government platform tracks development financing and projects from negotiation to implementation. It links ministries and beneficiary bodies with development partners.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Notarisation and real-estate registry services on Digital Egypt</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[22 خدمة إلكترونية للشهر العقاري، أبرزها التوكيلات والإقرارات](https://www.vetogate.com/5767586)** — بوابة فيتو, 9 November 2026
-
-Vetogate reported on 9 November 2026 that Egypt's Digital Egypt platform offers about 22 notarial and real estate registry services. Of these, 16 are notarisation services and 6 are real estate registry services, including official powers of attorney and declarations. The Ministry of Justice is expanding the mechanisation of these transactions to cut crowding at notary offices.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[بصمة الوجه وشهادة توقيع.. آلية التحقق من الهوية عند إصدار التوكيلات عن بُعد](https://www.youm7.com/story/2026/11/11/%D8%A8%D8%B5%D9%85%D8%A9-%D8%A7%D9%84%D9%88%D8%AC%D9%87-%D9%88%D8%B4%D9%87%D8%A7%D8%AF%D8%A9-%D8%AA%D9%88%D9%82%D9%8A%D8%B9-%D8%A2%D9%84%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%AD%D9%82%D9%82-%D9%85%D9%86-%D8%A7%D9%84%D9%87%D9%88%D9%8A%D8%A9-%D8%B9%D9%86%D8%AF-%D8%A5%D8%B5%D8%AF%D8%A7%D8%B1/7612009)** — Youm7, 11 November 2026
-
-Egypt's remote general power-of-attorney service on the Digital Egypt platform checks a face scan from the digital identity app against state biometric records. It then issues a one-time remote e-signature certificate for each transaction, on infrastructure built by ITIDA, Youm7 reported on 11 November 2026. The launch date has not been stated.
-
-</div>
-
-
-</div>
-
-
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Company e-incorporation portal (investment authority)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[الهيئة العامة للاستثمار تتابع الاستعدادات لتطوير منظومة التأسيس الإلكتروني للشركات](https://www.investinegypt.gov.eg/Arabic/NewsAndEvents/News/Pages/%D8%A7%D9%84%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D9%84%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1-%D8%AA%D8%AA%D8%A7%D8%A8%D8%B9-%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%B9%D8%AF%D8%A7%D8%AF%D8%A7%D8%AA-%D9%84%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%84%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA.aspx)** — الهيئة العامة للاستثمار والمناطق الحرة, 11 November 2026
-
-Egypt's investment authority reviewed preparations to upgrade electronic company incorporation, including SMS tracking and automated document checks (November 2026). It said earlier work had cut daily investor visits from 500 to 175 and paper use by 60%.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[«الاستثمار» تنتهي من تطوير منظومة تأسيس الشركات إلكترونيًا](https://www.youm7.com/story/2026/12/29/%C2%AB%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%C2%BB-%D8%AA%D9%86%D8%AA%D9%87%D9%8A-%D9%85%D9%86-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D9%8B%D8%A7/7672606)** — Youm7, 29 December 2026
-
-Egypt's investment authority, GAFI, has finished developing its electronic company incorporation system, the investment ministry announced. It offers applications at any hour, electronic signature and payment, an AI assistant and links to 12 public bodies.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Online seafarer passport and certificate services</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Egypt to launch online seafarer passport and certificate services Thursday](https://sis.gov.eg/en/media-center/news/egypt-to-launch-online-seafarer-passport-and-certificate-services-thursday/)** — State Information Service, 18 November 2026
-
-The transport minister announced that Egypt's maritime safety authority would offer online issuance and renewal of seafarer passports and some certificates from Thursday 19 November 2026. There are no extra fees. Users can verify certificates by QR code, and more services are to follow gradually.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Economic Entities Platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Egypt to launch unified digital platform for economic entities in 2027](https://sis.gov.eg/en/media-center/news/egypt-to-launch-unified-digital-platform-for-economic-entities-in-2027/)** — State Information Service (Egypt), 26 November 2026
-
-Egypt's investment minister spoke to Turkish investors. He said a single digital platform for business approvals and licences will launch in 2027.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital visa-on-arrival system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Egypt launches digital visa on arrival](https://www.itweb.africa/article/egypt-launches-digital-visa-on-arrival/rW1xL75nkjEMRk6m)** — ITWeb Africa, 30 November 2026
-
-An ITWeb Africa report of 30 November 2026 describes Cairo International Airport's digital visa on arrival. It cites 33 self-service kiosks across three terminals and eligibility for citizens of 118 countries. The standard fee of USD 36 is due to rise to USD 39 in January 2027, and expansion to further airports is planned from March 2027.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Egypt Sets Airport Rollout Dates for New Digital Visa System](https://techafricanews.com/2026/11/30/egypt-digital-visa-system-airport-rollout-dates/)** — Tech Africa News, 30 November 2026
-
-A Tourism Ministry circular reported on 30 November 2026 sets dates for extending Egypt's digital visa on arrival beyond Cairo, where it launched on 1 August 2026. Cairo Sphinx and Alexandria airports follow from 1 March 2027, and Luxor and Aswan from 1 October 2027. A QR code valid for seven days replaces the paper visa sticker.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Tax Authority VAT return auto-fill from e-invoices</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1667,6 +1170,7 @@ The Digital Egypt platform now offers three more labour ministry services. Worke
 
 
 
+
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Judicial AI transcription system</p>
@@ -1702,6 +1206,7 @@ Egypt's labour ministry added three services on the Digital Egypt platform, brin
 </div>
 
 </div>
+
 
 
 
@@ -1791,36 +1296,83 @@ Youm7 reported in December 2026 that electronic services have eased crowding at 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Company e-incorporation portal (investment authority)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[«الاستثمار» تنتهي من تطوير منظومة تأسيس الشركات إلكترونيًا](https://www.youm7.com/story/2026/12/29/%C2%AB%D8%A7%D9%84%D8%A7%D8%B3%D8%AA%D8%AB%D9%85%D8%A7%D8%B1%C2%BB-%D8%AA%D9%86%D8%AA%D9%87%D9%8A-%D9%85%D9%86-%D8%AA%D8%B7%D9%88%D9%8A%D8%B1-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%AA%D8%A3%D8%B3%D9%8A%D8%B3-%D8%A7%D9%84%D8%B4%D8%B1%D9%83%D8%A7%D8%AA-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D9%8B%D8%A7/7672606)** — Youm7, 29 December 2026
+
+Egypt's investment authority, GAFI, has finished developing its electronic company incorporation system, the investment ministry announced. It offers applications at any hour, electronic signature and payment, an AI assistant and links to 12 public bodies.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Public Prosecution services on the Ana Vodafone app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[حصاد 2026.. النيابة العامة تطلق خدماتها الرقمية عبر تطبيق أنا فودافون](https://www.youm7.com/story/2026/12/30/حصاد-2026-النيابة-العامة-تطلق-خدماتها-الرقمية-عبر-تطبيق-أنا/7674690)** — Youm7, 30 December 2026
+
+A year-end review recalls that Egypt's public prosecution began offering digital services through the Ana Vodafone app in July 2026. Partners were the communications ministry, Vodafone Egypt and e-finance.
+
+</div>
+
+</div>
+
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Financial Regulatory Authority carbon-footprint reporting platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**["الرقابة المالية" تطلق منصة تقارير البصمة الكربونية للقطاع المالي غير المصرفي](https://www.youm7.com/story/2026/12/31/الرقابة-المالية-تطلق-منصة-تقارير-البصمة-الكربونية-للقطاع-المالي-غير/7675543)** — Youm7, 31 December 2026
+
+Egypt's Financial Regulatory Authority has opened an online platform for carbon footprint reports from non-bank financial firms. It also moved the deadline for 2025 reports and emissions offsets from 31 December 2026 to 31 March 2027.
+
+</div>
+
+</div>
+
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Unified Digital Justice Strategy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير العدل من قنا: رقمنة المحاكم بالكامل بحلول 2030.. فيديو](https://www.youm7.com/story/2026/12/31/وزير-العدل-من-قنا-رقمنة-المحاكم-بالكامل-بحلول-2030-فيديو/7675646)** — Youm7, 31 December 2026
+
+Egypt's justice minister said the government plans to finish digitising the judicial system by 2030. He linked the work to a presidential instruction to digitise courts nationwide.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Unified service window in courts</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير العدل يتابع تطبيق الشباك الموحد بمحكمة الأقصر.. ويؤكد تيسير الإجراءات](https://www.youm7.com/story/2026/12/31/وزير-العدل-يتابع-تطبيق-الشباك-الموحد-بمحكمة-الأقصر-ويؤكد-تيسير/7675210)** — Youm7, 31 December 2026
+
+Egypt's justice minister visited Luxor's court of first instance to check how its single-window system is working. He said it aims to make services easier and cut time and paperwork.
+
+</div>
+
+</div>
+
 ## Equatorial Guinea
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Securiport border-control modernisation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[El Gobierno avanza en las negociaciones con Securiport para la modernización del sistema de control fronterizo](https://www.guineaecuatorialpress.com/noticias/el_gobierno_avanza_en_las_negociaciones_con_securiport_para_la_modernizacion_del_sistema_de_control_fronterizo)** — Government of Equatorial Guinea, 5 November 2026
-
-Equatorial Guinea's Vice-President chaired a government review on 3 November 2026 of the fees US firm Securiport proposed to modernise border control. He asked for its earlier contracts to compare terms. He recommended a pilot at the Malabo and Bata airports before any wider extension.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SIGF civil-service management system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Guinea Ecuatorial prepara un registro único y biométrico para los funcionarios del Estado](https://www.guineaecuatorialpress.com/noticias/guinea_ecuatorial_prepara_un_registro_unico_y_biometrico_para_los_funcionarios_del_estado)** — Oficina de Información y Prensa de Guinea Ecuatorial, 9 November 2026
-
-Equatorial Guinea's Treasury presented the SIGEF civil-servant management system on 9 November 2026. Built with Morocco's M2M, it rests on a single biometric register of state employees. A multiservice identity card can also carry payroll payment, to help control the wage bill.
-
-</div>
-
-</div>
-
 
 <div class="monthly-story" markdown="1">
 
@@ -1870,35 +1422,6 @@ Eritrea's consulate in Frankfurt has issued notices on using its online portal f
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Company registration through the government portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digital company registrations plunge 70%](https://www.eswatiniobserver.com/digital-company-registrations-plunge-70/)** — Eswatini Observer, 3 November 2026
-
-Eswatini's commerce ministry reports 632 online company registrations in the second quarter of 2026/27, against 2,127 a year earlier. The report cites network connectivity problems and manual processes. Total registrations fell from 952 to 790.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Online passport applications</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[HOME AFFAIRS GOES DIGITAL TO CUT COSTS](https://eswatinipositivenews.online/home-affairs-goes-digital-to-cut-costs/)** — Eswatini Positive News, 6 November 2026
-
-Eswatini's Home Affairs Minister Pholile Shakantu told the portfolio committee that passport applications are moving online. She said eVisa issuance and scanning at points of entry are ready (Eswatini Positive News, 6 November 2026). She cited lower costs and shorter queues under budget constraints.
-
-</div>
-
-</div>
-
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Eswatini Electronic Government Procurement System</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1912,34 +1435,6 @@ The head of Eswatini's procurement regulator said artificial intelligence could 
 </div>
 
 ## Ethiopia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic Government Procurement (e-GP) system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Addis Abeba Charges Bidders for E-tender Files](https://addisfortune.news/addis-abeba-charges-bidders-for-e-tender-files)** — Addis Fortune, 1 November 2026
-
-Addis Ababa's city administration now charges bidders 200 to 2,000 birr to download tender documents from its electronic procurement platform. The documents were free during a year-long pilot. The platform runs in 60 institutions, and 54 more are expected to join this fiscal year.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Ethiopian e-Services portal (eservices.gov.et)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ethiopian Government Electronic Services](https://www.eservices.gov.et/en)** — Government of Ethiopia, eServices portal, 1 November 2026
-
-Ethiopia's government eServices portal, captured in November 2026, offers public services through a single account. Users sign in with national ID authentication. They can pay online and download certificates.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1969,6 +1464,8 @@ Germany's KfW is recruiting consultants to redesign credit processes at the Deve
 
 </div>
 
+
+
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Addis Ababa officials' electronic asset registration</p>
@@ -1987,43 +1484,13 @@ Addis Ababa's anti-corruption commission says 422 public services in the city ar
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">CPPF BAANA portal for the school allowance</p>
+<p class="monthly-story__name">Electronic monitoring of offenders</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Allocation de rentrée scolaire 2027-2028 : la CPPF accélère sa révolution numérique](https://www.gabonreview.com/allocation-de-rentree-scolaire-2027-2028-la-cppf-accelere-sa-revolution-numerique/)** — GabonReview, 6 November 2026
+**[Surpopulation carcérale et bracelet électronique : le Gabon prépare l’exécution des peines hors de prison](https://www.gabonreview.com/surpopulation-carcerale-et-bracelet-electronique-le-gabon-prepare-lexecution-des-peines-hors-de-prison/)** — GabonReview, 6 December 2026
 
-Gabon's civil-service pension and family fund (CPPF) opened collection of school certificates for the 2027-2028 school allowance on 5 November 2026. Parents and heads enter them online on the BAANA platform. Greater Libreville goes paperless, and the campaign closes on 1 February 2027. The previous round covered 71,412 beneficiaries and XAF 4.36 billion.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gabon/Prestations familiales/Mouila : la CPPF sensibilise les agents publics au nouveau mode de gestion des certificats de scolarité - AGP - Agence Gabonaise de Presse](https://agpgabon.ga/gabon-prestations-familiales-mouila-la-cppf-sensibilise-les-agents-publics-au-nouveau-mode-de-gestion-des-certificats-de-scolarite/)** — AGP - Agence Gabonaise de Presse, 17 November 2026
-
-The state employees' pension and family benefits fund (CPPF) held a briefing in Mouila on 17 November 2026 on its Baana platform. School certificates must be completed online, and the platform was launched nationwide on 16 November 2026. A provincial official said no manual certificate would be approved for Mouila pupils this year.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gabon/Prestations familiales/Koulamoutou : la CPPF prépare la digitalisation du paiement des frais de rentrée scolaire dès 2027 - AGP - Agence Gabonaise de Presse](https://agpgabon.ga/gabon-prestations-familiales-koulamoutou-la-cppf-prepare-la-digitalisation-du-paiement-des-frais-de-rentree-scolaire-des-2027/)** — AGP - Agence Gabonaise de Presse, 18 November 2026
-
-The pensions and family benefits fund CPPF briefed school heads in Koulamoutou on 18 November 2026. From 2027, school-start fees for pensioners' children are to be paid digitally. Parents and schools in areas with internet coverage must register on the Baana platform.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National monitoring and evaluation guide on SNISE</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Le Gabon se dote d’un Guide national de suivi-évaluation des projets de développement](https://www.gabonews.com/fr/actus/infrastructures/article/le-gabon-se-dote-d-un-guide-national-de-suivi)** — Gabonews, 13 November 2026
-
-Gabon's Commissariat général au Plan presented a national monitoring-and-evaluation guide for policies, programmes and projects on 11 November 2026, prepared with UNDP. The guide is to run on SNISE, a module of the SIGIP public-investment management system. Field data would be collected digitally on tablets using KoboToolbox.
+The Gabonese Electronic Monitoring Centre presented a national electronic tagging scheme for offenders to the justice minister on 4 December 2026. A commission is drafting the enabling law. The plan involves a CFA 3 billion operator investment, a Libreville pilot and transfer to the state after ten years.
 
 </div>
 
@@ -2035,45 +1502,9 @@ Gabon's Commissariat général au Plan presented a national monitoring-and-evalu
 
 <div class="bulletin-item" markdown="1">
 
-**[Projet Gabon Digital : Le Ministère de la Fonction Publique et la Banque mondiale examinent les avancées et les perspectives de mise en œuvre du SIGRH](https://fonction-publique.gouv.ga/projet-gabon-digital-le-ministere-de-la-fonction-publique-et-la-banque-mondiale-examinent-les-avancees-et-les-perspectives-de-mise-en-oeuvre-du-sigrh/)** — Ministère de la Fonction publique et du Renforcement des capacités (Gabon), 19 November 2026
-
-Gabon's civil-service minister, Laurence Ndong, met the World Bank's representative in Libreville on 19 November 2026, during its mid-term review of Gabon Digital. She asked to start building the integrated HR system SIGRH in December 2026. She wants a pilot from March 2027 and operation by the end of 2027.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Digitalisation de l'Administration publique : Le Gouvernement accélère la mise en œuvre du SIGRH et mise sur les jeunes talents gabonais](https://fonction-publique.gouv.ga/digitalisation-de-ladministration-publique-le-gouvernement-accelere-la-mise-en-oeuvre-du-sigrh-et-mise-sur-les-jeunes-talents-gabonais/)** — Ministère de la Fonction publique (Gabon), 10 December 2026
 
 Gabon's civil service and digital economy ministers set 2027 for the World Bank-funded public service human resources system to go live. A planned hackathon is to recruit 12 IT staff from 200 young candidates.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">REGULATOUR platform for artisans' procedures</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gabon/Digitalisation : « REGULATOUR », une solution numérique pour moderniser le secteur artisanal](https://agpgabon.ga/gabon-digitalisation-regulatour-une-solution-numerique-pour-moderniser-le-secteur-artisanal/)** — Agence Gabonaise de Presse, 28 November 2026
-
-Gabon's ministers for the digital economy and for tourism and crafts presented REGULATOUR on 27 November 2026. The platform, built by the national digital infrastructure agency, is meant to simplify artisans' administrative procedures. The date and venue of its official launch have not been announced.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic monitoring of offenders</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Surpopulation carcérale et bracelet électronique : le Gabon prépare l’exécution des peines hors de prison](https://www.gabonreview.com/surpopulation-carcerale-et-bracelet-electronique-le-gabon-prepare-lexecution-des-peines-hors-de-prison/)** — GabonReview, 6 December 2026
-
-The Gabonese Electronic Monitoring Centre presented a national electronic tagging scheme for offenders to the justice minister on 4 December 2026. A commission is drafting the enabling law. The plan involves a CFA 3 billion operator investment, a Libreville pilot and transfer to the state after ten years.
 
 </div>
 
@@ -2128,34 +1559,6 @@ Gabon's ports office commissioned a vessel traffic system at Owendo port on 17 D
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">SICPA Digital Market Intelligence fuel-surveillance platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gambia Revenue Authority Collecting Revenue for National Development](https://www.gra.gm/news/7a597617-e44d-11f1-96d0-029254d29bb1)** — Gambia Revenue Authority, 19 November 2026
-
-The Gambia Revenue Authority said on 19 November 2026 that a delegation visited SICPA in Switzerland from 16 to 20 November. SICPA holds a 2023 concession in The Gambia; topics included mobile-money onboarding for revenue monitoring, tax-stamp authentication and fuel testing. SICPA's AI-assisted fuel surveillance platform is not yet deployed there.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Integrated Digital Cabinet Management System</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[GICTA develops digital cabinet system to cut meeting hours, boost efficiency](https://thepoint.gm/africa/gambia/national-news/gicta-develops-digital-cabinet-system-to-cut-meeting-hours-boost-efficiency)** — The Point, 27 November 2026
-
-The Gambia's GICTA unveiled a prototype Integrated Digital Cabinet Management System, built in-house, on 25 November 2026. It came at the close of a WARDIP-funded software engineering course for 17 government staff. The Director General put its cost under USD 150,000, against USD 1-5m through international procurement.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Election digitalisation for the December 2026 polls</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2204,76 +1607,6 @@ The Gambia's Commissioner of Customs told The Standard that ASYCUDA World and a 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Ghana.gov services portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Contract Award: Design, Development, Operations and Maintenance of the eGovernment Digital Services Platform (GH-MOCDTI-535504-NC-RFB), Ghana Digital Acceleration Project P176126](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00478518)** — World Bank (procurement notice OP00478518, for the Ministry of Communication, Digital Technology and Innovations, Ghana), 1 November 2026
-
-A World Bank notice records that the contract for Ghana's eGovernment digital services platform was awarded on 21 October 2026. C-BRAINS A/S, with Omni Strategies, won at GHS 76,103,721.44. Tata was evaluated at GHS 96.1 million. The project is the Ghana Digital Acceleration Project.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Mandatory online health declaration for arriving travellers</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Travelling to Ghana? New mandatory health declaration rule takes effect next week](https://www.graphic.com.gh/news/general-news/travelling-to-ghana-new-mandatory-health-declaration-rule-takes-effect-next-week.html)** — Graphic Online, 7 November 2026
-
-Ghana will require every arriving traveller to file an online Mandatory Health Declaration Form from 12 November 2026, Graphic Online reported on 7 November. Travellers must complete it on the Ghana Health Service portal before embarking, for public-health surveillance. The announcement says nothing on how the data are kept, shared or protected.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Petroleum Commission digital permit application platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ghana Petroleum Commission introduces Digital Permit Platform to improve oil sector operations](https://www.myjoyonline.com/ghana-petroleum-commission-introduces-digital-permit-platform-to-improve-oil-sector-operations/)** — MyJoyOnline, 11 November 2026
-
-Ghana's Petroleum Commission introduced a Digital Permit Application Platform to replace paper permit applications in the upstream petroleum sector. Chief executive Emeafa Hardcastle announced it at the Commission's 2026 Local Content Conference in Takoradi (MyJoyOnline, 11 November 2026).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">IMANI public portal scorecard</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digitising the Till While Leaving the Rulebook in the Dark](https://imaniafrica.org/2026/11/digitising-the-till-while-leaving-the-rulebook-in-the-dark/)** — IMANI Africa, 12 November 2026
-
-The think tank IMANI Africa published an audit in November 2026 of 20 Ghanaian government and assembly portals. They were scored out of 12.0 on six digital public infrastructure pillars. The Food and Drugs Authority ranked highest at 11.5. The author argues that agencies have digitised fee collection while leaving laws and procedures poorly published.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Non-Tariff Barriers Reporting and Resolution Platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Trade Minister launches digital platform to tackle trade barriers in Ghana](https://www.myjoyonline.com/trade-minister-launches-digital-platform-to-tackle-trade-barriers-in-ghana/)** — MyJoyOnline, 26 November 2026
-
-Ghana's Trade Minister, Elizabeth Ofosu-Adjare, launched the National Non-Tariff Barriers Reporting and Resolution Platform. Traders can report barriers by web portal, WhatsApp, social media and USSD, and the platform uses AI to process complaints. She also inaugurated an NTB Resolution Committee and thanked TradeMark Africa, the African Development Bank and the European Union for support.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">National Digital Conformity Assessment Programme (Ghana Standards Authority)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2311,6 +1644,7 @@ Ghana's communications minister said on 16 December 2026 that 372 of the 384 gov
 Ghana Immigration Service said in December 2026 that evisa.immigration.gov.gh is its only official eVisa portal. It warned that applications and payments made through third-party sites cannot be tracked or verified.
 
 </div>
+
 
 </div>
 
@@ -2386,6 +1720,30 @@ Ghana had 1.12 million international arrivals from January to September 2026, up
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[GTA to introduce electronic licensing for selected tourism businesses in 2027](https://www.myjoyonline.com/gta-to-introduce-electronic-licensing-for-selected-tourism-businesses-in-2027/)** — MyJoyOnline, 31 December 2026
+
+The Ghana Tourism Authority says selected tourism businesses will have to use electronic licensing from 2027. It will register them on the Ghana Tourism Information System.
+
+</div>
+
+</div>
+
+
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">NACOC Intelline public drug-trafficking reporting platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[NACOC to launch ‘NACOC Intelline’ platform to boost public participation in fight against drug trafficking](https://www.myjoyonline.com/nacoc-to-launch-nacoc-intelline-platform-to-boost-public-participation-in-fight-against-drug-trafficking/)** — MyJoyOnline, 30 December 2026
+
+Ghana's Narcotics Control Commission plans to launch NACOC Intelline, a platform for the public to report suspected drug trafficking. Details of the launch and how it will work are still to be announced.
+
+</div>
+
 </div>
 
 ## Guinea
@@ -2396,14 +1754,6 @@ Ghana had 1.12 million international arrivals from January to September 2026, up
 
 <div class="bulletin-item" markdown="1">
 
-**[Fin des travaux de l’Atelier sur l’efficacité des marchés publics dans la santé et l’éducation](https://planete224.com/2026/11/12/fin-des-travaux-de-latelier-sur-lefficacite-des-marches-publics-dans-la-sante-et-leducation/)** — Planète 224, 12 November 2026
-
-Guinea's procurement control directorate, the DGCMP, set 1 January 2027 as a deadline. From that date all procurement award and control processes are to run through the Télémo e-procurement platform. It announced this at the close of a workshop in Conakry on 10 and 11 November 2026. The workshop validated UNICEF-backed studies of procurement efficiency in health and education.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Accès aux marchés publics et utilisation de Télémo : l’ARMP forme les adhérents de la CCIAG](https://armpguinee.org/acces-aux-marches-publics-et-utilisation-de-telemo-larmp-forme-les-adherents-de-la-cciag/)** — Autorité de Régulation des Marchés Publics, 5 December 2026
 
 Guinea's procurement regulator and chamber of commerce trained businesses on access to public contracts on 3 December 2026. The session covered Télémo, the electronic bidding platform whose use has been mandatory since 21 September 2026.
@@ -2411,7 +1761,6 @@ Guinea's procurement regulator and chamber of commerce trained businesses on acc
 </div>
 
 </div>
-
 
 <div class="monthly-story" markdown="1">
 
@@ -2505,6 +1854,34 @@ Guinea's advertising office says it is setting up a digital platform that gives 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online ferry ticketing at the Société navale guinéenne (billetfacile)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fêtes de fin d’année : la SNG déploie un dispositif spécial pour desservir les îles de Kassa, Soro et Room](https://mediaguinee.com/2026/12/fetes-de-fin-dannee-la-sng-deploie-un-dispositif-special-pour-desservir-les-iles-de-kassa-soro-et-room/)** — Mediaguinee, 30 December 2026
+
+Guinea's national shipping company, SNG, is taking island ferry bookings and ticket sales online through the billetfacile platform. The arrangement covers the festive season from 24 December 2026 to 4 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Walibhankhi, the employment ministry's Maison du Travail</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinée : le METPS présente son bilan 2026, lance « Walibhankhi » et dévoile ses ambitions pour 2027](https://mediaguinee.com/2026/12/guinee-le-metps-presente-son-bilan-2026-lance-walibhankhi-et-devoile-ses-ambitions-pour-2027/)** — Mediaguinee, 31 December 2026
+
+Guinea's employment, labour and social protection ministry launched Walibhankhi, a Maison du Travail platform. It is meant to give job seekers, employers and workers access to services and information.
+
+</div>
+
+</div>
+
 ## Guinea-Bissau
 
 <div class="monthly-story" markdown="1">
@@ -2525,50 +1902,13 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Copyright royalty collection on eCitizen</p>
+<p class="monthly-story__name">Digital Transformation Centre II programme</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[E-citizen royalty system fully operational as MPs seeks accountability](https://sports.thestar.ke/news/2026-11-04-e-citizen-royalty-system-fully-operational-as-mps-seeks-accountability)** — The Star (Kenya), 4 November 2026
+**[Kenya & EU partners launch Phase II of Digital Transformation Center to accelerate inclusive digital economy](https://hapakenya.com/2026/12/02/kenya-eu-partners-launch-phase-ii-of-digital-transformation-center-to-accelerate-inclusive-digital-economy/)** — HapaKenya, 2 December 2026
 
-Kenya's Directorate of eCitizen told the National Assembly's Sports and Culture Committee that copyright royalty collection now runs fully through eCitizen. The National Treasury remits collections twice a week to licensed collective management organisations, split 70% royalties and 30% administration. PAVRISK was named the only fully compliant organisation; the hearing date is not stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">e-Government Procurement system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[IPF and Treasury Review Kenya’s Electronic Government Procurement (e-GP) Progress as Reform enters Second Year - Institute of Public Finance](https://ipfglobal.or.ke/ipf-and-treasury-review-kenyas-electronic-government-procurement-e-gp-progress-as-reform-enters-second-year/)** — Institute of Public Finance Kenya, 4 November 2026
-
-Treasury Cabinet Secretary John Mbadi told a partners' meeting with the Institute of Public Finance on 4 November 2026 that Kenya's eGP system has onboarded over 1,500 procuring entities and 45,000 suppliers. Contracts worth about KSh 18.3 billion have been processed through it. He set four priorities for the next phase of the reform.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Alarm as 95pc State entities shun e-procurement system](https://www.businessdailyafrica.com/bd/economy/alarm-as-95pc-state-entities-shun-e-procurement-system-11215870)** — Business Daily, 15 November 2026
-
-More than 95% of Kenyan state entities have not taken up the electronic system for tendering, Business Daily reported. National Treasury data showed 1,546 procuring entities on the platform at the end of June 2026.
-
-</div>
-
-</div>
-
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Kenya Sovereign Open Source Digital Stack (KenStack)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya Joins the Digital Public Goods Alliance](https://www.digitalpublicgoods.net/blog/kenya-joins-the-digital-public-goods-alliance)** — Digital Public Goods Alliance, 18 November 2026
-
-Kenya's Ministry of Information, Communications and the Digital Economy joined the Digital Public Goods Alliance, announced in Paris on 18 November 2026. Its roadmap raises open-source training from 70 to over 200 civil servants. It deploys the KenStack sovereign open-source stack at the Konza National Data Centre. It nominates two homegrown solutions for assessment against the DPG Standard.
+Phase II of the Digital Transformation Center in Kenya was launched with Germany, France, Estonia and the European Union, with the Cabinet Secretary for Information, Communications and the Digital Economy officiating. The phase runs from 2026 to 2029 and covers AI and data governance, digital jobs and digital public infrastructure. GIZ, ESTDEV and Expertise France are the implementers.
 
 </div>
 
@@ -2577,14 +1917,6 @@ Kenya's Ministry of Information, Communications and the Digital Economy joined t
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Election technology tender award to Miru Systems</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya court asked to block Smartmatic election tech award](https://www.biometricupdate.com/202611/kenya-court-asked-to-block-smartmatic-election-tech-award)** — Biometric Update, 26 November 2026
-
-Kenya's High Court agreed to hear urgently a petition against the IEBC's award of a KSh 17.6 billion (USD 136 million) election technology contract to Smartmatic. The petition cites a US bribery indictment and a rival bid KSh 3 billion lower. Directions are set for 30 November.
-
-</div>
 
 
 
@@ -2630,40 +1962,21 @@ Kenya's procurement review board has dismissed challenges by Smartmatic and Laxt
 
 </div>
 
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">High Court petition on eCitizen collections (HCCHRPET/E015/2026)</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[High Court orders banks, agencies to preserve eCitizen records in Sh9.4 billion probe](https://eastleighvoice.co.ke/news/428879/high-court-orders-banks-agencies-to-preserve-ecitizen-records-in-sh94-billion-probe)** — The Eastleigh Voice, 27 November 2026
+**[Long road to 2027 election technology provider: Inside five legal battles over Sh14.3bn bid](https://nation.africa/kenya/news/2027-election-technology-legal-battles-over-sh14-3bn-bid--11264348)** — Daily Nation, 30 December 2026
 
-Kenya's High Court ordered agencies, banks and private entities linked to eCitizen to preserve the platform's collection, settlement and disbursement records on 26 November 2026. A petition queries about KSh 9.4 billion, including KSh 6.3 billion through Pesaflow and Equity Bank accounts. The hearing is set for 16 December 2026.
-
-</div>
+Kenya's electoral commission has faced five challenges to its Sh14.3 billion election technology tender, leaving procurement about three months behind. The procurement review board has cleared it to proceed with Miru Systems.
 
 </div>
 
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital Transformation Centre II programme</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Second Phase of the Digital Transformation Centre (DTC) Kenya Officially Launched](https://ict.go.ke/second-phase-digital-transformation-centre-dtc-kenya-officially-launched)** — Kenya Ministry of Information, Communications and the Digital Economy, 30 November 2026
+**[Six legal battles later, IEBC’s Sh14.3bn elections technology deal faces fresh hurdle](https://nation.africa/kenya/news/politics/iebc-2027-elections-technology-deal-faces-fresh-hurdle-11266024)** — Daily Nation, 31 December 2026
 
-Kenya's Cabinet Secretary for Information, Communications and the Digital Economy, William Kabogo Gitau, launched the second phase of the Digital Transformation Centre on 30 November 2026. Envoys of the European Union, France, Estonia and Germany attended. Phase one began in May 2023 with three partners.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya & EU partners launch Phase II of Digital Transformation Center to accelerate inclusive digital economy](https://hapakenya.com/2026/12/02/kenya-eu-partners-launch-phase-ii-of-digital-transformation-center-to-accelerate-inclusive-digital-economy/)** — HapaKenya, 2 December 2026
-
-Phase II of the Digital Transformation Center in Kenya was launched with Germany, France, Estonia and the European Union, with the Cabinet Secretary for Information, Communications and the Digital Economy officiating. The phase runs from 2026 to 2029 and covers AI and data governance, digital jobs and digital public infrastructure. GIZ, ESTDEV and Expertise France are the implementers.
+Kenya's High Court stopped the electoral commission signing its Sh14.3 billion election technology contract with Miru Systems. The stay holds while Smartmatic's judicial review is pending, with a mention set for 12 January 2027.
 
 </div>
 
@@ -2810,80 +2123,6 @@ The IMF's 2026 Article IV statement on Lesotho followed a staff visit from 25 No
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Revenue authority public revenue dashboard</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[LRA Commissioner General Highlights Revenue Growth, Accountability and Digital Reforms at ATAF Meetings](https://knewsonline.com/lra-commissionergeneral-highlights-revenue-growth-accountability-and-digital-reforms-at-ataf-meetings)** — Knews Liberia, 8 November 2026
-
-The Liberia Revenue Authority showed a public revenue dashboard and an AI virtual taxpayer assistant, Fatu, at the African Tax Administration Forum meetings in Cairo, reported on 8 November 2026. The dashboard gives monthly collections by revenue category and tax type. Commissioner General James Dorbor Jallah said collections rose from US$612 million in 2023 to US$848 million in 2025.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Anti-Corruption Commission public accountability dashboard</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[LACC Launches Anti-Corruption Dashboard](https://www.thenewdawnliberia.com/lacc-launches-anti-corruption-dashboard/)** — The New Dawn, 12 November 2026
-
-The Liberia Anti-Corruption Commission launched a public accountability dashboard on 11 November 2026, due to become operational in 2027. It is to bring together audit findings, procurement compliance, investigations, prosecutions and asset declarations. The work sits under the World Bank-supported GREAT Project. The PPCC, the General Auditing Commission and the Public Accounts Committee are to be trained to feed it.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">New York consulate online payment for consular services</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Liberia’s New York Consulate Introduces Online Payment for Services](https://www.thenewdawnliberia.com/liberias-new-york-consulate-introduces-online-payment-for-services/)** — The New Dawn Liberia, 16 November 2026
-
-Liberia's Consulate General in New York now takes online payment through its website for all consular services. These include visas, new and renewed passports, laissez-passer, document legalisation and authentication, and birth affidavits.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Online mineral licence application system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[MME Trains, Certifies Geologists, Mining Consultancy Firms on Licensing Procedures](https://www.liberianobserver.com/news/mme-trains-certifies-geologists-mining-consultancy-firms-on-licensing-procedures/article_0216311d-d201-42e2-b3c4-c0080794ab97.html)** — Liberian Observer, 16 November 2026
-
-The Ministry of Mines and Energy says its online mining licence and permit system is fully operational. It trained and certified geologists and consultancy firms on the platform. The training also covered the Revenue Authority's online payment system.
-
-</div>
-
-</div>
-
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic government procurement platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Liberia: PPCC Boss Bodger Scott Johnson Honored for Procurement Reforms](https://frontpageafricaonline.com/liberia-ppcc-boss-bodger-scott-johnson-honored-for-procurement-reforms/)** — FrontPageAfrica, 27 November 2026
-
-Bodger Scott Johnson, who heads Liberia's Public Procurement and Concessions Commission, was honoured for procurement reform. The citation credits a 2026 amendment to the procurement law and an electronic procurement system. It says more than US$120 million in government contracts has been awarded through that system.
-
-</div>
-
-</div>
-
-
-
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Online arrival health declaration (poe.nphil.gov.lr)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2954,48 +2193,6 @@ The Liberia Revenue Authority is targeting about US$1.6 billion in collections f
 </div>
 
 ## Libya
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National trade facilitation enquiry point (LTFU)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[إطلاق منصة إلكترونية جديدة لتسهيل التجارة الخارجية في ليبيا](https://alwasat.ly/news/484587)** — Alwasat (Bawabat Al-Wasat), 10 November 2026
-
-Libya's Ministry of Economy and Trade launched the National Trade Facilitation Enquiry Point platform after its pilot phase, reported on 10 November 2026. It is run with the Libya Trade Network. It covers 53 import, export and transit procedures, 140 laws and decisions, 32 international agreements, 1,030 standards and 10 customs ports, and takes online enquiries and complaints.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Unified Digital System for Chambers of Commerce</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[إطلاق المرحلة الثانية من المنظومة الرقمية الموحدة للاتحاد العام لغرف التجارة والصناعة والزراعة](https://lana.gov.ly/post.php?id=370039&lang=ar)** — Libyan News Agency (LANA), 14 November 2026
-
-Libya's Deputy Prime Minister, Salem al-Zadma, launched phase two of the General Union of Chambers of Commerce, Industry and Agriculture's unified digital system in Tripoli on 11 November 2026. He did so with the economy and digital-economy ministers. The launch was at the opening of the second Libyan Permanent Economic Forum.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Single window for foreign-worker and residence procedures</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[وزير العمل والتأهيل يبحث مع رئيس مصلحة الجوازات تفعيل الربط الإلكتروني وتوحيد الإجراءات](https://www.labour.gov.ly/media/news/34)** — Ministry of Labour and Rehabilitation (Libya), 30 November 2026
-
-Libya's labour minister, Ali al-Abed, met the head of the Passports Authority in Tripoli on 30 November 2026. They discussed electronic linkage and data exchange on foreign-labour procedures. The minister cited a proposed single window joining the labour ministry, the passports authority and other bodies. They also discussed residence permits for foreign workers.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -3191,78 +2388,6 @@ Libya's National Oil Corporation and its subsidiaries have discussed linking the
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Maritime Single Window</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[MADAGASCAR : L’APMF LANCE UNE NOUVELLE PHASE DU PROGRAMME "INTEGRATE – MADAGASCAR" POUR LA MISE EN PLACE DU GUICHET UNIQUE MARITIME - Ports Africa](https://portsafrica.com/fr/madagascar-lapmf-lance-une-nouvelle-phase-du-programme-integrate-madagascar-pour-la-mise-en-place-du-guichet-unique-maritime/)** — Ports Africa, 9 November 2026
-
-Madagascar's port and maritime agency, APMF, launched the second phase of INTEGRATE-Madagascar on 9 November 2026. Indonesia is giving technical assistance to set up a Maritime Single Window under the IMO FAL Convention. Experts from both countries are to draft a roadmap by 17 November.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">e-Courrier, the higher education ministry's online mail platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[TRANSFORMATION NUMÉRIQUE – Le ministère de l’Enseignement supérieur ambitionne de traiter 90% des courriers sur la nouvelle plateforme “e-Courrier”](https://www.2424.mg/transformation-numerique-le-ministere-de-lenseignement-superieur-ambitionne-de-traiter-90-des-courriers-sur-la-nouvelle-plateforme-e-courrier)** — 2424.mg, 14 November 2026
-
-Madagascar's Ministry of Higher Education and Scientific Research has put its e-Courrier platform into operation, 2424.mg reported on 14 November 2026. The platform files and tracks administrative mail, and the ministry aims to route about 90% of its mail through it. It is to be extended to the universities.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[E-COURRIER eto amin’ny MESUPRES : Mitohy ny fampiofanana](https://www.mesupres.gov.mg/actualites/detail/659)** — Ministère de l'Enseignement Supérieur et de la Recherche Scientifique (MESUPRES), 18 December 2026
-
-Madagascar's higher-education ministry trained university staff on its e-Courrier document platform from 11 to 18 December 2026. Anosy University is next.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Oniversiten’Anôsy : Mitohy ny fampahafantarana sy fampiofanana momba ny sehatra e-Courrier](https://mesupres.gov.mg/actualites/detail/662)** — MESUPRES (Ministry of Higher Education and Scientific Research, Madagascar), 22 December 2026
-
-Madagascar's higher education ministry completed training for Anosy University staff on its e-Courrier document platform on 22 December 2026. The platform is meant to make official correspondence easier to handle and track.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Transport ministry platform for reporting corruption and irregularities</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[MOBILITÉ URBAINE – Les citoyens invités à signaler les irrégularités dans le secteur des transports via une plateforme numérique](https://www.2424.mg/mobilite-urbaine-les-citoyens-invites-a-signaler-les-irregularites-dans-le-secteur-des-transports-via-une-plateforme-numerique)** — 2424.mg, 17 November 2026
-
-Madagascar's Ministry of Transport and Meteorology opened a free online platform, reported on 17 November 2026, for citizens to report corruption and irregularities in transport. Reports can be anonymous and carry photo or document evidence. They are tracked by code and routed to oversight bodies including the Cour des comptes and Bianco. The minister said it was built in-house at no cost to the state budget.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Integrated public debt management system (SIG-DP)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Dette publique : Lancement du SIG-DP pour renforcer la transparence et l’efficacité des dépenses](https://midi-madagasikara.mg/dette-publique-lancement-du-sig-dp-pour-renforcer-la-transparence-et-lefficacite-des-depenses/)** — Midi Madagasikara, 28 November 2026
-
-Madagascar's Ministry of Economy and Finance launched SIG-DP, an integrated public-debt management system, on 27 November 2026. Built with African Development Bank support, it brings external-financing and domestic-debt data onto one platform. A draft decree would require public entities and executing agencies to use it.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Electronic Modèle n° 1 vehicle certificate on TradeNet</p>
 
 <div class="bulletin-item" markdown="1">
@@ -3289,6 +2414,28 @@ Madagascar's Ministry of Population has adopted BASY EKY, a mobile app for repor
 
 </div>
 
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">e-Courrier, the higher education ministry's online mail platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[E-COURRIER eto amin’ny MESUPRES : Mitohy ny fampiofanana](https://www.mesupres.gov.mg/actualites/detail/659)** — Ministère de l'Enseignement Supérieur et de la Recherche Scientifique (MESUPRES), 18 December 2026
+
+Madagascar's higher-education ministry trained university staff on its e-Courrier document platform from 11 to 18 December 2026. Anosy University is next.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Oniversiten’Anôsy : Mitohy ny fampahafantarana sy fampiofanana momba ny sehatra e-Courrier](https://mesupres.gov.mg/actualites/detail/662)** — MESUPRES (Ministry of Higher Education and Scientific Research, Madagascar), 22 December 2026
+
+Madagascar's higher education ministry completed training for Anosy University staff on its e-Courrier document platform on 22 December 2026. The platform is meant to make official correspondence easier to handle and track.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -3319,29 +2466,6 @@ Madagascar's technical education ministry has put diploma requests online for th
 </div>
 
 ## Malawi
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Malawi National Electronic Procurement System</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PPDA warns public institutions over MANePS compliance](https://mwnation.com/ppda-warns-public-institutions-over-maneps-compliance/)** — Nation Online, 2 November 2026
-
-Malawi's procurement regulator, the PPDA, says government will not fund procurement done outside the MANePS e-procurement system from 1 January 2027. It plans regional support hubs for institutions.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[PPDA tough on registration](https://times.mw/ppda-tough-on-registration/)** — The Times Group, 3 November 2026
-
-Malawi's procurement regulator says vendors not registered on the MANePS e-procurement system by 31 December will be barred. By October 2026, 7,704 suppliers had registered, 9% of them small and medium enterprises.
-
-</div>
-
-</div>
-
 
 <div class="monthly-story" markdown="1">
 
@@ -3425,21 +2549,6 @@ Malawi's state power supplier ESCOM named Ace Holdings preferred bidder for abou
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Digital import certificates for private vehicles</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digitalisation des Attestations d’importation de Véhicules : La Phase pilote lancée](https://gouvernement.ml/digitalisation-des-attestations-dimportation-de-vehicules-la-phase-pilote-lancee/)** — Information Gouvernementale du Mali, 11 November 2026
-
-Mali's trade directorate, the DGCC, launched the pilot phase of digital import certificates for private vehicles on 9 November 2026. The first certificate, no. 2026000001001, was entered and printed in the new system. Customs, the tax services and licensed customs brokers are taking part before the system is extended.
-
-</div>
-
-</div>
-
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Sigui-Dolo driving licence and vehicle registration</p>
 
 <div class="bulletin-item" markdown="1">
@@ -3485,35 +2594,6 @@ Mali's e-Vérif platform, validated on 17 December 2026, is meant to check wheth
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">E-Government Development Index position</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[United Nations E-Government Survey 2026: From Digital Government to Agentic Government (25th Anniversary Edition)](https://desapublications.un.org/file/23141/download)** — United Nations Department of Economic and Social Affairs, 19 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-The UN Department of Economic and Social Affairs published the full 2026 E-Government Survey report on 19 November 2026. It finds 151 of 194 countries in the high or very high groups of the E-Government Development Index and 1.95 billion people in countries below the global average. It has a chapter on agentic government.
-
-</div>
-
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital zakat management platform on Khidmati</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[الزكاة عبر الهاتف: إطلاق منصة رقمية لإدارتها على بوابة «خدماتي»](https://madar.mr/mauritanie/mauritania-digital-zakat-platform-launch-khidmati-20261127)** — Madar, 27 November 2026
-
-Mauritania launched a digital zakat management platform on its Khidmati portal on 27 November 2026. Payers can settle zakat by mobile phone and e-wallet. The platform links to the civil register and the social registry to identify beneficiaries. No user or collection figures were given.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Khdamati remote transactions platform</p>
 
 <div class="bulletin-item" markdown="1">
@@ -3525,6 +2605,7 @@ Two Mauritanian ministers launched a public service and labour portal in Nouakch
 </div>
 
 </div>
+
 
 <div class="monthly-story" markdown="1">
 
@@ -3626,22 +2707,21 @@ Mauritania's digital transformation ministry has opened Kitab, an electronic pla
 
 </div>
 
-## Mauritius
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Electronic Document Management System (e-DMS)</p>
+<p class="monthly-story__name">Digital system for nationality applications</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Fonction publique : Raj Pentiah fixe au 30 novembre la date butoir pour numériser les documents de son ministère](https://www.topfm.mu/actualites/fonction-publique-raj-pentiah-fixe-au-30-novembre-la-date-butoir-pour-numeriser-les-documents-de-son)** — Top FM Mauritius, 29 November 2026
+**[Réunion technique consacrée à la présentation du système numérique de gestion des demandes de nationalité mauritanienne](https://ami.mr/category/Activit%C3%A9s-gouvernementales/article/209926-R%C3%A9union-technique-consacr%C3%A9e-%C3%A0-la-pr%C3%A9sentation-du-syst%C3%A8me-num%C3%A9rique-de-gestion-de)** — Agence Mauritanienne d'Information (AMI), 31 December 2026
 
-Mauritius's public service minister, Raj Pentiah, said on 29 November 2026 that his ministry must finish digitising its documents by 30 November. He spoke at the Public Service Kermesse in Vacoas. He presented an e-filing system and a Grievance Desk open 24 hours a day. He said e-filing would extend to all ministries, with a shared database.
+Mauritania's justice and digital ministries reviewed a new web system for nationality applications. It offers online filing and tracking, with a link to the population registry agency to follow.
+
+</div>
 
 </div>
 
-
-</div>
+## Mauritius
 
 <div class="monthly-story" markdown="1">
 
@@ -3687,6 +2767,7 @@ Mauritius began testing cell broadcast disaster alerts to mobile phones on 11 De
 
 </div>
 
+
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Online motor vehicle licence and road tax system</p>
@@ -3703,66 +2784,6 @@ Mauritius's land transport minister said in December 2026 that planters, taxi dr
 </div>
 
 ## Morocco
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Epolice criminal-record certificates for Moroccans abroad</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Moroccans abroad can now apply online for criminal record certificates](https://en.hespress.com/148811-moroccans-abroad-can-now-apply-online-for-criminal-record-certificates.html)** — Hespress, 9 November 2026
-
-Morocco's General Directorate of National Security opened its Epolice portal on 9 November 2026 to Moroccans abroad applying online for criminal-record certificates. Each request can be tracked online and the certificate is collected at the chosen diplomatic mission. The Ministry of Foreign Affairs, African Cooperation and Moroccan Expatriates built the service with the directorate.
-
-</div>
-
-
-
-</div>
-
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Watiqa civil-status document portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[عطب «وثيقة» مستمر ... حين تتعطل الرقمنة ويعود المواطن إلى الطوابير](https://marsad.app/news/6afe277050f276281706ef9c/)** — Marsad (Hiba Press), 18 November 2026
-
-Morocco's Watiqa portal for civil-status documents was still down on 18 November 2026, after several days. No official explanation was given. Days earlier, digital transition minister Ahmed Rahhou had told MPs that repeated platform outages were unacceptable.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">UN e-government index position</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digital Morocco 2030 : Acquis et lacunes après deux années de mise en œuvre](https://medias24.com/chronique/digital-morocco-2030-acquis-et-lacunes-apres-deux-annees-de-mise-en-oeuvre/)** — Médias24, 23 November 2026
-
-A Médias24 columnist reviewed Morocco's Digital Morocco 2030 strategy two years after its adoption in September 2024. Digital export revenue of MAD 27.08 billion in 2025 exceeded the 2026 target of MAD 25 billion. 5G coverage reached 52.6% against a 25% target.
-
-</div>
-
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">E-ROKHSATI driving-licence platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Présentation à Rabat de 'E-ROKHSATI', une plateforme de dématérialisation des procédures de renouvellement des permis de conduire](https://maroc.ma/fr/actualites/presentation-rabat-de-e-rokhsati-une-plateforme-de-dematerialisation-des-procedures-de-renouvellement)** — Maroc.ma, 24 November 2026
-
-On 24 November 2026, Morocco's road-safety agency NARSA presented E-ROKHSATI for renewing driving licences online. Applicants verify identity through Mon Identité Numérique and receive a QR-coded provisional receipt. Morocco has over 11 million licences, and registration centres handle over 4,000 certificates a day.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -3886,6 +2907,7 @@ Morocco's finance ministry plans to add Tamazight to the Treasury's new web port
 </div>
 
 
+
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Electronic voting in Casablanca bar council elections</p>
@@ -3951,6 +2973,7 @@ Morocco's National League of Young Entrepreneurs asked the finance ministry in D
 
 
 
+
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Redal online customer portal</p>
@@ -3979,25 +3002,21 @@ Morocco's customs administration plans to replace its public portal, last rebuil
 
 </div>
 
-## Mozambique
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Seized-asset e-auction platform (Asset Management Office)</p>
+<p class="monthly-story__name">NARSA vehicle-trade teleservices platform (W18 cards)</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Mozambique: New e-auction platform strengthens transparency in asset recovery](https://clubofmozambique.com/news/mozambique-new-e-auction-platform-strengthens-transparency-in-asset-recovery/)** — Club of Mozambique, 6 November 2026
+**[ابتداء من يناير 2027.. “نارسا” ترقمن طلب وتجديد بطاقات W18](https://assabah.ma/974324.html)** — Assabah, 30 December 2026
 
-Mozambique's Asset Management Office launched an e-auction platform for assets seized from crime, Finance Minister Carla Loveira said at a Maputo seminar reported on 6 November 2026. The first auction offers 14 seized vehicles at starting prices of 70% of appraised value. The platform also has an asset-management module, a business-intelligence tool and a public monitoring portal.
-
-</div>
+Morocco's road safety agency, NARSA, is moving applications and renewals for W18 cards to its online services platform from 1 January 2027. Its regional directorates will process them in place of central departments.
 
 </div>
 
+</div>
 
-
-
+## Mozambique
 
 <div class="monthly-story" markdown="1">
 
@@ -4070,21 +3089,21 @@ Mozambique's president said on 21 December 2026 that the electronic visa platfor
 
 </div>
 
-## Namibia
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">NDP6 online monitoring and evaluation dashboard</p>
+<p class="monthly-story__name">Driving Schools Portal (INATRO)</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Online Monitoring Dashboard Ready, NPC Tells Prime Minister](https://www.caprivivision.com/online-monitoring-dashboard-ready-npc-tells-prime-minister/)** — Caprivi Vision, 14 November 2026
+**[INATRO regista restrições na habilitação de novos condutores](https://www.jornalnoticias.co.mz/destaque/inatro-regista-restricoes-na-habilitacao-de-novos-condutores/)** — Jornal Noticias, 30 December 2026
 
-Namibia's National Planning Commission told Prime Minister Elijah Ngurare on 13 November 2026 that its online dashboard for NDP6 projects is complete but not yet live. Built with the University of Namibia, it will let the public track projects and compare capital spending with budgets. Slow progress reports from ministries and agencies are holding it back.
+Mozambique's road transport institute reported disruption on its driving-school portal while public-service platforms move to a new environment. Learner registration, learner licences, exam booking and results were affected.
+
+</div>
 
 </div>
 
-</div>
+## Namibia
 
 <div class="monthly-story" markdown="1">
 
@@ -4144,21 +3163,6 @@ A commentator in The Brief argued on 18 December 2026 that the Prime Minister's 
 </div>
 
 ## Nigeria
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Customs electronic currency declaration platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Customs process 9,195 PAARs, 99,839 SGDs in 2 months, highlights anti-money laundering efforts](https://businessaffairs.com.ng/customs-process-9195-paars-99839-sgds-in-2-months-highlights-anti-money-laundering-efforts/)** — Business Affairs, 13 November 2026
-
-The Nigeria Customs Service said it processed 9,195 pre-arrival assessment reports and 99,839 goods declarations in September and October 2026. It reported ₦1.42 trillion in revenue for the two months. It also cited its move to an electronic platform for currency declarations.
-
-</div>
-
-</div>
-
 
 <div class="monthly-story" markdown="1">
 
@@ -4435,6 +3439,14 @@ Nigeria's electoral commission told legislators that the Electoral Act 2026 does
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[House Minority Caucus Rejects INEC’s e-EC8A, Warns Against Threat to 2027 Elections](https://www.thisdaylive.com/2026/12/30/house-minority-caucus-rejects-inecs-e-ec8a-warns-against-threat-to-2027-elections/)** — ThisDay, 30 December 2026
+
+The minority caucus in Nigeria's House of Representatives rejected the electoral commission's planned electronic result form, saying the law recognises only paper. It also called opposition parties to a meeting on AI manipulation.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -4534,34 +3546,6 @@ A Washington lobbying firm linked to Atiku Abubakar says it will seek free Starl
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">ICT ministry memorandum with RES Synesis</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[RES Synesis and Rwanda’s MINICT sign an agreement on digital transformation - Gruppo RES](https://res-group.eu/en/news-eng/res-synesis-and-rwanda-digital-transformation-agreement/)** — Gruppo RES, 3 November 2026
-
-RES Synesis, part of Gruppo RES, signed a memorandum with Rwanda's ICT ministry. It covers IT modernisation, AI, cybersecurity and training. The memorandum is exploratory, and any project needs a separate agreement.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Rwanda Economy Digitalisation Programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Rwanda reviews progress of economy digitalisation programme](https://techreviewafrica.com/news/8577/rwanda-reviews-progress-of-economy-digitalisation-programme)** — Tech Review Africa, 30 November 2026
-
-Rwanda's ICT ministry and the Mastercard Foundation reviewed the second phase of the Rwanda Economy Digitalisation Programme on 24 November 2026. Cenfri presented results on data use in policy. Its examples were agriculture, food security, social protection and industry.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Engineer certification codes on the Kubaka permit platform</p>
 
 <div class="bulletin-item" markdown="1">
@@ -4575,21 +3559,6 @@ The Institute of Engineering Rwanda set out plans in December 2026. It would lin
 </div>
 
 ## Sao Tome and Principe
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Court of Auditors' electronic accounts submission system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tribunal de Contas vai lançar em 2027 o sistema digital de prestação de contas - STP-PRESS](https://www.stp-press.st/2026/11/03/tribunal-de-contas-vai-lancar-em-2027-o-sistema-digital-de-prestacao-de-contas/)** — STP-PRESS, 3 November 2026
-
-The president of Sao Tome and Principe's Court of Auditors announced an electronic system for public entities to file their accounts instead of paper. A new instruction will follow. He expects the system to be operating by 30 April 2027.
-
-</div>
-
-</div>
-
 
 <div class="monthly-story" markdown="1">
 
@@ -4642,35 +3611,6 @@ Mozambique's information technology institute announced on 17 December 2026 a 17
 </div>
 
 ## Senegal
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Integrated mining-sector data platform (PIDSM)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sénégal : une plateforme numérique pour dématérialiser les procédures minières](https://lemarche.finance/senegal-une-plateforme-numerique-pour-dematerialiser-les-procedures-minieres/)** — Le Marché Finance, 10 November 2026
-
-Senegal's Ministry of Mines and Geology validated its integrated mining-sector data platform, PIDSM, Le Marché Finance reported on 10 November 2026; the workshop date is not given. The one-stop portal shows mining perimeters in real time, publishes geological data and takes title applications online. It links LandFolio, SIGEOS, E-Gouv, SenTax and SenTrésor through APIs.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Secure consular card issuance and tracking system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Diaspora : Vers un nouveau système sécurisé de délivrance des cartes consulaires sénégalaises](https://www.seneweb.com/fr/news/Societe/diaspora-towards-a-new-secure-system-for-issuing-senegalese-consular-cards_n_999003334.html)** — Seneweb, 11 November 2026
-
-Senegal's foreign ministry (MIAAESE) and the Caisse des Dépôts et Consignations signed a convention on 9 November 2026 to build a secure system for issuing and tracking consular cards for Senegalese abroad, Seneweb reported. The CDC's digital subsidiary, Synapsys Conseil, will deliver it. The stated aim is simpler procedures and traceable, authentic consular documents.
-
-</div>
-
-</div>
-
 
 <div class="monthly-story" markdown="1">
 
@@ -4747,34 +3687,6 @@ The Dakar Chamber of Commerce says it has digitised truck weighing at the Port A
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">SeyAlert emergency-alert app</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[SeyAlert: Seychelles government introduces a new digital emergency alert app](https://www.seychellesnewsagency.com/public/articles/22634/seyalert-seychelles-government-introduces-a-new-digital-emergency-alert-app)** — Seychelles News Agency, 2 November 2026
-
-Seychelles soft-launched the SeyAlert emergency app on 30 October 2026, after weeks of flooding and landslides. It sends warnings by district through the app and SMS. Users can report their location, and a route-alert feature follows them. The government expects full operation within the week.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National electronic government procurement system (e-GP)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Republic of Seychelles E-Procurement Expert – Technical Assistance for the Implementation and Institutionalization of the National E-Procurement System](https://www.pou.gov.sc/tenders/consultancies/1875-republic-of-seychelles-e-procurement-expert-technical-assistance-for-the-implementation-and-institutionalization-of-the-national-e-procurement-system)** — Procurement Oversight Unit, Seychelles, 24 November 2026
-
-Seychelles is seeking a 12-month adviser to help its Procurement Oversight Unit implement a national e-procurement system. The government has applied for an African Development Bank grant from its Middle-Income Country Technical Assistance Fund. Expressions of interest are due by 7 December 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Mandatory e-invoicing system (Seychelles Revenue Commission)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -4799,41 +3711,13 @@ Seychelles' Cabinet approved amendments to the VAT Act on 16 December 2026 to gi
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">NPPA Public Notice Circular No. 03 of 2026 mandating e-GP use</p>
+<p class="monthly-story__name">Digital National Investment Board One-Stop Shop</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[NPPA Makes Electronic Procurement Mandatory for 16 Public Institutions](https://sierraloaded.sl/news/nppa-makes-electronic-procurement-mandatory/)** — Sierraloaded, 6 November 2026
+**[Govt. Moves to Cut Business Red Tape](https://awokonewspapersl.com/govt-moves-to-cut-business-red-tape/)** — Awoko Newspaper, 7 December 2026
 
-Sierra Leone's National Public Procurement Authority made electronic procurement mandatory for 16 public institutions from 1 November 2026. An institution unable to use the system must ask the authority in writing before buying outside it.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Government Website Standardisation Framework</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sierra Leone Begins Training Government ICT Officers on Website Management and Security](https://techafricanews.com/2026/11/09/sierra-leone-begins-training-government-ict-officers-on-website-management-and-security/)** — Tech Africa News, 9 November 2026
-
-Sierra Leone's Ministry of Communication, Technology and Innovation began training ICT officers from ministries, departments and agencies on website management and security, reported on 9 November 2026. Under its Website Standardisation Framework the ministry builds and hosts official sites on shared gov.sl infrastructure, and the officers maintain content. The first phase ran two days, and further phases are planned.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Fire Force digital management systems</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[DSTI, Sierra Leone Fire Force Sign MoU to Advance Digital Transformation](https://sierraloaded.sl/local/dsti-fire-force-sigmou-digital-transformation/)** — SierraLoaded, 12 November 2026
-
-Sierra Leone's Directorate of Science, Technology and Innovation and the Sierra Leone Fire Force signed a memorandum of understanding on 15 September 2026. Initial talks had been held on 24 August 2026. The two bodies are to develop digital tools for personnel management, asset and fleet tracking, incident reporting, inspections and emergency coordination.
+Sierra Leone's 2027 budget commits to full operation of the Online Business Registration System. The system is to link to the revenue and civil registration authorities. The budget also provides for a business registration bill. The National Investment Board is to get a fully digital one-stop shop.
 
 </div>
 
@@ -4842,7 +3726,6 @@ Sierra Leone's Directorate of Science, Technology and Innovation and the Sierra 
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Electronic government procurement platform</p>
-
 
 <div class="bulletin-item" markdown="1">
 
@@ -4865,20 +3748,6 @@ Sierra Leone launched its electronic government procurement system on 8 December
 **[Sierra Leone’s Chief Minister David Moinina Sengeh Launches Electronic Procurement Portal](https://truthmedia.sl/sierra-leones-chief-minister-david-moinina-sengeh-launches-electronic-procurement-portal/)** — Truth Media, 10 December 2026
 
 Sierra Leone launched an electronic government procurement portal in Freetown, accessible through the National Public Procurement Authority. Chief Minister David Moinina Sengeh also said amendments to the authority's act are before Parliament.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital National Investment Board One-Stop Shop</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Govt. Moves to Cut Business Red Tape](https://awokonewspapersl.com/govt-moves-to-cut-business-red-tape/)** — Awoko Newspaper, 7 December 2026
-
-Sierra Leone's 2027 budget commits to full operation of the Online Business Registration System. The system is to link to the revenue and civil registration authorities. The budget also provides for a business registration bill. The National Investment Board is to get a fully digital one-stop shop.
 
 </div>
 
@@ -4924,21 +3793,6 @@ Sierra Leone's science and innovation directorate is building info.gov.sl, a sin
 </div>
 
 ## Somalia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SOFIA online aviation licensing platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Somalia Moves Aviation Licensing Online in Step Towards EAC Safety Standards](https://www.dawan.africa/news/somalia-moves-aviation-licensing-online-in-step-towards-eac-safety-standards)** — Dawan Africa, 27 November 2026
-
-Somalia's civil aviation authority launched the first phase of SOFIA, an online licensing platform, announced on 26 November 2026. It follows the rules of CASSOA, the East African Community's aviation oversight body. Personal licensing is live and implementation is past 50%. The director general said at least US$500,000 was spent on servers and equipment.
-
-</div>
-
-</div>
-
 
 <div class="monthly-story" markdown="1">
 
@@ -5018,38 +3872,6 @@ A Somali MP called on 27 December 2026 for an audit and criminal investigation o
 
 <div class="bulletin-item" markdown="1">
 
-**[Nedbank gears up for smart ID rollout](https://www.itweb.co.za/article/nedbank-gears-up-for-smart-id-rollout/lLn147mQN8l7J6Aa)** — ITWeb South Africa, 5 November 2026
-
-Nedbank announced a phased rollout of Home Affairs smart-ID services at its branches. It begins with its own staff in November 2026, then nine pilot sites, and reaches all nine provinces in early 2027. Integration with Home Affairs systems is under test, and the fee is waived during the pilot.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Minister Leon Schreiber announces expansion of Smart ID replacement services](https://www.gov.za/news/media-statements/minister-leon-schreiber-announces-expansion-smart-id-replacement-services-11)** — South African Government (Department of Home Affairs), 11 November 2026
-
-South Africa's Home Affairs had Smart ID replacement services running at 753 bank branches by 11 November 2026, past its target of 750 branches by end-March 2027. Smart ID service points have risen from 214 offices to 967 locations. Home Affairs says more than one million South Africans have been served since 9 March 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Home Affairs triples access to passport services overnight](https://www.gov.za/news/media-statements/home-affairs-triples-access-passport-services-overnight-18-nov-2026)** — South African Government, 18 November 2026
-
-South Africa's Home Affairs opened adult passport applications at 480 bank branches on 18 November 2026. Passport service points rise from 228 offices to 708 locations. Smart ID services are at 833 branches, and over 1.16 million Smart ID applications have been processed since 9 March 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Minister Leon Schreiber : The next phase of the Digital Partnership](https://www.gov.za/news/speeches/minister-leon-schreiber-next-phase-digital-partnership-18-nov-2026)** — South African Government (Department of Home Affairs), 18 November 2026
-
-Home Affairs Minister Leon Schreiber announced on 18 November 2026 in Cape Town that passport applications are open at 480 bank branches, 68 of them Absa and 412 Capitec. Passport service points rise from 228 to 708. Smart ID services are now at 833 branches, and an ePassport is due in 2027.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Home Affairs expands Smart ID and passport services to 868 bank branches](https://iol.co.za/news/south-africa/2026-12-01-home-affairs-expands-smart-id-and-passport-services-to-868-bank-branches/)** — IOL, 1 December 2026
 
 Home Affairs told Parliament on 1 December 2026 that 868 bank branches are live for Smart ID and passport applications, up from 833 in November. It reported 1.19 million Smart ID applications and about 5,000 passport applications processed to 27 November 2026. Vodacom and MTN are looking to join the programme from 2027.
@@ -5074,104 +3896,6 @@ South Africans can apply for Smart ID cards without an appointment at 919 bank b
 
 </div>
 
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electoral Commission results system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[MK party wants eThekwini votes quarantined over KZN IEC 'system failures'](https://www.citizen.co.za/news/south-africa/elections/mk-party-wants-ethekwini-votes-quarantined-over-kzn-iec-system-failures/)** — The Citizen, 7 November 2026
-
-South Africa's MK Party lodged a formal objection with the Electoral Commission on 6 November 2026, The Citizen reported. It alleges a failure in live results capture at the eThekwini Results Operations Centre. Leaderboard figures, it says, differ from party-signed results slips. The party wants affected voting districts quarantined and an independent forensic audit of the results backend.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electoral Commission voter management devices</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Technology streamlines 2026 voting process](https://www.sanews.gov.za/south-africa/technology-streamlines-2026-voting-process)** — SAnews (South African Government), 8 November 2026
-
-South Africa's Electoral Commission used 56,000 voter management devices in the 2026 Local Government Elections, Chief Electoral Officer Sy Mamabolo said on 8 November 2026. That is 16,000 more than its 2021 fleet. Of the new devices, 8,000 were bought and 8,000 donated by Gauteng. The results API took 14.3 million requests. 1,149 users joined the new Virtual Results Operating Centre.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Asylum intention-registration and appointment system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Home Affairs launches first phase of Digital Asylum System to cut delays, clear backlogs, and combat abuse](https://www.gov.za/news/media-statements/home-affairs-launches-first-phase-digital-asylum-system-cut-delays-clear)** — South African Government (Department of Home Affairs), 10 November 2026
-
-South Africa's Department of Home Affairs opened the first phase of its Digital Asylum System to test cases on 10 November 2026. The portal on Myhomeaffairsonline records intentions to apply for asylum, with facial biometrics, personal details and documents. Public intake follows the next weekend software release. The department says later phases will add biometric checks and AI tools for the appeals backlog.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">PRASA digital passenger channels</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PRASA puts people at the centre of its digital transformation strategy](https://www.itweb.co.za/article/prasa-puts-people-at-the-centre-of-its-digital-transformation-strategy/VgZeyqJlDEJ7djX9)** — ITWeb South Africa, 17 November 2026
-
-PRASA launched three digital passenger channels on 17 November 2026: the myprasa.com City to City site, WhatsApp and the PRASA Connect app. Registered card holders can load weekly and monthly travel remotely. Ticket purchase will be piloted in the Western Cape from 25 November 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital Transformation of Government Roadmap</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[SA strategises to use AI for tangible benefits for citizens](https://www.sanews.gov.za/south-africa/sa-strategises-use-ai-tangible-benefits-citizens)** — SAnews (South African Government News Agency), 19 November 2026
-
-South Africa's Minister in the Presidency, Khumbudzo Ntshavheni, spoke in San Jose, California, during the President's Silicon Valley visit, reported on 19 November 2026. She said the visit's outcomes would inform a review of the Digital Transformation Roadmap. Government is weighing AI guidelines with safeguards, which she said would not be optional.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic Movement Control System (EMCS 2.0)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[No budget for digital border control at land ports as SA faces busy festive season](https://www.citizen.co.za/news/south-africa/no-budget-digital-border-control-land-ports-busy-festive-season/)** — The Citizen, 24 November 2026
-
-South Africa's Border Management Authority told Parliament on 24 November 2026 that its biometric system, EMCS 2.0, will reach land ports only as funds allow. It has run at the Johannesburg, Cape Town and Durban airports since August 2026. Land ports have obsolete laptops and thin bandwidth. The four busiest recorded 4.1 million crossings in July-September 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">North West provincial e-recruitment platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[North West Provincial Government's e-recruitment platform to go live on 1 December 2026](https://www.gov.za/news/media-statements/north-west-provincial-governments-e-recruitment-platform-go-live-1-december)** — South African Government, 25 November 2026
-
-North West Provincial Government's e-Recruitment platform goes live on 1 December 2026, the Office of the Premier said on 25 November. It came free through a partnership with Gauteng. It starts in the Office of the Premier and the Department of Health. Every provincial department is to join by 1 April 2027.
-
-</div>
-
-</div>
-
 
 
 <div class="monthly-story" markdown="1">
@@ -5188,73 +3912,7 @@ South Africa's State Information Technology Agency and Microsoft announced a col
 
 </div>
 
-## South Sudan
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">eServices.gov.ss single government account</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[eServices Account: Government Services \[South Sudan\] - Government Ministries & Agencies and their services](https://accounts.eservices.gov.ss/mdas)** — Government of South Sudan (eServices portal), 11 November 2026
-
-South Sudan's eServices portal listed 14 ministries and agencies on 11 November 2026. The National Communication Authority offered 22 online services, including licence and type-approval applications, and the Revenue Authority's customs division offered permit and licence applications.
-
-</div>
-
-</div>
-
 ## Sudan
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Authenticated electronic correspondence as the state's sole official channel</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[قطاع الحكم والإدارة يناقش ضوابط التعامل مع الوثائق الالكترونية وتأمينها](https://suna.sd/posts/ktaaa-alhkm-oaladar-ynaksh-doabt-altaaaml-maa-alothayk-alalktrony-otamynha)** — Sudan News Agency (SUNA), 3 November 2026
-
-The governance sector of Sudan's cabinet met on 3 November 2026 and backed authenticated electronic correspondence as the state's only official channel. Paper circulation would become a restricted exception that needs justification.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Baladna (national e-government platform)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[السودان يؤكد من قمة الأمم المتحدة للابتكار في الحوكمة أن التحول الرقمي محرك أساسي لإعادة الإعمار](https://www.suna.sd/posts/alsodan-yokd-mn-km-alamm-almthd-llabtkar-fy-alhokm-an-althol-alrkmy-mhrk-asasy-laaaad-alaaamar)** — Sudan News Agency (SUNA), 6 November 2026
-
-Sudan's Digital Transformation Authority told the UN Governance Innovation Summit in Baku on 6 November 2026 that the Baladna platform carries 134 digital services from more than 46 government institutions (SUNA). It described a services-first, legislation-second approach. It presented digital transformation as part of post-war reconstruction.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[منصة بلدنا - الرئيسية وصفحة تسجيل الدخول (Baldna platform home and login pages)](https://baldna.gov.sd/)** — وزارة التحول الرقمي والاتصالات (Ministry of Digital Transformation and Communications, Sudan), 11 November 2026
-
-Sudan's Baldna portal is run by the Ministry of Digital Transformation and Communications. Users log in with the national digital identity, SudaPass. On 11 November 2026 its home page showed 48 government institutions and 141 digital services. It reported more than 265,000 completed transactions.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Police public service complexes for identity and civil documents</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[السجل المدني يطلق حملة لتسجيل المواليد وحماية حقوق الأطفال](https://almasarnews.com/47048-2/)** — المسار نيوز, 26 November 2026
-
-Sudan's civil registry in Omdurman has resumed issuing birth certificates and national numbers. Its complex has been rehabilitated. Staff draw on records dating back to 1929. A birth registration campaign is under way with two ministries.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -5299,70 +3957,6 @@ A columnist noted in December 2026 that Sudan fell from 178th to 189th in the UN
 </div>
 
 ## Tanzania
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">M-Kilimo and e-Kilimo farmer services</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tanzania’s smallholder farmers struggle to benefit from digital agriculture](https://www.aljazeera.com/economy/2026/11/6/tanzanias-smallholder-farmers-struggle-to-benefit-from-digital-agriculture)** — Al Jazeera, 6 November 2026
-
-Smallholders in Dodoma region told Al Jazeera on 6 November 2026 that they have not registered for, or get late answers from, the agriculture ministry's M-Kilimo and e-Kilimo services. A 2024 study counted about 7.2 million registered M-Kilimo farmers and some 400,000 incomplete registrations. The ministry did not respond.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">NeST internal procurement audit module</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PPRA introduces digital tool to detect procurement risks early](https://dailynews.co.tz/ppra-introduces-digital-tool-to-detect-procurement-risks-early/)** — Daily News (Tanzania), 13 November 2026
-
-Tanzania's Public Procurement Regulatory Authority (PPRA) began user acceptance testing of a NeST module for standardised quarterly procurement audit reports on 12 November 2026. The module implements Regulation 92 and is meant to take reports from more than 1,000 public institutions. Over 50 institutions took part in the two-day test in Dodoma.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">FCC Automation system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[FCC banks on its automation digital system to advance efficiency in public service delivery - Daily News](https://dailynews.co.tz/fcc-banks-on-its-automation-digital-system-to-advance-efficiency-in-public-service-delivery/)** — Daily News, 19 November 2026
-
-Tanzania's Fair Competition Commission is running user acceptance testing of FCC Automation, a web system for online registration, merger filings and other applications. Development began about two years ago. The Commission expects to complete the system in June 2027, according to the Daily News of 19 November 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Tanzania Posts Corporation digital modernisation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Govt injects 4.3bn/- into TPC digital overhaul](https://www.ippmedia.co.tz/the-guardian/news/local-news/read/govt-injects-43bn-into-tpc-digital-overhaul-2026-11-28-152814)** — The Guardian (Tanzania), 28 November 2026
-
-Tanzania's Universal Communications Service Access Fund has committed TSh 4.3bn to modernising the Tanzania Posts Corporation, reported on 28 November 2026. Of this, TSh 2.5bn was spent on ICT equipment over four years and TSh 1.8bn is allocated for 2026/27. Work has begun on 31 postal service centres in underserved areas, and staff have been issued handheld devices.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[MKAMA: TEHAMA NI CHACHU YA KUBORESHA HUDUMA ZA POSTA NCHINI](https://www.mawasiliano.go.tz/news/mkama-tehama-ni-chachu-ya-kuboresha-huduma-za-posta-nchini)** — Ministry of Communication and Information Technology (Tanzania), 28 November 2026
-
-Tanzania's Deputy Minister of Communication and Information Technology spoke on 26 November 2026 at the handover of ICT equipment from the Universal Communications Service Access Fund to the Tanzania Posts Corporation. He said postal operators worldwide are becoming hubs for digital services, e-commerce, financial services and e-government. He asked the corporation to use the equipment well.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -5518,21 +4112,13 @@ Tanzania's land transport regulator brought a new vehicle tracking and monitorin
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">BIOSECU-CRT online proof-of-life for public-sector pensioners</p>
+<p class="monthly-story__name">Social security fund's online services platform</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[CRT : les retraités, le contrôle de vie désormais possible en ligne depuis les téléphones | Levisionnaire](https://levisionnaire.tg/crt-les-retraites-le-controle-de-vie-desormais-possible-en-ligne-depuis-les-telephones/)** — Le Visionnaire (Togo), 12 November 2026
+**[Togo : à la FIL, la CNSS, l’INAM et la CRT présentent leurs plateformes numériques](https://levisionnaire.tg/togo-a-la-fil-la-cnss-linam-et-la-crt-presentent-leurs-plateformes-numeriques/)** — Le Visionnaire, 9 December 2026
 
-Togo's public-sector pension fund, the Caisse de retraite du Togo, is moving the twice-yearly proof-of-life check for pensioners online. It uses its BioCQ CRT platform, with an ID upload and facial recognition by smartphone. Launch and a three-month enrolment phase are set for 16 November 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[BIOSECU CRT / Le contrôle de vie des retraités entre dans l'ère du numérique - Ministère des Finances et du Budget](https://finances.gouv.tg/biosecu-crt-le-controle-de-vie-des-retraites-entre-dans-lere-du-numerique/)** — Ministère des Finances et du Budget, Togo, 17 November 2026
-
-Togo's finance minister launched BIOSECU-CRT on 16 November 2026, an online facial-recognition check that pensioners are alive. It covers the Caisse de Retraites du Togo's 40,043 beneficiaries as at end-October 2026. It reuses the CNSS's BIOSECU system, built with the Togolese integrator LIKSOFT, and enrolment is open to 16 February 2027. The CRT and INAM are to merge into one social security institute.
+Togo's social security, health insurance and pension funds showed their online services at the Lomé International Fair on 9 December 2026. These include online registration and a remote proof-of-life check for pensioners using facial recognition with human review.
 
 </div>
 
@@ -5544,59 +4130,9 @@ Togo's finance minister launched BIOSECU-CRT on 16 November 2026, an online faci
 
 <div class="bulletin-item" markdown="1">
 
-**[United Nations E-Government Survey 2026: From Digital Government to Agentic Government (25th Anniversary Edition)](https://desapublications.un.org/file/23141/download)** — United Nations Department of Economic and Social Affairs, 19 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-The UN Department of Economic and Social Affairs published the full 2026 E-Government Survey report on 19 November 2026. It finds 151 of 194 countries in the high or very high groups of the E-Government Development Index and 1.95 billion people in countries below the global average. It has a chapter on agentic government.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Le virage numérique se confirme](https://www.republicoftogo.com/toutes-les-rubriques/politique/le-virage-numerique-se-confirme)** — République Togolaise (republicoftogo.com), 23 December 2026
 
 Togo rose 18 places in the UN E-Government Survey 2026, a government site reported. Its index score grew 42%, which put the country in the high group.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Guichet National du Service Public</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Urbanisme : deux nouvelles démarches accessibles en ligne](https://www.republiquetogolaise.tg/services-publics/2611-12536-urbanisme-deux-nouvelles-demarches-accessibles-en-ligne)** — République Togolaise (Togo Officiel), 26 November 2026
-
-Togo's urban planning ministry added two procedures to the national public services portal. Users can now file a complaint about a building permit and appeal a planning decision online.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Togocham online certificates of origin</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Commerce extérieur : les demandes d'attestation et de certificat d'origine digitalisées](https://www.republiquetogolaise.tg/tic/2711-12541-commerce-exterieur-les-demandes-dattestation-et-de-certificat-dorigine-digitalisees)** — République Togolaise (Togo Officiel), 27 November 2026
-
-Togo's Chamber of Commerce and Industry will take applications for the attestation of origin and the Form A certificate of origin only online from 30 November 2026. Firms apply on the Togocham platform, free of charge. An exporters' training session was held on 24 November.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Social security fund's online services platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Togo : à la FIL, la CNSS, l’INAM et la CRT présentent leurs plateformes numériques](https://levisionnaire.tg/togo-a-la-fil-la-cnss-linam-et-la-crt-presentent-leurs-plateformes-numeriques/)** — Le Visionnaire, 9 December 2026
-
-Togo's social security, health insurance and pension funds showed their online services at the Lomé International Fair on 9 December 2026. These include online registration and a remote proof-of-life check for pensioners using facial recognition with human review.
 
 </div>
 
@@ -5633,99 +4169,6 @@ Togo's chamber of commerce has launched three digital tools for small firms, bui
 </div>
 
 ## Tunisia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Passport issuance through the electronic consulate system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Passeports des TRE : une nouvelle procédure en ligne prévue pour 2027](https://businessnews.com.tn/2026/11/05/passeports-des-tre-une-nouvelle-procedure-en-ligne-prevue-pour-2027/1427376/)** — Business News, 5 November 2026
-
-Tunisia's Foreign Minister told parliament on 5 November 2026 that the ministry has begun a pilot putting passport issuance and renewal for Tunisians abroad into its electronic consulate system. Roll-out across consular centres is planned during 2027. He did not say which steps will be online. New passport production units are to be installed in Jakarta, Beijing and Montreal.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Remote requests for identity card, passport and driving licence</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Passeport, carte d’identité, permis : les démarches à distance promises avant fin 2026](https://businessnews.com.tn/2026/11/06/passeport-carte-didentite-permis-les-demarches-a-distance-promises-avant-fin-2026/1427550/)** — Business News, 6 November 2026
-
-Business News reported on 6 November 2026 that Communication Technologies Minister Sofiene Hemissi promised remote administrative services before the end of the year. Citizens would be able to apply for passports, renew identity cards and driving licences, and pay municipal and personal taxes online. He spoke at a parliamentary hearing on his ministry's 2027 budget. The same hearing is covered in the Tunisian AI projects item.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tunisie : six projets gouvernementaux basés sur l’IA prévus en 2027 contre deux en 2026](https://www.webmanagercenter.com/2026/11/06/576433/tunisie-six-projets-gouvernementaux-bases-sur-lia-prevus-en-2027-contre-deux-en-2026/)** — Webmanagercenter, 6 November 2026
-
-Tunisia's ICT minister told parliament on 6 November 2026 that his ministry plans six AI-based government projects in 2027, against two in 2026. It aims to move from tier 3 in 2024 to tier 2 of the Global Cybersecurity Index by 2027. He presented a 2027 mission budget of about TND 1.074 billion, 80% from supervised enterprises' own resources. He promised remote ID-card, passport and driving-licence requests before the end of 2026.
-
-</div>
-
-</div>
-
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Labes electronic health insurance card (CNAM)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[بطاقة "لاباس".. متى ينطلق العمل بها؟](https://www.assabahnews.tn/ar/%d8%a7%d9%84%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1/%d9%88%d8%b7%d9%86%d9%8a%d8%a9/1121904-%d8%a8%d8%b7%d8%a7%d9%82%d8%a9-%d9%84%d8%a7%d8%a8%d8%a7%d8%b3-%d9%85%d8%aa%d9%89-%d9%8a%d9%86%d8%b7%d9%84%d9%82-%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d8%a8%d9%87%d8%a7%d8%9f/)** — Assabah News, 14 November 2026
-
-Tunisia's Minister of Social Affairs, Issam al-Ahmar, told a joint parliamentary session in November 2026 that preparation of the Labes electronic health card will be completed by mid-2027. It is the national health insurance fund's card. It has been distributed since 2019. It has not reached every member or replaced the paper card.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">E-Consulat consular system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tunisiens à l’étranger : les passeports bientôt accessibles via E-Consulat, voici ce qui va changer en 2027 - La Presse de Tunisie](https://www.lapresse.tn/2026/11/17/tunisiens-a-letranger-les-passeports-bientot-accessibles-via-e-consulat-voici-ce-qui-va-changer-en-2027/)** — La Presse de Tunisie, 17 November 2026
-
-Tunisia's foreign minister told parliament on 17 November 2026 that his ministry is digitising consular services for Tunisians abroad. Consulates issued 180,658 passports by the end of October 2026. The ministry is working to make more services available remotely, including the criminal record extract and military-service exemption documents. The statement came during the 2027 budget debate.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Food-safety authority (INSSPA) digital control platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sécurité alimentaire : l'INSSPA prépare une plateforme numérique pour renforcer le contrôle](https://www.lapresse.tn/2026/11/24/securite-alimentaire-linsspa-prepare-une-plateforme-numerique-pour-renforcer-le-controle/)** — La Presse de Tunisie, 24 November 2026
-
-On 24 November 2026, Tunisia's food-safety authority INSSPA said it is preparing a platform for its control operations. Operators and consumers will be able to report breaches and health risks online in real time. It is also seeking ISO 9001 and ISO/IEC 17020 certification, now at external audit.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Insurance-intermediary licensing platform (Comité général des assurances)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Transformation digitale : Le Comité général des assurances dématérialise les demandes d'agrément et supprime les dossiers en papier](https://www.lapresse.tn/2026/11/25/transformation-digitale-le-comite-general-des-assurances-dematerialise-les-demandes-dagrement-et-supprime-les-dossiers-en-papier/)** — La Presse de Tunisie, 25 November 2026
-
-Tunisia's insurance regulator, the Comité général des assurances, has moved intermediary licensing fully online, as reported on 25 November 2026. It no longer accepts paper files. Broker applicants log in to the platform through the national digital identity service.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -5857,21 +4300,6 @@ France's consulate in Tunisia will allot some short-stay visa appointments by ra
 </div>
 
 ## Uganda
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Government Digital Registry</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[What Dr Aminah Zawedde leaves behind at the ICT ministry](https://pmldaily.com/news/world/2026/11/what-dr-aminah-zawedde-leaves-behind-at-the-ict-ministry.html)** — PML Daily, 10 November 2026
-
-Uganda's President moved ICT Permanent Secretary Aminah Zawedde to the Office of the Prime Minister on 9 November 2026, PML Daily reported. The profile relays ministry figures. The Government Digital Registry listed about 743 systems in May 2026. The ICT budget rose from about UGX 104bn in FY2022/23 to about UGX 490bn this year.
-
-</div>
-
-</div>
-
 
 <div class="monthly-story" markdown="1">
 
@@ -6007,50 +4435,6 @@ Makerere University began issuing digital transcripts in December 2026 to studen
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Awareness of the national e-services portal (ZamPortal)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ZAMBIA STRIVES TO BRIDGE DIGITAL GAP - Zambia 24](https://zambia24.com/2026/11/09/zambia-strives-to-bridge-digital-gap/)** — Zambia 24, 9 November 2026
-
-Zambia released its 2025 national survey on access and use of ICTs on 9 November 2026. Individual internet access was 29.7% in 2025, up from 25.2% in 2022. Only 7.7% of respondents knew of ZamPortal.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Public Service Pensions Fund biometric life verification system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PSPF innovation impresses ICTAZ CEO at inaugural Tech Fair](https://www.pspf.org.zm/news/pspf-innovation-impresses-ictaz-ceo-at-inaugural-tech-fair/)** — Public Service Pensions Fund, 17 November 2026
-
-The Public Service Pensions Fund showed its Biometric Life Verification System at the ICTAZ Tech Fair in Lusaka on 13 November 2026. Pensioners can confirm they are alive remotely, without visiting an office. The ICTAZ chief executive praised the system. The source gives no launch date.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Online Passport Application and Payment System</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Zambia discontinues manual passport applications, moves fully online — Mwebantu](https://www.mwebantu.com/zambia-discontinues-manual-passport-applications-moves-fully-online/)** — Mwebantu, 18 November 2026
-
-Zambia's Ministry of Home Affairs and Internal Security ended manual passport application forms with immediate effect, Mwebantu reported on 18 November 2026. New applications, renewals and related services now go through the Online Passport Application System. It has run alongside the manual process since December 2025.
-
-</div>
-
-</div>
-
-
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Zambia Environmental Management Agency digital service platform</p>
 
 <div class="bulletin-item" markdown="1">
@@ -6117,48 +4501,6 @@ The Zambia Medicines Regulatory Authority said a power outage disrupted its onli
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Electronic government procurement system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PRAZ to rebrand eGP System as ZEPPS in 2027](https://www.heraldonline.co.zw/praz-to-rebrand-egp-system-as-zepps-in-2027/)** — The Herald (Zimbabwe), 23 November 2026
-
-The Herald reported that the Procurement Regulatory Authority of Zimbabwe plans to rebrand its enhanced electronic procurement system as ZEPPS, effective January 2027. Chief executive Clever Ruswa announced this at a procurement summit in Bulawayo. Change management and co-creation are under way before demonstration tests.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Media commission online accreditation system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ZMC pilots online media accreditation system, seeks stakeholder input](https://hararepost.com/2026/11/26/zmc-pilots-online-media-accreditation-system-seeks-stakeholder-input/)** — HararePost, 26 November 2026
-
-The Zimbabwe Media Commission has begun piloting an online accreditation system. Journalists outside Harare can apply online. The commission seeks stakeholder feedback and plans offices in Masvingo and Mutare.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Zimpost unified digital services platform and app</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Zimbabwe sets digital transformation targets for Zimpost, including AI-powered route optimisation](https://techreviewafrica.com/news/8532/zimbabwe-sets-digital-transformation-targets-for-zimpost-including-ai-powered-route-optimisation)** — Tech Review Africa, 26 November 2026
-
-ICT minister Tatenda Mavetera set targets for Zimbabwe's postal operator at its 2027 strategy workshop. Salary arrears are to be cleared by 31 December 2026. A digital services platform, a mobile app, drone deliveries and AI route planning are due by 30 June 2027. She cited a 16% fall in letter volumes.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Single vehicle compliance disc</p>
 
 <div class="bulletin-item" markdown="1">
@@ -6202,6 +4544,20 @@ Zimbabwe says its AI-supported traffic management system has detected over six m
 **[You can now skip the Clerk and petition Parliament online](https://news-days.com/you-can-now-skip-the-clerk-and-petition-parliament-online/)** — NewsDay, 29 December 2026
 
 Zimbabwe's Parliament now accepts public petitions through an online portal, with email verification and a reference number. Only the petitioner and the officers handling a petition can see it.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fully online passport application</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Online passport application portal goes live, Registry says it’s fake](https://news-days.com/zimbabwe-online-passport-portal-goes-live-but-only-for-uk-and-gaborone/)** — NewsDay, 30 December 2026
+
+Zimbabwe's Registrar-General says an online passport application site on a government web address is fake. The office said the genuine portal was still being built.
 
 </div>
 

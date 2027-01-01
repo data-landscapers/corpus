@@ -1,13 +1,13 @@
 ---
-title: Data Storage — News, November – December 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Data Storage — News, December 2026 – January 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 subject: infra.store
-places: DZA; AGO; BEN; BWA; BFA; BDI; CMR; COM; COD; EGY; SWZ; ETH; GHA; KEN; LSO; MRT; MUS; MAR; MOZ; NGA; SEN; SYC; ZAF; SDN; TZA; TGO
-record: 6008ef6858e1
+places: DZA; AGO; BEN; BWA; BFA; BDI; COM; COD; EGY; SWZ; ETH; GHA; KEN; LSO; MRT; MUS; MAR; MOZ; NGA; ZAF; SDN
+record: 60f342623d7d
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#algeria">Algeria</a>
@@ -21,8 +21,6 @@ record: 6008ef6858e1
 <a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burundi">Burundi</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#cameroon">Cameroon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#comoros">Comoros</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -50,64 +48,26 @@ record: 6008ef6858e1
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#senegal">Senegal</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#seychelles">Seychelles</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sudan">Sudan</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#tanzania">Tanzania</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#togo">Togo</a>
 </nav>
 
 ## Algeria
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">AI data centre project at the national AI school with a Chinese delegation</p>
+<p class="monthly-story__name">Mobilis Tier IV data centre, Lakhdaria (Bouira)</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Minister of Higher Education and Scientific Research discusses with Chinese delegation the project to establish an artificial intelligence data centre at the National Higher School of Artificial Intelligence](https://www.mesrs.dz/en/2026/11/minister-of-higher-education-and-scientific-research-discusses-with-chinese-delegation-the-project-to-establish-an-artificial-intelligence-data-centre-at-the-national-higher-school-of-artificial-intel/)** — Ministry of Higher Education and Scientific Research (Algeria), 9 November 2026
+**[L’Algérie bâtît sa souveraineté numérique: Un levier économique majeur à l’horizon](https://lechodalgerie.dz/lalgerie-batit-sa-souverainete-numerique-un-levier-economique-majeur-a-lhorizon/)** — L’Echo d’Algérie, 14 December 2026
 
-Algeria's higher-education minister, Kamel Baddari, met a Chinese delegation on 9 November 2026 about an AI data centre. The centre would sit at the National Higher School of Artificial Intelligence in Sidi Abdellah. The statement names no Chinese firm, cost or completion date.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National disaster-recovery data centre</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sino-Algerian Consortium Wins $290 Million Data Center Contract](https://dzwatch.dz/en/algeria/sino-algerian-consortium-wins-290-million-data-center-contract)** — DZ Watch, 19 November 2026
-
-DZ Watch reported on 19 November 2026 that a consortium led by China Railway Construction Corporation and Huawei won a USD 290 million contract to build Algeria's national data centre and a disaster recovery centre. It reports that the consortium scored full marks in the tender. The awarding authority and award date are not stated.
-
-</div>
-
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Agency for the Development of Data Centres</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Décrets présidentiels n° 26-359, 26-362 et 26-363 : autorité nationale de certification électronique, agence nationale de développement des centres de données, agence nationale de développement des systèmes d'information et des solutions numériques](https://www.joradp.dz/FTP/jo-francais/2026/F2026081.pdf)** — Journal officiel de la République algérienne (Secrétariat général du Gouvernement), 22 November 2026
-
-Algeria published three presidential decrees in Journal officiel no. 81. They create agencies for data centres and for information systems and digital solutions under the digitalisation commission, and reorganise the national electronic certification authority.
+A column in L'Echo d'Algérie maps the country's data-centre build, from the government services hub at Mohammadia and Blida to sites in Oran and Bouira. It cites a November 2026 contract of 39.8 billion dinars for a Chinese consortium to build a disaster recovery centre. Mobilis's planned Tier IV site has no commissioning date.
 
 </div>
 
 </div>
-
 
 <div class="monthly-story" markdown="1">
 
@@ -225,13 +185,14 @@ Mascom Wireless launched Mascom Cloud in Botswana, offering infrastructure, plat
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Moov Africa Burkina data centre</p>
+<p class="monthly-story__name">Data repatriation programme</p>
+
 
 <div class="bulletin-item" markdown="1">
 
-**[Burkina Faso : La 21e Semaine du Numérique s’ouvre avec un accent sur la transformation digitale sécurisée et inclusive](https://digitalmagazine.bf/2026/11/28/burkina-faso-la-21e-semaine-du-numerique-souvre-avec-un-accent-sur-la-transformation-digitale-securisee-et-inclusive/)** — Digital Magazine Burkina, 28 November 2026
+**[Souveraineté numérique : Plus de 50 % des données hébergées à l’étranger rapatriées au Burkina Faso](https://lefaso.net/Souverainete-numerique-Plus-de-50-des-donnees-hebergees-a-l-etranger-rapatriees)** — leFaso.net, 31 December 2026
 
-Digital Magazine Burkina reported on 28 November 2026 on the opening of the 21st Digital Week on 24 November, themed on technological sovereignty. Moov Africa Burkina announced an in-country data centre and about 800 sites. It also announced internet price cuts of up to 65% and a 4G phone at 20,000 FCFA.
+Burkina Faso's digital transition ministry reports on data previously hosted abroad. It says more than half has moved to two public administration data centres.
 
 </div>
 
@@ -250,45 +211,6 @@ Digital Magazine Burkina reported on 28 November 2026 on the opening of the 21st
 Burundi moved to 4 January 2027 the deadline for bids to supply equipment for the government hosting infrastructure run by its ICT secretariat, SETIC. The purchase is financed by the World Bank's International Development Association.
 
 </div>
-
-</div>
-
-## Cameroon
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Douala artificial-intelligence data centre and power plant</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[MISSOLE | : LES ÉTATS UNIS S’ENGAGENT AUX CÔTÉS DU PORT AUTONOME DE DOUALA POUR BÂTIR UN DATA CENTER DE DERNIÈRE GÉNÉRATION](https://lavoixdelacite.com/2026/11/07/missole-les-etats-unis-sengagent-aux-cotes-du-port-autonome-de-douala-pour-batir-un-data-center-de-derniere-generation/)** — La Voix de la Cité, 7 November 2026
-
-The Port Autonome de Douala plans a two-hectare modular data centre, built for AI and with its own power plant, at its Dibamba industrial-port zone. It was shown to US chargé d'affaires John G. Robinson on a visit reported on 7 November 2026. The port says the site would keep hosted data under Cameroonian sovereignty. It names no builder, financier or timeline.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[L’américain Cybastion inspecte le site de son futur data center à Douala](https://actucameroun.com/2026/11/23/lamericain-cybastion-inspecte-le-site-de-son-futur-data-center-a-douala/)** — Actu Cameroun, 23 November 2026
-
-A delegation of the US firm Cybastion visited its planned data-centre site near Douala on 5 November 2026. The project, announced in August 2026, is put at USD 75 million with its own power plant. Its financing, power capacity and timetable had not been published by 23 November 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Tax directorate primary and backup data-centre equipment</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ausrüstung für Rechenzentren | Ausschreibungsmeldung | Kamerun | IKT](https://www.gtai.de/de/trade/kamerun/ausschreibungen-projekte/ausruestung-fuer-rechenzentren-1951646)** — Germany Trade & Invest (GTAI), 17 November 2026
-
-Germany Trade & Invest posted on 17 November 2026 that a KfW-financed tender for data-centre equipment for Cameroon's tax directorate was cancelled. The scope included network and security equipment, servers, storage and backup infrastructure. No bid met the minimum requirements. It belongs to the same programme as the cancelled network and backup-link tender.
-
-</div>
-
 
 </div>
 
@@ -332,37 +254,21 @@ DR Congo's digital economy minister visited staff training at Huawei's centre on
 
 </div>
 
-## Egypt
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Raya acquisition of GPX Egypt</p>
+<p class="monthly-story__name">Hosting.CD, the state operator's web-hosting platform</p>
 
 <div class="bulletin-item" markdown="1">
 
-**["راية القابضة" تستهدف 20% من سوق مراكز البيانات في مصر](https://www.alarabiya.net/aswaq/exclusive/2026/11/29/%D8%B1%D8%A7%D9%8A%D8%A9-%D8%A7%D9%84%D9%82%D8%A7%D8%A8%D8%B6%D8%A9-%D8%AA%D8%B3%D8%AA%D9%87%D8%AF%D9%81-20-%D9%85%D9%86-%D8%B3%D9%88%D9%82-%D9%85%D8%B1%D8%A7%D9%83%D8%B2-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D9%81%D9%8A-%D9%85%D8%B5%D8%B1)** — Al Arabiya Business, 29 November 2026
+**[La SCPT annonce une perturbation de ses services d’hébergement Internet](https://mwinmedias.com/scpt-annonce-perturbation-services-hebergement-internet/)** — Mwin Médias, 30 December 2026
 
-In an interview of 29 November 2026, the chief executive of Raya Holding said the company aims for 20 per cent of Egypt's data centre market by 2030. He expects the market to reach 100 MW. He said the USD 145m GPX Egypt purchase awaits procedural approvals and that about 35 per cent will be bank-financed. He also said Raya is part of a group applying for a digital bank licence.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Raya Holding to acquire GPX Egypt in $145m deal](https://dailynewsegypt.com/2026/11/29/raya-holding-to-acquire-gpx-egypt-in-145m-deal/)** — Daily News Egypt, 29 November 2026
-
-Raya Holding said on 29 November 2026 that Raya Data Center will buy all of GPX Egypt for USD 145m, with Africa50. Closing is expected in the first half of 2027, subject to regulators. GPX Egypt runs carrier-neutral data centres with potential capacity of up to 7.6 MW.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Raya Holding — acquisition of GPX Egypt, 2026](https://dailynewsegypt.com/2026/11/29/raya-holding-to-acquire-gpx-egypt-in-145m-deal/)** — Raya Holding for Financial Investments, 29 November 2026
-
-Raya Holding, through its Raya Data Center subsidiary, signed definitive agreements to acquire 100 per cent of GPX Egypt in a USD 145m equity transaction, announced on 29 November 2026. Africa50 is a strategic partner, with its contribution not stated. Closing is expected in the first half of 2027.
+SCPT, the DRC's state operator, reported a fault in its internet hosting services on 30 December. It expected to restore them in about 36 hours, and gave no cause or count of affected customers.
 
 </div>
 
 </div>
+
+## Egypt
 
 <div class="monthly-story" markdown="1">
 
@@ -456,22 +362,6 @@ Britain's NEOIX and Germany's DAI Infrastruktur plan a data centre complex near 
 
 <div class="bulletin-item" markdown="1">
 
-**[Govt to set up 24/7 cybersecurity centre after attacks](https://eswatinipositivenews.online/govt-to-set-up-24-7-cybersecurity-centre-after-attacks/)** — Eswatini Positive News, 14 November 2026
-
-Eswatini's ICT ministry told Parliament it will set up a 24-hour security operations centre and separate recovery sites, reported on 14 November 2026. This follows a September 2026 incident at the National Data Centre that disrupted at least 12 government platforms. 75% of the affected services had been restored.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Another govt online services blackout](https://www.eswatiniobserver.com/eswatini-government-online-services-rstp-shutdown/)** — Eswatini Observer, 19 November 2026
-
-Eswatini's government switched off 16 systems hosted at the Royal Science and Technology Park data centre on the night of 17 November 2026, as a precaution. The Government in Your Hand portal, ID and passport applications, company registration and tax services were affected. The ICT ministry gave no cause. Thirteen services had been restored a month earlier after October's disruptions.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[NO DATA COMPROMISED IN RSTP CYBERATTACK – SAVANNAH](https://eswatinipositivenews.online/no-data-compromised-in-rstp-cyberattack-savannah/)** — Eswatini Positive News, 1 December 2026
 
 Eswatini's ICT minister told the Senate on 30 November 2026 that no data was compromised in the recent cyberattack on the Royal Science and Technology Park data centre. She said government is procuring a replacement for its ageing system. She cited budget limits.
@@ -481,20 +371,6 @@ Eswatini's ICT minister told the Senate on 30 November 2026 that no data was com
 </div>
 
 ## Ethiopia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Cloud Data Center at the ICT Park (innovation ministry)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ethiopia presses public institutions to consolidate infrastructure under national cloud strategy](https://techreviewafrica.com/news/8212/x)** — Tech Review Africa, 10 November 2026
-
-Ethiopia's Innovation and Technology Minister, Frehiwot Tamru, ordered faster completion of the National Cloud Data Center at the Addis Ababa ICT Park, Tech Review Africa reported on 10 November 2026. She repeated federal directives that public institutions move from their own server rooms onto shared national infrastructure. The centre is still under construction.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -536,34 +412,6 @@ A CIO Africa analysis on 18 December 2026 says Ethiopia's data storage rules fav
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">G-Cloud national cloud platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sensitive Data Must Be Hosted on Secure Infrastructure – Sam George](https://thevaultznews.com/2026/11/02/sensitive-data-must-be-hosted-on-secure-infrastructure-sam-george/)** — The Vaultz News, 2 November 2026
-
-Ghana's communications minister, Sam George, spoke at the Africa Virtual Asset Summit 2026. He said providers licensed under the Virtual Asset Service Providers Act, 2025 (Act 1154) should verify customers biometrically against the NIA register. Sensitive data, he said, must sit on secure sovereign infrastructure such as G-Cloud. He put One Million Coders at more than 140,000 registered and over 10,000 trained.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National AI Compute Centre</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ghana's $250m AI centre to focus on practical applications, not rival US, China – Ato Forson](https://www.citinewsroom.com/2026/11/ghanas-250m-ai-centre-to-focus-on-practical-applications-not-rival-us-china-ato-forson/)** — Citi Newsroom, 13 November 2026
-
-The Finance Minister said the National AI Centre will not compete with China or the United States. It will build applications for local needs, starting with healthcare. The 2027 Budget set aside US$300 million for 2027 and 2028, shared with a rural 4G upgrade.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">CSIR data centre and artificial intelligence laboratory</p>
 
 <div class="bulletin-item" markdown="1">
@@ -577,34 +425,6 @@ Ghana's Council for Scientific and Industrial Research broke ground on a US$13 m
 </div>
 
 ## Kenya
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Offshore artificial-intelligence data centre at Mombasa</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AMACO and ARISE IIP Advance US$700 Million Power and AI Infrastructure Project in Mombasa](https://www.kenyaengineer.co.ke/amaco-and-arise-iip-advance-us700-million-power-and-ai-infrastructure-project-in-mombasa/)** — Kenya Engineer, 6 November 2026
-
-Kenya Engineer reported on 6 November 2026 that AMACO Energy and ARISE IIP Kenya signed an MoU on HERCULES. It is a proposed power and AI data centre project at Dongo Kundu, Mombasa. AMACO puts the investment at a minimum of US$700 million, with about 250 MW of LNG-based generation rising to 1 GW.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Safaricom data-centre expansion to 35MW</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Vodafone to triple Safaricom's data center footprint to 35MW](https://www.datacenterdynamics.com/en/news/vodafone-to-triple-safaricoms-data-center-footprint-to-35mw/)** — Data Center Dynamics, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a>
-
-Vodafone said in its H1 FY2027 results that it plans to raise Safaricom's data-centre capacity from 9.1MW, across six facilities in Kenya and Ethiopia, to 35MW in two central data centres. The capacity is to offer sovereign AI and GPU-as-a-service. Vodafone gave no project details and no split between the two countries.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -712,14 +532,6 @@ Mauritania's central bank reported that a 17-project modernisation programme for
 
 <div class="bulletin-item" markdown="1">
 
-**[Veemal Gungadin, CEO de Mauritius Telecom : « L’IA, nouveau moteur de croissance pour MT »](https://www.lemauricien.com/le-mauricien/veemal-gungadin-ceo-de-mauritius-telecom-lia-nouveau-moteur-de-croissance-pour-mt/723262/)** — Le Mauricien, 15 November 2026
-
-Mauritius Telecom's chief executive Veemal Gungadin said the operator is committing over Rs 1 billion to AI computing. This includes NVIDIA H200 and B300 platforms. The My.TLearn AI tutor is planned for a first large rollout in 2027, from Grade 9. 5G covers about 93% of the population.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[U.S.-Africa Business Summit 2026: Questions à… Veemal Gungadin: «Renforcer la résilience de notre connectivité et le positionnement de Maurice entre les continents»](https://lexpress.mu/node/565446)** — L'Express (Maurice), 4 December 2026
 
 Mauritius Telecom's chief executive, Veemal Gungadin, told L'Express on 4 December 2026 of a Rs 20 billion, three-year investment programme. It covers submarine cables, fibre, 5G-Advanced, AI compute, sovereign cloud and start-ups. New submarine-cable investment is a priority for 2027.
@@ -750,14 +562,6 @@ Mauritius Telecom and Emtel, equal partners with Google's support in the new Mau
 
 <div class="bulletin-item" markdown="1">
 
-**[Nexus Core Systems annonce le début des travaux de sa plateforme d'IA](https://telquel.ma/instant-t/2026/11/25/nexus-core-systems-annonce-le-debut-des-travaux-de-sa-plateforme-dia_2019760/)** — Telquel, 25 November 2026
-
-Construction began on an AI computing campus at Nouaceur on 25 November 2026. The first 20 MW are due in the third quarter of 2027, and 180 MW by 2028. The investment is 12 billion dirhams. In April the first phase was planned at 36 MW.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Nexus Core Systems and Aleria Announce Strategic AI Partnership and Minimum 80 MW Offtake Plan in Morocco](https://presswire.com/release/nexus-core-systems-and-aleria-announce-strategic-ai-partnership-and-minimum-80-mw-offtake-plan-in-morocco/)** — Nexus Core Systems (PRESSWIRE), 9 December 2026
 
 Aleria has agreed to take at least 80 MW at Nexus Core Systems' planned AI facility in Nouaceur, near Casablanca. The companies announced the deal on 9 December 2026. The campus is planned at 160 MW, with grid connection agreements signed for 90 MW.
@@ -777,6 +581,21 @@ Aleria has agreed to take at least 80 MW at Nexus Core Systems' planned AI facil
 Morocco's strategic committee for the Igoudar Numérique programme met on 15 December 2026. It reviewed a study of a green data-centre campus at Dakhla, with a 500 MW target. It called for a national data-centre offer to be drawn up alongside.
 
 </div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Data centres at public universities (survey of 15 institutions)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Data Centers, the Backbone of the Information System at the Moroccan Public Universities: An Assessment of the Facilities' Current State, Challenges and Recommendations](https://www.ijettjournal.org/Volume-74/Issue-12/IJETT-V74I12P110.pdf)** — International Journal of Engineering Trends and Technology, 16 December 2026
+
+A journal study finds data centres at Moroccan public universities still developing as services are digitised, with rising demand for power and cooling. The authors surveyed 150 staff across fifteen institutions and propose a phased upgrade plan.
+
+</div>
+
 
 </div>
 
@@ -811,56 +630,6 @@ Vodacom Mozambique has launched VodaCloud, a service that hosts organisations' d
 </div>
 
 ## Nigeria
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Sovereign Cloud Initiative</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nitda, Cbn Partner To Strengthen Nigeria’S Digital Sovereignty Through National Sovereign Cloud Initiative](https://nitda.gov.ng/nitda-cbn-partner-to-strengthen-nigerias-digital-sovereignty-through-national-sovereign-cloud-initiative/9944/)** — NITDA, 12 November 2026
-
-NITDA and the Central Bank of Nigeria held a dialogue on the National Sovereign Cloud Initiative, NITDA reported on 12 November 2026. Director General Kashifu Inuwa said the two bodies want the financial sector to comply first.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Nigeria-Togo data park</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria and Togo Sign Memorandum of Understanding to Develop Twinned Data Park](https://fmcide.gov.ng/nigeria-and-togo-sign-memorandum-of-understanding-to-develop-twinned-data-park/)** — Federal Ministry of Communications, Innovation and Digital Economy (Nigeria), 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a>
-
-Nigeria and Togo signed a memorandum of understanding in Lagos on 26 November 2026 to develop twinned data parks. Nigeria's would sit on land beside Egbin Power Station, and Togo's would serve as a backup and disaster-recovery site. A joint special purpose vehicle with government and private equity would own them. The World Bank is engaged on assessment and structuring.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria, Togo Target $50m Data Parks To Retain West Africa's Digital Economy](https://leadership.ng/nigeria-togo-target-50m-data-parks-to-retain-west-africas-digital-economy/)** — Leadership, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a>
-
-Nigeria and Togo signed an agreement in Lagos on 26 November 2026 to develop interconnected data parks. The first phase is estimated at between $30 million and $50 million, with initial milestones targeted for the second quarter of 2027, subject to funding. The two governments plan a joint special purpose vehicle. The World Bank took part in the discussions.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AFRIDATA Nigeria data centres, Lagos and Delta</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[INFRAGORA picks Lagos Free Zone as site for $1bn data center](https://businessday.ng/news/article/infragora-picks-lagos-free-zone-as-site-for-1bn-data-center/)** — BusinessDay NG, 29 November 2026
-
-INFRAGORA Global Capital named Lagos Free Zone as the first site for its AFRIDATA Nigeria data centre, under non-binding heads of terms reported on 29 November 2026. It puts the full build, with a second campus in Asaba, at USD 650 million to 1 billion and up to 100 MW. First capacity is targeted for 2028. Equity amounts and financing sources were not disclosed.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -934,117 +703,7 @@ Data centre and cloud providers in Nigeria have formed a 15-member coalition. It
 
 </div>
 
-## Senegal
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National cloud infrastructure</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Alibaba Brings Cloud and AI to the First Youth Olympic Games in Africa](https://www.alibabagroup.com/en-US/document-2054013976894767104)** — Alibaba Group, 2 November 2026
-
-Alibaba said on 2 November 2026 that the Dakar 2026 Youth Olympic Games run on a private cloud built on its Apsara Stack. The cloud hosts ticketing and e-visa processing. It is to pass to Senegal after the Games as a national cloud platform. The ticketing system covers over one million tickets across seven venues.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Le cloud des JOJ deviendra une plateforme nationale après les Jeux (communiqué) - APS](https://aps.sn/le-cloud-des-joj-deviendra-une-plateforme-nationale-apres-les-jeux-communique/)** — Agence de Presse Sénégalaise (APS), 13 November 2026
-
-Senegal Numerique SA (SENUM) said on 13 November 2026 that the Alibaba Cloud Apsara Stack infrastructure will become a national cloud platform. It was built for the Dakar 2026 Youth Olympic Games; SENUM will run it afterwards. It is hosted in SENUM's Diamniadio data centre and will provide sovereign hosting for administration applications. The partnership includes training 200 cloud engineers, and no storage capacity is stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Health data hosting infrastructure</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Protection des données personnelles, vers la création d'une structure pour sécuriser les informations médicales des patients](https://www.seneplus.com/article/protection-des-donnees-personnelles-vers-la-creation-dune-structure-pour-securiser-les)** — SenePlus, 5 November 2026
-
-Senegal's digital and health ministries said on 4 November 2026 that they are jointly setting up an infrastructure to secure and host patients' health data, SenePlus reported. They spoke at a Digital Health Week meeting, where Enabel described its digital-health support. No timetable was given.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Diamniadio national data centre</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Where is Senegal’s data stored? A state data centre at 31% capacity, everyday apps hosted abroad and a 2008 privacy law](https://novotech.blog/en/article/where-is-senegal-s-data-stored-a-state-data-centre-at-31-capacity-everyday-apps)** — NovoTech, 16 November 2026
-
-A NovoTech analysis reports that Senegal's state data centre at Diamniadio is 31% used. SENUM SA gives 81% and 93% for the state's two older sites. Wave and Orange Money do not disclose where customer data is stored. The 2008 personal data law has not been reformed. Decrees for the 2026 law on local storage of public data have not been published.
-
-</div>
-
-</div>
-
-## Seychelles
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Government Cloud and Datacenter Project</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Seychelles — 2027 Budget — Assumptions and Objectives of the 2027 Budget — Part 2](https://www.finance.gov.sc/wp-content/uploads/2026/11/2027-BUDGET-BOOK-PART-2-ASSUMPTIONS-AND-OBJECTIVES-OF-THE-2027-BUDGET.pdf)** — Ministry of Finance, Economic Planning, Trade and Investment, Republic of Seychelles, 13 November 2026
-
-Seychelles' Ministry of Finance published Part 2 of its 2027 budget book. It covers the assumptions and objectives of the budget. It includes the Budget Speech that Minister Pierre Laporte gave to the National Assembly on 12 November 2026. The speech has a section on the digital economy and the National Digital and Artificial Intelligence Strategy 2026 to 2031.
-
-</div>
-
-</div>
-
 ## South Africa
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital Realty Innovation Lab, Johannesburg</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Teraco introduces Africa’s first dedicated AI infrastructure innovation lab](https://www.teraco.co.za/news/teraco-introduces-africas-first-dedicated-ai-infrastructure-innovation-lab/)** — Teraco, 16 November 2026
-
-Teraco opened a Digital Realty Innovation Lab at its JB3 data centre on the Isando campus in Johannesburg. The lab is for testing AI and high-density deployments of more than 150kW per cabinet with liquid cooling. Teraco said it is operational and taking bookings.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cassava AI factory, Cape Town</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Strive Masiyiwa's AI bet pays off as Cassava factory hits full capacity](https://www.businessday.co.za/companies/2026-11-23-strive-masiyiwas-ai-gamble-pays-off-as-cassava-factory-hits-full-capacity/)** — BusinessDay, 23 November 2026
-
-Cassava's AI factory has been at full capacity since 1 November 2026. It is a 3-megawatt site with just over 2,000 GPUs. The company plans to install 12,000 Nvidia GPUs in total.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Google Cloud Johannesburg region</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Google outlines support for South Africa’s AI ambitions following Ramaphosa’s Silicon Valley visit](https://techreviewafrica.com/news/8471/google-outlines-support-for-south-africas-ai-ambitions-following-ramap)** — Tech Review Africa, 24 November 2026
-
-Google set out its support for South Africa's AI plans after hosting President Ramaphosa's delegation in Mountain View during his November 2026 Silicon Valley visit. Its offer includes public-sector services from its SITA-accredited Johannesburg cloud region and partnerships with 10 universities. Students get 12 months' free Gemini access, and each start-up accelerator finalist R1 million in equity-free funding.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1157,46 +816,6 @@ Sudan's state finance minister told the tax authority to widen the tax base ahea
 **[مدير الموارد المعدنية يفتتح مركز البيانات بنهر النيل تعزيزاً للتحول الرقمي](https://albaladpost.net/?p=13076)** — Al-Balad Post, 28 December 2026
 
 The Sudanese Mineral Resources Company opened a data centre in River Nile State, reported in December 2026. It is meant to link head office with state offices and provide backup and disaster recovery for mining oversight data.
-
-</div>
-
-</div>
-
-## Tanzania
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Government data centre at Kijitonyama, run by TTCL</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Serikali yaimarisha uwezo wa Kituo cha Taifa cha Kuhifadhi Data](https://www.mawasiliano.go.tz/news/serikali-yaimarisha-uwezo-wa-kituo-cha-taifa-cha-kuhifadhi-data)** — Ministry of Communication and Information Technology, Tanzania, 17 November 2026
-
-Tanzania's ICT minister told a parliamentary committee on 17 November 2026 about funding for the National Internet Data Centre. The government has allocated TSh 39 billion in 2026/27 to equip and expand it. TSh 10 billion is for a first phase. That phase adds 42 equipment racks and replaces equipment at the end of its life.
-
-</div>
-
-</div>
-
-## Togo
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Nigeria-Togo data park</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria and Togo Sign Memorandum of Understanding to Develop Twinned Data Park](https://fmcide.gov.ng/nigeria-and-togo-sign-memorandum-of-understanding-to-develop-twinned-data-park/)** — Federal Ministry of Communications, Innovation and Digital Economy (Nigeria), 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
-
-Nigeria and Togo signed a memorandum of understanding in Lagos on 26 November 2026 to develop twinned data parks. Nigeria's would sit on land beside Egbin Power Station, and Togo's would serve as a backup and disaster-recovery site. A joint special purpose vehicle with government and private equity would own them. The World Bank is engaged on assessment and structuring.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria, Togo Target $50m Data Parks To Retain West Africa's Digital Economy](https://leadership.ng/nigeria-togo-target-50m-data-parks-to-retain-west-africas-digital-economy/)** — Leadership, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
-
-Nigeria and Togo signed an agreement in Lagos on 26 November 2026 to develop interconnected data parks. The first phase is estimated at between $30 million and $50 million, with initial milestones targeted for the second quarter of 2027, subject to funding. The two governments plan a joint special purpose vehicle. The World Bank took part in the discussions.
 
 </div>
 

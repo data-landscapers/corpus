@@ -1,13 +1,13 @@
 ---
-title: Data Exchange — News, November – December 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Data Exchange — News, December 2026 – January 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 subject: dpi.exchange
-places: DZA; AGO; BEN; BDI; CMR; CPV; TCD; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MUS; MAR; NAM; NER; NGA; RWA; SEN; SYC; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 9d12bfebcaaa
+places: DZA; AGO; BEN; CMR; CPV; CIV; DJI; COD; EGY; GNQ; ETH; GAB; GMB; GHA; KEN; LSO; LBR; LBY; MDG; MWI; MLI; MAR; NAM; NER; NGA; RWA; SEN; SLE; SOM; ZAF; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: f1a6e430e96f
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#algeria">Algeria</a>
@@ -16,13 +16,9 @@ record: 9d12bfebcaaa
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#burundi">Burundi</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cameroon">Cameroon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cape-verde">Cape Verde</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -56,8 +52,6 @@ record: 9d12bfebcaaa
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mali">Mali</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#mauritius">Mauritius</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#namibia">Namibia</a>
@@ -69,8 +63,6 @@ record: 9d12bfebcaaa
 <a href="#rwanda">Rwanda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#seychelles">Seychelles</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sierra-leone">Sierra Leone</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -94,20 +86,6 @@ record: 9d12bfebcaaa
 </nav>
 
 ## Algeria
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Unified price-monitoring database</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[إطلاق منصة رقمية لمتابعة أسعار المواد الاستهلاكية ووفرتها](https://www.echoroukonline.com/%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d9%85%d9%86%d8%b5%d8%a9-%d8%b1%d9%82%d9%85%d9%8a%d8%a9-%d9%84%d9%85%d8%aa%d8%a7%d8%a8%d8%b9%d8%a9-%d8%a3%d8%b3%d8%b9%d8%a7%d8%b1-%d8%a7%d9%84%d9%85%d9%88%d8%a7%d8%af)** — Echorouk El Yawmi, 5 November 2026
-
-Prime Minister Sifi Ghrieb launched a digital platform on 5 November 2026 to track the daily prices and availability of basic goods in every wilaya. It is meant to trace goods along the national supply chain. He announced it to the walis by videoconference.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -155,67 +133,7 @@ Benin extended the electronic waybill to all national and international road fre
 
 </div>
 
-## Burundi
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Connection to the COMESA electronic certificate of origin (eCO)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burundi begins groundwork for paperless COMESA trade certificates](https://lionweek.com/burundi-begins-groundwork-for-paperless-comesa-trade-certificates/)** — LIONWEEK, 11 November 2026
-
-Burundi and the COMESA secretariat met in Bujumbura on 9–12 November 2026 to prepare Burundi's connection to the regional electronic certificate of origin platform. The meeting feeds a national implementation action plan. No timetable or cost has been published.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National data exchange layer</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burundi Digital Foundations Project — Invitation for Bids OP00482177: Acquisition d'une plateforme d'interopérabilité gouvernementale (GIP) intégrant un système PKI](https://projects.banquemondiale.org/fr/projects-operations/procurement-detail/OP00482177)** — World Bank (procurement notice issued by PAFEN / SETIC, Burundi), 18 November 2026
-
-The World Bank published an invitation for bids on 18 November 2026 under the Burundi Digital Foundations Project. It seeks a government interoperability platform based on X-Road and a national public key infrastructure. Bids close on 11 January 2027, and the funding is from the International Development Association.
-
-</div>
-
-</div>
-
 ## Cameroon
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National health interoperability platform (OpenHIM and OpenFn)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Santé numérique : le Cameroun accélère l’interconnexion de ses systèmes d’information sanitaires](https://scores2000.info/2026/11/sante-numerique-le-cameroun-accelere-l-interconnexion-de-ses-systemes-d-information-sanitaires.html)** — Scores2000, 3 November 2026
-
-Health IT stakeholders met in Kribi from 27 to 31 October 2026 on Cameroon's national health interoperability platform. A server hosted at CAMTEL runs the OpenHIM and OpenFn exchange tools. The workshop pre-validated a revised framework and worked on accreditation for health software.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Joint digital customs declaration system with Nigeria and Benin</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria Customs pilots joint digital system to boost West African trade](https://guardian.ng/business-services/nigeria-customs-pilots-joint-digital-system-to-boost-west-african-trade/)** — The Guardian Nigeria, 14 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-Nigeria Customs said on 14 November 2026 that it is piloting a joint digital customs system with Benin and Cameroon. A declaration cleared in Nigeria becomes the receiving country's manifest, with AI translation between English and French. The ECOWAS Commission pledged support for a joint border post at Seme-Krake.
-
-</div>
-
-
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -291,37 +209,7 @@ Cabo Verde and Frontex signed an updated working arrangement on 17 December 2026
 
 </div>
 
-## Chad
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Accession to the regional digital integration programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tchad : un atelier de consultation sur l’intégration numérique en Afrique centrale](https://tchadinfos.com/2026/11/25/tchad-un-atelier-de-consultation-sur-lintegration-numerique-en-afrique-centrale/)** — Tchadinfos, 25 November 2026
-
-Chad's telecommunications ministry held a public consultation in N'Djamena on 25 November 2026 on the stakeholder engagement plan for the World Bank-supported Central Africa Regional Digital Integration Program. The government is preparing it through the PATN project. No amount or timetable was stated.
-
-</div>
-
-</div>
-
 ## Cote d'Ivoire
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">GUCE foreign-trade single window</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d'Ivoire-AIP/Commerce extérieur : le gouvernement digitalise la délivrance des autorisations d'exportation des produits vivriers](https://www.aip.ci/cote-divoire-aip-commerce-exterieur-le-gouvernement-digitalise-la-delivrance-des-autorisations-dexportation-des-produits-vivriers/)** — Agence Ivoirienne de Presse, 19 November 2026
-
-Côte d'Ivoire's trade ministry launched online issuance of prior export authorisations for food crops on 19 November 2026, through the GUCE CI single window. Requests rose from 245 in 2022 to 421 in 2025. Exported volumes rose from 3,230 to 10,413 tonnes over the same period.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -352,20 +240,6 @@ AfCFTA Secretary-General Wamkele Mene visited Côte d'Ivoire's commerce ministry
 </div>
 
 ## Djibouti
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic single window for trade</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Douanes : Le guichet unique électronique de Djibouti prend corps](https://www.adi.dj/public/article/139148)** — Agence Djiboutienne d’Information (ADI), 27 November 2026
-
-Djibouti's customs administration and its partners are to review the consultation report for the planned electronic single window, ADI reported on 27 November 2026. The partners include the Ministry of Commerce, the AfCFTA Secretariat and Korea's CUPIA. CUPIA has worked in Ethiopia, Tanzania and Ghana and carries much of the technical delivery.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -484,64 +358,6 @@ Freight agencies from Angola and DR Congo signed two memorandums in Luanda on 22
 </div>
 
 ## Egypt
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Proposed direct customs-to-customs shipment data exchange</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[مصر والصين تبحثان تبادل بيانات الشحنات إلكترونياً لتيسير التجارة](https://amwalalghad.com/2026/11/16/%D9%85%D8%B5%D8%B1-%D9%88%D8%A7%D9%84%D8%B5%D9%8A%D9%86-%D8%AA%D8%A8%D8%AD%D8%AB%D8%A7%D9%86-%D8%AA%D8%A8%D8%A7%D8%AF%D9%84-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%B4%D8%AD%D9%86%D8%A7/)** — أموال الغد, 16 November 2026
-
-Egypt's customs authority has proposed to the World Customs Organization a mechanism for direct digital links between customs authorities. Its head said the authority is pursuing the proposal bilaterally, including with China. He spoke at the second Egyptian-Chinese investment forum in November 2026. Under the proposal, shipment data would be exchanged without the documents themselves, so that export data from an official source could support pre-clearance in the importing country. He said an electronic export system began operating in early 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Comprehensive National Data System</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cabinet approves draft resolution to establish Comprehensive National Data System](https://sis.gov.eg/en/media-center/news/cabinet-approves-draft-resolution-to-establish-comprehensive-national-data-system/)** — State Information Service (Egypt), 18 November 2026
-
-Egypt's Cabinet approved a draft resolution on 18 November 2026 establishing a Comprehensive National Data System. It is an AI-powered state database with six sub-platforms, including project spending and Cabinet decisions. A committee chaired by the cabinet's decision support centre meets monthly and reports quarterly to the prime minister.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Egypt’s Comprehensive National Data System: How Will It Integrate Government Data and Protect Citizens’ Privacy?](https://www.technotime.net/18938)** — Techno Time, 27 November 2026
-
-Egypt issued Prime Ministerial Decree No. 3746 of 2026 establishing the Comprehensive National Data System. It was published in the Official Gazette on 24 November 2026 and took effect on 25 November. The presidential-directives platform is due to operate from 1 January 2027 and the full system from 1 July 2027. All system data is classed confidential under Article 9.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Egypt-Libya labour-ministry electronic link and worker database</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ليبيا ومصر تتفقان على تفعيل الربط الإلكتروني بين وزارتي العمل في البلدين،](https://lana.gov.ly/post.php?id=370414&lang=ar)** — Libyan News Agency (LANA), 19 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
-
-Libya's labour minister, Ali al-Abed, said on 19 November 2026 that he and his Egyptian counterpart agreed to activate an electronic ministry link. It includes a database of Egyptian workers in Libya and of those seeking work there. Joint technical committees are to start the following week.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[وزير العمل: ربط إلكتروني وقاعدة بيانات مشتركة لتنظيم تشغيل العمالة المصرية في ليبيا](https://www.youm7.com/story/2026/11/20/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%B1%D8%A8%D8%B7-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%88%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D9%85%D8%B4%D8%AA%D8%B1%D9%83%D8%A9-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%84%D8%A9/7625973)** — Youm7, 20 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
-
-Egypt's labour minister said on 20 November 2026 that Egypt and Libya signed a labour agreement in Cairo on 19 November. It provides for a shared database of Egyptian workers in Libya and for reactivating the electronic link between the two labour ministries. Egypt is preparing labour offices in Tripoli and Benghazi, and one in Dubai.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -739,20 +555,6 @@ The head of the Gambia Revenue Authority warned customs clearing agents in Decem
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Credit bureau coverage</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Turn GH¢4.99trn MoMo data into credit for informal sector – BoG](https://gna.org.gh/2026/11/turn-gh%c2%a24-99trn-momo-data-into-credit-for-informal-sector-bog-2/)** — Ghana News Agency, 25 November 2026
-
-Ghana recorded 1.093 billion mobile money transactions worth GH¢552.1 billion in October 2026. The Bank of Ghana asked credit data providers to design products for informal traders. Credit bureau coverage rose from 33.2% in 2019 to 60% in December 2025.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Mobile money interoperability</p>
 
 <div class="bulletin-item" markdown="1">
@@ -847,28 +649,6 @@ Liberia's Revenue Authority has set up a six-agency committee to introduce autom
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Libya-Egypt labour-ministry electronic link and worker database</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ليبيا ومصر تتفقان على تفعيل الربط الإلكتروني بين وزارتي العمل في البلدين،](https://lana.gov.ly/post.php?id=370414&lang=ar)** — Libyan News Agency (LANA), 19 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
-
-Libya's labour minister, Ali al-Abed, said on 19 November 2026 that he and his Egyptian counterpart agreed to activate an electronic ministry link. It includes a database of Egyptian workers in Libya and of those seeking work there. Joint technical committees are to start the following week.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[وزير العمل: ربط إلكتروني وقاعدة بيانات مشتركة لتنظيم تشغيل العمالة المصرية في ليبيا](https://www.youm7.com/story/2026/11/20/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%B1%D8%A8%D8%B7-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%88%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D9%85%D8%B4%D8%AA%D8%B1%D9%83%D8%A9-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%84%D8%A9/7625973)** — Youm7, 20 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
-
-Egypt's labour minister said on 20 November 2026 that Egypt and Libya signed a labour agreement in Cairo on 19 November. It provides for a shared database of Egyptian workers in Libya and for reactivating the electronic link between the two labour ministries. Egypt is preparing labour offices in Tripoli and Benghazi, and one in Dubai.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Proposed high committee to reconcile state financial data</p>
 
 <div class="bulletin-item" markdown="1">
@@ -931,20 +711,6 @@ The World Food Programme advertised a consultancy on 14 December 2026 to link Ma
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">DHIS2-OSPSANTE health data interoperability</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Interopérabilité DHIS2–OSPSANTE : la DPM a réuni les administrateurs des deux plateformes à Koulikoro](https://www.dirpharma.ml/index.php/fr/blog/interoperabilite-dhis2-ospsante-atelier-koulikoro-2026)** — Direction de la Pharmacie et du Médicament (Mali), 19 November 2026
-
-Mali's Directorate of Pharmacy and Medicines held a workshop in Koulikoro on 17 and 18 November 2026, with UNICEF support. It restored automatic data migration between DHIS2, the national health information platform, and OSPSANTE, the health-logistics system. Corrections covered the HIV and laboratory form, organisation-unit groups and the facility list. Batch transfer of facility data was due to start on 19 November 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">National public key infrastructure and e-signature services</p>
 
 <div class="bulletin-item" markdown="1">
@@ -957,37 +723,7 @@ Mali's electronic certification and signature committee validated e-Vérif, a to
 
 </div>
 
-## Mauritius
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Education system data infrastructure</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Analysis, Design, Implementation and Commissioning of a Higher Education Data Lake: Addendum No 2](https://publicprocurement.govmu.org/publicprocurement/wp-content/uploads/2026/11/Addendum_No_2__Data_Lake_19_11_2026.pdf)** — Higher Education Commission, Mauritius, 19 November 2026
-
-The Higher Education Commission of Mauritius issued Addendum No 2 on 19 November 2026 to its data lake tender, answering 120 bidder queries. Hosting outside Mauritius needs the Commission's prior written approval and compliance with section 36 of the Data Protection Act 2017. The Commission provides no inventory of its systems, so bidders price from stated planning assumptions.
-
-</div>
-
-</div>
-
 ## Morocco
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Pension fund and public-sector mutuals beneficiary data-exchange platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Protection sociale : la CMR et trois mutuelles s’allient pour simplifier les démarches des bénéficiaires](https://lenew.ma/protection-sociale-cmr-mutuelles-simplification-demarches/)** — LeNew.ma, 26 November 2026
-
-Morocco's civil pension fund CMR signed agreements with three mutual insurers under ACAPS supervision. Beneficiary data will pass directly between them, so members no longer need to supply a pension certificate. Services start in March 2027.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1018,49 +754,6 @@ Morocco's police directorate said in its 2026 review that the national passenger
 </div>
 
 ## Namibia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Customs cooperation and mutual assistance agreement with Russia</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Namibia, Russia to share customs data to improve trade](https://neweralive.na/namibia-russia-to-share-customs-data-to-improve-trade/)** — New Era, 9 November 2026
-
-The Namibia Revenue Agency signed a customs data agreement with Russia in Moscow, as reported on 9 November 2026. The two sides are to exchange customs information and trade statistics, treated as confidential. Implementation awaits the completion of both countries' procedures.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">BIPA-NAMFISA regulatory cooperation and information-sharing memorandum</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[BIPA, NAMFISA sign MoU](https://observer24.com.na/bipa-namfisa-sign-mou/)** — Windhoek Observer, 18 November 2026
-
-Namibia's business registrar BIPA and the financial regulator NAMFISA signed an MoU on cooperation and information sharing, reported on 18 November 2026. It covers exchange of data, including beneficial ownership information, overseen by a Joint Working Committee. The two will explore real-time data exchange between their systems.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Single Window for trade</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Port of Walvis Bay operating below container terminal capacity](https://observer24.com.na/port-of-walvis-bay-operating-below-container-terminal-capacity/)** — Windhoek Observer, 30 November 2026
-
-Namibia's works and transport minister told parliament that Walvis Bay's container terminal has spare capacity. Missed calls were not due to congestion, the minister said. The first National Single Window tender drew no bids on 14 September 2026 and has been relaunched.
-
-</div>
-
-</div>
-
 
 <div class="monthly-story" markdown="1">
 
@@ -1110,50 +803,6 @@ Niger's agriculture ministry and the IFDC-led Soil Values programme validated a 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National Single Window</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Export processing on National Single Window begins December 14 - Businessday NG](https://businessday.ng/news/article/export-processing-on-national-single-window-begins-december-14/)** — BusinessDay NG, 10 November 2026
-
-Nigeria's National Single Window will open export processing on 14 December 2026, its secretariat said on 10 November 2026. A first group of permit-issuing agencies goes live then: NAQS, SON, NAFDAC, NACCIMA, FPIS and REX. CBN, Customs, NEPZA and four ministries follow in the first quarter of 2027. Customs' regulatory HS-code list is due by 1 December 2026 and will be enforced from 1 January 2027.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Senate backs Single Window for 1tr dollar economy](https://www.vanguardngr.com/2026/12/senate-backs-single-window-for-1tr-dollar-economy/)** — Vanguard, 14 December 2026
-
-The chairman of Nigeria's Senate finance committee pledged legislative support for the National Single Window for trade. The export phase's first batch, covering regulatory approvals, is now live. A second batch is planned for March 2027.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[FG Targets 48-hour Export Clearance as Single Window Goes Live](https://www.thisdaylive.com/2026/12/15/fg-targets-48-hour-export-clearance-as-single-window-goes-live/)** — ThisDay, 15 December 2026
-
-Nigeria activated the export track of its National Single Window on 14 December 2026, starting with export permit agencies. Banks, inspection agents and Customs are due to join in the first quarter of 2027. The target is clearance within 24 to 48 hours.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National labour data exchange (Labour Force Intelligence working group)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[FG moves to integrate national labour data to address skills-employment gap](https://guardian.ng/news/fg-moves-to-integrate-national-labour-data-to-address-skills-employment-gap/)** — The Guardian Nigeria, 25 November 2026
-
-Nigeria's government inaugurated a technical working group on a national labour force intelligence system. NECA leads it, with the National Bureau of Statistics and UNDP. It is to build an interoperable labour data exchange linking federal and state systems.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Centralised Interior Management and Administration System (CMAS)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1196,6 +845,28 @@ Nigeria's disease control centre set up a community of practice for digital publ
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">National Single Window</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Senate backs Single Window for 1tr dollar economy](https://www.vanguardngr.com/2026/12/senate-backs-single-window-for-1tr-dollar-economy/)** — Vanguard, 14 December 2026
+
+The chairman of Nigeria's Senate finance committee pledged legislative support for the National Single Window for trade. The export phase's first batch, covering regulatory approvals, is now live. A second batch is planned for March 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[FG Targets 48-hour Export Clearance as Single Window Goes Live](https://www.thisdaylive.com/2026/12/15/fg-targets-48-hour-export-clearance-as-single-window-goes-live/)** — ThisDay, 15 December 2026
+
+Nigeria activated the export track of its National Single Window on 14 December 2026, starting with export permit agencies. Banks, inspection agents and Customs are due to join in the first quarter of 2027. The target is clearance within 24 to 48 hours.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">National Poverty Intelligence Lab</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1212,20 +883,6 @@ Nigeria plans to launch a National Poverty Intelligence Lab in January 2027. It 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Digital health policy action roadmap</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[timbuktoo Africa develops policy roadmap to accelerate digital health innovation in Rwanda](https://techreviewafrica.com/news/8478/timbuktoo-africa-develops-policy-roadmap-to-accelerate-digital-health-innovation)** — Tech Review Africa, 25 November 2026
-
-The timbuktoo HealthTech Hub said in November 2026 that it is drafting a policy action roadmap for Rwanda's digital health systems, through roundtables with firms, hubs, academics, development partners and public bodies. The roadmap covers how health products connect to national systems, use health data, gain approval, run pilots and enter public procurement. No completion date was given.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Social registry interoperability</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1239,20 +896,6 @@ GiveDirectly said it is working with Rwanda's government to give one-time cash t
 </div>
 
 ## Senegal
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Interconnection of the APPEL procurement platform with the SYSBUDGED budget systems</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ARTICULATION ENTRE PLANIFICATION DES MARCHÉS ET PROGRAMMATION BUDGÉTAIRE : Les modalités d’interconnexion entre APPEL et SYSBUDGED mobilisent plusieurs services de l’administration budgétaire](https://arcop.sn/2026/11/24/articulation-entre-planification-des-marches-et-programmation-budgetaire-les-modalites-dinterconnexion-entre-appel-et-sysbudged-mobilisent-plusieurs-services-de-ladministration-bud/)** — Autorite de Regulation de la Commande Publique (ARCOP), 24 November 2026
-
-On 17 November 2026, Senegal's procurement regulator ARCOP met budget officials on linking its APPEL platform to SYSBUDGED. The workshop mapped procurement plans held on APPEL to in-year budget programming tools. Data security and traceability were discussed; implementation terms remain to be set.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1332,59 +975,7 @@ Senegal's telecommunications ministry held a workshop on 16 and 17 December 2026
 
 </div>
 
-## Seychelles
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Blue economy department data-sharing memoranda with the revenue commission and the registration division</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Blue economy department signs MoUs with SRC, registration division to strengthen data sharing](https://www.nation.sc/articles/33129/blue-economy-department-signs-mous-with-src-registration-division-to-strengthen-data-sharing)** — Seychelles Nation, 11 November 2026
-
-Seychelles' Department of Blue Economy signed two open-ended data-sharing memoranda of understanding on 10 November 2026, Seychelles Nation reported. The partners are the Seychelles Revenue Commission and the Registration Division. Principal Secretary Veronique Nibourette, Acting Commissioner General Fred Morel and Registrar General Suleiman Athanasius signed them.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Environment ministry and statistics bureau data-sharing memorandum</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[MECENR and NBS strengthen collaboration on climate and environmental data](https://www.nation.sc/articles/33377/mecenr-and-nbs-strengthen-collaboration-on-climate-and-environmental-data)** — Seychelles Nation, 27 November 2026
-
-Seychelles' environment, climate and energy ministry and the National Bureau of Statistics signed a memorandum of understanding on climate, environmental and energy data, reported on 27 November 2026. It sets a framework for timely and secure data sharing between them. The signing date is not stated.
-
-</div>
-
-</div>
-
 ## Sierra Leone
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Share of national data systems exchanging data</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[MoPED Seeks Stronger Coordination to Improve Sierra Leone’s National Data Systems](https://sierraloaded.sl/news/moped-stronger-coordination-national-data/)** — SierraLoaded, 13 November 2026
-
-Sierra Leone's Ministry of Planning and Economic Development convened the first Steering Committee of the Power of Data Initiative on 13 November 2026. A national review found about 30% of national data systems exchange information. It also found under 1% of the national budget goes to data and statistics. A proposed 2026-2030 framework carries an indicative budget of US$18.2 million and a 60% interoperability target.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sierra Leone Seeks $18.2m to Improve National Data Systems](https://salonemessengers.com/sierra-leone-18-2m-national-data-systems/)** — Salone Messenger, 13 November 2026
-
-Sierra Leone's planning ministry presented a review at the first Steering Committee meeting of the Power of Data Initiative in Freetown on 13 November 2026. The review found that only 30% of existing data platforms share information effectively. It also found less than 1% of the national budget goes to data and statistics. The government proposed an investment of $18.2 million in national data systems.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1426,20 +1017,6 @@ Sierra Leone's 2025 Auditor-General's report found US$114.27m of importer debts 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">SoDMA anticipatory action digital platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Somalia Deploys Digital Platform for Anticipatory Action](https://somaliprobe.com/somalia-digital-platform-anticipatory-action/)** — Somali Probe, 29 November 2026
-
-The Somali Disaster Management Agency launched a shared digital platform for anticipatory action in Mogadishu on 28 November 2026. It opened the fourth-quarter meeting of the National Technical Working Group on Anticipatory Action. The platform collects data and shares it between government and partners. It also tracks preparedness activities and assesses their performance ahead of floods and droughts. The agency has not published its cost or the number of agencies connected.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">High School Certificate system</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1456,20 +1033,6 @@ Somalia's education minister has called for reform of the national examination s
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Customs-to-customs data exchange</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[SARS advances connected customs corridor to accelerate trade across Southern Africa | South African Revenue Service](https://www.sars.gov.za/media-release/sars-advances-connected-customs-corridor-to-accelerate-trade-across-southern-africa/)** — South African Revenue Service, 23 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
-
-The South African Revenue Service said it signed an agreement with the Zambia Revenue Authority on the Friday before 23 November 2026. The agreement is to exchange customs consignment data before goods reach the border. A similar arrangement with Malawi was signed on 30 July 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">National Single Window for trade</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1483,20 +1046,6 @@ The South African Revenue Service revised its Single Window Portal guide on 4 De
 </div>
 
 ## Sudan
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Single window for foreign trade at the ports</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[اللجنة العليا للأداء الاقتصادي توجّه ببدء التشغيل التجريبي للنافذة الموحدة بالموانئ في 28 نوفمبر](https://www.atheernews.net/227475/)** — شبكة أثير نيوز الإخبارية, 16 November 2026
-
-On 16 November 2026, Sudan's higher committee on economic performance ordered a trial of the ports single window from 28 November. Formal launch is set for 1 January 2027, with airports and other bodies to follow.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1529,20 +1078,6 @@ Zanzibar received two assessments of its digital government on 2 December 2026. 
 </div>
 
 ## Togo
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">e-Vital Togo electronic birth and death notification</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Togo : e-Vital, un projet pour moderniser l’enregistrement des naissances et des décès](https://togoscoop.tg/togo-e-vita-un-projet-pour-moderniser-lenregistrement-des-naissances-et-des-deces/)** — Togo Scoop Info, 5 November 2026
-
-Officials met in Lomé on 5 and 6 November 2026 to validate the tools of the e-Vital project. Health facilities will record births and deaths and send them electronically to civil-status offices. The pilot covers four communes, funded by Vital Strategies for one year.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1592,15 +1127,21 @@ Togo is preparing an X-Road-based network to let public bodies exchange data sec
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National electronic single window for foreign trade</p>
+<p class="monthly-story__name">Cargo-insurance certificate exchange between insurers and customs</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Foreign Trade: Ministry Simplifies Procedures Via Electronic Single Window - Tunisia Online News](https://www.tunisiaonlinenews.com/foreign-trade-ministry-simplifies-procedures-via-electronic-single-window/)** — Tunisia Online News, 17 November 2026
+**[Attestation d’assurance transport : la FTUSA, la Douane et le CNI signent la convention d’interopérabilité](https://www.ftusanet.org/en/attestation-dassurance-transport-la-ftusa-la-douane-et-le-cni-signent-la-convention-dinteroperabilite-23-decembre-2026/)** — FTUSA, 23 December 2026
 
-Tunisia's trade ministry named a national electronic single window for import, export and transit as a priority under the WTO Trade Facilitation Agreement. It said this at the third meeting of the national monitoring commission, on about 16 November 2026. The ministry called for funding requests to international partners to finance the system.
+Tunisia's insurers' federation, Customs and the National IT Centre signed an agreement on 23 December 2026. It provides for real-time checks of goods-transport insurance certificates through the centre's exchange platform. The service is not yet live.
 
 </div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National electronic single window for foreign trade</p>
 
 <div class="bulletin-item" markdown="1">
 
@@ -1614,27 +1155,13 @@ Tunisia's National Council for Foreign Trade approved the foreign trade single w
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Business register and continuing-training centre interoperability link</p>
+<p class="monthly-story__name">National interoperability portal (CNI)</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[RNE-CNFCPP : un accord pour renforcer la formation continue en Tunisie](https://www.webmanagercenter.com/2026/11/27/578164/rne-cnfcpp-un-accord-pour-renforcer-la-formation-continue-en-tunisie/)** — Webmanagercenter, 27 November 2026
+**[البوابة الوطنية للترابط البيني](https://interop.tunisia.gov.tn/)** — Centre National de l’Informatique (Tunisia), 31 December 2026
 
-Tunisia's national business registry signed a cooperation agreement with the national continuing-training centre, reported on 27 November 2026. The agreement covers staff training. At the signing the two bodies also discussed an interoperability system for automated exchange of data and economic statistics. The signing date is not stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cargo-insurance certificate exchange between insurers and customs</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Attestation d’assurance transport : la FTUSA, la Douane et le CNI signent la convention d’interopérabilité](https://www.ftusanet.org/en/attestation-dassurance-transport-la-ftusa-la-douane-et-le-cni-signent-la-convention-dinteroperabilite-23-decembre-2026/)** — FTUSA, 23 December 2026
-
-Tunisia's insurers' federation, Customs and the National IT Centre signed an agreement on 23 December 2026. It provides for real-time checks of goods-transport insurance certificates through the centre's exchange platform. The service is not yet live.
+Tunisia's national interoperability portal lists 40 participating bodies and 160 exchange services. It reports 362.8 million data exchanges over the past year.
 
 </div>
 
@@ -1660,70 +1187,6 @@ Bank of Uganda figures show about 4.1 million borrowers on credit bureau records
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Zambia Electronic Single Window</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Revenue authority prioritises tech, smart borders to improve trade efficiency](https://www.zambiamonitor.com/revenue-authority-prioritises-tech-smart-borders-to-improve-trade-efficiency/)** — Zambia Monitor, 5 November 2026
-
-The Zambia Revenue Authority said in November 2026 that it will use technology and integrated data to speed up customs clearance. Its priorities for 2027 to 2031 include Smart Borders, an advanced Electronic Single Window and paperless customs. Customs declarations rose from 885,172 in 2021 to 1,346,946 in 2025.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Africa Accelerator for Digital Public Infrastructure (AA4DPI)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Technology to boost Grow Zambia Agenda](https://www.lusakatimes.com/2026/11/20/technology-to-boost-grow-zambia-agenda/)** — Lusaka Times, 20 November 2026
-
-SMART Zambia Institute and the UNDP signed a memorandum of understanding on digital public infrastructure in Lusaka on 20 November 2026. It sits under the Africa Accelerator for DPI. It covers digital identity, payments, data exchange and shared platforms. The UNDP cited digitised timber traceability and Ministry of Agriculture interoperability as work already supported.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[UNDP and SMART Zambia Institute Sign Strategic Partnership to Accelerate Zambia's Digital Transformation](https://www.undp.org/zambia/press-releases/undp-and-smart-zambia-institute-sign-strategic-partnership-accelerate-zambias-digital-transformation)** — United Nations Development Programme, 20 November 2026
-
-UNDP and the SMART Zambia Institute signed a memorandum of understanding on digital public infrastructure in Lusaka on 20 November 2026. It sits under UNDP's Africa Accelerator for DPI. The release lists Ethiopia, Rwanda, Malawi and Sierra Leone as other participants.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ATAF African-built automatic exchange of tax information platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ATAF and Zambia partner on tax technology](https://theafricandaily.com/321415/business/tax/ataf-and-zambia-partner-on-tax-technology/)** — The African Daily, 21 November 2026
-
-The African Tax Administration Forum and the Zambia Revenue Authority signed a Memorandum of Agreement in Lusaka on 20 November 2026. It covers an African-built IT platform for the automatic exchange of tax information among African tax administrations. The World Bank Group is providing technical support.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">South Africa-Zambia customs interconnectivity agreement</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[SARS advances connected customs corridor to accelerate trade across Southern Africa | South African Revenue Service](https://www.sars.gov.za/media-release/sars-advances-connected-customs-corridor-to-accelerate-trade-across-southern-africa/)** — South African Revenue Service, 23 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
-
-The South African Revenue Service said it signed an agreement with the Zambia Revenue Authority on the Friday before 23 November 2026. The agreement is to exchange customs consignment data before goods reach the border. A similar arrangement with Malawi was signed on 30 July 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Consultancy for e-service integration, interoperability and data exchange</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1737,29 +1200,6 @@ Zambia's Smart Zambia Institute listed consultancy work on e-service integration
 </div>
 
 ## Zimbabwe
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Health information exchange</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[HIE Architecture, Core Platform Configuration, Mediators & Secure Channels](https://www.ungm.org/Public/Notice/322513)** — UNDP Zimbabwe (via UN Global Marketplace), 13 November 2026
-
-UNDP's Zimbabwe office published a request for proposals, reference UNDP-ZWE-02187, on 13 November 2026 for technical assistance in designing the architecture and core platform of a national health information exchange. Bids close on 18 November 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Shared Health Record and National Registry Interconnections with HIE](https://www.ungm.org/Public/Notice/322512)** — UNDP Zimbabwe (via UN Global Marketplace), 13 November 2026
-
-UNDP's Zimbabwe office published a request for proposals, reference UNDP-ZWE-02188, on 13 November 2026. It seeks technical assistance in connecting the national shared health record and core national registries to the health information exchange layer. The connection is to use agreed FHIR profiles. Bids close on 18 November 2026.
-
-</div>
-
-</div>
-
 
 <div class="monthly-story" markdown="1">
 

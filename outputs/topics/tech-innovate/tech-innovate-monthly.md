@@ -1,13 +1,13 @@
 ---
-title: Innovation ecosystem — News, November – December 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Innovation ecosystem — News, December 2026 – January 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 subject: tech.innovate
-places: DZA; BEN; BFA; BDI; CMR; CPV; CAF; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; GMB; GHA; KEN; MWI; MRT; MUS; MAR; NAM; NER; NGA; RWA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: f8a58b5a2b4a
+places: DZA; BEN; BFA; CMR; CPV; CAF; TCD; COM; CIV; COD; EGY; ETH; GAB; GMB; GHA; KEN; MDG; MWI; MAR; NAM; NER; NGA; RWA; SEN; SLE; ZAF; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 56d4282f04e1
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#algeria">Algeria</a>
@@ -15,8 +15,6 @@ record: f8a58b5a2b4a
 <a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#burundi">Burundi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cameroon">Cameroon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -34,8 +32,6 @@ record: f8a58b5a2b4a
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#eswatini">Eswatini</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#gabon">Gabon</a>
@@ -46,11 +42,9 @@ record: f8a58b5a2b4a
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#madagascar">Madagascar</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#malawi">Malawi</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#mauritania">Mauritania</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#mauritius">Mauritius</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -167,20 +161,6 @@ Algeria's startup community ASEC is fitting out an innovation centre at Hussein 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Entrepreneurship support organisations counted</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Benin Plans Digital Fabrication Hubs to Boost Local Innovation](https://www.ecofinagency.com/news-digital/0511-60528-benin-plans-digital-fabrication-hubs-to-boost-local-innovation)** — Ecofin Agency, 5 November 2026
-
-Benin's Council of Ministers approved on 4 November 2026 a pilot to build two digital fabrication hubs, called Innobox, in Parakou and Porto-Novo. The hubs will offer equipment for prototyping, robotics and artificial intelligence work. The government plans to extend them to other municipalities after assessing the pilot.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">iPME platform for small-business support (ADPME)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -232,22 +212,6 @@ Two founders of Gũundi gave an interview to leFaso.net. Gũundi is a Burkina Fa
 **[Burkina Faso : Prodigieux ! Des jeunes lancent Kuilinga OS, un système d’exploitation et sa suite bureautique](https://www.digitalbusiness.africa/burkina-faso-prodigieux-des-jeunes-lancent-kuilinga-os-un-systeme-dexploitation-et-sa-sui)** — Digital Business Africa, 30 December 2026
 
 Young Burkinabè developers presented Kuilinga OS in Ouagadougou on 29 December 2026, with an office suite and a built-in AI assistant. They pitch it as a way to reduce dependence on foreign software.
-
-</div>
-
-</div>
-
-## Burundi
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ICANZO TECH incubation programme, KIT Digital Innovation Hub</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Turning Entrepreneurial Potential into Lasting Impact.](https://www.linkedin.com/posts/kit-digital-innovation-hub_icanzotech-kithub-sharktankburundi-activity-7525403169837883392-1SXg)** — KIT- Digital Innovation HUB, 9 November 2026
-
-KIT Digital Innovation Hub in Burundi said 13 startups from Shark Tank Burundi have entered incubation under its ICANZO TECH programme, supported by LM International. The startups work in fintech, agritech, health and other sectors. The hub has visited and interviewed them to assess their needs before training and follow-up.
 
 </div>
 
@@ -379,86 +343,6 @@ Hachiri, a remote-assistance centre in Comoros, plans to support elderly, ill an
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Startup accelerator cohorts</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire-AIP/ Le ministre Djibril Ouattara annonce 24 mois d’accompagnement de l’État pour 32 entreprises du secteur du numérique - AIP - Agence Ivoirienne de Presse](https://www.aip.ci/cote-divoire-aip-le-ministre-djibril-ouattara-annonce-24-mois-daccompagnement-de-letat-pour-32-entreprises-du-secteur-du-numerique/)** — Agence Ivoirienne de Presse (AIP), 5 November 2026
-
-Côte d'Ivoire named 32 digital firms on 4 November 2026 for 24 months of state support: 14 start-ups and 18 small and medium enterprises. Each is bound by a performance contract measured on revenue, jobs and regional expansion.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Programme to receive and analyse 1,000 digital projects, 2027-2030</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AIP/ Ivoire Tech Forum: Beugré Mambé appelle à faire des technologies émergentes un moteur de croissance](https://www.aip.ci/aip-ivoire-tech-forum-beugre-mambe-appelle-a-faire-des-technologies-emergentes-un-moteur-de-croissance/)** — Agence Ivoirienne de Presse (AIP), 12 November 2026
-
-Côte d'Ivoire's Prime Minister, Robert Beugré Mambé, spoke at the opening of the second Ivoire Tech Forum in Abidjan on 12 November 2026. He called for wider mastery of artificial intelligence and data processing. Digital minister Djibril Ouattara announced support for 1,000 digital projects in 2027-2030. The aim is nearly 500 firms, over 5,000 jobs and 150 billion FCFA in turnover.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ivoire Tech Forum 2026 : le Premier Ministre appelle à faire du numérique et de l'intelligence artificielle les moteurs de la croissance inclusive](https://primature.ci/actualite/ivoire-tech-forum-2026-le-premier-ministre-appelle-a-faire-du-numerique-et-de-lintelligence-artificielle-les-moteurs-de-la-croissance-inclusive)** — Cabinet du Premier Ministre (Côte d'Ivoire), 12 November 2026
-
-The Prime Minister's office reported that Robert Beugré Mambé opened the second Côte d'Ivoire Tech Forum in Abidjan on 12 November 2026. He urged that artificial intelligence and data processing drive all economic sectors. Digital minister Djibril Ouattara announced a target for 2027-2030. It is to receive and analyse 1,000 digital projects from young people, women and entrepreneurs.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire : L’État vise 1 000 projets numériques pour faire émerger 500 start-up d’ici 2030](https://www.linfodrome.com/economie/127572-cote-d-ivoire-l-etat-vise-1-000-projets-numeriques-pour-faire-emerger-500-start-up-d-ici-2030)** — Linfodrome, 13 November 2026
-
-Côte d'Ivoire's minister for digital transition, Djibril Ouattara, announced on 12 November 2026 a target to receive and support 1,000 digital projects by 2030. The projects would come from young people, women and businesses, and the stated aim is 500 start-ups. He spoke at the opening of the second Ivoire Tech Forum, attended by Prime Minister Robert Beugré Mambé.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire targets 500 digital companies by 2031 under new startup initiative](https://techreviewafrica.com/news/8328/c-te-d-ivoire-targets-500-digital-companies-by-2031-under-new-startup-initiative)** — Tech Review Africa, 14 November 2026
-
-A second account of the Ivoire Tech Forum 2026 opening, where Côte d'Ivoire's digital transition minister Djibril Ouattara set a target of about 500 digital companies by 2031. The government plans to review 1,000 digital projects between 2027 and 2029. See the Ivoire Tech Forum entry for the full account.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Djassao tender-alert platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire : via sa plateforme web, Djassao facilite l'accès des PME aux appels d'offres](https://www.wearetech.africa/fr/fils/solutions/cote-d-ivoire-via-sa-plateforme-web-djassao-facilite-lacces-des-pme-aux-appels-doffres)** — wearetech.africa, 16 November 2026
-
-Djassao, a web platform from the Ivorian company Cedihome, gathers public and private tenders in one place and sends alerts to suppliers whose field matches. It was launched in October 2026 by Cédric Gnan. Buyers can also post their needs, and suppliers can respond and list their services.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Faba Finance credit-matching platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire : Ivana Valera numérise le scoring et l'octroi de crédits](https://www.wearetech.africa/fr/fils/tech-stars/cote-d-ivoire-ivana-valera-numerise-le-scoring-et-loctroi-de-credits)** — wearetech.africa, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
-
-Ivana Valera founded Faba Finance in Abidjan in 2025. Its mobile application lets individuals and small businesses simulate a loan and send the application remotely to partner banks and financial institutions. It targets slow and document-heavy credit procedures in West Africa.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Orange Digital Centers</p>
 
 <div class="bulletin-item" markdown="1">
@@ -518,34 +402,6 @@ Côte d'Ivoire has opened applications for its official digital startup label, c
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Startup Act implementing decrees</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Loi sur les Startup : 4 ans après la promulgation, la RDC attend toujours un dispositif de labellisation opérationnel](https://doseco.cd/2026/11/07/loi-sur-les-startup-4-ans-apres-la-promulgation-la-rdc-attend-toujours-un-dispositif-de-labellisation-operationnel/)** — DosEco, 7 November 2026
-
-The Democratic Republic of the Congo's startup labelling committee, created by decree on 5 June 2026, met for the first time on 4 November 2026 in Kinshasa. It has no technical secretariat, budget or bureau. The entrepreneurship secretariat will seek a line in the 2027 finance bill. The Startup Act dates from 8 September 2022.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Akili Digital startup programme, Kinshasa pilot</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Recrutement d'une Structure d'Appui à l'Ecosystème (SAE) chargée de la pré-incubation, de l'incubation et de l'accélération des startups - Programme « Akili Digital » Pilote Kinshasa](https://www.congoquotidien.com/2026/11/11/actualite-rdc-recrutement-sae-akili-digital/)** — Congo Quotidien, 11 November 2026
-
-DR Congo's digital transformation project unit, UG PTN, is recruiting a body to incubate and accelerate start-ups under the Akili Digital pilot in Kinshasa. An addendum of 10 November 2026 gives 25 points to knowledge of the Kinshasa ecosystem, Congo Quotidien reported. The World Bank finances the project under credit 7602-ZR, with AFD co-financing.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">RDC Connect national digital-ecosystem platform</p>
 
 <div class="bulletin-item" markdown="1">
@@ -584,76 +440,6 @@ DR Congo's Technology and Innovation Support Centre has launched a five-year pla
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Creativa incubation programme (ITIDA)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[«كرياتيفا» تطلق الدورة الخامسة لاحتضان الشركات الناشئة بتمويل 10.8 مليون جنيه](https://www.masrtimes.com/775446)** — Masr Times, 9 November 2026
-
-Egypt's information technology development agency ITIDA launched the fifth round of its Creativa incubation programme with total funding of EGP 10.8 million. Each pre-seed startup can receive up to EGP 360,000 over one year, half in cash and half as training, mentoring and advice. The programme covers sectors including education technology, renewable energy, agritech and health.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Fintech Connect Program (Netherlands Enterprise Agency and Plug and Play Egypt)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Fintech Connect Program](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=NL-KVK-27378529-PKB26EG01)** — Netherlands Enterprise Agency (RVO), 13 November 2026
-
-The Netherlands Enterprise Agency has granted EUR 495,100 to Plug & Play Egypt for a programme running to 2028. It supports 20 Egyptian fintech start-ups, ten early-stage and ten growth-stage, with mentoring and investment preparation.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">develoPPP Ventures</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Call for applications Ventures – develoPPP](https://www.developpp.de/en/application/ventures/)** — develoPPP (BMZ programme), 15 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
-
-The develoPPP Ventures call runs from 15 November to 31 December 2026 in Egypt, Kenya, Nigeria, Rwanda, South Africa and Tanzania. Egyptian start-ups can apply for the first time, for 100,000 euros in catalytic funding. Applicants need initial revenues and a scalable model with development relevance.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">TradeTech sandbox and innovation hub</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PM: Technology, innovation prerequisites for developing foreign trade, boosting competitiveness](https://sis.gov.eg/en/media-center/news/pm-technology-innovation-prerequisites-for-developing-foreign-trade-boosting-competitiveness/)** — State Information Service, 18 November 2026
-
-Egypt launched a Trade Tech Regulatory Sandbox and Innovation Hub on 18 November 2026, coordinated by the Ministry of Investment and Foreign Trade. It tests trade solutions in a controlled setting, including AI, payments, digital identity and electronic documents. More than 15 ideas were received before launch.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AI Hackathon for government financial services</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Egypt’s Finance and ICT Ministries Launch AI Hackathon to Engage Startups in Government Innovation](https://mof.gov.eg/en/media/learn-more/news-57)** — Ministry of Finance, Egypt, 25 November 2026
-
-The two ministries opened a hackathon on 25 November 2026. Startups have three weeks to build AI tools for tax, property valuation, financial analysis and social media. Winners receive cash prizes and may win contracts to implement their solutions.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Aqar Exit</p>
 
 <div class="bulletin-item" markdown="1">
@@ -680,52 +466,7 @@ A profile published on 18 December 2026 covers Egyptian developer Abdallah Elsha
 
 </div>
 
-## Eswatini
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">University Innovation Pod (UNIPOD) at the University of Eswatini</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Eswatini UniPod to Advance Youth-Led Innovation](https://www.undp.org/eswatini/news/eswatini-unipod-advance-youth-led-innovation)** — United Nations Development Programme, 18 November 2026
-
-UNDP, the University of Eswatini and the communications regulator ESCCOM presented the University Innovation Pod on 18 November 2026. ESCCOM will contribute E2.5 million a year for three years. The Kwaluseni campus building was about two-thirds complete and is due before the end of 2026.
-
-</div>
-
-</div>
-
 ## Ethiopia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Bank regulatory sandbox directive (FS/01/2026)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Regulatory Sandbox — Directive No. FS/01/2026](https://www.nbe.gov.et/wp-content/uploads/2026/11/FS-01-2026-Regulatory-Sandbox-Directive.pdf)** — National Bank of Ethiopia, 1 November 2026
-
-The National Bank of Ethiopia issued a regulatory sandbox directive, in force from 17 November 2026. It sets who may apply, how applicants are admitted and how long testing lasts, up to 12 months with extension. It also sets consumer-protection and data-privacy safeguards and the rules for suspension and exit.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">KAMA open-innovation programme (Ethiopian Investment Holdings)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[EIH to invest $10 million in startups that solve problems at state enterprises](https://www.ethiopianbusinessreview.net/eih-to-invest-10-million-in-startups-that-solve-problems-at-state-enterprises/)** — Ethiopian Business Review, 26 November 2026
-
-Ethiopian Investment Holdings launched KAMA with ALX Africa on 26 November 2026. Startups can respond to challenge briefs from eight state-owned enterprises, with US$10 million of equity for those that succeed. Applications close on 7 January 2027.
-
-</div>
-
-</div>
-
 
 <div class="monthly-story" markdown="1">
 
@@ -789,20 +530,6 @@ Gabon opened a House of Knowledge and Innovation in Oyem on 21 December 2026, co
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">UniPod, USET Kanifing campus</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gambia to Open University Innovation Hub to Turn Research Into Products](https://www.ecofinagency.com/news-services/1611-60858-gambia-to-open-university-innovation-hub-to-turn-research-into-products)** — Ecofin Agency, 16 November 2026
-
-The Gambia's first National Research and Innovation Fund round gave GMD15 million to 17 of 159 applicant projects. Vice-President Jallow announced it on 29 October 2026. A UNDP-financed University Innovation Pod was due to open on 18 November 2026 at USET's Kanifing campus. It has AI, robotics and prototyping labs.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Innova3 Canary Islands-West Africa business project (Interreg MAC)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -819,20 +546,6 @@ The Innova3 project, led by Proexca, held its launch meeting on 17 December 2026
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Kosmos Innovation Center AgriTech Challenge</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ghana Awards $100,000 to Ten Agritech Startups to Expand Agricultural Businesses](https://www.businesstechafrica.co.za/article/ghana-awards-100-000-to-ten-agritech-startups-to-expand-agricultural-businesses)** — Business Tech Africa, 9 November 2026
-
-The Kosmos Innovation Center and the Mastercard Foundation awarded a combined US$100,000 in seed funding to ten Ghanaian agribusinesses in the 2026 AgriTech Challenge Pro. The winners were chosen from 15 finalists at a pitching event on 29 October 2026. They now enter the centre's incubation programme.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Ladder personal finance platform</p>
 
 <div class="bulletin-item" markdown="1">
@@ -846,20 +559,6 @@ Ghanaian entrepreneur Maame Abrema Quarm runs Ladder, a personal finance platfor
 </div>
 
 ## Kenya
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">develoPPP Ventures</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Call for applications Ventures – develoPPP](https://www.developpp.de/en/application/ventures/)** — develoPPP (BMZ programme), 15 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
-
-The develoPPP Ventures call runs from 15 November to 31 December 2026 in Egypt, Kenya, Nigeria, Rwanda, South Africa and Tanzania. Egyptian start-ups can apply for the first time, for 100,000 euros in catalytic funding. Applicants need initial revenues and a scalable model with development relevance.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -969,6 +668,20 @@ A Heifer International Kenya study finds that a financing gap holds back youth-l
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">miGuy services marketplace</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Skilled but struggling: Can digital platforms help Kenyans find more work?](https://www.standardmedia.co.ke/business/article/2001565067/skilled-but-struggling-can-digital-platforms-help-kenyans-find-more-work)** — The Standard, 29 December 2026
+
+Kenyan firm Asazia Technologies has launched miGuy, an app that connects customers with skilled workers and businesses. It lists more than 2,500 services and targets five markets, including Nairobi and Mombasa.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Wellahealth app-based health cover in Kenya</p>
 
 <div class="bulletin-item" markdown="1">
@@ -976,6 +689,22 @@ A Heifer International Kenya study finds that a financing gap holds back youth-l
 **[How Wellahealth turned ₦500 health insurance into a profitable business in 2026](https://techcabal.com/2026/12/30/wellahealth-2026-profitable/)** — TechCabal, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
 
 Wellahealth, a Nigerian health technology company, says it became profitable in 2026 by selling micro-insurance through fintech apps. It plans to launch in Kenya in the first quarter of 2027.
+
+</div>
+
+</div>
+
+## Madagascar
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Global Innovation Index position</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Innovation : Madagascar gagne sept places au classement mondial](https://midi-madagasikara.mg/innovation-madagascar-gagne-sept-places-au-classement-mondial/?utm_source=rss&utm_medium=rss&utm_campaign=innovation-madagascar-gagne-sept-places-au-classement-mondial)** — Midi Madagasikara, 30 December 2026
+
+Madagascar ranks 113th of 139 economies in the 2026 Global Innovation Index, up from 120th in 2025. It does better on innovation outputs, at 84th, than on inputs, at 130th.
 
 </div>
 
@@ -992,38 +721,6 @@ Wellahealth, a Nigerian health technology company, says it became profitable in 
 **[Govt probes billions spent on Mvera Smart City](https://malawi24.com/2026/12/02/govt-probes-billions-spent-on-mvera-smart-city/)** — Malawi24, 2 December 2026
 
 Malawi's government has commissioned a forensic audit of the Mvera Smart City project in Dowa, the ICT minister, Shadric Namalomba, said. He said no decision on its future will be taken until the audit is complete. The communications regulator, MACRA, puts preparatory spending at about K4.2 billion, and says 207.53 of a targeted 1,000 hectares have been acquired.
-
-</div>
-
-</div>
-
-## Mauritania
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">BCM Fintech Program</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[البنك المركزي الموريتاني يختتم هاكاثون التكنولوجيا المالية ويكرّم الفرق الفائزة](https://web.archive.org/web/20261120215413/https://www.ami.mr/archives/273515)** — Agence mauritanienne d’information (AMI), 20 November 2026
-
-The Central Bank of Mauritania closed its fintech hackathon in Nouakchott on 20 November 2026. About 100 entrants competed in an ideas track and a sandbox track. Six teams won, in digital credit, buy-now-pay-later and crowdfunding, with support from the PAFIID programme and GIZ.
-
-</div>
-
-</div>
-
-## Mauritius
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">La Turbine incubator</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[La Turbine Innovation Challenge 2026: Seven Start-ups Present Their Solutions](https://platformafrica.com/2026/11/04/la-turbine-innovation-challenge-2026-seven-start-ups-present-their-solutions/)** — Platform Africa, 4 November 2026
-
-La Turbine, the incubator of ER Group in Mauritius, ran its 2026 Innovation Challenge on artificial intelligence and sustainable innovation from 17 September. Seven startups were to pitch to a jury at a final event on 12 November 2026. The two-month programme gave them mentoring and support.
 
 </div>
 
@@ -1104,78 +801,6 @@ Algeria and Niger have opened talks on linking their start-up ecosystems. Their 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Anambra Solution Innovation District</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria advised to adopt UAE’s approach to AI accountability - Businessday NG](https://businessday.ng/news/article/nigeria-advised-to-adopt-uaes-approach-to-ai-accountability/)** — BusinessDay, 18 November 2026
-
-BusinessDay reported on 18 November 2026 commentary urging Nigeria to learn from the UAE's approach to AI. Analyst Toye Apampa proposed an accountable AI and data officer in every government ministry, department and agency. The Anambra State ICT Agency said its innovation district in Awka was about 80% complete.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">iDICE Startup Bridge</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[FG backs eight startups through iDICE Growth Lab to access N1bn in equity funding](https://businessday.ng/news/article/fg-backs-eight-startups-through-idice-growth-lab-to-access-n1bn-in-equity-funding/)** — BusinessDay (Nigeria), 19 November 2026
-
-Nigeria's iDICE Startup Bridge began its Growth Lab with eight startups, BusinessDay reported on 19 November 2026. Each is to receive $100,000 in equity, about N134 million. The Bank of Industry implements the programme, co-financed by the African Development Bank, Agence Française de Développement and the Islamic Development Bank.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[iDICE Awards ₦66.5m Grants to Five Young Nigerian Innovators](https://techeconomy.ng/idice-awards-66-5m-grants-to-five-innovators)** — Techeconomy, 23 December 2026
-
-Nigeria's iDICE programme awarded ₦66.5 million in equity-free grants to five innovators at a demo day in Abuja. It also opened applications for the third cohort of its Founders Lab.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">C.R.E.A.M. creator platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Afreximbank’s CANEX Creations Inc. completes a strategic equity investment in Afrobeats star D’Banj’s C.R.E.A.M. Platform](https://www.afreximbank.com/press-news/afreximbank-s-canex-18568)** — Afreximbank, 20 November 2026
-
-Afreximbank said on 20 November 2026 that its subsidiary CANEX Creations had completed an equity investment in C.R.E.A.M., a Nigerian platform for creators to distribute and monetise content. The platform was founded by the musician D'Banj.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Afreximbank’s CANEX Closes Its Equity Stake in D’banj’s CREAM, 17 Months After the Term Sheet](https://techcocoon.org/blog/afreximbanks-canex-closes-its-equity-stake-in-dbanjs-cream-17-months-after-the-term-sheet/)** — TechCocoon, 13 December 2026
-
-CANEX Creations, an Afreximbank investment company, completed an equity investment in the Nigerian creator platform C.R.E.A.M., 17 months after signing a term sheet. The size and price were not disclosed.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Ambassador Babagana Kingibe Innovation Hub, Maiduguri</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria Opens Innovation Hub to Boost Digital Skills and Employment in Borno](https://techafricanews.com/2026/11/25/nigeria-innovation-hub-digital-skills-employment-borno/)** — Tech Africa News, 25 November 2026
-
-Nigeria commissioned the Ambassador Babagana Kingibe Innovation Hub in Maiduguri, Borno State, with IHS Towers, as reported on 25 November 2026. It is a base for the state's 3MTT fellows. Under NUCAP, 89 rural towers in Borno are prioritised for about 230,000 unconnected people. Deployment is due from December 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">GETAccelerated deeptech accelerator (Grooming Endowment Trust)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1211,6 +836,20 @@ UNDP and Nigeria's Tertiary Education Trust Fund held a workshop in Abuja from 1
 **[WarAID introduces digital tool to prevent rape, protect children](https://www.vanguardngr.com/2026/12/waraid-introduces-digital-tool-to-prevent-rape-protect-children/)** — Vanguard, 12 December 2026
 
 The WarAID Foundation introduced a digital platform against rape and child abuse. The launch was in Badagry, Lagos State, on 10 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">C.R.E.A.M. creator platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Afreximbank’s CANEX Closes Its Equity Stake in D’banj’s CREAM, 17 Months After the Term Sheet](https://techcocoon.org/blog/afreximbanks-canex-closes-its-equity-stake-in-dbanjs-cream-17-months-after-the-term-sheet/)** — TechCocoon, 13 December 2026
+
+CANEX Creations, an Afreximbank investment company, completed an equity investment in the Nigerian creator platform C.R.E.A.M., 17 months after signing a term sheet. The size and price were not disclosed.
 
 </div>
 
@@ -1258,6 +897,20 @@ Nigerian clean energy platform Synafare has announced a move into electric mobil
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">iDICE Startup Bridge</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[iDICE Awards ₦66.5m Grants to Five Young Nigerian Innovators](https://techeconomy.ng/idice-awards-66-5m-grants-to-five-innovators)** — Techeconomy, 23 December 2026
+
+Nigeria's iDICE programme awarded ₦66.5 million in equity-free grants to five innovators at a demo day in Abuja. It also opened applications for the third cohort of its Founders Lab.
+
+</div>
+
+</div>
+
 
 <div class="monthly-story" markdown="1">
 
@@ -1290,48 +943,6 @@ Kigali bus operator Ecofleet Solutions opened live bus tracking to all passenger
 </div>
 
 ## Senegal
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AIMS Jëmmal Incubator</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AIMS Jëmmal Incubator : la première cohorte franchit la ligne d'arrivée](https://aims-senegal.org/aims-jemmal-incubator-la-premiere-cohorte-franchit-la-ligne-darrivee/)** — AIMS Sénégal, 1 November 2026
-
-The AIMS Jëmmal Incubator at the AIMS campus in Dakar closed its first cohort on 30 October 2026. Thirteen startups from seven sectors, including agritech, health, education and finance, took their projects from idea to prototype between March and September. The cohort ended with a demo day for the public and partners.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital technology park at Diamniadio</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Diamniadio : la BAD fâchée par le projet de Parc des technologies numériques](https://www.seneweb.com/fr/news/Economie/diamniadio-la-bad-fachee-par-le-projet-de-parc-des-technologies-numeriques_n_999004173.html)** — Seneweb, 20 November 2026
-
-The African Development Bank rated Senegal's Diamniadio Digital Technology Park unsatisfactory in a report dated 10 November 2026, according to Libération via Seneweb. It puts works at 86.4% complete across the four main contracts. The training centre is about 55% complete, and delivery of the data centre's IT equipment is unconfirmed.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Goin' Digital incubation programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Goin’ Digital Demo Day: 21 Senegalese start-ups in Dakar](https://www.socialnetlink.org/2026/11/20/goin-digital-demo-day-21-senegalese-startups/)** — Socialnetlink, 20 November 2026
-
-Senegal's digital economy ministry announced a demo day in Dakar on 24 November 2026. It closes an incubation programme for 21 start-ups run from May to October. The ministry reports that 47.6% are women-led and EUR 100,000 in seed funding has been disbursed.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1401,34 +1012,6 @@ The Innova3 project, led by Proexca, held its launch meeting on 17 December 2026
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">FinTech Innovation Lab at UniPod</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sierra Leone Advances FinTech Innovation as UniPod Becomes Startup Acceleration Hub](https://spearnewssl.com/sierra-leone-advances-fintech-innovation-as-unipod-becomes-startup-acceleration-hub/)** — The Spear News SL, 10 November 2026
-
-A FinTech Innovation Lab has been set up at Sierra Leone's University Innovation Pod (UniPod) by UNCDF, the EU and the Bank of Sierra Leone, The Spear News SL reported on 10 November 2026. It gives early-stage fintech startups acceleration support and access to the central bank's regulatory sandbox. The date it was set up is not stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Felei TechCity, Tikonko special economic zone</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[SALPOST and Felei TechCity Present Investment Proposals at WAIIS 2026 Pre-Summit](https://mocti.gov.sl/salpost-and-felei-techcity-present-investment-proposals-at-waiis-2026-pre-summit/)** — Sierra Leone Ministry of Communication, Technology and Innovation, 26 November 2026
-
-Sierra Leone's communications ministry presented two investment proposals at WAIIS on 15 November 2026. Felei TechCity Phase I seeks US$30 million for a 130-acre site in Bo. SALPOST seeks US$6.8 million for a 25-site network.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Young Africa Innovates 2.0, Sierra Leone component (UNDP, Mastercard Foundation)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1442,20 +1025,6 @@ A UNDP appraisal committee recommended on 14 December 2026 that Sierra Leone's p
 </div>
 
 ## South Africa
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Le Shift Lab incubator (French embassy and Wits Tshimologong)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Le Shift Lab welcomes 14 start-ups to its incubation cohort](https://frenchinstitute.org.za/science-and-innovation/innovation/le-shift-lab-welcomes-14-start-ups-to-its-incubation-cohort/)** — French Institute of South Africa, 3 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a>
-
-Le Shift Lab, an incubator set up by the French embassy with Wits University's Tshimologong precinct, selected 14 entrepreneurs from South Africa and Malawi for its first cohort. The startups work in green technology and digital innovation, including renewable energy, farming, water and electric transport. Participants receive mentoring, workshops and links to South African and French networks.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1517,20 +1086,6 @@ TechTrends Africa examined the shortage of follow-on funding for African startup
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">develoPPP Ventures</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Call for applications Ventures – develoPPP](https://www.developpp.de/en/application/ventures/)** — develoPPP (BMZ programme), 15 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
-
-The develoPPP Ventures call runs from 15 November to 31 December 2026 in Egypt, Kenya, Nigeria, Rwanda, South Africa and Tanzania. Egyptian start-ups can apply for the first time, for 100,000 euros in catalytic funding. Applicants need initial revenues and a scalable model with development relevance.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">COSTECH and Incheon Innovation Cluster prototype-to-market programme</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1574,20 +1129,6 @@ Togo's digital minister, Cina Lawson, said the founding start-ups of TogoTech ha
 </div>
 
 ## Tunisia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">IPTIC employment and ICT start-up project (KOICA and ILO)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[75 startups et 11 plans régionaux pour booster l’emploi en Tunisie](https://www.leconomistemaghrebin.com/2026/11/29/75-startups-et-11-plans-regionaux-pour-booster-lemploi-en-tunisie/)** — L’Économiste Maghrébin, 29 November 2026
-
-The KOICA and ILO IPTIC project in Tunisia aims to create and finance 75 ICT-based startups, according to a KOICA statement reported on 29 November 2026. Eleven regional employment plans have been launched, with a target of covering all 24 governorates by the end of 2027. A digital tool is planned to track progress. No funding amount is given.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 

@@ -1,13 +1,13 @@
 ---
-title: Strategies, plans and policies — News, November – December 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Strategies, plans and policies — News, December 2026 – January 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 subject: gov.policy
-places: DZA; AGO; BEN; BWA; BFA; CMR; COM; COG; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MDG; MWI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; STP; SEN; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 34a1ca3fbcf3
+places: DZA; AGO; BEN; BFA; COM; COG; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBR; LBY; MRT; MUS; MAR; MOZ; NAM; NGA; STP; SYC; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 9af62be0ed29
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#algeria">Algeria</a>
@@ -16,17 +16,11 @@ record: 34a1ca3fbcf3
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#botswana">Botswana</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#cameroon">Cameroon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#comoros">Comoros</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#congo">Congo</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dr-congo">DR Congo</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -50,10 +44,6 @@ record: 34a1ca3fbcf3
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#libya">Libya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#madagascar">Madagascar</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#malawi">Malawi</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritania">Mauritania</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritius">Mauritius</a>
@@ -64,13 +54,9 @@ record: 34a1ca3fbcf3
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#namibia">Namibia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#niger">Niger</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sao-tome-and-principe">Sao Tome and Principe</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#senegal">Senegal</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#seychelles">Seychelles</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -161,70 +147,6 @@ Space in Africa traces Angola's space programme since the loss of its first sate
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Programme d'action du gouvernement 2026-2033</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Compte rendu du Conseil des Ministres du 04 nov. 2026](https://sgg.gouv.bj/cm/2026-11-04/)** — Secrétariat général du Gouvernement, République du Bénin, 4 November 2026
-
-Benin's Council of Ministers authorised a pilot of two "Innobox" innovation houses, in Parakou and Porto-Novo, on 4 November 2026, according to the government secretariat's record. The houses are modular centres for fabrication and experimentation, intended in time for every commune. Each is to collect national-language corpora for artificial intelligence, as a local relay of the national AI strategy.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Pag 2026-2033: Le gouvernement Wadagni définit sa feuille de route](https://lanation.bj/actualites/pag-2026-2033-le-gouvernement-wadagni-definit-sa-feuille-de-route)** — La Nation, 6 November 2026
-
-Benin's Council of Ministers approved the government action programme (PAG) for 2026-2033 on 4 November 2026, La Nation reported. The programme names technology one of two cross-cutting levers. It is to modernise public services, raise productivity and widen market access. The programme targets 7.7% average real growth with 55% private financing. Its projects, overall cost and monitoring indicators were not presented.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National action plan for education and skills data</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Benin Develops National Action Plan to Strengthen Education Data Production and Use](https://www.adeanet.org/en/news/benin-develops-national-action-plan-strengthen-education-data-production-use)** — ADEA, 6 November 2026
-
-ADEA and the Mastercard Foundation held an action-planning workshop in Cotonou on 3 and 4 November 2026 for the three Beninese ministries responsible for education. Participants set three priorities: data governance and policy, staff capacity, and digital platforms. Proposals include a National Education and Skills Data Commission, digitised school census tools and dashboards on the EducMaster platform.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National trade facilitation strategy (SNFE)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Transit, transport et digitalisation : le Bénin engage quatre chantiers pour moderniser ses échanges commerciaux - LE MATINAL](https://lematinal.bj/transit-transport-et-digitalisation-le-benin-engage-quatre-chantiers-pour-moderniser-ses-echanges-commerciaux/)** — Le Matinal, 12 November 2026
-
-Benin's National Trade Facilitation Committee opened its first ordinary session of 2026 in Cotonou on 11 November 2026. The session focused on transit, transport and their digitalisation. It set four priorities, including follow-up of World Trade Organization Trade Facilitation Agreement commitments and a single customs transit guarantee. They also include a link between the foreign-trade single window and the customs system.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National digital health strategy (2026)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Soigner plus vite, sauver davantage : le pari numérique dans la santé au Bénin](https://www.agenceecofin.com/actualites-numerique/1711-143501-soigner-plus-vite-sauver-davantage-le-pari-numerique-dans-la-sante-au-benin)** — Agence Ecofin, 17 November 2026
-
-Benin's health minister Benjamin Hounkpatin set out a digital health roadmap at the Cyber Africa Forum on 17 November 2026. It includes a hospital information system with an electronic patient record keyed to a QR code. Platforms for emergency referral, blood products, dialysis and maternal and neonatal deaths are to be consolidated over 18 to 36 months. He said health data must be hosted in Benin.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Regulatory council of the telecoms and postal regulator (ARCEP Bénin)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -281,22 +203,6 @@ Benin launched its Digital and Artificial Intelligence Pact 2026–2033 in Coton
 
 </div>
 
-## Botswana
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Data Strategy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Botswana moves to establish National Data Exchange Hub](https://dailynews.gov.bw/news-detail/94332)** — Botswana Press Agency (BOPA) / Daily News, 26 November 2026
-
-Botswana opened validation of its draft National Data Policy and National Data Strategy 2027-2032 in Gaborone on 25 November 2026. An assistant minister said a National Data Exchange Hub would let institutions find, verify and share data. He asked institutions to appoint chief data officers.
-
-</div>
-
-</div>
-
 ## Burkina Faso
 
 <div class="monthly-story" markdown="1">
@@ -327,75 +233,21 @@ Burkina Faso's digital transition ministry reported 83% physical execution of it
 
 </div>
 
-## Cameroon
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Agenda for Accelerating the Digital Transformation of the Financial Sector</p>
+<p class="monthly-story__name">Decree on the organisation of the digital transition ministry</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Finance numérique: Un moteur pour l’inclusion financière](https://www.cameroon-tribune.cm/article.html/82982/fr.html/finance-numerique-un-moteur-pour-linclusion-financiere)** — Cameroon Tribune, 27 November 2026
+**[Burkina Faso : Compte rendu du Conseil des ministres du jeudi 31 décembre 2026](https://lefaso.net/Burkina-Faso-Compte-rendu-du-Conseil-des-ministres-du-jeudi-31-decembre-2026)** — leFaso.net, 31 December 2026
 
-Cameroon's Finance Minister opened the first digital finance fair, Safinum 2026, in Yaounde on 26 November 2026. The three-day event is run by the national economic and financial committee. Its theme is promoting fintech to speed financial inclusion. Cameroon had about 31 million mobile money accounts at the end of 2024.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Funding Shortfalls Delay Cameroon’s CFA21.2 Billion Digital Finance Transformation Program](https://www.businessincameroon.com/finance/2711-17286-funding-shortfalls-delay-cameroon-s-cfa21-2-billion-digital-finance-transformation-program)** — Business in Cameroon, 27 November 2026
-
-Cameroon's Finance Minister Louis Paul Motaze said on 26 November 2026 that the CFA21.245 billion programme to digitalise the financial sector is behind schedule. Most of its 36 activities had not begun by the end of 2025. He attributed this partly to insufficient funding and to governance bodies not being set up. He spoke at the opening of the SAFINUM digital finance exhibition in Yaounde.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Telecoms regulator's Strategic Performance Plan 2026-2030</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[STRATEGIC PERFORMANCE PLAN 2026–2030: A NEW ERA FOR DIGITAL REGULATION IN CAMEROON](https://art.cm/en/article/strategic-performance-plan-2026%E2%80%932030-new-era-digital-regulation-cameroon)** — Telecommunications Regulatory Board (TRB), Cameroon, 27 November 2026
-
-Cameroon's telecoms regulator adopted its 2026-2030 Strategic Performance Plan at its 71st extraordinary board session on 27 November 2026. The plan succeeds the 2022-2025 plan and follows a decree of 29 December 2025 on strategic planning in public institutions. It stresses reliable data production, data sharing with government and digitalised operations.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[TRB Refines Its Strategic Vision for the 2026–2030 Period](https://art.cm/en/article/trb-refines-its-strategic-vision-2026%E2%80%932030-period)** — Telecommunications Regulatory Board (TRB), Cameroon, 27 November 2026
-
-Cameroon's Telecommunications Regulatory Board held a working session on 26 November 2026 in Mbankomo to review its 2026-2030 Strategic Performance Plan. The plan succeeds the 2022-2025 Strategic Development Plan. It follows the alignment framework of the Ministry of Economy, Planning and Regional Development.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Télécoms : l'ART adopte un plan de 420,6 milliards de FCFA pour renforcer la régulation du secteur d'ici 2030](https://www.investiraucameroun.com/telecom/3011-24206-telecoms-l-art-adopte-un-plan-de-420-6-milliards-de-fcfa-pour-renforcer-la-regulation-du-secteur-d-ici-2030)** — Investir au Cameroun, 30 November 2026
-
-Cameroon's telecoms regulator ART adopted a 2026-2030 strategic performance plan on 27 November 2026. The plan is budgeted at CFAF 420.6 billion. It targets 85% national broadband coverage by 2030 and quality monitoring in 25 cities. It succeeds the 2022-2025 plan. The regulator's published information gives no breakdown of spending or funding sources.
+Burkina Faso's Council of Ministers sent the legislature a bill regulating content on platforms and social media and adopted a decree on air passenger data. It also heard a draft 2026-2030 AI roadmap costed at CFA 30 billion.
 
 </div>
 
 </div>
 
 ## Comoros
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital Readiness Assessment with UNDP</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Transformation numérique I L’Anaden et le Pnud lancent l’évaluation de l’état de préparation des Comores](https://alwatwan.net/societe/transformation-num%C3%A9rique-i-l%E2%80%99anaden-et-le-pnud-lancent-l%E2%80%99%C3%A9valuation-de-l%E2%80%99%C3%A9tat-de-pr%C3%A9paration-des-comores.html)** — Al-Watwan, 23 November 2026
-
-Comoros' national digital development agency, Anaden, and UNDP launched a Digital Readiness Assessment in Moroni on 19 November 2026. The assessment covers five pillars: population, connectivity, government, regulatory framework and the economy. Its stated purpose is to identify gaps and priorities so that the government, development partners and the private sector can direct digital investment.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -441,51 +293,21 @@ A workshop in Brazzaville from 9 to 12 December 2026 pre-validated recommendatio
 
 </div>
 
-## Cote d'Ivoire
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National access-to-information strategy</p>
+<p class="monthly-story__name">National development plan 2027-2031 (PND)</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Côte d’Ivoire-AIP/ Six nouveaux commissaires prennent fonction à la CAIDP](https://www.aip.ci/cote-divoire-aip-six-nouveaux-commissaires-prennent-fonction-a-la-caidp/)** — Agence Ivoirienne de Presse, 9 November 2026
+**[Message de vœux à la nation de son excellence M. Denis Sassou N’Guesso, à l’occasion du Nouvel An 2027](https://www.adiac-congo.com/content/message-de-voeux-la-nation-de-son-excellence-m-denis-sassou-nguesso-loccasion-du-nouvel-2027)** — Les Depeches de Brazzaville, 31 December 2026
 
-Cote d'Ivoire's access to information commission, the CAIDP, installed six new commissioners on 9 November 2026. Their predecessors' six-year terms had ended. Its president, Anne-Marie Konan-Payne, said the next council meeting would consider terms of reference for a strategic retreat.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National AI strategy 2026-2030</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Côte d’Ivoire-AIP/ Les sénateurs formés aux enjeux et aux applications de l’intelligence artificielle à Yamoussoukro - AIP - Agence Ivoirienne de Presse](https://www.aip.ci/cote-divoire-aip-les-senateurs-formes-aux-enjeux-et-aux-applications-de-lintelligence-artificielle-a-yamoussoukro/)** — Agence Ivoirienne de Presse (AIP), 24 November 2026
-
-The digital-transition ministry ran an AI session for Côte d'Ivoire's senators in Yamoussoukro on 24 November 2026. The course covers AI assistants in parliamentary work, bias and error risks, and human control of decisions. The report says Futur Africa is helping the ministry draft a national AI strategy for 2026-2030.
+In his New Year address, President Denis Sassou Nguesso listed digitalisation of the public administration among public-service reforms. The speech came as the 2027-2031 National Development Plan opens.
 
 </div>
 
 </div>
 
 ## DR Congo
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital governance framework</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Du 03 au 05 novembre 2026 : l’ARPTC travaille d’arrache-pied pour doter le Code du Numérique des mesures d’application](https://lequotidienrdc.com/du-03-au-05-novembre-2026-larptc-travaille-darrache-pied-pour-doter-le-code-du-numerique-des-mesures-dapplication/)** — Le Quotidien RDC, 4 November 2026
-
-DR Congo's digital economy minister opened a review of seven draft cybersecurity orders under the Code du numérique on 3 November 2026. The regulator ARPTC said a diagnostic report and a 2026-2030 digital governance framework are validated. Sixty-three minimum requirements await validation; a government SOC and national CSIRT are still being designed.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -519,75 +341,6 @@ DR Congo's digital economy minister said a roadmap to 2030 for the sector's poli
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National data-centre strategy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[وزراء الاتصالات والاستثمار والمالية والري يعرضون خططًا حكومية للتحول الرقمي والذكاء الاصطناعي](https://www.youm7.com/story/2026/11/7/وزراء-الاتصالات-والاستثمار-والمالية-والري-يعرضون-خططًا-حكومية-للتحول-الرقمي/7609762)** — Youm7, 7 November 2026
-
-Youm7 reported on 7 November 2026 from the opening session of Cairo ICT 2026. The ICT minister, Raafat Hindy, said the ministry is working with the electricity ministry to supply up to 1 GW of power at designated data-centre sites. Several ministers set out their digital transformation and artificial intelligence plans at the session.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[وزير الاتصالات: نمو القطاع 24.5% و12 مليار دولار مستهدف الصادرات الرقمية.. رأفت هندى: نستهدف رفع مساهمة القطاع لـ 8% من الناتج المحلى بحلول 2030.. وإنتاج 12 مليون هاتف محمول خلال 2026.. 400 خدمة حكومية مستهدفة](https://www.youm7.com/story/2026/11/7/وزير-الاتصالات-نمو-القطاع-24-5-و12-مليار-دولار-مستهدف/7608559)** — Youm7, 7 November 2026
-
-Youm7 published an interview on 7 November 2026 with Egypt's ICT minister, Raafat Hindy. The minister said the sector grew 24.5 per cent and aims for 8 per cent of GDP by 2030. The minister also described a plan for seven hyperscale data centres and a target of 400 national e-services.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Egypt allocates $440,000 consultancy budget to draft national data centre strategy](https://itmagazineme.com/egypt-allocates-440000-consultancy-budget-to-draft-national-data-centre-strategy/)** — IT Magazine ME, 21 November 2026
-
-Egypt's ICT ministry has set aside USD 440,000 for a consultant to draft a national data-centre strategy in three months. IT Magazine ME reported it on 21 November 2026, citing Masrawy. Drafting starts in December 2026, with launch planned for early 2027. In September the minister had aimed for late 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[وزير الاتصالات: زيادة الصادرات الرقمية إلى 12 مليار دولار بحلول 2030](https://www.youm7.com/story/2026/12/24/وزير-الاتصالات-زيادة-الصادرات-الرقمية-إلى-12-مليار-دولار-بحلول/7667452)** — Youm7, 24 December 2026
-
-Egypt's communications minister set out targets to raise digital exports from USD 7.4 billion to USD 12 billion by 2030. A national data-centre strategy in preparation aims for five to seven large centres. The ministry is also working to make up to 1 gigawatt of power available for them.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital Egypt service-coverage targets</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[منتدى مصر 2026 يستهدف رفع الخدمات الحكومية على منصة مصر الرقمية إلى 300 خدمة](https://www.youm7.com/story/2026/11/20/%D9%85%D9%86%D8%AA%D8%AF%D9%89-%D9%85%D8%B5%D8%B1-2026-%D9%8A%D8%B3%D8%AA%D9%87%D8%AF%D9%81-%D8%B1%D9%81%D8%B9-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D9%8A%D8%A9-%D8%B9%D9%84%D9%89-%D9%85%D9%86%D8%B5%D8%A9-%D9%85%D8%B5%D8%B1-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9/7625919)** — Youm7, 20 November 2026
-
-Youm7 reported on 20 November 2026 a plan to raise Digital Egypt from 250 to 300 government services before 30 June 2027. It is costed at about EGP 4.2 billion. The communications ministry and other bodies are to choose services to digitise and link their databases.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[وزير الاتصالات: تنفيذ 5.5 مليون خط ألياف ضوئية](https://www.youm7.com/story/2026/12/22/وزير-الاتصالات-تنفيذ-5-5-مليون-خط-ألياف-ضوئية/7664954)** — Youm7, 22 December 2026
-
-Egypt's ICT minister reported about 5.5 million fibre lines and 38,000 mobile towers. He set a target of 300 digital government services by June 2027 and 400 by 2030.
-
-</div>
-
-
-<div class="bulletin-item" markdown="1">
-
-**[وزير الاتصالات: نستهدف زيادة عدد خدمات «مصر الرقمية» إلى 500 خدمة](https://www.almasryalyoum.com/news/details/4447499)** — Al-Masry Al-Youm, 24 December 2026
-
-Egypt's ICT minister said the government aims to raise Digital Egypt services from 256 to 500. He also set a 2030 goal of US$12 billion in digital exports, up from US$7.4 billion.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">National Strategy for Science, Technology and Innovation 2030</p>
 
 <div class="bulletin-item" markdown="1">
@@ -614,6 +367,43 @@ Egypt's telecoms regulator and the International Telecommunication Union launche
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Egypt service-coverage targets</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الاتصالات: تنفيذ 5.5 مليون خط ألياف ضوئية](https://www.youm7.com/story/2026/12/22/وزير-الاتصالات-تنفيذ-5-5-مليون-خط-ألياف-ضوئية/7664954)** — Youm7, 22 December 2026
+
+Egypt's ICT minister reported about 5.5 million fibre lines and 38,000 mobile towers. He set a target of 300 digital government services by June 2027 and 400 by 2030.
+
+</div>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الاتصالات: نستهدف زيادة عدد خدمات «مصر الرقمية» إلى 500 خدمة](https://www.almasryalyoum.com/news/details/4447499)** — Al-Masry Al-Youm, 24 December 2026
+
+Egypt's ICT minister said the government aims to raise Digital Egypt services from 256 to 500. He also set a 2030 goal of US$12 billion in digital exports, up from US$7.4 billion.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National data-centre strategy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزير الاتصالات: زيادة الصادرات الرقمية إلى 12 مليار دولار بحلول 2030](https://www.youm7.com/story/2026/12/24/وزير-الاتصالات-زيادة-الصادرات-الرقمية-إلى-12-مليار-دولار-بحلول/7667452)** — Youm7, 24 December 2026
+
+Egypt's communications minister set out targets to raise digital exports from USD 7.4 billion to USD 12 billion by 2030. A national data-centre strategy in preparation aims for five to seven large centres. The ministry is also working to make up to 1 gigawatt of power available for them.
+
+</div>
+
+</div>
+
 
 <div class="monthly-story" markdown="1">
 
@@ -630,20 +420,6 @@ Egypt's second National Human Rights Strategy, for 2027 to 2031, pledges to cont
 </div>
 
 ## Eswatini
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Health Strategic Information Strategy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[NEW HEALTH PLATFORM TO HELP GOVT ANTICIPATE MEDICINE STOCKOUTS - Eswatini Positive News](https://eswatinipositivenews.online/new-health-platform-to-help-govt-anticipate-medicine-stockouts/)** — Eswatini Positive News, 16 November 2026
-
-Eswatini's Ministry of Health launched a Health Strategic Information Strategy and a National Health Intelligence Platform on 16 November 2026. The platform brings together clinical, epidemiological, supply-chain and community data. The strategy sets rules for governance, data quality and interoperability.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -693,15 +469,35 @@ Ethiopia's innovation ministry told parliament on 9 December 2026 that its third
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National artificial-intelligence strategy</p>
+<p class="monthly-story__name">Presidential mission letter setting digital priorities for 2027</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Gabon/Intelligence artificielle : la Stratégie nationale 2026-2030 entre en phase de consolidation](https://agpgabon.ga/gabon-intelligence-artificielle-la-strategie-nationale-2026-2030-entre-en-phase-de-consolidation/)** — Agence Gabonaise de Presse, 28 November 2026
+**[CAP SUR 2027 : CINQ PRIORITÉS POUR ACCÉLÉRER LA TRANSFORMATION NUMÉRIQUE DU GABON](https://economie-numerique.gouv.ga/cap-sur-2027-cinq-priorites-pour-accelerer-la-transformation-numerique-du-gabon/)** — Ministère de l'Économie numérique, de la Digitalisation, de l'Innovation et des Nouvelles Technologies (Gabon), 4 December 2026
 
-Gabon's digital economy ministry and UNDP held a working session on 27 November 2026 on the National AI Strategy for 2026-2030. They set the timetable for its adoption. Review by experts and administrations, re-reading workshops and consultation of the private sector come next. The strategy has five pillars, from data, compute and security to trust, ethics and regulation.
+Gabon's digital economy ministry reported that its technical committee met on 2 December 2026. The committee reviewed five priorities for 2027, set by the president in a mission letter. They cover digital public administration and 4G, 5G and fibre coverage. They also cover national data centres and cybersecurity, startups, and a national digital-skills hub.
 
 </div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Digitalisation and Innovation Strategy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Communiqué final du Conseil des ministres du 15 décembre 2026](https://agpgabon.ga/wp-content/uploads/2026/12/Communique-final-du-15-decembre-2026-JAL-.pdf)** — Présidence de la République gabonaise, 15 December 2026
+
+Gabon's Council of Ministers of 15 December 2026 adopted a decree on the Trésorpay revenue-and-payments platform with the GADIWA citizen wallet. It examined a bill approving a national digitalisation strategy. It also authorised direct negotiation of a public-private partnership for an interoperability platform and single services portal.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National artificial-intelligence strategy</p>
 
 <div class="bulletin-item" markdown="1">
 
@@ -729,49 +525,7 @@ Microsoft data put AI use at 15.7% of Gabon's working-age population in the seco
 
 </div>
 
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Presidential mission letter setting digital priorities for 2027</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[CAP SUR 2027 : CINQ PRIORITÉS POUR ACCÉLÉRER LA TRANSFORMATION NUMÉRIQUE DU GABON](https://economie-numerique.gouv.ga/cap-sur-2027-cinq-priorites-pour-accelerer-la-transformation-numerique-du-gabon/)** — Ministère de l'Économie numérique, de la Digitalisation, de l'Innovation et des Nouvelles Technologies (Gabon), 4 December 2026
-
-Gabon's digital economy ministry reported that its technical committee met on 2 December 2026. The committee reviewed five priorities for 2027, set by the president in a mission letter. They cover digital public administration and 4G, 5G and fibre coverage. They also cover national data centres and cybersecurity, startups, and a national digital-skills hub.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Digitalisation and Innovation Strategy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Communiqué final du Conseil des ministres du 15 décembre 2026](https://agpgabon.ga/wp-content/uploads/2026/12/Communique-final-du-15-decembre-2026-JAL-.pdf)** — Présidence de la République gabonaise, 15 December 2026
-
-Gabon's Council of Ministers of 15 December 2026 adopted a decree on the Trésorpay revenue-and-payments platform with the GADIWA citizen wallet. It examined a bill approving a national digitalisation strategy. It also authorised direct negotiation of a public-private partnership for an interoperability platform and single services portal.
-
-</div>
-
-</div>
-
 ## Ghana
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Emergency Telecommunications Plan</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ghana calls for stronger digital infrastructure resilience at ITU PP-26](https://www.citinewsroom.com/2026/11/ghana-calls-for-stronger-digital-infrastructure-resilience-at-itu-pp-26/)** — Citi Newsroom, 11 November 2026
-
-Ghana's proposed Dig Once Policy is before Cabinet, minister Samuel Nartey George told an ITU session in Doha. Citi Newsroom reported the remarks on 11 November 2026. A National Emergency Telecommunications Plan is being developed. Ghana proposed an ITU Programme of Action on Resilience with timelines and measurable indicators.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -792,14 +546,6 @@ The World Bank says Ghana's National EdTech Strategy has still to be costed and 
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">National Data Governance Strategy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Guinée : Fin des travaux de validation de la stratégie nationale de gouvernance des données](https://agpguinee.com/guinee-fin-des-travaux-de-validation-de-la-strategie-nationale-de-gouvernance-des-donnees/)** — Agence Guinéenne de Presse (AGP), 30 November 2026
-
-Guinea's communication, digital economy and innovation ministry validated its national data governance strategy at a workshop in Conakry on 30 November 2026. The strategy has seven pillars and an indicative cost of US$72 million. A consultant said work began in May 2026. Reports of the workshop also urged early operationalisation of the personal-data protection authority.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -895,20 +641,6 @@ Kenya's High Court refused to abolish manual voting in December 2026. It ordered
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National Emergency Telecommunications Plan</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Lesotho Calls for Affordable International Connectivity for Landlocked Countries to Ensure They Are Not Left Behind in the Digital Transformation Agenda](https://www.gov.ls/development/lesotho-calls-for-affordable-international-connectivity-for-landlocked-countries-to-ensure-they-are-not-left-behind-in-the-digital-transformation-agenda/)** — Government of Lesotho, 12 November 2026
-
-Lesotho's ICT minister, Nthati Moorosi, asked the ITU to prioritise affordable connectivity for landlocked states, the government reported on 12 November 2026. The minister spoke at the ITU conference in Doha. Lesotho has approved a digital transformation strategy, an AI policy and a data policy. With ITU support, it is building an emergency telecoms plan and a farmers' registry.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">African Development Bank Country Strategy 2025-2030</p>
 
 <div class="bulletin-item" markdown="1">
@@ -922,20 +654,6 @@ A December 2026 report in Lesotho described an African Development Bank strategy
 </div>
 
 ## Liberia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Information commission five-year strategic plan</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[IIC Moves To Strengthen Public Access To Information](https://gnnliberia.com/iic-moves-to-strengthen-public-access-to-information/)** — GNN Liberia, 18 November 2026
-
-Liberia's Independent Information Commission announced plans for a freedom of information compliance scorecard, GNN Liberia reported on 18 November 2026. Its register showed that 46 of 124 public institutions had met their recorded obligations. The commission also said it is bringing more institutions onto its online request platform, infoLiberia.org.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -995,89 +713,7 @@ Libya's central bank named seven priorities after preliminary IMF consultations 
 
 </div>
 
-## Madagascar
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital development ministry leadership</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Le ministre du développement numérique, Mahefa Andriamampiadana, démissionne](https://www.madagascar-tribune.com/Gouvernement-Mahefa-Andriamampiadana-demissionne-pour-raisons-de-sante-des.html)** — Madagascar Tribune, 4 November 2026
-
-Madagascar's Minister of Digital Development, Posts and Telecommunications, Mahefa Andriamampiadana, resigned on health grounds, and the Presidency accepted the resignation on 3 November 2026. The Higher Education Minister is interim minister. The electronic communications bill 040/2026 and the cybersecurity bill 042/2026 remain pending.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[TÉLÉCOMMUNICATIONS - Les réformes au service du développement numérique](https://www.lexpress.mg/2026/11/telecommunications-les-reformes-au.html)** — L'Express de Madagascar, 5 November 2026
-
-L'Express de Madagascar reported on 5 November 2026 that the resignation of Minister Mahefa Andriamampiadana, accepted on 3 November, comes as the telecoms sector awaits regulatory reform. Bill 040/2026 aims to ease entry for new operators in a market of three. See the Madagascar entry on the minister's resignation for the main account.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National study on administrative simplification and digitisation (Conseil d'Etat)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ANDRY RABARISOA ET JOHANNA RANDRIANASOLO – Conseil d’État – « Simplifier pour lutter contre la corruption »](https://www.lexpress.mg/2026/11/andry-rabarisoa-et-johanna.html)** — L’Express de Madagascar, 23 November 2026
-
-Madagascar's Conseil d'État said a preliminary study on simplifying administrative procedures goes to the Prime Minister at the end of November 2026. A fuller study follows through 2027. No budget has been set aside for the work.
-
-</div>
-
-</div>
-
-## Malawi
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Malawi Police Service Strategic Development Plan 2026-2031</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mukhito backs digital overhaul of Malawi Police](https://www.nyasatimes.com/mukhito-backs-digital-overhaul-of-malawi-police/)** — Nyasa Times, 23 November 2026
-
-The Malawi Police Service launched its 2026-2031 Strategic Development Plan in Lilongwe, as reported on 23 November 2026. The plan proposes point-of-sale machines for paying traffic fines at the roadside. It also proposes 1,000 more CCTV cameras nationwide and 8,000 additional officers over five years.
-
-</div>
-
-</div>
-
 ## Mauritania
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National electronic commerce strategy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Launch of the National E-commerce Strategy of Mauritania](https://unctad.org/meeting/launch-national-e-commerce-strategy-mauritania-0)** — UNCTAD, 12 November 2026
-
-UNCTAD says Mauritania's digital transformation ministry was to launch its National E-commerce Strategy 2026-2030 on 12 November 2026. The strategy builds on a 2023 eTrade Readiness Assessment and was funded by GIZ and UNCTAD's core donors (Australia, Switzerland and the Netherlands). A development partners' roundtable was set for 13 November.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Electronic Participation Policy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[On Mauritania's Independence Day, ESCWA Executive Secretary Reaffirms Support for Digital Transformation, Social Protection and Sustainable Development](https://www.unescwa.org/news/mauritania%E2%80%99s-independence-day-escwa-executive-secretary-reaffirms-support-digital)** — United Nations Economic and Social Commission for Western Asia (ESCWA), 28 November 2026
-
-On 28 November 2026, Mauritania's independence day, the ESCWA Executive Secretary restated the commission's support for the country. She said ESCWA is helping the digital transformation ministry with frameworks for classifying AI systems and guidelines on generative AI. It has also supported a review of the 2025-2028 digital strategy and the 2025-2029 AI strategy. The statement also covers financing, renewable energy and social protection.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1118,6 +754,20 @@ Mauritania ordered 311 online gambling platforms closed and more than 4,500 subd
 **[Le gouvernement justifie le blocage des plateformes de paris en ligne et renforce la surveillance numérique](https://lequotidien.mr/le-gouvernement-justifie-le-blocage-des-plateformes-de-paris-en-ligne-et-renforce-la-surveillance-numerique/)** — Le Quotidien, 24 December 2026
 
 Mauritania's government said in December 2026 that the President ordered its block on online betting sites. The Interior and Digital Transformation ministries are working together to find and block alternative links.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National strategy of the environment and coast observatory, with a 2026-2030 action plan</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ouverture des travaux de l’atelier de validation de la stratégie nationale de l’Observatoire national de l’environnement et du littoral](https://ami.mr/category/Activit%C3%A9s-gouvernementales/article/209854-Ouverture-des-travaux-de-l%E2%80%99atelier-de-validation-de-la-strat%C3%A9gie-nationale-de-l%E2%80%99)** — Agence Mauritanienne d'Information (AMI), 29 December 2026
+
+Mauritania's environment minister opened a workshop to validate the 2026 to 2030 strategy of the national environment and coastal observatory. The draft includes setting up a national environmental information system.
 
 </div>
 
@@ -1227,42 +877,6 @@ A Casablanca forum run by Dell on 15 December 2026 announced a consultation on A
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Public Administration Reform and Development Strategy five-year plan 2026-2030</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Governo Quer Criar Autoridades de Protecção de Dados e IA Até 2030 • Diário Económico](https://www.diarioeconomico.co.mz/2026/11/18/economia/governo-quer-criar-autoridades-de-proteccao-de-dados-e-ia-ate-2030/)** — Diário Económico, 18 November 2026
-
-Mozambique's five-year public administration plan for 2026-30 provides for a national data protection authority and a national AI commission by 2030. The authority would supervise 360 public and private institutions. Other targets include a citizen portal, digital identity, and cybersecurity training for 600 technicians.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital Public Infrastructure Blue Book</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Governo quer abandonar sistemas digitais isolados e apostar em infra-estruturas partilhadas](https://aimnews.org/2026/11/26/governo-quer-abandonar-sistemas-digitais-isolados-e-apostar-em-infra-estruturas-partilhadas/)** — Agência de Informação de Moçambique (AIM), 26 November 2026
-
-Mozambique's digital transformation ministry opened a workshop facilitated by eGov Global in Maputo. It is to agree a national DPI Blue Book, three sector use cases and a proposed DPI Centre of Excellence. A data bill is before parliament.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[INTIC destaca importância da infra-estrutura pública digital para a modernização dos serviços e benefício dos cidadãos](https://intic.gov.mz/intic-destaca-importancia-da-infra-estrutura-publica-digital-para-a-modernizacao-dos-servicos-e-beneficio-dos-cidadaos/)** — Instituto Nacional de Tecnologias de Informação e Comunicação (INTIC), 27 November 2026
-
-The head of Mozambique's information technology institute, INTIC, presented the strategic, legal and regulatory instruments for digital public infrastructure on 26 and 27 November 2026 in Maputo. He spoke at a workshop on reimagining the country's digital public infrastructure. The instruments include a proposed National Digital Transformation Strategy.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">National Data Governance Policy, Strategy and Action Plan</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1315,20 +929,6 @@ Mozambique's Council of Ministers met for its 37th ordinary session. It approved
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National Broadband Policy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cabinet Briefs](https://neweralive.na/cabinet-briefs-15/)** — New Era, 4 November 2026
-
-Namibia's Cabinet announced on 3 November 2026 that it had approved a revised National Broadband Policy and delayed the e-ID card launch. The ICT ministry is to tackle gaps in access, usage, affordability and skills. The e-ID launch, set for September 2026, now awaits regulations under a 2024 Act.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">e-Governance Policy for the Public Service</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1341,95 +941,7 @@ The UN has made available member states' answers to its 2026 E-Government Survey
 
 </div>
 
-## Niger
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital transformation, AI and data sovereignty programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Transformation numérique, IA et souveraineté des données](https://www.f2in.ne/opportunites/transformation-numerique-ia-souverainete-donnees/)** — F2IN (Gouvernement du Niger, MCNTI), 24 November 2026
-
-Niger's communications ministry seeks FCFA 16.896 billion, about USD 28 million, for AI governance and digital services. The 48-month project, listed for the F2IN investment forum of 24-26 November 2026, includes a sovereign cloud. It plans over 20 e-services, with UNDP named as integrator.
-
-</div>
-
-</div>
-
 ## Nigeria
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SRAP 2.0 Digital Transformation Dashboard</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[NITDA Unveils Digital Dashboard To Track Nigeria’s Transformation Progress - Matrix News](https://matrixngr.com/2026/11/09/nitda-unveils-digital-dashboard-to-track-nigerias-transformation-progress/)** — Matrix News, 9 November 2026
-
-Nigeria's NITDA launched a public dashboard tracking its Strategic Roadmap and Action Plan 2.0, as reported on 9 November 2026. It shows implementation updates and digital-economy indicators. GIZ's Digital Transformation Center Nigeria built it, with co-funding from the EU and Denmark.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">NITDA Strategic Roadmap and Action Plan 2024-2027 (SRAP 2.0)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[NITDA Seeks Stakeholders Input to Review Digital Strategy](https://von.gov.ng/nitda-seeks-stakeholders-input-to-review-digital-strategy/)** — Voice of Nigeria, 11 November 2026
-
-Nigeria's NITDA opened a stakeholder review of its Strategic Roadmap and Action Plan 2.0 (2024–2026), Voice of Nigeria reported on 11 November 2026. The review, held at DNICE in Abuja, prepares a new strategy for 2027. SRAP 2.0 has eight pillars, 37 aggregate success indicators and about 78 initiatives.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National EdTech Strategy 2026-2030</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria National EdTech Strategy (2026-2030)](https://education.gov.ng/wp-content/uploads/2026/11/Nigeria_National_EdTech_Strategy_FINAL_PRINT-V1.pdf)** — Federal Ministry of Education, Nigeria, 13 November 2026
-
-The Federal Ministry of Education's National EdTech Strategy for 2026 to 2030 sets five pillars: data and interoperability, infrastructure, technology and procurement, teacher transformation, and governance. It says it will strengthen existing systems rather than create parallel programmes. The roadmap moves from mobilisation in late 2026 and 2027 to scale-up in 2028. The ministry's data platform, NEDI, is already collecting education data.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria Launches National EdTech Strategy to Improve Learning Outcomes](https://techafricanews.com/2026/11/18/nigeria-launches-national-edtech-strategy-improve-learning-outcomes/)** — Tech Africa News, 18 November 2026
-
-Communications minister Bosun Tijani announced the launch of Nigeria's National EdTech Strategy, reported on 18 November 2026 without a launch date. It is a framework to align government, business, civil society and development partners, drawn up with the education ministry, the Mastercard Foundation and the World Bank. Tijani named implementation as the next priority.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">e-Government Master Plan 2.0</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria Moves to Integrate MDAs Under New Digital Governance Plan](https://www.thisdaylive.com/2026/11/14/nigeria-moves-to-integrate-mdas-under-new-digital-governance-plan/)** — ThisDay, 14 November 2026
-
-KOICA handed Nigeria's e-Government Master Plan 2.0 for 2026 to 2030 to the communications ministry in November 2026. It consolidates the first plan's 25 initiatives into 10 under five pillars, and awaits formal adoption. KOICA's 2022 to 2026 project also delivered 572 NIN registration devices.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria Approves 42 Digital Economy Policy Proposals](https://von.gov.ng/nigeria-approves-42-digital-economy-policy-proposals/)** — Voice of Nigeria, 19 December 2026
-
-Nigeria's national council on communications and digital economy approved e-Government Master Plan 2.0 for 2026–2030 in December 2026. It was one of 42 memoranda, which also adopted a sector cyber resilience framework.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1483,6 +995,20 @@ Nigeria's National Council on Communications, Innovation and Digital Economy hel
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">e-Government Master Plan 2.0</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria Approves 42 Digital Economy Policy Proposals](https://von.gov.ng/nigeria-approves-42-digital-economy-policy-proposals/)** — Voice of Nigeria, 19 December 2026
+
+Nigeria's national council on communications and digital economy approved e-Government Master Plan 2.0 for 2026–2030 in December 2026. It was one of 42 memoranda, which also adopted a sector cyber resilience framework.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Permanent coordination platform for federal heads of ICT</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1519,35 +1045,25 @@ São Tomé and Príncipe's new government programme, approved on 10 December 202
 
 </div>
 
-## Senegal
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National data strategy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[RESTIC warns of delays in Senegal’s data strategy](https://www.socialnetlink.org/2026/11/27/restic-senegal-national-data-strategy-delays/)** — Socialnetlink, 27 November 2026
-
-Senegal's ICT business grouping RESTIC called in November 2026 for an urgent review of the National Data Strategy 2023-2028. It says the data-governance authority, the data-sharing platform, data-centre upgrades and data repatriation are behind schedule. It also says no framework law on sovereign data or data-centre regulation exists. It names no missed milestone.
-
-</div>
-
-</div>
-
 ## Seychelles
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National Digital and AI Strategy 2026-2031</p>
+<p class="monthly-story__name">ICT department Strategic Plan, named as the national e-government strategy</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[2027 Budget: Estimates of Revenue and Expenditure for the Fiscal Year Ending 31st December 2027, Part 1](https://www.finance.gov.sc/wp-content/uploads/2026/11/2027-BUDGET-BOOK-PART-1-ESTIMATES-OF-REVENUE-AND-EXPENDITURE-FOR-THE-FISCAL-YEAR-ENDING-31ST-DECEMBER-2027.pdf)** — Ministry of Finance, Economic Planning, Trade and Investment, 1 November 2026
+**[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
-Seychelles' 2027 budget estimates propose SCR 186.4 million for the Department of Information Communications Technology. Its programme priorities include more public services online, stronger cyber defences and implementing a National Digital and AI Strategic Plan for 2027–2031.
+The UN has made available member states' answers to its 2026 E-Government Survey questionnaire, including those of 24 African countries. The self-reported replies identify national portals, responsible agencies and information officer posts.
 
 </div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Digital and AI Strategy 2026-2031</p>
 
 <div class="bulletin-item" markdown="1">
 
@@ -1570,36 +1086,6 @@ Seychelles launched its Digital and Artificial Intelligence Strategy 2026-2031 i
 **[Seychelles Sets Out to Get Nearly Everyone Online by 2031](https://www.ecofinagency.com/news-digital/2112-62044-seychelles-sets-out-to-get-nearly-everyone-online-by-2031)** — Ecofin Agency, 21 December 2026
 
 Seychelles wants more than 95% of its people online by 2031, against 88% in 2024. Its new digital strategy puts connectivity needs at US$15 million and plans a fibre link between Mahé, Praslin and La Digue by 2028. It also aims to offer at least 90% of public services fully online by 2031.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Commission of Inquiry into the border management service agreement</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Inquiry examines Travizory contract oversight](https://www.nation.sc/articles/33277/inquiry-examines-travizory-contract-oversight)** — Seychelles Nation, 21 November 2026
-
-Seychelles' inquiry into the Travizory border management agreement heard two former officials on 20 November 2026. Alan Renaud, a former principal secretary, gave evidence on the contract signed on 18 March 2021. He said he did not know that the project's accounting officer had not seen it.
-
-</div>
-
-</div>
-
-
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ICT department Strategic Plan, named as the national e-government strategy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
-
-The UN has made available member states' answers to its 2026 E-Government Survey questionnaire, including those of 24 African countries. The self-reported replies identify national portals, responsible agencies and information officer posts.
 
 </div>
 
@@ -1669,20 +1155,6 @@ Somalia's central bank governor wrote in December 2026 that the bank is linking 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Regulator inquiry into individual ECNS licensing</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ICASA takes aim at dormant telecoms licences](https://www.itweb.co.za/article/icasa-takes-aim-at-dormant-telecoms-licences/j5alrvQAdwJvpYQk)** — ITWeb South Africa, 3 November 2026
-
-South Africa's regulator ICASA published a Discussion Document on 30 October 2026 in its inquiry into individual network service licences. It found most of its 470 such licences dormant and proposes that new operators apply to it directly instead of buying existing ones. It is weighing a use-it-or-lose-it rule; comments are due within 45 working days.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Regulator inquiry into the impact of over-the-top services</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1748,22 +1220,6 @@ South Sudan is developing a National Emergency Telecommunication Plan with suppo
 </div>
 
 ## Sudan
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">UNDP Private Sector Engagement Strategy 2026-2028</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Private Sector Engagement Strategy Sudan](https://www.undp.org/sites/g/files/zskgke326/files/2026-11/undp_private_sector_report.pdf)** — UNDP, 1 November 2026
-
-UNDP published a private sector engagement strategy for Sudan covering 2026 to 2028. It treats small businesses, farmers, traders and diaspora-linked firms as central to recovery from the conflict that began in April 2023. Its entry points are access to finance, renewable energy for productive use, skills training, joint public and private action, and diaspora investment.
-
-</div>
-
-</div>
-
-
 
 <div class="monthly-story" markdown="1">
 
@@ -1839,6 +1295,20 @@ Tanzania's Fair Competition Commission has proposed a national e-commerce policy
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Replacement for the 2003 media policy</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[“Give It Time”: Rioba Insists Government Will Obey X Ruling In Tanzania but Offers No Date](https://panafricanvisions.com/2026/12/give-it-time-rioba-insists-government-will-obey-x-ruling-in-tanzania-but-offers-no-date/)** — Pan African Visions, 15 December 2026
+
+Tanzania's chief government spokesman, Ayoub Rioba, asked for patience over a High Court order to restore access to X immediately. He said the government could not violate a court order but gave no date for complying.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Guidelines on ICT use in teaching and learning</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1852,64 +1322,6 @@ Tanzania's education ministry said it has drawn up separate guidelines on using 
 </div>
 
 ## Togo
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital and AI Compact 2026-2031</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[À Lomé, le réseau Afric’innov repense l’accompagnement des entrepreneurs à l’ère de l’IA](https://www.togofirst.com/fr/formation/0711-20576-a-lome-le-reseau-afric-innov-repense-l-accompagnement-des-entrepreneurs-a-l-ere-de-l-ia)** — Togo First, 7 November 2026
-
-The Afric'innov network of business support bodies met in Lomé from 5 to 7 November 2026 to reconsider its role as AI spreads. Togo First also reports that Togo expects a national supercomputer in the first half of 2027. A computing window for about 30 firms is expected from 2028.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Postal-sector development policy 2026-2029</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Conseil des ministres du 06 novembre 2026](https://www.republiquetogolaise.tg/gestion-publique/0711-12467-conseil-des-ministres-du-06-novembre-2026)** — Togo Officiel, République Togolaise, 7 November 2026
-
-Togo's Council of Ministers met on 6 November 2026 and authorised submission for adoption of a national postal-sector policy for 2026-2029. Its five orientations include digital transformation, digital financial services and e-commerce. The council also took a first reading of a bill amending the 2018 land and property code to digitalise land management and create a national land observatory.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Media regulator's register of content creators</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Réseaux sociaux : la HARC recense les créateurs de contenus](https://www.republiquetogolaise.tg/tic/1011-12481-reseaux-sociaux-la-harc-recense-les-createurs-de-contenus)** — République togolaise (site officiel), 10 November 2026
-
-Togo's communication regulator, HARC, called on content creators, bloggers and influencers to register in its database, in a communiqué of 9 November 2026. A QR-code form collects identity, residence, field of activity, and electronic and telephone contacts. The regulator says it wants an up-to-date directory of people active on digital platforms, the government portal reported on 10 November 2026.
-
-</div>
-
-</div>
-
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National E-Commerce Strategy 2022-2026</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Togo: ECA supports transition towards a new National E-Commerce strategy](https://www.uneca.org/stories/togo-eca-supports-transition-towards-new-national-e-commerce-strategy)** — UN Economic Commission for Africa, 30 November 2026
-
-Togo and the UN Economic Commission for Africa are holding a workshop in Lomé on 1 and 2 December 2026. It reviews the National E-Commerce Strategy 2022-2026 and sets priorities for 2027-2031. The new strategy is to align with the ECOWAS e-commerce strategy and the AfCFTA Digital Trade Protocol.
-
-</div>
-
-</div>
-
 
 <div class="monthly-story" markdown="1">
 
@@ -1948,20 +1360,6 @@ Togo's media regulator, HARC, has made social media regulation a priority for 20
 </div>
 
 ## Tunisia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National e-commerce strategy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[مدير تنمية التجارة الإلكترونية والاقتصاد اللامادي بوزارة التجارة لـ«الصباح»: الاستراتيجية الوطنية للتجارة الإلكترونية ستكون جاهزة في مارس 2027](https://www.assabahnews.tn/ar/%D9%85%D9%82%D8%A7%D9%84%D8%A7%D8%AA-%D8%A7%D9%84%D8%B5%D8%A8%D8%A7%D8%AD/1122969-%D9%85%D8%AF%D9%8A%D8%B1-%D8%AA%D9%86%D9%85%D9%8A%D8%A9-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9-%D9%88%D8%A7%D9%84%D8%A7/)** — الصباح نيوز, 19 November 2026
-
-The trade ministry's e-commerce director said the consultancy work on Tunisia's national e-commerce strategy is due in March 2027. A ministerial council is to adopt the strategy in May 2027. National consultations set seven axes, including the legal framework, digital trust, cross-border trade and the AfCFTA digital trade protocol.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2025,20 +1423,6 @@ CIPESA reported in December 2026 on Uganda's 2021 to 2026 plan on business and h
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Ministerial Technology Advisory Panel</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Zambia : Mutati Reaffirms Significance Of Technology](https://www.lusakatimes.com/2026/11/11/mutati-reaffirms-significance-of-technology/)** — Lusaka Times, 11 November 2026
-
-Zambia's government has asked Hobbiton Investments Limited to form a Ministerial Technology Advisory Panel, minister Felix Mutati said (reported 11 November 2026). The panel joins public and private stakeholders. It is to speed the digitisation of public services under the Grow Zambia Agenda.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Dig Once fibre-duct policy</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2052,36 +1436,6 @@ Zambia's Technology and Science Minister, Felix Mutati, proposed on 30 November 
 </div>
 
 ## Zimbabwe
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National AI Charter</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Towards human-centric, transparent, ethical deployment of AI](https://www.heraldonline.co.zw/towards-human-centric-transparent-ethical-deployment-of-ai/)** — The Herald, 18 November 2026
-
-Zimbabwe's Cabinet approved the National AI Charter on 17 November 2026, according to the post-Cabinet briefing published on 18 November. The Charter is a governing framework for the National AI Strategy 2026-2030. It sets binding ethical principles, and oversight, coordination and complaints arrangements. A Cabinet committee had approved it on 21 October 2026.
-
-</div>
-
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National AI Strategy implementation roadmap</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Govt develops roadmap to implement National AI Strategy](https://www.heraldonline.co.zw/govt-develops-roadmap-to-implement-national-ai-strategy/)** — The Herald, 18 November 2026
-
-Zimbabwe's Ministry of ICT, Postal and Courier Services and UNESCO held a masterclass in Mutare, reported on 18 November 2026, to draft a roadmap for the National AI Strategy 2026-2030. The roadmap is to set actions, institutional responsibilities and timelines. President Mnangagwa launched the strategy in March 2026.
-
-</div>
-
-</div>
-
 
 <div class="monthly-story" markdown="1">
 

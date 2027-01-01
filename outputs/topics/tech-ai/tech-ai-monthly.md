@@ -1,28 +1,24 @@
 ---
-title: AI — News, November – December 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: AI — News, December 2026 – January 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 subject: tech.ai
-places: DZA; BEN; BWA; BFA; CMR; CPV; CAF; TCD; COM; CIV; COD; EGY; SWZ; ETH; GAB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NGA; RWA; SEN; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 85b137fccedc
+places: DZA; BEN; BFA; CMR; CPV; TCD; COM; CIV; COD; EGY; ETH; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NGA; RWA; SEN; ZAF; SSD; SDN; TZA; TGO; TUN; ZMB; ZWE
+record: 81192f7e2d64
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#algeria">Algeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#benin">Benin</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#botswana">Botswana</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cameroon">Cameroon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cape-verde">Cape Verde</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#central-african-republic">Central African Republic</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#chad">Chad</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -34,11 +30,7 @@ record: 85b137fccedc
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#egypt">Egypt</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#eswatini">Eswatini</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#gabon">Gabon</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -64,15 +56,11 @@ record: 85b137fccedc
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mozambique">Mozambique</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#namibia">Namibia</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#rwanda">Rwanda</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#senegal">Senegal</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#somalia">Somalia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -86,28 +74,12 @@ record: 85b137fccedc
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#tunisia">Tunisia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#uganda">Uganda</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zambia">Zambia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#zimbabwe">Zimbabwe</a>
 </nav>
 
 ## Algeria
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National AI Strategy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Le ministre de l'Enseignement supérieur et de la Recherche scientifique préside la sixième réunion multisectorielle consacrée au suivi de la mise en œuvre de la Stratégie nationale de l'intelligence artificielle](https://www.mesrs.dz/fr/2026/11/le-ministre-de-lenseignement-superieur-et-de-la-recherche-scientifique-preside-la-sixieme-reunion-multisectorielle-consacree-au-suivi-de-la-mise-en-oeuvre-de-la-strategie-nationale-de-l/)** — Ministère de l'Enseignement supérieur et de la Recherche scientifique (Algeria), 3 November 2026
-
-At the sixth follow-up meeting on Algeria's national AI strategy, the higher education minister heard that the data and infrastructure plan starts on 11 November 2026. Some 98% of the tax-law documents for a specialised language model have been collected. Forty-six universities have bid to join the AI doctoral school.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -127,37 +99,7 @@ Algeria's health minister installed a National Commission on Artificial Intellig
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">esacode Fon speech-recognition model (reco-fon)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Fon (Fongbe) speech recognition (esacode)](https://huggingface.co/esacodeorg/reco-fon)** — esacode, 1 November 2026
-
-In November 2026, esacode listed a tone-aware speech-to-text model for Fon, spoken in Benin, on Hugging Face. The developer reports a 16.0% word error rate, and access is granted on request.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">National-language voice data collection</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[J'aime Ma Langue — Bâtir les infrastructures vocales (bilan, novembre 2026)](https://www.jaimemalangue.bj/papers/bilan-jml-2026.pdf)** — ASIN · IIDiA, 1 November 2026
-
-The progress report covers a project to build voice services in Benin's languages. Its executors report 700 hours of Fongbe speech from 2,507 contributors. Their speech recognition reaches a 13.7% word error rate. They list 19 voice-service prototypes.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Benin opens up its "J'aime ma langue" AI project, with 1,000 hours of data in Fon, Dendi, Bariba and Yoruba](https://iconiqafrique.com/en/ia/benin-ia-jaime-ma-langue-open-source/)** — ICONIQ Afrique, 20 November 2026
-
-The minister announced on 18 November 2026 that the project is now open source. It has collected 1,000 hours of data in Fon, Dendi, Bariba and Yoruba. Developers and researchers are invited to extend these resources.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -166,49 +108,6 @@ The minister announced on 18 November 2026 that the project is now open source. 
 Benin's J'aime ma langue project has collected 695 hours of Fongbe speech from 2,420 contributors across all 12 departments. A first 342 hours are free on Hugging Face under a CC BY-SA 4.0 licence. A competition to build lightweight Fongbe speech recognition closes on 13 December.
 
 </div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Yèmi AI assistant on the national services portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bénin : comment fonctionne le portail numérique des services publics ?](https://www.nasuba.info/politique-societe/benin-comment-fonctionne-le-portail-numerique-des-services-publics/)** — Nasuba, 2 November 2026
-
-Nasuba described Benin's national services portal, service-public.bj, as it stood on 2 November 2026. Its home page showed 1,208 listed services, 131 of them online, and over 2.5 million requests. Services are grouped by life event, theme and administration. Online ones include criminal-record extracts, tax certificates and first vehicle registration. The portal shows a new business mode and an AI assistant, Yèmi; a mobile app is to follow.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Artificial Intelligence Institute for Higher Education</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Benin Targets 2027 Launch of Higher Education Artificial Intelligence Institute](https://www.wearetech.africa/en/fils-uk/news/tech/benin-targets-2027-launch-of-higher-education-artificial-intelligence-institute)** — wearetech.africa, 9 November 2026
-
-Benin's higher education minister, Sèdami Medegan Fagla, said Benin plans an AI Institute for Higher Education by 2027. She spoke at the rectors' conference in Cotonou on 5-6 November 2026. The institute is to offer dual degrees with partner universities.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Technical advisers on artificial intelligence in ministries</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bénin : des conseillers en intelligence artificielle bientôt au cœur des ministères](https://africaho.bj/article/benin-des-conseillers-en-intelligence-artificielle-bientot-au-coeur-des-ministeres/)** — Africaho, 22 November 2026
-
-Benin's digital minister Mahuna Akplogan told the Cyber Africa Forum in Cotonou that AI technical advisers are being placed in several ministries. The Council of Ministers of 4 November 2026 named advisers in the commerce, energy, small business, finance and digital ministries. Their task is to identify needs, use ministry data and design applications. The report describes this as speeding up the 2023 to 2027 national AI strategy, not a new policy.
-
-</div>
-
 
 </div>
 
@@ -228,71 +127,11 @@ The cooperative finance confederation CIF gave its regional hackathon prize to Y
 
 </div>
 
-## Botswana
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Artificial Intelligence Policy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Botswana - PP-26: Policy statement](https://pp.itu.int/2026/en/itu_policy_statements/botswana/)** — ITU, 1 November 2026
-
-Botswana told the ITU Plenipotentiary Conference in 2026 that it has passed data protection, cybersecurity and digital services laws since 2022. It said it is still developing an AI policy.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Southern Africa’s AI ambitions face reality check](https://itweb.africa/article/southern-africas-ai-ambitions-face-reality-check/KWEBbvyLd4mqmRjO)** — ITWeb Africa, 3 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
-
-A 2026 skills survey by South Africa's IITPSA attributes 24% of the reported skills gap to missing workplace experience and 20% to education and training. ICT body presidents from five countries discussed it in Johannesburg. In Botswana, 60% of unemployed graduates are reported to hold ICT degrees.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Placing on the Ayre Index of AI readiness</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Botswana’s AI Paradox: Rich in Connectivity, Poor in Opportunity - Weekend Post](https://weekendpost.co.bw/botswanas-ai-paradox-rich-in-connectivity-poor-in-opportunity/)** — Weekend Post, 10 November 2026
-
-The Ayre Index of youth AI readiness was launched at the November 2026 Commonwealth Heads of Government Meeting. It ranks Botswana 45th of 56 Commonwealth states, scoring 38.9 out of 100 against a benchmark of 53. Botswana scores 7.2 of 10 for access to technology and 2.9 for decent work and enterprise. Weekend Post reported the study's moderate estimate of AI's possible GDP gain after ten years: USD 289 million.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Geological archives digitisation and Kanzi mining-intelligence platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Amini wants to turn Africa’s paper archives into data for AI ](https://techcabal.com/2026/11/25/amini-africa-paper-archives-data-ai/)** — TechCabal, 25 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Amini released Soma-1X Lite, an open-weight model with two billion parameters that converts scanned paper records into machine-readable data, as reported on 25 November 2026. The company is digitising Botswana's geological archives with the Ministry of Minerals and Energy. The Central African Republic is to follow.
-
-</div>
-
-</div>
-
 ## Burkina Faso
 
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Sahal African Language Data Platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burkina Faso’s Sahal Tech Partners with Old Rock Group to Develop African Language AI](https://techafricanews.com/2026/11/06/burkina-fasos-sahal-tech-partners-with-old-rock-group-to-develop-african-language-ai/)** — Tech Africa News, 6 November 2026
-
-Sahal Tech Innovation Labs of Burkina Faso signed an agreement with Old Rock Group in Ouagadougou on 2 November 2026 to build the Sahal African Language Data Platform. It starts with datasets and AI for Mooré, Dioula, Fulfuldé and Bambara. Old Rock is to support project structuring, infrastructure and training.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -344,34 +183,6 @@ The cooperative finance confederation CIF gave its regional hackathon prize to Y
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">CamSpoken spoken-language dataset (LAB 237)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Dataset Card for CamSpoken](https://huggingface.co/datasets/lab-237/camspoken)** — LAB 237, 1 November 2026
-
-LAB 237, an independent AI research lab in Cameroon, has published CamSpoken, a spoken-language dataset on Hugging Face. Version 1.0 holds 228 pilot examples for testing language inference in Cameroon Pidgin English and Camfranglais, licensed for non-commercial research.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National AI strategy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[SOMMET DU COMMONWEALTH 2026 : Le Cameroun acte son virage vers l’intelligence artificielle à Antigua](https://www.forumlibre.net/sommet-du-commonwealth-2026-le-cameroun-acte-son-virage-vers-lintelligence-artificielle-a-antigua/)** — Forum Libre, 5 November 2026
-
-Cameroon's prime minister announced the adoption of a national AI strategy at the Commonwealth summit in Antigua on 5 November 2026. A central scenario cited by Forum Libre puts its ten-year economic gain at USD 1.06 billion.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">National catalogue of AI actors (Intelligence Artificielle Cameroun)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -385,34 +196,6 @@ The association Intelligence Artificielle Cameroun launched a national catalogue
 </div>
 
 ## Cape Verde
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National AI diagnostic (AILA)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cabo Verde reúne condições para avançar na adopção da Inteligência Artificial – especialistas](https://www.inforpress.cv/en/article-12401)** — Inforpress, 12 November 2026
-
-Cabo Verde's telecommunications and digital economy directorate and the UNDP held a validation meeting of the National AI Diagnostic in Mindelo. The meeting took place on 12 and 13 November 2026. Officials said the country has the digital infrastructure, connectivity and digitised public services to adopt AI. Gaps remain in skills, legislation and governance.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Labour inspectorate AI assistant and case system (SIGT)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ILO supports digital transformation of Cabo Verde's General Labour Inspectorate](https://www.ilo.org/resource/article/ilo-supports-digital-transformation-cabo-verde%E2%80%99s-general-labour)** — International Labour Organization, 19 November 2026
-
-Cabo Verde's General Labour Inspectorate launched an online portal and case-management system in Praia on 3 November 2026. Workers can file complaints and track cases, and an AI assistant answers questions in Kriolu. The tools were developed with ILO support under the Luxembourg-funded Form@Empresa project.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -442,35 +225,11 @@ The council overseeing Cabo Verde's public broadcaster RTC adopted guidelines fo
 
 </div>
 
-## Central African Republic
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital Umuganda Sango speech-data collection</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[RCA AI Pioneers : collecte de données en sango pour l'inclusion numérique](https://www.linkedin.com/feed/update/urn:li:activity:7528074036770336769)** — RCA AI Pioneers, 16 November 2026
-
-In November 2026, RCA AI Pioneers invited Central African speakers of Sango to record, check and transcribe speech for a project run with Digital Umuganda. The contributions are paid, and participants need only a smartphone and an internet connection.
-
-</div>
-
-</div>
-
 ## Chad
 
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">National digital transformation and artificial-intelligence strategy (SNTD 2026-2031)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[La Stratégie Nationale de Transformation Digitale en gestation : Le Tchad amorce son grand virage numérique avec l'appui du PNUD | CamerPressAgency](https://camerpressagency.com/la-strategie-nationale-de-transformation-digitale-en-gestation-le-tchad-amorce-son-grand-virage-numerique-avec-lappui-du-pnud/)** — CamerPressAgency, 5 November 2026
-
-Chad began drafting a National Digital Transformation Strategy on 4 November 2026, at a framing meeting chaired by the digital economy director-general. UNDP is funding an international consultancy. Chad's data governance strategy has been validated and its AI strategy pre-validated.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -492,13 +251,13 @@ Chad opened a workshop on 28 December 2026 to validate its first national AI str
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">AI for Good Lab-Tchad</p>
+<p class="monthly-story__name">Moov Africa MIA artificial-intelligence assistant</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Chad Eyes ITU-Backed AI Lab to Build Local Capacity](https://www.ecofinagency.com/news-digital/2411-61140-chad-eyes-itu-backed-ai-lab-to-build-local-capacity)** — Ecofin Agency, 24 November 2026
+**[Tchad : Moov Africa lance son service d’intelligence artificielle accessible sans Internet](https://tchadinfos.com/2026/12/31/tchad-moov-africa-lance-son-service-dintelligence-artificielle-accessible-sans-internet/)** — Tchadinfos, 31 December 2026
 
-Chad's telecoms minister, Haliki Choua Mahamat, sought ITU support under its GENIE.AI initiative to set up an AI for Good Lab-Tchad. The plan includes a developer sandbox, public-sector AI computing and a backup at the national data centre. He raised it with incoming BDT director Nele Leosk at PP-26 in Doha, in the week before 24 November 2026.
+Moov Africa Tchad launched an AI assistant that works without an internet connection. Users reach it by dialling *773# or by SMS, in French and Arabic, from 25 FCFA.
 
 </div>
 
@@ -521,28 +280,6 @@ On 14 December 2026, Rifai opened its first Comorian language models for testing
 </div>
 
 ## Cote d'Ivoire
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National AI and innovation centre feasibility study</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cabinet national Étude de faisabilité Volet 2- Options de calcul, d’hébergement](https://www.ungm.org/Public/Notice/322258)** — UNDP (via UNGM), 11 November 2026
-
-UNDP in Côte d'Ivoire tendered on 11 November 2026 for a national firm to run lot 2 of a feasibility study for a national AI and innovation centre. The lot covers computing, hosting and connectivity options, cybersecurity and the technical requirements of the centre's first IT purchase. A first lot covers the centre's positioning and governance.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cabinet national Étude de faisabilité Volet1- Positionnement, hub virtuel](https://www.ungm.org/Public/Notice/322234)** — UNDP (via UNGM), 11 November 2026
-
-UNDP in Côte d'Ivoire tendered on 11 November 2026 for a national firm to run lot 1 of a feasibility study for a national AI and innovation centre. The lot covers the centre's positioning, service offer, virtual hub, use cases, institutional model and data governance. The tender documents require a UNDP supplier login.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -576,204 +313,19 @@ Côte d'Ivoire's agricultural research and advisory fund, FIRCA, signed a partne
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">SautiLM offline mobile language models (Bbadha and Congolese Swahili)</p>
+<p class="monthly-story__name">Google Planetary Prediction Engine, Ebola forecast test</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[SautiLM-Forge](https://github.com/sautilm/SautiLM-Forge)** — SautiLM Research, 1 November 2026
+**[DR Congo's disease modelers already had an Ebola spread forecast. An early test suggests Google's AI may add a little.](https://aiforkind.org/stories/google-earth-ai-outbreak-resilience/)** — AI for Kind, 29 December 2026
 
-SautiLM Research, based in Bunia, has published the code it uses to build small offline language models for mobile phones, dated November 2026. The work starts with Bbadha and Congolese Swahili, and the code carries an Apache-2.0 licence.
-
-</div>
+A team led by DR Congo's national health institutes built its own Ebola spread forecast. It used anonymised mobile-phone movement data. An experimental Google AI tool scored slightly higher in a small test. There were too few events to be sure it is better.
 
 </div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">MIMPA, the land-affairs ministry's AI virtual assistant</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Économie numérique : Augustin Kibassa Maliba pour l'interconnexion de MIMPA au RDC-PASS et au Guichet numérique afin de dématérialiser les services fonciers - Augustin Kibassa](https://augustinkibassa.cd/2026/11/12/economie-numerique-augustin-kibassa-maliba-pour-linterconnexion-de-mimpa-au-rdc-pass-et-au-guichet-numerique-afin-de-dematerialiser-les-services-fonciers/)** — Ministère de l'Économie numérique (RDC), 12 November 2026
-
-The Democratic Republic of the Congo's digital economy minister, Augustin Kibassa Maliba, attended a launch in Kinshasa on 12 November 2026. The launch was of MIMPA, an artificial-intelligence assistant of the lands ministry that answers questions on land law. He called for it to be connected to the RDC-PASS and the digital one-stop shop. He said reliability must be maintained.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[RDC : Kinshasa mise sur l’IA pour faciliter les démarches foncières](https://www.wearetech.africa/fr/fils/actualites/tech/rdc-kinshasa-mise-sur-l-ia-pour-faciliter-les-demarches-foncieres)** — wearetech.africa, 13 November 2026
-
-The Democratic Republic of the Congo's lands ministry presented MIMPA in Kinshasa on 12 November 2026. MIMPA is an artificial intelligence assistant that answers land-law questions from current legal texts. Digital economy minister Augustin Kibassa Maliba said it is to be linked to the Guichet numérique, the RDC-PASS authentication service and the national electronic certification authority. No timetable has been given for online applications and payments.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[RDC : le Gouvernement lance Mimpa, une assistante virtuelle pour faciliter l’accès à l’information foncière](https://actualite.cd/2026/11/14/rdc-le-gouvernement-lance-mimpa-une-assistante-virtuelle-pour-faciliter-lacces)** — ACTUALITE.CD, 14 November 2026
-
-DR Congo's land-affairs ministry launched MIMPA, an AI virtual assistant on land law and procedures, on 12 November 2026 in Kinshasa. Prime Minister Judith Suminwa chaired the launch. The digital-economy minister said it will connect to the Guichet numérique, RDC-PASS authentication and the national e-certification authority, with no timetable given.
-
-</div>
-
 
 </div>
 
 ## Egypt
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Sovereign AI data centre and GPU-as-a-Service</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Vodacom eyes SA and Kenya for AI data centre hubs after Egypt](https://techcentral.co.za/vodacom-ai-data-centre-hubs-south-africa-kenya-egypt/288232/)** — TechCentral, 10 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
-
-Vodacom Group CEO Shameel Joosub spoke to TechCentral on 10 November 2026 about a sovereign AI data centre in Egypt. Vodafone Egypt plans it with Elsewedy Electric and Cassava Technologies, at a total cost of about US$1 billion. It will be built in modules, and Vodafone Egypt will own about 30%. He named South Africa and Kenya as further AI data centre hubs, with planning there at a very early stage.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Public Prosecution AI data centre, Rehab</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[النيابة العامة تفتتح مركز بيانات للذكاء الاصطناعى بالرحاب السبت المقبل](https://www.youm7.com/story/2026/11/11/%D8%A7%D9%84%D9%86%D9%8A%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D8%AA%D9%81%D8%AA%D8%AA%D8%AD-%D9%85%D8%B1%D9%83%D8%B2-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D9%84%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%89-%D8%A8%D8%A7%D9%84%D8%B1%D8%AD%D8%A7%D8%A8-%D8%A7%D9%84%D8%B3%D8%A8%D8%AA-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84/7614923)** — Youm7, 11 November 2026
-
-Egypt's Public Prosecution announced on 11 November 2026 that it will open an AI data centre at the Prosecutor-General's office in Rehab on 14 November. It has invited journalists to register to attend.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[أورنچ مصر والنيابة العامة توسعان منظومة الخدمات الرقمية للمواطنين وتدخلان الذكاء الاصطناعي في المرحلة الثانية من التعاون - اليوم السابع](https://www.youm7.com/story/2026/11/14/%D8%A3%D9%88%D8%B1%D9%86%DA%86-%D9%85%D8%B5%D8%B1-%D9%88%D8%A7%D9%84%D9%86%D9%8A%D8%A7%D8%A8%D8%A9-%D8%A7%D9%84%D8%B9%D8%A7%D9%85%D8%A9-%D8%AA%D9%88%D8%B3%D8%B9%D8%A7%D9%86-%D9%85%D9%86%D8%B8%D9%88%D9%85%D8%A9-%D8%A7%D9%84%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%A7%D9%84%D8%B1%D9%82%D9%85%D9%8A%D8%A9-%D9%84%D9%84%D9%85%D9%88%D8%A7%D8%B7%D9%86%D9%8A%D9%86-%D9%88%D8%AA%D8%AF%D8%AE%D9%84%D8%A7%D9%86%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A%D9%81%D9%8A%D8%A7%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A%D8%A9%D9%85%D9%86%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%88%D9%86/7618130)** — Youm7, 14 November 2026
-
-A second account of the Public Prosecution protocol of 14 November 2026, from Orange Egypt's side. It describes the second phase of a partnership begun in November 2025. Guardians can file requests and pay fees through the Max it and Orange Cash apps. See the Public Prosecution entry for the full account.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[وزيرة التضامن تشهد افتتاح مركز بيانات النيابة العامة للذكاء الاصطناعي وتوقيع بروتوكول تعاون للتحول نحو العدالة الذكية](https://arqam.news/610073/)** — Arqam News, 14 November 2026
-
-Egypt's Public Prosecution opened an AI data centre at the Prosecutor-General's office on 14 November 2026. It signed a cooperation protocol with the social solidarity and communications ministries, Orange Egypt and e-finance. Guardianship-of-funds services from the family prosecution go online through Orange's app, with free SIM cards for court-appointed guardians and an AI assistant.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">e& Business GPU-as-a-Service</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ICT Minister Witnesses Signing of Tripartite MoU on Collaboration in AI, Cloud Computing](https://mcit.gov.eg/en/Media_Center/Press_Room/Press_Releases/121644)** — Ministry of Communications and Information Technology (Egypt), 16 November 2026
-
-e& Business, M-Empire Angels and Startup Egypt signed a tripartite memorandum of understanding on 16 November 2026. ICT minister Raafat Hendy witnessed it. e& Business is to offer GPU-as-a-Service in Egypt, with pay-per-use GPU computing for companies and startups training AI models. The ministry presents it as part of the second National AI Strategy. No sum was stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AI economic decision system for government (Senate study)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[الحكومة تقرأ الأرقام وتختبر سيناريوهات الأزمات قبل اتخاذ القرار.. دراسة برلمانية أمام "الشيوخ" تطرح مسارا لبناء منظومة اقتصادية ذكية تعتمد على الذكاء الاصطناعي.. وتكشف بدائل استضافة البيانات واشتراطات الأمان](https://www.youm7.com/story/2026/11/17/%D8%A7%D9%84%D8%AD%D9%83%D9%88%D9%85%D8%A9-%D8%AA%D9%82%D8%B1%D8%A3-%D8%A7%D9%84%D8%A3%D8%B1%D9%82%D8%A7%D9%85-%D9%88%D8%AA%D8%AE%D8%AA%D8%A8%D8%B1-%D8%B3%D9%8A%D9%86%D8%A7%D8%B1%D9%8A%D9%88%D9%87%D8%A7%D8%AA-%D8%A7%D9%84%D8%A3%D8%B2%D9%85%D8%A7%D8%AA-%D9%82%D8%A8%D9%84-%D8%A7%D8%AA%D8%AE%D8%A7%D8%B0-%D8%A7%D9%84%D9%82%D8%B1%D8%A7%D8%B1-%D8%AF%D8%B1%D8%A7%D8%B3%D8%A9/7619226)** — Youm7, 17 November 2026
-
-Ahmed Abou Hashima put a study to the Egyptian Senate's economic and financial affairs committee, Youm7 reported on 17 November 2026. It proposes an AI system for government economic decisions, built on linked state databases and the Karnak national language model. It compares sovereign, hybrid and public-cloud hosting for economic data. Language models would not produce figures used in decisions.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[أحمد أبوهشيمة: مصر لا تبدأ من الصفر فى الذكاء الاصطناعى.. وأصولها الرقمية كنز يجب استثماره](https://www.youm7.com/story/2026/11/23/أحمد-أبوهشيمة-مصر-لا-تبدأ-من-الصفر-فى-الذكاء-الاصطناعى/7629258)** — Youm7, 23 November 2026
-
-On 23 November 2026, Senator Ahmed Abou Hashima presented his study on AI in economic management to Egypt's Senate. It cites over 2.5 billion e-invoices and receipts, and InstaPay transactions of about EGP 7 trillion to September 2026. He named a digital hub linking about 100 databases across more than 105 bodies as a key asset.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[وزير الاتصالات  أمام الشيوخ: الذكاء الاصطناعي يدخل  التنبؤ  بايرادات الدولة ورصد المؤشرات الاقتصادية.. رأفت هندي يكشف 3 تطبيقات ذات أولوية.. وربط 105 جهات حكومية و100 قاعدة بيانات قومية لدعم إدارة الاقتصاد](https://www.youm7.com/story/2026/11/23/وزير-الاتصالات-أمام-الشيوخ-الذكاء-الاصطناعي-يدخل-التنبؤ-بايرادات-الدولة/7629432)** — Youm7, 23 November 2026
-
-Egypt's communications minister, Raafat Hendy, proposed three priority AI applications to the Senate on 23 November 2026. They cover public revenue forecasting, macroeconomic indicator prediction and analysis of deviations in fiscal indicators. He said pilots would run with the finance and planning ministries before any expansion.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[الحكماء يرسم مستقبل اقتصاد مصر](https://gate.ahram.org.eg/Massai/News/5993817.aspx)** — Al-Ahram, 29 November 2026
-
-Egypt's Senate approved its committee study on artificial intelligence in managing the economy and public finances, reported on 29 November 2026. The report was referred to President Sisi. The ICT minister said the government hub links 105 bodies and 100 national databases, with 2030 targets of 30,000 AI specialists and 250 startups.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Government procurement guidelines for AI systems and generative-AI guidelines for government</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[الدليل الإرشادي المصري لمشتريات أنظمة الذكاء الاصطناعي (Egyptian Guideline for the Procurement of AI Systems), version 1.0](https://ai.gov.eg/SynchedFiles/ar/Resources/Egyptian%20Guidlines%20for%20AI%20Systems%20Procurment%20-%20Ar.pdf)** — Egyptian Center for Responsible AI (ECRAI) / Ministry of Communications and Information Technology, 17 November 2026
-
-Egypt's Ministry of Communications and Information Technology issued version 1.0 of a guideline for public-sector procurement of AI systems. Under Law 182 of 2018, its provisions bind a contractor only where tender documents and the contract include them.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[الحكومة المصرية تحدد متطلبات تأهيل شركات الذكاء الاصطناعي وتضع ضوابط لمشاركة الشركات الناشئة](https://www.fintechgate.net/258322)** — FinTech Gate, 23 November 2026
-
-FinTech Gate reported on 23 November 2026 that Egypt's guideline for government purchase of AI systems sets a default technical qualifying score for bidders and bars unjustified exclusion of startups. It also requires human review and complaint routes where AI affects individuals. The guideline binds only when written into tender documents.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[الحكومة المصرية تضع ضوابط لحماية البيانات الشخصية عند شراء أنظمة الذكاء الاصطناعي](https://www.fintechgate.net/258324)** — FinTech Gate, 23 November 2026
-
-FinTech Gate reported on 23 November 2026 the data protection rules in Egypt's guideline for buying AI systems. Third-party models may not be trained on government data without explicit authorisation. Bidders must disclose storage locations, retention periods, sub-processors and proof of deletion.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Policy on the Responsible Use of AI in Government Entities</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Policy on the Responsible Use of Artificial Intelligence in Egyptian Government Entities (first edition)](https://www.ai.gov.eg/SynchedFiles/en/Resources/Policy%20on%20the%20Responsible%20Use%20of%20Artificial%20Intelligence%20in%20Egyptian%20Government%20Entities.pdf)** — National Council for Artificial Intelligence, Quantum Computing and Emerging Technologies (Egypt), 17 November 2026
-
-Egypt's National Council for AI published a first government-wide policy on responsible AI use in November 2026. In force from 1 October 2026, it sets permitted, restricted and prohibited uses. It covers ministries, agencies, state-owned companies and their contractors, but not national security entities.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Private members' AI governance bills</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ننشر نص مشروع قانون بشأن تنظيم التعليم الرقمي واستخدامات الذكاء الاصطناعي](https://www.parlgate.com/96873)** — بوابة البرلمان, 22 November 2026
-
-Egyptian MP Bassam El-Sawaf has tabled a 28-article bill on digital education and AI in schools and universities. Parliament Gate published the text on 22 November 2026. It provides for human review of AI-based decisions, student data protection and a three-year rollout.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -845,37 +397,35 @@ Egypt's Dar al-Ifta launched Hosn, a fatwa reference platform drawing on what it
 
 </div>
 
-## Eswatini
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Placing on the Ayre Index of AI readiness</p>
+<p class="monthly-story__name">Map of jobs exposed to artificial intelligence, senator's proposal</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Eswatini risks missing E1.2bn AI economic opportunity – study](https://times.co.sz/47905/business/eswatini-risks-e1-2bn-ai-economic-opportunity-study/)** — Times of Eswatini, 6 November 2026
+**[النائب حازم الجندى: الذكاء الاصطناعي يعيد تشكيل سوق العمل.. والحكومة مطالبة بخطة لحماية الوظائف](https://www.youm7.com/story/2026/12/30/النائب-حازم-الجندى-الذكاء-الاصطناعي-يعيد-تشكيل-سوق-العمل-والحكومة/7673929)** — Youm7, 30 December 2026
 
-The Ayre Index, launched at the Commonwealth Heads of Government Meeting and reported on 6 November 2026, ranks Eswatini 52nd of 56 countries. It scores 36.9 out of 100 against a benchmark of 53. The study puts the AI opportunity at about E1.23 billion over a decade. It records youth unemployment of 52.6%, the highest of the 56.
+Egyptian senator Hazem el-Gendy called for a government plan to protect jobs as artificial intelligence changes the labour market. He wants exposed occupations mapped, retraining offered and duties placed on firms that automate.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Egyptian Climate Insights Platform (ECIP)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[دراسة حول دور الذكاء الاصطناعي في تعزيز قدرة مصر على مواجهة تغيرات المناخ](https://www.youm7.com/story/2026/12/31/دراسة-حول-دور-الذكاء-الاصطناعي-في-تعزيز-قدرة-مصر-على/7675239)** — Youm7, 31 December 2026
+
+Egypt's Cabinet Information and Decision Support Center held a workshop on the results of a study. The study covers the role of AI in adapting to and mitigating climate change.
 
 </div>
 
 </div>
 
 ## Ethiopia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Addis AI speech and language models</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Avec Addis AI, l’Ethiopien Biniyam Daniel transcrit et vocalise sept langues africaines](https://www.wearetech.africa/fr/fils/tech-stars/avec-addis-ai-l-ethiopien-biniyam-daniel-transcrit-et-vocalise-sept-langues-africaines)** — wearetech.africa, 24 November 2026
-
-Ethiopia's Addis AI, founded in 2023, builds speech and text models for seven African languages. They include Amharic, Afaan Oromo, Tigrinya, Swahili, Hausa, Sidama and Wolaytta. Its tools transcribe speech, voice text with 56 synthetic voices and generate Amharic and Afaan Oromo text.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -941,93 +491,23 @@ The Mohamed bin Zayed Foundation for Humanity announced US$135 million on 26 Nov
 
 </div>
 
-## Gabon
+
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Obone AI Fang-language translation platform</p>
+<p class="monthly-story__name">AI Institute memoranda with four institutions</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[DIPLOMATIE CULTURELLE : OBONE AI valorise la langue fang à l’OIF](https://diplomatie.gouv.ga/diplomatie-culturelle-obone-ai-valorise-la-langue-fang-a-loif/)** — Ministère des Affaires Etrangeres et de la Coopération, Chargé de l'Intégration et de la Diaspora, 9 November 2026
+**[Ethiopian AI Institute signs collaboration agreements with four institutions to strengthen national AI ecosystem](https://techreviewafrica.com/news/9089/ethiopian-ai-institute-signs-collaboration-agreements-with-four-institutions-to-strengthen-national-ai-ecosystem)** — Tech Review Africa, 31 December 2026
 
-Gabon presented OBONE AI at an OIF workshop on language models in November 2026. The tool understands and answers in Fang. Backed by the Gabonese Scientific Committee for AI Research, it translates French and English content.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Gabon's Melba Orlie Nzang Meyo Develops AI Interpreter for Fang Language Speakers](https://www.wearetech.africa/en/fils-uk/tech-stars/gabons-melba-orlie-nzang-meyo-develops-ai-interpreter-for-fang-language-speakers)** — We are Tech, 18 November 2026
-
-Gabonese start-up ZAIA offers Obone AI, which translates between French, English and Fang in text and speech. Melba Orlie Nzang Meyo founded the company. The tool, launched in 2025, is meant to help Fang speakers reach health, education and government information.
+Ethiopia's AI Institute signed four cooperation memoranda. The partners are Addis Media Network, Sadar Technology, NetApp Network Technologies and Yagout Pay.
 
 </div>
 
 </div>
 
 ## Ghana
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Automated road-traffic enforcement</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ghana : la police déploie des caméras connectées pour automatiser le contrôle routier](https://www.wearetech.africa/fr/fils/actualites/tech/ghana-la-police-deploie-des-cameras-connectees-pour-automatiser-le-controle-routier)** — wearetech.africa, 2 November 2026
-
-Ghana Police's TraffiTech-GH camera enforcement system went live on 1 November 2026, starting with speeding on crash-prone routes. The Motor Traffic and Transport Department reviews offences captured by fixed, vehicle-mounted and laser devices and notifies drivers by SMS. Drivers have 14 days to pay by mobile money or card, or to contest the fine.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Traffitech records 13,699 offences, GH¢4m fines in first week – Interior Minister](https://www.myjoyonline.com/traffitech-records-13699-offences-gh%c2%a24m-fines-in-first-week-interior-minister/)** — MyJoyOnline, 26 November 2026
-
-Ghana's interior minister said the TraffiTech-GH system recorded 13,699 offences in its first week, with fines of nearly GH¢4 million. He reported fewer road crashes. The system enforces speed limits only at present.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Road crashes fell 29.6% in November after TraffiTech-GH rollout – Muntaka](https://www.myjoyonline.com/road-crashes-fell-29-6-in-november-after-traffitech-gh-rollout-muntaka/)** — MyJoyOnline, 9 December 2026
-
-Ghana's interior minister told Parliament that road crashes fell 29.6% in November 2026 against November 2025. This was the first month of the TraffiTech-GH automated enforcement system. It logged over 100,000 offences, but only about 26% of fines had been paid.
-
-</div>
-
-
-<div class="bulletin-item" markdown="1">
-
-**[Mahama orders TraffiTech mobile units onto highways to clamp down on speeding ahead of Christmas](https://www.myjoyonline.com/mahama-orders-traffitech-mobile-units-onto-highways-to-clamp-down-on-speeding-ahead-of-christmas/)** — MyJoyOnline, 23 December 2026
-
-President Mahama wants mobile TraffiTech speed units on Ghana's main highways. He said he had asked for them for the Christmas season.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Road crashes decline by 29.6 per cent in November - MTTD](https://gna.org.gh/2026/12/road-crashes-decline-by-29-6-per-cent-in-november-mttd/)** — Ghana News Agency, 23 December 2026
-
-Ghana's police say road crashes fell 29.6% year on year in November 2026, from 1,385 to 975. They attribute the drop to TrafficTech-GH, an automated traffic enforcement system.
-
-</div>
-
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">FEF-AI4SD project (French Embassy, KNUST, Ghana Atomic Energy Commission)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[FEF-AI4SD Project Closes After Two Years of Transformative Impact](https://rail.knust.edu.gh/fef-ai4sd-project-closes-after-two-years-of-transformative-impact/)** — Responsible Artificial Intelligence Lab, KNUST, 17 November 2026
-
-KNUST's Responsible AI Lab reported in November 2026 that a two-year AI project backed by France had ended. It produced assistive technologies for people with disabilities, as well as tools for crop disease detection and electricity demand forecasting.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1076,6 +556,39 @@ UNDP and the World Health Organization are testing how ready Ghana's health syst
 Emerson Collective, Google.org, the Global Fund and the Gates Foundation launched AI Collaborative: Health, a USD 40 million fund. It pays for AI tools aimed at problems set by health workers and officials. The health ministries of Ghana and Malawi are partners.
 
 </div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Automated road-traffic enforcement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Road crashes fell 29.6% in November after TraffiTech-GH rollout – Muntaka](https://www.myjoyonline.com/road-crashes-fell-29-6-in-november-after-traffitech-gh-rollout-muntaka/)** — MyJoyOnline, 9 December 2026
+
+Ghana's interior minister told Parliament that road crashes fell 29.6% in November 2026 against November 2025. This was the first month of the TraffiTech-GH automated enforcement system. It logged over 100,000 offences, but only about 26% of fines had been paid.
+
+</div>
+
+
+<div class="bulletin-item" markdown="1">
+
+**[Mahama orders TraffiTech mobile units onto highways to clamp down on speeding ahead of Christmas](https://www.myjoyonline.com/mahama-orders-traffitech-mobile-units-onto-highways-to-clamp-down-on-speeding-ahead-of-christmas/)** — MyJoyOnline, 23 December 2026
+
+President Mahama wants mobile TraffiTech speed units on Ghana's main highways. He said he had asked for them for the Christmas season.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Road crashes decline by 29.6 per cent in November - MTTD](https://gna.org.gh/2026/12/road-crashes-decline-by-29-6-per-cent-in-november-mttd/)** — Ghana News Agency, 23 December 2026
+
+Ghana's police say road crashes fell 29.6% year on year in November 2026, from 1,385 to 975. They attribute the drop to TrafficTech-GH, an automated traffic enforcement system.
+
+</div>
+
+
 
 </div>
 
@@ -1179,31 +692,9 @@ Ghana's government is considering artificial intelligence to locate gold deposit
 
 <div class="bulletin-item" markdown="1">
 
-**[Guinea Introduces Restrictions on AI Use in Election Media Coverage](https://apva.africa/guinea-introduces-restrictions-on-ai-use-in-election-media-coverage/)** — APVA, 16 November 2026
-
-Guinea's media regulator, the Haute Autorité de la Communication (HAC), signed election coverage rules on 6 November 2026. They bar irresponsible use of AI to distort information or manipulate candidates' statements. The rules cover the regional polls of 29 November and senatorial elections of 20 December 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Sénatoriales du 20 décembre : la HAC fixe les règles de la campagne médiatique](https://guineenews.org/2026/12/02/senatoriales-du-20-decembre-la-hac-fixe-les-regles-de-la-campagne-mediatique/)** — Guinéenews, 2 December 2026
 
 Guinea's media authority, the HAC, adopted campaign coverage rules on 1 December 2026 for the 20 December Senate elections. They ban manipulating candidates' words or information through uncontrolled use of artificial intelligence. Penalties can include immediate suspension from the campaign.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Yewtin Pular translator (Sindain)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Yewtin est en ligne](https://fr.linkedin.com/posts/sindain_yewtin-sindain-guin%C3%A9e-activity-7531912581846839296-mF2S)** — Sindain, 27 November 2026
-
-The Sindain team launched Yewtin, a free AI translation tool between Pular, French and English, in November 2026. A Pular voice feature is still being validated, and the team says other Guinean languages will follow.
 
 </div>
 
@@ -1241,96 +732,7 @@ Orange Guinée held a hackathon final on 17 December 2026 on collecting voice re
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Google DeepMind and Fab AI teacher tools partnership</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Empowering Educators and Learners in Sub-Saharan Africa](https://blog.google/intl/en-africa/company-news/outreach-and-initiatives/empowering-educators-and-learners-in-sub-saharan-africa-2026/)** — Google, 4 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
-
-Google DeepMind and Fab AI will build open Gemma-based AI tools for teachers in Kenya, Ghana and South Africa, Google announced. Google.org and the Gates Foundation fund the work, which first targets up to 500 teachers and 15,000 students. Google also opened its AI Educator Series in South Africa with SACE.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">WayaWaya Banking</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya's WayaWaya partners with Choice Bank to launch AI-powered banking services](https://techcabal.com/2026/11/06/wayawaya-partners-choice-bank/)** — TechCabal, 6 November 2026
-
-Kenyan fintech WayaWaya announced a partnership with Choice Bank on 6 November 2026 to offer AI-personalised banking. The microfinance bank provides the regulated accounts, multi-currency holding and transfers. WayaWaya's AI reads customers' transaction patterns to shape the interface.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">High Court petition on the absence of AI regulation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Court puts State on notice over use of AI in public services](https://nation.africa/kenya/news/court-puts-state-on-notice-over-use-of-ai-in-public-services--5671740)** — Daily Nation, 15 November 2026
-
-Kenya's High Court gave the government six months to complete a national policy and legal framework for the use of artificial intelligence. Justice Edward Muriithi declined to order Parliament to enact legislation within 90 days.
-
-</div>
-
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Mahakama AI judicial research tool</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mahakama AI: Judiciary pilots AI tool to tackle chronic case backlog](https://www.the-star.co.ke/news/2026-11-19-judiciary-pilots-ai-tool-to-tackle-case-backlog)** — The Star, 19 November 2026
-
-In November 2026 Kenya's Judiciary reported piloting Mahakama AI, an internal legal research tool for judges. By end-June 2026, 579,954 cases were pending, 341,412 of them for over three years. It had 244 legal researchers in post against an approved 650.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">African Next Voices Kenyan speech corpus</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Why Does Voice AI Still Struggle With Kenyans' Speech?](https://spectrum.ieee.org/swahili-speech-recognition)** — IEEE Spectrum, 24 November 2026
-
-A March 2026 preprint put the word-error rate for read Swahili speech at 3.24%. Models make more errors when Kenyans mix Swahili and English, use Sheng slang or speak amid noise. New datasets cited include African Next Voices, with 9,000 hours, and Google's Waxal, with 11,000.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Kenya Artificial Intelligence Bill 2026</p>
-
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenyan Senate Committee Recommends Shelving AI Bill in Favour of National Policy](https://iafrica.com/kenyan-senate-committee-recommends-shelving-ai-bill-in-favour-of-national-policy/)** — iAfrica, 4 December 2026
-
-The Senate's ICT committee tabled a report on 7 October 2026. It recommends that the Senate not proceed with the Artificial Intelligence Bill, 2026, until a national AI policy is final. The Bill was listed for second reading on 26 November. No outcome had been published by 1 December.
-
-</div>
-
-
-</div>
-
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Kenya AI and Other Emerging Technologies Policy 2026</p>
-
 
 <div class="bulletin-item" markdown="1">
 
@@ -1343,8 +745,6 @@ Comesa is drafting a regional AI strategy, model policy guidelines and a regulat
 
 </div>
 
-
-
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Privacy-preserving AI training for the national AI accelerator (UNDP and FLock.io)</p>
@@ -1356,6 +756,21 @@ Comesa is drafting a regional AI strategy, model policy guidelines and a regulat
 UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerator. The teams work on payments, digital identity, supply-chain traceability, data privacy, and AI and decentralised cloud. Projects include a programme tracker for 22 municipalities with the UN Joint Office in Cabo Verde and a privacy-preserving AI training pilot in Kenya. Pilots run from December 2026 to June 2027.
 
 </div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kenya Artificial Intelligence Bill 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenyan Senate Committee Recommends Shelving AI Bill in Favour of National Policy](https://iafrica.com/kenyan-senate-committee-recommends-shelving-ai-bill-in-favour-of-national-policy/)** — iAfrica, 4 December 2026
+
+The Senate's ICT committee tabled a report on 7 October 2026. It recommends that the Senate not proceed with the Artificial Intelligence Bill, 2026, until a national AI policy is final. The Bill was listed for second reading on 26 November. No outcome had been published by 1 December.
+
+</div>
+
 
 </div>
 
@@ -1401,6 +816,8 @@ The Kenya AI Accelerator Programme showcased 20 AI use cases from local develope
 </div>
 
 </div>
+
+
 
 <div class="monthly-story" markdown="1">
 
@@ -1464,56 +881,6 @@ Econet Telecom Lesotho launched EcoAI Tokens in December 2026. Customers pay wit
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Labour ministry integrated AI-supported platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[وزارة العمل والتأهيل تستعد لتشغيل منصتها الشاملة وتوحيد بياناتها ](https://lana.gov.ly/post.php?id=369567&lang=ar)** — Libyan News Agency (LANA), 8 November 2026
-
-Libya's Ministry of Labour and Rehabilitation said on 8 November 2026 that its digital platform is ready for web use, with iOS and Android versions to follow. The minister ordered staff data registration to be completed so that the platform's unified database can go live. The implementer is Nasr Global IT.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[وزارة العمل والتأهيل تطلق تطبيق «المنصة الشاملة»](https://www.labour.gov.ly/media/news/46)** — Ministry of Labour and Rehabilitation (Libya), 21 December 2026
-
-Libya's labour ministry launched an app through which its staff file leave, promotion, attendance and other requests. The ministry described this as a first phase before wider digital services.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Media content monitoring authority guide to AI use</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[توصيات بسن تشريعات رقمية ومواجهة التضليل - مؤتمر الاعلام بجامعة الزيتونة يضع خارطة طريق لمواكبة الذكاء الاصطناعي](https://lana.gov.ly/post.php?id=369901&lang=ar)** — وكالة الأنباء الليبية (وال), 12 November 2026
-
-Libya's General Authority for Media Content Monitoring is drafting a guide on AI use in media. Its head, Jalal Othman, told the state news agency in November 2026 that monitors had recorded fabricated images. He said the media code of conduct bans deepfakes.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Diwan Bot (Audit Bureau AI model)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[المحاسبة يستعرض تجربته في توظيف الذكاء الاصطناعي في العمل الرقابي](https://lana.gov.ly/post.php?id=371017&lang=ar)** — وكالة الأنباء الليبية (LANA), 28 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
-
-Libya's Audit Bureau presented version 2 of its Diwan Bot AI platform in Tunis on 28 November 2026. The workshop ran alongside the 71st ARABOSAI executive meeting. Under an agreement between the two bodies, the platform has been installed at Tunisia's Court of Accounts as Sanad.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">UNESCO AI readiness assessment (RAM 2.0)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1540,21 +907,21 @@ Libya's telecom and IT expo runs from 14 to 19 December 2026. New Generation Tec
 
 </div>
 
-## Madagascar
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Customs e-Tariff platform and chatbot</p>
+<p class="monthly-story__name">Labour ministry integrated AI-supported platform</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Madagascar et l'intelligence artificielle : ou en est le pays](https://enda-madagascar.org/madagascar-intelligence-artificielle-2026/)** — ENDA Madagascar, 16 November 2026
+**[وزارة العمل والتأهيل تطلق تطبيق «المنصة الشاملة»](https://www.labour.gov.ly/media/news/46)** — Ministry of Labour and Rehabilitation (Libya), 21 December 2026
 
-Madagascar's customs service runs an e-Tariff platform and a round-the-clock chatbot, presented in May 2025. The World Bank-funded Asan'ai programme aims to train 1,300 young people in AI and data by May 2027. The Mihary project offers USD 15,000 in support to young entrepreneurs and start-ups (16 November 2026).
+Libya's labour ministry launched an app through which its staff file leave, promotion, attendance and other requests. The ministry described this as a first phase before wider digital services.
+
+</div>
 
 </div>
 
-</div>
+## Madagascar
 
 <div class="monthly-story" markdown="1">
 
@@ -1579,28 +946,6 @@ Madagascar told the World Artificial Intelligence Cooperation Organization counc
 </div>
 
 ## Malawi
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">luso-mt Chichewa and Tumbuka translation models (Rexplore Research Labs)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[luso-mt: Technical Report](https://rexplore.ai/reports/luso-mt-technical-report.pdf)** — Rexplore Research Labs, 25 November 2026
-
-Rexplore Research Labs of Lilongwe published a technical report on 25 November 2026 on its luso-mt translation models for Chichewa and Tumbuka. It sets out the compact models' sizes and test scores, built for use on devices.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[luso-mt-3b: 2.9B-Parameter Model for Chichewa and Tumbuka Translation](https://www.linkedin.com/posts/rexplore-ai_luso-mt-technical-report-activity-7532162821758021633-4VGW)** — Rexplore Labs, 27 November 2026
-
-Rexplore Labs released luso-mt-3b, a 2.9B-parameter model translating between English, Chichewa and Tumbuka, in November 2026. It is free under Apache-2.0, including for commercial use. The company reports better scores than Meta's NLLB-200 600M in three of four directions.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1694,22 +1039,6 @@ The cooperative finance confederation CIF gave its regional hackathon prize to Y
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Employment agency AI job-matching platforms</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[وكالة «تشغيل»: 3 منصات بالذكاء الاصطناعي و4 برامج للإدماج المهني](https://madar.mr/mauritanie/mauritania-techghil-employment-agency-launches-ai-job-platforms-four-integration-programmes-20261126)** — Madar, 26 November 2026
-
-Mauritania's employment agency Techghil launched three AI-based job-matching platforms on 26 November 2026. It also launched a skills-assessment platform and four professional-integration programmes. The employment minister said human oversight stays in assessment and selection.
-
-</div>
-
-</div>
-
-
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">LexCivis legal procedures assistant (SANAD-MR)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1723,21 +1052,6 @@ Mauritania's SANAD-MR team won the ITU AI for Good Lab Hackathon, announced in D
 </div>
 
 ## Mauritius
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AI-powered personalised learning platform for the education sector</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Expression of Interest (EOI) for the project "AI-Powered Personalised Learning Platform for the Education Sector"](https://education.govmu.org/Communique/2026/Press%20Communique%20EOI%20AI.pdf)** — Ministry of Education and Human Resource, 6 November 2026
-
-Mauritius's education ministry invited expressions of interest on 6 November 2026 for an AI-powered personalised learning platform. Technology firms and foreign providers with authorised local representatives could respond by 20 November 2026.
-
-</div>
-
-</div>
-
 
 <div class="monthly-story" markdown="1">
 
@@ -1809,89 +1123,21 @@ A consultant argues that AI can make compliance look rigorous without improving 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kevin, Mauritius Telecom AI voice agent</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Personnalités 2026 (Technologies de l’information et de la Communication) : Veemal Gungadin : le maillon fort](https://lexpress.mu/s/veemal-gungadin-le-maillon-fort-566321)** — L'Express (Maurice), 30 December 2026
+
+L'Express profiles Mauritius Telecom chief executive Veemal Gungadin as a 2026 figure in information technology. It highlights the planned Mauritius Africa-Asia Cable with Google, an AI and cybersecurity training portal and a Creole voice agent.
+
+</div>
+
+</div>
+
 ## Morocco
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Customs big-data and AI project with the Korea Customs Service</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Morocco, Korea Advance Customs Cooperation on AI, Digitalization](https://www.moroccoworldnews.com/2026/11/345265/morocco-korea-advance-customs-cooperation-on-ai-digitalization/)** — Morocco World News, 6 November 2026
-
-Morocco World News reported on 6 November 2026 that Moroccan customs (ADII) and the Korea Customs Service have entered the final phase of a joint project. It began in May 2026 and is run by the Korean firm Okestro. It covers big data and AI for revenue management and digital governance, according to an ADII statement.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Sovereign AI data and public-services programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ahmed Rahhou annonce une IA en darija en commission parlementaire](https://telquel.ma/instant-t/2026/11/10/ahmed-rahou-annonce-une-ia-en-darija-en-commission-parlementaire_2017563/)** — TelQuel, 10 November 2026
-
-Morocco's minister for AI, digital transition and administrative reform, Ahmed Rahhou, presented his department's AI projects to a parliamentary committee on 10 November 2026. Reports by Al3omk and Alyaoum24, relayed by TelQuel, list voice services in Darija, a first open-source national language model and a speech-recognition model built with Mistral. The ministry expects to launch the programme in 2027.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Morocco develops national AI roadmap as government seeks to regulate technology use](https://en.hespress.com/148882-morocco-develops-national-ai-roadmap-as-government-seeks-to-regulate-technology-use.html)** — Hespress English, 10 November 2026
-
-Morocco's AI, Digital Transition and Administrative Reform Ministry presented its 2027 budget to the House of Representatives' Interior Committee on 10 November 2026. For sovereign AI services, it is structuring about 2,800 administrative procedures, nearly 10,000 legal texts and a first national corpus of 85,000 documents. Its data programme covers 10,000 hours of transcribed Darija audio and the roughly 90,000-text Adala legal base. It has opened four Jazari institutes.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[بـ”الدارجة” ولجميع المغاربة.. الحكومة توظف الذكاء الاصطناعي لتبسيط 2800 مسطرة إدارية](https://al3omk.com/1208688.html)** — Al3omk, 10 November 2026
-
-Ahmed Rahhou is Morocco's Minister of AI, Digital Transition and Administrative Reform. On 10 November 2026 he presented his ministry's 2027 sub-budget to the House of Representatives' Interior Committee. He said the ministry is using AI to find which of about 2,800 administrative procedures can be simplified. Al3omk reports he also said the 1918–2026 Official Gazette archive will be opened to AI tools to speed legal drafting and research.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[لتحديث إدارته.. المغرب يراهن على إصدار أول نموذج لغوي وطني مفتوح المصدر](https://ar.telquel.ma/%d9%84%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d8%a5%d8%af%d8%a7%d8%b1%d8%aa%d9%87-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d8%b1%d8%a7%d9%87%d9%86-%d8%b9%d9%84%d9%89-%d8%a5%d8%b5%d8%af%d8%a7%d8%b1-%d8%a3/)** — TelQuel Arabi, 6 December 2026
-
-Morocco's digital transition ministry plans to release the country's first national open-source language model in 2027, according to its draft budget presented to a parliamentary committee. The plan also includes a voice version of the Idarati administrative portal. Investment appropriations for 2027 are about MAD 1.079 billion.
-
-</div>
-
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Financial intelligence authority AI-assistant platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Renseignement financier : L'ANRF intègre l'IA pour améliorer son capital informationnel](https://aujourdhui.ma/economie/renseignement-financier-lanrf-integre-lia-pour-ameliorer-son-capital-informationnel)** — Aujourd'hui le Maroc, 11 November 2026
-
-Morocco's National Financial Intelligence Authority (ANRF) launched a tender, reported on 11 November 2026, for a secure AI-assistant platform. It must work in Arabic, French and English and include a legal assistant from launch. The authority wants control of its data and models, and capacity for at least 100 simultaneous users.
-
-</div>
-
-</div>
-
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Judicial council circular 26/49 on AI use in courts</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Morocco’s Judicial Council issues guidelines on AI use in courts, warns against reliance on automated decisions](https://en.hespress.com/150253-moroccos-judicial-council-issues-guidelines-on-ai-use-in-courts-warns-against-reliance-on-automated-decisions.html)** — Hespress English, 30 November 2026
-
-Morocco's Supreme Council of the Judiciary issued circular 26/49 on the use of AI in courts on 30 November 2026. The circular says AI must remain an assistive tool and must not replace judges. It stresses verification of outputs and protection of personal data and the confidentiality of files. The council is working with the public prosecution and the justice ministry on an integrated information system with a national judicial database. The circular coincided with a study day held with UNESCO and CEPEJ.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1926,6 +1172,21 @@ Morocco's cybersecurity authority has published a guide to using AI in public ad
 Morocco's Lalla Salma Foundation and the International Agency for Research on Cancer plan a breast cancer study. It will test portable ultrasound and AI for early detection. A May 2026 assessment found 2.6% of screened women referred for diagnosis. The expected range was 5% to 7%.
 
 </div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Sovereign AI data and public-services programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[لتحديث إدارته.. المغرب يراهن على إصدار أول نموذج لغوي وطني مفتوح المصدر](https://ar.telquel.ma/%d9%84%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d8%a5%d8%af%d8%a7%d8%b1%d8%aa%d9%87-%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d8%b1%d8%a7%d9%87%d9%86-%d8%b9%d9%84%d9%89-%d8%a5%d8%b5%d8%af%d8%a7%d8%b1-%d8%a3/)** — TelQuel Arabi, 6 December 2026
+
+Morocco's digital transition ministry plans to release the country's first national open-source language model in 2027, according to its draft budget presented to a parliamentary committee. The plan also includes a voice version of the Idarati administrative portal. Investment appropriations for 2027 are about MAD 1.079 billion.
+
+</div>
+
 
 </div>
 
@@ -1976,35 +1237,6 @@ Morocco's customs administration uses AI risk analysis to select import declarat
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">AI for Early Action (AIRA) hotline surveillance tool</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AI for Early Action in Mozambique (AIRA): early findings from the first year](https://hss.afro.who.int/events/resources/ai-for-early-action-mozambique.pdf)** — VillageReach, 2 November 2026
-
-A first-year review published in November 2026 describes an AI system that reads calls to Mozambique's health hotline for signs of outbreaks and rumours. Ministry staff check every possible alert, and the Health Ministry owns the data. Callers' names and numbers are not used.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Commonwealth youth AI readiness index score</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Study Projects US$324M Boost to Mozambique’s GDP from AI Over the Next Decade - Consulting.co.mz | Business Consulting, Procurement & Audit in Mozambique](https://consulting.co.mz/study-projects-us324m-boost-to-mozambiques-gdp-from-ai-over-the-next-decade/)** — Consulting.co.mz, 6 November 2026
-
-The 2026 Ayre Index, reported on 6 November 2026, ranks Mozambique 44th of 56 Commonwealth countries on youth readiness for AI. It scores 38.9 out of 100 against a threshold of 53. The study projects AI could add US$324 million to GDP over ten years. It cites electricity access of 36.9% and internet use of 35% among young people.
-
-</div>
-
-</div>
-
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">CATfrica platform for Mozambican languages in AI</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2031,52 +1263,7 @@ Ten African states are founding members of the World Artificial Intelligence Coo
 
 </div>
 
-## Namibia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Placing on the Ayre Index of AI readiness</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Namibia Could Gain US$219 Million from AI, but Youth Face Readiness Challenges - Namibia Daily News](https://namibiadailynews.info/namibia-could-gain-us219-million-from-ai-but-youth-face-readiness-challenges/)** — Namibia Daily News, 10 November 2026
-
-The Ayre Think Tank's 2026 Commonwealth Youth AI Readiness Index ranks Namibia 36th of 56 countries, with 42.7 out of 100, Namibia Daily News reported on 10 November 2026. The index estimates AI could add US$219m to GDP over ten years in a moderate scenario. It records youth unemployment of 47% and electricity access of 59.3%.
-
-</div>
-
-</div>
-
 ## Nigeria
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National AI Glossary Project</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Google Opens New Opportunity for Nigerians to Teach AI Yoruba, Igbo, Hausa and Pidgin](https://www.nigeriastartupact.ng/google-opens-new-opportunity-for-nigerians-to-teach-ai-yoruba-igbo-hausa-and-pidgin/)** — Nigeria Startup Act, 10 November 2026
-
-Data Science Nigeria, with Google support, opened registration for contributors to a National AI Glossary Project, reported on 10 November 2026. The project builds AI language resources in Yoruba, Igbo, Hausa and Nigerian Pidgin. The call states no payment or grant.
-
-</div>
-
-</div>
-
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Ubini Edo-language corpus</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[From tonal markings to XML files: How Ubini is teaching machines to speak Edo language](https://techcabal.com/2026/11/17/ubini-teaching-machines-to-understand-edo/)** — TechCabal, 17 November 2026
-
-Ubini, a bootstrapped Nigerian company founded in 2024, is building a digital corpus of Edo oral histories, recipes and cultural heritage. It has interviewed about 20 people and transcribed more than 20 hours of recordings. The aim is machine-readable data for language technology. TechCabal notes that few of Africa's more than 2,000 languages have the digital resources needed for AI.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2180,34 +1367,6 @@ Abuja retailer ValueMart is piloting Sorveo's AI video surveillance in two super
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Agentic AI proofs of concept on government platforms</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[RAIA seeks firms for agentic AI proofs of concept on Mbaza, IremboAI and Kubaka](https://www.updatesrw.tech/posts/5e8fc595-42bb-43e2-92c8-1cdae355fe51)** — Updaterw, 8 November 2026
-
-The Rwanda AI Agency invited bids for agentic-AI proofs of concept on three government platforms, as reported on 8 November 2026. They are Mbaza for complaints, IremboAI for licensing and Kubaka for building permits. The World Bank finances the work, due to start in late March 2027.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Chidi AI learning companion and educator AI training pilot</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Rwanda tests AI education tool](https://itweb.africa/article/rwanda-tests-ai-education-tool/kLgB17ezQr2M59N4)** — ITWeb Africa, 27 November 2026
-
-One year into a partnership between ALX, Anthropic and Rwanda's Ministry of Education, 85% of a first cohort of 146 teachers had completed AI Career Essentials training. Up to 2,000 educators are to follow. Findings from the pilot are to inform Rwanda's national policy on AI in education.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Cloud and AI model services procurement</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2249,90 +1408,6 @@ The African Youth Survey 2026 found that 57 per cent of young Rwandans use AI da
 </div>
 
 ## Senegal
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Data protection commission position on manipulated media</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Escroqueries par intelligence artificielle : la CDP appelle à la vigilance face au clonage de voix et aux deepfakes](https://cdp.sn/actualites/52517c7a-0431-45a3-b40b-48f28bc2e965)** — Commission de Protection des Données Personnelles (Senegal), 5 November 2026
-
-Senegal's data protection commission (CDP) warned on 5 November 2026 of rising AI scams using voice cloning and deepfakes. It says a person's voice and image are personal data under Law 2008-12. Copying them with AI without consent is unlawful processing, it says. It advises people to call back on a known number.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Statistics agency machine-learning targeting of poor households</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Why Africa's data future depends on NSO leadership](https://www.data4sdgs.org/blog/why-africas-data-future-depends-nso-leadership)** — Global Partnership for Sustainable Development Data, 11 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Heads of national statistics offices at the tenth Statistical Commission for Africa, held in Addis Ababa in October 2026, welcomed a proposed African NSO Leadership Exchange Platform. They agreed to build it into the STATAFRIC and PARIS21 leadership programmes. Ghana Statistical Service reported data-sharing agreements with 25 ministries, departments and agencies.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National framework for anticipating AI in the world of work</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mamadou Lamine Dianté suggère un cadre d’anticipation et d’accompagnement de l’IA - APS](https://aps.sn/mamadou-lamine-diante-suggere-un-cadre-danticipation-et-daccompagnement-de-lia/)** — Agence de presse sénégalaise (APS), 12 November 2026
-
-Senegal's Minister of the Civil Service, Mamadou Lamine Dianté, proposed on 12 November 2026 that the State, employers and unions draw up a national framework on AI at work, APS reported. The minister made the proposal at a workshop held with the Konrad Adenauer Foundation. The framework would cover changes in jobs and skills, training and workers' rights.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Tax and customs data-science use cases (Data Governance in Africa)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Data Governance in Africa – Supporting development-oriented and human-centric data regulation, use and infrastructure in Africa](https://www.expertisefrance.fr/en/projects/data-governance-africa-supporting-development-oriented-and-human-centric-data-regulation)** — Expertise France, 17 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Expertise France's project page describes its part in the Data Governance in Africa Initiative. The EU funds the programme with EUR 60 million under its Global Gateway strategy. Expertise France supports Earth Observation labs with the Kenya Space Agency and AI work for agritech startups. It also builds data and AI tools for customs and tax authorities in Benin, Côte d'Ivoire and Senegal.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Orange open-weight Wolof language models</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Orange Releases Five Open-Weight AI Models for Wolof Language](https://techafricanews.com/2026/11/18/orange-releases-five-open-weight-ai-models-for-wolof-language/)** — Tech Africa News, 18 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-Orange released five open-weight large language models for Wolof on Hugging Face, in five sizes, free for non-commercial use. They were trained on public datasets machine-translated into Wolof, with no Orange corporate data. Orange said it will join a coalition of more than 60 organisations working on linguistic diversity in AI.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Sprout AI climate-information chatbot (ANACIM)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[L’ANACIM renforce l’accès à l’information climatique grâce aux outils numériques](https://anacim.sn/spip.php?article2121=)** — ANACIM, 24 November 2026
-
-Senegal's meteorological agency held a workshop on 24 November 2026, under a Mercy Corps project, on two digital tools. One is a data platform for agriculture and climate information. The other is an AI chatbot on WhatsApp for farmers and herders.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2398,152 +1473,21 @@ The cooperative finance confederation CIF gave its regional hackathon prize to Y
 
 </div>
 
-## Somalia
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">MAAN AI SMS chat service (Telesom, Somaliland)</p>
+<p class="monthly-story__name">Senegal country node for AI-enabled health surveillance (WHO Regional Office for Africa)</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Launching Innovation. Sharing Insights. Inspiring Tomorrow’s Leaders. Somaliland Tech Expo 2026](https://www.linkedin.com/posts/eng-cabdirisaaq-xuseen-guled_somalilandtechexpo2026-maanai-telesom-activity-7523280845084954625-FGOy)** — Abdirizak Hussein (LinkedIn), 3 November 2026
+**[Hybrid, sovereignty-respecting data infrastructure for AI-enabled public health surveillance in Africa: a perspective from the World Health Organization Regional Office for Africa](https://www.frontiersin.org/journals/digital-health/articles/10.3389/fdgth.2026.2075115/abstract)** — Frontiers in Digital Health, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Telesom launched MAAN AI at the Somaliland Tech Expo 2026, according to a participant's post of 3 November 2026. The service offers AI chat by SMS without an internet connection, and the post calls it Somaliland's first.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National AI Hub at the SIMAD AI Institute</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[SIMAD University Breaks Ground on Building to Host Somalia's National AI Hub](https://www.dawan.africa/news/simad-university-breaks-ground-on-building-to-host-somalias-national-ai-hub)** — Dawan Africa, 6 November 2026
-
-SIMAD University laid the foundation stone on 5 November 2026 for a building to host Somalia's National AI Hub. The hub links four universities; the minister of communications and technology laid the stone with the rector, Dawan Africa reports. Hadiid Group is building the ground-plus-five steel structure.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">COP31 pledge on AI as part of the climate solution</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Can AI data centres help power underserved African communities?](https://www.climatechangenews.com/2026/11/16/can-ai-data-centres-help-power-underserved-african-communities/)** — Climate Home News, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Somalia, Uganda and Sierra Leone endorsed the COP31 presidency's voluntary pledge on AI and climate at the UN climate summit in Antalya on 16 November 2026. Nine countries and more than 40 companies had signed it. Signatories commit to powering AI infrastructure sustainably, and the pledge calls for computing access for developing countries.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">OGAAL SIMAD Chat university assistant</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Official Launch of OGAAL SIMAD Chat](https://ai.simad.edu.so/official-launch-of-ogaal-simad-chat/)** — SIMAD AI Institute, 16 November 2026
-
-SIMAD AI Institute in Mogadishu announced OGAAL SIMAD Chat, an AI assistant that answers questions about university services. The assistant was launched on 3 September 2026 for students and other members of SIMAD University.
+A paper from the World Health Organization's African regional office proposes keeping raw health surveillance data in national nodes linked to a regional cloud hub. It reports that Senegal's first node supports malaria forecasting.
 
 </div>
 
 </div>
 
 ## South Africa
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Google DeepMind and Fab AI teacher tools partnership</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Empowering Educators and Learners in Sub-Saharan Africa](https://blog.google/intl/en-africa/company-news/outreach-and-initiatives/empowering-educators-and-learners-in-sub-saharan-africa-2026/)** — Google, 4 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
-
-Google DeepMind and Fab AI will build open Gemma-based AI tools for teachers in Kenya, Ghana and South Africa, Google announced. Google.org and the Gates Foundation fund the work, which first targets up to 500 teachers and 15,000 students. Google also opened its AI Educator Series in South Africa with SACE.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Placing on the Ayre Index of youth AI readiness</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Training partnerships spur SA’s youth AI readiness](https://www.itweb.co.za/article/training-partnerships-spur-sas-youth-ai-readiness/kYbe97XbjB2qAWpG)** — ITWeb South Africa, 6 November 2026
-
-ITWeb reported on 6 November 2026 that South Africa ranks 13th of 56 Commonwealth countries, with 56.8 points. The ranking is in the inaugural Ayre Index of youth AI readiness from the Ayre Think Tank. South Africa is second among African members after Mauritius, which ranks eighth. In the index's evidence, 88.2% of young South Africans expected to use AI for education or work in the next year.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AI use in large organisations (SA AI Index)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[SA AI adoption outpaces business value](https://itweb.africa/article/sa-ai-adoption-outpaces-business-value/xA9PO7NEnaNvo4J8)** — ITWeb Africa, 13 November 2026
-
-The SA AI Index 2026, by World Wide Worx with Altron Digital Business, surveyed 100 decision-makers in October 2026. They work at South African organisations with more than 200 employees. It found 93% use AI, up from 67% in 2025 and 45% in 2024. The share rating its productivity impact as positive fell from 83% to 51%, and the average organisation scores 34.3 out of 100 on the index.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AI adoption rank (technology company index)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[South Africa must seize the opportunities of the AI revolution](https://www.gov.za/blog/south-africa-must-seize-opportunities-ai-revolution)** — South African Government, 16 November 2026
-
-President Ramaphosa is leading a delegation to Silicon Valley to inform South Africa's approach to AI. He cites a Microsoft ranking of South Africa 46th of 147 economies for AI adoption. He wants AI used in education, health and criminal justice.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National AI action plan</p>
-
-
-<div class="bulletin-item" markdown="1">
-
-**[Address by President Cyril Ramaphosa at the conclusion of the Working Visit to Silicon Valley San Jose, United States of America](https://www.presidency.gov.za/address-president-cyril-ramaphosa-conclusion-working-visit-silicon-valley-san-jose-united-states)** — The Presidency of the Republic of South Africa, 20 November 2026
-
-President Ramaphosa closed a Silicon Valley working visit on 20 November 2026 by announcing a national AI action plan within 90 days. A small Presidency-led team will deliver it. He set four priorities: AI in public services, AI infrastructure investment, local AI capability and risk preparedness.
-
-</div>
-
-</div>
-
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Fund for AI start-ups</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ramaphosa bullish on R1bn AI fund plans](https://www.sundaytimes.timeslive.co.za/business/2026-11-28-ramaphosa-bullish-on-ai-fund-plans/)** — TimesLIVE (Sunday Times), 28 November 2026
-
-President Ramaphosa said on 28 November 2026 that South Africa's planned AI fund could draw up to 1 billion rand. He named private investors, venture capital and global lenders as sources. The Industrial Development Corporation would provide capital and government would match Andile Ngcaba's 25 million rand.
-
-</div>
-
-</div>
-
 
 <div class="monthly-story" markdown="1">
 
@@ -2744,20 +1688,6 @@ South Sudan's education and ICT ministries signed an agreement with MTN, Zain an
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Data and AI Authority shared central AI laboratory</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[بنية تحتية لتعزيز تطوير قدرات الذكاء الاصطناعي السودانية](https://www.suna.sd/posts/bny-thty-ltaazyz-lttoyr-kdrat-althkaaa-alastnaaay-alsodany)** — Sudan News Agency (SUNA), 19 November 2026
-
-Sudan's Data and Artificial Intelligence Authority is building a shared AI laboratory for students and researchers, SUNA reported on 19 November 2026. It will run offline on infrastructure hosted in Sudan and serve about 100 users at once. Operation is expected in about three months.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Dialectal AI Sudanese Arabic voice assistant</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2882,35 +1812,6 @@ EDLENS AI, a locally built lesson planning tool, was reported in December 2026 a
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Togo AI Lab</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Un supercalculateur pour accélérer l’innovation technologique, l’intelligence artificielle et la prise de décision stratégique au Togo](https://www.undp.org/fr/togo/actualites/un-supercalculateur-pour-accelerer-linnovation-technologique-lintelligence-artificielle-et-la-prise-de-decision-strategique-au-togo)** — UNDP Togo, 3 November 2026
-
-UNDP says Togo has had a GPU server at the Lomé Data Centre since July 2026, run by Togo AI Lab. It handled 50,200 requests between August and October, and the data stays in Togo.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Placing on the Ayre Index of AI readiness</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[IA : jusqu’à 262 millions de dollars de gain potentiel pour le Togo](https://www.republicoftogo.com/toutes-les-rubriques/eco-finance/ia-jusqu-a-262-millions-de-dollars-de-gain-potentiel-pour-le-togo)** — République Togolaise (republicoftogo.com), 5 November 2026
-
-The Ayre Think Tank published an AI readiness index at the Commonwealth summit in Antigua and Barbuda, reported on 5 November 2026. Togo scored 42.6 out of 100, against a readiness threshold of 53, and ranked 37th of 56 countries. The study puts the ten-year economic gain from AI at 83 to 262 million dollars, using IMF scenarios.
-
-</div>
-
-</div>
-
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Voix du Togo national-languages speech and translation platform</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2938,79 +1839,6 @@ The cooperative finance confederation CIF gave its regional hackathon prize to Y
 </div>
 
 ## Tunisia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Business register AI assistants (Nawarni and trade-name bot)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[سجل المؤسسات يدخل عصر "الروبوتات"](https://www.assabahnews.tn/ar/%D8%A7%D9%84%D8%A7%D8%AE%D8%A8%D8%A7%D8%B1/%D9%88%D8%B7%D9%86%D9%8A%D8%A9/157289-%D8%B3%D8%AC%D9%84-%D8%A7%D9%84%D9%85%D8%A4%D8%B3%D8%B3%D8%A7%D8%AA-%D9%8A%D8%AF%D8%AE%D9%84-%D8%B9%D8%B5%D8%B1-%D8%A7%D9%84%D8%B1%D9%88%D8%A8%D9%88%D8%AA%D8%A7%D8%AA)** — Assabah News, 5 November 2026
-
-Tunisia's National Business Registry announced two AI services on 5 November 2026. Nawarni is a chatbot that guides founders through company creation and the choice of legal form. A second bot checks and reserves trade names. The Hague Institute for Innovation of Law built them, with funding from the Dutch embassy.
-
-</div>
-
-</div>
-
-
-
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Aqua Min 360 pumping-station monitoring app</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ministère de l'Agriculture : présentation de l'application numérique « Aqua Min 360 »](https://www.tunisienumerique.com/ministere-de-lagriculture-presentation-de-lapplication-numerique-aqua-min-360/)** — Tunisie Numerique, 24 November 2026
-
-Tunisia's agriculture ministry reviewed the Aqua Min 360 app at a working session on 23 November 2026. The northern canal operator SECADENORD developed it to track water and energy use at its pumping stations. The app is built on a national AI model.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Court of Audit artificial-intelligence strategy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[محكمة المحاسبات: المصادقة على استراتيجية لتوظيف الذكاء الاصطناعي و ورقمنة الأرشيف](https://www.alchourouk.com/article/%D9%85%D8%AD%D9%83%D9%85%D8%A9-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D8%B3%D8%A8%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D8%AF%D9%82%D8%A9-%D8%B9%D9%84%D9%89-%D8%A7%D8%B3%D8%AA%D8%B1%D8%A7%D8%AA%D9%8A%D8%AC%D9%8A%D8%A9-%D9%84%D8%AA%D9%88%D8%B8%D9%8A%D9%81-%D8%A7%D9%84%D8%B0%D9%83%D8%A7%D8%A1-%D8%A7%D9%84%D8%A7%D8%B5%D8%B7%D9%86%D8%A7%D8%B9%D9%8A-%D9%88-%D9%88%D8%B1%D9%82%D9%85%D9%86%D8%A9-%D8%A7%D9%84%D8%A3%D8%B1%D8%B4%D9%8A%D9%81)** — Al Chourouk, 24 November 2026
-
-Tunisia's Court of Audit has approved a strategy for using AI that covers 46 possible use cases, its deputy first president Fadhila Gargouri told a joint plenary of both chambers on 24 November 2026. The strategy sits alongside an integrated information system, archive digitisation and risk-management teams. The plenary was debating the court's 2027 budget.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Dalanda Tunisian-dialect AI assistant</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Dalanda is finally live!](https://www.linkedin.com/posts/seneca-innovation-center_dalanda-is-finally-live-an-ai-that-activity-7532001588253753345-Q-5D)** — Seneca Innovation Center, 27 November 2026
-
-Tunisia's Seneca Innovation Center announced in November 2026 that Dalanda, an open-source AI chatbot for Derja, is live. It reads the dialect in Arabic script or Arabizi, with French words mixed in.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Sanad AI audit platform at the Court of Accounts</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[المحاسبة يستعرض تجربته في توظيف الذكاء الاصطناعي في العمل الرقابي](https://lana.gov.ly/post.php?id=371017&lang=ar)** — وكالة الأنباء الليبية (LANA), 28 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
-
-Libya's Audit Bureau presented version 2 of its Diwan Bot AI platform in Tunis on 28 November 2026. The workshop ran alongside the 71st ARABOSAI executive meeting. Under an agreement between the two bodies, the platform has been installed at Tunisia's Court of Accounts as Sanad.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -3049,36 +1877,6 @@ Tunisia's social affairs minister said on 29 December 2026 that a ministry study
 **[مدير عام بورصة تونس لـ"الصباح": "توناندكس" يقفز بـ42 % في 2026.. والذكاء الاصطناعي يدخل بورصة تونس](https://www.assabahnews.tn/ar/%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d8%a8%d8%a7%d8%ad/1131321-1131321/)** — Assabah News, 29 December 2026
 
 The Tunis stock exchange has launched a new website and plans an AI avatar to answer visitors, its director-general said. Its Optiq Version 2 trading system has been running since 14 December.
-
-</div>
-
-</div>
-
-## Uganda
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Commonwealth Youth AI Readiness Index placing</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Will Uganda’s youth power the AI economy, or be left behind by it?](https://www.independent.co.ug/will-ugandas-youth-power-the-ai-economy-or-be-left-behind-by-it/)** — The Independent (Uganda), 13 November 2026
-
-The 2026 Commonwealth Youth AI Readiness Index was produced by the Ayre Think Tank. It was unveiled around the 1-4 November Commonwealth summit in Antigua and Barbuda. It ranks Uganda 23rd of 56 countries with a score of 47.0 out of 100, below the study's benchmark of 53. The study estimates AI could add US$899 million to Uganda's GDP over a decade.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">COP31 pledge on AI as part of the climate solution</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Can AI data centres help power underserved African communities?](https://www.climatechangenews.com/2026/11/16/can-ai-data-centres-help-power-underserved-african-communities/)** — Climate Home News, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Somalia, Uganda and Sierra Leone endorsed the COP31 presidency's voluntary pledge on AI and climate at the UN climate summit in Antalya on 16 November 2026. Nine countries and more than 40 companies had signed it. Signatories commit to powering AI infrastructure sustainably, and the pledge calls for computing access for developing countries.
 
 </div>
 
@@ -3146,13 +1944,13 @@ The top official of Zambia's Central Province told department heads to pilot AI 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">ICT ministry AI Unit</p>
+<p class="monthly-story__name">Yamurai maths and science learning platform</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Government to scale Artificial Intelligence for economic growth and service delivery](https://www.heraldonline.co.zw/government-to-scale-artificial-intelligence-for-economic-growth-and-service-delivery/)** — The Herald, 4 November 2026
+**[Masiyiwa wants Yamurai AI platform to teach maths and science in African languages](https://dailynews.co.zw/masiyiwa-wants-yamurai-ai-platform-to-teach-maths-and-science-in-african-languages/)** — dailynews.co.zw, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
-Zimbabwe's ICT minister Tatenda Mavetera tasked the ministry's new AI Unit with identifying, testing and scaling AI applications. She spoke at a strategic plan review workshop in Bulawayo. The plan names inaccurate responses, bias and poor data quality as risks.
+Cassava AI is building its Yamurai platform to teach maths and science free in African languages, starting with Zimbabwe's curriculum in Shona and Ndebele. It was reported as expected within six months.
 
 </div>
 
@@ -3162,47 +1960,12 @@ Zimbabwe's ICT minister Tatenda Mavetera tasked the ministry's new AI Unit with 
 
 <p class="monthly-story__name">Smart Traffic Management System (ZRP Smart Policing Programme)</p>
 
-<div class="bulletin-item" markdown="1">
-
-**[Home Affairs Minister admits Smart Traffic Management System makes mistakes amid motorist complaints](https://www.newzimbabwe.com/home-affairs-minister-admits-smart-traffic-management-system-makes-mistakes-amid-motorist-complaints/)** — NewZimbabwe, 6 November 2026
-
-Zimbabwe's Home Affairs Minister Kazembe Kazembe told the National Assembly that the Smart Traffic Management System makes errors when it captures vehicle registration details, NewZimbabwe reported on 6 November 2026. He accepted motorists' complaints of misidentification and a lapse in police validation before tickets are issued. The number-plate system runs at 20 sites in Harare.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[MP begs Government to waive traffic fines, cites AI system errors](https://www.newzimbabwe.com/mp-begs-government-to-waive-traffic-fines-cites-ai-system-errors/)** — NewZimbabwe, 22 November 2026
-
-Opposition MP Zivai Mhetu asked Parliament to waive fines issued by Harare's AI-powered Smart Traffic Management System, citing errors and more than six million violations since June 2026. Leader of Government Business Ziyambi Ziyambi refused. He said unpaid fines are collected when drivers pass tollgates or renew vehicle licences at ZINARA.
-
-</div>
-
 
 <div class="bulletin-item" markdown="1">
 
 **[Harare traffic cameras record nearly 7 million traffic offences since introduction – police](https://www.newzimbabwe.com/harare-traffic-cameras-record-nearly-7-million-traffic-offences-since-introduction-police/)** — NewZimbabwe, 27 December 2026
 
 Zimbabwe police said Harare's smart traffic system had recorded close to seven million offences as of 22 December 2026. Cameras cover 20 sites, a national roll-out is planned, and motorists may appeal to police.
-
-</div>
-
-</div>
-
-
-
-
-
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Yamurai maths and science learning platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Masiyiwa wants Yamurai AI platform to teach maths and science in African languages](https://dailynews.co.zw/masiyiwa-wants-yamurai-ai-platform-to-teach-maths-and-science-in-african-languages/)** — dailynews.co.zw, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Cassava AI is building its Yamurai platform to teach maths and science free in African languages, starting with Zimbabwe's curriculum in Shona and Ndebele. It was reported as expected within six months.
 
 </div>
 

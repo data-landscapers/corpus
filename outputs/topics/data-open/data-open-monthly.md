@@ -1,62 +1,38 @@
 ---
-title: Open data — News, November – December 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Open data — News, December 2026 – January 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 subject: data.open
-places: AGO; BWA; BFA; CAF; TCD; COD; GAB; GHA; GNB; KEN; LBR; LBY; MDG; MWI; MUS; MAR; NGA; SEN; SLE; SOM; ZAF; SSD; TGO; UGA
-record: f91467f52c79
+places: AGO; BFA; CAF; GHA; KEN; LBR; MDG; MWI; MAR; NGA; SLE; ZAF
+record: a30a6e99480b
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#angola">Angola</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#central-african-republic">Central African Republic</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#chad">Chad</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#dr-congo">DR Congo</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#gabon">Gabon</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ghana">Ghana</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#guinea-bissau">Guinea-Bissau</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#liberia">Liberia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#libya">Libya</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#malawi">Malawi</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#mauritius">Mauritius</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#nigeria">Nigeria</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#senegal">Senegal</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sierra-leone">Sierra Leone</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#somalia">Somalia</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#south-sudan">South Sudan</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#togo">Togo</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#uganda">Uganda</a>
 </nav>
 
 ## Angola
@@ -71,22 +47,6 @@ record: f91467f52c79
 **[Angola: Governo Cria Plataforma Digital Para Consulta Gratuita da Legislação](https://www.diarioeconomico.co.mz/2026/12/14/mundo/angola/angola-governo-cria-plataforma-digital-para-consulta-gratuita-da-legislacao/)** — Diário Económico, 14 December 2026
 
 Angola opened free online access to the First Series of its official gazette in December 2026. The Second and Third Series are due in 2027, with the archive from 1975 to follow. The government is preparing to pilot a portal for submitting acts electronically.
-
-</div>
-
-</div>
-
-## Botswana
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Statistics Botswana interactive statistics dashboard</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[National Statistics are no longer locked away in dense PDF reports](https://www.linkedin.com/posts/statistics-botswana_openaccessweek-costofknowledge-statisticsbotswana-activity-7528040024047693824-8brg)** — Statistics Botswana (LinkedIn), 1 November 2026
-
-Statistics Botswana launched an interactive statistics dashboard during Open Access Week 2026, in a LinkedIn post from November 2026. The post says active users of its data portal rose 60.8% in a year.
 
 </div>
 
@@ -148,20 +108,6 @@ Burkina Faso ranks first in Africa and ninth of 197 countries in the 2026 Open D
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Statistics institute data-dissemination policy and anonymisation procedure</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ICASEES : la Politique de diffusion des données et la procédure d’anonymisation soumises à la validation des acteurs du Système Statistique National](https://icasees.org/actualites/438-icasees-politique-de-diffusion-des-donnees-et-procedure-d-anonymisation-soumises-a-la-validation-du-ssn)** — Institut Centrafricain des Statistiques et des Études Économiques et Sociales (ICASEES), 24 November 2026
-
-The Central African Republic's statistics institute ICASEES sought validation of two draft data texts on 24-25 November 2026. A dissemination policy offers free aggregates and controlled access to microdata; a second text sets anonymisation rules. A ministerial instrument is to adopt them; the World Bank's HISWACA project funded the workshop.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">National open government data portal or catalogue</p>
 
 
@@ -190,54 +136,6 @@ The Central African Republic scored 78 out of 100 on Open Data Watch's ODIN 2026
 
 </div>
 
-## Chad
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Public finance observatory open-data platform (OTFIP)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Données ouvertes · Plateforme de l'Observatoire Tchadien des Finances Publiques](https://www.observatoire.td/donnees)** — Observatoire Tchadien des Finances Publiques, 29 November 2026
-
-The Chad Public Finance Observatory's open data page, last synchronised on 29 November 2026, lists nine datasets with more than 600 records. They cover the state budget, oil contracts and mining titles, and are available as a JSON API, Excel and CSV. Reuse is limited to non-commercial purposes.
-
-</div>
-
-</div>
-
-## DR Congo
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">MNV RDC greenhouse-gas open data and API</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Données Ouvertes — Émissions GES de la RDC | MNV RDC](https://mnv.medd.gouv.cd/rapports/donnees-ouvertes)** — Ministère de l'Environnement et Développement durable, République démocratique du Congo, 1 November 2026
-
-The Democratic Republic of the Congo's environment ministry runs an open data page for its greenhouse gas inventory. The data covers 2000-2016, under a CC-BY 4.0 licence. It is offered as CSV and through a REST API that needs no key. It holds 1,027 records across 26 provinces, with the NDC 3.0 series.
-
-</div>
-
-</div>
-
-## Gabon
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">OCTET open research-data platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Pourquoi un étudiant gabonais doit-il télécharger les données d'un autre pays pour étudier le sien ?](https://fr.linkedin.com/posts/chantry-olanda-eyiba-53828a275_gabon-opendata-openscience-activity-7529220938840694784-b--A)** — Chantry Olanda-Eyiba (LinkedIn), 19 November 2026
-
-AI engineer Chantry Olanda-Eyiba presented OCTET, an open platform for research data produced in Gabon, on 19 November 2026. A corpus of 10,000 Mbede numerals is already online under a CC-BY 4.0 licence.
-
-</div>
-
-</div>
-
 ## Ghana
 
 <div class="monthly-story" markdown="1">
@@ -257,22 +155,6 @@ Ghana's Environmental Protection Agency launched a national air quality data hub
 **[EPA launches national air quality data hub to track pollution in real time](https://www.myjoyonline.com/epa-launches-national-air-quality-data-hub-to-track-pollution-in-real-time/)** — MyJoyOnline, 24 December 2026
 
 Ghana's Environmental Protection Authority launched a national air quality data hub on 18 December. It pools readings from monitoring networks in real time and takes pollution reports from the public.
-
-</div>
-
-</div>
-
-## Guinea-Bissau
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Guinea-Bissau Data Portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Guinea-Bissau Data Portal - Terms of use](https://guinebissau.opendataforafrica.org/legal/TermsOfUse)** — African Development Bank — Guinea-Bissau Data Portal, 11 November 2026
-
-The terms of use for Guinea-Bissau's data on the African Development Bank's High Fives application allow free copying and reuse, commercial or not, with attribution in the metadata. The Bank gives no warranty and may withdraw access at any time. No standard licence is named (checked 11 November 2026).
 
 </div>
 
@@ -324,30 +206,6 @@ Liberia's statistics office says the country made the largest gain among 197 in 
 
 </div>
 
-## Libya
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">GIA Open Data Platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[الشروط والأحكام | منصة البيانات المفتوحة](https://opendata.gia.gov.ly/terms.html)** — General Information Authority (Libya), 11 November 2026
-
-The terms of Libya's open data platform, run by the General Information Authority, allow reuse of its data for lawful purposes with attribution to the platform and dataset. They bar re-identification of individuals, provide the data without warranty, and allow datasets to be changed or withdrawn without notice. The page names no standard licence (checked 11 November 2026).
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[الهيئة العامة للمعلومات تستعرض دور التحول الرقمي في تعزيز تنافسية الاقتصاد الليبي](https://lana.gov.ly/post.php?id=370037&lang=ar)** — Libyan News Agency (LANA), 14 November 2026
-
-Libya's General Information Authority took part in the second Libyan Permanent Economic Forum in Tripoli on 11 and 12 November 2026. It spoke on data governance, legislation and digital public infrastructure. It cited an open data platform holding 166 datasets.
-
-</div>
-
-</div>
-
 ## Madagascar
 
 <div class="monthly-story" markdown="1">
@@ -365,34 +223,6 @@ Transparency International's Madagascar chapter and Resource Justice Network Mad
 </div>
 
 ## Malawi
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Energy regulator reports and fuel-import data</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Reports](https://mera.mw/reports-presentations/)** — Malawi Energy Regulatory Authority, 8 November 2026
-
-The Malawi Energy Regulatory Authority's reports page lists annual reports, fuel import data and other documents. The newest item, dated 8 November 2026, is guidelines for reporting fuel malpractice and for rewards. The page also lists the 2024-2025 fuel imports report from April 2026 and the 2024/25 annual report from February 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Chichewa Speech Corpus</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mzuzu University lecturer releases Chichewa speech corpus on Hugging Face](https://ict.mzuni.ac.mw/2026/11/30/mzuzu-university-lecturer-releases-chichewa-speech-corpus-on-hugging-face/)** — Mzuzu University, Department of ICT, 30 November 2026
-
-Stanley Ndebvu of Mzuzu University has released a Chichewa speech corpus on Hugging Face, pairing recorded speech with text. Researchers can request access for approved non-commercial work on speech synthesis and recognition.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -417,22 +247,6 @@ Malawi's Chichewa language data trust now holds more than 13,000 hours of licens
 **[Malawi University develops open-access critical minerals data portal to support mining investment](https://techreviewafrica.com/news/8933/malawi-university-develops-open-access-critical-minerals-data-portal-to-support-mining-investment)** — Tech Review Africa, 21 December 2026
 
 The Malawi University of Science and Technology is building an open-access portal on the country's critical minerals. It will cover deposits, their possible economic value and their uses. The project was discussed at a board meeting in Lilongwe on 17 December 2026.
-
-</div>
-
-</div>
-
-## Mauritius
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Freedom of Information Bill</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Programme 2025-2029 : ces grandes promesses pas encore tenues](https://defimedia.info/programme-2025-2029-ces-grandes-promesses-pas-encore-tenues)** — Defimedia, 10 November 2026
-
-Defi Media listed commitments in the Mauritian government's 2025-2029 programme that it says are unmet at November 2026. They include a Freedom of Information Act and a law on political party financing. Another is a stronger legal basis for appointing the Independent Broadcasting Authority's members. It reported that the Constitutional Review Commission was set up over six months late.
 
 </div>
 
@@ -508,51 +322,7 @@ A Vanguard column of 25 December 2026 proposes printing the local price range an
 
 </div>
 
-## Senegal
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Statistics agency open data licence</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Accord de licence de données ouvertes — ODP de l'ANSD du Sénégal](https://nso-senegal.opendataforafrica.org/hiwidxb)** — Agence Nationale de la Statistique et de la Démographie (ANSD), Sénégal, 11 November 2026
-
-The open data licence of Senegal's national statistics agency, ANSD, grants a free, worldwide, non-exclusive licence to copy, adapt and distribute its data, including commercially. Users must carry a prescribed source statement (checked 11 November 2026).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Statistics agency data access centres in university libraries</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ziguinchor : un centre d’accès des données statistiques inauguré à la bibliothèque de l’Université Assane Seck](https://aps.sn/ziguinchor-un-centre-dacces-des-donnees-statistiques-inaugure-a-la-bibliotheque-de-luniversite-assane-seck/)** — APS, 18 November 2026
-
-Senegal's statistics agency ANSD opened a data access centre in the Assane Seck University library in Ziguinchor on 18 November 2026. Students and researchers get free, secure access to national survey and census microdata. It is the agency's second centre in a university library, after Dakar.
-
-</div>
-
-</div>
-
 ## Sierra Leone
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Sabi Salone proactive-disclosure partnership</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[RAIC Partners with Institute for Development to Improve Public Access to Information in Sierra Leone](https://salonemessengers.com/raic-ifd-public-access-information-sierra-leone/)** — Salone Messenger, 13 November 2026
-
-Sierra Leone's Right to Access Information Commission signed a memorandum of understanding with the Institute for Development, which runs the Sabi Salone platform. The partnership aims to widen public access to laws, policies, development strategies and research reports.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -568,51 +338,7 @@ Sierra Leone's information commission reported 53,126 information requests in 20
 
 </div>
 
-## Somalia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Finance ministry fiscal data portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ministry of Finance | Federal Government of Somalia](https://mof.gov.so/)** — Ministry of Finance, Federal Government of Somalia, 10 November 2026
-
-The Federal Government of Somalia's Ministry of Finance website, captured on 12 November 2026, carries a transparency portal of budget, debt, procurement and audit publications. Its Open Budget Initiative section promises open data and machine-readable releases. A fiscal dashboard puts the public debt stock at US$1.48bn in Q2 2026, figures the ministry says are still being checked.
-
-</div>
-
-</div>
-
 ## South Africa
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">MzansiData municipal statistics pages</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Every municipality in numbers: a new MzansiData tool](https://mzansidata.co.za/posts/municipal-stats-tool)** — MzansiData, 10 November 2026
-
-MzansiData launched a tool on 10 November 2026 covering each of South Africa's 257 municipalities. Each has a page and downloadable CSV files. In 2024/25, 220 of the 240 municipalities with figures spent less on repairs than the Treasury norm of 8% of asset value. Electoral Commission data is kept out of the downloads.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Treasury eTender transparency portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Transparency Portal Beta - National Treasury](https://data.etenders.gov.za/home/index)** — National Treasury, 11 November 2026
-
-South Africa's National Treasury runs a beta Transparency Portal of eTender procurement data, last updated on 11 November 2026. It counts 169,559 tenders published, 73,447 awards and 8,366 contracts, a subset of eTender data. Monthly OCDS data from May 2021 is downloadable under a CC BY 4.0 licence, with a REST API.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -623,68 +349,6 @@ South Africa's National Treasury runs a beta Transparency Portal of eTender proc
 **[UCT innovation opens new doors for African researchers](https://www.news.uct.ac.za/article/-2026-12-03-uct-innovation-opens-new-doors-for-african-researchers)** — UCT News, 4 December 2026
 
 The University of Cape Town gave its DataFirst unit a 2026 service award for a remote enclave where approved researchers analyse sensitive data free of charge. The university calls it Africa's first trusted research environment.
-
-</div>
-
-</div>
-
-## South Sudan
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Finance ministry online reports library</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Reports](https://mofp.gov.ss/publications/reports)** — Ministry of Finance and Planning, Republic of South Sudan, 1 November 2026
-
-South Sudan's Ministry of Finance and Planning lists 130 documents on its reports page. The newest is dated 28 November 2026. The first page includes the draft budget book for FY2025-26 and World Bank safeguard plans. It also carries a notice on a biometric headcount of public servants.
-
-</div>
-
-</div>
-
-## Togo
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Open government data portal or policy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Conditions Générales d'Utilisation — opendata.gouv.tg](https://opendata.gouv.tg/pages/legal/cgu)** — opendata.gouv.tg — Plateforme ouverte des données publiques togolaises (Agence Togo Digital), 11 November 2026
-
-The terms of use of Togo's open data platform, opendata.gouv.tg, make registration free. Published data is under an open licence unless stated otherwise. The page names no specific licence and carries no date (checked 11 November 2026).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Finance ministry reform portal document library (togoreformes.gouv.tg)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tous les documents](https://togoreformes.gouv.tg/documents)** — SP-PRPF (Secretariat permanent du suivi des politiques de reformes et des programmes financiers), 13 November 2026
-
-Togo's reform and financial programmes secretariat keeps a library of 642 documents on budgets, debt, government financial operations tables and reforms. The newest posting is dated 13 November 2026. The 2027 finance bill and the green and gender budgets were posted between September and November 2026.
-
-</div>
-
-</div>
-
-## Uganda
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Statistics bureau datasets download page</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Statistics - Uganda Bureau of Statistics](https://www.ubos.org/datasets/)** — Uganda Bureau of Statistics, 9 November 2026
-
-The Uganda Bureau of Statistics offers price indices and quarterly GDP and trade series as Excel tables. The price indices cover consumers, producers and construction, monthly. The newest posting, of 9 November 2026, is the Labour Market Survey report for July to September 2026.
 
 </div>
 

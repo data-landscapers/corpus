@@ -1,20 +1,16 @@
 ---
-title: Cybersecurity — News, November – December 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Cybersecurity — News, December 2026 – January 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 subject: infra.cybersec
-places: DZA; AGO; BWA; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GMB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MRT; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SLE; SOM; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
-record: 6460685fc7f1
+places: AGO; BFA; BDI; CMR; CPV; CAF; COG; CIV; DJI; COD; EGY; ETH; GMB; GHA; GIN; KEN; LSO; LBY; MDG; MWI; MLI; MUS; MAR; MOZ; NAM; NER; NGA; RWA; STP; SEN; SLE; ZAF; SSD; SDN; TZA; TGO; TUN; UGA; ZMB; ZWE
+record: 34e431de62af
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
-<a href="#algeria">Algeria</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#angola">Angola</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#botswana">Botswana</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#burkina-faso">Burkina Faso</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -56,8 +52,6 @@ record: 6460685fc7f1
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mali">Mali</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#mauritania">Mauritania</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritius">Mauritius</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#morocco">Morocco</a>
@@ -78,8 +72,6 @@ record: 6460685fc7f1
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sierra-leone">Sierra Leone</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#somalia">Somalia</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-sudan">South Sudan</a>
@@ -99,36 +91,6 @@ record: 6460685fc7f1
 <a href="#zimbabwe">Zimbabwe</a>
 </nav>
 
-## Algeria
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Child online-protection cyber-vigilance cell (green line 1111)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ONPPE : Installation de la cellule de vigilance cybernétique](https://news.radioalgerie.dz/fr/node/99439)** — Radio Algérienne, 19 November 2026
-
-Aida Mecheri, Algeria's national delegate for child protection, announced on 19 November 2026 that the child-protection body ONPPE had installed a cyber-vigilance cell. The cell monitors online risks to children and coordinates the response. Its legal framework and composition were presented the same day.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National criminal pole for cybercrime (Dar El Beida court)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Police bring 43 suspects before prosecutor over fake official accounts used to defraud citizens](https://algerianow.com/en/police-bring-43-suspects-before-prosecutor-over-fake-official-accounts-mwtl8c69)** — Algeria Now, 23 November 2026
-
-Algerian police brought 43 suspects before a cybercrime prosecutor over fake social media accounts posing as public services. Police put the number of victims at more than 600.
-
-</div>
-
-</div>
-
 ## Angola
 
 <div class="monthly-story" markdown="1">
@@ -145,65 +107,7 @@ An academic at Agostinho Neto University says Angola is not ready to respond to 
 
 </div>
 
-## Botswana
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Air Botswana ransomware incident</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Air Botswana probes suspected cyberattack](https://www.itweb.africa/article/air-botswana-probes-suspected-cyberattack/GxwQDq1DLy8MlPVo)** — ITWeb Africa, 5 November 2026
-
-Air Botswana activated incident-response procedures after a suspected ransomware attack on 3 November 2026. Unauthorised access reached internal systems holding employee information. The airline said booking and flight-operations systems were unaffected and that it had begun meeting its Data Protection Act 2024 obligations.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Child online protection guidelines</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Children demand safer Digital Space](https://dailynews.gov.bw/news-detail/94230)** — Botswana Press Agency (BOPA) / DailyNews, 21 November 2026
-
-Botswana's communications regulator is drafting Child Online Protection Guidelines with children and other stakeholders. It said so on 21 November 2026, World Children's Day. The child welfare minister called online protection a duty shared by parents, government, schools and communities.
-
-</div>
-
-</div>
-
 ## Burkina Faso
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National security operations centre (SOC)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cybersécurité : le Niger sollicite l’expérience du Burkina Faso pour son SOC national](https://www.wearetech.africa/fr/fils/actualites/tech/cybersecurite-le-niger-sollicite-l-experience-du-burkina-faso-pour-son-soc-national)** — wearetech.africa, 3 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
-
-A Nigerien delegation led by Mohamed Ghadfi, deputy secretary-general of the communications ministry, visited Burkina Faso's information-security agency ANSSI-BF from 2 to 6 November 2026. The study mission prepares Niger's national Security Operations Centre. Niger's government created its Centre national de cybersécurité by decree in October 2025.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cybercrime victims and losses, October 2026</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burkina : 261 millions FCFA perdus dans la cybercriminalité en octobre](https://fr.apanews.net/security/burkina-261-millions-fcfa-perdus-dans-la-cybercriminalite-en-octobre/)** — APAnews, 23 November 2026
-
-Burkina Faso's Ministry of Security said cybercrime caused 956 victims and losses above FCFA 261 million in October 2026. It recorded 615 ICT-enabled frauds, with mobile-money scams the largest group at 263 victims and over FCFA 104 million. The ministry reported 21 arrests, of whom 15 have been referred to court.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -265,20 +169,6 @@ Burkina Faso's security minister opened a regional anti-cybercrime unit in Bobo-
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National computer incident response team</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burundi Digital Foundations Project — Invitation for Bids OP00479796: ARCT: Acquisition des équipements, applications, matériel et logiciels pour le CERT national afin de permettre des capacités de renseignement sur les menaces, de prévention, d'atténuation, de défense et de réponse](https://projects.worldbank.org/en/projects-operations/procurement-detail/OP00479796)** — World Bank (procurement notice issued by PAFEN / SETIC, Burundi), 8 November 2026
-
-Burundi invited bids, in three lots, for equipment and software for the national computer emergency response team, financed by the World Bank's International Development Association. The notice of 8 November 2026 set a deadline of 21 December.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Breach of UNHCR's refugee health information system (iRHIS)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -333,20 +223,6 @@ DDoSecrets published 175.54 GB on 16 December 2026 that it describes as data fro
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Contingency plan for Microsoft-hosted state platforms</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Falhas nos serviços da Microsoft afectaram plataformas de comunicação e gestão documental do Estado](https://www.inforpress.cv/pt/article-12413)** — Inforpress, 13 November 2026
-
-A Microsoft service failure from 17:00 on 12 November 2026 disrupted Cabo Verde state platforms, the director-general of telecommunications and digital economy said. They were the centralised state identity system, institutional e-mail, Teams and Office 365 document platforms. Services on the state private network were restored from midday on 13 November. No information loss had been identified by then, and a contingency plan is being prepared.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">National Cybersecurity Campaign (NOSi)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -393,6 +269,7 @@ The Banco de Cabo Verde issued a statement on 5 December 2026 on a security inci
 
 </div>
 
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -430,6 +307,7 @@ A suspected cyberattack on 28 December 2026 suspended registrations and updates 
 
 </div>
 
+
 </div>
 
 ## Central African Republic
@@ -449,20 +327,6 @@ The Central African Republic held validation sessions in Bangui on 3 and 4 Decem
 </div>
 
 ## Congo
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National security operations centre and response team</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Congo (Rep. of the) - PP-26 Policy statement](https://pp.itu.int/2026/en/itu_policy_statements/congo-rep-of-the/)** — International Telecommunication Union, 14 November 2026
-
-The minister told the ITU conference in Doha that the first seven digital public services open on 5 December 2026. Some fifty more follow in 2027. The national data centre is delivered at the end of November 2026.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -493,20 +357,6 @@ Congo's national information security agency ANSSI formed a Cyber Team Congo, re
 </div>
 
 ## Cote d'Ivoire
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cybastion and Cisco regional security operations centre, Abidjan</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cybersécurité : Abidjan devient le QG américain pour sécuriser l'Afrique de l'Ouest](https://www.linfodrome.com/societe/127288-cybersecurite-abidjan-devient-le-qg-americain-pour-securiser-l-afrique-de-l-ouest)** — Linfodrome, 5 November 2026
-
-Cybastion and Cisco inaugurated a Security Operations Centre in Abidjan on 5 November 2026, described as a regional hub for West Africa. A related programme aims to train 200,000 learners in cybersecurity, networking and AI by 2030. A US State Department official attended and cited USD 170 million of new US investment in Côte d'Ivoire in 2026.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -573,22 +423,6 @@ West and Central African port officials drafted port cybersecurity roadmaps at a
 </div>
 
 ## Djibouti
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Emergency Telecommunications Plan (NETP)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[70 % d’internautes, 350 km de fibre, 95 % de couverture mobile : Djibouti met ses chiffres sur la table à l'UIT](https://www.adi.dj/article/139096)** — Agence Djiboutienne d'Information (ADI), 12 November 2026
-
-Djibouti's communications and telecoms minister, Mohamed Abdoulkader Moussa, spoke at the ITU Plenipotentiary Conference in Doha on 11 November 2026. He said nearly 70% of the population is online and mobile coverage is close to 95%. He said about 350 kilometres of fibre are being deployed northwards under the EARDIP project. He called for developing countries to take part in digital governance decisions.
-
-</div>
-
-</div>
-
-
 
 <div class="monthly-story" markdown="1">
 
@@ -726,20 +560,6 @@ Monitoring firm ClairSec recorded about 36 claimed breaches of Egyptian institut
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Cyberattacks recorded by the security agency</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ethiopia must move beyond using technology to creating and owning it – INSA Deputy Director General](https://techreviewafrica.com/news/8559/ethiopia-must-move-beyond-using-technology-to-creating-and-owning-it-insa-deputy-director-general)** — Tech Review Africa, 28 November 2026
-
-Ethiopia's Information Network Security Administration (INSA) and the University of Gondar agreed a partnership in Gondar on 23 November 2026. It covers cybersecurity skills, joint research and domestic technology. INSA said it detected and dealt with over 71,000 cyberattack attempts on Ethiopian institutions last fiscal year.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Breach of UNHCR's refugee health information system (iRHIS)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -802,54 +622,7 @@ The Gambia's director of cybersecurity named human behaviour a major weakness. T
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Financial Industry Command Security Operations Centre (FICSOC)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Address by Dr Johnson P. Asiama, Governor, Bank of Ghana, at the Chartered Institute of Bankers Ghana 30th National Banking and Ethics Conference](https://www.bog.gov.gh/wp-content/uploads/2026/11/Speech-by-Dr-Johnson-P-Asiama-at-Chartered-Institute-of-Bankers-Ghana-30th-National-Banking-and-Ethics-Conference.pdf)** — Bank of Ghana, 10 November 2026
-
-Bank of Ghana Governor Johnson Asiama addressed the 30th National Banking and Ethics Conference, held 9–10 November 2026. Communications Director Bernard Otabil delivered the text. It said the bank's security operations centre, FICSOC, supplies threat intelligence to 23 banks. It also said AI in credit assessment needs safeguards against bias and unfair outcomes.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**['Agent swarm': BoG reveals the sophisticated cyber-attack behind banking disruptions](https://www.graphic.com.gh/business/business-news/agent-swarm-bog-reveals-the-sophisticated-cyber-attack-behind-banking-disruptions.html)** — Graphic Online, 30 November 2026
-
-The article explains the AI agent attacks the Bank of Ghana blamed for banking app and USSD disruptions. The Bank has told banks to deploy fraud monitoring tools and set up a 24-hour emergency response team. It has extended its security operations centre to about 900 institutions.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cybersecurity Act licensing enforcement</p>
-
-
-<div class="bulletin-item" markdown="1">
-
-**[CSA, ORC resolve dispute over cybersecurity service licensing](https://www.myjoyonline.com/csa-orc-resolve-dispute-over-cybersecurity-service-licensing/)** — MyJoyOnline, 24 December 2026
-
-Ghana's Cyber Security Authority and company registrar said they have settled a dispute. It concerned licence fees and related requirements for cybersecurity services.
-
-</div>
-
-</div>
-
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Banking and Finance Sector Incident Investigation Task Force</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Investigate cyber attacks on financial institutions and submit report in 7 days - President Mahama directs](https://www.graphic.com.gh/news/general-news/investigate-cyber-attacks-on-financial-institutions-and-submit-report-in-7-days-president-mahama-directs.html)** — Graphic Online, 30 November 2026
-
-On 30 November 2026 President Mahama directed a multi-agency task force to investigate the cyber attacks on Ghana's financial sector. The Cyber Security Authority chairs it, with members from the Bank of Ghana, GhIPSS, mobile money operators and security agencies. A preliminary report is due within seven days of its constitution.
-
-</div>
-
 
 
 
@@ -871,9 +644,6 @@ Ghana's Cyber Security Authority said on 5 December 2026 that, as far as is know
 
 </div>
 
-
-
-
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Operation Unified Shield</p>
@@ -888,6 +658,7 @@ Parts of Ghana's digital payment system were still offline on 2 December 2026, n
 </div>
 
 </div>
+
 
 <div class="monthly-story" markdown="1">
 
@@ -969,6 +740,20 @@ Ghana's Civil Aviation Authority said in December 2026 that a cyberattack affect
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cybersecurity Act licensing enforcement</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CSA, ORC resolve dispute over cybersecurity service licensing](https://www.myjoyonline.com/csa-orc-resolve-dispute-over-cybersecurity-service-licensing/)** — MyJoyOnline, 24 December 2026
+
+Ghana's Cyber Security Authority and company registrar said they have settled a dispute. It concerned licence fees and related requirements for cybersecurity services.
+
+</div>
+
+</div>
+
 ## Guinea
 
 <div class="monthly-story" markdown="1">
@@ -989,35 +774,13 @@ Guinea's telecoms regulator, ARPT, closed its first national cybersecurity compe
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National Cybersecurity Agency</p>
+<p class="monthly-story__name">Breach of UNHCR's refugee health information system (iRHIS)</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[State to strengthen cybersecurity as threats surge, says Murkomen](https://www.kbc.co.ke/state-to-strengthen-cybersecurity-as-threats-surge-says-murkomen/)** — KBC Digital, 2 November 2026
+**[UNHCR's statement on cybersecurity incident involving the Integrated Refugee Health Information System](https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee)** — UNHCR, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
 
-Kenya's National Cybersecurity Agency Board, chaired by Martin Koyabe, was inaugurated at Harambee House. Interior Cabinet Secretary Kipchumba Murkomen directed it to build the real-time detection and response capacity of the National Cybersecurity Operations Centre. Communications Authority data put DDoS attacks at 72.16 million in the year to June 2026, up 114.3%.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Murkomen on cyber attacks, why he’d gladly meet Sebo again, lessons from two years as Interior CS](https://nation.africa/kenya/weekly-review/murkomen-cyber-attacks-sebo-lessons-two-years-interior-cs-11255264)** — Daily Nation, 20 December 2026
-
-Interior minister Kipchumba Murkomen said a police technology purchase would finish that week. It covers station CCTV and a digital occurrence book. The interview was published on 20 December 2026. He also said the new National Cyber Security Agency is recruiting a chief executive and officers.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SecureKE/Konza Sovereign Security Operations Centre</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Launch of the SecureKE/Konza Sovereign Security Operations Centre (SOC)](https://ict.go.ke/launch-securekekonza-sovereign-security-operations-centre-soc)** — Ministry of Information, Communications and the Digital Economy (Kenya), 10 November 2026
-
-Kenya's ICT Principal Secretary, John Tanui, launched the SecureKE/Konza Sovereign Security Operations Centre, reported on 10 November 2026. The centre is a partnership between the Konza Technopolis Development Authority and SecureKE. It offers public and private institutions continuous monitoring, threat detection, incident investigation and coordinated response, according to the ICT ministry.
+UNHCR said on 4 December 2026 that an external actor exploited a vulnerability in its Integrated Refugee Health Information System and reached personal data of about 660,000 people in 11 countries. About 140,000 of them had sensitive health data held. The countries include South Sudan, Kenya, Ethiopia, the DRC, Rwanda and Tanzania. UNHCR took the platform offline and fixed the flaw, and the attacker is unidentified.
 
 </div>
 
@@ -1029,83 +792,9 @@ Kenya's ICT Principal Secretary, John Tanui, launched the SecureKE/Konza Soverei
 
 <div class="bulletin-item" markdown="1">
 
-**[ICT Authority Specific Procurement Notice: RFP KE-ICTA-571743-NC-RFP, Government Security Operations Center (KDEAP)](https://gaa.go.ke/sites/default/files/2026-11/ICTA%20Request%20For%20Proposals%20Without%20Prequalification%20for%20Supply%2C%20Delivery%2C%20Integration%2C%20Support%2C%20Capacity%20Building%20and%20Maintenance%20Support%20of%20Hardware%2C%20Analyst%20Compute%2C%20SOC-Security%20Software%20and%20Technology%20Tools.pdf)** — Information and Communications Technology Authority (Kenya), 17 November 2026
-
-Kenya's ICT Authority issued a request for proposals on 17 November 2026 for hardware, security software, support and training for a Government Security Operations Centre. The World Bank finances it through the Kenya Digital Economy Acceleration Project.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Kenya Tenders World Bank-Funded Government Cyber Defence Hub](https://siliconafrica.org/kenya-icta-govsoc-tender/)** — Silicon Africa, 5 December 2026
 
 Kenya's ICT Authority issued a World Bank-funded request for proposals on 17 November 2026 for a Government Security Operations Centre at Telposta Towers, Nairobi. Proposals close on 7 January 2027, and the contract value is not public.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Investigation of the claimed eCitizen data breach</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Probe after hackers allegedly breach eCitizen, steal millions of personal data](https://citizen.digital/article/probe-after-hackers-allegedly-breach-ecitizen-steal-millions-of-personal-data-n394464)** — Citizen Digital, 24 November 2026
-
-On 24 November 2026, Kenya's immigration and citizen services department said it was investigating a reported eCitizen breach. A threat actor named ByteToBreach claims to have taken about 740GB, including millions of identity records. The government had not confirmed the theft, and eCitizen services stayed available.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[What data is at risk in the alleged 740GB eCitizen data breach?](https://www.pulse.co.ke/story/what-data-is-at-risk-in-the-alleged-740gb-ecitizen-data-breach-2026112418263354796)** — Pulse Kenya, 24 November 2026
-
-On 24 November 2026, ByteToBreach claimed about 600GB of identity documents from Kenya's eCitizen platform. It also claims 100GB of database content and 40GB of source code. The report also flags risks to linked single sign-on services and duties under the Data Protection Act.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kenya investigates 740GB breach claim](https://www.itweb.africa/article/kenya-investigates-740gb-breach-claim/KA3WwqdzbEw7rydZ)** — ITWeb Africa, 25 November 2026
-
-Kenya's Ministry of Interior said in November 2026 that it is investigating a hacker's claim, posted on 22 November, to have taken 740GB of data from the eCitizen government portal. The unverified claim includes about 600GB of identity documents and access to eCitizen's single sign-on. The government said eCitizen remained online and urged users to change reused passwords.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[eCitizen hackers begin leaking data of 32 million Kenyans on dark web](https://www.nation.africa/kenya/news/ecitizen-hackers-begin-leaking-data-of-32-million-kenyans-on-dark-web-5687214)** — Daily Nation, 28 November 2026
-
-Data stolen from Kenya's eCitizen platform began appearing on the dark web, the Daily Nation reported on 28 November 2026. Files it reviewed hold records of 32,128,394 Kenyans, including passport copies, ID numbers, KRA PINs, fingerprints and Social Health Authority IDs. The group ByteToBreach claimed the attack, and the government said it was investigating.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Integrated National AI-Cyber Resilience Framework</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Multi-Agency Committee Proposes Measures to Strengthen Kenya’s Cybersecurity Against AI-Enabled Threats](https://www.ict.go.ke/multi-agency-committee-proposes-measures-strengthen-kenyas-cybersecurity-against-ai-enabled-threats)** — Ministry of Information, Communications and the Digital Economy (Kenya), 30 November 2026
-
-A Multi-Agency Technical Committee chaired by ICT Principal Secretary John Tanui proposed an Integrated National AI-Cyber Resilience Framework for Kenya. The ministry reported the proposal on 30 November 2026. The committee also proposed risk assessments and security audits of critical information infrastructure. It recommended stronger verification of official communications against deepfakes and impersonation.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Breach of UNHCR's refugee health information system (iRHIS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[UNHCR's statement on cybersecurity incident involving the Integrated Refugee Health Information System](https://www.unhcr.org/news/speeches-and-statements/unhcrs-statement-cybersecurity-incident-involving-integrated-refugee)** — UNHCR, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
-
-UNHCR said on 4 December 2026 that an external actor exploited a vulnerability in its Integrated Refugee Health Information System and reached personal data of about 660,000 people in 11 countries. About 140,000 of them had sensitive health data held. The countries include South Sudan, Kenya, Ethiopia, the DRC, Rwanda and Tanzania. UNHCR took the platform offline and fixed the flaw, and the attacker is unidentified.
 
 </div>
 
@@ -1188,6 +877,20 @@ Kenya's savings and credit co-operative regulator has ordered the societies it r
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">National Cybersecurity Agency</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Murkomen on cyber attacks, why he’d gladly meet Sebo again, lessons from two years as Interior CS](https://nation.africa/kenya/weekly-review/murkomen-cyber-attacks-sebo-lessons-two-years-interior-cs-11255264)** — Daily Nation, 20 December 2026
+
+Interior minister Kipchumba Murkomen said a police technology purchase would finish that week. It covers station CCTV and a digital occurrence book. The interview was published on 20 December 2026. He also said the new National Cyber Security Agency is recruiting a chief executive and officers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Unauthorised access attempt on Bank of India's Kenya mobile app</p>
 
 
@@ -1249,20 +952,6 @@ Lesotho's finance ministry invited bids on 11 December 2026 for equipment and so
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Cybersecurity cooperation framework with the United States State Department</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tripoli Government Delegation Holds Economic and Security Talks in DC](https://libyaherald.com/2026/11/high-level-tripoli-government-delegation-to-washington-dc-holds-several-key-meetings)** — Libya Herald, 27 November 2026
-
-A delegation of the Tripoli government held talks in Washington. They discussed a cybersecurity cooperation framework between Libya's National Cybersecurity Authority and the US State Department. It covers threat monitoring, incident response and training. With the IMF, they discussed unifying Libya's two banking clearing and payment systems.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Defacement of government websites, December 2026</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1320,20 +1009,6 @@ The defence committee of Libya's House of Representatives voiced concern on 20 D
 </div>
 
 ## Madagascar
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National police cybercrime service (Service central de lutte contre la cybercriminalite)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Depuis les assises de la police : 3.360 suspects arrêtés](https://newsmada.com/2026/11/30/depuis-les-assises-de-la-police-3-360-suspects-arretes/)** — Newsmada, 30 November 2026
-
-Madagascar's public security minister said police had received 466 cybercrime files since police consultations held from March 2026. He said 170 suspects had been remanded in custody.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1479,35 +1154,6 @@ Malawi's NBS Bank suspended some digital banking services from 22 to 26 December
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">ML-CERT national incident response centre</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Le Mali lance une plateforme web pour signaler les incidents de cybersécurité](https://www.wearetech.africa/fr/fils/actualites/tech/le-mali-lance-une-plateforme-web-pour-signaler-les-incidents-de-cybersecurite)** — wearetech.africa, 4 November 2026
-
-Mali's computer incident response centre ML-CERT launched a web platform for reporting cyber incidents and sharing threat information. The launch came at the fourth National Cybersecurity Days, held by the regulator AMRTP in Bamako on 26-30 October 2026. The national cybercrime unit recorded 1,338 cases in 2025, of which 1,130 were complaints.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Agence nationale de la Securite des Systemes d'Information</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mali : le CNT ratifie à l’unanimité la création de l’agence de cybersécurité](https://beninwebtv.bj/mali-cnt-ratifie-creation-agence-cybersecurite-anssi-119-voix/)** — Bénin Web TV, 21 November 2026
-
-Mali's National Transitional Council voted on 19 November 2026, by 119 votes in favour, to ratify the ordinance creating the national information-systems security agency (ANSSI). The agency is to protect critical digital infrastructure and coordinate the response to cyberattacks. The responsible committee asked for more staff, technical means and funding for it.
-
-</div>
-
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Cyberattack on the customs computer system, September 2026</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1534,38 +1180,7 @@ The French firm RayonGo counted 2,219 addresses under Mali's .ml domain among 39
 
 </div>
 
-## Mauritania
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cybersecurity memorandum with a US firm</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[موريتانيا توقع مذكرة تفاهم مع شركة أمريكية لتعزيز الأمن السيبراني - صحيفة تقدمي الألكترونية](https://ar.taqadoumy.mr/archives/89284)** — Taqadoumy, 10 November 2026
-
-Mauritania's Ministry of Digital Transformation signed a memorandum of understanding with the US company Cybashon in Nouakchott on 10 November 2026. It covers protection of state systems and networks, digitisation of administrative procedures, and public services in remote areas. It also covers skills training through the Africa Digi Empower programme, with Cisco Networking Academy certification, Taqadoumy reports.
-
-</div>
-
-</div>
-
 ## Mauritius
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cybercrime memorandum with India's Ministry of Home Affairs</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Highlights of Cabinet Meeting - Friday 06 November 2026](https://pmo.govmu.org/CabinetDecision/2026/Highlights%20of%20Cabinet%20Meeting%20Friday%2006%20November%202026.pdf)** — Prime Minister's Office, Mauritius, 6 November 2026
-
-Mauritius's Cabinet agreed on 6 November 2026 that the ICT ministry will sign a cybercrime memorandum with India's Ministry of Home Affairs. It covers removal of unlawful content, legal cooperation, operational support and threats to critical information infrastructure. Cabinet also approved an Indian memorandum on a cell-broadcast disaster early-warning system, to be deployed by C-DOT.
-
-</div>
-
-</div>
-
 
 <div class="monthly-story" markdown="1">
 
@@ -1596,6 +1211,7 @@ Mauritius launched Cyber@86999, a cybercrime reporting platform and hotline that
 </div>
 
 </div>
+
 
 
 <div class="monthly-story" markdown="1">
@@ -1641,6 +1257,14 @@ CIM Financial Services in Mauritius disclosed in December 2026 that client data 
 
 <div class="bulletin-item" markdown="1">
 
+**[Cim Finance: Cybersecurity Incident, frequently asked questions](https://www.cimfinance.mu/en/news/item/cybersecurity-incident/)** — Cim Finance, 29 December 2026
+
+Cim Finance says client data held by a service provider was taken without authorisation. This happened on 21 and 22 December. The data include names, identity numbers and phone numbers. No bank passwords or PINs were involved.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[Fuite chez Cim Finance - données clients : le maillon faible de la sous-traitance informatique](https://defimedia.info/fuite-chez-cim-finance-donnees-clients-le-maillon-faible-de-la-sous-traitance-informatique)** — Défimédia, 29 December 2026
 
 Data was taken without authorisation from a platform run by one of Cim Finance's technology providers on 21 and 22 December. The Mauritian company has not said how many customers are affected, Défimédia reports.
@@ -1664,36 +1288,6 @@ Mauritius's Financial Services Commission told licensees on 24 December 2026 to 
 </div>
 
 ## Morocco
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Central bank directive on digital operational resilience (Directive 1/W/2026)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Directive n° 1/W/2026 fixant les règles minimales en matière de résilience opérationnelle numérique](https://www.bkam.ma/content/download/854882/9212653/Directive%20n%C2%B01%20W%202026%20-%20R%C3%A8gles%20minimales%20en%20mati%C3%A8re%20de%20r%C3%A9silience%20op%C3%A9rationnelle%20num%C3%A9rique%20des%20ECOA.pdf)** — Bank Al-Maghrib, 5 November 2026
-
-Bank Al-Maghrib issued Directive 1/W/2026 on 5 November 2026, setting minimum digital resilience rules for credit institutions. A major ICT incident must be first notified within four hours of classification, and within 24 hours of detection. The rules take effect 18 months after signature.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Security audits and sector cyber-maturity assessments by the security directorate</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[المغرب يرصد "ثغرات سيبرانية حرجة" ويعزز حماية المنصات الرقمية](https://www.hespress.com/%d8%a7%d9%84%d9%85%d8%ba%d8%b1%d8%a8-%d9%8a%d8%b1%d8%b5%d8%af-%d8%ab%d8%ba%d8%b1%d8%a7%d8%aa-%d8%b3%d9%8a%d8%a8%d8%b1%d8%a7%d9%86%d9%8a%d8%a9-%d8%ad%d8%b1%d8%ac%d8%a9-%d9%88%d9%8a%d8%b9%d8%b2%d8%b2-1839739.html)** — Hespress, 14 November 2026
-
-Morocco's information systems security directorate (DGSSI) has begun cyber-maturity assessments of banks, transport and energy. Minister Delegate Abdeltif Loudiyi told a parliamentary committee on 14 November 2026 that it audited 24 ministries and strategic bodies in 2026. An urgent review covered 144 online platforms of 45 bodies. Some systems were suspended until their flaws were fixed.
-
-</div>
-
-</div>
-
-
 
 <div class="monthly-story" markdown="1">
 
@@ -1818,6 +1412,28 @@ Casablanca's city council told districts it was suspending internet access on th
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Claimed breach of the Ministry of Industry and Trade</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cyberattaque présumée contre le ministère du Commerce : qui est AnkaTeam, le collectif derrière la revendication ?](https://www.maroc-hebdo.com/article/cyberattaque-presumee-contre-le-ministere-du-commerce-qui-est-ankateam-le-collectif-derriere-la-revendication)** — Maroc Hebdo, 30 December 2026
+
+A group called AnkaTeam claims to have taken more than 5.2 million records from Morocco's Industry and Commerce Ministry. Maroc Hebdo traces the group to the Turkish hacker community TurkHackTeam and says the leak remains unverified.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Maroc : le ministère du Commerce dit n'avoir détecté aucune intrusion après la revendication d'AnkaTeam](https://fr.madar.mr/actualites/maghreb/morocco-commerce-ministry-ankateam-hack-claim-5-2-million-records-no-intrusion-found-investigation-20261231)** — Madar, 31 December 2026
+
+Morocco's industry and trade ministry said technical checks found no evidence of the intrusion claimed by the AnkaTeam collective. It doubted the authenticity of the database and was still investigating.
+
+</div>
+
+</div>
+
 ## Mozambique
 
 <div class="monthly-story" markdown="1">
@@ -1835,48 +1451,6 @@ Mozambique's ICT institute INTIC has reviewed a diagnostic for a cybersecurity a
 </div>
 
 ## Namibia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Detected vulnerabilities and cyber events</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Namibian cybersecurity risks remain elevated – NAM-CSIRT](https://neweralive.na/namibian-cybersecurity-risks-remain-elevated-nam-csirt/)** — New Era, 6 November 2026
-
-Namibia's NAM-CSIRT, housed at the regulator CRAN, recorded 506,143 vulnerabilities and 163,053 cyber events in July to September 2026, according to its newsletter reported on 6 November 2026. Vulnerabilities fell about 1.5% from 513,921 in the second quarter. Events rose 0.93% from 161,547. Exposed Open CWMP services were the most detected, at 320,664.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Fraud and cybersecurity summit</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cybersecurity summit to focus on rising digital fraud](https://neweralive.na/cybersecurity-summit-to-focus-on-rising-digital-fraud/)** — New Era, 24 November 2026
-
-Namibia's bankers' association and central bank opened a fraud and cybersecurity summit in Windhoek on 24 November 2026. The central bank put payment fraud losses at N$32.45 million in the first half of 2026. Banks recorded 32,399 fraud incidents in the first quarter of 2026, up from 3,766 the quarter before.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Banking fraud losses</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bank of Namibia: N$50.3 million lost to fraud](https://www.namibian.com.na/bank-of-namibia-n50-3-million-lost-to-fraud/)** — The Namibian, 25 November 2026
-
-The Bank of Namibia says N$50.3 million was reported lost to fraud from January to October 2026, down from over N$65 million a year earlier. A TransUnion survey found 65% of Namibians had been targeted.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1962,20 +1536,6 @@ A data breach on 24 December at South African booking platform NightsBridge coul
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National Cybersecurity Centre with a SOC and CERT</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cybersécurité : le Niger sollicite l’expérience du Burkina Faso pour son SOC national](https://www.wearetech.africa/fr/fils/actualites/tech/cybersecurite-le-niger-sollicite-l-experience-du-burkina-faso-pour-son-soc-national)** — wearetech.africa, 3 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BFA/BFA-monthly.html" title="BFA">Burkina Faso</a>
-
-A Nigerien delegation led by Mohamed Ghadfi, deputy secretary-general of the communications ministry, visited Burkina Faso's information-security agency ANSSI-BF from 2 to 6 November 2026. The study mission prepares Niger's national Security Operations Centre. Niger's government created its Centre national de cybersécurité by decree in October 2025.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">National strategy for protecting critical digital infrastructure 2027-2031</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1989,34 +1549,6 @@ Niger's information systems agency, ANSI, is seeking firms to draft a 2027-2031 
 </div>
 
 ## Nigeria
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Public breach disclosure regime</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cyberattack alert: What Nigerian banks must tell customers](https://techcabal.com/2026/11/16/what-banks-must-show-after-a-cyberattack/)** — TechCabal, 16 November 2026
-
-The article sets out that in Nigeria reporting a cyberattack to the Central Bank, notifying affected customers and making a public announcement are separate duties. Banks must tell those affected where a personal-data breach is likely to create a high risk to individuals. CBN figures show N134.48 billion lost to fraud from 2020 to 2025. NIBSS figures put payment fraud losses at N25.85 billion in 2025, down from N52.26 billion.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">DNSSEC on the .ng domain</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Stakeholders Seek Investment in Indigenous Technology - Voice of Nigeria](https://von.gov.ng/stakeholders-seek-investment-in-indigenous-technology/)** — Voice of Nigeria, 19 November 2026
-
-Speakers at the 2026 Nigeria Internet Governance Forum in Abuja called for investment in indigenous technology, stronger digital infrastructure and effective regulation. A NITDA representative said growing use of AI makes trust critical. The forum date is not stated.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2127,20 +1659,6 @@ Banco Internacional de São Tomé e Príncipe said it detected a cyberattack on 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National single window for cybersecurity incident reporting</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[LA DCSSI LANCE SON NOUVEAU PORTAIL NUMÉRIQUE](https://stcc-ssi.sn/la-dcssi-lance-son-nouveau-portail-numerique/)** — Direction générale du Chiffre et de la Sécurité des Systèmes d’Information (DCSSI), 2 November 2026
-
-Senegal's cybersecurity directorate, the DCSSI, put online a new institutional portal. It incorporates the national single window for reporting cybersecurity incidents. The portal is open to administrations, businesses, organisations and citizens at jokkocyber-dcssi.sn.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Armed forces inquiry into leaked documents on military cooperation with France</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2190,21 +1708,23 @@ A panel in Dakar on 18 December 2026 agreed that ransoms should not be paid as a
 
 </div>
 
-## Sierra Leone
+
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Road safety authority vehicle licensing system</p>
+<p class="monthly-story__name">Quickpay criminal complaint over the KPay intrusion</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Four Remanded As Police Close Case in SLRSA Fraud Trial - A-Z Multimedia Corporation](https://a-zsl.com/four-remanded-as-police-close-case-in-slrsa-fraud-trial/)** — A-Z Multimedia Corporation, 19 November 2026
+**[Cybercriminalité financière : Quickpay porte plainte après le piratage de ses comptes agents](https://www.dakarposte.com/Cybercriminalite-financiere-Quickpay-porte-plainte-apres-le-piratage-de-ses-comptes-agents_a88967.html)** — Dakarposte, 29 December 2026
 
-Four men face a 61-count indictment for fraud and forgery at the Sierra Leone Road Safety Authority. They are accused of printing vehicle registration documents and RFID stickers without authority on 22 September 2026. The prosecution closed its case at Pademba Road Court in Freetown. The magistrate refused bail and adjourned the case to 23 November.
+Senegalese e-money firm Quickpay filed a criminal complaint after intruders diverted 14.6 million FCFA through its KPay app. It says 5,760,100 FCFA was frozen or recovered.
+
+</div>
 
 </div>
 
-</div>
+## Sierra Leone
 
 <div class="monthly-story" markdown="1">
 
@@ -2250,74 +1770,7 @@ The Bank of Sierra Leone reported cybersecurity incidents affecting some banking
 
 </div>
 
-## Somalia
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Government security operations centre</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Somalie : vers la première loi nationale de cybersécurité](https://www.wearetech.africa/fr/fils/actualites/tech/somalie-vers-la-premiere-loi-nationale-de-cybersecurite)** — wearetech.africa, 30 November 2026
-
-Somalia's upper house approved the national cybersecurity bill on 28 November 2026, after the lower house passed it on 26 January. The bill awaits presidential signature. It would set security duties for critical infrastructure and a reporting regime built on SOM-CIRT.
-
-</div>
-
-</div>
-
 ## South Africa
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">NightsBridge booking-platform breach</p>
-
-
-<div class="bulletin-item" markdown="1">
-
-**[Booking platform data breach could affect tourists in Namibia](https://www.namibian.com.na/booking-platform-data-breach-could-affect-tourists-in-namibia/)** — The Namibian, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a>
-
-A data breach on 24 December at South African booking platform NightsBridge could expose tourists in Namibia to WhatsApp scams, The Namibian reports. Lodge operator OL Leisure says its own systems were not breached.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SA Home Loans breach</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[SA Home Loans hit by second data breach](https://www.itweb.co.za/article/sa-home-loans-hit-by-second-data-breach/j5alrvQAXBzvpYQk)** — ITWeb South Africa, 26 November 2026
-
-SA Home Loans detected unauthorised access to some of its systems, including a collections system, on 13 November 2026. Customers' names, bank account numbers, branch codes and some payment details may have been exposed. The company says it found no evidence that loan accounts were accessed or records altered, and has not said how many customers are affected. A September breach at its verification provider RelyComply was the first.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">EasyEquities cyber security incident</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Purple Group takes EasyEquities offline after incident](https://www.itweb.co.za/article/purple-group-takes-easyequities-offline-after-incident/j5alrMQAX5BMpYQk)** — ITWeb South Africa, 30 November 2026
-
-Purple Group disclosed on 30 November 2026 a cyber incident, identified on 25 November, that took its EasyEquities platform offline. Some systems were accessed without authorisation and regulators have been notified. Whether personal information was accessed is still being established.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[EasyEquities back online after cyber scare](https://www.itweb.co.za/article/easyequities-back-online-after-cyber-scare/mYZRXM9gKkRvOgA8)** — ITWeb South Africa, 2 December 2026
-
-Purple Group restored the core EasyEquities platforms on 2 December 2026 after a cyber incident. It said about 0.015% of some 3.2 million client accounts were potentially affected and no client assets left the platform. The Information Regulator and the Financial Sector Conduct Authority have been notified.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2336,6 +1789,20 @@ Attackers reached information on the parent portal of D6, a school messaging pla
 **[Hackers demand millions after d6 data breach](https://www.citizen.co.za/lifestyle/technology/hackers-demand-millions-after-d6-data-breach/)** — The Citizen, 4 December 2026
 
 The school communication platform d6 disclosed a ransom demand in December 2026. It says attackers who took parent and guardian data demanded millions of rand. They threatened to publish it. The South African firm will not pay and is working with forensic specialists.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">EasyEquities cyber security incident</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EasyEquities back online after cyber scare](https://www.itweb.co.za/article/easyequities-back-online-after-cyber-scare/mYZRXM9gKkRvOgA8)** — ITWeb South Africa, 2 December 2026
+
+Purple Group restored the core EasyEquities platforms on 2 December 2026 after a cyber incident. It said about 0.015% of some 3.2 million client accounts were potentially affected and no client assets left the platform. The Information Regulator and the Financial Sector Conduct Authority have been notified.
 
 </div>
 
@@ -2656,21 +2123,49 @@ An attacker breached Pepkor's +MORE loyalty platform in South Africa on 17 Decem
 
 </div>
 
-## South Sudan
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Central bank and communications authority memorandum on digital financial services security</p>
+<p class="monthly-story__name">NightsBridge booking-platform breach</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Central Bank and National Communication Authority sign MoU on digital security](https://www.onecitizendaily.com/index.php/2026/11/05/central-bank-and-national-communication-authority-sign-mou-on-digital-security/)** — One Citizen Daily, 5 November 2026
+**[Booking platform data breach could affect tourists in Namibia](https://www.namibian.com.na/booking-platform-data-breach-could-affect-tourists-in-namibia/)** — The Namibian, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a>
 
-The Bank of South Sudan and the National Communication Authority signed an updated memorandum on digital financial services on 4 November 2026. It revises their 2018 agreement. It provides for information sharing, joint supervision and enforcement, and stronger consumer protection and cybersecurity.
+A data breach on 24 December at South African booking platform NightsBridge could expose tourists in Namibia to WhatsApp scams, The Namibian reports. Lodge operator OL Leisure says its own systems were not breached.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Citadel client portal breach</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Major South African wealth manager warns customers after data breach exposes ID and phone numers](https://mybroadband.co.za/news/security/684481-major-south-african-wealth-manager-warns-customers-after-data-breach-exposes-id-and-phone-numers.html)** — MyBroadband, 30 December 2026
+
+South African wealth manager Citadel told clients that a breach of its portal may have exposed names, contact details and identity numbers. It said it would report the breach to the Information Regulator.
 
 </div>
 
 </div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Nedbank Avo app data exposure</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[We found 130 banks caught up in cyberattacks, and yours could be next](https://tech-ish.com/2026/12/31/banks-caught-up-in-cyberattacks-2026/)** — Tech-ish, 31 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+
+Tech-ish counted 130 banks in 42 countries affected by cyber attacks or suspected ones, made public from October to December 2026. Money was confirmed taken at 14 of them.
+
+</div>
+
+</div>
+
+## South Sudan
 
 <div class="monthly-story" markdown="1">
 
@@ -2718,20 +2213,6 @@ South Sudan's National Communication Authority opened a two-day workshop in Juba
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Pakistan-Sudan cybercrime memorandum</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Pakistan, Sudan to strengthen security, digital registration efforts](https://thenews.pk/print/1447584-pakistan-sudan-to-strengthen-security-digital-registration-efforts)** — The News International, 7 November 2026
-
-Pakistan and Sudan agreed to widen cooperation on security, cybercrime, police training and civil registration after interior ministers met in Islamabad, The News reported on 7 November 2026. They agreed in principle to sign a cybercrime memorandum. Pakistan's Interior Minister Mohsin Naqvi said Nadra support had helped Sudan issue 36 million citizenship cards and nine million national identity cards.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">National vulnerability reward platform (BugBounty.sd)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2745,21 +2226,6 @@ Sudan's Ministry of Digital Transformation and Communications launched the natio
 </div>
 
 ## Tanzania
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Reported mobile fraud and online scam cases</p>
-
-
-<div class="bulletin-item" markdown="1">
-
-**[How loopholes in SIM registration are fuelling phone scams](https://www.thecitizen.co.tz/tanzania/news/national/how-loopholes-in-sim-registration-are-fuelling-phone-scams-5681696)** — The Citizen, 23 November 2026
-
-On 18 November 2026 Tanzania's home affairs minister told operators to deactivate SIMs not linked to national ID records. A registration agent alleged some agents reuse customers' fingerprints to register extra SIMs without their knowledge. The communications regulator logged 7,907 fraud attempts in the quarter to September 2026, up 7.81%.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2836,14 +2302,6 @@ Tanzania's police said on 24 December 2026 that they had closed 107 bank account
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Togo Cyber Arena</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cybersécurité : le Togo organise son premier grand rendez-vous national](https://www.republiquetogolaise.tg/gestion-publique/2011-12515-cybersecurite-le-togo-organise-son-premier-grand-rendez-vous-national)** — République Togolaise, 20 November 2026
-
-Togo's national cybersecurity agency, ANCy, held the first Togo Cyber Arena in Lomé on 19 and 20 November 2026, supported by GIZ. The programme included a national capture-the-flag final, a demonstration of the national incident response centre and workshops.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -3084,6 +2542,7 @@ Zambia's cyber security agency says recent attacks on some government websites d
 
 </div>
 
+
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Cyber Crimes Act No. 4 of 2025</p>
@@ -3099,21 +2558,6 @@ A Lusaka woman has appeared in the Magistrates' Court on two counts of recording
 </div>
 
 ## Zimbabwe
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ICT Government Fusion Centre</p>
-
-
-<div class="bulletin-item" markdown="1">
-
-**[The 2027 National Budget Statement — "Accelerating Economic Transformation and Building Resilience to Climate and Global Shocks" (Zimbabwe)](https://t3n9sm.c2.acecdn.net/wp-content/uploads/2026/11/2027-National-Budget.pdf)** — Ministry of Finance, Economic Development and Investment Promotion (Zimbabwe), 19 November 2026
-
-Finance Minister Mthuli Ncube presented Zimbabwe's 2027 National Budget to Parliament on 19 November 2026. It sets an expenditure ceiling of ZiG358.3 billion and allocates ZiG1.03 billion to the ICT ministry. It cuts customs duty on cellular phones from 25% to zero and provides for ZIMRA's e-TRACE system for the digital services withholding tax.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 

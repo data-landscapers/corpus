@@ -1,13 +1,13 @@
 ---
-title: India activities — News, November – December 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: India activities — News, December 2026 – January 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 subject: geopol.india
 places: MUS; MAR
-record: aa11632b9340
+record: 2a6d98f3e1c1
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#mauritius">Mauritius</a>
@@ -20,7 +20,6 @@ record: aa11632b9340
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Cell-broadcast early warning system with India</p>
-
 
 <div class="bulletin-item" markdown="1">
 

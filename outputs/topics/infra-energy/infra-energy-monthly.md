@@ -1,18 +1,16 @@
 ---
-title: Energy — News, November – December 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Energy — News, December 2026 – January 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 subject: infra.energy
-places: AGO; BDI; CIV; COD; ETH; KEN; MDG; MRT; MOZ; SLE; ZAF; TUN
-record: dbef2bf2abe5
+places: AGO; CIV; COD; ETH; GHA; KEN; MDG; MRT; ZAF; TUN
+record: cb5a95ea9909
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 <nav class="article-toc monthly-subnav topic-places" aria-label="Places in this report">
 <a href="#angola">Angola</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#burundi">Burundi</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cote-divoire">Cote d'Ivoire</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -20,15 +18,13 @@ record: dbef2bf2abe5
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ethiopia">Ethiopia</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ghana">Ghana</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#kenya">Kenya</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#madagascar">Madagascar</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#mauritania">Mauritania</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#mozambique">Mozambique</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#sierra-leone">Sierra Leone</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#south-africa">South Africa</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -46,22 +42,6 @@ record: dbef2bf2abe5
 **[Deputy Director Hardy Announces New Commitments in Africa](https://ustda.gov/deputy-director-hardy-announces-new-commitments-in-africa/)** — USTDA, 14 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
 
 The US Trade and Development Agency announced funding for studies in four African countries. They include a data centre campus in Kenya and a power line linking Angola and the Democratic Republic of the Congo. Sierra Leone's study concerns a bridge to its main airport.
-
-</div>
-
-</div>
-
-## Burundi
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Powering of mobile base stations</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Econet Burundi Invests $6.5 Million in Solar-Powered Telecom Network](https://techafricanews.com/2026/11/09/econet-burundi-invests-6-5-million-in-solar-powered-telecom-network/)** — Tech Africa News, 9 November 2026
-
-Econet Wireless Burundi broke ground in Bujumbura on 5 November 2026 on solar power for its network. The USD 2.5 million first phase of a USD 6.5 million programme covers about a third of its sites by July 2027. GEFI Solutions SEZ arranged the financing under a CRDB Bank guarantee. The company targets renewable power across the network by December 2028.
 
 </div>
 
@@ -115,6 +95,22 @@ Ethio telecom said in December 2026 that it runs five electric-vehicle charging 
 
 </div>
 
+## Ghana
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Gazetted electricity tariffs</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[16 changes, including bans and tariff hikes, taking effect in Ghana from January 2027](https://www.myjoyonline.com/16-changes-including-bans-and-tariff-hikes-taking-effect-in-ghana-from-january-2027/)** — MyJoyOnline, 30 December 2026
+
+From 1 January 2027, Ghana's deposit protection covers mobile money balances up to GH¢2,000. Cashless payment of property rates and collection of levies on foreign digital services at the point of payment also start.
+
+</div>
+
+</div>
+
 ## Kenya
 
 <div class="monthly-story" markdown="1">
@@ -151,20 +147,6 @@ Madagascar's government and UNDP opened a workshop to assess the digital readine
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">PROREV rural electrification programme, first phase</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mauritania: African Development Bank Group approves financing to connect 154,500 rural residents to electricity](https://www.afdb.org/en/news-and-events/press-releases/mauritania-african-development-bank-group-approves-98987)** — African Development Bank, 27 November 2026
-
-The African Development Bank Group approved the first phase of a rural electrification programme in Mauritania on 25 November 2026. It aims to connect about 154,500 people in 55 localities, with SOMELEC carrying out the work.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Nouakchott-Néma high-voltage transmission line</p>
 
 <div class="bulletin-item" markdown="1">
@@ -172,38 +154,6 @@ The African Development Bank Group approved the first phase of a rural electrifi
 **[حصيلة 2026: 18 قرضا خارجيا بنحو 212 مليار أوقية قديمة في بيانات مجلس الوزراء](https://tawari.info/article/21914)** — Tawari.info (Madar), 26 December 2026
 
 A news agency tally counted 18 external loans to Mauritania in cabinet statements during 2026, worth about 212 billion old ouguiya. Digital transformation accounted for 11 billion.
-
-</div>
-
-</div>
-
-## Mozambique
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Geospatial Least-Cost Electrification Plan 2026-2030 and Integrated Electrification Platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mozambique: Estevão Pale unveils geospatial plan and integrated platform to guide electrification investment](https://clubofmozambique.com/news/mozambique-estevao-pale-unveils-geospatial-plan-and-integrated-platform-to-guide-electrification-investment/)** — Club of Mozambique, 9 November 2026
-
-Mozambique's energy ministry launched the National Geospatial Least-Cost Electrification Plan 2026-2030 and the Integrated Electrification Platform in Maputo on 6 November 2026. The plan uses geospatial data to choose between grid extension and off-grid solutions for each settlement. The platform pools sector data from MIREME, ARENE, EDM and FUNAE. The World Bank funded the work, with technical assistance from SEforALL.
-
-</div>
-
-</div>
-
-## Sierra Leone
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National integrated energy, telecommunications and digital infrastructure master plan</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Government Announces Partnership to Integrate Energy and Telecommunications Infrastructure, Reduce Connectivity Costs and Expand Digital Access](https://mocti.gov.sl/government-announces-partnership-to-integrate-energy-and-telecommunications-infrastructure-reduce-connectivity-costs-and-expand-digital-access/)** — Ministry of Communication, Technology and Innovation, Sierra Leone, 20 November 2026
-
-Sierra Leone's ministries of energy and of communication, technology and innovation signed a memorandum of understanding with Aton Path LLC, announced at WAIIS 2026 on 20 November 2026. The firm will help draw up a national master plan for energy, telecoms and digital infrastructure. The plan aims to move telecom sites from diesel to grid power.
 
 </div>
 
