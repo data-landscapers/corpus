@@ -39,7 +39,9 @@ no fact as `nothing`. An arrival with a fact stays open for its cell to be reass
 closed `fact` or `reassessed`. A facts file already there is left alone.
 
 **An answer older than `calls.json` is an earlier night's** (housekeeping 244): `fan` skips it
-and names it, so a drafter that never wrote its file is not read as answered by a namesake.
+and names it, so a drafter that never wrote its file is not read as answered by a namesake. And
+`plan` moves such an answer to `answered-before/`, because a drafter that finds its file already
+written skips the story (housekeeping 296).
 
 Exit: 0 done, 1 `fan` found an answer it could not read, 2 a file is wrong.
 """
@@ -149,6 +151,18 @@ def raw_path(src: dict) -> str:
     raise FileNotFoundError(f"{src['slug']}: no raw file for {src['path']}")
 
 
+def set_aside(keys: list[str]) -> int:
+    """Move an earlier night's answer out of the path tonight's drafter is told to write."""
+    old, n = os.path.join(BATCH, "answered-before"), 0
+    for key in keys:
+        src = os.path.join(BATCH, key + ".json")
+        if os.path.exists(src):
+            os.makedirs(old, exist_ok=True)
+            os.replace(src, os.path.join(old, key + ".json"))
+            n += 1
+    return n
+
+
 def plan(cap: int, today: dt.date) -> int:
     stories: dict[str, dict] = {}
     per_iso: dict[str, dict[str, tuple]] = collections.defaultdict(dict)
@@ -206,6 +220,9 @@ def plan(cap: int, today: dt.date) -> int:
     if cur:
         calls.append({"stories": cur})
     os.makedirs(BATCH, exist_ok=True)
+    aside = set_aside([st["key"] for st in out])
+    if aside:
+        print(f"study-arrivals: {aside} earlier answers to tonight's stories moved to answered-before/")
     with open(os.path.join(BATCH, "calls.json"), "w", encoding="utf-8", newline="\n") as fh:
         json.dump(calls, fh, ensure_ascii=False, indent=1)
         fh.write("\n")
