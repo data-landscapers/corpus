@@ -1,14 +1,14 @@
 ---
-title: Uganda — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Uganda — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: UGA
-ledger_rows: 137
+ledger_rows: 77
 not_held: 9
-record: 2ef9e1a2d663
+record: ee9837f1c33c
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -96,29 +96,7 @@ CIPESA reported in December 2026 on Uganda's 2021 to 2026 plan on business and h
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National Startup Act and startup policy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Startup policies are underway, but what about funding for the young innovators?](https://www.monitor.co.ug/uganda/news/national/startup-policies-are-underway-but-what-about-funding-for-the-young-innovators--5654650)** — Daily Monitor, 1 November 2026
-
-Uganda's trade ministry is finalising a startup policy, the Daily Monitor reported on 1 November 2026. It goes to cabinet next. Startup Uganda, an association of support organisations, plans to use Uganda Innovation Week to bring investors and innovators together.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">UCC enforcement against unlicensed public Wi-Fi</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Over 4500 WiFi providers rush to register for licensing as deadline nears](https://www.pulse.ug/story/uganda-wifi-providers-licensing-ucc-deadline-2026111517375025991)** — Pulse Uganda, 15 November 2026
-
-Over 4,500 public Wi-Fi operators have sought community internet licences or agent status with licensed providers, the Uganda Communications Commission said. It extended the deadline for unlicensed operators after they petitioned Parliament. It promised licences within 14 days of a complete application.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -190,28 +168,6 @@ Two advocates have written to Uganda's Chief Justice asking for faster roll-out 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Data protection audits of public bodies</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Eight Government Agencies Fail Data Protection Audit](https://nilepost.co.ug/news/390990/eight-government-agencies-fail-data-protection-audit)** — Nile Post, 26 November 2026
-
-An audit of 15 Ugandan ministries, departments and agencies, run from November 2025 to April 2026, found eight non-compliant, five partially compliant and two compliant. The average score was 63.71%, which the regulator classed as unsatisfactory. Weaknesses included breach and complaint handling, data subject rights, cross-border transfers and impact assessments. The Personal Data Protection Office released the findings on 26 November 2026 as it launched an audit and inspection manual.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Eight government institutions fail data protection audit](https://www.newvision.co.ug/category/news/eight-government-institutions-fail-data-prote-NV_244898_112026)** — New Vision, 26 November 2026
-
-Uganda's Personal Data Protection Office audited 15 public bodies between November 2025 and April 2026. Two were compliant, five partly compliant and eight non-compliant. The average rating was 63.71%. The results came at the launch of an audit manual built with World Bank support.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Online violence against female university students</p>
 
 <div class="bulletin-item" markdown="1">
@@ -270,64 +226,6 @@ A Uganda Communications Commission survey of more than 5,700 learners found that
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">EAC Protocol on ICT Networks</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Uganda MPs push EALA to pressure EAC states on ICT protocol ratification](https://horneconomicreview.com/2026/11/02/uganda-mps-push-eala-to-pressure-eac-states-on-ict-protocol-ratification/)** — Horn Economic Review, 2 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
-
-Uganda's parliamentary Committee on Foreign Affairs said only Uganda and Rwanda have both signed and ratified the EAC Protocol on ICT Networks, Horn Economic Review reported on 2 November 2026. The protocol was adopted in 2013. The committee asked Uganda's members of the East African Legislative Assembly to press the other partner states to ratify it. It covers infrastructure sharing, cross-border connectivity, cybersecurity and common ICT policy.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">EAC Cross-Border Payment System Masterplan, Ugandan participation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Regional payments rail carries fewer, larger Ugandan transfers](https://www.ceo.co.ug/regional-payments-rail-carries-fewer-larger-ugandan-transfers/)** — CEO East Africa, 4 November 2026
-
-In the year to June 2026, payments to and from Uganda on the East African Payment System fell 12.5% to 21,648. Their value in shillings rose 60.5%. The system links the central-bank settlement platforms of Uganda, Kenya, Tanzania and Rwanda, and customers cannot use it directly from a mobile wallet.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ITU Council seat</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Uganda - PP-26: Policy statement](https://pp.itu.int/2026/en/itu_policy_statements/uganda/)** — International Telecommunication Union (statement by Uganda), 11 November 2026
-
-Uganda's ICT minister told the ITU Plenipotentiary Conference in Doha on 11 November 2026 that network coverage reached 96% of the population (GSMA, 2025). The minister cited digital-skills training for over 100,000 young people in three years and over 10,000 free smartphones in a trial. Uganda stood for re-election to the ITU Council for 2027–2030.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[UGANDA HIGHLIGHTS DIGITAL TRANSFORMATION AGENDA AT ITU CONFERENCE](https://www.ucc.co.ug/uganda-highlights-digital-transformation-agenda-at-itu-conference/)** — Uganda Communications Commission, 11 November 2026
-
-The Uganda Communications Commission reported that ICT minister Justine Kasule Lumumba delivered Uganda's policy statement at the ITU Plenipotentiary Conference in Doha on 11 November 2026. The minister cited 96% population network coverage (GSMA, 2025) and digital-skills training for over 100,000 young people in three years. The minister also cited the UCC's e-Booster Programme for homegrown ICT solutions.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Votes for governance and regulatory bodies close elections for key positions to advance global digital telecommunications](https://www.itu.int/en/mediacentre/Pages/PR-2026-11-16-RRB-Council-Election.aspx)** — International Telecommunication Union, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-The ITU Plenipotentiary Conference in Doha elected 13 African countries to the ITU Council on 16 November 2026. They are Algeria, Côte d'Ivoire, Egypt, Ghana, Kenya, Mauritius, Morocco, Nigeria, Rwanda, Senegal, South Africa, Tanzania and Tunisia. The term is 2027-2030. Ghana, Botswana and Morocco won Africa's three Radio Regulations Board seats.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">EAC data protection and cross-border data flows bill</p>
 
 <div class="bulletin-item" markdown="1">
@@ -362,31 +260,9 @@ COMESA is developing a regional platform to coordinate shared investment in road
 
 <div class="bulletin-item" markdown="1">
 
-**[Uganda’s URSB Receives ISO 27001 Certification to Strengthen Information Security](https://techafricanews.com/2026/11/24/ugandas-ursb-receives-iso-27001-certification-information-security/)** — Tech Africa News, 24 November 2026
-
-Uganda's business registry, URSB, has received ISO/IEC 27001:2022 certification for information security management, reported on 24 November 2026. NITA-U handed it over under an ISMS project of the World Bank-funded Uganda Digital Acceleration Project – Government Network.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Uganda’s ITC Becomes First Training College in Africa to Attain ISO/IEC 27001:2022 Certification](https://nilepost.co.ug/news/393509/ugandas-itc-becomes-first-training-college-in-africa-to-attain-iso-iec-270012022-certification)** — Nilepost, 8 December 2026
 
 Uganda's Insurance Training College has received ISO/IEC 27001:2022 certification for information security management, reported as a first for an African training college. The National Information Technology Authority supported the process. The college was one of 10 organisations the authority selected.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">IT authority Regulatory Compliance Platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Uganda Trains District IT Officers to Improve Government Website Security](https://techafricanews.com/2026/11/30/uganda-trains-district-it-officers-government-website-security/)** — Tech Africa News, 30 November 2026
-
-NITA-U concluded a four-day workshop in November 2026 that trained district IT officers to run and secure government websites. The officers were also onboarded to its Regulatory Compliance Platform.
 
 </div>
 
@@ -424,20 +300,6 @@ The OECD commitment list has Uganda and South Africa starting to exchange crypto
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Land Facility scoping for land-boundary spatial data (FCDO)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Buy-in for Land Facility - Uganda 26/27](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=GB-GOV-1-300555-425)** — UK Foreign, Commonwealth & Development Office (FCDO), 12 November 2026
-
-The UK Foreign, Commonwealth and Development Office has committed GBP 50,000 to Uganda's Ministry of Water and Environment. The money funds scoping work on spatial data for land boundaries, to support planning and natural-resource management.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">SPARK PHC Africa primary health care programme, Uganda phase (World Bank)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -469,146 +331,6 @@ Uganda is due US$410 million in the first phase of the World Bank-backed SPARK P
 </nav>
 
 ### Connectivity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Uganda-Tanzania fibre route on the transmission network</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Questions swirl over internet deal between Uganda, Tanzania](https://www.monitor.co.ug/uganda/news/national/questions-swirl-over-internet-deal-between-uganda-tanzania-5654914)** — Monitor (Daily Monitor), 2 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
-
-Uganda's talks with Samanga Utilities now centre on a 1,775 km fibre line run by the Uganda Electricity Transmission Company, the Daily Monitor reported on 2 November 2026. A Samanga and Liquid Telecommunications joint venture is being evaluated for a $4.6 million contract. The paper says it is unclear whether it would add Tanzanian capacity. It might only operate the existing fibre.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">MTN Uganda coverage and fibre footprint</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[MTN Uganda Limited: Unaudited financial results for the nine months ended 30 September 2026](https://www.mtn.co.ug/wp-content/uploads/sites/7/2026/11/MTN-Uganda-Limited-Earnings-Release-Q3-2026.pdf)** — MTN Uganda Limited, 4 November 2026
-
-MTN Uganda reports profit after tax of Ush571.2 billion for the nine months to 30 September 2026, up 21.2%. Mobile money transaction value was Ush166.6 trillion, up 18.3%. It had 26.4 million subscribers. Third-quarter data revenue growth slowed to 7.8%, from 17.5% in the second quarter, which MTN attributes to unauthorised public Wi-Fi resellers.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Workonline point of presence at Raxio UG1, Kampala</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Our network extends into Uganda at Raxio’s Kampala data centre | Workonline](https://www.workonline.africa/2026/workonline-extends-into-uganda/)** — Workonline Communications, 12 November 2026
-
-Workonline Communications opened its first Ugandan point of presence at Raxio's UG1 data centre in Kampala, the company announced on 12 November 2026. Workonline sells 100GE IP transit under a new Ugandan licence, over two separate routes to Nairobi. UG1 hosts 25 carriers and ISPs and the Uganda Internet Exchange Point, where Workonline plans to peer.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Savanna fibre-to-the-home footprint and subscribers</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Savanna Targets One Million New Fibre Connections in East Africa](https://nilepost.co.ug/businesses/388110/savanna-targets-one-million-new-fibre-connections-in-east-africa)** — Nile Post, 17 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
-
-Savanna Telecom announced plans on 17 November 2026 for one million more fibre home passes across Uganda, Tanzania and Kenya in 2027. This would double its coverage to over two million homes. It reports over 250,000 active fibre-to-the-home subscribers, 16,000km of fibre built and 8,000km under construction. FiberHome is its equipment partner.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Active mobile subscriptions</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[UCC Market Performance Report Q3 2026 (July - September 2026)](https://www.ucc.co.ug/wp-content/uploads/2026/11/UCC-Market-Report-for-Q3-2026-Sep-2026.pdf)** — Uganda Communications Commission, 20 November 2026
-
-Uganda had 50.6 million active mobile and 19.6 million mobile internet subscriptions in September 2026. Fibre reached 86,229 km, up from 80,257 km in June. Quarterly telecom revenue was UGX 1.74 trillion.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Deployed optical fibre</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[UCC Market Performance Report Q3 2026 (July - September 2026)](https://www.ucc.co.ug/wp-content/uploads/2026/11/UCC-Market-Report-for-Q3-2026-Sep-2026.pdf)** — Uganda Communications Commission, 20 November 2026
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Kalangala Connect Lake Victoria subsea cable</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Uganda launches first Lake Victoria submarine internet cable](https://www.monitor.co.ug/uganda/news/national/uganda-launches-first-lake-victoria-submarine-internet-cable-5677782)** — Daily Monitor, 20 November 2026
-
-Uganda launched its first submarine fibre-optic cable under Lake Victoria, the Daily Monitor reported on 20 November 2026. The Kalangala Connect cable runs six kilometres from Bukakkata on the mainland to Bogoma on Buggala Island. It is meant to improve connectivity in the Ssese Islands.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Mobile broadband subscriptions</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[UCC Market Performance Report Q3 2026 (July - September 2026)](https://www.ucc.co.ug/wp-content/uploads/2026/11/UCC-Market-Report-for-Q3-2026-Sep-2026.pdf)** — Uganda Communications Commission, 20 November 2026
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Smartphones in use</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[UCC Market Performance Report Q3 2026 (July - September 2026)](https://www.ucc.co.ug/wp-content/uploads/2026/11/UCC-Market-Report-for-Q3-2026-Sep-2026.pdf)** — Uganda Communications Commission, 20 November 2026
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AXIAN Telecom tower estate in Uganda</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AXIAN Telecom Revenue Rises 23% to $1.5 Billion in Nine Months](https://techafricanews.com/2026/11/26/axian-telecom-revenue-rises-23-percent-to-1-5-billion/)** — Tech Africa News, 26 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
-
-AXIAN Telecom reported unaudited revenue of $1.505 billion for the nine months to September 2026, up 23% from $1.224 billion, and adjusted EBITDA of $626 million, up 20%. Digital and mobile financial services grew 38%. Nine-month profit fell to $41 million from $196 million, partly from a fair-value loss on its Jumia investment. Subscribers rose 11% to 47.8 million.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -683,90 +405,6 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 </div>
 
 ### Cybersecurity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Global Cybersecurity Index score</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[UCC Market Performance Report Q3 2026 (July - September 2026)](https://www.ucc.co.ug/wp-content/uploads/2026/11/UCC-Market-Report-for-Q3-2026-Sep-2026.pdf)** — Uganda Communications Commission, 20 November 2026
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Legitimate pay-TV subscriptions</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[UCC Market Performance Report Q3 2026 (July - September 2026)](https://www.ucc.co.ug/wp-content/uploads/2026/11/UCC-Market-Report-for-Q3-2026-Sep-2026.pdf)** — Uganda Communications Commission, 20 November 2026
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Malware infections</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[UCC Market Performance Report Q3 2026 (July - September 2026)](https://www.ucc.co.ug/wp-content/uploads/2026/11/UCC-Market-Report-for-Q3-2026-Sep-2026.pdf)** — Uganda Communications Commission, 20 November 2026
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National computer emergency response team</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[UCC Market Performance Report Q3 2026 (July - September 2026)](https://www.ucc.co.ug/wp-content/uploads/2026/11/UCC-Market-Report-for-Q3-2026-Sep-2026.pdf)** — Uganda Communications Commission, 20 November 2026
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Central bank Cyber and Technology Risk Management Guidelines</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Talking Points - Official Opening of the Visa Uganda Office | Kampala](https://bou.or.ug/uploads/Talking_Points_Visa_Uganda_Office_Opening_7b9c8f7575.pdf)** — Bank of Uganda, 26 November 2026
-
-The Bank of Uganda governor opened Visa's permanent Kampala office on 26 November 2026. He urged Visa to use payments data, with consent and privacy safeguards, to widen credit to small firms, and said the bank is advancing the National Payment Switch and an instant-payments blueprint. He put reported cybercrime cases at 474 in 2024 and 412 in 2025.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Recorded cybercrime cases</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Talking Points - Official Opening of the Visa Uganda Office | Kampala](https://bou.or.ug/uploads/Talking_Points_Visa_Uganda_Office_Opening_7b9c8f7575.pdf)** — Bank of Uganda, 26 November 2026
-
-Summarised under [Cybersecurity](#cybersecurity).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -846,98 +484,6 @@ Bank of Uganda figures show about 4.1 million borrowers on credit bureau records
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">NIRA disaster-recovery and business-continuity site</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Report of the Public Accounts Committee (Commissions, Statutory Authorities and State Enterprises) on the Report of the Auditor General on the Audited Accounts of the National Identification and Registration Authority for the Audit Year Ended December 2025](https://www.parliamentwatch.ug/media/OSASE1-26__Report_on_NIRA_Audited_Accounts_for_2025.pdf)** — Parliament of Uganda, 1 November 2026
-
-Uganda's parliamentary accounts committee reported in November 2026 on the identification authority's 2025 audit. The Auditor General had found about 17 million applicants still without cards in October 2025, and 4.3 million new applicants without identity numbers. The authority has no disaster-recovery site, and its move to the MOSIP platform stood at 40 per cent.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Nationwide refugee verification exercise, 2026</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PS Kakooza assesses refugee verification progress in Kiryandongo](https://opm.go.ug/ps-kakooza-assesses-refugee-verification-progress-in-kiryandongo/)** — Office of the Prime Minister, 3 November 2026
-
-Uganda's Office of the Prime Minister reported in November 2026 that biometric verification had reached 15.24% of refugees and asylum seekers at Kiryandongo settlement. The government runs the national exercise with UNHCR every two years.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sudan Situation: UNHCR Monthly External Update #124 - October 2026](https://data.unhcr.org/en/documents/download/125047)** — UNHCR, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a>
-
-UNHCR's October 2026 update says Sudan began issuing refugee identity cards in White Nile, where nearly 2,900 refugees received foreigner numbers. It also reports biometric registration in Chad and Fayda digital ID issuance at Ethiopia's Ura refugee site.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National identification number and the taxpayer number</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[NIN is TIN](https://ura.go.ug/en/nin-is-tin/)** — Uganda Revenue Authority, 10 November 2026
-
-The Uganda Revenue Authority explains that the National Identification Number now serves as the Tax Identification Number for individual taxpayers. Cabinet approved the change on 31 August 2026, following an amendment to the Tax Procedures Code Act in 2025/26. The authority says separate identifiers had left duplicate and fragmented taxpayer records.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Bank verification of borrowers' marital status with NIRA</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Matrimonial property loan disputes: Banks turn to NIRA](https://www.monitor.co.ug/uganda/news/national/matrimonial-property-loan-disputes-banks-turn-to-nira-5669142)** — Daily Monitor, 13 November 2026
-
-Banks and NIRA are working on a way for lenders to check borrowers' marital status before approving loans. Banks have lost court cases over matrimonial property pledged without both spouses' consent.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Secure Identification System</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Uganda: New National Identification and Registration Authority (NIRA) system set to tighten security in banking transactions](https://www.africa-newsroom.com/press/uganda-new-national-identification-and-registration-authority-nira-system-set-to-tighten-security-in-banking-transactions)** — Parliament of Uganda, 18 November 2026
-
-Internal Affairs Minister Ephraim Kamuntu told Parliament on 18 November 2026 that banks must integrate the National Security Information System of the national ID authority NIRA. Customer data is then retrieved from the NIRA database by ID number. As at 28 October 2026, 10 of 107 partner institutions were transacting on it. MPs objected to the cost to customers of the interim letter.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Uganda National Root Certification Authority</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Uganda Establishes National Root Certification Authority for Secure Digital Services](https://techafricanews.com/2026/11/19/uganda-establishes-national-root-certification-authority/)** — Tech Africa News, 19 November 2026
-
-Uganda's National Information Technology Authority completed the key-generation and signing ceremony for its national public key infrastructure, reported on 19 November 2026. The ceremony created a National Root Certification Authority and an issuing authority under the UDAP-GovNet project. It is the basis for verifiable electronic signatures. The ceremony date is not stated.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Six-month extension for SIM cards registered on refugee documents</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1001,146 +547,6 @@ Uganda's communications regulator had Airtel Uganda suspend SIM registration ser
 </div>
 
 ### Digital Payments and Fintech
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Card and point-of-sale payments</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Statistical Abstract 2026](https://bou.or.ug/uploads/Bank_of_Uganda_Statistical_Abstract_2026_8e648dd8f0.pdf)** — Bank of Uganda, 1 November 2026
-
-The Bank of Uganda published its Statistical Abstract 2026 in November 2026. Its payment-systems chapter reports mobile money worth UGX 421.0 trillion in FY2025/26, up 29.1%, with 37.8 million active users and 1.25 million agents. It also carries series for RTGS, ACH and card channels for 2021 to 2025.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">E-money transaction value</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Statistical Abstract 2026](https://bou.or.ug/uploads/Bank_of_Uganda_Statistical_Abstract_2026_8e648dd8f0.pdf)** — Bank of Uganda, 1 November 2026
-
-Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">East African Payment System</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Uganda: East African Community Affairs (EAC) member states plot to reduce dollar dependence](https://www.africa-newsroom.com/press/uganda-east-african-community-affairs-eac-member-states-plot-to-reduce-dollar-dependence?lang=en)** — Parliament of the Republic of Uganda (via APO Group), 4 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
-
-Uganda's EAC Affairs minister Rebecca Kadaga told Parliament on 3 November 2026 that the East African Payment System links only four countries' RTGS systems. These are Uganda, Kenya, Tanzania and Rwanda. She set out how an EAC cross-border payment masterplan, adopted in 2025, is to reduce use of the US dollar.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">East African Payment System payments to and from Uganda</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Regional payments rail carries fewer, larger Ugandan transfers](https://www.ceo.co.ug/regional-payments-rail-carries-fewer-larger-ugandan-transfers/)** — CEO East Africa, 4 November 2026
-
-Summarised under [Regional collaboration](#regional-collaboration).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">MTN MoMo active users</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[MTN Uganda Limited: Unaudited financial results for the nine months ended 30 September 2026](https://www.mtn.co.ug/wp-content/uploads/sites/7/2026/11/MTN-Uganda-Limited-Earnings-Release-Q3-2026.pdf)** — MTN Uganda Limited, 4 November 2026
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Housing Finance Bank services on the Interswitch agent network</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Interswitch deepens Uganda's digital banking reach](https://www.itweb.africa/article/interswitch-deepens-ugandas-digital-banking-reach/nWJadMbNR3EMbjO1)** — ITWeb Africa, 5 November 2026
-
-Housing Finance Bank joined Interswitch's Quickteller agency banking network in Uganda on 4 November 2026. Customers can deposit, withdraw by card and check balances at more than 23,000 agents. The bank said its pilot had processed over UGX49 billion.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">MoKash mobile savings and credit service (MTN MoMo and NCBA Bank)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[MTN Uganda's MoKash Disburses UGX 3.2 Trillion in 10 Years](https://techafricanews.com/2026/11/18/mtn-ugandas-mokash-disburses-ugx-3-2-trillion-in-10-years/)** — Tech Africa News, 18 November 2026
-
-MTN MoMo Uganda said its MoKash savings and credit service, run with NCBA Bank Uganda, has disbursed about UGX 3.2 trillion in ten years. The figure was given at an anniversary event attended by finance minister Henry Musasizi.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Stanbic Bank embedded-finance model</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Stanbic Bank partners with ERP providers to accelerate embedded finance in Uganda](https://www.report.co.ug/articles/business/stanbic-bank-partners-with-erp-providers-to-accelerate-embedded-finance-in-uganda)** — Report.co.ug, 18 November 2026
-
-Stanbic Bank Uganda launched an embedded-finance model in Kampala on 17 November 2026. It partners with ERP providers, fintechs and technology firms to connect business systems to the bank through APIs, for payments, collections and credit records. The national IT authority urged continuous compliance rather than a one-time approval.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Mobile money accounts, registered and active</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mobile money accounts hit 62m, but 23m go three months without transacting](https://www.monitor.co.ug/uganda/business/markets/mobile-money-accounts-hit-62m-but-23m-go-three-months-without-transacting--5677234)** — Daily Monitor, 20 November 2026
-
-Bank of Uganda data reported on 20 November 2026 show 62.12 million registered mobile money accounts in September 2026, up 17.5% year on year. Accounts used in the previous 90 days numbered 39.10 million, or 62.9% of the total. That share was 67.3% a year earlier.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Pesapal routing on the Interswitch network</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Interswitch and Pesapal Expand Payment Interoperability and Verve Card Acceptance in Uganda](https://www.pesapal.com/blog/interswitch-and-pesapal-expand-payment-interoperability-and-verve-card-acceptance-in-uganda)** — Pesapal, 24 November 2026
-
-Pesapal joined the Interswitch switching network in Uganda, announced on 24 November 2026. Its card transactions now route locally to more than 19 banks and non-banks on Interswitch. Over 4,900 merchant locations can accept Verve cards, including those issued in Nigeria, Kenya and the Gambia.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1306,6 +712,14 @@ pawaPay reported instability in MTN services in Uganda from 17:26 UTC on 21 Dece
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Incident affecting MTN in UGANDA](https://status.rafiki.com/incidents/01MB4Z9KSWM1EBJ7CNZ91XBZ38)** — Rafiki (status page), 31 December 2026
+
+MTN Uganda payout route in full outage on 31 December 2026, 02:36 to 05:56 UTC, partner fault.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1358,31 +772,9 @@ Equity Bank has added PAPSS cross-border payments, interoperable QR payments in 
 
 <div class="bulletin-item" markdown="1">
 
-**[Procurement consultancy - Upgrade of the Uganda Land Information Management Solution (UGNLIS) Using Blockchain and Artificial Intelligence](https://tenderpilotug.com/t/egp-417927332)** — TenderPilot (e-GP notice by Ministry of Lands, Housing and Urban Development, Uganda), 2 November 2026
-
-Uganda's Ministry of Lands, Housing and Urban Development is tendering consultancy to supervise an upgrade of its land information system. The upgrade adopts blockchain and AI; the notice, published 2 November 2026, closes on 2 December 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Govt adopts blockchain, AI to combat land-sale fraud](https://www.parliament.go.ug/index.php/news/4793/govt-adopts-blockchain-ai-combat-land-sale-fraud)** — Parliament of Uganda, 10 December 2026
 
 Uganda's lands ministry told Parliament on 10 December 2026 that it has begun moving land transactions to a blockchain-based information system supported by AI. It is working with Alpha X on a digital land registry. It reported financial approval for US$36 million in consultancy fees.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">URSB online registration system (OBRS, then the unified e-Registry)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[URSB launches mobile app for business registration services](https://pmldaily.com/news/2026/11/ursb-launches-mobile-app-for-business-registration-services.html)** — PML Daily, 5 November 2026
-
-Uganda's Registration Services Bureau launched URSB Connect, a mobile app, on 5 November 2026. It covers company and business-name registration, name searches, annual returns, trademarks and the SIMPO chattels registry. It runs alongside the bureau's eRegistry platform.
 
 </div>
 
@@ -1463,34 +855,6 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 </div>
 
 ### Other GovTech and e-Gov
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Government Digital Registry</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[What Dr Aminah Zawedde leaves behind at the ICT ministry](https://pmldaily.com/news/world/2026/11/what-dr-aminah-zawedde-leaves-behind-at-the-ict-ministry.html)** — PML Daily, 10 November 2026
-
-Uganda's President moved ICT Permanent Secretary Aminah Zawedde to the Office of the Prime Minister on 9 November 2026, PML Daily reported. The profile relays ministry figures. The Government Digital Registry listed about 743 systems in May 2026. The ICT budget rose from about UGX 104bn in FY2022/23 to about UGX 490bn this year.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Uganda Management of Complaints System (UMCS)</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Uganda Trains District IT Officers to Improve Government Website Security](https://techafricanews.com/2026/11/30/uganda-trains-district-it-officers-government-website-security/)** — Tech Africa News, 30 November 2026
-
-Summarised under [Standards](#standards).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1625,34 +989,8 @@ Makerere University began issuing digital transcripts in December 2026 to studen
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
-<a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#rural-digital-data-capture">Rural digital data capture</a>
 </nav>
-
-### Digitalisation of sub-national government
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">District local government website template</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[NITA-U revamps district websites to bring services closer to citizens](https://www.monitor.co.ug/uganda/news/national/nita-u-revamps-district-websites-to-bring-services-closer-to-citizens-5684672)** — Daily Monitor, 26 November 2026
-
-NITA-U began training IT officers from 145 districts on a new district website template. District officers cited unfunded IT units and districts not yet connected to the national backbone.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Uganda Trains District IT Officers to Improve Government Website Security](https://techafricanews.com/2026/11/30/uganda-trains-district-it-officers-government-website-security/)** — Tech Africa News, 30 November 2026
-
-Summarised under [Standards](#standards).
-
-</div>
-
-</div>
 
 ### Rural digital data capture
 
@@ -1679,34 +1017,6 @@ In an opinion piece in The Standard, consultant Joshua Wathanga argues that Keny
 </nav>
 
 ### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Commonwealth Youth AI Readiness Index placing</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Will Uganda’s youth power the AI economy, or be left behind by it?](https://www.independent.co.ug/will-ugandas-youth-power-the-ai-economy-or-be-left-behind-by-it/)** — The Independent (Uganda), 13 November 2026
-
-The 2026 Commonwealth Youth AI Readiness Index was produced by the Ayre Think Tank. It was unveiled around the 1-4 November Commonwealth summit in Antigua and Barbuda. It ranks Uganda 23rd of 56 countries with a score of 47.0 out of 100, below the study's benchmark of 53. The study estimates AI could add US$899 million to Uganda's GDP over a decade.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">COP31 pledge on AI as part of the climate solution</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Can AI data centres help power underserved African communities?](https://www.climatechangenews.com/2026/11/16/can-ai-data-centres-help-power-underserved-african-communities/)** — Climate Home News, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Somalia, Uganda and Sierra Leone endorsed the COP31 presidency's voluntary pledge on AI and climate at the UN climate summit in Antalya on 16 November 2026. Nine countries and more than 40 companies had signed it. Signatories commit to powering AI infrastructure sustainably, and the pledge calls for computing access for developing countries.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1737,48 +1047,6 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 </div>
 
 ### Innovation ecosystem
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Regional ICT innovation hubs</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Govt to open ICT innovation hub at Mountains of the Moon University](https://www.newvision.co.ug/category/education/govt-to-open-ict-innovation-hub-at-mountains-NV_243990_112026)** — New Vision, 13 November 2026
-
-Uganda's Ministry of ICT announced on 10 November 2026 a new ICT innovation hub at Mountains of the Moon University in Fort Portal. It joins regional hubs at Soroti, Muni, Kabale and Busitema universities. At the same event, four startups from the UJ-Connect programme shared grants totalling US$6,500.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">UJ Connect entrepreneurship programme</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Govt to open ICT innovation hub at Mountains of the Moon University](https://www.newvision.co.ug/category/education/govt-to-open-ict-innovation-hub-at-mountains-NV_243990_112026)** — New Vision, 13 November 2026
-
-Summarised under [Innovation ecosystem](#innovation-ecosystem).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Communications Testbed</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[UCC Market Performance Report Q3 2026 (July - September 2026)](https://www.ucc.co.ug/wp-content/uploads/2026/11/UCC-Market-Report-for-Q3-2026-Sep-2026.pdf)** — Uganda Communications Commission, 20 November 2026
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1822,20 +1090,6 @@ Uganda's science ministry launched the Innovate Uganda online platform in Moroto
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Third National Strategy for Financial Literacy 2026-2031</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Financial services must go beyond deposits and withdrawals, says BoU](https://www.monitor.co.ug/uganda/news/national/financial-services-must-go-beyond-deposits-and-withdrawals-says-bou-5668828)** — Daily Monitor (Uganda), 12 November 2026
-
-Bank of Uganda Deputy Governor Augustus Nuwagaba spoke at the Annual Financial Inclusion and Financial Literacy Forum in Kampala on 12 November 2026. He cited an overall inclusion rate of 81% from the FinScope 2023 survey. He named three priorities. They were financial literacy and consumer protection, digital innovation and inclusive infrastructure, and financing for productive growth.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">UNATU laptop scheme for teachers</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1849,20 +1103,6 @@ Uganda's national teachers' union plans to buy an initial 10,000 laptops for mem
 </div>
 
 ### Training and skills
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital skilling for faith-based health centres</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[UCC Market Performance Report Q3 2026 (July - September 2026)](https://www.ucc.co.ug/wp-content/uploads/2026/11/UCC-Market-Report-for-Q3-2026-Sep-2026.pdf)** — Uganda Communications Commission, 20 November 2026
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1910,20 +1150,6 @@ Uganda's Auditor General and Poland's Supreme Audit Office began a three-year EU
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Research and education network memorandum with Malawi</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ubuntu in Action: MAREN and RENU Sign MoU to Advance Research and Education in Africa!](https://maren.ac.mw/ubuntu-in-action-maren-and-renu-sign-mou-to-advance-research-and-education-in-africa/)** — MAREN, 9 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a>
-
-The research and education networks of Malawi (MAREN) and Uganda (RENU) signed a memorandum of understanding at UbuntuNet-Connect 2026 in Lilongwe. The chief executives, Solomon Dindi and Nicholas Mbonimpa, signed it. It covers institutional collaboration and the sharing of knowledge and experience.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Joint Laboratory on Natural Disaster Monitoring and Early Warning (Makerere University and Tsinghua University)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1945,76 +1171,6 @@ Uganda's Deputy Speaker, Thomas Tayebwa, asked a Tsinghua University delegation 
 </nav>
 
 ### Access to services
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Telecentre connectivity in refugee-hosting regions</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Request for Bids | Small Works (One-Envelope Bidding Process) · National Information Technology Authority- Uganda (NITA-U) · TenderPilot](https://tenderpilotug.com/t/gu-110198)** — TenderPilot (NITA-U notice), 9 November 2026
-
-Uganda's NITA-U invited bids on 9 November 2026 for telecentre infrastructure and connectivity in refugee-host communities. The contract, under the World Bank-financed Uganda Digital Acceleration Project, has three regional lots. Bids close on 3 December 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Average monthly consumer data spend</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[UCC Market Performance Report Q3 2026 (July - September 2026)](https://www.ucc.co.ug/wp-content/uploads/2026/11/UCC-Market-Report-for-Q3-2026-Sep-2026.pdf)** — Uganda Communications Commission, 20 November 2026
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Uganda Sign Language digitisation grant (UCUSAF)</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[UCC Market Performance Report Q3 2026 (July - September 2026)](https://www.ucc.co.ug/wp-content/uploads/2026/11/UCC-Market-Report-for-Q3-2026-Sep-2026.pdf)** — Uganda Communications Commission, 20 November 2026
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Buy-now-pay-later smartphone financing</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[MTN Uganda Teams Up with MOGO to Offer Smartphone Financing Plans](https://www.telecomreviewafrica.com/articles/telecom-operators/29523-mtn-uganda-teams-up-with-mogo-to-offer-smartphone-financing-plans/)** — Africa Telecom Review, 27 November 2026
-
-MTN Uganda and MOGO launched instalment financing for TECNO, Infinix and itel smartphones. Repayment runs up to 52 weeks, with 3GB of monthly data for three months. MOGO says it has financed more than 300,000 smartphones in Uganda since April 2025. It says only 38% of internet-capable devices in Uganda are smartphones.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Refugee Documentation Information Pack for Uganda</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Why govt has developed refugees' information pack](https://www.newvision.co.ug/category/news/why-govt-has-developed-refugees-information-p-NV_245066_112026)** — New Vision, 29 November 2026
-
-Uganda's Office of the Prime Minister and the International Rescue Committee launched a guide to refugee documents in Kampala in November 2026. It explains how to get and replace papers, open bank accounts and work. At the launch, an official said registration of refugees' phone numbers had resumed after the communications regulator suspended it.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -2118,28 +1274,6 @@ A Ugandan app called Soma Sente, which reads banknote values aloud for visually 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Free smartphone proof of concept</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Uganda - PP-26: Policy statement](https://pp.itu.int/2026/en/itu_policy_statements/uganda/)** — International Telecommunication Union (statement by Uganda), 11 November 2026
-
-Summarised under [Regional collaboration](#regional-collaboration).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[UGANDA HIGHLIGHTS DIGITAL TRANSFORMATION AGENDA AT ITU CONFERENCE](https://www.ucc.co.ug/uganda-highlights-digital-transformation-agenda-at-itu-conference/)** — Uganda Communications Commission, 11 November 2026
-
-Summarised under [Regional collaboration](#regional-collaboration).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">ICT in Education programme (UCUSAF)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2183,58 +1317,8 @@ Summarised under [Digital divides](#digital-divides).
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
-<a href="#national-statistics">National statistics</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#open-data">Open data</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geospatial-data">Geospatial data</a>
 </nav>
-
-### National statistics
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Women's digital entrepreneurship barometer (AEDIB 2.0)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Technical Assistance for Capacity Building in Gender-Disaggregated Data Collection on Women's Entrepreneurship and Digitalization and Development of a Women's Digital Entrepreneurship Barometer Methodology (TZA25001-10032)](https://www.enabel.be/app/uploads/2026/11/TZA25001-10032_Tender-Specifications.pdf)** — Enabel, 6 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
-
-Enabel published tender TZA25001-10032 on 6 November 2026 for technical assistance on gender-disaggregated data on women's entrepreneurship and digitalisation. The work includes a women's digital entrepreneurship barometer methodology for Tanzania and Uganda, under a 730-day contract. Bids close on 27 November 2026 at 16:00 East Africa Time.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">UBOS Service Delivery Standards</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[UBOS Unveils New Data Strategy to Support Uganda's Tenfold Economic Growth Ambition](https://nilepost.co.ug/news/387592/ubos-unveils-new-data-strategy-to-support-ugandas-tenfold-economic-growth-ambition)** — Nile Post, 15 November 2026
-
-The Uganda Bureau of Statistics launched its Fourth Plan for National Statistical Development, Strategic Plan IV and new Service Delivery Standards during Africa Statistics Week 2026. The standards set response times for users' data requests. State Minister Lugoloobi said data use in decision-making remains inadequate.
-
-</div>
-
-</div>
-
-### Open data
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Statistics bureau datasets download page</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Statistics - Uganda Bureau of Statistics](https://www.ubos.org/datasets/)** — Uganda Bureau of Statistics, 9 November 2026
-
-The Uganda Bureau of Statistics offers price indices and quarterly GDP and trade series as Excel tables. The price indices cover consumers, producers and construction, monthly. The newest posting, of 9 November 2026, is the Labour Market Survey report for July to September 2026.
-
-</div>
-
-</div>
 
 ### Geospatial data
 
