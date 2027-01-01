@@ -1,0 +1,36 @@
+iso3,system,country_label,class,platform,owner,tiers,sources
+MOZ,Sistema de Certificação Digital de Moçambique (SCDM),MOZ,other,,INTIC,State Root Certification Authority; second-tier certification bodies to be accredited,2026-12-25-moz-ceadigilaw-digital-certification-system
+MOZ,Serviço de Assinaturas Electrónicas,MOZ,other,,,,2026-12-25-moz-ceadigilaw-digital-certification-system
+MOZ,Sistema de Certificação Digital de Moçambique (SCDM),Sistema de Certificação Digital de Moçambique,other,,INTIC,,2026-12-23-moz-intic-sistema-certificacao-digital-assinaturas
+MOZ,Serviço de Assinaturas Electrónicas,Serviço de Assinaturas Electrónicas,other,,INTIC,,2026-12-23-moz-intic-sistema-certificacao-digital-assinaturas
+MOZ,Sistema de Certificação Digital de Moçambique (SCDM),Sistema de Certificação Digital de Moçambique,other,PKI with CertAU and traditional certification chains; Assinador Avançado do INTIC,"INTIC, IP",,2026-12-10-moz-intic-advanced-signer-post-quantum
+MOZ,Digital Certification System,Sistema de Certificação Digital / ACRM,other,,Government of Mozambique,,2026-12-02-moz-more-than-40-institutions-already-using-electronic-signatures
+MOZ,Sistema de Certificacao Digital de Mocambique (SCDM),Mozambique,other,,INTIC,State Root CA; second-level certifiers planned,2026-11-30-moz-intic-brazil-iti-digital-certification
+MOZ,Law no. 3/2017 Electronic Transactions Law,Mozambique,other,,,,2026-11-30-moz-intic-brazil-iti-digital-certification
+MOZ,Sistema de Certificação Digital de Moçambique (SCDM),Mozambique,other,AC Raiz do Estado,INTIC,,2026-11-30-moz-intic-digital-certification-system-launch
+MOZ,Assinador Digital,Assinador Digital,signature,,INTIC,,2026-10-08-moz-mznews-certificacao-digital-brasil
+MOZ,Digital Certification System of Mozambique (SCDM),Sistema de Certificacao Digital de Mocambique,signature,,INTIC,,2026-10-08-moz-mznews-certificacao-digital-brasil
+MOZ,Digital Certification System,Mozambique,other,,INTIC,,2026-08-25-mozambique-tablu-tech-digital-trust-biometricupdate
+MOZ,Digital Certification System (DCS),Digital Certification System,other,"Root Certification Authority, PKI","INTIC, IP",public and private sector transactions,2026-08-25-mozambique-tablu-tech-digital-trust-biometricupdate
+MOZ,MoDi Sign,MoDi Sign,other,advanced digital signature and PKI platform under discussion,INTIC with Tablu Tech,public and private sector,2026-08-25-mozambique-tablu-tech-digital-trust-biometricupdate
+MOZ,National mobile digital identity and electronic signature infrastructure,,signature,X-Road integration,ATDI,,2026-05-29-atdi-mobile-digital-id-tender
+MOZ,National PKI/CA,PKI/CA,signature,,,,2026-05-29-atdi-mobile-digital-id-tender
+MOZ,Mobile digital ID and e-signature,Mozambique,other,"smartphone app, SIM and eSIM",ATDI,3,2026-05-26-seeks-partner-mobile-digital-id-esignature-biometricupdate
+MOZ,National mobile digital identity and e-signature infrastructure,mobile digital ID and digital signature infrastructure,other,"app, Java Card SIM, eSIM; X-Road; PKI/CA with HSM",ATDI,"national, rural and basic-phone users",2026-05-26-seeks-partner-mobile-digital-id-esignature-biometricupdate
+MOZ,National mobile digital identity and electronic signature infrastructure,,signature,,ATDI,,2026-05-25-tender-mobile-digital-identity-signature-clubofmozambique
+MOZ,Digital Certification System of Mozambique (SCDM),Sistema de Certificacao Digital de Mocambique,signature,,INTIC,,2026-02-13-intic-iti-brasil-memorando-certificacao-digital
+MOZ,Sistema de Certificacao Digital de Mocambique (SCDM),Mozambique,other,,Ministry of Communications and Digital Transformation,,2025-11-13-moz-oeconomico-digitalizacao-7033-funcionarios-formados
+MOZ,Sistema de Certificação Digital de Moçambique (SCDM),MOZ,other,PKI,INTIC,State Root CA; second-level CAs in preparation,2025-07-04-moz-comite-gestor-do-sistema-de-certificacao-digital-de-mocambique-aprova
+MOZ,Sistema de Certificacao Digital de Mocambique (SCDM),SCDM,other,assinadoravancado.gov.mz; built with Brazil's LabSEC under a 2022 MoU,INTIC,,2025-01-14-moz-sistema-de-certificacao-digital-mocambique-registou-crescimento-na-ade
+MOZ,Sistema de Certificação Digital de Moçambique (SCDM),SCDM,other,,,,2026-12-23-moz-intic-conselho-consultivo-balanco-2026
+MOZ,Sistema de Certificação Digital de Moçambique (SCDM),MOZ,other,,INTIC,,2026-10-08-moz-formacao-no-brasil-reforca-competencias-de-mocambique-em-infra-estrutu
+MOZ,Assinador Digital,MOZ,other,,INTIC,,2026-10-08-moz-formacao-no-brasil-reforca-competencias-de-mocambique-em-infra-estrutu
+MOZ,digital signature platform,Mozambique,other,,MCTD,,2026-02-12-moz-governo-mobiliza-o-pais-para-definir-estrategia-nacional-de-transforma
+MOZ,Digital Certification System of Mozambique (SCDM),Sistema de Certificacao Digital de Mocambique,signature,,INTIC,,2024-08-23-moz-nao-ha-vazio-legal-para-proteger-direitos-digitais-de-cidadaos-mocambi
+MOZ,National mobile digital ID and digital signature infrastructure (EDGE),Mozambique,other,,ATDI,,2026-09-28-moz-biometricupdate-citizen-portal-digital-id-shortlist
+MOZ,Autoridade Certificadora Raiz de Moçambique,Root Certification Authority of Mozambique,other,,,,2026-12-09-moz-intic-budapest-convention-accession-2027
+MOZ,Sistema de Certificação Digital de Moçambique,Mozambique Digital Certification System,other,PKI,INTIC,,2026-11-27-moz-intic-destaca-importancia-da-infra-estrutura-publica-digital-para-a-moderni
+MOZ,National identity card (DNIC),Mozambique,other,,DNIC,,2026-07-27-mozambique-national-id-legal-framework-dnic
+MOZ,Digital signature platform,Mozambique,other,,Government,,2026-02-12-moz-mozambique-govt-wants-private-sector-active-in-nation-s-digital-transf
+MOZ,Sistema de Certificacao Digital de Mocambique,SCDM,other,,,,2025-08-28-moz-mctd-e-eurocam-celebram-memorando-de-entendimento
+MOZ,Advanced Digital Signer,MOZ,other,INTIC portal,INTIC,,2025-04-24-moz-e-m-magazine-the-role-of-government-institutions-in-the-digital-world

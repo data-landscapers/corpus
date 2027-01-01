@@ -1,0 +1,4 @@
+iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
+SDN,esignatures,service,coverage,inservice,2026,SDN-001;SDN-003;SDN-004;SDN-006;SDN-007,SDN-005=underway;SDN-002=underway,
+SDN,esignatures,reach,coverage,,,,,nothing found
+SDN,esignatures,share,coverage,,,,,nothing found

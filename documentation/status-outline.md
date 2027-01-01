@@ -135,6 +135,7 @@ Each bullet carries the ids that answer it, from `prep/status-indicators-africa-
   - Who owns it and whether it is sustainable — `id-ownership-maintenance`, `id-ownership-sustainability`, `id-ownership-oversight`
 - **Authentication**
   - What the credential technically does — `id-functionality-authdigital`, `id-functionality-authgovtportal`, `id-functionality-kycenable`, `id-functionality-dataview`
+- **Electronic signatures and trust services in use** `[PROPOSED]` — who can sign or certify a document electronically, and how far it is used; no DPI variable bears on it, so the section is answered from the sources
 - **Digital id from birth**
   - Whether civil registration underpins it, and how completely — `id-governance-crvs`, `reg-cr-exists`, `reg-cr-uptake`, `reg-cr-inclusive`, `iiag-pubadmin-civreg`
 - **Interoperability of birth registration and digital id** — as above: whether civil registration underpins it, and how completely

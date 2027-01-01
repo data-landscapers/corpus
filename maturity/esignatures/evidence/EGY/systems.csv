@@ -1,0 +1,27 @@
+iso3,system,country_label,class,platform,owner,tiers,sources
+EGY,ITIDA root certification authority,Egypt,other,,ITIDA,,2026-11-13-egy-eu-electronic-signature-technical-compatibility
+EGY,Egypt Trusted List for Electronic Signatures and Seal Schemes,Egypt,other,,Government of Egypt,,2026-11-12-eu-egypt-electronic-signatures-trusted-list
+EGY,Biometric electronic verification system,EGY,other,Sci Shield,MCIT with Ministry of Interior,,2026-09-18-egy-elmydan-biometric-verification-digital-identity-launch
+EGY,منظومة التحقق البيومتري الإلكتروني (الهوية الرقمية),Electronic biometric verification (digital identity) system,other,built with Sci Shield,"NTRA with ITIDA, MCIT and Ministry of Interior","licensed mobile telecom companies, trial operation",2026-09-18-egy-elmydan-biometric-verification-digital-identity-launch
+EGY,NTRA biometric verification and e-signature system,Egypt,other,integration platform connected to the Interior Ministry's Civil Status Sector,NTRA,pilot,2026-08-26-egy-egypt-launches-biometric-verification-system-for-remote-digi
+EGY,electronic biometric verification system,Electronic biometric verification system,other,built with CyShield,"NTRA with ITIDA, MCIT and Ministry of Interior","licensed mobile operators, pilot phase",2026-08-26-egy-egypt-launches-biometric-verification-system-for-remote-digi
+EGY,Biometric verification and e-signature system,Egypt,other,CyShield,NTRA / MCIT,,2026-08-26-egy-mcit-biometric-verification-e-signature-system-launch
+EGY,Digital trust e-signature and e-seal services,خدمات التوقيع والختم الإلكتروني,signature,,MCIT,,2026-07-19-ahram-pm-presidential-directives-digital-transformation
+EGY,Government Electronic Certification Authority,EGY,other,,Ministry of Finance,,2026-06-16-egy-upgraded-government-e-signature-data-centre
+EGY,Digified e-contract signing,Digified,signature,,Digified,,2025-08-11-digified-ekyc-esignature-fra-license-biometricupdate
+EGY,Digital signature and e-seal services,EGY,other,,ITIDA (regulator),,2025-03-01-egy-itida-regulates-digital-signature-to-secure-transactions-drive-digital
+EGY,Egypt Trust e-signature and e-seal platform,Egypt,other,locally hosted multi-tenant platform,Egypt Trust (ITIDA-licensed),,2026-11-12-facephi-and-egypttrust-partner-on-digital-identity-and-fraud-preventio
+EGY,Remote e-signature infrastructure,ITIDA remote signing,other,,ITIDA,,2026-11-11-egy-remote-power-of-attorney-face-biometric-and-remote-e-signature
+EGY,Digital identity app,Digital identity app,other,Digital Egypt,MCIT,,2026-11-11-egy-remote-power-of-attorney-face-biometric-and-remote-e-signature
+EGY,unified digital property registration platform,Egypt,other,online platform with e-signature,Ministry of Justice,,2026-10-28-youm7-egypt-justice-property-registry-digital
+EGY,Digital Egypt portal,Egypt,other,government services portal,Government of Egypt,,2026-10-28-youm7-egypt-justice-property-registry-digital
+EGY,Digital Identity (electronic biometric verification),Egypt,other,,MCIT / NTRA,"pilot, four mobile operators",2026-08-26-egy-masrtimes-mcit-launches-digital-identity-remote-mobile-services
+EGY,Digital trust e-signature and e-seal services,خدمات التوقيع والختم الإلكتروني,signature,,MCIT,,2026-07-19-rabt-105-jiha-hukumiyya-242-khidma-mansat-misr-al-raqmiyya
+EGY,Electronic signature in GAFI's company-incorporation system,Egypt,other,,General Authority for Investment and Free Zones (GAFI),,2026-12-29-eg-gafi-electronic-company-incorporation-system
+EGY,Digital identity app,Digital identity app,other,Digital Egypt platform,Ministry of Communications and Information Technology,,2026-11-09-egy-22-electronic-notarial-and-real-estate-registry-services
+EGY,Nafeza,Egypt,other,national electronic trade single window,Egyptian Customs Authority / Ministry of Finance,,2025-11-14-egy-finance-minister-the-advance-cargo-information-aci-system-for-air-ship
+EGY,electronic signature (Token),Egypt,other,GAFI electronic portal,Ministry of Investment and Foreign Trade / GAFI,,2025-08-03-egy-ahram-tasis-sharikat-mansa-electroniya
+EGY,ITIDA Egyptian Root CA,Egypt,other,PKI,ITIDA,,2018-11-01-egy-escc-national-cybersecurity-strategy-2017-2021
+EGY,Government Electronic Certification Authority (Gov-CA),Egypt,other,PKI,Ministry of Finance,,2018-11-01-egy-escc-national-cybersecurity-strategy-2017-2021
+EGY,Egyptian Public Key System (PKS),Egypt,other,,MCIT,,2005-10-01-egy-mcit-egypts-information-society-fourth-edition
+EGY,e-Signature Law No. 15 of 2004,Egypt,other,,ITIDA,,2005-10-01-egy-mcit-egypts-information-society-fourth-edition

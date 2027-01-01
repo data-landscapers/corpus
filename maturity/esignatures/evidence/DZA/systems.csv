@@ -1,0 +1,15 @@
+iso3,system,country_label,class,platform,owner,tiers,sources
+DZA,AGCE,Autorité gouvernementale de certification électronique (AGCE),signature,,AGCE,,2026-10-22-dza-la-cnas-examine-l-integration-de-la-certification-electronique-dans-le-traitemen
+DZA,Ministry of Interior PKI,plateforme PKI / PKI ICAO,signature,,Ministère de l'Intérieur,,2026-05-01-dza-id4africa-numerisation-etat-civil-cnibe
+DZA,AGCE,Autorité gouvernementale de certification électronique,signature,,AGCE,,2025-12-01-projet-loi-services-confiance-numeriques-apn-elmoudjahid
+DZA,AECE,Autorité économique de certification électronique,signature,,AECE,,2025-12-01-projet-loi-services-confiance-numeriques-apn-elmoudjahid
+DZA,ARPCE/AECE signature service,service d'authentification et de signature électroniques,signature,,ARPCE (AECE),,2025-09-01-arpce-service-authentification-signature-electroniques-elmoudjahid
+DZA,National electronic certification and signature,Algeria,other,public key certification,ARPCE (national certification authority),,2025-02-17-electronic-signatures-certification--wearetech
+DZA,Governmental Electronic Certification Authority (AGCE),Algeria,other,electronic certification,AGCE,,2025-02-17-electronic-signatures-certification--wearetech
+DZA,certificat et signature électroniques,DZA,other,,,,2025-01-21-dza-vers-la-generalisation-du-certificat-et-de-la-signature-electroniques
+DZA,Autorité gouvernementale de la certification électronique (AGCE),Algeria,other,,,,2026-11-15-dza-foncier-en-algerie-les-documents-telecharges-en-ligne-certifies-electr
+DZA,Portail des marches publics,Algeria,other,e-procurement portal,Ministry of Finance,,2026-03-08-dza-tsa-portail-electronique-marches-publics
+DZA,Justice Ministry certified-copies platform,,signature,Justice Ministry digital exchange interface,Ministry of Justice,,2026-02-16-online-system-lawyers-certified-court-decisions--wearetech
+DZA,"Thequa (ThequaSign, Thequa ID, Thequa entreprise)",DZA,other,PKI,AECE,economic operators; citizens later,2025-02-16-dza-lancement-des-services-de-certification-et-de-signature-electroniques
+DZA,AECE RA Portal,DZA,other,,AECE,,2026-01-01-dza-l-arpce-par-les-chiffres-2025
+DZA,national digital identity,Algeria,other,,,,2026-11-10-dza-dzair-digital-services-plus-de-900-000-documents-delivres-en-quatre-mo

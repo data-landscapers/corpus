@@ -1,0 +1,17 @@
+{
+ "iso3": "TZA",
+ "cells": [
+  {
+   "sub_indicator": "esignatures",
+   "stage": "no evidence",
+   "service": "",
+   "reach": "",
+   "share": "",
+   "cap": "",
+   "flags": "",
+   "stage_sources": "",
+   "gaps": "Nothing found names an electronic signature or certification service, or says there is none.",
+   "note": "First pass: counted from the four questions by study-ladder-esignatures.py."
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+  "id": "esignatures",
+  "study_file": "maturity-study-esignatures.md",
+  "pass": "first",
+  "searched": "",
+  "adopted": "2027-01-01",
+  "window_from": "2023-12-31",
+  "story_cap": 20,
+  "subjects": [
+    "dpi.id",
+    "gov.legislate"
+  ],
+  "stage_topic": "dpi.id",
+  "redraws": [
+    "dpi.id--electronic-signatures-and-trust-services-in-use"
+  ],
+  "carry": [
+    "dpi.id--electronic-signatures-and-trust-services-in-use"
+  ],
+  "carry_studies": [],
+  "token_ceiling": 30000000,
+  "terms": [
+    "electronic signature",
+    "electronic signatures",
+    "e-signature",
+    "e-signatures",
+    "eSignature",
+    "digital signature",
+    "digital signatures",
+    "digitally signed",
+    "electronically signed",
+    "qualified signature",
+    "PKI",
+    "public key infrastructure",
+    "certification authority",
+    "certification authorities",
+    "certificate authority",
+    "certification service provider",
+    "certification service providers",
+    "root certification",
+    "root CA",
+    "digital certificate",
+    "digital certificates",
+    "electronic certificate",
+    "electronic certificates",
+    "electronic certification",
+    "trust services",
+    "trust service",
+    "trust service provider",
+    "trust service providers",
+    "electronic seal",
+    "time stamping",
+    "timestamping",
+    "signature électronique",
+    "signatures électroniques",
+    "signature numérique",
+    "certification électronique",
+    "certificat électronique",
+    "certificats électroniques",
+    "certificats numériques",
+    "prestataire de services de confiance",
+    "prestataires de services de confiance",
+    "services de confiance",
+    "autorité de certification",
+    "autorités de certification",
+    "tiers de confiance",
+    "cachet électronique",
+    "infrastructure à clés publiques",
+    "infrastructure à clé publique",
+    "horodatage",
+    "assinatura digital",
+    "assinatura electrónica",
+    "assinatura eletrónica",
+    "assinatura eletrônica",
+    "assinaturas electrónicas",
+    "assinaturas digitais",
+    "certificação digital",
+    "certificação electrónica",
+    "certificado digital",
+    "certificados digitais",
+    "entidade certificadora",
+    "ICP-Angola",
+    "firma electrónica",
+    "firma digital",
+    "certificación electrónica",
+    "التوقيع الإلكتروني",
+    "التوقيع الرقمي",
+    "المصادقة الإلكترونية",
+    "التصديق الإلكتروني",
+    "شهادات رقمية",
+    "خدمات الثقة"
+  ],
+  "sub_indicators": [
+    {
+      "key": "esignatures",
+      "label": "Electronic signatures",
+      "subject": "dpi.id",
+      "text": "Electronic signatures and trust services in use",
+      "indicator_id": "dpi.id--electronic-signatures-and-trust-services-in-use",
+      "class": "signature",
+      "norm_short": "The AfCFTA Digital Trade Protocol obliges states to accept electronic signatures, seals, time stamps and documents (Articles 8 and 9) and to work toward recognising each other's certificates (Article 19).",
+      "criteria": [
+        "A source from the past three years says no electronic signature or certification service operates in the country.",
+        "A service that issues or checks electronic signatures, seals or certificates is authorised, contracted or piloted, or licences for providers are open. A law alone does not count.",
+        "A state-accepted electronic signature or certification service is in use: a certification authority issuing certificates, or documents signed electronically in one service.",
+        "State-accepted electronic signatures or certificates are used in two or more public services or sectors, or two or more licensed providers are operating.",
+        "Half or more of registered companies, or of adults, hold an electronic signature or certificate the state accepts."
+      ],
+      "criteria_of": "6f5af9e7a68a"
+    }
+  ],
+  "classes": [
+    "signature",
+    "other"
+  ],
+  "aspects": [
+    {
+      "key": "service",
+      "name": "Signature or certification service",
+      "role": "coverage",
+      "defer": [
+        "none"
+      ],
+      "prefer": [
+        "inservice",
+        "underway"
+      ],
+      "values": [
+        "inservice",
+        "underway",
+        "none"
+      ]
+    },
+    {
+      "key": "reach",
+      "name": "Used across services or providers",
+      "role": "coverage",
+      "defer": [],
+      "prefer": [
+        "several"
+      ],
+      "values": [
+        "several"
+      ]
+    },
+    {
+      "key": "share",
+      "name": "Share of companies or people holding one",
+      "role": "coverage",
+      "defer": [],
+      "prefer": [
+        "majority"
+      ],
+      "values": [
+        "majority"
+      ]
+    }
+  ],
+  "flags": [],
+  "ladder": {
+    "counter": "first",
+    "sub": "esignatures",
+    "gaps": {
+      "4": "No source found shows that half or more of companies or adults hold an electronic signature or certificate.",
+      "3": "No source found since December 2023 shows two public services or sectors using electronic signatures, or two licensed providers operating.",
+      "2": "No source found since December 2023 shows an electronic signature or certification service in use.",
+      "1": "No source found since December 2023 shows an electronic signature or certification service under way.",
+      "5": ""
+    },
+    "empty": "Nothing found names an electronic signature or certification service, or says there is none.",
+    "unplaced": "Nothing found since December 2023 names an electronic signature or certification service."
+  }
+}

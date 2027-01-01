@@ -1,0 +1,35 @@
+{
+ "slug": "2026-03-30-angola-pushes-digital-reform-with-new-public-finance-innovation-hub",
+ "countries": {
+  "AGO": {
+   "facts": [
+    {
+     "sub_indicator": "esignatures",
+     "aspect": "service",
+     "value": "underway",
+     "fact": "We Are Tech Africa reports that Angola's public finance ICT service SETIC-FP presented a proof of concept integrating qualified digital signatures into the finance ministry's Integrated Document Management System (SIGD).",
+     "as_of": "2026-03-27",
+     "date_precision": "day",
+     "system": "SIGD qualified digital signature",
+     "class": "signature"
+    }
+   ],
+   "systems": [
+    {
+     "system": "SIGD qualified digital signature",
+     "country_label": "Angola",
+     "class": "signature",
+     "platform": "Integrated Document Management System (SIGD)",
+     "owner": "SETIC-FP, Ministry of Finance",
+     "tiers": "qualified (proof of concept)"
+    }
+   ],
+   "note": ""
+  },
+  "CPV": {
+   "facts": [],
+   "systems": [],
+   "note": "Cooperation agreement with Angola only; no signature or certification service stated."
+  }
+ }
+}

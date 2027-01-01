@@ -1,0 +1,2 @@
+row_id,iso3,sub_indicator,aspect,value,fact,as_of,date_precision,system,class,source_slug,url
+TCD-001,TCD,esignatures,service,underway,"A PKI Consortium member page says ANSICE is developing Chad's root certificate authority, subordinate certificate authorities and registration authorities across 22 administrative regions, with integration into national platforms including the national authentication gateway.",2026-06,month,Sovereign National Public Key Infrastructure (PKI),signature,2026-06-01-tcd-ansice,https://pkic.org/members/ansice/

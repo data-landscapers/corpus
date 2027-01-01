@@ -1,0 +1,18 @@
+iso3,system,country_label,class,platform,owner,tiers,sources
+CPV,Chave Movel Digital de Cabo Verde,Chave Móvel Digital (CMDCV),signature,Autentika,State of Cabo Verde,,2026-07-20-cabo-verde-sniac-cartao-nacional-identificacao
+CPV,Cartao Nacional de Identificacao signature,Cartão Nacional de Identificação (CNI),signature,SNIAC,SNIAC,,2026-07-20-cabo-verde-sniac-cartao-nacional-identificacao
+CPV,SNIAC,Cabo Verde,other,,IMIJ,,2026-01-12-cpv-imij-sniac-sistema-pivot
+CPV,Autentika digital signature,Assinatura digital (CNI / CMDCV),signature,Autentika,Governo de Cabo Verde,,2026-01-01-cabo-verde-autentika-plataforma-identidade-electronica-autenticacao
+CPV,State Certification Authority (ARME PKI),Cabo Verde,other,PKI,Multisectoral Regulatory Agency (ARME),,2026-01-01-cpv-provision-of-specialized-consultancy-services-for-the-execution-of-pha
+CPV,Cabo Verde Mobile Digital Key (CMDCV),Cabo Verde,other,Autentika,Government of Cabo Verde,PIN plus one-time code,2024-01-01-cabo-verde-mobile-digital-key
+CPV,National Identification Card (CNI),Cabo Verde,other,,,,2024-01-01-cabo-verde-mobile-digital-key
+CPV,SNIAC / Cartão Nacional de Identificação (CNI),Cabo Verde,other,card with middleware and SDK,SNIAC / DGRNI,,2026-03-17-cabo-verde-sniac-middleware-cni-versao-1-9-9
+CPV,NOSi-CA,Digital Certification Authority (NOSi-CA),signature,,NOSi,,2024-01-01-nosi-operational-nucleus-information-society
+CPV,serviço de assinatura qualificada remota,SISP remote qualified signature service,other,,SISP,,2026-11-26-cpv-deliberacao-n-o-46-ca-2026
+CPV,Infraestrutura de Chaves Públicas de Cabo Verde,public key infrastructure of Cabo Verde,other,,ARME (accrediting authority),,2026-11-26-cpv-deliberacao-n-o-46-ca-2026
+CPV,Chave Móvel Digital de Cabo Verde (CMDCV),CPV,other,ID.GOV.CV,,,2026-11-17-cpv-nova-versao-da-id-gov-cv-simplifica-o-acesso-e-a-assinatura-de-documen
+CPV,SIJ - Sistema de Informação da Justiça,Cabo Verde,other,,IMIJ / Ministério da Justiça,,2025-12-17-cpv-juvenal-pereira-presidente-do-imij-sij-ja-chegou-a-todas-as-comarcas-n
+CPV,SNIAC,Sistema Nacional de Identificação e Autenticação Civil,other,,IMIJ,,2024-09-03-cpv-imij-sniac-projeto-operacional
+CPV,Autentika,Cabo Verde,other,"Electronic identity, authentication and digital signature platform with single sign-on",Government of Cabo Verde,email and password; Mobile Digital Key; CNI smart card with PIN,2024-01-01-autentika-authentication-platform
+CPV,Cabo Verde Mobile Digital Key (CMDCV),Cabo Verde,other,"Mobile authentication by phone number, PIN and temporary code",Government of Cabo Verde,,2024-01-01-autentika-authentication-platform
+CPV,National Identification Card (CNI),Cabo Verde,other,"Electronic ID smart card, part of SNIAC",Government of Cabo Verde,,2024-01-01-autentika-authentication-platform

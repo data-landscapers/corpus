@@ -1,0 +1,17 @@
+{
+ "iso3": "MAR",
+ "cells": [
+  {
+   "sub_indicator": "esignatures",
+   "stage": "4",
+   "service": "inservice",
+   "reach": "several",
+   "share": "",
+   "cap": "",
+   "flags": "",
+   "stage_sources": "MAR-002;MAR-012",
+   "gaps": "No source found shows that half or more of registered companies, or of adults, hold an electronic signature or certificate the state accepts.",
+   "note": "First pass: counted from the four questions by study-ladder-esignatures.py."
+  }
+ ]
+}

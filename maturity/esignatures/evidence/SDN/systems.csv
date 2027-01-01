@@ -1,0 +1,9 @@
+iso3,system,country_label,class,platform,owner,tiers,sources
+SDN,Sudanese Digital Identity (SUDAPASS),Sudan,other,smartphone application and national platform,National Electronic Authentication Authority,"three trust levels: basic, intermediate, high",2026-05-21-sudan-sudapass-terms-and-conditions
+SDN,SudaPass (Sudanese Digital Identity),SUDAPASS,other,,National Electronic Authentication Authority (National Authority for Digital Certification),government and commercial services; three trust levels,2026-05-21-sudan-sudapass-terms-and-conditions
+SDN,Sudan National Root Key (PKI),National Root Key for the Public Key Infrastructure,signature,National PKI,Sudanese Cybersecurity Authority,root; Electronic Certification Authority engineers,2026-03-12-sudan-sca-pki-national-root-key-launch
+SDN,Sudan RootCA,National Root Authority Sudan RootCA,signature,Sudan RootCA,National Authority for Digital Certification,root and intermediate/issuing CA,2026-01-01-sudan-nadc-digital-certification-products
+SDN,Sudapas,Sudan,other,,Ministry of Digital Transformation and Communications,,2026-10-30-sdn-sudan-s-digital-transformation-expanding-services-and-the-challenge-of
+SDN,National Electronic Certification Authority (with SUDAPASS),Sudan,signature,SUDAPASS,National Electronic Certification Authority,,2026-05-21 Sudan launches national digital identity SUDAPASS (SUNA)
+SDN,SUDAPASS,Sudan,other,National Digital Identity Platform,Sudanese Cybersecurity Authority; keys and certificates with NADC,,2026-05-29-sdn-press-statement-sudanese-cybersecurity-authority-sca
+SDN,National Electronic Certification Authority,السلطة القومية للمصادقة الإلكترونية,other,,Ministry of Digital Transformation and Communications,,2026-02-15-sdn-pkd

@@ -1,0 +1,35 @@
+{
+ "slug": "2026-09-14-dematerialisation-appel-cristallise-les-attentions-de-conakry",
+ "countries": {
+  "GIN": {
+   "facts": [],
+   "systems": [],
+   "note": "Delegation noted Senegal is ahead on electronic signature; no explicit statement on a Guinean service."
+  },
+  "SEN": {
+   "facts": [
+    {
+     "sub_indicator": "esignatures",
+     "aspect": "service",
+     "value": "inservice",
+     "fact": "ARCOP Senegal reports that a Guinean delegation noted electronic signature as an advance of Senegal's APPEL e-procurement platform (published date; no event date given).",
+     "as_of": "2026-09-14",
+     "date_precision": "day",
+     "system": "APPEL electronic signature",
+     "class": "signature"
+    }
+   ],
+   "systems": [
+    {
+     "system": "APPEL electronic signature",
+     "country_label": "Senegal",
+     "class": "signature",
+     "platform": "APPEL e-procurement platform",
+     "owner": "",
+     "tiers": ""
+    }
+   ],
+   "note": ""
+  }
+ }
+}

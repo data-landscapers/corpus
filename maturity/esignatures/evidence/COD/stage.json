@@ -1,0 +1,17 @@
+{
+ "iso3": "COD",
+ "cells": [
+  {
+   "sub_indicator": "esignatures",
+   "stage": "2",
+   "service": "underway",
+   "reach": "",
+   "share": "",
+   "cap": "",
+   "flags": "",
+   "stage_sources": "COD-001;COD-004",
+   "gaps": "No source found since December 2023 shows an electronic signature or certification service in use.",
+   "note": "First pass: counted from the four questions by study-ladder-esignatures.py."
+  }
+ ]
+}

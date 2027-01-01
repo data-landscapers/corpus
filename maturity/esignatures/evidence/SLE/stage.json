@@ -1,0 +1,17 @@
+{
+ "iso3": "SLE",
+ "cells": [
+  {
+   "sub_indicator": "esignatures",
+   "stage": "1",
+   "service": "none",
+   "reach": "",
+   "share": "",
+   "cap": "",
+   "flags": "",
+   "stage_sources": "SLE-001",
+   "gaps": "No source found since December 2023 shows an electronic signature or certification service under way.",
+   "note": "First pass: counted from the four questions by study-ladder-esignatures.py."
+  }
+ ]
+}

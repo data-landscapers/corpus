@@ -1,0 +1,329 @@
+iso3,system,country_label,class,platform,owner,tiers,sources
+AGO,ICP-AO,Angola,signature,Public key infrastructure set up in law,,root and accredited certification entities,2026-11-09-ago-assinatura-electronica-ja-tem-lei-mas-ainda-falta-criar-condicoes-para
+AGO,Plataforma Nacional de Identidade Digital e Assinaturas Electrónicas,Angola,signature,Plataforma Nacional de Identidade Digital e Assinaturas Electrónicas,Instituto de Modernização Administrativa,,2026-10-08-ago-pti-lourenco-regime-assinatura-electronica
+AGO,ICP-AO,Angola,signature,Public key infrastructure set up in law,,root and accredited certification entities,2026-10-08-ago-pti-lourenco-regime-assinatura-electronica
+AGO,ICP-AO,Angola,signature,Public key infrastructure set up in law,,root and accredited certification entities,2026-09-07-ago-lei-de-autorizacao-legislativa-n-o-12-26-regime-juridico-da-assinatura
+AGO,Plataforma Nacional de Identidade Digital e Assinaturas Electrónicas,Angola,other,,Instituto de Modernização Administrativa (tender delegate),,2026-08-14-angola-digital-identity-platform-usd28m-pti
+AGO,Facturação Electrónica (AGT),AGO,other,"JSON Web Signature (RS256, RSA 2048-bit)",Administração Geral Tributária,,2026-06-15-ago-principais-conclusoes-da-vii-edicao-do-forum-do-instituto-de-moderniza
+AGO,Decreto Presidencial n.º 202/11,AGO,other,,,,2026-06-15-ago-principais-conclusoes-da-vii-edicao-do-forum-do-instituto-de-moderniza
+AGO,ICP-Angola,Angola,other,"Cloud do Governo, Camama",INFOSI,,2026-06-03-ago-a-confianca-digital-em-angola-como-a-icp-angola-vai-mudar-o-dia-a-dia
+AGO,ICP-AO,Angola,signature,Public key infrastructure set up in law,,root and accredited certification entities,2026-07-30-angop-assinatura-electronica-autorizacao-legislativa
+AGO,SIGD qualified digital signature,Angola,signature,Integrated Document Management System (SIGD),"SETIC-FP, Ministry of Finance",qualified (proof of concept),2026-03-30-angola-pushes-digital-reform-with-new-public-finance-innovation-hub
+AGO,plataforma de identidade digital e assinaturas electrónicas,Digital identity and e-signature platform,other,,"Executive, under PADA",,2026-10-23-ago-pr-autoriza-mais-70-milhoes-de-dolares-para-a-transformacao-digital-do
+BDI,PKI_BI,Burundi,other,,SETIC,,2026-11-18-bdi-wb-op00482177-pafen-gip-pki-rfp
+BEN,National Public Key Infrastructure,Benin,signature,PKI,ASIN,National Root Certification Authority,2025-07-17-techafricanews-benin-asin-trust-services-agreements
+BEN,Pki nationale,Benin,other,,government,,2025-06-17-ben-journee-de-la-pki-nationale-le-secteur-prive-sensibilise-aux-usages-de
+BEN,National Public Key Infrastructure,Benin,signature,PKI,ASIN,National Root Certification Authority,"2025-09-01 Benin boosts digital inclusion, govt service access with cooperation deals"
+BEN,Infrastructure nationale a Cle Publique (PKI),Benin,other,,ASIN,national root certification authority,2025-07-07-ben-l-asin-signe-plusieurs-accords-de-partenariat-pour-accelerer-la-transf
+BEN,national PKI (dual PKI system),Benin,other,,ASIN,,2025-06-23 Benin shares its X-Road-inspired DPI interoperability experience in peer learning webinar
+BEN,UXP,Benin,other,Cybernetica UXP,ASIN,,2025-06-23 Benin shares its X-Road-inspired DPI interoperability experience in peer learning webinar
+BEN,Public Key Infrastructure (PKI),National PKI system,other,,,,2025-05-01-ben-the-beninese-experience-with-data-sharing-platforms
+BEN,"national PKI (Gov CAI, Root CA)",Benin,other,,Government of Benin (WURI project),,2025-02-03-ben-wuri-benin-appel-a-manifestation-d-interet-pour-le-recrutement-de-cabi
+BEN,fID card,Benin,other,,,,2025-02-03-ben-wuri-benin-appel-a-manifestation-d-interet-pour-le-recrutement-de-cabi
+BEN,RNPP,Benin,other,,ANIP,,2025-01-01-ben-aspects-pragmatiques-de-la-reforme-juridique-de-l-etat-des-personnes-e
+BEN,TrustedX platform,Benin,other,TrustedX,,,2025-01-01-ben-aspects-pragmatiques-de-la-reforme-juridique-de-l-etat-des-personnes-e
+BEN,ANIP biometric authentication,ANIP,other,,ANIP,,2025-01-01-ben-foundational-identity-4
+BFA,FasoSign,Burkina Faso,signature,FasoSign national electronic signature platform,Ministry of Digital Transition; ANSSI,,2026-09-16-bfa-libreinfo-fasosign-lancement-signature-electronique
+BFA,FasoSign,Burkina Faso,signature,FasoSign national electronic signature platform,Ministry of Digital Transition; ANSSI,,2026-09-14-burkina-faso-administration-signature-electronique-wearetech
+BFA,national PKI electronic signature platform,Burkina Faso government PKI,other,Cybastion,ANSSI,,2025-05-03-bfa-cybastion-esignature-training
+BFA,Infrastructure à Clés Publiques (ICP),Burkina Faso national PKI,other,Cybastion Institute of Technology,ANSSI,,2024-10-04-bfa-digitalmagazine-pki-national-anssi
+BFA,FasoSign,FasoSign,other,national e-signature platform,ANSSI,,2026-09-15-bfa-burkina-faso-modernisation-de-l-administration-publique-le-premier-min
+BFA,FasoSign,Burkina Faso,signature,FasoSign national electronic signature platform,Ministry of Digital Transition; ANSSI,,2026-09-15-bfa-lefaso-administration-publique-faso-sign-pour-accelerer-la-dematerialisation
+BWA,Public Key Infrastructure,Botswana,other,,Directorate of Intelligence and Security,,2026-07-30-botswana-p423m-pki-project-collapse
+BWA,Electronic Identification (Digital ID) system,Botswana,other,,Ministry of Labour and Home Affairs,,2025-11-10-bwa-electronic-id-system-aims-to-improve-efficiency
+BWA,Omang,Botswana,other,,Ministry of Labour and Home Affairs,,2025-11-10-bwa-electronic-id-system-aims-to-improve-efficiency
+CIV,Cachet Électronique (CEV),Côte d'Ivoire,signature,e-justice.ci; ONECI civil-status platform; CIV Trust / Verif by ONECI,ONECI,electronic seal,2026-12-16-civ-cote-divoire-loneci-poursuit-la-digitalisation-de-lidentite
+CIV,PKI Racine,Cote d'Ivoire,other,,ANSSI,,2026-11-15-civ-digitalmag-anssi-pki-racine-signature-electronique
+CIV,electronic signature system for public administration,Cote d'Ivoire,other,,Direction de la modernisation de l'organisation administrative (DMOA),,2026-09-18-civ-techafricanews-signature-electronique-marcory
+CIV,Electronic signature system for public administration,signature électronique (programme Paperless Administration),other,,"Direction de la modernisation de l'organisation administrative (DMOA), Ministry of the Civil Service","central ministries, municipalities (Marcory mayor and secretary-general enrolled 2026-09-15); ANSSI validated enrolments",2026-09-18-civ-techafricanews-signature-electronique-marcory
+CIV,Government electronic signature programme,Côte d'Ivoire,signature,,Ministry of Public Service and Administrative Modernisation,,2026-08-13-cote-divoire-commerce-ministry-electronic-signature
+CIV,National PKI (PKI Racine),Côte d'Ivoire,signature,PKI,ANSSI-CI,national root certification authority,2026-07-28-cote-divoire-launches-national-pki
+CIV,National PKI (PKI Racine),Côte d'Ivoire,signature,PKI,ANSSI-CI,national root certification authority,2026-07-25-cote-divoire-anssi-national-pki-commissioned
+CIV,National PKI (PKI Racine),Côte d'Ivoire,signature,PKI,ANSSI-CI,national root certification authority,2026-07-25-cote-divoire-anssi-pki-nationale
+CIV,E-Service de signature électronique,CIV,other,,ARTCI,,2024-11-25-civ-memfpma-e-service-de-signature-electronique-les-signataires-enroles
+CIV,Cachet Électronique (CEV),Côte d'Ivoire,signature,e-justice.ci; ONECI civil-status platform; CIV Trust / Verif by ONECI,ONECI,electronic seal,2026-12-10-civ-mode-emploi-plateforme-actes-etat-civil
+CIV,PKI Racine Nationale,Cote d'Ivoire,other,,ANSSI CI,root above certification authorities,2026-07-24-civ-anssi-pki-racine-nationale-mise-en-service
+CIV,Cachet Électronique (CEV),Côte d'Ivoire,signature,e-justice.ci; ONECI civil-status platform; CIV Trust / Verif by ONECI,ONECI,electronic seal,2025-06-26-civ-digitalisation-des-actes-de-justice-la-plateforme-e-justice-ci-desorma
+CIV,National PKI (PKI Racine),Côte d'Ivoire,signature,PKI,ANSSI-CI,national root certification authority,2025-05-22-anssi-cote-divoire-rapport-2024-etat-cybercriminalite
+CIV,e-JUSTICE CI,Côte d'Ivoire,other,,Ministry of Justice and Human Rights,,2026-12-27-civ-e-justice-bilan-entretien-assande
+CMR,AIGLE,AIGLE,other,,Ministry of Public Service and Administrative Reform,,2026-10-16-cmr-leconomie-e-gov-africa-summit-aigle-ia
+CMR,COLEPS electronic certificate,Cameroon,other,COLEPS,,,2026-03-02-cmr-le-cameroun-impose-une-tolerance-zero-pour-le-procurement
+CMR,CNPTI PKI,Cameroon,other,Public Key Infrastructure,CNPTI / DGSN,,2025-02-28-cmr-decret-modifiant-et-completant-certaines-dispositions-du-decret-n2016
+CMR,Doc@uthANTIC,Doc@uthANTIC,other,,ANTIC,,2024-10-01-cmr-antic-showcases-doc-uthantic-a-solution-for-preventing-document-forger
+CMR,Electronic Certificate (COLEPS),Cameroon,other,COLEPS,Ministry of Public Contracts,,2024-10-11-cmr-guardianpost-coleps-sensitisation-campaign
+CMR,COLEPS,Cameroon,other,,Ministry of Public Contracts,,2024-10-11-cmr-guardianpost-coleps-sensitisation-campaign
+COD,RDC-PASS,COD,other,RDC-PASS,Tridentity RDC,"principal registration authority, subordinate certification authority",2026-12-04-cod-economie-numerique-l-ance-fait-de-rdc-pass-une-autorite-d-enregistrement-princip
+COD,ANCE (Autorite nationale de certification electronique),DR Congo,other,,Ministry of Digital Economy,,2026-10-22-cod-rdc-serge-kaozi-lubamba-nomme-a-la-tete-des-missions-de-l-ance
+COD,Agence nationale de certification électronique,DR Congo,signature,,State,,2026-09-30-cod-agenceecofin-rdc-strategies-identite-numerique-cybersecurite
+COD,RDC-PASS signature,DR Congo,signature,RDC-PASS,Agence pour le Développement du Numérique,,2026-06-13-rdc-pass-plateforme-identite-numerique-nationale
+COD,RDC-PASS,COD,other,RDC-PASS,Tridentity-RDC,,2026-12-04-cod-numerique-signature-d-un-protocole-daccord-entre-une-agence-nationale
+COD,ANCE,COD,other,national certification authority,state,,2026-12-04-cod-numerique-signature-d-un-protocole-daccord-entre-une-agence-nationale
+COD,DRC Digital Transformation Project e-signatures,qualified electronic signatures,signature,,Government of DRC,,2025-01-01-world-bank-cod-2025-drc-digital-transformation-bw11
+COG,Guichet unique des opérations transfrontalières root CA,Congo,other,,State,,2026-08-14-cog-numerique-les-tuyaux-ont-gagne-du-terrain-l-usage-cherche-encore-le-si
+CPV,Chave Movel Digital de Cabo Verde,Chave Móvel Digital (CMDCV),signature,Autentika,State of Cabo Verde,,2026-07-20-cabo-verde-sniac-cartao-nacional-identificacao
+CPV,Cartao Nacional de Identificacao signature,Cartão Nacional de Identificação (CNI),signature,SNIAC,SNIAC,,2026-07-20-cabo-verde-sniac-cartao-nacional-identificacao
+CPV,SNIAC,Cabo Verde,other,,IMIJ,,2026-01-12-cpv-imij-sniac-sistema-pivot
+CPV,Autentika digital signature,Assinatura digital (CNI / CMDCV),signature,Autentika,Governo de Cabo Verde,,2026-01-01-cabo-verde-autentika-plataforma-identidade-electronica-autenticacao
+CPV,State Certification Authority (ARME PKI),Cabo Verde,other,PKI,Multisectoral Regulatory Agency (ARME),,2026-01-01-cpv-provision-of-specialized-consultancy-services-for-the-execution-of-pha
+CPV,Cabo Verde Mobile Digital Key (CMDCV),Cabo Verde,other,Autentika,Government of Cabo Verde,PIN plus one-time code,2024-01-01-cabo-verde-mobile-digital-key
+CPV,National Identification Card (CNI),Cabo Verde,other,,,,2024-01-01-cabo-verde-mobile-digital-key
+CPV,SNIAC / Cartão Nacional de Identificação (CNI),Cabo Verde,other,card with middleware and SDK,SNIAC / DGRNI,,2026-03-17-cabo-verde-sniac-middleware-cni-versao-1-9-9
+CPV,NOSi-CA,Digital Certification Authority (NOSi-CA),signature,,NOSi,,2024-01-01-nosi-operational-nucleus-information-society
+CPV,serviço de assinatura qualificada remota,SISP remote qualified signature service,other,,SISP,,2026-11-26-cpv-deliberacao-n-o-46-ca-2026
+CPV,Infraestrutura de Chaves Públicas de Cabo Verde,public key infrastructure of Cabo Verde,other,,ARME (accrediting authority),,2026-11-26-cpv-deliberacao-n-o-46-ca-2026
+CPV,Chave Móvel Digital de Cabo Verde (CMDCV),CPV,other,ID.GOV.CV,,,2026-11-17-cpv-nova-versao-da-id-gov-cv-simplifica-o-acesso-e-a-assinatura-de-documen
+CPV,SIJ - Sistema de Informação da Justiça,Cabo Verde,other,,IMIJ / Ministério da Justiça,,2025-12-17-cpv-juvenal-pereira-presidente-do-imij-sij-ja-chegou-a-todas-as-comarcas-n
+CPV,SNIAC,Sistema Nacional de Identificação e Autenticação Civil,other,,IMIJ,,2024-09-03-cpv-imij-sniac-projeto-operacional
+CPV,Autentika,Cabo Verde,other,"Electronic identity, authentication and digital signature platform with single sign-on",Government of Cabo Verde,email and password; Mobile Digital Key; CNI smart card with PIN,2024-01-01-autentika-authentication-platform
+CPV,Cabo Verde Mobile Digital Key (CMDCV),Cabo Verde,other,"Mobile authentication by phone number, PIN and temporary code",Government of Cabo Verde,,2024-01-01-autentika-authentication-platform
+CPV,National Identification Card (CNI),Cabo Verde,other,"Electronic ID smart card, part of SNIAC",Government of Cabo Verde,,2024-01-01-autentika-authentication-platform
+DJI,Mobile ID electronic signature,Mobile ID - signature électronique,signature,Mobile ID,,,2026-02-10-dji-djibouti-la-plateforme-mobile-id-une-couche-de-securite-des-informatio
+DJI,PKI,DJI,other,,ANSIE,,2025-01-14-dji-travaux-de-la-2ieme-seance-du-mardi-14-janvier-2025
+DJI,Mobile ID,Djibouti,other,mobile phone,Ministry of Interior,digital identifier and electronic certificate; legal framework pending,2025-12-17-dji-le-ministere-de-l-interieur-accelere-le-virage-de-l-identite-numerique
+DZA,AGCE,Autorité gouvernementale de certification électronique (AGCE),signature,,AGCE,,2026-10-22-dza-la-cnas-examine-l-integration-de-la-certification-electronique-dans-le-traitemen
+DZA,Ministry of Interior PKI,plateforme PKI / PKI ICAO,signature,,Ministère de l'Intérieur,,2026-05-01-dza-id4africa-numerisation-etat-civil-cnibe
+DZA,AGCE,Autorité gouvernementale de certification électronique,signature,,AGCE,,2025-12-01-projet-loi-services-confiance-numeriques-apn-elmoudjahid
+DZA,AECE,Autorité économique de certification électronique,signature,,AECE,,2025-12-01-projet-loi-services-confiance-numeriques-apn-elmoudjahid
+DZA,ARPCE/AECE signature service,service d'authentification et de signature électroniques,signature,,ARPCE (AECE),,2025-09-01-arpce-service-authentification-signature-electroniques-elmoudjahid
+DZA,National electronic certification and signature,Algeria,other,public key certification,ARPCE (national certification authority),,2025-02-17-electronic-signatures-certification--wearetech
+DZA,Governmental Electronic Certification Authority (AGCE),Algeria,other,electronic certification,AGCE,,2025-02-17-electronic-signatures-certification--wearetech
+DZA,certificat et signature électroniques,DZA,other,,,,2025-01-21-dza-vers-la-generalisation-du-certificat-et-de-la-signature-electroniques
+DZA,Autorité gouvernementale de la certification électronique (AGCE),Algeria,other,,,,2026-11-15-dza-foncier-en-algerie-les-documents-telecharges-en-ligne-certifies-electr
+DZA,Portail des marches publics,Algeria,other,e-procurement portal,Ministry of Finance,,2026-03-08-dza-tsa-portail-electronique-marches-publics
+DZA,Justice Ministry certified-copies platform,,signature,Justice Ministry digital exchange interface,Ministry of Justice,,2026-02-16-online-system-lawyers-certified-court-decisions--wearetech
+DZA,"Thequa (ThequaSign, Thequa ID, Thequa entreprise)",DZA,other,PKI,AECE,economic operators; citizens later,2025-02-16-dza-lancement-des-services-de-certification-et-de-signature-electroniques
+DZA,AECE RA Portal,DZA,other,,AECE,,2026-01-01-dza-l-arpce-par-les-chiffres-2025
+DZA,national digital identity,Algeria,other,,,,2026-11-10-dza-dzair-digital-services-plus-de-900-000-documents-delivres-en-quatre-mo
+EGY,ITIDA root certification authority,Egypt,other,,ITIDA,,2026-11-13-egy-eu-electronic-signature-technical-compatibility
+EGY,Egypt Trusted List for Electronic Signatures and Seal Schemes,Egypt,other,,Government of Egypt,,2026-11-12-eu-egypt-electronic-signatures-trusted-list
+EGY,Biometric electronic verification system,EGY,other,Sci Shield,MCIT with Ministry of Interior,,2026-09-18-egy-elmydan-biometric-verification-digital-identity-launch
+EGY,منظومة التحقق البيومتري الإلكتروني (الهوية الرقمية),Electronic biometric verification (digital identity) system,other,built with Sci Shield,"NTRA with ITIDA, MCIT and Ministry of Interior","licensed mobile telecom companies, trial operation",2026-09-18-egy-elmydan-biometric-verification-digital-identity-launch
+EGY,NTRA biometric verification and e-signature system,Egypt,other,integration platform connected to the Interior Ministry's Civil Status Sector,NTRA,pilot,2026-08-26-egy-egypt-launches-biometric-verification-system-for-remote-digi
+EGY,electronic biometric verification system,Electronic biometric verification system,other,built with CyShield,"NTRA with ITIDA, MCIT and Ministry of Interior","licensed mobile operators, pilot phase",2026-08-26-egy-egypt-launches-biometric-verification-system-for-remote-digi
+EGY,Biometric verification and e-signature system,Egypt,other,CyShield,NTRA / MCIT,,2026-08-26-egy-mcit-biometric-verification-e-signature-system-launch
+EGY,Digital trust e-signature and e-seal services,خدمات التوقيع والختم الإلكتروني,signature,,MCIT,,2026-07-19-ahram-pm-presidential-directives-digital-transformation
+EGY,Government Electronic Certification Authority,EGY,other,,Ministry of Finance,,2026-06-16-egy-upgraded-government-e-signature-data-centre
+EGY,Digified e-contract signing,Digified,signature,,Digified,,2025-08-11-digified-ekyc-esignature-fra-license-biometricupdate
+EGY,Digital signature and e-seal services,EGY,other,,ITIDA (regulator),,2025-03-01-egy-itida-regulates-digital-signature-to-secure-transactions-drive-digital
+EGY,Egypt Trust e-signature and e-seal platform,Egypt,other,locally hosted multi-tenant platform,Egypt Trust (ITIDA-licensed),,2026-11-12-facephi-and-egypttrust-partner-on-digital-identity-and-fraud-preventio
+EGY,Remote e-signature infrastructure,ITIDA remote signing,other,,ITIDA,,2026-11-11-egy-remote-power-of-attorney-face-biometric-and-remote-e-signature
+EGY,Digital identity app,Digital identity app,other,Digital Egypt,MCIT,,2026-11-11-egy-remote-power-of-attorney-face-biometric-and-remote-e-signature
+EGY,unified digital property registration platform,Egypt,other,online platform with e-signature,Ministry of Justice,,2026-10-28-youm7-egypt-justice-property-registry-digital
+EGY,Digital Egypt portal,Egypt,other,government services portal,Government of Egypt,,2026-10-28-youm7-egypt-justice-property-registry-digital
+EGY,Digital Identity (electronic biometric verification),Egypt,other,,MCIT / NTRA,"pilot, four mobile operators",2026-08-26-egy-masrtimes-mcit-launches-digital-identity-remote-mobile-services
+EGY,Digital trust e-signature and e-seal services,خدمات التوقيع والختم الإلكتروني,signature,,MCIT,,2026-07-19-rabt-105-jiha-hukumiyya-242-khidma-mansat-misr-al-raqmiyya
+EGY,Electronic signature in GAFI's company-incorporation system,Egypt,other,,General Authority for Investment and Free Zones (GAFI),,2026-12-29-eg-gafi-electronic-company-incorporation-system
+EGY,Digital identity app,Digital identity app,other,Digital Egypt platform,Ministry of Communications and Information Technology,,2026-11-09-egy-22-electronic-notarial-and-real-estate-registry-services
+EGY,Nafeza,Egypt,other,national electronic trade single window,Egyptian Customs Authority / Ministry of Finance,,2025-11-14-egy-finance-minister-the-advance-cargo-information-aci-system-for-air-ship
+EGY,electronic signature (Token),Egypt,other,GAFI electronic portal,Ministry of Investment and Foreign Trade / GAFI,,2025-08-03-egy-ahram-tasis-sharikat-mansa-electroniya
+EGY,ITIDA Egyptian Root CA,Egypt,other,PKI,ITIDA,,2018-11-01-egy-escc-national-cybersecurity-strategy-2017-2021
+EGY,Government Electronic Certification Authority (Gov-CA),Egypt,other,PKI,Ministry of Finance,,2018-11-01-egy-escc-national-cybersecurity-strategy-2017-2021
+EGY,Egyptian Public Key System (PKS),Egypt,other,,MCIT,,2005-10-01-egy-mcit-egypts-information-society-fourth-edition
+EGY,e-Signature Law No. 15 of 2004,Egypt,other,,ITIDA,,2005-10-01-egy-mcit-egypts-information-society-fourth-edition
+ETH,National CSCA,Ethiopia,other,,INSA,root certificate authority,2025-12-09-eth-launch-ceremony-held-for-the-digital-certificate-service-ensuring-fayd
+ETH,Fayda digital ID,Ethiopia,other,,National ID Program,,2025-12-09-eth-launch-ceremony-held-for-the-digital-certificate-service-ensuring-fayd
+ETH,INSA Public Key Infrastructure,Public Key Infrastructure,signature,,INSA,,2026-10-15-ethiopia-launches-seventh-national-cybersecurity-month-to-strengthen-d
+ETH,National Root Certificate Authority,National Root Certificate Authority,other,,Information Network Security Administration (INSA),,2026-04-28-eth-insa-conducts-national-root-certificate-key-ceremony
+ETH,INSA Public Key Infrastructure,Public Key Infrastructure (PKI),signature,,INSA,,2025-08-19-eth-insa-director-general-highlights-key-achievements-in-national-cybersec
+ETH,National PKI,PKI,signature,,,,2025-06-04-fayda-chief-roadmap-90m-enrollments-2027-biometricupdate
+ETH,eLand e-signatures,e-Signatures,signature,eLand (CRPRS),eLand Platform,,2025-01-01-land-et-digital-land-platform
+ETH,INSA public key infrastructure (Root CA),Ethiopia,other,PKI data centre,Information Network Security Agency (INSA),,2024-09-01-eth-addisfortune-insa-pki-data-centre
+ETH,electronic signature systems for government services,Ethiopia,other,,,,2026-12-11-eth-dem-mint-parliament-review-digital-ethiopia-2030-framework
+GAB,Solution PKI nationale,PKI,other,Thales,ANINF,,2024-03-01-gab-signature-de-contrat-pour-la-mise-a-niveau-de-la-solution-pki-national
+GAB,SIGFIP electronic signature,signature électronique,signature,SIGFIP,Ministry of Economy and Finance,,2026-01-17-gabon-lancement-sigfip-finances-publiques
+GAB,Infrastructure de Gestion de Clés Publiques (PKI),"PKI of ANINF, Autorité de Certification Nationale",other,,ANINF,,2024-04-15-gab-cnie-le-president-de-la-republique-obtient-son-numero-d-identification
+GHA,NIA Public Key Infrastructure,PKI,other,Ghana Card registration system,National Identification Authority,,2026-04-23-nia-nationwide-service-disruption-pki-system-updates
+GHA,national PKI (public key infrastructure),national PKI backbone,other,,NITA,,2026-08-22-gha-nita-gearing-up-for-national-cross-border-data-sharing
+GHA,E-Justice Plus,E-Justice Plus,other,,Judicial Service of Ghana,"Supreme Court, Court of Appeal",2026-11-28-gha-supreme-court-and-court-of-appeal-go-paperless-on-2-january
+GIN,ANDE PKI and electronic signature,Guinea,other,,ANDE,,2026-12-15-gin-ande-chef-service-pki-confiance
+GIN,ANDE PKI and electronic signature,Guinea,other,,ANDE,,2026-12-15-gin-ande-ingenieur-pki-cybersecurite
+GIN,State electronic signature pilot,dispositif pilote de la signature électronique,signature,,Ministry of Modernisation and Public Service,,2026-11-26-gin-p-che-et-conomie-maritime-konk-vise-une-int-gration-au-dispositif-national-de-si
+GIN,ANDE PKI and electronic signature platforms,Guinea,other,,ANDE,,2026-11-20-gin-signature-electronique-feuille-de-route-confiance-numerique
+GIN,PKI and secure electronic signature,Guinea,other,,ANSSI,,2026-10-23-gin-administration-publique-la-guinee-accelere-le-deploiement-de-la-signature-e
+GIN,PKI (ANDE),Guinea,other,,ANDE,,2026-10-21-gin-signature-electronique-de-letat-la-guinee-accelere-sa-marche-vers-le-zero-papier
+GIN,Signature électronique,Guinea,other,,ANDE,,2026-10-01-gin-infrastructures-strategiques-souverainete-numerique-en-guinee
+KEN,Electronic Certification Service Providers (E-CSPs),Kenya,other,PKI and digital certificates,Licensed by the Communications Authority of Kenya,,2025-10-07-ken-ca-orders-cii-licensed-e-csp-digital-certificates
+KEN,National Public Key Infrastructure (NPKI),NPKI,signature,,,,2024-03-20-ken-state-unveils-sh10b-plan-to-expand-broadband-access
+KEN,National Public Key Infrastructure,KEN,other,,Communications Authority of Kenya,,2024-03-19-ken-kenya-licences-four-e-certification-providers
+KEN,IPRS,Kenya,other,,Government of Kenya,,2026-05-01-ken-the-kenya-digital-identity-playbook-identity-as-foundation-of-digital
+LSO,MICSTI Digital Signature Service,Digital Signature Service (DSS),signature,Government technology stack,"Ministry of Information, Communications, Science, Technology and Innovation",,2026-08-26-lesotho-mofdp-ifmis-epicor-kinetic-upgrade-tor
+LSO,Public Key Infrastructure,digital signatures and certificates,other,,Government of Lesotho,,2024-05-13-lso-eoi-lesotho-consultancy-services-for-the-development-and-deployment-of
+MAR,qualified electronic signature certificate,MAR,other,,DGSSI,,2026-11-11-mar-electronic-signature-certificate-public-procurement
+MAR,Damanesign,Damanesign,other,qualified electronic signature and seal certificates on USB key,Damanesign (trust service provider approved by DGSSI),"companies, public institutions, regulated professions, import-export operators",2026-10-01-mar-mwn-cash-plus-damanesign-e-signatures
+MAR,BADR,BADR,other,online customs clearance system,,customs declarants,2026-10-01-mar-mwn-cash-plus-damanesign-e-signatures
+MAR,AfricTrust qualified electronic certificate,MAR,other,,Eurafric Information,,2026-06-25-mar-new-damane-cash-service-makes-legal-digital-signatures-easier-to-acces
+MAR,Barid eSign,Barid eSign,other,,Barid Al-Maghrib,,2026-04-01-mar-barid-al-maghrib-wins-approval-for-national-digital-time-stamping
+MAR,Law No. 43-20,Law No. 43-20 on trust services for electronic transactions,other,,,,2026-04-01-mar-barid-al-maghrib-wins-approval-for-national-digital-time-stamping
+MAR,Barid eSign,Morocco,other,Lleida.net workflow and registered management platform,Barid Al Maghrib,,2026-01-29-mar-lleida-net-will-provide-electronic-signature-technology-to-morocco-s-n
+MAR,DamaneSign Qualified Signature,Morocco,other,,Damanesign,qualified e-signature certificates,2025-03-03-mar-decision-n-2-psco-2025-portant-agrement-de-la-societe-damanesign-en-qu
+MAR,DamaneSign Qualified Seal,Morocco,other,,Damanesign,qualified e-seal certificates,2025-03-03-mar-decision-n-2-psco-2025-portant-agrement-de-la-societe-damanesign-en-qu
+MAR,Barid Al Maghrib qualified electronic signature and seal certificates,Morocco,other,,Barid Al Maghrib,,2025-01-15-mar-decision-n-1-psco-2025-portant-agrement-de-la-societe-barid-al-maghrib
+MAR,ANCFCC electronic signature,Morocco,other,,ANCFCC,,2025-07-09-mar-l-ancfcc-fer-de-lance-d-un-cadastre-intelligent-au-service-d-un-etat-p
+MAR,DamaneSign,DamaneSign,other,,DamaneSign,,2026-09-03-morocco-dgssi-prestations-produits-reglementes
+MAR,AfricTRUST CertiSign+ / CertiSeal+,AfricTRUST,other,,EURAFRIC INFORMATION,,2026-09-03-morocco-dgssi-prestations-produits-reglementes
+MAR,"Barid eSign (Classe 3 signature and seal, qualified timestamp)",Barid eSign,other,,Barid Al Maghrib,,2026-09-03-morocco-dgssi-prestations-produits-reglementes
+MAR,Chaabi eSign,Chaabi eSign,other,,Banque Centrale Populaire,,2026-09-03-morocco-dgssi-prestations-produits-reglementes
+MDG,PKI-MG,Madagascar,other,,,,2026-12-10-mdg-apres-rahaka-place-a-katalaogy
+MDG,PKI (ejbca.pki.gov.mg),Madagascar,other,EJBCA,,,2025-12-18-worldbank-govtech-dataset-dec2025
+MLI,National public key infrastructure and electronic signature platform,Infrastructure Nationale a Cles Publiques,signature,,"Ministere de la Communication, de l'Economie Numerique et de la Modernisation de l'Administration",,2026-02-13-mli-signature-electronique-une-etape-cle-vers-letat-numerique
+MLI,Infrastructure nationale à clés publiques and plateforme de signature électronique,Mali,other,,"Ministère de la Communication, de l'Economie Numérique et de la Modernisation de l'Administration",,2025-12-22-mli-6eme-session-ordinaire-du-comite-de-certification-et-de-signature-elec
+MLI,Service de Certification et de Signature Electronique,MLI,other,,"Ministry of Communication, Digital Economy and Administrative Modernisation",,2023-12-06-mli-certification-et-signature-electronique-la-4eme-session-ordinaire-du-c
+MLI,National PKI,PKI nationale,signature,,,,2026-08-03-mali-semaine-du-numerique-recommandations-souverainete
+MLI,Infrastructure nationale à clés publiques,Mali,other,,State,,2026-12-18-mli-comite-certification-signature-electroniques-everif
+MLI,Service de certification et de signature électronique,Mali,other,,State,,2026-12-18-mli-e-verif-authenticite-documents
+MLI,e-Vérif,Mali,other,,AGETIC,,2026-12-18-mli-e-verif-authenticite-documents
+MLI,electronic signature public services,Mali,other,,,,2026-08-01-mli-semaine-du-numerique-2026-le-mali-adopte-une-feuille-de-route-ambitieu
+MOZ,Sistema de Certificação Digital de Moçambique (SCDM),MOZ,other,,INTIC,State Root Certification Authority; second-tier certification bodies to be accredited,2026-12-25-moz-ceadigilaw-digital-certification-system
+MOZ,Serviço de Assinaturas Electrónicas,MOZ,other,,,,2026-12-25-moz-ceadigilaw-digital-certification-system
+MOZ,Sistema de Certificação Digital de Moçambique (SCDM),Sistema de Certificação Digital de Moçambique,other,,INTIC,,2026-12-23-moz-intic-sistema-certificacao-digital-assinaturas
+MOZ,Serviço de Assinaturas Electrónicas,Serviço de Assinaturas Electrónicas,other,,INTIC,,2026-12-23-moz-intic-sistema-certificacao-digital-assinaturas
+MOZ,Sistema de Certificação Digital de Moçambique (SCDM),Sistema de Certificação Digital de Moçambique,other,PKI with CertAU and traditional certification chains; Assinador Avançado do INTIC,"INTIC, IP",,2026-12-10-moz-intic-advanced-signer-post-quantum
+MOZ,Digital Certification System,Sistema de Certificação Digital / ACRM,other,,Government of Mozambique,,2026-12-02-moz-more-than-40-institutions-already-using-electronic-signatures
+MOZ,Sistema de Certificacao Digital de Mocambique (SCDM),Mozambique,other,,INTIC,State Root CA; second-level certifiers planned,2026-11-30-moz-intic-brazil-iti-digital-certification
+MOZ,Law no. 3/2017 Electronic Transactions Law,Mozambique,other,,,,2026-11-30-moz-intic-brazil-iti-digital-certification
+MOZ,Sistema de Certificação Digital de Moçambique (SCDM),Mozambique,other,AC Raiz do Estado,INTIC,,2026-11-30-moz-intic-digital-certification-system-launch
+MOZ,Assinador Digital,Assinador Digital,signature,,INTIC,,2026-10-08-moz-mznews-certificacao-digital-brasil
+MOZ,Digital Certification System of Mozambique (SCDM),Sistema de Certificacao Digital de Mocambique,signature,,INTIC,,2026-10-08-moz-mznews-certificacao-digital-brasil
+MOZ,Digital Certification System,Mozambique,other,,INTIC,,2026-08-25-mozambique-tablu-tech-digital-trust-biometricupdate
+MOZ,Digital Certification System (DCS),Digital Certification System,other,"Root Certification Authority, PKI","INTIC, IP",public and private sector transactions,2026-08-25-mozambique-tablu-tech-digital-trust-biometricupdate
+MOZ,MoDi Sign,MoDi Sign,other,advanced digital signature and PKI platform under discussion,INTIC with Tablu Tech,public and private sector,2026-08-25-mozambique-tablu-tech-digital-trust-biometricupdate
+MOZ,National mobile digital identity and electronic signature infrastructure,,signature,X-Road integration,ATDI,,2026-05-29-atdi-mobile-digital-id-tender
+MOZ,National PKI/CA,PKI/CA,signature,,,,2026-05-29-atdi-mobile-digital-id-tender
+MOZ,Mobile digital ID and e-signature,Mozambique,other,"smartphone app, SIM and eSIM",ATDI,3,2026-05-26-seeks-partner-mobile-digital-id-esignature-biometricupdate
+MOZ,National mobile digital identity and e-signature infrastructure,mobile digital ID and digital signature infrastructure,other,"app, Java Card SIM, eSIM; X-Road; PKI/CA with HSM",ATDI,"national, rural and basic-phone users",2026-05-26-seeks-partner-mobile-digital-id-esignature-biometricupdate
+MOZ,National mobile digital identity and electronic signature infrastructure,,signature,,ATDI,,2026-05-25-tender-mobile-digital-identity-signature-clubofmozambique
+MOZ,Digital Certification System of Mozambique (SCDM),Sistema de Certificacao Digital de Mocambique,signature,,INTIC,,2026-02-13-intic-iti-brasil-memorando-certificacao-digital
+MOZ,Sistema de Certificacao Digital de Mocambique (SCDM),Mozambique,other,,Ministry of Communications and Digital Transformation,,2025-11-13-moz-oeconomico-digitalizacao-7033-funcionarios-formados
+MOZ,Sistema de Certificação Digital de Moçambique (SCDM),MOZ,other,PKI,INTIC,State Root CA; second-level CAs in preparation,2025-07-04-moz-comite-gestor-do-sistema-de-certificacao-digital-de-mocambique-aprova
+MOZ,Sistema de Certificacao Digital de Mocambique (SCDM),SCDM,other,assinadoravancado.gov.mz; built with Brazil's LabSEC under a 2022 MoU,INTIC,,2025-01-14-moz-sistema-de-certificacao-digital-mocambique-registou-crescimento-na-ade
+MOZ,Sistema de Certificação Digital de Moçambique (SCDM),SCDM,other,,,,2026-12-23-moz-intic-conselho-consultivo-balanco-2026
+MOZ,Sistema de Certificação Digital de Moçambique (SCDM),MOZ,other,,INTIC,,2026-10-08-moz-formacao-no-brasil-reforca-competencias-de-mocambique-em-infra-estrutu
+MOZ,Assinador Digital,MOZ,other,,INTIC,,2026-10-08-moz-formacao-no-brasil-reforca-competencias-de-mocambique-em-infra-estrutu
+MOZ,digital signature platform,Mozambique,other,,MCTD,,2026-02-12-moz-governo-mobiliza-o-pais-para-definir-estrategia-nacional-de-transforma
+MOZ,Digital Certification System of Mozambique (SCDM),Sistema de Certificacao Digital de Mocambique,signature,,INTIC,,2024-08-23-moz-nao-ha-vazio-legal-para-proteger-direitos-digitais-de-cidadaos-mocambi
+MOZ,National mobile digital ID and digital signature infrastructure (EDGE),Mozambique,other,,ATDI,,2026-09-28-moz-biometricupdate-citizen-portal-digital-id-shortlist
+MOZ,Autoridade Certificadora Raiz de Moçambique,Root Certification Authority of Mozambique,other,,,,2026-12-09-moz-intic-budapest-convention-accession-2027
+MOZ,Sistema de Certificação Digital de Moçambique,Mozambique Digital Certification System,other,PKI,INTIC,,2026-11-27-moz-intic-destaca-importancia-da-infra-estrutura-publica-digital-para-a-moderni
+MOZ,National identity card (DNIC),Mozambique,other,,DNIC,,2026-07-27-mozambique-national-id-legal-framework-dnic
+MOZ,Digital signature platform,Mozambique,other,,Government,,2026-02-12-moz-mozambique-govt-wants-private-sector-active-in-nation-s-digital-transf
+MOZ,Sistema de Certificacao Digital de Mocambique,SCDM,other,,,,2025-08-28-moz-mctd-e-eurocam-celebram-memorando-de-entendimento
+MOZ,Advanced Digital Signer,MOZ,other,INTIC portal,INTIC,,2025-04-24-moz-e-m-magazine-the-role-of-government-institutions-in-the-digital-world
+MRT,National electronic certification system (national PKI),Systeme national de certification electronique,signature,,MTNMA,,2026-06-10-wardip-mauritanie-additif-n2-ap01-identite-numerique-pki
+MRT,National electronic certification system (national PKI),Systeme national de certification electronique,signature,,MTNMA,,2026-05-15-wardip-systeme-national-certification-electronique-icp-pki-additif-1
+MRT,PKI de l'ANRPTS,Mauritania,other,,ANRPTS,,2026-04-28-wardip-mauritanie-ap01-identite-numerique-pki
+MRT,Système national de certification électronique (ICP nationale and CMS),Système national de certification électronique,other,,"WARDIP-Mauritanie project unit, MTNMA (procurer); ANRPTS PKI named for integration",,2026-04-28-wardip-mauritanie-ap01-identite-numerique-pki
+MRT,National electronic certification system (national PKI),Systeme national de certification electronique,signature,,MTNMA,,2026-03-13-mtnima-wardip-plan-passation-marches-2026-actualisation-1
+MRT,Houwiyeti,Mauritania,other,,ANRPTS,,2026-08-30-mrt-anrpts-from-national-identity-to-digital-state-op-ed
+MUS,MRA electronic certificate of origin signature,Electronic Certificate of Origin,signature,TradeNet,Mauritius Revenue Authority,,2025-05-20-mus-notice-to-economic-operators-implementation-of-electronic-certificates
+MUS,Mauritius mID Certification Authority System,,signature,,,,2024-01-01 National Identity Card (Mobile ID) Regulations 2024 (Mauritius)
+MUS,MauSign,MauSign,signature,Digital ID wallet,Prime Minister's Office,,2024-05-22-mus-mauritius-pioneering-next-generation-id-system
+MUS,National Identity Card 3.0 digital certificates,Mauritius National Identity Card 3.0,signature,,,,2024-03-15-mus-mauritius-national-identity-card-3-0-ce-que-vous-devez-savoir
+MUS,MauSign Certification Authority,MauSign Certification Authority System,signature,,,licensed certification authority,2024-02-16-national-identity-card-regulations-2024
+MUS,MNIS Certification Authority,MNIS Certification Authority System,signature,,,certification authority,2024-02-16-national-identity-card-regulations-2024
+MUS,MAUSIGN,MAUSIGN Digital Signature Certificate,other,,,,2025-11-06-mus-early-market-engagement-request-for-information-for-an-electronic-gove
+MUS,MauPass,Mauritius,other,,"Ministry of Information Technology, Communication and Innovation",,2024-11-01-mus-cib-list-of-operational-systems
+MUS,Mausign,Mauritius,other,,"Ministry of Information Technology, Communication and Innovation",,2024-11-01-mus-cib-list-of-operational-systems
+MUS,Mobile ID - MWA,Mauritius,other,,Civil Status Division,,2024-11-01-mus-cib-list-of-operational-systems
+NAM,National Root Certification Authority,National Root Certification Authority,other,,CRAN,Ministry of Home Affairs electronic identity system linked by key signing ceremony on 28 August 2026,2026-09-03-neweralive-home-affairs-certification-service-provider-namibia
+NAM,Namibia National PKI root certification authority,National Root Certification Authority (CRAN),signature,National PKI / DigiNam,Communications Regulatory Authority of Namibia,root,2026-08-31-itweb-africa-namibia-digital-trust-framework
+NAM,Home Affairs certification service,"Ministry of Home Affairs, Immigration, Safety and Security (first Certification Service Provider)",signature,National PKI,"Ministry of Home Affairs, Immigration, Safety and Security",certification service provider,2026-08-31-itweb-africa-namibia-digital-trust-framework
+NAM,Public Key Infrastructure,Namibia,other,,MICT,,2026-11-14-nam-techreviewafrica-dpi-financial-sector-pki-eid
+NAM,Namibia National PKI root certification authority,National Root Certification Authority (CRAN),signature,National PKI / DigiNam,Communications Regulatory Authority of Namibia,root,2026-10-20-nam-digital-infrastructure-investment-a-path-to-new-opportunities-the-vill
+NAM,DigiNam,Namibia,other,National Public Key Infrastructure,"Ministry of Home Affairs, Ministry of ICT and CRAN",,2026-10-07-nam-an-update-on-namibia-s-digital-infrastructure-and-legal-framework
+NAM,Electronic Transactions Act 4 of 2019,Namibia,other,,,,2026-10-07-nam-an-update-on-namibia-s-digital-infrastructure-and-legal-framework
+NAM,Namibia National PKI root certification authority,National Root Certification Authority (CRAN),signature,National PKI / DigiNam,Communications Regulatory Authority of Namibia,root,2026-10-04-nam-marketwatch-namibia-strengthens-digital-trust
+NAM,Namibia National PKI root certification authority,National Root Certification Authority (CRAN),signature,National PKI / DigiNam,Communications Regulatory Authority of Namibia,root,2026-09-01-observer24-namibia-diginam-pki-root-ca-live
+NAM,DigiNam (National PKI),DigiNam,other,,"CRAN as Root CA, with Ministries of Home Affairs and ICT",,2026-08-28-economist-namibia-launches-diginam-national-pki
+NAM,Public Key Infrastructure (PKI) framework,Namibia,other,PKI with root certification authority,CRAN,,2025-11-03-nam-namibia-moves-closer-to-secure-digital-identity-and-online-verificatio
+NER,Agence Nigérienne de Certification Electronique (ANCE),electronic certification agency,other,,,,2026-05-15-ner-ance-les-8-nouveaux-membres-du-conseil-national-de-certification-elect
+NER,Agence Nigérienne de Certification Électronique,Agence Nigérienne de Certification Électronique (ANCE),signature,,Government of Niger,certification authority and trust-service supervisor,2025-10-11-ner-niger-le-gouvernement-entend-reorganiser-le-fonctionnement-de-l-agence
+NER,Agence Nigérienne de Certification Électronique,Agence Nigérienne de Certification Électronique (ANCE),signature,,Government of Niger,certification authority and trust-service supervisor,2025-03-12-ner-atelier-de-renforcement-des-capacites-sur-les-transactions-electroniqu
+NER,Agence Nigérienne de Certification Électronique (ANCE),Niger,other,,State (public body),,2026-01-15-ner-prestation-de-serment-a-la-cour-dappel-le-directeur-general-de-lance-m
+NGA,NIMC Public Key Infrastructure (PKI),Nigeria,other,,National Identity Management Commission,,2026-12-07-nga-nimc-pki-january-2027-rollout
+NGA,NINAuth application,Nigeria,other,,National Identity Management Commission,,2026-12-07-nga-nimc-pki-january-2027-rollout
+NGA,Nigeria National PKI,National Public Key Infrastructure (NPKI),signature,NPKI,NIMC (transferred from NITDA),root,2026-08-19-nigeria-nimc-pki-digital-identity
+NGA,Nigeria National PKI,National Public Key Infrastructure (NPKI),signature,NPKI,NIMC (transferred from NITDA),root,2026-08-13-nigeria-s-identity-law-raises-questions-over-who-regulates-digital-signatures
+NGA,Nigeria National PKI,National Public Key Infrastructure (NPKI),signature,NPKI,NIMC (transferred from NITDA),root,2026-08-11-nigeria-nimc-act-2026-legal-analysis
+NGA,Nigeria National PKI,National Public Key Infrastructure (NPKI),signature,NPKI,NIMC (transferred from NITDA),root,2026-07-22-nitda-nimc-dpi-partnership
+NGA,Nigeria National PKI,National Public Key Infrastructure (NPKI),signature,NPKI,NIMC (transferred from NITDA),root,2026-07-21-nigeria-nimc-new-duties-digital-ecosystem
+NGA,Nigeria National PKI,National Public Key Infrastructure (NPKI),signature,NPKI,NIMC (transferred from NITDA),root,2026-07-16-nimc-digital-signature-certification-authority
+NGA,Nigeria National PKI,National Public Key Infrastructure (NPKI),signature,NPKI,NIMC (transferred from NITDA),root,2026-06-26-tinubu-signs-nimc-act-2026-cybersecurity
+NGA,National Public Key Infrastructure (PKI),National Public Key Infrastructure (PKI),other,,NITDA and NIMC,,2024-04-22-nga-nitda-partners-nimc-to-build-implement-robust-pki
+NGA,POSSAP digitally signed certified true copies,Police Specialized Services Automation Project (POSSAP),signature,POSSAP,Nigeria Police Force,,2026-12-11-nga-police-possap-certified-true-copy-online
+NGA,Nigeria National PKI,National Public Key Infrastructure (NPKI),signature,NPKI,NIMC (transferred from NITDA),root,2026-09-18-nga-blueprint-digital-id-akume
+NGA,Nigeria National PKI,National Public Key Infrastructure (NPKI),signature,NPKI,NIMC (transferred from NITDA),root,2026-09-16-nga-thisday-fg-december-deadline-95-percent-nin-coverage
+NGA,Nigeria National PKI,National Public Key Infrastructure (NPKI),signature,NPKI,NIMC (transferred from NITDA),root,2026-09-03-lagos-nimc-afcfta-data-sovereignty-gitex
+NGA,Nigeria National PKI,National Public Key Infrastructure (NPKI),signature,NPKI,NIMC (transferred from NITDA),root,2026-09-03-nimc-african-digital-trust-framework-gitex-techeconomy
+NGA,Nigeria National PKI,National Public Key Infrastructure (NPKI),signature,NPKI,NIMC (transferred from NITDA),root,2026-09-02-nimc-digital-sovereignty-gitex-nigeria-newsverge
+NGA,Nigeria National PKI,National Public Key Infrastructure (NPKI),signature,NPKI,NIMC (transferred from NITDA),root,2026-07-30-pros-cons-of-amended-nimc-act
+NGA,Nigeria National PKI,National Public Key Infrastructure (NPKI),signature,NPKI,NIMC (transferred from NITDA),root,2026-07-23-nimc-nitda-collaborate-digital-identity-agenda
+NGA,Nigeria National PKI,National Public Key Infrastructure (NPKI),signature,NPKI,NIMC (transferred from NITDA),root,2026-07-01-nga-the-nimc-act-2026-explained-what-nigeria-s-new-identity-law-means-for
+RWA,Public Key Infrastructure (PKI) for the National Digital Identity System,Rwanda,other,,Rwanda Information Society Authority,,2026-12-21-risa-rwa-pki-upgrade-procurement
+RWA,Root Certification Authority,Root Certification Authority (RURA),other,PKI,RURA,,2026-10-16-rwa-risa-launches-show-tell-series-to-showcase-digital-innovation-driving
+RWA,Government Certification Authority,Government Certification Authority (RISA),other,PKI,RISA,,2026-10-16-rwa-risa-launches-show-tell-series-to-showcase-digital-innovation-driving
+RWA,Single Digital Identity (SDID) with AMBAS + PKI,Rwanda,other,IN Groupe authentication,NIDA / RISA,,2026-05-01-rwa-rwanda-s-journey-to-a-single-digital-identity
+RWA,RISA-GovCA,RWA,other,PKI,RISA,,2024-09-19-rwa-risa-pki-service-integration-guidelines-for-developers
+RWA,Rwanda Public Key Infrastructure,Public Key Infrastructure (PKI),signature,,,,2025-07-09-rdap-fast-track-2026-newtimes
+SDN,Sudanese Digital Identity (SUDAPASS),Sudan,other,smartphone application and national platform,National Electronic Authentication Authority,"three trust levels: basic, intermediate, high",2026-05-21-sudan-sudapass-terms-and-conditions
+SDN,SudaPass (Sudanese Digital Identity),SUDAPASS,other,,National Electronic Authentication Authority (National Authority for Digital Certification),government and commercial services; three trust levels,2026-05-21-sudan-sudapass-terms-and-conditions
+SDN,Sudan National Root Key (PKI),National Root Key for the Public Key Infrastructure,signature,National PKI,Sudanese Cybersecurity Authority,root; Electronic Certification Authority engineers,2026-03-12-sudan-sca-pki-national-root-key-launch
+SDN,Sudan RootCA,National Root Authority Sudan RootCA,signature,Sudan RootCA,National Authority for Digital Certification,root and intermediate/issuing CA,2026-01-01-sudan-nadc-digital-certification-products
+SDN,Sudapas,Sudan,other,,Ministry of Digital Transformation and Communications,,2026-10-30-sdn-sudan-s-digital-transformation-expanding-services-and-the-challenge-of
+SDN,National Electronic Certification Authority (with SUDAPASS),Sudan,signature,SUDAPASS,National Electronic Certification Authority,,2026-05-21 Sudan launches national digital identity SUDAPASS (SUNA)
+SDN,SUDAPASS,Sudan,other,National Digital Identity Platform,Sudanese Cybersecurity Authority; keys and certificates with NADC,,2026-05-29-sdn-press-statement-sudanese-cybersecurity-authority-sca
+SDN,National Electronic Certification Authority,السلطة القومية للمصادقة الإلكترونية,other,,Ministry of Digital Transformation and Communications,,2026-02-15-sdn-pkd
+SEN,PKI-SN,Senegal,signature,,Ministry of Telecommunications and Digital,,2026-09-24-sen-guindima-pins-interoperability-tender
+SEN,APPEL electronic signature,Senegal,signature,APPEL e-procurement platform,,,2026-09-14-dematerialisation-appel-cristallise-les-attentions-de-conakry
+SEN,e-justice,Sénégal,other,court case application with e-signature,Ministry of Justice,,2026-03-24-sen-digitalisation-de-la-justice-des-services-desormais-accessibles-en-lig
+SEN,APPEL,Senegal,other,e-procurement platform,ARCOP,,2025-10-17-sen-arcop-appel-le-clic-de-la-transparence
+SEN,Sentrust,Senegal,signature,,Sentrust (private),,2024-05-28-sen-securite-numerique-la-dcssi-annonce-un-partenariat-strategique-avec-se
+SEN,Seninfogreffe,Seninfogreffe,other,Gainde 2000 architecture,RCCM registry,national,2023-12-22-sen-portail-web-interactif-d-informations-sur-la-vie-des-entreprises-senin
+SLE,Electronic Transactions Act,Electronic Transactions Act,other,,,,2026-07-29-sierra-leone-implement-electronic-transactions-act
+SOM,Danabeysan,Danabeysan,other,digital signature platform,Ministry of Finance,,2025-08-17-som-somalia-launches-danabeysan-digital-signature-system-to-streamline-gov
+STP,"Electronic Signatures module, Digital Sao Tome and Principe",Sao Tome and Principe,other,,Government of Sao Tome and Principe,,2026-12-15-stp-contract-award-technical-assistance-for-implementation-of-di
+STP,e-Authentication and digital signatures,e-Authentication,other,MOSIP-based national identity system,DGRN / INIC,,2026-01-01-stp-digitising-a-nation-s-public-service-delivery
+STP,"STP Digital Identity (bilhete de identidade, digital ID)",STP,other,Verifiable Credentials Infrastructure by Ooru,INIC and DGRN,,2025-09-17-world-bank-ajuda-memoria-stp-digital-setembro-2025
+STP,Electronic Signature service,Assinatura Electrónica,other,"open standards, source code available to Government",INIC and DGRN with system integrator Ooru under STP Digital project,,2025-09-17-world-bank-ajuda-memoria-stp-digital-setembro-2025
+SYC,SeyID,Seychelles,signature,WISeKey WISeID / OISTE PKI,Department of Information Communications Technology,,2026-01-01-seyid-security
+SYC,SeyID,Seychelles,signature,WISeKey WISeID / OISTE PKI,Department of Information Communications Technology,,2024-04-23-id-platform-delivered-by-wisekey-facilitates-digital-govt-services-in-seychelles
+SYC,SeyID,SeyID,other,WISeKey WISeID,Government of Seychelles,,2024-04-22-syc-wisekey-awarded-project-by-government-of-seychelles-to-deliver-seyid-a
+SYC,SeyID Sign,Seychelles,other,SeyID,Government of Seychelles,,2025-12-18-worldbank-govtech-dataset-dec2025
+TCD,Sovereign National Public Key Infrastructure (PKI),ANSICE,other,,ANSICE,,2026-06-01-tcd-ansice
+TGO,ARCEP trust list (liste de confiance),TGO,other,PKI,ARCEP Togo,accredited providers; qualified providers; qualified auditors (none yet),2026-02-01-tgo-certification-electronique
+TUN,E-Houwiya,E-Houwiya,other,,Ministry of the Interior,,2026-05-01-tun-id4africa-iuc-country-playbook
+TUN,TunTrust,ANCE/TunTrust,other,,ANCE,,2026-05-01-tun-id4africa-iuc-country-playbook
+TUN,TunTrust PKI,Tunisia,other,,Agence Nationale de Certification Électronique,,2025-12-16-tun-independent-assurance-report
+TUN,Mobile ID (E-Houwiya),Mobile ID / E-Houwiya,other,OpenID Connect and signing APIs,Ministry of Communication Technologies,,2026-11-16-mtc-mobile-id-faq
+TUN,e-Houwiya,Mobile ID,other,,,,2026-01-01-tun-tunisia-s-20-year-digital-transformation-journey
+TUN,TunTrust,national certification authority,other,,,,2026-01-01-tun-tunisia-s-20-year-digital-transformation-journey
+TUN,Law No. 83-2000,e-commerce law,other,,,,2026-01-01-tun-tunisia-s-20-year-digital-transformation-journey
+TUN,Mobile ID,Tunisia,other,mobile,,,2024-11-11-tun-national-services-portal-ict-digital-identity-services
+TUN,Electronic signature certificate,Tunisia,other,,National Electronic Certification Agency,,2024-11-11-tun-national-services-portal-ict-digital-identity-services
+TUN,E-Houwiya,E-Houwiya,other,mobile app (App Store),Ministry of Communication Technologies,,2024-06-18-tun-tunisie-nouvelle-application-e-houwiya-disponible-sur-l-app-store
+TUN,Supports cryptographiques Tokens,Tunisia,other,,الوكالة الوطنية للمصادقة الإلكترونية (National Agency for Electronic Certification),,2026-01-01-tun-2026-02-supports-cryptographiques-tokens
+TUN,DigiGo,Tunisia,other,,,,2025-12-28-tun-tuneps
+TUN,SINDA II,Tunisia,other,Netcompany Intrasoft,Tunisian customs,,2025-03-01-tun-sinda-ii-new-customs-information-system-testing-phase
+TUN,E-Houwiya,Tunisia,other,mobile app,Ministry of Communication Technologies,,2024-10-01-tun-radio-express-120000-tunisians-hold-digital-identity
+TUN,MobileID (E-Houwiya),TUN,other,mobile app,Ministry of Communication Technologies,,2024-06-29-tun-90-100
+UGA,Uganda National Root CA RSA G1,Uganda National PKI,other,,NITA-U,,2026-11-19-uganda-establishes-national-root-certification-authority-for-secure-digital-services
+UGA,UGPass,Uganda,signature,UGPass,NITA-U,Qualified Certificate Authority,2026-09-17-uga-newvision-nitau-ughub-ugpass-land-digital-signature
+UGA,Uganda National Public Key Infrastructure,UGA,other,National Data Centre,NITA-U,national root CA; document-signing service,2026-08-01-uga-terms-of-reference-webtrust-audit-and-aatl-recognition-programme-for-t
+UGA,UGPass,Uganda,signature,UGPass,NITA-U,Qualified Certificate Authority,2025-10-29-uga-introducing-ugpass-uganda-s-unified-trust-services-platform
+UGA,UgPass,UgPass,other,,NITA-U,,2025-08-28-uga-govt-introduces-e-signatures-to-curb-fraud-in-public-offices
+UGA,UGPass,Uganda,signature,UGPass,NITA-U,Qualified Certificate Authority,2024-01-01-ugpass-digital-authentication
+UGA,National Electronic Signature Platform,Uganda,other,,NITA-U,,2026-07-02-uga-familiarisation-visit-highlights-nita-u-s-digital-progress
+UGA,UGPass,UGPass,other,,National Information Technology Authority - Uganda (NITA-U),,2026-01-01-uga-ugpass
+UGA,UGPass,Uganda,signature,UGPass,NITA-U,Qualified Certificate Authority,2025-08-28-nita-u-ugpass-ceo-breakfast
+UGA,UGPass,Uganda,signature,UGPass,NITA-U,Qualified Certificate Authority,2025-06-19-nita-u-ugpass
+UGA,UgPass,UgPass,other,DAES platform (UgPass 1.0),NITA-U,,2025-05-01-uga-digitally-trusted-uganda
+UGA,UGPass,Uganda,other,,Ministry of ICT and National Guidance,,2024-11-01-uga-manifesto-week-ict-ministry-reveals-key-achievements-as-internet-penet
+ZAF,MyMzansi,MyMzansi,other,,Department of Home Affairs,,2026-09-11-zaf-techcentral-digital-id-plumbing-behind-neighbours
+ZAF,Home Affairs digital identity PKI and certificate authority,South Africa,signature,SARS hosting environment,Department of Home Affairs,,2026-04-21 South Africa's digital ID gets a targeted launch date
+ZAF,Home Affairs digital identity PKI and certificate authority,South Africa,signature,SARS hosting environment,Department of Home Affairs,,2026-03-30-dha-annual-performance-plan-2026-27-digital-identity
+ZMB,National Public Key Infrastructure (NPKI),Zambia,signature,Altron Security build,ZICTA,National Root Certification Authority,2026-09-30-gov-t-reviews-electronic-communications-and-transactions-act
+ZMB,MOSIP e-Signet,e-Signet (MOSIP EET),other,MOSIP,SMART Zambia Institute,,2025-01-21-zmb-zambia-issues-general-procurement-notice-for-digital-id-trust-services
+ZMB,National Public Key Infrastructure (NPKI),Zambia,signature,Altron Security build,ZICTA,National Root Certification Authority,2026-12-07-xaf-comesa-harmonised-digital-rules
+ZMB,National Public Key Infrastructure (NPKI),Zambia,signature,Altron Security build,ZICTA,National Root Certification Authority,2026-09-15-zmb-techafricanews-national-digital-trust-infrastructure-public-key
+ZMB,Zambia national public key infrastructure,Zambia,other,Altron Security,ZICTA,,2026-09-10-zmb-businessexplainer-altron-security-national-pki-milestone
+ZMB,National Public Key Infrastructure (NPKI),Zambia,signature,Altron Security build,ZICTA,National Root Certification Authority,2026-09-09-itweb-africa-zambia-digital-trust-infrastructure
+ZMB,National Public Key Infrastructure (NPKI),NPKI,other,,"Government of Zambia, Ministry of Technology and Science",,2026-09-07-zambia-npki-digital-trust

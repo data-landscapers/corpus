@@ -1,0 +1,4 @@
+iso3,sub_indicator,aspect,role,value,as_of,sources,others,gap
+CIV,esignatures,service,coverage,inservice,2026-12-27,CIV-002;CIV-003;CIV-004;CIV-009;CIV-010;CIV-012;CIV-013;CIV-014,CIV-001=underway;CIV-011=underway;CIV-006=underway;CIV-008=underway;CIV-007=underway,
+CIV,esignatures,reach,coverage,several,2026-08-12,CIV-005,,
+CIV,esignatures,share,coverage,,,,,nothing found

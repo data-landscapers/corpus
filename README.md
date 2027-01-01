@@ -7,7 +7,7 @@ Corpus is a public good for researchers, analysts, funders and officials working
 
 ## What Corpus publishes
 
-- **[Country reports](https://corpus.data-landscapers.io/countries/)** for all 54 African countries: a status report, a news page, a maturity assessment against [115 indicators](https://corpus.data-landscapers.io/methodology/lookups/#indicators), and a non-state finance report.
+- **[Country reports](https://corpus.data-landscapers.io/countries/)** for all 54 African countries: a status report, a news page, a maturity assessment against [116 indicators](https://corpus.data-landscapers.io/methodology/lookups/#indicators), and a non-state finance report.
 - **Region and topic reports**: news pages for the five African regions, Sub-Saharan Africa, Africa as a whole and relevant global developments, and for each [topic](https://corpus.data-landscapers.io/methodology/lookups/#topics) in a two-tier taxonomy.
 - **[Finance](https://corpus.data-landscapers.io/finance/)**: an integrated dataset of non-state financing commitments since 2015. National budgets, spend and audit are under development.
 - **[Bulletin](https://corpus.data-landscapers.io/bulletin/)**: what arrived yesterday, filterable by country and topic.

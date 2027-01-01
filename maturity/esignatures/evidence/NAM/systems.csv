@@ -1,0 +1,12 @@
+iso3,system,country_label,class,platform,owner,tiers,sources
+NAM,National Root Certification Authority,National Root Certification Authority,other,,CRAN,Ministry of Home Affairs electronic identity system linked by key signing ceremony on 28 August 2026,2026-09-03-neweralive-home-affairs-certification-service-provider-namibia
+NAM,Namibia National PKI root certification authority,National Root Certification Authority (CRAN),signature,National PKI / DigiNam,Communications Regulatory Authority of Namibia,root,2026-08-31-itweb-africa-namibia-digital-trust-framework
+NAM,Home Affairs certification service,"Ministry of Home Affairs, Immigration, Safety and Security (first Certification Service Provider)",signature,National PKI,"Ministry of Home Affairs, Immigration, Safety and Security",certification service provider,2026-08-31-itweb-africa-namibia-digital-trust-framework
+NAM,Public Key Infrastructure,Namibia,other,,MICT,,2026-11-14-nam-techreviewafrica-dpi-financial-sector-pki-eid
+NAM,Namibia National PKI root certification authority,National Root Certification Authority (CRAN),signature,National PKI / DigiNam,Communications Regulatory Authority of Namibia,root,2026-10-20-nam-digital-infrastructure-investment-a-path-to-new-opportunities-the-vill
+NAM,DigiNam,Namibia,other,National Public Key Infrastructure,"Ministry of Home Affairs, Ministry of ICT and CRAN",,2026-10-07-nam-an-update-on-namibia-s-digital-infrastructure-and-legal-framework
+NAM,Electronic Transactions Act 4 of 2019,Namibia,other,,,,2026-10-07-nam-an-update-on-namibia-s-digital-infrastructure-and-legal-framework
+NAM,Namibia National PKI root certification authority,National Root Certification Authority (CRAN),signature,National PKI / DigiNam,Communications Regulatory Authority of Namibia,root,2026-10-04-nam-marketwatch-namibia-strengthens-digital-trust
+NAM,Namibia National PKI root certification authority,National Root Certification Authority (CRAN),signature,National PKI / DigiNam,Communications Regulatory Authority of Namibia,root,2026-09-01-observer24-namibia-diginam-pki-root-ca-live
+NAM,DigiNam (National PKI),DigiNam,other,,"CRAN as Root CA, with Ministries of Home Affairs and ICT",,2026-08-28-economist-namibia-launches-diginam-national-pki
+NAM,Public Key Infrastructure (PKI) framework,Namibia,other,PKI with root certification authority,CRAN,,2025-11-03-nam-namibia-moves-closer-to-secure-digital-identity-and-online-verificatio

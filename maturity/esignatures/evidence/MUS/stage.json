@@ -1,0 +1,17 @@
+{
+ "iso3": "MUS",
+ "cells": [
+  {
+   "sub_indicator": "esignatures",
+   "stage": "3",
+   "service": "inservice",
+   "reach": "",
+   "share": "",
+   "cap": "",
+   "flags": "",
+   "stage_sources": "MUS-005;MUS-006",
+   "gaps": "No source found since December 2023 shows two public services or sectors using electronic signatures, or two licensed providers operating.",
+   "note": "First pass: counted from the four questions by study-ladder-esignatures.py."
+  }
+ ]
+}

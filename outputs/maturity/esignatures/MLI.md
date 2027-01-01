@@ -1,0 +1,13 @@
+# Mali
+
+## Electronic signatures
+
+**Signature or certification service.** Mali has a state electronic certification and signature service, and no signature issued by it has been found. In December 2023 [its director said electronic signature had not officially started](<https://www.maliweb.net/technologie/certification-et-signature-electronique-la-4eme-session-ordinaire-du-comite-fait-letat-des-lieux-3045750.html>). In February 2026 [the ministry's certification committee set the first secure signatures, a national public key infrastructure and a signing platform as priorities for the year](<https://komunitasmali.org/2026/02/13/signature-electronique-une-etape-cle-vers-letat-numerique/>). When the committee met on 17 December 2026, [its chair said work since 2021 had helped prepare the national infrastructure](<https://www.lessor.ml/posts/certification-et-signature-electroniques-le-comite-tient-sa-premiere-session-ordinaire-6b2514cf2dc8e>). [The service's tasks are to pass to the national information systems security agency](<https://aesnews.com/mali-e-verif-authenticite-documents-administratifs/>).
+
+**Used across services or providers.** No source found since December 2023 shows two public services using electronic signatures, or two licensed providers in operation. In August 2026 Maliweb reported that [participants in the Semaine du Numérique had approved a gradual rollout of the first public services based on electronic signature](<https://www.maliweb.net/technologie/semaine-du-numerique-2026-le-mali-adopte-une-feuille-de-route-ambitieuse-pour-accelerer-sa-transformation-digitale-3118856.html>).
+
+**Share of companies or people holding one.** No source found since December 2023 gives the share of companies or adults holding an electronic signature or certificate. In December 2025 [the committee's president called for the first secure signatures to be issued in 2026](<https://www.maliweb.net/technologie/6eme-session-ordinaire-du-comite-de-certification-et-de-signature-electronique-3112414.html>), and no source found shows that they were.
+
+***Also on file***. [Service de certification et de signature électronique](<https://aesnews.com/mali-e-verif-authenticite-documents-administratifs/>); [Infrastructure nationale à clés publiques](<https://www.lessor.ml/posts/certification-et-signature-electroniques-le-comite-tient-sa-premiere-session-ordinaire-6b2514cf2dc8e>); [electronic signature platform, planned](<https://www.maliweb.net/technologie/6eme-session-ordinaire-du-comite-de-certification-et-de-signature-electronique-3112414.html>).
+
+***Not found***. No source found since December 2023 shows an electronic signature or certification service in use.

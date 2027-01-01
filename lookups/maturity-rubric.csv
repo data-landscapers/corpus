@@ -279,6 +279,11 @@ dpi.id--authentication,2,"An authentication, e-signature or PKI service authoris
 dpi.id--authentication,3,"An authentication service in service for one channel or one use (a root certification authority operating, OTP verification for one system, a border verification system) — the Framework's *layer 1*.",no
 dpi.id--authentication,4,"Authentication services in service across channels and consumers — PKI or trust services with accredited providers, an online verification API, mobile authentication — with usage on record — *layer 2*.",no
 dpi.id--authentication,5,"The Framework's *layer 3*: remote authentication through wallets, federation or signed credentials, and mutual recognition of e-authentication with other states provided for (DTP Art. 19).",no
+dpi.id--electronic-signatures-and-trust-services-in-use,1,A dated statement that no electronic signature or certification service operates.,yes
+dpi.id--electronic-signatures-and-trust-services-in-use,2,"A signature, seal or certification service authorised, contracted or piloted, or provider licences open; a law alone does not count.",yes
+dpi.id--electronic-signatures-and-trust-services-in-use,3,"A state-accepted certification authority issuing certificates, or documents signed electronically in one service.",yes
+dpi.id--electronic-signatures-and-trust-services-in-use,4,"State-accepted signatures or certificates in use in two or more public services or sectors, or two or more licensed providers operating.",yes
+dpi.id--electronic-signatures-and-trust-services-in-use,5,"Half or more of registered companies, or of adults, hold an electronic signature or certificate the state accepts (DTP Arts 8, 9).",yes
 dpi.id--digital-id-from-birth,1,"A dated statement that a birth creates no identity record — registration and ID are separate systems with no link, or registration is paper-only.",yes
 dpi.id--digital-id-from-birth,2,A unique identifier at birth provided for in law or piloted in some districts or facilities.,yes
 dpi.id--digital-id-from-birth,3,"A unique number assigned at birth registration in service, in part of the country or for registrations in digital offices only.",yes

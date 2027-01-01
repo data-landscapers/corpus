@@ -1,0 +1,13 @@
+# Mozambique
+
+## Electronic signatures
+
+**Signature or certification service.** Mozambique [officially launched its Digital Certification System and Electronic Signature Service on 22 December 2026](<https://intic.gov.mz/mocambique-lanca-sistema-de-certificacao-digital-e-servico-de-assinaturas-electronicas/>), under the Electronic Transactions Law. A state body, INTIC, [runs the State Root Certification Authority](<https://ceadigilaw.org/en/blog/mozambique-launches-digital-certification-system/>). The system's management committee [approved the root certificate on 30 June 2025](<https://intic.gov.mz/comite-gestor-do-sistema-de-certificacao-digital-de-mocambique-aprova-os-artefactos-que-vao-dinamizar-a-prestacao-de-servicos-de-assinaturas-electronicas-em-mocambique/>). In January 2025, before the launch, INTIC said accredited users could already [sign and check documents online, free of charge](<https://intic.gov.mz/sistema-de-certificacao-digital-mocambique-registou-crescimento-na-adesao-de-assinaturas-electronicas-em-2024/>).
+
+**Used across services or providers.** By December 2026 [more than 41 public, private and academic bodies had joined the signature service and made more than 7,000 signatures](<https://intic.gov.mz/mocambique-lanca-sistema-de-certificacao-digital-e-servico-de-assinaturas-electronicas/>), INTIC says. In April 2025 INTIC's president had counted [ten civil service institutions](<https://360mozambique.com/innovation/em-magazine-the-role-of-government-institutions-in-the-digital-world/>). Users include [the Bank of Mozambique and the Administrative Court](<https://intic.gov.mz/cooperacao-com-o-brasil-reforca-preparacao-do-sistema-de-certificacao-digital-de-mocambique/>).
+
+**Share of companies or people holding one.** No source found since December 2023 gives the share of companies or adults with a certificate. INTIC reported in 2026 that [about 1,140 people were credentialed](<https://intic.gov.mz/conselho-consultivo-do-intic-destaca-avancos-na-regulacao-e-desenvolvimento-digital/>) to sign.
+
+***Also on file***. [MoDi Sign](<https://www.biometricupdate.com/202608/mozambique-picks-tablu-tech-for-digital-trust-infrastructure>); [national mobile digital identity and electronic signature infrastructure](<https://360mozambique.com/tenders/consulting-services-for-the-implementation-of-national-mobile-digital-identity-and-electronic-signature-infrastructure-for-the-republic-of-mozambique/>).
+
+***Not found***. No source found shows that half or more of registered companies, or of adults, hold an electronic signature or certificate the state accepts. No second-level certification authority has been found in operation under the state root.

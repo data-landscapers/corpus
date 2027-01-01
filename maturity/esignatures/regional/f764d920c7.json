@@ -1,0 +1,35 @@
+{
+ "slug": "2025-07-17-techafricanews-benin-asin-trust-services-agreements",
+ "countries": {
+  "BEN": {
+   "facts": [
+    {
+     "sub_indicator": "esignatures",
+     "aspect": "service",
+     "value": "underway",
+     "fact": "TechAfrica News reports that Benin's digital agency ASIN signed agreements to consolidate its role as National Root Certification Authority, expand electronic signature and seal services, and integrate Orbus Digital Services into the national PKI.",
+     "as_of": "2025-06",
+     "date_precision": "month",
+     "system": "National Public Key Infrastructure",
+     "class": "signature"
+    }
+   ],
+   "systems": [
+    {
+     "system": "National Public Key Infrastructure",
+     "country_label": "Benin",
+     "class": "signature",
+     "platform": "PKI",
+     "owner": "ASIN",
+     "tiers": "National Root Certification Authority"
+    }
+   ],
+   "note": ""
+  },
+  "SEN": {
+   "facts": [],
+   "systems": [],
+   "note": "Senegal is only listed; no Senegalese signature or certification service stated."
+  }
+ }
+}
