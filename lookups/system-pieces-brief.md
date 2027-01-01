@@ -11,5 +11,9 @@ Rules:
 - `sites_connected`: a plain number of sites using it now, not a target. `sites_date`: YYYY, YYYY-MM or YYYY-MM-DD, as the record gives it.
 - `supplier`: who sold or built it. `implementer`: who installs or supports it. `manager`: the public body that runs it. `owner`: only where the record calls it the owner. `funder`: who pays.
 - `product`: the software under a local name (DHIS2, OpenMRS, OpenLMIS, CommCare ...), if the record says so.
+- `service_level`, one or more with |: Community; Clinic; Hospital. Only the levels the record says use the system. Community is community health workers; Clinic is health posts, centres and clinics.
+- `update_frequency`: Once a year; Twice a year; Each term or quarter; Monthly or more often. How often the record says data goes in, as routine. Not how often people open it, and not a plan.
+- `data_held`, one or more with |: Service counts; Case reports; Clinical records; Stock; Staff; Facilities; Insurance members; Payments; Licences. Case reports: one report for each case of a disease or adverse reaction. Clinical records: notes, treatment, test results.
+- `record_level`: Site totals; Named individuals. Only if the record says it holds totals for each site, or a record for each person. Never from the product.
 - `quote`: **copied exactly** from the record, 15 to 300 characters, containing or directly supporting the system and its main fact. Join two passages with `[…]`. A script rejects any quote it cannot find.
 - One object a system a country. A record with none gets an empty list.

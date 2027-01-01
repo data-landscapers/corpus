@@ -41,8 +41,7 @@ ALIASES = dl.ROOT / "lookups" / "system-aliases.csv"
 REGISTERS = dl.ROOT / "lookups" / "system-registers.csv"
 WORK = dl.ROOT / "prep" / "system-pieces"
 FACTS = ["system_type", "status", "sites_connected", "sites_date", "product", "owner", "manager", "supplier",
-         "implementer", "funder", "start_year"]
-EDUCATION_FACTS = ["service_level", "update_frequency", "data_held", "record_level"]
+         "implementer", "funder", "start_year", "service_level", "update_frequency", "data_held", "record_level"]
 HEALTH = re.compile(r"health|hospital|clinic|patient|dhis|openmrs|\bhmis|santé|sanitaire|saúde|sanitári|medical|medicin|"
                     r"médic|pharma|vaccin|disease|maladie|\bhiv|\be[mh]r\b|e-?health|esanté|صح", re.I)
 EDUCATION = re.compile(r"\beducation|\bschools?\b|pupil|student|learner|teacher|universit|\bexams?\b|examination|scolaire|éducation|élève|"
@@ -55,14 +54,13 @@ WHOLE, WINDOW = 9000, 450
 
 def use(sector):
     """A sector's own files, brief and record pattern. The rows are the one master's."""
-    global SECTOR, NAME, BASE, HELD, SEEN, BRIEF, FACTS, HEAD, SUBJECT, NIGHTLY, PREP
+    global SECTOR, NAME, BASE, HELD, SEEN, BRIEF, HEAD, SUBJECT, NIGHTLY, PREP
     health = sector == "health"
     SECTOR, NAME = sector, "sector-systems"
     BASE, PREP = dl.DATASETS / NAME, dl.ROOT / "prep" / (NAME if health else f"{NAME}-{sector}")
     HELD, SEEN = BASE / f"pieces-{sector}.csv", BASE / f"considered-{sector}.txt"
     BRIEF = dl.ROOT / "lookups" / ("system-pieces-brief.md" if health else f"system-pieces-brief-{sector}.md")
     SUBJECT, NIGHTLY = (HEALTH, "nightly-") if health else (EDUCATION, f"{sector}-nightly-")
-    FACTS = FACTS + ([] if health else EDUCATION_FACTS)
     HEAD = ["slug", "published", "country", "system_name", "other_names"] + FACTS + ["reader", "system_id", "filled", "offered", "differs"]
 
 
@@ -212,7 +210,7 @@ def checked(name):
                      update_frequency="Each term or quarter" if p.get("update_frequency") == "Each term" else p.get("update_frequency"))
         p = {k: str(p.get(k) or "").strip() for k in HEAD + ["quote"]}
         p["system_type"] = "|".join(x for x in p["system_type"].split("|") if x in types)
-        for c in EDUCATION_FACTS if SECTOR == "education" else []:
+        for c in ("service_level", "update_frequency", "data_held", "record_level"):
             p[c] = "|".join(x for x in p[c].split("|") if x in values[c])
         p["reader"] = "haiku" if (hl.WORK / name / "batches.txt").exists() else "sonnet"
         why = ("record not in this batch" if s not in slugs else "unknown field value" if p["status"] and p["status"] not in status

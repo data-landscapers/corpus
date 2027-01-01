@@ -19,7 +19,7 @@ Fields: `outputs/datasets/sector-systems/metadata.csv`. Types: `lookups/system-t
 *(Bill, 2027-01-01.)* One master, one page and one charts page for every published sector, with a `sector` column.
 
 - **No column belongs to one sector.** Where values differ by sector (`service_level`, `data_held`), metadata lists them as `Health: A; B. Education: C`, which the scripts read. A new sector adds its values there, never a column.
-- **Not yet collected is not blank.** A field nobody has looked for in a sector says so in its definition. Service level, update frequency, data held and record level are education's so far; record reach is health's.
+- **Not yet collected is not blank.** A field nobody has looked for in a sector says so in its definition. Record reach is health's only.
 - **`function`** is what a system does in terms every sector shares. It follows from `system_type` through `lookups/system-types.csv`; `--refill` fills it.
 - **`last_updated`, `update_reason`, `revision_details`** are read from the change log at publication and are not in the master.
 - **One system, one row**, even where two sectors use it: it goes to the sector it serves. The check fails on a name two sectors share with a source in common.
@@ -99,3 +99,5 @@ Haiku found 84% of Sonnet's pieces and 71 that Sonnet had not; some of those are
 ## A new row from pieces
 
 Pieces do not make a row by themselves. Whoever collects the country groups its pieces by system, reads the records, and writes the row under the rules above. **A partial row is allowed**: name, country, type, status and one source, the rest blank.
+
+**The four shared fields for health, 1 January 2027**: 926 rows read from their held sources only, 729 gained at least one of service level, update frequency, data held and record level, 1,238 cells. Eight Sonnet readers, about 2.1M tokens, and one second reader who refused 20 of 1,261 quotes. Quotes are in `prep/sector-systems/{ISO3}-shared-evidence.csv`, the brief in `BRIEF-3.md` there.
