@@ -3,9 +3,9 @@ title: Mauritania — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: MRT
-ledger_rows: 42
+ledger_rows: 44
 not_held: 2
-record: 6e5373fd6a89
+record: 794fc9edd135
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -335,6 +335,8 @@ A news agency tally counted 18 external loans to Mauritania in cabinet statement
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
+<a href="#data-exchange">Data Exchange</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
@@ -343,6 +345,22 @@ A news agency tally counted 18 external loans to Mauritania in cabinet statement
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
+
+### Data Exchange
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National insurance-control platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[خدمة «تأمين المركبات» تُتاح عبر بوابة «خِدماتي»](https://mtnima.gov.mr/%d8%ae%d8%af%d9%85%d8%a9-%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d8%a7%d9%84%d9%85%d8%b1%d9%83%d8%a8%d8%a7%d8%aa-%d8%aa%d9%8f%d8%aa%d8%a7%d8%ad-%d8%b9%d8%a8%d8%b1-%d8%a8%d9%88%d8%a7%d8%a8%d8%a9/)** — وزارة التحول الرقمي وعصرنة الإدارة, 31 December 2026
+
+Khidmaty shows insurer, policy number and expiry from a central bank-linked national insurance platform.
+
+</div>
+
+</div>
 
 ### Digital Identity and CRVS
 
@@ -385,6 +403,20 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 **[Mauritania Second Reforms for Inclusive and Sustainable Growth Development Policy Financing: Program Document](https://documents.worldbank.org/curated/en/099120226162015298/pdf/BOSIB-cbbdfb50-4200-4025-abc8-240a313662f1.pdf)** — World Bank, 2 December 2026
 
 Summarised under [New investments](#new-investments).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Social Register</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مفوض حقوق الإنسان: "موريتانيا تستضيف اليوم أكثر من 300 ألف لاجئ وطالب لجوء"](https://www.meyadin.net/node/36430)** — ميادين, 7 December 2026
+
+Over 72% of adult refugees got a national ID number in 2025; 46,400 refugee households in social registry.
 
 </div>
 
@@ -503,6 +535,14 @@ Mauritania's rural development company, SONADER, signed a memorandum with the Di
 **[إطلاق بوابة الوظيفة العمومية والعمل على منصة «خدماتي» بثماني خدمات رقمية](https://mtnima.gov.mr/%d8%a5%d8%b7%d9%84%d8%a7%d9%82-%d8%a8%d9%88%d8%a7%d8%a8%d8%a9-%d8%a7%d9%84%d9%88%d8%b8%d9%8a%d9%81%d8%a9-%d8%a7%d9%84%d8%b9%d9%85%d9%88%d9%85%d9%8a%d8%a9-%d9%88%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d8%b9/)** — Ministère de la Transformation numérique et de la Modernisation de l'Administration (Mauritanie), 2 December 2026
 
 Two Mauritanian ministers launched a public service and labour portal in Nouakchott on 2 December 2026. The portal sits on the national Khidmati e-services platform. It offers eight digital services. These include career records and service certificates for civil servants, and declarations by employers.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[خدمة «تأمين المركبات» تُتاح عبر بوابة «خِدماتي»](https://mtnima.gov.mr/%d8%ae%d8%af%d9%85%d8%a9-%d8%aa%d8%a3%d9%85%d9%8a%d9%86-%d8%a7%d9%84%d9%85%d8%b1%d9%83%d8%a8%d8%a7%d8%aa-%d8%aa%d9%8f%d8%aa%d8%a7%d8%ad-%d8%b9%d8%a8%d8%b1-%d8%a8%d9%88%d8%a7%d8%a8%d8%a9/)** — وزارة التحول الرقمي وعصرنة الإدارة, 31 December 2026
+
+Summarised under [Data Exchange](#data-exchange).
 
 </div>
 
