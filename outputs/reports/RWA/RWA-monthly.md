@@ -3,9 +3,9 @@ title: Rwanda — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: RWA
-ledger_rows: 63
+ledger_rows: 77
 not_held: 7
-record: 60cf28c64457
+record: 4c6f2f8db2cd
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -35,6 +35,8 @@ record: 60cf28c64457
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
+<a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
@@ -45,6 +47,22 @@ record: 60cf28c64457
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
+
+### Strategies, plans and policies
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National artificial intelligence agency</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ikigo cya AI mu Rwanda, gahunda yo guhagarika 3G n’itegeko rigenga crypto: 2026 mu ikoranabuhanga](https://igihe.com/ikoranabuhanga/article/ikigo-cya-ai-mu-rwanda-gahunda-yo-guhagarika-3g-nitegeko-rigenga-crypto-2026-mu-ikoranabuhanga)** — IGIHE, 31 December 2026
+
+Rwanda's 2026 in technology: AI agency, 3G shutdown date, virtual-asset law, 13.7m photographed for digital ID.
+
+</div>
+
+</div>
 
 ### Legislation and regulation
 
@@ -57,6 +75,20 @@ record: 60cf28c64457
 **[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 The UN has made available member states' answers to its 2026 E-Government Survey questionnaire, including those of 24 African countries. The self-reported replies identify national portals, responsible agencies and information officer posts.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Law on virtual assets</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Ikigo cya AI mu Rwanda, gahunda yo guhagarika 3G n’itegeko rigenga crypto: 2026 mu ikoranabuhanga](https://igihe.com/ikoranabuhanga/article/ikigo-cya-ai-mu-rwanda-gahunda-yo-guhagarika-3g-nitegeko-rigenga-crypto-2026-mu-ikoranabuhanga)** — IGIHE, 31 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -262,6 +294,14 @@ Summarised under [Standards](#standards).
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[ICT Sector Statistics Report: Third Quarter of 2026](https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Sectors/ICT/Statistics/Quarterly_publication/ICT_Sector_Statistics_Reports_as_Of_the_third_2026_.pdf)** — Rwanda Utilities Regulatory Authority, 31 December 2026
+
+15.1m mobile and 11.6m internet subscriptions at September 2026; first 5G count, 149,586.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -276,6 +316,14 @@ Summarised under [Standards](#standards).
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[ICT Sector Statistics Report: Third Quarter of 2026](https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Sectors/ICT/Statistics/Quarterly_publication/ICT_Sector_Statistics_Reports_as_Of_the_third_2026_.pdf)** — Rwanda Utilities Regulatory Authority, 31 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -287,6 +335,14 @@ Summarised under [Standards](#standards).
 **[Annual Report for the Year 2025-2026](https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Annual_reports/Annual_Report_for_the_Year_2025-2026.pdf)** — Rwanda Utilities Regulatory Authority, 8 December 2026
 
 Summarised under [Standards](#standards).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[ICT Sector Statistics Report: Third Quarter of 2026](https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Sectors/ICT/Statistics/Quarterly_publication/ICT_Sector_Statistics_Reports_as_Of_the_third_2026_.pdf)** — Rwanda Utilities Regulatory Authority, 31 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
@@ -315,6 +371,70 @@ Summarised under [Standards](#standards).
 **[MoMo na Airtel Money: Ibyo wamenya kuri *186# na *189# zigiye kwiyongera kuri *182#](https://igihe.com/ikoranabuhanga/article/momo-na-airtel-money-ibyo-wamenya-kuri-186-na-189-zigiye-kwiyongera-kuri-182)** — IGIHE, 12 December 2026
 
 Rwanda will introduce new mobile money codes from 27 January 2027, when number portability opens. Users who change operator between MTN and Airtel will keep access to their existing wallet through a dedicated code.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Rwanda : changer d’opérateur sans perdre son numéro, c’est pour le 27 janvier](https://www.koaci.com/article/2026/12/31/rwanda/technologie/rwanda-changer-doperateur-sans-perdre-son-numero-cest-pour-le-27-janvier_204307.html)** — KOACI, 31 December 2026
+
+Porting is free but the customer may pay for the new SIM card; in-person requests only.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fifth-generation network</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[ICT Sector Statistics Report: Third Quarter of 2026](https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Sectors/ICT/Statistics/Quarterly_publication/ICT_Sector_Statistics_Reports_as_Of_the_third_2026_.pdf)** — Rwanda Utilities Regulatory Authority, 31 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile voice and data tariffs</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[ICT Sector Statistics Report: Third Quarter of 2026](https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Sectors/ICT/Statistics/Quarterly_publication/ICT_Sector_Statistics_Reports_as_Of_the_third_2026_.pdf)** — Rwanda Utilities Regulatory Authority, 31 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Starlink satellite service</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[ICT Sector Statistics Report: Third Quarter of 2026](https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Sectors/ICT/Statistics/Quarterly_publication/ICT_Sector_Statistics_Reports_as_Of_the_third_2026_.pdf)** — Rwanda Utilities Regulatory Authority, 31 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Voice over fourth-generation networks</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[ICT Sector Statistics Report: Third Quarter of 2026](https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Sectors/ICT/Statistics/Quarterly_publication/ICT_Sector_Statistics_Reports_as_Of_the_third_2026_.pdf)** — Rwanda Utilities Regulatory Authority, 31 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
@@ -556,6 +676,14 @@ Summarised under [Standards](#standards).
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[ICT Sector Statistics Report: Third Quarter of 2026](https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Sectors/ICT/Statistics/Quarterly_publication/ICT_Sector_Statistics_Reports_as_Of_the_third_2026_.pdf)** — Rwanda Utilities Regulatory Authority, 31 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -644,6 +772,20 @@ Safaricom now lets M-PESA users pay participating merchants in Uganda, Tanzania 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Second operator's market position</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[ICT Sector Statistics Report: Third Quarter of 2026](https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Sectors/ICT/Statistics/Quarterly_publication/ICT_Sector_Statistics_Reports_as_Of_the_third_2026_.pdf)** — Rwanda Utilities Regulatory Authority, 31 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -669,6 +811,14 @@ A KfW-financed request for expressions of interest seeks a firm to rebuild the m
 **[MPs Tasked MINICOM to Present Roadmap for Addressing Challenges in Cooperative Sector](https://www.parliament.gov.rw/news-details/mps-tasked-minicom-to-present-roadmap-for-addressing-challenges-in-cooperative-sector)** — Parliament of Rwanda, 17 December 2026
 
 Rwanda's Chamber of Deputies asked the trade ministry on 17 December 2026 for a roadmap on problems in the cooperative sector. A committee found that all 30 districts' cooperative figures differed from the Rwanda Cooperative Agency's. Seven of 11 modules in the agency's information system were working at 20 October 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nearly 3,900 of Rwanda’s 7,115 registered cooperatives are inactive but still on the register](https://www.investrwanda.com/news/rwanda-3900-inactive-cooperatives-official-register-parliament-rca)** — InvestRwanda.com, 1 January 2027
+
+About 3,215 of 7,115 registered cooperatives operating; committee wants one database.
 
 </div>
 
@@ -772,6 +922,34 @@ Summarised under [Technical Capacity](#technical-capacity).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Artificial-intelligence agricultural advisory for smallholder farmers</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Ikigo cya AI mu Rwanda, gahunda yo guhagarika 3G n’itegeko rigenga crypto: 2026 mu ikoranabuhanga](https://igihe.com/ikoranabuhanga/article/ikigo-cya-ai-mu-rwanda-gahunda-yo-guhagarika-3g-nitegeko-rigenga-crypto-2026-mu-ikoranabuhanga)** — IGIHE, 31 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">RAISE artificial intelligence in schools project</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Ikigo cya AI mu Rwanda, gahunda yo guhagarika 3G n’itegeko rigenga crypto: 2026 mu ikoranabuhanga](https://igihe.com/ikoranabuhanga/article/ikigo-cya-ai-mu-rwanda-gahunda-yo-guhagarika-3g-nitegeko-rigenga-crypto-2026-mu-ikoranabuhanga)** — IGIHE, 31 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
 ### ICT Industry
 
 <div class="monthly-story" markdown="1">
@@ -810,15 +988,55 @@ Kigali bus operator Ecofleet Solutions opened live bus tracking to all passenger
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Ikigo cya AI mu Rwanda, gahunda yo guhagarika 3G n’itegeko rigenga crypto: 2026 mu ikoranabuhanga](https://igihe.com/ikoranabuhanga/article/ikigo-cya-ai-mu-rwanda-gahunda-yo-guhagarika-3g-nitegeko-rigenga-crypto-2026-mu-ikoranabuhanga)** — IGIHE, 31 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
 </div>
 
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
+<a href="#literacy">Literacy</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#training-and-skills">Training and skills</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#research-institutions">Research institutions</a>
 </nav>
+
+### Literacy
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mandatory AI training for public servants</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Ikigo cya AI mu Rwanda, gahunda yo guhagarika 3G n’itegeko rigenga crypto: 2026 mu ikoranabuhanga](https://igihe.com/ikoranabuhanga/article/ikigo-cya-ai-mu-rwanda-gahunda-yo-guhagarika-3g-nitegeko-rigenga-crypto-2026-mu-ikoranabuhanga)** — IGIHE, 31 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">People given basic digital skills under the digital acceleration programme</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Ikigo cya AI mu Rwanda, gahunda yo guhagarika 3G n’itegeko rigenga crypto: 2026 mu ikoranabuhanga](https://igihe.com/ikoranabuhanga/article/ikigo-cya-ai-mu-rwanda-gahunda-yo-guhagarika-3g-nitegeko-rigenga-crypto-2026-mu-ikoranabuhanga)** — IGIHE, 31 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
 
 ### Training and skills
 
@@ -909,6 +1127,20 @@ Rwanda's vocational training board sought consultants on 23 December 2026 for Sk
 **[Mastercard Foundation Scholars Program Opens 2027 Masters Intake at Carnegie Mellon Africa in Rwanda, Final Deadline January 15](https://www.campusbusiness.com.ng/mastercard-foundation-scholars-program-opens-2027-masters-intake-at-carnegie-mellon-africa-in-rwanda-final-deadline-january-15/)** — Campus Business, 27 December 2026
 
 Carnegie Mellon University Africa in Kigali is taking applications for funded master's places under the Mastercard Foundation Scholars Program in 2027. The degrees cover information technology, electrical and computer engineering, and engineering AI. The final deadline is 15 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">One Million Rwandan Coders</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Ikigo cya AI mu Rwanda, gahunda yo guhagarika 3G n’itegeko rigenga crypto: 2026 mu ikoranabuhanga](https://igihe.com/ikoranabuhanga/article/ikigo-cya-ai-mu-rwanda-gahunda-yo-guhagarika-3g-nitegeko-rigenga-crypto-2026-mu-ikoranabuhanga)** — IGIHE, 31 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -1024,6 +1256,20 @@ Rwanda plans to upgrade its MBAZA digital complaints platform in 2027. The platf
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Accounts per mobile money agent</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[ICT Sector Statistics Report: Third Quarter of 2026](https://www.rura.rw/fileadmin/user_upload/RURA/Documents/Sectors/ICT/Statistics/Quarterly_publication/ICT_Sector_Statistics_Reports_as_Of_the_third_2026_.pdf)** — Rwanda Utilities Regulatory Authority, 31 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
@@ -1083,6 +1329,20 @@ The Rwanda Space Agency is developing a portal for geospatial data held by diffe
 **[Satellite data, strategic partnerships drive Rwanda’s space sector growth](https://www.newtimes.co.rw/article/41358/news/science/satellite-data-strategic-partnerships-drive-rwandas-space-sector-growth)** — The New Times, 21 December 2026
 
 Summarised under [Geospatial data](#geospatial-data).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Satellite tree-counting model for Rwanda and Tanzania</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI yahesabu miti bilioni tano Tanzania](https://www.ippmedia.co.tz/nipashe/makala/read/akili-unde-yahesabu-miti-bilioni-tano-tanzania-2026-12-30-132727)** — Nipashe, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
+
+Satellite machine learning counts about 5.25bn trees in Tanzania and Rwanda; over 51% outside forests.
 
 </div>
 
