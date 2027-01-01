@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: SSD
 ledger_rows: 26
 not_held: 9
-record: 2aa455948bbb
+record: c9f54603cb53
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -262,9 +262,25 @@ Simprints won an OpenAI Foundation grant for three years of research on offline 
 
 <div class="bulletin-item" markdown="1">
 
+**[Reinforcement of the Integrated IFMIS-RTGS System and Notice of Discontinuation of Physical Cheques (BoSS/MOFP/IFMIS-RTGS/2026/01)](https://boss.gov.ss/wp-content/uploads/2026/12/IFMIS-AND-RTGS.pdf)** — Bank of South Sudan, 3 December 2026
+
+Central bank stops accepting physical cheques for government payments from 2 January 2027; IFMIS-RTGS only.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[Central Bank governor declares digital banking mandatory](https://www.sudanspost.com/central-bank-governor-declares-digital-banking-mandatory/)** — Sudans Post, 23 December 2026
 
 Addis Ababa Othow, governor of the Bank of South Sudan, told staff on 22 December 2026 that digital banking is mandatory. He said the central bank must lead the shift away from cash.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Minister Athian raises alarm over govt cheques issued without sufficient funds](https://eyeradio.org/minister-athian-raises-alarm-over-govt-cheques-issued-without-sufficient-funds/)** — Eye Radio, 30 December 2026
+
+Finance minister says cheques were issued without funds; IFMIS-RTGS link is to check balances first.
 
 </div>
 
@@ -311,6 +327,22 @@ Summarised under [Public debate and participation in policymaking](#public-debat
 **[Finance Ministry urges public to use authorized payment channels following IFMIS integration](https://eyeradio.org/finance-ministry-urges-public-to-use-authorized-payment-channels-following-ifmis-integration/)** — Eye Radio, 2 December 2026
 
 South Sudan's finance ministry said on 1 December 2026 that its financial management system is now linked to the central bank's real-time settlement system. Government payments are to go only through authorised, monitored banking channels.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Reinforcement of the Integrated IFMIS-RTGS System and Notice of Discontinuation of Physical Cheques (BoSS/MOFP/IFMIS-RTGS/2026/01)](https://boss.gov.ss/wp-content/uploads/2026/12/IFMIS-AND-RTGS.pdf)** — Bank of South Sudan, 3 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Minister Athian raises alarm over govt cheques issued without sufficient funds](https://eyeradio.org/minister-athian-raises-alarm-over-govt-cheques-issued-without-sufficient-funds/)** — Eye Radio, 30 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
