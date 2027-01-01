@@ -1,33 +1,27 @@
 ---
-title: Zambia — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Zambia — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: ZMB
-ledger_rows: 90
+ledger_rows: 57
 not_held: 26
-record: 564c1d9ff440
+record: a949895bf2a2
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
 <nav class="article-toc monthly-toc" aria-label="Sections in this report">
 <a href="#governance">Governance</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#finance">Finance</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#digitalisation">Digitalisation</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -41,30 +35,12 @@ record: 564c1d9ff440
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#data-protection">Data protection</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#standards">Standards</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
 ### Strategies, plans and policies
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Ministerial Technology Advisory Panel</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Zambia : Mutati Reaffirms Significance Of Technology](https://www.lusakatimes.com/2026/11/11/mutati-reaffirms-significance-of-technology/)** — Lusaka Times, 11 November 2026
-
-Zambia's government has asked Hobbiton Investments Limited to form a Ministerial Technology Advisory Panel, minister Felix Mutati said (reported 11 November 2026). The panel joins public and private stakeholders. It is to speed the digitisation of public services under the Grow Zambia Agenda.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -85,14 +61,6 @@ Zambia's Technology and Science Minister, Felix Mutati, proposed on 30 November 
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Mobile money levy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[2027 Budget Address by Honourable Dr. Situmbeko Musokotwane, MP, Minister of Finance and National Planning, Delivered to the National Assembly on Friday, 6th November, 2026](https://www.parliament.gov.zm/sites/default/files/images/publication_docs/2027%20Budget%20Speech_Final.pdf)** — National Assembly of Zambia (Ministry of Finance and National Planning), 6 November 2026
-
-Zambia's 2027 budget address sets spending at K284.8bn, 28.4% of GDP. It carries lines for digital ID and government digitalisation, and says 572 services have been onboarded to date.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -122,20 +90,6 @@ Zambia's government introduced five amendment bills in Parliament on 8 December 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Dedicated artificial-intelligence legislation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mutati Hails Absa Innovation Hub for Empowering Young Entrepreneurs in Livingstone](https://efficacynews.africa/2026/11/19/mutati-hails-absa-innovation-hub-for-empowering-young-entrepreneurs-in-livingstone/)** — Efficacy News, 19 November 2026
-
-Zambia's Minister of Technology and Science, Felix Mutati, visited the Absa Innovation Hub in Livingstone, reported on 19 November 2026. He said government is developing an AI policy and law and reviewing data protection towards a Data Management Act. He also described plans with the private sector for an AI-enabled data centre.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Value Added Tax (Amendment) Bill, 2026</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -148,37 +102,7 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
-### Data protection
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Office of the Data Protection Commissioner</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Zambia 2026, Final Report, General Elections 13 August 2026](https://zambianeye.com/wp-content/uploads/2026/11/EU-Election-Observer-Mission-Report-for-Zambia-elections-2026.pdf)** — European Union Election Observation Mission, 1 November 2026
-
-The European Union observer mission reported that rights of assembly and expression were restricted in Zambia's 13 August 2026 elections. It found growing self-censorship on social media under restrictive cyber laws, including the 2025 Cyber Crimes Act.
-
-</div>
-
-</div>
-
 ### Regional collaboration
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">COMESA Regional Digital Inclusion Strategy and Action Plan</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Zambia: First Regional Validation Workshop on Digital Inclusion](https://www.africa-newsroom.com/press/zambia-first-regional-validation-workshop-on-digital-inclusion?lang=en)** — Africa Newsroom (Ministry of Technology and Science, Zambia), 4 November 2026
-
-Zambia, COMESA and the World Bank held the first regional validation workshop of the IDEA programme in Chongwe on 3-5 November 2026. Member states reviewed a draft regional digital inclusion strategy and action plan; validation is not reported. Zambia put its fibre backbone at over 42,000 km, against about 15,000 km in 2021.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -210,59 +134,7 @@ Nine southern African countries signed the Maseru Declaration on protecting chil
 
 </div>
 
-### Standards
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Pharmaceutical Authentication and Traceability System (ZNPATS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Guideline on the Zambia National Pharmaceutical Authentication and Traceability System (ZNPATS-006)](https://www.zamra.co.zm/wp-content/uploads/2026/11/Guideline-ZNPATS-006_25-Nov-2026_Final.pdf)** — Zambia Medicines Regulatory Authority (ZAMRA), 25 November 2026
-
-ZAMRA's guideline sets up a pharmaceutical authentication and traceability system. Products carry serialised security labels, applied through an online portal. Local products must comply from 1 February 2027. Imports must comply from 1 May 2027. The final deadline is 1 January 2028.
-
-</div>
-
-</div>
-
 ### Public debate and participation in policymaking
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital systems in the 2026 general election</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Zambia 2026, Final Report, General Elections 13 August 2026](https://zambianeye.com/wp-content/uploads/2026/11/EU-Election-Observer-Mission-Report-for-Zambia-elections-2026.pdf)** — European Union Election Observation Mission, 1 November 2026
-
-Summarised under [Data protection](#data-protection).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Prosecution of online speech under the cyber crimes laws</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Police charge Kasonso for alleged breach of Cyber Crimes law, seditious practices](https://www.zambiamonitor.com/police-charge-kasonso-for-alleged-breach-of-cyber-crimes-law-seditious-practices/)** — Zambia Monitor, 5 November 2026
-
-The Zambia Police Service charged Newton Kasonso, 49, with three offences. They are use of a computer system for an offence, use of insulting language and seditious practices. The charges cite section 20 of the Cyber Crimes Act No. 4 of 2025 and the Penal Code, and relate to a social media post of 18 August 2026. Police said he was detained on 27 October 2026 on arriving in Zambia.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[I was drunk, forgive me daddy HH, TikToker pleads as court jails him](https://diggers.news/courts/2026/11/26/i-was-drunk-forgive-me-daddy-hh-tiktoker-pleads-as-court-jails-him/)** — News Diggers, 26 November 2026
-
-A Zambian court sentenced TikToker Kennedy Mwansa, 39, to two months and two weeks in prison. Chief Resident Magistrate Nthandose Chabala passed the sentence. Mwansa pleaded guilty to using a computer system for an offence under the Cyber Crimes Act. The charge concerned remarks insulting President Hakainde Hichilema in a TikTok live broadcast between 1 and 8 September 2026. Only an excerpt of the report was captured.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -295,36 +167,6 @@ Zambia's Human Rights Commission called on 15 December 2026 for a review of the 
 **[Govt will review cyber laws if people demand – Nkandu](https://diggers.news/local/2026/12/17/govt-will-review-cyber-laws-if-people-demand-nkandu/)** — News Diggers, 17 December 2026
 
 Zambia's Chief Government Spokesperson, Elvis Nkandu, said on 16 December 2026 that government would review its cyber laws if citizens demanded it. This followed the Human Rights Commission's call a day earlier. Only the free opening of the article was available.
-
-</div>
-
-</div>
-
-## Finance
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
-<a href="#domestic-budget-appropriations-and-expenditure">Domestic budget appropriations and expenditure</a>
-</nav>
-
-### Domestic budget appropriations and expenditure
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Proposed 2027 allocation for digitalising government services</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[2027 Budget Address by Honourable Dr. Situmbeko Musokotwane, MP, Minister of Finance and National Planning, Delivered to the National Assembly on Friday, 6th November, 2026](https://www.parliament.gov.zm/sites/default/files/images/publication_docs/2027%20Budget%20Speech_Final.pdf)** — National Assembly of Zambia (Ministry of Finance and National Planning), 6 November 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Zambia accelerates national digital ID plans](https://africabriefing.com/zambia-accelerates-national-digital-id-plans/)** — Africa Briefing, 25 November 2026
-
-Zambia's 2027 budget proposal earmarks ZK367.8 million ($17.8 million) for digital ID. Africa Briefing reports 572 of 1,578 government services integrated, a UNDP memorandum of understanding without new funding, and continuing gaps in registration and data protection.
 
 </div>
 
@@ -436,42 +278,6 @@ Summarised under [Connectivity](#connectivity).
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Law Association challenge to the 2025 cyber Acts</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Zambia 2026, Final Report, General Elections 13 August 2026](https://zambianeye.com/wp-content/uploads/2026/11/EU-Election-Observer-Mission-Report-for-Zambia-elections-2026.pdf)** — European Union Election Observation Mission, 1 November 2026
-
-Summarised under [Data protection](#data-protection).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Zambia Cyber Security Agency</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Zambia 2026, Final Report, General Elections 13 August 2026](https://zambianeye.com/wp-content/uploads/2026/11/EU-Election-Observer-Mission-Report-for-Zambia-elections-2026.pdf)** — European Union Election Observation Mission, 1 November 2026
-
-Summarised under [Data protection](#data-protection).
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[ZCSA restores 10 government websites](https://www.lusakatimes.com/2026/12/28/zcsa-restores-10-government-websites/)** — Lusaka Times, 28 December 2026
-
-Zambia's Cyber Security Agency says it has restored 10 government websites after more than 20 were defaced. It plans to put its regulatory framework into operation in 2027.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Security flaws in the immigration platform</p>
 
 <div class="bulletin-item" markdown="1">
@@ -574,11 +380,11 @@ Zambia's cyber security agency said on 28 December 2026 that it is tracing the I
 
 </div>
 
-<div class="bulletin-item bulletin-item--xref" markdown="1">
+<div class="bulletin-item" markdown="1">
 
 **[ZCSA restores 10 government websites](https://www.lusakatimes.com/2026/12/28/zcsa-restores-10-government-websites/)** — Lusaka Times, 28 December 2026
 
-Summarised under [Cybersecurity](#cybersecurity).
+Zambia's Cyber Security Agency says it has restored 10 government websites after more than 20 were defaced. It plans to put its regulatory framework into operation in 2027.
 
 </div>
 
@@ -595,6 +401,20 @@ Zambia's cyber security agency says it has identified IP addresses used in attac
 **[ZAMPORTAL was not compromised in recent cyberattacks – ZCSA](https://diggers.news/local/2026/12/30/zamportal-was-not-compromised-in-recent-cyberattacks-zcsa/)** — News Diggers!, 30 December 2026
 
 Zambia's cyber security agency says recent attacks on some government websites did not compromise ZAMPORTAL, the government service bus. The hackers were protesting against proposals to remove presidential term limits and lengthen MPs' terms.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Zambia Cyber Security Agency</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[ZCSA restores 10 government websites](https://www.lusakatimes.com/2026/12/28/zcsa-restores-10-government-websites/)** — Lusaka Times, 28 December 2026
+
+Summarised under [Cybersecurity](#cybersecurity).
 
 </div>
 
@@ -629,70 +449,6 @@ A Lusaka woman has appeared in the Magistrates' Court on two counts of recording
 </nav>
 
 ### Data Exchange
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Zambia Electronic Single Window</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Revenue authority prioritises tech, smart borders to improve trade efficiency](https://www.zambiamonitor.com/revenue-authority-prioritises-tech-smart-borders-to-improve-trade-efficiency/)** — Zambia Monitor, 5 November 2026
-
-The Zambia Revenue Authority said in November 2026 that it will use technology and integrated data to speed up customs clearance. Its priorities for 2027 to 2031 include Smart Borders, an advanced Electronic Single Window and paperless customs. Customs declarations rose from 885,172 in 2021 to 1,346,946 in 2025.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Africa Accelerator for Digital Public Infrastructure (AA4DPI)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Technology to boost Grow Zambia Agenda](https://www.lusakatimes.com/2026/11/20/technology-to-boost-grow-zambia-agenda/)** — Lusaka Times, 20 November 2026
-
-SMART Zambia Institute and the UNDP signed a memorandum of understanding on digital public infrastructure in Lusaka on 20 November 2026. It sits under the Africa Accelerator for DPI. It covers digital identity, payments, data exchange and shared platforms. The UNDP cited digitised timber traceability and Ministry of Agriculture interoperability as work already supported.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[UNDP and SMART Zambia Institute Sign Strategic Partnership to Accelerate Zambia's Digital Transformation](https://www.undp.org/zambia/press-releases/undp-and-smart-zambia-institute-sign-strategic-partnership-accelerate-zambias-digital-transformation)** — United Nations Development Programme, 20 November 2026
-
-UNDP and the SMART Zambia Institute signed a memorandum of understanding on digital public infrastructure in Lusaka on 20 November 2026. It sits under UNDP's Africa Accelerator for DPI. The release lists Ethiopia, Rwanda, Malawi and Sierra Leone as other participants.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ATAF African-built automatic exchange of tax information platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ATAF and Zambia partner on tax technology](https://theafricandaily.com/321415/business/tax/ataf-and-zambia-partner-on-tax-technology/)** — The African Daily, 21 November 2026
-
-The African Tax Administration Forum and the Zambia Revenue Authority signed a Memorandum of Agreement in Lusaka on 20 November 2026. It covers an African-built IT platform for the automatic exchange of tax information among African tax administrations. The World Bank Group is providing technical support.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">South Africa-Zambia customs interconnectivity agreement</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[SARS advances connected customs corridor to accelerate trade across Southern Africa | South African Revenue Service](https://www.sars.gov.za/media-release/sars-advances-connected-customs-corridor-to-accelerate-trade-across-southern-africa/)** — South African Revenue Service, 23 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
-
-The South African Revenue Service said it signed an agreement with the Zambia Revenue Authority on the Friday before 23 November 2026. The agreement is to exchange customs consignment data before goods reach the border. A similar arrangement with Malawi was signed on 30 July 2026.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -739,104 +495,6 @@ Zambia's Cabinet met on 21 December 2026 and approved a digitalisation programme
 </div>
 
 ### Digital Payments and Fintech
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic Farmer Input Support Programme (e-FISP)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digital Tools Transform Zambia’s Farm Inputs, But Gaps Remain](https://agritechinsights.com/index.php/2026/11/08/digital-tools-transform-zambias-farm-inputs-but-gaps-remain/)** — AgriTech Insights, 8 November 2026
-
-A University of Zambia study, reported on 8 November 2026, examined the electronic Farmer Input Support Programme in Chongwe District. In the study, 81% of farmers reported timely fertiliser access and 78% saw more transparent allocation. It also found late activation, identity mismatches and slow payments to agro-dealers.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic share of tax payments</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Taxpayer touchpoints: Digitalisation and Digital Transformation in Tax Administrations](https://www.oecd.org/en/publications/digitalisation-and-digital-transformation-in-tax-administrations_5976063c-en/full-report/taxpayer-touchpoints_07505960.html)** — OECD, 12 November 2026
-
-The OECD published a chapter on taxpayer touchpoints in tax administrations on 12 November 2026. It covers the availability of online services and digital channels. It also covers the use of artificial intelligence in taxpayer interactions. A third topic is the embedding of touchpoints in taxpayers' own systems through application programming interfaces.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Regional digital retail payments platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Central Bank Governors’ Bureau Strengthen Regional Monetary and Payments Institutions](https://www.comesa.int/central-bank-governors-bureau-strengthen-regional-monetary-and-payments-institutions/)** — Common Market for Eastern and Southern Africa (COMESA), 12 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-The bureau of COMESA's central bank governors met in Lilongwe on 11 November 2026 to review revised charters for the COMESA Clearing House and the COMESA Monetary Institute. COMESA said its Digital Retail Payment Platform, a cross-border retail system in local currencies, was nearing user trials. Live transactions are to be piloted between Malawi and Zambia.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Revenue authority Integrated Payment System</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Taxpayer touchpoints: Digitalisation and Digital Transformation in Tax Administrations](https://www.oecd.org/en/publications/digitalisation-and-digital-transformation-in-tax-administrations_5976063c-en/full-report/taxpayer-touchpoints_07505960.html)** — OECD, 12 November 2026
-
-Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Mobile money in government digital services (MTN MoMo talks)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Zambia Explores MTN MoMo Partnership to Simplify Government Payments](https://www.ecofinagency.com/news-digital/1611-60845-zambia-explores-mtn-momo-partnership-to-simplify-government-payments)** — Ecofin Agency, 16 November 2026
-
-The Smart Zambia Institute opened talks with MTN MoMo on adding mobile money to government digital services for public payments. The talks were announced on 13 November 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Airtel Money Buy Shares</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Airtel Zambia Launches Mobile Service for Buying Lusaka Securities Exchange Shares](https://techafricanews.com/2026/11/18/airtel-zambia-launches-mobile-service-for-buying-lusaka-securities-exchange-shares/)** — Tech Africa News, 18 November 2026
-
-Airtel Zambia launched Airtel Money Buy Shares, letting customers buy Lusaka Securities Exchange shares with Airtel Money on the MyAirtel App. The heads of the Securities and Exchange Commission and LuSE attended the launch.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital lending for farm inputs under FISP</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Govt explores use of digital lending platforms to finance agricultural inputs](https://diggers.news/business/2026/11/21/govt-explores-use-of-digital-lending-platforms-to-finance-agricultural-inputs/)** — News Diggers, 21 November 2026
-
-Zambia's Ministry of Finance and National Planning said it is exploring digital lending platforms to finance inputs for smallholder farmers. The finance, agriculture and technology ministers met mobile money operators on 20 November 2026. The talks are part of a proposal to move the Farmer Input Support Programme from grants to loans.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -982,51 +640,33 @@ Payments company pawaPay reported instability in MTN Zambia services on 26 Decem
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Zambia NFS services](https://status.pawapay.io/incidents/30zsn9x6q6w5)** — pawaPay (status page), 29 December 2026
+
+Zambia NFS outage from 22:18 UTC on 29 December, resolved 05:32 on 30 December 2026; no cause given.
+
 </div>
-
-### Sectoral management information systems
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Judiciary electronic case management system</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[CHIEF JUSTICE OPENS TRAINING AHEAD OF DIGITAL COURT SYSTEM ROLLOUT](https://diamondtvzambia.com/chief-justice-opens-training-ahead-of-digital-court-system-rollout/)** — Diamond Media, 2 November 2026
+**[Performance degradation affecting Zambia Airtel services](https://status.pawapay.io/incidents/pm52m9rjkd4c)** — pawaPay (status page), 30 December 2026
 
-Chief Justice Mumba Malila opened a training-of-trainers workshop for Zambia's Electronic Case Management System, Diamond Media reported on 2 November 2026. Malila said the system should allow electronic filing, real-time case tracking and remote access for lawyers. Malila added that some litigants had travelled long distances only to learn their files could not be found.
+pawaPay reported degraded Zambia Airtel performance on the afternoon of 30 December 2026, later resolved.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Performance degradation affecting Zambia Airtel services](https://status.pawapay.io/incidents/g61x0w37612s)** — pawaPay (status page), 30 December 2026
+
+pawaPay reported brief instability on Zambia Airtel services on the morning of 30 December 2026.
 
 </div>
 
 </div>
 
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Customs declarations processed</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Revenue authority prioritises tech, smart borders to improve trade efficiency](https://www.zambiamonitor.com/revenue-authority-prioritises-tech-smart-borders-to-improve-trade-efficiency/)** — Zambia Monitor, 5 November 2026
-
-Summarised under [Data Exchange](#data-exchange).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic Cargo Tracking System</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Revenue authority prioritises tech, smart borders to improve trade efficiency](https://www.zambiamonitor.com/revenue-authority-prioritises-tech-smart-borders-to-improve-trade-efficiency/)** — Zambia Monitor, 5 November 2026
-
-Summarised under [Data Exchange](#data-exchange).
-
-</div>
-
-</div>
+### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
 
@@ -1132,70 +772,6 @@ S4D Consulting is hiring an engineer in Lusaka to design Zambia's National Healt
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">ZamPortal</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[2027 Budget Address by Honourable Dr. Situmbeko Musokotwane, MP, Minister of Finance and National Planning, Delivered to the National Assembly on Friday, 6th November, 2026](https://www.parliament.gov.zm/sites/default/files/images/publication_docs/2027%20Budget%20Speech_Final.pdf)** — National Assembly of Zambia (Ministry of Finance and National Planning), 6 November 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Zambia accelerates national digital ID plans](https://africabriefing.com/zambia-accelerates-national-digital-id-plans/)** — Africa Briefing, 25 November 2026
-
-Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Awareness of the national e-services portal (ZamPortal)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ZAMBIA STRIVES TO BRIDGE DIGITAL GAP - Zambia 24](https://zambia24.com/2026/11/09/zambia-strives-to-bridge-digital-gap/)** — Zambia 24, 9 November 2026
-
-Zambia released its 2025 national survey on access and use of ICTs on 9 November 2026. Individual internet access was 29.7% in 2025, up from 25.2% in 2022. Only 7.7% of respondents knew of ZamPortal.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Public Service Pensions Fund biometric life verification system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PSPF innovation impresses ICTAZ CEO at inaugural Tech Fair](https://www.pspf.org.zm/news/pspf-innovation-impresses-ictaz-ceo-at-inaugural-tech-fair/)** — Public Service Pensions Fund, 17 November 2026
-
-The Public Service Pensions Fund showed its Biometric Life Verification System at the ICTAZ Tech Fair in Lusaka on 13 November 2026. Pensioners can confirm they are alive remotely, without visiting an office. The ICTAZ chief executive praised the system. The source gives no launch date.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Online Passport Application and Payment System</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Zambia discontinues manual passport applications, moves fully online — Mwebantu](https://www.mwebantu.com/zambia-discontinues-manual-passport-applications-moves-fully-online/)** — Mwebantu, 18 November 2026
-
-Zambia's Ministry of Home Affairs and Internal Security ended manual passport application forms with immediate effect, Mwebantu reported on 18 November 2026. New applications, renewals and related services now go through the Online Passport Application System. It has run alongside the manual process since December 2025.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Government Enterprise Resource Planning (ERP) system</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1286,48 +862,10 @@ The Zambia Medicines Regulatory Authority said a power outage disrupted its onli
 
 </div>
 
-## Digitalisation
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
-<a href="#rural-digital-data-capture">Rural digital data capture</a>
-</nav>
-
-### Rural digital data capture
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Satellite terminals in rural public facilities</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Zambia Deploys 751 Starlink Kits to Health Facilities with UNDP Support](https://techafricanews.com/2026/11/12/zambia-deploys-751-starlink-kits-to-health-facilities-with-undp-support/)** — Tech Africa News, 12 November 2026
-
-Smart Zambia Institute has begun deploying 751 Starlink kits to health facilities in all 10 provinces, Tech Africa News reported on 12 November 2026. The Global Fund pays for the kits through the Ministry of Health, and UNDP supports the rollout. The first 90 kits went to the Western Province health office.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SES and ITU Partner2Connect satellite school connectivity</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[SES expands rural school connectivity](https://itweb.africa/article/ses-expands-rural-school-connectivity/WnpNgq21E5EMVrGd)** — ITWeb Africa, 17 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MWI/MWI-monthly.html" title="MWI">Malawi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a>
-
-SES and the ITU's Partner2Connect coalition plan to connect 30 rural schools in Malawi, Burundi, Zambia and Zimbabwe by satellite by the end of 2026. The schools have an estimated 20,000 to 30,000 students and teachers. The schools form part of SES's pledge to connect 100 schools worldwide.
-
-</div>
-
-</div>
-
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
 <a href="#ai">AI</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#ict-industry">ICT Industry</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
@@ -1385,22 +923,6 @@ Khanyisile Magagula, research director at AI Eswatini, argued in a December 2026
 **[Public workers advised on AI use](https://www.lusakatimes.com/2026/12/29/public-workers-advised-on-ai-use/)** — Lusaka Times, 29 December 2026
 
 The top official of Zambia's Central Province told department heads to pilot AI on at least one low-risk task within 90 days. He cautioned against putting confidential government data into public AI tools without authorisation.
-
-</div>
-
-</div>
-
-### ICT Industry
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Startup ERP platform for small businesses (Infratel and Probase)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Government Backs MSME Digitalisation Drive](https://www.lusakatimes.com/2026/11/25/government-backs-msme-digitalisation-drive/)** — Lusaka Times, 25 November 2026
-
-Zambia's Minister of Small and Medium Enterprise Development, Lackson Sichone, spoke at the 2026 Infratel MSME Digital Open Day, reported on 25 November 2026. Infratel and the fintech Probase presented Startup ERP, a tiered business system. Its invoicing meets Zambia Revenue Authority requirements, with a one-month trial. The minister urged lenders to design finance for digitally run small firms.
 
 </div>
 
@@ -1522,20 +1044,6 @@ Zambia's Vice President Mutale-Nalumango launched the Smart Africa Markets for A
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">University facilities and qualification recognition</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[The AI Confucius Institute: A New Chapter in Chinese Language and Digital-Intelligence Education in Zambia](https://zm.china-embassy.gov.cn/eng/dshdyjh/202611/t20261116_12060498.htm)** — Embassy of the People’s Republic of China in Zambia, 16 November 2026
-
-Mulungushi University and Communication University of Zhejiang launched an AI Confucius Institute, which China's ambassador described as the first in Africa focused on AI. He said it would extend from Chinese teaching into digital education, media and AI applications linked to the TAZARA corridor. The article, dated 16 November 2026, does not give the launch date.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Digital Futures programme for young people with disabilities</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1557,28 +1065,6 @@ Sightsavers opened applications on 2 December 2026 for Digital Futures, a progra
 **[VEEP launches Smart-Market programme](https://www.lusakatimes.com/2026/12/10/veep-launches-smart-market-programme/)** — Lusaka Times, 10 December 2026
 
 Zambia's Vice-President launched a five-year programme to train 100,000 informal traders in digital payments, record-keeping and e-government services. Smart Zambia Institute runs it with NetOne Foundation.
-
-</div>
-
-</div>
-
-## Inclusion
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
-<a href="#access-to-services">Access to services</a>
-</nav>
-
-### Access to services
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Target of 10 million additional smartphones</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Zambia Plans 10 Million More Smartphones in Five-Year Digital Push](https://www.ecofinagency.com/news-digital/0611-60555-zambia-plans-10-million-more-smartphones-in-five-year-digital-push)** — Ecofin Agency, 6 November 2026
-
-Zambia's Technology and Science Minister Felix Mutati set a target of 10 million additional smartphones over five years, towards broadband access for 80% of the population. He spoke at a meeting with Airtel Zambia on 5 November 2026. Airtel cited ZICTA figures of 12.4 million smartphone connections out of about 27 million (reported 6 November 2026).
 
 </div>
 
@@ -1684,29 +1170,7 @@ USNN World News analysed released USAID correspondence on funding sought for inf
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Zambia-China digital cooperation talks</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ZAMBIA AND CHINA DEEPEN COOPERATION IN ARTIFICIAL INTELLIGENCE AND DIGITAL TECHNOLOGY](https://www.mots.gov.zm/?p=8085)** — Zambia Ministry of Technology and Science, 9 November 2026
-
-Zambia's Ministry of Technology and Science asked China, including Huawei, to help build an AI-enabled data centre on 9 November 2026. It said existing Chinese-built data centres were designed for storage. The two sides agreed to meet again within weeks on a roadmap.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">World Artificial Intelligence Cooperation Organization (founding membership)</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[The AI Confucius Institute: A New Chapter in Chinese Language and Digital-Intelligence Education in Zambia](https://zm.china-embassy.gov.cn/eng/dshdyjh/202611/t20261116_12060498.htm)** — Embassy of the People’s Republic of China in Zambia, 16 November 2026
-
-Summarised under [Training and skills](#training-and-skills).
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
