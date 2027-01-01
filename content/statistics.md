@@ -34,12 +34,6 @@ The language of the text held.
 
 <!-- stat: coverage-languages -->
 
-## What is missing
-
-Ten independent reports on Africa's digital transformation, published in 2025 and 2026, cite 630 African sources between them. This is how many of those the catalogue holds, tested on 31 December 2026.
-
-<!-- stat: recall -->
-
 ## Country acquisitions
 
 Top 15 countries by documents published over six months. A document about several countries counts under each. Documents dated only to a year are left out.
