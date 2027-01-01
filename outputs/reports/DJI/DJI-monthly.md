@@ -3,9 +3,9 @@ title: Djibouti — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: DJI
-ledger_rows: 51
+ledger_rows: 55
 not_held: 9
-record: bd74272b87b1
+record: d41ea331b1bd
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -53,6 +53,20 @@ record: bd74272b87b1
 **[1xBit : la spirale des paris qui engloutit des foyer à Djibouti](https://www.adi.dj/public/article/139195)** — Agence Djiboutienne d'Information (ADI), 13 December 2026
 
 Djibouti's state news agency reported that betting on 1xBit persists despite the July 2025 Digital Code's ban on unauthorised online gambling. It described household debt and theft linked to the betting.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Business tax (patente) on activities carried on electronically</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Loi de Finances n°267/AN/26/9ème L portant budget initial de l'État pour l'exercice 2027](https://www.journalofficiel.dj/textes/loi-de-finances-n-267an269eme-2026)** — Journal officiel de la République de Djibouti, 31 December 2026
+
+E-Notaire platform mandatory from 1 April 2027; online activity brought under the patente business tax.
 
 </div>
 
@@ -494,6 +508,20 @@ Djibouti's MERAS and Ethiopia's SantimPay opened an assembly line for payment te
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital payment of civil-service salaries</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Loi de Finances n°267/AN/26/9ème L portant budget initial de l'État pour l'exercice 2027](https://www.journalofficiel.dj/textes/loi-de-finances-n-267an269eme-2026)** — Journal officiel de la République de Djibouti, 31 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -547,6 +575,20 @@ Summarised under [Regional collaboration](#regional-collaboration).
 **[Le chef de l’Etat préside la 18ème séance du Conseil des ministres | LA NATION](https://www.lanation.dj/le-chef-de-letat-preside-la-18eme-seance-du-conseil-des-ministres-4/)** — La Nation, 23 December 2026
 
 Summarised under [Regional collaboration](#regional-collaboration).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fichier Unique of state personnel</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Loi de Finances n°267/AN/26/9ème L portant budget initial de l'État pour l'exercice 2027](https://www.journalofficiel.dj/textes/loi-de-finances-n-267an269eme-2026)** — Journal officiel de la République de Djibouti, 31 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -645,6 +687,20 @@ Djibouti says the public will be able to search more than 98,000 Official Gazett
 **[Le quotidien La Nation prépare sa mue numérique et exhume ses archives](https://www.adi.dj/article/139190)** — Agence Djiboutienne d'Information (ADI), 10 December 2026
 
 Djibouti's state daily La Nation is testing eNation, a digital platform for the paper and its archives. Eight years of issues between 1954 and 1968 have been digitised, and the test version still awaits approval.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-Notaire platform for notarial deeds</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Loi de Finances n°267/AN/26/9ème L portant budget initial de l'État pour l'exercice 2027](https://www.journalofficiel.dj/textes/loi-de-finances-n-267an269eme-2026)** — Journal officiel de la République de Djibouti, 31 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
