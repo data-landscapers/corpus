@@ -156,6 +156,8 @@
       <nav class="article-toc" aria-label="Sections of this page">
       <a href="#rules-for-every-sector">Rules for every sector</a>
       <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="#health">Health</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
       <a href="#education">Education</a>
       <span class="article-toc__sep" aria-hidden="true">&middot;</span>
       <a href="#identity-and-civil-registration">Identity and civil registration</a>
@@ -165,28 +167,26 @@
     </div>
 
     <article class="article-body">
-      <p>This page gives the rules behind the <a href="../../datasets/sector-systems/">Sector systems</a> dataset: what counts as a system, how each is classified, how its status is decided and how a country is collected. The first section applies to every sector; the others add each sector's system types and tests. They are our working notes, reproduced in full.</p>
+      <p>This page gives the rules behind the <a href="../../datasets/sector-systems/">Sector systems</a> dataset: what counts as a system, how each is classified, how its status is decided and how a country is collected. The first section applies to every sector; the others add each sector's system types and tests. They are our own working notes, without the detail of how the work is run.</p>
       <h2 id="rules-for-every-sector">Rules for every sector</h2>
       <p><em>Status: health, education and identity published in one table since 1 January 2027, at /datasets/sector-systems/.</em></p>
       <p><strong>Question it answers:</strong> which management information systems run public sectors in Africa, where is each in use, and who owns, supplies, runs and pays for them? Health, education and identity; other sectors follow in the same structure.</p>
-      <p><strong>One sector at a time, published only when all 54 countries are collected</strong>. The next sector is built in <code>outputs/<wbr>datasets/<wbr>sector-<wbr>systems-<wbr>{sector}/</code>, with a copy of the metadata, and joins when its 54 are complete (<em>One table</em>, below).</p>
-      <p>Fields: <code>outputs/<wbr>datasets/<wbr>sector-<wbr>systems/<wbr>metadata.csv</code>. Types: <code>lookups/<wbr>system-<wbr>types.csv</code>. Education's types and EMIS test: <a href="#education">Education</a>. Identity's: <a href="#identity-and-civil-registration">Identity and civil registration</a>. Products: <code>lookups/<wbr>system-<wbr>products.csv</code>. Rows are checked and applied by <code>scripts/<wbr>dataset-<wbr>systems.py</code>. The preparatory work, and its unread first-pass country lists, are in <code>C:\Research\projects\sector-<wbr>mis</code>.</p>
+      <p><strong>One sector at a time, published only when all 54 countries are collected</strong>.</p>
       <h3 id="rules-for-every-sector-one-table">One table</h3>
       <p>One master, one page and one charts page for every published sector, with a <code>sector</code> column.</p>
       <ul>
-      <li><strong>No column belongs to one sector.</strong> Where values differ by sector (<code>service_level</code>, <code>data_held</code>), metadata lists them as <code>Health: A; B. Education: C</code>, which the scripts read. A new sector adds its values there, never a column.</li>
+      <li><strong>No column belongs to one sector.</strong> Only the values may differ by sector, as in <code>service_level</code> and <code>data_held</code>.</li>
       <li><strong>Not yet collected is not blank.</strong> A field nobody has looked for in a sector says so in its definition. Record reach is health's only.</li>
-      <li><strong><code>function</code></strong> is what a system does in terms every sector shares. It follows from <code>system_type</code> through <code>lookups/<wbr>system-<wbr>types.csv</code>; <code>--<wbr>refill</code> fills it.</li>
-      <li><strong><code>last_updated</code>, <code>update_reason</code>, <code>revision_details</code></strong> are read from the change log at publication and are not in the master.</li>
-      <li><strong>One system, one row</strong>, even where two sectors use it: it goes to the sector it serves. The check fails on a name two sectors share with a source in common.</li>
-      <li><strong>Joining a sector</strong>: append its rows; move its pieces and considered files in, named for the sector; re-key its log rows; add it to <code>PUBLISHED</code> (<code>dataset-<wbr>systems.py</code>), <code>SECTORS</code> (<code>dataset-<wbr>sector-<wbr>systems.py</code>, <code>incident-<wbr>charts-<wbr>pptx.py</code>) and the sections in <code>incident-<wbr>slides.py</code>, whose anchor must be the sector's id.</li>
+      <li><strong><code>function</code></strong> is what a system does in terms every sector shares. It follows from <code>system_type</code>.</li>
+      <li><strong><code>last_updated</code>, <code>update_reason</code>, <code>revision_details</code></strong> are read from the change log at publication.</li>
+      <li><strong>One system, one row</strong>, even where two sectors use it: it goes to the sector it serves.</li>
       </ul>
       <h3 id="rules-for-every-sector-rows">Rows</h3>
       <ul>
       <li>One row per named system in a country, classified by what it does there, not by product. DHIS2 doing routine statistics and a separately named DHIS2 surveillance system are two rows; one platform with modules is one row, unless a module has its own name and a different programme runs it.</li>
       <li>National or public-sector systems, or ones a public programme relies on across several facilities. A single private hospital's own software is out, and so is a commercial product sold to facilities one by one, unless a public body chose it for several.</li>
       <li>Blank means no source found, never "no". A missing row does not mean the country has no such system.</li>
-      <li>Out: births and deaths notification, immunisation registries, health information exchanges, blood banks, equipment maintenance, telemedicine and other tools that deliver care.</li>
+      <li>What each sector leaves out is in its own section.</li>
       </ul>
       <h3 id="rules-for-every-sector-status">Status</h3>
       <ul>
@@ -200,13 +200,6 @@
       <p><code>sites_connected</code> counts sites on the system itself, not a wider programme it belongs to.</p>
       <h3 id="rules-for-every-sector-owner">Owner</h3>
       <p>Only where a source names the owner, as a "system owner" column does. Governing, funding, using or launching a system, or a copyright line, is not owning it.</p>
-      <h3 id="rules-for-every-sector-patient-records-or-hospital-administration">Patient records or hospital administration</h3>
-      <ol>
-      <li>Clinical record is the main job: <code>Patient records</code>.</li>
-      <li>Running the hospital is the main job: <code>Hospital administration</code>.</li>
-      <li>Both, and other facilities can open the records in practice: <code>Patient records|Hospital administration</code>.</li>
-      <li>Both, but records stay inside each hospital: <code>Hospital administration</code>, and <code>description</code> says it holds patient records.</li>
-      </ol>
       <h3 id="rules-for-every-sector-products">Products</h3>
       <p>A lookup, not a dataset: a product joins it when a second country uses it, is corrected when a source contradicts it, and is not checked on a schedule. Its developer, country and licence are copied into each row by script.</p>
       <h3 id="rules-for-every-sector-collecting-a-country">Collecting a country</h3>
@@ -216,59 +209,197 @@
       <li>For each system, search again for its successor, supplier, funder and latest news.</li>
       <li>Read the record before using it, not only the matching passage. A claim goes in only if a cited source says it.</li>
       <li>Never infer the owner from the user, nor the supplier from the product's developer.</li>
-      <li>Keep <code>prep/<wbr>sector-<wbr>systems/<wbr>{ISO3}-<wbr>checklist.md</code>: each of the 12 types, what was searched, what was found or not.</li>
-      <li><code>scripts/<wbr>dataset-<wbr>systems-<wbr>quotes.py {ISO3}</code> tests every quote in the evidence file against its source. A second reader opens the pages it cannot, and settles whether the words support the claim, before <code>--<wbr>apply</code>.</li>
+      <li>Keep a checklist of every type: what was searched, what was found or not.</li>
+      <li>Every quote taken as evidence is tested against its source by a script. A second reader opens the pages the script cannot, and settles whether the words support the claim.</li>
       </ol>
       <h3 id="rules-for-every-sector-pieces">Pieces</h3>
-      <p>A <strong>piece</strong> is one system named in one held record, with whatever else that record says of it. <code>scripts/<wbr>system-<wbr>pieces.py</code> finds them, tests each quote against the record, and joins a piece to a row by country and name; <code>lookups/<wbr>system-<wbr>aliases.csv</code> adds names a row does not carry. A joined piece fills only blank cells. All pieces stay in <code>outputs/<wbr>datasets/<wbr>sector-<wbr>systems/<wbr>pieces-<wbr>{sector}.csv</code>, so each filled cell keeps its own source. The quotes stay in <code>prep/</code>, since this repository is public.</p>
-      <p><strong>Haiku reads, a session confirms.</strong> What a Haiku piece could fill waits in <code>offered</code> until a session has opened the record and set <code>reader</code> to <code>confirmed</code> or <code>refused</code>.</p>
-      <p><strong>The pilot and the backlog, 31 December 2026</strong>. The candidates are the 1,836 <code>dpi.mis</code> records whose title or summary is about health; the class holds 5,265, the rest other sectors.</p>
+      <p>A <strong>piece</strong> is one system named in one held record, with whatever else that record says of it. A model finds them, and a script tests each quote against the record. A piece joins a row by country and name, and fills only blank cells, once the record has been opened again and the piece confirmed.</p>
+      <h3 id="rules-for-every-sector-public-registers">Public registers</h3>
+      <p>We checked what public registers of systems say, by country. <strong>They add little.</strong> DHIS2's list names 47 of the 54 and OpenMRS's 35, without saying which system or sector. OpenMRS's list of version 3 sites names four national systems. DPI Map covers identity, payments and data exchange only. OpenMRS's Atlas needs a login, and WHO's Digital Health Atlas did not answer.</p>
+      <h3 id="rules-for-every-sector-a-new-row-from-pieces">A new row from pieces</h3>
+      <p>Pieces do not make a row by themselves. Whoever collects the country groups its pieces by system, reads the records, and writes the row under the rules above. <strong>A partial row is allowed</strong>: name, country, type, status and one source, the rest blank.</p>
+      <h2 id="health">Health</h2>
+      <p><em>Status: 926 rows in all 54 countries; published 31 December 2026, in the one sector systems table since 1 January 2027.</em></p>
+      <p>Extends <a href="#rules-for-every-sector">Rules for every sector</a>, whose rules on rows, status, owner, pieces and collecting stand.</p>
+      <p><strong>What belongs</strong>: a public system whose main job is to manage health services: counting what they do, keeping their records, or running their staff, supplies, laboratories, regulation and insurance.</p>
+      <h3 id="health-the-types">The types</h3>
       <table>
       <thead>
       <tr>
-      <th></th>
-      <th>Records</th>
-      <th>Pieces kept</th>
-      <th>Cost</th>
+      <th>system_type</th>
+      <th>function</th>
+      <th>Includes</th>
+      <th>Excludes</th>
       </tr>
       </thead>
       <tbody>
       <tr>
-      <td>Sonnet, a random 300</td>
-      <td>300</td>
-      <td>301</td>
-      <td>about 1M session tokens</td>
+      <td>Routine health statistics</td>
+      <td>Statistics</td>
+      <td>Totals reported by facilities and compiled nationally</td>
+      <td>Records of individual patients</td>
       </tr>
       <tr>
-      <td>Haiku, the same 300, blind</td>
-      <td>300</td>
-      <td>316</td>
-      <td>$0.11</td>
+      <td>Patient records</td>
+      <td>Individual records</td>
+      <td>The clinical record of an individual patient</td>
+      <td>Systems whose main job is running a hospital</td>
       </tr>
       <tr>
-      <td>Haiku, all the others</td>
-      <td>1,536</td>
-      <td>1,543</td>
-      <td>$0.55</td>
+      <td>Hospital administration</td>
+      <td>Administration</td>
+      <td>Admissions, beds, billing, appointments, stock inside a hospital</td>
+      <td>National supply chain</td>
+      </tr>
+      <tr>
+      <td>Community health</td>
+      <td>Service delivery</td>
+      <td>Tools used by community health workers, and the reporting from them</td>
+      <td>Facility reporting</td>
+      </tr>
+      <tr>
+      <td>Disease surveillance</td>
+      <td>Surveillance and alerts</td>
+      <td>Case and outbreak alerts and notifications</td>
+      <td>Routine monthly totals</td>
+      </tr>
+      <tr>
+      <td>Health workforce</td>
+      <td>Workforce</td>
+      <td>Registers, posting, training or payroll of health staff</td>
+      <td>General civil service payroll</td>
+      </tr>
+      <tr>
+      <td>Supply chain and logistics</td>
+      <td>Supplies</td>
+      <td>Ordering, stock and delivery of medicines between levels</td>
+      <td>Stock inside one hospital</td>
+      </tr>
+      <tr>
+      <td>Medicines regulation</td>
+      <td>Regulation and inspection</td>
+      <td>Product registration, licensing, inspection, safety reports</td>
+      <td>Supply chain</td>
+      </tr>
+      <tr>
+      <td>Laboratory</td>
+      <td>Service delivery</td>
+      <td>Samples, tests and results</td>
+      <td>Laboratories outside health</td>
+      </tr>
+      <tr>
+      <td>Facility registry</td>
+      <td>Registers</td>
+      <td>A maintained official list of facilities with unique codes</td>
+      <td>A PDF list</td>
+      </tr>
+      <tr>
+      <td>Health insurance and claims</td>
+      <td>Payments and finance</td>
+      <td>Membership, claims and payment</td>
+      <td>Billing inside one hospital</td>
+      </tr>
+      <tr>
+      <td>Disease programme case management</td>
+      <td>Individual records</td>
+      <td>Named patients followed by one programme, such as HIV or tuberculosis</td>
+      <td>Programme totals</td>
       </tr>
       </tbody>
       </table>
-      <p>Haiku found 84% of Sonnet's pieces and 71 that Sonnet had not; some of those are not health systems. That is good enough to extract, not to fill.</p>
+      <p><strong>Twelve types.</strong></p>
+      <h3 id="health-the-tests">The tests</h3>
+      <p><strong>By what it does, not by product.</strong> DHIS2 is software, not a type. It usually runs routine statistics, and the same software can run surveillance, logistics or case management. Each separately named system built on it is a row, typed by its own job.</p>
+      <p><strong>Patient records or hospital administration.</strong> Many hospital systems do both.</p>
+      <ol>
+      <li>Clinical record is the main job: <code>Patient records</code>.</li>
+      <li>Running the hospital is the main job: <code>Hospital administration</code>.</li>
+      <li>Both, and other facilities can open the records in practice: <code>Patient records|Hospital administration</code>.</li>
+      <li>Both, but records stay inside each hospital: <code>Hospital administration</code>, and <code>description</code> says it holds patient records.</li>
+      </ol>
+      <p><strong>Patient records or one programme's patients.</strong> A system that follows named patients for one disease is <code>Disease programme case management</code>, however many facilities use it.</p>
+      <p><strong>Statistics or surveillance.</strong> Totals sent in on a monthly timetable are <code>Routine health statistics</code>. Alerts and notifications of cases or outbreaks as they arise are <code>Disease surveillance</code>.</p>
+      <h3 id="health-out">Out</h3>
       <ul>
-      <li><strong>The three collected countries gained five cells</strong>: searching had already found nearly everything. Of 17 first offers, 10 were refused and 4 confirmed: a strategy's start year read as the system's, "the Agency" as a manager.</li>
-      <li>Collection starts from the pieces: read a country's pieces before searching.</li>
-      <li><strong>Join before the second read, never after.</strong> On 31 December a join run last put back five values the second reader had just removed; they were taken out by hand.</li>
-      <li>A name two rows share joins neither. A generic name, "HMIS", is left unjoined.</li>
+      <li>Births and deaths notification: in identity, under civil registration.</li>
+      <li>Immunisation registries, health information exchanges, blood banks and equipment maintenance.</li>
+      <li>Telemedicine and other tools that deliver care: they are not management systems.</li>
       </ul>
-      <h3 id="rules-for-every-sector-registers-and-cost">Registers and cost</h3>
-      <p><code>lookups/<wbr>system-<wbr>registers.csv</code> holds what the public registers say, by country. <strong>They add little.</strong> DHIS2's list names 47 of the 54 and OpenMRS's 35, without saying which system or sector. OpenMRS's list of version 3 sites names four national systems. GovTech asks for the names of finance, tax, payroll, customs and procurement systems, none in health: it is the seed for those sectors. DPI Map covers identity, payments and data exchange only. OpenMRS's Atlas needs a login, and WHO's Digital Health Atlas did not answer.</p>
-      <p><strong>Three countries cost US$9.70 at list price, US$3.20 each</strong>: about US$1.75 for the collector, US$0.60 for the second reader and the rest for the session that ran them. The other 51 followed on 31 December 2026, each with a second read.</p>
-      <h3 id="rules-for-every-sector-a-new-row-from-pieces">A new row from pieces</h3>
-      <p>Pieces do not make a row by themselves. Whoever collects the country groups its pieces by system, reads the records, and writes the row under the rules above. <strong>A partial row is allowed</strong>: name, country, type, status and one source, the rest blank.</p>
-      <p><strong>The four shared fields for health, 1 January 2027</strong>: 926 rows read from their held sources only, 729 gained at least one of service level, update frequency, data held and record level, 1,238 cells. Eight Sonnet readers, about 2.1M tokens, and one second reader who refused 20 of 1,261 quotes. Quotes are in <code>prep/<wbr>sector-<wbr>systems/<wbr>{ISO3}-<wbr>shared-<wbr>evidence.csv</code>, the brief in <code>BRIEF-<wbr>3.md</code> there.</p>
+      <h3 id="health-columns">Columns</h3>
+      <ul>
+      <li><strong><code>record_reach</code></strong>, where a patient's record can be opened, is collected for patient records only: One facility; Same network or programme; Any connected facility; Nationwide. It needs a source saying records are shared in practice; plans do not count.</li>
+      <li><strong><code>service_level</code></strong>: Community; Clinic; Hospital.</li>
+      <li><strong><code>data_held</code></strong>: Service counts; Case reports; Clinical records; Stock; Staff; Facilities; Insurance members; Payments; Licences.</li>
+      <li><strong><code>update_frequency</code></strong> and <strong><code>record_level</code></strong> are shared with the other sectors. At least one of these last four is filled for 729 of the 926 rows; a blank means the sources we hold do not say.</li>
+      </ul>
+      <h3 id="health-what-was-found">What was found</h3>
+      <p>Collected by 31 December 2026: 926 systems, 657 of them in use or rolling out.</p>
+      <table>
+      <thead>
+      <tr>
+      <th>Type</th>
+      <th>Countries with one in use or rolling out</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>Routine health statistics</td>
+      <td>52</td>
+      </tr>
+      <tr>
+      <td>Supply chain and logistics</td>
+      <td>49</td>
+      </tr>
+      <tr>
+      <td>Disease surveillance</td>
+      <td>45</td>
+      </tr>
+      <tr>
+      <td>Medicines regulation</td>
+      <td>36</td>
+      </tr>
+      <tr>
+      <td>Patient records</td>
+      <td>36</td>
+      </tr>
+      <tr>
+      <td>Disease programme case management</td>
+      <td>36</td>
+      </tr>
+      <tr>
+      <td>Laboratory</td>
+      <td>34</td>
+      </tr>
+      <tr>
+      <td>Health workforce</td>
+      <td>33</td>
+      </tr>
+      <tr>
+      <td>Health insurance and claims</td>
+      <td>32</td>
+      </tr>
+      <tr>
+      <td>Community health</td>
+      <td>26</td>
+      </tr>
+      <tr>
+      <td>Hospital administration</td>
+      <td>26</td>
+      </tr>
+      <tr>
+      <td>Facility registry</td>
+      <td>24</td>
+      </tr>
+      </tbody>
+      </table>
+      <ul>
+      <li><strong>DHIS2 is nearly everywhere</strong>: 53 of the 54 countries have at least one system in use or rolling out that is built on it.</li>
+      <li><strong>Sharing of patient records is rarely shown.</strong> Of 66 patient record systems in use or rolling out, a source says how far records can be opened for nine.</li>
+      <li><strong>Who is behind a system is often unstated.</strong> Of the 657, a source names a funder for 260, a supplier for 125 and an owner for 31.</li>
+      </ul>
       <h2 id="education">Education</h2>
       <p><em>Status: published 31 December 2026; in the one sector systems table since 1 January 2027.</em></p>
-      <p>Extends <a href="#rules-for-every-sector">Rules for every sector</a>, whose rules on rows, status, owner, pieces and collecting stand. This note settles what is different about education. Its rows sit in the one master with health's (<a href="#rules-for-every-sector">Rules for every sector</a> → <em>One table</em>).</p>
+      <p>Extends <a href="#rules-for-every-sector">Rules for every sector</a>, whose rules on rows, status, owner, pieces and collecting stand. This note settles what is different about education.</p>
       <h3 id="education-an-emis-is-not-a-census">An EMIS is not a census</h3>
       <p><strong>Many systems called an EMIS are an annual school census</strong>. The type records what a system does, never what it is called.</p>
       <p>A system is <code>Education management (EMIS)</code> only if a source shows both:</p>
@@ -360,7 +491,7 @@
       </tbody>
       </table>
       <p><strong>Eleven types, against twelve in health.</strong> Learner registers, school administration and attendance were three types in the first draft. They are regular features of an EMIS, so inside one they are recorded in <code>data_held</code> and <code>record_level</code>, not as rows or second types. The one type kept for them is for countries where such a system stands alone, as a pupil number can without any EMIS behind it. If it later grows to pass the test, its type changes to EMIS.</p>
-      <p><strong>Out</strong>: learning platforms and digital content, online teaching, library systems, research data portals, dashboards that only display another system's data, exchanges between systems (the <code>educationexchange</code> study), national ID, and paper systems.</p>
+      <p><strong>Out</strong>: learning platforms and digital content, online teaching, library systems, research data portals, dashboards that only display another system's data, exchanges between systems, national ID, and paper systems.</p>
       <p><strong>Higher and technical education are levels, not types.</strong> A higher education management system passes or fails the same test as a school one, and an annual university count is a census. <code>education_level</code> tells them apart.</p>
       <h3 id="education-four-columns-that-are-evidence-for-the-type">Four columns that are evidence for the type</h3>
       <p>Collected for education first; shared by every sector since the tables joined. Each is evidence for the type, so a reader can apply a stricter or looser test than ours.</p>
@@ -390,7 +521,7 @@
       </tr>
       </tbody>
       </table>
-      <p><code>dataset-<wbr>systems.py</code> then enforces the test: a running system typed EMIS needs <code>update_frequency</code> of Each term or quarter, or more often, and two values in <code>data_held</code>, each with a quote in the evidence file. <code>record_reach</code> stays for patient records only.</p>
+      <p>A check then enforces the test: a running system typed EMIS needs <code>update_frequency</code> of Each term or quarter, or more often, and two values in <code>data_held</code>, each with a quote in the evidence file. <code>record_reach</code> stays for patient records only.</p>
       <h3 id="education-what-was-found">What was found</h3>
       <p><strong>26 countries have an EMIS in use or rolling out; in 27 only a census was found, often one called an EMIS.</strong> Kenya has neither: it keeps a register of pupils. Of the 26, 13 cover most or all of the schools the system is meant for.</p>
       <ul>
@@ -398,13 +529,11 @@
       <li><strong>State systems</strong>: Nigeria's EMIS rows are states'; the federal system is a census.</li>
       <li><strong>StatEduc is a census product</strong>: it is in nine countries, and none of them passes on the strength of it.</li>
       </ul>
-      <h3 id="education-keeping-it-up">Keeping it up</h3>
-      <p><code>system-<wbr>pieces.py --<wbr>sector education --<wbr>nightly</code> reads new <code>dpi.mis</code> records about education, as for health (<code>DATASET-<wbr>UPDATE.md</code> → <em>Sector systems</em>). It offers pieces and fills nothing until a session confirms them. Country drafts, evidence quotes and second readers' verdicts are in <code>prep/<wbr>sector-<wbr>systems-<wbr>education/</code>, which is not in git.</p>
       <h3 id="education-what-this-leaves-alone">What this leaves alone</h3>
-      <p>The <code>educationmis</code> maturity study places a country at stage 3 when the census is run through the ministry's information system. That ladder stands: it already separates a census (3) from learner records (4). The dataset will show which stage 3 countries have only a census.</p>
+      <p>The maturity assessment's education indicator places a country at stage 3 when the census is run through the ministry's information system. That ladder stands: it already separates a census (3) from learner records (4). The dataset will show which stage 3 countries have only a census.</p>
       <h2 id="identity-and-civil-registration">Identity and civil registration</h2>
       <p><em>Status: 726 rows in all 54 countries, in the one published table since 1 January 2027.</em></p>
-      <p>Extends <a href="#rules-for-every-sector">Rules for every sector</a>, whose rules on rows, status, owner, pieces and collecting stand. Sector value: <code>identity</code>, which is no spending sector in <code>lookups/<wbr>finance-<wbr>sectors.csv</code>: these systems sit with interior, transport, telecoms and electoral bodies. The table below is in <code>lookups/<wbr>system-<wbr>types.csv</code>.</p>
+      <p>Extends <a href="#rules-for-every-sector">Rules for every sector</a>, whose rules on rows, status, owner, pieces and collecting stand. These systems sit with interior, transport, telecoms and electoral bodies.</p>
       <p><strong>What belongs</strong>: a public system whose main job is to record who a person is, prove it, or issue a document that depends on it.</p>
       <h3 id="identity-and-civil-registration-the-types">The types</h3>
       <table>
@@ -527,7 +656,7 @@
       </ul>
       <p><strong>One shared pair added: <code>people_registered</code> and <code>people_date</code>.</strong> The fact readers will want is how many people a register holds, and <code>sites_connected</code> cannot say it. It suits learner registers and health insurance too, so it belongs to no one sector.</p>
       <h3 id="identity-and-civil-registration-what-is-already-held">What is already held</h3>
-      <p>Distinct countries and names in the <code>systems.csv</code> files of 13 maturity studies, sorted by words in the name. Names repeat under different spellings and some are laws or cards, so these show where evidence is, not how many systems exist.</p>
+      <p>Distinct countries and names in 13 maturity studies, sorted by words in the name. Names repeat under different spellings and some are laws or cards, so these show where evidence is, not how many systems exist.</p>
       <table>
       <thead>
       <tr>
@@ -599,14 +728,13 @@
       </tr>
       </tbody>
       </table>
-      <p>Biometric matching is left out: nearly all the names matched were ID cards. No study has asked about the last four, so they need web searching in every country. The evidence store holds 6,587 records filed under <code>dpi.id</code>; by title or summary about 186 mention passports, 161 borders, 38 visas and permits, 38 driving licences and 62 vehicle registration.</p>
-      <p><strong>The nightly reader needs a different feed.</strong> ID records are filed under <code>dpi.id</code>, not <code>dpi.mis</code>: of 985 that mention national ID, 12 carry <code>dpi.mis</code>. <code>system-<wbr>pieces.py --<wbr>sector identity</code> takes every <code>dpi.id</code> record, and any other whose title or summary is about the sector: 8,170 on 1 January 2027, US$1.61 of Haiku.</p>
+      <p>Biometric matching is left out: nearly all the names matched were ID cards. No study has asked about the last four, so they need web searching in every country. The evidence store holds 6,587 records filed under digital identity; by title or summary about 186 mention passports, 161 borders, 38 visas and permits, 38 driving licences and 62 vehicle registration.</p>
       <h3 id="identity-and-civil-registration-what-was-found">What was found</h3>
-      <p>Collected and read a second time on 1 January 2027: 726 systems, 558 in use or rolling out. In use or rolling out: passports in all 54 countries, national ID in 52 (not Burundi or DR Congo), civil registration in 47, a service by which others can check identity in 34, a population register in 18. Biometric matching has two rows, both South African: elsewhere matching sits inside another system. Supplier is named for 210 of the 558, funder for 107. The 577 offers from held records were then each opened: 136 confirmed in full or part, 441 refused, 113 cells filled. Most refused: a start year that is a law, contract or later version; a count for one region, phase or bank channel; the supplier or manager repeated as implementer; the system’s own name as its product. Before joining, read the row’s <code>comments</code>: one offer contradicted them.</p>
-      <p>Second readers most often removed a manager or owner inferred from a launch or a law, a contract year given as a start year, and a publication date given as latest evidence. A next sector’s brief should name all three. Agents must work in their own folders: several overwrote each other’s scripts in a shared one.</p>
+      <p>Collected and read a second time on 1 January 2027: 726 systems, 558 in use or rolling out. In use or rolling out: passports in all 54 countries, national ID in 52 (not Burundi or DR Congo), civil registration in 47, a service by which others can check identity in 34, a population register in 18. Biometric matching has two rows, both South African: elsewhere matching sits inside another system. Supplier is named for 210 of the 558, funder for 107.</p>
+      <p>Second readers most often removed a manager or owner inferred from a launch or a law, a contract year given as a start year, and a publication date given as latest evidence.</p>
       <h2 id="agriculture-and-land">Agriculture and land</h2>
       <p><em>Status: design — types proposed 1 January 2027; nothing collected.</em></p>
-      <p>Extends <a href="#rules-for-every-sector">Rules for every sector</a>, whose rules on rows, status, owner, pieces and collecting stand. Sector value: <code>agriculture</code>, label "Agriculture and land". It spans two spending sectors in <code>lookups/<wbr>finance-<wbr>sectors.csv</code>: <code>agriculture</code> (04.2, which takes in fisheries and irrigation) and the lands part of <code>housing</code> (06).</p>
+      <p>Extends <a href="#rules-for-every-sector">Rules for every sector</a>, whose rules on rows, status, owner, pieces and collecting stand. It takes in fisheries and irrigation.</p>
       <p><strong>What belongs</strong>: a public system whose main job is to record land and the rights to it, or to support, count, trace or regulate farming, livestock and fishing.</p>
       <p><strong>One sector, not two.</strong> One ministry often holds both, and farmer registers increasingly carry plots. <code>system_type</code> keeps them apart, and the charts page can show the land types and the farming types as two groups.</p>
       <h3 id="agriculture-and-land-the-types">The types</h3>
@@ -736,7 +864,7 @@
       <p><strong>One product in many countries.</strong> FAO, AU-IBAR, and the plant health secretariat (IPPC) supply the same tools to many: ARIS, IDEA, the generic ePhyto system. Each national use is a row, <code>product</code> carries the tool, and being on a supplier's list shows registration, not use.</p>
       <h3 id="agriculture-and-land-out">Out</h3>
       <ul>
-      <li><strong>Forestry and timber</strong>: environment in <code>finance-<wbr>sectors.csv</code>, so a later environment sector.</li>
+      <li><strong>Forestry and timber</strong>: a later environment sector.</li>
       <li><strong>Mining cadastres</strong>: a mining sector later.</li>
       <li><strong>Building permits, property tax, addresses, water supply</strong>: housing, tax and local government later.</li>
       <li><strong>National spatial data platforms and geoportals</strong>: general infrastructure, not a sector's.</li>
@@ -749,10 +877,10 @@
       <li><strong><code>data_held</code></strong>: Land rights; Parcels; Farmers; Animals; Vessels; Crops and production; Inputs; Prices; Disease and pest reports; Certificates and licences; Payments.</li>
       <li><strong><code>record_level</code></strong> gains <code>Individual items</code>: parcels, animals, vessels. Identity's vehicle registers fit it too.</li>
       <li><strong><code>people_registered</code></strong>: farmers, for farmer registries. Never a count of parcels.</li>
-      <li><strong>One shared set added: <code>items_registered</code>, <code>items_unit</code>, <code>items_date</code>.</strong> How many titles, parcels, animals or vessels a system holds is the fact readers will want, and no present column can say it. It suits vehicles and school or clinic registers later, so it belongs to no one sector. The page shows it in the row's detail, so page weight is little affected.</li>
+      <li><strong>One shared set added: <code>items_registered</code>, <code>items_unit</code>, <code>items_date</code>.</strong> How many titles, parcels, animals or vessels a system holds is the fact readers will want, and no present column can say it. It suits vehicles and school or clinic registers later, so it belongs to no one sector.</li>
       </ul>
       <h3 id="agriculture-and-land-what-is-already-held">What is already held</h3>
-      <p>Counted on 1 January 2027 by words in the title and summary of records in <code>raw/</code>, kept only where the text also suggests a system. The word lists are rough, so these show where evidence is, not how many systems exist.</p>
+      <p>Counted on 1 January 2027 by words in the title and summary of the records we hold, kept only where the text also suggests a system. The word lists are rough, so these show where evidence is, not how many systems exist.</p>
       <table>
       <thead>
       <tr>
@@ -839,9 +967,8 @@
       </tr>
       </tbody>
       </table>
-      <p>862 records in all. <strong>Land is two thirds of it.</strong> The <code>landregister</code> and <code>landadmin</code> maturity studies also hold 335 system names across all 54 countries, with repeats, and some are mining or permit systems. <code>agrisatellite</code> holds 362 names, mostly satellites and research products that fail the test above.</p>
+      <p>862 records in all. <strong>Land is two thirds of it.</strong> Two maturity studies on land also hold 335 system names across all 54 countries, with repeats, and some are mining or permit systems. The study of satellite data in farming holds 362 names, mostly satellites and research products that fail the test above.</p>
       <p><strong>No study has asked about farmers, subsidies, livestock, fisheries or plant health</strong>, so every country needs web searching for each.</p>
-      <p><strong>The nightly reader needs its own feed.</strong> Only 142 of the 862 carry <code>dpi.mis</code>; land is filed under <code>dpi.registry</code>. <code>system-<wbr>pieces.py --<wbr>sector agriculture</code> should take any record whose title or summary is about the sector, whatever its class, with a word list stricter than identity's on "land" and "food".</p>
       <h3 id="agriculture-and-land-outside-lists-to-start-from">Outside lists to start from</h3>
       <p>Found by search on 1 January 2027; none yet read in full.</p>
       <ul>
@@ -849,15 +976,6 @@
       <li><strong>Land</strong>: World Bank working paper 11100 (April 2025), a survey of registries with 25 African answers. It finds five African countries with a digital registry of national scope.</li>
       <li><strong>Farming</strong>: FAO and ITU, <em>Status of digital agriculture in 47 sub-Saharan African countries</em> (2022); FAO on farmer registries in North Africa (2025).</li>
       </ul>
-      <h3 id="agriculture-and-land-order-of-work">Order of work</h3>
-      <ol>
-      <li>Add the types to <code>lookups/<wbr>system-<wbr>types.csv</code>, and a copy of the metadata with the new values to <code>outputs/<wbr>datasets/<wbr>sector-<wbr>systems-<wbr>agriculture/</code>.</li>
-      <li>Add the sector to <code>system-<wbr>pieces.py</code> with its brief; read the held records with Haiku.</li>
-      <li>Write the collector's brief from identity's, naming the errors its second readers found most: an owner or manager inferred from a launch or law, a contract year given as a start year, a publication date given as latest evidence.</li>
-      <li><strong>Collect four countries first</strong>: Kenya, Nigeria, Senegal and Lesotho. They test a full set, state systems, a French civil law land register and a small country. Settle the types on what they show.</li>
-      <li>Collect the other 50, each with a second read, every agent in its own folder.</li>
-      <li>Join, by <a href="#rules-for-every-sector">Rules for every sector</a> → <em>One table</em>. Then open the offers.</li>
-      </ol>
     </article>
 
     <div class="colophon">

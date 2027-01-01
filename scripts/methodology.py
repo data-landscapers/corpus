@@ -311,6 +311,8 @@ NOTE_HEADS = {"sector-systems": "Rules for every sector", "sector-systems-health
               "sector-systems-identity": "Identity and civil registration",
               "sector-systems-agriculture": "Agriculture and land"}
 # "*(Bill, 2026-12-31)*", "*(R236)*": who ruled and under which register line, which no reader can follow up
+# Working detail a note keeps and the page does not: paths, scripts, models, costs (Bill, 2027-01-01)
+INTERNAL = re.compile(r"<!-- internal -->.*?<!-- /internal -->", re.S)
 RULING = re.compile(r"[ \t]*\*\((?:Bill|R\d+)\b[^)]*\)\*[ \t]*")
 
 
@@ -327,6 +329,10 @@ def note_sections(text: str) -> str:
             _, front, body = found[stem].read_text(encoding="utf-8").split("---\n", 2)
             status = re.search(r"^status:\s*(.+)$", front, re.M)
             body = re.sub(r"\A\s*# .*\n", "", body)
+            body = INTERNAL.sub("", body)
+            if "internal -->" in body:      # an unmatched marker would publish what it was meant to hide
+                raise SystemExit(f"methodology.py: {stem}.md has an internal marker without its pair")
+            body = re.sub(r"\n{3,}", "\n\n", body)
             body = RULING.sub(" ", body)
             body = re.sub(r" +([.,;:])", r"\1", re.sub(r"(?<=\S) +$", "", body, flags=re.M))
             body = re.sub(r"^ +(?=[A-Z*`])", "", body, flags=re.M)

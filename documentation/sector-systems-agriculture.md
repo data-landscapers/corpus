@@ -8,7 +8,7 @@ status: design — types proposed 1 January 2027; nothing collected
 
 # Sector systems: agriculture and land types
 
-Extends `sector-systems.md`, whose rules on rows, status, owner, pieces and collecting stand. Sector value: `agriculture`, label "Agriculture and land". It spans two spending sectors in `lookups/finance-sectors.csv`: `agriculture` (04.2, which takes in fisheries and irrigation) and the lands part of `housing` (06).
+Extends `sector-systems.md`, whose rules on rows, status, owner, pieces and collecting stand. It takes in fisheries and irrigation.<!-- internal --> Sector value: `agriculture`, label "Agriculture and land". It spans two spending sectors in `lookups/finance-sectors.csv`: `agriculture` (04.2) and the lands part of `housing` (06).<!-- /internal -->
 
 **What belongs**: a public system whose main job is to record land and the rights to it, or to support, count, trace or regulate farming, livestock and fishing.
 
@@ -58,7 +58,7 @@ Extends `sector-systems.md`, whose rules on rows, status, owner, pieces and coll
 
 ## Out
 
-- **Forestry and timber**: environment in `finance-sectors.csv`, so a later environment sector.
+- **Forestry and timber**: a later environment sector.
 - **Mining cadastres**: a mining sector later.
 - **Building permits, property tax, addresses, water supply**: housing, tax and local government later.
 - **National spatial data platforms and geoportals**: general infrastructure, not a sector's.
@@ -72,11 +72,11 @@ No column belongs to one sector, so these are values added and one shared set.
 - **`data_held`**: Land rights; Parcels; Farmers; Animals; Vessels; Crops and production; Inputs; Prices; Disease and pest reports; Certificates and licences; Payments.
 - **`record_level`** gains `Individual items`: parcels, animals, vessels. Identity's vehicle registers fit it too.
 - **`people_registered`**: farmers, for farmer registries. Never a count of parcels.
-- **One shared set added: `items_registered`, `items_unit`, `items_date`.** How many titles, parcels, animals or vessels a system holds is the fact readers will want, and no present column can say it. It suits vehicles and school or clinic registers later, so it belongs to no one sector. The page shows it in the row's detail, so page weight is little affected.
+- **One shared set added: `items_registered`, `items_unit`, `items_date`.** How many titles, parcels, animals or vessels a system holds is the fact readers will want, and no present column can say it. It suits vehicles and school or clinic registers later, so it belongs to no one sector.<!-- internal --> The page shows it in the row's detail, so page weight is little affected.<!-- /internal -->
 
 ## What is already held
 
-Counted on 1 January 2027 by words in the title and summary of records in `raw/`, kept only where the text also suggests a system. The word lists are rough, so these show where evidence is, not how many systems exist.
+Counted on 1 January 2027 by words in the title and summary of the records we hold, kept only where the text also suggests a system. The word lists are rough, so these show where evidence is, not how many systems exist.
 
 | Type | Records | Countries |
 |---|---|---|
@@ -96,11 +96,13 @@ Counted on 1 January 2027 by words in the title and summary of records in `raw/`
 | Farm credit and insurance | 11 | 11 |
 | Land use and soil | 11 | 9 |
 
-862 records in all. **Land is two thirds of it.** The `landregister` and `landadmin` maturity studies also hold 335 system names across all 54 countries, with repeats, and some are mining or permit systems. `agrisatellite` holds 362 names, mostly satellites and research products that fail the test above.
+862 records in all. **Land is two thirds of it.** Two maturity studies on land<!-- internal --> (`landregister`, `landadmin`)<!-- /internal --> also hold 335 system names across all 54 countries, with repeats, and some are mining or permit systems. The study of satellite data in farming<!-- internal --> (`agrisatellite`)<!-- /internal --> holds 362 names, mostly satellites and research products that fail the test above.
 
 **No study has asked about farmers, subsidies, livestock, fisheries or plant health**, so every country needs web searching for each.
 
+<!-- internal -->
 **The nightly reader needs its own feed.** Only 142 of the 862 carry `dpi.mis`; land is filed under `dpi.registry`. `system-pieces.py --sector agriculture` should take any record whose title or summary is about the sector, whatever its class, with a word list stricter than identity's on "land" and "food".
+<!-- /internal -->
 
 ## Outside lists to start from
 
@@ -110,6 +112,7 @@ Found by search on 1 January 2027; none yet read in full.
 - **Land**: World Bank working paper 11100 (April 2025), a survey of registries with 25 African answers. It finds five African countries with a digital registry of national scope.
 - **Farming**: FAO and ITU, *Status of digital agriculture in 47 sub-Saharan African countries* (2022); FAO on farmer registries in North Africa (2025).
 
+<!-- internal -->
 ## Order of work
 
 1. Add the types to `lookups/system-types.csv`, and a copy of the metadata with the new values to `outputs/datasets/sector-systems-agriculture/`.
@@ -118,3 +121,4 @@ Found by search on 1 January 2027; none yet read in full.
 4. **Collect four countries first**: Kenya, Nigeria, Senegal and Lesotho. They test a full set, state systems, a French civil law land register and a small country. Settle the types on what they show.
 5. Collect the other 50, each with a second read, every agent in its own folder.
 6. Join, by `sector-systems.md` → *One table*. Then open the offers.
+<!-- /internal -->
