@@ -28,7 +28,7 @@ LIST_COLS = {"hosting_type": {"Government data centre", "Facility servers", "Com
                               "Commercial, abroad", "Unknown"}}
 BY_SECTOR = ("service_level", "data_held")      # their values differ by sector: metadata.csv lists them
 EMIS, REGULAR = "Education management (EMIS)", {"Each term or quarter", "Monthly or more often"}
-DATES = ["latest_evidence", "sites_date", "last_checked"]
+DATES = ["latest_evidence", "sites_date", "people_date", "last_checked"]
 COUNTED = {"In use", "Rolling out"}
 
 
@@ -96,6 +96,8 @@ def check(rows, countries, products, types, sectors):
                 bad(f"{c} {r[c]!r}")
         if r.get("sites_connected") and not (r["sites_connected"].isdigit() and r.get("sites_date")):
             bad("sites_connected must be a plain number with a sites_date")
+        if r.get("people_registered") and not (r["people_registered"].isdigit() and r.get("people_date")):
+            bad("people_registered must be a plain number with a people_date")
         if r["status"] in COUNTED and r["latest_evidence"][:4] < "2020":
             bad(f"{r['status']} needs evidence from 2020 or later")
         if r["status"] == "Unconfirmed" and r["latest_evidence"][:4] >= "2020":
@@ -155,10 +157,10 @@ def main():
     products = lookup("system-products.csv", "product")
     with open(LOOK / "system-types.csv", encoding="utf-8-sig", newline="") as f:
         types = {(r["sector"], r["system_type"]): r["function"] for r in csv.DictReader(f)}
-    sectors = lookup("finance-sectors.csv", "sector_id")
+    sectors = set(lookup("finance-sectors.csv", "sector_id")) | {s for s, _ in types}     # identity spans several spending sectors
     rows = D.read(NAME) if D.master_path(NAME).exists() else []
     # One run of numbers a country across the sectors' files, so an ID names one system wherever it is read.
-    others = [r for n in sorted(p.name for p in D.DATASETS.glob("sector-systems*")) if n != NAME for r in D.read(n) + D.retired(n)]
+    others = [r for n in sorted(p.name for p in D.DATASETS.glob("sector-systems*")) if n != NAME if D.master_path(n).exists() for r in D.read(n) + D.retired(n)]
     new = []
     if a.apply:
         cols = set(D.columns(NAME))

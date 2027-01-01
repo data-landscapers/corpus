@@ -12,7 +12,7 @@ status: health and education published in one table since 1 January 2027, at /da
 
 **One sector at a time, published only when all 54 countries are collected** *(Bill, 2026-12-31, R204)*. The next sector is built in `outputs/datasets/sector-systems-{sector}/`, with a copy of the metadata, and joins when its 54 are complete (*One table*, below).
 
-Fields: `outputs/datasets/sector-systems/metadata.csv`. Types: `lookups/system-types.csv`. Education's types and EMIS test: `sector-systems-education.md`. Identity's, proposed: `sector-systems-identity.md`. Products: `lookups/system-products.csv`. Rows are checked and applied by `scripts/dataset-systems.py`. The preparatory work, and its unread first-pass country lists, are in `C:\Research\projects\sector-mis`.
+Fields: `outputs/datasets/sector-systems/metadata.csv`. Types: `lookups/system-types.csv`. Education's types and EMIS test: `sector-systems-education.md`. Identity's: `sector-systems-identity.md`. Products: `lookups/system-products.csv`. Rows are checked and applied by `scripts/dataset-systems.py`. The preparatory work, and its unread first-pass country lists, are in `C:\Research\projects\sector-mis`.
 
 ## One table
 

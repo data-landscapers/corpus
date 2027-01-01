@@ -3,12 +3,12 @@ type: design-note
 reader: cc
 title: sector-systems-identity.md — the system types for identity and civil registration
 last_reviewed: 2027-01-01
-status: design, proposed to Bill 1 January 2027; nothing collected, system-types.csv not yet changed
+status: agreed by Bill 1 January 2027 for all 54 countries; collected apart, joins the one table when complete
 ---
 
 # Sector systems: identity and civil registration types
 
-Extends `sector-systems.md`, whose rules on rows, status, owner, pieces and collecting stand. Sector value: `identity`. On agreement the table below goes into `lookups/system-types.csv`.
+Extends `sector-systems.md`, whose rules on rows, status, owner, pieces and collecting stand. Sector value: `identity`, which is no spending sector in `lookups/finance-sectors.csv`: these systems sit with interior, transport, telecoms and electoral bodies. The table below is in `lookups/system-types.csv`.
 
 **What belongs**: a public system whose main job is to record who a person is, prove it, or issue a document that depends on it.
 
@@ -59,14 +59,14 @@ Both: `Population register`. Otherwise `National ID`. A single system that passe
 
 ## Columns
 
-No new column is needed for the types. Values to add:
+No new column is needed for the types. Values added:
 
 - **`service_level`**: Local office; Health facility; National office; Abroad. Where people are registered or served.
 - **`data_held`**: Personal details; Biometrics; Vital events; Documents issued; Crossings; Identity checks; Vehicles.
 - **`record_level`**: Named individuals, nearly always.
 - **`update_frequency`**: worth having for voter registers, which are often revised once an election; the present values lack `Less than once a year`.
 
-**One shared pair is proposed: `people_registered` and `people_date`.** The fact readers will want is how many people a register holds, and `sites_connected` cannot say it. It suits learner registers and health insurance too, so it belongs to no one sector.
+**One shared pair added: `people_registered` and `people_date`.** The fact readers will want is how many people a register holds, and `sites_connected` cannot say it. It suits learner registers and health insurance too, so it belongs to no one sector.
 
 ## What is already held
 
@@ -89,10 +89,4 @@ Distinct countries and names in the `systems.csv` files of 13 maturity studies, 
 
 Biometric matching is left out: nearly all the names matched were ID cards. No study has asked about the last four, so they need web searching in every country. The evidence store holds 6,587 records filed under `dpi.id`; by title or summary about 186 mention passports, 161 borders, 38 visas and permits, 38 driving licences and 62 vehicle registration.
 
-**The nightly reader needs a different feed.** It takes `dpi.mis` records only, and ID records are filed under `dpi.id`: of 985 that mention national ID, 12 carry `dpi.mis`. `system-pieces.py` must take `dpi.id` for this sector.
-
-## Order of work
-
-1. Types agreed; the lookup, metadata values and function definition changed.
-2. Five countries of differing kinds: Nigeria, Morocco, Rwanda, Benin, Angola. Types and cost reviewed on those.
-3. The other 49, each with a second read; joined to the one table when all 54 are complete.
+**The nightly reader needs a different feed.** ID records are filed under `dpi.id`, not `dpi.mis`: of 985 that mention national ID, 12 carry `dpi.mis`. `system-pieces.py --sector identity` takes every `dpi.id` record, and any other whose title or summary is about the sector: 8,170 on 1 January 2027, US$1.61 of Haiku.
