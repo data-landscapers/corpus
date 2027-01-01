@@ -109,19 +109,19 @@ BWA,2027,mtef,proposed,not due,2027-10,0,2027-01-01
 BWA,2028,mtef,proposed,not due,2028-10,0,2027-01-01
 CIV,2025,appropriation-act,appropriated,held,2025-01,22,2027-01-01
 CIV,2026,appropriation-act,appropriated,held,2026-01,22,2027-01-01
-CIV,2027,appropriation-act,appropriated,absent,2027-01,0,2027-01-01
+CIV,2027,appropriation-act,appropriated,held,2027-01,2,2027-01-01
 CIV,2028,appropriation-act,appropriated,not due,2028-01,0,2027-01-01
-CIV,2025,audited-accounts,audited,not due,2027-02,0,2027-01-01
-CIV,2026,audited-accounts,audited,not due,2028-02,0,2027-01-01
-CIV,2027,audited-accounts,audited,not due,2029-02,0,2027-01-01
-CIV,2028,audited-accounts,audited,not due,2030-02,0,2027-01-01
-CIV,2025,board-budget,appropriated,held,2025-01,2,2027-01-01
+CIV,2025,audited-accounts,audited,held,2027-01,1,2027-01-01
+CIV,2026,audited-accounts,audited,not due,2028-01,0,2027-01-01
+CIV,2027,audited-accounts,audited,not due,2029-01,0,2027-01-01
+CIV,2028,audited-accounts,audited,not due,2030-01,0,2027-01-01
+CIV,2025,board-budget,appropriated,held,2025-01,3,2027-01-01
 CIV,2026,board-budget,appropriated,held,2026-01,2,2027-01-01
-CIV,2027,board-budget,appropriated,absent,2027-01,0,2027-01-01
+CIV,2027,board-budget,appropriated,held,2027-01,1,2027-01-01
 CIV,2028,board-budget,appropriated,not due,2028-01,0,2027-01-01
 CIV,2025,budget-estimates,proposed|appropriated,held,2025-01,10,2027-01-01
-CIV,2026,budget-estimates,proposed|appropriated,held,2026-01,16,2027-01-01
-CIV,2027,budget-estimates,proposed|appropriated,absent,2027-01,0,2027-01-01
+CIV,2026,budget-estimates,proposed|appropriated,held,2026-01,17,2027-01-01
+CIV,2027,budget-estimates,proposed|appropriated,held,2027-01,9,2027-01-01
 CIV,2028,budget-estimates,proposed|appropriated,not due,2028-01,0,2027-01-01
 CIV,2025,implementation-report,released|actual,held,2026-01,6,2027-01-01
 CIV,2026,implementation-report,released|actual,held,2027-01,2,2027-01-01
@@ -129,7 +129,7 @@ CIV,2027,implementation-report,released|actual,not due,2028-01,0,2027-01-01
 CIV,2028,implementation-report,released|actual,not due,2029-01,0,2027-01-01
 CIV,2025,mtef,proposed,held,2025-01,2,2027-01-01
 CIV,2026,mtef,proposed,held,2026-01,1,2027-01-01
-CIV,2027,mtef,proposed,absent,2027-01,0,2027-01-01
+CIV,2027,mtef,proposed,held,2027-01,1,2027-01-01
 CIV,2028,mtef,proposed,not due,2028-01,0,2027-01-01
 CMR,2025,appropriation-act,appropriated,held,2025-01,5,2027-01-01
 CMR,2026,appropriation-act,appropriated,held,2026-01,2,2027-01-01
@@ -221,7 +221,7 @@ COM,2027,mtef,proposed,not due,2028-04,0,2027-01-01
 COM,2028,mtef,proposed,not due,2029-04,0,2027-01-01
 CPV,2025,appropriation-act,appropriated,held,2025-01,11,2027-01-01
 CPV,2026,appropriation-act,appropriated,held,2026-01,13,2027-01-01
-CPV,2027,appropriation-act,appropriated,absent,2027-01,0,2027-01-01
+CPV,2027,appropriation-act,appropriated,held,2027-01,2,2027-01-01
 CPV,2028,appropriation-act,appropriated,not due,2028-01,0,2027-01-01
 CPV,2025,audited-accounts,audited,absent,2026-10,0,2027-01-01
 CPV,2026,audited-accounts,audited,not due,2027-10,0,2027-01-01
@@ -251,10 +251,10 @@ CPV,2025,mtef,proposed,held,2024-08,3,2027-01-01
 CPV,2026,mtef,proposed,held,2025-08,6,2027-01-01
 CPV,2027,mtef,proposed,absent,2026-08,0,2027-01-01
 CPV,2028,mtef,proposed,not due,2027-08,0,2027-01-01
-DJI,2025,appropriation-act,appropriated,held,2026-02,2,2027-01-01
-DJI,2026,appropriation-act,appropriated,not due,2027-02,0,2027-01-01
-DJI,2027,appropriation-act,appropriated,not due,2028-02,0,2027-01-01
-DJI,2028,appropriation-act,appropriated,not due,2029-02,0,2027-01-01
+DJI,2025,appropriation-act,appropriated,held,2025-02,2,2027-01-01
+DJI,2026,appropriation-act,appropriated,absent,2026-02,0,2027-01-01
+DJI,2027,appropriation-act,appropriated,held,2027-02,1,2027-01-01
+DJI,2028,appropriation-act,appropriated,not due,2028-02,0,2027-01-01
 DJI,2025,audited-accounts,audited,not due,2027-04,0,2027-01-01
 DJI,2026,audited-accounts,audited,not due,2028-04,0,2027-01-01
 DJI,2027,audited-accounts,audited,not due,2029-04,0,2027-01-01
@@ -269,7 +269,7 @@ DJI,2027,implementation-report,released|actual,not due,2029-02,0,2027-01-01
 DJI,2028,implementation-report,released|actual,not due,2030-02,0,2027-01-01
 DZA,2025,appropriation-act,appropriated,held,2025-02,1,2027-01-01
 DZA,2026,appropriation-act,appropriated,held,2026-02,4,2027-01-01
-DZA,2027,appropriation-act,appropriated,not due,2027-02,0,2027-01-01
+DZA,2027,appropriation-act,appropriated,held,2027-02,1,2027-01-01
 DZA,2028,appropriation-act,appropriated,not due,2028-02,0,2027-01-01
 DZA,2025,budget-estimates,proposed|appropriated,held,2024-11,1,2027-01-01
 DZA,2026,budget-estimates,proposed|appropriated,held,2025-11,1,2027-01-01
@@ -569,7 +569,7 @@ MOZ,2027,audited-accounts,audited,not due,2028-06,0,2027-01-01
 MOZ,2028,audited-accounts,audited,not due,2029-06,0,2027-01-01
 MOZ,2025,budget-estimates,proposed|appropriated,held,2025-02,3,2027-01-01
 MOZ,2026,budget-estimates,proposed|appropriated,held,2026-02,8,2027-01-01
-MOZ,2027,budget-estimates,proposed|appropriated,not due,2027-02,0,2027-01-01
+MOZ,2027,budget-estimates,proposed|appropriated,held,2027-02,2,2027-01-01
 MOZ,2028,budget-estimates,proposed|appropriated,not due,2028-02,0,2027-01-01
 MOZ,2025,executive-instrument,revised|appropriated,held,2025-09,1,2027-01-01
 MOZ,2026,executive-instrument,revised|appropriated,held,2026-09,1,2027-01-01
