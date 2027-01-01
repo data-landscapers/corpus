@@ -3,9 +3,9 @@ title: Liberia — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: LBR
-ledger_rows: 44
+ledger_rows: 46
 not_held: 6
-record: 3bec2970d881
+record: 10d684b36425
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -14,6 +14,8 @@ record: 3bec2970d881
 
 <nav class="article-toc monthly-toc" aria-label="Sections in this report">
 <a href="#governance">Governance</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#finance">Finance</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -105,6 +107,28 @@ A Gambia Revenue Authority delegation has visited Liberia's revenue authority to
 **[Gambia Revenue Chief Urges Africa To Reduce Reliance On Foreign Loans, Grants](https://frontpageafricaonline.com/gambia-revenue-chief-urges-africa-to-reduce-reliance-on-foreign-loans-grants/)** — FrontPage Africa, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a>
 
 The Gambia Revenue Authority says its telecom revenue assurance system began in May 2026 and is still in transition. It aims to end reliance on operators' own reporting of VAT and excise. A delegation visited Liberia, whose real-time collection dashboard the authority is adopting.
+
+</div>
+
+</div>
+
+## Finance
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
+<a href="#new-investments">New investments</a>
+</nav>
+
+### New investments
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Liberia Telecommunications Vobiss Solution</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Boakai’s ARREST Agenda gains economic momentum as Liberia records US$10.82 billion investment portfolio, targets 70,000 jobs](https://smartnewsliberia.com/boakais-arrest-agenda-gains-economic-momentum-as-liberia-records-us10-82-billion-investment-portfolio-targets-70000-jobs/)** — Smart News Liberia, 30 December 2026
+
+US$10.82bn 2026 portfolio lists OeSD digital project at US$52m and Vobiss telecom solution at US$9.3m.
 
 </div>
 
@@ -691,6 +715,20 @@ The Central Bank of Liberia invited expressions of interest on 28 December 2026 
 **[Liberia: LRA Targets U.S.$1.6b in 2027](https://allafrica.com/stories/202612300126.html)** — Liberian Observer via allAfrica, 30 December 2026
 
 The Liberia Revenue Authority is targeting about US$1.6 billion in collections for 2027, its head said in December 2026. He said it has asked for 5% of revenue to build new IT infrastructure. Faster automation is among its priorities.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Archives records digitisation (Center for National Documents and Records Agency)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[A New Era for Liberia’s National Archives: Director General Bearngar Highlights Transformative 2026 Milestones](https://gnnliberia.com/a-new-era-for-liberias-national-archives-director-general-bearngar-highlights-transformative-2026-milestones-and-bold-vision-for-2027/)** — Global News Network Liberia, 31 December 2026
+
+National Archives reports 4,096 documents digitised in 2026; presidential records digitisation partnership.
 
 </div>
 
