@@ -9,10 +9,10 @@
       "reported": "",
       "cap": "",
       "flags": "",
-      "stage_sources": "GNB-001",
+      "stage_sources": "GNB-003;GNB-004",
       "gaps": "No source found since October 2023 says: is one link in service.",
-      "note": "Rebuild: civil identification and the registry are to be digitised under one directorate (2025). Nothing found says records pass.",
-      "as_at": "2026-10-22"
+      "note": "The civil registration system was built to enhance integration with the national ID (UNDP, for 2025), and the 2025 strategy plans an identity system tied to the registry. Nothing found says records pass.",
+      "as_at": "2027-01-01"
     }
   ]
 }

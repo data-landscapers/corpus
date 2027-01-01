@@ -302,9 +302,10 @@ In 2026 the ID authority was preparing to link birth registration from 2027, aft
 
 ### Guinea-Bissau: 2 Nascent
 
-A link between the civil register and the ID system was under way in 2025.
+A link between the civil register and the ID system was planned in 2025; no record is yet shown to pass.
 
-- The Justice Minister announced that civil identification, registry and notary services will be digitised under one directorate-general, with UNDP financing a Integrated National Identification System support workshop ([source, 2025-06](https://ang.gw/justica-servicos-de-identificacao-civil-registos-e-notariado-serao-digitalizados-e-informatizados/)).
+- UNDP reports for 2025 that SIREC, the integrated civil registration system, was developed to digitise paper records and enhance integration with the national ID across registry offices and health facilities, and that its database prepares later interoperability with the national ID card ([source, 2025](https://www.undp.org/sites/g/files/zskgke326/files/2026-07/undp_guinea-bissau-annual_report_2025.pdf)).
+- The national digital transformation strategy, approved by decree in March 2025, plans a foundational identity system tied to the digitised civil registry, to be built from July 2026 to June 2028 ([source, 2025-03-28](http://faolex.fao.org/docs/pdf/gbs235634.pdf)).
 
 ### Liberia: 2 Nascent
 
