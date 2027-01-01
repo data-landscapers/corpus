@@ -84,11 +84,12 @@ def template() -> str:
 
 def publish(name: str, title: str, key: str, head: str, cols: tuple, filters: tuple, detail: tuple,
             page_template: str, keywords: tuple, caption: str = "Incidents per month",
-            id_col: str = "incident_id", chart: str = "", labels: dict | None = None,
+            id_col: str = "incident_id", chart: str | None = None, labels: dict | None = None,
             body: bytes | None = None, meta: list[dict] | None = None) -> None:
     """Check, cut and write one incident dataset. `key` is the column that names a row in the
     change log and `head` its heading there. dataset-shutdowns.py publishes through this too,
-    and dataset-digital-trade.py, which names its own ID column and brings its own chart.
+    and dataset-digital-trade.py, which names its own ID column and brings its own chart;
+    `chart=""` is a page with none.
     `body` and `meta` are the download and its dictionary where they carry more than the master."""
     rows = d.dl.read(name)
     problems = d.dl.check(name, rows)
@@ -127,7 +128,7 @@ def publish(name: str, title: str, key: str, head: str, cols: tuple, filters: tu
         feedback=d.feedback(title, url), base=d.SITE_BASE, main=d.MAIN_SITE, chrome=d.CHROME,
         foot=d.foot(depth=2), styles=d.styles(2, "country.css", "datatable.css", "maturity.css"), ga=d.ga(),
         datatable=d.script("report-head.js", 2) + "\n" + d.script("datatable.js", 2), artefacts=d.editions.artefact_meta(name, edition, d.editions.digest(body)),
-        jsonld=jsonld, status="", head=d.title_head(title, url), chart=chart or month_chart(rows, date.today(), caption),
+        jsonld=jsonld, status="", head=d.title_head(title, url), chart=month_chart(rows, date.today(), caption) if chart is None else chart,
         csv_name=csv_path.name, metadata=f"{name}-metadata.csv", cols=", ".join(cols), filters=", ".join(filters),
         numeric="", detail=", ".join(detail), badges=d.attr({}),
         labels=d.attr({"country": {c: countries.get(c, c) for c in used}, **(labels or {})}), tips=d.tips(meta),

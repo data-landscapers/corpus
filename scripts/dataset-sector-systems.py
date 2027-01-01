@@ -11,6 +11,8 @@ One table for every published sector, with a `sector` column *(Bill, 2027-01-01)
 change log as the data centres table's are. **It refuses to run until every country in lookups/countries.csv has a
 row in every sector the master holds** (Bill, 2026-12-31, R204): a sector is published whole. A country where no
 system was found needs that said, so it stops here too.
+
+The page carries no chart: one of every sector outgrows it, and the charts page has it (Bill, 2027-01-01).
 """
 import csv, importlib.util, pathlib, sys
 from collections import Counter, defaultdict
@@ -25,9 +27,9 @@ NAME = "sector-systems"
 TITLE = "Sector systems"
 ABOUT = ("The information systems that run public health and education in 54 African countries: what each does, where it is "
          "in use, and who runs, supplies and pays for it. Searchable and downloadable.")
-# sector -> (label, colour on the page's chart, the day its first edition was published). The log names no row of a
+# sector -> (label, the day its first edition was published). The log names no row of a
 # first edition, so a row it never names is new on that day.
-SECTORS = {"health": ("Health", "var(--accent)", "2026-12-31"), "education": ("Education", "#1A63A8", "2026-12-31")}
+SECTORS = {"health": ("Health", "2026-12-31"), "education": ("Education", "2026-12-31")}
 COLS = ("country", "sector", "last_updated", "update_reason", "system_name", "system_type", "status", "product",
         "manager", "funder", "confidence")   # one more column puts the page over lint-page-weight.py's ceiling
 FILTERS = ("sector", "country", "status", "function", "system_type", "service_level", "update_frequency", "data_held",
@@ -38,7 +40,6 @@ DETAIL = ("revision_details", "description", "other_names", "function", "latest_
           "supplier", "supplier_country", "implementer", "comments", "source_urls", "last_checked", "system_id")
 MULTI = ("system_type,function,service_level,data_held,other_names,product,developer,licence_type,owner,manager,supplier,supplier_country,"
          "implementer,funder,hosting_type,hosting_country,developer_country")
-LIVE = ("In use", "Rolling out")
 UPDATE_META = [dict(m, guidance=g) for m, g in zip(d.UPDATE_META, (
     "A check that changes nothing moves last_checked and not this.",
     "A system in its sector's first edition and not changed since is new.",
@@ -88,7 +89,7 @@ def missing(rows: list[dict]) -> list[str]:
 def updates(row: dict, log: list[dict]) -> dict:
     """The three update columns of one row, from its own log rows, newest first."""
     if not log:
-        return {"last_updated": SECTORS[row["sector"]][2], "update_reason": "new", "revision_details": ""}
+        return {"last_updated": SECTORS[row["sector"]][1], "update_reason": "new", "revision_details": ""}
     return d.update_fields(row, log)
 
 
@@ -98,35 +99,6 @@ def download(rows: list[dict], meta: list[dict]) -> bytes:
         by[r["record"]].append(r)
     return d.with_bom(d.dl._csv_text([m["column"] for m in meta],
                                      [{**r, **updates(r, by[r["system_id"]])} for r in rows]).encode("utf-8"))
-
-
-def function_chart(rows: list[dict]) -> str:
-    """Countries with a system of each function in use or rolling out, a bar for each sector. Plain HTML."""
-    live = defaultdict(set)
-    for r in rows:
-        for f in r["function"].split("|"):
-            if r["status"] in LIVE:
-                live[f, r["sector"]].add(r["country"])
-    total = len({r["country"] for r in rows})
-    kinds = sorted({f for f, _ in live}, key=lambda f: (-sum(len(live[f, s]) for s in SECTORS), f))
-    items = []
-    for f in kinds:
-        tip = f"{f}: " + ", ".join(f"{label.lower()} in {len(live[f, s])} countries" for s, (label, *_) in SECTORS.items())
-        bars = "".join(
-            f'<span style="display:flex;align-items:center"><span style="width:{84 * len(live[f, s]) / total:.1f}%;height:9px;background:{colour}"></span>'
-            f'<span style="font:11px/11px var(--mono);color:var(--ink-light);padding-left:.4rem">{len(live[f, s])}</span></span>'
-            for s, (_, colour, _) in SECTORS.items() if live[f, s])
-        items.append(
-            f'        <li title="{tip}" style="display:grid;grid-template-columns:minmax(8rem,16rem) 1fr;gap:.6rem;align-items:center;margin:4px 0">'
-            f'<span style="font:13px var(--mono);color:var(--ink-light);text-align:right">{f}</span><span>{bars}</span></li>')
-    key = " &nbsp; ".join(f'<span style="display:inline-block;width:.7em;height:.7em;background:{colour}"></span> {label}'
-                          for label, colour, _ in SECTORS.values())
-    return "\n".join([
-        '    <style>.mat-movement-page .mat-move-wrap > .dl-datatable { margin-top: .5rem; }</style>',
-        '    <figure style="margin:.5rem 0 0;padding-bottom:.5rem;border-bottom:2px solid var(--accent)">',
-        f'      <figcaption style="font-weight:700;margin-bottom:.4rem">Countries, of {total}, where we found each kind of system in use or rolling out '
-        f'&nbsp; <span style="font-weight:400">{key}</span></figcaption>',
-        '      <ol style="list-style:none;margin:0;padding:0">', *items, '      </ol>', '    </figure>'])
 
 
 def template() -> str:
@@ -167,7 +139,7 @@ def main() -> None:
     meta = d.with_updates(d.dl.metadata(NAME), lambda m: m["column"], UPDATE_META)
     c.publish(NAME, TITLE, "system_name", "System", COLS, FILTERS, DETAIL, template(),
               ("Digital health", "Health information systems", "Education management information systems", "School census"),
-              id_col="system_id", chart=function_chart(rows), labels={"sector": {s: v[0] for s, v in SECTORS.items()}},
+              id_col="system_id", chart="", labels={"sector": {s: v[0] for s, v in SECTORS.items()}},
               body=download(rows, meta), meta=meta)
     forward()
 
