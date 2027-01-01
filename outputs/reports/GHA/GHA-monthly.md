@@ -3,9 +3,9 @@ title: Ghana — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: GHA
-ledger_rows: 139
+ledger_rows: 144
 not_held: 9
-record: 32a094b50e5d
+record: ba8b2d9d27ea
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -131,6 +131,78 @@ Ghana's Education Ministry says in its 2026 review that a bill for a National Di
 **[Government Statistician urges Parliament to pass Statistics Bill in 2027](https://www.citinewsroom.com/2026/12/government-statistician-urges-parliament-to-pass-statistics-bill-in-2027/)** — Citi Newsroom, 30 December 2026
 
 Ghana's Government Statistician asked Parliament in December 2026 to pass the Statistics Bill swiftly once it is tabled in 2027. His service reports signing 33 data-sharing agreements in 2026. It also plans to rebase GDP and price indices.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Guideline for the Registration and Licensing of Virtual Asset Service Providers, 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[General Guideline for Registration and Licensing of Virtual Asset Service Providers](https://www.bog.gov.gh/wp-content/uploads/2026/12/GENERAL-GUIDELINE-FOR-REGISTRATION-AND-LICENSING-2.pdf)** — Bank of Ghana and Securities and Exchange Commission, 31 December 2026
+
+Licence codes split crypto services between Bank of Ghana and SEC; 90 days to decide complete applications.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Guideline on Market Conduct for Virtual Asset Service Providers, 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[General Guideline on Market Conduct for Virtual Asset Service Providers](https://www.bog.gov.gh/wp-content/uploads/2026/12/GENERAL-MARKET-CONDUCT-GUIDELINES-1.pdf)** — Bank of Ghana and Securities and Exchange Commission, 31 December 2026
+
+Crypto firms must insure against cyber loss, sign client agreements and wall off client data.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Guideline on Prudential Requirements for Virtual Asset Service Providers, 2026</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[General Guideline on Prudential Requirements for Virtual Asset Service Providers](https://www.bog.gov.gh/wp-content/uploads/2026/12/GENERAL-PRUDENTIAL-GUIDELINES.pdf)** — Bank of Ghana and Securities and Exchange Commission, 31 December 2026
+
+Capital, liquidity, custody and cyber rules for VASPs; 70% of client crypto in cold storage; effective on issue.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Virtual Asset Service Providers Act 2025</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[General Guideline for Registration and Licensing of Virtual Asset Service Providers](https://www.bog.gov.gh/wp-content/uploads/2026/12/GENERAL-GUIDELINE-FOR-REGISTRATION-AND-LICENSING-2.pdf)** — Bank of Ghana and Securities and Exchange Commission, 31 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[General Guideline on Market Conduct for Virtual Asset Service Providers](https://www.bog.gov.gh/wp-content/uploads/2026/12/GENERAL-MARKET-CONDUCT-GUIDELINES-1.pdf)** — Bank of Ghana and Securities and Exchange Commission, 31 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[General Guideline on Prudential Requirements for Virtual Asset Service Providers](https://www.bog.gov.gh/wp-content/uploads/2026/12/GENERAL-PRUDENTIAL-GUIDELINES.pdf)** — Bank of Ghana and Securities and Exchange Commission, 31 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -2381,6 +2453,20 @@ The internet governance forum's Policy Network on Digital Inclusion met in Nairo
 **[Free Wi-Fi for Kpembe as SLTF Deputy CEO boosts digital access for residents](https://www.myjoyonline.com/free-wi-fi-for-kpembe-as-sltf-deputy-ceo-boosts-digital-access-for-residents/)** — MyJoyOnline, 26 December 2026
 
 Four community Wi-Fi poles have been installed in Kpembe, in Ghana's Savannah Region, giving residents free internet access. The Deputy CEO of the Student Loan Trust Fund, Dr Salifu Hamid-Kanyiti, sponsored them.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Urban-rural gap in daily internet use</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Did Ghana’s Urban–Rural Gap in Daily Internet Use Narrow Between 2022 and 2024?](https://doi.org/10.64391/ijssat.v2i4.001)** — International Journal of Social Science and Applied Technology, 31 December 2026
+
+Rural daily use 26.82% against 46.38% urban in 2024; narrowing since 2022 not statistically established.
 
 </div>
 
