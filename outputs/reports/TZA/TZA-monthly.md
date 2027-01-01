@@ -3,9 +3,9 @@ title: Tanzania — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: TZA
-ledger_rows: 83
+ledger_rows: 87
 not_held: 1
-record: b52be5b2819a
+record: d0880402fa86
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -465,6 +465,34 @@ Tanzania's TTCL is laying fibre to connect Ukerewe island to the national broadb
 **[Tanzania’s 2026 tech breakthroughs: $90 million startup funding, first satellite and AI push](https://www.thecitizen.co.tz/tanzania/news/national/tech-investments-that-reshaped-tanzania-s-digital-space-in-2026-11264020)** — The Citizen (Tanzania), 30 December 2026
 
 A year-end review lists Tanzania's 2026 technology developments, including $90 million in startup funding and work on a first satellite, TanSat-1. In October 2026 the government also signed a space cooperation agreement with Russia. Affordability, device access and local expertise remain challenges.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Local voice and SMS traffic</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[TCRA: Tanzanians make more calls as SMS use declines](https://www.thecitizen.co.tz/tanzania/business/tcra-tanzanians-make-more-calls-as-sms-use-declines-11266372)** — The Citizen, 31 December 2026
+
+Voice up 8.42% to 52.93bn minutes, SMS down 5.71%, data up 15.9% to 1,206 PB in quarter to September 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Smartphone users and penetration</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[TCRA: Tanzanians make more calls as SMS use declines](https://www.thecitizen.co.tz/tanzania/business/tcra-tanzanians-make-more-calls-as-sms-use-declines-11266372)** — The Citizen, 31 December 2026
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
@@ -960,6 +988,14 @@ The Bank of Tanzania ruled out extending the 31 December 2026 deadline for busin
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Malipo ya kidijitali lazima kuanzia kesho](https://www.ippmedia.co.tz/nipashe/habari/kitaifa/read/malipo-ya-kidijitali-lazima-kuanzia-kesho-2026-12-31-133535)** — Nipashe, 31 December 2026
+
+GN 158C transition ends 1 January 2027; corner shops, market traders, bodabodas and daladalas not listed.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -1242,6 +1278,14 @@ Summarised under [Registries](#registries).
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Govt reviews digital system tracking violence against children](https://dailynews.co.tz/govt-reviews-digital-system-tracking-violence-against-children/)** — Daily News (Tanzania), 30 December 2026
+
+Jamii Jumuishi data under review to track the second violence-against-women-and-children plan, MTAKUWWA II.
+
+</div>
+
 </div>
 
 ## Digitalisation
@@ -1454,6 +1498,20 @@ Summarised under [Connectivity](#connectivity).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">FUNGUO Innovation Programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Backing Tanzanian Entrepreneurs: Five Years of European Union Support for Innovation and Investment](https://www.undp.org/tanzania/stories/backing-tanzanian-entrepreneurs-five-years-european-union-support-innovation-and-investment)** — United Nations Development Programme, 31 December 2026
+
+EU grants of about TZS 7.9bn (EUR 2.7m) reached 88 enterprises since 2021; 107 supported in all.
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
@@ -1639,6 +1697,20 @@ Summarised under [Connectivity](#connectivity).
 **[Tanzania’s 2026 tech breakthroughs: $90 million startup funding, first satellite and AI push](https://www.thecitizen.co.tz/tanzania/news/national/tech-investments-that-reshaped-tanzania-s-digital-space-in-2026-11264020)** — The Citizen (Tanzania), 30 December 2026
 
 Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Machine-learning tree count from satellite images, Tanzania and Rwanda</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AI yahesabu miti bilioni tano Tanzania](https://www.ippmedia.co.tz/nipashe/makala/read/akili-unde-yahesabu-miti-bilioni-tano-tanzania-2026-12-30-132727)** — Nipashe, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
+
+Satellite machine learning counts about 5.25bn trees in Tanzania and Rwanda; over 51% outside forests.
 
 </div>
 
