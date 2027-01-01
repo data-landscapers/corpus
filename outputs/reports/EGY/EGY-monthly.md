@@ -3,9 +3,9 @@ title: Egypt — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: EGY
-ledger_rows: 185
+ledger_rows: 186
 not_held: 25
-record: 677f7a1f70d9
+record: 2e0b007060e3
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -1763,6 +1763,20 @@ Summarised under [Registries](#registries).
 **[منال عوض: نقلة نوعية فى رقمنة خدمات البيئة.. ومنظومات ذكية لتسريع الخدمات](https://www.youm7.com/story/2026/12/30/منال-عوض-نقلة-نوعية-فى-رقمنة-خدمات-البيئة-ومنظومات-ذكية/7674193)** — Youm7, 30 December 2026
 
 Summarised under [Registries](#registries).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Salamtak health-discount scheme, digital card and unified medical record</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[“Salamtak”: National Initiative offering Egyptian Families discounts of up to 75%](https://www.cairo.gov.eg/en/news/2026/december/30/e27ccb75da8644c3911af0ce631c2877)** — Cairo Governorate Portal, 30 December 2026
+
+Health discount scheme to carry a digital card and unified medical record; discounts of up to 75%.
 
 </div>
 
