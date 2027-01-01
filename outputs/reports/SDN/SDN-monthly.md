@@ -3,9 +3,9 @@ title: Sudan — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: SDN
-ledger_rows: 55
+ledger_rows: 57
 not_held: 5
-record: 08d9a1bdc853
+record: c4b7120bfea4
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -24,6 +24,8 @@ record: 08d9a1bdc853
 <a href="#digitalisation">Digitalisation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -83,6 +85,14 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[بنك السودان المركزي يناقش مسودة سياساته النقدية والتمويلية للعام 2027م ،مع مديري البنوك والمؤسسات المالية](https://www.suna.sd/posts/bnk-alsodan-almrkzy-ynaksh-msod-syasath-alnkdy-oaltmoyly-llaaam-2027m-maa-mdyry-albnok-oalmossat-almaly)** — Sudan News Agency (SUNA), 23 December 2026
 
 The Central Bank of Sudan has discussed its draft monetary and financing policy for 2027 with banks and exchange firms. Financial inclusion, digital transformation and cybersecurity are among its main features. The draft still awaits approval.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[في احتفال الاستقلال.. محافظ بنك السودان تكشف أولويات المرحلة المقبلة](https://tasamuhnews.com/%d9%81%d9%8a-%d8%a7%d8%ad%d8%aa%d9%81%d8%a7%d9%84-%d8%a7%d9%84%d8%a7%d8%b3%d8%aa%d9%82%d9%84%d8%a7%d9%84-%d9%85%d8%ad%d8%a7%d9%81%d8%b8-%d8%a8%d9%86%d9%83-%d8%a7%d9%84%d8%b3%d9%88%d8%af%d8%a7%d9%86/)** — تسامح نيوز, 1 January 2027
+
+Governor puts digital change and inclusion among recovery priorities; financing policy due in days.
 
 </div>
 
@@ -465,6 +475,20 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 **[قيادة الجوازات تتفقد مراكز الإصدار وتؤكد استمرار العمل على مدار الساعة](https://www.suna.sd/posts/kyad-algoazat-ttfkd-mrakz-alasdar-otokd-astmrar-alaaml-aal-mdar-alsaaa)** — Sudan News Agency (SUNA), 30 December 2026
 
 Senior police officials in Sudan inspected electronic passport centres, where issuing windows operate around the clock despite crowding at some sites. They said all pending passports would be printed and delivered.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Field identity-verification project, Khartoum State</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[مدير السجل المدني يترأس الاجتماع التحضيري لتدشين مشروع التحقق من الهوية الميداني](https://almasarnews.com/77165-2/)** — المسار نيوز, 1 January 2027
+
+Civil Registry prepares early-2027 launch of field identity checks for Khartoum crossings, patrols and police stations.
 
 </div>
 
@@ -915,6 +939,28 @@ Ahmed Makki opened the first public trial version of Dialectal AI on 15 December
 **[Sudan Participates in First Meeting of World AI Cooperation Organization Council in Shanghai](https://www.suna.sd/posts/sudan-participates-in-first-meeting-of-world-ai-cooperation-organization-council-in-shanghai)** — Sudan News Agency (SUNA), 21 December 2026
 
 Sudan took part in the first council meeting of the World AI Cooperation Organisation. It was held in Shanghai from 17 to 20 December 2026. Sudan's ambassador to China sought a role for developing countries in AI governance. He also sought skills and technology transfer.
+
+</div>
+
+</div>
+
+## Capacity
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
+<a href="#training-and-skills">Training and skills</a>
+</nav>
+
+### Training and skills
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Intra-Africa Academic Mobility Scheme 2026 (European Union)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[EU Ambassador: Sudan is eligible for the EU Intra-Africa Academic Mobility Scheme 2026](https://www.eeas.europa.eu/delegations/sudan/eu-ambassador-sudan-eligible-eu-intra-africa-academic-mobility-scheme-2026_en)** — European External Action Service, Delegation of the EU to Sudan, 30 December 2026
+
+Sudanese universities eligible, digital a named sector; proposals due 2 February 2027.
 
 </div>
 
