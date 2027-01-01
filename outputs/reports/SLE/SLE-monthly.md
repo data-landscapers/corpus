@@ -3,9 +3,9 @@ title: Sierra Leone — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: SLE
-ledger_rows: 37
+ledger_rows: 43
 not_held: 3
-record: 5d750b9066c5
+record: 821faf82b51e
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -68,6 +68,20 @@ Sierra Leone's health ministry presented a National Digital Health Policy 2026 a
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Quarterly government delivery scorecard</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[President Bio Declares 2027 ‘Year of Tangible Results and Shared Prosperity’](https://sierraloaded.sl/news/bio-2027-year-tangible-results-shared-prosp/)** — SierraLoaded, 1 January 2027
+
+New Year address pledges action on digital financial fraud and a quarterly public delivery scorecard from April.
+
+</div>
+
+</div>
+
 ### Data protection
 
 <div class="monthly-story" markdown="1">
@@ -111,6 +125,8 @@ Sierra Leone's finance ministry has published environmental and social commitmen
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#energy">Energy</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
@@ -139,6 +155,22 @@ Sierra Leone's telecom operators reportedly asked the regulator, NatCA, for a ta
 **[Orange multiplie par six la capacité de son réseau terrestre Djoliba pour renforcer la connectivité en Afrique de l'Ouest](https://newsroom.orange.com/orange-multiplie-par-six-la-capacite-de-son-reseau-terrestre-djoliba-pour-renforcer-la-connectivite-en-afrique-de-louest/?lang=fra)** — Orange, 15 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 Orange announced a sixfold increase in capacity on its Djoliba terrestrial fibre network, adding 2 Tbit/s to carry traffic when submarine cables fail. Extensions to Guinea-Bissau, Sierra Leone and the DRC are due in service in 2027.
+
+</div>
+
+</div>
+
+### Energy
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Kissy gas-fired power plant</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[President Bio Declares 2027 ‘Year of Tangible Results and Shared Prosperity’](https://sierraloaded.sl/news/bio-2027-year-tangible-results-shared-prosp/)** — SierraLoaded, 1 January 2027
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -299,6 +331,20 @@ Sierra Leone's Budget Advocacy Network launched its 2026 National Taxpayer Perce
 **[Auditor-General's Report on the Accounts of Sierra Leone 2025](https://website.auditservice.gov.sl/wp-content/uploads/2026/12/Auditor-Generals-Report-on-the-Accounts-of-Sierra-Leone-2025.pdf)** — Audit Service Sierra Leone, 23 December 2026
 
 Summarised under [Data Exchange](#data-exchange).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Rokel Sim Korpor Plus (Rokel Commercial Bank)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RCBank MD/CEO Walton Gilpin Delivers Powerful New Year Message, Outlines Priorities for 2027](https://sierraloaded.sl/local/rcbank-new-year-message-priorities-2027/)** — SierraLoaded, 1 January 2027
+
+Rokel took over Union Trust Bank in June 2026; cites wider POS interoperability and PAPSS payments.
 
 </div>
 
@@ -596,6 +642,20 @@ A UNDP appraisal committee recommended on 14 December 2026 that Sierra Leone's p
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Felei TechCity, Tikonko special economic zone</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[One Orange, One Salone: Schools, Mothers and Youth at the Heart of Orange Sierra Leone’s 2026](https://sierraloaded.sl/local/one-orange-schools-mothers-youth-orange-2026/)** — SierraLoaded, 30 December 2026
+
+Company year recap: digital centre planned for 150 persons with disabilities; Orange Village at Felei Tech City.
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
@@ -615,6 +675,34 @@ A UNDP appraisal committee recommended on 14 December 2026 that Sierra Leone's p
 **[120 university students graduate from Sierra Leone’s Learn2Earn Programme to pursue online work](https://techreviewafrica.com/news/9046/120-university-students-graduate-from-sierra-leones-learn2earn-programme-to-pursue-online-work)** — Tech Review Africa, 27 December 2026
 
 Sierra Leone's Learn2Earn digital freelancing programme has graduated 120 university students from its third and fourth cohorts. The communication ministry runs the four-week course with support from UNICEF and the International Trade Centre.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital training centre for persons with disabilities (Orange and ActionAid)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[One Orange, One Salone: Schools, Mothers and Youth at the Heart of Orange Sierra Leone’s 2026](https://sierraloaded.sl/local/one-orange-schools-mothers-youth-orange-2026/)** — SierraLoaded, 30 December 2026
+
+Summarised under [Innovation ecosystem](#innovation-ecosystem).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Programme for Inclusive Employment (Dorothy Springer Trust)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Dorothy Springer Trust, 10 Partners Join Forces on Jobs for Youths with Disabilities](https://sierraloaded.sl/news/dorothy-springer-organisations-disabilities/)** — SierraLoaded, 31 December 2026
+
+Ten organisations join Dorothy Springer Trust on digital and vocational training for youths with disabilities.
 
 </div>
 
