@@ -16,7 +16,7 @@ Corpus is written by AI models (Claude), working to fixed rules. A model can sta
 - **The full text is kept.** We store the exact words of every source when it is collected, so any claim can be checked against what the source said. The text is kept privately for copyright reasons; the site publishes the link, the classification and our summary.
 - **A link that dies is not a lost source.** We check every link regularly and replace a dead one with an archived copy where one exists. [Dead links](../../catalogue/dead-links/) explains how.
 
-## Striving for comprehensive
+## Striving for comprehensiveness
 
 We aim to hold everything publicly available on Africa's digital transformation. We are not there yet, so we keep looking for what we have missed.
 

@@ -1,6 +1,6 @@
 ## 1 January 2027
 
-- [Quality assurance](/methodology/quality-assurance/#striving-for-comprehensive) now explains how we look for sources we have missed: a monthly check against other organisations' reports, and a nightly attempt to fetch what is missing. Readers can see what we aim to hold and where cover is weakest.
+- [Quality assurance](/methodology/quality-assurance/#striving-for-comprehensiveness) now explains how we look for sources we have missed: a monthly check against other organisations' reports, and a nightly attempt to fetch what is missing. Readers can see what we aim to hold and where cover is weakest.
 - [Sector systems](/datasets/sector-systems/) joins the health and education systems tables in one, with filters for sector and for what a system does in terms both sectors share, and the date and nature of each row's last update. The [charts](/datasets/sector-systems/charts/) are on one page, with a new one comparing the two sectors; old links still work.
 
 ## 31 December 2026
