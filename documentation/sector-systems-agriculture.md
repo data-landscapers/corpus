@@ -76,13 +76,13 @@ No column belongs to one sector, so these are values added and one shared set.
 
 ## What was found
 
-Collected and read a second time on 1 January 2027: 809 systems, 533 in use or rolling out. In use or rolling out: land registration in 40 countries, fisheries in 38, prices and markets in 34, a cadastre in 32, a farmer register in 28, irrigation in 7. Nigeria has 64 rows, most of them one state's land system. Supplier is named for 106 of the 533, funder for 146, and the World Bank is the funder named most.
+Collected and read a second time on 1 January 2027: 809 systems, 533 in use or rolling out. In use or rolling out: land registration in 40 countries, fisheries in 38, prices and markets in 34, a cadastre in 32, a farmer register in 28, irrigation in 7. Nigeria has 64 rows, most of them one state's land system. Supplier is named for 106 of the 533, funder for 147, and the World Bank is the funder named most.
 
 **A farm project hides its system.** The funder's papers name the project, and the system under it often has no name of its own. Where a source named a project as the payer, we looked up who finances the project.
 
 **Least found**: farm credit and insurance, produce traceability and irrigation. Each may be run by a bank, an exporter or a scheme that publishes little.
 
-Second readers most often removed a manager inferred from a launch, a training or a partner's support, a publication date given as latest evidence, and high confidence resting on one source. They also lowered systems from in use to planned where a source showed only a launch.<!-- internal --> A training workshop in ARIS, EMA-i or GeNS is not use of it: several rows fell on that.
+Second readers most often removed a manager inferred from a launch, a training or a partner's support, a publication date given as latest evidence, and high confidence resting on one source. They also lowered systems from in use to planned where a source showed only a launch.<!-- internal --> A training workshop in ARIS, EMA-i or GeNS is not use of it: several rows fell on that. The 206 offers from held records were then each opened: 83 confirmed in full or part, 123 refused, 87 cells filled. Five accepted values had already been struck by a second reader, and were refused: compare offers with the verdicts before joining.
 
 `prep/sector-systems-agriculture/` holds the briefs, each country's evidence and both readers' verdicts. Windows treats `missed.md` and `MISSED.md` as one file: one overwrote the other.<!-- /internal -->
 
