@@ -2,32 +2,34 @@
 type: doc
 reader: cc
 title: The recall test — how much of what others cite the store holds
-last_reviewed: 2026-12-31
+last_reviewed: 2027-01-01
 ---
 
 # The recall test
 
 *(Strategic review 9, R224, 31 December 2026.)* Rows: `lookups/recall-test.csv`.
 
-**`raw/` holds 125 of the 630 African sources that ten independent reports cite: 20 %.** Counting a source once however many reports cite it, 112 of 612.
+**`raw/` held 107 of the 405 public, in-scope African sources that ten independent reports cite: 26 %.** The claim under test is that Corpus holds everything *publicly available* on its subject *(Bill, 2027-01-01)*. The first count, 125 of 630 (20 %), tested something else: it included general law, paywalled papers, home pages and repeats.
 
-| Class | Cited | Held | Share |
+| Class | Public, in scope | Held | Share |
 |---|---|---|---|
-| Policies and strategies | 89 | 54 | 61 % |
-| Laws and regulations | 33 | 16 | 48 % |
-| Regulators, central banks, statistics offices | 18 | 4 | 22 % |
-| Organisations' own pages | 136 | 17 | 12 % |
-| Research | 201 | 25 | 12 % |
-| Funders and multilaterals (one evaluation with them) | 76 | 5 | 7 % |
-| News | 77 | 4 | 5 % |
+| Policies and strategies | 59 | 43 | 73 % |
+| Laws and regulations | 19 | 13 | 68 % |
+| Regulators, central banks, statistics offices | 14 | 4 | 29 % |
+| Organisations' own pages | 74 | 17 | 23 % |
+| Research | 143 | 22 | 15 % |
+| Funders and multilaterals (one evaluation with them) | 30 | 4 | 13 % |
+| News | 66 | 4 | 6 % |
 
-**By year of the cited source**: before 2019, 21 %; 2019 to 2022, 23 %; 2023, 28 %; 2024, 11 %; 2025, 24 %; 2026, 2 of 6; undated, 13 %. Age is not the gap; class is.
+**The `ruling` column**, one per row: `held`; `public` (missing, in scope, free to read); `out of scope` (139); `not a document` (39: home pages, live counters, data portals); `repeat` (22); `paywalled` (21); `no longer online` (4, with no archive copy). Scope is the charter's, in doubt admitted, and applied to held and missing alike: three held rows left the count.
+
+**The missing are being collected**: the first batch went to the 1 January 2027 sweep, the rest is housekeeping job 333. The published score stays the one from before collection.
 
 ## Lists first
 
-1. **Research.** The largest gap, 176 sources, and a free index covers it: R225.
+1. **Research.** The largest gap, 121 sources, and a free index covers it: R225.
 2. **Funder and multilateral documents.** The lowest share of any class a list can cover. The World Bank, UNCTAD, UNECA and AfDB each publish an index.
-3. **Regulators' reporting.** Eighteen sources is thin evidence, but the class is finite, 54 countries by three bodies, and most of it recurs yearly.
+3. **Regulators' reporting.** Fourteen sources is thin evidence, but the class is finite, 54 countries by three bodies, and most of it recurs yearly.
 
 Laws and strategies come next. More than half are held, and those missing are mostly older instruments. News is left to the sweeps: what is missing is old trade press, and it would change nothing the wiki can say.
 
@@ -37,7 +39,7 @@ World Bank, *Mauritania Digital Economy Country Assessment* (2025), 39 African s
 
 ## Limits
 
-- **Not everything cited is in scope.** The UNCTAD paper cites trade finance and the Uganda paper clinical studies, neither of which passes the charter's test. Without UNCTAD the share is 21 %.
+- **Scope and access were ruled in one pass by one reader**, from titles, a fetch and OpenAlex's open-access status. A site that refuses a robot counts as public. Some 40 rows with no address count as public and missing, which may understate the share.
 - **Matching** was by address, then title; laws, strategies, regulators and funders were matched again by country and the doubtful ones read. Research, news and web pages had no second pass, so their shares may be slightly low.
 - A different edition counts as not held.
 - Sonnet extracted the reference lists and classed them; the classes were not checked row by row.

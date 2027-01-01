@@ -236,11 +236,15 @@ def coverage_languages(data: Data) -> str:
 
 
 def recall(data: Data) -> str:
-    """Of the African sources ten independent reports cite, how many the store holds (R224)."""
+    """Of the public, in-scope African sources ten independent reports cite, how many the store holds (R224).
+
+    Only rows ruled `held` or `public` count; the other rulings are in documentation/recall-test.md."""
     names = {"law": "Laws and regulations", "strategy": "Policies and strategies", "regulator": "Regulators, central banks, statistics offices",
              "web": "Organisations' own pages", "research": "Research", "funder": "Funders and multilaterals", "news": "News"}
     n, held = collections.Counter(), collections.Counter()
     for r in rows_of(RECALL):
+        if r["ruling"] not in ("held", "public"):
+            continue
         k = r["class"] if r["class"] in names else "funder"      # one evaluation
         n[k] += 1
         held[k] += int(r["held"])
@@ -248,7 +252,7 @@ def recall(data: Data) -> str:
     rows.append(("All", sum(held.values()), sum(n.values())))
     body = "".join(f'<tr><td>{escape(a)}</td><td class="num">{c:,}</td><td class="num">{h:,}</td>'
                    f'<td class="num stat-total">{escape(pct(h, c))}</td></tr>' for a, h, c in rows)
-    return ('<div class="stat-table"><table><thead><tr><th>Source</th><th class="num">Cited</th><th class="num">Held</th>'
+    return ('<div class="stat-table"><table><thead><tr><th>Kind of source</th><th class="num">Public and in scope</th><th class="num">Held</th>'
             f'<th class="num">Share</th></tr></thead><tbody>{body}</tbody></table></div>')
 
 

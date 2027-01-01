@@ -34,6 +34,12 @@ The language of the text held.
 
 <!-- stat: coverage-languages -->
 
+## How complete is the corpus?
+
+We aim to hold everything publicly available on Africa's digital transformation. To test that, we listed every African source cited by ten independent reports published in 2025 and 2026. After removing repeats, home pages and live data pages, sources on other subjects, those behind a paywall and those no longer online, 405 were left. This is how many of them we held on 31 December 2026, before we began collecting the missing ones.
+
+<!-- stat: recall -->
+
 ## Country acquisitions
 
 Top 15 countries by documents published over six months. A document about several countries counts under each. Documents dated only to a year are left out.
