@@ -3,9 +3,9 @@ title: Togo — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: TGO
-ledger_rows: 45
-not_held: 12
-record: 219014e63361
+ledger_rows: 49
+not_held: 11
+record: 818060a8f84d
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -26,6 +26,8 @@ record: 219014e63361
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
 </nav>
@@ -421,6 +423,8 @@ The West African Development Bank (BOAD) confirmed on 26 December 2026 a ransomw
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#registries">Registries</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
@@ -500,6 +504,14 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Protection sociale : le Registre social des personnes et des ménages entre dans sa phase pilote](https://www.togofirst.com/fr/services-publics/3112-21069-protection-sociale-le-registre-social-des-personnes-et-des-menages-entre-dans-sa-phase-pilote)** — Togo First, 31 December 2026
+
+Pilot from 13 December 2026 in Kara: biometric enrolment of at least 1,000 households holding a unique ID number.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -544,6 +556,20 @@ WACREN, Eko-Konnect and DAASI International have started work on BonafID. It is 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">e-ID online authentication service</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Protection sociale : le Registre social des personnes et des ménages entre dans sa phase pilote](https://www.togofirst.com/fr/services-publics/3112-21069-protection-sociale-le-registre-social-des-personnes-et-des-menages-entre-dans-sa-phase-pilote)** — Togo First, 31 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
+
+</div>
+
 ### Digital Payments and Fintech
 
 <div class="monthly-story" markdown="1">
@@ -569,6 +595,36 @@ Summarised under [Connectivity](#connectivity).
 **[Un nouveau marché pour les opérateurs téléphoniques](https://www.republicoftogo.com/toutes-les-rubriques/eco-finance/un-nouveau-marche-pour-les-operateurs-telephoniques)** — République Togolaise, 25 December 2026
 
 Togolese Moov Money subscribers can now invest by phone in four mutual funds managed by NSIA Asset Management. Investments start at 1,000 FCFA, with a daily ceiling of 10 million FCFA.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">WAEMU instant payment platform, Togolese participation</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Togo : le paiement mobile et les virements instantanés gagnent du terrain](https://lenouveaureporter.com/togo-le-paiement-mobile-et-les-virements-instantanes-gagnent-du-terrain/)** — Le Nouveau Reporter, 1 January 2027
+
+409.7m e-money operations worth CFA 4,435.3bn in 2025; 3.9m PI-SPI users in Togo by end October 2026.
+
+</div>
+
+</div>
+
+### Registries
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National social registry</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Protection sociale : le Registre social des personnes et des ménages entre dans sa phase pilote](https://www.togofirst.com/fr/services-publics/3112-21069-protection-sociale-le-registre-social-des-personnes-et-des-menages-entre-dans-sa-phase-pilote)** — Togo First, 31 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 </div>
 
@@ -803,6 +859,28 @@ Nine Togolese education technology start-ups entered incubation on 7 December 20
 **[Togo certifies 112 digital skills trainees in Data Science and IT Support](https://www.techreviewafrica.com/news/8864/togo-certifies-112-digital-skills-trainees-in-data-science-and-it-support)** — Tech Review Africa, 16 December 2026
 
 The University of Kara and the Institut Superieur Mgr Bakpessi certified 112 digital-skills trainees in Togo. Of these, 82 certifications were in data science and 30 in IT support.
+
+</div>
+
+</div>
+
+## Inclusion
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
+<a href="#access-to-services">Access to services</a>
+</nav>
+
+### Access to services
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Financial-inclusion rate, corrected for people holding several accounts</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Togo : le paiement mobile et les virements instantanés gagnent du terrain](https://lenouveaureporter.com/togo-le-paiement-mobile-et-les-virements-instantanes-gagnent-du-terrain/)** — Le Nouveau Reporter, 1 January 2027
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
