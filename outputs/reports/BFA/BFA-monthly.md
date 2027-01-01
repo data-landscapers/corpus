@@ -1,14 +1,14 @@
 ---
-title: Burkina Faso — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Burkina Faso — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: BFA
-ledger_rows: 70
+ledger_rows: 59
 not_held: 5
-record: 8124ed743acb
+record: c17cd8b0ac44
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -20,8 +20,6 @@ record: 8124ed743acb
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#digitalisation">Digitalisation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -76,6 +74,20 @@ Burkina Faso's digital transition ministry reported 83% physical execution of it
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Decree on the organisation of the digital transition ministry</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Burkina Faso : Compte rendu du Conseil des ministres du jeudi 31 décembre 2026](https://lefaso.net/Burkina-Faso-Compte-rendu-du-Conseil-des-ministres-du-jeudi-31-decembre-2026)** — leFaso.net, 31 December 2026
+
+Social media bill, passenger data decree, ministry reorganisation and AI roadmap, 31 December 2026.
+
+</div>
+
+</div>
+
 ### Legislation and regulation
 
 <div class="monthly-story" markdown="1">
@@ -104,6 +116,36 @@ Burkina Faso's bill-vetting committee received a preliminary draft law on social
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Burkina Faso : Compte rendu du Conseil des ministres du jeudi 31 décembre 2026](https://lefaso.net/Burkina-Faso-Compte-rendu-du-Conseil-des-ministres-du-jeudi-31-decembre-2026)** — leFaso.net, 31 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le gouvernement a adopté un projet de loi pour encadrer les réseaux sociaux et les plateformes numériques](https://www.sidwaya.info/2026/12/31/le-gouvernement-a-adopte-un-projet-de-loi-pour-encadrer-les-reseaux-sociaux-et-les-plateformes-numeriques/)** — Sidwaya, 31 December 2026
+
+Bill sets platform and user duties, content reporting, child protection and sanctions; regulator's powers widened.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Decree designating anti-money-laundering supervisors</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Burkina Faso : Compte rendu du Conseil des ministres du jeudi 31 décembre 2026](https://lefaso.net/Burkina-Faso-Compte-rendu-du-Conseil-des-ministres-du-jeudi-31-decembre-2026)** — leFaso.net, 31 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
 </div>
 
 ### Data protection
@@ -114,97 +156,37 @@ Burkina Faso's bill-vetting committee received a preliminary draft law on social
 
 <div class="bulletin-item" markdown="1">
 
-**[ARCOD : Les dix membres du collège des conseillers nommés](https://lefaso.net/spip.php?article150924=)** — leFaso.net, 20 November 2026
-
-Burkina Faso's Council of Ministers named the ten councillors of the first college of ARCOD, the merged media and personal-data regulator, on 19 November 2026. Four come from the former Conseil supérieur de la communication and six are new. Organic law of 3 August 2026 sets non-renewable five-year terms.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[ARCOD : Les nouveaux membres prêtent serment et s’apprêtent à entrer en fonction](https://burkina24.com/2026/12/04/arcod-les-nouveaux-membres-pretent-serment-et-sappretent-a-entrer-en-fonction/)** — Burkina24, 4 December 2026
 
 The members of ARCOD took their oath before the Constitutional Council in Ouagadougou on 4 December 2026 and took office. ARCOD is the authority formed by merging Burkina Faso's media regulator and its personal-data commission. Its president named the reorganisation of its services as a first priority.
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Burkina Faso : Compte rendu du Conseil des ministres du jeudi 31 décembre 2026](https://lefaso.net/Burkina-Faso-Compte-rendu-du-Conseil-des-ministres-du-jeudi-31-decembre-2026)** — leFaso.net, 31 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Decree on advance passenger information and passenger name records</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Burkina Faso : Compte rendu du Conseil des ministres du jeudi 31 décembre 2026](https://lefaso.net/Burkina-Faso-Compte-rendu-du-Conseil-des-ministres-du-jeudi-31-decembre-2026)** — leFaso.net, 31 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
 </div>
 
 ### Regional collaboration
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Confederation of Sahel States Year II digital roadmap</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Numérique dans l’espace AES: la feuille de route de l’An II adoptée](https://www.sidwaya.info/2026/11/05/numerique-dans-lespace-aes-la-feuille-de-route-de-lan-ii-adoptee/)** — Sidwaya, 5 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-The Alliance of Sahel States adopted the digital deliverables of its Confederation's Year II roadmap in Ouagadougou on 5 November 2026. Sixteen of 18 deliverables were finalised. A confederal network operations centre is due by 31 December 2028. Interconnection legal and tariff frameworks are to be harmonised by 30 June 2027. National cybersecurity response teams are to be funded from universal-service funds and regulatory fees.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">WAEMU feasibility study of a regional satellite network</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Télécommunication dans l’espace UEMOA : les acteurs réfléchissent sur les enjeux de la digitalisation](https://www.sidwaya.info/2026/11/23/telecommunication-dans-lespace-uemoa-les-acteurs-reflechissent-sur-les-enjeux-de-la-digitalisation/)** — Sidwaya, 23 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-Telecom operators of the West African Economic and Monetary Union (UEMOA) met in Ouagadougou on 23-26 November 2026. The 17th COFTEL conference focused on low-orbit (LEO) satellite networks and digital sovereignty. A UEMOA commissioner said a firm will be hired in 2027 to study a regional satellite network.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Télécommunications dans l’UEMOA : Les acteurs plaident pour une intégration encadrée des satellites en orbite basse](https://lequotidien.mr/telecommunications-dans-luemoa-les-acteurs-plaident-pour-une-integration-encadree-des-satellites-en-orbite-basse/)** — Le Quotidien (Mauritania), 24 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-The WAEMU Commission plans to hire consultants from early 2027 to study a satellite network of its own. The plan was reported at COFTEL's general assembly in Ouagadougou, 23-26 November 2026. Operators and regulators there asked that low-orbit satellite operators carry the same licensing, tax and data-protection duties as local ones.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Confederation of Sahel States framework convention on digital and postal cooperation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AES : Le Burkina Faso, le Mali et le Niger valident une convention de coopération dans le numérique et la poste](https://burkina24.com/2026/11/27/aes-le-burkina-faso-le-mali-et-le-niger-valident-une-convention-de-cooperation-dans-le-numerique-et-la-poste/)** — Burkina24, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-Ministers for digital affairs and posts of Burkina Faso, Mali and Niger validated a draft framework convention on cooperation in these fields in Ouagadougou on 27 November 2026. It would give the three Alliance of Sahel States members a legal framework for cooperation. It aims at interconnecting their digital and postal platforms and building a secure digital space.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[AES : Les ministres du numérique valident une convention-cadre de coopération entre les trois pays](https://lefaso.net/spip.php?article151103=)** — leFaso.net, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-The digital ministers of Burkina Faso, Mali and Niger approved a draft digital and postal cooperation agreement in Ouagadougou on 27 November 2026. It covers shared infrastructure, cybersecurity, joint purchasing and joint talks with firms such as Starlink. The Sahel States' heads of state are to sign it.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[L'AES se dotent d’un cadre commun de coopération dans le Numérique et les Postes](https://www.wakatsera.com/laes-se-dotent-dun-cadre-commun-de-cooperation-dans-le-numerique-et-les-postes/)** — Wakat Séra, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-The digital ministers of Burkina Faso, Mali and Niger approved a draft framework convention on digital and postal cooperation in Ouagadougou on 27 November 2026; the heads of state are still to sign it. It covers shared digital infrastructure, connectivity, cybersecurity, e-government, AI and training. It also covers postal network interconnection and the PosTransfer money-transfer platform. A technical committee of the Alliance of Sahel States is to prepare implementing conventions.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Communiqué final de la troisième session ordinaire du Collège des Chefs d'État de la Confédération des États du Sahel](https://aconews.net/confederation-aes-le-communique-final-de-la-troisieme-session-ordinaire-du-college-des-chefs-detat/)** — Aconews, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
-
-At their summit in Ouagadougou on 23 December 2026, the leaders of Mali, Burkina Faso and Niger welcomed free mobile roaming and draft instruments on ICT and postal cooperation. They urged ministers to speed their signature and ratification.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -224,11 +206,11 @@ Algeria has proposed inviting Benin, Burkina Faso, Cameroon, the Central African
 
 <p class="monthly-story__name">AES free-roaming protocol</p>
 
-<div class="bulletin-item bulletin-item--xref" markdown="1">
+<div class="bulletin-item" markdown="1">
 
 **[Communiqué final de la troisième session ordinaire du Collège des Chefs d'État de la Confédération des États du Sahel](https://aconews.net/confederation-aes-le-communique-final-de-la-troisieme-session-ordinaire-du-college-des-chefs-detat/)** — Aconews, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
 
-Summarised under [Regional collaboration](#regional-collaboration).
+At their summit in Ouagadougou on 23 December 2026, the leaders of Mali, Burkina Faso and Niger welcomed free mobile roaming and draft instruments on ICT and postal cooperation. They urged ministers to speed their signature and ratification.
 
 </div>
 
@@ -237,6 +219,20 @@ Summarised under [Regional collaboration](#regional-collaboration).
 **[Sommet de Ouagadougou : L’AES dégage 15 grandes priorités pour bâtir la fédération](https://www.linfodrome.com/international/129153-sommet-de-ouagadougou-l-aes-degage-15-grandes-priorites-pour-batir-la-federation)** — Linfodrome, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
 
 Burkina Faso, Mali and Niger adopted 15 priorities at the Alliance of Sahel States summit in Ouagadougou on 23 December 2026. They include ending mobile roaming charges between members, developing confederal media and acting against disinformation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Confederation of Sahel States framework convention on digital and postal cooperation</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Communiqué final de la troisième session ordinaire du Collège des Chefs d'État de la Confédération des États du Sahel](https://aconews.net/confederation-aes-le-communique-final-de-la-troisieme-session-ordinaire-du-college-des-chefs-detat/)** — Aconews, 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
+
+Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
@@ -312,14 +308,6 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 <div class="bulletin-item" markdown="1">
 
-**[Disclosable Restructuring Paper - Burkina Faso Digital Acceleration Project (P177022)](https://documents1.worldbank.org/curated/en/099110226121071399/pdf/P177022-b6978c25-fc5b-4285-867e-1f5ecad3c2a0.pdf)** — World Bank, 2 November 2026
-
-A World Bank restructuring paper proposes moving EUR 20.2 million within Burkina Faso's digital credit to rural connectivity subsidies. The target would double from 500 to 1,000 underserved localities, with the credit total and the 2028 closing date unchanged. The paper puts disbursement at 12.5% and cites delays in procurement and other work.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Burkina Faso, World Bank Move to Accelerate Stalled $150M Digital Project](https://www.ecofinagency.com/news-digital/0812-61618-burkina-faso-world-bank-move-to-accelerate-stalled-150m-digital-project)** — Ecofin Agency, 8 December 2026
 
 The World Bank and Burkina Faso are trying to speed up a US$150 million digital project slowed by procurement delays. About 12.5% had been disbursed by mid-2026. A November 2026 restructuring doubled the rural connectivity target to 1,000 communities and moved about US$23.6 million within the project.
@@ -341,34 +329,6 @@ The World Bank and Burkina Faso are trying to speed up a US$150 million digital 
 </nav>
 
 ### Connectivity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">New public-administration network</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Compte rendu du Conseil des ministres du jeudi 5 novembre 2026](https://burkina24.com/2026/11/05/compte-rendu-du-conseil-des-ministres-du-jeudi-5-novembre-2026/)** — Burkina24, 5 November 2026
-
-Burkina Faso's Council of Ministers adopted two decrees on 5 November 2026. One creates the foundational identification system and a national register of the unique identifier. The other designates the Ministry of Digital Transition to enrol people and issue the identifier until the competent body is operational. The council also approved CFA 15,463,900,000 of state-funded ministry projects, including a new administration network in Ouagadougou and Bobo-Dioulasso.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Internet subscriptions, fixed and mobile</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Semaine du numérique : Le Burkina Faso place la souveraineté technologique au cœur de la 21e édition](https://lefaso.net/spip.php?article151010=)** — leFaso.net, 24 November 2026
-
-Burkina Faso's Prime Minister opened the 21st Semaine du numérique in Ouagadougou on 24 November 2026, under a technological-sovereignty theme. He named control of infrastructure and data, simpler public services and secure, inclusive digitalisation as government priorities. He put internet subscriptions in Q2 2026 at 328,764 fixed and 20,439,942 mobile.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -430,20 +390,6 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Moov Africa Burkina data centre</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burkina Faso : La 21e Semaine du Numérique s’ouvre avec un accent sur la transformation digitale sécurisée et inclusive](https://digitalmagazine.bf/2026/11/28/burkina-faso-la-21e-semaine-du-numerique-souvre-avec-un-accent-sur-la-transformation-digitale-securisee-et-inclusive/)** — Digital Magazine Burkina, 28 November 2026
-
-Digital Magazine Burkina reported on 28 November 2026 on the opening of the 21st Digital Week on 24 November, themed on technological sovereignty. Moov Africa Burkina announced an in-country data centre and about 800 sites. It also announced internet price cuts of up to 65% and a 4G phone at 20,000 FCFA.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Data repatriation programme</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -451,6 +397,14 @@ Digital Magazine Burkina reported on 28 November 2026 on the opening of the 21st
 **[Burkina Faso : 83 % d’exécution du programme numérique en 2026, le gouvernement accélère la transformation digitale](https://voxsahel.com/?p=4612)** — Vox Sahel, 29 December 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Souveraineté numérique : Plus de 50 % des données hébergées à l’étranger rapatriées au Burkina Faso](https://lefaso.net/Souverainete-numerique-Plus-de-50-des-donnees-hebergees-a-l-etranger-rapatriees)** — leFaso.net, 31 December 2026
+
+Over half of Burkina Faso's data hosted abroad reported moved to two government data centres.
 
 </div>
 
@@ -473,34 +427,6 @@ UNDP is seeking quotations in Burkina Faso to supply and install a shared high-p
 </div>
 
 ### Cybersecurity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National security operations centre (SOC)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cybersécurité : le Niger sollicite l’expérience du Burkina Faso pour son SOC national](https://www.wearetech.africa/fr/fils/actualites/tech/cybersecurite-le-niger-sollicite-l-experience-du-burkina-faso-pour-son-soc-national)** — wearetech.africa, 3 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NER/NER-monthly.html" title="NER">Niger</a>
-
-A Nigerien delegation led by Mohamed Ghadfi, deputy secretary-general of the communications ministry, visited Burkina Faso's information-security agency ANSSI-BF from 2 to 6 November 2026. The study mission prepares Niger's national Security Operations Centre. Niger's government created its Centre national de cybersécurité by decree in October 2025.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cybercrime victims and losses, October 2026</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burkina : 261 millions FCFA perdus dans la cybercriminalité en octobre](https://fr.apanews.net/security/burkina-261-millions-fcfa-perdus-dans-la-cybercriminalite-en-octobre/)** — APAnews, 23 November 2026
-
-Burkina Faso's Ministry of Security said cybercrime caused 956 victims and losses above FCFA 261 million in October 2026. It recorded 615 ICT-enabled frauds, with mobile-money scams the largest group at 263 victims and over FCFA 104 million. The ministry reported 21 arrests, of whom 15 have been referred to court.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -590,66 +516,6 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Loi 027-2024 on unique identification and its enrolment decree</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Compte rendu du Conseil des ministres du jeudi 5 novembre 2026](https://burkina24.com/2026/11/05/compte-rendu-du-conseil-des-ministres-du-jeudi-5-novembre-2026/)** — Burkina24, 5 November 2026
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Unique electronic identifier</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Opération d’enregistrement de masse de l’identifiant unique : Le Capitaine Ibrahim TRAORÉ lance l’opération d’enrôlement](https://www.sidwaya.info/2026/11/11/operation-denregistrement-de-masse-de-lidentifiant-unique-le-capitaine-ibrahim-traore-lance-loperation-denrolement/)** — Sidwaya, 11 November 2026
-
-Burkina Faso's President launched mass enrolment in the electronic unique identifier register in Ouagadougou on 11 November 2026. Each person receives a free, random 12-digit number after photograph, fingerprint and iris capture at 160 sites and by mobile teams. The digital transition ministry says it replaces no existing identity document.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Registre de l'identifiant unique : Le Burkina Faso engage l'identification de sa population](https://lefaso.net/spip.php?article150706=)** — leFaso.net, 11 November 2026
-
-Burkina Faso launched mass enrolment in its Unique Identifier Register on 11 November 2026, Lefaso.net reported. Every resident, including foreigners in transit, is to receive an electronic identifier. Enrolment captures ten fingerprints and both irises. A pilot enrolled over 16,000 people, and a first count is due at the end of December 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burkina Faso – Enrôlement biométrique de masse : 2 400 agents déployés sur près de 12 000 sites](https://africa24tv.com/burkina-faso-enrolement-biometrique-de-masse-2-400-agents-deployes-sur-pres-de-12-000-sites/)** — Africa24 TV, 22 November 2026
-
-Burkina Faso began a mass biometric enrolment on 11 November 2026 to give each resident from age 5 a free twelve-digit unique identifier. The government is deploying 2,400 enrolment agents across about 12,000 planned sites, with a first batch of 966 biometric kits. A pilot had registered more than 16,000 people. Officials said the data will be hosted in the country.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burkina : 1 449 volontaires formés pour réussir l'enrôlement national](https://libreinfo.net/burkina-1-449-volontaires-formes-pour-reussir-lenrolement-national/)** — Libreinfo.net, 23 November 2026
-
-Burkina Faso's digital transition ministry began training 1,449 volunteers on 19 November 2026 for the national unique identifier enrolment, with the course running to 27 November. They are 483 supervisors and 966 kit operators recruited through the national volunteer programme. Minister Aminata Zerbo visited the training on 22 November.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burkina/Registre de l'identifiant unique : Le Nando ouvre la marche des opérations d'enrôlement](https://lefaso.net/spip.php?article151223)** — leFaso.net, 2 December 2026
-
-On 2 December 2026 Burkina Faso opened mass enrolment in the unique identifier register in the Nando region. The digital transition minister, Aminata Zerbo, chaired the ceremony in Koudougou. The president launched the national enrolment in Ouagadougou on 11 November 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Birth certificate as a condition of primary-school enrolment</p>
 
 <div class="bulletin-item" markdown="1">
@@ -662,21 +528,21 @@ The Norwegian Refugee Council published a briefing note on legal identity for di
 
 </div>
 
-### Digital Payments and Fintech
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Certified electronic invoice</p>
+<p class="monthly-story__name">Unique electronic identifier</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Communiqué DGI : Facturation électronique certifiée obligatoire pour les grandes entreprises dès le 1er janvier 2027](https://burkina24.com/2026/11/04/communique-dgi-facturation-electronique-certifiee-obligatoire-pour-les-grandes-entreprises-des-le-1er-janvier-2027-2/)** — Burkina24, 4 November 2026
+**[Burkina/Registre de l'identifiant unique : Le Nando ouvre la marche des opérations d'enrôlement](https://lefaso.net/spip.php?article151223)** — leFaso.net, 2 December 2026
 
-Burkina Faso's tax directorate (DGI) announced that from 1 January 2027 large and medium enterprises must issue every invoice through a certified electronic invoicing system (SECeF). The rule rests on article 564-2 of the Code général des impôts. Suppliers face fines per invoice and possible closure; clients may lose their VAT deduction.
+On 2 December 2026 Burkina Faso opened mass enrolment in the unique identifier register in the Nando region. The digital transition minister, Aminata Zerbo, chaired the ceremony in Koudougou. The president launched the national enrolment in Ouagadougou on 11 November 2026.
+
+</div>
 
 </div>
 
-</div>
+### Digital Payments and Fintech
 
 <div class="monthly-story" markdown="1">
 
@@ -746,37 +612,7 @@ Flutterwave reported a disruption to mobile money payments in Burkina Faso on 29
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Online business creation requests</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[CEFORE : Préparer votre création d'entreprise](https://creerentreprise.me.bf/)** — Maison de l'Entreprise du Burkina Faso (CEFORE), 13 November 2026
-
-Burkina Faso's business registration centre CEFORE runs an online guide to starting a business. It asks founders to check that a trade name is available and then prepare their documents. It sets out the choice between a sole proprietorship and a company such as a SARL, SA or SAS.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Civil-registration platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Modernisation de l’état civil : À Koudougou, l’ALP au cœur des réalités administratives, judiciaires et sanitaires](https://www.assembleenationale.bf/996)** — Assemblée législative du peuple, 24 November 2026
-
-A Burkina Faso parliamentary mission on civil registration was shown the VENEEM platform in Koudougou in November 2026. The platform holds digitised acts from 1959 to 2023. Koudougou's high court receives about 2,000 late-registration requests a year and issued 1,476 rulings in January-October 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Modernisation de l’état civil : À Réo, Ténado et Poa, la digitalisation face aux défis de sa mise en œuvre](https://www.assembleenationale.bf/997)** — Assemblée législative du peuple, 24 November 2026
-
-Burkina Faso's parliament reported on 24 November 2026 that the VENEEM civil-registration platform sits idle in Réo. The commune lacks reliable internet, and staff in secondary centres still work on paper. Ténado's civil-status office has three staff, and Poa's digitised registers are not yet used on any platform.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -805,28 +641,6 @@ The African Development Bank Group approved US$107.2 million in budget support f
 </div>
 
 ### Other GovTech and e-Gov
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Administrative procedures live online</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Innovation et technologie : la 21e édition de la Semaine du numérique ouverte](https://www.sidwaya.info/2026/11/25/innovation-et-technologie-la-21e-edition-de-la-semaine-du-numerique-ouverte/)** — Sidwaya, 25 November 2026
-
-Burkina Faso's Prime Minister opened the 21st Semaine du numérique in Ouagadougou on 24 November 2026, under the theme of technological sovereignty. He said two modular government data centres were completed in 2025, 146 of 272 platforms launched since 2023 are operational, and 3,114 public sites are connected to the RESINA network. Ministers from Mali and Niger attended.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Burkina Faso : 83 % d’exécution du programme numérique en 2026, le gouvernement accélère la transformation digitale](https://voxsahel.com/?p=4612)** — Vox Sahel, 29 December 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -936,6 +750,20 @@ Burkina Faso's mines ministry launched six digital platforms on 22 December 2026
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Administrative procedures live online</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Burkina Faso : 83 % d’exécution du programme numérique en 2026, le gouvernement accélère la transformation digitale](https://voxsahel.com/?p=4612)** — Vox Sahel, 29 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">National postal tracking platform</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -948,32 +776,12 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 </div>
 
-## Digitalisation
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
-<a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
-</nav>
-
-### Digitalisation of sub-national government
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Maisons du citoyen (Zama Tchè)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Transformation numérique : les postes africaines se réinventent en relais des services publics](https://www.agenceecofin.com/actualites-numerique/2911-143883-transformation-numerique-les-postes-africaines-se-reinventent-en-relais-des-services-publics)** — Agence Ecofin, 29 November 2026
-
-Burkina Faso's minister for digital transition, Aminata Zerbo/Sabané, announced on 25 November 2026 a first phase of 50 Zama Tche citizen houses in 50 communes. She spoke at the 2027 budget hearing before the finance committee of the National Assembly. The houses are meant to turn post offices into access points for digital public and financial services. Agence Ecofin cites the GSM Association: 416 million people used mobile internet in Africa in 2024, 28% of the population.
-
-</div>
-
-</div>
-
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
 <a href="#ai">AI</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#ict-industry">ICT Industry</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
@@ -983,14 +791,6 @@ Burkina Faso's minister for digital transition, Aminata Zerbo/Sabané, announced
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Sahal African Language Data Platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burkina Faso’s Sahal Tech Partners with Old Rock Group to Develop African Language AI](https://techafricanews.com/2026/11/06/burkina-fasos-sahal-tech-partners-with-old-rock-group-to-develop-african-language-ai/)** — Tech Africa News, 6 November 2026
-
-Sahal Tech Innovation Labs of Burkina Faso signed an agreement with Old Rock Group in Ouagadougou on 2 November 2026 to build the Sahal African Language Data Platform. It starts with datasets and AI for Mooré, Dioula, Fulfuldé and Bambara. Old Rock is to support project structuring, infrastructure and training.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -1033,6 +833,36 @@ A second account of Burkina Faso's AI task force says the 40 experts work in fiv
 **[Innovations, conformité et gouvernance : la CIF couronne le champion régional du Hackathon d’innovations et adopte ses orientations 2027 à Lomé](https://croissanceafrique.com/innovations-conformite-et-gouvernance-la-cif-couronne-le-champion-regional-du-hackathon-dinnovations-et-adopte-ses-orientations-2027-a-lome/)** — Croissance Afrique, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
 
 The cooperative finance confederation CIF gave its regional hackathon prize to Yodi Score, a Togolese AI credit-scoring tool for microfinance. It is due a six-month pilot in Togo, Benin and Mali. Burkina Faso and Senegal would follow.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National AI roadmap 2026 to 2030</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Burkina Faso : Compte rendu du Conseil des ministres du jeudi 31 décembre 2026](https://lefaso.net/Burkina-Faso-Compte-rendu-du-Conseil-des-ministres-du-jeudi-31-decembre-2026)** — leFaso.net, 31 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+### ICT Industry
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Framework agreement with Horizon Industries for state IT equipment</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Burkina Faso : Compte rendu du Conseil des ministres du jeudi 31 décembre 2026](https://lefaso.net/Burkina-Faso-Compte-rendu-du-Conseil-des-ministres-du-jeudi-31-decembre-2026)** — leFaso.net, 31 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -1088,8 +918,6 @@ Young Burkinabè developers presented Kuilinga OS in Ouagadougou on 29 December 
 <a href="#literacy">Literacy</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#training-and-skills">Training and skills</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#research-institutions">Research institutions</a>
 </nav>
 
 ### Literacy
@@ -1112,20 +940,6 @@ Burkina Faso's communications regulator and the association EducommuniK opened a
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Public-finance training programme (DISMEFIP)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burkina/Économie : La DGI renforce les capacités de ses agents pour accélérer sa digitalisation](https://lefaso.net/spip.php?article150547)** — leFaso.net, 5 November 2026
-
-Burkina Faso's tax directorate began training more than 400 agents on 4 November 2026 in three digital systems: e-filing, certified e-invoicing and the online cadastre. Sessions are held in four cities. The DISMEFIP project, co-funded by Swiss cooperation and the government, pays for it.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Digital skilling output for 2026</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -1133,22 +947,6 @@ Burkina Faso's tax directorate began training more than 400 agents on 4 November
 **[Burkina Faso : 83 % d’exécution du programme numérique en 2026, le gouvernement accélère la transformation digitale](https://voxsahel.com/?p=4612)** — Vox Sahel, 29 December 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
-
-### Research institutions
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digit OACS research project on the digital transition of universities</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burkina Faso : Le projet Digit OACS lancé pour analyser la transition numérique dans les universités](https://lefaso.net/spip.php?article150452=)** — leFaso.net, 2 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
-
-A four-year research project on the digital transition of university work in Burkina Faso, Kenya and Nigeria was launched in Ouagadougou on 2 November 2026. Called Digit OACS, it is led by the Africa Multiple pole of excellence at Université Joseph Ki-Zerbo. German development cooperation provides about FCFA 200 million.
 
 </div>
 
@@ -1163,48 +961,6 @@ A four-year research project on the digital transition of university work in Bur
 </nav>
 
 ### Access to services
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Lafiako health complaints platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burkina/Santé : 'Lafiako', une plateforme numérique pour traiter les plaintes dans le système de santé](https://lefaso.net/spip.php?article150463)** — leFaso.net, 2 November 2026
-
-Burkina Faso's Ministry of Health has launched Lafiako, a digital platform for complaints, information requests and suggestions, leFaso.net reported on 2 November 2026. It covers public and private health facilities. Each request is logged and passed to the responsible body, with a target of an answer within ten days. The platform works alongside 108 reception services, the toll-free line 3535 and a WhatsApp number.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Financial inclusion rate</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Burkina : 44,2 milliards de FCFA mobilisés pour atteindre 90 % d'inclusion financière en 2031](https://lefaso.net/spip.php?article150583=)** — leFaso.net, 6 November 2026
-
-Burkina Faso's draft second national inclusive finance strategy, for 2027 to 2031, went to a validation workshop in Ouagadougou on 6 November 2026. It is costed at 44.2 billion CFA francs and targets 90% financial inclusion by 2031. ANPFI says inclusion reached 79.04% in 2023, above the 75% first target, and 81.8% at end 2025.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Second national inclusive finance strategy 2027-2031</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Burkina : 44,2 milliards de FCFA mobilisés pour atteindre 90 % d'inclusion financière en 2031](https://lefaso.net/spip.php?article150583=)** — leFaso.net, 6 November 2026
-
-Summarised under [Access to services](#access-to-services).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
