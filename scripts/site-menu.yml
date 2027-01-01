@@ -64,6 +64,8 @@
       url: https://corpus.data-landscapers.io/methodology/process-inventory/
     - label: Process Lookups
       url: https://corpus.data-landscapers.io/methodology/lookups/
+    - label: Sector Systems
+      url: https://corpus.data-landscapers.io/methodology/sector-systems/
     - label: Maturity Assessment
       url: https://corpus.data-landscapers.io/methodology/maturity/
     - label: Statistics

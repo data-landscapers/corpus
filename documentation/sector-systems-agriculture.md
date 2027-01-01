@@ -52,7 +52,7 @@ Extends `sector-systems.md`, whose rules on rows, status, owner, pieces and coll
 
 **Satellite work.** Research maps, prototypes and training workshops are out. A monitoring system needs a ministry or agency shown to be issuing something from it regularly.
 
-**States and provinces.** Where land is a state power, a state's system is a row: Nigeria above all, and Ethiopia's regions, South Africa's deeds offices being national. One row for each named state system with a source, with the state in `system_name`. A city's own land system is a row only where the city is the land authority.
+**States and provinces.** Where land is a state power, a state's system is a row: Nigeria's states above all, and Ethiopia's regions. One row for each named state system with a source, with the state in `system_name`. A city's own land system is a row only where the city is the land authority.
 
 **One product in many countries.** FAO, AU-IBAR, and the plant health secretariat (IPPC) supply the same tools to many: ARIS, IDEA, the generic ePhyto system. Each national use is a row, `product` carries the tool, and being on a supplier's list shows registration, not use.
 

@@ -1,0 +1,883 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Methodology — sector systems — Data Landscapers</title>
+<meta name="description" content="The rules behind the Sector systems dataset: what counts as a system, the system types for each sector, and how status is decided.">
+<link rel="canonical" href="https://corpus.data-landscapers.io/methodology/sector-systems/">
+<link rel="stylesheet" href="../../assets/css/main.css?v=c7777c77">
+<link rel="stylesheet" href="../../assets/css/corpus.css?v=592d7d90">
+<link rel="stylesheet" href="../../assets/css/methodology.css?v=54c93855">
+<link rel="icon" href="https://data-landscapers.io/assets/favicon.svg" type="image/svg+xml">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-BF3X4N6YML"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-BF3X4N6YML');
+</script>
+</head>
+<body>
+<div class="site-wrap">
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a href="https://data-landscapers.io/" class="site-logo">
+        <img src="../../assets/logo.png" alt="Data Landscapers" class="site-logo__img">
+        <span class="site-logo__text">Data Landscapers
+          <span class="site-logo__sub">Mapping Africa&rsquo;s data landscape</span>
+        </span>
+      </a>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="https://corpus.data-landscapers.io/" class="active">Corpus</a>
+        <a href="https://data-landscapers.io/writing/">Work in progress</a>
+        <a href="https://data-landscapers.io/portfolio/">Portfolio</a>
+        <a href="https://data-landscapers.io/about/">About</a>
+      </nav>
+      <details class="site-menu" id="site-menu">
+        <summary aria-label="Menu"><span></span><span></span><span></span></summary>
+        <nav class="site-menu__panel" aria-label="Site menu">
+          <ul>
+            <li><a href="https://data-landscapers.io/writing/">Work in progress</a></li>
+            <li><a href="https://data-landscapers.io/portfolio/">Portfolio</a></li>
+            <li><a href="https://data-landscapers.io/about/">About</a></li>
+            <li><a href="https://corpus.data-landscapers.io/">Corpus</a></li>
+            <li><a href="https://corpus.data-landscapers.io/bulletin/">Bulletin</a></li>
+            <li><a href="https://corpus.data-landscapers.io/maturity/">Maturity</a>
+              <ul>
+                <li><a href="https://corpus.data-landscapers.io/maturity/">Map</a></li>
+                <li><a href="https://corpus.data-landscapers.io/maturity/movement/">Movement</a></li>
+              </ul>
+            </li>
+            <li><a href="https://corpus.data-landscapers.io/countries/">Countries</a></li>
+            <li><a href="https://corpus.data-landscapers.io/topics/">Topics</a></li>
+            <li><a href="https://corpus.data-landscapers.io/finance/">Finance</a>
+              <ul>
+                <li><a href="https://corpus.data-landscapers.io/finance/">Non-state finance</a></li>
+                <li><a href="https://corpus.data-landscapers.io/finance/budgets/">Budgets</a></li>
+                <li><a href="https://corpus.data-landscapers.io/finance/all/">All finance</a></li>
+              </ul>
+            </li>
+            <li><a href="https://corpus.data-landscapers.io/datasets/data-centres/">Datasets</a>
+              <ul>
+                <li><a href="https://corpus.data-landscapers.io/datasets/data-centres/">Data Centres</a></li>
+                <li><a href="https://corpus.data-landscapers.io/datasets/institution-hosting/">Institution Hosting</a></li>
+                <li><a href="https://corpus.data-landscapers.io/datasets/cyber-incidents/">Cyber incidents</a></li>
+                <li><a href="https://corpus.data-landscapers.io/datasets/internet-shutdowns/">Shutdowns &amp; Outages</a></li>
+                <li><a href="https://corpus.data-landscapers.io/datasets/digital-trade-protocol/">Digital trade protocol</a></li>
+                <li><a href="https://corpus.data-landscapers.io/datasets/sector-systems/">Sector systems</a></li>
+              </ul>
+            </li>
+            <li><a href="https://corpus.data-landscapers.io/whos-who/">Who&#x27;s Who</a></li>
+            <li><a href="https://corpus.data-landscapers.io/catalogue/">Catalogue</a></li>
+            <li><a href="https://corpus.data-landscapers.io/methodology/">Methodology</a>
+              <ul>
+                <li><a href="https://corpus.data-landscapers.io/methodology/document-lifecycle/">Document Lifecycle</a></li>
+                <li><a href="https://corpus.data-landscapers.io/methodology/quality-assurance/">Quality Assurance</a></li>
+                <li><a href="https://corpus.data-landscapers.io/methodology/process-inventory/">Process Inventory</a></li>
+                <li><a href="https://corpus.data-landscapers.io/methodology/lookups/">Process Lookups</a></li>
+                <li><a href="https://corpus.data-landscapers.io/methodology/sector-systems/">Sector Systems</a></li>
+                <li><a href="https://corpus.data-landscapers.io/methodology/maturity/">Maturity Assessment</a></li>
+                <li><a href="https://corpus.data-landscapers.io/methodology/statistics/">Statistics</a></li>
+                <li><a href="https://corpus.data-landscapers.io/methodology/changelog/">Change Log</a></li>
+              </ul>
+            </li>
+          </ul>
+        </nav>
+      </details>
+      <script>
+        (function () {
+          var m = document.getElementById('site-menu');
+          document.addEventListener('click', function (e) { if (m.open && !m.contains(e.target)) { m.open = false; } });
+          document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && m.open) { m.open = false; m.querySelector('summary').focus(); } });
+        })();
+      </script>
+    </div>
+  </header>
+
+  <nav class="corpus-nav" aria-label="Corpus navigation">
+    <div class="corpus-nav__inner">
+      <a href="https://corpus.data-landscapers.io/bulletin/">Bulletin</a>
+      <a href="https://corpus.data-landscapers.io/maturity/">Maturity</a>
+      <a href="https://corpus.data-landscapers.io/countries/">Countries</a>
+      <a href="https://corpus.data-landscapers.io/topics/">Topics</a>
+      <a href="https://corpus.data-landscapers.io/finance/">Finance</a>
+      <a href="https://corpus.data-landscapers.io/datasets/data-centres/">Datasets</a>
+      <a href="https://corpus.data-landscapers.io/whos-who/">Who's Who</a>
+      <a href="https://corpus.data-landscapers.io/catalogue/">Catalogue</a>
+      <a href="https://corpus.data-landscapers.io/methodology/" class="active">Methodology</a>
+    </div>
+  </nav>
+
+  <main id="main">
+  <div class="container">
+    <!-- The title and the page bars pin under the site chrome, as a country report's head does
+         (Bill, 2026-10-22): `report-head.js` measures the chrome and adds the class. -->
+    <div class="report-head report-head--page">
+    <header class="article-header">
+      <a class="feedback-ask" href="mailto:info@data-landscapers.io?subject=Corpus%20feedback%20%E2%80%94%20Methodology%20%E2%80%94%20sector%20systems&amp;body=Page%3A%20https%3A//corpus.data-landscapers.io/methodology/sector-systems/%0A%0AWrong%2C%20missing%2C%20or%20useful%20%E2%80%94%20and%20if%20you%20used%20it%2C%20what%20for%3A%0A%0A">Useful? Wrong? Tell us</a>
+      <h1 class="article-header__title">Sector systems<button type="button" class="info-btn" popovertarget="info-methodology" aria-label="About this page">i</button></h1>
+    </header>
+    <div class="info-pop" id="info-methodology" popover>
+<button type="button" class="info-pop__close" popovertarget="info-methodology" popovertargetaction="hide" aria-label="Close">&times;</button>
+<p>The methodology section explains the architecture and processes involved in maintaining the Corpus repository:</p>
+<p><strong>Methodology</strong> - provides a largely non-technical explanation for analysts.</p>
+<p><strong>Document lifecycle</strong> - explains the processes, checks and balances by tracing the journey of a single news story.</p>
+<p><strong>Quality assurance</strong> - outlines the measures put in place to avoid hallucinations and fake news, and processes for regular claim checking.</p>
+<p><strong>Process inventory</strong> - maps for developers the array of objects deployed from search through to render.</p>
+<p><strong>Change log</strong> - an audit of ongoing improvements being implemented.</p>
+<p><strong>Process lookups</strong> - taxonomies, and lists that can be configured to alter the behaviour of the repository.</p>
+<p><strong>Maturity assessment</strong> - the criteria used to 'score' each indicator in the maturity assessment.</p>
+<p><strong>Table metadata</strong> - column definitions for downloadable datasets.</p>
+<p><strong>Statistics</strong> - what the archive holds and how the site is used, month by month.</p>
+</div>
+      <nav class="article-toc" aria-label="Pages in this section">
+      <a href="../../methodology/">Methodology</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="../../methodology/document-lifecycle/">Document Lifecycle</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="../../methodology/quality-assurance/">Quality Assurance</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="../../methodology/process-inventory/">Process Inventory</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="../../methodology/changelog/">Change Log</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="../../methodology/statistics/">Statistics</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="../../methodology/lookups/">Process Lookups</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="./" aria-current="true">Sector Systems</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="../../methodology/maturity/">Maturity Assessment</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="../../datasets/metadata/">Table Metadata</a>
+      </nav>
+      <nav class="article-toc" aria-label="Sections of this page">
+      <a href="#rules-for-every-sector">Rules for every sector</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="#education">Education</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="#identity-and-civil-registration">Identity and civil registration</a>
+      <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+      <a href="#agriculture-and-land">Agriculture and land</a>
+      </nav>
+    </div>
+
+    <article class="article-body">
+      <p>This page gives the rules behind the <a href="../../datasets/sector-systems/">Sector systems</a> dataset: what counts as a system, how each is classified, how its status is decided and how a country is collected. The first section applies to every sector; the others add each sector's system types and tests. They are our working notes, reproduced in full.</p>
+      <h2 id="rules-for-every-sector">Rules for every sector</h2>
+      <p><em>Status: health, education and identity published in one table since 1 January 2027, at /datasets/sector-systems/.</em></p>
+      <p><strong>Question it answers:</strong> which management information systems run public sectors in Africa, where is each in use, and who owns, supplies, runs and pays for them? Health, education and identity; other sectors follow in the same structure.</p>
+      <p><strong>One sector at a time, published only when all 54 countries are collected</strong>. The next sector is built in <code>outputs/<wbr>datasets/<wbr>sector-<wbr>systems-<wbr>{sector}/</code>, with a copy of the metadata, and joins when its 54 are complete (<em>One table</em>, below).</p>
+      <p>Fields: <code>outputs/<wbr>datasets/<wbr>sector-<wbr>systems/<wbr>metadata.csv</code>. Types: <code>lookups/<wbr>system-<wbr>types.csv</code>. Education's types and EMIS test: <a href="#education">Education</a>. Identity's: <a href="#identity-and-civil-registration">Identity and civil registration</a>. Products: <code>lookups/<wbr>system-<wbr>products.csv</code>. Rows are checked and applied by <code>scripts/<wbr>dataset-<wbr>systems.py</code>. The preparatory work, and its unread first-pass country lists, are in <code>C:\Research\projects\sector-<wbr>mis</code>.</p>
+      <h3 id="rules-for-every-sector-one-table">One table</h3>
+      <p>One master, one page and one charts page for every published sector, with a <code>sector</code> column.</p>
+      <ul>
+      <li><strong>No column belongs to one sector.</strong> Where values differ by sector (<code>service_level</code>, <code>data_held</code>), metadata lists them as <code>Health: A; B. Education: C</code>, which the scripts read. A new sector adds its values there, never a column.</li>
+      <li><strong>Not yet collected is not blank.</strong> A field nobody has looked for in a sector says so in its definition. Record reach is health's only.</li>
+      <li><strong><code>function</code></strong> is what a system does in terms every sector shares. It follows from <code>system_type</code> through <code>lookups/<wbr>system-<wbr>types.csv</code>; <code>--<wbr>refill</code> fills it.</li>
+      <li><strong><code>last_updated</code>, <code>update_reason</code>, <code>revision_details</code></strong> are read from the change log at publication and are not in the master.</li>
+      <li><strong>One system, one row</strong>, even where two sectors use it: it goes to the sector it serves. The check fails on a name two sectors share with a source in common.</li>
+      <li><strong>Joining a sector</strong>: append its rows; move its pieces and considered files in, named for the sector; re-key its log rows; add it to <code>PUBLISHED</code> (<code>dataset-<wbr>systems.py</code>), <code>SECTORS</code> (<code>dataset-<wbr>sector-<wbr>systems.py</code>, <code>incident-<wbr>charts-<wbr>pptx.py</code>) and the sections in <code>incident-<wbr>slides.py</code>, whose anchor must be the sector's id.</li>
+      </ul>
+      <h3 id="rules-for-every-sector-rows">Rows</h3>
+      <ul>
+      <li>One row per named system in a country, classified by what it does there, not by product. DHIS2 doing routine statistics and a separately named DHIS2 surveillance system are two rows; one platform with modules is one row, unless a module has its own name and a different programme runs it.</li>
+      <li>National or public-sector systems, or ones a public programme relies on across several facilities. A single private hospital's own software is out, and so is a commercial product sold to facilities one by one, unless a public body chose it for several.</li>
+      <li>Blank means no source found, never "no". A missing row does not mean the country has no such system.</li>
+      <li>Out: births and deaths notification, immunisation registries, health information exchanges, blood banks, equipment maintenance, telemedicine and other tools that deliver care.</li>
+      </ul>
+      <h3 id="rules-for-every-sector-status">Status</h3>
+      <ul>
+      <li><strong>In use</strong> and <strong>Rolling out</strong> need evidence from 2020 or later that the system is working with real data. An order to begin is still <strong>Planned</strong>.</li>
+      <li><strong>Pilot</strong>: a trial, whatever the number of sites.</li>
+      <li><strong>Unconfirmed</strong>: it once ran, but nothing since 2020 shows it running.</li>
+      <li><strong>Discontinued</strong>: a source says it stopped. Silence is not evidence.</li>
+      <li>Country counts are In use plus Rolling out, with pilots beside them. A country counts for every type a row lists, so a second type goes in only at the same status.</li>
+      </ul>
+      <p><code>latest_evidence</code> is the date the facts refer to. A strategy published in 2022 using 2020 data is 2020.</p>
+      <p><code>sites_connected</code> counts sites on the system itself, not a wider programme it belongs to.</p>
+      <h3 id="rules-for-every-sector-owner">Owner</h3>
+      <p>Only where a source names the owner, as a "system owner" column does. Governing, funding, using or launching a system, or a copyright line, is not owning it.</p>
+      <h3 id="rules-for-every-sector-patient-records-or-hospital-administration">Patient records or hospital administration</h3>
+      <ol>
+      <li>Clinical record is the main job: <code>Patient records</code>.</li>
+      <li>Running the hospital is the main job: <code>Hospital administration</code>.</li>
+      <li>Both, and other facilities can open the records in practice: <code>Patient records|Hospital administration</code>.</li>
+      <li>Both, but records stay inside each hospital: <code>Hospital administration</code>, and <code>description</code> says it holds patient records.</li>
+      </ol>
+      <h3 id="rules-for-every-sector-products">Products</h3>
+      <p>A lookup, not a dataset: a product joins it when a second country uses it, is corrected when a source contradicts it, and is not checked on a schedule. Its developer, country and licence are copied into each row by script.</p>
+      <h3 id="rules-for-every-sector-collecting-a-country">Collecting a country</h3>
+      <ol>
+      <li>All types together: one strategy or audit often covers several. Search the catalogue by function and by local system name, in the country's languages, then the web.</li>
+      <li>Best sources, in order: audits and contracts; ministry strategies and budgets; funder project papers; press; supplier pages.</li>
+      <li>For each system, search again for its successor, supplier, funder and latest news.</li>
+      <li>Read the record before using it, not only the matching passage. A claim goes in only if a cited source says it.</li>
+      <li>Never infer the owner from the user, nor the supplier from the product's developer.</li>
+      <li>Keep <code>prep/<wbr>sector-<wbr>systems/<wbr>{ISO3}-<wbr>checklist.md</code>: each of the 12 types, what was searched, what was found or not.</li>
+      <li><code>scripts/<wbr>dataset-<wbr>systems-<wbr>quotes.py {ISO3}</code> tests every quote in the evidence file against its source. A second reader opens the pages it cannot, and settles whether the words support the claim, before <code>--<wbr>apply</code>.</li>
+      </ol>
+      <h3 id="rules-for-every-sector-pieces">Pieces</h3>
+      <p>A <strong>piece</strong> is one system named in one held record, with whatever else that record says of it. <code>scripts/<wbr>system-<wbr>pieces.py</code> finds them, tests each quote against the record, and joins a piece to a row by country and name; <code>lookups/<wbr>system-<wbr>aliases.csv</code> adds names a row does not carry. A joined piece fills only blank cells. All pieces stay in <code>outputs/<wbr>datasets/<wbr>sector-<wbr>systems/<wbr>pieces-<wbr>{sector}.csv</code>, so each filled cell keeps its own source. The quotes stay in <code>prep/</code>, since this repository is public.</p>
+      <p><strong>Haiku reads, a session confirms.</strong> What a Haiku piece could fill waits in <code>offered</code> until a session has opened the record and set <code>reader</code> to <code>confirmed</code> or <code>refused</code>.</p>
+      <p><strong>The pilot and the backlog, 31 December 2026</strong>. The candidates are the 1,836 <code>dpi.mis</code> records whose title or summary is about health; the class holds 5,265, the rest other sectors.</p>
+      <table>
+      <thead>
+      <tr>
+      <th></th>
+      <th>Records</th>
+      <th>Pieces kept</th>
+      <th>Cost</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>Sonnet, a random 300</td>
+      <td>300</td>
+      <td>301</td>
+      <td>about 1M session tokens</td>
+      </tr>
+      <tr>
+      <td>Haiku, the same 300, blind</td>
+      <td>300</td>
+      <td>316</td>
+      <td>$0.11</td>
+      </tr>
+      <tr>
+      <td>Haiku, all the others</td>
+      <td>1,536</td>
+      <td>1,543</td>
+      <td>$0.55</td>
+      </tr>
+      </tbody>
+      </table>
+      <p>Haiku found 84% of Sonnet's pieces and 71 that Sonnet had not; some of those are not health systems. That is good enough to extract, not to fill.</p>
+      <ul>
+      <li><strong>The three collected countries gained five cells</strong>: searching had already found nearly everything. Of 17 first offers, 10 were refused and 4 confirmed: a strategy's start year read as the system's, "the Agency" as a manager.</li>
+      <li>Collection starts from the pieces: read a country's pieces before searching.</li>
+      <li><strong>Join before the second read, never after.</strong> On 31 December a join run last put back five values the second reader had just removed; they were taken out by hand.</li>
+      <li>A name two rows share joins neither. A generic name, "HMIS", is left unjoined.</li>
+      </ul>
+      <h3 id="rules-for-every-sector-registers-and-cost">Registers and cost</h3>
+      <p><code>lookups/<wbr>system-<wbr>registers.csv</code> holds what the public registers say, by country. <strong>They add little.</strong> DHIS2's list names 47 of the 54 and OpenMRS's 35, without saying which system or sector. OpenMRS's list of version 3 sites names four national systems. GovTech asks for the names of finance, tax, payroll, customs and procurement systems, none in health: it is the seed for those sectors. DPI Map covers identity, payments and data exchange only. OpenMRS's Atlas needs a login, and WHO's Digital Health Atlas did not answer.</p>
+      <p><strong>Three countries cost US$9.70 at list price, US$3.20 each</strong>: about US$1.75 for the collector, US$0.60 for the second reader and the rest for the session that ran them. The other 51 followed on 31 December 2026, each with a second read.</p>
+      <h3 id="rules-for-every-sector-a-new-row-from-pieces">A new row from pieces</h3>
+      <p>Pieces do not make a row by themselves. Whoever collects the country groups its pieces by system, reads the records, and writes the row under the rules above. <strong>A partial row is allowed</strong>: name, country, type, status and one source, the rest blank.</p>
+      <p><strong>The four shared fields for health, 1 January 2027</strong>: 926 rows read from their held sources only, 729 gained at least one of service level, update frequency, data held and record level, 1,238 cells. Eight Sonnet readers, about 2.1M tokens, and one second reader who refused 20 of 1,261 quotes. Quotes are in <code>prep/<wbr>sector-<wbr>systems/<wbr>{ISO3}-<wbr>shared-<wbr>evidence.csv</code>, the brief in <code>BRIEF-<wbr>3.md</code> there.</p>
+      <h2 id="education">Education</h2>
+      <p><em>Status: published 31 December 2026; in the one sector systems table since 1 January 2027.</em></p>
+      <p>Extends <a href="#rules-for-every-sector">Rules for every sector</a>, whose rules on rows, status, owner, pieces and collecting stand. This note settles what is different about education. Its rows sit in the one master with health's (<a href="#rules-for-every-sector">Rules for every sector</a> → <em>One table</em>).</p>
+      <h3 id="education-an-emis-is-not-a-census">An EMIS is not a census</h3>
+      <p><strong>Many systems called an EMIS are an annual school census</strong>. The type records what a system does, never what it is called.</p>
+      <p>A system is <code>Education management (EMIS)</code> only if a source shows both:</p>
+      <ol>
+      <li><strong>Regular</strong>: schools, or offices on their behalf, update it during the school year as routine, at least once a term.</li>
+      <li><strong>Broad</strong>: it holds at least two of these four:<ul>
+      <li>administration: enrolment, staff, buildings, money</li>
+      <li>attendance, of pupils or teachers</li>
+      <li>learning outcomes: marks, assessments, examination results</li>
+      <li>pupil movement: transfers, repetition, dropping out</li>
+      </ul>
+      </li>
+      </ol>
+      <p>Anything else is typed by what it does: a yearly count is <code>Annual education census</code>, a pupil register or attendance tool standing alone is <code>Learner and school records</code>.</p>
+      <ul>
+      <li><strong>Not evidence of regular updating</strong>: the name, being online, dashboards that are read daily, tablets for the census, or a claim of "real-time data" about a system not yet running.</li>
+      <li><strong>What shows regular updating without the word "termly"</strong>: a ministry's standing instruction to schools to update a running system during the year (say in <code>comments</code> that it is the requirement, and any source on compliance), or schools recording admissions, transfers, attendance or marks in it as they happen.</li>
+      <li><strong>What it was built for does not matter, meals apart</strong>: Cameroon's SchoolMap, built to take fees, passes. A school meals tool counts pupils to plan food and stays <code>School supplies and meals</code>.</li>
+      <li><strong>Two counts a year of enrolment alone are a census.</strong> So is a termly return of enrolment alone; <code>update_frequency</code> records the difference.</li>
+      <li><strong>An EMIS that also carries the census</strong> takes both types, EMIS first.</li>
+      <li><strong>In doubt, census.</strong> Where a running system is called an EMIS and no source shows how often it is updated, it is <code>Annual education census</code> if it produces the yearbook, with <code>confidence</code> Low and the gap stated in <code>comments</code>. If it produces no yearbook and holds named pupils, it is <code>Learner and school records</code>.</li>
+      <li><strong>A planned system</strong> is typed by what its contract or project paper says it will hold and how often. Where no source says, a planned system called an EMIS keeps that type at <code>confidence</code> Low, with the gap in <code>comments</code>: planned systems are in no country count. The census it is to replace keeps its own row.</li>
+      </ul>
+      <h3 id="education-the-types">The types</h3>
+      <table>
+      <thead>
+      <tr>
+      <th>system_type</th>
+      <th>Includes</th>
+      <th>Excludes</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>Annual education census</td>
+      <td>A yearly count of schools, pupils and staff, and the statistics compiled from it, whatever it is called. StatEduc is usually this</td>
+      <td>Anything updated through the year that passes the EMIS test</td>
+      </tr>
+      <tr>
+      <td>Education management (EMIS)</td>
+      <td>Regular and broad, by the test above, at any level of education</td>
+      <td>A census called an EMIS; one school's own software</td>
+      </tr>
+      <tr>
+      <td>Learner and school records</td>
+      <td>A separately named system that does part of an EMIS's work and fails its test: a register giving pupils permanent numbers, an attendance tool, software a public body chose for many schools to run themselves, tracking of graduates</td>
+      <td>The same functions inside an EMIS, which get no row; a product sold to schools one by one</td>
+      </tr>
+      <tr>
+      <td>Examinations and assessment</td>
+      <td>Candidate registration, marking, results, national learning assessments</td>
+      <td>A page that only displays results</td>
+      </tr>
+      <tr>
+      <td>Admissions and placement</td>
+      <td>Applying for and allocating places in schools, colleges and universities</td>
+      <td>One university's own admissions</td>
+      </tr>
+      <tr>
+      <td>Teacher management</td>
+      <td>Registration, posting, training or payroll of teachers</td>
+      <td>General civil service payroll</td>
+      </tr>
+      <tr>
+      <td>Student finance</td>
+      <td>Scholarships, bursaries, loans, grants paid by pupil numbers, and school fees paid through a public platform</td>
+      <td>General treasury systems</td>
+      </tr>
+      <tr>
+      <td>Qualifications and certificates</td>
+      <td>Registers of qualifications; checking a certificate is genuine</td>
+      <td>Examination results before a certificate is issued</td>
+      </tr>
+      <tr>
+      <td>School registry and mapping</td>
+      <td>Maintained official list of schools with codes or map positions; tracking of school buildings and their construction</td>
+      <td>A PDF list; a one-off survey</td>
+      </tr>
+      <tr>
+      <td>Inspection and licensing</td>
+      <td>Inspection, quality checks, registering and licensing schools</td>
+      <td>Teacher licensing: Teacher management</td>
+      </tr>
+      <tr>
+      <td>School supplies and meals</td>
+      <td>Textbooks, equipment, school feeding</td>
+      <td>One donor's own stock system</td>
+      </tr>
+      </tbody>
+      </table>
+      <p><strong>Eleven types, against twelve in health.</strong> Learner registers, school administration and attendance were three types in the first draft. They are regular features of an EMIS, so inside one they are recorded in <code>data_held</code> and <code>record_level</code>, not as rows or second types. The one type kept for them is for countries where such a system stands alone, as a pupil number can without any EMIS behind it. If it later grows to pass the test, its type changes to EMIS.</p>
+      <p><strong>Out</strong>: learning platforms and digital content, online teaching, library systems, research data portals, dashboards that only display another system's data, exchanges between systems (the <code>educationexchange</code> study), national ID, and paper systems.</p>
+      <p><strong>Higher and technical education are levels, not types.</strong> A higher education management system passes or fails the same test as a school one, and an annual university count is a census. <code>education_level</code> tells them apart.</p>
+      <h3 id="education-four-columns-that-are-evidence-for-the-type">Four columns that are evidence for the type</h3>
+      <p>Collected for education first; shared by every sector since the tables joined. Each is evidence for the type, so a reader can apply a stricter or looser test than ours.</p>
+      <table>
+      <thead>
+      <tr>
+      <th>Column</th>
+      <th>Values</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>service_level</td>
+      <td>Pre-primary; Primary; Secondary; Technical and vocational; Higher</td>
+      </tr>
+      <tr>
+      <td>update_frequency</td>
+      <td>Once a year; Twice a year; Each term or quarter; Monthly or more often</td>
+      </tr>
+      <tr>
+      <td>data_held</td>
+      <td>Administration; Attendance; Learning outcomes; Pupil movement</td>
+      </tr>
+      <tr>
+      <td>record_level</td>
+      <td>Site totals; Named individuals</td>
+      </tr>
+      </tbody>
+      </table>
+      <p><code>dataset-<wbr>systems.py</code> then enforces the test: a running system typed EMIS needs <code>update_frequency</code> of Each term or quarter, or more often, and two values in <code>data_held</code>, each with a quote in the evidence file. <code>record_reach</code> stays for patient records only.</p>
+      <h3 id="education-what-was-found">What was found</h3>
+      <p><strong>26 countries have an EMIS in use or rolling out; in 27 only a census was found, often one called an EMIS.</strong> Kenya has neither: it keeps a register of pupils. Of the 26, 13 cover most or all of the schools the system is meant for.</p>
+      <ul>
+      <li><strong>Closest calls</strong>: Eswatini (termly returns are shown, what they contain is not), South Sudan's SAMS (no sign of reports arriving after March 2026), Tunisia's Madrassati (few primary schools upload absences) and Tanzania's PReM (a pupil register that also holds results). Each row's <code>comments</code> give the doubt.</li>
+      <li><strong>State systems</strong>: Nigeria's EMIS rows are states'; the federal system is a census.</li>
+      <li><strong>StatEduc is a census product</strong>: it is in nine countries, and none of them passes on the strength of it.</li>
+      </ul>
+      <h3 id="education-keeping-it-up">Keeping it up</h3>
+      <p><code>system-<wbr>pieces.py --<wbr>sector education --<wbr>nightly</code> reads new <code>dpi.mis</code> records about education, as for health (<code>DATASET-<wbr>UPDATE.md</code> → <em>Sector systems</em>). It offers pieces and fills nothing until a session confirms them. Country drafts, evidence quotes and second readers' verdicts are in <code>prep/<wbr>sector-<wbr>systems-<wbr>education/</code>, which is not in git.</p>
+      <h3 id="education-what-this-leaves-alone">What this leaves alone</h3>
+      <p>The <code>educationmis</code> maturity study places a country at stage 3 when the census is run through the ministry's information system. That ladder stands: it already separates a census (3) from learner records (4). The dataset will show which stage 3 countries have only a census.</p>
+      <h2 id="identity-and-civil-registration">Identity and civil registration</h2>
+      <p><em>Status: 726 rows in all 54 countries, in the one published table since 1 January 2027.</em></p>
+      <p>Extends <a href="#rules-for-every-sector">Rules for every sector</a>, whose rules on rows, status, owner, pieces and collecting stand. Sector value: <code>identity</code>, which is no spending sector in <code>lookups/<wbr>finance-<wbr>sectors.csv</code>: these systems sit with interior, transport, telecoms and electoral bodies. The table below is in <code>lookups/<wbr>system-<wbr>types.csv</code>.</p>
+      <p><strong>What belongs</strong>: a public system whose main job is to record who a person is, prove it, or issue a document that depends on it.</p>
+      <h3 id="identity-and-civil-registration-the-types">The types</h3>
+      <table>
+      <thead>
+      <tr>
+      <th>system_type</th>
+      <th>function</th>
+      <th>Includes</th>
+      <th>Excludes</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>Civil registration</td>
+      <td>Registers</td>
+      <td>Births, deaths, marriages, divorces; notification of births and deaths from health facilities; digitised registers and certificates</td>
+      <td>Health statistics on births and deaths</td>
+      </tr>
+      <tr>
+      <td>Population register</td>
+      <td>Individual records</td>
+      <td>One record for each resident of any age, kept current from births, deaths and moves</td>
+      <td>A register of adult card holders; a census; a social registry</td>
+      </tr>
+      <tr>
+      <td>National ID</td>
+      <td>Individual records</td>
+      <td>Enrolment, unique number, the ID database, card production and issue; residents' ID from the same system</td>
+      <td>A sector's own number</td>
+      </tr>
+      <tr>
+      <td>Biometric matching</td>
+      <td>Identity checks</td>
+      <td>A separately named fingerprint, face or iris matching system that serves more than one register or agency</td>
+      <td>Matching inside one system; police fingerprint systems</td>
+      </tr>
+      <tr>
+      <td>Authentication and digital ID</td>
+      <td>Identity checks</td>
+      <td>Online or offline identity checks for other bodies, eKYC, single sign-on, mobile ID, ID wallets</td>
+      <td>A service portal's own login; a bank's or start-up's product</td>
+      </tr>
+      <tr>
+      <td>Electronic signatures and certificates</td>
+      <td>Identity checks</td>
+      <td>National public key infrastructure, certification authorities, public signature services</td>
+      <td>Website certificates; the signing feature of one system</td>
+      </tr>
+      <tr>
+      <td>Passports and travel documents</td>
+      <td>Service delivery</td>
+      <td>Passport application, production and issue; consular cards; refugee travel documents</td>
+      <td>Checking passports at a border</td>
+      </tr>
+      <tr>
+      <td>Visas and residence permits</td>
+      <td>Service delivery</td>
+      <td>E-visas, travel authorisations, residence and work permits, foreigners' ID</td>
+      <td>Citizens' ID</td>
+      </tr>
+      <tr>
+      <td>Border control</td>
+      <td>Regulation and inspection</td>
+      <td>Entry and exit records, watch lists, e-gates, advance passenger data</td>
+      <td>Customs and cargo</td>
+      </tr>
+      <tr>
+      <td>Refugee and asylum registration</td>
+      <td>Individual records</td>
+      <td>Registration, status and ID of refugees, asylum seekers and stateless people, by a state or UNHCR</td>
+      <td>Aid distribution; lists of displaced people held for aid alone</td>
+      </tr>
+      <tr>
+      <td>Voter registration</td>
+      <td>Individual records</td>
+      <td>The electoral register, its biometric enrolment, and voter checks at polling stations</td>
+      <td>Vote counting and results</td>
+      </tr>
+      <tr>
+      <td>Driving licences and vehicles</td>
+      <td>Service delivery</td>
+      <td>Driving licences, vehicle registration, number plates</td>
+      <td>Traffic fines, road tolls and vehicle tax standing alone</td>
+      </tr>
+      <tr>
+      <td>SIM and bank customer registration</td>
+      <td>Individual records</td>
+      <td>A national or industry-wide register tying SIM cards or bank accounts to identified people</td>
+      <td>One operator's or bank's own customer records</td>
+      </tr>
+      </tbody>
+      </table>
+      <p><strong>Thirteen types.</strong> <code>Identity checks</code> is a new shared function: proving that a person is who they claim to be. <code>Registers</code> widens from sites and qualifications to take civil registration.</p>
+      <h3 id="identity-and-civil-registration-the-tests">The tests</h3>
+      <p><strong>Biometrics is a feature before it is a type.</strong> Most ID, passport and voter systems match fingerprints. Inside one of them it is <code>Biometrics</code> in <code>data_held</code>, not a row or a second type, as learner registers are inside an EMIS. Only a matching system that stands apart and serves several is <code>Biometric matching</code>.</p>
+      <p><strong>National ID or population register.</strong> Typed by what it does, never by its name.</p>
+      <ol>
+      <li>It records people of all ages, children included.</li>
+      <li>It is updated from births and deaths as routine.</li>
+      </ol>
+      <p>Both: <code>Population register</code>. Otherwise <code>National ID</code>. A single system that passes both and issues the ID takes <code>National ID|Population register</code>. In doubt, <code>National ID</code>, with <code>confidence</code> Low and the gap in <code>comments</code>.</p>
+      <p><strong>"Digital ID" names three things.</strong> A chip card or an enrolment database is <code>National ID</code>; a means of proving identity to another body is <code>Authentication and digital ID</code>; an app that shows a picture of the card is neither, and goes in the card system's <code>description</code>.</p>
+      <p><strong>A card is not a system.</strong> The row is the system that issues it; the card's name goes in <code>other_names</code>. One system issuing both ID cards and passports is one row with both types.</p>
+      <p><strong>Two systems or one.</strong> Civil registration and ID run by one agency are two rows unless a source says they share one system. A link between them is not a merger.</p>
+      <h3 id="identity-and-civil-registration-out">Out</h3>
+      <ul>
+      <li>Tax numbers, social registries, pupil numbers, health insurance membership, payroll biometrics: each belongs to its own sector.</li>
+      <li>Business registers and business, trade or professional licences: a business sector later. Health's and education's are already in theirs.</li>
+      <li>Criminal records, police fingerprint systems, firearms licences, prisoner records: a justice and policing sector later.</li>
+      <li>Land and address registers, data exchange platforms, general service portals.</li>
+      <li>Private identity companies' products, unless a public body runs its service on one.</li>
+      </ul>
+      <h3 id="identity-and-civil-registration-columns">Columns</h3>
+      <p>No new column is needed for the types. Values added:</p>
+      <ul>
+      <li><strong><code>service_level</code></strong>: Local office; Health facility; National office; Abroad. Where people are registered or served.</li>
+      <li><strong><code>data_held</code></strong>: Personal details; Biometrics; Vital events; Documents issued; Crossings; Identity checks; Vehicles.</li>
+      <li><strong><code>record_level</code></strong>: Named individuals, nearly always.</li>
+      <li><strong><code>update_frequency</code></strong>: worth having for voter registers, which are often revised once an election; the present values lack <code>Less than once a year</code>.</li>
+      </ul>
+      <p><strong>One shared pair added: <code>people_registered</code> and <code>people_date</code>.</strong> The fact readers will want is how many people a register holds, and <code>sites_connected</code> cannot say it. It suits learner registers and health insurance too, so it belongs to no one sector.</p>
+      <h3 id="identity-and-civil-registration-what-is-already-held">What is already held</h3>
+      <p>Distinct countries and names in the <code>systems.csv</code> files of 13 maturity studies, sorted by words in the name. Names repeat under different spellings and some are laws or cards, so these show where evidence is, not how many systems exist.</p>
+      <table>
+      <thead>
+      <tr>
+      <th>Type</th>
+      <th>Countries</th>
+      <th>Names</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>National ID</td>
+      <td>54</td>
+      <td>642</td>
+      </tr>
+      <tr>
+      <td>Civil registration</td>
+      <td>51</td>
+      <td>315</td>
+      </tr>
+      <tr>
+      <td>Voter registration</td>
+      <td>48</td>
+      <td>179</td>
+      </tr>
+      <tr>
+      <td>Authentication and digital ID</td>
+      <td>48</td>
+      <td>428</td>
+      </tr>
+      <tr>
+      <td>Refugee and asylum registration</td>
+      <td>38</td>
+      <td>91</td>
+      </tr>
+      <tr>
+      <td>Electronic signatures and certificates</td>
+      <td>33</td>
+      <td>132</td>
+      </tr>
+      <tr>
+      <td>SIM and bank customer registration</td>
+      <td>31</td>
+      <td>83</td>
+      </tr>
+      <tr>
+      <td>Population register</td>
+      <td>23</td>
+      <td>99</td>
+      </tr>
+      <tr>
+      <td>Passports and travel documents</td>
+      <td>16</td>
+      <td>26</td>
+      </tr>
+      <tr>
+      <td>Visas and residence permits</td>
+      <td>10</td>
+      <td>15</td>
+      </tr>
+      <tr>
+      <td>Border control</td>
+      <td>9</td>
+      <td>19</td>
+      </tr>
+      <tr>
+      <td>Driving licences and vehicles</td>
+      <td>4</td>
+      <td>4</td>
+      </tr>
+      </tbody>
+      </table>
+      <p>Biometric matching is left out: nearly all the names matched were ID cards. No study has asked about the last four, so they need web searching in every country. The evidence store holds 6,587 records filed under <code>dpi.id</code>; by title or summary about 186 mention passports, 161 borders, 38 visas and permits, 38 driving licences and 62 vehicle registration.</p>
+      <p><strong>The nightly reader needs a different feed.</strong> ID records are filed under <code>dpi.id</code>, not <code>dpi.mis</code>: of 985 that mention national ID, 12 carry <code>dpi.mis</code>. <code>system-<wbr>pieces.py --<wbr>sector identity</code> takes every <code>dpi.id</code> record, and any other whose title or summary is about the sector: 8,170 on 1 January 2027, US$1.61 of Haiku.</p>
+      <h3 id="identity-and-civil-registration-what-was-found">What was found</h3>
+      <p>Collected and read a second time on 1 January 2027: 726 systems, 558 in use or rolling out. In use or rolling out: passports in all 54 countries, national ID in 52 (not Burundi or DR Congo), civil registration in 47, a service by which others can check identity in 34, a population register in 18. Biometric matching has two rows, both South African: elsewhere matching sits inside another system. Supplier is named for 210 of the 558, funder for 107. The 577 offers from held records were then each opened: 136 confirmed in full or part, 441 refused, 113 cells filled. Most refused: a start year that is a law, contract or later version; a count for one region, phase or bank channel; the supplier or manager repeated as implementer; the system’s own name as its product. Before joining, read the row’s <code>comments</code>: one offer contradicted them.</p>
+      <p>Second readers most often removed a manager or owner inferred from a launch or a law, a contract year given as a start year, and a publication date given as latest evidence. A next sector’s brief should name all three. Agents must work in their own folders: several overwrote each other’s scripts in a shared one.</p>
+      <h2 id="agriculture-and-land">Agriculture and land</h2>
+      <p><em>Status: design — types proposed 1 January 2027; nothing collected.</em></p>
+      <p>Extends <a href="#rules-for-every-sector">Rules for every sector</a>, whose rules on rows, status, owner, pieces and collecting stand. Sector value: <code>agriculture</code>, label "Agriculture and land". It spans two spending sectors in <code>lookups/<wbr>finance-<wbr>sectors.csv</code>: <code>agriculture</code> (04.2, which takes in fisheries and irrigation) and the lands part of <code>housing</code> (06).</p>
+      <p><strong>What belongs</strong>: a public system whose main job is to record land and the rights to it, or to support, count, trace or regulate farming, livestock and fishing.</p>
+      <p><strong>One sector, not two.</strong> One ministry often holds both, and farmer registers increasingly carry plots. <code>system_type</code> keeps them apart, and the charts page can show the land types and the farming types as two groups.</p>
+      <h3 id="agriculture-and-land-the-types">The types</h3>
+      <table>
+      <thead>
+      <tr>
+      <th>system_type</th>
+      <th>function</th>
+      <th>Includes</th>
+      <th>Excludes</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>Land registration</td>
+      <td>Registers</td>
+      <td>Titles, deeds, leases, customary and occupancy certificates, mortgages on land; urban and rural</td>
+      <td>A mass titling campaign with no system behind it</td>
+      </tr>
+      <tr>
+      <td>Cadastre and parcel mapping</td>
+      <td>Registers</td>
+      <td>Parcel boundaries, parcel numbers, survey plans</td>
+      <td>Mining cadastres; general base maps and geoportals</td>
+      </tr>
+      <tr>
+      <td>State land and allocation</td>
+      <td>Administration</td>
+      <td>Applying for, allocating and leasing public land; ground rent</td>
+      <td>Property tax</td>
+      </tr>
+      <tr>
+      <td>Land use and soil</td>
+      <td>Statistics</td>
+      <td>Maintained national land use plans, soil and land cover information</td>
+      <td>Building permits; a one-off map</td>
+      </tr>
+      <tr>
+      <td>Farmer registry</td>
+      <td>Individual records</td>
+      <td>Farmers, holdings, herders and producer groups; farmer cards</td>
+      <td>One project's list of beneficiaries; a census</td>
+      </tr>
+      <tr>
+      <td>Input subsidies and distribution</td>
+      <td>Supplies</td>
+      <td>Electronic vouchers, subsidised seed and fertiliser, state machinery hire</td>
+      <td>General cash transfers</td>
+      </tr>
+      <tr>
+      <td>Agricultural statistics</td>
+      <td>Statistics</td>
+      <td>Routine production and food stock reporting, maintained agricultural databases</td>
+      <td>A census or survey as an event</td>
+      </tr>
+      <tr>
+      <td>Markets and warehouse receipts</td>
+      <td>Service delivery</td>
+      <td>Price information, commodity exchanges, warehouse receipts run or chosen by a public body</td>
+      <td>Private marketplaces</td>
+      </tr>
+      <tr>
+      <td>Crop and food security monitoring</td>
+      <td>Surveillance and alerts</td>
+      <td>Crop condition, drought, pest, locust and food security alerts</td>
+      <td>A global product nobody in government is shown to use; general weather forecasting</td>
+      </tr>
+      <tr>
+      <td>Animal health</td>
+      <td>Surveillance and alerts</td>
+      <td>Disease reports, veterinary laboratories, vaccination</td>
+      <td>One Health platforms run by health, already in that sector</td>
+      </tr>
+      <tr>
+      <td>Livestock identification</td>
+      <td>Registers</td>
+      <td>Tags, brands, animal passports, movement permits</td>
+      <td>A private herd tool</td>
+      </tr>
+      <tr>
+      <td>Produce traceability</td>
+      <td>Regulation and inspection</td>
+      <td>Tracing cocoa, coffee, cotton, food and the like from plot to export, including for the EU deforestation rule</td>
+      <td>One exporter's own system; timber</td>
+      </tr>
+      <tr>
+      <td>Plant health and farm inputs control</td>
+      <td>Regulation and inspection</td>
+      <td>Plant health certificates (ePhyto), seed certification, pesticide and fertiliser licensing</td>
+      <td>A trade single window that only passes the certificate on</td>
+      </tr>
+      <tr>
+      <td>Extension and advice</td>
+      <td>Service delivery</td>
+      <td>Advice to farmers and tools for extension officers, run or chosen by a public body</td>
+      <td>Start-ups' and NGOs' own apps</td>
+      </tr>
+      <tr>
+      <td>Farm credit and insurance</td>
+      <td>Payments and finance</td>
+      <td>Public credit and insurance schemes' own systems</td>
+      <td>A bank's or insurer's product</td>
+      </tr>
+      <tr>
+      <td>Fisheries</td>
+      <td>Regulation and inspection</td>
+      <td>Vessel registers and licences, vessel monitoring, catch and landing records</td>
+      <td>Ship registers in general</td>
+      </tr>
+      <tr>
+      <td>Irrigation</td>
+      <td>Administration</td>
+      <td>Scheme management, water allocation and water users' fees</td>
+      <td>Water supply; national hydrology</td>
+      </tr>
+      </tbody>
+      </table>
+      <p><strong>Seventeen types</strong>, against thirteen for identity: land has four. No new shared function is needed.</p>
+      <h3 id="agriculture-and-land-the-tests">The tests</h3>
+      <p><strong>An agricultural MIS is not a type.</strong> KIAMIS, ZIAMIS and NAMIS are named as management information systems and do two or three of these jobs. Type each by what a source shows in use: usually <code>Farmer registry|Input subsidies and distribution</code>. Same lesson as the EMIS. A system called an MIS that only compiles figures is <code>Agricultural statistics</code>.</p>
+      <p><strong>Registry or list.</strong> A farmer registry is meant to last beyond one season or project and to serve more than one programme. Otherwise it is a list inside the project's own system: no row, or <code>Input subsidies and distribution</code> if the project runs the public subsidy.</p>
+      <p><strong>Registration or cadastre.</strong> Registration holds who has the right; the cadastre holds where the parcel is. One system doing both is one row, <code>Land registration|Cadastre and parcel mapping</code>, and a source must show both in use. Two agencies with two systems are two rows, linked or not.</p>
+      <p><strong>Scanning is not a system.</strong> Digitised paper is a row only if staff register or search land in the result. A scanning project under way is <code>Planned</code> or <code>Rolling out</code>, by the usual status rule.</p>
+      <p><strong>A project is not a system.</strong> Land and agriculture come as large donor projects. The row is the system the project pays for; the project goes in <code>funder</code> and <code>comments</code>.</p>
+      <p><strong>Satellite work.</strong> Research maps, prototypes and training workshops are out. A monitoring system needs a ministry or agency shown to be issuing something from it regularly.</p>
+      <p><strong>States and provinces.</strong> Where land is a state power, a state's system is a row: Nigeria's states above all, and Ethiopia's regions. One row for each named state system with a source, with the state in <code>system_name</code>. A city's own land system is a row only where the city is the land authority.</p>
+      <p><strong>One product in many countries.</strong> FAO, AU-IBAR, and the plant health secretariat (IPPC) supply the same tools to many: ARIS, IDEA, the generic ePhyto system. Each national use is a row, <code>product</code> carries the tool, and being on a supplier's list shows registration, not use.</p>
+      <h3 id="agriculture-and-land-out">Out</h3>
+      <ul>
+      <li><strong>Forestry and timber</strong>: environment in <code>finance-<wbr>sectors.csv</code>, so a later environment sector.</li>
+      <li><strong>Mining cadastres</strong>: a mining sector later.</li>
+      <li><strong>Building permits, property tax, addresses, water supply</strong>: housing, tax and local government later.</li>
+      <li><strong>National spatial data platforms and geoportals</strong>: general infrastructure, not a sector's.</li>
+      <li><strong>Private agritech</strong>, unless a public body runs its service on it.</li>
+      </ul>
+      <h3 id="agriculture-and-land-columns">Columns</h3>
+      <p>No column belongs to one sector, so these are values added and one shared set.</p>
+      <ul>
+      <li><strong><code>service_level</code></strong>: Farm or community; Local office; National office; Border or port; Market or warehouse.</li>
+      <li><strong><code>data_held</code></strong>: Land rights; Parcels; Farmers; Animals; Vessels; Crops and production; Inputs; Prices; Disease and pest reports; Certificates and licences; Payments.</li>
+      <li><strong><code>record_level</code></strong> gains <code>Individual items</code>: parcels, animals, vessels. Identity's vehicle registers fit it too.</li>
+      <li><strong><code>people_registered</code></strong>: farmers, for farmer registries. Never a count of parcels.</li>
+      <li><strong>One shared set added: <code>items_registered</code>, <code>items_unit</code>, <code>items_date</code>.</strong> How many titles, parcels, animals or vessels a system holds is the fact readers will want, and no present column can say it. It suits vehicles and school or clinic registers later, so it belongs to no one sector. The page shows it in the row's detail, so page weight is little affected.</li>
+      </ul>
+      <h3 id="agriculture-and-land-what-is-already-held">What is already held</h3>
+      <p>Counted on 1 January 2027 by words in the title and summary of records in <code>raw/</code>, kept only where the text also suggests a system. The word lists are rough, so these show where evidence is, not how many systems exist.</p>
+      <table>
+      <thead>
+      <tr>
+      <th>Type</th>
+      <th>Records</th>
+      <th>Countries</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>Land registration, and cadastre</td>
+      <td>564</td>
+      <td>54</td>
+      </tr>
+      <tr>
+      <td>Livestock and animal health</td>
+      <td>48</td>
+      <td>26</td>
+      </tr>
+      <tr>
+      <td>Crop and food security monitoring</td>
+      <td>46</td>
+      <td>30</td>
+      </tr>
+      <tr>
+      <td>Farmer registry</td>
+      <td>41</td>
+      <td>25</td>
+      </tr>
+      <tr>
+      <td>Fisheries</td>
+      <td>38</td>
+      <td>21</td>
+      </tr>
+      <tr>
+      <td>State land and allocation</td>
+      <td>35</td>
+      <td>23</td>
+      </tr>
+      <tr>
+      <td>Input subsidies and distribution</td>
+      <td>26</td>
+      <td>15</td>
+      </tr>
+      <tr>
+      <td>Agricultural statistics</td>
+      <td>23</td>
+      <td>15</td>
+      </tr>
+      <tr>
+      <td>Irrigation</td>
+      <td>21</td>
+      <td>9</td>
+      </tr>
+      <tr>
+      <td>Extension and advice</td>
+      <td>16</td>
+      <td>11</td>
+      </tr>
+      <tr>
+      <td>Produce traceability</td>
+      <td>14</td>
+      <td>8</td>
+      </tr>
+      <tr>
+      <td>Markets and warehouse receipts</td>
+      <td>12</td>
+      <td>9</td>
+      </tr>
+      <tr>
+      <td>Plant health and farm inputs control</td>
+      <td>12</td>
+      <td>9</td>
+      </tr>
+      <tr>
+      <td>Farm credit and insurance</td>
+      <td>11</td>
+      <td>11</td>
+      </tr>
+      <tr>
+      <td>Land use and soil</td>
+      <td>11</td>
+      <td>9</td>
+      </tr>
+      </tbody>
+      </table>
+      <p>862 records in all. <strong>Land is two thirds of it.</strong> The <code>landregister</code> and <code>landadmin</code> maturity studies also hold 335 system names across all 54 countries, with repeats, and some are mining or permit systems. <code>agrisatellite</code> holds 362 names, mostly satellites and research products that fail the test above.</p>
+      <p><strong>No study has asked about farmers, subsidies, livestock, fisheries or plant health</strong>, so every country needs web searching for each.</p>
+      <p><strong>The nightly reader needs its own feed.</strong> Only 142 of the 862 carry <code>dpi.mis</code>; land is filed under <code>dpi.registry</code>. <code>system-<wbr>pieces.py --<wbr>sector agriculture</code> should take any record whose title or summary is about the sector, whatever its class, with a word list stricter than identity's on "land" and "food".</p>
+      <h3 id="agriculture-and-land-outside-lists-to-start-from">Outside lists to start from</h3>
+      <p>Found by search on 1 January 2027; none yet read in full.</p>
+      <ul>
+      <li><strong>ePhyto</strong>: the IPPC publishes who is exchanging certificates. Its updates name Angola, Somalia and Ethiopia as live, and Liberia, Sierra Leone, Botswana, Malawi, Mauritius, Namibia and Zimbabwe as preparing (September 2026).</li>
+      <li><strong>Land</strong>: World Bank working paper 11100 (April 2025), a survey of registries with 25 African answers. It finds five African countries with a digital registry of national scope.</li>
+      <li><strong>Farming</strong>: FAO and ITU, <em>Status of digital agriculture in 47 sub-Saharan African countries</em> (2022); FAO on farmer registries in North Africa (2025).</li>
+      </ul>
+      <h3 id="agriculture-and-land-order-of-work">Order of work</h3>
+      <ol>
+      <li>Add the types to <code>lookups/<wbr>system-<wbr>types.csv</code>, and a copy of the metadata with the new values to <code>outputs/<wbr>datasets/<wbr>sector-<wbr>systems-<wbr>agriculture/</code>.</li>
+      <li>Add the sector to <code>system-<wbr>pieces.py</code> with its brief; read the held records with Haiku.</li>
+      <li>Write the collector's brief from identity's, naming the errors its second readers found most: an owner or manager inferred from a launch or law, a contract year given as a start year, a publication date given as latest evidence.</li>
+      <li><strong>Collect four countries first</strong>: Kenya, Nigeria, Senegal and Lesotho. They test a full set, state systems, a French civil law land register and a small country. Settle the types on what they show.</li>
+      <li>Collect the other 50, each with a second read, every agent in its own folder.</li>
+      <li>Join, by <a href="#rules-for-every-sector">Rules for every sector</a> → <em>One table</em>. Then open the offers.</li>
+      </ol>
+    </article>
+
+    <div class="colophon">
+      <strong>About this page</strong>
+      <dl>
+        <dt>Built</dt><dd class="mono">2027-01-01</dd>
+        <dt>Source</dt><dd><code>documentation/sector-systems*.md</code> &mdash; the page is that file, converted</dd>
+        <dt>Licence</dt><dd><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a></dd>
+      </dl>
+    </div>
+  </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <p class="site-footer__copy"><a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a> 2027 Data Landscapers Ltd &nbsp;·&nbsp; Registered in the UK · Co. No. 16040544</p>
+    </div>
+  </footer>
+
+</div>
+<script src="../../assets/js/report-head.js?v=0441905f"></script>
+</body>
+</html>

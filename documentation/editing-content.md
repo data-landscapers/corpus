@@ -14,7 +14,9 @@ status: in force; Corpus-owned
 
 `python scripts/copy_lib.py` prints every file, every `##` in it and its word count. That listing is the map, and it is worth running before an edit rather than guessing.
 
-**Whole-page files.** `methodology.md`, `document-lifecycle.md`, `process-inventory.md`, `methodology-lookups.md`, `changelog.md`, and `datasets-metadata.md` (built by `datasets.py`). The file *is* the page: `##` is a section heading the reader sees, the order on the page is the order in the file, and adding, removing or renaming a section changes the page. `scripts/methodology.py` converts and wraps them. Write ordinary markdown — headings, paragraphs, lists, tables, links — and nothing above the first `##`, because there is no room on the page for it.
+**Whole-page files.** `methodology.md`, `document-lifecycle.md`, `process-inventory.md`, `methodology-lookups.md`, `changelog.md`, `sector-systems.md`, and `datasets-metadata.md` (built by `datasets.py`). The file *is* the page: `##` is a section heading the reader sees, the order on the page is the order in the file, and adding, removing or renaming a section changes the page. `scripts/methodology.py` converts and wraps them. Write ordinary markdown — headings, paragraphs, lists, tables, links — and nothing above the first `##`, because there is no room on the page for it.
+
+`sector-systems.md` holds only an introduction: its sections are drawn from `documentation/sector-systems*.md`, so edit those.
 
 **Block files.** `alerts.md`, `datasets.md`, `document.md`. Here `##` is **a key a builder asks for by name**, not a heading anybody sees, and the order in the file means nothing. Anything above the first `##` is a comment to whoever is editing and is never rendered. Change the words under a key freely; **renaming or deleting a key breaks the build**, because a missing key raises rather than rendering an empty space.
 
