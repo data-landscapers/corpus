@@ -1,14 +1,14 @@
 ---
-title: Zimbabwe — News, Nov – Dec 2026
-compiled: 2026-12-31
-period: 2026-11-01 to 2026-12-31
+title: Zimbabwe — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: ZWE
-ledger_rows: 85
+ledger_rows: 59
 not_held: 5
-record: 5285ad55f01b
+record: da05f8e1dfda
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -28,8 +28,6 @@ record: 5285ad55f01b
 <a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#inclusion">Inclusion</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#data">Data</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geopolitics">Geopolitics</a>
 </nav>
@@ -52,15 +50,7 @@ record: 5285ad55f01b
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National AI Charter</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Towards human-centric, transparent, ethical deployment of AI](https://www.heraldonline.co.zw/towards-human-centric-transparent-ethical-deployment-of-ai/)** — The Herald, 18 November 2026
-
-Zimbabwe's Cabinet approved the National AI Charter on 17 November 2026, according to the post-Cabinet briefing published on 18 November. The Charter is a governing framework for the National AI Strategy 2026-2030. It sets binding ethical principles, and oversight, coordination and complaints arrangements. A Cabinet committee had approved it on 21 October 2026.
-
-</div>
+<p class="monthly-story__name">Artificial-intelligence ombudsman</p>
 
 <div class="bulletin-item" markdown="1">
 
@@ -74,21 +64,7 @@ Zimbabwe's ICT minister described on 2 December 2026 the bodies created by the N
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National AI Strategy implementation roadmap</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Govt develops roadmap to implement National AI Strategy](https://www.heraldonline.co.zw/govt-develops-roadmap-to-implement-national-ai-strategy/)** — The Herald, 18 November 2026
-
-Zimbabwe's Ministry of ICT, Postal and Courier Services and UNESCO held a masterclass in Mutare, reported on 18 November 2026, to draft a roadmap for the National AI Strategy 2026-2030. The roadmap is to set actions, institutional responsibilities and timelines. President Mnangagwa launched the strategy in March 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Artificial-intelligence ombudsman</p>
+<p class="monthly-story__name">National AI Charter</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
@@ -118,20 +94,6 @@ Zimbabwe's president appointed the first National Digital Regulatory Committee, 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Virtual asset service provider rules (S.I. 190 of 2026)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Securities and Exchange (Virtual Asset Service Providers) Rules, 2026 (S.I. 190 of 2026)](https://zilslib.co.zw/wp-content/uploads/2026/11/S.I.-190-of-2026-Securities-and-Exchange-Virtual-Asset-Service-Providers-Rules-2026-NOM.pdf)** — Government of Zimbabwe (Government Gazette supplement), 20 November 2026
-
-Zimbabwe gazetted rules for virtual asset service providers on 20 November 2026. A business needs a securities commission licence in one of five classes, or approval as an issuer. The rules require notice of major cyber incidents within 24 hours, and give existing operators six months to apply.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Finance Bill 2026</p>
 
 <div class="bulletin-item" markdown="1">
@@ -145,34 +107,6 @@ Zimbabwe's Finance Minister Mthuli Ncube defended the Finance Bill 2026 at its S
 </div>
 
 ### Data protection
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Licensed data controllers</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[POTRAZ Puts Zimbabwe On Africa’s Digital Map](https://postonsunday.co.zw/2026/11/12/potraz-puts-zimbabwe-on-africas-digital-map/)** — Post On Sunday, 12 November 2026
-
-POTRAZ, Zimbabwe's telecoms regulator, won the PICCASO Africa 2026 award for most outstanding data protection authority in Lagos on 5 November, the Post On Sunday reported. The paper says POTRAZ has licensed more than 2,500 data controllers and certified over 1,500 data protection officers. It also credits POTRAZ with more than 195 enforcement notices.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Trained data protection officers</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[POTRAZ Puts Zimbabwe On Africa’s Digital Map](https://postonsunday.co.zw/2026/11/12/potraz-puts-zimbabwe-on-africas-digital-map/)** — Post On Sunday, 12 November 2026
-
-Summarised under [Data protection](#data-protection).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -268,31 +202,9 @@ Zimbabwe's information ministry has advertised for a Deputy Director for Cyber C
 
 <div class="bulletin-item" markdown="1">
 
-**[ICT ministry gets ZiG1 billion in 2027 budget](https://www.techzim.co.zw/2026/11/ict-ministry-gets-zig1-billion-in-2027-budget/)** — Techzim, 19 November 2026
-
-Techzim reported on 19 November 2026 that Zimbabwe's 2027 Budget allocates about ZiG1 billion to the ICT ministry. The Statement lists 20 projects worth ZiG305.3 million, led by ZiG50 million for school ICT labs and ZiG40 million for the ICT Government Fusion Centre. A Zimbabwe Government Data Exchange receives ZiG5 million.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[ICT Ministry welcomes 2027 Budget measures to reduce mobile phone costs](https://www.heraldonline.co.zw/ict-ministry-welcomes-2027-budget-measures-to-reduce-mobile-phone-costs/)** — The Herald, 2 December 2026
 
 Zimbabwe's ICT ministry welcomed the 2027 budget at the country's AI and Innovation Week in Harare. The budget removes the 25% duty on mobile phones and defers VAT on telecom equipment. It gives the ministry over ZWG1 billion. The money covers last-mile connectivity, school ICT labs, an AI laboratory and local device production.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Data Centre allocation in the 2027 budget proposal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Proposed Estimates of Expenditure for the Year Ending December 31, 2027](https://zimtreasury.co.zw/wp-content/uploads/2026/12/2027-Proposed-book-3-12-26.pdf)** — Ministry of Finance, Economic Development and Investment Promotion (Zimbabwe), 19 November 2026
-
-Zimbabwe's proposed spending estimates for 2027 were presented to Parliament on 19 November 2026. They include ZiG50 million for AI tax analytics at the revenue authority and ZiG30.8 million for data centre upkeep.
 
 </div>
 
@@ -496,42 +408,6 @@ Summarised under [Connectivity](#connectivity).
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Government public key infrastructure</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Proposed Estimates of Expenditure for the Year Ending December 31, 2027](https://zimtreasury.co.zw/wp-content/uploads/2026/12/2027-Proposed-book-3-12-26.pdf)** — Ministry of Finance, Economic Development and Investment Promotion (Zimbabwe), 19 November 2026
-
-Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ICT Government Fusion Centre</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[ICT ministry gets ZiG1 billion in 2027 budget](https://www.techzim.co.zw/2026/11/ict-ministry-gets-zig1-billion-in-2027-budget/)** — Techzim, 19 November 2026
-
-Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[The 2027 National Budget Statement — "Accelerating Economic Transformation and Building Resilience to Climate and Global Shocks" (Zimbabwe)](https://t3n9sm.c2.acecdn.net/wp-content/uploads/2026/11/2027-National-Budget.pdf)** — Ministry of Finance, Economic Development and Investment Promotion (Zimbabwe), 19 November 2026
-
-Finance Minister Mthuli Ncube presented Zimbabwe's 2027 National Budget to Parliament on 19 November 2026. It sets an expenditure ceiling of ZiG358.3 billion and allocates ZiG1.03 billion to the ICT ministry. It cuts customs duty on cellular phones from 25% to zero and provides for ZIMRA's e-TRACE system for the digital services withholding tax.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">National Security Operations Centre</p>
 
 <div class="bulletin-item" markdown="1">
@@ -561,50 +437,6 @@ Zimbabwe's ICT minister told a National Defence University course that cybersecu
 </nav>
 
 ### Data Exchange
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Health information exchange</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[HIE Architecture, Core Platform Configuration, Mediators & Secure Channels](https://www.ungm.org/Public/Notice/322513)** — UNDP Zimbabwe (via UN Global Marketplace), 13 November 2026
-
-UNDP's Zimbabwe office published a request for proposals, reference UNDP-ZWE-02187, on 13 November 2026 for technical assistance in designing the architecture and core platform of a national health information exchange. Bids close on 18 November 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Shared Health Record and National Registry Interconnections with HIE](https://www.ungm.org/Public/Notice/322512)** — UNDP Zimbabwe (via UN Global Marketplace), 13 November 2026
-
-UNDP's Zimbabwe office published a request for proposals, reference UNDP-ZWE-02188, on 13 November 2026. It seeks technical assistance in connecting the national shared health record and core national registries to the health information exchange layer. The connection is to use agreed FHIR profiles. Bids close on 18 November 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Zimbabwe Government Data Exchange</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[ICT ministry gets ZiG1 billion in 2027 budget](https://www.techzim.co.zw/2026/11/ict-ministry-gets-zig1-billion-in-2027-budget/)** — Techzim, 19 November 2026
-
-Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[The 2027 National Budget Statement — "Accelerating Economic Transformation and Building Resilience to Climate and Global Shocks" (Zimbabwe)](https://t3n9sm.c2.acecdn.net/wp-content/uploads/2026/11/2027-National-Budget.pdf)** — Ministry of Finance, Economic Development and Investment Promotion (Zimbabwe), 19 November 2026
-
-Summarised under [Cybersecurity](#cybersecurity).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -668,29 +500,7 @@ Zimbabwe's ICT minister said on 9 December 2026 that national ID cards will beco
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Intermediated Money Transfer Tax (IMTT)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[2027 Budget: Mthuli Ncube raises tax-free threshold to US$150, cuts phone and electric vehicles duty](https://www.newzimbabwe.com/2027-budget-mthuli-ncube-raises-tax-free-threshold-to-us150-cuts-phone-and-electric-vehicles-duty/)** — NewZimbabwe, 20 November 2026
-
-Zimbabwe's Finance Minister Mthuli Ncube proposed on 19 November 2026 cutting the Intermediated Money Transfer Tax from 1.5% to 1.25% on local-currency transactions and from 2% to 1.75% on foreign-currency ones. The 2027 budget also proposes scrapping the 25% duty on cellphones and raising the tax-free threshold to US$150. These are budget proposals, not yet enacted.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Virtual asset service provider registration with the Financial Intelligence Unit</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Securities and Exchange (Virtual Asset Service Providers) Rules, 2026 (S.I. 190 of 2026)](https://zilslib.co.zw/wp-content/uploads/2026/11/S.I.-190-of-2026-Securities-and-Exchange-Virtual-Asset-Service-Providers-Rules-2026-NOM.pdf)** — Government of Zimbabwe (Government Gazette supplement), 20 November 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -776,34 +586,6 @@ Mugova: IMTT makes a US$500 ZIPIT transfer dearer than cash withdrawal; proposes
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Electronic cadastre portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[New digital land registry captures 1m properties, nears launch](https://www.heraldonline.co.zw/new-digital-land-registry-captures-1m-properties-nears-launch/)** — The Herald, 24 November 2026
-
-By 23 November 2026, Zimbabwe's e-Cadastre held over one million of an estimated 1.3-1.4 million property records. Spatial digitisation covers about 60% of the country, and over 100,000 survey diagrams are online. Lands minister Vangelis Haritatos targets an official launch in the first quarter of 2027.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Sole Land Registry</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Zimbabwe to establish sole land registry](https://www.heraldonline.co.zw/zimbabwe-to-establish-sole-land-registry/)** — The Herald, 30 November 2026
-
-Zimbabwe's government plans a single land registry for ownership, occupancy, survey and transfer records, the Herald reported on 30 November 2026. It would rest on a national electronic cadastre due to launch in the first quarter of 2027. The lands minister also announced a new land policy.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Statutory Instrument 76 of 2025 on securitised deeds</p>
 
 <div class="bulletin-item" markdown="1">
@@ -825,64 +607,6 @@ Zimbabwe's Deeds Office will stop accepting paper applications for deed transfer
 </div>
 
 ### Sectoral management information systems
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Education management information system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Data systems transform Zimbabwe's schools](https://www.globalpartnership.org/blog/data-systems-transform-zimbabwes-schools)** — Global Partnership for Education, 11 November 2026
-
-UNICEF Zimbabwe reported on 11 November 2026 that schools such as Masvingo Government Primary now capture and validate data electronically in the revised EMIS. The deputy head says this helps track enrolment, teacher allocation and dropouts. GPE provided US$2.9 million for 2023 to 2026, with UNICEF supporting implementation.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ZIMRA e-TRACE transaction monitoring system</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[The 2027 National Budget Statement — "Accelerating Economic Transformation and Building Resilience to Climate and Global Shocks" (Zimbabwe)](https://t3n9sm.c2.acecdn.net/wp-content/uploads/2026/11/2027-National-Budget.pdf)** — Ministry of Finance, Economic Development and Investment Promotion (Zimbabwe), 19 November 2026
-
-Summarised under [Cybersecurity](#cybersecurity).
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[ZIMRA to buy e-TRACE system to track digital payments](https://www.techzim.co.zw/2026/11/zimra-to-buy-e-trace-system-to-track-digital-payments/)** — Techzim, 19 November 2026
-
-The 2027 Budget Statement, presented on 19 November 2026, says ZIMRA will buy an e-TRACE system by competitive tender. It is to record and monitor electronic transactions by digital service providers, to support the digital services withholding tax. Techzim reports the Statement gives no budget, timeline or data-protection terms.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Health Data Warehouse</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[TA to Develop National Health Data Ingestion, FHIR Integration and ETL/ELT](https://www.ungm.org/Public/Notice/323610)** — UNDP Zimbabwe (via UN Global Marketplace), 25 November 2026
-
-UNDP Zimbabwe opened a request for proposals on national health data ingestion on 25 November 2026, closing 30 November. The contractor is to build FHIR and REST ingestion and ETL/ELT pipelines into the National Health Data Warehouse. Priority health systems are to link through the national health information exchange. Documentation and ministry training are due within 28 days.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[TA to Develop National Health Data Warehouse, Data Marts and Analytics](https://www.ungm.org/Public/Notice/323611)** — UNDP Zimbabwe (via UN Global Marketplace), 25 November 2026
-
-UNDP Zimbabwe opened a request for proposals on 25 November 2026, closing 30 November, to build the National Health Data Warehouse (UNDP-ZWE-02224). The work covers the warehouse, domain data marts and a secure analytics and reporting platform, with health ministry training and handover within 28 calendar days. Data ingestion is to be contracted separately.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -929,48 +653,6 @@ The UN Development Programme is seeking proposals to build a disaster risk infor
 </div>
 
 ### Other GovTech and e-Gov
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic government procurement system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PRAZ to rebrand eGP System as ZEPPS in 2027](https://www.heraldonline.co.zw/praz-to-rebrand-egp-system-as-zepps-in-2027/)** — The Herald (Zimbabwe), 23 November 2026
-
-The Herald reported that the Procurement Regulatory Authority of Zimbabwe plans to rebrand its enhanced electronic procurement system as ZEPPS, effective January 2027. Chief executive Clever Ruswa announced this at a procurement summit in Bulawayo. Change management and co-creation are under way before demonstration tests.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Media commission online accreditation system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ZMC pilots online media accreditation system, seeks stakeholder input](https://hararepost.com/2026/11/26/zmc-pilots-online-media-accreditation-system-seeks-stakeholder-input/)** — HararePost, 26 November 2026
-
-The Zimbabwe Media Commission has begun piloting an online accreditation system. Journalists outside Harare can apply online. The commission seeks stakeholder feedback and plans offices in Masvingo and Mutare.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Zimpost unified digital services platform and app</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Zimbabwe sets digital transformation targets for Zimpost, including AI-powered route optimisation](https://techreviewafrica.com/news/8532/zimbabwe-sets-digital-transformation-targets-for-zimpost-including-ai-powered-route-optimisation)** — Tech Review Africa, 26 November 2026
-
-ICT minister Tatenda Mavetera set targets for Zimbabwe's postal operator at its 2027 strategy workshop. Salary arrears are to be cleared by 31 December 2026. A digital services platform, a mobile app, drone deliveries and AI route planning are due by 30 June 2027. She cited a 16% fall in letter volumes.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1046,20 +728,6 @@ Registrar-General calls a .gov.zw passport application portal fake; NewsDay doub
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">ITU Partner2Connect satellite school connectivity with SES</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Three year free internet for 10 Zim schools](https://www.heraldonline.co.zw/three-year-free-internet-for-10-zim-schools/)** — The Herald (Zimbabwe), 6 November 2026
-
-ITU's Bureau for Telecommunication Development director Cosmas Zavazava said ten Zimbabwean schools connected by satellite will get free internet for three years (reported 6 November 2026). The schools are in ITU's Partner2Connect programme with SES. Nine are connected and the last is due online by 10 November.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Rural network population coverage</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -1097,72 +765,6 @@ Econet Group companies have connected close to 800 Zimbabwean schools and univer
 </nav>
 
 ### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ICT ministry AI Unit</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Government to scale Artificial Intelligence for economic growth and service delivery](https://www.heraldonline.co.zw/government-to-scale-artificial-intelligence-for-economic-growth-and-service-delivery/)** — The Herald, 4 November 2026
-
-Zimbabwe's ICT minister Tatenda Mavetera tasked the ministry's new AI Unit with identifying, testing and scaling AI applications. She spoke at a strategic plan review workshop in Bulawayo. The plan names inaccurate responses, bias and poor data quality as risks.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Smart Traffic Management System (ZRP Smart Policing Programme)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Home Affairs Minister admits Smart Traffic Management System makes mistakes amid motorist complaints](https://www.newzimbabwe.com/home-affairs-minister-admits-smart-traffic-management-system-makes-mistakes-amid-motorist-complaints/)** — NewZimbabwe, 6 November 2026
-
-Zimbabwe's Home Affairs Minister Kazembe Kazembe told the National Assembly that the Smart Traffic Management System makes errors when it captures vehicle registration details, NewZimbabwe reported on 6 November 2026. He accepted motorists' complaints of misidentification and a lapse in police validation before tickets are issued. The number-plate system runs at 20 sites in Harare.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[MP begs Government to waive traffic fines, cites AI system errors](https://www.newzimbabwe.com/mp-begs-government-to-waive-traffic-fines-cites-ai-system-errors/)** — NewZimbabwe, 22 November 2026
-
-Opposition MP Zivai Mhetu asked Parliament to waive fines issued by Harare's AI-powered Smart Traffic Management System, citing errors and more than six million violations since June 2026. Leader of Government Business Ziyambi Ziyambi refused. He said unpaid fines are collected when drivers pass tollgates or renew vehicle licences at ZINARA.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Zimbabwe introduces electronic traffic management system to save lives](https://www.connectingafrica.com/regulation/zimbabwe-introduces-electronic-traffic-management-system-to-save-lives)** — Connecting Africa, 15 December 2026
-
-Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Harare traffic cameras record nearly 7 million traffic offences since introduction – police](https://www.newzimbabwe.com/harare-traffic-cameras-record-nearly-7-million-traffic-offences-since-introduction-police/)** — NewZimbabwe, 27 December 2026
-
-Zimbabwe police said Harare's smart traffic system had recorded close to seven million offences as of 22 December 2026. Cameras cover 20 sites, a national roll-out is planned, and motorists may appeal to police.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Revenue authority AI-driven tax intelligence programme</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Proposed Estimates of Expenditure for the Year Ending December 31, 2027](https://zimtreasury.co.zw/wp-content/uploads/2026/12/2027-Proposed-book-3-12-26.pdf)** — Ministry of Finance, Economic Development and Investment Promotion (Zimbabwe), 19 November 2026
-
-Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1234,6 +836,28 @@ Cassava AI is building its Yamurai platform to teach maths and science free in A
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Smart Traffic Management System (ZRP Smart Policing Programme)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Zimbabwe introduces electronic traffic management system to save lives](https://www.connectingafrica.com/regulation/zimbabwe-introduces-electronic-traffic-management-system-to-save-lives)** — Connecting Africa, 15 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Harare traffic cameras record nearly 7 million traffic offences since introduction – police](https://www.newzimbabwe.com/harare-traffic-cameras-record-nearly-7-million-traffic-offences-since-introduction-police/)** — NewZimbabwe, 27 December 2026
+
+Zimbabwe police said Harare's smart traffic system had recorded close to seven million offences as of 22 December 2026. Cameras cover 20 sites, a national roll-out is planned, and motorists may appeal to police.
+
+</div>
+
+</div>
+
 ### ICT Industry
 
 <div class="monthly-story" markdown="1">
@@ -1281,20 +905,6 @@ Zimbabwe's Procode Platforms, a member of the securities regulator's sandbox, ra
 </nav>
 
 ### Training and skills
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital Logistics Youth Training Programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[DHL, Zimbabwe train digital youth](https://itweb.africa/article/dhl-zimbabwe-train-digital-youth/mYZRXM9gKGAvOgA8)** — ITWeb Africa, 13 November 2026
-
-Zimbabwe's ICT ministry and DHL's Ubuntu Academy launched a three-month Digital Logistics Youth Training Programme for young people. Training covers logistics, AI and robotics, and is delivered through Zimpost digital centres with laptops from the regulator POTRAZ.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1440,42 +1050,6 @@ A CITE analysis of December 2026 found that taxes and regulatory charges take ab
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Customs duty on cellular phones</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Budget cuts duty on cellphones, electric vehicles](https://www.heraldonline.co.zw/budget-cuts-duty-on-cellphones-electric-vehicles/)** — The Herald, 19 November 2026
-
-Finance Minister Mthuli Ncube proposed on 19 November 2026 cutting customs duty on cellular phones from 25% to zero, in a ZiG358.3 billion budget. The Herald reports the duty on electric vehicles falls from 25% to 10%. The measures are budget proposals and are not yet enacted.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[The 2027 National Budget Statement — "Accelerating Economic Transformation and Building Resilience to Climate and Global Shocks" (Zimbabwe)](https://t3n9sm.c2.acecdn.net/wp-content/uploads/2026/11/2027-National-Budget.pdf)** — Ministry of Finance, Economic Development and Investment Promotion (Zimbabwe), 19 November 2026
-
-Summarised under [Cybersecurity](#cybersecurity).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Smartphone ownership among mobile phone users</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Zimbabwe scraps mobile customs duty](https://itweb.africa/article/zimbabwe-scraps-mobile-customs-duty/kYbe9MXbBAnvAWpG)** — ITWeb Africa, 20 November 2026
-
-Zimbabwe's finance minister proposed in the 2027 National Budget to cut customs duty on mobile phones from 25% to zero. The ICT minister backs the measure, saying device cost is a barrier to digital inclusion. The budget gives the ICT ministry ZiG1 billion, double its 2026 allocation.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Digital Futures programme for young people with disabilities</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1483,42 +1057,6 @@ Zimbabwe's finance minister proposed in the 2027 National Budget to cut customs 
 **[Sightsavers opens digital skills programme for young people with disabilities across Africa](https://www.sightsavers.org/news/2026/12/sightsavers-opens-digital-skills-programme-for-young-people-with-disabilities-across-africa/)** — Sightsavers, 2 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 Sightsavers opened applications on 2 December 2026 for Digital Futures, a programme supported by the Mastercard Foundation. Over 4.5 years it will support more than 12,000 young people with disabilities in Kenya, Nigeria, Ghana, Zambia, Senegal, Tanzania and Zimbabwe to build digital skills, find work and start businesses. No funding amount is stated.
-
-</div>
-
-</div>
-
-## Data
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Data">
-<a href="#national-statistics">National statistics</a>
-</nav>
-
-### National statistics
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ZIMSTAT chatbot, WhatsApp and toll-free lines</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ZIMSTAT opens a direct line to the people as Africa marks Statistics Day](https://www.heraldonline.co.zw/zimstat-opens-a-direct-line-to-the-people-as-africa-marks-statistics-day/)** — The Herald, 19 November 2026
-
-The Zimbabwe National Statistics Agency launched a chatbot, a WhatsApp line and a toll-free line on 18 November 2026, African Statistics Day. The public can use them to query statistics, verify survey enumerators and give feedback.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Zimbabwe Labour Market Information System (ZLMIS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Government launches system to improve labour market planning](https://www.heraldonline.co.zw/government-launches-system-to-improve-labour-market-planning/)** — The Herald, 25 November 2026
-
-Zimbabwe launched the Zimbabwe Labour Market Information System, a portal combining ZIMSTAT, NSSA and other agencies' data on jobs, wages, productivity, social security and skills, The Herald reported on 25 November 2026. The ICT ministry hosts it at the National Data Centre. The system is meant to strengthen Zimbabwe's part in the SADC Labour Market Observatory.
 
 </div>
 
@@ -1557,6 +1095,14 @@ Summarised under [Connectivity](#connectivity).
 **[Zimbabwe, Sudan and six other African countries may need a US licence for AI chips](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/)** — Innovation Village, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ERI/ERI-monthly.html" title="ERI">Eritrea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a>
 
 Congress has passed an export bill that would require firms from eight African countries under US arms embargoes to hold a licence to rent advanced AI chips. President Trump said on 24 December that he would sign it. Commerce Department rules would follow within 60 days of enactment.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[What's in the chip bill that Trump says he won't sign?](https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/)** — CBS News, 30 December 2026
+
+Trump's 27 December post lets the bill become law unsigned on 1 January; penalties $1.2m, 10-year limit.
 
 </div>
 

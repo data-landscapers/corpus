@@ -1,12 +1,12 @@
 ---
 title: Somalia: status report
-compiled: 2026-12-31
+compiled: 2027-01-01
 place: SOM
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-23
 intersections_read: 7
-sources_cited: 304
+sources_cited: 305
 sections_written: 39
 not_established: 1
 acquire_lines: 38
@@ -354,7 +354,7 @@ Across the 23 categories assessed in 2024 the mean score is 3.7 out of 10, the w
 
 [On 27 December 2026 the US president said he had directed his administration to ban money transfers from the United States to Somalia, through an executive order still to come](https://itweb.africa/article/trump-plans-ban-on-us-remittances-to-somalia/mYZRXM9gBPVvOgA8). [By 29 December no order had been issued, and the legal authority, the firms affected and any exemptions had not been clarified](https://itweb.africa/article/somali-americans-challenge-trumps-remittance-ban/KBpdg7pm8zzMLEew). [Somalia's National Economic Council put individual remittances at about US$3.13bn in 2025, up 15.2%](https://itweb.africa/article/somali-americans-challenge-trumps-remittance-ban/KBpdg7pm8zzMLEew). [An estimated quarter to a third of remittances come from the United States](https://itweb.africa/article/somali-americans-challenge-trumps-remittance-ban/KBpdg7pm8zzMLEew).
 
-[In December 2026 the US Congress passed a bill requiring companies headquartered in Somalia and seven other African countries to hold a US licence to rent advanced AI chips through the cloud](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [Buying the chips has required a licence since 2023](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [On 24 December the US president said he would sign the bill](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/).
+[In December 2026 the US Congress passed a bill requiring companies headquartered in Somalia and seven other African countries to hold a US licence to rent advanced AI chips through the cloud](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [Buying the chips has required a licence since 2023](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [On 27 December 2026 the president said he would not sign it but would let it go forward, and it was set to become law on 1 January 2027](https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/).
 
 [In March 2026 Somalia's border management ran on PISCES, the US-backed biometric screening system](https://www.biometricupdate.com/202603/somalia-makes-biometric-digital-id-mandatory-for-inter-state-travel). [In January 2025 the FBI's Criminal Justice Information Services division sought vendors to run Somalia's police biometric identification system at Aden Adde International Airport](https://www.hiiraan.com/news4/2025/Jan/199793/fbi_seeks_vendors_to_support_somalia_s_biometric_identification_system.aspx).
 

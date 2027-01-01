@@ -1,12 +1,12 @@
 ---
 title: South Sudan: status report
-compiled: 2026-12-31
+compiled: 2027-01-01
 place: SSD
 region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-10
 intersections_read: 7
-sources_cited: 279
+sources_cited: 280
 sections_written: 39
 not_established: 0
 acquire_lines: 51
@@ -389,7 +389,7 @@ South Sudan Meteorological Services [is installing 27 more automatic weather sta
 
 [On 12 May 2026 the United States sanctioned Crawford Capital, the e-government contractor, accusing it of involvement in diverting public resources and foreign aid](https://thecapitaltimes.co.ug/on-the-spot-ura-links-with-us-sanctioned-south-sudan-firm-crawford-capital-raises-concern). [In June 2026 the company denied that it retains 75% of government revenue](https://www.sudanspost.com/crawford-denies-75-govt-revenue-retention-amid-mounting-public-scrutiny/).
 
-[In December 2026 the US Congress passed a bill requiring companies headquartered in South Sudan and seven other African countries to hold a US licence to rent advanced AI chips through the cloud](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [Buying the chips has required a licence since 2023](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [On 24 December the US president said he would sign the bill](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/).
+[In December 2026 the US Congress passed a bill requiring companies headquartered in South Sudan and seven other African countries to hold a US licence to rent advanced AI chips through the cloud](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [Buying the chips has required a licence since 2023](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [On 27 December 2026 the president said he would not sign it but would let it go forward, and it was set to become law on 1 January 2027](https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/).
 
 [In 2022 the US health department granted US$0.96 million for the national health information system](https://data-explorer.oecd.org/vis?lc=en&df[ds]=DcdDisseminateFinalDMZ&df[id]=DSD_CRS%40DF_CRS&df[ag]=OECD.DCD.FSD&dq=USA.SSD.1000.._T._T.C.Q._T..&pd=2022%2C2022&to[TIME_PERIOD]=false). It granted a further [US$3.89 million in 2023](https://data-explorer.oecd.org/vis?lc=en&df[ds]=DcdDisseminateFinalDMZ&df[id]=DSD_CRS%40DF_CRS&df[ag]=OECD.DCD.FSD&dq=USA.SSD.1000.._T._T.C.Q._T..&pd=2023%2C2023&to[TIME_PERIOD]=false) and [US$1.80 million in 2024](https://data-explorer.oecd.org/vis?lc=en&df[ds]=DcdDisseminateFinalDMZ&df[id]=DSD_CRS%40DF_CRS&df[ag]=OECD.DCD.FSD&dq=USA.SSD.1000.._T._T.C.Q._T..&pd=2024%2C2024&to[TIME_PERIOD]=false).
 

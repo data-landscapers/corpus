@@ -1,14 +1,14 @@
 ---
-title: South Sudan — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: South Sudan — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: SSD
-ledger_rows: 34
+ledger_rows: 26
 not_held: 9
-record: 4353dd39ccf4
+record: a5244e44194e
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -35,8 +35,6 @@ record: 4353dd39ccf4
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
 <a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#legislation-and-regulation">Legislation and regulation</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
@@ -53,22 +51,6 @@ record: 4353dd39ccf4
 **[Government moves to strengthen emergency communication and disaster preparedness](https://eyeradio.org/government-moves-to-strengthen-emergency-communication-and-disaster-preparedness/)** — Eye Radio, 15 December 2026
 
 South Sudan is developing a National Emergency Telecommunication Plan with support from the ITU. A workshop reviewed and validated the draft, which is to be tied to the Early Warning for All initiative and the Common Alerting Protocol.
-
-</div>
-
-</div>
-
-### Legislation and regulation
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ICT Authority</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ICT Minister Updates President Kiir On Plans To Strengthen South Sudan’s Digital Capacity](https://ssbc.gov.ss/news-detail.php?cat=news&id=1095)** — South Sudan Broadcasting Corporation (SSBC), 30 November 2026
-
-South Sudan's caretaker ICT minister, Ateny Wek Ateny, briefed President Salva Kiir on plans for a national ICT Authority. He said talks were under way on memoranda with international organisations covering digital infrastructure and technical capacity.
 
 </div>
 
@@ -146,34 +128,6 @@ South Sudan's Human Rights Commission supports the hybrid digital elections set 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Bayobab national and cross-border fibre network</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Bayobab East to West Connectivity Project: fibre laid](https://tech.africa/bayobab-east-west-fibre-south-sudan/)** — TechAfrica, 3 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
-
-Bayobab, an MTN Group company, said on 22 October 2026 that civil works and fibre deployment are complete on the Kenya and South Sudan segments of Northern Route 1 of its East-to-West Connectivity Project. The segments carry 2,038km of fibre, and service activation is the next step. The company gave no activation date, customers or cost.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">MTN service in Yambio, Western Equatoria</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[BUSINESS: Yambio business community calls for improved MTN networking system](https://www.onecitizendaily.com/index.php/2026/11/20/business-yambio-business-community-calls-for-improved-mtn-networking-system/)** — One Citizen Daily Newspaper, 20 November 2026
-
-The head of Yambio's business community in South Sudan asked MTN to improve its network, One Citizen Daily reported on 20 November 2026. He said poor service disrupts trade and ordering, and complained of high voice and data prices.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">MTN South Sudan customer base</p>
 
 <div class="bulletin-item" markdown="1">
@@ -232,20 +186,6 @@ South Sudan's National Communications Authority said on 18 December 2026 that it
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Central bank and communications authority memorandum on digital financial services security</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Central Bank and National Communication Authority sign MoU on digital security](https://www.onecitizendaily.com/index.php/2026/11/05/central-bank-and-national-communication-authority-sign-mou-on-digital-security/)** — One Citizen Daily, 5 November 2026
-
-The Bank of South Sudan and the National Communication Authority signed an updated memorandum on digital financial services on 4 November 2026. It revises their 2018 agreement. It provides for information sharing, joint supervision and enforcement, and stronger consumer protection and cybersecurity.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Breach of UNHCR's refugee health information system (iRHIS)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -296,25 +236,9 @@ South Sudan's National Communication Authority opened a two-day workshop in Juba
 <a href="#registries">Registries</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
 
 ### Digital Identity and CRVS
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Refugee and returnee registration and identity documents</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sudan Situation: UNHCR Monthly External Update #124 - October 2026](https://data.unhcr.org/en/documents/download/125047)** — UNHCR, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
-
-UNHCR's October 2026 update says Sudan began issuing refugee identity cards in White Nile, where nearly 2,900 refugees received foreigner numbers. It also reports biometric registration in Chad and Fayda digital ID issuance at Ethiopia's Ura refugee site.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -335,22 +259,6 @@ Simprints won an OpenAI Foundation grant for three years of research on offline 
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">South Sudan Interbank Payment and Settlement System (SSIPSS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Central Bank launches electronic payment system to replace manual cheques](https://eyeradio.org/central-bank-launches-electronic-payment-system-to-replace-manual-cheques/)** — Eye Radio, 24 November 2026
-
-On 24 November 2026, South Sudan's central bank and finance ministry launched the SSIPSS interbank payment system. It links real-time gross settlement and automated clearing to the government's financial management system, IFMIS. Government payments go directly to payees' accounts at licensed commercial banks, replacing manual cheques.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Opinion| South Sudan leaps away from the cheque book](https://www.radiotamazuj.org/en/news/article/opinion-south-sudan-leaps-away-from-the-cheque-book)** — Radio Tamazuj, 24 November 2026
-
-A University of Juba economist assessed South Sudan's SSIPSS payment system, launched on 24 November 2026. He argues the rails digitise arrears but do not create cash. He urges a rule of no commitment without cash and quarterly IFMIS reports.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -384,14 +292,6 @@ Equity Bank has added PAPSS cross-border payments, interoperable QR payments in 
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
-**[ICT Minister Updates President Kiir On Plans To Strengthen South Sudan’s Digital Capacity](https://ssbc.gov.ss/news-detail.php?cat=news&id=1095)** — South Sudan Broadcasting Corporation (SSBC), 30 November 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
 **[South Sudan downgraded in global ratings report on civic freedoms](https://monitor.civicus.org/press_release/2026/south-sudan/)** — CIVICUS Monitor, 8 December 2026
 
 Summarised under [Public debate and participation in policymaking](#public-debate-and-participation-in-policymaking).
@@ -411,22 +311,6 @@ Summarised under [Public debate and participation in policymaking](#public-debat
 **[Finance Ministry urges public to use authorized payment channels following IFMIS integration](https://eyeradio.org/finance-ministry-urges-public-to-use-authorized-payment-channels-following-ifmis-integration/)** — Eye Radio, 2 December 2026
 
 South Sudan's finance ministry said on 1 December 2026 that its financial management system is now linked to the central bank's real-time settlement system. Government payments are to go only through authorised, monitored banking channels.
-
-</div>
-
-</div>
-
-### Other GovTech and e-Gov
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">eServices.gov.ss single government account</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[eServices Account: Government Services \[South Sudan\] - Government Ministries & Agencies and their services](https://accounts.eservices.gov.ss/mdas)** — Government of South Sudan (eServices portal), 11 November 2026
-
-South Sudan's eServices portal listed 14 ministries and agencies on 11 November 2026. The National Communication Authority offered 22 online services, including licence and type-approval applications, and the Revenue Authority's customs division offered permit and licence applications.
 
 </div>
 
@@ -581,42 +465,10 @@ MTN South Sudan and UNHCR launched the first phase of a partnership on 1 Decembe
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
-<a href="#open-data">Open data</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geospatial-data">Geospatial data</a>
 </nav>
 
-### Open data
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Finance ministry online reports library</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Reports](https://mofp.gov.ss/publications/reports)** — Ministry of Finance and Planning, Republic of South Sudan, 1 November 2026
-
-South Sudan's Ministry of Finance and Planning lists 130 documents on its reports page. The newest is dated 28 November 2026. The first page includes the draft budget book for FY2025-26 and World Bank safeguard plans. It also carries a notice on a biometric headcount of public servants.
-
-</div>
-
-</div>
-
 ### Geospatial data
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Meteorological forecasting and warning service</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Weekly Weather Outlook, Monitoring and Forecast, 04 - 11 November 2026](https://meteosouthsudan.com.ss/documents/95/South_Sudan_Weekly_Outlook___04_-_11_November_2026.pdf)** — South Sudan Meteorological Service, 1 November 2026
-
-The South Sudan Meteorological Service published a weekly outlook covering 4 to 11 November 2026. It reports rainfall observed between 24 and 31 October, gives county forecasts, and warns of heat stress on 4 and 5 November.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -649,6 +501,14 @@ Summarised under [Connectivity](#connectivity).
 **[Zimbabwe, Sudan and six other African countries may need a US licence for AI chips](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/)** — Innovation Village, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ERI/ERI-monthly.html" title="ERI">Eritrea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a>
 
 Congress has passed an export bill that would require firms from eight African countries under US arms embargoes to hold a licence to rent advanced AI chips. President Trump said on 24 December that he would sign it. Commerce Department rules would follow within 60 days of enactment.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[What's in the chip bill that Trump says he won't sign?](https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/)** — CBS News, 30 December 2026
+
+Trump's 27 December post lets the bill become law unsigned on 1 January; penalties $1.2m, 10-year limit.
 
 </div>
 

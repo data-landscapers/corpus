@@ -1,12 +1,12 @@
 ---
 title: Zimbabwe: status report
-compiled: 2026-12-31
+compiled: 2027-01-01
 place: ZWE
 region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-05
 intersections_read: 7
-sources_cited: 287
+sources_cited: 288
 sections_written: 39
 not_established: 0
 acquire_lines: 37
@@ -389,7 +389,7 @@ In 2025 the GovTech Maturity Index recorded [no regular government release of ci
 
 [In June 2026 Liquid C2, part of the Zimbabwean Econet Group, opened Africa's first Google Cloud Partner Experience Centre in Johannesburg](https://technomag.co.zw/masiyiwa-manyika-put-zimbabwean-capital-talent-at-centre-of-googles-1b-africa-cloud-push/). [Strive Masiyiwa and Google senior vice-president James Manyika appeared for Google's continent-wide cloud and AI jobs push at the Africa Cloud Summit that month](https://technomag.co.zw/masiyiwa-manyika-put-zimbabwean-capital-talent-at-centre-of-googles-1b-africa-cloud-push/). [The US embassy said on 25 September 2026 that all US health funding to Zimbabwe would end at the end of that month](https://www.independent.co.uk/news/world/americas/zimbabwe-donald-trump-hiv-harare-washington-b3056549.html). [Zimbabwe had withdrawn from a bilateral health memorandum](https://www.independent.co.uk/news/world/americas/zimbabwe-donald-trump-hiv-harare-washington-b3056549.html).
 
-[In December 2026 the US Congress passed a bill requiring companies headquartered in Zimbabwe and seven other African countries to hold a US licence to rent advanced AI chips through the cloud](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [The rule would apply above a computing threshold the US Commerce Department has still to set](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [Buying the chips has required a licence since 2023](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [On 24 December the US president said he would sign the bill](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/).
+[In December 2026 the US Congress passed a bill requiring companies headquartered in Zimbabwe and seven other African countries to hold a US licence to rent advanced AI chips through the cloud](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [The rule would apply above a computing threshold the US Commerce Department has still to set](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [Buying the chips has required a licence since 2023](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [On 27 December 2026 the president said he would not sign it but would let it go forward, and it was set to become law on 1 January 2027](https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/).
 
 ### China activities
 <!-- geopol.china -->

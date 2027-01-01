@@ -1,14 +1,14 @@
 ---
-title: DR Congo — News, Nov – Dec 2026
-compiled: 2026-12-31
-period: 2026-11-01 to 2026-12-31
+title: DR Congo — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: COD
-ledger_rows: 95
+ledger_rows: 64
 not_held: 4
-record: 91c0c74c901d
+record: 9f343840e784
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -52,20 +52,6 @@ record: 91c0c74c901d
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Digital governance framework</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Du 03 au 05 novembre 2026 : l’ARPTC travaille d’arrache-pied pour doter le Code du Numérique des mesures d’application](https://lequotidienrdc.com/du-03-au-05-novembre-2026-larptc-travaille-darrache-pied-pour-doter-le-code-du-numerique-des-mesures-dapplication/)** — Le Quotidien RDC, 4 November 2026
-
-DR Congo's digital economy minister opened a review of seven draft cybersecurity orders under the Code du numérique on 3 November 2026. The regulator ARPTC said a diagnostic report and a 2026-2030 digital governance framework are validated. Sixty-three minimum requirements await validation; a government SOC and national CSIRT are still being designed.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">National digital plan 2026-2030</p>
 
 <div class="bulletin-item" markdown="1">
@@ -93,50 +79,6 @@ DR Congo's digital economy minister said a roadmap to 2030 for the sector's poli
 </div>
 
 ### Legislation and regulation
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Bill amending the Code du numérique on minors' access to social platforms</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sénat : examen mercredi des amendements sur la proposition de loi modifiant Code numérique](https://acp.cd/nation/senat-examen-mercredi-des-amendements-sur-la-proposition-de-loi-modifiant-code-numerique/)** — ACP (Agence Congolaise de Presse), 2 November 2026
-
-The DRC Senate adopted on 31 October 2026 the joint committee report on a bill amending the 2023 digital code to protect minors online. Twenty-two senators' amendments go to the joint committee, which has 72 hours to examine them before the sitting of 4 November. Senators raised age bands for minors, access to digital content and age verification.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sénat : adoption d’une proposition de loi protégeant les mineurs sur les réseaux sociaux - ACP](https://acp.cd/nation/senat-adoption-dune-proposition-de-loi-protegeant-les-mineurs-sur-les-reseaux-sociaux/)** — Agence Congolaise de Presse (ACP), 25 November 2026
-
-The DRC Senate voted 76 to none on 24 November 2026 to adopt a bill amending the Code du numérique of 13 March 2023 to protect minors on social networks, after adopting 23 joint-committee amendments. The text gives roles to the digital regulator, the data-protection authority and the national cybersecurity agency. It now goes to the National Assembly.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cybersecurity implementing orders (seven arrêtés)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cybersécurité : un atelier de validation de sept arrêtés lancé à Kinshasa](https://acp.cd/economie/cybersecurite-un-atelier-de-validation-de-sept-arretes-lance-a-kinshasa/)** — Agence congolaise de presse, 3 November 2026
-
-The DRC digital economy ministry and the telecoms regulator ARPTC opened a workshop on 3 November 2026 to validate seven ministerial orders on cybersecurity. The orders cover incident notification, audits, registers for AI systems and critical infrastructure. The workshop runs to 5 November.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Du 03 au 05 novembre 2026 : l’ARPTC travaille d’arrache-pied pour doter le Code du Numérique des mesures d’application](https://lequotidienrdc.com/du-03-au-05-novembre-2026-larptc-travaille-darrache-pied-pour-doter-le-code-du-numerique-des-mesures-dapplication/)** — Le Quotidien RDC, 4 November 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -331,42 +273,10 @@ Regulator listed about a hundred social media accounts and says some 2,000 were 
 ## Finance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
-<a href="#mous-and-other-agreements">MoUs and other agreements</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#new-investments">New investments</a>
 </nav>
 
-### MoUs and other agreements
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital donor coordination group (Groupe interbailleurs du numérique)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[«La Nation digitale 2030 : faire de la collaboration un principe de gouvernance »(Ministre de l’Economie numérique) - ACP](https://acp.cd/nation/la-nation-digitale-2030-faire-de-la-collaboration-un-principe-de-gouvernance-ministre-de-leconomie-numerique/)** — Agence congolaise de presse (ACP), 11 November 2026
-
-DR Congo's digital economy minister, Augustin Kibassa, closed a meeting of state IT directors in Kinshasa on 11 November 2026, ACP reported. Augustin Kibassa cited a USD 510 million World Bank and AFD digital project and a presidential pledge of about USD 1 billion. A donor group set up in July 2026 aligns funders to avoid duplicate projects.
-
-</div>
-
-</div>
-
 ### New investments
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Public-finance governance support, phase IV (AFD)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[RDC : adoption de trois projets de loi de ratification d’accords de financement (Conseil des ministres) - ACP](https://acp.cd/nation/rdc-adoption-de-trois-projets-de-loi-de-ratification-daccords-de-financement-conseil-des-ministres/)** — Agence Congolaise de Presse, 21 November 2026
-
-The Democratic Republic of the Congo's Council of Ministers adopted a bill ratifying credit CCD 120503Y from the French Development Agency. The credit is worth EUR 70 million for a project supporting computerised resource mobilisation.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -420,59 +330,7 @@ The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Mobile market, regulator's quarterly observatory</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Télécoms : Kinshasa concentre plus de 19 millions d’abonnements mobiles actifs - ACP](https://acp.cd/economie/telecoms-kinshasa-concentre-plus-de-19-millions-dabonnements-mobiles-actifs/)** — Agence Congolaise de Presse (ACP), 4 November 2026
-
-DR Congo had 77 million active mobile subscriptions in the second quarter of 2026, the regulator ARPTC's observatory reported, as carried by ACP on 4 November. Penetration rose from 66.8% to 68.6% and sector revenue rose 5.3% to USD 665.6m. Kinshasa held 19.59m subscriptions and about a third of revenue.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[RD Congo : le gouvernement ambitionne 3 000 sites télécoms en zones rurales d’ici 2030](https://www.wearetech.africa/fr/fils/actualites/telecom/rd-congo-le-gouvernement-ambitionne-3-000-sites-telecoms-en-zones-rurales-d-ici-2030)** — We Are Tech Africa, 28 December 2026
-
-The Democratic Republic of Congo aims to build 3,000 rural connectivity sites and 100 community digital centres by 2030. A 40-site pilot has begun, funded through the universal service fund.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">WACS submarine cable (Muanda landing)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[WACS cable repairs enter critical phase](https://itweb.africa/article/wacs-cable-repairs-enter-critical-phase/lLn14MmQ9DnMJ6Aa)** — ITWeb Africa, 9 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a>
-
-Congo Telecom said a repair vessel was due on 11 November 2026 at the WACS fault between the two Congos. A disruption on 29 October cut its primary circuits. The operator said failover to backup links kept customers connected. It listed earlier WACS outages in 2020, August 2023 and January 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[WACS subsea cable returns online](https://www.itweb.africa/article/wacs-subsea-cable-returns-online/lLn147mQ96Z7J6Aa)** — ITWeb Africa, 19 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COG/COG-monthly.html" title="COG">Congo</a>
-
-Congo Telecom said the WACS submarine cable was back in service on 16 November 2026, two days before its 18 November target. The fault, dated 29 October, lay on the segment between the Democratic Republic of Congo and the Republic of Congo. Repairs were made at sea, supported by teams at the Matombi and Muanda landing stations.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">National public content-delivery network</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Data Center national, CDN et .cd : S.E Augustin Kibassa Maliba mobilise des investisseurs pour financer trois projets numériques stratégiques](https://augustinkibassa.cd/2026/11/17/data-center-national-cdn-et-cd-s-e-augustin-kibassa-maliba-mobilise-des-investisseurs-pour-financer-trois-projets-numeriques-strategiques/)** — Cabinet du ministre de l'Économie numérique (RDC), 17 November 2026
-
-The Democratic Republic of the Congo's digital economy minister sought financing in South Africa on 17 November 2026 from the Development Bank of Southern Africa, Ghana International Bank and D'Arrigo International. The three projects are a national data centre, a national content-delivery network and reformed management of the .cd domain. No sum or agreement was stated.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -565,6 +423,20 @@ Residents of Bunia, in the Democratic Republic of the Congo, have faced serious 
 **[Think, Believe, Connect: Building an Africa Where “Geography No Longer Determines Connectivity”](https://www.telecomreviewafrica.com/articles/exclusive-interviews/29628-think-believe-connect-building-an-africa-where-geography-no-longer-determines-connectivity/)** — Africa Telecom Review, 24 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 BCS says it will open East-West and East-South fibre corridors in early 2027. Its founder reports about 4,700 km of fibre in DR Congo, with 3,000 km more planned in 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mobile market, regulator's quarterly observatory</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[RD Congo : le gouvernement ambitionne 3 000 sites télécoms en zones rurales d’ici 2030](https://www.wearetech.africa/fr/fils/actualites/telecom/rd-congo-le-gouvernement-ambitionne-3-000-sites-telecoms-en-zones-rurales-d-ici-2030)** — We Are Tech Africa, 28 December 2026
+
+The Democratic Republic of Congo aims to build 3,000 rural connectivity sites and 100 community digital centres by 2030. A 40-site pilot has begun, funded through the universal service fund.
 
 </div>
 
@@ -838,99 +710,13 @@ Civil registry offices in government-held North Kivu had been unable to issue bi
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Card-and-wallet interoperability service</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Visa RDC lance l’option de paiement par téléphone Android](https://www.radiookapi.net/2026/11/17/actualite/societe/visa-rdc-lance-loption-de-paiement-par-telephone-android)** — Radio Okapi, 17 November 2026
-
-Visa launched Tap to Pay on its Visa Pay app in the Democratic Republic of the Congo on 16 November 2026. It lets Android phones pay at card terminals. The Banque centrale du Congo has linked a ban on cash and foreign-currency commercial transactions, due in April 2027, to interoperable digital payments.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Wave electronic-money institution licence</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[RDC : Wave décroche le feu vert réglementaire de la Banque centrale pour lancer ses opérations](https://leconomie.info/article/rdc-wave-decroche-le-feu-vert-reglementaire-de-la-banque-centrale-pour-lancer-ses-operations)** — Le quotidien L'Economie, 18 November 2026
-
-The Banque centrale du Congo granted Wave an electronic-money institution licence, announced on 17 November 2026. ARPTC put DRC mobile-money revenue at USD 477 million in 2025, up 30.5 per cent. M-Pesa led with USD 207 million, followed by Airtel Money with USD 194.8 million.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Inclusion financière : la BCC agrée Wave, un nouvel acteur de la monnaie électronique en RDC](https://www.bcc.cd/articles/monnaie-et-paiements/bcc-agree-wave-monnaie-electronique-2026)** — Banque Centrale du Congo, 23 November 2026
-
-The Central Bank of Congo published a notice on 23 November 2026 that it has licensed Wave as an electronic money institution. The notice links the licence to its financial inclusion aims. It also links it to the reform of 9 April 2027 reserving cash commercial settlements for the Congolese franc.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Unified civil-service payroll file</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[RDC : discordances des effectifs, manque de fiabilité des bases de données et incohérences dans les listings de paie, les principales défaillances révélées par l’audit de l’état liquidatif de la paie des fonctionnaires](https://actualite.cd/2026/11/22/rdc-discordances-des-effectifs-manque-de-fiabilite-des-bases-de-donnees-et-incoherences)** — Actualite.cd, 22 November 2026
-
-Actualite.cd reported that an Inspection generale des finances audit of the DR Congo civil-service payroll was presented to the Council of Ministers on 20 November 2026. It found unreliable databases and mismatches between payroll statements and listings. President Tshisekedi ordered payroll files unified and duplicates removed.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
 **[RDC : le Gouvernement veut mettre en place un système numérique centralisé pour la paie des agents publics](https://7sur7.cd/2026/12/10/rdc-le-gouvernement-veut-mettre-en-place-un-systeme-numerique-centralise-pour-la-paie)** — 7sur7.cd, 10 December 2026
 
 The DR Congo's finance inspectorate proposed a single digital platform for the whole public payroll chain on 9 December 2026. It did so at a meeting chaired by the prime minister, after auditing civil service payment statements. Priority actions have still to be defined.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Central bank action against unlicensed digital lenders</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Congo-Kinshasa: La BCC met en garde contre l'application de crédit numérique « Crédit Rapid », non agréée au pays](https://fr.allafrica.com/stories/202611250475.html)** — Radio Okapi (via allAfrica), 24 November 2026
-
-On 24 November 2026 the Central Bank of Congo warned the public about the digital credit app Crédit Rapid. It said the app is not licensed in the country. The warning repeats a public notice dated 12 November 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Central bank de-dollarisation deadline</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Interdiction des paiements commerciaux en espèces en dollars et de leur importation physique](https://actualite.cd/2026/11/29/interdiction-des-paiements-commerciaux-en-especes-en-dollars-et-de-leur-importation)** — Actualite.cd, 29 November 2026
-
-The governor of the Banque centrale du Congo, André Wameso, said on 25 November 2026 that a ban on commercial cash payments in foreign currency takes effect on 9 April 2027. Physical import of foreign banknotes will be reserved to the central bank. Holding dollars, bank deposits and electronic or bank settlement stay lawful. He cited a central bank study that found US$8.5 billion in cash imported in 2025, against a US$1.5 billion rise in bank deposits.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Africell Wazzam digital wallet</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Exclusive: Africell plans financial services push across Africa](https://www.semafor.com/article/11/30/2026/africell-plans-financial-services-push-across-africa)** — Semafor, 30 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/AGO/AGO-monthly.html" title="AGO">Angola</a>
-
-Africell's chief executive told Semafor on 30 November 2026 that the company plans a financial services business called Wazzam. It would be a digital wallet in The Gambia, Sierra Leone, Angola and DR Congo by end-2027. Lending and credit scoring are planned later.
 
 </div>
 
@@ -954,29 +740,7 @@ Vodacom DRC subscribers report M-Pesa debits for bundles, transfers and card pay
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">VAT registration of foreign digital service providers</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[DR Congo Requires Foreign Digital Service Providers to Register and Pay VAT](https://bankable.africa/en/business-climate/1111-3973-dr-congo-requires-foreign-digital-service-providers-to-register-and-pay-vat)** — Bankable, 11 November 2026
-
-The DR Congo's tax directorate told foreign digital service providers on 5 November 2026 to register and pay VAT, Bankable Africa reported. They had to open an e-Impôts account by 10 November and pay by 15 November. The rule covers streaming, cloud, software, online advertising, app stores and marketplaces.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Business-creation single window</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Fourniture, déploiement et mise en service d’un système intégré de Plateforme GUCE 2.0 pour le Guichet Unique de Création d'Entreprises (World Bank procurement notice OP00482702, Invitation for Bids)](https://projects.banquemondiale.org/fr/projects-operations/procurement-detail/OP00482702)** — World Bank, 20 November 2026
-
-The DR Congo's TRANSFORME project unit invited bids on 20 November 2026 for a GUCE 2.0 platform, a one-stop shop for registering businesses. The World Bank finances it. Bidders need a turnover of USD 2.2 million, and bids are due on 6 January 2027.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -994,31 +758,9 @@ DR Congo's entrepreneurship minister said on 8 December 2026 that companies can 
 
 <div class="bulletin-item" markdown="1">
 
-**[RDC : plus de 1,8 million de dossiers fonciers identifiés, seulement 14,8 % numérisés](https://www.congojournal.com/articles/13827/rdc-plus-de-1-8-million-de-dossiers-fonciers-identifies-seulement-14-8-numerises)** — Congo Journal, 23 November 2026
-
-The Democratic Republic of the Congo's land affairs minister reported to the Council of Ministers on 20 November 2026. Digitisation of land archives had identified 1,822,051 files, of which 14.8 per cent were digitised. The work began in Kinshasa on 17 August 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[RDC : 48 000 DOSSIERS FONCIERS NUMÉRISÉS, UN PREMIER PAS VERS LA SOUVERAINETÉ FONCIÈRE ET LA MODERNISATION DU TERRITOIRE](https://expobeton-newsletter.net/rdc-48-000-dossiers-fonciers-numerises-un-premier-pas-vers-la-souverainete-fonciere-et-la-modernisation-du-territoire/)** — Expobeton Newsletter, 14 December 2026
 
 President Tshisekedi told the Congolese Parliament on 14 December 2026 that over 48,000 land files had been digitised during the year. The work covered 25 land registry districts, against a national target of 149.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">FRAP public-administration reference file</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Identification biométrique des Agents Publics : le VPM Jean-Pierre Lihau réceptionne un lot de matériels pour renforcer les opérations sur le terrain - Portail de la Fonction Publique RDC](https://fonctionpublique.gouv.cd/identification-biometrique-des-agents-publics-le-vpm-jean-pierre-lihau-receptionne-un-lot-de-materiels-pour-renforcer-les-operations-sur-le-terrain/)** — Portail de la Fonction publique (RDC), 30 November 2026
-
-The DR Congo civil service ministry received computers, scanners, fingerprint readers and cards from the World Bank, reported on 30 November 2026. They support biometric identification of public servants. They also support clean-up of the civil service reference file in every province.
 
 </div>
 
@@ -1039,76 +781,6 @@ DR Congo's interior minister opened a seven-day workshop on a General Population
 </div>
 
 ### Sectoral management information systems
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">DHIS2 report completeness and timeliness</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Rapport biennal 2024-2025 OMS-RDC](https://fliphtml5.com/eljvw/vwdn/)** — WHO DRC, 1 November 2026
-
-WHO reports DHIS2 report completeness of 98.4% and timeliness of 90.7% in the DRC.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital community surveillance of maternal and perinatal deaths</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Rapport biennal 2024-2025 OMS-RDC](https://fliphtml5.com/eljvw/vwdn/)** — WHO DRC, 1 November 2026
-
-Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Justice sector information systems</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[RDC: l’UE et le PNUD accompagnent la digitalisation de la justice pour renforcer la transparence et améliorer les services aux justiciables](https://actualite.cd/2026/11/05/rdc-lue-et-le-pnud-accompagnent-la-digitalisation-de-la-justice-pour-renforcer-la)** — ACTUALITE.CD, 5 November 2026
-
-DR Congo's Ministry of Justice launched digital collection of court fees on 5 November 2026, with the courts, prosecutors' offices and prisons to be interconnected. UNDP provides technical support and the EU funds it. The first digital nationality certificate was issued at the launch, and a second phase is planned for early 2027.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Etoile Bleue emergency medical response system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[RDC : un système connecté pour mieux organiser les interventions médicales](https://www.wearetech.africa/fr/fils/actualites/tech/rdc-un-systeme-connecte-pour-mieux-organiser-les-interventions-medicales)** — wearetech.africa, 9 November 2026
-
-The DR Congo Ministry of Health announced on 8 November 2026 that the Etoile Bleue emergency medical response system will be inaugurated by the President, after a postponement in June 2026. It starts in Kinshasa and Matadi with a free 199 number, a mobile app, a regulation centre, 130 ambulances and 300 medical motorbikes. No launch date was given.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Social security fund health-centre management software</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Santé : la CNSS engage 1,5 million $ pour digitaliser la gestion de ses centres](https://bankable.africa/en/actualites/2111-4050-sante-la-cnss-engage-1-5-million-pour-digitaliser-la-gestion-de-ses-centres)** — Bankable, 21 November 2026
-
-The Democratic Republic of the Congo's social security fund, the CNSS, provisionally selected Nazounki Global Medical Network. The contract is worth USD 1.499 million to supply management software for its health centres. The public procurement regulator published the minutes on 20 November 2026.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1175,56 +847,6 @@ DR Congo's finance ministry has agreed a public-private partnership with PAYMETR
 </div>
 
 ### Other GovTech and e-Gov
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Online tax filing (télédéclaration)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[i-impôts DGI RDC : déclarer et payer ses impôts en ligne (guide 2026)](https://lepoint.cd/i-impots-dgi-rdc-declarer-payer-impots-en-ligne/)** — Le Point (lepoint.cd), 13 November 2026
-
-Le Point (lepoint.cd) published a guide on 13 November 2026 to i-impôts, the DR Congo's online tax filing platform. Companies use it to file and pay VAT, payroll tax and corporate tax. On 11 November its sign-up page for individuals was still under development.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">E-Services RDC public-services portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Modernisation de l’administration publique : le Président Tshisekedi demande de renforcer la relation État-administrés - ACP](https://acp.cd/nation/modernisation-de-ladministration-publique-le-president-tshisekedi-demande-de-renforcer-la-relation-etat-administres/)** — Agence Congolaise de Presse (ACP), 19 November 2026
-
-President Tshisekedi opened the second annual public-service conference in Kinshasa on 19 November 2026. He asked for a civil service judged on results and said the new E-Services RDC platform should shorten delays. He asked the government to set responsibilities, means and deadlines for the conference's recommendations.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[RDC : le Gouvernement annonce la création de la plateforme numérique « E-Services RDC » - ACP](https://acp.cd/nation/rdc-le-gouvernement-annonce-la-creation-de-la-plateforme-numerique-e-services-rdc/)** — Agence Congolaise de Presse (ACP), 19 November 2026
-
-On 19 November 2026 the Deputy Prime Minister for the civil service announced E-Services RDC in Kinshasa. The portal publishes the procedures and official fees of public services, in four national languages, French and English. It is available through the Mbulamatari app and is also to list public-sector job openings.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Foreign ministry digital master plan</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[RDC : le numérique doit renforcer la souveraineté nationale, sans créer de nouvelles dépendances (Ministre d’Etat Kayikwamba)](https://acp.cd/nation/rdc-le-numerique-doit-renforcer-la-souverainete-nationale-sans-creer-de-nouvelles-dependances-ministre-detat-kayikwamba/)** — Agence congolaise de presse (ACP), 26 November 2026
-
-The DR Congo foreign ministry moved the deadline of its EU-supported digital master plan from 2030 to 2028, the minister said on 26 November 2026. The roadmap has 27 initiatives on four axes. Electronic mail management is live, and control of data is a priority.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1316,42 +938,6 @@ DR Congo's state news agency ACP launched a digital newswire in Kinshasa on 30 D
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Maniema digitalised property and taxpayer census, Kindu</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Lancement du recensement fiscal digitalisé des propriétés immobilières à Kindu](https://www.radiookapi.net/2026/11/09/actualite/societe/lancement-du-recensement-fiscal-digitalise-des-proprietes-immobilieres)** — Radio Okapi, 9 November 2026
-
-Maniema province in the DRC began a digitalised census of plots in Kindu on 9 November 2026, Radio Okapi reported. The firm THE WIN is building a provincial taxpayer file for land, rental-income and vehicle taxes. Payments are due to start in January 2027.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Kinshasa biometric identification of professional motorcyclists</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Kinshasa : les « Wewa » entrent dans le fichier biométrique, clients y compris](https://rdc-monde.com/kinshasa-les-wewa-entrent-dans-le-fichier-biometrique-clients-y-compris/)** — Magazine RD CONGO-MONDE, 17 November 2026
-
-The city of Kinshasa began biometric identification of all professional motorcyclists on 16 November 2026. Taxi-moto riders, couriers and company riders must hold a biometric card and an identification vest. When a moratorium ends, on a date not yet set, police are to sanction unregistered riders and their passengers, and registered riders gain access to accident insurance.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Courtoisie routière à Kinshasa : Bumba apaise les « wewa » avec une trêve jusqu’en janvier 2027, Kantu chargé de traquer les tracasseries](https://rdc-monde.com/courtoisie-routiere-a-kinshasa-bumba-apaise-les-wewa-avec-une-treve-jusquen-janvier-2027-kantu-charge-de-traquer-les-tracasseries/)** — Magazine RD CONGO-MONDE, 19 November 2026
-
-On 18 November 2026 Kinshasa governor Daniel Bumba granted motorcycle-taxi riders a road-tolerance period until January 2027 while keeping their digital identification in place. Riders had raised its modalities, costs and abuses at checks. A joint commission under police commissioner Israël Kantu will examine complaints of road harassment.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Kinshasa electronic payment counters for city taxes and fees</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1375,58 +961,6 @@ Kinshasa's provincial government is introducing electronic payment of city taxes
 </nav>
 
 ### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SautiLM offline mobile language models (Bbadha and Congolese Swahili)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[SautiLM-Forge](https://github.com/sautilm/SautiLM-Forge)** — SautiLM Research, 1 November 2026
-
-SautiLM Research, based in Bunia, has published the code it uses to build small offline language models for mobile phones, dated November 2026. The work starts with Bbadha and Congolese Swahili, and the code carries an Apache-2.0 licence.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">MIMPA, the land-affairs ministry's AI virtual assistant</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Économie numérique : Augustin Kibassa Maliba pour l'interconnexion de MIMPA au RDC-PASS et au Guichet numérique afin de dématérialiser les services fonciers - Augustin Kibassa](https://augustinkibassa.cd/2026/11/12/economie-numerique-augustin-kibassa-maliba-pour-linterconnexion-de-mimpa-au-rdc-pass-et-au-guichet-numerique-afin-de-dematerialiser-les-services-fonciers/)** — Ministère de l'Économie numérique (RDC), 12 November 2026
-
-The Democratic Republic of the Congo's digital economy minister, Augustin Kibassa Maliba, attended a launch in Kinshasa on 12 November 2026. The launch was of MIMPA, an artificial-intelligence assistant of the lands ministry that answers questions on land law. He called for it to be connected to the RDC-PASS and the digital one-stop shop. He said reliability must be maintained.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[RDC : Kinshasa mise sur l’IA pour faciliter les démarches foncières](https://www.wearetech.africa/fr/fils/actualites/tech/rdc-kinshasa-mise-sur-l-ia-pour-faciliter-les-demarches-foncieres)** — wearetech.africa, 13 November 2026
-
-The Democratic Republic of the Congo's lands ministry presented MIMPA in Kinshasa on 12 November 2026. MIMPA is an artificial intelligence assistant that answers land-law questions from current legal texts. Digital economy minister Augustin Kibassa Maliba said it is to be linked to the Guichet numérique, the RDC-PASS authentication service and the national electronic certification authority. No timetable has been given for online applications and payments.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[RDC : le Gouvernement lance Mimpa, une assistante virtuelle pour faciliter l’accès à l’information foncière](https://actualite.cd/2026/11/14/rdc-le-gouvernement-lance-mimpa-une-assistante-virtuelle-pour-faciliter-lacces)** — ACTUALITE.CD, 14 November 2026
-
-DR Congo's land-affairs ministry launched MIMPA, an AI virtual assistant on land law and procedures, on 12 November 2026 in Kinshasa. Prime Minister Judith Suminwa chaired the launch. The digital-economy minister said it will connect to the Guichet numérique, RDC-PASS authentication and the national e-certification authority, with no timetable given.
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[RDC : plus de 1,8 million de dossiers fonciers identifiés, seulement 14,8 % numérisés](https://www.congojournal.com/articles/13827/rdc-plus-de-1-8-million-de-dossiers-fonciers-identifies-seulement-14-8-numerises)** — Congo Journal, 23 November 2026
-
-Summarised under [Registries](#registries).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1459,34 +993,6 @@ DR Congo's Council of Ministers approved on 18 December 2026 a project to assemb
 </div>
 
 ### Innovation ecosystem
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Startup Act implementing decrees</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Loi sur les Startup : 4 ans après la promulgation, la RDC attend toujours un dispositif de labellisation opérationnel](https://doseco.cd/2026/11/07/loi-sur-les-startup-4-ans-apres-la-promulgation-la-rdc-attend-toujours-un-dispositif-de-labellisation-operationnel/)** — DosEco, 7 November 2026
-
-The Democratic Republic of the Congo's startup labelling committee, created by decree on 5 June 2026, met for the first time on 4 November 2026 in Kinshasa. It has no technical secretariat, budget or bureau. The entrepreneurship secretariat will seek a line in the 2027 finance bill. The Startup Act dates from 8 September 2022.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Akili Digital startup programme, Kinshasa pilot</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Recrutement d'une Structure d'Appui à l'Ecosystème (SAE) chargée de la pré-incubation, de l'incubation et de l'accélération des startups - Programme « Akili Digital » Pilote Kinshasa](https://www.congoquotidien.com/2026/11/11/actualite-rdc-recrutement-sae-akili-digital/)** — Congo Quotidien, 11 November 2026
-
-DR Congo's digital transformation project unit, UG PTN, is recruiting a body to incubate and accelerate start-ups under the Akili Digital pilot in Kinshasa. An addendum of 10 November 2026 gives 25 points to knowledge of the Kinshasa ecosystem, Congo Quotidien reported. The World Bank finances the project under credit 7602-ZR, with AFD co-financing.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1527,42 +1033,10 @@ DR Congo's Technology and Innovation Support Centre has launched a five-year pla
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
-<a href="#literacy">Literacy</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#training-and-skills">Training and skills</a>
 </nav>
 
-### Literacy
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Njia ya Ujuzi mobile digital classroom</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Haut-Katanga : une classe mobile pour rapprocher les jeunes des métiers d’avenir](https://open.enabel.be/en/update/id/3814)** — Enabel (Open.Enabel), 11 November 2026
-
-Enabel, GIZ and the Centre de Ressources du Haut-Katanga presented a mobile digital classroom, Njia ya Ujuzi, to provincial authorities in Lubumbashi, Enabel reported on 11 November 2026. The truck carries computers and an internet connection under the Edubase project. It will travel the Lobito corridor offering digital-skills training, ICB certification preparation and solar-technology courses.
-
-</div>
-
-</div>
-
 ### Training and skills
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Empowering DRC Digital Talent training programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Plus de 19.000 Congolais déjà formés au numérique](https://acp.cd/nation/plus-de-19-000-congolais-deja-formes-au-numerique/)** — ACP, 9 November 2026
-
-The Kadea training programme reported on 9 November 2026 that 19,073 Congolese were trained in digital trades in 2025 and 2026. Most took short courses. A further phase for 2027 to 2028 is planned with European Union support, focused on the Lobito Corridor.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1651,8 +1125,6 @@ DR Congo's universal service fund opened its first rural connectivity site at Nk
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
 <a href="#national-statistics">National statistics</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#open-data">Open data</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geospatial-data">Geospatial data</a>
 </nav>
 
@@ -1681,22 +1153,6 @@ Expertise France opened recruitment on 30 November 2026 for a transport data ana
 **[RGPH-2 : Guylain Nyembo sensibilise au Maniema, la cartographie censitaire attendue dans deux mois](https://actualite.cd/2026/12/10/rgph-2-guylain-nyembo-sensibilise-au-maniema-la-cartographie-censitaire-attendue-dans)** — ACTUALITE.CD, 10 December 2026
 
 DR Congo's planning minister expects census mapping to start in about two months. Enumeration is due in July 2027. He told Maniema officials that individual data would not reach security services or tax officials.
-
-</div>
-
-</div>
-
-### Open data
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">MNV RDC greenhouse-gas open data and API</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Données Ouvertes — Émissions GES de la RDC | MNV RDC](https://mnv.medd.gouv.cd/rapports/donnees-ouvertes)** — Ministère de l'Environnement et Développement durable, République démocratique du Congo, 1 November 2026
-
-The Democratic Republic of the Congo's environment ministry runs an open data page for its greenhouse gas inventory. The data covers 2000-2016, under a CC-BY 4.0 licence. It is offered as CSV and through a REST API that needs no key. It holds 1,027 records across 26 provinces, with the NDC 3.0 series.
 
 </div>
 
@@ -1736,8 +1192,6 @@ A developer in the Democratic Republic of Congo presented a web platform for for
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
 <a href="#us-hyperscaler-activities">US / hyperscaler activities</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#digital-sovereignty">Digital sovereignty</a>
 </nav>
 
 ### US / hyperscaler activities
@@ -1762,19 +1216,11 @@ Congress has passed an export bill that would require firms from eight African c
 
 </div>
 
-</div>
+<div class="bulletin-item" markdown="1">
 
-### Digital sovereignty
+**[What's in the chip bill that Trump says he won't sign?](https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/)** — CBS News, 30 December 2026
 
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">.cd country-code domain management reform</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Data Center national, CDN et .cd : S.E Augustin Kibassa Maliba mobilise des investisseurs pour financer trois projets numériques stratégiques](https://augustinkibassa.cd/2026/11/17/data-center-national-cdn-et-cd-s-e-augustin-kibassa-maliba-mobilise-des-investisseurs-pour-financer-trois-projets-numeriques-strategiques/)** — Cabinet du ministre de l'Économie numérique (RDC), 17 November 2026
-
-Summarised under [Connectivity](#connectivity).
+Trump's 27 December post lets the bill become law unsigned on 1 January; penalties $1.2m, 10-year limit.
 
 </div>
 

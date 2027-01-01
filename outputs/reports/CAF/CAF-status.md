@@ -6,7 +6,7 @@ region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-26
 intersections_read: 6
-sources_cited: 207
+sources_cited: 208
 sections_written: 39
 not_established: 0
 acquire_lines: 27
@@ -369,7 +369,7 @@ Across the 23 data categories Open Data Watch assessed in 2024, the average open
 ### US / hyperscaler activities
 <!-- geopol.usa -->
 
-[In December 2026 the US Congress passed a bill requiring companies headquartered in the Central African Republic and seven other African countries to hold a US licence to rent advanced AI chips through the cloud](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [The rule would apply above a computing threshold the US Commerce Department has still to set](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [Buying the chips has required a licence since 2023](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [On 24 December the US president said he would sign the bill](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/).
+[In December 2026 the US Congress passed a bill requiring companies headquartered in the Central African Republic and seven other African countries to hold a US licence to rent advanced AI chips through the cloud](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [The rule would apply above a computing threshold the US Commerce Department has still to set](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [Buying the chips has required a licence since 2023](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/). [On 27 December 2026 the president said he would not sign it but would let it go forward, and it was set to become law on 1 January 2027](https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/).
 
 [On 18 September 2025 the US firm Greenline Technologies was awarded the privatisation of the state operator SOCATEL, under a memorandum signed in Casablanca](https://greenline-tech.com/news/Greenline-Technologies-Awarded-Landmark-Privatization-of-SOCATEL-in-the-Central-African-Republic). [The memorandum promises a Tier 3 data centre and a national connectivity network, announced at US$150 million](https://greenline-tech.com/news/Greenline-Technologies-Awarded-Landmark-Privatization-of-SOCATEL-in-the-Central-African-Republic) (September 2025). [The revival entered an operational phase on 16 July 2026 with the underlying agreements still unfinalised](https://www.agenceecofin.com/actualites-numerique/1707-140264-centrafrique-une-nouvelle-tentative-de-relance-de-socatel-chiffree-a-150-millions-usd).
 
