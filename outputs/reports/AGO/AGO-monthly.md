@@ -1,14 +1,14 @@
 ---
-title: Angola — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Angola — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: AGO
-ledger_rows: 65
-not_held: 7
-record: ad84d095888d
+ledger_rows: 50
+not_held: 6
+record: a8aebb0d9313
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -21,11 +21,7 @@ record: ad84d095888d
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#digitalisation">Digitalisation</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#inclusion">Inclusion</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -80,20 +76,6 @@ Space in Africa traces Angola's space programme since the loss of its first sate
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Electronic signature and certification regime</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Assinatura electrónica já tem lei, mas ainda falta criar condições para funcionar](https://www.expansao.co.ao/angola/detalhe/assinatura-electronica-ja-tem-lei-mas-ainda-falta-criar-condicoes-para-funcionar-75895.html)** — Expansão, 9 November 2026
-
-Angola's Presidential Legislative Decree 14/26 of 29 October 2026 sets rules for electronic signatures and digital certification. Expansão reports that operators, prices and a start date are still unset, and that certification requires minimum capital of 150 million kwanzas.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Corporate income tax code (IRPC), digital income provisions</p>
 
 <div class="bulletin-item" markdown="1">
@@ -137,20 +119,6 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 </div>
 
 ### Public debate and participation in policymaking
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Capital-markets regulator's online consultation system (SICCP)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[COMUNICADO](https://www.cmc.ao/pt-pt/node/2615)** — Comissão do Mercado de Capitais, 1 November 2026
-
-Angola's Capital Markets Commission opened a consultation on a draft regulation for derivatives and trade repositories, from 24 November to 18 December 2026. Comments could be sent only through its online consultation system.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -223,34 +191,6 @@ The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health 
 </nav>
 
 ### Connectivity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Africell and government satellite services company</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Africell reforça presença em Angola com apoio financeiro e estratégico dos Estados Unidos](https://southernbridges.ao/africell-reforca-presenca-em-angola-com-apoio-financeiro-e-estrategico-dos-estados-unidos/)** — Southern Bridges, 3 November 2026
-
-Africell is preparing a satellite services company with Angola's government and United States backing, aimed at mining, oil, gas and farming clients. Africell had earlier secured US$99.6 million from the US EXIM Bank for mobile network equipment. The amounts for the satellite venture have not been disclosed.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National broadband network</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Angola: Le MINTTICS explique les raisons de la réduction du budget alloué à l'expansion du haut débit](https://fr.allafrica.com/stories/202611190280.html)** — Angola Press Agency via allAfrica, 19 November 2026
-
-Angola's draft 2027 budget cuts the broadband network allocation by 27 per cent. Telecoms minister Mário Oliveira told National Assembly committees on 18 November 2026 that the cut reflects progress. He cited more than 3,000 km of fibre installed and nearly 1,000 km rehabilitated. The last-mile phase is under way.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -434,34 +374,6 @@ Freight agencies from Angola and DR Congo signed two memorandums in Luanda on 22
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Civil and criminal identification bill</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[La nouvelle loi sur l'identification civile et criminelle consacre la carte d'identité comme document unique](https://fr.allafrica.com/stories/202611280192.html)** — Angola Press Agency (ANGOP), via AllAfrica, 27 November 2026
-
-Angola's National Assembly adopted the Law on Civil and Criminal Identification unanimously on 27 November 2026. The identity card becomes the single mandatory identification document, free on first issue. The law sets principles of legality, proportionality, minimisation and traceability for data in the identification database. It awaits publication in the official gazette.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Registo Eleitoral Oficioso 2026-2027</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Governo começa esta sexta-feira a preparar o registo eleitoral oficioso no exterior](https://www.novojornal.co.ao/politica/detalhe/governo-comeca-esta-sexta-feira-a-preparar-o-registo-eleitoral-oficioso-no-exterior-76331.html)** — Novo Jornal, 27 November 2026
-
-Angola's government began preparing the official electoral registration of citizens abroad on 27 November 2026, at a meeting of heads of diplomatic and consular missions in Luanda. The government says over five million adults have updated their registration since 15 June through 648 one-stop counters. It targets about 16 million by 31 March 2027.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Biometric electronic passport</p>
 
 <div class="bulletin-item" markdown="1">
@@ -475,42 +387,6 @@ Angola's migration service said on 17 December 2026 that electronic passports wi
 </div>
 
 ### Digital Payments and Fintech
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic payment volume</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[EMIS — Relatório Sintético Mensal MCX, Outubro de 2026 (Sistema Multicaixa)](https://emis.ao/media/p4wk0ofb/relatorio_sintetico_mensal_mcx.pdf)** — EMIS — Empresa Interbancária de Serviços, S.A., 13 November 2026
-
-EMIS reported 435.7 million Multicaixa operations worth Kz 5.54 trillion in October 2026, up 31.9% in number on a year earlier. Multicaixa Express had 2.6 million active users, and 9.5 million cards were valid.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Metade dos internautas em 4 províncias de Angola, já usa aplicações bancárias e carteiras digitais](https://fintechs.ao/metade-dos-internautas-em-4-provincias-de-angola-ja-usa-aplicacoes-bancarias-e-carteiras-digitais/)** — FinTechs Angola, 26 November 2026
-
-A MIRA Audiencias study published on 24 November 2026 covers Luanda, Benguela, Huambo and Huila. About half of internet users there use banking apps or digital wallets. The article adds EMIS's October 2026 count. Multicaixa Express had over 2.6 million active users, about 70% of network operations.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Africell Wazzam digital wallet</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Exclusive: Africell plans financial services push across Africa](https://www.semafor.com/article/11/30/2026/africell-plans-financial-services-push-across-africa)** — Semafor, 30 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a>
-
-Africell's chief executive told Semafor on 30 November 2026 that the company plans a financial services business called Wazzam. It would be a digital wallet in The Gambia, Sierra Leone, Angola and DR Congo by end-2027. Lending and credit scoring are planned later.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -668,70 +544,6 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Mandatory electronic invoicing</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AGT pretende integrar dois milhões de contribuintes no sistema de facturação electrónica em 2027](https://rna.ao/rna.ao/2026/11/04/agt-pretende-integrar-dois-milhoes-de-contribuintes-no-sistema-de-facturacao-electronica-em-2027/)** — RNA, 4 November 2026
-
-Angola's tax administration AGT aims to bring two million taxpayers onto electronic invoicing in 2027. More than 80,000 already issue e-invoices. On 4 November 2026 AGT met taxpayers and specialists in Luanda to assess the system before its second phase.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Angola regista 184 milhões de facturas electrónicas reportadas à AGT até Novembro](https://forbesafricalusofona.com/angola-regista-184-milhoes-de-facturas-electronicas-reportadas-a-agt-ate-novembro/)** — Forbes África Lusófona, 11 December 2026
-
-Angola's tax administration had received about 184 million electronic invoices by the end of November 2026. They came from more than 93,000 taxpayers. A secretary of state gave the figures on 11 December.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Public key infrastructure</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Assinatura electrónica já tem lei, mas ainda falta criar condições para funcionar](https://www.expansao.co.ao/angola/detalhe/assinatura-electronica-ja-tem-lei-mas-ainda-falta-criar-condicoes-para-funcionar-75895.html)** — Expansão, 9 November 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Online border-visa applications (migration service)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Visto de fronteira em Angola passa a ser digital no SME - Diário 94](https://www.diario94.com/noticia/sme-digitaliza-pedidos-de-visto-de-fronteira-em-angola-621c)** — Diário 94, 21 November 2026
-
-Angola's Serviço de Migração e Estrangeiros has made border-visa applications fully digital, ending paper submission, according to Diário 94 on 21 November 2026. Applicants register at sme.gov.ao and profiles are activated within 48 hours. A validated request receives a RUPE payment reference.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">O Meu Parlamento app and National Assembly portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Parlamento inaugura nova era de proximidade digital](https://www.parlamento.ao/noticias/72506)** — Assembleia Nacional de Angola, 27 November 2026
-
-Angola's National Assembly launched the O Meu Parlamento mobile app and a redesigned web portal on 26 November 2026. Citizens can follow the work of deputies and committees, consult laws and submit petitions, complaints and concerns. Both are available in Portuguese, English and French.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Integrated government domains, e-mail and portals platform</p>
 
 <div class="bulletin-item" markdown="1">
@@ -739,6 +551,14 @@ Angola's National Assembly launched the O Meu Parlamento mobile app and a redesi
 **[Governo vai renovar licenças de portais e e-mails do Estado por 1,3 milhões USD](https://www.novojornal.co.ao/politica/detalhe/governo-vai-renovar-licencas-de-portais-e-e-mails-do-estado-por-13-milhoes-usd-76429.html)** — Novo Jornal, 3 December 2026
 
 Angola's President authorised a simplified procurement to renew the licence for the government's integrated platform of domains, e-mail and portals, run by the Institute of Administrative Modernisation (IMA). The contract is worth USD 1.3 million, according to a presidential order seen by Novo Jornal on 3 December 2026. The newspaper found the government's official website offline that morning.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Executivo prepara contratação de serviços para os portais e correios electrónicos do Estado](https://correiokianda.info/executivo-prepara-contratacao-de-servicos-para-os-portais-e-correios-electronicos-do-estado/)** — Correio Kianda, 4 December 2026
+
+Presidential Despacho 437/26 opens procurement of licensing for government domain, e-mail and portal platform.
 
 </div>
 
@@ -781,6 +601,20 @@ Two public hospitals in Luanda are introducing online requests for outpatient ap
 **[UN E-Government Survey 2026: Member States Questionnaires (2026-12-08)](https://ekap.desa.un.org/DataCenter/Countries)** — UN Department of Economic and Social Affairs (UN DESA), 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNB/GNB-monthly.html" title="GNB">Guinea-Bissau</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBR/LBR-monthly.html" title="LBR">Liberia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MUS/MUS-monthly.html" title="MUS">Mauritius</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SYC/SYC-monthly.html" title="SYC">Seychelles</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TGO/TGO-monthly.html" title="TGO">Togo</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a>
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mandatory electronic invoicing</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Angola regista 184 milhões de facturas electrónicas reportadas à AGT até Novembro](https://forbesafricalusofona.com/angola-regista-184-milhoes-de-facturas-electronicas-reportadas-a-agt-ate-novembro/)** — Forbes África Lusófona, 11 December 2026
+
+Angola's tax administration had received about 184 million electronic invoices by the end of November 2026. They came from more than 93,000 taxpayers. A secretary of state gave the figures on 11 December.
 
 </div>
 
@@ -850,28 +684,6 @@ Angola's interior minister said on 16 December 2026 that the migration service w
 
 </div>
 
-## Digitalisation
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
-<a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
-</nav>
-
-### Digitalisation of sub-national government
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Benguela prepaid smart water meters</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PR aprova investimento de 88,5 milhões USD para modernizar gestão da água em Benguela com recurso a linha de crédito da Gemcorp](https://www.novojornal.co.ao/politica/detalhe/pr-aprova-investimento-de-885-milhoes-usd-para-modernizar-gestao-da-agua-em-benguela-com-recurso-a-linha-de-credito-da-gemcorp-76310.html)** — Novo Jornal, 26 November 2026
-
-Novo Jornal reported on 26 November 2026 that Angola's President approved a direct award of USD 88.4 million for the Benguela provincial water utility, using the Gemcorp credit line. Works account for USD 85.9 million and supervision for USD 2.5 million. About USD 23 million is for smart prepaid meters.
-
-</div>
-
-</div>
-
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -908,28 +720,6 @@ Summarised under [Innovation ecosystem](#innovation-ecosystem).
 
 </div>
 
-## Capacity
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
-<a href="#training-and-skills">Training and skills</a>
-</nav>
-
-### Training and skills
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">STEM share of accredited higher-education courses</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cursos de STEM representam menos de 30% da oferta formativa](https://expansao.co.ao/universidade/detalhe/cursos-de-stem-representam-menos-de-30-da-oferta-formativa-76019.html)** — Expansão, 1 November 2026
-
-Angola's higher education ministry lists 900 accredited university courses for 2026/27, of which 242, or 27%, are in science, technology, engineering and mathematics, Expansão reported in November 2026. Humanities, arts and social sciences account for 320 courses. Of 218,544 graduates between 2014 and 2024, 10% were in STEM fields.
-
-</div>
-
-</div>
-
 ## Inclusion
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
@@ -939,20 +729,6 @@ Angola's higher education ministry lists 900 accredited university courses for 2
 </nav>
 
 ### Access to services
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Public computer rooms and free internet points</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Governo prevê aumentar para 391 os pontos de acesso gratuito à Internet até 2027](https://pti.ao/governo-preve-aumentar-para-391-os-pontos-de-acesso-gratuito-a-internet-ate-2027/)** — Portal de T.I., 25 November 2026
-
-Angola's 2027 budget proposal would raise its Angola Online free internet points from 182 to 391, Portal de T.I. reported on 25 November 2026. The points sit under a Kz 45.7 billion line for the National Broadband Network project.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -969,20 +745,6 @@ Angola's space programme office, GGPEN, launched Observa+ Comercial on 15 Decemb
 </div>
 
 ### Digital divides
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Commercial satellite access programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Angola seeks stronger technology, investment ties with Qatar: Minister](https://thepeninsulaqatar.com/article/10/11/2026/angola-seeks-stronger-technology-investment-ties-with-qatar-minister)** — The Peninsula Qatar, 10 November 2026
-
-Angola's minister Mário Oliveira invited Qatari investors into Angola's technology sector in November 2026. He spoke in an interview at the ITU Plenipotentiary Conference in Doha, The Peninsula reported. He said the Conecta Angola programme involves 71 small internet service providers, and ANGOSAT-2 serves Mozambique, Namibia, Zambia and South Africa. He added that the SADC Shared Satellite Programme, led by Angola, has secured eight ITU orbital positions.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
