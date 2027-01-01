@@ -3,9 +3,9 @@ title: Mozambique — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: MOZ
-ledger_rows: 72
+ledger_rows: 76
 not_held: 13
-record: 9003c13dbae3
+record: e8e50ab243f5
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -415,8 +415,34 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 ## Finance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
+<a href="#domestic-budget-appropriations-and-expenditure">Domestic budget appropriations and expenditure</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#new-investments">New investments</a>
 </nav>
+
+### Domestic budget appropriations and expenditure
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">State budget and economic plan for 2027 (PESOE 2027)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Proposta de Lei do Plano Económico e Social e Orçamento do Estado (PESOE) para 2027 — Fundamentação e articulado](https://www.mef.gov.mz/index.php/todas-publicacoes/instrumentos-de-gestao-economica-e-social/plano-economico-e-social-e-orcamento-do-estado-pesoe/pesoe-2027/2565-lei-pesoe-2027/file)** — Ministério das Finanças, República de Moçambique, 1 December 2026
+
+Mozambique's PESOE 2027 bill text: statement of grounds and 17 articles, with approval and enactment dates left blank.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Plano Económico e Social e Orçamento do Estado 2027 (Documento de Fundamentação, aprovado)](https://www.mef.gov.mz/index.php/todas-publicacoes/instrumentos-de-gestao-economica-e-social/plano-economico-e-social-e-orcamento-do-estado-pesoe/pesoe-2027/2566-documento-de-fundamentacao-pesoe-2027-aprovado/file)** — Ministério das Finanças, República de Moçambique, 9 December 2026
+
+Mozambique PESOE 2027 supporting document: plan and budget by pillar, including a unique citizen digital identity.
+
+</div>
+
+</div>
 
 ### New investments
 
@@ -628,6 +654,20 @@ Summarised under [Connectivity](#connectivity).
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Safe internet centre (Centro de Internet Segura, CIS)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Plano Económico e Social e Orçamento do Estado 2027 (Documento de Fundamentação, aprovado)](https://www.mef.gov.mz/index.php/todas-publicacoes/instrumentos-de-gestao-economica-e-social/plano-economico-e-social-e-orcamento-do-estado-pesoe/pesoe-2027/2566-documento-de-fundamentacao-pesoe-2027-aprovado/file)** — Ministério das Finanças, República de Moçambique, 9 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">National CSIRT (nCSIRT.mz) membership of FIRST</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -657,6 +697,8 @@ Mozambique's ICT institute INTIC has reviewed a diagnostic for a cybersecurity a
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
+<a href="#data-exchange">Data Exchange</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
@@ -668,7 +710,37 @@ Mozambique's ICT institute INTIC has reviewed a diagnostic for a cybersecurity a
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
 
+### Data Exchange
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">X-Road interoperability platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Plano Económico e Social e Orçamento do Estado 2027 (Documento de Fundamentação, aprovado)](https://www.mef.gov.mz/index.php/todas-publicacoes/instrumentos-de-gestao-economica-e-social/plano-economico-e-social-e-orcamento-do-estado-pesoe/pesoe-2027/2566-documento-de-fundamentacao-pesoe-2027-aprovado/file)** — Ministério das Finanças, República de Moçambique, 9 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
+
+</div>
+
+</div>
+
 ### Digital Identity and CRVS
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Single citizen digital identity (Identidade Digital Única do Cidadão)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Plano Económico e Social e Orçamento do Estado 2027 (Documento de Fundamentação, aprovado)](https://www.mef.gov.mz/index.php/todas-publicacoes/instrumentos-de-gestao-economica-e-social/plano-economico-e-social-e-orcamento-do-estado-pesoe/pesoe-2027/2566-documento-de-fundamentacao-pesoe-2027-aprovado/file)** — Ministério das Finanças, República de Moçambique, 9 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -851,6 +923,14 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Citizen Portal</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Plano Económico e Social e Orçamento do Estado 2027 (Documento de Fundamentação, aprovado)](https://www.mef.gov.mz/index.php/todas-publicacoes/instrumentos-de-gestao-economica-e-social/plano-economico-e-social-e-orcamento-do-estado-pesoe/pesoe-2027/2566-documento-de-fundamentacao-pesoe-2027-aprovado/file)** — Ministério das Finanças, República de Moçambique, 9 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
+
+</div>
 
 <div class="bulletin-item" markdown="1">
 
