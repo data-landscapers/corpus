@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: MDG
 ledger_rows: 45
 not_held: 4
-record: 58b1f91aec03
+record: 3ee19390027b
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -154,7 +154,7 @@ Madagascar's National Assembly passed a bill on 8 December 2026 authorising rati
 
 **[Concertation nationale : Les tablettes destinées aux consultations à la base désormais au complet](https://midi-madagasikara.mg/concertation-nationale-les-tablettes-destinees-aux-consultations-a-la-base-desormais-au-complet/?utm_source=rss&utm_medium=rss&utm_campaign=concertation-nationale-les-tablettes-destinees-aux-consultations-a-la-base-desormais-au-complet)** — Midi Madagasikara, 31 December 2026
 
-State-supplied tablets all delivered to relay village-level views to the national centre for a new constitution.
+Madagascar has received the last state-supplied tablets for its national consultation on a new constitution. They will send citizens' proposals from local neighbourhoods to a national centre for processing.
 
 </div>
 
@@ -454,7 +454,7 @@ Madagascar's e-Hetra platform for online tax filing and payment is working again
 
 **[Relance économique 2027 : Le textile et l’agriculture en fer de lance, une banque de développement en perspective](https://midi-madagasikara.mg/relance-economique-2027-le-textile-et-lagriculture-en-fer-de-lance-une-banque-de-developpement-en-perspective-2/?utm_source=rss&utm_medium=rss&utm_campaign=relance-economique-2027-le-textile-et-lagriculture-en-fer-de-lance-une-banque-de-developpement-en-perspective-2)** — Midi Madagasikara, 31 December 2026
 
-2027 finance bill targets 2.5 million identified taxpayers and gradual e-invoicing; SIGDP tracks 148 projects.
+Madagascar's 2027 finance bill plans wider use of electronic invoicing. It aims for 2.5 million identified taxpayers, against 1,680,437 in 2026; the bill was under constitutional review.
 
 </div>
 
@@ -506,7 +506,7 @@ Madagascar's electoral commission chair said a clean-up of the voter roll had fo
 
 **[Registre social unique : Les nouveaux mécanismes de ciblage de la pauvreté](https://midi-madagasikara.mg/registre-social-unique-les-nouveaux-mecanismes-de-ciblage-de-la-pauvrete/?utm_source=rss&utm_medium=rss&utm_campaign=registre-social-unique-les-nouveaux-mecanismes-de-ciblage-de-la-pauvrete)** — Midi Madagasikara, 31 December 2026
 
-Over five million households in the single social registry for 2023 to October 2026, ministry report says.
+A population ministry report covering 2023 to October 2026 counted more than five million households in Madagascar's Single Social Registry. The registry is used to target social programmes.
 
 </div>
 
@@ -738,7 +738,7 @@ Yas Group has signed Whale Cloud to modernise its operations and business suppor
 
 **[Innovation : Madagascar gagne sept places au classement mondial](https://midi-madagasikara.mg/innovation-madagascar-gagne-sept-places-au-classement-mondial/?utm_source=rss&utm_medium=rss&utm_campaign=innovation-madagascar-gagne-sept-places-au-classement-mondial)** — Midi Madagasikara, 30 December 2026
 
-WIPO 2026 index: 113th of 139, up from 120th in 2025; 84th on outputs, 130th on inputs.
+Madagascar ranks 113th of 139 economies in the 2026 Global Innovation Index, up from 120th in 2025. It does better on innovation outputs, at 84th, than on inputs, at 130th.
 
 </div>
 
@@ -854,7 +854,7 @@ Madagascar's statistics institute is preparing the 2028 population census with a
 
 **[TOLIARA - Les ressources marines à faire peser sur le PIB](https://www.lexpress.mg/2026/12/toliara-les-ressources-marines-faire.html)** — L'Express de Madagascar, 29 December 2026
 
-Toliara marine institute to apply ocean accounting from 2027 to weigh fisheries resources in GDP.
+Madagascar's marine sciences institute in Toliara plans to start applying ocean accounting from 2027. It is working with economists to turn marine data into decision tools and to weigh marine resources in GDP.
 
 </div>
 

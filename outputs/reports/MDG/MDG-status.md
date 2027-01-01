@@ -6,7 +6,7 @@ region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-09-02
 intersections_read: 25
-sources_cited: 343
+sources_cited: 342
 sections_written: 39
 not_established: 1
 acquire_lines: 25
@@ -241,7 +241,7 @@ Madagascar launched the first stage of its national data exchange on 28 April 20
 
 [By December 2025 SIECM digitisation had reached 336 communes, 40% of its target, and 61,892 birth certificates were linked to an identification number](https://documents1.worldbank.org/curated/en/099121925094025414/txt/P169413-92234883-0626-410f-a2c4-c2b2e93265f7.txt). [The Cour des comptes found the digital birth-registration system working in 3 of the 16 communes and 2 of the 18 health facilities it visited, in its public report for 2025](https://www.gsma.com/about-us/regions/africa/wp-content/uploads/2026/10/2026-10-12-GSMA-Leconomie-numerique-a-Madagascar-v3.pdf). [By December 2025 the e-Fokontany census had covered 5.09 million households and 19.7 million provisional identifiers](https://documents1.worldbank.org/curated/en/099121925094025414/txt/P169413-92234883-0626-410f-a2c4-c2b2e93265f7.txt). [On 27 November 2026 CNECI and the data-protection authority CMIL began mapping communes' civil-registry digitisation, to report in March 2027](https://www.lexpress.mg/2026/11/identite-letat-civil-numerique-face-au.html).
 
-[The social registry held over five million households, by a population ministry report covering 2023 to October 2026](https://midi-madagasikara.mg/registre-social-unique-les-nouveaux-mecanismes-de-ciblage-de-la-pauvrete/?utm_source=rss&utm_medium=rss&utm_campaign=registre-social-unique-les-nouveaux-mecanismes-de-ciblage-de-la-pauvrete). [In September 2026 it held about 2.7 million](https://newsmada.com/2026/09/10/protection-sociale-le-rsu-elargit-son-filet/). [In October 2026 the ministry sought a firm to build its information system](https://calloffre.com/ao/recrutement-d-un-cabinet-pour-le-developpement-mis-du-rsu-1f8490a0-9624-4ba1-808f-03f2d408e19e).
+[In September 2026 the social registry held about 2.7 million households](https://newsmada.com/2026/09/10/protection-sociale-le-rsu-elargit-son-filet/). [In October 2026 the ministry sought a firm to build its information system](https://calloffre.com/ao/recrutement-d-un-cabinet-pour-le-developpement-mis-du-rsu-1f8490a0-9624-4ba1-808f-03f2d408e19e).
 
 [Only around 7% of the country is formally titled](https://tenuresecurity.org/country-profile/madagascar/), and [1,518,000 local land certificates had been registered as at October 2024](https://newsmada.com/2024/10/31/nouveau-pnf-ii-1-518-000-certificats-fonciers-enregistres/). [In 2026 the country had no integrated land information system](https://observatoire-territoire.mg/publications/programme-national-foncier-ii/). [In April 2025 the land ministry announced one for five pilot regions](https://newsmada.com/2025/04/17/mdat-deploiement-progressif-du-systeme-dinformation-fonciere/).
 
