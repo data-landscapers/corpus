@@ -1,14 +1,14 @@
 ---
-title: Guinea — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Guinea — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: GIN
-ledger_rows: 60
+ledger_rows: 50
 not_held: 2
-record: 7cab2f4304ad
+record: 0dd1ac66a7e3
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -50,43 +50,7 @@ record: 7cab2f4304ad
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">National policy and strategy for digitising the state</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Déclaration de la République de Guinée à la Conférence de plénipotentiaires de l'UIT](https://pp.itu.int/2026/wp-content/uploads/sites/3/2026/11/Republic-of-Guinea_Souleymane-BAH_FR_v1.pdf)** — République de Guinée, 1 November 2026
-
-Guinea told the ITU plenipotentiary conference that it has a 4,500 km fibre backbone. It also reported a national data centre. A strategy to put digital public services first still awaits validation.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Schéma Directeur d'Aménagement Numérique (SDAN)</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Déclaration de la République de Guinée à la Conférence de plénipotentiaires de l'UIT](https://pp.itu.int/2026/wp-content/uploads/sites/3/2026/11/Republic-of-Guinea_Souleymane-BAH_FR_v1.pdf)** — République de Guinée, 1 November 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">National Data Governance Strategy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Guinée : Fin des travaux de validation de la stratégie nationale de gouvernance des données](https://agpguinee.com/guinee-fin-des-travaux-de-validation-de-la-strategie-nationale-de-gouvernance-des-donnees/)** — Agence Guinéenne de Presse (AGP), 30 November 2026
-
-Guinea's communication, digital economy and innovation ministry validated its national data governance strategy at a workshop in Conakry on 30 November 2026. The strategy has seven pillars and an indicative cost of US$72 million. A consultant said work began in May 2026. Reports of the workshop also urged early operationalisation of the personal-data protection authority.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -135,20 +99,6 @@ Guinea's communications and digital economy minister opened a workshop on 16 Dec
 </div>
 
 ### Legislation and regulation
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic signature implementing texts</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Confiance numérique en Guinée : après quatre jours de travaux, une feuille de route élaborée pour l’opérationnalisation de la signature électronique](https://mediaguinee.com/2026/11/confiance-numerique-en-guinee-apres-quatre-jours-de-travaux-une-feuille-de-route-elaboree-pour-loperationnalisation-de-la-signature-electronique/)** — Mediaguinee, 20 November 2026
-
-Guinea's digital agency ANDE closed a four-day review of the national digital-trust framework on 20 November 2026. It announced a two-month mission to draft a three-year roadmap and a 100-day action plan on electronic signature, time-stamping and archiving. The facilitator reported no major flaws in the PKI and e-signature platforms and recommended a pilot.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -272,6 +222,28 @@ Guinea's culture ministry announced on 10 December 2026 measures against online 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Proceedings against four adolescents at Danaya over social-media remarks about the president</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Siguiri : trois jeunes filles interpellées pour des propos jugés offensants envers le Chef de l’État sur les réseaux sociaux](https://mediaguinee.com/2026/12/siguiri-trois-jeunes-filles-interpellees-pour-des-propos-juges-offensants-envers-le-chef-de-letat-sur-les-reseaux-sociaux/)** — Mediaguinee, 13 December 2026
+
+Three young women were arrested in Guinea's Siguiri prefecture on 12 December 2026 over social media posts about the President. A prosecutor general had instructed that proceedings be brought.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Siguiri : après avoir été pardonnés par le chef de l’État, les quatre mineurs de Danaya regagnent leur village sous escorte officielle](https://mediaguinee.com/2026/12/siguiri-apres-avoir-ete-pardonnes-par-le-chef-de-letat-les-quatre-mineurs-de-danaya-regagnent-leur-village-sous-escorte-officielle/)** — Mediaguinee, 30 December 2026
+
+Four Danaya teenagers held over social-media remarks about the president freed 29 December after pardon.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Communication authority suspension of three artists' social-media accounts</p>
 
 <div class="bulletin-item" markdown="1">
@@ -364,92 +336,6 @@ Guinea's National Assembly adopted the revenue side of the 2027 finance law on 2
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Dig Once ducting rule</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Déclaration de la République de Guinée à la Conférence de plénipotentiaires de l'UIT](https://pp.itu.int/2026/wp-content/uploads/sites/3/2026/11/Republic-of-Guinea_Souleymane-BAH_FR_v1.pdf)** — République de Guinée, 1 November 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Internet exchange membership listed in PeeringDB</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[IXP Tracker - Guinea](https://pulse.internetsociety.org/en/ixp-tracker/country/GN/)** — Internet Society Pulse, 1 November 2026
-
-Internet Society Pulse lists one active internet exchange point in Guinea in November 2026, with 10 members. The country scores 39 out of 100 for resilience. The exchange serves one of the two cities with over 300,000 people.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Infrastructure-sharing one-stop shop</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Connectivité en Afrique : La 24e réunion du Fratel explore les grands défis de l'investissement public et de la régulation](https://www.sikafinance.com/marches/connectivite-en-afrique-la-24e-reunion-du-fratel-explore-les-grands-defis-de-l-investissement-public-et-de-la-regulation_65417)** — SikaFinance, 2 November 2026
-
-The 24th FRATEL annual meeting met in Conakry from 28 to 30 October 2026 on the connectivity gap between cities and rural areas. A Guinean telecoms official gave the national target: fibre from 4,350 km to 10,000 km by 2030. The plan names 857 priority rural localities and a one-stop shop for infrastructure sharing. An ITU speaker said 2.2 billion people remained offline in 2025.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Mobile subscription market shares</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Télécoms : la Guinée se tourne vers Maroc Telecom pour relancer ses opérateurs nationaux](https://www.agenceecofin.com/actualites-numerique/1311-143418-telecoms-la-guinee-se-tourne-vers-maroc-telecom-pour-relancer-ses-operateurs-nationaux)** — Agence Ecofin, 13 November 2026
-
-Guinea opened talks with Maroc Telecom in Conakry on 11 November 2026 on relaunching the state-held Guinée Télécom and restructuring Areeba, formerly MTN Guinée. An EY diagnostic found Areeba near-insolvent. ARPT data put Areeba's mobile share at 13.4% in the second quarter of 2026, down from 22.6% in the fourth quarter of 2024, and Orange Guinée's at 85.4%.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Relaunch of Guinée Télécom and restructuring of Areeba</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Télécoms : la Guinée se tourne vers Maroc Telecom pour relancer ses opérateurs nationaux](https://www.agenceecofin.com/actualites-numerique/1311-143418-telecoms-la-guinee-se-tourne-vers-maroc-telecom-pour-relancer-ses-operateurs-nationaux)** — Agence Ecofin, 13 November 2026
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Guinée Télécom : « Vous allez entendre de très bonnes nouvelles dans les jours à venir », promet Aly Badra Condé](https://mediaguinee.com/2026/12/guinee-telecom-vous-allez-entendre-de-tres-bonnes-nouvelles-dans-les-jours-a-venir-promet-aly-badra-conde/)** — Mediaguinee, 24 December 2026
-
-Guinea's National Assembly ICT committee asked on 24 December 2026 why the national operator, Guinée Télécom, is still not running after four years of announcements. It heard Guinée Télécom and Areeba. Guinée Télécom's general coordinator said a relaunch depends on investment and institutional support.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Télécommunications/Devant les députés, Mamy Diaby affiche ses ambitions : « Nous voulons d’abord être un très bon deuxième »](https://mediaguinee.com/2026/12/telecommunications-devant-les-deputes-mamy-diaby-affiche-ses-ambitions-nous-voulons-dabord-etre-un-tres-bon-deuxieme/)** — Mediaguinee, 24 December 2026
-
-Areeba Guinée's director general asked a National Assembly committee on 24 December 2026 for a state budget line to restart investment. He said the state-owned operator trails the dominant operator by more than 2,700 sites. He also said it had had no structural investment for over ten years.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Internet and mobile usage</p>
 
 <div class="bulletin-item" markdown="1">
@@ -493,6 +379,28 @@ Guinea's fibre project funded by Bpifrance has reached a handover visit, with th
 **[Guinée : la GFO et Bpifrance franchissent une nouvelle étape dans le développement des infrastructures numériques](https://www.guinee360.com/24/12/2026/guinee-la-gfo-et-bpifrance-franchissent-une-nouvelle-etape-dans-le-developpement-des-infrastructures-numeriques/)** — Guinee360, 24 December 2026
 
 Guinea's fibre company, GFO, reported more than 4,750 km of fibre and 43 technical sites at the end of November 2026. A Bpifrance delegation visited Conakry on 17 December to review the network project it helps finance.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Relaunch of Guinée Télécom and restructuring of Areeba</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinée Télécom : « Vous allez entendre de très bonnes nouvelles dans les jours à venir », promet Aly Badra Condé](https://mediaguinee.com/2026/12/guinee-telecom-vous-allez-entendre-de-tres-bonnes-nouvelles-dans-les-jours-a-venir-promet-aly-badra-conde/)** — Mediaguinee, 24 December 2026
+
+Guinea's National Assembly ICT committee asked on 24 December 2026 why the national operator, Guinée Télécom, is still not running after four years of announcements. It heard Guinée Télécom and Areeba. Guinée Télécom's general coordinator said a relaunch depends on investment and institutional support.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Télécommunications/Devant les députés, Mamy Diaby affiche ses ambitions : « Nous voulons d’abord être un très bon deuxième »](https://mediaguinee.com/2026/12/telecommunications-devant-les-deputes-mamy-diaby-affiche-ses-ambitions-nous-voulons-dabord-etre-un-tres-bon-deuxieme/)** — Mediaguinee, 24 December 2026
+
+Areeba Guinée's director general asked a National Assembly committee on 24 December 2026 for a state budget line to restart investment. He said the state-owned operator trails the dominant operator by more than 2,700 sites. He also said it had had no structural investment for over ten years.
 
 </div>
 
@@ -567,34 +475,6 @@ Guinean officials closed a three-day workshop on 19 December 2026 to validate a 
 </div>
 
 ### Digital Payments and Fintech
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Payment Systems and Instruments Strategy 2027-2030</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Paiements : la BCRG lance la stratégie nationale 2027-2030 pour faire reculer le cash](https://convergencegn.com/2026/11/26/paiements-la-bcrg-lance-la-strategie-nationale-2027-2030-pour-faire-reculer-le-cash/)** — Convergence Guinée, 26 November 2026
-
-Guinea's central bank began work on its 2027-2030 national payment systems strategy on 24 November 2026, with AfricaNenda as partner. It has five pillars: interoperability, security and resilience, inclusion, innovation and governance. The aim is to reduce cash use.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">NimbaPay national instant payment system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Paiement numérique et inclusion financière : la GuiM accélère avec NimbaPay et fixe le cap vers Simandou 2040](https://www.africaguinee.com/paiement-numerique-et-inclusion-financiere-la-guim-accelere-avec-nimbapay-et-fixe-le-cap-vers-simandou-2040/)** — Africa Guinée, 26 November 2026
-
-Guineenne de Monetique shareholders met on 25 November 2026. They heard that NimbaPay processed over GNF 100 billion in its first four months. The national card switch handled 139,934 transactions in 2025, up from 29,419 in 2024, with seven banks live.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -686,20 +566,6 @@ Guinea registered 18,288 businesses in 2026 through the development agency's one
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">ADAMS Guinee road-accident data system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Accidents de la circulation : l’AGUISER renforce le dispositif de collecte des données - Refletguinee](https://www.refletguinee.com/accidents-de-la-circulation-laguiser-renforce-le-dispositif-de-collecte-des-donnees/)** — Reflet Guinée, 24 November 2026
-
-Guinea's road-safety agency AGUISER trained police, gendarmes, civil-protection and health staff on 24-25 November 2026. The training covered ADAMS Guinée, its digital system for recording road accidents on phones and tablets. The system maps accident black spots and follows victims through health services.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Criminal record digitisation</p>
 
 <div class="bulletin-item" markdown="1">
@@ -770,31 +636,9 @@ Summarised under [Domestic budget appropriations and expenditure](#domestic-budg
 
 <div class="bulletin-item" markdown="1">
 
-**[Fin des travaux de l’Atelier sur l’efficacité des marchés publics dans la santé et l’éducation](https://planete224.com/2026/11/12/fin-des-travaux-de-latelier-sur-lefficacite-des-marches-publics-dans-la-sante-et-leducation/)** — Planète 224, 12 November 2026
-
-Guinea's procurement control directorate, the DGCMP, set 1 January 2027 as a deadline. From that date all procurement award and control processes are to run through the Télémo e-procurement platform. It announced this at the close of a workshop in Conakry on 10 and 11 November 2026. The workshop validated UNICEF-backed studies of procurement efficiency in health and education.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Accès aux marchés publics et utilisation de Télémo : l’ARMP forme les adhérents de la CCIAG](https://armpguinee.org/acces-aux-marches-publics-et-utilisation-de-telemo-larmp-forme-les-adherents-de-la-cciag/)** — Autorité de Régulation des Marchés Publics, 5 December 2026
 
 Guinea's procurement regulator and chamber of commerce trained businesses on access to public contracts on 3 December 2026. The session covered Télémo, the electronic bidding platform whose use has been mandatory since 21 September 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">State public-key infrastructure for electronic signature</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Confiance numérique en Guinée : après quatre jours de travaux, une feuille de route élaborée pour l’opérationnalisation de la signature électronique](https://mediaguinee.com/2026/11/confiance-numerique-en-guinee-apres-quatre-jours-de-travaux-une-feuille-de-route-elaboree-pour-loperationnalisation-de-la-signature-electronique/)** — Mediaguinee, 20 November 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
@@ -892,12 +736,38 @@ Guinea's advertising office says it is setting up a digital platform that gives 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Online ferry ticketing at the Société navale guinéenne (billetfacile)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Fêtes de fin d’année : la SNG déploie un dispositif spécial pour desservir les îles de Kassa, Soro et Room](https://mediaguinee.com/2026/12/fetes-de-fin-dannee-la-sng-deploie-un-dispositif-special-pour-desservir-les-iles-de-kassa-soro-et-room/)** — Mediaguinee, 30 December 2026
+
+Conakry island ferry tickets go online via billetfacile for the festive season to cut terminal crowding.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Walibhankhi, the employment ministry's Maison du Travail</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinée : le METPS présente son bilan 2026, lance « Walibhankhi » et dévoile ses ambitions pour 2027](https://mediaguinee.com/2026/12/guinee-le-metps-presente-son-bilan-2026-lance-walibhankhi-et-devoile-ses-ambitions-pour-2027/)** — Mediaguinee, 31 December 2026
+
+Walibhankhi launched 30 December for jobseekers, employers and workers; 2027 labour-law revision promised.
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
 <a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#rural-digital-data-capture">Rural digital data capture</a>
 </nav>
 
 ### Digitalisation of sub-national government
@@ -911,22 +781,6 @@ Guinea's advertising office says it is setting up a digital platform that gives 
 **[Guinée : 100 communes vont expérimenter un nouveau dispositif de mobilisation des recettes locales](https://guinee360.com/22/12/2026/guinee-100-communes-vont-experimenter-un-nouveau-dispositif-de-mobilisation-des-recettes-locales/)** — Guinee360, 22 December 2026
 
 Guinea plans to pilot a new local revenue system in 100 communes from 2027, with digital payment platforms among the options. The aim is to raise collection from about 37% of potential to 60% by 2029.
-
-</div>
-
-</div>
-
-### Rural digital data capture
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Community Service Centres (CSC)</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Déclaration de la République de Guinée à la Conférence de plénipotentiaires de l'UIT](https://pp.itu.int/2026/wp-content/uploads/sites/3/2026/11/Republic-of-Guinea_Souleymane-BAH_FR_v1.pdf)** — République de Guinée, 1 November 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -948,31 +802,9 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 
 <div class="bulletin-item" markdown="1">
 
-**[Guinea Introduces Restrictions on AI Use in Election Media Coverage](https://apva.africa/guinea-introduces-restrictions-on-ai-use-in-election-media-coverage/)** — APVA, 16 November 2026
-
-Guinea's media regulator, the Haute Autorité de la Communication (HAC), signed election coverage rules on 6 November 2026. They bar irresponsible use of AI to distort information or manipulate candidates' statements. The rules cover the regional polls of 29 November and senatorial elections of 20 December 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Sénatoriales du 20 décembre : la HAC fixe les règles de la campagne médiatique](https://guineenews.org/2026/12/02/senatoriales-du-20-decembre-la-hac-fixe-les-regles-de-la-campagne-mediatique/)** — Guinéenews, 2 December 2026
 
 Guinea's media authority, the HAC, adopted campaign coverage rules on 1 December 2026 for the 20 December Senate elections. They ban manipulating candidates' words or information through uncontrolled use of artificial intelligence. Penalties can include immediate suspension from the campaign.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Yewtin Pular translator (Sindain)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Yewtin est en ligne](https://fr.linkedin.com/posts/sindain_yewtin-sindain-guin%C3%A9e-activity-7531912581846839296-mF2S)** — Sindain, 27 November 2026
-
-The Sindain team launched Yewtin, a free AI translation tool between Pular, French and English, in November 2026. A Pular voice feature is still being validated, and the team says other Guinean languages will follow.
 
 </div>
 
@@ -1011,14 +843,6 @@ Orange Guinée held a hackathon final on 17 December 2026 on collecting voice re
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">E-GATE e-commerce programme for small businesses</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[E-GATE in West Africa | Helping Small Businesses Access Digital Markets](https://www.worldbank.org/en/brief/2026/11/13/e-gate-in-west-africa-helping-small-businesses-access-digital-markets)** — World Bank Group, 13 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
-
-The World Bank Group announced on 13 November 2026 that its E-GATE e-commerce programme will extend to Benin, The Gambia and Guinea. The 2026 to 2028 pilot is for up to 100 small and medium-sized enterprises. The China-World Bank Partnership Facility supports it. No amount is stated.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
