@@ -1,4 +1,9 @@
 {
+  "2026-02-13-tun-conseil-ministeriel-transformation-numerique-administration": {
+    "published": "2026-12-11",
+    "written": "2026-12-12",
+    "summary": "Tunisia's Head of Government chaired a ministerial council on the digital transformation of the administration on 11 December 2026. The council tracks 192 projects for 2026 under the 2026-2030 development plan. It called for e-payment, interoperability, unified indicators and cybersecurity measures."
+  },
   "2026-10-31-ago-law-on-false-information-on-the-internet-adopted-use-of-criminal-defam": {
     "published": "2026-10-31",
     "written": "2026-11-13",
@@ -455,9 +460,9 @@
     "summary": "The South Sudan Meteorological Service published a weekly outlook covering 4 to 11 November 2026. It reports rainfall observed between 24 and 31 October, gives county forecasts, and warns of heat stress on 4 and 5 November."
   },
   "2026-11-01-syc-2027-budget-estimates-of-revenue-and-expenditure-for-the-fiscal-year-e": {
-    "published": "2026-11-01",
-    "written": "2026-12-24",
-    "summary": "Seychelles' 2027 budget estimates propose SCR 186.4 million for the Department of Information Communications Technology. Its programme priorities include more public services online, stronger cyber defences and implementing a National Digital and AI Strategic Plan for 2027–2031."
+    "published": "2026-11-13",
+    "written": "2026-11-15",
+    "summary": "Seychelles' Ministry of Finance published Part 1 of its 2027 budget book. It contains the estimates of revenue and expenditure for the year ending 31 December 2027. It covers the Appropriation Bill, 2027, which authorises SCR 12,855,170,854 from the Consolidated Fund. It carries forecasts for 2028 to 2029."
   },
   "2026-11-01-tcd-declaration-du-ministre-des-telecommunications-du-tchad-conference-de": {
     "published": "2026-11-01",
@@ -4543,11 +4548,6 @@
     "published": "2026-11-13",
     "written": "2026-11-16",
     "summary": "The registry directorate handed over biometric enrolment kits for missions in Gabon, Cabo Verde, Equatorial Guinea, Morocco and China. Diaspora citizens will get ID cards and passports abroad. Installation starts in December 2026 under the World Bank-financed STP Digital project."
-  },
-  "2026-11-01-syc-2027-budget-estimates-of-revenue-and-expenditure-for-the-fiscal-year-e": {
-    "published": "2026-11-13",
-    "written": "2026-11-15",
-    "summary": "Seychelles' Ministry of Finance published Part 1 of its 2027 budget book. It contains the estimates of revenue and expenditure for the year ending 31 December 2027. It covers the Appropriation Bill, 2027, which authorises SCR 12,855,170,854 from the Consolidated Fund. It carries forecasts for 2028 to 2029."
   },
   "2026-11-13-syc-2027-budget-book-part-2-assumptions-objectives-companion": {
     "published": "2026-11-13",
@@ -10299,6 +10299,16 @@
     "written": "2026-12-03",
     "summary": "Benin's data protection authority, the Apdp, presented its 2027 budget to the National Assembly's budget committee. The framework letter allows FCFA 1,077,277,000, while the authority puts its needs at FCFA 1,862,348,000. It asked deputies for the FCFA 785,071,000 difference to fund a nine-axis 2027 strategic plan."
   },
+  "2026-12-01-ben-asin-rapport-vulnerabilites-incidents-2026": {
+    "published": "2026-12-01",
+    "written": "2027-01-01",
+    "summary": "Benin's digital agency ASIN published its annual report on vulnerabilities and incidents in December 2026. Covering 2025, it records 456 vulnerabilities, 977 leaked passwords and 23 incidents."
+  },
+  "2026-12-01-ben-budget-citoyen-lfi-2027-companion": {
+    "published": "2026-12-01",
+    "written": "2027-01-01",
+    "summary": "Benin's finance ministry published a citizens' guide to the 2027 finance law in December 2026. It puts resources and charges at FCFA 4,757.029 billion, an increase of 14.7%."
+  },
   "2026-12-01-beninwebtv-apdp-budget-2027": {
     "published": "2026-12-01",
     "written": "2026-12-02",
@@ -10604,6 +10614,11 @@
     "written": "2026-12-25",
     "summary": "Felermino Ali, a lecturer at Universidade Lúrio, has launched the CATfrica platform to bring Mozambican languages into AI, Voz do Índico reported in December 2026. The pilot work is on Emakhuwa."
   },
+  "2026-12-01-moz-lei-pesoe-2027-orcamento-do-estado-companion": {
+    "published": "2026-12-01",
+    "written": "2027-01-01",
+    "summary": "Mozambique's finance ministry published the bill for the 2027 economic and social plan and state budget in December 2026. The text has a statement of grounds and 17 articles, with the approval and enactment dates left blank."
+  },
   "2026-12-01-mozambique-regulator-and-fsdmo-sign-three-year-agreement-to-promote-di": {
     "published": "2026-12-01",
     "written": "2026-12-02",
@@ -10663,6 +10678,11 @@
     "published": "2026-12-01",
     "written": "2026-12-02",
     "summary": "Nigeria's Ministry of Interior inaugurated a Command-and-Control Centre linking the Immigration Service, Correctional Service and Federal Fire Service on its CIMAS platform. The centre shares records in real time. Its Border Management Information System holds close to 20 million movement records covering ten years."
+  },
+  "2026-12-01-nga-govtech-africa-digital-government-outlook-2027": {
+    "published": "2026-12-01",
+    "written": "2027-01-01",
+    "summary": "Govtech Africa's December 2026 outlook expects Nigeria's digital government to make visible but uneven progress in 2027. It cites a Bureau of Public Service Reforms assessment that scored 329 federal websites at an average of 43.8 out of 100."
   },
   "2026-12-01-nga-ixp-tracker-internet-exchange-point-of-nigeria-ixpn-lagos": {
     "published": "2026-12-01",
@@ -11764,6 +11784,11 @@
     "written": "2026-12-05",
     "summary": "UNDP posted a request for proposals on the UN Global Marketplace in early December 2026. It seeks a firm to build an agriculture digital public infrastructure pilot in Sierra Leone, centred on the farmer registry for the rice value chain. The work includes transferring source code and documentation to government and UNDP teams."
   },
+  "2026-12-03-ssd-boss-circular-ifmis-rtgs-discontinuation-physical-cheques": {
+    "published": "2026-12-03",
+    "written": "2027-01-01",
+    "summary": "The Bank of South Sudan said on 3 December 2026 that it will stop accepting physical cheques for government payments from 2 January 2027. Such payments must go electronically through the linked financial management and real-time settlement systems."
+  },
   "2026-12-03-supporting-women-micro-entrepreneurs-to-use-mobile-phones-for-business": {
     "published": "2026-12-03",
     "written": "2026-12-05",
@@ -12243,6 +12268,11 @@
     "published": "2026-12-04",
     "written": "2026-12-25",
     "summary": "Joseph Kapalamula announced Mawu 1.0, a Chichewa speech recognition model, in December 2026. The 300-million-parameter model was trained on 256 hours of speech. It records a 53.2% word error rate on real Malawian conversation."
+  },
+  "2026-12-04-nam-bon-amendment-psdir-10-cma-low-value-limit": {
+    "published": "2026-12-04",
+    "written": "2027-01-01",
+    "summary": "The Bank of Namibia amended its directive on cross-border payments within the Common Monetary Area on 4 December 2026. The ceiling for a low-value electronic transfer fell from N$5,000,000 to N$100,000, with immediate effect."
   },
   "2026-12-04-nam-great-things-come-from-tight-constraints": {
     "published": "2026-12-04",
@@ -13639,6 +13669,11 @@
     "written": "2026-12-08",
     "summary": "Mozambique's communications minister spoke on 7 December 2026 about the Personal Data Protection bill, already lodged in parliament. The minister said it is due for consideration in the current legislature's sixth ordinary session. Public prosecutor data count 39,625 cyber incidents in 2025, 78% of them payment and computer fraud."
   },
+  "2026-12-07-mrt-300000-refugees-national-id-numbers": {
+    "published": "2026-12-07",
+    "written": "2027-01-01",
+    "summary": "Mauritania's human rights commissioner said in December 2026 that the country hosts more than 300,000 refugees and asylum seekers. He reported that over 72% of adult refugees received a national identification number in 2025. More than 46,400 refugee households are in the social registry."
+  },
   "2026-12-07-mus-diplomatie-economique-48-hauts-responsables-americains-a-maurice-washi": {
     "published": "2026-12-07",
     "written": "2026-12-08",
@@ -13863,6 +13898,11 @@
     "published": "2026-12-07",
     "written": "2026-12-08",
     "summary": "Seychelles' finance ministry published what it calls the country's first Citizens' Budget on 7 December 2026. It sets 2027 spending at SCR 13.50 billion, with a deficit of SCR 649.8 million. It plans electronic invoicing linked to the revenue commission and online business registration in 2027."
+  },
+  "2026-12-07-tcd-loi-n-016-an-senat-2026-portant-loi-des-finances-pour-2027-companion": {
+    "published": "2026-12-07",
+    "written": "2027-01-01",
+    "summary": "Chad promulgated its 2027 finance law on 7 December 2026. It abolishes the tax on money transfers, rewrites VAT on digital services and platforms, and exempts AI infrastructure and software from VAT. From 1 January 2027, mobile operators also withhold 7% on resellers' commissions."
   },
   "2026-12-07-tgo-arcep-observatoire-marches-t3-2026": {
     "published": "2026-12-07",
@@ -15488,6 +15528,11 @@
     "published": "2026-12-09",
     "written": "2026-12-09",
     "summary": "The UN Office on Drugs and Crime has launched the second phase of SaferCyber in Mozambique, sponsored by Tether. It is to train 300 young people around Maputo on cyber fraud and digital finance. The project runs from December 2026 to July 2027."
+  },
+  "2026-12-09-moz-documento-de-fundamentacao-pesoe-2027-aprovado-companion": {
+    "published": "2026-12-09",
+    "written": "2027-01-01",
+    "summary": "Mozambique's finance ministry published the approved supporting document for the 2027 plan and budget in December 2026. It sets out plans and spending by pillar, and includes a unique digital identity for citizens."
   },
   "2026-12-09-moz-intic-budapest-convention-accession-2027": {
     "published": "2026-12-09",
@@ -17363,11 +17408,6 @@
     "published": "2026-12-11",
     "written": "2026-12-13",
     "summary": "Nine Togolese education technology start-ups entered incubation on 7 December 2026 under a government innovation challenge. They are designing training content for a programme to give 20,000 public officials basic digital skills."
-  },
-  "2026-02-13-tun-conseil-ministeriel-transformation-numerique-administration": {
-    "published": "2026-12-11",
-    "written": "2026-12-12",
-    "summary": "Tunisia's Head of Government chaired a ministerial council on the digital transformation of the administration on 11 December 2026. The council tracks 192 projects for 2026 under the 2026-2030 development plan. It called for e-payment, interoperability, unified indicators and cybersecurity measures."
   },
   "2026-12-11-tun-tunis-bourse-new-electronic-trading-system-optiq": {
     "published": "2026-12-11",
@@ -23034,6 +23074,11 @@
     "written": "2026-12-19",
     "summary": "Kabakoo Academies opened the fourth Bamako.ai with Mali's digital economy ministry on 17 December 2026. Their joint Kabakoo Sira programme then had 1,500 of a planned 15,000 young people in training."
   },
+  "2026-12-18-mli-protection-des-refugies-les-acteurs-sensibilises-pour-une-meilleure-re": {
+    "published": "2026-12-18",
+    "written": "2027-01-01",
+    "summary": "Mali's refugee commission and UNHCR briefed ministries, public services and telephone operators on 18 December 2026 about accepting refugees' official documents. The aim is to ease access to essential services. Issue of refugee identity cards had been launched nationwide in February 2026."
+  },
   "2026-12-18-moz-com-postal-security-regulation": {
     "published": "2026-12-18",
     "written": "2026-12-19",
@@ -24399,10 +24444,35 @@
     "written": "2026-12-21",
     "summary": "A guest article by the disability group OIPPA, published by CIPESA on 21 December 2026, describes barriers disabled people face in Rwanda's online services. These include Irembo and other state portals. A coalition for digital accessibility has formed."
   },
+  "2026-12-21-civ-annexe-1-annexe-fiscale-2027-companion": {
+    "published": "2026-12-21",
+    "written": "2027-01-01",
+    "summary": "Côte d'Ivoire's tax annex to the 2027 finance law, dated 21 December 2026, widens electronic invoicing. It also sets a new split of telecoms and mobile money taxes and adds controls on electronic flows."
+  },
+  "2026-12-21-civ-annexe-4-dppd-pap-2027-2029-companion": {
+    "published": "2026-12-21",
+    "written": "2027-01-01",
+    "summary": "Côte d'Ivoire published programme budgets for 2027 to 2029 with the finance law of 21 December 2026. The digital ministry has five programmes, one of which supports the cybersecurity agency."
+  },
+  "2026-12-21-civ-annexe-9-sef-2025-companion": {
+    "published": "2026-12-21",
+    "written": "2027-01-01",
+    "summary": "Côte d'Ivoire annexed a report on state portfolio companies to its 2027 finance law, dated 21 December 2026. It covers their economic and financial position in 2025 and State financial support from 2024 to 2027."
+  },
   "2026-12-21-civ-digitalmag-e-commerce-248-milliards": {
     "published": "2026-12-21",
     "written": "2026-12-23",
     "summary": "Côte d'Ivoire's director of e-commerce put the market at CFA 248 billion in early December 2026. He expected it to reach about CFA 275 billion by 2030."
+  },
+  "2026-12-21-civ-loi-de-finances-2027-companion": {
+    "published": "2026-12-21",
+    "written": "2027-01-01",
+    "summary": "Côte d'Ivoire enacted its 2027 state budget as finance law 2026-888 of 21 December 2026. The published text runs to 622 pages."
+  },
+  "2026-12-21-civ-loi-de-reglement-2025-companion": {
+    "published": "2026-12-21",
+    "written": "2027-01-01",
+    "summary": "Côte d'Ivoire's settlement law 2026-886 of 21 December 2026 closes the 2025 budget. It ratifies supplementary credits and records the outturn."
   },
   "2026-12-21-civ-peages-thomasset-bouafle-paiement-mobile": {
     "published": "2026-12-21",
@@ -25509,6 +25579,11 @@
     "written": "2026-12-23",
     "summary": "The Association for Progressive Communications reviews its work at the Internet Governance Forum in Nairobi. It says governance must reflect the people most affected by technology decisions. It calls for meaningful Global South representation, especially on AI."
   },
+  "2026-12-22-bdi-unicef-burundi-flash-update-2-dr-congo-new-refugee-influx-into-burundi": {
+    "published": "2026-12-22",
+    "written": "2027-01-01",
+    "summary": "UNICEF reported on 22 December 2026 that 5,977 people arriving from DR Congo had been pre-registered in Burundi since 2 December. Of them, 57% were children, according to UNHCR figures of 21 December. About 7,000 were expected by 26 December."
+  },
   "2026-12-22-ben-arcep-quatre-commissions-permanentes": {
     "published": "2026-12-22",
     "written": "2026-12-23",
@@ -26468,6 +26543,21 @@
     "published": "2026-12-23",
     "written": "2026-12-24",
     "summary": "SEGUCE RDC and Lualaba province's ministry for the entrepreneurial economy discussed helping small firms adapt to digital trade and administrative procedures. A joint action plan is due to be set out in the first quarter of 2027."
+  },
+  "2026-12-23-cog-decret-2026-448-organisation-ministere": {
+    "published": "2026-12-23",
+    "written": "2027-01-01",
+    "summary": "A Congolese decree of 23 December 2026 sets the structure of the environment ministry. It includes a directorate for information systems and places the National Environment Agency under the ministry's supervision."
+  },
+  "2026-12-23-cog-decret-2026-450-direction-generale-environnement": {
+    "published": "2026-12-23",
+    "written": "2027-01-01",
+    "summary": "A Congolese decree of 23 December 2026 defines the duties of the environment directorate-general. The directorate must keep a register of classified installations and publish information on chemical products."
+  },
+  "2026-12-23-cog-decret-2026-451-direction-generale-developpement-durable": {
+    "published": "2026-12-23",
+    "written": "2027-01-01",
+    "summary": "A Congolese decree of 23 December 2026 organises the directorate-general for sustainable development. It is to set national sustainable development indicators, run a monitoring system and report periodically on the Sustainable Development Goals."
   },
   "2026-12-23-com-anaden-said-mouniou-datacenter-messagerie": {
     "published": "2026-12-23",
@@ -30439,6 +30529,11 @@
     "written": "2026-12-29",
     "summary": "Madagascar's statistics institute is preparing the 2028 population census with a digital mapping pilot in six regions. The pilot will test digital tools and collection methods before national use."
   },
+  "2026-12-29-mar-adii-circulaire-6801-312-fournisseurs-etrangers": {
+    "published": "2026-12-29",
+    "written": "2027-01-01",
+    "summary": "Morocco's customs administration issued a circular on 29 December 2026 on referencing foreign suppliers. The scheme is optional. From 1 January 2027, referenced suppliers can send invoices straight into the Badr customs system."
+  },
   "2026-12-29-mar-court-registry-digitisation-training-2026": {
     "published": "2026-12-29",
     "written": "2027-01-01",
@@ -30944,6 +31039,11 @@
     "written": "2026-12-30",
     "summary": "This article remembers 15 African founders, scientists and leaders who died in 2026. Among them is Nelly Chatué Diop, the Cameroonian founder of Ejara, a fintech offering savings and investment products in Francophone Africa."
   },
+  "2026-12-30-ago-2026-retrospectiva-tecnologia-inovacao": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "Menos Fios reviewed Angola's technology year on 30 December 2026. Its highlights include a US$89 million government data centre and cloud, and a plan to use AI on more than a century of geological data. It also notes free ANGOSAT-2 access for 6,400 students in Uíge."
+  },
   "2026-12-30-ago-a-transformacao-digital-da-administracao-publica-menos-burocracia-mais": {
     "published": "2026-12-30",
     "written": "2026-12-30",
@@ -30953,6 +31053,21 @@
     "published": "2026-12-30",
     "written": "2026-12-30",
     "summary": "Google data put Angola's IPv6 adoption at 18.7% on 30 December 2026, up from 16.88% in January. Angola ranks second in southern Africa, behind Zimbabwe at 28.17%."
+  },
+  "2026-12-30-ago-agt-adesao-antecipada-facturacao-electronica": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "Angola's tax administration urged taxpayers in December 2026 to join electronic invoicing before it became compulsory on 1 January 2027 for the general and simplified VAT regimes. It said 10,000 to 14,000 taxpayers were joining each day. Users can choose the agency's free tool or one of more than 500 certified programmes."
+  },
+  "2026-12-30-ago-huambo-universalizacao-bilhete-de-identidade": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "Huambo province in Angola registered more than 320,000 people for identity cards from November 2024 to late December 2026. A justice delegation coordinator said more than 500,000 adults still lack one. The target is to reach them by March."
+  },
+  "2026-12-30-ago-sign-language-translators-who-decides": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "In a December 2026 opinion piece, Heather Grizzle asks who approves machine-produced signs in Angolan Sign Language. She proposes validation by Deaf signers from several provinces, under published rules, with a way to reverse an approval."
   },
   "2026-12-30-ai-robotics-and-languages-ifest-urges-teacher-preparation-ahead-of-curricul": {
     "published": "2026-12-30",
@@ -30964,6 +31079,11 @@
     "written": "2026-12-30",
     "summary": "Burundi's EasyBusiness service page sets out how to register a company online for a trade register number and a tax number. The listed fee is 200,000 Burundian francs."
   },
+  "2026-12-30-ben-anip-retards-correction-donnees": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "Benin's identification agency ANIP said on 30 December 2026 that requests to correct identity data were delayed. It is extending working hours and reinforcing teams, and will report again by 31 January 2027. One cause is the harmonising of parents' forenames on children's birth records."
+  },
   "2026-12-30-bfa-burkina-faso-prodigieux-des-jeunes-lancent-kuilinga-os-un-systeme-dexp": {
     "published": "2026-12-30",
     "written": "2026-12-30",
@@ -30974,6 +31094,16 @@
     "written": "2026-12-30",
     "summary": "Évariste Ngamana, a Central African Republic minister of state, announced in December 2026 that he will fund 5,000 identity cards in Carnot. A technical team from Bangui is to run the operation."
   },
+  "2026-12-30-caf-france-numerisation-archives-radio-centrafrique": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "France will support the digitisation of Radio Centrafrique's sound archives from early 2027, its chargée d'affaires told the communication minister in Bangui in December 2026. No amount was stated."
+  },
+  "2026-12-30-caf-icasees-retraite-boali-bilan-2026": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "The Central African statistics institute ICASEES held its annual retreat in Boali in December 2026. It announced performance indicators for its seven directorates from January 2027. An agricultural census and the MICS7 household survey are ahead."
+  },
   "2026-12-30-china-renders-d38m-aid-to-establish-state-of-the-art-luban-workshop-at-uset": {
     "published": "2026-12-30",
     "written": "2027-01-01",
@@ -30983,6 +31113,11 @@
     "published": "2026-12-30",
     "written": "2026-12-30",
     "summary": "The telecoms regulators of Côte d'Ivoire and Benin have signed a memorandum to cut roaming costs between the two countries from 1 March 2027. Tariffs, network access and billing are to follow ECOWAS rules. Rates and price ceilings have not been published."
+  },
+  "2026-12-30-civ-cntig-bilan-2026": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "Côte d'Ivoire's geographic information committee CNTIG reviewed its 2026 work on 30 December. It delivered the WALISÉ decision-support platform to Guinea's higher education ministry on 28 March. On 15 April it handed a statistics system to the national transport observatory."
   },
   "2026-12-30-civ-communique-cinetpay-sas-exercice-illegal-services-de-paiement": {
     "published": "2026-12-30",
@@ -31009,6 +31144,11 @@
     "written": "2026-12-30",
     "summary": "DR Congo's Technology and Innovation Support Centre has launched a five-year plan, its coordinator said in December 2026. It puts the 2027 budget estimate at US$56,998,300. The centre aims to become a national office for intellectual property and innovation."
   },
+  "2026-12-30-cod-drc-digital-transformation-project-isr-proposed-50m-cancellation": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "The DR Congo government asked to cancel US$50 million of a US$400 million World Bank credit for digital transformation, the Bank reported on 30 December 2026. The restructuring was still being finalised. At 30 September 2026, about US$48.4 million of the credit and EUR 7 million of French co-financing had been disbursed."
+  },
   "2026-12-30-cod-dusauchoy-requisitoire-fausses-informations-internet": {
     "published": "2026-12-30",
     "written": "2027-01-01",
@@ -31029,6 +31169,11 @@
     "written": "2026-12-30",
     "summary": "DR Congo's telecoms ministry rejected allegations against Minister José Mpanda on 29 December 2026, including interference with the telecoms regulator. It says the institutional dispute stems from Constitutional Court proceedings brought by the government."
   },
+  "2026-12-30-cog-ministere-environnement-reorganisation-donnees": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "Congo reorganised its environment ministry through four decrees dated 23 December 2026. The changes add a directorate for mapping and environmental data in the National Environment Agency, and one for information systems in the ministry."
+  },
   "2026-12-30-com-rsu-anjouan-6187-menages": {
     "published": "2026-12-30",
     "written": "2026-12-30",
@@ -31044,10 +31189,25 @@
     "written": "2026-12-30",
     "summary": "Cabo Verde's economy and digital transition minister said in December 2026 that the government is preparing a Cabo Verde Empreende programme for January 2027. It includes digital literacy and safer use of cyberspace. The telecommunications and digital economy directorate leads that strand."
   },
+  "2026-12-30-cpv-cadastro-social-suspenso-incidente-ciberseguranca": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "Cabo Verde suspended registrations and updates in its single social registry after an incident with signs of a cyber attack, the government announced in late December 2026. It could not yet say whether data had been lost, altered or taken. In September the registry covered 324,479 people, about 59% of the population."
+  },
   "2026-12-30-cpv-rtp-cadastro-social-unico-cnpd-investigating": {
     "published": "2026-12-30",
     "written": "2027-01-01",
     "summary": "Cabo Verde lost access to the services and data application of its Single Social Registry after a computer incident. The data protection commission's president said the case is being investigated."
+  },
+  "2026-12-30-dza-centres-de-donnees-souverains-transformation-numerique": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "Le Jeune Indépendant reviewed Algeria's digital year on 30 December 2026. The national digital services centre, opened on 5 July, runs on two data centres. The Dzair Digital Services portal had nearly two million sign-ups four months after launch."
+  },
+  "2026-12-30-dza-journal-officiel-n-91-loi-n-26-15-portant-loi-de-finances-pour-2027-companion": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "Algeria published its 2027 finance law, Law 26-15 of 20 December 2026, in the official journal of 30 December."
   },
   "2026-12-30-dza-national-solidarity-2026-digital-platform-e-card": {
     "published": "2026-12-30",
@@ -31124,6 +31284,11 @@
     "written": "2026-12-30",
     "summary": "Egypt's statistics agency CAPMAS issued the 117th edition of its Statistical Yearbook, for 2026, in December 2026. It gathers official economic, social, demographic and environmental time series, and the full data are on the agency's website."
   },
+  "2026-12-30-egy-salamtak-initiative-digital-card-medical-record": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "Egypt's health minister reviewed plans for the Salamtak health discount scheme in December 2026. It would give citizens a digital card, a unified medical record and discounts of up to 75%. Databases and links between providers still have to be readied."
+  },
   "2026-12-30-eth-addis-smart-transport-payment-card": {
     "published": "2026-12-30",
     "written": "2026-12-30",
@@ -31153,6 +31318,16 @@
     "published": "2026-12-30",
     "written": "2026-12-30",
     "summary": "Ghana's Government Statistician asked Parliament in December 2026 to pass the Statistics Bill swiftly once it is tabled in 2027. His service reports signing 33 data-sharing agreements in 2026. It also plans to rebase GDP and price indices."
+  },
+  "2026-12-30-gin-mceni-evaluation-performance-2026": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "Guinea's Prime Minister set 2027 priorities for the digital ministry at its performance review on 30 December 2026. They include bringing the data centre into operation, reviving Guinée Télécoms and Areeba, and extending connectivity."
+  },
+  "2026-12-30-gin-sante-bilan-2026-kayidi-dossier-medical-numerique": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "Guinea's health ministry presented its 2026 results in December. It reported online processing of licence applications through the Kayidi platform, a stronger health information system and gradual roll-out of a digital medical record."
   },
   "2026-12-30-homegrown-reimagining-africas-ecommerce-landscape": {
     "published": "2026-12-30",
@@ -31189,10 +31364,20 @@
     "written": "2027-01-01",
     "summary": "Kenya's Health Minister, Aden Duale, defended the issuing of national ID cards in the region, saying recent recipients are genuine Kenyan citizens. He also rejected Rigathi Gachagua's alleged targeting of Somali officials and predicted community support for President Ruto."
   },
+  "2026-12-30-ken-high-court-pharma-digital-registration-ruling": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "Kenya's High Court allowed the Pharmacy and Poisons Board to register professionals and premises on its new digital platforms, Business Daily reported on 30 December 2026. The Board may not refuse a 2027 licence solely because that registration is incomplete. Serialisation of individual medicine packs stays suspended."
+  },
   "2026-12-30-ken-odpc-2026-compensation-orders": {
     "published": "2026-12-30",
     "written": "2026-12-30",
     "summary": "Kenya's data protection commissioner ordered organisations to pay compensation in several 2026 determinations. Brainstorm Insurance Brokers was ordered to pay three professionals Sh1,012,500 for using their identities without permission. Momentum Credit was ordered to pay Sh500,000 over unwanted marketing messages."
+  },
+  "2026-12-30-ken-sha-hospitals-contract-signing-deadline": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "Kenya's Social Health Authority said on 30 December 2026 that 695 facilities had returned signed contracts for 2027. Contracts covering another 779 facilities were still out for signature before the 31 December deadline. Unsigned facilities could not serve members from 1 January 2027, although emergency treatment stays protected by law."
   },
   "2026-12-30-ken-us-technology-partnership-ai-data-centres": {
     "published": "2026-12-30",
@@ -31213,6 +31398,16 @@
     "published": "2026-12-30",
     "written": "2027-01-01",
     "summary": "Kenya's Social Health Authority listed a data protection commissioner's certificate among hospital contracting documents. It offered one-year conditional contracts to facilities lacking it or any of four others, and 779 facilities had yet to return contracts."
+  },
+  "2026-12-30-kenya-undp-annual-report-2026": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "UNDP's 2026 annual report for Kenya, dated 30 December, says more than 37,000 public servants gained digital and AI skills. The training came through its partnership with Microsoft and the Kenya School of Government."
+  },
+  "2026-12-30-lbr-investment-portfolio-oesd-digital-infrastructure": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "Liberia's information minister presented a US$10.82 billion investment portfolio for 2026 on 29 December. It lists an OeSD digital infrastructure project at US$52 million and a Vobiss telecommunications solution at US$9.3 million."
   },
   "2026-12-30-lbr-lra-2027-target-automation-it-infrastructure": {
     "published": "2026-12-30",
@@ -31249,6 +31444,16 @@
     "written": "2026-12-30",
     "summary": "Morocco's education ministry and Huawei closed the Digischool 2026 digital-skills programme in Rabat on 29 December 2026. The programme has reached more than 1,000 teachers and 13,000 pupils since it began."
   },
+  "2026-12-30-mar-douane-fournisseurs-etrangers-documents-ledesk": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "Morocco's customs administration published rules on 30 December 2026 for an optional platform that references foreign suppliers. From 1 January 2027, they can send commercial documents straight into the Badr system. The administration promises lighter clearance procedures but gives no estimate of time saved."
+  },
+  "2026-12-30-mar-douane-plateforme-fournisseurs-etrangers-medias24": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "Médias24 reported on 30 December 2026 on Morocco's new procedure for referencing foreign suppliers. Each supplier receives a unique identifier, which the importer enters on the customs declaration."
+  },
   "2026-12-30-mar-douane-refonte-portail-intranet": {
     "published": "2026-12-30",
     "written": "2026-12-30",
@@ -31273,6 +31478,11 @@
     "published": "2026-12-30",
     "written": "2027-01-01",
     "summary": "A group called AnkaTeam claims to have taken more than 5.2 million records from Morocco's Industry and Commerce Ministry. Maroc Hebdo traces the group to the Turkish hacker community TurkHackTeam and says the leak remains unverified."
+  },
+  "2026-12-30-mar-marrakech-927-surveillance-cameras": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "Marrakech's municipal council approved a MAD 150 million agreement on 23 December 2026 for 927 more public-space cameras in 2027 and 2028. The total would rise from 771 to 1,698. The project also includes a fibre network and a data centre."
   },
   "2026-12-30-mar-narsa-w18-cards-teleservices-2027": {
     "published": "2026-12-30",
@@ -31404,6 +31614,11 @@
     "written": "2026-12-30",
     "summary": "Nigeria Customs says it aims to open a one-stop border post with Cameroon in the first quarter of 2027. Work to integrate the two customs systems is under way."
   },
+  "2026-12-30-nga-customs-scads-e-commerce-platform": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "The Nigeria Customs Service unveiled a system for advance declaration of e-commerce consignments, The Punch reported on 30 December 2026. The service calls it the Simplified Customs Advance Declaration System. It expects better risk checks and faster clearance of small parcels."
+  },
   "2026-12-30-nga-faan-vpass-mandatory-biometric-verification": {
     "published": "2026-12-30",
     "written": "2026-12-30",
@@ -31423,6 +31638,11 @@
     "published": "2026-12-30",
     "written": "2027-01-01",
     "summary": "Nigeria's electoral commission, INEC, has moved the deadline for collecting voter cards from 31 December 2026 to 7 January 2027. Voters with transfers or replacements can print downloadable cards until 15 January."
+  },
+  "2026-12-30-nga-mda-website-scorecard-2026": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "Nigeria's 2026 scorecard of 324 government websites gave a national average of 47.38 out of 100, SundiataPost reported on 30 December. Data protection and accessibility averaged below 1 out of 4. Only the Ministry of Defence reached the top category."
   },
   "2026-12-30-nga-rig-and-die-social-media-voter-fraud-campaign": {
     "published": "2026-12-30",
@@ -31479,6 +31699,11 @@
     "written": "2026-12-30",
     "summary": "Dabanga's youth programme of 30 December 2026 takes up data preservation and how the war in Sudan has affected it. The guest is a data engineer and founder of a data security company."
   },
+  "2026-12-30-sdn-eu-intra-africa-academic-mobility-call": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "The EU said in December 2026 that Sudanese universities are eligible for its 2026 Intra-Africa Academic Mobility Scheme. Digital is one of the sectors named for projects. Proposals are due by 2 February 2027."
+  },
   "2026-12-30-sdn-passeports-electroniques-centres-emission": {
     "published": "2026-12-30",
     "written": "2027-01-01",
@@ -31534,10 +31759,20 @@
     "written": "2027-01-01",
     "summary": "Four adolescents held over social media remarks judged insulting to Guinea's head of state were freed on 29 December. Their release followed a presidential pardon."
   },
+  "2026-12-30-sle-orange-sierra-leone-2026-community-digital": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "A year-end account of Orange Sierra Leone's 2026 community work includes digital equipment for schools. A June agreement with ActionAid plans a digital training centre for 150 people with disabilities. It also covers an Orange Village at Felei Tech City."
+  },
   "2026-12-30-som-nca-joint-government-industry-internet-plan": {
     "published": "2026-12-30",
     "written": "2026-12-30",
     "summary": "The head of Somalia's National Communications Authority has called for government and internet providers to plan the sector's development together. Mustafa Yasin Sheikh spoke at the 2026 Somalia Internet Governance Forum in Mogadishu."
+  },
+  "2026-12-30-ssd-finance-minister-cheques-ifmis-rtgs": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "South Sudan's caretaker finance minister said cheques had been issued without sufficient funds. He spoke on 29 December 2026. His ministry wants its financial management system linked to the central bank's settlement system. Funds would then be checked before issue."
   },
   "2026-12-30-starlink-nigeria-biggest-isp-ncc-data": {
     "published": "2026-12-30",
@@ -31579,15 +31814,40 @@
     "written": "2026-12-30",
     "summary": "Tunisia's land information system, built with Korean cooperation, still faces unresolved procedural difficulties. On 30 December 2026 the equipment minister asked for its legal and fiscal provisions to be completed."
   },
+  "2026-12-30-tun-retards-des-trains-une-application-tunisienne-pour-en-finir-avec-latte": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "La Presse profiled Trani Live in December 2026. The free, independent app is in testing for Tunis suburban rail lines A, D and E. Passengers report delays and cancellations, and it recalculates arrival times."
+  },
   "2026-12-30-tun-tunisie-telecom-2026-awards-dividend-contribution": {
     "published": "2026-12-30",
     "written": "2027-01-01",
     "summary": "Tunisie Telecom paid the largest state enterprise dividend to Tunisia's budget for 2025. A report annexed to the 2027 finance bill puts it at TND 49.7 million, 46.1% of the recorded total."
   },
+  "2026-12-30-tza-ai-yahesabu-miti-bilioni-tano-tanzania": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "Researchers used machine learning on satellite images to count about 5.25 billion trees in Tanzania and Rwanda, Nipashe reported in December 2026. The study, published in October, found that over 51% stand outside recognised forests."
+  },
+  "2026-12-30-tza-govt-reviews-digital-system-tracking-violence-against-children": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "Tanzania is reviewing how it collects and manages data on violence against women and children. A meeting in Dodoma in December 2026 looked at improving the Jamii Jumuishi platform to track the second national action plan."
+  },
   "2026-12-30-tza-tanzanias-2026-tech-breakthroughs-90-million-startup-funding-firs": {
     "published": "2026-12-30",
     "written": "2026-12-30",
     "summary": "A year-end review lists Tanzania's 2026 technology developments, including $90 million in startup funding and work on a first satellite, TanSat-1. In October 2026 the government also signed a space cooperation agreement with Russia. Affordability, device access and local expertise remain challenges."
+  },
+  "2026-12-30-uga-giz-national-minerals-database-contract-award": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "Germany's GIZ awarded a EUR 1,061,716 contract to Speedy-Consulting & Vioxon to develop Uganda's National Minerals Database. The contract was concluded on 18 December 2026, and the project is co-financed by the EU and Germany's development ministry."
+  },
+  "2026-12-30-uga-over-2-million-taxpayers-transition-from-tin-to-nin": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "The Uganda Revenue Authority said in December 2026 that more than two million taxpayers had moved from a tax number to their National Identification Number. The deadline was 31 December 2026, with new login requirements from 1 January 2027."
   },
   "2026-12-30-uga-ucc-suspends-airtel-uganda-sim-card-registration-services": {
     "published": "2026-12-30",
@@ -31624,10 +31884,25 @@
     "written": "2027-01-01",
     "summary": "GIMAC said a malicious cyber incident on its GIMACPAY mobile platform on 24 December 2026 diverted funds from several participating institutions. It said service would return progressively from 31 December."
   },
+  "2026-12-30-zaf-absas-online-stockbroking-platform-dead-for-days": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "Absa's online share trading platform had been offline since 23 December 2026, Moneyweb reported on 30 December. The bank had not explained the outage."
+  },
+  "2026-12-30-zaf-cell-c-has-zero-radio-antennas-but-has-the-widest-5g-coverage-in-south": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "South Africa's Cell C offers 5G without running its own radio network, MyBroadband reported on 30 December 2026. It uses more than 7,500 MTN and Vodacom sites. It plans more affordable devices and data offers in 2027."
+  },
   "2026-12-30-zaf-citadel-client-portal-data-breach": {
     "published": "2026-12-30",
     "written": "2027-01-01",
     "summary": "South African wealth manager Citadel told clients that a breach of its portal may have exposed names, contact details and identity numbers. It said it would report the breach to the Information Regulator."
+  },
+  "2026-12-30-zaf-competition-tribunal-merger-alert-capitec-walletdoc": {
+    "published": "2026-12-30",
+    "written": "2027-01-01",
+    "summary": "South Africa's Competition Tribunal said on 30 December 2026 that it had conditionally approved Capitec's acquisition of the payment services provider Walletdoc. Its alert does not state the conditions."
   },
   "2026-12-30-zaf-microsoft-gauteng-road-safety-drive": {
     "published": "2026-12-30",
@@ -31664,15 +31939,50 @@
     "written": "2027-01-01",
     "summary": "An outlook on African tech investment reports that startups raised $3.28 billion in the first 11 months of 2026. Capital concentrated in large deals while fewer young companies received early funding."
   },
+  "2026-12-31-ago-antt-indicadores-digitalizacao-transportes": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Angola's land transport agency ANTT reported 156,535 services handled and 127,433 documents issued on its portal as updated on 31 December 2026. Its chairman said in December that digital services had risen from 20 to 44."
+  },
+  "2026-12-31-ago-factura-electronica-obrigatoria-1-janeiro": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Electronic invoicing becomes compulsory in Angola on 1 January 2027 for taxpayers in the general and simplified VAT regimes, national radio reported. A tax official favoured voluntary uptake and warned that breaches could bring heavy fines."
+  },
   "2026-12-31-angel-investors-africa-startup-funding": {
     "published": "2026-12-31",
     "written": "2027-01-01",
     "summary": "A TechCabal analysis finds that angel investors often provide African startups' first funding round but rarely enough to carry them to institutional finance. It suggests pooled syndicates and co-investment with funds and accelerators."
   },
+  "2026-12-31-ben-etudiants-bj-allocations-universitaires": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Benin's etudiants.bj platform is to handle university allowance applications alongside enrolment from the 2026-2027 academic year, Bénin Web TV reported on 31 December 2026. The procedure and timetable had not been published."
+  },
   "2026-12-31-ben-numerique-en-2026-bilan": {
     "published": "2026-12-31",
     "written": "2027-01-01",
     "summary": "La Nation reviews Benin's digital year in 2026. It covers work on a digital strategy to 2031, artificial intelligence, cybersecurity and the move of public services online."
+  },
+  "2026-12-31-bfa-arcep-observatoire-fixe-t3-2026": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Burkina Faso's regulator ARCEP reported 86,306 fixed telephone lines for the third quarter of 2026, up 15.75%. The release, dated 31 December, puts revenue at FCFA 15.5 billion."
+  },
+  "2026-12-31-bfa-arcep-observatoire-internet-t3-2026": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Burkina Faso had 366,387 fixed and 20.50 million mobile internet subscriptions in the third quarter of 2026, ARCEP reported in December. Fibre-to-the-home subscriptions rose 58.45% year on year. Available international bandwidth rose 84.89% to 2,215.04 Gbit/s."
+  },
+  "2026-12-31-bfa-arcep-observatoire-investissements-s1-2026": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Burkina Faso's nine licensed operators invested FCFA 50.983 billion in the first half of 2026, ARCEP reports. That is 15.28% of revenue. Operators owned 4,764 radio sites, 316 more than at the end of 2025."
+  },
+  "2026-12-31-bfa-arcep-observatoire-mobile-t3-2026": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Burkina Faso had 30.49 million active mobile SIM cards in the third quarter of 2026, a teledensity of 123.24%. ARCEP's December report gives Orange a 50.28% share."
   },
   "2026-12-31-bfa-conseil-ministres-reseaux-sociaux-rpcv-ddp": {
     "published": "2026-12-31",
@@ -31694,15 +32004,35 @@
     "written": "2027-01-01",
     "summary": "Burkina Faso's Council of Ministers has adopted a bill to regulate social networks and digital platforms. It sets duties for platforms and users, covers content reporting and child protection, and provides for sanctions."
   },
+  "2026-12-31-cbn-data-localisation-deadline-extended-september-2027": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "The Central Bank of Nigeria moved the deadline for storing payment transaction data in Nigeria from 1 January to 30 September 2027, by a circular of 31 December 2026. It will check compliance and apply sanctions from 1 October 2027. Officials had toured domestic data centres on 22 December."
+  },
   "2026-12-31-cbn-fintechs-gsi-loan-recovery": {
     "published": "2026-12-31",
     "written": "2027-01-01",
     "summary": "The Central Bank of Nigeria's 2027 outlook proposes bringing payment service providers and neobanks into its Global Standing Instruction loan-recovery framework. The proposal is not yet in force."
   },
+  "2026-12-31-cipesa-continental-ai-strategy-national-safeguards": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "CIPESA trained 28 policymakers and regulators from nine African countries in Addis Ababa on 26 and 27 November 2026. The sessions dealt with turning the African Union's Continental AI Strategy into national safeguards, including human rights impact assessment."
+  },
+  "2026-12-31-civ-anssi-alerte-fraudes-financieres-mobile": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Côte d'Ivoire's national computer emergency team warned on 31 December 2026 of fraud against mobile payment users. The methods include fake calls, fraudulent messages and malicious Android apps that can take remote control of phones."
+  },
   "2026-12-31-civ-assemblee-nationale-achi-bilan-42-textes-transformation-numerique": {
     "published": "2026-12-31",
     "written": "2027-01-01",
     "summary": "At the close of the session, the president of Côte d'Ivoire's National Assembly named digital transformation among its priorities. He cited the use of artificial intelligence and the prospect of electronic voting."
+  },
+  "2026-12-31-cod-enabel-it-equipment-tender-kinshasa": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Enabel, the Belgian development agency, opened a tender for IT and audiovisual equipment for a public institution in Kinshasa. The equipment supports a planned digital campus. Bids close on 11 February 2027."
   },
   "2026-12-31-cod-rsf-durcissement-restrictions-csac-couverture-guerre": {
     "published": "2026-12-31",
@@ -31718,6 +32048,16 @@
     "published": "2026-12-31",
     "written": "2027-01-01",
     "summary": "Nigeria's FCT High Court ruled that UBA may not require blind customers to sign an indemnity before receiving ATM cards. It awarded ₦5 million in damages under disability discrimination law."
+  },
+  "2026-12-31-cpv-lei-3-xi-2026-orcamento-2027-disposicoes-digitais": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Cabo Verde's 2027 State Budget law, published on 31 December 2026, reserves at least 25% of public buyers' digital services spending for local technology start-ups. It also provides tax relief linked to electronic invoicing."
+  },
+  "2026-12-31-dji-loi-de-finances-2027-n267": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Djibouti's 2027 Finance Law, published on 31 December 2026, creates an E-Notaire platform that becomes mandatory from 1 April 2027. It also brings activity carried out online under the patente business tax."
   },
   "2026-12-31-dji-retrospective-2026-digital": {
     "published": "2026-12-31",
@@ -31748,6 +32088,16 @@
     "published": "2026-12-31",
     "written": "2027-01-01",
     "summary": "A GeoCables monitor showed Algeria's internet operating normally when checked. It recorded no case since 19 November 2026 of a single network ceasing to answer."
+  },
+  "2026-12-31-dza-numerisation-paysage-bancaire-paiements": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "La Voie d'Algérie reported on 31 December 2026 that online payments reached DZD 419 billion in the first ten months of the year. Transfers and QR payments through DZ Mob Pay came to nearly DZD 430 billion. Payment terminals numbered 135,932, against 78,774 at the end of 2025."
+  },
+  "2026-12-31-dza-operators-5g-fibre-progress": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "DZ Watch reported on 31 December 2026 that Mobilis's 5G reaches an estimated 40% or more of Algeria's population, across 69 wilayas. Algérie Télécom put fibre-to-the-home connections at 4.4 million homes by the end of December 2026."
   },
   "2026-12-31-eg-commercial-registry-individuals-digital-egypt-biometric": {
     "published": "2026-12-31",
@@ -31824,6 +32174,11 @@
     "written": "2027-01-01",
     "summary": "The Egyptian Senate's economic committee listed a member's proposal to widen credit scoring using e-invoices, sales and digital transaction data. It builds on Central Bank of Egypt rules from 2021."
   },
+  "2026-12-31-eth-addis-digital-drivers-licences": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Addis Ababa's licensing authority has begun issuing digital driving licences, Ethio Negari reported on 31 December 2026. Police can scan a QR code to check the holder against the authority's database. The authority has received 20,000 cards and issues them as old licences come up for renewal."
+  },
   "2026-12-31-ethiopia-ai-exhibition-abrehot-library": {
     "published": "2026-12-31",
     "written": "2027-01-01",
@@ -31859,6 +32214,41 @@
     "written": "2027-01-01",
     "summary": "An essay argues that geoeconomic competition is reshaping the global trading order. It discusses how AI and energy affect the position of Asian and African economies."
   },
+  "2026-12-31-gha-bog-sec-vasp-licensing-guideline": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Ghana's central bank and securities regulator published a licensing guideline for virtual asset service providers on 31 December 2026. It divides licence categories between them. They have 90 days to decide a complete application."
+  },
+  "2026-12-31-gha-bog-sec-vasp-market-conduct-guideline": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Ghana's central bank and securities regulator issued market conduct rules for virtual asset service providers, dated December 2026. Firms must insure against cyber loss, sign agreements with clients and keep client data separate."
+  },
+  "2026-12-31-gha-bog-sec-vasp-prudential-guideline": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "A companion guideline of December 2026 sets capital, liquidity, custody and cyber requirements for virtual asset service providers in Ghana. Firms must hold 70% of clients' crypto assets in cold storage. The rules take effect on issue."
+  },
+  "2026-12-31-gha-urban-rural-daily-internet-use-gap-paper": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "A paper published on 31 December 2026 finds that 26.82% of rural Ghanaian adults used the internet daily in 2024, against 46.38% of urban adults. The gap was smaller than in 2022, but the study could not establish that the change was statistically real. It draws on Afrobarometer surveys."
+  },
+  "2026-12-31-gin-bad-accords-42-millions-telemo-agrinema": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Guinea and the African Development Bank signed two agreements worth about USD 42.5 million in Conakry on 29 December 2026. The budget support backs TELEMO, the electronic public procurement platform. The finance minister also presented Agrinema, which manages and tracks farm inputs."
+  },
+  "2026-12-31-gin-bad-wali-kira-financement-entrepreneurs-agrinema": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Of the USD 42.5 million Guinea signed with the African Development Bank on 29 December 2026, USD 40 million is budget support. The other USD 2.5 million prepares Wali Kira, a support and finance scheme for young and women entrepreneurs. The finance minister also presented Agrinema, the national farm input platform."
+  },
+  "2026-12-31-gin-penurie-papier-securise-extraits-naissance-biometriques": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Several Conakry communes could not issue biometric birth extracts on 30 December 2026 for lack of secure paper. Registry officers in Lambanyi and Sonfonia reported stoppages of four to six months. A resident said GNF 150,000 to 200,000 was being demanded for the document, which should be free."
+  },
   "2026-12-31-gpu-calls-for-protection-of-journalists-govt-accountability-access-to-infor": {
     "published": "2026-12-31",
     "written": "2027-01-01",
@@ -31889,10 +32279,20 @@
     "written": "2027-01-01",
     "summary": "A HapaKenya article questions an Interior Ministry plan. The plan would match street camera footage to national ID photographs by facial recognition. Rights groups fear it would formalise covert surveillance. The article notes earlier court limits on biometric schemes."
   },
+  "2026-12-31-ken-child-online-safety-social-media-rules": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "TechTrendsKE examined Kenya's Online Safety Bill on 31 December 2026, with a proposed change to communications law. A UNICEF study of September 2026 concerned children aged 12 to 17. It estimated 1.29 million had faced technology-facilitated sexual exploitation or abuse."
+  },
   "2026-12-31-ken-ghost-schools-learners-scandal-senior-education-officials-face-arrests": {
     "published": "2026-12-31",
     "written": "2027-01-01",
     "summary": "Kenya's Education Cabinet Secretary said findings on inflated school enrolment have gone to criminal investigators, and some principals and officials are suspended. An audit found more than 800,000 non-existent learners on government records."
+  },
+  "2026-12-31-ken-msme-financing-digital-credit-records-ifc-cellulant": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Kenya aims to launch a national credit score based on Hustler Fund borrower data in 2027, TechTrendsKE reported on 31 December 2026. The fund has lent close to KSh96 billion to about 29 million people. IFC and Cellulant are studying whether transaction records can widen access to working capital."
   },
   "2026-12-31-ken-pesalink-our-partners": {
     "published": "2026-12-31",
@@ -31924,6 +32324,16 @@
     "written": "2027-01-01",
     "summary": "An opinion writer argues that information should be treated as critical infrastructure. The piece draws on an Internet Governance Forum discussion in Nairobi and calls for investment in African knowledge production."
   },
+  "2026-12-31-lbr-national-archives-cndra-digitisation-2026": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Liberia's National Archives digitised more than 4,096 documents in 2026, its head said on 30 December. The agency also registered 1,164 legal instruments. It has a partnership to digitise presidential records with the Ellen Johnson Sirleaf Foundation."
+  },
+  "2026-12-31-lby-gia-national-information-system-indicator-directories": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "The technical committee of Libya's National Information System met for the tenth time on 30 December 2026. It reviewed a draft Interior Ministry directory of more than 300 indicators and a draft from the Prime Minister's Office. Neither has been approved yet, and the telecommunications sector is among those due next."
+  },
   "2026-12-31-libya-cbl-household-fx-allocation-system-2027": {
     "published": "2026-12-31",
     "written": "2027-01-01",
@@ -31943,6 +32353,16 @@
     "published": "2026-12-31",
     "written": "2027-01-01",
     "summary": "Academics and experts from Tunisia, Libya and Algeria recommended a Maghreb early-warning observatory for cyber threats. The proposal came from a meeting in Hammamet, not from governments."
+  },
+  "2026-12-31-malis-smtd-sa-achieves-102-of-2026-commercial-targets": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Mali's state transmission and broadcasting company, SMTD-SA, reported that it had reached 102% of its 2026 commercial objectives by 30 December. The figure was presented to its board on 31 December 2026."
+  },
+  "2026-12-31-mar-agence-industrie-defense-loi-ia-cyber": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Morocco's Chamber of Councillors unanimously approved two defence industry bills on 29 December 2026, after the lower house passed them on 23 December. One creates a defence and security industry agency. The other extends licensing to artificial intelligence, cybersecurity and cyberdefence solutions, including their research and development."
   },
   "2026-12-31-mar-casablanca-court-ride-app-driver-assault-ruling": {
     "published": "2026-12-31",
@@ -31979,10 +32399,20 @@
     "written": "2027-01-01",
     "summary": "The Moroccan Observatory for Consumer Protection says online-shopping fraud is rising. It wants shipping and payment data retained for police and court inquiries. In its view, data protection should not block those inquiries."
   },
+  "2026-12-31-mar-tanger-nouvel-an-cameras-ia": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Tangier planned to use cameras with facial recognition and automatic number plate reading on New Year's Eve 2026, H24info reported on 31 December. About 2,500 agents were to be deployed."
+  },
   "2026-12-31-mar-technopark-network-sites": {
     "published": "2026-12-31",
     "written": "2027-01-01",
     "summary": "Morocco's Technopark lists its sites, including Casablanca, Rabat, Tanger, Souss-Massa and Essaouira. It describes the support and workspace offered to start-ups."
+  },
+  "2026-12-31-mar-um4-0-manuel-procedures-bad": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Morocco's higher education ministry has begun drafting an operations manual for the UM4.0 university programme, reported on 31 December 2026. The African Development Bank approved EUR 120 million for the programme in May 2024. Its digital work includes national platforms and data centres."
   },
   "2026-12-31-mdg-concertation-nationale-tablettes-fokontany": {
     "published": "2026-12-31",
@@ -32004,10 +32434,20 @@
     "written": "2027-01-01",
     "summary": "Mali's transition president gave his New Year address. Works planned for 2027 include a digital hub and six vocational training institutes."
   },
+  "2026-12-31-mli-conseil-des-ministres-31-decembre": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Mali's Council of Ministers heard on 31 December 2026 that Mali had proposed a standing framework with Guinea for consultation on migration data. The proposal was made at a diaspora forum in Conakry from 16 to 18 December. The Council also adopted a staffing plan for the National Population Directorate."
+  },
   "2026-12-31-mozambique-intic-new-appointments": {
     "published": "2026-12-31",
     "written": "2027-01-01",
     "summary": "Mozambique's ICT institute, INTIC, installed five new managers on 28 December 2026. Among them is Onélio Zavala, who becomes director of its Digital Governance Division."
+  },
+  "2026-12-31-mrt-assurance-vehicules-khidmaty": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Mauritania added a motor insurance check to its Khidmaty public services portal, reported on 31 December 2026. Owners can see the insurer, policy number and expiry date, and show proof of cover on a phone. The data come from a national platform built by the digital ministry and the central bank."
   },
   "2026-12-31-mrt-radio-mauritania-zouerate-digital-transformation": {
     "published": "2026-12-31",
@@ -32029,6 +32469,11 @@
     "written": "2027-01-01",
     "summary": "Mauritius's Citizen Support Unit plans to add AI, data analytics and geolocation to its complaints portal in 2027. It also plans monthly reviews of how public bodies handle grievances."
   },
+  "2026-12-31-mus-dpo-communique-certification-revised-fees": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Mauritius's Data Protection Office announced a certification programme for data protection officers on 31 December 2026. It also set out revised fees, with registration at Rs 1,400 to Rs 3,500 from 1 January 2027."
+  },
   "2026-12-31-mus-mra-at-a-glance": {
     "published": "2026-12-31",
     "written": "2027-01-01",
@@ -32038,6 +32483,11 @@
     "published": "2026-12-31",
     "written": "2027-01-01",
     "summary": "Nigeria's communications regulator logged a major Airtel outage in five Imo State local government areas on 31 December 2026. A power failure attributed to ATC cut voice and data services. The incident is marked resolved."
+  },
+  "2026-12-31-ner-envoyer-argent-frais-taux-2026": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "A Les Afriques guide of 31 December 2026 found only one documented low-cost transfer service from France to Niger, Paysend. It cites BCEAO data showing that 4.53% of Niger's mobile money accounts were active in 2024."
   },
   "2026-12-31-ner-media-lonimed-salue-les-decisions-prises-par-lonc-pour-renforcer-la-re": {
     "published": "2026-12-31",
@@ -32049,10 +32499,20 @@
     "written": "2027-01-01",
     "summary": "Niger's communication ministry set out five digital priorities. They include a secure government intranet, rural coverage and support for start-ups. Cybersecurity with postal revival and development communication complete the list."
   },
+  "2026-12-31-nga-329-fg-websites-digital-performance": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "An assessment of 329 Nigerian federal government websites found an average performance score of 43.8%, reported on 31 December 2026. Usability, accessibility and visible data protection safeguards each averaged 0.7 on a scale of 0 to 4. The Bureau of Public Service Reforms concluded the assessment in November."
+  },
   "2026-12-31-nga-atcon-data-localisation-2026-assessment": {
     "published": "2026-12-31",
     "written": "2027-01-01",
     "summary": "Nigerian telecom operators counted 44,678 fibre cuts in the first nine months of 2026, according to ATCON, citing regulator data. The assessment also reports more than 5,000 new network sites during the year."
+  },
+  "2026-12-31-nga-cbn-circular-pss-001-005-data-localisation-extension": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "A Central Bank of Nigeria circular of 31 December 2026 extends the deadline for localising payment transaction data to 30 September 2027. The extension carries eight conditions, including no new offshore hosting."
   },
   "2026-12-31-nga-cbn-keeps-local-data-deadline-readiness": {
     "published": "2026-12-31",
@@ -32064,10 +32524,20 @@
     "written": "2027-01-01",
     "summary": "Nigeria's central bank moved its deadline for storing payment transaction data in the country from 1 January to 30 September 2027. The localisation requirement itself is unchanged."
   },
+  "2026-12-31-nga-cbn-press-statement-data-localisation-extension": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "The Central Bank of Nigeria announced on 31 December 2026 that the payment data localisation deadline moves from 1 January to 30 September 2027. The extension is conditional, and checks and sanctions start from 1 October."
+  },
   "2026-12-31-nga-expert-digital-literacy-key-to-protecting-children-online": {
     "published": "2026-12-31",
     "written": "2027-01-01",
     "summary": "A digital parenting specialist urged families to adopt structured digital well-being plans for children. She was speaking at an MTN Nigeria webinar on online safety."
+  },
+  "2026-12-31-nga-galaxy-backbone-apolitical-ai-readiness": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Galaxy Backbone and Apolitical have closed a pilot that met its target of training 2,500 Nigerian public officials in AI readiness, reported on 31 December 2026. The two are exploring an expansion in 2027."
   },
   "2026-12-31-nga-how-fibre-cuts-policy-implementation-shaped-telecoms-sector-in-2026": {
     "published": "2026-12-31",
@@ -32093,6 +32563,11 @@
     "published": "2026-12-31",
     "written": "2027-01-01",
     "summary": "Nigeria's communications regulator says the federal government has approved a standard procedure on fibre cuts. Road contractors that damage fibre during construction would face penalties. A separate draft framework from the regulator is open for comment."
+  },
+  "2026-12-31-nigeria-edtech-strategy-completion-note": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "A World Bank completion note dated 31 December 2026 reviews support for Nigeria's first National EdTech Strategy, launched on 17 November. It recommends that the two lead ministries name an interim coordinator and cost and fund a first workplan. The Strategy's indicative priority investment envelope is US$225 million."
   },
   "2026-12-31-nigeria-government-websites-design-system": {
     "published": "2026-12-31",
@@ -32134,6 +32609,21 @@
     "written": "2027-01-01",
     "summary": "Payments firm Rafiki reported a full outage of disbursements through MTN in Uganda on 31 December, attributed to a partner. The service was later restored."
   },
+  "2026-12-31-rwa-igihe-2026-technology-year-review": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "IGIHE's review of 2026 recalls Rwanda's new AI agency and virtual asset law. It also covers an end date for 3G and photographing for digital ID. The Mbaza platform had 1,953,261 citizen complaints by late December. It had resolved or decided 1,950,145."
+  },
+  "2026-12-31-rwa-mobile-number-portability-27-january": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Rwanda's regulator RURA has set 27 January 2027 for the launch of mobile number portability, KOACI reported on 31 December 2026. Porting is free, although customers may pay for a new SIM card. Requests must be made in person with identification."
+  },
+  "2026-12-31-rwa-rura-ict-sector-statistics-q3-2026": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Rwanda had 15.1 million mobile subscriptions and 11.6 million internet subscriptions at 30 September 2026, according to RURA's quarterly report. Mobile internet subscriptions on 5G numbered 149,586."
+  },
   "2026-12-31-sdn-cinq-priorites-2027-registre-social-bayan": {
     "published": "2026-12-31",
     "written": "2027-01-01",
@@ -32144,10 +32634,20 @@
     "written": "2027-01-01",
     "summary": "Sudan's human resources and social welfare minister reported cash support to 332,906 households in 2026 through banking and electronic channels. His 2027 priorities include launching a unified social registry."
   },
+  "2026-12-31-sen-aps-2026-technology-retrospective": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "The Senegalese Press Agency's review of 2026 covers artificial intelligence, local equipment manufacturing and cybersecurity. It notes recognition for the DandéPlay AI project in June. Fifteen voice technology teams were selected in October."
+  },
   "2026-12-31-sen-compte-whatsapp-pirate-tribunal": {
     "published": "2026-12-31",
     "written": "2027-01-01",
     "summary": "A Senegalese SIM card vendor appeared in court over a hijacked WhatsApp account used to request Wave transfers. The account belonged to his neighbour. He had denied the acts, then agreed to pay her CFA 110,000."
+  },
+  "2026-12-31-sen-digital-ministry-2026-review-esenegal": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Senegal's e-Sénégal portal had processed 46,755 of 58,205 requests by 11 December 2026, according to telecommunications ministry figures reported by SocialNetLink. The ministry also reports CFA 15.87 billion committed to bring 4G to 280 localities. No service date has been given."
   },
   "2026-12-31-sen-donnees-sanitaires-retention-dialogue-kaly": {
     "published": "2026-12-31",
@@ -32164,10 +32664,20 @@
     "written": "2027-01-01",
     "summary": "Senegal's SOS Parieurs association says the 20% withholding on gambling winnings pushes players to illegal offshore platforms. It backs article 232 of the draft new General Tax Code."
   },
+  "2026-12-31-sen-youth-plan-digital-force-n": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "FORCE-N, Senegal's main digital skills programme, reported in June 2026 that it had certified 102,814 young people against a target of 80,000. It counted 622 start-ups against 1,000 planned and ends in 2027. By 31 December, no digital budget had been published for the Youth Plan, which starts on 1 February 2027."
+  },
   "2026-12-31-senegal-500-certified-startups-2034": {
     "published": "2026-12-31",
     "written": "2027-01-01",
     "summary": "Senegal's digital minister met start-ups at the Dakar Fair. The government restated its target of more than 500 certified start-ups by 2034. It wants faster implementation of the Startup Act."
+  },
+  "2026-12-31-sle-dorothy-springer-disability-digital-skills": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Ten Sierra Leonean organisations have signed agreements with the Dorothy Springer Trust to expand digital and vocational training for young people with disabilities, reported on 31 December 2026. No funding, beneficiary total or employment target has been disclosed."
   },
   "2026-12-31-sle-ncra-ecowas-id-passport-free-travel": {
     "published": "2026-12-31",
@@ -32204,6 +32714,11 @@
     "written": "2027-01-01",
     "summary": "GeoCables measurements show the Eswatini Mobile network stopped answering for almost five hours on 30 December 2026. No cause is given."
   },
+  "2026-12-31-tanzania-funguo-eu-undp-five-years": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "UNDP reported on 31 December 2026 that the FUNGUO Innovation Programme has supported 107 Tanzanian enterprises since 2021. European Union grants of about TZS 7.9 billion (EUR 2.7 million) reached 88 of them."
+  },
   "2026-12-31-tcd-deby-year-end-address-2027-priorities-fibre": {
     "published": "2026-12-31",
     "written": "2027-01-01",
@@ -32219,6 +32734,11 @@
     "written": "2027-01-01",
     "summary": "Moov Africa Tchad launched an AI assistant that works without an internet connection. Users reach it by dialling *773# or by SMS, in French and Arabic, from 25 FCFA."
   },
+  "2026-12-31-tcd-tchad-l-adetic-deploie-un-pylone-strategique-pour-desenclaver-l-ennedi": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Chad opened a universal service telecommunications mast at Torbol, Ennedi-Ouest, on 29 December 2026, built by the ICT development agency ADETIC. The minister urged operators including Airtel to use it, and Safitel is to provide connectivity."
+  },
   "2026-12-31-techno-feudalism-new-imperial-order": {
     "published": "2026-12-31",
     "written": "2027-01-01",
@@ -32228,6 +32748,11 @@
     "published": "2026-12-31",
     "written": "2027-01-01",
     "summary": "Telecel Cash customers in Ghana can now buy event tickets from eGotickets inside the Telecel Play app."
+  },
+  "2026-12-31-tgo-protection-sociale-le-registre-social-des-personnes-et-des-menages-ent": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Togo began piloting its social registry of persons and households on 13 December 2026 in three prefectures of the Kara region. At least 1,000 households are to be enrolled over three months. Enrolment requires the unique identification number issued through e-ID."
   },
   "2026-12-31-transports-la-cnt-entre-en-activite-avec-223-vehicules": {
     "published": "2026-12-31",
@@ -32249,10 +32774,25 @@
     "written": "2027-01-01",
     "summary": "Assabah News lists texts Tunisia's parliament has still to decide in 2027. They include a proposed law on freelance work and electronic payment."
   },
+  "2026-12-31-tun-prime-ministers-office-ai-training-programs-launched": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Tunisia's civil service authority says AI training is being written into ministries' annual training plans, in a written answer published on 31 December 2026. The National School of Administration has developed distance learning units on AI and cybersecurity. Four AI sessions have been held for senior officials of the Prime Minister's Office."
+  },
   "2026-12-31-tza-fraudster-describes-mobile-money-bank-theft-network": {
     "published": "2026-12-31",
     "written": "2027-01-01",
     "summary": "A self-described phone fraudster told Mwananchi that his network uses lists of subscribers' numbers and mobile-money balances. His claims are unverified. TCRA and the police say they are educating the public and arresting suspects."
+  },
+  "2026-12-31-tza-malipo-ya-kidijitali-lazima-kuanzia-kesho": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Mandatory electronic payment for specified transactions in Tanzania applies from 1 January 2027, after a six-month transition, Nipashe reported on 31 December 2026. Corner shops, market traders, bodaboda riders and ordinary daladala services are not listed. Economists warned that fees and unreliable networks could weaken enforcement."
+  },
+  "2026-12-31-tza-tcra-tanzanians-make-more-calls-as-sms-use-declines": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Tanzania's internet data traffic rose 15.9% to 1,206 petabytes in the quarter to September 2026, according to the communications regulator, TCRA. Local voice traffic grew 8.42% to 52.93 billion minutes, while local SMS fell 5.71%."
   },
   "2026-12-31-uk-testing-ground-african-startups": {
     "published": "2026-12-31",
@@ -32314,6 +32854,11 @@
     "written": "2027-01-01",
     "summary": "An opinion column calls for an Arab diplomacy on artificial intelligence. It warns that relying on foreign models risks cultural dependence and weakens control over data."
   },
+  "2026-12-31-zaf-absa-says-stockbroking-outage-not-a-response-to-cyberattack": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Absa's online stockbroking platform was offline from 23 to 30 December 2026. The bank cited precautionary security measures, said no cyberattack prompted them and said no client data or holdings were accessed. It reported the downtime to authorities it did not name."
+  },
   "2026-12-31-zaf-ai-policy-failed-catch-up": {
     "published": "2026-12-31",
     "written": "2027-01-01",
@@ -32324,9 +32869,189 @@
     "written": "2027-01-01",
     "summary": "South Africa's finance minister told Parliament that the National Treasury does not generally set bank fees. He pointed to the COFI Bill as a means of strengthening conduct powers over pricing and disclosure."
   },
+  "2026-12-31-zaf-radar-mtns-3g-switch-off-target-is-today-can-your-phone-call-on-4g": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "MTN South Africa had set 31 December 2026 as its target for switching off 3G. SA Tech News found no confirmation that day that the last site was off air. The operator's guidance to customers also gives conflicting dates."
+  },
+  "2026-12-31-zaf-south-africas-fibre-networks-are-growing-up": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "MetroFibre, South Africa's fifth-largest fibre network operator, told MyBroadband on 31 December 2026 that the market is maturing. Reliability and value are gaining weight over coverage. The company reports about 515,000 homes passed and expects price rises in the first half of 2027."
+  },
+  "2026-12-31-zaf-tribunal-approves-capitec-s-walletdoc-acquisition-with-conditions": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "South Africa's Competition Tribunal has conditionally approved Capitec's purchase of payments firm Walletdoc, a deal worth up to R400 million. Its alert of 30 December 2026 did not state the conditions. In August, the Competition Commission had proposed open access to Capitec Pay and equal treatment of PayShap."
+  },
+  "2026-12-31-zwe-a-vpn-wont-hide-your-chatgpt-subscription-from-zimra": {
+    "published": "2026-12-31",
+    "written": "2027-01-01",
+    "summary": "Zimbabwe's rewritten digital services tax applies from 1 January 2027 at 15.5%, withheld by banks and other payment intermediaries. The Finance Act now names large language model services, cloud computing and satellite internet. Using a VPN does not avoid the tax for someone paying with a local card."
+  },
   "2026-12-31-zwe-diaspora-financial-system-digital-payments-opinion": {
     "published": "2026-12-31",
     "written": "2027-01-01",
     "summary": "In an opinion article, a finance lecturer argues that Zimbabwe's tax on electronic transfers and high bank charges discourage diaspora saving. He proposes a tax-exempt savings and investment account and gradual removal of the tax from ordinary payments."
+  },
+  "2027-01-01-caf-icasees-org-fait-peau-neuve": {
+    "published": "2027-01-01",
+    "written": "2027-01-01",
+    "summary": "The Central African Republic's statistics institute, ICASEES, launched a new home page in French and English on 1 January 2027. It shows 44 key indicators, each with its source, reference period and status."
+  },
+  "2027-01-01-cmr-biya-year-end-speech-digital-energy": {
+    "published": "2027-01-01",
+    "written": "2027-01-01",
+    "summary": "President Paul Biya's address of 31 December 2026 put digital development and power on Cameroon's 2027 agenda. Digital Business Africa reports more than 12,000 km of national fibre. It says 362 rural mobile broadband sites are due for connection in early 2027."
+  },
+  "2027-01-01-dji-voeux-ministre-helem-influence-numerique": {
+    "published": "2027-01-01",
+    "written": "2027-01-01",
+    "summary": "In New Year wishes reported on 1 January 2027, Djibouti's communications, posts and telecommunications minister, Helem, cast submarine cables and infrastructure as levers of digital sovereignty. He said the country must turn its geography into digital influence. He also urged discernment in taking up artificial intelligence, so that it stays at people's service."
+  },
+  "2027-01-01-dji-voeux-president-guelleh-numerique": {
+    "published": "2027-01-01",
+    "written": "2027-01-01",
+    "summary": "President Ismaïl Omar Guelleh's New Year 2027 message, reported on 1 January, set diversification as a route to national self-sufficiency. He named digital technology, tourism, energy and natural resources as sectors meant to become lasting sources of revenue."
+  },
+  "2027-01-01-dza-apostille-generalisee-plateforme-numerique": {
+    "published": "2027-01-01",
+    "written": "2027-01-01",
+    "summary": "From 1 January 2027, Algeria extends the apostille to public documents issued by every ministry. People can apply through a national digital platform or to the authority that issued the document."
+  },
+  "2027-01-01-eng-kezias-kazuba-mwale-assumes-office-as-african-telecommunications-union-secre": {
+    "published": "2027-01-01",
+    "written": "2027-01-01",
+    "summary": "Kezias Kazuba Mwale has taken office as Secretary General of the African Telecommunications Union for a four-year term, reported on 1 January 2027. He succeeds John Omo, whose second term ended on 31 December 2026."
+  },
+  "2027-01-01-eth-authentication": {
+    "published": "2027-01-01",
+    "written": "2027-01-01",
+    "summary": "Ethiopia's National ID developer page, read on 1 January 2027, offers electronic identity checks by one-time password, face or fingerprint. It also describes offline checks by QR code and sign-in through Fayda eSignet using OpenID Connect. A digital credential wallet, FaydaPass, is still being developed."
+  },
+  "2027-01-01-eth-cybersecurity-data-sovereignty-digital-ethiopia-expert": {
+    "published": "2027-01-01",
+    "written": "2027-01-01",
+    "summary": "Faris Mubarek, a cyber security adviser, says Digital Ethiopia 2030 cannot succeed without cyber security. He told Sputnik Africa that Fayda identities, cloud infrastructure and national information assets need protection."
+  },
+  "2027-01-01-gin-csig-ordinateurs-centres-de-recherche": {
+    "published": "2027-01-01",
+    "written": "2027-01-01",
+    "summary": "Guinea's Cité des Sciences et de l'Innovation reported on 1 January 2027 that it had handed computers to three research and higher education centres. The higher education and research ministry supplied the machines. The Cité installed licensed software, set up access to scientific databases and secured the workstations."
+  },
+  "2027-01-01-ken-sha-warning-new-hospital-contracts": {
+    "published": "2027-01-01",
+    "written": "2027-01-01",
+    "summary": "New Social Health Authority contracts took effect in Kenya on 1 January 2027, with 1,059 facilities signed and 762 still to return theirs. Facilities without a contract cannot admit new patients funded by the authority, although emergency treatment continues."
+  },
+  "2027-01-01-lby-tripoli-security-directorate-2027-digital-priorities": {
+    "published": "2027-01-01",
+    "written": "2027-01-01",
+    "summary": "Tripoli's Security Directorate has reviewed plans to link police stations to the Attorney-General's electronic case report system, reported on 1 January 2027. It is also preparing an app for sending reports and distress calls. No completion date was given."
+  },
+  "2027-01-01-lonestar-cell-mtn-appoints-didier-sala-diakanda-nzuz-as-new-chief-executive-offi": {
+    "published": "2027-01-01",
+    "written": "2027-01-01",
+    "summary": "Lonestar Cell MTN in Liberia has appointed Didier Sala Diakanda Nzuz as chief executive from 1 January 2027. He previously headed MTN Guinea and has sat on the Liberian company's board."
+  },
+  "2027-01-01-mdg-mps-registre-social-unique-situation": {
+    "published": "2027-01-01",
+    "written": "2027-01-01",
+    "summary": "Madagascar's Ministry of Population and Solidarity reports 5,000,532 households and 21,002,234 people in its Single Social Registry. The web page, read on 1 January 2027, gives no date for the figures."
+  },
+  "2027-01-01-mus-certification-dpo-hausse-frais-1er-janvier": {
+    "published": "2027-01-01",
+    "written": "2027-01-01",
+    "summary": "Two data protection regulations took effect in Mauritius on 1 January 2027. Controllers must appoint data protection officers certified by the Data Protection Office. Registration fees for controllers and processors are now Rs 1,400 to Rs 3,500, according to staff numbers."
+  },
+  "2027-01-01-nga-amac-revenue-automation-2027": {
+    "published": "2027-01-01",
+    "written": "2027-01-01",
+    "summary": "The chairman of Abuja Municipal Area Council announced that its revenue automation system takes full effect in 2027, reported on 1 January. Taxes, levies, rates and permits are to be paid only through approved electronic platforms."
+  },
+  "2027-01-01-nga-buk-google-org-cultureseeds": {
+    "published": "2027-01-01",
+    "written": "2027-01-01",
+    "summary": "Bayero University Kano is one of 10 research institutions in CultureSEEDS, a $1 million programme funded by Google.org, Leadership reported on 1 January 2027. With Imperial College London, it will work on AI safety and evaluation for African languages, particularly Hausa. The project is due to run until mid-2027."
+  },
+  "2027-01-01-rwa-cooperative-register-inactive-entries": {
+    "published": "2027-01-01",
+    "written": "2027-01-01",
+    "summary": "Only about 3,215 of Rwanda's 7,115 registered cooperatives are operating, a parliamentary committee found, as reported in December 2026. The committee called for a unified database and formal dissolution of inactive cooperatives."
+  },
+  "2027-01-01-sdn-bank-data-update-deadline-31-january": {
+    "published": "2027-01-01",
+    "written": "2027-01-01",
+    "summary": "The Central Bank of Sudan has moved the deadline for customers to update bank account data from 31 December 2026 to 31 January 2027. Its circular of 24 December 2026 keeps the penalty set in July 2026: accounts not updated are suspended and frozen. Sudan Express reports that registering for the SudaPass digital identity does not replace the update."
+  },
+  "2027-01-01-sdn-cbos-governor-priorities-digital-transformation": {
+    "published": "2027-01-01",
+    "written": "2027-01-01",
+    "summary": "Central Bank of Sudan governor Amna Mirghani named faster digital transformation and financial inclusion among the bank's recovery priorities, reported on 1 January 2027. She said the financing policy would be issued within two days."
+  },
+  "2027-01-01-sdn-field-identity-verification-project-khartoum": {
+    "published": "2027-01-01",
+    "written": "2027-01-01",
+    "summary": "Sudan's Civil Registry is preparing a field identity verification project for Khartoum State's crossings, patrols and police stations. The launch is planned for early 2027, according to a report of 1 January 2027."
+  },
+  "2027-01-01-sle-bio-new-year-address-cybercrime-fraud": {
+    "published": "2027-01-01",
+    "written": "2027-01-01",
+    "summary": "President Julius Maada Bio's address of 1 January 2027 pledged closer work by security agencies, financial institutions and communication regulators against cybercrime and digital financial fraud. He also announced a first quarterly government delivery scorecard for April 2027."
+  },
+  "2027-01-01-sle-rcbank-new-year-priorities-papss": {
+    "published": "2027-01-01",
+    "written": "2027-01-01",
+    "summary": "Rokel Commercial Bank's chief executive put technology, cybersecurity and resilience among its 2027 priorities. His New Year message cited the June takeover of Union Trust Bank. It also noted wider point-of-sale interoperability and cross-border payments through PAPSS."
+  },
+  "2027-01-01-som-deputy-information-minister-online-content": {
+    "published": "2027-01-01",
+    "written": "2027-01-01",
+    "summary": "Somalia's deputy information minister, Abdirahman Yusuf Omar Al-Adala, asked for wider debate on the benefits and harms of online content. He was speaking at the opening of the Somalia Internet Governance Forum on 29 December 2026. He announced no new regulation and no date for further discussions."
+  },
+  "2027-01-01-sustainable-tech-manufacturing-in-africa-cutting-the-footprint-before-the-phone-": {
+    "published": "2027-01-01",
+    "written": "2027-01-01",
+    "summary": "A TechTrends Africa analysis of 1 January 2027 argues that African device policy should cover emissions, repair and product life as well as assembly. It reports that Egypt expects to make 15 million phones in 2026, up from 10 million in 2025. Nigeria's communications regulator says its Device Checker had verified nearly 260 million devices by late November."
+  },
+  "2027-01-01-swz-smart-girls-lead-cybersecurity-scholarship": {
+    "published": "2027-01-01",
+    "written": "2027-01-01",
+    "summary": "Smart Africa and Norad are offering 25 funded cybersecurity certification scholarships to women aged 21 to 29 from member states, including Eswatini. Applications close on 15 January 2027."
+  },
+  "2027-01-01-tcd-chad-begins-taxing-foreign-digital-services-at-3": {
+    "published": "2027-01-01",
+    "written": "2027-01-01",
+    "summary": "From 1 January 2027, Chad taxes non-resident digital businesses at 3% of pre-tax revenue earned from users in the country. The levy comes under Article 44 of the 2027 finance law, promulgated on 7 December 2026. Companies must file electronic returns quarterly."
+  },
+  "2027-01-01-tgo-togo-le-paiement-mobile-et-les-virements-instantanes-gagnent-du-terrai": {
+    "published": "2027-01-01",
+    "written": "2027-01-01",
+    "summary": "Togo recorded 409.7 million electronic money operations worth CFA 4,435.3 billion in 2025, Le Nouveau Reporter reported on 1 January 2027. The BCEAO's instant payment platform, PI-SPI, had 3.9 million users in Togo by the end of October 2026."
+  },
+  "2027-01-01-the-ai-economy-7-opportunities-african-businesses-cannot-afford-to-ignore-in-202": {
+    "published": "2027-01-01",
+    "written": "2027-01-01",
+    "summary": "A TechTrends Africa column of 1 January 2027 sets out seven AI opportunities for African businesses. Tony Ajah runs from customer service to data centre support. He cites a survey of nearly 4,400 firms in French-speaking Africa. It found 32% using AI."
+  },
+  "2027-01-01-tun-enjeu-tunisien-ere-ia": {
+    "published": "2027-01-01",
+    "written": "2027-01-01",
+    "summary": "Writing in Anbaa Tounes on 1 January 2027, Abdelwahab Ben Moussa argues that AI training for Tunisian officials is necessary but not enough. He says procedures, data and decision chains must also change. Programmes should be judged by results such as faster case handling and better services, not by course numbers."
+  },
+  "2027-01-01-tun-int-2026-telecom-market-fibre-fwa": {
+    "published": "2027-01-01",
+    "written": "2027-01-01",
+    "summary": "La Presse reported on 1 January 2027 that Tunisia's fixed wireless access subscriptions rose 154.7% to 534,970 in 2026. Fibre-to-the-home subscriptions rose 80.1% to 344,302. The paper cites indicators of the national telecommunications authority, INT."
+  },
+  "2027-01-01-tun-nouvelles-maisons-de-services-numeriques": {
+    "published": "2027-01-01",
+    "written": "2027-01-01",
+    "summary": "Tunisia plans 12 new digital service houses a year from 2027, according to a written answer from the Prime Minister's Office. The list of host municipalities is to be worked out from the first quarter. Entry conditions are being revised after an evaluation of 34 existing houses."
+  },
+  "2027-01-01-uga-un-women-urges-girls-to-embrace-technology-careers": {
+    "published": "2027-01-01",
+    "written": "2027-01-01",
+    "summary": "UN Women has opened its fourth African Girls Can Code hub in Uganda, at Kyabenda Secondary School in Kamwenge District, reported on 1 January 2027. The hub has 36 desktop computers."
   }
 }

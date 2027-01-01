@@ -232,7 +232,7 @@ def checked(name):
         p = {k: str(p.get(k) or "").strip() for k in HEAD + ["quote"]}
         p["system_type"] = "|".join(x for x in p["system_type"].split("|") if x in types)
         for c in ("service_level", "update_frequency", "data_held", "record_level", "items_unit"):
-            if c not in values:
+            if c not in values or c not in p:
                 continue
             p[c] = "|".join(x for x in p[c].split("|") if x in values[c])
         p["reader"] = "haiku" if (hl.WORK / name / "batches.txt").exists() else "sonnet"
