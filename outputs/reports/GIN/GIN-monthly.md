@@ -3,9 +3,9 @@ title: Guinea — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: GIN
-ledger_rows: 50
+ledger_rows: 58
 not_held: 2
-record: 9bdba61694b1
+record: f337a47c6b4a
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -190,6 +190,20 @@ Benin and Guinea named civil registration and personal identification as priorit
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Mali-Guinea consultation framework on migration data</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Communiqué du conseil des ministres du jeudi 31 décembre 2026: CM N°2026-51/SGG](https://malijet.com/conseil_des_ministres_du_mali/313513-communique-du-conseil-des-ministres-du-jeudi-31-decembre-20.html)** — Malijet, 31 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MLI/MLI-monthly.html" title="MLI">Mali</a>
+
+Mali sought a standing Mali-Guinea framework on migration data; population directorate staffing plan adopted.
+
+</div>
+
+</div>
+
 ### Public debate and participation in policymaking
 
 <div class="monthly-story" markdown="1">
@@ -290,6 +304,8 @@ Guinea's media regulator banned live broadcasts of people under arrest or questi
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
 <a href="#domestic-budget-appropriations-and-expenditure">Domestic budget appropriations and expenditure</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#new-investments">New investments</a>
 </nav>
 
 ### Domestic budget appropriations and expenditure
@@ -324,10 +340,44 @@ Guinea's National Assembly adopted the revenue side of the 2027 finance law on 2
 
 </div>
 
+### New investments
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African Development Bank emergency budget support (PABUCEE)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinée : le Groupe de la Banque africaine de développement accorde de 40,23 millions de dollars pour soutenir l’énergie et l’agriculture face aux chocs externes](https://www.afdb.org/fr/news-and-events/guinee-groupe-banque-africaine-developpement-99594)** — African Development Bank Group, 22 December 2026
+
+The African Development Bank approved USD 40.23 million in emergency budget support for Guinea on 16 December. The support also backs the TELEMO electronic procurement platform. It covers digitised distribution of subsidised farm inputs too.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Financement Guinée BAD : 42,5 millions de dollars pour l’énergie, les engrais et l’entrepreneuriat](https://zawaya24.com/fr/guinee-bad-accords-financement-42-millions/)** — Zawaya24, 31 December 2026
+
+Names the signatories; budget support backs TELEMO e-procurement, minister pitches Agrinema input tracking.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Guinée : la BAD engage 2,5 millions $ pour préparer un mécanisme de financement des entrepreneurs](https://www.agenceecofin.com/actualites-finance/3112-144753-guinee-la-bad-engage-2-5-millions-pour-preparer-un-mecanisme-de-financement-des-entrepreneurs)** — Agence Ecofin, 31 December 2026
+
+USD 42.5m signed 29 December: USD 40m budget support and USD 2.5m Wali Kira preparation; Agrinema presented.
+
+</div>
+
+</div>
+
 ## ICT Infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
 <a href="#connectivity">Connectivity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#data-storage">Data Storage</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#cybersecurity">Cybersecurity</a>
 </nav>
@@ -420,6 +470,22 @@ Guinea's telecoms union FESATEL reported in December 2026 a signed protocol to r
 
 </div>
 
+### Data Storage
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Koloma national Tier III data centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Évaluation de la performance 2026 du MCENI](https://mceni.gov.gn/evaluation-de-la-performance-2026-du-mceni/)** — Ministère de la Communication, de l’Économie numérique et de l’Innovation, 30 December 2026
+
+Prime Minister's 2027 priorities: operate the data centre, revive Guinée Télécoms and Areeba, extend connectivity.
+
+</div>
+
+</div>
+
 ### Cybersecurity
 
 <div class="monthly-story" markdown="1">
@@ -469,6 +535,20 @@ Guinea's Security Ministry opened a three-day workshop on 17 December 2026 to va
 **[Guinée / Sécurité : cap sur la dématérialisation des passeports biométriques après trois jours de travaux à Maférinyah](https://www.guineequotidien.com/2026/12/20/guinee-securite-cap-sur-la-dematerialisation-des-passeports-biometriques-apres-trois-jours-de-travaux-a-maferinyah/)** — Guinée Quotidien, 20 December 2026
 
 Guinean officials closed a three-day workshop on 19 December 2026 to validate a platform for biometric passport applications. The private partner, Louba Services, is to finalise it using the recommendations.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Free issuance of biometric civil-registration documents</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Pénurie de papier sécurisé à Conakry : la délivrance des extraits de naissance biométriques à l’arrêt dans plusieurs communes](https://www.africaguinee.com/penurie-de-papier-securise-a-conakry-la-delivrance-des-extraits-de-naissance-biometriques-a-larret-dans-plusieurs-communes/)** — Africaguinee.com, 31 December 2026
+
+Lambanyi and Sonfonia report 4-6 months without secure paper; GNF 150,000-200,000 demanded for a free document.
 
 </div>
 
@@ -529,6 +609,14 @@ Summarised under [Domestic budget appropriations and expenditure](#domestic-budg
 **[Gbessia : la délivrance des extraits de naissance numériques suspendue depuis deux mois faute de papier sécurisé](https://agpguinee.com/gbessia-la-delivrance-des-extraits-de-naissance-numeriques-suspendue-depuis-deux-mois-faute-de-papier-securise/)** — Agence Guinéenne de Presse, 7 December 2026
 
 Conakry's Gbessia commune has not issued digital birth extracts since 6 October 2026 because secure paper has run out. Its civil registration officer said other communes were affected too, some for up to four months.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Pénurie de papier sécurisé à Conakry : la délivrance des extraits de naissance biométriques à l’arrêt dans plusieurs communes](https://www.africaguinee.com/penurie-de-papier-securise-a-conakry-la-delivrance-des-extraits-de-naissance-biometriques-a-larret-dans-plusieurs-communes/)** — Africaguinee.com, 31 December 2026
+
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 </div>
 
@@ -623,6 +711,56 @@ Summarised under [Domestic budget appropriations and expenditure](#domestic-budg
 **[Guinée : Douanes, impôts, mines… Mariama Ciré Sylla détaille les grandes lignes de la stratégie budgétaire du gouvernement pour 2027](https://www.africaguinee.com/guinee-douanes-impots-mines-mariama-cire-sylla-detaille-les-grandes-lignes-de-la-strategie-budgetaire-du-gouvernement/)** — Africa Guinée, 29 December 2026
 
 Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital medical record (dossier médical numérique)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Ministère de la santé : Khaité Sall annonce 92 % d’activités réalisées](https://www.visionguinee.info/ministere-de-la-sante-khaite-sall-annonce-92-dactivites-realisees-et-lexecution-de-100-des-decisions-du-president-doumbouya-et-du-premier-ministre/)** — VisionGuinee, 30 December 2026
+
+Online licence applications via Kayidi, health information system strengthened, digital medical record rolling out.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">WALISÉ higher-education information and decision-support system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le CNTIG dresse un bilan 2026 marqué par la transformation digitale et le rayonnement international](https://www.aip.ci/cote-divoire-aip-le-cntig-dresse-un-bilan-2026-marque-par-la-transformation-digitale-et-le-rayonnement-international/)** — Agence Ivoirienne de Presse, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a>
+
+2026 review: WALISE platform for Guinea, transport data system, drone training for finance controllers.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Agrinema farm-input management platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Financement Guinée BAD : 42,5 millions de dollars pour l’énergie, les engrais et l’entrepreneuriat](https://zawaya24.com/fr/guinee-bad-accords-financement-42-millions/)** — Zawaya24, 31 December 2026
+
+Summarised under [New investments](#new-investments).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Guinée : la BAD engage 2,5 millions $ pour préparer un mécanisme de financement des entrepreneurs](https://www.agenceecofin.com/actualites-finance/3112-144753-guinee-la-bad-engage-2-5-millions-pour-preparer-un-mecanisme-de-financement-des-entrepreneurs)** — Agence Ecofin, 31 December 2026
+
+Summarised under [New investments](#new-investments).
 
 </div>
 
@@ -738,6 +876,20 @@ Guinea's advertising office says it is setting up a digital platform that gives 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Kayidi health licence-application platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Ministère de la santé : Khaité Sall annonce 92 % d’activités réalisées](https://www.visionguinee.info/ministere-de-la-sante-khaite-sall-annonce-92-dactivites-realisees-et-lexecution-de-100-des-decisions-du-president-doumbouya-et-du-premier-ministre/)** — VisionGuinee, 30 December 2026
+
+Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Online ferry ticketing at the Société navale guinéenne (billetfacile)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -816,7 +968,7 @@ Guinea's media authority, the HAC, adopted campaign coverage rules on 1 December
 
 <div class="bulletin-item" markdown="1">
 
-**[AI for all: China's open-source models, smart solutions fuel development of developing countries](https://en.people.cn/n3/2026/1223/c90000-20532294.html)** — People's Daily Online (Xinhua), 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+**[AI for all: China's open-source models, smart solutions fuel development of developing countries](https://web.archive.org/web/20261224031508/http://en.people.cn/n3/2026/1223/c90000-20532294.html)** — People's Daily Online (Xinhua), 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 A Xinhua feature presents China's open-source AI models as help for developing countries. Its African examples include a Qwen-based model covering 68 African languages, built by a Ugandan non-profit.
 
