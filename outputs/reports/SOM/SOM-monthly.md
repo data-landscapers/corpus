@@ -1,14 +1,14 @@
 ---
-title: Somalia — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Somalia — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: SOM
-ledger_rows: 58
+ledger_rows: 38
 not_held: 1
-record: 4835f8d0347e
+record: 0c3556d412b0
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -17,15 +17,9 @@ record: 4835f8d0347e
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#finance">Finance</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#ict-infrastructure">ICT Infrastructure</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digitalisation">Digitalisation</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#technology">Technology</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -77,56 +71,6 @@ Somalia's central bank governor wrote in December 2026 that the bank is linking 
 </div>
 
 ### Legislation and regulation
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cybersecurity Law</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Somali Upper House Approves Cybersecurity Bill to Strengthen Digital Security](https://sonna.so/en/article/Somali-Upper-House-Approves-Cybersecurity-Bill-to-Strengthen-Digital-Security)** — Somali National News Agency (SONNA), 28 November 2026
-
-Somalia's Upper House of the Federal Parliament approved the Cybersecurity Bill, according to a report of 28 November 2026. The communications and technology minister attended the session. He said the bill supports protection of citizens' data, digital systems and critical infrastructure.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Somali Upper House Approves Cybersecurity Bill](https://somaliprobe.com/somali-upper-house-approves-cybersecurity-bill/)** — Somali Probe, 29 November 2026
-
-Somalia's Upper House passed the Cybersecurity Bill at third reading on 28 November 2026, with 27 senators in favour and one abstaining, and sent it to the presidency. The law sets roles for the communications ministry and the National Communications Authority and creates an incident response team, SOM-CIRT. The final text has not been published. The same sitting gave an Electronic Governance Bill its first reading.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic Governance Bill</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Somali Upper House Approves Cybersecurity Bill](https://somaliprobe.com/somali-upper-house-approves-cybersecurity-bill/)** — Somali Probe, 29 November 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital Transactions Bill</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Electronic Transactions Bill Goes Before Somalia's Senate](https://somaliprobe.com/electronic-transactions-bill-somalia/)** — Somali Probe, 30 November 2026
-
-Somalia's communications minister presented an Electronic Transactions Bill to the Senate, reported on 29 November 2026. It has 10 chapters and 51 articles. It would give legal force to electronic records and signatures, put mobile money under the central bank, and add data protection and anti-fraud provisions.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -203,28 +147,6 @@ Somalia's Data Protection Authority issued its first private-sector registration
 </div>
 
 ### Regional collaboration
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">EU Global Gateway green and digital trade programme, Horn of Africa</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[EU, Ethiopia, Djibouti, Somalia and TradeMark Africa launch four-year Global Gateway partnership](https://trademarkafrica.com/eu-commits-e20-million-to-green-and-digital-trade-across-ethiopia-djibouti-and-somalia/)** — TradeMark Africa, 23 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a>
-
-On 23 November 2026 the European Union signed a EUR 20 million trade programme with Ethiopia, Djibouti and Somalia. TradeMark Africa will run it over four years, covering digital trade and transport systems and greener freight. It builds on a EUR 32 million EU corridor programme between Djibouti and Ethiopia.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[EU commits €20 million to green and digital trade across Ethiopia, Djibouti and Somalia](https://borkena.com/eu-commits-e20-million-to-green-and-digital-trade-across-ethiopia-djibouti-and-somalia/)** — Borkena, 25 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a>
-
-The EU committed €20 million in Addis Ababa on 25 November 2026 to a four-year Global Gateway programme with Ethiopia, Djibouti, Somalia and TradeMark Africa. It covers digital and green trade and transport systems. It extends the existing €32 million Djibouti–Ethiopia corridor programme.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -345,26 +267,8 @@ Somalia opened its fourth Internet Governance Forum in Mogadishu on 29 December 
 ## Finance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
-<a href="#domestic-budget-appropriations-and-expenditure">Domestic budget appropriations and expenditure</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#new-investments">New investments</a>
 </nav>
-
-### Domestic budget appropriations and expenditure
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Domestic budget appropriations for the digital sector</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Appropriation Act for 2027 submitted to Parliament](https://mof.gov.so/storage/documents/2026/11/xihvtskp/Appropriation%20Act%20for%202027%20Submitted%20to%20Parlement.pdf)** — Ministry of Finance, Federal Government of Somalia, 8 November 2026
-
-Somalia's Ministry of Finance published the Appropriation Act for 2027 as submitted to Parliament. The document runs to 150 pages. It was found on the ministry's publications page in November 2026.
-
-</div>
-
-</div>
 
 ### New investments
 
@@ -377,60 +281,6 @@ Somalia's Ministry of Finance published the Appropriation Act for 2027 as submit
 **[Building Somalia's Digital Future](https://www.worldbank.org/en/news/video/2026/12/16/building-somalia-digital-future)** — World Bank, 16 December 2026
 
 The World Bank reported on 16 December 2026 that Somalia's SCALED-UP project had enabled about 1.5 million digital IDs. It had also supported finance for nearly 6,000 small businesses.
-
-</div>
-
-</div>
-
-## ICT Infrastructure
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under ICT Infrastructure">
-<a href="#connectivity">Connectivity</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#cybersecurity">Cybersecurity</a>
-</nav>
-
-### Connectivity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Government internet network</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Somalia Plans to Connect 45 Government Agencies to State Internet Network Next Year](https://www.dawan.africa/news/somalia-plans-to-connect-45-government-agencies-to-state-internet-network-next-year)** — Dawan Africa, 15 November 2026
-
-Somalia's Communications and Technology Minister, Mohamed Adan Moallim Ali, said on 15 November 2026 that up to 45 government agencies will be connected to the state internet network in 2027, run from a new network operations centre. He said the national e-government portal will also be ready that year. The portal is part of the World Bank-backed EA-RDIP.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Operators' shared fibre consortium (Hobyo-Galkayo, Guumays-Buuhoodle)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Somali Telecom Firms Form Consortium to Lay Shared Fibre Routes](https://www.dawan.africa/news/somali-telecom-firms-form-consortium-to-lay-shared-fibre-routes)** — Dawan Africa, 15 November 2026
-
-Minister Mohamed Adan Moallim Ali said on 15 November 2026 that all Somali telecom companies have joined a consortium, with the government as partner, to co-invest in shared fibre on the Hobyo-Galkayo and Guumays-Buuhoodle routes. The contract is expected in December 2026 and works in January 2027. No cost, member list or completion date was given.
-
-</div>
-
-</div>
-
-### Cybersecurity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Government security operations centre</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Somalie : vers la première loi nationale de cybersécurité](https://www.wearetech.africa/fr/fils/actualites/tech/somalie-vers-la-premiere-loi-nationale-de-cybersecurite)** — wearetech.africa, 30 November 2026
-
-Somalia's upper house approved the national cybersecurity bill on 28 November 2026, after the lower house passed it on 26 January. The bill awaits presidential signature. It would set security duties for critical infrastructure and a reporting regime built on SOM-CIRT.
 
 </div>
 
@@ -456,20 +306,6 @@ Somalia's upper house approved the national cybersecurity bill on 28 November 20
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">SoDMA anticipatory action digital platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Somalia Deploys Digital Platform for Anticipatory Action](https://somaliprobe.com/somalia-digital-platform-anticipatory-action/)** — Somali Probe, 29 November 2026
-
-The Somali Disaster Management Agency launched a shared digital platform for anticipatory action in Mogadishu on 28 November 2026. It opened the fourth-quarter meeting of the National Technical Working Group on Anticipatory Action. The platform collects data and shares it between government and partners. It also tracks preparedness activities and assesses their performance ahead of floods and droughts. The agency has not published its cost or the number of agencies connected.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">High School Certificate system</p>
 
 <div class="bulletin-item" markdown="1">
@@ -486,42 +322,6 @@ Somalia's education minister has called for reform of the national examination s
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">HUBIYE consent-based verification platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Somalia puts Hubiye national ID verification platform into operation](https://www.biometricupdate.com/202611/somalia-puts-hubiye-national-id-verification-platform-into-operation)** — Biometric Update, 2 November 2026
-
-Somalia's National Identification and Registration Authority announced in late October 2026 that its Hubiye ID verification platform is in operation. Service providers check credentials against the national database by one-time-password consent. Integration is free for now, though the authority says some providers may eventually pay. UNDP put Hubiye at 25 integrated services and about 1.2 million citizens in May 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National passport</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Somalia Unveils New EAC-Aligned Passport In Uganda](https://www.dawan.africa/news/somalia-unveils-new-eac-aligned-passport-in-uganda)** — Dawan Africa, 26 November 2026
-
-Somalia showed samples of its new third-generation electronic passport to EAC immigration heads in Kampala. It is made of polycarbonate to ICAO standards and comes in ordinary, service and diplomatic types. Somalia proposes its ID card as an EAC travel document. No launch date was given.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Somalia to Begin Issuing East African Community E-Passport in January 2027](https://www.eac.int/press-releases/148-immigration-and-labour/3632-somalia-to-begin-issuing-east-african-community-e-passport-in-january-2027)** — East African Community, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
-
-Somalia will start issuing the East African Community e-Passport in January 2027, its Chief of Immigration said in Kampala on 26 November 2026. The passport will be linked to the national ID system, now required for a passport. Burundi, Kenya, Rwanda, Uganda and Tanzania already issue it.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">National identity integration with the HALMEEL public service centre</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -529,6 +329,20 @@ Somalia will start issuing the East African Community e-Passport in January 2027
 **[Somalia Quietly Rewired Money, Now Joins Global Payments](https://www.dawan.africa/news/somalia-quietly-rewired-money-now-joins-global-payments)** — Dawan Africa, 21 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National ID requirement for students and teachers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Soomaaliya oo qorshaynaysa in maaddooyinka imtixaanka dugsiga sare laga dhigo sagaal](https://www.hiiraan.com/news/2026/Dec/wararka_maanta31-196005.htm)** — Hiiraan Online, 31 December 2026
+
+Somali exam conference urges national ID for student registration and certificates, digital marking.
 
 </div>
 
@@ -632,20 +446,6 @@ Somali-Americans are challenging President Trump's plan to ban money transfers f
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Taxpayer register</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Soomaaliya oo markii ugu horreysay hirgelisay nidaamka Lambarka Aqoonsiga Canshuur-bixiyaha](https://www.hiiraan.com/news/2026/Nov/wararka_maanta24-195613.htm)** — Hiiraan Online, 23 November 2026
-
-Somalia's National Revenue Authority has introduced a Taxpayer Identification Number for the first time (November 2026). Citizens and traders will use it to register businesses and meet tax obligations.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Somali Business Registration System (ebusiness.gov.so)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -662,34 +462,6 @@ Somalia's Ministry of Commerce and Industry said sole traders no longer need a n
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Data Analysis Centre for security data</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Somalia Plans Central Security Data System to Fill Reporting Gaps](https://www.dawan.africa/news/somalia-plans-central-security-data-system-to-fill-reporting-gaps)** — Dawan Africa, 11 November 2026
-
-Somalia's internal security ministry has begun designing a Data Analysis Centre to pool police, intelligence and immigration data, Dawan Africa reported on 11 November 2026. Director General Mohamed Shire said the system will replace paper filing. The ministry did not say who funds it, when it will operate or how personal data will be protected.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Integrated Tax Administration System</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Feisal Mohamed Hashi: The Vision Behind Somalia's Revenue Reforms](https://www.hiiraan.com/op4/2026/Nov/206761/feisal_mohamed_hashi_the_vision_behind_somalias_revenue_reforms.aspx)** — Hiiraan Online, 13 November 2026
-
-Somalia's Council of Ministers appointed Feisal Mohamed Hashi on 12 November 2026 as Director General of the new Somali Revenue Authority, Hiiraan Online reported. He had been Director General of Revenue at the Ministry of Finance since May 2023. The article is a profile of his career.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Somaliland Fisheries Data Management System</p>
 
 <div class="bulletin-item" markdown="1">
@@ -702,21 +474,21 @@ An analyst argues that Somaliland needs better fisheries data before AI can help
 
 </div>
 
-### Other GovTech and e-Gov
-
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">SOFIA online aviation licensing platform</p>
+<p class="monthly-story__name">Digital systems for numbering and marking national examinations</p>
 
-<div class="bulletin-item" markdown="1">
+<div class="bulletin-item bulletin-item--xref" markdown="1">
 
-**[Somalia Moves Aviation Licensing Online in Step Towards EAC Safety Standards](https://www.dawan.africa/news/somalia-moves-aviation-licensing-online-in-step-towards-eac-safety-standards)** — Dawan Africa, 27 November 2026
+**[Soomaaliya oo qorshaynaysa in maaddooyinka imtixaanka dugsiga sare laga dhigo sagaal](https://www.hiiraan.com/news/2026/Dec/wararka_maanta31-196005.htm)** — Hiiraan Online, 31 December 2026
 
-Somalia's civil aviation authority launched the first phase of SOFIA, an online licensing platform, announced on 26 November 2026. It follows the rules of CASSOA, the East African Community's aviation oversight body. Personal licensing is live and implementation is past 50%. The director general said at least US$500,000 was spent on servers and equipment.
+Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
+
+</div>
 
 </div>
 
-</div>
+### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
 
@@ -860,131 +632,13 @@ Galmudug plans to assess its districts on revenue and services, and those that f
 
 </div>
 
-## Technology
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
-<a href="#ai">AI</a>
-</nav>
-
-### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">MAAN AI SMS chat service (Telesom, Somaliland)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Launching Innovation. Sharing Insights. Inspiring Tomorrow’s Leaders. Somaliland Tech Expo 2026](https://www.linkedin.com/posts/eng-cabdirisaaq-xuseen-guled_somalilandtechexpo2026-maanai-telesom-activity-7523280845084954625-FGOy)** — Abdirizak Hussein (LinkedIn), 3 November 2026
-
-Telesom launched MAAN AI at the Somaliland Tech Expo 2026, according to a participant's post of 3 November 2026. The service offers AI chat by SMS without an internet connection, and the post calls it Somaliland's first.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National AI Hub at the SIMAD AI Institute</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[SIMAD University Breaks Ground on Building to Host Somalia's National AI Hub](https://www.dawan.africa/news/simad-university-breaks-ground-on-building-to-host-somalias-national-ai-hub)** — Dawan Africa, 6 November 2026
-
-SIMAD University laid the foundation stone on 5 November 2026 for a building to host Somalia's National AI Hub. The hub links four universities; the minister of communications and technology laid the stone with the rector, Dawan Africa reports. Hadiid Group is building the ground-plus-five steel structure.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">COP31 pledge on AI as part of the climate solution</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Can AI data centres help power underserved African communities?](https://www.climatechangenews.com/2026/11/16/can-ai-data-centres-help-power-underserved-african-communities/)** — Climate Home News, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SLE/SLE-monthly.html" title="SLE">Sierra Leone</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Somalia, Uganda and Sierra Leone endorsed the COP31 presidency's voluntary pledge on AI and climate at the UN climate summit in Antalya on 16 November 2026. Nine countries and more than 40 companies had signed it. Signatories commit to powering AI infrastructure sustainably, and the pledge calls for computing access for developing countries.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">OGAAL SIMAD Chat university assistant</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Official Launch of OGAAL SIMAD Chat](https://ai.simad.edu.so/official-launch-of-ogaal-simad-chat/)** — SIMAD AI Institute, 16 November 2026
-
-SIMAD AI Institute in Mogadishu announced OGAAL SIMAD Chat, an AI assistant that answers questions about university services. The assistant was launched on 3 September 2026 for students and other members of SIMAD University.
-
-</div>
-
-</div>
-
-## Capacity
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
-<a href="#training-and-skills">Training and skills</a>
-</nav>
-
-### Training and skills
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AI Academy, Mogadishu</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Somalia to establish AI Academy](https://www.connectingafrica.com/ai/somalia-to-establish-ai-academy)** — Connecting Africa, 5 November 2026
-
-Tabaarak ICT Solutions and the Somali National Artificial Intelligence Centre signed an agreement to set up an AI academy in Mogadishu. It is to offer continuous training, courses, research and internships. No funding, start date or intake has been stated.
-
-</div>
-
-</div>
-
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
-<a href="#open-data">Open data</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geospatial-data">Geospatial data</a>
 </nav>
 
-### Open data
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Finance ministry fiscal data portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ministry of Finance | Federal Government of Somalia](https://mof.gov.so/)** — Ministry of Finance, Federal Government of Somalia, 10 November 2026
-
-The Federal Government of Somalia's Ministry of Finance website, captured on 12 November 2026, carries a transparency portal of budget, debt, procurement and audit publications. Its Open Budget Initiative section promises open data and machine-readable releases. A fiscal dashboard puts the public debt stock at US$1.48bn in Q2 2026, figures the ministry says are still being checked.
-
-</div>
-
-</div>
-
 ### Geospatial data
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Somalia Multi-Hazard Early Warning System and National Situation Room</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Somalia Deploys Digital Platform for Anticipatory Action](https://somaliprobe.com/somalia-digital-platform-anticipatory-action/)** — Somali Probe, 29 November 2026
-
-Summarised under [Data Exchange](#data-exchange).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 

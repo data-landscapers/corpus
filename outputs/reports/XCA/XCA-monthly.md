@@ -1,14 +1,14 @@
 ---
-title: Central Africa — News, Nov – Dec 2026
-compiled: 2026-12-26
-period: 2026-11-01 to 2026-12-26
+title: Central Africa — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: XCA
-ledger_rows: 19
+ledger_rows: 18
 not_held: 0
-record: 77afdc6ba5b4
+record: 48ec70ff29c5
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -154,20 +154,6 @@ The Central African Republic is moving its open data portal to a newer version u
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">BEAC internal AI adoption strategy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[CEMAC : La BEAC engage une étude pour une stratégie interne d'intelligence artificielle](https://www.droitmediasfinance.com/index.php/actualites/droit-tech-fintech/1431-cemac-la-beac-engage-une-etude-pour-une-strategie-interne-dintelligence-artificielle)** — Droit Médias Finance, 4 November 2026
-
-The central bank BEAC opened an international selection, funded from its own resources, for a firm to assist with AI project management. The firm would run a maturity diagnostic, draft an internal AI adoption strategy and identify priority processes and use cases. Bids are due on 23 December 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Brazzaville Declaration and regional roadmap on AI in higher education</p>
 
 <div class="bulletin-item" markdown="1">
@@ -282,28 +268,6 @@ Central Africa's banking commission, COBAC, warned supervised institutions in a 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">BEAC foreign-exchange reserves management system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[BEAC - Avis de présélection : Sélection internationale restreinte avec présélection ouverte n°180/BEAC/DGEFRI-DOF/SIRP/Ser/2026 pour l'acquisition et l'implémentation d'un Système de Gestion des Réserves de Changes à la Banque des Etats de l'Afrique Centrale](https://www.beac.int/wp-content/uploads/2016/10/Avis-préselection_n°-180_26_Gestion-Réserves-de-Changes.pdf)** — Banque des Etats de l'Afrique Centrale (BEAC), 12 November 2026
-
-The Bank of Central African States (BEAC) issued a pre-selection notice on 12 November 2026 to buy and implement a foreign-exchange reserves management system from its own funds. The notice sets a minimum financial capacity of XAF 200 million and lists five shortlisted candidates scoring 80 out of 100. Dossiers are due on 17 December 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Réserves de change : la BEAC veut reprendre la main sur ses outils de gestion](https://www.echosdeleco.com/articles/reserves-de-change-la-beac-veut-reprendre-la-main-sur-ses-outils-de-gestion)** — Échos de l'Éco, 13 November 2026
-
-The Bank of Central African States (BEAC) issued a pre-selection notice on 12 November 2026. It is for an international procurement of a new foreign-exchange reserves management system. It is financed from the bank's own funds. Applications are due by 17 December 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">CEMAC Regulation 04/18 on payment services</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -338,6 +302,42 @@ A regulation from the Central African banking commission makes 23 basic services
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GIMACPAY interoperability platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Communiqué de presse : Incident de cybersécurité affectant la plateforme mobile GIMACPAY](https://gimac-afr.com/2026/12/31/communique-urgent/)** — GIMAC, 30 December 2026
+
+Funds diverted from participating institutions on 24 December; service returning from 31 December.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[CEMAC : GimacPay redémarre après un incident de cybersécurité](https://ecomatin.net/cemac-gimacpay-redemarre-apres-un-incident-de-cybersecurite)** — EcoMatin, 31 December 2026
+
+Restart after six days; no sum or victim count given; Cameroon-Gabon is 56% of cross-border volume.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">GIMACPAY interoperable transaction volume</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[CEMAC : GimacPay redémarre après un incident de cybersécurité](https://ecomatin.net/cemac-gimacpay-redemarre-apres-un-incident-de-cybersecurite)** — EcoMatin, 31 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -355,20 +355,6 @@ Central Africa's Banking Commission, COBAC, is seeking consultancies to draft a 
 </div>
 
 ### National statistics
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">STAT-CEMAC regional statistics programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Djibloho centra el debate regional sobre la modernización de las estadísticas en África Central](https://mofuen.com/2026/11/17/djibloho-centra-el-debate-regional-sobre-la-modernizacion-de-las-estadisticas-en-africa-central/)** — Periodico Digital Mofuen, 17 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GNQ/GNQ-monthly.html" title="GNQ">Eq. Guinea</a>
-
-The CEMAC Commission held a technical meeting in Djibloho, Equatorial Guinea, from 16 to 18 November 2026 to review the STAT-CEMAC programme and the HISWACA project. The Commission put the funding gap of statistics programmes at 45.7% for 2021 to 2025, possibly rising to 66.1% by 2030. A subregional statistics fund and national funding mechanisms are under consideration.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
