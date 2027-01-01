@@ -1,14 +1,14 @@
 ---
-title: Chad — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Chad — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: TCD
-ledger_rows: 51
+ledger_rows: 36
 not_held: 18
-record: 4b039f705ffb
+record: 891f63285781
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -21,15 +21,11 @@ record: 4b039f705ffb
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#digitalisation">Digitalisation</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#inclusion">Inclusion</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#data">Data</a>
 </nav>
 
 ## Governance
@@ -38,8 +34,6 @@ record: 4b039f705ffb
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#standards">Standards</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
@@ -61,42 +55,6 @@ Chad's 2027 finance law requires mobile operators to withhold 7% of the commissi
 </div>
 
 ### Regional collaboration
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Chad-Nigeria digital cooperation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Doha : le ministre renforce les partenariats numériques avec le Nigeria et la France](https://mten.gouv.td/doha-le-ministre-renforce-les-partenariats-numeriques-avec-le-nigeria-et-la-france/)** — Ministère des Télécommunications, de l’Économie numérique et de la Digitalisation (Tchad), 12 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
-
-Chad's telecommunications and digital economy minister, Haliki Choua Mahamat, held bilateral meetings with Nigeria and France, reported on 12 November 2026. The meetings were on the margins of the ITU Plenipotentiary Conference in Doha. Chad backed Nigeria's candidacy for the ITU Council, and a visit to Nigeria is expected to finalise cooperation accords. Chad also sought French support for its own bid in 2030.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Coopération numérique : le Tchad et le Nigeria sollicitent la Banque mondiale pour une interconnexion en fibre optique | CamerPressAgency](https://camerpressagency.com/cooperation-numerique-le-tchad-et-le-nigeria-sollicitent-la-banque-mondiale-pour-une-interconnexion-en-fibre-optique/)** — Camer Press Agency, 13 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
-
-The digital ministers of Chad and Nigeria signed a joint letter of expression of interest in Doha on 13 November 2026, asking the World Bank to support an open-access cross-border fibre link. The link would join Nigeria's national backbone to Chad's, extending Nigeria's BRIDGE and Chad's CARDIP projects. Focal points are to scope route and financing with Bank experts.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Chad-Rwanda digital cooperation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ITU PP-26 Doha: Chad and Rwanda explore stronger digital cooperation at ITU PP-26](https://www.techreviewafrica.com/news/8254/itu-pp-26-doha-chad-and-rwanda-explore-stronger-digital-cooperation-at-itu-pp-26)** — TechReviewAfrica, 12 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/RWA/RWA-monthly.html" title="RWA">Rwanda</a>
-
-Chad's telecoms minister, Haliki Choua Mahamat, met Rwanda's ICT minister at ITU PP-26 in Doha on 10 November 2026. The Chadian minister asked ADETIC and ARCEP Chad to prepare a study mission to Rwanda. ARCEP Chad is looking at cooperation with RURA on spectrum management, quality of service, competition and consumer protection.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -137,22 +95,6 @@ Chad began work in December 2026 on a 1,028 km fibre link from Amdjarass to Kufr
 **[Chad Secures New International Internet Route Through Libya](https://www.ecofinagency.com/news-infrastructures/2912-62156-chad-secures-new-international-internet-route-through-libya)** — Ecofin Agency, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a>
 
 Chad's telecommunications minister laid the foundation stone on 28 December 2026 for a fibre-optic link from Amdjarass to Koufra in Libya. The project spans 1,028 km, with Safitel Chad funding the Chadian section. No total cost or commissioning date has been disclosed.
-
-</div>
-
-</div>
-
-### Standards
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Regulator service-quality audit programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tchad : les audits se succèdent, mais la qualité des services télécoms reste défaillante](https://www.wearetech.africa/fr/fils/actualites/telecom/tchad-les-audits-se-succedent-mais-la-qualite-des-services-telecoms-reste-defaillante)** — wearetech.africa, 20 November 2026
-
-Chad's regulator ARCEP opened its 16th national quality-of-service audit of Airtel Tchad and Moov Africa Tchad on 16 November 2026, with the audit firm Directive. The 15th audit, with results in November 2025, found equipment out of service, poor maintenance and power failures. The law allows fines of up to 5% of annual turnover, doubled for a repeat breach.
 
 </div>
 
@@ -264,48 +206,6 @@ The World Bank is financing two projects worth US$250 million in Chad, officiall
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Fibre kilometres laid and masts erected under the connectivity programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Déclaration du ministre des Télécommunications du Tchad, Conférence de plénipotentiaires de l'UIT (PP-26)](https://pp.itu.int/2026/wp-content/uploads/sites/3/2026/11/Chad_CHOUA-MAHAMAT_FR_v2.pdf)** — Ministère des Télécommunications, de l'Économie numérique et de la Digitalisation du Tchad, 1 November 2026
-
-At the ITU Plenipotentiary Conference in Doha, Chad's telecommunications minister said 4,400 km of a targeted 14,000 km of optical fibre is built. He said strategies on AI, e-administration and data governance are being drafted.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Internet exchange membership listed in PeeringDB</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[IXP Tracker - Tchad](https://pulse.internetsociety.org/fr/ixp-tracker/country/TD/)** — ISOC Pulse, 1 November 2026
-
-Internet Society Pulse lists one active internet exchange point in Chad in November 2026, N'Djamena IX, with nine members. It counts 11 active networks and scores the country 28 out of 100 for resilience.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Mobile and internet subscriptions</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Déclaration du ministre des Télécommunications du Tchad, Conférence de plénipotentiaires de l'UIT (PP-26)](https://pp.itu.int/2026/wp-content/uploads/sites/3/2026/11/Chad_CHOUA-MAHAMAT_FR_v2.pdf)** — Ministère des Télécommunications, de l'Économie numérique et de la Digitalisation du Tchad, 1 November 2026
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Trans-Saharan fibre-optic backbone, Chadian section</p>
 
 <div class="bulletin-item" markdown="1">
@@ -395,62 +295,14 @@ Chad's finance law authorises the recruitment of 95 technology specialists by co
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
-<a href="#data-exchange">Data Exchange</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#sectoral-management-information-systems">Sectoral management information systems</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
 
-### Data Exchange
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Accession to the regional digital integration programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tchad : un atelier de consultation sur l’intégration numérique en Afrique centrale](https://tchadinfos.com/2026/11/25/tchad-un-atelier-de-consultation-sur-lintegration-numerique-en-afrique-centrale/)** — Tchadinfos, 25 November 2026
-
-Chad's telecommunications ministry held a public consultation in N'Djamena on 25 November 2026 on the stakeholder engagement plan for the World Bank-supported Central Africa Regional Digital Integration Program. The government is preparing it through the PATN project. No amount or timetable was stated.
-
-</div>
-
-</div>
-
 ### Digital Payments and Fintech
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National banking and financial mediation scheme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Médiation bancaire : Le Tchad toujours en attente](https://www.atpe.td/mediation-bancaire-le-tchad-toujours-en-attente/)** — ATPE, 3 November 2026
-
-Chad has no bank ombudsman yet, according to ATPE on 3 November 2026. Gabon launched its financial mediation on 26 October 2026. Congo began recruiting its mediators on 2 November 2026, under a decree of 28 February 2024.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Moov Money international transfers</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Moov Money Tchad lance un service de transfert d’argent vers 27 pays africains et le reste du monde](https://tchadinfos.com/2026/11/25/moov-money-tchad-lance-un-service-de-transfert-dargent-vers-27-pays-africains-et-le-reste-du-monde/)** — Tchadinfos, 25 November 2026
-
-Moov Money Chad launched international transfers on 25 November 2026. Customers can send from a phone to mobile money accounts in 27 African countries. Transfers also reach bank accounts in the SEPA zone, Nigeria, Ghana and Kenya, with a 5.36% fee.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -530,22 +382,6 @@ Chad's cotton company, Cotontchad, and Moov Money signed a memorandum on 18 Dece
 
 <div class="bulletin-item" markdown="1">
 
-**[Tchad : l'ANIE s'allie à CASHI pour digitaliser les paiements du Guichet Unique](https://dari-infos.com/tchad-lanie-sallie-a-cashi-pour-digitaliser-les-paiements-du-guichet-unique/)** — Dari Infos, 19 November 2026
-
-Chad's investment and export agency ANIE signed a partnership with CASHI Tchad, Dari Infos reported on 19 November 2026. Entrepreneurs and investors are to pay business-formalities fees online at the agency's one-stop shop. No start date was given.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tchad : Vers une simplification numérique des procédures de création d'entreprises](https://www.tachad.com/tchad-vers-une-simplification-numerique-des-procedures-de-creation-dentreprises/)** — Tachad, 20 November 2026
-
-Chad's national investment and export agency, ANIE, signed an agreement with KONOOM SA in N'Djamena on 19 November 2026. It integrates mobile payment into the digital one-stop shop for company creation. Entrepreneurs and investors will be able to pay registration fees online.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Toutes les actualités — ANIE Tchad](https://anie.td/actualites)** — Agence Nationale des Investissements et des Exportations (ANIE), 1 December 2026
 
 Chad's investment and export agency, ANIE, says its one-stop business creation desk is now online at anie-guce.td (December 2026). Entrepreneurs can create an account free and register a company at any hour.
@@ -576,37 +412,7 @@ Chad began a national biometric census of prisoners on 2 December 2026, to run u
 
 </div>
 
-### Sectoral management information systems
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Technical committee for monitoring digital health development</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Santé Numérique au Tchad : Un comité technique mobilisé pour accélérer la transformation du système sanitaire - MEDD TV INFO](https://meddtvinfo.com/sante-numerique-au-tchad-un-comite-technique-mobilise-pour-accelerer-la-transformation-du-systeme-sanitaire/)** — MEDD TV INFO, 9 November 2026
-
-Chad's technical committee on digital health met in N'Djamena on 9 November 2026, MEDD TV INFO reported. A recent ministerial order widened its members and missions, including patient records and telemedicine. It works under the 2025-2030 digital health plan and is to meet every two months.
-
-</div>
-
-</div>
-
 ### Other GovTech and e-Gov
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Education and health platforms built by SONEMIC and ADETIC (Td-connect, E-Santé, E-éducation, Td-scolar)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Éducation et Santé : la SONEMIC offre du matériel informatique](https://tchadinfos.com/2026/11/17/education-et-sante-la-sonemic-offre-du-materiel-informatique/)** — Tchadinfos, 17 November 2026
-
-Chad's state mining company SONEMIC handed servers, interconnection equipment and security infrastructure to the education ministry and the national digital health programme on 17 November 2026. SONEMIC paid for the equipment itself. It is meant to host platforms including Td-connect, E-Santé, E-éducation and Td-scolar, built with engineers from the ICT agency ADETIC.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -722,28 +528,6 @@ Chad's ICT agency ADETIC handed over web platforms built for six ministries on 2
 
 </div>
 
-## Digitalisation
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
-<a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
-</nav>
-
-### Digitalisation of sub-national government
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">NEXUS HDP decision-support platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ouaddaï : la plateforme NEXUS HDP pour renforcer la coordination des interventions - Tchadinfos](https://tchadinfos.com/2026/11/19/ouaddai-la-plateforme-nexus-hdp-pour-renforcer-la-coordination-des-interventions/)** — Tchadinfos, 19 November 2026
-
-Chad's Ouaddai provincial council opened a workshop in Abeche on 17 November 2026 on NEXUS HDP, a digital decision-support platform built with UNDP technical support. It maps local needs, tracks projects and locates humanitarian, development and peace interventions. It will be used to monitor the provincial development plan.
-
-</div>
-
-</div>
-
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -757,14 +541,6 @@ Chad's Ouaddai provincial council opened a workshop in Abeche on 17 November 202
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">National digital transformation and artificial-intelligence strategy (SNTD 2026-2031)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[La Stratégie Nationale de Transformation Digitale en gestation : Le Tchad amorce son grand virage numérique avec l'appui du PNUD | CamerPressAgency](https://camerpressagency.com/la-strategie-nationale-de-transformation-digitale-en-gestation-le-tchad-amorce-son-grand-virage-numerique-avec-lappui-du-pnud/)** — CamerPressAgency, 5 November 2026
-
-Chad began drafting a National Digital Transformation Strategy on 4 November 2026, at a framing meeting chaired by the digital economy director-general. UNDP is supporting the work and an international firm has been engaged. Chad's data governance strategy has been validated and its AI strategy pre-validated.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -786,13 +562,13 @@ Chad opened a workshop on 28 December 2026 to validate its first national AI str
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">AI for Good Lab-Tchad</p>
+<p class="monthly-story__name">Moov Africa MIA artificial-intelligence assistant</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[Chad Eyes ITU-Backed AI Lab to Build Local Capacity](https://www.ecofinagency.com/news-digital/2411-61140-chad-eyes-itu-backed-ai-lab-to-build-local-capacity)** — Ecofin Agency, 24 November 2026
+**[Tchad : Moov Africa lance son service d’intelligence artificielle accessible sans Internet](https://tchadinfos.com/2026/12/31/tchad-moov-africa-lance-son-service-dintelligence-artificielle-accessible-sans-internet/)** — Tchadinfos, 31 December 2026
 
-Chad's telecoms minister, Haliki Choua Mahamat, sought ITU support under its GENIE.AI initiative to set up an AI for Good Lab-Tchad. The plan includes a developer sandbox, public-sector AI computing and a backup at the national data centre. He raised it with incoming BDT director Nele Leosk at PP-26 in Doha, in the week before 24 November 2026.
+MIA assistant over USSD and SMS, French and Arabic, packages from 25 FCFA, no internet needed.
 
 </div>
 
@@ -818,8 +594,6 @@ Dary Tech chose ten startups from 72 applications for a support programme at Cha
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
 <a href="#training-and-skills">Training and skills</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#research-institutions">Research institutions</a>
 </nav>
 
 ### Training and skills
@@ -847,22 +621,6 @@ The Airtel Africa Foundation reported a new agreement to support a multimedia le
 **[Tchad : un atelier du PATN renforce les compétences numériques des femmes et des filles à Moussoro](https://www.alwihdainfo.com/tchad-un-atelier-du-patn-renforce-les-competences-numeriques-des-femmes-et-des-filles-a-moussoro/)** — Alwihda Info, 29 December 2026
 
 Chad's digital transformation support project opened a five-day workshop for women and girls in Moussoro on 29 December 2026. Training covers online selling, mobile money and an introduction to artificial intelligence. The World Bank supports the project.
-
-</div>
-
-</div>
-
-### Research institutions
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Interdisciplinary Artificial Intelligence Research Laboratory (LIDIA)</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Chad Eyes ITU-Backed AI Lab to Build Local Capacity](https://www.ecofinagency.com/news-digital/2411-61140-chad-eyes-itu-backed-ai-lab-to-build-local-capacity)** — Ecofin Agency, 24 November 2026
-
-Summarised under [AI](#ai).
 
 </div>
 
@@ -925,46 +683,6 @@ Chad's telecoms minister opened ADETIC's community multimedia centre in Amdjaras
 **[Tchad : le ministre Haliki Choua Mahamat procède à la mise en service du CCM de Biltine](https://www.alwihdainfo.com/tchad-le-ministre-haliki-choua-mahamat-procede-a-la-mise-en-service-du-ccm-de-biltine/)** — Alwihda Info, 30 December 2026
 
 Chad has returned the telecoms development agency's community multimedia centre at Biltine, in Wadi Fira, to service. The minister told the agency, ADETIC, and Safitel to speed up its fibre connection and complete a 25 km network.
-
-</div>
-
-</div>
-
-## Data
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Data">
-<a href="#national-statistics">National statistics</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#open-data">Open data</a>
-</nav>
-
-### National statistics
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Harmonising and Improving Statistics in West and Central Africa (HISWACA, PHASAOC)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tchad : la Banque mondiale évalue les avancées du système statistique national](https://tchadinfos.com/2026/11/19/tchad-la-banque-mondiale-evalue-les-avancees-du-systeme-statistique-national/)** — Tchadinfos, 19 November 2026
-
-The World Bank's division director for Chad, Nicola Pontara, visited the statistics institute INSEED on 19 November 2026 to review the PHASAOC project. The Bank finances the project at USD 105 million. INSEED's director-general said work under way includes the third population census, an enterprise census and a consumption survey.
-
-</div>
-
-</div>
-
-### Open data
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Public finance observatory open-data platform (OTFIP)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Données ouvertes · Plateforme de l'Observatoire Tchadien des Finances Publiques](https://www.observatoire.td/donnees)** — Observatoire Tchadien des Finances Publiques, 29 November 2026
-
-The Chad Public Finance Observatory's open data page, last synchronised on 29 November 2026, lists nine datasets with more than 600 records. They cover the state budget, oil contracts and mining titles, and are available as a JSON API, Excel and CSV. Reuse is limited to non-commercial purposes.
 
 </div>
 
