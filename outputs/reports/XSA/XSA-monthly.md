@@ -1,14 +1,14 @@
 ---
-title: Southern Africa — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Southern Africa — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: XSA
-ledger_rows: 12
+ledger_rows: 10
 not_held: 2
-record: d52f13b48983
+record: e20d08911f0b
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -31,34 +31,6 @@ record: d52f13b48983
 </nav>
 
 ### Data protection
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SADC Data Protection Model Law</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[SADC Launches Regional Data Protection Working Group in Kariba](https://www.ecofinagency.com/news-digital/3011-61295-sadc-launches-regional-data-protection-working-group-in-kariba)** — Ecofin Agency, 30 November 2026
-
-SADC's regional data protection working group held its first meeting in Kariba, Zimbabwe, in the week before 30 November 2026. It is working on revised model laws, which member states have 24 months to incorporate, and on a memorandum of understanding for data protection authorities. A technical review is due by March 2027.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SADC Regional Working Group on Data Protection</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[SADC Launches Regional Data Protection Working Group in Kariba](https://www.ecofinagency.com/news-digital/3011-61295-sadc-launches-regional-data-protection-working-group-in-kariba)** — Ecofin Agency, 30 November 2026
-
-Summarised under [Data protection](#data-protection).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -117,10 +89,36 @@ An AfricaNenda assessment of the Southern African Development Community, reporte
 ## Shared systems and infrastructure
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Shared systems and infrastructure">
+<a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#national-statistics">National statistics</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geospatial-data">Geospatial data</a>
 </nav>
+
+### Digital Payments and Fintech
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Migration of Common Monetary Area low-value transfers to TCIB</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Amendment of the definitions in the Directive in respect of the execution of low-value cross-border electronic funds transfers within the Common Monetary Area](https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/regulation-oversight-and-supervision/designation-notices/notice-amendmenttodirective1of2025.pdf)** — South African Reserve Bank, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a>
+
+SARB notice: CMA low-value item limit revised from R5m to R100,000, effective on gazetting 4 December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[National Payment System Act: Amendment of the definitions in Directive No. 1 of 2025 (Government Gazette 55841, General Notice 8251)](https://www.gov.za/sites/default/files/gcis_document/202612/55841gon8251.pdf)** — Government Gazette (South Africa), 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a>
+
+Gazette 55841 cuts the CMA low-value cross-border EFT limit from R5 million to R100,000.
+
+</div>
+
+</div>
 
 ### National statistics
 
@@ -186,8 +184,6 @@ Summarised under [Geospatial data](#geospatial-data).
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity and inclusion">
 <a href="#training-and-skills">Training and skills</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#digital-divides">Digital divides</a>
 </nav>
 
 ### Training and skills
@@ -215,22 +211,6 @@ The Communications Regulators' Association of Southern Africa and Cenerva signed
 **[Protokoll fört vid föredragning för rektor 2026-12-17](https://medarbetare.su.se/download/18.29f231731a278ac6e262f541/1797503847642/Protokoll%20RF%20261217.pdf)** — Stockholm University, 17 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
 
 Stockholm University decided on 17 December 2026 to sign iPRIS training agreements with communications regulator associations in Africa. They are WATRA in West Africa, EACO in East Africa and CRASA in Southern Africa.
-
-</div>
-
-</div>
-
-### Digital divides
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">COMESA Regional Digital Inclusion Strategy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Regional Digital Inclusion Strategy and Action Plan Validated](https://web.archive.org/web/20261110103543/https://www.comesa.int/regional-digital-inclusion-strategy-and-action-plan-validated/)** — COMESA, 10 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XEA/XEA-monthly.html" title="XEA">East Africa</a>
-
-Fifteen COMESA member states validated a Regional Digital Inclusion Strategy and Action Plan, with a Situational Analysis Report, at a workshop in Lusaka on 3–5 November 2026. Zambia hosted the workshop, with World Bank support under the IDEA programme. COMESA said on 10 November 2026 that the outcomes will guide the documents' finalisation, adoption and implementation.
 
 </div>
 

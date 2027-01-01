@@ -1,14 +1,14 @@
 ---
-title: North Africa — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: North Africa — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: XNA
-ledger_rows: 18
+ledger_rows: 16
 not_held: 0
-record: b471f6686fc0
+record: 0c3febea29ea
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -31,42 +31,6 @@ record: b471f6686fc0
 </nav>
 
 ### Regional collaboration
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Arab Digital Agenda, second edition</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Numérique : les pays arabes misent sur la coopération pour réduire les écarts](https://www.wearetech.africa/fr/fils/actualites/gestion-publique/numerique-les-pays-arabes-misent-sur-la-cooperation-pour-reduire-les-ecarts)** — wearetech.africa, 5 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
-
-A UN commission session in Tunis on 4 and 5 November 2026 discussed a second Arab Digital Agenda. Plans include a mid-term review by 2028, a regional digital-development report and an Arab observatory. ESCWA's executive secretary said networks cover about 95% of the Arab population, but only 70% use the internet.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[12th Meeting of the Joint Technical Committee and Core Research and Technical Cooperation Mechanism](https://www.unescwa.org/events/12th-meeting-joint-technical-committee-and-core-research-and-technical-cooperation-mechanism)** — UN ESCWA, 21 December 2026
-
-The UN commission ESCWA and the League of Arab States are convening a joint technical committee on digital development. It will consider early drafts of the second Arab Digital Agenda and identify priorities for 2027-2028. A ministerial roundtable is set for 12 January 2027.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">North Africa Internet Governance Forum (NAIGF)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[منتدى يوصي بتحديث التشريعات الرقمية](https://www.hespress.com/%d9%85%d9%86%d8%aa%d8%af%d9%89-%d9%8a%d9%88%d8%b5%d9%8a-%d8%a8%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d8%a7%d9%84%d8%aa%d8%b4%d8%b1%d9%8a%d8%b9%d8%a7%d8%aa-%d8%a7%d9%84%d8%b1%d9%82%d9%85%d9%8a%d8%a9-1839671.html)** — Hespress, 14 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a>
-
-The tenth North Africa Internet Governance Forum met in Rabat on 12 and 13 November 2026. Participants recommended updating digital legislation. They asked for AI, data science and cybersecurity in school and university curricula. They also called for incubators, funding and tax incentives for local AI tools in Arabic and Amazigh.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -140,6 +104,20 @@ The League of Arab States signed a memorandum with Saudi Arabia's King Salman Gl
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Arab Digital Agenda, second edition</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[12th Meeting of the Joint Technical Committee and Core Research and Technical Cooperation Mechanism](https://www.unescwa.org/events/12th-meeting-joint-technical-committee-and-core-research-and-technical-cooperation-mechanism)** — UN ESCWA, 21 December 2026
+
+The UN commission ESCWA and the League of Arab States are convening a joint technical committee on digital development. It will consider early drafts of the second Arab Digital Agenda and identify priorities for 2027-2028. A ministerial roundtable is set for 12 January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Arab Digital Development Report, third edition</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -194,6 +172,14 @@ A Tunisian, Algerian and Libyan summit on smart security and crisis management o
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[قمة تونسية - ليبية - جزائرية توصي بإنشاء مرصد مغاربي في مجال الأمن السيبراني](https://alwasat.ly/news/490262)** — Alwasat (Bawabat Al-Wasat), 31 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a>
+
+Academics meeting in Hammamet propose a Tunisian-Libyan-Algerian early-warning observatory for cyber threats.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -238,20 +224,6 @@ An Arab Parliament committee meeting in Cairo on 24 December 2026 discussed a dr
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Common Arab framework for AI governance (ESCWA and League of Arab States)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Arab region advances common vision for digital development and AI governance](https://www.unescwa.org/news/arab-region-advances-common-vision-digital-development-and-ai-governance)** — United Nations Economic and Social Commission for Western Asia (ESCWA), 6 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
-
-The UN Economic and Social Commission for Western Asia held the sixth session of its Committee on Technology for Development in Tunis on 4 and 5 November 2026. It reported that networks cover 95% of the Arab region's population while 70% use the internet. Arabic accounts for about 1% of websites. The session discussed a second Arab Digital Agenda and a common Arab AI framework with the League of Arab States, both in preparation.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Arab regional guiding framework on AI in elections (League of Arab States)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -268,8 +240,6 @@ Arab election bodies discussed AI at their organisation's assembly in Amman on 2
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Shared systems and infrastructure">
 <a href="#connectivity">Connectivity</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#digital-identity-and-crvs">Digital Identity and CRVS</a>
 </nav>
 
 ### Connectivity
@@ -283,22 +253,6 @@ Arab election bodies discussed AI at their organisation's assembly in Amman on 2
 **[Zerrouki: The Trans-Saharan Fiber Optic Backbone Project is Recording Tangible Progress](https://news.radioalgerie.dz/en/node/101183)** — Algerian Radio, 11 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XCA/XCA-monthly.html" title="XCA">Central Africa</a>
 
 Algeria's minister reported on progress at the second ministerial meeting of the Trans-Saharan Backbone Liaison Committee in Algiers on 10 December 2026. The Algeria-Niger link has been operational since 6 October. The Niger-Chad link was provisionally accepted on 2 December. He proposed inviting Cameroon, Burkina Faso, Benin, Sudan, Senegal and the Central African Republic to join.
-
-</div>
-
-</div>
-
-### Digital Identity and CRVS
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital identity status across North African states</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digital Public Infrastructure for Inclusive Growth: A Regional Assessment for the Middle East, North Africa, Afghanistan, and Pakistan](https://documents1.worldbank.org/curated/en/099110926084536993/pdf/P507284-0c4a825c-0c5d-40d5-8e72-cc9a23fa2f46.pdf)** — World Bank, 10 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LBY/LBY-monthly.html" title="LBY">Libya</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MAR/MAR-monthly.html" title="MAR">Morocco</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
-
-The World Bank assessed digital public infrastructure in 21 countries of the Middle East, North Africa, Afghanistan and Pakistan. Morocco and Tunisia run live digital ID, and Egypt's Haweya is under design. Algeria, Djibouti and Libya hold foundational ID only. Twelve of the 21 countries operate a fast payment system.
 
 </div>
 
@@ -329,8 +283,26 @@ The EU's ambassador to Tunisia stressed the value of e-commerce for small firms.
 ## Capacity and inclusion
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity and inclusion">
+<a href="#training-and-skills">Training and skills</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#access-to-services">Access to services</a>
 </nav>
+
+### Training and skills
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Arab Talents Initiative (Arab Council for Development)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Arab Talents Initiative to Train Young People in Technology and Entrepreneurship](https://menastartupdigest.com/arab-talents-initiative-to-train-young-people-in-technology-and-entrepreneurship/)** — MENA Startup Digest, 31 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
+
+Free tech training for ages 5-18, announced at Arab League headquarters; incubation and university links.
+
+</div>
+
+</div>
 
 ### Access to services
 
