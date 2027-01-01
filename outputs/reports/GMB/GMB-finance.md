@@ -1,6 +1,6 @@
 ---
 title: Gambia: finance
-compiled: 2026-12-23
+compiled: 2027-01-01
 place: GMB
 ---
 
@@ -26,7 +26,7 @@ place: GMB
 <tfoot><tr><th scope="row">All topics</th><td class="num">32</td><td class="num">&lt;1</td><td class="num">50</td><td class="num">8</td><td class="num">59</td><td class="num">91</td><td class="num">7</td><td class="num total">248</td></tr></tfoot>
 </table></div>
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/GMB/all-finance.html">Full table &mdash; 115 rows, all 12 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/GMB/all-finance.html">Full table &mdash; 116 rows, all 12 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/GMB/GMB-all-finance.csv" download>&darr; Download CSV</a>
 </div>
 
@@ -72,6 +72,6 @@ place: GMB
 </table></div>
 
 <div class="table-acts">
-<a class="btn" href="https://corpus.data-landscapers.io/countries/GMB/finance.html">Full table &mdash; 24 commitments, all 28 fields &rarr;</a>
+<a class="btn" href="https://corpus.data-landscapers.io/countries/GMB/finance.html">Full table &mdash; 25 commitments, all 28 fields &rarr;</a>
 <a class="btn btn--accent" href="https://corpus.data-landscapers.io/countries/GMB/GMB-nonstate.csv" download>&darr; Download CSV</a>
 </div>
