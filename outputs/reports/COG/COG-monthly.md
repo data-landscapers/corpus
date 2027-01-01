@@ -3,9 +3,9 @@ title: Congo — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: COG
-ledger_rows: 28
+ledger_rows: 31
 not_held: 6
-record: d3d8f60e8cda
+record: 2c52d907e9cb
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -89,6 +89,36 @@ In his New Year address, President Denis Sassou Nguesso listed digitalisation of
 **[Questions orales avec débat au Sénat : le gouvernement rassure face aux interpellations](https://web.archive.org/web/20261219044327/https://www.adiac-congo.com/content/questions-orales-avec-debat-au-senat-le-gouvernement-rassure-face-aux-interpellations-172853)** — Les Dépêches de Brazzaville, 18 December 2026
 
 Congo's finance minister told the Senate that a platform to digitise local authority revenue collection is being developed (reported 18 December 2026). Automatic allocation of receipts is proposed by 2027. The communication minister also set out a four-part approach to online disinformation.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Decret 2026-448 organising the environment ministry</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Décret n° 2026-448 du 23 décembre 2026 portant organisation du ministère de l'environnement, du bassin du Congo et du développement durable](https://developpement-durable.gouv.cg/wp-content/uploads/2026/12/Decret-n%C2%B02026-448-du-23-decembre-portant-organisation-du-MEBCDD.pdf)** — Présidence de la République du Congo, 23 December 2026
+
+Decree 2026-448 sets the structure of the environment ministry, including an information systems directorate.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Décret n° 2026-451 du 23 décembre 2026 portant attributions et organisation de la direction générale du développement durable](https://developpement-durable.gouv.cg/wp-content/uploads/2026/12/Decret-n%C2%B02026-451-du-23-decembre-2026-portant-attributions-et-organisation-de-la-DGDD.pdf)** — Présidence de la République du Congo, 23 December 2026
+
+Directorate to set national sustainable development indicators, a monitoring system and periodic SDG reports.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Une réforme historique pour un Ministère d’avenir](https://developpement-durable.gouv.cg/2026/12/30/reforme-historique-ministere-environnement-2026/)** — Ministère de l'Environnement, du Bassin du Congo et du Développement durable (Congo), 30 December 2026
+
+Four decrees of 23 December 2026 add environmental-data and information-systems directorates.
 
 </div>
 
@@ -340,6 +370,20 @@ Congo launched an online national register of movable securities on 22 December 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Register of classified environmental installations</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Décret n° 2026-450 du 23 décembre 2026 portant attributions et organisation de la direction générale de l'environnement](https://developpement-durable.gouv.cg/wp-content/uploads/2026/12/Decret-n%C2%B02026-450-du-23-decembre-2026-portant-attributions-et-organisation-de-la-DGE.pdf)** — Présidence de la République du Congo, 23 December 2026
+
+Environment directorate must keep a register of classified installations and publish chemical-product information.
+
+</div>
+
+</div>
+
 ### Sectoral management information systems
 
 <div class="monthly-story" markdown="1">
@@ -502,6 +546,8 @@ Congo's employability fund, Fonea, began a six-month course on 28 December 2026 
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
 <a href="#national-statistics">National statistics</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#geospatial-data">Geospatial data</a>
 </nav>
 
 ### National statistics
@@ -515,6 +561,22 @@ Congo's employability fund, Fonea, began a six-month course on 28 December 2026 
 **[Congo/Statistiques : Le PTBA 2027 du projet HISWACA adopté à 14 milliards de FCFA](https://www.aci.cg/congo-statistiques-le-ptba-2027-du-projet-hiswaca-adopte-a-14-milliards-de-fcfa/)** — Agence Congolaise d'information, 24 December 2026
 
 Congo approved a 2027 budget of CFAF 14 billion for its HISWACA statistics project on 23 December 2026. Nearly CFAF 8 billion is for major statistical operations.
+
+</div>
+
+</div>
+
+### Geospatial data
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Environment Agency mapping and environmental data directorate</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Une réforme historique pour un Ministère d’avenir](https://developpement-durable.gouv.cg/2026/12/30/reforme-historique-ministere-environnement-2026/)** — Ministère de l'Environnement, du Bassin du Congo et du Développement durable (Congo), 30 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
