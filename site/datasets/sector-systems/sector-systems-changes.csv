@@ -1,2 +1,47 @@
 ﻿date,system_id,system_name,change,summary,sources
+2027-01-01,LBR-015,iHRIS,Updated,iHRIS: funder added.,https://d-portal.iatistandard.org/ctrack.html#view=act&aid=US-GOV-1-AID-669-C-15-00001
+2027-01-01,TZA-011,HRHIS,Updated,HRHIS: manager added.,https://www.moh.go.tz/storage/app/uploads/public/661/fe3/71d/661fe371de96f490413146.pdf
+2027-01-01,TZA-020,Health Facility Registry,Updated,Health Facility Registry: manager added.,https://www.moh.go.tz/storage/app/uploads/public/661/fe3/71d/661fe371de96f490413146.pdf
+2027-01-01,TZA-015,eLMIS,Updated,eLMIS: manager added.,https://www.moh.go.tz/storage/app/uploads/public/661/fe3/71d/661fe371de96f490413146.pdf
+2027-01-01,STP-001,Sistema de Informação da Saúde (SIS),Updated,Sistema de Informação da Saúde (SIS): start year added.,https://minsaude.st/sis/
+2027-01-01,DJI-002,ESOPE,Updated,ESOPE: product added.,https://extranet.who.int/cpcd/sites/default/files/public_file_repository/DJI_Djibouti_Plan-National-de-Developpement-Sanitaire_2020-2024.pdf
+2027-01-01,ZWE-002,National Health Information System (DHIS2),Updated,National Health Information System (DHIS2): manager added.,https://www.sparkblue.org/system/file/mmYAFB4c6GNOQyeovUkuK7h-H_V7B34bK7Ig_sUWszU/1791057600/2020-08/Final%20UNDP%20Zimbabwe%20Brief-Global%20Fund%20HMIS%20Support_May2020.pdf
+2027-01-01,BEN-005,AlafiaComm,Updated,AlafiaComm: start year added.,https://www.les4verites.bj/une-application-mobile-aide-les-relais-communautaires-a-ameliorer-la-gestion-des-donnees-au-benin/
+2027-01-01,MRT-002,Maurisis,Updated,Maurisis: product added.,https://www.feddai.com/files/suite_contenu/pdf/4-16_1709049750_plan_national_de_d%C3%A9veloppement_sanitaire__pnds)_2022_2030_vol_2.pdf
+2027-01-01,DZA-003,DEMDZ,Updated,"DEMDZ: manager, start year added.",https://dspace.univ-mila.dz/jspui/bitstream/123456789/1787/1/690-Texte%20de%20l%27article-2080-1-10-20220611.pdf
+2027-01-01,GIN-001,DHIS2 National,Updated,DHIS2 National: implementer added.,https://guineenews.org/2022/09/22/le-ministere-de-la-sante-modernise-la-gestion-des-donnees-sanitaires-grace-a-lappui-conjoint-de-lunion-europeenne-lallemagne-et-la-france/
+2027-01-01,SSD-001,DHIS2 national HMIS,Updated,DHIS2 national HMIS: implementer added.,https://www.intrahealth.org/news/south-sudans-health-workforce-better-equipped-ever-thanks-investments-strategic-information
+2027-01-01,CMR-007,DAMA,Updated,DAMA: product added.,https://www.minsante.cm/site/?q=fr%2Fcontent%2Fpartenariat-public-priv%C3%A9-un-projet-de-financement-pour-la-signature-du-m%C3%A9morandum-dentente
+2027-01-01,CMR-005,Dossier Médical Électronique (Bahmni),Updated,"Dossier Médical Électronique (Bahmni): start year, manager added.",https://fr.journalducameroun.com/sante-le-cameroun-reactive-son-dossier-medical-electronique-entame-depuis-2012/ | https://ecomatin.net/le-gouvernement-en-quete-dune-expertise-etrangere-pour-operationnaliser-la-digitalisation-des-dossiers-medicaux
+2027-01-01,ETH-017,Master Facility Registry (MFR),Updated,Master Facility Registry (MFR): funder added.,https://data-explorer.oecd.org/vis?lc=en&df[ds]=DcdDisseminateFinalDMZ&df[id]=DSD_CRS%40DF_CRS&df[ag]=OECD.DCD.FSD&dq=9PRIV1601.ETH.1000.._T._T.C.Q._T..&pd=2023%2C2023&to[TIME_PERIOD]=false
+2027-01-01,MRT-001,SNIS,Updated,SNIS: manager added.,https://www.feddai.com/files/suite_contenu/pdf/4-16_1716904513_annuaire_des_statistiques_sanitaires_mauritanie_2023.pdf
+2027-01-01,CIV-003,Système d'Information Hospitalier (SIH),Updated,Système d'Information Hospitalier (SIH): product added.,https://pagds.ci/les-choses-a-savoir-sur-le-systeme-dinformation-hospitalier/
+2027-01-01,MOZ-002,SIS-RME,Updated,SIS-RME: manager added.,https://csaude.org.mz/health-information-systems/
+2027-01-01,COD-025,"Système d'Information Hospitalier (SIH), ANICNS",Updated,"Système d'Information Hospitalier (SIH), ANICNS: funder added.",https://actualite.cd/2024/07/13/kinshasa-lanicns-dote-trois-etablissements-hospitaliers-de-kits-medicaux-digitalises
+2027-01-01,CMR-003,openIMIS (CSU),Updated,openIMIS (CSU): start year added.,https://health.bmz.de/stories/openimis-powers-cameroons-long-term-vision-for-universal-health-coverage/
+2027-01-01,ETH-002,eCHIS,Updated,eCHIS: supplier added.,https://cerhb.gov.et/digital-health-systems/
+2027-01-01,MLI-007,Cinz@n,Updated,Cinz@n: product added.,https://doi.org/10.4314/rasp.v6i2.11
+2027-01-01,NAM-004,PTracker,Updated,PTracker: supplier added.,https://informaticshub.ucsf.edu/node/116
+2027-01-01,NAM-006,National Master Patient Index,Updated,National Master Patient Index: supplier added.,https://informaticshub.ucsf.edu/node/116
+2027-01-01,TZA-009,e-IDSR,Updated,e-IDSR: manager added.,https://dhis2.org/ai-driven-alert-triage-tanzania/
+2027-01-01,GAB-001,eGabon-SIS,Updated,eGabon-SIS: manager added.,https://agpgabon.ga/gabon-digitalisation-du-systeme-de-sante-dix-structures-hospitalieres-deja-en-immersion/
+2027-01-01,BFA-012,OpenClinic GA (hospitals),Updated,OpenClinic GA (hospitals): manager added.,https://netafrique.net/digitalisation-de-la-gestion-des-hopitaux-au-burkina-des-administrateurs-en-formation-dans-la-region-du-nazinon/
+2027-01-01,ZWE-001,Impilo,Updated,Impilo: product added.,https://www.heraldonline.co.zw/impilo-deployed-to-1-200-public-health-centres/
+2027-01-01,COM-002,eLMIS,Updated,eLMIS: manager added.,https://dhis2.org/supply-chain-management-dhis2-open-msupply-comoros/
+2027-01-01,ZAF-001,Health Patient Registration System,Updated,Health Patient Registration System: implementer added.,https://pmg.org.za/committee-question/34165/
+2027-01-01,MAR-023,SSDMAR,Updated,"SSDMAR: manager, start year added.",https://maroc.ma/fr/actualites/lancement-de-la-plateforme-nationale-du-systeme-de-surveillance-des-deces-maternels
+2027-01-01,GMB-014,Smart Paper Technology for maternal and newborn health,Updated,Smart Paper Technology for maternal and newborn health: start year added.,https://articles.nigeriahealthwatch.com/smart-paper-technology-is-transforming-community-health-data-capture-in-the-gambia
+2027-01-01,ETH-001,DHIS2 (national HMIS),Updated,DHIS2 (national HMIS): start year added.,https://journals.plos.org/digitalhealth/article/file?id=10.1371%2Fjournal.pdig.0000863&type=printable
+2027-01-01,UGA-017,National Laboratory Data Repository,Updated,"National Laboratory Data Repository: manager, start year added.",https://www.newvision.co.ug/category/health/ugandas-new-lab-data-repository-to-boost-heal-NV_227554_032026
+2027-01-01,COM-001,SNIS,Updated,SNIS: implementer added.,https://hisprwanda.org/hisp-rwanda-accompagne-les-comores-vers-une-approche-one-health-grace-a-lintegration-des-donnees-climat-et-sante-dans-le-snis-dhis2/
+2027-01-01,SDN-011,Hospital Management System (HMS),Updated,Hospital Management System (HMS): sites connected added.,https://citizen-sd.com/2026/05/the-ministries-of-health-and-digital-transformation-launch-the-first-phase-of-the-healthcare-sector-digitization-program/
+2027-01-01,COM-007,DVD-MT,Updated,DVD-MT: manager added.,https://hisprwanda.org/strengthening-vaccination-data-use-culture-integration-of-dvd-mt-into-dhis2-comoros/
+2027-01-01,BDI-004,eLMIS Medexis,Updated,eLMIS Medexis: start year added.,https://www.wearetech.africa/en/fils-uk/news/tech/burundi-advances-health-digitalization-with-broader-elmis-medexis-rollout
+2027-01-01,SSD-003,FLLOW-M dashboard,Updated,FLLOW-M dashboard: start year added.,https://dhis2.org/climate/country-profiles/south-sudan/
+2027-01-01,MUS-001,National e-Health system,Updated,National e-Health system: manager added.,https://www.lemauricien.com/actualites/societe/secteur-public-13-ans-apres-projet-e-health-vers-une-couverture-complete-dici-a-fin-2027/712419/
+2027-01-01,CIV-015,mHealth.ci,Updated,"mHealth.ci: product, manager added.",https://www.mhealth-africa.org/en/actualites/la-cote-divoire-deploie-mhealth-one-la-version-de-mhealth-integrant-lintelligence-artificielle/
+2027-01-01,SEN-002,Dossier Patient Informatisé (DPI),Updated,Dossier Patient Informatisé (DPI): manager added.,https://lesoleil.sn/actualites/sante/digitalisation-des-services-de-sante-une-amelioration-de-la-tracabilite-des-soins-notee-au-senegal/
+2027-01-01,SEN-015,Connect-AMO,Updated,"Connect-AMO: supplier, start year added.",https://www.aps.sn/assurance-maladie-obligatoire-une-nouvelle-plateforme-lancee-pour-une-meilleure-prise-en-charge-des-travailleurs/
+2027-01-01,NGA-017,Hybrid Digital Health Information System,Updated,Hybrid Digital Health Information System: implementer added.,https://www.thisdaylive.com/2026/12/09/solar-powered-digital-health-system-transforms-patient-record-management-in-50-health-centre-in-ondo/
+2027-01-01,LBY-011,National Medicine and Medical Product Track and Trace System,Updated,National Medicine and Medical Product Track and Trace System: implementer added.,https://alwasat.ly/news/489286
 2026-12-31,ALL,All records,Imported,First edition: 926 health information systems in 54 countries.,
