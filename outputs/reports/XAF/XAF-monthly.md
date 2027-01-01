@@ -3,9 +3,9 @@ title: Africa — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: XAF
-ledger_rows: 191
+ledger_rows: 193
 not_held: 2
-record: b7f0b4465102
+record: da0905db488f
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -565,6 +565,20 @@ BTW Media reports that 2026 minutes of the Number Resource Organisation's Execut
 **[AFRINIC billing issue: 16 days at 'Investigating'](https://btw.media/en/governance/rir-watchdog/afrinic/story/afrinic-billing-system-investigating-tm691-v2)** — BTW Media, 30 December 2026
 
 AFRINIC's billing system incident, opened on 14 December, was still marked as under investigation on 30 December. The registry had published no cause, affected functions or workaround.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African Telecommunications Union (ATU)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Eng. Kezias Kazuba Mwale assumes office as African Telecommunications Union Secretary General](https://techreviewafrica.com/news/9101/eng-kezias-kazuba-mwale-assumes-office-as-african-telecommunications-union-secretary-general)** — Tech Review Africa, 1 January 2027
+
+Four-year term begins after John Omo's second term ended on 31 December 2026.
 
 </div>
 
@@ -2711,6 +2725,20 @@ AFRINIC is inviting organisations to host IPv6 and routing security training in 
 **[Meta announces US$700,000 in AI grants and programmes for Africa, Middle East and Türkiye in 2027](https://techreviewafrica.com/news/8962/meta-announces-us-700-000-in-ai-grants-and-programmes-for-africa-middle-east-and-t-rkiye-in-2027)** — Tech Review Africa, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
 Meta announced US$700,000 in AI grants and programmes for Africa, the Middle East and Türkiye in 2027. It also launched a skills hub that aims to reach more than five million people over three years.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CIPESA training on turning continental AI principles into national safeguards</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[CIPESA Advances Translation of Africa’s Continental AI Strategy into National Safeguards](https://cipesa.org/2026/12/cipesa-advances-translation-of-africas-continental-ai-strategy-into-national-safeguards/)** — CIPESA, 31 December 2026
+
+28 officials from nine countries trained in Addis Ababa; Human Rights Impact Assessment and policy audit tools.
 
 </div>
 
