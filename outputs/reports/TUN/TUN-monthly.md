@@ -3,9 +3,9 @@ title: Tunisia — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: TUN
-ledger_rows: 66
+ledger_rows: 69
 not_held: 4
-record: 2acd4cb2b8b0
+record: f62f0efdad55
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -279,6 +279,14 @@ Tunisia had 456,224 5G fixed wireless subscriptions at the end of October 2026, 
 **[مدير قواعد البيانات بهيئة الاتصالات: 93 % نسبة النفاذ إلى الأنترنات الجوالة](https://www.radionationale.tn/article/6b1fa13cda2f5e5f98425eb1/%D9%85%D8%AF%D9%8A%D8%B1-%D9%82%D9%88%D8%A7%D8%B9%D8%AF-%D8%A7%D9%84%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D8%A8%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-93--%D9%86%D8%B3%D8%A8%D8%A9-%D8%A7%D9%84%D9%86%D9%81%D8%A7%D8%B0-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D8%A3%D9%86%D8%AA%D8%B1%D9%86%D8%A7%D8%AA-%D8%A7%D9%84%D8%AC%D9%88%D8%A7%D9%84%D8%A9-%D9%88526-%D8%A5%D9%84%D9%89-%D8%A7%D9%84%D9%82%D8%A7%D8%B1%D8%A9)** — Radio Nationale Tunisienne, 14 December 2026
 
 Tunisia's telecom authority put mobile internet penetration at 93% and fixed at 52.6% on 14 December 2026, with about 11.33 million mobile internet subscriptions. A national survey of April and May 2026 found 85.9% of Tunisians use the internet.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tunisie : la fibre optique et l’accès fixe sans fil redessinent le marché des télécommunications](https://www.lapresse.tn/2027/01/01/tunisie-la-fibre-optique-et-lacces-fixe-sans-fil-redessinent-le-marche-des-telecommunications/)** — La Presse de Tunisie, 1 January 2027
+
+INT indicators for 2026: FWA subscriptions up 154.7% to 534,970; fibre-to-home up 80.1% to 344,302.
 
 </div>
 
@@ -814,6 +822,20 @@ France's consulate in Tunisia will allot some short-stay visa appointments by ra
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital service houses</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[دور خدمات رقمية جديدة: الانطلاق في تحديد القائمة النهائية للبلديات المعنية بالإحداثات خلال الثلاثي الأول من 2027](https://www.radionationale.tn/article/6b380967da2f5e5f98333b39/%D8%AF%D9%88%D8%B1-%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%B1%D9%82%D9%85%D9%8A%D8%A9)** — Radio Nationale Tunisienne, 1 January 2027
+
+Review of 34 digital service houses done; 12 new a year planned from 2027 under the 2026-2030 plan.
+
+</div>
+
+</div>
+
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -886,13 +908,21 @@ Tunisia's BTK Bank announced Kridi'Bclic, a digital credit platform, on 7 Decemb
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Telecommunications sector monthly revenue</p>
+<p class="monthly-story__name">Telecommunications sector revenue</p>
 
 <div class="bulletin-item" markdown="1">
 
 **[اتصالات تونس تستعيد صدارة سوق الاتصالات في 2026](https://www.alchourouk.com/article/%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D8%AA%D9%88%D9%86%D8%B3-%D8%AA%D8%B3%D8%AA%D8%B9%D9%8A%D8%AF-%D8%B5%D8%AF%D8%A7%D8%B1%D8%A9-%D8%B3%D9%88%D9%82-%D8%A7%D9%84%D8%A7%D8%AA%D8%B5%D8%A7%D9%84%D8%A7%D8%AA-%D9%81%D9%8A-2026)** — Al Chourouk, 9 December 2026
 
 Tunisia's telecom operators and internet providers earned 334.1 million dinars in October 2026, up 6.3% on a year earlier, according to regulator data. Tunisie Telecom regained first place by revenue during 2026.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Tunisie : la fibre optique et l’accès fixe sans fil redessinent le marché des télécommunications](https://www.lapresse.tn/2027/01/01/tunisie-la-fibre-optique-et-lacces-fixe-sans-fil-redessinent-le-marche-des-telecommunications/)** — La Presse de Tunisie, 1 January 2027
+
+Summarised under [Connectivity](#connectivity).
 
 </div>
 
@@ -964,6 +994,20 @@ An opinion piece by Abdelwaheb Ben Moussa argues that Tunisia turns too little r
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Trani Live suburban train tracking app</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Retards des trains : une application tunisienne pour en finir avec l’attente à l’aveugle](https://www.lapresse.tn/2026/12/30/retards-des-trains-une-application-tunisienne-pour-en-finir-avec-lattente-a-laveugle/)** — La Presse de Tunisie, 30 December 2026
+
+Trani Live, an independent beta app, crowdsources delays on Tunis suburban rail lines A, D and E.
+
+</div>
+
+</div>
+
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
@@ -1007,6 +1051,20 @@ The EU's ambassador to Tunisia stressed the value of e-commerce for small firms.
 **[إسناد شهادات اعتماد لـ 16 خبيرا تونسيا في مجال التجارة الإلكترونية](https://www.alchourouk.com/article/%D8%A5%D8%B3%D9%86%D8%A7%D8%AF-%D8%B4%D9%87%D8%A7%D8%AF%D8%A7%D8%AA-%D8%A7%D8%B9%D8%AA%D9%85%D8%A7%D8%AF-%D9%84%D9%80-16-%D8%AE%D8%A8%D9%8A%D8%B1%D8%A7-%D8%AA%D9%88%D9%86%D8%B3%D9%8A%D8%A7-%D9%81%D9%8A-%D9%85%D8%AC%D8%A7%D9%84-%D8%A7%D9%84%D8%AA%D8%AC%D8%A7%D8%B1%D8%A9-%D8%A7%D9%84%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A%D8%A9)** — Al Chourouk, 7 December 2026
 
 Sixteen Tunisian specialists in e-commerce for services received certification on 7 December 2026, after more than eight months of training. They supported 110 firms with online selling and access to digital markets. The European Union and Germany's development ministry co-fund the regional project, which GIZ and the International Trade Centre implement.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Artificial-intelligence training in ministries' annual training plans</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Prime Minister’s Office: AI training programs launched](https://www.nessma.tv/en/tunisia/actu/prime-ministers-office-ai-training-programs-launched/614694)** — Nessma TV (TAP), 31 December 2026
+
+Written answer to MP: AI modules in ministry training plans, distance units at ENA, 4 sessions for senior staff.
 
 </div>
 
