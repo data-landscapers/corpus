@@ -1,14 +1,14 @@
 ---
-title: Eswatini — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Eswatini — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: SWZ
-ledger_rows: 41
+ledger_rows: 26
 not_held: 2
-record: 78fd15e3a4f1
+record: 8391e00dd3ac
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -49,20 +49,6 @@ record: 78fd15e3a4f1
 </nav>
 
 ### Strategies, plans and policies
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Health Strategic Information Strategy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[NEW HEALTH PLATFORM TO HELP GOVT ANTICIPATE MEDICINE STOCKOUTS - Eswatini Positive News](https://eswatinipositivenews.online/new-health-platform-to-help-govt-anticipate-medicine-stockouts/)** — Eswatini Positive News, 16 November 2026
-
-Eswatini's Ministry of Health launched a Health Strategic Information Strategy and a National Health Intelligence Platform on 16 November 2026. The platform brings together clinical, epidemiological, supply-chain and community data. The strategy sets rules for governance, data quality and interoperability.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -160,13 +146,13 @@ UNICEF said children from seven Southern African countries presented recommendat
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">ISO membership of the national standards authority</p>
+<p class="monthly-story__name">National AI Safety and Standards Programme</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[ISO - ESWASA - Eswatini Standards Authority](https://www.iso.org/member/304927.html)** — International Organization for Standardization, 9 November 2026
+**[Eswatini Chooses to Lead the AI Future!](https://www.linkedin.com/posts/eswatini-standards-authority_improvingtheworldwelivein-eswasa-standards-activity-7534261150352568322-Dva_)** — Eswatini Standards Authority - Eswasa, 3 December 2026
 
-The ISO membership page, on file under 9 November 2026, lists the Eswatini Standards Authority as a member body. It participates in two technical committees and observes 15. The body opened on 2 April 2007. It has sixteen staff and a ten-member Council. Its technical department holds an information centre and two units, for standards development and testing.
+Eswatini's ICT ministry and standards authority have launched a National AI Safety and Standards Programme in Mbabane. It leads to a SADC meeting on AI safety in February 2027 and an Africa-wide summit in July 2027.
 
 </div>
 
@@ -175,14 +161,6 @@ The ISO membership page, on file under 9 November 2026, lists the Eswatini Stand
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">AI Safety and Standards Centre of Excellence</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Safety as Innovation: An African Stack for Trusted AI](https://9pycxji9q7.ufs.sh/f/PGlsNqFSnHuOQCdKs50Mq0fHPLxlOReVErAbDkstpnjU875a)** — AICE Africa and Eswatini Standards Authority, 25 November 2026
-
-AICE Africa and the Eswatini Standards Authority set out a framework for AI safety built on seven layers, from cybersecurity to societal resilience. Their white paper proposes Eswatini as the test bed, with a national centre and an independent testing lab. Programme dates after February 2027 depend on funding, accreditation and partner decisions.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -200,31 +178,9 @@ Eswatini's standards authority and AICE Africa presented a white paper on AI saf
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
 
-**[Safety as Innovation: An African Stack for Trusted AI](https://9pycxji9q7.ufs.sh/f/PGlsNqFSnHuOQCdKs50Mq0fHPLxlOReVErAbDkstpnjU875a)** — AICE Africa and Eswatini Standards Authority, 25 November 2026
-
-Summarised under [Standards](#standards).
-
-</div>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
 **[Kenyan firm AICE Africa takes lead in shaping AI safety](https://www.the-star.co.ke/business/2026-12-10-kenyan-firm-aice-africa-takes-lead-in-shaping-ai-safety-and-standards-across-africa)** — The Star, 10 December 2026
 
 Summarised under [Standards](#standards).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National AI Safety and Standards Programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Eswatini Chooses to Lead the AI Future!](https://www.linkedin.com/posts/eswatini-standards-authority_improvingtheworldwelivein-eswasa-standards-activity-7534261150352568322-Dva_)** — Eswatini Standards Authority - Eswasa, 3 December 2026
-
-Eswatini's ICT ministry and standards authority have launched a National AI Safety and Standards Programme in Mbabane. It leads to a SADC meeting on AI safety in February 2027 and an Africa-wide summit in July 2027.
 
 </div>
 
@@ -288,8 +244,6 @@ Eswatini's state post and telecoms company plans to turn post offices into one-s
 <a href="#connectivity">Connectivity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-storage">Data Storage</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#cybersecurity">Cybersecurity</a>
 </nav>
 
 ### Connectivity
@@ -316,41 +270,9 @@ Of the World Bank's US$65 million for Digital Eswatini, approved in June 2026, U
 
 <div class="bulletin-item" markdown="1">
 
-**[Govt to set up 24/7 cybersecurity centre after attacks](https://eswatinipositivenews.online/govt-to-set-up-24-7-cybersecurity-centre-after-attacks/)** — Eswatini Positive News, 14 November 2026
-
-Eswatini's ICT ministry told Parliament it will set up a 24-hour security operations centre and separate recovery sites, reported on 14 November 2026. This follows a September 2026 incident at the National Data Centre that disrupted at least 12 government platforms. 75% of the affected services had been restored.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Another govt online services blackout](https://www.eswatiniobserver.com/eswatini-government-online-services-rstp-shutdown/)** — Eswatini Observer, 19 November 2026
-
-Eswatini's government switched off 16 systems hosted at the Royal Science and Technology Park data centre on the night of 17 November 2026, as a precaution. The Government in Your Hand portal, ID and passport applications, company registration and tax services were affected. The ICT ministry gave no cause. Thirteen services had been restored a month earlier after October's disruptions.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[NO DATA COMPROMISED IN RSTP CYBERATTACK – SAVANNAH](https://eswatinipositivenews.online/no-data-compromised-in-rstp-cyberattack-savannah/)** — Eswatini Positive News, 1 December 2026
 
 Eswatini's ICT minister told the Senate on 30 November 2026 that no data was compromised in the recent cyberattack on the Royal Science and Technology Park data centre. She said government is procuring a replacement for its ageing system. She cited budget limits.
-
-</div>
-
-</div>
-
-### Cybersecurity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Government 24-hour Security Operations Centre</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Govt to set up 24/7 cybersecurity centre after attacks](https://eswatinipositivenews.online/govt-to-set-up-24-7-cybersecurity-centre-after-attacks/)** — Eswatini Positive News, 14 November 2026
-
-Summarised under [Data Storage](#data-storage).
 
 </div>
 
@@ -361,10 +283,6 @@ Summarised under [Data Storage](#data-storage).
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#registries">Registries</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#sectoral-management-information-systems">Sectoral management information systems</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
 
@@ -372,49 +290,29 @@ Summarised under [Data Storage](#data-storage).
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Cost of sending remittances to Eswatini</p>
+<p class="monthly-story__name">Migration of Common Monetary Area low-value flows to TCIB</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[EmaSwati abroad lose 16.4% when sending money home](https://times.co.sz/47955/news/emaswati-abroad-lose-16-4-when-sending-money-home/)** — Times of Eswatini, 7 November 2026
+**[Amendment of the definitions in the Directive in respect of the execution of low-value cross-border electronic funds transfers within the Common Monetary Area](https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/regulation-oversight-and-supervision/designation-notices/notice-amendmenttodirective1of2025.pdf)** — South African Reserve Bank, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-A progress report on the Global Compact for Migration, dated April 2026, puts the cost of sending money to Eswatini at 16.4%. That is over five times the 3% target set in the Sustainable Development Goals. Times of Eswatini reported the figure on 7 November 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Mandatory electronic filing of tax returns</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ERS targets multiple-income earners ahead of deadline](https://swazidailynews.com/11962/business/ers-targets-multiple-income-earners-ahead-of-deadline/)** — Eswatini Daily News, 10 November 2026
-
-The Eswatini Revenue Service says people with several sources of income must file 2025/26 returns by 30 November 2026. Single-income employees taxed through PAYE generally need not file. Returns go through eFiling, and tax can be paid by mobile money.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Central Bank of Eswatini digital Retail Bond Programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[CBE opens investment door to nation from E500](https://www.eswatiniobserver.com/cbe-retail-bond-programme-investment-e500/)** — Eswatini Observer, 28 November 2026
-
-The Central Bank of Eswatini launched a Retail Bond Programme on 27 November 2026 that lets citizens buy government securities from E500. The governor said a basic mobile phone is enough, with no smartphone or bank account needed. The platform is linked to the national payment system and is due to go live on 1 April 2027.
+SARB notice: CMA low-value item limit revised from R5m to R100,000, effective on gazetting 4 December 2026.
 
 </div>
 
 <div class="bulletin-item" markdown="1">
 
-**[E500 opens door for emaSwati to invest in govt bonds](https://times.co.sz/49494/business/e500-opens-door-for-emaswati-to-invest-in-govt-bonds/)** — Times of Eswatini, 29 November 2026
+**[National Payment System Act: Amendment of the definitions in Directive No. 1 of 2025 (Government Gazette 55841, General Notice 8251)](https://www.gov.za/sites/default/files/gcis_document/202612/55841gon8251.pdf)** — Government Gazette (South Africa), 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
-The Central Bank of Eswatini launched its Retail Bond Programme on 27 November 2026, reported on 29 November. It sets a minimum of E500, against E10,000 for conventional Treasury bills and government bonds. Interest is paid every six months, and the programme goes live on 1 April 2027.
+Gazette 55841 cuts the CMA low-value cross-border EFT limit from R5 million to R100,000.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[SARB cuts E5m cross-border payments threshold to E100 000](https://times.co.sz/51400/business/sarb-cuts-e5m-cross-border-payments-threshold-to-e100-000/)** — Times of Eswatini, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a>
+
+Low-value CMA transfer limit cut from R5m to R100,000; TCIB migration deadline 31 March 2027.
 
 </div>
 
@@ -448,95 +346,7 @@ TransUnion warned mobile money borrowers in Eswatini that even small unpaid debt
 
 </div>
 
-### Registries
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Social Registry (Imbeleko)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[EYEOP Turns to Social Registry to Improve Targeting of 30,000 Youth Beneficiaries - FinGuard Magazine](https://www.finguardmagazine.com/business/eyeop-turns-to-social-registry-to-improve-targeting-of-30000-youth-beneficiaries/)** — FinGuard Magazine, 16 November 2026
-
-Eswatini's World Bank-financed youth project EYEOP has begun field data collection for the National Dynamic Social Registry, which will select its 30,000 beneficiaries. USD 2.5 million of the USD 27 million IDA credit is set aside for social protection systems. USD 3.15 million, or 11.67%, has been disbursed.
-
-</div>
-
-</div>
-
-### Sectoral management information systems
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Client Management Information System</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[The rollout of the CMIS Inpatient and Maternity Module continues to gain momentum!](https://www.linkedin.com/posts/hmis-eswatini_cmis-digitalhealth-ehealth-activity-7524018051923750913-Gq_z)** — HMIS Eswatini (Ministry of Health), 5 November 2026
-
-Nhlangano is the first end-user site for the inpatient and maternity module, with go-live set for 9 November 2026. Staff were given iPads. Connectivity was flagged as a concern.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Health Intelligence Platform (NHIP)</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[NEW HEALTH PLATFORM TO HELP GOVT ANTICIPATE MEDICINE STOCKOUTS - Eswatini Positive News](https://eswatinipositivenews.online/new-health-platform-to-help-govt-anticipate-medicine-stockouts/)** — Eswatini Positive News, 16 November 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
-
 ### Other GovTech and e-Gov
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Company registration through the government portal</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digital company registrations plunge 70%](https://www.eswatiniobserver.com/digital-company-registrations-plunge-70/)** — Eswatini Observer, 3 November 2026
-
-Eswatini's commerce ministry reports 632 online company registrations in the second quarter of 2026/27, against 2,127 a year earlier. The report cites network connectivity problems and manual processes. Total registrations fell from 952 to 790.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Online passport applications</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[HOME AFFAIRS GOES DIGITAL TO CUT COSTS](https://eswatinipositivenews.online/home-affairs-goes-digital-to-cut-costs/)** — Eswatini Positive News, 6 November 2026
-
-Eswatini's Home Affairs Minister Pholile Shakantu told the portfolio committee that passport applications are moving online. She said eVisa issuance and scanning at points of entry are ready (Eswatini Positive News, 6 November 2026). She cited lower costs and shorter queues under budget constraints.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Government In Your Hand citizen application</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Another govt online services blackout](https://www.eswatiniobserver.com/eswatini-government-online-services-rstp-shutdown/)** — Eswatini Observer, 19 November 2026
-
-Summarised under [Data Storage](#data-storage).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -577,28 +387,10 @@ Mbabane's municipal council set out a Vision 2035 smart city agenda, with digita
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
-<a href="#ai">AI</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#ict-industry">ICT Industry</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#innovation-ecosystem">Innovation ecosystem</a>
 </nav>
-
-### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Placing on the Ayre Index of AI readiness</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Eswatini risks missing E1.2bn AI economic opportunity – study](https://times.co.sz/47905/business/eswatini-risks-e1-2bn-ai-economic-opportunity-study/)** — Times of Eswatini, 6 November 2026
-
-The Ayre Index, launched at the Commonwealth Heads of Government Meeting and reported on 6 November 2026, ranks Eswatini 52nd of 56 countries. It scores 36.9 out of 100 against a benchmark of 53. The study puts the AI opportunity at about E1.23 billion over a decade. It records youth unemployment of 52.6%, the highest of the 56.
-
-</div>
-
-</div>
 
 ### ICT Industry
 
@@ -617,20 +409,6 @@ Eswatini's ICT activity grew by 55.6% year on year in the second quarter of 2026
 </div>
 
 ### Innovation ecosystem
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">University Innovation Pod (UNIPOD) at the University of Eswatini</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Eswatini UniPod to Advance Youth-Led Innovation](https://www.undp.org/eswatini/news/eswatini-unipod-advance-youth-led-innovation)** — United Nations Development Programme, 18 November 2026
-
-UNDP, the University of Eswatini and the communications regulator ESCCOM presented the University Innovation Pod on 18 November 2026. ESCCOM will contribute E2.5 million a year for three years. The Kwaluseni campus building was about two-thirds complete and is due before the end of 2026.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -655,20 +433,6 @@ Summarised under [Connectivity](#connectivity).
 </nav>
 
 ### Training and skills
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Udacity Coding Programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[UAE-FUNDED CODERS ESWATINI TARGETS 300 000 EMASWATI – ICT MINISTER - Eswatini Positive News](https://eswatinipositivenews.online/uae-funded-coders-eswatini-targets-300-000-emaswati-ict-minister/)** — Eswatini Positive News, 25 November 2026
-
-Eswatini's Ministry of ICT handed Udacity scholarships under the UAE-funded Coders Eswatini Programme to the Ministry of Education and Training, as reported on 25 November 2026. ICT minister Savannah Maziya asked that teachers be the main beneficiaries of the courses in AI, data science, programming and Android development. The programme targets 300,000 emaSwati.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -757,20 +521,6 @@ The US Embassy and Eswatini's ICT ministry renewed their American Corners agreem
 </nav>
 
 ### National statistics
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">TDT trade-statistics processing platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Turning raw data into trusted statistics: a new open-source tool for countries](https://www.un.org/en/desa/turning-raw-data-into-trusted-statistics-a-new-open-source-tool-for-countries)** — United Nations Department of Economic and Social Affairs (UN DESA), 30 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-UN DESA's Statistics Division and Eurostat released TDT, an open-source platform for statistical data processing, on 30 November 2026. Its first implementation covers international merchandise trade statistics. It was prototyped and tested in Eswatini and Guyana, followed by a regional workshop in Tunis in July 2026. Pilots in Papua New Guinea and Saint Lucia used actual country data.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
