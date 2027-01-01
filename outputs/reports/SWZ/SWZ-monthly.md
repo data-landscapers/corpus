@@ -3,9 +3,9 @@ title: Eswatini — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: SWZ
-ledger_rows: 26
+ledger_rows: 27
 not_held: 2
-record: 98d10477ebbb
+record: bb91ee186b6a
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -443,6 +443,20 @@ Summarised under [Connectivity](#connectivity).
 **[Eswatini cuts vertical HIV transmission to 3%, showing why data systems matter](https://www.dailymaverick.co.za/article/2026-12-22-eswatini-cuts-vertical-hiv-transmission-to-3-showing-why-data-systems-matter/)** — Daily Maverick, 22 December 2026
 
 Unicef and health ministry staff wrote that Eswatini has cut mother-to-child HIV transmission to 3%. They argue that stronger data systems helped, through better analysis, validation and monitoring.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Smart Girls Lead cybersecurity certification scholarship 2027</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[SMART GIRLS LEAD CYBERSECURITY SCHOLARSHIP OPENS](https://eswatinipositivenews.online/smart-girls-lead-cybersecurity-scholarship-opens/)** — Eswatini Positive News, 1 January 2027
+
+25 funded cybersecurity certification scholarships for women aged 21-29; applications close 15 January 2027.
 
 </div>
 
