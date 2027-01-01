@@ -7,7 +7,7 @@ last_reviewed: 2026-12-31
 
 # The stage 5 standard
 
-*(Strategic review 9, R198, R199 and R238, agreed by Bill on 31 December 2026. It replaces the rule that the top stage is any published fact.)*
+*(Strategic review 9, R198, R199 and R238, agreed by Bill on 31 December 2026. It replaces the rule that the top stage is any published fact; the verdicts under that rule are in `documentation/stage-5-check.md`.)*
 
 **Stage 5 is the norm's end state, shown.** Its question is written from the indicator's norm in `lookups/maturity-norms.csv` and asks for a published fact that passes three tests.
 

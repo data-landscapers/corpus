@@ -28,7 +28,7 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-10-18,ZAF,dpi.mis--land,review,no evidence,2,ZAF-001,Stage 4c: 1 document(s) searched for this cell (maturity-gaps-3) read; restaged from every row held.
 2026-10-18,ZMB,dpi.mis--land,review,no evidence,unplaced,,Stage 4c: 1 document(s) searched for this cell (maturity-gaps-3) read; restaged from every row held.
 2026-10-18,ZWE,dpi.mis--land,review,no evidence,3,ZWE-001,Stage 4c: 1 document(s) searched for this cell (maturity-gaps-3) read; restaged from every row held.
-2026-11-09,GHA,dpi.mis--land,ladder,5,3,GHA-004;GHA-001,"Each step of the ladder must be met to progress (Bill, 2026-11-09, message 114): 5 to 3."
+2026-11-09,GHA,dpi.mis--land,ladder,5,3,GHA-004;GHA-001,"Each step of the ladder must be met to progress: 5 to 3."
 2026-11-11,AGO,dpi.mis--land,review,no evidence,no evidence,,Rebuild: first-pass cell read afresh against the ladder beside its neighbours; stage holds.
 2026-11-11,BDI,dpi.mis--land,review,3,3,BDI-001,Rebuild: first-pass cell read afresh against the ladder beside its neighbours; stage holds.
 2026-11-11,BEN,dpi.mis--land,review,3,3,BEN-002;BEN-003;BEN-004,Rebuild: first-pass cell read afresh against the ladder beside its neighbours; stage holds.

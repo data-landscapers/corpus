@@ -54,6 +54,7 @@ import glob
 import importlib.util
 import json
 import os
+import re
 import sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -66,6 +67,8 @@ ROTATION_FIELDS = ["study", "key", "indicator_id", "last_reviewed", "minutes", "
 COST_FIELDS = ["minutes", "tokens", "staged"]
 AGREE_FLOOR = 70           # per cent: a ladder read two ways this often is rewritten (R185)
 RULINGS_CAP = 3            # rulings since the ladder was last rewritten (R185)
+# A ruling's attribution is the rulebook's, never a reader's (`lint-ruling-notes.py`, housekeeping 310).
+RULING = re.compile(r" ?\(Bill, [^()]*\)")
 HISTORY_FIELDS = ["date", "iso3", "indicator_id", "kind", "from", "to", "sources", "note"]
 KINDS = ("fact", "review", "ladder", "ruling")
 OUTCOMES = ("nothing", "fact", "reassessed",
@@ -242,7 +245,7 @@ def log(sid: str, iso: str, key: str, kind: str, note: str, root: str | None = N
         raise ValueError(f"{iso} {key}: no cell in stage.json")
     row = {"date": today, "iso3": iso, "indicator_id": sub["indicator_id"], "kind": kind,
            "from": was[0]["stage"], "to": str(cell["stage"]),
-           "sources": str(cell.get("stage_sources", "") or ""), "note": " ".join(note.split())}
+           "sources": str(cell.get("stage_sources", "") or ""), "note": RULING.sub("", " ".join(note.split()))}
     cell["as_at"] = today
     with open(path, "w", encoding="utf-8", newline="\n") as fh:
         fh.write(json.dumps(doc, ensure_ascii=False, indent=2) + "\n")

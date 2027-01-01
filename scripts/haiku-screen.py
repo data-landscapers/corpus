@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 r"""haiku-screen.py — Haiku reads linked claims against their held source and flags the doubtful ones.
 
-Haiku flags; it never settles (CLAUDE.md → *Models*, R202). Sending and reading are `haiku_lib.py`.
+Haiku flags; it never settles (CLAUDE.md → *Models*, R202; the trials are in `documentation/haiku-trials.md`). Sending and reading are `haiku_lib.py`.
 
     python scripts/haiku-screen.py trial [NAME] [--n N]   # requests for the claims already judged (R217)
     python scripts/haiku-screen.py submit NAME          # send them

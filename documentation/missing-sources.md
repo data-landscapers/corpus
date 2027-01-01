@@ -30,4 +30,4 @@ The list is `lookups/missing-sources.csv`, and `scripts/missing-sources.py` work
 
 Ten reports, 630 citations. Of 405 public, in-scope documents 107 were held: policies 73 %, laws 68 %, regulators 29 %, organisations' pages 23 %, research 15 %, funders 13 %, news 6 %. Rows and rulings: `lookups/recall-test.csv`. These figures choose what to collect first and are not published.
 
-**Longer lists exist** for research, funders and regulators: `lookups/holdings-*.csv`, some 6,200 documents not held. They join the nightly fetch if housekeeping job 320 clears the backfill (R226).
+**Longer lists exist** for research, funders and regulators: `lookups/holdings-*.csv`, kept by `scripts/holdings.py`, some 6,200 documents not held. They join the nightly fetch if housekeeping job 320 clears the backfill (R226).

@@ -62,9 +62,10 @@ Start one Sonnet drafter per call file, then `study-arrivals.py fan`: an arrival
    python scripts/study-render.py {id}
    python scripts/lint-study.py {id}
    python scripts/lint-maturity.py --estate
+   python scripts/lint-ruling-notes.py
    python scripts/maturity-paragraph.py packet --study {id} --out {dir}
    python scripts/maturity-paragraph.py apply {dir}/{id}.out.json
-   python scripts/lint-prose.py --gate        # a paragraph this run revised, held to the sheet
+   python scripts/lint-prose.py --gate        # revised paragraphs
    ```
 
    Between them, `paragraph-writer` agents under `paragraph-brief.md`, **packets of about 15 cells in all to each**.

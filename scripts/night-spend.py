@@ -4,7 +4,7 @@ r"""night-spend.py — where a night's usage went, by kind of work, from both pr
     python scripts/night-spend.py                 the last 7 nights
     python scripts/night-spend.py 2026-12-01 10   10 nights from that evening
 
-Bill, 2026-12-11: the log lines' readings are whole percent and overlap, so they cannot say which
+What the readings showed is in `documentation/nightly-usage.md`. Bill, 2026-12-11: the log lines' readings are whole percent and overlap, so they cannot say which
 work costs what. This prices every assistant message under `~/.claude/projects/C--CORPUS` and
 `C--OSINT`, sub-agents included, at `token-week.py`'s list rates, files each transcript under a
 kind by its opening prompt, and buckets by night (20:00 to 08:00 UTC, named by its evening).

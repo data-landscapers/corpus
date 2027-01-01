@@ -49,7 +49,10 @@ One line a file, read by `scripts/inventory.py` as the file's purpose (R168). A 
 - `system-aliases.csv`: other names of a sector system, by country, for `scripts/system-pieces.py`.
 - `system-pieces-brief.md`: the brief Haiku reads a record under.
 - `system-registers.csv`: public registers of health software, and the countries each lists.
-- `holdings-funders.csv`, `holdings-regulators.csv`, `holdings-research.csv`: documents that exist in each class, marked held or not, by `scripts/holdings.py`.
+- `holdings-funders.csv`: funders' documents that exist, each marked held or not, kept by `scripts/holdings.py`.
+- `holdings-regulators.csv`: regulators' yearly reports that exist, each marked held or not, matched by `scripts/holdings.py`.
+- `holdings-research.csv`: research papers that exist, each marked held or not, kept by `scripts/holdings.py`.
+- `maturity-stage-5.csv`: each indicator's stage 5 test, its criterion and denominator, and the day its study adopted it.
 - `taxonomy.csv`: the chapters and topics, in order, with their labels.
 - `whos-who-deny.csv`: words that mark a sentence as unfit for a Who's Who position.
 - `whos-who-gov-stems.csv`: slug stems that mark an organisation as government.

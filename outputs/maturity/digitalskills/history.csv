@@ -123,11 +123,11 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-10-31,ZAF,capacity.literacy--digital-literacy-general-population,review,3,3,ZAF-007,Rebuild: held at 3 on ZAF-007; first-pass staging re-read against the ladder.
 2026-10-31,ZMB,capacity.literacy--digital-literacy-general-population,review,2,2,ZMB-001;ZMB-003,Rebuild: held at 2 on ZMB-001;ZMB-003; first-pass staging re-read against the ladder.
 2026-10-31,ZWE,capacity.literacy--digital-literacy-general-population,review,4,4,ZWE-001,Rebuild: held at 4 on ZWE-001; first-pass staging re-read against the ladder.
-2026-10-31,KEN,capacity.literacy--digital-literacy-general-population,ladder,2,3,KEN-004;KEN-003;KEN-001,"More than one location counts (Bill, messages-for-bill 61, 2026-10-31)"
-2026-10-31,SWZ,capacity.literacy--digital-literacy-general-population,ladder,2,3,SWZ-003;SWZ-006;SWZ-013,"More than one location counts (Bill, messages-for-bill 61, 2026-10-31)"
-2026-10-31,BDI,capacity.literacy--digital-literacy-general-population,ladder,2,3,BDI-001,"More than one location counts (Bill, messages-for-bill 61, 2026-10-31)"
-2026-10-31,BWA,capacity.literacy--digital-literacy-general-population,ladder,4,5,BWA-002,"Population share counts (Bill, messages-for-bill 62, 2026-10-31)"
-2026-10-31,MUS,capacity.literacy--digital-literacy-general-population,ladder,4,5,MUS-001;MUS-002,"Population share counts (Bill, messages-for-bill 62, 2026-10-31)"
+2026-10-31,KEN,capacity.literacy--digital-literacy-general-population,ladder,2,3,KEN-004;KEN-003;KEN-001,"More than one location counts"
+2026-10-31,SWZ,capacity.literacy--digital-literacy-general-population,ladder,2,3,SWZ-003;SWZ-006;SWZ-013,"More than one location counts"
+2026-10-31,BDI,capacity.literacy--digital-literacy-general-population,ladder,2,3,BDI-001,"More than one location counts"
+2026-10-31,BWA,capacity.literacy--digital-literacy-general-population,ladder,4,5,BWA-002,"Population share counts"
+2026-10-31,MUS,capacity.literacy--digital-literacy-general-population,ladder,4,5,MUS-001;MUS-002,"Population share counts"
 2026-11-01,AGO,capacity.literacy--digital-literacy-general-population,fact,2,2,AGO-002;AGO-004,"Arrivals added AGO-006 and AGO-007, EMIS's Cidadao Digital counts; no government body named, stage unchanged."
 2026-11-01,CIV,capacity.literacy--digital-literacy-general-population,fact,2,2,CIV-001;CIV-003,"Arrivals added CIV-006, 51,601 trained under the government youth programme, and CIV-007; no location for the count, stage unchanged."
 2026-11-01,CMR,capacity.literacy--digital-literacy-general-population,fact,unplaced,2,CMR-003;CMR-002,"Arrivals added CMR-002 and CMR-003, ANTIC's campaign and the ministry's festival: a government programme under way."
@@ -143,8 +143,8 @@ date,iso3,indicator_id,kind,from,to,sources,note
 2026-11-01,ZMB,capacity.literacy--digital-literacy-general-population,fact,2,3,ZMB-006,"Arrivals added ZMB-004 and ZMB-006, SMART Zambia Institute's programme training 243 in six localities: in service and counted. ZMB-005 removed."
 2026-11-02,SYC,capacity.literacy--digital-literacy-general-population,fact,no evidence,2,SYC-001,"The approved Seychelles Digital and AI Strategy 2026-2031 includes digital literacy programmes starting in 2027, a programme in preparation: first row held, stage 2."
 2026-11-02,GIN,capacity.literacy--digital-literacy-general-population,fact,2,2,GIN-001;GIN-005,"ANSUTEN said in October 2026 that R-CUN had trained more than 3,200 people since 2022; no location beyond its Hub numerique is stated, so stage 2 stands."
-2026-11-09,BWA,capacity.literacy--digital-literacy-general-population,ladder,5,2,BWA-005;BWA-001;BWA-004,"Each step of the ladder must be met to progress (Bill, 2026-11-09, message 114): 5 to 2."
-2026-11-09,MUS,capacity.literacy--digital-literacy-general-population,ladder,5,2,MUS-003;MUS-004,"Each step of the ladder must be met to progress (Bill, 2026-11-09, message 114): 5 to 2."
+2026-11-09,BWA,capacity.literacy--digital-literacy-general-population,ladder,5,2,BWA-005;BWA-001;BWA-004,"Each step of the ladder must be met to progress: 5 to 2."
+2026-11-09,MUS,capacity.literacy--digital-literacy-general-population,ladder,5,2,MUS-003;MUS-004,"Each step of the ladder must be met to progress: 5 to 2."
 2026-11-13,NGA,capacity.literacy--digital-literacy-general-population,fact,3,5,NGA-008;NGA-007;NGA-018;NGA-019,"NITDA's Nigeria Tech Outlook Report 2026 survey: 77.5 per cent of adults can perform at least one of eight digital tasks; a measured share above half, 3 to 5"
 2026-11-13,SOM,capacity.literacy--digital-literacy-general-population,fact,2,2,SOM-001;SOM-002,UNDP April 2026: 80 youth trained with the ministry; with the 73 in Mogadishu (2025) no count shown in more than one location; stays 2
 2026-11-13,GIN,capacity.literacy--digital-literacy-general-population,fact,2,3,GIN-004;GIN-005,"Housekeeping 73, ruling 61: R-CUN's third edition ran trainings across the country from October 2025 after 450 trained (GIN-004), a counted programme in more than one location. 2 to 3."
