@@ -3,9 +3,9 @@ title: Niger — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: NER
-ledger_rows: 24
+ledger_rows: 26
 not_held: 1
-record: 09153c5d445c
+record: 1a41f0bfd0ad
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -329,6 +329,34 @@ Coris Money in Niger said it has removed all fees on PI-SPI transfers, both sent
 **[Plateforme eTresorNiger : La DGTCP achève la sensibilisation de ses agents dans les huit régions du Niger](https://www.lesahel.org/plateforme-etresorniger-la-dgtcp-acheve-la-sensibilisation-de-ses-agents-dans-les-huit-regions-du-niger/)** — Le Sahel, 28 December 2026
 
 Niger's Treasury finished briefing its staff in all eight regions on the eTresorNiger payment platform on 24 December 2026. A public awareness campaign is to follow.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic-money services run through bank partnerships</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Envoyer de l’argent au Niger : frais et taux 2026](https://lesafriques.com/2026/12/envoyer-argent-niger-comparatif-frais-taux-2026/)** — Les Afriques, 31 December 2026
+
+Only Paysend documented as low-cost corridor from France; 4.53% of Niger mobile money accounts active (2024).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Paysend money-transfer service from France to Niger</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Envoyer de l’argent au Niger : frais et taux 2026](https://lesafriques.com/2026/12/envoyer-argent-niger-comparatif-frais-taux-2026/)** — Les Afriques, 31 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
