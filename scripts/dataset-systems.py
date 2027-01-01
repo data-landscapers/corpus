@@ -28,7 +28,7 @@ LIST_COLS = {"hosting_type": {"Government data centre", "Facility servers", "Com
                               "Commercial, abroad", "Unknown"}}
 BY_SECTOR = ("service_level", "data_held")      # their values differ by sector: metadata.csv lists them
 EMIS, REGULAR = "Education management (EMIS)", {"Each term or quarter", "Monthly or more often"}
-DATES = ["latest_evidence", "sites_date", "people_date", "last_checked"]
+DATES = ["latest_evidence", "sites_date", "people_date", "items_date", "last_checked"]
 COUNTED = {"In use", "Rolling out"}
 
 
@@ -98,6 +98,9 @@ def check(rows, countries, products, types, sectors):
             bad("sites_connected must be a plain number with a sites_date")
         if r.get("people_registered") and not (r["people_registered"].isdigit() and r.get("people_date")):
             bad("people_registered must be a plain number with a people_date")
+        if any(r.get(c) for c in ("items_registered", "items_unit", "items_date")) and not (
+                r.get("items_registered", "").isdigit() and r.get("items_unit") and r.get("items_date")):
+            bad("items_registered must be a plain number with an items_unit and an items_date")
         if r["status"] in COUNTED and r["latest_evidence"][:4] < "2020":
             bad(f"{r['status']} needs evidence from 2020 or later")
         if r["status"] == "Unconfirmed" and r["latest_evidence"][:4] >= "2020":

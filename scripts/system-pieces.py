@@ -26,7 +26,7 @@ read the record changes its `reader` from `haiku` to `confirmed`, and the next `
 to `refused`, and the offer is dropped.
 
 A record is a candidate if it carries `dpi.mis` and its title or summary is about the sector: health, or
-`--sector education`. For `--sector identity` every `dpi.id` record is one, and any other whose title or summary is about it. Each sector has its own brief and holding file, and joins only its own rows. A record is read once a sector: `considered-{sector}.txt` holds what has been read.
+`--sector education`. For `--sector identity` every `dpi.id` record is one, and any other whose title or summary is about it; for `--sector agriculture`, any record about it, whatever its class. Each sector has its own brief and holding file, and joins only its own rows. A record is read once a sector: `considered-{sector}.txt` holds what has been read.
 """
 import argparse, collections, csv, datetime, json, os, pathlib, random, re, sys
 
@@ -52,9 +52,18 @@ IDENTITY = re.compile(r"passport|passeport|passaporte|\bvisas?\b|e-?visa|border 
                       r"driv\w+.licen|permis de conduire|carta de condução|number plate|vehicle regist|carte grise|voter|biometri|biométri|"
                       r"\bsim\b.{0,30}regist|civil regist|[ée]tat.civil|registo civil|birth regist|national id\b|identity card|digital id\b|"
                       r"e-?signature|signature électronique|\bpki\b|e-?kyc|refugee regist|جواز|الهوية|بطاقة|الحالة المدنية|رخصة", re.I)
+# wide on purpose: agriculture records carry any class, and Haiku reads 2,000 for about US$0.50
+AGRICULTURE = re.compile(r"agricultur|\bagri-?(?!gator)\w*|agropec|agropast|agro-?(?!w\b)\w+|\bfarm(er|ers|ing|s|land)?\b|smallholder|livestock|\bcattle\b|veterinar|vétérinaire|"
+                         r"\banimal (health|disease|identif|resource|traceab)|élevage|bétail|pecuári|fisher(y|ies|men)|\bfishing\b|aquacultur|\bpêche|\bpescas?\b|vessel monitoring|"
+                         r"fertili[sz]er|engrais|fertilizante|\bseeds? (certif|subsid|distrib|system)|semences|pesticide|phytosanit|\bephyto|plant health|irrigat|\bcocoa\b|\bcacao\b|"
+                         r"\bcoffee\b|\bEUDR\b|deforestation regulation|warehouse receipt|commodity exchange|crop (monitor|insur|yield|product)|locust|food (security|reserve)|grain reserve|"
+                         r"sécurité alimentaire|segurança alimentar|producteurs agricoles|paysan|"
+                         r"\blands? (regist|admin|titl|record|inform|govern|tenure|manage|use plan|commission|bank|survey|alloc|transact|reform|right|deed|owner|certif|authority|portal|digit|polic|cadast|sector|servic)\w*|"
+                         r"\b(titles?|deeds?) (regist|office|bureau)\w*|title deeds?|ministry of lands?|cadast\w+|foncier\w*|foncière\w*|registr?o predial|\bterras\b|\bland parcels?\b|parcellaire|parcelles?\b|"
+                         r"\be-?lands?\b|ardhi|زراع|فلاح|مزارع|ثروة حيوانية|بيطر|سمك|أسماك|عقاري|أراضي|الأراضي|المساحة", re.I)
 NEAR = re.compile(r"\b(systems?|système|sistema|platforms?|plateforme|plataforma|software|logiciel|DHIS ?2?|OpenMRS|"
                   r"e-?ID|CRVS|PKI|ABIS|AFIS|BVAS|proGres|MIDAS|PISCES|e-?[Vv]isa|e-?KYC|database|base de données|fichier|"
-                  r"e?LMIS|HMIS|EMR|EHR|\w*EMIS|SIGE|StatEduc|registry|registre|dashboard|portal|digiti[sz]ed|module|interoperab\w+|نظام|منصة)\b")
+                  r"e?LMIS|HMIS|EMR|EHR|\w*[AL]IMS?|cadastr\w*|e-?[Vv]oucher|ePhyto|\w*EMIS|SIGE|StatEduc|registry|registre|dashboard|portal|digiti[sz]ed|module|interoperab\w+|نظام|منصة)\b")
 WHOLE, WINDOW = 9000, 450
 
 
@@ -66,9 +75,9 @@ def use(sector):
     BASE, PREP = dl.DATASETS / NAME, dl.ROOT / "prep" / ("sector-systems" if health else f"sector-systems-{sector}")
     HELD, SEEN = BASE / f"pieces-{sector}.csv", BASE / f"considered-{sector}.txt"
     BRIEF = dl.ROOT / "lookups" / ("system-pieces-brief.md" if health else f"system-pieces-brief-{sector}.md")
-    SUBJECT, NIGHTLY = {"health": HEALTH, "education": EDUCATION, "identity": IDENTITY}[sector], "nightly-" if health else f"{sector}-nightly-"
-    if sector == "identity" and "people_registered" not in FACTS:
-        FACTS = FACTS + ["people_registered", "people_date"]
+    SUBJECT, NIGHTLY = {"health": HEALTH, "education": EDUCATION, "identity": IDENTITY, "agriculture": AGRICULTURE}[sector], "nightly-" if health else f"{sector}-nightly-"
+    if sector in ("identity", "agriculture") and "people_registered" not in FACTS:
+        FACTS = FACTS + ["people_registered", "people_date"] + (["items_registered", "items_unit", "items_date"] if sector == "agriculture" else [])
     HEAD = ["slug", "published", "country", "system_name", "other_names"] + FACTS + ["reader", "system_id", "filled", "offered", "differs"]
 
 
@@ -89,7 +98,7 @@ def records():
             continue
         topics = str(fm.get("topics") or "")
         whole = SECTOR == "identity" and "dpi.id" in topics        # the class is the sector: no word test
-        if not whole and SECTOR != "identity" and "dpi.mis" not in topics:
+        if SECTOR in ("health", "education") and "dpi.mis" not in topics:
             continue
         if str(fm.get("origin_status") or "").strip().lower() == "hold":
             continue
@@ -222,14 +231,17 @@ def checked(name):
                      update_frequency="Each term or quarter" if p.get("update_frequency") == "Each term" else p.get("update_frequency"))
         p = {k: str(p.get(k) or "").strip() for k in HEAD + ["quote"]}
         p["system_type"] = "|".join(x for x in p["system_type"].split("|") if x in types)
-        for c in ("service_level", "update_frequency", "data_held", "record_level"):
+        for c in ("service_level", "update_frequency", "data_held", "record_level", "items_unit"):
+            if c not in values:
+                continue
             p[c] = "|".join(x for x in p[c].split("|") if x in values[c])
         p["reader"] = "haiku" if (hl.WORK / name / "batches.txt").exists() else "sonnet"
         why = ("record not in this batch" if s not in slugs else "unknown field value" if p["status"] and p["status"] not in status
                else "country" if p["country"] not in isos or p["country"][0] == "X"
                else "no name or quote" if not p["system_name"] or len(p["quote"]) < 15
                else "sites not a number" if p["sites_connected"] and not p["sites_connected"].isdigit()
-               else "people not a number" if p.get("people_registered") and not p["people_registered"].isdigit() else "")
+               else "people not a number" if p.get("people_registered") and not p["people_registered"].isdigit()
+               else "items not a number" if p.get("items_registered") and not p["items_registered"].isdigit() else "")
         if not why:
             if s not in bodies:
                 bodies[s] = flat(body(recs[s][0]))
@@ -277,7 +289,7 @@ def join(held, dry):
         joined += 1
         filled, offered, differs = [], [], []
         for c in FACTS:
-            if not p[c] or c in ("sites_date", "people_date"):
+            if not p[c] or c in ("sites_date", "people_date", "items_date", "items_unit") or c == "items_registered" and not p["items_unit"]:
                 continue
             if not r[c] and p["reader"] == "haiku":
                 offered.append(c)
@@ -288,6 +300,8 @@ def join(held, dry):
                     r["sites_date"] = p["sites_date"] or p["published"]
                 if c == "people_registered":
                     r["people_date"] = p["people_date"] or p["published"]
+                if c == "items_registered":
+                    r["items_unit"], r["items_date"] = p["items_unit"], p["items_date"] or p["published"]
             elif norm(p[c]) not in norm(r[c]) and norm(r[c]) not in norm(p[c]):
                 differs.append(f"{c}: {p[c]}")
         p["filled"], p["offered"], p["differs"] = "|".join(filled), "|".join(offered), "|".join(differs)
@@ -392,7 +406,7 @@ def country(isos):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--sector", choices=["health", "education", "identity"], default="health")
+    ap.add_argument("--sector", choices=["health", "education", "identity", "agriculture"], default="health")
     ap.add_argument("--packet", action="store_true")
     ap.add_argument("--sample", type=int)
     ap.add_argument("--size", type=int, default=50)
