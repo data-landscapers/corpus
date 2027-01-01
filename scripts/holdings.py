@@ -6,7 +6,7 @@
     python scripts/holdings.py match               # mark every list against the catalogue again
     python scripts/holdings.py counts              # listed, held, not held, unfetchable, by class and year
 
-The classes are the three `documentation/recall-test.md` puts first. `holdings-regulators.csv` is
+The classes are the three the first recall test found thinnest (`documentation/missing-sources.md`). `holdings-regulators.csv` is
 gathered by hand, a line a body a year; `match` marks it like the rest.
 
 A line is one document that exists. `status` is `held`, `not held`, `unfetchable` (tried and refused,

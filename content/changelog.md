@@ -1,6 +1,6 @@
 ## 1 January 2027
 
-- The [Statistics page](/methodology/statistics/) now tests our aim of holding everything publicly available, in place of a table called What is missing that also counted paywalled and unrelated sources. We held 26% of the public sources that ten independent reports cite, strongest on policies and laws and weakest on news, and the missing ones are being collected.
+- [Quality assurance](/methodology/quality-assurance/#striving-for-comprehensive) now explains how we look for sources we have missed: a monthly check against other organisations' reports, and a nightly attempt to fetch what is missing. Readers can see what we aim to hold and where cover is weakest.
 - [Sector systems](/datasets/sector-systems/) joins the health and education systems tables in one, with filters for sector and for what a system does in terms both sectors share, and the date and nature of each row's last update. The [charts](/datasets/sector-systems/charts/) are on one page, with a new one comparing the two sectors; old links still work.
 
 ## 31 December 2026
