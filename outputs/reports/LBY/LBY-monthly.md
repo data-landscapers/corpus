@@ -1,14 +1,14 @@
 ---
-title: Libya — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Libya — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: LBY
-ledger_rows: 77
+ledger_rows: 63
 not_held: 3
-record: 6d201c9f45c3
+record: 2ef5d58d3be5
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -34,10 +34,6 @@ record: 6d201c9f45c3
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
 <a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#legislation-and-regulation">Legislation and regulation</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
 </nav>
@@ -86,67 +82,7 @@ Libya's central bank named seven priorities after preliminary IMF consultations 
 
 </div>
 
-### Legislation and regulation
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Law No. 5 of 2022 on combating cybercrimes</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[اللجنة المشكلة بقرار رئيس مجلس النواب رقم (115) لسنة 2025، بشأن دراسة وبحث القوانين المتعلقة بالاتصالات والفضاء الرقمي لمناقشة قانون الجرائم الإلكترونية](https://parliament.ly/%D8%A7%D9%84%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D9%85%D8%B4%D9%83%D9%84%D8%A9-%D8%A8%D9%82%D8%B1%D8%A7%D8%B1-%D8%B1%D8%A6%D9%8A%D8%B3-%D9%85%D8%AC%D9%84%D8%B3-%D8%A7%D9%84%D9%86%D9%88%D8%A7%D8%A8-7/)** — مجلس النواب الليبي, 15 November 2026
-
-A committee of Libya's House of Representatives met in Tripoli on 15 November 2026 to discuss gaps in the cybercrime law. Judicial, police and academic representatives gave their views.
-
-</div>
-
-</div>
-
-### Data protection
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Data-protection law</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[لجنة النواب تناقش باب حماية البيانات الشخصية ضمن قانون السيادة الرقمية](https://lana.gov.ly/post.php?id=370100&lang=ar)** — وكالة الأنباء الليبية (وال), 15 November 2026
-
-A House of Representatives committee on telecommunications and digital-space laws met for the first time in Benghazi on 15 November 2026. It discussed the personal-data protection chapter of the digital sovereignty law. Judicial and university representatives joined by video link.
-
-</div>
-
-</div>
-
 ### Regional collaboration
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Libya-Tunisia memoranda on telecommunications, radiocommunications and broadcasting</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[هيئة الاتصالات تشارك في الاجتماعات التحضيرية للجنة العليا الليبية التونسية المشتركة](https://lana.gov.ly/post.php?id=370104&lang=ar)** — وكالة الأنباء الليبية, 15 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
-
-Libya's communications authority joined senior officials' talks in Tunis before the 23rd Libyan-Tunisian Joint Higher Committee. The two sides agreed three draft memoranda of understanding. They cover telecommunications, radiocommunications and broadcasting, for signature at the committee.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Candidacy for the ITU Council</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Votes for governance and regulatory bodies close elections for key positions to advance global digital telecommunications](https://www.itu.int/en/mediacentre/Pages/PR-2026-11-16-RRB-Council-Election.aspx)** — International Telecommunication Union, 16 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
-
-The ITU Plenipotentiary Conference in Doha elected 13 African countries to the ITU Council on 16 November 2026. They are Algeria, Côte d'Ivoire, Egypt, Ghana, Kenya, Mauritius, Morocco, Nigeria, Rwanda, Senegal, South Africa, Tanzania and Tunisia. The term is 2027-2030. Ghana, Botswana and Morocco won Africa's three Radio Regulations Board seats.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -215,6 +151,14 @@ A three-day regional summit opened in Hammamet on Monday on security cooperation
 **[قمّة تونسية- جزائرية- ليبية بالحمامات.. توجه نحو أمن ذكي وسيادة رقمية مشتركة](https://www.assabahnews.tn/ar/%d9%85%d9%82%d8%a7%d9%84%d8%a7%d8%aa-%d8%a7%d9%84%d8%b5%d8%a8%d8%a7%d8%ad/1131340-%d9%82%d9%85%d9%91%d8%a9-%d8%aa%d9%88%d9%86%d8%b3%d9%8a%d8%a9-%d8%ac%d8%b2%d8%a7%d8%a6%d8%b1%d9%8a%d8%a9-%d9%84%d9%8a%d8%a8%d9%8a%d8%a9-%d8%a8%d8%a7%d9%84%d8%ad%d9%85%d8%a7%d9%85%d8%a7%d8%aa/)** — Assabah News, 29 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XNA/XNA-monthly.html" title="XNA">North Africa</a>
 
 A Tunisian, Algerian and Libyan summit on smart security and crisis management opened in Hammamet on 28 December 2026. Organisers aim to share expertise on using AI and digital tools for risk management.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[قمة تونسية - ليبية - جزائرية توصي بإنشاء مرصد مغاربي في مجال الأمن السيبراني](https://alwasat.ly/news/490262)** — Alwasat (Bawabat Al-Wasat), 31 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DZA/DZA-monthly.html" title="DZA">Algeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XNA/XNA-monthly.html" title="XNA">North Africa</a>
+
+Academics meeting in Hammamet propose a Tunisian-Libyan-Algerian early-warning observatory for cyber threats.
 
 </div>
 
@@ -334,6 +278,20 @@ Libya's communications authority put internet use at 91.8% of individuals in 202
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Libyan Fiber Optic Network (LFON) cable</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tolmeta (Libya): one operator's network at the LFON (Libyan Fiber Optic Network) cable landing stopped responding](https://geocables.com/cable-news/lfon-libyan-fiber-optic-network-landing-not-answering-20261231)** — GeoCables, 31 December 2026
+
+One operator largely unreachable from 07:15 UTC while the Al Bayda end of the cable answers; unresolved at capture.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -351,20 +309,6 @@ Summarised under [Connectivity](#connectivity).
 </div>
 
 ### Cybersecurity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cybersecurity cooperation framework with the United States State Department</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tripoli Government Delegation Holds Economic and Security Talks in DC](https://libyaherald.com/2026/11/high-level-tripoli-government-delegation-to-washington-dc-holds-several-key-meetings)** — Libya Herald, 27 November 2026
-
-A delegation of the Tripoli government held talks in Washington. They discussed a cybersecurity cooperation framework between Libya's National Cybersecurity Authority and the US State Department. It covers threat monitoring, incident response and training. With the IMF, they discussed unifying Libya's two banking clearing and payment systems.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -444,28 +388,6 @@ The defence committee of Libya's House of Representatives voiced concern on 20 D
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Libya-Egypt labour-ministry electronic link and worker database</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[ليبيا ومصر تتفقان على تفعيل الربط الإلكتروني بين وزارتي العمل في البلدين،](https://lana.gov.ly/post.php?id=370414&lang=ar)** — Libyan News Agency (LANA), 19 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
-
-Libya's labour minister, Ali al-Abed, said on 19 November 2026 that he and his Egyptian counterpart agreed to activate an electronic ministry link. It includes a database of Egyptian workers in Libya and of those seeking work there. Joint technical committees are to start the following week.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[وزير العمل: ربط إلكتروني وقاعدة بيانات مشتركة لتنظيم تشغيل العمالة المصرية في ليبيا](https://www.youm7.com/story/2026/11/20/%D9%88%D8%B2%D9%8A%D8%B1-%D8%A7%D9%84%D8%B9%D9%85%D9%84-%D8%B1%D8%A8%D8%B7-%D8%A5%D9%84%D9%83%D8%AA%D8%B1%D9%88%D9%86%D9%8A-%D9%88%D9%82%D8%A7%D8%B9%D8%AF%D8%A9-%D8%A8%D9%8A%D8%A7%D9%86%D8%A7%D8%AA-%D9%85%D8%B4%D8%AA%D8%B1%D9%83%D8%A9-%D9%84%D8%AA%D9%86%D8%B8%D9%8A%D9%85-%D8%AA%D8%B4%D8%BA%D9%8A%D9%84-%D8%A7%D9%84%D8%B9%D9%85%D8%A7%D9%84%D8%A9/7625973)** — Youm7, 20 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a>
-
-Egypt's labour minister said on 20 November 2026 that Egypt and Libya signed a labour agreement in Cairo on 19 November. It provides for a shared database of Egyptian workers in Libya and for reactivating the electronic link between the two labour ministries. Egypt is preparing labour offices in Tripoli and Benghazi, and one in Dubai.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Proposed high committee to reconcile state financial data</p>
 
 <div class="bulletin-item" markdown="1">
@@ -512,20 +434,6 @@ Libya's Civil Registry Authority said on 21 December 2026 that the national numb
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Wahda Bank digital banking platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Wahda Bank picks Backbase for digital banking](https://www.thepaypers.com/fintech/news/wahda-bank-selects-backbase-for-digital-banking-platform-in-libya)** — The Paypers, 5 November 2026
-
-Libya's Wahda Bank selected Backbase to build its digital banking platform, reported on 5 November 2026. Business banking goes live first in 2027, with online account opening by electronic identity verification. Retail banking for more than 500,000 customers follows, with links to the LYPay and OnePay instant payment systems.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Central bank family-heads foreign-currency allocation system</p>
 
 <div class="bulletin-item" markdown="1">
@@ -533,6 +441,14 @@ Libya's Wahda Bank selected Backbase to build its digital banking platform, repo
 **[«المركزي» ومديرو المصارف يبحثون غدًا آلية تنفيذ منظومة أرباب الأسر للعام 2027](https://alwasat.ly/news/488501)** — Alwasat (Bawabat Al-Wasat), 14 December 2026
 
 The Central Bank of Libya called commercial bank managers to discuss the 2027 household foreign currency allowance system. The meeting was to cover implementation and possible difficulties. The system relies on online registration and checks of family data.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[«المركزي»: منظومة مخصصات أرباب الأسر للعام 2027 جاهزة للإطلاق](https://alwasat.ly/news/490302)** — Alwasat (Bawabat Al-Wasat), 31 December 2026
+
+Applications for 2027 household-head allocations open after banks close their 2026 accounts.
 
 </div>
 
@@ -634,42 +550,6 @@ Libya Post launched a financial wallet and a national address platform. It also 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Commercial agencies online inquiry system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ministry of Economy & Trade launches e-system for inquiring about commercial agencies and legislation governing them](https://libyaherald.com/2026/11/ministry-of-economy-trade-launches-e-system-for-inquiring-about-commercial-agencies-and-legislation-governing-them)** — Libya Herald, 12 November 2026
-
-Libya's Ministry of Economy and Trade launched an online platform on 12 November 2026. It is for searching registered commercial agencies and downloading the laws and regulations governing them. The ministry's Commercial Agencies and Brokerage Department runs it as a first phase. A second phase is to move the full application and transaction process online.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[وزارة الاقتصاد تطلق منظومة إلكترونية للاستعلام عن الوكالات التجارية والتشريعات المنظمة لها](https://lana.gov.ly/post.php?id=369904&lang=ar)** — Libyan News Agency (LANA), 12 November 2026
-
-Libya's Ministry of Economy and Trade launched an online system on 12 November 2026. It allows searches of registered commercial agencies by trademark, principal company or registration number, and downloads of the governing laws and decisions. The Economic Information and Documentation Centre built it. Online applications and transactions are promised in a second phase.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic registration of foreign company branches</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[إطلاق تجريبي لتسجيل الشركات الأجنبية في ليبيا إلكترونيًا](https://www.alwasat.ly/news/485008)** — Al Wasat, 14 November 2026
-
-Libya's Ministry of Economy and Trade announced on 14 November 2026 a pilot of online registration for branches of foreign companies. The seven-stage process was built by the Economic Information and Documentation Centre. It covers 11 economic sectors, with licences of up to five years.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Electronic commercial registry</p>
 
 <div class="bulletin-item" markdown="1">
@@ -764,20 +644,6 @@ Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Judicial and prosecution case records</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[المحامي العام ورئيس مكتب التفتيش القضائي بمكتب النائب العام الليبي لـ "فيتو": الاشتباه في تزوير 34 ألف قيد بالأحوال المدنية في ليبيا.. وإدراج 1.2 مليون قضية بمنظومة التحول الرقمي](https://www.vetogate.com/5764136)** — فيتو, 4 November 2026
-
-Khalifa Ashour coordinates the Libyan Public Prosecution's digital transformation unit. Ashour told Vetogate on 4 November 2026 that 34,000 civil registry entries are suspected of forgery. Ashour said 1.2 million cases have been entered into the digital system. The remarks came at the third Public Prosecution international book fair in Tripoli.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Health ministry cooperation agreement with IQVIA</p>
 
 <div class="bulletin-item" markdown="1">
@@ -840,49 +706,35 @@ Libya's health minister discussed a national system for tracking medicines and m
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Ishraf education inspection platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[القريو يبحث مع المجلس الاستشاري تطوير التعليم وتعزيز التحول الرقمي](https://alwasat.ly/news/490035)** — Alwasat (Bawabat Al-Wasat), 29 December 2026
+
+Indicators, Droosi and inspection platforms to be activated; 2027–2031 sector plans due in early 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Wage protection system for private-sector workers</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[«العمل» تستعرض مبادرة لحماية أجور العاملين بالقطاع الخاص في ليبيا](https://alwasat.ly/news/490297)** — Alwasat (Bawabat Al-Wasat), 31 December 2026
+
+Proposed wage system would link ministry, central bank, banks and employers over a 12-month plan.
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National trade facilitation enquiry point (LTFU)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[إطلاق منصة إلكترونية جديدة لتسهيل التجارة الخارجية في ليبيا](https://alwasat.ly/news/484587)** — Alwasat (Bawabat Al-Wasat), 10 November 2026
-
-Libya's Ministry of Economy and Trade launched the National Trade Facilitation Enquiry Point platform after its pilot phase, reported on 10 November 2026. It is run with the Libya Trade Network. It covers 53 import, export and transit procedures, 140 laws and decisions, 32 international agreements, 1,030 standards and 10 customs ports, and takes online enquiries and complaints.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Unified Digital System for Chambers of Commerce</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[إطلاق المرحلة الثانية من المنظومة الرقمية الموحدة للاتحاد العام لغرف التجارة والصناعة والزراعة](https://lana.gov.ly/post.php?id=370039&lang=ar)** — Libyan News Agency (LANA), 14 November 2026
-
-Libya's Deputy Prime Minister, Salem al-Zadma, launched phase two of the General Union of Chambers of Commerce, Industry and Agriculture's unified digital system in Tripoli on 11 November 2026. He did so with the economy and digital-economy ministers. The launch was at the opening of the second Libyan Permanent Economic Forum.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Single window for foreign-worker and residence procedures</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[وزير العمل والتأهيل يبحث مع رئيس مصلحة الجوازات تفعيل الربط الإلكتروني وتوحيد الإجراءات](https://www.labour.gov.ly/media/news/34)** — Ministry of Labour and Rehabilitation (Libya), 30 November 2026
-
-Libya's labour minister, Ali al-Abed, met the head of the Passports Authority in Tripoli on 30 November 2026. They discussed electronic linkage and data exchange on foreign-labour procedures. The minister cited a proposed single window joining the labour ministry, the passports authority and other bodies. They also discussed residence permits for foreign workers.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1124,56 +976,6 @@ Libya's National Oil Corporation and its subsidiaries have discussed linking the
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Labour ministry integrated AI-supported platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[وزارة العمل والتأهيل تستعد لتشغيل منصتها الشاملة وتوحيد بياناتها ](https://lana.gov.ly/post.php?id=369567&lang=ar)** — Libyan News Agency (LANA), 8 November 2026
-
-Libya's Ministry of Labour and Rehabilitation said on 8 November 2026 that its digital platform is ready for web use, with iOS and Android versions to follow. The minister ordered staff data registration to be completed so that the platform's unified database can go live. The implementer is Nasr Global IT.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[وزارة العمل والتأهيل تطلق تطبيق «المنصة الشاملة»](https://www.labour.gov.ly/media/news/46)** — Ministry of Labour and Rehabilitation (Libya), 21 December 2026
-
-Libya's labour ministry launched an app through which its staff file leave, promotion, attendance and other requests. The ministry described this as a first phase before wider digital services.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Media content monitoring authority guide to AI use</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[توصيات بسن تشريعات رقمية ومواجهة التضليل - مؤتمر الاعلام بجامعة الزيتونة يضع خارطة طريق لمواكبة الذكاء الاصطناعي](https://lana.gov.ly/post.php?id=369901&lang=ar)** — وكالة الأنباء الليبية (وال), 12 November 2026
-
-Libya's General Authority for Media Content Monitoring is drafting a guide on AI use in media. Its head, Jalal Othman, told the state news agency in November 2026 that monitors had recorded fabricated images. He said the media code of conduct bans deepfakes.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Diwan Bot (Audit Bureau AI model)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[المحاسبة يستعرض تجربته في توظيف الذكاء الاصطناعي في العمل الرقابي](https://lana.gov.ly/post.php?id=371017&lang=ar)** — وكالة الأنباء الليبية (LANA), 28 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TUN/TUN-monthly.html" title="TUN">Tunisia</a>
-
-Libya's Audit Bureau presented version 2 of its Diwan Bot AI platform in Tunis on 28 November 2026. The workshop ran alongside the 71st ARABOSAI executive meeting. Under an agreement between the two bodies, the platform has been installed at Tunisia's Court of Accounts as Sanad.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">UNESCO AI readiness assessment (RAM 2.0)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1195,6 +997,20 @@ Libya's national commission for education, culture and science met the digital e
 **[ابتكارات ليبية في معرض الاتصالات ترسم ملامح المستقبل الرقمي](https://lana.gov.ly/post.php?id=372414&lang=ar)** — Libyan News Agency (LANA), 17 December 2026
 
 Libya's telecom and IT expo runs from 14 to 19 December 2026. New Generation Technology presented a proposed secure network linking state institutions. Sila AI launched a speech-to-text tool for the Libyan dialect. By the firm's own comparison, it outperforms ChatGPT by 37%.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Labour ministry integrated AI-supported platform</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[وزارة العمل والتأهيل تطلق تطبيق «المنصة الشاملة»](https://www.labour.gov.ly/media/news/46)** — Ministry of Labour and Rehabilitation (Libya), 21 December 2026
+
+Libya's labour ministry launched an app through which its staff file leave, promotion, attendance and other requests. The ministry described this as a first phase before wider digital services.
 
 </div>
 
@@ -1232,34 +1048,6 @@ Libya's General Information Authority and UNDP launched the country's seventh hu
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Security registration card for Sudanese refugees, Alkufra</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Sudan Situation: UNHCR Monthly External Update #124 - October 2026](https://data.unhcr.org/en/documents/download/125047)** — UNHCR, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TCD/TCD-monthly.html" title="TCD">Chad</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ETH/ETH-monthly.html" title="ETH">Ethiopia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/EGY/EGY-monthly.html" title="EGY">Egypt</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
-
-UNHCR's October 2026 update says Sudan began issuing refugee identity cards in White Nile, where nearly 2,900 refugees received foreigner numbers. It also reports biometric registration in Chad and Fayda digital ID issuance at Ethiopia's Ura refugee site.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital accessibility policy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[إمكانية الوصول الرقمي لذوي الإعاقة محور ندوة علمية في بنغازي](https://www.lananews.com/ar/?p=516638)** — صحيفة الأنباء الليبية, 28 November 2026
-
-A seminar in Benghazi on 28 November 2026 discussed digital access for people with disabilities. The National Centre for Disability Research organised it with the Arab University of Science and Technology. An official of Libya's General Information Authority said the national digital accessibility policy was issued around the end of 2024. It is being updated. Recommendations included applying the international web accessibility guidelines.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Gender gap in digital and financial access</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -1276,8 +1064,6 @@ Summarised under [Connectivity](#connectivity).
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
 <a href="#national-statistics">National statistics</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#open-data">Open data</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geospatial-data">Geospatial data</a>
 </nav>
@@ -1334,30 +1120,6 @@ A Libyan health ministry report published in December 2026 puts the population a
 
 </div>
 
-### Open data
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">GIA Open Data Platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[الشروط والأحكام | منصة البيانات المفتوحة](https://opendata.gia.gov.ly/terms.html)** — General Information Authority (Libya), 11 November 2026
-
-The terms of Libya's open data platform, run by the General Information Authority, allow reuse of its data for lawful purposes with attribution to the platform and dataset. They bar re-identification of individuals, provide the data without warranty, and allow datasets to be changed or withdrawn without notice. The page names no standard licence (checked 11 November 2026).
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[الهيئة العامة للمعلومات تستعرض دور التحول الرقمي في تعزيز تنافسية الاقتصاد الليبي](https://lana.gov.ly/post.php?id=370037&lang=ar)** — Libyan News Agency (LANA), 14 November 2026
-
-Libya's General Information Authority took part in the second Libyan Permanent Economic Forum in Tripoli on 11 and 12 November 2026. It spoke on data governance, legislation and digital public infrastructure. It cited an open data platform holding 166 datasets.
-
-</div>
-
-</div>
-
 ### Geospatial data
 
 <div class="monthly-story" markdown="1">
@@ -1369,6 +1131,20 @@ Libya's General Information Authority took part in the second Libyan Permanent E
 **[«العالمية للأرصاد الجوية» تعلن تركيب 5 محطات لتعزيز خدمات الطقس والإنذار المبكر في ليبيا](https://alwasat.ly/news/487680)** — Alwasat (Bawabat Al-Wasat), 7 December 2026
 
 The World Meteorological Organization announced a US$1.9 million project in Libya, funded by China's development cooperation agency. In 2027 and 2028 it is to install five automatic weather stations and 60 rain gauges. It will also build a national meteorological database and prepare an early-warning roadmap.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Multi-hazard early-warning memoranda</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[«إدارة الطوارئ» توقّع 3 مذكرات تفاهم لتعزيز منظومة الإنذار المبكر للأحوال الجوية](https://alwasat.ly/news/490295)** — Alwasat (Bawabat Al-Wasat), 31 December 2026
+
+Data-sharing MoUs tie water ministry, met office and remote-sensing centre into multi-hazard early warning.
 
 </div>
 
@@ -1399,6 +1175,14 @@ The US Senate passed the Export Controls Modernization Act on 20 December 2026. 
 **[Zimbabwe, Sudan and six other African countries may need a US licence for AI chips](https://innovation-village.com/zimbabwe-sudan-and-six-other-african-countries-may-need-a-us-licence-for-ai-chips/)** — Innovation Village, 26 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SDN/SDN-monthly.html" title="SDN">Sudan</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CAF/CAF-monthly.html" title="CAF">CAR</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/COD/COD-monthly.html" title="COD">DRC</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ERI/ERI-monthly.html" title="ERI">Eritrea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SOM/SOM-monthly.html" title="SOM">Somalia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SSD/SSD-monthly.html" title="SSD">South Sudan</a>
 
 Congress has passed an export bill that would require firms from eight African countries under US arms embargoes to hold a licence to rent advanced AI chips. President Trump said on 24 December that he would sign it. Commerce Department rules would follow within 60 days of enactment.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[What's in the chip bill that Trump says he won't sign?](https://www.cbsnews.com/news/trump-chip-law-export-controls-modernization-act/)** — CBS News, 30 December 2026
+
+Trump's 27 December post lets the bill become law unsigned on 1 January; penalties $1.2m, 10-year limit.
 
 </div>
 
