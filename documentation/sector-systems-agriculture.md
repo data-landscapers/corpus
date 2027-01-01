@@ -30,7 +30,7 @@ Extends `sector-systems.md`, whose rules on rows, status, owner, pieces and coll
 | Animal health | Surveillance and alerts | Disease reports, veterinary laboratories, vaccination | One Health platforms run by health, already in that sector |
 | Livestock identification | Registers | Tags, brands, animal passports, movement permits | A private herd tool |
 | Produce traceability | Regulation and inspection | Tracing cocoa, coffee, cotton, food and the like from plot to export, including for the EU deforestation rule | One exporter's own system; timber |
-| Plant health and farm inputs control | Regulation and inspection | Plant health certificates (ePhyto), seed certification, pesticide and fertiliser licensing | A trade single window that only passes the certificate on |
+| Plant health and farm inputs control | Regulation and inspection | Plant health certificates (ePhyto), seed certification, pesticide and fertiliser licensing, licensing of crop traders and exporters by an agricultural regulator | A trade single window that only passes the certificate on |
 | Extension and advice | Service delivery | Advice to farmers and tools for extension officers, run or chosen by a public body | Start-ups' and NGOs' own apps |
 | Farm credit and insurance | Payments and finance | Public credit and insurance schemes' own systems | A bank's or insurer's product |
 | Fisheries | Regulation and inspection | Vessel registers and licences, vessel monitoring, catch and landing records | Ship registers in general |
