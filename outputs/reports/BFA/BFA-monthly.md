@@ -3,9 +3,9 @@ title: Burkina Faso — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: BFA
-ledger_rows: 59
+ledger_rows: 66
 not_held: 5
-record: cd14ace7fd43
+record: 64e6e844e0b4
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -381,6 +381,112 @@ Summarised under [Strategies, plans and policies](#strategies-plans-and-policies
 **[Burkina Faso : 83 % d’exécution du programme numérique en 2026, le gouvernement accélère la transformation digitale](https://voxsahel.com/?p=4612)** — Vox Sahel, 29 December 2026
 
 Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Active .bf domain names</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Observatoire des marchés des communications électroniques, Internet et locations de capacités, 3e trimestre 2026](https://www.arcep.bf/download/3eme-trimestre-2026-observatoire-internet/)** — ARCEP Burkina Faso, 31 December 2026
+
+FTTH 362,903; 4G 70.53% of mobile internet; revenue per GB down 20.22% to 426.07 FCFA.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Active mobile SIM cards</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Observatoire des marchés des communications électroniques, Téléphonie mobile, 3e trimestre 2026](https://www.arcep.bf/download/3eme-trimestre-2026-observatoire-mobile/)** — ARCEP Burkina Faso, 31 December 2026
+
+Q3 2026: 30.49m active SIMs, 123.24% teledensity, Orange 50.28% share; investment CFA 35.08bn.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Available international internet bandwidth</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Observatoire des marchés des communications électroniques, Internet et locations de capacités, 3e trimestre 2026](https://www.arcep.bf/download/3eme-trimestre-2026-observatoire-internet/)** — ARCEP Burkina Faso, 31 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Fixed telephone subscriptions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Observatoire des marchés des communications électroniques, Téléphonie fixe, 3e trimestre 2026](https://www.arcep.bf/download/3eme-trimestre-2026-observatoire-fixe/)** — ARCEP Burkina Faso, 31 December 2026
+
+86,306 fixed lines, up 15.75%; revenue 15.5bn FCFA; ONATEL fixed termination cut to 2.5 FCFA a minute.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Interconnection catalogue 2026 to 2028</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Observatoire des marchés des communications électroniques, Téléphonie fixe, 3e trimestre 2026](https://www.arcep.bf/download/3eme-trimestre-2026-observatoire-fixe/)** — ARCEP Burkina Faso, 31 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Observatoire des marchés des communications électroniques, Téléphonie mobile, 3e trimestre 2026](https://www.arcep.bf/download/3eme-trimestre-2026-observatoire-mobile/)** — ARCEP Burkina Faso, 31 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Internet subscriptions, fixed and mobile</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Observatoire des marchés des communications électroniques, Internet et locations de capacités, 3e trimestre 2026](https://www.arcep.bf/download/3eme-trimestre-2026-observatoire-internet/)** — ARCEP Burkina Faso, 31 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Investment by licensed telecoms operators</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Observatoire des investissements, secteur des communications électroniques, 1er semestre 2026](https://www.arcep.bf/download/1er-semestre-2026-observatoire-des-investissements/)** — ARCEP Burkina Faso, 31 December 2026
+
+H1 2026: CFA 50.98bn invested by nine operators, 15.28% of revenue; 4,764 own radio sites.
 
 </div>
 
