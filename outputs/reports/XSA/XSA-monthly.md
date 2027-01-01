@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: XSA
 ledger_rows: 10
 not_held: 2
-record: 2d2a45103f3b
+record: 9651e115d9b6
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -107,6 +107,14 @@ An AfricaNenda assessment of the Southern African Development Community, reporte
 **[Amendment of the definitions in the Directive in respect of the execution of low-value cross-border electronic funds transfers within the Common Monetary Area](https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/regulation-oversight-and-supervision/designation-notices/notice-amendmenttodirective1of2025.pdf)** — South African Reserve Bank, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a>
 
 The South African Reserve Bank announced an amendment lowering the item limit for low-value cross-border transfers within the Common Monetary Area from R5 million to R100,000. It cited risks from faster payments, including fraud and illicit funds.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Bank of Namibia: Amendment (1) to PSDIR-10, CMA cross-border low-value EFT](https://www.bon.com.na/CMSTemplates/Bon/Files/bon.com.na/f6/f628ccc6-a0fc-49ff-b14d-2e62b89737b9.pdf)** — Bank of Namibia, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a>
+
+CMA low-value EFT ceiling cut from N$5,000,000 to N$100,000 with effect from 4 December 2026.
 
 </div>
 
