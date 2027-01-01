@@ -22,7 +22,7 @@ We aim to hold everything publicly available on Africa's digital transformation.
 
 - **Other people's reports show us our gaps.** Each month we take five recent reports by independent organisations, list the African sources they cite, and check each one against the Catalogue.
 - **What is missing is fetched.** Every night a script tries each missing source at its own address, then at the Internet Archive. What it finds goes through the same screening as everything else.
-- **What nobody can open does not count.** A source behind a paywall, or one that fails on two separate days, is treated as not publicly available.
+- **What nobody can open does not count.** A source behind a paywall, or one that neither the script nor a closer look can open, is treated as not publicly available.
 - **Repeated gaps change the search.** When the same publisher or kind of source keeps turning up missing, we add it to the places we search every day.
 
 The first review, in December 2026, covered ten reports. Policies and laws were the best covered; research papers, funders' documents and older news were the weakest, and the missing ones are now being collected.

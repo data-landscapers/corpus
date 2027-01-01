@@ -9,8 +9,10 @@
 The list is `lookups/missing-sources.csv`; the procedure is `documentation/missing-sources.md`.
 
 **A source that cannot be fetched is not publicly available** *(Bill, 2027-01-01)*. Each row is tried
-at its own address, then at the Internet Archive. Two failures on different days make it
-`not available` and it is not tried again. A row with no address waits for one and is never tried.
+at its own address, then at the Internet Archive. Two failures on different days settle it: gone from
+both places (404, 410, no such site) is `not available`; anything else is `by hand`, because a site that
+refuses a script, a scanned PDF or a page that fails the title test may still be open to a reader. Only
+the closer look in `documentation/missing-sources.md` writes those off. A busy server (429, 5xx) is no failure. A row with no address waits for one and is never tried.
 What answers is written as a clip to `C:\\OSINT\\osint-new-queue\\progress-filler-missing-sources-<date>\\`,
 `READY` last, for the next sweep's ingest, which decides admission.
 
@@ -30,6 +32,10 @@ UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.3
       "Accept": "text/html,application/pdf,*/*", "Accept-Language": "en,fr"}
 STOP = set("the of and for les des africa african with from".split())
 TODAY = dt.date.today().isoformat()
+
+
+GONE = re.compile(r"(HTTP 4(04|10)|URLError); archive HTTP 4(04|10)")
+BUSY = re.compile(r"HTTP (429|5\d\d)")
 
 
 class ArchiveRefused(Exception):
@@ -68,7 +74,9 @@ def read(url):
             return "pdf", run("pdftotext", "-layout", "-enc", "UTF-8", p, "-").replace("\f", "\n"), b"-".join(m.groups()).decode() if m else None
     h = b.decode("utf-8", "ignore")
     m = trafilatura.extract_metadata(h)
-    return "html", trafilatura.extract(h, include_tables=True) or "", m.date if m else None
+    body = trafilatura.extract(h, include_tables=True) or ""
+    head = (m.title or "") if m else ""                     # the extractor drops the headline from the body
+    return "html", (f"{head}\n\n{body}" if body and head not in body[:400] else body), m.date if m else None
 
 
 def attempt(r, url):
@@ -133,9 +141,10 @@ def fetch(minutes):
         else:
             r["outcome"] = said
         if r["status"] != "staged":
-            r["failures"] = str(int(r["failures"] or 0) + 1)
-            if int(r["failures"]) >= 2:
-                r["status"] = "not available"
+            if not BUSY.search(r["outcome"]):
+                r["failures"] = str(int(r["failures"] or 0) + 1)
+            if int(r["failures"] or 0) >= 2:
+                r["status"] = "not available" if GONE.fullmatch(r["outcome"]) else "by hand"
         r["checked"] = TODAY
         tally[r["status"]] += 1
 
@@ -165,7 +174,7 @@ def fetch(minutes):
     if folder.exists():
         (folder / "READY").touch()
     print(f"missing-sources: {len(todo)} to try; {tally['staged']} staged, {tally['open']} failed once, "
-          f"{tally['not available']} not available, {len(todo) - sum(tally.values())} untried" + (" (archive refusing)" if refused >= 3 else ""))
+          f"{tally['by hand']} to look at by hand, {tally['not available']} not available, {len(todo) - sum(tally.values())} untried" + (" (archive refusing)" if refused >= 3 else ""))
 
 
 def add(path):
