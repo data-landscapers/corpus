@@ -3,9 +3,9 @@ title: Cape Verde — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: CPV
-ledger_rows: 33
+ledger_rows: 36
 not_held: 19
-record: 6c0b98e17f18
+record: 7a09c2670d8b
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -91,6 +91,14 @@ Cape Verde's CV-Fact verification centre identified more than 50 suspected disin
 **[Hélio Varela alerta para redução de quase metade da verba destinada ao sector digital](https://www.inforpress.cv/pt/helio-varela-alerta-para-reducao-de-quase-metade-da-verba-destinada-ao-sector-digital)** — Inforpress, 23 December 2026
 
 A Cabo Verdean systems engineer says the 2027 budget nearly halves digital funding. He also says the National Cybersecurity Council and incident response bodies provided for in law are not yet operating.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Lei n.º 3/XI/2026 — Orçamento do Estado para 2027 (artigos sobre serviços digitais e transição digital)](https://boe.incv.cv/Bulletins/View?id=115531)** — Imprensa Nacional de Cabo Verde, Boletim Oficial, 31 December 2026
+
+Enacted text: 25% of public digital-services buying reserved for tech start-ups; e-invoicing tax relief.
 
 </div>
 
@@ -424,6 +432,14 @@ Summarised under [Cybersecurity](#cybersecurity).
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Cabo Verde suspende Cadastro Social após incidente de cibersegurança](https://www.noticiasaominuto.com/tech/3106720/governo-de-cabo-verde-suspende-cadastro-social-apos-incidente)** — Notícias ao Minuto (Lusa), 30 December 2026
+
+Suspended registry covered 324,479 people in 91,663 households, about 59% of the population (September).
+
+</div>
+
 </div>
 
 ### Sectoral management information systems
@@ -451,6 +467,20 @@ Cabo Verde's immigration authority and labour directorate signed a service-level
 **[Educação de Jovens e Adultos passa a integrar plataforma SIGE](https://radioeducativa.gov.cv/noticias/426)** — Rádio Educativa (Cabo Verde), 28 December 2026
 
 Cabo Verde has started adding youth and adult education to its school management system, SIGE. Work began in São Vicente and Porto Novo, where teachers have been trained.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic invoicing and the standard audit file for tax</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Lei n.º 3/XI/2026 — Orçamento do Estado para 2027 (artigos sobre serviços digitais e transição digital)](https://boe.incv.cv/Bulletins/View?id=115531)** — Imprensa Nacional de Cabo Verde, Boletim Oficial, 31 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
 
 </div>
 
@@ -571,6 +601,34 @@ UNDP announced 26 UN teams for the third cohort of its SDG Blockchain Accelerato
 **[Innova3 project connects Canary Islands and West African businesses with €2.64 million](https://lavozcanaria.com/en/gran-canaria/santa-cruz-de-tenerife/innova3-project-connects-canary-islands-and-west-african-businesses-with-264-million)** — La Voz Canaria, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GMB/GMB-monthly.html" title="GMB">Gambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a>
 
 The Innova3 project, led by Proexca, held its launch meeting on 17 December 2026. It has €2.64 million over 42 months and plans pilot projects in Cape Verde, Gambia and Senegal, plus an AI platform for finding tenders.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Co-financed digitalisation diagnostics for micro and small firms (Pró-Empresa)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Lei n.º 3/XI/2026 — Orçamento do Estado para 2027 (artigos sobre serviços digitais e transição digital)](https://boe.incv.cv/Bulletins/View?id=115531)** — Imprensa Nacional de Cabo Verde, Boletim Oficial, 31 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital-services set-aside for Cabo Verdean technology startups</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Lei n.º 3/XI/2026 — Orçamento do Estado para 2027 (artigos sobre serviços digitais e transição digital)](https://boe.incv.cv/Bulletins/View?id=115531)** — Imprensa Nacional de Cabo Verde, Boletim Oficial, 31 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
 
 </div>
 
