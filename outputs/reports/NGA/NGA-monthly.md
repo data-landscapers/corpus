@@ -3,9 +3,9 @@ title: Nigeria — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: NGA
-ledger_rows: 223
+ledger_rows: 226
 not_held: 7
-record: bb7fc6947bdc
+record: 8a09966207ff
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -133,6 +133,20 @@ Nigeria's NITDA proposed a permanent, voluntary and advisory platform for the he
 **[NITDA Moves To Establish Permanent ICT Coordination Platform Across MDAs](https://www.cyberera.com.ng/nitda-moves-to-establish-permanent-ict-coordination-platform-across-mdas/)** — Cyberera, 20 December 2026
 
 Nigeria's NITDA proposed in December 2026 a permanent platform for heads of ICT departments in federal ministries, departments and agencies. NITDA would act as secretariat, with the aim of curbing fragmented digital-government initiatives.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National EdTech Strategy 2026-2030</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Supporting Nigeria's National Edtech Strategy - Completion Note](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/099823112182634938)** — World Bank, 31 December 2026
+
+World Bank note on the EdTech Strategy: coordinating lead and first workplan funding still to be settled.
 
 </div>
 
@@ -358,9 +372,33 @@ Nigeria's central bank will enforce its 1 January 2027 deadline for keeping paym
 
 <div class="bulletin-item" markdown="1">
 
+**[CBN gives banks till September 2027 to move transaction data home](https://techcabal.com/2026/12/31/cbn-data-localisation-extension-2027/)** — TechCabal, 31 December 2026
+
+Names circular PSS/DIR/PUB/CIR/001/005 of 31 December; data-centre visits of 22 December preceded extension.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[CBN Grants Conditional Extension of Data Localisation Deadline to September 30, 2027](https://www.cbn.gov.ng/Out/2026/CCD/CBN%20Press%20Release%20%28Data%20Localisation%29%20-%20Final.pdf)** — Central Bank of Nigeria, 31 December 2026
+
+CBN statement: localisation deadline moves to 30 September 2027; checks and sanctions from 1 October.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
 **[CBN shifts local data storage deadline for banks, fintechs to September 2027](https://thesun.ng/cbn-shifts-local-data-storage-deadline-for-banks-fintechs-to-september-2027)** — The Sun Nigeria, 31 December 2026
 
 Nigeria's central bank moved its deadline for storing payment transaction data in the country from 1 January to 30 September 2027. The localisation requirement itself is unchanged.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Extension of Compliance Deadline for the Localization of Payment Transaction Data (PSS/DIR/PUB/CIR/001/005)](https://www.cbn.gov.ng/Out/2026/CCD/Extension%20of%20Compliance%20Deadline%20for%20the%20Localization%20of%20Payment%20Transaction%20Data.pdf)** — Central Bank of Nigeria, 31 December 2026
+
+Circular extends payment-data localisation to 30 September 2027 on eight conditions, including no new offshore hosting.
 
 </div>
 
@@ -2434,6 +2472,44 @@ Summarised under [Sectoral management information systems](#sectoral-management-
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Federal government website scorecard</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria Digital Government Outlook 2027](https://govtechafrica.com/reports/nigeria-digital-government-outlook-2027.pdf)** — Govtech Africa, 1 December 2026
+
+Outlook expects uneven 2027 gains; 329 federal websites average 43.8 of 100 in the BPSR assessment.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Defence Ministry tops FG’s 2026 website rankings as 291 MDAs fall below established standard](https://thenationonlineng.net/defence-ministry-tops-fgs-2026-website-rankings-as-291-mdas-fall-below-established-standard/)** — The Nation, 22 December 2026
+
+Nigeria's 2026 scorecard of federal websites found 291 of 324 ministries and agencies below the set standard. About 66% scored zero on data protection, mostly for lacking adequate privacy notices.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nigeria’s digital government: Websites expand, but accessibility and security remain challenges](https://sundiatapost.com/nigerias-digital-government-websites-expand-but-accessibility-and-security-remain-challenges/)** — SundiataPost, 30 December 2026
+
+Criterion averages out of 4: data protection 0.74, accessibility 0.70, security 2.38, availability 3.68.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[329 FG Websites Score 43.8% in Digital Performance Assessment](https://guardian.ng/technology/329-fg-websites-score-43-8-in-digital-performance-assessment/)** — The Guardian Nigeria, 31 December 2026
+
+329 federal websites average 43.8%; usability, accessibility and visible data protection score 0.7 of 4.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">PenCas pension contributor administration system</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2782,20 +2858,6 @@ Nigeria's Chartered Institute of Taxation and Mazars Innovation Technologies sig
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Federal government website scorecard</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Defence Ministry tops FG’s 2026 website rankings as 291 MDAs fall below established standard](https://thenationonlineng.net/defence-ministry-tops-fgs-2026-website-rankings-as-291-mdas-fall-below-established-standard/)** — The Nation, 22 December 2026
-
-Nigeria's 2026 scorecard of federal websites found 291 of 324 ministries and agencies below the set standard. About 66% scored zero on data protection, mostly for lacking adequate privacy notices.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">NPF Vigilant fraud reporting app</p>
 
 <div class="bulletin-item" markdown="1">
@@ -2817,6 +2879,14 @@ Nigeria's police spokesperson said on 22 December 2026 that the NPF Vigilant App
 **[Customs Unveils SCADS To Strengthen E-Commerce Oversight, Trade Security](https://kapitalfm.gov.ng/2026/12/23/customs-unveils-scads-to-strengthen-e-commerce-oversight-trade-security/)** — Kapital FM, 23 December 2026
 
 Nigeria's customs service has unveiled a digital advance declaration system covering e-commerce parcels, passenger baggage and SIM-enabled devices. An official said the baggage module raised more than N5 billion from about 1,400 declarations in three months.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[NCS launches platform to strengthen e-commerce oversight](https://punchng.com/ncs-launches-platform-to-strengthen-e-commerce-oversight/)** — The Punch, 30 December 2026
+
+SCADS identifies users by TIN, NIN or passport; postal service API integration logged 1,000-plus test declarations.
 
 </div>
 
@@ -2937,6 +3007,20 @@ Osun State's governor has ordered electronic registration of all commercial tran
 **[Gombe judiciary introduces E-affidavit platform to end queues, curb fraud](https://www.vanguardngr.com/2026/12/gombe-judiciary-introduces-e-affidavit-platform-to-end-queues-curb-fraud/)** — Vanguard, 25 December 2026
 
 The Gombe State Judiciary in Nigeria introduced an electronic affidavit platform in December 2026. Accredited law firms and business centres start applications, Commissioners for Oaths approve them remotely, and QR codes allow verification.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Abuja Municipal Area Council revenue automation system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[AMAC Chairman Unveils AMAC Revenue Automation for 2027](https://von.gov.ng/amac-chairman-unveils-amac-revenue-automation-for-2027/)** — Voice of Nigeria, 1 January 2027
+
+Abuja Municipal Area Council says taxes, levies and permits will be paid only electronically from 2027.
 
 </div>
 
@@ -3534,6 +3618,20 @@ SBTS Group and the Digital Bridge Institute graduated the first two cohorts of a
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Galaxy Backbone and Apolitical AI readiness programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Galaxy Backbone, Apolitical, Train Civil Servants in AI Readiness](https://von.gov.ng/galaxy-backbone-apolitical-train-civil-servants-in-ai-readiness/)** — Voice of Nigeria, 31 December 2026
+
+Pilot reaches its target of 2,500 public officials trained in AI through the Government AI Campus.
+
+</div>
+
+</div>
+
 ### Research institutions
 
 <div class="monthly-story" markdown="1">
@@ -3578,11 +3676,27 @@ Nigeria's Federal Ministry of Education announced the National Academic Publicat
 
 <p class="monthly-story__name">Accessibility of public digital platforms</p>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Nigeria Digital Government Outlook 2027](https://govtechafrica.com/reports/nigeria-digital-government-outlook-2027.pdf)** — Govtech Africa, 1 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
+
+</div>
+
 <div class="bulletin-item" markdown="1">
 
 **[CITAD on website accessibility](https://www.thisdaylive.com/2026/12/10/citad-urges-govs-to-make-websites-accessible-to-persons-with-disabilities/)** — THISDAY, 10 December 2026
 
 The Centre for Information Technology and Development assessed 151 Nigerian government and public-institution websites for access by people with disabilities. It found nearly 90% were not adequately accessible, with an average score of 57.3%.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Nigeria’s digital government: Websites expand, but accessibility and security remain challenges](https://sundiatapost.com/nigerias-digital-government-websites-expand-but-accessibility-and-security-remain-challenges/)** — SundiataPost, 30 December 2026
+
+Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 
 </div>
 
