@@ -3,9 +3,9 @@ title: Cote d'Ivoire — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: CIV
-ledger_rows: 89
-not_held: 9
-record: 499be2df8015
+ledger_rows: 118
+not_held: 7
+record: b47ad322467e
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -35,6 +35,10 @@ record: 499be2df8015
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
+<a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#legislation-and-regulation">Legislation and regulation</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
@@ -43,6 +47,38 @@ record: 499be2df8015
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
+
+### Strategies, plans and policies
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital transformation strategy 2025-2035</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Annexe 4 : Documents de programmation pluriannuelle des dépenses et projets annuels de performance (DPPD-PAP) 2027-2029](https://www.dgbf.ci/wp-content/uploads/2026/12/Annexe-4-DPPD-PAP-2027-2029-N.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Programme budgets 2027-2029; digital ministry shows five programmes, one supporting the cybersecurity agency.
+
+</div>
+
+</div>
+
+### Legislation and regulation
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Control of telecoms and electronic-money flows (ordonnance 2019-495)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Annexe 1 : Annexe fiscale 2027](https://www.dgbf.ci/wp-content/uploads/2026/12/Annexe-1-Annexe-fiscale-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+2027 tax measures: wider e-invoicing, new telecoms and mobile-money tax split, electronic-flow controls.
+
+</div>
+
+</div>
 
 ### Data protection
 
@@ -261,6 +297,8 @@ The UN Development Programme trained about 80 young people from eleven Sahel and
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
 <a href="#domestic-budget-appropriations-and-expenditure">Domestic budget appropriations and expenditure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#financial-sustainability">Financial sustainability</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#new-investments">New investments</a>
 </nav>
 
@@ -278,6 +316,140 @@ On 10 December 2026 a Senate committee in Côte d'Ivoire unanimously adopted the
 
 </div>
 
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Annexe 4 : Documents de programmation pluriannuelle des dépenses et projets annuels de performance (DPPD-PAP) 2027-2029](https://www.dgbf.ci/wp-content/uploads/2026/12/Annexe-4-DPPD-PAP-2027-2029-N.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Loi de Finances n° 2026-888 du 21 décembre 2026 portant Budget de l'Etat pour l'année 2027](https://www.dgbf.ci/wp-content/uploads/2026/12/Loi-de-Finances-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Côte d'Ivoire enacted its FY2027 budget, Loi de finances n° 2026-888 of 21 December 2026, 622 pp.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Levy share of the digital ministry vote</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Loi de Finances n° 2026-888 du 21 décembre 2026 portant Budget de l'Etat pour l'année 2027](https://www.dgbf.ci/wp-content/uploads/2026/12/Loi-de-Finances-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Published accounts of the universal service fund</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Annexe 9 : Situation économique et financière des sociétés du portefeuille de l'Etat, exercice 2025, et concours financiers de l'Etat 2024-2027](https://www.dgbf.ci/wp-content/uploads/2026/12/Annexe-9-Situation-Economique-et-Financiere-des-Societes-du-Portefeuille-de-lEtat-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Côte d'Ivoire state-owned company report for 2025, annexed to the 2027 finance law, with State support 2024-2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Loi n° 2026-886 du 21 décembre 2026 portant règlement du Budget de l'Etat pour l'année 2025](https://www.dgbf.ci/wp-content/uploads/2026/12/Loi-de-Reglement-pour-lannee-2025.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Côte d'Ivoire settlement law n° 2026-886 closes the 2025 budget, ratifying supplementary credits and outturn.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Telecoms regulation levy programme</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Loi de Finances n° 2026-888 du 21 décembre 2026 portant Budget de l'Etat pour l'année 2027](https://www.dgbf.ci/wp-content/uploads/2026/12/Loi-de-Finances-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Loi n° 2026-886 du 21 décembre 2026 portant règlement du Budget de l'Etat pour l'année 2025](https://www.dgbf.ci/wp-content/uploads/2026/12/Loi-de-Reglement-pour-lannee-2025.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Universal service levy programme</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Loi de Finances n° 2026-888 du 21 décembre 2026 portant Budget de l'Etat pour l'année 2027](https://www.dgbf.ci/wp-content/uploads/2026/12/Loi-de-Finances-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Loi n° 2026-886 du 21 décembre 2026 portant règlement du Budget de l'Etat pour l'année 2025](https://www.dgbf.ci/wp-content/uploads/2026/12/Loi-de-Reglement-pour-lannee-2025.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
+
+</div>
+
+</div>
+
+### Financial sustainability
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cyber-security agency's share of the telecoms and money-transfer tax</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Annexe 1 : Annexe fiscale 2027](https://www.dgbf.ci/wp-content/uploads/2026/12/Annexe-1-Annexe-fiscale-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Loi de Finances n° 2026-888 du 21 décembre 2026 portant Budget de l'Etat pour l'année 2027](https://www.dgbf.ci/wp-content/uploads/2026/12/Loi-de-Finances-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Financing split of the digital ministry's 2027 investment</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Annexe 4 : Documents de programmation pluriannuelle des dépenses et projets annuels de performance (DPPD-PAP) 2027-2029](https://www.dgbf.ci/wp-content/uploads/2026/12/Annexe-4-DPPD-PAP-2027-2029-N.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
 </div>
 
 ### New investments
@@ -291,6 +463,64 @@ On 10 December 2026 a Senate committee in Côte d'Ivoire unanimously adopted the
 **[Stronger Site Economics Have Not Yet Closed the Financing Gap for Rural 4G](https://techafricanews.com/2026/12/01/stronger-site-economics-have-not-yet-closed-the-financing-gap-for-rural-4g/)** — Tech Africa News, 1 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CMR/CMR-monthly.html" title="CMR">Cameroon</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a>
 
 NuRAN Wireless reported in a Form 6-K of 12 November 2026 that rural 2G-to-4G upgrades raised pilot-site revenue by up to 40%. On 27 November 2026 the AFRIGREEN Debt Impact Fund committee approved a senior secured facility of up to EUR 10 million. It is for solar and storage at sites in Cote d'Ivoire used by MTN. Signing is targeted for January 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital transformation and health security project (PRTDS)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Loi de Finances n° 2026-888 du 21 décembre 2026 portant Budget de l'Etat pour l'année 2027](https://www.dgbf.ci/wp-content/uploads/2026/12/Loi-de-Finances-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">E-government strengthening support project (PARAE)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Annexe 4 : Documents de programmation pluriannuelle des dépenses et projets annuels de performance (DPPD-PAP) 2027-2029](https://www.dgbf.ci/wp-content/uploads/2026/12/Annexe-4-DPPD-PAP-2027-2029-N.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Loi de Finances n° 2026-888 du 21 décembre 2026 portant Budget de l'Etat pour l'année 2027](https://www.dgbf.ci/wp-content/uploads/2026/12/Loi-de-Finances-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">World Bank inclusive digitalisation programme</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Annexe 4 : Documents de programmation pluriannuelle des dépenses et projets annuels de performance (DPPD-PAP) 2027-2029](https://www.dgbf.ci/wp-content/uploads/2026/12/Annexe-4-DPPD-PAP-2027-2029-N.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Loi de Finances n° 2026-888 du 21 décembre 2026 portant Budget de l'Etat pour l'année 2027](https://www.dgbf.ci/wp-content/uploads/2026/12/Loi-de-Finances-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
 
 </div>
 
@@ -339,6 +569,42 @@ NuRAN Wireless said on 17 December 2026 that it had added eight 2G/4G towers in 
 **[MTN Côte d’Ivoire, premier opérateur à lancer officiellement la 5G en Côte d’Ivoire](https://www.linfodrome.com/high-tech/128692-mtn-cote-d-ivoire-premier-operateur-a-lancer-officiellement-la-5g-en-cote-d-ivoire)** — Linfodrome, 11 December 2026
 
 MTN Côte d'Ivoire launched 5G officially on 11 December 2026, the first operator in the country to do so. It is available in 19 cities, including Abidjan, Bouaké and Yamoussoukro, and the rollout will widen in the coming weeks.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">IP communication network of the public administration</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Annexe 9 : Situation économique et financière des sociétés du portefeuille de l'Etat, exercice 2025, et concours financiers de l'Etat 2024-2027](https://www.dgbf.ci/wp-content/uploads/2026/12/Annexe-9-Situation-Economique-et-Financiere-des-Societes-du-Portefeuille-de-lEtat-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Loi de Finances n° 2026-888 du 21 décembre 2026 portant Budget de l'Etat pour l'année 2027](https://www.dgbf.ci/wp-content/uploads/2026/12/Loi-de-Finances-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National broadband network (RNHD)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Annexe 4 : Documents de programmation pluriannuelle des dépenses et projets annuels de performance (DPPD-PAP) 2027-2029](https://www.dgbf.ci/wp-content/uploads/2026/12/Annexe-4-DPPD-PAP-2027-2029-N.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -440,6 +706,48 @@ West and Central African port officials drafted port cybersecurity roadmaps at a
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cybersecurity agency appropriations</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Loi de Finances n° 2026-888 du 21 décembre 2026 portant Budget de l'Etat pour l'année 2027](https://www.dgbf.ci/wp-content/uploads/2026/12/Loi-de-Finances-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Finance-ministry information-system security appropriations</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Loi de Finances n° 2026-888 du 21 décembre 2026 portant Budget de l'Etat pour l'année 2027](https://www.dgbf.ci/wp-content/uploads/2026/12/Loi-de-Finances-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">CI-CERT national incident response centre</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Alerte cybersécurité : fraudes financières sur mobile, protégez vos comptes et vos téléphones](https://www.anssi.ci/actualites/alerte-cybersecurite-fraudes-financieres/)** — ANSSI Côte d’Ivoire (CI-CERT), 31 December 2026
+
+Fake agents, SMS links and Android malware that takes over phones; report to signalement.anssi.gouv.ci.
+
+</div>
+
+</div>
+
 ## DPI
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under DPI">
@@ -486,6 +794,42 @@ AfCFTA Secretary-General Wamkele Mene visited Côte d'Ivoire's commerce ministry
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UXP interoperability platform</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Annexe 4 : Documents de programmation pluriannuelle des dépenses et projets annuels de performance (DPPD-PAP) 2027-2029](https://www.dgbf.ci/wp-content/uploads/2026/12/Annexe-4-DPPD-PAP-2027-2029-N.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Loi de Finances n° 2026-888 du 21 décembre 2026 portant Budget de l'Etat pour l'année 2027](https://www.dgbf.ci/wp-content/uploads/2026/12/Loi-de-Finances-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">West African police information system appropriation</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Loi de Finances n° 2026-888 du 21 décembre 2026 portant Budget de l'Etat pour l'année 2027](https://www.dgbf.ci/wp-content/uploads/2026/12/Loi-de-Finances-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
+
+</div>
+
+</div>
+
 ### Digital Identity and CRVS
 
 <div class="monthly-story" markdown="1">
@@ -525,6 +869,20 @@ Côte d'Ivoire's civil registry and identification office presented an online pl
 **[Côte d’Ivoire : L’ONECI poursuit la digitalisation de l’identité ivoirienne à l’ère du tout numérique](https://www.linfodrome.com/politique/128873-cote-d-ivoire-l-oneci-fait-entrer-l-identite-ivoirienne-dans-l-ere-du-numerique)** — Linfodrome, 16 December 2026
 
 At a media workshop, Côte d'Ivoire's national identity office, ONECI, described identity-check APIs and a verification terminal for third parties. It also described online birth extracts and the CIV Trust app.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Population identification appropriation</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Loi de Finances n° 2026-888 du 21 décembre 2026 portant Budget de l'Etat pour l'année 2027](https://www.dgbf.ci/wp-content/uploads/2026/12/Loi-de-Finances-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
 
 </div>
 
@@ -722,6 +1080,34 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Electronic-only filing of financial statements</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Annexe 1 : Annexe fiscale 2027](https://www.dgbf.ci/wp-content/uploads/2026/12/Annexe-1-Annexe-fiscale-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Taxpayer register and the taxpayer account number</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Annexe 1 : Annexe fiscale 2027](https://www.dgbf.ci/wp-content/uploads/2026/12/Annexe-1-Annexe-fiscale-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">National register of digital startups (INSN-CI)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -814,6 +1200,34 @@ Côte d'Ivoire finished training asset managers on the asset-tracking module of 
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Electronic invoicing and digital VAT control</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Annexe 1 : Annexe fiscale 2027](https://www.dgbf.ci/wp-content/uploads/2026/12/Annexe-1-Annexe-fiscale-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Single public finance management system (SUGEFP)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Annexe 9 : Situation économique et financière des sociétés du portefeuille de l'Etat, exercice 2025, et concours financiers de l'Etat 2024-2027](https://www.dgbf.ci/wp-content/uploads/2026/12/Annexe-9-Situation-Economique-et-Financiere-des-Societes-du-Portefeuille-de-lEtat-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
+
+</div>
+
+</div>
+
 ### Other GovTech and e-Gov
 
 <div class="monthly-story" markdown="1">
@@ -897,6 +1311,34 @@ Summarised under [Registries](#registries).
 **[Côte d’Ivoire-AIP / La DGE forme les acteurs du vivrier marchand à l’appropriation d’une solution digitale du parcours d’activité - AIP - Agence Ivoirienne de Presse](https://www.aip.ci/cote-divoire-aip-la-dge-forme-les-acteurs-du-vivrier-marchand-a-lappropriation-dune-solution-digitale-du-parcours-dactivite/)** — Agence Ivoirienne de Presse, 18 December 2026
 
 Côte d'Ivoire's employment directorate and the universal service agency ANSUT introduced food-crop traders to JULABA, a digital activity tool, on 17 December 2026. Operational deployment is due from 2027 as part of the strategy to formalise the economy.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Consular affairs management system (SIGAC)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Annexe 9 : Situation économique et financière des sociétés du portefeuille de l'Etat, exercice 2025, et concours financiers de l'Etat 2024-2027](https://www.dgbf.ci/wp-content/uploads/2026/12/Annexe-9-Situation-Economique-et-Financiere-des-Societes-du-Portefeuille-de-lEtat-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Government software licence appropriation</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Loi de Finances n° 2026-888 du 21 décembre 2026 portant Budget de l'Etat pour l'année 2027](https://www.dgbf.ci/wp-content/uploads/2026/12/Loi-de-Finances-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
 
 </div>
 
@@ -1076,6 +1518,20 @@ Côte d'Ivoire's agricultural research and advisory fund, FIRCA, signed a partne
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">AI strategy financing</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Loi de Finances n° 2026-888 du 21 décembre 2026 portant Budget de l'Etat pour l'année 2027](https://www.dgbf.ci/wp-content/uploads/2026/12/Loi-de-Finances-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
+
+</div>
+
+</div>
+
 ### ICT Industry
 
 <div class="monthly-story" markdown="1">
@@ -1129,6 +1585,20 @@ Enabel opened a EUR 200,000 call for programmes supporting circular economy busi
 **[Omni acquires Nigerian startup Pika Insights to unlock data from informal retailers](https://techcabal.com/2026/12/21/omni-acquires-lagos-based-pika-insights/)** — TechCabal, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
 
 Omni, a business-to-business commerce company in Nigeria, Ghana and Côte d'Ivoire, has bought Lagos startup Pika Insights for an undisclosed sum. Pika's tools record sales by informal retailers. The deal was announced on 21 December 2026.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Results of state-portfolio telecoms, technology and post companies</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Annexe 9 : Situation économique et financière des sociétés du portefeuille de l'Etat, exercice 2025, et concours financiers de l'Etat 2024-2027](https://www.dgbf.ci/wp-content/uploads/2026/12/Annexe-9-Situation-Economique-et-Financiere-des-Societes-du-Portefeuille-de-lEtat-2027.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Summarised under [Domestic budget appropriations and expenditure](#domestic-budget-appropriations-and-expenditure).
 
 </div>
 
@@ -1394,6 +1864,20 @@ Côte d'Ivoire's identification office ONECI dismissed agents in Abengourou who 
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Subsidised smartphone access programme (PASS)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Annexe 4 : Documents de programmation pluriannuelle des dépenses et projets annuels de performance (DPPD-PAP) 2027-2029](https://www.dgbf.ci/wp-content/uploads/2026/12/Annexe-4-DPPD-PAP-2027-2029-N.pdf)** — Ministère de l'Economie, des Finances et du Budget, 21 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Phone ownership and phone internet use (Afrobarometer)</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -1521,6 +2005,20 @@ Côte d'Ivoire approved the final results of its 2026 Multiple Indicator Cluster
 **[Côte d’Ivoire-AIP/ Foncier rural : l’AFOR lance un géoportail pour vérifier en ligne les certificats fonciers - AIP - Agence Ivoirienne de Presse](https://www.aip.ci/cote-divoire-aip-foncier-rural-lafor-lance-un-geoportail-pour-verifier-en-ligne-les-certificats-fonciers/)** — Agence Ivoirienne de Presse, 18 December 2026
 
 Côte d'Ivoire's rural land agency has opened a public geoportal at geoportail.afor.ci (reported 18 December 2026). Users can check the status of land certificates and locate certified rural parcels.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National council of geomatics experts and professionals (CNEP-GEO)</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le CNTIG dresse un bilan 2026 marqué par la transformation digitale et le rayonnement international](https://www.aip.ci/cote-divoire-aip-le-cntig-dresse-un-bilan-2026-marque-par-la-transformation-digitale-et-le-rayonnement-international/)** — Agence Ivoirienne de Presse, 30 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a>
+
+2026 review: WALISE platform for Guinea, transport data system, drone training for finance controllers.
 
 </div>
 
