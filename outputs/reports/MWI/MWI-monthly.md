@@ -1,14 +1,14 @@
 ---
-title: Malawi — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Malawi — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: MWI
-ledger_rows: 92
+ledger_rows: 58
 not_held: 26
-record: bc612554a108
+record: 419283524100
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -20,8 +20,6 @@ record: bc612554a108
 <a href="#ict-infrastructure">ICT Infrastructure</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#dpi">DPI</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#digitalisation">Digitalisation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#technology">Technology</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
@@ -35,48 +33,14 @@ record: bc612554a108
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
-<a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#regional-collaboration">Regional collaboration</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
-### Strategies, plans and policies
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Malawi Police Service Strategic Development Plan 2026-2031</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mukhito backs digital overhaul of Malawi Police](https://www.nyasatimes.com/mukhito-backs-digital-overhaul-of-malawi-police/)** — Nyasa Times, 23 November 2026
-
-The Malawi Police Service launched its 2026-2031 Strategic Development Plan in Lilongwe, as reported on 23 November 2026. The plan proposes point-of-sale machines for paying traffic fines at the roadside. It also proposes 1,000 more CCTV cameras nationwide and 8,000 additional officers over five years.
-
-</div>
-
-</div>
-
 ### Legislation and regulation
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Regulatory framework against online audiovisual piracy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[MACRA Develops New Regulatory Framework to Tackle Online Audiovisual Piracy](https://techafricanews.com/2026/11/18/malawi-develops-new-regulatory-framework-to-tackle-online-audiovisual-piracy/)** — Tech Africa News, 18 November 2026
-
-Malawi's regulator MACRA has begun work on a framework against online audiovisual piracy, based on blocking by IP address, URL and domain name. It follows a stakeholder meeting held with technical help from MultiChoice and CANAL+, and a task force has been set up to refine it. No draft has been published.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -124,20 +88,6 @@ Malawi's communications regulator, MACRA, reported a K22 billion dividend to gov
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Draft Data Protection Regulations, Guidelines and Registration Fees</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[DPA Reviews Proposed Data Protection Registration Fees](https://www.dpa.mw/dpa-reviews-proposed-data-protection-registration-fees/)** — Data Protection Authority (MACRA), Malawi, 11 November 2026
-
-Malawi's Data Protection Authority, MACRA, reviewed proposed registration fees for major data controllers and processors at a workshop in Blantyre, reported on 11 November 2026. The proposal weighs annual revenue and the number of data subjects, replacing a revenue-only model. Fees of K50,000 to K7 million are expected to take effect on 4 January 2027.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">United States bilateral health agreement and its data-sharing agreement</p>
 
 <div class="bulletin-item" markdown="1">
@@ -177,22 +127,6 @@ UNICEF said children from seven Southern African countries presented recommendat
 **[Maseru Declaration: nine SADC countries pledge to protect children online](https://lesothotribune.co.ls/maseru-declaration-sadc-child-online-protection/)** — Lesotho Tribune, 13 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/LSO/LSO-monthly.html" title="LSO">Lesotho</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BWA/BWA-monthly.html" title="BWA">Botswana</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MOZ/MOZ-monthly.html" title="MOZ">Mozambique</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
 
 Nine southern African countries signed the Maseru Declaration on protecting children online, at a meeting on 4 and 5 December 2026. It calls for stronger laws, accountable technology companies and easier ways for children to report abuse.
-
-</div>
-
-</div>
-
-### Public debate and participation in policymaking
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Open Government Partnership National Action Plan 2025-2028</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[MALAWI LAUNCHES 2026–2029 OPEN GOVERNMENT PARTNERSHIP NATIONAL ACTION PLAN](https://www.malawivoice.com/2026/11/18/malawi-launches-2026-2029-open-government-partnership-national-action-plan/)** — Malawi Voice, 18 November 2026
-
-Malawi launched its 2026-2029 Open Government Partnership National Action Plan in Lilongwe on 18 November 2026. Justice Minister Charles Mhango presented it. It has 11 commitments across five areas, including anti-corruption, fiscal openness and digital governance.
 
 </div>
 
@@ -278,120 +212,6 @@ A Xinhua review dated December 2026 says Malawi and China signed a 300 million y
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Airtel Malawi 5G sites in service</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Airtel Malawi Invests MWK81 Billion in Network Expansion as Data Traffic Surges](https://techafricanews.com/2026/11/06/airtel-malawi-invests-mwk81-billion-in-network-expansion-as-data-traffic-surges/)** — Tech Africa News, 6 November 2026
-
-Airtel Malawi told Parliament's communications committee on 3 November 2026 that it had invested nearly MWK81 billion in the network over ten months. It reported 275 new towers in twelve months, 5G on 123 towers, about 2,800 km of fibre and 87% population coverage (company figures). It named foreign-exchange shortages and diesel for 315 off-grid sites as constraints.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Paratus Malawi Starlink enterprise connectivity</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Paratus Group Launches in Malawi with Starlink Enterprise Connectivity Services](https://techafricanews.com/2026/11/12/paratus-group-launches-malawi-starlink-enterprise-connectivity-services/)** — Tech Africa News, 12 November 2026
-
-Paratus Group has launched in Malawi, its 16th market in sub-Saharan Africa, Tech Africa News reported on 12 November 2026. Paratus will first sell Starlink enterprise connectivity to businesses and organisations in Lilongwe, Blantyre and Mzuzu. Local technical partners are to install within 24 to 48 hours.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Mobile network quality-of-service compliance</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Malawi's Telecom Regulator Faces Scrutiny Over Mobile Money Fraud and Network Quality](https://www.ecofinagency.com/news-digital/1611-60854-malawi-s-telecom-regulator-faces-scrutiny-over-mobile-money-fraud-and-network-quality)** — Ecofin Agency, 16 November 2026
-
-Malawian MPs are questioning the telecom regulator MACRA, Ecofin Agency reported on 16 November 2026. The scrutiny covers mobile money fraud and network quality. About 27,000 fraud cases were recorded from January to August 2024.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SES and ITU Partner2Connect satellite school connectivity</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[SES expands rural school connectivity](https://itweb.africa/article/ses-expands-rural-school-connectivity/WnpNgq21E5EMVrGd)** — ITWeb Africa, 17 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a>
-
-SES and the ITU's Partner2Connect coalition plan to connect 30 rural schools in Malawi, Burundi, Zambia and Zimbabwe by satellite by the end of 2026. The schools have an estimated 20,000 to 30,000 students and teachers. The schools form part of SES's pledge to connect 100 schools worldwide.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Schools with limited or no internet access</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Le satellite pour ouvrir l'accès aux ressources numériques dans 30 écoles africaines](https://www.wearetech.africa/fr/fils/actualites/tech/le-satellite-pour-ouvrir-lacces-aux-ressources-numeriques-dans-30-ecoles-africaines)** — wearetech.africa, 19 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BDI/BDI-monthly.html" title="BDI">Burundi</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZWE/ZWE-monthly.html" title="ZWE">Zimbabwe</a>
-
-SES, the satellite operator, plans to connect 30 schools in Malawi, Burundi, Zambia and Zimbabwe by the end of 2026, under the ITU's Partner2Connect coalition. The project is to reach 20,000 to 30,000 pupils and teachers. In Malawi, 214 of 7,117 primary schools had an internet connection in the 2023/24 school statistics.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital Malawi Acceleration Project</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Initial Project Information Document: Digital Malawi Acceleration Project (P505095), Additional Financing 1](https://documents.worldbank.org/curated/en/099112026094035209/pdf/P505095-8f929f80-0452-498e-9c16-79247aa143f8.pdf)** — World Bank, 20 November 2026
-
-A World Bank project document of 20 November 2026 proposes US$70 million in additional IDA financing for the Digital Malawi Acceleration Project. It would bring total funding to US$140 million. The project's first phase was approved at US$70 million against an appraisal of US$150 million.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Updated Project Information Document: Digital Malawi Acceleration Project (DMAP) (P505095), Additional Financing Request 1](https://documents1.worldbank.org/curated/en/099120926063587420/pdf/P505095-5ee41405-43b2-4deb-b09b-96a01b22effa.pdf)** — World Bank, 9 December 2026
-
-The World Bank's updated project document of 9 December 2026 sets out US$70m of additional financing for the Digital Malawi Acceleration Project, shown as an IDA grant. It would connect 500 more government sites and 2,000 schools.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[World Bank project record P520244: Digital Malawi Acceleration Project, approved 23 December 2026](https://projects.worldbank.org/en/projects-operations/project-detail/P520244)** — World Bank, 23 December 2026
-
-The World Bank approved additional financing for the Digital Malawi Acceleration Project on 23 December 2026. The project record shows an IDA commitment of US$70 million.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Additional mobile operator licensing round</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Malawi Considers New Mobile Network Operator to Boost Competition](https://techafricanews.com/2026/11/26/malawi-considers-new-mobile-network-operator-to-boost-competition/)** — Tech Africa News, 26 November 2026
-
-Malawi's ICT minister, Shadric Namalomba, said the government is exploring the entry of a new mobile network operator to increase competition. The regulator MACRA and the Malawi University of Business and Applied Sciences have researched market competitiveness. MACRA plans an investor workshop in early 2027 on spectrum management, national roaming and infrastructure sharing.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">NEC Africa fixed-wireless 4G and 5G expansion programme</p>
 
 <div class="bulletin-item" markdown="1">
@@ -408,11 +228,11 @@ NEC Africa says it has agreed a R9 million 4G and 5G fixed-wireless expansion fo
 
 <p class="monthly-story__name">Communication tower programme</p>
 
-<div class="bulletin-item bulletin-item--xref" markdown="1">
+<div class="bulletin-item" markdown="1">
 
 **[Updated Project Information Document: Digital Malawi Acceleration Project (DMAP) (P505095), Additional Financing Request 1](https://documents1.worldbank.org/curated/en/099120926063587420/pdf/P505095-5ee41405-43b2-4deb-b09b-96a01b22effa.pdf)** — World Bank, 9 December 2026
 
-Summarised under [Connectivity](#connectivity).
+The World Bank's updated project document of 9 December 2026 sets out US$70m of additional financing for the Digital Malawi Acceleration Project, shown as an IDA grant. It would connect 500 more government sites and 2,000 schools.
 
 </div>
 
@@ -421,6 +241,28 @@ Summarised under [Connectivity](#connectivity).
 **[2026/2027: A YEAR OF IMPACT FOR MACRA](https://www.malawivoice.com/2026/12/27/2026-2027-a-year-of-impact-for-macra/)** — Malawi Voice, 27 December 2026
 
 Summarised under [Legislation and regulation](#legislation-and-regulation).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digital Malawi Acceleration Project</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Updated Project Information Document: Digital Malawi Acceleration Project (DMAP) (P505095), Additional Financing Request 1](https://documents1.worldbank.org/curated/en/099120926063587420/pdf/P505095-5ee41405-43b2-4deb-b09b-96a01b22effa.pdf)** — World Bank, 9 December 2026
+
+Summarised under [Connectivity](#connectivity).
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[World Bank project record P520244: Digital Malawi Acceleration Project, approved 23 December 2026](https://projects.worldbank.org/en/projects-operations/project-detail/P520244)** — World Bank, 23 December 2026
+
+The World Bank approved additional financing for the Digital Malawi Acceleration Project on 23 December 2026. The project record shows an IDA commitment of US$70 million.
 
 </div>
 
@@ -463,20 +305,6 @@ Summarised under [Financial sustainability](#financial-sustainability).
 </div>
 
 ### Cybersecurity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Reported mobile money fraud cases and losses</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Malawi's Telecom Regulator Faces Scrutiny Over Mobile Money Fraud and Network Quality](https://www.ecofinagency.com/news-digital/1611-60854-malawi-s-telecom-regulator-faces-scrutiny-over-mobile-money-fraud-and-network-quality)** — Ecofin Agency, 16 November 2026
-
-Summarised under [Connectivity](#connectivity).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -556,20 +384,6 @@ The World Food Programme advertised a consultancy on 14 December 2026 to link Ma
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Nzika Wallet mobile digital ID</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Malawi’s Nzika digital ID bounced at the bank](https://malawi24.com/2026/11/09/malawis-nzika-digital-id-bounced-at-the-bank/)** — Malawi24, 9 November 2026
-
-Some Malawian banks are refusing the Nzika digital ID wallet, Zodiak Online reported on 9 November 2026. The wallet launched on 16 September 2026. The Bankers Association of Malawi says it is still a pilot with one bank. The National Registration Bureau promised it the card's validity but set no compliance deadline.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Integrated Digital ID and CRVS (acceleration project)</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -619,112 +433,6 @@ In April 2026 the government set 30 April as the deadline to clear half the pass
 </div>
 
 ### Digital Payments and Fintech
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Pan-African Payment and Settlement System participation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mwanamveka calls for fiscal-monetary co-ordination scross COMESA](https://www.nyasatimes.com/mwanamveka-calls-for-fiscal-monetary-co-ordination-scross-comesa/)** — Nyasa Times, 12 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-At the COMESA central bank governors' symposium in Lilongwe on 12 November 2026, Reserve Bank of Malawi governor George Partridge said PAPSS is operational in Malawi, with participating commercial banks leading. He described a regional monetary union as COMESA's long-term goal. Malawi's finance minister Joseph Mwanamveka urged fiscal and monetary co-ordination and cited the REPSS and DRPP payment initiatives.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Regional digital retail payments platform, Malawi-Zambia corridor</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Central Bank Governors’ Bureau Strengthen Regional Monetary and Payments Institutions](https://www.comesa.int/central-bank-governors-bureau-strengthen-regional-monetary-and-payments-institutions/)** — Common Market for Eastern and Southern Africa (COMESA), 12 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZMB/ZMB-monthly.html" title="ZMB">Zambia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-The bureau of COMESA's central bank governors met in Lilongwe on 11 November 2026 to review revised charters for the COMESA Clearing House and the COMESA Monetary Institute. COMESA said its Digital Retail Payment Platform, a cross-border retail system in local currencies, was nearing user trials. Live transactions are to be piloted between Malawi and Zambia.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Airtel Money mobile-money platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Airtel Money Upgrades Mobile Money Platform in Malawi and Tanzania](https://techafricanews.com/2026/11/20/airtel-money-upgrades-mobile-money-platform-malawi-tanzania/)** — Tech Africa News, 20 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a>
-
-Airtel Money moved its Malawi and Tanzania mobile-money platforms onto Comviva's mobiquity Pay, according to a company release reported on 20 November 2026. The upgrade includes a rebuilt USSD menu. The release says the platform can support digital lending, insurance and government disbursements.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Central bank measures on digital payment fraud and charges</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Government tells mobile money firms: fix fees, networks and trust | Nyasa Times](https://www.nyasatimes.com/government-tells-mobile-money-firms-fix-fees-networks-and-trust/)** — Nyasa Times, 25 November 2026
-
-Malawi's Principal Secretary for E-Government, Prosper Mopiwa, spoke at a payments conference in Lilongwe on 25 November 2026. He said people rely on cash because digital services fail them. He asked providers to cut fees, improve reliability and reach rural areas. Airtel Money said it runs an AI-based spam alert service.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[RBM targets fraud, high charges in digital payment reforms](https://malawiguardian.com/rbm-targets-fraud-high-charges-in-digital-payment-reforms/)** — The Malawi Guardian, 25 November 2026
-
-The Reserve Bank of Malawi said on 25 November 2026 that rules on fraud, mobile money charges and failed transactions are in preparation. Some are due soon, it told a payments conference in Lilongwe. Airtel Money described a fraud task force it runs with the central bank and the regulator MACRA.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Money transfer costs</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Malawi tops region in money transfer costs](https://times.mw/malawi-tops-region-in-money-transfer-costs/)** — The Times Group (Malawi), 26 November 2026
-
-Remittance fees to Malawi run up to 31.5%, the highest in the region according to the article. Airtime makes up 44% of mobile money transactions, and the sector had 20 million subscribers in the second quarter of 2025.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Malawi Interbank Transfer and Settlement System (MITASS)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Reserve Bank of Malawi Targets Safer Digital Payments Under 2026–2030 Strategy](https://techafricanews.com/2026/11/27/reserve-bank-malawi-targets-safer-digital-payments/)** — Tech Africa News, 27 November 2026
-
-The Reserve Bank of Malawi's upgraded interbank transfer and settlement system, MITASS, went live on 9 November 2026. It adopts ISO 20022 messaging and phases out cheques. The bank's payments director told a stakeholder conference on 25 November that financial inclusion is about 88%. He reported over 22.8 million registered mobile money wallets, more than 13 million of them active.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Active share of registered mobile money wallets</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Going cashless a good idea, but…](https://mwnation.com/going-cashless-a-good-idea-but/)** — Nation Online (Malawi), 28 November 2026
-
-An opinion column of 28 November 2026 reports figures the Reserve Bank of Malawi gave at its payments conference in Lilongwe. Registered mobile money wallets rose from 19.9 million in 2025 to 22.8 million, while the share active within 30 days fell from 44.8 to about 41.7 per cent. The merchant share of transactions fell from 7.7 to 7.2 per cent. The author doubts that providers can cut fees given their foreign-currency and diesel costs.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -794,20 +502,6 @@ Customers of National Bank of Malawi, Centenary Bank and FDH Bank have faced dig
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Business and company registration system</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Businesses face December 31 deadline - Malawi24](https://malawi24.com/2026/11/16/businesses-face-december-31-deadline/)** — Malawi24, 16 November 2026
-
-Malawi's business registry CRIPC set a deadline of 31 December 2026 for every company, business name and incorporated trustee registered before its online portal to re-register on it. Older certificates without a QR code will stop being recognised by banks and regulators. Businesses that do not re-register face removal from the register.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Land Information Management System</p>
 
 <div class="bulletin-item" markdown="1">
@@ -835,48 +529,6 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 </div>
 
 ### Sectoral management information systems
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Integrated Tax Administration System II (ITAS II)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[New taxes hit luxury shoppers](https://malawi24.com/2026/11/09/new-taxes-hit-luxury-shoppers/)** — Malawi24, 9 November 2026
-
-The Malawi Revenue Authority has set out new tax measures, Malawi24 reported on 9 November 2026. Excise duty on wristwatches rises from zero to 50%, and on perfumes from 10% to 50%. Import duties are removed on greenhouses, equipment for community technical colleges and devices for persons with disabilities.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Revenue collected through the Electronic Invoicing System</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[New taxes hit luxury shoppers](https://malawi24.com/2026/11/09/new-taxes-hit-luxury-shoppers/)** — Malawi24, 9 November 2026
-
-Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Taxpayers registered on the Electronic Invoicing System</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[New taxes hit luxury shoppers](https://malawi24.com/2026/11/09/new-taxes-hit-luxury-shoppers/)** — Malawi24, 9 November 2026
-
-Summarised under [Sectoral management information systems](#sectoral-management-information-systems).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -965,28 +617,6 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 </div>
 
 ### Other GovTech and e-Gov
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Malawi National Electronic Procurement System</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PPDA warns public institutions over MANePS compliance](https://mwnation.com/ppda-warns-public-institutions-over-maneps-compliance/)** — Nation Online, 2 November 2026
-
-Malawi's procurement regulator, the PPDA, says government will not fund procurement done outside the MANePS e-procurement system from 1 January 2027. It plans regional support hubs for institutions.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[PPDA tough on registration](https://times.mw/ppda-tough-on-registration/)** — The Times Group, 3 November 2026
-
-Malawi's procurement regulator says vendors not registered on the MANePS e-procurement system by 31 December will be barred. By October 2026, 7,704 suppliers had registered, 9% of them small and medium enterprises.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1130,28 +760,6 @@ Summarised under [Digital Identity and CRVS](#digital-identity-and-crvs).
 
 </div>
 
-## Digitalisation
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
-<a href="#digitalisation-of-sub-national-government">Digitalisation of sub-national government</a>
-</nav>
-
-### Digitalisation of sub-national government
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Electronic payment system at Nsungwi Market, Lilongwe</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Lilongwe turns to Japan for roads, digital services boost](https://www.nyasatimes.com/lilongwe-turns-to-japan-for-roads-digital-services-boost/)** — Nyasa Times, 30 November 2026
-
-Lilongwe City Council submitted proposals to the Japanese government, reported on 30 November 2026. They cover cyber security and digital resilience, citizen engagement and an electronic payment system at Nsungwi Market. They also cover road congestion on the city's bypasses. Japan's ambassador, Naito Yasushi, signalled willingness to support the city.
-
-</div>
-
-</div>
-
 ## Technology
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Technology">
@@ -1161,28 +769,6 @@ Lilongwe City Council submitted proposals to the Japanese government, reported o
 </nav>
 
 ### AI
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">luso-mt Chichewa and Tumbuka translation models (Rexplore Research Labs)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[luso-mt: Technical Report](https://rexplore.ai/reports/luso-mt-technical-report.pdf)** — Rexplore Research Labs, 25 November 2026
-
-Rexplore Research Labs of Lilongwe published a technical report on 25 November 2026 on its luso-mt translation models for Chichewa and Tumbuka. It sets out the compact models' sizes and test scores, built for use on devices.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[luso-mt-3b: 2.9B-Parameter Model for Chichewa and Tumbuka Translation](https://www.linkedin.com/posts/rexplore-ai_luso-mt-technical-report-activity-7532162821758021633-4VGW)** — Rexplore Labs, 27 November 2026
-
-Rexplore Labs released luso-mt-3b, a 2.9B-parameter model translating between English, Chichewa and Tumbuka, in November 2026. It is free under Apache-2.0, including for commercial use. The company reports better scores than Meta's NLLB-200 600M in three of four directions.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1317,44 +903,10 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
-<a href="#literacy">Literacy</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#training-and-skills">Training and skills</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#research-institutions">Research institutions</a>
 </nav>
 
-### Literacy
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Adult Literacy Programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Digital economy with literacy problems in Malawi](https://www.mojaafrica.net/en/magazine/digital-economy-with-literacy-problems-in-malawi-2)** — MOJA (Nation Publications Limited), 8 November 2026
-
-A Malawian magazine article says access to phones does not mean people can use them. It puts adult literacy at about 68% and smartphone ownership at 25%. The adult literacy programme carries no digital skills component.
-
-</div>
-
-</div>
-
 ### Training and skills
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">MHUB Going Beyond programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[MHUB graduates 40 youth leaders under Going Beyond programme](https://thetruthmw.com/2026/11/28/mhub-graduates-40-youth-leaders-under-going-beyond-programme/)** — The Truth (Malawi), 28 November 2026
-
-MHUB graduated 40 youth leaders from the third cohort of its Going Beyond programme, reported on 28 November 2026. Graduates train other young people in digital business skills, with support from Digital Opportunity Trust and the Mastercard Foundation. MHUB says the three cohorts have reached more than 7,500 young people. Competitive seed grants of up to USD 500 are available.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1384,22 +936,6 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
-### Research institutions
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Research and education network memorandum with Uganda</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Ubuntu in Action: MAREN and RENU Sign MoU to Advance Research and Education in Africa!](https://maren.ac.mw/ubuntu-in-action-maren-and-renu-sign-mou-to-advance-research-and-education-in-africa/)** — MAREN, 9 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
-
-The research and education networks of Malawi (MAREN) and Uganda (RENU) signed a memorandum of understanding at UbuntuNet-Connect 2026 in Lilongwe. The chief executives, Solomon Dindi and Nicholas Mbonimpa, signed it. It covers institutional collaboration and the sharing of knowledge and experience.
-
-</div>
-
-</div>
-
 ## Inclusion
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
@@ -1407,20 +943,6 @@ The research and education networks of Malawi (MAREN) and Uganda (RENU) signed a
 </nav>
 
 ### Access to services
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Parametric insurance pilot for refugees</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Insuring the Excluded: Lessons from Malawi’s Parametric Insurance Pilot for Refugees](https://www.refugeesinternational.org/reports-briefs/insuring-the-excluded-lessons-from-malawis-parametric-insurance-pilot-for-refugees/)** — Refugees International, 1 November 2026
-
-Refugees International reviews a UNHCR pilot of parametric drought insurance for refugees in Malawi. The African Risk Capacity policy paid out after the 2023/24 El Niño drought, mainly in Dzaleka camp. About 2,160 households got around US$100 each. SIM registration rules keep many refugees off mobile money.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1476,34 +998,6 @@ Summarised under [Access to services](#access-to-services).
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">2028 Population and Housing Census</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Malawi Just Relaunched Its Power of Data. Here's Why the World Should Pay Attention](https://www.linkedin.com/pulse/malawi-just-relaunched-its-power-data-heres-why-world-ohuruogu-phd-igsjc/)** — LinkedIn (Victor Ohuruogu), 26 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
-
-Malawi relaunched the Power of Data initiative and its National Strategy for the Development of Statistics in Lilongwe on 24 November 2026. The author puts the 2028 census at US$52 million, with a US$15 million gap. Ghana's data-sharing MoUs rose from 5 to 34.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Statistical System Strategic Plan</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Malawi Just Relaunched Its Power of Data. Here's Why the World Should Pay Attention](https://www.linkedin.com/pulse/malawi-just-relaunched-its-power-data-heres-why-world-ohuruogu-phd-igsjc/)** — LinkedIn (Victor Ohuruogu), 26 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GHA/GHA-monthly.html" title="GHA">Ghana</a>
-
-Summarised under [National statistics](#national-statistics).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Mobile phone data for official statistics</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1531,34 +1025,6 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 </div>
 
 ### Open data
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Energy regulator reports and fuel-import data</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Reports](https://mera.mw/reports-presentations/)** — Malawi Energy Regulatory Authority, 8 November 2026
-
-The Malawi Energy Regulatory Authority's reports page lists annual reports, fuel import data and other documents. The newest item, dated 8 November 2026, is guidelines for reporting fuel malpractice and for rewards. The page also lists the 2024-2025 fuel imports report from April 2026 and the 2024/25 annual report from February 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Chichewa Speech Corpus</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Mzuzu University lecturer releases Chichewa speech corpus on Hugging Face](https://ict.mzuni.ac.mw/2026/11/30/mzuzu-university-lecturer-releases-chichewa-speech-corpus-on-hugging-face/)** — Mzuzu University, Department of ICT, 30 November 2026
-
-Stanley Ndebvu of Mzuzu University has released a Chichewa speech corpus on Hugging Face, pairing recorded speech with text. Researchers can request access for approved non-commercial work on speech synthesis and recognition.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
