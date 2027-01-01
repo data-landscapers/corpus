@@ -3,9 +3,9 @@ title: Central African Republic — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: CAF
-ledger_rows: 22
+ledger_rows: 27
 not_held: 5
-record: 4b8c527c6254
+record: f718e7812b16
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -188,6 +188,8 @@ The Central African Republic held validation sessions in Bangui on 3 and 4 Decem
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#registries">Registries</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
 
 ### Digital Identity and CRVS
@@ -247,6 +249,22 @@ Orange Centrafrique and the finance company FICA now let customers move money be
 **[La RCA mise sur l’IA pour numériser ses cadastres](https://www.alwihdainfo.com/la-rca-mise-sur-lia-pour-numeriser-ses-cadastres/)** — Alwihda Info, 10 December 2026
 
 Summarised under [MoUs and other agreements](#mous-and-other-agreements).
+
+</div>
+
+</div>
+
+### Other GovTech and e-Gov
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Digitisation of Radio Centrafrique's sound archives</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Coopération franco-centrafricaine : la France appuiera la numérisation des archives de Radio Centrafrique](https://www.alwihdainfo.com/cooperation-franco-centrafricaine-la-france-appuiera-la-numerisation-des-archives-de-radio-centrafrique/)** — Alwihda Info, 30 December 2026
+
+French support from early 2027 for the national radio's old tapes and historic broadcasts; no amount stated.
 
 </div>
 
@@ -388,6 +406,48 @@ The Central African Republic's statistics institute is creating a data administr
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Final national accounts</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Retraite de l’ICASEES à Boali : bilan de 2026, cap sur la performance en 2027](https://icasees.org/actualites/toutes-les-actualites/597-retraite-icasees-boali-decembre-2026-bilan-performance-2027)** — ICASEES, 30 December 2026
+
+KPIs for seven directorates from January 2027; agricultural census and MICS7 ahead.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National agricultural census (RNA)</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Retraite de l’ICASEES à Boali : bilan de 2026, cap sur la performance en 2027](https://icasees.org/actualites/toutes-les-actualites/597-retraite-icasees-boali-decembre-2026-bilan-performance-2027)** — ICASEES, 30 December 2026
+
+Summarised under [National statistics](#national-statistics).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Performance-indicator management at the statistics institute</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Retraite de l’ICASEES à Boali : bilan de 2026, cap sur la performance en 2027](https://icasees.org/actualites/toutes-les-actualites/597-retraite-icasees-boali-decembre-2026-bilan-performance-2027)** — ICASEES, 30 December 2026
+
+Summarised under [National statistics](#national-statistics).
+
+</div>
+
+</div>
+
 ### Open data
 
 <div class="monthly-story" markdown="1">
@@ -429,6 +489,20 @@ Summarised under [Open data](#open-data).
 **[ODIN 2026 : la République Centrafricaine 4e en Afrique et 27e dans le monde](https://icasees.org/actualites/447-odin-2026-rca-4e-afrique-27e-monde)** — ICASEES, 10 December 2026
 
 The Central African Republic scored 78 out of 100 on Open Data Watch's ODIN 2026. The national statistics institute reported the result in December 2026. It places the country 4th in Africa and 27th of 197. The 2022 score was 26.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Statistics institute's bilingual website and indicator pages</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[icasees.org fait peau neuve : un site plus institutionnel et plus statistique, en français et en anglais](https://icasees.org/actualites/toutes-les-actualites/595-icasees-org-fait-peau-neuve-site-institutionnel-statistique-francais-anglais)** — ICASEES, 1 January 2027
+
+44 indicators labelled official, provisional, projected, computed or estimated; French and English.
 
 </div>
 
