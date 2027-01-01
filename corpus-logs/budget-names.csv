@@ -650,7 +650,7 @@ GIN,hosting,Interior / Home Affairs,,Ministère de l'Administration du territoir
 GIN,hosting,Central Bank,,Banque centrale de la République de Guinée,no line,
 GIN,hosting,Electoral commission,electoral-register,Direction générale des élections,no line,
 GIN,hosting,Statistics office,statistics,Institut national de la statistique,line,gin-2024-08-230631000000-4-2-3-99-00
-GIN,hosting,Health ministry / National health insurance,,Ministère de la Santé et de l'Hygiène publique,no line,
+GIN,hosting,Health ministry / National health insurance,,Ministère de la Santé et de l'Hygiène publique,line,gin-2027-18-143051000000-5-1-2-12-00
 GIN,hosting,Social protection / Social registry,social-registry,Agence nationale d'inclusion économique et sociale,no line,
 GIN,hosting,Land registry,land-registry,"Ministère de l'Urbanisme, de l'Habitat et de l'Aménagement du territoire",line,gin-2024-15-264141000000-5-1-2-12-00-cp
 GIN,hosting,Sovereign wealth fund / National pension fund,,Caisse nationale de sécurité sociale,no line,
@@ -693,6 +693,7 @@ GMB,hosting,State-owned telco / National backbone operator,,Gamtel,no line,
 GMB,hosting,E-government agency,ict-ministry-egov,Ministry of Information and Communication Infrastructure,line,gmb-2024-34-3403-340301
 GMB,hosting,Communications regulator,communications-regulator,Public Utilities Regulatory Authority,no line,
 GMB,hosting,Audit office,,National Audit Office,line,gmb-2024-06-0562-001-3112120
+GMB,deal-recipient,Research,,"University of Science, Engineering and Technology, Brikama",no line,
 GMB,deal-recipient,Public Sector,,GAMCEL,no line,
 GMB,deal-recipient,Public Sector,,GAMTEL,no line,
 GMB,deal-recipient,Research,,"Gambia (GMB); recipient organisation not named, recipient unspecified",no line,
