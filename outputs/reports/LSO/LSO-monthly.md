@@ -1,14 +1,14 @@
 ---
-title: Lesotho — News, Nov – Dec 2026
-compiled: 2026-12-27
-period: 2026-11-01 to 2026-12-27
+title: Lesotho — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: LSO
-ledger_rows: 29
+ledger_rows: 21
 not_held: 4
-record: 1d755dbbd58d
+record: 5cffa8050610
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -37,20 +37,6 @@ record: 1d755dbbd58d
 </nav>
 
 ### Strategies, plans and policies
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Emergency Telecommunications Plan</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Lesotho Calls for Affordable International Connectivity for Landlocked Countries to Ensure They Are Not Left Behind in the Digital Transformation Agenda](https://www.gov.ls/development/lesotho-calls-for-affordable-international-connectivity-for-landlocked-countries-to-ensure-they-are-not-left-behind-in-the-digital-transformation-agenda/)** — Government of Lesotho, 12 November 2026
-
-Lesotho's ICT minister, Nthati Moorosi, asked the ITU to prioritise affordable connectivity for landlocked states, the government reported on 12 November 2026. The minister spoke at the ITU conference in Doha. Lesotho has approved a digital transformation strategy, an AI policy and a data policy. With ITU support, it is building an emergency telecoms plan and a farmers' registry.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -105,62 +91,6 @@ Intelwatch reported that Lesotho's communications regulator paid Global Voice Gr
 </div>
 
 ### Regional collaboration
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Proposed international framework for AI-ready unstructured and fragmented data</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Lesotho - PP-26 policy statement](https://pp.itu.int/2026/en/itu_policy_statements/lesotho-2/)** — ITU Plenipotentiary Conference 2026, Ministry of Information, Communications, Science, Technology and Innovation, 1 November 2026
-
-Lesotho's minister told the ITU conference that the country adopted an AI policy in 2025 and a data policy in April 2026. A compute roadmap is in its first phase. She asked the Union to back shared regional compute and data infrastructure for small states.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Joint Action Plan on border modernisation with South Africa</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Reform by numbers: How Lesotho and South Africa's joint TRS opened the path to better land border management](https://mag.wcoomd.org/magazine/wco-news-111-issue-3-2026/lesotho-and-south-africas-joint-trs/)** — WCO News, 16 November 2026
-
-WCO News published an account by Revenue Services Lesotho of a joint time release study with the South African Revenue Service. The two bodies decided in 2025 to run it at the Maseru Bridge and Ficksburg Bridge border posts. The study ran in May and June 2025 and merged manual timestamps with customs system data. The two posts contribute about 80% of Lesotho's import tax revenue. The study fed the planned conversion of both into one-stop border posts.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">African Telecommunications Union Council membership</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Lesotho signed ITU PP-26 Final Acts and secured African representation in shaping Africa's digital development priorities](https://www.gov.ls/development/lesotho-signed-itu-pp-26-final-acts-and-secured-african-representation-in-shaping-africas-digital-development-priorities/)** — Government of Lesotho, 30 November 2026
-
-Lesotho signed the Final Acts of ITU PP-26 in Doha and joined the ATU Council, according to a report of 30 November 2026. It submitted a declaration on uninterrupted cross-border connectivity for landlocked states.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">ITU Plenipotentiary Conference 2026 Final Acts</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Lesotho signed ITU PP-26 Final Acts and secured African representation in shaping Africa's digital development priorities](https://www.gov.ls/development/lesotho-signed-itu-pp-26-final-acts-and-secured-african-representation-in-shaping-africas-digital-development-priorities/)** — Government of Lesotho, 30 November 2026
-
-Summarised under [Regional collaboration](#regional-collaboration).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -250,34 +180,6 @@ The World Bank Group launched SPARK PHC Africa, a US$2.1 billion primary health 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Starlink satellite internet service</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Paratus Lesotho opens for business with Starlink](https://www.itweb.africa/article/paratus-lesotho-opens-for-business-with-starlink/mQwkoM6Y5yX73r9A)** — ITWeb Africa, 5 November 2026
-
-Paratus Group launched Paratus Lesotho, a joint venture with Real Image Lesotho, on 5 November 2026. It is an authorised Starlink reseller. It offers satellite connectivity to businesses outside fibre coverage.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Observed price of a gigabyte of mobile data</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Lesotho Mobile Data Cost](https://datamatrix.co.ls/research/data-cost/)** — Data Matrix, 6 November 2026
-
-Data Matrix reported on 6 November 2026 that one gigabyte of mobile data in Lesotho cost M32.75 on average across the flagship 30-day bundles of Vodacom and Econet. Vodacom charged M660 for 20 GB and Econet M650. Per gigabyte, the smallest bundle costs 24% more than the largest. The site has tracked prices since 13 October 2023.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Outages on the Econet Telecom Lesotho network (GeoCables measurement)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -351,28 +253,12 @@ Lesotho's finance ministry invited bids on 11 December 2026 for equipment and so
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#registries">Registries</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
 
 ### Data Exchange
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Customs single declaration with South Africa</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Reform by numbers: How Lesotho and South Africa's joint TRS opened the path to better land border management](https://mag.wcoomd.org/magazine/wco-news-111-issue-3-2026/lesotho-and-south-africas-joint-trs/)** — WCO News, 16 November 2026
-
-Summarised under [Regional collaboration](#regional-collaboration).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -399,6 +285,28 @@ Twelve Lesotho government agencies signed a memorandum of understanding on the L
 **[Ambassador Yang Xiaokun Attended the Standard Lesotho Bank Cross-Border Interbank Payment System Launch](https://ls.china-embassy.gov.cn/eng/dshd/202612/t20261201_12071031.htm)** — Embassy of the People's Republic of China in Lesotho, 1 December 2026
 
 Standard Lesotho Bank launched direct participation in China's Cross-Border Interbank Payment System on 1 December 2026. It offers renminbi settlement for trade between Lesotho and China. The Chinese ambassador and Lesotho's trade minister attended the event.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Migration of Common Monetary Area low-value transfers to TCIB</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Amendment of the definitions in the Directive in respect of the execution of low-value cross-border electronic funds transfers within the Common Monetary Area](https://www.resbank.co.za/content/dam/sarb/what-we-do/payments-and-settlements/regulation-oversight-and-supervision/designation-notices/notice-amendmenttodirective1of2025.pdf)** — South African Reserve Bank, 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+SARB notice: CMA low-value item limit revised from R5m to R100,000, effective on gazetting 4 December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[National Payment System Act: Amendment of the definitions in Directive No. 1 of 2025 (Government Gazette 55841, General Notice 8251)](https://www.gov.za/sites/default/files/gcis_document/202612/55841gon8251.pdf)** — Government Gazette (South Africa), 4 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/ZAF/ZAF-monthly.html" title="ZAF">South Africa</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SWZ/SWZ-monthly.html" title="SWZ">Eswatini</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NAM/NAM-monthly.html" title="NAM">Namibia</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XSA/XSA-monthly.html" title="XSA">Southern Africa</a>
+
+Gazette 55841 cuts the CMA low-value cross-border EFT limit from R5 million to R100,000.
 
 </div>
 
@@ -435,22 +343,6 @@ The payment gateway pawaPay reported an outage of M-Pesa services in Lesotho on 
 **[Performance degradation affecting Lesotho M-Pesa services](https://status.pawapay.io/incidents/hy11g1h6hd5m)** — pawaPay (status page), 25 December 2026
 
 The payment company pawaPay reported an outage of Lesotho M-Pesa services at 04:49 UTC on 25 December 2026. It marked the incident resolved at 06:45 UTC.
-
-</div>
-
-</div>
-
-### Registries
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">General register of electors</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[IEC moves to harmonise voters' roll](https://lestimes.com/?p=92095)** — Lesotho Times, 20 November 2026
-
-Lesotho's Independent Electoral Commission told Parliament's Law and Justice Committee that an independent audit of the voters' roll ran from 26 October to 16 November 2026. All 582,413 records submitted passed Ministry of Home Affairs verification of identity, age and eligibility. The audit reset 1,857 records to ineligible.
 
 </div>
 
