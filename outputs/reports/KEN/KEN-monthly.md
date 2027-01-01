@@ -3,9 +3,9 @@ title: Kenya — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: KEN
-ledger_rows: 194
+ledger_rows: 199
 not_held: 5
-record: 9693a68f5aaa
+record: bf107a8db218
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -2128,6 +2128,20 @@ Payment firm pawaPay reported instability on Airtel services in Kenya on 31 Dece
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National credit score on Hustler Fund data</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya's MSME financing tops KSh500 billion as banks and government expand business funding](https://techtrendske.co.ke/2026/12/31/kenya-msme-financing/)** — TechTrendsKE, 31 December 2026
+
+National credit score from Hustler Fund data targeted 2027; IFC and Cellulant study transaction records.
+
+</div>
+
+</div>
+
 ### Registries
 
 <div class="monthly-story" markdown="1">
@@ -2294,6 +2308,14 @@ Kenya's High Court has suspended enforcement of notices tied to a state digital 
 
 </div>
 
+<div class="bulletin-item" markdown="1">
+
+**[Pharmaceutical firms get reprieve in digital registration dispute](https://www.businessdailyafrica.com/bd/corporate/companies/pharma-firms-get-reprieve-in-digital-registration-dispute-11265062)** — Business Daily, 30 December 2026
+
+Orders of 7 December varied: digital onboarding may proceed, pack serialisation stays suspended.
+
+</div>
+
 </div>
 
 <div class="monthly-story" markdown="1">
@@ -2355,6 +2377,22 @@ Kenya's Social Health Authority told health facilities on 21 December 2026 to si
 **[Inside the paperwork mountain at the centre of SHA hospital contracts standoff](https://nation.africa/kenya/health/sha-hospital-contracts-standoff-11265112)** — Daily Nation, 30 December 2026
 
 Kenya's Social Health Authority listed a data protection commissioner's certificate among hospital contracting documents. It offered one-year conditional contracts to facilities lacking it or any of four others, and 779 facilities had yet to return contracts.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[SHA directs hospitals to complete contract signing ahead of December 31 deadline](https://www.the-star.co.ke/news/2026-12-30-sha-directs-hospitals-to-complete-contract-signing-ahead-of-dec-31-deadline)** — The Star, 30 December 2026
+
+695 facilities signed; 779 had contracts still to complete a day before the 31 December deadline.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Duale issues fresh SHA warning as new hospital contracts take effect](https://www.the-star.co.ke/news/2027-01-01-duale-issues-fresh-sha-warning-as-new-hospital-contracts-take-effect)** — The Star, 1 January 2027
+
+1,059 facilities signed by 1 January, 762 still to return contracts; no new SHA admissions without one.
 
 </div>
 
@@ -3206,6 +3244,20 @@ Kenya asked the China-led World AI Cooperation Organization for help, CIO Africa
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Africa Centre of Competence for Digital and AI Skilling</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNDP Kenya 2026 Annual Report](https://www.undp.org/kenya/publications/undp-kenya-2026-annual-report)** — United Nations Development Programme, 30 December 2026
+
+37,000+ public servants trained in digital and AI skills with Microsoft and Kenya School of Government.
+
+</div>
+
+</div>
+
 ### Training and skills
 
 <div class="monthly-story" markdown="1">
@@ -3446,6 +3498,34 @@ Safaricom says it is developing Safaricom Lite, a web app for entry-level and 3G
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Children experiencing technology-facilitated sexual exploitation or abuse</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Kenya's proposed social media rules put platform accountability at the centre of child online safety](https://techtrendske.co.ke/2026/12/31/child-online-safety-kenya-grooming-platform-accountability/)** — TechTrendsKE, 31 December 2026
+
+Online Safety Bill and KICA amendment set against UNICEF estimate of 1.29 million Kenyan children abused online.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Hustler Fund</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Kenya's MSME financing tops KSh500 billion as banks and government expand business funding](https://techtrendske.co.ke/2026/12/31/kenya-msme-financing/)** — TechTrendsKE, 31 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
+
 ### Digital divides
 
 <div class="monthly-story" markdown="1">
@@ -3507,8 +3587,26 @@ Samsung said over two million people bought its phones in Kenya on instalment pl
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
+<a href="#national-statistics">National statistics</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#open-data">Open data</a>
 </nav>
+
+### National statistics
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National MSME Survey</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Kenya's MSME financing tops KSh500 billion as banks and government expand business funding](https://techtrendske.co.ke/2026/12/31/kenya-msme-financing/)** — TechTrendsKE, 31 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+</div>
 
 ### Open data
 
