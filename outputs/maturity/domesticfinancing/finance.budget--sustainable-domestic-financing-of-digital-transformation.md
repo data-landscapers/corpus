@@ -392,7 +392,7 @@ The 2024 budget prints digital lines that sum to 33,599,219 dobras, but the year
 
 Seychelles cut its digital budget by 8.9 per cent for 2026 and its universal service fund is not shown collecting or paying.
 
-- The 2027 Appropriation Bill schedule gives the Department of Information Communications Technology SCR 186.4m ([source, 2026-11](https://www.finance.gov.sc/wp-content/uploads/2026/11/2027-BUDGET-BOOK-PART-1-ESTIMATES-OF-REVENUE-AND-EXPENDITURE-FOR-THE-FISCAL-YEAR-ENDING-31ST-DECEMBER-2027-1.pdf)).
+- The 2027 Appropriation Bill schedule gives the Department of Information Communications Technology SCR 186.4m ([source, 2026-11](https://www.finance.gov.sc/wp-content/uploads/2026/11/2027-BUDGET-BOOK-PART-1-ESTIMATES-OF-REVENUE-AND-EXPENDITURE-FOR-THE-FISCAL-YEAR-ENDING-31ST-DECEMBER-2027.pdf)).
 - Budget tables: the 12 digital line(s) held in both 2025 and 2026 total 84,802,000 SCR for 2026, no higher than the same lines for 2025, -8.9 per cent; 25 lines are held for 2026. Dated by the budget document ([source, 2026-03-30](https://www.gazette.sc/sites/default/files/2026-03/Act%201%202026%20-%20Appropriation%20Act%202026.pdf)).
 
 ### South Sudan: 2 Nascent
