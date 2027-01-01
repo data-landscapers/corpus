@@ -3,9 +3,9 @@ title: Senegal — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: SEN
-ledger_rows: 106
+ledger_rows: 116
 not_held: 2
-record: 48f08bddf7d0
+record: 45e901576a84
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -37,6 +37,8 @@ record: 48f08bddf7d0
 ## Governance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Governance">
+<a href="#strategies-plans-and-policies">Strategies, plans and policies</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#legislation-and-regulation">Legislation and regulation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data-protection">Data protection</a>
@@ -45,6 +47,50 @@ record: 48f08bddf7d0
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
+
+### Strategies, plans and policies
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Diomaye Plan for Youth</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Senegal’s Youth Plan: what place for digital? The 2026 review](https://www.socialnetlink.org/2026/12/31/senegal-youth-plan-digital-february-2027/)** — SocialNetLink, 31 December 2026
+
+FORCE-N reports 102,814 certified against 80,000 target but 622 of 1,000 start-ups as Youth Plan nears.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Restructuring of the national postal company by 2027</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[e-Sénégal, 4G, cybersecurity: Senegal’s 2026 digital review](https://www.socialnetlink.org/2026/12/31/senegal-2026-digital-review-e-senegal-4g-coverage/)** — SocialNetLink, 31 December 2026
+
+Ministry year-end figures: e-Sénégal 80.3% of 58,205 requests processed; CFA15.87bn for 4G to 280 localities.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Universal digital access programme</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[e-Sénégal, 4G, cybersecurity: Senegal’s 2026 digital review](https://www.socialnetlink.org/2026/12/31/senegal-2026-digital-review-e-senegal-4g-coverage/)** — SocialNetLink, 31 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
 
 ### Legislation and regulation
 
@@ -565,6 +611,20 @@ The African Development Bank approved a EUR 300 million loan to Senegal, announc
 **[EBRD completes first loan syndication in sub-Saharan Africa](https://www.ebrd.com/home/news-and-events/news/2026/ebrd-completes-first-loan-syndication-in-sub-saharan-africa.html)** — European Bank for Reconstruction and Development, 22 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/KEN/KEN-monthly.html" title="KEN">Kenya</a>
 
 The EBRD completed a €50 million loan syndication for the telecoms group Yas in December 2026, its first in sub-Saharan Africa. The money supports 4G and 5G networks in Senegal and fibre in Kenya.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">White-zone mobile sites under the universal access programme</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[e-Sénégal, 4G, cybersecurity: Senegal’s 2026 digital review](https://www.socialnetlink.org/2026/12/31/senegal-2026-digital-review-e-senegal-4g-coverage/)** — SocialNetLink, 31 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
@@ -1408,6 +1468,34 @@ The Dakar Chamber of Commerce says it has digitised truck weighing at the Port A
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">e-Justice court digitisation programme</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[e-Sénégal, 4G, cybersecurity: Senegal’s 2026 digital review](https://www.socialnetlink.org/2026/12/31/senegal-2026-digital-review-e-senegal-4g-coverage/)** — SocialNetLink, 31 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">e-Sénégal single-window portal</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[e-Sénégal, 4G, cybersecurity: Senegal’s 2026 digital review](https://www.socialnetlink.org/2026/12/31/senegal-2026-digital-review-e-senegal-4g-coverage/)** — SocialNetLink, 31 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
 ## Digitalisation
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Digitalisation">
@@ -1580,6 +1668,28 @@ Enabel opened a EUR 200,000 call for programmes supporting circular economy busi
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Senegal Digital Factory FabLab network</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Le Sénégal dans le sillage des grandes mutations technologiques en 2026](https://aps.sn/le-senegal-dans-le-sillage-des-grandes-mutations-technologiques-en-2026/)** — Agence de Presse Sénégalaise, 31 December 2026
+
+Agency year review: DandéPlay AI prize, 15 voice-AI teams, and an analyst on three state cyberattacks.
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Senegal’s Youth Plan: what place for digital? The 2026 review](https://www.socialnetlink.org/2026/12/31/senegal-youth-plan-digital-february-2027/)** — SocialNetLink, 31 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
 ### Innovation ecosystem
 
 <div class="monthly-story" markdown="1">
@@ -1726,6 +1836,20 @@ The German agency GIZ launched a four-year regional programme on reliable inform
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">FORCE N digital and artificial-intelligence teacher training</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Senegal’s Youth Plan: what place for digital? The 2026 review](https://www.socialnetlink.org/2026/12/31/senegal-youth-plan-digital-february-2027/)** — SocialNetLink, 31 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
 ### Training and skills
 
 <div class="monthly-story" markdown="1">
@@ -1807,6 +1931,42 @@ Sonatel and Schneider Electric agreed in Dakar on 18 December 2026 to train youn
 **[SIPEN 2026 : l’UEMOA engagera en 2027 la rédaction d’une stratégie régionale de cybersécurité](https://www.socialnetlink.org/2026/12/21/sipen-2026-uemoa-strategie-cybersecurite-competences/)** — Socialnetlink, 21 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XWA/XWA-monthly.html" title="XWA">West Africa</a>
 
 Summarised under [Cybersecurity](#cybersecurity).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">FORCE-N youth digital-skills programme</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Senegal’s Youth Plan: what place for digital? The 2026 review](https://www.socialnetlink.org/2026/12/31/senegal-youth-plan-digital-february-2027/)** — SocialNetLink, 31 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Reference centre for digital professions, Diamniadio</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[e-Sénégal, 4G, cybersecurity: Senegal’s 2026 digital review](https://www.socialnetlink.org/2026/12/31/senegal-2026-digital-review-e-senegal-4g-coverage/)** — SocialNetLink, 31 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Senegal’s Youth Plan: what place for digital? The 2026 review](https://www.socialnetlink.org/2026/12/31/senegal-youth-plan-digital-february-2027/)** — SocialNetLink, 31 December 2026
+
+Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
 
 </div>
 
