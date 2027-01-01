@@ -3,9 +3,9 @@ title: Morocco — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: MAR
-ledger_rows: 138
+ledger_rows: 143
 not_held: 11
-record: d402454bdae7
+record: 87d6d8055fea
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -270,6 +270,20 @@ A commentary argues that Morocco's health reform depends on reliable, centralise
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Bill extending defence-industry licensing to AI and cybersecurity</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[L’Agence marocaine de l’Industrie de défense et de sécurité bénéficie d’une assise juridique](https://afriquinfos.com/article/agence-marocaine-de-industrie-de-defense-et-de-securite-beneficie)** — Afriquinfos, 31 December 2026
+
+Parliament passes defence-industry agency bill and extends licensing to AI and cyber solutions.
+
+</div>
+
+</div>
+
 ### Data protection
 
 <div class="monthly-story" markdown="1">
@@ -353,6 +367,20 @@ Police in Agadir are putting two AI-equipped patrol vehicles, Amane and Madar, i
 **[فاس تحت المراقبة الذكية لتأمين احتفالات “رأس السنة”](https://assabah.ma/974800.html)** — Assabah, 31 December 2026
 
 Police in Fez deployed a smart patrol vehicle for the New Year period. It reads faces and number plates. A drone was deployed with it.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Tangier police cameras with facial recognition</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Nouvel An 2027 à Tanger: 2.500 agents mobilisés pour la sécurité, l’IA en renfort](https://h24info.ma/maroc/societe/nouveal-an-2027-tanger-securite-ia/)** — H24info, 31 December 2026
+
+About 2,500 agents and AI cameras with facial and plate recognition planned for Tangier's New Year night.
 
 </div>
 
@@ -842,6 +870,36 @@ Morocco's police directorate said in its 2026 review that the national passenger
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Customs platform for foreign suppliers' documents</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Circulaire n° 6801/312 : Identification des fournisseurs étrangers et transmission de leurs documents commerciaux](https://www.douane.gov.ma/documents/d/adii/circulaire_99549)** — Administration des Douanes et Impôts Indirects, 29 December 2026
+
+Customs circular: optional referencing of foreign suppliers, who send invoices straight into BADR from 1 January 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Douane : les fournisseurs étrangers pourront transmettre eux-mêmes leurs documents](https://ledesk.ma/2026/12/30/douane-les-fournisseurs-etrangers-pourront-transmettre-eux-memes-leurs-documents/)** — Le Desk, 30 December 2026
+
+Optional e-platform lets foreign suppliers send invoices straight into Badr from 1 January 2027.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[La Douane déploie une plateforme de référencement des fournisseurs étrangers](https://medias24.com/2026/12/30/la-douane-deploie-une-plateforme-de-referencement-des-fournisseurs-etrangers-1808978/)** — Médias24, 30 December 2026
+
+Circular 6801/312 of 29 December 2026 sets out foreign-supplier referencing under article 76 ter.
+
+</div>
+
+</div>
+
 ### Digital Identity and CRVS
 
 <div class="monthly-story" markdown="1">
@@ -1209,6 +1267,20 @@ Summarised under [Data protection](#data-protection).
 **[حرب على “السلايتية” في المدارس](https://assabah.ma/?p=972985)** — Assabah, 25 December 2026
 
 Fès's provincial education directorate is moving to a digital platform to record attendance and absence among teachers and staff, Assabah reported in December 2026. A second phase would add named lists of people taking part in strikes and sit-ins.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">UM4.0 digital university programme</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Digital : Le Maroc renforce la mise en œuvre du programme UM4.0](https://aujourdhui.ma/economie/digital-le-maroc-renforce-la-mise-en-oeuvre-du-programme-um4-0)** — Aujourd'hui Le Maroc, 31 December 2026
+
+Procedures manual to govern the EUR 120m AfDB-funded university programme's digital and infrastructure work.
 
 </div>
 
@@ -1807,6 +1879,20 @@ Summarised under [Digitalisation of sub-national government](#digitalisation-of-
 **[تحديث كاميرات مراقبة ترامواي الدار البيضاء يكلف زهاء 38 مليون درهم](https://www.hespress.com/%d8%aa%d8%ad%d8%af%d9%8a%d8%ab-%d9%83%d8%a7%d9%85%d9%8a%d8%b1%d8%a7%d8%aa-%d9%85%d8%b1%d8%a7%d9%82%d8%a8%d8%a9-%d8%aa%d8%b1%d8%a7%d9%85%d9%88%d8%a7%d9%8a-%d8%a7%d9%84%d8%af%d8%a7%d8%b1-%d8%a7%d9%84-1863545.html)** — Hespress, 29 December 2026
 
 Casa Transports chose a bid of about MAD 37.98 million to replace analogue video surveillance on tram line T1. The work covers 560 digital cameras and a network upgrade, and the bid is 16.59% above the estimate.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Greater Marrakech public-space camera system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Marrakech Allocates MAD 150 Million to Install 927 Surveillance Cameras](https://www.moroccoworldnews.com/2026/12/353558/marrakech-allocates-mad-150-million-to-install-927-surveillance-cameras/)** — Morocco World News, 30 December 2026
+
+MAD 150 million agreement for 927 more public-space cameras in Greater Marrakech, 2027-2028.
 
 </div>
 
