@@ -3,9 +3,9 @@ title: Chad — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: TCD
-ledger_rows: 36
+ledger_rows: 38
 not_held: 18
-record: ba39b35059ed
+record: fcb4ab6fa262
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -39,6 +39,28 @@ record: ba39b35059ed
 </nav>
 
 ### Legislation and regulation
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Corporate levy on non-resident digital businesses</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Loi n 016/AN-SENAT/2026 portant loi des Finances pour 2027](https://ecofinances.gouv.td/wp-content/uploads/2026/12/Decret-3563-PR-2026_LFI-2027-Tchad.pdf)** — Ministère des Finances, du Budget, de l'Économie, du Plan et de la Coopération Internationale (Tchad), 7 December 2026
+
+Chad's 2027 finance law: transfer tax repealed, digital-services VAT, AI VAT exemption and 75% customs abatement.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Chad begins taxing foreign digital services at 3%](https://frontlineafrica.tv/chad-3-percent-tax-foreign-digital-services-january-2027/)** — Frontline Africa, 1 January 2027
+
+From 1 January 2027 non-resident digital firms owe 3% of pre-tax revenue from users in Chad, filed quarterly.
+
+</div>
+
+</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -276,6 +298,20 @@ Summarised under [Regional collaboration](#regional-collaboration).
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Torbol telecommunications mast, Ennedi-Ouest</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tchad : l'ADETIC déploie un pylône stratégique pour désenclaver l'Ennedi-Ouest](https://www.alwihdainfo.com/tchad-ladetic-deploie-un-pylone-strategique-pour-desenclaver-lennedi-ouest/)** — Alwihda Info, 31 December 2026
+
+Universal-service mast opened at Torbol, Ennedi-Ouest; Airtel urged to use it, Safitel to supply connectivity.
+
+</div>
+
+</div>
+
 ### Technical Capacity
 
 <div class="monthly-story" markdown="1">
@@ -355,6 +391,14 @@ Chad's finance minister, Tahir Hamid Nguilin, announced on 4 December 2026 a pla
 **[Mobile Money : le Tchad veut lever la taxe de 0,2% fixée aux utilisateurs](https://lendjampost.com/mobile-money-le-tchad-veut-lever-la-taxe-de-02-fixee-aux-utilisateurs/)** — Le N'Djam Post, 4 December 2026
 
 Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
+
+</div>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Loi n 016/AN-SENAT/2026 portant loi des Finances pour 2027](https://ecofinances.gouv.td/wp-content/uploads/2026/12/Decret-3563-PR-2026_LFI-2027-Tchad.pdf)** — Ministère des Finances, du Budget, de l'Économie, du Plan et de la Coopération Internationale (Tchad), 7 December 2026
+
+Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
