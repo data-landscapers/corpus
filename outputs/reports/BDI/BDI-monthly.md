@@ -3,9 +3,9 @@ title: Burundi — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: BDI
-ledger_rows: 12
+ledger_rows: 13
 not_held: 6
-record: b58fa5133af9
+record: 97ca35968356
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -24,6 +24,8 @@ record: b58fa5133af9
 <a href="#digitalisation">Digitalisation</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#capacity">Capacity</a>
+<span class="article-toc__sep" aria-hidden="true">&middot;</span>
+<a href="#inclusion">Inclusion</a>
 </nav>
 
 ## Governance
@@ -261,6 +263,28 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 **[Africa Prioritizes Human Connection in Education in the Age of AI](https://www.ecofinagency.com/news-services/0812-61610-africa-prioritizes-human-connection-in-education-in-the-age-of-ai)** — Ecofin Agency, 8 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/BEN/BEN-monthly.html" title="BEN">Benin</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/CIV/CIV-monthly.html" title="CIV">Côte d'Ivoire</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
 
 The Association for the Development of Education in Africa has joined the Global Commission for Human Connection, launched on 4 December 2026. The commission studies relationships in education in the age of AI. Related work includes AI competency frameworks for Benin, Burundi, Côte d'Ivoire and Senegal.
+
+</div>
+
+</div>
+
+## Inclusion
+
+<nav class="article-toc monthly-subnav" aria-label="Topics under Inclusion">
+<a href="#access-to-services">Access to services</a>
+</nav>
+
+### Access to services
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Registration and digital payment reaching refugees</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UNICEF Burundi Flash Update #2: DR Congo new refugee influx into Burundi](https://www.unicef.org/media/187666/file/UNICEF-Burundi-Humanitarian-Flash-Update-No.2%28DR-Congo-New-Refugee-Influx-into-Burundi%29,22-December-2026.pdf)** — UNICEF Burundi, 22 December 2026
+
+5,977 people from DR Congo pre-registered in Burundi between 2 and 21 December 2026.
 
 </div>
 
