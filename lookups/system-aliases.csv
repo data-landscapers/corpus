@@ -1,1 +1,43 @@
 country,alias,name,note
+BFA,Agri-voucher digital platform,AgriVoucher,agriculture
+BWA,LAPCAS,"Land Information System, Ministry of Lands and Agriculture",agriculture
+BWA,Animal Disease Surveillance Dashboard,"Animal Disease Surveillance Dashboard, Ministry of Lands and Agriculture",agriculture
+CIV,Système National de Traçabilité,Système National de Traçabilité du café-cacao (SNT),agriculture
+CIV,e-Cadastre,e-Cadastre Côte d'Ivoire,agriculture
+DZA,National Agricultural Registry,"National Agricultural Register (RNA), National Chamber of Agriculture",agriculture
+EGY,National real estate identification system,National Real Estate ID system,agriculture
+EGY,National ID for Property,National Real Estate ID system,agriculture
+EGY,الرقم القومي العقاري,National Real Estate ID system,agriculture
+EGY,Technological Center Survey for Real Estate Registration,Technological Center for Real Estate Registration Survey,agriculture
+ETH,8028-farmer hotline,8028 Farmers Hotline,agriculture
+ETH,NARLAIS,National Rural Land Administration Information System (NRLAIS),agriculture
+ETH,Digital Extension Platform (DEP),"Digital extension system, Ministry of Agriculture",agriculture
+GHA,Enterprise Land Information System,Enterprise Land Information System (ELIS),agriculture
+GIN,base de données du cadastre de la Moyenne Guinée,Base de données du cadastre foncier de la Moyenne Guinée,agriculture
+GMB,National Land Information System,National Land Information System (LIS),agriculture
+KEN,TeleCense,"TeleCense early warning platform, DRSRS",agriculture
+KEN,Kenya Integrated Agriculture Management Information System,Kenya Integrated Agriculture Management Information System (KIAMIS),agriculture
+LBR,e-voucher system,"E-voucher system for input distribution, Ministry of Agriculture",agriculture
+LBY,MerWat-Libya,MerWat-Libya platform,agriculture
+LBY,MerWat-Libya Geospatial Platform,MerWat-Libya platform,agriculture
+LSO,Lesotho National Farmer Registry and Electronic Voucher Management System,Lesotho Integrated Agriculture Management Information System,agriculture
+MAR,mouhafadati,ANCFCC land registry and cadastre system (e-Conservation and e-Cadastre),agriculture
+MLI,Guichet unique du foncier,Guichet unique du foncier (SIFGUF),agriculture
+MUS,National Animal Identification and Recording System,National Livestock Information System (NLIS),agriculture
+NAM,Computerized Deeds Registration System,Computerised Deeds Registration System,agriculture
+NAM,Digital Cadastral Information System,"Digital Cadastral Information System, Surveyor General",agriculture
+NGA,National Digital Farmers Registry,National Digital Farmers Registry (NDFR),agriculture
+RWA,e-Soko platform,e-Soko,agriculture
+SLE,NEWS system,"Food and Nutrition Security Early Warning System (FNS-EWS), Ministry of Agriculture and Food Security",agriculture
+SOM,Fisheries Data Management System,"Fisheries Data Management System, Somaliland Ministry of Fisheries and Marine Resources",agriculture
+STP,Sistema Integrado do Registo de Propriedade,Sistema Integrado de Registo de Propriedade (SIRP),agriculture
+STP,VMS,"Vessel monitoring system, Fisheries Inspection Department",agriculture
+TCD,Guichet Unique,GIRAF,agriculture
+TUN,IREY app,"IREY irrigation advice app, Institut National des Grandes Cultures",agriculture
+TUN,système informatique global de traitement des données du registre foncier (2ème version),"Système informatique global du registre foncier, ONPF",agriculture
+TUN,Système d'Informations Foncières de la Tunisie,"Système d'Informations Foncières de la Tunisie (TLIS), OTC",agriculture
+TZA,Warehouse Receipt System,"Warehouse Receipt Management System, Warehouse Receipts Regulatory Board",agriculture
+TZA,Warehouse Receipts System,"Warehouse Receipt Management System, Warehouse Receipts Regulatory Board",agriculture
+ZMB,National Farmer Registry,Zambia Integrated Agriculture Management Information System,agriculture
+ZMB,Digital Climate Advisory Service (DCAS),Digital Climate Advisory Service,agriculture
+ZWE,EOSTAT,National EO-assisted crop monitoring system,agriculture
