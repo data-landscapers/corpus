@@ -1,14 +1,14 @@
 ---
-title: Togo — News, Nov – Dec 2026
-compiled: 2026-12-30
-period: 2026-11-01 to 2026-12-30
+title: Togo — News, Dec 2026 – Jan 2027
+compiled: 2027-01-01
+period: 2026-12-01 to 2027-01-01
 place: TGO
-ledger_rows: 84
+ledger_rows: 45
 not_held: 12
-record: 073dd6d17139
+record: 219014e63361
 ---
 
-# News, Nov – Dec 2026
+# News, Dec 2026 – Jan 2027
 
 *Developments reported in sources published between the beginning of last month and today, grouped by story, oldest first.*
 
@@ -28,8 +28,6 @@ record: 073dd6d17139
 <a href="#capacity">Capacity</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#data">Data</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#geopolitics">Geopolitics</a>
 </nav>
 
 ## Governance
@@ -42,95 +40,9 @@ record: 073dd6d17139
 <a href="#data-protection">Data protection</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#standards">Standards</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#public-debate-and-participation-in-policymaking">Public debate and participation in policymaking</a>
 </nav>
 
 ### Strategies, plans and policies
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Digital and AI Compact 2026-2031</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[À Lomé, le réseau Afric’innov repense l’accompagnement des entrepreneurs à l’ère de l’IA](https://www.togofirst.com/fr/formation/0711-20576-a-lome-le-reseau-afric-innov-repense-l-accompagnement-des-entrepreneurs-a-l-ere-de-l-ia)** — Togo First, 7 November 2026
-
-The Afric'innov network of business support bodies met in Lomé from 5 to 7 November 2026 to reconsider its role as AI spreads. Togo First also reports that Togo expects a national supercomputer in the first half of 2027. A computing window for about 30 firms is expected from 2028.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Postal-sector development policy 2026-2029</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Conseil des ministres du 06 novembre 2026](https://www.republiquetogolaise.tg/gestion-publique/0711-12467-conseil-des-ministres-du-06-novembre-2026)** — Togo Officiel, République Togolaise, 7 November 2026
-
-Togo's Council of Ministers met on 6 November 2026 and authorised submission for adoption of a national postal-sector policy for 2026-2029. Its five orientations include digital transformation, digital financial services and e-commerce. The council also took a first reading of a bill amending the 2018 land and property code to digitalise land management and create a national land observatory.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Media regulator's register of content creators</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Réseaux sociaux : la HARC recense les créateurs de contenus](https://www.republiquetogolaise.tg/tic/1011-12481-reseaux-sociaux-la-harc-recense-les-createurs-de-contenus)** — République togolaise (site officiel), 10 November 2026
-
-Togo's communication regulator, HARC, called on content creators, bloggers and influencers to register in its database, in a communiqué of 9 November 2026. A QR-code form collects identity, residence, field of activity, and electronic and telephone contacts. The regulator says it wants an up-to-date directory of people active on digital platforms, the government portal reported on 10 November 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National cloud strategy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Implementation Status & Results Report: Togo Digital Acceleration Project (P179138)](https://documents1.worldbank.org/curated/en/099113026175029107/pdf/P179138-8b1ed968-9281-4d0b-9120-85f9c0d685fd.pdf)** — The World Bank, 30 November 2026
-
-The World Bank lowered Togo's digital acceleration project to moderately satisfactory in November 2026. Connectivity contracts had not been signed on time. Additional financing of US$20 million lets all five broadband lots be awarded together.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National E-Commerce Strategy 2022-2026</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Togo: ECA supports transition towards a new National E-Commerce strategy](https://www.uneca.org/stories/togo-eca-supports-transition-towards-new-national-e-commerce-strategy)** — UN Economic Commission for Africa, 30 November 2026
-
-Togo and the UN Economic Commission for Africa are holding a workshop in Lomé on 1 and 2 December 2026. It reviews the National E-Commerce Strategy 2022-2026 and sets priorities for 2027-2031. The new strategy is to align with the ECOWAS e-commerce strategy and the AfCFTA Digital Trade Protocol.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National e-waste strategy</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Implementation Status & Results Report: Togo Digital Acceleration Project (P179138)](https://documents1.worldbank.org/curated/en/099113026175029107/pdf/P179138-8b1ed968-9281-4d0b-9120-85f9c0d685fd.pdf)** — The World Bank, 30 November 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -169,34 +81,6 @@ Togo's media regulator, HARC, has made social media regulation a priority for 20
 </div>
 
 ### Legislation and regulation
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Cybersecurity and cybercrime statute and its 2022 amendments</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[The Shrinking Civic Space in Togo: A Situational Report on Freedom of Expression, Press Freedom and Digital Rights in Togo, September 2025 – September 2026](https://mfwa.org/wp-content/uploads/2026/11/Togo-FoE-Annual-Report_2025-2026-designed-2.pdf)** — Media Foundation for West Africa, 1 November 2026
-
-The Media Foundation for West Africa reviewed free expression in Togo to September 2026. It covers the previous twelve months. Prosecutors treated social media posts as security offences. Some detainees waited ten days to see a judge.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Code du numerique (unified digital code)</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Implementation Status & Results Report: Togo Digital Acceleration Project (P179138)](https://documents1.worldbank.org/curated/en/099113026175029107/pdf/P179138-8b1ed968-9281-4d0b-9120-85f9c0d685fd.pdf)** — The World Bank, 30 November 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -241,48 +125,6 @@ Togo's Council of Ministers gave a first reading on 17 December 2026 to a decree
 </div>
 
 ### Data protection
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Identity agency's data-protection policy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Politique de protection des données](https://anid.gouv.tg/politique-protection-donnees/)** — Agence nationale d'identification (ANID), 10 November 2026
-
-Togo's identification agency, ANID, published a data protection policy in force from 10 November 2026. Identity and biometric data are hosted in Togo and kept for the person's lifetime. Banks, telecoms operators and other approved bodies may be charged for identity checks made with the person's consent.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Certification of data protection officers</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Protection des données personnelles : 28 Correspondants certifiés par l’IPDCP - IPDCP](https://ipdcp.tg/protection-des-donnees-personnelles-28-correspondants-certifies-par-lipdcp/)** — IPDCP, 18 November 2026
-
-Togo's data protection authority, the IPDCP, presented certificates to 28 data protection correspondents in Lomé on 18 November 2026. They come from banks, insurers, telecom operators, ports and local authorities. Training began in June 2026, with an assessment on 30 September and 1 October.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Instance de protection des donnees a caractere personnel</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Protection des données personnelles : 28 Correspondants certifiés par l’IPDCP - IPDCP](https://ipdcp.tg/protection-des-donnees-personnelles-28-correspondants-certifies-par-lipdcp/)** — IPDCP, 18 November 2026
-
-Summarised under [Data protection](#data-protection).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -350,22 +192,6 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 </div>
 
-### Public debate and participation in policymaking
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Public prosecutor's policy of criminal prosecution for social-media misuse</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[The Shrinking Civic Space in Togo: A Situational Report on Freedom of Expression, Press Freedom and Digital Rights in Togo, September 2025 – September 2026](https://mfwa.org/wp-content/uploads/2026/11/Togo-FoE-Annual-Report_2025-2026-designed-2.pdf)** — Media Foundation for West Africa, 1 November 2026
-
-Summarised under [Legislation and regulation](#legislation-and-regulation).
-
-</div>
-
-</div>
-
 ## Finance
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Finance">
@@ -394,20 +220,6 @@ Togo's National Assembly gave final approval on 22 December 2026 to a 2027 budge
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Togo Digital Acceleration Project</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Implementation Status & Results Report: Togo Digital Acceleration Project (P179138)](https://documents1.worldbank.org/curated/en/099113026175029107/pdf/P179138-8b1ed968-9281-4d0b-9120-85f9c0d685fd.pdf)** — The World Bank, 30 November 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Second Development Policy Operation (IDA policy credit)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -431,34 +243,6 @@ The World Bank Group said on 17 December 2026 it is backing a debt swap for Togo
 </nav>
 
 ### Connectivity
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">AXIAN Telecom tower estate in Togo</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[AXIAN Telecom Revenue Rises 23% to $1.5 Billion in Nine Months](https://techafricanews.com/2026/11/26/axian-telecom-revenue-rises-23-percent-to-1-5-billion/)** — Tech Africa News, 26 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/TZA/TZA-monthly.html" title="TZA">Tanzania</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/MDG/MDG-monthly.html" title="MDG">Madagascar</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/SEN/SEN-monthly.html" title="SEN">Senegal</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a>
-
-AXIAN Telecom reported unaudited revenue of $1.505 billion for the nine months to September 2026, up 23% from $1.224 billion, and adjusted EBITDA of $626 million, up 20%. Digital and mobile financial services grew 38%. Nine-month profit fell to $41 million from $196 million, partly from a fair-value loss on its Jumia investment. Subscribers rose 11% to 47.8 million.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Five-lot national broadband connectivity contract (Togo Digital Acceleration Project)</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Implementation Status & Results Report: Togo Digital Acceleration Project (P179138)](https://documents1.worldbank.org/curated/en/099113026175029107/pdf/P179138-8b1ed968-9281-4d0b-9120-85f9c0d685fd.pdf)** — The World Bank, 30 November 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -542,28 +326,6 @@ Canalbox has extended its home fibre network to Kara, its third Togolese city. I
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Nigeria-Togo data park</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria and Togo Sign Memorandum of Understanding to Develop Twinned Data Park](https://fmcide.gov.ng/nigeria-and-togo-sign-memorandum-of-understanding-to-develop-twinned-data-park/)** — Federal Ministry of Communications, Innovation and Digital Economy (Nigeria), 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
-
-Nigeria and Togo signed a memorandum of understanding in Lagos on 26 November 2026 to develop twinned data parks. Nigeria's would sit on land beside Egbin Power Station, and Togo's would serve as a backup and disaster-recovery site. A joint special purpose vehicle with government and private equity would own them. The World Bank is engaged on assessment and structuring.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Nigeria, Togo Target $50m Data Parks To Retain West Africa's Digital Economy](https://leadership.ng/nigeria-togo-target-50m-data-parks-to-retain-west-africas-digital-economy/)** — Leadership, 27 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/NGA/NGA-monthly.html" title="NGA">Nigeria</a>
-
-Nigeria and Togo signed an agreement in Lagos on 26 November 2026 to develop interconnected data parks. The first phase is estimated at between $30 million and $50 million, with initial milestones targeted for the second quarter of 2027, subject to funding. The two governments plan a joint special purpose vehicle. The World Bank took part in the discussions.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Lome Data Centre capacity and utilisation</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -581,14 +343,6 @@ Summarised under [Connectivity](#connectivity).
 <div class="monthly-story" markdown="1">
 
 <p class="monthly-story__name">Togo Cyber Arena</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Cybersécurité : le Togo organise son premier grand rendez-vous national](https://www.republiquetogolaise.tg/gestion-publique/2011-12515-cybersecurite-le-togo-organise-son-premier-grand-rendez-vous-national)** — République Togolaise, 20 November 2026
-
-Togo's national cybersecurity agency, ANCy, held the first Togo Cyber Arena in Lomé on 19 and 20 November 2026, supported by GIZ. The programme included a national capture-the-flag final, a demonstration of the national incident response centre and workshops.
-
-</div>
 
 <div class="bulletin-item" markdown="1">
 
@@ -667,28 +421,12 @@ The West African Development Bank (BOAD) confirmed on 26 December 2026 a ransomw
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#digital-payments-and-fintech">Digital Payments and Fintech</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#registries">Registries</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#sectoral-management-information-systems">Sectoral management information systems</a>
 <span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#other-govtech-and-e-gov">Other GovTech and e-Gov</a>
 </nav>
 
 ### Data Exchange
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">e-Vital Togo electronic birth and death notification</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Togo : e-Vital, un projet pour moderniser l’enregistrement des naissances et des décès](https://togoscoop.tg/togo-e-vita-un-projet-pour-moderniser-lenregistrement-des-naissances-et-des-deces/)** — Togo Scoop Info, 5 November 2026
-
-Officials met in Lomé on 5 and 6 November 2026 to validate the tools of the e-Vital project. Health facilities will record births and deaths and send them electronically to civil-status offices. The pilot covers four communes, funded by Vital Strategies for one year.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -735,34 +473,6 @@ Togo is preparing an X-Road-based network to let public bodies exchange data sec
 </div>
 
 ### Digital Identity and CRVS
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Data-protection authority's authorisation for biometric and identification-number processing</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Politique de protection des données](https://anid.gouv.tg/politique-protection-donnees/)** — Agence nationale d'identification (ANID), 10 November 2026
-
-Summarised under [Data protection](#data-protection).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">e-ID online authentication service</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Politique de protection des données](https://anid.gouv.tg/politique-protection-donnees/)** — Agence nationale d'identification (ANID), 10 November 2026
-
-Summarised under [Data protection](#data-protection).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -838,34 +548,6 @@ WACREN, Eko-Konnect and DAASI International have started work on BonafID. It is 
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">WAEMU instant payment platform, Togolese participation</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Togo: Instant Payment Platform Processed Nearly CFAF 15 Billion in Transactions by End-October](https://www.togofirst.com/en/economic-governance/0511-20563-togo-instant-payment-platform-processed-nearly-cfaf-15-billion-in-transactions-by-end-october)** — Togo First, 5 November 2026
-
-BCEAO said on 5 November 2026 that its PI-SPI instant payment platform had processed nearly CFAF 15 billion in 163,000 transactions in Togo by the end of October. The platform has 3.9 million users in Togo and 17 connected providers. The bank spoke at the start of a student awareness campaign in Lomé.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Mobile money interoperability</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Catherine Savery (DG de Mixx Togo) : « Dans cinq ans, Mixx sera une super-app, la référence des services financiers au Togo »](https://www.togofirst.com/fr/finance/0911-20585-catherine-savery-dg-de-mixx-togo-dans-cinq-ans-mixx-sera-une-super-app-la-reference-des-services-financiers-au-togo)** — Togo First, 9 November 2026
-
-Mixx Togo had 3.12 million accounts at the end of June 2026, 56% of the mobile money market. Since 2 November 2026 interoperable transfers in Togo run through the BCEAO's PI-SPI. They are free to senders up to CFAF 8,000 a day. Mixx is now a licensed e-money issuer.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Mobile-money subscribers and transaction value</p>
 
 <div class="bulletin-item bulletin-item--xref" markdown="1">
@@ -892,51 +574,7 @@ Togolese Moov Money subscribers can now invest by phone in four mutual funds man
 
 </div>
 
-### Registries
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Code foncier et domanial and the computerised cadastre</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Conseil des ministres du 06 novembre 2026](https://www.republiquetogolaise.tg/gestion-publique/0711-12467-conseil-des-ministres-du-06-novembre-2026)** — Togo Officiel, République Togolaise, 7 November 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Civil-status records digitised with UNDP support</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[27 155 actes d'état civil numérisés : ce que le partenariat entre le Togo et le PNUD a déjà permis](https://r-freenews.com/27-155-actes-detat-civil-numerises-ce-que-le-pa/)** — R Free News, 19 November 2026
-
-A workshop in Lomé on 18 and 19 November 2026 evaluated the 2024 to 2027 cooperation programme between Togo and the UNDP. The UNDP said it helped digitise 27,155 civil-status records in 2025. The conclusions are to shape the 2028 to 2032 programme.
-
-</div>
-
-</div>
-
 ### Sectoral management information systems
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Budget and accounting information system (SIBC)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Togo : le gouvernement prépare une refonte de son système de gestion budgétaire et comptable](https://www.togofirst.com/fr/finance/1311-20643-togo-le-gouvernement-prepare-une-refonte-de-son-systeme-de-gestion-budgetaire-et-comptable)** — Togo First, 13 November 2026
-
-Togo's Ministry of Finance issued a call for expressions of interest, reported on 13 November 2026. It seeks a firm to diagnose the state's budget and accounting information system. The firm is to propose a modernisation strategy and roadmap. It is also to propose a prioritised and costed action plan.
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -956,21 +594,13 @@ Togo's chemical weapons authority, ANIAC, reported on 22 December 2026 on its ye
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">BIOSECU-CRT online proof-of-life for public-sector pensioners</p>
+<p class="monthly-story__name">Social security fund's online services platform</p>
 
 <div class="bulletin-item" markdown="1">
 
-**[CRT : les retraités, le contrôle de vie désormais possible en ligne depuis les téléphones | Levisionnaire](https://levisionnaire.tg/crt-les-retraites-le-controle-de-vie-desormais-possible-en-ligne-depuis-les-telephones/)** — Le Visionnaire (Togo), 12 November 2026
+**[Togo : à la FIL, la CNSS, l’INAM et la CRT présentent leurs plateformes numériques](https://levisionnaire.tg/togo-a-la-fil-la-cnss-linam-et-la-crt-presentent-leurs-plateformes-numeriques/)** — Le Visionnaire, 9 December 2026
 
-Togo's public-sector pension fund, the Caisse de retraite du Togo, is moving the twice-yearly proof-of-life check for pensioners online. It uses its BioCQ CRT platform, with an ID upload and facial recognition by smartphone. Launch and a three-month enrolment phase are set for 16 November 2026.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[BIOSECU CRT / Le contrôle de vie des retraités entre dans l'ère du numérique - Ministère des Finances et du Budget](https://finances.gouv.tg/biosecu-crt-le-controle-de-vie-des-retraites-entre-dans-lere-du-numerique/)** — Ministère des Finances et du Budget, Togo, 17 November 2026
-
-Togo's finance minister launched BIOSECU-CRT on 16 November 2026, an online facial-recognition check that pensioners are alive. It covers the Caisse de Retraites du Togo's 40,043 beneficiaries as at end-October 2026. It reuses the CNSS's BIOSECU system, built with the Togolese integrator LIKSOFT, and enrolment is open to 16 February 2027. The CRT and INAM are to merge into one social security institute.
+Togo's social security, health insurance and pension funds showed their online services at the Lomé International Fair on 9 December 2026. These include online registration and a remote proof-of-life check for pensioners using facial recognition with human review.
 
 </div>
 
@@ -982,59 +612,9 @@ Togo's finance minister launched BIOSECU-CRT on 16 November 2026, an online faci
 
 <div class="bulletin-item" markdown="1">
 
-**[United Nations E-Government Survey 2026: From Digital Government to Agentic Government (25th Anniversary Edition)](https://desapublications.un.org/file/23141/download)** — United Nations Department of Economic and Social Affairs, 19 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-The UN Department of Economic and Social Affairs published the full 2026 E-Government Survey report on 19 November 2026. It finds 151 of 194 countries in the high or very high groups of the E-Government Development Index and 1.95 billion people in countries below the global average. It has a chapter on agentic government.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
 **[Le virage numérique se confirme](https://www.republicoftogo.com/toutes-les-rubriques/politique/le-virage-numerique-se-confirme)** — République Togolaise (republicoftogo.com), 23 December 2026
 
 Togo rose 18 places in the UN E-Government Survey 2026, a government site reported. Its index score grew 42%, which put the country in the high group.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Guichet National du Service Public</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Urbanisme : deux nouvelles démarches accessibles en ligne](https://www.republiquetogolaise.tg/services-publics/2611-12536-urbanisme-deux-nouvelles-demarches-accessibles-en-ligne)** — République Togolaise (Togo Officiel), 26 November 2026
-
-Togo's urban planning ministry added two procedures to the national public services portal. Users can now file a complaint about a building permit and appeal a planning decision online.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Togocham online certificates of origin</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Commerce extérieur : les demandes d'attestation et de certificat d'origine digitalisées](https://www.republiquetogolaise.tg/tic/2711-12541-commerce-exterieur-les-demandes-dattestation-et-de-certificat-dorigine-digitalisees)** — République Togolaise (Togo Officiel), 27 November 2026
-
-Togo's Chamber of Commerce and Industry will take applications for the attestation of origin and the Form A certificate of origin only online from 30 November 2026. Firms apply on the Togocham platform, free of charge. An exporters' training session was held on 24 November.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Social security fund's online services platform</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Togo : à la FIL, la CNSS, l’INAM et la CRT présentent leurs plateformes numériques](https://levisionnaire.tg/togo-a-la-fil-la-cnss-linam-et-la-crt-presentent-leurs-plateformes-numeriques/)** — Le Visionnaire, 9 December 2026
-
-Togo's social security, health insurance and pension funds showed their online services at the Lomé International Fair on 9 December 2026. These include online registration and a remote proof-of-life check for pensioners using facial recognition with human review.
 
 </div>
 
@@ -1134,48 +714,6 @@ Summarised under [Legislation and regulation](#legislation-and-regulation).
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Togo AI Lab</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Un supercalculateur pour accélérer l’innovation technologique, l’intelligence artificielle et la prise de décision stratégique au Togo](https://www.undp.org/fr/togo/actualites/un-supercalculateur-pour-accelerer-linnovation-technologique-lintelligence-artificielle-et-la-prise-de-decision-strategique-au-togo)** — UNDP Togo, 3 November 2026
-
-UNDP says Togo has had a GPU server at the Lomé Data Centre since July 2026, run by Togo AI Lab. It handled 50,200 requests between August and October, and the data stays in Togo.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Placing on the Ayre Index of AI readiness</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[IA : jusqu’à 262 millions de dollars de gain potentiel pour le Togo](https://www.republicoftogo.com/toutes-les-rubriques/eco-finance/ia-jusqu-a-262-millions-de-dollars-de-gain-potentiel-pour-le-togo)** — République Togolaise (republicoftogo.com), 5 November 2026
-
-The Ayre Think Tank published an AI readiness index at the Commonwealth summit in Antigua and Barbuda, reported on 5 November 2026. Togo scored 42.6 out of 100, against a readiness threshold of 53, and ranked 37th of 56 countries. The study puts the ten-year economic gain from AI at 83 to 262 million dollars, using IMF scenarios.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National supercomputer</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[À Lomé, le réseau Afric’innov repense l’accompagnement des entrepreneurs à l’ère de l’IA](https://www.togofirst.com/fr/formation/0711-20576-a-lome-le-reseau-afric-innov-repense-l-accompagnement-des-entrepreneurs-a-l-ere-de-l-ia)** — Togo First, 7 November 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Voix du Togo national-languages speech and translation platform</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1206,28 +744,6 @@ The cooperative finance confederation CIF gave its regional hackathon prize to Y
 
 <div class="monthly-story" markdown="1">
 
-<p class="monthly-story__name">Digital toolbox for very small and medium enterprises</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[BoD-TPME : les start-up togolaises peuvent déposer leur logiciel](https://actulome.com/bod-tpme-appel-startups-solutions-numeriques/)** — ActuLome, 21 November 2026
-
-Togo has invited start-ups and developers to list locally built software on BoD-TPME, its public digital toolbox for small businesses, ActuLome reported on 21 November 2026. The call opened in the week of 20 November. No selection criteria or closing date have been published, and the catalogue had mainly listed international open-source tools.
-
-</div>
-
-<div class="bulletin-item" markdown="1">
-
-**[Togo Opens Software Platform to Local Developers](https://www.togofirst.com/en/itc/2311-20728-togo-opens-software-platform-to-local-developers)** — Togo First, 23 November 2026
-
-Togo opened a call on 20 November 2026 for local developers to list software on the BoD-TPME platform. Applications close on 8 January 2027; small businesses buying listed tools may receive subsidies. Agence Togo Digital developed the platform, a digital toolkit for small businesses launched in Kara in June 2026.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
 <p class="monthly-story__name">Yas operations and business support systems replacement (Whale Cloud)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1241,20 +757,6 @@ Yas Group has signed Whale Cloud to modernise its operations and business suppor
 </div>
 
 ### Innovation ecosystem
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">National Innovation Agency</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Implementation Status & Results Report: Togo Digital Acceleration Project (P179138)](https://documents1.worldbank.org/curated/en/099113026175029107/pdf/P179138-8b1ed968-9281-4d0b-9120-85f9c0d685fd.pdf)** — The World Bank, 30 November 2026
-
-Summarised under [Strategies, plans and policies](#strategies-plans-and-policies).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1273,56 +775,10 @@ Togo's digital minister, Cina Lawson, said the founding start-ups of TogoTech ha
 ## Capacity
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Capacity">
-<a href="#literacy">Literacy</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#training-and-skills">Training and skills</a>
 </nav>
 
-### Literacy
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Basic digital skills programme for 20,000 civil servants</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[20.000 fonctionnaires formés au numérique](https://www.republicoftogo.com/toutes-les-rubriques/developpement/20.000-fonctionnaires-formes-au-numerique)** — Republique Togolaise, 18 November 2026
-
-The government's Agence Togo Digital announced on 18 November 2026 a pilot programme to train 20,000 civil servants in basic digital skills. Training is designed to work on weak connections, so staff can learn at their own pace from the workplace. No start date is given.
-
-</div>
-
-</div>
-
 ### Training and skills
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">SIFA digital skills programme</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[PROGRAMME SIFA : 1 000 jeunes formés aux compétences numériques au Togo](https://www.education.gouv.tg/programme-sifa-1-000-jeunes-formes-aux-competences-numeriques-au-togo/)** — Ministère de l'Education Nationale, 3 November 2026
-
-Togo's education ministry reported that 1,000 young people have been trained in digital skills under the African Union's Skills Initiative for Africa. AUDA-NEPAD runs the programme with German funding through KfW, and the firm SAYNA operates it in Togo. Training covers ten digital trades and is delivered through 15 public and private hubs in all five regions.
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Corporate data-protection correspondents programme</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Protection des données personnelles : 28 Correspondants certifiés par l’IPDCP - IPDCP](https://ipdcp.tg/protection-des-donnees-personnelles-28-correspondants-certifies-par-lipdcp/)** — IPDCP, 18 November 2026
-
-Summarised under [Data protection](#data-protection).
-
-</div>
-
-</div>
 
 <div class="monthly-story" markdown="1">
 
@@ -1355,40 +811,8 @@ The University of Kara and the Institut Superieur Mgr Bakpessi certified 112 dig
 ## Data
 
 <nav class="article-toc monthly-subnav" aria-label="Topics under Data">
-<a href="#open-data">Open data</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
 <a href="#geospatial-data">Geospatial data</a>
 </nav>
-
-### Open data
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Open government data portal or policy</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Conditions Générales d'Utilisation — opendata.gouv.tg](https://opendata.gouv.tg/pages/legal/cgu)** — opendata.gouv.tg — Plateforme ouverte des données publiques togolaises (Agence Togo Digital), 11 November 2026
-
-The terms of use of Togo's open data platform, opendata.gouv.tg, make registration free. Published data is under an open licence unless stated otherwise. The page names no specific licence and carries no date (checked 11 November 2026).
-
-</div>
-
-</div>
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Finance ministry reform portal document library (togoreformes.gouv.tg)</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Tous les documents](https://togoreformes.gouv.tg/documents)** — SP-PRPF (Secretariat permanent du suivi des politiques de reformes et des programmes financiers), 13 November 2026
-
-Togo's reform and financial programmes secretariat keeps a library of 642 documents on budgets, debt, government financial operations tables and reforms. The newest posting is dated 13 November 2026. The 2027 finance bill and the green and gender budgets were posted between September and November 2026.
-
-</div>
-
-</div>
 
 ### Geospatial data
 
@@ -1431,46 +855,6 @@ Togo First reported on 16 December 2026 that Togo is drafting a national geospat
 **[Togo Drafts National Plan to Improve Geospatial Data Management](https://www.togofirst.com/en/economic-governance/1612-20985-togo-drafts-national-plan-to-improve-geospatial-data-management)** — Togo First, 16 December 2026
 
 Summarised under [Geospatial data](#geospatial-data).
-
-</div>
-
-</div>
-
-## Geopolitics
-
-<nav class="article-toc monthly-subnav" aria-label="Topics under Geopolitics">
-<a href="#china-activities">China activities</a>
-<span class="article-toc__sep" aria-hidden="true">&middot;</span>
-<a href="#digital-sovereignty">Digital sovereignty</a>
-</nav>
-
-### China activities
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Ecobank and CIPS memorandum of understanding</p>
-
-<div class="bulletin-item" markdown="1">
-
-**[Estelle Komlan, Managing Director of Ecobank Togo: 'With CIPS, We Want to Make Payments to China Faster and Cheaper'](https://www.togofirst.com/en/banking/0211-20515-estelle-komlan-managing-director-of-ecobank-togo-with-cips-we-want-to-make-payments-to-china-faster-and-cheaper)** — Togo First, 2 November 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/XAF/XAF-monthly.html" title="XAF">Africa</a>
-
-Ecobank signed an agreement with China's CIPS payment system in Beijing on 10 October 2026. The head of Ecobank Togo says the aim is direct access across its 34 African markets, with renminbi payments through fewer banks. Guinea has had indirect access via Bank of China since March 2026.
-
-</div>
-
-</div>
-
-### Digital sovereignty
-
-<div class="monthly-story" markdown="1">
-
-<p class="monthly-story__name">Hosting location of the e-ID database</p>
-
-<div class="bulletin-item bulletin-item--xref" markdown="1">
-
-**[Politique de protection des données](https://anid.gouv.tg/politique-protection-donnees/)** — Agence nationale d'identification (ANID), 10 November 2026
-
-Summarised under [Data protection](#data-protection).
 
 </div>
 
