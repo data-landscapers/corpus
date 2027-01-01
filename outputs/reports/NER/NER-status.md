@@ -237,7 +237,7 @@ That single licence under the 2024 instruction ties Guinea-Bissau's for the fewe
 ### Other GovTech and e-Gov
 <!-- dpi.govtech -->
 
-[Public Administration is one of Niger's three best-scoring Ibrahim Index sub-categories, at 59.4 out of 100 in 2025, joint 21st of 54 African states](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-ne_EN.pdf). [Its Effective Administration indicator rose 0.7 points over 2016-2025 to 53.6](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-ne_EN.pdf). [Niger sat in the low band of the UN E-Government Development Index in 2024](https://reg-tech.co/2024/10/09/2024-un-e-government-survey-review/).
+[Public Administration is one of Niger's three best-scoring Ibrahim Index sub-categories, at 59.4 out of 100 in 2025, joint 21st of 54 African states](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-ne_EN.pdf). [Its Effective Administration indicator rose 0.7 points over 2016-2025 to 53.6](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-ne_EN.pdf). [Niger ranked 179th, in the middle group, on the UN e-government index (2026)](https://desapublications.un.org/sites/default/files/publications/2026-11/EGOV_TEC_26_EN_V15_WEB.pdf).
 
 [On 16 July 2025 ANSI relaunched the citizen portal as the Portail Public, adding online services in stages](https://nigerdiaspora.net/politique/services-en-ligne-au-niger-le-portail-public-inaugure-une-nouvelle-ere-de-gouvernance-numerique). No list of its services has been published. [The portal began as service-public.ne under the Niger 2.0 strategy](https://numericite.eu/realisations/definir-la-strategie-e-gov-et-accompagner-la-mise-en-oeuvre-des-services-publics-numeriques-du-niger/).
 

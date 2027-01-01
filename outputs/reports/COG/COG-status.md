@@ -6,7 +6,7 @@ region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-08-05
 intersections_read: 4
-sources_cited: 248
+sources_cited: 247
 sections_written: 39
 not_established: 0
 acquire_lines: 35
@@ -153,7 +153,7 @@ Congo has [depended on the WACS submarine cable since 2012](https://www.connecti
 
 [A foreign vendor, Mühlbauer, built the biometric tax ID system launched in August 2020](https://identityweek.net/republic-of-the-congo-launches-biometric-tax-id-solution-2/). [It had earlier worked on the national identity card and ePassport](https://identityweek.net/republic-of-the-congo-launches-biometric-tax-id-solution-2/). [ARPCE trained its own staff on regulating low-Earth-orbit satellite and high-altitude platform services](https://techafricanews.com/2025/10/03/republic-of-congos-arpce-advances-technical-and-regulatory-expertise-in-satellite-communications/) (September 2025).
 
-[Several institutions offer tertiary ICT and STEM programmes, led by Marien Ngouabi University's National School of Polytechnic Studies](https://www.umng.cg/?q=en%2Fnode%2F15) (2025). The Ibrahim Index puts [effective administration at 38.3 out of 100, 39th of 54 African states and down 5.9 points since 2016](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-cg_EN.pdf) (2025). [Public administration as a whole rose 1.5 points over 2016-2025](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-cg_EN.pdf). Congo sits [in the lower reaches of the UN's e-government ranking](https://publicadministration.un.org/egovkb/en-us/Data-Center) (2024).
+[Several institutions offer tertiary ICT and STEM programmes, led by Marien Ngouabi University's National School of Polytechnic Studies](https://www.umng.cg/?q=en%2Fnode%2F15) (2025). The Ibrahim Index puts [effective administration at 38.3 out of 100, 39th of 54 African states and down 5.9 points since 2016](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-cg_EN.pdf) (2025). [Public administration as a whole rose 1.5 points over 2016-2025](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-cg_EN.pdf). Congo ranked [156th of 194 on the UN's e-government index](https://desapublications.un.org/sites/default/files/publications/2026-11/EGOV_TEC_26_EN_V15_WEB.pdf) (2026).
 
 ### Cybersecurity
 <!-- infra.cybersec -->

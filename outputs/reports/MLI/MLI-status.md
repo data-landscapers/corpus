@@ -246,7 +246,7 @@ In February 2026 [the justice ministry tested two online platforms for criminal 
 
 In August 2025 [the finance ministry suspended the salaries of 36,151 public agents who had not presented for the biometric census of the integrated human resources system](https://www.seneweb.com/fr/news/Afrique/mali-le-gouvernement-suspend-les-salaires-de-36-151-agents-publics-apres-un-recensement-biometrique_n_466366.html). [The census had enrolled 122,166 of 158,317 agents](https://www.seneweb.com/fr/news/Afrique/mali-le-gouvernement-suspend-les-salaires-de-36-151-agents-publics-apres-un-recensement-biometrique_n_466366.html).
 
-[In 2024 Mali scored 0.3005 on the UN E-Government Development Index, 173rd of 193 member states](https://publicadministration.un.org/egovkb/en-us/data/compare-countries). In August 2026 [the territorial administration ministry named digitalisation of public services among its priorities and asked UNDP for reinforced support](https://malijet.com/actualite-politique-au-mali/311342-mali-pnud-vers-un-renforcement-du-partenariat-autour-des-r.html).
+[In November 2026 Mali ranked 162nd of 194 on the UN E-Government Development Index](https://desapublications.un.org/sites/default/files/publications/2026-11/EGOV_TEC_26_EN_V15_WEB.pdf). In August 2026 [the territorial administration ministry named digitalisation of public services among its priorities and asked UNDP for reinforced support](https://malijet.com/actualite-politique-au-mali/311342-mali-pnud-vers-un-renforcement-du-partenariat-autour-des-r.html).
 
 ## Digitalisation
 

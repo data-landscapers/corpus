@@ -233,7 +233,7 @@ Civil registration is the country's strongest public administration measure in t
 
 [In December 2026 the science directorate and the information ministry were building info.gov.sl, a single portal for government information that still awaited content](https://sierraloaded.sl/news/dsti-engages-creators-advance-digital/). [In October 2026 ministries were shown a platform to hold ministerial performance contracts, targets and quarterly progress reports in one reporting system](https://sierraleoneconcordtimes.com/chief-minister-digitises-ministerial-performance-to-strengthen-accountability/). [It awaits validation, testing and implementation](https://sierraleoneconcordtimes.com/chief-minister-digitises-ministerial-performance-to-strengthen-accountability/).
 
-[Sierra Leone sits in the bottom fifth of countries on the UN E-Government Development Index (2024)](https://publicadministration.un.org/egovkb/en-us/data-center). Equal access to public services [fell 9.5 points over 2016-2025 to 45.9 out of 100 on the Ibrahim Index](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-sl_EN.pdf).
+[Sierra Leone ranked 182nd of 194 on the UN E-Government Development Index in November 2026](https://desapublications.un.org/sites/default/files/publications/2026-11/EGOV_TEC_26_EN_V15_WEB.pdf). Equal access to public services [fell 9.5 points over 2016-2025 to 45.9 out of 100 on the Ibrahim Index](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-sl_EN.pdf).
 
 ## Digitalisation
 

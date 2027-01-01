@@ -6,7 +6,7 @@ region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-23
 intersections_read: 7
-sources_cited: 285
+sources_cited: 286
 sections_written: 39
 not_established: 1
 acquire_lines: 57
@@ -161,7 +161,7 @@ In June 2025 [the regulator decided to switch off 2G by 31 December 2028 and 3G 
 
 [In May 2026 Eswatini's assessed government estate had 18 ICT professionals, and 15 of its ministries had none in-house](https://independentnews.co.sz/43652/news/critical-state-information-at-risk-in-9-govt-ministries/). [Eleven held no formal ICT maintenance contract](https://independentnews.co.sz/43652/news/critical-state-information-at-risk-in-9-govt-ministries/). [Ministries relied on the Royal Science and Technology Park for hosting, maintenance and system development, with nothing internal to fall back on](https://independentnews.co.sz/43652/news/critical-state-information-at-risk-in-9-govt-ministries/).
 
-[In 2024 the University of Eswatini offered degrees in computer science, information technology and computer science education, with master's provision above them](http://www.cs.uneswa.ac.sz/). [Measured e-government readiness rose sharply in 2024](https://publicadministration.un.org/egovkb/en-us/Data/Country-Information/id/164-Eswatini). [In 2025 the civil service ranked 36th of 54 African states on effective administration, with a score 0.2 points below 2016](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-sz_EN.pdf). [In 2025 the data protection office still awaited full operationalisation](https://www.worldbank.org/en/country/eswatini/publication/eswatini-economic-update-digital-transformation-key-to-unlocking-growth-jobs-and-economic-resilience).
+[In 2024 the University of Eswatini offered degrees in computer science, information technology and computer science education, with master's provision above them](http://www.cs.uneswa.ac.sz/). [Its e-government index was high in 2026](https://desapublications.un.org/sites/default/files/publications/2026-11/EGOV_TEC_26_EN_V15_WEB.pdf). [In 2025 the civil service ranked 36th of 54 African states on effective administration, with a score 0.2 points below 2016](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-sz_EN.pdf). [In 2025 the data protection office still awaited full operationalisation](https://www.worldbank.org/en/country/eswatini/publication/eswatini-economic-update-digital-transformation-key-to-unlocking-growth-jobs-and-economic-resilience).
 
 [In July 2026 Eswatini said small and developing nations should not become mere consumers of technologies developed elsewhere](https://independentnews.co.sz/45686/business/eswatini-champions-human-centred-ai-and-how-to-guide-its-transformation-responsibly/). [It said they should invest in local innovation, research, computing infrastructure and data people can trust](https://independentnews.co.sz/45686/business/eswatini-champions-human-centred-ai-and-how-to-guide-its-transformation-responsibly/).
 
@@ -242,7 +242,7 @@ The [World Bank approved the Digital Eswatini project on 15 June 2026](https://e
 
 [In June 2026 the finance ministry's principal secretary told the Public Accounts Committee that electronic procurement is now implemented](https://eswatinipositivenews.online/pac-questions-e41-5-million-under-expenditure-on-key-finance-ministry-projects/). [By June 2026 only E0.5 million of the E18.8 million appropriated for it had been spent](https://eswatinipositivenews.online/pac-questions-e41-5-million-under-expenditure-on-key-finance-ministry-projects/). [In December 2026 the procurement regulator's chief executive said the country was still moving towards end-to-end e-procurement, with digital activity largely limited to publishing tender notices and contract awards](https://eswatinipositivenews.online/integrated-systems-key-to-exposing-corruption-and-strengthening-accountability-2/).
 
-[Eswatini scored 0.6081 on the UN E-Government Development Index in 2024, 113th of 193 countries, up from 141st in 2022](https://publicadministration.un.org/egovkb/en-us/Data/Country-Information/id/164-Eswatini). [In 2025 the main government body for digital transformation was the e-Government Unit, set up in 2014 under the ICT ministry](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset).
+[In November 2026 Eswatini ranked 127th of 194 on the UN E-Government Development Index](https://desapublications.un.org/sites/default/files/publications/2026-11/EGOV_TEC_26_EN_V15_WEB.pdf), [down from 113th in 2024](https://publicadministration.un.org/egovkb/en-us/Data/Country-Information/id/164-Eswatini). [In 2025 the main government body for digital transformation was the e-Government Unit, set up in 2014 under the ICT ministry](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset).
 
 <!-- derived -->
 Of the 32 headline indicators assessed for Eswatini in the 2025 GovTech Maturity Index update, 19 record a system, institution or law in place, five record something under implementation or in draft, and eight record the item as absent.

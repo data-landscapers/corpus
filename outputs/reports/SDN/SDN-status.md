@@ -6,7 +6,7 @@ region: XEA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-25
 intersections_read: 7
-sources_cited: 281
+sources_cited: 282
 sections_written: 39
 not_established: 2
 acquire_lines: 49
@@ -201,7 +201,7 @@ By the end of 2025 [routine DHIS2 reporting coverage was over 56 per cent, the h
 
 In November 2026 the [cabinet's governance sector endorsed making authenticated electronic correspondence the state's sole official channel](https://suna.sd/posts/ktaaa-alhkm-oaladar-ynaksh-doabt-altaaaml-maa-alothayk-alalktrony-otamynha). No decree, system or timetable was stated. [A national budget system covering estimates, execution and analysis is said to be in its final stages](https://www.suna.sd/posts/ozyr-aldol-almaly-yaaln-bday-antlak-ntham-atzan-llmoazn) (September 2026). [It is planned for the 2027 budget and full operation in 2028](https://www.suna.sd/posts/ozyr-aldol-almaly-yaaln-bday-antlak-ntham-atzan-llmoazn). [On 17 December 2026 the prime minister reopened the Bahri public service complex, which handles about 4,000 transactions a day](https://www.suna.sd/posts/ryys-alozraaa-mgmaa-khdmat-algmhor-bbhry-yaatbr-angaza-kbyra-tfkhr-bh-alam-alsodany). [Import permits have been filed and tracked online since November 2025](https://sudanevents.com/index.php/2025/11/30/sudan-launches-electronic-import-service/), and [a platform for public-sector companies to report to the finance ministry was launched in August 2026](https://sudanhorizon.com/finance-ministry-launches-new-electronic-platform/).
 
-[A columnist reported in December 2026 that Sudan fell from 178th to 189th on the UN E-Government Development Index between 2024 and 2026](https://hawasmagazine.com/?p=24688). [Its effective administration score fell 9.3 points over 2016–2025 to 17.3 of 100, 52nd of 54 African states](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-sd_EN.pdf).
+[In November 2026 the UN E-Government Development Index ranked Sudan 189th of 194](https://desapublications.un.org/sites/default/files/publications/2026-11/EGOV_TEC_26_EN_V15_WEB.pdf), [down from 178th in 2024](https://hawasmagazine.com/?p=24688). [Its effective administration score fell 9.3 points over 2016–2025 to 17.3 of 100, 52nd of 54 African states](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-sd_EN.pdf).
 
 ## Digitalisation
 

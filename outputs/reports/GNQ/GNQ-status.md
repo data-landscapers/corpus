@@ -6,7 +6,7 @@ region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-20
 intersections_read: 17
-sources_cited: 267
+sources_cited: 266
 sections_written: 39
 not_established: 0
 acquire_lines: 23
@@ -149,7 +149,7 @@ In 2024 the World Bank found that [GITGE operates national data-centre facilitie
 ### Technical Capacity
 <!-- infra.capacity -->
 
-[The Ibrahim Index rates the professionalism and delivery capability of the state bureaucracy at 23.2 out of 100 in 2025, 49th of 54 African states](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-gq_EN.pdf). [The score gained 5.1 points over 2016–2025](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-gq_EN.pdf). [Public administration rose 13.7 points over the same years to 33.8 out of 100, also 49th of 54](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-gq_EN.pdf) (2025). [The country's standing on the UN's e-government index](https://publicadministration.un.org/egovkb/en-us/Data/Compare-Countries) is comparably low (2024).
+[The Ibrahim Index rates the professionalism and delivery capability of the state bureaucracy at 23.2 out of 100 in 2025, 49th of 54 African states](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-gq_EN.pdf). [The score gained 5.1 points over 2016–2025](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-gq_EN.pdf). [Public administration rose 13.7 points over the same years to 33.8 out of 100, also 49th of 54](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-gq_EN.pdf) (2025). [The country's standing on the UN's e-government index](https://desapublications.un.org/sites/default/files/publications/2026-11/EGOV_TEC_26_EN_V15_WEB.pdf) is comparably low (2026).
 
 In March 2025 the health ministry's routine information system [launched with 50 laptops, 30 tablets, 20 desktops, 15 multifunction printers, 10 scanners and 100 digital workstations](https://www.undp.org/es/equatorial-guinea/noticias/lanzamiento-de-la-herramienta-digital-en-el-sistema-sanitario-de-guinea-ecuatorial). [More than 100 digital agents were trained](https://www.undp.org/es/equatorial-guinea/noticias/lanzamiento-de-la-herramienta-digital-en-el-sistema-sanitario-de-guinea-ecuatorial) (March 2025). From August 2025 [officials from across the sectors took an intensive course with UNDP in digital transformation, citizen-centred design and cybersecurity](https://www.undp.org/es/equatorial-guinea/noticias/guinea-ecuatorial-da-un-paso-firme-hacia-la-transformacion-digital-del-sector-publico). In July 2023 the government's inspection visits [found its regional delegations short of computer equipment, office supplies and transport](https://www.guineaecuatorialpress.com/index.php/noticias/ampliacion_de_referencia_del_consejo_de_ministros_de_14_de_julio_de_2023).
 

@@ -6,7 +6,7 @@ region: XCA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-30
 intersections_read: 8
-sources_cited: 310
+sources_cited: 311
 sections_written: 39
 not_established: 0
 acquire_lines: 35
@@ -232,7 +232,7 @@ In December 2025 [the state launched MADIGIPAIE, for paying by mobile money thro
 ### Other GovTech and e-Gov
 <!-- dpi.govtech -->
 
-In 2024 Gabon [scored 0.5741 on the UN E-Government Development Index, above the Central African and African averages](https://www.wearetech.africa/en/fils-uk/news/public-management/gabon-s-2026-digital-budget-soars-by-156-to-fund-tech-overhaul). [In 2025 the World Bank recorded no one-stop shop and no government mobile application](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [The social insurance and pension portal handles registration, benefits and payments](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). In 2025 the Interior Ministry offered [an online check of electoral registration and polling station by personal identification number](https://web.archive.org/web/20260616124553/https://www.interieur.gouv.ga/9-actualites/601-verifiez-votre-inscription-et-consultez-votre-centre-de-vote-en-).
+In 2026 Gabon [ranked 150th on the UN E-Government Development Index, above the Central African and African averages](https://desapublications.un.org/sites/default/files/publications/2026-11/EGOV_TEC_26_EN_V15_WEB.pdf). [In 2025 the World Bank recorded no one-stop shop and no government mobile application](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). [The social insurance and pension portal handles registration, benefits and payments](https://datacatalog.worldbank.org/search/dataset/0037889/govtech-dataset). In 2025 the Interior Ministry offered [an online check of electoral registration and polling station by personal identification number](https://web.archive.org/web/20260616124553/https://www.interieur.gouv.ga/9-actualites/601-verifiez-votre-inscription-et-consultez-votre-centre-de-vote-en-).
 
 [A free three-month tourist e-Visa runs on a platform developed in 2025](https://www.gabonreview.com/supprimer-les-barrieres-administratives-le-pari-du-e-visa-touristique-gabonais/). [From 16 November 2026 the civil-service pension and family fund took school-allowance certificates online nationwide through its BAANA platform](https://agpgabon.ga/gabon-prestations-familiales-mouila-la-cppf-sensibilise-les-agents-publics-au-nouveau-mode-de-gestion-des-certificats-de-scolarite/). [In September 2026 the government adopted the findings of an eight-month biometric census of public agents, cross-matched against payroll and identity records, which it said would save about FCFA 11 billion](https://agpgabon.ga/gabon-fonction-publique-loperation-dassainissement-du-fichier-solde-livre-ses-conclusions/). [In September 2026 cameras to detect speeding, red-light and parking offences were installed across Grand Libreville](https://www.gabonreview.com/infractions-routieres-le-gabon-sapprete-a-franchir-le-pas-de-la-video-verbalisation/). [On 17 December 2026 the ports office put a vessel-traffic surveillance system into service at Owendo, with a similar one planned at Port-Gentil](https://union.sonapresse.com/fr/port-dowendo-un-systeme-vts-pour-surveiller-le-trafic-maritime).
 
