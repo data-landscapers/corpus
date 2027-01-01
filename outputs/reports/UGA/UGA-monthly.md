@@ -3,9 +3,9 @@ title: Uganda — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: UGA
-ledger_rows: 77
+ledger_rows: 80
 not_held: 9
-record: 1e719143a28d
+record: f68a30b002e4
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -546,6 +546,20 @@ Uganda's communications regulator had Airtel Uganda suspend SIM registration ser
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National identification number and the taxpayer number</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Over 2 Million Taxpayers Transition from TIN to NIN Ahead of December 31 Deadline – URA](https://www.radiosapientia.com/2026/12/31/over-2-million-taxpayers-transition-from-tin-to-nin-ahead-of-december-31-deadline-ura/)** — Radio Sapientia, 30 December 2026
+
+Over 2 million taxpayers moved from TIN to NIN before 31 December 2026 deadline; about 25,000 verified.
+
+</div>
+
+</div>
+
 ### Digital Payments and Fintech
 
 <div class="monthly-story" markdown="1">
@@ -797,6 +811,20 @@ Uganda has extended the deadline for private vehicles to fit digital number plat
 **[Government extends digital number plate deadline for vehicles until 2028](https://www.monitor.co.ug/uganda/news/national/government-extends-digital-number-plate-deadline-for-vehicles-until-2028-11264042)** — Daily Monitor, 29 December 2026
 
 Uganda set 5 January 2027 as the deadline for replacing vehicle plates with digital ones. In December 2026 the works ministry moved it to 1 July 2027 for government vehicles and 5 January 2028 for others. About 1,384 of more than 47,000 applicants have paid and received plates.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">National Minerals Database</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Germany - 10013716 - Development of a National Minerals Database (TED 910253-2026, result)](https://ted.europa.eu/en/notice/-/detail/910253-2026)** — TED (buyer: GIZ), 30 December 2026
+
+EUR 1,061,716 contract to Speedy-Consulting & Vioxon, signed 18 December 2026, from 11 tenders.
 
 </div>
 
@@ -1309,6 +1337,20 @@ Summarised under [Digital divides](#digital-divides).
 **[Audit exposes gaps in rural connectivity fund](https://www.monitor.co.ug/uganda/news/national/audit-exposes-gaps-in-rural-connectivity-fund-11263408)** — Daily Monitor, 29 December 2026
 
 Summarised under [Digital divides](#digital-divides).
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">African Girls Can Code Initiative ICT hubs</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[UN Women Urges Girls to Embrace Technology Careers](https://nilepost.co.ug/news/397669/un-women-urges-girls-to-embrace-technology-careers)** — Nile Post, 1 January 2027
+
+Fourth AGCCI ICT hub in Uganda opens at Kyabenda Secondary School, Kamwenge, with 36 computers.
 
 </div>
 
