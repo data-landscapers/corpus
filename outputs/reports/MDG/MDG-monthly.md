@@ -5,7 +5,7 @@ period: 2026-12-01 to 2027-01-01
 place: MDG
 ledger_rows: 45
 not_held: 4
-record: 3ee19390027b
+record: cbb78c7b3f74
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -507,6 +507,14 @@ Madagascar's electoral commission chair said a clean-up of the voter roll had fo
 **[Registre social unique : Les nouveaux mécanismes de ciblage de la pauvreté](https://midi-madagasikara.mg/registre-social-unique-les-nouveaux-mecanismes-de-ciblage-de-la-pauvrete/?utm_source=rss&utm_medium=rss&utm_campaign=registre-social-unique-les-nouveaux-mecanismes-de-ciblage-de-la-pauvrete)** — Midi Madagasikara, 31 December 2026
 
 A population ministry report covering 2023 to October 2026 counted more than five million households in Madagascar's Single Social Registry. The registry is used to target social programmes.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Détail du Projet - MPS : Registre Social Unique (RSU / Rejistre Social Unique)](https://population.gov.mg/projet/rsu-rejistre-social-unique)** — Ministère de la Population et des Solidarités (Madagascar), 1 January 2027
+
+Social registry counts 5,000,532 households and 21,002,234 people in 116 districts (read 1 January 2027).
 
 </div>
 
