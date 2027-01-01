@@ -117,7 +117,7 @@ Backbone fibre reached every region by 2025, and other operators buy capacity on
 
 Backbone fibre linked the capital to the north by 2018; no source found says whether it reaches every region.
 
-- The deal record gives the China Eximbank-financed Phase 1 of Benin's National Broadband Network Project, which rehabilitates the existing 1,060 km fibre backbone from Cotonou to Malanville, as completed, with 2018 as its end year; it does not say when traffic resumed ([source, 2018](https://www.fmprc.gov.cn/ce/cebenin/chn/zbgx/t1239853.htm)).
+- The deal record gives the China Eximbank-financed Phase 1 of Benin's National Broadband Network Project, which rehabilitates the existing 1,060 km fibre backbone from Cotonou to Malanville, as completed, with 2018 as its end year; it does not say when traffic resumed ([source, 2018](https://china.aiddata.org/projects/58955/)).
 
 ### Botswana: 3 Established
 

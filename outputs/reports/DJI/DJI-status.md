@@ -467,7 +467,7 @@ IGAD, headquartered in Djibouti, [issued an expression of interest on 5 March 20
 
 [In July 2026 Minister Helem closed a Geneva mission seeking Chinese backing, alongside ITU and Smart Africa support, for the country's digital hub ambition](https://www.adi.dj/article/138749). [On 16 September 2026 the communications minister met Huawei's vice-president for North, North-West and Central Africa on cooperation in digital infrastructure and services](https://www.wearetech.africa/fr/fils/actualites/tech/djibouti-echange-avec-huawei-sur-le-developpement-de-ses-infrastructures-numeriques). [He called the firm a leading partner](https://www.wearetech.africa/fr/fils/actualites/tech/djibouti-echange-avec-huawei-sur-le-developpement-de-ses-infrastructures-numeriques).
 
-[China's Ministry of Commerce financed the Urban Security Monitoring System, a video surveillance network for Djibouti City and the surrounding region, under an exchange of letters signed in 2017](https://www.sohu.com/a/257932360_230289). [China Railway Construction Group took the construction contract in April 2018, and China trained Djiboutian public security agents that May](https://www.sohu.com/a/257932360_230289).
+[China's Ministry of Commerce financed the Urban Security Monitoring System, a video surveillance network for Djibouti City and the surrounding region, under an exchange of letters signed in 2017](https://china.aiddata.org/projects/59548/). [China Railway Construction Group took the construction contract in April 2018, and China trained Djiboutian public security agents that May](https://china.aiddata.org/projects/59548/).
 
 ### EU activities
 <!-- geopol.eu -->

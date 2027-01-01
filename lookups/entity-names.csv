@@ -2001,8 +2001,7 @@ ceni-niger,DE LA COMMISSION ELECTORALE NATIONALE INDEPENDANTE,acronym,1
 ceni-rdc,CENI. Parmi,full,1
 ceni-togo,Commission Electorale Nationale Independante,acronym,1
 cenored,CENORED,full,1
-cenou-guinea,CENOU,full,1
-cenou-mali,CENOU,full,1
+cenou-mali,CENOU,full,2
 cental-liberia,CENTAL,full,3
 centenary-bank,Centenary Bank,full,1
 centenary-bank-malawi,Centenary Bank,full,2
@@ -2186,10 +2185,10 @@ china-aerospace-science-and-technology-corporation,China Aerospace Science and T
 china-africa-digital-technology-cooperation-centre,Africa Digital Technology Cooperation Centre,partial,1
 china-and-transformational-exports-program,China and Transformational Exports Program,full,1
 china-citic-bank,China Citic Bank,full,2
-china-construction-bank,China Construction Bank,full,1
+china-construction-bank,China Construction Bank,full,2
 china-customs,China Customs,full,1
 china-daily,China Daily,full,1
-china-development-bank,China Development Bank,full,6
+china-development-bank,China Development Bank,full,5
 china-disabled-persons-federation,China Disabled Persons' Federation,full,1
 china-electronics-standardization-institute,China Electronics Standardization Institute,full,1
 china-eximbank,China Eximbank,full,3
@@ -7481,7 +7480,7 @@ ministry-of-education-morocco,Ministry of National Education,full,1
 ministry-of-education-namibia,Ministry of Education,full,8
 ministry-of-education-red-sea-state-sudan,Red Sea State,partial,1
 ministry-of-education-sao-tome,Ministry of Education,full,3
-ministry-of-education-seychelles,Ministry of Education,full,5
+ministry-of-education-seychelles,Ministry of Education Seychelles,full,1
 ministry-of-education-sudan,Sudan. The Ministry of Education,full,1
 ministry-of-education-tanzania,Ministry of Education,full,1
 ministry-of-education-tunisia,Ministry of Education,full,1
@@ -9225,7 +9224,7 @@ openclinic,OpenClinic,full,2
 openconnect-limited,OpenConnect Limited,full,1
 opencrvs,OpenCRVS,full,4
 opendata-madagascar,OpenData Madagascar,full,1
-openemis,OpenEMIS,full,9
+openemis,OpenEMIS,full,8
 openevidence,OpenEvidence,full,1
 openfn,OpenFn,full,2
 openforum-europe,OpenForum Europe,full,1

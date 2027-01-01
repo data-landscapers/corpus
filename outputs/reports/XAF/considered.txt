@@ -29,7 +29,7 @@
 2015-01-01-gates-reg-096-ideoorg-to-investigate-why-digital-financial
 2015-01-01-gates-reg-105-care-to-test-an-innovative-approach
 2015-01-01-gates-reg-106-womens-world-banking-inc-to-expand
-2015-01-01-gates-reg-117-rockefeller-philanthropy-advisors-inc-to-provide
+2015-11-20-crs-1601-2015006859-01-2015-rockefeller-philanthropy-advisors-inc
 2015-01-01-gates-reg-124-pan-atlantic-university-foundation-to-address-the
 2015-01-01-gates-reg-130-university-of-washington-foundation-to-create
 2015-01-01-gates-reg-160-rockefeller-philanthropy-advisors-inc-to-create
@@ -732,7 +732,7 @@
 2025-01-01-gac-cmr-digital-gender-gap-cmr-sn-2025-bridging-the-digital-gender-gap-in
 2025-01-01-gates-reg-005-modular-open-source-identification-platform-mosip
 2025-01-01-gates-reg-006-co-develop-fund-phase-2
-2025-01-01-gates-reg-008-arab-monetary-fund-to-support-the
+2025-11-17-crs-1601-2025014442-01-2025-arab-monetary-fund-iips-facility-for-mena-countrie
 2025-01-01-gates-reg-020-financial-sector-deepening-kenya-to-support
 2025-01-01-gates-reg-022-financial-sector-deepening-tanzania-to-support
 2025-01-01-gates-reg-027-financial-sector-deepening-uganda-limited-to
@@ -751,7 +751,7 @@
 2025-01-01-gates-reg-158-comesa-clearing-house-to-implement-tazama
 2025-01-01-gates-reg-163-global-impact-to-test-applications-of
 2025-01-01-gates-reg-181-global-development-network-to-evaluate-the
-2025-01-01-gates-reg-185-comesa-clearing-house-to-support-the
+2025-06-12-crs-1601-2025013165-01-2025-adoption-of-comesa-digital-retail-payments-platfor
 2025-01-01-gates-reg-186-gudina-tumsa-foundation-to-engage-local
 2025-01-01-gates-reg-191-alliance-for-innovative-regulation-institute-the
 2025-01-01-gates-reg-206-south-africa-group-of-twenty-digital
@@ -2766,7 +2766,6 @@
 2015-11-17-crs-1601-2015007335-01-2015-swiss-tropical-public-health-institute
 2015-11-17-crs-1601-2015007335-03-2015-swiss-tropical-public-health-institute
 2015-11-17-crs-918-2015000335-2015-gmes-and-africa-support-programme
-2015-11-20-crs-1601-2015006859-01-2015-rockefeller-philanthropy-advisors-inc
 2015-11-30-crs-913-2015001857-2015-o3b-supplementary-loan
 2015-12-02-crs-918-2015000359-2015-towards-birth-registration-in-africa
 2015-12-03-crs-12-2015001046-2015-digital-africa-appraisal-and-design
@@ -4115,14 +4114,10 @@
 2025-01-01-crs-1601-2022016934-01-2025-addressing-the-mobile-gender-gap-for-female-entrep
 2025-01-01-crs-1601-2022016934-1-2025-addressing-the-mobile-gender-gap-for-female-entrep
 2025-01-01-crs-1601-2023009170-02-2025-who-afro-gis-centre-support
-2025-01-01-crs-1601-2023010387-01-2025-vaccinator-surveys-and-digital-payments-research
-2025-01-01-crs-1601-2023010701-01-2025-digital-agriculture-roadmaps
 2025-01-01-crs-9-2023000334-2025-gestdoc-modernization-and-reinforcement-of-the-ide
 2025-03-26-crs-1619-2025000292-2025-x-grant-in-support-of-the-2025-digital-rights-and
 2025-04-04-crs-1601-2025012978-01-2025-id4africa-2025-in-ethiopia
 2025-06-30-crs-1601-2025013224-01-2025-south-africa-group-of-twenty-digital-public-infras
-2025-09-04-crs-1601-2025013506-01-2025-digital-payment-for-polio-campaigns
-2025-09-04-crs-1601-2025013506-02-2025-digital-payment-for-polio-campaigns
 2025-09-04-crs-1601-2025013507-01-2025-support-for-campaign-data-digitization
 2025-09-24-crs-1601-2025013659-01-2025-reliance-assessment-ai-tools-for-african-nras
 2025-09-26-crs-1601-2025013673-01-2025-closing-the-digital-divide-to-improve-women-s-live
@@ -4133,7 +4128,6 @@
 2025-10-22-crs-1601-2025013954-01-2025-strengthening-country-s-stakeholders-mobilization
 2025-10-27-crs-1601-2025014021-01-2025-advancing-ai-and-digital-regulatory-systems-in-afr
 2025-10-28-crs-1601-2025014050-01-2025-communications-capacity-for-digital-payments-in-af
-2025-10-28-crs-1601-2025014056-01-2025-masakhane-echo-project
 2025-10-31-crs-1601-2025014143-01-2025-communications-capacity-to-support-digital-payment
 2025-10-31-crs-1601-2025014154-02-2025-modular-open-source-identification-platform-mosip
 2025-11-06-crs-1601-2025014251-01-2025-advancing-digital-public-infrastructure-collaborat

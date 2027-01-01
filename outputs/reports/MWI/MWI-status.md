@@ -6,7 +6,7 @@ region: XSA
 built_by: STATUS-INIT
 hub_last_reviewed: 2026-07-24
 intersections_read: 8
-sources_cited: 326
+sources_cited: 327
 sections_written: 39
 not_established: 0
 acquire_lines: 44
@@ -109,7 +109,7 @@ Parliament [ratified the Governance to Enable Service Delivery Project 2.0 grant
 <!-- derived -->
 The World Bank is the largest financier on the record to December 2026, with five commitments worth about US$292 million, about 46% of the total; Chinese state lenders come second, with China Eximbank and China Construction Bank accounting for three commitments worth about US$181 million. Connectivity has taken the largest subsector share to December 2026 — eight commitments worth about US$394 million, 63% of the total — ahead of other government technology at about US$68 million. Of the 129 commitments, 122 are grants, and borrowing is confined to connectivity infrastructure, most of it Chinese.
 
-In 2018 China Eximbank was reported to finance [the National Fibre Backbone Project](https://www.ecofinagency.com/telecom/1811-35880-malawi-to-secure-23-mln-loan-from-china-for-fiber-optic-backbone-project) and [its second phase](https://web.archive.org/web/20180727220428/http://africa.chinadaily.com.cn:80/weekly/2018-07/13/content_36567490.htm). [China Construction Bank finances the Last Mile Connectivity for Rural Areas and National Data Centre project](https://web.archive.org/web/20180727220428/http://africa.chinadaily.com.cn:80/weekly/2018-07/13/content_36567490.htm).
+China Eximbank finances [the National Fibre Backbone Project](https://china.aiddata.org/projects/52386/) and [its second phase](https://china.aiddata.org/projects/69285/). [China Construction Bank finances the Last Mile Connectivity for Rural Areas and National Data Centre project](https://china.aiddata.org/projects/69255/).
 
 [Germany's BMZ has an active EUR 28.35 million grant to 2028](https://d-portal.iatistandard.org/ctrack.html#view=act&aid=DE-1-202120830) for public financial management, systems' share unstated. [The EU has committed EUR 2 million](https://d-portal.org/ctrack.html#view=act&aid=XI-IATI-EC_INTPA-2024-PC-37646) and [UNDP US$5.6 million](https://open.undp.org/projects/01002150) to Inclusive Digital Transformation for Malawi over 2024-2028.
 ## ICT Infrastructure
@@ -382,7 +382,7 @@ On 11 February 2026 Malawi [signed a specimen-sharing agreement within a five-ye
 
 In July 2026 [the Defence Minister told a People's Liberation Army anniversary event in Lilongwe that the Malawi Defence Force intends to adopt artificial intelligence in military operations](https://times.mw/mdf-eyes-ai-warfare-as-china-expands-support/). [He said it would learn it from the Chinese army](https://times.mw/mdf-eyes-ai-warfare-as-china-expands-support/). [Both governments described a relationship that now runs into specialised training, equipment supply and institutional development](https://times.mw/mdf-eyes-ai-warfare-as-china-expands-support/). [Further equipment and command-level training were under discussion](https://times.mw/mdf-eyes-ai-warfare-as-china-expands-support/). No contract or timetable has been announced.
 
-[Malawi's first Tier III data centre, the National Data Center in Blantyre, opened in 2022](https://ml.mw/2022/09/07/the-national-data-center-blantyre-blog-post/). [It was built through a partnership between the government and Huawei and inaugurated by the state president in July 2022](https://www.apc.org/en/news/malawi-dragging-its-feet-filling-legal-gaps-prevent-human-rights-violations). Huawei was credited with technical support when [TNM launched the country's first 5G service in Lilongwe in July 2025](https://malawi24.com/2025/07/26/chiyamwaka-hails-5g-rollout-as-key-friver-of-malawi-2063-vision/). The first phase of [the national fibre backbone was built on a Chinese government concessional loan](https://www.ecofinagency.com/telecom/1811-35880-malawi-to-secure-23-mln-loan-from-china-for-fiber-optic-backbone-project). [China Construction Bank is financing last-mile connectivity for rural areas together with the national data centre](https://web.archive.org/web/20180727220428/http://africa.chinadaily.com.cn:80/weekly/2018-07/13/content_36567490.htm).
+[Malawi's first Tier III data centre, the National Data Center in Blantyre, opened in 2022](https://ml.mw/2022/09/07/the-national-data-center-blantyre-blog-post/). [It was built through a partnership between the government and Huawei and inaugurated by the state president in July 2022](https://www.apc.org/en/news/malawi-dragging-its-feet-filling-legal-gaps-prevent-human-rights-violations). Huawei was credited with technical support when [TNM launched the country's first 5G service in Lilongwe in July 2025](https://malawi24.com/2025/07/26/chiyamwaka-hails-5g-rollout-as-key-friver-of-malawi-2063-vision/). The first phase of [the national fibre backbone was built on a Chinese government concessional loan](https://china.aiddata.org/projects/52386/). [China Construction Bank is financing last-mile connectivity for rural areas together with the national data centre](https://china.aiddata.org/projects/69255/).
 
 <!-- derived -->
 Chinese state lenders are the second-largest source of finance for Malawi's digital estate, behind the World Bank and ahead of every other financier, across three commitments.

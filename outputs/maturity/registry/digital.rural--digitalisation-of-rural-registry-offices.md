@@ -190,7 +190,7 @@ Births are registered on a central digital system, with 79 local offices holding
 
 ### Ghana: 3 Established
 
-Births were registered digitally at two Accra registry centres in 2024; no source says how many offices do so, and how the record is made,.
+Births were registered digitally at two Accra registry centres in 2024; no source says how many offices do so, and how the record is made.
 
 *Identity integrated.*
 

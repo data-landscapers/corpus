@@ -281,7 +281,7 @@ On 13 August 2026 [the minister delegate to the interior minister presented the 
 
 [The shipping and postal network scored 20.5 of 100 in the 2026 Ibrahim Index, 41st of 54 African states](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-mr_EN.pdf). [It gained 4.0 points over 2016–2025, while the transport network lost 2.3 points to 17.7](https://assets.iiag.online/2026/scorecards/EN/2026-IIAG-scorecard-mr_EN.pdf).
 
-[The operator behind the 2026 5G network is a subsidiary of Sudan's Sudatel](https://lequotidien.mr/?p=39791) and [has set out an investment plan for 2027–2030](https://lequotidien.mr/?p=39791). [Nouakchott's urban security system was funded by a Chinese government grant in 2021](http://mr.china-embassy.org/sgzyhd/202108/t20210803_9078909.htm) and built by a Chinese contractor.
+[The operator behind the 2026 5G network is a subsidiary of Sudan's Sudatel](https://lequotidien.mr/?p=39791) and [has set out an investment plan for 2027–2030](https://lequotidien.mr/?p=39791). [Nouakchott's urban security system was funded by a Chinese government grant in 2021](https://china.aiddata.org/projects/92077/) and built by a Chinese contractor.
 
 ### Innovation ecosystem
 <!-- tech.innovate -->
@@ -386,7 +386,7 @@ In January 2026 [the digital minister held talks with the United States chargé 
 ### China activities
 <!-- geopol.china -->
 
-In 2021 [China granted Mauritania MRU 629.4 million, about US$15 million at the time](http://mr.china-embassy.org/sgzyhd/202108/t20210803_9078909.htm). [The grant funds an Urban Security and Monitoring System for the national security directorate in Nouakchott](http://mr.china-embassy.org/sgzyhd/202108/t20210803_9078909.htm). [The grant was drawn from an Economic and Technical Cooperation Agreement](http://mr.china-embassy.org/sgzyhd/202108/t20210803_9078909.htm), with no digital share split out. [The design runs to 316 cameras extensible to 1,000 observation points, and a two-storey command centre](http://mr.china-embassy.org/sgzyhd/202108/t20210803_9078909.htm). [It adds three regional security buildings and 34 police observation posts](http://mr.china-embassy.org/sgzyhd/202108/t20210803_9078909.htm).
+In 2021 [China granted Mauritania MRU 629.4 million](https://china.aiddata.org/projects/92077/). [The grant funds an Urban Security and Monitoring System for the national security directorate in Nouakchott](https://china.aiddata.org/projects/92077/). [The grant was drawn from an Economic and Technical Cooperation Agreement](https://china.aiddata.org/projects/92077/), with no digital share split out. [The design runs to 316 cameras extensible to 1,000 observation points, and a two-storey command centre](https://china.aiddata.org/projects/92077/). [It adds three regional security buildings and 34 police observation posts](https://china.aiddata.org/projects/92077/).
 
 <!-- derived -->
 Chinese public money accounts for one of the 34 external financing commitments on the record for Mauritania's digital estate (December 2026), against three from the World Bank and four from the European Investment Bank. On count of commitments, China is a minor financier of the sector and a singular one in what it has chosen to fund.
