@@ -3,9 +3,9 @@ title: Libya — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: LBY
-ledger_rows: 63
+ledger_rows: 64
 not_held: 3
-record: 5651fa184101
+record: 13cf3269de22
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -395,6 +395,20 @@ The defence committee of Libya's House of Representatives voiced concern on 20 D
 **[قادربوه يدعو أمام مجلس النواب إلى لجنة عليا لمطابقة البيانات المالية للدولة](https://alwasat.ly/news/489466)** — Alwasat (Bawabat Al-Wasat), 23 December 2026
 
 The head of Libya's Administrative Control Authority asked the House of Representatives for a high committee to reconcile state financial data. He cited 2024 oil revenue of about USD 26bn in National Oil Corporation records. The figure for central bank deposits was about USD 17bn.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Link of Tripoli police stations to the Attorney General's electronic case-report system</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[«أمن طرابلس» تضع أولويات العمل لعام 2027](https://www.eanlibya.com/%d8%a3%d9%85%d9%86-%d8%b7%d8%b1%d8%a7%d8%a8%d9%84%d8%b3-%d8%aa%d8%b6%d8%b9-%d8%a3%d9%88%d9%84%d9%88%d9%8a%d8%a7%d8%aa-%d8%a7%d9%84%d8%b9%d9%85%d9%84-%d9%84%d8%b9%d8%a7%d9%85-2027/)** — عين ليبيا, 1 January 2027
+
+Tripoli police stations to be linked to the Attorney-General's electronic case-report system.
 
 </div>
 
@@ -1079,6 +1093,14 @@ Summarised under [Connectivity](#connectivity).
 **[Supreme Technical Committee of the National Information System Holds Its Ninth Meeting to Review Sectoral Indicators](https://www.gia.gov.ly/en/2026/12/01/supreme-technical-committee-of-the-national-information-system-holds-its-ninth-meeting-to-review-sectoral-indicators/)** — General Information Authority (Libya), 1 December 2026
 
 Libya's Supreme Technical Committee of the National Information System held its ninth meeting on 30 November 2026. It reviewed indicators for the economy and trade, oil and culture sectors. The committee is moving to finalise a 2026 National Indicators Directory for approval in early 2027, and a tenth meeting is tentatively set for 31 December 2026.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[اللجنة الفنية العليا للنظام الوطني للمعلومات تعقد اجتماعها العاشر وتستعرض أدلة المؤشرات الوطنية](https://www.gia.gov.ly/2026/12/31/%d8%a7%d9%84%d9%84%d8%ac%d9%86%d8%a9-%d8%a7%d9%84%d9%81%d9%86%d9%8a%d8%a9-%d8%a7%d9%84%d8%b9%d9%84%d9%8a%d8%a7-%d9%84%d9%84%d9%86%d8%b8%d8%a7%d9%85-%d8%a7%d9%84%d9%88%d8%b7%d9%86%d9%8a-%d9%84%d9%84-4/)** — General Information Authority (Libya), 31 December 2026
+
+Tenth committee meeting reviews Interior's 300-plus-indicator draft directory; telecoms sector due next.
 
 </div>
 
