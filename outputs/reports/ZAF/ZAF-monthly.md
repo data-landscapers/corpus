@@ -3,9 +3,9 @@ title: South Africa — News, Dec 2026 – Jan 2027
 compiled: 2027-01-01
 period: 2026-12-01 to 2027-01-01
 place: ZAF
-ledger_rows: 156
+ledger_rows: 163
 not_held: 14
-record: 3a66372f4316
+record: aa181e6161ef
 ---
 
 # News, Dec 2026 – Jan 2027
@@ -888,6 +888,48 @@ At an Internet Governance Forum session, an ICASA councillor urged South Africa'
 
 </div>
 
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Cell C 5G service</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Cell C has zero radio antennas but has the widest 5G coverage in South Africa](https://mybroadband.co.za/news/5g/680696-cell-c-has-zero-radio-antennas-but-has-the-widest-5g-coverage-in-south-africa.html)** — MyBroadband, 30 December 2026
+
+5G at over 7,500 MTN and Vodacom partner sites; 2027 plan targets cheaper devices and data.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MetroFibre fibre-to-the-home take-up</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[South Africa’s fibre networks are growing up](https://mybroadband.co.za/news/fibre/678482-south-africas-fibre-networks-are-growing-up.html)** — MyBroadband, 31 December 2026
+
+MetroFibre: about 515,000 homes passed, connections up from 175,000 to 180,000; price rises due H1 2027.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">MTN South Africa 3G switch-off</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Radar: MTN’s 3G switch-off target is today. Can your phone call on 4G?](https://www.satechnews.co.za/article/radar-mtn-3g-deadline-4g-volte-south-africa-31-december-2026)** — SA Tech News, 31 December 2026
+
+Target date reached with no confirmed final cutover; MTN page gives conflicting customer dates.
+
+</div>
+
+</div>
+
 ### Data Storage
 
 <div class="monthly-story" markdown="1">
@@ -1368,6 +1410,28 @@ A data breach on 24 December at South African booking platform NightsBridge coul
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Absa stockbroking platform outage</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Absa’s online stockbroking platform dead for days](https://www.moneyweb.co.za/news/companies-and-deals/absas-online-stockbroking-platform-still-dead/)** — Moneyweb, 30 December 2026
+
+First report: platform offline from 23 December; client says a bank official cited 'certain vulnerabilities'.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Absa says stockbroking outage not a response to cyberattack](https://techcentral.co.za/absa-stockbroking-outage-back-online/289946/)** — TechCentral, 31 December 2026
+
+Seven-day outage; Absa says no client data or holdings accessed and it has told authorities.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">Citadel client portal breach</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1770,6 +1834,28 @@ African Bank restored PayShap on 29 December 2026 with temporary caps of R24,999
 
 <div class="monthly-story" markdown="1">
 
+<p class="monthly-story__name">Capitec-Walletdoc merger conditions</p>
+
+<div class="bulletin-item" markdown="1">
+
+**[Merger Alert: Tribunal conditionally approves Capitec's acquisition of payment services provider, Walletdoc](https://www.comptrib.co.za/info-library/press-room/Merger-Alert:-Tribunal-conditionally-approves-Capitec's-acquisition-of-payment-services-provider,-Walletdoc)** — Competition Tribunal of South Africa, 30 December 2026
+
+Tribunal approves Capitec's takeover of Walletdoc with conditions; the alert does not state them.
+
+</div>
+
+<div class="bulletin-item" markdown="1">
+
+**[Tribunal approves Capitec's Walletdoc acquisition, with conditions](https://techcentral.co.za/capitec-walletdoc-competition-tribunal-approval/289936/)** — TechCentral, 31 December 2026
+
+Conditions unpublished; Commission had proposed open Capitec Pay access and equal treatment of PayShap.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
 <p class="monthly-story__name">On-site card payment of municipal debt, Johannesburg (Operation Buya Mthetho)</p>
 
 <div class="bulletin-item" markdown="1">
@@ -1777,6 +1863,20 @@ African Bank restored PayShap on 29 December 2026 with temporary caps of R24,999
 **[Johannesburg mayor’s debt crackdown comes with a payment terminal](https://techcabal.com/2026/12/30/johannesburg-speedpoint-debt-collection/)** — TechCabal, 30 December 2026
 
 Johannesburg officials are taking card payments on portable terminals during visits to debtors, in a drive launched on 8 December 2026. The city then reported R78 billion in outstanding debt.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">Capitec Pay</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Tribunal approves Capitec's Walletdoc acquisition, with conditions](https://techcentral.co.za/capitec-walletdoc-competition-tribunal-approval/289936/)** — TechCentral, 31 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
@@ -1949,6 +2049,20 @@ Summarised under [Other GovTech and e-Gov](#other-govtech-and-e-gov).
 **[SITA and Microsoft South Africa Team Up to Build Secure, Connected Digital Government](https://techfinancials.co.za/2026/12/09/sita-and-microsoft-south-africa-team-up-to-build-secure-connected-digital-government/)** — TechFinancials, 9 December 2026
 
 South Africa's State Information Technology Agency and Microsoft announced a collaboration agreement in December 2026. They will explore running Microsoft cloud capability inside the agency's own data centre for approved government work. The agreement also covers staff skills and the agency's technology marketplace.
+
+</div>
+
+</div>
+
+<div class="monthly-story" markdown="1">
+
+<p class="monthly-story__name">PayShap</p>
+
+<div class="bulletin-item bulletin-item--xref" markdown="1">
+
+**[Tribunal approves Capitec's Walletdoc acquisition, with conditions](https://techcentral.co.za/capitec-walletdoc-competition-tribunal-approval/289936/)** — TechCentral, 31 December 2026
+
+Summarised under [Digital Payments and Fintech](#digital-payments-and-fintech).
 
 </div>
 
@@ -2150,7 +2264,7 @@ The South African Revenue Service said on 21 December 2026 that its Lwazi assist
 
 <div class="bulletin-item" markdown="1">
 
-**[AI for all: China's open-source models, smart solutions fuel development of developing countries](https://en.people.cn/n3/2026/1223/c90000-20532294.html)** — People's Daily Online (Xinhua), 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
+**[AI for all: China's open-source models, smart solutions fuel development of developing countries](https://web.archive.org/web/20261224031508/http://en.people.cn/n3/2026/1223/c90000-20532294.html)** — People's Daily Online (Xinhua), 23 December 2026 <a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/DJI/DJI-monthly.html" title="DJI">Djibouti</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/UGA/UGA-monthly.html" title="UGA">Uganda</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/reports/GIN/GIN-monthly.html" title="GIN">Guinea</a><a class="wip-item-card__status wip-item-card__status--active country-box" href="https://corpus.data-landscapers.io/catalogue/#places=XGL" title="XGL">Global</a>
 
 A Xinhua feature presents China's open-source AI models as help for developing countries. Its African examples include a Qwen-based model covering 68 African languages, built by a Ugandan non-profit.
 
